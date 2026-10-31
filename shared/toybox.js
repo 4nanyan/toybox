@@ -39,6 +39,9 @@
       kinds: { words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries' },
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
+      backupSub: 'Save or load on this device',
+      totalSteps: n => `${n} steps`,
+      arcadeGo: 'Play',
       backupNote: 'Progress is saved only in this browser. Copy a backup code to keep it safe or move it to another device.',
       copy: 'Copy backup code',
       restore: 'Restore from code',
@@ -77,6 +80,9 @@
       kinds: { words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses' },
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
+      backupSub: 'Enregistrer ou recharger ici',
+      totalSteps: n => `${n} étape${n > 1 ? 's' : ''}`,
+      arcadeGo: 'Jouer',
       backupNote: 'La progression est enregistrée uniquement dans ce navigateur. Copiez un code de sauvegarde pour la garder ou la transférer sur un autre appareil.',
       copy: 'Copier le code de sauvegarde',
       restore: 'Restaurer avec un code',
@@ -115,6 +121,9 @@
       kinds: { words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结' },
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
+      backupSub: '在本设备保存和读取',
+      totalSteps: n => `共 ${n} 个阶段`,
+      arcadeGo: '开始玩',
       backupNote: '进度只保存在这个浏览器里。复制备份码，可以妥善保存或转移到其他设备。',
       copy: '复制备份码',
       restore: '用备份码恢复',
@@ -153,6 +162,9 @@
       kinds: { words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約' },
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
+      backupSub: '学習データの保存・読み込み',
+      totalSteps: n => `全${n}ステップ`,
+      arcadeGo: 'プレイ',
       backupNote: '進み具合はこのブラウザにだけ保存されます。バックアップコードをコピーしておけば、安全に保管したり別の端末に移したりできます。',
       copy: 'バックアップコードをコピー',
       restore: 'コードから復元',
@@ -191,6 +203,9 @@
       kinds: { words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약' },
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
+      backupSub: '학습 기록 저장·불러오기',
+      totalSteps: n => `총 ${n}단계`,
+      arcadeGo: '플레이',
       backupNote: '진행 기록은 이 브라우저에만 저장돼요. 백업 코드를 복사해두면 안전하게 보관하거나 다른 기기로 옮길 수 있어요.',
       copy: '백업 코드 복사',
       restore: '코드로 복원',
@@ -797,7 +812,7 @@
         <a class="arcade-card" href="${root}arcade/">
           <span class="arcade-title">${T.arcade}</span>
           <span class="arcade-sub">${T.arcadeSub}</span>
-          <span class="arcade-play" aria-hidden="true">▶</span>
+          <span class="arcade-cta">${T.arcadeGo} →</span>
         </a></div>`)(continueCard())}
         <h2 class="section-title">${T.learn}</h2>
         <div class="course-grid">
@@ -809,12 +824,16 @@
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-bar"><span class="meter"><span class="meter-fill" style="width:${pct(st.done, st.total)}%"></span></span><span class="course-card-meta">${T.readyShort(st.live.length, c.steps.length)} · ${pct(st.done, st.total)}%</span></span>
+                  <span class="course-card-bar"><span class="meter"><span class="meter-fill" style="width:${pct(st.done, st.total)}%"></span></span><span class="course-card-meta">${st.done ? `${T.readyShort(st.live.length, c.steps.length)} · ${pct(st.done, st.total) || '<1'}%` : `${T.totalSteps(st.live.length)} · ${T.start} →`}</span></span>
                 </span>
               </a>`;
           }).join('')}
         <details class="backup" ${backupMessage || backupOpen ? 'open' : ''}>
-          <summary>${T.backup}${ICON_CHEVRON}</summary>
+          <summary>
+            <span class="tile backup-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg></span>
+            <span class="course-card-text"><span class="course-card-title">${T.backup}</span><span class="course-card-sub">${T.backupSub}</span></span>
+            ${ICON_CHEVRON}
+          </summary>
           <div class="backup-body">
             <p class="backup-note">${T.backupNote}</p>
             ${isIOS ? `<p class="backup-note">${T.iosTip}</p>` : ''}

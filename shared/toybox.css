@@ -673,3 +673,74 @@ a.step-row:hover .chevron { color: var(--text); }
 .cafe-btn[aria-pressed="true"] { color: var(--text); }
 .cafe-btn svg { width: 17px; height: 17px; }
 .cafe-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+/* ==========================================================================
+   Editorial refresh: quieter colour, serif glyphs and layered surfaces.
+   Overrides the rules above; course colours stay only in progress bars.
+   ========================================================================== */
+:root {
+  --ff-serif: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, 'Times New Roman', serif;
+  --stone: #f1ece3;
+  /* Layered surface: hairline ring, two soft drops and a highlight on the top edge */
+  --shadow-1: 0 0 0 1px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 16px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --shadow-2: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.05), 0 14px 30px rgba(0, 0, 0, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --shadow-press: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --stone: #2a231d;
+    --shadow-1: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 16px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    --shadow-2: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 2px 4px rgba(0, 0, 0, 0.35), 0 14px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    --shadow-press: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 1px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+}
+
+/* Typography: tighter headlines, tabular numbers */
+.hero h1, .banner h1, .course-card-title, .feature-title, .step-name, .arcade-title { letter-spacing: -0.025em; }
+.course-card-meta, .step-pct, .step-desc, .feature-sub, .banner-progress, .backup-msg, .meter + span { font-variant-numeric: tabular-nums; }
+
+/* Continue: a deep, desaturated tone of the course colour with a faint diagonal gradient */
+[style*="--c"] { --c-ed: var(--c-deep); --c-ed2: var(--c-deep); }
+@supports (color: color-mix(in oklab, red 50%, blue)) {
+  [style*="--c"] { --c-ed: color-mix(in oklab, var(--c) 58%, #1d1915); --c-ed2: color-mix(in oklab, var(--c) 42%, #110e0b); }
+}
+.feature { background: linear-gradient(135deg, var(--c-ed), var(--c-ed2)); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08), 0 14px 30px -14px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+.feature:hover { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.1), 0 18px 36px -14px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+.feature-glyph { color: rgba(255, 255, 255, 0.07); font-family: var(--ff-serif); font-weight: 400; }
+.feature .meter { background: rgba(255, 255, 255, 0.18); }
+
+/* Arcade: matte onyx, an aurora glow only in the corners, and a hairline gradient border */
+.arcade-card {
+  padding: 22px 20px;
+  color: #fff;
+  border: 1px solid transparent;
+  background:
+    radial-gradient(70% 90% at 100% 100%, rgba(255, 79, 163, 0.22), transparent 60%) padding-box,
+    radial-gradient(60% 80% at 0% 0%, rgba(124, 92, 255, 0.26), transparent 60%) padding-box,
+    linear-gradient(#111018, #111018) padding-box,
+    linear-gradient(135deg, rgba(167, 139, 255, 0.75), rgba(255, 79, 163, 0.35) 50%, rgba(46, 230, 214, 0.5)) border-box;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 14px 30px -14px rgba(17, 16, 24, 0.6);
+}
+.arcade-card:hover { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 18px 36px -14px rgba(17, 16, 24, 0.7); }
+.arcade-title { font-size: 26px; font-weight: 800; font-style: normal; background: linear-gradient(90deg, #f4f2ff, #c9b8ff 60%, #ff9acb); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.arcade-sub { color: rgba(255, 255, 255, 0.85); }
+.arcade-cta { margin-top: 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
+.arcade-card:hover .arcade-cta { color: rgba(255, 255, 255, 0.9); }
+.hero-row.two .arcade-card { padding: 22px 20px; }
+.arcade-mini { background: #111018; box-shadow: 0 0 0 1px rgba(167, 139, 255, 0.55); }
+
+/* Language tiles: warm stone, a hairline, and the glyph set in a serif (Mincho / Song / Myeongjo) */
+.tile { background: var(--stone); color: var(--text); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
+@media (prefers-color-scheme: dark) { .tile { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.06); } }
+.tile.glyph-ja, .tile.glyph-zh, .tile.glyph-ko, .tile.glyph-latin, .banner-glyph { font-family: var(--ff-serif); font-weight: 500; letter-spacing: 0; }
+.course-card:hover { box-shadow: var(--shadow-2); }
+
+/* Course and level banners: a plain surface instead of a pastel tint */
+.banner { background: var(--surface); box-shadow: var(--shadow-1); }
+.banner-glyph { opacity: 0.07; color: var(--text); }
+
+/* Backup: the same height and layout as the language cards */
+.course-grid .backup { align-self: stretch; height: 100%; }
+.backup summary { padding: 14px 16px 14px 14px; gap: 14px; justify-content: flex-start; color: var(--text); font-size: inherit; font-weight: inherit; height: 100%; }
+.backup summary .chevron { margin-left: auto; }
+.backup-tile svg { width: 26px; height: 26px; color: var(--text-2); }
