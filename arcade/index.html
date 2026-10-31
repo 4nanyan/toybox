@@ -242,7 +242,7 @@
   <header class="top">
     <a class="home" href="../" id="home"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span>Toybox</span></a>
     <span class="spacer"></span>
-    <button type="button" class="pill-btn" id="music-btn" aria-pressed="true"></button>
+    <button type="button" class="pill-btn" id="music-btn" aria-pressed="false"></button>
     <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true"></button>
     <button type="button" class="pill-btn" id="calm-btn" aria-pressed="false"></button>
     <select class="lang-sel" id="lang" aria-label="Language"></select>
@@ -381,6 +381,9 @@
     let T = I18N.ui[lang];
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time' }, store.get(PREFS_KEY) || {});
+    // Music always starts off: browsers need a tap before any sound anyway, so a remembered "on"
+    // only showed a button that looked on while nothing played. It stays on for this page once turned on.
+    prefs.music = false;
     if (!['time', 'all'].includes(prefs.mode)) prefs.mode = 'time';
     if (!DIFFS[prefs.diff]) prefs.diff = 'NORMAL';
     const bpmOf = t => Math.round(t.bpm * DIFFS[prefs.diff].bpm);

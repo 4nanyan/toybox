@@ -122,7 +122,8 @@ mouse wheel or arrows; a click sound per step) with each track's level (Lv.1 at 
 The player picks EASY / NORMAL / HARD / EXTREME (saved): tempo x0.8 / 1 / 1.15 / 1.3, fall time
 x1.5 / 1 / 0.8 / 0.62, PERFECT and GREAT windows 45-75% / 35-65% / 30-60% / 25-50% of the fall.
 Music: a synthesized Am-F-C-G loop at the shown BPM, soft in the lobby and a full beat in the game
-(more layers in Fever); it has its own switch next to sound effects. Game: a card falls to the
+(more layers in Fever); it has its own switch next to sound effects and starts off on every load
+(other settings are remembered). Game: a card falls to the
 line over a few beats (6 for characters, 8 for words, 14 for sentences); 4 lanes answer it. Cards
 (150 px) and lanes (76 px) have fixed heights and long text shrinks to fit, so the hit line never moves. Faster right answers score PERFECT / GREAT / GOOD; a wrong answer or a card reaching the
 line is MISS and shows the right lane. Web Audio only (kick and hi-hat on the beat, a hit that climbs
