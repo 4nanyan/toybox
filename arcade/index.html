@@ -402,6 +402,9 @@
             const master = this.ctx.createGain(); master.gain.value = 0.9;
             master.connect(comp).connect(this.ctx.destination);
             this.out = master;
+            // The music has its own path, so hits and misses never push it down through the compressor
+            this.musicOut = this.ctx.createGain(); this.musicOut.gain.value = 0.8;
+            this.musicOut.connect(this.ctx.destination);
             const len = this.ctx.sampleRate * 0.5;
             this.noiseBuf = this.ctx.createBuffer(1, len, this.ctx.sampleRate);
             const d = this.noiseBuf.getChannelData(0);
@@ -524,6 +527,11 @@
         while (this.next < ctx.currentTime + 0.12) { this.play(this.step, this.next, six); this.next += six; this.step++; }
       },
       play(i, t, six) {
+        const A = Audio, fx = A.out;
+        A.out = A.musicOut;
+        try { this.voices(i, t, six); } finally { A.out = fx; }
+      },
+      voices(i, t, six) {
         const pos = i % 16, ch = CHORDS[Math.floor(i / 16) % 4], A = Audio;
         if (this.mode === 'game') {
           if (pos % 4 === 0) A.kickAt(t, 0.5);
