@@ -1257,6 +1257,7 @@
         </span>
       </span>
       <div class="topbar-actions">
+      <button type="button" class="icon-btn sound-btn" id="cafe-btn" aria-pressed="true" aria-label="Music"></button>
       <button type="button" class="icon-btn sound-btn" id="sound" aria-pressed="true" aria-label="Sound on"></button>
       <div class="segmented" id="mode" role="tablist" data-active="explore">
         <span class="segmented-thumb" aria-hidden="true"></span>
@@ -1557,6 +1558,8 @@
       // Soft sine/triangle notes with a quick fade so nothing clicks or blares
       notes(freqs, { gap = 0.07, dur = 0.22, type = 'sine', vol = 0.07 } = {}) {
         if (!this.on) return;
+        // Study apps use an acoustic marimba / woodblock voice (shared/cafe.js) instead of electronic beeps
+        if (window.ToyboxCafe) { ToyboxCafe.marimba(freqs, gap, Math.min(0.32, vol * 3.5)); return; }
         const ctx = this.context();
         if (!ctx) return;
         const t0 = ctx.currentTime + 0.01;
@@ -2387,5 +2390,6 @@
     applyLanguage();
     render();
   </script>
+  <script src="../shared/cafe.js?v=2026-10-31.1"></script>
 </body>
 </html>
