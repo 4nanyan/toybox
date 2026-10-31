@@ -169,7 +169,7 @@
   new MutationObserver(syncButton).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncButton); else syncButton();
 
-  window.ToyboxCafe = { init, marimba, tap, toggle, isOn: () => prefs.music, state: () => (ctx ? ctx.state : 'none'), playing: () => !!timer,
+  window.ToyboxCafe = { init, marimba, tap, toggle, sync: syncButton, isOn: () => prefs.music, state: () => (ctx ? ctx.state : 'none'), playing: () => !!timer,
     // For tests: the current music volume (read-only)
     level: () => (musicGain ? musicGain.gain.value : 0) };
 })();

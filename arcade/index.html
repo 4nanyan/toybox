@@ -151,7 +151,7 @@
     .hitline { position: absolute; left: 12px; right: 12px; top: 86%; height: 4px; border-radius: 4px; background: var(--hot); box-shadow: 0 0 14px var(--hot); }
     .hitline.pulse { animation: hl 0.18s ease-out; }
     @keyframes hl { from { transform: scaleY(2.6); box-shadow: 0 0 30px var(--hot); } }
-    .note { position: absolute; z-index: 1; left: 50%; top: 0; width: min(560px, calc(100% - 32px)); transform: translate(-50%, 0); padding: 14px 18px; border-radius: 18px;
+    .note { position: absolute; z-index: 1; left: 50%; top: 0; width: min(560px, calc(100% - 32px)); height: 150px; overflow: hidden; display: flex; flex-direction: column; justify-content: center; transform: translate(-50%, 0); padding: 10px 16px; border-radius: 18px;
       background: linear-gradient(180deg, #262340, #1c1a2c); box-shadow: inset 0 0 0 2px rgba(var(--neon-rgb), 0.8), 0 10px 30px rgba(0,0,0,0.4); text-align: center; will-change: transform; }
     .note-label { display: block; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--cyan); text-transform: uppercase; }
     .note-main { display: block; font-weight: 800; font-size: clamp(22px, 6vw, 34px); line-height: 1.3; word-break: break-word; }
@@ -181,7 +181,7 @@
     .fever-tag { position: absolute; top: 12px; left: 16px; font-weight: 900; font-style: italic; letter-spacing: 0.1em; color: var(--gold); opacity: 0; pointer-events: none; }
     .lanes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 12px 0; max-width: 760px; width: 100%; margin: 0 auto; }
     @media (min-width: 700px) { .lanes { grid-template-columns: repeat(4, 1fr); } }
-    .lane { position: relative; min-height: 76px; padding: 10px 12px 10px 30px; border-radius: 18px; background: var(--panel); box-shadow: inset 0 0 0 1.5px var(--line), 0 4px 0 #09080f;
+    .lane { position: relative; height: 76px; overflow: hidden; padding: 10px 12px 10px 30px; border-radius: 18px; background: var(--panel); box-shadow: inset 0 0 0 1.5px var(--line), 0 4px 0 #09080f;
       font-weight: 800; font-size: 17px; line-height: 1.25; text-align: center; word-break: break-word; transition: transform 0.06s; display: flex; align-items: center; justify-content: center; }
     .lane:active, .lane.down { transform: translateY(3px); box-shadow: inset 0 0 0 1.5px var(--neon), 0 1px 0 #09080f; }
     .lane .key { position: absolute; left: 10px; top: 8px; font-size: 11px; color: var(--text-2); font-weight: 900; }
@@ -280,7 +280,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-10-31.8"></script>
+  <script src="i18n.js?v=2026-10-31.9"></script>
   <script>
   (() => {
     'use strict';
@@ -896,7 +896,15 @@
       $('notes').appendChild(el);
       G.note = { q, el, born: now, done: false };
       document.querySelectorAll('.zone').forEach(z => { z.hidden = false; });
-      $('lanes').innerHTML = q.opts.map((o, i) => `<button type="button" class="lane ${q.laneCls}" data-lane="${i}" ${q.optLang ? `lang="${q.optLang}"` : ''}><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span>${esc(o)}</button>`).join('');
+      $('lanes').innerHTML = q.opts.map((o, i) => `<button type="button" class="lane ${q.laneCls}" data-lane="${i}" ${q.optLang ? `lang="${q.optLang}"` : ''}><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span><span class="lane-text">${esc(o)}</span></button>`).join('');
+      // Long text shrinks instead of growing the card or the buttons, so the stage and the hit line stay put
+      fit(el.querySelector('.note-main'), () => el.scrollHeight <= el.clientHeight + 1, 14);
+      document.querySelectorAll('.lane').forEach(b => fit(b, () => b.scrollHeight <= b.clientHeight + 1, 11));
+    }
+    function fit(node, fits, min) {
+      if (!node) return;
+      let size = parseFloat(getComputedStyle(node).fontSize);
+      while (!fits() && size > min) { size -= 1; node.style.fontSize = size + 'px'; }
     }
     function loop(now) {
       if (!G || G.over) return;
@@ -1090,13 +1098,13 @@
       lobbyMusic();
     }
 
-    // Lane keys by physical position: number row, numpad, QWER, DFJK and arrows (left, down, up, right)
+    // Lane keys by physical position: number row, numpad, QWER and arrows (left, up, down, right)
     const LANE_CODES = {
       Digit1: 0, Digit2: 1, Digit3: 2, Digit4: 3, Numpad1: 0, Numpad2: 1, Numpad3: 2, Numpad4: 3,
-      KeyQ: 0, KeyW: 1, KeyE: 2, KeyR: 3, KeyD: 0, KeyF: 1, KeyJ: 2, KeyK: 3,
-      ArrowLeft: 0, ArrowDown: 1, ArrowUp: 2, ArrowRight: 3
+      KeyQ: 0, KeyW: 1, KeyE: 2, KeyR: 3,
+      ArrowLeft: 0, ArrowUp: 1, ArrowDown: 2, ArrowRight: 3
     };
-    const KEY_HINT = ['Q D ←', 'W F ↓', 'E J ↑', 'R K →'];
+    const KEY_HINT = ['Q ←', 'W ↑', 'E ↓', 'R →'];
 
     // ---------- Events ----------
     document.addEventListener('click', e => {
