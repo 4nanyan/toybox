@@ -15,6 +15,8 @@
       tagline: 'Small things to play with and use.',
       learn: 'Learn a language',
       ready: (r, t) => `${r} of ${t} steps ready`,
+      readyShort: (r, t) => `${r}/${t} steps`,
+      items: n => `${n} items`,
       mastered: (d, t) => `${d}/${t} mastered`,
       notStarted: 'Not started',
       done: 'Done',
@@ -51,6 +53,8 @@
       tagline: 'De petites choses pour jouer et s\'en servir.',
       learn: 'Apprendre une langue',
       ready: (r, t) => `${r} étape${r > 1 ? 's' : ''} sur ${t} disponible${r > 1 ? 's' : ''}`,
+      readyShort: (r, t) => `${r}/${t} étapes`,
+      items: n => `${n} éléments`,
       mastered: (d, t) => `${d}/${t} maîtrisés`,
       notStarted: 'Pas encore commencé',
       done: 'Terminé',
@@ -87,6 +91,8 @@
       tagline: '好玩又好用的小东西。',
       learn: '学语言',
       ready: (r, t) => `${t} 个阶段中已开放 ${r} 个`,
+      readyShort: (r, t) => `${r}/${t} 个阶段`,
+      items: n => `${n} 项`,
       mastered: (d, t) => `已掌握 ${d}/${t}`,
       notStarted: '尚未开始',
       done: '已完成',
@@ -123,6 +129,8 @@
       tagline: '遊んだり使ったりできる小さなもの。',
       learn: '言語を学ぶ',
       ready: (r, t) => `${t}ステップ中 ${r}つ公開中`,
+      readyShort: (r, t) => `${r}/${t}ステップ`,
+      items: n => `${n}項目`,
       mastered: (d, t) => `${d}/${t} 覚えた`,
       notStarted: '未開始',
       done: '完了',
@@ -159,6 +167,8 @@
       tagline: '가지고 놀고 쓰는 작은 것들.',
       learn: '언어 배우기',
       ready: (r, t) => `${t}단계 중 ${r}단계 공개`,
+      readyShort: (r, t) => `${r}/${t}단계`,
+      items: n => `${n}개`,
       mastered: (d, t) => `${d}/${t} 외움`,
       notStarted: '시작 전',
       done: '완료',
@@ -780,12 +790,12 @@
           <h1>Toybox</h1>
           <p class="tagline">${T.tagline}</p>
         </section>
+        ${(cont => `<div class="hero-row ${cont ? 'two' : ''}">${cont}
         <a class="arcade-card" href="${root}arcade/">
           <span class="arcade-title">${T.arcade}</span>
           <span class="arcade-sub">${T.arcadeSub}</span>
           <span class="arcade-play" aria-hidden="true">▶</span>
-        </a>
-        ${continueCard()}
+        </a></div>`)(continueCard())}
         <h2 class="section-title">${T.learn}</h2>
         <div class="course-grid">
           ${COURSES.map(c => {
@@ -796,12 +806,10 @@
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-steps">${stepDots(c)}<span>${T.ready(st.live.length, c.steps.length)}</span></span>
+                  <span class="course-card-bar"><span class="meter"><span class="meter-fill" style="width:${pct(st.done, st.total)}%"></span></span><span class="course-card-meta">${T.readyShort(st.live.length, c.steps.length)} · ${pct(st.done, st.total)}%</span></span>
                 </span>
-                ${ring(pct(st.done, st.total))}
               </a>`;
           }).join('')}
-        </div>
         <details class="backup" ${backupMessage || backupOpen ? 'open' : ''}>
           <summary>${T.backup}${ICON_CHEVRON}</summary>
           <div class="backup-body">
@@ -822,6 +830,7 @@
             <p class="backup-msg" role="status">${backupMessage}</p>
           </div>
         </details>
+        </div>
         <footer class="more">${T.more}</footer>
       </main>`;
   }
@@ -833,6 +842,7 @@
     const state = !step.href ? 'soon' : finished ? 'done' : 'live';
     const status = !step.href ? `<span class="pill">${T.soon}</span>`
       : finished ? `<span class="pill go">${T.done}</span>`
+      : !p.done ? `<span class="pill go">${T.start}</span>`
       : `<span class="step-pct">${pct(p.done, p.total)}%</span>`;
     const body = `
       <span class="step-text">
@@ -894,9 +904,9 @@
           <a class="step-row" href="${root}${part.href}">
             <span class="step-text">
               <span class="step-name">${single ? T.kinds[part.kind] : T.part(part.n)}</span>
-              <span class="step-desc">${T.mastered(pp.done, pp.total)}</span>
+              <span class="step-desc">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
             </span>
-            ${finished ? `<span class="pill go">${T.done}</span>` : `<span class="step-pct">${pct(pp.done, pp.total)}%</span>`}
+            ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${pct(pp.done, pp.total)}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
           </a>
         </li>`;
