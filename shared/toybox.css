@@ -744,3 +744,15 @@ a.step-row:hover .chevron { color: var(--text); }
 .backup summary { padding: 14px 16px 14px 14px; gap: 14px; justify-content: flex-start; color: var(--text); font-size: inherit; font-weight: inherit; height: 100%; }
 .backup summary .chevron { margin-left: auto; }
 .backup-tile svg { width: 26px; height: 26px; color: var(--text-2); }
+
+/* Detail fixes: per-script serif glyphs, wrapping, the arcade button, and the backup card when open */
+.tile.glyph-ja { font-family: 'Hiragino Mincho ProN', 'Hiragino Mincho Pro', 'YuMincho', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', serif; }
+.tile.glyph-zh { font-family: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', serif; }
+.tile.glyph-ko { font-family: 'AppleMyungjo', 'Nanum Myeongjo', 'NanumMyeongjo', 'Batang', 'Noto Serif KR', 'Noto Serif CJK KR', 'Source Han Serif K', serif; }
+.course-card-sub, .course-card-meta, .step-desc, .arcade-sub { word-break: keep-all; overflow-wrap: anywhere; }
+.arcade-cta { justify-self: start; display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.9); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); letter-spacing: 0.06em; }
+.arcade-card:hover .arcade-cta { background: rgba(255, 255, 255, 0.16); color: #fff; }
+/* Closed, the backup card matches its neighbours' height; open, it grows to fit its contents */
+.backup summary { height: auto; }
+.course-grid .backup:not([open]) summary { height: 100%; }
+.course-grid .backup[open] { height: auto; }
