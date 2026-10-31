@@ -8,7 +8,7 @@ window.I18N = {
   ],
   ui: {
     en: {
-      kinds: { words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang' },
+      kinds: { words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', talk: 'Conversation' },
       toneNames: ['Neutral tone · light and short', '1st tone · high and level', '2nd tone · rising', '3rd tone · low, dipping', '4th tone · falling'],
       qTone: 'Which tone do you hear?',
       qToneName: 'Which tone is this?',
@@ -24,6 +24,10 @@ window.I18N = {
       qListen: 'Which one do you hear?',
       qBlank: 'Fill in the blank',
       qOrder: 'Put the words in order',
+      qReply: 'Choose the best reply',
+      qOrderReply: 'Put the reply in order',
+      qMeaningLine: 'What does it mean?',
+      qListenLine: 'Which sentence do you hear?',
       check: 'Check',
       clear: 'Clear',
       qComplete: 'Which character completes the word?',
@@ -58,7 +62,7 @@ window.I18N = {
       loadFailed: 'Could not load this part. Check the connection and try again.'
     },
     fr: {
-      kinds: { words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot' },
+      kinds: { words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', talk: 'Conversation' },
       toneNames: ['Ton neutre · léger et bref', '1er ton · haut et plat', '2e ton · montant', '3e ton · bas, qui plonge', '4e ton · descendant'],
       qTone: 'Quel ton entendez-vous ?',
       qToneName: 'Quel est ce ton ?',
@@ -74,6 +78,10 @@ window.I18N = {
       qListen: 'Lequel entendez-vous ?',
       qBlank: 'Complétez la phrase',
       qOrder: 'Remettez les mots dans l\'ordre',
+      qReply: 'Choisissez la meilleure réponse',
+      qOrderReply: 'Remettez la réponse dans l\'ordre',
+      qMeaningLine: 'Que signifie cette phrase ?',
+      qListenLine: 'Quelle phrase entendez-vous ?',
       check: 'Vérifier',
       clear: 'Effacer',
       qComplete: 'Quel caractère complète le mot ?',
@@ -108,7 +116,7 @@ window.I18N = {
       loadFailed: 'Impossible de charger cette partie. Vérifiez la connexion et réessayez.'
     },
     ja: {
-      kinds: { words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', idioms: '成語', phrases: 'ことわざと口語' },
+      kinds: { words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', idioms: '成語', phrases: 'ことわざと口語', talk: '場面別会話' },
       toneNames: ['軽声 · 軽く短く', '第1声 · 高く平ら', '第2声 · 上がる', '第3声 · 低く抑える', '第4声 · 下がる'],
       qTone: '聞こえた声調はどれ？',
       qToneName: 'この声調はどれ？',
@@ -124,6 +132,10 @@ window.I18N = {
       qListen: '聞こえたのはどれ？',
       qBlank: '空欄に入るのはどれ？',
       qOrder: '語を正しい順に並べよう',
+      qReply: 'ふさわしい返事はどれ？',
+      qOrderReply: '返事を正しい順に並べよう',
+      qMeaningLine: '意味はどれ？',
+      qListenLine: '聞こえた文はどれ？',
       check: '答え合わせ',
       clear: 'やり直す',
       qComplete: '単語を完成させる漢字はどれ？',
@@ -158,7 +170,7 @@ window.I18N = {
       loadFailed: 'このパートを読み込めませんでした。接続を確認してもう一度お試しください。'
     },
     ko: {
-      kinds: { words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', idioms: '성어', phrases: '속담과 구어' },
+      kinds: { words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', idioms: '성어', phrases: '속담과 구어', talk: '상황 회화' },
       toneNames: ['경성 · 가볍고 짧게', '1성 · 높고 평평하게', '2성 · 올라가게', '3성 · 낮게 눌러서', '4성 · 뚝 떨어지게'],
       qTone: '들리는 성조는?',
       qToneName: '이 성조는?',
@@ -174,6 +186,10 @@ window.I18N = {
       qListen: '들리는 단어는?',
       qBlank: '빈칸에 들어갈 말은?',
       qOrder: '단어를 순서대로 놓으세요',
+      qReply: '알맞은 대답은?',
+      qOrderReply: '대답을 순서대로 놓으세요',
+      qMeaningLine: '무슨 뜻일까요?',
+      qListenLine: '들리는 문장은?',
       check: '확인',
       clear: '지우기',
       qComplete: '단어를 완성하는 한자는?',

@@ -1262,7 +1262,7 @@
         <div class="set-row">
           <span id="auto-label">Auto next</span>
           <label class="switch">
-            <input type="checkbox" id="auto-switch" checked aria-labelledby="auto-label">
+            <input type="checkbox" id="auto-switch" aria-labelledby="auto-label">
             <span class="switch-track"></span>
           </label>
         </div>
@@ -1508,7 +1508,7 @@
 
     function persist() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ mastered: [...mastered], sound: Sound.on, script: state.script, auto: state.auto }));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ mastered: [...mastered], sound: Sound.on, script: state.script, autoNext: state.auto }));
       } catch (e) {}
     }
 
@@ -1603,7 +1603,9 @@
 
     /* ---------- State ---------- */
     const state = {
-      auto: saved.auto !== false, // right answers move on by themselves
+      // Right answers move on by themselves only when turned on (off by default; the older 'auto' field
+      // was saved for everyone, so it is ignored)
+      auto: saved.autoNext === true,
       mode: 'explore',
       category: 'vowels',
       showRomaji: true,
