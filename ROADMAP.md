@@ -96,8 +96,12 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Keys follow the physical position (`event.code`), so AZERTY and QWERTZ work: number keys in all study
   apps (1-4 choices, 1-9/0 word chips, Backspace takes the last chip back); in the arcade 1-4, numpad,
   QWER and arrows (left, up, down, right). Word order checks itself when the last chip is placed.
-- Design: tactile cards via `--shadow-1` (1px edge, top highlight, bottom bevel) and `--shadow-press`;
-  dark mode is warm espresso, separate from the arcade's neon. Steps not started show a Start badge.
+- Design (editorial, see the "Editorial refresh" block at the end of `shared/toybox.css`): layered
+  surfaces via `--shadow-1` / `--shadow-2` / `--shadow-press` (hairline ring, two soft drops, top
+  highlight); warm espresso dark mode; language tiles in warm stone with serif glyphs (`--ff-serif`);
+  course colours only in progress bars and a deep, desaturated Continue card; the arcade card is matte
+  onyx with corner aurora and a hairline gradient border; headlines at -0.025em, tabular numbers.
+  Nothing started shows "N steps · Start →" or a Start badge, never 0%.
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
