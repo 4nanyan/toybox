@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-10-31.18">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-10-31.19">
   <style>
     :root {
       --c: #0f8b6c;
@@ -78,6 +78,13 @@
 
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
     .grid.wide { grid-template-columns: 1fr; }
+    /* Laptops and wider: the word list spreads out; practice stays a focused column */
+    @media (min-width: 1024px) {
+      .page[data-mode="list"] { max-width: 1120px; padding: 20px 32px 72px; }
+      .page[data-mode="list"] .tabs, .page[data-mode="practice"] .tabs { max-width: 480px; margin-left: auto; margin-right: auto; }
+      .grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+      .grid.wide { grid-template-columns: 1fr 1fr; }
+    }
     .card {
       position: relative; text-align: left; padding: 14px; border-radius: 16px;
       background: var(--surface); box-shadow: var(--shadow-1); display: grid; gap: 4px; align-content: start;
@@ -726,6 +733,7 @@
       document.body.classList.toggle('hide-py', !prefs.pinyin);
       if (!D) return;
       if (state.mode === 'practice' && !qz.review && !qz.current && mastered.size < items.length) pickQuestion();
+      page.dataset.mode = state.mode;
       page.innerHTML = `
         <div class="tabs" role="tablist">
           <button type="button" role="tab" data-mode="list" aria-selected="${state.mode === 'list'}">${esc(T.list)}</button>
