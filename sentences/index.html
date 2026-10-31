@@ -166,6 +166,19 @@
     .tiles { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; min-height: 44px; }
     .wtile { padding: 9px 13px; border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-1); font-size: 16px; font-weight: 600; }
     .wtile.on { background: var(--c-soft); color: var(--c); box-shadow: none; }
+    .wtile .num { display: inline-block; min-width: 1.2em; margin-right: 6px; font-size: 11px; font-weight: 800; color: var(--text-2); vertical-align: 1px; }
+    .wtile.pop { animation: chipIn 0.22s cubic-bezier(.2,1.5,.4,1); }
+    @keyframes chipIn { from { transform: translateY(14px) scale(0.85); opacity: 0.4; } }
+    .slot { display: inline-block; width: 46px; height: 34px; border-radius: 10px; border: 2px dashed var(--line-strong); opacity: 0.7; }
+    .pips .just { animation: pipFlash 0.6s ease-out; }
+    @keyframes pipFlash { 0% { transform: scale(1.9); box-shadow: 0 0 0 6px rgba(31, 138, 91, 0.25); } 100% { transform: scale(1.15); box-shadow: 0 0 0 0 rgba(31, 138, 91, 0); } }
+    @media (min-width: 900px) {
+      .q-card { padding: 18px 22px; }
+      .q-mean { font-size: 26px; }
+      .q-target { font-size: 28px; }
+      .wtile { font-size: 18px; padding: 10px 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .wtile.pop, .pips .just { animation: none; } }
     .typed { width: 100%; font: inherit; font-size: 18px; padding: 14px; border-radius: 14px; border: 0; background: var(--surface); color: var(--text); box-shadow: inset 0 0 0 2px var(--line); }
     .typed:focus { outline: none; box-shadow: inset 0 0 0 2px var(--c); }
     .typed.is-right { box-shadow: inset 0 0 0 2px var(--good); }
@@ -418,7 +431,7 @@
       }
       qz.current = it;
       qz.type = typeFor(it, stage);
-      qz.answered = false; qz.ok = null; qz.chosen = null; qz.result = null; qz.typed = ''; qz.built = [];
+      qz.answered = false; qz.ok = null; qz.chosen = null; qz.result = null; qz.typed = ''; qz.built = []; qz.popped = false; qz.pipFrom = -1;
       if (qz.type === 'pick' || qz.type === 'listen') qz.options = shuffle([it.text, ...pickOthers(it, x => x.text)]);
       if (qz.type === 'cloze') qz.options = shuffle([it.chunk, ...pickOthers(it, x => x.chunk)]);
       if (qz.type === 'order') {
@@ -433,6 +446,7 @@
 
     function finish(ok) {
       const it = qz.current;
+      qz.popped = false;
       qz.answered = true; qz.ok = ok;
       if (qz.review) {
         if (ok) qz.review.score++; else qz.review.missed.add(it.key);
@@ -442,6 +456,7 @@
         markRecent();
         if (ok) {
           qz.right++;
+          qz.pipFrom = stageOf(it);
           qz.stage[it.key] = stageOf(it) + (qz.type === 'type' && stageOf(it) === 2 ? 2 : 1);
           if (qz.stage[it.key] >= STEPS) {
             mastered.add(it.key); persist();
@@ -472,6 +487,19 @@
       qz.chosen = i;
       const ans = qz.type === 'cloze' ? qz.current.chunk : qz.current.text;
       finish(qz.options[i] === ans);
+    }
+    const leftTiles = () => qz.tiles.map((_, i) => i).filter(i => !qz.built.includes(i));
+    // Placing the last chip checks the sentence at once
+    function place(i) {
+      if (qz.answered || qz.type !== 'order' || qz.built.includes(i)) return;
+      qz.built.push(i); qz.popped = true;
+      if (window.ToyboxCafe) ToyboxCafe.tap(qz.built.length);
+      if (qz.built.length === qz.tiles.length) checkOrder(); else render();
+    }
+    function unplace(i) {
+      if (qz.answered) return;
+      qz.built = qz.built.filter(x => x !== i); qz.popped = false;
+      render();
     }
     function checkOrder() {
       if (qz.answered || qz.type !== 'order') return;
@@ -523,7 +551,8 @@
     function pipsHtml(it) {
       if (qz.review) return '';
       const have = mastered.has(it.key) ? STEPS : Math.min(stageOf(it), STEPS);
-      const dots = Array.from({ length: STEPS }, (_, i) => `<span class="${i < have ? 'on' : ''}"></span>`).join('');
+      const flash = qz.answered && qz.ok && qz.current === it ? qz.pipFrom : -1;
+      const dots = Array.from({ length: STEPS }, (_, i) => `<span class="${i < have ? 'on' : ''} ${i >= flash && i < have && flash >= 0 ? 'just' : ''}"></span>`).join('');
       return `<span class="pips" role="img" aria-label="${esc(T.steps(Math.min(have + 1, STEPS), STEPS))}">${dots}</span>`;
     }
     function promptHtml(it) {
@@ -549,11 +578,14 @@
     function answerHtml(it) {
       const ans = qz.type === 'cloze' ? it.chunk : it.text;
       if (qz.type === 'order') {
-        const built = qz.built.map(b => `<button type="button" class="wtile on" data-unbuild="${b}" ${qz.answered ? 'disabled' : ''}>${esc(qz.tiles[b].t)}</button>`).join('');
-        const left = qz.tiles.map((x, i) => qz.built.includes(i) ? '' : `<button type="button" class="wtile" data-build="${i}" ${qz.answered ? 'disabled' : ''}>${esc(x.t)}</button>`).join('');
-        return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="${taught}">${built || '&nbsp;'}<span class="end">${esc(endPunct(it.raw))}</span></div>
+        // Placed chips (tap one to take it back), then a dashed slot for each word still to place
+        const built = qz.built.map((b, k) => `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${qz.answered ? 'disabled' : ''}>${esc(qz.tiles[b].t)}</button>`).join('');
+        const slots = qz.answered ? '' : '<span class="slot" aria-hidden="true"></span>'.repeat(qz.tiles.length - qz.built.length);
+        // Chips still to place carry a number key (1-9, then 0)
+        const left = leftTiles().map((i, k) => `<button type="button" class="wtile" data-build="${i}" ${qz.answered ? 'disabled' : ''}>${k < 10 ? `<span class="num">${(k + 1) % 10}</span>` : ''}${esc(qz.tiles[i].t)}</button>`).join('');
+        return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="${taught}">${built}${slots}<span class="end">${esc(endPunct(it.raw))}</span></div>
           <div class="tiles" lang="${taught}">${left}</div>
-          ${qz.answered ? '' : `<div class="actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button><button type="button" class="btn-solid" id="check" ${qz.built.length === qz.tiles.length ? '' : 'disabled'}>${esc(T.check)}</button></div>`}`;
+          ${qz.answered || !qz.built.length ? '' : `<div class="actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
       }
       if (qz.type === 'type') {
         return `<input type="text" id="typed" class="typed ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="${taught}" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="${esc(T.typeHere)}" value="${esc(qz.typed)}" ${qz.answered ? 'disabled' : ''}>
@@ -630,7 +662,7 @@
       const title = D ? `${T.levels[D.id]} · ${T.kinds[kind] || kind}` : T.course[taught];
       $('title').textContent = title;
       document.title = D ? `${title} · ${T.course[taught]} · Toybox` : `${title} · Toybox`;
-      $('subtitle').textContent = D ? T.mastered(mastered.size, items.length) : '';
+      $('subtitle').textContent = '';
       $('back').setAttribute('aria-label', T.back);
       $('back').href = D ? levelHref() : `../${C.dir}/`;
       $('settings-btn').setAttribute('aria-label', T.settings);
@@ -652,9 +684,9 @@
       const opt = e.target.closest('[data-opt]');
       if (opt) { choose(Number(opt.dataset.opt)); return; }
       const b = e.target.closest('[data-build]');
-      if (b && !qz.answered) { qz.built.push(Number(b.dataset.build)); render(); return; }
+      if (b) { place(Number(b.dataset.build)); return; }
       const u = e.target.closest('[data-unbuild]');
-      if (u && !qz.answered) { qz.built = qz.built.filter(x => x !== Number(u.dataset.unbuild)); render(); return; }
+      if (u) { unplace(Number(u.dataset.unbuild)); return; }
       if (e.target.closest('#clear')) { qz.built = []; render(); return; }
       if (e.target.closest('#check')) { qz.type === 'order' ? checkOrder() : checkType(false); return; }
       if (e.target.closest('#giveup')) { checkType(true); return; }
@@ -669,8 +701,12 @@
       const inTyped = e.target && e.target.id === 'typed';
       if (inTyped) { if (e.key === 'Enter') { checkType(false); e.preventDefault(); } return; }
       if (e.target.closest && e.target.closest('select, input')) return;
-      if (/^[1-4]$/.test(e.key) && !qz.answered) { choose(Number(e.key) - 1); e.preventDefault(); }
-      else if (e.key === 'Enter' && !qz.answered && qz.type === 'order' && qz.built.length === qz.tiles.length) { checkOrder(); e.preventDefault(); }
+      // Number keys by physical position (e.code), so AZERTY keyboards work without Shift
+      const num = /^(Digit|Numpad)(\d)$/.exec(e.code);
+      const n = num ? Number(num[2]) : -1;
+      if (n >= 0 && !qz.answered && qz.type === 'order') { const i = leftTiles()[n === 0 ? 9 : n - 1]; if (i !== undefined) place(i); e.preventDefault(); }
+      else if (e.key === 'Backspace' && !qz.answered && qz.type === 'order' && qz.built.length) { unplace(qz.built[qz.built.length - 1]); e.preventDefault(); }
+      else if (n >= 1 && n <= 4 && !qz.answered) { choose(n - 1); e.preventDefault(); }
       else if ((e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') && qz.answered) {
         if (document.activeElement && document.activeElement.id === 'next' && e.key !== 'ArrowRight') return;
         next(); e.preventDefault();

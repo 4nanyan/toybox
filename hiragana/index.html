@@ -2372,8 +2372,11 @@
       const qz = state.quiz;
       if (e.key === 'Enter' && document.activeElement?.tagName === 'BUTTON') return;
       if (!qz.current) return;
-      if (!qz.isAnswered && e.key >= '1' && e.key <= '4') {
-        const opt = qz.options[Number(e.key) - 1];
+      // Number keys by physical position (e.code), so AZERTY keyboards work without Shift
+      const num = /^(Digit|Numpad)([1-4])$/.exec(e.code);
+      if (!qz.isAnswered && num) {
+        e.preventDefault();
+        const opt = qz.options[Number(num[2]) - 1];
         if (opt) answer(opt.kana);
       } else if (qz.isAnswered && e.key === 'Enter') {
         advance();
