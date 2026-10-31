@@ -130,8 +130,24 @@
     .timebar span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); transform-origin: left; }
     .hud-time { font-weight: 900; font-variant-numeric: tabular-nums; min-width: 34px; text-align: right; }
     .stage { position: relative; overflow: hidden; max-width: 760px; width: 100%; margin: 0 auto; }
-    .lanes-bg { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); pointer-events: none; opacity: 0.5; }
-    .lanes-bg i { border-left: 1px solid rgba(255,255,255,0.05); }
+    .lanes-bg { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); pointer-events: none; }
+    .lanes-bg i { border-left: 1px solid rgba(255,255,255,0.07); background: linear-gradient(180deg, transparent 40%, rgba(var(--neon-rgb), 0.05)); }
+    .lanes-bg i:first-child { border-left: 0; }
+    /* Speed zones: where the bottom of the card is while an answer still scores PERFECT / GREAT / GOOD */
+    .zone { position: absolute; left: 0; right: 0; pointer-events: none; border-bottom: 1px dashed; font-size: 10px; font-weight: 900; letter-spacing: 0.12em; text-align: right; padding-right: 8px; display: flex; align-items: flex-end; justify-content: flex-end; }
+    .zone.zp { top: 0; height: var(--zp, 0); background: linear-gradient(180deg, transparent, rgba(255, 210, 63, 0.07)); border-color: rgba(255, 210, 63, 0.35); color: rgba(255, 210, 63, 0.7); }
+    .zone.zg { top: var(--zp, 0); height: calc(var(--zg, 0) - var(--zp, 0)); background: linear-gradient(180deg, transparent, rgba(46, 230, 214, 0.06)); border-color: rgba(46, 230, 214, 0.3); color: rgba(46, 230, 214, 0.65); }
+    .zone.zo { top: var(--zg, 0); height: calc(var(--zl, 0) - var(--zg, 0)); border: 0; color: rgba(139, 227, 107, 0.6); }
+    .zone[hidden] { display: none; }
+    /* Key beam: a neon column rising from the hit line in the lane that was pressed */
+    .beam { position: absolute; width: 25%; pointer-events: none; z-index: 1; transform-origin: bottom; animation: beam 0.32s ease-out forwards;
+      background: linear-gradient(0deg, rgba(var(--neon-rgb), 0.7), rgba(255, 79, 163, 0.25) 55%, transparent); }
+    .beam.ok { background: linear-gradient(0deg, rgba(46, 230, 214, 0.75), rgba(46, 230, 214, 0.18) 60%, transparent); }
+    .beam.bad { background: linear-gradient(0deg, rgba(255, 93, 93, 0.6), transparent 60%); }
+    @keyframes beam { from { transform: scaleY(0.15); opacity: 1; } to { transform: scaleY(1); opacity: 0; } }
+    .calm .beam { animation: fadeJudge 0.3s forwards; }
+    .lane .key i { font-style: normal; font-weight: 700; opacity: 0.7; margin-left: 4px; display: none; }
+    @media (hover: hover) and (pointer: fine) { .lane .key i { display: inline; } }
     .hitline { position: absolute; left: 12px; right: 12px; top: 86%; height: 4px; border-radius: 4px; background: var(--hot); box-shadow: 0 0 14px var(--hot); }
     .hitline.pulse { animation: hl 0.18s ease-out; }
     @keyframes hl { from { transform: scaleY(2.6); box-shadow: 0 0 30px var(--hot); } }
@@ -249,6 +265,7 @@
     </div>
     <div class="stage" id="stage">
       <div class="lanes-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="zone zp" aria-hidden="true" hidden>PERFECT</div><div class="zone zg" aria-hidden="true" hidden>GREAT</div><div class="zone zo" aria-hidden="true" hidden>GOOD</div>
       <span class="fever-tag" aria-hidden="true">FEVER</span>
       <div class="combo" id="combo" aria-hidden="true"></div>
       <div class="hitline" id="hitline" aria-hidden="true"></div>
@@ -263,7 +280,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-10-31.7"></script>
+  <script src="i18n.js?v=2026-10-31.8"></script>
   <script>
   (() => {
     'use strict';
@@ -745,10 +762,11 @@
       const c = COURSES[view.course];
       const t = c.tracks[view.track];
       const songs = songsOf(c, t);
-      if (view.open && !songs) view.open = false;
+      // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
+      const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
       $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
-      if (!view.open) {
+      if (!showSongs) {
         // Packs: each main part of a course
         $('wheel').innerHTML = c.tracks.map((x, i) => {
           const sg = songsOf(c, x);
@@ -800,7 +818,7 @@
     }
     function moveTrack(d) {
       const c = COURSES[view.course];
-      if (view.open) {
+      if (view.open && songsOf(c, c.tracks[view.track])) {
         const n = songsOf(c, c.tracks[view.track]).length, was = view.song;
         view.song = Math.max(0, Math.min(n - 1, view.song + d));
         if (view.song === was) return;
@@ -849,6 +867,7 @@
       $('game').classList.remove('fever', 'fever2');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
+      document.querySelectorAll('.zone').forEach(z => { z.hidden = true; });
       renderCombo(); renderScore();
       $('time').textContent = G.mode !== 'time' ? `0/${deck.total}` : '60';
       $('timefill').style.transform = 'scaleX(1)';
@@ -876,7 +895,8 @@
       el.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
       $('notes').appendChild(el);
       G.note = { q, el, born: now, done: false };
-      $('lanes').innerHTML = q.opts.map((o, i) => `<button type="button" class="lane ${q.laneCls}" data-lane="${i}" ${q.optLang ? `lang="${q.optLang}"` : ''}><span class="key">${i + 1}</span>${esc(o)}</button>`).join('');
+      document.querySelectorAll('.zone').forEach(z => { z.hidden = false; });
+      $('lanes').innerHTML = q.opts.map((o, i) => `<button type="button" class="lane ${q.laneCls}" data-lane="${i}" ${q.optLang ? `lang="${q.optLang}"` : ''}><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span>${esc(o)}</button>`).join('');
     }
     function loop(now) {
       if (!G || G.over) return;
@@ -901,8 +921,11 @@
       }
       if (G.note && !G.note.done) {
         const f = (now - G.note.born) / G.fallMs;
-        const line = lineY() - G.note.el.offsetHeight;
+        const h = G.note.el.offsetHeight, line = lineY() - h;
         const y = Math.max(0, line) * Math.min(f, 1);
+        // Zones follow the card's bottom edge: PERFECT until win[0] of the fall, GREAT until win[1]
+        const st = $('stage').style;
+        st.setProperty('--zp', `${h + line * G.win[0]}px`); st.setProperty('--zg', `${h + line * G.win[1]}px`); st.setProperty('--zl', `${lineY()}px`);
         G.note.el.style.transform = `translate(-50%, ${y}px)`;
         G.note.el.style.setProperty('--y', `${y}px`);
         if (f >= 1) judge(null);
@@ -922,6 +945,7 @@
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       const lanes = [...document.querySelectorAll('.lane')];
       lanes.forEach(b => { b.disabled = true; });
+      if (lane !== null) beam(lane, ok);
       const rightIdx = n.q.opts.indexOf(n.q.right);
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
@@ -975,6 +999,14 @@
       j.className = 'judge'; void j.offsetWidth;
       j.innerHTML = g === 'MISS' ? `MISS<span class="judge-ans">${esc(T.answer)}: ${esc(G.note ? G.note.q.right : '')}</span>` : g + '!';
       j.className = `judge show ${g}`;
+    }
+    function beam(lane, ok) {
+      if (prefs.calm) return;
+      const b = document.createElement('div');
+      b.className = 'beam ' + (ok ? 'ok' : 'bad');
+      b.style.left = `${lane * 25}%`; b.style.top = '0'; b.style.height = `${lineY()}px`;
+      $('stage').appendChild(b);
+      setTimeout(() => b.remove(), 360);
     }
     function sparks(btn) {
       if (prefs.calm) return;
@@ -1058,6 +1090,14 @@
       lobbyMusic();
     }
 
+    // Lane keys by physical position: number row, numpad, QWER, DFJK and arrows (left, down, up, right)
+    const LANE_CODES = {
+      Digit1: 0, Digit2: 1, Digit3: 2, Digit4: 3, Numpad1: 0, Numpad2: 1, Numpad3: 2, Numpad4: 3,
+      KeyQ: 0, KeyW: 1, KeyE: 2, KeyR: 3, KeyD: 0, KeyF: 1, KeyJ: 2, KeyK: 3,
+      ArrowLeft: 0, ArrowDown: 1, ArrowUp: 2, ArrowRight: 3
+    };
+    const KEY_HINT = ['Q D ←', 'W F ↓', 'E J ↑', 'R K →'];
+
     // ---------- Events ----------
     document.addEventListener('click', e => {
       const tab = e.target.closest('[data-course]');
@@ -1092,16 +1132,19 @@
       Audio.init();
       if (b && G && !G.over && G.note && !G.note.done) { e.preventDefault(); judge(Number(b.dataset.lane)); }
     });
-    const KEYS = { '1': 0, '2': 1, '3': 2, '4': 3, d: 0, f: 1, j: 2, k: 3 };
     document.addEventListener('keydown', e => {
       if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest('select'))) return;
       const k = e.key.toLowerCase();
       if (G && G.pausedAt) { e.preventDefault(); resume(); return; }
-      if (!$('game').hidden && G && G.note && !G.note.done && k in KEYS) {
-        e.preventDefault();
-        const b = document.querySelector(`[data-lane="${KEYS[k]}"]`);
-        if (b) { b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 90); judge(KEYS[k]); }
-        return;
+      // In the game, lanes follow the physical key position (e.code), so AZERTY and QWERTZ keyboards work the same
+      if (!$('game').hidden) {
+        const lane = LANE_CODES[e.code];
+        if (lane !== undefined || e.code === 'Space') e.preventDefault(); // no page scrolling from arrows or Space
+        if (lane !== undefined && G && G.note && !G.note.done) {
+          const b = document.querySelector(`[data-lane="${lane}"]`);
+          if (b) { b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 90); judge(lane); }
+          return;
+        }
       }
       if (k === 'escape' && (!$('game').hidden || !$('result').hidden)) { toLobby(); return; }
       if (k === ' ' && !$('result').hidden) { e.preventDefault(); start(G ? G.mode : 'song'); return; }
