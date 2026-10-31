@@ -132,9 +132,6 @@
   // Marimba: a sine with a soft fourth-harmonic and a woody attack click
   function marimba(freqs, gap, vol) {
     if (!init() || !running()) return;
-    // With the music on, effects play softer so the sum stays well below full scale: phone speakers
-    // (notably iPhone) otherwise squeeze the whole output, which sounds like the music pumping
-    vol = (vol || 0.25) * (timer ? 0.6 : 1);
     const t0 = ctx.currentTime;
     freqs.forEach((f, i) => {
       const t = t0 + i * (gap || 0.08);
