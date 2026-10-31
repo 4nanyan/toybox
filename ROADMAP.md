@@ -104,7 +104,11 @@ or D F J K). Faster right answers score PERFECT / GREAT / GOOD; a wrong answer o
 line is MISS and shows the right lane. Web Audio only (kick and hi-hat on the beat, a hit that climbs
 C4-D4-E4… with the combo, a scratch on a miss). Combo 10 and 20 start Fever. Result:
 SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL COMBO.
-- Modes: 60 seconds, or all cards (every card once to the end; progress n/N; quitting shows the result
+- Packs and stages: each track is a pack; opening it lists stages (the study apps' parts: 50 HSK words,
+  40 sentences, 50 chengyu), about 2-4 minutes each, played to the end like a song. Hash `#hsk1/3`
+  opens stage 3. The result offers NEXT STAGE (Enter); packs show CLEAR n/N. Stage records use mode
+  `s<n>`. Sentence stage topics come from `sentences/i18n.js` (bump its `?v` in the arcade too).
+- Extra modes on the pack: 60 seconds (every card once to the end; progress n/N; quitting shows the result
   so far; the button shows a rough playing time: per card half a beat + 45% of the fall + 0.26 s,
   plus 10% for misses). Cards come from a shuffled deck: no repeats until it runs out (60 s reshuffles), and a missed
   card comes back once, 3-6 cards later (retrieval practice).
