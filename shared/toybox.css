@@ -10,7 +10,12 @@
   --line-strong: #cfc8bb;
   --good: #1f8a5b;
   --bad: #c9352b;
-  --shadow-1: 0 1px 2px rgba(40, 30, 20, 0.05), 0 2px 8px -4px rgba(40, 30, 20, 0.08);
+  /* Tactile cards: --edge is the 1px outline, --hi a highlight on the top edge, --bevel the pressable bottom */
+  --edge: rgba(40, 30, 20, 0.09);
+  --hi: rgba(255, 255, 255, 0.75);
+  --bevel: rgba(40, 30, 20, 0.08);
+  --shadow-1: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 2px 0 var(--bevel), 0 4px 12px -8px rgba(40, 30, 20, 0.18);
+  --shadow-press: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 1px 0 var(--bevel);
   --shadow-2: 0 18px 36px -18px rgba(40, 30, 20, 0.28), 0 2px 6px rgba(40, 30, 20, 0.06);
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK SC', sans-serif;
@@ -18,17 +23,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #151412;
-    --surface: #1e1d1a;
-    --surface-2: #2a2824;
-    --text: #efebe4;
-    --text-2: #aaa499;
-    --text-3: #716c63;
-    --line: #2e2b27;
-    --line-strong: #403c36;
+    /* Warm espresso, kept apart from the arcade's neon dark */
+    --bg: #16120e;
+    --surface: #221c17;
+    --surface-2: #2d251f;
+    --text: #f1e9df;
+    --text-2: #b3a797;
+    --text-3: #7d7164;
+    --line: #372d26;
+    --line-strong: #4c4037;
+    --edge: rgba(255, 255, 255, 0.06);
+    --hi: rgba(255, 255, 255, 0.08);
+    --bevel: rgba(0, 0, 0, 0.55);
     --good: #4cc98c;
     --bad: #ff6b5e;
-    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-1: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 3px 0 var(--bevel), 0 6px 14px -8px rgba(0, 0, 0, 0.6);
+    --shadow-press: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 1px 0 var(--bevel);
     --shadow-2: 0 18px 36px -18px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.3);
   }
 }
@@ -204,9 +214,9 @@ main {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin-top: 22px;
-  padding: 20px 20px 18px;
-  border-radius: 22px;
+  margin-top: 14px;
+  padding: 16px 18px 14px;
+  border-radius: 20px;
   overflow: hidden;
   isolation: isolate;
   background: linear-gradient(135deg, var(--c), var(--c-deep));
@@ -464,8 +474,8 @@ footer.more {
 /* ---------- Course ---------- */
 .banner {
   position: relative;
-  padding: 22px 20px 20px;
-  border-radius: 24px;
+  padding: 14px 16px 14px;
+  border-radius: 20px;
   overflow: hidden;
   isolation: isolate;
   background: var(--c-soft);
@@ -476,7 +486,7 @@ footer.more {
   right: 4px;
   top: -18px;
   z-index: -1;
-  font-size: 140px;
+  font-size: 96px;
   line-height: 1;
   color: var(--c);
   opacity: 0.12;
@@ -485,7 +495,7 @@ footer.more {
 
 .banner h1 {
   margin: 0;
-  font-size: clamp(30px, 7vw, 40px);
+  font-size: clamp(24px, 6vw, 32px);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.05;
@@ -501,7 +511,7 @@ footer.more {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-top: 18px;
+  margin-top: 10px;
   font-size: 12px;
   font-weight: 600;
   color: var(--text-2);
@@ -631,3 +641,28 @@ a.step-row:hover .chevron { color: var(--text); }
 .arcade-play { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #7c5cff, #ff4fa3); color: #fff; font-size: 16px; }
 .arcade-mini { display: inline-block; margin-top: 14px; padding: 9px 14px; border-radius: 999px; background: #15131f; color: #f4f2ff; font-weight: 800; font-size: 14px; text-decoration: none; box-shadow: inset 0 0 0 1.5px rgba(124, 92, 255, 0.8); }
 .arcade-mini:hover { box-shadow: inset 0 0 0 1.5px #2ee6d6; }
+
+/* Micro-interactions: cards lift a little on hover and press down on tap */
+.course-card, a.step-row, .card, .opt, .wtile, .btn { transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease); }
+@media (hover: hover) {
+  .course-card:hover, a.step-row:hover, .card:hover, .opt:not(:disabled):hover, .wtile:not(:disabled):hover { transform: translateY(-2px); }
+}
+.course-card:active, a.step-row:active, .card:active, .opt:not(:disabled):active, .wtile:not(:disabled):active { transform: translateY(1px); box-shadow: var(--shadow-press); }
+@media (prefers-reduced-motion: reduce) {
+  .course-card, a.step-row, .card, .opt, .wtile { transition: none; }
+  .course-card:hover, a.step-row:hover, .card:hover, .opt:hover, .wtile:hover { transform: none; }
+}
+
+/* Home: Continue and Arcade side by side on wide screens (6 : 4) */
+.hero-row { display: grid; gap: 12px; margin-top: 18px; }
+.hero-row .feature, .hero-row .arcade-card { margin: 0; }
+@media (min-width: 640px) { .hero-row.two { grid-template-columns: 6fr 4fr; align-items: stretch; } .hero-row.two .arcade-card { padding-right: 20px; padding-bottom: 64px; } .hero-row.two .arcade-play { top: auto; bottom: 16px; transform: none; } }
+
+/* Language cards: one slim bar and one line instead of dots and a ring */
+.course-card-bar { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--text-3); }
+.course-card-bar .meter { flex: 1; height: 4px; background: rgba(var(--c-rgb), 0.15); }
+.course-card-meta { flex: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* The backup card fills the grid's last cell; open, it spans the full width */
+.course-grid .backup { margin-top: 0; align-self: start; }
+.course-grid .backup[open] { grid-column: 1 / -1; }
