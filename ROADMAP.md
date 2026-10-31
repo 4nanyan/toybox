@@ -87,6 +87,14 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Right answers move on by themselves (after the word or sentence is spoken); a wrong answer waits
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
+- Study apps play lo-fi cafe music (`shared/cafe.js`: Web Audio, 75 BPM Fmaj7-Em7-Dm7-Cmaj7, record
+  noise; ducks while speech plays; on/off in `toybox-cafe`, a music button next to the sound button)
+  and acoustic marimba / woodblock effects; the arcade keeps its own neon synth sounds.
+- Keys follow the physical position (`event.code`), so AZERTY and QWERTZ work: number keys in all study
+  apps (1-4 choices, 1-9/0 word chips, Backspace takes the last chip back); in the arcade 1-4, numpad,
+  QWER, DFJK and arrows (left, down, up, right). Word order checks itself when the last chip is placed.
+- Design: tactile cards via `--shadow-1` (1px edge, top highlight, bottom bevel) and `--shadow-press`;
+  dark mode is warm espresso, separate from the arcade's neon. Steps not started show a Start badge.
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
