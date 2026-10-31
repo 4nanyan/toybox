@@ -139,6 +139,13 @@
     .wtile { padding: 10px 14px; border-radius: 12px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line, rgba(0,0,0,0.12)); font-family: var(--ff-zh); font-size: 20px; color: var(--text); }
     .wtile.on { background: rgba(var(--c-rgb), 0.12); box-shadow: inset 0 0 0 1.5px var(--c); }
     .wtile:disabled { opacity: 0.85; }
+    .wtile .num { display: inline-block; margin-right: 6px; font-family: var(--ff); font-size: 11px; font-weight: 800; color: var(--text-2); vertical-align: 3px; }
+    .wtile.pop { animation: chipIn 0.22s cubic-bezier(.2,1.5,.4,1); }
+    @keyframes chipIn { from { transform: translateY(14px) scale(0.85); opacity: 0.4; } }
+    .slot { display: inline-block; width: 44px; height: 40px; border-radius: 10px; border: 2px dashed var(--line-strong); opacity: 0.7; }
+    .pips .just { animation: pipFlash 0.6s ease-out; }
+    @keyframes pipFlash { 0% { transform: scale(1.9); box-shadow: 0 0 0 6px rgba(31, 138, 91, 0.25); } 100% { transform: scale(1.15); box-shadow: 0 0 0 0 rgba(31, 138, 91, 0); } }
+    @media (prefers-reduced-motion: reduce) { .wtile.pop, .pips .just { animation: none; } }
     .trad { font-size: 13px; color: var(--text-2); }
     .trad [lang="zh-Hant"] { font-family: 'PingFang TC', 'Hiragino Sans CNS', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Source Han Sans TC', sans-serif; font-size: 16px; color: var(--text); }
     .trad-tag { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 6px; background: var(--surface-2); }
@@ -431,6 +438,19 @@
       qz.chosen = i;
       settle(qz.options[i] === answerText(qz.current, qz.type));
     }
+    const leftTiles = () => qz.tiles.map((_, i) => i).filter(i => !qz.built.includes(i));
+    // Placing the last chip checks the sentence at once
+    function place(i) {
+      if (qz.answered || qz.type !== 'order' || qz.built.includes(i)) return;
+      qz.built.push(i); qz.popped = true;
+      if (window.ToyboxCafe) ToyboxCafe.tap(qz.built.length);
+      if (qz.built.length === qz.tiles.length) { checkOrder(); syncChrome(); } else render();
+    }
+    function unplace(i) {
+      if (qz.answered) return;
+      qz.built = qz.built.filter(x => x !== i); qz.popped = false;
+      render();
+    }
     function checkOrder() {
       if (qz.answered || qz.type !== 'order' || qz.built.length !== qz.tiles.length) return;
       // Compare the text, so two identical tiles may go either way
@@ -441,6 +461,8 @@
       const it = qz.current;
       qz.answered = true;
       qz.ok = ok;
+      qz.popped = false;
+      qz.pipFrom = qz.streak[it.key] || 0;
       if (qz.review) {
         if (ok) qz.review.score++;
         else qz.review.missed.add(it.key);
@@ -611,7 +633,8 @@
       if (qz.review) return '';
       const need = qz.missed.has(it.key) ? NEED_AFTER_MISS : NEED_FRESH;
       const have = mastered.has(it.key) ? need : Math.min(qz.streak[it.key] || 0, need);
-      const dots = Array.from({ length: need }, (_, i) => `<span class="${i < have ? 'on' : ''}"></span>`).join('');
+      const flash = qz.answered && qz.ok && qz.current === it ? qz.pipFrom : -1;
+      const dots = Array.from({ length: need }, (_, i) => `<span class="${i < have ? 'on' : ''} ${flash >= 0 && i >= flash && i < have ? 'just' : ''}"></span>`).join('');
       return `<span class="pips" role="img" aria-label="${esc(T.streak(have, need))}">${dots}</span>`;
     }
 
@@ -652,11 +675,13 @@
 
     function orderHtml() {
       const off = qz.answered ? 'disabled' : '';
-      const built = qz.built.map(b => `<button type="button" class="wtile on" data-unbuild="${b}" ${off}>${esc(qz.tiles[b].w)}</button>`).join('');
-      const left = qz.tiles.map((x, i) => qz.built.includes(i) ? '' : `<button type="button" class="wtile" data-build="${i}" ${off}>${esc(x.w)}</button>`).join('');
-      return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="zh-CN">${built || '&nbsp;'}</div>
+      // Placed chips (tap one to take it back), a dashed slot for each word still to place, numbered chips below
+      const built = qz.built.map((b, k) => `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${off}>${esc(qz.tiles[b].w)}</button>`).join('');
+      const slots = qz.answered ? '' : '<span class="slot" aria-hidden="true"></span>'.repeat(qz.tiles.length - qz.built.length);
+      const left = leftTiles().map((i, k) => `<button type="button" class="wtile" data-build="${i}" ${off}>${k < 10 ? `<span class="num">${(k + 1) % 10}</span>` : ''}${esc(qz.tiles[i].w)}</button>`).join('');
+      return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="zh-CN">${built}${slots}</div>
         <div class="tiles" lang="zh-CN">${left}</div>
-        ${qz.answered ? '' : `<div class="order-actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button><button type="button" class="btn-solid" id="check" ${qz.built.length === qz.tiles.length ? '' : 'disabled'}>${esc(T.check)}</button></div>`}`;
+        ${qz.answered || !qz.built.length ? '' : `<div class="order-actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
     }
 
     function nextPartHref() {
@@ -714,7 +739,7 @@
       const title = D ? (isPinyin() ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${T.part(partNo)}`) : 'Chinese';
       $('title').textContent = title;
       document.title = `${title} · Toybox`;
-      $('subtitle').textContent = D ? T.mastered(mastered.size, items.length) : '';
+      $('subtitle').textContent = '';
       $('back').setAttribute('aria-label', T.back);
       $('back').href = D ? `../${D.id}/` : '../';
       $('settings-btn').setAttribute('aria-label', T.settings);
@@ -747,9 +772,9 @@
       const opt = e.target.closest('[data-opt]');
       if (opt) { choose(Number(opt.dataset.opt)); syncChrome(); return; }
       const bt = e.target.closest('[data-build]');
-      if (bt && !qz.answered) { qz.built.push(Number(bt.dataset.build)); render(); if (qz.built.length === qz.tiles.length) $('check').focus({ preventScroll: true }); return; }
+      if (bt) { place(Number(bt.dataset.build)); return; }
       const ub = e.target.closest('[data-unbuild]');
-      if (ub && !qz.answered) { qz.built = qz.built.filter(x => x !== Number(ub.dataset.unbuild)); render(); return; }
+      if (ub) { unplace(Number(ub.dataset.unbuild)); return; }
       if (e.target.closest('#clear')) { qz.built = []; render(); return; }
       if (e.target.closest('#check')) { checkOrder(); syncChrome(); return; }
       if (e.target.closest('#next')) { next(); return; }
@@ -761,8 +786,12 @@
     document.addEventListener('keydown', e => {
       if (state.mode !== 'practice' || e.altKey || e.ctrlKey || e.metaKey) return;
       if (e.target.closest && e.target.closest('select, input')) return;
-      if (/^[1-4]$/.test(e.key) && !qz.answered && qz.type !== 'order') { choose(Number(e.key) - 1); syncChrome(); e.preventDefault(); }
-      else if (e.key === 'Enter' && !qz.answered && qz.type === 'order') { checkOrder(); syncChrome(); e.preventDefault(); }
+      // Number keys by physical position (e.code), so AZERTY keyboards work without Shift
+      const num = /^(Digit|Numpad)(\d)$/.exec(e.code);
+      const n = num ? Number(num[2]) : -1;
+      if (n >= 0 && !qz.answered && qz.type === 'order') { const i = leftTiles()[n === 0 ? 9 : n - 1]; if (i !== undefined) place(i); e.preventDefault(); }
+      else if (e.key === 'Backspace' && !qz.answered && qz.type === 'order' && qz.built.length) { unplace(qz.built[qz.built.length - 1]); e.preventDefault(); }
+      else if (n >= 1 && n <= 4 && !qz.answered) { choose(n - 1); syncChrome(); e.preventDefault(); }
       else if ((e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') && qz.answered) {
         if (document.activeElement && document.activeElement.id === 'next' && e.key !== 'ArrowRight') return;
         next(); e.preventDefault();
