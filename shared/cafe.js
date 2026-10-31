@@ -1,19 +1,18 @@
 // Lo-fi cafe music and acoustic sound effects for the study apps, made with the Web Audio API
 // (no audio files, no network). The music starts on the first tap or key press, when browsers allow
-// sound, and remembers the on/off choice in localStorage ('toybox-cafe-v2'; off until turned on).
+// sound; it is off on every page until the music button turns it on there.
 // - A swung electric-piano loop at 75 BPM (Fmaj7, Em7, Dm7, Cmaj7) with soft bass, brushes and
 //   record noise, at a steady level.
 // - Effects in a marimba / woodblock voice: ToyboxCafe.marimba(freqs, gap, vol), ToyboxCafe.tap(n).
 // A page opts in with a button: <button id="cafe-btn" class="icon-btn"></button>.
 (() => {
   'use strict';
-  // v2: music starts off and is turned on with the music button (the old key defaulted to on)
-  const KEY = 'toybox-cafe-v2';
+  // Every page starts with the music off; the music button turns it on for that page only.
+  // (Browsers such as Safari stop sound on every page change anyway, so remembering "on" was misleading.)
   const POS_KEY = 'toybox-cafe-pos'; // where the loop was when the last page closed (this tab only)
   const LABEL = { en: 'Music', fr: 'Musique', 'zh-Hans': '音乐', ja: '音楽', ko: '음악' };
-  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
-  const prefs = Object.assign({ music: false }, load());
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} };
+  const prefs = { music: false };
+  const save = () => {};
 
   let ctx = null, out = null, musicGain = null, timer = null, duckTimer = null, nextT = 0, step = 0, noiseSrc = null, noiseBuf = null;
   const BPM = 75, EIGHTH = 60 / BPM / 2;
@@ -170,8 +169,7 @@
   ['pointerdown', 'click', 'touchend', 'keydown'].forEach(ev => document.addEventListener(ev, kick0, { passive: true }));
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); });
   window.addEventListener('pagehide', savePos);
-  // Try to carry on right away; browsers that still need a tap (Safari) start on the first one
-  if (prefs.music) { try { if (init()) startMusic(); } catch (e) {} }
+
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#cafe-btn')) toggle(); });
   // Keep the button's label in step with the page language
   new MutationObserver(syncButton).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
