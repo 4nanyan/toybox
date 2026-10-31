@@ -8,6 +8,7 @@
 (() => {
   'use strict';
   const KEY = 'toybox-cafe';
+  const POS_KEY = 'toybox-cafe-pos'; // where the loop was when the last page closed (this tab only)
   const LABEL = { en: 'Music', fr: 'Musique', 'zh-Hans': '音乐', ja: '音楽', ko: '음악' };
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const prefs = Object.assign({ music: true }, load());
@@ -100,10 +101,14 @@
   function startMusic() {
     if (timer || !prefs.music || !init()) return;
     if (!running()) { setTimeout(() => { if (prefs.music && !timer && running()) startMusic(); }, 200); return; }
-    nextT = ctx.currentTime + 0.1; step = 0;
+    // Pick up where the previous page left off (same tab), so moving between pages feels like one song
+    let resume = null;
+    try { resume = JSON.parse(sessionStorage.getItem(POS_KEY)); } catch (e) {}
+    const fresh = !resume || Date.now() - resume.at > 120000;
+    nextT = ctx.currentTime + 0.05; step = fresh ? 0 : resume.step;
     musicGain.gain.cancelScheduledValues(ctx.currentTime);
     musicGain.gain.setValueAtTime(0.0001, ctx.currentTime);
-    musicGain.gain.exponentialRampToValueAtTime(0.55, ctx.currentTime + 1.5);
+    musicGain.gain.exponentialRampToValueAtTime(0.55, ctx.currentTime + (fresh ? 1.5 : 0.35));
     // Soft record hiss under everything
     noiseSrc = ctx.createBufferSource(); noiseSrc.buffer = noiseBuf; noiseSrc.loop = true;
     const hp = ctx.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 2200; hp.Q.value = 0.4;
@@ -118,7 +123,11 @@
       musicGain.gain.setTargetAtTime(talking ? 0.12 : 0.55, ctx.currentTime, talking ? 0.08 : 0.4);
     }, 120);
   }
+  function savePos() {
+    try { if (timer) sessionStorage.setItem(POS_KEY, JSON.stringify({ step, at: Date.now() })); } catch (e) {}
+  }
   function stopMusic() {
+    savePos();
     clearInterval(timer); clearInterval(duckTimer); timer = null; duckTimer = null;
     try { if (noiseSrc) noiseSrc.stop(); } catch (e) {}
     noiseSrc = null;
@@ -164,6 +173,9 @@
   document.addEventListener('pointerdown', kick0, { passive: true });
   document.addEventListener('keydown', kick0);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); });
+  window.addEventListener('pagehide', savePos);
+  // Try to carry on right away; browsers that still need a tap (Safari) start on the first one
+  if (prefs.music) { try { if (init()) startMusic(); } catch (e) {} }
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#cafe-btn')) toggle(); });
   // Keep the button's label in step with the page language
   new MutationObserver(syncButton).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
