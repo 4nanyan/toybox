@@ -756,3 +756,28 @@ a.step-row:hover .chevron { color: var(--text); }
 .backup summary { height: auto; }
 .course-grid .backup:not([open]) summary { height: 100%; }
 .course-grid .backup[open] { height: auto; }
+
+/* ---------- Desktop layout (laptops and wider; phones and tablets keep the single column) ---------- */
+@media (min-width: 1024px) {
+  .top { max-width: 1120px; padding: 20px 32px 0; }
+  main { max-width: 1120px; padding: 36px 32px 72px; }
+
+  /* Home: bigger headline, wider hero, three course cards per row */
+  .hero h1 { font-size: 56px; }
+  .tagline { font-size: 17px; }
+  .hero-row { margin-top: 26px; gap: 16px; }
+  .hero-row.two { grid-template-columns: 3fr 2fr; }
+  .hero-row .feature { min-height: 196px; padding: 22px 24px 18px; }
+  .hero-row .arcade-card { min-height: 196px; align-content: center; }
+  .course-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .course-card { padding: 18px 20px 18px 18px; }
+  .section-title { margin-top: 40px; }
+
+  /* Course and level pages: the header and Continue card stay in view on the left, the steps on the right */
+  main.split { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .split-side { position: sticky; top: 24px; display: grid; gap: 14px; }
+  .split-side .feature { margin-top: 0; min-height: 176px; }
+  .split-side .banner { padding: 20px 22px; }
+  .split-side .banner h1 { font-size: 34px; }
+  .split-main > .section-title:first-child { margin-top: 4px; }
+}

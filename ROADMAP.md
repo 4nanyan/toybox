@@ -106,6 +106,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   least 1%. CJK tiles carry `lang` and a per-script serif stack (Mincho / Song / Myeongjo, system
   fonts only); card text uses `word-break: keep-all`. The backup card sits in the course grid and
   grows when opened.
+- Desktop layout (1024px and wider; phones and tablets keep the single column): pages widen to
+  1120px; the home page shows three course cards per row; course and level pages split into a
+  sticky left column (header and Continue card) and the step list on the right; the word and
+  sentence lists in the study apps spread out, while practice stays a focused 720px column.
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 

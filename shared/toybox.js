@@ -895,7 +895,8 @@
     const nextLabel = next && `${progressOf(next).done ? T.continue : T.start} · ${T.step(course.steps.indexOf(next) + 1)}`;
     return `
       ${topBar()}
-      <main style="${colorVars(course)}">
+      <main class="split" style="${colorVars(course)}">
+        <div class="split-side">
         <section class="banner">
           <span class="banner-glyph ${course.glyphClass}" aria-hidden="true">${course.glyph}</span>
           <h1>${pick(course.name)}</h1>
@@ -907,10 +908,13 @@
           <a class="arcade-mini" href="${root}arcade/#${course.id}">▶ ${T.arcadeCourse}</a>
         </section>
         ${next ? featureCard(course, next, nextLabel) : ''}
+        </div>
+        <div class="split-main">
         <h2 class="section-title">${T.allSteps}</h2>
         <ol class="steps">
           ${course.steps.map(stepRow).join('')}
         </ol>
+        </div>
       </main>`;
   }
 
@@ -940,7 +944,8 @@
     };
     return `
       ${topBar()}
-      <main style="${colorVars(course)}">
+      <main class="split" style="${colorVars(course)}">
+        <div class="split-side">
         <section class="banner">
           <span class="banner-glyph ${course.glyphClass}" aria-hidden="true">${course.glyph}</span>
           <h1>${pick(step.name)}</h1>
@@ -950,11 +955,14 @@
             <span>${T.mastered(p.done, p.total)}</span>
           </div>
         </section>
+        </div>
+        <div class="split-main">
         ${single
           ? `<h2 class="section-title">${T.allSteps}</h2><ol class="steps">${step.parts.map((part, i) => row({ ...part, n: i + 1 })).join('')}</ol>`
           : kinds.map(kind => `
           <h2 class="section-title">${T.kinds[kind]}</h2>
           <ol class="steps">${step.parts.filter(part => part.kind === kind).map(row).join('')}</ol>`).join('')}
+        </div>
       </main>`;
   }
 
