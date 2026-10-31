@@ -1,17 +1,18 @@
 // Lo-fi cafe music and acoustic sound effects for the study apps, made with the Web Audio API
 // (no audio files, no network). The music starts on the first tap or key press, when browsers allow
-// sound, and remembers the on/off choice in localStorage ('toybox-cafe').
+// sound, and remembers the on/off choice in localStorage ('toybox-cafe-v2'; off until turned on).
 // - A swung electric-piano loop at 75 BPM (Fmaj7, Em7, Dm7, Cmaj7) with soft bass, brushes and
-//   record noise; it ducks while speech synthesis is talking.
+//   record noise, at a steady level.
 // - Effects in a marimba / woodblock voice: ToyboxCafe.marimba(freqs, gap, vol), ToyboxCafe.tap(n).
 // A page opts in with a button: <button id="cafe-btn" class="icon-btn"></button>.
 (() => {
   'use strict';
-  const KEY = 'toybox-cafe';
+  // v2: music starts off and is turned on with the music button (the old key defaulted to on)
+  const KEY = 'toybox-cafe-v2';
   const POS_KEY = 'toybox-cafe-pos'; // where the loop was when the last page closed (this tab only)
   const LABEL = { en: 'Music', fr: 'Musique', 'zh-Hans': '音乐', ja: '音楽', ko: '음악' };
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
-  const prefs = Object.assign({ music: true }, load());
+  const prefs = Object.assign({ music: false }, load());
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} };
 
   let ctx = null, out = null, musicGain = null, timer = null, duckTimer = null, nextT = 0, step = 0, noiseSrc = null, noiseBuf = null;
@@ -29,11 +30,12 @@
     if (!ctx) {
       try {
         ctx = new (window.AudioContext || window.webkitAudioContext)();
+        // Effects go through a compressor; the music has its own path, so taps never push it down
         const comp = ctx.createDynamicsCompressor();
         out = ctx.createGain(); out.gain.value = 0.9;
         out.connect(comp).connect(ctx.destination);
         musicGain = ctx.createGain(); musicGain.gain.value = 0.55;
-        musicGain.connect(out);
+        musicGain.connect(ctx.destination);
         const len = ctx.sampleRate * 2;
         noiseBuf = ctx.createBuffer(1, len, ctx.sampleRate);
         const d = noiseBuf.getChannelData(0);
@@ -116,12 +118,7 @@
     noiseSrc.connect(hp).connect(hg).connect(musicGain); noiseSrc.start();
     timer = setInterval(schedule, 30);
     schedule();
-    // Ducking: lower the music while the page is speaking a word or sentence
-    duckTimer = setInterval(() => {
-      if (!running()) return;
-      const talking = window.speechSynthesis && speechSynthesis.speaking;
-      musicGain.gain.setTargetAtTime(talking ? 0.12 : 0.55, ctx.currentTime, talking ? 0.08 : 0.4);
-    }, 120);
+    // No ducking: the music keeps its level while words are spoken (lowering it felt stifling)
   }
   function savePos() {
     try { if (timer) sessionStorage.setItem(POS_KEY, JSON.stringify({ step, at: Date.now() })); } catch (e) {}
@@ -170,8 +167,7 @@
 
   // The first gesture anywhere starts the music (browsers need one before any sound)
   const kick0 = () => { if (prefs.music) { init(); startMusic(); } };
-  document.addEventListener('pointerdown', kick0, { passive: true });
-  document.addEventListener('keydown', kick0);
+  ['pointerdown', 'click', 'touchend', 'keydown'].forEach(ev => document.addEventListener(ev, kick0, { passive: true }));
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); });
   window.addEventListener('pagehide', savePos);
   // Try to carry on right away; browsers that still need a tap (Safari) start on the first one

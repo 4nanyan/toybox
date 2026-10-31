@@ -89,7 +89,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   switch in settings (on by default, saved per app).
 - Home, course pages and study apps play lo-fi cafe music (`shared/cafe.js`, loaded by `toybox.js` on the
   home and course pages: Web Audio, 75 BPM Fmaj7-Em7-Dm7-Cmaj7, record
-  noise; ducks while speech plays; on/off in `toybox-cafe`, a music button next to the sound button;
+  noise; steady level, no ducking, and its own audio path so effects never push it down; off until
+  the music button turns it on, then remembered in `toybox-cafe-v2`;
   the loop position is kept in sessionStorage `toybox-cafe-pos`, so the next page carries on from there)
   and acoustic marimba / woodblock effects; the arcade keeps its own neon synth sounds.
 - Keys follow the physical position (`event.code`), so AZERTY and QWERTZ work: number keys in all study
