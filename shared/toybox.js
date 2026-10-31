@@ -32,7 +32,7 @@
       nothingHere: 'No progress is saved in this browser yet.',
       continue: 'Continue',
       arcade: 'Arcade',
-      arcadeSub: '60-second rounds or every card, in every language, with your best records.',
+      arcadeSub: 'Rhythm play stage by stage, plus a 60-second mode. Your best records are kept.',
       arcadeCourse: 'Play in the arcade',
       start: 'Start',
       allSteps: 'All steps',
@@ -73,7 +73,7 @@
       nothingHere: 'Aucune progression n\'est encore enregistrée dans ce navigateur.',
       continue: 'Continuer',
       arcade: 'Arcade',
-      arcadeSub: 'Des manches de 60 secondes ou toutes les cartes, dans chaque langue, avec vos records.',
+      arcadeSub: 'Jouez en rythme étape par étape, ou en 60 secondes. Vos records sont gardés.',
       arcadeCourse: 'Jouer dans l\'arcade',
       start: 'Commencer',
       allSteps: 'Toutes les étapes',
@@ -114,7 +114,7 @@
       nothingHere: '这个浏览器里还没有保存进度。',
       continue: '继续',
       arcade: '街机',
-      arcadeSub: '每种语言都能玩 60 秒一局或全部卡片，还有最高记录。',
+      arcadeSub: '按关卡进行的节奏游戏，还有 60 秒模式。会保留最高记录。',
       arcadeCourse: '去街机玩',
       start: '开始',
       allSteps: '全部阶段',
@@ -155,7 +155,7 @@
       nothingHere: 'このブラウザにはまだ進み具合が保存されていません。',
       continue: '続ける',
       arcade: 'アーケード',
-      arcadeSub: 'どの言語も60秒ラウンドか全カードで。ベスト記録も残ります。',
+      arcadeSub: 'ステージごとのリズムプレイと60秒モード。ベスト記録が残ります。',
       arcadeCourse: 'アーケードで遊ぶ',
       start: '始める',
       allSteps: 'すべてのステップ',
@@ -196,7 +196,7 @@
       nothingHere: '이 브라우저에는 아직 저장된 진행 기록이 없어요.',
       continue: '이어서 하기',
       arcade: '아케이드',
-      arcadeSub: '모든 언어를 60초 한 판, 또는 전부 풀기로. 최고 기록도 남아요.',
+      arcadeSub: '스테이지별 리듬 플레이와 60초 모드. 최고 기록이 남아요.',
       arcadeCourse: '아케이드에서 플레이',
       start: '시작하기',
       allSteps: '전체 단계',
@@ -230,6 +230,9 @@
       href: `${app}?set=${level}-${kind}-${i + 1}`
     })));
   }
+
+  // Language of each course glyph, so serif fonts are matched per script
+  const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr' };
 
   const COURSES = [
     {
@@ -820,11 +823,13 @@
             const st = liveStats(c);
             return `
               <a class="course-card" href="${root}${c.id}/" style="${colorVars(c)}">
-                <span class="tile ${c.glyphClass}" aria-hidden="true">${c.glyph}</span>
+                <span class="tile ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-bar"><span class="meter"><span class="meter-fill" style="width:${pct(st.done, st.total)}%"></span></span><span class="course-card-meta">${st.done ? `${T.readyShort(st.live.length, c.steps.length)} · ${pct(st.done, st.total) || '<1'}%` : `${T.totalSteps(st.live.length)} · ${T.start} →`}</span></span>
+                  <span class="course-card-bar">${st.done
+                    ? `<span class="meter"><span class="meter-fill" style="width:${Math.max(1, pct(st.done, st.total))}%"></span></span><span class="course-card-meta">${T.readyShort(st.live.length, c.steps.length)} · ${Math.max(1, pct(st.done, st.total))}%</span>`
+                    : `<span class="course-card-meta">${T.totalSteps(st.live.length)} · ${T.start} →</span>`}</span>
                 </span>
               </a>`;
           }).join('')}

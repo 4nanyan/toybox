@@ -102,7 +102,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   highlight); warm espresso dark mode; language tiles in warm stone with serif glyphs (`--ff-serif`);
   course colours only in progress bars and a deep, desaturated Continue card; the arcade card is matte
   onyx with corner aurora and a hairline gradient border; headlines at -0.025em, tabular numbers.
-  Nothing started shows "N steps · Start →" or a Start badge, never 0%.
+  Nothing started shows "N steps · Start →" (no bar) or a Start badge; anything started shows at
+  least 1%. CJK tiles carry `lang` and a per-script serif stack (Mincho / Song / Myeongjo, system
+  fonts only); card text uses `word-break: keep-all`. The backup card sits in the course grid and
+  grows when opened.
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
