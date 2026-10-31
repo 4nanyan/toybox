@@ -93,7 +93,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   the music button turns it on for that page only (every page starts off, since browsers stop sound
   on page changes anyway);
   the loop position is kept in sessionStorage `toybox-cafe-pos`, so the next page carries on from there)
-  and acoustic marimba / woodblock effects; the arcade keeps its own neon synth sounds.
+  and acoustic marimba / woodblock effects (played at 60% while the music is on, so the sum stays
+  well below full scale and phone speakers do not squeeze the music); the arcade keeps its own neon
+  synth sounds. iOS itself lowers other audio while the system voice speaks; a web page cannot change that.
 - Keys follow the physical position (`event.code`), so AZERTY and QWERTZ work: number keys in all study
   apps (1-4 choices, 1-9/0 word chips, Backspace takes the last chip back); in the arcade 1-4, numpad,
   QWER and arrows (left, up, down, right). Word order checks itself when the last chip is placed.
