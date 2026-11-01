@@ -3,10 +3,9 @@
 //   answered right graduates it. A wrong answer moves it down two boxes (never below 1), due the next day.
 // - Days start at 04:00 local time, so a late-night session counts as the same day. Dates are stored
 //   as ISO 8601 calendar dates (YYYY-MM-DD).
-// - At most DAILY items a day are offered by default; "more" sessions may also take overdue items without
-//   limit and items due within PULL_AHEAD days. An item is taken early only when at least half of its
-//   interval has passed since it was last seen (learned or reviewed), so box 1 is never pulled ahead and a
-//   word learned today waits until tomorrow (reviewing much too early weakens the spacing effect).
+// - Dates are never moved forward: only items whose day has come are asked. When many are due (after a
+//   break, say 60 or 500), DAILY of them are offered as today's set and "more" sessions take the rest,
+//   DAILY at a time, for as long as the learner wants.
 // Item ids are "<part storage key>|<item key>", e.g. "zh-hsk1-words-1-v1|我" or "hiragana-studio-v1|あ".
 // The daily limit counts per group (a course id such as "chinese"), so each language has its own 20.
 (() => {
@@ -15,7 +14,6 @@
   const INTERVALS = [0, 1, 3, 7, 14, 30, 60, 120]; // days until the next review after entering box n
   const GRADUATED = 8;
   const DAILY = 20;
-  const PULL_AHEAD = 3;
   const DAY_START_HOUR = 4;
   const EPOCH = Date.UTC(2026, 0, 1); // day numbers in backups count from 2026-01-01
 
@@ -69,14 +67,11 @@
     const d = s.log && s.log[iso(today())];
     return d && typeof d === 'object' ? d[group || '_'] || 0 : 0;
   };
-  // Due items, the least settled first (lowest box, then the longest overdue)
-  function due(prefixFilter, aheadDays) {
-    const s = read(), now = today(), t = now + (aheadDays || 0);
-    // Early only when half the interval has passed since last seen (items without a date were learned
-    // before the review existed)
-    const earlyOk = (box, last) => !last || now - fromIso(last) >= Math.max(1, Math.ceil((INTERVALS[box] || 1) / 2)) && box > 1;
+  // Due items (their day has come), the least settled first (lowest box, then the longest overdue)
+  function due(prefixFilter) {
+    const s = read(), now = today();
     return Object.entries(s.items)
-      .filter(([id, [box, d, last]]) => box < GRADUATED && fromIso(d) <= t && (fromIso(d) <= now || earlyOk(box, last)) && (!prefixFilter || prefixFilter(id)))
+      .filter(([id, [box, d]]) => box < GRADUATED && fromIso(d) <= now && (!prefixFilter || prefixFilter(id)))
       .sort((a, b) => a[1][0] - b[1][0] || a[1][1].localeCompare(b[1][1]))
       .map(([id]) => id);
   }
@@ -85,14 +80,12 @@
     const s = read();
     return Math.min(due(prefixFilter).length, Math.max(0, DAILY - doneToday(s, group)));
   }
-  // A session: today's share, or with more=true another DAILY items (due first, then up to PULL_AHEAD days ahead)
+  // A session: today's share, or with more=true the next DAILY of everything due
   function session(prefixFilter, more, group) {
-    if (!more) return due(prefixFilter).slice(0, todayCount(prefixFilter, group));
-    const now = due(prefixFilter);
-    const ahead = due(prefixFilter, PULL_AHEAD).filter(id => !now.includes(id));
-    return [...now, ...ahead].slice(0, DAILY);
+    return due(prefixFilter).slice(0, more ? DAILY : todayCount(prefixFilter, group));
   }
-  const moreCount = prefixFilter => due(prefixFilter, PULL_AHEAD).length;
+  // Everything that may be reviewed now (all due items)
+  const moreCount = prefixFilter => due(prefixFilter).length;
   // Roughly how many tomorrow offers: items due tomorrow plus what today's limit leaves over
   function tomorrowCount(prefixFilter, group) {
     const s = read(), t = today(), tIso = iso(t + 1);
@@ -149,5 +142,5 @@
     return n;
   }
 
-  window.ToyboxReview = { KEY, DAILY, PULL_AHEAD, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
+  window.ToyboxReview = { KEY, DAILY, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
 })();

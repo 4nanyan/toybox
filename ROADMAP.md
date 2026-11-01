@@ -37,19 +37,17 @@ again at the end of the session without moving further.
 
 - Days start at 04:00 local time; dates are stored as ISO 8601 (`YYYY-MM-DD`) in localStorage
   `toybox-review-v1` `{ v, items: { "<part key>|<item key>": [box, due, last review] }, log: { day: { course: n } } }`.
-- 20 a day per course, least settled first (lowest box, then most overdue), shuffled within the session.
-  The end screen offers "20 more": due items first, then items due within 3 days, never one already
-  reviewed today, never further ahead (reviewing much too early weakens the spacing effect).
+- Dates are never moved forward: only items whose day has come are asked. 20 a day per course as today's
+  set, least settled first (lowest box, then most overdue), shuffled within the session. When more is due
+  (after a break), "20 more" sessions take the rest, 20 at a time, as often as wanted; the home card and the
+  end screen show how many are due in all.
 - One app for all courses: `review/?course=chinese|english|french|japanese|korean` (`chinese/review/`
   forwards there). Its UI languages leave out the language the course teaches. Question makers per kind
   of data (`SOURCES` in `review/index.html`): Chinese (meaning, word, blank, reply), sentences (which
   sentence, what it means, which phrase fits), scripts (reading, character; Hepburn and Revised Romanization).
 - Never mixed into normal practice. The home page always has one review card
   (for new visitors it explains the review in two lines): a button per course with items due today, a "done" line or "nothing today",
-  "today's set is plenty" with the most that may be reviewed now per course (overdue items without limit,
-  plus items due within 3 days once half their interval has passed since last seen, so box 1 and words
-  learned today are never pulled ahead; "get ahead" when nothing is due), linking to
-  repeatable "20 more" sessions whose end screen shows how many remain,
+  "today's set is plenty" with everything due per course (more "20" sets), linking to those sessions,
   then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
   page shows its own banner and box distribution (boxes 1-7 and graduated, with tomorrow's estimate).
 - Items mastered before the review existed join gradually (spread over two weeks) when the home or a
