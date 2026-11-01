@@ -4,6 +4,8 @@ Usage (from the repo root): python3 chinese/tools/build_level.py <N> <number of 
 Needs: pip install pypinyin (for sentence pinyin of words outside the HSK lists).
 Sources: hsk<N>-words.txt  hanzi|pinyin|en|fr|ja|ko, in the order of chinese/data/hsk<N>.tsv
          hsk<N>-grammar.txt pattern|sentence with ＿|answer|wrong,wrong,wrong|en|fr|ja|ko|note en|note fr|note ja|note ko
+         hsk<N>-talk.txt    (optional) everyday exchanges, one per line: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko
+                            situations first: @id|Chinese|en|fr|ja|ko; "=== part" starts a new part
 It checks the order, field counts and that no answer still shows in its sentence, fixes the
 TSV readings, and adds the level to shared/toybox.js if the step has no href yet.
 """
@@ -49,7 +51,49 @@ OVR={'有时间':'yǒu shíjiān','天下雨':'tiān xiàyǔ','再说一遍':'z�
      '不免':'bùmiǎn','以至于':'yǐzhìyú','固然':'gùrán','何尝':'hécháng','岂不':'qǐbù','无非':'wúfēi','不惜':'bùxī',
      '鉴于':'jiànyú','而言':'éryán','唯有':'wéiyǒu','才能成功':'cái néng chénggōng','新手':'xīnshǒu','并非':'bìngfēi',
      '守时':'shǒushí','尚且':'shàngqiě','做不到':'zuò bu dào','大人':'dàrén','恨不得':'hènbude','偏偏':'piānpiān',
-     '未免':'wèimiǎn','有待':'yǒudài','免得':'miǎnde','乃至':'nǎizhì','迄今':'qìjīn','不得已':'bùdéyǐ'}
+     '未免':'wèimiǎn','有待':'yǒudài','免得':'miǎnde','乃至':'nǎizhì','迄今':'qìjīn','不得已':'bùdéyǐ',
+     # Conversation lines: measure word + 人 (not the word 个人), numbers, weekdays, names, reduplication
+     '几个人':'jǐ gè rén','两个人':'liǎng gè rén','四个人':'sì gè rén','三个人':'sān gè rén','一个人':'yí gè rén',
+     '十一':'shíyī','三十一':'sānshíyī','二十一':'èrshíyī','星期一':'xīngqīyī','星期二':'xīngqī\'èr','星期三':'xīngqīsān',
+     '星期四':'xīngqīsì','星期五':'xīngqīwǔ','星期六':'xīngqīliù','小白':'Xiǎobái','王老师':'Wáng lǎoshī',
+     '王先生':'Wáng xiānsheng','看看':'kànkan','后边':'hòubian','前边':'qiánbian','火车站':'huǒchēzhàn',
+     '点儿':'diǎnr','听不见':'tīng bu jiàn','有时候':'yǒushíhou','画画':'huàhuà','等等我':'děngdeng wǒ',
+     '找找':'zhǎozhao','李明':'Lǐ Míng','姓李':'xìng Lǐ','王经理':'Wáng jīnglǐ','上海':'Shànghǎi','好喝':'hǎohē',
+     '照张相':'zhào zhāng xiàng','怎么过':'zěnme guò','睡不着':'shuì bu zháo','打不开':'dǎ bu kāi',
+     '十个人':'shí gè rén','五个人':'wǔ gè rén','六个人':'liù gè rén','十分钟':'shí fēnzhōng','学生证':'xuéshengzhèng',
+     '熊猫':'xióngmāo','国外':'guówài','生词':'shēngcí','行李箱':'xínglixiāng','楼下':'lóuxià','好多了':'hǎo duō le',
+     '教教':'jiāojiao','试试':'shìshi','换上':'huànshang','学不进去':'xué bu jìnqù','搬不动':'bān bu dòng',
+     '找不到':'zhǎo bu dào','一路上':'yílù shang',
+     '张伟':'Zhāng Wěi','有机会':'yǒu jīhuì','之内':'zhīnèi','水电费':'shuǐdiànfèi','不同意':'bù tóngyì',
+     '小票':'xiǎopiào','鞋子':'xiézi','问问':'wènwen','聊聊':'liáoliao','快递员':'kuàidìyuán','大会议室':'dà huìyìshì',
+     '能不能':'néng bu néng','口罩':'kǒuzhào','戴上':'dàishang','购物袋':'gòuwùdài','塑料袋':'sùliàodài','蓝色':'lánsè',
+     '垃圾桶':'lājītǒng','叫上':'jiàoshang','聊天':'liáotiān','钱包':'qiánbāo','上下载':'shàng xiàzài','十五':'shíwǔ',
+     '周三':'zhōusān','手续费':'shǒuxùfèi','晚点儿':'wǎn diǎnr','位子':'wèizi','睡不好':'shuì bu hǎo',
+     '登录不了':'dēnglù bu liǎo',
+     '每个人':'měi gè rén','这个人':'zhège rén','那个人':'nàge rén','室友':'shìyǒu',
+     '提出来':'tí chūlái','月底':'yuèdǐ','交货':'jiāohuò',
+     '上周':'shàngzhōu','下周':'xiàzhōu','深表歉意':'shēnbiǎo qiànyì','全额':"quán'é",'退款':'tuìkuǎn','小王':'Xiǎo Wáng',
+     '会不会':'huì bu huì','在职':'zàizhí','流水':'liúshuǐ','升职':'shēngzhí','大多了':'dà duō le','想想':'xiǎngxiang',
+     '开阔眼界':'kāikuò yǎnjiè','写作业':'xiě zuòyè','辅导班':'fǔdǎobān','好玩':'hǎowán','油价':'yóujià',
+     '人工智能':'réngōng zhìnéng','电影节':'diànyǐngjié','过春节':'guò Chūnjié','过几天':'guò jǐ tiān',
+     '三分之一':'sān fēn zhīyī','还清':'huánqīng','还给':'huán gěi','还钱':'huán qián',
+     '心平气和':'xīnpíng-qìhé','谈谈':'tántan',
+     # HSK 6 conversation: words outside the HSK lists, read as words (not one character at a time)
+     '盲目':'mángmù','两败俱伤':'liǎngbài-jùshāng','试点':'shìdiǎn','董事会':'dǒngshìhuì','业绩':'yèjì','开支':'kāizhī',
+     '博主':'bózhǔ','曝光率':'bàoguānglǜ','延迟':'yánchí','必要性':'bìyàoxìng','保障房':'bǎozhàngfáng','租房':'zūfáng',
+     '老龄化':'lǎolínghuà','养老金':'yǎnglǎojīn','城乡':'chéngxiāng','出台':'chūtái','回应':'huíyìng','查清':'cháqīng',
+     '声明':'shēngmíng','服务器':'fúwùqì','抢修':'qiǎngxiū','官网':'guānwǎng','安抚':'ānfǔ','终止':'zhōngzhǐ','收货':'shōuhuò',
+     '召回':'zhàohuí','公关部':'gōngguānbù','惨重':'cǎnzhòng','吃一堑':'chī yí qiàn','长一智':'zhǎng yí zhì','预警':'yùjǐng',
+     '样本':'yàngběn','论证':'lùnzhèng','空白':'kòngbái','学科':'xuékē','待会儿':'dāihuìr','书单':'shūdān','走不开':'zǒu bu kāi',
+     '精简':'jīngjiǎn','预算':'yùsuàn','手头':'shǒutóu','小李':'Xiǎo Lǐ','私下':'sīxià','悬念':'xuánniàn','细腻':'xìnì',
+     '感同身受':'gǎntóng-shēnshòu','剧团':'jùtuán','音乐会':'yīnyuèhuì','指挥家':'zhǐhuījiā','作息':'zuòxī',
+     '成功率':'chénggōnglǜ','九十五':'jiǔshíwǔ','指标':'zhǐbiāo','头晕':'tóuyūn','副作用':'fùzuòyòng','停药':'tíngyào',
+     '空腹':'kōngfù','拖欠':'tuōqiàn','仲裁':'zhòngcái','违约':'wéiyuē','解除':'jiěchú','侵犯':'qīnfàn',
+     '肖像权':'xiàoxiàngquán','监控':'jiānkòng','遗嘱':'yízhǔ','效力':'xiàolì','亲笔':'qīnbǐ','要不要':'yào bu yào',
+     '不妨':'bùfáng','坦诚':'tǎnchéng','说说':'shuōshuo','有关心':'yǒu guānxīn','走走':'zǒuzou','补上':'bǔshang',
+     '跟不上':'gēn bu shàng','人们':'rénmen','面对面':'miàn duì miàn','不可替代':'bùkě tìdài','跟进':'gēnjìn','远远':'yuǎnyuǎn',
+     '禁烟':'jìnyān','推荐信':'tuījiànxìn','收回':'shōuhuí','阶段':'jiēduàn','百分之':'bǎi fēn zhī','租房子':'zū fángzi','条款':'tiáokuǎn','起诉':'qǐsù','知名度':'zhīmíngdù',
+     '三十':'sānshí','四十':'sìshí','五十':'wǔshí','六十':'liùshí','七十':'qīshí','八十':'bāshí','九十':'jiǔshí'}
 def cut(t):
     # Fixed phrases first, then the longest match against the HSK word lists, else one character
     i=0
@@ -60,21 +104,24 @@ def cut(t):
 def py_sentence(t):
     out=[]
     for tok in cut(t):
-        if re.fullmatch(r'[\u4e00-\u9fff]+', tok): out.append(py_word(tok))
-        elif tok.strip(): out[-1:] = [(out[-1] if out else '') + {'，':',','。':'.','？':'?','！':'!','：':':'}.get(tok, tok)]
+        # 一 and 不 are marked so only they (not 衣, 部, 步…) take the tone change below
+        if tok in ('一', '不'): out.append({'一': '\x02yī', '不': '\x01bù'}[tok])
+        elif re.fullmatch(r'[\u4e00-\u9fff]+', tok): out.append(py_word(tok))
+        elif tok.strip(): out[-1:] = [(out[-1] if out else '') + {'，':',','。':'.','？':'?','！':'!','：':':','、':','}.get(tok, tok)]
     s2=' '.join(out)
     # Tone change of 一 and 不 before a 4th tone (yí gè, bú qù) or other tones (yì běn)
     T4=re.compile('^[a-z]*[àèìòùǜ]')
     words=s2.split(' ')
     for k in range(len(words)-1):
         nxt=words[k+1].lower()
-        if words[k] in ('yī','Yī'):
-            words[k]=('yí' if T4.match(nxt) or nxt.startswith('ge') else 'yì').capitalize() if words[k][0]=='Y' else ('yí' if T4.match(nxt) or nxt.startswith('ge') else 'yì')
-        if words[k] in ('bù','bú') and k>0 and words[k-1].strip(',.?!').lower()==nxt.strip(',.?!'):
-            words[k]='bu'; continue  # A 不 A questions: 去不去 qù bu qù
-        if words[k] in ('bù','Bù') and T4.match(nxt):
-            words[k]='Bú' if words[k][0]=='B' else 'bú'
-    s2=' '.join(words)
+        nxt=nxt.lstrip('\x01\x02')
+        if words[k].startswith('\x02yī'):
+            words[k]=('yí' if T4.match(nxt) or nxt.startswith('ge') else 'yì')+words[k][4:]
+        if words[k].startswith('\x01bù') and k>0 and words[k-1].strip(',.?!').lower()==nxt.strip(',.?!'):
+            words[k]='bu'+words[k][4:]; continue  # A 不 A questions: 去不去 qù bu qù
+        if words[k].startswith('\x01bù') and T4.match(nxt):
+            words[k]='bú'+words[k][4:]
+    s2=' '.join(words).replace('\x01','').replace('\x02','')
     return s2[:1].upper()+s2[1:]
 # Word tiles for the "put the words in order" question: the answer stays one tile, the rest are
 # words from the lists, grouped within each clause so a sentence has about 6 tiles; punctuation is left out
@@ -103,17 +150,59 @@ for g in grow:
     g.append(tiles(g))
     for o in [g[2]]+g[3]:
         gloss[o]=gl.get(o) or [py_word(o),'','','','']
+# Everyday exchanges (situational conversation): A says something, B replies. Original to this repo.
+import os
+talk, sits, tparts = [], {}, []
+tp = SP+f'hsk{n}-talk.txt'
+if os.path.exists(tp):
+    for l in open(tp, encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l.strip() or l.startswith('#'): continue
+        if l.startswith('==='): tparts.append(0); continue
+        c = l.split('|')
+        if l.startswith('@'):
+            assert len(c) == 6, c; sits[c[0][1:]] = c[1:]; continue
+        assert len(c) == 11 and c[0] in sits and all(x.strip() for x in c), c
+        assert c[2][-1] in '。？！' and c[1][-1] in '。？！', ('end punctuation', c[:3])
+        assert not re.search(r'[A-Za-z0-9]', c[1] + c[2]), ('latin or digits in Chinese', c[:3])
+        if not tparts: tparts.append(0)
+        tparts[-1] += 1
+        def line_tiles(t):
+            out, cur = [], []
+            for w in cut(t):
+                if w in PUNCT or w in '…“”':
+                    if cur: out.append(cur); cur = []
+                elif w in PARTICLES and cur: cur[-1] += w
+                else: cur.append(w)
+            if cur: out.append(cur)
+            # At most 12 tiles: merge the shortest neighbouring pair within a clause until it fits
+            while sum(map(len, out)) > 12:
+                # Numbers and measure words join the next word first (一个, 两本), then the shortest pair
+                glue = lambda w: -1 if w[-1] in '一二两三四五六七八九十几这那每个本张件次遍把位' else 0
+                best = min(((len(cl[i]) + len(cl[i + 1]) + glue(cl[i]), j, i) for j, cl in enumerate(out) for i in range(len(cl) - 1)), default=None)
+                if not best: break
+                _, j, i = best; out[j][i:i + 2] = [out[j][i] + out[j][i + 1]]
+            return [w for cl in out for w in cl]
+        # Capital letter at the start of each sentence inside a line (你好！你…: Nǐ hǎo! Nǐ…)
+        caps = lambda t: re.sub(r'([.!?] )(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
+        talk.append(c + [caps(py_sentence(c[1])), caps(py_sentence(c[2])), line_tiles(c[2])])
+    seen = set()
+    for t in talk:
+        assert t[2] not in seen, ('duplicate reply', t[2]); seen.add(t[2])
 # Traditional characters from the word list, kept only where they differ (shown with a setting)
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
 W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
 q,r=divmod(len(W),nparts); sizes=[q+1]*r+[q]*(nparts-r)
 data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':[len(grow)]}}
+if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts
 with open(f'chinese/hsk{n}/data.js','w') as o:
     o.write(f'// HSK {n} (2025 syllabus): words and grammar patterns. Characters are practiced inside the words.\n'
             f'// Word list: chinese/data/hsk{n}.tsv. Meanings and example sentences are original to this repo.\n'
             '// Rows: words [hanzi, pinyin, en, fr, ja, ko, traditional (empty when the same)];\n'
             '// grammar [pattern, sentence with ＿, answer, [wrong options], en, fr, ja, ko, note en, note fr, note ja, note ko, sentence pinyin, [word tiles]];\n'
             '// gloss: grammar options {word: [pinyin, en, fr, ja, ko]} (empty meanings when not in the word lists).\n'
+            + ('// talk: [situation, A, B, A en, B en, A fr, B fr, A ja, B ja, A ko, B ko, A pinyin, B pinyin, [B word tiles]];\n'
+               '// situations: {id: [Chinese, en, fr, ja, ko]}.\n' if talk else '') +
             'window.ZH_LEVEL = '+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('],[','],\n[')+';\n')
 wmap={w[0]:w for w in W}; out=[]
 for l in open(tsvp):
@@ -126,4 +215,4 @@ a=f"          id: 'hsk{n}',\n"
 if a in s:
     s=s.replace(a,f"          id: 'hsk{n}', href: 'chinese/hsk{n}/',\n          parts: makeParts('chinese/study/', 'zh-hsk{n}', {{ words: {json.dumps(sizes).replace(',', ', ')}, grammar: [{len(grow)}] }}),\n")
     open(p,'w').write(s)
-print(len(W), sizes, len(grow))
+print(len(W), sizes, len(grow), 'talk', tparts)

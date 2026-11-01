@@ -111,6 +111,14 @@
     .q-ctx .q-sent { font-size: 22px; }
     .q-ctx .speak { margin: 0; }
     .opt.zh-opt.line-opt { font-size: 19px; line-height: 1.45; text-align: left; }
+    .options.lines { grid-template-columns: 1fr; }
+    :lang(ko) .opt:not(.zh-opt) { word-break: keep-all; overflow-wrap: anywhere; }
+    .q-mean.talk-b { font-size: 19px; line-height: 1.45; }
+    .q-mean.talk-b .who { vertical-align: 2px; margin-right: 4px; }
+    .sit-head { grid-column: 1 / -1; margin: 14px 2px 0; font-size: 13px; font-weight: 700; color: var(--c); }
+    .sit-head:first-child { margin-top: 0; }
+    .sit-head span { color: var(--text-3); font-weight: 600; margin-left: 4px; }
+    .q-ctx .who { background: var(--surface); }
     .talk-after .who { width: 18px; height: 18px; font-size: 10px; vertical-align: 1px; }
     .card .note { font-size: 13px; color: var(--text-2); }
     .hide-py .py { display: none; }
@@ -576,10 +584,8 @@
         </button>`;
       }
       if (kind === 'talk') {
-        const s = (D.situations && D.situations[it.sit]) || [];
         return `<button type="button" class="card talk" data-say="${esc(it.a + ' ' + it.zh)}">
           ${tick}
-          <span class="label">${esc(s[LI[lang] + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></span>
           <span class="line"><span class="who">A</span><span><span class="sent" lang="zh-CN">${esc(it.a)}</span><span class="py">${esc(it.pyA)}</span><span class="mean">${esc(it.trA[LI[lang]])}</span></span></span>
           <span class="line"><span class="who b">B</span><span><span class="sent" lang="zh-CN">${esc(it.zh)}</span><span class="py">${esc(it.py)}</span><span class="mean">${esc(it.tr[LI[lang]])}</span></span></span>
         </button>`;
@@ -614,7 +620,13 @@
     }
 
     function listHtml() {
-      return `${progressHtml()}<div class="grid ${kind === 'grammar' || kind === 'talk' ? 'wide' : ''}">${items.map(cardHtml).join('')}</div>`;
+      // Conversation parts get a heading for each situation
+      const sitHead = (it, i) => {
+        if (kind !== 'talk' || (i && items[i - 1].sit === it.sit)) return '';
+        const s = (D.situations && D.situations[it.sit]) || [];
+        return `<h3 class="sit-head">${esc(s[LI[lang] + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></h3>`;
+      };
+      return `${progressHtml()}<div class="grid ${kind === 'grammar' || kind === 'talk' ? 'wide' : ''}">${items.map((it, i) => sitHead(it, i) + cardHtml(it)).join('')}</div>`;
     }
 
     function promptHtml(it) {
@@ -643,7 +655,7 @@
         const lineA = `<span class="q-ctx"><span class="who">A</span><span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.pyA)}</span>` : ''}<span class="q-sub">${esc(it.trA[LI[lang]])}</span></span>
           <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>`;
         if (qz.type === 'reply') return `<span class="q-label">${esc(T.qReply)}</span>${lineA}`;
-        if (qz.type === 'order') return `<span class="q-label">${esc(T.qOrderReply)}</span>${lineA}<span class="q-mean">B: ${esc(it.tr[LI[lang]])}</span>`;
+        if (qz.type === 'order') return `<span class="q-label">${esc(T.qOrderReply)}</span>${lineA}<span class="q-mean talk-b"><span class="who b">B</span> ${esc(it.tr[LI[lang]])}</span>`;
         if (qz.type === 'meaning') {
           return `<span class="q-label">${esc(T.qMeaningLine)}</span><span class="q-sent" lang="zh-CN">${esc(it.zh)}</span>${py}
             <button type="button" class="speak" data-say="${esc(it.zh)}">${ICON_SPEAK}${esc(T.play)}</button>`;
@@ -739,7 +751,7 @@
       }
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
-        ${qz.type === 'order' ? orderHtml() : `<div class="options">${opts}</div>`}
+        ${qz.type === 'order' ? orderHtml() : `<div class="options${kind === 'talk' && qz.type !== 'meaning' ? ' lines' : ''}">${opts}</div>`}
         ${fb}
         ${afterHtml(it)}
         ${qz.answered ? `<button type="button" class="next-btn" id="next">${esc(T.next)}</button>` : ''}
@@ -907,7 +919,7 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-10-31.9`;
+    script.src = `../${m[1]}/data.js?v=2026-11-01.1`;
     script.onload = () => {
       D = window.ZH_LEVEL;
       if (!D || !buildItems()) { D = null; fail(T.notFound); return; }
