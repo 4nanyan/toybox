@@ -42,6 +42,7 @@
       backupSub: 'Save or load on this device',
       reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
       reviewIntro: 'What you master comes back here from the next day, spaced out (1 day, 3 days, a week…) so it stays for good.', reviewIntroCheer: 'Master your first word and your review starts tomorrow.',
+      reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
       reviewAhead: 'Get ahead',
       reviewTitle: 'Today\'s review', reviewNone: 'Nothing to review today', reviewTomorrow: n => `Tomorrow: about ${n}`, reviewGrad: n => `${n} graduated`,
       cheer: {
@@ -94,6 +95,7 @@
       backupSub: 'Enregistrer ou recharger ici',
       reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
       reviewIntro: 'Ce que vous maîtrisez revient ici dès le lendemain, à intervalles croissants (1 jour, 3 jours, une semaine…) pour rester gravé.', reviewIntroCheer: 'Maîtrisez votre premier mot : la révision commence demain.',
+      reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
       reviewAhead: 'Prendre de l\'avance',
       reviewTitle: 'Révision du jour', reviewNone: 'Rien à réviser aujourd\'hui', reviewTomorrow: n => `Demain : environ ${n}`, reviewGrad: n => `${n} acquis`,
       cheer: {
@@ -146,6 +148,7 @@
       backupSub: '在本设备保存和读取',
       reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
       reviewIntro: '掌握的内容第二天起会在这里出现，间隔逐渐拉长（1 天、3 天、1 周……），帮你牢牢记住。', reviewIntroCheer: '掌握第一个词，明天就开始复习。',
+      reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
       reviewAhead: '提前复习',
       reviewTitle: '今日复习', reviewNone: '今天没有要复习的', reviewTomorrow: n => `明天约 ${n} 个`, reviewGrad: n => `已毕业 ${n} 个`,
       cheer: {
@@ -198,6 +201,7 @@
       backupSub: '学習データの保存・読み込み',
       reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
       reviewIntro: '覚えたものは翌日からここに出てきます。1日、3日、1週間…と間隔をあけて、しっかり定着させます。', reviewIntroCheer: '最初の1語を覚えたら、明日から復習が始まります。',
+      reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
       reviewAhead: '先取り復習',
       reviewTitle: '今日の復習', reviewNone: '今日の復習はありません', reviewTomorrow: n => `明日は約${n}問`, reviewGrad: n => `卒業 ${n}`,
       cheer: {
@@ -250,6 +254,7 @@
       backupSub: '학습 기록 저장·불러오기',
       reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
       reviewIntro: '외운 단어는 다음 날부터 여기서 다시 나와요. 1일, 3일, 1주… 간격을 늘려 가며 오래 기억하게 도와줘요.', reviewIntroCheer: '첫 단어를 외우면 내일부터 복습이 시작돼요.',
+      reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
       reviewAhead: '미리 복습',
       reviewTitle: '오늘의 복습', reviewNone: '오늘은 복습할 게 없어요', reviewTomorrow: n => `내일 약 ${n}개`, reviewGrad: n => `졸업 ${n}개`,
       cheer: {
@@ -941,8 +946,10 @@
       ${due.length ? `<div class="review-pills">${due.map(([c, n]) => `<a class="review-pill" href="${root}review/?course=${c.id}" style="${colorVars(c)}" aria-label="${pick(c.name)}: ${T.reviewToday(n, minutes(n))}">${pick(c.name)} <b>${n}</b> <span aria-hidden="true">→</span></a>`).join('')}</div>` : ''}
       ${done.length ? `<p class="review-state">${ICON_CHECK} ${T.done} · ${done.map(c => pick(c.name)).join(', ')}</p>` : ''}
       ${!due.length && !done.length ? `<p class="review-state">${T.reviewNone}</p>` : ''}
-      ${!due.length ? (ahead => (ahead.length ? `<p class="review-ahead">${T.reviewAhead} · ${ahead.map(([c, n]) => `<a href="${root}review/?course=${c.id}&amp;more=1" style="${colorVars(c)}">${pick(c.name)} ${n}</a>`).join(' · ')}</p>` : ''))(
-        COURSES.map(c => [c, Math.min(R.DAILY, R.moreCount(inCourse(c.id)))]).filter(([, n]) => n)) : ''}
+      ${(extra => (extra.length ? `<p class="review-ahead">${due.length ? `${T.reviewEnough} ${T.reviewMax}` : done.length ? T.reviewMax : T.reviewAhead} · ${extra.map(([c, n]) => `<a href="${root}review/?course=${c.id}&amp;more=1" style="${colorVars(c)}">${pick(c.name)} ${n}</a>`).join(' · ')}</p>` : ''))(
+        // Everything that may be reviewed now: overdue items without limit, plus items due within 3 days
+        // (never one reviewed today); shown when it is more than today's set
+        COURSES.map(c => [c, R.moreCount(inCourse(c.id)), R.todayCount(inCourse(c.id), c.id)]).filter(([, max, n]) => max > n).map(([c, max]) => [c, max]))}
       <p class="review-foot">${[tomorrow ? T.reviewTomorrow(tomorrow) : '', grad ? T.reviewGrad(grad) : ''].filter(Boolean).join(' · ')}${tomorrow || grad ? ' — ' : ''}${cheer}</p>
     </section>`;
   }

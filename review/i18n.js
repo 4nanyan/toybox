@@ -19,7 +19,7 @@ window.I18N = {
       move: (a, b) => `Box ${a} → ${b}`, graduated: 'Graduated: this one is learned for good',
       nextIn: d => (d === 1 ? 'next review tomorrow' : `next review in ${d} days`), again: 'back tomorrow',
       doneTitle: 'Review done!', doneStats: (r, n) => `${r} of ${n} right the first time`,
-      more20: 'Review 20 more', cont: 'Continue learning', allDone: 'Nothing else to review for now. Time for something new!',
+      more20: 'Review 20 more', left: n => `up to ${n} available`, cont: 'Continue learning', allDone: 'Nothing else to review for now. Time for something new!',
       empty: 'Nothing to review right now. What you master joins the review the next day.',
       boxes: 'Your boxes', boxLabel: n => `Box ${n}`, gradLabel: 'Graduated', toCourse: 'Back to the course',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> to answer · <kbd>Enter</kbd> for next'
@@ -35,7 +35,7 @@ window.I18N = {
       move: (a, b) => `Boîte ${a} → ${b}`, graduated: 'Acquis : celui-ci est appris pour de bon',
       nextIn: d => (d === 1 ? 'prochaine révision demain' : `prochaine révision dans ${d} jours`), again: 'de retour demain',
       doneTitle: 'Révision terminée !', doneStats: (r, n) => `${r} sur ${n} justes du premier coup`,
-      more20: 'Réviser 20 de plus', cont: 'Continuer à apprendre', allDone: 'Plus rien à réviser pour l\'instant. Place à la nouveauté !',
+      more20: 'Réviser 20 de plus', left: n => `jusqu'à ${n} disponibles`, cont: 'Continuer à apprendre', allDone: 'Plus rien à réviser pour l\'instant. Place à la nouveauté !',
       empty: 'Rien à réviser pour l\'instant. Ce que vous maîtrisez rejoint la révision le lendemain.',
       boxes: 'Vos boîtes', boxLabel: n => `Boîte ${n}`, gradLabel: 'Acquis', toCourse: 'Retour au cours',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> pour répondre · <kbd>Entrée</kbd> pour continuer'
@@ -51,7 +51,7 @@ window.I18N = {
       move: (a, b) => `盒子 ${a} → ${b}`, graduated: '毕业：这个已经牢牢记住了',
       nextIn: d => (d === 1 ? '明天再复习' : `${d} 天后再复习`), again: '明天再出现',
       doneTitle: '复习完成！', doneStats: (r, n) => `${n} 个中有 ${r} 个一次答对`,
-      more20: '再复习 20 个', cont: '继续学习新内容', allDone: '现在没有要复习的了。去学点新的吧！',
+      more20: '再复习 20 个', left: n => `最多还有 ${n} 个`, cont: '继续学习新内容', allDone: '现在没有要复习的了。去学点新的吧！',
       empty: '现在没有要复习的内容。掌握的内容第二天开始进入复习。',
       boxes: '我的盒子', boxLabel: n => `盒子 ${n}`, gradLabel: '已毕业', toCourse: '返回课程',
       hint: '按 <kbd>1</kbd>–<kbd>4</kbd> 作答 · <kbd>Enter</kbd> 下一题'
@@ -67,7 +67,7 @@ window.I18N = {
       move: (a, b) => `箱 ${a} → ${b}`, graduated: '卒業：これはもう身につきました',
       nextIn: d => (d === 1 ? '次の復習は明日' : `次の復習は${d}日後`), again: '明日また出ます',
       doneTitle: '復習完了！', doneStats: (r, n) => `${n}問中${r}問を一度で正解`,
-      more20: 'あと20問復習する', cont: '学習を続ける', allDone: '今のところ復習はもうありません。新しいことに進みましょう！',
+      more20: 'あと20問復習する', left: n => `最大あと${n}問`, cont: '学習を続ける', allDone: '今のところ復習はもうありません。新しいことに進みましょう！',
       empty: '今は復習するものがありません。覚えたものは翌日から復習に入ります。',
       boxes: 'あなたの箱', boxLabel: n => `箱${n}`, gradLabel: '卒業', toCourse: 'コースに戻る',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> で回答 · <kbd>Enter</kbd> で次へ'
@@ -83,7 +83,7 @@ window.I18N = {
       move: (a, b) => `상자 ${a} → ${b}`, graduated: '졸업: 이제 완전히 외웠어요',
       nextIn: d => (d === 1 ? '다음 복습은 내일' : `다음 복습은 ${d}일 뒤`), again: '내일 다시 나와요',
       doneTitle: '복습 끝!', doneStats: (r, n) => `${n}개 중 ${r}개를 한 번에 맞혔어요`,
-      more20: '20개 더 복습', cont: '새 진도 이어서 하기', allDone: '지금은 더 복습할 게 없어요. 새로운 걸 배워 봐요!',
+      more20: '20개 더 복습', left: n => `최대 ${n}개 더 가능`, cont: '새 진도 이어서 하기', allDone: '지금은 더 복습할 게 없어요. 새로운 걸 배워 봐요!',
       empty: '지금은 복습할 게 없어요. 외운 건 다음 날부터 복습에 들어가요.',
       boxes: '내 상자', boxLabel: n => `상자 ${n}`, gradLabel: '졸업', toCourse: '코스로 돌아가기',
       hint: '<kbd>1</kbd>–<kbd>4</kbd>로 답하기 · <kbd>Enter</kbd>로 다음'
