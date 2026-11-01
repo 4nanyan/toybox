@@ -64,6 +64,9 @@ Hiragana and Hangul); conversation lines are left out (too long for the lanes). 
 60-second runs with every box (time-bound, so scores stay comparable as the word count grows); playing
 never moves words between review boxes. A course opens on pack 00 when it holds words, else on pack 01.
 A run quit early shows STOPPED instead of a rank, in every pack.
+Each pack's 60-second and all-cards buttons show the best run at the chosen difficulty (records are kept per
+difficulty; resetting a study part does not touch them). The review-box pack saves only the boxes turned off,
+so a box that fills up later is played by default.
 
 **Adding review to a new app or language:** (1) the app saves `{ mastered: [...] }` under a
 `storageKey` listed in `shared/toybox.js` (already required); the home and course pages then keep the
