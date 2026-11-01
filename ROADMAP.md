@@ -11,14 +11,14 @@ and what to build next, so any new session can continue without the earlier conv
 | `japanese/` | Course page | Hiragana live; Hiragana 2, Katakana 1-2, JLPT N5-N1 "coming soon" |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
-| `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (44); characters are practiced inside the words; data in `data.js` |
-| `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 1 grammar part (32) |
-| `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 1 grammar part (33) |
-| `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 1 grammar part (31) |
-| `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 1 grammar part (30) |
-| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 1 grammar part (30) |
+| `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (44), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
+| `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 1 grammar part (32), 2 conversation parts (60 exchanges) |
+| `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 1 grammar part (33), 2 conversation parts (60 exchanges) |
+| `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 1 grammar part (31), 2 conversation parts (60 exchanges) |
+| `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 1 grammar part (30), 2 conversation parts (60 exchanges) |
+| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 1 grammar part (30), 2 conversation parts (60 exchanges) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
-| `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); optional traditional characters |
+| `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
 | `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
@@ -26,6 +26,23 @@ and what to build next, so any new session can continue without the earlier conv
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | 60-second rhythm rounds for every live track; lobby with a track wheel; nothing saved |
+
+## Chinese situational conversation
+
+Every HSK level has a third kind next to words and grammar: `talk`, 2 parts of 30 everyday exchanges
+(10 situations of 6 each, e.g. HSK 1 greetings and shopping, HSK 6 crisis handling and legal matters).
+An exchange is A says something, B replies; the learner practices B. Questions: pick the reply that fits A
+(wrong replies come from other situations first), put B's words in order, B's meaning, and listening.
+
+- Source: `chinese/data/src/hsk<N>-talk.txt`, one exchange per line
+  `situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko`, situations as `@id|Chinese|en|fr|ja|ko`,
+  `=== part 2` starts the second part. Write all four translations together; lines are original.
+- Build: `python3 chinese/tools/build_level.py <N> <word parts>` adds `talk` and `situations` to
+  `chinese/hsk<N>/data.js` (pinyin with tone changes, word tiles of at most 12). Words outside the HSK
+  lists get fixed readings in `OVR` so they are read as words, not one character at a time.
+- Check: `python3 chinese/tools/check_talk.py <N>` lists words above the level or outside the lists.
+- Saved progress: `zh-hsk<N>-talk-<n>-v1`, keyed by the B sentence, so reordering lines keeps progress.
+- The arcade still uses only the word parts.
 
 ## How a studio app works (copy `hangul/` for a new one)
 
@@ -111,6 +128,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   1120px; the home page shows three course cards per row; course and level pages split into a
   sticky left column (header and Continue card) and the step list on the right; the word and
   sentence lists in the study apps spread out, while practice stays a focused 720px column.
+- Auto next (a right answer moves on by itself) is off by default in every study app and remembered
+  once turned on (stored as `autoNext`; the older `auto` field is ignored).
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 

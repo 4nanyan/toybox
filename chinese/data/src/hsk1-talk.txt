@@ -1,0 +1,74 @@
+# HSK 1 everyday exchanges, original to this repo. A says something, B replies.
+# Columns: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko
+@greet|认识新朋友|Meeting someone new|Faire connaissance|はじめての人と|처음 만난 사람과
+@family|家人|Family|La famille|家族|가족
+@time|时间和日子|Time and dates|L'heure et les dates|時間と日にち|시간과 날짜
+@food|在饭馆|At a restaurant|Au restaurant|レストランで|식당에서
+@shop|买东西|Shopping|Faire des achats|買い物|물건 사기
+@way|问路|Asking the way|Demander son chemin|道をたずねる|길 묻기
+@school|在学校|At school|À l'école|学校で|학교에서
+@weather|天气|The weather|La météo|天気|날씨
+@phone|打电话|On the phone|Au téléphone|電話で|전화하기
+@plans|约朋友|Making plans|Prendre rendez-vous|友だちを誘う|친구와 약속하기
+=== part 1
+greet|你好！你叫什么名字？|你好，我叫王小月。|Hi! What's your name?|Hi, my name is Wang Xiaoyue.|Bonjour ! Comment tu t'appelles ?|Bonjour, je m'appelle Wang Xiaoyue.|こんにちは！お名前は？|こんにちは、王小月です。|안녕하세요! 이름이 뭐예요?|안녕하세요, 저는 왕샤오웨예요.
+greet|认识你很高兴。|认识你我也很高兴。|Nice to meet you.|Nice to meet you too.|Enchanté de te connaître.|Moi aussi, enchanté.|お会いできてうれしいです。|私もお会いできてうれしいです。|만나서 반가워요.|저도 만나서 반가워요.
+greet|你是哪国人？|我是中国人。|Where are you from?|I'm Chinese.|Tu es de quel pays ?|Je suis chinois.|どちらの国の方ですか？|中国人です。|어느 나라 사람이에요?|저는 중국 사람이에요.
+greet|你今年多大？|我今年二十岁。|How old are you?|I'm twenty.|Tu as quel âge ?|J'ai vingt ans.|今年おいくつですか？|今年二十歳です。|올해 몇 살이에요?|올해 스무 살이에요.
+greet|你是学生吗？|是，我是大学生。|Are you a student?|Yes, I'm a university student.|Tu es étudiant ?|Oui, je suis à l'université.|学生ですか？|はい、大学生です。|학생이에요?|네, 대학생이에요.
+greet|你住在哪儿？|我住在学校里。|Where do you live?|I live on campus.|Tu habites où ?|J'habite sur le campus.|どこに住んでいますか？|学校の中に住んでいます。|어디에 살아요?|학교 안에 살아요.
+family|你家有几个人？|我家有四个人。|How many people are in your family?|There are four of us.|Vous êtes combien dans ta famille ?|Nous sommes quatre.|何人家族ですか？|四人家族です。|가족이 몇 명이에요?|우리 가족은 네 명이에요.
+family|这是你妈妈吗？|不是，这是我姐姐。|Is this your mum?|No, that's my older sister.|C'est ta mère ?|Non, c'est ma grande sœur.|こちらはお母さんですか？|いいえ、姉です。|이분이 어머니예요?|아니요, 우리 언니예요.
+family|你有哥哥吗？|没有，我有一个弟弟。|Do you have an older brother?|No, I have a younger brother.|Tu as un grand frère ?|Non, j'ai un petit frère.|お兄さんはいますか？|いいえ、弟が一人います。|오빠나 형 있어요?|아니요, 남동생이 한 명 있어요.
+family|你爸爸做什么工作？|他是医生，在医院工作。|What does your dad do?|He's a doctor; he works at a hospital.|Que fait ton père ?|Il est médecin, il travaille à l'hôpital.|お父さんのお仕事は何ですか？|医者で、病院で働いています。|아버지는 무슨 일을 하세요?|의사예요. 병원에서 일하세요.
+family|你女儿几岁了？|她今年六岁，上小学了。|How old is your daughter?|She's six and has started primary school.|Ta fille a quel âge ?|Elle a six ans, elle est entrée à l'école primaire.|娘さんはいくつですか？|今年六歳で、小学校に入りました。|따님은 몇 살이에요?|올해 여섯 살이고 초등학교에 들어갔어요.
+family|你家的狗叫什么？|它叫小白，非常好玩儿。|What's your dog called?|He's called Xiaobai; he's great fun.|Comment s'appelle ton chien ?|Il s'appelle Xiaobai, il est très drôle.|お家の犬の名前は？|シャオバイです。とても面白いですよ。|집 강아지 이름이 뭐예요?|샤오바이예요. 정말 재미있어요.
+time|现在几点？|现在八点半。|What time is it?|It's half past eight.|Quelle heure est-il ?|Il est huit heures et demie.|今何時ですか？|八時半です。|지금 몇 시예요?|지금 여덟 시 반이에요.
+time|今天几月几号？|今天十月三十一号。|What's the date today?|It's the thirty-first of October.|On est le combien aujourd'hui ?|On est le trente et un octobre.|今日は何月何日ですか？|十月三十一日です。|오늘 몇 월 며칠이에요?|오늘은 시월 삼십일 일이에요.
+time|今天星期几？|今天星期五。|What day is it today?|It's Friday.|On est quel jour aujourd'hui ?|On est vendredi.|今日は何曜日ですか？|金曜日です。|오늘 무슨 요일이에요?|오늘은 금요일이에요.
+time|你几点上班？|我早上九点上班。|What time do you start work?|I start at nine in the morning.|Tu commences le travail à quelle heure ?|Je commence à neuf heures du matin.|何時に出勤しますか？|朝九時に出勤します。|몇 시에 출근해요?|아침 아홉 시에 출근해요.
+time|你晚上几点睡觉？|我晚上十一点睡觉。|What time do you go to bed?|I go to bed at eleven.|Tu te couches à quelle heure ?|Je me couche à onze heures.|夜は何時に寝ますか？|夜十一時に寝ます。|밤에 몇 시에 자요?|밤 열한 시에 자요.
+time|明天是星期天吗？|不是，明天是星期六。|Is tomorrow Sunday?|No, tomorrow is Saturday.|Demain, c'est dimanche ?|Non, demain c'est samedi.|明日は日曜日ですか？|いいえ、明日は土曜日です。|내일이 일요일이에요?|아니요, 내일은 토요일이에요.
+food|你们几个人？|我们两个人。|How many of you are there?|Just the two of us.|Vous êtes combien ?|Nous sommes deux.|何名様ですか？|二人です。|몇 분이세요?|두 명이에요.
+food|你们想吃什么？|我们要米饭和饺子。|What would you like to eat?|We'd like rice and dumplings.|Qu'est-ce que vous voulez manger ?|Nous voudrions du riz et des raviolis.|何を召し上がりますか？|ご飯とギョーザをお願いします。|뭐 드시겠어요?|밥이랑 만두 주세요.
+food|你想喝什么？|请给我一杯茶。|What would you like to drink?|A cup of tea, please.|Qu'est-ce que tu veux boire ?|Un thé, s'il vous plaît.|何を飲みますか？|お茶を一杯ください。|뭐 마실래요?|차 한 잔 주세요.
+food|这个菜好吃吗？|非常好吃，你也吃一点儿吧。|Is this dish good?|It's really good. Have some too.|Ce plat est bon ?|Très bon, goûte-en un peu toi aussi.|この料理おいしいですか？|すごくおいしいです。あなたも少し食べてみて。|이 음식 맛있어요?|정말 맛있어요. 당신도 좀 드세요.
+food|你们还要什么？|不要了，谢谢。|Would you like anything else?|No, that's all, thank you.|Vous désirez autre chose ?|Non, merci, c'est tout.|ほかに何かいりますか？|もう大丈夫です。ありがとう。|더 필요하신 거 있으세요?|아니요, 됐어요. 감사합니다.
+food|请问，我们的饭多少钱？|一百二十块。|Excuse me, how much is our meal?|A hundred and twenty yuan.|Excusez-moi, combien pour notre repas ?|Cent vingt yuans.|すみません、お会計はいくらですか？|百二十元です。|저기요, 저희 밥값 얼마예요?|백이십 위안이에요.
+shop|这个苹果多少钱？|三块钱一个。|How much are these apples?|Three yuan each.|Combien coûtent ces pommes ?|Trois yuans pièce.|このリンゴはいくらですか？|一個三元です。|이 사과 얼마예요?|한 개에 삼 위안이에요.
+shop|你想买什么？|我想买一件衣服。|What would you like to buy?|I'd like to buy something to wear.|Qu'est-ce que tu veux acheter ?|Je voudrais acheter un vêtement.|何を買いたいですか？|服を一着買いたいです。|뭘 사고 싶어요?|옷을 한 벌 사고 싶어요.
+shop|这件衣服太贵了。|那件便宜，你看看。|This one is too expensive.|That one's cheaper, have a look.|Ce vêtement est trop cher.|Celui-là est moins cher, regarde.|この服は高すぎます。|あれは安いですよ。見てみてください。|이 옷은 너무 비싸요.|저건 싸요. 한번 보세요.
+shop|有大一点儿的吗？|有，你看这件怎么样？|Do you have a bigger one?|Yes, how about this one?|Vous l'avez en plus grand ?|Oui, que pensez-vous de celui-ci ?|もう少し大きいのはありますか？|ありますよ。これはどうですか？|좀 더 큰 거 있어요?|있어요. 이건 어때요?
+shop|这里卖牛奶吗？|卖，在那边。|Do you sell milk here?|Yes, it's over there.|Vous vendez du lait ici ?|Oui, c'est par là.|ここで牛乳を売っていますか？|はい、あちらです。|여기 우유 팔아요?|네, 저쪽에 있어요.
+shop|我买两个面包。|好的，十块钱。|Two pieces of bread, please.|Sure, that's ten yuan.|Je prends deux pains.|D'accord, ça fait dix yuans.|パンを二つください。|はい、十元です。|빵 두 개 주세요.|네, 십 위안이에요.
+=== part 2
+way|请问，书店在哪儿？|在那边，饭店的后边。|Excuse me, where's the bookshop?|Over there, behind the restaurant.|Excusez-moi, où est la librairie ?|Par là, derrière le restaurant.|すみません、本屋はどこですか？|あちらです。レストランの後ろです。|실례지만 서점이 어디예요?|저쪽이요. 식당 뒤에 있어요.
+way|医院在哪里？|在火车站那边，你坐出租车去吧。|Where's the hospital?|Near the train station. Take a taxi.|Où est l'hôpital ?|Du côté de la gare. Prends un taxi.|病院はどこですか？|駅のほうです。タクシーで行ってください。|병원이 어디예요?|기차역 쪽이에요. 택시 타고 가세요.
+way|这里有超市吗？|有，前边就有一个。|Is there a supermarket around here?|Yes, there's one just ahead.|Il y a un supermarché par ici ?|Oui, il y en a un juste devant.|この辺にスーパーはありますか？|ありますよ。すぐ前に一つあります。|여기 슈퍼 있어요?|네, 바로 앞에 하나 있어요.
+way|你知道电影院在哪儿吗？|知道，在中国饭店的后边。|Do you know where the cinema is?|Yes, behind the China Restaurant.|Tu sais où est le cinéma ?|Oui, derrière le restaurant Chine.|映画館がどこにあるか知っていますか？|知っています。中国飯店の後ろです。|영화관이 어디 있는지 알아요?|알아요. 중국 식당 뒤에 있어요.
+way|我们坐火车去还是开车去？|坐火车吧，火车上可以睡觉。|Shall we go by train or drive?|Let's take the train; we can sleep on it.|On y va en train ou en voiture ?|En train, on pourra dormir.|電車で行く？それとも車で行く？|電車にしよう。電車なら寝られるから。|기차 타고 갈까요, 차 몰고 갈까요?|기차 타요. 기차에서 잘 수 있잖아요.
+way|出租车来了吗？|来了，在外边。|Is the taxi here?|Yes, it's outside.|Le taxi est arrivé ?|Oui, il est dehors.|タクシーは来ましたか？|来ました。外にいます。|택시 왔어요?|왔어요. 밖에 있어요.
+school|你们几点上课？|我们上午八点上课。|What time do your classes start?|Classes start at eight in the morning.|Vos cours commencent à quelle heure ?|À huit heures du matin.|何時から授業ですか？|午前八時からです。|몇 시에 수업 시작해요?|오전 여덟 시에 시작해요.
+school|你的中文老师是谁？|是王老师，她很好。|Who's your Chinese teacher?|Ms Wang. She's very nice.|Qui est ton professeur de chinois ?|C'est Mme Wang, elle est très gentille.|中国語の先生はだれですか？|王先生です。とてもいい先生です。|중국어 선생님이 누구예요?|왕 선생님이에요. 아주 좋으세요.
+school|你会写这个字吗？|会，我写给你看。|Can you write this character?|Yes, I'll show you.|Tu sais écrire ce caractère ?|Oui, je vais te montrer.|この字を書けますか？|書けますよ。書いて見せますね。|이 글자 쓸 줄 알아요?|알아요. 써서 보여 줄게요.
+school|你喜欢学汉语吗？|喜欢，我觉得汉语很好玩儿。|Do you like learning Chinese?|Yes, I think Chinese is fun.|Tu aimes apprendre le chinois ?|Oui, je trouve le chinois amusant.|中国語の勉強は好きですか？|好きです。中国語は面白いと思います。|중국어 공부 좋아해요?|좋아해요. 중국어가 재미있는 것 같아요.
+school|你的书在哪儿？|在桌子上。|Where's your book?|On the table.|Où est ton livre ?|Sur la table.|あなたの本はどこですか？|机の上です。|당신 책 어디 있어요?|책상 위에 있어요.
+school|下课了，我们去吃饭吧。|好，我们去学校的饭店。|Class is over, let's go and eat.|OK, let's go to the school canteen.|Le cours est fini, allons manger.|D'accord, allons au restaurant de l'école.|授業が終わったね。ご飯を食べに行こう。|うん、学校のレストランに行こう。|수업 끝났어요. 밥 먹으러 가요.|좋아요. 학교 식당에 가요.
+weather|今天天气怎么样？|今天很热。|What's the weather like today?|It's hot today.|Quel temps fait-il aujourd'hui ?|Il fait chaud aujourd'hui.|今日の天気はどうですか？|今日は暑いです。|오늘 날씨 어때요?|오늘은 더워요.
+weather|明天下雨吗？|不下，明天天气很好。|Will it rain tomorrow?|No, it'll be nice tomorrow.|Il va pleuvoir demain ?|Non, il fera beau demain.|明日は雨が降りますか？|降りません。明日はいい天気です。|내일 비 와요?|안 와요. 내일은 날씨가 좋아요.
+weather|外边冷不冷？|有点儿冷，多穿一点儿衣服。|Is it cold outside?|A bit. Wear something warm.|Il fait froid dehors ?|Un peu, couvre-toi bien.|外は寒いですか？|少し寒いです。一枚多く着てね。|밖에 추워요?|좀 추워요. 옷 좀 더 입어요.
+weather|北京下雪了吗？|下了，昨天下了很大的雪。|Has it snowed in Beijing?|Yes, there was heavy snow yesterday.|Il a neigé à Pékin ?|Oui, il a beaucoup neigé hier.|北京は雪が降りましたか？|降りました。昨日は大雪でした。|베이징에 눈 왔어요?|왔어요. 어제 눈이 많이 왔어요.
+weather|下雨了，我们还去吗？|不去了，在家看电视吧。|It's raining. Are we still going?|Let's not. We'll watch TV at home.|Il pleut. On y va quand même ?|Non, regardons la télé à la maison.|雨が降ってきた。まだ行く？|やめよう。家でテレビを見よう。|비 오네요. 그래도 갈 거예요?|가지 말고 집에서 텔레비전 봐요.
+weather|今天太热了！|是啊，喝点儿水吧。|It's so hot today!|It is. Drink some water.|Qu'est-ce qu'il fait chaud aujourd'hui !|Oui, bois un peu d'eau.|今日は暑すぎる！|本当だね。水を飲んで。|오늘 너무 더워요!|그러게요. 물 좀 마셔요.
+phone|喂，你好！请问王先生在吗？|他不在，他去上班了。|Hello! Is Mr Wang there, please?|He's not in; he's gone to work.|Allô, bonjour ! M. Wang est là, s'il vous plaît ?|Il n'est pas là, il est parti travailler.|もしもし、こんにちは。王さんはいらっしゃいますか？|いません。仕事に行きました。|여보세요, 안녕하세요! 왕 선생님 계세요?|안 계세요. 출근하셨어요.
+phone|你的手机号是多少？|我写在这里了，你看。|What's your mobile number?|I've written it here, look.|C'est quoi ton numéro de portable ?|Je l'ai écrit ici, regarde.|携帯の番号は何番ですか？|ここに書きました。見てください。|휴대폰 번호가 뭐예요?|여기 써 놨어요. 보세요.
+phone|你在做什么呢？|我在家看书呢。|What are you doing?|I'm reading at home.|Qu'est-ce que tu fais ?|Je lis à la maison.|何をしているの？|家で本を読んでいるよ。|뭐 하고 있어요?|집에서 책 읽고 있어요.
+phone|喂，你现在在哪儿？|我在电影院外边呢。|Hello, where are you now?|I'm outside the cinema.|Allô, tu es où ?|Je suis devant le cinéma.|もしもし、今どこ？|映画館の外にいるよ。|여보세요, 지금 어디예요?|영화관 밖에 있어요.
+phone|你明天能来吗？|能，我下午三点去你家。|Can you come tomorrow?|Yes, I'll come to your place at three.|Tu peux venir demain ?|Oui, je viens chez toi à trois heures.|明日来られますか？|はい、午後三時にお宅に行きます。|내일 올 수 있어요?|네, 오후 세 시에 집으로 갈게요.
+phone|我听不见，你说什么？|我说，我们明天见！|I can't hear you. What did you say?|I said, see you tomorrow!|Je ne t'entends pas, tu dis quoi ?|Je dis : à demain !|聞こえないよ。何て言ったの？|明日会おうって言ったの！|안 들려요. 뭐라고요?|내일 보자고요!
+plans|明天晚上我们去看电影吧。|好啊，几点见？|Let's see a film tomorrow evening.|Sure, what time shall we meet?|Allons voir un film demain soir.|D'accord, on se retrouve à quelle heure ?|明日の夜、映画を見に行こうよ。|いいね、何時に会う？|내일 저녁에 영화 보러 가요.|좋아요. 몇 시에 만날까요?
+plans|你星期天有时间吗？|有，你想做什么？|Are you free on Sunday?|Yes, what do you want to do?|Tu es libre dimanche ?|Oui, tu veux faire quoi ?|日曜日は時間ある？|あるよ。何がしたい？|일요일에 시간 있어요?|있어요. 뭐 하고 싶어요?
+plans|我们去哪儿吃饭？|去那个新饭店吧，我朋友说那里的菜很好吃。|Where shall we eat?|Let's try that new restaurant. My friend says the food is great.|On mange où ?|Allons au nouveau restaurant, mon ami dit que c'est très bon.|どこでご飯を食べる？|あの新しいレストランに行こう。友だちがおいしいって言ってた。|어디서 밥 먹을까요?|그 새 식당에 가요. 친구가 음식이 맛있대요.
+plans|你想去喝茶吗？|不了，我今天有点儿忙。|Do you want to go for tea?|Not today, I'm a bit busy.|Tu veux aller boire un thé ?|Non merci, je suis un peu occupé aujourd'hui.|お茶しに行かない？|今日はやめておく。ちょっと忙しいんだ。|차 마시러 갈래요?|아니요, 오늘은 좀 바빠요.
+plans|我们中午在哪儿见？|在书店里见吧。|Where shall we meet at noon?|Let's meet in the bookshop.|On se retrouve où à midi ?|Retrouvons-nous dans la librairie.|お昼はどこで会う？|本屋の中で会おう。|점심때 어디서 만날까요?|서점 안에서 만나요.
+plans|对不起，我今天不能去了。|没关系，我们明天再去。|Sorry, I can't make it today.|No problem, we'll go tomorrow.|Désolé, je ne peux pas venir aujourd'hui.|Pas de souci, on ira demain.|ごめん、今日は行けなくなった。|大丈夫。明日また行こう。|미안해요. 오늘은 못 가게 됐어요.|괜찮아요. 내일 가요.

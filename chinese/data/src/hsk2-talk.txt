@@ -1,0 +1,74 @@
+# HSK 2 everyday exchanges, original to this repo. A says something, B replies.
+# Columns: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko
+@transport|坐车出门|Getting around|Se déplacer|乗り物で出かける|교통수단 이용하기
+@doctor|看病|At the doctor's|Chez le médecin|病院で|병원에서
+@hobby|爱好|Hobbies|Les loisirs|趣味|취미
+@hotel|在酒店|At a hotel|À l'hôtel|ホテルで|호텔에서
+@birthday|过生日|Birthdays|Les anniversaires|誕生日|생일
+@home|在家里|At home|À la maison|家で|집에서
+@office|在公司|At the office|Au bureau|会社で|회사에서
+@trip|旅游|Travel plans|Projets de voyage|旅行|여행
+@sport|运动|Sport|Le sport|スポーツ|운동
+@cafe|在咖啡店|At a café|Au café|カフェで|카페에서
+=== part 1
+transport|去机场坐地铁还是打车？|坐地铁吧，打车太慢了。|Shall we take the metro or a taxi to the airport?|The metro. A taxi would be too slow.|Pour l'aéroport, on prend le métro ou un taxi ?|Le métro, le taxi serait trop lent.|空港まで地下鉄で行く？タクシーで行く？|地下鉄にしよう。タクシーは遅すぎる。|공항까지 지하철 탈까요, 택시 탈까요?|지하철 타요. 택시는 너무 느려요.
+transport|请问，这路公交车到火车站吗？|到，坐五站就到了。|Excuse me, does this bus go to the train station?|Yes, it's five stops from here.|Excusez-moi, ce bus va à la gare ?|Oui, c'est à cinq arrêts.|すみません、このバスは駅まで行きますか？|行きますよ。五つ目で着きます。|실례지만 이 버스 기차역에 가요?|가요. 다섯 정거장 가면 돼요.
+transport|从你家到公司要多长时间？|走路要二十分钟。|How long does it take from your home to work?|Twenty minutes on foot.|Il te faut combien de temps pour aller au bureau ?|Vingt minutes à pied.|家から会社までどのくらいかかりますか？|歩いて二十分です。|집에서 회사까지 얼마나 걸려요?|걸어서 이십 분 걸려요.
+transport|车站离这儿远吗？|不远，往前走就到了。|Is the station far from here?|No, just keep going straight.|La gare est loin d'ici ?|Non, continuez tout droit et vous y êtes.|駅はここから遠いですか？|遠くないです。まっすぐ行けば着きます。|역이 여기서 멀어요?|안 멀어요. 앞으로 쭉 가면 돼요.
+transport|你的机票买好了吗？|已经买好了，是明天早上的。|Have you bought your plane ticket?|Yes, it's for tomorrow morning.|Tu as acheté ton billet d'avion ?|Oui, c'est pour demain matin.|飛行機のチケットはもう買った？|もう買ったよ。明日の朝の便。|비행기표 샀어요?|벌써 샀어요. 내일 아침 거예요.
+transport|快走吧，车要开了！|等等我，我马上来！|Hurry up, the bus is about to leave!|Wait for me, I'm coming!|Dépêche-toi, le bus va partir !|Attends-moi, j'arrive !|早く、バスが出ちゃうよ！|待って、すぐ行く！|빨리 와요, 차 떠나요!|기다려요, 금방 갈게요!
+doctor|你哪儿不舒服？|我头疼，身体很累。|What seems to be the problem?|I have a headache and feel very tired.|Qu'est-ce qui ne va pas ?|J'ai mal à la tête et je suis très fatigué.|どこが悪いんですか？|頭が痛くて、体がとてもだるいです。|어디가 불편하세요?|머리가 아프고 몸이 많이 피곤해요.
+doctor|你病了几天了？|已经三天了。|How long have you been ill?|Three days now.|Tu es malade depuis combien de jours ?|Ça fait déjà trois jours.|何日前から具合が悪いですか？|もう三日になります。|아픈 지 며칠 됐어요?|벌써 사흘 됐어요.
+doctor|这个药怎么吃？|一天三次，饭后吃。|How should I take this medicine?|Three times a day, after meals.|Comment je prends ce médicament ?|Trois fois par jour, après les repas.|この薬はどう飲みますか？|一日三回、食後に飲んでください。|이 약은 어떻게 먹어요?|하루 세 번, 식후에 드세요.
+doctor|我明天能去上班吗？|最好在家休息两天。|Can I go back to work tomorrow?|Better rest at home for two days.|Je peux retourner au travail demain ?|Mieux vaut te reposer deux jours à la maison.|明日は仕事に行けますか？|二日ほど家で休んだほうがいいですよ。|내일 출근해도 돼요?|이틀 정도 집에서 쉬는 게 좋아요.
+doctor|你的眼睛怎么红了？|昨天晚上看手机看得太晚了。|Why are your eyes so red?|I was on my phone too late last night.|Pourquoi tu as les yeux rouges ?|J'ai regardé mon téléphone trop tard hier soir.|どうして目が赤いの？|昨日の夜、遅くまでスマホを見ていたから。|눈이 왜 빨개요?|어젯밤에 늦게까지 휴대폰을 봤거든요.
+doctor|这附近有药店吗？|有，医院旁边就有一个。|Is there a pharmacy near here?|Yes, right next to the hospital.|Il y a une pharmacie près d'ici ?|Oui, juste à côté de l'hôpital.|この近くに薬局はありますか？|ありますよ。病院のすぐ隣です。|이 근처에 약국 있어요?|있어요. 병원 바로 옆에 있어요.
+hobby|你有什么爱好？|我喜欢跑步和游泳。|What are your hobbies?|I like running and swimming.|Quels sont tes loisirs ?|J'aime courir et nager.|趣味は何ですか？|ジョギングと水泳が好きです。|취미가 뭐예요?|달리기랑 수영을 좋아해요.
+hobby|你会唱中文歌吗？|会唱一点儿，但是唱得不好。|Can you sing Chinese songs?|A little, but not very well.|Tu sais chanter des chansons chinoises ?|Un peu, mais je chante mal.|中国語の歌を歌えますか？|少しだけ。でも上手じゃないです。|중국어 노래 부를 줄 알아요?|조금요. 그런데 잘 못 불러요.
+hobby|你经常看电影吗？|不经常，我更喜欢看书。|Do you often watch films?|Not really. I prefer reading.|Tu vas souvent au cinéma ?|Pas souvent, je préfère lire.|よく映画を見ますか？|あまり。本を読むほうが好きです。|영화 자주 봐요?|자주는 안 봐요. 책 읽는 걸 더 좋아해요.
+hobby|周末你一般做什么？|有时候在家画画，有时候出去玩儿。|What do you usually do at weekends?|Sometimes I paint at home, sometimes I go out.|Qu'est-ce que tu fais le week-end, d'habitude ?|Parfois je peins à la maison, parfois je sors.|週末はたいてい何をしていますか？|家で絵を描いたり、出かけたりします。|주말에 보통 뭐 해요?|집에서 그림을 그리기도 하고 놀러 나가기도 해요.
+hobby|你跳舞跳得真好！|谢谢，我从小就开始学了。|You dance really well!|Thanks, I started learning as a child.|Tu danses vraiment bien !|Merci, j'ai commencé à apprendre petit.|ダンスが本当に上手ですね！|ありがとう。小さいころから習っています。|춤 정말 잘 춰요!|고마워요. 어릴 때부터 배웠어요.
+hobby|你喜欢什么颜色？|我最喜欢绿色。|What's your favourite colour?|Green is my favourite.|Quelle est ta couleur préférée ?|Je préfère le vert.|何色が好きですか？|緑がいちばん好きです。|무슨 색을 좋아해요?|초록색을 제일 좋아해요.
+hotel|你好，我想要一个房间。|好的，请问您住几天？|Hello, I'd like a room.|Certainly. How many nights will you stay?|Bonjour, je voudrais une chambre.|Bien sûr, vous restez combien de nuits ?|こんにちは、部屋をお願いしたいんですが。|かしこまりました。何泊されますか？|안녕하세요, 방 하나 주세요.|네, 며칠 묵으실 거예요?
+hotel|房间里可以上网吗？|可以，密码在桌子上。|Is there internet in the room?|Yes, the password is on the desk.|Il y a internet dans la chambre ?|Oui, le mot de passe est sur le bureau.|部屋でインターネットは使えますか？|使えます。パスワードは机の上にあります。|방에서 인터넷 돼요?|돼요. 비밀번호는 책상 위에 있어요.
+hotel|早饭几点开始？|早上七点开始，在二楼。|What time is breakfast?|From seven, on the second floor.|Le petit-déjeuner commence à quelle heure ?|À sept heures, au premier étage.|朝食は何時からですか？|朝七時から、二階です。|조식은 몇 시부터예요?|아침 일곱 시부터고 이 층이에요.
+hotel|我的房间太冷了。|对不起，我马上让人去看看。|My room is too cold.|I'm sorry, I'll send someone right away.|Ma chambre est trop froide.|Désolé, j'envoie quelqu'un tout de suite.|部屋が寒すぎます。|申し訳ありません。すぐに人を行かせます。|방이 너무 추워요.|죄송합니다. 바로 사람을 보낼게요.
+hotel|酒店附近有饭馆吗？|有很多，出门往右走就是。|Are there restaurants near the hotel?|Lots. Turn right as you go out.|Il y a des restaurants près de l'hôtel ?|Plein, tournez à droite en sortant.|ホテルの近くにレストランはありますか？|たくさんありますよ。出て右に行ってください。|호텔 근처에 식당 있어요?|많아요. 나가서 오른쪽으로 가면 돼요.
+hotel|我可以把包放在这儿吗？|可以，您下午来拿就行。|Can I leave my bag here?|Of course, just collect it this afternoon.|Je peux laisser mon sac ici ?|Bien sûr, vous le reprendrez cet après-midi.|荷物をここに置いてもいいですか？|はい、午後に取りに来てください。|가방 여기 둬도 돼요?|네, 오후에 찾으러 오시면 돼요.
+birthday|祝你生日快乐！|谢谢！你还记得我的生日！|Happy birthday!|Thanks! You remembered my birthday!|Joyeux anniversaire !|Merci ! Tu t'es souvenu de mon anniversaire !|お誕生日おめでとう！|ありがとう！覚えていてくれたんだね！|생일 축하해요!|고마워요! 제 생일을 기억하고 있었네요!
+birthday|这是送给你的，打开看看吧。|哇，是手表！我非常喜欢。|This is for you. Open it.|Wow, a watch! I love it.|C'est pour toi, ouvre-le.|Oh, une montre ! Je l'adore.|これ、プレゼント。開けてみて。|わあ、腕時計！すごくうれしい。|이거 선물이에요. 열어 봐요.|와, 손목시계네요! 정말 마음에 들어요.
+birthday|你今年的生日想怎么过？|想跟家人一起吃顿饭。|How do you want to spend your birthday this year?|I'd like to have a meal with my family.|Comment veux-tu fêter ton anniversaire cette année ?|J'aimerais dîner en famille.|今年の誕生日はどう過ごしたい？|家族と一緒にご飯を食べたいな。|올해 생일은 어떻게 보내고 싶어요?|가족이랑 같이 밥 먹고 싶어요.
+birthday|奶奶今年多大年纪了？|她今年八十岁了，身体很好。|How old is your grandma this year?|She's eighty and in good health.|Quel âge a ta grand-mère cette année ?|Elle a quatre-vingts ans, elle est en pleine forme.|おばあさんは今年おいくつですか？|今年八十歳で、とても元気です。|할머니는 올해 연세가 어떻게 되세요?|올해 여든이신데 건강하세요.
+birthday|蛋糕是你自己做的吗？|是啊，我做了一个下午。|Did you make the cake yourself?|Yes, it took me all afternoon.|C'est toi qui as fait le gâteau ?|Oui, j'y ai passé tout l'après-midi.|ケーキは自分で作ったの？|うん、午後いっぱいかかったよ。|케이크 직접 만든 거예요?|네, 오후 내내 만들었어요.
+birthday|大家快来，我们一起唱生日歌吧！|好，一、二、三！|Come on, everyone, let's sing happy birthday!|OK, one, two, three!|Venez tous, chantons joyeux anniversaire !|D'accord, un, deux, trois !|みんな来て、一緒にハッピーバースデーを歌おう！|よし、一、二、三！|다들 와요, 같이 생일 축하 노래 불러요!|좋아요, 하나, 둘, 셋!
+=== part 2
+home|你看见我的手机了吗？|在床上，你自己找找。|Have you seen my phone?|It's on the bed. Have a look yourself.|Tu as vu mon téléphone ?|Il est sur le lit, cherche toi-même.|私のスマホ見なかった？|ベッドの上だよ。自分で探して。|내 휴대폰 봤어요?|침대 위에 있어요. 직접 찾아봐요.
+home|晚饭吃什么？|我做了鱼和米饭，快洗手吧。|What's for dinner?|I made fish and rice. Go and wash your hands.|Qu'est-ce qu'on mange ce soir ?|J'ai fait du poisson et du riz, va te laver les mains.|晩ご飯は何？|魚とご飯を作ったよ。早く手を洗って。|저녁 뭐 먹어요?|생선이랑 밥 했어요. 얼른 손 씻어요.
+home|你能帮我开一下门吗？|好，我来了。|Could you open the door for me?|Sure, coming.|Tu peux m'ouvrir la porte ?|Oui, j'arrive.|ちょっとドアを開けてくれる？|うん、今行く。|문 좀 열어 줄래요?|네, 갈게요.
+home|你怎么还没起床？|今天是星期六，让我再睡一会儿。|Why aren't you up yet?|It's Saturday, let me sleep a bit longer.|Pourquoi tu n'es pas encore levé ?|C'est samedi, laisse-moi dormir encore un peu.|どうしてまだ起きないの？|今日は土曜日だよ。もう少し寝かせて。|왜 아직 안 일어났어요?|오늘 토요일이잖아요. 조금만 더 잘게요.
+home|这些衣服要洗吗？|要洗，你放在门口吧。|Do these clothes need washing?|Yes, leave them by the door.|Ces vêtements sont à laver ?|Oui, pose-les près de la porte.|この服は洗う？|うん、玄関に置いておいて。|이 옷들 빨아야 해요?|네, 문 앞에 놔 주세요.
+home|电视怎么打不开了？|可能坏了，明天找人来看看。|Why won't the TV turn on?|It might be broken. I'll get someone to look tomorrow.|Pourquoi la télé ne s'allume plus ?|Elle est peut-être en panne, je ferai venir quelqu'un demain.|テレビがつかないんだけど。|壊れたのかも。明日だれかに見てもらおう。|텔레비전이 왜 안 켜지죠?|고장 났나 봐요. 내일 사람 불러서 볼게요.
+office|新来的同事叫什么名字？|她姓李，叫李明。|What's the new colleague's name?|Her surname is Li, she's called Li Ming.|Comment s'appelle la nouvelle collègue ?|Elle s'appelle Li Ming, Li de son nom.|新しく来た同僚の名前は？|李さんです。李明といいます。|새로 온 동료 이름이 뭐예요?|성은 이 씨고 이름은 리밍이에요.
+office|我来介绍一下，这是王经理。|您好，认识您很高兴。|Let me introduce you: this is Manager Wang.|Hello, very nice to meet you.|Je vous présente M. Wang, le directeur.|Bonjour, ravi de vous rencontrer.|ご紹介します。こちらは王部長です。|はじめまして、お会いできてうれしいです。|소개할게요. 이분은 왕 부장님이세요.|안녕하세요, 만나서 반갑습니다.
+office|这件事你能帮我一下吗？|没问题，你等我五分钟。|Could you help me with this?|No problem, give me five minutes.|Tu peux m'aider pour ça ?|Pas de problème, attends-moi cinq minutes.|この件、ちょっと手伝ってもらえる？|いいよ。五分待って。|이 일 좀 도와줄 수 있어요?|문제없어요. 오 분만 기다려요.
+office|你今天几点下班？|工作太多了，可能要很晚。|What time do you finish today?|There's too much work; probably late.|Tu finis à quelle heure aujourd'hui ?|J'ai trop de travail, sûrement tard.|今日は何時に退勤する？|仕事が多すぎて、遅くなりそう。|오늘 몇 시에 퇴근해요?|일이 너무 많아서 늦을 것 같아요.
+office|你的电脑怎么了？|不知道，打开以后什么都没有。|What's wrong with your computer?|No idea. It turns on but there's nothing on the screen.|Qu'est-ce qu'il a, ton ordinateur ?|Je ne sais pas, il s'allume mais rien ne s'affiche.|パソコンどうしたの？|分からない。つけても何も出ないんだ。|컴퓨터 왜 그래요?|모르겠어요. 켜도 아무것도 안 나와요.
+office|明天的考试你准备好了吗？|还没有，今天晚上还要看书。|Are you ready for tomorrow's test?|Not yet, I still need to study tonight.|Tu es prêt pour l'examen de demain ?|Pas encore, je dois encore réviser ce soir.|明日の試験の準備はできた？|まだ。今夜も勉強しなきゃ。|내일 시험 준비 다 했어요?|아직요. 오늘 밤에도 공부해야 해요.
+trip|你去过上海吗？|去过一次，那里很漂亮。|Have you been to Shanghai?|Once. It's beautiful there.|Tu es déjà allé à Shanghai ?|Une fois, c'est très beau.|上海に行ったことがありますか？|一度あります。きれいなところですよ。|상하이에 가 본 적 있어요?|한 번 가 봤어요. 정말 예뻐요.
+trip|这次旅游你们准备去几天？|去一个星期，下个月出发。|How long is this trip?|A week. We leave next month.|Vous partez combien de jours cette fois ?|Une semaine, on part le mois prochain.|今回の旅行は何日間の予定ですか？|一週間です。来月出発します。|이번 여행은 며칠 갈 거예요?|일주일이요. 다음 달에 출발해요.
+trip|门票贵不贵？|不贵，学生只要一半的钱。|Are the tickets expensive?|No, students pay half price.|Les billets sont chers ?|Non, les étudiants paient moitié prix.|入場券は高いですか？|高くないです。学生は半額です。|입장권 비싸요?|안 비싸요. 학생은 반값이에요.
+trip|那边的天气怎么样？|白天晴，晚上有点儿冷。|What's the weather like there?|Sunny in the day, a bit cold at night.|Quel temps fait-il là-bas ?|Ensoleillé le jour, un peu froid le soir.|向こうの天気はどうですか？|昼は晴れていて、夜は少し寒いです。|거기 날씨 어때요?|낮에는 맑고 밤에는 좀 추워요.
+trip|你给我们照张相，好吗？|好的，大家笑一笑！|Could you take a photo of us?|Sure. Everyone, smile!|Tu peux nous prendre en photo ?|D'accord, tout le monde sourit !|写真を撮ってもらえますか？|いいですよ。みなさん、笑って！|사진 한 장 찍어 줄래요?|좋아요. 다들 웃으세요!
+trip|你第一次出国吗？|是的，我有点儿紧张。|Is this your first time abroad?|Yes, I'm a bit nervous.|C'est la première fois que tu pars à l'étranger ?|Oui, je suis un peu nerveux.|海外は初めてですか？|はい、ちょっと緊張しています。|외국 처음 가요?|네, 좀 긴장돼요.
+sport|你喜欢踢足球还是打篮球？|我喜欢打篮球，因为我个子高。|Do you prefer football or basketball?|Basketball, because I'm tall.|Tu préfères le foot ou le basket ?|Le basket, parce que je suis grand.|サッカーとバスケ、どっちが好き？|バスケだよ。背が高いから。|축구랑 농구 중에 뭐가 좋아요?|농구요. 키가 크거든요.
+sport|你每天都跑步吗？|对，每天早上跑半个小时。|Do you run every day?|Yes, half an hour every morning.|Tu cours tous les jours ?|Oui, une demi-heure chaque matin.|毎日走っていますか？|はい、毎朝三十分走っています。|매일 달리기해요?|네, 매일 아침 삼십 분씩 뛰어요.
+sport|昨天的比赛谁赢了？|我们队赢了，大家都很高兴。|Who won yesterday's match?|Our team won. Everyone was thrilled.|Qui a gagné le match d'hier ?|Notre équipe, tout le monde était ravi.|昨日の試合はどっちが勝った？|うちのチームが勝って、みんな大喜びだった。|어제 경기 누가 이겼어요?|우리 팀이 이겨서 다들 기뻐했어요.
+sport|你游泳游得快吗？|不快，我刚开始学。|Do you swim fast?|No, I've only just started learning.|Tu nages vite ?|Non, je viens de commencer.|泳ぐのは速いですか？|速くないです。習い始めたばかりなので。|수영 빨리 해요?|아니요, 이제 막 배우기 시작했어요.
+sport|运动完了，我好累啊！|喝点儿水，休息一下吧。|That workout wore me out!|Have some water and take a break.|Je suis épuisé après ce sport !|Bois un peu d'eau et repose-toi.|運動したら、すごく疲れた！|水を飲んで、ちょっと休もう。|운동하고 나니까 너무 힘들어요!|물 좀 마시고 좀 쉬어요.
+sport|明天一起去打球吧？|好啊，几点在哪儿见？|Shall we play ball together tomorrow?|Sure, when and where shall we meet?|On va jouer au ballon demain ?|D'accord, on se retrouve où et à quelle heure ?|明日一緒にボール遊びに行かない？|いいね。何時にどこで会う？|내일 같이 공 차러 갈래요?|좋아요. 몇 시에 어디서 만나요?
+cafe|您要喝点儿什么？|一杯咖啡，不要太热的。|What would you like to drink?|A coffee, not too hot.|Qu'est-ce que vous prendrez ?|Un café, pas trop chaud.|お飲み物は何になさいますか？|コーヒーを一杯。あまり熱くないのを。|뭐 드시겠어요?|커피 한 잔이요. 너무 뜨겁지 않게요.
+cafe|在这儿喝还是带走？|在这儿喝。|For here or to take away?|For here.|Sur place ou à emporter ?|Sur place.|店内でお召し上がりですか？お持ち帰りですか？|ここで飲みます。|드시고 가세요, 가져가세요?|여기서 마실게요.
+cafe|这儿有人吗？|没有，你坐吧。|Is this seat taken?|No, go ahead.|Cette place est libre ?|Oui, asseyez-vous.|ここ、だれかいますか？|いませんよ。どうぞ。|여기 자리 있어요?|없어요. 앉으세요.
+cafe|你喝咖啡还是奶茶？|奶茶吧，晚上喝咖啡我睡不着。|Coffee or milk tea?|Milk tea. Coffee at night keeps me awake.|Tu prends un café ou un thé au lait ?|Un thé au lait, le café le soir m'empêche de dormir.|コーヒーにする？ミルクティーにする？|ミルクティーにする。夜コーヒーを飲むと眠れないから。|커피 마실래요, 밀크티 마실래요?|밀크티요. 밤에 커피 마시면 잠이 안 와요.
+cafe|这家店的咖啡怎么样？|很好喝，就是有点儿贵。|How's the coffee here?|Very good, just a bit pricey.|Le café est comment ici ?|Très bon, juste un peu cher.|この店のコーヒーはどう？|おいしいよ。ちょっと高いけど。|이 가게 커피 어때요?|맛있어요. 좀 비싸긴 해요.
+cafe|不好意思，洗手间在哪儿？|在里面，左边第二个门。|Excuse me, where's the toilet?|Inside, the second door on the left.|Excusez-moi, où sont les toilettes ?|Au fond, la deuxième porte à gauche.|すみません、お手洗いはどこですか？|奥の左側、二つ目のドアです。|죄송한데 화장실이 어디예요?|안쪽 왼쪽 두 번째 문이에요.
