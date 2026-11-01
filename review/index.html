@@ -239,7 +239,7 @@
   </div>
   <main class="page" id="page"><p class="msg">…</p></main>
   <script src="i18n.js?v=2026-11-01.2"></script>
-  <script src="../shared/review.js?v=2026-11-01.6"></script>
+  <script src="../shared/review.js?v=2026-11-01.7"></script>
   <script>
   (() => {
     'use strict';
@@ -480,7 +480,7 @@
           page.innerHTML = `<div class="done"><p>${esc(T.empty)}</p>${distHtml()}<div class="actions"><a class="btn-solid" href="${C.home}">${esc(T.toCourse)}</a></div></div>`;
           return;
         }
-        const left = R.due(inCourse, R.PULL_AHEAD).length;
+        const left = R.moreCount(inCourse);
         let recent = null;
         try { recent = localStorage.getItem('toybox-recent'); } catch (e) {}
         const f = recent && sourceOf(recent);
