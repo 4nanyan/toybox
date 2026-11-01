@@ -55,7 +55,7 @@ window.I18N = {
       back: 'Back',
       groupMastered: (d, t) => `${d}/${t} mastered`,
       reset: 'Reset',
-      confirmReset: label => `Reset progress for ${label}?`,
+      confirmReset: label => `Reset progress for ${label}? Its review schedule is deleted too. This cannot be undone.`,
       relearn: 'Practice this one again'
     },
     fr: {
@@ -107,7 +107,7 @@ window.I18N = {
       back: 'Retour',
       groupMastered: (d, t) => `${d}/${t} maîtrisés`,
       reset: 'Réinitialiser',
-      confirmReset: label => `Réinitialiser la progression de « ${label} » ?`,
+      confirmReset: label => `Réinitialiser la progression de « ${label} » ? Le calendrier de révision sera aussi supprimé. Action irréversible.`,
       relearn: 'Revoir ce caractère'
     },
     'zh-Hans': {
@@ -159,7 +159,7 @@ window.I18N = {
       back: '返回',
       groupMastered: (d, t) => `已掌握 ${d}/${t}`,
       reset: '重置',
-      confirmReset: label => `要重置「${label}」的进度吗？`,
+      confirmReset: label => `要重置「${label}」的进度吗？复习计划也会一起删除，无法恢复。`,
       relearn: '重新练习这个'
     },
     ja: {
@@ -211,7 +211,7 @@ window.I18N = {
       back: '戻る',
       groupMastered: (d, t) => `${d}/${t} 覚えた`,
       reset: 'リセット',
-      confirmReset: label => `「${label}」の進み具合をリセットしますか？`,
+      confirmReset: label => `「${label}」の進み具合をリセットしますか？復習の予定も削除され、元に戻せません。`,
       relearn: 'もう一度練習する'
     }
   },

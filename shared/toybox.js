@@ -608,7 +608,7 @@
     // Review schedules travel packed per part (older versions ignore the extra entry)
     if (window.ToyboxReview) {
       const packed = {};
-      Object.keys(data).forEach(k => { if (REVIEW_PART.test(k)) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
+      Object.keys(data).forEach(k => { if (REVIEW_COURSE[k]) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
       if (Object.keys(packed).length) data[ToyboxReview.KEY] = packed;
     }
     // Arcade best records travel in the same code (older versions ignore the extra entry)
@@ -833,12 +833,14 @@
   }
 
   // ---------- Spaced review (shared/review.js, loaded after the first render) ----------
+  // Every saved part of every course takes part, except sound drills; a new course needs nothing here
   const pendingReview = [];
-  const REVIEW_PART = /^zh-(hsk[1-6]|chengyu)-(words|grammar|talk|idioms|phrases)-\d{1,2}-v1$/;
-  const isZhReview = id => REVIEW_PART.test(id.slice(0, id.indexOf('|')));
-  function reviewParts() {
-    return allUnits().map(u => u.storageKey).filter(k => k && REVIEW_PART.test(k));
-  }
+  const NO_REVIEW_KINDS = ['tones', 'initials', 'finals'];
+  const reviewUnits = c => c.steps.filter(s => s.href).flatMap(units).filter(u => u.storageKey && !NO_REVIEW_KINDS.includes(u.kind));
+  const REVIEW_COURSE = {}; // part key -> course id
+  COURSES.forEach(c => reviewUnits(c).forEach(u => { REVIEW_COURSE[u.storageKey] = c.id; }));
+  const reviewParts = () => Object.keys(REVIEW_COURSE);
+  const inCourse = cid => id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))] === cid;
   function masteredOf(k) {
     try {
       const v = JSON.parse(localStorage.getItem(k));
@@ -851,24 +853,34 @@
     ToyboxReview.seed(reviewParts().flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
   }
   // Shown only when something is due today, or as a small "done" note after today's review
-  function reviewBanner(withCourse) {
+  function reviewBanner(c, withCourse) {
     const R = window.ToyboxReview;
     if (!R) return '';
     const T = TEXT[lang];
-    const n = R.todayCount(isZhReview);
-    const zh = COURSES.find(c => c.id === 'chinese');
-    const label = withCourse ? `${pick(zh.name)} · ` : '';
+    const n = R.todayCount(inCourse(c.id), c.id);
+    const zh = c;
+    const label = withCourse ? `${pick(c.name)} · ` : '';
     if (n) {
-      return `<a class="review-bar" href="${root}chinese/review/" style="${colorVars(zh)}">
+      return `<a class="review-bar" href="${root}review/?course=${c.id}" style="${colorVars(zh)}">
         <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
         <span class="review-text">${label}${T.reviewToday(n, Math.max(1, Math.round((n * 8) / 60)))}</span><span class="review-go" aria-hidden="true">→</span></a>`;
     }
-    return R.doneToday() ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
+    return R.doneToday(c.id) ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
   }
-  function reviewDist() {
+  // Home: a banner for each course with something due, and one line for the courses done today
+  function homeReview() {
     const R = window.ToyboxReview;
     if (!R) return '';
-    const d = R.distribution(isZhReview);
+    const T = TEXT[lang];
+    const due = COURSES.filter(c => R.todayCount(inCourse(c.id), c.id));
+    const done = COURSES.filter(c => !due.includes(c) && R.doneToday(c.id));
+    return due.map(c => reviewBanner(c, true)).join('')
+      + (done.length ? `<p class="review-done">${ICON_CHECK} ${T.reviewDone} · ${done.map(c => pick(c.name)).join(', ')}</p>` : '');
+  }
+  function reviewDist(c) {
+    const R = window.ToyboxReview;
+    if (!R) return '';
+    const d = R.distribution(inCourse(c.id));
     if (!d.slice(1).some(Boolean)) return '';
     const T = TEXT[lang], max = Math.max(...d.slice(1), 1);
     const name = i => (i === 8 ? T.gradLabel : T.boxLabel(i));
@@ -889,7 +901,7 @@
           <h1>Toybox</h1>
           <p class="tagline">${T.tagline}</p>
         </section>
-        ${reviewBanner(true)}
+        ${homeReview()}
         ${(cont => `<div class="hero-row ${cont ? 'two' : ''}">${cont}
         <a class="arcade-card" href="${root}arcade/">
           <span class="arcade-title">${T.arcade}</span>
@@ -988,7 +1000,7 @@
           </div>
           <a class="arcade-mini" href="${root}arcade/#${course.id}">▶ ${T.arcadeCourse}</a>
         </section>
-        ${course.id === 'chinese' ? reviewBanner(false) + reviewDist() : ''}
+        ${reviewBanner(course, false)}${reviewDist(course)}
         ${next ? featureCard(course, next, nextLabel) : ''}
         </div>
         <div class="split-main">
@@ -1150,7 +1162,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.2`;
+    rv.src = `${root}shared/review.js?v=2026-11-01.3`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();
