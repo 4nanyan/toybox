@@ -824,3 +824,5 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 .review-state svg { width: 14px; height: 14px; color: #3f8f6b; flex: none; }
 .review-foot { margin: 0; font-size: 13px; color: var(--text-3); word-break: keep-all; overflow-wrap: anywhere; }
 main > .review-card + .hero-row { margin-top: 14px; }
+.review-ahead { margin: 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
+.review-ahead a { color: var(--c); text-decoration: underline; text-underline-offset: 3px; }

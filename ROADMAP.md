@@ -46,6 +46,7 @@ again at the end of the session without moving further.
   sentence, what it means, which phrase fits), scripts (reading, character; Hepburn and Revised Romanization).
 - Never mixed into normal practice. The home page always has one review card
   (for new visitors it explains the review in two lines): a button per course with items due today, a "done" line or "nothing today",
+  a "get ahead" link per course when nothing is due (items due within 3 days, never one reviewed today),
   then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
   page shows its own banner and box distribution (boxes 1-7 and graduated, with tomorrow's estimate).
 - Items mastered before the review existed join gradually (spread over two weeks) when the home or a
