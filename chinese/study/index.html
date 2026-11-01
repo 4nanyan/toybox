@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-10-31.19">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-01.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -219,7 +219,8 @@
   </div>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-10-31.9"></script>
+  <script src="i18n.js?v=2026-11-01.1"></script>
+  <script src="../../shared/review.js?v=2026-11-01.2"></script>
   <script>
   (() => {
     'use strict';
@@ -537,6 +538,8 @@
           if (qz.streak[it.key] >= need) {
             mastered.add(it.key);
             persist();
+            // Mastered words, grammar and conversation join the spaced review (sound drills do not)
+            if (window.ToyboxReview && !isPinyin()) ToyboxReview.enroll(`${storageKey}|${it.key}`);
             mastered.size === items.length ? Sound.complete() : Sound.mastered();
           } else {
             Sound.correct();
@@ -918,6 +921,7 @@
     $('reset').addEventListener('click', () => {
       if (!D || !window.confirm(T.confirmReset)) return;
       mastered = new Set(); persist(); resetQuiz(); update();
+      if (window.ToyboxReview) ToyboxReview.removePrefix(storageKey);
     });
 
     // ---------- Start ----------

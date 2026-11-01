@@ -781,3 +781,31 @@ a.step-row:hover .chevron { color: var(--text); }
   .split-side .banner h1 { font-size: 34px; }
   .split-main > .section-title:first-child { margin-top: 4px; }
 }
+
+/* ---------- Spaced review: banner, done note, box distribution, file backup ---------- */
+.review-bar {
+  display: flex; align-items: center; gap: 12px;
+  margin-top: 18px; padding: 12px 16px 12px 12px; border-radius: 18px;
+  background: var(--surface); box-shadow: var(--shadow-1), inset 0 0 0 1.5px var(--c);
+  font-weight: 700; transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+.review-bar:hover { transform: translateY(-1px); box-shadow: var(--shadow-2), inset 0 0 0 1.5px var(--c); }
+.review-icon { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: var(--c); color: #fff; }
+.review-icon svg { width: 20px; height: 20px; }
+.review-text { flex: 1; min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+.review-go { color: var(--c); font-size: 18px; }
+.review-done { display: flex; align-items: center; gap: 6px; margin: 14px 2px 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
+.review-done svg { width: 14px; height: 14px; color: var(--c); }
+.split-side .review-bar, .split-side .review-done { margin-top: 0; }
+main > .review-bar + .hero-row { margin-top: 12px; }
+.review-dist { display: grid; gap: 6px; margin-top: 14px; padding: 14px 16px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1); }
+.split-side .review-dist { margin-top: 0; }
+.review-dist-title { font-size: 12px; font-weight: 700; color: var(--text-3); letter-spacing: 0.04em; }
+.review-dist-bars { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; align-items: end; height: 46px; }
+.review-dist-bars span { border-radius: 4px 4px 2px 2px; background: var(--c); opacity: calc(0.3 + var(--i) * 0.1); }
+.review-dist-bars span.g { background: #e0a43a; opacity: 1; }
+.review-dist-nums { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; text-align: center; font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.review-dist-nums b { display: block; color: var(--text-2); font-weight: 700; }
+.file-btn { position: relative; overflow: hidden; cursor: pointer; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.file-btn:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
