@@ -27,6 +27,28 @@ and what to build next, so any new session can continue without the earlier conv
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | 60-second rhythm rounds for every live track; lobby with a track wheel; nothing saved |
 
+## Spaced review (`shared/review.js`, `chinese/review/`)
+
+Leitner boxes for everything mastered in the Chinese study app (words, grammar, conversation, idioms;
+not the pinyin sound drills). A mastered item enters box 1, due the next day. Right: up one box
+(intervals 1, 3, 7, 14, 30, 60, 120 days); right in box 7: graduated. Wrong: down two boxes (never
+below 1), due the next day, and asked again at the end of the session without moving further.
+
+- Days start at 04:00 local time; dates are stored as ISO 8601 (`YYYY-MM-DD`) in localStorage
+  `toybox-review-v1` `{ v, items: { "<part key>|<item key>": [box, due, last review] }, log }`.
+- 20 a day by default, least settled first (lowest box, then most overdue), shuffled within the session.
+  The end screen offers "20 more": due items first, then items due within 3 days, never one already
+  reviewed today, never further ahead (reviewing much too early weakens the spacing effect).
+- Never mixed into normal practice: a banner on the home page and the Chinese course page appears only
+  when something is due (a small "done" note after today's review); the course page also shows the box
+  distribution (boxes 1-7 and graduated). The end screen links to new material and "20 more".
+- Items mastered before the review existed join gradually (spread over two weeks) when the home or a
+  course page loads. Resetting a part also deletes its review schedule (the confirmation says so).
+- Backups: the code carries the schedule per part as `<box><due day in base 36>` aligned with the
+  mastered list (days counted from 2026-01-01; older versions ignore it, older codes still restore);
+  the home page also saves and loads `YYYY-MM-DD_toybox-backup.json` files (on the device only).
+- Next: the same review for the English and French sentences, Hiragana and Hangul.
+
 ## Chinese situational conversation
 
 Every HSK level has a third kind next to words and grammar: `talk`, 2 parts of 30 everyday exchanges

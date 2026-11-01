@@ -40,6 +40,9 @@
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
+      reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`, reviewDone: 'Today\'s review done', reviewBoxes: 'Review boxes',
+      boxLabel: n => `Box ${n}`, gradLabel: 'Graduated',
+      saveFile: 'Save as file', loadFile: 'Load from file', fileSaved: name => `Saved as ${name}.`, fileBad: 'That file isn\'t a Toybox backup.',
       totalSteps: n => `${n} steps`,
       arcadeGo: 'Play',
       backupNote: 'Progress is saved only in this browser. Copy a backup code to keep it safe or move it to another device.',
@@ -81,6 +84,9 @@
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
+      reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`, reviewDone: 'Révision du jour terminée', reviewBoxes: 'Boîtes de révision',
+      boxLabel: n => `Boîte ${n}`, gradLabel: 'Acquis',
+      saveFile: 'Enregistrer un fichier', loadFile: 'Charger un fichier', fileSaved: name => `Enregistré : ${name}.`, fileBad: 'Ce fichier n\'est pas une sauvegarde Toybox.',
       totalSteps: n => `${n} étape${n > 1 ? 's' : ''}`,
       arcadeGo: 'Jouer',
       backupNote: 'La progression est enregistrée uniquement dans ce navigateur. Copiez un code de sauvegarde pour la garder ou la transférer sur un autre appareil.',
@@ -122,6 +128,9 @@
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
+      reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`, reviewDone: '今日复习已完成', reviewBoxes: '复习盒子',
+      boxLabel: n => `盒子 ${n}`, gradLabel: '已毕业',
+      saveFile: '保存为文件', loadFile: '从文件读取', fileSaved: name => `已保存为 ${name}。`, fileBad: '这不是 Toybox 的备份文件。',
       totalSteps: n => `共 ${n} 个阶段`,
       arcadeGo: '开始玩',
       backupNote: '进度只保存在这个浏览器里。复制备份码，可以妥善保存或转移到其他设备。',
@@ -163,6 +172,9 @@
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
+      reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`, reviewDone: '今日の復習は完了', reviewBoxes: '復習の箱',
+      boxLabel: n => `箱${n}`, gradLabel: '卒業',
+      saveFile: 'ファイルに保存', loadFile: 'ファイルから読み込む', fileSaved: name => `${name} として保存しました。`, fileBad: 'Toybox のバックアップファイルではありません。',
       totalSteps: n => `全${n}ステップ`,
       arcadeGo: 'プレイ',
       backupNote: '進み具合はこのブラウザにだけ保存されます。バックアップコードをコピーしておけば、安全に保管したり別の端末に移したりできます。',
@@ -204,6 +216,9 @@
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
+      reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`, reviewDone: '오늘의 복습 완료', reviewBoxes: '복습 상자',
+      boxLabel: n => `상자 ${n}`, gradLabel: '졸업',
+      saveFile: '파일로 저장', loadFile: '파일에서 불러오기', fileSaved: name => `${name} 파일로 저장했어요.`, fileBad: 'Toybox 백업 파일이 아니에요.',
       totalSteps: n => `총 ${n}단계`,
       arcadeGo: '플레이',
       backupNote: '진행 기록은 이 브라우저에만 저장돼요. 백업 코드를 복사해두면 안전하게 보관하거나 다른 기기로 옮길 수 있어요.',
@@ -590,6 +605,12 @@
         if (v && Array.isArray(v.mastered) && v.mastered.length) data[k] = { mastered: v.mastered };
       } catch (e) {}
     });
+    // Review schedules travel packed per part (older versions ignore the extra entry)
+    if (window.ToyboxReview) {
+      const packed = {};
+      Object.keys(data).forEach(k => { if (REVIEW_PART.test(k)) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
+      if (Object.keys(packed).length) data[ToyboxReview.KEY] = packed;
+    }
     // Arcade best records travel in the same code (older versions ignore the extra entry)
     try {
       const best = JSON.parse(localStorage.getItem(ARCADE_BEST));
@@ -628,6 +649,9 @@
   function restoreCode(code) {
     const { data, error } = readCode(code);
     if (error) return { error };
+    return restoreData(data);
+  }
+  function restoreData(data) {
     const found = [];
     let arcade = 0;
     // Arcade records: keep the better of each (higher score, best rank, longest combo)
@@ -662,7 +686,14 @@
       try {
         localStorage.setItem(k, JSON.stringify({ ...local, mastered }));
       } catch (e) {}
+      const packed = data['toybox-review-v1'];
+      if (packed && typeof packed[k] === 'string') {
+        // A link restore runs before review.js has loaded; those schedules are applied once it has
+        if (window.ToyboxReview) ToyboxReview.unpack(k, incoming.mastered, packed[k]);
+        else pendingReview.push([k, incoming.mastered, packed[k]]);
+      }
     });
+    seedReview();
     return { found, arcade };
   }
 
@@ -801,6 +832,53 @@
     return best ? featureCard(best.c, best.s, `${TEXT[lang].continue} · ${pick(best.c.name)}`) : '';
   }
 
+  // ---------- Spaced review (shared/review.js, loaded after the first render) ----------
+  const pendingReview = [];
+  const REVIEW_PART = /^zh-(hsk[1-6]|chengyu)-(words|grammar|talk|idioms|phrases)-\d{1,2}-v1$/;
+  const isZhReview = id => REVIEW_PART.test(id.slice(0, id.indexOf('|')));
+  function reviewParts() {
+    return allUnits().map(u => u.storageKey).filter(k => k && REVIEW_PART.test(k));
+  }
+  function masteredOf(k) {
+    try {
+      const v = JSON.parse(localStorage.getItem(k));
+      return v && Array.isArray(v.mastered) ? v.mastered.filter(x => typeof x === 'string') : [];
+    } catch (e) { return []; }
+  }
+  // Items mastered before the review existed join it gradually
+  function seedReview() {
+    if (!window.ToyboxReview) return;
+    ToyboxReview.seed(reviewParts().flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
+  }
+  // Shown only when something is due today, or as a small "done" note after today's review
+  function reviewBanner(withCourse) {
+    const R = window.ToyboxReview;
+    if (!R) return '';
+    const T = TEXT[lang];
+    const n = R.todayCount(isZhReview);
+    const zh = COURSES.find(c => c.id === 'chinese');
+    const label = withCourse ? `${pick(zh.name)} · ` : '';
+    if (n) {
+      return `<a class="review-bar" href="${root}chinese/review/" style="${colorVars(zh)}">
+        <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
+        <span class="review-text">${label}${T.reviewToday(n, Math.max(1, Math.round((n * 8) / 60)))}</span><span class="review-go" aria-hidden="true">→</span></a>`;
+    }
+    return R.doneToday() ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
+  }
+  function reviewDist() {
+    const R = window.ToyboxReview;
+    if (!R) return '';
+    const d = R.distribution(isZhReview);
+    if (!d.slice(1).some(Boolean)) return '';
+    const T = TEXT[lang], max = Math.max(...d.slice(1), 1);
+    const name = i => (i === 8 ? T.gradLabel : T.boxLabel(i));
+    return `<div class="review-dist" role="img" aria-label="${T.reviewBoxes}: ${d.slice(1).map((v, i) => `${name(i + 1)} ${v}`).join(', ')}">
+      <span class="review-dist-title">${T.reviewBoxes}</span>
+      <span class="review-dist-bars" aria-hidden="true">${d.slice(1).map((v, i) => `<span class="${i === 7 ? 'g' : ''}" style="--i:${i};height:${v ? Math.max(8, Math.round((v / max) * 100)) : 4}%"></span>`).join('')}</span>
+      <span class="review-dist-nums" aria-hidden="true">${d.slice(1).map((v, i) => `<span>${i === 7 ? '★' : i + 1}<b>${v}</b></span>`).join('')}</span>
+    </div>`;
+  }
+
   function renderHome() {
     const T = TEXT[lang];
     document.title = 'Toybox';
@@ -811,6 +889,7 @@
           <h1>Toybox</h1>
           <p class="tagline">${T.tagline}</p>
         </section>
+        ${reviewBanner(true)}
         ${(cont => `<div class="hero-row ${cont ? 'two' : ''}">${cont}
         <a class="arcade-card" href="${root}arcade/">
           <span class="arcade-title">${T.arcade}</span>
@@ -845,6 +924,8 @@
             <div class="backup-actions">
               <button type="button" class="btn" data-act="copy">${T.copy}</button>
               <button type="button" class="btn btn-ghost" data-act="restore">${T.restore}</button>
+              <button type="button" class="btn btn-ghost" data-act="save-file">${T.saveFile}</button>
+              <label class="btn btn-ghost file-btn">${T.loadFile}<input type="file" accept=".json,application/json" data-act="load-file"></label>
             </div>
             <div class="backup-panel" data-panel="out" hidden>
               <textarea id="backup-out" rows="3" readonly spellcheck="false" autocapitalize="off" autocorrect="off"></textarea>
@@ -870,7 +951,7 @@
     const status = !step.href ? `<span class="pill">${T.soon}</span>`
       : finished ? `<span class="pill go">${T.done}</span>`
       : !p.done ? `<span class="pill go">${T.start}</span>`
-      : `<span class="step-pct">${pct(p.done, p.total)}%</span>`;
+      : `<span class="step-pct">${Math.max(1, pct(p.done, p.total))}%</span>`;
     const body = `
       <span class="step-text">
         <span class="step-name">${pick(step.name)}</span>
@@ -907,6 +988,7 @@
           </div>
           <a class="arcade-mini" href="${root}arcade/#${course.id}">▶ ${T.arcadeCourse}</a>
         </section>
+        ${course.id === 'chinese' ? reviewBanner(false) + reviewDist() : ''}
         ${next ? featureCard(course, next, nextLabel) : ''}
         </div>
         <div class="split-main">
@@ -937,7 +1019,7 @@
               <span class="step-name">${single ? T.kinds[part.kind] : T.part(part.n)}</span>
               <span class="step-desc">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
             </span>
-            ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${pct(pp.done, pp.total)}%</span>` : `<span class="pill go">${T.start}</span>`}
+            ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
           </a>
         </li>`;
@@ -1027,6 +1109,33 @@
       say('');
     });
 
+    // File backup: YYYY-MM-DD_toybox-backup.json, saved on this device only
+    app.querySelector('[data-act="save-file"]').addEventListener('click', () => {
+      const data = savedData();
+      out.hidden = true; input.hidden = true;
+      if (!data) return say(T.nothingHere, true);
+      const d = new Date(), pad = n => String(n).padStart(2, '0');
+      const name = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_toybox-backup.json`;
+      const url = URL.createObjectURL(new Blob([JSON.stringify({ format: 'toybox-backup', v: 1, data }, null, 1)], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+      say(T.fileSaved(name));
+    });
+    app.querySelector('[data-act="load-file"]').addEventListener('change', e => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      f.text().then(text => {
+        let obj = null;
+        try { obj = JSON.parse(text); } catch (err) {}
+        if (!obj || obj.format !== 'toybox-backup' || obj.v !== 1 || !obj.data || typeof obj.data !== 'object') return say(T.fileBad, true);
+        const { found, arcade } = restoreData(obj.data);
+        if (!found.length && !arcade) return say(T.emptyCode, true);
+        backupMessage = restoredMessage(found, arcade);
+        render();
+      }, () => say(T.fileBad, true));
+    });
+
     app.querySelector('[data-act="apply"]').addEventListener('click', () => {
       const { found, arcade, error } = restoreCode(box.value);
       if (error) return say(`${T.invalid} (${error})`, true);
@@ -1038,6 +1147,17 @@
 
   restoreFromLink();
   render();
+  // The spaced review engine; once loaded, older mastered items join it and the banner appears
+  if (!window.ToyboxReview) {
+    const rv = document.createElement('script');
+    rv.src = `${root}shared/review.js?v=2026-11-01.2`;
+    rv.onload = () => {
+      pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
+      seedReview();
+      render();
+    };
+    document.head.appendChild(rv);
+  }
   // The same lo-fi cafe music as the study apps (one shared on/off setting); the arcade has its own
   if (!window.ToyboxCafe) {
     const sc = document.createElement('script');
