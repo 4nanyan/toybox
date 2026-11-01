@@ -1217,7 +1217,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.7`;
+    rv.src = `${root}shared/review.js?v=2026-11-01.8`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();

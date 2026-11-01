@@ -57,6 +57,14 @@ again at the end of the session without moving further.
   mastered list (days counted from 2026-01-01; older versions ignore it, older codes still restore);
   the home page also saves and loads `YYYY-MM-DD_toybox-backup.json` files (on the device only).
 
+**Arcade: My review boxes** (pack 00 of each language). Plays only what is in that language's review: pick
+boxes 1-7 and graduated (empty boxes cannot be picked), 60 seconds or all cards with the estimated time.
+Cards are asked the way their own packs ask them (Chinese words and idioms, grammar blanks, sentence gaps,
+Hiragana and Hangul); conversation lines are left out (too long for the lanes). Records count only
+60-second runs with every box (time-bound, so scores stay comparable as the word count grows); playing
+never moves words between review boxes. A course opens on pack 00 when it holds words, else on pack 01.
+A run quit early shows STOPPED instead of a rank, in every pack.
+
 **Adding review to a new app or language:** (1) the app saves `{ mastered: [...] }` under a
 `storageKey` listed in `shared/toybox.js` (already required); the home and course pages then keep the
 review in step with that list by themselves (new items join, items no longer mastered leave) and include

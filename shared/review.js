@@ -142,5 +142,5 @@
     return n;
   }
 
-  window.ToyboxReview = { KEY, DAILY, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
+  window.ToyboxReview = { KEY, DAILY, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), boxes: prefixFilter => Object.entries(read().items).filter(([id]) => !prefixFilter || prefixFilter(id)).map(([id, it]) => [id, it[0]]), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
 })();
