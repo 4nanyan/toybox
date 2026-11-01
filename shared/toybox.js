@@ -41,6 +41,7 @@
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
       reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
+      reviewIntro: 'What you master comes back here from the next day, spaced out (1 day, 3 days, a week…) so it stays for good.', reviewIntroCheer: 'Master your first word and your review starts tomorrow.',
       reviewTitle: 'Today\'s review', reviewNone: 'Nothing to review today', reviewTomorrow: n => `Tomorrow: about ${n}`, reviewGrad: n => `${n} graduated`,
       cheer: {
         due: ['A few minutes now keeps the words for months.', 'Little and often beats long and rare.', 'Your past self did the hard part. Just a quick check.'],
@@ -49,7 +50,7 @@
       }, reviewDone: 'Today\'s review done', reviewBoxes: 'Review boxes',
       boxLabel: n => `Box ${n}`, gradLabel: 'Graduated',
       saveFile: 'Save as file', loadFile: 'Load from file', fileSaved: name => `Saved as ${name}.`, fileBad: 'That file isn\'t a Toybox backup.',
-      totalSteps: n => `${n} steps`,
+      totalSteps: n => `${n} step${n === 1 ? "" : "s"}`,
       arcadeGo: 'Play',
       backupNote: 'Progress is saved only in this browser. Copy a backup code to keep it safe or move it to another device.',
       copy: 'Copy backup code',
@@ -91,6 +92,7 @@
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
       reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
+      reviewIntro: 'Ce que vous maîtrisez revient ici dès le lendemain, à intervalles croissants (1 jour, 3 jours, une semaine…) pour rester gravé.', reviewIntroCheer: 'Maîtrisez votre premier mot : la révision commence demain.',
       reviewTitle: 'Révision du jour', reviewNone: 'Rien à réviser aujourd\'hui', reviewTomorrow: n => `Demain : environ ${n}`, reviewGrad: n => `${n} acquis`,
       cheer: {
         due: ['Quelques minutes maintenant, des mois de mémoire.', 'Un peu et souvent vaut mieux que beaucoup et rarement.', 'Le plus dur est fait. Juste une petite vérification.'],
@@ -141,6 +143,7 @@
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
       reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
+      reviewIntro: '掌握的内容第二天起会在这里出现，间隔逐渐拉长（1 天、3 天、1 周……），帮你牢牢记住。', reviewIntroCheer: '掌握第一个词，明天就开始复习。',
       reviewTitle: '今日复习', reviewNone: '今天没有要复习的', reviewTomorrow: n => `明天约 ${n} 个`, reviewGrad: n => `已毕业 ${n} 个`,
       cheer: {
         due: ['现在花几分钟，能记住好几个月。', '少量多次，比一次猛学更有效。', '难的部分你已经做完了，轻松检查一下就好。'],
@@ -191,6 +194,7 @@
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
       reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
+      reviewIntro: '覚えたものは翌日からここに出てきます。1日、3日、1週間…と間隔をあけて、しっかり定着させます。', reviewIntroCheer: '最初の1語を覚えたら、明日から復習が始まります。',
       reviewTitle: '今日の復習', reviewNone: '今日の復習はありません', reviewTomorrow: n => `明日は約${n}問`, reviewGrad: n => `卒業 ${n}`,
       cheer: {
         due: ['今の数分で、何か月も覚えていられます。', '少しずつ、こまめに。それがいちばん効きます。', '大変な部分はもう済んでいます。さっと確認しましょう。'],
@@ -241,6 +245,7 @@
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
       reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
+      reviewIntro: '외운 단어는 다음 날부터 여기서 다시 나와요. 1일, 3일, 1주… 간격을 늘려 가며 오래 기억하게 도와줘요.', reviewIntroCheer: '첫 단어를 외우면 내일부터 복습이 시작돼요.',
       reviewTitle: '오늘의 복습', reviewNone: '오늘은 복습할 게 없어요', reviewTomorrow: n => `내일 약 ${n}개`, reviewGrad: n => `졸업 ${n}개`,
       cheer: {
         due: ['지금 몇 분이면 몇 달을 기억해요.', '조금씩 자주가 한 번에 몰아서보다 강해요.', '어려운 건 이미 해 뒀어요. 가볍게 확인만 해요.'],
@@ -909,8 +914,16 @@
   // then tomorrow's estimate, graduated items and a short encouragement that changes by day
   function homeReview() {
     const R = window.ToyboxReview;
-    if (!R || !R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) return '';
+    if (!R) return '';
     const T = TEXT[lang];
+    const head = `<div class="review-head">
+        <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
+        <span class="review-title">${T.reviewTitle}</span>
+      </div>`;
+    // Nothing in the review yet: say what it does
+    if (!R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) {
+      return `<section class="review-card" aria-label="${T.reviewTitle}">${head}<p class="review-state">${T.reviewIntro}</p><p class="review-foot">${T.reviewIntroCheer}</p></section>`;
+    }
     const due = COURSES.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
     const done = COURSES.filter(c => !due.some(([d]) => d === c) && R.doneToday(c.id));
     const tomorrow = COURSES.reduce((n, c) => n + R.tomorrowCount(inCourse(c.id), c.id), 0);
@@ -919,10 +932,7 @@
     const cheer = T.cheer[mood][R.today() % T.cheer[mood].length];
     const minutes = n => Math.max(1, Math.round((n * 8) / 60));
     return `<section class="review-card" aria-label="${T.reviewTitle}">
-      <div class="review-head">
-        <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
-        <span class="review-title">${T.reviewTitle}</span>
-      </div>
+      ${head}
       ${due.length ? `<div class="review-pills">${due.map(([c, n]) => `<a class="review-pill" href="${root}review/?course=${c.id}" style="${colorVars(c)}" aria-label="${pick(c.name)}: ${T.reviewToday(n, minutes(n))}">${pick(c.name)} <b>${n}</b> <span aria-hidden="true">→</span></a>`).join('')}</div>` : ''}
       ${done.length ? `<p class="review-state">${ICON_CHECK} ${T.done} · ${done.map(c => pick(c.name)).join(', ')}</p>` : ''}
       ${!due.length && !done.length ? `<p class="review-state">${T.reviewNone}</p>` : ''}
