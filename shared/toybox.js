@@ -861,22 +861,6 @@
       </a>`;
   }
 
-  // On the home page: the step practiced last, or else the unfinished step furthest along
-  function continueCard() {
-    const recent = recentStep();
-    if (recent) {
-      const c = COURSES.find(course => course.steps.includes(recent));
-      return featureCard(c, recent, `${TEXT[lang].continue} · ${pick(c.name)}`);
-    }
-    let best = null;
-    COURSES.forEach(c => c.steps.filter(s => s.href).forEach(s => {
-      const p = progressOf(s);
-      const share = p.done / p.total;
-      if (p.done > 0 && p.done < p.total && (!best || share > best.share)) best = { c, s, share };
-    }));
-    return best ? featureCard(best.c, best.s, `${TEXT[lang].continue} · ${pick(best.c.name)}`) : '';
-  }
-
   // ---------- Spaced review (shared/review.js, loaded after the first render) ----------
   // Every saved part of every course takes part, except sound drills; a new course needs nothing here
   const pendingReview = [];
@@ -978,12 +962,12 @@
           <p class="tagline">${T.tagline}</p>
         </section>
         ${homeReview()}
-        ${(cont => `<div class="hero-row ${cont ? 'two' : ''}">${cont}
+        <div class="hero-row">
         <a class="arcade-card" href="${root}arcade/">
           <span class="arcade-title">${T.arcade}</span>
           <span class="arcade-sub">${T.arcadeSub}</span>
           <span class="arcade-cta">${T.arcadeGo} →</span>
-        </a></div>`)(continueCard())}
+        </a></div>
         <h2 class="section-title">${T.learn}</h2>
         <div class="course-grid">
           ${COURSES.map(c => {
@@ -1238,7 +1222,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.5`;
+    rv.src = `${root}shared/review.js?v=2026-11-01.6`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();
