@@ -128,6 +128,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   1120px; the home page shows three course cards per row; course and level pages split into a
   sticky left column (header and Continue card) and the step list on the right; the word and
   sentence lists in the study apps spread out, while practice stays a focused 720px column.
+- Word order questions (Chinese study app and sentence app) start with the first word placed when there
+  are 4 or more tiles, since other valid orders mostly differ in how the sentence starts
+  (认识你我也很高兴 / 我也很高兴认识你); single words around 和 / and / et / or / ou may also swap.
+  A wrong order shows the right sentence.
 - Auto next (a right answer moves on by itself) is off by default in every study app and remembered
   once turned on (stored as `autoNext`; the older `auto` field is ignored).
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in

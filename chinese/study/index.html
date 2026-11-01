@@ -112,6 +112,7 @@
     .q-ctx .speak { margin: 0; }
     .opt.zh-opt.line-opt { font-size: 19px; line-height: 1.45; text-align: left; }
     .options.lines { grid-template-columns: 1fr; }
+    .wtile.anchor { opacity: 0.75; cursor: default; }
     :lang(ko) .opt:not(.zh-opt) { word-break: keep-all; overflow-wrap: anywhere; }
     .q-mean.talk-b { font-size: 19px; line-height: 1.45; }
     .q-mean.talk-b .who { vertical-align: 2px; margin-right: 4px; }
@@ -468,9 +469,13 @@
       qz.built = [];
       if (qz.type === 'order') {
         let t;
-        do { t = shuffle(it.tiles.map((w, i) => ({ w, i }))); } while (t.every((x, i) => x.w === it.tiles[i]));
+        do { t = shuffle(it.tiles.map((w, i) => ({ w, i }))); } while (t.every((x, i) => x.w === it.tiles[i]) || (it.tiles.length >= 4 && t.filter(x => x.i).every((x, k) => x.i === k + 1)));
         qz.tiles = t;
-      }
+        // The first word is placed already: most other valid orders differ only in how the sentence starts
+        // (认识你我也很高兴 / 我也很高兴认识你), so this keeps one right answer
+        qz.anchor = it.tiles.length >= 4 ? t.findIndex(x => x.w === it.tiles[0]) : -1;
+        if (qz.anchor >= 0) qz.built = [qz.anchor];
+      } else qz.anchor = -1;
       qz.seq++;
       if (/listen/.test(qz.type)) setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
       if (qz.type === 'reply') setTimeout(() => Sound.say(it.a), 250);
@@ -499,14 +504,17 @@
       if (qz.built.length === qz.tiles.length) { checkOrder(); syncChrome(); } else render();
     }
     function unplace(i) {
-      if (qz.answered) return;
+      if (qz.answered || i === qz.anchor) return;
       qz.built = qz.built.filter(x => x !== i); qz.popped = false;
       render();
     }
     function checkOrder() {
       if (qz.answered || qz.type !== 'order' || qz.built.length !== qz.tiles.length) return;
-      // Compare the text, so two identical tiles may go either way
-      settle(qz.built.map(b => qz.tiles[b].w).join('') === qz.current.tiles.join(''));
+      // Compare the text, so two identical tiles may go either way; nouns joined by 和 may swap (米饭和饺子 / 饺子和米饭)
+      const want = qz.current.tiles, got = qz.built.map(b => qz.tiles[b].w).join('');
+      const ok = [want, ...want.flatMap((w, k) => (w === '和' && k > 0 && k < want.length - 1)
+        ? [[...want.slice(0, k - 1), want[k + 1], w, want[k - 1], ...want.slice(k + 2)]] : [])].some(v => v.join('') === got);
+      settle(ok);
     }
 
     function settle(ok) {
@@ -741,7 +749,7 @@
       let fb = '';
       if (qz.type === 'order') {
         fb = !qz.answered ? '<div class="feedback" role="status"></div>'
-          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)}</div>`;
+          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)}${qz.ok ? '' : ` <span class="zh" lang="zh-CN">${esc(kind === 'grammar' ? full(it) : it.zh)}</span>`}</div>`;
       } else if (qz.answered) {
         fb = qz.options[qz.chosen] === ans
           ? `<div class="feedback good" role="status">${esc(T.correct)}</div>`
@@ -762,12 +770,14 @@
     function orderHtml() {
       const off = qz.answered ? 'disabled' : '';
       // Placed chips (tap one to take it back), a dashed slot for each word still to place, numbered chips below
-      const built = qz.built.map((b, k) => `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${off}>${esc(qz.tiles[b].w)}</button>`).join('');
+      const built = qz.built.map((b, k) => b === qz.anchor
+        ? `<span class="wtile on anchor">${esc(qz.tiles[b].w)}</span>`
+        : `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${off}>${esc(qz.tiles[b].w)}</button>`).join('');
       const slots = qz.answered ? '' : '<span class="slot" aria-hidden="true"></span>'.repeat(qz.tiles.length - qz.built.length);
       const left = leftTiles().map((i, k) => `<button type="button" class="wtile" data-build="${i}" ${off}>${k < 10 ? `<span class="num">${(k + 1) % 10}</span>` : ''}${esc(qz.tiles[i].w)}</button>`).join('');
       return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="zh-CN">${built}${slots}</div>
         <div class="tiles" lang="zh-CN">${left}</div>
-        ${qz.answered || !qz.built.length ? '' : `<div class="order-actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
+        ${qz.answered || qz.built.length <= (qz.anchor >= 0 ? 1 : 0) ? '' : `<div class="order-actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
     }
 
     function nextPartHref() {
@@ -862,7 +872,7 @@
       if (bt) { place(Number(bt.dataset.build)); return; }
       const ub = e.target.closest('[data-unbuild]');
       if (ub) { unplace(Number(ub.dataset.unbuild)); return; }
-      if (e.target.closest('#clear')) { qz.built = []; render(); return; }
+      if (e.target.closest('#clear')) { qz.built = qz.anchor >= 0 ? [qz.anchor] : []; render(); return; }
       if (e.target.closest('#check')) { checkOrder(); syncChrome(); return; }
       if (e.target.closest('#next')) { next(); return; }
       if (e.target.closest('#review')) { startReview(qz.review && qz.review.missed.size ? items.filter(it => qz.review.missed.has(it.key)) : items); return; }
