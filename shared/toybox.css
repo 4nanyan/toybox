@@ -795,7 +795,7 @@ a.step-row:hover .chevron { color: var(--text); }
 .review-text { flex: 1; min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .review-go { color: var(--c); font-size: 18px; }
 .review-done { display: flex; align-items: center; gap: 6px; margin: 14px 2px 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
-.review-done svg { width: 14px; height: 14px; color: var(--c); }
+.review-done svg { width: 14px; height: 14px; color: var(--c, #3f8f6b); }
 .split-side .review-bar, .split-side .review-done { margin-top: 0; }
 main > .review-bar + .hero-row { margin-top: 12px; }
 .review-dist { display: grid; gap: 6px; margin-top: 14px; padding: 14px 16px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1); }
@@ -809,3 +809,5 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 .file-btn { position: relative; overflow: hidden; cursor: pointer; }
 .file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .file-btn:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
+.review-bar + .review-bar, .review-bar + .review-done, .review-done + .review-bar { margin-top: 8px; }
+.review-done + .review-done { margin-top: 4px; }

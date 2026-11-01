@@ -1287,7 +1287,8 @@
 
   <div class="sheet-backdrop" id="backdrop"></div>
 
-  <script src="i18n.js?v=2026-10-31.5"></script>
+  <script src="i18n.js?v=2026-11-01.1"></script>
+  <script src="../shared/review.js?v=2026-11-01.3"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
     // plus starter syllables (consonant + ㅏ).
@@ -1866,6 +1867,7 @@
       if (label && !window.confirm(T.confirmReset(label))) return;
       list.forEach(k => mastered.delete(k));
       persist();
+      if (window.ToyboxReview) ToyboxReview.remove(list.map(k => `hangul-studio-v1|${k}`));
       // Build a fresh practice queue so the reset characters come back
       state.quiz.cat = null;
       syncChrome();
@@ -2080,6 +2082,7 @@
         lvl.streak += 1;
         if (!qz.review && lvl.streak >= lvl.need) {
           mastered.add(item.char);
+          if (window.ToyboxReview) ToyboxReview.enroll(`hangul-studio-v1|${item.char}`); // joins the spaced review
           qz.queue = qz.queue.filter(i => i !== item);
           qz.justMastered = true;
           persist();
