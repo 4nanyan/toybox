@@ -138,5 +138,5 @@
     return n;
   }
 
-  window.ToyboxReview = { KEY, DAILY, PULL_AHEAD, GRADUATED, INTERVALS, today, iso, enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
+  window.ToyboxReview = { KEY, DAILY, PULL_AHEAD, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
 })();

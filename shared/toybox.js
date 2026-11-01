@@ -847,10 +847,18 @@
       return v && Array.isArray(v.mastered) ? v.mastered.filter(x => typeof x === 'string') : [];
     } catch (e) { return []; }
   }
-  // Items mastered before the review existed join it gradually
+  // The review follows each part's mastered list: items mastered elsewhere (or before the review existed)
+  // join it gradually, and items no longer mastered (a reset part) leave it. So any app that saves
+  // { mastered } under a catalog storageKey takes part without extra code.
   function seedReview() {
-    if (!window.ToyboxReview) return;
-    ToyboxReview.seed(reviewParts().flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
+    const R = window.ToyboxReview;
+    if (!R) return;
+    const parts = reviewParts();
+    const want = new Set(parts.flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
+    R.seed([...want]);
+    const known = new Set(parts);
+    const stale = R.ids().filter(id => known.has(id.slice(0, id.indexOf('|'))) && !want.has(id));
+    if (stale.length) R.remove(stale);
   }
   // Shown only when something is due today, or as a small "done" note after today's review
   function reviewBanner(c, withCourse) {
@@ -1162,7 +1170,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.3`;
+    rv.src = `${root}shared/review.js?v=2026-11-01.4`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();
