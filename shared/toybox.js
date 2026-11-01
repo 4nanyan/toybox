@@ -40,7 +40,13 @@
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
-      reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`, reviewDone: 'Today\'s review done', reviewBoxes: 'Review boxes',
+      reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
+      reviewTitle: 'Today\'s review', reviewNone: 'Nothing to review today', reviewTomorrow: n => `Tomorrow: about ${n}`, reviewGrad: n => `${n} graduated`,
+      cheer: {
+        due: ['A few minutes now keeps the words for months.', 'Little and often beats long and rare.', 'Your past self did the hard part. Just a quick check.'],
+        done: ['Done for today. See you tomorrow!', 'Nice work: every review makes the memory last longer.', 'That\'s today\'s set. Steady wins.'],
+        rest: ['Nothing due today. A good day for new words!', 'Free day: your boxes are resting.']
+      }, reviewDone: 'Today\'s review done', reviewBoxes: 'Review boxes',
       boxLabel: n => `Box ${n}`, gradLabel: 'Graduated',
       saveFile: 'Save as file', loadFile: 'Load from file', fileSaved: name => `Saved as ${name}.`, fileBad: 'That file isn\'t a Toybox backup.',
       totalSteps: n => `${n} steps`,
@@ -84,7 +90,13 @@
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
-      reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`, reviewDone: 'Révision du jour terminée', reviewBoxes: 'Boîtes de révision',
+      reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
+      reviewTitle: 'Révision du jour', reviewNone: 'Rien à réviser aujourd\'hui', reviewTomorrow: n => `Demain : environ ${n}`, reviewGrad: n => `${n} acquis`,
+      cheer: {
+        due: ['Quelques minutes maintenant, des mois de mémoire.', 'Un peu et souvent vaut mieux que beaucoup et rarement.', 'Le plus dur est fait. Juste une petite vérification.'],
+        done: ['Fini pour aujourd\'hui. À demain !', 'Bravo : chaque révision fait durer le souvenir.', 'La série du jour est faite. La régularité paie.'],
+        rest: ['Rien à réviser aujourd\'hui. Parfait pour de nouveaux mots !', 'Jour de repos : vos boîtes se reposent.']
+      }, reviewDone: 'Révision du jour terminée', reviewBoxes: 'Boîtes de révision',
       boxLabel: n => `Boîte ${n}`, gradLabel: 'Acquis',
       saveFile: 'Enregistrer un fichier', loadFile: 'Charger un fichier', fileSaved: name => `Enregistré : ${name}.`, fileBad: 'Ce fichier n\'est pas une sauvegarde Toybox.',
       totalSteps: n => `${n} étape${n > 1 ? 's' : ''}`,
@@ -128,7 +140,13 @@
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
-      reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`, reviewDone: '今日复习已完成', reviewBoxes: '复习盒子',
+      reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
+      reviewTitle: '今日复习', reviewNone: '今天没有要复习的', reviewTomorrow: n => `明天约 ${n} 个`, reviewGrad: n => `已毕业 ${n} 个`,
+      cheer: {
+        due: ['现在花几分钟，能记住好几个月。', '少量多次，比一次猛学更有效。', '难的部分你已经做完了，轻松检查一下就好。'],
+        done: ['今天的任务完成！明天见。', '做得好，每次复习都让记忆更持久。', '今天的份量完成了，坚持就是胜利。'],
+        rest: ['今天没有要复习的，正好学点新词！', '今天盒子们也在休息。']
+      }, reviewDone: '今日复习已完成', reviewBoxes: '复习盒子',
       boxLabel: n => `盒子 ${n}`, gradLabel: '已毕业',
       saveFile: '保存为文件', loadFile: '从文件读取', fileSaved: name => `已保存为 ${name}。`, fileBad: '这不是 Toybox 的备份文件。',
       totalSteps: n => `共 ${n} 个阶段`,
@@ -172,7 +190,13 @@
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
-      reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`, reviewDone: '今日の復習は完了', reviewBoxes: '復習の箱',
+      reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
+      reviewTitle: '今日の復習', reviewNone: '今日の復習はありません', reviewTomorrow: n => `明日は約${n}問`, reviewGrad: n => `卒業 ${n}`,
+      cheer: {
+        due: ['今の数分で、何か月も覚えていられます。', '少しずつ、こまめに。それがいちばん効きます。', '大変な部分はもう済んでいます。さっと確認しましょう。'],
+        done: ['今日の分は完了！また明日。', 'お見事。復習するたびに記憶が長持ちします。', '今日のセット完了。続けることが力になります。'],
+        rest: ['今日は復習なし。新しい単語にぴったりの日です！', '今日は箱もお休みです。']
+      }, reviewDone: '今日の復習は完了', reviewBoxes: '復習の箱',
       boxLabel: n => `箱${n}`, gradLabel: '卒業',
       saveFile: 'ファイルに保存', loadFile: 'ファイルから読み込む', fileSaved: name => `${name} として保存しました。`, fileBad: 'Toybox のバックアップファイルではありません。',
       totalSteps: n => `全${n}ステップ`,
@@ -216,7 +240,13 @@
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
-      reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`, reviewDone: '오늘의 복습 완료', reviewBoxes: '복습 상자',
+      reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
+      reviewTitle: '오늘의 복습', reviewNone: '오늘은 복습할 게 없어요', reviewTomorrow: n => `내일 약 ${n}개`, reviewGrad: n => `졸업 ${n}개`,
+      cheer: {
+        due: ['지금 몇 분이면 몇 달을 기억해요.', '조금씩 자주가 한 번에 몰아서보다 강해요.', '어려운 건 이미 해 뒀어요. 가볍게 확인만 해요.'],
+        done: ['오늘 몫 끝! 내일 또 만나요.', '잘했어요. 복습할수록 기억이 오래가요.', '오늘 분량 완료. 꾸준함이 이겨요.'],
+        rest: ['오늘은 복습이 없어요. 새 단어 배우기 좋은 날이에요!', '오늘은 상자들도 쉬는 날이에요.']
+      }, reviewDone: '오늘의 복습 완료', reviewBoxes: '복습 상자',
       boxLabel: n => `상자 ${n}`, gradLabel: '졸업',
       saveFile: '파일로 저장', loadFile: '파일에서 불러오기', fileSaved: name => `${name} 파일로 저장했어요.`, fileBad: 'Toybox 백업 파일이 아니에요.',
       totalSteps: n => `총 ${n}단계`,
@@ -875,15 +905,29 @@
     }
     return R.doneToday(c.id) ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
   }
-  // Home: a banner for each course with something due, and one line for the courses done today
+  // Home: one review card whenever anything is in the review. Today's courses as buttons (or done / nothing due),
+  // then tomorrow's estimate, graduated items and a short encouragement that changes by day
   function homeReview() {
     const R = window.ToyboxReview;
-    if (!R) return '';
+    if (!R || !R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) return '';
     const T = TEXT[lang];
-    const due = COURSES.filter(c => R.todayCount(inCourse(c.id), c.id));
-    const done = COURSES.filter(c => !due.includes(c) && R.doneToday(c.id));
-    return due.map(c => reviewBanner(c, true)).join('')
-      + (done.length ? `<p class="review-done">${ICON_CHECK} ${T.reviewDone} · ${done.map(c => pick(c.name)).join(', ')}</p>` : '');
+    const due = COURSES.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
+    const done = COURSES.filter(c => !due.some(([d]) => d === c) && R.doneToday(c.id));
+    const tomorrow = COURSES.reduce((n, c) => n + R.tomorrowCount(inCourse(c.id), c.id), 0);
+    const grad = R.distribution(id => !!REVIEW_COURSE[id.slice(0, id.indexOf('|'))])[R.GRADUATED];
+    const mood = due.length ? 'due' : done.length ? 'done' : 'rest';
+    const cheer = T.cheer[mood][R.today() % T.cheer[mood].length];
+    const minutes = n => Math.max(1, Math.round((n * 8) / 60));
+    return `<section class="review-card" aria-label="${T.reviewTitle}">
+      <div class="review-head">
+        <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
+        <span class="review-title">${T.reviewTitle}</span>
+      </div>
+      ${due.length ? `<div class="review-pills">${due.map(([c, n]) => `<a class="review-pill" href="${root}review/?course=${c.id}" style="${colorVars(c)}" aria-label="${pick(c.name)}: ${T.reviewToday(n, minutes(n))}">${pick(c.name)} <b>${n}</b> <span aria-hidden="true">→</span></a>`).join('')}</div>` : ''}
+      ${done.length ? `<p class="review-state">${ICON_CHECK} ${T.done} · ${done.map(c => pick(c.name)).join(', ')}</p>` : ''}
+      ${!due.length && !done.length ? `<p class="review-state">${T.reviewNone}</p>` : ''}
+      <p class="review-foot">${[tomorrow ? T.reviewTomorrow(tomorrow) : '', grad ? T.reviewGrad(grad) : ''].filter(Boolean).join(' · ')}${tomorrow || grad ? ' — ' : ''}${cheer}</p>
+    </section>`;
   }
   function reviewDist(c) {
     const R = window.ToyboxReview;
@@ -893,7 +937,7 @@
     const T = TEXT[lang], max = Math.max(...d.slice(1), 1);
     const name = i => (i === 8 ? T.gradLabel : T.boxLabel(i));
     return `<div class="review-dist" role="img" aria-label="${T.reviewBoxes}: ${d.slice(1).map((v, i) => `${name(i + 1)} ${v}`).join(', ')}">
-      <span class="review-dist-title">${T.reviewBoxes}</span>
+      <span class="review-dist-title">${T.reviewBoxes}${(t => (t ? ` · ${T.reviewTomorrow(t)}` : ''))(R.tomorrowCount(inCourse(c.id), c.id))}</span>
       <span class="review-dist-bars" aria-hidden="true">${d.slice(1).map((v, i) => `<span class="${i === 7 ? 'g' : ''}" style="--i:${i};height:${v ? Math.max(8, Math.round((v / max) * 100)) : 4}%"></span>`).join('')}</span>
       <span class="review-dist-nums" aria-hidden="true">${d.slice(1).map((v, i) => `<span>${i === 7 ? '★' : i + 1}<b>${v}</b></span>`).join('')}</span>
     </div>`;
@@ -1170,7 +1214,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.4`;
+    rv.src = `${root}shared/review.js?v=2026-11-01.5`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();

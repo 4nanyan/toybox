@@ -44,8 +44,10 @@ again at the end of the session without moving further.
   forwards there). Its UI languages leave out the language the course teaches. Question makers per kind
   of data (`SOURCES` in `review/index.html`): Chinese (meaning, word, blank, reply), sentences (which
   sentence, what it means, which phrase fits), scripts (reading, character; Hepburn and Revised Romanization).
-- Never mixed into normal practice: on the home page a banner for each course with something due and
-  one "done today" line; each course page shows its own banner and box distribution (boxes 1-7 and graduated).
+- Never mixed into normal practice. The home page has one review card whenever anything is in the review
+  (hidden for new visitors): a button per course with items due today, a "done" line or "nothing today",
+  then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
+  page shows its own banner and box distribution (boxes 1-7 and graduated, with tomorrow's estimate).
 - Items mastered before the review existed join gradually (spread over two weeks) when the home or a
   course page loads. Resetting a part (or characters in the script studios) deletes their review schedule
   too, and the confirmation says so.
