@@ -54,8 +54,9 @@ again at the end of the session without moving further.
   the home page also saves and loads `YYYY-MM-DD_toybox-backup.json` files (on the device only).
 
 **Adding review to a new app or language:** (1) the app saves `{ mastered: [...] }` under a
-`storageKey` listed in `shared/toybox.js` (already required); the home page then includes its parts in
-banners, distribution, seeding and backups automatically; (2) on mastery call
+`storageKey` listed in `shared/toybox.js` (already required); the home and course pages then keep the
+review in step with that list by themselves (new items join, items no longer mastered leave) and include
+the parts in banners, distribution and backups; (2) on mastery call
 `ToyboxReview.enroll(\`${storageKey}|${itemKey}\`)` and on reset `ToyboxReview.removePrefix(storageKey)` (load
 `shared/review.js`); (3) in `review/index.html` add the course to `COURSES` and, if its data is a new
 kind, a `SOURCES` entry (key pattern, data file, items, questions).
