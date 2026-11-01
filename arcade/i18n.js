@@ -24,7 +24,10 @@ window.ARCADE_I18N = {
       how: 'Tap the right answer before the card reaches the line. The faster, the better. Keys: 1–4 / QWER / ←↑↓→.',
       qMeaning: 'Meaning?', qWord: 'Which word?', qGap: 'Fill the gap', qTone: 'Which tone?', qReading: 'Reading?', qChar: 'Which character?',
       loading: 'Loading…', loadFailed: 'Could not load this track. Check the connection and try again.',
-      study: 'Study mode', prev: 'Previous track', next: 'Next track', answer: 'Answer'
+      study: 'Study mode', prev: 'Previous track', next: 'Next track', answer: 'Answer',
+      mine: 'My review boxes', mineSub: 'only what you have learned', boxes: 'Boxes', allBoxes: 'All', grad: 'Graduated',
+      mineEmpty: 'Nothing learned yet in this language. Master a few words in study mode and they show up here.',
+      mineNote: 'Records count 60-second runs with all boxes. Playing here does not move words between review boxes.', stopped: 'STOPPED'
     },
     fr: {
       stage: n => `Étape ${n}`, stages: n => `${n} étapes`, chooseStage: 'CHOISIR UNE ÉTAPE', nextStage: n => `SUIVANT · ÉTAPE ${n}`, stagesOf: x => `Étapes de ${x}`, mix: 'mélange de tout le pack', cyIdioms: 'Expressions (chengyu)', cyPhrases: 'Dictons et argot',
@@ -41,7 +44,10 @@ window.ARCADE_I18N = {
       how: 'Touchez la bonne réponse avant que la carte n\'atteigne la ligne. Plus vite, c\'est mieux. Touches : 1–4 / QWER / ←↑↓→ (même position sur AZERTY).',
       qMeaning: 'Quel sens ?', qWord: 'Quel mot ?', qGap: 'Complétez', qTone: 'Quel ton ?', qReading: 'Quelle lecture ?', qChar: 'Quel caractère ?',
       loading: 'Chargement…', loadFailed: 'Impossible de charger cette piste. Vérifiez la connexion et réessayez.',
-      study: 'Mode étude', prev: 'Piste précédente', next: 'Piste suivante', answer: 'Réponse'
+      study: 'Mode étude', prev: 'Piste précédente', next: 'Piste suivante', answer: 'Réponse',
+      mine: 'Mes boîtes de révision', mineSub: 'seulement ce que vous avez appris', boxes: 'Boîtes', allBoxes: 'Toutes', grad: 'Acquis',
+      mineEmpty: 'Rien d\'appris dans cette langue pour l\'instant. Maîtrisez quelques mots en mode étude et ils apparaîtront ici.',
+      mineNote: 'Les records comptent les parties de 60 secondes avec toutes les boîtes. Jouer ici ne change pas les boîtes de révision.', stopped: 'ARRÊTÉ'
     },
     'zh-Hans': {
       stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整个曲包混合', cyIdioms: '成语', cyPhrases: '俗语和口语',
@@ -58,7 +64,10 @@ window.ARCADE_I18N = {
       how: '在卡片到达线之前点正确答案，越快越好。键盘：1–4 / QWER / ←↑↓→。',
       qMeaning: '什么意思？', qWord: '哪个词？', qGap: '填空', qTone: '哪个声调？', qReading: '怎么读？', qChar: '哪个字？',
       loading: '加载中…', loadFailed: '无法加载这首曲目，请检查网络后重试。',
-      study: '学习模式', prev: '上一首', next: '下一首', answer: '答案'
+      study: '学习模式', prev: '上一首', next: '下一首', answer: '答案',
+      mine: '我的复习盒', mineSub: '只有已经学会的内容', boxes: '盒子', allBoxes: '全部', grad: '已毕业',
+      mineEmpty: '这门语言还没有学会的内容。在学习模式里掌握几个词，就会出现在这里。',
+      mineNote: '只有选择全部盒子的 60 秒模式会记录成绩。在这里玩不会改变复习盒子。', stopped: '已中止'
     },
     ja: {
       stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体からミックス', cyIdioms: '成語', cyPhrases: 'ことわざと口語',
@@ -75,7 +84,10 @@ window.ARCADE_I18N = {
       how: 'カードがラインに届く前に正しい答えをタップ。速いほど高評価。キー：1–4 / QWER / ←↑↓→。',
       qMeaning: '意味は？', qWord: 'どの語？', qGap: '空欄を埋めよう', qTone: 'どの声調？', qReading: '読みは？', qChar: 'どの文字？',
       loading: '読み込み中…', loadFailed: 'トラックを読み込めませんでした。接続を確認してもう一度お試しください。',
-      study: '学習モード', prev: '前のトラック', next: '次のトラック', answer: '答え'
+      study: '学習モード', prev: '前のトラック', next: '次のトラック', answer: '答え',
+      mine: '私の復習ボックス', mineSub: '覚えたものだけ', boxes: '箱', allBoxes: 'すべて', grad: '卒業',
+      mineEmpty: 'この言語で覚えたものはまだありません。学習モードでいくつか覚えると、ここに出てきます。',
+      mineNote: '記録は、すべての箱を選んだ60秒モードだけです。ここで遊んでも復習の箱は変わりません。', stopped: '中断'
     },
     ko: {
       stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체에서 섞어서', cyIdioms: '성어', cyPhrases: '속담과 구어',
@@ -92,7 +104,10 @@ window.ARCADE_I18N = {
       how: '카드가 선에 닿기 전에 정답을 누르세요. 빠를수록 좋아요. 키보드: 1–4 / QWER / ←↑↓→.',
       qMeaning: '무슨 뜻?', qWord: '어떤 단어?', qGap: '빈칸 채우기', qTone: '몇 성?', qReading: '어떻게 읽을까?', qChar: '어떤 글자?',
       loading: '불러오는 중…', loadFailed: '트랙을 불러오지 못했어요. 연결을 확인하고 다시 시도하세요.',
-      study: '학습 모드', prev: '이전 트랙', next: '다음 트랙', answer: '정답'
+      study: '학습 모드', prev: '이전 트랙', next: '다음 트랙', answer: '정답',
+      mine: '내 복습 상자', mineSub: '외운 것만', boxes: '상자', allBoxes: '전체', grad: '졸업',
+      mineEmpty: '이 언어에서 아직 외운 게 없어요. 학습 모드에서 몇 개 외우면 여기에 나와요.',
+      mineNote: '기록은 상자 전체를 고른 60초 모드에서만 남아요. 여기서 플레이해도 복습 상자는 바뀌지 않아요.', stopped: '중단'
     }
   }
 };

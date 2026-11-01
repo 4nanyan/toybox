@@ -80,6 +80,14 @@
     .diffs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .diff { padding: 11px 2px; border-radius: 12px; background: var(--bg-2); font-weight: 900; font-size: 12px; letter-spacing: 0.04em; color: var(--text-2); box-shadow: inset 0 0 0 1.5px var(--line); }
     .diff[aria-pressed="true"] { box-shadow: 0 0 16px rgba(var(--neon-rgb), 0.45); }
+    /* My review boxes: box chips (empty boxes are disabled) */
+    .box-chips { display: grid; grid-template-columns: repeat(9, 1fr); gap: 5px; margin: 10px 0 4px; }
+    .box-chip { display: grid; gap: 2px; justify-items: center; padding: 8px 0 6px; border-radius: 10px; background: var(--bg-2); color: var(--text-2); font-weight: 900; font-size: 13px; box-shadow: inset 0 0 0 1.5px var(--line); }
+    .box-chip small { font-size: 10px; font-weight: 700; opacity: 0.8; font-variant-numeric: tabular-nums; }
+    .box-chip[aria-pressed="true"]:not(:disabled) { color: #0b0a12; background: var(--cyan); box-shadow: 0 0 14px rgba(46, 230, 214, 0.35); }
+    .box-chip:disabled { opacity: 0.3; cursor: default; }
+    .box-chip[data-box="all"] { font-size: 11px; }
+    .rank.stopped { font-size: clamp(40px, 12vw, 64px); color: var(--text-2); letter-spacing: 0.04em; }
     .diff-label { font-size: 12px; font-weight: 800; color: var(--text-2); letter-spacing: 0.06em; }
     .diff-hint { margin: -4px 0 0; color: var(--text-2); font-size: 13px; }
     .extra-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
@@ -284,7 +292,8 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-10-31.9"></script>
+  <script src="i18n.js?v=2026-11-01.1"></script>
+  <script src="../shared/review.js?v=2026-11-01.8"></script>
   <script>
   (() => {
     'use strict';
@@ -340,6 +349,27 @@
         { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') }
       ] }
     ];
+    // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
+    // Playing it never moves words between review boxes; the review in the study apps stays separate.
+    const MINE_BASE = { english: 'sent', french: 'sent', chinese: 'zh', japanese: 'script', korean: 'script' };
+    COURSES.forEach(c => c.tracks.unshift({ id: `mine-${c.id}`, bpm: 110, kind: 'mine', base: MINE_BASE[c.id], course: c.id,
+      name: N('My review boxes', 'Mes boîtes de révision', '我的复习盒', '私の復習ボックス', '내 복습 상자') }));
+    // Saved parts that can be played here (conversation lines are too long for the lanes)
+    const MINE_PART = [
+      [/^zh-(hsk[1-6]|chengyu)-(words|grammar|idioms|phrases)-(\d{1,2})-v1$/, 'chinese', 'zh'],
+      [/^en-(a1|a2|b1|b2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/, 'english', 'sent'],
+      [/^fr-(a1|a2|b1|b2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/, 'french', 'sent'],
+      [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
+      [/^(hangul)-studio-v1$/, 'korean', 'script']
+    ];
+    const minePart = pk => { for (const [re, course, kind] of MINE_PART) { const m = re.exec(pk); if (m) return { m, course, kind }; } return null; };
+    const mineList = courseId => (window.ToyboxReview ? ToyboxReview.boxes(id => { const f = minePart(id.slice(0, id.indexOf('|'))); return !!f && f.course === courseId; }) : []);
+    const ALL_BOXES = [1, 2, 3, 4, 5, 6, 7, 8];
+    const mineBoxes = () => new Set(Array.isArray(prefs.mineBoxes) && prefs.mineBoxes.length ? prefs.mineBoxes : ALL_BOXES);
+    // A course opens on its review boxes (pack 00) when they hold words, otherwise on pack 01
+    const firstTrack = c => (c.tracks[0].kind === 'mine' && !mineList(c.id).length ? 1 : 0);
+    // Records only for runs with every box that has words in it
+    const allBoxesOn = courseId => { const sel = mineBoxes(); return mineList(courseId).every(([, b]) => sel.has(b)); };
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
     const DIFFS = {
       EASY: { bpm: 0.8, fall: 1.5, win: [0.45, 0.75] },
@@ -358,7 +388,7 @@
     function estMinutes(c, t, cards) {
       const n = cards || lvCount(c, t);
       if (!n) return 0;
-      const beat = 60000 / bpmOf(t), fall = beat * FALL_BEATS[t.kind] * DIFFS[prefs.diff].fall;
+      const beat = 60000 / bpmOf(t), fall = beat * FALL_BEATS[t.base || t.kind] * DIFFS[prefs.diff].fall;
       return (n * 1.1 * (0.5 * beat + 0.45 * fall + 260)) / 60000;
     }
     // How many beats a card takes to reach the line: longer prompts get more time
@@ -581,7 +611,45 @@
         document.head.appendChild(s);
       });
     }
+    // My review boxes: the selected boxes' items, each asked the way its own pack asks it
+    const FILES = {};
+    async function loadMine(c, t) {
+      const key = c.id + '/' + t.id, sel = mineBoxes(), pools = {}, rows = [];
+      const items = mineList(c.id).filter(([, b]) => sel.has(b)).map(([id]) => id);
+      const fileOf = f => (f.kind === 'sent' ? `../sentences/data/${f.m[1]}.js?v=${V_SENT}` : f.kind === 'script' ? 'data/scripts.js?v=2026-10-31.1' : `../chinese/${f.m[1]}/data.js?v=${V_ZH}`);
+      const globalOf = f => (f.kind === 'sent' ? 'SENTENCES' : f.kind === 'script' ? 'ARCADE_SCRIPTS' : 'ZH_LEVEL');
+      const GRAMMAR_TR = { en: 4, fr: 5, ja: 6, ko: 7 };
+      for (const id of items) {
+        const pk = id.slice(0, id.indexOf('|')), itemKey = id.slice(id.indexOf('|') + 1), f = minePart(pk);
+        const url = fileOf(f);
+        if (!FILES[url]) { window[globalOf(f)] = null; FILES[url] = await loadScript(url, globalOf(f)); }
+        const data = FILES[url];
+        if (!data) continue;
+        if (f.kind === 'sent') {
+          const pool = pools[url] = pools[url] || buildPool(c, { kind: 'sent', file: f.m[1] }, data);
+          const row = (data.rows[f.m[2]] || [])[Number(itemKey.slice(1)) - 1];
+          if (row) rows.push({ pool, row });
+        } else if (f.kind === 'script') {
+          const pool = pools[url + f.m[1]] = pools[url + f.m[1]] || buildPool(c, { kind: 'script', file: f.m[1] }, data);
+          const row = (data[f.m[1]] || []).find(r => r[0] === itemKey);
+          if (row) rows.push({ pool, row });
+        } else if (f.m[2] === 'grammar') {
+          const g = (data.grammar || [])[Number(itemKey.slice(1)) - 1];
+          if (g) rows.push({ make: () => ({ label: T.qGap, html: esc(g[1]).replace('＿', '<span class="gap">&nbsp;</span>'), cls: '', sub: g[GRAMMAR_TR[lang] || 4],
+            right: g[2], opts: shuffle([g[2], ...g[3]]), laneCls: 'big', lang: 'zh-CN', optLang: 'zh-CN' }) });
+        } else {
+          const file = f.m[1];
+          const pool = pools[url] = pools[url] || buildPool(c, { kind: 'zh', file }, data);
+          const row = pool.rows.find(r => r[0] === itemKey);
+          if (row) rows.push({ pool, row });
+        }
+      }
+      COUNTS[key] = rows.length;
+      SONGS[key] = [{ n: 1, start: 0, size: rows.length, topic: '' }];
+      return { mine: { rows, make: x => (x.make ? x.make() : x.pool.make(x.row)) } };
+    }
     async function loadTrack(c, t) {
+      if (t.kind === 'mine') return loadMine(c, t);
       const key = c.id + '/' + t.id;
       if (cache[key]) return cache[key];
       let data;
@@ -638,6 +706,7 @@
     }
     const groupBy = (rows, key, val) => { const m = new Map(); rows.forEach(r => { const k = key(r); if (!m.has(k)) m.set(k, new Set()); m.get(k).add(val(r)); }); return m; };
     function buildPool(c, t, data) {
+      if (t.kind === 'mine') return data.mine;
       if (t.kind === 'sent') {
         const col = c.lang === 'en' ? 0 : 1;
         // The translation shown under the sentence: the UI language, or English when the UI is the language being played
@@ -726,11 +795,11 @@
 
     // ---------- Lobby ----------
     // open: inside a pack, choosing a stage; song: the selected stage (0-based)
-    const view = { course: 0, track: 0, open: false, song: 0 };
+    const view = { course: 0, track: firstTrack(COURSES[0]), open: false, song: 0 };
     function applyHash() {
       const [h, sg] = location.hash.slice(1).split('/');
       COURSES.forEach((c, i) => {
-        if (c.id === h) { view.course = i; view.track = 0; view.open = false; }
+        if (c.id === h) { view.course = i; view.track = firstTrack(c); view.open = false; }
         const j = c.tracks.findIndex(t => t.id === h);
         if (j >= 0) { view.course = i; view.track = j; view.open = !!sg; view.song = Math.max(0, (Number(sg) || 1) - 1); }
       });
@@ -773,6 +842,37 @@
         <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}">${d}</button>`).join('')}</div>
         <p class="diff-hint">${esc(T.diffHint[prefs.diff])}</p>`;
     const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${b.rank}">${b.rank}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
+    // Packs of a course on the wheel
+    function wheelHtml(c) {
+      return c.tracks.map((x, i) => {
+        const sg = songsOf(c, x);
+        return card(i, view.track, `
+          <span class="track-num">${String(c.tracks[0].kind === 'mine' ? i : i + 1).padStart(2, '0')}</span>
+          <span class="track-text"><span class="track-title">${esc(pick(x.name))}</span><span class="track-sub"><span class="lv">Lv.${lvOf(x)}</span>${x.kind === 'mine' ? esc(T.mineSub) : sg ? esc(T.stages(sg.length)) : esc(c.name)}</span></span>
+          ${x.kind !== 'mine' && sg && clearedOf(x, sg) ? `<span class="track-clear">${clearedOf(x, sg)}/${sg.length}</span>` : ''}
+          <span class="bpm">${bpmOf(x)}<small>BPM</small></span>`);
+      }).join('');
+    }
+    // The review-box pack: box chips (empty boxes cannot be picked), modes with estimated time, the 60-second record
+    function mineDetail(c, t, songs) {
+      const list = mineList(c.id), sel = mineBoxes();
+      const count = b => list.filter(([, x]) => x === b).length;
+      const head = `<span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span><h2 class="detail-title">${esc(pick(t.name))}</h2>`;
+      if (!list.length) return `${head}<p class="detail-how">${esc(T.mineEmpty)}</p><a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+      const n = songs ? lvCount(c, t) : 0, all = list.every(([, b]) => sel.has(b));
+      const chip = (b, label) => `<button type="button" class="box-chip" data-box="${b}" aria-pressed="${sel.has(b)}" ${count(b) ? '' : 'disabled'}>${label}<small>${count(b)}</small></button>`;
+      return `${head}
+        <div class="detail-meta"><span class="lv">Lv.${lvOf(t)}</span><span class="dtag ${prefs.diff}">${prefs.diff}</span><span>${bpmOf(t)} BPM</span>${songs ? `<span>· ${esc(T.items(n))}</span>` : ''}</div>
+        <div class="box-chips" role="group" aria-label="${esc(T.boxes)}"><button type="button" class="box-chip" data-box="all" aria-pressed="${all}">${esc(T.allBoxes)}<small>${list.length}</small></button>${ALL_BOXES.map(b => chip(b, b === 8 ? '★' : String(b))).join('')}</div>
+        ${diffBlock()}
+        ${bestBox(all ? getBest(t, prefs.diff, 'time') : null)}
+        <div class="extra-modes">
+          <button type="button" class="mode" data-start="time" ${n ? '' : 'disabled'}>${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small></button>
+          <button type="button" class="mode" data-start="all" ${n ? '' : 'disabled'}>${esc(T.modeAll)}${n ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}</button>
+        </div>
+        <p class="detail-how">${esc(T.mineNote)}</p>
+        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+    }
     function renderLobby() {
       const c = COURSES[view.course];
       const t = c.tracks[view.track];
@@ -781,16 +881,12 @@
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
       $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
-      if (!showSongs) {
+      if (!showSongs && t.kind === 'mine') {
+        $('wheel').innerHTML = wheelHtml(c);
+        $('detail').innerHTML = mineDetail(c, t, songs);
+      } else if (!showSongs) {
         // Packs: each main part of a course
-        $('wheel').innerHTML = c.tracks.map((x, i) => {
-          const sg = songsOf(c, x);
-          return card(i, view.track, `
-          <span class="track-num">${String(i + 1).padStart(2, '0')}</span>
-          <span class="track-text"><span class="track-title">${esc(pick(x.name))}</span><span class="track-sub"><span class="lv">Lv.${lvOf(x)}</span>${sg ? esc(T.stages(sg.length)) : esc(c.name)}</span></span>
-          ${sg && clearedOf(x, sg) ? `<span class="track-clear">${clearedOf(x, sg)}/${sg.length}</span>` : ''}
-          <span class="bpm">${bpmOf(x)}<small>BPM</small></span>`);
-        }).join('');
+        $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = `
         <span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span>
         <h2 class="detail-title">${esc(pick(t.name))}</h2>
@@ -877,8 +973,9 @@
       const pool = buildPool(c, t, data);
       const song = mode === 'song' ? songsOf(c, t)[view.song] : null;
       const deck = makeDeck(pool, mode === 'time' ? 'time' : 'all', song);
-      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: D.win, deck, next: deck.next, score: 0, beatMs, fallMs: beatMs * FALL_BEATS[t.kind] * D.fall, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
-        counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0 };
+      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: D.win, deck, next: deck.next, score: 0, beatMs, fallMs: beatMs * FALL_BEATS[t.base || t.kind] * D.fall, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
+        counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id) };
       $('game').classList.remove('fever', 'fever2');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
@@ -1077,7 +1174,7 @@
       const fc = G.total > 0 && G.counts.MISS === 0;
       const rank = rankOf(acc, fc);
       // Records count finished runs only (an all-cards run stopped early doesn't)
-      const counted = !stopped && G.total > 0;
+      const counted = !stopped && G.total > 0 && (G.t.kind !== 'mine' || (G.mode === 'time' && G.allBoxes));
       const recMode = G.song ? songMode(G.song) : G.mode;
       const prev = getBest(G.t, G.diff, recMode);
       const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc });
@@ -1086,7 +1183,7 @@
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
         <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
-        <div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>
+        ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
         <div class="result-score">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
         ${isNew ? '<span class="newrec">NEW RECORD!</span>' : prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${prev.rank}</p>` : ''}
@@ -1124,14 +1221,27 @@
     // ---------- Events ----------
     document.addEventListener('click', e => {
       const tab = e.target.closest('[data-course]');
-      if (tab) { view.course = Number(tab.dataset.course); view.track = 0; view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
+      if (tab) { view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
+      const bx = e.target.closest('[data-box]');
+      if (bx && !bx.disabled) {
+        const c = COURSES[view.course], t = c.tracks[view.track];
+        let sel = mineBoxes();
+        if (bx.dataset.box === 'all') sel = new Set(ALL_BOXES);
+        else { const b = Number(bx.dataset.box); sel.has(b) ? sel.delete(b) : sel.add(b); }
+        // Nothing left that has words: back to every box
+        if (!mineList(c.id).some(([, b]) => sel.has(b))) sel = new Set(ALL_BOXES);
+        prefs.mineBoxes = [...sel]; store.set(PREFS_KEY, prefs);
+        delete SONGS[c.id + '/' + t.id]; Audio.tick();
+        renderLobby();
+        return;
+      }
       const tr = e.target.closest('[data-track]');
       if (tr && suppressClick) return;
       if (tr) {
         const i = Number(tr.dataset.track), sel = view.open ? view.song : view.track;
-        if (i !== sel) moveTrack(i - sel); else if (view.open) start('song'); else openPack();
+        if (i !== sel) moveTrack(i - sel); else if (view.open) start('song'); else if (COURSES[view.course].tracks[view.track].kind !== 'mine') openPack();
         return;
       }
       if (e.target.closest('#play')) { start('song'); return; }
