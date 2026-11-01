@@ -7,7 +7,7 @@ and what to build next, so any new session can continue without the earlier conv
 
 | Path | What | Notes |
 |---|---|---|
-| `/` | Home | Continue card, course cards, backup links |
+| `/` | Home | Review card, arcade card, course cards, backup (code, link and file) |
 | `japanese/` | Course page | Hiragana live; Hiragana 2, Katakana 1-2, JLPT N5-N1 "coming soon" |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
@@ -47,7 +47,8 @@ again at the end of the session without moving further.
 - Never mixed into normal practice. The home page always has one review card
   (for new visitors it explains the review in two lines): a button per course with items due today, a "done" line or "nothing today",
   "today's set is plenty" with the most that may be reviewed now per course (overdue items without limit,
-  plus items due within 3 days, never one reviewed today; "get ahead" when nothing is due), linking to
+  plus items due within 3 days once half their interval has passed since last seen, so box 1 and words
+  learned today are never pulled ahead; "get ahead" when nothing is due), linking to
   repeatable "20 more" sessions whose end screen shows how many remain,
   then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
   page shows its own banner and box distribution (boxes 1-7 and graduated, with tomorrow's estimate).

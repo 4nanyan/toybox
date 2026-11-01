@@ -3,8 +3,10 @@
 //   answered right graduates it. A wrong answer moves it down two boxes (never below 1), due the next day.
 // - Days start at 04:00 local time, so a late-night session counts as the same day. Dates are stored
 //   as ISO 8601 calendar dates (YYYY-MM-DD).
-// - At most DAILY items a day are offered by default; "more" sessions may also take items due within
-//   PULL_AHEAD days, never further ahead (reviewing much too early weakens the spacing effect).
+// - At most DAILY items a day are offered by default; "more" sessions may also take overdue items without
+//   limit and items due within PULL_AHEAD days. An item is taken early only when at least half of its
+//   interval has passed since it was last seen (learned or reviewed), so box 1 is never pulled ahead and a
+//   word learned today waits until tomorrow (reviewing much too early weakens the spacing effect).
 // Item ids are "<part storage key>|<item key>", e.g. "zh-hsk1-words-1-v1|我" or "hiragana-studio-v1|あ".
 // The daily limit counts per group (a course id such as "chinese"), so each language has its own 20.
 (() => {
@@ -38,7 +40,7 @@
   // Items: { id: [box, due "YYYY-MM-DD", last review "YYYY-MM-DD" (once reviewed)] }
   function enroll(id, s0) {
     const s = s0 || read();
-    if (!s.items[id]) s.items[id] = [1, iso(today() + 1)];
+    if (!s.items[id]) s.items[id] = [1, iso(today() + 1), iso(today())]; // last seen: learned today
     if (!s0) write(s);
   }
   // Existing mastered items join gradually: spread over the next two weeks, a few per day
@@ -69,10 +71,12 @@
   };
   // Due items, the least settled first (lowest box, then the longest overdue)
   function due(prefixFilter, aheadDays) {
-    const s = read(), now = today(), t = now + (aheadDays || 0), todayIso = iso(now);
-    // Items pulled ahead never include one already reviewed today
+    const s = read(), now = today(), t = now + (aheadDays || 0);
+    // Early only when half the interval has passed since last seen (items without a date were learned
+    // before the review existed)
+    const earlyOk = (box, last) => !last || now - fromIso(last) >= Math.max(1, Math.ceil((INTERVALS[box] || 1) / 2)) && box > 1;
     return Object.entries(s.items)
-      .filter(([id, [box, d, last]]) => box < GRADUATED && fromIso(d) <= t && (fromIso(d) <= now || last !== todayIso) && (!prefixFilter || prefixFilter(id)))
+      .filter(([id, [box, d, last]]) => box < GRADUATED && fromIso(d) <= t && (fromIso(d) <= now || earlyOk(box, last)) && (!prefixFilter || prefixFilter(id)))
       .sort((a, b) => a[1][0] - b[1][0] || a[1][1].localeCompare(b[1][1]))
       .map(([id]) => id);
   }
