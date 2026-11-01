@@ -177,6 +177,7 @@
     .wtile .num { display: inline-block; min-width: 1.2em; margin-right: 6px; font-size: 11px; font-weight: 800; color: var(--text-2); vertical-align: 1px; }
     .wtile.pop { animation: chipIn 0.22s cubic-bezier(.2,1.5,.4,1); }
     @keyframes chipIn { from { transform: translateY(14px) scale(0.85); opacity: 0.4; } }
+    .wtile.anchor { opacity: 0.75; cursor: default; }
     .slot { display: inline-block; width: 46px; height: 34px; border-radius: 10px; border: 2px dashed var(--line-strong); opacity: 0.7; }
     .pips .just { animation: pipFlash 0.6s ease-out; }
     @keyframes pipFlash { 0% { transform: scale(1.9); box-shadow: 0 0 0 6px rgba(31, 138, 91, 0.25); } 100% { transform: scale(1.15); box-shadow: 0 0 0 0 rgba(31, 138, 91, 0); } }
@@ -450,9 +451,12 @@
       if (qz.type === 'order') {
         const w = tilesOf(it.raw);
         let tiles;
-        do { tiles = shuffle(w.map((t, i) => ({ t, i }))); } while (w.length > 1 && tiles.every((x, i) => x.t === w[i]));
+        do { tiles = shuffle(w.map((t, i) => ({ t, i }))); } while ((w.length > 1 && tiles.every((x, i) => x.t === w[i])) || (w.length >= 4 && tiles.filter(x => x.i).every((x, k) => x.i === k + 1)));
         qz.tiles = tiles;
-      }
+        // The first word is placed already, so sentences that could start another way keep one right answer
+        qz.anchor = w.length >= 4 ? tiles.findIndex(x => x.t === w[0]) : -1;
+        if (qz.anchor >= 0) qz.built = [qz.anchor];
+      } else qz.anchor = -1;
       qz.seq++;
       if (qz.type === 'listen') setTimeout(() => Sound.say(it.text), 250);
     }
@@ -510,14 +514,18 @@
       if (qz.built.length === qz.tiles.length) checkOrder(); else render();
     }
     function unplace(i) {
-      if (qz.answered) return;
+      if (qz.answered || i === qz.anchor) return;
       qz.built = qz.built.filter(x => x !== i); qz.popped = false;
       render();
     }
     function checkOrder() {
       if (qz.answered || qz.type !== 'order') return;
       const target = tilesOf(qz.current.raw);
-      finish(qz.built.map(b => qz.tiles[b].t).join(' ') === target.join(' '));
+      // Single words joined by and / et / or / ou may swap (salt and pepper / pepper and salt)
+      const got = qz.built.map(b => qz.tiles[b].t).join(' ');
+      const ok = [target, ...target.flatMap((w, k) => (/^(and|or|et|ou)$/i.test(w) && k > 0 && k < target.length - 1)
+        ? [[...target.slice(0, k - 1), target[k + 1], w, target[k - 1], ...target.slice(k + 2)]] : [])].some(v => v.join(' ') === got);
+      finish(ok);
     }
     function checkType(giveUp) {
       if (qz.answered || qz.type !== 'type') return;
@@ -592,13 +600,15 @@
       const ans = qz.type === 'cloze' ? it.chunk : it.text;
       if (qz.type === 'order') {
         // Placed chips (tap one to take it back), then a dashed slot for each word still to place
-        const built = qz.built.map((b, k) => `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${qz.answered ? 'disabled' : ''}>${esc(qz.tiles[b].t)}</button>`).join('');
+        const built = qz.built.map((b, k) => b === qz.anchor
+          ? `<span class="wtile on anchor">${esc(qz.tiles[b].t)}</span>`
+          : `<button type="button" class="wtile on ${k === qz.built.length - 1 && qz.popped ? 'pop' : ''}" data-unbuild="${b}" ${qz.answered ? 'disabled' : ''}>${esc(qz.tiles[b].t)}</button>`).join('');
         const slots = qz.answered ? '' : '<span class="slot" aria-hidden="true"></span>'.repeat(qz.tiles.length - qz.built.length);
         // Chips still to place carry a number key (1-9, then 0)
         const left = leftTiles().map((i, k) => `<button type="button" class="wtile" data-build="${i}" ${qz.answered ? 'disabled' : ''}>${k < 10 ? `<span class="num">${(k + 1) % 10}</span>` : ''}${esc(qz.tiles[i].t)}</button>`).join('');
         return `<div class="build ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="${taught}">${built}${slots}<span class="end">${esc(endPunct(it.raw))}</span></div>
           <div class="tiles" lang="${taught}">${left}</div>
-          ${qz.answered || !qz.built.length ? '' : `<div class="actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
+          ${qz.answered || qz.built.length <= (qz.anchor >= 0 ? 1 : 0) ? '' : `<div class="actions"><button type="button" class="btn-soft" id="clear">${esc(T.clear)}</button></div>`}`;
       }
       if (qz.type === 'type') {
         return `<input type="text" id="typed" class="typed ${qz.answered ? (qz.ok ? 'is-right' : 'is-wrong') : ''}" lang="${taught}" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="${esc(T.typeHere)}" value="${esc(qz.typed)}" ${qz.answered ? 'disabled' : ''}>
@@ -701,7 +711,7 @@
       if (b) { place(Number(b.dataset.build)); return; }
       const u = e.target.closest('[data-unbuild]');
       if (u) { unplace(Number(u.dataset.unbuild)); return; }
-      if (e.target.closest('#clear')) { qz.built = []; render(); return; }
+      if (e.target.closest('#clear')) { qz.built = qz.anchor >= 0 ? [qz.anchor] : []; render(); return; }
       if (e.target.closest('#check')) { qz.type === 'order' ? checkOrder() : checkType(false); return; }
       if (e.target.closest('#giveup')) { checkType(true); return; }
       if (e.target.closest('#next')) { next(); return; }
