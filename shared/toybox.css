@@ -811,3 +811,16 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 .file-btn:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
 .review-bar + .review-bar, .review-bar + .review-done, .review-done + .review-bar { margin-top: 8px; }
 .review-done + .review-done { margin-top: 4px; }
+.review-card { display: grid; gap: 10px; margin-top: 18px; padding: 14px 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--shadow-1); }
+.review-head { display: flex; align-items: center; gap: 10px; }
+.review-card .review-icon { width: 30px; height: 30px; border-radius: 10px; background: var(--text); color: var(--bg); }
+.review-card .review-icon svg { width: 17px; height: 17px; }
+.review-title { font-weight: 800; letter-spacing: -0.01em; }
+.review-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.review-pill { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--c); color: #fff; font-weight: 700; font-size: 14px; box-shadow: 0 6px 16px -10px var(--c); transition: transform 0.15s var(--ease); }
+.review-pill:hover { transform: translateY(-1px); }
+.review-pill b { font-variant-numeric: tabular-nums; }
+.review-state { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 14px; font-weight: 600; color: var(--text-2); }
+.review-state svg { width: 14px; height: 14px; color: #3f8f6b; flex: none; }
+.review-foot { margin: 0; font-size: 13px; color: var(--text-3); word-break: keep-all; overflow-wrap: anywhere; }
+main > .review-card + .hero-row { margin-top: 14px; }

@@ -89,6 +89,13 @@
     return [...now, ...ahead].slice(0, DAILY);
   }
   const moreCount = prefixFilter => due(prefixFilter, PULL_AHEAD).length;
+  // Roughly how many tomorrow offers: items due tomorrow plus what today's limit leaves over
+  function tomorrowCount(prefixFilter, group) {
+    const s = read(), t = today(), tIso = iso(t + 1);
+    const exact = Object.entries(s.items).filter(([id, [box, d]]) => box < GRADUATED && d === tIso && (!prefixFilter || prefixFilter(id))).length;
+    const leftover = Math.max(0, due(prefixFilter).length - todayCount(prefixFilter, group));
+    return Math.min(DAILY, exact + leftover);
+  }
 
   // Grades the first answer of an item in a session. Returns { from, to, next } (to = 8 means graduated)
   function grade(id, ok, group) {
@@ -138,5 +145,5 @@
     return n;
   }
 
-  window.ToyboxReview = { KEY, DAILY, PULL_AHEAD, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
+  window.ToyboxReview = { KEY, DAILY, PULL_AHEAD, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group) };
 })();
