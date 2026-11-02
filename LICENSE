@@ -1,0 +1,19 @@
+Copyright (c) 2026 The Toybox authors. All rights reserved.
+
+This repository and the site built from it are proprietary. This covers the code, the written
+content (sentences, translations, grammar notes, explanations and every other text), the designs,
+the drawn logos and the images.
+
+No permission is granted to copy, modify, distribute, publish, sublicense or sell any part of it,
+or to use it to build another product, without prior written permission. Visiting and using the
+published site for personal study is allowed.
+
+Third-party material keeps its own licence:
+
+- The Chinese word lists in chinese/data/*.tsv derive from Complete HSK Vocabulary
+  (https://github.com/drkameleon/complete-hsk-vocabulary), MIT License. The full notice is in
+  chinese/data/README.md.
+- The home page brand line is drawn from outlines of Nunito ExtraBold (Copyright the Nunito
+  Project Authors), SIL Open Font License 1.1. No font file is included.
+- Web fonts loaded from Google Fonts while the site runs (Inter, Klee One, Gowun Dodum) are not
+  part of this repository and keep their own licences.

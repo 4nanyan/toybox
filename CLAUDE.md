@@ -33,4 +33,6 @@ This repository is public. Never put personal or sensitive information in it:
   add and remove its items by themselves), calls `ToyboxReview.enroll` on mastery, and review/index.html
   knows how to ask about its items (`COURSES`, and a `SOURCES` entry for a new kind of data).
 - ROADMAP.md tracks what exists and what to build next; keep it updated when a step goes live.
+- The project is proprietary (LICENSE, all rights reserved, no owner name). Any third-party material added
+  (word lists, fonts, sounds) must allow this use and be listed in LICENSE with its own licence.
 - Check all of the above before every commit and push.
