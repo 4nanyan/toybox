@@ -885,3 +885,4 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .intro-num { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--text); color: var(--bg); font-weight: 800; font-size: 14px; }
 .intro-go { justify-self: start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--text); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; }
 @media (min-width: 1024px) { .intro-steps { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+.intro-again { min-height: 44px; margin-top: 4px; padding: 0 12px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

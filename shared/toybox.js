@@ -919,7 +919,9 @@
   }
   // First visit: how Toybox works in three steps, until closed or until anything has been learned
   const INTRO_KEY = 'toybox-intro-v1';
+  let introAgain = false; // opened again from the link at the bottom of the home page
   function showIntro() {
+    if (introAgain) return true;
     try { if (localStorage.getItem(INTRO_KEY)) return false; } catch (e) { return false; }
     return !appKeys().some(k => { try { const v = JSON.parse(localStorage.getItem(k)); return v && Array.isArray(v.mastered) && v.mastered.length; } catch (e) { return false; } });
   }
@@ -934,7 +936,9 @@
   }
   function bindIntro(app) {
     app.querySelectorAll('[data-intro]').forEach(btn => btn.addEventListener('click', () => {
+      if (btn.dataset.intro === 'again') { introAgain = true; render(); const c = document.querySelector('.intro'); if (c) c.scrollIntoView({ block: 'center' }); return; }
       try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
+      introAgain = false;
       const go = btn.dataset.intro === 'go';
       render();
       if (go) { const t = document.querySelector('.course-grid'); if (t) t.scrollIntoView({ block: 'start' }); }
@@ -1056,7 +1060,7 @@
           </div>
         </details>
         </div>
-        <footer class="more">${T.more}</footer>
+        <footer class="more">${T.more}<br><button type="button" class="intro-again" data-intro="again">${T.introTitle}</button></footer>
       </main>`;
   }
 
