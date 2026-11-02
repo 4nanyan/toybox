@@ -385,6 +385,10 @@ equivalences): HSK 1 Beginner, 2 Elementary, 3-4 Intermediate, 5-6 Upper interme
 Beginner to N1 Advanced; TOPIK 1 Beginner to 5-6 Advanced; CEFR A1 Beginner to C2 Proficient. Built steps keep
 the topics they really cover; coming-soon steps use the shared topic ladder (greetings and shopping, then the
 past and plans, opinions and travel, news and society, debate and long texts, nuance and literature).
+Arcade standard (every language): cards are characters, words, idioms and short set sayings, never sentences
+(grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
+with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
+word parts exist. Gap questions (sentences app and review) show every option in one letter case.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
 endonym pickers, ?v= cache versions, about 50 cards per part.
 

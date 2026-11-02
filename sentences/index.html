@@ -432,6 +432,15 @@
       if (stage === 2) return tilesOf(it.raw).length > 1 ? 'order' : 'type';
       return 'type';
     }
+    // Gap options share one letter case, so a capital never gives the answer away: all capitalised when the gap
+    // opens the sentence, otherwise each phrase in its natural case (a phrase that opens its own sentence is
+    // lowered, except I)
+    const opensSentence = raw => /^[^\p{L}\[]*\[/u.test(raw);
+    const upFirst = t => t.charAt(0).toLocaleUpperCase(taught) + t.slice(1);
+    function fitCase(x, cur) {
+      const natural = opensSentence(x.raw) && !/^I\b/.test(x.chunk) ? x.chunk.charAt(0).toLocaleLowerCase(taught) + x.chunk.slice(1) : x.chunk;
+      return opensSentence(cur.raw) ? upFirst(natural) : natural;
+    }
     function pickOthers(it, f) {
       const seen = new Set([f(it).toLowerCase()]);
       const out = [];
@@ -462,7 +471,7 @@
       qz.type = typeFor(it, stage);
       qz.answered = false; qz.ok = null; qz.chosen = null; qz.result = null; qz.typed = ''; qz.built = []; qz.popped = false; qz.pipFrom = -1;
       if (qz.type === 'pick' || qz.type === 'listen') qz.options = shuffle([it.text, ...pickOthers(it, x => x.text)]);
-      if (qz.type === 'cloze') qz.options = shuffle([it.chunk, ...pickOthers(it, x => x.chunk)]);
+      if (qz.type === 'cloze') { qz.clozeAns = fitCase(it, it); qz.options = shuffle([qz.clozeAns, ...pickOthers(it, x => fitCase(x, it))]); }
       if (qz.type === 'order') {
         const w = tilesOf(it.raw);
         let tiles;
@@ -519,7 +528,7 @@
     function choose(i) {
       if (qz.answered || !qz.current || !['pick', 'listen', 'cloze'].includes(qz.type)) return;
       qz.chosen = i;
-      const ans = qz.type === 'cloze' ? qz.current.chunk : qz.current.text;
+      const ans = qz.type === 'cloze' ? qz.clozeAns : qz.current.text;
       finish(qz.options[i] === ans);
     }
     const leftTiles = () => qz.tiles.map((_, i) => i).filter(i => !qz.built.includes(i));
@@ -614,7 +623,7 @@
       return `<span class="q-label">${esc(T.qType)}</span>${tr}`;
     }
     function answerHtml(it) {
-      const ans = qz.type === 'cloze' ? it.chunk : it.text;
+      const ans = qz.type === 'cloze' ? qz.clozeAns : it.text;
       if (qz.type === 'order') {
         // Placed chips (tap one to take it back), then a dashed slot for each word still to place
         const built = qz.built.map((b, k) => b === qz.anchor
