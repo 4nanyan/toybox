@@ -1,18 +1,19 @@
 // Lo-fi cafe music and acoustic sound effects for the study apps, made with the Web Audio API
-// (no audio files, no network). The music starts on the first tap or key press, when browsers allow
-// sound; it is off on every page until the music button turns it on there.
+// (no audio files, no network). The music is on by default and starts on the first tap or key press
+// (browsers allow no sound before one); turning it off with the music button is remembered.
 // - A swung electric-piano loop at 75 BPM (Fmaj7, Em7, Dm7, Cmaj7) with soft bass, brushes and
 //   record noise, at a steady level.
 // - Effects in a marimba / woodblock voice: ToyboxCafe.marimba(freqs, gap, vol), ToyboxCafe.tap(n).
 // A page opts in with a button: <button id="cafe-btn" class="icon-btn"></button>.
 (() => {
   'use strict';
-  // Every page starts with the music off; the music button turns it on for that page only.
-  // (Browsers such as Safari stop sound on every page change anyway, so remembering "on" was misleading.)
   const POS_KEY = 'toybox-cafe-pos'; // where the loop was when the last page closed (this tab only)
   const LABEL = { en: 'Music', fr: 'Musique', 'zh-Hans': '音乐', ja: '音楽', ko: '음악' };
-  const prefs = { music: false };
-  const save = () => {};
+  const MUSIC_KEY = 'toybox-cafe-music';
+  let saved = null;
+  try { saved = localStorage.getItem(MUSIC_KEY); } catch (e) {}
+  const prefs = { music: saved !== 'off' };
+  const save = () => { try { localStorage.setItem(MUSIC_KEY, prefs.music ? 'on' : 'off'); } catch (e) {} };
 
   let ctx = null, out = null, musicGain = null, timer = null, duckTimer = null, nextT = 0, step = 0, noiseSrc = null, noiseBuf = null;
   const BPM = 75, EIGHTH = 60 / BPM / 2;
