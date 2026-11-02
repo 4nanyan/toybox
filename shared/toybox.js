@@ -45,6 +45,7 @@
       reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
       reviewHowTitle: "How do the boxes work?", reviewHow: ["What you master goes into box 1 and first comes back the next day.", "A right answer moves it up a box: it comes back after 1 day, 3 days, a week, 2 weeks, a month, 2 months, then 4 months.", "Right in box 7: graduated (★).", "A wrong answer moves it down two boxes and brings it back the next day.", "About 20 a day is plenty. Anything overdue can be done in extra sets of 20; nothing is pulled ahead of its day."],
       reviewEmptyBoxes: 'Empty for now: what you master lands here and comes back from the next day.',
+      introTitle: "How Toybox works", introSteps: [["Learn", "Pick a language and clear small parts, a few minutes each."], ["Review", "What you master comes back the next day, then less and less often, so it sticks."], ["Play", "Replay what you know in the arcade, a rhythm game."]], introGo: "Choose a language", introClose: "Close",
       reviewTitle: 'Today\'s review', reviewNone: 'Nothing to review today', reviewTomorrow: n => `Tomorrow: about ${n}`, reviewGrad: n => `${n} graduated`,
       cheer: {
         due: ['A few minutes now keeps the words for months.', 'Little and often beats long and rare.', 'Your past self did the hard part. Just a quick check.'],
@@ -99,6 +100,7 @@
       reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
       reviewHowTitle: "Comment marchent les boîtes ?", reviewHow: ["Ce que vous maîtrisez entre dans la boîte 1 et revient pour la première fois le lendemain.", "Une bonne réponse le fait monter d'une boîte : il revient après 1 jour, 3 jours, une semaine, 2 semaines, un mois, 2 mois, puis 4 mois.", "Juste en boîte 7 : acquis (★).", "Une erreur le fait descendre de deux boîtes et il revient le lendemain.", "Environ 20 par jour suffisent. Le retard peut se faire par séries de 20 ; rien n'est avancé avant son jour."],
       reviewEmptyBoxes: 'Vide pour l\'instant : ce que vous maîtrisez arrive ici et revient dès le lendemain.',
+      introTitle: "Comment marche Toybox", introSteps: [["Apprendre", "Choisissez une langue et terminez de petites parties, quelques minutes chacune."], ["Réviser", "Ce que vous maîtrisez revient le lendemain, puis de moins en moins souvent, pour rester."], ["Jouer", "Rejouez ce que vous savez dans l'arcade, un jeu de rythme."]], introGo: "Choisir une langue", introClose: "Fermer",
       reviewTitle: 'Révision du jour', reviewNone: 'Rien à réviser aujourd\'hui', reviewTomorrow: n => `Demain : environ ${n}`, reviewGrad: n => `${n} acquis`,
       cheer: {
         due: ['Quelques minutes maintenant, des mois de mémoire.', 'Un peu et souvent vaut mieux que beaucoup et rarement.', 'Le plus dur est fait. Juste une petite vérification.'],
@@ -153,6 +155,7 @@
       reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
       reviewHowTitle: "盒子是怎么运作的？", reviewHow: ["掌握的内容会放进盒子 1，第二天第一次出现。", "答对就升一个盒子：之后分别在 1 天、3 天、1 周、2 周、1 个月、2 个月、4 个月后再出现。", "在盒子 7 答对就毕业（★）。", "答错会降两个盒子，第二天再出现。", "每天 20 个左右就足够了。逾期的可以每次再做 20 个；不会提前做还没到期的。"],
       reviewEmptyBoxes: '现在还是空的：掌握的内容会放到这里，第二天起开始复习。',
+      introTitle: "Toybox 怎么用", introSteps: [["学习", "选一门语言，完成一个个小部分，每个只要几分钟。"], ["复习", "掌握的内容第二天会再出现，之后间隔越来越长，帮你记牢。"], ["玩", "在街机里用节奏游戏重温学过的内容。"]], introGo: "选择语言", introClose: "关闭",
       reviewTitle: '今日复习', reviewNone: '今天没有要复习的', reviewTomorrow: n => `明天约 ${n} 个`, reviewGrad: n => `已毕业 ${n} 个`,
       cheer: {
         due: ['现在花几分钟，能记住好几个月。', '少量多次，比一次猛学更有效。', '难的部分你已经做完了，轻松检查一下就好。'],
@@ -207,6 +210,7 @@
       reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
       reviewHowTitle: "箱はどう動くの？", reviewHow: ["覚えたものは箱1に入り、翌日はじめて出てきます。", "正解すると次の箱へ：1日、3日、1週間、2週間、1か月、2か月、4か月後にまた出てきます。", "箱7で正解すると卒業（★）です。", "間違えると箱が2つ下がり、翌日また出てきます。", "1日20問ほどで十分です。期限を過ぎた分は20問ずつ追加でできます。期限前のものを前倒しすることはありません。"],
       reviewEmptyBoxes: '今はまだ空です。覚えたものがここに入り、翌日から復習に出てきます。',
+      introTitle: "Toyboxの使い方", introSteps: [["学ぶ", "言語を選んで、数分で終わる小さなパートを進めます。"], ["復習", "覚えたものは翌日また出てきて、だんだん間隔が空いていきます。"], ["遊ぶ", "覚えたことをアーケードのリズムゲームでおさらい。"]], introGo: "言語を選ぶ", introClose: "閉じる",
       reviewTitle: '今日の復習', reviewNone: '今日の復習はありません', reviewTomorrow: n => `明日は約${n}問`, reviewGrad: n => `卒業 ${n}`,
       cheer: {
         due: ['今の数分で、何か月も覚えていられます。', '少しずつ、こまめに。それがいちばん効きます。', '大変な部分はもう済んでいます。さっと確認しましょう。'],
@@ -261,6 +265,7 @@
       reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
       reviewHowTitle: "복습 상자는 어떻게 움직여요?", reviewHow: ["외운 건 상자 1에 들어가고 다음 날 처음 나와요.", "맞히면 한 상자 올라가요. 1일, 3일, 1주, 2주, 1달, 2달, 4달 뒤에 다시 나와요.", "상자 7에서 맞히면 졸업(★)이에요.", "틀리면 두 상자 내려가고 다음 날 다시 나와요.", "하루 20개 정도면 충분해요. 밀린 건 원하면 20개씩 더 할 수 있고, 날짜가 안 된 건 미리 당기지 않아요."],
       reviewEmptyBoxes: '아직 비어 있어요. 외운 건 여기 쌓이고 다음 날부터 복습에 나와요.',
+      introTitle: "Toybox는 이렇게 써요", introSteps: [["배우기", "언어를 골라 몇 분짜리 작은 파트를 하나씩 끝내요."], ["복습", "외운 건 다음 날 다시 나오고, 점점 간격을 늘려 오래 기억하게 해요."], ["놀기", "배운 걸 아케이드 리듬 게임으로 다시 즐겨요."]], introGo: "언어 고르기", introClose: "닫기",
       reviewTitle: '오늘의 복습', reviewNone: '오늘은 복습할 게 없어요', reviewTomorrow: n => `내일 약 ${n}개`, reviewGrad: n => `졸업 ${n}개`,
       cheer: {
         due: ['지금 몇 분이면 몇 달을 기억해요.', '조금씩 자주가 한 번에 몰아서보다 강해요.', '어려운 건 이미 해 뒀어요. 가볍게 확인만 해요.'],
@@ -912,6 +917,29 @@
     }
     return R.doneToday(c.id) ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
   }
+  // First visit: how Toybox works in three steps, until closed or until anything has been learned
+  const INTRO_KEY = 'toybox-intro-v1';
+  function showIntro() {
+    try { if (localStorage.getItem(INTRO_KEY)) return false; } catch (e) { return false; }
+    return !appKeys().some(k => { try { const v = JSON.parse(localStorage.getItem(k)); return v && Array.isArray(v.mastered) && v.mastered.length; } catch (e) { return false; } });
+  }
+  function introCard() {
+    if (!showIntro()) return '';
+    const T = TEXT[lang];
+    return `<section class="intro" aria-labelledby="intro-title">
+      <div class="intro-head"><h2 id="intro-title">${T.introTitle}</h2><button type="button" class="intro-close" data-intro="close" aria-label="${T.introClose}">×</button></div>
+      <ol class="intro-steps">${T.introSteps.map(([h, d], i) => `<li><span class="intro-num" aria-hidden="true">${i + 1}</span><span><b>${h}</b><span>${d}</span></span></li>`).join('')}</ol>
+      <button type="button" class="intro-go" data-intro="go">${T.introGo} ↓</button>
+    </section>`;
+  }
+  function bindIntro(app) {
+    app.querySelectorAll('[data-intro]').forEach(btn => btn.addEventListener('click', () => {
+      try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
+      const go = btn.dataset.intro === 'go';
+      render();
+      if (go) { const t = document.querySelector('.course-grid'); if (t) t.scrollIntoView({ block: 'start' }); }
+    }));
+  }
   // Home: one review card whenever anything is in the review. Today's courses as buttons (or done / nothing due),
   // then tomorrow's estimate, graduated items and a short encouragement that changes by day
   function homeReview() {
@@ -922,8 +950,9 @@
         <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
         <span class="review-title">${T.reviewTitle}</span>
       </div>`;
-    // Nothing in the review yet: say what it does
+    // Nothing in the review yet: say what it does (the first-visit card already does)
     if (!R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) {
+      if (showIntro()) return '';
       return `<section class="review-card" aria-label="${T.reviewTitle}">${head}<p class="review-state">${T.reviewIntro}</p><p class="review-foot">${T.reviewIntroCheer}</p></section>`;
     }
     const due = COURSES.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
@@ -976,6 +1005,7 @@
           <h1>Toybox</h1>
           <p class="tagline">${T.tagline}</p>
         </section>
+        ${introCard()}
         ${homeReview()}
         <div class="hero-row">
         <a class="arcade-card" href="${root}arcade/">
@@ -1187,7 +1217,7 @@
       } catch (err) {}
       render();
     });
-    if (page === 'home') bindBackup(app);
+    if (page === 'home') { bindBackup(app); bindIntro(app); }
     if (page === 'level') bindJump(app);
   }
 
@@ -1278,7 +1308,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-01.8`;
+    rv.src = `${root}shared/review.js?v=2026-11-02.2`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();
