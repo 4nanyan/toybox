@@ -359,7 +359,7 @@
       {
         // Chinese study app: words, grammar, conversation, idioms
         re: /^zh-(hsk[1-6]|chengyu)-(words|grammar|talk|idioms|phrases)-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-01.1`, global: 'ZH_LEVEL',
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-02.1`, global: 'ZH_LEVEL',
         items(D, m) {
           const kind = m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
           return rows.map((r, i) => {

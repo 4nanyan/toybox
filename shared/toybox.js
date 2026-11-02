@@ -381,13 +381,13 @@
         },
         {
           id: 'hsk1', href: 'chinese/hsk1/',
-          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [44], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], talk: [30, 30] }),
           name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },
         {
           id: 'hsk2', href: 'chinese/hsk2/',
-          parts: makeParts('chinese/study/', 'zh-hsk2', { words: [50, 49, 49, 49], grammar: [32], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk2', { words: [50, 49, 49, 49], grammar: [32, 49], talk: [30, 30] }),
           name: { en: 'HSK 2', fr: 'HSK 2', 'zh-Hans': 'HSK 2级', ja: 'HSK 2級', ko: 'HSK 2급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },

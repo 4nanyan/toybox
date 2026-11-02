@@ -11,8 +11,8 @@ and what to build next, so any new session can continue without the earlier conv
 | `japanese/` | Course page | Hiragana live; Hiragana 2, Katakana 1-2, JLPT N5-N1 "coming soon" |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
-| `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (44), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
-| `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 1 grammar part (32), 2 conversation parts (60 exchanges) |
+| `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (48, the full official count), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
+| `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 2 grammar parts (81 = 32 + 49, the full official count), 2 conversation parts (60 exchanges) |
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 1 grammar part (33), 2 conversation parts (60 exchanges) |
 | `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 1 grammar part (31), 2 conversation parts (60 exchanges) |
 | `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 1 grammar part (30), 2 conversation parts (60 exchanges) |
@@ -354,8 +354,22 @@ app treats `idioms` and `phrases` like words. Avoid short-lived internet slang; 
 Grammar sentence pinyin: words outside the HSK lists are split syllable by syllable by pypinyin, so add
 them to `OVR` in `build_level.py` and check the output (done for HSK 5 and 6).
 
-Ideas for later: levels 7-9 (advanced band, about 5,600 more words), example sentences for words,
-short reading passages per level.
+## Completing Chinese (in progress)
+
+Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
+
+1. **Grammar to the official count.** HSK 3.0 lists about 424 grammar points for levels 1-6, cumulative
+   48 / 129 / 210 / 286 / 357 / 424 (per level 48, 81, 81, 76, 71, 67; secondary sources, they differ by a
+   few). Done: HSK 1 (48), HSK 2 (81). Next: HSK 3 (+48), 4 (+45), 5 (+41), 6 (+37). New patterns go at the end of
+   `hsk<N>-grammar.txt` after a `=== part` line (cards are saved by position, g1, g2, …), using only words of
+   that level or lower; a pattern whose answer would show in the sentence (看看) can't be a blank card.
+2. **An example sentence for every word** (about 5,200), shown in the list and asked as a cloze.
+3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
+   phones write Chinese); no handwriting.
+4. **Reading and listening**: a few short passages and longer dialogues per level with questions.
+5. **Work Chinese**: a separate step like idioms (email, meetings, phone calls), beyond the HSK lists.
+6. **HSK 7-9** (advanced band, about 5,600 more words and about 150 more grammar points).
+Not planned for now: full mock exams.
 
 ## Resuming in a new session
 
