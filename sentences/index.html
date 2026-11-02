@@ -209,18 +209,23 @@
     @supports (color: color-mix(in srgb, red 50%, blue)) { .btn-solid, .next-btn { background: color-mix(in srgb, var(--c) 80%, #000); } }
     .how summary { min-height: 44px; display: flex; align-items: center; }
     .how-btn { font-weight: 600; font-size: 14px; color: var(--text); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
-  </style>
+  
+    /* Music and sound live in the settings panel (the top bar keeps back, the tabs and settings);
+       each button shows its own localized label next to the icon */
+    .set-sounds { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-start; }
+    .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
+    .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
+</style>
 
 </head>
 <body>
   <header class="bar">
     <a class="icon-btn" id="back" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
     <div class="bar-title"><strong id="title">Sentences</strong><span id="subtitle"></span></div>
-    <button type="button" class="icon-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button>
-    <button type="button" class="icon-btn" id="sound-btn"></button>
     <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg></button>
   </header>
   <div class="settings" id="settings" hidden>
+        <div class="set-row set-sounds"><button type="button" class="icon-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button><button type="button" class="icon-btn" id="sound-btn"></button></div>
     <label class="set-row"><span id="lang-label">Language</span><select id="lang"></select></label>
     <div class="set-row"><span id="auto-label">Auto next</span><label class="switch"><input type="checkbox" id="auto" aria-labelledby="auto-label"><span></span></label></div>
     <div class="set-row"><button type="button" class="how-btn" id="how-btn"></button></div>
