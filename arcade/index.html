@@ -626,7 +626,12 @@
       return 'en';
     }
     let lang = detectLang();
-    let T = I18N.ui[lang];
+    // In-game signals stay in English in every language, as in rhythm games (combo, fever, pace, life, FAILED,
+    // STOPPED); what has to be read and understood (card questions, the answer, notes and settings) is localized
+    const GAME_EN = { combo: 'COMBO', comboCall: n => `${n} COMBO!`, newPace: 'NEW BEST PACE!', ahead: 'AHEAD', behind: 'BEHIND',
+      toNext: n => `NEXT IN ${n}`, feverBreak: 'FEVER BREAK', stopped: 'STOPPED', failed: 'FAILED', notRecorded: 'NO RECORD', life: 'LIFE' };
+    const textsFor = l => Object.assign({}, I18N.ui[l], GAME_EN);
+    let T = textsFor(lang);
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
     // Music is on by default (it starts on the first tap or key press, since browsers allow no sound before
@@ -1875,7 +1880,7 @@
     $('sound-btn').addEventListener('click', () => { prefs.sound = !prefs.sound; if (prefs.sound) { Audio.init(); setTimeout(() => Audio.hit(5), 60); } store.set(PREFS_KEY, prefs); renderChrome(); });
     $('calm-btn').addEventListener('click', () => { prefs.calm = !prefs.calm; store.set(PREFS_KEY, prefs); renderChrome(); });
     $('lang').addEventListener('change', e => {
-      lang = e.target.value; T = I18N.ui[lang];
+      lang = e.target.value; T = textsFor(lang);
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
       renderChrome(); renderLobby();
     });
