@@ -405,7 +405,7 @@
         },
         {
           id: 'hsk5', href: 'chinese/hsk5/',
-          parts: makeParts('chinese/study/', 'zh-hsk5', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49], grammar: [30], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk5', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49], grammar: [30, 41], talk: [30, 30] }),
           name: { en: 'HSK 5', fr: 'HSK 5', 'zh-Hans': 'HSK 5级', ja: 'HSK 5級', ko: 'HSK 5급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },
