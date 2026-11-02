@@ -400,6 +400,8 @@ Arcade standard (every language): cards are characters, words, idioms and short 
 (grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
 with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
 word parts exist. Gap questions (sentences app and review) show every option in one letter case.
+Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
+the first row of the settings panel, each button showing its localized label.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
 endonym pickers, ?v= cache versions, about 50 cards per part.
 
