@@ -399,7 +399,7 @@
         },
         {
           id: 'hsk4', href: 'chinese/hsk4/',
-          parts: makeParts('chinese/study/', 'zh-hsk4', { words: [49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 48, 48, 48, 48, 48, 48, 48, 48], grammar: [31], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk4', { words: [49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 48, 48, 48, 48, 48, 48, 48, 48], grammar: [31, 45], talk: [30, 30] }),
           name: { en: 'HSK 4', fr: 'HSK 4', 'zh-Hans': 'HSK 4级', ja: 'HSK 4級', ko: 'HSK 4급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },
