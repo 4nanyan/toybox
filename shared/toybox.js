@@ -1381,10 +1381,10 @@
           <ol class="steps">${step.parts.filter(part => part.kind === kind).map(row).join('')}</ol>`).join('')}
         ${step.soon ? `
           <h2 class="section-title">${T.soon}</h2>
-          <ol class="steps">${step.soon.map((k, i) => `
+          <ol class="steps" start="${step.parts.length + 1}">${step.soon.map((k, i) => `
             <li class="step soon">
-              <span class="step-num" aria-hidden="true">${i + 1}</span>
-              <div class="step-row" aria-disabled="true"><span class="step-text"><span class="step-name">${T.kinds[k]}</span></span><span class="pill">${T.soon}</span></div>
+              <span class="step-num" aria-hidden="true">${step.parts.length + i + 1}</span>
+              <div class="step-row" aria-disabled="true"><span class="step-text"><span class="step-name">${T.kinds[k]}</span></span></div>
             </li>`).join('')}</ol>` : ''}
         </div>
       </main>`;
