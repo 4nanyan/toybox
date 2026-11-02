@@ -359,6 +359,11 @@ them to `OVR` in `build_level.py` and check the output (done for HSK 5 and 6).
 Every language gets the same depth as Chinese. Steps not built yet are listed in `shared/toybox.js` without
 an `href`, so course pages show them as "Coming soon" and count them in "N of M steps live".
 
+**Step standard (every course):** three groups in a fixed order, shown as sections on the course page:
+Foundations (exactly one script and sounds step, with parts), Levels (each exam's own levels: HSK 1-6 and 7-9,
+JLPT N5-N1, TOPIK 1-6, CEFR A1-C2; only their number differs), Real-life language (Idioms and sayings, Everyday
+and screen, At work). `groupOf` in shared/toybox.js sorts steps by position and id.
+
 The template for each course, in this order:
 1. **Script and sounds**, one step per course with parts, like Pinyin: Japanese "Hiragana and katakana"
    (`japanese/kana/`: hiragana live; voiced sounds and combinations, katakana and its voiced sounds coming),
