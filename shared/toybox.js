@@ -362,6 +362,21 @@
           id: 'jlpt-n1',
           name: { en: 'JLPT N1', fr: 'JLPT N1', 'zh-Hans': 'JLPT N1', ja: 'JLPT N1', ko: 'JLPT N1' },
           desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+        },
+        {
+          id: 'ja-idioms',
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담' },
+          desc: { en: 'Four-character idioms, proverbs and set phrases', fr: 'Expressions en quatre caractères, proverbes et formules', 'zh-Hans': '四字成语、谚语和固定表达', ja: '四字熟語、ことわざ、決まり文句', ko: '사자성어, 속담, 관용 표현' }
+        },
+        {
+          id: 'ja-spoken',
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
+          desc: { en: 'Spoken expressions, forms of address, words for dramas and films', fr: 'Expressions orales, formes d’adresse, mots des séries et des films', 'zh-Hans': '口语表达、称呼、影视剧常用词', ja: '話し言葉、呼び方、ドラマ・映画の言葉', ko: '구어 표현, 호칭, 드라마·영화 어휘' }
+        },
+        {
+          id: 'ja-work',
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
+          desc: { en: 'Emails, meetings and phone calls', fr: 'E-mails, réunions et appels', 'zh-Hans': '邮件、会议和电话', ja: 'メール、会議、電話', ko: '이메일, 회의, 전화' }
         }
       ]
     },
@@ -416,10 +431,25 @@
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },
         {
+          id: 'hsk7-9',
+          name: { en: 'HSK 7–9', fr: 'HSK 7–9', 'zh-Hans': 'HSK 7–9级', ja: 'HSK 7–9級', ko: 'HSK 7–9급' },
+          desc: { en: 'Advanced · about 5,600 words and 150 grammar points', fr: 'Avancé · environ 5 600 mots et 150 points de grammaire', 'zh-Hans': '高级 · 约 5600 个词和 150 个语法点', ja: '上級 · 約5,600語と文法150項目', ko: '고급 · 단어 약 5,600개, 문법 약 150개' }
+        },
+        {
           id: 'chengyu', href: 'chinese/chengyu/',
           parts: makeParts('chinese/study/', 'zh-chengyu', { idioms: [50, 50, 50], phrases: [50] }),
           name: { en: 'Idioms and sayings', fr: 'Expressions et dictons', 'zh-Hans': '成语和俗语', ja: '成語とことわざ', ko: '성어와 속담' },
           desc: { en: '150 chengyu, 50 sayings and slang', fr: '150 chengyu, 50 dictons et mots d\'argot', 'zh-Hans': '150个成语，50个俗语和口语', ja: '成語150、ことわざと口語50', ko: '성어 150개, 속담과 구어 50개' }
+        },
+        {
+          id: 'zh-spoken',
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
+          desc: { en: 'Spoken expressions, forms of address, words for dramas and films', fr: 'Expressions orales, formes d’adresse, mots des séries et des films', 'zh-Hans': '口语表达、称呼、影视剧常用词', ja: '話し言葉、呼び方、ドラマ・映画の言葉', ko: '구어 표현, 호칭, 드라마·영화 어휘' }
+        },
+        {
+          id: 'zh-work',
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
+          desc: { en: 'Emails, meetings and phone calls', fr: 'E-mails, réunions et appels', 'zh-Hans': '邮件、会议和电话', ja: 'メール、会議、電話', ko: '이메일, 회의, 전화' }
         }
       ]
     },
@@ -470,6 +500,21 @@
           id: 'topik6',
           name: { en: 'TOPIK 6', fr: 'TOPIK 6', 'zh-Hans': 'TOPIK 6级', ja: 'TOPIK 6級', ko: 'TOPIK 6급' },
           desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+        },
+        {
+          id: 'ko-idioms',
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담' },
+          desc: { en: 'Four-character idioms, proverbs and set phrases', fr: 'Expressions en quatre caractères, proverbes et formules', 'zh-Hans': '四字成语、谚语和固定表达', ja: '四字熟語、ことわざ、決まり文句', ko: '사자성어, 속담, 관용 표현' }
+        },
+        {
+          id: 'ko-spoken',
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
+          desc: { en: 'Spoken expressions, forms of address, words for dramas and films', fr: 'Expressions orales, formes d’adresse, mots des séries et des films', 'zh-Hans': '口语表达、称呼、影视剧常用词', ja: '話し言葉、呼び方、ドラマ・映画の言葉', ko: '구어 표현, 호칭, 드라마·영화 어휘' }
+        },
+        {
+          id: 'ko-work',
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
+          desc: { en: 'Emails, meetings and phone calls', fr: 'E-mails, réunions et appels', 'zh-Hans': '邮件、会议和电话', ja: 'メール、会議、電話', ko: '이메일, 회의, 전화' }
         }
       ]
     },
@@ -506,6 +551,16 @@
           desc: { en: 'Upper intermediate · debate, society, polite phrasing', fr: 'Intermédiaire avancé · débats, société, formules polies', 'zh-Hans': '中高级 · 辩论、社会问题、礼貌表达', ja: '中上級 · 議論、社会問題、丁寧な表現', ko: '중상급 · 논쟁, 사회 문제, 정중한 표현' }
         },
         {
+          id: 'en-c1',
+          name: { en: 'Advanced (C1)', fr: 'Avancé (C1)', 'zh-Hans': '高级（C1）', ja: '上級（C1）', ko: '고급 (C1)' },
+          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+        },
+        {
+          id: 'en-c2',
+          name: { en: 'Mastery (C2)', fr: 'Maîtrise (C2)', 'zh-Hans': '精通（C2）', ja: '熟達（C2）', ko: '숙달 (C2)' },
+          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+        },
+        {
           id: 'en-idioms', href: 'english/idioms/',
           parts: makeParts('sentences/', 'en-idioms', { feelings: [40], effort: [40], chatter: [40], sayings: [40] }),
           name: { en: 'Idioms', fr: 'Expressions idiomatiques', 'zh-Hans': '惯用语', ja: '慣用句', ko: '관용 표현' },
@@ -516,6 +571,16 @@
           parts: makeParts('sentences/', 'en-writing', { linking: [40], essays: [40], emails: [40], reports: [40] }),
           name: { en: 'Writing well', fr: 'Bien écrire', 'zh-Hans': '写好文章', ja: '上手に書く', ko: '글 잘 쓰기' },
           desc: { en: 'Advanced · linking words and set phrases for essays and emails', fr: 'Avancé · connecteurs et formules pour dissertations et e-mails', 'zh-Hans': '高级 · 议论文和邮件中的连接词与固定表达', ja: '上級 · 小論文やメールの接続語と定型表現', ko: '고급 · 에세이·이메일용 연결어와 정형 표현' }
+        },
+        {
+          id: 'en-spoken',
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
+          desc: { en: 'Spoken expressions, forms of address, words for dramas and films', fr: 'Expressions orales, formes d’adresse, mots des séries et des films', 'zh-Hans': '口语表达、称呼、影视剧常用词', ja: '話し言葉、呼び方、ドラマ・映画の言葉', ko: '구어 표현, 호칭, 드라마·영화 어휘' }
+        },
+        {
+          id: 'en-work',
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
+          desc: { en: 'Emails, meetings and phone calls', fr: 'E-mails, réunions et appels', 'zh-Hans': '邮件、会议和电话', ja: 'メール、会議、電話', ko: '이메일, 회의, 전화' }
         }
       ]
     },
@@ -552,6 +617,16 @@
           desc: { en: 'Upper intermediate · debate, society, polite phrasing', fr: 'Intermédiaire avancé · débats, société, formules polies', 'zh-Hans': '中高级 · 辩论、社会问题、礼貌表达', ja: '中上級 · 議論、社会問題、丁寧な表現', ko: '중상급 · 논쟁, 사회 문제, 정중한 표현' }
         },
         {
+          id: 'fr-c1',
+          name: { en: 'Advanced (C1)', fr: 'Avancé (C1)', 'zh-Hans': '高级（C1）', ja: '上級（C1）', ko: '고급 (C1)' },
+          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+        },
+        {
+          id: 'fr-c2',
+          name: { en: 'Mastery (C2)', fr: 'Maîtrise (C2)', 'zh-Hans': '精通（C2）', ja: '熟達（C2）', ko: '숙달 (C2)' },
+          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+        },
+        {
           id: 'fr-idioms', href: 'french/idioms/',
           parts: makeParts('sentences/', 'fr-idioms', { feelings: [40], effort: [40], chatter: [40], sayings: [40] }),
           name: { en: 'Idioms', fr: 'Expressions idiomatiques', 'zh-Hans': '惯用语', ja: '慣用句', ko: '관용 표현' },
@@ -562,6 +637,16 @@
           parts: makeParts('sentences/', 'fr-writing', { linking: [40], essays: [40], emails: [40], reports: [40] }),
           name: { en: 'Writing well', fr: 'Bien écrire', 'zh-Hans': '写好文章', ja: '上手に書く', ko: '글 잘 쓰기' },
           desc: { en: 'Advanced · linking words and set phrases for essays and emails', fr: 'Avancé · connecteurs et formules pour dissertations et e-mails', 'zh-Hans': '高级 · 议论文和邮件中的连接词与固定表达', ja: '上級 · 小論文やメールの接続語と定型表現', ko: '고급 · 에세이·이메일용 연결어와 정형 표현' }
+        },
+        {
+          id: 'fr-spoken',
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
+          desc: { en: 'Spoken expressions, forms of address, words for dramas and films', fr: 'Expressions orales, formes d’adresse, mots des séries et des films', 'zh-Hans': '口语表达、称呼、影视剧常用词', ja: '話し言葉、呼び方、ドラマ・映画の言葉', ko: '구어 표현, 호칭, 드라마·영화 어휘' }
+        },
+        {
+          id: 'fr-work',
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
+          desc: { en: 'Emails, meetings and phone calls', fr: 'E-mails, réunions et appels', 'zh-Hans': '邮件、会议和电话', ja: 'メール、会議、電話', ko: '이메일, 회의, 전화' }
         }
       ]
     }
