@@ -174,7 +174,8 @@
     requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'translate(-50%,0)'; });
     setTimeout(() => { el.style.opacity = '0'; el.style.transform = calm() ? 'translate(-50%,0)' : 'translate(-50%,12px)'; setTimeout(() => el.remove(), 300); }, ms || 2400);
   }
-  const mastered = lang => toast(msg(lang).toast);
+  // Mastering a card used to show "Moved to review box 1"; it came up too often, so it stays quiet now
+  const mastered = () => {};
   // "How practice works": once per kind on first practice (force shows it again), as a bottom sheet
   function coach(kind, lang, force) {
     // Once per app (each app's folder), since a learner may start in any of them
