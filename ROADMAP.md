@@ -410,6 +410,10 @@ Arcade standard (every language): cards are characters, words, idioms and short 
 (grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
 with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
 word parts exist. Gap questions (sentences app and review) show every option in one letter case.
+Deploy: .github/workflows/pages.yml publishes only the site (no *.md, *.py, *.tsv, *.txt, tools or source
+folders) and adds robots.txt (Disallow: /) while the site is shared with testers only. It takes over once
+Settings > Pages > Source is set to GitHub Actions (with the repository private on GitHub Pro). A new folder
+with internal files must be added to the excludes.
 Legal: LICENSE (all rights reserved, no owner name) in the repository; the home page ends with "© 2026 Toybox ·
 All rights reserved · Credits", and credits/ lists third-party material with the full MIT notice for the HSK
 word lists. Add anything new to both.
