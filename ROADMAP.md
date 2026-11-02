@@ -410,6 +410,9 @@ Arcade standard (every language): cards are characters, words, idioms and short 
 (grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
 with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
 word parts exist. Gap questions (sentences app and review) show every option in one letter case.
+Legal: LICENSE (all rights reserved, no owner name) in the repository; the home page ends with "© 2026 Toybox ·
+All rights reserved · Credits", and credits/ lists third-party material with the full MIT notice for the HSK
+word lists. Add anything new to both.
 Brand: the drawn toybox wordmark sits top left on home, course pages and the arcade (it links home); level
 pages show a back link to their course. The home headline is one English brand line in every language
 ("Small things to play with and use."), like the wordmark; everything else is localized.

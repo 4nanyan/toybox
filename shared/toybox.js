@@ -1215,7 +1215,8 @@
           </div>
         </details>
         </div>
-        <footer class="more">${T.more}<br><button type="button" class="intro-again" data-intro="again">${T.introTitle}</button></footer>
+        <footer class="more">${T.more}<br><button type="button" class="intro-again" data-intro="again">${T.introTitle}</button>
+          <p class="legal" lang="en">© 2026 Toybox · All rights reserved · <a href="${root}credits/">Credits</a></p></footer>
       </main>`;
   }
 
