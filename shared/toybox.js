@@ -318,9 +318,6 @@
 
   // Language of each course glyph, so serif fonts are matched per script
   const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr' };
-  // Languages under the home title, by their own names: Latin script first (alphabetical), then other scripts
-  const ENDONYM = { english: 'English', french: 'Français', chinese: '中文', japanese: '日本語', korean: '한국어' };
-  const LANG_ORDER = ['english', 'french', 'chinese', 'japanese', 'korean'];
 
   const COURSES = [
     {
@@ -691,6 +688,9 @@
   const ICON_BACK = '<svg class="back" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>';
   const ICON_CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.5"/></svg>';
   const ICON_ARROW = '<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+  // The toybox wordmark, drawn (rounded strokes, the logo's yellow and green dots as the o's) so it looks the same
+  // on every device whatever fonts load
+  const WORDMARK = `<svg class="wordmark" viewBox="0 0 352 132" role="img" aria-label="Toybox"><title>Toybox</title><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/><path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/><path d="M170 10V92"/><circle cx="198" cy="66" r="19"/><path d="M300 42L342 92"/><path d="M342 42L300 92"/></g><circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/></svg>`;
   const LOGO = '<span class="logo" aria-hidden="true"><span></span><span></span><span></span><span></span></span>';
 
   const page = document.body.dataset.page;
@@ -966,7 +966,7 @@
       ? `<a class="home-link back-link" href="${root}${course.id}/">${ICON_BACK}<span>${pick(course.name)}</span></a>`
       : page === 'course'
       ? `<a class="home-link back-link" href="${root}">${ICON_BACK}<span>Toybox</span></a>`
-      : `<span class="home-link logo-only" role="img" aria-label="Toybox">${LOGO}</span>`;
+      : `<span class="home-link top-wordmark">${WORDMARK}</span>`;
     return `
       <header class="top">
         ${back}
@@ -1159,17 +1159,7 @@
       ${topBar()}
       <main>
         <section class="hero">
-          <h1 class="wordmark"><svg viewBox="0 0 352 132" role="img" aria-label="Toybox"><title>Toybox</title>
-            <g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/>
-              <path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/>
-              <path d="M170 10V92"/><circle cx="198" cy="66" r="19"/>
-              <path d="M300 42L342 92"/><path d="M342 42L300 92"/>
-            </g>
-            <circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/>
-          </svg></h1>
-          <p class="tagline">${T.tagline}</p>
-          <p class="hero-langs">${COURSES.slice().sort((x, y) => LANG_ORDER.indexOf(x.id) - LANG_ORDER.indexOf(y.id)).map(c => `<span lang="${GLYPH_LANG[c.id]}">${ENDONYM[c.id]}</span>`).join('')}</p>
+          <h1 class="hero-title">${T.tagline}</h1>
         </section>
         ${iosCard()}
         ${introCard()}
