@@ -523,6 +523,15 @@ footer.more {
   background: rgba(var(--c-rgb), 0.18);
 }
 
+/* Course readiness: one segment per step; light = ready to learn, solid = mastered */
+.seg-meter { flex: 1; display: flex; gap: 3px; min-width: 0; }
+.seg { position: relative; flex: 1; height: 8px; border-radius: 999px; background: rgba(var(--c-rgb), 0.12); overflow: hidden; }
+.seg i { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 999px; }
+.seg-ready { background: rgba(var(--c-rgb), 0.38); }
+.seg-done { background: var(--c); }
+.banner-progress.segs { flex-direction: column; align-items: stretch; gap: 8px; white-space: normal; }
+.banner-progress.segs .seg-meter { gap: 4px; }
+
 .steps {
   margin: 0;
   padding: 0;
