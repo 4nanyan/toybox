@@ -7,10 +7,12 @@
   <meta name="description" content="Copyright and third-party credits for Toybox.">
   <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <script src="../shared/theme.js?v=2026-11-02.1"></script>
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
   <style>
     :root { --bg: #f7f4ee; --surface: #fffdf8; --text: #1c1a17; --text-2: #5d574f; --line: #e6e0d6; }
-    @media (prefers-color-scheme: dark) { :root { --bg: #151412; --surface: #1f1d1a; --text: #f1ece4; --text-2: #b3aa9e; --line: #34302b; } }
+    @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) { --bg: #151412; --surface: #1f1d1a; --text: #f1ece4; --text-2: #b3aa9e; --line: #34302b; } }
+    :root:where([data-theme="dark"]) { --bg: #151412; --surface: #1f1d1a; --text: #f1ece4; --text-2: #b3aa9e; --line: #34302b; }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
     main { max-width: 680px; margin: 0 auto; padding: 24px 16px 56px; }
