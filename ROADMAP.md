@@ -385,6 +385,20 @@ past and plans, opinions and travel, news and society, debate and long texts, nu
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
 endonym pickers, ?v= cache versions, about 50 cards per part.
 
+**English and French to the same structure** (A1-C2): each level page gets three kinds, like HSK:
+   - **Phrases** (the existing 3 parts of 40 situational sentences per level, kept as they are so saved progress
+     and reviews stay; storage keys `en-a1-meet-1-v1` etc. never change).
+   - **Words**: parts of about 50 from a CEFR-graded word list, each word with its own example sentence and
+     meanings in the other UI languages. Rough targets per level (they vary by list): A1 about 600, A2 about 600
+     more, B1 about 1,000 more, B2 about 1,500 more, C1-C2 about 2,000 more; the part count follows the list.
+     Lists to check before use (licence and attribution): CEFR-J Wordlist (English), FLELex (French); if a
+     licence doesn't allow it, build our own graded list from open frequency data and note the choice.
+     Dictionary definitions are never copied; meanings are written for this repo.
+   - **Grammar**: fill-in and word-order cards with original sentences, following published CEFR grammar
+     inventories as a checklist (for English the British Council / EAQUALS Core Inventory; for French the CEFR
+     reference level descriptions), about 40-60 points per level.
+   - One shared app for English and French words and grammar (`?set=en-a1-words-1`), built like
+     `chinese/study/`, taking part in the spaced review; the existing sentences app keeps the phrases.
 8. **Optional level test** per course: a link on the course page ("Not sure where to start?"), about
    3-5 minutes, 20-30 questions that get harder after right answers and easier after wrong ones, ending with a
    suggested step; optionally mark words below that level as known. Saved on this device only. Build it once a
