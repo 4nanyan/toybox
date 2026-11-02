@@ -104,6 +104,8 @@ a.home-link:hover { background: var(--surface-2); }
 .back-link { gap: 4px; padding-left: 8px; font-size: 15px; font-weight: 600; color: var(--text-2); }
 .back-link:hover { color: var(--text); }
 .logo-only { padding: 10px; }
+.top-wordmark { padding: 6px 4px; }
+.top-wordmark .wordmark { display: block; height: 30px; width: auto; color: var(--text); }
 .logo-only .logo { grid-template-columns: repeat(2, 10px); gap: 3px; }
 .logo-only .logo span { width: 10px; height: 10px; }
 
@@ -207,10 +209,8 @@ main {
   line-height: 1;
 }
 
-/* Wordmark: drawn as SVG (rounded strokes, the logo's yellow and green dots as the o's), so it looks the same
-   on every device whatever fonts load */
-.hero .wordmark { line-height: 0; color: var(--text); }
-.hero .wordmark svg { display: block; height: clamp(54px, 13vw, 76px); width: auto; }
+/* Home headline: the tagline, set large (the wordmark sits in the top bar) */
+.hero .hero-title { font-size: clamp(28px, 7.2vw, 42px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; word-break: keep-all; max-width: 16em; }
 .tagline {
   margin: 10px 0 0;
   font-size: 17px;
@@ -218,9 +218,7 @@ main {
   letter-spacing: -0.01em;
   color: var(--text);
 }
-/* The five languages, small and quiet, like a product line-up */
-.hero-langs { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 12px 0 0; font-size: 13px; font-weight: 600; color: var(--text-3); }
-.hero-langs span + span::before { content: '·'; margin: 0 10px; opacity: 0.7; }
+
 
 /* Big colored card that jumps straight into a step */
 .feature {
@@ -788,7 +786,8 @@ a.step-row:hover .chevron { color: var(--text); }
 
   /* Home: bigger headline, wider hero, three course cards per row */
   .hero h1 { font-size: 56px; }
-  .hero .wordmark svg { height: 84px; }
+  .hero .hero-title { font-size: 48px; }
+  .top-wordmark .wordmark { height: 36px; }
   .tagline { font-size: 17px; }
   .hero-row { margin-top: 26px; gap: 16px; }
   .hero-row.two { grid-template-columns: 3fr 2fr; }
