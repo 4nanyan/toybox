@@ -717,7 +717,7 @@
     // Arcade records: keep the better of each (higher score, best rank, longest combo)
     if (data[ARCADE_BEST] && typeof data[ARCADE_BEST] === 'object') {
       try {
-        const RANKS = ['F', 'B', 'A', 'S', 'SSS'];
+        const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
         const local = JSON.parse(localStorage.getItem(ARCADE_BEST)) || {};
         Object.entries(data[ARCADE_BEST]).forEach(([k, r]) => {
           if (!r || typeof r.score !== 'number') return;
