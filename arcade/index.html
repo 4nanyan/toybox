@@ -585,12 +585,16 @@
       }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span>`;
     }
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
+    // PERFECT / GREAT are answer times in ms (reading, choosing and tapping take a native speaker about a second),
+    // capped at a share of the fall; minFall keeps fast packs readable. Fractions of the fall alone made EXTREME
+    // impossible (0.4-0.6 s for PERFECT)
     const DIFFS = {
-      EASY: { bpm: 0.8, fall: 1.5, win: [0.45, 0.75] },
-      NORMAL: { bpm: 1, fall: 1, win: [0.35, 0.65] },
-      HARD: { bpm: 1.15, fall: 0.8, win: [0.3, 0.6] },
-      EXTREME: { bpm: 1.3, fall: 0.62, win: [0.25, 0.5] }
+      EASY: { bpm: 0.8, fall: 1.5, ms: [2200, 3800], minFall: 5000 },
+      NORMAL: { bpm: 1, fall: 1, ms: [1600, 2800], minFall: 3500 },
+      HARD: { bpm: 1.15, fall: 0.8, ms: [1300, 2200], minFall: 2600 },
+      EXTREME: { bpm: 1.3, fall: 0.62, ms: [1000, 1700], minFall: 2000 }
     };
+    const windowsFor = (D, fallMs) => [Math.min(D.ms[0] / fallMs, 0.6), Math.min(D.ms[1] / fallMs, 0.85)];
     const DIFF_IDS = Object.keys(DIFFS);
     // Track level from its base tempo: 90 BPM is Lv.1, 150 BPM is Lv.7
     const lvOf = t => 1 + Math.round((t.bpm - 90) / 10);
@@ -602,7 +606,7 @@
     function estMinutes(c, t, cards) {
       const n = cards || lvCount(c, t);
       if (!n) return 0;
-      const beat = 60000 / bpmOf(t), fall = beat * FALL_BEATS[t.base || t.kind] * DIFFS[prefs.diff].fall;
+      const beat = 60000 / bpmOf(t), fall = Math.max(DIFFS[prefs.diff].minFall, beat * FALL_BEATS[t.base || t.kind] * DIFFS[prefs.diff].fall);
       return (n * 1.1 * (0.5 * beat + 0.45 * fall + 260)) / 60000;
     }
     // How many beats a card takes to reach the line: longer prompts get more time
@@ -1342,7 +1346,8 @@
       const pool = buildPool(c, t, data);
       const song = mode === 'song' ? songsOf(c, t)[view.song] : null;
       const deck = makeDeck(pool, mode === 'time' ? 'time' : 'all', song);
-      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: D.win, deck, next: deck.next, score: 0, beatMs, fallMs: beatMs * FALL_BEATS[t.base || t.kind] * D.fall, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
+      const fallMs = Math.max(D.minFall, beatMs * FALL_BEATS[t.base || t.kind] * D.fall);
+      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: windowsFor(D, fallMs), deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
         allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false };
       renderLife();
