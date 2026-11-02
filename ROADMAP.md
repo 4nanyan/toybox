@@ -72,8 +72,12 @@ so a box that fills up later is played by default.
 pace for older records) shows ahead/behind under the time bar, and passing the best shows NEW BEST PACE. A live
 rank (from accuracy so far) sits left of the stage; combo milestones (25, 50, 100, …) get a banner and a fanfare.
 The result screen counts the score up, stamps the rank with a sound, shows the PERFECT/GREAT/GOOD/MISS breakdown,
-the difference to the best and confetti for a new record. Themes (neon, sunset, aurora, gold) unlock at 20, 100
-and 300 words in review box 3 or higher, across languages. Calm mode and reduced-motion turn the motion off;
+the difference to the best and confetti for a new record. Fever climbs in levels (10 FEVER, 20 x2, 40 SUPER,
+80 MAX) with a banner and a rising sweep, a "to the next level" count, a background that breathes every two beats,
+flowing colours at MAX, and points popping from the lane; a miss in fever shows FEVER BREAK with a falling sound.
+Scoring is unchanged, so records stay comparable. Themes unlock with arcade achievements in any pack (word counts
+could leave some players unable to unlock anything): sunset for an S rank, aurora for a 100 combo, gold for SSS.
+Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
 
 **Adding review to a new app or language:** (1) the app saves `{ mastered: [...] }` under a
