@@ -396,8 +396,8 @@ endonym pickers, ?v= cache versions, about 50 cards per part.
 Idioms, Writing well) are taken down and both courses are rebuilt from scratch like Chinese: Sounds and spelling,
 A1-C2 (words, grammar, conversation, example sentences, reading and listening), Idioms and sayings, Everyday and
 screen, At work, all coming soon. The old step addresses (`english/a1/` etc.) redirect to the course page; the
-sentence data and app stay in the repo and can be reused for the conversation parts; saved progress is kept in
-the browser but no longer shown. Earlier plan for reference:
+sentence data and app stay in the repo and can be reused for the conversation parts. Saved progress, review
+items and arcade records of the old steps are deleted from the browser on the next visit (`dropOldSentences`). Earlier plan for reference:
 **English and French to the same structure** (A1-C2): each level page gets three kinds, like HSK:
    - **Phrases** (the existing 3 parts of 40 situational sentences per level, kept as they are so saved progress
      and reviews stay; storage keys `en-a1-meet-1-v1` etc. never change).
