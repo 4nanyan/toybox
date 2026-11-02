@@ -691,6 +691,8 @@
   // The toybox wordmark, drawn (rounded strokes, the logo's yellow and green dots as the o's) so it looks the same
   // on every device whatever fonts load
   const WORDMARK = `<svg class="wordmark" viewBox="0 0 352 132" role="img" aria-label="Toybox"><title>Toybox</title><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/><path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/><path d="M170 10V92"/><circle cx="198" cy="66" r="19"/><path d="M300 42L342 92"/><path d="M342 42L300 92"/></g><circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/></svg>`;
+  // The brand line stays the same in every language, like the wordmark (the rest of the page is localized)
+  const BRAND_LINE = 'Small things to play with and use.';
   const LOGO = '<span class="logo" aria-hidden="true"><span></span><span></span><span></span><span></span></span>';
 
   const page = document.body.dataset.page;
@@ -965,7 +967,7 @@
     const back = page === 'level'
       ? `<a class="home-link back-link" href="${root}${course.id}/">${ICON_BACK}<span>${pick(course.name)}</span></a>`
       : page === 'course'
-      ? `<a class="home-link back-link" href="${root}">${ICON_BACK}<span>Toybox</span></a>`
+      ? `<a class="home-link top-wordmark" href="${root}">${WORDMARK}</a>`
       : `<span class="home-link top-wordmark">${WORDMARK}</span>`;
     return `
       <header class="top">
@@ -1159,7 +1161,7 @@
       ${topBar()}
       <main>
         <section class="hero">
-          <h1 class="hero-title">${T.tagline}</h1>
+          <h1 class="hero-title" lang="en">${BRAND_LINE}</h1>
         </section>
         ${iosCard()}
         ${introCard()}
