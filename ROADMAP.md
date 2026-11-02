@@ -367,8 +367,8 @@ The template for each course, in this order:
    - Chinese: HSK 1-6 live; HSK 7-9 coming soon.
    - Japanese: JLPT N5-N1 (no official lists since 2010: use the most common lists and note it), with kanji.
    - Korean: TOPIK 1-6 (NIKL vocabulary and grammar lists for learners).
-   - English and French: CEFR A1-C2 (A1-B2 live as sentence steps; C1 and C2 coming soon; rebuild A1-B2
-     to the same template: words, grammar, conversation).
+   - English and French: CEFR A1-C2 (A1-B2 live as sentence steps; C1 and C2 coming soon; add word parts
+     per level with example sentences, like HSK, then grammar and conversation to the same template).
 3. **Recall by typing** (pinyin, kana, Hangul, spelling), not only choosing.
 4. **Reading and listening**: short passages and longer dialogues per level, with questions.
 5. **Idioms and sayings**: chengyu (live), yojijukugo and proverbs, Korean proverbs and sajaseong-eo,
@@ -379,7 +379,13 @@ The template for each course, in this order:
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
 endonym pickers, ?v= cache versions, about 50 cards per part.
 
-Order of work: finish Chinese (steps 2-7 below), then Japanese and Korean, then English and French.
+8. **Optional level test** per course: a link on the course page ("Not sure where to start?"), about
+   3-5 minutes, 20-30 questions that get harder after right answers and easier after wrong ones, ending with a
+   suggested step; optionally mark words below that level as known. Saved on this device only. Build it once a
+   course's levels are complete (Chinese first).
+
+Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
+reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
 ## Completing Chinese (in progress)
 
