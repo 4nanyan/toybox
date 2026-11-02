@@ -354,6 +354,33 @@ app treats `idioms` and `phrases` like words. Avoid short-lived internet slang; 
 Grammar sentence pinyin: words outside the HSK lists are split syllable by syllable by pypinyin, so add
 them to `OVR` in `build_level.py` and check the output (done for HSK 5 and 6).
 
+## Master plan: every course to the Chinese standard
+
+Every language gets the same depth as Chinese. Steps not built yet are listed in `shared/toybox.js` without
+an `href`, so course pages show them as "Coming soon" and count them in "N of M steps live".
+
+The template for each course, in this order:
+1. **Script and sounds**: Hiragana, Katakana (Japanese); Pinyin (Chinese); Hangul, Batchim (Korean);
+   sounds and spelling where useful (English, French).
+2. **One step per exam level**, each with words (about 50 per part), grammar to the official count,
+   situational conversation (2 parts of 30), and an example sentence for every word.
+   - Chinese: HSK 1-6 live; HSK 7-9 coming soon.
+   - Japanese: JLPT N5-N1 (no official lists since 2010: use the most common lists and note it), with kanji.
+   - Korean: TOPIK 1-6 (NIKL vocabulary and grammar lists for learners).
+   - English and French: CEFR A1-C2 (A1-B2 live as sentence steps; C1 and C2 coming soon; rebuild A1-B2
+     to the same template: words, grammar, conversation).
+3. **Recall by typing** (pinyin, kana, Hangul, spelling), not only choosing.
+4. **Reading and listening**: short passages and longer dialogues per level, with questions.
+5. **Idioms and sayings**: chengyu (live), yojijukugo and proverbs, Korean proverbs and sajaseong-eo,
+   English and French idioms (live), each 200 to about 500.
+6. **Everyday and screen** (`<lang>-spoken`): spoken expressions, forms of address, topic packs for dramas
+   and films; no short-lived internet slang.
+7. **At work** (`<lang>-work`): emails, meetings, phone calls.
+Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
+endonym pickers, ?v= cache versions, about 50 cards per part.
+
+Order of work: finish Chinese (steps 2-7 below), then Japanese and Korean, then English and French.
+
 ## Completing Chinese (in progress)
 
 Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
