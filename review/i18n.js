@@ -21,6 +21,7 @@ window.I18N = {
       doneTitle: 'Review done!', doneStats: (r, n) => `${r} of ${n} right the first time`,
       more20: 'Review 20 more', left: n => `up to ${n} available`, cont: 'Continue learning', allDone: 'Nothing else to review for now. Time for something new!',
       empty: 'Nothing to review right now. What you master joins the review the next day.',
+      howTitle: "How do the boxes work?", how: ["What you master goes into box 1 and first comes back the next day.", "A right answer moves it up a box: it comes back after 1 day, 3 days, a week, 2 weeks, a month, 2 months, then 4 months.", "Right in box 7: graduated (★).", "A wrong answer moves it down two boxes and brings it back the next day.", "About 20 a day is plenty. Anything overdue can be done in extra sets of 20; nothing is pulled ahead of its day."],
       boxes: 'Your boxes', boxLabel: n => `Box ${n}`, gradLabel: 'Graduated', toCourse: 'Back to the course',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> to answer · <kbd>Enter</kbd> for next'
     },
@@ -37,6 +38,7 @@ window.I18N = {
       doneTitle: 'Révision terminée !', doneStats: (r, n) => `${r} sur ${n} justes du premier coup`,
       more20: 'Réviser 20 de plus', left: n => `jusqu'à ${n} disponibles`, cont: 'Continuer à apprendre', allDone: 'Plus rien à réviser pour l\'instant. Place à la nouveauté !',
       empty: 'Rien à réviser pour l\'instant. Ce que vous maîtrisez rejoint la révision le lendemain.',
+      howTitle: "Comment marchent les boîtes ?", how: ["Ce que vous maîtrisez entre dans la boîte 1 et revient pour la première fois le lendemain.", "Une bonne réponse le fait monter d'une boîte : il revient après 1 jour, 3 jours, une semaine, 2 semaines, un mois, 2 mois, puis 4 mois.", "Juste en boîte 7 : acquis (★).", "Une erreur le fait descendre de deux boîtes et il revient le lendemain.", "Environ 20 par jour suffisent. Le retard peut se faire par séries de 20 ; rien n'est avancé avant son jour."],
       boxes: 'Vos boîtes', boxLabel: n => `Boîte ${n}`, gradLabel: 'Acquis', toCourse: 'Retour au cours',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> pour répondre · <kbd>Entrée</kbd> pour continuer'
     },
@@ -53,6 +55,7 @@ window.I18N = {
       doneTitle: '复习完成！', doneStats: (r, n) => `${n} 个中有 ${r} 个一次答对`,
       more20: '再复习 20 个', left: n => `最多还有 ${n} 个`, cont: '继续学习新内容', allDone: '现在没有要复习的了。去学点新的吧！',
       empty: '现在没有要复习的内容。掌握的内容第二天开始进入复习。',
+      howTitle: "盒子是怎么运作的？", how: ["掌握的内容会放进盒子 1，第二天第一次出现。", "答对就升一个盒子：之后分别在 1 天、3 天、1 周、2 周、1 个月、2 个月、4 个月后再出现。", "在盒子 7 答对就毕业（★）。", "答错会降两个盒子，第二天再出现。", "每天 20 个左右就足够了。逾期的可以每次再做 20 个；不会提前做还没到期的。"],
       boxes: '我的盒子', boxLabel: n => `盒子 ${n}`, gradLabel: '已毕业', toCourse: '返回课程',
       hint: '按 <kbd>1</kbd>–<kbd>4</kbd> 作答 · <kbd>Enter</kbd> 下一题'
     },
@@ -69,6 +72,7 @@ window.I18N = {
       doneTitle: '復習完了！', doneStats: (r, n) => `${n}問中${r}問を一度で正解`,
       more20: 'あと20問復習する', left: n => `最大あと${n}問`, cont: '学習を続ける', allDone: '今のところ復習はもうありません。新しいことに進みましょう！',
       empty: '今は復習するものがありません。覚えたものは翌日から復習に入ります。',
+      howTitle: "箱はどう動くの？", how: ["覚えたものは箱1に入り、翌日はじめて出てきます。", "正解すると次の箱へ：1日、3日、1週間、2週間、1か月、2か月、4か月後にまた出てきます。", "箱7で正解すると卒業（★）です。", "間違えると箱が2つ下がり、翌日また出てきます。", "1日20問ほどで十分です。期限を過ぎた分は20問ずつ追加でできます。期限前のものを前倒しすることはありません。"],
       boxes: 'あなたの箱', boxLabel: n => `箱${n}`, gradLabel: '卒業', toCourse: 'コースに戻る',
       hint: '<kbd>1</kbd>–<kbd>4</kbd> で回答 · <kbd>Enter</kbd> で次へ'
     },
@@ -85,6 +89,7 @@ window.I18N = {
       doneTitle: '복습 끝!', doneStats: (r, n) => `${n}개 중 ${r}개를 한 번에 맞혔어요`,
       more20: '20개 더 복습', left: n => `최대 ${n}개 더 가능`, cont: '새 진도 이어서 하기', allDone: '지금은 더 복습할 게 없어요. 새로운 걸 배워 봐요!',
       empty: '지금은 복습할 게 없어요. 외운 건 다음 날부터 복습에 들어가요.',
+      howTitle: "복습 상자는 어떻게 움직여요?", how: ["외운 건 상자 1에 들어가고 다음 날 처음 나와요.", "맞히면 한 상자 올라가요. 1일, 3일, 1주, 2주, 1달, 2달, 4달 뒤에 다시 나와요.", "상자 7에서 맞히면 졸업(★)이에요.", "틀리면 두 상자 내려가고 다음 날 다시 나와요.", "하루 20개 정도면 충분해요. 밀린 건 원하면 20개씩 더 할 수 있고, 날짜가 안 된 건 미리 당기지 않아요."],
       boxes: '내 상자', boxLabel: n => `상자 ${n}`, gradLabel: '졸업', toCourse: '코스로 돌아가기',
       hint: '<kbd>1</kbd>–<kbd>4</kbd>로 답하기 · <kbd>Enter</kbd>로 다음'
     }
