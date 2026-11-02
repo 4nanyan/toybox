@@ -210,6 +210,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   anything is learned (a link at the bottom of the home page opens it again). Each study app shows "How practice works" once on its first practice (dots, or the four
   sentence steps; again from Settings), and mastering an item shows "Into review box 1 · back tomorrow"
   (shared/review.js: `toast`, `mastered`, `coach`).
+- Help for any visitor: on iPhone and iPad in Safari (not from the Home Screen) the home page explains once that
+  Safari may clear saved progress after a week without a visit and how to add Toybox to the Home Screen. Study
+  apps and the review say once per language when the device has no voice for it. Pages ask the browser to keep
+  the site's data (`navigator.storage.persist`).
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 

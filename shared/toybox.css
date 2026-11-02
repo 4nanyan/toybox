@@ -886,3 +886,12 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .intro-go { justify-self: start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--text); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; }
 @media (min-width: 1024px) { .intro-steps { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
 .intro-again { min-height: 44px; margin-top: 4px; padding: 0 12px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* iPhone and iPad in Safari: keep progress by adding Toybox to the Home Screen */
+.ios-keep { display: flex; align-items: flex-start; gap: 12px; margin-top: 18px; padding: 14px 12px 14px 14px; border-radius: 20px; background: var(--surface); box-shadow: var(--shadow-1), inset 0 0 0 1.5px #3f8f6b; }
+.ios-keep-icon { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: #3f8f6b; color: #fff; }
+.ios-keep-icon svg { width: 20px; height: 20px; }
+.ios-keep-text { flex: 1; display: grid; gap: 3px; font-size: 14px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+.ios-keep-text b { color: var(--text); font-size: 15px; }
+.ios-keep-how { color: var(--text); font-weight: 600; }
+.ios-keep .intro-close { margin: -8px -4px 0 0; }
