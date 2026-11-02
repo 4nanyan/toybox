@@ -31,7 +31,7 @@
       --surface-3: #e5e0d6;
       --text: #1d1b18;
       --text-2: #6b665d;
-      --text-3: #a39d92;
+      --text-3: #6f6a62;
       --line: #e3ddd2;
       --line-strong: #cfc8bb;
       --accent: #d9452b;
@@ -61,7 +61,7 @@
         --surface-3: #312e29;
         --text: #efebe4;
         --text-2: #aaa499;
-        --text-3: #716c63;
+        --text-3: #a3968a;
         --line: #2e2b27;
         --line-strong: #403c36;
         --accent: #f0654a;
@@ -1243,6 +1243,9 @@
         transition-duration: 0.01ms !important;
       }
     }
+    /* Readability for every age: 44 px touch targets (WCAG 2.5.5) */
+    .icon-btn { width: 44px; height: 44px; }
+    .segmented button, .chip { min-height: 44px; }
   </style>
 </head>
 <body>

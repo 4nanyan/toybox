@@ -200,6 +200,11 @@ set the scope, but every new step should also pass this check: is it short, vari
   A wrong order shows the right sentence.
 - Auto next (a right answer moves on by itself) is off by default in every study app and remembered
   once turned on (stored as `autoNext`; the older `auto` field is ignored).
+- Readability for every age (checked with axe-core, WCAG 2.1 AA): the third grey passes 4.5:1 in both modes,
+  labels are at least 13 px, touch targets at least 44 px (WCAG 2.5.5), course colours used as small text or under
+  white text use a deeper shade. The look stays the same otherwise.
+- Level pages: a "continue / start" button for the next part (the first started but unfinished one), and section
+  chips (words, grammar, conversation with finished/total parts) that stay at the top and follow the scroll.
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
