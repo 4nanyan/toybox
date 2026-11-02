@@ -283,6 +283,29 @@
     .calm .milestone.show { animation: fadeJudge 1s forwards; }
     .calm .bd-row i::after, .calm .newrec { animation: none; }
 
+    /* Fever levels: 10 FEVER, 20 x2, 40 SUPER, 80 MAX. The background breathes once per two beats (under 3 a second) */
+    .fever-tag b { display: block; }
+    .fever-tag small { display: block; margin-top: 2px; font-size: 10px; font-style: normal; letter-spacing: 0.06em; color: var(--text-2); }
+    .game.fever .stage::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 100%, rgba(255, 210, 63, 0.18), transparent 65%); animation: breathe calc(var(--beat) * 2) ease-in-out infinite; }
+    .game.fever2 .stage::before { background: radial-gradient(ellipse at 50% 100%, rgba(255, 79, 163, 0.22), transparent 65%); }
+    .game.fever3 .stage::before { background: radial-gradient(ellipse at 50% 100%, rgba(46, 230, 214, 0.26), transparent 62%), radial-gradient(ellipse at 50% 0%, rgba(124, 92, 255, 0.2), transparent 60%); }
+    .game.fever3 .stage::after { box-shadow: inset 0 0 0 4px var(--cyan), inset 0 0 70px rgba(46, 230, 214, 0.45); }
+    .game.fever3 .fever-tag b { color: var(--cyan); }
+    .game.fever4 .stage::after { box-shadow: inset 0 0 0 5px #ff4fa3, inset 0 0 80px rgba(255, 79, 163, 0.5); animation: feverGlow var(--beat) ease-in-out infinite alternate, hue 4s linear infinite; }
+    .game.fever4 .fever-tag b { background: linear-gradient(90deg, var(--gold), var(--hot), var(--cyan), var(--neon)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .game.fever4 .lane { animation: hue 4s linear infinite; }
+    @keyframes breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes hue { to { filter: hue-rotate(360deg); } }
+    .milestone.rainbow { background: linear-gradient(90deg, var(--gold), var(--hot), var(--cyan), var(--neon), var(--gold)); -webkit-background-clip: text; background-clip: text; }
+    .milestone.break { background: none; color: var(--miss); -webkit-text-fill-color: var(--miss); }
+    /* Points of each hit float up from its lane, bigger in fever */
+    .pop-score { position: absolute; z-index: 2; transform: translateX(-50%); font-weight: 900; font-style: italic; font-size: 18px; color: #fff; text-shadow: 0 0 10px rgba(var(--neon-rgb), 0.8); pointer-events: none; animation: popScore 0.75s ease-out forwards; font-variant-numeric: tabular-nums; }
+    .pop-score.lv1, .pop-score.lv2 { font-size: 22px; color: var(--gold); }
+    .pop-score.lv3 { font-size: 25px; color: var(--cyan); }
+    .pop-score.lv4 { font-size: 28px; color: var(--hot); }
+    @keyframes popScore { 0% { transform: translate(-50%, 8px) scale(0.6); opacity: 0; } 20% { transform: translate(-50%, 0) scale(1.15); opacity: 1; } 100% { transform: translate(-50%, -46px) scale(1); opacity: 0; } }
+    .calm .game.fever .stage::before, .calm .game.fever4 .stage::after, .calm .game.fever4 .lane { animation: none; }
+
     /* Calm mode (and reduced-motion users): no flashing, shaking or sparks */
     .calm .track.sel, .calm .play-btn, .calm .again { animation: none; }
     .calm .game.fever .stage::after { animation: none; opacity: 0.8; }
@@ -325,7 +348,7 @@
     <div class="stage" id="stage">
       <div class="lanes-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="zone zp" aria-hidden="true" hidden>PERFECT</div><div class="zone zg" aria-hidden="true" hidden>GREAT</div><div class="zone zo" aria-hidden="true" hidden>GOOD</div>
-      <span class="fever-tag" aria-hidden="true">FEVER</span>
+      <span class="fever-tag" id="fevertag" aria-hidden="true"><b>FEVER</b><small id="fevernext"></small></span>
       <div class="combo" id="combo" aria-hidden="true"></div>
       <div class="hitline" id="hitline" aria-hidden="true"></div>
       <div id="notes"></div>
@@ -341,7 +364,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.1"></script>
+  <script src="i18n.js?v=2026-11-02.2"></script>
   <script src="../shared/review.js?v=2026-11-01.8"></script>
   <script>
   (() => {
@@ -420,19 +443,26 @@
     const firstTrack = c => (c.tracks[0].kind === 'mine' && !mineList(c.id).length ? 1 : 0);
     // Records only for runs with every box that has words in it
     const allBoxesOn = courseId => { const sel = mineBoxes(); return mineList(courseId).every(([, b]) => sel.has(b)); };
-    // Themes: unlocked by how many words have settled in the review boxes (box 3 and up), across all languages
-    const THEMES = [['neon', 0], ['sunset', 20], ['aurora', 100], ['gold', 300]];
-    const settled = () => (window.ToyboxReview ? ToyboxReview.boxes().filter(([, b]) => b >= 3).length : 0);
+    // Themes: unlocked by arcade achievements in any pack, read from the saved records
+    function feats() {
+      const recs = Object.values(store.get('arcade-best-v1') || {});
+      return { s: recs.some(r => r.rank === 'S' || r.rank === 'SSS'), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)) };
+    }
+    const THEMES = [
+      ['neon', () => true, () => ''],
+      ['sunset', f => f.s, () => T.unlockS],
+      ['aurora', f => f.combo >= 100, f => T.unlockCombo(Math.min(f.combo, 100), 100)],
+      ['gold', f => f.sss, () => T.unlockSSS]
+    ];
     function applyTheme() {
-      const n = settled();
-      const ok = THEMES.find(([id, need]) => id === prefs.theme && n >= need);
+      const f = feats(), ok = THEMES.find(([id, open]) => id === prefs.theme && open(f));
       document.body.dataset.theme = ok ? ok[0] : 'neon';
     }
     function renderThemes() {
-      const n = settled();
-      $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)}</span>${THEMES.map(([id, need]) => {
-        const open = n >= need, on = (document.body.dataset.theme || 'neon') === id;
-        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${open ? '' : 'disabled'} title="${open ? '' : esc(T.unlockAt(need))}"><i aria-hidden="true"></i>${esc(T.themeNames[id])}${open ? '' : `<small>🔒 ${n}/${need}</small>`}</button>`;
+      const f = feats();
+      $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)}</span>${THEMES.map(([id, open, need]) => {
+        const isOpen = open(f), on = (document.body.dataset.theme || 'neon') === id;
+        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i>${esc(T.themeNames[id])}${isOpen ? '' : `<small>🔒 ${esc(need(f))}</small>`}</button>`;
       }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span>`;
     }
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
@@ -591,6 +621,23 @@
         o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(55, t + 0.12);
         this.env(o, t, vol, 0.15); o.start(t); o.stop(t + 0.17);
         this.noise(t, 0.015, vol * 0.4, 'bandpass', 1800);
+      },
+      // Fever level-up: a rising sweep with a shimmer, higher for each level
+      feverUp(lvl) {
+        if (!this.ok()) return;
+        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'sawtooth';
+        o.frequency.setValueAtTime(220 * lvl, t); o.frequency.exponentialRampToValueAtTime(880 * lvl, t + 0.35);
+        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(800, t); f.frequency.exponentialRampToValueAtTime(6000, t + 0.35);
+        o.connect(f); this.env(f, t, 0.12, 0.45); o.start(t); o.stop(t + 0.5);
+        this.noise(t + 0.3, 0.25, 0.1, 'highpass', 5000);
+      },
+      // Fever break: the pitch falls away
+      drop() {
+        if (!this.ok()) return;
+        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'square';
+        o.frequency.setValueAtTime(660, t); o.frequency.exponentialRampToValueAtTime(70, t + 0.5);
+        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 1800;
+        o.connect(f); this.env(f, t, 0.12, 0.55); o.start(t); o.stop(t + 0.6);
       },
       // A short rising fanfare for combo milestones and a new best pace
       milestone() {
@@ -1072,7 +1119,7 @@
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = mode === 'time' && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, 'time') : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
-      $('game').classList.remove('fever', 'fever2');
+      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
       document.querySelectorAll('.zone').forEach(z => { z.hidden = true; });
@@ -1170,8 +1217,10 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         // Score: the grade, times a combo bonus of +10% per 10 in a row (up to x2)
-        G.score += Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1));
+        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1));
+        G.score += gain;
         renderScore();
+        popScore(lane, gain);
         Audio.hit(G.combo);
         n.el.classList.add('hit');
         lanes[lane].classList.add('right');
@@ -1202,6 +1251,15 @@
         n.el.remove(); G.note = null; G.lock = false;
       }, ok ? 260 : 700);
     }
+    function popScore(lane, gain) {
+      if (prefs.calm || lane === null) return;
+      const el = document.createElement('span');
+      el.className = `pop-score lv${G.fever}`;
+      el.textContent = `+${gain.toLocaleString()}`;
+      el.style.left = `${lane * 25 + 12.5}%`; el.style.top = `${lineY() - 30}px`;
+      $('stage').appendChild(el);
+      setTimeout(() => el.remove(), 800);
+    }
     // The best run's score at this moment: its 5-second curve when saved, else an even pace
     function ghostAt(ms) {
       const g = G.ghost, c = Array.isArray(g.curve) && g.curve.length === 12 ? g.curve : null;
@@ -1231,13 +1289,21 @@
       el.className = `live-rank r-${r}`;
       el.innerHTML = `<small>RANK</small>${r}`;
     }
+    const FEVER_AT = [10, 20, 40, 80];
+    const FEVER_NAMES = ['FEVER', 'FEVER ×2', 'SUPER FEVER', 'MAX FEVER'];
     function setFever() {
-      const lvl = G.combo >= 20 ? 2 : G.combo >= 10 ? 1 : 0;
-      if (lvl > G.fever) Audio.fever();
+      const lvl = FEVER_AT.filter(n => G.combo >= n).length;
+      if (lvl > G.fever) {
+        Audio.fever(); Audio.feverUp(lvl);
+        if (lvl >= 2) milestone(FEVER_NAMES[lvl - 1] + '!', lvl >= 4 ? 'rainbow' : lvl >= 3 ? 'hot' : 'gold');
+      } else if (lvl < G.fever) {
+        milestone(T.feverBreak, 'break'); Audio.drop();
+      }
       G.fever = lvl;
-      Music.fever = lvl;
-      $('game').classList.toggle('fever', lvl >= 1);
-      $('game').classList.toggle('fever2', lvl >= 2);
+      Music.fever = Math.min(lvl, 2);
+      ['fever', 'fever2', 'fever3', 'fever4'].forEach((c, i) => $('game').classList.toggle(c, lvl >= i + 1));
+      $('fevertag').querySelector('b').textContent = FEVER_NAMES[Math.max(0, lvl - 1)];
+      $('fevernext').textContent = lvl && lvl < 4 ? T.toNext(FEVER_AT[lvl] - G.combo) : '';
     }
     function renderScore() { $('score').textContent = G.score.toLocaleString(); }
     function renderCombo() {
@@ -1373,7 +1439,7 @@
       if (G) { G.over = true; cancelAnimationFrame(G.raf); }
       G = null;
       $('game').hidden = true; $('result').hidden = true; $('lobby').hidden = false;
-      $('game').classList.remove('fever', 'fever2');
+      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4');
       renderLobby();
       lobbyMusic();
     }
