@@ -316,7 +316,7 @@
       glyphClass: 'glyph-ja',
       color: '#d9452b',
       name: { en: 'Japanese', fr: 'Japonais', 'zh-Hans': '日语', ja: '日本語', ko: '일본어' },
-      goal: { en: 'Step by step to JLPT N1', fr: 'Pas à pas jusqu\'au JLPT N1', 'zh-Hans': '一步步达到 JLPT N1', ja: 'JLPT N1 まで一歩ずつ', ko: 'JLPT N1까지 한 단계씩' },
+      goal: { en: 'From the first kana to the art of the unsaid', fr: 'Du premier kana à l’art du non-dit', 'zh-Hans': '从第一个假名，到言外之意的艺术', ja: 'はじめの一文字から、行間を読む日本語へ', ko: '첫 가나에서, 말하지 않아도 통하는 일본어까지' },
       steps: [
         {
           id: 'hiragana', href: 'hiragana/', storageKey: 'hiragana-studio-v1', total: 55,
@@ -386,7 +386,7 @@
       glyphClass: 'glyph-zh',
       color: '#0f8b6c',
       name: { en: 'Chinese', fr: 'Chinois', 'zh-Hans': '中文', ja: '中国語', ko: '중국어' },
-      goal: { en: 'Step by step to HSK 6', fr: 'Pas à pas jusqu\'au HSK 6', 'zh-Hans': '一步步达到 HSK 6级', ja: 'HSK 6級まで一歩ずつ', ko: 'HSK 6급까지 한 단계씩' },
+      goal: { en: 'From four tones to the poetry between the lines', fr: 'Des quatre tons à la poésie entre les lignes', 'zh-Hans': '从四个声调，到字里行间的诗意', ja: '四つの声調から、行間に息づく詩情へ', ko: '네 개의 성조에서, 글자 사이에 숨은 시까지' },
       steps: [
         {
           id: 'pinyin', href: 'chinese/pinyin/',
@@ -459,7 +459,7 @@
       glyphClass: 'glyph-ko',
       color: '#2f5bd3',
       name: { en: 'Korean', fr: 'Coréen', 'zh-Hans': '韩语', ja: '韓国語', ko: '한국어' },
-      goal: { en: 'Step by step to TOPIK level 6', fr: 'Pas à pas jusqu\'au TOPIK niveau 6', 'zh-Hans': '一步步达到 TOPIK 6级', ja: 'TOPIK 6級まで一歩ずつ', ko: 'TOPIK 6급까지 한 단계씩' },
+      goal: { en: 'An alphabet for a morning, a language for a lifetime', fr: 'Un alphabet en une matinée, une langue pour la vie', 'zh-Hans': '一个上午学会的字母，一生相伴的语言', ja: '半日で覚える文字、一生付き合える言葉', ko: '한나절에 익히는 글자, 평생 함께할 언어' },
       steps: [
         {
           id: 'hangul', href: 'hangul/', storageKey: 'hangul-studio-v1', total: 54,
@@ -524,7 +524,7 @@
       glyphClass: 'glyph-latin',
       color: '#6d4bd8',
       name: { en: 'English', fr: 'Anglais', 'zh-Hans': '英语', ja: '英語', ko: '영어' },
-      goal: { en: 'From first words to writing well', fr: 'Des premiers mots à l\'écrit soigné', 'zh-Hans': '从第一句话到写好文章', ja: '最初の一言から上手な文章まで', ko: '첫마디부터 잘 쓴 글까지' },
+      goal: { en: 'The language the world meets in, from hello to the perfect phrase', fr: 'La langue où le monde se retrouve, du premier bonjour à la phrase juste', 'zh-Hans': '世界相遇的语言，从一声问候到恰到好处的一句话', ja: '世界が出会う言葉。最初のあいさつから、ぴたりと決まる一文まで', ko: '세상이 만나는 언어, 첫인사부터 꼭 맞는 한 문장까지' },
       steps: [
         {
           id: 'en-a1', href: 'english/a1/',
@@ -590,7 +590,7 @@
       glyphClass: 'glyph-latin',
       color: '#1f7a8c',
       name: { en: 'French', fr: 'Français', 'zh-Hans': '法语', ja: 'フランス語', ko: '프랑스어' },
-      goal: { en: 'From first words to writing well', fr: 'Des premiers mots à l\'écrit soigné', 'zh-Hans': '从第一句话到写好文章', ja: '最初の一言から上手な文章まで', ko: '첫마디부터 잘 쓴 글까지' },
+      goal: { en: 'From your first bonjour to the well-turned phrase', fr: 'Du premier bonjour à l’élégance de la phrase bien tournée', 'zh-Hans': '从第一声 bonjour，到字斟句酌的优雅', ja: '最初の bonjour から、洗練された言い回しへ', ko: '첫 봉주르에서, 잘 다듬은 문장의 우아함까지' },
       steps: [
         {
           id: 'fr-a1', href: 'french/a1/',
@@ -1134,8 +1134,8 @@
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
                   <span class="course-card-bar">${st.done
-                    ? `<span class="meter"><span class="meter-fill" style="width:${Math.max(1, pct(st.done, st.total))}%"></span></span><span class="course-card-meta">${T.readyShort(st.live.length, c.steps.length)} · ${Math.max(1, pct(st.done, st.total))}%</span>`
-                    : `<span class="course-card-meta">${T.totalSteps(st.live.length)} · ${T.start} →</span>`}</span>
+                    ? `<span class="meter"><span class="meter-fill" style="width:${Math.max(1, pct(st.done, st.total))}%"></span></span><span class="course-card-meta">${Math.max(1, pct(st.done, st.total))}%</span>`
+                    : `<span class="course-card-meta">${T.start} →</span>`}</span>
                 </span>
               </a>`;
           }).join('')}
