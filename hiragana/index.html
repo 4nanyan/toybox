@@ -906,9 +906,16 @@
       width: 100%;
       min-height: 52px;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: center;
+      gap: 10px;
     }
+    /* The "mastered" badge and the Next button stack, centred, instead of sitting side by side */
+    .feedback-slot > .next-only { flex-basis: 100%; justify-content: center; margin-top: 0; }
+    .badge-next { border: 0; font: inherit; font-size: 15px; font-weight: 700; min-height: 48px; padding: 10px 20px; cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--good); }
+    .badge-next svg { width: 16px; height: 16px; }
+    .badge-next:hover { filter: brightness(0.97); }
 
     .feedback {
       width: 100%;
@@ -2060,10 +2067,14 @@
             ${study}
           </div>`;
       } else if (qz.justMastered) {
-        feedback = `<span class="badge">${ICON_CHECK}${T.masteredBadge(`<span class="kana">${q.kana}</span>`)}</span>`;
+        // Just mastered: the badge itself is the Next button when auto next is off
+        const label = `${ICON_CHECK}${T.masteredBadge(`<span class="kana">${q.kana}</span>`)}`;
+        feedback = qz.isAnswered && isRight && !state.auto
+          ? `<button type="button" class="badge badge-next" data-next>${label} ${ICON_ARROW}</button>`
+          : `<span class="badge">${label}</span>`;
       }
       // With auto next off, a right answer waits for Next too
-      if (qz.isAnswered && isRight && !state.auto) {
+      if (qz.isAnswered && isRight && !state.auto && !qz.justMastered) {
         feedback += `<div class="feedback-row next-only"><button type="button" class="btn btn-primary" data-next>${T.nextBtn} ${ICON_ARROW}</button></div>`;
       }
 
