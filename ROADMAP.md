@@ -376,9 +376,10 @@ The template for each course, in this order:
 6. **Everyday and screen** (`<lang>-spoken`): spoken expressions, forms of address, topic packs for dramas
    and films; no short-lived internet slang.
 7. **At work** (`<lang>-work`): emails, meetings, phone calls.
-Home cards show readiness as one gauge segment per step: the light fill is the share of the step's kinds
-that are live (live kinds against live plus `soon`), the solid fill what the learner has mastered, with "M of T
-steps ready" below, or "Coming soon" when nothing is open. Course pages keep the plain meter.
+Overall progress (home cards and course banner): "N% overall · M of T steps ready". Each step weighs the same;
+a step's score is the mastered share of its live parts times the share of the step that is live (live kinds
+against live plus `soon`), so parts still to come count as not done. Home cards also show one segment per step,
+filled by that score; a course with nothing open says "Coming soon".
 Each step lists what it will still add in `soon` (kind names from `TEXT[lang].kinds`, e.g. examples, typing,
 reading, kanji); course pages show them under the step and level pages in a "Coming soon" section. When a
 kind goes live, move it from `soon` to `parts`.
