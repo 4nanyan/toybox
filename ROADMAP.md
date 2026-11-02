@@ -78,7 +78,8 @@ The result screen counts the score up, stamps the rank with a sound, shows the P
 the difference to the best and confetti for a new record. Fever climbs in levels (10 FEVER, 20 x2, 40 SUPER,
 80 MAX) with a banner and a rising sweep, a "to the next level" count, a background that breathes every two beats,
 flowing colours at MAX, and points popping from the lane; a miss in fever shows FEVER BREAK with a falling sound.
-Scoring is unchanged, so records stay comparable. Themes unlock with arcade achievements in any pack (word counts
+Scoring is unchanged, so records stay comparable. Themes unlock with arcade achievements in any pack and at any
+difficulty, and each chip says how it was won or what is left (word counts
 could leave some players unable to unlock anything): sunset for an S rank, aurora for a 100 combo, gold for SSS.
 Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
