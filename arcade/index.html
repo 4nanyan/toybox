@@ -110,7 +110,7 @@
     .best-text b { color: var(--text); font-size: 18px; font-variant-numeric: tabular-nums; }
     .track-best { flex: none; font-weight: 900; font-style: italic; font-size: 15px; min-width: 30px; text-align: center; }
     .r-SSS { background: linear-gradient(90deg, var(--gold), var(--hot), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .r-S { color: var(--gold); } .r-A { color: var(--cyan); } .r-B { color: #8be36b; } .r-F { color: var(--miss); }
+    .r-S, .r-SS { color: var(--gold); } .r-A { color: var(--cyan); } .r-B { color: #8be36b; } .r-C { color: #e0a64a; } .r-D { color: #c08a8a; } .r-F { color: var(--miss); }
     .score { position: absolute; top: 10px; left: 0; right: 0; text-align: center; font-weight: 900; font-size: 20px; font-variant-numeric: tabular-nums; letter-spacing: 0.04em; pointer-events: none; z-index: 0; opacity: 0.9; }
     .newrec { justify-self: center; padding: 6px 14px; border-radius: 999px; font-weight: 900; letter-spacing: 0.1em; color: #0b0a12; background: linear-gradient(90deg, var(--cyan), var(--gold)); animation: rankIn 0.6s 0.45s both; }
     .result-score { font-size: 40px; font-weight: 900; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
@@ -136,6 +136,27 @@
     .hud { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 16px 6px; max-width: 760px; width: 100%; margin: 0 auto; }
     .hud-close { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
     .timebar { height: 8px; border-radius: 99px; background: var(--bg-2); overflow: hidden; }
+    /* Life: green, orange, red (the usual gauge colours, the same in every theme). The red zone and its line
+       show where danger starts; a white trail shows what a miss just cost, then drains away */
+    .lifebar { grid-column: 2; position: relative; height: 8px; margin-top: -6px; border-radius: 99px; background: var(--bg-2); }
+    .lifebar > span, .life-zone { position: absolute; top: 0; bottom: 0; left: 0; border-radius: inherit; }
+    .lifebar > span { right: 0; transform-origin: left; }
+    .life-zone { width: 25%; background: rgba(255, 77, 77, 0.22); }
+    .life-trail { background: #fff; opacity: 0.6; }
+    .life-fill { background: #3ee08f; box-shadow: 0 0 8px rgba(62, 224, 143, 0.5); transition: transform 0.45s cubic-bezier(.2,.9,.3,1), background-color 0.4s, box-shadow 0.4s; }
+    .lifebar.mid .life-fill { background: #ff9f1c; box-shadow: 0 0 8px rgba(255, 159, 28, 0.5); }
+    .lifebar.low .life-fill { background: #ff4d4d; box-shadow: 0 0 10px rgba(255, 77, 77, 0.7); animation: lifeLow 0.9s ease-in-out infinite alternate; }
+    .lifebar.failed .life-fill { background: var(--text-2); box-shadow: none; animation: none; }
+    .lifebar.gain .life-fill { animation: lifeGain 0.45s ease-out; }
+    .life-line { position: absolute; left: 25%; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; border-radius: 2px; background: rgba(255, 77, 77, 0.9); }
+    .lifebar b { position: absolute; right: 0; top: 10px; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; color: var(--text-2); white-space: nowrap; }
+    .lifebar b.on { color: var(--miss); }
+    @keyframes lifeLow { to { opacity: 0.5; } }
+    @keyframes lifeGain { 40% { filter: brightness(1.6); } }
+    .calm .lifebar .life-fill { animation: none; }
+    .lifemode { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .life-opt { font-size: 13px; letter-spacing: 0; }
+    .life-opt[aria-pressed="true"] { background: rgba(var(--neon-rgb), 0.22); color: var(--text); box-shadow: inset 0 0 0 2px var(--neon); }
     .timebar span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); transform-origin: left; }
     .hud-time { font-weight: 900; font-variant-numeric: tabular-nums; min-width: 34px; text-align: right; }
     .stage { position: relative; overflow: hidden; max-width: 760px; width: 100%; margin: 0 auto; }
@@ -227,7 +248,9 @@
     @keyframes rankIn { from { transform: scale(2.4) rotate(-12deg); opacity: 0; filter: blur(8px); } }
     .rank.SSS { background: linear-gradient(90deg, var(--gold), var(--hot), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .rank.S { color: var(--gold); text-shadow: 0 0 30px rgba(255, 210, 63, 0.5); }
-    .rank.A { color: var(--cyan); } .rank.B { color: #8be36b; } .rank.F { color: var(--miss); }
+    .rank.SS { color: var(--gold); text-shadow: 0 0 30px rgba(255, 79, 163, 0.6); }
+    .rank.A { color: var(--cyan); } .rank.B { color: #8be36b; } .rank.C { color: #e0a64a; } .rank.D { color: #c08a8a; } .rank.F { color: var(--miss); }
+    .rank.failed { color: var(--miss); }
     .fc { justify-self: center; padding: 6px 14px; border-radius: 999px; font-weight: 900; letter-spacing: 0.1em; color: #0b0a12; background: linear-gradient(90deg, var(--gold), var(--hot)); animation: rankIn 0.6s 0.3s both; }
     .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .stat { padding: 14px; border-radius: 16px; background: var(--panel); }
@@ -247,7 +270,7 @@
     .pace.ahead b { color: #8be36b; } .pace.behind b { color: var(--miss); }
     .live-rank { position: absolute; top: 46%; left: 16px; z-index: 0; display: grid; justify-items: start; font-size: 34px; font-weight: 900; font-style: italic; line-height: 1; opacity: 0.8; pointer-events: none; }
     .live-rank small { font-size: 10px; font-style: normal; letter-spacing: 0.15em; color: var(--text-2); }
-    .live-rank.r-SSS { color: var(--gold); } .live-rank.r-S { color: var(--gold); } .live-rank.r-A { color: var(--cyan); } .live-rank.r-B { color: #8be36b; } .live-rank.r-F { color: var(--miss); }
+    .live-rank.r-SSS { color: var(--gold); } .live-rank.r-S, .live-rank.r-SS { color: var(--gold); } .live-rank.r-A { color: var(--cyan); } .live-rank.r-B { color: #8be36b; } .live-rank.r-C { color: #e0a64a; } .live-rank.r-D { color: #c08a8a; } .live-rank.r-F { color: var(--miss); }
     .milestone { position: absolute; z-index: 3; left: 0; right: 0; top: 24%; text-align: center; font-size: clamp(28px, 8vw, 46px); font-weight: 900; font-style: italic; letter-spacing: 0.04em; opacity: 0; pointer-events: none;
       background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .milestone.gold { background: linear-gradient(90deg, var(--gold), #fff3b0, var(--gold)); -webkit-background-clip: text; background-clip: text; }
@@ -269,8 +292,9 @@
     /* Themes, unlocked by words settled in the review boxes */
     .themes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; }
     .themes-title { font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: var(--text-2); margin-right: 4px; }
-    .theme-chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: var(--bg-2); color: var(--text-2); font-weight: 800; font-size: 13px; box-shadow: inset 0 0 0 1.5px var(--line); }
-    .theme-chip i { width: 14px; height: 14px; border-radius: 50%; }
+    .theme-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 18px; background: var(--bg-2); color: var(--text-2); font-weight: 800; font-size: 13px; box-shadow: inset 0 0 0 1.5px var(--line); }
+    .theme-chip i { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+    .theme-desc { font-size: 11px; font-weight: 700; color: var(--text-2); }
     .theme-text { display: grid; text-align: left; line-height: 1.2; }
     .theme-chip small { font-size: 11px; font-weight: 700; opacity: 0.85; font-variant-numeric: tabular-nums; }
     .theme-chip:not(:disabled) small { color: #8be36b; }
@@ -355,6 +379,7 @@
       <button type="button" class="hud-close" id="quit" aria-label="Tracks">✕</button>
       <div class="timebar" aria-hidden="true"><span id="timefill"></span></div>
       <span class="hud-time" id="time">60</span>
+      <div class="lifebar" id="lifebar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i class="life-zone" aria-hidden="true"></i><span class="life-trail" id="lifetrail"></span><span class="life-fill" id="lifefill"></span><i class="life-line" aria-hidden="true"></i><b id="lifetag"></b></div>
       <div class="pace" id="pace" aria-hidden="true"></div>
     </div>
     <div class="stage" id="stage">
@@ -376,7 +401,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.5"></script>
+  <script src="i18n.js?v=2026-11-02.7"></script>
   <script src="../shared/review.js?v=2026-11-02.3"></script>
   <script>
   (() => {
@@ -470,7 +495,7 @@
     function feats() {
       const all = store.get('arcade-best-v1') || {}, recs = Object.values(all);
       const diffs = new Set(Object.keys(all).map(k => k.split('|')[1]).filter(d => DIFF_IDS.includes(d)));
-      return { s: recs.some(r => r.rank === 'S' || r.rank === 'SSS'), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)),
+      return { s: recs.some(r => ['S', 'SS', 'SSS'].includes(r.rank)), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)),
         pack: !!(store.get(FEATS_KEY) || {}).pack, diffs: diffs.size };
     }
     const THEMES = [
@@ -487,10 +512,11 @@
     }
     function renderThemes() {
       const f = feats();
-      $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)}</span>${THEMES.map(([id, open, need]) => {
+      const got = THEMES.filter(([, open]) => open(f)).length;
+      $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)} ${got}/${THEMES.length}</span>${THEMES.map(([id, open, need]) => {
         const isOpen = open(f), on = (document.body.dataset.theme || 'neon') === id;
         // Every chip says how it is won: done (✓) or still to do (🔒)
-        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i><span class="theme-text"><span>${esc(T.themeNames[id])}</span><small>${isOpen ? (id === 'neon' ? '' : '✓ ') + esc(T.themeDone[id]) : '🔒 ' + esc(need(f))}</small></span></button>`;
+        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i><span class="theme-text"><span>${esc(T.themeNames[id])}</span><span class="theme-desc">${esc(T.themeDesc[id])}</span><small>${isOpen ? (id === 'neon' ? '' : '✓ ') + esc(T.themeDone[id]) : '🔒 ' + esc(need(f))}</small></span></button>`;
       }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span>`;
     }
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
@@ -533,7 +559,7 @@
     let lang = detectLang();
     let T = I18N.ui[lang];
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time' }, store.get(PREFS_KEY) || {});
+    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
     // Music always starts off: browsers need a tap before any sound anyway, so a remembered "on"
     // only showed a button that looked on while nothing played. It stays on for this page once turned on.
     prefs.music = false;
@@ -679,7 +705,7 @@
         const t = this.ctx.currentTime, k = this.ctx.createOscillator();
         k.frequency.setValueAtTime(140, t); k.frequency.exponentialRampToValueAtTime(45, t + 0.25);
         this.env(k, t, 0.6, 0.3); k.start(t); k.stop(t + 0.32);
-        const chord = { SSS: [523.25, 659.25, 783.99, 1046.5], S: [523.25, 659.25, 783.99], A: [440, 554.37, 659.25], B: [392, 493.88], F: [220, 261.63] }[rank] || [];
+        const chord = { SSS: [523.25, 659.25, 783.99, 1046.5], SS: [523.25, 659.25, 783.99, 987.77], S: [523.25, 659.25, 783.99], A: [440, 554.37, 659.25], B: [392, 493.88], C: [349.23, 440], D: [293.66, 349.23], F: [220, 261.63] }[rank] || [];
         chord.forEach(fq => { const o = this.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = fq; const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; o.connect(f); this.env(f, t + 0.04, 0.07, 0.9); o.start(t + 0.04); o.stop(t + 1); });
       },
       fever() {
@@ -1023,7 +1049,14 @@
 
     // ---------- Records (this device only) ----------
     const BEST_KEY = 'arcade-best-v1';
-    const RANKS = ['F', 'B', 'A', 'S', 'SSS'];
+    const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
+    // Ranks are worked out from accuracy and full combo, so older records follow the current scale
+    (() => {
+      const all = store.get(BEST_KEY); if (!all) return;
+      let changed = false;
+      Object.values(all).forEach(r => { if (r && typeof r.acc === 'number') { const k = rankOf(r.acc, !!r.fc); if (r.rank !== k) { r.rank = k; changed = true; } } });
+      if (changed) store.set(BEST_KEY, all);
+    })();
     const bestKey = (t, diff, mode) => `${t.id}|${diff}|${mode}`;
     const getBest = (t, diff, mode) => (store.get(BEST_KEY) || {})[bestKey(t, diff, mode)] || null;
     const songMode = song => `s${song.n}`;
@@ -1093,7 +1126,10 @@
     const diffBlock = () => `
         <span class="diff-label">${esc(T.difficulty)}</span>
         <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}">${d}</button>`).join('')}</div>
-        <p class="diff-hint">${esc(T.diffHint[prefs.diff])}</p>`;
+        <p class="diff-hint">${esc(T.diffHint[prefs.diff])}</p>
+        <span class="diff-label">${esc(T.lifeZero)}</span>
+        <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
+        <p class="diff-hint">${esc(prefs.life === 'go' ? T.lifeGoHint : T.lifeStopHint)}</p>`;
     // The best 60-second / all-cards run of a pack, shown on its mode button
     const modeBest = (t, mode) => { const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${b.rank}</small>` : ''; };
     const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${b.rank}">${b.rank}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
@@ -1231,7 +1267,8 @@
       const deck = makeDeck(pool, mode === 'time' ? 'time' : 'all', song);
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: D.win, deck, next: deck.next, score: 0, beatMs, fallMs: beatMs * FALL_BEATS[t.base || t.kind] * D.fall, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0 };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false };
+      renderLife();
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = mode === 'time' && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, 'time') : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
@@ -1299,6 +1336,15 @@
         // New cards spawn on a beat
         if (!G.note && !G.lock) { spawn(now); if (G.over) return; }
       }
+      // Life drains while a card falls (scaled to its fall time), so waiting until the last moment costs life;
+      // never between cards or during a pause
+      if (!G.failed && G.note && !G.note.done) {
+        const dt = Math.min(100, now - (G.lifeT || now));
+        G.life = Math.max(0, G.life - LIFE_DRAIN[G.diff] * dt / G.fallMs);
+        if (G.life <= 0) lifeOut();
+        if (now - (G.lifeDrawn || 0) > 200 || G.failed) { G.lifeDrawn = now; renderLife(true); }
+      }
+      G.lifeT = now;
       if (G.note && !G.note.done) {
         const f = (now - G.note.born) / G.fallMs;
         const h = G.note.el.offsetHeight, line = lineY() - h;
@@ -1357,6 +1403,7 @@
         if (rightIdx >= 0) lanes[rightIdx].classList.add('right');
       }
       setFever();
+      lifeStep(grade);
       renderCombo();
       showJudge(grade);
       renderLiveRank();
@@ -1392,16 +1439,61 @@
     }
     // A banner for combo milestones and a new best pace
     const MILESTONES = new Set([25, 50, 100, 150, 200, 300, 500, 1000]);
-    function milestone(text, tone) {
+    function milestone(text, tone, silent) {
       const m = $('milestone');
       m.className = 'milestone'; void m.offsetWidth;
       m.textContent = text;
       m.className = `milestone show ${tone || ''}`;
-      Audio.milestone();
+      if (!silent) Audio.milestone();
+    }
+    // Life: a miss costs more on harder difficulties, right answers win some back. At zero the run either ends
+    // (classic) or goes on to the end without being recorded, as the player chose
+    const LIFE_LOSS = { EASY: 7, NORMAL: 10, HARD: 12, EXTREME: 15 };
+    const LIFE_GAIN = { PERFECT: 5, GREAT: 4, GOOD: 3 };
+    // Life lost over one card's whole fall time. It never exceeds what a GOOD wins back, so answering every card
+    // right, even at the last moment, always lasts to the end; faster answers build life up, misses cost a lot
+    const LIFE_DRAIN = { EASY: 2, NORMAL: 2.5, HARD: 2.8, EXTREME: 3 };
+    function lifeStep(grade) {
+      if (G.failed) return;
+      G.life = grade === 'MISS' ? G.life - LIFE_LOSS[G.diff] : Math.min(100, G.life + LIFE_GAIN[grade]);
+      if (G.life <= 0) lifeOut();
+      renderLife();
+    }
+    function lifeOut() {
+      if (G.failed) return;
+      G.life = 0; G.failed = true;
+      milestone(T.failed, 'break', true); Audio.drop();
+      if (prefs.life === 'stop') { const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) finish(false); }, 600); }
+    }
+    function renderLife(drain) {
+      const el = $('lifebar'), fill = $('lifefill'), trail = $('lifetrail'), k = `scaleX(${G.life / 100})`;
+      const prev = G.lifeShown == null ? G.life : G.lifeShown, now = performance.now();
+      if (drain) {
+        // The slow drain glides; the white trail of a recent miss is left to finish draining first
+        fill.style.transitionDuration = '0.2s, 0.4s, 0.4s';
+        fill.style.transform = k;
+        if (now - (G.missAt || 0) > 1000) { trail.style.transition = 'transform 0.2s linear'; trail.style.transform = k; }
+      } else if (G.life < prev) {
+        G.missAt = now;
+        // A miss: the bar drops fast, the white trail waits a moment, then drains to meet it
+        fill.style.transitionDuration = '0.15s, 0.4s, 0.4s';
+        trail.style.transition = 'transform 0.6s cubic-bezier(.3,0,.2,1) 0.35s';
+      } else {
+        // A right answer: the bar fills smoothly and glows for a moment
+        fill.style.transitionDuration = G.lifeShown == null ? '0s, 0s, 0s' : '';
+        trail.style.transition = 'none';
+        if (G.life > prev) { el.classList.remove('gain'); void el.offsetWidth; el.classList.add('gain'); }
+      }
+      if (!drain) { fill.style.transform = k; trail.style.transform = k; }
+      G.lifeShown = G.life;
+      el.classList.toggle('mid', G.life < 50); el.classList.toggle('low', G.life < 25); el.classList.toggle('failed', G.failed);
+      el.setAttribute('aria-label', T.life); el.setAttribute('aria-valuenow', String(Math.round(G.life)));
+      $('lifetag').textContent = G.failed ? `${T.failed} · ${T.notRecorded}` : T.life;
+      $('lifetag').classList.toggle('on', G.failed);
     }
     function renderLiveRank() {
       if (!G.total) return;
-      const r = rankOf(Math.round(G.points / G.total), G.counts.MISS === 0);
+      const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total), G.counts.MISS === 0);
       const el = $('liverank');
       el.className = `live-rank r-${r}`;
       el.innerHTML = `<small>RANK</small>${r}`;
@@ -1471,12 +1563,16 @@
         setTimeout(() => s.remove(), 650);
       });
     }
+    // Ranks from accuracy: SSS (full combo, 95%+), SS 95%+, S 90%+, A 80%+, B 70%+, C 60%+, D below;
+    // F is only for a run whose life ran out
     function rankOf(acc, fc) {
       if (fc && acc >= 95) return 'SSS';
+      if (acc >= 95) return 'SS';
       if (acc >= 90) return 'S';
       if (acc >= 80) return 'A';
-      if (acc >= 60) return 'B';
-      return 'F';
+      if (acc >= 70) return 'B';
+      if (acc >= 60) return 'C';
+      return 'D';
     }
     function finish(stopped) {
       if (!G || G.over) return;
@@ -1486,9 +1582,9 @@
       Music.stop();
       const acc = G.total ? Math.round(G.points / G.total) : 0;
       const fc = G.total > 0 && G.counts.MISS === 0;
-      const rank = rankOf(acc, fc);
-      // Records count finished runs only (an all-cards run stopped early doesn't)
-      const counted = !stopped && G.total > 0 && (G.t.kind !== 'mine' || (G.mode === 'time' && G.allBoxes));
+      const failed = G.failed, rank = failed ? 'F' : rankOf(acc, fc);
+      // Records count finished runs only (an all-cards run stopped early doesn't), and never a run whose life ran out
+      const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (G.mode === 'time' && G.allBoxes));
       const recMode = G.song ? songMode(G.song) : G.mode;
       const prev = getBest(G.t, G.diff, recMode);
       if (G.mode === 'time') while (G.curve.length < 12) G.curve.push(G.score);
@@ -1498,13 +1594,13 @@
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
         <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
-        ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
+        ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
         <div class="result-score" id="rscore" data-to="${G.score}">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
         ${isNew ? '<span class="newrec">NEW RECORD!</span>' : ''}
         ${counted && prev ? `<p class="vs-best ${G.score >= prev.score ? 'up' : 'down'}">${esc(T.vsBest(G.score - prev.score))} · BEST ${Math.max(prev.score, G.score).toLocaleString()}</p>` : !counted && prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${prev.rank}</p>` : ''}
         <div class="breakdown">${['PERFECT', 'GREAT', 'GOOD', 'MISS'].map(g => `<div class="bd-row ${g}"><span>${g}</span><i style="--w:${G.total ? Math.round((G.counts[g] / G.total) * 100) : 0}%"></i><b>${G.counts[g]}</b></div>`).join('')}</div>
-        ${stopped ? `<p class="result-note">${esc(T.stoppedAt(G.deck.done, G.deck.total))}</p>` : ''}
+        ${stopped ? `<p class="result-note">${esc(T.stoppedAt(G.deck.done, G.deck.total))}</p>` : failed ? `<p class="result-note">${esc(T.failedNote)}</p>` : ''}
         <div class="stats">
           <div class="stat"><b>${G.maxCombo}</b><span>${esc(T.maxCombo)}</span></div>
           <div class="stat"><b>${acc}%</b><span>${esc(T.accuracy)}</span></div>
@@ -1576,6 +1672,8 @@
       if (tab) { view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
+      const lf = e.target.closest('[data-life]');
+      if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderLobby(); Audio.tick(true); return; }
       const th = e.target.closest('[data-theme-pick]');
       if (th && !th.disabled) { prefs.theme = th.dataset.themePick; store.set(PREFS_KEY, prefs); applyTheme(); renderThemes(); Audio.hit(5); return; }
       const bx = e.target.closest('[data-box]');

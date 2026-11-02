@@ -89,6 +89,16 @@ packs always differ), and the difficulty adds layers to the same song (EASY spar
 drum fill every 4 bars, EXTREME sixteenth hats, busier arpeggio and a crash every 8 bars). Judging, scoring, the miss
 sound and the kick on every beat are the same in every theme; levels were balanced by rendering offline (music within
 about 3 dB, hits within about 1.5 dB).
+Themes show a collection count (e.g. 3/6), each chip names its music style and colours, and the hint says a theme
+changes the colours, music and hit sound together.
+Ranks: SSS (full combo, 95%+), SS 95%+, S 90%+, A 80%+, B 70%+, C 60%+, D below; F only when life runs out. Stored
+records are re-ranked from their accuracy on load, so old records follow the same scale.
+Life (common rhythm-game practice): a gauge in green, orange and red with a danger line at 25%; misses drop it fast
+with a white trail that drains after, right answers refill it smoothly (PERFECT 5, GREAT 4, GOOD 3). It drains while a
+card falls (EASY 2 … EXTREME 3 per full fall, never more than a GOOD wins back), so answering every card right, even
+at the last moment, always lasts; a miss costs 7/10/12/15 by difficulty. When life runs out the player chooses
+"keep playing" (default: the run goes on but is not recorded) or "end the run" (classic game over). A run where
+life never ran out is recorded as usual.
 Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
 
