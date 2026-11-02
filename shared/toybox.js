@@ -710,7 +710,7 @@
             fc: !!(o.fc || r.fc), date: r.score > o.score ? r.date : o.date
           };
           // The 5-second score curve of the better run (the arcade's ghost pace)
-          const curve = r.score > o.score ? r.curve : o.curve;
+          const curve = !o || r.score > o.score ? r.curve : o.curve;
           if (Array.isArray(curve)) local[k].curve = curve;
         });
         localStorage.setItem(ARCADE_BEST, JSON.stringify(local));
