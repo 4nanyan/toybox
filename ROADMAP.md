@@ -83,6 +83,12 @@ difficulty, and each chip says how it was won or what is left (word counts
 could leave some players unable to unlock anything): sunset for an S rank, aurora for a 100 combo, gold for SSS, ocean for clearing every stage of a pack
 with 3+ stages (difficulties may be mixed), volt for finishing a run on every difficulty. Themes are meant to be
 reachable by anyone; harder goals belong in a later achievements list. Bright themes use dark button text (WCAG AA).
+Music and hit sounds are synthesized (no audio files): the theme picks the style (neon synthwave, sunset city pop,
+aurora ambient, ocean chill, volt electro, gold disco), the pack picks the key and one of two chord loops (neighbouring
+packs always differ), and the difficulty adds layers to the same song (EASY sparse, NORMAL full, HARD bass fills and a
+drum fill every 4 bars, EXTREME sixteenth hats, busier arpeggio and a crash every 8 bars). Judging, scoring, the miss
+sound and the kick on every beat are the same in every theme; levels were balanced by rendering offline (music within
+about 3 dB, hits within about 1.5 dB).
 Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
 
