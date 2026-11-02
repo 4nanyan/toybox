@@ -1016,9 +1016,25 @@
   // The review follows each part's mastered list: items mastered elsewhere (or before the review existed)
   // join it gradually, and items no longer mastered (a reset part) leave it. So any app that saves
   // { mastered } under a catalog storageKey takes part without extra code.
+  // The old English and French sentence steps were taken down (2026-11-02); the new courses use different cards,
+  // so their saved progress, review items and arcade records are deleted rather than kept unused
+  const OLD_SENT = /^(en|fr)-(a1|a2|b1|b2|idioms|writing)-[a-z]+-\d{1,2}-v1$/;
+  function dropOldSentences() {
+    try {
+      Object.keys(localStorage).filter(k => OLD_SENT.test(k)).forEach(k => localStorage.removeItem(k));
+      const best = JSON.parse(localStorage.getItem(ARCADE_BEST) || 'null');
+      if (best && typeof best === 'object') {
+        const old = Object.keys(best).filter(k => /^(en|fr)-(a1|a2|b1|b2|idioms|writing)\||^mine-(english|french)\|/.test(k));
+        if (old.length) { old.forEach(k => delete best[k]); localStorage.setItem(ARCADE_BEST, JSON.stringify(best)); }
+      }
+    } catch (e) {}
+    const R = window.ToyboxReview;
+    if (R) { const stale = R.ids().filter(id => OLD_SENT.test(id.slice(0, id.indexOf('|')))); if (stale.length) R.remove(stale); }
+  }
   function seedReview() {
     const R = window.ToyboxReview;
     if (!R) return;
+    dropOldSentences();
     const parts = reviewParts();
     const want = new Set(parts.flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
     R.seed([...want]);
