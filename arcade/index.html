@@ -271,7 +271,10 @@
     .themes-title { font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: var(--text-2); margin-right: 4px; }
     .theme-chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: var(--bg-2); color: var(--text-2); font-weight: 800; font-size: 13px; box-shadow: inset 0 0 0 1.5px var(--line); }
     .theme-chip i { width: 14px; height: 14px; border-radius: 50%; }
-    .theme-chip small { font-size: 10px; opacity: 0.8; font-variant-numeric: tabular-nums; }
+    .theme-text { display: grid; text-align: left; line-height: 1.2; }
+    .theme-chip small { font-size: 11px; font-weight: 700; opacity: 0.85; font-variant-numeric: tabular-nums; }
+    .theme-chip:not(:disabled) small { color: #8be36b; }
+    .theme-chip.t-neon small { color: var(--text-2); }
     .theme-chip[aria-pressed="true"] { color: var(--text); box-shadow: inset 0 0 0 2px var(--cyan); }
     .theme-chip:disabled { opacity: 0.45; cursor: default; }
     .t-neon i { background: linear-gradient(135deg, #7c5cff, #ff4fa3); } .t-sunset i { background: linear-gradient(135deg, #ff7a45, #ffcf5c); }
@@ -370,7 +373,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.2"></script>
+  <script src="i18n.js?v=2026-11-02.3"></script>
   <script src="../shared/review.js?v=2026-11-02.3"></script>
   <script>
   (() => {
@@ -468,7 +471,8 @@
       const f = feats();
       $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)}</span>${THEMES.map(([id, open, need]) => {
         const isOpen = open(f), on = (document.body.dataset.theme || 'neon') === id;
-        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i>${esc(T.themeNames[id])}${isOpen ? '' : `<small>🔒 ${esc(need(f))}</small>`}</button>`;
+        // Every chip says how it is won: done (✓) or still to do (🔒)
+        return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i><span class="theme-text"><span>${esc(T.themeNames[id])}</span><small>${isOpen ? (id === 'neon' ? '' : '✓ ') + esc(T.themeDone[id]) : '🔒 ' + esc(need(f))}</small></span></button>`;
       }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span>`;
     }
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
