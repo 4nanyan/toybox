@@ -411,7 +411,7 @@
         },
         {
           id: 'hsk6', href: 'chinese/hsk6/',
-          parts: makeParts('chinese/study/', 'zh-hsk6', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49], grammar: [30], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk6', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49], grammar: [30, 37], talk: [30, 30] }),
           name: { en: 'HSK 6', fr: 'HSK 6', 'zh-Hans': 'HSK 6级', ja: 'HSK 6級', ko: 'HSK 6급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },

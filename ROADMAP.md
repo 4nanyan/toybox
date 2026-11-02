@@ -16,7 +16,7 @@ and what to build next, so any new session can continue without the earlier conv
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
 | `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45), 2 conversation parts (60 exchanges) |
 | `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges) |
-| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 1 grammar part (30), 2 conversation parts (60 exchanges) |
+| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
 | `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
@@ -358,9 +358,9 @@ them to `OVR` in `build_level.py` and check the output (done for HSK 5 and 6).
 
 Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
 
-1. **Grammar to the official count.** HSK 3.0 lists about 424 grammar points for levels 1-6, cumulative
+1. **Grammar to the official count (done).** HSK 3.0 lists about 424 grammar points for levels 1-6, cumulative
    48 / 129 / 210 / 286 / 357 / 424 (per level 48, 81, 81, 76, 71, 67; secondary sources, they differ by a
-   few). Done: HSK 1 (48), HSK 2 (81), HSK 3 (83), HSK 4 (76), HSK 5 (71). Next: HSK 6 (+37). New patterns go at the end of
+   few). Done for HSK 1-6: 48, 81, 83, 76, 71, 67 (426 in all). New patterns go at the end of
    `hsk<N>-grammar.txt` after a `=== part` line (cards are saved by position, g1, g2, …), using only words of
    that level or lower; a pattern whose answer would show in the sentence (看看) can't be a blank card.
 2. **An example sentence for every word** (about 5,200), shown in the list and asked as a cloze.

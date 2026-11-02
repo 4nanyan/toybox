@@ -62,7 +62,7 @@ OVR={'有时间':'yǒu shíjiān','天下雨':'tiān xiàyǔ','再说一遍':'z�
      '未免':'wèimiǎn','有待':'yǒudài','免得':'miǎnde','乃至':'nǎizhì','迄今':'qìjīn','不得已':'bùdéyǐ',
      # Conversation lines: measure word + 人 (not the word 个人), numbers, weekdays, names, reduplication
      '几个人':'jǐ gè rén','两个人':'liǎng gè rén','四个人':'sì gè rén','三个人':'sān gè rén','一个人':'yí gè rén',
-     '越来越':'yuè lái yuè','买不起':'mǎi bu qǐ','改天':'gǎitiān','淋湿':'línshī','打球':'dǎ qiú','十一':'shíyī','三十一':'sānshíyī','二十一':'èrshíyī','星期一':'xīngqīyī','星期二':'xīngqī\'èr','星期三':'xīngqīsān',
+     '越来越':'yuè lái yuè','买不起':'mǎi bu qǐ','想不起来':'xiǎng bu qǐlái','改天':'gǎitiān','淋湿':'línshī','打球':'dǎ qiú','十一':'shíyī','三十一':'sānshíyī','二十一':'èrshíyī','星期一':'xīngqīyī','星期二':'xīngqī\'èr','星期三':'xīngqīsān',
      '星期四':'xīngqīsì','星期五':'xīngqīwǔ','星期六':'xīngqīliù','小白':'Xiǎobái','王老师':'Wáng lǎoshī',
      '王先生':'Wáng xiānsheng','看看':'kànkan','后边':'hòubian','前边':'qiánbian','火车站':'huǒchēzhàn',
      '点儿':'diǎnr','听不见':'tīng bu jiàn','有时候':'yǒushíhou','画画':'huàhuà','等等我':'děngdeng wǒ',
