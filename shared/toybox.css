@@ -870,3 +870,4 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .pill.go, :root:not([data-theme="light"]) .review-how summary { color: var(--c); filter: brightness(1.35); }
 }
+.review-dist-empty { font-size: 13px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
