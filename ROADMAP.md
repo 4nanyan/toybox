@@ -414,6 +414,8 @@ outlines of this one sentence are used, no font file ships), to match the wordma
 Music (cafe music on home, course, level and study pages; the arcade's own music) is on by default and starts
 on the first tap or key press, since browsers allow no sound before one; turning it off is remembered
 (`toybox-cafe-music`, the arcade's prefs).
+Study apps share one mastered moment: when a card is just mastered, the Next button reads "✓ Mastered! →" (soft
+green, `.mastered-next`, `masteredNext` text) in Hiragana, Hangul, Chinese and sentences; otherwise it is plain Next.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
 the first row of the settings panel, each button showing its localized label.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
