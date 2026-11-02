@@ -50,8 +50,19 @@
     .soon-msg { margin: 4px 0; font-size: 15px; line-height: 1.6; color: var(--text); }
     /* Drawn logos: the toybox wordmark (top bar, back to home) and a neon ARCADE in the theme's colours */
     .lobby .arcade-logo { margin: 14px 0 8px; line-height: 0; }
-    .arcade-logo svg { display: block; height: clamp(40px, 10vw, 64px); width: auto; overflow: visible; filter: drop-shadow(0 0 14px rgba(var(--neon-rgb), 0.45)); }
-    .calm .arcade-logo svg { filter: none; }
+    /* Neon sign: white core, theme gradient, a hot-coloured drop behind, speed lines and sparkles; the glow beats
+       with the pack's tempo (a slow swell, never a flash), and calm mode or reduced motion keeps it still */
+    .arcade-logo svg { display: block; height: clamp(48px, 12vw, 76px); width: auto; overflow: visible;
+      filter: drop-shadow(0 0 8px rgba(var(--neon-rgb), 0.55)) drop-shadow(0 0 24px rgba(var(--neon-rgb), 0.3));
+      animation: logoBeat var(--beat, 0.6s) ease-in-out infinite alternate; }
+    @keyframes logoBeat { to { filter: drop-shadow(0 0 12px rgba(var(--neon-rgb), 0.85)) drop-shadow(0 0 38px rgba(var(--neon-rgb), 0.5)); } }
+    .arc-spark { transform-box: fill-box; transform-origin: center; animation: twinkle 1.8s ease-in-out infinite; }
+    .arc-spark2 { animation-delay: 0.7s; }
+    @keyframes twinkle { 50% { opacity: 0.15; transform: scale(0.5) rotate(45deg); } }
+    .arc-speed { animation: speed 1.2s ease-in-out infinite; }
+    @keyframes speed { 50% { transform: translateX(-4px); opacity: 0.6; } }
+    .calm .arcade-logo svg, .calm .arc-spark, .calm .arc-speed { animation: none; }
+    @media (prefers-reduced-motion: reduce) { .arcade-logo svg, .arc-spark, .arc-speed { animation: none; } }
     .home .wordmark { display: block; height: 28px; width: auto; color: var(--text); }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .tagline { color: var(--text-2); margin: 0 0 18px; }
@@ -367,16 +378,27 @@
   </header>
 
   <main class="lobby" id="lobby">
-    <h1 class="arcade-logo"><svg viewBox="0 0 372 92" role="img" aria-label="Arcade"><title>Arcade</title>
-      <defs><linearGradient id="arc-grad" x1="0" y1="0" x2="372" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color: var(--cyan)"/><stop offset="0.5" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient></defs>
-      <g transform="translate(16 0) skewX(-12)" fill="none" stroke="url(#arc-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M8 80L30 10L52 80"/><path d="M18 56H42"/>
-        <path d="M68 80V10H88Q106 10 106 28Q106 46 88 46H68"/><path d="M88 46L108 80"/>
-        <path d="M174 22Q164 10 148 10Q124 10 124 45Q124 80 148 80Q164 80 174 68"/>
-        <path d="M188 80L210 10L232 80"/><path d="M198 56H222"/>
-        <path d="M250 10V80H266Q300 80 300 45Q300 10 266 10Z"/>
-        <path d="M358 10H318V80H358"/><path d="M318 45H350"/>
-      </g></svg></h1>
+    <h1 class="arcade-logo"><svg viewBox="-34 -14 430 124" role="img" aria-label="Arcade"><title>Arcade</title>
+      <defs>
+        <linearGradient id="arc-grad" x1="0" y1="0" x2="372" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color: var(--cyan)"/><stop offset="0.5" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient>
+        <g id="arc-l" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 80L30 10L52 80"/><path d="M18 56H42"/>
+          <path d="M68 80V10H88Q106 10 106 28Q106 46 88 46H68"/><path d="M88 46L108 80"/>
+          <path d="M174 22Q164 10 148 10Q124 10 124 45Q124 80 148 80Q164 80 174 68"/>
+          <path d="M188 80L210 10L232 80"/><path d="M198 56H222"/>
+          <path d="M250 10V80H266Q300 80 300 45Q300 10 266 10Z"/>
+          <path d="M358 10H318V80H358"/><path d="M318 45H350"/>
+        </g>
+      </defs>
+      <g class="arc-speed" stroke="url(#arc-grad)" stroke-width="6" stroke-linecap="round"><path d="M-30 28H-8"/><path d="M-22 46H-6"/><path d="M-32 64H-10"/></g>
+      <g transform="translate(16 0) skewX(-12)">
+        <use href="#arc-l" transform="translate(7 8)" stroke-width="15" style="stroke: var(--hot)" opacity="0.55"/>
+        <use href="#arc-l" stroke-width="15" stroke="url(#arc-grad)"/>
+        <use href="#arc-l" stroke-width="4" stroke="#fff" opacity="0.8"/>
+      </g>
+      <path class="arc-spark" d="M382 -8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff"/>
+      <path class="arc-spark arc-spark2" d="M360 -12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/>
+    </svg></h1>
     <p class="tagline" id="tagline"></p>
     <div class="lang-tabs" role="tablist" id="tabs"></div>
     <div class="wheel-wrap">
