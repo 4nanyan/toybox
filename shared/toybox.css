@@ -609,6 +609,7 @@ a.step-row:hover .chevron { color: var(--text); }
 }
 
 .step.soon .step-desc { color: var(--text-3); }
+.step-plan { margin-top: 2px; font-size: 13px; color: var(--text-3); }
 
 .step-pct {
   flex: none;
