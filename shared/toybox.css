@@ -615,7 +615,7 @@ a.step-row:hover .chevron { color: var(--text); }
 }
 
 .step.soon .step-desc { color: var(--text-3); }
-.step-plan { margin-top: 2px; font-size: 13px; color: var(--text-3); }
+.step-plan { margin-top: 2px; font-size: 13px; color: var(--text-3); word-break: keep-all; overflow-wrap: anywhere; }
 
 .step-pct {
   flex: none;
@@ -838,7 +838,7 @@ main > .review-card + .hero-row { margin-top: 14px; }
 .review-ahead a { color: var(--c); text-decoration: underline; text-underline-offset: 3px; }
 .review-how { margin-top: 8px; padding: 0 4px; font-size: 13px; color: var(--text-2); }
 .review-how summary { cursor: pointer; font-weight: 700; color: var(--c, var(--text)); }
-.review-how ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; word-break: keep-all; overflow-wrap: anywhere; }
+.review-how ul { margin: 8px 0 16px; padding-left: 18px; display: grid; gap: 6px; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
 .split-side .review-how { margin-top: -6px; }
 
 /* ---------- Readability for every age: 13 px minimum for labels, 44 px touch targets (WCAG 2.5.5) ---------- */
