@@ -68,6 +68,14 @@ Each pack's 60-second and all-cards buttons show the best run at the chosen diff
 difficulty; resetting a study part does not touch them). The review-box pack saves only the boxes turned off,
 so a box that fills up later is played by default.
 
+**Arcade feel.** 60-second runs race a ghost: the best run's 5-second score curve (saved with the record; an even
+pace for older records) shows ahead/behind under the time bar, and passing the best shows NEW BEST PACE. A live
+rank (from accuracy so far) sits left of the stage; combo milestones (25, 50, 100, …) get a banner and a fanfare.
+The result screen counts the score up, stamps the rank with a sound, shows the PERFECT/GREAT/GOOD/MISS breakdown,
+the difference to the best and confetti for a new record. Themes (neon, sunset, aurora, gold) unlock at 20, 100
+and 300 words in review box 3 or higher, across languages. Calm mode and reduced-motion turn the motion off;
+nothing flashes more than three times a second (WCAG 2.3.1).
+
 **Adding review to a new app or language:** (1) the app saves `{ mastered: [...] }` under a
 `storageKey` listed in `shared/toybox.js` (already required); the home and course pages then keep the
 review in step with that list by themselves (new items join, items no longer mastered leave) and include

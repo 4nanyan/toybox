@@ -25,6 +25,8 @@ window.ARCADE_I18N = {
       qMeaning: 'Meaning?', qWord: 'Which word?', qGap: 'Fill the gap', qTone: 'Which tone?', qReading: 'Reading?', qChar: 'Which character?',
       loading: 'Loading…', loadFailed: 'Could not load this track. Check the connection and try again.',
       study: 'Study mode', prev: 'Previous track', next: 'Next track', answer: 'Answer',
+      ahead: 'ahead', behind: 'behind', newPace: 'NEW BEST PACE!', comboCall: n => `${n} COMBO!`, vsBest: d => (d >= 0 ? `+${d.toLocaleString()} over your best` : `${(-d).toLocaleString()} short of your best`), cards: 'Cards',
+      theme: 'Theme', themeNames: { neon: 'Neon', sunset: 'Sunset', aurora: 'Aurora', gold: 'Gold' }, unlockAt: n => `unlocks at ${n} words in box 3+`, themeHint: 'Themes unlock as words settle in your review boxes (box 3 and up).',
       mine: 'My review boxes', mineSub: 'only what you have learned', boxes: 'Boxes', allBoxes: 'All', grad: 'Graduated',
       mineEmpty: 'Nothing learned yet in this language. Master a few words in study mode and they show up here.',
       mineNote: 'Records count 60-second runs with all boxes. Playing here does not move words between review boxes.', stopped: 'STOPPED'
@@ -45,6 +47,8 @@ window.ARCADE_I18N = {
       qMeaning: 'Quel sens ?', qWord: 'Quel mot ?', qGap: 'Complétez', qTone: 'Quel ton ?', qReading: 'Quelle lecture ?', qChar: 'Quel caractère ?',
       loading: 'Chargement…', loadFailed: 'Impossible de charger cette piste. Vérifiez la connexion et réessayez.',
       study: 'Mode étude', prev: 'Piste précédente', next: 'Piste suivante', answer: 'Réponse',
+      ahead: 'd\'avance', behind: 'de retard', newPace: 'NOUVEAU RECORD EN VUE !', comboCall: n => `${n} COMBO !`, vsBest: d => (d >= 0 ? `+${d.toLocaleString('fr')} sur votre record` : `${(-d).toLocaleString('fr')} de moins que votre record`), cards: 'Cartes',
+      theme: 'Thème', themeNames: { neon: 'Néon', sunset: 'Coucher de soleil', aurora: 'Aurore', gold: 'Or' }, unlockAt: n => `débloqué à ${n} mots en boîte 3+`, themeHint: 'Les thèmes se débloquent quand les mots s\'installent dans vos boîtes (boîte 3 et plus).',
       mine: 'Mes boîtes de révision', mineSub: 'seulement ce que vous avez appris', boxes: 'Boîtes', allBoxes: 'Toutes', grad: 'Acquis',
       mineEmpty: 'Rien d\'appris dans cette langue pour l\'instant. Maîtrisez quelques mots en mode étude et ils apparaîtront ici.',
       mineNote: 'Les records comptent les parties de 60 secondes avec toutes les boîtes. Jouer ici ne change pas les boîtes de révision.', stopped: 'ARRÊTÉ'
@@ -65,6 +69,8 @@ window.ARCADE_I18N = {
       qMeaning: '什么意思？', qWord: '哪个词？', qGap: '填空', qTone: '哪个声调？', qReading: '怎么读？', qChar: '哪个字？',
       loading: '加载中…', loadFailed: '无法加载这首曲目，请检查网络后重试。',
       study: '学习模式', prev: '上一首', next: '下一首', answer: '答案',
+      ahead: '领先', behind: '落后', newPace: '有望破纪录！', comboCall: n => `${n} 连击！`, vsBest: d => (d >= 0 ? `比最佳多 ${d.toLocaleString()}` : `比最佳少 ${(-d).toLocaleString()}`), cards: '卡片',
+      theme: '主题', themeNames: { neon: '霓虹', sunset: '日落', aurora: '极光', gold: '黄金' }, unlockAt: n => `盒子 3 以上达 ${n} 个词解锁`, themeHint: '单词在复习盒里稳定下来（盒子 3 以上）后，就会解锁主题。',
       mine: '我的复习盒', mineSub: '只有已经学会的内容', boxes: '盒子', allBoxes: '全部', grad: '已毕业',
       mineEmpty: '这门语言还没有学会的内容。在学习模式里掌握几个词，就会出现在这里。',
       mineNote: '只有选择全部盒子的 60 秒模式会记录成绩。在这里玩不会改变复习盒子。', stopped: '已中止'
@@ -85,6 +91,8 @@ window.ARCADE_I18N = {
       qMeaning: '意味は？', qWord: 'どの語？', qGap: '空欄を埋めよう', qTone: 'どの声調？', qReading: '読みは？', qChar: 'どの文字？',
       loading: '読み込み中…', loadFailed: 'トラックを読み込めませんでした。接続を確認してもう一度お試しください。',
       study: '学習モード', prev: '前のトラック', next: '次のトラック', answer: '答え',
+      ahead: 'リード', behind: 'ビハインド', newPace: '自己ベスト更新ペース！', comboCall: n => `${n} COMBO!`, vsBest: d => (d >= 0 ? `ベストより +${d.toLocaleString()}` : `ベストまであと ${(-d).toLocaleString()}`), cards: 'カード',
+      theme: 'テーマ', themeNames: { neon: 'ネオン', sunset: 'サンセット', aurora: 'オーロラ', gold: 'ゴールド' }, unlockAt: n => `箱3以上の語が${n}個で解放`, themeHint: '単語が復習の箱（箱3以上）に定着すると、テーマが解放されます。',
       mine: '私の復習ボックス', mineSub: '覚えたものだけ', boxes: '箱', allBoxes: 'すべて', grad: '卒業',
       mineEmpty: 'この言語で覚えたものはまだありません。学習モードでいくつか覚えると、ここに出てきます。',
       mineNote: '記録は、すべての箱を選んだ60秒モードだけです。ここで遊んでも復習の箱は変わりません。', stopped: '中断'
@@ -105,6 +113,8 @@ window.ARCADE_I18N = {
       qMeaning: '무슨 뜻?', qWord: '어떤 단어?', qGap: '빈칸 채우기', qTone: '몇 성?', qReading: '어떻게 읽을까?', qChar: '어떤 글자?',
       loading: '불러오는 중…', loadFailed: '트랙을 불러오지 못했어요. 연결을 확인하고 다시 시도하세요.',
       study: '학습 모드', prev: '이전 트랙', next: '다음 트랙', answer: '정답',
+      ahead: '앞섬', behind: '뒤처짐', newPace: '최고 기록 페이스!', comboCall: n => `${n} COMBO!`, vsBest: d => (d >= 0 ? `최고 기록보다 +${d.toLocaleString()}` : `최고 기록까지 ${(-d).toLocaleString()}`), cards: '카드',
+      theme: '테마', themeNames: { neon: '네온', sunset: '선셋', aurora: '오로라', gold: '골드' }, unlockAt: n => `상자 3 이상 단어 ${n}개에서 열림`, themeHint: '단어가 복습 상자 3 이상에 자리 잡으면 테마가 하나씩 열려요.',
       mine: '내 복습 상자', mineSub: '외운 것만', boxes: '상자', allBoxes: '전체', grad: '졸업',
       mineEmpty: '이 언어에서 아직 외운 게 없어요. 학습 모드에서 몇 개 외우면 여기에 나와요.',
       mineNote: '기록은 상자 전체를 고른 60초 모드에서만 남아요. 여기서 플레이해도 복습 상자는 바뀌지 않아요.', stopped: '중단'
