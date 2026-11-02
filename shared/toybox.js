@@ -685,6 +685,7 @@
 
   const ICON_GLOBE = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c1.8 1.7 2.6 3.8 2.6 6.2S9.8 12.5 8 14.2C6.2 12.5 5.4 10.4 5.4 8S6.2 3.5 8 1.8z"/></svg>';
   const ICON_CHEVRON = '<svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>';
+  const ICON_MOON = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 9.6A5.6 5.6 0 0 1 6.4 2.8a5.6 5.6 0 1 0 6.8 6.8z"/></svg>';
   const ICON_BACK = '<svg class="back" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>';
   const ICON_CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.5"/></svg>';
   const ICON_ARROW = '<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
@@ -975,6 +976,7 @@
       <header class="top">
         ${back}
         <span class="top-tools">
+        ${window.ToyboxTheme ? `<button type="button" class="cafe-btn theme-btn" data-theme-toggle aria-pressed="${ToyboxTheme.current() === 'dark'}" aria-label="Dark mode">${ICON_MOON}</button>` : ''}
         <button type="button" class="cafe-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button>
         <label class="lang">
           ${ICON_GLOBE}
@@ -1404,6 +1406,7 @@
     const app = document.getElementById('app');
     setTimeout(() => { if (window.ToyboxCafe) ToyboxCafe.sync(); });
     app.innerHTML = page === 'level' ? renderLevel() : page === 'course' ? renderCourse() : renderHome();
+    app.querySelectorAll('[data-theme-toggle]').forEach(b => ToyboxTheme.sync(b));
     app.querySelector('#lang').addEventListener('change', e => {
       lang = e.target.value;
       try {
@@ -1502,7 +1505,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-02.3`;
+    rv.src = `${root}shared/review.js?v=2026-11-02.5`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();

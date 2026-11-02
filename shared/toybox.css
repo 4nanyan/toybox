@@ -22,7 +22,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:where(:not([data-theme="light"])) {
     /* Warm espresso, kept apart from the arcade's neon dark */
     --bg: #16120e;
     --surface: #221c17;
@@ -41,6 +41,25 @@
     --shadow-press: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 1px 0 var(--bevel);
     --shadow-2: 0 18px 36px -18px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.3);
   }
+}
+:root:where([data-theme="dark"]) {
+  /* Warm espresso, kept apart from the arcade's neon dark */
+  --bg: #16120e;
+  --surface: #221c17;
+  --surface-2: #2d251f;
+  --text: #f1e9df;
+  --text-2: #b3a797;
+  --text-3: #a3968a;
+  --line: #372d26;
+  --line-strong: #4c4037;
+  --edge: rgba(255, 255, 255, 0.06);
+  --hi: rgba(255, 255, 255, 0.08);
+  --bevel: rgba(0, 0, 0, 0.55);
+  --good: #4cc98c;
+  --bad: #ff6b5e;
+  --shadow-1: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 3px 0 var(--bevel), 0 6px 14px -8px rgba(0, 0, 0, 0.6);
+  --shadow-press: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 1px 0 var(--bevel);
+  --shadow-2: 0 18px 36px -18px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -710,12 +729,18 @@ a.step-row:hover .chevron { color: var(--text); }
   --shadow-press: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:where(:not([data-theme="light"])) {
     --stone: #2a231d;
     --shadow-1: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 16px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     --shadow-2: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 2px 4px rgba(0, 0, 0, 0.35), 0 14px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     --shadow-press: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 1px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
   }
+}
+:root:where([data-theme="dark"]) {
+  --stone: #2a231d;
+  --shadow-1: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 16px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-2: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 2px 4px rgba(0, 0, 0, 0.35), 0 14px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-press: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 1px 1px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
 /* Typography: tighter headlines, tabular numbers */
@@ -754,7 +779,8 @@ a.step-row:hover .chevron { color: var(--text); }
 
 /* Language tiles: warm stone, a hairline, and the glyph set in a serif (Mincho / Song / Myeongjo) */
 .tile { background: var(--stone); color: var(--text); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
-@media (prefers-color-scheme: dark) { .tile { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.06); } }
+@media (prefers-color-scheme: dark) { :where(:root:not([data-theme="light"])) .tile { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.06); } }
+:where(:root[data-theme="dark"]) .tile { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.06); }
 .tile.glyph-ja, .tile.glyph-zh, .tile.glyph-ko, .tile.glyph-latin, .banner-glyph { font-family: var(--ff-serif); font-weight: 500; letter-spacing: 0; }
 .course-card:hover { box-shadow: var(--shadow-2); }
 
@@ -895,8 +921,9 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .pill.go, .review-how summary { color: var(--c-deep, var(--c)); }
 .jump-chip[aria-current="true"], .next-part-go { background: var(--c-deep, var(--c)); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .pill.go, :root:not([data-theme="light"]) .review-how summary { color: var(--c); filter: brightness(1.35); }
+  :root:where(:not([data-theme="light"])) .pill.go, :root:where(:not([data-theme="light"])) .review-how summary { color: var(--c); filter: brightness(1.35); }
 }
+:root:where([data-theme="dark"]) .pill.go, :root:where([data-theme="dark"]) .review-how summary { color: var(--c); filter: brightness(1.35); }
 .review-dist-empty { font-size: 13px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 
 /* First visit: how Toybox works in three steps */

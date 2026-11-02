@@ -188,6 +188,11 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Right answers move on by themselves (after the word or sentence is spoken); a wrong answer waits
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
+- Light or dark: the system setting decides until the learner picks one; a moon button on the home and course
+  pages and a "Dark mode" switch in each study app's settings save `toybox-theme` (`light` / `dark`) on the device
+  for every page. `shared/theme.js` loads in `<head>` so the choice shows without a flash; dark styles are written
+  once under `@media (prefers-color-scheme: dark)` for `:root:not([data-theme="light"])` and once for
+  `:root[data-theme="dark"]` (both through `:where()`, so specificity stays the same). The arcade stays neon dark.
 - Home, course pages and study apps play lo-fi cafe music (`shared/cafe.js`, loaded by `toybox.js` on the
   home and course pages: Web Audio, 75 BPM Fmaj7-Em7-Dm7-Cmaj7, record
   noise; steady level, no ducking, and its own audio path so effects never push it down; off until

@@ -185,7 +185,7 @@
     const wrap = document.createElement('div');
     wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', m.title);
     wrap.style.cssText = 'position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,0.35);';
-    const dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+    const dark = window.ToyboxTheme ? ToyboxTheme.current() === 'dark' : window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
     wrap.innerHTML = `<div style="width:min(520px,100%);margin:0 0 env(safe-area-inset-bottom);padding:22px 20px 18px;border-radius:22px 22px 0 0;background:${dark ? '#221c17' : '#fffdf9'};color:${dark ? '#f1e9df' : '#1d1b18'};box-shadow:0 -10px 30px rgba(0,0,0,0.2);font-family:inherit">
       <strong style="display:block;font-size:18px;margin-bottom:10px">${m.title}</strong>
       <ul style="margin:0 0 16px;padding-left:20px;display:grid;gap:8px;font-size:15px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere">${lines.map(x => `<li>${x}</li>`).join('')}</ul>

@@ -7,6 +7,7 @@
   <meta name="description" content="Learn hiragana with a clean chart and a quick quiz.">
   <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <script src="../shared/theme.js?v=2026-11-02.1"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hiragana Studio">
   <meta property="og:description" content="Learn hiragana with a clean chart and a quick quiz.">
@@ -53,7 +54,7 @@
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     }
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:where(:not([data-theme="light"])) {
         --bg: #151412;
         --bg-rgb: 21, 20, 18;
         --surface: #1e1d1a;
@@ -76,6 +77,29 @@
         --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
         --shadow-2: 0 14px 34px -12px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.3);
       }
+    }
+    :root:where([data-theme="dark"]) {
+      --bg: #151412;
+      --bg-rgb: 21, 20, 18;
+      --surface: #1e1d1a;
+      --surface-2: #262420;
+      --surface-3: #312e29;
+      --text: #efebe4;
+      --text-2: #aaa499;
+      --text-3: #a3968a;
+      --line: #2e2b27;
+      --line-strong: #403c36;
+      --accent: #f0654a;
+      --accent-soft: #3a1f19;
+      --accent-text: #ff8c74;
+      --on-accent: #1a0f0c;
+      --good: #4cc98c;
+      --good-soft: #15291f;
+      --bad: #ff6b5e;
+      --bad-soft: #351816;
+      --guide: rgba(240, 101, 74, 0.28);
+      --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+      --shadow-2: 0 14px 34px -12px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.3);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -1325,7 +1349,7 @@
   <div class="sheet-backdrop" id="backdrop"></div>
 
   <script src="i18n.js?v=2026-11-02.2"></script>
-  <script src="../shared/review.js?v=2026-11-02.4"></script>
+  <script src="../shared/review.js?v=2026-11-02.5"></script>
   <script>
     const HIRAGANA_DATA = [
       // Vowels & K / S
