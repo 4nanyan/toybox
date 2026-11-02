@@ -376,7 +376,7 @@ The template for each course, in this order:
 6. **Everyday and screen** (`<lang>-spoken`): spoken expressions, forms of address, topic packs for dramas
    and films; no short-lived internet slang.
 7. **At work** (`<lang>-work`): emails, meetings, phone calls.
-Overall progress (home cards and course banner): "N% overall · M of T steps ready". Each step weighs the same;
+Overall progress (home cards and course banner): "N% overall" (the segments show which steps are open). Each step weighs the same;
 a step's score is the mastered share of its live parts times the share of the step that is live (live kinds
 against live plus `soon`), so parts still to come count as not done. Home cards also show one segment per step,
 filled by that score; a course with nothing open says "Coming soon".

@@ -15,7 +15,7 @@
       tagline: 'Small things to play with and use.',
       learn: 'Learn a language',
       ready: (r, t) => `${r} of ${t} steps ready`,
-      overall: (p, r, t) => `${p}% overall · ${r} of ${t} steps ready`,
+      overall: p => `${p}% overall`,
       readyShort: (r, t) => `${r}/${t} steps`,
       items: n => `${n} items`,
       mastered: (d, t) => `${d}/${t} mastered`,
@@ -72,7 +72,7 @@
       tagline: 'De petites choses pour jouer et s\'en servir.',
       learn: 'Apprendre une langue',
       ready: (r, t) => `${r} étape${r > 1 ? 's' : ''} sur ${t} disponible${r > 1 ? 's' : ''}`,
-      overall: (p, r, t) => `${p} % au total · ${r} étape${r > 1 ? 's' : ''} sur ${t} disponible${r > 1 ? 's' : ''}`,
+      overall: p => `${p} % au total`,
       readyShort: (r, t) => `${r}/${t} étapes`,
       items: n => `${n} éléments`,
       mastered: (d, t) => `${d}/${t} maîtrisés`,
@@ -129,7 +129,7 @@
       tagline: '好玩又好用的小东西。',
       learn: '学语言',
       ready: (r, t) => `${t} 个阶段中已开放 ${r} 个`,
-      overall: (p, r, t) => `总进度 ${p}% · ${t} 个阶段中已开放 ${r} 个`,
+      overall: p => `总进度 ${p}%`,
       readyShort: (r, t) => `${r}/${t} 个阶段`,
       items: n => `${n} 项`,
       mastered: (d, t) => `已掌握 ${d}/${t}`,
@@ -186,7 +186,7 @@
       tagline: '遊んだり使ったりできる小さなもの。',
       learn: '言語を学ぶ',
       ready: (r, t) => `${t}ステップ中 ${r}つ公開中`,
-      overall: (p, r, t) => `全体 ${p}% · ${t}ステップ中 ${r}つ公開中`,
+      overall: p => `全体 ${p}%`,
       readyShort: (r, t) => `${r}/${t}ステップ`,
       items: n => `${n}項目`,
       mastered: (d, t) => `${d}/${t} 覚えた`,
@@ -243,7 +243,7 @@
       tagline: '가지고 놀고 쓰는 작은 것들.',
       learn: '언어 배우기',
       ready: (r, t) => `${t}단계 중 ${r}단계 공개`,
-      overall: (p, r, t) => `전체 ${p}% · ${t}단계 중 ${r}단계 공개`,
+      overall: p => `전체 ${p}%`,
       readyShort: (r, t) => `${r}/${t}단계`,
       items: n => `${n}개`,
       mastered: (d, t) => `${d}/${t} 외움`,
@@ -1187,7 +1187,7 @@
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${st.live.length ? T.overall(overallPct(c), st.live.length, c.steps.length) : T.soon}</span></span>
+                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${st.live.length ? T.overall(overallPct(c)) : T.soon}</span></span>
                 </span>
               </a>`;
           }).join('')}
@@ -1286,7 +1286,7 @@
           <p>${pick(course.goal)}</p>
           <div class="banner-progress">
             <span class="meter"><span class="meter-fill" style="width:${overallPct(course)}%"></span></span>
-            <span>${T.overall(overallPct(course), st.live.length, course.steps.length)}</span>
+            <span>${T.overall(overallPct(course))}</span>
           </div>
           <a class="arcade-mini" href="${root}arcade/#${course.id}">▶ ${T.arcadeCourse}</a>
         </section>
