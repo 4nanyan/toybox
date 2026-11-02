@@ -48,8 +48,12 @@
     .lobby { max-width: 960px; margin: 0 auto; padding: 0 16px 32px; }
     .soon-tag { padding: 2px 10px; border-radius: 99px; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; color: var(--cyan); box-shadow: inset 0 0 0 1.5px var(--cyan); }
     .soon-msg { margin: 4px 0; font-size: 15px; line-height: 1.6; color: var(--text); }
-    .lobby h1 { font-size: clamp(34px, 9vw, 64px); line-height: 1; margin: 12px 0 6px; letter-spacing: -0.03em; font-weight: 900; font-style: italic;
-      background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    /* Drawn logos: the toybox wordmark (top bar, back to home) and a neon ARCADE in the theme's colours */
+    .lobby .arcade-logo { margin: 14px 0 8px; line-height: 0; }
+    .arcade-logo svg { display: block; height: clamp(40px, 10vw, 64px); width: auto; overflow: visible; filter: drop-shadow(0 0 14px rgba(var(--neon-rgb), 0.45)); }
+    .calm .arcade-logo svg { filter: none; }
+    .home .wordmark { display: block; height: 28px; width: auto; color: var(--text); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .tagline { color: var(--text-2); margin: 0 0 18px; }
     .lang-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; scrollbar-width: none; }
     .lang-tabs::-webkit-scrollbar { display: none; }
@@ -354,7 +358,7 @@
 </head>
 <body>
   <header class="top">
-    <a class="home" href="../" id="home"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg><span>Toybox</span></a>
+    <a class="home" href="../" id="home"><svg class="wordmark" viewBox="0 0 352 132" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/><path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/><path d="M170 10V92"/><circle cx="198" cy="66" r="19"/><path d="M300 42L342 92"/><path d="M342 42L300 92"/></g><circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/></svg><span class="sr-only">Toybox</span></a>
     <span class="spacer"></span>
     <button type="button" class="pill-btn" id="music-btn" aria-pressed="false"></button>
     <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true"></button>
@@ -363,7 +367,16 @@
   </header>
 
   <main class="lobby" id="lobby">
-    <h1>ARCADE</h1>
+    <h1 class="arcade-logo"><svg viewBox="0 0 372 92" role="img" aria-label="Arcade"><title>Arcade</title>
+      <defs><linearGradient id="arc-grad" x1="0" y1="0" x2="372" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color: var(--cyan)"/><stop offset="0.5" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient></defs>
+      <g transform="translate(16 0) skewX(-12)" fill="none" stroke="url(#arc-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 80L30 10L52 80"/><path d="M18 56H42"/>
+        <path d="M68 80V10H88Q106 10 106 28Q106 46 88 46H68"/><path d="M88 46L108 80"/>
+        <path d="M174 22Q164 10 148 10Q124 10 124 45Q124 80 148 80Q164 80 174 68"/>
+        <path d="M188 80L210 10L232 80"/><path d="M198 56H222"/>
+        <path d="M250 10V80H266Q300 80 300 45Q300 10 266 10Z"/>
+        <path d="M358 10H318V80H358"/><path d="M318 45H350"/>
+      </g></svg></h1>
     <p class="tagline" id="tagline"></p>
     <div class="lang-tabs" role="tablist" id="tabs"></div>
     <div class="wheel-wrap">
@@ -1114,7 +1127,7 @@
       document.documentElement.lang = lang;
       document.body.classList.toggle('calm', prefs.calm);
       $('tagline').textContent = T.tagline;
-      $('home').querySelector('span').textContent = T.home;
+      $('home').querySelector('.sr-only').textContent = T.home;
       $('music-btn').innerHTML = `<span aria-hidden="true">♫</span><span class="txt">${esc(T.music)}</span>`;
       $('music-btn').setAttribute('aria-label', T.music);
       $('music-btn').title = T.music;
