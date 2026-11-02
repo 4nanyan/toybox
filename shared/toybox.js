@@ -318,6 +318,9 @@
 
   // Language of each course glyph, so serif fonts are matched per script
   const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr' };
+  // Languages under the home title, by their own names: Latin script first (alphabetical), then other scripts
+  const ENDONYM = { english: 'English', french: 'Français', chinese: '中文', japanese: '日本語', korean: '한국어' };
+  const LANG_ORDER = ['english', 'french', 'chinese', 'japanese', 'korean'];
 
   const COURSES = [
     {
@@ -1156,8 +1159,9 @@
       ${topBar()}
       <main>
         <section class="hero">
-          <h1>Toybox</h1>
+          <h1 class="wordmark" aria-label="Toybox"><span aria-hidden="true">t<i class="wm-o wm-o1"></i>yb<i class="wm-o wm-o2"></i>x</span></h1>
           <p class="tagline">${T.tagline}</p>
+          <p class="hero-langs">${COURSES.slice().sort((x, y) => LANG_ORDER.indexOf(x.id) - LANG_ORDER.indexOf(y.id)).map(c => `<span lang="${GLYPH_LANG[c.id]}">${ENDONYM[c.id]}</span>`).join('')}</p>
         </section>
         ${iosCard()}
         ${introCard()}
