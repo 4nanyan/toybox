@@ -1231,7 +1231,7 @@
   // The same lo-fi cafe music as the study apps (one shared on/off setting); the arcade has its own
   if (!window.ToyboxCafe) {
     const sc = document.createElement('script');
-    sc.src = `${root}shared/cafe.js?v=2026-10-31.8`;
+    sc.src = `${root}shared/cafe.js?v=2026-11-02.1`;
     document.head.appendChild(sc);
   }
   // Coming back with the browser's back button can show a cached page; refresh the progress
