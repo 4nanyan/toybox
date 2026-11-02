@@ -360,8 +360,10 @@ Every language gets the same depth as Chinese. Steps not built yet are listed in
 an `href`, so course pages show them as "Coming soon" and count them in "N of M steps live".
 
 The template for each course, in this order:
-1. **Script and sounds**: Hiragana, Katakana (Japanese); Pinyin (Chinese); Hangul, Batchim (Korean);
-   sounds and spelling where useful (English, French).
+1. **Script and sounds**, one step per course with parts, like Pinyin: Japanese "Hiragana and katakana"
+   (`japanese/kana/`: hiragana live; voiced sounds and combinations, katakana and its voiced sounds coming),
+   Korean "Hangul" (`korean/hangul/`: letters and syllables live; batchim coming), English and French "Sounds and
+   spelling". The Hiragana and Hangul apps keep their storage keys, so progress stays.
 2. **One step per exam level**, each with words (about 50 per part), grammar to the official count,
    situational conversation (2 parts of 30), and an example sentence for every word.
    - Chinese: HSK 1-6 live; HSK 7-9 coming soon.
@@ -376,7 +378,7 @@ The template for each course, in this order:
 6. **Everyday and screen** (`<lang>-spoken`): spoken expressions, forms of address, topic packs for dramas
    and films; no short-lived internet slang.
 7. **At work** (`<lang>-work`): emails, meetings, phone calls.
-Overall progress (home cards and course banner): "N% overall" (the segments show which steps are open). Each step weighs the same;
+Overall progress (home cards and course banner): "N% overall" (home cards say "Start" until something is learned) (the segments show which steps are open). Each step weighs the same;
 a step's score is the mastered share of its live parts times the share of the step that is live (live kinds
 against live plus `soon`), so parts still to come count as not done. Home cards also show one segment per step,
 filled by that score; a course with nothing open says "Coming soon".

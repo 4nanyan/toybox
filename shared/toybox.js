@@ -37,7 +37,7 @@
       arcadeCourse: 'Play in the arcade',
       start: 'Start',
       allSteps: 'All steps',
-      kinds: { talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions' },
+      kinds: { talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', jamo: 'Letters and syllables', batchim: 'Batchim (final consonants)' },
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
@@ -94,7 +94,7 @@
       arcadeCourse: 'Jouer dans l\'arcade',
       start: 'Commencer',
       allSteps: 'Toutes les étapes',
-      kinds: { talk: 'Conversation', words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses', examples: 'Phrases d’exemple', typing: 'Saisie au clavier', reading: 'Lecture et écoute', kanji: 'Kanji', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', meetings: 'Réunions', calls: 'Appels téléphoniques', fourchar: 'Expressions en quatre caractères', alphabet: 'L’alphabet', sounds: 'Les sons', spelling: 'L’orthographe', phrasal: 'Verbes à particule', idiomatic: 'Expressions idiomatiques' },
+      kinds: { talk: 'Conversation', words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses', examples: 'Phrases d’exemple', typing: 'Saisie au clavier', reading: 'Lecture et écoute', kanji: 'Kanji', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', meetings: 'Réunions', calls: 'Appels téléphoniques', fourchar: 'Expressions en quatre caractères', alphabet: 'L’alphabet', sounds: 'Les sons', spelling: 'L’orthographe', phrasal: 'Verbes à particule', idiomatic: 'Expressions idiomatiques', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', jamo: 'Lettres et syllabes', batchim: 'Batchim (consonnes finales)' },
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
@@ -151,7 +151,7 @@
       arcadeCourse: '去街机玩',
       start: '开始',
       allSteps: '全部阶段',
-      kinds: { talk: '情景会话', words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结', examples: '例句', typing: '打字练习', reading: '阅读与听力', kanji: '日语汉字', expressions: '口语表达', address: '称呼', screen: '影视剧词汇', meetings: '会议', calls: '电话', fourchar: '四字成语', alphabet: '字母', sounds: '发音', spelling: '拼写', phrasal: '短语动词', idiomatic: '惯用语' },
+      kinds: { talk: '情景会话', words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结', examples: '例句', typing: '打字练习', reading: '阅读与听力', kanji: '日语汉字', expressions: '口语表达', address: '称呼', screen: '影视剧词汇', meetings: '会议', calls: '电话', fourchar: '四字成语', alphabet: '字母', sounds: '发音', spelling: '拼写', phrasal: '短语动词', idiomatic: '惯用语', hiragana: '平假名', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', jamo: '字母和音节', batchim: '收音' },
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
@@ -208,7 +208,7 @@
       arcadeCourse: 'アーケードで遊ぶ',
       start: '始める',
       allSteps: 'すべてのステップ',
-      kinds: { talk: '場面別会話', words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約', examples: '例文', typing: 'タイピング練習', reading: '読解と聴解', kanji: '漢字', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', meetings: '会議', calls: '電話', fourchar: '四字熟語', alphabet: 'アルファベット', sounds: '音', spelling: 'つづり', phrasal: '句動詞', idiomatic: '慣用句' },
+      kinds: { talk: '場面別会話', words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約', examples: '例文', typing: 'タイピング練習', reading: '読解と聴解', kanji: '漢字', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', meetings: '会議', calls: '電話', fourchar: '四字熟語', alphabet: 'アルファベット', sounds: '音', spelling: 'つづり', phrasal: '句動詞', idiomatic: '慣用句', hiragana: 'ひらがな', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', jamo: '字母と音節', batchim: 'パッチム' },
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
@@ -265,7 +265,7 @@
       arcadeCourse: '아케이드에서 플레이',
       start: '시작하기',
       allSteps: '전체 단계',
-      kinds: { talk: '상황 회화', words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약', examples: '예문', typing: '타이핑 연습', reading: '읽기와 듣기', kanji: '한자', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', meetings: '회의', calls: '전화', fourchar: '사자성어', alphabet: '알파벳', sounds: '소리', spelling: '철자', phrasal: '구동사', idiomatic: '관용 표현' },
+      kinds: { talk: '상황 회화', words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약', examples: '예문', typing: '타이핑 연습', reading: '읽기와 듣기', kanji: '한자', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', meetings: '회의', calls: '전화', fourchar: '사자성어', alphabet: '알파벳', sounds: '소리', spelling: '철자', phrasal: '구동사', idiomatic: '관용 표현', hiragana: '히라가나', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', jamo: '자모와 음절', batchim: '받침' },
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
@@ -324,24 +324,11 @@
       goal: { en: 'From the first kana to the art of the unsaid', fr: 'Du premier kana à l’art du non-dit', 'zh-Hans': '从第一个假名，到言外之意的艺术', ja: 'はじめの一文字から、行間を読む日本語へ', ko: '첫 가나에서, 말하지 않아도 통하는 일본어까지' },
       steps: [
         {
-          id: 'hiragana', href: 'hiragana/', storageKey: 'hiragana-studio-v1', total: 55,
-          name: { en: 'Hiragana', fr: 'Hiragana', 'zh-Hans': '平假名', ja: 'ひらがな', ko: '히라가나' },
-          desc: { en: 'The basic Japanese script', fr: 'L\'écriture japonaise de base', 'zh-Hans': '日语的基本文字', ja: '日本語の基本の文字', ko: '일본어의 기본 문자' }
-        },
-        {
-          id: 'hiragana-2',
-          name: { en: 'Hiragana 2', fr: 'Hiragana 2', 'zh-Hans': '平假名 2', ja: 'ひらがな 2', ko: '히라가나 2' },
-          desc: { en: 'Voiced sounds and combinations', fr: 'Sons voisés et combinaisons', 'zh-Hans': '浊音和拗音', ja: '濁音・半濁音と拗音', ko: '탁음과 요음' }
-        },
-        {
-          id: 'katakana',
-          name: { en: 'Katakana', fr: 'Katakana', 'zh-Hans': '片假名', ja: 'カタカナ', ko: '가타카나' },
-          desc: { en: 'The script for foreign words', fr: 'L\'écriture des mots étrangers', 'zh-Hans': '用于外来词的文字', ja: '外来語に使う文字', ko: '외래어에 쓰는 문자' }
-        },
-        {
-          id: 'katakana-2',
-          name: { en: 'Katakana 2', fr: 'Katakana 2', 'zh-Hans': '片假名 2', ja: 'カタカナ 2', ko: '가타카나 2' },
-          desc: { en: 'Voiced sounds and combinations', fr: 'Sons voisés et combinaisons', 'zh-Hans': '浊音和拗音', ja: '濁音・半濁音と拗音', ko: '탁음과 요음' }
+          id: 'kana', href: 'japanese/kana/',
+          parts: [{ kind: 'hiragana', n: 1, total: 55, storageKey: 'hiragana-studio-v1', href: 'hiragana/' }],
+          soon: ['hiraganaPlus', 'katakana', 'katakanaPlus'],
+          name: { en: 'Hiragana and katakana', fr: 'Hiragana et katakana', 'zh-Hans': '平假名和片假名', ja: 'ひらがな・カタカナ', ko: '히라가나와 가타카나' },
+          desc: { en: 'The two kana scripts and their sounds', fr: 'Les deux syllabaires et leurs sons', 'zh-Hans': '两套假名及其发音', ja: '二つのかなとその音', ko: '두 가지 가나와 그 소리' }
         },
         {
           id: 'jlpt-n5',
@@ -484,14 +471,11 @@
       goal: { en: 'An alphabet for a morning, a language for a lifetime', fr: 'Un alphabet en une matinée, une langue pour la vie', 'zh-Hans': '一个上午学会的字母，一生相伴的语言', ja: '半日で覚える文字、一生付き合える言葉', ko: '한나절에 익히는 글자, 평생 함께할 언어' },
       steps: [
         {
-          id: 'hangul', href: 'hangul/', storageKey: 'hangul-studio-v1', total: 54,
+          id: 'hangul', href: 'korean/hangul/',
+          parts: [{ kind: 'jamo', n: 1, total: 54, storageKey: 'hangul-studio-v1', href: 'hangul/' }],
+          soon: ['batchim'],
           name: { en: 'Hangul', fr: 'Hangul', 'zh-Hans': '韩文字母', ja: 'ハングル', ko: '한글' },
-          desc: { en: 'All 40 letters and first syllables', fr: 'Les 40 lettres et les premières syllabes', 'zh-Hans': '全部 40 个字母和基础音节', ja: '全40文字と基本の音節', ko: '자모 40개와 기본 음절' }
-        },
-        {
-          id: 'batchim',
-          name: { en: 'Batchim', fr: 'Batchim', 'zh-Hans': '收音', ja: 'パッチム', ko: '받침' },
-          desc: { en: 'Consonants at the end of a syllable', fr: 'Les consonnes en fin de syllabe', 'zh-Hans': '音节末尾的辅音', ja: '音節の終わりの子音', ko: '음절의 끝소리' }
+          desc: { en: 'Every letter, the syllables they build and final consonants', fr: 'Toutes les lettres, les syllabes et les consonnes finales', 'zh-Hans': '全部字母、音节和收音', ja: 'すべての字母、音節、パッチム', ko: '모든 자모, 음절, 받침' }
         },
         {
           id: 'topik1',
@@ -1187,7 +1171,7 @@
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
                   <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${st.live.length ? T.overall(overallPct(c)) : T.soon}</span></span>
+                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${!st.live.length ? T.soon : overallPct(c) ? T.overall(overallPct(c)) : `${T.start} →`}</span></span>
                 </span>
               </a>`;
           }).join('')}
