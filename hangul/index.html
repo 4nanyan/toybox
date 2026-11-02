@@ -883,9 +883,10 @@
     }
     /* The "mastered" badge and the Next button stack, centred, instead of sitting side by side */
     .feedback-slot > .next-only { flex-basis: 100%; justify-content: center; margin-top: 0; }
-    .badge-next { border: 0; font: inherit; font-size: 15px; font-weight: 700; min-height: 48px; padding: 10px 20px; cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--good); }
-    .badge-next svg { width: 16px; height: 16px; }
-    .badge-next:hover { filter: brightness(0.97); }
+    /* The mastered Next button, the same in every study app: soft green, a check, the words and an arrow */
+    .mastered-next { justify-self: center; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+      background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
+    .mastered-next svg { width: 16px; height: 16px; flex: none; }
     a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 
     .feedback {
@@ -1304,7 +1305,7 @@
 
   <div class="sheet-backdrop" id="backdrop"></div>
 
-  <script src="i18n.js?v=2026-11-02.1"></script>
+  <script src="i18n.js?v=2026-11-02.2"></script>
   <script src="../shared/review.js?v=2026-11-02.4"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
@@ -2017,10 +2018,10 @@
             ${study}
           </div>`;
       } else if (qz.justMastered) {
-        // Just mastered: the badge itself is the Next button when auto next is off
+        // Just mastered: the Next button says so when auto next is off (the same in every study app)
         const label = `${ICON_CHECK}${T.masteredBadge(`<span class="char">${q.char}</span>`)}`;
         feedback = qz.isAnswered && isRight && !state.auto
-          ? `<button type="button" class="badge badge-next" data-next>${label} ${ICON_ARROW}</button>`
+          ? `<button type="button" class="mastered-next" data-next>${ICON_CHECK}${T.masteredNext}${ICON_ARROW}</button>`
           : `<span class="badge">${label}</span>`;
       }
       // With auto next off, a right answer waits for Next too
