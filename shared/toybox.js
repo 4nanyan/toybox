@@ -341,27 +341,27 @@
         {
           id: 'jlpt-n5',
           name: { en: 'JLPT N5', fr: 'JLPT N5', 'zh-Hans': 'JLPT N5', ja: 'JLPT N5', ko: 'JLPT N5' },
-          desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },
         {
           id: 'jlpt-n4',
           name: { en: 'JLPT N4', fr: 'JLPT N4', 'zh-Hans': 'JLPT N4', ja: 'JLPT N4', ko: 'JLPT N4' },
-          desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
         },
         {
           id: 'jlpt-n3',
           name: { en: 'JLPT N3', fr: 'JLPT N3', 'zh-Hans': 'JLPT N3', ja: 'JLPT N3', ko: 'JLPT N3' },
-          desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
         },
         {
           id: 'jlpt-n2',
           name: { en: 'JLPT N2', fr: 'JLPT N2', 'zh-Hans': 'JLPT N2', ja: 'JLPT N2', ko: 'JLPT N2' },
-          desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
         },
         {
           id: 'jlpt-n1',
           name: { en: 'JLPT N1', fr: 'JLPT N1', 'zh-Hans': 'JLPT N1', ja: 'JLPT N1', ko: 'JLPT N1' },
-          desc: { en: 'Words, kanji and grammar', fr: 'Vocabulaire, kanji et grammaire', 'zh-Hans': '词汇、汉字和语法', ja: '語彙・漢字・文法', ko: '어휘, 한자, 문법' }
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
           id: 'ja-idioms',
@@ -398,37 +398,37 @@
           id: 'hsk1', href: 'chinese/hsk1/',
           parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], talk: [30, 30] }),
           name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },
         {
           id: 'hsk2', href: 'chinese/hsk2/',
           parts: makeParts('chinese/study/', 'zh-hsk2', { words: [50, 49, 49, 49], grammar: [32, 49], talk: [30, 30] }),
           name: { en: 'HSK 2', fr: 'HSK 2', 'zh-Hans': 'HSK 2级', ja: 'HSK 2級', ko: 'HSK 2급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
         },
         {
           id: 'hsk3', href: 'chinese/hsk3/',
           parts: makeParts('chinese/study/', 'zh-hsk3', { words: [49, 49, 49, 49, 49, 49, 49, 48, 48, 48], grammar: [33, 50], talk: [30, 30] }),
           name: { en: 'HSK 3', fr: 'HSK 3', 'zh-Hans': 'HSK 3级', ja: 'HSK 3級', ko: 'HSK 3급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
         },
         {
           id: 'hsk4', href: 'chinese/hsk4/',
           parts: makeParts('chinese/study/', 'zh-hsk4', { words: [49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 48, 48, 48, 48, 48, 48, 48, 48], grammar: [31, 45], talk: [30, 30] }),
           name: { en: 'HSK 4', fr: 'HSK 4', 'zh-Hans': 'HSK 4级', ja: 'HSK 4級', ko: 'HSK 4급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Intermediate · news, society, formal speech', fr: 'Intermédiaire · actualité, société, registre soutenu', 'zh-Hans': '中级 · 新闻、社会、正式表达', ja: '中級 · ニュース、社会、改まった表現', ko: '중급 · 뉴스, 사회, 격식 있는 표현' }
         },
         {
           id: 'hsk5', href: 'chinese/hsk5/',
           parts: makeParts('chinese/study/', 'zh-hsk5', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49], grammar: [30, 41], talk: [30, 30] }),
           name: { en: 'HSK 5', fr: 'HSK 5', 'zh-Hans': 'HSK 5级', ja: 'HSK 5級', ko: 'HSK 5급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Upper intermediate · debate, abstract topics, long texts', fr: 'Intermédiaire avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '中高级 · 辩论、抽象话题、长文', ja: '中上級 · 議論、抽象的な話題、長文', ko: '중상급 · 토론, 추상적 주제, 긴 글' }
         },
         {
           id: 'hsk6', href: 'chinese/hsk6/',
           parts: makeParts('chinese/study/', 'zh-hsk6', { words: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49], grammar: [30, 37], talk: [30, 30] }),
           name: { en: 'HSK 6', fr: 'HSK 6', 'zh-Hans': 'HSK 6级', ja: 'HSK 6級', ko: 'HSK 6급' },
-          desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
+          desc: { en: 'Upper intermediate · nuance, academic and professional texts, literature', fr: 'Intermédiaire avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '中高级 · 细微差别、学术与专业文章、文学', ja: '中上級 · ニュアンス、学術・専門の文章、文学', ko: '중상급 · 뉘앙스, 학술·전문 글, 문학' }
         },
         {
           id: 'hsk7-9',
@@ -474,32 +474,32 @@
         {
           id: 'topik1',
           name: { en: 'TOPIK 1', fr: 'TOPIK 1', 'zh-Hans': 'TOPIK 1级', ja: 'TOPIK 1級', ko: 'TOPIK 1급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },
         {
           id: 'topik2',
           name: { en: 'TOPIK 2', fr: 'TOPIK 2', 'zh-Hans': 'TOPIK 2级', ja: 'TOPIK 2級', ko: 'TOPIK 2급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
         },
         {
           id: 'topik3',
           name: { en: 'TOPIK 3', fr: 'TOPIK 3', 'zh-Hans': 'TOPIK 3级', ja: 'TOPIK 3級', ko: 'TOPIK 3급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
         },
         {
           id: 'topik4',
           name: { en: 'TOPIK 4', fr: 'TOPIK 4', 'zh-Hans': 'TOPIK 4级', ja: 'TOPIK 4級', ko: 'TOPIK 4급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
         },
         {
           id: 'topik5',
           name: { en: 'TOPIK 5', fr: 'TOPIK 5', 'zh-Hans': 'TOPIK 5级', ja: 'TOPIK 5級', ko: 'TOPIK 5급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
           id: 'topik6',
           name: { en: 'TOPIK 6', fr: 'TOPIK 6', 'zh-Hans': 'TOPIK 6级', ja: 'TOPIK 6級', ko: 'TOPIK 6급' },
-          desc: { en: 'Words and grammar', fr: 'Vocabulaire et grammaire', 'zh-Hans': '词汇和语法', ja: '語彙・文法', ko: '어휘, 문법' }
+          desc: { en: 'Advanced · nuance, academic and professional texts, literature', fr: 'Avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '高级 · 细微差别、学术与专业文章、文学', ja: '上級 · ニュアンス、学術・専門の文章、文学', ko: '고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
         {
           id: 'ko-idioms',
@@ -529,36 +529,36 @@
         {
           id: 'en-a1', href: 'english/a1/',
           parts: makeParts('sentences/', 'en-a1', { meet: [40], daily: [40], out: [40] }),
-          name: { en: 'First steps', fr: 'Premiers pas', 'zh-Hans': '起步', ja: 'はじめの一歩', ko: '첫걸음' },
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
           desc: { en: 'Beginner · greetings, introductions, daily errands', fr: 'Débutant · salutations, présentations, courses du quotidien', 'zh-Hans': '入门 · 问候、自我介绍、日常事务', ja: '入門 · あいさつ、自己紹介、日常の用事', ko: '입문 · 인사, 자기소개, 일상 용무' }
         },
         {
           id: 'en-a2', href: 'english/a2/',
           parts: makeParts('sentences/', 'en-a2', { past: [40], plans: [40], health: [40] }),
-          name: { en: 'Everyday life', fr: 'Au quotidien', 'zh-Hans': '日常生活', ja: '毎日の暮らし', ko: '일상생활' },
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
           desc: { en: 'Elementary · the past, plans, appointments, services', fr: 'Élémentaire · le passé, projets, rendez-vous, services', 'zh-Hans': '初级 · 过去的事、计划、约定、服务', ja: '初級 · 過去のこと、予定、約束、サービス', ko: '초급 · 지난 일, 계획, 약속, 서비스' }
         },
         {
           id: 'en-b1', href: 'english/b1/',
           parts: makeParts('sentences/', 'en-b1', { opinions: [40], work: [40], stories: [40] }),
-          name: { en: 'Sharing your views', fr: 'Dire ce qu\'on pense', 'zh-Hans': '表达想法', ja: '自分の考えを話す', ko: '내 생각 말하기' },
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
           desc: { en: 'Intermediate · opinions, work, experiences', fr: 'Intermédiaire · opinions, travail, expériences', 'zh-Hans': '中级 · 观点、工作、经历', ja: '中級 · 意見、仕事、経験', ko: '중급 · 의견, 일, 경험 이야기' }
         },
         {
           id: 'en-b2', href: 'english/b2/',
           parts: makeParts('sentences/', 'en-b2', { debate: [40], society: [40], tact: [40] }),
-          name: { en: 'Arguing your case', fr: 'Défendre ses idées', 'zh-Hans': '据理力争', ja: '主張を展開する', ko: '내 주장 펼치기' },
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
           desc: { en: 'Upper intermediate · debate, society, polite phrasing', fr: 'Intermédiaire avancé · débats, société, formules polies', 'zh-Hans': '中高级 · 辩论、社会问题、礼貌表达', ja: '中上級 · 議論、社会問題、丁寧な表現', ko: '중상급 · 논쟁, 사회 문제, 정중한 표현' }
         },
         {
           id: 'en-c1',
-          name: { en: 'Advanced (C1)', fr: 'Avancé (C1)', 'zh-Hans': '高级（C1）', ja: '上級（C1）', ko: '고급 (C1)' },
-          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
           id: 'en-c2',
-          name: { en: 'Mastery (C2)', fr: 'Maîtrise (C2)', 'zh-Hans': '精通（C2）', ja: '熟達（C2）', ko: '숙달 (C2)' },
-          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
         {
           id: 'en-idioms', href: 'english/idioms/',
@@ -595,36 +595,36 @@
         {
           id: 'fr-a1', href: 'french/a1/',
           parts: makeParts('sentences/', 'fr-a1', { meet: [40], daily: [40], out: [40] }),
-          name: { en: 'First steps', fr: 'Premiers pas', 'zh-Hans': '起步', ja: 'はじめの一歩', ko: '첫걸음' },
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
           desc: { en: 'Beginner · greetings, introductions, daily errands', fr: 'Débutant · salutations, présentations, courses du quotidien', 'zh-Hans': '入门 · 问候、自我介绍、日常事务', ja: '入門 · あいさつ、自己紹介、日常の用事', ko: '입문 · 인사, 자기소개, 일상 용무' }
         },
         {
           id: 'fr-a2', href: 'french/a2/',
           parts: makeParts('sentences/', 'fr-a2', { past: [40], plans: [40], health: [40] }),
-          name: { en: 'Everyday life', fr: 'Au quotidien', 'zh-Hans': '日常生活', ja: '毎日の暮らし', ko: '일상생활' },
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
           desc: { en: 'Elementary · the past, plans, appointments, services', fr: 'Élémentaire · le passé, projets, rendez-vous, services', 'zh-Hans': '初级 · 过去的事、计划、约定、服务', ja: '初級 · 過去のこと、予定、約束、サービス', ko: '초급 · 지난 일, 계획, 약속, 서비스' }
         },
         {
           id: 'fr-b1', href: 'french/b1/',
           parts: makeParts('sentences/', 'fr-b1', { opinions: [40], work: [40], stories: [40] }),
-          name: { en: 'Sharing your views', fr: 'Dire ce qu\'on pense', 'zh-Hans': '表达想法', ja: '自分の考えを話す', ko: '내 생각 말하기' },
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
           desc: { en: 'Intermediate · opinions, work, experiences', fr: 'Intermédiaire · opinions, travail, expériences', 'zh-Hans': '中级 · 观点、工作、经历', ja: '中級 · 意見、仕事、経験', ko: '중급 · 의견, 일, 경험 이야기' }
         },
         {
           id: 'fr-b2', href: 'french/b2/',
           parts: makeParts('sentences/', 'fr-b2', { debate: [40], society: [40], tact: [40] }),
-          name: { en: 'Arguing your case', fr: 'Défendre ses idées', 'zh-Hans': '据理力争', ja: '主張を展開する', ko: '내 주장 펼치기' },
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
           desc: { en: 'Upper intermediate · debate, society, polite phrasing', fr: 'Intermédiaire avancé · débats, société, formules polies', 'zh-Hans': '中高级 · 辩论、社会问题、礼貌表达', ja: '中上級 · 議論、社会問題、丁寧な表現', ko: '중상급 · 논쟁, 사회 문제, 정중한 표현' }
         },
         {
           id: 'fr-c1',
-          name: { en: 'Advanced (C1)', fr: 'Avancé (C1)', 'zh-Hans': '高级（C1）', ja: '上級（C1）', ko: '고급 (C1)' },
-          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
           id: 'fr-c2',
-          name: { en: 'Mastery (C2)', fr: 'Maîtrise (C2)', 'zh-Hans': '精通（C2）', ja: '熟達（C2）', ko: '숙달 (C2)' },
-          desc: { en: 'Words, grammar and longer texts', fr: 'Vocabulaire, grammaire et textes longs', 'zh-Hans': '词汇、语法和长篇文章', ja: '語彙・文法・長文', ko: '어휘, 문법, 긴 글' }
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
         {
           id: 'fr-idioms', href: 'french/idioms/',
