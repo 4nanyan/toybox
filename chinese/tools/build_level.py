@@ -4,6 +4,8 @@ Usage (from the repo root): python3 chinese/tools/build_level.py <N> <number of 
 Needs: pip install pypinyin (for sentence pinyin of words outside the HSK lists).
 Sources: hsk<N>-words.txt  hanzi|pinyin|en|fr|ja|ko, in the order of chinese/data/hsk<N>.tsv
          hsk<N>-grammar.txt pattern|sentence with ＿|answer|wrong,wrong,wrong|en|fr|ja|ko|note en|note fr|note ja|note ko
+                            "=== part" starts a new part; new patterns go at the end, since saved progress
+                            and the review know grammar cards by position (g1, g2, …)
          hsk<N>-talk.txt    (optional) everyday exchanges, one per line: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko
                             situations first: @id|Chinese|en|fr|ja|ko; "=== part" starts a new part
 It checks the order, field counts and that no answer still shows in its sentence, fixes the
@@ -19,9 +21,15 @@ W=[l.rstrip('\n').split('|') for l in open(SP+f'hsk{n}-words.txt') if l.strip()]
 bad=[w for w in W if len(w)!=6]; assert not bad, bad
 got=[w[0] for w in W]
 assert got==order, [(i,a,b) for i,(a,b) in enumerate(zip(got,order)) if a!=b][:5] or (len(got),len(order))
-G=[l.rstrip('\n').split('|') for l in open(SP+f'hsk{n}-grammar.txt') if l.strip()]
+G=[]; gparts=[0]
+for l in open(SP+f'hsk{n}-grammar.txt'):
+    if not l.strip(): continue
+    if l.startswith('==='): gparts.append(0); continue
+    G.append(l.rstrip('\n').split('|')); gparts[-1]+=1
+gparts=[x for x in gparts if x]
 assert all(len(g)==12 for g in G), [g[0] for g in G if len(g)!=12]
 grow=[[g[0],g[1],g[2],g[3].split(',')]+g[4:] for g in G]
+dup=[g[1] for i,g in enumerate(G) if g[1] in [h[1] for h in G[:i]]]; assert not dup, ('duplicate sentence', dup)
 for g in grow:
     assert g[2] not in g[3] and len(g[3])==3 and g[1].count('＿')==1, g[:4]
     assert g[2] not in g[1].replace('＿',''), ('leak', g[:3])
@@ -93,7 +101,7 @@ OVR={'有时间':'yǒu shíjiān','天下雨':'tiān xiàyǔ','再说一遍':'z�
      '不妨':'bùfáng','坦诚':'tǎnchéng','说说':'shuōshuo','有关心':'yǒu guānxīn','走走':'zǒuzou','补上':'bǔshang',
      '跟不上':'gēn bu shàng','人们':'rénmen','面对面':'miàn duì miàn','不可替代':'bùkě tìdài','跟进':'gēnjìn','远远':'yuǎnyuǎn',
      '禁烟':'jìnyān','推荐信':'tuījiànxìn','收回':'shōuhuí','阶段':'jiēduàn','百分之':'bǎi fēn zhī','租房子':'zū fángzi','条款':'tiáokuǎn','起诉':'qǐsù','知名度':'zhīmíngdù',
-     '三十':'sānshí','四十':'sìshí','五十':'wǔshí','六十':'liùshí','七十':'qīshí','八十':'bāshí','九十':'jiǔshí'}
+     '得早点儿':'děi zǎo diǎnr','听不懂':'tīng bu dǒng','只有':'zhǐyǒu','三十':'sānshí','四十':'sìshí','五十':'wǔshí','六十':'liùshí','七十':'qīshí','八十':'bāshí','九十':'jiǔshí'}
 def cut(t):
     # Fixed phrases first, then the longest match against the HSK word lists, else one character
     i=0
@@ -144,9 +152,11 @@ def tiles(g):
     size = 1 if n <= 6 else -(-n // 5)
     group = lambda cl: [''.join(cl[i:i + size]) for i in range(0, len(cl), size)]
     return [t for cl in b for t in group(cl)] + [g[2]] + [t for cl in a for t in group(cl)]
+# Capital letter at the start of each sentence inside a line (你好！你…: Nǐ hǎo! Nǐ…)
+caps = lambda t: re.sub(r'([.!?] )(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
 gloss={}
 for g in grow:
-    g.append(py_sentence(g[1].replace('＿', g[2])))
+    g.append(caps(py_sentence(g[1].replace('＿', g[2]))))
     g.append(tiles(g))
     for o in [g[2]]+g[3]:
         gloss[o]=gl.get(o) or [py_word(o),'','','','']
@@ -183,8 +193,6 @@ if os.path.exists(tp):
                 if not best: break
                 _, j, i = best; out[j][i:i + 2] = [out[j][i] + out[j][i + 1]]
             return [w for cl in out for w in cl]
-        # Capital letter at the start of each sentence inside a line (你好！你…: Nǐ hǎo! Nǐ…)
-        caps = lambda t: re.sub(r'([.!?] )(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
         talk.append(c + [caps(py_sentence(c[1])), caps(py_sentence(c[2])), line_tiles(c[2])])
     seen = set()
     for t in talk:
@@ -193,7 +201,7 @@ if os.path.exists(tp):
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
 W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
 q,r=divmod(len(W),nparts); sizes=[q+1]*r+[q]*(nparts-r)
-data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':[len(grow)]}}
+data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
 if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts
 with open(f'chinese/hsk{n}/data.js','w') as o:
     o.write(f'// HSK {n} (2025 syllabus): words and grammar patterns. Characters are practiced inside the words.\n'
@@ -215,4 +223,8 @@ a=f"          id: 'hsk{n}',\n"
 if a in s:
     s=s.replace(a,f"          id: 'hsk{n}', href: 'chinese/hsk{n}/',\n          parts: makeParts('chinese/study/', 'zh-hsk{n}', {{ words: {json.dumps(sizes).replace(',', ', ')}, grammar: [{len(grow)}] }}),\n")
     open(p,'w').write(s)
-print(len(W), sizes, len(grow), 'talk', tparts)
+# Keep the catalog's grammar parts in step with the source
+s=open(p).read()
+s2=re.sub(r"(makeParts\('chinese/study/', 'zh-hsk%d', \{[^}]*grammar: )\[[\d, ]*\]" % n, lambda m: m.group(1)+'['+', '.join(map(str, gparts))+']', s)
+if s2!=s: open(p,'w').write(s2)
+print(len(W), sizes, len(grow), gparts, 'talk', tparts)
