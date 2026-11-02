@@ -98,7 +98,8 @@ with a white trail that drains after, right answers refill it smoothly (PERFECT 
 card falls (EASY 2 … EXTREME 3 per full fall, never more than a GOOD wins back), so answering every card right, even
 at the last moment, always lasts; a miss costs 7/10/12/15 by difficulty. When life runs out the player chooses
 "keep playing" (default: the run goes on but is not recorded) or "end the run" (classic game over). A run where
-life never ran out is recorded as usual.
+life never ran out is recorded as usual. The life gauge is the only bar in the HUD; time left (m:ss) or cards done is a small number beside it
+(highlighted in the last 5 seconds).
 Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
 
