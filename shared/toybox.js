@@ -393,7 +393,7 @@
         },
         {
           id: 'hsk3', href: 'chinese/hsk3/',
-          parts: makeParts('chinese/study/', 'zh-hsk3', { words: [49, 49, 49, 49, 49, 49, 49, 48, 48, 48], grammar: [33], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk3', { words: [49, 49, 49, 49, 49, 49, 49, 48, 48, 48], grammar: [33, 50], talk: [30, 30] }),
           name: { en: 'HSK 3', fr: 'HSK 3', 'zh-Hans': 'HSK 3级', ja: 'HSK 3級', ko: 'HSK 3급' },
           desc: { en: 'Words, grammar and conversation', fr: 'Vocabulaire, grammaire et conversation', 'zh-Hans': '词汇、语法和情景会话', ja: '語彙・文法・場面別会話', ko: '어휘, 문법, 상황 회화' }
         },
