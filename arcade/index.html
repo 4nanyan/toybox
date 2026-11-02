@@ -73,6 +73,7 @@
     .lang-tab:hover { transform: translateY(-1px); }
 
     .wheel-wrap { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 8px; }
+    .wheel-wrap > div:first-child { position: relative; }
     @media (min-width: 760px) { .wheel-wrap { grid-template-columns: 1.2fr 1fr; align-items: center; } }
     .wheel { position: relative; height: 380px; overflow: hidden; perspective: 900px; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none;
       mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent); }
@@ -145,6 +146,17 @@
     .study-link { justify-self: center; color: var(--text-2); font-size: 14px; font-weight: 700; }
     .wheel-nav { display: flex; gap: 8px; justify-content: center; }
     .wheel-nav button { width: 44px; height: 44px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
+    /* Random roll: the dice spins, the landed card pops with a glow, and a banner names the stage */
+    #dice.rolling { animation: diceSpin 0.45s linear infinite; box-shadow: 0 0 18px rgba(var(--neon-rgb), 0.6); }
+    @keyframes diceSpin { to { transform: rotate(360deg); } }
+    .track.sel.win { animation: winPop 1s cubic-bezier(.2, 1.4, .4, 1); }
+    @keyframes winPop { 0% { box-shadow: 0 0 0 0 rgba(var(--neon-rgb), 0.9); } 25% { scale: 1.06; box-shadow: 0 0 46px 12px rgba(var(--neon-rgb), 0.75); } 100% { scale: 1; } }
+    .roll-banner { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 6; padding: 12px 22px; border-radius: 999px; white-space: nowrap; pointer-events: none;
+      font-weight: 900; font-size: 18px; letter-spacing: 0.02em; color: #fff; background: linear-gradient(90deg, var(--neon), var(--hot)); box-shadow: 0 0 30px rgba(var(--neon-rgb), 0.7);
+      animation: bannerIn 1.9s ease-out forwards; }
+    @keyframes bannerIn { 0% { opacity: 0; transform: translate(-50%, -50%) scale(0.6); } 15% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); } 25% { transform: translate(-50%, -50%) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60%); } }
+    .calm .track.sel.win, .calm #dice.rolling { animation: none; }
+    @media (prefers-reduced-motion: reduce) { .track.sel.win, #dice.rolling, .roll-banner { animation: none; } }
 
     /* ---------- Game ---------- */
     .game { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr auto; background: radial-gradient(ellipse at 50% 120%, rgba(var(--neon-rgb), 0.25), transparent 60%), var(--bg);
@@ -1337,10 +1349,34 @@
         }
         const fresh = all.filter(x => !x.done), pool = fresh.length ? fresh : all;
         if (!pool.length || COURSES[view.course] !== c) return;
-        const pick = pool[Math.floor(Math.random() * pool.length)];
-        view.track = c.tracks.indexOf(pick.t); view.open = true; view.song = pick.i;
-        Audio.tick(); setHash(); renderLobby();
-      } finally { rolling = false; }
+        const won = pool[Math.floor(Math.random() * pool.length)];
+        const show = x => { view.track = c.tracks.indexOf(x.t); view.open = true; view.song = x.i; renderLobby(); };
+        // Slot-machine roll: the wheel flicks through random stages, fast at first, then slower and slower, and
+        // lands on the pick with a fanfare. Calm mode and reduced motion skip straight to the result
+        if (!prefs.calm) {
+          $('dice').classList.add('rolling');
+          const steps = 20;
+          for (let k = 0; k < steps; k++) {
+            if (COURSES[view.course] !== c || $('lobby').hidden) return;
+            show(all[Math.floor(Math.random() * all.length)]);
+            Audio.tick(k > steps - 6);
+            await new Promise(r => setTimeout(r, 30 + Math.pow(k / steps, 3) * 340));
+          }
+        }
+        if (COURSES[view.course] !== c || $('lobby').hidden) return;
+        show(won); setHash(); Audio.milestone();
+        const sel = $('wheel').querySelector('.track.sel');
+        if (sel) { sel.classList.remove('win'); void sel.offsetWidth; sel.classList.add('win'); }
+        rollBanner(`${pick(won.t.name)} · ${T.stage(won.i + 1)}`);
+      } finally { rolling = false; $('dice').classList.remove('rolling'); }
+    }
+    // The landed stage, announced for a moment over the wheel
+    function rollBanner(text) {
+      const old = document.querySelector('.roll-banner'); if (old) old.remove();
+      const b = document.createElement('div');
+      b.className = 'roll-banner'; b.setAttribute('role', 'status'); b.textContent = `🎲 ${text}`;
+      $('wheel').parentElement.appendChild(b);
+      setTimeout(() => b.remove(), 1900);
     }
     function openPack() {
       const c = COURSES[view.course], t = c.tracks[view.track], songs = t.kind === 'soon' ? null : songsOf(c, t);
