@@ -855,6 +855,7 @@ main > .review-card + .hero-row { margin-top: 14px; }
 .next-part-meta { font-size: 13px; color: var(--text-2); }
 .next-part-go { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--c); color: #fff; }
 .next-part-go svg { width: 18px; height: 18px; }
+.next-step-meter { margin-top: 6px; height: 6px; }
 main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margin-top: 0; }
 .jump { position: sticky; top: 0; z-index: 4; display: flex; gap: 8px; overflow-x: auto; margin: 0 -4px 4px; padding: 10px 4px; background: var(--bg); scrollbar-width: none; }
 .jump::-webkit-scrollbar { display: none; }
