@@ -376,6 +376,9 @@ The template for each course, in this order:
 6. **Everyday and screen** (`<lang>-spoken`): spoken expressions, forms of address, topic packs for dramas
    and films; no short-lived internet slang.
 7. **At work** (`<lang>-work`): emails, meetings, phone calls.
+Each step lists what it will still add in `soon` (kind names from `TEXT[lang].kinds`, e.g. examples, typing,
+reading, kanji); course pages show them under the step and level pages in a "Coming soon" section. When a
+kind goes live, move it from `soon` to `parts`.
 Step names and descriptions share one format: the name is the level (HSK 3, JLPT N3, TOPIK 3, A1-C2),
 the description is "band · topics". Bands follow each scale, roughly lined up with CEFR (estimates, not official
 equivalences): HSK 1 Beginner, 2 Elementary, 3-4 Intermediate, 5-6 Upper intermediate, 7-9 Advanced; JLPT N5
