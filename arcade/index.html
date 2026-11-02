@@ -610,9 +610,8 @@
     let T = I18N.ui[lang];
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
-    // Music always starts off: browsers need a tap before any sound anyway, so a remembered "on"
-    // only showed a button that looked on while nothing played. It stays on for this page once turned on.
-    prefs.music = false;
+    // Music is on by default (it starts on the first tap or key press, since browsers allow no sound before
+    // one); turning it off is remembered
     if (!['time', 'all'].includes(prefs.mode)) prefs.mode = 'time';
     if (!DIFFS[prefs.diff]) prefs.diff = 'NORMAL';
     const bpmOf = t => Math.round(t.bpm * DIFFS[prefs.diff].bpm);

@@ -405,6 +405,9 @@ pages show a back link to their course. The home headline is one English brand l
 ("Small things to play with and use."), like the wordmark; everything else is localized.
 The brand line is drawn as SVG from Nunito ExtraBold outlines (Google Fonts, SIL Open Font Licence; only the
 outlines of this one sentence are used, no font file ships), to match the wordmark's rounded strokes.
+Music (cafe music on home, course, level and study pages; the arcade's own music) is on by default and starts
+on the first tap or key press, since browsers allow no sound before one; turning it off is remembered
+(`toybox-cafe-music`, the arcade's prefs).
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
 the first row of the settings panel, each button showing its localized label.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
