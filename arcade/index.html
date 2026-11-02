@@ -46,6 +46,8 @@
 
     /* ---------- Lobby ---------- */
     .lobby { max-width: 960px; margin: 0 auto; padding: 0 16px 32px; }
+    .soon-tag { padding: 2px 10px; border-radius: 99px; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; color: var(--cyan); box-shadow: inset 0 0 0 1.5px var(--cyan); }
+    .soon-msg { margin: 4px 0; font-size: 15px; line-height: 1.6; color: var(--text); }
     .lobby h1 { font-size: clamp(34px, 9vw, 64px); line-height: 1; margin: 12px 0 6px; letter-spacing: -0.03em; font-weight: 900; font-style: italic;
       background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .tagline { color: var(--text-2); margin: 0 0 18px; }
@@ -400,7 +402,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.8"></script>
+  <script src="i18n.js?v=2026-11-02.9"></script>
   <script src="../shared/review.js?v=2026-11-02.3"></script>
   <script>
   (() => {
@@ -410,7 +412,7 @@
     const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'arcade-prefs';
     // Versions of the data files, kept in step with the study apps that load them
-    const V_SENT = '2026-10-31.3', V_ZH = '2026-11-01.1';
+    const V_SENT = '2026-10-31.3', V_ZH = '2026-11-02.2';
 
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -424,21 +426,22 @@
     // Course tabs use each language's own name: Latin script first (alphabetical), then other scripts in Unicode order
     const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko });
     const COURSES = [
+      // English and French: word packs like the other languages (the sentence packs were too long for the lanes)
       { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
-        { id: 'en-a1', bpm: 95, kind: 'sent', file: 'a1', name: N('First steps', 'Premiers pas', '起步', 'はじめの一歩', '첫걸음') },
-        { id: 'en-a2', bpm: 105, kind: 'sent', file: 'a2', name: N('Everyday life', 'Au quotidien', '日常生活', '毎日の暮らし', '일상생활') },
-        { id: 'en-b1', bpm: 115, kind: 'sent', file: 'b1', name: N('Sharing your views', 'Dire ce qu\'on pense', '表达想法', '自分の考えを話す', '내 생각 말하기') },
-        { id: 'en-b2', bpm: 125, kind: 'sent', file: 'b2', name: N('Arguing your case', 'Défendre ses idées', '据理力争', '主張を展開する', '내 주장 펼치기') },
-        { id: 'en-idioms', bpm: 135, kind: 'sent', file: 'idioms', name: N('Idioms', 'Expressions idiomatiques', '惯用语', '慣用句', '관용 표현') },
-        { id: 'en-writing', bpm: 145, kind: 'sent', file: 'writing', name: N('Writing well', 'Bien écrire', '写好文章', '上手に書く', '글 잘 쓰기') }
+        { id: 'en-a1-words', bpm: 95, kind: 'soon', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'en-a2-words', bpm: 105, kind: 'soon', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'en-b1-words', bpm: 115, kind: 'soon', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'en-b2-words', bpm: 125, kind: 'soon', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'en-c1-words', bpm: 135, kind: 'soon', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'en-c2-words', bpm: 145, kind: 'soon', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'french', name: 'Français', lang: 'fr', study: '../french/', tracks: [
-        { id: 'fr-a1', bpm: 95, kind: 'sent', file: 'a1', name: N('First steps', 'Premiers pas', '起步', 'はじめの一歩', '첫걸음') },
-        { id: 'fr-a2', bpm: 105, kind: 'sent', file: 'a2', name: N('Everyday life', 'Au quotidien', '日常生活', '毎日の暮らし', '일상생활') },
-        { id: 'fr-b1', bpm: 115, kind: 'sent', file: 'b1', name: N('Sharing your views', 'Dire ce qu\'on pense', '表达想法', '自分の考えを話す', '내 생각 말하기') },
-        { id: 'fr-b2', bpm: 125, kind: 'sent', file: 'b2', name: N('Arguing your case', 'Défendre ses idées', '据理力争', '主張を展開する', '내 주장 펼치기') },
-        { id: 'fr-idioms', bpm: 135, kind: 'sent', file: 'idioms', name: N('Idioms', 'Expressions idiomatiques', '惯用语', '慣用句', '관용 표현') },
-        { id: 'fr-writing', bpm: 145, kind: 'sent', file: 'writing', name: N('Writing well', 'Bien écrire', '写好文章', '上手に書く', '글 잘 쓰기') }
+        { id: 'fr-a1-words', bpm: 95, kind: 'soon', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'fr-a2-words', bpm: 105, kind: 'soon', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'fr-b1-words', bpm: 115, kind: 'soon', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'fr-b2-words', bpm: 125, kind: 'soon', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'fr-c1-words', bpm: 135, kind: 'soon', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'fr-c2-words', bpm: 145, kind: 'soon', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'chinese', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
         { id: 'pinyin', bpm: 90, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
@@ -448,25 +451,38 @@
         { id: 'hsk4', bpm: 130, kind: 'zh', file: 'hsk4', name: N('HSK 4', 'HSK 4', 'HSK 4级', 'HSK 4級', 'HSK 4급') },
         { id: 'hsk5', bpm: 140, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
         { id: 'hsk6', bpm: 150, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
+        { id: 'hsk7-9', bpm: 160, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
         { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') }
       ] },
       { id: 'japanese', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
-        { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') }
+        { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
+        { id: 'katakana', bpm: 105, kind: 'soon', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
+        { id: 'jlpt-n5', bpm: 110, kind: 'soon', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
+        { id: 'jlpt-n4', bpm: 120, kind: 'soon', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
+        { id: 'jlpt-n3', bpm: 130, kind: 'soon', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
+        { id: 'jlpt-n2', bpm: 140, kind: 'soon', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
+        { id: 'jlpt-n1', bpm: 150, kind: 'soon', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
       ] },
       { id: 'korean', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
-        { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') }
+        { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') },
+        { id: 'topik1', bpm: 110, kind: 'soon', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
+        { id: 'topik2', bpm: 120, kind: 'soon', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
+        { id: 'topik3', bpm: 130, kind: 'soon', name: N('TOPIK 3', 'TOPIK 3', 'TOPIK 3级', 'TOPIK 3級', 'TOPIK 3급') },
+        { id: 'topik4', bpm: 140, kind: 'soon', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
+        { id: 'topik5', bpm: 150, kind: 'soon', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
+        { id: 'topik6', bpm: 160, kind: 'soon', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
     // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
     // Playing it never moves words between review boxes; the review in the study apps stays separate.
     const MINE_BASE = { english: 'sent', french: 'sent', chinese: 'zh', japanese: 'script', korean: 'script' };
-    COURSES.forEach(c => c.tracks.unshift({ id: `mine-${c.id}`, bpm: 110, kind: 'mine', base: MINE_BASE[c.id], course: c.id,
+    COURSES.filter(c => c.tracks.some(t => t.kind !== 'soon')).forEach(c => c.tracks.unshift({ id: `mine-${c.id}`, bpm: 110, kind: 'mine', base: MINE_BASE[c.id], course: c.id,
       name: N('My review boxes', 'Mes boîtes de révision', '我的复习盒', '私の復習ボックス', '내 복습 상자') }));
-    // Saved parts that can be played here (conversation lines are too long for the lanes)
+    // Saved parts that can be played here. The arcade standard, the same in every language: cards are
+    // characters, words, idioms and short set sayings, never sentences (grammar blanks, conversation lines and
+    // sentence packs stay in the study apps), so every card reads at a glance while it falls
     const MINE_PART = [
-      [/^zh-(hsk[1-6]|chengyu)-(words|grammar|idioms|phrases)-(\d{1,2})-v1$/, 'chinese', 'zh'],
-      [/^en-(a1|a2|b1|b2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/, 'english', 'sent'],
-      [/^fr-(a1|a2|b1|b2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/, 'french', 'sent'],
+      [/^zh-(hsk[1-6]|chengyu)-(words|idioms|phrases)-(\d{1,2})-v1$/, 'chinese', 'zh'],
       [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
       [/^(hangul)-studio-v1$/, 'korean', 'script']
     ];
@@ -1080,7 +1096,8 @@
 
     // ---------- Lobby ----------
     // open: inside a pack, choosing a stage; song: the selected stage (0-based)
-    const view = { course: 0, track: firstTrack(COURSES[0]), open: false, song: 0 };
+    const PLAYABLE = Math.max(0, COURSES.findIndex(c => c.tracks.some(t => t.kind !== 'soon')));
+    const view = { course: PLAYABLE, track: firstTrack(COURSES[PLAYABLE]), open: false, song: 0 };
     function applyHash() {
       const [h, sg] = location.hash.slice(1).split('/');
       COURSES.forEach((c, i) => {
@@ -1138,7 +1155,7 @@
         const sg = songsOf(c, x);
         return card(i, view.track, `
           <span class="track-num">${String(c.tracks[0].kind === 'mine' ? i : i + 1).padStart(2, '0')}</span>
-          <span class="track-text"><span class="track-title">${esc(pick(x.name))}</span><span class="track-sub"><span class="lv">Lv.${lvOf(x)}</span>${x.kind === 'mine' ? esc(T.mineSub) : sg ? esc(T.stages(sg.length)) : esc(c.name)}</span></span>
+          <span class="track-text"><span class="track-title">${esc(pick(x.name))}</span><span class="track-sub"><span class="lv">Lv.${lvOf(x)}</span>${x.kind === 'soon' ? esc(T.soonSub) : x.kind === 'mine' ? esc(T.mineSub) : sg ? esc(T.stages(sg.length)) : esc(c.name)}</span></span>
           ${x.kind !== 'mine' && sg && clearedOf(x, sg) ? `<span class="track-clear">${clearedOf(x, sg)}/${sg.length}</span>` : ''}
           <span class="bpm">${bpmOf(x)}<small>BPM</small></span>`);
       }).join('');
@@ -1172,6 +1189,16 @@
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
       $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
+      if (t.kind === 'soon') {
+        $('wheel').innerHTML = wheelHtml(c);
+        $('detail').innerHTML = `
+        <span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span>
+        <h2 class="detail-title">${esc(pick(t.name))}</h2>
+        <div class="detail-meta"><span class="lv">Lv.${lvOf(t)}</span><span class="soon-tag">${esc(T.soonTag)}</span></div>
+        <p class="soon-msg">${esc(T.soonMsg)}</p>
+        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+        return;
+      }
       if (!showSongs && t.kind === 'mine') {
         $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = mineDetail(c, t, songs);
@@ -1235,7 +1262,7 @@
       renderLobby();
     }
     function openPack() {
-      const c = COURSES[view.course], t = c.tracks[view.track], songs = songsOf(c, t);
+      const c = COURSES[view.course], t = c.tracks[view.track], songs = t.kind === 'soon' ? null : songsOf(c, t);
       if (!songs) return;
       // Start at the first stage without a record at this difficulty
       const first = songs.findIndex(sg => !getBest(t, prefs.diff, songMode(sg)));
@@ -1248,6 +1275,7 @@
     let G = null;
     // mode: 'song' (the selected stage, to the end), 'time' (60 s from the whole pack), 'all' (the whole pack)
     async function start(mode) {
+      if (COURSES[view.course].tracks[view.track].kind === 'soon') return;
       Audio.init();
       mode = mode || (G && G.mode) || 'song';
       const c = COURSES[view.course], t = c.tracks[view.track];

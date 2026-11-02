@@ -405,7 +405,12 @@
           const after = `<span class="after-target" lang="${tl}">${esc(it.text)}</span><span>${esc(tr(it))}</span>`;
           const r = Math.random(), withChunk = others.filter(x => x.chunk && x.chunk !== it.chunk);
           if (it.chunk && withChunk.length >= 3 && r < 0.34) {
-            return { label: T.qCloze, options: four(it.chunk, withChunk.map(x => x.chunk)), answer: it.chunk, optLang: tl, lines: true, say: it.text, after,
+            // Options share one letter case (as in the sentences app), so a capital never gives the answer away
+            const opens = raw => /^[^\p{L}\[]*\[/u.test(raw);
+            const fit = x => { const n = opens(x.raw) && !/^I\b/.test(x.chunk) ? x.chunk.charAt(0).toLocaleLowerCase(tl) + x.chunk.slice(1) : x.chunk;
+              return opens(it.raw) ? n.charAt(0).toLocaleUpperCase(tl) + n.slice(1) : n; };
+            const ans = fit(it), pool = [...new Set(withChunk.map(fit))].filter(o => o.toLowerCase() !== ans.toLowerCase());
+            return { label: T.qCloze, options: four(ans, pool), answer: ans, optLang: tl, lines: true, say: it.text, after,
               prompt: done => `<span class="q-line" lang="${tl}">${esc(it.raw).replace(/\[[^\]]+\]/, `<span class="blank">${done ? esc(it.chunk) : '&nbsp;'}</span>`)}</span><span class="q-sub">${esc(tr(it))}</span>` };
           }
           if (r < 0.67) {
