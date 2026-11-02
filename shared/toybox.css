@@ -207,11 +207,10 @@ main {
   line-height: 1;
 }
 
-/* Wordmark: lowercase toybox, its two o's drawn as the logo's yellow and green dots */
-.hero .wordmark { font-size: clamp(44px, 11vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
-.wm-o { display: inline-block; width: 0.5em; height: 0.5em; margin: 0 0.035em; border-radius: 50%; vertical-align: 0; }
-.wm-o1 { background: #f2b33d; }
-.wm-o2 { background: #3f8f6b; }
+/* Wordmark: drawn as SVG (rounded strokes, the logo's yellow and green dots as the o's), so it looks the same
+   on every device whatever fonts load */
+.hero .wordmark { line-height: 0; color: var(--text); }
+.hero .wordmark svg { display: block; height: clamp(54px, 13vw, 76px); width: auto; }
 .tagline {
   margin: 10px 0 0;
   font-size: 17px;
@@ -789,7 +788,7 @@ a.step-row:hover .chevron { color: var(--text); }
 
   /* Home: bigger headline, wider hero, three course cards per row */
   .hero h1 { font-size: 56px; }
-  .hero .wordmark { font-size: 72px; }
+  .hero .wordmark svg { height: 84px; }
   .tagline { font-size: 17px; }
   .hero-row { margin-top: 26px; gap: 16px; }
   .hero-row.two { grid-template-columns: 3fr 2fr; }
