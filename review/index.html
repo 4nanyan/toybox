@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-02.1">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-02.4">
   <style>
     :root {
       --c: #0f8b6c;
@@ -226,6 +226,18 @@
     .q-line { font-size: 22px; line-height: 1.45; font-weight: 600; }
     .opt.line-opt { font-size: 17px; line-height: 1.45; }
     .q-line .blank { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--c); color: var(--c); }
+    /* Readability for every age: 44 px touch targets (WCAG 2.5.5); small coloured text uses a darker course colour (4.5:1) */
+    body { --c-ink: var(--c); }
+    @supports (color: color-mix(in srgb, red 50%, blue)) {
+      body { --c-ink: color-mix(in srgb, var(--c) 78%, #000); }
+      @media (prefers-color-scheme: dark) { body { --c-ink: color-mix(in srgb, var(--c) 55%, #fff); } }
+    }
+    .icon-btn { width: 44px; height: 44px; }
+    .tabs button { min-height: 44px; font-size: 15px; }
+    .card .py, .q-py, .after-py, .speak, .sit-head, .how summary { color: var(--c-ink); }
+    .btn-solid, .next-btn { background: var(--c); }
+    @supports (color: color-mix(in srgb, red 50%, blue)) { .btn-solid, .next-btn { background: color-mix(in srgb, var(--c) 80%, #000); } }
+    .how summary { min-height: 44px; display: flex; align-items: center; }
   </style>
 </head>
 <body>

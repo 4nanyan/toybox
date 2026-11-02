@@ -5,7 +5,7 @@
   --surface-2: #efebe3;
   --text: #1d1b18;
   --text-2: #6b665d;
-  --text-3: #a39d92;
+  --text-3: #6f6a62;
   --line: #e7e1d6;
   --line-strong: #cfc8bb;
   --good: #1f8a5b;
@@ -29,7 +29,7 @@
     --surface-2: #2d251f;
     --text: #f1e9df;
     --text-2: #b3a797;
-    --text-3: #7d7164;
+    --text-3: #a3968a;
     --line: #372d26;
     --line-strong: #4c4037;
     --edge: rgba(255, 255, 255, 0.06);
@@ -806,7 +806,7 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 .review-dist-bars span.g { background: #e0a43a; opacity: 1; }
 .review-dist-nums { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; text-align: center; font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
 .review-dist-nums b { display: block; color: var(--text-2); font-weight: 700; }
-.file-btn { position: relative; overflow: hidden; cursor: pointer; }
+.file-btn { position: relative; overflow: hidden; cursor: pointer; display: inline-flex; align-items: center; }
 .file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .file-btn:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
 .review-bar + .review-bar, .review-bar + .review-done, .review-done + .review-bar { margin-top: 8px; }
@@ -830,3 +830,43 @@ main > .review-card + .hero-row { margin-top: 14px; }
 .review-how summary { cursor: pointer; font-weight: 700; color: var(--c, var(--text)); }
 .review-how ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; word-break: keep-all; overflow-wrap: anywhere; }
 .split-side .review-how { margin-top: -6px; }
+
+/* ---------- Readability for every age: 13 px minimum for labels, 44 px touch targets (WCAG 2.5.5) ---------- */
+.section-title, .course-card-meta, .banner-progress, .step-pct, .review-dist-title, .arcade-cta, .backup-note { font-size: 13px; }
+.pill { font-size: 12.5px; padding: 4px 10px; }
+.review-dist-nums { font-size: 12px; }
+.step-desc { font-size: 14px; }
+.lang { min-height: 44px; padding: 0 14px; }
+.lang select { min-height: 44px; }
+#cafe-btn, .top-tools .icon-btn { width: 44px; height: 44px; }
+.home-link { min-height: 44px; }
+.arcade-mini { min-height: 44px; display: inline-flex; align-items: center; }
+.backup-actions .btn, .file-btn { min-height: 44px; }
+.review-how summary, .backup summary { min-height: 44px; display: flex; align-items: center; }
+.review-how summary { list-style-position: inside; }
+
+/* Level pages: the part to do next, and section chips that follow the scroll */
+.next-part { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1), inset 0 0 0 1.5px var(--c); transition: transform 0.2s var(--ease); }
+.next-part:hover { transform: translateY(-1px); }
+.next-part-text { flex: 1; display: grid; gap: 2px; min-width: 0; }
+.next-part-kicker { font-size: 12.5px; font-weight: 800; color: var(--c-deep, var(--c)); letter-spacing: 0.04em; }
+.next-part-name { font-size: 17px; font-weight: 800; }
+.next-part-meta { font-size: 13px; color: var(--text-2); }
+.next-part-go { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--c); color: #fff; }
+.next-part-go svg { width: 18px; height: 18px; }
+main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margin-top: 0; }
+.jump { position: sticky; top: 0; z-index: 4; display: flex; gap: 8px; overflow-x: auto; margin: 0 -4px 4px; padding: 10px 4px; background: var(--bg); scrollbar-width: none; }
+.jump::-webkit-scrollbar { display: none; }
+.jump-chip { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-1); font-weight: 700; font-size: 15px; color: var(--text-2); }
+.jump-chip b { font-weight: 800; font-size: 13px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.jump-chip[aria-current="true"] { background: var(--c); color: #fff; }
+.jump-chip[aria-current="true"] b { color: rgba(255, 255, 255, 0.85); }
+.section-title[id] { scroll-margin-top: 72px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Course colour as text or as a background under white text: a deeper shade so both pass 4.5:1 */
+.pill.go, .review-how summary { color: var(--c-deep, var(--c)); }
+.jump-chip[aria-current="true"], .next-part-go { background: var(--c-deep, var(--c)); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pill.go, :root:not([data-theme="light"]) .review-how summary { color: var(--c); filter: brightness(1.35); }
+}

@@ -1080,6 +1080,40 @@
       </main>`;
   }
 
+  // The part to do next on a level page: the first one started but not finished, else the first not finished
+  function nextPartHtml(step, single) {
+    const T = TEXT[lang];
+    const open = step.parts.filter(part => { const pp = progressOf(part); return pp.done < pp.total; });
+    const next = open.find(part => progressOf(part).done > 0) || open[0];
+    if (!next) return '';
+    const n = step.parts.filter(part => part.kind === next.kind).indexOf(next) + 1;
+    const pp = progressOf(next);
+    const label = single ? T.kinds[next.kind] : `${T.kinds[next.kind]} · ${T.part(n)}`;
+    return `<a class="next-part" href="${root}${next.href}">
+      <span class="next-part-text"><span class="next-part-kicker">${pp.done ? T.continue : T.start}</span><span class="next-part-name">${label}</span>
+      <span class="next-part-meta">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span></span>
+      <span class="next-part-go" aria-hidden="true">${ICON_ARROW}</span></a>`;
+  }
+  // Section chips follow the scroll: the section in view is marked
+  function bindJump(app) {
+    const chips = [...app.querySelectorAll('[data-jump]')];
+    if (!chips.length || !('IntersectionObserver' in window)) return;
+    const mark = kind => chips.forEach(c => c.setAttribute('aria-current', String(c.dataset.jump === kind)));
+    mark(chips[0].dataset.jump);
+    // A tapped chip is marked at once (the last section may never reach the top); scrolling takes over after
+    let hold = 0;
+    chips.forEach(c => c.addEventListener('click', () => { mark(c.dataset.jump); hold = Date.now() + 1200; }));
+    const io = new IntersectionObserver(entries => {
+      if (Date.now() < hold) return;
+      entries.filter(e => e.isIntersecting).forEach(e => mark(e.target.id.replace('sec-', '')));
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    chips.forEach(c => { const h = app.querySelector('#sec-' + c.dataset.jump); if (h) io.observe(h); });
+    // At the very bottom the last section is the one in view
+    window.addEventListener('scroll', () => {
+      if (Date.now() < hold || !app.contains(chips[0])) return;
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) mark(chips[chips.length - 1].dataset.jump);
+    }, { passive: true });
+  }
   // A level page lists the parts of one level step, grouped by kind
   function renderLevel() {
     const T = TEXT[lang];
@@ -1117,12 +1151,18 @@
             <span>${T.mastered(p.done, p.total)}</span>
           </div>
         </section>
+        ${nextPartHtml(step, single)}
         </div>
         <div class="split-main">
+        ${!single && kinds.length > 1 ? `<nav class="jump" aria-label="${T.allSteps}">${kinds.map(kind => {
+          const ps = step.parts.filter(part => part.kind === kind);
+          const fin = ps.filter(part => { const pp = progressOf(part); return pp.done === pp.total; }).length;
+          return `<a class="jump-chip" href="#sec-${kind}" data-jump="${kind}">${T.kinds[kind]} <b>${fin}/${ps.length}</b></a>`;
+        }).join('')}</nav>` : ''}
         ${single
           ? `<h2 class="section-title">${T.allSteps}</h2><ol class="steps">${step.parts.map((part, i) => row({ ...part, n: i + 1 })).join('')}</ol>`
           : kinds.map(kind => `
-          <h2 class="section-title">${T.kinds[kind]}</h2>
+          <h2 class="section-title" id="sec-${kind}">${T.kinds[kind]}</h2>
           <ol class="steps">${step.parts.filter(part => part.kind === kind).map(row).join('')}</ol>`).join('')}
         </div>
       </main>`;
@@ -1141,6 +1181,7 @@
       render();
     });
     if (page === 'home') bindBackup(app);
+    if (page === 'level') bindJump(app);
   }
 
   function bindBackup(app) {

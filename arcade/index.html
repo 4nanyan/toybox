@@ -306,6 +306,12 @@
     @keyframes popScore { 0% { transform: translate(-50%, 8px) scale(0.6); opacity: 0; } 20% { transform: translate(-50%, 0) scale(1.15); opacity: 1; } 100% { transform: translate(-50%, -46px) scale(1); opacity: 0; } }
     .calm .game.fever .stage::before, .calm .game.fever4 .stage::after, .calm .game.fever4 .lane { animation: none; }
 
+    /* Readability for every age: 44 px touch targets in the lobby (WCAG 2.5.5) */
+    .pill-btn, .top select, .lang-tab, .wheel-nav button, .box-chip, .theme-chip, .diff { min-height: 44px; }
+    .pill-btn { min-width: 44px; justify-content: center; }
+    .study-link, .top a { min-height: 44px; display: inline-flex; align-items: center; }
+    .wheel-nav button { width: 48px; height: 48px; }
+
     /* Calm mode (and reduced-motion users): no flashing, shaking or sparks */
     .calm .track.sel, .calm .play-btn, .calm .again { animation: none; }
     .calm .game.fever .stage::after { animation: none; opacity: 0.8; }
