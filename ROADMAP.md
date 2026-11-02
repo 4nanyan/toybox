@@ -50,6 +50,8 @@ again at the end of the session without moving further.
   "today's set is plenty" with everything due per course (more "20" sets), linking to those sessions,
   then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
   page shows its own banner and box distribution (boxes 1-7 and graduated, with tomorrow's estimate).
+- A folded "How do the boxes work?" under the box distribution (course pages) and in the review app explains
+  box 1, the intervals, graduation, the two-box drop after a miss and the daily amount, in all five languages.
 - Items mastered before the review existed join gradually (spread over two weeks) when the home or a
   course page loads. Resetting a part (or characters in the script studios) deletes their review schedule
   too, and the confirmation says so.

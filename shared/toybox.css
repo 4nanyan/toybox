@@ -826,3 +826,7 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 main > .review-card + .hero-row { margin-top: 14px; }
 .review-ahead { margin: 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
 .review-ahead a { color: var(--c); text-decoration: underline; text-underline-offset: 3px; }
+.review-how { margin-top: 8px; padding: 0 4px; font-size: 13px; color: var(--text-2); }
+.review-how summary { cursor: pointer; font-weight: 700; color: var(--c, var(--text)); }
+.review-how ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; word-break: keep-all; overflow-wrap: anywhere; }
+.split-side .review-how { margin-top: -6px; }
