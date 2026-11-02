@@ -18,7 +18,7 @@
   <style>
     :root {
       --bg: #0b0a12; --bg-2: #15131f; --panel: #1c1a29; --line: #2c2940; --text: #f4f2ff; --text-2: #a9a4c4;
-      --neon: #7c5cff; --neon-rgb: 124, 92, 255; --hot: #ff4fa3; --cyan: #2ee6d6; --gold: #ffd23f; --miss: #ff5d5d;
+      --neon: #7c5cff; --neon-rgb: 124, 92, 255; --hot: #ff4fa3; --cyan: #2ee6d6; --gold: #ffd23f; --miss: #ff5d5d; --on-neon: #fff;
       --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
       --beat: 0.5s;
       color-scheme: dark;
@@ -76,7 +76,7 @@
     .EASY.dtag, .diff.EASY[aria-pressed="true"] { background: var(--cyan); color: #0b0a12; }
     .NORMAL.dtag, .diff.NORMAL[aria-pressed="true"] { background: #8be36b; color: #0b0a12; }
     .HARD.dtag, .diff.HARD[aria-pressed="true"] { background: var(--gold); color: #0b0a12; }
-    .EXTREME.dtag, .diff.EXTREME[aria-pressed="true"] { background: linear-gradient(90deg, var(--hot), var(--neon)); color: #fff; }
+    .EXTREME.dtag, .diff.EXTREME[aria-pressed="true"] { background: linear-gradient(90deg, var(--hot), var(--neon)); color: var(--on-neon); }
     .diffs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .diff { padding: 11px 2px; border-radius: 12px; background: var(--bg-2); font-weight: 900; font-size: 12px; letter-spacing: 0.04em; color: var(--text-2); box-shadow: inset 0 0 0 1.5px var(--line); }
     .diff[aria-pressed="true"] { box-shadow: 0 0 16px rgba(var(--neon-rgb), 0.45); }
@@ -122,7 +122,7 @@
     .detail-title { font-size: 30px; font-weight: 900; margin: 0; line-height: 1.1; }
     .detail-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--text-2); font-weight: 700; }
     .detail-how { margin: 0; color: var(--text-2); font-size: 14px; line-height: 1.5; }
-    .play-btn { padding: 18px; border-radius: 18px; font-size: 22px; font-weight: 900; letter-spacing: 0.08em; color: #fff;
+    .play-btn { padding: 18px; border-radius: 18px; font-size: 22px; font-weight: 900; letter-spacing: 0.08em; color: var(--on-neon);
       background: linear-gradient(90deg, var(--neon), var(--hot)); box-shadow: 0 0 30px rgba(255, 79, 163, 0.45); animation: glow var(--beat) ease-in-out infinite alternate; }
     @keyframes glow { to { box-shadow: 0 0 46px rgba(124, 92, 255, 0.7); } }
     .study-link { justify-self: center; color: var(--text-2); font-size: 14px; font-weight: 700; }
@@ -233,7 +233,7 @@
     .stat { padding: 14px; border-radius: 16px; background: var(--panel); }
     .stat b { display: block; font-size: 30px; font-weight: 900; font-variant-numeric: tabular-nums; }
     .stat span { color: var(--text-2); font-size: 13px; font-weight: 700; }
-    .again { padding: 20px; border-radius: 20px; font-size: 24px; font-weight: 900; letter-spacing: 0.06em; color: #fff; background: linear-gradient(90deg, var(--neon), var(--hot));
+    .again { padding: 20px; border-radius: 20px; font-size: 24px; font-weight: 900; letter-spacing: 0.06em; color: var(--on-neon); background: linear-gradient(90deg, var(--neon), var(--hot));
       box-shadow: 0 0 36px rgba(255, 79, 163, 0.55); animation: glow 0.55s ease-in-out infinite alternate; }
     .again small { display: block; font-size: 12px; opacity: 0.8; letter-spacing: 0.15em; }
     .to-tracks { color: var(--text-2); font-weight: 700; }
@@ -279,10 +279,13 @@
     .theme-chip:disabled { opacity: 0.45; cursor: default; }
     .t-neon i { background: linear-gradient(135deg, #7c5cff, #ff4fa3); } .t-sunset i { background: linear-gradient(135deg, #ff7a45, #ffcf5c); }
     .t-aurora i { background: linear-gradient(135deg, #3ee08f, #5ab8ff); } .t-gold i { background: linear-gradient(135deg, #ffd23f, #ff9f1c); }
+    .t-ocean i { background: linear-gradient(135deg, #2a9df4, #2ee6d6); } .t-volt i { background: linear-gradient(135deg, #c6ff1a, #ffe11a); }
     .themes-hint { flex-basis: 100%; font-size: 12px; color: var(--text-2); }
-    body[data-theme="sunset"] { --bg: #120a0c; --bg-2: #1f1216; --panel: #26161b; --line: #3d2329; --neon: #ff7a45; --neon-rgb: 255, 122, 69; --hot: #ffcf5c; --cyan: #ff5f9e; }
-    body[data-theme="aurora"] { --bg: #06110f; --bg-2: #0d1d1a; --panel: #122622; --line: #1e3b35; --neon: #3ee08f; --neon-rgb: 62, 224, 143; --hot: #5ab8ff; --cyan: #b18cff; }
-    body[data-theme="gold"] { --bg: #0e0b05; --bg-2: #1b160a; --panel: #241d0e; --line: #3b3017; --neon: #ffb81c; --neon-rgb: 255, 184, 28; --hot: #ff7a1c; --cyan: #fff0a8; }
+    body[data-theme="sunset"] { --on-neon: #11130f; --bg: #120a0c; --bg-2: #1f1216; --panel: #26161b; --line: #3d2329; --neon: #ff7a45; --neon-rgb: 255, 122, 69; --hot: #ffcf5c; --cyan: #ff5f9e; }
+    body[data-theme="aurora"] { --on-neon: #11130f; --bg: #06110f; --bg-2: #0d1d1a; --panel: #122622; --line: #1e3b35; --neon: #3ee08f; --neon-rgb: 62, 224, 143; --hot: #5ab8ff; --cyan: #b18cff; }
+    body[data-theme="ocean"] { --on-neon: #11130f; --bg: #04101a; --bg-2: #0a1a28; --panel: #0f2233; --line: #1c3650; --neon: #2a9df4; --neon-rgb: 42, 157, 244; --hot: #2ee6d6; --cyan: #9fe8ff; }
+    body[data-theme="volt"] { --on-neon: #11130f; --bg: #0a0b05; --bg-2: #15170b; --panel: #1c1f10; --line: #30341b; --neon: #c6ff1a; --neon-rgb: 198, 255, 26; --hot: #ffe11a; --cyan: #7dffb0; }
+    body[data-theme="gold"] { --on-neon: #11130f; --bg: #0e0b05; --bg-2: #1b160a; --panel: #241d0e; --line: #3b3017; --neon: #ffb81c; --neon-rgb: 255, 184, 28; --hot: #ff7a1c; --cyan: #fff0a8; }
     .calm .milestone.show { animation: fadeJudge 1s forwards; }
     .calm .bd-row i::after, .calm .newrec { animation: none; }
 
@@ -373,7 +376,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.3"></script>
+  <script src="i18n.js?v=2026-11-02.4"></script>
   <script src="../shared/review.js?v=2026-11-02.3"></script>
   <script>
   (() => {
@@ -453,15 +456,30 @@
     // Records only for runs with every box that has words in it
     const allBoxesOn = courseId => { const sel = mineBoxes(); return mineList(courseId).every(([, b]) => sel.has(b)); };
     // Themes: unlocked by arcade achievements in any pack, read from the saved records
+    // A pack counts as cleared once every stage has a record at any difficulty; it is noted when the pack's
+    // stages are known (after a run or when the pack is shown), since stage counts come with the pack's data
+    const FEATS_KEY = 'arcade-feats-v1';
+    function notePackCleared(c, t) {
+      const songs = songsOf(c, t);
+      if (!songs || songs.length < 3 || t.kind === 'mine') return;
+      if (songs.every(sg => DIFF_IDS.some(d => getBest(t, d, songMode(sg))))) {
+        const f = store.get(FEATS_KEY) || {};
+        if (!f.pack) { f.pack = t.id; store.set(FEATS_KEY, f); }
+      }
+    }
     function feats() {
-      const recs = Object.values(store.get('arcade-best-v1') || {});
-      return { s: recs.some(r => r.rank === 'S' || r.rank === 'SSS'), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)) };
+      const all = store.get('arcade-best-v1') || {}, recs = Object.values(all);
+      const diffs = new Set(Object.keys(all).map(k => k.split('|')[1]).filter(d => DIFF_IDS.includes(d)));
+      return { s: recs.some(r => r.rank === 'S' || r.rank === 'SSS'), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)),
+        pack: !!(store.get(FEATS_KEY) || {}).pack, diffs: diffs.size };
     }
     const THEMES = [
       ['neon', () => true, () => ''],
       ['sunset', f => f.s, () => T.unlockS],
       ['aurora', f => f.combo >= 100, f => T.unlockCombo(Math.min(f.combo, 100), 100)],
-      ['gold', f => f.sss, () => T.unlockSSS]
+      ['gold', f => f.sss, () => T.unlockSSS],
+      ['ocean', f => f.pack, () => T.unlockPack],
+      ['volt', f => f.diffs >= 4, f => T.unlockDiffs(f.diffs)]
     ];
     function applyTheme() {
       const f = feats(), ok = THEMES.find(([id, open]) => id === prefs.theme && open(f));
@@ -1023,6 +1041,7 @@
         <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
     }
     function renderLobby() {
+      { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
       const c = COURSES[view.course];
       const t = c.tracks[view.track];
@@ -1408,6 +1427,7 @@
         <button type="button" class="to-tracks" id="back">← ${esc(G.song ? T.stagesOf(pick(G.t.name)) : T.tracks)}</button>
       </div>`;
       ($('next-stage') || $('again')).focus({ preventScroll: true });
+      notePackCleared(G.c, G.t);
       resultFx(stopped ? null : rank, isNew);
       lobbyMusic();
     }
