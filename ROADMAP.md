@@ -396,6 +396,8 @@ equivalences): HSK 1 Beginner, 2 Elementary, 3-4 Intermediate, 5-6 Upper interme
 Beginner to N1 Advanced; TOPIK 1 Beginner to 5-6 Advanced; CEFR A1 Beginner to C2 Proficient. Built steps keep
 the topics they really cover; coming-soon steps use the shared topic ladder (greetings and shopping, then the
 past and plans, opinions and travel, news and society, debate and long texts, nuance and literature).
+Arcade random stage: the 🎲 button beside the wheel arrows opens a random stage of the current language (packs
+that can be played, not coming soon or the review pack), uncleared stages at the chosen difficulty first.
 Arcade judging: PERFECT and GREAT are answer times, not shares of the fall (those made EXTREME impossible):
 EASY 2.2 / 3.8 s, NORMAL 1.6 / 2.8 s, HARD 1.3 / 2.2 s, EXTREME 1.0 / 1.7 s, capped at 60% / 85% of the fall; a
 minimum fall (5 / 3.5 / 2.6 / 2 s) keeps fast packs readable. Records from before 2026-11-02 (UTC) were judged the

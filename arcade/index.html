@@ -419,7 +419,7 @@
     <div class="wheel-wrap">
       <div>
         <div class="wheel" id="wheel" aria-live="polite"></div>
-        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button></div>
+        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button><button type="button" id="dice" aria-label="Random stage">🎲</button></div>
       </div>
       <div class="detail" id="detail"></div>
     </div>
@@ -452,7 +452,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.9"></script>
+  <script src="i18n.js?v=2026-11-02.10"></script>
   <script src="../shared/review.js?v=2026-11-02.4"></script>
   <script>
   (() => {
@@ -1190,6 +1190,7 @@
       $('quit').setAttribute('aria-label', T.tracks);
       $('up').setAttribute('aria-label', T.prev);
       $('down').setAttribute('aria-label', T.next);
+      $('dice').setAttribute('aria-label', T.random); $('dice').title = T.random;
     }
     const card = (i, sel, inner) => {
       const d = i - sel;
@@ -1318,6 +1319,28 @@
       Audio.tick();
       setHash();
       renderLobby();
+    }
+    // A random stage in this language: packs that can be played (not coming soon, not the review pack), stages not
+    // yet cleared at this difficulty first; the pack opens on that stage, ready to play
+    let rolling = false;
+    async function randomStage() {
+      if (rolling) return;
+      const c = COURSES[view.course];
+      const packs = c.tracks.filter(t => t.kind !== 'soon' && t.kind !== 'mine');
+      if (!packs.length) return;
+      rolling = true; Audio.tick(true);
+      try {
+        const all = [];
+        for (const t of packs) {
+          if (!songsOf(c, t)) { try { await loadTrack(c, t); } catch (e) { continue; } }
+          (songsOf(c, t) || []).forEach((sg, i) => all.push({ t, i, done: !!getBest(t, prefs.diff, songMode(sg)) }));
+        }
+        const fresh = all.filter(x => !x.done), pool = fresh.length ? fresh : all;
+        if (!pool.length || COURSES[view.course] !== c) return;
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        view.track = c.tracks.indexOf(pick.t); view.open = true; view.song = pick.i;
+        Audio.tick(); setHash(); renderLobby();
+      } finally { rolling = false; }
     }
     function openPack() {
       const c = COURSES[view.course], t = c.tracks[view.track], songs = t.kind === 'soon' ? null : songsOf(c, t);
@@ -1798,6 +1821,7 @@
       if (e.target.closest('#paused')) { resume(); return; }
 
       if (e.target.closest('#up')) { moveTrack(-1); return; }
+      if (e.target.closest('#dice')) { randomStage(); return; }
       if (e.target.closest('#down')) { moveTrack(1); return; }
     });
     // Lanes answer on pointer-down for a quick response
