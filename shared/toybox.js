@@ -957,11 +957,13 @@
   }
 
   function topBar() {
+    // Home: the logo mark alone (the page title says Toybox). Inner pages: a quiet back link named after
+    // where it goes, without the logo
     const back = page === 'level'
-      ? `<a class="home-link" href="${root}${course.id}/">${ICON_BACK}${LOGO}<span>${pick(course.name)}</span></a>`
+      ? `<a class="home-link back-link" href="${root}${course.id}/">${ICON_BACK}<span>${pick(course.name)}</span></a>`
       : page === 'course'
-      ? `<a class="home-link" href="${root}">${ICON_BACK}${LOGO}<span>Toybox</span></a>`
-      : `<span class="home-link">${LOGO}<span>Toybox</span></span>`;
+      ? `<a class="home-link back-link" href="${root}">${ICON_BACK}<span>Toybox</span></a>`
+      : `<span class="home-link logo-only" role="img" aria-label="Toybox">${LOGO}</span>`;
     return `
       <header class="top">
         ${back}
