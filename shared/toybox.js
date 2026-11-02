@@ -1159,7 +1159,15 @@
       ${topBar()}
       <main>
         <section class="hero">
-          <h1 class="wordmark" aria-label="Toybox"><span aria-hidden="true">t<i class="wm-o wm-o1"></i>yb<i class="wm-o wm-o2"></i>x</span></h1>
+          <h1 class="wordmark"><svg viewBox="0 0 352 132" role="img" aria-label="Toybox"><title>Toybox</title>
+            <g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/>
+              <path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/>
+              <path d="M170 10V92"/><circle cx="198" cy="66" r="19"/>
+              <path d="M300 42L342 92"/><path d="M342 42L300 92"/>
+            </g>
+            <circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/>
+          </svg></h1>
           <p class="tagline">${T.tagline}</p>
           <p class="hero-langs">${COURSES.slice().sort((x, y) => LANG_ORDER.indexOf(x.id) - LANG_ORDER.indexOf(y.id)).map(c => `<span lang="${GLYPH_LANG[c.id]}">${ENDONYM[c.id]}</span>`).join('')}</p>
         </section>
