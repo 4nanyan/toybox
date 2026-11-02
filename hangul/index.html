@@ -886,6 +886,7 @@
     .badge-next { border: 0; font: inherit; font-size: 15px; font-weight: 700; min-height: 48px; padding: 10px 20px; cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--good); }
     .badge-next svg { width: 16px; height: 16px; }
     .badge-next:hover { filter: brightness(0.97); }
+    a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 
     .feedback {
       width: 100%;
@@ -1246,7 +1247,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="icon-btn back-btn" id="back" href="../korean/" aria-label="Back"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></a>
+      <a class="icon-btn back-btn" id="back" href="../korean/hangul/" aria-label="Back"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></a>
       <span class="brand">
         <span class="brand-text">
           <span class="brand-title">Hangul<span class="brand-full"> Studio</span></span>
@@ -1303,7 +1304,7 @@
 
   <div class="sheet-backdrop" id="backdrop"></div>
 
-  <script src="i18n.js?v=2026-11-01.1"></script>
+  <script src="i18n.js?v=2026-11-02.1"></script>
   <script src="../shared/review.js?v=2026-11-02.4"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
@@ -2077,14 +2078,16 @@
             </div>
             <div class="meter" aria-hidden="true"><div class="meter-fill" style="width:100%"></div></div>
             <div class="actions">
-              <button type="button" class="btn btn-secondary" data-review-start>${T.review}</button>
-              ${next ? `<button type="button" class="btn btn-primary" data-goto="${next}">${T.nextGroup(catLabel(next))} ${ICON_ARROW}</button>` : ''}
+              ${next
+                ? `<button type="button" class="btn btn-primary" data-goto="${next}">${T.nextGroup(catLabel(next))} ${ICON_ARROW}</button>`
+                : `<a class="btn btn-primary" href="${document.getElementById('back').getAttribute('href')}">${T.backToCourse}</a>`}
             </div>
           </div>
         </div>`;
 
-      const primary = $view.querySelector('[data-goto]') || $view.querySelector('[data-review-start]');
-      primary.focus({ preventScroll: true });
+      // All done: go on to the next group, or back to the course when nothing is left
+      const primary = $view.querySelector('[data-goto]');
+      if (primary) primary.focus({ preventScroll: true });
     }
 
     function answer(ch) {
