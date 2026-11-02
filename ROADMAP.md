@@ -80,7 +80,9 @@ the difference to the best and confetti for a new record. Fever climbs in levels
 flowing colours at MAX, and points popping from the lane; a miss in fever shows FEVER BREAK with a falling sound.
 Scoring is unchanged, so records stay comparable. Themes unlock with arcade achievements in any pack and at any
 difficulty, and each chip says how it was won or what is left (word counts
-could leave some players unable to unlock anything): sunset for an S rank, aurora for a 100 combo, gold for SSS.
+could leave some players unable to unlock anything): sunset for an S rank, aurora for a 100 combo, gold for SSS, ocean for clearing every stage of a pack
+with 3+ stages (difficulties may be mixed), volt for finishing a run on every difficulty. Themes are meant to be
+reachable by anyone; harder goals belong in a later achievements list. Bright themes use dark button text (WCAG AA).
 Calm mode and reduced-motion turn the motion off;
 nothing flashes more than three times a second (WCAG 2.3.1).
 
