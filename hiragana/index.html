@@ -1989,7 +1989,8 @@
     }
 
     function optionsFor(target) {
-      // Look-alikes make the best distractors, then the same group, then anything
+      // Wrong options are random from the same group, then anything (look-alikes are no longer forced in: they
+      // tripped learners without helping; the side-by-side tip after a wrong answer still explains them)
       // Readings must be unique too, since two kana can share one native spelling
       const used = new Set([target.kana]);
       const usedReadings = new Set([reading(target)]);
@@ -2001,7 +2002,6 @@
           distractors.push(item);
         }
       });
-      take(shuffle(lookalikesOf(target)).slice(0, 1));
       take(shuffle(getFilteredList().slice()));
       take(shuffle(HIRAGANA_DATA.slice()));
 
