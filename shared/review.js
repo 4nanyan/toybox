@@ -144,26 +144,26 @@
 
   // ---------- Shared messages for the study apps: a toast on mastery and a one-time "how practice works" ----------
   const MSG = {
-    en: { toast: 'Into review box 1 · back tomorrow', title: 'How practice works', ok: 'Got it',
+    en: { noVoice: 'No voice for this language on this device, so words may not be read aloud. Add one in your device\'s speech settings.', toast: 'Into review box 1 · back tomorrow', title: 'How practice works', ok: 'Got it',
       dots: ['Each card has dots. A right answer fills one; fill them all and the card is mastered (2 in a row, 3 after a mistake).', 'Mastered cards come back in your review from the next day, spaced out so they stick.', 'No rush: take your time, and tap the speaker to hear it.'],
       steps: ['Each sentence has 4 steps: choose it, fill in the key phrase, put the words in order, then type it.', 'A right answer moves it on a step, a mistake back one. After the 4th step it is mastered.', 'Mastered sentences come back in your review from the next day, spaced out so they stick.'] },
-    fr: { toast: 'Dans la boîte 1 · de retour demain', title: 'Comment marche l\'entraînement', ok: 'Compris',
+    fr: { noVoice: 'Aucune voix pour cette langue sur cet appareil : les mots risquent de ne pas être lus. Ajoutez-en une dans les réglages de parole de l\'appareil.', toast: 'Dans la boîte 1 · de retour demain', title: 'Comment marche l\'entraînement', ok: 'Compris',
       dots: ['Chaque carte a des points. Une bonne réponse en remplit un ; quand tous sont remplis, la carte est acquise (2 de suite, 3 après une erreur).', 'Les cartes acquises reviennent en révision dès le lendemain, de plus en plus espacées pour durer.', 'Rien ne presse : prenez votre temps et touchez le haut-parleur pour écouter.'],
       steps: ['Chaque phrase a 4 étapes : la choisir, compléter l\'expression clé, remettre les mots dans l\'ordre, puis l\'écrire.', 'Une bonne réponse fait avancer d\'une étape, une erreur fait reculer d\'une. Après la 4e étape, elle est acquise.', 'Les phrases acquises reviennent en révision dès le lendemain, de plus en plus espacées pour durer.'] },
-    'zh-Hans': { toast: '放进复习盒 1 · 明天再见', title: '练习是怎么进行的', ok: '知道了',
+    'zh-Hans': { noVoice: '这台设备没有这种语言的语音，可能无法朗读。可以在设备的语音设置里添加。', toast: '放进复习盒 1 · 明天再见', title: '练习是怎么进行的', ok: '知道了',
       dots: ['每张卡片都有小圆点。答对就点亮一个，全部点亮就算掌握（连续 2 次，答错过则 3 次）。', '掌握的卡片第二天起会进入复习，间隔越来越长，帮你记得更久。', '不用着急，慢慢来，点喇叭按钮可以听发音。'],
       steps: ['每个句子有 4 步：选择句子、填入关键表达、排列单词、最后写出来。', '答对前进一步，答错后退一步。完成第 4 步就算掌握。', '掌握的句子第二天起会进入复习，间隔越来越长，帮你记得更久。'] },
-    ja: { toast: '復習の箱1へ · 明日また出ます', title: '練習のしくみ', ok: 'わかった',
+    ja: { noVoice: 'この端末にはこの言語の音声がないため、読み上げられないことがあります。端末の読み上げ設定で追加できます。', toast: '復習の箱1へ · 明日また出ます', title: '練習のしくみ', ok: 'わかった',
       dots: ['カードには点があります。正解するたびに1つ埋まり、全部埋まると「覚えた」になります（2回連続、間違えたあとは3回）。', '覚えたカードは翌日から復習に出てきます。間隔をだんだん空けて、長く覚えていられるようにします。', '急がなくて大丈夫。スピーカーで発音も聞いてみましょう。'],
       steps: ['文ごとに4つのステップがあります：選ぶ、キーフレーズを入れる、並べ替える、書く。', '正解で1つ進み、間違えると1つ戻ります。4つ目を終えると「覚えた」になります。', '覚えた文は翌日から復習に出てきます。間隔をだんだん空けて、長く覚えていられるようにします。'] },
-    ko: { toast: '복습 상자 1로 · 내일 다시 나와요', title: '연습은 이렇게 해요', ok: '알겠어요',
+    ko: { noVoice: '이 기기에는 이 언어 음성이 없어서 발음이 안 나올 수 있어요. 기기의 음성(말하기) 설정에서 추가하면 들려요.', toast: '복습 상자 1로 · 내일 다시 나와요', title: '연습은 이렇게 해요', ok: '알겠어요',
       dots: ['카드마다 점이 있어요. 맞히면 하나씩 채워지고, 다 채우면 외움이 돼요 (연속 2번, 틀린 적 있으면 3번).', '외운 카드는 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.', '서두를 필요 없어요. 스피커 버튼으로 발음도 들어 보세요.'],
       steps: ['문장마다 4단계예요: 고르기 → 핵심 표현 채우기 → 순서대로 놓기 → 직접 쓰기.', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 4단계를 마치면 외움이에요.', '외운 문장은 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'] }
   };
   const msg = lang => MSG[lang] || MSG.en;
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   // A short note at the bottom of the screen
-  function toast(text) {
+  function toast(text, ms) {
     const old = document.getElementById('tb-toast'); if (old) old.remove();
     const el = document.createElement('div');
     el.id = 'tb-toast'; el.setAttribute('role', 'status'); el.textContent = text;
@@ -172,7 +172,7 @@
       + 'box-shadow:0 8px 24px rgba(0,0,0,0.25);max-width:calc(100vw - 32px);width:max-content;text-align:center;word-break:keep-all;overflow-wrap:anywhere;pointer-events:none;transition:opacity .25s,transform .25s;';
     document.body.appendChild(el);
     requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'translate(-50%,0)'; });
-    setTimeout(() => { el.style.opacity = '0'; el.style.transform = calm() ? 'translate(-50%,0)' : 'translate(-50%,12px)'; setTimeout(() => el.remove(), 300); }, 2400);
+    setTimeout(() => { el.style.opacity = '0'; el.style.transform = calm() ? 'translate(-50%,0)' : 'translate(-50%,12px)'; setTimeout(() => el.remove(), 300); }, ms || 2400);
   }
   const mastered = lang => toast(msg(lang).toast);
   // "How practice works": once per kind on first practice (force shows it again), as a bottom sheet
@@ -197,6 +197,24 @@
     wrap.querySelector('button').focus();
   }
   const coachTitle = lang => msg(lang).title;
+  // Tells once per language when this device has no voice for it (so silent words are explained)
+  function voiceCheck(target, lang) {
+    const flag = 'toybox-novoice-' + target;
+    try { if (localStorage.getItem(flag)) return; } catch (e) { return; }
+    const has = () => (window.speechSynthesis ? speechSynthesis.getVoices() : []).some(v => v.lang.toLowerCase().replace('_', '-').startsWith(target));
+    const judge = () => {
+      if (!window.speechSynthesis || (speechSynthesis.getVoices().length && !has())) {
+        try { localStorage.setItem(flag, '1'); } catch (e) {}
+        toast(msg(lang).noVoice, 6000);
+      }
+    };
+    // Voices load late in some browsers: decide after they arrive, or after a moment
+    if (window.speechSynthesis && !speechSynthesis.getVoices().length) {
+      speechSynthesis.addEventListener('voiceschanged', judge, { once: true });
+    } else setTimeout(judge, 800);
+  }
+  // Ask the browser to keep this site's data (Chrome and others grant it to sites people use)
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(p => { if (!p) navigator.storage.persist(); }).catch(() => {}); } catch (e) {}
 
-  window.ToyboxReview = { KEY, DAILY, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), boxes: prefixFilter => Object.entries(read().items).filter(([id]) => !prefixFilter || prefixFilter(id)).map(([id, it]) => [id, it[0]]), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group), toast, mastered, coach, coachTitle };
+  window.ToyboxReview = { KEY, DAILY, GRADUATED, INTERVALS, today, iso, ids: () => Object.keys(read().items), boxes: prefixFilter => Object.entries(read().items).filter(([id]) => !prefixFilter || prefixFilter(id)).map(([id, it]) => [id, it[0]]), enroll, seed, remove, removePrefix, due, todayCount, session, moreCount, tomorrowCount, grade, distribution, pack, unpack, doneToday: group => doneToday(read(), group), toast, mastered, coach, coachTitle, voiceCheck };
 })();
