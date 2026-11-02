@@ -991,19 +991,18 @@
       </header>`;
   }
 
-  // Big colored card that takes you straight into a step
+  // The step to go on with, in the same light card as a level page's next part, with the step's progress
   function featureCard(c, s, label) {
     const p = progressOf(s);
     return `
-      <a class="feature" href="${root}${s.href}" style="${colorVars(c)}">
-        <span class="feature-glyph ${c.glyphClass}" aria-hidden="true">${c.glyph}</span>
-        <span class="feature-label">${label}</span>
-        <span class="feature-title">${pick(s.name)}</span>
-        <span class="feature-sub">${p.done ? TEXT[lang].mastered(p.done, p.total) : pick(s.desc)}</span>
-        <span class="feature-foot">
-          <span class="meter"><span class="meter-fill" style="width:${pct(p.done, p.total)}%"></span></span>
-          ${ICON_ARROW}
+      <a class="next-part next-step" href="${root}${s.href}" style="${colorVars(c)}">
+        <span class="next-part-text">
+          <span class="next-part-kicker">${label}</span>
+          <span class="next-part-name">${pick(s.name)}</span>
+          <span class="next-part-meta">${p.done ? TEXT[lang].mastered(p.done, p.total) : pick(s.desc)}</span>
+          ${p.done ? `<span class="meter next-step-meter"><span class="meter-fill" style="width:${Math.max(1, pct(p.done, p.total))}%"></span></span>` : ''}
         </span>
+        <span class="next-part-go" aria-hidden="true">${ICON_ARROW}</span>
       </a>`;
   }
 
