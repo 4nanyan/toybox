@@ -135,10 +135,9 @@
     .game[hidden] { display: none; }
     .hud { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 16px 6px; max-width: 760px; width: 100%; margin: 0 auto; }
     .hud-close { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
-    .timebar { height: 8px; border-radius: 99px; background: var(--bg-2); overflow: hidden; }
     /* Life: green, orange, red (the usual gauge colours, the same in every theme). The red zone and its line
        show where danger starts; a white trail shows what a miss just cost, then drains away */
-    .lifebar { grid-column: 2; position: relative; height: 8px; margin-top: -6px; border-radius: 99px; background: var(--bg-2); }
+    .lifebar { grid-column: 2; position: relative; height: 10px; border-radius: 99px; background: var(--bg-2); }
     .lifebar > span, .life-zone { position: absolute; top: 0; bottom: 0; left: 0; border-radius: inherit; }
     .lifebar > span { right: 0; transform-origin: left; }
     .life-zone { width: 25%; background: rgba(255, 77, 77, 0.22); }
@@ -149,7 +148,7 @@
     .lifebar.failed .life-fill { background: var(--text-2); box-shadow: none; animation: none; }
     .lifebar.gain .life-fill { animation: lifeGain 0.45s ease-out; }
     .life-line { position: absolute; left: 25%; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; border-radius: 2px; background: rgba(255, 77, 77, 0.9); }
-    .lifebar b { position: absolute; right: 0; top: 10px; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; color: var(--text-2); white-space: nowrap; }
+    .lifebar b { position: absolute; right: 0; top: 13px; font-size: 11px; font-weight: 900; letter-spacing: 0.06em; color: var(--text-2); white-space: nowrap; }
     .lifebar b.on { color: var(--miss); }
     @keyframes lifeLow { to { opacity: 0.5; } }
     @keyframes lifeGain { 40% { filter: brightness(1.6); } }
@@ -157,8 +156,9 @@
     .lifemode { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
     .life-opt { font-size: 13px; letter-spacing: 0; }
     .life-opt[aria-pressed="true"] { background: rgba(var(--neon-rgb), 0.22); color: var(--text); box-shadow: inset 0 0 0 2px var(--neon); }
-    .timebar span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); transform-origin: left; }
-    .hud-time { font-weight: 900; font-variant-numeric: tabular-nums; min-width: 34px; text-align: right; }
+    /* Time left or cards done: a small number beside the life gauge, so the gauge is the only bar */
+    .hud-time { font-weight: 800; font-size: 15px; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 34px; text-align: right; }
+    .hud-time.soon { color: var(--hot); }
     .stage { position: relative; overflow: hidden; max-width: 760px; width: 100%; margin: 0 auto; }
     .lanes-bg { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); pointer-events: none; }
     .lanes-bg i { border-left: 1px solid rgba(255,255,255,0.07); background: linear-gradient(180deg, transparent 40%, rgba(var(--neon-rgb), 0.05)); }
@@ -377,9 +377,8 @@
   <section class="game" id="game" hidden aria-label="Game">
     <div class="hud">
       <button type="button" class="hud-close" id="quit" aria-label="Tracks">✕</button>
-      <div class="timebar" aria-hidden="true"><span id="timefill"></span></div>
-      <span class="hud-time" id="time">60</span>
       <div class="lifebar" id="lifebar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i class="life-zone" aria-hidden="true"></i><span class="life-trail" id="lifetrail"></span><span class="life-fill" id="lifefill"></span><i class="life-line" aria-hidden="true"></i><b id="lifetag"></b></div>
+      <span class="hud-time" id="time">1:00</span>
       <div class="pace" id="pace" aria-hidden="true"></div>
     </div>
     <div class="stage" id="stage">
@@ -401,7 +400,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.7"></script>
+  <script src="i18n.js?v=2026-11-02.8"></script>
   <script src="../shared/review.js?v=2026-11-02.3"></script>
   <script>
   (() => {
@@ -1277,8 +1276,8 @@
       $('paused').hidden = true;
       document.querySelectorAll('.zone').forEach(z => { z.hidden = true; });
       renderCombo(); renderScore();
-      $('time').textContent = G.mode !== 'time' ? `0/${deck.total}` : '60';
-      $('timefill').style.transform = 'scaleX(1)';
+      $('time').textContent = G.mode !== 'time' ? `0/${deck.total}` : '1:00';
+      $('time').classList.remove('soon');
       // A one-bar count-in on the beat
       for (let i = 0; i < 4; i++) setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
@@ -1320,11 +1319,11 @@
       const el = now - G.start;
       const left = G.mode !== 'time' ? 1 : Math.max(0, ROUND_MS - el);
       if (G.mode !== 'time') {
-        $('timefill').style.transform = `scaleX(${1 - (G.deck.done - (G.note ? 1 : 0)) / G.deck.total})`;
         $('time').textContent = `${G.deck.done}/${G.deck.total}`;
       } else {
-        $('timefill').style.transform = `scaleX(${left / ROUND_MS})`;
-        $('time').textContent = Math.ceil(left / 1000);
+        const sec = Math.ceil(left / 1000);
+        $('time').textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+        $('time').classList.toggle('soon', left <= 5000);
       }
       // Beat pulse: kick on every beat, hi-hat on the off-beat
       const b = Math.floor(el / G.beatMs);
