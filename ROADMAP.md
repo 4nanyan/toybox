@@ -206,6 +206,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   white text use a deeper shade. The look stays the same otherwise.
 - Level pages: a "continue / start" button for the next part (the first started but unfinished one), and section
   chips (words, grammar, conversation with finished/total parts) that stay at the top and follow the scroll.
+- Guidance: on first visit the home page explains Toybox in three steps (learn, review, play) until closed or until
+  anything is learned. Each study app shows "How practice works" once on its first practice (dots, or the four
+  sentence steps; again from Settings), and mastering an item shows "Into review box 1 · back tomorrow"
+  (shared/review.js: `toast`, `mastered`, `coach`).
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
