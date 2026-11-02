@@ -498,7 +498,12 @@
             // Everything goes through a compressor so loud hits don't clip and quiet ones stay audible
             const comp = this.ctx.createDynamicsCompressor();
             const master = this.ctx.createGain(); master.gain.value = 0.9;
-            master.connect(comp).connect(this.ctx.destination);
+            // On phones and tablets the effects lose the deep bass the speaker cannot play anyway: that energy
+            // makes the speaker's protection turn the whole output down, which sounds like the music dipping
+            if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+              const hp = this.ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 160; hp.Q.value = 0.7;
+              master.connect(hp).connect(comp).connect(this.ctx.destination);
+            } else master.connect(comp).connect(this.ctx.destination);
             this.out = master;
             // The music has its own path, so hits and misses never push it down through the compressor
             this.musicOut = this.ctx.createGain(); this.musicOut.gain.value = 0.8;

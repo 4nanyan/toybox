@@ -32,7 +32,12 @@
         // Effects go through a compressor; the music has its own path, so taps never push it down
         const comp = ctx.createDynamicsCompressor();
         out = ctx.createGain(); out.gain.value = 0.9;
-        out.connect(comp).connect(ctx.destination);
+        // On phones and tablets the effects lose the deep bass the speaker cannot play anyway: that energy
+        // makes the speaker's protection turn the whole output down, which sounds like the music dipping
+        if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+          const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 160; hp.Q.value = 0.7;
+          out.connect(hp).connect(comp).connect(ctx.destination);
+        } else out.connect(comp).connect(ctx.destination);
         musicGain = ctx.createGain(); musicGain.gain.value = 0.55;
         musicGain.connect(ctx.destination);
         const len = ctx.sampleRate * 2;
