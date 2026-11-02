@@ -207,11 +207,21 @@ main {
   line-height: 1;
 }
 
+/* Wordmark: lowercase toybox, its two o's drawn as the logo's yellow and green dots */
+.hero .wordmark { font-size: clamp(44px, 11vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
+.wm-o { display: inline-block; width: 0.5em; height: 0.5em; margin: 0 0.035em; border-radius: 50%; vertical-align: 0; }
+.wm-o1 { background: #f2b33d; }
+.wm-o2 { background: #3f8f6b; }
 .tagline {
-  margin: 8px 0 0;
-  font-size: 16px;
-  color: var(--text-2);
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
+/* The five languages, small and quiet, like a product line-up */
+.hero-langs { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 12px 0 0; font-size: 13px; font-weight: 600; color: var(--text-3); }
+.hero-langs span + span::before { content: '·'; margin: 0 10px; opacity: 0.7; }
 
 /* Big colored card that jumps straight into a step */
 .feature {
@@ -779,6 +789,7 @@ a.step-row:hover .chevron { color: var(--text); }
 
   /* Home: bigger headline, wider hero, three course cards per row */
   .hero h1 { font-size: 56px; }
+  .hero .wordmark { font-size: 72px; }
   .tagline { font-size: 17px; }
   .hero-row { margin-top: 26px; gap: 16px; }
   .hero-row.two { grid-template-columns: 3fr 2fr; }
