@@ -403,6 +403,8 @@ word parts exist. Gap questions (sentences app and review) show every option in 
 Brand: the drawn toybox wordmark sits top left on home, course pages and the arcade (it links home); level
 pages show a back link to their course. The home headline is one English brand line in every language
 ("Small things to play with and use."), like the wordmark; everything else is localized.
+The brand line is drawn as SVG from Nunito ExtraBold outlines (Google Fonts, SIL Open Font Licence; only the
+outlines of this one sentence are used, no font file ships), to match the wordmark's rounded strokes.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
 the first row of the settings panel, each button showing its localized label.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),

@@ -211,6 +211,7 @@ main {
 
 /* Home headline: the tagline, set large (the wordmark sits in the top bar) */
 .hero .hero-title { font-size: clamp(28px, 7.2vw, 42px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; word-break: keep-all; max-width: 16em; }
+.hero .hero-title .brand-line { display: block; width: min(100%, 520px); height: auto; color: var(--text); }
 .tagline {
   margin: 10px 0 0;
   font-size: 17px;
@@ -787,6 +788,7 @@ a.step-row:hover .chevron { color: var(--text); }
   /* Home: bigger headline, wider hero, three course cards per row */
   .hero h1 { font-size: 56px; }
   .hero .hero-title { font-size: 48px; }
+  .hero .hero-title .brand-line { width: 600px; }
   .top-wordmark .wordmark { height: 36px; }
   .tagline { font-size: 17px; }
   .hero-row { margin-top: 26px; gap: 16px; }
