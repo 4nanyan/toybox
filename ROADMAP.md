@@ -400,6 +400,8 @@ Arcade judging: PERFECT and GREAT are answer times, not shares of the fall (thos
 EASY 2.2 / 3.8 s, NORMAL 1.6 / 2.8 s, HARD 1.3 / 2.2 s, EXTREME 1.0 / 1.7 s, capped at 60% / 85% of the fall; a
 minimum fall (5 / 3.5 / 2.6 / 2 s) keeps fast packs readable. Records from before 2026-11-02 (UTC) were judged the
 old way.
+In-game signals are English in every language (COMBO, n COMBO!, FEVER, NEW BEST PACE!, AHEAD/BEHIND, NEXT IN n,
+LIFE, FAILED, NO RECORD, STOPPED); card questions, the answer under MISS, notes and settings stay localized.
 Arcade standard (every language): cards are characters, words, idioms and short set sayings, never sentences
 (grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
 with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
