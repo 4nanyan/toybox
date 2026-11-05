@@ -258,8 +258,8 @@
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
-  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-05.17">
-  <script src="../../shared/study.js?v=2026-11-05.12" defer></script>
+  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-05.19">
+  <script src="../../shared/study.js?v=2026-11-05.13" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -963,7 +963,9 @@
       const name = D && (typeof D.name === 'object' ? D.name[lang] : D.name);
       // The part's own name (D.titles, from the build) where it has one, else its number
       const pt = D && D.titles && D.titles[kind] && D.titles[kind][partNo - 1];
-      const title = D ? (isPinyin() ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${pt ? (pt[lang] || pt.en) : T.part(partNo)}`) : 'Chinese';
+      // A kind with a single part needs no part number ("Everyday and screen · Spoken expressions")
+      const onlyPart = D && D.parts && D.parts[kind] && D.parts[kind].length === 1;
+      const title = D ? (isPinyin() || (onlyPart && !pt) ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${pt ? (pt[lang] || pt.en) : T.part(partNo)}`) : 'Chinese';
       $('title').textContent = title;
       document.title = `${title} · Toybox`;
       $('subtitle').textContent = '';

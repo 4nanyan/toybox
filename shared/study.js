@@ -142,7 +142,20 @@
     quiz.classList.add('has-tiles');
     show();
   }
-  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); dock(); }); };
+  // A meaning that ends in a note in brackets ("boast (also sarcastic)") shows the note smaller
+  function notes() {
+    document.querySelectorAll('.quiz > .options > button:not([data-noted])').forEach(b => {
+      b.dataset.noted = '1';
+      const tn = [...b.childNodes].reverse().find(n => n.nodeType === 3 && n.textContent.trim());
+      const m = tn && tn.textContent.match(/^([\s\S]*?\S)\s*([(（][^()（）]+[)）])\s*$/);
+      if (!m) return;
+      const note = document.createElement('span');
+      note.className = 'opt-note'; note.textContent = ' ' + m[2];
+      tn.textContent = m[1];
+      tn.after(note);
+    });
+  }
+  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); dock(); notes(); }); };
   // Apps render by replacing the page's content: set up again after each change
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
   window.ToyboxStudy = { setup, drawer };

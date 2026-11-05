@@ -48,6 +48,12 @@ body.fit .quiz.tiles-folded > .build, body.fit .quiz.tiles-folded > .tiles, body
 .tiles-btn::after { content: ''; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
 .tiles-btn[aria-expanded="false"]::after { transform: translateY(2px) rotate(-135deg); }
 .tiles-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+/* Answers in the 2 x 2 grid all have one height, room for two lines, so a long meaning never makes its box
+   (or the row) taller than the others; a note in brackets is set smaller (shared/study.js marks it) */
+body.fit .quiz > .options:not(.carousel):not(.lines) > button { height: 76px; min-height: 0; overflow: hidden; line-height: 1.25;
+  display: flex; flex-wrap: wrap; align-items: center; align-content: center; column-gap: 4px; }
+@media (max-height: 720px) { body.fit .quiz > .options:not(.carousel):not(.lines) > button { height: 64px; } }
+.opt-note { font-size: 0.74em; font-weight: 500; color: var(--text-2); white-space: nowrap; }
 /* Long answers (shared/study.js): a row of large cards to swipe, one at a time, with numbered circles under it */
 body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -16px; padding: 2px 7% 6px;
   scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
