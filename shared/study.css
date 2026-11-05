@@ -10,8 +10,10 @@ body.fit .page { flex: 1; min-height: 0; width: 100%; display: flex; flex-direct
 body.fit .page > * { flex: none; }
 /* The chain from .page down to the question card fills the height; a wrapper in between takes .fit-fill */
 body.fit .page > .quiz, body.fit .fit-fill { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-body.fit .quiz { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
-body.fit .q-card { flex: 1 1 auto; min-height: 0; overflow-y: auto; align-content: center; justify-content: center; }
+body.fit .quiz { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }
+/* The card keeps its natural height (shrinking and scrolling inside only when space runs out); the question and
+   its answers start at the top and the free space stays at the bottom, where the answer sheet rises */
+body.fit .q-card { flex: 0 1 auto; min-height: 0; overflow-y: auto; align-content: center; justify-content: center; }
 body.fit .quiz > :not(.q-card) { flex: none; }
 body.fit .hint { flex: none; margin: 0; }
 .answer-sheet { display: grid; gap: 10px; }
@@ -22,5 +24,10 @@ body.fit .answer-sheet { position: fixed; z-index: 20; left: 50%; bottom: 0; wid
 body.fit .answer-sheet.up { transform: translate(-50%, 0); visibility: visible; transition: transform 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)); }
 body.fit .answer-sheet .next-btn, body.fit .answer-sheet .mastered-next { width: 100%; min-height: 50px; }
 body.fit .answer-sheet .feedback:empty { display: none; }
+/* iPhone Safari draws its toolbar over the bottom of the page, so keep the last answers and Next clear of it */
+@supports (-webkit-touch-callout: none) {
+  body.fit .page { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
+  body.fit .answer-sheet { padding-bottom: calc(env(safe-area-inset-bottom) + 72px); }
+}
 @media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
 @media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; } }
