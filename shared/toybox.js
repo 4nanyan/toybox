@@ -18,6 +18,7 @@
       overall: p => `${p}% overall`,
       readyShort: (r, t) => `${r}/${t} steps`,
       items: n => `${n} items`,
+      lessonCards: n => `Lesson (${n} cards)`, previewTitle: 'Hear it first', previewNote: 'One syllable, five meanings: the tone decides. Tap to hear.',
       mastered: (d, t) => `${d}/${t} mastered`,
       notStarted: 'Not started',
       done: 'Done',
@@ -76,6 +77,7 @@
       overall: p => `${p} % au total`,
       readyShort: (r, t) => `${r}/${t} étapes`,
       items: n => `${n} éléments`,
+      lessonCards: n => `Leçon (${n} fiches)`, previewTitle: 'Écoutez d’abord', previewNote: 'Une syllabe, cinq sens : c’est le ton qui décide. Touchez pour écouter.',
       mastered: (d, t) => `${d}/${t} maîtrisés`,
       notStarted: 'Pas encore commencé',
       done: 'Terminé',
@@ -134,6 +136,7 @@
       overall: p => `总进度 ${p}%`,
       readyShort: (r, t) => `${r}/${t} 个阶段`,
       items: n => `${n} 项`,
+      lessonCards: n => `讲解 ${n} 张`, previewTitle: '先听一听', previewNote: '同一个音节，五个意思，声调决定一切。点一下就能听。',
       mastered: (d, t) => `已掌握 ${d}/${t}`,
       notStarted: '尚未开始',
       done: '已完成',
@@ -192,6 +195,7 @@
       overall: p => `全体 ${p}%`,
       readyShort: (r, t) => `${r}/${t}ステップ`,
       items: n => `${n}項目`,
+      lessonCards: n => `レッスン ${n}枚`, previewTitle: 'まず聞いてみる', previewNote: '同じ音節でも意味は5つ。決め手は声調です。タップして聞いてみましょう。',
       mastered: (d, t) => `${d}/${t} 覚えた`,
       notStarted: '未開始',
       done: '完了',
@@ -250,6 +254,7 @@
       overall: p => `전체 ${p}%`,
       readyShort: (r, t) => `${r}/${t}단계`,
       items: n => `${n}개`,
+      lessonCards: n => `강의 ${n}장`, previewTitle: '먼저 들어 보기', previewNote: '같은 음절, 다섯 가지 뜻. 성조가 뜻을 정해요. 눌러서 들어 보세요.',
       mastered: (d, t) => `${d}/${t} 외움`,
       notStarted: '시작 전',
       done: '완료',
@@ -411,6 +416,13 @@
         {
           id: 'pinyin', href: 'chinese/pinyin/',
           parts: makeParts('chinese/study/', 'zh-pinyin', { tones: [45], initials: [23], finals: [38] }),
+          // Each part opens on a short lesson (chinese/study/lessons.js); the level page lists what it covers
+          preview: 'tones',
+          lessons: {
+            tones: { cards: 10, topics: { en: 'Pitch chart · four tones and the light tone · where the mark goes · tones that change', fr: 'Schéma des hauteurs · quatre tons et ton léger · place du signe · tons qui changent', 'zh-Hans': '音高图 · 四个声调和轻声 · 标调位置 · 变调', ja: '声の高さの図・4つの声調と軽声・記号の位置・変わる声調', ko: '음높이 그림 · 1~4성과 경성 · 부호 위치 · 바뀌는 성조' } },
+            initials: { cards: 8, topics: { en: 'The puff of air (b/p) · j q x · curled tongue zh ch sh r · z c s · the buzzing i', fr: 'Le souffle (b/p) · j q x · langue retroussée zh ch sh r · z c s · le i qui bourdonne', 'zh-Hans': '送气与不送气 (b/p) · j q x · 卷舌音 zh ch sh r · z c s · 舌尖元音 i', ja: '息の強さ (b/p)・j q x・そり舌 zh ch sh r・z c s・「イ」と読まない i', ko: '바람 세기 (b/p) · j q x · 혀를 마는 zh ch sh r · z c s · "이"가 아닌 i' } },
+            finals: { cards: 6, topics: { en: 'Six vowels and ü · ai ei ao ou · -n or -ng · spelling shortcuts · the faces of e', fr: 'Six voyelles et ü · ai ei ao ou · -n ou -ng · raccourcis d’écriture · les visages du e', 'zh-Hans': '六个单元音和 ü · ai ei ao ou · 前鼻音与后鼻音 · 拼写省略 · e 的不同读音', ja: '6つの母音と ü・ai ei ao ou・-n と -ng・綴りの省略・e のいろいろな音', ko: '단모음과 ü · ai ei ao ou · -n과 -ng · 줄여 쓰는 규칙 · e의 여러 소리' } }
+          },
           name: { en: 'Pinyin and tones', fr: 'Pinyin et tons', 'zh-Hans': '拼音和声调', ja: 'ピンインと声調', ko: '병음과 성조' },
           desc: { en: 'Sounds and the four tones', fr: 'Les sons et les quatre tons', 'zh-Hans': '声母、韵母和四个声调', ja: '音と4つの声調', ko: '소리와 네 가지 성조' }
         },
@@ -1330,7 +1342,7 @@
     const label = single ? T.kinds[next.kind] : `${T.kinds[next.kind]} · ${next.title ? pick(next.title) : T.part(n)}`;
     return `<a class="next-part" href="${root}${next.href}">
       <span class="next-part-text"><span class="next-part-kicker">${pp.done ? T.continue : T.start}</span><span class="next-part-name">${label}</span>
-      <span class="next-part-meta">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span></span>
+      <span class="next-part-meta">${step.lessons && step.lessons[next.kind] ? `${T.lessonCards(step.lessons[next.kind].cards)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span></span>
       <span class="next-part-go" aria-hidden="true">${ICON_ARROW}</span></a>`;
   }
   // Section chips follow the scroll: the section in view is marked
@@ -1361,6 +1373,7 @@
     document.title = `${pick(step.name)} · ${pick(course.name)} · Toybox`;
     const kinds = [...new Set(step.parts.map(part => part.kind))];
     const single = kinds.every(k => step.parts.filter(part => part.kind === k).length === 1);
+    const lessonOf = part => (step.lessons && step.lessons[part.kind]) || null;
     const row = part => {
       const pp = progressOf(part);
       const finished = pp.done === pp.total;
@@ -1370,7 +1383,8 @@
           <a class="step-row" href="${root}${part.href}">
             <span class="step-text">
               <span class="step-name">${single ? T.kinds[part.kind] : part.title ? pick(part.title) : T.part(part.n)}</span>
-              <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
+              <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${lessonOf(part) ? `${T.lessonCards(lessonOf(part).cards)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
+              ${lessonOf(part) ? `<span class="step-topics">${pick(lessonOf(part).topics)}</span>` : ''}
             </span>
             ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
@@ -1410,9 +1424,45 @@
               <span class="step-num" aria-hidden="true">${step.parts.length + i + 1}</span>
               <div class="step-row" aria-disabled="true"><span class="step-text"><span class="step-name">${T.kinds[k]}</span></span></div>
             </li>`).join('')}</ol>` : ''}
+        ${step.preview === 'tones' ? tonePreview() : ''}
         </div>
       </main>`;
   }
+
+  // Pinyin level page: a taste of the tones lesson. The same syllable in five tones to tap and hear,
+  // with the pitch chart (Chao's five levels: 55, 35, 214, 51)
+  const TONE_DEMO = [
+    ['妈', 'mā', { en: 'mom', fr: 'maman', ja: '母', ko: '엄마' }], ['麻', 'má', { en: 'hemp', fr: 'chanvre', ja: '麻', ko: '삼베' }],
+    ['马', 'mǎ', { en: 'horse', fr: 'cheval', ja: '馬', ko: '말' }], ['骂', 'mà', { en: 'to scold', fr: 'gronder', ja: '叱る', ko: '꾸짖다' }],
+    ['吗', 'ma', { en: 'question word', fr: 'mot interrogatif', ja: '疑問の助詞', ko: '의문 조사' }]
+  ];
+  function tonePreview() {
+    const T = TEXT[lang];
+    const y = l => 118 - (l - 1) * 25, x0 = 30, w = 70;
+    const grid = [1, 2, 3, 4, 5].map(l => `<line x1="${x0 - 4}" x2="${x0 + 4 * w}" y1="${y(l)}" y2="${y(l)}" stroke="currentColor" stroke-opacity="0.15"/><text x="${x0 - 10}" y="${y(l) + 4}" text-anchor="end">${l}</text>`).join('');
+    const lines = [[5, 5], [3, 5], [2, 1, 4], [5, 1]].map((t, i) =>
+      `<polyline points="${t.map((l, k) => `${x0 + i * w + 12 + k * (w - 24) / (t.length - 1)},${y(l)}`).join(' ')}"/><text class="tp-n" x="${x0 + i * w + w / 2}" y="150" text-anchor="middle">${i + 1}</text>`).join('');
+    const chips = TONE_DEMO.map(([hz, py, mean]) => `<button type="button" class="tp-chip" data-say="${hz}"><b>${py}</b><span lang="zh-CN">${hz}</span>${mean[lang] ? `<small>${mean[lang]}</small>` : ''}</button>`).join('');
+    return `<section class="tone-preview">
+      <h2 class="section-title">${T.previewTitle}</h2>
+      <div class="tp-card">
+        <svg class="tp-chart" viewBox="0 0 320 160" role="img" aria-label="55, 35, 214, 51">${grid}${lines}</svg>
+        <p class="tp-note">${T.previewNote}</p>
+        <div class="tp-chips">${chips}</div>
+      </div>
+    </section>`;
+  }
+  // Speaks a word with the browser's Chinese voice (pinyin level page)
+  function sayZh(text) {
+    try {
+      if (!window.speechSynthesis) return;
+      const u = new SpeechSynthesisUtterance(text);
+      const v = speechSynthesis.getVoices().find(x => /^zh[-_]CN/i.test(x.lang)) || speechSynthesis.getVoices().find(x => /^zh/i.test(x.lang));
+      u.lang = 'zh-CN'; if (v) u.voice = v; u.rate = 0.8;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.tp-chip'); if (b) sayZh(b.dataset.say); });
 
   function render() {
     document.documentElement.lang = lang;

@@ -193,6 +193,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   something is mastered: short sections in en/fr/ja/ko with examples to tap and hear, a pitch chart on Chao's
   five-level scale (55, 35, 214, 51), mark placement, tone changes (3+3, 不, 一), aspiration (b/p), the j q x and
   retroflex groups, the buzzing i, simple, compound and nasal finals, and spelling shortcuts (iu, ui, un, ü → u).
+  The pinyin level page shows each part's lesson size and topics (`lessons` in the catalog) and ends with
+  "Hear it first": the pitch chart and mā má mǎ mà ma to tap (`preview: 'tones'`).
   Content: `chinese/study/lessons.js`, loaded only by pinyin parts. A lesson tab can be added to other parts the
   same way.
 - Part names and themes (all of Chinese): every part has a short name in every UI language, shown on the level
