@@ -17,10 +17,26 @@ SP='chinese/data/src/'
 n=int(sys.argv[1]); nparts=int(sys.argv[2])
 tsvp=f'chinese/data/hsk{n}.tsv'
 order=[l.split('\t')[0] for l in open(tsvp) if not l.startswith('#')]
-W=[l.rstrip('\n').split('|') for l in open(SP+f'hsk{n}-words.txt') if l.strip()]
+# Word lines; "#" lines are comments and "=== part" starts a new part (a level grouped by theme). Without
+# part breaks the words keep the TSV's frequency order and are split evenly into <number of word parts>.
+def word_lines(k):
+    return [l.rstrip('\n') for l in open(SP+f'hsk{k}-words.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+wl=word_lines(n)
+W=[l.split('|') for l in wl if not l.startswith('===')]
+wbreaks=[0]
+for l in wl:
+    if l.startswith('==='): wbreaks.append(0)
+    else: wbreaks[-1]+=1
 bad=[w for w in W if len(w)!=6]; assert not bad, bad
 got=[w[0] for w in W]
-assert got==order, [(i,a,b) for i,(a,b) in enumerate(zip(got,order)) if a!=b][:5] or (len(got),len(order))
+def word_sizes():
+    if len(wbreaks) > 1: return wbreaks
+    q,r=divmod(len(W),nparts); return [q+1]*r+[q]*(nparts-r)
+if len(wbreaks) > 1:
+    assert sorted(got)==sorted(order) and len(got)==len(order), (set(got)^set(order), len(got), len(order))
+    assert len(wbreaks)==nparts, ('number of parts', len(wbreaks), nparts)
+else:
+    assert got==order, [(i,a,b) for i,(a,b) in enumerate(zip(got,order)) if a!=b][:5] or (len(got),len(order))
 G=[]; gparts=[0]
 for l in open(SP+f'hsk{n}-grammar.txt'):
     if not l.strip(): continue
@@ -36,10 +52,9 @@ for g in grow:
 # Glossary for grammar options: every level's words so far
 gl={}
 for k in range(1,n+1):
-    f=SP+f'hsk{k}-words.txt'
-    for l in open(f):
-        if l.strip():
-            c=l.rstrip('\n').split('|'); gl.setdefault(c[0], c[1:6])
+    for l in word_lines(k):
+        if not l.startswith('==='):
+            c=l.split('|'); gl.setdefault(c[0], c[1:6])
 for w in W: gl[w[0]]=w[1:6]
 # Options that are not separate HSK words
 gl.setdefault('没', ['méi','not (past); not have','ne… pas (passé) ; ne pas avoir','〜しなかった；ない','안 했다; 없다'])
@@ -212,11 +227,11 @@ if os.path.exists(ep):
     E = [l.rstrip('\n').split('|') for l in open(ep, encoding='utf-8') if l.strip() and not l.startswith('#')]
     assert all(len(e) == 6 and all(x.strip() for x in e) for e in E), [e[0] for e in E if len(e) != 6]
     assert [e[0] for e in E] == [w[0] for w in W], [(i, a[0], b[0]) for i, (a, b) in enumerate(zip(E, W)) if a[0] != b[0]][:5] or (len(E), len(W))
-    q0, r0 = divmod(len(W), nparts); wsizes = [q0 + 1] * r0 + [q0] * (nparts - r0)
+    wsizes = word_sizes()
     part_of, k = {}, 0
     for pi, size in enumerate(wsizes):
         for _ in range(size): part_of[W[k][0]] = pi; k += 1
-    known = {w for k2 in range(1, n + 1) for w in (l.split('|')[0] for l in open(SP+f'hsk{k2}-words.txt') if l.strip())}
+    known = {l.split('|')[0] for k2 in range(1, n + 1) for l in word_lines(k2) if not l.startswith('===')}
     rnd = random.Random(n)
     outside = {}
     seen = set()
@@ -241,7 +256,7 @@ if os.path.exists(ep):
 # Traditional characters from the word list, kept only where they differ (shown with a setting)
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
 W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
-q,r=divmod(len(W),nparts); sizes=[q+1]*r+[q]*(nparts-r)
+sizes=word_sizes()
 data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
 if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts
 if examples: data['examples']=examples; data['parts']['examples']=sizes
@@ -267,6 +282,10 @@ if a in s:
     s=s.replace(a,f"          id: 'hsk{n}', href: 'chinese/hsk{n}/',\n          parts: makeParts('chinese/study/', 'zh-hsk{n}', {{ words: {json.dumps(sizes).replace(',', ', ')}, grammar: [{len(grow)}] }}),\n")
     open(p,'w').write(s)
 # Keep the catalog's grammar parts in step with the source
+s=open(p).read()
+for kk in ('words', 'examples'):
+    s=re.sub(r"(makeParts\('chinese/study/', 'zh-hsk%d', \{[^}]*%s: )\[[\d, ]*\]" % (n, kk), lambda m: m.group(1)+json.dumps(sizes), s)
+open(p,'w').write(s)
 if examples:
     s=open(p).read()
     blk=re.search(r"(          id: 'hsk%d',[^\n]*\n)((?:          (?!id:)[^\n]*\n)*)" % n, s)

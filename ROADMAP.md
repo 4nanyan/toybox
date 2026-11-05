@@ -190,8 +190,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
 - Part names: every part has a short name in every UI language (`PART_TITLES` in shared/toybox.js, passed to
-  `makeParts`); the level page shows the name with "Part n" under it, and the next-part card uses it. Live now for
-  HSK 1 (words, example sentences, conversation); the rest gets names level by level.
+  `makeParts`); the level page shows the name with "Part n" under it, and the next-part card uses it. HSK 1 words are
+  regrouped by theme (who/what/where, small words, numbers and time, family and school, work and getting around,
+  food and manners; "=== part" breaks in `hsk1-words.txt`, frequency order inside each part; build_level.py reads
+  the breaks, other levels still split evenly). The rest gets themes and names level by level.
 - Two moods, kept apart: learning pages are calm and quiet (paper colours, hairlines, no neon or glow; the course
   page's way to the arcade is a hairline text link), and the arcade alone goes loud (neon, motion, fanfare).
 - Learning pages are light only (no dark mode): calm paper colours suit study. Every page declares
