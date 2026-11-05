@@ -37,6 +37,15 @@ body.fit .answer-sheet .feedback:empty { display: none; }
   body.fit .page { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
   body.fit .answer-sheet { padding-bottom: calc(env(safe-area-inset-bottom) + 72px); }
 }
+/* Long answers (shared/study.js): a row of large cards to swipe, one at a time, with numbered circles under it */
+body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -16px; padding: 2px 7% 4px;
+  scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+body.fit .options.carousel::-webkit-scrollbar { display: none; }
+body.fit .options.carousel > button { flex: 0 0 86%; scroll-snap-align: center; min-height: 116px; display: flex; align-items: center; gap: 10px; text-align: left; }
+.carousel-dots { display: flex; justify-content: center; gap: 10px; }
+.carousel-dots button { width: 30px; height: 30px; border-radius: 50%; font-size: 13px; font-weight: 700; background: var(--surface-2); color: var(--text-2); }
+.carousel-dots button.on { background: var(--c, var(--text)); color: #fff; }
+.carousel-dots button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
 @media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; padding: 3px; } body.fit .tabs button { padding: 6px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
   body.fit .opt { min-height: 0; padding-top: 10px; padding-bottom: 10px; } body.fit .line-opt { font-size: 17px; line-height: 1.35; } }
