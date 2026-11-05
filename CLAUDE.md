@@ -33,6 +33,8 @@ This repository is public. Never put personal or sensitive information in it:
   answers, then an .answer-sheet that rises with the feedback, the explanation and Next), so practice fills the
   phone screen without scrolling (long answers become a row of cards to swipe, with numbered circles) and nothing moves when a card is answered; lists and lessons scroll. Keep new
   apps compatible with it and with shared/toybox.js, shared/review.js and shared/cafe.js rather than copying.
+- Feel: learning pages are clean, calm and still addictive (every action has weight and a satisfying finish);
+  the arcade is dopamine and addictive. Keep the two moods apart.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
   the version in every page that loads it.
