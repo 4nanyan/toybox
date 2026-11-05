@@ -403,13 +403,23 @@
       {
         // Sentence app: English and French sentences (column 0 English, 1 French; translations in the others)
         re: /^(en|fr)-(a1|a2|b1|b2|c2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/,
-        course: m => (m[1] === 'en' ? 'english' : 'french'), file: m => `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-05.1' : '2026-10-31.3'}`, global: 'SENTENCES',
+        course: m => (m[1] === 'en' ? 'english' : 'french'), file: m => `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-05.2' : '2026-10-31.3'}`, global: 'SENTENCES',
         items(D, m) {
           const col = m[1] === 'en' ? 0 : 1, { start, rows } = slice(D.rows[m[3]], D.parts[m[3]], Number(m[4]));
+          // Reading questions: [text, [en q, right, 3 wrong], [fr q, right, 3 wrong]]
+          if (D.texts && D.texts[m[3]]) return rows.map((r, i) => ({ key: `s${start + i + 1}`, reading: true, q: r[col + 1], text: r[col + 1][1], passage: D.texts[m[3]][r[0]] }));
           return rows.map((r, i) => ({ key: `s${start + i + 1}`, raw: r[col], text: plain(r[col]), chunk: (r[col].match(/\[([^\]]+)\]/) || [, ''])[1], row: r }));
         },
         ask(it, part, m) {
-          const others = part.items.filter(x => x !== it), tl = m[1], tr = x => plain(x.row[COL()]);
+          const tl = m[1];
+          if (it.reading) {
+            // The question again, with its text (to read or hear) under it
+            const p = it.passage;
+            return { label: '', options: four(it.q[1], it.q.slice(2, 5)), answer: it.q[1], optLang: tl, lines: true,
+              after: `<span class="after-target" lang="${tl}">${esc(it.q[1])}</span>`,
+              prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${esc(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${esc(p.title[tl])}</b><br>${esc(p.body[tl])}</span>${speakBtn(p.body[tl])}` };
+          }
+          const others = part.items.filter(x => x !== it), tr = x => plain(x.row[COL()]);
           const after = `<span class="after-target" lang="${tl}">${esc(it.text)}</span><span>${esc(tr(it))}</span>`;
           const r = Math.random(), withChunk = others.filter(x => x.chunk && x.chunk !== it.chunk);
           if (it.chunk && withChunk.length >= 3 && r < 0.34) {
@@ -534,7 +544,7 @@
       const shown = Math.min(total, graded.size + (q.answered || graded.has(q.id) ? 0 : 1));
       page.innerHTML = `<div class="progress"><span class="meter"><span class="meter-fill" style="width:${Math.round((graded.size / total) * 100)}%"></span></span><span>${esc(T.of(shown, total))}</span></div>
         <div class="quiz">
-          <div class="q-card"><span class="q-label">${esc(q.label)}</span>${q.prompt(q.answered)}</div>
+          <div class="q-card">${q.label ? `<span class="q-label">${esc(q.label)}</span>` : ''}${q.prompt(q.answered)}</div>
           <div class="options${q.lines ? ' lines' : ''}">${opts}</div>
           <div class="answer-sheet${q.answered ? ' up' : ''}">
           ${fb}${q.answered ? moveHtml(q.move) : ''}${q.answered ? `<div class="after">${q.after}</div>` : ''}

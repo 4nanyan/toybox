@@ -330,6 +330,12 @@
       { en: 'Inversion and emphasis', fr: 'Inversion et mise en relief', 'zh-Hans': '倒装与强调', ja: '倒置と強調', ko: '도치와 강조' },
       { en: 'Subjunctive, conditionals and nuance', fr: 'Subjonctif, conditions et nuances', 'zh-Hans': '虚拟、条件与语气', ja: '仮定法・条件・ニュアンス', ko: '가정법, 조건, 뉘앙스' }
     ],
+    examples: [
+      { en: 'Precise words in context', fr: 'Le mot juste en contexte', 'zh-Hans': '语境中的精准用词', ja: '文脈で覚える的確な語彙', ko: '문맥 속 정확한 어휘' }
+    ],
+    reading: [
+      { en: 'Ideas, cities and work', fr: 'Idées, villes et travail', 'zh-Hans': '思想、城市与工作', ja: '考え方・都市・働き方', ko: '생각, 도시, 일' }
+    ],
     talk: [
       { en: 'Debate, persuasion and diplomacy', fr: 'Débat, persuasion et diplomatie', 'zh-Hans': '辩论、说服与外交辞令', ja: '議論・説得・駆け引き', ko: '토론, 설득, 외교적 화법' },
       { en: 'Irony, understatement and banter', fr: 'Ironie, litote et taquineries', 'zh-Hans': '反讽、含蓄与调侃', ja: '皮肉・控えめ表現・軽口', ko: '반어, 절제된 표현, 농담' }
@@ -621,8 +627,8 @@
         },
         {
           id: 'en-c2', href: 'english/c2/',
-          soon: ['words', 'examples', 'reading'],
-          parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], talk: [30, 30] }, C2_TITLES),
+          soon: ['words'],
+          parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, C2_TITLES),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
@@ -692,8 +698,8 @@
         },
         {
           id: 'fr-c2', href: 'french/c2/',
-          soon: ['words', 'examples', 'reading'],
-          parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], talk: [30, 30] }, C2_TITLES),
+          soon: ['words'],
+          parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, C2_TITLES),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },

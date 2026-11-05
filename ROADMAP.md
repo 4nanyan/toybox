@@ -23,7 +23,7 @@ and what to build next, so any new session can continue without the earlier conv
 | `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
-| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance) and C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
+| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | 60-second rhythm rounds for every live track; lobby with a track wheel; nothing saved |
@@ -180,7 +180,13 @@ grouped by situation. No exam names are used.
   first step asks for the best reply to it, and apps that know nothing of `ctx` (review) use the replies alone.
   C2 (`sentences/src/c2.txt`): grammar 2 x 40 (inversion, clefts and emphasis; subjunctive, conditionals, modal
   perfects, participle clauses and concessive patterns), conversation 2 x 30 (debate and diplomacy; irony,
-  understatement and banter). Words, example sentences and reading for C2 are still to come.
+  understatement and banter), example sentences 1 x 40 (one precise C2 word in brackets per sentence, until the
+  word parts exist), reading 1 x 24. Words for C2 are still to come.
+- Reading (`sentences/src/<level>-reading.txt`, built into the same data file): each text has a title and body in
+  the five languages and four questions in English and French (gist, detail, inference, a phrase in context), the
+  right answer first in the source. A card is one question: it shows the question, then the text with a play button
+  (the system voice reads it) and its translation folded underneath; two right answers master it. The list shows
+  the texts. The review asks the same question with the text.
 - Done: A1 meet/daily/out, A2 past/plans/health, B1 opinions/work/stories, B2 debate/society/tact,
   idioms feelings/effort/chatter/sayings, writing linking/essays/emails/reports.
   Next ideas: a listening-only review, or more advanced parts (abstract topics, hedging and nuance), 40 per part.

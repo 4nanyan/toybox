@@ -55,7 +55,40 @@ for level in sys.argv[1:]:
             texts = [x[c].replace('[', '').replace(']', '') for x in v]
             dup = {t for t in texts if texts.count(t) > 1}
             assert not dup, (level, k, dup)
+    # Reading (sentences/src/<level>-reading.txt): texts in five languages, each with questions in English and
+    # French. data.texts[kind] lists the texts; data.rows[kind] the questions as [text, [en q, right, 3 wrong],
+    # [fr q, right, 3 wrong]]; the right answer always comes first in the data (apps shuffle the options)
+    texts = {}
+    try:
+        rl = [l.rstrip('\n') for l in open(f'sentences/src/{level}-reading.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    except FileNotFoundError:
+        rl = []
+    cur = None
+    LANGS = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
+    for l in rl:
+        if l.startswith('@title '):
+            k, *t = l[7:].split('|'); assert len(t) == 5, l; names[k] = dict(zip(LANGS, t)); continue
+        if l.startswith('=== '):
+            p = l[4:].strip(); kind, _, n = p.partition('.')
+            n = int(n or 1); ks = sizes.setdefault(kind, [])
+            assert n in (len(ks), len(ks) + 1), ('reading parts must be numbered in order', p)
+            if n == len(ks) + 1:
+                ks.append(0)
+                if p in names: titles.setdefault(kind, []).append(names[p])
+            cur = {'title': {}, 'body': {}}; texts.setdefault(kind, []).append(cur); continue
+        f = l.split('|')
+        if f[0] == 'title': assert len(f) == 6, l; cur['title'] = dict(zip(LANGS, f[1:]))
+        elif f[0] in LANGS: assert len(f) == 2, l[:60]; cur['body'][f[0]] = f[1]
+        elif f[0] == 'q':
+            assert len(f) == 11 and all(x.strip() for x in f), l[:60]
+            for c in (2, 7): assert len({x.lower() for x in f[c:c + 4]}) == 4, ('options must differ', l[:60])
+            parts.setdefault(kind, []).append([len(texts[kind]) - 1, f[1:6], f[6:11]])
+            sizes[kind][-1] += 1
+        else: raise AssertionError(('unknown reading line', l[:60]))
+    for k, ts in texts.items():
+        for t in ts: assert set(t['title']) == set(LANGS) and set(t['body']) == set(LANGS), (k, t['title'])
     data = {'id': level, 'name': level.upper(), 'parts': sizes, 'rows': parts}
+    if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
     if titles: data['titles'] = titles
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
