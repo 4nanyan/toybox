@@ -25,6 +25,14 @@ for part in dict.fromkeys(r[0] for r in rows):
     q, rem = divmod(len(items), n)
     data[part] = items
     data['parts'][part] = [q + 1] * rem + [q] * (n - rem)
+# Part names: idioms come in three themed parts of 50 (in that order in the source), sayings in one
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import themes as TH
+assert data['parts']['idioms'] == [50, 50, 50], data['parts']['idioms']
+data['titles'] = {'idioms': [TH.name(t) for t in ('cy-effort', 'cy-people', 'cy-wisdom')],
+                  'phrases': [TH.name('cy-sayings')]}
+TH.write_titles('zh-chengyu', data['titles'])
 with open('chinese/chengyu/data.js', 'w', encoding='utf-8') as o:
     o.write('// Chinese idioms (chengyu), sayings and colloquial expressions, not in the HSK 1-6 lists.\n'
             '// Source: chinese/data/src/chengyu.txt. Meanings are original to this repo.\n'

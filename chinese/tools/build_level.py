@@ -23,10 +23,15 @@ def word_lines(k):
     return [l.rstrip('\n') for l in open(SP+f'hsk{k}-words.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
 wl=word_lines(n)
 W=[l.split('|') for l in wl if not l.startswith('===')]
-wbreaks=[0]
+# Parts: [themes, number of words]; "=== part: food+home" names the themes (chinese/tools/themes.py)
+wparts=[]
 for l in wl:
-    if l.startswith('==='): wbreaks.append(0)
-    else: wbreaks[-1]+=1
+    if l.startswith('==='):
+        wparts.append([[t for t in l.split(':', 1)[1].strip().split('+') if t] if ':' in l else [], 0])
+    else:
+        if not wparts: wparts.append([[], 0])
+        wparts[-1][1]+=1
+wbreaks=[c for _, c in wparts]
 bad=[w for w in W if len(w)!=6]; assert not bad, bad
 got=[w[0] for w in W]
 def word_sizes():
@@ -34,7 +39,7 @@ def word_sizes():
     q,r=divmod(len(W),nparts); return [q+1]*r+[q]*(nparts-r)
 if len(wbreaks) > 1:
     assert sorted(got)==sorted(order) and len(got)==len(order), (set(got)^set(order), len(got), len(order))
-    assert len(wbreaks)==nparts, ('number of parts', len(wbreaks), nparts)
+    nparts=len(wbreaks)
 else:
     assert got==order, [(i,a,b) for i,(a,b) in enumerate(zip(got,order)) if a!=b][:5] or (len(got),len(order))
 G=[]; gparts=[0]
@@ -257,9 +262,38 @@ if os.path.exists(ep):
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
 W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
 sizes=word_sizes()
-data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
+# Part names: themed word parts (themes.py), grammar parts, conversation parts named after their situations
+sys.path.insert(0, os.path.dirname(__file__))
+import themes as TH
+titles={}
+if all(t for t, _ in wparts) and len(wparts) > 1:
+    single=[tuple(t) for t, _ in wparts if len(t)==1]
+    wt, k = [], 0
+    for t, c in wparts:
+        ws=[w[0] for w in W[k:k+c]]; k+=c
+        if len(t)==1 and single.count(tuple(t))>1:
+            lead=list(dict.fromkeys(w[0] for w in ws))
+            wt.append(TH.title(t, ' '.join(lead[:3])))
+        elif len(t)==1 and t[0] in TH.NAMES and t[0] not in TH.SHORT:
+            wt.append(TH.name(t[0]))
+        else:
+            # A mix of small themes: the three biggest, in their order
+            cnt={x: sum(1 for w in ws if TH.classify(gl[w][1], None, w)==x) for x in t}
+            top=sorted(t, key=lambda x: -cnt.get(x, 0))[:3]
+            wt.append(TH.title([x for x in t if x in top]))
+    titles['words']=wt
+    if examples: titles['examples']=wt
+titles['grammar']=[TH.name('g-first')] if len(gparts)==1 else [TH.name('g-core'), TH.name('g-more')] + [TH.name('g-more', i) for i in range(3, len(gparts)+1)]
+if talk:
+    tt, k = [], 0
+    for c in tparts:
+        ids=list(dict.fromkeys(t[0] for t in talk[k:k+c])); k+=c
+        tt.append({l: ' · '.join(sits[i][li+1] if li < 4 else sits[i][0] for i in ids[:3]) + (' …' if len(ids) > 3 else '') for l, li in (('en',0),('fr',1),('ja',2),('ko',3),('zh-Hans',4))})
+    titles['talk']=tt
+data={'id':f'hsk{n}','name':f'HSK {n}','titles':titles,'words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
 if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts
 if examples: data['examples']=examples; data['parts']['examples']=sizes
+TH.write_titles(f'zh-hsk{n}', titles)
 with open(f'chinese/hsk{n}/data.js','w') as o:
     o.write(f'// HSK {n} (2025 syllabus): words and grammar patterns. Characters are practiced inside the words.\n'
             f'// Word list: chinese/data/hsk{n}.tsv. Meanings and example sentences are original to this repo.\n'

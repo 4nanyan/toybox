@@ -890,7 +890,9 @@
     function syncChrome() {
       document.documentElement.lang = lang;
       const name = D && (typeof D.name === 'object' ? D.name[lang] : D.name);
-      const title = D ? (isPinyin() ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${T.part(partNo)}`) : 'Chinese';
+      // The part's own name (D.titles, from the build) where it has one, else its number
+      const pt = D && D.titles && D.titles[kind] && D.titles[kind][partNo - 1];
+      const title = D ? (isPinyin() ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${pt ? (pt[lang] || pt.en) : T.part(partNo)}`) : 'Chinese';
       $('title').textContent = title;
       document.title = `${title} · Toybox`;
       $('subtitle').textContent = '';
@@ -991,7 +993,7 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-11-05.2`;
+    script.src = `../${m[1]}/data.js?v=2026-11-05.3`;
     script.onload = () => {
       if (window.ToyboxReview) ToyboxReview.voiceCheck('zh', lang);
       D = window.ZH_LEVEL;
