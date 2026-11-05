@@ -1,8 +1,9 @@
 # C2 sentences, written in all five languages together. [brackets] mark the key phrase in English and French.
-# Grammar lines: part|English|French|Chinese (Simplified)|Japanese|Korean
+# Grammar and example lines: part|English|French|Chinese (Simplified)|Japanese|Korean
 # Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
 @title grammar.1|Inversion and emphasis|Inversion et mise en relief|倒装与强调|倒置と強調|도치와 강조
 @title grammar.2|Subjunctive, conditionals and nuance|Subjonctif, conditions et nuances|虚拟、条件与语气|仮定法・条件・ニュアンス|가정법, 조건, 뉘앙스
+@title examples.1|Precise words in context|Le mot juste en contexte|语境中的精准用词|文脈で覚える的確な語彙|문맥 속 정확한 어휘
 @title talk.1|Debate, persuasion and diplomacy|Débat, persuasion et diplomatie|辩论、说服与外交辞令|議論・説得・駆け引き|토론, 설득, 외교적 화법
 @title talk.2|Irony, understatement and banter|Ironie, litote et taquineries|反讽、含蓄与调侃|皮肉・控えめ表現・軽口|반어, 절제된 표현, 농담
 grammar.1|[Hardly had] we sat down when the phone rang.|[À peine] nous étions-nous assis que le téléphone a sonné.|我们刚坐下电话就响了。|座ったとたんに電話が鳴りました。|앉자마자 전화가 울렸어요.
@@ -85,6 +86,46 @@ grammar.2|[As far as I can tell], it's genuine.|[Pour autant que je puisse en ju
 grammar.2|[Whether we like it or not], prices will rise.|[Que cela nous plaise ou non], les prix vont augmenter.|不管我们愿不愿意，价格都会上涨。|好むと好まざるとにかかわらず、物価は上がります。|좋든 싫든 물가는 오를 거예요.
 grammar.2|[Lest we forget], this was once a battlefield.|[N'oublions jamais que] c'était autrefois un champ de bataille.|我们不要忘记，这里曾经是战场。|忘れてはならないのは、ここがかつて戦場だったことです。|이곳이 한때 전쟁터였다는 걸 잊지 말아야 해요.
 grammar.2|[As it happens], I know her well.|[Il se trouve que] je la connais bien.|碰巧我和她很熟。|実は、彼女のことはよく知っています。|마침 저는 그녀를 잘 알아요.
+examples.1|Smartphones have become [ubiquitous] in daily life.|Les smartphones sont devenus [omniprésents] dans la vie quotidienne.|智能手机在日常生活中已经无处不在。|スマートフォンは日常生活のいたるところにあります。|스마트폰은 일상생활 어디에나 있어요.
+examples.1|She keeps [meticulous] records of every expense.|Elle tient un registre [méticuleux] de chaque dépense.|她把每一笔开销都记得一丝不苟。|彼女はすべての出費を細かく記録しています。|그녀는 모든 지출을 꼼꼼하게 기록해요.
+examples.1|I feel [ambivalent] about moving abroad.|Je suis [partagé] à l'idée de partir à l'étranger.|对于出国生活，我的心情很矛盾。|海外に移ることについては、複雑な気持ちです。|해외로 이사하는 것에 대해 마음이 복잡해요.
+examples.1|We need a [pragmatic] solution, not a perfect one.|Il nous faut une solution [pragmatique], pas parfaite.|我们需要务实的方案，而不是完美的方案。|必要なのは完璧な解決策ではなく、現実的な解決策です。|완벽한 해결책보다 현실적인 해결책이 필요해요.
+examples.1|The committee will [scrutinise] every application.|Le comité va [examiner de près] chaque candidature.|委员会将仔细审查每一份申请。|委員会はすべての応募書類を精査します。|위원회가 모든 지원서를 면밀히 검토할 거예요.
+examples.1|Cutting staff would only [exacerbate] the problem.|Réduire le personnel ne ferait qu'[aggraver] le problème.|裁员只会让问题更加严重。|人員削減は問題を悪化させるだけです。|인원 감축은 문제를 악화시킬 뿐이에요.
+examples.1|Trees help [mitigate] the effects of heat.|Les arbres aident à [atténuer] les effets de la chaleur.|树木有助于缓解高温的影响。|木は暑さの影響を和らげるのに役立ちます。|나무는 더위의 영향을 완화하는 데 도움이 돼요.
+examples.1|The medicine should [alleviate] the pain.|Ce médicament devrait [soulager] la douleur.|这种药应该能减轻疼痛。|この薬で痛みが和らぐはずです。|이 약이 통증을 덜어 줄 거예요.
+examples.1|The trip was [ostensibly] for work.|Le voyage était [officiellement] professionnel.|这次出行表面上是为了工作。|その旅行は表向きは仕事のためでした。|그 여행은 겉으로는 업무 때문이었어요.
+examples.1|I [inadvertently] sent the email to everyone.|J'ai envoyé l'e-mail à tout le monde [par inadvertance].|我不小心把邮件发给了所有人。|うっかり全員にメールを送ってしまいました。|실수로 모두에게 이메일을 보내 버렸어요.
+examples.1|Thank you for your [candid] feedback.|Merci pour vos remarques [franches].|谢谢你坦率的反馈。|率直なご意見をありがとうございます。|솔직한 의견 감사합니다.
+examples.1|The link between the two events is [tenuous].|Le lien entre les deux événements est [ténu].|这两件事之间的联系很牵强。|二つの出来事のつながりは希薄です。|두 사건의 연관성은 희박해요.
+examples.1|Fear was [pervasive] in the city.|La peur [imprégnait] toute la ville.|恐惧弥漫着整座城市。|恐怖が街全体に広がっていました。|공포가 도시 전체에 퍼져 있었어요.
+examples.1|A quiet room is [conducive] to concentration.|Une pièce calme est [propice] à la concentration.|安静的房间有利于集中注意力。|静かな部屋は集中しやすい環境です。|조용한 방은 집중하기에 좋아요.
+examples.1|Too much screen time can be [detrimental] to sleep.|Trop d'écrans peut être [néfaste] pour le sommeil.|看屏幕时间过长会影响睡眠。|画面を見すぎると睡眠に悪影響が出ることがあります。|화면을 너무 오래 보면 수면에 해로울 수 있어요.
+examples.1|The watch has an [intricate] mechanism.|La montre a un mécanisme [complexe].|这块手表的机械结构很精巧复杂。|その時計は複雑な仕組みをしています。|그 시계는 정교한 구조로 되어 있어요.
+examples.1|She gave an [eloquent] speech at the wedding.|Elle a fait un discours [éloquent] au mariage.|她在婚礼上发表了一篇动人的演讲。|彼女は結婚式で心に響くスピーチをしました。|그녀는 결혼식에서 감동적인 연설을 했어요.
+examples.1|Children are often more [resilient] than we think.|Les enfants sont souvent plus [résilients] qu'on ne le pense.|孩子们往往比我们想象的更坚强。|子どもは思っている以上にたくましいものです。|아이들은 생각보다 회복력이 강한 경우가 많아요.
+examples.1|His excuse sounded [plausible] at first.|Son excuse semblait [plausible] au début.|他的借口一开始听起来还挺可信的。|彼の言い訳は最初はもっともらしく聞こえました。|그의 변명은 처음엔 그럴듯하게 들렸어요.
+examples.1|The rules seem completely [arbitrary].|Les règles semblent complètement [arbitraires].|这些规定看起来完全是随意定的。|その規則はまったく恣意的に思えます。|그 규칙들은 완전히 제멋대로인 것 같아요.
+examples.1|Every plan has [inherent] risks.|Tout projet comporte des risques [inhérents].|每个计划都有其固有的风险。|どんな計画にも固有のリスクがあります。|모든 계획에는 본질적인 위험이 있어요.
+examples.1|There's a [discrepancy] between the two reports.|Il y a une [divergence] entre les deux rapports.|两份报告之间有出入。|二つの報告書には食い違いがあります。|두 보고서 사이에 차이가 있어요.
+examples.1|She made a [compelling] case for change.|Elle a plaidé de façon [convaincante] pour le changement.|她为变革提出了令人信服的理由。|彼女は変革の必要性を説得力をもって訴えました。|그녀는 변화가 필요하다는 설득력 있는 주장을 펼쳤어요.
+examples.1|The film offers a [nuanced] view of war.|Le film offre une vision [nuancée] de la guerre.|这部电影对战争有很细腻的呈现。|その映画は戦争を多面的に描いています。|그 영화는 전쟁을 섬세하게 그려요.
+examples.1|The wording of the contract is [ambiguous].|La formulation du contrat est [ambiguë].|合同的措辞含糊不清。|契約書の文言はあいまいです。|계약서 문구가 모호해요.
+examples.1|Cut any [superfluous] words from your essay.|Supprime tous les mots [superflus] de ta dissertation.|把文章里多余的词都删掉。|小論文から余計な言葉を削りましょう。|에세이에서 불필요한 단어는 다 빼세요.
+examples.1|He's [reticent] about his private life.|Il est [réservé] sur sa vie privée.|他很少谈论自己的私生活。|彼は私生活について多くを語りません。|그는 사생활에 대해 말을 아껴요.
+examples.1|By living [frugally], they saved enough for a house.|[En vivant chichement], ils ont économisé de quoi acheter une maison.|他们省吃俭用，攒够了买房的钱。|質素に暮らして、家を買うお金を貯めました。|검소하게 살아서 집 살 돈을 모았어요.
+examples.1|Success made him [complacent].|Le succès l'a rendu [trop sûr de lui].|成功让他变得自满。|成功で彼は慢心してしまいました。|성공하자 그는 안일해졌어요.
+examples.1|Even at ninety, she remained perfectly [lucid].|Même à quatre-vingt-dix ans, elle est restée parfaitement [lucide].|即使到了九十岁，她的头脑依然非常清醒。|90歳になっても、彼女の頭は完全にはっきりしていました。|아흔이 넘어서도 그녀는 정신이 아주 또렷했어요.
+examples.1|He was a [prolific] writer with over fifty novels.|C'était un écrivain [prolifique], auteur de plus de cinquante romans.|他是一位多产的作家，写了五十多部小说。|彼は50冊以上の小説を書いた多作な作家でした。|그는 소설을 50편 넘게 쓴 다작 작가였어요.
+examples.1|We reached a [tentative] agreement last night.|Nous sommes parvenus à un accord [provisoire] hier soir.|我们昨晚达成了初步协议。|昨夜、暫定的な合意に達しました。|어젯밤 잠정 합의에 이르렀어요.
+examples.1|The crisis was on an [unprecedented] scale.|La crise était d'une ampleur [sans précédent].|这场危机的规模前所未有。|その危機は前例のない規模でした。|그 위기는 전례 없는 규모였어요.
+examples.1|A clear answer remains [elusive].|Une réponse claire reste [insaisissable].|明确的答案仍然难以找到。|はっきりした答えはなかなか見つかりません。|명확한 답은 여전히 찾기 어려워요.
+examples.1|She is [scrupulous] about giving credit to others.|Elle est [scrupuleuse] quand il s'agit de citer les autres.|她总是一丝不苟地注明别人的功劳。|彼女は他人の功績をきちんと認めることに几帳面です。|그녀는 다른 사람의 공을 밝히는 데 철저해요.
+examples.1|The results [vindicated] her decision.|Les résultats [lui ont donné raison].|结果证明她的决定是对的。|結果は彼女の決断が正しかったことを証明しました。|결과가 그녀의 결정이 옳았음을 입증했어요.
+examples.1|He only gave the report a [cursory] glance.|Il n'a jeté qu'un coup d'œil [rapide] au rapport.|他只是粗略地扫了一眼报告。|彼は報告書にざっと目を通しただけでした。|그는 보고서를 대충 훑어보기만 했어요.
+examples.1|The speech [galvanised] the volunteers.|Le discours a [galvanisé] les bénévoles.|这番讲话极大地鼓舞了志愿者。|その演説はボランティアたちを奮い立たせました。|그 연설이 자원봉사자들을 고무시켰어요.
+examples.1|It's the [quintessential] English village.|C'est le village anglais [par excellence].|这是典型的英国村庄。|典型的なイギリスの村です。|전형적인 영국 시골 마을이에요.
+examples.1|Even [mundane] tasks can be satisfying.|Même les tâches [banales] peuvent être satisfaisantes.|即使是平凡的工作也能带来满足感。|ありふれた作業でも満足感は得られます。|평범한 일도 만족스러울 수 있어요.
 talk.1|Surely you agree the plan is flawless?|Tu reconnais bien que le plan est parfait ?|你肯定同意这个计划完美无缺吧？|この計画が完璧だということには、もちろん賛成ですよね？|이 계획이 완벽하다는 데 당연히 동의하시죠?|[I wouldn't go that far], but it's promising.|[Je n'irais pas jusque-là], mais il est prometteur.|我倒不至于这么说，不过它很有前景。|そこまでは言いませんが、有望ではあります。|그렇게까지는 말 못 하겠지만 유망하긴 해요.
 talk.1|The budget simply can't stretch any further.|Le budget ne peut tout simplement pas aller plus loin.|预算真的不能再多了。|予算はもうこれ以上どうにもなりません。|예산은 정말 더 이상 늘릴 수 없어요.|[With all due respect], we haven't looked at every option.|[Sauf votre respect], nous n'avons pas examiné toutes les options.|恕我直言，我们还没考虑所有方案。|失礼ながら、すべての選択肢を検討したわけではありません。|외람된 말씀이지만 모든 방안을 검토한 건 아니에요.
 talk.1|So you think I'm wrong?|Donc tu penses que j'ai tort ?|所以你觉得我错了？|つまり、私が間違っていると？|그러니까 제가 틀렸다는 거예요?|[That's not quite what I said].|[Ce n'est pas tout à fait ce que j'ai dit].|我不完全是这个意思。|そういうことを言ったわけではありません。|제 말은 꼭 그런 뜻이 아니었어요.
