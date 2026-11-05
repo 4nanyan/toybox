@@ -106,7 +106,8 @@
       };
       box.addEventListener('pointerup', end);
       box.addEventListener('pointercancel', end);
-      // Two-finger swipe up on a trackpad (no click) does the same: the wheel deltas move the copy, and the card is
+      // Two-finger swipe up on a trackpad (no click) does the same, with natural scrolling on or off (a web page cannot
+      // tell which, so the direction the gesture starts in counts as up, and going back lowers the card): the wheel deltas move the copy, and the card is
       // sent once the gesture stops past the threshold. Sideways gestures keep scrolling the row; inertia that
       // follows a sent or cancelled card is ignored until the trackpad goes quiet. The listener is passive (the page
       // never scrolls in practice anyway), so it never slows down sideways scrolling of the row
@@ -116,13 +117,13 @@
         const now = performance.now();
         if (!wheel) {
           if (now < quietAt) { quietAt = now + 160; return; }
-          if (e.deltaMode !== 0 || e.deltaY <= 0 || Math.abs(e.deltaY) < Math.abs(e.deltaX) * 1.2) return;
+          if (e.deltaMode !== 0 || !e.deltaY || Math.abs(e.deltaY) < Math.abs(e.deltaX) * 1.2) return;
           const b = e.target.closest('button') || opts[[...dots.children].findIndex(d => d.classList.contains('on'))];
           if (!b || b.disabled) return;
-          wheel = { b, dx: 0, dy: 0, armed: false, ghost: ghostOf(b) };
+          wheel = { b, sign: Math.sign(e.deltaY), dx: 0, dy: 0, armed: false, ghost: ghostOf(b) };
           b.style.visibility = 'hidden';
         }
-        wheel.dx -= e.deltaX * 0.3; wheel.dy += e.deltaY;
+        wheel.dx -= e.deltaX * 0.3; wheel.dy += e.deltaY * wheel.sign;
         follow(wheel, wheel.dx, wheel.dy);
         clearTimeout(quiet);
         // Sent as soon as it is well past the threshold, or when the fingers stop
