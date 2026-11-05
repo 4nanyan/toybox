@@ -9,6 +9,16 @@
   const SWIPE = { en: 'Swipe a card up or tap it to choose', fr: 'Glissez une carte vers le haut ou touchez-la pour choisir', 'zh-Hans': '向上滑动或点按卡片来选择',
     ja: 'カードを上にスワイプするかタップして選ぶ', ko: '카드를 위로 밀거나 눌러서 고르세요' };
   let t = 0;
+  // A card that was swiped up stays docked under the question until the next question
+  let docked = null;
+  function dock() {
+    if (!docked) return;
+    const card = document.querySelector('.quiz .q-card');
+    if (!document.body.classList.contains('fit') || !card || card.textContent !== docked.key) { docked.g.remove(); docked = null; return; }
+    const b = document.querySelectorAll('.quiz > .options > button')[docked.index];
+    // The card now lives in its docked copy, so its place in the row stays empty
+    if (b) { b.style.visibility = 'hidden'; docked.g.classList.toggle('is-right', b.classList.contains('right')); docked.g.classList.toggle('is-wrong', b.classList.contains('wrong')); }
+  }
   function setup() {
     if (!document.body.classList.contains('fit')) return;
     const box = document.querySelector('.quiz > .options');
@@ -31,63 +41,61 @@
       const d = e.target.closest('[data-go]');
       if (d) opts[Number(d.dataset.go)].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
     });
-    // Swipe a card up (or up and to the side) to choose it. It follows the finger or the mouse, grows a little and
-    // casts a deeper shadow; past the threshold it "clicks" ready (course-coloured edge, a short buzz on phones
-    // that can), and on release it dips, then launches up while the other cards step aside. Let go before the
-    // threshold and it springs back. Sideways swipes still move between cards
+    // Swipe a card up to choose it, like sending a message: a copy of the card follows the finger or the mouse
+    // one to one (so the row itself never moves or clips), "clicks" ready past a short threshold (course-coloured
+    // edge, a short buzz on phones that can), and on release shoots up under the question and docks there, then
+    // turns green or red and stays until the next question. Let go before the threshold and it springs back.
+    // Sideways swipes keep scrolling the row natively
     if (!opts.some(b => b.disabled)) {
       const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const buzz = p => { try { if (navigator.vibrate) navigator.vibrate(p); } catch (err) {} };
-      const limit = () => Math.min(110, box.clientHeight * 0.6);
+      const limit = () => 64;
       let drag = null, swallow = false;
-      const pose = (d, dx, lift) => {
-        const k = Math.min(1, lift / limit());
-        return `translate(${dx * 0.35}px, ${-lift}px) rotate(${dx * 0.04}deg) scale(${1 + k * 0.05})`;
+      const ghostOf = b => {
+        const r = b.getBoundingClientRect(), g = b.cloneNode(true);
+        g.classList.add('card-ghost'); g.removeAttribute('data-opt'); g.setAttribute('aria-hidden', 'true'); g.tabIndex = -1;
+        Object.assign(g.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+        document.body.appendChild(g);
+        return { g, r };
       };
       box.addEventListener('pointerdown', e => {
         const b = e.target.closest('button'); if (!b || b.disabled || (e.pointerType === 'mouse' && e.button !== 0)) return;
-        drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, up: false, armed: false };
+        drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, up: false, armed: false, ghost: null };
       });
       box.addEventListener('pointermove', e => {
         if (!drag || e.pointerId !== drag.id) return;
         const dx = e.clientX - drag.x, dy = drag.y - e.clientY;
-        if (!drag.up && dy > 10 && dy > Math.abs(dx) * 1.1) { drag.up = true; drag.b.classList.add('lifting'); try { drag.b.setPointerCapture(e.pointerId); } catch (err) {} }
+        if (!drag.up && dy > 8 && dy > Math.abs(dx) * 1.2) {
+          drag.up = true; drag.ghost = ghostOf(drag.b); drag.b.style.visibility = 'hidden';
+          try { box.setPointerCapture(e.pointerId); } catch (err) {}
+        }
         if (!drag.up) return;
         e.preventDefault();
-        // A little resistance beyond the threshold, so the card feels held
-        const raw = Math.max(0, dy), lim = limit();
-        const lift = raw <= lim ? raw : lim + (raw - lim) * 0.45;
-        drag.b.style.transition = 'none';
-        drag.b.style.transform = pose(drag, dx, lift);
-        const armed = raw > lim;
-        if (armed !== drag.armed) { drag.armed = armed; drag.b.classList.toggle('armed', armed); if (armed) buzz(8); }
+        const lift = Math.max(0, dy);
+        drag.ghost.g.style.transform = `translate(${dx * 0.5}px, ${-lift}px) rotate(${dx * 0.03}deg) scale(${1 + Math.min(1, lift / limit()) * 0.04})`;
+        const armed = lift > limit();
+        if (armed !== drag.armed) { drag.armed = armed; drag.ghost.g.classList.toggle('armed', armed); if (armed) buzz(8); }
       });
       const end = e => {
         if (!drag || e.pointerId !== drag.id) return;
         const d = drag; drag = null;
         if (!d.up) return;
         swallow = true; setTimeout(() => { swallow = false; }, 450);
-        const dx = e.clientX - d.x;
+        const { g, r } = d.ghost;
         if (e.type === 'pointerup' && d.armed) {
-          if (calm || !d.b.animate) { d.b.click(); return; }
-          buzz([10, 40, 16]);
-          // The chosen card pops up once more and lands back in its place, where it then shows right or wrong;
-          // the others dim a little. Nothing disappears
-          const from = d.b.style.transform || 'none';
-          const lift = Math.round(limit() + 18);
-          d.b.style.transition = 'none';
-          d.b.animate([
-            { transform: from },
-            { transform: `translate(0, -${lift}px) scale(1.09)`, offset: 0.3 },
-            { transform: 'translate(0, 6px) scale(0.985)', offset: 0.72 },
-            { transform: 'none' }
-          ], { duration: 420, easing: 'cubic-bezier(0.3, 0.7, 0.4, 1)', fill: 'forwards' });
-          opts.filter(o => o !== d.b).forEach(o => o.animate([{ opacity: 1 }, { opacity: 0.45 }], { duration: 200, fill: 'forwards' }));
-          setTimeout(() => { swallow = false; d.b.click(); }, 400);
+          buzz([10, 30, 14]);
+          // Dock just under the question, above the row of cards
+          const card = document.querySelector('.quiz .q-card');
+          const top = card ? Math.max(70, card.getBoundingClientRect().bottom - r.height * 0.55) : r.top - 140;
+          g.style.transition = calm ? 'none' : 'transform 0.24s cubic-bezier(0.2, 0.9, 0.3, 1.2)';
+          g.style.transform = `translate(0, ${Math.round(top - r.top)}px) scale(0.94)`;
+          g.classList.add('sent');
+          docked = { g, key: card ? card.textContent : '', index: opts.indexOf(d.b) };
+          setTimeout(() => { swallow = false; d.b.click(); }, calm ? 0 : 200);
         } else {
-          d.b.classList.remove('lifting', 'armed');
-          d.b.style.transition = calm ? 'none' : 'transform 0.42s cubic-bezier(0.2, 1.7, 0.35, 1)';
-          d.b.style.transform = '';
+          g.style.transition = calm ? 'none' : 'transform 0.3s cubic-bezier(0.2, 1.5, 0.4, 1)';
+          g.style.transform = 'none';
+          setTimeout(() => { g.remove(); d.b.style.visibility = ''; }, calm ? 0 : 300);
         }
       };
       box.addEventListener('pointerup', end);
@@ -133,7 +141,7 @@
     quiz.classList.add('has-tiles');
     show();
   }
-  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); }); };
+  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); dock(); }); };
   // Apps render by replacing the page's content: set up again after each change
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
   window.ToyboxStudy = { setup, drawer };
