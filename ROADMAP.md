@@ -199,7 +199,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   up (finger or mouse) like sending a message: a copy of the card follows the finger one to one, clicks ready past
   64 px (course-coloured edge, a short buzz on phones that can vibrate), and on release shoots up and docks under the
   question, where it turns green or red and stays until the next question (its place in the row stays empty); let go
-  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. In "put the words in order" questions the build area
+  and the tiles fold away under one button ("단어 조각 펼치기 / 접기"): each question starts folded so it is read first,
+  and once opened they stay open while the same question is on screen. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until

@@ -115,28 +115,29 @@
     mark();
   }
   // "Put the words in order": the build area and the word tiles fold away with one button, so the question can
-  // be read in full, and unfold again to answer. The choice holds while the same question is open
+  // be read in full, and unfold again to answer. Each question starts folded (read it first); once opened the
+  // tiles stay open while the same question is on screen
   const TILES = { en: ['Hide the words', 'Show the words'], fr: ['Masquer les mots', 'Afficher les mots'], 'zh-Hans': ['收起词块', '展开词块'],
     ja: ['単語を閉じる', '単語を開く'], ko: ['단어 조각 접기', '단어 조각 펼치기'] };
-  let foldedFor = null;
+  let openFor = null;
   function drawer() {
     if (!document.body.classList.contains('fit')) return;
     const quiz = document.querySelector('.quiz'), build = quiz && quiz.querySelector(':scope > .build');
     if (!build || (build.previousElementSibling && build.previousElementSibling.classList.contains('tiles-btn'))) return;
     const card = quiz.querySelector('.q-card');
     const key = card ? card.textContent : '';
-    if (foldedFor !== null && foldedFor !== key) foldedFor = null;
+    if (openFor !== null && openFor !== key) openFor = null;
     const lang = document.documentElement.lang || 'en';
     const L = TILES[lang] || TILES[lang.split('-')[0]] || TILES.en;
     const btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'tiles-btn';
     const show = () => {
-      const closed = foldedFor === key;
+      const closed = openFor !== key;
       quiz.classList.toggle('tiles-folded', closed);
       btn.textContent = L[closed ? 1 : 0];
       btn.setAttribute('aria-expanded', String(!closed));
     };
-    btn.addEventListener('click', e => { e.stopPropagation(); foldedFor = foldedFor === key ? null : key; show(); });
+    btn.addEventListener('click', e => { e.stopPropagation(); openFor = openFor === key ? null : key; show(); });
     build.before(btn);
     quiz.classList.add('has-tiles');
     show();
