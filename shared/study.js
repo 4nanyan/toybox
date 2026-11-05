@@ -1,30 +1,39 @@
 // Shared practice screen helper for every Toybox study app (with shared/study.css).
-// While practising (body.fit), a long question or long answers would make the question card scroll. This
-// shrinks the card's content and the answers step by step (CSS zoom) until everything fits, and resets the
-// size for the next question. Browsers without zoom keep the inside scroll as a fallback.
+// Long answers (whole replies or sentences) don't fit four to a screen, so while practising (body.fit) they become
+// a row of large cards to swipe through, with numbered circles 1-4 under them; tap the one you want. The answer
+// buttons stay the app's own (same data and keys), so every app gets this without changes of its own.
 (function () {
-  const STEPS = [1, 0.92, 0.85, 0.78, 0.72, 0.66];
-  let busy = false, queued = false;
-  function fit() {
-    if (busy) { queued = true; return; }
-    if (!document.body.classList.contains('fit')) return;
-    const card = document.querySelector('.quiz .q-card:not(.holds-answers)');
-    if (!card) return;
-    busy = true;
-    const els = [...card.children, ...document.querySelectorAll('.quiz > .options, .quiz > .build, .quiz > .tiles')];
-    const over = () => card.scrollHeight > card.clientHeight + 2;
-    for (const z of STEPS) {
-      els.forEach(el => { el.style.zoom = z === 1 ? '' : String(z); });
-      if (!over()) break;
-    }
-    busy = false;
-    if (queued) { queued = false; fit(); }
-  }
+  const LONG = 16; // characters: an answer longer than this makes the row of cards
   let t = 0;
-  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(fit); };
-  // Apps render by replacing the page's content: refit after each change, on resize and once fonts load
+  function setup() {
+    if (!document.body.classList.contains('fit')) return;
+    const box = document.querySelector('.quiz > .options');
+    if (!box || box.dataset.carousel) return;
+    const opts = [...box.querySelectorAll('button')];
+    const long = opts.some(b => b.textContent.replace(/^\s*\d+/, '').trim().length > LONG);
+    box.dataset.carousel = long ? 'on' : 'off';
+    if (!long) return;
+    box.classList.add('carousel');
+    const dots = document.createElement('div');
+    dots.className = 'carousel-dots';
+    dots.innerHTML = opts.map((b, i) => `<button type="button" data-go="${i}" aria-label="${i + 1}">${i + 1}</button>`).join('');
+    box.after(dots);
+    const mark = () => {
+      const w = box.clientWidth, i = Math.round(box.scrollLeft / Math.max(1, opts[0].offsetWidth + 10));
+      [...dots.children].forEach((d, k) => d.classList.toggle('on', k === Math.min(i, opts.length - 1)));
+    };
+    box.addEventListener('scroll', mark, { passive: true });
+    dots.addEventListener('click', e => {
+      const d = e.target.closest('[data-go]');
+      if (d) opts[Number(d.dataset.go)].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
+    });
+    // After answering, show the card that was right
+    const right = opts.findIndex(b => b.classList.contains('right'));
+    if (right > 0) opts[right].scrollIntoView({ block: 'nearest', inline: 'center' });
+    mark();
+  }
+  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(setup); };
+  // Apps render by replacing the page's content: set up again after each change
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
-  window.addEventListener('resize', later);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(later);
-  window.ToyboxFit = { fit };
+  window.ToyboxStudy = { setup };
 })();

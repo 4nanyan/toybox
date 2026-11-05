@@ -193,9 +193,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   While practising, the page fills the screen and never scrolls; the answers sit at the bottom (thumb zone,
   always in the same place) and the question stands centred above them without a box, a little larger when
   there is room (a long question starts at the top and scrolls inside, "safe" centring) (Hiragana and Hangul, whose card holds its answers, use `.holds-answers`), and the answer, the explanation and Next rise in a bottom sheet
-  (`.answer-sheet.up`). `shared/study.js` shrinks a long question and long
-  answers step by step (CSS zoom, down to 0.66) until they fit, so even HSK 6 conversations need no scrolling on a
-  375x667 screen; browsers without zoom keep the inside scroll. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  (`.answer-sheet.up`). `shared/study.js` turns long answers (over 16
+  characters: conversation replies, sentences) into a row of large cards to swipe, one at a time, with numbered
+  circles 1-4 under it; tap the one you want (keys 1-4 still work). Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until

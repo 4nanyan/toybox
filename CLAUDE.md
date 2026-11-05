@@ -31,7 +31,7 @@ This repository is public. Never put personal or sensitive information in it:
 - One shared platform for every language: a study app is built from the shared parts so any course (and any
   future language) works and looks the same. Practice uses shared/study.css and shared/study.js (body.fit, .page > .quiz > .q-card,
   answers, then an .answer-sheet that rises with the feedback, the explanation and Next), so practice fills the
-  phone screen without scrolling (long content shrinks step by step to fit) and nothing moves when a card is answered; lists and lessons scroll. Keep new
+  phone screen without scrolling (long answers become a row of cards to swipe, with numbered circles) and nothing moves when a card is answered; lists and lessons scroll. Keep new
   apps compatible with it and with shared/toybox.js, shared/review.js and shared/cafe.js rather than copying.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
