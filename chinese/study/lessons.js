@@ -5,13 +5,12 @@
 window.ZH_LESSONS = {
   tones: [
     {
-      ex: [['妈', 'mā', { en: 'mom', fr: 'maman', ja: '母', ko: '엄마' }], ['麻', 'má', { en: 'hemp', fr: 'chanvre', ja: '麻', ko: '삼베' }],
-        ['马', 'mǎ', { en: 'horse', fr: 'cheval', ja: '馬', ko: '말' }], ['骂', 'mà', { en: 'to scold', fr: 'gronder', ja: '叱る', ko: '꾸짖다' }],
-        ['吗', 'ma', { en: 'question word', fr: 'mot interrogatif', ja: '疑問の助詞', ko: '의문 조사' }]],
-      en: { h: 'Four tones and a light one', p: ['In Chinese the pitch of your voice is part of the word. The same syllable <b>ma</b> means five different things depending on its tone.', 'Tap each example to hear it. Listen to the melody, not just the sounds.'] },
-      fr: { h: 'Quatre tons et un ton léger', p: ['En chinois, la hauteur de la voix fait partie du mot. La même syllabe <b>ma</b> a cinq sens selon son ton.', 'Touchez chaque exemple pour l’écouter. Écoutez la mélodie, pas seulement les sons.'] },
-      ja: { h: '4つの声調と軽声', p: ['中国語では声の高さの動きも単語の一部です。同じ <b>ma</b> でも、声調によって5つの違う意味になります。', '例をタップして聞いてみましょう。音だけでなく、メロディーに耳を傾けてください。'] },
-      ko: { h: '네 개의 성조와 가벼운 소리', p: ['중국어는 목소리의 높낮이가 단어의 일부예요. 같은 <b>ma</b>라도 성조에 따라 다섯 가지 뜻이 돼요.', '예시를 눌러 들어 보세요. 소리보다 멜로디에 귀를 기울이세요.'] }
+      ex: [['搭', 'dā', { en: 'to put up', fr: 'monter', ja: '架ける', ko: '걸치다' }], ['答', 'dá', { en: 'to answer', fr: 'répondre', ja: '答える', ko: '대답하다' }],
+        ['打', 'dǎ', { en: 'to hit', fr: 'frapper', ja: '打つ', ko: '치다' }], ['大', 'dà', { en: 'big', fr: 'grand', ja: '大きい', ko: '크다' }]],
+      en: { h: 'Four tones and a light one', p: ['In Chinese the pitch of your voice is part of the word. The same syllable <b>da</b> means four different things depending on its tone.', 'Tap each example to hear it. Listen to the melody, not just the sounds.'] },
+      fr: { h: 'Quatre tons et un ton léger', p: ['En chinois, la hauteur de la voix fait partie du mot. La même syllabe <b>da</b> a quatre sens selon son ton.', 'Touchez chaque exemple pour l’écouter. Écoutez la mélodie, pas seulement les sons.'] },
+      ja: { h: '4つの声調と軽声', p: ['中国語では声の高さの動きも単語の一部です。同じ <b>da</b> でも、声調によって4つの違う意味になります。', '例をタップして聞いてみましょう。音だけでなく、メロディーに耳を傾けてください。'] },
+      ko: { h: '네 개의 성조와 가벼운 소리', p: ['중국어는 목소리의 높낮이가 단어의 일부예요. 같은 <b>da</b>라도 성조에 따라 네 가지 뜻이 돼요.', '예시를 눌러 들어 보세요. 소리보다 멜로디에 귀를 기울이세요.'] }
     },
     {
       chart: 'tones',
@@ -21,39 +20,39 @@ window.ZH_LESSONS = {
       ko: { h: '음높이 그림', p: ['성조는 1(편하게 낼 수 있는 가장 낮은 음)부터 5(가장 높은 음)까지 다섯 단계로 그려요.', '1성은 5에서 그대로, 2성은 3에서 5로 올라가고, 3성은 2에서 1로 내려갔다가 4로 올라가요. 4성은 5에서 1로 뚝 떨어져요. 선을 누르면 소리가 나와요.'] }
     },
     {
-      ex: [['妈', 'mā'], ['高', 'gāo'], ['书', 'shū'], ['飞', 'fēi']],
+      ex: [['搭', 'dā'], ['高', 'gāo'], ['书', 'shū'], ['飞', 'fēi']],
       en: { h: '1st tone: high and level', p: ['Like holding one note while singing. Start high and keep it there; don’t let it drop at the end.'] },
       fr: { h: '1er ton : haut et plat', p: ['Comme une note tenue en chantant. Partez haut et restez-y, sans retomber à la fin.'] },
       ja: { h: '第1声:高く平ら', p: ['歌で一つの音をのばすように。高めに始めて、最後まで下げずに保ちます。'] },
       ko: { h: '1성: 높고 평평하게', p: ['노래에서 한 음을 길게 끄는 느낌이에요. 높게 시작해서 끝까지 떨어뜨리지 마세요.'] }
     },
     {
-      ex: [['麻', 'má'], ['来', 'lái'], ['学', 'xué'], ['人', 'rén']],
+      ex: [['答', 'dá'], ['来', 'lái'], ['学', 'xué'], ['人', 'rén']],
       en: { h: '2nd tone: rising', p: ['Like a surprised “Huh?” or “Really?”. Start in the middle and go up.'] },
       fr: { h: '2e ton : montant', p: ['Comme un « Hein ? » ou « Vraiment ? » étonné. Partez du milieu et montez.'] },
       ja: { h: '第2声:上がる', p: ['驚いて「えっ?」と聞き返すように。真ん中から上へ上げます。'] },
       ko: { h: '2성: 올라가게', p: ['놀라서 "응?" 하고 되묻는 느낌이에요. 중간에서 시작해 위로 올리세요.'] }
     },
     {
-      ex: [['马', 'mǎ'], ['好', 'hǎo'], ['我', 'wǒ'], ['水', 'shuǐ']],
+      ex: [['打', 'dǎ'], ['好', 'hǎo'], ['我', 'wǒ'], ['水', 'shuǐ']],
       en: { h: '3rd tone: low', p: ['On its own it dips low and comes back up. In a sentence it usually just stays low (a “half third tone”), so think low and relaxed rather than up and down.'] },
       fr: { h: '3e ton : bas', p: ['Seul, il descend très bas puis remonte. Dans une phrase, il reste le plus souvent bas (« demi-troisième ton ») : pensez grave et détendu plutôt qu’à un aller-retour.'] },
       ja: { h: '第3声:低く', p: ['単独では低く下がってから上がります。文の中ではたいてい低いまま(半3声)なので、上下させるより「低くリラックス」を意識しましょう。'] },
       ko: { h: '3성: 낮게', p: ['혼자 읽을 때는 낮게 내려갔다가 올라와요. 문장 안에서는 대개 낮게만 머물러요(반3성). 그래서 오르내림보다 "낮고 편하게"를 기억하세요.'] }
     },
     {
-      ex: [['骂', 'mà'], ['是', 'shì'], ['去', 'qù'], ['四', 'sì']],
+      ex: [['大', 'dà'], ['是', 'shì'], ['去', 'qù'], ['四', 'sì']],
       en: { h: '4th tone: falling', p: ['A sharp drop from high to low, like a firm “No!” or “Go!”. Short and decisive.'] },
       fr: { h: '4e ton : descendant', p: ['Une chute nette du haut vers le bas, comme un « Non ! » ferme. Court et décidé.'] },
       ja: { h: '第4声:下がる', p: ['高いところから一気に下げます。きっぱり「ダメ!」と言うように、短く強く。'] },
       ko: { h: '4성: 뚝 떨어지게', p: ['높은 곳에서 아래로 단번에 떨어뜨려요. 단호하게 "안 돼!" 하듯 짧고 힘 있게.'] }
     },
     {
-      ex: [['吗', 'ma'], ['的', 'de'], ['妈妈', 'māma'], ['谢谢', 'xièxie']],
-      en: { h: 'The light (neutral) tone', p: ['Short and light, with no mark. Particles such as 吗 and 的 have it, and so does the second syllable of many words.'] },
-      fr: { h: 'Le ton léger (neutre)', p: ['Court et léger, sans signe. Les particules comme 吗 et 的 l’ont, ainsi que la seconde syllabe de nombreux mots.'] },
-      ja: { h: '軽声', p: ['短く軽く、記号はつきません。吗 や 的 などの助詞や、多くの単語の2音節目が軽声です。'] },
-      ko: { h: '경성 (가벼운 소리)', p: ['짧고 가볍게, 성조 부호가 없어요. 吗, 的 같은 조사나 많은 단어의 두 번째 음절이 경성이에요.'] }
+      ex: [['吧', 'ba'], ['呢', 'ne'], ['哥哥', 'gēge'], ['谢谢', 'xièxie']],
+      en: { h: 'The light (neutral) tone', p: ['Short and light, with no mark. Particles such as 吧 and 呢 have it, and so does the second syllable of many words.'] },
+      fr: { h: 'Le ton léger (neutre)', p: ['Court et léger, sans signe. Les particules comme 吧 et 呢 l’ont, ainsi que la seconde syllabe de nombreux mots.'] },
+      ja: { h: '軽声', p: ['短く軽く、記号はつきません。吧 や 呢 などの助詞や、多くの単語の2音節目が軽声です。'] },
+      ko: { h: '경성 (가벼운 소리)', p: ['짧고 가볍게, 성조 부호가 없어요. 吧, 呢 같은 조사나 많은 단어의 두 번째 음절이 경성이에요.'] }
     },
     {
       ex: [['好', 'hǎo'], ['北', 'běi'], ['六', 'liù'], ['对', 'duì'], ['女', 'nǚ']],
