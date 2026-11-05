@@ -15,10 +15,10 @@ window.ZH_LESSONS = {
     },
     {
       chart: 'tones',
-      en: { h: 'The pitch chart', p: ['Tones are drawn on a scale from 1 (your lowest comfortable note) to 5 (your highest).', '1st tone stays at 5. 2nd rises from 3 to 5. 3rd dips from 2 down to 1 and back up to 4. 4th falls from 5 to 1.'] },
-      fr: { h: 'Le schéma des hauteurs', p: ['On représente les tons sur une échelle de 1 (votre note la plus basse) à 5 (la plus haute).', '1er ton : reste à 5. 2e : monte de 3 à 5. 3e : descend de 2 à 1 puis remonte à 4. 4e : chute de 5 à 1.'] },
-      ja: { h: '声の高さの図', p: ['声調は 1(自分の楽に出せる一番低い音)から 5(一番高い音)までの5段階で表します。', '第1声は5のまま。第2声は3から5へ上がる。第3声は2から1へ下がってから4へ。第4声は5から1へ一気に下がる。'] },
-      ko: { h: '음높이 그림', p: ['성조는 1(편하게 낼 수 있는 가장 낮은 음)부터 5(가장 높은 음)까지 다섯 단계로 그려요.', '1성은 5에서 그대로, 2성은 3에서 5로 올라가고, 3성은 2에서 1로 내려갔다가 4로 올라가요. 4성은 5에서 1로 뚝 떨어져요.'] }
+      en: { h: 'The pitch chart', p: ['Tones are drawn on a scale from 1 (your lowest comfortable note) to 5 (your highest).', '1st tone stays at 5. 2nd rises from 3 to 5. 3rd dips from 2 down to 1 and back up to 4. 4th falls from 5 to 1. Tap a line to hear it.'] },
+      fr: { h: 'Le schéma des hauteurs', p: ['On représente les tons sur une échelle de 1 (votre note la plus basse) à 5 (la plus haute).', '1er ton : reste à 5. 2e : monte de 3 à 5. 3e : descend de 2 à 1 puis remonte à 4. 4e : chute de 5 à 1. Touchez une courbe pour l’écouter.'] },
+      ja: { h: '声の高さの図', p: ['声調は 1(自分の楽に出せる一番低い音)から 5(一番高い音)までの5段階で表します。', '第1声は5のまま。第2声は3から5へ上がる。第3声は2から1へ下がってから4へ。第4声は5から1へ一気に下がる。線をタップすると音が聞けます。'] },
+      ko: { h: '음높이 그림', p: ['성조는 1(편하게 낼 수 있는 가장 낮은 음)부터 5(가장 높은 음)까지 다섯 단계로 그려요.', '1성은 5에서 그대로, 2성은 3에서 5로 올라가고, 3성은 2에서 1로 내려갔다가 4로 올라가요. 4성은 5에서 1로 뚝 떨어져요. 선을 누르면 소리가 나와요.'] }
     },
     {
       ex: [['妈', 'mā'], ['高', 'gāo'], ['书', 'shū'], ['飞', 'fēi']],
