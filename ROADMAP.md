@@ -196,13 +196,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   (`.answer-sheet.up`). `shared/study.js` turns long answers (over 16
   characters: conversation replies, sentences) into a row of large cards to swipe, one at a time, with numbered
   circles 1-4 under it; tap the one you want (keys 1-4 still work), or swipe it
-  up (finger or mouse): it follows, flies away past the threshold and is chosen, or settles back if let go early. Feel: the card grows
-  and its shadow deepens as it rises, a little resistance past the threshold, a course-coloured edge and a short
-  buzz (phones that can vibrate) when it is ready, then on release it pops up once more and lands back in its place,
-  where it turns green or red (the answer sheet waits a moment so this is seen) while the other cards dim;
-  an early release springs back with an overshoot. In "put the words in order" questions a button folds the
-  build area and the tiles away ("단어 조각 접기 / 펼치기") so a long question can be read in full; while they are open the
-  question gives up its room and scrolls inside. The choice holds while the same question is open. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  up (finger or mouse) like sending a message: a copy of the card follows the finger one to one, clicks ready past
+  64 px (course-coloured edge, a short buzz on phones that can vibrate), and on release shoots up and docks under the
+  question, where it turns green or red and stays until the next question (its place in the row stays empty); let go
+  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until

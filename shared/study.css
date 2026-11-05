@@ -49,16 +49,19 @@ body.fit .quiz.tiles-folded > .build, body.fit .quiz.tiles-folded > .tiles, body
 .tiles-btn[aria-expanded="false"]::after { transform: translateY(2px) rotate(-135deg); }
 .tiles-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 /* Long answers (shared/study.js): a row of large cards to swipe, one at a time, with numbered circles under it */
-/* (the row has invisible headroom above it, so a card swiped up stays visible as it rises over the question;
-   the headroom lets clicks through to the question underneath) */
-body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: -150px -16px -10px; padding: 152px 7% 14px; pointer-events: none;
+body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -16px; padding: 2px 7% 6px;
   scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
 body.fit .options.carousel::-webkit-scrollbar { display: none; }
-body.fit .options.carousel > button { pointer-events: auto; flex: 0 0 86%; scroll-snap-align: center; min-height: 116px; display: flex; align-items: center; gap: 10px; text-align: left; }
+body.fit .options.carousel > button { flex: 0 0 86%; scroll-snap-align: center; min-height: 116px; display: flex; align-items: center; gap: 10px; text-align: left; }
 /* Vertical gestures on a card are ours (swipe up to choose); sideways ones still scroll between cards */
 body.fit .options.carousel > button:not(:disabled) { touch-action: pan-x; user-select: none; -webkit-user-select: none; cursor: grab; will-change: transform; }
-body.fit .options.carousel > button.lifting { box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.08); z-index: 2; cursor: grabbing; }
-body.fit .options.carousel > button.armed { box-shadow: 0 0 0 2.5px var(--c, var(--text)), 0 22px 48px -12px rgba(0, 0, 0, 0.32); }
+/* The copy of a card being swiped up (shared/study.js), and the card once sent and docked under the question */
+.card-ghost { position: fixed; z-index: 15; margin: 0; pointer-events: none; will-change: transform;
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.08); }
+.card-ghost.armed { box-shadow: 0 0 0 2.5px var(--c, var(--text)), 0 22px 48px -12px rgba(0, 0, 0, 0.32); }
+.card-ghost.sent { box-shadow: 0 0 0 2px var(--c, var(--text)), 0 10px 24px -12px rgba(0, 0, 0, 0.25); }
+.card-ghost.is-right { box-shadow: 0 0 0 2.5px var(--good, #1f8a5b); background: var(--good-soft, #e3f3ea); }
+.card-ghost.is-wrong { box-shadow: 0 0 0 2.5px var(--bad, #c9352b); background: var(--bad-soft, #fbe7e5); }
 /* After a card is chosen, the sheet waits a moment so the card can be seen turning green or red */
 body.fit .options.carousel ~ .answer-sheet.up { animation-delay: 0.45s; }
 .carousel-tip { margin: -4px 0 0; text-align: center; font-size: 12px; color: var(--text-3, var(--text-2)); }
