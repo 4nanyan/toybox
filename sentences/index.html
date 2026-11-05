@@ -220,22 +220,22 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-05.19">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-05.20">
   <script src="../shared/study.js?v=2026-11-05.15" defer></script>
 </head>
 <body>
   <header class="bar">
     <a class="icon-btn" id="back" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
     <div class="bar-title"><strong id="title">Sentences</strong><span id="subtitle"></span></div>
-    <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg></button>
+    <button type="button" class="icon-btn" id="settings-btn" aria-haspopup="true" aria-expanded="false" aria-controls="settings"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg></button>
+    <div class="settings" id="settings" hidden>
+          <div class="set-row set-sounds"><button type="button" class="icon-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button><button type="button" class="icon-btn" id="sound-btn"></button></div>
+      <label class="set-row"><span id="lang-label">Language</span><select id="lang"></select></label>
+      <div class="set-row"><span id="auto-label">Auto next</span><label class="switch"><input type="checkbox" id="auto" aria-labelledby="auto-label"><span></span></label></div>
+      <div class="set-row"><button type="button" class="how-btn" id="how-btn"></button></div>
+      <div class="set-row"><button type="button" class="link-btn" id="reset"></button></div>
+    </div>
   </header>
-  <div class="settings" id="settings" hidden>
-        <div class="set-row set-sounds"><button type="button" class="icon-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button><button type="button" class="icon-btn" id="sound-btn"></button></div>
-    <label class="set-row"><span id="lang-label">Language</span><select id="lang"></select></label>
-    <div class="set-row"><span id="auto-label">Auto next</span><label class="switch"><input type="checkbox" id="auto" aria-labelledby="auto-label"><span></span></label></div>
-    <div class="set-row"><button type="button" class="how-btn" id="how-btn"></button></div>
-    <div class="set-row"><button type="button" class="link-btn" id="reset"></button></div>
-  </div>
   <main class="page" id="page"><p class="msg">…</p></main>
 
   <script src="i18n.js?v=2026-11-02.1"></script>
@@ -787,6 +787,9 @@
         next(); e.preventDefault();
       }
     });
+    // The settings card closes on a click outside it or on Escape, like the kana apps
+    document.addEventListener('click', e => { if (!$('settings').hidden && !e.target.closest('#settings, #settings-btn')) $('settings-btn').click(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('settings').hidden) { $('settings-btn').click(); $('settings-btn').focus(); } });
     $('settings-btn').addEventListener('click', () => {
       state.settings = !state.settings;
       $('settings').hidden = !state.settings;
