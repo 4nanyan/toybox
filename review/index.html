@@ -402,8 +402,8 @@
       },
       {
         // Sentence app: English and French sentences (column 0 English, 1 French; translations in the others)
-        re: /^(en|fr)-(a1|a2|b1|b2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/,
-        course: m => (m[1] === 'en' ? 'english' : 'french'), file: m => `../sentences/data/${m[2]}.js?v=2026-10-31.3`, global: 'SENTENCES',
+        re: /^(en|fr)-(a1|a2|b1|b2|c2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/,
+        course: m => (m[1] === 'en' ? 'english' : 'french'), file: m => `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-05.1' : '2026-10-31.3'}`, global: 'SENTENCES',
         items(D, m) {
           const col = m[1] === 'en' ? 0 : 1, { start, rows } = slice(D.rows[m[3]], D.parts[m[3]], Number(m[4]));
           return rows.map((r, i) => ({ key: `s${start + i + 1}`, raw: r[col], text: plain(r[col]), chunk: (r[col].match(/\[([^\]]+)\]/) || [, ''])[1], row: r }));
