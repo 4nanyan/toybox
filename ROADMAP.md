@@ -189,6 +189,12 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Right answers move on by themselves (after the word or sentence is spoken); a wrong answer waits
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
+- Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until
+  something is mastered: short sections in en/fr/ja/ko with examples to tap and hear, a pitch chart on Chao's
+  five-level scale (55, 35, 214, 51), mark placement, tone changes (3+3, 不, 一), aspiration (b/p), the j q x and
+  retroflex groups, the buzzing i, simple, compound and nasal finals, and spelling shortcuts (iu, ui, un, ü → u).
+  Content: `chinese/study/lessons.js`, loaded only by pinyin parts. A lesson tab can be added to other parts the
+  same way.
 - Part names and themes (all of Chinese): every part has a short name in every UI language, shown on the level
   page (with "Part n" under it), in the next-part card, in the study app's title and under each arcade stage.
   Names live in data.js (`titles`) and in the generated `PART_TITLES` block of shared/toybox.js (one line per set,
