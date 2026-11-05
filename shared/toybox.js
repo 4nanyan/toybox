@@ -1289,7 +1289,7 @@
             <span class="meter"><span class="meter-fill" style="width:${overallPct(course)}%"></span></span>
             <span>${T.overall(overallPct(course))}</span>
           </div>
-          <a class="arcade-mini" href="${root}arcade/#${course.id}">▶ ${T.arcadeCourse}</a>
+          <a class="arcade-mini" href="${root}arcade/#${course.id}"><span>${T.arcadeCourse}</span>${ICON_ARROW}</a>
         </section>
         ${reviewBanner(course, false)}${reviewDist(course)}
         ${next ? featureCard(course, next, nextLabel) : ''}

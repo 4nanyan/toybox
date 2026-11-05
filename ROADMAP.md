@@ -188,6 +188,8 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Right answers move on by themselves (after the word or sentence is spoken); a wrong answer waits
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
+- Two moods, kept apart: learning pages are calm and quiet (paper colours, hairlines, no neon or glow; the course
+  page's way to the arcade is a hairline text link), and the arcade alone goes loud (neon, motion, fanfare).
 - Learning pages are light only (no dark mode): calm paper colours suit study. Every page declares
   `color-scheme: only light` so browsers don't darken it by themselves. The arcade keeps its neon dark look.
 - Home, course pages and study apps play lo-fi cafe music (`shared/cafe.js`, loaded by `toybox.js` on the
