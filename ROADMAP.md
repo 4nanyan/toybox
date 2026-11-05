@@ -199,7 +199,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   up (finger or mouse) like sending a message: a copy of the card follows the finger one to one, clicks ready past
   64 px (course-coloured edge, a short buzz on phones that can vibrate), and on release shoots up and docks under the
   question, where it turns green or red and stays until the next question (its place in the row stays empty); let go
-  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. In "put the words in order" questions the build area
+  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. On a laptop a two-finger swipe up on the trackpad (no click)
+  sends the card the same way. In "put the words in order" questions the build area
   and the tiles fold away under one button ("단어 조각 펼치기 / 접기"): each question starts folded so it is read first,
   and once opened they stay open while the same question is on screen. Answers in the 2x2 grid all have one height (76 px, 64 px on short
   screens, room for two lines), so a long meaning never makes its box or row taller, and a note in brackets at the

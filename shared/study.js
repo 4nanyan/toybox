@@ -71,18 +71,24 @@
         }
         if (!drag.up) return;
         e.preventDefault();
-        const lift = Math.max(0, dy);
-        drag.ghost.g.style.transform = `translate(${dx * 0.5}px, ${-lift}px) rotate(${dx * 0.03}deg) scale(${1 + Math.min(1, lift / limit()) * 0.04})`;
-        const armed = lift > limit();
-        if (armed !== drag.armed) { drag.armed = armed; drag.ghost.g.classList.toggle('armed', armed); if (armed) buzz(8); }
+        follow(drag, dx, dy);
       });
+      const follow = (d, dx, dy) => {
+        const lift = Math.max(0, dy);
+        d.ghost.g.style.transform = `translate(${dx * 0.5}px, ${-lift}px) rotate(${dx * 0.03}deg) scale(${1 + Math.min(1, lift / limit()) * 0.04})`;
+        const armed = lift > limit();
+        if (armed !== d.armed) { d.armed = armed; d.ghost.g.classList.toggle('armed', armed); if (armed) buzz(8); }
+      };
       const end = e => {
         if (!drag || e.pointerId !== drag.id) return;
         const d = drag; drag = null;
         if (!d.up) return;
+        release(d, e.type === 'pointerup' && d.armed);
+      };
+      const release = (d, send) => {
         swallow = true; setTimeout(() => { swallow = false; }, 450);
         const { g, r } = d.ghost;
-        if (e.type === 'pointerup' && d.armed) {
+        if (send) {
           buzz([10, 30, 14]);
           // Dock just under the question, above the row of cards
           const card = document.querySelector('.quiz .q-card');
@@ -100,6 +106,29 @@
       };
       box.addEventListener('pointerup', end);
       box.addEventListener('pointercancel', end);
+      // Two-finger swipe up on a trackpad (no click) does the same: the wheel deltas move the copy, and the card is
+      // sent once the gesture stops past the threshold. Sideways gestures keep scrolling the row; inertia that
+      // follows a sent or cancelled card is ignored until the trackpad goes quiet. The listener is passive (the page
+      // never scrolls in practice anyway), so it never slows down sideways scrolling of the row
+      let wheel = null, quietAt = 0, quiet = 0;
+      box.addEventListener('wheel', e => {
+        if (drag || e.ctrlKey) return;
+        const now = performance.now();
+        if (!wheel) {
+          if (now < quietAt) { quietAt = now + 160; return; }
+          if (e.deltaMode !== 0 || e.deltaY <= 0 || Math.abs(e.deltaY) < Math.abs(e.deltaX) * 1.2) return;
+          const b = e.target.closest('button') || opts[[...dots.children].findIndex(d => d.classList.contains('on'))];
+          if (!b || b.disabled) return;
+          wheel = { b, dx: 0, dy: 0, armed: false, ghost: ghostOf(b) };
+          b.style.visibility = 'hidden';
+        }
+        wheel.dx -= e.deltaX * 0.3; wheel.dy += e.deltaY;
+        follow(wheel, wheel.dx, wheel.dy);
+        clearTimeout(quiet);
+        // Sent as soon as it is well past the threshold, or when the fingers stop
+        const go = () => { const d = wheel; wheel = null; quietAt = performance.now() + 160; release(d, d.armed); };
+        if (wheel.dy > limit() * 1.6) go(); else quiet = setTimeout(go, 140);
+      }, { passive: true });
       // A drag that lifted a card is not also a tap
       box.addEventListener('click', e => { if (swallow) { e.stopPropagation(); e.preventDefault(); } }, true);
       const lang = document.documentElement.lang || 'en';
