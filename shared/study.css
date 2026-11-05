@@ -38,5 +38,5 @@ body.fit .answer-sheet .feedback:empty { display: none; }
   body.fit .answer-sheet { padding-bottom: calc(env(safe-area-inset-bottom) + 72px); }
 }
 @media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
-@media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
+@media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; padding: 3px; } body.fit .tabs button { padding: 6px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
   body.fit .opt { min-height: 0; padding-top: 10px; padding-bottom: 10px; } body.fit .line-opt { font-size: 17px; line-height: 1.35; } }
