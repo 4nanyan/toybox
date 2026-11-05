@@ -195,9 +195,11 @@ set the scope, but every new step should also pass this check: is it short, vari
   written by the build scripts; don't edit by hand). Words are grouped by theme: `chinese/tools/group_words.py <N>`
   sorts a level's words with `themes.classify` (English keywords, then characters, then part of speech) into
   parts of about 50 and writes "=== part: <themes>" lines into `hsk<N>-words.txt`; a theme with more than about
-  60 words fills parts of its own, sorted by first character (named with three of them: 움직임과 행동 · 安 办 保),
-  small themes share a part (사람 · 몸). HSK 1 is grouped by hand. Grammar parts are "Core patterns" and "More
-  patterns and nuance", conversation parts are named after their first three situations, idioms come in three
+  60 words fills parts of its own in frequency order (몸과 건강 · 기본, · 심화), small themes share a part.
+  `chinese/data/src/themes-override.txt` holds hand-picked themes for words the keywords miss, and
+  `chinese/data/src/part-names.txt` hand-written names for mixed parts and conversation parts (part numbers follow
+  the source, so check it after regrouping). HSK 1 is grouped by hand. Grammar parts are "Core patterns" and "More
+  patterns and nuance", conversation parts have hand-written names, idioms come in three
   themed parts (effort and success, people and feelings, situations and wisdom). Theme names: `themes.py`.
 - Two moods, kept apart: learning pages are calm and quiet (paper colours, hairlines, no neon or glow; the course
   page's way to the arcade is a hairline text link), and the arcade alone goes loud (neon, motion, fanfare).

@@ -4,7 +4,7 @@ Used by group_words.py (which sorts a level's words into themed parts) and build
 "=== part: <theme>" lines of a words file into part names). A theme that fills several parts is numbered
 (Work and business 1, 2, …). Grammar parts use the g-… names; HSK 1 has its own names.
 """
-import re
+import os, re
 
 NAMES = {
     # HSK 1 (hand-grouped)
@@ -35,6 +35,18 @@ NAMES = {
     'ideas': ('Ideas and abstract words', 'Idées et notions abstraites', '抽象概念', '抽象的な言葉', '추상적인 말'),
     'describe': ('Describing things', 'Décrire les choses', '描述事物', '物事を描く言葉', '묘사하는 말'),
     'linking': ('Linking words and adverbs', 'Mots de liaison et adverbes', '连接词与副词', 'つなぎの言葉と副詞', '연결어와 부사'),
+    'mind': ('Thinking and deciding', 'Penser et décider', '思考与决定', '考える・決める', '생각하고 결정하기'),
+    'social': ('Getting along with people', 'Vivre avec les autres', '与人相处', '人と関わる', '사람과 어울리기'),
+    'move': ('Moving and handling things', 'Bouger et manier', '动作与操作', '体を動かす・物を扱う', '움직이고 다루기'),
+    'getdone': ('Getting things done', 'Mener à bien', '办事与完成', '物事を進める', '일을 해내기'),
+    'have': ('Having, giving and receiving', 'Avoir, donner, recevoir', '拥有、给予与接受', '持つ・与える・受け取る', '갖고 주고받기'),
+    'looks': ('Size, shape and colour', 'Taille, forme et couleur', '大小、形状与颜色', '大きさ・形・色', '크기, 모양, 색'),
+    'quality': ('Good, bad and how good', 'Bon, mauvais et à quel point', '好坏与程度', '良し悪し', '좋고 나쁨'),
+    'manner': ('How things are and happen', 'Comment sont les choses', '状态与方式', '様子と状態', '상태와 방식'),
+    'plans': ('Plans, ways and stages', 'Plans, méthodes et étapes', '计划、方法与阶段', '計画・方法・段階', '계획, 방법, 단계'),
+    'adverbs': ('Adverbs of time and degree', 'Adverbes de temps et de degré', '时间与程度副词', '時間と程度の副詞', '시간과 정도의 부사'),
+    'logic': ('Linking ideas', 'Relier les idées', '连接观点', '考えをつなぐ', '생각을 잇는 말'),
+    'grammar': ('Prepositions and particles', 'Prépositions et particules', '介词与助词', '前置詞と助詞', '전치사와 조사'),
     # Grammar parts
     'g-first': ('First sentence patterns', 'Premières structures', '最基础的句型', 'はじめての文型', '첫 문장 패턴'),
     'g-core': ('Core patterns', 'Structures essentielles', '核心句型', '基本の文型', '핵심 문형'),
@@ -61,14 +73,30 @@ SHORT = {
     'change': ('Change', 'Changement', '变化', '変化', '변화'), 'actions': ('Actions', 'Actions', '动作', '動作', '행동'),
     'describe': ('Describing', 'Décrire', '描述', '描写', '묘사'), 'ideas': ('Ideas', 'Idées', '概念', '概念', '개념'),
     'linking': ('Linking words', 'Liaisons', '连接词', 'つなぎ言葉', '연결어'),
+    'mind': ('Thinking', 'Penser', '思考', '考える', '생각'), 'social': ('Getting along', 'Relations', '相处', '人付き合い', '어울리기'),
+    'move': ('Moving', 'Bouger', '动作', '動作', '움직임'), 'getdone': ('Getting things done', 'Mener à bien', '办事', '物事を進める', '일 처리'),
+    'have': ('Giving and receiving', 'Donner et recevoir', '给予与接受', '授受', '주고받기'),
+    'looks': ('Size and colour', 'Taille et couleur', '大小与颜色', '大きさと色', '크기와 색'),
+    'quality': ('Good and bad', 'Bon et mauvais', '好坏', '良し悪し', '좋고 나쁨'),
+    'manner': ('How things are', 'États', '状态', '様子', '상태'), 'plans': ('Plans and ways', 'Plans et méthodes', '计划与方法', '計画と方法', '계획과 방법'),
+    'adverbs': ('Adverbs', 'Adverbes', '副词', '副詞', '부사'), 'logic': ('Linking ideas', 'Liaisons', '关联词', '接続', '연결어'),
+    'grammar': ('Prepositions', 'Prépositions', '介词', '前置詞', '전치사'),
 }
 ORDER = ['people', 'body', 'feelings', 'food', 'home', 'money', 'work', 'study', 'travel', 'nature', 'time',
-         'society', 'culture', 'science', 'talk', 'change', 'actions', 'describe', 'ideas', 'linking']
+         'society', 'culture', 'science', 'talk', 'mind', 'social', 'move', 'getdone', 'have', 'change', 'actions',
+         'looks', 'quality', 'manner', 'describe', 'plans', 'ideas', 'adverbs', 'logic', 'grammar', 'linking']
+
+
+STAGE = [('Basics', 'Les bases', '基础', '基本', '기본'), ('Going further', 'Pour aller plus loin', '进阶', '発展', '심화'),
+         ('More', 'Encore plus', '拓展', 'さらに', '더 나아가기')]
 
 
 def title(themes, samples=''):
     """Part name from its themes: one theme by its full name (with sample characters when it fills several
     parts), several small themes by their short names joined with a middle dot."""
+    if len(themes) == 1 and '#' in themes[0]:
+        th, k = themes[0].split('#'); t, st = NAMES[th], STAGE[min(int(k), 3) - 1]
+        return {l: f'{t[i]} · {st[i]}' for i, l in enumerate(LANGS)}
     if len(themes) == 1:
         t = NAMES[themes[0]]
         return {l: (f'{t[i]} · {samples}' if samples else t[i]) for i, l in enumerate(LANGS)}
@@ -143,6 +171,11 @@ KEYS = [
                'reason effect influence affect lead because therefore so since thus succeed success fail failure '
                'turn convert transform raise rise fall drop'),
 ]
+EXTRA = {'food': 'tomato potato tofu bean beans peanut corn vegetable vegetables pear peach orange lemon strawberry melon cabbage garlic onion pepper ginger noodle flour sauce vinegar honey dessert biscuit chocolate icecream ice-cream cream steamed bun porridge cereal seafood shrimp crab lamb mutton duck sausage ham butter cheese yogurt beverage alcohol liquor brew roast fry fried boil boiled steam bake chew swallow appetite nutrition nutritious vitamin protein diet', 'home': 'jeans trousers pants skirt dress coat jacket sweater sock socks glove gloves scarf tie belt button pocket wallet purse cupboard cabinet drawer shelf curtain carpet pillow blanket quilt sheet mattress sink tap faucet stove fridge refrigerator oven pot pan knife fork spoon plate tray basket bucket broom brush comb toothbrush toothpaste shampoo tissue scissors ruler rope chain bell candle match lighter battery bulb fan heater air-conditioner apartment flat yard garden gate fence roof stairs elevator lift balcony laundry iron sew needle thread', 'nature': 'rose butterfly bamboo dragon wing wings feather tail nest bee ant mosquito fly snake frog turtle rabbit mouse rat monkey bear wolf fox deer elephant lion duck goose chicken hen cattle whale dolphin shark seed root branch trunk fruit blossom bloom pine willow lotus jade gold silver iron copper metal mineral coal oil gas sand mud dust smoke fire flame thunder lightning rainbow typhoon flood drought earthquake volcano coast shore beach valley cave hill peak field meadow pond stream waterfall ash grey', 'culture': 'ceremony festival celebration anniversary champion championship match competition contest score team player coach referee medal race marathon olympic chess cards toy kite puppet calligraphy brush ink opera drama comedy tragedy cartoon animation exhibition gallery sculpture instrument piano violin guitar drum flute melody rhythm lyrics album band orchestra stage audience fan fans ticket celebrity star fashion style design pattern decoration costume mask', 'science': 'keyboard mouse screen monitor printer camera phone mobile app application download upload click password account file folder robot satellite rocket space planet laser chip battery code program function data database calculation calculate formula physics chemistry biology mathematics math geography astronomy microscope telescope laboratory research survey statistics', 'money': 'brand price prices bargain purchase sale sales shopkeeper wholesale retail package packaging parcel delivery express courier coupon membership warranty refund exchange invoice budget economical luxury', 'work': 'resume cv director head chief leader secretary assistant engineer lawyer accountant clerk worker labour labor department section unit position post promotion duty task tasks team staff crew partner competitor client customer service', 'study': 'unit lesson chapter page exercise exercises quiz score scores certificate diploma scholarship tuition campus dormitory semester term graduate graduation enrol enroll lecture seminar notes note brush ruler pencil eraser', 'body': 'sweat tears tear blood pulse sneeze vomit dizzy allergy allergic disabled blind deaf pregnant birth born death die dead alive age aged elderly youth beauty shape figure posture gesture smile laugh cry', 'time': 'era times decade period stage phase moment instant duration deadline schedule calendar anniversary average thickness width depth length height size volume capacity scale rate ratio proportion degree level grade total sum rest remainder majority minority'}
+NEW = {'mind': 'think thought consider decide decision choose choice select plan intend intention hope expect expectation imagine imagination realize realise notice recognize recognise remember memory recall forget doubt suspect believe trust judge judgment judgement compare analyse analyze conclude conclusion predict guess estimate assume suppose wonder dream wish desire want prefer focus concentrate attention attentive look forward regard treat as count as', 'social': 'help comfort console praise compliment blame criticize criticise scold threaten threat invite invitation consult consultation interact interaction compete competition argue quarrel fight cooperate cooperation support oppose opposition trust respect admire appreciate envy forgive apologise apologize thank welcome greet meet visit accompany get along care look after serve serve persuade convince cheat deceive lie trick bully tease joke flatter encourage inspire promise refuse reject agree permit allow forbid ask for request beg demand obey follow lead guide', 'move': 'grab catch hold carry lift raise lower push pull throw toss drop pick put place set lay hang stick paste tie bind wrap fold roll turn twist shake swing wave knock hit beat kick bite chew lick blow spit squeeze press rub scratch touch climb jump leap run walk step stand sit lie lean bend kneel crawl fly float sink swim dive slide slip fall cross pass enter exit leave arrive return head go come move approach chase escape flee hide burn lock unlock open shut close cut chop dig fill pour spill stir mix sweep wipe', 'getdone': 'carry out implement execute achieve accomplish realize realise complete finish start begin launch open convene hold organize organise arrange prepare design build construct create establish set up found develop produce manufacture make repair fix maintain keep preserve protect prevent avoid stop limit restrict control manage handle deal process apply use utilize utilise operate adopt combine form expand extend promote boost strengthen improve test check examine inspect review collect gather select sign fill delete record register submit apply', 'have': 'have own possess belong obtain gain get acquire receive accept take give offer provide supply send deliver hand lend borrow return lose keep save store occupy exist contain include consist share exchange swap pay owe', 'looks': 'big large huge enormous giant small tiny little long short tall high low wide broad narrow thick thin deep shallow heavy light round square flat sharp blunt straight curved bent smooth rough soft hard tight loose bright dark dim black white red yellow blue green purple pink brown grey gray colour color colourful colorful beautiful pretty handsome ugly cute neat tidy messy', 'quality': 'good bad perfect excellent great wonderful terrible awful fine nice poor superior inferior quality reasonable appropriate suitable proper fair favourable favorable lucky unlucky fortunate unfortunate useful useless valuable worthless important serious significant amazing remarkable capable skilled proficient talented clever smart stupid foolish correct wrong right true false real fake genuine high-end premium advanced elementary intermediate beginner basic', 'manner': 'quick fast rapid swift slow gradual sudden thorough complete temporary permanent stable steady constant close tight intimate loose cautious careful careless strict serious solemn busy free idle quiet noisy loud silent calm sufficient enough insufficient limited unlimited comprehensive overall general specific detailed consistent independent direct indirect simple complex complicated easy difficult hard clear vague obvious secret public private formal informal regular normal special unique common ordinary rare typical modern ancient old new original former current present recent', 'plans': 'plan proposal scheme project programme program method way means approach measure step steps stage phase process procedure link aspect angle point view perspective scope range scale function purpose use usage role effect goal aim target objective standard criterion principle rule mode model pattern form format structure system framework strategy policy task mission solution option alternative', 'adverbs': 'already still yet just ever never always often usually sometimes seldom rarely once again soon immediately suddenly gradually finally eventually originally actually really truly indeed certainly surely probably perhaps maybe almost nearly hardly barely very quite rather fairly extremely especially particularly mostly mainly only merely even also too either both all every each together alone', 'logic': 'and but or so because since therefore thus hence however although though while whereas if unless otherwise whether either neither nor besides moreover furthermore instead rather than not only even if as long as in case so that in order no matter whatever whenever wherever', 'grammar': 'by from to for about toward towards towards of at in on with without according regarding concerning as than via through along across among between before after until till during except'}
+KEYS = [(t, k + ' ' + EXTRA.get(t, '')) for t, k in KEYS]
+# Verbs, adjectives, abstract nouns and linking words get finer themes, tried after the concrete topics
+KEYS += [(t, NEW[t]) for t in ('mind', 'social', 'getdone', 'move', 'have', 'looks', 'quality', 'manner', 'plans')]
 KEYS = [(t, set(k.split())) for t, k in KEYS]
 # Characters in the word itself, tried when no English keyword matched
 CHARS = [
@@ -154,18 +187,34 @@ CHARS = [
     ('feelings', '情感爱怒喜悲怕愁恨羡慕骄傲'), ('talk', '说话言语谈讲论议问答思认识知懂解记忆'),
     ('change', '变化增减改发展降升'),
 ]
-POS_THEME = {'v': 'actions', 'vn': 'actions', 'a': 'describe', 'an': 'describe', 'ad': 'describe', 'b': 'describe',
+POS_THEME = {'v': 'actions', 'vn': 'actions', 'a': 'manner', 'an': 'manner', 'ad': 'manner', 'b': 'manner',
              'd': 'linking', 'c': 'linking', 'p': 'linking', 'u': 'linking', 'y': 'linking', 'r': 'linking',
              'q': 'time', 'qv': 'time', 'qt': 'time', 'm': 'time', 't': 'time', 'f': 'travel', 's': 'travel',
              'n': 'ideas', 'g': 'ideas', 'nr': 'people', 'nz': 'ideas', 'l': 'ideas'}
 
 
+# Hand-picked themes (chinese/data/src/themes-override.txt) win over everything else
+OVERRIDE = {}
+_op = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'src', 'themes-override.txt')
+if os.path.exists(_op):
+    for _l in open(_op, encoding='utf-8'):
+        if ':' in _l and not _l.startswith('#'):
+            _t, _ws = _l.split(':', 1)
+            assert _t.strip() in NAMES, _t
+            for _w in _ws.split(): OVERRIDE[_w] = _t.strip()
+
+
 def classify(meaning, pos, word=''):
+    if word in OVERRIDE:
+        return OVERRIDE[word]
     """Theme of a word from its English meaning (keywords), else from its part of speech."""
     p = (pos or '').split(',')[0]
     # Function words are linking words whatever their gloss says
     if p in ('d', 'c', 'p', 'u', 'y') or re.match(r'^\(', meaning):
-        return 'linking'
+        m = set(re.findall(r"[a-z]+", meaning.lower()))
+        if p == 'c' or m & set(NEW['logic'].split()) and p != 'p': return 'logic' if p != 'd' or m & {'but', 'so', 'therefore', 'however', 'although', 'if', 'because', 'thus', 'otherwise'} else 'adverbs'
+        if p in ('p', 'u', 'y') or re.match(r'^\(', meaning): return 'grammar'
+        return 'adverbs'
     words = set(re.findall(r"[a-z]+", meaning.lower().split(';')[0])) or set(re.findall(r"[a-z]+", meaning.lower()))
     for t, keys in KEYS:
         if words & keys:

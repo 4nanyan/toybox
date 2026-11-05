@@ -2,15 +2,14 @@
 
 Usage (from the repo root): python3 chinese/tools/group_words.py <N>
 Each word gets a theme (themes.classify: English keywords, then characters, then part of speech). A theme
-with more than about 60 words fills parts of its own, its words sorted by their first character so words
-that share it sit together (保护 保持 保证); smaller themes share a part. Inside a part words keep their
+with more than about 60 words fills parts of its own in frequency order (Basics, Going further); smaller
+themes share a part. Inside a part words keep their
 frequency order. The words file gets "=== part: <theme>[+<theme>…]" lines; build_level.py names the parts.
 Rerun build_level.py afterwards.
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from themes import classify, ORDER
-from pypinyin import lazy_pinyin
 
 n = int(sys.argv[1])
 SP = 'chinese/data/src/'
@@ -39,11 +38,11 @@ for t in ORDER:
     if len(ws) > BIG:
         close()
         k = max(2, round(len(ws) / T))
-        ws = sorted(ws, key=lambda w: (lazy_pinyin(w[0])[0], w[0], rank[w]))
+        # Split in frequency order: the first part has the commoner words (Basics), the next ones go further
         q, r = divmod(len(ws), k); start = 0
         for i in range(k):
             size = q + (1 if i < r else 0)
-            parts.append(([t], ws[start:start + size]))
+            parts.append(([f'{t}#{i + 1}'], ws[start:start + size]))
             start += size
         continue
     if len(cur_w) + len(ws) > MAX: close()
@@ -52,7 +51,7 @@ close()
 # A small leftover part joins the part before it when that part is also a mix of small themes
 fixed = []
 for themes, ws in parts:
-    if fixed and len(ws) < 25 and len(fixed[-1][0]) + len(themes) > 1 and len(fixed[-1][1]) + len(ws) <= 75 and fixed[-1][0][-1] != themes[0]:
+    if fixed and len(ws) < 25 and not any('#' in x for x in fixed[-1][0] + themes) and len(fixed[-1][0]) + len(themes) > 1 and len(fixed[-1][1]) + len(ws) <= 75 and fixed[-1][0][-1] != themes[0]:
         fixed[-1] = (fixed[-1][0] + themes, fixed[-1][1] + ws)
     else:
         fixed.append((themes, ws))
