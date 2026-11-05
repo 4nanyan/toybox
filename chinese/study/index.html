@@ -241,7 +241,7 @@
   </div>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-02.1"></script>
+  <script src="i18n.js?v=2026-11-05.1"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
   <script>
   (() => {
@@ -285,9 +285,11 @@
 
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
-    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu)-(words|grammar|talk|tones|initials|finals|idioms|phrases)-(\d{1,2})$/);
+    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|grammar|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
     const PINYIN_KINDS = ['tones', 'initials', 'finals'];
-    const WORD_KINDS = ['words', 'idioms', 'phrases'];
+    const WORD_KINDS = ['words', 'idioms', 'phrases', 'expressions', 'address', 'screen'];
+    // Idioms and spoken words may start their Japanese meaning with the same-character word ("岳父：…"); quizzes show only the explanation
+    const LEAD_KINDS = ['idioms', 'phrases', 'expressions', 'address', 'screen'];
     const prefs = Object.assign({ pinyin: true, sound: true, trad: false, autoNext: false }, store.get(PREFS_KEY) || {});
     // Auto next is off by default; the older 'auto' field was saved for everyone, so it is dropped
     delete prefs.auto;
@@ -374,7 +376,7 @@
     }
     const toneName = it => T.toneNames[it.tone];
     const meanOf = it => (kind === 'tones' ? toneName(it) : kind === 'talk' ? it.tr[LI[lang]] : it.mean[LI[lang]]);
-    const quizMean = it => (['idioms', 'phrases'].includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
+    const quizMean = it => (LEAD_KINDS.includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
     const isPinyin = () => PINYIN_KINDS.includes(kind);
     const sayText = it => (isPinyin() ? it.hz : kind === 'grammar' ? full(it) : it.zh);
     const full = it => it.sentence.replace('＿', it.zh);

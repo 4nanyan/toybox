@@ -10,7 +10,7 @@ window.ARCADE_I18N = {
   ],
   ui: {
     en: {
-      stage: n => `Stage ${n}`, stages: n => `${n} stages`, chooseStage: 'CHOOSE A STAGE', nextStage: n => `NEXT · STAGE ${n}`, stagesOf: x => `${x} stages`, mix: 'mix of the whole pack', cyIdioms: 'Idioms (chengyu)', cyPhrases: 'Sayings and slang',
+      stage: n => `Stage ${n}`, stages: n => `${n} stages`, chooseStage: 'CHOOSE A STAGE', nextStage: n => `NEXT · STAGE ${n}`, stagesOf: x => `${x} stages`, mix: 'mix of the whole pack', cyIdioms: 'Idioms (chengyu)', cyPhrases: 'Sayings and slang', zhTopics: { expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `about ${m} min`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `about ${h} h`)(h + 1) : m ? `about ${h} h ${m} min` : `about ${h} h`; },
       longRun: 'Long run: leaving the app pauses it, and ✕ shows how far you got.',
       modeTime: '60 seconds', modeAll: 'All cards', modeTimeHint: 'As many cards as you can in 60 seconds.', modeAllHint: 'Every card once, to the end. Misses come back later.',
@@ -32,7 +32,7 @@ window.ARCADE_I18N = {
       mineNote: 'Records count 60-second runs with all boxes. Playing here does not move words between review boxes.', stopped: 'STOPPED', life: 'Life', lifeZero: 'When life runs out', lifeGo: 'Keep playing', lifeStop: 'End the run', lifeGoHint: 'Even at zero you play on to the end. Only a run where life hit zero is not recorded.', lifeStopHint: 'The run ends at once, like a classic rhythm game.', failed: 'FAILED', failedNote: 'Life ran out, so this run is not recorded.', notRecorded: 'Not recorded'
     },
     fr: {
-      stage: n => `Étape ${n}`, stages: n => `${n} étapes`, chooseStage: 'CHOISIR UNE ÉTAPE', nextStage: n => `SUIVANT · ÉTAPE ${n}`, stagesOf: x => `Étapes de ${x}`, mix: 'mélange de tout le pack', cyIdioms: 'Expressions (chengyu)', cyPhrases: 'Dictons et argot',
+      stage: n => `Étape ${n}`, stages: n => `${n} étapes`, chooseStage: 'CHOISIR UNE ÉTAPE', nextStage: n => `SUIVANT · ÉTAPE ${n}`, stagesOf: x => `Étapes de ${x}`, mix: 'mélange de tout le pack', cyIdioms: 'Expressions (chengyu)', cyPhrases: 'Dictons et argot', zhTopics: { expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `environ ${m} min`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `environ ${h} h`)(h + 1) : m ? `environ ${h} h ${m} min` : `environ ${h} h`; },
       longRun: 'Partie longue : quitter l\'appli la met en pause, et ✕ montre où vous en êtes.',
       modeTime: '60 secondes', modeAll: 'Toutes les cartes', modeTimeHint: 'Le plus de cartes possible en 60 secondes.', modeAllHint: 'Chaque carte une fois, jusqu\'au bout. Les erreurs reviennent plus tard.',
@@ -54,7 +54,7 @@ window.ARCADE_I18N = {
       mineNote: 'Les records comptent les parties de 60 secondes avec toutes les boîtes. Jouer ici ne change pas les boîtes de révision.', stopped: 'ARRÊTÉ', life: 'Vie', lifeZero: 'Quand la vie est vide', lifeGo: 'Continuer', lifeStop: 'Arrêter la partie', lifeGoHint: 'Même à zéro, vous jouez jusqu\'au bout. Seule une partie où la vie est tombée à zéro n\'est pas enregistrée.', lifeStopHint: 'La partie s\'arrête aussitôt, comme dans un jeu de rythme classique.', failed: 'ÉCHEC', failedNote: 'Plus de vie : cette partie n\'est pas enregistrée.', notRecorded: 'Non enregistré'
     },
     'zh-Hans': {
-      stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整个曲包混合', cyIdioms: '成语', cyPhrases: '俗语和口语',
+      stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整个曲包混合', cyIdioms: '成语', cyPhrases: '俗语和口语', zhTopics: { expressions: '口语表达', address: '称呼', screen: '影视剧词汇' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `约 ${m} 分钟`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `约 ${h} 小时`)(h + 1) : m ? `约 ${h} 小时 ${m} 分钟` : `约 ${h} 小时`; },
       longRun: '时间较长：离开应用会自动暂停，点 ✕ 可以看到进度。',
       modeTime: '60 秒', modeAll: '全部卡片', modeTimeHint: '60 秒内尽量多答。', modeAllHint: '每张卡出现一次，直到全部完成。答错的稍后再出现。',
@@ -76,7 +76,7 @@ window.ARCADE_I18N = {
       mineNote: '只有选择全部盒子的 60 秒模式会记录成绩。在这里玩不会改变复习盒子。', stopped: '已中止', life: '生命', lifeZero: '生命耗尽时', lifeGo: '继续玩', lifeStop: '结束本局', lifeGoHint: '生命归零后也能玩到最后。只有生命归零过的那一局不计入记录。', lifeStopHint: '本局立即结束，和经典音游一样。', failed: '失败', failedNote: '生命耗尽，这一局不计入记录。', notRecorded: '不计入记录'
     },
     ja: {
-      stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体からミックス', cyIdioms: '成語', cyPhrases: 'ことわざと口語',
+      stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体からミックス', cyIdioms: '成語', cyPhrases: 'ことわざと口語', zhTopics: { expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `約${m}分`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `約${h}時間`)(h + 1) : m ? `約${h}時間${m}分` : `約${h}時間`; },
       longRun: '長めです。アプリを離れると一時停止し、✕で途中結果を見られます。',
       modeTime: '60秒', modeAll: '全カード', modeTimeHint: '60秒でできるだけ多く。', modeAllHint: '全カードを1回ずつ最後まで。間違えたカードは後でもう一度。',
@@ -98,7 +98,7 @@ window.ARCADE_I18N = {
       mineNote: '記録は、すべての箱を選んだ60秒モードだけです。ここで遊んでも復習の箱は変わりません。', stopped: '中断', life: 'ライフ', lifeZero: 'ライフが尽きたら', lifeGo: 'そのまま続ける', lifeStop: 'その場で終了', lifeGoHint: 'ゼロになっても最後までプレイできます。記録されないのは、ライフがゼロになった回だけです。', lifeStopHint: '定番の音ゲーのように、その場でゲームオーバーです。', failed: 'FAILED', failedNote: 'ライフが尽きたので、この回は記録されません。', notRecorded: '記録されません'
     },
     ko: {
-      stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체에서 섞어서', cyIdioms: '성어', cyPhrases: '속담과 구어',
+      stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체에서 섞어서', cyIdioms: '성어', cyPhrases: '속담과 구어', zhTopics: { expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `약 ${m}분`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `약 ${h}시간`)(h + 1) : m ? `약 ${h}시간 ${m}분` : `약 ${h}시간`; },
       longRun: '오래 걸려요. 앱을 나가면 일시 정지되고, ✕를 누르면 거기까지의 결과를 볼 수 있어요.',
       modeTime: '60초', modeAll: '전부 풀기', modeTimeHint: '60초 동안 최대한 많이.', modeAllHint: '모든 카드를 한 번씩 끝까지. 틀린 카드는 나중에 한 번 더 나와요.',

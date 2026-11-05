@@ -479,7 +479,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-02.10"></script>
+  <script src="i18n.js?v=2026-11-05.1"></script>
   <script src="../shared/review.js?v=2026-11-02.6"></script>
   <script>
   (() => {
@@ -529,7 +529,8 @@
         { id: 'hsk5', bpm: 140, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
         { id: 'hsk6', bpm: 150, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
         { id: 'hsk7-9', bpm: 160, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
-        { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') }
+        { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
+        { id: 'spoken', bpm: 125, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
       ] },
       { id: 'japanese', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
         { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
@@ -559,7 +560,7 @@
     // characters, words, idioms and short set sayings, never sentences (grammar blanks, conversation lines and
     // sentence packs stay in the study apps), so every card reads at a glance while it falls
     const MINE_PART = [
-      [/^zh-(hsk[1-6]|chengyu)-(words|idioms|phrases)-(\d{1,2})-v1$/, 'chinese', 'zh'],
+      [/^zh-(hsk[1-6]|chengyu|spoken)-(words|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/, 'chinese', 'zh'],
       [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
       [/^(hangul)-studio-v1$/, 'korean', 'script']
     ];
@@ -1047,7 +1048,7 @@
     function makeSongs(c, t, data, total) {
       let parts;
       if (t.kind === 'sent') parts = Object.entries(data.parts).flatMap(([k, sizes]) => sizes.map(size => ({ size, topic: k })));
-      else if (t.kind === 'zh' && t.file === 'chengyu') parts = ['idioms', 'phrases'].flatMap(k => data.parts[k].map(size => ({ size, topic: k })));
+      else if (t.kind === 'zh' && ZH_SETS[t.file]) parts = ZH_SETS[t.file].flatMap(k => data.parts[k].map(size => ({ size, topic: k })));
       else if (t.kind === 'zh') parts = data.parts.words.map(size => ({ size }));
       else parts = [{ size: total }];
       let start = 0;
@@ -1062,6 +1063,7 @@
       if (!topic) return '';
       if (topic === 'idioms') return T.cyIdioms;
       if (topic === 'phrases') return T.cyPhrases;
+      if (T.zhTopics && T.zhTopics[topic]) return T.zhTopics[topic];
       const k = KIND_NAMES && (KIND_NAMES[lang] || KIND_NAMES.en);
       return (k && k.kinds[topic]) || '';
     }
@@ -1074,6 +1076,8 @@
     const chunkOf = s => (s.match(/\[([^\]]+)\]/) || [, ''])[1];
     // Chengyu meanings start with the same-character idiom ("一挙両得：…"); questions show only the explanation
     const meanLang = () => (ZCOL[lang] ? lang : 'en');
+    // Packs made of several kinds of words (idioms, spoken words), in stage order
+    const ZH_SETS = { chengyu: ['idioms', 'phrases'], spoken: ['expressions', 'address', 'screen'] };
     const zhMean = (r, chengyu) => { const m = r[ZCOL[lang] || 2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
     // Wrong options: distinct, and never another answer that would also be right (banned)
     function others(pool, right, n, banned) {
@@ -1112,8 +1116,8 @@
             : { label: T.qChar, html: esc(r[1]), cls: 'big', sub: '', right: r[0], opts: shuffle([r[0], ...others(chars, r[0], 3)]), laneCls: 'big', lang: 'en', optLang: charLang } };
       }
       // Chinese words (and chengyu): character to meaning, or meaning to character
-      const chengyu = t.file === 'chengyu';
-      const rows = chengyu ? [...data.idioms, ...data.phrases] : data.words;
+      const chengyu = !!ZH_SETS[t.file];
+      const rows = chengyu ? ZH_SETS[t.file].flatMap(k => data[k]) : data.words;
       const means = rows.map(r => zhMean(r, chengyu)), hz = rows.map(r => r[0]);
       // Words that share a meaning (or a word with several meanings) must not be wrong options for each other
       const byMean = groupBy(rows, r => zhMean(r, chengyu), r => r[0]);
