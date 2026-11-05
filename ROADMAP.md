@@ -481,7 +481,9 @@ on the first tap or key press, since browsers allow no sound before one; turning
 Study apps share one mastered moment: when a card is just mastered, the Next button reads "✓ Mastered! →" (soft
 green, `.mastered-next`, `masteredNext` text) in Hiragana, Hangul, Chinese and sentences; otherwise it is plain Next.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
-the first row of the settings panel, each button showing its localized label.
+the first row of the settings panel, each button showing its localized label. In every study app the settings drop down from the top bar as one card
+over the page (the Chinese, sentence and review apps now match the kana apps), so nothing on the page shrinks when it
+opens, and the tabs and the progress line keep the same width in the list and in practice.
 Every new app follows CLAUDE.md: spaced review, all five UI languages together (minus the one taught),
 endonym pickers, ?v= cache versions, about 50 cards per part.
 

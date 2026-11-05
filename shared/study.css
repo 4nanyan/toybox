@@ -78,3 +78,21 @@ body.fit .options.carousel ~ .answer-sheet.up { animation-delay: 0.45s; }
 @media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; animation: none; } }
 @media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; padding: 3px; } body.fit .tabs button { padding: 6px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
   body.fit .opt { min-height: 0; padding-top: 10px; padding-bottom: 10px; } body.fit .line-opt { font-size: 17px; line-height: 1.35; } }
+/* One frame in every view. In practice the page is a flex column, where side margins of "auto" would shrink the
+   tabs and the progress line to their content; keep them as wide as in the list. On laptops the list spreads out,
+   but the tabs and the progress line keep the practice column's width */
+body.fit .page > .tabs, body.fit .page > .progress { width: 100%; }
+@media (min-width: 1024px) { .page[data-view] > .progress { max-width: 688px; margin-left: auto; margin-right: auto; } }
+/* Settings drop down from the top bar as one card over the page, the same in every view and app (nothing on the
+   page moves or shrinks when it opens) */
+.bar > .settings { position: absolute; top: calc(100% + 6px); right: max(16px, env(safe-area-inset-right)); z-index: 50;
+  width: min(320px, calc(100vw - 32px)); max-height: calc(100dvh - 96px); overflow-y: auto; margin: 0; padding: 4px 16px;
+  display: block; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-2); }
+.bar > .settings[hidden] { display: none; }
+.bar > .settings .set-row { padding: 6px 0; border-radius: 0; background: none; box-shadow: none; }
+.bar > .settings .set-row + .set-row { border-top: 1px solid var(--line); }
+/* Settings rows share one height; music and sound show their names (the shared 44 px square music button is for
+   top bars), and the text buttons fill their row */
+.settings .set-row { min-height: 52px; }
+.set-sounds #cafe-btn { width: auto; }
+.settings .set-row > .how-btn, .settings .set-row > .link-btn { flex: 1; min-height: 32px; text-align: start; }
