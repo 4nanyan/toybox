@@ -191,7 +191,7 @@ set the scope, but every new step should also pass this check: is it short, vari
   switch in settings (on by default, saved per app).
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until
   something is mastered: short sections in en/fr/ja/ko with examples to tap and hear, a pitch chart on Chao's
-  five-level scale (55, 35, 214, 51) where tapping a tone plays 妈/麻/马/骂 while a dot runs along its line, mark placement, tone changes (3+3, 不, 一), aspiration (b/p), the j q x and
+  five-level scale (55, 35, 214, 51) where tapping a tone plays 搭/答/打/大 (dā dá dǎ dà) while a dot runs along its line, mark placement, tone changes (3+3, 不, 一), aspiration (b/p), the j q x and
   retroflex groups, the buzzing i, simple, compound and nasal finals, and spelling shortcuts (iu, ui, un, ü → u).
   The pinyin level page shows each part's lesson size and topics (`lessons` in the catalog).
   Content: `chinese/study/lessons.js`, loaded only by pinyin parts. A lesson tab can be added to other parts the

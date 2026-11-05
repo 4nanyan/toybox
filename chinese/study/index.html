@@ -903,10 +903,10 @@
     // The pitch chart: Chao's five levels, one slot per tone (55, 35, 214, 51)
     function toneChart() {
       const y = l => 150 - (l - 1) * 32, x0 = 44, w = 70;
-      const tones = [[5, 5], [3, 5], [2, 1, 4], [5, 1]], marks = ['ā', 'á', 'ǎ', 'à'];
+      const tones = [[5, 5], [3, 5], [2, 1, 4], [5, 1]], marks = ['dā', 'dá', 'dǎ', 'dà'];
       const grid = [1, 2, 3, 4, 5].map(l => `<line x1="${x0 - 6}" x2="${x0 + 4 * w}" y1="${y(l)}" y2="${y(l)}" stroke="currentColor" stroke-opacity="0.18"/><text x="${x0 - 14}" y="${y(l) + 4}" text-anchor="end">${l}</text>`).join('');
       // Each tone is a button: tapping it plays the syllable and a dot runs along its line
-      const say = ['妈', '麻', '马', '骂'], py = ['mā', 'má', 'mǎ', 'mà'];
+      const say = ['搭', '答', '打', '大'], py = ['dā', 'dá', 'dǎ', 'dà'];
       const lines = tones.map((t, i) => {
         const pts = t.map((l, k) => `${x0 + i * w + 12 + k * (w - 24) / (t.length - 1)},${y(l)}`).join(' ');
         return `<g class="tone-g" data-tone="${i + 1}" data-say="${say[i]}" role="button" tabindex="0" aria-label="${esc(T.play)} ${i + 1} ${py[i]}">
@@ -1079,7 +1079,7 @@
     script.src = `../${m[1]}/data.js?v=2026-11-05.4`;
     if (m[1] === 'pinyin') {
       const ls = document.createElement('script');
-      ls.src = 'lessons.js?v=2026-11-05.2';
+      ls.src = 'lessons.js?v=2026-11-05.3';
       ls.onload = () => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } };
       document.head.appendChild(ls);
     }
