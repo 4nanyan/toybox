@@ -401,8 +401,8 @@
         },
         {
           id: 'hsk1', href: 'chinese/hsk1/',
-          soon: ['examples', 'typing', 'reading'],
-          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], talk: [30, 30] }),
+          soon: ['typing', 'reading'],
+          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], examples: [49, 49, 49, 49, 49, 49], talk: [30, 30] }),
           name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
           desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },

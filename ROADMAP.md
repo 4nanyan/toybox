@@ -483,6 +483,12 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    `hsk<N>-grammar.txt` after a `=== part` line (cards are saved by position, g1, g2, …), using only words of
    that level or lower; a pattern whose answer would show in the sentence (看看) can't be a blank card.
 2. **An example sentence for every word** (about 5,200), shown in the list and asked as a cloze.
+   HSK 1 done (294): `chinese/data/src/hsk1-examples.txt` is `word|sentence|en|fr|ja|ko`, one line per word in
+   word order, the word exactly once in its sentence. `build_level.py` builds the blank, pinyin, word tiles and
+   three wrong options from the same word part (same part of speech first), lists words outside the level's lists
+   for a check, and adds `examples` parts (same sizes as the word parts) to the catalog. The study app shows the
+   sentence under each word in the words list and asks the examples parts like grammar (fill in the word, now and
+   then word order); the review asks them the same way. Next: HSK 2, then 3-6.
 3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
    phones write Chinese); no handwriting.
 4. **Reading and listening**: a few short passages and longer dialogues per level with questions.

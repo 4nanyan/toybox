@@ -202,18 +202,56 @@ if os.path.exists(tp):
     seen = set()
     for t in talk:
         assert t[2] not in seen, ('duplicate reply', t[2]); seen.add(t[2])
+# Example sentences (optional): one per word, in word order; the word becomes the blank (a cloze card).
+# Wrong options are words of the same word part (same part of speech first) that are not in the sentence.
+import random
+examples = []
+ep = SP+f'hsk{n}-examples.txt'
+if os.path.exists(ep):
+    pos = {l.split('\t')[0]: l.split('\t')[3] for l in open(tsvp) if not l.startswith('#')}
+    E = [l.rstrip('\n').split('|') for l in open(ep, encoding='utf-8') if l.strip() and not l.startswith('#')]
+    assert all(len(e) == 6 and all(x.strip() for x in e) for e in E), [e[0] for e in E if len(e) != 6]
+    assert [e[0] for e in E] == [w[0] for w in W], [(i, a[0], b[0]) for i, (a, b) in enumerate(zip(E, W)) if a[0] != b[0]][:5] or (len(E), len(W))
+    q0, r0 = divmod(len(W), nparts); wsizes = [q0 + 1] * r0 + [q0] * (nparts - r0)
+    part_of, k = {}, 0
+    for pi, size in enumerate(wsizes):
+        for _ in range(size): part_of[W[k][0]] = pi; k += 1
+    known = {w for k2 in range(1, n + 1) for w in (l.split('|')[0] for l in open(SP+f'hsk{k2}-words.txt') if l.strip())}
+    rnd = random.Random(n)
+    outside = {}
+    seen = set()
+    for word, sent, *tr in E:
+        assert sent[-1] in '。？！' and not re.search(r'[A-Za-z0-9]', sent), ('sentence', word, sent)
+        assert sent.count(word) == 1, ('the word must appear exactly once', word, sent)
+        assert sent not in seen, ('duplicate sentence', sent); seen.add(sent)
+        blank = sent.replace(word, '＿')
+        same = [w[0] for w in W if part_of[w[0]] == part_of[word] and w[0] != word]
+        ok = lambda o: o not in sent and word not in o and o not in word
+        cands = [o for o in same if ok(o) and pos.get(o) == pos.get(word)]
+        rest = [o for o in same if ok(o) and o not in cands]
+        rnd.shuffle(cands); rnd.shuffle(rest)
+        wrong = (cands + rest)[:3]
+        assert len(wrong) == 3, word
+        for t in cut(sent):
+            if re.fullmatch(r'[\u4e00-\u9fff]+', t) and t not in known and t not in OVR:
+                outside.setdefault(t, []).append(word)
+        examples.append([word, blank, wrong] + tr + [caps(py_sentence(sent)), tiles([word, blank, word])])
+    if outside:
+        print('Words outside HSK 1-%d in example sentences (check they stay simple):' % n, ' '.join(f'{t}({",".join(v)})' for t, v in outside.items()))
 # Traditional characters from the word list, kept only where they differ (shown with a setting)
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
 W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
 q,r=divmod(len(W),nparts); sizes=[q+1]*r+[q]*(nparts-r)
 data={'id':f'hsk{n}','name':f'HSK {n}','words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
 if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts
+if examples: data['examples']=examples; data['parts']['examples']=sizes
 with open(f'chinese/hsk{n}/data.js','w') as o:
     o.write(f'// HSK {n} (2025 syllabus): words and grammar patterns. Characters are practiced inside the words.\n'
             f'// Word list: chinese/data/hsk{n}.tsv. Meanings and example sentences are original to this repo.\n'
             '// Rows: words [hanzi, pinyin, en, fr, ja, ko, traditional (empty when the same)];\n'
             '// grammar [pattern, sentence with ＿, answer, [wrong options], en, fr, ja, ko, note en, note fr, note ja, note ko, sentence pinyin, [word tiles]];\n'
             '// gloss: grammar options {word: [pinyin, en, fr, ja, ko]} (empty meanings when not in the word lists).\n'
+            + ('// examples: [word, sentence with ＿, [wrong options], en, fr, ja, ko, sentence pinyin, [word tiles]];\n' if examples else '')
             + ('// talk: [situation, A, B, A en, B en, A fr, B fr, A ja, B ja, A ko, B ko, A pinyin, B pinyin, [B word tiles]];\n'
                '// situations: {id: [Chinese, en, fr, ja, ko]}.\n' if talk else '') +
             'window.ZH_LEVEL = '+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('],[','],\n[')+';\n')
@@ -229,6 +267,14 @@ if a in s:
     s=s.replace(a,f"          id: 'hsk{n}', href: 'chinese/hsk{n}/',\n          parts: makeParts('chinese/study/', 'zh-hsk{n}', {{ words: {json.dumps(sizes).replace(',', ', ')}, grammar: [{len(grow)}] }}),\n")
     open(p,'w').write(s)
 # Keep the catalog's grammar parts in step with the source
+if examples:
+    s=open(p).read()
+    blk=re.search(r"(          id: 'hsk%d',[^\n]*\n)((?:          (?!id:)[^\n]*\n)*)" % n, s)
+    body=blk.group(2)
+    body2=re.sub(r"soon: \[([^\]]*)\]", lambda m: "soon: [" + ", ".join(x for x in m.group(1).split(", ") if x != "'examples'") + "]", body)
+    if 'examples:' not in body2:
+        body2=re.sub(r"(grammar: \[[\d, ]*\])", lambda m: m.group(1) + ", examples: " + json.dumps(sizes), body2, count=1)
+    if body2!=body: open(p,'w').write(s.replace(body, body2, 1))
 s=open(p).read()
 s2=re.sub(r"(makeParts\('chinese/study/', 'zh-hsk%d', \{[^}]*grammar: )\[[\d, ]*\]" % n, lambda m: m.group(1)+'['+', '.join(map(str, gparts))+']', s)
 if s2!=s: open(p,'w').write(s2)
