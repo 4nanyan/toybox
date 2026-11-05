@@ -201,7 +201,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   question, where it turns green or red and stays until the next question (its place in the row stays empty); let go
   early and it springs back. The row itself never moves, so sideways swiping keeps working natively. In "put the words in order" questions the build area
   and the tiles fold away under one button ("단어 조각 펼치기 / 접기"): each question starts folded so it is read first,
-  and once opened they stay open while the same question is on screen. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  and once opened they stay open while the same question is on screen. Answers in the 2x2 grid all have one height (76 px, 64 px on short
+  screens, room for two lines), so a long meaning never makes its box or row taller, and a note in brackets at the
+  end of a meaning ("아기, 자기 (애칭)") is set smaller and paler. A kind with a single part shows no part number in
+  the study app's title. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until
