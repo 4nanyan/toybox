@@ -31,41 +31,63 @@
       const d = e.target.closest('[data-go]');
       if (d) opts[Number(d.dataset.go)].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
     });
-    // Swipe a card up (or up and to the side) to choose it: it follows the finger or the mouse, flies away past
-    // the threshold and is chosen; let go earlier and it settles back. Sideways swipes still move between cards
+    // Swipe a card up (or up and to the side) to choose it. It follows the finger or the mouse, grows a little and
+    // casts a deeper shadow; past the threshold it "clicks" ready (course-coloured edge, a short buzz on phones
+    // that can), and on release it dips, then launches up while the other cards step aside. Let go before the
+    // threshold and it springs back. Sideways swipes still move between cards
     if (!opts.some(b => b.disabled)) {
       const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const buzz = p => { try { if (navigator.vibrate) navigator.vibrate(p); } catch (err) {} };
+      const limit = () => Math.min(110, box.clientHeight * 0.6);
       let drag = null, swallow = false;
+      const pose = (d, dx, lift) => {
+        const k = Math.min(1, lift / limit());
+        return `translate(${dx * 0.35}px, ${-lift}px) rotate(${dx * 0.04}deg) scale(${1 + k * 0.05})`;
+      };
       box.addEventListener('pointerdown', e => {
         const b = e.target.closest('button'); if (!b || b.disabled || (e.pointerType === 'mouse' && e.button !== 0)) return;
-        drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, up: false };
+        drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, up: false, armed: false };
       });
       box.addEventListener('pointermove', e => {
         if (!drag || e.pointerId !== drag.id) return;
         const dx = e.clientX - drag.x, dy = drag.y - e.clientY;
-        if (!drag.up && dy > 10 && dy > Math.abs(dx) * 1.1) { drag.up = true; try { drag.b.setPointerCapture(e.pointerId); } catch (err) {} }
+        if (!drag.up && dy > 10 && dy > Math.abs(dx) * 1.1) { drag.up = true; drag.b.classList.add('lifting'); try { drag.b.setPointerCapture(e.pointerId); } catch (err) {} }
         if (!drag.up) return;
         e.preventDefault();
-        const lift = Math.max(0, dy);
+        // A little resistance beyond the threshold, so the card feels held
+        const raw = Math.max(0, dy), lim = limit();
+        const lift = raw <= lim ? raw : lim + (raw - lim) * 0.45;
         drag.b.style.transition = 'none';
-        drag.b.style.transform = `translate(${dx * 0.35}px, ${-lift}px) rotate(${dx * 0.04}deg)`;
-        drag.b.style.opacity = String(Math.max(0.35, 1 - lift / 320));
+        drag.b.style.transform = pose(drag, dx, lift);
+        const armed = raw > lim;
+        if (armed !== drag.armed) { drag.armed = armed; drag.b.classList.toggle('armed', armed); if (armed) buzz(8); }
       });
       const end = e => {
         if (!drag || e.pointerId !== drag.id) return;
         const d = drag; drag = null;
         if (!d.up) return;
-        swallow = true; setTimeout(() => { swallow = false; }, 400);
-        const dy = d.y - e.clientY, dx = e.clientX - d.x;
-        if (e.type === 'pointerup' && dy > Math.min(110, box.clientHeight * 0.6)) {
-          if (calm) { d.b.click(); return; }
-          d.b.style.transition = 'transform 0.22s ease-in, opacity 0.22s ease-in';
-          d.b.style.transform = `translate(${dx * 0.6}px, -${window.innerHeight * 0.5}px) rotate(${dx * 0.06}deg)`;
-          d.b.style.opacity = '0';
-          setTimeout(() => { swallow = false; d.b.click(); }, 200);
+        swallow = true; setTimeout(() => { swallow = false; }, 450);
+        const dx = e.clientX - d.x;
+        if (e.type === 'pointerup' && d.armed) {
+          if (calm || !d.b.animate) { d.b.click(); return; }
+          buzz([10, 40, 16]);
+          const from = d.b.style.transform || 'none';
+          d.b.style.transition = 'none';
+          d.b.animate([
+            { transform: from, opacity: 1 },
+            { transform: from + ' translateY(10px) scale(0.96)', opacity: 1, offset: 0.22 },
+            { transform: `translate(${dx * 0.7}px, -${Math.round(window.innerHeight * 0.75)}px) rotate(${dx * 0.08}deg) scale(1.08)`, opacity: 0 }
+          ], { duration: 340, easing: 'cubic-bezier(0.55, 0, 0.75, 0.2)', fill: 'forwards' });
+          opts.filter(o => o !== d.b).forEach((o, k) => o.animate([
+            { transform: 'none', opacity: 1 },
+            { transform: `translateY(14px) scale(0.94)`, opacity: 0.25 }
+          ], { duration: 220, delay: 40 + k * 25, easing: 'ease-out', fill: 'forwards' }));
+          dots.animate([{ opacity: 1 }, { opacity: 0.3 }], { duration: 200, fill: 'forwards' });
+          setTimeout(() => { swallow = false; d.b.click(); }, 250);
         } else {
-          d.b.style.transition = calm ? 'none' : 'transform 0.25s cubic-bezier(.2, 1.3, .4, 1), opacity 0.2s';
-          d.b.style.transform = ''; d.b.style.opacity = '';
+          d.b.classList.remove('lifting', 'armed');
+          d.b.style.transition = calm ? 'none' : 'transform 0.42s cubic-bezier(0.2, 1.7, 0.35, 1)';
+          d.b.style.transform = '';
         }
       };
       box.addEventListener('pointerup', end);

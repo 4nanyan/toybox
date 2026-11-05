@@ -196,7 +196,10 @@ set the scope, but every new step should also pass this check: is it short, vari
   (`.answer-sheet.up`). `shared/study.js` turns long answers (over 16
   characters: conversation replies, sentences) into a row of large cards to swipe, one at a time, with numbered
   circles 1-4 under it; tap the one you want (keys 1-4 still work), or swipe it
-  up (finger or mouse): it follows, flies away past the threshold and is chosen, or settles back if let go early. In "put the words in order" questions a button folds the
+  up (finger or mouse): it follows, flies away past the threshold and is chosen, or settles back if let go early. Feel: the card grows
+  and its shadow deepens as it rises, a little resistance past the threshold, a course-coloured edge and a short
+  buzz (phones that can vibrate) when it is ready, then a dip and a fast launch while the other cards step aside;
+  an early release springs back with an overshoot. In "put the words in order" questions a button folds the
   build area and the tiles away ("단어 조각 접기 / 펼치기") so a long question can be read in full; while they are open the
   question gives up its room and scrolls inside. The choice holds while the same question is open. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
@@ -220,6 +223,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   the source, so check it after regrouping). HSK 1 is grouped by hand. Grammar parts are "Core patterns" and "More
   patterns and nuance", conversation parts have hand-written names, idioms come in three
   themed parts (effort and success, people and feelings, situations and wisdom). Theme names: `themes.py`.
+- Both moods are addictive by design: learning is clean but every interaction has weight and a satisfying
+  finish (cards that lift, snap ready and launch); the arcade adds dopamine on top (neon, fanfare, combos).
 - Two moods, kept apart: learning pages are calm and quiet (paper colours, hairlines, no neon or glow; the course
   page's way to the arcade is a hairline text link), and the arcade alone goes loud (neon, motion, fanfare).
 - Learning pages are light only (no dark mode): calm paper colours suit study. Every page declares
