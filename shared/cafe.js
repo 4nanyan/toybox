@@ -26,7 +26,8 @@
   ];
 
   function init() {
-    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+    // iPhone and iPad: play even with the silent switch on (only touch devices; desktop Safari keeps its default)
+    try { if (navigator.audioSession && window.matchMedia && matchMedia('(pointer: coarse)').matches) navigator.audioSession.type = 'playback'; } catch (e) {}
     if (!ctx) {
       try {
         ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -45,12 +46,22 @@
         noiseBuf = ctx.createBuffer(1, len, ctx.sampleRate);
         const d = noiseBuf.getChannelData(0);
         for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+        // Safari can leave the context "suspended" or "interrupted" (spoken words, another tab, sleep); try to get
+        // it running again as soon as it stops, and again on the next tap (see unlock)
+        ctx.onstatechange = () => { if (ctx.state !== 'running' && ctx.state !== 'closed' && !document.hidden) ctx.resume().catch(() => {}); };
       } catch (e) { ctx = null; return false; }
     }
     if (ctx.state !== 'running') ctx.resume().catch(() => {});
     return true;
   }
   const running = () => ctx && ctx.state === 'running';
+  // Called on every tap, click and key press: Safari only starts (or restarts) audio inside one. A silent
+  // one-sample buffer is the long-standing way to unlock older Safari
+  function unlock() {
+    if (!init()) return;
+    if (running()) return;
+    try { const b = ctx.createBufferSource(); b.buffer = ctx.createBuffer(1, 1, 22050); b.connect(ctx.destination); b.start(0); } catch (e) {}
+  }
 
   function env(node, dest, t, vol, attack, dur) {
     const g = ctx.createGain();
@@ -137,7 +148,9 @@
 
   // Marimba: a sine with a soft fourth-harmonic and a woody attack click
   function marimba(freqs, gap, vol) {
-    if (!init() || !running()) return;
+    if (!init()) return;
+    // Not running yet (the first tap, or Safari interrupted it): play as soon as it resumes, if that is quick
+    if (!running()) { const asked = Date.now(); ctx.resume().then(() => { if (running() && Date.now() - asked < 400) marimba(freqs, gap, vol); }).catch(() => {}); return; }
     const t0 = ctx.currentTime;
     freqs.forEach((f, i) => {
       const t = t0 + i * (gap || 0.08);
@@ -171,7 +184,7 @@
   }
 
   // The first gesture anywhere starts the music (browsers need one before any sound)
-  const kick0 = () => { if (prefs.music) { init(); startMusic(); } };
+  const kick0 = () => { unlock(); if (prefs.music) startMusic(); };
   ['pointerdown', 'click', 'touchend', 'keydown'].forEach(ev => document.addEventListener(ev, kick0, { passive: true }));
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); });
   window.addEventListener('pagehide', savePos);

@@ -241,6 +241,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   the loop position is kept in sessionStorage `toybox-cafe-pos`, so the next page carries on from there)
   and acoustic marimba / woodblock effects at full level, also over the music; the arcade keeps its own
   neon synth sounds. iOS itself lowers other audio while the system voice speaks; a web page cannot change that.
+  Every tap, click or key press (re)starts the audio (Safari keeps it "suspended" or "interrupted", e.g. after the
+  spoken words), an effect asked for while it is starting plays once it runs, and the silent-switch override
+  (`audioSession` "playback") is set on touch devices only.
   On phones and tablets (coarse pointer) the effects path of the study apps and the arcade cuts below 160 Hz:
   the speaker cannot play that bass, but it makes the speaker protection turn the whole output down (the music
   dipping on each sound). Desktops keep the full sound.
