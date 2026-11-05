@@ -12,11 +12,16 @@ body.fit .page > * { flex: none; }
 /* The chain from .page down to the question card fills the height; a wrapper in between takes .fit-fill */
 body.fit .page > .quiz, body.fit .fit-fill { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 body.fit .quiz { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; }
-/* The question card has the same height for every question (its content centred, scrolling inside if a long
-   sentence needs it), so the answers always sit in the same place; the free space stays at the bottom, where the
-   answer sheet rises. A card that holds its own answers (.q-card.holds-answers) keeps its natural height */
-body.fit .q-card { flex: none; height: clamp(150px, 30dvh, 280px); min-height: 0; overflow-y: auto; align-content: center; justify-content: center; }
-body.fit .q-card.holds-answers { height: auto; flex: 0 1 auto; }
+/* The answers sit at the bottom of the screen, where the thumb is, always in the same place; the question card
+   fills the space above them with its content centred (scrolling inside only if a long sentence needs it).
+   A card that holds its own answers (.q-card.holds-answers) keeps its natural height at the top */
+body.fit .q-card { flex: 1 1 auto; min-height: 120px; overflow-y: auto; align-content: start; align-content: safe center; justify-content: start; justify-content: safe center; padding-block: 20px; }
+/* (safe centre: a question taller than the card starts at its top and scrolls, instead of being cut off above;
+   browsers without "safe" just start at the top) */
+body.fit .q-card.holds-answers { flex: 0 1 auto; min-height: 0; }
+/* With the whole screen to itself the question needs no box: it stands on the page, centred, with the answers
+   below. Boxes inside it (a conversation line) keep theirs */
+body.fit .q-card:not(.holds-answers) { background: transparent; box-shadow: none; border-color: transparent; }
 body.fit .quiz > :not(.q-card) { flex: none; }
 body.fit .hint { flex: none; margin: 0; }
 .answer-sheet { display: grid; gap: 10px; }
@@ -33,4 +38,5 @@ body.fit .answer-sheet .feedback:empty { display: none; }
   body.fit .answer-sheet { padding-bottom: calc(env(safe-area-inset-bottom) + 72px); }
 }
 @media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
-@media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; height: clamp(120px, 26dvh, 200px); } body.fit .options { gap: 8px; } }
+@media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
+  body.fit .opt { min-height: 0; padding-top: 10px; padding-bottom: 10px; } body.fit .line-opt { font-size: 17px; line-height: 1.35; } }
