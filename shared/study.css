@@ -1,0 +1,26 @@
+/* Shared practice screen for every Toybox study app, whatever language it teaches.
+   A page opts in by toggling body.fit while practising and using this markup:
+     <main class="page"> [.tabs] [.progress] <div class="quiz"> <div class="q-card">…</div> answers…
+       <div class="answer-sheet [up]"> feedback, explanation, Next </div> [<p class="hint">] </div></main>
+   Practice then fills the screen and never scrolls: the question card takes the free space (and scrolls
+   inside only when it must), and the answer, the explanation and Next rise in a sheet from the bottom when
+   .answer-sheet gets .up, so nothing on the screen moves when a card is answered. List and lesson views scroll. */
+body.fit { height: 100vh; height: 100dvh; overflow: hidden; display: flex; flex-direction: column; }
+body.fit .page { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+body.fit .page > * { flex: none; }
+/* The chain from .page down to the question card fills the height; a wrapper in between takes .fit-fill */
+body.fit .page > .quiz, body.fit .fit-fill { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+body.fit .quiz { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+body.fit .q-card { flex: 1 1 auto; min-height: 0; overflow-y: auto; align-content: center; justify-content: center; }
+body.fit .quiz > :not(.q-card) { flex: none; }
+body.fit .hint { flex: none; margin: 0; }
+.answer-sheet { display: grid; gap: 10px; }
+body.fit .answer-sheet { position: fixed; z-index: 20; left: 50%; bottom: 0; width: min(720px, 100%); max-height: 62dvh; overflow-y: auto;
+  padding: 16px max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0;
+  background: var(--surface); box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.14); transform: translate(-50%, 105%); visibility: hidden;
+  transition: transform 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)), visibility 0s 0.26s; }
+body.fit .answer-sheet.up { transform: translate(-50%, 0); visibility: visible; transition: transform 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)); }
+body.fit .answer-sheet .next-btn, body.fit .answer-sheet .mastered-next { width: 100%; min-height: 50px; }
+body.fit .answer-sheet .feedback:empty { display: none; }
+@media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
+@media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; } }

@@ -892,6 +892,9 @@
     .mastered-next { justify-self: center; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
+    /* In the answer sheet (shared/study.css) the feedback box and the buttons use the sheet's full width */
+    body.fit .answer-sheet > .feedback, body.fit .answer-sheet > .feedback-row { width: 100%; max-width: none; margin: 0; box-sizing: border-box; }
+    body.fit .answer-sheet > .badge { justify-self: center; }
     a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 
     .feedback {
@@ -1238,6 +1241,7 @@
     .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-05.1">
 </head>
 <body>
   <header class="topbar">
@@ -1294,7 +1298,7 @@
       <div class="chips" id="chips"></div>
     </div>
 
-    <div id="view"></div>
+    <div id="view" class="fit-fill"></div>
   </main>
 
   <div class="sheet-backdrop" id="backdrop"></div>
@@ -2062,12 +2066,12 @@
             <span>${qz.review ? '' : T.toGo(qz.queue.length)}</span>
           </div>
           <div class="meter" aria-hidden="true"><div class="meter-fill" style="width:${qz.review ? (qz.review.index / qz.review.items.length) * 100 : (done / total) * 100}%"></div></div>
-          <div class="quiz-card ${qz.isAnswered ? (isRight ? 'is-right' : 'is-wrong shake') : ''}">
+          <div class="quiz-card q-card ${qz.isAnswered ? (isRight ? 'is-right' : 'is-wrong shake') : ''}">
             <div class="paper"><span class="big ${q.kana.length > 1 ? 'long' : ''}" ${qz.isAnswered ? 'style="animation:none"' : ''}>${q.kana}</span></div>
             ${qz.review ? '' : `<div class="pips" aria-label="${T.streak(lvl.streak, lvl.need)}">${pips}</div>`}
             <div class="options">${options}</div>
-            <div class="feedback-slot" aria-live="polite">${feedback}</div>
           </div>
+          <div class="feedback-slot answer-sheet${feedback ? ' up' : ''}" aria-live="polite">${feedback}</div>
           <div class="hint">${T.hint}</div>
         </div>`;
 
@@ -2266,6 +2270,8 @@
         state.selectedKana = list[0].kana;
       }
       syncChrome();
+      // Practice fills the screen without scrolling (shared/study.css); the chart scrolls
+      document.body.classList.toggle('fit', state.mode !== 'explore');
       if (state.mode === 'explore') renderExplore();
       else renderQuiz();
     }
