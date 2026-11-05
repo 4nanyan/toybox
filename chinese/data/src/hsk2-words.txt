@@ -1,15 +1,19 @@
 # HSK 2 words grouped by theme with group_words.py; "=== part: <themes>" starts each part.
 === part: people+body+feelings+food+home+money+study
+自己|zìjǐ|oneself|soi-même|自分|자기, 자신
 妻子|qīzi|wife|épouse|妻|아내
 丈夫|zhàngfu|husband|mari|夫|남편
 奶奶|nǎinai|grandmother (father's mother)|grand-mère (paternelle)|おばあさん（父方）|할머니
 爷爷|yéye|grandfather (father's father)|grand-père (paternel)|おじいさん（父方）|할아버지
+姓|xìng|surname; to be surnamed|nom de famille ; s'appeler (de famille)|姓；〜という姓だ|성; 성이 ~이다
+姓名|xìngmíng|full name|nom complet|氏名|성명
 个子|gèzi|height (of a person)|taille (d'une personne)|背丈|키
 女孩儿|nǚháir|girl|fille (enfant)|女の子|여자아이
 小孩儿|xiǎoháir|child|enfant|子ども|아이
 男孩儿|nánháir|boy|garçon|男の子|남자아이
 手|shǒu|hand|main|手|손
 头|tóu|head|tête|頭|머리
+笑|xiào|to laugh, to smile|rire, sourire|笑う|웃다
 回来|huílái|to come back|revenir|帰ってくる|돌아오다
 药|yào|medicine|médicament|薬|약
 身体|shēntǐ|body; health|corps ; santé|体；健康|몸; 건강
@@ -39,6 +43,8 @@
 笔|bǐ|pen|stylo|ペン|펜
 洗|xǐ|to wash|laver|洗う|씻다
 出门|chūmén|to go out (of the house)|sortir (de chez soi)|出かける|외출하다
+裤子|kùzi|trousers|pantalon|ズボン|바지
+本子|běnzi|notebook|cahier|ノート|공책
 商场|shāngchǎng|shopping mall|centre commercial|ショッピングモール|쇼핑몰
 教|jiāo|to teach|enseigner|教える|가르치다
 班|bān|class (group); shift|classe ; service (horaire)|クラス；勤務|반; 근무
@@ -49,13 +55,12 @@
 教室|jiàoshì|classroom|salle de classe|教室|교실
 开学|kāixué|school starts|la rentrée|学校が始まる|개학하다
 书包|shūbāo|school bag|cartable|通学かばん|책가방
-=== part: travel+nature+time+culture+science+talk+change
+=== part: travel+nature+time+culture+science+talk+mind
 一起|yìqǐ|together|ensemble|一緒に|함께
-站|zhàn|to stand; station|se tenir debout ; station|立つ；駅|서다; 역
 路|lù|road|route|道|길
 里面|lǐmiàn|inside|à l'intérieur|中、内側|안쪽
 楼|lóu|building; floor|immeuble ; étage|建物；〜階|건물; 층
-飞|fēi|to fly|voler (dans l'air)|飛ぶ|날다
+离|lí|away from (distance)|loin de (distance)|〜から（距離）|~에서 (거리)
 票|piào|ticket|billet|切符、チケット|표
 上面|shàngmiàn|on top, above|dessus, au-dessus|上、上の方|위쪽
 后面|hòumiàn|behind; at the back|derrière|後ろ|뒤쪽
@@ -63,7 +68,6 @@
 左|zuǒ|left|gauche|左|왼쪽
 下面|xiàmiàn|below, under|dessous, en bas|下、下の方|아래쪽
 右|yòu|right (side)|droite|右|오른쪽
-路上|lùshang|on the way|en chemin|途中|길에서, 도중에
 酒店|jiǔdiàn|hotel|hôtel|ホテル|호텔
 前面|qiánmiàn|in front, ahead|devant|前|앞쪽
 旁边|pángbiān|beside, next to|à côté|そば、隣|옆
@@ -74,7 +78,6 @@
 地铁|dìtiě|subway, metro|métro|地下鉄|지하철
 外国|wàiguó|foreign country|pays étranger|外国|외국
 车站|chēzhàn|station, stop|gare, arrêt|駅、停留所|정류장, 역
-走路|zǒulù|to walk|marcher|歩く|걷다
 左边|zuǒbian|left side|côté gauche|左側|왼쪽
 门票|ménpiào|admission ticket|billet d'entrée|入場券|입장권
 机票|jīpiào|plane ticket|billet d'avion|航空券|비행기표
@@ -82,13 +85,17 @@
 打车|dǎchē|to take a taxi|prendre un taxi|タクシーに乗る|택시를 타다
 公交车|gōngjiāochē|bus|bus|バス|버스
 花|huā|flower; to spend|fleur ; dépenser|花；（お金を）使う|꽃; (돈을) 쓰다
+飞|fēi|to fly|voler (dans l'air)|飛ぶ|날다
 鸟|niǎo|bird|oiseau|鳥|새
 晴|qíng|sunny, clear|ensoleillé|晴れ|맑다
+等|děng|to wait|attendre|待つ|기다리다
 次|cì|time(s), occurrence|fois|〜回|번, 차례
 时|shí|time; when|moment ; quand|時、〜のとき|때, ~할 때
+每|měi|every, each|chaque|毎〜、それぞれ|매, 각
 周|zhōu|week|semaine|週|주
 万|wàn|ten thousand|dix mille|万|만
 生日|shēngrì|birthday|anniversaire|誕生日|생일
+一会儿|yíhuìr|a moment, a while|un moment|しばらく、ちょっと|잠시, 잠깐
 小时候|xiǎoshíhou|in childhood|dans l'enfance|子どもの頃|어릴 때
 过年|guònián|to celebrate the New Year|fêter le Nouvel An|年越しをする、正月を祝う|설을 쇠다
 球|qiú|ball|balle, ballon|ボール|공
@@ -104,6 +111,7 @@
 网上|wǎngshàng|online|en ligne|ネット上|인터넷에서
 上网|shàngwǎng|to go online|aller sur internet|ネットをする|인터넷을 하다
 告诉|gàosu|to tell|dire, informer|知らせる、教える|알리다, 말해 주다
+为什么|wèishénme|why|pourquoi|なぜ|왜
 懂|dǒng|to understand|comprendre|わかる|이해하다
 记得|jìde|to remember|se souvenir|覚えている|기억하다
 介绍|jièshào|to introduce|présenter|紹介する|소개하다
@@ -113,90 +121,82 @@
 不好意思|bù hǎoyìsi|sorry; embarrassed|désolé ; gêné|すみません；恥ずかしい|죄송해요; 쑥스럽다
 有意思|yǒu yìsi|interesting|intéressant|面白い|재미있다
 没意思|méi yìsi|boring|ennuyeux|つまらない|재미없다
-那么|nàme|so, then; like that|alors ; si, tellement|それなら；そんなに|그러면; 그렇게
-这么|zhème|so, this much|si, tellement (ainsi)|こんなに|이렇게
-=== part: actions+describe+ideas
-让|ràng|to let, to make (someone do)|laisser, faire faire|〜させる|~하게 하다
-等|děng|to wait|attendre|待つ|기다리다
-出|chū|to go out, to come out|sortir|出る|나가다, 나오다
-走|zǒu|to walk; to leave|marcher ; partir|歩く；出発する|걷다; 떠나다
 可能|kěnéng|maybe; possible|peut-être ; possible|〜かもしれない|아마; 가능하다
-开始|kāishǐ|to begin|commencer|始める、始まる|시작하다
-打|dǎ|to hit; to play (ball)|frapper ; jouer (au ballon)|打つ；（球技を）する|치다; (구기를) 하다
+=== part: social+move+getdone+have+change+looks+quality+manner+plans+ideas+adverbs+logic
 起来|qǐlái|to get up; (start, upward)|se lever ; (commencer, vers le haut)|起き上がる；〜し始める|일어나다; ~하기 시작하다
-出来|chūlái|to come out|sortir (vers ici)|出てくる|나오다
-拿|ná|to take, to hold|prendre, tenir|持つ、取る|들다, 가지다
-准备|zhǔnbèi|to prepare; to plan to|préparer ; prévoir de|準備する；〜するつもり|준비하다; ~할 계획이다
+帮|bāng|to help|aider|手伝う|돕다
+帮忙|bāngmáng|to help out|donner un coup de main|手伝う|도와주다
+走|zǒu|to walk; to leave|marcher ; partir|歩く；出発する|걷다; 떠나다
+打|dǎ|to hit; to play (ball)|frapper ; jouer (au ballon)|打つ；（球技を）する|치다; (구기를) 하다
 进|jìn|to enter|entrer|入る|들어가다
 过去|guòqù|to go over; the past|passer ; le passé|過ぎる；過去|지나가다; 과거
-送|sòng|to give (a gift); to see off; to deliver|offrir ; raccompagner ; livrer|贈る；送る|선물하다; 배웅하다; 배달하다
-笑|xiào|to laugh, to smile|rire, sourire|笑う|웃다
-完|wán|to finish|finir|終わる|끝나다
-帮|bāng|to help|aider|手伝う|돕다
-错|cuò|wrong; mistake|faux ; erreur|間違っている|틀리다
+站|zhàn|to stand; station|se tenir debout ; station|立つ；駅|서다; 역
 动|dòng|to move|bouger|動く|움직이다
 下来|xiàlái|to come down|descendre (vers ici)|降りてくる|내려오다
 过来|guòlái|to come over|venir (vers ici)|やって来る|건너오다, 다가오다
-出去|chūqù|to go out|sortir (vers là-bas)|出て行く|나가다
 下去|xiàqù|to go down; to go on|descendre ; continuer|降りて行く；〜し続ける|내려가다; 계속하다
-离|lí|away from (distance)|loin de (distance)|〜から（距離）|~에서 (거리)
-打开|dǎkāi|to open; to turn on|ouvrir ; allumer|開ける；（電源を）入れる|열다; 켜다
 进去|jìnqù|to go in|entrer (vers là-bas)|入って行く|들어가다
-帮忙|bāngmáng|to help out|donner un coup de main|手伝う|도와주다
 进来|jìnlái|to come in|entrer (vers ici)|入ってくる|들어오다
-上去|shàngqù|to go up|monter (vers là-bas)|上がって行く|올라가다
 踢|tī|to kick|donner un coup de pied|蹴る|차다
+走路|zǒulù|to walk|marcher|歩く|걷다
+让|ràng|to let, to make (someone do)|laisser, faire faire|〜させる|~하게 하다
+出|chū|to go out, to come out|sortir|出る|나가다, 나오다
+开始|kāishǐ|to begin|commencer|始める、始まる|시작하다
+出来|chūlái|to come out|sortir (vers ici)|出てくる|나오다
+拿|ná|to take, to hold|prendre, tenir|持つ、取る|들다, 가지다
+准备|zhǔnbèi|to prepare; to plan to|préparer ; prévoir de|準備する；〜するつもり|준비하다; ~할 계획이다
+完|wán|to finish|finir|終わる|끝나다
+出去|chūqù|to go out|sortir (vers là-bas)|出て行く|나가다
+打开|dǎkāi|to open; to turn on|ouvrir ; allumer|開ける；（電源を）入れる|열다; 켜다
+上去|shàngqù|to go up|monter (vers là-bas)|上がって行く|올라가다
 上来|shànglái|to come up|monter (vers ici)|上がってくる|올라오다
-姓|xìng|surname; to be surnamed|nom de famille ; s'appeler (de famille)|姓；〜という姓だ|성; 성이 ~이다
-快|kuài|fast; soon|rapide ; bientôt|速い；もうすぐ|빠르다; 곧
+送|sòng|to give (a gift); to see off; to deliver|offrir ; raccompagner ; livrer|贈る；送る|선물하다; 배웅하다; 배달하다
+那么|nàme|so, then; like that|alors ; si, tellement|それなら；そんなに|그러면; 그렇게
+这么|zhème|so, this much|si, tellement (ainsi)|こんなに|이렇게
 长|cháng|long|long|長い|길다
 高|gāo|tall, high|grand, haut|高い|높다, 키가 크다
-不错|búcuò|not bad, good|pas mal, bien|悪くない、よい|괜찮다, 좋다
-远|yuǎn|far|loin|遠い|멀다
-近|jìn|near|près|近い|가깝다
-坏|huài|bad; broken|mauvais ; cassé|悪い；壊れた|나쁘다; 고장 나다
-慢|màn|slow|lent|遅い、ゆっくり|느리다
-舒服|shūfu|comfortable; feeling well|confortable ; se sentir bien|気持ちいい、快適だ|편안하다
-阴|yīn|cloudy|nuageux|曇り|흐리다
-面|miàn|side; face|côté ; visage|面、側；顔|면, 쪽; 얼굴
 颜色|yánsè|color|couleur|色|색깔
 红色|hóngsè|red|rouge|赤色|빨간색
-一会儿|yíhuìr|a moment, a while|un moment|しばらく、ちょっと|잠시, 잠깐
 黑色|hēisè|black|noir|黒色|검은색
 绿色|lǜsè|green|vert|緑色|초록색
 白色|báisè|white|blanc|白色|흰색
-裤子|kùzi|trousers|pantalon|ズボン|바지
-姓名|xìngmíng|full name|nom complet|氏名|성명
-本子|běnzi|notebook|cahier|ノート|공책
-=== part: linking
+不错|búcuò|not bad, good|pas mal, bien|悪くない、よい|괜찮다, 좋다
+错|cuò|wrong; mistake|faux ; erreur|間違っている|틀리다
+坏|huài|bad; broken|mauvais ; cassé|悪い；壊れた|나쁘다; 고장 나다
+快|kuài|fast; soon|rapide ; bientôt|速い；もうすぐ|빠르다; 곧
+远|yuǎn|far|loin|遠い|멀다
+近|jìn|near|près|近い|가깝다
+慢|màn|slow|lent|遅い、ゆっくり|느리다
+舒服|shūfu|comfortable; feeling well|confortable ; se sentir bien|気持ちいい、快適だ|편안하다
+阴|yīn|cloudy|nuageux|曇り|흐리다
+路上|lùshang|on the way|en chemin|途中|길에서, 도중에
+面|miàn|side; face|côté ; visage|面、側；顔|면, 쪽; 얼굴
 就|jiù|then; right away; just|alors ; tout de suite ; justement|すぐに；それなら；まさに|곧; 바로; 그러면
-着|zhe|(ongoing state particle)|(particule d'état continu)|〜ている（持続）|~하고 있다 (지속)
-啊|a|(particle of tone: ah, oh)|(particule d'exclamation)|〜ね、〜よ（語気）|~아, ~요 (어기 조사)
-但|dàn|but|mais|しかし|그러나
-自己|zìjǐ|oneself|soi-même|自分|자기, 자신
-得|de|(degree complement particle)|(particule de complément de degré)|〜するのが（様態補語）|~하는 정도가 (정도 보어)
-过|guo|(experience particle: have done)|(particule d'expérience)|〜したことがある|~한 적이 있다
-从|cóng|from|depuis, de|〜から|~부터, ~에서
 已经|yǐjīng|already|déjà|もう、すでに|이미, 벌써
 最|zuì|most|le plus|最も|가장
-因为|yīnwèi|because|parce que|なぜなら|왜냐하면, ~때문에
-但是|dànshì|but, however|mais, cependant|しかし、でも|하지만
-地|de|(particle before a verb: -ly)|(particule adverbiale)|〜に（連用修飾）|~하게 (부사어 조사)
-跟|gēn|with; to follow|avec ; suivre|〜と；ついて行く|~와; 따라가다
-比|bǐ|than; to compare|que (comparaison) ; comparer|〜より；比べる|~보다; 비교하다
-所以|suǒyǐ|so, therefore|donc|だから|그래서
-还是|háishi|or (in questions); still|ou (question) ; toujours|それとも；やはり|아니면; 여전히
-位|wèi|(polite measure word for people)|(classificateur poli pour les personnes)|〜名様|분 (사람의 높임 양사)
 别|bié|don't|ne… pas (défense)|〜するな|~하지 마라
-名|míng|(measure word for people); name|(classificateur des personnes) ; nom|〜名；名前|명 (사람 양사); 이름
-条|tiáo|(measure word for long, thin things)|(classificateur des objets longs)|〜本、〜匹（細長いもの）|줄, 마리 (가늘고 긴 것의 양사)
 正|zhèng|just, right (now)|justement, en train de|ちょうど|마침, 바로
-为什么|wèishénme|why|pourquoi|なぜ|왜
-每|měi|every, each|chaque|毎〜、それぞれ|매, 각
-虽然|suīrán|although|bien que|〜だけれども|비록 ~이지만
-间|jiān|(measure word for rooms)|(classificateur des pièces)|〜部屋（量詞）|칸 (방의 양사)
-往|wǎng|toward|vers|〜へ、〜に向かって|~쪽으로
 经常|jīngcháng|often|souvent|よく、しょっちゅう|자주
 有时|yǒushí|sometimes|parfois|時々|때때로
 从小|cóngxiǎo|since childhood|depuis l'enfance|小さい頃から|어릴 때부터
 快要|kuàiyào|about to|être sur le point de|もうすぐ〜する|곧 ~하려고 하다
+但|dàn|but|mais|しかし|그러나
+但是|dànshì|but, however|mais, cependant|しかし、でも|하지만
+所以|suǒyǐ|so, therefore|donc|だから|그래서
+还是|háishi|or (in questions); still|ou (question) ; toujours|それとも；やはり|아니면; 여전히
+条|tiáo|(measure word for long, thin things)|(classificateur des objets longs)|〜本、〜匹（細長いもの）|줄, 마리 (가늘고 긴 것의 양사)
+虽然|suīrán|although|bien que|〜だけれども|비록 ~이지만
+=== part: grammar
+着|zhe|(ongoing state particle)|(particule d'état continu)|〜ている（持続）|~하고 있다 (지속)
+啊|a|(particle of tone: ah, oh)|(particule d'exclamation)|〜ね、〜よ（語気）|~아, ~요 (어기 조사)
+得|de|(degree complement particle)|(particule de complément de degré)|〜するのが（様態補語）|~하는 정도가 (정도 보어)
+过|guo|(experience particle: have done)|(particule d'expérience)|〜したことがある|~한 적이 있다
+从|cóng|from|depuis, de|〜から|~부터, ~에서
+因为|yīnwèi|because|parce que|なぜなら|왜냐하면, ~때문에
+地|de|(particle before a verb: -ly)|(particule adverbiale)|〜に（連用修飾）|~하게 (부사어 조사)
+跟|gēn|with; to follow|avec ; suivre|〜と；ついて行く|~와; 따라가다
+比|bǐ|than; to compare|que (comparaison) ; comparer|〜より；比べる|~보다; 비교하다
+位|wèi|(polite measure word for people)|(classificateur poli pour les personnes)|〜名様|분 (사람의 높임 양사)
+名|míng|(measure word for people); name|(classificateur des personnes) ; nom|〜名；名前|명 (사람 양사); 이름
+间|jiān|(measure word for rooms)|(classificateur des pièces)|〜部屋（量詞）|칸 (방의 양사)
+往|wǎng|toward|vers|〜へ、〜に向かって|~쪽으로
