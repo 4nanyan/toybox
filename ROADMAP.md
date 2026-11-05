@@ -190,8 +190,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
 - Fit-to-screen practice (all study apps: Chinese, sentences, review, Hiragana, Hangul): `shared/study.css`.
-  While practising, the page fills the screen and never scrolls; the question card keeps its natural height
-  and full width at the top (scrolling inside only when space runs out), and the answer, the explanation and Next rise in a bottom sheet
+  While practising, the page fills the screen and never scrolls; the question card has the same height for
+  every question (`clamp(150px, 30dvh, 280px)`, content centred, scrolling inside for a long sentence) so the
+  answers always sit in the same place (Hiragana and Hangul, whose card holds its answers, use `.holds-answers`), and the answer, the explanation and Next rise in a bottom sheet
   (`.answer-sheet.up`). Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
