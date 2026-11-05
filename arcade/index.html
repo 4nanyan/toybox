@@ -489,7 +489,7 @@
     const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'arcade-prefs';
     // Versions of the data files, kept in step with the study apps that load them
-    const V_SENT = '2026-10-31.3', V_ZH = '2026-11-05.2';
+    const V_SENT = '2026-10-31.3', V_ZH = '2026-11-05.3';
 
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1048,11 +1048,12 @@
     function makeSongs(c, t, data, total) {
       let parts;
       if (t.kind === 'sent') parts = Object.entries(data.parts).flatMap(([k, sizes]) => sizes.map(size => ({ size, topic: k })));
-      else if (t.kind === 'zh' && ZH_SETS[t.file]) parts = ZH_SETS[t.file].flatMap(k => data.parts[k].map(size => ({ size, topic: k })));
-      else if (t.kind === 'zh') parts = data.parts.words.map(size => ({ size }));
+      // Chinese parts carry their names from the build (data.titles), shown under each stage
+      else if (t.kind === 'zh' && ZH_SETS[t.file]) parts = ZH_SETS[t.file].flatMap(k => data.parts[k].map((size, i) => ({ size, topic: k, title: data.titles && data.titles[k] && data.titles[k][i] })));
+      else if (t.kind === 'zh') parts = data.parts.words.map((size, i) => ({ size, title: data.titles && data.titles.words && data.titles.words[i] }));
       else parts = [{ size: total }];
       let start = 0;
-      return parts.map((x, i) => { const song = { n: i + 1, start, size: x.size, topic: x.topic || '' }; start += x.size; return song; });
+      return parts.map((x, i) => { const song = { n: i + 1, start, size: x.size, topic: x.topic || '', title: x.title || null }; start += x.size; return song; });
     }
     // Topic names of the sentence parts come from the sentence app's own translations
     let KIND_NAMES = null;
@@ -1313,14 +1314,14 @@
         view.song = sel;
         $('wheel').innerHTML = songs.map((sg, i) => {
           const b = getBest(t, prefs.diff, songMode(sg));
-          const topic = topicName(t, sg.topic);
+          const topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
           return card(i, sel, `
           <span class="track-num">${String(i + 1).padStart(2, '0')}</span>
           <span class="track-text"><span class="track-title">${esc(T.stage(sg.n))}</span><span class="track-sub">${topic ? esc(topic) + ' · ' : ''}${esc(T.items(sg.size))}</span></span>
           ${b ? `<span class="track-best r-${b.rank}" aria-label="Best ${b.rank}">${b.rank}</span>` : ''}
           <span class="bpm song-time">${esc(T.about(estMinutes(c, t, sg.size)))}</span>`);
         }).join('');
-        const sg = songs[sel], topic = topicName(t, sg.topic);
+        const sg = songs[sel], topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
         $('detail').innerHTML = `
         <button type="button" class="back-pack" id="close">← ${esc(pick(t.name))}</button>
         <h2 class="detail-title">${esc(T.stage(sg.n))}</h2>
