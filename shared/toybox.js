@@ -324,6 +324,17 @@
     'zh-chengyu': {"idioms":[{"en":"Effort, study and success","fr":"Effort, étude et réussite","zh-Hans":"努力、学习与成功","ja":"努力・学び・成功","ko":"노력, 공부, 성공"},{"en":"People, feelings and relationships","fr":"Gens, sentiments et relations","zh-Hans":"人、情感与关系","ja":"人・気持ち・人間関係","ko":"사람, 감정, 관계"},{"en":"Situations and wisdom","fr":"Situations et sagesse","zh-Hans":"处境与智慧","ja":"状況と知恵","ko":"상황과 지혜"}],"phrases":[{"en":"Everyday sayings and slang","fr":"Dictons et argot du quotidien","zh-Hans":"日常俗语和口语","ja":"日常のことわざと口語","ko":"일상 속담과 구어"}]},
   };
   // END PART_TITLES
+  // C2 of the English and French courses: one sentence set serves both (sentences/src/c2.txt, its @title lines)
+  const C2_TITLES = {
+    grammar: [
+      { en: 'Inversion and emphasis', fr: 'Inversion et mise en relief', 'zh-Hans': '倒装与强调', ja: '倒置と強調', ko: '도치와 강조' },
+      { en: 'Subjunctive, conditionals and nuance', fr: 'Subjonctif, conditions et nuances', 'zh-Hans': '虚拟、条件与语气', ja: '仮定法・条件・ニュアンス', ko: '가정법, 조건, 뉘앙스' }
+    ],
+    talk: [
+      { en: 'Debate, persuasion and diplomacy', fr: 'Débat, persuasion et diplomatie', 'zh-Hans': '辩论、说服与外交辞令', ja: '議論・説得・駆け引き', ko: '토론, 설득, 외교적 화법' },
+      { en: 'Irony, understatement and banter', fr: 'Ironie, litote et taquineries', 'zh-Hans': '反讽、含蓄与调侃', ja: '皮肉・控えめ表現・軽口', ko: '반어, 절제된 표현, 농담' }
+    ]
+  };
   // Each part has a short name saying what is in it: PART_TITLES[level][kind][i], unless titles are given
   function makeParts(app, level, counts, titles = PART_TITLES[level]) {
     return Object.entries(counts).flatMap(([kind, sizes]) => sizes.map((total, i) => ({
@@ -609,8 +620,9 @@
           desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
-          id: 'en-c2',
-          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          id: 'en-c2', href: 'english/c2/',
+          soon: ['words', 'examples', 'reading'],
+          parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], talk: [30, 30] }, C2_TITLES),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
@@ -679,8 +691,9 @@
           desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
         },
         {
-          id: 'fr-c2',
-          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          id: 'fr-c2', href: 'french/c2/',
+          soon: ['words', 'examples', 'reading'],
+          parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], talk: [30, 30] }, C2_TITLES),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },

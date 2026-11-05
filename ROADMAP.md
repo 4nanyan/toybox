@@ -23,7 +23,7 @@ and what to build next, so any new session can continue without the earlier conv
 | `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
-| `english/`, `french/` | Course pages | 6 steps, all live: First steps, Everyday life, Sharing your views, Arguing your case (CEFR A1-B2, 3 parts of 40 each), Idioms and Writing well (advanced, 4 parts of 40 each) |
+| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance) and C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | 60-second rhythm rounds for every live track; lobby with a track wheel; nothing saved |
@@ -173,6 +173,14 @@ grouped by situation. No exam names are used.
   step asks only for the key phrase, and the ordering step keeps the key phrase as one tile and
   groups the other words (at most about 12 tiles). build.py checks that brackets sit on word boundaries there.
 - Step names live in `shared/toybox.js` (steps) and `sentences/i18n.js` (`levels`, used in the app title).
+- The rebuilt levels use the same app: a part written `kind.N` in the source (`grammar.1`) is part N of that kind,
+  `@title kind.N|en|fr|zh|ja|ko` names it (the app shows it in the title; `C2_TITLES` in shared/toybox.js shows it
+  on the course pages), and a conversation line has ten columns (what A says in five languages, then B's reply
+  with the brackets). The reply is the card studied; A's line (`ctx` in the data) stands above every question, the
+  first step asks for the best reply to it, and apps that know nothing of `ctx` (review) use the replies alone.
+  C2 (`sentences/src/c2.txt`): grammar 2 x 40 (inversion, clefts and emphasis; subjunctive, conditionals, modal
+  perfects, participle clauses and concessive patterns), conversation 2 x 30 (debate and diplomacy; irony,
+  understatement and banter). Words, example sentences and reading for C2 are still to come.
 - Done: A1 meet/daily/out, A2 past/plans/health, B1 opinions/work/stories, B2 debate/society/tact,
   idioms feelings/effort/chatter/sayings, writing linking/essays/emails/reports.
   Next ideas: a listening-only review, or more advanced parts (abstract topics, hedging and nuance), 40 per part.
@@ -493,7 +501,7 @@ endonym pickers, ?v= cache versions, about 50 cards per part.
 **English and French to the same structure** (decided 2026-11-02 (UTC)): the old sentence steps (A1-B2,
 Idioms, Writing well) are taken down and both courses are rebuilt from scratch like Chinese: Sounds and spelling,
 A1-C2 (words, grammar, conversation, example sentences, reading and listening), Idioms and sayings, Everyday and
-screen, At work, all coming soon. The old step addresses (`english/a1/` etc.) redirect to the course page; the
+screen, At work, all coming soon (C2 grammar and conversation went live on 2026-11-05 (UTC), see below). The old step addresses (`english/a1/` etc.) redirect to the course page; the
 sentence data and app stay in the repo and can be reused for the conversation parts. Saved progress, review
 items and arcade records of the old steps are deleted from the browser on the next visit (`dropOldSentences`). Earlier plan for reference:
 **English and French to the same structure** (A1-C2): each level page gets three kinds, like HSK:
