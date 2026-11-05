@@ -2,9 +2,12 @@
 // Long answers (whole replies or sentences) don't fit four to a screen, so while practising (body.fit) they become
 // a row of large cards to swipe through, with numbered circles 1-4 under them; tap the one you want. The answer
 // buttons stay the app's own (same data and keys), so every app gets this without changes of its own.
+// A card can also be swiped up (finger or mouse) to choose it.
 // In "put the words in order" questions the word tiles fold away with one button, to read the question in full.
 (function () {
   const LONG = 16; // characters: an answer longer than this makes the row of cards
+  const SWIPE = { en: 'Swipe a card up or tap it to choose', fr: 'Glissez une carte vers le haut ou touchez-la pour choisir', 'zh-Hans': '向上滑动或点按卡片来选择',
+    ja: 'カードを上にスワイプするかタップして選ぶ', ko: '카드를 위로 밀거나 눌러서 고르세요' };
   let t = 0;
   function setup() {
     if (!document.body.classList.contains('fit')) return;
@@ -28,6 +31,53 @@
       const d = e.target.closest('[data-go]');
       if (d) opts[Number(d.dataset.go)].scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
     });
+    // Swipe a card up (or up and to the side) to choose it: it follows the finger or the mouse, flies away past
+    // the threshold and is chosen; let go earlier and it settles back. Sideways swipes still move between cards
+    if (!opts.some(b => b.disabled)) {
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let drag = null, swallow = false;
+      box.addEventListener('pointerdown', e => {
+        const b = e.target.closest('button'); if (!b || b.disabled || (e.pointerType === 'mouse' && e.button !== 0)) return;
+        drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, up: false };
+      });
+      box.addEventListener('pointermove', e => {
+        if (!drag || e.pointerId !== drag.id) return;
+        const dx = e.clientX - drag.x, dy = drag.y - e.clientY;
+        if (!drag.up && dy > 10 && dy > Math.abs(dx) * 1.1) { drag.up = true; try { drag.b.setPointerCapture(e.pointerId); } catch (err) {} }
+        if (!drag.up) return;
+        e.preventDefault();
+        const lift = Math.max(0, dy);
+        drag.b.style.transition = 'none';
+        drag.b.style.transform = `translate(${dx * 0.35}px, ${-lift}px) rotate(${dx * 0.04}deg)`;
+        drag.b.style.opacity = String(Math.max(0.35, 1 - lift / 320));
+      });
+      const end = e => {
+        if (!drag || e.pointerId !== drag.id) return;
+        const d = drag; drag = null;
+        if (!d.up) return;
+        swallow = true; setTimeout(() => { swallow = false; }, 400);
+        const dy = d.y - e.clientY, dx = e.clientX - d.x;
+        if (e.type === 'pointerup' && dy > Math.min(110, box.clientHeight * 0.6)) {
+          if (calm) { d.b.click(); return; }
+          d.b.style.transition = 'transform 0.22s ease-in, opacity 0.22s ease-in';
+          d.b.style.transform = `translate(${dx * 0.6}px, -${window.innerHeight * 0.5}px) rotate(${dx * 0.06}deg)`;
+          d.b.style.opacity = '0';
+          setTimeout(() => { swallow = false; d.b.click(); }, 200);
+        } else {
+          d.b.style.transition = calm ? 'none' : 'transform 0.25s cubic-bezier(.2, 1.3, .4, 1), opacity 0.2s';
+          d.b.style.transform = ''; d.b.style.opacity = '';
+        }
+      };
+      box.addEventListener('pointerup', end);
+      box.addEventListener('pointercancel', end);
+      // A drag that lifted a card is not also a tap
+      box.addEventListener('click', e => { if (swallow) { e.stopPropagation(); e.preventDefault(); } }, true);
+      const lang = document.documentElement.lang || 'en';
+      const tip = document.createElement('p');
+      tip.className = 'carousel-tip';
+      tip.textContent = (SWIPE[lang] || SWIPE[lang.split('-')[0]] || SWIPE.en);
+      dots.after(tip);
+    }
     // After answering, show the card that was right
     const right = opts.findIndex(b => b.classList.contains('right'));
     if (right > 0) opts[right].scrollIntoView({ block: 'nearest', inline: 'center' });
