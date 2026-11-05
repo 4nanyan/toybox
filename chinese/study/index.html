@@ -89,6 +89,13 @@
     .tone-chart { width: 100%; max-width: 360px; height: auto; color: var(--text-2); }
     .tone-chart .tl { fill: none; stroke: var(--c); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .tone-chart text { fill: var(--text-2); font-size: 12px; font-family: inherit; }
+    .tone-g { cursor: pointer; outline: none; }
+    .tone-g .tl { transition: stroke-width 0.2s; }
+    .tone-g:hover .tl, .tone-g.on .tl { stroke-width: 6; }
+    .tone-g:focus-visible .tn { text-decoration: underline; }
+    .tone-g .tdot { fill: var(--c); opacity: 0; filter: drop-shadow(0 0 4px var(--c)); }
+    .tone-g.on .tdot { opacity: 1; }
+    .tone-g.on .tn { fill: var(--c); }
     .tone-chart .tn { fill: var(--text); font-weight: 700; font-size: 14px; }
     .lesson-go { justify-self: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: var(--c); color: #fff; font-weight: 700; font-size: 16px; }
     .progress .meter { flex: 1; }
@@ -898,9 +905,14 @@
       const y = l => 150 - (l - 1) * 32, x0 = 44, w = 70;
       const tones = [[5, 5], [3, 5], [2, 1, 4], [5, 1]], marks = ['ā', 'á', 'ǎ', 'à'];
       const grid = [1, 2, 3, 4, 5].map(l => `<line x1="${x0 - 6}" x2="${x0 + 4 * w}" y1="${y(l)}" y2="${y(l)}" stroke="currentColor" stroke-opacity="0.18"/><text x="${x0 - 14}" y="${y(l) + 4}" text-anchor="end">${l}</text>`).join('');
+      // Each tone is a button: tapping it plays the syllable and a dot runs along its line
+      const say = ['妈', '麻', '马', '骂'], py = ['mā', 'má', 'mǎ', 'mà'];
       const lines = tones.map((t, i) => {
         const pts = t.map((l, k) => `${x0 + i * w + 12 + k * (w - 24) / (t.length - 1)},${y(l)}`).join(' ');
-        return `<polyline class="tl" points="${pts}"/><text class="tn" x="${x0 + i * w + w / 2}" y="186" text-anchor="middle">${i + 1} · ${marks[i]}</text>`;
+        return `<g class="tone-g" data-tone="${i + 1}" data-say="${say[i]}" role="button" tabindex="0" aria-label="${esc(T.play)} ${i + 1} ${py[i]}">
+          <rect x="${x0 + i * w}" y="0" width="${w}" height="196" fill="transparent"/>
+          <polyline class="tl" points="${pts}"/><circle class="tdot" r="7" cx="${pts.split(' ')[0].split(',')[0]}" cy="${pts.split(' ')[0].split(',')[1]}"/>
+          <text class="tn" x="${x0 + i * w + w / 2}" y="186" text-anchor="middle">${i + 1} · ${marks[i]}</text></g>`;
       }).join('');
       return `<svg class="tone-chart" viewBox="0 0 340 196" role="img" aria-label="${esc(T.kinds.tones)}: 55, 35, 214, 51">${grid}${lines}</svg>`;
     }
@@ -984,8 +996,33 @@
       if (e.target.closest('#check')) { checkOrder(); syncChrome(); return; }
       if (e.target.closest('#next')) { next(); return; }
       if (e.target.closest('#review')) { startReview(qz.review && qz.review.missed.size ? items.filter(it => qz.review.missed.has(it.key)) : items); return; }
+      const tg = e.target.closest('.tone-g');
+      if (tg) runTone(tg);
       const say = e.target.closest('[data-say]');
       if (say) Sound.say(say.dataset.say, true);
+    });
+    // Tone chart: the line draws itself again and a dot travels along it, about as long as the syllable
+    function runTone(g) {
+      const line = g.querySelector('.tl'), dot = g.querySelector('.tdot');
+      const len = line.getTotalLength(), ms = g.dataset.tone === '3' ? 900 : 600;
+      g.parentNode.querySelectorAll('.tone-g.on').forEach(x => { if (x !== g) x.classList.remove('on'); });
+      g.classList.add('on');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { setTimeout(() => g.classList.remove('on'), ms); return; }
+      const t0 = performance.now();
+      line.style.strokeDasharray = len; line.style.strokeDashoffset = len;
+      const step = now => {
+        const k = Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - k, 2);
+        const pt = line.getPointAtLength(e * len);
+        dot.setAttribute('cx', pt.x); dot.setAttribute('cy', pt.y);
+        line.style.strokeDashoffset = len * (1 - e);
+        if (k < 1) requestAnimationFrame(step);
+        else setTimeout(() => { g.classList.remove('on'); line.style.strokeDasharray = ''; line.style.strokeDashoffset = ''; }, 350);
+      };
+      requestAnimationFrame(step);
+    }
+    $('page').addEventListener('keydown', e => {
+      const tg = e.target.closest && e.target.closest('.tone-g');
+      if (tg && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); runTone(tg); Sound.say(tg.dataset.say, true); }
     });
 
     document.addEventListener('keydown', e => {
@@ -1042,7 +1079,7 @@
     script.src = `../${m[1]}/data.js?v=2026-11-05.4`;
     if (m[1] === 'pinyin') {
       const ls = document.createElement('script');
-      ls.src = 'lessons.js?v=2026-11-05.1';
+      ls.src = 'lessons.js?v=2026-11-05.2';
       ls.onload = () => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } };
       document.head.appendChild(ls);
     }
