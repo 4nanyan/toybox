@@ -220,6 +220,7 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-05.1">
 </head>
 <body>
   <header class="bar">
@@ -675,11 +676,13 @@
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
         ${answerHtml(it)}
+        <div class="answer-sheet${qz.answered ? ' up' : ''}">
         ${feedbackHtml(it)}
         ${qz.answered ? (qz.justMastered
           // Just mastered: the Next button says so (the same in every study app)
           ? `<button type="button" class="mastered-next" id="next"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>${esc(T.masteredNext)}<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>`
           : `<button type="button" class="next-btn" id="next">${esc(T.next)}</button>`) : ''}
+        </div>
       </div>`;
     }
     function nextPartHref() {
@@ -710,6 +713,9 @@
       if (!D) return;
       if (state.mode === 'practice' && !qz.review && !qz.current && mastered.size < items.length) pickQuestion();
       $('page').dataset.view = state.mode;
+      // Practice fills the screen without scrolling (shared/study.css). Typing questions keep the normal page,
+      // since phone keyboards cover the bottom of a fixed screen
+      document.body.classList.toggle('fit', state.mode === 'practice' && !(qz.current && qz.type === 'type'));
       $('page').innerHTML = `
         <div class="tabs" role="tablist">
           <button type="button" role="tab" data-mode="list" aria-selected="${state.mode === 'list'}">${esc(T.list)}</button>

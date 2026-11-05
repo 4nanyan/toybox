@@ -189,6 +189,11 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Right answers move on by themselves (after the word or sentence is spoken); a wrong answer waits
   for Next so the learner can read the correction. All four practice apps do this, with an "Auto next"
   switch in settings (on by default, saved per app).
+- Fit-to-screen practice (all study apps: Chinese, sentences, review, Hiragana, Hangul): `shared/study.css`.
+  While practising, the page fills the screen and never scrolls; the question card takes the free space (and
+  scrolls inside only when it must), and the answer, the explanation and Next rise in a bottom sheet
+  (`.answer-sheet.up`). Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  screen. Checked in Chromium at 390x664, 375x560 and 1280x800 (no page scroll before or after answering).
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until
   something is mastered: short sections in en/fr/ja/ko with examples to tap and hear, a pitch chart on Chao's
   five-level scale (55, 35, 214, 51) where tapping a tone plays 搭/答/打/大 (dā dá dǎ dà) while a dot runs along its line, mark placement, tone changes (3+3, 不, 一), aspiration (b/p), the j q x and

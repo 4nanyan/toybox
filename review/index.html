@@ -244,6 +244,7 @@
     .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-05.1">
 </head>
 <body>
   <header class="bar">
@@ -502,6 +503,8 @@
     }
     function render() {
       const page = $('page');
+      // A question fills the screen without scrolling (shared/study.css); the summary scrolls
+      document.body.classList.toggle('fit', !!cur);
       if (!cur) {
         if (!total) {
           page.innerHTML = `<div class="done"><p>${esc(T.empty)}</p>${distHtml()}<div class="actions"><a class="btn-solid" href="${C.home}">${esc(T.toCourse)}</a></div></div>`;
@@ -532,8 +535,10 @@
         <div class="quiz">
           <div class="q-card"><span class="q-label">${esc(q.label)}</span>${q.prompt(q.answered)}</div>
           <div class="options${q.lines ? ' lines' : ''}">${opts}</div>
+          <div class="answer-sheet${q.answered ? ' up' : ''}">
           ${fb}${q.answered ? moveHtml(q.move) : ''}${q.answered ? `<div class="after">${q.after}</div>` : ''}
           ${q.answered ? `<button type="button" class="next-btn" id="next">${esc(T.next)}</button>` : ''}
+          </div>
           <p class="hint">${T.hint}</p>
         </div>`;
       if ($('next')) $('next').focus({ preventScroll: true });

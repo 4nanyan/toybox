@@ -28,6 +28,11 @@ This repository is public. Never put personal or sensitive information in it:
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/toybox.js, written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
+- One shared platform for every language: a study app is built from the shared parts so any course (and any
+  future language) works and looks the same. Practice uses shared/study.css (body.fit, .page > .quiz > .q-card,
+  answers, then an .answer-sheet that rises with the feedback, the explanation and Next), so practice fills the
+  phone screen without scrolling and nothing moves when a card is answered; lists and lessons scroll. Keep new
+  apps compatible with it and with shared/toybox.js, shared/review.js and shared/cafe.js rather than copying.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
   the version in every page that loads it.
