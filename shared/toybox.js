@@ -306,10 +306,33 @@
   // Text fields are keyed by language id; English is the fallback
   // A level step made of small parts (about 50 items each) that share one study app.
   // counts: { words: [49, 49], chars: [50], grammar: [44] }
-  function makeParts(app, level, counts) {
+  // titles (optional): { kind: [name in every language, …] }, a short name for each part saying what is in it
+  // Part names. A word list in frequency order keeps its order (saved progress is per part), so each part is named
+  // by what stands out in it; example sentences share the names of their word parts
+  const ZH_HSK1_WORDS = [
+    { en: 'The essentials', fr: 'L’essentiel', 'zh-Hans': '最基本的词', ja: '基本中の基本', ko: '기본 중의 기본' },
+    { en: 'Questions and daily life', fr: 'Questions et quotidien', 'zh-Hans': '提问与日常', ja: '質問と日常', ko: '질문과 일상' },
+    { en: 'People, places and time', fr: 'Gens, lieux et heures', 'zh-Hans': '人、地点和时间', ja: '人・場所・時間', ko: '사람, 장소, 시간' },
+    { en: 'Family, school and feelings', fr: 'Famille, école et humeur', 'zh-Hans': '家人、学校和心情', ja: '家族・学校・気分', ko: '가족, 학교, 기분' },
+    { en: 'Siblings, weather and getting around', fr: 'Fratrie, météo et transports', 'zh-Hans': '兄弟姐妹、天气和出行', ja: 'きょうだい・天気・移動', ko: '형제자매, 날씨, 이동' },
+    { en: 'Meals, shops and weekends', fr: 'Repas, magasins et week-ends', 'zh-Hans': '吃饭、购物和周末', ja: '食事・お店・週末', ko: '식사, 가게, 주말' }
+  ];
+  const PART_TITLES = {
+    'zh-hsk1': {
+      words: ZH_HSK1_WORDS,
+      examples: ZH_HSK1_WORDS,
+      grammar: [{ en: 'First sentence patterns', fr: 'Premières structures', 'zh-Hans': '最基础的句型', ja: 'はじめての文型', ko: '첫 문장 패턴' }],
+      talk: [
+        { en: 'Meeting, eating, shopping', fr: 'Rencontres, repas, achats', 'zh-Hans': '认识、吃饭、买东西', ja: '出会い・食事・買い物', ko: '만남, 식사, 쇼핑' },
+        { en: 'Directions, weather and plans', fr: 'Chemin, météo et projets', 'zh-Hans': '问路、天气和约会', ja: '道案内・天気・約束', ko: '길 찾기, 날씨, 약속' }
+      ]
+    }
+  };
+  function makeParts(app, level, counts, titles) {
     return Object.entries(counts).flatMap(([kind, sizes]) => sizes.map((total, i) => ({
       kind,
       n: i + 1,
+      title: (titles && titles[kind] && titles[kind][i]) || null,
       total,
       storageKey: `${level}-${kind}-${i + 1}-v1`,
       href: `${app}?set=${level}-${kind}-${i + 1}`
@@ -402,7 +425,7 @@
         {
           id: 'hsk1', href: 'chinese/hsk1/',
           soon: ['typing', 'reading'],
-          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], examples: [49, 49, 49, 49, 49, 49], talk: [30, 30] }),
+          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], examples: [49, 49, 49, 49, 49, 49], talk: [30, 30] }, PART_TITLES['zh-hsk1']),
           name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
           desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },
@@ -1312,7 +1335,7 @@
     if (!next) return '';
     const n = step.parts.filter(part => part.kind === next.kind).indexOf(next) + 1;
     const pp = progressOf(next);
-    const label = single ? T.kinds[next.kind] : `${T.kinds[next.kind]} · ${T.part(n)}`;
+    const label = single ? T.kinds[next.kind] : `${T.kinds[next.kind]} · ${next.title ? pick(next.title) : T.part(n)}`;
     return `<a class="next-part" href="${root}${next.href}">
       <span class="next-part-text"><span class="next-part-kicker">${pp.done ? T.continue : T.start}</span><span class="next-part-name">${label}</span>
       <span class="next-part-meta">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span></span>
@@ -1354,8 +1377,8 @@
           <span class="step-num" aria-hidden="true">${finished ? ICON_CHECK : part.n}</span>
           <a class="step-row" href="${root}${part.href}">
             <span class="step-text">
-              <span class="step-name">${single ? T.kinds[part.kind] : T.part(part.n)}</span>
-              <span class="step-desc">${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
+              <span class="step-name">${single ? T.kinds[part.kind] : part.title ? pick(part.title) : T.part(part.n)}</span>
+              <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
             </span>
             ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
