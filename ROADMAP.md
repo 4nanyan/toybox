@@ -18,6 +18,7 @@ and what to build next, so any new session can continue without the earlier conv
 | `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges) |
 | `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
+| `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
 | `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
@@ -321,6 +322,7 @@ Course steps (listed in `shared/toybox.js`; all live):
 | HSK 5 (`hsk5`) | 1,547 words, 31 parts | `chinese/data/hsk5.tsv` |
 | HSK 6 (`hsk6`) | 1,684 words, 34 parts | `chinese/data/hsk6.tsv` |
 | Idioms and sayings (`chengyu`) | 150 chengyu, 50 sayings and slang | `chinese/data/src/chengyu.txt` |
+| Everyday and screen (`zh-spoken`) | 50 spoken expressions, 50 forms of address, 50 drama and film words | `chinese/data/src/spoken.txt` |
 
 How to build it:
 
@@ -354,6 +356,13 @@ question is open the app shows only the explanation (the part after the colon); 
 show the whole meaning. Build with
 `python3 chinese/tools/build_chengyu.py` (checks duplicates, punctuation and overlap with HSK 1-6). The study
 app treats `idioms` and `phrases` like words. Avoid short-lived internet slang; sayings use 普通话.
+
+Everyday and screen (`chinese/spoken/`): `chinese/data/src/spoken.txt`, the same columns as the idioms
+(parts `expressions`, `address`, `screen`), built with `python3 chinese/tools/build_spoken.py`, which also rejects
+overlap with the idioms step and hanzi in the Korean meanings. Where the Japanese word uses the same characters
+it leads the meaning before a colon (岳父：妻の父) and quizzes show only the explanation, as with the idioms.
+Study, review and the arcade (pack "Everyday and screen", one stage per part) treat the three parts like words.
+Widely used colloquial words are in; short-lived internet slang is left out.
 
 Grammar sentence pinyin: words outside the HSK lists are split syllable by syllable by pypinyin, so add
 them to `OVR` in `build_level.py` and check the output (done for HSK 5 and 6).
@@ -478,7 +487,7 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    phones write Chinese); no handwriting.
 4. **Reading and listening**: a few short passages and longer dialogues per level with questions.
 5. **Work Chinese**: a separate step like idioms (email, meetings, phone calls), beyond the HSK lists.
-6. **Everyday and screen Chinese**, beyond the HSK lists (no internet slang): spoken expressions
+6. **Everyday and screen Chinese** (first 150 live in `chinese/spoken/`; next: more topic packs), beyond the HSK lists (no internet slang): spoken expressions
    (interjections, reactions, fillers such as 哎呀, 算了, 得了, 嘛, 呗), forms of address (师傅, 阿姨, 小X, in-laws),
    topic packs for dramas and films (feelings and arguments, family and dating, work, crime and law, hospital,
    period-drama basics), and idioms from 200 to about 500.

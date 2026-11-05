@@ -454,8 +454,8 @@
           desc: { en: '150 chengyu, 50 sayings and slang', fr: '150 chengyu, 50 dictons et mots d\'argot', 'zh-Hans': '150个成语，50个俗语和口语', ja: '成語150、ことわざと口語50', ko: '성어 150개, 속담과 구어 50개' }
         },
         {
-          id: 'zh-spoken',
-          soon: ['expressions', 'address', 'screen'],
+          id: 'zh-spoken', href: 'chinese/spoken/',
+          parts: makeParts('chinese/study/', 'zh-spoken', { expressions: [50], address: [50], screen: [50] }),
           name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
           desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
         },

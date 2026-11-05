@@ -355,14 +355,14 @@
     };
     const zhMean = (kind, it) => {
       const m = kind === 'talk' ? it.tr[LI()] : it.mean ? it.mean[LI()] : it.tr[LI()];
-      return ['idioms', 'phrases'].includes(kind) ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m;
+      return ['idioms', 'phrases', 'expressions', 'address', 'screen'].includes(kind) ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m;
     };
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
-        re: /^zh-(hsk[1-6]|chengyu)-(words|grammar|talk|idioms|phrases)-(\d{1,2})-v1$/,
+        re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|grammar|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
         course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-02.2`, global: 'ZH_LEVEL',
         items(D, m) {
           const kind = m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
