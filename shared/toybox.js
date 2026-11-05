@@ -307,15 +307,15 @@
   // A level step made of small parts (about 50 items each) that share one study app.
   // counts: { words: [49, 49], chars: [50], grammar: [44] }
   // titles (optional): { kind: [name in every language, …] }, a short name for each part saying what is in it
-  // Part names. A word list in frequency order keeps its order (saved progress is per part), so each part is named
-  // by what stands out in it; example sentences share the names of their word parts
+  // Part names: a short name in every language for each part. HSK 1 words are grouped by theme (part breaks in
+  // hsk1-words.txt); example sentences share the names of their word parts
   const ZH_HSK1_WORDS = [
-    { en: 'The essentials', fr: 'L’essentiel', 'zh-Hans': '最基本的词', ja: '基本中の基本', ko: '기본 중의 기본' },
-    { en: 'Questions and daily life', fr: 'Questions et quotidien', 'zh-Hans': '提问与日常', ja: '質問と日常', ko: '질문과 일상' },
-    { en: 'People, places and time', fr: 'Gens, lieux et heures', 'zh-Hans': '人、地点和时间', ja: '人・場所・時間', ko: '사람, 장소, 시간' },
-    { en: 'Family, school and feelings', fr: 'Famille, école et humeur', 'zh-Hans': '家人、学校和心情', ja: '家族・学校・気分', ko: '가족, 학교, 기분' },
-    { en: 'Siblings, weather and getting around', fr: 'Fratrie, météo et transports', 'zh-Hans': '兄弟姐妹、天气和出行', ja: 'きょうだい・天気・移動', ko: '형제자매, 날씨, 이동' },
-    { en: 'Meals, shops and weekends', fr: 'Repas, magasins et week-ends', 'zh-Hans': '吃饭、购物和周末', ja: '食事・お店・週末', ko: '식사, 가게, 주말' }
+    { en: 'Who, what, where', fr: 'Qui, quoi, où', 'zh-Hans': '谁、什么、哪儿', ja: 'だれ・なに・どこ', ko: '누가, 무엇을, 어디서' },
+    { en: 'Small words, big jobs', fr: 'Petits mots, grands rôles', 'zh-Hans': '小词大用', ja: '小さな言葉、大きな役割', ko: '작지만 꼭 필요한 말' },
+    { en: 'Numbers, time and weather', fr: 'Nombres, heures et météo', 'zh-Hans': '数字、时间和天气', ja: '数字・時間・天気', ko: '숫자, 시간, 날씨' },
+    { en: 'Family, friends and school', fr: 'Famille, amis et école', 'zh-Hans': '家人、朋友和学校', ja: '家族・友だち・学校', ko: '가족, 친구, 학교' },
+    { en: 'Work, home and getting around', fr: 'Travail, maison et transports', 'zh-Hans': '工作、家里和出行', ja: '仕事・家・移動', ko: '일, 집, 이동' },
+    { en: 'Food, shopping and good manners', fr: 'Repas, achats et politesse', 'zh-Hans': '吃饭、购物和礼貌用语', ja: '食事・買い物・あいさつ', ko: '음식, 쇼핑, 예의 표현' }
   ];
   const PART_TITLES = {
     'zh-hsk1': {
@@ -425,7 +425,7 @@
         {
           id: 'hsk1', href: 'chinese/hsk1/',
           soon: ['typing', 'reading'],
-          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [49, 49, 49, 49, 49, 49], grammar: [48], examples: [49, 49, 49, 49, 49, 49], talk: [30, 30] }, PART_TITLES['zh-hsk1']),
+          parts: makeParts('chinese/study/', 'zh-hsk1', { words: [51, 50, 50, 48, 50, 45], grammar: [48], examples: [51, 50, 50, 48, 50, 45], talk: [30, 30] }, PART_TITLES['zh-hsk1']),
           name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
           desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
         },
