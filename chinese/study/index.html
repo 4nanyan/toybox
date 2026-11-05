@@ -154,6 +154,8 @@
     .card .ex-mean { font-size: 13px; color: var(--text-2); }
     .hide-py .py { display: none; }
     .card .py-big { font-size: 26px; font-weight: 700; line-height: 1.2; }
+    .card .hz-gloss { font-size: 13px; color: var(--text-2); }
+    .card .hz-gloss::before { content: '· '; }
     .card .py-ex { font-size: 14px; color: var(--c); font-weight: 600; }
     .card .py-ex .zh { color: var(--text-2); }
     .q-pyb { font-size: 48px; font-weight: 700; line-height: 1.15; }
@@ -420,6 +422,8 @@
     const meanOf = it => (kind === 'tones' ? toneName(it) : kind === 'talk' ? it.tr[LI[lang]] : it.mean[LI[lang]]);
     const quizMean = it => (LEAD_KINDS.includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
     const isPinyin = () => PINYIN_KINDS.includes(kind);
+    // Meaning of a pinyin part's example character (D.gloss: {character: [en, fr, ja, ko]})
+    const hzGloss = hz => (D && D.gloss && D.gloss[hz] ? D.gloss[hz][LI[lang]] || D.gloss[hz][0] : '');
     const sayText = it => (isPinyin() ? it.hz : isCloze() ? full(it) : it.zh);
     const full = it => it.sentence.replace('＿', it.zh);
 
@@ -663,7 +667,7 @@
         return `<button type="button" class="card" data-say="${esc(it.hz)}" aria-label="${esc(T.play)} ${esc(it.py)}">
           ${tick}
           <span class="py-big">${esc(kind === 'tones' ? it.py : it.label)}</span>
-          <span class="py-ex">${kind === 'tones' ? '' : esc(it.py) + ' '}<span class="zh" lang="zh-CN">${esc(it.hz)}</span></span>
+          <span class="py-ex">${kind === 'tones' ? '' : esc(it.py) + ' '}<span class="zh" lang="zh-CN">${esc(it.hz)}</span>${hzGloss(it.hz) ? ` <span class="hz-gloss">${esc(hzGloss(it.hz))}</span>` : ''}</span>
           <span class="mean">${esc(meanOf(it))}</span>
         </button>`;
       }
@@ -778,7 +782,7 @@
       if (!qz.answered) return '';
       if (isPinyin()) {
         const head = kind === 'tones' ? esc(it.py) : `${esc(it.label)} · ${esc(it.py)}`;
-        return `<div class="after"><span>${head} <span class="zh" lang="zh-CN">${esc(it.hz)}</span></span><span>${esc(meanOf(it))}</span></div>`;
+        return `<div class="after"><span>${head} <span class="zh" lang="zh-CN">${esc(it.hz)}</span>${hzGloss(it.hz) ? ` · ${esc(hzGloss(it.hz))}` : ''}</span><span>${esc(meanOf(it))}</span></div>`;
       }
       if (kind === 'talk') {
         return `<div class="after talk-after">
@@ -1076,7 +1080,7 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-11-05.4`;
+    script.src = `../${m[1]}/data.js?v=2026-11-05.5`;
     if (m[1] === 'pinyin') {
       const ls = document.createElement('script');
       ls.src = 'lessons.js?v=2026-11-05.3';
