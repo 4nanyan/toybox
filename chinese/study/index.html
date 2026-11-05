@@ -122,6 +122,11 @@
     .q-ctx .who { background: var(--surface); }
     .talk-after .who { width: 18px; height: 18px; font-size: 10px; vertical-align: 1px; }
     .card .note { font-size: 13px; color: var(--text-2); }
+    /* A word's example sentence under its meaning, set off by a hairline */
+    .card .ex { display: grid; gap: 2px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); text-align: left; width: 100%; }
+    .card .ex-zh { font-size: 15px; color: var(--text); }
+    .card .ex-zh b { font-weight: 700; }
+    .card .ex-mean { font-size: 13px; color: var(--text-2); }
     .hide-py .py { display: none; }
     .card .py-big { font-size: 26px; font-weight: 700; line-height: 1.2; }
     .card .py-ex { font-size: 14px; color: var(--c); font-weight: 600; }
@@ -241,7 +246,7 @@
   </div>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-05.1"></script>
+  <script src="i18n.js?v=2026-11-05.2"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
   <script>
   (() => {
@@ -285,7 +290,7 @@
 
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
-    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|grammar|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
+    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|grammar|examples|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
     const PINYIN_KINDS = ['tones', 'initials', 'finals'];
     const WORD_KINDS = ['words', 'idioms', 'phrases', 'expressions', 'address', 'screen'];
     // Idioms and spoken words may start their Japanese meaning with the same-character word ("岳父：…"); quizzes show only the explanation
@@ -350,6 +355,13 @@
     if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
 
     // ---------- Data ----------
+    // Word rows by hanzi, and each word's example sentence (shown under the word in the list)
+    const wordRow = h => (D.words || []).find(w => w[0] === h) || null;
+    const exampleOf = h => (D.examples || []).find(e => e[0] === h) || null;
+    // Fill-in sentence cards: grammar patterns and example sentences
+    const isCloze = () => kind === 'grammar' || kind === 'examples';
+    // Meaning of a grammar option: the grammar glossary, else the word lists
+    const glossOf = o => (D.gloss && D.gloss[o]) || (wordRow(o) ? wordRow(o).slice(1, 6) : []);
     function buildItems() {
       const sizes = D.parts[kind];
       if (!sizes || partNo < 1 || partNo > sizes.length) return false;
@@ -366,6 +378,11 @@
           // An everyday exchange: A says something, B replies. B is what the learner practices
           return { key: r[2], sit: r[0], a: r[1], zh: r[2], trA: [r[3], r[5], r[7], r[9]], tr: [r[4], r[6], r[8], r[10]], pyA: r[11], py: r[12], tiles: r[13] || null };
         }
+        if (kind === 'examples') {
+          // An example sentence for a word: the word is the blank, asked like a grammar card
+          const w = wordRow(r[0]);
+          return { key: r[0], label: w ? `${r[0]} · ${w[1]}` : r[0], sentence: r[1], zh: r[0], wrong: r[2], tr: r.slice(3, 7), note: w ? w.slice(2, 6) : ['', '', '', ''], py: r[7] || '', tiles: r[8] || null };
+        }
         if (kind === 'grammar') {
           return { key: `g${start + i + 1}`, label: r[0], sentence: r[1], zh: r[2], wrong: r[3], tr: r.slice(4, 8), note: r.slice(8, 12), py: r[12] || '', tiles: r[13] || null };
         }
@@ -378,7 +395,7 @@
     const meanOf = it => (kind === 'tones' ? toneName(it) : kind === 'talk' ? it.tr[LI[lang]] : it.mean[LI[lang]]);
     const quizMean = it => (LEAD_KINDS.includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
     const isPinyin = () => PINYIN_KINDS.includes(kind);
-    const sayText = it => (isPinyin() ? it.hz : kind === 'grammar' ? full(it) : it.zh);
+    const sayText = it => (isPinyin() ? it.hz : isCloze() ? full(it) : it.zh);
     const full = it => it.sentence.replace('＿', it.zh);
 
     // ---------- Progress ----------
@@ -416,6 +433,8 @@
     function questionType(it) {
       // Grammar alternates between the blank and putting the sentence's words in order
       if (kind === 'grammar') return it.tiles && it.tiles.length > 2 && Math.random() < 0.5 ? 'order' : 'blank';
+      // Example sentences: mostly the blank, sometimes the word order
+      if (kind === 'examples') return it.tiles && it.tiles.length > 3 && Math.random() < 0.3 ? 'order' : 'blank';
       if (kind === 'talk') {
         // Mostly "pick the reply", plus word order, meaning and (with a voice) listening
         const t = ['reply', 'reply', 'meaning'];
@@ -627,7 +646,7 @@
           <span class="line"><span class="who b">B</span><span><span class="sent" lang="zh-CN">${esc(it.zh)}</span><span class="py">${esc(it.py)}</span><span class="mean">${esc(it.tr[LI[lang]])}</span></span></span>
         </button>`;
       }
-      if (kind === 'grammar') {
+      if (isCloze()) {
         return `<button type="button" class="card" data-say="${esc(full(it))}">
           ${tick}
           <span class="label">${esc(it.label)}</span>
@@ -642,10 +661,16 @@
         ${tick}
         <span class="zh-big" lang="zh-CN">${esc(it.zh)}</span>
         <span class="py">${esc(it.py)}</span>${tradHtml(it)}
-        <span class="mean">${esc(meanOf(it))}</span>
+        <span class="mean">${esc(meanOf(it))}</span>${exampleHtml(it)}
       </button>`;
     }
 
+    // The word's example sentence (words parts of a level that has them), the word in bold
+    function exampleHtml(it) {
+      const e = kind === 'words' && exampleOf(it.zh);
+      if (!e) return '';
+      return `<span class="ex"><span class="ex-zh" lang="zh-CN">${esc(e[1]).replace('＿', `<b>${esc(it.zh)}</b>`)}</span><span class="ex-mean">${esc(e[3 + LI[lang]])}</span></span>`;
+    }
     // Traditional characters (Taiwan, Hong Kong), shown under the word when the setting is on
     const tradHtml = it => (prefs.trad && it.trad ? `<span class="trad"><span class="trad-tag">${esc(T.tradTag)}</span> <span lang="zh-Hant">${esc(it.trad)}</span></span>` : '');
 
@@ -663,7 +688,7 @@
         const s = (D.situations && D.situations[it.sit]) || [];
         return `<h3 class="sit-head">${esc(s[LI[lang] + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></h3>`;
       };
-      return `${progressHtml()}<div class="grid ${kind === 'grammar' || kind === 'talk' ? 'wide' : ''}">${items.map((it, i) => sitHead(it, i) + cardHtml(it)).join('')}</div>`;
+      return `${progressHtml()}<div class="grid ${isCloze() || kind === 'talk' ? 'wide' : ''}">${items.map((it, i) => sitHead(it, i) + cardHtml(it)).join('')}</div>`;
     }
 
     function promptHtml(it) {
@@ -735,9 +760,9 @@
           <span class="after-py">${esc(it.py)} · ${esc(it.tr[LI[lang]])}</span>
         </div>`;
       }
-      if (kind === 'grammar') {
+      if (isCloze()) {
         const opts = qz.options.map(o => {
-          const g = (D.gloss && D.gloss[o]) || [];
+          const g = glossOf(o);
           const mean = g[LI[lang] + 1] || '';
           return `<li class="${o === it.zh ? 'is-answer' : ''}"><span class="zh" lang="zh-CN">${esc(o)}</span> <span class="opt-py">${esc(g[0] || '')}</span>${mean ? ` · ${esc(mean)}` : ''}</li>`;
         }).join('');
@@ -778,7 +803,7 @@
       let fb = '';
       if (qz.type === 'order') {
         fb = !qz.answered ? '<div class="feedback" role="status"></div>'
-          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)}${qz.ok ? '' : ` <span class="zh" lang="zh-CN">${esc(kind === 'grammar' ? full(it) : it.zh)}</span>`}</div>`;
+          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)}${qz.ok ? '' : ` <span class="zh" lang="zh-CN">${esc(isCloze() ? full(it) : it.zh)}</span>`}</div>`;
       } else if (qz.answered) {
         fb = qz.options[qz.chosen] === ans
           ? `<div class="feedback good" role="status">${esc(T.correct)}</div>`
@@ -966,7 +991,7 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-11-02.2`;
+    script.src = `../${m[1]}/data.js?v=2026-11-05.1`;
     script.onload = () => {
       if (window.ToyboxReview) ToyboxReview.voiceCheck('zh', lang);
       D = window.ZH_LEVEL;

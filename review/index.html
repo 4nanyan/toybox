@@ -362,19 +362,21 @@
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
-        re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|grammar|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-02.2`, global: 'ZH_LEVEL',
+        re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-05.1`, global: 'ZH_LEVEL',
         items(D, m) {
           const kind = m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
           return rows.map((r, i) => {
             if (kind === 'grammar') return { key: `g${start + i + 1}`, sentence: r[1], zh: r[2], wrong: r[3], tr: r.slice(4, 8), py: r[12] || '' };
+            // Example sentences: the word is the blank, asked like a grammar card
+            if (kind === 'examples') return { key: r[0], sentence: r[1], zh: r[0], wrong: r[2], tr: r.slice(3, 7), py: r[7] || '' };
             if (kind === 'talk') return { key: r[2], sit: r[0], a: r[1], zh: r[2], trA: [r[3], r[5], r[7], r[9]], tr: [r[4], r[6], r[8], r[10]], pyA: r[11], py: r[12] };
             return { key: r[0], zh: r[0], py: r[1], mean: r.slice(2, 6) };
           });
         },
         ask(it, part, m) {
           const kind = m[2], others = part.items.filter(x => x !== it);
-          if (kind === 'grammar') {
+          if (kind === 'grammar' || kind === 'examples') {
             const full = it.sentence.replace('＿', it.zh);
             return { label: T.qBlank, options: shuffle([it.zh, ...it.wrong]), answer: it.zh, optLang: 'zh-CN', zh: true, lines: true, say: full,
               prompt: done => `<span class="q-sent" lang="zh-CN">${esc(it.sentence).replace('＿', `<span class="blank">${done ? esc(it.zh) : '&nbsp;'}</span>`)}</span><span class="q-sub">${esc(it.tr[LI()])}</span>`,
