@@ -1522,7 +1522,7 @@
           if (!AC) return null;
           this.ctx = new AC();
         }
-        if (this.ctx.state === 'suspended') this.ctx.resume();
+        if (this.ctx.state !== 'running') this.ctx.resume().catch(() => {});
         return this.ctx;
       },
 
@@ -2356,6 +2356,6 @@
     render();
     if (window.ToyboxReview) ToyboxReview.voiceCheck('ko', lang);
   </script>
-  <script src="../shared/cafe.js?v=2026-11-02.2"></script>
+  <script src="../shared/cafe.js?v=2026-11-05.1"></script>
 </body>
 </html>
