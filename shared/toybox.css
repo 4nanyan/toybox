@@ -639,8 +639,12 @@ a.step-row:hover .chevron { color: var(--text); }
 .arcade-title { font-size: 30px; font-weight: 900; font-style: italic; letter-spacing: -0.02em; background: linear-gradient(90deg, #2ee6d6, #a58bff, #ff4fa3); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .arcade-sub { color: #cfc9ee; font-size: 14px; line-height: 1.4; }
 .arcade-play { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #7c5cff, #ff4fa3); color: #fff; font-size: 16px; }
-.arcade-mini { display: inline-block; margin-top: 14px; padding: 9px 14px; border-radius: 999px; background: #15131f; color: #f4f2ff; font-weight: 800; font-size: 14px; text-decoration: none; box-shadow: inset 0 0 0 1.5px rgba(124, 92, 255, 0.8); }
-.arcade-mini:hover { box-shadow: inset 0 0 0 1.5px #2ee6d6; }
+/* Course page: the way to the arcade stays quiet, a hairline link in the page's own ink (the arcade itself is the loud place) */
+.arcade-mini { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 8px 14px; border-radius: 999px; background: transparent; color: var(--text-2); font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: inset 0 0 0 1px var(--line-strong); transition: color 0.15s, box-shadow 0.15s; }
+.arcade-mini .arrow { width: 13px; height: 13px; transition: transform 0.15s; }
+.arcade-mini:hover { color: var(--text); box-shadow: inset 0 0 0 1px var(--text-2); }
+.arcade-mini:hover .arrow { transform: translateX(2px); }
+.arcade-mini:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 
 /* Micro-interactions: cards lift a little on hover and press down on tap */
 .course-card, a.step-row, .card, .opt, .wtile, .btn { transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease); }
@@ -722,7 +726,6 @@ a.step-row:hover .chevron { color: var(--text); }
 .arcade-cta { margin-top: 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
 .arcade-card:hover .arcade-cta { color: rgba(255, 255, 255, 0.9); }
 .hero-row.two .arcade-card { padding: 22px 20px; }
-.arcade-mini { background: #111018; box-shadow: 0 0 0 1px rgba(167, 139, 255, 0.55); }
 
 /* Language tiles: warm stone, a hairline, and the glyph set in a serif (Mincho / Song / Myeongjo) */
 .tile { background: var(--stone); color: var(--text); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
