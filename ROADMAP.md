@@ -198,7 +198,8 @@ set the scope, but every new step should also pass this check: is it short, vari
   circles 1-4 under it; tap the one you want (keys 1-4 still work), or swipe it
   up (finger or mouse): it follows, flies away past the threshold and is chosen, or settles back if let go early. Feel: the card grows
   and its shadow deepens as it rises, a little resistance past the threshold, a course-coloured edge and a short
-  buzz (phones that can vibrate) when it is ready, then a dip and a fast launch while the other cards step aside;
+  buzz (phones that can vibrate) when it is ready, then on release it pops up once more and lands back in its place,
+  where it turns green or red (the answer sheet waits a moment so this is seen) while the other cards dim;
   an early release springs back with an overshoot. In "put the words in order" questions a button folds the
   build area and the tiles away ("단어 조각 접기 / 펼치기") so a long question can be read in full; while they are open the
   question gives up its room and scrolls inside. The choice holds while the same question is open. Sentence typing questions keep the normal page, since phone keyboards cover a fixed

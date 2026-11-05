@@ -71,19 +71,19 @@
         if (e.type === 'pointerup' && d.armed) {
           if (calm || !d.b.animate) { d.b.click(); return; }
           buzz([10, 40, 16]);
+          // The chosen card pops up once more and lands back in its place, where it then shows right or wrong;
+          // the others dim a little. Nothing disappears
           const from = d.b.style.transform || 'none';
+          const lift = Math.round(limit() + 18);
           d.b.style.transition = 'none';
           d.b.animate([
-            { transform: from, opacity: 1 },
-            { transform: from + ' translateY(10px) scale(0.96)', opacity: 1, offset: 0.22 },
-            { transform: `translate(${dx * 0.7}px, -${Math.round(window.innerHeight * 0.75)}px) rotate(${dx * 0.08}deg) scale(1.08)`, opacity: 0 }
-          ], { duration: 340, easing: 'cubic-bezier(0.55, 0, 0.75, 0.2)', fill: 'forwards' });
-          opts.filter(o => o !== d.b).forEach((o, k) => o.animate([
-            { transform: 'none', opacity: 1 },
-            { transform: `translateY(14px) scale(0.94)`, opacity: 0.25 }
-          ], { duration: 220, delay: 40 + k * 25, easing: 'ease-out', fill: 'forwards' }));
-          dots.animate([{ opacity: 1 }, { opacity: 0.3 }], { duration: 200, fill: 'forwards' });
-          setTimeout(() => { swallow = false; d.b.click(); }, 250);
+            { transform: from },
+            { transform: `translate(0, -${lift}px) scale(1.09)`, offset: 0.3 },
+            { transform: 'translate(0, 6px) scale(0.985)', offset: 0.72 },
+            { transform: 'none' }
+          ], { duration: 420, easing: 'cubic-bezier(0.3, 0.7, 0.4, 1)', fill: 'forwards' });
+          opts.filter(o => o !== d.b).forEach(o => o.animate([{ opacity: 1 }, { opacity: 0.45 }], { duration: 200, fill: 'forwards' }));
+          setTimeout(() => { swallow = false; d.b.click(); }, 400);
         } else {
           d.b.classList.remove('lifting', 'armed');
           d.b.style.transition = calm ? 'none' : 'transform 0.42s cubic-bezier(0.2, 1.7, 0.35, 1)';
@@ -100,9 +100,10 @@
       tip.textContent = (SWIPE[lang] || SWIPE[lang.split('-')[0]] || SWIPE.en);
       dots.after(tip);
     }
-    // After answering, show the card that was right
-    const right = opts.findIndex(b => b.classList.contains('right'));
-    if (right > 0) opts[right].scrollIntoView({ block: 'nearest', inline: 'center' });
+    // After answering, keep the chosen card in the middle (red when wrong, green when right)
+    const chosen = opts.findIndex(b => b.classList.contains('wrong'));
+    const shown = chosen >= 0 ? chosen : opts.findIndex(b => b.classList.contains('right'));
+    if (shown > 0) { const prev = box.style.scrollBehavior; box.style.scrollBehavior = 'auto'; opts[shown].scrollIntoView({ block: 'nearest', inline: 'center' }); box.style.scrollBehavior = prev; }
     mark();
   }
   // "Put the words in order": the build area and the word tiles fold away with one button, so the question can

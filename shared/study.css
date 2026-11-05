@@ -29,7 +29,9 @@ body.fit .answer-sheet { position: fixed; z-index: 20; left: 50%; bottom: 0; wid
   padding: 16px max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0;
   background: var(--surface); box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.14); transform: translate(-50%, 105%); visibility: hidden;
   transition: transform 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)), visibility 0s 0.26s; }
-body.fit .answer-sheet.up { transform: translate(-50%, 0); visibility: visible; transition: transform 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)); }
+body.fit .answer-sheet.up { transform: translate(-50%, 0); visibility: visible; animation: sheet-up 0.28s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)) both; }
+/* (an entry animation, since apps draw the answered screen afresh with the sheet already up) */
+@keyframes sheet-up { from { transform: translate(-50%, 105%); } to { transform: translate(-50%, 0); } }
 body.fit .answer-sheet .next-btn, body.fit .answer-sheet .mastered-next { width: 100%; min-height: 50px; }
 body.fit .answer-sheet .feedback:empty { display: none; }
 /* iPhone Safari draws its toolbar over the bottom of the page, so keep the last answers and Next clear of it */
@@ -49,7 +51,7 @@ body.fit .quiz.tiles-folded > .build, body.fit .quiz.tiles-folded > .tiles, body
 /* Long answers (shared/study.js): a row of large cards to swipe, one at a time, with numbered circles under it */
 /* (the row has invisible headroom above it, so a card swiped up stays visible as it rises over the question;
    the headroom lets clicks through to the question underneath) */
-body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: -150px -16px 0; padding: 152px 7% 4px; pointer-events: none;
+body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: -150px -16px -10px; padding: 152px 7% 14px; pointer-events: none;
   scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
 body.fit .options.carousel::-webkit-scrollbar { display: none; }
 body.fit .options.carousel > button { pointer-events: auto; flex: 0 0 86%; scroll-snap-align: center; min-height: 116px; display: flex; align-items: center; gap: 10px; text-align: left; }
@@ -57,11 +59,13 @@ body.fit .options.carousel > button { pointer-events: auto; flex: 0 0 86%; scrol
 body.fit .options.carousel > button:not(:disabled) { touch-action: pan-x; user-select: none; -webkit-user-select: none; cursor: grab; will-change: transform; }
 body.fit .options.carousel > button.lifting { box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.08); z-index: 2; cursor: grabbing; }
 body.fit .options.carousel > button.armed { box-shadow: 0 0 0 2.5px var(--c, var(--text)), 0 22px 48px -12px rgba(0, 0, 0, 0.32); }
+/* After a card is chosen, the sheet waits a moment so the card can be seen turning green or red */
+body.fit .options.carousel ~ .answer-sheet.up { animation-delay: 0.45s; }
 .carousel-tip { margin: -4px 0 0; text-align: center; font-size: 12px; color: var(--text-3, var(--text-2)); }
 .carousel-dots { display: flex; justify-content: center; gap: 10px; }
 .carousel-dots button { width: 30px; height: 30px; border-radius: 50%; font-size: 13px; font-weight: 700; background: var(--surface-2); color: var(--text-2); }
 .carousel-dots button.on { background: var(--c, var(--text)); color: #fff; }
 .carousel-dots button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; } }
+@media (prefers-reduced-motion: reduce) { body.fit .answer-sheet, body.fit .answer-sheet.up { transition: none; animation: none; } }
 @media (max-height: 720px) { body.fit .tabs { margin-bottom: 8px; padding: 3px; } body.fit .tabs button { padding: 6px; } body.fit .progress { margin-bottom: 8px; } body.fit .q-card { padding: 14px 14px; } body.fit .options { gap: 8px; }
   body.fit .opt { min-height: 0; padding-top: 10px; padding-bottom: 10px; } body.fit .line-opt { font-size: 17px; line-height: 1.35; } }
