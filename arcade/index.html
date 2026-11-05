@@ -147,16 +147,31 @@
     .wheel-nav { display: flex; gap: 8px; justify-content: center; }
     .wheel-nav button { width: 44px; height: 44px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
     /* Random roll: the dice spins, the landed card pops with a glow, and a banner names the stage */
-    #dice.rolling { animation: diceSpin 0.45s linear infinite; box-shadow: 0 0 18px rgba(var(--neon-rgb), 0.6); }
-    @keyframes diceSpin { to { transform: rotate(360deg); } }
+    /* A small 3D die: six faces with pips (red one and four, as on Chinese dice); it tumbles while rolling and lands on a face */
+    #dice { display: grid; place-items: center; perspective: 220px; }
+    #dice.rolling { box-shadow: 0 0 18px rgba(var(--neon-rgb), 0.6); }
+    .die { position: relative; width: 24px; height: 24px; transform-style: preserve-3d; transform: rotateX(-24deg) rotateY(32deg); transition: transform 0.5s cubic-bezier(.2, 1.3, .4, 1); }
+    .die.hop { animation: dieHop 0.5s cubic-bezier(.3, 1.6, .5, 1); }
+    @keyframes dieHop { 0% { translate: 0 0; } 40% { translate: 0 -5px; } 100% { translate: 0 0; } }
+    .die-f { position: absolute; inset: 0; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: 3px; gap: 1px; border-radius: 6px;
+      background: var(--panel); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.85), 0 0 6px rgba(var(--neon-rgb), 0.35); backface-visibility: hidden; }
+    .die-f i { border-radius: 50%; background: var(--neon); box-shadow: 0 0 3px rgba(var(--neon-rgb), 0.9); }
+    .die-f.f1 i, .die-f.f4 i { background: var(--hot); box-shadow: 0 0 4px var(--hot); }
+    .die-f.f1 { padding: 4px; }
+    .die-f.f1 { transform: translateZ(12px); }
+    .die-f.f6 { transform: rotateY(180deg) translateZ(12px); }
+    .die-f.f2 { transform: rotateY(90deg) translateZ(12px); }
+    .die-f.f5 { transform: rotateY(-90deg) translateZ(12px); }
+    .die-f.f3 { transform: rotateX(90deg) translateZ(12px); }
+    .die-f.f4 { transform: rotateX(-90deg) translateZ(12px); }
     .track.sel.win { animation: winPop 1s cubic-bezier(.2, 1.4, .4, 1); }
     @keyframes winPop { 0% { box-shadow: 0 0 0 0 rgba(var(--neon-rgb), 0.9); } 25% { scale: 1.06; box-shadow: 0 0 46px 12px rgba(var(--neon-rgb), 0.75); } 100% { scale: 1; } }
     .roll-banner { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 6; padding: 12px 22px; border-radius: 999px; white-space: nowrap; pointer-events: none;
       font-weight: 900; font-size: 18px; letter-spacing: 0.02em; color: #fff; background: linear-gradient(90deg, var(--neon), var(--hot)); box-shadow: 0 0 30px rgba(var(--neon-rgb), 0.7);
       animation: bannerIn 1.9s ease-out forwards; }
     @keyframes bannerIn { 0% { opacity: 0; transform: translate(-50%, -50%) scale(0.6); } 15% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); } 25% { transform: translate(-50%, -50%) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60%); } }
-    .calm .track.sel.win, .calm #dice.rolling { animation: none; }
-    @media (prefers-reduced-motion: reduce) { .track.sel.win, #dice.rolling, .roll-banner { animation: none; } }
+    .calm .track.sel.win, .calm .die { animation: none; transition: none; }
+    @media (prefers-reduced-motion: reduce) { .track.sel.win, .die, .roll-banner { animation: none; transition: none; } }
 
     /* ---------- Game ---------- */
     .game { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr auto; background: radial-gradient(ellipse at 50% 120%, rgba(var(--neon-rgb), 0.25), transparent 60%), var(--bg);
@@ -431,7 +446,7 @@
     <div class="wheel-wrap">
       <div>
         <div class="wheel" id="wheel" aria-live="polite"></div>
-        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button><button type="button" id="dice" aria-label="Random stage">🎲</button></div>
+        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button><button type="button" id="dice" aria-label="Random stage"><span class="die" id="die" aria-hidden="true"></span></button></div>
       </div>
       <div class="detail" id="detail"></div>
     </div>
@@ -1335,6 +1350,32 @@
     // A random stage in this language: packs that can be played (not coming soon, not the review pack), stages not
     // yet cleared at this difficulty first; the pack opens on that stage, ready to play
     let rolling = false;
+    // The die: pips on a 3 x 3 grid (cells 1-9, row by row) for each face, and the turn that brings a face to the front
+    const PIPS = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
+    const FACE_TURN = { 1: [0, 0], 2: [0, -90], 3: [-90, 0], 4: [90, 0], 5: [0, 90], 6: [0, 180] };
+    const TILT = 'rotateX(-24deg) rotateY(32deg)';
+    const dieSpin = { x: 0, y: 0 };
+    $('die').innerHTML = [1, 2, 3, 4, 5, 6].map(n =>
+      `<span class="die-f f${n}">${Array.from({ length: 9 }, (_, k) => PIPS[n].includes(k + 1) ? `<i style="grid-area:${Math.floor(k / 3) + 1}/${k % 3 + 1}"></i>` : '').join('')}</span>`).join('');
+    function dieTo(x, y, ms) {
+      const d = $('die');
+      d.style.transitionDuration = ms + 'ms';
+      d.style.transform = `${TILT} rotateX(${x}deg) rotateY(${y}deg)`;
+    }
+    // While rolling: a random quarter-turn tumble each tick, carried on from where the die is
+    function dieTumble(ms) {
+      dieSpin.x += 90 * (1 + Math.floor(Math.random() * 3));
+      dieSpin.y += 90 * (1 + Math.floor(Math.random() * 3));
+      dieTo(dieSpin.x, dieSpin.y, ms);
+    }
+    // Landing: keep turning forward to the next full turn, then onto the face, with a little hop
+    function dieLand(face) {
+      const [fx, fy] = FACE_TURN[face];
+      dieSpin.x = Math.ceil(dieSpin.x / 360) * 360 + 360 + fx;
+      dieSpin.y = Math.ceil(dieSpin.y / 360) * 360 + 360 + fy;
+      dieTo(dieSpin.x, dieSpin.y, prefs.calm ? 0 : 600);
+      const d = $('die'); d.classList.remove('hop'); void d.offsetWidth; d.classList.add('hop');
+    }
     async function randomStage() {
       if (rolling) return;
       const c = COURSES[view.course];
@@ -1360,11 +1401,14 @@
             if (COURSES[view.course] !== c || $('lobby').hidden) return;
             show(all[Math.floor(Math.random() * all.length)]);
             Audio.tick(k > steps - 6);
-            await new Promise(r => setTimeout(r, 30 + Math.pow(k / steps, 3) * 340));
+            const wait = 30 + Math.pow(k / steps, 3) * 340;
+            if (k % 2 === 0 || wait > 90) dieTumble(Math.max(120, wait));
+            await new Promise(r => setTimeout(r, wait));
           }
         }
         if (COURSES[view.course] !== c || $('lobby').hidden) return;
         show(won); setHash(); Audio.milestone();
+        dieLand(1 + Math.floor(Math.random() * 6));
         const sel = $('wheel').querySelector('.track.sel');
         if (sel) { sel.classList.remove('win'); void sel.offsetWidth; sel.classList.add('win'); }
         rollBanner(`${pick(won.t.name)} · ${T.stage(won.i + 1)}`);
