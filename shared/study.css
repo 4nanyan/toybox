@@ -37,6 +37,15 @@ body.fit .answer-sheet .feedback:empty { display: none; }
   body.fit .page { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
   body.fit .answer-sheet { padding-bottom: calc(env(safe-area-inset-bottom) + 72px); }
 }
+/* "Put the words in order": the build area and the tiles fold away under one button (shared/study.js) */
+/* While the tiles are open they come first: the question gives up its room (and scrolls inside) */
+body.fit .quiz.has-tiles:not(.tiles-folded) > .q-card { min-height: 64px; }
+body.fit .quiz.tiles-folded > .build, body.fit .quiz.tiles-folded > .tiles, body.fit .quiz.tiles-folded > .order-actions { display: none; }
+.tiles-btn { align-self: center; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px;
+  background: var(--surface-2); color: var(--text-2); font-size: 13px; font-weight: 700; }
+.tiles-btn::after { content: ''; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.tiles-btn[aria-expanded="false"]::after { transform: translateY(2px) rotate(-135deg); }
+.tiles-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 /* Long answers (shared/study.js): a row of large cards to swipe, one at a time, with numbered circles under it */
 body.fit .options.carousel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -16px; padding: 2px 7% 4px;
   scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }

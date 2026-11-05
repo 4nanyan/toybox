@@ -195,7 +195,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   there is room (a long question starts at the top and scrolls inside, "safe" centring) (Hiragana and Hangul, whose card holds its answers, use `.holds-answers`), and the answer, the explanation and Next rise in a bottom sheet
   (`.answer-sheet.up`). `shared/study.js` turns long answers (over 16
   characters: conversation replies, sentences) into a row of large cards to swipe, one at a time, with numbered
-  circles 1-4 under it; tap the one you want (keys 1-4 still work). Sentence typing questions keep the normal page, since phone keyboards cover a fixed
+  circles 1-4 under it; tap the one you want (keys 1-4 still work). In "put the words in order" questions a button folds the
+  build area and the tiles away ("단어 조각 접기 / 펼치기") so a long question can be read in full; while they are open the
+  question gives up its room and scrolls inside. The choice holds while the same question is open. Sentence typing questions keep the normal page, since phone keyboards cover a fixed
   screen. On iPhone Safari (`@supports (-webkit-touch-callout: none)`) the page and the sheet keep room for the
   toolbar drawn over the bottom. Checked in Chromium at 402x874, 390x664, 375x560 and 1280x800.
 - Pinyin lessons: the tones, initials and finals parts open on a Lesson tab (before List and Practice) until
