@@ -25,6 +25,9 @@ This repository is public. Never put personal or sensitive information in it:
   (japanese/, chinese/, korean/, english/, french/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
+- Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
+  `PART_TITLES` in shared/toybox.js. A part's items never move once it is live (progress is saved per part), so a
+  list in frequency order is named by what stands out in each part; parts that mirror others share their names.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
   the version in every page that loads it.
