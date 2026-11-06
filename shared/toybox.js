@@ -324,29 +324,20 @@
     'zh-chengyu': {"idioms":[{"en":"Effort, study and success","fr":"Effort, étude et réussite","zh-Hans":"努力、学习与成功","ja":"努力・学び・成功","ko":"노력, 공부, 성공"},{"en":"People, feelings and relationships","fr":"Gens, sentiments et relations","zh-Hans":"人、情感与关系","ja":"人・気持ち・人間関係","ko":"사람, 감정, 관계"},{"en":"Situations and wisdom","fr":"Situations et sagesse","zh-Hans":"处境与智慧","ja":"状況と知恵","ko":"상황과 지혜"}],"phrases":[{"en":"Everyday sayings and slang","fr":"Dictons et argot du quotidien","zh-Hans":"日常俗语和口语","ja":"日常のことわざと口語","ko":"일상 속담과 구어"}]},
   };
   // END PART_TITLES
-  // C2 of the English and French courses: one sentence set serves both (sentences/src/c2.txt, its @title lines)
-  const C2_TITLES = {
-    grammar: [
-      { en: 'Inversion and emphasis', fr: 'Inversion et mise en relief', 'zh-Hans': '倒装与强调', ja: '倒置と強調', ko: '도치와 강조' },
-      { en: 'Subjunctive, conditionals and nuance', fr: 'Subjonctif, conditions et nuances', 'zh-Hans': '虚拟、条件与语气', ja: '仮定法・条件・ニュアンス', ko: '가정법, 조건, 뉘앙스' }
-    ],
-    examples: [
-      { en: 'Precise words in context', fr: 'Le mot juste en contexte', 'zh-Hans': '语境中的精准用词', ja: '文脈で覚える的確な語彙', ko: '문맥 속 정확한 어휘' }
-    ],
-    reading: [
-      { en: 'Ideas, cities and work', fr: 'Idées, villes et travail', 'zh-Hans': '思想、城市与工作', ja: '考え方・都市・働き方', ko: '생각, 도시, 일' }
-    ],
-    talk: [
-      { en: 'Debate, persuasion and diplomacy', fr: 'Débat, persuasion et diplomatie', 'zh-Hans': '辩论、说服与外交辞令', ja: '議論・説得・駆け引き', ko: '토론, 설득, 외교적 화법' },
-      { en: 'Irony, understatement and banter', fr: 'Ironie, litote et taquineries', 'zh-Hans': '反讽、含蓄与调侃', ja: '皮肉・控えめ表現・軽口', ko: '반어, 절제된 표현, 농담' }
-    ]
+  // Part names and goals of the sentence levels (English and French share one set: sentences/src/<level>.txt)
+  // BEGIN SENT_PARTS (written by sentences/tools/build.py from the @title and @goal lines; do not edit by hand)
+  const SENT_PARTS = {
+    'c2': {"titles":{"grammar":[{"en":"Inversion and emphasis","fr":"Inversion et mise en relief","zh-Hans":"倒装与强调","ja":"倒置と強調","ko":"도치와 강조"},{"en":"Subjunctive, conditionals and nuance","fr":"Subjonctif, conditions et nuances","zh-Hans":"虚拟、条件与语气","ja":"仮定法・条件・ニュアンス","ko":"가정법, 조건, 뉘앙스"}],"examples":[{"en":"Precise words in context","fr":"Le mot juste en contexte","zh-Hans":"语境中的精准用词","ja":"文脈で覚える的確な語彙","ko":"문맥 속 정확한 어휘"}],"talk":[{"en":"Debate, persuasion and diplomacy","fr":"Débat, persuasion et diplomatie","zh-Hans":"辩论、说服与外交辞令","ja":"議論・説得・駆け引き","ko":"토론, 설득, 외교적 화법"},{"en":"Irony, understatement and banter","fr":"Ironie, litote et taquineries","zh-Hans":"反讽、含蓄与调侃","ja":"皮肉・控えめ表現・軽口","ko":"반어, 절제된 표현, 농담"}],"reading":[{"en":"Ideas, cities and work","fr":"Idées, villes et travail","zh-Hans":"思想、城市与工作","ja":"考え方・都市・働き方","ko":"생각, 도시, 일"}]},"goals":{"grammar":[{"ex":{"en":"Never have I seen such a mess.","fr":"Jamais je n'ai vu un tel désordre."},"why":{"en":"To add weight, native speakers turn the sentence around: “{ex}” Miss it, and you miss what they are stressing.","fr":"Pour donner du poids, les natifs retournent la phrase : « {ex} » Sans ça, on passe à côté de ce qu'ils soulignent.","zh-Hans":"母语者想加重语气时，会把句子倒过来说：“{ex}” 看不出这一点，就会错过对方真正想强调的东西。","ja":"ネイティブは文に重みを持たせたいとき、語順をひっくり返します。「{ex}」 これに気づかないと、相手が強調したいことを聞き逃してしまいます。","ko":"원어민은 힘을 주고 싶을 때 문장을 뒤집어 말해요. “{ex}” 이걸 모르면 상대가 힘줘 말한 부분을 놓쳐요."},"can":{"en":"Catch the emphasis in speeches, news and novels, and give your own sentences real punch.","fr":"Repérer l'insistance dans un discours, un article ou un roman, et donner du relief à vos propres phrases.","zh-Hans":"在演讲、新闻和小说里一下子听出重点，也能让自己的话更有分量。","ja":"スピーチやニュース、小説で強調されている所をすぐにつかみ、自分の文にも力を込められます。","ko":"연설, 뉴스, 소설에서 강조점을 바로 잡아내고, 내 문장에도 힘을 실을 수 있어요."}},{"ex":{"en":"Had I known, I would have come earlier.","fr":"Si j'avais su, je serais venu plus tôt."},"why":{"en":"Regret, tact, a polite but firm no: at this level, how you say it matters as much as what you say. “{ex}”","fr":"Regret, tact, refus poli mais ferme : à ce niveau, la manière compte autant que le fond. « {ex} »","zh-Hans":"遗憾、委婉、礼貌而坚定地拒绝——到了这个水平，怎么说和说什么同样重要。“{ex}”","ja":"後悔、気づかい、丁寧だけどはっきりした断り。このレベルでは、何を言うかと同じくらい、どう言うかが大切です。「{ex}」","ko":"아쉬움, 배려, 정중하지만 단호한 거절. 이 수준에선 무엇을 말하느냐만큼 어떻게 말하느냐가 중요해요. “{ex}”"},"can":{"en":"Talk about what might have been, make requests that are polite but firm, and weigh up a decision with nuance.","fr":"Parler de ce qui aurait pu être, faire des demandes polies mais fermes, et peser une décision avec nuance.","zh-Hans":"能谈论“本可以怎样”，提出礼貌又坚定的要求，并有分寸地权衡一个决定。","ja":"「もし〜だったら」を語り、丁寧だけど押しの強いお願いをし、物事を細やかなニュアンスで比べられます。","ko":"'그랬더라면'을 말하고, 정중하지만 단호하게 부탁하고, 결정을 섬세하게 저울질할 수 있어요."}}],"examples":[{"ex":{"en":"Smartphones have become ubiquitous in daily life.","fr":"Les smartphones sont devenus omniprésents dans la vie quotidienne."},"why":{"en":"At this level the difference is the precise word: “{ex}” One exact word says more than three vague ones.","fr":"À ce niveau, tout se joue sur le mot juste : « {ex} » Un mot précis en dit plus que trois mots vagues.","zh-Hans":"到了这个水平，差别就在于用词是否精准：“{ex}” 一个准确的词胜过三个模糊的词。","ja":"このレベルで差がつくのは、言葉の正確さです。「{ex}」 的確な一語は、あいまいな三語よりも多くを語ります。","ko":"이 수준에서 차이를 만드는 건 딱 맞는 단어예요. “{ex}” 정확한 한 단어가 막연한 세 단어보다 많은 걸 말해요."},"can":{"en":"Read opinion pieces and reports without stumbling, and say exactly what you mean in a single word.","fr":"Lire éditoriaux et rapports sans buter sur les mots, et dire exactement ce que vous pensez, en un seul mot.","zh-Hans":"读评论文章和报告不再卡壳，也能用一个词准确说出你的意思。","ja":"論説やレポートをつまずかずに読み、言いたいことを一語でぴたりと言えます。","ko":"칼럼이나 보고서를 막힘없이 읽고, 하고 싶은 말을 단어 하나로 정확하게 할 수 있어요."}}],"talk":[{"ex":{"en":"With all due respect, we haven't looked at every option.","fr":"Sauf votre respect, nous n'avons pas examiné toutes les options."},"why":{"en":"In meetings and negotiations, being right isn't enough: you have to disagree without making enemies. “{ex}”","fr":"En réunion ou en négociation, avoir raison ne suffit pas : il faut savoir contredire sans se faire d'ennemis. « {ex} »","zh-Hans":"在会议和谈判中，光有道理还不够，还要会在不得罪人的情况下表达反对。“{ex}”","ja":"会議や交渉では、正しいだけでは足りません。角を立てずに反対する力が必要です。「{ex}」","ko":"회의나 협상에선 옳은 말만으론 부족해요. 적을 만들지 않고 반대할 줄 알아야 하죠. “{ex}”"},"can":{"en":"Push back in a meeting, concede a point gracefully and steer a discussion towards a decision.","fr":"Contredire en réunion, concéder un point avec élégance et mener la discussion vers une décision.","zh-Hans":"能在会上提出异议，体面地让步，并把讨论引向结论。","ja":"会議で反論し、上手に譲歩し、話し合いを結論へと導けます。","ko":"회의에서 반론을 펴고, 품위 있게 한발 물러서고, 논의를 결론으로 이끌 수 있어요."}},{"ex":{"en":"That's putting it mildly.","fr":"C'est un euphémisme."},"why":{"en":"Native speakers often mean more than they say, or the opposite. Take “{ex}” literally, and you miss the joke.","fr":"Les natifs disent souvent plus, ou l'inverse, de ce qu'ils pensent. Prendre « {ex} » au pied de la lettre, c'est rater la blague.","zh-Hans":"母语者常常话里有话，甚至正话反说。把“{ex}”当真，就会错过笑点。","ja":"ネイティブは言葉以上のこと、時には逆のことを言います。「{ex}」を文字どおりに受け取ると、冗談を聞き逃します。","ko":"원어민은 말보다 더 많은 뜻, 때로는 정반대 뜻을 담아 말해요. “{ex}”를 곧이곧대로 들으면 농담을 놓쳐요."},"can":{"en":"Get the jokes in films and at the dinner table, and answer with the same light touch.","fr":"Comprendre l'humour des films et des dîners entre amis, et répondre avec la même légèreté.","zh-Hans":"看电影、聚餐时能听懂玩笑，也能用同样轻松的语气接话。","ja":"映画や食事の席での冗談がわかり、同じ軽いノリで返せます。","ko":"영화나 식사 자리의 농담을 알아듣고, 같은 가벼운 말투로 받아칠 수 있어요."}}],"reading":[{"ex":{"en":"","fr":""},"why":{"en":"Real texts don't spell everything out: the point often hides in a single turn of phrase. These six short texts train you to read between the lines.","fr":"Un vrai texte ne dit pas tout : l'essentiel se cache souvent dans une seule tournure. Ces six textes courts vous apprennent à lire entre les lignes.","zh-Hans":"真正的文章不会把话说透，重点常常藏在一个说法里。这六篇短文帮你练习读出字里行间的意思。","ja":"本物の文章はすべてを説明してくれません。要点は一つの言い回しに隠れていることも多いのです。この6つの短い文章で、行間を読む力をつけます。","ko":"진짜 글은 모든 걸 친절하게 설명하지 않아요. 핵심은 표현 하나에 숨어 있곤 하죠. 이 짧은 글 여섯 편으로 행간을 읽는 힘을 길러요."},"can":{"en":"Read an opinion piece and say what the writer really thinks, and follow it when it is read aloud.","fr":"Lire une tribune et dire ce que l'auteur pense vraiment, et la suivre quand on vous la lit à voix haute.","zh-Hans":"读一篇评论文章，能说出作者真正的观点；别人朗读时也能跟上。","ja":"論説文を読んで筆者の本音を言い当て、読み上げられても内容についていけます。","ko":"칼럼을 읽고 글쓴이의 진짜 생각을 짚어 내고, 소리 내어 읽어 줘도 따라갈 수 있어요."}}]}},
   };
+  // END SENT_PARTS
   // Each part has a short name saying what is in it: PART_TITLES[level][kind][i], unless titles are given
-  function makeParts(app, level, counts, titles = PART_TITLES[level]) {
+  // A part may also carry a goal: { why, can } (why it is worth learning, what you can do after it)
+  function makeParts(app, level, counts, titles = PART_TITLES[level], goals = null) {
     return Object.entries(counts).flatMap(([kind, sizes]) => sizes.map((total, i) => ({
       kind,
       n: i + 1,
       title: (titles && titles[kind] && titles[kind][i]) || null,
+      goal: (goals && goals[kind] && goals[kind][i]) || null,
       total,
       storageKey: `${level}-${kind}-${i + 1}-v1`,
       href: `${app}?set=${level}-${kind}-${i + 1}`
@@ -628,7 +619,7 @@
         {
           id: 'en-c2', href: 'english/c2/',
           soon: ['words'],
-          parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, C2_TITLES),
+          parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, SENT_PARTS.c2.titles, SENT_PARTS.c2.goals),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
@@ -699,7 +690,7 @@
         {
           id: 'fr-c2', href: 'french/c2/',
           soon: ['words'],
-          parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, C2_TITLES),
+          parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, SENT_PARTS.c2.titles, SENT_PARTS.c2.goals),
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
           desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         },
@@ -1403,6 +1394,7 @@
               <span class="step-name">${single ? T.kinds[part.kind] : part.title ? pick(part.title) : T.part(part.n)}</span>
               <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${lessonOf(part) ? `${T.lessonCards(lessonOf(part).cards)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
               ${lessonOf(part) ? `<span class="step-topics">${pick(lessonOf(part).topics)}</span>` : ''}
+              ${part.goal ? `<span class="step-topics step-goal">${pick(part.goal.can)}</span>` : ''}
             </span>
             ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
