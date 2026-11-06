@@ -182,6 +182,11 @@ grouped by situation. No exam names are used.
   perfects, participle clauses and concessive patterns), conversation 2 x 30 (debate and diplomacy; irony,
   understatement and banter), example sentences 1 x 40 (one precise C2 word in brackets per sentence, until the
   word parts exist), reading 1 x 24. Words for C2 are still to come.
+- Every part says why it is worth learning and what you can do after it: `@goal part|example en|example fr|why x5|can
+  x5` in the source (`{ex}` in "why" becomes the example in the language taught, so one line serves both courses).
+  The app shows "Why learn this / When you finish, you can" on top of the list and "Now you can" on the finish
+  screen; the level page shows the can-do line under each part (`SENT_PARTS`, a block build.py writes into
+  shared/toybox.js, with the part names). C2 has goals for all six parts; the Chinese parts are next.
 - Reading (`sentences/src/<level>-reading.txt`, built into the same data file): each text has a title and body in
   the five languages and four questions in English and French (gist, detail, inference, a phrase in context), the
   right answer first in the source. A card is one question: it shows the question, then the text with a play button

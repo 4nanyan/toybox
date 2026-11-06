@@ -21,12 +21,20 @@ def words(s):
 
 for level in sys.argv[1:]:
     lines = [l.rstrip('\n') for l in open(f'sentences/src/{level}.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
-    names = {}
+    names, goal_by = {}, {}
+    def goal_line(l):
+        # @goal part|example in English|example in French|why x5|can x5 ({ex} in "why" becomes the example)
+        k, *f = l[6:].split('|')
+        assert len(f) == 12 and all(x.strip() for x in f[2:]), l[:60]
+        L = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
+        goal_by[k] = {'ex': {'en': f[0], 'fr': f[1]}, 'why': dict(zip(L, f[2:7])), 'can': dict(zip(L, f[7:12]))}
     for l in lines:
         if l.startswith('@title '):
             k, *t = l[7:].split('|')
             assert len(t) == 5 and all(x.strip() for x in t), l
             names[k] = dict(zip(['en', 'fr', 'zh-Hans', 'ja', 'ko'], t))
+        elif l.startswith('@goal '):
+            goal_line(l)
     rows = [l.split('|') for l in lines if not l.startswith('@')]
     bad = [r for r in rows if len(r) not in (6, 11) or any(r[c].count('[') != 1 or r[c].count(']') != 1 for c in (-5, -4))
            or (len(r) == 11 and any('[' in x for x in r[1:6])) or not all(x.strip() for x in r)]
@@ -68,6 +76,7 @@ for level in sys.argv[1:]:
     for l in rl:
         if l.startswith('@title '):
             k, *t = l[7:].split('|'); assert len(t) == 5, l; names[k] = dict(zip(LANGS, t)); continue
+        if l.startswith('@goal '): goal_line(l); continue
         if l.startswith('=== '):
             p = l[4:].strip(); kind, _, n = p.partition('.')
             n = int(n or 1); ks = sizes.setdefault(kind, [])
@@ -91,6 +100,26 @@ for level in sys.argv[1:]:
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
     if titles: data['titles'] = titles
+    # Each part's goal: why it is worth learning and what you can do after it (all parts of a kind, or none)
+    goals = {}
+    for k, ss in sizes.items():
+        g = [goal_by.get(f'{k}.{n + 1}') or (goal_by.get(k) if len(ss) == 1 else None) for n in range(len(ss))]
+        assert all(g) or not any(g), ('give every part of a kind a goal, or none', k)
+        if all(g): goals[k] = g
+    if goals: data['goals'] = goals
+    # The course pages show the same names and goals: SENT_PARTS in shared/toybox.js (a generated block)
+    if titles or goals:
+        tb = open('shared/toybox.js', encoding='utf-8').read()
+        a, b = tb.index('  // BEGIN SENT_PARTS'), tb.index('  // END SENT_PARTS')
+        block = tb[a:b].split('\n')
+        entries = {}
+        for line in block:
+            m = re.match(r"    '([a-z0-9]+)': (\{.*\}),$", line)
+            if m: entries[m.group(1)] = m.group(2)
+        entries[level] = json.dumps({'titles': titles, 'goals': goals}, ensure_ascii=False, separators=(',', ':'))
+        out = ['  // BEGIN SENT_PARTS (written by sentences/tools/build.py from the @title and @goal lines; do not edit by hand)',
+               '  const SENT_PARTS = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
+        open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
         o.write(f'// {level.upper()} sentences in English, French, Chinese (Simplified), Japanese and Korean.\n'
                 f'// Source: sentences/src/{level}.txt. [brackets] mark the key phrase. Original to this repo.\n'
