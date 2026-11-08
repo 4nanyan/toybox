@@ -3,6 +3,15 @@
 Read CLAUDE.md first; its rules always apply. This file says what exists, how apps are built,
 and what to build next, so any new session can continue without the earlier conversation.
 
+
+## Focus (from 2026-11-08, UTC)
+
+Only Chinese, Korean and Spanish are open; Japanese, English and French are paused (`paused: true` in
+shared/toybox.js and `PAUSED` in arcade/index.html): off the home page and the arcade, while their pages, saved
+progress and review keep working. Each open course gets a complete first level on the same template before any
+higher level: script and sounds, then words, grammar with a lesson, conversation, example sentences, reading and
+listening, and typing. Order: Chinese (HSK 1 reading and listening, pinyin typing), then Korean (batchim, TOPIK 1),
+then Spanish (new course, CEFR A1, Spain's Spanish (es-ES) as the base, with Latin American words and ustedes noted).
 ## What exists (live on GitHub Pages)
 
 | Path | What | Notes |

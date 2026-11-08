@@ -1,6 +1,7 @@
 // Catalog and rendering for the Toybox home and course pages.
 // To add a step, add it to a course's `steps`; give it `href`, `storageKey` and `total` once it exists.
 // To add a course, add an entry to COURSES and a page at <id>/index.html (copy japanese/index.html).
+// `paused: true` takes a course off the home page (and PAUSED in arcade/index.html off the arcade) without deleting anything.
 (() => {
   const LANGS = [
     { id: 'en', name: 'English' },
@@ -364,6 +365,7 @@
   const COURSES = [
     {
       id: 'japanese',
+      paused: true, // off the home page and the arcade for now; its pages, progress and review keep working
       glyph: 'あ',
       glyphClass: 'glyph-ja',
       color: '#d9452b',
@@ -588,6 +590,7 @@
     },
     {
       id: 'english',
+      paused: true, // off the home page and the arcade for now; its pages, progress and review keep working
       glyph: 'Aa',
       glyphClass: 'glyph-latin',
       color: '#6d4bd8',
@@ -659,6 +662,7 @@
     },
     {
       id: 'french',
+      paused: true, // off the home page and the arcade for now; its pages, progress and review keep working
       glyph: 'Éé',
       glyphClass: 'glyph-latin',
       color: '#1f7a8c',
@@ -1226,7 +1230,7 @@
         </a></div>
         <h2 class="section-title">${T.learn}</h2>
         <div class="course-grid">
-          ${COURSES.map(c => {
+          ${COURSES.filter(c => !c.paused).map(c => {
             const st = liveStats(c);
             return `
               <a class="course-card" href="${root}${c.id}/" style="${colorVars(c)}">

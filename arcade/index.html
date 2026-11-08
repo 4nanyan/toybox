@@ -502,7 +502,7 @@
     // ---------- Courses and tracks ----------
     // Course tabs use each language's own name: Latin script first (alphabetical), then other scripts in Unicode order
     const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko });
-    const COURSES = [
+    const ALL_COURSES = [
       // English and French: word packs like the other languages (the sentence packs were too long for the lanes)
       { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
         { id: 'en-a1-words', bpm: 95, kind: 'soon', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
@@ -551,6 +551,9 @@
         { id: 'topik6', bpm: 160, kind: 'soon', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
+    // Courses paused for now (the same as `paused` in shared/toybox.js): not shown here, nothing deleted
+    const PAUSED = ['english', 'french', 'japanese'];
+    const COURSES = ALL_COURSES.filter(c => !PAUSED.includes(c.id));
     // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
     // Playing it never moves words between review boxes; the review in the study apps stays separate.
     const MINE_BASE = { english: 'sent', french: 'sent', chinese: 'zh', japanese: 'script', korean: 'script' };
