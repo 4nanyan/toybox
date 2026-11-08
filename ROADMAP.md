@@ -10,7 +10,7 @@ Only Chinese, Korean and Spanish are open; Japanese, English and French are paus
 shared/toybox.js and `PAUSED` in arcade/index.html): off the home page and the arcade, while their pages, saved
 progress and review keep working. Each open course gets a complete first level on the same template before any
 higher level: script and sounds, then words, grammar with a lesson, conversation, example sentences, reading and
-listening, and typing. Order: Chinese (HSK 1 reading and listening; pinyin typing is live), then Korean (batchim, TOPIK 1),
+listening, and typing. Order: Chinese (HSK 1 complete: words, grammar with a lesson, conversation, examples, typing, reading and listening), then Korean (batchim, TOPIK 1),
 then Spanish (new course, CEFR A1, Spain's Spanish (es-ES) as the base, with Latin American words and ustedes noted).
 ## What exists (live on GitHub Pages)
 
@@ -578,6 +578,11 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    shows the characters and meaning; the learner types the pinyin without tones, spaces or apostrophes, ü as v
    (as on pinyin keyboards). Mastered words join the review under the typing part and are asked there like words.
 4. **Reading and listening**: a few short passages and longer dialogues per level with questions.
+   HSK 1 live: `chinese/data/src/hsk1-reading.txt` (6 texts, 24 questions, HSK 1 words only, checked by
+   `chinese/tools/build_reading.py`, which also writes the part name into READING_TITLES in shared/toybox.js) builds
+   `chinese/hsk1/reading.js`. Questions and answers are in Chinese with the question's translation; the text has
+   pinyin (when on), a play button and its translation folded. With a voice, half the questions start with the text
+   folded and read aloud (listening). Two right answers master a question; the review asks it with its text.
 5. **Work Chinese**: a separate step like idioms (email, meetings, phone calls), beyond the HSK lists.
 6. **Everyday and screen Chinese** (first 150 live in `chinese/spoken/`; next: more topic packs), beyond the HSK lists (no internet slang): spoken expressions
    (interjections, reactions, fillers such as 哎呀, 算了, 得了, 嘛, 呗), forms of address (师傅, 阿姨, 小X, in-laws),

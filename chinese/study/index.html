@@ -193,6 +193,22 @@
     .pips span { width: 9px; height: 9px; border-radius: 50%; background: var(--line-strong); transition: background 0.25s, transform 0.25s var(--ease); }
     .pips .on { background: var(--good); transform: scale(1.15); }
     .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    /* Reading: the question on top, then the text (it scrolls inside the card when long) */
+    .q-read { font-family: var(--ff-zh); font-size: 21px; font-weight: 700; line-height: 1.4; }
+    .passage { display: grid; gap: 8px; text-align: left; width: 100%; padding: 14px 16px; border-radius: 16px; background: var(--surface-2); }
+    /* In practice the whole card scrolls (question first, then the text); answers stay compact */
+    .options.read-opts .opt { min-height: 50px; padding-block: 8px; }
+    .passage h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .passage-tpy { font-size: 13px; font-weight: 600; color: var(--c-ink, var(--c)); }
+    .passage-zh { margin: 0; font-family: var(--ff-zh); font-size: 18px; line-height: 1.7; }
+    .passage-py { margin: 0; font-size: 13px; line-height: 1.6; color: var(--c-ink, var(--c)); }
+    .passage .speak { justify-self: start; margin: 0; }
+    .passage details { font-size: 14px; color: var(--text-2); line-height: 1.6; display: grid; gap: 8px; }
+    .passage summary { cursor: pointer; font-weight: 600; color: var(--c-ink, var(--c)); min-height: 32px; display: flex; align-items: center; }
+    .read-card { display: grid; gap: 8px; text-align: left; }
+    .read-card .passage { max-height: none; }
+    .read-count { font-size: 13px; color: var(--text-2); }
+    .how { font-size: 13px; color: var(--text-2); margin: 0 0 12px; }
     /* Typing the pinyin */
     .type-row { display: flex; gap: 8px; }
     .type-in { flex: 1; min-width: 0; min-height: 52px; padding: 0 16px; border-radius: 14px; border: 1.5px solid var(--line, rgba(0, 0, 0, 0.15)); background: var(--surface); color: var(--text); font: inherit; font-size: 20px; }
@@ -295,8 +311,8 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-08.2"></script>
-  <script src="../data/goals.js?v=2026-11-08.2"></script>
+  <script src="i18n.js?v=2026-11-08.3"></script>
+  <script src="../data/goals.js?v=2026-11-08.3"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
   <script>
   (() => {
@@ -340,7 +356,7 @@
 
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
-    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|typing|grammar|examples|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
+    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|typing|reading|grammar|examples|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
     const PINYIN_KINDS = ['tones', 'initials', 'finals'];
     const WORD_KINDS = ['words', 'idioms', 'phrases', 'expressions', 'address', 'screen'];
     // Idioms and spoken words may start their Japanese meaning with the same-character word ("岳父：…"); quizzes show only the explanation
@@ -419,6 +435,15 @@
     // Meaning of a grammar option: the grammar glossary, else the word lists
     const glossOf = o => (D.gloss && D.gloss[o]) || (wordRow(o) ? wordRow(o).slice(1, 6) : []);
     function buildItems() {
+      if (kind === 'reading') {
+        // Reading and listening (../<level>/reading.js): a question about a short text, answered with one of four
+        const R = window.ZH_READING;
+        if (!R || partNo < 1 || partNo > R.parts.length) return false;
+        const start = R.parts.slice(0, partNo - 1).reduce((a, b) => a + b, 0);
+        items = R.rows.slice(start, start + R.parts[partNo - 1]).map((r, i) => (
+          { key: `r${start + i + 1}`, reading: true, t: r[0], q: r[1], qpy: r[2], zh: r[3], wrong: r[4], qtr: r[5] }));
+        return true;
+      }
       const sizes = D.parts[srcKind()];
       if (!sizes || partNo < 1 || partNo > sizes.length) return false;
       const start = sizes.slice(0, partNo - 1).reduce((a, b) => a + b, 0);
@@ -454,6 +479,16 @@
     // Meaning of a pinyin part's example character (D.gloss: {character: [en, fr, ja, ko]})
     const hzGloss = hz => (D && D.gloss && D.gloss[hz] ? D.gloss[hz][LI[lang]] || D.gloss[hz][0] : '');
     const sayText = it => (isPinyin() ? it.hz : isCloze() ? full(it) : it.zh);
+    const textOf = it => window.ZH_READING.texts[it.t];
+    // A short text: title, play button, the text (with pinyin when it is on) and its translation folded underneath
+    function passageHtml(t, folded) {
+      const L = LI[lang] !== undefined ? lang : 'en';
+      const body = `<p lang="zh-CN" class="passage-zh">${esc(t.zh)}</p>${prefs.pinyin ? `<p class="passage-py">${esc(t.py)}</p>` : ''}
+        <details><summary>${esc(T.showTr)}</summary><span>${esc(t.title[L])}. ${esc(t.tr[L])}</span></details>`;
+      return `<article class="passage"><h3><span lang="zh-CN">${esc(t.title.zh)}</span>${prefs.pinyin ? ` <span class="passage-tpy">${esc(t.title.py)}</span>` : ''}</h3>
+        <button type="button" class="speak" data-say="${esc(t.zh)}">${ICON_SPEAK}${esc(T.play)}</button>
+        ${folded ? `<details class="show-text"><summary>${esc(T.showText)}</summary>${body}</details>` : body}</article>`;
+    }
     const full = it => it.sentence.replace('＿', it.zh);
 
     // ---------- Progress ----------
@@ -496,6 +531,8 @@
 
     function questionType(it) {
       if (kind === 'typing') return 'type';
+      // Reading: half the time (with a voice) the text starts folded away and is read aloud: listen first
+      if (kind === 'reading') return Sound.canSpeak() && prefs.sound && Math.random() < 0.5 ? 'listen-read' : 'read';
       // Grammar alternates between the blank and putting the sentence's words in order
       if (kind === 'grammar') return it.tiles && it.tiles.length > 2 && Math.random() < 0.5 ? 'order' : 'blank';
       // Example sentences: mostly the blank, sometimes the word order
@@ -519,6 +556,7 @@
 
     function optionsFor(it, type) {
       if (type === 'order' || type === 'type') return [];
+      if (type === 'read' || type === 'listen-read') return shuffle([it.zh, ...it.wrong]);
       if (type === 'blank') return shuffle([it.zh, ...it.wrong]);
       if (type === 'reply') {
         // Wrong replies come from other situations first, so only one reply fits
@@ -586,7 +624,8 @@
         if (qz.anchor >= 0) qz.built = [qz.anchor];
       } else qz.anchor = -1;
       qz.seq++;
-      if (/listen/.test(qz.type)) setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
+      if (qz.type === 'listen-read') setTimeout(() => Sound.say(textOf(it).zh), 250);
+      else if (/listen/.test(qz.type)) setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
       if (qz.type === 'reply') setTimeout(() => Sound.say(it.a), 250);
     }
 
@@ -765,7 +804,15 @@
       const why = esc(g.why[lang] || g.why.en).replace('{ex}', `<span lang="zh-CN">${esc(g.ex)}</span>`);
       return `<section class="goal-box"><p><b>${esc(T.goalWhy)}</b>${why}</p><p class="goal-can"><b>${esc(T.goalCan)}</b>${esc(g.can[lang] || g.can.en)}</p></section>`;
     }
+    function readingListHtml() {
+      const ts = [...new Set(items.map(it => it.t))];
+      return `${progressHtml()}${goalHtml()}<p class="how">${esc(T.howRead)}</p><div class="grid wide reading">${ts.map(t => {
+        const qs = items.filter(it => it.t === t), done = qs.filter(it => mastered.has(it.key)).length;
+        return `<div class="card read-card">${passageHtml(window.ZH_READING.texts[t])}<span class="read-count">${esc(T.mastered(done, qs.length))}</span></div>`;
+      }).join('')}</div>`;
+    }
     function listHtml() {
+      if (kind === 'reading') return readingListHtml();
       // Conversation parts get a heading for each situation
       const sitHead = (it, i) => {
         if (kind !== 'talk' || (i && items[i - 1].sit === it.sit)) return '';
@@ -777,6 +824,11 @@
 
     function promptHtml(it) {
       const py = prefs.pinyin && it.py ? `<span class="q-py">${esc(it.py)}</span>` : '';
+      if (qz.type === 'read' || qz.type === 'listen-read') {
+        return `<span class="q-label">${esc(qz.type === 'read' ? T.qRead : T.qListenRead)}</span>
+          <span class="q-read" lang="zh-CN">${esc(it.q)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.qpy)}</span>` : ''}
+          <span class="q-sub">${esc(it.qtr[LI[lang]])}</span>${passageHtml(textOf(it), qz.type === 'listen-read' && !qz.answered)}`;
+      }
       if (qz.type === 'type') {
         // The pinyin is the answer, so it is not shown
         return `<span class="q-label">${esc(T.qType)}</span>
@@ -839,6 +891,7 @@
 
     function afterHtml(it) {
       if (!qz.answered) return '';
+      if (it.reading) return `<div class="after"><span class="zh" lang="zh-CN">${esc(it.zh)}</span><span>${esc(it.qtr[LI[lang]])}</span></div>`;
       if (isPinyin()) {
         const head = kind === 'tones' ? esc(it.py) : `${esc(it.label)} · ${esc(it.py)}`;
         return `<div class="after"><span>${head} <span class="zh" lang="zh-CN">${esc(it.hz)}</span>${hzGloss(it.hz) ? ` · ${esc(hzGloss(it.hz))}` : ''}</span><span>${esc(meanOf(it))}</span></div>`;
@@ -907,7 +960,7 @@
       }
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
-        ${qz.type === 'type' ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${kind === 'talk' && qz.type !== 'meaning' ? ' lines' : ''}">${opts}</div>`}
+        ${qz.type === 'type' ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${(kind === 'talk' && qz.type !== 'meaning') || kind === 'reading' ? ' lines' : ''}${kind === 'reading' ? ' read-opts' : ''}">${opts}</div>`}
         <div class="answer-sheet${qz.answered ? ' up' : ''}">
         ${fb}
         ${afterHtml(it)}
@@ -944,6 +997,7 @@
     }
 
     function nextPartHref() {
+      if (kind === 'reading') return partNo < window.ZH_READING.parts.length ? `?set=zh-${D.id}-reading-${partNo + 1}` : null;
       if (kind === 'typing') return partNo < D.parts.words.length ? `?set=zh-${D.id}-typing-${partNo + 1}` : null;
       const sizes = D.parts[kind];
       if (partNo < sizes.length) return `?set=zh-${D.id}-${kind}-${partNo + 1}`;
@@ -1054,9 +1108,10 @@
       document.documentElement.lang = lang;
       const name = D && (typeof D.name === 'object' ? D.name[lang] : D.name);
       // The part's own name (D.titles, from the build) where it has one, else its number
-      const pt = D && D.titles && D.titles[srcKind()] && D.titles[srcKind()][partNo - 1];
+      const pt = kind === 'reading' ? window.ZH_READING && ZH_READING.titles && ZH_READING.titles[partNo - 1]
+        : D && D.titles && D.titles[srcKind()] && D.titles[srcKind()][partNo - 1];
       // A kind with a single part needs no part number ("Everyday and screen · Spoken expressions")
-      const onlyPart = D && D.parts && D.parts[srcKind()] && D.parts[srcKind()].length === 1;
+      const onlyPart = kind === 'reading' ? false : D && D.parts && D.parts[srcKind()] && D.parts[srcKind()].length === 1;
       const title = D ? (isPinyin() || (onlyPart && !pt) ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${pt ? (pt[lang] || pt.en) : T.part(partNo)}`) : 'Chinese';
       $('title').textContent = title;
       document.title = `${title} · Toybox`;
@@ -1198,6 +1253,8 @@
       document.head.appendChild(ls);
     }
     script.onload = () => {
+      // Reading parts also need the texts: wait for them before building the cards
+      if (kind === 'reading' && !window.ZH_READING) { readingWait = script.onload; return; }
       if (window.ToyboxReview) ToyboxReview.voiceCheck('zh', lang);
       D = window.ZH_LEVEL;
       if (!D || !buildItems()) { D = null; fail(T.notFound); return; }
@@ -1206,6 +1263,14 @@
       update();
     };
     script.onerror = () => fail(T.loadFailed);
+    let readingWait = null;
+    if (kind === 'reading') {
+      const rs = document.createElement('script');
+      rs.src = `../${m[1]}/reading.js?v=2026-11-08.1`;
+      rs.onload = () => { if (readingWait) readingWait(); };
+      rs.onerror = () => fail(T.loadFailed);
+      document.head.appendChild(rs);
+    }
     document.head.appendChild(script);
   })();
   </script>
