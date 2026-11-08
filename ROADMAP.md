@@ -186,7 +186,12 @@ grouped by situation. No exam names are used.
   x5` in the source (`{ex}` in "why" becomes the example in the language taught, so one line serves both courses).
   The app shows "Why learn this / When you finish, you can" on top of the list and "Now you can" on the finish
   screen; the level page shows the can-do line under each part (`SENT_PARTS`, a block build.py writes into
-  shared/toybox.js, with the part names). C2 has goals for all six parts; the Chinese parts are next.
+  shared/toybox.js, with the part names). C2 has goals for all six parts. Chinese has goals for pinyin, every grammar and conversation part of HSK 1-6,
+  idioms and everyday and screen Chinese (33 parts): `chinese/data/src/part-goals.txt` (`<set> <kind> <n>|example|why x4|can x4`,
+  en, fr, ja, ko), built by `chinese/tools/build_goals.py` into `chinese/data/goals.js` (study app: on top of the list
+  and the lesson, and on the finish screen) and the PART_GOALS block in shared/toybox.js (level pages). "Can" lines
+  only claim what the part trains (recognising, understanding, choosing a reply), never fluent speech. Next: the word
+  and example-sentence parts (123).
 - Reading (`sentences/src/<level>-reading.txt`, built into the same data file): each text has a title and body in
   the five languages and four questions in English and French (gist, detail, inference, a phrase in context), the
   right answer first in the source. A card is one question: it shows the question, then the text with a play button

@@ -96,3 +96,12 @@ body.fit .page > .tabs, body.fit .page > .progress { width: 100%; }
 .settings .set-row { min-height: 52px; }
 .set-sounds #cafe-btn { width: auto; }
 .settings .set-row > .how-btn, .settings .set-row > .link-btn { flex: 1; min-height: 32px; text-align: start; }
+/* Why this part and what it unlocks, on top of the list; the finish screen repeats what you can do now
+   (sentences and Chinese study apps) */
+.goal-box { display: grid; gap: 10px; margin: 0 0 14px; padding: 14px 16px; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-1); border-left: 4px solid var(--c); }
+.goal-box p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+.goal-box b { display: block; font-size: 12px; font-weight: 800; letter-spacing: 0.02em; color: var(--c-ink, var(--c)); margin-bottom: 2px; }
+.goal-box .goal-can { color: var(--text); font-weight: 600; }
+.goal-done { display: flex; gap: 10px; align-items: flex-start; text-align: left; margin: 6px auto 4px; max-width: 34em; padding: 12px 14px; border-radius: 14px; background: rgba(31, 138, 91, 0.1); color: var(--text); font-weight: 600; line-height: 1.5; }
+.goal-done svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--good); }
+.goal-done b { display: block; font-size: 12px; color: var(--good); }
