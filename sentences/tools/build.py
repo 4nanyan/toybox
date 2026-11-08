@@ -163,7 +163,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         for line in block:
             m = re.match(r"    '([a-z0-9-]+)': (\{.*\}),$", line)
             if m: entries[m.group(1)] = m.group(2)
-        entries[level] = json.dumps({'titles': titles, 'goals': goals}, ensure_ascii=False, separators=(',', ':'))
+        entries[level] = json.dumps({'sizes': sizes, 'titles': titles, 'goals': goals}, ensure_ascii=False, separators=(',', ':'))
         out = ['  // BEGIN SENT_PARTS (written by sentences/tools/build.py from the @title and @goal lines; do not edit by hand)',
                '  const SENT_PARTS = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
         open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
