@@ -1,0 +1,58 @@
+# Korean Hangul step, batchim (final consonants), written for this repo. Common words chosen to show the seven
+# final sounds, the letters that share them, double finals and linking (연음). [brackets] mark the Korean word.
+# Word lines: part|Korean|English|French|Chinese (Simplified)|Japanese
+@cols ko en fr zh-Hans ja
+@taught ko
+@title batchim.1|Final consonants and linking|Consonnes finales et liaison|收音与连音|パッチムと連音化
+# @goal part|example in Korean|why en|why fr|why zh-Hans|why ja|can en|can fr|can zh-Hans|can ja
+@goal batchim.1|꽃 [꼳], 꽃이 [꼬치]|Korean writes many consonants at the bottom of a syllable but pronounces only seven sounds there, and the hidden letter comes back as soon as a vowel follows. “{ex}” Once you know this, written and spoken Korean finally match.|Le coréen écrit de nombreuses consonnes en bas d'une syllabe, mais n'y prononce que sept sons, et la lettre cachée revient dès qu'une voyelle suit. « {ex} » Une fois ce principe compris, l'écrit et l'oral se rejoignent enfin.|韩语音节下面可以写很多种辅音，但只发七种音；一旦后面接元音，藏起来的字母又会出现。“{ex}” 掌握了这一点，书写和发音就能对应起来了。|韓国語は音節の下にいろいろな子音を書きますが、発音されるのは七つの音だけです。そして母音が続くと、隠れていた文字がまた現れます。「{ex}」 これがわかれば、書き方と発音がつながります。|Recognise the seven final sounds (ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ), know which letters share each sound, read common double finals, hear how a final consonant links to a following vowel, and type 50 everyday words that show them.|Reconnaître les sept sons finals (ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ), savoir quelles lettres partagent chaque son, lire les doubles consonnes finales courantes, entendre comment une consonne finale se lie à la voyelle suivante, et taper 50 mots courants qui les montrent.|认识七种收音（ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ），知道哪些字母发同一个音，会读常见的双收音，听出收音与后面元音的连读，并能打出体现这些规则的50个常用词。|七つの終声（ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ）を聞き分け、どの文字が同じ音になるかを知り、よく使う二重パッチムを読み、パッチムが次の母音につながる連音化を聞き取り、それを示す日常語50語を入力できます。
+batchim.1|[산]|mountain|montagne|山|山
+batchim.1|[눈]|eye; snow|œil ; neige|眼睛；雪|目；雪
+batchim.1|[돈]|money|argent|钱|お金
+batchim.1|[손]|hand|main|手|手
+batchim.1|[밤]|night|nuit|夜里|夜
+batchim.1|[봄]|spring|printemps|春天|春
+batchim.1|[김]|laver (dried seaweed)|algue séchée|紫菜|のり
+batchim.1|[몸]|body|corps|身体|体
+batchim.1|[방]|room|pièce|房间|部屋
+batchim.1|[강]|river|fleuve|江|川
+batchim.1|[빵]|bread|pain|面包|パン
+batchim.1|[가방]|bag|sac|包|かばん
+batchim.1|[물]|water|eau|水|水
+batchim.1|[발]|foot|pied|脚|足
+batchim.1|[달]|moon|lune|月亮|月
+batchim.1|[길]|road|route|路|道
+batchim.1|[책]|book|livre|书|本
+batchim.1|[약]|medicine|médicament|药|薬
+batchim.1|[국]|soup|soupe|汤|スープ
+batchim.1|[밖]|outside|dehors|外面|外
+batchim.1|[부엌]|kitchen|cuisine|厨房|台所
+batchim.1|[깎다]|to peel, to cut|éplucher, couper|削、剪|むく、切る
+batchim.1|[곧]|soon|bientôt|马上|すぐに
+batchim.1|[옷]|clothes|vêtements|衣服|服
+batchim.1|[맛]|taste|goût|味道|味
+batchim.1|[있다]|to be, to have|être, avoir|在、有|ある、いる
+batchim.1|[낮]|daytime|journée|白天|昼
+batchim.1|[꽃]|flower|fleur|花|花
+batchim.1|[끝]|end|fin|结束|終わり
+batchim.1|[히읗]|the letter ㅎ|la lettre ㅎ|字母ㅎ|文字ㅎ
+batchim.1|[밥]|cooked rice|riz cuit|米饭|ご飯
+batchim.1|[집]|house|maison|家|家
+batchim.1|[입]|mouth|bouche|嘴|口
+batchim.1|[앞]|front|devant|前面|前
+batchim.1|[잎]|leaf|feuille|叶子|葉
+batchim.1|[숲]|forest|forêt|树林|森
+batchim.1|[닭]|chicken|poulet|鸡|鶏
+batchim.1|[읽다]|to read|lire|读|読む
+batchim.1|[값]|price|prix|价格|値段
+batchim.1|[없다]|not to be there, not to have|ne pas y avoir|没有|ない、いない
+batchim.1|[앉다]|to sit|s'asseoir|坐|座る
+batchim.1|[많다]|many, a lot|nombreux|多|多い
+batchim.1|[여덟]|eight|huit|八|八つ
+batchim.1|[한국어]|Korean (language)|coréen (langue)|韩语|韓国語
+batchim.1|[발음]|pronunciation|prononciation|发音|発音
+batchim.1|[옷이]|clothes (+ subject particle)|vêtements (+ particule sujet)|衣服（＋主格助词）|服が
+batchim.1|[꽃이]|flower (+ subject particle)|fleur (+ particule sujet)|花（＋主格助词）|花が
+batchim.1|[있어요]|there is; (I) have|il y a ; j'ai|有；在|あります、います
+batchim.1|[읽어요]|(I) read|je lis|读（礼貌体）|読みます
+batchim.1|[앉아요]|(I) sit down|je m'assieds|坐（礼貌体）|座ります
