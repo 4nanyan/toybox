@@ -607,6 +607,18 @@ Not planned for now: full mock exams, faster speech playback.
 Not built (the app and the web can't do them well): speaking practice and pronunciation scoring, free conversation,
 correction of essays or free writing, handwriting. Courses only teach what can be checked by choosing, ordering or typing.
 
+## Korean course (`korean/`)
+
+TOPIK 1 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
+`@taught ko`; names, goals and lessons in en, fr, zh-Hans and ja). Polite 해요 style, 반말 only between friends and then
+consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores spacing.
+- Hangul: letters and syllables in Hangul Studio (`hangul/`), then `batchim.1` (50 words: the seven final sounds,
+  which letters share them, double finals, linking), with a lesson (`sentences/src/ko-hangul*.txt`).
+- TOPIK 1 (`korean/topik1/`, `sentences/src/ko-topik1*.txt`): words 6 parts (people, food, home, places, numbers and
+  time, verbs and adjectives), grammar 2 x 40 (particles and the polite present; past, plans, wishes, linking),
+  conversation 2 x 30, reading and listening (6 texts, 24 questions), lessons for grammar and conversation, a goal
+  for every part.
+
 ## Spanish course (`spanish/`)
 
 Spain's Spanish (es-ES) is the base (most textbooks and the DELE exam used in East Asia follow it); Latin American
