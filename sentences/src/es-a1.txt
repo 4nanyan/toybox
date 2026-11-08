@@ -79,3 +79,394 @@ talk.1|¿Te gusta el fútbol?|Do you like football?|Tu aimes le foot ?|你喜欢
 talk.1|¿Me ayudas, por favor?|Can you help me, please?|Tu peux m'aider, s'il te plaît ?|你能帮我一下吗？|手伝ってくれる？|좀 도와줄래?|[Claro], ¿qué necesitas?|Of course, what do you need?|Bien sûr, de quoi as-tu besoin ?|当然，你需要什么？|もちろん、何が必要？|물론이지, 뭐가 필요해?
 talk.1|Adiós, hasta luego.|Bye, see you later.|Au revoir, à plus tard.|再见，回头见。|じゃあ、またね。|잘 가, 이따 봐.|[Hasta luego], que vaya bien.|See you, take care.|À plus, bonne journée.|回头见，一切顺利。|またね、元気でね。|이따 봐, 잘 지내.
 talk.1|No entiendo. ¿Puedes hablar más despacio?|I don't understand. Can you speak more slowly?|Je ne comprends pas. Tu peux parler plus lentement ?|我听不懂。你能说慢一点儿吗？|わかりません。もう少しゆっくり話してくれる？|못 알아들었어요. 좀 천천히 말해 줄래요?|[Claro], perdona.|Of course, sorry.|Bien sûr, pardon.|当然，不好意思。|もちろん、ごめんね。|물론이죠, 미안해요.
+# Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article.
+@title words.1|People and family|Les gens et la famille|人和家庭|人と家族|사람과 가족
+@title words.2|Food and drink|Manger et boire|食物和饮料|食べ物と飲み物|음식과 음료
+@title words.3|Home, clothes and things|La maison, les vêtements et les objets|家、衣服和日常用品|家・服・身の回りの物|집, 옷, 물건
+@title words.4|Town, transport and directions|La ville, les transports et le chemin|城市、交通和方向|町・交通・道順|도시, 교통, 방향
+@title words.5|Days, months and weather|Jours, mois et météo|星期、月份和天气|曜日・月・天気|요일, 달, 날씨
+@title words.6|Numbers, colours and common verbs|Nombres, couleurs et verbes courants|数字、颜色和常用动词|数・色・よく使う動詞|숫자, 색깔, 자주 쓰는 동사
+@goal words.1|el hermano, la hermana|Spanish nouns are masculine or feminine, and family words show it best: {ex}. Learn each word with its article and the gender comes with it.|Les noms espagnols sont masculins ou féminins, et les mots de la famille le montrent bien : {ex}. Apprenez chaque mot avec son article, et le genre vient avec.|西班牙语名词分阳性和阴性，家庭称谓最能说明这一点：{ex}。每个词连同冠词一起记，词性也就记住了。|スペイン語の名詞には男性と女性があり、家族の言葉を見るとよくわかります。{ex}。単語を冠詞といっしょに覚えれば、性も一緒に身につきます。|스페인어 명사는 남성과 여성으로 나뉘는데, 가족 단어가 그걸 잘 보여 줘요. {ex}. 단어를 관사와 함께 외우면 성도 같이 익혀져요.|Recognise and type 50 words for family members, people, jobs and what people are like.|Reconnaître et écrire 50 mots pour la famille, les gens, les métiers et le caractère.|认出并拼写50个关于家人、人物、职业和外貌性格的词。|家族、人、職業、見た目や性格を表す50語を見分け、入力できます。|가족, 사람, 직업, 외모와 성격을 나타내는 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|el pan, el queso, el agua|Food words are the ones you need first and use most: on menus, at the market, at the table. {ex}|Les mots de la cuisine sont ceux dont on a besoin en premier et le plus souvent : au menu, au marché, à table. {ex}|食物的词最先用得上，也用得最多：菜单上、市场里、饭桌上。{ex}|食べ物の言葉は、最初に必要で、いちばんよく使う言葉です。メニュー、市場、食卓で。{ex}|음식 단어는 가장 먼저 필요하고 가장 자주 써요. 메뉴판, 시장, 식탁에서. {ex}|Recognise and type 50 words for food, drinks, meals and the table, enough to read a simple menu.|Reconnaître et écrire 50 mots pour les aliments, les boissons, les repas et la table, de quoi lire un menu simple.|认出并拼写50个关于食物、饮料、三餐和餐具的词，足以看懂简单的菜单。|食べ物、飲み物、食事、食器の50語を見分けて入力でき、簡単なメニューが読めます。|음식, 음료, 식사, 식기에 관한 단어 50개를 알아보고 입력할 수 있어서, 간단한 메뉴판을 읽을 수 있어요.
+@goal words.3|el ordenador, el móvil|These are the things around you every day. Spain and Latin America sometimes use different words: {ex} are la computadora and el celular in much of Latin America.|Ce sont les objets qui vous entourent chaque jour. L'Espagne et l'Amérique latine ont parfois des mots différents : {ex} se disent la computadora et el celular dans une grande partie de l'Amérique latine.|这些都是你每天身边的东西。西班牙和拉丁美洲有时用词不同：{ex} 在拉丁美洲很多地方说 la computadora 和 el celular。|毎日身の回りにある物の言葉です。スペインと中南米では言葉が違うこともあります。{ex} は、中南米の多くの国では la computadora、el celular と言います。|매일 주변에 있는 물건들이에요. 스페인과 중남미는 가끔 다른 단어를 써요. {ex}는 중남미 많은 곳에서 la computadora, el celular라고 해요.|Recognise and type 50 words for rooms, furniture, clothes and everyday objects.|Reconnaître et écrire 50 mots pour les pièces, les meubles, les vêtements et les objets de tous les jours.|认出并拼写50个关于房间、家具、衣服和日常用品的词。|部屋、家具、服、身の回りの物の50語を見分け、入力できます。|방, 가구, 옷, 일상 물건에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|el metro, el autobús, el tren|To get around a town you need its places and the ways to reach them: {ex}. Add left, right and straight on, and you can follow directions.|Pour vous déplacer en ville, il vous faut ses lieux et les moyens d'y aller : {ex}. Ajoutez gauche, droite et tout droit, et vous pouvez suivre un itinéraire.|在城市里出行，需要知道地方和交通方式：{ex}。再加上左、右和直走，就能听懂指路了。|町を移動するには、場所と交通手段の言葉が必要です。{ex}。左・右・まっすぐを覚えれば、道案内についていけます。|도시를 다니려면 장소와 교통수단 단어가 필요해요. {ex}. 왼쪽, 오른쪽, 직진까지 알면 길 안내를 따라갈 수 있어요.|Recognise and type 50 words for places in town, transport and directions.|Reconnaître et écrire 50 mots pour les lieux de la ville, les transports et les directions.|认出并拼写50个关于城市地点、交通工具和方向的词。|町の場所、交通、方向の50語を見分け、入力できます。|도시의 장소, 교통, 방향에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.5|el lunes, el martes|Spanish writes days and months with small letters: {ex}. With them, the seasons and the weather, you can read a timetable or a forecast.|L'espagnol écrit les jours et les mois sans majuscule : {ex}. Avec eux, les saisons et la météo, vous pouvez lire un horaire ou un bulletin météo.|西班牙语的星期和月份用小写字母：{ex}。学会它们以及季节和天气，就能看懂时间表和天气预报。|スペイン語では曜日と月を小文字で書きます。{ex}。季節や天気と合わせて覚えれば、時刻表や天気予報が読めます。|스페인어는 요일과 달을 소문자로 써요. {ex}. 계절과 날씨까지 알면 시간표나 일기 예보를 읽을 수 있어요.|Recognise and type the days, the months, the seasons, times of day and common weather phrases.|Reconnaître et écrire les jours, les mois, les saisons, les moments de la journée et les expressions courantes de la météo.|认出并拼写星期、月份、季节、一天中的时段和常用的天气说法。|曜日、月、季節、一日の時間帯、よく使う天気の表現を見分け、入力できます。|요일, 달, 계절, 하루의 때, 자주 쓰는 날씨 표현을 알아보고 입력할 수 있어요.
+@goal words.6|tres, cuatro, cinco|Numbers are everywhere: prices, times, ages, phone numbers. {ex} Add colours and the verbs you use most, and you have what your first sentences are made of.|Les nombres sont partout : prix, heures, âges, numéros de téléphone. {ex} Ajoutez les couleurs et les verbes les plus courants, et vous avez de quoi faire vos premières phrases.|数字无处不在：价格、时间、年龄、电话号码。{ex} 再加上颜色和最常用的动词，就有了造第一批句子的材料。|数はどこにでも出てきます。値段、時刻、年齢、電話番号。{ex} 色とよく使う動詞を加えれば、最初の文を作る材料がそろいます。|숫자는 어디에나 나와요. 가격, 시간, 나이, 전화번호. {ex} 색깔과 가장 자주 쓰는 동사까지 더하면 첫 문장을 만들 재료가 갖춰져요.|Recognise and type key numbers from zero to a thousand, nine colours and 23 of the most common verbs.|Reconnaître et écrire les nombres clés de zéro à mille, neuf couleurs et 23 des verbes les plus courants.|认出并拼写从零到一千的常用数字、九种颜色和23个最常用的动词。|ゼロから千までの基本の数、九つの色、よく使う動詞23語を見分け、入力できます。|0부터 1000까지의 기본 숫자, 색깔 아홉 가지, 가장 자주 쓰는 동사 23개를 알아보고 입력할 수 있어요.
+words.1|[la familia]|family|la famille|家庭|家族|가족
+words.1|[la madre]|mother|la mère|母亲|母|어머니
+words.1|[el padre]|father|le père|父亲|父|아버지
+words.1|[los padres]|parents|les parents|父母|両親|부모님
+words.1|[el hijo]|son|le fils|儿子|息子|아들
+words.1|[la hija]|daughter|la fille (enfant)|女儿|娘|딸
+words.1|[el hermano]|brother|le frère|哥哥/弟弟|兄・弟|남자 형제
+words.1|[la hermana]|sister|la sœur|姐姐/妹妹|姉・妹|여자 형제
+words.1|[el abuelo]|grandfather|le grand-père|祖父|祖父|할아버지
+words.1|[la abuela]|grandmother|la grand-mère|祖母|祖母|할머니
+words.1|[el marido]|husband|le mari|丈夫|夫|남편
+words.1|[la esposa]|wife|l'épouse|妻子|妻|아내
+words.1|[el tío]|uncle|l'oncle|叔叔/舅舅|おじ|삼촌
+words.1|[la tía]|aunt|la tante|阿姨/姑姑|おば|이모/고모
+words.1|[el primo]|cousin|le cousin|堂兄弟/表兄弟|いとこ|사촌
+words.1|[el nieto]|grandson|le petit-fils|孙子|孫息子|손자
+words.1|[la nieta]|granddaughter|la petite-fille|孙女|孫娘|손녀
+words.1|[el bebé]|baby|le bébé|婴儿|赤ちゃん|아기
+words.1|[el niño]|child|l'enfant|孩子|子ども|아이
+words.1|[el chico]|boy|le garçon|男孩|男の子|남자아이
+words.1|[la chica]|girl|la jeune fille|女孩|女の子|여자아이
+words.1|[el hombre]|man|l'homme|男人|男性|남자
+words.1|[la mujer]|woman|la femme|女人|女性|여자
+words.1|[la persona]|person|la personne|人|人|사람
+words.1|[la gente]|people|les gens|人们|人々|사람들
+words.1|[el amigo]|friend|l'ami|朋友|友だち|친구
+words.1|[el novio]|boyfriend|le petit ami|男朋友|彼氏|남자 친구
+words.1|[la novia]|girlfriend|la petite amie|女朋友|彼女|여자 친구
+words.1|[el vecino]|neighbour|le voisin|邻居|隣の人|이웃
+words.1|[el compañero de clase]|classmate|le camarade de classe|同学|クラスメート|반 친구
+words.1|[el nombre]|first name|le prénom|名字|名前|이름
+words.1|[el apellido]|surname|le nom de famille|姓|名字|성
+words.1|[la edad]|age|l'âge|年龄|年齢|나이
+words.1|[el médico]|doctor|le médecin|医生|医者|의사
+words.1|[el profesor]|teacher|le professeur|老师|先生|선생님
+words.1|[el estudiante]|student|l'étudiant|学生|学生|학생
+words.1|[el camarero]|waiter|le serveur|服务员|ウェイター|웨이터
+words.1|[el jefe]|boss|le chef|老板|上司|상사
+words.1|[alto]|tall|grand|个子高|背が高い|키가 크다
+words.1|[bajo]|short (height)|petit|个子矮|背が低い|키가 작다
+words.1|[joven]|young|jeune|年轻|若い|젊다
+words.1|[mayor]|elderly|âgé|上了年纪|年をとった|나이가 많다
+words.1|[simpático]|nice, friendly|sympathique|亲切|感じがいい|친절하다
+words.1|[guapo]|good-looking|beau|好看|かっこいい・きれい|잘생기다
+words.1|[rubio]|blond|blond|金发的|金髪の|금발이다
+words.1|[moreno]|dark-haired|brun|黑头发的|黒髪の|머리가 검다
+words.1|[casado]|married|marié|已婚|結婚している|결혼했다
+words.1|[soltero]|single|célibataire|单身|独身の|미혼이다
+words.1|[alegre]|cheerful|joyeux|开朗|明るい|명랑하다
+words.1|[trabajador]|hard-working|travailleur|勤劳|働き者の|부지런하다
+words.2|[el agua]|water|l'eau|水|水|물
+words.2|[el café]|coffee|le café|咖啡|コーヒー|커피
+words.2|[el té]|tea|le thé|茶|お茶|차
+words.2|[la leche]|milk|le lait|牛奶|牛乳|우유
+words.2|[el zumo]|juice|le jus|果汁|ジュース|주스
+words.2|[la cerveza]|beer|la bière|啤酒|ビール|맥주
+words.2|[el vino]|wine|le vin|葡萄酒|ワイン|와인
+words.2|[el pan]|bread|le pain|面包|パン|빵
+words.2|[el queso]|cheese|le fromage|奶酪|チーズ|치즈
+words.2|[el jamón]|ham|le jambon|火腿|ハム|햄
+words.2|[el huevo]|egg|l'œuf|鸡蛋|卵|달걀
+words.2|[la carne]|meat|la viande|肉|肉|고기
+words.2|[el pollo]|chicken|le poulet|鸡肉|鶏肉|닭고기
+words.2|[el pescado]|fish (to eat)|le poisson|鱼|魚|생선
+words.2|[el arroz]|rice|le riz|大米|お米|쌀
+words.2|[la sopa]|soup|la soupe|汤|スープ|수프
+words.2|[la ensalada]|salad|la salade|沙拉|サラダ|샐러드
+words.2|[la fruta]|fruit|le fruit|水果|果物|과일
+words.2|[la manzana]|apple|la pomme|苹果|りんご|사과
+words.2|[la naranja]|orange|l'orange|橙子|オレンジ|오렌지
+words.2|[el plátano]|banana|la banane|香蕉|バナナ|바나나
+words.2|[el tomate]|tomato|la tomate|西红柿|トマト|토마토
+words.2|[la patata]|potato|la pomme de terre|土豆|じゃがいも|감자
+words.2|[la cebolla]|onion|l'oignon|洋葱|玉ねぎ|양파
+words.2|[la verdura]|vegetables|les légumes|蔬菜|野菜|채소
+words.2|[el azúcar]|sugar|le sucre|糖|砂糖|설탕
+words.2|[la sal]|salt|le sel|盐|塩|소금
+words.2|[el aceite]|oil|l'huile|油|油|기름
+words.2|[el pastel]|cake|le gâteau|蛋糕|ケーキ|케이크
+words.2|[el helado]|ice cream|la glace|冰淇淋|アイスクリーム|아이스크림
+words.2|[el bocadillo]|sandwich|le sandwich|三明治|サンドイッチ|샌드위치
+words.2|[el desayuno]|breakfast|le petit-déjeuner|早饭|朝ごはん|아침 식사
+words.2|[la comida]|food; lunch|la nourriture ; le déjeuner|食物；午饭|食べ物・昼ごはん|음식, 점심
+words.2|[la cena]|dinner|le dîner|晚饭|晩ごはん|저녁 식사
+words.2|[el restaurante]|restaurant|le restaurant|餐厅|レストラン|식당
+words.2|[el menú del día]|set lunch menu|le menu du jour|每日套餐|日替わりランチ|오늘의 메뉴
+words.2|[el plato]|plate; dish|l'assiette ; le plat|盘子；一道菜|皿・料理|접시, 요리
+words.2|[el vaso]|glass|le verre|玻璃杯|コップ|유리컵
+words.2|[la taza]|cup|la tasse|茶杯|カップ|찻잔
+words.2|[el tenedor]|fork|la fourchette|叉子|フォーク|포크
+words.2|[el cuchillo]|knife|le couteau|刀|ナイフ|칼
+words.2|[la cuchara]|spoon|la cuillère|勺子|スプーン|숟가락
+words.2|[la botella]|bottle|la bouteille|瓶子|ボトル|병
+words.2|[la cuenta]|bill (US check)|l'addition|账单|お会計|계산서
+words.2|[la propina]|tip|le pourboire|小费|チップ|팁
+words.2|[comer]|to eat|manger|吃|食べる|먹다
+words.2|[beber]|to drink|boire|喝|飲む|마시다
+words.2|[cocinar]|to cook|cuisiner|做饭|料理する|요리하다
+words.2|[rico]|tasty|délicieux|好吃|おいしい|맛있다
+words.2|[tener hambre]|to be hungry|avoir faim|饿|お腹がすいている|배고프다
+words.2|[tener sed]|to be thirsty|avoir soif|渴|のどが渇いている|목마르다
+words.2|[caliente]|hot (to touch)|chaud|烫|熱い|뜨겁다
+words.2|[frío]|cold|froid|凉|冷たい|차갑다
+words.3|[la casa]|house|la maison|房子|家|집
+words.3|[el piso]|flat (US apartment)|l'appartement|公寓|マンション|아파트
+words.3|[la habitación]|room|la pièce|房间|部屋|방
+words.3|[el dormitorio]|bedroom|la chambre|卧室|寝室|침실
+words.3|[la cocina]|kitchen|la cuisine|厨房|台所|부엌
+words.3|[el baño]|bathroom|la salle de bains|卫生间|バスルーム|욕실
+words.3|[el salón]|living room|le salon|客厅|リビング|거실
+words.3|[la puerta]|door|la porte|门|ドア|문
+words.3|[la ventana]|window|la fenêtre|窗户|窓|창문
+words.3|[la mesa]|table|la table|桌子|テーブル|탁자
+words.3|[la silla]|chair|la chaise|椅子|椅子|의자
+words.3|[la cama]|bed|le lit|床|ベッド|침대
+words.3|[el sofá]|sofa|le canapé|沙发|ソファー|소파
+words.3|[el armario]|wardrobe|l'armoire|衣柜|クローゼット|옷장
+words.3|[la llave]|key|la clé|钥匙|鍵|열쇠
+words.3|[la luz]|light|la lumière|灯|明かり|불
+words.3|[el ordenador]|computer|l'ordinateur|电脑|パソコン|컴퓨터
+words.3|[el móvil]|mobile phone|le portable|手机|携帯電話|휴대폰
+words.3|[la televisión]|television|la télévision|电视|テレビ|텔레비전
+words.3|[el libro]|book|le livre|书|本|책
+words.3|[el bolígrafo]|pen|le stylo|圆珠笔|ボールペン|볼펜
+words.3|[el papel]|paper|le papier|纸|紙|종이
+words.3|[la mochila]|backpack|le sac à dos|背包|リュック|배낭
+words.3|[el bolso]|handbag|le sac à main|手提包|ハンドバッグ|핸드백
+words.3|[la cartera]|wallet|le portefeuille|钱包|財布|지갑
+words.3|[el dinero]|money|l'argent|钱|お金|돈
+words.3|[las gafas]|glasses|les lunettes|眼镜|メガネ|안경
+words.3|[el reloj]|watch, clock|la montre, l'horloge|手表/钟|時計|시계
+words.3|[el paraguas]|umbrella|le parapluie|雨伞|傘|우산
+words.3|[la ropa]|clothes|les vêtements|衣服|服|옷
+words.3|[la camisa]|shirt|la chemise|衬衫|シャツ|셔츠
+words.3|[los pantalones]|trousers (US pants)|le pantalon|裤子|ズボン|바지
+words.3|[los zapatos]|shoes|les chaussures|鞋|靴|신발
+words.3|[el abrigo]|coat|le manteau|大衣|コート|코트
+words.3|[el vestido]|dress|la robe|连衣裙|ワンピース|원피스
+words.3|[la falda]|skirt|la jupe|裙子|スカート|치마
+words.3|[el jardín]|garden|le jardin|花园|庭|정원
+words.3|[la ducha]|shower|la douche|淋浴|シャワー|샤워
+words.3|[la nevera]|fridge|le frigo|冰箱|冷蔵庫|냉장고
+words.3|[la lavadora]|washing machine|la machine à laver|洗衣机|洗濯機|세탁기
+words.3|[la foto]|photo|la photo|照片|写真|사진
+words.3|[la caja]|box|la boîte|盒子|箱|상자
+words.3|[la planta]|plant|la plante|植物|植物|식물
+words.3|[la escalera]|stairs|l'escalier|楼梯|階段|계단
+words.3|[el ascensor]|lift (US elevator)|l'ascenseur|电梯|エレベーター|엘리베이터
+words.3|[la pared]|wall|le mur|墙|壁|벽
+words.3|[el suelo]|floor|le sol|地板|床|바닥
+words.3|[limpio]|clean|propre|干净|きれいな|깨끗하다
+words.3|[sucio]|dirty|sale|脏|汚い|더럽다
+words.3|[nuevo]|new|neuf|新|新しい|새롭다
+words.3|[viejo]|old|vieux|旧|古い|낡다
+words.4|[la ciudad]|city|la ville|城市|都市|도시
+words.4|[el pueblo]|village|le village|村子|村|마을
+words.4|[la calle]|street|la rue|街道|通り|거리
+words.4|[la plaza]|square|la place|广场|広場|광장
+words.4|[el parque]|park|le parc|公园|公園|공원
+words.4|[la tienda]|shop|le magasin|商店|店|가게
+words.4|[el supermercado]|supermarket|le supermarché|超市|スーパー|슈퍼마켓
+words.4|[el mercado]|market|le marché|市场|市場|시장
+words.4|[el banco]|bank|la banque|银行|銀行|은행
+words.4|[la farmacia]|pharmacy|la pharmacie|药店|薬局|약국
+words.4|[el hospital]|hospital|l'hôpital|医院|病院|병원
+words.4|[el colegio]|school|l'école|学校|学校|학교
+words.4|[la universidad]|university|l'université|大学|大学|대학교
+words.4|[la oficina]|office|le bureau|办公室|オフィス|사무실
+words.4|[el hotel]|hotel|l'hôtel|酒店|ホテル|호텔
+words.4|[el museo]|museum|le musée|博物馆|博物館|박물관
+words.4|[el cine]|cinema|le cinéma|电影院|映画館|영화관
+words.4|[la playa]|beach|la plage|海滩|ビーチ|해변
+words.4|[la montaña]|mountain|la montagne|山|山|산
+words.4|[el río]|river|la rivière|河|川|강
+words.4|[el mar]|sea|la mer|大海|海|바다
+words.4|[el aeropuerto]|airport|l'aéroport|机场|空港|공항
+words.4|[la estación]|station|la gare|火车站|駅|역
+words.4|[la parada]|stop (bus, tram)|l'arrêt|公交站|停留所|정류장
+words.4|[el tren]|train|le train|火车|電車|기차
+words.4|[el autobús]|bus|le bus|公交车|バス|버스
+words.4|[el metro]|underground (US subway)|le métro|地铁|地下鉄|지하철
+words.4|[el coche]|car|la voiture|汽车|車|자동차
+words.4|[el taxi]|taxi|le taxi|出租车|タクシー|택시
+words.4|[el avión]|plane|l'avion|飞机|飛行機|비행기
+words.4|[la bicicleta]|bicycle|le vélo|自行车|自転車|자전거
+words.4|[el barco]|boat|le bateau|船|船|배
+words.4|[el billete]|ticket|le billet|票|切符|표
+words.4|[el mapa]|map|la carte|地图|地図|지도
+words.4|[la entrada]|entrance|l'entrée|入口|入口|입구
+words.4|[la salida]|exit|la sortie|出口|出口|출구
+words.4|[el semáforo]|traffic lights|le feu|红绿灯|信号|신호등
+words.4|[el puente]|bridge|le pont|桥|橋|다리
+words.4|[el centro]|town centre|le centre-ville|市中心|中心部|시내
+words.4|[el barrio]|neighbourhood|le quartier|街区|地区|동네
+words.4|[a la derecha]|on the right|à droite|在右边|右に|오른쪽에
+words.4|[a la izquierda]|on the left|à gauche|在左边|左に|왼쪽에
+words.4|[todo recto]|straight on|tout droit|一直走|まっすぐ|직진
+words.4|[cerca]|near|près|近|近くに|가까이
+words.4|[lejos]|far|loin|远|遠くに|멀리
+words.4|[aquí]|here|ici|这里|ここ|여기
+words.4|[allí]|there|là-bas|那里|あそこ|저기
+words.4|[ir]|to go|aller|去|行く|가다
+words.4|[llegar]|to arrive|arriver|到达|着く|도착하다
+words.4|[el viaje]|trip|le voyage|旅行|旅行|여행
+words.5|[el día]|day|le jour|天|日|날
+words.5|[la semana]|week|la semaine|周|週|주
+words.5|[el mes]|month|le mois|月|ひと月|달
+words.5|[el año]|year|l'année|年|年|해
+words.5|[hoy]|today|aujourd'hui|今天|今日|오늘
+words.5|[mañana]|tomorrow|demain|明天|明日|내일
+words.5|[ayer]|yesterday|hier|昨天|昨日|어제
+words.5|[la mañana]|morning|le matin|早上|朝|아침
+words.5|[la tarde]|afternoon, evening|l'après-midi|下午|午後|오후
+words.5|[la noche]|night|la nuit|晚上|夜|밤
+words.5|[ahora]|now|maintenant|现在|今|지금
+words.5|[la hora]|hour|l'heure|小时|時間|시간
+words.5|[el minuto]|minute|la minute|分钟|分|분
+words.5|[el lunes]|Monday|lundi|星期一|月曜日|월요일
+words.5|[el martes]|Tuesday|mardi|星期二|火曜日|화요일
+words.5|[el miércoles]|Wednesday|mercredi|星期三|水曜日|수요일
+words.5|[el jueves]|Thursday|jeudi|星期四|木曜日|목요일
+words.5|[el viernes]|Friday|vendredi|星期五|金曜日|금요일
+words.5|[el sábado]|Saturday|samedi|星期六|土曜日|토요일
+words.5|[el domingo]|Sunday|dimanche|星期天|日曜日|일요일
+words.5|[el fin de semana]|weekend|le week-end|周末|週末|주말
+words.5|[enero]|January|janvier|一月|1月|1월
+words.5|[febrero]|February|février|二月|2月|2월
+words.5|[marzo]|March|mars|三月|3月|3월
+words.5|[abril]|April|avril|四月|4月|4월
+words.5|[mayo]|May|mai|五月|5月|5월
+words.5|[junio]|June|juin|六月|6月|6월
+words.5|[julio]|July|juillet|七月|7月|7월
+words.5|[agosto]|August|août|八月|8月|8월
+words.5|[septiembre]|September|septembre|九月|9月|9월
+words.5|[octubre]|October|octobre|十月|10月|10월
+words.5|[noviembre]|November|novembre|十一月|11月|11월
+words.5|[diciembre]|December|décembre|十二月|12月|12월
+words.5|[la primavera]|spring|le printemps|春天|春|봄
+words.5|[el verano]|summer|l'été|夏天|夏|여름
+words.5|[el otoño]|autumn (US fall)|l'automne|秋天|秋|가을
+words.5|[el invierno]|winter|l'hiver|冬天|冬|겨울
+words.5|[el tiempo]|weather|le temps (météo)|天气|天気|날씨
+words.5|[hace calor]|it's hot|il fait chaud|天气热|暑い|덥다
+words.5|[hace frío]|it's cold|il fait froid|天气冷|寒い|춥다
+words.5|[hace sol]|it's sunny|il fait soleil|出太阳|晴れている|해가 나다
+words.5|[hace viento]|it's windy|il y a du vent|刮风|風が強い|바람이 불다
+words.5|[llueve]|it's raining|il pleut|下雨|雨が降る|비가 오다
+words.5|[nieva]|it's snowing|il neige|下雪|雪が降る|눈이 오다
+words.5|[está nublado]|it's cloudy|le ciel est couvert|阴天|曇っている|흐리다
+words.5|[siempre]|always|toujours|总是|いつも|항상
+words.5|[nunca]|never|jamais|从不|決して〜ない|절대 ~ 않다
+words.5|[a veces]|sometimes|parfois|有时|ときどき|가끔
+words.5|[temprano]|early|tôt|早|早く|일찍
+words.5|[tarde]|late|tard|晚|遅く|늦게
+words.6|[cero]|zero|zéro|零|ゼロ|영 (0)
+words.6|[uno]|one|un|一|一|일 (1)
+words.6|[dos]|two|deux|二|二|이 (2)
+words.6|[tres]|three|trois|三|三|삼 (3)
+words.6|[cuatro]|four|quatre|四|四|사 (4)
+words.6|[cinco]|five|cinq|五|五|오 (5)
+words.6|[seis]|six|six|六|六|육 (6)
+words.6|[siete]|seven|sept|七|七|칠 (7)
+words.6|[ocho]|eight|huit|八|八|팔 (8)
+words.6|[nueve]|nine|neuf|九|九|구 (9)
+words.6|[diez]|ten|dix|十|十|십 (10)
+words.6|[once]|eleven|onze|十一|十一|십일 (11)
+words.6|[doce]|twelve|douze|十二|十二|십이 (12)
+words.6|[quince]|fifteen|quinze|十五|十五|십오 (15)
+words.6|[veinte]|twenty|vingt|二十|二十|이십 (20)
+words.6|[treinta]|thirty|trente|三十|三十|삼십 (30)
+words.6|[cien]|a hundred|cent|一百|百|백 (100)
+words.6|[mil]|a thousand|mille|一千|千|천 (1000)
+words.6|[rojo]|red|rouge|红色|赤|빨간색
+words.6|[azul]|blue|bleu|蓝色|青|파란색
+words.6|[verde]|green|vert|绿色|緑|초록색
+words.6|[amarillo]|yellow|jaune|黄色|黄色|노란색
+words.6|[negro]|black|noir|黑色|黒|검은색
+words.6|[blanco]|white|blanc|白色|白|흰색
+words.6|[gris]|grey|gris|灰色|灰色|회색
+words.6|[marrón]|brown|marron|棕色|茶色|갈색
+words.6|[rosa]|pink|rose|粉红色|ピンク|분홍색
+words.6|[ser]|to be (what something is)|être (ce qu'on est)|是|〜である|~이다
+words.6|[estar]|to be (where, how)|être (où, comment)|在；处于|いる・ある（場所・状態）|있다 (위치·상태)
+words.6|[tener]|to have|avoir|有|持っている|가지고 있다
+words.6|[hacer]|to do, to make|faire|做|する・作る|하다, 만들다
+words.6|[hablar]|to speak|parler|说|話す|말하다
+words.6|[vivir]|to live|vivre, habiter|住；生活|住む|살다
+words.6|[trabajar]|to work|travailler|工作|働く|일하다
+words.6|[estudiar]|to study|étudier|学习|勉強する|공부하다
+words.6|[querer]|to want|vouloir|想要|欲しい・〜したい|원하다
+words.6|[poder]|to be able to, can|pouvoir|能|〜できる|~할 수 있다
+words.6|[saber]|to know (a fact)|savoir|知道|（事実を）知っている|(사실을) 알다
+words.6|[conocer]|to know (a person, a place)|connaître|认识|（人・場所を）知っている|(사람·장소를) 알다
+words.6|[ver]|to see|voir|看见|見る|보다
+words.6|[escuchar]|to listen|écouter|听|聞く|듣다
+words.6|[leer]|to read|lire|读|読む|읽다
+words.6|[escribir]|to write|écrire|写|書く|쓰다
+words.6|[abrir]|to open|ouvrir|打开|開ける|열다
+words.6|[cerrar]|to close|fermer|关上|閉める|닫다
+words.6|[comprar]|to buy|acheter|买|買う|사다
+words.6|[pagar]|to pay|payer|付钱|払う|지불하다
+words.6|[dormir]|to sleep|dormir|睡觉|眠る|자다
+words.6|[venir]|to come|venir|来|来る|오다
+words.6|[salir]|to go out, to leave|sortir, partir|出去；离开|出かける・出る|나가다
+@title grammar.2|Irregular verbs, plans and daily routine|Verbes irréguliers, projets et quotidien|不规则动词、计划和日常|不規則動詞・予定・毎日の習慣|불규칙 동사, 계획, 일과
+@title talk.2|Restaurants, hotels, health and travel|Restaurant, hôtel, santé et transports|餐厅、酒店、看病和出行|レストラン・ホテル・病院・交通|식당, 호텔, 병원, 교통
+@goal grammar.2|Mañana voy a estudiar.|A handful of irregular verbs, ir a for plans and reflexive verbs for your routine let you talk about your day and your week. “{ex}”|Quelques verbes irréguliers, ir a pour les projets et les verbes pronominaux pour le quotidien suffisent pour parler de votre journée et de votre semaine. « {ex} »|几个不规则动词、表示计划的 ir a，再加上描述日常的自反动词，就能谈论你的一天和一周。“{ex}”|いくつかの不規則動詞、予定を表す ir a、毎日の習慣を表す再帰動詞があれば、一日や一週間のことが話せます。「{ex}」|불규칙 동사 몇 개, 계획을 말하는 ir a, 일과를 말하는 재귀 동사만 있으면 하루와 한 주 이야기를 할 수 있어요. “{ex}”|Understand and build sentences with common irregular verbs, plans and obligations, your daily routine and what is happening now; point to things, compare them, say where they are and tell the time.|Comprendre et construire des phrases avec des verbes irréguliers courants, des projets et des obligations, votre quotidien et ce qui se passe maintenant ; montrer des choses, les comparer, dire où elles sont et dire l'heure.|能听懂并组成句子：常用不规则动词、计划和必须做的事、日常作息、正在发生的事；指认和比较事物，说出位置和时间。|よく使う不規則動詞、予定やしなければならないこと、毎日の習慣、今していることについて、文を理解し組み立てられます。物を指し、比べ、場所と時刻を言えます。|자주 쓰는 불규칙 동사, 계획과 해야 할 일, 일과, 지금 하고 있는 일에 관한 문장을 이해하고 만들 수 있어요. 물건을 가리키고 비교하고, 위치와 시간을 말할 수 있어요.
+@goal talk.2|Me duele la cabeza.|Away from home, the moments that matter are practical: a table for two, a room for the night, a pharmacy, a train ticket. “{ex}”|Loin de chez soi, les moments importants sont pratiques : une table pour deux, une chambre pour la nuit, une pharmacie, un billet de train. « {ex} »|出门在外，最要紧的都是实际的事：两个人的座位、一晚的房间、药店、一张火车票。“{ex}”|旅先で大事なのは実用的な場面です。二人分の席、一泊の部屋、薬局、電車の切符。「{ex}」|집을 떠나면 중요한 건 실제 상황이에요. 두 사람 자리, 하룻밤 묵을 방, 약국, 기차표. “{ex}”|Understand and answer common lines at a restaurant, a hotel, the doctor's or the pharmacy, on public transport and on the phone, and when chatting about free time and family.|Comprendre et répondre à des phrases courantes au restaurant, à l'hôtel, chez le médecin ou à la pharmacie, dans les transports et au téléphone, et quand on parle de loisirs et de famille.|在餐厅、酒店、医院或药店、公共交通上和打电话时，以及聊爱好和家庭时，能听懂并回答常用的话。|レストラン、ホテル、病院や薬局、公共交通、電話で、また趣味や家族の話をするときに、よく使う言葉を聞き取って答えられます。|식당, 호텔, 병원이나 약국, 대중교통, 전화에서, 그리고 취미와 가족 이야기를 할 때 자주 쓰는 말을 알아듣고 대답할 수 있어요.
+grammar.2|[Voy] al trabajo en metro.|I go to work by underground.|Je vais au travail en métro.|我坐地铁去上班。|地下鉄で仕事に行きます。|지하철로 출근해요.
+grammar.2|¿Adónde [vas] este verano?|Where are you going this summer?|Où vas-tu cet été ?|你今年夏天去哪儿？|この夏はどこに行くの？|이번 여름에 어디 가?
+grammar.2|¿Qué [haces] los domingos?|What do you do on Sundays?|Qu'est-ce que tu fais le dimanche ?|你星期天都做什么？|日曜日はいつも何してる？|일요일에는 보통 뭐 해?
+grammar.2|[Hago] la comida para toda la familia.|I make lunch for the whole family.|Je prépare le déjeuner pour toute la famille.|我给全家人做午饭。|家族みんなの昼ごはんを作ります。|온 가족 점심을 제가 만들어요.
+grammar.2|¿[Puedes] abrir la ventana, por favor?|Can you open the window, please?|Tu peux ouvrir la fenêtre, s'il te plaît ?|你能开一下窗户吗？|窓を開けてくれる？|창문 좀 열어 줄래?
+grammar.2|Hoy no [puedo] salir, tengo un examen.|I can't go out today, I have an exam.|Je ne peux pas sortir aujourd'hui, j'ai un examen.|我今天不能出去，我有考试。|今日は出かけられません。試験があるんです。|오늘은 못 나가요. 시험이 있어요.
+grammar.2|[Quiero] aprender español.|I want to learn Spanish.|Je veux apprendre l'espagnol.|我想学西班牙语。|スペイン語を習いたいです。|스페인어를 배우고 싶어요.
+grammar.2|¿[Queréis] tomar algo?|Would you all like something to drink?|Vous voulez boire quelque chose ?|你们想喝点儿什么吗？|みんな、何か飲む？|너희 뭐 좀 마실래?
+grammar.2|¿[Vienes] a mi fiesta el sábado?|Are you coming to my party on Saturday?|Tu viens à ma fête samedi ?|你星期六来参加我的派对吗？|土曜日、私のパーティーに来る？|토요일에 내 파티에 올래?
+grammar.2|[Vengo] de la biblioteca.|I've just come from the library.|Je viens de la bibliothèque.|我从图书馆过来。|図書館から来ました。|도서관에서 오는 길이에요.
+grammar.2|[Salgo] de casa a las ocho.|I leave home at eight.|Je pars de chez moi à huit heures.|我八点出门。|8時に家を出ます。|8시에 집에서 나가요.
+grammar.2|[Voy a] estudiar esta tarde.|I'm going to study this afternoon.|Je vais étudier cet après-midi.|我今天下午要学习。|今日の午後は勉強するつもりです。|오늘 오후에 공부할 거예요.
+grammar.2|¿Qué [vais a] hacer el fin de semana?|What are you all going to do at the weekend?|Qu'est-ce que vous allez faire ce week-end ?|你们周末打算做什么？|みんな、週末は何をするの？|너희 주말에 뭐 할 거야?
+grammar.2|Mira las nubes, [va a] llover.|Look at the clouds, it's going to rain.|Regarde les nuages, il va pleuvoir.|你看那些云，要下雨了。|雲を見て。雨が降りそう。|구름 좀 봐, 비가 오겠어.
+grammar.2|Esta noche [vamos a] cenar en casa.|We're going to have dinner at home tonight.|Ce soir, nous allons dîner à la maison.|今晚我们要在家吃晚饭。|今夜は家で夕食を食べます。|오늘 저녁은 집에서 먹을 거예요.
+grammar.2|[Tengo que] trabajar el sábado.|I have to work on Saturday.|Je dois travailler samedi.|我星期六得上班。|土曜日は仕事をしなければなりません。|토요일에 일해야 해요.
+grammar.2|¿[Tienes que] estudiar hoy?|Do you have to study today?|Tu dois étudier aujourd'hui ?|你今天得学习吗？|今日は勉強しなきゃいけないの？|오늘 공부해야 해?
+grammar.2|[Me levanto] a las siete.|I get up at seven.|Je me lève à sept heures.|我七点起床。|7時に起きます。|7시에 일어나요.
+grammar.2|[Me ducho] por la mañana.|I have a shower in the morning.|Je me douche le matin.|我早上洗澡。|朝シャワーを浴びます。|아침에 샤워해요.
+grammar.2|¿A qué hora [te acuestas]?|What time do you go to bed?|À quelle heure tu te couches ?|你几点睡觉？|何時に寝るの？|몇 시에 자?
+grammar.2|Los niños [se lavan] las manos.|The children wash their hands.|Les enfants se lavent les mains.|孩子们洗手。|子どもたちは手を洗います。|아이들이 손을 씻어요.
+grammar.2|[Estoy leyendo] un libro muy bueno.|I'm reading a very good book.|Je suis en train de lire un très bon livre.|我在看一本很好的书。|とてもいい本を読んでいます。|아주 좋은 책을 읽고 있어요.
+grammar.2|¿Qué [estás haciendo]?|What are you doing?|Qu'est-ce que tu es en train de faire ?|你在干什么呢？|今、何してるの？|지금 뭐 하고 있어?
+grammar.2|Mi padre [está trabajando] en el jardín.|My father is working in the garden.|Mon père est en train de travailler dans le jardin.|我爸爸正在花园里干活。|父は庭で作業をしています。|아버지는 정원에서 일하고 계세요.
+grammar.2|[Este] libro es de mi hermana.|This book is my sister's.|Ce livre est à ma sœur.|这本书是我妹妹的。|この本は妹のです。|이 책은 제 여동생 거예요.
+grammar.2|¿Cuánto cuesta [esa] camisa?|How much is that shirt?|Combien coûte cette chemise ?|那件衬衫多少钱？|そのシャツはいくらですか。|그 셔츠 얼마예요?
+grammar.2|[Aquella] casa es de mis abuelos.|That house over there is my grandparents'.|Cette maison-là, c'est celle de mes grands-parents.|那边那栋房子是我祖父母的。|あの家は祖父母の家です。|저 집은 우리 조부모님 댁이에요.
+grammar.2|Me gustan [estos] zapatos.|I like these shoes.|J'aime bien ces chaussures.|我喜欢这双鞋。|この靴、いいですね。|이 신발 마음에 들어요.
+grammar.2|La sopa está [muy] caliente.|The soup is very hot.|La soupe est très chaude.|汤很烫。|スープがとても熱いです。|수프가 아주 뜨거워요.
+grammar.2|Hoy tengo [mucho] trabajo.|I have a lot of work today.|J'ai beaucoup de travail aujourd'hui.|我今天工作很多。|今日は仕事がたくさんあります。|오늘은 일이 많아요.
+grammar.2|En la plaza hay [mucha] gente.|There are a lot of people in the square.|Il y a beaucoup de monde sur la place.|广场上人很多。|広場には人がたくさんいます。|광장에 사람이 많아요.
+grammar.2|Mi hermano es [más alto que] yo.|My brother is taller than me.|Mon frère est plus grand que moi.|我弟弟比我高。|弟は私より背が高いです。|제 남동생은 저보다 키가 커요.
+grammar.2|El tren es [más rápido que] el autobús.|The train is faster than the bus.|Le train est plus rapide que le bus.|火车比公交车快。|電車はバスより速いです。|기차가 버스보다 빨라요.
+grammar.2|Este café es [mejor que] el otro.|This coffee is better than the other one.|Ce café est meilleur que l'autre.|这个咖啡比另一个好。|このコーヒーのほうが、もう一つよりおいしいです。|이 커피가 다른 것보다 나아요.
+grammar.2|El gato está [debajo de] la mesa.|The cat is under the table.|Le chat est sous la table.|猫在桌子底下。|猫はテーブルの下にいます。|고양이가 탁자 밑에 있어요.
+grammar.2|La farmacia está [al lado del] banco.|The pharmacy is next to the bank.|La pharmacie est à côté de la banque.|药店在银行旁边。|薬局は銀行の隣にあります。|약국은 은행 옆에 있어요.
+grammar.2|El hotel está [enfrente del] museo.|The hotel is opposite the museum.|L'hôtel est en face du musée.|酒店在博物馆对面。|ホテルは博物館の向かいにあります。|호텔은 박물관 맞은편에 있어요.
+grammar.2|[Son las] dos y media.|It's half past two.|Il est deux heures et demie.|两点半了。|2時半です。|2시 반이에요.
+grammar.2|[Es la una] y cuarto.|It's quarter past one.|Il est une heure et quart.|一点一刻。|1時15分です。|1시 15분이에요.
+grammar.2|La clase empieza [a las] nueve.|The class starts at nine.|Le cours commence à neuf heures.|课九点开始。|授業は9時に始まります。|수업은 9시에 시작해요.
+talk.2|¿Tienen mesa para dos?|Do you have a table for two?|Vous avez une table pour deux ?|有两个人的位子吗？|二人ですが、席はありますか。|두 명 자리 있어요?|[Sí, por aquí], por favor.|Yes, this way, please.|Oui, par ici, je vous prie.|有，这边请。|はい、こちらへどうぞ。|네, 이쪽으로 오세요.
+talk.2|¿Qué van a tomar?|What would you like?|Qu'est-ce que vous prenez ?|两位想点什么？|ご注文はお決まりですか。|뭘 드시겠어요?|[De primero], una ensalada.|A salad to start.|En entrée, une salade.|头盘要一份沙拉。|前菜はサラダをお願いします。|전채로는 샐러드 주세요.
+talk.2|¿Y de segundo?|And for the main course?|Et en plat principal ?|主菜呢？|メインは何になさいますか。|메인 요리는요?|[Para mí], el pescado.|The fish for me.|Pour moi, le poisson.|我要鱼。|私は魚にします。|저는 생선으로 할게요.
+talk.2|¿Y para beber?|And to drink?|Et comme boisson ?|喝点儿什么？|お飲み物は？|음료는요?|[Agua sin gas], por favor.|Still water, please.|De l'eau plate, s'il vous plaît.|请给我们不带气的水。|炭酸なしの水をお願いします。|탄산 없는 물 주세요.
+talk.2|¿Qué tal la comida?|How is everything?|Tout se passe bien ?|菜怎么样？|お料理はいかがですか。|음식 어떠세요?|[Está buenísima], gracias.|It's delicious, thank you.|C'est délicieux, merci.|非常好吃，谢谢。|とてもおいしいです。ありがとう。|정말 맛있어요, 감사합니다.
+talk.2|Buenas tardes, tengo una reserva.|Good afternoon, I have a reservation.|Bonjour, j'ai une réservation.|下午好，我预订了房间。|こんにちは。予約しています。|안녕하세요, 예약했는데요.|¿[A nombre de quién]?|What name is it under?|À quel nom ?|请问预订人的名字是？|どなたのお名前でしょうか。|어느 분 성함으로 하셨어요?
+talk.2|¿Tienen habitaciones libres?|Do you have any rooms free?|Vous avez des chambres libres ?|还有空房间吗？|空いている部屋はありますか。|빈방 있어요?|Sí, nos queda [una habitación doble].|Yes, we have one double room left.|Oui, il nous reste une chambre double.|有，还剩一间双人房。|はい、ダブルの部屋が一つ空いています。|네, 더블룸이 하나 남아 있어요.
+talk.2|¿El desayuno está incluido?|Is breakfast included?|Le petit-déjeuner est compris ?|含早餐吗？|朝食は付いていますか。|조식 포함이에요?|Sí, [de siete a diez].|Yes, from seven to ten.|Oui, de sept heures à dix heures.|含，七点到十点。|はい、7時から10時までです。|네, 7시부터 10시까지예요.
+talk.2|¿A qué hora hay que dejar la habitación?|What time do I have to check out?|À quelle heure faut-il libérer la chambre ?|几点之前要退房？|チェックアウトは何時ですか。|체크아웃은 몇 시예요?|[Antes de las doce].|Before twelve.|Avant midi.|十二点以前。|12時までです。|12시 전까지요.
+talk.2|¿Qué le pasa?|What's the matter?|Qu'est-ce qui ne va pas ?|您哪里不舒服？|どうしましたか。|어디가 불편하세요?|[Me duele] la cabeza.|I have a headache.|J'ai mal à la tête.|我头疼。|頭が痛いです。|머리가 아파요.
+talk.2|¿Tiene fiebre?|Do you have a temperature?|Vous avez de la fièvre ?|您发烧吗？|熱はありますか。|열이 있어요?|[Creo que sí], treinta y ocho.|I think so, thirty-eight.|Je crois, trente-huit.|好像有，三十八度。|たぶん。38度です。|그런 것 같아요, 38도요.
+talk.2|¿Desde cuándo tiene tos?|How long have you had a cough?|Vous toussez depuis quand ?|您咳嗽多久了？|いつから咳が出ていますか。|기침한 지 얼마나 됐어요?|[Desde hace] tres días.|For three days.|Depuis trois jours.|三天了。|3日前からです。|사흘 됐어요.
+talk.2|¿Tiene algo para la garganta?|Do you have anything for a sore throat?|Vous avez quelque chose pour la gorge ?|有治嗓子疼的药吗？|喉に効く薬はありますか。|목 아픈 데 먹는 약 있어요?|[Tome estas pastillas] tres veces al día.|Take these tablets three times a day.|Prenez ces comprimés trois fois par jour.|这种药片一天吃三次。|この錠剤を1日3回飲んでください。|이 알약을 하루에 세 번 드세요.
+talk.2|¿Necesito receta?|Do I need a prescription?|J'ai besoin d'une ordonnance ?|需要处方吗？|処方箋は要りますか。|처방전이 필요해요?|[No, no hace falta].|No, you don't need one.|Non, ce n'est pas nécessaire.|不需要。|いいえ、要りません。|아니요, 필요 없어요.
+talk.2|Un billete para Sevilla, por favor.|A ticket to Seville, please.|Un billet pour Séville, s'il vous plaît.|请给我一张去塞维利亚的票。|セビリアまで切符を1枚ください。|세비야행 표 한 장 주세요.|¿[De ida y vuelta]?|Return?|Aller-retour ?|要往返的吗？|往復ですか。|왕복이요?
+talk.2|¿A qué hora sale el próximo tren?|What time does the next train leave?|À quelle heure part le prochain train ?|下一班火车几点开？|次の電車は何時に出ますか。|다음 기차는 몇 시에 출발해요?|[Sale a las] diez y cuarto.|It leaves at quarter past ten.|Il part à dix heures et quart.|十点一刻开。|10時15分に出ます。|10시 15분에 출발해요.
+talk.2|¿De qué vía sale?|Which platform does it leave from?|Il part de quelle voie ?|从几号站台出发？|何番線から出ますか。|몇 번 플랫폼에서 출발해요?|[De la vía] cuatro.|From platform four.|De la voie quatre.|四号站台。|4番線です。|4번 플랫폼이요.
+talk.2|¿Este autobús va al centro?|Does this bus go to the town centre?|Ce bus va au centre-ville ?|这路公交车去市中心吗？|このバスは中心部に行きますか。|이 버스 시내 가요?|No, [tiene que coger] el 27.|No, you need to take the 27.|Non, vous devez prendre le 27.|不去，您得坐27路。|いいえ、27番に乗ってください。|아니요, 27번을 타셔야 해요.
+talk.2|¿Dónde me bajo para el museo?|Where do I get off for the museum?|Où est-ce que je descends pour le musée ?|去博物馆在哪站下车？|博物館へはどこで降りればいいですか。|박물관 가려면 어디서 내려요?|[En la próxima parada].|At the next stop.|Au prochain arrêt.|下一站。|次の停留所です。|다음 정류장에서요.
+talk.2|¿Dígame?|Hello?|Allô ?|喂？|もしもし。|여보세요?|Hola, ¿[está] Carlos?|Hi, is Carlos there?|Bonjour, Carlos est là ?|你好，卡洛斯在吗？|もしもし、カルロスさんはいますか。|안녕하세요, 카를로스 있어요?
+talk.2|¿De parte de quién?|Who's calling?|C'est de la part de qui ?|请问您是哪位？|どちら様ですか。|누구시죠?|[Soy] Ana, una amiga.|It's Ana, a friend.|C'est Ana, une amie.|我是安娜，他的朋友。|友人のアナです。|친구 아나예요.
+talk.2|Lo siento, no está. ¿Quiere dejar un mensaje?|Sorry, he's not in. Would you like to leave a message?|Désolé, il n'est pas là. Vous voulez laisser un message ?|抱歉，他不在。您要留言吗？|すみません、今いません。伝言はありますか。|죄송해요, 지금 없어요. 메시지 남기시겠어요?|No, gracias, [llamo más tarde].|No, thanks, I'll call later.|Non merci, je rappellerai plus tard.|不用了，谢谢，我晚点儿再打。|いいえ、結構です。また後でかけます。|아니요, 괜찮아요. 나중에 다시 걸게요.
+talk.2|¿Qué te gusta hacer en tu tiempo libre?|What do you like doing in your free time?|Qu'est-ce que tu aimes faire pendant ton temps libre ?|你空闲的时候喜欢做什么？|暇なときは何をするのが好き？|시간 있을 때 뭐 하는 거 좋아해?|[Me encanta] leer y nadar.|I love reading and swimming.|J'adore lire et nager.|我特别喜欢看书和游泳。|読書と水泳が大好き。|책 읽고 수영하는 걸 정말 좋아해.
+talk.2|¿Haces algún deporte?|Do you do any sport?|Tu fais du sport ?|你做什么运动吗？|何かスポーツはしてる？|하는 운동 있어?|Sí, [juego al] baloncesto los martes.|Yes, I play basketball on Tuesdays.|Oui, je joue au basket le mardi.|嗯，我每周二打篮球。|うん、毎週火曜日にバスケをしてる。|응, 화요일마다 농구해.
+talk.2|A mí me gusta mucho el cine.|I really like films.|Moi, j'aime beaucoup le cinéma.|我很喜欢看电影。|私は映画がすごく好き。|나는 영화 정말 좋아해.|[A mí también].|So do I.|Moi aussi.|我也是。|私も。|나도.
+talk.2|No me gusta nada el café.|I don't like coffee at all.|Je n'aime pas du tout le café.|我一点儿也不喜欢咖啡。|コーヒーは全然好きじゃない。|나는 커피를 전혀 안 좋아해.|[A mí tampoco].|Neither do I.|Moi non plus.|我也不喜欢。|私も好きじゃない。|나도 안 좋아해.
+talk.2|¿Cuántos sois en tu familia?|How many of you are there in your family?|Vous êtes combien dans ta famille ?|你家有几口人？|何人家族？|가족이 몇 명이야?|[Somos cuatro]: mis padres, mi hermano y yo.|There are four of us: my parents, my brother and me.|Nous sommes quatre : mes parents, mon frère et moi.|四口人：爸爸妈妈、弟弟和我。|4人家族だよ。両親と弟と私。|넷이야. 부모님, 남동생, 그리고 나.
+talk.2|¿Tienes hijos?|Do you have children?|Tu as des enfants ?|你有孩子吗？|子どもはいる？|아이 있어?|Sí, [tengo dos]: un niño y una niña.|Yes, I have two: a boy and a girl.|Oui, j'en ai deux : un garçon et une fille.|有，两个：一个儿子，一个女儿。|うん、二人いるよ。男の子と女の子。|응, 둘 있어. 아들 하나, 딸 하나.
+talk.2|¿Cómo es tu hermana?|What's your sister like?|Elle est comment, ta sœur ?|你妹妹是什么样的人？|妹さんってどんな人？|여동생은 어떤 사람이야?|[Es] alta y muy simpática.|She's tall and really nice.|Elle est grande et très sympa.|她个子高，人特别好。|背が高くて、すごく感じがいいよ。|키가 크고 아주 착해.
+talk.2|¿Tus padres viven en Madrid?|Do your parents live in Madrid?|Tes parents habitent à Madrid ?|你父母住在马德里吗？|ご両親はマドリードに住んでるの？|부모님은 마드리드에 사셔?|No, [viven en] un pueblo cerca de Valencia.|No, they live in a village near Valencia.|Non, ils habitent dans un village près de Valence.|不，他们住在瓦伦西亚附近的一个小村子里。|ううん、バレンシアの近くの村に住んでる。|아니, 발렌시아 근처 마을에 사셔.
