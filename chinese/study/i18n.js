@@ -8,7 +8,7 @@ window.I18N = {
   ],
   ui: {
     en: {
-      kinds: { words: 'Words', chars: 'Characters', grammar: 'Grammar', examples: 'Example sentences', tones: 'Tones', initials: 'Initials', finals: 'Finals', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', talk: 'Conversation' },
+      kinds: { words: 'Words', typing: 'Typing practice', chars: 'Characters', grammar: 'Grammar', examples: 'Example sentences', tones: 'Tones', initials: 'Initials', finals: 'Finals', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', talk: 'Conversation' },
       toneNames: ['Neutral tone · light and short', '1st tone · high and level', '2nd tone · rising', '3rd tone · low, dipping', '4th tone · falling'],
       qTone: 'Which tone do you hear?',
       qToneName: 'Which tone is this?',
@@ -30,6 +30,9 @@ window.I18N = {
       qMeaningLine: 'What does it mean?',
       qListenLine: 'Which sentence do you hear?',
       check: 'Check',
+      qType: 'Type the pinyin',
+      typeHolder: 'e.g. nihao',
+      typeNote: 'Tones not needed, as on a phone: 你好 → nihao. Type ü as v.',
       clear: 'Clear',
       qComplete: 'Which character completes the word?',
       streak: (s, n) => `${s} of ${n} correct in a row`,
@@ -66,7 +69,7 @@ window.I18N = {
       loadFailed: 'Could not load this part. Check the connection and try again.'
     },
     fr: {
-      kinds: { words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', examples: 'Phrases d’exemple', tones: 'Tons', initials: 'Initiales', finals: 'Finales', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', talk: 'Conversation' },
+      kinds: { words: 'Vocabulaire', typing: 'Saisie au clavier', chars: 'Caractères', grammar: 'Grammaire', examples: 'Phrases d’exemple', tones: 'Tons', initials: 'Initiales', finals: 'Finales', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', talk: 'Conversation' },
       toneNames: ['Ton neutre · léger et bref', '1er ton · haut et plat', '2e ton · montant', '3e ton · bas, qui plonge', '4e ton · descendant'],
       qTone: 'Quel ton entendez-vous ?',
       qToneName: 'Quel est ce ton ?',
@@ -88,6 +91,9 @@ window.I18N = {
       qMeaningLine: 'Que signifie cette phrase ?',
       qListenLine: 'Quelle phrase entendez-vous ?',
       check: 'Vérifier',
+      qType: 'Tapez le pinyin',
+      typeHolder: 'ex. nihao',
+      typeNote: 'Pas besoin des tons, comme sur un téléphone : 你好 → nihao. Tapez ü avec la touche v.',
       clear: 'Effacer',
       qComplete: 'Quel caractère complète le mot ?',
       streak: (s, n) => `${s} sur ${n} bonnes réponses d'affilée`,
@@ -124,7 +130,7 @@ window.I18N = {
       loadFailed: 'Impossible de charger cette partie. Vérifiez la connexion et réessayez.'
     },
     ja: {
-      kinds: { words: '語彙', chars: '漢字', grammar: '文法', examples: '例文', tones: '声調', initials: '声母', finals: '韻母', idioms: '成語', phrases: 'ことわざと口語', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', talk: '場面別会話' },
+      kinds: { words: '語彙', typing: 'タイピング練習', chars: '漢字', grammar: '文法', examples: '例文', tones: '声調', initials: '声母', finals: '韻母', idioms: '成語', phrases: 'ことわざと口語', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', talk: '場面別会話' },
       toneNames: ['軽声 · 軽く短く', '第1声 · 高く平ら', '第2声 · 上がる', '第3声 · 低く抑える', '第4声 · 下がる'],
       qTone: '聞こえた声調はどれ？',
       qToneName: 'この声調はどれ？',
@@ -146,6 +152,9 @@ window.I18N = {
       qMeaningLine: '意味はどれ？',
       qListenLine: '聞こえた文はどれ？',
       check: '答え合わせ',
+      qType: 'ピンインを入力しましょう',
+      typeHolder: '例：nihao',
+      typeNote: 'スマホと同じく声調は不要です。你好 → nihao。ü は v で入力。',
       clear: 'やり直す',
       qComplete: '単語を完成させる漢字はどれ？',
       streak: (s, n) => `${n}回中 ${s}回連続正解`,
@@ -182,7 +191,7 @@ window.I18N = {
       loadFailed: 'このパートを読み込めませんでした。接続を確認してもう一度お試しください。'
     },
     ko: {
-      kinds: { words: '어휘', chars: '한자', grammar: '문법', examples: '예문', tones: '성조', initials: '성모', finals: '운모', idioms: '성어', phrases: '속담과 구어', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', talk: '상황 회화' },
+      kinds: { words: '어휘', typing: '타이핑 연습', chars: '한자', grammar: '문법', examples: '예문', tones: '성조', initials: '성모', finals: '운모', idioms: '성어', phrases: '속담과 구어', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', talk: '상황 회화' },
       toneNames: ['경성 · 가볍고 짧게', '1성 · 높고 평평하게', '2성 · 올라가게', '3성 · 낮게 눌러서', '4성 · 뚝 떨어지게'],
       qTone: '들리는 성조는?',
       qToneName: '이 성조는?',
@@ -204,6 +213,9 @@ window.I18N = {
       qMeaningLine: '무슨 뜻일까요?',
       qListenLine: '들리는 문장은?',
       check: '확인',
+      qType: '병음을 입력하세요',
+      typeHolder: '예: nihao',
+      typeNote: '휴대폰처럼 성조는 필요 없어요. 你好 → nihao. ü는 v로 입력해요.',
       clear: '지우기',
       qComplete: '단어를 완성하는 한자는?',
       streak: (s, n) => `${n}번 중 ${s}번 연속 정답`,
