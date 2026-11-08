@@ -1321,7 +1321,7 @@
     script.src = `../${m[1]}/data.js?v=2026-11-05.5`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-08.1`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-08.2`;
       ls.onload = () => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } };
       document.head.appendChild(ls);
     }
