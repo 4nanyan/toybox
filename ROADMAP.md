@@ -627,10 +627,15 @@ offer all five UI languages (Spanish is not a UI language). The sentences app te
 (`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` and `@taught es`; `build.py` stores the
 column order in the data (`cols`), and the app and the review read columns through it. Typing ignores ¿ ¡ and accepts
 o/a endings (cansado/cansada). Not in the arcade (`noArcade`).
-Live: A1 grammar 1 (40: ser, estar, tener, hay, gustar, regular verbs, articles, questions, possessives) and
-conversation 1 (30: greetings, café, shop, directions, time, weather, plans), each with a goal.
-Next for A1: a grammar lesson tab (like Chinese), grammar 2, conversation 2, core words in example sentences, reading
-and listening; then the Sounds and spelling step.
+Live (complete first level):
+- Sounds and spelling (`spanish/sounds/`, `sentences/src/es-sounds*.txt`): letters and sounds (51 words) and stress
+  and written accents (41 words), word parts with lessons that compare each sound with the reader's own language.
+- A1 (`spanish/a1/`, `sentences/src/es-a1*.txt`): words 6 parts (people and family, food, home and things, town and
+  transport, days and weather, numbers, colours and verbs), grammar 2 x 40 (ser, estar, tener…; irregular verbs, ir a,
+  reflexives, routine), conversation 2 x 30, reading and listening (6 texts, 24 questions), lessons for every part
+  (present-tense tables, ser/estar, tú/usted/vosotros vs ustedes, gustar, Spain vs Latin America words), a goal for
+  every part.
+Next: A2.
 
 ## Resuming in a new session
 
