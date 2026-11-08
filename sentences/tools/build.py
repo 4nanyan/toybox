@@ -141,8 +141,26 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
             got = sorted(x for sec in secs for x in sec['pats'])
             assert got == list(range(1, sizes[k][n] + 1)), ('every row of the part in exactly one section', k, n + 1)
             for sec in secs: assert set(UI) <= set(sec), ('a section needs every UI language', k, n + 1, sec['pats'])
+    # Notes (sentences/src/<level>-notes.txt): "kind.N|row|note per UI language" explains one row (why this form),
+    # shown after answering and in the list (<b> only). Stored as data.notes[kind], one entry per row or null.
+    notes = {}
+    try:
+        nl = [l.rstrip('\n') for l in open(f'sentences/src/{level}-notes.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    except FileNotFoundError:
+        nl = []
+    for l in nl:
+        p, row, *t = l.split('|')
+        k, _, n = p.partition('.'); n = int(n or 1); row = int(row)
+        assert k in sizes and n <= len(sizes[k]) and 1 <= row <= sizes[k][n - 1], ('no such row', l[:40])
+        assert len(t) == len(UI) and all(x.strip() for x in t), ('a note in every UI language', l[:60])
+        assert not re.findall(r'<(?!/?b>)', ''.join(t)), ('only <b> in notes', l[:60])
+        i = sum(sizes[k][:n - 1]) + row - 1
+        arr = notes.setdefault(k, [None] * sum(sizes[k]))
+        assert arr[i] is None, ('two notes for one row', l[:40])
+        arr[i] = dict(zip(UI, t))
     data = {'id': level, 'name': level.split('-')[-1].upper(), 'parts': sizes, 'rows': parts}
     if lessons: data['lessons'] = lessons
+    if notes: data['notes'] = notes
     if COLS != UI: data['cols'] = COLS
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx

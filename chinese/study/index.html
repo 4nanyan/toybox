@@ -286,8 +286,8 @@
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
-  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-08.2">
-  <script src="../../shared/study.js?v=2026-11-05.15" defer></script>
+  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-08.3">
+  <script src="../../shared/study.js?v=2026-11-08.1" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -306,7 +306,7 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-08.6"></script>
+  <script src="i18n.js?v=2026-11-08.7"></script>
   <script src="../data/goals.js?v=2026-11-08.3"></script>
   <script src="../data/word-notes.js?v=2026-11-08.1"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
@@ -1120,7 +1120,7 @@
       const L = LI[lang] !== undefined ? lang : 'en';
       const secs = grammarLesson().map((sec, i) => {
         const t = sec[L] || sec.en;
-        const para = t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
+        const para = window.ToyboxStudy && ToyboxStudy.paras ? ToyboxStudy.paras(t.p, esc, T.more) : t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
         const pats = sec.pats.map(n => {
           if (kind === 'talk') {
             // An exchange: A's line, then B's reply, each with pinyin (when on) and meaning
@@ -1150,7 +1150,7 @@
         const t = sec[L] || sec.en;
         const ex = (sec.ex || []).map(([hz, py, mean]) => `<button type="button" class="lx" data-say="${esc(hz)}" aria-label="${esc(T.play)} ${esc(hz)} ${esc(py)}"><span class="lx-py">${esc(py)}</span><span class="lx-zh" lang="zh-CN">${esc(hz)}</span>${mean ? `<span class="lx-mean">${esc(mean[L] || mean.en)}</span>` : ''}</button>`).join('');
         // Lesson paragraphs are written for this repo and may use <b> only
-        const para = t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
+        const para = window.ToyboxStudy && ToyboxStudy.paras ? ToyboxStudy.paras(t.p, esc, T.more) : t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
         return `<section class="lesson-sec"><h2><span class="n">${i + 1}</span>${esc(t.h)}</h2>${sec.chart === 'tones' ? toneChart() : ''}${para}${ex ? `<div class="lx-row">${ex}</div>` : ''}</section>`;
       }).join('');
       return `<div class="lesson">${goalHtml()}${secs}<button type="button" class="lesson-go" data-mode="practice">${esc(T.toPractice)}</button></div>`;

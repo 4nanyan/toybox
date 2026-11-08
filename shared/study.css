@@ -120,3 +120,14 @@ body.fit .page > .tabs, body.fit .page > .progress { width: 100%; }
 .lesson-go { justify-self: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: var(--c); color: #fff; font-weight: 700; font-size: 16px; }
 .gx-text { font-size: 18px; font-weight: 600; line-height: 1.4; }
 .gx-text b { color: var(--c-ink, var(--c)); }
+/* Lesson tables (conjugations, particles) and the folded "more" block */
+.lx-table { overflow-x: auto; margin: 2px 0; }
+.lx-table table { border-collapse: collapse; font-size: 14px; line-height: 1.4; min-width: 60%; }
+.lx-table th, .lx-table td { padding: 6px 10px; border-bottom: 1px solid var(--line, rgba(0, 0, 0, 0.1)); text-align: left; vertical-align: top; }
+.lx-table th { font-size: 12px; font-weight: 800; color: var(--c-ink, var(--c)); }
+.lx-more { display: grid; gap: 10px; }
+.lx-more > summary { cursor: pointer; font-weight: 700; color: var(--c-ink, var(--c)); min-height: 36px; display: flex; align-items: center; }
+.lx-more[open] > summary { margin-bottom: 4px; }
+/* A row's grammar note (answer sheet and list) */
+.row-note { font-size: 13px; line-height: 1.5; color: var(--text-2); text-align: left; }
+.row-note b { color: var(--c-ink, var(--c)); }

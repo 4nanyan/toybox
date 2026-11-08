@@ -188,5 +188,25 @@
   const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); dock(); notes(); }); };
   // Apps render by replacing the page's content: set up again after each change
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
-  window.ToyboxStudy = { setup, drawer };
+  // Lesson paragraphs (written for the repo, <b> only): a paragraph "---" folds what follows into a "more" block,
+  // and paragraphs starting with "::" are table rows, their cells split by ";;" (the first row of a table is its head)
+  function paras(list, esc, moreLabel) {
+    const fmt = x => esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>');
+    let out = '', rows = [], more = null;
+    const flushTable = () => {
+      if (!rows.length) return;
+      const html = `<div class="lx-table"><table>${rows.map((r, i) => `<tr>${r.map(c => (i ? `<td>${fmt(c)}</td>` : `<th>${fmt(c)}</th>`)).join('')}</tr>`).join('')}</table></div>`;
+      rows = [];
+      if (more !== null) more += html; else out += html;
+    };
+    list.forEach(x => {
+      if (x.startsWith('::')) { rows.push(x.slice(2).split(';;').map(c => c.trim())); return; }
+      flushTable();
+      if (x.trim() === '---') { more = ''; return; }
+      if (more !== null) more += `<p>${fmt(x)}</p>`; else out += `<p>${fmt(x)}</p>`;
+    });
+    flushTable();
+    return out + (more ? `<details class="lx-more"><summary>${esc(moreLabel)}</summary>${more}</details>` : '');
+  }
+  window.ToyboxStudy = { setup, drawer, paras };
 })();
