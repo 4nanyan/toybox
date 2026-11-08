@@ -207,6 +207,14 @@ grouped by situation. No exam names are used.
   `chinese/data/src/word-notes.txt` (only analyses found in standard textbooks; disputed or simplified-away origins
   are left out), built by `chinese/tools/build_word_notes.py` into `chinese/data/word-notes.js`. HSK 1: 70 characters,
   49 measure words, 19 notes (163 of 294 words have at least one).
+- Conversation lessons: HSK 1's two conversation parts open on a Lesson tab too
+  (`chinese/study/lessons/hsk1-talk.js`, listed in `TALK_LESSONS`): one section per situation with how people really
+  use the exchanges (你好吗 is rare as an opener, answering with the verb instead of "yes", 几位, 喂 wéi, 1 read yāo…).
+- Tones in words: with a Chinese voice, word parts also ask "which tones do you hear?" for words of two or more
+  syllables (options are the word's pinyin with one syllable's tone changed).
+- Typing like a phone: typing parts alternate between typing the pinyin of the characters shown and, from the
+  meaning alone, typing the pinyin and then picking the characters among words that sound alike (never one with the
+  same meaning).
 - Grammar lessons: a grammar part can have a "Lesson" tab like the pinyin parts (`chinese/study/lessons/<level>-grammar.js`,
   listed in `GRAMMAR_LESSONS` in chinese/study/index.html). Sections group the patterns by use (questions, 不 and 没, place
   before the verb, measure words…), explain word order, contrasts and common mistakes in en, fr, ja and ko, and show

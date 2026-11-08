@@ -197,6 +197,9 @@
     .read-card .passage { max-height: none; }
     .read-count { font-size: 13px; color: var(--text-2); }
     .how { font-size: 13px; color: var(--text-2); margin: 0 0 12px; }
+    /* Conversation lesson: an exchange as two lines, A and B */
+    .gx-line { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: start; width: 100%; }
+    .gx-line > span:last-child { display: grid; gap: 1px; }
     /* How a word works: its characters, measure word and an easily confused word */
     .wnotes { display: grid; gap: 4px; margin-top: 6px; padding-top: 8px; border-top: 1px dashed var(--line, rgba(0, 0, 0, 0.12)); text-align: left; font-size: 13px; line-height: 1.5; color: var(--text-2); font-weight: 400; }
     .wnotes b { color: var(--c-ink, var(--c)); font-weight: 700; }
@@ -303,7 +306,7 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-08.4"></script>
+  <script src="i18n.js?v=2026-11-08.6"></script>
   <script src="../data/goals.js?v=2026-11-08.3"></script>
   <script src="../data/word-notes.js?v=2026-11-08.1"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
@@ -494,7 +497,10 @@
     }
     // Grammar parts with a written lesson (chinese/study/lessons/<level>-grammar.js)
     const GRAMMAR_LESSONS = ['hsk1'];
-    const grammarLesson = () => kind === 'grammar' && D && window.ZH_GRAMMAR_LESSONS && ZH_GRAMMAR_LESSONS[D.id] && ZH_GRAMMAR_LESSONS[D.id][partNo - 1];
+    // Conversation parts with a written lesson (chinese/study/lessons/<level>-talk.js)
+    const TALK_LESSONS = ['hsk1'];
+    const lessonSet = () => (kind === 'grammar' ? window.ZH_GRAMMAR_LESSONS : kind === 'talk' ? window.ZH_TALK_LESSONS : null);
+    const grammarLesson = () => D && lessonSet() && lessonSet()[D.id] && lessonSet()[D.id][partNo - 1];
     const hasLesson = () => (isPinyin() && !!(window.ZH_LESSONS && ZH_LESSONS[kind])) || !!grammarLesson();
     function persist() {
       const saved = store.get(storageKey) || {};
@@ -523,7 +529,9 @@
     }
 
     function questionType(it) {
-      if (kind === 'typing') return 'type';
+      // Typing: from the characters (type the pinyin), or as on a phone: from the meaning, type the pinyin, then pick
+      // the characters among words that sound alike
+      if (kind === 'typing') return Math.random() < 0.5 ? 'type' : 'ime';
       // Reading: half the time (with a voice) the text starts folded away and is read aloud: listen first
       if (kind === 'reading') return Sound.canSpeak() && prefs.sound && Math.random() < 0.5 ? 'listen-read' : 'read';
       // Grammar alternates between the blank and putting the sentence's words in order
@@ -542,13 +550,29 @@
       if (isPinyin()) return voice && Math.random() < 0.6 ? 'sound-listen' : 'hint';
       const types = ['meaning', 'hanzi'];
       if (WORD_KINDS.includes(kind) && Sound.canSpeak() && prefs.sound) types.push('listen');
+      // Words of two or more syllables with a voice: hear the word, pick its tones (two-syllable tones are where
+      // learners slip most)
+      if (kind === 'words' && Sound.canSpeak() && prefs.sound && toneVariants(it.py).length >= 3) types.push('tone-word');
       // Words of two or more characters also practice their characters: fill in the missing one
       if (WORD_KINDS.includes(kind) && it.zh.length > 1) types.push('complete');
       return types[Math.floor(Math.random() * types.length)];
     }
 
+    // The same pinyin with the tone of one syllable changed (neutral syllables stay as they are)
+    const TONE_ROWS = ['āáǎà', 'ēéěè', 'īíǐì', 'ōóǒò', 'ūúǔù', 'ǖǘǚǜ'];
+    function toneVariants(py) {
+      if (!py || (py.match(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/g) || []).length < 2) return [];
+      const out = new Set();
+      [...py].forEach((ch, i) => {
+        const row = TONE_ROWS.find(r => r.includes(ch));
+        if (!row) return;
+        [...row].filter(c => c !== ch).forEach(c => out.add(py.slice(0, i) + c + py.slice(i + 1)));
+      });
+      return [...out];
+    }
     function optionsFor(it, type) {
-      if (type === 'order' || type === 'type') return [];
+      if (type === 'tone-word') return shuffle([it.py, ...shuffle(toneVariants(it.py)).slice(0, 3)]);
+      if (type === 'order' || type === 'type' || type === 'ime') return [];
       if (type === 'read' || type === 'listen-read') return shuffle([it.zh, ...it.wrong]);
       if (type === 'blank') return shuffle([it.zh, ...it.wrong]);
       if (type === 'reply') {
@@ -603,7 +627,7 @@
       qz.type = questionType(it);
       qz.blank = qz.type === 'complete' ? it.zh[Math.floor(Math.random() * it.zh.length)] : null;
       qz.options = optionsFor(it, qz.type);
-      qz.answered = false; qz.justMastered = false;
+      qz.answered = false; qz.justMastered = false; qz.imeStage = 0;
       qz.chosen = null;
       qz.ok = null;
       qz.built = [];
@@ -618,12 +642,14 @@
       } else qz.anchor = -1;
       qz.seq++;
       if (qz.type === 'listen-read') setTimeout(() => Sound.say(textOf(it).zh), 250);
-      else if (/listen/.test(qz.type)) setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
+      else if (/listen/.test(qz.type) || qz.type === 'tone-word') setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
       if (qz.type === 'reply') setTimeout(() => Sound.say(it.a), 250);
     }
 
     function answerText(it, type) {
+      if (type === 'tone-word') return it.py;
       if (type === 'type') return it.py;
+      if (type === 'ime') return it.zh;
       if (type === 'tone-listen') return it.py;
       if (type === 'tone-name') return toneName(it);
       if (type === 'sound-listen' || type === 'hint') return it.label;
@@ -640,9 +666,24 @@
     // Typing: check what was typed against the word's pinyin (tones not needed)
     function checkTyped() {
       const f = $('type-in');
-      if (qz.answered || qz.type !== 'type' || !f || !f.value.trim()) return;
+      if (qz.answered || (qz.type !== 'type' && qz.type !== 'ime') || qz.imeStage || !f || !f.value.trim()) return;
       qz.typedText = f.value;
+      if (qz.type === 'ime' && typedOk(f.value, qz.current.py)) {
+        // Right pinyin: now pick the characters, as a phone keyboard would offer them
+        qz.imeStage = 1; qz.options = imeCandidates(qz.current); render(); return;
+      }
       settle(typedOk(f.value, qz.current.py));
+    }
+    // Words that a pinyin keyboard would offer for this pinyin: same sound first, then a similar start
+    function imeCandidates(it) {
+      // Never a word with the same meaning (哪儿 / 哪里): one right answer
+      const all = (D.words || []).filter(w => w[0] !== it.zh && w[2] !== it.mean[0]).map(w => ({ zh: w[0], t: typed(w[1]) }));
+      const t = typed(it.py), out = [];
+      const add = list => shuffle(list).forEach(w => { if (out.length < 3 && !out.includes(w.zh)) out.push(w.zh); });
+      add(all.filter(w => w.t === t));
+      add(all.filter(w => w.t !== t && w.t.slice(0, 2) === t.slice(0, 2)));
+      add(all.filter(w => w.zh.length === it.zh.length));
+      return shuffle([it.zh, ...out]);
     }
     const leftTiles = () => qz.tiles.map((_, i) => i).filter(i => !qz.built.includes(i));
     // Placing the last chip checks the sentence at once
@@ -841,12 +882,23 @@
           <span class="q-read" lang="zh-CN">${esc(it.q)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.qpy)}</span>` : ''}
           <span class="q-sub">${esc(it.qtr[LI[lang]])}</span>${passageHtml(textOf(it), qz.type === 'listen-read' && !qz.answered)}`;
       }
+      if (qz.type === 'ime') {
+        // As on a phone: the meaning (and the sound) only
+        return `<span class="q-label">${esc(qz.imeStage ? T.qImePick : T.qIme)}</span>
+          <span class="q-mean">${esc(meanOf(it))}</span>${qz.imeStage ? `<span class="q-py">${esc(qz.typedText)}</span>` : ''}
+          <button type="button" class="speak" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
+      }
       if (qz.type === 'type') {
         // The pinyin is the answer, so it is not shown
         return `<span class="q-label">${esc(T.qType)}</span>
           <span class="q-zh" lang="zh-CN">${esc(it.zh)}</span>
           <span class="q-sub">${esc(meanOf(it))}</span>
           <button type="button" class="speak" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
+      }
+      if (qz.type === 'tone-word') {
+        return `<span class="q-label">${esc(T.qToneWord)}</span>
+          <span class="q-zh" lang="zh-CN">${esc(it.zh)}</span>
+          <button type="button" class="speak big" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
       }
       if (qz.type === 'tone-listen' || qz.type === 'sound-listen') {
         return `<span class="q-label">${esc(qz.type === 'tone-listen' ? T.qTone : T.qSound)}</span>
@@ -946,7 +998,7 @@
       if (!qz.current) return qz.review ? reviewDoneHtml() : doneHtml();
       const it = qz.current;
       const ans = answerText(it, qz.type);
-      const zhOpts = !isPinyin() && qz.type !== 'meaning';
+      const zhOpts = !isPinyin() && qz.type !== 'meaning' && qz.type !== 'tone-word';
       const head = qz.review
         ? `<div class="progress"><span class="meter"><span class="meter-fill" style="width:${Math.round((qz.review.i / qz.review.list.length) * 100)}%"></span></span><span>${esc(T.reviewOf(qz.review.i + 1, qz.review.list.length))}</span></div>`
         : progressHtml();
@@ -957,9 +1009,9 @@
         return `<button type="button" class="${cls}" data-opt="${i}" ${qz.answered ? 'disabled' : ''} ${zhOpts ? 'lang="zh-CN"' : ''}><span class="num">${i + 1}</span>${esc(o)}</button>`;
       }).join('');
       let fb = '';
-      if (qz.type === 'type') {
+      if (qz.type === 'type' || qz.type === 'ime') {
         fb = !qz.answered ? '<div class="feedback" role="status"></div>'
-          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)} ${esc(it.py)}</div>`;
+          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)} ${qz.type === 'ime' ? `<span class="zh" lang="zh-CN">${esc(it.zh)}</span> ` : ''}${esc(it.py)}</div>`;
       } else if (qz.type === 'order') {
         fb = !qz.answered ? '<div class="feedback" role="status"></div>'
           : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)}${qz.ok ? '' : ` <span class="zh" lang="zh-CN">${esc(isCloze() ? full(it) : it.zh)}</span>`}</div>`;
@@ -972,7 +1024,7 @@
       }
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
-        ${qz.type === 'type' ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${(kind === 'talk' && qz.type !== 'meaning') || kind === 'reading' ? ' lines' : ''}${kind === 'reading' ? ' read-opts' : ''}">${opts}</div>`}
+        ${qz.type === 'type' || (qz.type === 'ime' && !qz.imeStage) ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${(kind === 'talk' && qz.type !== 'meaning') || kind === 'reading' ? ' lines' : ''}${kind === 'reading' ? ' read-opts' : ''}">${opts}</div>`}
         <div class="answer-sheet${qz.answered ? ' up' : ''}">
         ${fb}
         ${afterHtml(it)}
@@ -1070,6 +1122,15 @@
         const t = sec[L] || sec.en;
         const para = t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
         const pats = sec.pats.map(n => {
+          if (kind === 'talk') {
+            // An exchange: A's line, then B's reply, each with pinyin (when on) and meaning
+            const r = D.talk[n - 1], k = LI[L];
+            const line = (who, zh, py, tr) => `<span class="gx-line"><span class="who${who === 'B' ? ' b' : ''}">${who}</span><span>
+              <span class="gx-zh" lang="zh-CN">${esc(zh)}</span>${prefs.pinyin && py ? `<span class="gx-py">${esc(py)}</span>` : ''}
+              <span class="gx-mean">${esc(tr)}</span></span></span>`;
+            return `<button type="button" class="gx" data-say="${esc(r[1] + ' ' + r[2])}" aria-label="${esc(T.play)} ${esc(r[1])} ${esc(r[2])}">
+              ${line('A', r[1], r[11], r[3 + 2 * k])}${line('B', r[2], r[12], r[4 + 2 * k])}</button>`;
+          }
           const r = D.grammar[n - 1];
           const full = r[1].replace('＿', r[2]);
           const shown = esc(r[1]).replace('＿', `<b>${esc(r[2])}</b>`);
@@ -1258,9 +1319,9 @@
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
     script.src = `../${m[1]}/data.js?v=2026-11-05.5`;
-    if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1]))) {
+    if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-grammar.js?v=2026-11-08.1`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-08.1`;
       ls.onload = () => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } };
       document.head.appendChild(ls);
     }
