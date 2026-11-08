@@ -363,7 +363,7 @@
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
     // Cache versions of the Spanish and Korean sentence data (bump with the data)
-    const SENT_V = { 'es-a1': '2026-11-08.2' };
+    const SENT_V = { 'es-a1': '2026-11-08.2', 'ko-topik1': '2026-11-08.2' };
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
