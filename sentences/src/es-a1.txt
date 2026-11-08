@@ -1,0 +1,81 @@
+# Spanish A1 (CEFR), written for this repo. Spain's Spanish (es-ES) is the base; Latin American usage is noted
+# in the lessons. [brackets] mark the key phrase in Spanish.
+# Grammar and example lines: part|Spanish|English|French|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+@cols es en fr zh-Hans ja ko
+@taught es
+@title grammar.1|Basic sentences: ser, estar, tener|Les bases : ser, estar, tener|基础句型：ser、estar、tener|基本の文：ser・estar・tener|기본 문장: ser, estar, tener
+@title talk.1|Greetings, cafés, shops and directions|Salutations, cafés, magasins et chemin|问候、咖啡馆、购物和问路|あいさつ・カフェ・買い物・道案内|인사, 카페, 쇼핑, 길 찾기
+# @goal part|example in Spanish|why x5|can x5
+@goal grammar.1|Estoy cansado, pero soy feliz.|Spanish has two verbs for "to be": ser for what something is, estar for where it is and how it feels right now. “{ex}” These 40 sentences build almost everything you say on day one.|L'espagnol a deux verbes « être » : ser pour ce qu'une chose est, estar pour où elle se trouve et comment elle va en ce moment. « {ex} » Ces 40 phrases construisent presque tout ce qu'on dit le premier jour.|西班牙语有两个“是”：ser 说事物是什么，estar 说在哪儿、此刻状态如何。“{ex}” 这40个句子几乎涵盖了第一天要说的所有话。|スペイン語には「〜だ・いる」が二つあります。ser は「何であるか」、estar は「どこにいるか・今どんな状態か」。「{ex}」 この40文で、初日に話すことのほとんどが言えます。|스페인어에는 "~이다/있다"가 둘이에요. ser는 무엇인지, estar는 어디 있는지와 지금 어떤 상태인지를 말해요. “{ex}” 이 40문장으로 첫날 하는 말 대부분을 만들 수 있어요.|Say who you are, where things are and how you feel, what you have and like, and ask simple questions.|Dire qui vous êtes, où sont les choses et comment vous allez, ce que vous avez et aimez, et poser des questions simples.|说出自己是谁、东西在哪儿、心情如何、有什么和喜欢什么，并提简单的问题。|自分がだれか、物がどこにあるか、今の気分、持っているものや好きなものを言い、簡単な質問ができます。|내가 누구인지, 물건이 어디 있는지, 지금 기분이 어떤지, 가진 것과 좋아하는 것을 말하고 간단한 질문을 할 수 있어요.
+@goal talk.1|¿Puedo pagar con tarjeta?|Most of your first days in a Spanish-speaking place are short exchanges: hello, a coffee, a price, the way. “{ex}”|Vos premiers jours dans un pays hispanophone, ce sont surtout de courts échanges : bonjour, un café, un prix, le chemin. « {ex} »|在西班牙语国家的头几天，大多是简短的对话：打招呼、点咖啡、问价格、问路。“{ex}”|スペイン語圏での最初の数日は、短いやりとりばかりです。あいさつ、コーヒー、値段、道。「{ex}」|스페인어권에서 보내는 첫 며칠은 대부분 짧은 대화예요. 인사, 커피, 가격, 길. “{ex}”|Understand and answer common lines when you greet people, order at a café, shop, ask the way, talk about the time and weather, and make plans.|Comprendre et répondre à des phrases courantes pour saluer, commander au café, faire des achats, demander son chemin, parler de l'heure et du temps, et fixer un rendez-vous.|在打招呼、在咖啡馆点单、购物、问路、谈时间和天气、约时间时，能听懂并回答常用的话。|あいさつ、カフェでの注文、買い物、道をたずねる、時間や天気の話、約束をするときに、よく使う言葉を聞き取って答えられます。|인사할 때, 카페에서 주문할 때, 쇼핑할 때, 길을 물을 때, 시간과 날씨 이야기, 약속을 정할 때 자주 쓰는 말을 알아듣고 대답할 수 있어요.
+grammar.1|[Soy] estudiante.|I'm a student.|Je suis étudiant.|我是学生。|学生です。|저는 학생이에요.
+grammar.1|¿[Eres] de Madrid?|Are you from Madrid?|Tu es de Madrid ?|你是马德里人吗？|マドリード出身ですか。|마드리드 출신이에요?
+grammar.1|Mi madre [es] médica.|My mother is a doctor.|Ma mère est médecin.|我妈妈是医生。|母は医者です。|우리 엄마는 의사예요.
+grammar.1|[Estoy] cansado.|I'm tired.|Je suis fatigué.|我累了。|疲れています。|피곤해요.
+grammar.1|¿Dónde [está] el baño?|Where's the toilet?|Où sont les toilettes ?|洗手间在哪儿？|トイレはどこですか。|화장실이 어디예요?
+grammar.1|Madrid [está] en España.|Madrid is in Spain.|Madrid est en Espagne.|马德里在西班牙。|マドリードはスペインにあります。|마드리드는 스페인에 있어요.
+grammar.1|[Estamos] en casa.|We're at home.|Nous sommes à la maison.|我们在家。|私たちは家にいます。|우리는 집에 있어요.
+grammar.1|[Tengo] un perro.|I have a dog.|J'ai un chien.|我有一只狗。|犬を飼っています。|저는 개가 한 마리 있어요.
+grammar.1|[Tengo] veinte años.|I'm twenty.|J'ai vingt ans.|我二十岁。|二十歳です。|저는 스무 살이에요.
+grammar.1|¿[Tienes] hambre?|Are you hungry?|Tu as faim ?|你饿吗？|お腹すいた？|배고파요?
+grammar.1|[Hay] un café cerca.|There's a café nearby.|Il y a un café près d'ici.|附近有一家咖啡馆。|近くにカフェがあります。|근처에 카페가 있어요.
+grammar.1|¿[Hay] leche?|Is there any milk?|Il y a du lait ?|有牛奶吗？|牛乳はありますか。|우유 있어요?
+grammar.1|[Me gusta] el chocolate.|I like chocolate.|J'aime le chocolat.|我喜欢巧克力。|チョコレートが好きです。|저는 초콜릿을 좋아해요.
+grammar.1|[Me gustan] los perros.|I like dogs.|J'aime les chiens.|我喜欢狗。|犬が好きです。|저는 개를 좋아해요.
+grammar.1|¿[Te gusta] bailar?|Do you like dancing?|Tu aimes danser ?|你喜欢跳舞吗？|ダンスは好き？|춤추는 거 좋아해요?
+grammar.1|[No] hablo alemán.|I don't speak German.|Je ne parle pas allemand.|我不会说德语。|ドイツ語は話せません。|저는 독일어를 못해요.
+grammar.1|[Hablo] un poco de español.|I speak a little Spanish.|Je parle un peu espagnol.|我会说一点儿西班牙语。|スペイン語を少し話します。|스페인어를 조금 해요.
+grammar.1|¿[Vives] aquí?|Do you live here?|Tu habites ici ?|你住在这儿吗？|ここに住んでいますか。|여기 살아요?
+grammar.1|[Vivimos] en un piso pequeño.|We live in a small flat.|Nous habitons dans un petit appartement.|我们住在一套小公寓里。|私たちは小さなマンションに住んでいます。|우리는 작은 아파트에 살아요.
+grammar.1|[Trabajo] en un hotel.|I work in a hotel.|Je travaille dans un hôtel.|我在一家酒店工作。|ホテルで働いています。|저는 호텔에서 일해요.
+grammar.1|¿A qué hora [comes]?|What time do you have lunch?|À quelle heure tu déjeunes ?|你几点吃午饭？|何時にお昼を食べますか。|몇 시에 점심 먹어요?
+grammar.1|Mis padres [beben] café.|My parents drink coffee.|Mes parents boivent du café.|我父母喝咖啡。|両親はコーヒーを飲みます。|우리 부모님은 커피를 드세요.
+grammar.1|[Escribo] un correo.|I'm writing an email.|J'écris un e-mail.|我在写邮件。|メールを書いています。|이메일을 쓰고 있어요.
+grammar.1|[El] libro es nuevo.|The book is new.|Le livre est neuf.|这本书是新的。|その本は新しいです。|그 책은 새 거예요.
+grammar.1|[La] casa es grande.|The house is big.|La maison est grande.|房子很大。|その家は大きいです。|그 집은 커요.
+grammar.1|Quiero [un] café, por favor.|I'd like a coffee, please.|Je voudrais un café, s'il vous plaît.|请给我一杯咖啡。|コーヒーを一つください。|커피 한 잔 주세요.
+grammar.1|Tengo [una] pregunta.|I have a question.|J'ai une question.|我有一个问题。|質問があります。|질문이 하나 있어요.
+grammar.1|[Los] niños están en el parque.|The children are in the park.|Les enfants sont au parc.|孩子们在公园里。|子どもたちは公園にいます。|아이들은 공원에 있어요.
+grammar.1|Las manzanas son [rojas].|The apples are red.|Les pommes sont rouges.|苹果是红色的。|りんごは赤いです。|사과는 빨개요.
+grammar.1|Es un coche [blanco].|It's a white car.|C'est une voiture blanche.|这是一辆白色的车。|白い車です。|하얀 차예요.
+grammar.1|¿Cómo [te llamas]?|What's your name?|Comment tu t'appelles ?|你叫什么名字？|お名前は？|이름이 뭐예요?
+grammar.1|[Me llamo] Lucía.|My name is Lucía.|Je m'appelle Lucía.|我叫露西亚。|ルシアです。|제 이름은 루시아예요.
+grammar.1|¿[Dónde] vives?|Where do you live?|Où habites-tu ?|你住在哪儿？|どこに住んでいますか。|어디 살아요?
+grammar.1|¿[Qué] quieres?|What do you want?|Qu'est-ce que tu veux ?|你想要什么？|何が欲しいですか。|뭘 원해요?
+grammar.1|¿[Cuánto] cuesta?|How much is it?|Combien ça coûte ?|多少钱？|いくらですか。|얼마예요?
+grammar.1|¿[Cuántos] años tienes?|How old are you?|Quel âge as-tu ?|你多大了？|何歳ですか。|몇 살이에요?
+grammar.1|¿[Quién] es ella?|Who is she?|Qui est-elle ?|她是谁？|彼女はだれですか。|그녀는 누구예요?
+grammar.1|Esta es [mi] amiga Ana.|This is my friend Ana.|Voici mon amie Ana.|这是我的朋友安娜。|こちらは友だちのアナです。|이쪽은 제 친구 아나예요.
+grammar.1|¿Es [tu] bolso?|Is this your bag?|C'est ton sac ?|这是你的包吗？|これはあなたのかばん？|이거 당신 가방이에요?
+grammar.1|[Nuestro] profesor es muy simpático.|Our teacher is very nice.|Notre professeur est très sympa.|我们的老师很亲切。|私たちの先生はとても感じがいいです。|우리 선생님은 아주 친절해요.
+talk.1|¡Hola! ¿Qué tal?|Hi! How's it going?|Salut ! Ça va ?|嗨！你好吗？|やあ！元気？|안녕! 잘 지내?|[Muy bien], ¿y tú?|Very well, and you?|Très bien, et toi ?|很好，你呢？|すごく元気。あなたは？|아주 잘 지내, 너는?
+talk.1|Buenos días.|Good morning.|Bonjour.|早上好。|おはようございます。|좋은 아침이에요.|[Buenos días], ¿cómo está usted?|Good morning, how are you?|Bonjour, comment allez-vous ?|早上好，您好吗？|おはようございます。お元気ですか。|좋은 아침이에요, 잘 지내세요?
+talk.1|¿Cómo te llamas?|What's your name?|Comment tu t'appelles ?|你叫什么名字？|名前は？|이름이 뭐야?|[Me llamo] Pablo.|My name is Pablo.|Je m'appelle Pablo.|我叫巴勃罗。|パブロです。|파블로야.
+talk.1|Encantada.|Nice to meet you.|Enchantée.|很高兴认识你。|はじめまして。|만나서 반가워요.|[Igualmente].|Likewise.|Moi de même.|我也很高兴认识你。|こちらこそ。|저도요.
+talk.1|¿De dónde eres?|Where are you from?|Tu viens d'où ?|你是哪国人？|出身はどこ？|어디 출신이야?|[Soy de] Canadá.|I'm from Canada.|Je viens du Canada.|我是加拿大人。|カナダだよ。|캐나다야.
+talk.1|¿Hablas inglés?|Do you speak English?|Tu parles anglais ?|你会说英语吗？|英語は話せる？|영어 할 줄 알아?|Sí, [un poco].|Yes, a little.|Oui, un peu.|会，一点儿。|うん、少しね。|응, 조금.
+talk.1|Gracias.|Thank you.|Merci.|谢谢。|ありがとう。|고마워요.|[De nada].|You're welcome.|De rien.|不客气。|どういたしまして。|천만에요.
+talk.1|Perdón.|Sorry.|Pardon.|对不起。|すみません。|죄송해요.|[No pasa nada].|It's fine.|Ce n'est rien.|没关系。|大丈夫ですよ。|괜찮아요.
+talk.1|¿Qué vas a tomar?|What will you have?|Qu'est-ce que tu prends ?|你要喝点儿什么？|何にする？|뭐 마실래?|[Un café con leche], por favor.|A white coffee, please.|Un café au lait, s'il te plaît.|请来一杯拿铁。|カフェオレをお願い。|카페라테 주세요.
+talk.1|¿Algo más?|Anything else?|Autre chose ?|还要别的吗？|ほかに何か？|더 필요한 거 있으세요?|[No, nada más], gracias.|No, nothing else, thanks.|Non, ce sera tout, merci.|不用了，谢谢。|いいえ、以上です。ありがとう。|아니요, 됐어요. 감사합니다.
+talk.1|La cuenta, por favor.|The bill, please.|L'addition, s'il vous plaît.|请结账。|お会計をお願いします。|계산서 주세요.|[Son] doce euros.|That's twelve euros.|Ça fait douze euros.|一共十二欧元。|12ユーロです。|12유로입니다.
+talk.1|¿Puedo pagar con tarjeta?|Can I pay by card?|Je peux payer par carte ?|可以刷卡吗？|カードで払えますか。|카드로 계산해도 돼요?|[Sí, claro].|Yes, of course.|Oui, bien sûr.|当然可以。|はい、もちろん。|네, 물론이죠.
+talk.1|¿Cuánto cuesta esta camiseta?|How much is this T-shirt?|Combien coûte ce t-shirt ?|这件T恤多少钱？|このTシャツはいくらですか。|이 티셔츠 얼마예요?|[Cuesta] quince euros.|It's fifteen euros.|Il coûte quinze euros.|十五欧元。|15ユーロです。|15유로예요.
+talk.1|¿Tiene una talla más grande?|Do you have a bigger size?|Vous avez une taille au-dessus ?|有大一号的吗？|もう少し大きいサイズはありますか。|더 큰 사이즈 있어요?|[Sí, aquí tiene].|Yes, here you are.|Oui, voilà.|有，给您。|はい、どうぞ。|네, 여기 있어요.
+talk.1|Perdone, ¿dónde está la estación?|Excuse me, where's the station?|Excusez-moi, où est la gare ?|请问，车站在哪儿？|すみません、駅はどこですか。|실례지만, 역이 어디예요?|[Todo recto] y a la derecha.|Straight on and then right.|Tout droit, puis à droite.|一直走，然后右转。|まっすぐ行って右です。|쭉 가서 오른쪽이에요.
+talk.1|¿Está lejos?|Is it far?|C'est loin ?|远吗？|遠いですか。|멀어요?|[No, está cerca].|No, it's close.|Non, c'est tout près.|不远，很近。|いいえ、近いですよ。|아니요, 가까워요.
+talk.1|¿Hay un banco por aquí?|Is there a bank around here?|Il y a une banque par ici ?|这附近有银行吗？|この辺に銀行はありますか。|이 근처에 은행 있어요?|[Sí, hay uno] en la plaza.|Yes, there's one on the square.|Oui, il y en a une sur la place.|有，广场上有一家。|はい、広場に一つあります。|네, 광장에 하나 있어요.
+talk.1|¿Qué hora es?|What time is it?|Quelle heure est-il ?|几点了？|何時ですか。|몇 시예요?|[Son las] tres.|It's three o'clock.|Il est trois heures.|三点了。|3時です。|3시예요.
+talk.1|¿Qué día es hoy?|What day is it today?|On est quel jour ?|今天星期几？|今日は何曜日ですか。|오늘 무슨 요일이에요?|[Hoy es] lunes.|It's Monday.|Aujourd'hui, c'est lundi.|今天星期一。|月曜日です。|오늘은 월요일이에요.
+talk.1|¿Quedamos mañana?|Shall we meet tomorrow?|On se voit demain ?|我们明天见面吧？|明日会おうか。|내일 만날까?|[Vale], ¿a qué hora?|OK, what time?|D'accord, à quelle heure ?|好啊，几点？|いいよ、何時に？|좋아, 몇 시에?
+talk.1|¿A las seis te va bien?|Does six suit you?|Six heures, ça te va ?|六点可以吗？|6時でいい？|6시 괜찮아?|[Perfecto], hasta mañana.|Perfect, see you tomorrow.|Parfait, à demain.|太好了，明天见。|ばっちり、また明日。|좋아, 내일 봐.
+talk.1|¿Qué tiempo hace?|What's the weather like?|Quel temps fait-il ?|天气怎么样？|天気はどう？|날씨 어때?|[Hace sol] y calor.|It's sunny and hot.|Il fait beau et chaud.|出太阳了，很热。|晴れていて暑いよ。|해가 나고 더워.
+talk.1|¿Está lloviendo?|Is it raining?|Il pleut ?|在下雨吗？|雨降ってる？|비 와?|Sí, [llévate] un paraguas.|Yes, take an umbrella.|Oui, prends un parapluie.|是的，带把伞吧。|うん、傘を持って行って。|응, 우산 가져가.
+talk.1|¿Tienes hermanos?|Do you have any brothers or sisters?|Tu as des frères et sœurs ?|你有兄弟姐妹吗？|兄弟はいる？|형제 있어?|Sí, [tengo] una hermana.|Yes, I have a sister.|Oui, j'ai une sœur.|有，我有一个妹妹。|うん、妹が一人いる。|응, 여동생이 하나 있어.
+talk.1|¿A qué te dedicas?|What do you do?|Tu fais quoi dans la vie ?|你是做什么工作的？|お仕事は何ですか。|무슨 일 해요?|[Soy] profesora.|I'm a teacher.|Je suis prof.|我是老师。|教師です。|선생님이에요.
+talk.1|¿Qué haces los fines de semana?|What do you do at weekends?|Que fais-tu le week-end ?|你周末做什么？|週末は何をしていますか。|주말에 뭐 해요?|[Voy al] cine.|I go to the cinema.|Je vais au cinéma.|我去看电影。|映画に行きます。|영화 보러 가요.
+talk.1|¿Te gusta el fútbol?|Do you like football?|Tu aimes le foot ?|你喜欢足球吗？|サッカーは好き？|축구 좋아해?|[No mucho], prefiero el tenis.|Not much, I prefer tennis.|Pas trop, je préfère le tennis.|不太喜欢，我更喜欢网球。|あまり。テニスのほうが好き。|별로, 테니스가 더 좋아.
+talk.1|¿Me ayudas, por favor?|Can you help me, please?|Tu peux m'aider, s'il te plaît ?|你能帮我一下吗？|手伝ってくれる？|좀 도와줄래?|[Claro], ¿qué necesitas?|Of course, what do you need?|Bien sûr, de quoi as-tu besoin ?|当然，你需要什么？|もちろん、何が必要？|물론이지, 뭐가 필요해?
+talk.1|Adiós, hasta luego.|Bye, see you later.|Au revoir, à plus tard.|再见，回头见。|じゃあ、またね。|잘 가, 이따 봐.|[Hasta luego], que vaya bien.|See you, take care.|À plus, bonne journée.|回头见，一切顺利。|またね、元気でね。|이따 봐, 잘 지내.
+talk.1|No entiendo. ¿Puedes hablar más despacio?|I don't understand. Can you speak more slowly?|Je ne comprends pas. Tu peux parler plus lentement ?|我听不懂。你能说慢一点儿吗？|わかりません。もう少しゆっくり話してくれる？|못 알아들었어요. 좀 천천히 말해 줄래요?|[Claro], perdona.|Of course, sorry.|Bien sûr, pardon.|当然，不好意思。|もちろん、ごめんね。|물론이죠, 미안해요.

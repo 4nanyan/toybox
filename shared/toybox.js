@@ -337,6 +337,7 @@
   // BEGIN SENT_PARTS (written by sentences/tools/build.py from the @title and @goal lines; do not edit by hand)
   const SENT_PARTS = {
     'c2': {"titles":{"grammar":[{"en":"Inversion and emphasis","fr":"Inversion et mise en relief","zh-Hans":"倒装与强调","ja":"倒置と強調","ko":"도치와 강조"},{"en":"Subjunctive, conditionals and nuance","fr":"Subjonctif, conditions et nuances","zh-Hans":"虚拟、条件与语气","ja":"仮定法・条件・ニュアンス","ko":"가정법, 조건, 뉘앙스"}],"examples":[{"en":"Precise words in context","fr":"Le mot juste en contexte","zh-Hans":"语境中的精准用词","ja":"文脈で覚える的確な語彙","ko":"문맥 속 정확한 어휘"}],"talk":[{"en":"Debate, persuasion and diplomacy","fr":"Débat, persuasion et diplomatie","zh-Hans":"辩论、说服与外交辞令","ja":"議論・説得・駆け引き","ko":"토론, 설득, 외교적 화법"},{"en":"Irony, understatement and banter","fr":"Ironie, litote et taquineries","zh-Hans":"反讽、含蓄与调侃","ja":"皮肉・控えめ表現・軽口","ko":"반어, 절제된 표현, 농담"}],"reading":[{"en":"Ideas, cities and work","fr":"Idées, villes et travail","zh-Hans":"思想、城市与工作","ja":"考え方・都市・働き方","ko":"생각, 도시, 일"}]},"goals":{"grammar":[{"ex":{"en":"Never have I seen such a mess.","fr":"Jamais je n'ai vu un tel désordre."},"why":{"en":"To add weight, native speakers turn the sentence around: “{ex}” Miss it, and you miss what they are stressing.","fr":"Pour donner du poids, les natifs retournent la phrase : « {ex} » Sans ça, on passe à côté de ce qu'ils soulignent.","zh-Hans":"母语者想加重语气时，会把句子倒过来说：“{ex}” 看不出这一点，就会错过对方真正想强调的东西。","ja":"ネイティブは文に重みを持たせたいとき、語順をひっくり返します。「{ex}」 これに気づかないと、相手が強調したいことを聞き逃してしまいます。","ko":"원어민은 힘을 주고 싶을 때 문장을 뒤집어 말해요. “{ex}” 이걸 모르면 상대가 힘줘 말한 부분을 놓쳐요."},"can":{"en":"Catch the emphasis in speeches, news and novels, and give your own sentences real punch.","fr":"Repérer l'insistance dans un discours, un article ou un roman, et donner du relief à vos propres phrases.","zh-Hans":"在演讲、新闻和小说里一下子听出重点，也能让自己的话更有分量。","ja":"スピーチやニュース、小説で強調されている所をすぐにつかみ、自分の文にも力を込められます。","ko":"연설, 뉴스, 소설에서 강조점을 바로 잡아내고, 내 문장에도 힘을 실을 수 있어요."}},{"ex":{"en":"Had I known, I would have come earlier.","fr":"Si j'avais su, je serais venu plus tôt."},"why":{"en":"Regret, tact, a polite but firm no: at this level, how you say it matters as much as what you say. “{ex}”","fr":"Regret, tact, refus poli mais ferme : à ce niveau, la manière compte autant que le fond. « {ex} »","zh-Hans":"遗憾、委婉、礼貌而坚定地拒绝——到了这个水平，怎么说和说什么同样重要。“{ex}”","ja":"後悔、気づかい、丁寧だけどはっきりした断り。このレベルでは、何を言うかと同じくらい、どう言うかが大切です。「{ex}」","ko":"아쉬움, 배려, 정중하지만 단호한 거절. 이 수준에선 무엇을 말하느냐만큼 어떻게 말하느냐가 중요해요. “{ex}”"},"can":{"en":"Talk about what might have been, make requests that are polite but firm, and weigh up a decision with nuance.","fr":"Parler de ce qui aurait pu être, faire des demandes polies mais fermes, et peser une décision avec nuance.","zh-Hans":"能谈论“本可以怎样”，提出礼貌又坚定的要求，并有分寸地权衡一个决定。","ja":"「もし〜だったら」を語り、丁寧だけど押しの強いお願いをし、物事を細やかなニュアンスで比べられます。","ko":"'그랬더라면'을 말하고, 정중하지만 단호하게 부탁하고, 결정을 섬세하게 저울질할 수 있어요."}}],"examples":[{"ex":{"en":"Smartphones have become ubiquitous in daily life.","fr":"Les smartphones sont devenus omniprésents dans la vie quotidienne."},"why":{"en":"At this level the difference is the precise word: “{ex}” One exact word says more than three vague ones.","fr":"À ce niveau, tout se joue sur le mot juste : « {ex} » Un mot précis en dit plus que trois mots vagues.","zh-Hans":"到了这个水平，差别就在于用词是否精准：“{ex}” 一个准确的词胜过三个模糊的词。","ja":"このレベルで差がつくのは、言葉の正確さです。「{ex}」 的確な一語は、あいまいな三語よりも多くを語ります。","ko":"이 수준에서 차이를 만드는 건 딱 맞는 단어예요. “{ex}” 정확한 한 단어가 막연한 세 단어보다 많은 걸 말해요."},"can":{"en":"Read opinion pieces and reports without stumbling, and say exactly what you mean in a single word.","fr":"Lire éditoriaux et rapports sans buter sur les mots, et dire exactement ce que vous pensez, en un seul mot.","zh-Hans":"读评论文章和报告不再卡壳，也能用一个词准确说出你的意思。","ja":"論説やレポートをつまずかずに読み、言いたいことを一語でぴたりと言えます。","ko":"칼럼이나 보고서를 막힘없이 읽고, 하고 싶은 말을 단어 하나로 정확하게 할 수 있어요."}}],"talk":[{"ex":{"en":"With all due respect, we haven't looked at every option.","fr":"Sauf votre respect, nous n'avons pas examiné toutes les options."},"why":{"en":"In meetings and negotiations, being right isn't enough: you have to disagree without making enemies. “{ex}”","fr":"En réunion ou en négociation, avoir raison ne suffit pas : il faut savoir contredire sans se faire d'ennemis. « {ex} »","zh-Hans":"在会议和谈判中，光有道理还不够，还要会在不得罪人的情况下表达反对。“{ex}”","ja":"会議や交渉では、正しいだけでは足りません。角を立てずに反対する力が必要です。「{ex}」","ko":"회의나 협상에선 옳은 말만으론 부족해요. 적을 만들지 않고 반대할 줄 알아야 하죠. “{ex}”"},"can":{"en":"Push back in a meeting, concede a point gracefully and steer a discussion towards a decision.","fr":"Contredire en réunion, concéder un point avec élégance et mener la discussion vers une décision.","zh-Hans":"能在会上提出异议，体面地让步，并把讨论引向结论。","ja":"会議で反論し、上手に譲歩し、話し合いを結論へと導けます。","ko":"회의에서 반론을 펴고, 품위 있게 한발 물러서고, 논의를 결론으로 이끌 수 있어요."}},{"ex":{"en":"That's putting it mildly.","fr":"C'est un euphémisme."},"why":{"en":"Native speakers often mean more than they say, or the opposite. Take “{ex}” literally, and you miss the joke.","fr":"Les natifs disent souvent plus, ou l'inverse, de ce qu'ils pensent. Prendre « {ex} » au pied de la lettre, c'est rater la blague.","zh-Hans":"母语者常常话里有话，甚至正话反说。把“{ex}”当真，就会错过笑点。","ja":"ネイティブは言葉以上のこと、時には逆のことを言います。「{ex}」を文字どおりに受け取ると、冗談を聞き逃します。","ko":"원어민은 말보다 더 많은 뜻, 때로는 정반대 뜻을 담아 말해요. “{ex}”를 곧이곧대로 들으면 농담을 놓쳐요."},"can":{"en":"Get the jokes in films and at the dinner table, and answer with the same light touch.","fr":"Comprendre l'humour des films et des dîners entre amis, et répondre avec la même légèreté.","zh-Hans":"看电影、聚餐时能听懂玩笑，也能用同样轻松的语气接话。","ja":"映画や食事の席での冗談がわかり、同じ軽いノリで返せます。","ko":"영화나 식사 자리의 농담을 알아듣고, 같은 가벼운 말투로 받아칠 수 있어요."}}],"reading":[{"ex":{"en":"","fr":""},"why":{"en":"Real texts don't spell everything out: the point often hides in a single turn of phrase. These six short texts train you to read between the lines.","fr":"Un vrai texte ne dit pas tout : l'essentiel se cache souvent dans une seule tournure. Ces six textes courts vous apprennent à lire entre les lignes.","zh-Hans":"真正的文章不会把话说透，重点常常藏在一个说法里。这六篇短文帮你练习读出字里行间的意思。","ja":"本物の文章はすべてを説明してくれません。要点は一つの言い回しに隠れていることも多いのです。この6つの短い文章で、行間を読む力をつけます。","ko":"진짜 글은 모든 걸 친절하게 설명하지 않아요. 핵심은 표현 하나에 숨어 있곤 하죠. 이 짧은 글 여섯 편으로 행간을 읽는 힘을 길러요."},"can":{"en":"Read an opinion piece and say what the writer really thinks, and follow it when it is read aloud.","fr":"Lire une tribune et dire ce que l'auteur pense vraiment, et la suivre quand on vous la lit à voix haute.","zh-Hans":"读一篇评论文章，能说出作者真正的观点；别人朗读时也能跟上。","ja":"論説文を読んで筆者の本音を言い当て、読み上げられても内容についていけます。","ko":"칼럼을 읽고 글쓴이의 진짜 생각을 짚어 내고, 소리 내어 읽어 줘도 따라갈 수 있어요."}}]}},
+    'es-a1': {"titles":{"grammar":[{"en":"Basic sentences: ser, estar, tener","fr":"Les bases : ser, estar, tener","zh-Hans":"基础句型：ser、estar、tener","ja":"基本の文：ser・estar・tener","ko":"기본 문장: ser, estar, tener"}],"talk":[{"en":"Greetings, cafés, shops and directions","fr":"Salutations, cafés, magasins et chemin","zh-Hans":"问候、咖啡馆、购物和问路","ja":"あいさつ・カフェ・買い物・道案内","ko":"인사, 카페, 쇼핑, 길 찾기"}]},"goals":{"grammar":[{"ex":{"es":"Estoy cansado, pero soy feliz."},"why":{"en":"Spanish has two verbs for \"to be\": ser for what something is, estar for where it is and how it feels right now. “{ex}” These 40 sentences build almost everything you say on day one.","fr":"L'espagnol a deux verbes « être » : ser pour ce qu'une chose est, estar pour où elle se trouve et comment elle va en ce moment. « {ex} » Ces 40 phrases construisent presque tout ce qu'on dit le premier jour.","zh-Hans":"西班牙语有两个“是”：ser 说事物是什么，estar 说在哪儿、此刻状态如何。“{ex}” 这40个句子几乎涵盖了第一天要说的所有话。","ja":"スペイン語には「〜だ・いる」が二つあります。ser は「何であるか」、estar は「どこにいるか・今どんな状態か」。「{ex}」 この40文で、初日に話すことのほとんどが言えます。","ko":"스페인어에는 \"~이다/있다\"가 둘이에요. ser는 무엇인지, estar는 어디 있는지와 지금 어떤 상태인지를 말해요. “{ex}” 이 40문장으로 첫날 하는 말 대부분을 만들 수 있어요."},"can":{"en":"Say who you are, where things are and how you feel, what you have and like, and ask simple questions.","fr":"Dire qui vous êtes, où sont les choses et comment vous allez, ce que vous avez et aimez, et poser des questions simples.","zh-Hans":"说出自己是谁、东西在哪儿、心情如何、有什么和喜欢什么，并提简单的问题。","ja":"自分がだれか、物がどこにあるか、今の気分、持っているものや好きなものを言い、簡単な質問ができます。","ko":"내가 누구인지, 물건이 어디 있는지, 지금 기분이 어떤지, 가진 것과 좋아하는 것을 말하고 간단한 질문을 할 수 있어요."}}],"talk":[{"ex":{"es":"¿Puedo pagar con tarjeta?"},"why":{"en":"Most of your first days in a Spanish-speaking place are short exchanges: hello, a coffee, a price, the way. “{ex}”","fr":"Vos premiers jours dans un pays hispanophone, ce sont surtout de courts échanges : bonjour, un café, un prix, le chemin. « {ex} »","zh-Hans":"在西班牙语国家的头几天，大多是简短的对话：打招呼、点咖啡、问价格、问路。“{ex}”","ja":"スペイン語圏での最初の数日は、短いやりとりばかりです。あいさつ、コーヒー、値段、道。「{ex}」","ko":"스페인어권에서 보내는 첫 며칠은 대부분 짧은 대화예요. 인사, 커피, 가격, 길. “{ex}”"},"can":{"en":"Understand and answer common lines when you greet people, order at a café, shop, ask the way, talk about the time and weather, and make plans.","fr":"Comprendre et répondre à des phrases courantes pour saluer, commander au café, faire des achats, demander son chemin, parler de l'heure et du temps, et fixer un rendez-vous.","zh-Hans":"在打招呼、在咖啡馆点单、购物、问路、谈时间和天气、约时间时，能听懂并回答常用的话。","ja":"あいさつ、カフェでの注文、買い物、道をたずねる、時間や天気の話、約束をするときに、よく使う言葉を聞き取って答えられます。","ko":"인사할 때, 카페에서 주문할 때, 쇼핑할 때, 길을 물을 때, 시간과 날씨 이야기, 약속을 정할 때 자주 쓰는 말을 알아듣고 대답할 수 있어요."}}]}},
   };
   // END SENT_PARTS
   // Why each Chinese part is worth learning and what you can do after it (chinese/data/src/part-goals.txt)
@@ -368,7 +369,7 @@
   }
 
   // Language of each course glyph, so serif fonts are matched per script
-  const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr' };
+  const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr', spanish: 'es' };
 
   const COURSES = [
     {
@@ -736,6 +737,61 @@
           soon: ['emails', 'meetings', 'calls'],
           name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
           desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+        }
+      ]
+    },
+    {
+      id: 'spanish',
+      noArcade: true, // the arcade plays words and characters; Spanish has none there yet
+      glyph: 'Ññ',
+      glyphClass: 'glyph-latin',
+      color: '#c2410c',
+      name: { en: 'Spanish', fr: 'Espagnol', 'zh-Hans': '西班牙语', ja: 'スペイン語', ko: '스페인어' },
+      goal: { en: 'From your first hola to talking with ease', fr: 'Du premier hola à la conversation facile', 'zh-Hans': '从第一声 hola，到自如地交谈', ja: '最初の hola から、気軽な会話まで', ko: '첫 hola부터 편안한 대화까지' },
+      // Spain's Spanish (es-ES) is the base; Latin American words and usage are noted in the lessons
+      steps: [
+        {
+          id: 'es-sounds',
+          soon: ['alphabet', 'sounds', 'spelling'],
+          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자' },
+          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기' }
+        },
+        {
+          id: 'es-a1', href: 'spanish/a1/',
+          soon: ['words', 'examples', 'reading'],
+          parts: makeParts('sentences/', 'es-a1', { grammar: [40], talk: [30] }, SENT_PARTS['es-a1'].titles, SENT_PARTS['es-a1'].goals),
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+        },
+        {
+          id: 'es-a2',
+          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 과거, 계획, 교통, 건강' }
+        },
+        {
+          id: 'es-b1',
+          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+        },
+        {
+          id: 'es-b2',
+          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 말' }
+        },
+        {
+          id: 'es-c1',
+          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적인 주제, 긴 글' }
+        },
+        {
+          id: 'es-c2',
+          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
         }
       ]
     }
@@ -1350,7 +1406,7 @@
             <span class="meter"><span class="meter-fill" style="width:${overallPct(course)}%"></span></span>
             <span>${T.overall(overallPct(course))}</span>
           </div>
-          <a class="arcade-mini" href="${root}arcade/#${course.id}"><span>${T.arcadeCourse}</span>${ICON_ARROW}</a>
+          ${course.noArcade ? '' : `<a class="arcade-mini" href="${root}arcade/#${course.id}"><span>${T.arcadeCourse}</span>${ICON_ARROW}</a>`}
         </section>
         ${reviewBanner(course, false)}${reviewDist(course)}
         ${next ? featureCard(course, next, nextLabel) : ''}
