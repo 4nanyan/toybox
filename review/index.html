@@ -244,7 +244,7 @@
     .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-08.1">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-08.2">
   <script src="../shared/study.js?v=2026-11-05.15" defer></script>
 </head>
 <body>
@@ -362,6 +362,8 @@
     };
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
+    // Cache versions of the Spanish and Korean sentence data (bump with the data)
+    const SENT_V = {};
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
@@ -420,9 +422,9 @@
       {
         // Sentence app: English and French sentences (column 0 English, 1 French; translations in the others)
         // Spanish data keeps its own column order (D.cols: es, en, fr, zh-Hans, ja, ko) in data/es-<level>.js
-        re: /^(en|fr|es)-(a1|a2|b1|b2|c2|idioms|writing)-([a-z]+)-(\d{1,2})-v1$/,
-        course: m => ({ en: 'english', fr: 'french', es: 'spanish' }[m[1]]),
-        file: m => (m[1] === 'es' ? `../sentences/data/es-${m[2]}.js?v=2026-11-08.1` : `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-06.1' : '2026-10-31.3'}`), global: 'SENTENCES',
+        re: /^(en|fr|es|ko)-(a1|a2|b1|b2|c2|idioms|writing|topik[1-6])-([a-z]+)-(\d{1,2})-v1$/,
+        course: m => ({ en: 'english', fr: 'french', es: 'spanish', ko: 'korean' }[m[1]]),
+        file: m => (m[1] === 'es' || m[1] === 'ko' ? `../sentences/data/${m[1]}-${m[2]}.js?v=${SENT_V[m[1] + '-' + m[2]] || '2026-11-08.1'}` : `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-06.1' : '2026-10-31.3'}`), global: 'SENTENCES',
         items(D, m) {
           const col = D.cols ? D.cols.indexOf(m[1]) : m[1] === 'en' ? 0 : 1, { start, rows } = slice(D.rows[m[3]], D.parts[m[3]], Number(m[4]));
           // Reading questions: [text, [en q, right, 3 wrong], [fr q, right, 3 wrong]]
@@ -441,7 +443,8 @@
           const others = part.items.filter(x => x !== it), tr = x => plain(x.row[x.cols ? x.cols.indexOf(lang) : COL()]);
           const after = `<span class="after-target" lang="${tl}">${esc(it.text)}</span><span>${esc(tr(it))}</span>`;
           const r = Math.random(), withChunk = others.filter(x => x.chunk && x.chunk !== it.chunk);
-          if (it.chunk && withChunk.length >= 3 && r < 0.34) {
+          // A word part's row is all key phrase: no gap to fill, ask it from its meaning or the other way round
+          if (it.chunk && it.chunk !== it.text && withChunk.length >= 3 && r < 0.34) {
             // Options share one letter case (as in the sentences app), so a capital never gives the answer away
             const opens = raw => /^[^\p{L}\[]*\[/u.test(raw);
             const fit = x => { const n = opens(x.raw) && !/^I\b/.test(x.chunk) ? x.chunk.charAt(0).toLocaleLowerCase(tl) + x.chunk.slice(1) : x.chunk;

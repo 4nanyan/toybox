@@ -22,7 +22,9 @@ LONG = 12  # keep in sync with LONG_WORDS in sentences/index.html
 def words(s):
     return [w for w in re.sub(r'\s+([?!:;])', r'\1', s.replace('[', '').replace(']', '')).split() if w.strip('.,!?;:…')]
 
-for level in sys.argv[1:]:
+# --no-catalog: check and build the data only, without writing shared/toybox.js (for drafts made in parallel)
+CATALOG = '--no-catalog' not in sys.argv
+for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     lines = [l.rstrip('\n') for l in open(f'sentences/src/{level}.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
     names, goal_by = {}, {}
     UI = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
@@ -31,17 +33,22 @@ for level in sys.argv[1:]:
         if l.startswith('@cols '): COLS = l[6:].split()
         if l.startswith('@taught '): TAUGHT = l[8:].split()
     N, NT = len(COLS), len(TAUGHT)
+    # Names, goals and lessons are written in the course's UI languages: every column but the taught one
+    # (Spanish: en fr zh-Hans ja ko; Korean: en fr zh-Hans ja). The default sources keep all five.
+    if COLS != UI: UI = [c for c in COLS if c not in TAUGHT]
     TC = [COLS.index(t) - N for t in TAUGHT]  # the taught columns, counted from the end of a row
     lines = [l for l in lines if not l.startswith(('@cols ', '@taught '))]
     def goal_line(l):
         # @goal part|an example in each taught language|why x5|can x5 ({ex} in "why" becomes the example)
         k, *f = l[6:].split('|')
-        assert len(f) == NT + 10 and all(x.strip() for x in f[NT:]), l[:60]
-        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': dict(zip(UI, f[NT:NT + 5])), 'can': dict(zip(UI, f[NT + 5:]))}
+        assert all(x.strip() for x in f[NT:]), l[:60]
+        U = len(UI)
+        assert len(f) == NT + 2 * U, l[:60]
+        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': dict(zip(UI, f[NT:NT + U])), 'can': dict(zip(UI, f[NT + U:]))}
     for l in lines:
         if l.startswith('@title '):
             k, *t = l[7:].split('|')
-            assert len(t) == 5 and all(x.strip() for x in t), l
+            assert len(t) == len(UI) and all(x.strip() for x in t), l
             names[k] = dict(zip(UI, t))
         elif l.startswith('@goal '):
             goal_line(l)
@@ -86,7 +93,7 @@ for level in sys.argv[1:]:
     for l in rl:
         if l.startswith(('@cols ', '@taught ')): continue
         if l.startswith('@title '):
-            k, *t = l[7:].split('|'); assert len(t) == 5, l; names[k] = dict(zip(UI, t)); continue
+            k, *t = l[7:].split('|'); assert len(t) == len(UI), l; names[k] = dict(zip(UI, t)); continue
         if l.startswith('@goal '): goal_line(l); continue
         if l.startswith('=== '):
             p = l[4:].strip(); kind, _, n = p.partition('.')
@@ -107,7 +114,35 @@ for level in sys.argv[1:]:
         else: raise AssertionError(('unknown reading line', l[:60]))
     for k, ts in texts.items():
         for t in ts: assert set(t['title']) == set(LANGS) and set(t['body']) == set(LANGS), (k, t['title'])
+    # Lessons (sentences/src/<level>-lessons.txt): "=== kind.N" starts a part's lesson, "@section 1 2 3" a section
+    # showing those rows of the part (numbered from 1), then one line per UI language: lang|heading|paragraph|...
+    # (<b> allowed). Every row of a part with a lesson appears in exactly one of its sections.
+    lessons = {}
+    try:
+        ll = [l.rstrip('\n') for l in open(f'sentences/src/{level}-lessons.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+    except FileNotFoundError:
+        ll = []
+    lp = None
+    for l in ll:
+        if l.startswith('=== '):
+            p = l[4:].strip(); k, _, n = p.partition('.'); n = int(n or 1)
+            assert k in sizes and n <= len(sizes[k]), ('no such part', p)
+            lp = (k, n); lessons.setdefault(k, [None] * len(sizes[k]))[n - 1] = []
+        elif l.startswith('@section '):
+            lessons[lp[0]][lp[1] - 1].append({'pats': [int(x) for x in l[9:].split()]})
+        else:
+            lg, h, *ps = l.split('|')
+            assert lg in UI and h.strip() and ps and all(x.strip() for x in ps), l[:60]
+            assert len(re.findall(r'<(?!/?b>)', ''.join(ps))) == 0, ('only <b> in lessons', l[:60])
+            lessons[lp[0]][lp[1] - 1][-1][lg] = {'h': h, 'p': ps}
+    for k, ps in lessons.items():
+        for n, secs in enumerate(ps):
+            if secs is None: continue
+            got = sorted(x for sec in secs for x in sec['pats'])
+            assert got == list(range(1, sizes[k][n] + 1)), ('every row of the part in exactly one section', k, n + 1)
+            for sec in secs: assert set(UI) <= set(sec), ('a section needs every UI language', k, n + 1, sec['pats'])
     data = {'id': level, 'name': level.split('-')[-1].upper(), 'parts': sizes, 'rows': parts}
+    if lessons: data['lessons'] = lessons
     if COLS != UI: data['cols'] = COLS
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
@@ -120,7 +155,7 @@ for level in sys.argv[1:]:
         if all(g): goals[k] = g
     if goals: data['goals'] = goals
     # The course pages show the same names and goals: SENT_PARTS in shared/toybox.js (a generated block)
-    if titles or goals:
+    if CATALOG and (titles or goals):
         tb = open('shared/toybox.js', encoding='utf-8').read()
         a, b = tb.index('  // BEGIN SENT_PARTS'), tb.index('  // END SENT_PARTS')
         block = tb[a:b].split('\n')
@@ -133,7 +168,7 @@ for level in sys.argv[1:]:
                '  const SENT_PARTS = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
         open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
-        NAMES = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese', 'ko': 'Korean'}
+        NAMES = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese'}
         ln = [NAMES[c] for c in COLS]
         o.write(f'// {data["name"]} sentences in ' + ', '.join(ln[:-1]) + ' and ' + ln[-1] + '.\n'
                 f'// Source: sentences/src/{level}.txt. [brackets] mark the key phrase. Original to this repo.\n'
