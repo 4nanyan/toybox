@@ -324,7 +324,7 @@ if a in s:
     open(p,'w').write(s)
 # Keep the catalog's grammar parts in step with the source
 s=open(p).read()
-for kk in ('words', 'examples'):
+for kk in ('words', 'examples', 'typing'):
     s=re.sub(r"(makeParts\('chinese/study/', 'zh-hsk%d', \{[^}]*%s: )\[[\d, ]*\]" % (n, kk), lambda m: m.group(1)+json.dumps(sizes), s)
 open(p,'w').write(s)
 if examples:

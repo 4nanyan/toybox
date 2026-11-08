@@ -10,7 +10,7 @@ Only Chinese, Korean and Spanish are open; Japanese, English and French are paus
 shared/toybox.js and `PAUSED` in arcade/index.html): off the home page and the arcade, while their pages, saved
 progress and review keep working. Each open course gets a complete first level on the same template before any
 higher level: script and sounds, then words, grammar with a lesson, conversation, example sentences, reading and
-listening, and typing. Order: Chinese (HSK 1 reading and listening, pinyin typing), then Korean (batchim, TOPIK 1),
+listening, and typing. Order: Chinese (HSK 1 reading and listening; pinyin typing is live), then Korean (batchim, TOPIK 1),
 then Spanish (new course, CEFR A1, Spain's Spanish (es-ES) as the base, with Latin American words and ustedes noted).
 ## What exists (live on GitHub Pages)
 
@@ -574,6 +574,9 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    then word order); the review asks them the same way. Next: HSK 2, then 3-6.
 3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
    phones write Chinese); no handwriting.
+   HSK 1 live: `typing` parts mirror the word parts (same words, sizes and names; `?set=zh-hsk1-typing-n`). The card
+   shows the characters and meaning; the learner types the pinyin without tones, spaces or apostrophes, ü as v
+   (as on pinyin keyboards). Mastered words join the review under the typing part and are asked there like words.
 4. **Reading and listening**: a few short passages and longer dialogues per level with questions.
 5. **Work Chinese**: a separate step like idioms (email, meetings, phone calls), beyond the HSK lists.
 6. **Everyday and screen Chinese** (first 150 live in `chinese/spoken/`; next: more topic packs), beyond the HSK lists (no internet slang): spoken expressions
