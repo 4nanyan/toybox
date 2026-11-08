@@ -192,6 +192,11 @@ grouped by situation. No exam names are used.
   and the lesson, and on the finish screen) and the PART_GOALS block in shared/toybox.js (level pages). "Can" lines
   only claim what the part trains (recognising, understanding, choosing a reply), never fluent speech. Next: the word
   and example-sentence parts (123).
+- Grammar lessons: a grammar part can have a "Lesson" tab like the pinyin parts (`chinese/study/lessons/<level>-grammar.js`,
+  listed in `GRAMMAR_LESSONS` in chinese/study/index.html). Sections group the patterns by use (questions, 不 and 没, place
+  before the verb, measure words…), explain word order, contrasts and common mistakes in en, fr, ja and ko, and show
+  each pattern's example sentence from the level data (tap to hear). Every pattern of a part appears in exactly one
+  section. Done: HSK 1 (11 sections, 48 patterns). Next: HSK 2-6 (10 parts).
 - Reading (`sentences/src/<level>-reading.txt`, built into the same data file): each text has a title and body in
   the five languages and four questions in English and French (gist, detail, inference, a phrase in context), the
   right answer first in the source. A card is one question: it shows the question, then the text with a play button
