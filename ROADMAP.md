@@ -573,6 +573,8 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    period-drama basics), and idioms from 200 to about 500.
 Later: HSK 7-9 (advanced band, about 5,600 more words and about 150 more grammar points).
 Not planned for now: full mock exams, faster speech playback.
+Not built (the app and the web can't do them well): speaking practice and pronunciation scoring, free conversation,
+correction of essays or free writing, handwriting. Courses only teach what can be checked by choosing, ordering or typing.
 
 ## Resuming in a new session
 
