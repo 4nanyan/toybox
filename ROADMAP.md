@@ -201,6 +201,12 @@ grouped by situation. No exam names are used.
   and the lesson, and on the finish screen) and the PART_GOALS block in shared/toybox.js (level pages). "Can" lines
   only claim what the part trains (recognising, understanding, choosing a reply), never fluent speech. Next: the word
   and example-sentence parts (123).
+- Word notes: under a word (list cards and the answer sheet of word and typing parts) the study app shows how its
+  characters are built (meaning part + sound part, two meanings combined, or a picture), its measure word, and how it
+  differs from words it is easily confused with (二/两, 会/能/可以, 看/看见, 点/小时…). Source:
+  `chinese/data/src/word-notes.txt` (only analyses found in standard textbooks; disputed or simplified-away origins
+  are left out), built by `chinese/tools/build_word_notes.py` into `chinese/data/word-notes.js`. HSK 1: 70 characters,
+  49 measure words, 19 notes (163 of 294 words have at least one).
 - Grammar lessons: a grammar part can have a "Lesson" tab like the pinyin parts (`chinese/study/lessons/<level>-grammar.js`,
   listed in `GRAMMAR_LESSONS` in chinese/study/index.html). Sections group the patterns by use (questions, 不 and 没, place
   before the verb, measure words…), explain word order, contrasts and common mistakes in en, fr, ja and ko, and show
