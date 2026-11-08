@@ -599,6 +599,19 @@ Not planned for now: full mock exams, faster speech playback.
 Not built (the app and the web can't do them well): speaking practice and pronunciation scoring, free conversation,
 correction of essays or free writing, handwriting. Courses only teach what can be checked by choosing, ordering or typing.
 
+## Spanish course (`spanish/`)
+
+Spain's Spanish (es-ES) is the base (most textbooks and the DELE exam used in East Asia follow it); Latin American
+words and ustedes/vosotros are to be noted in lessons. Course color #c2410c, glyph Ññ, speech `es-ES`. Its pages
+offer all five UI languages (Spanish is not a UI language). The sentences app teaches it: Spanish sources
+(`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` and `@taught es`; `build.py` stores the
+column order in the data (`cols`), and the app and the review read columns through it. Typing ignores ¿ ¡ and accepts
+o/a endings (cansado/cansada). Not in the arcade (`noArcade`).
+Live: A1 grammar 1 (40: ser, estar, tener, hay, gustar, regular verbs, articles, questions, possessives) and
+conversation 1 (30: greetings, café, shop, directions, time, weather, plans), each with a goal.
+Next for A1: a grammar lesson tab (like Chinese), grammar 2, conversation 2, core words in example sentences, reading
+and listening; then the Sounds and spelling step.
+
 ## Resuming in a new session
 
 Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the toybox repo and
