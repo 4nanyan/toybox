@@ -623,6 +623,22 @@
     .rnote.holdn.holding { box-shadow: inset 0 0 0 2px #fff, 0 0 26px rgba(var(--neon-rgb), 1); background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(var(--neon-rgb), 0.7)); }
     .game.fever .rnote.tapn, .game.fever .rnote.holdn::after { background: linear-gradient(180deg, #fff, var(--gold) 50%); box-shadow: 0 0 14px rgba(255, 210, 63, 0.8); }
     .lane.pad.held { box-shadow: inset 0 0 0 2px var(--neon), 0 0 18px rgba(var(--neon-rgb), 0.55); }
+
+    /* ---------- Calmer light (WCAG 2.3.1: no more than three flashes a second) ---------- */
+    @keyframes railBeat { 0% { border-color: rgba(255, 255, 255, 0.45); box-shadow: inset 16px 0 20px -14px rgba(var(--neon-rgb), 0.85), inset -16px 0 20px -14px rgba(var(--neon-rgb), 0.85); } }
+    .game.fever .stage::after { animation-duration: calc(var(--beat) * 4); }
+    @keyframes feverGlow { from { opacity: 0.6; } to { opacity: 1; } }
+    .note.target.enter { animation: targetIn 0.22s cubic-bezier(.2,1.4,.4,1); }
+    @keyframes targetIn { from { transform: translate(-50%, -6px); } }
+    .burst.small { height: 70px; margin-top: -35px; }
+    .burst.small::before { display: none; }
+    .burst.small::after { border-width: 2px; box-shadow: none; opacity: 0.8; }
+    .ljudge { position: absolute; z-index: 2; transform: translateX(-50%); font-size: 12px; font-weight: 900; font-style: italic; letter-spacing: 0.06em; pointer-events: none; animation: lj 0.4s ease-out forwards; }
+    .ljudge.PERFECT { color: var(--gold); } .ljudge.GREAT { color: var(--cyan); } .ljudge.GOOD { color: #8be36b; } .ljudge.MISS { color: var(--miss); }
+    @keyframes lj { from { transform: translate(-50%, 4px); } 60% { opacity: 1; } to { transform: translate(-50%, -10px); opacity: 0; } }
+    /* Fingers on the pads: no scrolling, text selection or long-press menu that could cancel a hold */
+    .lanes, .lane { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    .calm .ljudge { animation: none; opacity: 0.9; }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -1952,7 +1968,7 @@
       renderCombo();
       showJudge(grade, n);
       renderLiveRank();
-      if (ok && MILESTONES.has(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
+      if (ok && isMilestone(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
       G.lock = true;
       const id = G.id;
       setTimeout(() => {
@@ -2123,8 +2139,7 @@
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = Math.round({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * (G.final ? 1.5 : 1));
         G.score += gain; renderScore(); Audio.hit(G.combo);
-        burst(grade, lane);
-        if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 160); }
+        burst(grade, lane, true);
         buzz(6);
       } else {
         if (G.combo >= 5) shatter(G.combo);
@@ -2135,9 +2150,9 @@
         const el = n.el; setTimeout(() => el.remove(), ok ? 220 : 450);
       }
       setFever(); lifeStep(grade, 0.5); renderCombo();
-      showJudge(grade, n);
+      laneJudge(grade, lane == null ? n.lane : lane);
       renderLiveRank();
-      if (ok && MILESTONES.has(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
+      if (ok && isMilestone(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
     }
     function rushResolve(grade, n, lane) {
       const ok = grade !== 'MISS', q = n.q;
@@ -2174,7 +2189,7 @@
       setFever(); lifeStep(grade); renderCombo();
       showJudge(grade, n);
       renderLiveRank();
-      if (ok && MILESTONES.has(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
+      if (ok && isMilestone(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
       G.rq = null;
       if (G.rnext) rushPromote();
       else if (G.deckOut) { const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) finish(); }, 700); }
@@ -2204,6 +2219,8 @@
     }
     // A banner for combo milestones and a new best pace
     const MILESTONES = new Set([25, 50, 100, 150, 200, 300, 500, 1000]);
+    const RUSH_MILESTONES = new Set([100, 200, 300, 500, 750, 1000, 1500, 2000]);
+    const isMilestone = c => (G && G.rush ? RUSH_MILESTONES : MILESTONES).has(c);
     function milestone(text, tone, silent) {
       const m = $('milestone');
       m.className = 'milestone'; void m.offsetWidth;
@@ -2265,8 +2282,10 @@
     }
     const FEVER_AT = [10, 20, 40, 80];
     const FEVER_NAMES = ['FEVER', 'FEVER ×2', 'SUPER FEVER', 'MAX FEVER'];
+    // In a lane rush the combo climbs several times faster (chart notes count too), so its thresholds are 4x
+    const comboK = () => (G && G.rush ? 4 : 1);
     function setFever() {
-      const lvl = FEVER_AT.filter(n => G.combo >= n).length;
+      const lvl = FEVER_AT.filter(n => G.combo >= n * comboK()).length;
       if (lvl > G.fever) {
         Audio.fever(); Audio.feverUp(lvl);
         if (lvl >= 2) milestone(FEVER_NAMES[lvl - 1] + '!', lvl >= 4 ? 'rainbow' : lvl >= 3 ? 'hot' : 'gold');
@@ -2277,7 +2296,7 @@
       Music.fever = Math.min(lvl, 2);
       ['fever', 'fever2', 'fever3', 'fever4'].forEach((c, i) => $('game').classList.toggle(c, lvl >= i + 1));
       $('fevertag').querySelector('b').textContent = FEVER_NAMES[Math.max(0, lvl - 1)];
-      $('fevernext').textContent = lvl && lvl < 4 ? T.toNext(FEVER_AT[lvl] - G.combo) : '';
+      $('fevernext').textContent = lvl && lvl < 4 ? T.toNext(FEVER_AT[lvl] * comboK() - G.combo) : '';
     }
     function renderScore() { $('score').textContent = G.score.toLocaleString(); }
     function renderCombo() {
@@ -2296,18 +2315,28 @@
     // Android phones buzz on hits and misses (iPhones have no web vibration); calm mode stays still
     const buzz = p => { if (prefs.calm) return; try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
     // A ring bursts from the hit line where the card landed: gold for PERFECT, theme colours for the rest
-    function burst(grade, lane) {
+    function burst(grade, lane, small) {
       if (prefs.calm) return;
       const b = document.createElement('div');
-      b.className = `burst ${grade}${G.fever ? ' fev' : ''}${G.rush ? ' lane-burst' : ''}`;
+      b.className = `burst ${grade}${G.fever ? ' fev' : ''}${G.rush ? ' lane-burst' : ''}${small ? ' small' : ''}`;
       if (G.rush && lane != null) b.style.left = laneX(lane);
       b.style.top = `${lineY()}px`;
       $('stage').appendChild(b);
       setTimeout(() => b.remove(), 520);
     }
-    // Every beat: the highway rails and the hit line breathe with the music
+    // A chart note's judgement: small, over its own lane, no flash (the big centre pop is for answers)
+    function laneJudge(grade, lane) {
+      if (lane == null) return;
+      const old = $('stage').querySelector(`.ljudge[data-l="${lane}"]`); if (old) old.remove();
+      const el = document.createElement('span');
+      el.className = `ljudge ${grade}`; el.dataset.l = lane; el.textContent = grade;
+      el.style.left = laneX(lane); el.style.top = `${lineY() - 34}px`;
+      $('stage').appendChild(el);
+      setTimeout(() => el.remove(), 420);
+    }
+    // Once a bar (every 4th beat): the highway rails breathe with the music; never faster, so nothing flickers
     function beatFx() {
-      if (prefs.calm) return;
+      if (prefs.calm || G.beat % 4 !== 0) return;
       const hw = $('highway'); hw.classList.remove('beat'); void hw.offsetWidth; hw.classList.add('beat');
     }
     // Beat lines flow down at the card's speed and cross the hit line exactly on each beat: tap as one crosses
