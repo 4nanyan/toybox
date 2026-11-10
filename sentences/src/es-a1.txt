@@ -45,9 +45,9 @@ grammar.1|¿[Dónde] vives?|Where do you live?|Où habites-tu ?|你住在哪儿�
 grammar.1|¿[Qué] quieres?|What do you want?|Qu'est-ce que tu veux ?|你想要什么？|何が欲しいですか。|뭘 원해요?
 grammar.1|¿[Cuánto] cuesta?|How much is it?|Combien ça coûte ?|多少钱？|いくらですか。|얼마예요?
 grammar.1|¿[Cuántos] años tienes?|How old are you?|Quel âge as-tu ?|你多大了？|何歳ですか。|몇 살이에요?
-grammar.1|¿[Quién] es ella?|Who is she?|Qui est-elle ?|她是谁？|彼女はだれですか。|그녀는 누구예요?
+grammar.1|¿[Quién] es ella?|Who is she?|Qui est-elle ?|她是谁？|彼女はだれですか。|그 여자는 누구예요?
 grammar.1|Esta es [mi] amiga Ana.|This is my friend Ana.|Voici mon amie Ana.|这是我的朋友安娜。|こちらは友だちのアナです。|이쪽은 제 친구 아나예요.
-grammar.1|¿Es [tu] bolso?|Is this your bag?|C'est ton sac ?|这是你的包吗？|これはあなたのかばん？|이거 당신 가방이에요?
+grammar.1|¿Es [tu] bolso?|Is this your bag?|C'est ton sac ?|这是你的包吗？|これはあなたのかばん？|이거 네 가방이야?
 grammar.1|[Nuestro] profesor es muy simpático.|Our teacher is very nice.|Notre professeur est très sympa.|我们的老师很亲切。|私たちの先生はとても感じがいいです。|우리 선생님은 아주 친절해요.
 talk.1|¡Hola! ¿Qué tal?|Hi! How's it going?|Salut ! Ça va ?|嗨！你好吗？|やあ！元気？|안녕! 잘 지내?|[Muy bien], ¿y tú?|Very well, and you?|Très bien, et toi ?|很好，你呢？|すごく元気。あなたは？|아주 잘 지내, 너는?
 talk.1|Buenos días.|Good morning.|Bonjour.|早上好。|おはようございます。|좋은 아침이에요.|[Buenos días], ¿cómo está usted?|Good morning, how are you?|Bonjour, comment allez-vous ?|早上好，您好吗？|おはようございます。お元気ですか。|좋은 아침이에요, 잘 지내세요?
@@ -77,7 +77,7 @@ talk.1|¿A qué te dedicas?|What do you do?|Tu fais quoi dans la vie ?|你是做
 talk.1|¿Qué haces los fines de semana?|What do you do at weekends?|Que fais-tu le week-end ?|你周末做什么？|週末は何をしていますか。|주말에 뭐 해요?|[Voy al] cine.|I go to the cinema.|Je vais au cinéma.|我去看电影。|映画に行きます。|영화 보러 가요.
 talk.1|¿Te gusta el fútbol?|Do you like football?|Tu aimes le foot ?|你喜欢足球吗？|サッカーは好き？|축구 좋아해?|[No mucho], prefiero el tenis.|Not much, I prefer tennis.|Pas trop, je préfère le tennis.|不太喜欢，我更喜欢网球。|あまり。テニスのほうが好き。|별로, 테니스가 더 좋아.
 talk.1|¿Me ayudas, por favor?|Can you help me, please?|Tu peux m'aider, s'il te plaît ?|你能帮我一下吗？|手伝ってくれる？|좀 도와줄래?|[Claro], ¿qué necesitas?|Of course, what do you need?|Bien sûr, de quoi as-tu besoin ?|当然，你需要什么？|もちろん、何が必要？|물론이지, 뭐가 필요해?
-talk.1|Adiós, hasta luego.|Bye, see you later.|Au revoir, à plus tard.|再见，回头见。|じゃあ、またね。|잘 가, 이따 봐.|[Hasta luego], que vaya bien.|See you, take care.|À plus, bonne journée.|回头见，一切顺利。|またね、元気でね。|이따 봐, 잘 지내.
+talk.1|Adiós, hasta luego.|Bye, see you later.|Au revoir, à plus tard.|再见，回头见。|じゃあ、またね。|잘 가, 이따 봐.|[Hasta luego], que te vaya bien.|See you, take care.|À plus, bonne journée.|回头见，一切顺利。|またね、元気でね。|이따 봐, 잘 지내.
 talk.1|No entiendo. ¿Puedes hablar más despacio?|I don't understand. Can you speak more slowly?|Je ne comprends pas. Tu peux parler plus lentement ?|我听不懂。你能说慢一点儿吗？|わかりません。もう少しゆっくり話してくれる？|못 알아들었어요. 좀 천천히 말해 줄래요?|[Claro], perdona.|Of course, sorry.|Bien sûr, pardon.|当然，不好意思。|もちろん、ごめんね。|물론이죠, 미안해요.
 # Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article.
 @title words.1|People and family|Les gens et la famille|人和家庭|人と家族|사람과 가족
@@ -336,7 +336,7 @@ words.5|[el invierno]|winter|l'hiver|冬天|冬|겨울
 words.5|[el tiempo]|weather|le temps (météo)|天气|天気|날씨
 words.5|[hace calor]|it's hot|il fait chaud|天气热|暑い|덥다
 words.5|[hace frío]|it's cold|il fait froid|天气冷|寒い|춥다
-words.5|[hace sol]|it's sunny|il fait soleil|出太阳|晴れている|해가 나다
+words.5|[hace sol]|it's sunny|il y a du soleil|出太阳|晴れている|해가 나다
 words.5|[hace viento]|it's windy|il y a du vent|刮风|風が強い|바람이 불다
 words.5|[llueve]|it's raining|il pleut|下雨|雨が降る|비가 오다
 words.5|[nieva]|it's snowing|il neige|下雪|雪が降る|눈이 오다
