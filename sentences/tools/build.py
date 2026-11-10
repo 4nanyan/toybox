@@ -29,13 +29,14 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     names, goal_by = {}, {}
     UI = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
     COLS, TAUGHT = UI, ['en', 'fr']
+    declared = False
     for l in lines:
-        if l.startswith('@cols '): COLS = l[6:].split()
-        if l.startswith('@taught '): TAUGHT = l[8:].split()
+        if l.startswith('@cols '): COLS = l[6:].split(); declared = True
+        if l.startswith('@taught '): TAUGHT = l[8:].split(); declared = True
     N, NT = len(COLS), len(TAUGHT)
     # Names, goals and lessons are written in the course's UI languages: every column but the taught one
     # (Spanish: en fr zh-Hans ja ko; Korean: en fr zh-Hans ja). The default sources keep all five.
-    if COLS != UI: UI = [c for c in COLS if c not in TAUGHT]
+    if declared: UI = [c for c in COLS if c not in TAUGHT]
     TC = [COLS.index(t) - N for t in TAUGHT]  # the taught columns, counted from the end of a row
     lines = [l for l in lines if not l.startswith(('@cols ', '@taught '))]
     def goal_line(l):
@@ -161,7 +162,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     data = {'id': level, 'name': level.split('-')[-1].upper(), 'parts': sizes, 'rows': parts}
     if lessons: data['lessons'] = lessons
     if notes: data['notes'] = notes
-    if COLS != UI: data['cols'] = COLS
+    if declared: data['cols'] = COLS
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
     if titles: data['titles'] = titles

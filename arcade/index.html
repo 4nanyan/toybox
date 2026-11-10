@@ -553,7 +553,7 @@
         { id: 'topik6', bpm: 160, kind: 'soon', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
-    // Courses paused for now (the same as `paused` in shared/toybox.js): not shown here, nothing deleted
+    // Courses not shown here for now: paused (`paused` in shared/toybox.js) or without word packs yet; nothing deleted
     const PAUSED = ['english', 'french', 'japanese'];
     const COURSES = ALL_COURSES.filter(c => !PAUSED.includes(c.id));
     // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
