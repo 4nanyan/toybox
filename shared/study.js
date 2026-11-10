@@ -193,6 +193,20 @@
     });
   }
   const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); dock(); notes(); }); };
+  // A one-screen practice page must not keep an offset after a pinch zoom: once zoomed back out, iOS can leave the
+  // page shifted (top bar cut, bottom out of reach) with no way to scroll it back, so put it back in place
+  if (window.visualViewport) {
+    let z = 0;
+    const settle = () => { clearTimeout(z); z = setTimeout(() => {
+      // only where the page itself never scrolls (not the landscape layout, which does)
+      if (!document.body.classList.contains('fit') || visualViewport.scale > 1.01 || getComputedStyle(document.documentElement).overflowY !== 'hidden') return;
+      const se = document.scrollingElement || document.documentElement;
+      if (se.scrollTop || se.scrollLeft || window.scrollY || window.scrollX) { se.scrollTop = 0; se.scrollLeft = 0; window.scrollTo(0, 0); }
+    }, 150); };
+    visualViewport.addEventListener('resize', settle);
+    visualViewport.addEventListener('scroll', settle);
+    window.addEventListener('scroll', settle, { passive: true });
+  }
   // Apps render by replacing the page's content: set up again after each change
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
   // Lesson paragraphs (written for the repo, <b> only): a paragraph "---" folds what follows into a "more" block,
