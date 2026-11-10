@@ -397,6 +397,13 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     answers follow two gaps later, dimmed, with its prompt shown as NEXT; they light up when it comes on (a
     right answer of a waiting question that runs past the line counts as a MISS when it comes on). Measured on
     HSK 2 stage 1 (55 cards): about 80 s on NORMAL and 61 s on EXTREME, from 263 s and 129 s before.
+    Rhythm chart (2026-11-10): between the answers (one per beat) the lanes carry plain tap notes on and off the
+    beat, hold notes (press at the head, keep pressed to the tail; letting go early is a MISS) and two-lane
+    chords; wrong answers are decoys (hitting one is a MISS, letting it pass is fine). Densities per beat
+    (on / off the beat, hold, chord): EASY 25% / 0 / 0 / 0, NORMAL 40% / 10% / 8% / 0, HARD 50% / 25% / 12% / 10%,
+    EXTREME 60% / 40% / 15% / 20% (tuned by feel; no standard exists). EASY and NORMAL keep the moment an
+    answer lands free in every lane. Chart notes score 300 / 200 / 100 and swing life half as much. A bot
+    playing HSK 2 stage 1 hit, on EXTREME, 300 taps, 11 holds, 73 chords and 55 answers.
   - Gold cards (about 1 in 12, x2) and a FINAL stretch (last 10 s or last 5 cards, x1.5, red sky).
   - Hit bursts at the line, hotter combo numbers (25+, 100+), rails that pulse on the beat, Android vibration.
   - Level and daily missions: XP = score / 100 per run, +300 per mission; level L needs 500 x L more. Three
