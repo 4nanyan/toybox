@@ -3,6 +3,11 @@
 // To add a course, add an entry to COURSES and a page at <id>/index.html (copy japanese/index.html).
 // `paused: true` takes a course off the home page (and PAUSED in arcade/index.html off the arcade) without deleting anything.
 (() => {
+  // Offline: keep the visited pages and files on the device (sw.js); nothing is sent anywhere
+  try {
+    if ('serviceWorker' in navigator && location.pathname.startsWith('/toybox/')) navigator.serviceWorker.register('/toybox/sw.js', { scope: '/toybox/' }).catch(() => {});
+  } catch (e) {}
+
   const LANGS = [
     { id: 'en', name: 'English' },
     { id: 'fr', name: 'Français' },
@@ -1338,7 +1343,7 @@
         </details>
         </div>
         <footer class="more">${T.more}<br><button type="button" class="intro-again" data-intro="again">${T.introTitle}</button>
-          <p class="legal" lang="en">© 2026 Toybox · All rights reserved · <a href="${root}credits/">Credits</a></p></footer>
+          <p class="legal" lang="en">© 2026 Toybox · All rights reserved · <a href="${root}privacy/">Privacy</a> · <a href="${root}credits/">Credits</a></p></footer>
       </main>`;
   }
 
