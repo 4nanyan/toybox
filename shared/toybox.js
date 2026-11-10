@@ -49,7 +49,7 @@
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
-      editCourses: 'Edit', editDone: 'Done', chooseNote: 'Tap a course to show or hide it. Hidden courses keep their progress and reviews.', hiddenCount: n => (n === 1 ? '1 course hidden' : `${n} courses hidden`), shown: 'Shown', hiddenLbl: 'Hidden',
+      editCourses: 'Edit', editDone: 'Done', chooseNote: 'Tap a course to show or hide it. Hidden courses keep their progress and leave the daily review until shown again.', hiddenCount: n => (n === 1 ? '1 course hidden' : `${n} courses hidden`), shown: 'Shown', hiddenLbl: 'Hidden',
       reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
       reviewIntro: 'What you master comes back here from the next day, spaced out (1 day, 3 days, a week…) so it stays for good.', reviewIntroCheer: 'Master your first word and your review starts tomorrow.',
       reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
@@ -109,7 +109,7 @@
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
-      editCourses: 'Modifier', editDone: 'Terminé', chooseNote: 'Touchez un cours pour l’afficher ou le masquer. Un cours masqué garde sa progression et ses révisions.', hiddenCount: n => (n === 1 ? '1 cours masqué' : `${n} cours masqués`), shown: 'Affiché', hiddenLbl: 'Masqué',
+      editCourses: 'Modifier', editDone: 'Terminé', chooseNote: 'Touchez un cours pour l’afficher ou le masquer. Un cours masqué garde sa progression et sort des révisions jusqu’à ce qu’il soit de nouveau affiché.', hiddenCount: n => (n === 1 ? '1 cours masqué' : `${n} cours masqués`), shown: 'Affiché', hiddenLbl: 'Masqué',
       reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
       reviewIntro: 'Ce que vous maîtrisez revient ici dès le lendemain, à intervalles croissants (1 jour, 3 jours, une semaine…) pour rester gravé.', reviewIntroCheer: 'Maîtrisez votre premier mot : la révision commence demain.',
       reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
@@ -169,7 +169,7 @@
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
-      editCourses: '编辑', editDone: '完成', chooseNote: '点按课程即可显示或隐藏。隐藏的课程仍保留进度和复习。', hiddenCount: n => `已隐藏 ${n} 门课程`, shown: '显示', hiddenLbl: '隐藏',
+      editCourses: '编辑', editDone: '完成', chooseNote: '点按课程即可显示或隐藏。隐藏的课程会保留进度，并暂停复习，重新显示后恢复。', hiddenCount: n => `已隐藏 ${n} 门课程`, shown: '显示', hiddenLbl: '隐藏',
       reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
       reviewIntro: '掌握的内容第二天起会在这里出现，间隔逐渐拉长（1 天、3 天、1 周……），帮你牢牢记住。', reviewIntroCheer: '掌握第一个词，明天就开始复习。',
       reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
@@ -229,7 +229,7 @@
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
-      editCourses: '編集', editDone: '完了', chooseNote: 'タップで表示・非表示を切り替えます。非表示にしたコースも記録と復習はそのまま残ります。', hiddenCount: n => `${n}コースを非表示中`, shown: '表示', hiddenLbl: '非表示',
+      editCourses: '編集', editDone: '完了', chooseNote: 'タップで表示・非表示を切り替えます。非表示にしたコースは記録を残したまま、表示に戻すまで復習から外れます。', hiddenCount: n => `${n}コースを非表示中`, shown: '表示', hiddenLbl: '非表示',
       reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
       reviewIntro: '覚えたものは翌日からここに出てきます。1日、3日、1週間…と間隔をあけて、しっかり定着させます。', reviewIntroCheer: '最初の1語を覚えたら、明日から復習が始まります。',
       reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
@@ -289,7 +289,7 @@
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
-      editCourses: '편집', editDone: '완료', chooseNote: '코스를 눌러 보이거나 숨겨요. 숨긴 코스도 학습 기록과 복습은 그대로 남아요.', hiddenCount: n => `숨긴 코스 ${n}개`, shown: '표시', hiddenLbl: '숨김',
+      editCourses: '편집', editDone: '완료', chooseNote: '코스를 눌러 보이거나 숨겨요. 숨긴 코스는 기록은 남고, 다시 표시할 때까지 복습에서 빠져요.', hiddenCount: n => `숨긴 코스 ${n}개`, shown: '표시', hiddenLbl: '숨김',
       reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
       reviewIntro: '외운 단어는 다음 날부터 여기서 다시 나와요. 1일, 3일, 1주… 간격을 늘려 가며 오래 기억하게 도와줘요.', reviewIntroCheer: '첫 단어를 외우면 내일부터 복습이 시작돼요.',
       reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
@@ -1293,11 +1293,15 @@
       </div>`;
     // Nothing in the review yet: no card, so a first visit sees the languages first (the card appears with the
     // first item mastered)
-    if (!R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) return '';
-    const due = COURSES.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
-    const done = COURSES.filter(c => !due.some(([d]) => d === c) && R.doneToday(c.id));
-    const tomorrow = COURSES.reduce((n, c) => n + R.tomorrowCount(inCourse(c.id), c.id), 0);
-    const grad = R.distribution(id => !!REVIEW_COURSE[id.slice(0, id.indexOf('|'))])[R.GRADUATED];
+    // Hidden courses sit out of the review: their items keep their boxes and dates, and come back (whatever fell
+    // due meanwhile first) once the course is shown again
+    const hid = hiddenCourses(), COURSES_ON = COURSES.filter(c => !hid.includes(c.id));
+    const counted = id => { const c = REVIEW_COURSE[id.slice(0, id.indexOf('|'))]; return !!c && !hid.includes(c); };
+    if (!R.ids().some(counted)) return '';
+    const due = COURSES_ON.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
+    const done = COURSES_ON.filter(c => !due.some(([d]) => d === c) && R.doneToday(c.id));
+    const tomorrow = COURSES_ON.reduce((n, c) => n + R.tomorrowCount(inCourse(c.id), c.id), 0);
+    const grad = R.distribution(counted)[R.GRADUATED];
     const mood = due.length ? 'due' : done.length ? 'done' : 'rest';
     const cheer = T.cheer[mood][R.today() % T.cheer[mood].length];
     const minutes = n => Math.max(1, Math.round((n * 8) / 60));
@@ -1309,7 +1313,7 @@
       ${(extra => (extra.length ? `<p class="review-ahead">${due.length ? `${T.reviewEnough} ${T.reviewMax}` : T.reviewMax} · ${extra.map(([c, n]) => `<a href="${root}review/?course=${c.id}&amp;more=1" style="${colorVars(c)}">${pick(c.name)} ${n}</a>`).join(' · ')}</p>` : ''))(
         // When more is due than today's set (after a break, say), all of it may be done, 20 at a time;
         // dates are never moved forward
-        COURSES.map(c => [c, R.moreCount(inCourse(c.id)), R.todayCount(inCourse(c.id), c.id)]).filter(([, max, n]) => max > n).map(([c, max]) => [c, max]))}
+        COURSES_ON.map(c => [c, R.moreCount(inCourse(c.id)), R.todayCount(inCourse(c.id), c.id)]).filter(([, max, n]) => max > n).map(([c, max]) => [c, max]))}
       <p class="review-foot">${[tomorrow ? T.reviewTomorrow(tomorrow) : '', grad ? T.reviewGrad(grad) : ''].filter(Boolean).join(' · ')}${tomorrow || grad ? ' — ' : ''}${cheer}</p>
     </section>`;
   }
