@@ -134,10 +134,10 @@ words.1|[el enfermero]|nurse|l'infirmier|护士|看護師|간호사
 words.1|[el dentista]|dentist|le dentiste|牙医|歯医者|치과 의사
 words.1|[la ambulancia]|ambulance|l'ambulance|救护车|救急車|구급차
 words.1|[el seguro médico]|health insurance|l'assurance maladie|医疗保险|医療保険|의료 보험
-words.1|[enfermo]|ill (US sick)|malade|生病的|病気の|아픈
+words.1|[enfermo]|ill (US sick)|malade|生病的|病気の|병에 걸린
 words.1|[sano]|healthy|en bonne santé|健康的|健康な|건강한
 words.1|[doler]|to hurt|faire mal|疼|痛む|아프다
-words.1|[toser]|to cough|tousser|咳嗽（动词）|咳をする|기침하다
+words.1|[toser]|to cough|tousser|咳|咳をする|기침하다
 words.1|[estornudar]|to sneeze|éternuer|打喷嚏|くしゃみをする|재채기하다
 words.1|[descansar]|to rest|se reposer|休息|休む|쉬다
 words.1|[mejorarse]|to get better|guérir, aller mieux|好转|よくなる|낫다
@@ -181,7 +181,7 @@ words.2|[la autopista]|motorway (US highway)|l'autoroute|高速公路|高速道�
 words.2|[la gasolinera]|petrol station (US gas station)|la station-service|加油站|ガソリンスタンド|주유소
 words.2|[el aparcamiento]|car park (US parking lot)|le parking|停车场|駐車場|주차장
 words.2|[viajar]|to travel|voyager|旅行|旅行する|여행하다
-words.2|[reservar]|to book|réserver|预订（动词）|予約する|예약하다
+words.2|[reservar]|to book|réserver|订（房间、座位）|予約する|예약하다
 words.2|[hacer la maleta]|to pack|faire sa valise|收拾行李|荷造りする|짐을 싸다
 words.2|[facturar]|to check in (luggage)|enregistrer (ses bagages)|托运|（荷物を）預ける|(짐을) 부치다
 words.2|[despegar]|to take off|décoller|起飞|離陸する|이륙하다
@@ -202,7 +202,7 @@ words.3|[el proyecto]|project|le projet|项目|プロジェクト|프로젝트
 words.3|[la jornada]|working day (hours)|la journée de travail|工作时间|勤務時間|근무 시간
 words.3|[el sueldo]|salary, pay|le salaire|工资|給料|월급
 words.3|[el contrato]|contract|le contrat|合同|契約|계약
-words.3|[el puesto de trabajo]|job, position|le poste|职位|職|일자리
+words.3|[el puesto de trabajo]|position, post|le poste|职位|職|일자리
 words.3|[la oferta de trabajo]|job offer, job advert|l'offre d'emploi|招聘信息|求人|채용 공고
 words.3|[la entrevista]|interview|l'entretien|面试|面接|면접
 words.3|[el currículum]|CV (US résumé)|le CV|简历|履歴書|이력서
@@ -217,7 +217,7 @@ words.3|[el cocinero]|cook, chef|le cuisinier|厨师|料理人|요리사
 words.3|[el policía]|police officer|le policier|警察|警察官|경찰관
 words.3|[el conductor]|driver|le conducteur|司机|運転手|운전기사
 words.3|[la clase]|class, lesson|le cours|课|授業|수업
-words.3|[el curso]|course; school year|le cours ; l'année scolaire|课程；学年|講座・学年|강좌, 학년
+words.3|[el curso]|course; school year|la formation ; l'année scolaire|课程；学年|講座・学年|강좌, 학년
 words.3|[la asignatura]|subject|la matière|科目|科目|과목
 words.3|[el examen]|exam|l'examen|考试|試験|시험
 words.3|[la nota]|mark (US grade)|la note|分数|成績|성적
@@ -258,7 +258,7 @@ words.4|[el recibo]|receipt|le ticket de caisse|收据|レシート|영수증
 words.4|[el efectivo]|cash|les espèces|现金|現金|현금
 words.4|[la tarjeta de crédito]|credit card|la carte de crédit|信用卡|クレジットカード|신용카드
 words.4|[el cajero automático]|cash machine (US ATM)|le distributeur de billets|自动取款机|ATM|현금 인출기
-words.4|[la moneda]|coin; currency|la pièce ; la monnaie|硬币；货币|硬貨・通貨|동전, 화폐
+words.4|[la moneda]|coin; currency|la pièce ; la devise|硬币；货币|硬貨・通貨|동전, 화폐
 words.4|[el cambio]|change (money)|la monnaie (rendue)|找的零钱|おつり|거스름돈
 words.4|[la bolsa]|bag|le sac|袋子|袋|봉투
 words.4|[la camiseta]|T-shirt|le t-shirt|T恤|Tシャツ|티셔츠
@@ -287,7 +287,7 @@ words.4|[estrecho]|tight, narrow|étroit, serré|紧|きつい|꽉 끼다
 words.4|[costar]|to cost|coûter|值（多少钱）|（値段が）かかる|(값이) 들다
 words.4|[llevar]|to wear; to carry|porter|穿；带|着ている・持っていく|입다, 가지고 가다
 words.4|[probarse]|to try on|essayer (un vêtement)|试穿|試着する|입어 보다
-words.4|[quedar bien]|to fit, to suit|aller bien|合身，好看|似合う|잘 어울리다
+words.4|[quedar bien]|to fit, to suit|aller bien|合身，适合|似合う|잘 어울리다
 words.4|[elegir]|to choose|choisir|选择|選ぶ|고르다
 words.4|[cambiar]|to change; to exchange|changer ; échanger|换|取り替える|바꾸다
 words.4|[devolver]|to give back, to return|rendre|退还|返す・返品する|돌려주다, 반품하다
@@ -308,7 +308,7 @@ words.5|[celoso]|jealous|jaloux|嫉妒|嫉妬深い|질투하는
 words.5|[solo]|alone; lonely|seul|独自；孤单|ひとりの・さびしい|혼자인, 외로운
 words.5|[el miedo]|fear|la peur|害怕|恐怖|두려움
 words.5|[la alegría]|joy|la joie|快乐|喜び|기쁨
-words.5|[sentirse]|to feel|se sentir|感觉|（気分を）感じる|느끼다
+words.5|[sentirse]|to feel|se sentir|感觉|（〜だと）感じる|느끼다
 words.5|[reírse]|to laugh|rire|笑|笑う|웃다
 words.5|[llorar]|to cry|pleurer|哭|泣く|울다
 words.5|[sonreír]|to smile|sourire|微笑|ほほえむ|미소 짓다
@@ -336,11 +336,11 @@ words.5|[la boda]|wedding|le mariage|婚礼|結婚式|결혼식
 words.5|[el cumpleaños]|birthday|l'anniversaire|生日|誕生日|생일
 words.5|[divorciado]|divorced|divorcé|离婚的|離婚した|이혼한
 words.5|[la confianza]|trust|la confiance|信任|信頼|신뢰
-words.5|[enamorarse]|to fall in love|tomber amoureux|爱上|恋に落ちる|사랑에 빠지다
+words.5|[enamorarse]|to fall in love|tomber amoureux|爱上|恋に落ちる|반하다
 words.5|[casarse]|to get married|se marier|结婚|結婚する|결혼하다
 words.5|[llevarse bien]|to get on well|bien s'entendre|相处得好|仲がいい|사이가 좋다
 words.5|[discutir]|to argue|se disputer|争吵|口げんかする|말다툼하다
-words.5|[enfadarse]|to get angry|se fâcher|发脾气|怒る|화를 내다
+words.5|[enfadarse]|to get angry|se fâcher|发脾气|腹を立てる|화를 내다
 words.5|[echar de menos]|to miss (someone)|manquer (à quelqu'un)|想念|恋しく思う|그리워하다
 words.5|[pedir perdón]|to apologise|demander pardon, s'excuser|道歉|謝る|사과하다
 words.6|[la naturaleza]|nature|la nature|大自然|自然|자연
@@ -373,7 +373,7 @@ words.6|[cruzar]|to cross|traverser|穿过，过（马路）|渡る|건너다
 words.6|[subir]|to go up; to get on|monter|上；上车|上がる・乗る|올라가다, 타다
 words.6|[bajar]|to go down; to get off|descendre|下；下车|下りる・降りる|내려가다, 내리다
 words.6|[volver]|to come back|revenir, rentrer|回来|帰る・戻る|돌아오다
-words.6|[quedarse]|to stay|rester|留下|残る・泊まる|머물다
+words.6|[quedarse]|to stay|rester|待，停留|残る・泊まる|머물다
 words.6|[traer]|to bring|apporter|带来|持ってくる|가져오다
 words.6|[dejar]|to leave; to let; to lend|laisser ; prêter|留下；让；借给|置いていく・させる・貸す|두다, 허락하다, 빌려주다
 words.6|[empezar]|to begin|commencer|开始|始める|시작하다
@@ -385,7 +385,7 @@ words.6|[encontrar]|to find|trouver|找到|見つける|찾아내다
 words.6|[olvidar]|to forget|oublier|忘记|忘れる|잊다
 words.6|[recordar]|to remember; to remind|se souvenir ; rappeler|记得；提醒|覚えている・思い出させる|기억하다, 상기시키다
 words.6|[pensar]|to think|penser|想|考える|생각하다
-words.6|[creer]|to believe, to think|croire|相信；认为|信じる・思う|믿다, 생각하다
+words.6|[creer]|to believe, to reckon|croire|相信；认为|信じる・思う|믿다, 여기다
 words.6|[decidir]|to decide|décider|决定|決める|결정하다
 words.6|[intentar]|to try|essayer de|尝试|試みる|시도하다
 words.6|[conseguir]|to get; to manage to|obtenir ; réussir à|得到；做到|手に入れる・やり遂げる|얻다, 해내다

@@ -54,7 +54,7 @@ grammar.1|[Combien] coûte le billet ?|How much is the ticket?|票多少钱？|�
 talk.1|Bonjour, madame. Vous allez bien ?|Hello. How are you?|您好，女士。您好吗？|こんにちは。お元気ですか。|안녕하세요. 잘 지내세요?|[Très bien, merci]. Et vous ?|Very well, thank you. And you?|很好，谢谢。您呢？|とても元気です、ありがとう。あなたは？|아주 잘 지내요, 감사합니다. 그쪽은요?
 talk.1|Salut, Hugo ! Ça va ?|Hi, Hugo! How's it going?|嗨，雨果！还好吗？|やあ、ユゴー！元気？|안녕, 위고! 잘 지내?|[Ça va bien], et toi ?|I'm good, and you?|挺好的，你呢？|元気だよ、君は？|잘 지내, 너는?
 talk.1|Je m'appelle Léa. Et toi ?|My name's Léa. And you?|我叫莱娅。你呢？|私はレア。君は？|나는 레아야. 너는?|[Moi, c'est] Hugo.|I'm Hugo.|我叫雨果。|僕はユゴー。|나는 위고야.
-talk.1|Voici Chloé, une amie.|This is Chloé, a friend.|这是克洛埃，我的一个朋友。|こちらはクロエ、友だちです。|이쪽은 클로에, 내 친구야.|[Enchanté], Chloé.|Nice to meet you, Chloé.|很高兴认识你，克洛埃。|はじめまして、クロエ。|만나서 반가워요, 클로에.
+talk.1|Voici Chloé, une amie.|This is Chloé, a friend.|这是克洛埃，我的一个朋友。|こちらはクロエ、友だちです。|이쪽은 클로에, 제 친구예요.|[Enchanté], Chloé.|Nice to meet you, Chloé.|很高兴认识你，克洛埃。|はじめまして、クロエ。|만나서 반가워요, 클로에.
 talk.1|On se tutoie ?|Shall we say “tu” to each other?|我们用“你”相称吧？|tu で話そうか？|우리 말 놓을까요?|[Oui, bien sûr] !|Yes, of course!|好啊，当然！|うん、もちろん！|네, 좋아요!
 talk.1|Merci beaucoup !|Thank you very much!|非常感谢！|どうもありがとうございます！|정말 감사합니다!|[De rien].|You're welcome.|不客气。|どういたしまして。|천만에요.
 talk.1|Au revoir, monsieur !|Goodbye!|再见，先生！|さようなら！|안녕히 계세요!|[Bonne journée] !|Have a nice day!|祝您今天愉快！|よい一日を！|좋은 하루 보내세요!
@@ -216,7 +216,7 @@ words.3|[le lit]|bed|床|ベッド|침대
 words.3|[le canapé]|sofa|沙发|ソファー|소파
 words.3|[l'armoire]|wardrobe (f.)|衣柜（阴性）|洋服だんす（女性名詞）|옷장 (여성 명사)
 words.3|[le frigo]|fridge|冰箱|冷蔵庫|냉장고
-words.3|[la douche]|shower|淋浴|シャワー|샤워기
+words.3|[la douche]|shower|淋浴|シャワー|샤워
 words.3|[la clé]|key|钥匙|鍵|열쇠
 words.3|[la lampe]|lamp|台灯|電気スタンド|스탠드
 words.3|[l'escalier]|stairs (m.)|楼梯（阳性）|階段（男性名詞）|계단 (남성 명사)
@@ -465,7 +465,7 @@ talk.2|Depuis quand ?|Since when?|从什么时候开始的？|いつからです
 talk.2|Vous avez quelque chose contre la toux ?|Do you have something for a cough?|有治咳嗽的药吗？|せきに効く薬はありますか。|기침약 있어요?|Oui, [ce sirop] est très efficace.|Yes, this syrup works very well.|有，这种糖浆很有效。|はい、このシロップがよく効きますよ。|네, 이 시럽이 아주 잘 들어요.
 talk.2|Je dois prendre combien de comprimés ?|How many tablets should I take?|我要吃几片？|何錠飲めばいいですか。|몇 알 먹어야 해요?|[Deux par jour], après les repas.|Two a day, after meals.|一天两片，饭后吃。|一日二錠、食後に飲んでください。|하루에 두 알, 식후에 드세요.
 talk.2|Un aller-retour pour Lyon, s'il vous plaît.|A return to Lyon, please.|请给我一张去里昂的往返票。|リヨンまで往復で一枚お願いします。|리옹 왕복표 한 장 주세요.|[En première ou en seconde] ?|First or second class?|一等座还是二等座？|一等車ですか、二等車ですか。|일등석이요, 이등석이요?
-talk.2|Le train part à quelle heure ?|What time does the train leave?|火车几点开？|電車は何時に出ますか。|기차는 몇 시에 출발해요?|[À quatorze heures trente], voie 3.|At 2.30 p.m., track 3.|下午两点半，3号站台。|14時30分、3番線です。|오후 2시 30분, 3번 승강장이에요.
+talk.2|Le train part à quelle heure ?|What time does the train leave?|火车几点开？|電車は何時に出ますか。|기차는 몇 시에 출발해요?|[À quatorze heures trente], voie 3.|At 14:30, platform 3.|下午两点半，3号站台。|14時30分、3番線です。|오후 2시 30분, 3번 승강장이에요.
 talk.2|Où est-ce qu'on achète les tickets de métro ?|Where do you buy metro tickets?|地铁票在哪儿买？|地下鉄の切符はどこで買えますか。|지하철표는 어디서 사요?|[Au distributeur], là-bas.|At the machine over there.|在那边的自动售票机。|あそこの券売機です。|저기 있는 발매기에서요.
 talk.2|C'est quelle ligne pour Montmartre ?|Which line is it for Montmartre?|去蒙马特坐几号线？|モンマルトルへは何線ですか。|몽마르트르에 가려면 몇 호선이에요?|Prenez [la ligne 2].|Take line 2.|坐2号线。|2号線に乗ってください。|2호선을 타세요.
 talk.2|Je dois changer ?|Do I have to change?|要换乘吗？|乗り換えはありますか。|갈아타야 해요?|Non, [c'est direct].|No, it's direct.|不用，直达。|いいえ、乗り換えなしです。|아니요, 한 번에 가요.
