@@ -153,3 +153,7 @@ body { --c-ink: var(--c); }
 /* Long answers (HSK 4-6 conversations, glossed options): the answer sheet scrolls, and Next stays pinned to its
    bottom so it is always in reach */
 body.fit .answer-sheet .next-btn, body.fit .answer-sheet .mastered-next { position: sticky; bottom: 0; z-index: 1; box-shadow: 0 -10px 14px var(--surface, #fffdf9); }
+
+/* An installed app on a phone with a notch draws under the status bar: the top bar grows by that much */
+body .bar { padding-top: calc(12px + env(safe-area-inset-top)); }
+body .topbar { padding-top: env(safe-area-inset-top); }

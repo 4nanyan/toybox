@@ -49,6 +49,7 @@
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
+      chooseCourses: 'Choose courses', chooseNote: 'Hidden courses keep their progress and reviews.',
       reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
       reviewIntro: 'What you master comes back here from the next day, spaced out (1 day, 3 days, a week…) so it stays for good.', reviewIntroCheer: 'Master your first word and your review starts tomorrow.',
       reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
@@ -108,6 +109,7 @@
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
+      chooseCourses: 'Choisir les cours', chooseNote: 'Les cours masqués gardent leur progression et leurs révisions.',
       reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
       reviewIntro: 'Ce que vous maîtrisez revient ici dès le lendemain, à intervalles croissants (1 jour, 3 jours, une semaine…) pour rester gravé.', reviewIntroCheer: 'Maîtrisez votre premier mot : la révision commence demain.',
       reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
@@ -167,6 +169,7 @@
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
+      chooseCourses: '选择课程', chooseNote: '隐藏的课程仍保留进度和复习。',
       reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
       reviewIntro: '掌握的内容第二天起会在这里出现，间隔逐渐拉长（1 天、3 天、1 周……），帮你牢牢记住。', reviewIntroCheer: '掌握第一个词，明天就开始复习。',
       reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
@@ -226,6 +229,7 @@
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
+      chooseCourses: 'コースを選ぶ', chooseNote: '非表示にしたコースも記録と復習はそのまま残ります。',
       reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
       reviewIntro: '覚えたものは翌日からここに出てきます。1日、3日、1週間…と間隔をあけて、しっかり定着させます。', reviewIntroCheer: '最初の1語を覚えたら、明日から復習が始まります。',
       reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
@@ -285,6 +289,7 @@
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
+      chooseCourses: '코스 선택', chooseNote: '숨긴 코스도 학습 기록과 복습은 그대로 남아요.',
       reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
       reviewIntro: '외운 단어는 다음 날부터 여기서 다시 나와요. 1일, 3일, 1주… 간격을 늘려 가며 오래 기억하게 도와줘요.', reviewIntroCheer: '첫 단어를 외우면 내일부터 복습이 시작돼요.',
       reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
@@ -1042,6 +1047,10 @@
   // iPhone and iPad in Safari (iPads may report as a Mac with touch), not when opened from the Home Screen
   const isIOS = (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) && !navigator.standalone;
   let backupMessage = '';
+  // Courses the learner hid from the home page (ids); progress and reviews stay as they are
+  const HIDE_KEY = 'toybox-home-hidden';
+  let coursesOpen = false;
+  const hiddenCourses = () => { try { const v = JSON.parse(localStorage.getItem(HIDE_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
   let backupOpen = false;
 
   // Progress is read from each app's own saved data on this device
@@ -1343,9 +1352,14 @@
           <span class="arcade-sub">${T.arcadeSub}</span>
           <span class="arcade-cta">${T.arcadeGo} →</span>
         </a></div>
-        <h2 class="section-title">${T.learn}</h2>
+        <div class="section-head"><h2 class="section-title">${T.learn}</h2>
+          <button type="button" class="choose-btn" data-choose aria-expanded="${coursesOpen}" aria-controls="choose-panel">${T.chooseCourses}</button></div>
+        <div class="choose-panel" id="choose-panel" ${coursesOpen ? '' : 'hidden'}>
+          <p class="backup-note">${T.chooseNote}</p>
+          ${COURSES.filter(c => !c.paused).map(c => `<label class="choose-row"><input type="checkbox" data-course="${c.id}" ${hiddenCourses().includes(c.id) ? '' : 'checked'}> <span>${pick(c.name)}</span></label>`).join('')}
+        </div>
         <div class="course-grid">
-          ${COURSES.filter(c => !c.paused).map(c => {
+          ${COURSES.filter(c => !c.paused && !hiddenCourses().includes(c.id)).map(c => {
             const st = liveStats(c);
             return `
               <a class="course-card" href="${root}${c.id}/" style="${colorVars(c)}">
@@ -1583,8 +1597,20 @@
       } catch (err) {}
       render();
     });
-    if (page === 'home') { bindBackup(app); bindIntro(app); }
+    if (page === 'home') { bindBackup(app); bindIntro(app); bindChoose(app); }
     if (page === 'level') bindJump(app);
+  }
+
+  function bindChoose(app) {
+    app.querySelector('[data-choose]').addEventListener('click', () => { coursesOpen = !coursesOpen; render(); });
+    const boxes = [...app.querySelectorAll('[data-course]')];
+    const sync = () => { const on = boxes.filter(b => b.checked); on.forEach(b => { b.disabled = on.length === 1; }); boxes.filter(b => !b.checked).forEach(b => { b.disabled = false; }); };
+    boxes.forEach(b => b.addEventListener('change', () => {
+      try { localStorage.setItem(HIDE_KEY, JSON.stringify(boxes.filter(x => !x.checked).map(x => x.dataset.course))); } catch (e) {}
+      render();
+      const again = document.querySelector(`[data-course="${b.dataset.course}"]`); if (again) again.focus();
+    }));
+    sync();
   }
 
   function bindBackup(app) {
