@@ -10,7 +10,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
       pats: [44, 1, 6, 8, 7],
       en: { h: 'The basic sentence', p: [
         'Chinese verbs never change: no endings for I, you or she, and no past or future forms. Word order does the work, and it is the same as in English: who, then the verb, then what. <b>我叫王小月</b>, <b>我是学生</b>.',
-        '<b>是</b> only links two nouns. Adjectives come straight after the subject, usually with <b>很</b> in front: <b>今天很热</b>, never 今天是热. Here 很 often just means "is", not "very".',
+        '<b>是</b> only links two nouns. Adjectives come straight after the subject, usually with <b>很</b> in front: <b>今天很热</b>, never 今天是热. Here 很 is usually unstressed and does not really mean "very".',
         '<b>有</b> means both "to have" and "there is". Its negative is always <b>没有</b>, never 不有.',
         '<b>的</b> works like "\'s": <b>我的书</b> is "my book". With close family it is often left out: 我妈妈.',
         '---',
@@ -22,7 +22,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::place 有 noun;;<b>学校里有一个商店</b>;;There is a shop in the school.',
         '::noun 叫 name;;<b>我叫王小月</b>;;My name is Wang Xiaoyue.',
         '<b>Why 很 is needed.</b> A bare adjective sounds like a comparison: <b>这个大，那个小</b> means "this one is the big one, that one the small one". To simply describe something, put 很 in front and say it lightly; only a stressed 很 really means "very". The negative takes 不 instead, with no 很: <b>今天不热</b> (it is not hot today).',
-        '<b>"There is" starts with the place.</b> To say what is somewhere, the place comes first, then 有: <b>桌子上有一本书</b> (there is a book on the table). 有一本书在桌子上 is not Chinese.',
+        '<b>"There is" starts with the place.</b> To say what is somewhere, the place comes first, then 有: <b>桌子上有一本书</b> (there is a book on the table). 有一本书在桌子上 is not the natural way to say it.',
         '<b>When 的 drops.</b> Before family, close friends and groups you belong to, 的 is usually left out: <b>我妈妈</b>, <b>你哥哥</b>, <b>我朋友</b>, <b>我们学校</b>. Things you own keep it: <b>我的书</b>, <b>老师的电脑</b>. When the noun is already clear, 的 can end the phrase: <b>这本书是我的</b> (this book is mine).',
         '<b>Common mistakes for English speakers</b>',
         '是 before an adjective, because English needs "am": say <b>我很高兴</b> (I am happy), not 我是很高兴.',
@@ -31,7 +31,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
       ] },
       fr: { h: 'La phrase de base', p: [
         'Les verbes chinois ne changent jamais : pas de conjugaison selon la personne, pas de passé ni de futur. C\'est l\'ordre des mots qui compte, et il est le même qu\'en français : qui, puis le verbe, puis quoi. <b>我叫王小月</b>, <b>我是学生</b>.',
-        '<b>是</b> relie seulement deux noms. Un adjectif suit directement le sujet, en général précédé de <b>很</b> : <b>今天很热</b>, jamais 今天是热. Ici, 很 veut souvent juste dire « est », pas « très ».',
+        '<b>是</b> relie seulement deux noms. Un adjectif suit directement le sujet, en général précédé de <b>很</b> : <b>今天很热</b>, jamais 今天是热. Ici, 很 est en général inaccentué et ne veut pas vraiment dire « très ».',
         '<b>有</b> veut dire « avoir » et « il y a ». Sa négation est toujours <b>没有</b>, jamais 不有.',
         '<b>的</b> marque l\'appartenance : <b>我的书</b>, « mon livre ». Avec la famille proche, on l\'omet souvent : 我妈妈.',
         '---',
@@ -43,7 +43,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::lieu 有 nom;;<b>学校里有一个商店</b>;;Il y a un magasin dans l\'école.',
         '::nom 叫 nom propre;;<b>我叫王小月</b>;;Je m\'appelle Wang Xiaoyue.',
         '<b>Pourquoi il faut 很.</b> Un adjectif seul sonne comme une comparaison : <b>这个大，那个小</b>, « celui-ci est le grand, celui-là le petit ». Pour simplement décrire, on ajoute 很 et on le prononce légèrement ; seul un 很 appuyé veut vraiment dire « très ». À la négation, 不 remplace 很 : <b>今天不热</b> (il ne fait pas chaud aujourd\'hui).',
-        '<b>« Il y a » commence par le lieu.</b> Pour dire ce qui se trouve quelque part, le lieu vient d\'abord, puis 有 : <b>桌子上有一本书</b> (il y a un livre sur la table). 有一本书在桌子上 ne se dit pas.',
+        '<b>« Il y a » commence par le lieu.</b> Pour dire ce qui se trouve quelque part, le lieu vient d\'abord, puis 有 : <b>桌子上有一本书</b> (il y a un livre sur la table). 有一本书在桌子上 n\'est pas la tournure naturelle.',
         '<b>Quand 的 disparaît.</b> Devant la famille, les amis proches et les groupes dont on fait partie, on omet souvent 的 : <b>我妈妈</b>, <b>你哥哥</b>, <b>我朋友</b>, <b>我们学校</b>. Les objets possédés le gardent : <b>我的书</b>, <b>老师的电脑</b>. Quand le nom est évident, 的 peut finir la phrase : <b>这本书是我的</b> (ce livre est à moi).',
         '<b>Erreurs fréquentes des francophones</b>',
         '是 devant un adjectif, calqué sur « je suis » : dites <b>我很高兴</b> (je suis content), pas 我是很高兴.',
@@ -399,7 +399,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '"I don\'t want to" as 不要: that sounds like "don\'t!". Say <b>我不想去</b>.'
       ] },
       fr: { h: 'Vouloir, savoir, pouvoir', p: [
-        '<b>想</b> + verbe veut dire « aimerais », un souhait : <b>我想去中国</b>. <b>要</b> est plus ferme : + nom, « vouloir » (<b>我要一杯茶</b>) ; + verbe, « aller » ou « devoir ».',
+        '<b>想</b> + verbe veut dire « j\'aimerais », un souhait : <b>我想去中国</b>. <b>要</b> est plus ferme : + nom, « vouloir » (<b>我要一杯茶</b>) ; + verbe, « aller » ou « devoir ».',
         'Le « pouvoir » français se dit de trois façons. <b>会</b> : une compétence apprise, comme « savoir » (<b>他会说汉语</b>). <b>能</b> : être en mesure, ou c\'est possible (<b>明天你能来吗？</b>). <b>可以</b> : avoir le droit (<b>我可以坐这儿吗？</b>).',
         'Pour dire que vous ne voulez pas, employez <b>不想</b> ; 不要 veut le plus souvent dire « ne … pas ! ».',
         '---',
@@ -475,7 +475,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::口 kǒu;;people in a household;;我家有四口人',
         '::杯 bēi;;a cup or glass of a drink;;一杯茶, 两杯水',
         '::些 xiē;;some, an unknown amount;;这些书, 一些水果',
-        '<b>The order.</b> 这 / 那 / 哪 + number + measure word + noun: <b>这三个苹果</b> (these three apples), <b>那两本书</b>, <b>哪个</b>? With one thing, the 一 is dropped: 这个, not 这一个 (both are fine, but 这个 is usual).',
+        '<b>The order.</b> 这 / 那 / 哪 + number + measure word + noun: <b>这三个苹果</b> (these three apples), <b>那两本书</b>, <b>哪个</b>? With one thing, the 一 is usually dropped: 这个 is more common than 这一个.',
         '<b>No measure word when 这 stands alone.</b> <b>这是我的书</b> (this is my book): 这 is the subject, not a word before a noun.',
         '<b>两 or 二?</b> 两 before a measure word and for 2 o\'clock: 两个, 两本, 两点. 二 when counting, in dates and inside longer numbers: 一、二、三, 二月, 十二个, 二十二个.',
         '<b>Money.</b> Speech uses 块, written prices use 元: 三块钱 = ¥3. 钱 can be left out: <b>三块</b>. The tenth of a yuan is 毛 in speech.',
@@ -637,7 +637,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '<b>나이에는 동사가 필요 없어요</b>. <b>我二十岁</b>. 부정은 不是: 我不是二十岁. 几岁는 아이에게 쓰고, 어른에게는 <b>你多大了？</b>라고 물어요. 我二十岁了의 了는 "스무 살이 됐다".',
         '<b>한국어 화자가 자주 하는 실수</b>',
         '"~시"를 时로 쓰기: 시각은 <b>点</b>(八点). 小时는 "~시간"으로 길이를 나타내요.',
-        '한국어는 시각에 고유어 수를 쓰지만(두 시), 중국어는 같은 수를 써요. 다만 두 시는 二点이 아니라 <b>两点</b>.',
+        '한국어는 시각에 고유어 수를 쓰지만(두 시), 중국어는 숫자를 셀 때와 같은 수를 써요. 다만 두 시는 二点이 아니라 <b>两点</b>.',
         '"~일"을 말할 때 日 쓰기: 글에서는 日도 쓰지만, 말할 때는 <b>号</b>(五号). "~요일"은 <b>星期</b>.'
       ] }
     },
@@ -654,7 +654,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::end of sentence;;a change, something new;;<b>下雨了</b> (it has started raining)',
         '::end of sentence;;a change of state;;<b>我二十岁了</b> (I\'m twenty now)',
         '::不 … 了;;no longer;;<b>我不去了</b> (I\'m not going after all)',
-        '<b>Give the object some weight.</b> 我买了书 sounds unfinished, as if more is coming. Add a number or a description (<b>我买了一本书</b>), or move 了 to the end (<b>我买书了</b>, I went and bought books).',
+        '<b>Give the object some weight.</b> 我买了书 sounds unfinished, as if more is coming. Add a number or a description (<b>我买了一本书</b>), or move 了 to the end (<b>我买书了</b>, I\'ve bought books).',
         '<b>The negative drops 了.</b> 了 says it happened, 没 says it did not, so they never meet: <b>我没去</b>, not 我没去了. "Not yet" is <b>还没 … 呢</b>: 我还没吃饭呢.',
         '<b>了 is not a past tense.</b> Past habits and past states take no 了: <b>我以前在北京工作</b> (I used to work in Beijing), <b>昨天很冷</b> (it was cold yesterday). Verbs like 是, 在, 喜欢 and 想 do not take a completion 了 either.',
         '<b>In progress.</b> 正在, 在 or a final 呢 can each show it alone: <b>他在看书</b>, <b>他看书呢</b>. The negative is 没在: 他没在看书. States like 是 or 有 never take 正在.',
@@ -675,7 +675,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::fin de phrase;;un changement, du nouveau;;<b>下雨了</b> (il s\'est mis à pleuvoir)',
         '::fin de phrase;;un nouvel état;;<b>我二十岁了</b> (j\'ai vingt ans maintenant)',
         '::不 … 了;;ne … plus;;<b>我不去了</b> (finalement, je n\'y vais plus)',
-        '<b>Donnez du poids au complément.</b> 我买了书 sonne inachevé, comme si la suite allait venir. Ajoutez un nombre ou une précision (<b>我买了一本书</b>), ou mettez 了 à la fin (<b>我买书了</b>, je suis allé acheter des livres).',
+        '<b>Donnez du poids au complément.</b> 我买了书 sonne inachevé, comme si la suite allait venir. Ajoutez un nombre ou une précision (<b>我买了一本书</b>), ou mettez 了 à la fin (<b>我买书了</b>, j\'ai acheté des livres).',
         '<b>La négation perd 了.</b> 了 dit que c\'est arrivé, 没 que ce n\'est pas arrivé : ils ne vont jamais ensemble. <b>我没去</b>, pas 我没去了. « Pas encore » se dit <b>还没 … 呢</b> : 我还没吃饭呢.',
         '<b>了 n\'est pas un temps du passé.</b> Les habitudes et les états passés n\'en prennent pas : <b>我以前在北京工作</b> (avant, je travaillais à Pékin), <b>昨天很冷</b> (il faisait froid hier). Les verbes comme 是, 在, 喜欢 ou 想 ne prennent pas non plus le 了 d\'accomplissement.',
         '<b>En cours.</b> 正在, 在 ou un 呢 final suffisent chacun : <b>他在看书</b>, <b>他看书呢</b>. La négation est 没在 : 他没在看书. Les états comme 是 ou 有 ne prennent jamais 正在.',
@@ -683,7 +683,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '<b>Erreurs fréquentes des francophones</b>',
         'Mettre 了 partout où le français a un passé composé ou un imparfait : dites <b>我昨天很忙</b>, pas 我昨天很忙了 (« je suis devenu occupé »).',
         'Garder 了 à la négation : dites <b>我没买</b>, pas 我没买了.',
-        'Calquer « être en train de » sur 是 : dites <b>他是老师</b>, pas 他正在是老师.'
+        'Employer 正在 avec 是 ou 有 : dites <b>他是老师</b>, pas 他正在是老师.'
       ] },
       ja: { h: '完了・進行中・もう一度', p: [
         '動詞 + <b>了</b> は動作が終わったことを表します。<b>我买了一本书</b>。過去形ではないので、昔の習慣などは 了 を付けずに言うことが多いです。',
@@ -696,7 +696,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         '::文末;;変化・新しい状況;;<b>下雨了</b>（雨が降ってきた）',
         '::文末;;状態の変化;;<b>我二十岁了</b>（二十歳になった）',
         '::不 … 了;;もう〜しない;;<b>我不去了</b>（やっぱり行かない）',
-        '<b>目的語に重みを</b>。我买了书 だけだと、話が続きそうで落ち着きません。数や説明を付けるか（<b>我买了一本书</b>）、了 を文末に置きます（<b>我买书了</b>、本を買ってきた）。',
+        '<b>目的語に重みを</b>。我买了书 だけだと、話が続きそうで落ち着きません。数や説明を付けるか（<b>我买了一本书</b>）、了 を文末に置きます（<b>我买书了</b>、本を買った）。',
         '<b>否定では 了 が消える</b>。了 は「起きた」、没 は「起きなかった」なので一緒に使えません。<b>我没去</b>。我没去了 とは言いません。「まだ」は <b>还没 … 呢</b>：我还没吃饭呢。',
         '<b>了 は過去形ではありません</b>。過去の習慣や状態には付けません：<b>我以前在北京工作</b>（以前北京で働いていた）、<b>昨天很冷</b>（昨日は寒かった）。是・在・喜欢・想 のような動詞にも完了の 了 は付きません。',
         '<b>進行中</b>。正在・在・文末の 呢 は、それぞれ一つでも使えます：<b>他在看书</b>、<b>他看书呢</b>。否定は 没在：他没在看书。是・有 のような状態には 正在 を付けません。',
@@ -755,7 +755,7 @@ window.ZH_GRAMMAR_LESSONS.hsk1 = [
         'Avec les deux, 也 vient en premier : 我们也都是学生.',
         '---',
         '<b>和 ne relie que des noms.</b> Il ne relie ni deux verbes, ni deux adjectifs, ni deux phrases. « Je chante et je danse » ne se dit pas 我唱歌和跳舞 ; deux phrases se suivent simplement, avec une virgule : <b>我是学生，他是老师</b>.',
-        '<b>都 regarde en arrière.</b> Il reprend les personnes ou les choses citées avant lui, qui viennent donc en premier : <b>我和妹妹都喜欢猫</b> (ma petite sœur et moi aimons toutes les deux les chats), <b>这些书都很好</b>.',
+        '<b>都 regarde en arrière.</b> Il reprend les personnes ou les choses citées avant lui, qui viennent donc en premier : <b>我和妹妹都喜欢猫</b> (ma petite sœur et moi aimons tous les deux les chats), <b>这些书都很好</b>.',
         '<b>À la négation, l\'ordre compte.</b>',
         '::Ordre;;Sens;;Exemple',
         '::也不;;non plus;;<b>我也不去</b> (je n\'y vais pas non plus)',
