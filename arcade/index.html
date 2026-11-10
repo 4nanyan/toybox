@@ -504,6 +504,37 @@
     @keyframes press { 0% { opacity: 1; } 100% { opacity: 0; } }
     .calm .highway.beat, .calm .note.enter, .calm .lane.down::after { animation: none; }
     @media (prefers-reduced-motion: reduce) { .highway.beat, .note.enter, .burst, .lane.down::after { animation: none; } }
+
+    /* ---------- Lane rush ---------- */
+    .game.rush .highway { width: calc(100% - 24px);
+      background-image: repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), rgba(255, 255, 255, 0.08) calc(25% - 1px), rgba(255, 255, 255, 0.08) 25%), linear-gradient(180deg, rgba(var(--neon-rgb), 0.015), rgba(var(--neon-rgb), 0.1)); }
+    .rnotes { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+    .rnote { position: absolute; top: 0; width: calc((100% - 24px) / 4 - 10px); height: 58px; display: grid; place-items: center; padding: 4px 6px; overflow: hidden; border-radius: 13px; text-align: center;
+      font-weight: 800; font-size: 21px; line-height: 1.15; word-break: break-word; will-change: transform;
+      background: linear-gradient(180deg, rgba(255,255,255,0.1), rgba(255,255,255,0) 50%), linear-gradient(180deg, #24213b, #151423);
+      box-shadow: inset 0 -4px 0 rgba(var(--neon-rgb), 0.95), inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.5), 0 6px 16px rgba(var(--neon-rgb), 0.3); }
+    .rnote:lang(ko), .rnote span:lang(ko) { font-size: inherit; }
+    .rnote.enter { animation: noteIn 0.2s cubic-bezier(.2,1.4,.4,1); }
+    .rnote.hit { animation: noteHit 0.22s ease-in forwards; }
+    .rnote.missed, .rnote.wrongnote { animation: noteMiss 0.45s ease-in forwards; }
+    .rnote.pass { opacity: 0; transition: opacity 0.3s; }
+    .rnote.show { box-shadow: inset 0 0 0 2.5px var(--cyan), 0 0 20px rgba(46, 230, 214, 0.65); }
+    .game.fever .rnote { box-shadow: inset 0 -4px 0 var(--gold), inset 0 0 0 1.5px rgba(255, 210, 63, 0.6), 0 6px 18px rgba(255, 210, 63, 0.3); }
+    .note.target { top: 8px; height: 84px; z-index: 2; transform: translate(-50%, 0); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.55), 0 8px 24px rgba(0, 0, 0, 0.5); }
+    .note.target[hidden] { display: none; }
+    .note.target.enter { animation: noteIn 0.22s cubic-bezier(.2,1.4,.4,1); }
+    .note.target::after { display: none; }
+    .game.rush .score { left: auto; right: 16px; top: calc(var(--top0, 100px) - 2px); font-size: 15px; text-align: right; opacity: 0.75; }
+    .game.rush .lanes { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .lane.pad { height: 66px; padding: 0; background: linear-gradient(180deg, #23203a, var(--panel)); }
+    .lane.pad .key { left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 18px; color: var(--text-2); }
+    .lane.pad .key i { display: none; }
+    .lane-burst { width: calc((100% - 24px) / 4 + 30px) !important; margin-left: calc(((100% - 24px) / 4 + 30px) / -2) !important; transform: none; }
+    .calm .rnote.enter, .calm .note.target.enter { animation: none; }
+    .extra-modes { grid-template-columns: repeat(3, 1fr); }
+    .extra-modes .mode { padding: 8px 4px; font-size: 13px; line-height: 1.2; }
+    .extra-modes .mode-est { font-size: 11px; }
+    .mode.rush { color: var(--text); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.8), 0 0 14px rgba(var(--neon-rgb), 0.25); }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -568,6 +599,8 @@
       <div class="combo" id="combo" aria-hidden="true"></div>
       <div class="hitline" id="hitline" aria-hidden="true"></div>
       <div id="notes"></div>
+      <div class="rnotes" id="rnotes" aria-hidden="true"></div>
+      <div class="note target" id="target" hidden></div>
       <div class="judge" id="judge" role="status"></div>
       <div class="count" id="count" aria-hidden="true"></div>
       <div class="score" id="score" aria-hidden="true"></div>
@@ -580,7 +613,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-10.2"></script>
+  <script src="i18n.js?v=2026-11-10.4"></script>
   <script src="../shared/review.js?v=2026-11-10.2"></script>
   <script>
   (() => {
@@ -1102,6 +1135,7 @@
     window.toyboxArcadeAudio = () => (Audio.ctx ? Audio.ctx.state : 'none');
     // For tests: the beat clock and the lane of the right answer of the card falling now (read-only)
     window.toyboxArcadeBeat = () => (G && G.note && !G.note.done ? { start: G.start, beatMs: G.beatMs, born: G.note.born, fallMs: G.fallMs, lane: G.note.q.opts.indexOf(G.note.q.right) } : null);
+    window.toyboxArcadeRush = () => { const n = G && G.rush && G.rnotes.find(x => x.right && !x.done); return n ? { arrive: n.arrive, lane: n.lane, wrong: (G.rnotes.find(x => !x.right && !x.done) || {}) } : null; };
 
     // ---------- Loading track data ----------
     const cache = {};
@@ -1250,7 +1284,7 @@
       const byHz = groupBy(rows, r => r[0], r => zhMean(r, chengyu));
       return { rows, make: r => {
         const m = zhMean(r, chengyu);
-        return Math.random() < 0.5
+        return Math.random() < 0.5 && !(G && G.rush)
           ? { label: T.qMeaning, html: esc(r[0]), cls: r[0].length <= 4 ? 'big' : '', sub: r[1], right: m, opts: shuffle([m, ...others(means, m, 3, byHz.get(r[0]))]), laneCls: 'small', lang: 'zh-CN', optLang: meanLang() }
           : { label: T.qWord, html: esc(m), cls: m.length > 40 ? 'long' : '', sub: '', right: r[0], opts: shuffle([r[0], ...others(hz, r[0], 3, byMean.get(m))]), laneCls: r[0].length <= 4 ? 'big' : '', lang: meanLang(), optLang: 'zh-CN' };
       } };
@@ -1394,6 +1428,7 @@
         <div class="extra-modes">
           <button type="button" class="mode" data-start="time" ${n ? '' : 'disabled'}>${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${n ? '' : 'disabled'}>${esc(T.modeAll)}${n ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}</button>
+          <button type="button" class="mode rush" data-start="rush" ${n ? '' : 'disabled'}>${esc(T.modeRush)}<small class="mode-est">${esc(T.rushEst)}</small>${modeBest(t, 'rush')}</button>
         </div>
         <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
@@ -1430,6 +1465,7 @@
         <div class="extra-modes">
           <button type="button" class="mode" data-start="time">${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${songs ? '' : 'disabled'}>${esc(T.modeAll)}${estMinutes(c, t) ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}${modeBest(t, 'all')}</button>
+          <button type="button" class="mode rush" data-start="rush">${esc(T.modeRush)}<small class="mode-est">${esc(T.rushEst)}</small>${modeBest(t, 'rush')}</button>
         </div>`;
       } else {
         // Stages of the open pack, like songs on an album
@@ -1570,6 +1606,8 @@
 
     // ---------- Game ----------
     let G = null;
+    // Timed modes: 60 seconds, from the whole pack (the lane rush is one too)
+    const timed = m => m === 'time' || m === 'rush';
     // mode: 'song' (the selected stage, to the end), 'time' (60 s from the whole pack), 'all' (the whole pack)
     async function start(mode) {
       if (COURSES[view.course].tracks[view.track].kind === 'soon') return;
@@ -1589,26 +1627,30 @@
       Music.stop();
       const pool = buildPool(c, t, data);
       const song = mode === 'song' ? songsOf(c, t)[view.song] : null;
-      const deck = makeDeck(pool, mode === 'time' ? 'time' : 'all', song);
+      const deck = makeDeck(pool, timed(mode) ? 'time' : 'all', song);
       const fallMs = beatMs * fallBeatsOf(D, beatMs, t);
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: TIMING[prefs.diff], deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: mode === 'rush', rnotes: [], rq: null };
+      $('game').classList.toggle('rush', G.rush);
+      $('target').hidden = !G.rush; $('target').innerHTML = '';
       renderLife();
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
-      G.ghost = mode === 'time' && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, 'time') : null;
+      G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, mode) : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
       $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
+      $('rnotes').innerHTML = '';
       renderCombo(); renderScore();
-      $('time').textContent = G.mode !== 'time' ? `0/${deck.total}` : '1:00';
+      if (G.rush) $('lanes').innerHTML = [0, 1, 2, 3].map(i => `<button type="button" class="lane pad" data-lane="${i}" aria-label="${i + 1}"><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span></button>`).join('');
+      $('time').textContent = !timed(G.mode) ? `0/${deck.total}` : '1:00';
       $('time').classList.remove('soon');
       // A one-bar count-in on the beat
       for (let i = 0; i < 4; i++) setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
         Audio.kick();
-        $('count').innerHTML = `<span>${i < 3 ? 3 - i : 'GO'}</span><small class="count-tip">${esc(T.beatTip)}</small>`;
+        $('count').innerHTML = `<span>${i < 3 ? 3 - i : 'GO'}</span><small class="count-tip">${esc(G.rush ? T.rushTip : T.beatTip)}</small>`;
       }, i * beatMs);
       setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
@@ -1645,8 +1687,8 @@
     function loop(now) {
       if (!G || G.over) return;
       const el = now - G.start;
-      const left = G.mode !== 'time' ? 1 : Math.max(0, ROUND_MS - el);
-      if (G.mode !== 'time') {
+      const left = !timed(G.mode) ? 1 : Math.max(0, ROUND_MS - el);
+      if (!timed(G.mode)) {
         $('time').textContent = `${G.deck.done}/${G.deck.total}`;
       } else {
         const sec = Math.ceil(left / 1000);
@@ -1661,13 +1703,15 @@
         if (!Music.playing()) { Audio.kick(); setTimeout(() => { if (G && !G.over) Audio.hat(); }, G.beatMs / 2); }
         const hl = $('hitline'); hl.classList.remove('pulse'); void hl.offsetWidth; hl.classList.add('pulse');
         // New cards spawn on a beat
-        if (!G.note && !G.lock) { spawn(now, G.start + b * G.beatMs); if (G.over) return; }
+        if (G.rush) { if (!G.rq && !G.lock) { rushPhrase(b); if (G.over) return; } }
+        else if (!G.note && !G.lock) { spawn(now, G.start + b * G.beatMs); if (G.over) return; }
         beatFx();
       }
       drawBeats(now);
       // Life drains while a card falls (scaled to its fall time), so waiting until the last moment costs life;
       // never between cards or during a pause
-      if (!G.failed && G.note && !G.note.done) {
+      if (G.rush) rushFrame(now);
+      if (!G.failed && ((G.note && !G.note.done) || (G.rush && G.rq))) {
         const dt = Math.min(100, now - (G.lifeT || now));
         G.life = Math.max(0, G.life - LIFE_DRAIN[G.diff] * dt / G.fallMs);
         if (G.life <= 0) lifeOut();
@@ -1683,7 +1727,7 @@
         G.note.el.style.setProperty('--y', `${y}px`);
         if (now - G.note.born > G.fallMs + G.win[1]) judge(null);
       }
-      if (G.mode === 'time') {
+      if (timed(G.mode)) {
         while (G.curve.length < Math.min(12, Math.floor(el / 5000))) G.curve.push(G.score);
         if (G.ghost && now - G.paceAt > 120) { G.paceAt = now; renderPace(el); }
       }
@@ -1753,12 +1797,111 @@
         n.el.remove(); G.note = null; G.lock = false;
       }, ok ? 260 : 700);
     }
+
+    // ---------- Lane rush ----------
+    // The question stays at the top; its four answers fall one per beat, each in its own lane. Hit the lane as the
+    // right answer reaches the line, timed like the other modes. A wrong lane, or the right answer let through, is a
+    // MISS; wrong answers left alone simply pass
+    const laneX = i => `calc(12px + (100% - 24px) * ${(0.125 + i * 0.25).toFixed(3)})`;
+    function rushPhrase(b) {
+      const q = G.next();
+      if (!q) { finish(); return; }
+      G.rq = q;
+      const tg = $('target');
+      tg.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
+      fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
+      if (!prefs.calm) { tg.classList.remove('enter'); void tg.offsetWidth; tg.classList.add('enter'); }
+      // Answers start falling just below the question
+      G.top0 = tg.offsetTop + tg.offsetHeight + 8;
+      $('stage').style.setProperty('--top0', G.top0 + 'px');
+      const lanes = shuffle([0, 1, 2, 3]);
+      q.opts.forEach((o, i) => {
+        const born = G.start + (b + 1 + i) * G.beatMs;
+        G.rnotes.push({ q, text: o, lane: lanes[i], right: o === q.right, born, arrive: born + G.fallMs, el: null, done: false });
+      });
+    }
+    function rushFrame(now) {
+      const ly = lineY(), late = G.win[1] * 1.6;
+      G.rnotes.forEach(n => {
+        if (n.done) return;
+        if (!n.el && now >= n.born) {
+          n.el = document.createElement('div');
+          n.el.className = 'rnote' + (prefs.calm ? '' : ' enter');
+          n.el.style.left = laneX(n.lane);
+          n.el.innerHTML = `<span lang="${n.q.optLang || n.q.lang}">${esc(n.text)}</span>`;
+          $('rnotes').appendChild(n.el);
+          fit(n.el.firstChild, () => n.el.scrollHeight <= n.el.clientHeight + 1 && n.el.scrollWidth <= n.el.clientWidth + 1, 11);
+          G.noteH = n.el.offsetHeight;
+        }
+        if (!n.el) return;
+        const h = n.el.offsetHeight, f = (now - n.born) / G.fallMs, y = (G.top0 || 0) + (ly - h - (G.top0 || 0)) * f;
+        n.el.style.transform = `translate(-50%, ${y.toFixed(1)}px)`;
+        n.el.style.setProperty('--y', `${y.toFixed(1)}px`);
+        if (now > n.arrive + late) {
+          n.done = true;
+          if (n.right) rushResolve('MISS', n, null);
+          else { n.el.classList.add('pass'); const el = n.el; setTimeout(() => el.remove(), 320); }
+        }
+      });
+      G.rnotes = G.rnotes.filter(n => !n.done);
+    }
+    function rushTap(lane, at) {
+      const t = at || performance.now(), late = G.win[1] * 1.6;
+      let best = null;
+      G.rnotes.forEach(n => { if (!n.done && n.el && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
+      if (!best) return; // nothing near the line in this lane: the tap does nothing
+      best.done = true;
+      if (!best.right) { rushResolve('MISS', best, lane); return; }
+      const off = t - best.arrive;
+      const grade = Math.abs(off) <= G.win[0] ? 'PERFECT' : Math.abs(off) <= G.win[1] ? 'GREAT' : 'GOOD';
+      best.timing = grade !== 'PERFECT' ? (off < 0 ? 'EARLY' : 'LATE') : '';
+      rushResolve(grade, best, lane);
+    }
+    function rushResolve(grade, n, lane) {
+      const ok = grade !== 'MISS', q = n.q;
+      G.counts[grade]++; G.total++;
+      G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
+      // The question's other answers clear away; after a miss the right one lights up for a moment
+      G.rnotes.forEach(x => {
+        if (x.q !== q || x === n) return;
+        x.done = true;
+        if (!x.el) return;
+        const showIt = x.right && !ok;
+        x.el.classList.add(showIt ? 'show' : 'pass');
+        const el = x.el; setTimeout(() => el.remove(), showIt ? 800 : 320);
+      });
+      G.rnotes = G.rnotes.filter(x => !x.done);
+      const pad = lane === null ? null : document.querySelector(`[data-lane="${lane}"]`);
+      if (ok) {
+        G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
+        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1));
+        G.score += gain; renderScore(); popScore(lane, gain); Audio.hit(G.combo);
+        n.el.classList.add('hit');
+        if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 240); sparks(pad); }
+        burst(grade, lane);
+        if (grade === 'PERFECT' && !prefs.calm) { const hl = $('hitline'); hl.classList.remove('perfect'); void hl.offsetWidth; hl.classList.add('perfect'); }
+        buzz(grade === 'PERFECT' ? 14 : 8);
+      } else {
+        if (G.combo >= 5) shatter(G.combo);
+        G.combo = 0; G.deck.requeue(q.idx); Audio.scratch(); buzz([30, 40, 30]);
+        if (n.el) n.el.classList.add(n.right ? 'missed' : 'wrongnote');
+        if (pad) { pad.classList.add('wrong'); setTimeout(() => pad.classList.remove('wrong'), 420); }
+      }
+      if (n.el) { const el = n.el; setTimeout(() => el.remove(), ok ? 260 : 600); }
+      setFever(); lifeStep(grade); renderCombo();
+      showJudge(grade, n);
+      renderLiveRank();
+      if (ok && MILESTONES.has(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
+      G.rq = null; G.lock = true;
+      const id = G.id;
+      setTimeout(() => { if (G && !G.over && G.id === id) G.lock = false; }, ok ? 150 : 600);
+    }
     function popScore(lane, gain) {
       if (prefs.calm || lane === null) return;
       const el = document.createElement('span');
       el.className = `pop-score lv${G.fever}`;
       el.textContent = `+${gain.toLocaleString()}`;
-      el.style.left = `${lane % 2 ? 75 : 25}%`; el.style.top = `${lineY() - 30}px`; // above the pressed button of the 2x2 pad
+      el.style.left = G.rush ? laneX(lane) : `${lane % 2 ? 75 : 25}%`; el.style.top = `${lineY() - 30}px`; // above the pressed button
       $('stage').appendChild(el);
       setTimeout(() => el.remove(), 800);
     }
@@ -1863,16 +2006,17 @@
       const j = $('judge');
       j.className = 'judge'; void j.offsetWidth;
       const tags = n && g !== 'MISS' ? `${n.timing ? `<i class="jt ${n.timing}">${n.timing}</i>` : ''}${n.fast ? '<i class="jt FAST">FAST</i>' : ''}` : '';
-      j.innerHTML = g === 'MISS' ? `MISS<span class="judge-ans">${esc(T.answer)}: ${esc(G.note ? G.note.q.right : '')}</span>` : `${g}!${tags ? `<span class="judge-tags">${tags}</span>` : ''}`;
+      j.innerHTML = g === 'MISS' ? `MISS<span class="judge-ans">${esc(T.answer)}: ${esc(n && n.q ? n.q.right : '')}</span>` : `${g}!${tags ? `<span class="judge-tags">${tags}</span>` : ''}`;
       j.className = `judge show ${g}`;
     }
     // Android phones buzz on hits and misses (iPhones have no web vibration); calm mode stays still
     const buzz = p => { if (prefs.calm) return; try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
     // A ring bursts from the hit line where the card landed: gold for PERFECT, theme colours for the rest
-    function burst(grade) {
+    function burst(grade, lane) {
       if (prefs.calm) return;
       const b = document.createElement('div');
-      b.className = `burst ${grade}${G.fever ? ' fev' : ''}`;
+      b.className = `burst ${grade}${G.fever ? ' fev' : ''}${G.rush ? ' lane-burst' : ''}`;
+      if (G.rush && lane != null) b.style.left = laneX(lane);
       b.style.top = `${lineY()}px`;
       $('stage').appendChild(b);
       setTimeout(() => b.remove(), 520);
@@ -1887,7 +2031,7 @@
     function drawBeats(now) {
       const box = $('beats');
       if (box.childElementCount !== BEAT_LINES) box.innerHTML = '<i></i>'.repeat(BEAT_LINES);
-      const ly = lineY(), h = G.noteH || 88, speed = Math.max(0.01, (ly - h) / G.fallMs), el = now - G.start;
+      const ly = lineY(), h = G.noteH || 88, speed = Math.max(0.01, (ly - h - (G.top0 || 0)) / G.fallMs), el = now - G.start;
       const k0 = Math.floor(el / G.beatMs);
       [...box.children].forEach((ln, i) => {
         const k = k0 + i, y = ly - (G.start + k * G.beatMs - now) * speed;
@@ -1955,16 +2099,16 @@
       const fc = G.total > 0 && G.counts.MISS === 0;
       const failed = G.failed, rank = failed ? 'F' : rankOf(acc, fc);
       // Records count finished runs only (an all-cards run stopped early doesn't), and never a run whose life ran out
-      const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (G.mode === 'time' && G.allBoxes));
+      const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (timed(G.mode) && G.allBoxes));
       const recMode = G.song ? songMode(G.song) : G.mode;
       const prev = getBest(G.t, G.diff, recMode);
-      if (G.mode === 'time') while (G.curve.length < 12) G.curve.push(G.score);
-      const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: G.mode === 'time' ? G.curve : undefined });
+      if (timed(G.mode)) while (G.curve.length < 12) G.curve.push(G.score);
+      const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
       const songs = songsOf(G.c, G.t);
       const nextSong = G.song && songs[G.song.n] ? songs[G.song.n] : null;
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
-        <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
+        <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : G.rush ? T.modeRush : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
         ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
         <div class="result-score" id="rscore" data-to="${G.score}">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
@@ -2076,7 +2220,7 @@
       const st = e.target.closest('[data-start]');
       if (st && !st.disabled) { start(st.dataset.start); return; }
       // Quitting an all-cards run shows how far it got; a 60-second round just goes back
-      if (e.target.closest('#quit')) { if (G && !G.over && G.mode !== 'time' && G.start) finish(true); else toLobby(); return; }
+      if (e.target.closest('#quit')) { if (G && !G.over && !timed(G.mode) && G.start) finish(true); else toLobby(); return; }
       if (e.target.closest('#back')) { toLobby(); return; }
       if (e.target.closest('#paused')) { resume(); return; }
 
@@ -2088,6 +2232,7 @@
     $('lanes').addEventListener('pointerdown', e => {
       const b = e.target.closest('[data-lane]');
       Audio.init();
+      if (b && G && !G.over && G.rush && G.start && !G.pausedAt) { e.preventDefault(); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 110); rushTap(Number(b.dataset.lane), e.timeStamp); return; }
       if (b && G && !G.over && G.note && !G.note.done) { e.preventDefault(); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 110); judge(Number(b.dataset.lane), e.timeStamp); }
     });
     document.addEventListener('keydown', e => {
@@ -2099,6 +2244,12 @@
       if (!$('game').hidden) {
         const lane = LANE_CODES[e.code];
         if (lane !== undefined || e.code === 'Space') e.preventDefault(); // no page scrolling from arrows or Space
+        if (lane !== undefined && G && G.rush && G.start && !G.pausedAt) {
+          const b = document.querySelector(`[data-lane="${lane}"]`);
+          if (b) { b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 90); }
+          rushTap(lane, e.timeStamp);
+          return;
+        }
         if (lane !== undefined && G && G.note && !G.note.done) {
           const b = document.querySelector(`[data-lane="${lane}"]`);
           if (b) { b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 90); judge(lane, e.timeStamp); }
@@ -2191,6 +2342,7 @@
       const gap = performance.now() - G.pausedAt;
       G.start += gap;
       if (G.note) G.note.born += gap;
+      if (G.rush) G.rnotes.forEach(n => { n.born += gap; n.arrive += gap; });
       G.pausedAt = null;
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {

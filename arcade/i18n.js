@@ -10,7 +10,7 @@ window.ARCADE_I18N = {
   ],
   ui: {
     en: {
-      stage: n => `Stage ${n}`, stages: n => `${n} stages`, chooseStage: 'CHOOSE A STAGE', nextStage: n => `NEXT · STAGE ${n}`, stagesOf: x => `${x} stages`, mix: 'mix of the whole pack', cyIdioms: 'Idioms (chengyu)', cyPhrases: 'Sayings and slang', zhTopics: { expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films' },
+      stage: n => `Stage ${n}`, stages: n => `${n} stages`, chooseStage: 'CHOOSE A STAGE', nextStage: n => `NEXT · STAGE ${n}`, stagesOf: x => `${x} stages`, mix: 'whole pack, mixed', cyIdioms: 'Idioms (chengyu)', cyPhrases: 'Sayings and slang', zhTopics: { expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `about ${m} min`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `about ${h} h`)(h + 1) : m ? `about ${h} h ${m} min` : `about ${h} h`; },
       longRun: 'Long run: leaving the app pauses it, and ✕ shows how far you got.',
       modeTime: '60 seconds', modeAll: 'All cards', modeTimeHint: 'As many cards as you can in 60 seconds.', modeAllHint: 'Every card once, to the end. Misses come back later.',
@@ -21,7 +21,7 @@ window.ARCADE_I18N = {
       play: 'PLAY', playAgain: 'PLAY AGAIN', tracks: 'Tracks', home: 'Toybox',
       calm: 'Calm mode', calmHint: 'No flashing, shaking or sparks', sound: 'Sound', language: 'Language',
       items: n => `${n} cards`, combo: 'COMBO', maxCombo: 'Max combo', accuracy: 'Accuracy', time: 'Time',
-      how: 'Pick the right answer before the card reaches the line. Tap it on the beat, as a beat line crosses the hit line, for PERFECT; the earlier you answer, the bigger the speed bonus. Keys: 1–4 / QWER / ←↑↓→.', beatTip: 'Answer, then tap on the beat', settings: 'Settings', close: 'Close', howTitle: 'How to play',
+      how: 'Pick the right answer before the card reaches the line. Tap it on the beat, as a beat line crosses the hit line, for PERFECT; the earlier you answer, the bigger the speed bonus. Keys: 1–4 / QWER / ←↑↓→.', beatTip: 'Answer, then tap on the beat', modeRush: 'Lane rush', rushEst: '4 lanes · 60 s', rushTip: 'Hit its lane as the right answer reaches the line', settings: 'Settings', close: 'Close', howTitle: 'How to play',
       qMeaning: 'Meaning?', qWord: 'Which word?', qGap: 'Fill the gap', qTone: 'Which tone?', qReading: 'Reading?', qChar: 'Which character?',
       loading: 'Loading…', loadFailed: 'Could not load this track. Check the connection and try again.',
       study: 'Study mode', prev: 'Previous track', next: 'Next track', answer: 'Answer',
@@ -32,7 +32,7 @@ window.ARCADE_I18N = {
       mineNote: 'Records count 60-second runs with all boxes. Playing here does not move words between review boxes.', stopped: 'STOPPED', life: 'Life', lifeZero: 'When life runs out', lifeGo: 'Keep playing', lifeStop: 'End the run', lifeGoHint: 'Even at zero you play on to the end. Only a run where life hit zero is not recorded.', lifeStopHint: 'The run ends at once, like a classic rhythm game.', failed: 'FAILED', failedNote: 'Life ran out, so this run is not recorded.', notRecorded: 'Not recorded'
     },
     fr: {
-      stage: n => `Étape ${n}`, stages: n => `${n} étapes`, chooseStage: 'CHOISIR UNE ÉTAPE', nextStage: n => `SUIVANT · ÉTAPE ${n}`, stagesOf: x => `Étapes de ${x}`, mix: 'mélange de tout le pack', cyIdioms: 'Expressions (chengyu)', cyPhrases: 'Dictons et argot', zhTopics: { expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films' },
+      stage: n => `Étape ${n}`, stages: n => `${n} étapes`, chooseStage: 'CHOISIR UNE ÉTAPE', nextStage: n => `SUIVANT · ÉTAPE ${n}`, stagesOf: x => `Étapes de ${x}`, mix: 'tout le pack', cyIdioms: 'Expressions (chengyu)', cyPhrases: 'Dictons et argot', zhTopics: { expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `environ ${m} min`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `environ ${h} h`)(h + 1) : m ? `environ ${h} h ${m} min` : `environ ${h} h`; },
       longRun: 'Partie longue : quitter l\'appli la met en pause, et ✕ montre où vous en êtes.',
       modeTime: '60 secondes', modeAll: 'Toutes les cartes', modeTimeHint: 'Le plus de cartes possible en 60 secondes.', modeAllHint: 'Chaque carte une fois, jusqu\'au bout. Les erreurs reviennent plus tard.',
@@ -43,7 +43,7 @@ window.ARCADE_I18N = {
       play: 'JOUER', playAgain: 'REJOUER', tracks: 'Pistes', home: 'Toybox',
       calm: 'Mode calme', calmHint: 'Ni clignotements, ni secousses, ni étincelles', sound: 'Son', language: 'Langue',
       items: n => `${n} cartes`, combo: 'COMBO', maxCombo: 'Combo max', accuracy: 'Précision', time: 'Temps',
-      how: 'Choisissez la bonne réponse avant que la carte n’atteigne la ligne. Touchez-la en rythme, quand une ligne de temps croise la ligne de frappe, pour un PERFECT ; plus vous répondez tôt, plus le bonus de vitesse est grand. Touches : 1–4 / QWER / ←↑↓→ (même position sur AZERTY).', beatTip: 'Répondez, en rythme', settings: 'Réglages', close: 'Fermer', howTitle: 'Comment jouer',
+      how: 'Choisissez la bonne réponse avant que la carte n’atteigne la ligne. Touchez-la en rythme, quand une ligne de temps croise la ligne de frappe, pour un PERFECT ; plus vous répondez tôt, plus le bonus de vitesse est grand. Touches : 1–4 / QWER / ←↑↓→ (même position sur AZERTY).', beatTip: 'Répondez, en rythme', modeRush: 'Rush en couloirs', rushEst: '4 couloirs · 60 s', rushTip: 'Frappez son couloir quand la bonne réponse touche la ligne', settings: 'Réglages', close: 'Fermer', howTitle: 'Comment jouer',
       qMeaning: 'Quel sens ?', qWord: 'Quel mot ?', qGap: 'Complétez', qTone: 'Quel ton ?', qReading: 'Quelle lecture ?', qChar: 'Quel caractère ?',
       loading: 'Chargement…', loadFailed: 'Impossible de charger cette piste. Vérifiez la connexion et réessayez.',
       study: 'Mode étude', prev: 'Piste précédente', next: 'Piste suivante', answer: 'Réponse',
@@ -54,7 +54,7 @@ window.ARCADE_I18N = {
       mineNote: 'Les records comptent les parties de 60 secondes avec toutes les boîtes. Jouer ici ne change pas les boîtes de révision.', stopped: 'ARRÊTÉ', life: 'Vie', lifeZero: 'Quand la vie est vide', lifeGo: 'Continuer', lifeStop: 'Arrêter la partie', lifeGoHint: 'Même à zéro, vous jouez jusqu\'au bout. Seule une partie où la vie est tombée à zéro n\'est pas enregistrée.', lifeStopHint: 'La partie s\'arrête aussitôt, comme dans un jeu de rythme classique.', failed: 'ÉCHEC', failedNote: 'Plus de vie : cette partie n\'est pas enregistrée.', notRecorded: 'Non enregistré'
     },
     'zh-Hans': {
-      stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整个曲包混合', cyIdioms: '成语', cyPhrases: '俗语和口语', zhTopics: { expressions: '口语表达', address: '称呼', screen: '影视剧词汇' },
+      stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整包随机', cyIdioms: '成语', cyPhrases: '俗语和口语', zhTopics: { expressions: '口语表达', address: '称呼', screen: '影视剧词汇' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `约 ${m} 分钟`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `约 ${h} 小时`)(h + 1) : m ? `约 ${h} 小时 ${m} 分钟` : `约 ${h} 小时`; },
       longRun: '时间较长：离开应用会自动暂停，点 ✕ 可以看到进度。',
       modeTime: '60 秒', modeAll: '全部卡片', modeTimeHint: '60 秒内尽量多答。', modeAllHint: '每张卡出现一次，直到全部完成。答错的稍后再出现。',
@@ -65,7 +65,7 @@ window.ARCADE_I18N = {
       play: '开始', playAgain: '再来一局', tracks: '曲目', home: 'Toybox',
       calm: '平静模式', calmHint: '不闪烁、不震动、无火花', sound: '声音', language: '语言',
       items: n => `${n} 张卡`, combo: 'COMBO', maxCombo: '最大连击', accuracy: '准确率', time: '时间',
-      how: '在卡片落到线前选出正确答案。踩准节拍（节拍线经过判定线的瞬间）点击可得 PERFECT；答得越早，速度加分越多。按键：1–4 / QWER / ←↑↓→。', beatTip: '选好答案，踩着节拍点', settings: '设置', close: '关闭', howTitle: '玩法',
+      how: '在卡片落到线前选出正确答案。踩准节拍（节拍线经过判定线的瞬间）点击可得 PERFECT；答得越早，速度加分越多。按键：1–4 / QWER / ←↑↓→。', beatTip: '选好答案，踩着节拍点', modeRush: '轨道冲刺', rushEst: '4 条轨道 · 60 秒', rushTip: '正确答案落到线上的瞬间，点它的轨道', settings: '设置', close: '关闭', howTitle: '玩法',
       qMeaning: '什么意思？', qWord: '哪个词？', qGap: '填空', qTone: '哪个声调？', qReading: '怎么读？', qChar: '哪个字？',
       loading: '加载中…', loadFailed: '无法加载这首曲目，请检查网络后重试。',
       study: '学习模式', prev: '上一首', next: '下一首', answer: '答案',
@@ -76,7 +76,7 @@ window.ARCADE_I18N = {
       mineNote: '只有选择全部盒子的 60 秒模式会记录成绩。在这里玩不会改变复习盒子。', stopped: '已中止', life: '生命', lifeZero: '生命耗尽时', lifeGo: '继续玩', lifeStop: '结束本局', lifeGoHint: '生命归零后也能玩到最后。只有生命归零过的那一局不计入记录。', lifeStopHint: '本局立即结束，和经典音游一样。', failed: '失败', failedNote: '生命耗尽，这一局不计入记录。', notRecorded: '不计入记录'
     },
     ja: {
-      stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体からミックス', cyIdioms: '成語', cyPhrases: 'ことわざと口語', zhTopics: { expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉' },
+      stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体から', cyIdioms: '成語', cyPhrases: 'ことわざと口語', zhTopics: { expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `約${m}分`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `約${h}時間`)(h + 1) : m ? `約${h}時間${m}分` : `約${h}時間`; },
       longRun: '長めです。アプリを離れると一時停止し、✕で途中結果を見られます。',
       modeTime: '60秒', modeAll: '全カード', modeTimeHint: '60秒でできるだけ多く。', modeAllHint: '全カードを1回ずつ最後まで。間違えたカードは後でもう一度。',
@@ -87,7 +87,7 @@ window.ARCADE_I18N = {
       play: 'プレイ', playAgain: 'もう一回', tracks: 'トラック', home: 'Toybox',
       calm: 'おだやかモード', calmHint: '点滅・揺れ・火花なし', sound: 'サウンド', language: '言語',
       items: n => `${n}枚`, combo: 'COMBO', maxCombo: '最大コンボ', accuracy: '正確さ', time: '時間',
-      how: 'カードが線に届く前に正しい答えを選びます。拍に合わせて（拍の線が判定ラインを通る瞬間に）押すと PERFECT、早く答えるほどスピードボーナスが大きくなります。キー：1–4 / QWER / ←↑↓→。', beatTip: '答えを選んで、拍に合わせてタップ', settings: '設定', close: '閉じる', howTitle: '遊び方',
+      how: 'カードが線に届く前に正しい答えを選びます。拍に合わせて（拍の線が判定ラインを通る瞬間に）押すと PERFECT、早く答えるほどスピードボーナスが大きくなります。キー：1–4 / QWER / ←↑↓→。', beatTip: '答えを選んで、拍に合わせてタップ', modeRush: 'レーンラッシュ', rushEst: '4レーン · 60秒', rushTip: '正解が線に届いた瞬間、そのレーンをタップ', settings: '設定', close: '閉じる', howTitle: '遊び方',
       qMeaning: '意味は？', qWord: 'どの語？', qGap: '空欄を埋めよう', qTone: 'どの声調？', qReading: '読みは？', qChar: 'どの文字？',
       loading: '読み込み中…', loadFailed: 'トラックを読み込めませんでした。接続を確認してもう一度お試しください。',
       study: '学習モード', prev: '前のトラック', next: '次のトラック', answer: '答え',
@@ -98,7 +98,7 @@ window.ARCADE_I18N = {
       mineNote: '記録は、すべての箱を選んだ60秒モードだけです。ここで遊んでも復習の箱は変わりません。', stopped: '中断', life: 'ライフ', lifeZero: 'ライフが尽きたら', lifeGo: 'そのまま続ける', lifeStop: 'その場で終了', lifeGoHint: 'ゼロになっても最後までプレイできます。記録されないのは、ライフがゼロになった回だけです。', lifeStopHint: '定番の音ゲーのように、その場でゲームオーバーです。', failed: 'FAILED', failedNote: 'ライフが尽きたので、この回は記録されません。', notRecorded: '記録されません'
     },
     ko: {
-      stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체에서 섞어서', cyIdioms: '성어', cyPhrases: '속담과 구어', zhTopics: { expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘' },
+      stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체 랜덤', cyIdioms: '성어', cyPhrases: '속담과 구어', zhTopics: { expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `약 ${m}분`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `약 ${h}시간`)(h + 1) : m ? `약 ${h}시간 ${m}분` : `약 ${h}시간`; },
       longRun: '오래 걸려요. 앱을 나가면 일시 정지되고, ✕를 누르면 거기까지의 결과를 볼 수 있어요.',
       modeTime: '60초', modeAll: '전부 풀기', modeTimeHint: '60초 동안 최대한 많이.', modeAllHint: '모든 카드를 한 번씩 끝까지. 틀린 카드는 나중에 한 번 더 나와요.',
@@ -109,7 +109,7 @@ window.ARCADE_I18N = {
       play: '플레이', playAgain: '한 판 더', tracks: '트랙', home: 'Toybox',
       calm: '차분한 모드', calmHint: '깜빡임, 흔들림, 불꽃 없음', sound: '소리', language: '언어',
       items: n => `카드 ${n}장`, combo: 'COMBO', maxCombo: '최대 콤보', accuracy: '정확도', time: '시간',
-      how: '카드가 선에 닿기 전에 정답을 고르세요. 박자에 맞춰(박자선이 판정선을 지나는 순간) 누르면 PERFECT, 빨리 답할수록 스피드 보너스가 커져요. 키: 1–4 / QWER / ←↑↓→.', beatTip: '정답을 골라 박자에 맞춰 터치', settings: '설정', close: '닫기', howTitle: '플레이 방법',
+      how: '카드가 선에 닿기 전에 정답을 고르세요. 박자에 맞춰(박자선이 판정선을 지나는 순간) 누르면 PERFECT, 빨리 답할수록 스피드 보너스가 커져요. 키: 1–4 / QWER / ←↑↓→.', beatTip: '정답을 골라 박자에 맞춰 터치', modeRush: '레인 러시', rushEst: '4레인 · 60초', rushTip: '정답이 선에 닿는 순간 그 레인을 터치', settings: '설정', close: '닫기', howTitle: '플레이 방법',
       qMeaning: '무슨 뜻?', qWord: '어떤 단어?', qGap: '빈칸 채우기', qTone: '몇 성?', qReading: '어떻게 읽을까?', qChar: '어떤 글자?',
       loading: '불러오는 중…', loadFailed: '트랙을 불러오지 못했어요. 연결을 확인하고 다시 시도하세요.',
       study: '학습 모드', prev: '이전 트랙', next: '다음 트랙', answer: '정답',
