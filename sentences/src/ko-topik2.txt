@@ -406,13 +406,13 @@ grammar.2|[아버지께서] 신문을 읽으세요.|My father is reading the new
 grammar.2|선생님은 지금 사무실에 [계세요].|The teacher is in the office now.|Le professeur est dans son bureau en ce moment.|老师现在在办公室。|先生は今、事務室にいらっしゃいます。
 grammar.2|할아버지께 선물을 [드렸어요].|I gave my grandfather a present.|J'ai offert un cadeau à mon grand-père.|我给爷爷送了礼物。|祖父にプレゼントを差し上げました。
 grammar.2|실례지만 [연세가] 어떻게 되세요?|Excuse me, may I ask how old you are?|Excusez-moi, puis-je vous demander votre âge ?|冒昧问一下，您多大年纪了？|失礼ですが、おいくつでいらっしゃいますか。
-grammar.2|선생님 [댁이] 어디세요?|Where is your home, sir? (to a teacher)|Où habitez-vous, Monsieur ? (à un professeur)|老师，您家在哪里？|先生のお宅はどちらですか。
+grammar.2|선생님 [댁이] 어디세요?|Where do you live? (said to a teacher)|Professeur, où habitez-vous ?|老师，您家在哪里？|先生のお宅はどちらですか。
 talk.1|어떻게 오셨어요?|What brings you here today?|Qu'est-ce qui vous amène ?|您哪里不舒服？|どうなさいましたか。|[감기에 걸려서] 왔어요.|I've caught a cold.|J'ai attrapé un rhume.|我感冒了。|風邪をひいて来ました。
 talk.1|언제부터 그랬어요?|Since when has it been like this?|Depuis quand est-ce comme ça ?|从什么时候开始的？|いつからですか。|[사흘 전부터] 기침을 해요.|I've been coughing for three days.|Je tousse depuis trois jours.|三天前开始咳嗽。|三日前からせきが出ます。
 talk.1|저희 병원에 처음 오셨어요?|Is this your first visit to our clinic?|C'est votre première visite chez nous ?|您是第一次来我们医院吗？|当院は初めてですか。|네, [오늘 처음 왔어요].|Yes, today is my first time.|Oui, je viens pour la première fois.|是的，今天第一次来。|はい、今日が初めてです。
 talk.1|알레르기 있으세요?|Do you have any allergies?|Vous avez des allergies ?|您有过敏吗？|アレルギーはありますか。|아니요, [알레르기는 없어요].|No, I don't have any allergies.|Non, je n'ai pas d'allergies.|没有，我没有过敏。|いいえ、アレルギーはありません。
 talk.1|이 약은 식사하고 삼십 분 후에 드세요.|Take this medicine thirty minutes after a meal.|Prenez ce médicament trente minutes après le repas.|这个药饭后三十分钟吃。|この薬は食後三十分に飲んでください。|[하루에 몇 번] 먹어야 돼요?|How many times a day do I have to take it?|Je dois le prendre combien de fois par jour ?|一天要吃几次？|一日に何回飲まなければなりませんか。
-talk.1|이 약을 먹으면 졸릴 수 있어요.|This medicine may make you sleepy.|Ce médicament peut donner envie de dormir.|吃了这个药可能会犯困。|この薬を飲むと眠くなることがあります。|그럼 [운전하면 안 돼요]?|So I shouldn't drive?|Alors je ne dois pas conduire ?|那就不能开车吗？|じゃあ、運転してはいけませんか。
+talk.1|이 약을 드시면 졸릴 수 있어요.|This medicine may make you sleepy.|Ce médicament peut donner envie de dormir.|吃了这个药可能会犯困。|この薬を飲むと眠くなることがあります。|그럼 [운전하면 안 돼요]?|So I shouldn't drive?|Alors je ne dois pas conduire ?|那就不能开车吗？|じゃあ、運転してはいけませんか。
 talk.1|언제로 예약해 드릴까요?|When would you like to book?|Pour quand voulez-vous réserver ?|给您约在什么时候？|いつでご予約しましょうか。|[목요일 오후로] 해 주세요.|Thursday afternoon, please.|Jeudi après-midi, s'il vous plaît.|请约星期四下午。|木曜日の午後でお願いします。
 talk.1|몇 시가 괜찮으세요?|What time suits you?|Quelle heure vous convient ?|您几点方便？|何時がよろしいですか。|[세 시 이후에는] 다 괜찮아요.|Any time after three is fine.|Après trois heures, tout me va.|三点以后都可以。|三時以降ならいつでも大丈夫です。
 talk.1|예약을 좀 바꾸고 싶은데요.|I'd like to change my booking.|Je voudrais modifier mon rendez-vous.|我想改一下预约。|予約を変更したいんですが。|네, [언제로] 바꿔 드릴까요?|Certainly. To when?|Bien sûr. Pour quand ?|好的，给您改到什么时候？|はい、いつに変更しましょうか。
