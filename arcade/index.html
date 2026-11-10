@@ -554,7 +554,7 @@
       ] }
     ];
     // Courses not shown here for now: paused (`paused` in shared/toybox.js) or without word packs yet; nothing deleted
-    const PAUSED = ['english', 'french', 'japanese'];
+    const PAUSED = ['english', 'french'];
     const COURSES = ALL_COURSES.filter(c => !PAUSED.includes(c.id));
     // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
     // Playing it never moves words between review boxes; the review in the study apps stays separate.
