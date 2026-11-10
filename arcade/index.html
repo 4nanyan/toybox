@@ -535,6 +535,20 @@
     .extra-modes .mode { padding: 8px 4px; font-size: 13px; line-height: 1.2; }
     .extra-modes .mode-est { font-size: 11px; }
     .mode.rush { color: var(--text); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.8), 0 0 14px rgba(var(--neon-rgb), 0.25); }
+
+    /* ---------- Gold cards and the FINAL stretch ---------- */
+    .note.gold, .rnote.gold, .note.target.gold { background: linear-gradient(180deg, rgba(255, 240, 180, 0.22), rgba(255,255,255,0) 50%), linear-gradient(180deg, #3a2c0c, #1c1606);
+      box-shadow: inset 0 -5px 0 var(--gold), inset 0 0 0 2px rgba(255, 210, 63, 0.85), 0 0 26px rgba(255, 210, 63, 0.55); }
+    .note.gold::before, .rnote.gold::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.45) 50%, transparent 65%); background-size: 250% 100%; animation: shine 1.2s linear infinite; }
+    @keyframes shine { from { background-position: 150% 0; } to { background-position: -100% 0; } }
+    .gold-tag { position: absolute; top: 5px; right: 10px; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; color: var(--gold); }
+    .jt.GOLD { color: #0b0a12; background: linear-gradient(90deg, var(--gold), #fff3b0); }
+    .game.final { background: radial-gradient(ellipse at 50% 120%, rgba(255, 60, 90, 0.35), transparent 60%), #0d0508; }
+    .game.final .highway { border-color: rgba(255, 77, 109, 0.75); box-shadow: inset 14px 0 18px -14px rgba(255, 77, 109, 0.9), inset -14px 0 18px -14px rgba(255, 77, 109, 0.9); }
+    .game.final .hud-time { color: #ff4d6d; }
+    .calm .note.gold::before, .calm .rnote.gold::before { animation: none; }
+    @media (prefers-reduced-motion: reduce) { .note.gold::before, .rnote.gold::before { animation: none; } }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -1608,6 +1622,21 @@
     let G = null;
     // Timed modes: 60 seconds, from the whole pack (the lane rush is one too)
     const timed = m => m === 'time' || m === 'rush';
+    // Special cards: about one in twelve is GOLD (x2 points, never two in a row, not in the first few); the FINAL
+    // stretch (the last 10 seconds, or the last 5 cards of a stage) scores x1.5 under a red sky
+    function specials(q) {
+      q.gold = G.total >= 4 && !G.lastGold && Math.random() < 1 / 12;
+      G.lastGold = q.gold;
+      if (!G.final && !timed(G.mode) && G.deck.left() < 5) goFinal();
+      return q;
+    }
+    function goFinal() {
+      if (G.final) return;
+      G.final = true;
+      $('game').classList.add('final');
+      milestone('FINAL ×1.5', 'hot'); buzz([20, 60, 20]);
+    }
+    const multOf = q => (q.gold ? 2 : 1) * (G.final ? 1.5 : 1);
     // mode: 'song' (the selected stage, to the end), 'time' (60 s from the whole pack), 'all' (the whole pack)
     async function start(mode) {
       if (COURSES[view.course].tracks[view.track].kind === 'soon') return;
@@ -1638,7 +1667,7 @@
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, mode) : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
-      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4');
+      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
       $('rnotes').innerHTML = '';
@@ -1666,9 +1695,10 @@
     function spawn(now, beatAt) {
       const q = G.next();
       if (!q) { finish(); return; }
+      specials(q);
       const el = document.createElement('div');
-      el.className = 'note';
-      el.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
+      el.className = 'note' + (q.gold ? ' gold' : '');
+      el.innerHTML = `${q.gold ? '<b class="gold-tag">GOLD ×2</b>' : ''}<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
       $('notes').appendChild(el);
       // Born on the beat, so the card lands on the line exactly on a later beat
       G.note = { q, el, born: beatAt == null ? now : beatAt, done: false };
@@ -1731,6 +1761,7 @@
         while (G.curve.length < Math.min(12, Math.floor(el / 5000))) G.curve.push(G.score);
         if (G.ghost && now - G.paceAt > 120) { G.paceAt = now; renderPace(el); }
       }
+      if (timed(G.mode) && left <= 10000 && !G.final) goFinal();
       if (left <= 0) return finish();
       G.raf = requestAnimationFrame(loop);
     }
@@ -1759,7 +1790,8 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         // Score: the grade, times a combo bonus of +10% per 10 in a row (up to x2)
-        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * speed);
+        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * speed * multOf(n.q));
+        if (n.q.gold) Audio.milestone();
         G.score += gain;
         renderScore();
         popScore(lane, gain);
@@ -1806,8 +1838,10 @@
     function rushPhrase(b) {
       const q = G.next();
       if (!q) { finish(); return; }
+      specials(q);
       G.rq = q;
       const tg = $('target');
+      tg.classList.toggle('gold', q.gold);
       tg.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
       fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
       if (!prefs.calm) { tg.classList.remove('enter'); void tg.offsetWidth; tg.classList.add('enter'); }
@@ -1826,7 +1860,7 @@
         if (n.done) return;
         if (!n.el && now >= n.born) {
           n.el = document.createElement('div');
-          n.el.className = 'rnote' + (prefs.calm ? '' : ' enter');
+          n.el.className = 'rnote' + (prefs.calm ? '' : ' enter') + (n.right && n.q.gold ? ' gold' : '');
           n.el.style.left = laneX(n.lane);
           n.el.innerHTML = `<span lang="${n.q.optLang || n.q.lang}">${esc(n.text)}</span>`;
           $('rnotes').appendChild(n.el);
@@ -1874,8 +1908,9 @@
       const pad = lane === null ? null : document.querySelector(`[data-lane="${lane}"]`);
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
-        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1));
+        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * multOf(q));
         G.score += gain; renderScore(); popScore(lane, gain); Audio.hit(G.combo);
+        if (q.gold) Audio.milestone();
         n.el.classList.add('hit');
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 240); sparks(pad); }
         burst(grade, lane);
@@ -2005,7 +2040,7 @@
     function showJudge(g, n) {
       const j = $('judge');
       j.className = 'judge'; void j.offsetWidth;
-      const tags = n && g !== 'MISS' ? `${n.timing ? `<i class="jt ${n.timing}">${n.timing}</i>` : ''}${n.fast ? '<i class="jt FAST">FAST</i>' : ''}` : '';
+      const tags = n && g !== 'MISS' ? `${n.timing ? `<i class="jt ${n.timing}">${n.timing}</i>` : ''}${n.fast ? '<i class="jt FAST">FAST</i>' : ''}${n.q && n.q.gold ? '<i class="jt GOLD">GOLD ×2</i>' : ''}` : '';
       j.innerHTML = g === 'MISS' ? `MISS<span class="judge-ans">${esc(T.answer)}: ${esc(n && n.q ? n.q.right : '')}</span>` : `${g}!${tags ? `<span class="judge-tags">${tags}</span>` : ''}`;
       j.className = `judge show ${g}`;
     }
@@ -2168,7 +2203,7 @@
       if (G) { G.over = true; cancelAnimationFrame(G.raf); }
       G = null;
       $('game').hidden = true; $('result').hidden = true; $('lobby').hidden = false;
-      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4');
+      $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       renderLobby();
       lobbyMusic();
     }
