@@ -413,7 +413,7 @@ talk.1|이름이 뭐예요?|What's your name?|Comment vous appelez-vous ?|你叫
 talk.1|어디에 살아요?|Where do you live?|Où habitez-vous ?|你住在哪儿？|どこに住んでいますか。|[서울에] 살아요.|I live in Seoul.|J'habite à Séoul.|我住在首尔。|ソウルに住んでいます。
 talk.1|무슨 일을 해요?|What do you do?|Que faites-vous dans la vie ?|你做什么工作？|お仕事は何ですか。|[회사원이에요].|I'm an office worker.|Je suis employé de bureau.|我是公司职员。|会社員です。
 talk.1|만나서 반가워요.|Nice to meet you.|Ravi de vous rencontrer.|见到你很高兴。|お会いできてうれしいです。|[저도] 반가워요.|Nice to meet you too.|Moi aussi, ravi.|我也很高兴。|私もうれしいです。
-talk.1|잘 지냈어요?|How have you been?|Comment allez-vous depuis la dernière fois ?|最近过得好吗？|元気でしたか。|네, [잘 지냈어요].|Yes, I've been well.|Oui, très bien.|嗯，过得很好。|はい、元気でした。
+talk.1|잘 지냈어요?|How have you been?|Comment allez-vous depuis la dernière fois ?|最近过得好吗？|元気でしたか。|네, [잘 지냈어요].|Yes, I've been well.|Oui, très bien.|是的，过得很好。|はい、元気でした。
 talk.1|감사합니다.|Thank you.|Merci.|谢谢。|ありがとうございます。|[아니에요].|Not at all.|Je vous en prie.|不客气。|どういたしまして。
 talk.1|죄송합니다.|I'm sorry.|Je suis désolé.|对不起。|申し訳ありません。|[괜찮아요].|That's all right.|Ce n'est pas grave.|没关系。|大丈夫です。
 talk.1|안녕히 가세요.|Goodbye. (to someone leaving)|Au revoir. (à qui s'en va)|再见。（对离开的人说）|さようなら。（帰る人に）|네, [안녕히 계세요].|Goodbye. (to someone staying)|Au revoir. (à qui reste)|再见。（对留下的人说）|はい、さようなら。（残る人に）
