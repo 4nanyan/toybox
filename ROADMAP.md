@@ -4,14 +4,25 @@ Read CLAUDE.md first; its rules always apply. This file says what exists, how ap
 and what to build next, so any new session can continue without the earlier conversation.
 
 
-## Focus (from 2026-11-08, UTC)
+## Status (2026-11-10, UTC)
 
-Only Chinese, Korean and Spanish are open; Japanese, English and French are paused (`paused: true` in
-shared/toybox.js and `PAUSED` in arcade/index.html): off the home page and the arcade, while their pages, saved
-progress and review keep working. Each open course gets a complete first level on the same template before any
-higher level: script and sounds, then words, grammar with a lesson, conversation, example sentences, reading and
-listening, and typing. Order: Chinese (HSK 1 complete: words, grammar with a lesson, conversation, examples, typing, reading and listening), then Korean (batchim, TOPIK 1),
-then Spanish (new course, CEFR A1, Spain's Spanish (es-ES) as the base, with Latin American words and ustedes noted).
+All six courses are open and every one has a complete first level on the same template (script and sounds,
+words, grammar with a lesson and notes, conversation with a lesson and notes, reading and listening, typing and
+dictation, goals, spaced review):
+
+| Course | Live | Writing now |
+|---|---|---|
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2 (+ lessons, reading); typing for HSK 1-6 | HSK 3+ lessons and reading; example parts beyond HSK 1 |
+| Korean | Hangul + batchim; TOPIK 1; TOPIK 2 | TOPIK 3 |
+| Spanish | Sounds and spelling; A1; A2 | B1 |
+| English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
+| French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
+| Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5 | N4 |
+
+Content is written in parallel per level and proofread once in a separate pass before or right after it goes
+live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 3-6,
+TOPIK 3-6, N4-N1), a placement check per course, and arcade word packs for the newer courses.
+
 ## What exists (live on GitHub Pages)
 
 | Path | What | Notes |
