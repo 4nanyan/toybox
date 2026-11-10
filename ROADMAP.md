@@ -400,7 +400,11 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     300 / 200 / 100 with half the life swing and a small judgement over their lane; questions score as before.
     Fever and combo calls use 4x thresholds there. Timing windows: ±110/180/260, 90/150/230, 75/125/200,
     60/105/170 ms with EARLY / LATE; a timing offset in settings (±10 ms steps), and after a rush with 5+ hits
-    the result shows the average offset and can apply it. Bot runs on HSK 2 stage 1: NORMAL 99 taps, 9 holds,
+    the result shows the average offset and can apply it. The question bar shows its four answers along its
+    bottom, each over its lane (fingers on the pads cover the pads' labels). Smoothness: the bar pulse on the
+    highway is an opacity-only glow layer (animating the rails' border and shadow repainted the masked highway
+    for a beat, and dropped about 1 frame in 10 with the CPU slowed 4x; now 5-7 in 15 s), the stage height is
+    cached, and notes are created before any are moved in a frame. Bot runs on HSK 2 stage 1: NORMAL 99 taps, 9 holds,
     55 questions; EXTREME 142 taps, 14 holds, 25 chords, 55 questions; no misses.
   - Gold cards (about 1 in 12, x2) and a FINAL stretch (last 10 s or last 5 cards, x1.5, red sky).
   - Hit bursts at the line, hotter combo numbers (25+, 100+), rails that pulse on the beat, Android vibration.
