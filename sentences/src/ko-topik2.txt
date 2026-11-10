@@ -119,7 +119,7 @@ words.2|[섬]|island|île|岛|島
 words.2|[해변]|beach|plage|海滩|海辺
 words.2|[호수]|lake|lac|湖|湖
 words.2|[시골]|countryside|campagne|乡下|田舎
-words.2|[갈아타다]|to change (trains, buses)|changer (de ligne)|换乘|乗り換える
+words.2|[갈아타다]|to change (trains, buses)|changer (de ligne)|换车|乗り換える
 words.2|[내리다]|to get off|descendre (d'un véhicule)|下（车）|降りる
 words.2|[걷다]|to walk|marcher|走路|歩く
 words.2|[건너다]|to cross|traverser|过（马路）|渡る
@@ -300,7 +300,7 @@ words.6|[낚시]|fishing|pêche|钓鱼|釣り
 words.6|[산책]|walk (stroll)|promenade|散步|散歩
 words.6|[음악]|music|musique|音乐|音楽
 words.6|[노래]|song|chanson|歌|歌
-words.6|[그림]|picture (painting)|dessin (peinture)|画|絵
+words.6|[그림]|picture (painting)|dessin (peinture)|图画|絵
 words.6|[요리]|cooking|cuisine|做菜|料理
 words.6|[독서]|reading|lecture|读书|読書
 words.6|[축구]|football|football|足球|サッカー
@@ -338,7 +338,7 @@ grammar.1|서울에 [살면] 지하철이 편해요.|If you live in Seoul, the s
 grammar.1|[추우니까] 창문을 닫으세요.|It's cold, so please close the window.|Il fait froid, alors fermez la fenêtre.|天冷，请把窗户关上。|寒いから窓を閉めてください。
 grammar.1|지금 [바쁘니까] 나중에 전화할게요.|I'm busy now, so I'll call you later.|Je suis occupé en ce moment, je vous rappelle plus tard.|我现在忙，等会儿给你打电话。|今忙しいので、あとで電話します。
 grammar.1|시간이 [없으니까] 택시를 타세요.|There's no time, so take a taxi.|Il n'y a pas le temps, prenez un taxi.|没时间了，坐出租车吧。|時間がないから、タクシーに乗ってください。
-grammar.1|[도와줘서] 고마워요.|Thank you for helping me.|Merci de m'avoir aidé.|谢谢你帮我。|手伝ってくれてありがとう。
+grammar.1|[도와줘서] 고마워요.|Thank you for helping me.|Merci de m'avoir aidé.|谢谢你帮我。|手伝ってくれてありがとうございます。
 grammar.1|비가 [오는데] 우산 있어요?|It's raining – do you have an umbrella?|Il pleut : vous avez un parapluie ?|下雨了，你有伞吗？|雨が降っていますが、傘はありますか。
 grammar.1|저는 [학생인데] 할인돼요?|I'm a student – is there a discount?|Je suis étudiant : il y a une réduction ?|我是学生，可以打折吗？|学生なんですが、割引になりますか。
 grammar.1|이 식당은 [비싼데] 정말 맛있어요.|This restaurant is expensive, but it's really good.|Ce restaurant est cher, mais vraiment bon.|这家餐厅很贵，但是真的很好吃。|この食堂は高いけど、本当においしいです。
@@ -411,9 +411,9 @@ talk.1|어떻게 오셨어요?|What brings you here today?|Qu'est-ce qui vous am
 talk.1|언제부터 그랬어요?|Since when has it been like this?|Depuis quand est-ce comme ça ?|从什么时候开始的？|いつからですか。|[사흘 전부터] 기침을 해요.|I've been coughing for three days.|Je tousse depuis trois jours.|三天前开始咳嗽。|三日前からせきが出ます。
 talk.1|저희 병원에 처음 오셨어요?|Is this your first visit to our clinic?|C'est votre première visite chez nous ?|您是第一次来我们医院吗？|当院は初めてですか。|네, [오늘 처음 왔어요].|Yes, today is my first time.|Oui, je viens pour la première fois.|是的，今天第一次来。|はい、今日が初めてです。
 talk.1|알레르기 있으세요?|Do you have any allergies?|Vous avez des allergies ?|您有过敏吗？|アレルギーはありますか。|아니요, [알레르기는 없어요].|No, I don't have any allergies.|Non, je n'ai pas d'allergies.|没有，我没有过敏。|いいえ、アレルギーはありません。
-talk.1|이 약은 식사하고 삼십 분 후에 드세요.|Take this medicine thirty minutes after a meal.|Prenez ce médicament trente minutes après le repas.|这个药饭后三十分钟吃。|この薬は食後三十分に飲んでください。|[하루에 몇 번] 먹어야 돼요?|How many times a day do I have to take it?|Je dois le prendre combien de fois par jour ?|一天要吃几次？|一日に何回飲まなければなりませんか。
+talk.1|이 약은 식사하고 삼십 분 후에 드세요.|Take this medicine thirty minutes after a meal.|Prenez ce médicament trente minutes après le repas.|这个药饭后三十分钟吃。|この薬は食後三十分たってから飲んでください。|[하루에 몇 번] 먹어야 돼요?|How many times a day do I have to take it?|Je dois le prendre combien de fois par jour ?|一天要吃几次？|一日に何回飲まなければなりませんか。
 talk.1|이 약을 드시면 졸릴 수 있어요.|This medicine may make you sleepy.|Ce médicament peut donner envie de dormir.|吃了这个药可能会犯困。|この薬を飲むと眠くなることがあります。|그럼 [운전하면 안 돼요]?|So I shouldn't drive?|Alors je ne dois pas conduire ?|那就不能开车吗？|じゃあ、運転してはいけませんか。
-talk.1|언제로 예약해 드릴까요?|When would you like to book?|Pour quand voulez-vous réserver ?|给您约在什么时候？|いつでご予約しましょうか。|[목요일 오후로] 해 주세요.|Thursday afternoon, please.|Jeudi après-midi, s'il vous plaît.|请约星期四下午。|木曜日の午後でお願いします。
+talk.1|언제로 예약해 드릴까요?|When would you like to book?|Pour quand voulez-vous réserver ?|给您约在什么时候？|ご予約はいつにいたしましょうか。|[목요일 오후로] 해 주세요.|Thursday afternoon, please.|Jeudi après-midi, s'il vous plaît.|请约星期四下午。|木曜日の午後でお願いします。
 talk.1|몇 시가 괜찮으세요?|What time suits you?|Quelle heure vous convient ?|您几点方便？|何時がよろしいですか。|[세 시 이후에는] 다 괜찮아요.|Any time after three is fine.|Après trois heures, tout me va.|三点以后都可以。|三時以降ならいつでも大丈夫です。
 talk.1|예약을 좀 바꾸고 싶은데요.|I'd like to change my booking.|Je voudrais modifier mon rendez-vous.|我想改一下预约。|予約を変更したいんですが。|네, [언제로] 바꿔 드릴까요?|Certainly. To when?|Bien sûr. Pour quand ?|好的，给您改到什么时候？|はい、いつに変更しましょうか。
 talk.1|약속을 다음 주로 미뤄도 돼요?|Can we put off our meeting until next week?|On peut reporter notre rendez-vous à la semaine prochaine ?|我们的约会可以推到下周吗？|約束を来週に延ばしてもいいですか。|그럼요. [다음 주 화요일은] 어때요?|Of course. How about next Tuesday?|Bien sûr. Mardi prochain, ça vous va ?|当然可以。下周二怎么样？|もちろんです。来週の火曜日はどうですか。
@@ -428,7 +428,7 @@ talk.1|언제쯤 도착해요?|When will it arrive?|Il arrivera vers quand ?|大
 talk.1|시청까지 몇 정거장 가야 돼요?|How many stops is it to City Hall?|Combien d'arrêts jusqu'à l'hôtel de ville ?|到市政府要坐几站？|市庁までいくつ目ですか。|[세 정거장만] 가면 돼요.|Just three stops.|Seulement trois arrêts.|只要坐三站就行。|三つ目で降りれば大丈夫です。
 talk.1|어디에서 갈아타야 돼요?|Where do I have to change?|Où dois-je changer ?|要在哪儿换乘？|どこで乗り換えればいいですか。|[시청역에서] 2호선으로 갈아타세요.|Change to Line 2 at City Hall Station.|Changez pour la ligne 2 à la station City Hall.|在市政府站换乘2号线。|市庁駅で2号線に乗り換えてください。
 talk.1|교통카드는 어디에서 충전해요?|Where can I top up my transport card?|Où peut-on recharger sa carte de transport ?|交通卡在哪儿充值？|交通カードはどこでチャージしますか。|[편의점에서] 충전할 수 있어요.|You can top it up at a convenience store.|Vous pouvez la recharger dans une supérette.|可以在便利店充值。|コンビニでチャージできます。
-talk.1|손님, 어디로 모실까요?|Where can I take you?|Où puis-je vous conduire ?|您去哪儿？|お客さん、どちらまで行きますか。|[이 주소로] 가 주세요.|To this address, please.|À cette adresse, s'il vous plaît.|请去这个地址。|この住所までお願いします。
+talk.1|손님, 어디로 모실까요?|Where can I take you?|Où puis-je vous conduire ?|您去哪儿？|お客さん、どちらまでお送りしましょうか。|[이 주소로] 가 주세요.|To this address, please.|À cette adresse, s'il vous plaît.|请去这个地址。|この住所までお願いします。
 talk.1|길이 많이 막히네요.|The traffic is really bad.|Ça bouchonne beaucoup.|路上很堵啊。|道がすごく混んでいますね。|그럼 [여기에서] 내릴게요.|Then I'll get out here.|Alors je descends ici.|那我在这儿下车吧。|じゃあ、ここで降ります。
 talk.1|기사님, 카드로 계산할게요.|I'll pay by card, please.|Je vais payer par carte.|师傅，我刷卡。|運転手さん、カードで払います。|네, [여기에 카드를 대 주세요].|OK, tap your card here.|D'accord, posez votre carte ici.|好的，请在这里刷卡。|はい、ここにカードをタッチしてください。
 talk.1|이번 주말에 방 있어요?|Do you have a room this weekend?|Vous avez une chambre ce week-end ?|这个周末有房间吗？|今週末、部屋は空いていますか。|네, [두 사람이 쓰는 방이] 있어요.|Yes, we have a room for two.|Oui, nous avons une chambre pour deux.|有，有双人间。|はい、二人用の部屋があります。
@@ -447,7 +447,7 @@ talk.2|금요일에 우리 집에서 저녁 먹을까요?|Shall we have dinner a
 talk.2|내일 같이 등산 갈 수 있어요?|Can you come hiking with us tomorrow?|Vous pouvez venir en randonnée avec nous demain ?|明天能一起去爬山吗？|明日一緒に山登りに行けますか。|미안해요, 내일은 [일이 있어서] 못 가요.|Sorry, I've got something on tomorrow, so I can't.|Désolé, demain j'ai un empêchement, je ne peux pas.|抱歉，明天有事去不了。|すみません、明日は用事があって行けません。
 talk.2|커피 한잔할까요?|Shall we grab a coffee?|On prend un café ?|一起喝杯咖啡吧？|コーヒーでも飲みましょうか。|좋아요, [제가 살게요].|Sounds good – my treat.|Bonne idée, c'est moi qui invite.|好啊，我请客。|いいですね、私がおごります。
 talk.2|다음 주에 같이 영화 봐요.|Let's see a film together next week.|Allons voir un film ensemble la semaine prochaine.|下周一起看电影吧。|来週一緒に映画を見ましょう。|다음 주는 좀 바쁜데, [그다음 주는] 어때요?|Next week is a bit busy – how about the week after?|La semaine prochaine, je suis un peu pris ; et la suivante ?|下周有点忙，再下一周怎么样？|来週は少し忙しいんですが、その次の週はどうですか。
-talk.2|이번 모임에 오실 거죠?|You're coming to the get-together, aren't you?|Vous venez à la réunion entre amis, n'est-ce pas ?|这次聚会您会来吧？|今度の集まりには来ますよね。|죄송해요, [이번에는] 어려워요.|Sorry, this time I can't make it.|Désolé, cette fois, ça va être difficile.|抱歉，这次恐怕不行。|すみません、今回は難しいです。
+talk.2|이번 모임에 오실 거죠?|You're coming to the get-together, aren't you?|Vous venez à la réunion entre amis, n'est-ce pas ?|这次聚会您会来吧？|今度の集まりにはいらっしゃいますよね。|죄송해요, [이번에는] 어려워요.|Sorry, this time I can't make it.|Désolé, cette fois, ça va être difficile.|抱歉，这次恐怕不行。|すみません、今回は難しいです。
 talk.2|왜 이렇게 늦었어요?|Why are you so late?|Pourquoi êtes-vous si en retard ?|怎么来得这么晚？|どうしてこんなに遅れたんですか。|죄송해요, [길이 많이 막혔어요].|Sorry, the traffic was terrible.|Désolé, il y avait beaucoup de bouchons.|对不起，路上太堵了。|すみません、道がすごく混んでいました。
 talk.2|저기요, 제 발을 밟으셨어요.|Excuse me, you stepped on my foot.|Excusez-moi, vous m'avez marché sur le pied.|不好意思，您踩到我的脚了。|あの、足を踏まれましたよ。|아, [정말 죄송합니다].|Oh, I'm terribly sorry.|Oh, je suis vraiment désolé.|啊，真对不起。|あ、本当に申し訳ありません。
 talk.2|어제 왜 전화 안 받았어요?|Why didn't you answer the phone yesterday?|Pourquoi n'avez-vous pas répondu au téléphone hier ?|昨天怎么不接电话？|昨日どうして電話に出なかったんですか。|미안해요, [휴대폰을 집에 두고 나갔어요].|Sorry, I left my phone at home.|Désolé, j'avais laissé mon portable à la maison.|对不起，我把手机忘在家里了。|ごめんなさい、携帯を家に置いて出かけました。

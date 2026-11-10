@@ -447,7 +447,7 @@ talk.2|Good evening. Can I help you?|Bonsoir. Je peux vous aider ?|晚上好，�
 talk.2|Could I see your passport?|Je peux voir votre passeport ?|能看一下您的护照吗？|パスポートを拝見できますか。|여권 좀 보여 주시겠어요?|[Sure], here it is.|Bien sûr, le voici.|当然，给您。|はい、こちらです。|네, 여기요.
 talk.2|What time is breakfast?|Le petit-déjeuner est à quelle heure ?|早饭几点？|朝食は何時ですか。|아침 식사는 몇 시예요?|It's [from seven to ten].|De sept heures à dix heures.|七点到十点。|7時から10時までです。|7시부터 10시까지예요.
 talk.2|Is there Wi-Fi in the room?|Il y a du wifi dans la chambre ?|房间里有无线网吗？|部屋にWi-Fiはありますか。|방에 와이파이 있어요?|Yes, [it's free].|Oui, c'est gratuit.|有，免费的。|はい、無料です。|네, 무료예요.
-talk.2|The shower isn't working.|La douche ne marche pas.|淋浴坏了。|シャワーが壊れています。|샤워기가 고장 났어요.|[I'm sorry], I'll send someone up.|Je suis désolé, j'envoie quelqu'un tout de suite.|很抱歉，我马上派人上去。|申し訳ありません、すぐに係の者を伺わせます。|죄송합니다, 바로 사람을 올려 보낼게요.
+talk.2|The shower isn't working.|La douche ne marche pas.|淋浴坏了。|シャワーが壊れています。|샤워기가 고장 났어요.|[I'm sorry], I'll send someone up.|Je suis désolé, j'envoie quelqu'un tout de suite.|很抱歉，我马上派人上去。|申し訳ありません、すぐに係の者を向かわせます。|죄송합니다, 바로 사람을 올려 보낼게요.
 talk.2|What's the matter?|Qu'est-ce qui ne va pas ?|您哪儿不舒服？|どうしましたか。|어디가 불편하세요?|[I've got] a headache.|J'ai mal à la tête.|我头疼。|頭が痛いです。|머리가 아파요.
 talk.2|When did it start?|Ça a commencé quand ?|什么时候开始的？|いつからですか。|언제부터 그랬어요?|[Two days ago].|Il y a deux jours.|两天前。|2日前からです。|이틀 전부터요.
 talk.2|Have you got anything for a cold?|Vous avez quelque chose contre le rhume ?|有治感冒的药吗？|風邪薬はありますか。|감기약 있어요?|[Take these] twice a day.|Prenez-en deux fois par jour.|这个一天吃两次。|これを1日2回飲んでください。|이걸 하루에 두 번 드세요.
