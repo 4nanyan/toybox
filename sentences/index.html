@@ -188,6 +188,10 @@
     .q-ctx .q-ctx-target { font-size: 19px; font-weight: 600; line-height: 1.35; }
     .q-ctx .who { background: var(--surface); }
     .q-ctx .speak { margin: 0; }
+    .q-ctx.slim { padding: 6px 10px; gap: 8px; }
+    .q-ctx.slim .q-ctx-target { font-size: 16px; font-weight: 500; }
+    .q-ctx.slim .q-sub { display: none; }
+    @media (max-height: 720px) { .q-target { font-size: 19px; line-height: 1.4; } .q-sub { font-size: 14px; } }
     .q-target { font-size: 22px; font-weight: 600; line-height: 1.5; }
     .q-target .blank { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--c); color: var(--c); }
     .sent-options { grid-template-columns: 1fr; }
@@ -245,7 +249,7 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-10.4">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-10.5">
   <script src="../shared/study.js?v=2026-11-10.1" defer></script>
 </head>
 <body>
@@ -747,7 +751,8 @@
       return `<span class="pips" role="img" aria-label="${esc(T.steps(Math.min(have + 1, N), N))}">${dots}</span>`;
     }
     // What A said, above a conversation question (with its own play button)
-    const ctxHtml = it => it.ctx ? `<div class="q-ctx"><span class="who">A</span><span><span class="q-ctx-target" lang="${taught}">${showT(it.ctx[colOf(taught)])}</span>
+    // When B's own sentence is on the card (cloze, key phrase), A's line stays short so B's sentence fits the screen
+    const ctxHtml = it => it.ctx ? `<div class="q-ctx${['cloze', 'type', 'dictate'].includes(qz.type) ? ' slim' : ''}"><span class="who">A</span><span><span class="q-ctx-target" lang="${taught}">${showT(it.ctx[colOf(taught)])}</span>
       <span class="q-sub" lang="${lang}">${esc(it.ctx[colOf(lang)])}</span></span><button type="button" class="speak" data-say="${esc(plain(it.ctx[colOf(taught)]))}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></div>` : '';
     const textOf = it => D.texts[kind][it.t];
     // The text with a play button and, folded, its translation in the page language
