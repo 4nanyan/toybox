@@ -409,7 +409,73 @@
     .calm .judge.show { animation: fadeJudge 0.5s forwards; }
     @keyframes fadeJudge { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
     .calm .hitline.pulse, .calm .combo.bump b, .calm .rank, .calm .fc { animation: none; }
-      html { touch-action: manipulation; }
+
+    /* ---------- One-screen lobby ----------
+       The lobby fills the phone screen like the game: tabs and the die on one row, the wheel takes what is left,
+       and the detail panel holds only what a run needs (difficulty, PLAY, the two modes). Settings, themes and how
+       to play live in a sheet. A screen too short for all of it (landscape phones) scrolls instead */
+    body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
+    .top { flex: none; width: 100%; padding: 8px 16px; }
+    .lobby { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; overflow-y: auto; padding: 0 16px max(14px, env(safe-area-inset-bottom)); }
+    .lobby .arcade-logo { flex: none; margin: 2px 0 6px; }
+    .arcade-logo svg { height: clamp(34px, 7.5vh, 64px); }
+    @media (max-height: 700px) { .lobby .arcade-logo { display: none; } }
+    .lobby-row { flex: none; display: flex; align-items: center; gap: 8px; }
+    .lobby-row .lang-tabs { flex: 1; min-width: 0; padding: 4px 2px 8px; }
+    .dice-btn { flex: none; width: 48px; height: 48px; margin-bottom: 4px; border-radius: 14px; background: var(--bg-2); display: grid; place-items: center; perspective: 220px; }
+    .dice-btn.rolling, #dice.rolling { box-shadow: 0 0 18px rgba(var(--neon-rgb), 0.6); }
+    .wheel-wrap { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; margin-top: 0; }
+    .wheel-col { flex: 1; min-height: 168px; display: flex; flex-direction: column; position: relative; }
+    .wheel { flex: 1; height: auto; min-height: 150px; }
+    .track { height: var(--card-h, 76px); margin-top: calc(var(--card-h, 76px) / -2); }
+    .wheel-nav { display: none; }
+    @media (hover: hover) and (pointer: fine) { .wheel-nav { display: flex; position: absolute; right: 0; top: 50%; transform: translateY(-50%); flex-direction: column; gap: 6px; z-index: 2; } .wheel-nav button { width: 40px; height: 40px; } .wheel { margin-right: 48px; } }
+    .detail { flex: none; padding: 14px; gap: 10px; border-radius: 20px; }
+    .d-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .d-titles { min-width: 0; display: grid; gap: 2px; }
+    .detail-lang { font-size: 13px; }
+    .detail-title { font-size: clamp(22px, 6vw, 28px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .detail-topic { font-size: 15px; font-weight: 800; color: var(--text-2); }
+    .detail-meta { font-size: 13px; gap: 6px; }
+    .detail-meta .clear-line { margin-left: auto; font-size: 13px; }
+    .study-link { flex: none; font-size: 13px; min-height: 36px; padding: 0 2px; }
+    .d-head .back-pack { min-height: 36px; }
+    .play-btn { padding: 14px; font-size: 20px; border-radius: 16px; }
+    .mode { padding: 9px 6px; font-size: 14px; }
+    .best { padding: 8px 12px; }
+    .best-rank { font-size: 24px; min-width: 40px; }
+    .detail-how.small { font-size: 12px; }
+    .box-chips { margin: 0; }
+    @media (min-width: 760px) {
+      .wheel-wrap { flex-direction: row; align-items: stretch; gap: 20px; }
+      .wheel-col { flex: 1.2; }
+      .detail { flex: 1; align-self: center; max-height: 100%; overflow-y: auto; }
+    }
+    /* Settings sheet: rises from the bottom on phones, a centred panel on wide screens */
+    .sheet { width: min(560px, 100%); max-width: 100%; max-height: min(86dvh, 760px); margin: auto auto 0; padding: 0; border: 0; border-radius: 22px 22px 0 0; background: var(--panel); color: var(--text);
+      box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.5), inset 0 0 0 1px var(--line); overflow: hidden; }
+    .sheet[open] { display: flex; flex-direction: column; animation: sheetUp 0.28s cubic-bezier(.2,.9,.3,1); }
+    .sheet::backdrop { background: rgba(0, 0, 0, 0.6); }
+    @keyframes sheetUp { from { transform: translateY(40px); opacity: 0; } }
+    @media (min-width: 760px) { .sheet { margin: auto; border-radius: 22px; } }
+    .sheet-head { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 6px; }
+    .sheet-head h2 { margin: 0; font-size: 18px; font-weight: 900; }
+    .sheet-x { width: 44px; height: 44px; border-radius: 12px; background: var(--bg-2); font-size: 16px; }
+    .sheet-body { overflow-y: auto; padding: 4px 16px calc(18px + env(safe-area-inset-bottom)); display: grid; gap: 18px; }
+    .sheet-sec { display: grid; gap: 8px; }
+    .sheet-sec h3 { margin: 0; font-size: 12px; font-weight: 900; letter-spacing: 0.08em; color: var(--text-2); text-transform: uppercase; }
+    .sheet-sec p { margin: 0; font-size: 14px; line-height: 1.55; }
+    .sheet-note { color: var(--text-2); font-size: 13px !important; }
+    .set-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 56px; padding: 10px 14px; border-radius: 14px; background: var(--bg-2); text-align: left; }
+    .set-row b { display: block; font-size: 15px; }
+    .set-row small { display: block; font-size: 12px; color: var(--text-2); }
+    .sw { flex: none; position: relative; width: 46px; height: 28px; border-radius: 99px; background: var(--line); transition: background 0.2s; }
+    .sw::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform 0.2s; }
+    .set-row[aria-checked="true"] .sw { background: var(--neon); }
+    .set-row[aria-checked="true"] .sw::after { transform: translateX(18px); }
+    .sheet .themes { margin-top: 0; }
+    .calm .sheet[open] { animation: none; }
+    html { touch-action: manipulation; }
   </style>
 </head>
 <body>
@@ -418,7 +484,7 @@
     <span class="spacer"></span>
     <button type="button" class="pill-btn" id="music-btn" aria-pressed="false"></button>
     <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true"></button>
-    <button type="button" class="pill-btn" id="calm-btn" aria-pressed="false"></button>
+    <button type="button" class="pill-btn" id="settings-btn" aria-haspopup="dialog"></button>
     <select class="lang-sel" id="lang" aria-label="Language"></select>
   </header>
 
@@ -444,17 +510,21 @@
       <path class="arc-spark" d="M382 -8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff"/>
       <path class="arc-spark arc-spark2" d="M360 -12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/>
     </svg></h1>
-    <p class="tagline" id="tagline"></p>
-    <div class="lang-tabs" role="tablist" id="tabs"></div>
+    <div class="lobby-row"><div class="lang-tabs" role="tablist" id="tabs"></div><button type="button" class="dice-btn" id="dice" aria-label="Random stage"><span class="die" id="die" aria-hidden="true"></span></button></div>
     <div class="wheel-wrap">
-      <div>
+      <div class="wheel-col">
         <div class="wheel" id="wheel" aria-live="polite"></div>
-        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button><button type="button" id="dice" aria-label="Random stage"><span class="die" id="die" aria-hidden="true"></span></button></div>
+        <div class="wheel-nav"><button type="button" id="up" aria-label="Previous">▲</button><button type="button" id="down" aria-label="Next">▼</button></div>
       </div>
       <div class="detail" id="detail"></div>
     </div>
-    <div class="themes" id="themes"></div>
   </main>
+
+  <!-- Settings: calm mode, what happens when life runs out, themes and how to play, out of the one-screen lobby -->
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-head"><h2 id="sheet-title"></h2><button type="button" class="sheet-x" id="sheet-x"></button></div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </dialog>
 
   <section class="game" id="game" hidden aria-label="Game">
     <div class="hud">
@@ -610,13 +680,28 @@
       document.body.dataset.theme = ok ? ok[0] : 'neon';
     }
     function renderThemes() {
+      if ($('sheet').open) renderSheet();
+    }
+    function themesHtml() {
       const f = feats();
       const got = THEMES.filter(([, open]) => open(f)).length;
-      $('themes').innerHTML = `<span class="themes-title">${esc(T.theme)} ${got}/${THEMES.length}</span>${THEMES.map(([id, open, need]) => {
+      return `<div class="themes"><span class="themes-title">${esc(T.theme)} ${got}/${THEMES.length}</span>${THEMES.map(([id, open, need]) => {
         const isOpen = open(f), on = (document.body.dataset.theme || 'neon') === id;
         // Every chip says how it is won: done (✓) or still to do (🔒)
         return `<button type="button" class="theme-chip t-${id}" data-theme-pick="${id}" aria-pressed="${on}" ${isOpen ? '' : 'disabled'}><i aria-hidden="true"></i><span class="theme-text"><span>${esc(T.themeNames[id])}</span><span class="theme-desc">${esc(T.themeDesc[id])}</span><small>${isOpen ? (id === 'neon' ? '' : '✓ ') + esc(T.themeDone[id]) : '🔒 ' + esc(need(f))}</small></span></button>`;
-      }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span>`;
+      }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span></div>`;
+    }
+    // The settings sheet: calm mode, what happens when life runs out, themes, how to play
+    function renderSheet() {
+      const y = $('sheet-body').scrollTop;
+      $('sheet-body').innerHTML = `
+        <section class="sheet-sec"><h3>${esc(T.howTitle)}</h3><p>${esc(T.how)}</p><p class="sheet-note">${esc(T.tagline)}</p></section>
+        <section class="sheet-sec"><button type="button" class="set-row" data-calm role="switch" aria-checked="${prefs.calm}"><span><b>${esc(T.calm)}</b><small>${esc(T.calmHint)}</small></span><i class="sw" aria-hidden="true"></i></button></section>
+        <section class="sheet-sec"><h3>${esc(T.lifeZero)}</h3>
+          <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
+          <p class="sheet-note">${esc(prefs.life === 'go' ? T.lifeGoHint : T.lifeStopHint)}</p></section>
+        <section class="sheet-sec">${themesHtml()}</section>`;
+      $('sheet-body').scrollTop = y;
     }
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
     // PERFECT / GREAT are answer times in ms (reading, choosing and tapping take a native speaker about a second),
@@ -1209,7 +1294,6 @@
     function renderChrome() {
       document.documentElement.lang = lang;
       document.body.classList.toggle('calm', prefs.calm);
-      $('tagline').textContent = T.tagline;
       $('home').querySelector('.sr-only').textContent = T.home;
       $('music-btn').innerHTML = `<span aria-hidden="true">♫</span><span class="txt">${esc(T.music)}</span>`;
       $('music-btn').setAttribute('aria-label', T.music);
@@ -1219,10 +1303,11 @@
       $('sound-btn').setAttribute('aria-label', T.sound);
       $('sound-btn').title = T.sound;
       $('sound-btn').setAttribute('aria-pressed', String(prefs.sound));
-      $('calm-btn').innerHTML = `<span aria-hidden="true">☾</span><span class="txt">${esc(T.calm)}</span>`;
-      $('calm-btn').setAttribute('aria-label', `${T.calm}: ${T.calmHint}`);
-      $('calm-btn').title = T.calmHint;
-      $('calm-btn').setAttribute('aria-pressed', String(prefs.calm));
+      $('settings-btn').innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="txt">${esc(T.settings)}</span>`;
+      $('settings-btn').setAttribute('aria-label', T.settings); $('settings-btn').title = T.settings;
+      $('sheet-title').textContent = T.settings;
+      $('sheet-x').textContent = '✕'; $('sheet-x').setAttribute('aria-label', T.close);
+      if ($('sheet').open) renderSheet();
       $('lang').setAttribute('aria-label', T.language);
       $('lang').innerHTML = I18N.langs.map(l => `<option value="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('');
       $('quit').setAttribute('aria-label', T.tracks);
@@ -1233,19 +1318,17 @@
     const card = (i, sel, inner) => {
       const d = i - sel;
       // An angled wheel: cards tilt and slide right the further they are from the selected one
-      const tf = `translate(${Math.abs(d) * 18}px, ${d * 84}px) rotateZ(${d * -3}deg) scale(${d === 0 ? 1 : 0.92})`;
-      return `<button type="button" class="track ${d === 0 ? 'sel' : ''}" data-track="${i}" style="transform:${tf};opacity:${Math.abs(d) > 2 ? 0 : 1 - Math.abs(d) * 0.22}" ${Math.abs(d) > 2 ? 'tabindex="-1"' : ''} aria-current="${d === 0}">${inner}</button>`;
+      const tf = `translate(${Math.abs(d) * 18}px, calc(${d} * var(--step, 84px))) rotateZ(${d * -3}deg) scale(${d === 0 ? 1 : 0.92})`;
+      return `<button type="button" class="track ${d === 0 ? 'sel' : ''}" data-track="${i}" style="transform:${tf};opacity:${Math.abs(d) > 3 ? 0 : 1 - Math.abs(d) * 0.2}" ${Math.abs(d) > 3 ? 'tabindex="-1"' : ''} aria-current="${d === 0}">${inner}</button>`;
     };
+    // Difficulty: four chips, the chosen one's meaning as their tooltip and for screen readers
     const diffBlock = () => `
-        <span class="diff-label">${esc(T.difficulty)}</span>
-        <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}">${d}</button>`).join('')}</div>
-        <p class="diff-hint">${esc(T.diffHint[prefs.diff])}</p>
-        <span class="diff-label">${esc(T.lifeZero)}</span>
-        <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
-        <p class="diff-hint">${esc(prefs.life === 'go' ? T.lifeGoHint : T.lifeStopHint)}</p>`;
+        <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}" title="${esc(T.diffHint[d])}" aria-description="${esc(T.diffHint[d])}">${d}</button>`).join('')}</div>`;
     // The best 60-second / all-cards run of a pack, shown on its mode button
     const modeBest = (t, mode) => { const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${b.rank}</small>` : ''; };
     const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${b.rank}">${b.rank}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
+    // The detail panel's head: language and title, with the study link on the right
+    const headHtml = (c, title, sub) => `<div class="d-head"><div class="d-titles"><span class="detail-lang"${sub ? '' : ` lang="${c.lang}"`}>${esc(sub || c.name)}</span><h2 class="detail-title">${esc(title)}</h2></div><a class="study-link" href="${c.study}">${esc(T.study)} →</a></div>`;
     // Packs of a course on the wheel
     function wheelHtml(c) {
       return c.tracks.map((x, i) => {
@@ -1261,8 +1344,8 @@
     function mineDetail(c, t, songs) {
       const list = mineList(c.id), sel = mineBoxes();
       const count = b => list.filter(([, x]) => x === b).length;
-      const head = `<span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span><h2 class="detail-title">${esc(pick(t.name))}</h2>`;
-      if (!list.length) return `${head}<p class="detail-how">${esc(T.mineEmpty)}</p><a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+      const head = headHtml(c, pick(t.name));
+      if (!list.length) return `${head}<p class="detail-how">${esc(T.mineEmpty)}</p>`;
       const n = songs ? lvCount(c, t) : 0, all = list.every(([, b]) => sel.has(b));
       const chip = (b, label) => `<button type="button" class="box-chip" data-box="${b}" aria-pressed="${sel.has(b)}" ${count(b) ? '' : 'disabled'}>${label}<small>${count(b)}</small></button>`;
       return `${head}
@@ -1273,8 +1356,7 @@
           <button type="button" class="mode" data-start="time" ${n ? '' : 'disabled'}>${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${n ? '' : 'disabled'}>${esc(T.modeAll)}${n ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}</button>
         </div>
-        <p class="detail-how">${esc(T.mineNote)}</p>
-        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+        <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
@@ -1289,11 +1371,10 @@
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = `
-        <span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span>
-        <h2 class="detail-title">${esc(pick(t.name))}</h2>
+        ${headHtml(c, pick(t.name))}
         <div class="detail-meta"><span class="lv">Lv.${lvOf(t)}</span><span class="soon-tag">${esc(T.soonTag)}</span></div>
-        <p class="soon-msg">${esc(T.soonMsg)}</p>
-        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+        <p class="soon-msg">${esc(T.soonMsg)}</p>`;
+        sizeWheel();
         return;
       }
       if (!showSongs && t.kind === 'mine') {
@@ -1303,17 +1384,14 @@
         // Packs: each main part of a course
         $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = `
-        <span class="detail-lang" lang="${c.lang}">${esc(c.name)}</span>
-        <h2 class="detail-title">${esc(pick(t.name))}</h2>
-        <div class="detail-meta"><span class="lv">Lv.${lvOf(t)}</span><span class="dtag ${prefs.diff}">${prefs.diff}</span><span>${bpmOf(t)} BPM</span>${songs ? `<span>· ${esc(T.stages(songs.length))} · ${esc(T.items(lvCount(c, t)))}</span>` : ''}</div>
-        ${songs ? `<p class="clear-line">CLEAR ${clearedOf(t, songs)}/${songs.length}</p>` : ''}
+        ${headHtml(c, pick(t.name))}
+        <div class="detail-meta"><span class="lv">Lv.${lvOf(t)}</span><span>${bpmOf(t)} BPM</span>${songs ? `<span>· ${esc(T.stages(songs.length))} · ${esc(T.items(lvCount(c, t)))}</span><span class="clear-line">CLEAR ${clearedOf(t, songs)}/${songs.length}</span>` : ''}</div>
         ${diffBlock()}
         <button type="button" class="play-btn" id="open" ${songs ? '' : 'disabled'}>▶ ${esc(songs ? T.chooseStage : T.loading)}</button>
         <div class="extra-modes">
           <button type="button" class="mode" data-start="time">${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${songs ? '' : 'disabled'}>${esc(T.modeAll)}${estMinutes(c, t) ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}${modeBest(t, 'all')}</button>
-        </div>
-        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+        </div>`;
       } else {
         // Stages of the open pack, like songs on an album
         const sel = Math.min(view.song, songs.length - 1);
@@ -1329,19 +1407,27 @@
         }).join('');
         const sg = songs[sel], topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
         $('detail').innerHTML = `
-        <button type="button" class="back-pack" id="close">← ${esc(pick(t.name))}</button>
-        <h2 class="detail-title">${esc(T.stage(sg.n))}</h2>
-        ${topic ? `<span class="detail-lang">${esc(topic)}</span>` : ''}
-        <div class="detail-meta"><span class="dtag ${prefs.diff}">${prefs.diff}</span><span>${bpmOf(t)} BPM</span><span>· ${esc(T.items(sg.size))} · ${esc(T.about(estMinutes(c, t, sg.size)))}</span></div>
+        <div class="d-head"><button type="button" class="back-pack" id="close">← ${esc(pick(t.name))}</button><a class="study-link" href="${c.study}">${esc(T.study)} →</a></div>
+        <div class="d-titles"><h2 class="detail-title">${esc(T.stage(sg.n))}${topic ? ` <span class="detail-topic">${esc(topic)}</span>` : ''}</h2></div>
+        <div class="detail-meta"><span>${bpmOf(t)} BPM</span><span>· ${esc(T.items(sg.size))} · ${esc(T.about(estMinutes(c, t, sg.size)))}</span></div>
         ${diffBlock()}
         ${bestBox(getBest(t, prefs.diff, songMode(sg)))}
-        <p class="detail-how">${esc(T.how)}</p>
-        <button type="button" class="play-btn" id="play">▶ ${esc(T.play)}</button>
-        <a class="study-link" href="${c.study}">${esc(T.study)} →</a>`;
+        <button type="button" class="play-btn" id="play">▶ ${esc(T.play)}</button>`;
       }
+      sizeWheel();
       // Load the selected pack in the background: stages show up and PLAY starts at once
       if (!songs) loadTrack(c, t).then(() => { if (COURSES[view.course] === c && c.tracks[view.track] === t && !$('lobby').hidden) renderLobby(); }).catch(() => {});
     }
+    // The wheel fills what the screen leaves: the step between cards and their height follow its height, so the
+    // lobby fits one phone screen without scrolling
+    function sizeWheel() {
+      const w = $('wheel'), h = w.clientHeight;
+      if (!h) return;
+      const step = Math.max(52, Math.min(84, Math.round(h / 5)));
+      w.style.setProperty('--step', step + 'px');
+      w.style.setProperty('--card-h', Math.min(76, step - 8) + 'px');
+    }
+    window.addEventListener('resize', sizeWheel);
     function moveTrack(d) {
       const c = COURSES[view.course];
       if (view.open && songsOf(c, c.tracks[view.track])) {
@@ -1876,7 +1962,8 @@
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
       const lf = e.target.closest('[data-life]');
-      if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderLobby(); Audio.tick(true); return; }
+      if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
+      if (e.target.closest('[data-calm]')) { prefs.calm = !prefs.calm; store.set(PREFS_KEY, prefs); renderChrome(); Audio.tick(true); return; }
       const th = e.target.closest('[data-theme-pick]');
       if (th && !th.disabled) { prefs.theme = th.dataset.themePick; store.set(PREFS_KEY, prefs); applyTheme(); renderThemes(); Audio.hit(5); return; }
       const bx = e.target.closest('[data-box]');
@@ -1923,6 +2010,7 @@
     });
     document.addEventListener('keydown', e => {
       if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest('select'))) return;
+      if ($('sheet').open) return; // the settings sheet has its own keys (Tab, Esc)
       const k = e.key.toLowerCase();
       if (G && G.pausedAt) { e.preventDefault(); resume(); return; }
       // In the game, lanes follow the physical key position (e.code), so AZERTY and QWERTZ keyboards work the same
@@ -1993,7 +2081,10 @@
       renderChrome();
     });
     $('sound-btn').addEventListener('click', () => { prefs.sound = !prefs.sound; if (prefs.sound) { Audio.init(); setTimeout(() => Audio.hit(5), 60); } store.set(PREFS_KEY, prefs); renderChrome(); });
-    $('calm-btn').addEventListener('click', () => { prefs.calm = !prefs.calm; store.set(PREFS_KEY, prefs); renderChrome(); });
+    $('settings-btn').addEventListener('click', () => { renderSheet(); $('sheet').showModal(); Audio.tick(); });
+    $('sheet-x').addEventListener('click', () => $('sheet').close());
+    // A tap on the dimmed backdrop (outside the sheet's box) closes it
+    $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) $('sheet').close(); });
     $('lang').addEventListener('change', e => {
       lang = e.target.value; T = textsFor(lang);
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
