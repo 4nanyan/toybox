@@ -244,7 +244,7 @@
 </style>
 
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-10.1">
-  <script src="../shared/study.js?v=2026-11-08.1" defer></script>
+  <script src="../shared/study.js?v=2026-11-10.1" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -685,7 +685,7 @@
       const start = D.parts[kind].slice(0, partNo - 1).reduce((a, b) => a + b, 0);
       const secs = lessonOf().map((sec, i) => {
         const t = sec[lang] || sec.en;
-        const para = window.ToyboxStudy && ToyboxStudy.paras ? ToyboxStudy.paras(t.p, esc, T.more)
+        const para = window.ToyboxStudy && ToyboxStudy.paras ? ToyboxStudy.paras(t.p, esc, T.more, taught)
           : t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
         const rows = sec.pats.map(n => items.find(x => x.key === `s${start + n}`)).filter(Boolean).map(it => `
           <button type="button" class="gx" data-say="${esc(it.text)}" aria-label="${esc(T.play)}: ${esc(it.text)}">
