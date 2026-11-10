@@ -297,7 +297,7 @@ words.6|[雪{ゆき}]|snow|neige|雪|눈 (내리는 눈)
 words.6|[風{かぜ}]|wind|vent|风|바람
 words.6|[雲{くも}]|cloud|nuage|云|구름
 words.6|[空{そら}]|sky|ciel|天空|하늘
-words.6|[台風{たいふう}]|typhoon|typhon|台风|태풍
+words.6|[曇{くも}る]|to get cloudy|se couvrir (ciel)|变阴|흐려지다
 words.6|[降{ふ}る]|to fall (rain, snow)|tomber (pluie, neige)|下（雨、雪）|(비·눈이) 내리다
 words.6|[晴{は}れる]|to clear up|se dégager (ciel)|放晴|개다
 words.6|[暑{あつ}い]|hot (weather)|chaud (temps)|热（天气）|덥다
@@ -544,7 +544,7 @@ talk.1|ごちそうさまでした。|Thank you for the meal.|Merci pour le repa
 talk.1|すみません、 駅{えき} は どこ です か。|Excuse me, where's the station?|Excusez-moi, où est la gare ?|请问，车站在哪儿？|실례지만, 역이 어디예요?|[あの 銀行{ぎんこう} の 前{まえ}] です。|It's in front of that bank.|Elle est devant cette banque, là-bas.|就在那家银行前面。|저 은행 앞이에요.
 talk.1|この 近{ちか}く に コンビニ は あります か。|Is there a konbini near here?|Il y a un konbini près d'ici ?|这附近有便利店吗？|이 근처에 편의점 있어요?|はい、 [二{ふた}つ目{め} の 角{かど} を 右{みぎ}] です。|Yes, turn right at the second corner.|Oui, tournez à droite au deuxième coin de rue.|有，在第二个路口右转。|네, 두 번째 모퉁이에서 오른쪽이에요.
 talk.1|ここ から 遠{とお}い です か。|Is it far from here?|C'est loin d'ici ?|离这里远吗？|여기서 멀어요?|いいえ、 [歩{ある}いて 五分{ごふん}] ぐらい です。|No, it's about five minutes on foot.|Non, c'est à cinq minutes à pied environ.|不远，走路五分钟左右。|아니요, 걸어서 5분 정도예요.
-talk.1|この 電車{でんしゃ} は 新宿{しんじゅく} に 行{い}きます か。|Does this train go to Shinjuku?|Ce train va à Shinjuku ?|这趟电车去新宿吗？|이 전철 신주쿠에 가요?|いいえ、 [二番線{にばんせん} の 電車{でんしゃ}] に 乗{の}って ください。|No, take the train on platform 2.|Non, prenez le train du quai 2.|不去，请坐二号站台的车。|아니요, 2번 선 전철을 타세요.
+talk.1|この 電車{でんしゃ} は 新宿{しんじゅく} に 行{い}きます か。|Does this train go to Shinjuku?|Ce train va à Shinjuku ?|这趟电车去新宿吗？|이 전철 신주쿠에 가요?|いいえ、 [二番線{にばんせん} の 電車{でんしゃ}] に 乗{の}って ください。|No, take the train on platform 2.|Non, prenez le train du quai 2.|不去，请坐二号站台的车。|아니요, 2번 승강장 전철을 타세요.
 talk.1|どこ で 降{お}ります か。|Where do I get off?|Où dois-je descendre ?|我在哪儿下车？|어디서 내려요?|[次{つぎ} の 駅{えき} で] 降{お}りて ください。|Get off at the next station.|Descendez à la prochaine station.|请在下一站下车。|다음 역에서 내리세요.
 talk.1|東京{とうきょう} まで いくら です か。|How much is it to Tokyo?|C'est combien jusqu'à Tokyo ?|到东京多少钱？|도쿄까지 얼마예요?|[四百八十円{よんひゃくはちじゅうえん} です]。|It's 480 yen.|C'est 480 yens.|四百八十日元。|480엔이에요.
 talk.1|今{いま} 何時{なんじ} です か。|What time is it now?|Quelle heure est-il ?|现在几点？|지금 몇 시예요?|[三時{さんじ} 十五分{じゅうごふん}] です。|It's a quarter past three.|Il est trois heures et quart.|三点十五分。|세 시 십오 분이에요.
