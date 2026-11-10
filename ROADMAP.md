@@ -607,6 +607,17 @@ Not planned for now: full mock exams, faster speech playback.
 Not built (the app and the web can't do them well): speaking practice and pronunciation scoring, free conversation,
 correction of essays or free writing, handwriting. Courses only teach what can be checked by choosing, ordering or typing.
 
+## Standards checks
+
+- WCAG 2.1 AA and 2.2 AA: checked with axe-core (test only, not shipped) on the home, course, level, study (lesson,
+  list, practice) and review pages at 390 px; no violations except the arcade's tracks while they fade in. Small
+  coloured text uses `--c-ink` (the course colour darkened, 4.5:1); study apps have an h1 and h2 section titles;
+  lesson examples carry `lang` (3.1.2). Not yet checked: screen readers on real devices.
+- Typing: Chinese pinyin needs only a Latin keyboard; Spanish accepts missing accents as "almost"; Korean says a
+  Korean keyboard is needed and does not grade an answer typed in Latin letters.
+- Content proofread once per course by a separate pass (Chinese 20 fixes, Korean 5, Spanish see git log); not
+  yet reviewed by native speakers.
+
 ## Korean course (`korean/`)
 
 TOPIK 1 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
