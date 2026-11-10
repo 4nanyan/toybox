@@ -157,3 +157,8 @@ body.fit .answer-sheet .next-btn, body.fit .answer-sheet .mastered-next { positi
 /* An installed app on a phone with a notch draws under the status bar: the top bar grows by that much */
 body .bar { padding-top: calc(12px + env(safe-area-inset-top)); }
 body .topbar { padding-top: env(safe-area-inset-top); }
+
+/* Phones: a quick second tap must not zoom the page (pinch zoom still works, WCAG 1.4.4), and iOS must not zoom
+   into a text box or menu when it is tapped (it does so below 16px) */
+html { touch-action: manipulation; }
+@supports (-webkit-touch-callout: none) { input, select, textarea { font-size: max(16px, 1em) !important; } }
