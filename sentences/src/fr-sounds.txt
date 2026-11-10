@@ -1,0 +1,103 @@
+# French sounds and spelling, written for this repo. Standard metropolitan French (fr-FR) is the base; very common
+# regional differences are noted in the lessons (fr-sounds-lessons.txt).
+# Word lines: part|[French word]|English|Chinese (Simplified)|Japanese|Korean
+@cols fr en zh-Hans ja ko
+@taught fr
+@title sounds.1|Vowels, nasals and silent letters|元音、鼻化元音和不发音的字母|母音・鼻母音・発音しない文字|모음, 비모음, 묵음
+@title spelling.1|Accents and spelling patterns|重音符号和拼写规律|アクセント記号とつづりの規則|강세 부호와 철자 규칙
+@goal sounds.1|tu, tout|French has sounds many languages lack, and letters it writes but never says. {ex}: one rounded vowel is the difference between “you” and “all”. Learn about a dozen sounds and the silent endings, and written French starts to sound right.|法语有很多语言里没有的音，还有很多只写不读的字母。{ex}：一个圆唇元音，就把“你”和“全部”区分开了。掌握十几个音和不发音的词尾，法语读起来就对了。|フランス語には多くの言語にない音があり、書いても読まない文字もたくさんあります。{ex}：唇を丸める母音一つで「君」と「すべて」が分かれます。十数個の音と発音しない語尾を覚えれば、フランス語が正しく読めるようになります。|프랑스어에는 많은 언어에 없는 소리가 있고, 쓰기만 하고 읽지 않는 글자도 많아요. {ex}: 입술을 둥글게 하는 모음 하나로 "너"와 "모두"가 갈려요. 열두어 개의 소리와 묵음 어미를 익히면 프랑스어가 제대로 읽혀요.|Recognise and type 50 words that show the French vowels (u and ou, é and è, eu), the nasal vowels, the French r, silent final letters and liaison.|认出并拼写50个体现法语元音（u 和 ou、é 和 è、eu）、鼻化元音、法语 r、不发音的词尾和联诵的词。|フランス語の母音（u と ou、é と è、eu）、鼻母音、フランス語の r、発音しない語尾、リエゾンを示す50語を見分け、入力できます。|프랑스어 모음(u와 ou, é와 è, eu), 비모음, 프랑스어 r, 묵음 어미, 연음을 보여 주는 단어 50개를 알아보고 입력할 수 있어요.
+@goal spelling.1|ou, où|French accents change the sound and sometimes the word: {ex} are “or” and “where”. A few patterns (ai, au, eau, oi, ç, silent -ent, the two kinds of h, elision) let you spell what you hear and read what you see.|法语的重音符号会改变读音，有时还会改变意思：{ex} 分别是“或者”和“哪里”。掌握几条规律（ai、au、eau、oi、ç、不发音的 -ent、两种 h、省音），就能听音写词、见词读音。|フランス語のアクセント記号は音を変え、ときには単語そのものを変えます。{ex} は「または」と「どこ」。いくつかの規則（ai、au、eau、oi、ç、発音しない -ent、二種類の h、エリジオン）を覚えれば、聞いた音を書き、見た文字を読めます。|프랑스어 강세 부호는 소리를 바꾸고 때로는 단어 자체를 바꿔요. {ex}는 "또는"과 "어디"예요. 몇 가지 규칙(ai, au, eau, oi, ç, 묵음 -ent, 두 종류의 h, 모음 생략)만 알면 들은 대로 쓰고 보이는 대로 읽을 수 있어요.|Recognise and type 43 words with accents, ç, ë and ï and the patterns ai, ei, au, eau and oi; know when -ent is silent and which h allows elision, and type apostrophes correctly.|认出并拼写43个带重音符号、ç、ë、ï 以及 ai、ei、au、eau、oi 等拼写组合的词；知道 -ent 什么时候不发音、哪种 h 前可以省音，并正确输入撇号。|アクセント記号、ç・ë・ï、ai・ei・au・eau・oi のつづりを含む43語を見分けて入力でき、-ent を発音しないときや、エリジオンする h がどれかがわかり、アポストロフィを正しく入力できます。|강세 부호, ç, ë, ï와 ai, ei, au, eau, oi 철자가 들어간 단어 43개를 알아보고 입력할 수 있으며, -ent를 발음하지 않는 때와 모음 생략이 되는 h를 알고, 아포스트로피를 바르게 입력할 수 있어요.
+
+sounds.1|[tu]|you (one friend)|你|君|너
+sounds.1|[tout]|all, everything|全部|すべて|모두
+sounds.1|[la rue]|street|街道|通り|거리
+sounds.1|[la roue]|wheel|轮子|車輪|바퀴
+sounds.1|[dessus]|on top|在上面|上に|위에
+sounds.1|[dessous]|underneath|在下面|下に|아래에
+sounds.1|[le café]|coffee|咖啡|コーヒー|커피
+sounds.1|[l'été]|summer|夏天|夏|여름
+sounds.1|[la mère]|mother|母亲|母|어머니
+sounds.1|[la fête]|party; holiday|聚会；节日|パーティー・祭り|파티; 축제
+sounds.1|[petit]|small|小|小さい|작다
+sounds.1|[demain]|tomorrow|明天|明日|내일
+sounds.1|[deux]|two|二|二|둘
+sounds.1|[le feu]|fire; traffic light|火；红绿灯|火・信号|불; 신호등
+sounds.1|[la sœur]|sister|姐妹|姉・妹|여자 형제
+sounds.1|[la fleur]|flower|花|花|꽃
+sounds.1|[heureux]|happy|幸福|幸せな|행복하다
+sounds.1|[le vent]|wind|风|風|바람
+sounds.1|[l'enfant]|child|孩子|子ども|아이
+sounds.1|[le pont]|bridge|桥|橋|다리
+sounds.1|[bon]|good|好|よい|좋다
+sounds.1|[bonne]|good (feminine)|好（阴性）|よい（女性形）|좋다 (여성형)
+sounds.1|[le vin]|wine|葡萄酒|ワイン|와인
+sounds.1|[le pain]|bread|面包|パン|빵
+sounds.1|[lundi]|Monday|星期一|月曜日|월요일
+sounds.1|[le parfum]|perfume|香水|香水|향수
+sounds.1|[rouge]|red|红色|赤い|빨갛다
+sounds.1|[Paris]|Paris|巴黎|パリ|파리
+sounds.1|[le train]|train|火车|電車|기차
+sounds.1|[merci]|thank you|谢谢|ありがとう|고마워요
+sounds.1|[le frère]|brother|兄弟|兄・弟|남자 형제
+sounds.1|[le lit]|bed|床|ベッド|침대
+sounds.1|[gris]|grey|灰色|灰色の|회색이다
+sounds.1|[chaud]|hot|热|暑い・熱い|덥다; 뜨겁다
+sounds.1|[le nez]|nose|鼻子|鼻|코
+sounds.1|[avec]|with|和……一起|〜と一緒に|~와 함께
+sounds.1|[le sac]|bag|包|かばん|가방
+sounds.1|[le bus]|bus|公交车|バス|버스
+sounds.1|[les amis]|the friends|朋友们|友人たち|친구들
+sounds.1|[deux ans]|two years|两年|二年|2년
+sounds.1|[vous êtes]|you are|您是|あなたは〜です|당신은 ~이에요
+sounds.1|[un ami]|a friend|一个朋友|一人の友だち|친구 한 명
+sounds.1|[c'est ici]|it's here|就在这里|ここです|여기예요
+sounds.1|[ils ont]|they have|他们有|彼らは持っている|그들은 가지고 있다
+sounds.1|[la montagne]|mountain|山|山|산
+sounds.1|[le chat]|cat|猫|猫|고양이
+sounds.1|[le jour]|day|天|日|날
+sounds.1|[la fille]|daughter; girl|女儿；女孩|娘・女の子|딸; 여자아이
+sounds.1|[le travail]|work|工作|仕事|일
+sounds.1|[quatre]|four|四|四|넷
+spelling.1|[a]|has (avoir, il form)|有（avoir 的 il 形式）|持っている（avoir の il の形）|가지고 있다 (avoir의 il 형)
+spelling.1|[à]|to, at|到；在|〜へ・〜に|~에; ~으로
+spelling.1|[ou]|or|或者|または|또는
+spelling.1|[où]|where|哪里|どこ|어디
+spelling.1|[la]|the (feminine)|定冠词（阴性）|定冠詞（女性）|정관사 (여성)
+spelling.1|[là]|there|那里|そこ|거기
+spelling.1|[sur]|on|在……上|〜の上に|~ 위에
+spelling.1|[sûr]|sure|确定|確かな|확실하다
+spelling.1|[l'école]|school|学校|学校|학교
+spelling.1|[le père]|father|父亲|父|아버지
+spelling.1|[très]|very|很|とても|아주
+spelling.1|[la tête]|head|头|頭|머리
+spelling.1|[la forêt]|forest|森林|森|숲
+spelling.1|[l'hôpital]|hospital|医院|病院|병원
+spelling.1|[le garçon]|boy|男孩|男の子|남자아이
+spelling.1|[français]|French|法语；法国的|フランス語・フランスの|프랑스어; 프랑스의
+spelling.1|[ça]|that, it|那个|それ|그거
+spelling.1|[Noël]|Christmas|圣诞节|クリスマス|크리스마스
+spelling.1|[le maïs]|maize, corn|玉米|とうもろこし|옥수수
+spelling.1|[la maison]|house|房子|家|집
+spelling.1|[la neige]|snow|雪|雪|눈
+spelling.1|[jaune]|yellow|黄色|黄色い|노랗다
+spelling.1|[l'eau]|water|水|水|물
+spelling.1|[le bateau]|boat|船|船|배
+spelling.1|[le roi]|king|国王|王|왕
+spelling.1|[noir]|black|黑色|黒い|까맣다
+spelling.1|[la voiture]|car|汽车|車|자동차
+spelling.1|[le soleil]|sun|太阳|太陽|해
+spelling.1|[ils parlent]|they speak|他们说|彼らは話す|그들은 말한다
+spelling.1|[elles mangent]|they eat|她们吃|彼女たちは食べる|그녀들은 먹는다
+spelling.1|[souvent]|often|经常|よく|자주
+spelling.1|[le moment]|moment|时刻|瞬間|순간
+spelling.1|[l'homme]|man|男人|男性|남자
+spelling.1|[l'heure]|hour; time of day|小时；钟点|時間・時刻|시간; 시각
+spelling.1|[les hôtels]|the hotels|那些酒店|ホテル（複数）|호텔들
+spelling.1|[le héros]|hero|英雄|英雄|영웅
+spelling.1|[les haricots]|beans|豆角|いんげん豆|강낭콩
+spelling.1|[la honte]|shame|羞耻|恥|부끄러움
+spelling.1|[j'aime]|I like|我喜欢|私は好きだ|나는 좋아한다
+spelling.1|[l'ami]|the friend|那位朋友|その友だち|그 친구
+spelling.1|[c'est]|it is, that is|这是|それは〜だ|그것은 ~이다
+spelling.1|[qu'est-ce que]|what (in questions)|什么（疑问）|何を（疑問）|무엇을 (질문)
+spelling.1|[aujourd'hui]|today|今天|今日|오늘
