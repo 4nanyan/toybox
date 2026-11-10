@@ -388,6 +388,7 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   - Lane rush (mode `rush`, 60 s): the question stays on top; its four answers fall one per beat in four
     lanes; hit the right one's lane as it reaches the line. A wrong lane or a right answer let through is MISS.
     Chinese packs ask meaning → word there, so the falling answers are short.
+    Each stage can also be played as a lane rush (record mode `s<n>r`); either way clears the stage.
   - Gold cards (about 1 in 12, x2) and a FINAL stretch (last 10 s or last 5 cards, x1.5, red sky).
   - Hit bursts at the line, hotter combo numbers (25+, 100+), rails that pulse on the beat, Android vibration.
   - Level and daily missions: XP = score / 100 per run, +300 per mission; level L needs 500 x L more. Three
