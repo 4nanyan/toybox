@@ -145,11 +145,12 @@
     mark();
   }
   // "Put the words in order": the build area and the word tiles fold away with one button, so the question can
-  // be read in full, and unfold again to answer. Each question starts folded (read it first); once opened the
-  // tiles stay open while the same question is on screen
+  // be read in full, and unfold again to answer. A question starts with its tiles out unless it does not fit beside
+  // them; once opened the tiles stay open while the same question is on screen
   const TILES = { en: ['Hide the words', 'Show the words'], fr: ['Masquer les mots', 'Afficher les mots'], 'zh-Hans': ['收起词块', '展开词块'],
     ja: ['単語を閉じる', '単語を開く'], ko: ['단어 조각 접기', '단어 조각 펼치기'] };
   let openFor = null;
+  const folded = new Set();
   function drawer() {
     if (!document.body.classList.contains('fit')) return;
     const quiz = document.querySelector('.quiz'), build = quiz && quiz.querySelector(':scope > .build');
@@ -167,9 +168,15 @@
       btn.textContent = L[closed ? 1 : 0];
       btn.setAttribute('aria-expanded', String(!closed));
     };
-    btn.addEventListener('click', e => { e.stopPropagation(); openFor = openFor === key ? null : key; show(); });
+    btn.addEventListener('click', e => { e.stopPropagation(); if (openFor === key) folded.add(key); openFor = openFor === key ? null : key; show(); });
     build.before(btn);
     quiz.classList.add('has-tiles');
+    // A new question opens with its tiles out when the question still reads in full beside them; only a question
+    // too long for that starts folded
+    if (openFor === null && !folded.has(key)) {
+      openFor = key; show();
+      if (card && card.scrollHeight > card.clientHeight + 2) { openFor = null; folded.add(key); }
+    }
     show();
   }
   // A meaning that ends in a note in brackets ("boast (also sarcastic)") shows the note smaller
