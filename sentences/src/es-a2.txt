@@ -1,0 +1,469 @@
+# Spanish A2 (CEFR), written for this repo. Spain's Spanish (es-ES) is the base; Latin American usage is noted
+# in the lessons. [brackets] mark the key phrase in Spanish. Builds on es-a1 (no word of its word parts repeats).
+# Grammar and example lines: part|Spanish|English|French|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+@cols es en fr zh-Hans ja ko
+@taught es
+@title grammar.1|The past tenses and object pronouns|Les temps du passé et les pronoms compléments|过去时和宾语代词|過去形と目的語の代名詞|과거 시제와 목적어 대명사
+@title talk.1|What you did, hotels, the doctor's and renting|Ce que vous avez fait, l'hôtel, le médecin et la location|讲经历、住酒店、看病和租房|したことの話・ホテル・病院・部屋探し|한 일 이야기, 호텔, 병원, 집 구하기
+# @goal part|example in Spanish|why x5|can x5
+@goal grammar.1|Ayer fui al cine y me gustó mucho.|To tell what happened you need the past, and Spanish has three everyday forms: the indefinido for finished events (fui, comí), the perfecto for today and for experience (he comido), and the imperfecto for what things were like (era, tenía). “{ex}”|Pour raconter ce qui s'est passé, il faut le passé, et l'espagnol en a trois formes courantes : l'indefinido pour les faits terminés (fui, comí), le perfecto pour aujourd'hui et l'expérience (he comido), et l'imperfecto pour décrire (era, tenía). « {ex} »|要讲发生过的事，就离不开过去时。西班牙语有三种常用形式：indefinido 说已经结束的事（fui、comí），perfecto 说今天的事和经历（he comido），imperfecto 描述当时的情况（era、tenía）。“{ex}”|あったことを話すには過去形が必要です。スペイン語には日常的な形が三つあります。終わった出来事の indefinido（fui, comí）、今日のことや経験の perfecto（he comido）、当時の様子の imperfecto（era, tenía）。「{ex}」|있었던 일을 말하려면 과거형이 필요해요. 스페인어에는 자주 쓰는 형태가 세 가지 있어요. 끝난 일을 말하는 indefinido(fui, comí), 오늘 일과 경험을 말하는 perfecto(he comido), 그때의 모습을 말하는 imperfecto(era, tenía). “{ex}”|Understand sentences about the past, recognise the indefinido, the perfecto and the imperfecto, and choose and type the right verb form and object pronoun.|Comprendre des phrases au passé, reconnaître l'indefinido, le perfecto et l'imperfecto, et choisir et écrire la bonne forme du verbe et le bon pronom complément.|看懂关于过去的句子，认出 indefinido、perfecto 和 imperfecto，并选出、拼写正确的动词形式和宾语代词。|過去についての文を理解し、indefinido・perfecto・imperfecto を見分け、正しい動詞の形と目的語の代名詞を選んで入力できます。|과거에 관한 문장을 이해하고, indefinido, perfecto, imperfecto를 알아보고, 알맞은 동사 형태와 목적어 대명사를 골라 입력할 수 있어요.
+@goal talk.1|Buenos días, quería reservar una habitación.|At A2 the talk moves past shops and cafés: telling friends what you did, sorting out a hotel room, explaining what hurts, finding a flat. “{ex}”|Au niveau A2, on dépasse les magasins et les cafés : raconter à des amis ce qu'on a fait, régler une chambre d'hôtel, expliquer où l'on a mal, trouver un appartement. « {ex} »|到了A2，对话不再只是购物和点咖啡：跟朋友讲做过的事、解决酒店房间的问题、说明哪里疼、找房子。“{ex}”|A2 になると、会話は買い物やカフェだけではなくなります。友だちにしたことを話す、ホテルの部屋の問題を片づける、どこが痛いか説明する、部屋を探す。「{ex}」|A2가 되면 대화가 가게와 카페를 넘어서요. 친구에게 한 일을 이야기하고, 호텔 방 문제를 해결하고, 어디가 아픈지 설명하고, 집을 구해요. “{ex}”|Understand common lines when people tell what they did, at a hotel (booking and complaining), at the doctor's and when renting a flat, and choose a fitting reply.|Comprendre des phrases courantes quand on raconte ce qu'on a fait, à l'hôtel (réserver et se plaindre), chez le médecin et pour louer un appartement, et choisir une réponse adaptée.|在讲述做过的事、在酒店（预订和投诉）、看病和租房时，能听懂常用的话并选出合适的回答。|したことを話すとき、ホテル（予約と苦情）、病院、部屋を借りるときによく使う言葉を理解し、ふさわしい返事を選べます。|한 일을 이야기할 때, 호텔(예약과 불만), 병원, 집을 빌릴 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|Ayer [trabajé] hasta las ocho.|Yesterday I worked until eight.|Hier, j'ai travaillé jusqu'à huit heures.|我昨天工作到八点。|昨日は8時まで働きました。|어제는 8시까지 일했어요.
+grammar.1|¿[Cenaste] en casa anoche?|Did you have dinner at home last night?|Tu as dîné à la maison hier soir ?|你昨晚在家吃的晚饭吗？|昨日の夜は家で晩ごはんを食べた？|어젯밤에 집에서 저녁 먹었어?
+grammar.1|El verano pasado [visitamos] Granada.|Last summer we visited Granada.|L'été dernier, nous avons visité Grenade.|去年夏天我们去了格拉纳达。|去年の夏、私たちはグラナダを訪れました。|작년 여름에 우리는 그라나다를 방문했어요.
+grammar.1|Mis padres [compraron] un coche nuevo.|My parents bought a new car.|Mes parents ont acheté une nouvelle voiture.|我父母买了一辆新车。|両親は新しい車を買いました。|우리 부모님이 새 차를 사셨어요.
+grammar.1|¿A qué hora [llegasteis] al hotel?|What time did you all get to the hotel?|À quelle heure êtes-vous arrivés à l'hôtel ?|你们几点到的酒店？|みんな、何時にホテルに着いたの？|너희 몇 시에 호텔에 도착했어?
+grammar.1|La película [empezó] a las diez.|The film started at ten.|Le film a commencé à dix heures.|电影是十点开始的。|映画は10時に始まりました。|영화는 10시에 시작했어요.
+grammar.1|El domingo [comí] paella con mis abuelos.|On Sunday I had paella with my grandparents.|Dimanche, j'ai mangé une paella avec mes grands-parents.|星期天我和祖父母一起吃了西班牙海鲜饭。|日曜日に祖父母とパエリアを食べました。|일요일에 할아버지 할머니와 파에야를 먹었어요.
+grammar.1|¿Cuánto tiempo [viviste] en Barcelona?|How long did you live in Barcelona?|Tu as vécu combien de temps à Barcelone ?|你在巴塞罗那住了多久？|バルセロナにはどのくらい住んでいたの？|바르셀로나에 얼마나 살았어?
+grammar.1|Ana me [escribió] un mensaje muy largo.|Ana wrote me a very long message.|Ana m'a écrit un très long message.|安娜给我写了一条很长的消息。|アナがとても長いメッセージを書いてくれました。|아나가 저한테 아주 긴 메시지를 썼어요.
+grammar.1|[Salimos] de casa muy temprano.|We left home very early.|Nous sommes partis de chez nous très tôt.|我们很早就出门了。|私たちはとても早く家を出ました。|우리는 아주 일찍 집을 나섰어요.
+grammar.1|El año pasado [fui] a México.|Last year I went to Mexico.|L'année dernière, je suis allé au Mexique.|去年我去了墨西哥。|去年メキシコに行きました。|작년에 멕시코에 갔어요.
+grammar.1|La fiesta [fue] muy divertida.|The party was great fun.|La fête a été très sympa.|派对非常好玩。|パーティーはとても楽しかったです。|파티가 아주 재미있었어요.
+grammar.1|Ayer [tuve] un día muy largo.|I had a very long day yesterday.|Hier, j'ai eu une très longue journée.|我昨天过了很漫长的一天。|昨日はとても長い一日でした。|어제는 정말 긴 하루였어요.
+grammar.1|¿Qué [hiciste] el fin de semana?|What did you do at the weekend?|Qu'est-ce que tu as fait ce week-end ?|你周末做了什么？|週末は何をしたの？|주말에 뭐 했어?
+grammar.1|[Estuve] dos semanas en Lima.|I was in Lima for two weeks.|J'ai passé deux semaines à Lima.|我在利马待了两个星期。|リマに2週間いました。|리마에 2주 동안 있었어요.
+grammar.1|Anoche no [pude] dormir.|I couldn't sleep last night.|Je n'ai pas pu dormir cette nuit.|我昨晚没睡着。|昨夜は眠れませんでした。|어젯밤에 잠을 못 잤어요.
+grammar.1|[Quise] llamarte, pero no tenía batería.|I wanted to call you, but my phone was dead.|J'ai voulu t'appeler, mais je n'avais plus de batterie.|我想给你打电话，可是手机没电了。|電話しようとしたけど、充電が切れてたんだ。|전화하려고 했는데 배터리가 없었어.
+grammar.1|Mi hermano [vino] a verme en mayo.|My brother came to see me in May.|Mon frère est venu me voir en mai.|我弟弟五月来看我了。|5月に弟が会いに来てくれました。|5월에 남동생이 저를 보러 왔어요.
+grammar.1|¿Qué te [dijo] el médico?|What did the doctor tell you?|Qu'est-ce que le médecin t'a dit ?|医生跟你说什么了？|お医者さんは何て言ってた？|의사 선생님이 뭐라고 했어?
+grammar.1|Hoy [he trabajado] mucho.|I've worked a lot today.|J'ai beaucoup travaillé aujourd'hui.|我今天工作了很多。|今日はたくさん働きました。|오늘은 일을 많이 했어요.
+grammar.1|Esta semana [hemos ido] dos veces al cine.|We've been to the cinema twice this week.|Cette semaine, nous sommes allés deux fois au cinéma.|这个星期我们去看了两次电影。|今週は2回映画に行きました。|이번 주에 영화관에 두 번 갔어요.
+grammar.1|¿[Has estado] alguna vez en Perú?|Have you ever been to Peru?|Tu es déjà allé au Pérou ?|你去过秘鲁吗？|ペルーに行ったことある？|페루에 가 본 적 있어?
+grammar.1|Este mes [he leído] tres libros.|I've read three books this month.|Ce mois-ci, j'ai lu trois livres.|这个月我读了三本书。|今月は本を3冊読みました。|이번 달에 책을 세 권 읽었어요.
+grammar.1|Nunca [he comido] pulpo.|I've never eaten octopus.|Je n'ai jamais mangé de poulpe.|我从来没吃过章鱼。|タコは一度も食べたことがありません。|문어를 한 번도 먹어 본 적이 없어요.
+grammar.1|Ayer [me levanté] a las seis.|Yesterday I got up at six.|Hier, je me suis levé à six heures.|我昨天六点起的床。|昨日は6時に起きました。|어제는 6시에 일어났어요.
+grammar.1|Esta mañana [me he levantado] tarde.|I got up late this morning.|Ce matin, je me suis levé tard.|今天早上我起晚了。|今朝は遅く起きました。|오늘 아침에 늦게 일어났어요.
+grammar.1|Anoche [nos acostamos] muy tarde.|We went to bed very late last night.|Hier soir, nous nous sommes couchés très tard.|我们昨晚睡得很晚。|昨夜はとても遅く寝ました。|어젯밤에 우리는 아주 늦게 잤어요.
+grammar.1|De niño [vivía] en un pueblo.|As a child I lived in a village.|Enfant, j'habitais dans un village.|我小时候住在一个村子里。|子どものころ、村に住んでいました。|어렸을 때 시골 마을에 살았어요.
+grammar.1|Mi abuela [era] muy alta.|My grandmother was very tall.|Ma grand-mère était très grande.|我奶奶以前个子很高。|祖母はとても背が高い人でした。|우리 할머니는 키가 아주 크셨어요.
+grammar.1|Antes [íbamos] a la playa todos los veranos.|We used to go to the beach every summer.|Avant, nous allions à la plage tous les étés.|以前我们每年夏天都去海边。|以前は毎年夏に海へ行っていました。|예전에는 여름마다 바닷가에 갔어요.
+grammar.1|La casa [tenía] un jardín enorme.|The house had a huge garden.|La maison avait un immense jardin.|那栋房子有一个很大的花园。|その家にはとても広い庭がありました。|그 집에는 아주 큰 정원이 있었어요.
+grammar.1|[Hacía] mucho frío y llovía.|It was very cold and it was raining.|Il faisait très froid et il pleuvait.|当时很冷，还在下雨。|とても寒くて、雨が降っていました。|아주 춥고 비가 오고 있었어요.
+grammar.1|Cuando era pequeña, [jugaba] en la calle.|When I was little, I used to play in the street.|Quand j'étais petite, je jouais dans la rue.|我小时候常在街上玩。|小さいころは、よく外で遊んでいました。|어렸을 때 길에서 놀곤 했어요.
+grammar.1|¿Qué [querías] ser de mayor?|What did you want to be when you grew up?|Tu voulais faire quoi quand tu serais grand ?|你小时候想长大当什么？|大きくなったら何になりたかった？|커서 뭐가 되고 싶었어?
+grammar.1|¿El libro? [Lo] compré ayer.|The book? I bought it yesterday.|Le livre ? Je l'ai acheté hier.|那本书？我昨天买的。|その本？昨日買ったよ。|그 책? 어제 샀어.
+grammar.1|¿Y la llave? No [la] encuentro.|And the key? I can't find it.|Et la clé ? Je ne la trouve pas.|钥匙呢？我找不到了。|鍵は？見つからない。|열쇠는? 못 찾겠어.
+grammar.1|[Le] escribí un correo a mi jefa.|I wrote an email to my boss.|J'ai écrit un e-mail à ma cheffe.|我给我的上司写了一封邮件。|上司にメールを書きました。|상사에게 이메일을 썼어요.
+grammar.1|¿[Les] has dicho la verdad a tus padres?|Have you told your parents the truth?|Tu as dit la vérité à tes parents ?|你跟你父母说实话了吗？|両親に本当のことを言った？|부모님께 사실대로 말씀드렸어?
+grammar.1|Necesito tu bici. ¿[Me la] dejas?|I need your bike. Will you lend it to me?|J'ai besoin de ton vélo. Tu me le prêtes ?|我需要你的自行车。能借给我吗？|自転車が要るんだ。貸してくれる？|자전거가 필요해. 빌려줄래?
+grammar.1|¿El regalo de Ana? [Se lo] di ayer.|Ana's present? I gave it to her yesterday.|Le cadeau d'Ana ? Je le lui ai donné hier.|安娜的礼物？我昨天给她了。|アナへのプレゼント？昨日渡したよ。|아나 선물? 어제 줬어.
+talk.1|¿Qué tal el fin de semana?|How was your weekend?|C'était comment, ton week-end ?|你周末过得怎么样？|週末はどうだった？|주말 어땠어?|Genial, [fui] a la sierra con unos amigos.|Great, I went to the mountains with some friends.|Génial, je suis allé à la montagne avec des amis.|很棒，我和几个朋友去山里了。|最高だったよ。友だちと山に行ったんだ。|최고였어, 친구들이랑 산에 갔어.
+talk.1|¿Qué hiciste ayer por la tarde?|What did you do yesterday afternoon?|Qu'est-ce que tu as fait hier après-midi ?|你昨天下午干什么了？|昨日の午後は何してた？|어제 오후에 뭐 했어?|[Me quedé] en casa y vi una película.|I stayed at home and watched a film.|Je suis resté à la maison et j'ai regardé un film.|我待在家里看了一部电影。|家にいて映画を見たよ。|집에 있으면서 영화 봤어.
+talk.1|¿Dónde estuviste de vacaciones?|Where were you on holiday?|Tu étais où, en vacances ?|你假期去哪儿了？|休みはどこに行ってたの？|휴가 때 어디 있었어?|[Estuve] en Portugal con mi familia.|I was in Portugal with my family.|J'étais au Portugal avec ma famille.|我和家人在葡萄牙。|家族とポルトガルにいたよ。|가족이랑 포르투갈에 있었어.
+talk.1|¿Y qué tal lo pasaste?|And did you have a good time?|Et tu t'es bien amusé ?|玩得开心吗？|楽しかった？|재미있었어?|[Lo pasé] genial, la comida era buenísima.|I had a great time, the food was amazing.|Je me suis super bien amusé, la nourriture était délicieuse.|玩得特别开心，吃的东西棒极了。|すごく楽しかった。ご飯がとてもおいしかったよ。|정말 즐거웠어, 음식이 엄청 맛있었어.
+talk.1|¿Has probado alguna vez el gazpacho?|Have you ever tried gazpacho?|Tu as déjà goûté le gaspacho ?|你喝过西班牙冷汤吗？|ガスパチョを食べたことある？|가스파초 먹어 본 적 있어?|Sí, [lo probé] en Sevilla el verano pasado.|Yes, I tried it in Seville last summer.|Oui, je l'ai goûté à Séville l'été dernier.|喝过，去年夏天在塞维利亚喝的。|うん、去年の夏にセビリアで食べたよ。|응, 작년 여름에 세비야에서 먹어 봤어.
+talk.1|¿Cuándo llegaste a Madrid?|When did you get to Madrid?|Tu es arrivé quand à Madrid ?|你什么时候到的马德里？|いつマドリードに着いたの？|마드리드에 언제 도착했어?|[Llegué] anoche, muy tarde.|I got in last night, very late.|Je suis arrivé hier soir, très tard.|昨天夜里到的，很晚了。|昨日の夜、すごく遅くに着いたよ。|어젯밤에 아주 늦게 도착했어.
+talk.1|¿Por qué no viniste a clase el lunes?|Why didn't you come to class on Monday?|Pourquoi tu n'es pas venu en cours lundi ?|你星期一为什么没来上课？|月曜日はどうして授業に来なかったの？|월요일에 왜 수업에 안 왔어?|[Estaba enfermo], tenía mucha fiebre.|I was ill, I had a high temperature.|J'étais malade, j'avais beaucoup de fièvre.|我病了，发高烧。|具合が悪かったんだ。熱が高くて。|아팠어, 열이 많이 났거든.
+talk.1|¿Cómo conociste a tu pareja?|How did you meet your partner?|Comment as-tu rencontré ton ou ta partenaire ?|你是怎么认识你的另一半的？|パートナーとはどうやって知り合ったの？|애인은 어떻게 만났어?|[Nos conocimos] en la boda de una amiga.|We met at a friend's wedding.|On s'est rencontrés au mariage d'une amie.|我们是在一个朋友的婚礼上认识的。|友だちの結婚式で知り合ったんだ。|친구 결혼식에서 만났어.
+talk.1|Hotel Mirador, buenos días.|Hotel Mirador, good morning.|Hôtel Mirador, bonjour.|米拉多酒店，早上好。|おはようございます。ホテル・ミラドールです。|안녕하세요, 미라도르 호텔입니다.|Buenos días, [quería reservar] una habitación.|Good morning, I'd like to book a room.|Bonjour, je voudrais réserver une chambre.|早上好，我想订一个房间。|おはようございます。部屋を予約したいのですが。|안녕하세요, 방을 예약하고 싶은데요.
+talk.1|¿Para qué fechas?|For which dates?|Pour quelles dates ?|您要订哪几天？|ご希望の日にちは？|날짜는 언제로 하시겠어요?|[Del tres al cinco] de mayo.|From the third to the fifth of May.|Du trois au cinq mai.|五月三号到五号。|5月3日から5日までです。|5월 3일부터 5일까지요.
+talk.1|¿Individual o doble?|Single or double?|Simple ou double ?|单人间还是双人间？|シングルとダブル、どちらになさいますか。|싱글이요, 더블이요?|Doble, [con dos camas], por favor.|Double, with two beds, please.|Double, avec deux lits, s'il vous plaît.|双人间，要两张床的。|二人部屋で、ベッドが二つのものをお願いします。|더블로, 침대 두 개짜리로 주세요.
+talk.1|¿Cuánto cuesta la noche?|How much is it per night?|C'est combien la nuit ?|一晚多少钱？|一泊いくらですか。|1박에 얼마예요?|Noventa euros, [desayuno incluido].|Ninety euros, breakfast included.|Quatre-vingt-dix euros, petit-déjeuner compris.|九十欧元，含早餐。|朝食付きで90ユーロです。|조식 포함해서 90유로입니다.
+talk.1|¿Me pueden despertar a las seis?|Can you give me a wake-up call at six?|Vous pouvez me réveiller à six heures ?|能六点叫醒我吗？|6時にモーニングコールをお願いできますか。|6시에 모닝콜 해 주실 수 있어요?|[Por supuesto], le llamamos a las seis.|Of course, we'll call you at six.|Bien sûr, nous vous appellerons à six heures.|当然，我们六点给您打电话。|かしこまりました。6時にお電話します。|물론이죠, 6시에 전화 드릴게요.
+talk.1|¿Puedo dejar aquí la maleta?|Can I leave my suitcase here?|Je peux laisser ma valise ici ?|我能把行李箱放在这儿吗？|スーツケースをここに置いていってもいいですか。|여행 가방을 여기 맡겨도 돼요?|Sí, [se la guardamos] hasta la tarde.|Yes, we'll keep it for you until the afternoon.|Oui, nous vous la gardons jusqu'à cet après-midi.|可以，我们帮您保管到下午。|はい、午後までお預かりします。|네, 오후까지 보관해 드릴게요.
+talk.1|Perdone, el aire acondicionado no funciona.|Excuse me, the air conditioning isn't working.|Excusez-moi, la climatisation ne marche pas.|不好意思，空调坏了。|すみません、エアコンが動かないんですが。|저기요, 에어컨이 안 돼요.|Lo siento, [ahora mismo] subo a verlo.|I'm sorry, I'll come up and look at it right away.|Désolé, je monte voir tout de suite.|抱歉，我马上上去看看。|申し訳ありません。すぐに見に伺います。|죄송합니다, 지금 바로 올라가서 볼게요.
+talk.1|Hay mucho ruido en mi habitación.|There's a lot of noise in my room.|Il y a beaucoup de bruit dans ma chambre.|我房间里太吵了。|部屋がとてもうるさいんです。|제 방이 너무 시끄러워요.|Si quiere, le [podemos cambiar] de habitación.|If you like, we can move you to another room.|Si vous voulez, nous pouvons vous changer de chambre.|您愿意的话，我们可以给您换个房间。|よろしければ、お部屋をお取り替えできます。|원하시면 방을 바꿔 드릴 수 있어요.
+talk.1|No hay toallas en el baño.|There are no towels in the bathroom.|Il n'y a pas de serviettes dans la salle de bains.|卫生间里没有毛巾。|バスルームにタオルがありません。|욕실에 수건이 없어요.|Disculpe, [se las subo] enseguida.|I'm sorry, I'll bring them up to you right away.|Excusez-nous, je vous en monte tout de suite.|抱歉，我马上给您送上去。|失礼しました。すぐにお持ちします。|죄송합니다, 바로 갖다 드릴게요.
+talk.1|Quería pedir cita con el médico.|I'd like to make an appointment with the doctor.|Je voudrais prendre rendez-vous avec le médecin.|我想预约看医生。|診察の予約をお願いしたいのですが。|진료 예약을 하고 싶은데요.|¿[Le viene bien] el jueves a las diez?|Does Thursday at ten suit you?|Jeudi à dix heures, ça vous va ?|星期四十点您方便吗？|木曜日の10時はご都合いかがですか。|목요일 10시 괜찮으세요?
+talk.1|¿Qué síntomas tiene?|What symptoms do you have?|Quels symptômes avez-vous ?|您有什么症状？|どんな症状がありますか。|어떤 증상이 있으세요?|[Tengo dolor de] garganta y un poco de fiebre.|I have a sore throat and a slight temperature.|J'ai mal à la gorge et un peu de fièvre.|我嗓子疼，还有点儿发烧。|喉が痛くて、少し熱があります。|목이 아프고 열이 조금 있어요.
+talk.1|¿Desde cuándo se encuentra así?|How long have you been feeling like this?|Depuis quand vous sentez-vous comme ça ?|您这样多久了？|いつからそういう状態ですか。|언제부터 그러셨어요?|[Empecé a encontrarme] mal el lunes.|I started feeling ill on Monday.|J'ai commencé à me sentir mal lundi.|我星期一开始不舒服的。|月曜日から具合が悪くなりました。|월요일부터 몸이 안 좋기 시작했어요.
+talk.1|¿Qué le ha pasado?|What's happened to you?|Qu'est-ce qui vous est arrivé ?|您怎么了？|どうされましたか。|무슨 일이세요?|[Me he caído] en la calle y me duele el pie.|I've fallen over in the street and my foot hurts.|Je suis tombé dans la rue et j'ai mal au pied.|我在街上摔了一跤，脚很疼。|道で転んで、足が痛いんです。|길에서 넘어져서 발이 아파요.
+talk.1|¿Es alérgico a algún medicamento?|Are you allergic to any medicine?|Vous êtes allergique à un médicament ?|您对什么药过敏吗？|何か薬のアレルギーはありますか。|약물 알레르기 있으세요?|[Sí, a la penicilina].|Yes, to penicillin.|Oui, à la pénicilline.|对，对青霉素过敏。|はい、ペニシリンです。|네, 페니실린이요.
+talk.1|Le voy a recetar un jarabe.|I'm going to prescribe you some syrup.|Je vais vous prescrire un sirop.|我给您开一瓶糖浆。|シロップを処方しますね。|시럽을 처방해 드릴게요.|¿[Cuántas veces al día] lo tomo?|How many times a day do I take it?|Je le prends combien de fois par jour ?|一天喝几次？|一日に何回飲めばいいですか。|하루에 몇 번 먹어요?
+talk.1|Llamo por el anuncio del piso.|I'm calling about the flat advert.|J'appelle pour l'annonce de l'appartement.|我是看到公寓广告打来的。|部屋の広告を見てお電話しました。|아파트 광고 보고 전화드렸어요.|Sí, [todavía está libre].|Yes, it's still available.|Oui, il est encore libre.|好的，房子还没租出去。|はい、まだ空いていますよ。|네, 아직 비어 있어요.
+talk.1|¿Cuánto es el alquiler?|How much is the rent?|Le loyer est de combien ?|房租多少钱？|家賃はいくらですか。|월세가 얼마예요?|[Setecientos euros al mes], gastos aparte.|Seven hundred euros a month, bills not included.|Sept cents euros par mois, charges non comprises.|每月七百欧元，水电费另算。|月700ユーロで、光熱費は別です。|한 달에 700유로이고, 공과금은 별도예요.
+talk.1|¿Está amueblado?|Is it furnished?|Il est meublé ?|带家具吗？|家具付きですか。|가구가 있어요?|Sí, [está totalmente amueblado].|Yes, it's fully furnished.|Oui, il est entièrement meublé.|对，家具齐全。|はい、家具が全部そろっています。|네, 가구가 다 갖춰져 있어요.
+talk.1|¿Cuándo puedo verlo?|When can I see it?|Quand est-ce que je peux le visiter ?|我什么时候可以去看房？|いつ見に行けますか。|언제 보러 갈 수 있어요?|Si quiere, [puede venir] mañana a las cinco.|If you like, you can come tomorrow at five.|Si vous voulez, vous pouvez venir demain à cinq heures.|您愿意的话，明天五点可以来。|よろしければ、明日の5時に来られますよ。|원하시면 내일 5시에 오셔도 돼요.
+talk.1|¿Hay que pagar fianza?|Is there a deposit to pay?|Il faut verser une caution ?|要付押金吗？|敷金は必要ですか。|보증금을 내야 해요?|Sí, [un mes de fianza].|Yes, one month's deposit.|Oui, un mois de caution.|要，押金是一个月的房租。|はい、家賃1か月分です。|네, 한 달치 보증금이요.
+talk.1|¿Se admiten mascotas?|Are pets allowed?|Les animaux sont acceptés ?|可以养宠物吗？|ペットは大丈夫ですか。|반려동물 돼요?|[Lo siento, no se admiten].|I'm sorry, they're not allowed.|Désolé, ils ne sont pas acceptés.|抱歉，不可以。|申し訳ありませんが、だめなんです。|죄송하지만 안 돼요.
+talk.1|La calefacción no funciona desde ayer.|The heating hasn't worked since yesterday.|Le chauffage ne marche plus depuis hier.|暖气从昨天就坏了。|昨日から暖房が動かないんです。|어제부터 난방이 안 돼요.|Vale, [mañana le mando] a un técnico.|OK, I'll send a technician tomorrow.|D'accord, je vous envoie un technicien demain.|好的，我明天派个师傅过去。|わかりました。明日、修理の人を行かせます。|알겠어요, 내일 기사를 보내 드릴게요.
+# Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article.
+@title words.1|Health and the body|La santé et le corps|健康和身体|健康と体|건강과 몸
+@title words.2|Travel and holidays|Voyages et vacances|旅行和假期|旅行と休暇|여행과 휴가
+@title words.3|Work and studies|Le travail et les études|工作和学习|仕事と勉強|일과 공부
+@title words.4|Shopping, clothes and money|Achats, vêtements et argent|购物、衣服和钱|買い物・服・お金|쇼핑, 옷, 돈
+@title words.5|Feelings, character and relationships|Sentiments, caractère et relations|感情、性格和人际关系|気持ち・性格・人間関係|감정, 성격, 관계
+@title words.6|Nature, city life and common verbs|La nature, la ville et des verbes courants|自然、城市生活和常用动词|自然・町の暮らし・よく使う動詞|자연, 도시 생활, 자주 쓰는 동사
+@goal words.1|me duele la cabeza|When something hurts you need the word fast. Spanish says it with doler, which works like gustar: {ex}, me duelen los pies. With the body part comes el or la, never "my".|Quand on a mal quelque part, il faut le mot tout de suite. L'espagnol le dit avec doler, qui fonctionne comme gustar : {ex}, me duelen los pies. La partie du corps prend el ou la, comme en français « j'ai mal à la tête ».|身体不舒服时，得马上说出那个词。西班牙语用 doler 来说哪里疼，用法和 gustar 一样：{ex}（我头疼），me duelen los pies（我脚疼）。身体部位前用 el 或 la，不用“我的”。|どこかが痛いとき、その言葉がすぐに必要です。スペイン語では gustar と同じ形の doler を使います：{ex}（頭が痛い）、me duelen los pies（足が痛い）。体の部分には「私の」ではなく el や la を付けます。|어딘가 아플 때는 그 단어가 바로 필요해요. 스페인어는 gustar와 같은 방식으로 쓰는 doler로 말해요: {ex}(머리가 아파요), me duelen los pies(발이 아파요). 몸의 부위에는 "내"가 아니라 el이나 la를 붙여요.|Recognise and type 50 words for the body, illness, the doctor's and getting better.|Reconnaître et écrire 50 mots pour le corps, les maladies, le médecin et la guérison.|认出并拼写50个关于身体、疾病、看医生和康复的词。|体、病気、病院、回復についての50語を見分け、入力できます。|몸, 질병, 병원, 회복에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|la maleta, el pasaporte|{ex}: travel words take you through airports, stations and hotels. A few change across the Atlantic: el aparcamiento is el estacionamiento in much of Latin America, el bañador is el traje de baño.|{ex} : les mots du voyage vous guident dans les aéroports, les gares et les hôtels. Certains changent de l'autre côté de l'Atlantique : el aparcamiento se dit el estacionamiento dans une grande partie de l'Amérique latine, el bañador se dit el traje de baño.|{ex}：有了旅行词汇，机场、车站和酒店都能应付。有些词在大西洋两岸不一样：el aparcamiento（停车场）在拉丁美洲很多地方说 el estacionamiento，el bañador（泳衣）说 el traje de baño。|{ex}：旅行の言葉があれば、空港・駅・ホテルで困りません。大西洋の向こうでは変わる言葉もあります。el aparcamiento（駐車場）は中南米の多くの国で el estacionamiento、el bañador（水着）は el traje de baño と言います。|{ex}: 여행 단어만 있으면 공항, 역, 호텔에서 문제없어요. 대서양 건너편에서는 달라지는 단어도 있어요. el aparcamiento(주차장)는 중남미 많은 곳에서 el estacionamiento, el bañador(수영복)는 el traje de baño라고 해요.|Recognise and type 50 words for journeys, airports, places to stay, sightseeing and the beach.|Reconnaître et écrire 50 mots pour les trajets, l'aéroport, l'hébergement, les visites et la plage.|认出并拼写50个关于出行、机场、住宿、观光和海滩的词。|移動、空港、宿泊、観光、ビーチについての50語を見分け、入力できます。|이동, 공항, 숙소, 관광, 해변에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.3|la entrevista, el currículum|Work and studies fill most of the week and most small talk: what you do, where, and what you are studying. When you look for a job, {ex} come first.|Le travail et les études remplissent l'essentiel de la semaine et des conversations : ce que vous faites, où, et ce que vous étudiez. Quand on cherche un emploi, {ex} passent en premier.|工作和学习占了一周的大部分时间，也是闲聊最常见的话题：做什么、在哪儿、学什么。找工作的时候，{ex}（面试、简历）最先用得上。|仕事と勉強は一週間の大半を占め、雑談の話題の多くもそれです。何をしているか、どこで、何を勉強しているか。仕事を探すときは、まず {ex}（面接、履歴書）。|일과 공부는 한 주의 대부분을 차지하고, 잡담 주제도 대부분 그거예요. 무슨 일을 하는지, 어디서, 무엇을 공부하는지. 일을 구할 때는 {ex}(면접, 이력서)가 먼저예요.|Recognise and type 50 words for the workplace, jobs, school and university.|Reconnaître et écrire 50 mots pour le monde du travail, les métiers, l'école et l'université.|认出并拼写50个关于职场、职业、学校和大学的词。|職場、職業、学校、大学についての50語を見分け、入力できます。|직장, 직업, 학교, 대학에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|el probador, la talla|Shopping has a word for each step: {ex}, the price, the receipt, the change. With clothes and money words you can shop for almost anything.|Faire des achats, c'est une suite d'étapes qui ont chacune leur mot : {ex}, le prix, le ticket, la monnaie. Avec les vêtements et l'argent, vous pouvez acheter presque tout.|购物的每一步都有专门的词：{ex}（试衣间、尺码）、价格、收据、找零。学会衣服和钱的词，几乎什么都能买。|買い物には一つ一つの場面に言葉があります。{ex}（試着室、サイズ）、値段、レシート、おつり。服とお金の言葉があれば、ほとんど何でも買えます。|쇼핑에는 단계마다 단어가 있어요. {ex}(탈의실, 사이즈), 가격, 영수증, 거스름돈. 옷과 돈에 관한 단어만 있으면 거의 뭐든 살 수 있어요.|Recognise and type 51 words for shops, money and payment, clothes and materials, and what you do when you shop.|Reconnaître et écrire 51 mots pour les magasins, l'argent et le paiement, les vêtements et les matières, et ce qu'on fait quand on achète.|认出并拼写51个关于商店、钱和付款、衣服和面料以及购物动作的词。|店、お金と支払い、服と素材、買い物でする動作についての51語を見分け、入力できます。|가게, 돈과 결제, 옷과 소재, 쇼핑할 때 하는 일에 관한 단어 51개를 알아보고 입력할 수 있어요.
+@goal words.5|estar contento, ser amable|Feelings usually take estar and character takes ser: {ex}. Some adjectives change meaning with the verb: ser aburrido is to be boring, estar aburrido to be bored.|Les sentiments prennent en général estar, le caractère prend ser : {ex}. Certains adjectifs changent de sens selon le verbe : ser aburrido, c'est être ennuyeux ; estar aburrido, s'ennuyer.|感情一般用 estar，性格用 ser：{ex}（心里高兴，为人和善）。有些形容词随动词改变意思：ser aburrido 是“无趣的人”，estar aburrido 是“觉得无聊”。|気持ちにはふつう estar、性格には ser を使います：{ex}（うれしい、親切な人だ）。動詞によって意味が変わる形容詞もあります。ser aburrido は「つまらない人だ」、estar aburrido は「退屈している」。|감정에는 보통 estar, 성격에는 ser를 써요: {ex}(기쁘다, 친절한 사람이다). 동사에 따라 뜻이 바뀌는 형용사도 있어요. ser aburrido는 "지루한 사람이다", estar aburrido는 "지루해하다"예요.|Recognise and type 50 words for feelings, character and relationships.|Reconnaître et écrire 50 mots pour les sentiments, le caractère et les relations.|认出并拼写50个关于感情、性格和人际关系的词。|気持ち、性格、人間関係についての50語を見分け、入力できます。|감정, 성격, 관계에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.6|el bosque, el lago|Outside town there are {ex}; inside it, traffic, noise and the town hall. Half of this part is verbs you will need in almost every conversation: to find, to forget, to wait, to decide.|Hors de la ville, il y a {ex} ; en ville, la circulation, le bruit et la mairie. La moitié de cette partie, ce sont des verbes dont vous aurez besoin dans presque toutes les conversations : trouver, oublier, attendre, décider.|城外有 {ex}（森林、湖泊）；城里有交通、噪音和市政府。这一部分有一半是几乎每次对话都用得上的动词：找到、忘记、等待、决定。|町の外には {ex}（森、湖）、町の中には交通、騒音、市役所。このパートの半分は、ほとんどどんな会話でも使う動詞です。見つける、忘れる、待つ、決める。|도시 밖에는 {ex}(숲, 호수)가 있고, 도시 안에는 교통, 소음, 시청이 있어요. 이 부분의 절반은 거의 모든 대화에서 쓰는 동사예요. 찾다, 잊다, 기다리다, 결정하다.|Recognise and type 50 words for nature and the environment, city life and everyday verbs.|Reconnaître et écrire 50 mots pour la nature et l'environnement, la vie en ville et des verbes de tous les jours.|认出并拼写50个关于自然和环境、城市生活的词和日常动词。|自然と環境、町の暮らしの言葉と日常の動詞、合わせて50語を見分け、入力できます。|자연과 환경, 도시 생활에 관한 단어와 일상 동사 50개를 알아보고 입력할 수 있어요.
+words.1|[la cabeza]|head|la tête|头|頭|머리
+words.1|[el pelo]|hair|les cheveux|头发|髪|머리카락
+words.1|[la cara]|face|le visage|脸|顔|얼굴
+words.1|[el ojo]|eye|l'œil|眼睛|目|눈
+words.1|[la nariz]|nose|le nez|鼻子|鼻|코
+words.1|[la boca]|mouth|la bouche|嘴|口|입
+words.1|[el diente]|tooth|la dent|牙齿|歯|이
+words.1|[la oreja]|ear|l'oreille|耳朵|耳|귀
+words.1|[el cuello]|neck|le cou|脖子|首|목
+words.1|[la garganta]|throat|la gorge|喉咙|喉|목구멍
+words.1|[el hombro]|shoulder|l'épaule|肩膀|肩|어깨
+words.1|[el brazo]|arm|le bras|胳膊|腕|팔
+words.1|[la mano]|hand|la main|手|手|손
+words.1|[el dedo]|finger|le doigt|手指|指|손가락
+words.1|[la espalda]|back|le dos|后背|背中|등
+words.1|[el estómago]|stomach|l'estomac|胃|胃|위
+words.1|[la pierna]|leg|la jambe|腿|脚|다리
+words.1|[la rodilla]|knee|le genou|膝盖|ひざ|무릎
+words.1|[el tobillo]|ankle|la cheville|脚踝|足首|발목
+words.1|[el pie]|foot|le pied|脚|足|발
+words.1|[el corazón]|heart|le cœur|心脏|心臓|심장
+words.1|[la piel]|skin|la peau|皮肤|肌|피부
+words.1|[el cuerpo]|body|le corps|身体|体|몸
+words.1|[la salud]|health|la santé|健康|健康|건강
+words.1|[la enfermedad]|illness|la maladie|疾病|病気|병
+words.1|[el dolor]|pain|la douleur|疼痛|痛み|통증
+words.1|[la fiebre]|fever, temperature|la fièvre|发烧|熱|열
+words.1|[la tos]|cough|la toux|咳嗽|咳|기침
+words.1|[el resfriado]|cold (illness)|le rhume|感冒|風邪|감기
+words.1|[la gripe]|flu|la grippe|流感|インフルエンザ|독감
+words.1|[la alergia]|allergy|l'allergie|过敏|アレルギー|알레르기
+words.1|[la herida]|wound, injury|la blessure|伤口|けが|상처
+words.1|[el medicamento]|medicine|le médicament|药|薬|약
+words.1|[la pastilla]|tablet, pill|le comprimé|药片|錠剤|알약
+words.1|[la receta]|prescription; recipe|l'ordonnance ; la recette|处方；食谱|処方箋・レシピ|처방전, 요리법
+words.1|[la cita]|appointment|le rendez-vous|预约|診察の予約|진료 예약
+words.1|[el centro de salud]|health centre|le centre de santé|社区诊所|診療所|보건소
+words.1|[las urgencias]|A&E (US emergency room)|les urgences|急诊|救急外来|응급실
+words.1|[el enfermero]|nurse|l'infirmier|护士|看護師|간호사
+words.1|[el dentista]|dentist|le dentiste|牙医|歯医者|치과 의사
+words.1|[la ambulancia]|ambulance|l'ambulance|救护车|救急車|구급차
+words.1|[el seguro médico]|health insurance|l'assurance maladie|医疗保险|医療保険|의료 보험
+words.1|[enfermo]|ill (US sick)|malade|生病的|病気の|아픈
+words.1|[sano]|healthy|en bonne santé|健康的|健康な|건강한
+words.1|[doler]|to hurt|faire mal|疼|痛む|아프다
+words.1|[toser]|to cough|tousser|咳嗽（动词）|咳をする|기침하다
+words.1|[estornudar]|to sneeze|éternuer|打喷嚏|くしゃみをする|재채기하다
+words.1|[descansar]|to rest|se reposer|休息|休む|쉬다
+words.1|[mejorarse]|to get better|guérir, aller mieux|好转|よくなる|낫다
+words.1|[romperse]|to break (a bone)|se casser|摔断（骨头）|（骨を）折る|(뼈가) 부러지다
+words.2|[las vacaciones]|holidays (US vacation)|les vacances|假期|休暇|휴가
+words.2|[el pasaporte]|passport|le passeport|护照|パスポート|여권
+words.2|[el equipaje]|luggage|les bagages|行李|荷物|짐
+words.2|[la maleta]|suitcase|la valise|行李箱|スーツケース|여행 가방
+words.2|[el vuelo]|flight|le vol|航班|フライト|항공편
+words.2|[la tarjeta de embarque]|boarding pass|la carte d'embarquement|登机牌|搭乗券|탑승권
+words.2|[el asiento]|seat|le siège|座位|座席|좌석
+words.2|[el pasillo]|aisle; corridor|le couloir|过道；走廊|通路・廊下|통로, 복도
+words.2|[el andén]|platform|le quai|站台|ホーム|승강장
+words.2|[el horario]|timetable (US schedule)|les horaires|时刻表|時刻表|시간표
+words.2|[el retraso]|delay|le retard|延误|遅れ|지연
+words.2|[el destino]|destination|la destination|目的地|行き先|목적지
+words.2|[el extranjero]|abroad; foreigner|l'étranger|国外；外国人|外国・外国人|외국, 외국인
+words.2|[la frontera]|border|la frontière|边境|国境|국경
+words.2|[la aduana]|customs|la douane|海关|税関|세관
+words.2|[la reserva]|booking (US reservation)|la réservation|预订|予約|예약
+words.2|[el alojamiento]|accommodation|le logement|住处|宿泊先|숙소
+words.2|[el albergue]|hostel|l'auberge de jeunesse|青年旅舍|ユースホステル|호스텔
+words.2|[la recepción]|reception|la réception|前台|フロント|프런트
+words.2|[el camping]|campsite|le camping|露营地|キャンプ場|캠핑장
+words.2|[la tienda de campaña]|tent|la tente|帐篷|テント|텐트
+words.2|[el turista]|tourist|le touriste|游客|観光客|관광객
+words.2|[la oficina de turismo]|tourist office|l'office de tourisme|旅游咨询处|観光案内所|관광 안내소
+words.2|[la guía]|guidebook|le guide (livre)|旅游指南|ガイドブック|여행 안내서
+words.2|[la visita guiada]|guided tour|la visite guidée|导览|ガイドツアー|가이드 투어
+words.2|[la excursión]|day trip, excursion|l'excursion|短途旅行|日帰り旅行|당일 여행
+words.2|[el castillo]|castle|le château|城堡|城|성
+words.2|[la catedral]|cathedral|la cathédrale|大教堂|大聖堂|대성당
+words.2|[el monumento]|monument|le monument|古迹|記念建造物|기념물
+words.2|[el recuerdo]|souvenir; memory|le souvenir|纪念品；回忆|お土産・思い出|기념품, 추억
+words.2|[la crema solar]|sun cream (US sunscreen)|la crème solaire|防晒霜|日焼け止め|선크림
+words.2|[el bañador]|swimsuit|le maillot de bain|泳衣|水着|수영복
+words.2|[la toalla]|towel|la serviette (de bain)|毛巾|タオル|수건
+words.2|[el carné de conducir]|driving licence (US driver's license)|le permis de conduire|驾照|運転免許証|운전면허증
+words.2|[la carretera]|road|la route|公路|道路|도로
+words.2|[la autopista]|motorway (US highway)|l'autoroute|高速公路|高速道路|고속도로
+words.2|[la gasolinera]|petrol station (US gas station)|la station-service|加油站|ガソリンスタンド|주유소
+words.2|[el aparcamiento]|car park (US parking lot)|le parking|停车场|駐車場|주차장
+words.2|[viajar]|to travel|voyager|旅行|旅行する|여행하다
+words.2|[reservar]|to book|réserver|预订（动词）|予約する|예약하다
+words.2|[hacer la maleta]|to pack|faire sa valise|收拾行李|荷造りする|짐을 싸다
+words.2|[facturar]|to check in (luggage)|enregistrer (ses bagages)|托运|（荷物を）預ける|(짐을) 부치다
+words.2|[despegar]|to take off|décoller|起飞|離陸する|이륙하다
+words.2|[aterrizar]|to land|atterrir|降落|着陸する|착륙하다
+words.2|[perder]|to lose; to miss (a train)|perdre ; rater|丢失；错过|なくす・乗り遅れる|잃어버리다, 놓치다
+words.2|[alquilar]|to rent, to hire|louer|租|借りる（有料で）|빌리다
+words.2|[visitar]|to visit|visiter|参观|訪れる|방문하다
+words.2|[bañarse]|to swim, to bathe|se baigner|下水游泳|水浴びする・泳ぐ|물놀이하다
+words.2|[tomar el sol]|to sunbathe|bronzer, prendre le soleil|晒太阳|日光浴をする|일광욕하다
+words.2|[sacar fotos]|to take photos|prendre des photos|拍照|写真を撮る|사진을 찍다
+words.3|[el trabajo]|job, work|le travail|工作|仕事|일
+words.3|[la empresa]|company|l'entreprise|公司|会社|회사
+words.3|[el empleado]|employee|l'employé|员工|社員|직원
+words.3|[el compañero de trabajo]|colleague|le collègue|同事|同僚|동료
+words.3|[el cliente]|customer, client|le client|客户|お客さん|고객
+words.3|[la reunión]|meeting|la réunion|会议|会議|회의
+words.3|[el proyecto]|project|le projet|项目|プロジェクト|프로젝트
+words.3|[la jornada]|working day (hours)|la journée de travail|工作时间|勤務時間|근무 시간
+words.3|[el sueldo]|salary, pay|le salaire|工资|給料|월급
+words.3|[el contrato]|contract|le contrat|合同|契約|계약
+words.3|[el puesto de trabajo]|job, position|le poste|职位|職|일자리
+words.3|[la oferta de trabajo]|job offer, job advert|l'offre d'emploi|招聘信息|求人|채용 공고
+words.3|[la entrevista]|interview|l'entretien|面试|面接|면접
+words.3|[el currículum]|CV (US résumé)|le CV|简历|履歴書|이력서
+words.3|[la experiencia]|experience|l'expérience|经验|経験|경험
+words.3|[las prácticas]|work placement, internship|le stage|实习|インターンシップ|인턴십
+words.3|[el paro]|unemployment|le chômage|失业|失業|실업
+words.3|[el jubilado]|retired person|le retraité|退休人员|退職者|은퇴자
+words.3|[el abogado]|lawyer|l'avocat|律师|弁護士|변호사
+words.3|[el ingeniero]|engineer|l'ingénieur|工程师|エンジニア|엔지니어
+words.3|[el periodista]|journalist|le journaliste|记者|記者|기자
+words.3|[el cocinero]|cook, chef|le cuisinier|厨师|料理人|요리사
+words.3|[el policía]|police officer|le policier|警察|警察官|경찰관
+words.3|[el conductor]|driver|le conducteur|司机|運転手|운전기사
+words.3|[la clase]|class, lesson|le cours|课|授業|수업
+words.3|[el curso]|course; school year|le cours ; l'année scolaire|课程；学年|講座・学年|강좌, 학년
+words.3|[la asignatura]|subject|la matière|科目|科目|과목
+words.3|[el examen]|exam|l'examen|考试|試験|시험
+words.3|[la nota]|mark (US grade)|la note|分数|成績|성적
+words.3|[los deberes]|homework|les devoirs|作业|宿題|숙제
+words.3|[el ejercicio]|exercise|l'exercice|练习|練習問題|연습 문제
+words.3|[la carrera]|university degree (course)|les études universitaires|大学专业|大学の課程|대학 전공
+words.3|[el título]|degree, qualification|le diplôme|学位|学位・資格|학위
+words.3|[la beca]|grant, scholarship|la bourse|奖学金|奨学金|장학금
+words.3|[la biblioteca]|library|la bibliothèque|图书馆|図書館|도서관
+words.3|[el diccionario]|dictionary|le dictionnaire|词典|辞書|사전
+words.3|[el cuaderno]|notebook|le cahier|笔记本|ノート|공책
+words.3|[el idioma]|language|la langue|语言|言語|언어
+words.3|[el correo electrónico]|email|l'e-mail|电子邮件|メール|이메일
+words.3|[la impresora]|printer|l'imprimante|打印机|プリンター|프린터
+words.3|[aprender]|to learn|apprendre|学|学ぶ|배우다
+words.3|[enseñar]|to teach; to show|enseigner ; montrer|教；给…看|教える・見せる|가르치다, 보여 주다
+words.3|[explicar]|to explain|expliquer|解释|説明する|설명하다
+words.3|[repetir]|to repeat|répéter|重复|繰り返す|반복하다
+words.3|[aprobar]|to pass (an exam)|réussir (un examen)|考试及格|合格する|합격하다
+words.3|[suspender]|to fail (an exam)|échouer (à un examen)|考试不及格|（試験に）落ちる|(시험에) 떨어지다
+words.3|[buscar]|to look for|chercher|找|探す|찾다
+words.3|[contratar]|to hire|embaucher|雇用|雇う|고용하다
+words.3|[ganar]|to earn; to win|gagner|挣（钱）；赢|稼ぐ・勝つ|벌다, 이기다
+words.3|[jubilarse]|to retire|prendre sa retraite|退休|退職する|은퇴하다
+words.4|[el centro comercial]|shopping centre (US mall)|le centre commercial|购物中心|ショッピングモール|쇼핑몰
+words.4|[la panadería]|bakery|la boulangerie|面包店|パン屋|빵집
+words.4|[la carnicería]|butcher's|la boucherie|肉店|肉屋|정육점
+words.4|[la frutería]|greengrocer's|le marchand de fruits et légumes|水果店|八百屋|과일 가게
+words.4|[la zapatería]|shoe shop|le magasin de chaussures|鞋店|靴屋|신발 가게
+words.4|[el dependiente]|shop assistant (US sales clerk)|le vendeur|店员|店員|점원
+words.4|[el probador]|fitting room|la cabine d'essayage|试衣间|試着室|탈의실
+words.4|[la talla]|size (clothes)|la taille|尺码|サイズ|사이즈
+words.4|[el número]|shoe size; number|la pointure ; le numéro|鞋码；号码|靴のサイズ・番号|신발 사이즈, 번호
+words.4|[el precio]|price|le prix|价格|値段|가격
+words.4|[las rebajas]|the sales|les soldes|打折季|セール|세일
+words.4|[el descuento]|discount|la réduction|折扣|割引|할인
+words.4|[el recibo]|receipt|le ticket de caisse|收据|レシート|영수증
+words.4|[el efectivo]|cash|les espèces|现金|現金|현금
+words.4|[la tarjeta de crédito]|credit card|la carte de crédit|信用卡|クレジットカード|신용카드
+words.4|[el cajero automático]|cash machine (US ATM)|le distributeur de billets|自动取款机|ATM|현금 인출기
+words.4|[la moneda]|coin; currency|la pièce ; la monnaie|硬币；货币|硬貨・通貨|동전, 화폐
+words.4|[el cambio]|change (money)|la monnaie (rendue)|找的零钱|おつり|거스름돈
+words.4|[la bolsa]|bag|le sac|袋子|袋|봉투
+words.4|[la camiseta]|T-shirt|le t-shirt|T恤|Tシャツ|티셔츠
+words.4|[la chaqueta]|jacket|la veste|夹克|ジャケット|재킷
+words.4|[el jersey]|jumper (US sweater)|le pull|毛衣|セーター|스웨터
+words.4|[los vaqueros]|jeans|le jean|牛仔裤|ジーンズ|청바지
+words.4|[el traje]|suit|le costume|西装|スーツ|정장
+words.4|[la corbata]|tie|la cravate|领带|ネクタイ|넥타이
+words.4|[los calcetines]|socks|les chaussettes|袜子|靴下|양말
+words.4|[las botas]|boots|les bottes|靴子|ブーツ|부츠
+words.4|[las zapatillas]|trainers (US sneakers)|les baskets|运动鞋|スニーカー|운동화
+words.4|[la gorra]|cap|la casquette|鸭舌帽|キャップ|야구 모자
+words.4|[la bufanda]|scarf|l'écharpe|围巾|マフラー|목도리
+words.4|[los guantes]|gloves|les gants|手套|手袋|장갑
+words.4|[el cinturón]|belt|la ceinture|腰带|ベルト|벨트
+words.4|[el pijama]|pyjamas (US pajamas)|le pyjama|睡衣|パジャマ|잠옷
+words.4|[los pendientes]|earrings|les boucles d'oreilles|耳环|イヤリング|귀걸이
+words.4|[el algodón]|cotton|le coton|棉|綿|면
+words.4|[la lana]|wool|la laine|羊毛|ウール|울
+words.4|[el cuero]|leather|le cuir|皮革|革|가죽
+words.4|[barato]|cheap|bon marché|便宜|安い|싸다
+words.4|[caro]|expensive|cher|贵|高い|비싸다
+words.4|[bonito]|pretty, nice|joli|好看|きれいな|예쁘다
+words.4|[ancho]|loose, wide|large|宽松|ゆったりした|헐렁하다
+words.4|[estrecho]|tight, narrow|étroit, serré|紧|きつい|꽉 끼다
+words.4|[costar]|to cost|coûter|值（多少钱）|（値段が）かかる|(값이) 들다
+words.4|[llevar]|to wear; to carry|porter|穿；带|着ている・持っていく|입다, 가지고 가다
+words.4|[probarse]|to try on|essayer (un vêtement)|试穿|試着する|입어 보다
+words.4|[quedar bien]|to fit, to suit|aller bien|合身，好看|似合う|잘 어울리다
+words.4|[elegir]|to choose|choisir|选择|選ぶ|고르다
+words.4|[cambiar]|to change; to exchange|changer ; échanger|换|取り替える|바꾸다
+words.4|[devolver]|to give back, to return|rendre|退还|返す・返品する|돌려주다, 반품하다
+words.4|[gastar]|to spend|dépenser|花（钱）|（お金を）使う|(돈을) 쓰다
+words.4|[ahorrar]|to save (money)|économiser|攒钱|貯金する|저축하다
+words.5|[contento]|happy, pleased|content|高兴|うれしい|기쁜
+words.5|[triste]|sad|triste|难过|悲しい|슬픈
+words.5|[nervioso]|nervous|nerveux|紧张|緊張した|긴장한
+words.5|[preocupado]|worried|inquiet|担心|心配な|걱정하는
+words.5|[enfadado]|angry|fâché|生气的|怒った|화난
+words.5|[aburrido]|bored; boring|qui s'ennuie ; ennuyeux|无聊|退屈な・つまらない|지루한
+words.5|[tranquilo]|calm, quiet|calme|平静|落ち着いた|차분한
+words.5|[sorprendido]|surprised|surpris|惊讶|驚いた|놀란
+words.5|[harto]|fed up|excédé, qui en a marre|受够了|うんざりした|질린
+words.5|[orgulloso]|proud|fier|自豪|誇らしい|자랑스러운
+words.5|[enamorado]|in love|amoureux|恋爱中的|恋をしている|사랑에 빠진
+words.5|[celoso]|jealous|jaloux|嫉妒|嫉妬深い|질투하는
+words.5|[solo]|alone; lonely|seul|独自；孤单|ひとりの・さびしい|혼자인, 외로운
+words.5|[el miedo]|fear|la peur|害怕|恐怖|두려움
+words.5|[la alegría]|joy|la joie|快乐|喜び|기쁨
+words.5|[sentirse]|to feel|se sentir|感觉|（気分を）感じる|느끼다
+words.5|[reírse]|to laugh|rire|笑|笑う|웃다
+words.5|[llorar]|to cry|pleurer|哭|泣く|울다
+words.5|[sonreír]|to smile|sourire|微笑|ほほえむ|미소 짓다
+words.5|[el carácter]|character, personality|le caractère|性格|性格|성격
+words.5|[amable]|kind|aimable, gentil|和蔼|親切な|친절한
+words.5|[divertido]|fun|amusant|有趣|楽しい|재미있는
+words.5|[gracioso]|funny|drôle|好笑|おもしろい|웃기는
+words.5|[serio]|serious|sérieux|严肃|まじめな|진지한
+words.5|[tímido]|shy|timide|害羞|内気な|수줍은
+words.5|[listo]|clever; ready|intelligent ; prêt|聪明；准备好|頭がいい・用意ができた|똑똑한, 준비된
+words.5|[tonto]|silly|bête|傻|ばかな|바보 같은
+words.5|[vago]|lazy|paresseux|懒|怠け者の|게으른
+words.5|[generoso]|generous|généreux|大方|気前がいい|너그러운
+words.5|[egoísta]|selfish|égoïste|自私|自分勝手な|이기적인
+words.5|[educado]|polite|poli|有礼貌|礼儀正しい|예의 바른
+words.5|[maleducado]|rude|mal élevé|没礼貌|失礼な|무례한
+words.5|[sincero]|honest, sincere|sincère|真诚|正直な|솔직한
+words.5|[paciente]|patient|patient|有耐心|がまん強い|참을성 있는
+words.5|[la pareja]|partner; couple|le, la partenaire ; le couple|伴侣；情侣|パートナー・カップル|연인, 커플
+words.5|[la amistad]|friendship|l'amitié|友谊|友情|우정
+words.5|[el amor]|love|l'amour|爱情|愛|사랑
+words.5|[el beso]|kiss|le baiser, la bise|吻|キス|입맞춤
+words.5|[el abrazo]|hug|le câlin, l'accolade|拥抱|ハグ|포옹
+words.5|[la boda]|wedding|le mariage|婚礼|結婚式|결혼식
+words.5|[el cumpleaños]|birthday|l'anniversaire|生日|誕生日|생일
+words.5|[divorciado]|divorced|divorcé|离婚的|離婚した|이혼한
+words.5|[la confianza]|trust|la confiance|信任|信頼|신뢰
+words.5|[enamorarse]|to fall in love|tomber amoureux|爱上|恋に落ちる|사랑에 빠지다
+words.5|[casarse]|to get married|se marier|结婚|結婚する|결혼하다
+words.5|[llevarse bien]|to get on well|bien s'entendre|相处得好|仲がいい|사이가 좋다
+words.5|[discutir]|to argue|se disputer|争吵|口げんかする|말다툼하다
+words.5|[enfadarse]|to get angry|se fâcher|发脾气|怒る|화를 내다
+words.5|[echar de menos]|to miss (someone)|manquer (à quelqu'un)|想念|恋しく思う|그리워하다
+words.5|[pedir perdón]|to apologise|demander pardon, s'excuser|道歉|謝る|사과하다
+words.6|[la naturaleza]|nature|la nature|大自然|自然|자연
+words.6|[el campo]|countryside; field|la campagne ; le champ|乡下；田野|田舎・畑|시골, 들판
+words.6|[el bosque]|forest, wood|la forêt|森林|森|숲
+words.6|[el árbol]|tree|l'arbre|树|木|나무
+words.6|[la flor]|flower|la fleur|花|花|꽃
+words.6|[el lago]|lake|le lac|湖|湖|호수
+words.6|[la isla]|island|l'île|岛|島|섬
+words.6|[la costa]|coast|la côte|海岸|海岸|해안
+words.6|[el cielo]|sky|le ciel|天空|空|하늘
+words.6|[la estrella]|star|l'étoile|星星|星|별
+words.6|[la luna]|moon|la lune|月亮|月|달
+words.6|[el pájaro]|bird|l'oiseau|鸟|鳥|새
+words.6|[el medio ambiente]|environment|l'environnement|环境|環境|환경
+words.6|[la basura]|rubbish (US trash)|les ordures|垃圾|ごみ|쓰레기
+words.6|[reciclar]|to recycle|recycler|回收利用|リサイクルする|재활용하다
+words.6|[cuidar]|to look after|prendre soin de|照顾|世話をする|돌보다
+words.6|[el edificio]|building|l'immeuble, le bâtiment|大楼|建物|건물
+words.6|[la acera]|pavement (US sidewalk)|le trottoir|人行道|歩道|인도
+words.6|[el ayuntamiento]|town hall|la mairie|市政府|市役所|시청
+words.6|[la comisaría]|police station|le commissariat|警察局|警察署|경찰서
+words.6|[el tráfico]|traffic|la circulation|交通|交通量|교통
+words.6|[el atasco]|traffic jam|l'embouteillage|堵车|渋滞|교통 체증
+words.6|[el ruido]|noise|le bruit|噪音|騒音|소음
+words.6|[la contaminación]|pollution|la pollution|污染|汚染|오염
+words.6|[el alquiler]|rent|le loyer|房租|家賃|월세
+words.6|[mudarse]|to move (house)|déménager|搬家|引っ越す|이사하다
+words.6|[cruzar]|to cross|traverser|穿过，过（马路）|渡る|건너다
+words.6|[subir]|to go up; to get on|monter|上；上车|上がる・乗る|올라가다, 타다
+words.6|[bajar]|to go down; to get off|descendre|下；下车|下りる・降りる|내려가다, 내리다
+words.6|[volver]|to come back|revenir, rentrer|回来|帰る・戻る|돌아오다
+words.6|[quedarse]|to stay|rester|留下|残る・泊まる|머물다
+words.6|[traer]|to bring|apporter|带来|持ってくる|가져오다
+words.6|[dejar]|to leave; to let; to lend|laisser ; prêter|留下；让；借给|置いていく・させる・貸す|두다, 허락하다, 빌려주다
+words.6|[empezar]|to begin|commencer|开始|始める|시작하다
+words.6|[terminar]|to finish|finir|结束|終える|끝내다
+words.6|[ayudar]|to help|aider|帮助|手伝う|돕다
+words.6|[necesitar]|to need|avoir besoin de|需要|必要とする|필요로 하다
+words.6|[esperar]|to wait; to hope|attendre ; espérer|等；希望|待つ・望む|기다리다, 바라다
+words.6|[encontrar]|to find|trouver|找到|見つける|찾아내다
+words.6|[olvidar]|to forget|oublier|忘记|忘れる|잊다
+words.6|[recordar]|to remember; to remind|se souvenir ; rappeler|记得；提醒|覚えている・思い出させる|기억하다, 상기시키다
+words.6|[pensar]|to think|penser|想|考える|생각하다
+words.6|[creer]|to believe, to think|croire|相信；认为|信じる・思う|믿다, 생각하다
+words.6|[decidir]|to decide|décider|决定|決める|결정하다
+words.6|[intentar]|to try|essayer de|尝试|試みる|시도하다
+words.6|[conseguir]|to get; to manage to|obtenir ; réussir à|得到；做到|手に入れる・やり遂げる|얻다, 해내다
+words.6|[preguntar]|to ask|demander|问|たずねる|묻다
+words.6|[contestar]|to answer|répondre|回答|答える|대답하다
+words.6|[parecer]|to seem|sembler|好像|〜に見える|~처럼 보이다
+words.6|[pasar]|to happen; to spend (time)|se passer ; passer|发生；度过|起こる・過ごす|일어나다, 보내다
+@title grammar.2|Stories, the future, advice and comparisons|Récits, futur, conseils et comparaisons|讲故事、将来时、建议和比较|出来事の語り・未来・助言・比較|이야기하기, 미래, 조언, 비교
+@title talk.2|Job interviews, invitations, advice and the phone|Entretien d'embauche, invitations, conseils et téléphone|求职面试、邀请、建议和打电话|面接・招待・アドバイス・電話|면접, 초대, 조언, 전화
+@goal grammar.2|Yo que tú, iría al médico.|With the imperfecto and the indefinido together you can tell a story; with the future, the conditional and the imperative you can make plans, ask politely, give advice and instructions. “{ex}”|Avec l'imperfecto et l'indefinido ensemble, vous pouvez raconter une histoire ; avec le futur, le conditionnel et l'impératif, faire des projets, demander poliment, conseiller et donner des instructions. « {ex} »|把 imperfecto 和 indefinido 结合起来就能讲故事；有了将来时、条件式和命令式，就能谈计划、礼貌地提要求、给建议和指示。“{ex}”|imperfecto と indefinido を組み合わせれば出来事を語れます。未来形・過去未来形・命令形があれば、予定を話し、ていねいに頼み、助言や指示ができます。「{ex}」|imperfecto와 indefinido를 함께 쓰면 이야기를 할 수 있고, 미래형, 조건형, 명령형이 있으면 계획을 말하고, 정중하게 부탁하고, 조언과 지시를 할 수 있어요. “{ex}”|Understand stories, plans, polite requests, advice, instructions and comparisons, and choose and type the right verb form and the right small word: por or para, ya or todavía.|Comprendre des récits, des projets, des demandes polies, des conseils, des instructions et des comparaisons, et choisir et écrire la bonne forme du verbe et le bon petit mot : por ou para, ya ou todavía.|看懂叙述、计划、礼貌请求、建议、指示和比较，并选出、拼写正确的动词形式和小词：por 还是 para，ya 还是 todavía。|出来事の語り、予定、ていねいな依頼、助言、指示、比較を理解し、正しい動詞の形と小さな言葉（por か para か、ya か todavía か）を選んで入力できます。|이야기, 계획, 정중한 부탁, 조언, 지시, 비교를 이해하고, 알맞은 동사 형태와 작은 단어(por인지 para인지, ya인지 todavía인지)를 골라 입력할 수 있어요.
+@goal talk.2|Me encantaría, pero ya he quedado.|Some moments need tact more than vocabulary: an interview, saying yes or no to an invitation, saying sorry, giving advice, a phone call that goes wrong. “{ex}”|Certains moments demandent plus de tact que de vocabulaire : un entretien, accepter ou refuser une invitation, s'excuser, conseiller, un appel qui se passe mal. « {ex} »|有些场合比起词汇，更需要分寸：面试、接受或谢绝邀请、道歉、给建议、电话打得不顺。“{ex}”|語彙よりも気づかいが大事な場面があります。面接、誘いを受けるか断るか、謝る、助言する、うまくつながらない電話。「{ex}」|어휘보다 센스가 더 필요한 순간이 있어요. 면접, 초대를 받아들이거나 거절하기, 사과하기, 조언하기, 잘 안 되는 전화. “{ex}”|Understand common lines in a job interview, with invitations and apologies, when people ask for advice and on the phone or in messages, and choose a fitting reply.|Comprendre des phrases courantes en entretien d'embauche, pour inviter et s'excuser, quand on demande conseil, au téléphone et par message, et choisir une réponse adaptée.|在求职面试、邀请和道歉、征求建议、打电话和发消息时，能听懂常用的话并选出合适的回答。|面接、招待と謝罪、アドバイスを求めるとき、電話やメッセージでよく使う言葉を理解し、ふさわしい返事を選べます。|면접, 초대와 사과, 조언을 구할 때, 전화와 메시지에서 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|[Estaba] en la ducha cuando sonó el teléfono.|I was in the shower when the phone rang.|J'étais sous la douche quand le téléphone a sonné.|电话响的时候我正在洗澡。|電話が鳴ったとき、シャワーを浴びていました。|전화가 울렸을 때 샤워하고 있었어요.
+grammar.2|Mientras cocinaba, [llegaron] mis amigos.|While I was cooking, my friends arrived.|Pendant que je cuisinais, mes amis sont arrivés.|我正做饭的时候，朋友们到了。|料理をしているあいだに、友だちが来ました。|요리하는 동안 친구들이 왔어요.
+grammar.2|Como [estaba] cansada, me acosté pronto.|As I was tired, I went to bed early.|Comme j'étais fatiguée, je me suis couchée tôt.|因为累了，我很早就睡了。|疲れていたので、早く寝ました。|피곤해서 일찍 잤어요.
+grammar.2|Conocí a mi novio cuando [vivía] en Bilbao.|I met my boyfriend when I was living in Bilbao.|J'ai rencontré mon copain quand j'habitais à Bilbao.|我住在毕尔巴鄂的时候认识了我男朋友。|ビルバオに住んでいたころ、彼氏と知り合いました。|빌바오에 살 때 남자 친구를 만났어요.
+grammar.2|Mañana [lloverá] en el norte.|It will rain in the north tomorrow.|Demain, il pleuvra dans le nord.|明天北部会下雨。|明日は北部で雨が降るでしょう。|내일은 북부에 비가 오겠습니다.
+grammar.2|Te [llamaré] esta noche.|I'll call you tonight.|Je t'appellerai ce soir.|我今晚给你打电话。|今夜電話するね。|오늘 밤에 전화할게.
+grammar.2|El año que viene [viviremos] en Valencia.|Next year we'll live in Valencia.|L'année prochaine, nous habiterons à Valence.|明年我们会住在瓦伦西亚。|来年はバレンシアに住みます。|내년에는 발렌시아에서 살 거예요.
+grammar.2|¿Qué [harás] después de la universidad?|What will you do after university?|Que feras-tu après l'université ?|你大学毕业后打算做什么？|大学を出たら何をするの？|대학 졸업하면 뭐 할 거야?
+grammar.2|No sé, [tendré] que pensarlo.|I don't know, I'll have to think about it.|Je ne sais pas, il faudra que j'y réfléchisse.|不知道，我得想想。|わからない。考えないとね。|모르겠어, 생각해 봐야겠어.
+grammar.2|¿[Podrás] venir el sábado?|Will you be able to come on Saturday?|Tu pourras venir samedi ?|你星期六能来吗？|土曜日、来られそう？|토요일에 올 수 있겠어?
+grammar.2|[Me gustaría] reservar una mesa para cuatro.|I'd like to book a table for four.|Je voudrais réserver une table pour quatre.|我想订一张四人桌。|4人で席を予約したいのですが。|4명 자리를 예약하고 싶은데요.
+grammar.2|¿[Podría] hablar un poco más despacio?|Could you speak a little more slowly?|Pourriez-vous parler un peu plus lentement ?|您能说得再慢一点儿吗？|もう少しゆっくり話していただけますか。|조금 더 천천히 말씀해 주시겠어요?
+grammar.2|¿[Te importaría] cerrar la puerta?|Would you mind closing the door?|Ça te dérangerait de fermer la porte ?|你介意把门关上吗？|ドアを閉めてもらってもいい？|문 좀 닫아 줄 수 있어?
+grammar.2|Yo que tú, [iría] al médico.|If I were you, I'd go to the doctor.|À ta place, j'irais chez le médecin.|我要是你，就去看医生。|私だったら病院に行くよ。|나라면 병원에 가겠어.
+grammar.2|[Deberías] descansar un poco.|You should rest a bit.|Tu devrais te reposer un peu.|你应该休息一下。|少し休んだほうがいいよ。|좀 쉬는 게 좋겠어.
+grammar.2|[Abre] la ventana, por favor.|Open the window, please.|Ouvre la fenêtre, s'il te plaît.|请把窗户打开。|窓を開けて。|창문 좀 열어 줘.
+grammar.2|[Pasa], pasa, estás en tu casa.|Come in, come in, make yourself at home.|Entre, entre, fais comme chez toi.|进来，进来，就当在自己家。|入って入って、くつろいでね。|들어와, 들어와, 편하게 있어.
+grammar.2|[Ven] aquí un momento.|Come here a moment.|Viens ici un instant.|过来一下。|ちょっとこっちに来て。|잠깐 이리 와 봐.
+grammar.2|[Haz] los deberes antes de cenar.|Do your homework before dinner.|Fais tes devoirs avant le dîner.|晚饭前把作业做完。|晩ごはんの前に宿題をしなさい。|저녁 먹기 전에 숙제해.
+grammar.2|[Dime] la verdad.|Tell me the truth.|Dis-moi la vérité.|跟我说实话。|本当のことを言って。|사실대로 말해 줘.
+grammar.2|[Llámame] mañana por la tarde.|Call me tomorrow afternoon.|Appelle-moi demain après-midi.|明天下午给我打电话。|明日の午後、電話して。|내일 오후에 전화해 줘.
+grammar.2|¿El abrigo? [Póntelo], hace frío.|Your coat? Put it on, it's cold.|Ton manteau ? Mets-le, il fait froid.|大衣？穿上吧，天冷。|コート？着ていきなよ、寒いから。|코트? 입어, 추워.
+grammar.2|[Gire] a la izquierda en el semáforo.|Turn left at the traffic lights.|Tournez à gauche au feu.|在红绿灯那儿左转。|信号を左に曲がってください。|신호등에서 왼쪽으로 도세요.
+grammar.2|[Siéntese], por favor.|Please sit down.|Asseyez-vous, je vous prie.|请坐。|どうぞお掛けください。|앉으세요.
+grammar.2|Este piso es [más barato que] el otro.|This flat is cheaper than the other one.|Cet appartement est moins cher que l'autre.|这套公寓比另一套便宜。|このマンションはもう一つより安いです。|이 아파트가 다른 것보다 싸요.
+grammar.2|Mi barrio es [menos ruidoso que] el centro.|My neighbourhood is less noisy than the centre.|Mon quartier est moins bruyant que le centre.|我住的街区没有市中心那么吵。|私の地区は中心部ほどうるさくありません。|우리 동네는 시내보다 덜 시끄러워요.
+grammar.2|Ana es [tan alta como] su madre.|Ana is as tall as her mother.|Ana est aussi grande que sa mère.|安娜和她妈妈一样高。|アナはお母さんと同じくらい背が高いです。|아나는 엄마만큼 키가 커요.
+grammar.2|Es [el restaurante más caro] de la ciudad.|It's the most expensive restaurant in the city.|C'est le restaurant le plus cher de la ville.|这是城里最贵的餐厅。|町でいちばん高いレストランです。|이 도시에서 제일 비싼 식당이에요.
+grammar.2|Lucía es [la mayor] de cuatro hermanos.|Lucía is the eldest of four children.|Lucía est l'aînée de quatre enfants.|露西亚是四个兄弟姐妹中最大的。|ルシアは4人きょうだいのいちばん上です。|루시아는 4남매 중 맏이예요.
+grammar.2|El examen fue [facilísimo].|The exam was really easy.|L'examen était super facile.|考试特别简单。|試験はすごく簡単でした。|시험이 엄청 쉬웠어요.
+grammar.2|Aquí hacen [el mejor] café del barrio.|They make the best coffee in the neighbourhood here.|Ici, ils font le meilleur café du quartier.|这家的咖啡是这一带最好的。|ここのコーヒーはこのあたりでいちばんおいしいです。|여기 커피가 이 동네에서 제일 맛있어요.
+grammar.2|Este regalo es [para] ti.|This present is for you.|Ce cadeau est pour toi.|这份礼物是给你的。|このプレゼント、あなたにだよ。|이 선물은 너 주는 거야.
+grammar.2|Estudio español [para] trabajar en México.|I'm studying Spanish to work in Mexico.|J'étudie l'espagnol pour travailler au Mexique.|我学西班牙语是为了去墨西哥工作。|メキシコで働くためにスペイン語を勉強しています。|멕시코에서 일하려고 스페인어를 공부해요.
+grammar.2|Gracias [por] tu ayuda.|Thanks for your help.|Merci pour ton aide.|谢谢你的帮助。|手伝ってくれてありがとう。|도와줘서 고마워.
+grammar.2|Dimos un paseo [por] el parque.|We went for a walk around the park.|Nous nous sommes promenés dans le parc.|我们在公园里散了散步。|公園を散歩しました。|공원을 산책했어요.
+grammar.2|¿[Ya] has comido?|Have you eaten yet?|Tu as déjà mangé ?|你已经吃过饭了吗？|もうご飯食べた？|밥 벌써 먹었어?
+grammar.2|[Todavía no] he terminado el informe.|I haven't finished the report yet.|Je n'ai pas encore fini le rapport.|我还没写完报告。|報告書はまだ終わっていません。|보고서를 아직 다 못 끝냈어요.
+grammar.2|[Acabo de] llegar a casa.|I've just got home.|Je viens d'arriver à la maison.|我刚到家。|今、家に着いたところです。|방금 집에 도착했어요.
+grammar.2|Nos conocimos [hace] diez años.|We met ten years ago.|Nous nous sommes rencontrés il y a dix ans.|我们是十年前认识的。|私たちは10年前に知り合いました。|우리는 10년 전에 만났어요.
+grammar.2|[Suelo] desayunar en casa.|I usually have breakfast at home.|D'habitude, je prends le petit-déjeuner à la maison.|我一般在家吃早饭。|朝ごはんはたいてい家で食べます。|보통 아침은 집에서 먹어요.
+talk.2|Cuénteme un poco sobre usted.|Tell me a little about yourself.|Parlez-moi un peu de vous.|请简单介绍一下您自己。|ご自身について少し教えてください。|자기소개를 좀 해 주세요.|[Terminé la carrera] de Económicas hace dos años.|I finished my economics degree two years ago.|J'ai fini mes études d'économie il y a deux ans.|我两年前从经济学专业毕业。|2年前に経済学部を卒業しました。|2년 전에 경제학과를 졸업했어요.
+talk.2|¿Tiene experiencia en atención al cliente?|Do you have customer service experience?|Vous avez de l'expérience dans le service client ?|您有客服工作经验吗？|接客の経験はありますか。|고객 응대 경험이 있으세요?|Sí, [trabajé tres años] en una tienda de ropa.|Yes, I worked in a clothes shop for three years.|Oui, j'ai travaillé trois ans dans un magasin de vêtements.|有，我在一家服装店工作了三年。|はい、洋服店で3年働きました。|네, 옷 가게에서 3년 일했어요.
+talk.2|¿Por qué quiere trabajar con nosotros?|Why do you want to work with us?|Pourquoi voulez-vous travailler chez nous ?|您为什么想来我们公司工作？|なぜ当社で働きたいのですか。|왜 저희 회사에서 일하고 싶으세요?|[Me gustaría] crecer en una empresa internacional.|I'd like to grow in an international company.|J'aimerais évoluer dans une entreprise internationale.|我希望在一家国际化的公司里成长。|国際的な会社で成長したいと思っています。|국제적인 회사에서 성장하고 싶어요.
+talk.2|¿Qué idiomas habla?|What languages do you speak?|Quelles langues parlez-vous ?|您会说哪些语言？|何語を話しますか。|어떤 언어를 하세요?|Inglés y francés, y [estoy aprendiendo] alemán.|English and French, and I'm learning German.|Anglais et français, et j'apprends l'allemand.|英语和法语，我还在学德语。|英語とフランス語です。今はドイツ語を勉強しています。|영어와 프랑스어를 하고, 독일어를 배우고 있어요.
+talk.2|¿Cuáles son sus puntos fuertes?|What are your strengths?|Quels sont vos points forts ?|您的优点是什么？|あなたの強みは何ですか。|본인의 장점은 뭐예요?|[Soy muy organizada] y trabajo bien en equipo.|I'm very organised and I work well in a team.|Je suis très organisée et je travaille bien en équipe.|我做事很有条理，也善于团队合作。|とても几帳面で、チームでうまく働けます。|아주 꼼꼼하고 팀으로 일을 잘해요.
+talk.2|¿Tiene alguna pregunta?|Do you have any questions?|Vous avez des questions ?|您有什么问题吗？|何か質問はありますか。|질문 있으세요?|Sí, [¿cuál sería] el horario?|Yes, what would the working hours be?|Oui, quels seraient les horaires ?|有，工作时间是怎么安排的？|はい、勤務時間はどうなりますか。|네, 근무 시간은 어떻게 되나요?
+talk.2|Le llamaremos la semana que viene.|We'll call you next week.|Nous vous appellerons la semaine prochaine.|我们下周给您打电话。|来週お電話します。|다음 주에 연락드리겠습니다.|[Muchas gracias por] su tiempo.|Thank you very much for your time.|Merci beaucoup pour votre temps.|非常感谢您抽出时间。|お時間をいただき、ありがとうございました。|시간 내 주셔서 정말 감사합니다.
+talk.2|¿Te apetece venir a cenar el viernes?|Do you fancy coming for dinner on Friday?|Ça te dirait de venir dîner vendredi ?|星期五来吃晚饭吗？|金曜日、晩ごはんを食べに来ない？|금요일에 저녁 먹으러 올래?|[Me encantaría], gracias.|I'd love to, thanks.|Avec grand plaisir, merci.|太好了，谢谢。|ぜひ行きたい、ありがとう。|정말 좋지, 고마워.
+talk.2|¿Vienes al concierto esta noche?|Are you coming to the concert tonight?|Tu viens au concert ce soir ?|今晚你来听音乐会吗？|今夜のコンサート、来る？|오늘 밤 콘서트 올래?|Me encantaría, pero [ya he quedado].|I'd love to, but I've already made plans.|J'aimerais bien, mais j'ai déjà quelque chose de prévu.|我很想去，可是我已经约了人。|行きたいけど、もう約束があるんだ。|가고 싶은데, 벌써 약속이 있어.
+talk.2|¿Quedamos otro día?|Shall we meet another day?|On se voit un autre jour ?|那我们改天见？|別の日に会おうか。|다른 날 만날까?|Vale, [¿te va bien] el sábado?|OK, does Saturday suit you?|D'accord, samedi, ça te va ?|好啊，星期六你方便吗？|いいよ。土曜日はどう？|좋아, 토요일 괜찮아?
+talk.2|¿Llevo algo?|Shall I bring anything?|J'apporte quelque chose ?|要我带点儿什么吗？|何か持っていこうか。|뭐 가져갈까?|Si quieres, [trae] algo de postre.|If you like, bring something for dessert.|Si tu veux, apporte un dessert.|你愿意的话，带点儿甜点来吧。|よかったら、デザートを持ってきて。|괜찮으면 디저트 좀 가져와.
+talk.2|Perdona por llegar tarde.|Sorry I'm late.|Désolé d'être en retard.|对不起，我来晚了。|遅れてごめん。|늦어서 미안해.|[No te preocupes], acabamos de empezar.|Don't worry, we've only just started.|Ne t'inquiète pas, on vient de commencer.|没关系，我们刚开始。|気にしないで。今始めたところだよ。|걱정 마, 우리도 방금 시작했어.
+talk.2|Siento mucho lo de ayer.|I'm really sorry about yesterday.|Je suis vraiment désolé pour hier.|昨天的事真对不起。|昨日のこと、本当にごめんね。|어제 일은 정말 미안해.|[Tranquilo], ya está olvidado.|Don't worry, it's already forgotten.|T'inquiète, c'est oublié.|别放在心上，我已经忘了。|気にしないで、もう忘れたよ。|괜찮아, 벌써 잊었어.
+talk.2|Perdona, se me olvidó tu cumpleaños.|Sorry, I forgot your birthday.|Pardon, j'ai oublié ton anniversaire.|对不起，我忘了你的生日。|ごめん、誕生日を忘れてた。|미안, 네 생일을 깜빡했어.|[No importa], lo celebramos el sábado.|It doesn't matter, we'll celebrate on Saturday.|Ce n'est pas grave, on le fête samedi.|没关系，我们星期六一起庆祝吧。|いいよ、土曜日にお祝いしよう。|괜찮아, 토요일에 축하하자.
+talk.2|Gracias por invitarme.|Thanks for inviting me.|Merci de m'avoir invité.|谢谢你邀请我。|招待してくれてありがとう。|초대해 줘서 고마워.|[Gracias a ti] por venir.|Thank you for coming.|Merci à toi d'être venu.|谢谢你能来。|こちらこそ、来てくれてありがとう。|와 줘서 내가 더 고마워.
+talk.2|Estoy muy estresada con el trabajo.|I'm really stressed about work.|Je suis très stressée par le travail.|我工作压力很大。|仕事ですごくストレスがたまってるの。|일 때문에 스트레스가 너무 많아.|[Deberías] tomarte unos días libres.|You should take a few days off.|Tu devrais prendre quelques jours de congé.|你应该休几天假。|何日か休みを取ったほうがいいよ。|며칠 쉬는 게 좋겠어.
+talk.2|Últimamente no duermo bien.|I haven't been sleeping well lately.|Ces derniers temps, je dors mal.|我最近睡得不好。|最近よく眠れないんだ。|요즘 잠을 잘 못 자.|[Yo que tú], no tomaría café por la tarde.|If I were you, I wouldn't drink coffee in the afternoon.|À ta place, je ne boirais pas de café l'après-midi.|我要是你，下午就不喝咖啡。|私だったら、午後はコーヒーを飲まないな。|나라면 오후에는 커피를 안 마시겠어.
+talk.2|¿Qué me recomiendas ver en Madrid?|What do you recommend I see in Madrid?|Qu'est-ce que tu me conseilles de voir à Madrid ?|你推荐我在马德里看什么？|マドリードでは何を見たらいい？|마드리드에서 뭘 보면 좋을까?|[Te recomiendo] el Museo del Prado.|I recommend the Prado Museum.|Je te conseille le musée du Prado.|我推荐普拉多博物馆。|プラド美術館がおすすめだよ。|프라도 미술관을 추천해.
+talk.2|¿Qué hago? He perdido el pasaporte.|What do I do? I've lost my passport.|Qu'est-ce que je fais ? J'ai perdu mon passeport.|怎么办？我的护照丢了。|どうしよう。パスポートをなくしちゃった。|어떡하지? 여권을 잃어버렸어.|[Ve] a la comisaría y luego al consulado.|Go to the police station and then to the consulate.|Va au commissariat, puis au consulat.|先去警察局，然后去领事馆。|警察署に行って、それから領事館に行って。|경찰서에 갔다가 영사관에 가.
+talk.2|Quiero mejorar mi español.|I want to improve my Spanish.|Je veux améliorer mon espagnol.|我想提高我的西班牙语。|スペイン語をもっと上達させたいんだ。|스페인어 실력을 늘리고 싶어.|[¿Por qué no] ves series en español?|Why don't you watch series in Spanish?|Pourquoi tu ne regardes pas des séries en espagnol ?|你为什么不看看西班牙语电视剧呢？|スペイン語のドラマを見たらどう？|스페인어 드라마를 보는 게 어때?
+talk.2|¿Me compro este abrigo o el otro?|Should I buy this coat or the other one?|J'achète ce manteau ou l'autre ?|我买这件大衣还是那件？|このコートとあっちのコート、どっちを買おう？|이 코트를 살까, 다른 걸 살까?|[Cómprate] el negro, te queda mejor.|Buy the black one, it suits you better.|Prends le noir, il te va mieux.|买黑色那件吧，你穿更好看。|黒いほうにしなよ。そっちのほうが似合うよ。|검은색 사, 그게 더 잘 어울려.
+talk.2|Mañana tengo una entrevista de trabajo.|I've got a job interview tomorrow.|Demain, j'ai un entretien d'embauche.|我明天有个求职面试。|明日、就職の面接があるんだ。|내일 면접이 있어.|[Lo mejor es] llegar un poco antes.|The best thing is to arrive a bit early.|Le mieux, c'est d'arriver un peu en avance.|最好早一点儿到。|少し早めに着くのがいちばんだよ。|조금 일찍 도착하는 게 제일 좋아.
+talk.2|¿Diga?|Hello?|Allô ?|喂？|もしもし。|여보세요?|Buenas tardes, ¿[podría hablar con] la señora Ruiz?|Good afternoon, could I speak to Mrs Ruiz?|Bonjour, pourrais-je parler à Mme Ruiz ?|下午好，请问鲁伊斯女士在吗？|こんにちは。ルイスさんをお願いできますか。|안녕하세요, 루이스 씨와 통화할 수 있을까요?
+talk.2|Un momento, no cuelgue.|One moment, please hold.|Un instant, ne quittez pas.|请稍等，别挂电话。|少々お待ちください。|잠시만요, 끊지 마세요.|[Vale, espero].|OK, I'll hold.|D'accord, j'attends.|好的，我等着。|はい、待ちます。|네, 기다릴게요.
+talk.2|Lo siento, está en una reunión.|I'm sorry, she's in a meeting.|Je suis désolé, elle est en réunion.|抱歉，她在开会。|申し訳ありません、会議中です。|죄송합니다, 지금 회의 중이세요.|¿Puedo [dejarle un mensaje]?|Can I leave her a message?|Je peux lui laisser un message ?|我可以给她留个言吗？|伝言をお願いできますか。|메시지를 남겨도 될까요?
+talk.2|Perdona, te oigo muy mal.|Sorry, I can hardly hear you.|Pardon, je t'entends très mal.|不好意思，我听不清你说话。|ごめん、声がよく聞こえない。|미안, 잘 안 들려.|Es que aquí [no hay cobertura].|It's because there's no signal here.|C'est qu'il n'y a pas de réseau ici.|这里没信号。|ここ、電波が入らないんだ。|여기 신호가 안 잡혀서 그래.
+talk.2|¿Me has llamado?|Did you call me?|Tu m'as appelé ?|你给我打电话了？|電話くれた？|나한테 전화했어?|Sí, [te he llamado] dos veces esta mañana.|Yes, I called you twice this morning.|Oui, je t'ai appelé deux fois ce matin.|对，我今天早上给你打了两次。|うん、今朝2回かけたよ。|응, 오늘 아침에 두 번 전화했어.
+talk.2|¿Has leído mi mensaje?|Have you read my message?|Tu as lu mon message ?|你看我的消息了吗？|私のメッセージ、読んだ？|내 메시지 읽었어?|Perdona, [todavía no lo he leído].|Sorry, I haven't read it yet.|Pardon, je ne l'ai pas encore lu.|抱歉，我还没看。|ごめん、まだ読んでない。|미안, 아직 안 읽었어.
+talk.2|Te mando la dirección por mensaje.|I'll text you the address.|Je t'envoie l'adresse par message.|我把地址发消息给你。|住所をメッセージで送るね。|주소를 메시지로 보낼게.|Vale, [ahora la miro].|OK, I'll look at it now.|D'accord, je la regarde tout de suite.|好的，我现在就看。|わかった、今見るね。|알았어, 지금 볼게.
+talk.2|¿Me pasas el número de Carlos?|Can you give me Carlos's number?|Tu me passes le numéro de Carlos ?|你能把卡洛斯的号码给我吗？|カルロスの番号を教えてくれる？|카를로스 번호 좀 알려 줄래?|Claro, [te lo mando] ahora.|Sure, I'll send it to you now.|Bien sûr, je te l'envoie maintenant.|当然，我现在发给你。|いいよ、今送るね。|그래, 지금 보내 줄게.
