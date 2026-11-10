@@ -12,7 +12,7 @@ window.I18N = {
     en: {
       course: { en: 'English', fr: 'French', es: 'Spanish', ko: 'Korean', ja: 'Japanese' },
       levels: { a1: 'First steps', a2: 'Everyday life', b1: 'Sharing your views', b2: 'Arguing your case', c2: 'C2', idioms: 'Idioms', writing: 'Writing well', sounds: 'Sounds and spelling', hangul: 'Hangul', kana: 'Hiragana and katakana' },
-      kinds: { words: 'Words', sounds: 'Letters and sounds', spelling: 'Stress and accents', batchim: 'Batchim (final consonants)', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', examples: 'Example sentences', reading: 'Reading and listening', grammar: 'Grammar', talk: 'Conversation', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries' },
+      kinds: { words: 'Words', sounds: 'Letters and sounds', spelling: 'Spelling', batchim: 'Batchim (final consonants)', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', examples: 'Example sentences', reading: 'Reading and listening', grammar: 'Grammar', talk: 'Conversation', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries' },
       list: 'List',
       practice: 'Practice',
       mastered: (d, t) => `${d}/${t} mastered`,
@@ -68,13 +68,15 @@ window.I18N = {
       back: 'Back',
       how: 'Each sentence goes through 4 steps: choose it, fill in the key phrase, put it in order, then type it. A mistake takes it back one step. In long sentences you type only the key phrase.',
       howWords: 'Each word goes through 3 steps: choose it from its meaning, choose its meaning, then type it. A mistake takes it back one step.',
+      qDictate: 'Listen and type what you hear',
+      qDictateKey: 'Listen and type the missing words',
       notFound: 'This part does not exist.',
       loadFailed: 'Could not load this part. Check the connection and try again.'
     },
     fr: {
       course: { en: 'Anglais', fr: 'Français', es: 'Espagnol', ko: 'Coréen', ja: 'Japonais' },
       levels: { a1: 'Premiers pas', a2: 'Au quotidien', b1: 'Dire ce qu\'on pense', b2: 'Défendre ses idées', c2: 'C2', idioms: 'Expressions idiomatiques', writing: 'Bien écrire', sounds: 'Sons et orthographe', hangul: 'Hangul', kana: 'Hiragana et katakana' },
-      kinds: { words: 'Vocabulaire', sounds: 'Lettres et sons', spelling: 'Accent tonique et accents écrits', batchim: 'Batchim (consonnes finales)', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', examples: 'Phrases d\'exemple', reading: 'Lecture et écoute', grammar: 'Grammaire', talk: 'Conversation', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses' },
+      kinds: { words: 'Vocabulaire', sounds: 'Lettres et sons', spelling: 'Orthographe', batchim: 'Batchim (consonnes finales)', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', examples: 'Phrases d\'exemple', reading: 'Lecture et écoute', grammar: 'Grammaire', talk: 'Conversation', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses' },
       list: 'Liste',
       practice: 'Pratique',
       mastered: (d, t) => `${d}/${t} maîtrisées`,
@@ -130,13 +132,15 @@ window.I18N = {
       back: 'Retour',
       how: 'Chaque phrase passe par 4 étapes : la choisir, compléter l\'expression clé, remettre les mots dans l\'ordre, puis l\'écrire. Une erreur fait reculer d\'une étape. Dans les phrases longues, on écrit seulement l\'expression clé.',
       howWords: 'Chaque mot passe par 3 étapes : le choisir d\'après son sens, choisir son sens, puis le taper. Une erreur le fait reculer d\'une étape.',
+      qDictate: 'Écoutez et tapez ce que vous entendez',
+      qDictateKey: 'Écoutez et tapez les mots manquants',
       notFound: 'Cette partie n\'existe pas.',
       loadFailed: 'Impossible de charger cette partie. Vérifiez la connexion et réessayez.'
     },
     'zh-Hans': {
       course: { en: '英语', fr: '法语', es: '西班牙语', ko: '韩语', ja: '日语' },
       levels: { a1: '起步', a2: '日常生活', b1: '表达想法', b2: '据理力争', c2: 'C2', idioms: '惯用语', writing: '写好文章', sounds: '发音与拼写', hangul: '韩文字母', kana: '平假名和片假名' },
-      kinds: { words: '词汇', sounds: '字母与发音', spelling: '重音与重音符号', batchim: '收音', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', examples: '例句', reading: '阅读与听力', grammar: '语法', talk: '对话', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结' },
+      kinds: { words: '词汇', sounds: '字母与发音', spelling: '拼写', batchim: '收音', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', examples: '例句', reading: '阅读与听力', grammar: '语法', talk: '对话', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结' },
       list: '列表',
       practice: '练习',
       mastered: (d, t) => `已掌握 ${d}/${t}`,
@@ -192,13 +196,15 @@ window.I18N = {
       back: '返回',
       how: '每个句子要经过 4 步：选择句子、填入关键表达、排列单词、最后写出来。答错会退回一步。长句只需写出关键表达。',
       howWords: '每个词有 3 步：根据意思选出这个词，选出它的意思，然后把它打出来。答错会退回一步。',
+      qDictate: '听一听，把听到的打出来',
+      qDictateKey: '听一听，打出缺少的部分',
       notFound: '没有这一部分。',
       loadFailed: '无法加载这一部分。请检查网络后再试。'
     },
     ja: {
       course: { en: '英語', fr: 'フランス語', es: 'スペイン語', ko: '韓国語', ja: '日本語' },
       levels: { a1: 'はじめの一歩', a2: '毎日の暮らし', b1: '自分の考えを話す', b2: '主張を展開する', c2: 'C2', idioms: '慣用句', writing: '上手に書く', sounds: '発音とつづり', hangul: 'ハングル', kana: 'ひらがなとカタカナ' },
-      kinds: { words: '語彙', sounds: '文字と音', spelling: 'アクセントとアクセント記号', batchim: 'パッチム', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', examples: '例文', reading: '読解とリスニング', grammar: '文法', talk: '会話', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約' },
+      kinds: { words: '語彙', sounds: '文字と音', spelling: 'つづり', batchim: 'パッチム', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', examples: '例文', reading: '読解とリスニング', grammar: '文法', talk: '会話', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約' },
       list: '一覧',
       practice: '練習',
       mastered: (d, t) => `${d}/${t} 覚えた`,
@@ -254,13 +260,15 @@ window.I18N = {
       back: '戻る',
       how: '各文は4つのステップで覚えます：文を選ぶ、キーフレーズを入れる、並べ替える、最後に書く。間違えると1つ前に戻ります。長い文はキーフレーズだけを書きます。',
       howWords: '単語ごとに3ステップ：意味から単語を選ぶ、単語の意味を選ぶ、入力する。間違えると1ステップ戻ります。',
+      qDictate: '聞こえたとおりに入力しましょう',
+      qDictateKey: '聞いて、抜けている言葉を入力しましょう',
       notFound: 'このパートはありません。',
       loadFailed: 'このパートを読み込めませんでした。接続を確認してもう一度お試しください。'
     },
     ko: {
       course: { en: '영어', fr: '프랑스어', es: '스페인어', ko: '한국어', ja: '일본어' },
       levels: { a1: '첫걸음', a2: '일상생활', b1: '내 생각 말하기', b2: '내 주장 펼치기', c2: 'C2', idioms: '관용 표현', writing: '글 잘 쓰기', sounds: '발음과 철자', hangul: '한글', kana: '히라가나와 가타카나' },
-      kinds: { words: '어휘', sounds: '글자와 소리', spelling: '강세와 강세 부호', batchim: '받침', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', examples: '예문', reading: '읽기와 듣기', grammar: '문법', talk: '회화', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약' },
+      kinds: { words: '어휘', sounds: '글자와 소리', spelling: '철자', batchim: '받침', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', examples: '예문', reading: '읽기와 듣기', grammar: '문법', talk: '회화', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약' },
       list: '목록',
       practice: '연습',
       mastered: (d, t) => `${d}/${t} 외움`,
@@ -316,6 +324,8 @@ window.I18N = {
       back: '뒤로',
       how: '문장마다 4단계를 거쳐요: 문장 고르기, 핵심 표현 채우기, 순서대로 놓기, 직접 쓰기. 틀리면 한 단계 뒤로 가요. 긴 문장은 핵심 표현만 써요.',
       howWords: '단어마다 3단계예요: 뜻을 보고 단어 고르기, 단어의 뜻 고르기, 입력하기. 틀리면 한 단계 뒤로 가요.',
+      qDictate: '듣고 들리는 대로 입력하세요',
+      qDictateKey: '듣고 빠진 부분을 입력하세요',
       notFound: '없는 파트예요.',
       loadFailed: '이 파트를 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.'
     }
