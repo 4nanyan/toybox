@@ -140,3 +140,13 @@ body { --c-ink: var(--c); }
 .bar-title h1 { margin: 0; display: block; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* Korean breaks lines between words (어절), as Korean typesetting does; very long words may still wrap */
 :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+/* Very short screens (a phone held sideways): a question and four answers can't fit, so practice scrolls like a
+   page instead of hiding answers below the screen; the answer sheet still rises over it, with room left under */
+@media (max-height: 480px) and (orientation: landscape) {
+  html:has(> body.fit) { height: auto; overflow: visible; }
+  body.fit { height: auto; min-height: 100dvh; overflow: visible; }
+  body.fit .page, body.fit .page > .quiz, body.fit .quiz, body.fit .q-card { flex: none; min-height: 0; }
+  body.fit .q-card { overflow: visible; padding-block: 12px; }
+  body.fit .page { padding-bottom: 65vh; }
+  body.fit .answer-sheet { max-height: 92dvh; }
+}
