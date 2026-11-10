@@ -609,6 +609,10 @@
     .off-val { min-width: 90px; text-align: center; font-size: 18px; font-variant-numeric: tabular-nums; }
     .off-note { margin: 0; font-size: 13px; font-weight: 700; color: var(--text-2); }
     .off-apply { min-height: 32px; padding: 4px 10px; border-radius: 10px; background: var(--bg-2); color: var(--cyan); font-weight: 900; }
+    .rnote.next { opacity: 0.38; filter: saturate(0.3); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18); }
+    .rnote { transition: opacity 0.18s, filter 0.18s; }
+    .next-q { position: absolute; left: 12px; right: 12px; bottom: 5px; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+    .note.target { padding-bottom: 18px; }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -865,6 +869,9 @@
     // also how long a note may run past the line). Rhythm games commonly allow about ±50 ms for the best grade and
     // ±130-150 ms in all; phones add touch delay, so these lean generous, and the player can shift them (offset)
     const windowsFor = (D, fallMs) => [Math.min(D.ms[0] / fallMs, 0.6), Math.min(D.ms[1] / fallMs, 0.85)];
+    // Lane rush pace: beats a note falls (short words read at a glance, so far fewer than a classic card) and the
+    // gap between the question's four answers (half a beat on HARD and EXTREME: eighth notes)
+    const RUSH_FALL = { EASY: 5, NORMAL: 4, HARD: 4, EXTREME: 3 }, RUSH_GAP = { EASY: 1, NORMAL: 0.5, HARD: 0.5, EXTREME: 0.5 };
     const RUSH_WIN = { EASY: [110, 180, 260], NORMAL: [90, 150, 230], HARD: [75, 125, 200], EXTREME: [60, 105, 170] };
     // Beats a card takes to reach the line: a whole number, so every card lands on a beat
     const fallBeatsOf = (D, beatMs, t) => Math.max(Math.ceil(D.minFall / beatMs), Math.round(FALL_BEATS[t.base || t.kind] * D.fall));
@@ -1224,7 +1231,7 @@
     window.toyboxArcadeAudio = () => (Audio.ctx ? Audio.ctx.state : 'none');
     // For tests: the beat clock and the lane of the right answer of the card falling now (read-only)
     window.toyboxArcadeBeat = () => (G && G.note && !G.note.done ? { start: G.start, beatMs: G.beatMs, born: G.note.born, fallMs: G.fallMs, lane: G.note.q.opts.indexOf(G.note.q.right) } : null);
-    window.toyboxArcadeRush = () => { const n = G && G.rush && G.rnotes.find(x => x.right && !x.done); return n ? { arrive: n.arrive, lane: n.lane, wrong: (G.rnotes.find(x => !x.right && !x.done) || {}) } : null; };
+    window.toyboxArcadeRush = () => { const n = G && G.rush && G.rnotes.find(x => x.right && !x.done && x.q === G.rq); return n ? { arrive: n.arrive, lane: n.lane, wrong: (G.rnotes.find(x => !x.right && !x.done && x.q === G.rq && x.el) || {}) } : null; };
 
     // ---------- Loading track data ----------
     const cache = {};
@@ -1770,10 +1777,10 @@
       const pool = buildPool(c, t, data);
       const song = mode === 'song' || mode === 'songRush' ? songsOf(c, t)[view.song] : null;
       const deck = makeDeck(pool, timed(mode) ? 'time' : 'all', song);
-      const fallMs = beatMs * fallBeatsOf(D, beatMs, t);
+      const fallMs = beatMs * (mode === 'rush' || mode === 'songRush' ? RUSH_FALL[prefs.diff] : fallBeatsOf(D, beatMs, t));
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: mode === 'rush' || mode === 'songRush' ? RUSH_WIN[prefs.diff] : windowsFor(D, fallMs), deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: mode === 'rush' || mode === 'songRush', rnotes: [], rq: null };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: mode === 'rush' || mode === 'songRush', rnotes: [], rq: null, rnext: null, deckOut: false };
       $('game').classList.toggle('rush', G.rush);
       $('target').hidden = !G.rush; $('target').innerHTML = '';
       renderLife();
@@ -1858,7 +1865,7 @@
       if (G.rush) rushFrame(now);
       if (!G.failed && ((G.note && !G.note.done) || (G.rush && G.rq))) {
         const dt = Math.min(100, now - (G.lifeT || now));
-        G.life = Math.max(0, G.life - LIFE_DRAIN[G.diff] * dt / G.fallMs);
+        G.life = Math.max(0, G.life - LIFE_DRAIN[G.diff] * dt / (G.rush ? G.fallMs + 4 * G.beatMs : G.fallMs));
         if (G.life <= 0) lifeOut();
         if (now - (G.lifeDrawn || 0) > 200 || G.failed) { G.lifeDrawn = now; renderLife(true); }
       }
@@ -1948,32 +1955,57 @@
     // right answer reaches the line, timed like the other modes. A wrong lane, or the right answer let through, is a
     // MISS; wrong answers left alone simply pass
     const laneX = i => `calc(12px + (100% - 24px) * ${(0.125 + i * 0.25).toFixed(3)})`;
-    function rushPhrase(b) {
+    // Pipelined: while the current question's answers fall, the next question's answers already follow, dimmed,
+    // so the lanes never run empty; they light up when their question comes on (its prompt is shown as NEXT)
+    function rushQueue(firstBorn) {
       const q = G.next();
-      if (!q) { finish(); return; }
+      if (!q) { G.deckOut = true; return null; }
       specials(q);
+      const lanes = shuffle([0, 1, 2, 3]), gap = RUSH_GAP[G.diff] * G.beatMs;
+      q.lastBorn = firstBorn + 3 * gap;
+      q.opts.forEach((o, i) => { const born = firstBorn + i * gap; G.rnotes.push({ q, text: o, lane: lanes[i], right: o === q.right, born, arrive: born + G.fallMs, el: null, done: false }); });
+      return q;
+    }
+    const promptText = q => { const d = document.createElement('div'); d.innerHTML = q.html; return d.textContent; };
+    function rushShow(fresh) {
+      const q = G.rq, tg = $('target');
+      if (!q) return;
+      if (fresh) {
+        tg.classList.toggle('gold', !!q.gold);
+        tg.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}<span class="next-q" id="nextq"></span>`;
+        fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
+        if (!prefs.calm) { tg.classList.remove('enter'); void tg.offsetWidth; tg.classList.add('enter'); }
+        // Answers start falling just below the question
+        G.top0 = tg.offsetTop + tg.offsetHeight + 8;
+        $('stage').style.setProperty('--top0', G.top0 + 'px');
+      }
+      const nx = $('nextq');
+      if (nx) { nx.textContent = G.rnext ? `NEXT › ${promptText(G.rnext)}` : ''; nx.lang = G.rnext ? G.rnext.lang : ''; }
+      G.rnotes.forEach(n => { if (n.el) n.el.classList.toggle('next', n.q !== G.rq); });
+    }
+    // The next question comes on: at once when its answers are already falling, else on the next beat
+    function rushPromote() {
+      G.rq = G.rnext; G.rnext = null;
+      if (!G.rq) return;
+      rushShow(true);
+      // Its right answer ran past the line while it was still waiting: a MISS
+      if (G.rq.missedEarly) rushResolve('MISS', { q: G.rq, el: null, right: true }, null);
+    }
+    function rushPhrase(b) {
+      if (G.rnext) { rushPromote(); return; }
+      const q = rushQueue(G.start + (b + 1) * G.beatMs);
+      if (!q) { finish(); return; }
       G.rq = q;
-      const tg = $('target');
-      tg.classList.toggle('gold', q.gold);
-      tg.innerHTML = `<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}`;
-      fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
-      if (!prefs.calm) { tg.classList.remove('enter'); void tg.offsetWidth; tg.classList.add('enter'); }
-      // Answers start falling just below the question
-      G.top0 = tg.offsetTop + tg.offsetHeight + 8;
-      $('stage').style.setProperty('--top0', G.top0 + 'px');
-      const lanes = shuffle([0, 1, 2, 3]);
-      q.opts.forEach((o, i) => {
-        const born = G.start + (b + 1 + i) * G.beatMs;
-        G.rnotes.push({ q, text: o, lane: lanes[i], right: o === q.right, born, arrive: born + G.fallMs, el: null, done: false });
-      });
+      rushShow(true);
     }
     function rushFrame(now) {
       const ly = lineY(), late = G.win[2] + (prefs.offset || 0);
+      if (G.rq && !G.rnext && !G.deckOut && now >= G.rq.lastBorn) { G.rnext = rushQueue(G.rq.lastBorn + 2 * RUSH_GAP[G.diff] * G.beatMs); rushShow(false); }
       G.rnotes.forEach(n => {
         if (n.done) return;
         if (!n.el && now >= n.born) {
           n.el = document.createElement('div');
-          n.el.className = 'rnote' + (prefs.calm ? '' : ' enter') + (n.right && n.q.gold ? ' gold' : '');
+          n.el.className = 'rnote' + (prefs.calm ? '' : ' enter') + (n.right && n.q.gold ? ' gold' : '') + (n.q !== G.rq ? ' next' : '');
           n.el.style.left = laneX(n.lane);
           n.el.innerHTML = `<span lang="${n.q.optLang || n.q.lang}">${esc(n.text)}</span>`;
           $('rnotes').appendChild(n.el);
@@ -1986,7 +2018,8 @@
         n.el.style.setProperty('--y', `${y.toFixed(1)}px`);
         if (now > n.arrive + late) {
           n.done = true;
-          if (n.right) rushResolve('MISS', n, null);
+          if (n.right && n.q === G.rq) rushResolve('MISS', n, null);
+          else if (n.right) { n.q.missedEarly = true; n.el.classList.add('pass'); const el = n.el; setTimeout(() => el.remove(), 320); }
           else { n.el.classList.add('pass'); const el = n.el; setTimeout(() => el.remove(), 320); }
         }
       });
@@ -1996,7 +2029,7 @@
       // The player's offset moves the judgement (positive: taps tend to land late)
       const t = (at || performance.now()) - (prefs.offset || 0), late = G.win[2];
       let best = null;
-      G.rnotes.forEach(n => { if (!n.done && n.el && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
+      G.rnotes.forEach(n => { if (!n.done && n.el && n.q === G.rq && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
       if (!best) return; // nothing near the line in this lane: the tap does nothing
       best.done = true;
       if (!best.right) { rushResolve('MISS', best, lane); return; }
@@ -2042,9 +2075,10 @@
       showJudge(grade, n);
       renderLiveRank();
       if (ok && MILESTONES.has(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
-      G.rq = null; G.lock = true;
-      const id = G.id;
-      setTimeout(() => { if (G && !G.over && G.id === id) G.lock = false; }, ok ? 150 : 600);
+      G.rq = null;
+      if (G.rnext) rushPromote();
+      else if (G.deckOut) { const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) finish(); }, 700); }
+      else { G.lock = true; const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) G.lock = false; }, ok ? 150 : 600); }
     }
     function popScore(lane, gain) {
       if (prefs.calm || lane === null) return;
@@ -2532,7 +2566,7 @@
       const gap = performance.now() - G.pausedAt;
       G.start += gap;
       if (G.note) G.note.born += gap;
-      if (G.rush) G.rnotes.forEach(n => { n.born += gap; n.arrive += gap; });
+      if (G.rush) { G.rnotes.forEach(n => { n.born += gap; n.arrive += gap; }); [G.rq, G.rnext].forEach(q => { if (q) q.lastBorn += gap; }); }
       G.pausedAt = null;
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {
