@@ -549,6 +549,52 @@
     .game.final .hud-time { color: #ff4d6d; }
     .calm .note.gold::before, .calm .rnote.gold::before { animation: none; }
     @media (prefers-reduced-motion: reduce) { .note.gold::before, .rnote.gold::before { animation: none; } }
+
+    /* ---------- Level and missions ---------- */
+    .player-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px 12px; border-radius: 999px; background: var(--bg-2); font-weight: 900; font-size: 13px; color: var(--text); white-space: nowrap; }
+    .pc-lv { font-style: italic; letter-spacing: 0.02em; }
+    .pc-bar { position: relative; width: 34px; height: 5px; border-radius: 99px; background: var(--line); overflow: hidden; }
+    .pc-bar i { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, var(--cyan), var(--neon)); }
+    .pc-m { color: var(--gold); font-size: 12px; }
+    .xpbar { position: relative; height: 10px; border-radius: 99px; background: var(--bg-2); overflow: hidden; box-shadow: inset 0 0 0 1px var(--line); }
+    .xpbar i { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, var(--cyan), var(--neon), var(--hot)); box-shadow: 0 0 10px rgba(var(--neon-rgb), 0.6); transition: width 0.7s cubic-bezier(.2,.8,.2,1); }
+    .missions { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+    .missions li { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; border-radius: 14px; background: var(--bg-2); font-size: 14px; font-weight: 700; }
+    .m-check { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; box-shadow: inset 0 0 0 2px var(--line); }
+    .missions li.done .m-check { background: var(--gold); color: #0b0a12; box-shadow: none; }
+    .m-text { flex: 1; min-width: 0; }
+    .m-prog { flex: none; font-variant-numeric: tabular-nums; color: var(--text-2); font-weight: 900; }
+    .missions li.done .m-prog { color: var(--gold); }
+    .xp-box { display: grid; gap: 8px; padding: 12px 14px; border-radius: 16px; background: var(--panel); text-align: left; }
+    .xp-head { display: flex; align-items: baseline; justify-content: space-between; }
+    .xp-lv { font-size: 20px; font-style: italic; font-weight: 900; }
+    .xp-lv.up { color: var(--gold); text-shadow: 0 0 14px rgba(255, 210, 63, 0.7); animation: bump 0.3s ease-out; }
+    .xp-gain { font-weight: 900; color: var(--cyan); font-variant-numeric: tabular-nums; }
+    .m-done { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 13px; font-weight: 800; color: var(--gold); }
+    .m-done b { color: var(--text); }
+    .lvup { position: fixed; left: 0; right: 0; top: 30%; z-index: 7; text-align: center; font-size: clamp(34px, 10vw, 56px); font-weight: 900; font-style: italic; pointer-events: none;
+      background: linear-gradient(90deg, var(--gold), #fff3b0, var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; animation: milestone 1.6s cubic-bezier(.2,1.4,.4,1) forwards; }
+    .calm .lvup { animation: fadeJudge 1.6s forwards; }
+    @media (max-width: 400px) { .pc-bar { display: none; } }
+
+    /* Result on short screens: everything, PLAY AGAIN included, on one screen */
+    @media (max-height: 820px) {
+      .result { padding-top: calc(12px + env(safe-area-inset-top)); padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+      .result-card { gap: 8px; }
+      .rank { font-size: clamp(64px, 15vh, 150px); }
+      .result-score { font-size: 32px; }
+      .fc, .newrec { padding: 4px 12px; font-size: 13px; }
+      .breakdown { grid-template-columns: 1fr 1fr; column-gap: 14px; padding: 10px 12px; }
+      .bd-row { grid-template-columns: 62px 1fr 30px; gap: 6px; font-size: 11px; }
+      .xp-box { padding: 10px 12px; gap: 6px; }
+      .stats { gap: 6px; }
+      .stat { padding: 8px; border-radius: 12px; }
+      .stat b { font-size: 22px; }
+      .stat span { font-size: 12px; }
+      .again { padding: 14px; font-size: 20px; }
+      .again-2 { padding: 10px; font-size: 16px; }
+      .to-tracks { min-height: 40px; }
+    }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -556,8 +602,7 @@
   <header class="top">
     <a class="home" href="../" id="home"><svg class="wordmark" viewBox="0 0 352 132" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/><path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/><path d="M170 10V92"/><circle cx="198" cy="66" r="19"/><path d="M300 42L342 92"/><path d="M342 42L300 92"/></g><circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/></svg><span class="sr-only">Toybox</span></a>
     <span class="spacer"></span>
-    <button type="button" class="pill-btn" id="music-btn" aria-pressed="false"></button>
-    <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true"></button>
+    <button type="button" class="player-chip" id="player-btn" aria-haspopup="dialog"></button>
     <button type="button" class="pill-btn" id="settings-btn" aria-haspopup="dialog"></button>
     <select class="lang-sel" id="lang" aria-label="Language"></select>
   </header>
@@ -627,7 +672,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-10.4"></script>
+  <script src="i18n.js?v=2026-11-10.5"></script>
   <script src="../shared/review.js?v=2026-11-10.2"></script>
   <script>
   (() => {
@@ -769,9 +814,18 @@
     // The settings sheet: calm mode, what happens when life runs out, themes, how to play
     function renderSheet() {
       const y = $('sheet-body').scrollTop;
+      const lv = levelOf(xpNow()), d = daily();
+      const sw = (attr, on, title, sub) => `<button type="button" class="set-row" ${attr} role="switch" aria-checked="${on}"><span><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span><i class="sw" aria-hidden="true"></i></button>`;
       $('sheet-body').innerHTML = `
+        <section class="sheet-sec"><h3>${esc(T.level)} ${lv.L}</h3>
+          <div class="xpbar" role="meter" aria-label="${esc(T.level)} ${lv.L}" aria-valuemin="0" aria-valuemax="${lv.need}" aria-valuenow="${lv.into}"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></div>
+          <p class="sheet-note">${lv.into.toLocaleString()} / ${lv.need.toLocaleString()} XP · ${esc(T.xpNote)}</p></section>
+        <section class="sheet-sec"><h3>${esc(T.missions)}</h3>
+          <ul class="missions">${d.ids.map(id => { const n = MISSIONS[id], have = Math.min(n, d.have[id] || 0), done = have >= n;
+            return `<li class="${done ? 'done' : ''}"><span class="m-check" aria-hidden="true">${done ? '✓' : ''}</span><span class="m-text">${esc(missionText(id))}</span><span class="m-prog">${done ? '+300' : `${have}/${n}`}</span></li>`; }).join('')}</ul></section>
+        <section class="sheet-sec"><h3>${esc(T.soundTitle)}</h3>${sw('data-music', prefs.music, T.music)}${sw('data-sound', prefs.sound, T.sound)}</section>
         <section class="sheet-sec"><h3>${esc(T.howTitle)}</h3><p>${esc(T.how)}</p><p class="sheet-note">${esc(T.tagline)}</p></section>
-        <section class="sheet-sec"><button type="button" class="set-row" data-calm role="switch" aria-checked="${prefs.calm}"><span><b>${esc(T.calm)}</b><small>${esc(T.calmHint)}</small></span><i class="sw" aria-hidden="true"></i></button></section>
+        <section class="sheet-sec">${sw('data-calm', prefs.calm, T.calm, T.calmHint)}</section>
         <section class="sheet-sec"><h3>${esc(T.lifeZero)}</h3>
           <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
           <p class="sheet-note">${esc(prefs.life === 'go' ? T.lifeGoHint : T.lifeStopHint)}</p></section>
@@ -1382,14 +1436,7 @@
       document.documentElement.lang = lang;
       document.body.classList.toggle('calm', prefs.calm);
       $('home').querySelector('.sr-only').textContent = T.home;
-      $('music-btn').innerHTML = `<span aria-hidden="true">♫</span><span class="txt">${esc(T.music)}</span>`;
-      $('music-btn').setAttribute('aria-label', T.music);
-      $('music-btn').title = T.music;
-      $('music-btn').setAttribute('aria-pressed', String(prefs.music));
-      $('sound-btn').innerHTML = `<span aria-hidden="true">${prefs.sound ? '♪' : '♪̸'}</span><span class="txt">${esc(T.sound)}</span>`;
-      $('sound-btn').setAttribute('aria-label', T.sound);
-      $('sound-btn').title = T.sound;
-      $('sound-btn').setAttribute('aria-pressed', String(prefs.sound));
+      renderPlayer();
       $('settings-btn').innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="txt">${esc(T.settings)}</span>`;
       $('settings-btn').setAttribute('aria-label', T.settings); $('settings-btn').title = T.settings;
       $('sheet-title').textContent = T.settings;
@@ -1406,7 +1453,7 @@
       const d = i - sel;
       // An angled wheel: cards tilt and slide right the further they are from the selected one
       const tf = `translate(${Math.abs(d) * 18}px, calc(${d} * var(--step, 84px))) rotateZ(${d * -3}deg) scale(${d === 0 ? 1 : 0.92})`;
-      return `<button type="button" class="track ${d === 0 ? 'sel' : ''}" data-track="${i}" style="transform:${tf};opacity:${Math.abs(d) > 3 ? 0 : 1 - Math.abs(d) * 0.2}" ${Math.abs(d) > 3 ? 'tabindex="-1"' : ''} aria-current="${d === 0}">${inner}</button>`;
+      return `<button type="button" class="track ${d === 0 ? 'sel' : ''}" data-track="${i}" style="transform:${tf};opacity:${Math.abs(d) > 3 ? 0 : 1 - Math.abs(d) * 0.12}" ${Math.abs(d) > 3 ? 'tabindex="-1"' : ''} aria-current="${d === 0}">${inner}</button>`;
     };
     // Difficulty: four chips, the chosen one's meaning as their tooltip and for screen readers
     const diffBlock = () => `
@@ -1618,6 +1665,48 @@
     }
     function closePack() { view.open = false; Audio.tick(); setHash(); renderLobby(); }
 
+    // ---------- Level and daily missions (this device only) ----------
+    // XP: a run earns its score / 100; each mission done adds 300. Level L needs 500 x L more XP than the one before
+    const XP_KEY = 'arcade-xp-v1', DAILY_KEY = 'arcade-daily-v1';
+    const MISSIONS = { runs: 3, combo: 30, perfect: 20, rush: 1, rankS: 1, gold: 3, fc: 1 };
+    const xpNow = () => Math.max(0, Number((store.get(XP_KEY) || {}).xp) || 0);
+    function levelOf(xp) { let L = 1, need = 500; while (xp >= need) { xp -= need; L++; need = 500 * L; } return { L, into: Math.round(xp), need }; }
+    // Missions follow the local calendar day; three are drawn from the list, the same three all day
+    const dayId = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+    function daily() {
+      const day = dayId(); let d = store.get(DAILY_KEY);
+      if (!d || d.date !== day || !Array.isArray(d.ids)) {
+        let h = 0; for (const ch of day) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+        const ids = Object.keys(MISSIONS);
+        for (let i = ids.length - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = h % (i + 1); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+        d = { date: day, ids: ids.slice(0, 3), have: {} };
+        store.set(DAILY_KEY, d);
+      }
+      return d;
+    }
+    const missionText = id => { const m = T.m[id]; return typeof m === 'function' ? m(MISSIONS[id]) : m; };
+    function renderPlayer() {
+      const lv = levelOf(xpNow()), d = daily(), done = d.ids.filter(id => (d.have[id] || 0) >= MISSIONS[id]).length;
+      $('player-btn').innerHTML = `<span class="pc-lv">Lv.${lv.L}</span><i class="pc-bar" aria-hidden="true"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></i><span class="pc-m">★ ${done}/3</span>`;
+      $('player-btn').setAttribute('aria-label', `${T.level} ${lv.L} · ${T.missions} ${done}/3`);
+    }
+    // After a run: XP and mission progress. Returns what to show on the result screen
+    function award(run) {
+      const d = daily(), before = xpNow(), done = [];
+      const bump = (id, v, max) => { if (!d.ids.includes(id)) return; const was = d.have[id] || 0; d.have[id] = max ? Math.max(was, v) : was + v; if (was < MISSIONS[id] && d.have[id] >= MISSIONS[id]) done.push(id); };
+      if (run.finished) bump('runs', 1);
+      bump('combo', run.combo, true);
+      bump('perfect', run.perfect, true);
+      if (run.finished && run.rush) bump('rush', 1);
+      if (run.finished && ['S', 'SS', 'SSS'].includes(run.rank)) bump('rankS', 1);
+      bump('gold', run.golds);
+      if (run.finished && run.song && run.fc) bump('fc', 1);
+      store.set(DAILY_KEY, d);
+      const gain = Math.round(run.score / 100) + done.length * 300;
+      store.set(XP_KEY, { xp: before + gain });
+      return { gain, from: levelOf(before), to: levelOf(before + gain), done };
+    }
+
     // ---------- Game ----------
     let G = null;
     // Timed modes: 60 seconds, from the whole pack (the lane rush is one too)
@@ -1791,7 +1880,7 @@
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         // Score: the grade, times a combo bonus of +10% per 10 in a row (up to x2)
         const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * speed * multOf(n.q));
-        if (n.q.gold) Audio.milestone();
+        if (n.q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         G.score += gain;
         renderScore();
         popScore(lane, gain);
@@ -1910,7 +1999,7 @@
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * multOf(q));
         G.score += gain; renderScore(); popScore(lane, gain); Audio.hit(G.combo);
-        if (q.gold) Audio.milestone();
+        if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         n.el.classList.add('hit');
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 240); sparks(pad); }
         burst(grade, lane);
@@ -2140,6 +2229,12 @@
       if (timed(G.mode)) while (G.curve.length < 12) G.curve.push(G.score);
       const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
       const songs = songsOf(G.c, G.t);
+      const aw = G.total ? award({ finished: !stopped && !failed, score: G.score, combo: G.maxCombo, perfect: G.counts.PERFECT, rush: G.rush, rank, golds: G.golds || 0, song: !!G.song, fc }) : null;
+      const xpHtml = aw ? `<div class="xp-box">
+          <div class="xp-head"><b class="xp-lv" id="xplv">Lv.${aw.from.L}</b><span class="xp-gain">+${aw.gain.toLocaleString()} XP</span></div>
+          <div class="xpbar"><i id="xpfill" style="width:${Math.round(aw.from.into / aw.from.need * 100)}%" data-to="${aw.to.L > aw.from.L ? 100 : Math.round(aw.to.into / aw.to.need * 100)}" data-after="${Math.round(aw.to.into / aw.to.need * 100)}" data-lv="${aw.to.L}" data-up="${aw.to.L > aw.from.L ? 1 : 0}"></i></div>
+          ${aw.done.length ? `<ul class="m-done">${aw.done.map(id => `<li>✓ ${esc(missionText(id))} <b>+300</b></li>`).join('')}</ul>` : ''}
+        </div>` : '';
       const nextSong = G.song && songs[G.song.n] ? songs[G.song.n] : null;
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
@@ -2151,6 +2246,7 @@
         ${counted && prev ? `<p class="vs-best ${G.score >= prev.score ? 'up' : 'down'}">${esc(T.vsBest(G.score - prev.score))} · BEST ${Math.max(prev.score, G.score).toLocaleString()}</p>` : !counted && prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${prev.rank}</p>` : ''}
         <div class="breakdown">${['PERFECT', 'GREAT', 'GOOD', 'MISS'].map(g => `<div class="bd-row ${g}"><span>${g}</span><i style="--w:${G.total ? Math.round((G.counts[g] / G.total) * 100) : 0}%"></i><b>${G.counts[g]}</b></div>`).join('')}</div>
         ${stopped ? `<p class="result-note">${esc(T.stoppedAt(G.deck.done, G.deck.total))}</p>` : failed ? `<p class="result-note">${esc(T.failedNote)}</p>` : ''}
+        ${xpHtml}
         <div class="stats">
           <div class="stat"><b>${G.maxCombo}</b><span>${esc(T.maxCombo)}</span></div>
           <div class="stat"><b>${acc}%</b><span>${esc(T.accuracy)}</span></div>
@@ -2167,6 +2263,19 @@
     }
     // Result effects: the score counts up, the rank lands with a sound, a new record gets confetti
     function resultFx(rank, isNew) {
+      // XP bar: fills to the new total; on a level-up it fills, flashes LEVEL UP and starts again from zero
+      const xf = $('xpfill');
+      if (xf) setTimeout(() => {
+        if (!xf.isConnected) return;
+        xf.style.width = xf.dataset.to + '%';
+        if (xf.dataset.up === '1') setTimeout(() => {
+          if (!xf.isConnected) return;
+          $('xplv').textContent = `Lv.${xf.dataset.lv}`; $('xplv').classList.add('up');
+          milestoneIn($('result'), T.levelUp); Audio.milestone();
+          xf.style.transition = 'none'; xf.style.width = '0%'; void xf.offsetWidth; xf.style.transition = ''; xf.style.width = xf.dataset.after + '%';
+        }, prefs.calm ? 0 : 750);
+      }, prefs.calm ? 0 : 500);
+      renderPlayer();
       const el = $('rscore'), to = Number(el.dataset.to) || 0;
       if (!prefs.calm && to > 0) {
         const t0 = performance.now(), dur = 900;
@@ -2180,6 +2289,13 @@
       }
       if (rank) setTimeout(() => Audio.stamp(rank), prefs.calm ? 0 : 380);
       if (isNew) setTimeout(() => { Audio.milestone(); confetti(); }, prefs.calm ? 0 : 700);
+    }
+    // A banner over the result card (level up)
+    function milestoneIn(box, text) {
+      const m = document.createElement('div');
+      m.className = 'lvup'; m.textContent = text;
+      box.appendChild(m);
+      setTimeout(() => m.remove(), 1800);
     }
     function confetti() {
       if (prefs.calm) return;
@@ -2224,6 +2340,8 @@
       if (df) { setDiff(df.dataset.diff); return; }
       const lf = e.target.closest('[data-life]');
       if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
+      if (e.target.closest('[data-music]')) { toggleMusic(); return; }
+      if (e.target.closest('[data-sound]')) { toggleSound(); return; }
       if (e.target.closest('[data-calm]')) { prefs.calm = !prefs.calm; store.set(PREFS_KEY, prefs); renderChrome(); Audio.tick(true); return; }
       const th = e.target.closest('[data-theme-pick]');
       if (th && !th.disabled) { prefs.theme = th.dataset.themePick; store.set(PREFS_KEY, prefs); applyTheme(); renderThemes(); Audio.hit(5); return; }
@@ -2343,12 +2461,13 @@
     // The first tap or key press anywhere starts the lobby music (browsers need a gesture for sound)
     document.addEventListener('pointerdown', () => { Audio.init(); lobbyMusic(); });
     document.addEventListener('keydown', () => { Audio.init(); lobbyMusic(); });
-    $('music-btn').addEventListener('click', () => {
+    function toggleMusic() {
       prefs.music = !prefs.music; store.set(PREFS_KEY, prefs);
       if (prefs.music) { Audio.init(); lobbyMusic(); } else Music.stop();
       renderChrome();
-    });
-    $('sound-btn').addEventListener('click', () => { prefs.sound = !prefs.sound; if (prefs.sound) { Audio.init(); setTimeout(() => Audio.hit(5), 60); } store.set(PREFS_KEY, prefs); renderChrome(); });
+    }
+    function toggleSound() { prefs.sound = !prefs.sound; if (prefs.sound) { Audio.init(); setTimeout(() => Audio.hit(5), 60); } store.set(PREFS_KEY, prefs); renderChrome(); }
+    $('player-btn').addEventListener('click', () => { renderSheet(); $('sheet').showModal(); $('sheet-body').scrollTop = 0; Audio.tick(); });
     $('settings-btn').addEventListener('click', () => { renderSheet(); $('sheet').showModal(); Audio.tick(); });
     $('sheet-x').addEventListener('click', () => $('sheet').close());
     // A tap on the dimmed backdrop (outside the sheet's box) closes it

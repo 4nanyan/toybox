@@ -923,6 +923,8 @@
   }
 
   const ARCADE_BEST = 'arcade-best-v1';
+  // Arcade records since beat timing (v2) and the arcade level travel with the older records
+  const ARCADE_RECS = [ARCADE_BEST, 'arcade-best-v2'], ARCADE_XP = 'arcade-xp-v1';
   function savedData() {
     const data = {};
     appKeys().forEach(k => {
@@ -938,10 +940,13 @@
       if (Object.keys(packed).length) data[ToyboxReview.KEY] = packed;
     }
     // Arcade best records travel in the same code (older versions ignore the extra entry)
-    try {
-      const best = JSON.parse(localStorage.getItem(ARCADE_BEST));
-      if (best && typeof best === 'object' && Object.keys(best).length) data[ARCADE_BEST] = best;
-    } catch (e) {}
+    ARCADE_RECS.forEach(key => {
+      try {
+        const best = JSON.parse(localStorage.getItem(key));
+        if (best && typeof best === 'object' && Object.keys(best).length) data[key] = best;
+      } catch (e) {}
+    });
+    try { const xp = JSON.parse(localStorage.getItem(ARCADE_XP)); if (xp && xp.xp > 0) data[ARCADE_XP] = { xp: xp.xp }; } catch (e) {}
     return Object.keys(data).length ? data : null;
   }
 
@@ -981,11 +986,12 @@
     const found = [];
     let arcade = 0;
     // Arcade records: keep the better of each (higher score, best rank, longest combo)
-    if (data[ARCADE_BEST] && typeof data[ARCADE_BEST] === 'object') {
+    ARCADE_RECS.forEach(key => {
+    if (data[key] && typeof data[key] === 'object') {
       try {
         const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
-        const local = JSON.parse(localStorage.getItem(ARCADE_BEST)) || {};
-        Object.entries(data[ARCADE_BEST]).forEach(([k, r]) => {
+        const local = JSON.parse(localStorage.getItem(key)) || {};
+        Object.entries(data[key]).forEach(([k, r]) => {
           if (!r || typeof r.score !== 'number') return;
           arcade++;
           const o = local[k];
@@ -999,8 +1005,13 @@
           const curve = !o || r.score > o.score ? r.curve : o.curve;
           if (Array.isArray(curve)) local[k].curve = curve;
         });
-        localStorage.setItem(ARCADE_BEST, JSON.stringify(local));
+        localStorage.setItem(key, JSON.stringify(local));
       } catch (e) {}
+    }
+    });
+    // The arcade level: the higher XP of the two
+    if (data[ARCADE_XP] && typeof data[ARCADE_XP].xp === 'number') {
+      try { const o = JSON.parse(localStorage.getItem(ARCADE_XP)) || {}; localStorage.setItem(ARCADE_XP, JSON.stringify({ xp: Math.max(o.xp || 0, data[ARCADE_XP].xp) })); } catch (e) {}
     }
     allUnits().forEach(step => {
       const k = step.storageKey;

@@ -46,7 +46,7 @@ TOPIK 3-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
-| `arcade/` | Arcade | 60-second rhythm rounds for every live track; lobby with a track wheel; nothing saved |
+| `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
 
 ## Spaced review (`shared/review.js`, `review/`) — every course
 
@@ -372,9 +372,28 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   plus 10% for misses). Cards come from a shuffled deck: no repeats until it runs out (60 s reshuffles), and a missed
   card comes back once, 3-6 cards later (retrieval practice).
 - Score: PERFECT 1000, GREAT 700, GOOD 400, times +10% per 10 combo (up to x2).
-- Best records per track, difficulty and mode in `arcade-best-v1` (score, best rank, accuracy, max
-  combo, full combo, ISO date); only finished runs count. They travel in the home page backup code
-  (an extra `arcade-best-v1` entry; restoring keeps the better of each). Leaving the tab pauses a round.
+- Best records per track, difficulty and mode in `arcade-best-v2` (score, best rank, accuracy, max
+  combo, full combo, ISO date); only finished runs count. Records from before beat timing stay in
+  `arcade-best-v1`: not compared with new ones, but they still mark stages cleared and keep won themes. Both,
+  and the arcade XP (`arcade-xp-v1`), travel in the home page backup code (restoring keeps the better of each).
+  Leaving the tab pauses a round.
+- 2026-11-10 update (game feel):
+  - One-screen lobby: tabs and the die on one row, the wheel fills what is left (card spacing follows its
+    height), a compact detail panel (difficulty, PLAY, 60 s / all cards / lane rush). Music, sound, calm mode,
+    life, themes and how to play moved to a settings sheet (`<dialog>`); the top bar shows the player chip.
+  - Beat timing: every card lands on a beat (the fall is a whole number of beats). A right answer is judged by
+    its distance to the nearest beat: PERFECT / GREAT within 100/170, 80/140, 65/115, 50/95 ms (EASY to
+    EXTREME), GOOD beyond; EARLY / LATE tags. Answering in the first half of the fall adds up to +50% (FAST).
+    Beat lines flow down at the card's speed and cross the hit line on each beat (every 4th brighter).
+  - Lane rush (mode `rush`, 60 s): the question stays on top; its four answers fall one per beat in four
+    lanes; hit the right one's lane as it reaches the line. A wrong lane or a right answer let through is MISS.
+    Chinese packs ask meaning → word there, so the falling answers are short.
+  - Gold cards (about 1 in 12, x2) and a FINAL stretch (last 10 s or last 5 cards, x1.5, red sky).
+  - Hit bursts at the line, hotter combo numbers (25+, 100+), rails that pulse on the beat, Android vibration.
+  - Level and daily missions: XP = score / 100 per run, +300 per mission; level L needs 500 x L more. Three
+    missions a day (local calendar day, the same three all day) from: finish 3 runs, 30 combo, 20 PERFECT
+    in one run, finish a lane rush, S rank or better, 3 gold cards, full combo a stage.
+  - The result screen fits one phone screen (compact under 820 px height) with an XP bar and LEVEL UP.
 - Calm mode (on by default with prefers-reduced-motion) turns off glow pulses, shaking and sparks.
 - Wrong options never include another answer that is also right (sentences sharing a frame, words
   sharing a meaning). Chengyu show only the explanation, as in the study app.
