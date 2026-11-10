@@ -523,7 +523,7 @@ window.ZH_GRAMMAR_LESSONS.hsk2 = [
         '<b>Common mistakes for English speakers</b>',
         'Translating "wait for": say <b>等我</b>, not 等为我.',
         'An order with 不: say <b>别哭</b> (don\'t cry), not 不哭.',
-        '"Let me" with 给: say <b>让我试试</b>, not 给我试试 when you mean "let me try" (给我 asks for the thing itself).'
+        '"Make someone …" with 做: say <b>让他很高兴</b> (it made him happy), not 做他很高兴.'
       ] },
       fr: { h: 'Dire aux autres : 别, 让, 等', p: [
         '<b>别</b> + verbe veut dire « ne … pas » à l\'impératif : <b>别走</b> (ne pars pas). Avec 了 à la fin : « arrête de » : <b>别说话了！</b> (arrêtez de parler !).',
@@ -542,7 +542,7 @@ window.ZH_GRAMMAR_LESSONS.hsk2 = [
         '<b>Erreurs fréquentes des francophones</b>',
         'Un ordre négatif avec 不 : dites <b>别哭</b> (ne pleure pas), pas 不哭.',
         '« Faire faire » calqué sur 做 : dites <b>让他写</b> (fais-le écrire), pas 做他写.',
-        '« Laisse-moi essayer » avec 给 : dites <b>让我试试</b> ; 给我 demande l\'objet lui-même.'
+        'La personne après le verbe : dites <b>让我看看</b> (laisse-moi voir), pas 让看我.'
       ] },
       ja: { h: '人に言う：别・让・等', p: [
         '<b>别</b> + 動詞で「〜しないで」：<b>别走</b>（行かないで）。文末に 了 を付けると「もう〜するのはやめて」：<b>别说话了！</b>（おしゃべりはやめて！）。',
