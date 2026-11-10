@@ -213,6 +213,10 @@
       speechSynthesis.addEventListener('voiceschanged', judge, { once: true });
     } else setTimeout(judge, 800);
   }
+  // Offline: keep the visited pages and files on the device (sw.js); nothing is sent anywhere
+  try {
+    if ('serviceWorker' in navigator && location.pathname.startsWith('/toybox/')) navigator.serviceWorker.register('/toybox/sw.js', { scope: '/toybox/' }).catch(() => {});
+  } catch (e) {}
   // Ask the browser to keep this site's data (Chrome and others grant it to sites people use)
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(p => { if (!p) navigator.storage.persist(); }).catch(() => {}); } catch (e) {}
 
