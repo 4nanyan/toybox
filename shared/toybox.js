@@ -364,8 +364,13 @@
   // END PART_GOALS
   // Each part has a short name saying what is in it: PART_TITLES[level][kind][i], unless titles are given
   // A part may also carry a goal: { why, can } (why it is worth learning, what you can do after it)
+  // Every level lists its parts in the same order (the course template): script and sounds, words, grammar,
+  // conversation, example sentences, reading, typing; kinds not listed keep their own order after these
+  const KIND_ORDER = ['tones', 'initials', 'finals', 'sounds', 'spelling', 'hiraganaPlus', 'katakana', 'katakanaPlus', 'batchim',
+    'words', 'grammar', 'talk', 'examples', 'reading', 'typing'];
+  const kindRank = k => (KIND_ORDER.includes(k) ? KIND_ORDER.indexOf(k) : KIND_ORDER.length);
   function makeParts(app, level, counts, titles = PART_TITLES[level], goals = PART_GOALS[level]) {
-    return Object.entries(counts).flatMap(([kind, sizes]) => sizes.map((total, i) => ({
+    return Object.entries(counts).sort((a, b) => kindRank(a[0]) - kindRank(b[0])).flatMap(([kind, sizes]) => sizes.map((total, i) => ({
       kind,
       n: i + 1,
       title: (titles && titles[kind] && titles[kind][i]) || null,
