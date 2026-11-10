@@ -49,7 +49,7 @@
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
-      chooseCourses: 'Choose courses', chooseNote: 'Hidden courses keep their progress and reviews.',
+      editCourses: 'Edit', editDone: 'Done', chooseNote: 'Tap a course to show or hide it. Hidden courses keep their progress and reviews.', hiddenCount: n => (n === 1 ? '1 course hidden' : `${n} courses hidden`), shown: 'Shown', hiddenLbl: 'Hidden',
       reviewToday: (n, m) => `Today's review: ${n} · about ${m} min`,
       reviewIntro: 'What you master comes back here from the next day, spaced out (1 day, 3 days, a week…) so it stays for good.', reviewIntroCheer: 'Master your first word and your review starts tomorrow.',
       reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
@@ -109,7 +109,7 @@
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
-      chooseCourses: 'Choisir les cours', chooseNote: 'Les cours masqués gardent leur progression et leurs révisions.',
+      editCourses: 'Modifier', editDone: 'Terminé', chooseNote: 'Touchez un cours pour l’afficher ou le masquer. Un cours masqué garde sa progression et ses révisions.', hiddenCount: n => (n === 1 ? '1 cours masqué' : `${n} cours masqués`), shown: 'Affiché', hiddenLbl: 'Masqué',
       reviewToday: (n, m) => `Révision du jour : ${n} · env. ${m} min`,
       reviewIntro: 'Ce que vous maîtrisez revient ici dès le lendemain, à intervalles croissants (1 jour, 3 jours, une semaine…) pour rester gravé.', reviewIntroCheer: 'Maîtrisez votre premier mot : la révision commence demain.',
       reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
@@ -169,7 +169,7 @@
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
-      chooseCourses: '选择课程', chooseNote: '隐藏的课程仍保留进度和复习。',
+      editCourses: '编辑', editDone: '完成', chooseNote: '点按课程即可显示或隐藏。隐藏的课程仍保留进度和复习。', hiddenCount: n => `已隐藏 ${n} 门课程`, shown: '显示', hiddenLbl: '隐藏',
       reviewToday: (n, m) => `今日复习 ${n} 个 · 约 ${m} 分钟`,
       reviewIntro: '掌握的内容第二天起会在这里出现，间隔逐渐拉长（1 天、3 天、1 周……），帮你牢牢记住。', reviewIntroCheer: '掌握第一个词，明天就开始复习。',
       reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
@@ -229,7 +229,7 @@
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
-      chooseCourses: 'コースを選ぶ', chooseNote: '非表示にしたコースも記録と復習はそのまま残ります。',
+      editCourses: '編集', editDone: '完了', chooseNote: 'タップで表示・非表示を切り替えます。非表示にしたコースも記録と復習はそのまま残ります。', hiddenCount: n => `${n}コースを非表示中`, shown: '表示', hiddenLbl: '非表示',
       reviewToday: (n, m) => `今日の復習 ${n}問 · 約${m}分`,
       reviewIntro: '覚えたものは翌日からここに出てきます。1日、3日、1週間…と間隔をあけて、しっかり定着させます。', reviewIntroCheer: '最初の1語を覚えたら、明日から復習が始まります。',
       reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
@@ -289,7 +289,7 @@
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
-      chooseCourses: '코스 선택', chooseNote: '숨긴 코스도 학습 기록과 복습은 그대로 남아요.',
+      editCourses: '편집', editDone: '완료', chooseNote: '코스를 눌러 보이거나 숨겨요. 숨긴 코스도 학습 기록과 복습은 그대로 남아요.', hiddenCount: n => `숨긴 코스 ${n}개`, shown: '표시', hiddenLbl: '숨김',
       reviewToday: (n, m) => `오늘의 복습 ${n}개 · 약 ${m}분`,
       reviewIntro: '외운 단어는 다음 날부터 여기서 다시 나와요. 1일, 3일, 1주… 간격을 늘려 가며 오래 기억하게 도와줘요.', reviewIntroCheer: '첫 단어를 외우면 내일부터 복습이 시작돼요.',
       reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
@@ -1353,13 +1353,11 @@
           <span class="arcade-cta">${T.arcadeGo} →</span>
         </a></div>
         <div class="section-head"><h2 class="section-title">${T.learn}</h2>
-          <button type="button" class="choose-btn" data-choose aria-expanded="${coursesOpen}" aria-controls="choose-panel">${T.chooseCourses}</button></div>
-        <div class="choose-panel" id="choose-panel" ${coursesOpen ? '' : 'hidden'}>
-          <p class="backup-note">${T.chooseNote}</p>
-          ${COURSES.filter(c => !c.paused).map(c => `<label class="choose-row"><input type="checkbox" data-course="${c.id}" ${hiddenCourses().includes(c.id) ? '' : 'checked'}> <span>${pick(c.name)}</span></label>`).join('')}
-        </div>
-        <div class="course-grid">
-          ${COURSES.filter(c => !c.paused && !hiddenCourses().includes(c.id)).map(c => {
+          <button type="button" class="edit-btn${coursesOpen ? ' on' : ''}" data-choose aria-pressed="${coursesOpen}">${coursesOpen ? T.editDone : T.editCourses}</button></div>
+        ${coursesOpen ? `<p class="edit-note">${T.chooseNote}</p>` : ''}
+        <div class="course-grid${coursesOpen ? ' editing' : ''}">
+          ${coursesOpen ? editCards(T) : ''}
+          ${coursesOpen ? '' : COURSES.filter(c => !c.paused && !hiddenCourses().includes(c.id)).map(c => {
             const st = liveStats(c);
             return `
               <a class="course-card" href="${root}${c.id}/" style="${colorVars(c)}">
@@ -1371,6 +1369,7 @@
                 </span>
               </a>`;
           }).join('')}
+        ${!coursesOpen && hiddenCourses().length ? `<button type="button" class="hidden-line" data-choose>${T.hiddenCount(hiddenCourses().filter(id => COURSES.some(c => c.id === id && !c.paused)).length)} · ${T.editCourses}</button>` : ''}
         <details class="backup" ${backupMessage || backupOpen ? 'open' : ''}>
           <summary>
             <span class="tile backup-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg></span>
@@ -1601,16 +1600,32 @@
     if (page === 'level') bindJump(app);
   }
 
+  // Edit mode: every course card turns into a switch; a hidden one fades, and the last one shown cannot be hidden
+  function editCards(T) {
+    const hid = hiddenCourses(), list = COURSES.filter(c => !c.paused), shown = list.filter(c => !hid.includes(c.id)).length;
+    return list.map(c => {
+      const on = !hid.includes(c.id), locked = on && shown === 1;
+      return `<button type="button" class="course-card edit-card${on ? '' : ' is-off'}" role="switch" aria-checked="${on}" data-course="${c.id}" ${locked ? 'aria-disabled="true"' : ''} style="${colorVars(c)}">
+        <span class="tile ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
+        <span class="course-card-text"><span class="course-card-title">${pick(c.name)}</span><span class="course-card-sub">${on ? T.shown : T.hiddenLbl}</span></span>
+        <span class="switch" aria-hidden="true"><span></span></span>
+      </button>`;
+    }).join('');
+  }
+
   function bindChoose(app) {
-    app.querySelector('[data-choose]').addEventListener('click', () => { coursesOpen = !coursesOpen; render(); });
-    const boxes = [...app.querySelectorAll('[data-course]')];
-    const sync = () => { const on = boxes.filter(b => b.checked); on.forEach(b => { b.disabled = on.length === 1; }); boxes.filter(b => !b.checked).forEach(b => { b.disabled = false; }); };
-    boxes.forEach(b => b.addEventListener('change', () => {
-      try { localStorage.setItem(HIDE_KEY, JSON.stringify(boxes.filter(x => !x.checked).map(x => x.dataset.course))); } catch (e) {}
-      render();
-      const again = document.querySelector(`[data-course="${b.dataset.course}"]`); if (again) again.focus();
+    app.querySelectorAll('[data-choose]').forEach(btn => btn.addEventListener('click', () => {
+      coursesOpen = !coursesOpen; render();
+      const head = document.querySelector('.edit-btn'); if (head) head.focus();
     }));
-    sync();
+    app.querySelectorAll('.edit-card').forEach(card => card.addEventListener('click', () => {
+      if (card.getAttribute('aria-disabled') === 'true') { card.classList.remove('nudge'); void card.offsetWidth; card.classList.add('nudge'); return; }
+      const id = card.dataset.course, hid = hiddenCourses();
+      const next = hid.includes(id) ? hid.filter(x => x !== id) : [...hid, id];
+      try { localStorage.setItem(HIDE_KEY, JSON.stringify(next)); } catch (e) {}
+      render();
+      const again = document.querySelector(`.edit-card[data-course="${id}"]`); if (again) again.focus();
+    }));
   }
 
   function bindBackup(app) {
