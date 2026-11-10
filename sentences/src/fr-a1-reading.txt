@@ -1,0 +1,79 @@
+# French A1 reading: short texts in French with English, Chinese, Japanese and Korean versions, each with four
+# questions in French. "=== reading.1" starts a text, then its title and body in each column language, then:
+# q|question|right answer|wrong|wrong|wrong
+@cols fr en zh-Hans ja ko
+@taught fr
+@title reading.1|Everyday life in short texts|短文里的日常生活|短い文で読む毎日の生活|짧은 글로 읽는 일상
+@goal reading.1|Je m'appelle Chloé et j'habite à Lyon.|Short texts bring the A1 words and grammar together: a self-introduction, a family, a day, plans, a message, the market. “{ex}”|短文把A1的词汇和语法串在一起：自我介绍、家庭、一天、计划、一条消息、逛市场。“{ex}”|短い文章で、A1の単語と文法がつながります。自己紹介、家族、一日、予定、メッセージ、市場。「{ex}」|짧은 글에서 A1 단어와 문법이 하나로 이어져요. 자기소개, 가족, 하루, 계획, 메시지, 시장. “{ex}”|Read short, simple texts about everyday life and choose the right answers to questions about the main facts.|读懂关于日常生活的简短文章，并为有关主要信息的问题选出正确答案。|日常生活についての短くやさしい文章を読み、大事な点についての質問に正しい答えを選べます。|일상생활에 관한 짧고 쉬운 글을 읽고 주요 내용에 관한 질문에 맞는 답을 고를 수 있어요.
+
+=== reading.1
+title|Je me présente|Let me introduce myself|自我介绍|自己紹介|제 소개를 할게요
+fr|Bonjour ! Je m'appelle Chloé Bernard et j'ai vingt-trois ans. Je suis de Nantes, mais maintenant, j'habite à Lyon, dans un petit appartement près de la gare. Je suis étudiante en médecine. Je parle français et anglais, et j'apprends l'italien le mardi soir. J'aime beaucoup le cinéma et la musique. Le week-end, je joue au tennis avec une amie. Je n'aime pas le froid, alors en hiver, je reste souvent à la maison avec un bon livre.
+en|Hello! My name is Chloé Bernard and I'm twenty-three. I'm from Nantes, but now I live in Lyon, in a small flat near the station. I'm a medical student. I speak French and English, and I'm learning Italian on Tuesday evenings. I really like films and music. At weekends I play tennis with a friend. I don't like the cold, so in winter I often stay at home with a good book.
+zh-Hans|大家好！我叫克洛埃·贝尔纳，今年二十三岁。我是南特人，不过现在住在里昂，住在火车站附近的一套小公寓里。我是医学系的学生。我会说法语和英语，每周二晚上还学意大利语。我很喜欢电影和音乐。周末我和一个朋友打网球。我不喜欢冷天，所以冬天我常常待在家里，看一本好书。
+ja|こんにちは！クロエ・ベルナールです。23歳です。ナント出身ですが、今はリヨンの駅の近くにある小さなアパートに住んでいます。医学部の学生です。フランス語と英語を話し、火曜日の夜にはイタリア語を習っています。映画と音楽が大好きです。週末は友だちとテニスをします。寒いのは苦手なので、冬はよく家でいい本を読んで過ごします。
+ko|안녕하세요! 제 이름은 클로에 베르나르이고 스물세 살이에요. 낭트 출신이지만 지금은 리옹에서 기차역 근처의 작은 아파트에 살아요. 저는 의대생이에요. 프랑스어와 영어를 하고, 화요일 저녁마다 이탈리아어를 배워요. 영화와 음악을 아주 좋아해요. 주말에는 친구와 테니스를 쳐요. 추위를 싫어해서 겨울에는 자주 집에서 좋은 책을 읽으며 지내요.
+q|D'où est Chloé ?|De Nantes.|De Lyon.|De Paris.|De Lille.
+q|Chloé est étudiante en quoi ?|En médecine.|En musique.|En droit.|En histoire.
+q|Que fait Chloé le mardi soir ?|Elle apprend l'italien.|Elle joue au tennis.|Elle va au cinéma.|Elle travaille à la gare.
+q|Qu'est-ce que Chloé n'aime pas ?|Le froid.|Le cinéma.|La musique.|Les livres.
+
+=== reading.1
+title|Ma famille|My family|我的家|私の家族|우리 가족
+fr|Je m'appelle Hugo et voici ma famille. Nous sommes quatre : mes parents, ma petite sœur et moi. Mon père, Paul, est boulanger : il commence le travail à quatre heures du matin ! Ma mère, Anne, est professeure d'anglais dans un collège. Ma sœur, Manon, a douze ans et elle adore le dessin. Nous avons aussi un chat gris, Caramel, qui dort toute la journée. Mes grands-parents habitent à la campagne, près de Tours. Pendant les vacances, nous allons chez eux et nous mangeons dans le jardin.
+en|My name is Hugo and this is my family. There are four of us: my parents, my little sister and me. My father, Paul, is a baker: he starts work at four in the morning! My mother, Anne, teaches English at a secondary school. My sister, Manon, is twelve and she loves drawing. We also have a grey cat, Caramel, who sleeps all day long. My grandparents live in the country, near Tours. In the holidays we go to their house and we eat in the garden.
+zh-Hans|我叫雨果，这是我的家。我们家有四口人：爸爸妈妈、妹妹和我。我爸爸保罗是面包师，他早上四点就开始工作！我妈妈安妮在一所初中教英语。我妹妹玛侬十二岁，特别喜欢画画。我们还有一只灰色的猫，叫焦糖，它整天都在睡觉。我爷爷奶奶住在乡下，离图尔不远。放假的时候，我们去他们家，在花园里吃饭。
+ja|ユゴーです。これが僕の家族です。両親と妹と僕の四人家族です。父のポールはパン職人で、朝の4時に仕事を始めます！母のアンヌは中学校で英語を教えています。妹のマノンは12歳で、絵を描くのが大好きです。灰色の猫のキャラメルもいて、一日じゅう寝ています。祖父母はトゥールの近くの田舎に住んでいます。休みになると祖父母の家に行って、庭でごはんを食べます。
+ko|제 이름은 위고이고, 이게 우리 가족이에요. 우리 가족은 부모님, 여동생, 저까지 네 명이에요. 아빠 폴은 제빵사인데, 새벽 4시에 일을 시작해요! 엄마 안은 중학교에서 영어를 가르쳐요. 여동생 마농은 열두 살이고 그림 그리기를 아주 좋아해요. 회색 고양이 카라멜도 있는데, 하루 종일 잠만 자요. 조부모님은 투르 근처 시골에 사세요. 방학이 되면 우리는 조부모님 댁에 가서 정원에서 밥을 먹어요.
+q|Quel est le métier du père de Hugo ?|Il est boulanger.|Il est professeur.|Il est médecin.|Il est serveur.
+q|Quel âge a Manon ?|Douze ans.|Quatre ans.|Vingt ans.|Huit ans.
+q|Qui est Caramel ?|Le chat de la famille.|Le grand-père de Hugo.|Le frère de Hugo.|Le chien des voisins.
+q|Où habitent les grands-parents ?|À la campagne, près de Tours.|Dans le centre de Tours.|À Paris, près de la gare.|Dans le même appartement.
+
+=== reading.1
+title|La journée de Léa|Léa's day|莱娅的一天|レアの一日|레아의 하루
+fr|Léa travaille dans une banque à Bordeaux. Le matin, elle se lève à sept heures, elle prend une douche et elle boit un café avec une tartine. À huit heures, elle prend le tram pour aller au travail. À midi, elle déjeune avec ses collègues dans un petit restaurant. Elle finit le travail à dix-sept heures trente. Le soir, elle fait les courses, puis elle prépare le dîner. Après le repas, elle regarde une série ou elle lit. Elle se couche vers onze heures.
+en|Léa works in a bank in Bordeaux. In the morning she gets up at seven, has a shower and drinks a coffee with a slice of bread and butter. At eight she takes the tram to work. At noon she has lunch with her colleagues in a small restaurant. She finishes work at half past five. In the evening she does the shopping, then she makes dinner. After the meal she watches a series or reads. She goes to bed at about eleven.
+zh-Hans|莱娅在波尔多的一家银行工作。早上她七点起床，洗个澡，喝一杯咖啡，吃一片涂了黄油的面包。八点她坐有轨电车去上班。中午她和同事们在一家小餐馆吃午饭。她下午五点半下班。晚上她去买东西，然后做晚饭。吃完饭，她看看剧或者看看书。她十一点左右睡觉。
+ja|レアはボルドーの銀行で働いています。朝は7時に起きて、シャワーを浴び、バターを塗ったパンを食べながらコーヒーを飲みます。8時に路面電車に乗って仕事に行きます。お昼は同僚と小さなレストランで食べます。仕事は17時半に終わります。夕方は買い物をして、それから晩ごはんを作ります。食事のあとはドラマを見るか、本を読みます。寝るのは11時ごろです。
+ko|레아는 보르도에 있는 은행에서 일해요. 아침에는 7시에 일어나서 샤워를 하고, 버터 바른 빵 한 조각과 커피를 마셔요. 8시에 트램을 타고 출근해요. 점심에는 동료들과 작은 식당에서 밥을 먹어요. 일은 오후 5시 반에 끝나요. 저녁에는 장을 보고 나서 저녁을 만들어요. 식사 후에는 드라마를 보거나 책을 읽어요. 11시쯤 잠자리에 들어요.
+q|Où travaille Léa ?|Dans une banque.|Dans un restaurant.|Dans une école.|Dans un magasin.
+q|Comment Léa va-t-elle au travail ?|En tram.|En voiture.|À pied.|En bus.
+q|Avec qui Léa déjeune-t-elle ?|Avec ses collègues.|Avec sa mère.|Seule, à la maison.|Avec ses voisins.
+q|À quelle heure Léa se couche-t-elle ?|Vers onze heures.|Vers sept heures.|À dix-sept heures trente.|Vers minuit.
+
+=== reading.1
+title|Un week-end à la mer|A weekend by the sea|海边的周末|海辺の週末|바닷가에서 보내는 주말
+fr|Ce week-end, Thomas et ses amis vont partir à La Rochelle, au bord de la mer. Ils vont prendre le train samedi à huit heures. Thomas a déjà réservé deux chambres dans un petit hôtel près du port. Samedi après-midi, ils vont faire du vélo et visiter l'aquarium. Le soir, ils vont manger des fruits de mer dans un restaurant sur le port. Dimanche, s'il fait beau, ils vont aller à la plage. S'il pleut, ils vont visiter la vieille ville. Ils vont rentrer dimanche soir.
+en|This weekend Thomas and his friends are going to La Rochelle, by the sea. They're going to take the train on Saturday at eight. Thomas has already booked two rooms in a small hotel near the harbour. On Saturday afternoon they're going to cycle and visit the aquarium. In the evening they're going to eat seafood in a restaurant on the harbour. On Sunday, if the weather is nice, they're going to go to the beach. If it rains, they're going to visit the old town. They're going to come back on Sunday evening.
+zh-Hans|这个周末，托马和朋友们要去海边的拉罗谢尔。他们星期六八点坐火车出发。托马已经在港口附近的一家小旅馆订了两个房间。星期六下午，他们要去骑自行车，再参观水族馆。晚上，他们要在港口边的一家餐馆吃海鲜。星期天如果天气好，他们就去海滩；如果下雨，就去逛老城。他们星期天晚上回来。
+ja|この週末、トマと友だちは海辺の町ラ・ロシェルに出かけます。土曜日の8時の電車に乗る予定です。トマはもう港の近くの小さなホテルに二部屋予約しました。土曜日の午後はサイクリングをして、水族館を見学するつもりです。夜は港のレストランでシーフードを食べます。日曜日は、晴れたらビーチに行き、雨なら旧市街を見て回ります。帰りは日曜日の夜です。
+ko|이번 주말에 토마와 친구들은 바닷가에 있는 라로셸에 갈 거예요. 토요일 8시에 기차를 탈 거예요. 토마는 벌써 항구 근처의 작은 호텔에 방 두 개를 예약했어요. 토요일 오후에는 자전거를 타고 수족관을 구경할 거예요. 저녁에는 항구에 있는 식당에서 해산물을 먹을 거예요. 일요일에 날씨가 좋으면 해변에 가고, 비가 오면 구시가지를 둘러볼 거예요. 일요일 저녁에 돌아올 거예요.
+q|Où vont Thomas et ses amis ?|À La Rochelle.|À Paris.|À la montagne.|À Bordeaux.
+q|Comment vont-ils voyager ?|En train.|En voiture.|En avion.|En bus.
+q|Qu'est-ce qu'ils vont faire samedi soir ?|Manger des fruits de mer.|Aller à la plage.|Faire du vélo.|Visiter la vieille ville.
+q|Que vont-ils faire dimanche s'il pleut ?|Visiter la vieille ville.|Aller à la plage.|Rester à l'hôtel.|Visiter l'aquarium.
+
+=== reading.1
+title|Un message à une amie|A message to a friend|给朋友的一条消息|友だちへのメッセージ|친구에게 보내는 메시지
+fr|Salut Inès ! Merci pour ton message. Je suis désolée, hier soir, je ne suis pas venue à ta fête : j'ai eu un problème avec ma voiture et je suis restée deux heures sur la route. Mais ce n'est pas grave, maintenant, tout va bien ! Tu es libre jeudi ? On peut déjeuner ensemble. Je connais un bon restaurant italien à côté de mon bureau. On se retrouve devant la poste à midi et demi ? Réponds-moi vite ! Bisous, Camille
+en|Hi Inès! Thanks for your message. I'm sorry I didn't come to your party last night: I had a problem with my car and I was stuck on the road for two hours. But it doesn't matter, everything's fine now! Are you free on Thursday? We could have lunch together. I know a good Italian restaurant next to my office. Shall we meet in front of the post office at half past twelve? Answer soon! Love, Camille
+zh-Hans|嗨，伊内斯！谢谢你的消息。真抱歉，昨晚我没去你的聚会：我的车出了问题，在路上耽搁了两个小时。不过没关系，现在一切都好！你星期四有空吗？我们可以一起吃午饭。我知道我办公室旁边有一家不错的意大利餐厅。我们十二点半在邮局门口见，好吗？快回我哦！亲亲，卡米耶
+ja|イネスへ！メッセージありがとう。昨日の夜はパーティーに行けなくてごめんね。車が故障して、二時間も道で立ち往生しちゃったの。でも大丈夫、今はもう平気！木曜日はひま？一緒にお昼を食べようよ。会社のとなりにおいしいイタリアンのお店があるんだ。12時半に郵便局の前で待ち合わせはどう？早めに返事ちょうだいね！じゃあね、カミーユ
+ko|안녕, 이네스! 메시지 고마워. 어젯밤에 네 파티에 못 가서 정말 미안해. 차에 문제가 생겨서 길에서 두 시간이나 꼼짝 못 했어. 그래도 괜찮아, 지금은 다 괜찮아! 목요일에 시간 있어? 같이 점심 먹자. 내 사무실 옆에 괜찮은 이탈리아 식당을 알아. 12시 반에 우체국 앞에서 만날까? 빨리 답장해 줘! 그럼 이만, 카미유가
+q|Pourquoi Camille n'est-elle pas venue à la fête ?|Elle a eu un problème avec sa voiture.|Elle a été malade.|Elle a travaillé tard.|Elle a oublié la fête.
+q|Combien de temps est-elle restée sur la route ?|Deux heures.|Une heure.|Toute la nuit.|Dix minutes.
+q|Qu'est-ce que Camille propose ?|De déjeuner ensemble jeudi.|D'aller au cinéma jeudi.|De dîner chez Inès.|De faire une fête samedi.
+q|Où vont-elles se retrouver ?|Devant la poste.|Devant le restaurant.|Au bureau de Camille.|À la gare.
+
+=== reading.1
+title|Au marché|At the market|在市场|市場で|시장에서
+fr|Le samedi matin, le marché de la place de la Mairie est très animé. Au premier stand, il y a des fruits et des légumes : les tomates coûtent trois euros le kilo et les fraises quatre euros la barquette. Plus loin, un fromager vend du comté, du brie et du chèvre. Monsieur Petit achète toujours un poulet et des œufs chez le même producteur. Ensuite, il prend un café au bar d'en face. À midi, il rentre chez lui avec deux sacs pleins et il prépare une grande salade pour toute la famille.
+en|On Saturday mornings the market on the town hall square is very lively. At the first stall there are fruit and vegetables: tomatoes cost three euros a kilo and strawberries four euros a punnet. Further on, a cheesemonger sells comté, brie and goat's cheese. Mr Petit always buys a chicken and some eggs from the same farmer. Then he has a coffee at the bar opposite. At noon he goes home with two full bags and makes a big salad for the whole family.
+zh-Hans|每到星期六上午，市政厅广场上的集市都很热闹。第一个摊位卖水果和蔬菜：西红柿三欧元一公斤，草莓四欧元一盒。再往前走，有个奶酪商在卖孔泰奶酪、布里奶酪和山羊奶酪。佩蒂先生总是在同一个农户那里买一只鸡和一些鸡蛋。然后，他去对面的咖啡馆喝杯咖啡。中午，他提着满满两袋东西回家，给全家人做一大份沙拉。
+ja|土曜日の朝、市役所前の広場の市場はとてもにぎやかです。最初の屋台には果物と野菜が並び、トマトは1キロ3ユーロ、いちごは1パック4ユーロです。その先では、チーズ屋さんがコンテ、ブリー、シェーヴル（ヤギのチーズ）を売っています。プティさんはいつも同じ農家から鶏一羽と卵を買います。それから向かいのカフェでコーヒーを飲みます。お昼には、いっぱいになった袋を二つ持って家に帰り、家族みんなのために大きなサラダを作ります。
+ko|토요일 아침이면 시청 광장의 시장은 아주 활기차요. 첫 번째 가판대에는 과일과 채소가 있는데, 토마토는 1킬로에 3유로, 딸기는 한 팩에 4유로예요. 조금 더 가면 치즈 가게 주인이 콩테, 브리, 염소 치즈를 팔아요. 프티 씨는 늘 같은 농부에게서 닭 한 마리와 달걀을 사요. 그다음에 맞은편 카페에서 커피를 마셔요. 정오에는 가득 찬 장바구니 두 개를 들고 집에 돌아가서 온 가족을 위해 큰 샐러드를 만들어요.
+q|Combien coûtent les tomates ?|Trois euros le kilo.|Quatre euros le kilo.|Deux euros le kilo.|Trois euros la barquette.
+q|Qu'est-ce que le fromager vend ?|Du comté, du brie et du chèvre.|Des fruits et des légumes.|Des poulets et des œufs.|Du pain et des croissants.
+q|Que fait Monsieur Petit après ses achats ?|Il prend un café.|Il va à la boulangerie.|Il rentre en voiture.|Il achète du fromage.
+q|Qu'est-ce que Monsieur Petit prépare à midi ?|Une grande salade.|Un poulet rôti.|Une soupe de légumes.|Une omelette.

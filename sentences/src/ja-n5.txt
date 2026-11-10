@@ -1,0 +1,584 @@
+# Japanese, JLPT N5, written for this repo. There are no official JLPT word or grammar lists since 2010; this
+# course covers the words and patterns commonly taught at N5, chosen and written here (no published list copied).
+# Standard Japanese; polite です/ます unless an exchange is clearly between friends (then casual throughout it).
+# Japanese column: word tiles separated by single spaces (the app removes them), a reading after every kanji word
+# as 漢字{かんじ}, okurigana outside the braces, and one [key phrase] on tile boundaries.
+# Word and grammar lines: part|Japanese|English|French|Chinese (Simplified)|Korean
+# Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
+@cols ja en fr zh-Hans ko
+@taught ja
+@title words.1|People and family|Les gens et la famille|人和家庭|사람과 가족
+@title words.2|Food and drink|Nourriture et boissons|饮食|음식과 음료
+@title words.3|Home, things and where they are|La maison, les objets et où ils sont|家、物品和方位|집, 물건, 위치
+@title words.4|Places and transport|Lieux et transports|地点和交通|장소와 교통
+@title words.5|Numbers, counters, days and time|Nombres, classificateurs, jours et heures|数字、量词、星期和时间|숫자, 조수사, 요일, 시간
+@title words.6|Weather, nature and colours|Météo, nature et couleurs|天气、自然和颜色|날씨, 자연, 색깔
+@title words.7|Everyday verbs|Verbes courants|常用动词|자주 쓰는 동사
+@title words.8|い and な adjectives|Adjectifs en い et en な|い形容词和な形容词|い형용사와 な형용사
+@title grammar.1|Particles, です and ます|Particules, です et ます|助词、です和ます|조사, です와 ます
+@title grammar.2|The て-form, wishes, plans and linking|Forme en て, envies, projets et liaisons|て形、愿望、计划和连接|て형, 희망, 계획, 문장 잇기
+@title talk.1|Greetings, shops, cafés and getting around|Salutations, magasins, cafés et déplacements|问候、购物、餐馆和出行|인사, 가게, 식당, 길 찾기
+@title talk.2|Hotel, doctor, phone, plans and work|Hôtel, médecin, téléphone, sorties et travail|酒店、看病、电话、邀约和工作|호텔, 병원, 전화, 약속, 직장
+# @goal part|example in Japanese|why en|why fr|why zh-Hans|why ko|can en|can fr|can zh-Hans|can ko
+@goal words.1|わたしの家族は四人です。|Family words come up in every first conversation, and Japanese has a twist: your own mother is はは, someone else's is おかあさん. “{ex}”|Les mots de la famille reviennent dans chaque première conversation, avec une particularité : sa propre mère se dit はは, celle de quelqu'un d'autre おかあさん. « {ex} »|家人的说法在每次初次交谈中都会出现，而且日语有个特点：说自己的母亲用はは，说别人的母亲用おかあさん。“{ex}”|가족을 나타내는 말은 첫 대화에 꼭 나옵니다. 일본어에는 특징이 있어서, 자기 어머니는 はは, 남의 어머니는 おかあさん이라고 합니다. “{ex}”|Recognise and type about 50 words for people, family members and jobs, and choose between the words for your own family and someone else's.|Reconnaître et taper une cinquantaine de mots pour les gens, la famille et les métiers, et choisir entre les mots pour sa propre famille et ceux pour la famille des autres.|认识并能打出约50个关于人、家人和职业的词，并能区分称呼自己家人和别人家人的说法。|사람, 가족, 직업을 나타내는 약 50개의 단어를 알아보고 입력할 수 있으며, 자기 가족과 남의 가족을 가리키는 말을 구별해 고를 수 있습니다.
+@goal words.2|このラーメンはおいしいです。|Food is where Japanese is easiest to practise: menus, konbini shelves and every meal. “{ex}”|C'est à table que le japonais se pratique le plus facilement : menus, rayons des konbini et chaque repas. « {ex} »|吃饭是练习日语最容易的场合：菜单、便利店货架和每一顿饭。“{ex}”|음식은 일본어를 연습하기 가장 쉬운 분야입니다. 메뉴, 편의점 진열대, 매일의 식사. “{ex}”|Recognise and type about 50 words for food, drinks, tableware and tastes, and understand them on a menu.|Reconnaître et taper une cinquantaine de mots pour les plats, les boissons, la vaisselle et les goûts, et les comprendre sur une carte.|认识并能打出约50个关于食物、饮料、餐具和味道的词，并能在菜单上看懂。|음식, 음료, 식기, 맛을 나타내는 약 50개의 단어를 알아보고 입력할 수 있으며, 메뉴에서 이해할 수 있습니다.
+@goal words.3|かばんはいすの上にあります。|The things around you, and the words for where they are, are what you point at all day. “{ex}”|Les objets autour de vous, et les mots pour dire où ils sont, c'est ce que vous montrez du doigt toute la journée. « {ex} »|身边的东西以及表示位置的词，是你每天都会指着说的。“{ex}”|주변의 물건과 그것이 어디에 있는지를 나타내는 말은 하루 종일 씁니다. “{ex}”|Recognise and type about 50 words for rooms, everyday objects and clothes, plus これ, それ, あれ, どれ and positions such as on, under and next to.|Reconnaître et taper une cinquantaine de mots pour les pièces, les objets du quotidien et les vêtements, ainsi que これ, それ, あれ, どれ et des positions comme sur, sous et à côté.|认识并能打出约50个关于房间、日用品和衣服的词，以及これ、それ、あれ、どれ和上、下、旁边等方位词。|방, 생활용품, 옷을 나타내는 약 50개의 단어와 これ, それ, あれ, どれ, 그리고 위·아래·옆 같은 위치 말을 알아보고 입력할 수 있습니다.
+@goal words.4|駅はどこですか。|Getting around is the first real test of any trip: the station, the konbini, the exit. “{ex}”|Se déplacer, c'est la première vraie épreuve de tout voyage : la gare, le konbini, la sortie. « {ex} »|出行是每次旅行的第一个考验：车站、便利店、出口。“{ex}”|이동은 여행의 첫 번째 시험입니다. 역, 편의점, 출구. “{ex}”|Recognise and type about 50 words for places in town, transport, directions and ここ, そこ, あそこ, どこ, and understand them on signs and maps.|Reconnaître et taper une cinquantaine de mots pour les lieux en ville, les transports, les directions et ここ, そこ, あそこ, どこ, et les comprendre sur les panneaux et les plans.|认识并能打出约50个关于城市地点、交通、方向和ここ、そこ、あそこ、どこ的词，并能在指示牌和地图上看懂。|시내의 장소, 교통, 방향, 그리고 ここ, そこ, あそこ, どこ를 나타내는 약 50개의 단어를 알아보고 입력할 수 있으며, 표지판과 지도에서 이해할 수 있습니다.
+@goal words.5|りんごを三つください。|Japanese counts in two ways, and the word for “three” changes with what you count: three apples, three people and three bottles all sound different. “{ex}”|Le japonais compte de deux façons, et « trois » change selon ce que l'on compte : trois pommes, trois personnes et trois bouteilles ne se disent pas pareil. « {ex} »|日语有两套数法，而且“三”的说法随所数的东西而变：三个苹果、三个人、三瓶的读音都不一样。“{ex}”|일본어는 두 가지 방법으로 수를 세며, 무엇을 세느냐에 따라 ‘셋’의 소리가 달라집니다. 사과 세 개, 세 명, 세 병이 모두 다르게 들립니다. “{ex}”|Recognise and type both sets of numbers from one to ten, hundreds to ten thousands, common counters with their sound changes, the days of the week and time words.|Reconnaître et taper les deux séries de nombres de un à dix, les centaines jusqu'aux dizaines de milliers, les classificateurs courants avec leurs changements de son, les jours de la semaine et les mots du temps.|认识并能打出两套一到十的数字、百到万、常用量词及其音变、星期和时间词。|두 가지 방식의 1부터 10까지의 숫자, 백부터 만까지, 소리가 바뀌는 자주 쓰는 조수사, 요일과 시간을 나타내는 말을 알아보고 입력할 수 있습니다.
+@goal words.6|今日はいい天気ですね。|In Japan the weather is the easiest way to start a conversation, and the seasons shape food, festivals and greetings. “{ex}”|Au Japon, la météo est le moyen le plus simple d'engager la conversation, et les saisons rythment la cuisine, les fêtes et les salutations. « {ex} »|在日本，天气是最容易开启的话题，四季也影响着饮食、节日和问候。“{ex}”|일본에서 날씨는 대화를 시작하는 가장 쉬운 방법이고, 계절은 음식, 축제, 인사에까지 영향을 줍니다. “{ex}”|Recognise and type about 50 words for weather, seasons, nature, animals and colours, and choose between 暑い for weather and 熱い for things.|Reconnaître et taper une cinquantaine de mots pour la météo, les saisons, la nature, les animaux et les couleurs, et choisir entre 暑い pour le temps et 熱い pour les objets.|认识并能打出约50个关于天气、季节、自然、动物和颜色的词，并能区分用于天气的暑い和用于物体的熱い。|날씨, 계절, 자연, 동물, 색깔을 나타내는 약 50개의 단어를 알아보고 입력할 수 있으며, 날씨의 暑い와 물건의 熱い를 구별해 고를 수 있습니다.
+@goal words.7|毎朝コーヒーを飲みます。|The verb comes at the end of every Japanese sentence, so these 50 carry most of what you will say. “{ex}” Learn them in the dictionary form: every other form is built from it.|Le verbe termine chaque phrase japonaise : ces 50 verbes portent l'essentiel de ce que vous direz. « {ex} » Apprenez-les à la forme du dictionnaire : toutes les autres formes en sont tirées.|日语句子总是以动词结尾，这50个动词承载了你要说的大部分内容。“{ex}” 先学辞书形，其他所有形式都从它变来。|일본어 문장은 언제나 동사로 끝나므로, 이 50개가 하고 싶은 말의 대부분을 담당합니다. “{ex}” 사전형으로 익히세요. 다른 모든 활용형이 여기서 만들어집니다.|Recognise and type about 50 common verbs in their dictionary form, and recognise which group each belongs to, ready for the ます and て forms.|Reconnaître et taper une cinquantaine de verbes courants à la forme du dictionnaire, et reconnaître le groupe de chacun, prêt pour les formes en ます et en て.|认识并能打出约50个常用动词的辞书形，并能认出每个动词属于哪一类，为ます形和て形做准备。|자주 쓰는 동사 약 50개를 사전형으로 알아보고 입력할 수 있으며, 각 동사가 어느 그룹인지 알아보아 ます형과 て형을 준비할 수 있습니다.
+@goal words.8|この町は静かできれいです。|Japanese has two kinds of adjectives, and each one changes in its own way: い adjectives end in い, な adjectives take な before a noun. “{ex}”|Le japonais a deux sortes d'adjectifs, et chacune se conjugue à sa manière : les adjectifs en い finissent par い, les adjectifs en な prennent な devant un nom. « {ex} »|日语有两种形容词，各有各的变化方式：い形容词以い结尾，な形容词在名词前加な。“{ex}”|일본어에는 두 종류의 형용사가 있고, 각각 다르게 활용합니다. い형용사는 い로 끝나고, な형용사는 명사 앞에 な를 붙입니다. “{ex}”|Recognise and type about 50 common adjectives and recognise whether each is an い or a な adjective.|Reconnaître et taper une cinquantaine d'adjectifs courants et reconnaître si chacun est un adjectif en い ou en な.|认识并能打出约50个常用形容词，并能认出每个是い形容词还是な形容词。|자주 쓰는 형용사 약 50개를 알아보고 입력할 수 있으며, 각각이 い형용사인지 な형용사인지 알아볼 수 있습니다.
+@goal grammar.1|わたしは学生です。|Japanese grammar lives in small particles after words and in the end of the verb: a particle shows who does what, and the ending shows tense and politeness. “{ex}” These 40 sentences give you the core of every simple sentence.|La grammaire japonaise tient dans de petites particules après les mots et dans la fin du verbe : la particule montre qui fait quoi, la terminaison montre le temps et la politesse. « {ex} » Ces 40 phrases donnent le cœur de toute phrase simple.|日语语法靠词后面的小助词和动词的词尾：助词说明谁做什么，词尾表示时态和礼貌程度。“{ex}” 这40个句子就是所有简单句的核心。|일본어 문법은 단어 뒤의 작은 조사와 동사의 어미에 있습니다. 조사는 누가 무엇을 하는지, 어미는 시제와 공손함을 나타냅니다. “{ex}” 이 40문장이 모든 간단한 문장의 뼈대가 됩니다.|Recognise and choose the right particle (は, が, を, に, へ, で, の, も, と, から, まで), understand です, ます and their negative and past forms, and type the present and past of い and な adjectives, あります, います and numbers with counters.|Reconnaître et choisir la bonne particule (は, が, を, に, へ, で, の, も, と, から, まで), comprendre です, ます et leurs formes négatives et passées, et taper le présent et le passé des adjectifs en い et en な, あります, います et les nombres avec classificateurs.|能选对助词（は、が、を、に、へ、で、の、も、と、から、まで），看懂です、ます及其否定和过去形式，并能打出い形容词和な形容词的现在和过去形式、あります、います以及数字加量词。|조사(は, が, を, に, へ, で, の, も, と, から, まで)를 알아보고 바르게 고를 수 있으며, です, ます와 그 부정형·과거형을 이해하고, い형용사와 な형용사의 현재형과 과거형, あります, います, 숫자와 조수사를 입력할 수 있습니다.
+@goal grammar.2|頭が痛いから、今日は休みます。|With the て-form, a few wishes and plans, and words that join two ideas, short sentences turn into requests, invitations and small stories. “{ex}”|Avec la forme en て, quelques envies et projets, et des mots qui relient deux idées, les phrases courtes deviennent des demandes, des invitations et de petites histoires. « {ex} »|有了て形、愿望和计划，以及连接两个意思的词，短句就能变成请求、邀请和小故事。“{ex}”|て형, 희망과 계획, 두 생각을 잇는 말이 있으면 짧은 문장이 부탁, 권유, 작은 이야기가 됩니다. “{ex}”|Recognise and type the て-form with ください, います and もいいです, ～ないでください, ～たいです, ～ましょう and ～ませんか, ～たことがあります, から and が, とき, 前に and 後で, より and いちばん, つもり and でしょう.|Reconnaître et taper la forme en て avec ください, います et もいいです, ～ないでください, ～たいです, ～ましょう et ～ませんか, ～たことがあります, から et が, とき, 前に et 後で, より et いちばん, つもり et でしょう.|认识并能打出て形加ください、います、もいいです，以及～ないでください、～たいです、～ましょう和～ませんか、～たことがあります、から和が、とき、前に和後で、より和いちばん、つもり和でしょう。|て형 + ください, います, もいいです와 ～ないでください, ～たいです, ～ましょう, ～ませんか, ～たことがあります, から와 が, とき, 前に와 後で, より와 いちばん, つもり와 でしょう를 알아보고 입력할 수 있습니다.
+@goal talk.1|コーヒーを二つお願いします。|Your first days in Japan are mostly short exchanges: hello, a coffee, a price, the right train. “{ex}”|Vos premiers jours au Japon, ce sont surtout de courts échanges : bonjour, un café, un prix, le bon train. « {ex} »|在日本的头几天，大多是简短的对话：打招呼、点咖啡、问价格、找对电车。“{ex}”|일본에서의 처음 며칠은 대부분 짧은 대화입니다. 인사, 커피 한 잔, 가격, 맞는 전철. “{ex}”|Understand and choose the right reply when people greet you, introduce themselves, serve you in a shop, konbini or café, give you directions, tell you the time or talk about the weather.|Comprendre et choisir la bonne réponse quand on vous salue, se présente, vous sert dans un magasin, un konbini ou un café, vous indique le chemin, vous donne l'heure ou parle de la météo.|在别人打招呼、自我介绍、在商店、便利店或咖啡馆接待你、给你指路、告诉你时间或谈天气时，能听懂并选出合适的回答。|인사, 자기소개, 가게·편의점·카페에서의 응대, 길 안내, 시간, 날씨 이야기를 할 때 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
+@goal talk.2|すみません、明日はちょっと…。|Beyond shopping, everyday life means checking in, seeing a doctor, answering the phone, accepting or politely declining an invitation, and talking at work or school. “{ex}”|Au-delà des courses, la vie quotidienne, c'est s'enregistrer à l'hôtel, voir un médecin, répondre au téléphone, accepter ou décliner poliment une invitation, et parler au travail ou à l'école. « {ex} »|除了购物，日常生活还包括入住酒店、看病、接电话、接受或委婉拒绝邀请，以及在公司或学校交谈。“{ex}”|쇼핑 말고도 일상에는 호텔 체크인, 병원 진료, 전화 받기, 초대를 받아들이거나 정중하게 거절하기, 직장이나 학교에서의 대화가 있습니다. “{ex}”|Understand and choose the right reply at a hotel, at the doctor's or pharmacy, on the phone, when making or declining plans, talking about hobbies, and at work or school.|Comprendre et choisir la bonne réponse à l'hôtel, chez le médecin ou à la pharmacie, au téléphone, pour accepter ou refuser une sortie, parler de ses loisirs, et au travail ou à l'école.|在酒店、医院或药店、电话里、约定或推掉邀请、谈论爱好以及在公司或学校时，能听懂并选出合适的回答。|호텔, 병원이나 약국, 전화, 약속을 정하거나 거절할 때, 취미를 이야기할 때, 직장이나 학교에서 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
+words.1|[人{ひと}]|person|personne|人|사람
+words.1|[男{おとこ}の人{ひと}]|man|homme|男人|남자
+words.1|[女{おんな}の人{ひと}]|woman|femme|女人|여자
+words.1|[男{おとこ}の子{こ}]|boy|garçon|男孩|남자아이
+words.1|[女{おんな}の子{こ}]|girl|fille (enfant)|女孩|여자아이
+words.1|[子{こ}ども]|child|enfant|孩子|아이
+words.1|[赤{あか}ちゃん]|baby|bébé|婴儿|아기
+words.1|[大人{おとな}]|adult|adulte|成年人|어른
+words.1|[友{とも}だち]|friend|ami|朋友|친구
+words.1|[家族{かぞく}]|family|famille|家人|가족
+words.1|[両親{りょうしん}]|parents|parents|父母|부모
+words.1|[父{ちち}]|(my) father|(mon) père|（我的）父亲|(우리) 아버지
+words.1|[母{はは}]|(my) mother|(ma) mère|（我的）母亲|(우리) 어머니
+words.1|[お父{とう}さん]|father (someone else's); Dad|père (de quelqu'un) ; papa|（别人的）父亲；爸爸|(남의) 아버지; 아빠
+words.1|[お母{かあ}さん]|mother (someone else's); Mum|mère (de quelqu'un) ; maman|（别人的）母亲；妈妈|(남의) 어머니; 엄마
+words.1|[兄{あに}]|(my) older brother|(mon) grand frère|（我的）哥哥|(우리) 형·오빠
+words.1|[姉{あね}]|(my) older sister|(ma) grande sœur|（我的）姐姐|(우리) 누나·언니
+words.1|[弟{おとうと}]|younger brother|petit frère|弟弟|남동생
+words.1|[妹{いもうと}]|younger sister|petite sœur|妹妹|여동생
+words.1|[お兄{にい}さん]|older brother (someone else's)|grand frère (de quelqu'un)|（别人的）哥哥|(남의) 형·오빠
+words.1|[お姉{ねえ}さん]|older sister (someone else's)|grande sœur (de quelqu'un)|（别人的）姐姐|(남의) 누나·언니
+words.1|[兄弟{きょうだい}]|brothers and sisters|frères et sœurs|兄弟姐妹|형제자매
+words.1|[おじいさん]|grandfather; old man|grand-père ; vieil homme|爷爷；老爷爷|할아버지
+words.1|[おばあさん]|grandmother; old woman|grand-mère ; vieille dame|奶奶；老奶奶|할머니
+words.1|[おじさん]|uncle; middle-aged man|oncle ; monsieur|叔叔；大叔|삼촌; 아저씨
+words.1|[おばさん]|aunt; middle-aged woman|tante ; madame|阿姨；大妈|이모·고모; 아주머니
+words.1|[夫{おっと}]|(my) husband|(mon) mari|（我的）丈夫|(내) 남편
+words.1|[妻{つま}]|(my) wife|(ma) femme|（我的）妻子|(내) 아내
+words.1|[わたし]|I, me|je, moi|我|나, 저
+words.1|[あなた]|you|vous, tu|你|당신
+words.1|[彼{かれ}]|he; boyfriend|il ; petit ami|他；男朋友|그; 남자 친구
+words.1|[彼女{かのじょ}]|she; girlfriend|elle ; petite amie|她；女朋友|그녀; 여자 친구
+words.1|[みんな]|everyone|tout le monde|大家|모두
+words.1|[だれ]|who|qui|谁|누구
+words.1|[先生{せんせい}]|teacher|professeur|老师|선생님
+words.1|[学生{がくせい}]|student|étudiant|学生|학생
+words.1|[生徒{せいと}]|pupil (at school)|élève|（中小学）学生|(초·중·고) 학생
+words.1|[留学生{りゅうがくせい}]|international student|étudiant étranger|留学生|유학생
+words.1|[会社員{かいしゃいん}]|office worker|employé de bureau|公司职员|회사원
+words.1|[医者{いしゃ}]|doctor|médecin|医生|의사
+words.1|[店員{てんいん}]|shop assistant|vendeur, vendeuse|店员|점원
+words.1|[おまわりさん]|police officer|agent de police|警察|경찰관
+words.1|[お客{きゃく}さん]|customer, guest|client, invité|客人；顾客|손님
+words.1|[外国人{がいこくじん}]|foreigner|étranger|外国人|외국인
+words.1|[日本人{にほんじん}]|Japanese person|Japonais (personne)|日本人|일본 사람
+words.1|[名前{なまえ}]|name|nom|名字|이름
+words.1|[仕事{しごと}]|work, job|travail|工作|일, 직업
+words.1|[一人{ひとり}]|one person; alone|une personne ; seul|一个人|한 명; 혼자
+words.1|[二人{ふたり}]|two people|deux personnes|两个人|두 명
+words.1|[二十歳{はたち}]|twenty (years old)|vingt ans|二十岁|스무 살
+words.2|[食{た}べ物{もの}]|food|nourriture|食物|음식
+words.2|[飲{の}み物{もの}]|drink|boisson|饮料|음료
+words.2|[ご飯{はん}]|cooked rice; meal|riz cuit ; repas|米饭；饭|밥; 식사
+words.2|[朝{あさ}ご飯{はん}]|breakfast|petit-déjeuner|早饭|아침밥
+words.2|[昼{ひる}ご飯{はん}]|lunch|déjeuner|午饭|점심밥
+words.2|[晩{ばん}ご飯{はん}]|dinner|dîner|晚饭|저녁밥
+words.2|[料理{りょうり}]|cooking; dish|cuisine ; plat|菜；做菜|요리
+words.2|[パン]|bread|pain|面包|빵
+words.2|[肉{にく}]|meat|viande|肉|고기
+words.2|[牛肉{ぎゅうにく}]|beef|bœuf|牛肉|소고기
+words.2|[豚肉{ぶたにく}]|pork|porc|猪肉|돼지고기
+words.2|[鶏肉{とりにく}]|chicken (meat)|poulet (viande)|鸡肉|닭고기
+words.2|[魚{さかな}]|fish|poisson|鱼|생선
+words.2|[卵{たまご}]|egg|œuf|鸡蛋|달걀
+words.2|[野菜{やさい}]|vegetables|légumes|蔬菜|채소
+words.2|[果物{くだもの}]|fruit|fruits|水果|과일
+words.2|[りんご]|apple|pomme|苹果|사과
+words.2|[みかん]|mandarin orange|mandarine|橘子|귤
+words.2|[バナナ]|banana|banane|香蕉|바나나
+words.2|[水{みず}]|water|eau|水|물
+words.2|[お湯{ゆ}]|hot water|eau chaude|热水|뜨거운 물
+words.2|[お茶{ちゃ}]|tea (green tea)|thé (vert)|茶（绿茶）|차 (녹차)
+words.2|[紅茶{こうちゃ}]|black tea|thé noir|红茶|홍차
+words.2|[コーヒー]|coffee|café|咖啡|커피
+words.2|[牛乳{ぎゅうにゅう}]|milk|lait|牛奶|우유
+words.2|[ジュース]|juice|jus|果汁|주스
+words.2|[お酒{さけ}]|alcohol; sake|alcool ; saké|酒；日本酒|술
+words.2|[ビール]|beer|bière|啤酒|맥주
+words.2|[すし]|sushi|sushis|寿司|초밥
+words.2|[ラーメン]|ramen|ramen|拉面|라멘
+words.2|[カレー]|curry|curry|咖喱|카레
+words.2|[おにぎり]|rice ball|boulette de riz|饭团|주먹밥
+words.2|[お弁当{べんとう}]|boxed lunch|bento (repas en boîte)|便当|도시락
+words.2|[みそ汁{しる}]|miso soup|soupe miso|味噌汤|된장국
+words.2|[お菓子{かし}]|sweets, snacks|friandises, gâteaux secs|点心；零食|과자
+words.2|[ケーキ]|cake|gâteau|蛋糕|케이크
+words.2|[塩{しお}]|salt|sel|盐|소금
+words.2|[砂糖{さとう}]|sugar|sucre|糖|설탕
+words.2|[しょうゆ]|soy sauce|sauce soja|酱油|간장
+words.2|[はし]|chopsticks|baguettes|筷子|젓가락
+words.2|[スプーン]|spoon|cuillère|勺子|숟가락
+words.2|[フォーク]|fork|fourchette|叉子|포크
+words.2|[ナイフ]|knife|couteau|刀|나이프
+words.2|[皿{さら}]|plate|assiette|盘子|접시
+words.2|[コップ]|glass, cup|verre|杯子|컵
+words.2|[茶碗{ちゃわん}]|rice bowl|bol à riz|饭碗|밥공기
+words.2|[メニュー]|menu|carte, menu|菜单|메뉴
+words.2|[おいしい]|delicious|délicieux|好吃|맛있다
+words.2|[まずい]|tasting bad|mauvais (au goût)|难吃|맛없다
+words.2|[甘{あま}い]|sweet|sucré|甜|달다
+words.2|[辛{から}い]|spicy, hot|épicé, piquant|辣|맵다
+words.3|[家{いえ}]|house|maison|房子|집
+words.3|[うち]|home, my place|chez moi|家；我家|우리 집
+words.3|[部屋{へや}]|room|pièce, chambre|房间|방
+words.3|[台所{だいどころ}]|kitchen|cuisine (pièce)|厨房|부엌
+words.3|[お風呂{ふろ}]|bath|bain|浴缸；洗澡|욕조; 목욕
+words.3|[トイレ]|toilet|toilettes|厕所|화장실
+words.3|[窓{まど}]|window|fenêtre|窗户|창문
+words.3|[ドア]|door|porte|门|문
+words.3|[机{つくえ}]|desk|bureau (meuble)|书桌|책상
+words.3|[いす]|chair|chaise|椅子|의자
+words.3|[テーブル]|table|table|桌子|테이블, 식탁
+words.3|[ベッド]|bed|lit|床|침대
+words.3|[電気{でんき}]|light; electricity|lumière ; électricité|电灯；电|불; 전기
+words.3|[テレビ]|television|télévision|电视|텔레비전
+words.3|[冷蔵庫{れいぞうこ}]|fridge|réfrigérateur|冰箱|냉장고
+words.3|[時計{とけい}]|clock, watch|horloge, montre|钟；手表|시계
+words.3|[電話{でんわ}]|telephone|téléphone|电话|전화
+words.3|[スマホ]|smartphone|smartphone|智能手机|스마트폰
+words.3|[パソコン]|computer|ordinateur|电脑|컴퓨터
+words.3|[本{ほん}]|book|livre|书|책
+words.3|[雑誌{ざっし}]|magazine|magazine|杂志|잡지
+words.3|[新聞{しんぶん}]|newspaper|journal|报纸|신문
+words.3|[辞書{じしょ}]|dictionary|dictionnaire|词典|사전
+words.3|[ノート]|notebook|cahier|笔记本|공책
+words.3|[鉛筆{えんぴつ}]|pencil|crayon|铅笔|연필
+words.3|[ペン]|pen|stylo|笔|펜
+words.3|[紙{かみ}]|paper|papier|纸|종이
+words.3|[かばん]|bag|sac|包|가방
+words.3|[傘{かさ}]|umbrella|parapluie|伞|우산
+words.3|[かぎ]|key|clé|钥匙|열쇠
+words.3|[財布{さいふ}]|wallet|portefeuille|钱包|지갑
+words.3|[服{ふく}]|clothes|vêtements|衣服|옷
+words.3|[シャツ]|shirt|chemise|衬衫|셔츠
+words.3|[ズボン]|trousers|pantalon|裤子|바지
+words.3|[スカート]|skirt|jupe|裙子|치마
+words.3|[靴{くつ}]|shoes|chaussures|鞋|신발
+words.3|[靴下{くつした}]|socks|chaussettes|袜子|양말
+words.3|[帽子{ぼうし}]|hat|chapeau|帽子|모자
+words.3|[めがね]|glasses|lunettes|眼镜|안경
+words.3|[上{うえ}]|on, above|sur, au-dessus|上面|위
+words.3|[下{した}]|under, below|sous, en dessous|下面|아래, 밑
+words.3|[中{なか}]|inside|dedans|里面|안
+words.3|[外{そと}]|outside|dehors|外面|밖
+words.3|[前{まえ}]|in front|devant|前面|앞
+words.3|[後{うし}ろ]|behind|derrière|后面|뒤
+words.3|[横{よこ}]|beside, at the side|sur le côté|旁边；侧面|옆, 가로
+words.3|[隣{となり}]|next door, right next to|voisin, juste à côté|隔壁；紧挨着|이웃, 바로 옆
+words.3|[これ]|this (one)|ceci|这个|이것
+words.3|[それ]|that (one, near you)|cela (près de vous)|那个（离你近）|그것
+words.3|[あれ]|that (one, over there)|cela (là-bas)|那个（远处）|저것
+words.3|[どれ]|which (one)|lequel|哪个|어느 것
+words.4|[駅{えき}]|station|gare, station|车站|역
+words.4|[電車{でんしゃ}]|train|train|电车|전철
+words.4|[地下鉄{ちかてつ}]|underground, subway|métro|地铁|지하철
+words.4|[新幹線{しんかんせん}]|bullet train|shinkansen (train à grande vitesse)|新干线|신칸센
+words.4|[バス]|bus|bus|公交车|버스
+words.4|[タクシー]|taxi|taxi|出租车|택시
+words.4|[車{くるま}]|car|voiture|汽车|자동차
+words.4|[自転車{じてんしゃ}]|bicycle|vélo|自行车|자전거
+words.4|[飛行機{ひこうき}]|plane|avion|飞机|비행기
+words.4|[空港{くうこう}]|airport|aéroport|机场|공항
+words.4|[切符{きっぷ}]|ticket|billet|车票|표
+words.4|[道{みち}]|road, way|rue, chemin|路|길
+words.4|[町{まち}]|town|ville|城镇|동네, 시내
+words.4|[国{くに}]|country|pays|国家|나라
+words.4|[学校{がっこう}]|school|école|学校|학교
+words.4|[大学{だいがく}]|university|université|大学|대학교
+words.4|[教室{きょうしつ}]|classroom|salle de classe|教室|교실
+words.4|[会社{かいしゃ}]|company, office|entreprise, bureau|公司|회사
+words.4|[病院{びょういん}]|hospital|hôpital|医院|병원
+words.4|[銀行{ぎんこう}]|bank|banque|银行|은행
+words.4|[郵便局{ゆうびんきょく}]|post office|bureau de poste|邮局|우체국
+words.4|[図書館{としょかん}]|library|bibliothèque|图书馆|도서관
+words.4|[店{みせ}]|shop|magasin|商店|가게
+words.4|[喫茶店{きっさてん}]|coffee shop|salon de thé, café|咖啡馆|찻집
+words.4|[レストラン]|restaurant|restaurant|餐厅|레스토랑
+words.4|[食堂{しょくどう}]|canteen|cantine|食堂|식당
+words.4|[スーパー]|supermarket|supermarché|超市|슈퍼마켓
+words.4|[コンビニ]|convenience store|supérette (konbini)|便利店|편의점
+words.4|[デパート]|department store|grand magasin|百货商店|백화점
+words.4|[本屋{ほんや}]|bookshop|librairie|书店|서점
+words.4|[公園{こうえん}]|park|parc|公园|공원
+words.4|[映画館{えいがかん}]|cinema|cinéma|电影院|영화관
+words.4|[ホテル]|hotel|hôtel|酒店|호텔
+words.4|[交番{こうばん}]|police box|poste de police de quartier|派出所|파출소
+words.4|[お寺{てら}]|temple|temple (bouddhiste)|寺庙|절
+words.4|[入口{いりぐち}]|entrance|entrée|入口|입구
+words.4|[出口{でぐち}]|exit|sortie|出口|출구
+words.4|[右{みぎ}]|right|droite|右边|오른쪽
+words.4|[左{ひだり}]|left|gauche|左边|왼쪽
+words.4|[東{ひがし}]|east|est|东|동쪽
+words.4|[西{にし}]|west|ouest|西|서쪽
+words.4|[南{みなみ}]|south|sud|南|남쪽
+words.4|[北{きた}]|north|nord|北|북쪽
+words.4|[角{かど}]|corner|coin (de rue)|拐角|모퉁이
+words.4|[信号{しんごう}]|traffic lights|feu (de circulation)|红绿灯|신호등
+words.4|[橋{はし}]|bridge|pont|桥|다리
+words.4|[建物{たてもの}]|building|bâtiment|建筑物|건물
+words.4|[ここ]|here|ici|这里|여기
+words.4|[そこ]|there (near you)|là (près de vous)|那里（离你近）|거기
+words.4|[あそこ]|over there|là-bas|那边（远处）|저기
+words.4|[どこ]|where|où|哪里|어디
+words.4|[近{ちか}く]|nearby, the area near|les environs|附近|근처
+words.5|[一{いち}]|one|un|一|일 (1)
+words.5|[二{に}]|two|deux|二|이 (2)
+words.5|[三{さん}]|three|trois|三|삼 (3)
+words.5|[四{よん}]|four (also し)|quatre (aussi し)|四（也读し）|사 (4, し로도 읽음)
+words.5|[五{ご}]|five|cinq|五|오 (5)
+words.5|[六{ろく}]|six|six|六|육 (6)
+words.5|[七{なな}]|seven (also しち)|sept (aussi しち)|七（也读しち）|칠 (7, しち로도 읽음)
+words.5|[八{はち}]|eight|huit|八|팔 (8)
+words.5|[九{きゅう}]|nine (also く)|neuf (aussi く)|九（也读く）|구 (9, く로도 읽음)
+words.5|[十{じゅう}]|ten|dix|十|십 (10)
+words.5|[百{ひゃく}]|hundred|cent|百|백
+words.5|[千{せん}]|thousand|mille|千|천
+words.5|[万{まん}]|ten thousand|dix mille|万|만
+words.5|[一{ひと}つ]|one (thing)|un (objet)|一个|한 개
+words.5|[二{ふた}つ]|two (things)|deux (objets)|两个|두 개
+words.5|[三{みっ}つ]|three (things)|trois (objets)|三个|세 개
+words.5|[四{よっ}つ]|four (things)|quatre (objets)|四个|네 개
+words.5|[五{いつ}つ]|five (things)|cinq (objets)|五个|다섯 개
+words.5|[六{むっ}つ]|six (things)|six (objets)|六个|여섯 개
+words.5|[七{なな}つ]|seven (things)|sept (objets)|七个|일곱 개
+words.5|[八{やっ}つ]|eight (things)|huit (objets)|八个|여덟 개
+words.5|[九{ここの}つ]|nine (things)|neuf (objets)|九个|아홉 개
+words.5|[十{とお}]|ten (things)|dix (objets)|十个|열 개
+words.5|[三人{さんにん}]|three people|trois personnes|三个人|세 명
+words.5|[二枚{にまい}]|two (flat things)|deux (objets plats)|两张|두 장
+words.5|[三本{さんぼん}]|three (long things)|trois (objets longs)|三根；三瓶|세 자루; 세 병
+words.5|[一冊{いっさつ}]|one (book)|un (livre)|一本（书）|한 권
+words.5|[百円{ひゃくえん}]|100 yen|100 yens|一百日元|100엔
+words.5|[四時{よじ}]|four o'clock|quatre heures|四点|네 시
+words.5|[九時{くじ}]|nine o'clock|neuf heures|九点|아홉 시
+words.5|[十分{じゅっぷん}]|ten minutes|dix minutes|十分钟|10분
+words.5|[三時半{さんじはん}]|half past three|trois heures et demie|三点半|세 시 반
+words.5|[何時{なんじ}]|what time|quelle heure|几点|몇 시
+words.5|[いくつ]|how many; how old|combien ; quel âge|几个；几岁|몇 개; 몇 살
+words.5|[いくら]|how much (price)|combien (prix)|多少钱|얼마
+words.5|[月曜日{げつようび}]|Monday|lundi|星期一|월요일
+words.5|[火曜日{かようび}]|Tuesday|mardi|星期二|화요일
+words.5|[水曜日{すいようび}]|Wednesday|mercredi|星期三|수요일
+words.5|[木曜日{もくようび}]|Thursday|jeudi|星期四|목요일
+words.5|[金曜日{きんようび}]|Friday|vendredi|星期五|금요일
+words.5|[土曜日{どようび}]|Saturday|samedi|星期六|토요일
+words.5|[日曜日{にちようび}]|Sunday|dimanche|星期日|일요일
+words.5|[今日{きょう}]|today|aujourd'hui|今天|오늘
+words.5|[明日{あした}]|tomorrow|demain|明天|내일
+words.5|[昨日{きのう}]|yesterday|hier|昨天|어제
+words.5|[今{いま}]|now|maintenant|现在|지금
+words.5|[毎日{まいにち}]|every day|tous les jours|每天|매일
+words.5|[朝{あさ}]|morning|matin|早上|아침
+words.5|[夜{よる}]|night|nuit|夜里|밤
+words.5|[週末{しゅうまつ}]|weekend|week-end|周末|주말
+words.5|[先週{せんしゅう}]|last week|la semaine dernière|上周|지난주
+words.5|[来週{らいしゅう}]|next week|la semaine prochaine|下周|다음 주
+words.5|[一日{ついたち}]|the first (of the month)|le premier (du mois)|（每月）一号|1일 (초하루)
+words.6|[天気{てんき}]|weather|temps (météo)|天气|날씨
+words.6|[晴{は}れ]|sunny weather|beau temps|晴天|맑음
+words.6|[曇{くも}り]|cloudy weather|temps nuageux|阴天|흐림
+words.6|[雨{あめ}]|rain|pluie|雨|비
+words.6|[雪{ゆき}]|snow|neige|雪|눈 (내리는 눈)
+words.6|[風{かぜ}]|wind|vent|风|바람
+words.6|[雲{くも}]|cloud|nuage|云|구름
+words.6|[空{そら}]|sky|ciel|天空|하늘
+words.6|[台風{たいふう}]|typhoon|typhon|台风|태풍
+words.6|[降{ふ}る]|to fall (rain, snow)|tomber (pluie, neige)|下（雨、雪）|(비·눈이) 내리다
+words.6|[晴{は}れる]|to clear up|se dégager (ciel)|放晴|개다
+words.6|[暑{あつ}い]|hot (weather)|chaud (temps)|热（天气）|덥다
+words.6|[寒{さむ}い]|cold (weather)|froid (temps)|冷（天气）|춥다
+words.6|[暖{あたた}かい]|warm|doux (temps)|暖和|따뜻하다
+words.6|[涼{すず}しい]|cool|frais (agréable)|凉快|시원하다
+words.6|[春{はる}]|spring|printemps|春天|봄
+words.6|[夏{なつ}]|summer|été|夏天|여름
+words.6|[秋{あき}]|autumn|automne|秋天|가을
+words.6|[冬{ふゆ}]|winter|hiver|冬天|겨울
+words.6|[季節{きせつ}]|season|saison|季节|계절
+words.6|[夕方{ゆうがた}]|early evening|fin d'après-midi|傍晚|저녁때
+words.6|[明{あか}るい]|bright, light|clair, lumineux|明亮|밝다
+words.6|[暗{くら}い]|dark|sombre|暗|어둡다
+words.6|[山{やま}]|mountain|montagne|山|산
+words.6|[川{かわ}]|river|rivière|河|강
+words.6|[海{うみ}]|sea|mer|海|바다
+words.6|[池{いけ}]|pond|étang|池塘|연못
+words.6|[島{しま}]|island|île|岛|섬
+words.6|[森{もり}]|forest|forêt|森林|숲
+words.6|[木{き}]|tree|arbre|树|나무
+words.6|[花{はな}]|flower|fleur|花|꽃
+words.6|[石{いし}]|stone|pierre|石头|돌
+words.6|[庭{にわ}]|garden|jardin|院子|정원, 마당
+words.6|[動物{どうぶつ}]|animal|animal|动物|동물
+words.6|[犬{いぬ}]|dog|chien|狗|개
+words.6|[猫{ねこ}]|cat|chat|猫|고양이
+words.6|[鳥{とり}]|bird|oiseau|鸟|새
+words.6|[牛{うし}]|cow|vache|牛|소
+words.6|[馬{うま}]|horse|cheval|马|말 (동물)
+words.6|[虫{むし}]|insect, bug|insecte|虫子|벌레
+words.6|[月{つき}]|moon|lune|月亮|달
+words.6|[星{ほし}]|star|étoile|星星|별
+words.6|[色{いろ}]|colour|couleur|颜色|색깔
+words.6|[赤{あか}い]|red|rouge|红|빨갛다
+words.6|[青{あお}い]|blue|bleu|蓝|파랗다
+words.6|[白{しろ}い]|white|blanc|白|하얗다
+words.6|[黒{くろ}い]|black|noir|黑|까맣다
+words.6|[黄色{きいろ}い]|yellow|jaune|黄|노랗다
+words.6|[茶色{ちゃいろ}]|brown|marron|棕色|갈색
+words.6|[緑{みどり}]|green|vert|绿色|초록색
+words.7|[行{い}く]|to go|aller|去|가다
+words.7|[来{く}る]|to come|venir|来|오다
+words.7|[帰{かえ}る]|to go home, to return|rentrer|回去；回家|돌아가다
+words.7|[食{た}べる]|to eat|manger|吃|먹다
+words.7|[飲{の}む]|to drink|boire|喝|마시다
+words.7|[見{み}る]|to see, to watch|voir, regarder|看|보다
+words.7|[聞{き}く]|to listen; to ask|écouter ; demander|听；问|듣다; 묻다
+words.7|[読{よ}む]|to read|lire|读|읽다
+words.7|[書{か}く]|to write|écrire|写|쓰다
+words.7|[話{はな}す]|to speak, to talk|parler|说话|이야기하다
+words.7|[言{い}う]|to say|dire|说|말하다
+words.7|[買{か}う]|to buy|acheter|买|사다
+words.7|[会{あ}う]|to meet|rencontrer, voir (quelqu'un)|见面|만나다
+words.7|[待{ま}つ]|to wait|attendre|等|기다리다
+words.7|[持{も}つ]|to hold, to carry|tenir, porter|拿；带|들다, 가지다
+words.7|[使{つか}う]|to use|utiliser|用|사용하다
+words.7|[作{つく}る]|to make|fabriquer, préparer|做；制作|만들다
+words.7|[起{お}きる]|to get up, to wake up|se lever, se réveiller|起床|일어나다
+words.7|[寝{ね}る]|to sleep, to go to bed|dormir, se coucher|睡觉|자다
+words.7|[休{やす}む]|to rest; to take a day off|se reposer ; prendre congé|休息；请假|쉬다
+words.7|[働{はたら}く]|to work|travailler|工作|일하다
+words.7|[勉強{べんきょう}する]|to study|étudier|学习|공부하다
+words.7|[する]|to do|faire|做|하다
+words.7|[遊{あそ}ぶ]|to play, to have fun|jouer, s'amuser|玩|놀다
+words.7|[泳{およ}ぐ]|to swim|nager|游泳|헤엄치다
+words.7|[歩{ある}く]|to walk|marcher|走路|걷다
+words.7|[走{はし}る]|to run|courir|跑|달리다
+words.7|[乗{の}る]|to ride, to get on|monter dans, prendre (un transport)|乘坐|타다
+words.7|[降{お}りる]|to get off|descendre (d'un véhicule)|下（车）|내리다
+words.7|[入{はい}る]|to enter|entrer|进入|들어가다
+words.7|[出{で}る]|to go out, to leave|sortir|出去|나가다
+words.7|[住{す}む]|to live (somewhere)|habiter|住|살다
+words.7|[知{し}る]|to know, to get to know|savoir, connaître|知道|알다
+words.7|[分{わ}かる]|to understand|comprendre|明白；懂|이해하다
+words.7|[ある]|to be, to exist (things)|y avoir (objets)|有；在（物）|있다 (사물)
+words.7|[いる]|to be, to exist (people, animals)|y avoir, être (êtres vivants)|有；在（人、动物）|있다 (사람·동물)
+words.7|[教{おし}える]|to teach; to tell|enseigner ; indiquer|教；告诉|가르치다; 알려 주다
+words.7|[習{なら}う]|to learn (from someone)|apprendre (avec quelqu'un)|（跟人）学|배우다
+words.7|[洗{あら}う]|to wash|laver|洗|씻다
+words.7|[着{き}る]|to put on, to wear|mettre, porter (un vêtement)|穿（上衣）|입다
+words.7|[開{あ}ける]|to open|ouvrir|打开|열다
+words.7|[閉{し}める]|to close|fermer|关上|닫다
+words.7|[始{はじ}まる]|to begin|commencer|开始|시작되다
+words.7|[終{お}わる]|to end|finir|结束|끝나다
+words.7|[歌{うた}う]|to sing|chanter|唱歌|노래하다
+words.7|[呼{よ}ぶ]|to call|appeler|叫|부르다
+words.7|[死{し}ぬ]|to die|mourir|死|죽다
+words.7|[立{た}つ]|to stand up|se mettre debout|站|서다
+words.7|[座{すわ}る]|to sit down|s'asseoir|坐|앉다
+words.7|[貸{か}す]|to lend|prêter|借给|빌려주다
+words.7|[借{か}りる]|to borrow|emprunter|借（入）|빌리다
+words.7|[忘{わす}れる]|to forget|oublier|忘记|잊다
+words.8|[大{おお}きい]|big|grand|大|크다
+words.8|[小{ちい}さい]|small|petit|小|작다
+words.8|[新{あたら}しい]|new|nouveau, neuf|新|새롭다
+words.8|[古{ふる}い]|old (things)|vieux, ancien|旧|오래되다
+words.8|[高{たか}い]|high; expensive|haut ; cher|高；贵|높다; 비싸다
+words.8|[安{やす}い]|cheap|bon marché|便宜|싸다
+words.8|[低{ひく}い]|low|bas|低|낮다
+words.8|[長{なが}い]|long|long|长|길다
+words.8|[短{みじか}い]|short|court|短|짧다
+words.8|[多{おお}い]|many, a lot|nombreux|多|많다
+words.8|[少{すく}ない]|few, little|peu nombreux|少|적다
+words.8|[早{はや}い]|early|tôt|早|이르다
+words.8|[遅{おそ}い]|late; slow|tard ; lent|晚；慢|늦다; 느리다
+words.8|[近{ちか}い]|near|proche|近|가깝다
+words.8|[遠{とお}い]|far|loin|远|멀다
+words.8|[広{ひろ}い]|wide, spacious|spacieux, large|宽敞|넓다
+words.8|[狭{せま}い]|narrow, cramped|étroit, exigu|窄|좁다
+words.8|[重{おも}い]|heavy|lourd|重|무겁다
+words.8|[軽{かる}い]|light (in weight)|léger|轻|가볍다
+words.8|[難{むずか}しい]|difficult|difficile|难|어렵다
+words.8|[やさしい]|easy; kind|facile ; gentil|容易；温柔|쉽다; 상냥하다
+words.8|[面白{おもしろ}い]|interesting, funny|intéressant, drôle|有意思|재미있다
+words.8|[つまらない]|boring|ennuyeux|无聊|재미없다
+words.8|[楽{たの}しい]|fun, enjoyable|agréable, amusant|开心|즐겁다
+words.8|[忙{いそが}しい]|busy|occupé|忙|바쁘다
+words.8|[痛{いた}い]|painful, sore|douloureux|疼|아프다
+words.8|[強{つよ}い]|strong|fort|强|강하다
+words.8|[弱{よわ}い]|weak|faible|弱|약하다
+words.8|[若{わか}い]|young|jeune|年轻|젊다
+words.8|[熱{あつ}い]|hot (to the touch)|chaud (au toucher)|烫|뜨겁다
+words.8|[冷{つめ}たい]|cold (to the touch)|froid (au toucher)|凉；冰|차갑다
+words.8|[かわいい]|cute|mignon|可爱|귀엽다
+words.8|[いい]|good|bien, bon|好|좋다
+words.8|[悪{わる}い]|bad|mauvais|坏|나쁘다
+words.8|[汚{きたな}い]|dirty|sale|脏|더럽다
+words.8|[欲{ほ}しい]|wanted (I want…)|voulu (je veux…)|想要|갖고 싶다
+words.8|[きれい]|pretty; clean (な)|joli ; propre (な)|漂亮；干净（な）|예쁘다; 깨끗하다 (な)
+words.8|[静{しず}か]|quiet (な)|calme (な)|安静（な）|조용하다 (な)
+words.8|[にぎやか]|lively (な)|animé (な)|热闹（な）|번화하다 (な)
+words.8|[元気{げんき}]|well, full of energy (な)|en forme (な)|有精神（な）|건강하다, 활기차다 (な)
+words.8|[好{す}き]|liked (I like…) (な)|aimé (j'aime…) (な)|喜欢（な）|좋아하다 (な)
+words.8|[大好{だいす}き]|loved (I love…) (な)|adoré (j'adore…) (な)|非常喜欢（な）|아주 좋아하다 (な)
+words.8|[嫌{きら}い]|disliked (I don't like…) (な)|détesté (je n'aime pas…) (な)|讨厌（な）|싫어하다 (な)
+words.8|[上手{じょうず}]|good at (な)|doué (な)|擅长（な）|잘하다 (な)
+words.8|[下手{へた}]|bad at (な)|pas doué (な)|不擅长（な）|서투르다 (な)
+words.8|[有名{ゆうめい}]|famous (な)|célèbre (な)|有名（な）|유명하다 (な)
+words.8|[親切{しんせつ}]|kind, helpful (な)|aimable (な)|热情；亲切（な）|친절하다 (な)
+words.8|[便利{べんり}]|convenient (な)|pratique (な)|方便（な）|편리하다 (な)
+words.8|[暇{ひま}]|free, not busy (な)|libre, pas occupé (な)|有空（な）|한가하다 (な)
+words.8|[大丈夫{だいじょうぶ}]|all right, OK (な)|ça va, pas de problème (な)|没关系（な）|괜찮다 (な)
+words.8|[大切{たいせつ}]|important, precious (な)|important, précieux (な)|重要；珍贵（な）|소중하다 (な)
+grammar.1|わたし は [学生{がくせい} です]。|I'm a student.|Je suis étudiant.|我是学生。|저는 학생이에요.
+grammar.1|田中{たなか}さん は [先生{せんせい} じゃ ありません]。|Tanaka isn't a teacher.|Tanaka n'est pas professeur.|田中不是老师。|다나카 씨는 선생님이 아니에요.
+grammar.1|昨日{きのう} は [日曜日{にちようび} でした]。|Yesterday was Sunday.|Hier, c'était dimanche.|昨天是星期日。|어제는 일요일이었어요.
+grammar.1|これ は [何{なん} です か]。|What's this?|Qu'est-ce que c'est ?|这是什么？|이건 뭐예요?
+grammar.1|[ここ は] 図書館{としょかん} です。|This is the library.|Ici, c'est la bibliothèque.|这里是图书馆。|여기는 도서관이에요.
+grammar.1|トイレ は [どこ です か]。|Where's the toilet?|Où sont les toilettes ?|洗手间在哪儿？|화장실은 어디예요?
+grammar.1|[あの 人{ひと}] は だれ です か。|Who's that person?|Qui est cette personne ?|那个人是谁？|저 사람은 누구예요?
+grammar.1|[この] かばん は いくら です か。|How much is this bag?|Combien coûte ce sac ?|这个包多少钱？|이 가방은 얼마예요?
+grammar.1|それ は [わたし の] 本{ほん} です。|That's my book.|C'est mon livre.|那是我的书。|그건 제 책이에요.
+grammar.1|山田{やまだ}さん は [日本語{にほんご} の] 先生{せんせい} です。|Yamada is a Japanese teacher.|Yamada est professeur de japonais.|山田是日语老师。|야마다 씨는 일본어 선생님이에요.
+grammar.1|[だれ が] 来{き}ます か。|Who's coming?|Qui vient ?|谁来？|누가 와요?
+grammar.1|あそこ に [猫{ねこ} が] います。|There's a cat over there.|Il y a un chat là-bas.|那边有一只猫。|저기에 고양이가 있어요.
+grammar.1|机{つくえ} の 上{うえ} に [本{ほん} が あります]。|There's a book on the desk.|Il y a un livre sur le bureau.|桌子上有一本书。|책상 위에 책이 있어요.
+grammar.1|公園{こうえん} に [子{こ}ども が います]。|There are children in the park.|Il y a des enfants dans le parc.|公园里有孩子。|공원에 아이들이 있어요.
+grammar.1|毎朝{まいあさ} [コーヒー を] 飲{の}みます。|I drink coffee every morning.|Je bois du café tous les matins.|我每天早上喝咖啡。|매일 아침 커피를 마셔요.
+grammar.1|毎日{まいにち} 日本語{にほんご} を [勉強{べんきょう} します]。|I study Japanese every day.|J'étudie le japonais tous les jours.|我每天学习日语。|매일 일본어를 공부해요.
+grammar.1|わたし は [肉{にく} を 食{た}べません]。|I don't eat meat.|Je ne mange pas de viande.|我不吃肉。|저는 고기를 안 먹어요.
+grammar.1|昨日{きのう} [映画{えいが} を 見{み}ました]。|I watched a film yesterday.|J'ai regardé un film hier.|我昨天看了电影。|어제 영화를 봤어요.
+grammar.1|今朝{けさ} は [何{なに} も 食{た}べませんでした]。|I didn't eat anything this morning.|Je n'ai rien mangé ce matin.|我今天早上什么也没吃。|오늘 아침에는 아무것도 안 먹었어요.
+grammar.1|明日{あした} [学校{がっこう} へ] 行{い}きます。|I'm going to school tomorrow.|Demain, je vais à l'école.|我明天去学校。|내일 학교에 가요.
+grammar.1|[七時{しちじ} に] 起{お}きます。|I get up at seven.|Je me lève à sept heures.|我七点起床。|일곱 시에 일어나요.
+grammar.1|駅{えき} で [友{とも}だち に 会{あ}います]。|I'm meeting a friend at the station.|Je retrouve un ami à la gare.|我在车站和朋友见面。|역에서 친구를 만나요.
+grammar.1|[図書館{としょかん} で] 本{ほん} を 読{よ}みます。|I read in the library.|Je lis à la bibliothèque.|我在图书馆看书。|도서관에서 책을 읽어요.
+grammar.1|[バス で] 会社{かいしゃ} に 行{い}きます。|I go to work by bus.|Je vais au bureau en bus.|我坐公交车去公司。|버스로 회사에 가요.
+grammar.1|この ラーメン は [おいしい です]。|This ramen is delicious.|Ces ramen sont délicieux.|这碗拉面很好吃。|이 라멘은 맛있어요.
+grammar.1|今日{きょう} は [寒{さむ}くない です]。|It isn't cold today.|Il ne fait pas froid aujourd'hui.|今天不冷。|오늘은 춥지 않아요.
+grammar.1|旅行{りょこう} は [楽{たの}しかった です]。|The trip was fun.|Le voyage était très agréable.|旅行很开心。|여행은 즐거웠어요.
+grammar.1|昨日{きのう} は [暑{あつ}くなかった です]。|It wasn't hot yesterday.|Il ne faisait pas chaud hier.|昨天不热。|어제는 덥지 않았어요.
+grammar.1|[大{おお}きい] かばん を 買{か}いました。|I bought a big bag.|J'ai acheté un grand sac.|我买了一个大包。|큰 가방을 샀어요.
+grammar.1|この 町{まち} は [静{しず}か です]。|This town is quiet.|Cette ville est calme.|这个小镇很安静。|이 동네는 조용해요.
+grammar.1|わたし の 部屋{へや} は [きれい じゃ ありません]。|My room isn't clean.|Ma chambre n'est pas propre.|我的房间不干净。|제 방은 깨끗하지 않아요.
+grammar.1|昨日{きのう} は [暇{ひま} でした]。|I was free yesterday.|Hier, j'étais libre.|我昨天有空。|어제는 한가했어요.
+grammar.1|ここ は [有名{ゆうめい}な] お寺{てら} です。|This is a famous temple.|C'est un temple célèbre.|这是一座有名的寺庙。|여기는 유명한 절이에요.
+grammar.1|りんご を [三{みっ}つ] 買{か}いました。|I bought three apples.|J'ai acheté trois pommes.|我买了三个苹果。|사과를 세 개 샀어요.
+grammar.1|教室{きょうしつ} に 学生{がくせい} が [五人{ごにん}] います。|There are five students in the classroom.|Il y a cinq étudiants dans la salle.|教室里有五个学生。|교실에 학생이 다섯 명 있어요.
+grammar.1|ビール を [二本{にほん}] ください。|Two bottles of beer, please.|Deux bouteilles de bière, s'il vous plaît.|请给我两瓶啤酒。|맥주 두 병 주세요.
+grammar.1|わたし [も] 学生{がくせい} です。|I'm a student too.|Je suis étudiant, moi aussi.|我也是学生。|저도 학생이에요.
+grammar.1|朝{あさ} は [パン と] 卵{たまご} を 食{た}べました。|I had bread and eggs for breakfast.|Ce matin, j'ai mangé du pain et des œufs.|早上我吃了面包和鸡蛋。|아침에 빵과 달걀을 먹었어요.
+grammar.1|[友{とも}だち と] 京都{きょうと} へ 行{い}きました。|I went to Kyoto with a friend.|Je suis allé à Kyoto avec un ami.|我和朋友去了京都。|친구하고 교토에 갔어요.
+grammar.1|授業{じゅぎょう} は [九時{くじ} から] 十二時{じゅうにじ} まで です。|Class is from nine to twelve.|Le cours a lieu de neuf heures à midi.|课从九点到十二点。|수업은 아홉 시부터 열두 시까지예요.
+grammar.2|ちょっと [待{ま}って ください]。|Wait a moment, please.|Attendez un instant, s'il vous plaît.|请稍等。|잠깐 기다려 주세요.
+grammar.2|ここ に 名前{なまえ} を [書{か}いて ください]。|Please write your name here.|Écrivez votre nom ici, s'il vous plaît.|请在这里写名字。|여기에 이름을 써 주세요.
+grammar.2|もう 一度{いちど} [言{い}って ください]。|Could you say that again, please?|Pouvez-vous répéter, s'il vous plaît ?|请再说一遍。|한 번 더 말해 주세요.
+grammar.2|窓{まど} を [開{あ}けて ください]。|Please open the window.|Ouvrez la fenêtre, s'il vous plaît.|请打开窗户。|창문을 열어 주세요.
+grammar.2|もう 少{すこ}し ゆっくり [話{はな}して ください]。|Please speak a little more slowly.|Parlez un peu plus lentement, s'il vous plaît.|请说慢一点。|좀 더 천천히 말해 주세요.
+grammar.2|今{いま} [雨{あめ} が 降{ふ}って います]。|It's raining now.|Il pleut en ce moment.|现在正在下雨。|지금 비가 오고 있어요.
+grammar.2|ゆき は [音楽{おんがく} を 聞{き}いて います]。|Yuki is listening to music.|Yuki écoute de la musique.|ゆき在听音乐。|유키는 음악을 듣고 있어요.
+grammar.2|父{ちち} は 銀行{ぎんこう} で [働{はたら}いて います]。|My father works at a bank.|Mon père travaille dans une banque.|我父亲在银行工作。|아버지는 은행에서 일하세요.
+grammar.2|東京{とうきょう} に [住{す}んで います]。|I live in Tokyo.|J'habite à Tokyo.|我住在东京。|도쿄에 살아요.
+grammar.2|山田{やまだ}さん を [知{し}って います] か。|Do you know Yamada?|Vous connaissez Yamada ?|你认识山田吗？|야마다 씨를 알아요?
+grammar.2|ここ で [写真{しゃしん} を 撮{と}っても いい です か]。|May I take photos here?|Je peux prendre des photos ici ?|这里可以拍照吗？|여기서 사진을 찍어도 돼요?
+grammar.2|この ペン を [使{つか}っても いい です か]。|May I use this pen?|Je peux utiliser ce stylo ?|我可以用这支笔吗？|이 펜을 써도 돼요?
+grammar.2|はい、 [入{はい}っても いい です] よ。|Yes, you can come in.|Oui, vous pouvez entrer.|好的，可以进来。|네, 들어와도 돼요.
+grammar.2|ここ で [たばこ を 吸{す}わないで ください]。|Please don't smoke here.|Merci de ne pas fumer ici.|请不要在这里吸烟。|여기서 담배를 피우지 마세요.
+grammar.2|[心配{しんぱい} しないで ください]。|Please don't worry.|Ne vous inquiétez pas.|请不要担心。|걱정하지 마세요.
+grammar.2|夏休{なつやす}み に [日本{にほん} へ 行{い}きたい です]。|I want to go to Japan in the summer holidays.|Je veux aller au Japon pendant les vacances d'été.|暑假我想去日本。|여름 방학에 일본에 가고 싶어요.
+grammar.2|冷{つめ}たい 水{みず} が [飲{の}みたい です]。|I'd like a drink of cold water.|J'ai envie de boire de l'eau fraîche.|我想喝冰水。|차가운 물을 마시고 싶어요.
+grammar.2|今日{きょう} は 何{なに} も [したくない です]。|I don't want to do anything today.|Aujourd'hui, je n'ai envie de rien faire.|我今天什么都不想做。|오늘은 아무것도 하고 싶지 않아요.
+grammar.2|いっしょに [昼{ひる}ご飯{はん} を 食{た}べません か]。|Would you like to have lunch together?|Vous voulez déjeuner ensemble ?|一起吃午饭吗？|같이 점심 먹지 않을래요?
+grammar.2|じゃあ、 駅{えき} で [会{あ}いましょう]。|Let's meet at the station, then.|Alors, retrouvons-nous à la gare.|那我们在车站见吧。|그럼 역에서 만나요.
+grammar.2|少{すこ}し [休{やす}みましょう か]。|Shall we take a short break?|On fait une petite pause ?|我们休息一下吧？|좀 쉴까요?
+grammar.2|週末{しゅうまつ}、 映画{えいが} を [見{み}に 行{い}きません か]。|Shall we go and see a film this weekend?|Ça vous dirait d'aller voir un film ce week-end ?|周末去看电影吗？|주말에 영화 보러 가지 않을래요?
+grammar.2|富士山{ふじさん} に [登{のぼ}った こと が あります]。|I've climbed Mount Fuji.|J'ai déjà fait l'ascension du mont Fuji.|我爬过富士山。|후지산에 올라간 적이 있어요.
+grammar.2|すし を [食{た}べた こと が あります] か。|Have you ever eaten sushi?|Vous avez déjà mangé des sushis ?|你吃过寿司吗？|초밥을 먹어 본 적이 있어요?
+grammar.2|北海道{ほっかいどう} に は まだ [行{い}った こと が ありません]。|I've never been to Hokkaido.|Je ne suis encore jamais allé à Hokkaidō.|我还没去过北海道。|홋카이도에는 아직 가 본 적이 없어요.
+grammar.2|[寝{ね}る 前{まえ}に] シャワー を 浴{あ}びます。|I take a shower before going to bed.|Je prends une douche avant de me coucher.|我睡觉前洗澡。|자기 전에 샤워를 해요.
+grammar.2|[食事{しょくじ} の 前{まえ}に] 手{て} を 洗{あら}います。|I wash my hands before meals.|Je me lave les mains avant les repas.|饭前我洗手。|식사 전에 손을 씻어요.
+grammar.2|[授業{じゅぎょう} の 後{あと}で] 図書館{としょかん} へ 行{い}きます。|After class I'm going to the library.|Après le cours, je vais à la bibliothèque.|下课后我去图书馆。|수업 후에 도서관에 가요.
+grammar.2|[宿題{しゅくだい} を した 後{あと}で] ゲーム を します。|I play games after doing my homework.|Je joue aux jeux vidéo après avoir fait mes devoirs.|写完作业以后我玩游戏。|숙제를 한 후에 게임을 해요.
+grammar.2|[子{こ}ども の とき]、 よく 海{うみ} で 泳{およ}ぎました。|When I was a child, I often swam in the sea.|Quand j'étais enfant, je nageais souvent dans la mer.|小时候我经常在海里游泳。|어렸을 때 자주 바다에서 수영했어요.
+grammar.2|[頭{あたま} が 痛{いた}い から]、 今日{きょう} は 休{やす}みます。|I have a headache, so I'm taking today off.|J'ai mal à la tête, alors je prends ma journée.|因为头疼，我今天请假。|머리가 아파서 오늘은 쉬어요.
+grammar.2|[時間{じかん} が ない から]、 タクシー で 行{い}きましょう。|We don't have time, so let's take a taxi.|On n'a pas le temps, alors prenons un taxi.|没时间了，我们坐出租车去吧。|시간이 없으니까 택시로 가요.
+grammar.2|日本語{にほんご} は [難{むずか}しい です が]、 おもしろい です。|Japanese is difficult, but it's interesting.|Le japonais est difficile, mais intéressant.|日语很难，但是很有意思。|일본어는 어렵지만 재미있어요.
+grammar.2|[行{い}きたい です が]、 明日{あした} は 仕事{しごと} が あります。|I'd like to go, but I have work tomorrow.|J'aimerais y aller, mais je travaille demain.|我很想去，但是明天要上班。|가고 싶지만 내일은 일이 있어요.
+grammar.2|東京{とうきょう} は [大阪{おおさか} より] 大{おお}きい です。|Tokyo is bigger than Osaka.|Tokyo est plus grand qu'Osaka.|东京比大阪大。|도쿄는 오사카보다 커요.
+grammar.2|[肉{にく} より] 魚{さかな} の ほう が 好{す}き です。|I like fish more than meat.|Je préfère le poisson à la viande.|比起肉，我更喜欢鱼。|고기보다 생선을 더 좋아해요.
+grammar.2|果物{くだもの} の 中{なか}で [りんご が いちばん] 好{す}き です。|Of all fruits, I like apples best.|De tous les fruits, ce sont les pommes que je préfère.|水果里我最喜欢苹果。|과일 중에서 사과를 제일 좋아해요.
+grammar.2|来年{らいねん} [日本{にほん} で 働{はたら}く つもり です]。|I'm planning to work in Japan next year.|Je compte travailler au Japon l'année prochaine.|我打算明年在日本工作。|내년에 일본에서 일할 생각이에요.
+grammar.2|今晩{こんばん} は 早{はや}く [寝{ね}る つもり です]。|I'm planning to go to bed early tonight.|Ce soir, je compte me coucher tôt.|我今晚打算早点睡。|오늘 밤에는 일찍 잘 생각이에요.
+grammar.2|明日{あした} は [雨{あめ} でしょう]。|It will probably rain tomorrow.|Il pleuvra sans doute demain.|明天可能会下雨。|내일은 비가 오겠지요.
+talk.1|はじめまして、 田中{たなか} です。|Hello, I'm Tanaka.|Bonjour, je suis Tanaka.|初次见面，我是田中。|처음 뵙겠습니다. 다나카입니다.|はじめまして、 山田{やまだ} です。 [よろしく お願{ねが}いします]。|Hello, I'm Yamada. Pleased to meet you.|Bonjour, je suis Yamada. Enchanté.|初次见面，我是山田。请多关照。|처음 뵙겠습니다. 야마다입니다. 잘 부탁드립니다.
+talk.1|お名前{なまえ} は 何{なん} です か。|What's your name?|Comment vous appelez-vous ?|您叫什么名字？|성함이 어떻게 되세요?|[林{はやし} です]。|It's Hayashi.|Je m'appelle Hayashi.|我姓林。|하야시예요.
+talk.1|どちら から 来{き}ました か。|Where are you from?|D'où venez-vous ?|您是从哪里来的？|어디에서 오셨어요?|[カナダ から] 来{き}ました。|I'm from Canada.|Je viens du Canada.|我从加拿大来。|캐나다에서 왔어요.
+talk.1|お仕事{しごと} は 何{なん} です か。|What do you do?|Que faites-vous dans la vie ?|您做什么工作？|무슨 일을 하세요?|[会社員{かいしゃいん} です]。|I'm an office worker.|Je suis employé de bureau.|我是公司职员。|회사원이에요.
+talk.1|お元気{げんき} です か。|How are you?|Comment allez-vous ?|您好吗？|잘 지내세요?|はい、 [おかげさまで] 元気{げんき} です。|Fine, thank you.|Très bien, merci.|托您的福，我很好。|네, 덕분에 잘 지내요.
+talk.1|ありがとう ございます。|Thank you very much.|Merci beaucoup.|非常感谢。|감사합니다.|いいえ、 [どう いたしまして]。|You're welcome.|Je vous en prie.|不客气。|아니에요, 천만에요.
+talk.1|じゃあ、 また 明日{あした}。|See you tomorrow, then.|Bon, à demain.|那明天见。|그럼 내일 봐.|うん、 [また ね]。|Yeah, see you.|Ouais, à plus.|嗯，回头见。|응, 또 봐.
+talk.1|いらっしゃいませ。|Hello, welcome!|Bonjour, bienvenue !|欢迎光临。|어서 오세요.|すみません、 [これ は いくら です か]。|Excuse me, how much is this?|Excusez-moi, combien coûte ceci ?|请问，这个多少钱？|저기요, 이거 얼마예요?
+talk.1|この シャツ は いくら です か。|How much is this shirt?|Combien coûte cette chemise ?|这件衬衫多少钱？|이 셔츠는 얼마예요?|[三千円{さんぜんえん} です]。|It's 3,000 yen.|Elle coûte 3 000 yens.|三千日元。|3,000엔이에요.
+talk.1|袋{ふくろ} は いります か。|Do you need a bag?|Vous voulez un sac ?|需要袋子吗？|봉투 필요하세요?|いいえ、 [大丈夫{だいじょうぶ} です]。|No, I'm fine, thanks.|Non, ça ira, merci.|不用了，谢谢。|아니요, 괜찮아요.
+talk.1|お弁当{べんとう} を 温{あたた}めます か。|Shall I heat up your bento?|Je vous réchauffe le bento ?|便当要加热吗？|도시락 데워 드릴까요?|はい、 [お願{ねが}いします]。|Yes, please.|Oui, s'il vous plaît.|好的，麻烦了。|네, 부탁해요.
+talk.1|ほか の 色{いろ} は あります か。|Do you have it in other colours?|Vous l'avez dans d'autres couleurs ?|有别的颜色吗？|다른 색도 있어요?|はい、 [青{あお} と 白{しろ}] が あります。|Yes, we have blue and white.|Oui, nous l'avons en bleu et en blanc.|有，有蓝色和白色的。|네, 파란색하고 흰색이 있어요.
+talk.1|カード で 払{はら}えます か。|Can I pay by card?|Je peux payer par carte ?|可以刷卡吗？|카드로 계산할 수 있어요?|すみません、 [現金{げんきん} だけ] です。|Sorry, cash only.|Désolé, uniquement en espèces.|对不起，只收现金。|죄송해요, 현금만 돼요.
+talk.1|何名様{なんめいさま} です か。|How many people?|Vous êtes combien ?|请问几位？|몇 분이세요?|[二人{ふたり} です]。|Two.|Deux.|两位。|두 명이에요.
+talk.1|ご注文{ちゅうもん} は お決{き}まり です か。|Are you ready to order?|Vous avez choisi ?|您决定好点什么了吗？|주문하시겠어요?|[コーヒー を 二{ふた}つ] お願{ねが}いします。|Two coffees, please.|Deux cafés, s'il vous plaît.|请给我两杯咖啡。|커피 두 잔 주세요.
+talk.1|お飲{の}み物{もの} は 何{なに} に します か。|What would you like to drink?|Que voulez-vous boire ?|您喝点什么？|음료는 뭘로 하시겠어요?|[オレンジジュース に します]。|I'll have an orange juice.|Je vais prendre un jus d'orange.|我要橙汁。|오렌지 주스로 할게요.
+talk.1|こちら で お召{め}し上{あ}がり です か。|Is that to eat in?|C'est pour manger sur place ?|在这里吃吗？|드시고 가세요?|いいえ、 [持{も}ち帰{かえ}り で] お願{ねが}いします。|No, to take away, please.|Non, à emporter, s'il vous plaît.|不，我要带走。|아니요, 포장해 주세요.
+talk.1|すみません、 お会計{かいけい} お願{ねが}いします。|Excuse me, could I have the bill?|Excusez-moi, l'addition, s'il vous plaît.|你好，买单。|저기요, 계산해 주세요.|はい、 [千二百円{せんにひゃくえん} です]。|Certainly, that's 1,200 yen.|Bien sûr, ça fait 1 200 yens.|好的，一共一千二百日元。|네, 1,200엔입니다.
+talk.1|ごちそうさまでした。|Thank you for the meal.|Merci pour le repas.|谢谢款待。|잘 먹었습니다.|[ありがとう ございました]。|Thank you for coming.|Merci de votre visite.|谢谢光临。|감사합니다. 또 오세요.
+talk.1|すみません、 駅{えき} は どこ です か。|Excuse me, where's the station?|Excusez-moi, où est la gare ?|请问，车站在哪儿？|실례지만, 역이 어디예요?|[あの 銀行{ぎんこう} の 前{まえ}] です。|It's in front of that bank.|Elle est devant cette banque, là-bas.|就在那家银行前面。|저 은행 앞이에요.
+talk.1|この 近{ちか}く に コンビニ は あります か。|Is there a konbini near here?|Il y a un konbini près d'ici ?|这附近有便利店吗？|이 근처에 편의점 있어요?|はい、 [二{ふた}つ目{め} の 角{かど} を 右{みぎ}] です。|Yes, turn right at the second corner.|Oui, tournez à droite au deuxième coin de rue.|有，在第二个路口右转。|네, 두 번째 모퉁이에서 오른쪽이에요.
+talk.1|ここ から 遠{とお}い です か。|Is it far from here?|C'est loin d'ici ?|离这里远吗？|여기서 멀어요?|いいえ、 [歩{ある}いて 五分{ごふん}] ぐらい です。|No, it's about five minutes on foot.|Non, c'est à cinq minutes à pied environ.|不远，走路五分钟左右。|아니요, 걸어서 5분 정도예요.
+talk.1|この 電車{でんしゃ} は 新宿{しんじゅく} に 行{い}きます か。|Does this train go to Shinjuku?|Ce train va à Shinjuku ?|这趟电车去新宿吗？|이 전철 신주쿠에 가요?|いいえ、 [二番線{にばんせん} の 電車{でんしゃ}] に 乗{の}って ください。|No, take the train on platform 2.|Non, prenez le train du quai 2.|不去，请坐二号站台的车。|아니요, 2번 선 전철을 타세요.
+talk.1|どこ で 降{お}ります か。|Where do I get off?|Où dois-je descendre ?|我在哪儿下车？|어디서 내려요?|[次{つぎ} の 駅{えき} で] 降{お}りて ください。|Get off at the next station.|Descendez à la prochaine station.|请在下一站下车。|다음 역에서 내리세요.
+talk.1|東京{とうきょう} まで いくら です か。|How much is it to Tokyo?|C'est combien jusqu'à Tokyo ?|到东京多少钱？|도쿄까지 얼마예요?|[四百八十円{よんひゃくはちじゅうえん} です]。|It's 480 yen.|C'est 480 yens.|四百八十日元。|480엔이에요.
+talk.1|今{いま} 何時{なんじ} です か。|What time is it now?|Quelle heure est-il ?|现在几点？|지금 몇 시예요?|[三時{さんじ} 十五分{じゅうごふん}] です。|It's a quarter past three.|Il est trois heures et quart.|三点十五分。|세 시 십오 분이에요.
+talk.1|明日{あした} は 何{なに} を します か。|What are you doing tomorrow?|Qu'est-ce que vous faites demain ?|你明天做什么？|내일은 뭐 해요?|[友{とも}だち と 買{か}い物{もの}] を します。|I'm going shopping with a friend.|Je fais du shopping avec un ami.|我和朋友去买东西。|친구하고 쇼핑해요.
+talk.1|何時{なんじ} に 会{あ}いましょう か。|What time shall we meet?|À quelle heure on se retrouve ?|我们几点见面？|몇 시에 만날까요?|[十時{じゅうじ} は どう です か]。|How about ten?|Que diriez-vous de dix heures ?|十点怎么样？|열 시 어때요?
+talk.1|今日{きょう} は いい 天気{てんき} です ね。|Lovely weather today, isn't it?|Il fait beau aujourd'hui, n'est-ce pas ?|今天天气真好啊。|오늘 날씨가 좋네요.|[そう です ね]。 暖{あたた}かい です ね。|It is. It's nice and warm.|C'est vrai. Il fait doux.|是啊，挺暖和的。|그러네요. 따뜻하네요.
+talk.1|明日{あした} は 雨{あめ} です か。|Is it going to rain tomorrow?|Il va pleuvoir demain ?|明天下雨吗？|내일 비 와요?|はい、 [傘{かさ} を 持{も}って] 行{い}って ください。|Yes, take an umbrella with you.|Oui, prenez un parapluie.|会下，记得带伞。|네, 우산을 가지고 가세요.
+talk.2|ご予約{よやく} です か。|Do you have a reservation?|Vous avez réservé ?|您有预订吗？|예약하셨어요?|はい、 [田中{たなか} で] 予約{よやく} して います。|Yes, it's under Tanaka.|Oui, au nom de Tanaka.|有，用田中的名字订的。|네, 다나카로 예약했어요.
+talk.2|こちら に お名前{なまえ} と ご住所{じゅうしょ} を お願{ねが}いします。|Your name and address here, please.|Votre nom et votre adresse ici, s'il vous plaît.|请在这里写上您的姓名和地址。|여기에 성함과 주소를 적어 주세요.|[ここ です ね]。|Here, right?|Ici, c'est ça ?|是这里吧？|여기요?
+talk.2|朝{あさ}ご飯{はん} は 何時{なんじ} から です か。|What time is breakfast?|Le petit-déjeuner est servi à partir de quelle heure ?|早餐几点开始？|아침 식사는 몇 시부터예요?|[七時{しちじ} から] 九時{くじ} まで です。|From seven to nine.|De sept heures à neuf heures.|从七点到九点。|일곱 시부터 아홉 시까지예요.
+talk.2|チェックアウト は 何時{なんじ} です か。|What time is checkout?|Il faut libérer la chambre à quelle heure ?|几点退房？|체크아웃은 몇 시예요?|[十時{じゅうじ} まで] です。|By ten.|Avant dix heures.|十点之前。|열 시까지예요.
+talk.2|荷物{にもつ} を 預{あず}かって もらえます か。|Could you keep my luggage for me?|Vous pouvez garder mes bagages ?|可以帮我寄存行李吗？|짐을 맡아 주실 수 있어요?|はい、 [かしこまりました]。|Certainly.|Bien sûr.|好的，没问题。|네, 알겠습니다.
+talk.2|どう しました か。|What seems to be the problem?|Qu'est-ce qui ne va pas ?|您怎么了？|어디가 불편하세요?|[頭{あたま} が 痛{いた}い] です。|I have a headache.|J'ai mal à la tête.|我头疼。|머리가 아파요.
+talk.2|熱{ねつ} は あります か。|Do you have a temperature?|Vous avez de la fièvre ?|发烧吗？|열이 있어요?|はい、 [少{すこ}し あります]。|Yes, a little.|Oui, un peu.|有，有一点儿。|네, 조금 있어요.
+talk.2|いつ から です か。|Since when?|Depuis quand ?|从什么时候开始的？|언제부터예요?|[昨日{きのう} の 夜{よる} から] です。|Since last night.|Depuis hier soir.|从昨天晚上开始。|어젯밤부터예요.
+talk.2|この 薬{くすり} を 一日{いちにち} 三回{さんかい} 飲{の}んで ください。|Take this medicine three times a day.|Prenez ce médicament trois fois par jour.|这个药一天吃三次。|이 약을 하루에 세 번 드세요.|[食後{しょくご} に] 飲{の}みます か。|After meals?|Après les repas ?|饭后吃吗？|식후에 먹어요?
+talk.2|風邪{かぜ} の 薬{くすり} は あります か。|Do you have any cold medicine?|Vous avez un médicament contre le rhume ?|有感冒药吗？|감기약 있어요?|はい、 [こちら です]。|Yes, here you are.|Oui, le voici.|有，就是这个。|네, 이거예요.
+talk.2|お大事{だいじ}に。|Take care of yourself.|Soignez-vous bien.|请多保重。|몸조리 잘하세요.|[ありがとう ございます]。|Thank you.|Merci.|谢谢。|감사합니다.
+talk.2|もしもし、 山田{やまだ}さん の お宅{たく} です か。|Hello, is this the Yamadas'?|Allô, je suis bien chez les Yamada ?|喂，是山田家吗？|여보세요, 야마다 씨 댁이에요?|はい、 [そう です]。|Yes, it is.|Oui, c'est bien ça.|是的。|네, 맞아요.
+talk.2|田中{たなか}さん は いらっしゃいます か。|Is Tanaka there, please?|Est-ce que Tanaka est là, s'il vous plaît ?|请问田中在吗？|다나카 씨 계세요?|すみません、 [今{いま} 出{で}かけて います]。|Sorry, Tanaka's out at the moment.|Désolé, Tanaka n'est pas là pour le moment.|不好意思，现在出去了。|죄송해요, 지금 외출 중이에요.
+talk.2|何時{なんじ} ごろ 帰{かえ}ります か。|About what time will Tanaka be back?|Tanaka rentre vers quelle heure ?|大概几点回来？|몇 시쯤 돌아와요?|[五時{ごじ} ごろ] 帰{かえ}ります。|Around five.|Vers cinq heures.|五点左右回来。|다섯 시쯤 돌아와요.
+talk.2|では、 また あとで 電話{でんわ} します。|Then I'll call back later.|Alors je rappellerai plus tard.|那我待会儿再打来。|그럼 나중에 다시 전화할게요.|はい、 [わかりました]。|All right.|D'accord.|好的，知道了。|네, 알겠어요.
+talk.2|電話番号{でんわばんごう} を 教{おし}えて ください。|Could you give me your phone number?|Vous pouvez me donner votre numéro ?|请告诉我你的电话号码。|전화번호 좀 알려 주세요.|[メール で] 送{おく}ります ね。|I'll send it to you by email.|Je vous l'envoie par e-mail.|我用邮件发给你吧。|메일로 보낼게요.
+talk.2|土曜日{どようび}、 いっしょに 映画{えいが} を 見{み}ません か。|Would you like to see a film together on Saturday?|Ça vous dirait de voir un film ensemble samedi ?|星期六一起看电影吗？|토요일에 같이 영화 볼래요?|[いい です ね]。 何時{なんじ} に します か。|Sounds good. What time shall we say?|Bonne idée. À quelle heure ?|好啊。几点？|좋아요. 몇 시로 할까요?
+talk.2|明日{あした} パーティー に 来{き}ません か。|Would you like to come to a party tomorrow?|Vous voulez venir à une fête demain ?|明天来参加聚会吗？|내일 파티에 오지 않을래요?|すみません、 明日{あした} は [ちょっと…]。|Sorry, tomorrow is a bit difficult.|Désolé, demain, ça va être un peu compliqué.|不好意思，明天有点儿……|죄송해요, 내일은 좀….
+talk.2|日曜日{にちようび} は 暇{ひま} です か。|Are you free on Sunday?|Vous êtes libre dimanche ?|星期日有空吗？|일요일에 시간 있어요?|はい、 [特{とく}に 予定{よてい} は ありません]。|Yes, I don't have any plans.|Oui, je n'ai rien de prévu.|有空，没什么安排。|네, 특별한 약속은 없어요.
+talk.2|どこ で 会{あ}いましょう か。|Where shall we meet?|Où est-ce qu'on se retrouve ?|我们在哪儿见面？|어디서 만날까요?|[駅{えき} の 前{まえ} で] 会{あ}いましょう。|Let's meet in front of the station.|Retrouvons-nous devant la gare.|在车站前面见吧。|역 앞에서 만나요.
+talk.2|今晩{こんばん}、 ご飯{はん} 行{い}かない？|Want to grab dinner tonight?|On va manger un bout ce soir ?|今晚一起去吃饭吧？|오늘 저녁에 밥 먹으러 갈래?|うん、 [行{い}こう]！|Yeah, let's go!|Ouais, allons-y !|好啊，走吧！|응, 가자!
+talk.2|趣味{しゅみ} は 何{なん} です か。|What are your hobbies?|Quels sont vos loisirs ?|你的爱好是什么？|취미가 뭐예요?|[写真{しゃしん} を 撮{と}る こと] です。|Taking photos.|La photo.|拍照。|사진 찍는 거예요.
+talk.2|どんな 音楽{おんがく} が 好{す}き です か。|What kind of music do you like?|Quel genre de musique aimez-vous ?|你喜欢什么样的音乐？|어떤 음악을 좋아해요?|[ジャズ が] 好{す}き です。|I like jazz.|J'aime le jazz.|我喜欢爵士乐。|재즈를 좋아해요.
+talk.2|スポーツ は します か。|Do you play any sports?|Vous faites du sport ?|你运动吗？|운동해요?|はい、 [週{しゅう} に 二回{にかい}] テニス を します。|Yes, I play tennis twice a week.|Oui, je joue au tennis deux fois par semaine.|运动，我每周打两次网球。|네, 일주일에 두 번 테니스를 쳐요.
+talk.2|休{やす}み の 日{ひ} は 何{なに} を します か。|What do you do on your days off?|Que faites-vous les jours de repos ?|休息日你做什么？|쉬는 날에는 뭐 해요?|たいてい [うち で] 映画{えいが} を 見{み}ます。|I usually watch films at home.|En général, je regarde des films à la maison.|我一般在家看电影。|보통 집에서 영화를 봐요.
+talk.2|お先{さき}に 失礼{しつれい}します。|I'm heading off now.|Je vais y aller, à demain.|我先走了。|먼저 실례하겠습니다.|[お疲{つか}れさまでした]。|Thanks for today. See you.|Merci pour aujourd'hui, bonne soirée.|辛苦了。|수고하셨습니다.
+talk.2|この 資料{しりょう} を コピー して ください。|Could you copy this document, please?|Vous pouvez photocopier ce document ?|请复印一下这份资料。|이 자료를 복사해 주세요.|[何枚{なんまい}] コピー します か。|How many copies shall I make?|J'en fais combien de copies ?|复印几份？|몇 장 복사할까요?
+talk.2|会議{かいぎ} は 何時{なんじ} から です か。|What time does the meeting start?|La réunion commence à quelle heure ?|会议几点开始？|회의는 몇 시부터예요?|[午後{ごご} 二時{にじ} から] です。|From 2 p.m.|À partir de 14 heures.|下午两点开始。|오후 두 시부터예요.
+talk.2|宿題{しゅくだい} は もう 出{だ}しました か。|Have you handed in your homework yet?|Vous avez déjà rendu vos devoirs ?|作业交了吗？|숙제는 벌써 냈어요?|いいえ、 [まだ です]。|No, not yet.|Non, pas encore.|还没有。|아니요, 아직이요.
+talk.2|質問{しつもん} が あります か。|Do you have any questions?|Vous avez des questions ?|有问题吗？|질문 있어요?|はい、 [この 言葉{ことば} の 意味{いみ}] が わかりません。|Yes, I don't understand what this word means.|Oui, je ne comprends pas le sens de ce mot.|有，我不懂这个词的意思。|네, 이 단어의 뜻을 모르겠어요.
