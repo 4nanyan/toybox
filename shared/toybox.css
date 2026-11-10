@@ -930,3 +930,8 @@ body:not(:has(.bar, .topbar))::before { content: ''; position: fixed; top: 0; le
 @keyframes nudge { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 .hidden-line { grid-column: 1 / -1; display: block; margin: 12px auto 0; padding: 10px 14px; border: 0; background: none; color: var(--text-3); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .edit-card.nudge { animation: none; } }
+
+/* Phones: a quick second tap must not zoom the page (pinch zoom still works, WCAG 1.4.4), and iOS must not zoom
+   into a text box or menu when it is tapped (it does so below 16px) */
+html { touch-action: manipulation; }
+@supports (-webkit-touch-callout: none) { input, select, textarea { font-size: max(16px, 1em) !important; } }
