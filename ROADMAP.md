@@ -381,10 +381,13 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   - One-screen lobby: tabs and the die on one row, the wheel fills what is left (card spacing follows its
     height), a compact detail panel (difficulty, PLAY, 60 s / all cards / lane rush). Music, sound, calm mode,
     life, themes and how to play moved to a settings sheet (`<dialog>`); the top bar shows the player chip.
-  - Beat timing: every card lands on a beat (the fall is a whole number of beats). A right answer is judged by
-    its distance to the nearest beat: PERFECT / GREAT within 100/170, 80/140, 65/115, 50/95 ms (EASY to
-    EXTREME), GOOD beyond; EARLY / LATE tags. Answering in the first half of the fall adds up to +50% (FAST).
-    Beat lines flow down at the card's speed and cross the hit line on each beat (every 4th brighter).
+  - Classic modes (stage, 60 s, all cards) judge how soon the right answer comes, as before (PERFECT / GREAT /
+    GOOD zones on the highway). A first try at beat timing there (2026-11-10) felt wrong and was taken back.
+  - Lane rush judges timing at the line: PERFECT / GREAT / GOOD within ±110/180/260, 90/150/230, 75/125/200,
+    60/105/170 ms (EASY to EXTREME), EARLY / LATE tags; a note may run past the line until the GOOD window ends.
+    A timing offset (settings, ±10 ms steps, ±200 ms) shifts the judgement; after a lane rush with 5+ hits the
+    result shows the average tap offset (rounded to 5 ms) and can apply it. Beat lines (every 4th brighter)
+    flow down at the notes' speed and cross the hit line on each beat.
   - Lane rush (mode `rush`, 60 s): the question stays on top; its four answers fall one per beat in four
     lanes; hit the right one's lane as it reaches the line. A wrong lane or a right answer let through is MISS.
     Chinese packs ask meaning → word there, so the falling answers are short.
