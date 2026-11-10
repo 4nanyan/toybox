@@ -209,5 +209,16 @@
     flushTable();
     return out + (more ? `<details class="lx-more"><summary>${esc(moreLabel)}</summary>${more}</details>` : '');
   }
-  window.ToyboxStudy = { setup, drawer, paras };
+  // Japanese sentence sources separate their word tiles with spaces (Japanese is written without them) and give a
+  // reading after kanji as 漢字{かんじ}. text: what is shown plainly, said and compared (no spaces, no readings);
+  // reading: the same in kana; html: kanji with ruby readings (escape first)
+  const KANJI_READ = /([\u3400-\u9fff\uf900-\ufaff々〆ヶ]+)\{([^}]+)\}/g;
+  const ja = {
+    text: s => s.replace(KANJI_READ, '$1').replace(/\s+/g, ''),
+    reading: s => s.replace(KANJI_READ, '$2').replace(/\s+/g, ''),
+    html: escaped => escaped.replace(KANJI_READ, '<ruby>$1<rt>$2</rt></ruby>').replace(/\s+/g, ''),
+    // Typing: katakana counts as its hiragana (phone keyboards type hiragana first), spaces and width ignored
+    fold: s => s.normalize('NFKC').replace(/\s+/g, '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60))
+  };
+  window.ToyboxStudy = { setup, drawer, paras, ja };
 })();
