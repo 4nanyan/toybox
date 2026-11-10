@@ -899,3 +899,4 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .ios-keep .intro-close { margin: -8px -4px 0 0; }
 /* Korean breaks lines between words (어절), as Korean typesetting does */
 :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+.install-go { justify-self: start; margin-top: 8px; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #2f7354; color: #fff; font-weight: 700; font-size: 15px; }
