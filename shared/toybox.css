@@ -563,7 +563,7 @@ footer.more {
   color: var(--text-3);
 }
 
-.step.live .step-num { border-color: var(--c); color: var(--c); }
+.step.live .step-num { border-color: var(--c); color: var(--c-deep, var(--c)); }
 .step.done .step-num { border-color: var(--c); background: var(--c); color: #fff; }
 .step-num svg { width: 14px; height: 14px; }
 

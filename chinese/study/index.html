@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-05.4">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-10.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -186,7 +186,7 @@
     .passage { display: grid; gap: 8px; text-align: left; width: 100%; padding: 14px 16px; border-radius: 16px; background: var(--surface-2); }
     /* In practice the whole card scrolls (question first, then the text); answers stay compact */
     .options.read-opts .opt { min-height: 50px; padding-block: 8px; }
-    .passage h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .passage h2 { margin: 0; font-size: 16px; font-weight: 800; }
     .passage-tpy { font-size: 13px; font-weight: 600; color: var(--c-ink, var(--c)); }
     .passage-zh { margin: 0; font-family: var(--ff-zh); font-size: 18px; line-height: 1.7; }
     .passage-py { margin: 0; font-size: 13px; line-height: 1.6; color: var(--c-ink, var(--c)); }
@@ -286,13 +286,13 @@
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
-  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-08.3">
+  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-10.1">
   <script src="../../shared/study.js?v=2026-11-08.1" defer></script>
 </head>
 <body>
   <header class="bar">
     <a class="icon-btn" id="back" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
-    <div class="bar-title"><strong id="title">Chinese</strong><span id="subtitle"></span></div>
+    <div class="bar-title"><h1 id="title">Chinese</h1><span id="subtitle"></span></div>
     <button type="button" class="icon-btn" id="settings-btn" aria-haspopup="true" aria-expanded="false" aria-controls="settings"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg></button>
     <div class="settings" id="settings" hidden>
           <div class="set-row set-sounds"><button type="button" class="icon-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button><button type="button" class="icon-btn" id="sound-btn"></button></div>
@@ -307,8 +307,8 @@
   <main class="page" id="page"><p class="msg">…</p></main>
 
   <script src="i18n.js?v=2026-11-08.7"></script>
-  <script src="../data/goals.js?v=2026-11-08.3"></script>
-  <script src="../data/word-notes.js?v=2026-11-08.1"></script>
+  <script src="../data/goals.js?v=2026-11-10.1"></script>
+  <script src="../data/word-notes.js?v=2026-11-10.1"></script>
   <script src="../../shared/review.js?v=2026-11-02.6"></script>
   <script>
   (() => {
@@ -481,7 +481,7 @@
       const L = LI[lang] !== undefined ? lang : 'en';
       const body = `<p lang="zh-CN" class="passage-zh">${esc(t.zh)}</p>${prefs.pinyin ? `<p class="passage-py">${esc(t.py)}</p>` : ''}
         <details><summary>${esc(T.showTr)}</summary><span>${esc(t.title[L])}. ${esc(t.tr[L])}</span></details>`;
-      return `<article class="passage"><h3><span lang="zh-CN">${esc(t.title.zh)}</span>${prefs.pinyin ? ` <span class="passage-tpy">${esc(t.title.py)}</span>` : ''}</h3>
+      return `<article class="passage"><h2><span lang="zh-CN">${esc(t.title.zh)}</span>${prefs.pinyin ? ` <span class="passage-tpy">${esc(t.title.py)}</span>` : ''}</h2>
         <button type="button" class="speak" data-say="${esc(t.zh)}">${ICON_SPEAK}${esc(T.play)}</button>
         ${folded ? `<details class="show-text"><summary>${esc(T.showText)}</summary>${body}</details>` : body}</article>`;
     }
@@ -870,7 +870,7 @@
       const sitHead = (it, i) => {
         if (kind !== 'talk' || (i && items[i - 1].sit === it.sit)) return '';
         const s = (D.situations && D.situations[it.sit]) || [];
-        return `<h3 class="sit-head">${esc(s[LI[lang] + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></h3>`;
+        return `<h2 class="sit-head">${esc(s[LI[lang] + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></h2>`;
       };
       return `${progressHtml()}${goalHtml()}<div class="grid ${isCloze() || kind === 'talk' ? 'wide' : ''}">${items.map((it, i) => sitHead(it, i) + cardHtml(it)).join('')}</div>`;
     }
@@ -1321,7 +1321,7 @@
     script.src = `../${m[1]}/data.js?v=2026-11-05.5`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-08.2`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-10.1`;
       ls.onload = () => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } };
       document.head.appendChild(ls);
     }
@@ -1339,7 +1339,7 @@
     let readingWait = null;
     if (kind === 'reading') {
       const rs = document.createElement('script');
-      rs.src = `../${m[1]}/reading.js?v=2026-11-08.1`;
+      rs.src = `../${m[1]}/reading.js?v=2026-11-10.1`;
       rs.onload = () => { if (readingWait) readingWait(); };
       rs.onerror = () => fail(T.loadFailed);
       document.head.appendChild(rs);
