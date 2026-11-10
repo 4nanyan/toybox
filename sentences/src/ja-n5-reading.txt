@@ -45,7 +45,7 @@ q|正{ただ}しい の は どれ です か。|図書館{としょかん} の 
 
 === reading.1
 title|友{とも}だち から の メッセージ|A message from a friend|Un message d'un ami|朋友发来的消息|친구에게서 온 메시지
-ja|けん、 元気{げんき}？ ゆき です。 来週{らいしゅう} の 土曜日{どようび}、 ひま？ 駅{えき} の 近{ちか}く に 新{あたら}しい ラーメン屋{や} が できた よ。 とても おいしい そう。 いっしょに 行{い}かない？ 十二時{じゅうにじ} に 駅{えき} の 北口{きたぐち} で 会{あ}おう。 その 後{あと}、 公園{こうえん} を 散歩{さんぽ} しよう。 雨{あめ} だったら、 映画{えいが} を 見{み}よう。 返事{へんじ} 待{ま}ってる ね。
+ja|けん、 元気{げんき}？ ゆき だよ。 来週{らいしゅう} の 土曜日{どようび}、 ひま？ 駅{えき} の 近{ちか}く に 新{あたら}しい ラーメン屋{や} が できた よ。 とても おいしい そう。 いっしょに 行{い}かない？ 十二時{じゅうにじ} に 駅{えき} の 北口{きたぐち} で 会{あ}おう。 その 後{あと}、 公園{こうえん} を 散歩{さんぽ} しよう。 雨{あめ} だったら、 映画{えいが} を 見{み}よう。 返事{へんじ} 待{ま}ってる ね。
 en|Hi Ken, how are you? It's Yuki. Are you free next Saturday? A new ramen place has opened near the station. Apparently it's really good. Want to go together? Let's meet at the north exit of the station at twelve. After that, let's go for a walk in the park. If it rains, let's see a film. Waiting for your reply!
 fr|Salut Ken, ça va ? C'est Yuki. Tu es libre samedi prochain ? Un nouveau restaurant de ramen a ouvert près de la gare. Il paraît qu'il est super bon. On y va ensemble ? Rendez-vous à midi à la sortie nord de la gare. Après, on pourra se promener dans le parc. S'il pleut, on ira voir un film. J'attends ta réponse !
 zh-Hans|けん，你好吗？我是ゆき。下周六有空吗？车站附近新开了一家拉面店，听说特别好吃。要不要一起去？十二点在车站北口见吧。然后我们去公园散散步。如果下雨，就去看电影吧。等你回复哦。
@@ -77,4 +77,4 @@ ko|지난 주말에 친구하고 교토에 갔어요. 토요일 아침에 신칸
 q|京都{きょうと} へ 何{なに} で 行{い}きました か。|新幹線{しんかんせん} で 行{い}きました。|飛行機{ひこうき} で 行{い}きました。|バス で 行{い}きました。|車{くるま} で 行{い}きました。
 q|お寺{てら} を いくつ 見{み}ました か。|三{みっ}つ です。|二{ふた}つ です。|四{よっ}つ です。|一{ひと}つ です。
 q|日曜日{にちようび} の 天気{てんき} は どう でした か。|雨{あめ} でした。|晴{は}れ でした。|雪{ゆき} でした。|曇{くも}り でした。
-q|正{ただ}しい の は どれ です か。|旅館{りょかん} の 晩{ばん}ご飯{はん} は おいしかった です。|東京{とうきょう} から 京都{きょうと} まで 五時間{ごじかん} でした。|お寺{てら} に は 人{ひと} が 少{すく}なかった です。|日曜日{にちようび} も お寺{てら} を 見{み}ました。
+q|正{ただ}しい の は どれ です か。|旅館{りょかん} の 晩{ばん}ご飯{はん} は おいしかった です。|東京{とうきょう} から 京都{きょうと} まで 五時間{ごじかん} でした。|お寺{てら} に は 人{ひと} が 少{すく}なかった です。|一人{ひとり} で 京都{きょうと} へ 行{い}きました。
