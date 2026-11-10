@@ -981,7 +981,10 @@
     // per language (data/<lang>-<level>.js)
     const FILE = (taught === 'en' || taught === 'fr') && ['c2', 'idioms', 'writing'].includes(m[2]) ? m[2] : `${taught}-${m[2]}`;
     script.src = `data/${FILE}.js?v=${DATA_V[FILE] || '2026-10-31.3'}`;
-    script.onload = () => {
+    // Data scripts can arrive (from the cache) before the deferred shared/study.js has run; the lesson tables and the
+    // Japanese text helpers live there, so building waits until the page has been parsed
+    const ready = f => (window.ToyboxStudy || document.readyState !== 'loading' ? f() : document.addEventListener('DOMContentLoaded', f, { once: true }));
+    script.onload = () => ready(() => {
       if (window.ToyboxReview) ToyboxReview.voiceCheck(taught, lang);
       D = window.SENTENCES;
       if (!D || !buildItems()) { D = null; fail(T.notFound); return; }
@@ -991,7 +994,7 @@
       if (lessonOf() && !mastered.size) state.mode = 'lesson';
       try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
       update();
-    };
+    });
     script.onerror = () => fail(T.loadFailed);
     document.head.appendChild(script);
   })();
