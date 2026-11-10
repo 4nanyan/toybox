@@ -1273,11 +1273,9 @@
         <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
         <span class="review-title">${T.reviewTitle}</span>
       </div>`;
-    // Nothing in the review yet: say what it does (the first-visit card already does)
-    if (!R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) {
-      if (showIntro()) return '';
-      return `<section class="review-card" aria-label="${T.reviewTitle}">${head}<p class="review-state">${T.reviewIntro}</p><p class="review-foot">${T.reviewIntroCheer}</p></section>`;
-    }
+    // Nothing in the review yet: no card, so a first visit sees the languages first (the card appears with the
+    // first item mastered)
+    if (!R.ids().some(id => REVIEW_COURSE[id.slice(0, id.indexOf('|'))])) return '';
     const due = COURSES.map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
     const done = COURSES.filter(c => !due.some(([d]) => d === c) && R.doneToday(c.id));
     const tomorrow = COURSES.reduce((n, c) => n + R.tomorrowCount(inCourse(c.id), c.id), 0);
