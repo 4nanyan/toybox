@@ -190,8 +190,9 @@
   new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
   // Lesson paragraphs (written for the repo, <b> only): a paragraph "---" folds what follows into a "more" block,
   // and paragraphs starting with "::" are table rows, their cells split by ";;" (the first row of a table is its head)
-  function paras(list, esc, moreLabel) {
-    const fmt = x => esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>');
+  // bLang: the language of the bold examples (the language taught), so screen readers say them right (WCAG 3.1.2)
+  function paras(list, esc, moreLabel, bLang) {
+    const fmt = x => esc(x).replace(/&lt;b&gt;/g, bLang ? `<b lang="${bLang}">` : '<b>').replace(/&lt;\/b&gt;/g, '</b>');
     let out = '', rows = [], more = null;
     const flushTable = () => {
       if (!rows.length) return;
