@@ -1227,14 +1227,11 @@
       <button type="button" class="intro-close" data-install="close" aria-label="${T.introClose}">×</button>
     </section>`;
   }
-  // First visit: how Toybox works in three steps, until closed or until anything has been learned
+  // How Toybox works in three steps: shown only when asked for (the link at the bottom of the home page), so the
+  // first screen keeps the languages in view
   const INTRO_KEY = 'toybox-intro-v1';
-  let introAgain = false; // opened again from the link at the bottom of the home page
-  function showIntro() {
-    if (introAgain) return true;
-    try { if (localStorage.getItem(INTRO_KEY)) return false; } catch (e) { return false; }
-    return !appKeys().some(k => { try { const v = JSON.parse(localStorage.getItem(k)); return v && Array.isArray(v.mastered) && v.mastered.length; } catch (e) { return false; } });
-  }
+  let introAgain = false;
+  const showIntro = () => introAgain;
   function introCard() {
     if (!showIntro()) return '';
     const T = TEXT[lang];
