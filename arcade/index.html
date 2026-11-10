@@ -2070,7 +2070,7 @@
         if (Math.random() >= (onBeat ? F.on : F.off) || (calmLevel && nearAnswer(t))) continue;
         const free = shuffle([0, 1, 2, 3]).filter(l => !laneBusy(l, t - pad, t + pad));
         if (!free.length) continue;
-        const hold = onBeat && Math.random() < F.hold;
+        const hold = Math.random() < F.hold;
         const len = hold ? G.beatMs * (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1) : 0;
         if (hold && laneBusy(free[0], t - pad, t + len + pad)) continue;
         G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, el: null, done: false });
