@@ -196,6 +196,7 @@
     .q-target .blank { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--c); color: var(--c); }
     .sent-options { grid-template-columns: 1fr; }
     .sent-options .opt { min-height: 52px; font-size: 16px; }
+    .sent-options.two { grid-template-columns: 1fr 1fr; }
     .build { min-height: 58px; padding: 10px; border-radius: 16px; background: var(--surface); box-shadow: inset 0 0 0 2px var(--line); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .build.is-right { box-shadow: inset 0 0 0 2px var(--good); }
     .build.is-wrong { box-shadow: inset 0 0 0 2px var(--bad); }
@@ -818,7 +819,9 @@
           ${!qz.answered && (taught === 'ko' || taught === 'ja') ? `<p class="kb-hint${qz.kbWarn ? ' warn' : ''}" role="${qz.kbWarn ? 'alert' : 'note'}">${esc(taught === 'ja' ? (qz.kbWarn ? T.kbWarnJa : T.kbHintJa) : (qz.kbWarn ? T.kbWarnKo : T.kbHintKo))}</p>` : ''}
           ${qz.answered ? '' : `<div class="actions"><button type="button" class="btn-soft" id="giveup">${esc(T.dontKnow)}</button><button type="button" class="btn-solid" id="check">${esc(T.check)}</button></div>`}`;
       }
-      return `<div class="options sent-options">${qz.options.map((o, i) => {
+      // Short key phrases sit two to a row so the sentence above keeps its room on small phones
+      const two = qz.type === 'cloze' && qz.options.every(o => plain(o).length <= 16);
+      return `<div class="options sent-options${two ? ' two' : ''}">${qz.options.map((o, i) => {
         let cls = 'opt';
         if (qz.answered && o === ans) cls += ' right';
         else if (qz.answered && i === qz.chosen) cls += ' wrong';

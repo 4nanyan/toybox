@@ -134,6 +134,8 @@
     .q-ctx > span:nth-child(2) { display: grid; gap: 2px; }
     .q-ctx .q-sent { font-size: 22px; }
     .q-ctx .speak { margin: 0; }
+    .q-ctx.slim { padding: 6px 10px; gap: 8px; }
+    .q-ctx.slim .q-sent { font-size: 17px; line-height: 1.4; }
     .opt.zh-opt.line-opt { font-size: 19px; line-height: 1.45; text-align: left; }
     .options.lines { grid-template-columns: 1fr; }
     .wtile.anchor { opacity: 0.75; cursor: default; }
@@ -169,6 +171,8 @@
     .q-mean { font-size: 22px; font-weight: 700; }
     .q-sub { font-size: 15px; color: var(--text-2); }
     .q-py { font-size: 16px; color: var(--c); font-weight: 600; }
+    /* Short phones: long HSK 4-6 lines get smaller type so the question and its answers fit one screen */
+    @media (max-height: 720px) { .q-ctx .q-sent { font-size: 19px; line-height: 1.4; } .q-sent { font-size: 22px; line-height: 1.4; } .q-py { font-size: 14px; } .q-sub { font-size: 14px; } .q-mean.talk-b { font-size: 17px; line-height: 1.4; } }
     .speak { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--c-soft); color: var(--c); font-weight: 700; font-size: 14px; }
     .speak svg { width: 18px; height: 18px; }
     .speak.big { padding: 18px 26px; font-size: 16px; }
@@ -923,7 +927,10 @@
       }
       if (kind === 'talk') {
         // The other person's line, with its pinyin and meaning, sets the scene
-        const lineA = `<span class="q-ctx"><span class="who">A</span><span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.pyA)}</span>` : ''}<span class="q-sub">${esc(it.trA[LI[lang]])}</span></span>
+        // In the order step A was already read in full, so its line stays short and B's task keeps the room
+        const slimA = qz.type === 'order';
+        const lineA = slimA ? `<span class="q-ctx slim"><span class="who">A</span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>
+          <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>` : `<span class="q-ctx"><span class="who">A</span><span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.pyA)}</span>` : ''}<span class="q-sub">${esc(it.trA[LI[lang]])}</span></span>
           <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>`;
         if (qz.type === 'reply') return `<span class="q-label">${esc(T.qReply)}</span>${lineA}`;
         if (qz.type === 'order') return `<span class="q-label">${esc(T.qOrderReply)}</span>${lineA}<span class="q-mean talk-b"><span class="who b">B</span> ${esc(it.tr[LI[lang]])}</span>`;
