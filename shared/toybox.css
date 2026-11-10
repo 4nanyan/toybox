@@ -897,3 +897,5 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .ios-keep-text b { color: var(--text); font-size: 15px; }
 .ios-keep-how { color: var(--text); font-weight: 600; }
 .ios-keep .intro-close { margin: -8px -4px 0 0; }
+/* Korean breaks lines between words (어절), as Korean typesetting does */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }

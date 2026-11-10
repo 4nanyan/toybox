@@ -138,3 +138,5 @@ body { --c-ink: var(--c); }
 }
 /* The page title in the top bar is the page's h1 */
 .bar-title h1 { margin: 0; display: block; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Korean breaks lines between words (어절), as Korean typesetting does; very long words may still wrap */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
