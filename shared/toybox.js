@@ -54,7 +54,7 @@
       reviewEnough: 'Today\'s set is plenty.', reviewMax: 'Want more? Up to',
       reviewHowTitle: "How do the boxes work?", reviewHow: ["What you master goes into box 1 and first comes back the next day.", "A right answer moves it up a box: it comes back after 1 day, 3 days, a week, 2 weeks, a month, 2 months, then 4 months.", "Right in box 7: graduated (★).", "A wrong answer moves it down two boxes and brings it back the next day.", "About 20 a day is plenty. Anything overdue can be done in extra sets of 20; nothing is pulled ahead of its day."],
       reviewEmptyBoxes: 'Empty for now: what you master lands here and comes back from the next day.',
-      iosKeepTitle: "Keep your progress on iPhone and iPad", iosKeepHow: "Tap Share, then “Add to Home Screen”.",
+      installTitle: "Install Toybox as an app", installText: "It opens full screen from your home screen, works offline for pages you have opened, and keeps your progress on this device.", installGo: "Install", iosKeepTitle: "Keep your progress on iPhone and iPad", iosKeepHow: "Tap Share, then “Add to Home Screen”.",
       introTitle: "How Toybox works", introSteps: [["Learn", "Pick a language and clear small parts, a few minutes each."], ["Review", "What you master comes back the next day, then less and less often, so it sticks."], ["Play", "Replay what you know in the arcade, a rhythm game."]], introGo: "Choose a language", introClose: "Close",
       reviewTitle: 'Today\'s review', reviewNone: 'Nothing to review today', reviewTomorrow: n => `Tomorrow: about ${n}`, reviewGrad: n => `${n} graduated`,
       cheer: {
@@ -113,7 +113,7 @@
       reviewEnough: 'La série du jour suffit.', reviewMax: 'Envie de plus ? Jusqu\'à',
       reviewHowTitle: "Comment marchent les boîtes ?", reviewHow: ["Ce que vous maîtrisez entre dans la boîte 1 et revient pour la première fois le lendemain.", "Une bonne réponse le fait monter d'une boîte : il revient après 1 jour, 3 jours, une semaine, 2 semaines, un mois, 2 mois, puis 4 mois.", "Juste en boîte 7 : acquis (★).", "Une erreur le fait descendre de deux boîtes et il revient le lendemain.", "Environ 20 par jour suffisent. Le retard peut se faire par séries de 20 ; rien n'est avancé avant son jour."],
       reviewEmptyBoxes: 'Vide pour l\'instant : ce que vous maîtrisez arrive ici et revient dès le lendemain.',
-      iosKeepTitle: "Gardez votre progression sur iPhone et iPad", iosKeepHow: "Touchez Partager, puis « Sur l’écran d’accueil ».",
+      installTitle: "Installer Toybox comme une app", installText: "Elle s’ouvre en plein écran depuis l’écran d’accueil, fonctionne hors ligne pour les pages déjà ouvertes et garde votre progression sur cet appareil.", installGo: "Installer", iosKeepTitle: "Gardez votre progression sur iPhone et iPad", iosKeepHow: "Touchez Partager, puis « Sur l’écran d’accueil ».",
       introTitle: "Comment marche Toybox", introSteps: [["Apprendre", "Choisissez une langue et terminez de petites parties, quelques minutes chacune."], ["Réviser", "Ce que vous maîtrisez revient le lendemain, puis de moins en moins souvent, pour rester."], ["Jouer", "Rejouez ce que vous savez dans l'arcade, un jeu de rythme."]], introGo: "Choisir une langue", introClose: "Fermer",
       reviewTitle: 'Révision du jour', reviewNone: 'Rien à réviser aujourd\'hui', reviewTomorrow: n => `Demain : environ ${n}`, reviewGrad: n => `${n} acquis`,
       cheer: {
@@ -172,7 +172,7 @@
       reviewEnough: '完成今天的量就足够了。', reviewMax: '还想多做？最多',
       reviewHowTitle: "盒子是怎么运作的？", reviewHow: ["掌握的内容会放进盒子 1，第二天第一次出现。", "答对就升一个盒子：之后分别在 1 天、3 天、1 周、2 周、1 个月、2 个月、4 个月后再出现。", "在盒子 7 答对就毕业（★）。", "答错会降两个盒子，第二天再出现。", "每天 20 个左右就足够了。逾期的可以每次再做 20 个；不会提前做还没到期的。"],
       reviewEmptyBoxes: '现在还是空的：掌握的内容会放到这里，第二天起开始复习。',
-      iosKeepTitle: "在 iPhone 和 iPad 上保住进度", iosKeepHow: "点“分享”，再选“添加到主屏幕”。",
+      installTitle: "把 Toybox 安装成应用", installText: "从主屏幕全屏打开，已打开过的页面离线也能用，进度保存在这台设备上。", installGo: "安装", iosKeepTitle: "在 iPhone 和 iPad 上保住进度", iosKeepHow: "点“分享”，再选“添加到主屏幕”。",
       introTitle: "Toybox 怎么用", introSteps: [["学习", "选一门语言，完成一个个小部分，每个只要几分钟。"], ["复习", "掌握的内容第二天会再出现，之后间隔越来越长，帮你记牢。"], ["玩", "在街机里用节奏游戏重温学过的内容。"]], introGo: "选择语言", introClose: "关闭",
       reviewTitle: '今日复习', reviewNone: '今天没有要复习的', reviewTomorrow: n => `明天约 ${n} 个`, reviewGrad: n => `已毕业 ${n} 个`,
       cheer: {
@@ -231,7 +231,7 @@
       reviewEnough: '今日の分だけで十分です。', reviewMax: 'もっとやるなら最大',
       reviewHowTitle: "箱はどう動くの？", reviewHow: ["覚えたものは箱1に入り、翌日はじめて出てきます。", "正解すると次の箱へ：1日、3日、1週間、2週間、1か月、2か月、4か月後にまた出てきます。", "箱7で正解すると卒業（★）です。", "間違えると箱が2つ下がり、翌日また出てきます。", "1日20問ほどで十分です。期限を過ぎた分は20問ずつ追加でできます。期限前のものを前倒しすることはありません。"],
       reviewEmptyBoxes: '今はまだ空です。覚えたものがここに入り、翌日から復習に出てきます。',
-      iosKeepTitle: "iPhone・iPadで記録を守る", iosKeepHow: "共有ボタンをタップして「ホーム画面に追加」を選びます。",
+      installTitle: "Toybox をアプリとしてインストール", installText: "ホーム画面から全画面で開き、一度開いたページはオフラインでも使えます。記録はこの端末に保存されます。", installGo: "インストール", iosKeepTitle: "iPhone・iPadで記録を守る", iosKeepHow: "共有ボタンをタップして「ホーム画面に追加」を選びます。",
       introTitle: "Toyboxの使い方", introSteps: [["学ぶ", "言語を選んで、数分で終わる小さなパートを進めます。"], ["復習", "覚えたものは翌日また出てきて、だんだん間隔が空いていきます。"], ["遊ぶ", "覚えたことをアーケードのリズムゲームでおさらい。"]], introGo: "言語を選ぶ", introClose: "閉じる",
       reviewTitle: '今日の復習', reviewNone: '今日の復習はありません', reviewTomorrow: n => `明日は約${n}問`, reviewGrad: n => `卒業 ${n}`,
       cheer: {
@@ -290,7 +290,7 @@
       reviewEnough: '오늘 분량만 해도 충분해요.', reviewMax: '더 하려면 최대',
       reviewHowTitle: "복습 상자는 어떻게 움직여요?", reviewHow: ["외운 건 상자 1에 들어가고 다음 날 처음 나와요.", "맞히면 한 상자 올라가요. 1일, 3일, 1주, 2주, 1달, 2달, 4달 뒤에 다시 나와요.", "상자 7에서 맞히면 졸업(★)이에요.", "틀리면 두 상자 내려가고 다음 날 다시 나와요.", "하루 20개 정도면 충분해요. 밀린 건 원하면 20개씩 더 할 수 있고, 날짜가 안 된 건 미리 당기지 않아요."],
       reviewEmptyBoxes: '아직 비어 있어요. 외운 건 여기 쌓이고 다음 날부터 복습에 나와요.',
-      iosKeepTitle: "아이폰·아이패드에서 기록 지키기", iosKeepHow: "공유 버튼을 누르고 \"홈 화면에 추가\"를 고르세요.",
+      installTitle: "Toybox를 앱으로 설치하기", installText: "홈 화면에서 전체 화면으로 열리고, 한 번 연 페이지는 오프라인에서도 쓸 수 있으며, 기록은 이 기기에 저장돼요.", installGo: "설치", iosKeepTitle: "아이폰·아이패드에서 기록 지키기", iosKeepHow: "공유 버튼을 누르고 \"홈 화면에 추가\"를 고르세요.",
       introTitle: "Toybox는 이렇게 써요", introSteps: [["배우기", "언어를 골라 몇 분짜리 작은 파트를 하나씩 끝내요."], ["복습", "외운 건 다음 날 다시 나오고, 점점 간격을 늘려 오래 기억하게 해요."], ["놀기", "배운 걸 아케이드 리듬 게임으로 다시 즐겨요."]], introGo: "언어 고르기", introClose: "닫기",
       reviewTitle: '오늘의 복습', reviewNone: '오늘은 복습할 게 없어요', reviewTomorrow: n => `내일 약 ${n}개`, reviewGrad: n => `졸업 ${n}개`,
       cheer: {
@@ -335,6 +335,7 @@
   // BEGIN READING_TITLES (written by chinese/tools/build_reading.py; do not edit by hand)
   const READING_TITLES = {
     'zh-hsk1': [{"en":"Family, shopping and daily life","fr":"Famille, courses et vie quotidienne","zh-Hans":"家人、购物和日常","ja":"家族・買い物・毎日の生活","ko":"가족, 쇼핑, 일상"}],
+    'zh-hsk2': [{"en":"Travel, health and everyday life","fr":"Voyages, santé et vie quotidienne","zh-Hans":"旅游、看病和日常生活","ja":"旅行・病院・毎日の生活","ko":"여행, 병원, 일상생활"}],
   };
   // END READING_TITLES
   Object.entries(READING_TITLES).forEach(([k, t]) => { if (PART_TITLES[k]) PART_TITLES[k].reading = t; });
@@ -1192,16 +1193,38 @@
     }
     return R.doneToday(c.id) ? `<p class="review-done" style="${colorVars(zh)}">${ICON_CHECK} ${label}${T.reviewDone}</p>` : '';
   }
-  // iPhone and iPad in Safari: saved progress can be cleared after a week without a visit, unless Toybox is on the Home Screen
-  const IOS_KEY = 'toybox-ios-keep-v1';
+  // Install as an app (manifest + sw.js). Browsers that can install (Chrome, Edge, Samsung Internet…) fire
+  // beforeinstallprompt: the home page then offers an Install button that opens the browser's own prompt. iPhone and
+  // iPad have no such event, so they get the steps instead (there Safari can also clear progress after a week without
+  // a visit unless Toybox is on the Home Screen). Nothing shows once Toybox runs as an app or the card is closed.
+  const IOS_KEY = 'toybox-ios-keep-v1', INSTALL_KEY = 'toybox-install-v1';
+  let installPrompt = null;
+  const runningAsApp = () => { try { return navigator.standalone === true || matchMedia('(display-mode: standalone)').matches; } catch (e) { return false; } };
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); installPrompt = e;
+    if (document.body && document.body.dataset.page === 'home') render();
+  });
+  window.addEventListener('appinstalled', () => { installPrompt = null; try { localStorage.setItem(INSTALL_KEY, '1'); } catch (e) {} if (document.body && document.body.dataset.page === 'home') render(); });
   function iosCard() {
-    if (!isIOS) return '';
+    if (runningAsApp()) return '';
+    if (!isIOS) return installCard();
     try { if (localStorage.getItem(IOS_KEY)) return ''; } catch (e) { return ''; }
     const T = TEXT[lang];
     return `<section class="ios-keep" aria-labelledby="ios-keep-title">
       <span class="ios-keep-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></span>
       <span class="ios-keep-text"><b id="ios-keep-title">${T.iosKeepTitle}</b><span>${T.iosTip}</span><span class="ios-keep-how">${T.iosKeepHow}</span></span>
       <button type="button" class="intro-close" data-ios="close" aria-label="${T.introClose}">×</button>
+    </section>`;
+  }
+  function installCard() {
+    if (!installPrompt) return '';
+    try { if (localStorage.getItem(INSTALL_KEY)) return ''; } catch (e) { return ''; }
+    const T = TEXT[lang];
+    return `<section class="ios-keep" aria-labelledby="install-title">
+      <span class="ios-keep-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 11l4 4 4-4"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg></span>
+      <span class="ios-keep-text"><b id="install-title">${T.installTitle}</b><span>${T.installText}</span>
+        <button type="button" class="install-go" data-install="go">${T.installGo}</button></span>
+      <button type="button" class="intro-close" data-install="close" aria-label="${T.introClose}">×</button>
     </section>`;
   }
   // First visit: how Toybox works in three steps, until closed or until anything has been learned
@@ -1224,6 +1247,16 @@
   function bindIntro(app) {
     const ios = app.querySelector('[data-ios]');
     if (ios) ios.addEventListener('click', () => { try { localStorage.setItem(IOS_KEY, '1'); } catch (e) {} render(); });
+    app.querySelectorAll('[data-install]').forEach(btn => btn.addEventListener('click', () => {
+      if (btn.dataset.install === 'go' && installPrompt) {
+        const p = installPrompt; installPrompt = null;
+        p.prompt();
+        if (p.userChoice) p.userChoice.then(() => render()).catch(() => render()); else render();
+        return;
+      }
+      try { localStorage.setItem(INSTALL_KEY, '1'); } catch (e) {}
+      render();
+    }));
     app.querySelectorAll('[data-intro]').forEach(btn => btn.addEventListener('click', () => {
       if (btn.dataset.intro === 'again') { introAgain = true; render(); const c = document.querySelector('.intro'); if (c) c.scrollIntoView({ block: 'center' }); return; }
       try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
