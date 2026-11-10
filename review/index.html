@@ -422,23 +422,28 @@
       {
         // Sentence app: English and French sentences (column 0 English, 1 French; translations in the others)
         // Spanish data keeps its own column order (D.cols: es, en, fr, zh-Hans, ja, ko) in data/es-<level>.js
-        re: /^(en|fr|es|ko)-(a1|a2|b1|b2|c2|idioms|writing|topik[1-6])-([a-z]+)-(\d{1,2})-v1$/,
-        course: m => ({ en: 'english', fr: 'french', es: 'spanish', ko: 'korean' }[m[1]]),
-        file: m => (m[1] === 'es' || m[1] === 'ko' ? `../sentences/data/${m[1]}-${m[2]}.js?v=${SENT_V[m[1] + '-' + m[2]] || '2026-11-08.1'}` : `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-06.1' : '2026-10-31.3'}`), global: 'SENTENCES',
+        re: /^(en|fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|idioms|writing|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})-v1$/,
+        course: m => ({ en: 'english', fr: 'french', es: 'spanish', ko: 'korean', ja: 'japanese' }[m[1]]),
+        // English and French share their C2, idioms and writing sets; every other level has a file per language
+        file: m => (!(['en', 'fr'].includes(m[1]) && ['c2', 'idioms', 'writing'].includes(m[2])) ? `../sentences/data/${m[1]}-${m[2]}.js?v=${SENT_V[m[1] + '-' + m[2]] || '2026-11-08.1'}` : `../sentences/data/${m[2]}.js?v=${m[2] === 'c2' ? '2026-11-06.1' : '2026-10-31.3'}`), global: 'SENTENCES',
         items(D, m) {
           const col = D.cols ? D.cols.indexOf(m[1]) : m[1] === 'en' ? 0 : 1, { start, rows } = slice(D.rows[m[3]], D.parts[m[3]], Number(m[4]));
           // Reading questions: [text, [en q, right, 3 wrong], [fr q, right, 3 wrong]]
           if (D.texts && D.texts[m[3]]) return rows.map((r, i) => ({ key: `s${start + i + 1}`, reading: true, q: r[col + 1], text: r[col + 1][1], passage: D.texts[m[3]][r[0]] }));
-          return rows.map((r, i) => ({ key: `s${start + i + 1}`, raw: r[col], text: plain(r[col]), chunk: (r[col].match(/\[([^\]]+)\]/) || [, ''])[1], row: r, cols: D.cols }));
+          // Japanese: plain text without tile spaces or readings (shown with ruby where the raw text is shown)
+          const J = m[1] === 'ja' && window.ToyboxStudy ? ToyboxStudy.ja.text : x => x;
+          return rows.map((r, i) => ({ key: `s${start + i + 1}`, raw: r[col], text: J(plain(r[col])), chunk: J((r[col].match(/\[([^\]]+)\]/) || [, ''])[1]), row: r, cols: D.cols }));
         },
         ask(it, part, m) {
           const tl = m[1];
+          const show = raw => (tl === 'ja' && window.ToyboxStudy ? ToyboxStudy.ja.html(esc(raw)) : esc(raw));
+          const say = raw => (tl === 'ja' && window.ToyboxStudy ? ToyboxStudy.ja.text(raw) : raw);
           if (it.reading) {
             // The question again, with its text (to read or hear) under it
             const p = it.passage;
             return { label: '', options: four(it.q[1], it.q.slice(2, 5)), answer: it.q[1], optLang: tl, lines: true,
               after: `<span class="after-target" lang="${tl}">${esc(it.q[1])}</span>`,
-              prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${esc(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${esc(p.title[tl])}</b><br>${esc(p.body[tl])}</span>${speakBtn(p.body[tl])}` };
+              prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${esc(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${esc(p.title[tl])}</b><br>${show(p.body[tl])}</span>${speakBtn(say(p.body[tl]))}` };
           }
           const others = part.items.filter(x => x !== it), tr = x => plain(x.row[x.cols ? x.cols.indexOf(lang) : COL()]);
           const after = `<span class="after-target" lang="${tl}">${esc(it.text)}</span><span>${esc(tr(it))}</span>`;
@@ -451,7 +456,7 @@
               return opens(it.raw) ? n.charAt(0).toLocaleUpperCase(tl) + n.slice(1) : n; };
             const ans = fit(it), pool = [...new Set(withChunk.map(fit))].filter(o => o.toLowerCase() !== ans.toLowerCase());
             return { label: T.qCloze, options: four(ans, pool), answer: ans, optLang: tl, lines: true, say: it.text, after,
-              prompt: done => `<span class="q-line" lang="${tl}">${esc(it.raw).replace(/\[[^\]]+\]/, `<span class="blank">${done ? esc(it.chunk) : '&nbsp;'}</span>`)}</span><span class="q-sub">${esc(tr(it))}</span>` };
+              prompt: done => `<span class="q-line" lang="${tl}">${show(it.raw).replace(/\[[^\]]+\]/, `<span class="blank">${done ? esc(it.chunk) : '&nbsp;'}</span>`)}</span><span class="q-sub">${esc(tr(it))}</span>` };
           }
           if (r < 0.67) {
             return { label: T.qPick, options: four(it.text, others.map(x => x.text)), answer: it.text, optLang: tl, lines: true, say: it.text, after,
