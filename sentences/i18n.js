@@ -67,6 +67,7 @@ window.I18N = {
       confirmReset: 'Reset this part? Its mastered sentences and their review schedule will be deleted. This cannot be undone.',
       back: 'Back',
       how: 'Each sentence goes through 4 steps: choose it, fill in the key phrase, put it in order, then type it. A mistake takes it back one step. In long sentences you type only the key phrase.',
+      howWords: 'Each word goes through 3 steps: choose it from its meaning, choose its meaning, then type it. A mistake takes it back one step.',
       notFound: 'This part does not exist.',
       loadFailed: 'Could not load this part. Check the connection and try again.'
     },
@@ -128,6 +129,7 @@ window.I18N = {
       confirmReset: 'Réinitialiser cette partie ? Les phrases apprises et leur calendrier de révision seront supprimés. Action irréversible.',
       back: 'Retour',
       how: 'Chaque phrase passe par 4 étapes : la choisir, compléter l\'expression clé, remettre les mots dans l\'ordre, puis l\'écrire. Une erreur fait reculer d\'une étape. Dans les phrases longues, on écrit seulement l\'expression clé.',
+      howWords: 'Chaque mot passe par 3 étapes : le choisir d\'après son sens, choisir son sens, puis le taper. Une erreur le fait reculer d\'une étape.',
       notFound: 'Cette partie n\'existe pas.',
       loadFailed: 'Impossible de charger cette partie. Vérifiez la connexion et réessayez.'
     },
@@ -189,6 +191,7 @@ window.I18N = {
       confirmReset: '要重置这一部分吗？已掌握的句子和复习计划都会被删除，无法恢复。',
       back: '返回',
       how: '每个句子要经过 4 步：选择句子、填入关键表达、排列单词、最后写出来。答错会退回一步。长句只需写出关键表达。',
+      howWords: '每个词有 3 步：根据意思选出这个词，选出它的意思，然后把它打出来。答错会退回一步。',
       notFound: '没有这一部分。',
       loadFailed: '无法加载这一部分。请检查网络后再试。'
     },
@@ -250,6 +253,7 @@ window.I18N = {
       confirmReset: 'このパートをリセットしますか？覚えた文と復習の予定が削除されます。元に戻せません。',
       back: '戻る',
       how: '各文は4つのステップで覚えます：文を選ぶ、キーフレーズを入れる、並べ替える、最後に書く。間違えると1つ前に戻ります。長い文はキーフレーズだけを書きます。',
+      howWords: '単語ごとに3ステップ：意味から単語を選ぶ、単語の意味を選ぶ、入力する。間違えると1ステップ戻ります。',
       notFound: 'このパートはありません。',
       loadFailed: 'このパートを読み込めませんでした。接続を確認してもう一度お試しください。'
     },
@@ -311,6 +315,7 @@ window.I18N = {
       confirmReset: '이 파트를 초기화할까요? 외운 문장과 복습 일정이 지워져요. 되돌릴 수 없어요.',
       back: '뒤로',
       how: '문장마다 4단계를 거쳐요: 문장 고르기, 핵심 표현 채우기, 순서대로 놓기, 직접 쓰기. 틀리면 한 단계 뒤로 가요. 긴 문장은 핵심 표현만 써요.',
+      howWords: '단어마다 3단계예요: 뜻을 보고 단어 고르기, 단어의 뜻 고르기, 입력하기. 틀리면 한 단계 뒤로 가요.',
       notFound: '없는 파트예요.',
       loadFailed: '이 파트를 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.'
     }
