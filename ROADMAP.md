@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-4 (+ lessons, reading); typing for HSK 1-6 | HSK 5-6 lessons and reading; example parts beyond HSK 1 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6 | Example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1 | B2 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -36,7 +36,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
 | `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45, lessons of 12 + 12 sections), 2 conversation parts (60 exchanges, lessons of 5 + 5 sections), reading and listening (6 texts, 24 questions) |
 | `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
-| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges) |
+| `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
@@ -803,10 +803,14 @@ continue the next unfinished step." Update the tables above when a step goes liv
   - Chinese HSK 5 complete and live: `chinese/study/lessons/hsk5-grammar.js` (23 sections, the cut-off draft repaired),
     `hsk5-talk.js` (10 sections, one per situation), `chinese/data/src/hsk5-reading.txt` (6 texts of 208-223
     characters, main-idea and inference questions), proofread once, reading goal in part-goals.txt.
-  - Chinese HSK 6 grammar lessons, conversation lessons and reading are being written; check which of
-    `chinese/study/lessons/hsk{4,5,6}-{grammar,talk}.js` and `chinese/data/src/hsk{4,5,6}-reading.txt` exist and are
-    complete (every pattern / exchange covered), finish what is missing, proofread, then go live per level as
-    "To finish a Chinese level" says (a reading goal line in part-goals.txt for each).
+  - Chinese HSK 6 complete and live: `chinese/study/lessons/hsk6-grammar.js` (11 + 12 sections, every pattern in
+    one section; en, fr, ja, ko; tables of at most 3 columns under the fold; common mistakes per reader's language;
+    the few words above HSK 6 in explanations are labelled HSK 7–9), `hsk6-talk.js` (10 sections, one per situation,
+    with hedged usage and culture notes), `chinese/data/src/hsk6-reading.txt` (6 texts of 253-269 characters in
+    HSK 1-6 words: working from home, an old street, sleeping badly, Peking opera, a product recall, a grandmother
+    with a smartphone; questions for the details, main idea, inference and attitude), the `zh-hsk6 reading 1` goal
+    line; bold examples checked word by word against the HSK 1-6 lists; proofread once by the writer, not yet by
+    native speakers. HSK 1-6 lessons and reading are now all live.
   - Tools: `chinese/tools/build_reading.py <N> --no-catalog` checks a reading draft without touching
     shared/toybox.js; `sentences/tools/golive.py <level> <step id> <folder> <previous folder>` takes a sentences
     level live (build with catalog, copy the previous level page, link the step), e.g.
@@ -935,7 +939,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
-- Chinese HSK 6 (HSK 5 done); then example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1); later HSK 7-9.
+- Chinese: example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1; HSK 1-6 lessons and reading are done); later HSK 7-9.
 - Paused for the other courses: French A1 proofread, English A2, French A2, Japanese N4.
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
