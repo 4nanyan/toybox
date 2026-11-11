@@ -615,6 +615,10 @@ items and arcade records of the old steps are deleted from the browser on the ne
      reference level descriptions), about 40-60 points per level.
    - One shared app for English and French words and grammar (`?set=en-a1-words-1`), built like
      `chinese/study/`, taking part in the spaced review; the existing sentences app keeps the phrases.
+Course page review boxes (2026-11-11): folded into one line ("Review boxes · 20 items · about 2 tomorrow" and a
+small strip of the eight boxes); a tap opens the chart and how it works, and the open state is remembered
+(`toybox-dist-open`). Nothing is shown until something is in review; the due-today banner is unchanged.
+
 8. **Level test (live 2026-11-11, `placement/?c=<course>`)**: a link on every course page with a words part
    ("Not sure where to start?"). Multistage: each level step with words parts asks up to 6 word meanings (4
    options and "I don't know"); 5 right passes and moves up, 2 wrong stops. Passed levels and the script step

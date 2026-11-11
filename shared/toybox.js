@@ -1363,21 +1363,33 @@
     const T = TEXT[lang];
     return `<details class="review-how"><summary>${T.reviewHowTitle}</summary><ul>${T.reviewHow.map(x => `<li>${x}</li>`).join('')}</ul></details>`;
   }
+  // The review boxes: one quiet line (how many items, how many tomorrow, a small strip of the eight boxes) that opens
+  // into the full chart and how it works. Nothing at all until something is in review; the open state is remembered
+  const DIST_OPEN = 'toybox-dist-open';
   function reviewDist(c) {
     const R = window.ToyboxReview;
     if (!R) return '';
-    const d = R.distribution(inCourse(c.id));
-    const T = TEXT[lang], max = Math.max(...d.slice(1), 1);
-    // Empty boxes are shown too, so the review is visible from the first visit
-    const empty = !d.slice(1).some(Boolean);
+    const d = R.distribution(inCourse(c.id)).slice(1);
+    const total = d.reduce((a, b) => a + b, 0);
+    if (!total) return '';
+    const T = TEXT[lang], max = Math.max(...d, 1);
     const name = i => (i === 8 ? T.gradLabel : T.boxLabel(i));
-    return `<div class="review-dist" role="img" aria-label="${T.reviewBoxes}: ${d.slice(1).map((v, i) => `${name(i + 1)} ${v}`).join(', ')}">
-      <span class="review-dist-title">${T.reviewBoxes}${(t => (t ? ` · ${T.reviewTomorrow(t)}` : ''))(R.tomorrowCount(inCourse(c.id), c.id))}</span>
-      <span class="review-dist-bars" aria-hidden="true">${d.slice(1).map((v, i) => `<span class="${i === 7 ? 'g' : ''}" style="--i:${i};height:${v ? Math.max(8, Math.round((v / max) * 100)) : 4}%"></span>`).join('')}</span>
-      <span class="review-dist-nums" aria-hidden="true">${d.slice(1).map((v, i) => `<span>${i === 7 ? '★' : i + 1}<b>${v}</b></span>`).join('')}</span>
-      ${empty ? `<span class="review-dist-empty">${T.reviewEmptyBoxes}</span>` : ''}
-    </div>${reviewHow()}`;
+    const tmr = R.tomorrowCount(inCourse(c.id), c.id);
+    let open = false;
+    try { open = localStorage.getItem(DIST_OPEN) === '1'; } catch (e) {}
+    const bars = cls => `<span class="${cls}" aria-hidden="true">${d.map((v, i) => `<span class="${i === 7 ? 'g' : ''}" style="--i:${i};height:${v ? Math.max(cls === 'review-dist-bars' ? 8 : 18, Math.round((v / max) * 100)) : 4}%"></span>`).join('')}</span>`;
+    return `<details class="review-dist"${open ? ' open' : ''}>
+      <summary><span class="review-dist-title">${T.reviewBoxes}</span>
+        <span class="review-dist-sum">${T.items(total)}${tmr ? ` · ${T.reviewTomorrow(tmr)}` : ''}</span>
+        ${bars('review-dist-mini')}${ICON_CHEVRON}</summary>
+      <div class="review-dist-body" role="img" aria-label="${T.reviewBoxes}: ${d.map((v, i) => `${name(i + 1)} ${v}`).join(', ')}">
+        ${bars('review-dist-bars')}
+        <span class="review-dist-nums" aria-hidden="true">${d.map((v, i) => `<span>${i === 7 ? '★' : i + 1}<b>${v}</b></span>`).join('')}</span>
+      </div>
+      ${reviewHow()}
+    </details>`;
   }
+
 
   function renderHome() {
     const T = TEXT[lang];
@@ -1654,6 +1666,8 @@
     });
     if (page === 'home') { bindBackup(app); bindIntro(app); bindChoose(app); }
     if (page === 'level') bindJump(app);
+    const dist = app.querySelector('.review-dist');
+    if (dist) dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} });
   }
 
   // Edit mode: every course card turns into a switch; a hidden one fades, and the last one shown cannot be hidden
