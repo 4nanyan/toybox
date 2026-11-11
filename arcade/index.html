@@ -2478,7 +2478,8 @@
       }
       let best = null;
       G.rnotes.forEach(n => { if (!n.done && !n.holding && !n.fp && n.el && n.kind !== 'qbar' && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
-      if (!best) return; // nothing near the line in this lane: the tap does nothing
+      // Nothing near the line in this lane: an empty press, unless it follows a slide being held (moving to its next lane)
+      if (!best) { if (!G.rnotes.some(n => n.path && n.holding && !n.done)) emptyTap(lane); return; }
       const off = t - best.arrive, grade = gradeOf(off);
       // A flick waits for its swipe (or Space), graded now on the press
       if (best.flick) {
@@ -2528,6 +2529,16 @@
       laneJudge(grade, lane == null ? n.lane : lane);
       renderLiveRank();
       if (ok && isMilestone(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
+    }
+    // A press with no note near the line in its lane breaks the combo and costs half a missed note's life, so pressing
+    // every lane at once (or at random) loses instead of catching every note. It is not counted as a MISS in the stats
+    function emptyTap(lane) {
+      if (G.combo >= 5) shatter(G.combo);
+      G.combo = 0; G.empty = (G.empty || 0) + 1;
+      Audio.scratch(); buzz(15);
+      setFever(); lifeStep('MISS', 0.25); renderCombo();
+      laneJudge('MISS', lane);
+      renderLiveRank();
     }
     // A question bar judged: the full points (x2 gold, x1.5 FINAL); after a MISS the right pad lights up
     function rushResolve(grade, n, lane) {
