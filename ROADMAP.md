@@ -615,6 +615,11 @@ items and arcade records of the old steps are deleted from the browser on the ne
      reference level descriptions), about 40-60 points per level.
    - One shared app for English and French words and grammar (`?set=en-a1-words-1`), built like
      `chinese/study/`, taking part in the spaced review; the existing sentences app keeps the phrases.
+Sound effects on iPhone (2026-11-11, shared/cafe.js): without background music nothing kept the audio going, so it
+now starts only on a finished tap (touchend, pointerup, click, key), not on a finger going down, and a context still
+stuck a second after a tap (iOS "interrupted") is rebuilt at the next tap. Hover styles on answers apply only with a
+mouse (`@media (hover: hover)`), so no outline stays on the next card under the finger.
+
 Course page review boxes (2026-11-11): folded into one line ("Review boxes · 20 items · about 2 tomorrow" and a
 small strip of the eight boxes); a tap opens the chart and how it works, and the open state is remembered
 (`toybox-dist-open`). Nothing is shown until something is in review; the due-today banner is unchanged.

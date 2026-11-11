@@ -3,7 +3,7 @@
 // The study apps have no background music (taken out 2026-11-11: it did not help learning); the arcade keeps its own.
 (() => {
   'use strict';
-  let ctx = null, out = null, noiseBuf = null;
+  let ctx = null, out = null, noiseBuf = null, stuckSince = 0;
 
   function init() {
     // iPhone and iPad: play even with the silent switch on (only touch devices; desktop Safari keeps its default)
@@ -32,12 +32,21 @@
     return true;
   }
   const running = () => ctx && ctx.state === 'running';
-  // Called on every tap, click and key press: Safari only starts (or restarts) audio inside one. A silent
-  // one-sample buffer is the long-standing way to unlock older Safari
+  // Called at the end of every tap, click and key press: Safari (iPhone, iPad) only starts audio inside one of
+  // these, not on a finger going down. A silent one-sample buffer is the long-standing way to unlock it.
+  // Without background music nothing keeps the audio going, so after spoken words, a call or the screen locking
+  // iOS can leave it "interrupted" for good: if it is still not running at the next tap, it is built afresh there
   function unlock() {
+    // (one tap fires several of these events, so only a context still stuck a second after an earlier tap is rebuilt)
+    if (ctx && !running() && stuckSince && Date.now() - stuckSince > 1000) {
+      try { ctx.close(); } catch (e) {}
+      ctx = null; stuckSince = 0;
+    }
     if (!init()) return;
-    if (running()) return;
+    if (running()) { stuckSince = 0; return; }
+    if (!stuckSince) stuckSince = Date.now();
     try { const b = ctx.createBufferSource(); b.buffer = ctx.createBuffer(1, 1, 22050); b.connect(ctx.destination); b.start(0); } catch (e) {}
+    ctx.resume().then(() => { if (running()) stuckSince = 0; }).catch(() => {});
   }
 
   function env(node, dest, t, vol, attack, dur) {
@@ -57,7 +66,7 @@
   function marimba(freqs, gap, vol) {
     if (!init()) return;
     // Not running yet (the first tap, or Safari interrupted it): play as soon as it resumes, if that is quick
-    if (!running()) { const asked = Date.now(); ctx.resume().then(() => { if (running() && Date.now() - asked < 400) marimba(freqs, gap, vol); }).catch(() => {}); return; }
+    if (!running()) { const asked = Date.now(); ctx.resume().then(() => { if (running() && Date.now() - asked < 700) marimba(freqs, gap, vol); }).catch(() => {}); return; }
     const t0 = ctx.currentTime;
     freqs.forEach((f, i) => {
       const t = t0 + i * (gap || 0.08);
@@ -74,7 +83,7 @@
     marimba([620 * Math.pow(1.06, Math.min((n || 1) - 1, 10))], 0, 0.18);
   }
 
-  ['pointerdown', 'click', 'touchend', 'keydown'].forEach(ev => document.addEventListener(ev, unlock, { passive: true }));
+  ['touchend', 'pointerup', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, unlock, { passive: true, capture: true }));
   // Older pages may still carry a music button: take it away
   const dropButton = () => { const b = document.getElementById('cafe-btn'); if (b) b.remove(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dropButton); else dropButton();

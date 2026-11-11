@@ -834,9 +834,12 @@
       transition: transform 0.15s var(--ease), border-color 0.15s, background 0.15s, opacity 0.2s;
     }
 
-    .option:hover:not(:disabled) {
-      border-color: var(--text);
-      transform: translateY(-1px);
+    /* Hover only with a mouse: on a touch screen the outline would stay on the next card's answer under the finger */
+    @media (hover: hover) {
+      .option:hover:not(:disabled) {
+        border-color: var(--text);
+        transform: translateY(-1px);
+      }
     }
 
     .option:active:not(:disabled) { transform: scale(0.98); }
@@ -1243,7 +1246,7 @@
     .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.4">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.5">
   <script src="../shared/study.js?v=2026-11-11.1" defer></script>
 </head>
 <body>
@@ -2409,6 +2412,6 @@
     render();
     if (window.ToyboxReview) ToyboxReview.voiceCheck('ja', lang);
   </script>
-  <script src="../shared/cafe.js?v=2026-11-11.1"></script>
+  <script src="../shared/cafe.js?v=2026-11-11.2"></script>
 </body>
 </html>
