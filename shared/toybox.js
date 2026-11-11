@@ -26,6 +26,7 @@
       items: n => `${n} items`,
       lessonCards: n => `Lesson (${n} cards)`,
       mastered: (d, t) => `${d}/${t} mastered`,
+      skipped: 'Skipped', placeAsk: 'Not sure where to start? Take the level test', placeMeta: 'About 3 minutes · nothing is saved until you choose', placeDone: n => `Level test: ${n} skipped`, placeAgain: 'Retake',
       notStarted: 'Not started',
       done: 'Done',
       soon: 'Coming soon',
@@ -86,6 +87,7 @@
       items: n => `${n} éléments`,
       lessonCards: n => `Leçon (${n} fiches)`,
       mastered: (d, t) => `${d}/${t} maîtrisés`,
+      skipped: 'Passé', placeAsk: 'Vous ne savez pas où commencer ? Faites le test de niveau', placeMeta: 'Environ 3 minutes · rien n’est enregistré avant votre choix', placeDone: n => `Test de niveau : ${n} passé`, placeAgain: 'Refaire',
       notStarted: 'Pas encore commencé',
       done: 'Terminé',
       soon: 'Bientôt',
@@ -146,6 +148,7 @@
       items: n => `${n} 项`,
       lessonCards: n => `讲解 ${n} 张`,
       mastered: (d, t) => `已掌握 ${d}/${t}`,
+      skipped: '已跳过', placeAsk: '不知道从哪里开始？做个水平测试', placeMeta: '约 3 分钟 · 你选择之前不会保存任何内容', placeDone: n => `水平测试：已跳过${n}`, placeAgain: '重新测试',
       notStarted: '尚未开始',
       done: '已完成',
       soon: '即将推出',
@@ -206,6 +209,7 @@
       items: n => `${n}項目`,
       lessonCards: n => `レッスン ${n}枚`,
       mastered: (d, t) => `${d}/${t} 覚えた`,
+      skipped: 'スキップ', placeAsk: 'どこから始めるか迷ったら、レベルテスト', placeMeta: '約3分 · 選ぶまで何も保存されません', placeDone: n => `レベルテスト：${n}をスキップ`, placeAgain: 'もう一度',
       notStarted: '未開始',
       done: '完了',
       soon: '準備中',
@@ -266,6 +270,7 @@
       items: n => `${n}개`,
       lessonCards: n => `강의 ${n}장`,
       mastered: (d, t) => `${d}/${t} 외움`,
+      skipped: '건너뜀', placeAsk: '어디서 시작할지 모르겠다면 레벨 테스트', placeMeta: '약 3분 · 직접 고르기 전엔 아무것도 저장되지 않아요', placeDone: n => `레벨 테스트: ${n}까지 건너뜀`, placeAgain: '다시 하기',
       notStarted: '시작 전',
       done: '완료',
       soon: '준비 중',
@@ -875,6 +880,9 @@
     step.parts.forEach(part => { part.parent = step; });
     step.total = step.parts.reduce((n, part) => n + part.total, 0);
   }));
+  // The level test (placement/) reads the catalog and stops here: it draws its own page
+  window.ToyboxCatalog = { courses: COURSES };
+  if (page === 'placement') return;
   const units = step => step.parts || (step.storageKey ? [step] : []);
   const allUnits = () => COURSES.flatMap(c => c.steps).flatMap(units);
   const appKeys = () => allUnits().map(u => u.storageKey);
@@ -925,6 +933,8 @@
   const ARCADE_BEST = 'arcade-best-v1';
   // Arcade records since beat timing (v2) and the arcade level travel with the older records
   const ARCADE_RECS = [ARCADE_BEST, 'arcade-best-v2'], ARCADE_XP = 'arcade-xp-v1';
+  const PLACED_KEY = 'toybox-placed-v1';
+  const readPlaced = () => { try { const v = JSON.parse(localStorage.getItem(PLACED_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } };
   function savedData() {
     const data = {};
     appKeys().forEach(k => {
@@ -947,6 +957,7 @@
       } catch (e) {}
     });
     try { const xp = JSON.parse(localStorage.getItem(ARCADE_XP)); if (xp && xp.xp > 0) data[ARCADE_XP] = { xp: xp.xp }; } catch (e) {}
+    { const pl = readPlaced(); if (Object.keys(pl).length) data[PLACED_KEY] = pl; }
     return Object.keys(data).length ? data : null;
   }
 
@@ -1009,6 +1020,16 @@
       } catch (e) {}
     }
     });
+    // Level test results: the steps skipped on either device
+    if (data[PLACED_KEY] && typeof data[PLACED_KEY] === 'object') {
+      const pl = readPlaced();
+      Object.entries(data[PLACED_KEY]).forEach(([cid, v]) => {
+        if (!v || !Array.isArray(v.skip)) return;
+        const mine = pl[cid] && Array.isArray(pl[cid].skip) ? pl[cid].skip : [];
+        pl[cid] = { skip: [...new Set([...mine, ...v.skip.filter(x => typeof x === 'string')])], date: (pl[cid] && pl[cid].date) || v.date || '' };
+      });
+      try { localStorage.setItem(PLACED_KEY, JSON.stringify(pl)); } catch (e) {}
+    }
     // The arcade level: the higher XP of the two
     if (data[ARCADE_XP] && typeof data[ARCADE_XP].xp === 'number') {
       try { const o = JSON.parse(localStorage.getItem(ARCADE_XP)) || {}; localStorage.setItem(ARCADE_XP, JSON.stringify({ xp: Math.max(o.xp || 0, data[ARCADE_XP].xp) })); } catch (e) {}
@@ -1064,10 +1085,20 @@
   const hiddenCourses = () => { try { const v = JSON.parse(localStorage.getItem(HIDE_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
   let backupOpen = false;
 
-  // Progress is read from each app's own saved data on this device
+  // Steps passed in the level test (placement/): { courseId: { skip: [stepIds], date } }. They count as done and
+  // say "Skipped"; their items join the review only once they are practised and mastered
+  let SKIP = new Set();
+  const loadSkips = () => { SKIP = new Set(Object.values(readPlaced()).flatMap(x => (x && Array.isArray(x.skip) ? x.skip : []))); };
+  loadSkips();
   function progressOf(step) {
+    const p = savedProgress(step);
+    if (p && p.done < p.total && SKIP.has((step.parent || step).id)) return { done: p.total, total: p.total, skipped: true };
+    return p;
+  }
+  // Progress is read from each app's own saved data on this device
+  function savedProgress(step) {
     if (step.parts) {
-      const done = step.parts.reduce((n, part) => n + progressOf(part).done, 0);
+      const done = step.parts.reduce((n, part) => n + savedProgress(part).done, 0);
       return { done, total: step.total };
     }
     if (!step.storageKey) return null;
@@ -1425,7 +1456,7 @@
     const finished = p && p.done === p.total;
     const state = !step.href ? 'soon' : finished ? 'done' : 'live';
     const status = !step.href ? `<span class="pill">${T.soon}</span>`
-      : finished ? `<span class="pill go">${T.done}</span>`
+      : finished ? `<span class="pill go">${p.skipped ? T.skipped : T.done}</span>`
       : !p.done ? `<span class="pill go">${T.start}</span>`
       : `<span class="step-pct">${Math.max(1, pct(p.done, p.total))}%</span>`;
     const body = `
@@ -1438,7 +1469,7 @@
       ${step.href ? ICON_CHEVRON : ''}`;
     return `
       <li class="step ${state}">
-        <span class="step-num" aria-label="${T.step(i + 1)}">${finished ? ICON_CHECK : i + 1}</span>
+        <span class="step-num" role="img" aria-label="${T.step(i + 1)}">${finished ? ICON_CHECK : i + 1}</span>
         ${step.href
           ? `<a class="step-row" href="${root}${step.href}">${body}</a>`
           : `<div class="step-row" aria-disabled="true">${body}</div>`}
@@ -1467,6 +1498,16 @@
   function segMeter(c) {
     return `<span class="seg-meter" aria-hidden="true">${c.steps.map(s => `<span class="seg"><i class="seg-done" style="width:${Math.round(stepScore(s) * 100)}%"></i></span>`).join('')}</span>`;
   }
+  // The level test link, for courses with a words part in a level step
+  function placeLink(c) {
+    if (!c.steps.some(s => s.href && s.parts && s.parts.some(part => part.kind === 'words'))) return '';
+    const T = TEXT[lang];
+    const done = readPlaced()[c.id];
+    const last = done && Array.isArray(done.skip) ? c.steps.filter(s => done.skip.includes(s.id)).pop() : null;
+    return `<a class="place-link" href="${root}placement/?c=${c.id}">
+        <span class="place-text"><span class="place-name">${last ? T.placeDone(pick(last.name)) : T.placeAsk}</span>
+        <span class="place-meta">${last ? T.placeAgain : T.placeMeta}</span></span>${ICON_CHEVRON}</a>`;
+  }
   function renderCourse() {
     const T = TEXT[lang];
     const st = liveStats(course);
@@ -1489,6 +1530,7 @@
         </section>
         ${reviewBanner(course, false)}${reviewDist(course)}
         ${next ? featureCard(course, next, nextLabel) : ''}
+        ${placeLink(course)}
         </div>
         <div class="split-main">
         ${['base', 'level', 'real'].map(g => `
@@ -1552,11 +1594,11 @@
           <a class="step-row" href="${root}${part.href}">
             <span class="step-text">
               <span class="step-name">${single ? T.kinds[part.kind] : part.title ? pick(part.title) : T.part(part.n)}</span>
-              <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${lessonOf(part) ? `${T.lessonCards(lessonOf(part).cards)} · ` : ''}${pp.done ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
+              <span class="step-desc">${!single && part.title ? `${T.part(part.n)} · ` : ''}${lessonOf(part) ? `${T.lessonCards(lessonOf(part).cards)} · ` : ''}${pp.done && !pp.skipped ? T.mastered(pp.done, pp.total) : T.items(pp.total)}</span>
               ${lessonOf(part) ? `<span class="step-topics">${pick(lessonOf(part).topics)}</span>` : ''}
               ${part.goal ? `<span class="step-topics step-goal">${pick(part.goal.can)}</span>` : ''}
             </span>
-            ${finished ? `<span class="pill go">${T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
+            ${finished ? `<span class="pill go">${pp.skipped ? T.skipped : T.done}</span>` : pp.done ? `<span class="step-pct">${Math.max(1, pct(pp.done, pp.total))}%</span>` : `<span class="pill go">${T.start}</span>`}
             ${ICON_CHEVRON}
           </a>
         </li>`;
@@ -1571,7 +1613,7 @@
           <p>${pick(step.desc)}</p>
           <div class="banner-progress">
             <span class="meter"><span class="meter-fill" style="width:${pct(p.done, p.total)}%"></span></span>
-            <span>${T.mastered(p.done, p.total)}</span>
+            <span>${p.skipped ? T.skipped : T.mastered(p.done, p.total)}</span>
           </div>
         </section>
         ${nextPartHtml(step, single)}
@@ -1599,6 +1641,7 @@
   }
 
   function render() {
+    loadSkips();
     document.documentElement.lang = lang;
     const app = document.getElementById('app');
     app.innerHTML = page === 'level' ? renderLevel() : page === 'course' ? renderCourse() : renderHome();
