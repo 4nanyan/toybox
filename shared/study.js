@@ -150,23 +150,23 @@
   // mastery still comes from practice, so nothing here is saved except which view was chosen.
   const DK = {
     en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over',
-      swipe: 'Swipe left if you knew it, right to see it again', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
+      swipe: 'Or push the card towards the button you want', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
       done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
       allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?' },
     fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner',
-      swipe: 'Glissez à gauche si vous saviez, à droite pour la revoir', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
+      swipe: 'Ou poussez la carte vers le bouton voulu', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
       done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
       allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé', answer: 'Voir la réponse', blank: 'Que manque-t-il ?' },
     'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面',
-      swipe: '记住了向左滑，要再看向右滑', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
+      swipe: '也可以把卡片推向想选的按钮', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
       done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
       allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握', answer: '看答案', blank: '空白处填什么？' },
     ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す',
-      swipe: 'わかったら左へ、もう一度なら右へスワイプ', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
+      swipe: '選びたいボタンのほうへカードを押し出してもOK', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
       done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
       allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた', answer: '答えを見る', blank: '空欄に入るのは？' },
     ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
-      swipe: '알면 왼쪽, 다시 볼 거면 오른쪽으로 밀기', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
+      swipe: '고르고 싶은 버튼 쪽으로 카드를 밀어도 돼요', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
       done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
       allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?' }
   };
@@ -229,6 +229,7 @@
     return `${sets}<div class="deck-meta"><span class="deck-segs" aria-hidden="true">${segs}</span><span>${escH(n > 1 ? L.set(s.g + 1, n) : L.left(s.queue.length))}${n > 1 ? ' · ' + escH(L.left(s.queue.length)) : ''}</span></div>
       <div class="deck-stage"><div class="deck-card ${s.flipped ? 'flipped' : ''} ${calm() ? '' : s.enter}" data-deck="flip">
         <div class="deck-inner"><div class="deck-face front">${f.gap ? `<span class="dk-sub">${escH(L.blank)}</span>` : ''}${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
+        <span class="deck-tag know" aria-hidden="true">${escH(L.know)}</span><span class="deck-tag again" aria-hidden="true">${escH(L.again)}</span>
         ${D.mastered.has(D.key(it)) ? `<span class="deck-tick" role="img" aria-label="${escH(Lof().mastered)}">✓</span>` : ''}
         ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
       </div></div>
@@ -273,9 +274,10 @@
     if (s.flipped) { const say = card.querySelector('.deck-say'); if (say && D.say) D.say(say.dataset.say); }
   }
   let busy = false;
-  function answer(know) {
+  // swipe: the card was pushed away (a card can be pushed before it is turned: "I know it" without looking)
+  function answer(know, swipe) {
     const s = deckState();
-    if (s.finished || !s.flipped || busy) return;
+    if (s.finished || (!s.flipped && !swipe) || busy) return;
     const k = s.queue.shift();
     if (know) { if (!s.missed.has(k)) s.firstOk++; } else { s.missed.add(k); s.queue.push(k); }
     s.flipped = false; s.enter = know ? 'enter' : 'enter-back';
@@ -311,10 +313,11 @@
     if (!b || !D || e.target.closest('[data-say]')) return;
     act(b.dataset.deck, b);
   }, true);
-  // Swipe a turned card: left = got it (on to the next, like turning a page), right = again; the buttons sit the same way
+  // Push the card towards a button: left = got it (its button is on the left), right = again. While it moves, the card
+  // shows which one it will be, so no direction has to be remembered
   let drag = null;
   document.addEventListener('pointerdown', e => {
-    const c = e.target.closest && e.target.closest('#deck .deck-card.flipped');
+    const c = e.target.closest && e.target.closest('#deck .deck-card');
     if (!c || busy || e.target.closest('[data-say]') || (e.pointerType === 'mouse' && e.button !== 0)) return;
     drag = { x: e.clientX, y: e.clientY, c, moved: false, dx: 0 };
   });
@@ -326,7 +329,8 @@
     drag.dx = dx;
     drag.c.style.transition = 'none';
     drag.c.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
-    drag.c.dataset.lean = dx < -50 ? 'know' : dx > 50 ? 'again' : '';
+    drag.c.dataset.lean = dx < -40 ? 'know' : dx > 40 ? 'again' : '';
+    drag.c.style.setProperty('--lean', Math.min(1, Math.abs(dx) / Math.max(1, Math.min(110, drag.c.offsetWidth * 0.28))).toFixed(2));
   });
   const endDrag = () => {
     if (!drag) return;
@@ -336,7 +340,7 @@
     swiped = true; setTimeout(() => { swiped = false; }, 400);
     c.style.transition = ''; c.dataset.lean = '';
     const W = Math.min(110, c.offsetWidth * 0.28);
-    if (Math.abs(dx) >= W) answer(dx < 0); else c.style.transform = '';
+    if (Math.abs(dx) >= W) answer(dx < 0, true); else c.style.transform = '';
   };
   document.addEventListener('pointerup', endDrag);
   document.addEventListener('pointercancel', () => { if (drag) { drag.c.style.transition = ''; drag.c.style.transform = ''; drag.c.dataset.lean = ''; drag = null; } });
