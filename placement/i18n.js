@@ -1,6 +1,6 @@
 // Level test (placement/): interface text in every UI language. A course does not offer the language it teaches.
 window.PLACE_I18N = {
-  names: { en: 'English', 'zh-Hans': '中文（简体）', ja: '日本語', ko: '한국어' },
+  names: { en: 'English', 'zh-Hans': '中文（简体）', 'zh-Hant': '中文（繁體）', ja: '日本語', ko: '한국어' },
   ui: {
     en: {
       title: 'Level test',

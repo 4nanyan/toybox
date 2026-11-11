@@ -33,7 +33,7 @@
     // Tap a card to choose it; the row scrolls sideways (choosing by swiping a card up was taken out: it was easy to
     // set off by accident while scrolling)
     if (!opts.some(b => b.disabled)) {
-      const lang = document.documentElement.lang || 'en';
+      const lang = (document.documentElement.lang || 'en').replace(/^zh-Hant/, 'zh-Hans'); // zh-Hant reads zh-Hans (shared/hant.js)
       const tip = document.createElement('p');
       tip.className = 'carousel-tip';
       tip.textContent = (SWIPE[lang] || SWIPE[lang.split('-')[0]] || SWIPE.en);
@@ -59,7 +59,7 @@
     const card = quiz.querySelector('.q-card');
     const key = card ? card.textContent : '';
     if (openFor !== null && openFor !== key) openFor = null;
-    const lang = document.documentElement.lang || 'en';
+    const lang = (document.documentElement.lang || 'en').replace(/^zh-Hant/, 'zh-Hans');
     const L = TILES[lang] || TILES[lang.split('-')[0]] || TILES.en;
     const btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'tiles-btn';

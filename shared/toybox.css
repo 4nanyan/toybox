@@ -21,6 +21,8 @@
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK SC', sans-serif;
 }
+/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
+:root:lang(zh-Hant) { --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
 
 *, *::before, *::after { box-sizing: border-box; }

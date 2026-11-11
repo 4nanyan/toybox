@@ -25,6 +25,8 @@
       --beat: 0.5s;
       color-scheme: dark;
     }
+    /* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
+    :root:lang(zh-Hant) { --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; }
     body { background: var(--bg); color: var(--text); font-family: var(--ff); -webkit-tap-highlight-color: transparent; overflow-x: hidden; padding-top: env(safe-area-inset-top); box-sizing: border-box; }
@@ -776,7 +778,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.9"></script>
+  <script src="i18n.js?v=2026-11-11.10"></script>
   <script src="../shared/review.js?v=2026-11-10.2"></script>
   <script>
   (() => {
@@ -986,12 +988,27 @@
       if (stored && LANG_IDS.includes(stored)) return stored;
       for (const l of navigator.languages || [navigator.language || 'en']) {
         const x = l.toLowerCase();
-        const id = x.startsWith('zh') ? 'zh-Hans' : x.split('-')[0];
+        const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
         if (LANG_IDS.includes(id)) return id;
       }
       return 'en';
     }
-    let lang = detectLang();
+    // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
+    // zh-Hant reads the zh-Hans texts, and shared/hant.js converts them on the page.
+    const dataLang = l => (l === 'zh-Hant' ? 'zh-Hans' : l);
+    let pageLang = detectLang();
+    let lang = dataLang(pageLang);
+    function loadHant() {
+      if (pageLang !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
+      const de = document.documentElement, show = () => { de.style.visibility = ''; };
+      de.style.visibility = 'hidden';
+      const s = document.createElement('script');
+      s.id = 'hant-js';
+      s.src = '../shared/hant.js?v=2026-11-11.1';
+      s.onload = s.onerror = show;
+      setTimeout(show, 4000);
+      document.head.appendChild(s);
+    }
     // In-game signals stay in English in every language, as in rhythm games (combo, fever, pace, life, FAILED,
     // STOPPED); what has to be read and understood (card questions, the answer, notes and settings) is localized
     const GAME_EN = { combo: 'COMBO', comboCall: n => `${n} COMBO!`, newPace: 'NEW BEST PACE!', ahead: 'AHEAD', behind: 'BEHIND',
@@ -1550,7 +1567,8 @@
       history.replaceState(null, '', '#' + t.id + (view.open ? '/' + (view.song + 1) : ''));
     }
     function renderChrome() {
-      document.documentElement.lang = lang;
+      document.documentElement.lang = pageLang;
+      loadHant();
       document.body.classList.toggle('calm', prefs.calm);
       $('home').querySelector('.sr-only').textContent = T.home;
       renderPlayer();
@@ -1560,7 +1578,7 @@
       $('sheet-x').textContent = '✕'; $('sheet-x').setAttribute('aria-label', T.close);
       if ($('sheet').open) renderSheet();
       $('lang').setAttribute('aria-label', T.language);
-      $('lang').innerHTML = I18N.langs.map(l => `<option value="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('');
+      $('lang').innerHTML = I18N.langs.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === pageLang ? 'selected' : ''}>${l.name}</option>`).join('');
       $('quit').setAttribute('aria-label', T.tracks);
       $('up').setAttribute('aria-label', T.prev);
       $('down').setAttribute('aria-label', T.next);
@@ -2774,8 +2792,8 @@
     // A tap on the dimmed backdrop (outside the sheet's box) closes it
     $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) $('sheet').close(); });
     $('lang').addEventListener('change', e => {
-      lang = e.target.value; T = textsFor(lang);
-      try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
+      pageLang = e.target.value; lang = dataLang(pageLang); T = textsFor(lang);
+      try { localStorage.setItem(LANG_KEY, pageLang); } catch (err) {}
       renderChrome(); renderLobby();
     });
     window.addEventListener('hashchange', () => { applyHash(); if (!$('lobby').hidden) renderLobby(); });
