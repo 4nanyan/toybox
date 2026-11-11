@@ -30,7 +30,32 @@
       if (v !== undefined) { out += v; changed = true; } else out += ch;
       i += ch.length;
     }
-    return changed ? out : text;
+    return taiwan(changed ? out : text);
+  }
+  // Taiwan words, after the characters (the way OpenCC's s2twp adds TWPhrases): mainland words that read oddly in
+  // Taiwan take the Taiwan word (計程車, 軟體, 螢幕...), longest key first; the keys are the converted Traditional text.
+  const TW = new Map(), TW_FIRST = new Set();
+  let TW_LONGEST = 1;
+  for (const pair of TW_WORDS ? TW_WORDS.split('|') : []) {
+    const [k, v] = pair.split('>');
+    TW.set(k, v);
+    TW_FIRST.add(k[0]);
+    if (k.length > TW_LONGEST) TW_LONGEST = k.length;
+  }
+  function taiwan(text) {
+    let out = '', i = 0, last = 0;
+    while (i < text.length) {
+      if (TW_FIRST.has(text[i])) {
+        let n = Math.min(TW_LONGEST, text.length - i);
+        for (; n >= 2; n--) {
+          const v = TW.get(text.substr(i, n));
+          if (v !== undefined) { out += text.slice(last, i) + v; i += n; last = i; break; }
+        }
+        if (n >= 2) continue;
+      }
+      i++;
+    }
+    return last ? out + text.slice(last) : text;
   }
   // Japanese written inside Chinese text (the course notes quote 学生です): a run of Han characters right next to
   // kana stays as written when it is a kanji word of the Japanese course (JA_WORDS: 学生 会社 来 静...); Chinese words

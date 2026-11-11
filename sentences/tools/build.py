@@ -11,6 +11,9 @@ stored in "ctx" next to "rows", so apps that know nothing of it still work with 
 A source may start with "@cols" (its language columns) and "@taught" (the columns that carry the brackets);
 the default is "@cols en fr zh-Hans ja ko" and "@taught en fr". Spanish: "@cols es en fr zh-Hans ja ko",
 "@taught es", in sentences/src/es-<level>.txt (data/es-<level>.js, stored with its "cols").
+"@names" (optional, after @cols) lists the languages of the @title and @goal lines when they are more than the UI
+languages: the English course writes "@names en fr zh-Hans ja ko" so its part names and goals also have English,
+which the course pages show in an English page (the sentences app itself offers no English for it).
 In long sentences (more than LONG words) the app types only the key phrase and keeps it as one
 tile when ordering, so there the brackets must sit on word boundaries.
 """
@@ -29,28 +32,32 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     names, goal_by = {}, {}
     UI = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
     COLS, TAUGHT = UI, ['en', 'fr']
-    declared = False
+    declared, NAMES_L = False, None
     for l in lines:
         if l.startswith('@cols '): COLS = l[6:].split(); declared = True
         if l.startswith('@taught '): TAUGHT = l[8:].split(); declared = True
+        if l.startswith('@names '): NAMES_L = l[7:].split()
     N, NT = len(COLS), len(TAUGHT)
     # Names, goals and lessons are written in the course's UI languages: every column but the taught one
     # (Spanish: en fr zh-Hans ja ko; Korean: en fr zh-Hans ja). The default sources keep all five.
     if declared: UI = [c for c in COLS if c not in TAUGHT]
+    # Languages of the @title and @goal lines: the UI languages, or those given by @names (a superset of them)
+    NAMES_L = NAMES_L or UI
+    assert set(UI) <= set(NAMES_L), ('@names must list every UI language', NAMES_L)
     TC = [COLS.index(t) - N for t in TAUGHT]  # the taught columns, counted from the end of a row
-    lines = [l for l in lines if not l.startswith(('@cols ', '@taught '))]
+    lines = [l for l in lines if not l.startswith(('@cols ', '@taught ', '@names '))]
     def goal_line(l):
         # @goal part|an example in each taught language|why x5|can x5 ({ex} in "why" becomes the example)
         k, *f = l[6:].split('|')
         assert all(x.strip() for x in f[NT:]), l[:60]
-        U = len(UI)
+        U = len(NAMES_L)
         assert len(f) == NT + 2 * U, l[:60]
-        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': dict(zip(UI, f[NT:NT + U])), 'can': dict(zip(UI, f[NT + U:]))}
+        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': dict(zip(NAMES_L, f[NT:NT + U])), 'can': dict(zip(NAMES_L, f[NT + U:]))}
     for l in lines:
         if l.startswith('@title '):
             k, *t = l[7:].split('|')
-            assert len(t) == len(UI) and all(x.strip() for x in t), l
-            names[k] = dict(zip(UI, t))
+            assert len(t) == len(NAMES_L) and all(x.strip() for x in t), l
+            names[k] = dict(zip(NAMES_L, t))
         elif l.startswith('@goal '):
             goal_line(l)
     rows = [l.split('|') for l in lines if not l.startswith('@')]
@@ -93,8 +100,9 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     LANGS = COLS
     for l in rl:
         if l.startswith(('@cols ', '@taught ')): continue
+        if l.startswith('@names '): assert l[7:].split() == NAMES_L, ('@names differs from the main source', l); continue
         if l.startswith('@title '):
-            k, *t = l[7:].split('|'); assert len(t) == len(UI), l; names[k] = dict(zip(UI, t)); continue
+            k, *t = l[7:].split('|'); assert len(t) == len(NAMES_L), l; names[k] = dict(zip(NAMES_L, t)); continue
         if l.startswith('@goal '): goal_line(l); continue
         if l.startswith('=== '):
             p = l[4:].strip(); kind, _, n = p.partition('.')
