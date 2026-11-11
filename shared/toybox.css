@@ -930,3 +930,13 @@ body:not(:has(.bar, .topbar))::before { content: ''; position: fixed; top: 0; le
    into a text box or menu when it is tapped (it does so below 16px) */
 html { touch-action: manipulation; }
 @supports (-webkit-touch-callout: none) { input, select, textarea { font-size: max(16px, 1em) !important; } }
+
+/* Level test link on a course page (placement/), under the next-step card */
+.place-link { display: flex; align-items: center; gap: 12px; margin-top: 10px; padding: 14px 16px; min-height: 44px; border-radius: 16px;
+  background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; }
+.place-link:hover { box-shadow: inset 0 0 0 1.5px var(--c, var(--line-strong)); }
+.place-link:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.place-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.place-name { font-size: 15px; font-weight: 700; }
+.place-meta { font-size: 13px; color: var(--text-2); }
+.place-link .chevron { width: 16px; height: 16px; flex: none; color: var(--text-3, var(--text-2)); }

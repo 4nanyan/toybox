@@ -615,10 +615,13 @@ items and arcade records of the old steps are deleted from the browser on the ne
      reference level descriptions), about 40-60 points per level.
    - One shared app for English and French words and grammar (`?set=en-a1-words-1`), built like
      `chinese/study/`, taking part in the spaced review; the existing sentences app keeps the phrases.
-8. **Optional level test** per course: a link on the course page ("Not sure where to start?"), about
-   3-5 minutes, 20-30 questions that get harder after right answers and easier after wrong ones, ending with a
-   suggested step; optionally mark words below that level as known. Saved on this device only. Build it once a
-   course's levels are complete (Chinese first).
+8. **Level test (live 2026-11-11, `placement/?c=<course>`)**: a link on every course page with a words part
+   ("Not sure where to start?"). Multistage: each level step with words parts asks up to 6 word meanings (4
+   options and "I don't know"); 5 right passes and moves up, 2 wrong stops. Passed levels and the script step
+   before them are saved as skipped (`toybox-placed-v1`: `{ course: { skip: [stepIds], date } }`, only when the
+   learner chooses "Skip these and start"); skipped steps count as done and say "Skipped", but nothing is added to
+   `mastered`, so their items join the review only once practised. The course page link then shows the result and
+   "Retake"; the test page can clear it. Backups carry and merge it. Covers only the levels live so far.
 
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
