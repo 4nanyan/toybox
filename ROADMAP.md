@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-3 (+ lessons, reading); typing for HSK 1-6 | HSK 4+ lessons and reading; example parts beyond HSK 1 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-4 (+ lessons, reading); typing for HSK 1-6 | HSK 5-6 lessons and reading; example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1 | B2 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -34,7 +34,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (48, the full official count), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
 | `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 2 grammar parts (81 = 32 + 49, the full official count), 2 conversation parts (60 exchanges) |
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
-| `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45), 2 conversation parts (60 exchanges) |
+| `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45, lessons of 12 + 12 sections), 2 conversation parts (60 exchanges, lessons of 5 + 5 sections), reading and listening (6 texts, 24 questions) |
 | `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges) |
 | `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
@@ -792,10 +792,15 @@ continue the next unfinished step." Update the tables above when a step goes liv
   seeded TOPIK 3 items, the level test up to TOPIK 3. Next for Korean: TOPIK 4. The arcade still lists TOPIK 1-6 as
   coming soon (no Korean TOPIK word packs yet).
 
+- 2026-11-11 (UTC), latest: Chinese HSK 4 finished and live: `chinese/study/lessons/hsk4-grammar.js` (every pattern in
+  one section; 12 + 12 sections; en, fr, ja, ko; tables under the fold, common mistakes per language),
+  `hsk4-talk.js` (one section per situation, 5 + 5), `chinese/data/src/hsk4-reading.txt` (6 texts of 158-188
+  characters, HSK 1-4 words, 24 questions with a main-idea and an inference question per text), the
+  `zh-hsk4 reading 1` goal line; proofread once by the writer, not yet by native speakers. Next: HSK 5, then 6.
 - 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
   - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
     needs its proofread and go-live); the B1 and TOPIK 3 drafts (TOPIK 3 still lacks lessons for words.1-6).
-  - Chinese HSK 4, 5 and 6 grammar lessons, conversation lessons and reading are being written; check which of
+  - Chinese HSK 5 and 6 grammar lessons, conversation lessons and reading are being written (HSK 4 is live); check which of
     `chinese/study/lessons/hsk{4,5,6}-{grammar,talk}.js` and `chinese/data/src/hsk{4,5,6}-reading.txt` exist and are
     complete (every pattern / exchange covered), finish what is missing, proofread, then go live per level as
     "To finish a Chinese level" says (a reading goal line in part-goals.txt for each).
@@ -905,7 +910,7 @@ main. Status table above is partly stale: Spanish A2, TOPIK 2 and HSK 3 lessons 
   lessons for every part; builds. Missing: `es-b1-notes.txt` (a note for each of the 140 grammar and talk rows, as in
   `es-a2-notes.txt`).
 - Korean TOPIK 3: done and live 2026-11-11 (word lessons written, proofread, `korean/topik3/`).
-- Chinese HSK 4 lessons and reading: nothing saved; start again (same brief as HSK 3 below).
+- Chinese HSK 4 lessons and reading: live (2026-11-11).
 
 **To finish a sentences level** (Spanish, Korean): complete the missing file; check with
 `python3 sentences/tools/build.py <level> --no-catalog`; a separate proofread pass (fix in place, report the count);
