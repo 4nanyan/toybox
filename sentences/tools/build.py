@@ -195,7 +195,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
                '  const SENT_PARTS = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
         open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
-        NAMES = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese'}
+        NAMES = {'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese'}
         ln = [NAMES[c] for c in COLS]
         o.write(f'// {data["name"]} sentences in ' + ', '.join(ln[:-1]) + ' and ' + ln[-1] + '.\n'
                 f'// Source: sentences/src/{level}.txt. [brackets] mark the key phrase. Original to this repo.\n'
