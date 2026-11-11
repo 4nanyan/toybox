@@ -142,5 +142,213 @@
     // Typing: katakana counts as its hiragana (phone keyboards type hiragana first), spaces and width ignored
     fold: s => s.normalize('NFKC').replace(/\s+/g, '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60))
   };
-  window.ToyboxStudy = { setup, drawer, paras, ja };
+  // ---------- The list as a deck of cards ----------
+  // The list tab shows one card at a time: the word or sentence on the front, tap to turn it over (and hear it),
+  // then "Again" (it comes back at the end of the set) or "Got it" (swipe right or left on a phone). The cards come
+  // in sets of at most 8 (working memory holds about 7 ± 2 items, Miller 1956; a convention, not a measured optimum),
+  // and each set ends with a short summary. The full list stays one tap away. Seeing a card is not mastering it:
+  // mastery still comes from practice, so nothing here is saved except which view was chosen.
+  const DK = {
+    en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over',
+      swipe: 'Swipe right if you knew it, left to see it again', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
+      done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
+      allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered' },
+    fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner',
+      swipe: 'Glissez à droite si vous saviez, à gauche pour la revoir', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
+      done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
+      allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé' },
+    'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面',
+      swipe: '记住了向右滑，要再看向左滑', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
+      done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
+      allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握' },
+    ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す',
+      swipe: 'わかったら右へ、もう一度なら左へスワイプ', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
+      done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
+      allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた' },
+    ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
+      swipe: '알면 오른쪽, 다시 볼 거면 왼쪽으로 밀기', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
+      done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
+      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움' }
+  };
+  const VIEW_KEY = 'toybox-list-view';
+  const MAX_SET = 8;
+  const decks = {};
+  let D = null; // the options of the deck on screen
+  const escH = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const view = () => { try { return localStorage.getItem(VIEW_KEY) === 'all' ? 'all' : 'deck'; } catch (e) { return 'deck'; } };
+  const Lof = () => DK[D.lang] || DK[String(D.lang).split('-')[0]] || DK.en;
+  const keysOf = () => D.items.map(D.key);
+  const setCount = n => Math.max(1, Math.ceil(n / MAX_SET));
+  // Sets of even size (50 cards: 7, 7, 7, 7, 7, 7, 8)
+  const setKeys = (keys, g) => { const n = setCount(keys.length); return keys.slice(Math.round(g * keys.length / n), Math.round((g + 1) * keys.length / n)); };
+  function startSet(s, g) {
+    const keys = keysOf();
+    Object.assign(s, { g, queue: setKeys(keys, g), missed: new Set(), firstOk: 0, flipped: false, finished: false, enter: 'enter', hinted: s.hinted || false });
+    s.total = s.queue.length;
+  }
+  function deckState() {
+    const keys = keysOf();
+    let s = decks[D.id];
+    if (!s || s.n !== keys.length) {
+      s = decks[D.id] = { n: keys.length, seen: new Set() };
+      // Start at the first set that still has something not yet mastered
+      const n = setCount(keys.length), first = keys.findIndex(k => !D.mastered.has(k));
+      let g = 0;
+      while (first >= 0 && g < n - 1 && !setKeys(keys, g).includes(keys[first])) g++;
+      startSet(s, g);
+    }
+    return s;
+  }
+  function switchHtml(L) {
+    const v = view();
+    return `<div class="deck-switch" role="group" aria-label="${escH(L.cards)} / ${escH(L.all)}">
+      <button type="button" data-deck="view-deck" aria-pressed="${v === 'deck'}">${escH(L.cards)}</button>
+      <button type="button" data-deck="view-all" aria-pressed="${v === 'all'}">${escH(L.all)}</button></div>`;
+  }
+  function bodyHtml(s, L) {
+    const n = setCount(s.n);
+    const keys = keysOf();
+    const sets = n > 1 ? `<div class="deck-sets">${Array.from({ length: n }, (_, i) => {
+      const full = setKeys(keys, i).every(k => D.mastered.has(k));
+      return `<button type="button" data-deck="set" data-i="${i}" class="${full ? 'full' : s.seen.has(i) ? 'seen' : ''}" aria-label="${escH(L.setShort(i + 1))}"${i === s.g ? ' aria-current="step"' : ''}>${i + 1}</button>`;
+    }).join('')}</div>` : '';
+    if (s.finished) {
+      const last = s.g >= n - 1;
+      return `${sets}<div class="done deck-done"><h2>${escH(last ? L.allDone : L.done)}</h2><p>${escH(L.first(s.firstOk, s.total))}</p>
+        <div class="deck-done-actions">${last
+          ? `<button type="button" class="lesson-go" data-mode="practice">${escH(L.practice)}</button><button type="button" class="deck-quiet" data-deck="set" data-i="0">${escH(L.restart)}</button>`
+          : `<button type="button" class="lesson-go" data-deck="next">${escH(L.next)}</button><button type="button" class="deck-quiet" data-mode="practice">${escH(L.practice)}</button>`}
+        <button type="button" class="deck-quiet" data-deck="redo">${escH(L.redo)}</button></div></div>`;
+    }
+    const it = D.items.find(x => D.key(x) === s.queue[0]);
+    const f = D.face(it);
+    const done = s.total - s.queue.length;
+    const segs = Array.from({ length: s.total }, (_, i) => `<span class="${i < done ? 'on' : ''}"></span>`).join('');
+    return `${sets}<div class="deck-meta"><span class="deck-segs" aria-hidden="true">${segs}</span><span>${escH(n > 1 ? L.set(s.g + 1, n) : L.left(s.queue.length))}${n > 1 ? ' · ' + escH(L.left(s.queue.length)) : ''}</span></div>
+      <div class="deck-stage"><div class="deck-card ${s.flipped ? 'flipped' : ''} ${calm() ? '' : s.enter}" data-deck="flip">
+        <div class="deck-inner"><div class="deck-face front">${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
+        ${D.mastered.has(D.key(it)) ? `<span class="deck-tick" role="img" aria-label="${escH(Lof().mastered)}">✓</span>` : ''}
+        ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
+      </div></div>
+      <div class="deck-actions">${actionsHtml(s, L)}</div>
+      <p class="deck-hint" aria-live="polite">${escH(s.flipped ? L.swipe : L.tap)}</p>`;
+  }
+  const actionsHtml = (s, L) => s.flipped
+    ? `<button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button><button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button>`
+    : `<button type="button" class="dk-show" data-deck="flip">${escH(L.show)}</button>`;
+  // The app's list tab calls this. o: { id, items, key(it), face(it) -> { front, back, say }, mastered (Set), lang,
+  // all() -> the full list html, after (html under the deck), update() -> the app redraws, say(text), tone(freqs), playLabel, speakIcon }
+  function deck(o) {
+    D = o;
+    const L = Lof();
+    if (view() === 'all') return `<div id="deck" class="deck view-all">${switchHtml(L)}</div>${o.after || ''}${o.all()}`;
+    const s = deckState();
+    const html = `<div id="deck" class="deck">${switchHtml(L)}${bodyHtml(s, L)}</div>${o.after || ''}`;
+    s.enter = '';
+    return html;
+  }
+  function redraw(focusSel) {
+    const el = document.getElementById('deck');
+    if (!el || !D) return;
+    const had = el.contains(document.activeElement);
+    const s = deckState();
+    el.innerHTML = switchHtml(Lof()) + bodyHtml(s, Lof());
+    s.enter = '';
+    if (had || focusSel) { const b = el.querySelector(focusSel || '.deck-actions button, .deck-done .lesson-go'); if (b) b.focus({ preventScroll: true }); }
+  }
+  function flip() {
+    const s = deckState(), L = Lof();
+    if (s.finished) return;
+    s.flipped = !s.flipped;
+    const el = document.getElementById('deck'), card = el && el.querySelector('.deck-card');
+    if (!card) return;
+    card.classList.toggle('flipped', s.flipped);
+    card.querySelector('.deck-face.back').setAttribute('aria-hidden', String(!s.flipped));
+    const had = el.querySelector('.deck-actions').contains(document.activeElement);
+    el.querySelector('.deck-actions').innerHTML = actionsHtml(s, L);
+    el.querySelector('.deck-hint').textContent = s.flipped ? L.swipe : L.tap;
+    if (had) el.querySelector('.deck-actions .dk-know, .deck-actions .dk-show').focus({ preventScroll: true });
+    if (s.flipped) { const say = card.querySelector('.deck-say'); if (say && D.say) D.say(say.dataset.say); }
+  }
+  let busy = false;
+  function answer(know) {
+    const s = deckState();
+    if (s.finished || !s.flipped || busy) return;
+    const k = s.queue.shift();
+    if (know) { if (!s.missed.has(k)) s.firstOk++; } else { s.missed.add(k); s.queue.push(k); }
+    s.flipped = false; s.enter = know ? 'enter' : 'enter-back';
+    if (!s.queue.length) { s.finished = true; s.seen.add(s.g); }
+    if (D.tone) D.tone(s.finished ? [523, 659, 784, 1047] : know ? [784, 1047] : [392]);
+    const card = document.querySelector('#deck .deck-card');
+    const go = () => { busy = false; redraw(); };
+    if (card && !calm()) {
+      busy = true;
+      card.style.transform = '';
+      card.classList.add(know ? 'out-know' : 'out-again');
+      setTimeout(go, 220);
+    } else go();
+  }
+  function act(a, el) {
+    const s = deckState();
+    if (a === 'view-deck' || a === 'view-all') {
+      try { localStorage.setItem(VIEW_KEY, a === 'view-all' ? 'all' : 'deck'); } catch (e) {}
+      if (D.update) D.update();
+      const b = document.querySelector(`[data-deck="${a}"]`); if (b) b.focus({ preventScroll: true });
+      return;
+    }
+    if (a === 'flip') return flip();
+    if (a === 'know' || a === 'again') return answer(a === 'know');
+    if (a === 'next') { startSet(s, Math.min(s.g + 1, setCount(s.n) - 1)); return redraw('.deck-actions button'); }
+    if (a === 'redo') { startSet(s, s.g); return redraw('.deck-actions button'); }
+    if (a === 'set') { startSet(s, Number(el.dataset.i)); return redraw(); }
+  }
+  let swiped = false;
+  document.addEventListener('click', e => {
+    if (swiped) { swiped = false; e.stopPropagation(); return; }
+    const b = e.target.closest && e.target.closest('#deck [data-deck]');
+    if (!b || !D || e.target.closest('[data-say]')) return;
+    act(b.dataset.deck, b);
+  }, true);
+  // Swipe a turned card: right = got it, left = again
+  let drag = null;
+  document.addEventListener('pointerdown', e => {
+    const c = e.target.closest && e.target.closest('#deck .deck-card.flipped');
+    if (!c || busy || e.target.closest('[data-say]') || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    drag = { x: e.clientX, y: e.clientY, c, moved: false, dx: 0 };
+  });
+  document.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) drag.moved = true;
+    if (!drag.moved) { if (Math.abs(dy) > 12) drag = null; return; }
+    drag.dx = dx;
+    drag.c.style.transition = 'none';
+    drag.c.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
+    drag.c.dataset.lean = dx > 50 ? 'know' : dx < -50 ? 'again' : '';
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    const { c, moved, dx } = drag;
+    drag = null;
+    if (!moved) return;
+    swiped = true; setTimeout(() => { swiped = false; }, 400);
+    c.style.transition = ''; c.dataset.lean = '';
+    const W = Math.min(110, c.offsetWidth * 0.28);
+    if (Math.abs(dx) >= W) answer(dx > 0); else c.style.transform = '';
+  };
+  document.addEventListener('pointerup', endDrag);
+  document.addEventListener('pointercancel', () => { if (drag) { drag.c.style.transition = ''; drag.c.style.transform = ''; drag.c.dataset.lean = ''; drag = null; } });
+  // Keys: Space or Enter turns the card; → got it, ← again
+  document.addEventListener('keydown', e => {
+    const el = document.getElementById('deck');
+    if (!el || !D || !el.querySelector('.deck-card') || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.target.closest && e.target.closest('input, select, textarea, summary')) return;
+    const onBtn = e.target.closest && e.target.closest('button, a');
+    const s = deckState();
+    if ((e.key === ' ' || e.key === 'Enter') && !onBtn) { flip(); e.preventDefault(); }
+    else if (e.key === 'ArrowRight' && s.flipped) { answer(true); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' && s.flipped) { answer(false); e.preventDefault(); }
+  });
+  window.ToyboxStudy = { setup, drawer, paras, ja, deck };
 })();

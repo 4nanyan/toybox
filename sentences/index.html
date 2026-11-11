@@ -250,8 +250,8 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.5">
-  <script src="../shared/study.js?v=2026-11-11.1" defer></script>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.6">
+  <script src="../shared/study.js?v=2026-11-11.2" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -743,7 +743,23 @@
           return `<div class="card read-card">${passageHtml(D.texts[kind][t])}<span class="read-count">${esc(T.mastered(done, qs.length))}</span></div>`;
         }).join('')}</div>`;
       }
-      return `${progressHtml()}${goalHtml()}<p class="how">${esc(isWords() ? T.howWords : T.how)}</p><div class="grid wide">${items.map(cardHtml).join('')}</div>`;
+      const all = () => `<p class="how">${esc(isWords() ? T.howWords : T.how)}</p><div class="grid wide">${items.map(cardHtml).join('')}</div>`;
+      if (!window.ToyboxStudy || !ToyboxStudy.deck) return progressHtml() + goalHtml() + all();
+      return progressHtml() + ToyboxStudy.deck({ id: setId, after: goalHtml(), items, key: it => it.key, face: faceOf, mastered, lang, all, update,
+        say: t => Sound.say(t), tone: f => Sound.tone(f, 0.14, 'sine', 0.08, 0.05), playLabel: T.play, speakIcon: ICON_SPEAK });
+    }
+    // One card of the list's deck: the language taught on the front; the meaning and the note on the back
+    function faceOf(it) {
+      const mean = `<span class="dk-mean" lang="${lang}">${esc(trOf(it))}</span><span class="dk-extra">${noteHtml(it)}</span>`;
+      if (it.ctx) {
+        return {
+          front: `<span class="dk-a"><span class="who">A</span><span lang="${taught}">${showT(it.ctx[colOf(taught)])}</span></span><span class="dk-text" lang="${taught}">${highlight(it.raw)}</span>`,
+          back: `<span class="dk-a"><span class="who">A</span><span lang="${lang}">${esc(it.ctx[colOf(lang)])}</span></span><span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`,
+          say: it.text
+        };
+      }
+      return { front: `<span class="${isWords() ? 'dk-big' : 'dk-text'}" lang="${taught}">${highlight(it.raw)}</span>`,
+        back: `<span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`, say: it.text };
     }
     function pipsHtml(it) {
       if (qz.review) return '';
