@@ -307,7 +307,7 @@ window.I18N = {
       dontKnow: '정답 보기',
       correct: '정답',
       almost: '정답이에요. 다만 악센트 기호에 주의하세요:',
-      answer: '정답:',
+      answer: '정답은',
       next: '다음', masteredNext: '외웠어요!',
       play: '듣기',
       steps: (s, n) => `${n}단계 중 ${s}단계`,

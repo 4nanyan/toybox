@@ -582,6 +582,10 @@ The arcade's music is on by default and starts on the first tap or key press, si
 one; turning it off is remembered (the arcade's prefs). Learning pages have no music.
 Finish screen (2026-11-11): under the can-do line, three phrases to keep, each a tap to hear (sentences app and
 Chinese app): the ones missed on the way first ("worth another look"), else three spread through the part.
+Practice finish (2026-11-11, shared/study.css): answers press down under the finger; after an answer the chosen and the
+right card carry a check or cross mark and the others fade back; the answer sheet has a handle, a light green or red
+tint and a round icon before its title; the finish card opens with a seal in the course colour; conversation lines in
+the question sit in a raised card with larger type.
 Study apps share one mastered moment: when a card is just mastered, the Next button reads "✓ Mastered! →" (soft
 green, `.mastered-next`, `masteredNext` text) in Hiragana, Hangul, Chinese and sentences; otherwise it is plain Next.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are

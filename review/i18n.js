@@ -83,7 +83,7 @@ window.I18N = {
       qMeaning: '뜻이 뭘까요?', qHanzi: '이 뜻의 단어는?', qBlank: '빈칸을 채우세요', qReply: '알맞은 대답은?',
       qPick: '이 뜻의 문장은?', qMeanLine: '이 문장의 뜻은?', qCloze: '알맞은 표현은?',
       qRead: '어떻게 읽을까요?', qChar: '어떤 글자일까요?',
-      correct: '정답!', answer: '정답:', next: '다음', of: (i, n) => `${i} / ${n}`,
+      correct: '정답!', answer: '정답은', next: '다음', of: (i, n) => `${i} / ${n}`,
       move: (a, b) => `상자 ${a} → ${b}`, graduated: '졸업: 이제 완전히 외웠어요',
       nextIn: d => (d === 1 ? '다음 복습은 내일' : `다음 복습은 ${d}일 뒤`), again: '내일 다시 나와요',
       doneTitle: '복습 끝!', doneStats: (r, n) => `${n}개 중 ${r}개를 한 번에 맞혔어요`,
