@@ -940,3 +940,21 @@ html { touch-action: manipulation; }
 .place-name { font-size: 15px; font-weight: 700; }
 .place-meta { font-size: 13px; color: var(--text-2); }
 .place-link .chevron { width: 16px; height: 16px; flex: none; color: var(--text-3, var(--text-2)); }
+
+/* Review boxes, folded (2026-11-11): one line with a small strip of the eight boxes; tap for the full chart */
+.review-dist { display: block; gap: 0; padding: 0; }
+.review-dist > summary { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 16px; cursor: pointer; list-style: none; border-radius: 18px; }
+.review-dist > summary::-webkit-details-marker { display: none; }
+.review-dist > summary:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.review-dist > summary .review-dist-title { flex: none; color: var(--text); letter-spacing: 0; font-weight: 700; }
+.review-dist-sum { flex: 1; min-width: 0; font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.review-dist-mini { flex: none; display: grid; grid-template-columns: repeat(8, 5px); gap: 2px; align-items: end; height: 18px; transition: opacity 0.2s; }
+.review-dist-mini span { border-radius: 2px; background: var(--c); opacity: calc(0.3 + var(--i) * 0.1); }
+.review-dist-mini span.g { background: #e0a43a; opacity: 1; }
+.review-dist > summary .chevron { flex: none; width: 14px; height: 14px; color: var(--text-3, var(--text-2)); transform: rotate(90deg); transition: transform 0.2s var(--ease); }
+.review-dist[open] > summary .chevron { transform: rotate(-90deg); }
+.review-dist[open] .review-dist-mini { opacity: 0; }
+.review-dist-body { display: grid; gap: 6px; padding: 0 16px 4px; }
+.review-dist .review-how { margin: 0; padding: 0 16px 4px; }
+.split-side .review-dist .review-how { margin-top: 0; }
+@media (prefers-reduced-motion: reduce) { .review-dist > summary .chevron, .review-dist-mini { transition: none; } }
