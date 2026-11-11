@@ -676,12 +676,7 @@ a.step-row:hover .chevron { color: var(--text); }
 .course-grid .backup { margin-top: 0; align-self: start; }
 .course-grid .backup[open] { grid-column: 1 / -1; }
 
-/* Top bar tools: the cafe music button sits beside the language picker */
 .top-tools { display: inline-flex; align-items: center; gap: 8px; }
-.cafe-btn { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 999px; background: var(--surface-2); color: var(--text-2); cursor: pointer; }
-.cafe-btn[aria-pressed="true"] { color: var(--text); }
-.cafe-btn svg { width: 17px; height: 17px; }
-.cafe-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 
 /* ==========================================================================
    Editorial refresh: quieter colour, serif glyphs and layered surfaces.
@@ -840,7 +835,7 @@ main > .review-card + .hero-row { margin-top: 14px; }
 .step-desc { font-size: 14px; }
 .lang { min-height: 44px; padding: 0 14px; }
 .lang select { min-height: 44px; }
-#cafe-btn, .top-tools .icon-btn { width: 44px; height: 44px; }
+.top-tools .icon-btn { width: 44px; height: 44px; }
 .home-link { min-height: 44px; }
 .arcade-mini { min-height: 44px; display: inline-flex; align-items: center; }
 .backup-actions .btn, .file-btn { min-height: 44px; }

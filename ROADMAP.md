@@ -292,20 +292,15 @@ set the scope, but every new step should also pass this check: is it short, vari
   page's way to the arcade is a hairline text link), and the arcade alone goes loud (neon, motion, fanfare).
 - Learning pages are light only (no dark mode): calm paper colours suit study. Every page declares
   `color-scheme: only light` so browsers don't darken it by themselves. The arcade keeps its neon dark look.
-- Home, course pages and study apps play lo-fi cafe music (`shared/cafe.js`, loaded by `toybox.js` on the
-  home and course pages: Web Audio, 75 BPM Fmaj7-Em7-Dm7-Cmaj7, record
-  noise; steady level, no ducking, and its own audio path so effects never push it down; off until
-  the music button turns it on for that page only (every page starts off, since browsers stop sound
-  on page changes anyway);
-  the loop position is kept in sessionStorage `toybox-cafe-pos`, so the next page carries on from there)
-  and acoustic marimba / woodblock effects at full level, also over the music; the arcade keeps its own
+- No music on learning pages (taken out 2026-11-11: it did not help learning). Study apps play acoustic marimba /
+  woodblock effects (`shared/cafe.js`, effects only; an old page's music button is removed); the arcade keeps its own
   neon synth sounds. iOS itself lowers other audio while the system voice speaks; a web page cannot change that.
   Every tap, click or key press (re)starts the audio (Safari keeps it "suspended" or "interrupted", e.g. after the
   spoken words), an effect asked for while it is starting plays once it runs, and the silent-switch override
   (`audioSession` "playback") is set on touch devices only.
   On phones and tablets (coarse pointer) the effects path of the study apps and the arcade cuts below 160 Hz:
-  the speaker cannot play that bass, but it makes the speaker protection turn the whole output down (the music
-  dipping on each sound). Desktops keep the full sound.
+  the speaker cannot play that bass, but it makes the speaker protection turn the whole output down. Desktops keep
+  the full sound.
 - Keys follow the physical position (`event.code`), so AZERTY and QWERTZ work: number keys in all study
   apps (1-4 choices, 1-9/0 word chips, Backspace takes the last chip back); in the arcade 1-4, numpad,
   QWER and arrows (left, up, down, right). Word order checks itself when the last chip is placed.
@@ -583,9 +578,8 @@ pages show a back link to their course. The home headline is one English brand l
 ("Small things to play with and use."), like the wordmark; everything else is localized.
 The brand line is drawn as SVG from Nunito ExtraBold outlines (Google Fonts, SIL Open Font Licence; only the
 outlines of this one sentence are used, no font file ships), to match the wordmark's rounded strokes.
-Music (cafe music on home, course, level and study pages; the arcade's own music) is on by default and starts
-on the first tap or key press, since browsers allow no sound before one; turning it off is remembered
-(`toybox-cafe-music`, the arcade's prefs).
+The arcade's music is on by default and starts on the first tap or key press, since browsers allow no sound before
+one; turning it off is remembered (the arcade's prefs). Learning pages have no music.
 Study apps share one mastered moment: when a card is just mastered, the Next button reads "✓ Mastered! →" (soft
 green, `.mastered-next`, `masteredNext` text) in Hiragana, Hangul, Chinese and sentences; otherwise it is plain Next.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are
