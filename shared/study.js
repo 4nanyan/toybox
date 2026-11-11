@@ -147,30 +147,38 @@
   // then "Again" (it comes back at the end of the set) or "Got it" (swipe left or right on a phone). The cards come
   // in sets of at most 8 (working memory holds about 7 ± 2 items, Miller 1956; a convention, not a measured optimum),
   // and each set ends with a short summary. The full list stays one tap away. Seeing a card is not mastering it:
-  // mastery still comes from practice, so nothing here is saved except which view was chosen.
+  // mastery still comes from practice, so the cards marked "Got it" are kept apart (KNOWN_KEY) until the learner starts them over.
   const DK = {
     en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over',
       swipe: 'Or push the card towards the button you want', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
       done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
-      allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?' },
+      allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?', reset: 'Start the cards over', resetAsk: 'Clear every “Got it” in this part?', allKnown: 'You know every card in this set' },
     fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner',
       swipe: 'Ou poussez la carte vers le bouton voulu', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
       done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
-      allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé', answer: 'Voir la réponse', blank: 'Que manque-t-il ?' },
+      allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé', answer: 'Voir la réponse', blank: 'Que manque-t-il ?', reset: 'Recommencer les cartes', resetAsk: 'Effacer tous les « Je sais » de cette partie ?', allKnown: 'Vous savez toutes les cartes de cette série' },
     'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面',
       swipe: '也可以把卡片推向想选的按钮', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
       done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
-      allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握', answer: '看答案', blank: '空白处填什么？' },
+      allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握', answer: '看答案', blank: '空白处填什么？', reset: '卡片从头开始', resetAsk: '清除本部分所有“记住了”吗？', allKnown: '本组卡片都记住了' },
     ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す',
       swipe: '選びたいボタンのほうへカードを押し出してもOK', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
       done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
-      allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた', answer: '答えを見る', blank: '空欄に入るのは？' },
+      allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた', answer: '答えを見る', blank: '空欄に入るのは？', reset: 'カードを最初から', resetAsk: 'このパートの「わかった」をすべて消しますか？', allKnown: 'このセットは全部わかった' },
     ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
       swipe: '고르고 싶은 버튼 쪽으로 카드를 밀어도 돼요', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
       done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
-      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?' }
+      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?', reset: '카드 처음부터', resetAsk: '이 파트의 \'알아요\'를 모두 지울까요?', allKnown: '이 묶음은 모두 알아요' }
   };
   const VIEW_KEY = 'toybox-list-view';
+  // The cards marked "Got it", per part, kept on this device (and in backups, shared/toybox.js) until the learner starts
+  // the cards over: { "<set id>": ["<card key>", ...] }. Separate from mastery, which only practice gives
+  const KNOWN_KEY = 'toybox-deck-v1';
+  const readKnown = () => { try { const v = JSON.parse(localStorage.getItem(KNOWN_KEY)); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } };
+  const knownOf = id => new Set(Array.isArray(readKnown()[id]) ? readKnown()[id] : []);
+  function saveKnown(id, set) {
+    try { const all = readKnown(); if (set.size) all[id] = [...set]; else delete all[id]; localStorage.setItem(KNOWN_KEY, JSON.stringify(all)); } catch (e) {}
+  }
   const MAX_SET = 8;
   const decks = {};
   let D = null; // the options of the deck on screen
@@ -184,16 +192,18 @@
   const setKeys = (keys, g) => { const n = setCount(keys.length); return keys.slice(Math.round(g * keys.length / n), Math.round((g + 1) * keys.length / n)); };
   function startSet(s, g) {
     const keys = keysOf();
-    Object.assign(s, { g, queue: setKeys(keys, g), missed: new Set(), firstOk: 0, flipped: false, finished: false, enter: 'enter', hinted: s.hinted || false });
-    s.total = s.queue.length;
+    const all = setKeys(keys, g);
+    Object.assign(s, { g, queue: all.filter(k => !s.known.has(k)), missed: new Set(), firstOk: 0, answered: 0, flipped: false, enter: 'enter' });
+    s.total = all.length;
+    s.finished = !s.queue.length;
   }
   function deckState() {
     const keys = keysOf();
     let s = decks[D.id];
     if (!s || s.n !== keys.length) {
-      s = decks[D.id] = { n: keys.length, seen: new Set() };
-      // Start at the first set that still has something not yet mastered
-      const n = setCount(keys.length), first = keys.findIndex(k => !D.mastered.has(k));
+      s = decks[D.id] = { n: keys.length, known: knownOf(D.id) };
+      // Start at the first set with a card not yet marked "Got it"
+      const n = setCount(keys.length), first = keys.findIndex(k => !s.known.has(k));
       let g = 0;
       while (first >= 0 && g < n - 1 && !setKeys(keys, g).includes(keys[first])) g++;
       startSet(s, g);
@@ -211,15 +221,16 @@
     const keys = keysOf();
     const sets = n > 1 ? `<div class="deck-sets">${Array.from({ length: n }, (_, i) => {
       const full = setKeys(keys, i).every(k => D.mastered.has(k));
-      return `<button type="button" data-deck="set" data-i="${i}" class="${full ? 'full' : s.seen.has(i) ? 'seen' : ''}" aria-label="${escH(L.setShort(i + 1))}"${i === s.g ? ' aria-current="step"' : ''}>${i + 1}</button>`;
+      const seen = setKeys(keys, i).every(k => s.known.has(k));
+      return `<button type="button" data-deck="set" data-i="${i}" class="${full ? 'full' : seen ? 'seen' : ''}" aria-label="${escH(L.setShort(i + 1))}"${i === s.g ? ' aria-current="step"' : ''}>${i + 1}</button>`;
     }).join('')}</div>` : '';
     if (s.finished) {
       const last = s.g >= n - 1;
-      return `${sets}<div class="done deck-done"><h2>${escH(last ? L.allDone : L.done)}</h2><p>${escH(L.first(s.firstOk, s.total))}</p>
+      return `${sets}<div class="done deck-done"><h2>${escH(last ? L.allDone : L.done)}</h2><p>${escH(s.answered ? L.first(s.firstOk, s.answered) : L.allKnown)}</p>
         <div class="deck-done-actions">${last
           ? `<button type="button" class="lesson-go" data-mode="practice">${escH(L.practice)}</button><button type="button" class="deck-quiet" data-deck="set" data-i="0">${escH(L.restart)}</button>`
           : `<button type="button" class="lesson-go" data-deck="next">${escH(L.next)}</button><button type="button" class="deck-quiet" data-mode="practice">${escH(L.practice)}</button>`}
-        <button type="button" class="deck-quiet" data-deck="redo">${escH(L.redo)}</button></div></div>`;
+        <button type="button" class="deck-quiet" data-deck="redo">${escH(L.redo)}</button></div></div>${resetHtml(s, L)}`;
     }
     const it = D.items.find(x => D.key(x) === s.queue[0]);
     const f = D.face(it);
@@ -233,8 +244,9 @@
         ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
       </div></div>
       <div class="deck-actions">${actionsHtml(s, L)}</div>
-      <p class="deck-hint" aria-live="polite">${escH(s.flipped ? L.swipe : L.tap)}</p>`;
+      <p class="deck-hint" aria-live="polite">${escH(s.flipped ? L.swipe : L.tap)}</p>${resetHtml(s, L)}`;
   }
+  const resetHtml = (s, L) => (s.known.size ? `<button type="button" class="deck-reset" data-deck="reset">${escH(L.reset)}</button>` : '');
   const actionsHtml = (s, L) => s.flipped
     ? `<button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button><button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button>`
     : `<button type="button" class="dk-show" data-deck="flip">${escH(s.gap ? L.answer : L.show)}</button>`;
@@ -278,9 +290,10 @@
     const s = deckState();
     if (s.finished || (!s.flipped && !swipe) || busy) return;
     const k = s.queue.shift();
-    if (know) { if (!s.missed.has(k)) s.firstOk++; } else { s.missed.add(k); s.queue.push(k); }
+    if (know) { if (!s.missed.has(k)) s.firstOk++; s.answered++; s.known.add(k); } else { if (!s.missed.has(k)) s.answered++; s.missed.add(k); s.known.delete(k); s.queue.push(k); }
+    saveKnown(D.id, s.known);
     s.flipped = false; s.enter = know ? 'enter' : 'enter-back';
-    if (!s.queue.length) { s.finished = true; s.seen.add(s.g); }
+    if (!s.queue.length) s.finished = true;
     if (D.tone) D.tone(s.finished ? [523, 659, 784, 1047] : know ? [784, 1047] : [392]);
     const card = document.querySelector('#deck .deck-card');
     const go = () => { busy = false; redraw(); };
@@ -302,7 +315,11 @@
     if (a === 'flip') return flip();
     if (a === 'know' || a === 'again') return answer(a === 'know');
     if (a === 'next') { startSet(s, Math.min(s.g + 1, setCount(s.n) - 1)); return redraw('.deck-actions button'); }
-    if (a === 'redo') { startSet(s, s.g); return redraw('.deck-actions button'); }
+    if (a === 'redo') { setKeys(keysOf(), s.g).forEach(k => s.known.delete(k)); saveKnown(D.id, s.known); startSet(s, s.g); return redraw('.deck-actions button'); }
+    if (a === 'reset') {
+      if (!confirm(Lof().resetAsk)) return;
+      s.known.clear(); saveKnown(D.id, s.known); startSet(s, 0); return redraw('.deck-actions button');
+    }
     if (a === 'set') { startSet(s, Number(el.dataset.i)); return redraw(); }
   }
   let swiped = false;

@@ -935,6 +935,7 @@
   // Arcade records since beat timing (v2) and the arcade level travel with the older records
   const ARCADE_RECS = [ARCADE_BEST, 'arcade-best-v2'], ARCADE_XP = 'arcade-xp-v1';
   const PLACED_KEY = 'toybox-placed-v1';
+  const DECK_KEY = 'toybox-deck-v1';
   const readPlaced = () => { try { const v = JSON.parse(localStorage.getItem(PLACED_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } };
   function savedData() {
     const data = {};
@@ -959,6 +960,8 @@
     });
     try { const xp = JSON.parse(localStorage.getItem(ARCADE_XP)); if (xp && xp.xp > 0) data[ARCADE_XP] = { xp: xp.xp }; } catch (e) {}
     { const pl = readPlaced(); if (Object.keys(pl).length) data[PLACED_KEY] = pl; }
+    // Cards marked "Got it" in the study apps' card deck (shared/study.js)
+    try { const dk = JSON.parse(localStorage.getItem(DECK_KEY)); if (dk && typeof dk === 'object' && Object.keys(dk).length) data[DECK_KEY] = dk; } catch (e) {}
     return Object.keys(data).length ? data : null;
   }
 
@@ -1030,6 +1033,17 @@
         pl[cid] = { skip: [...new Set([...mine, ...v.skip.filter(x => typeof x === 'string')])], date: (pl[cid] && pl[cid].date) || v.date || '' };
       });
       try { localStorage.setItem(PLACED_KEY, JSON.stringify(pl)); } catch (e) {}
+    }
+    // Card deck "Got it" marks: those of both devices
+    if (data[DECK_KEY] && typeof data[DECK_KEY] === 'object') {
+      try {
+        const mine = JSON.parse(localStorage.getItem(DECK_KEY)) || {};
+        Object.entries(data[DECK_KEY]).forEach(([id, keys]) => {
+          if (!Array.isArray(keys)) return;
+          mine[id] = [...new Set([...(Array.isArray(mine[id]) ? mine[id] : []), ...keys.filter(x => typeof x === 'string')])];
+        });
+        localStorage.setItem(DECK_KEY, JSON.stringify(mine));
+      } catch (e) {}
     }
     // The arcade level: the higher XP of the two
     if (data[ARCADE_XP] && typeof data[ARCADE_XP].xp === 'number') {
