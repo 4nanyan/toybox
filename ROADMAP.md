@@ -14,7 +14,7 @@ dictation, goals, spaced review):
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6 | Example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
-| Spanish | Sounds and spelling; A1; A2; B1 | B2 |
+| Spanish | Sounds and spelling; A1; A2; B1; B2 | C1 |
 | English | Sounds and spelling; A1; A2 (C2 sentences from before) | B1 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5 | N4 |
@@ -752,7 +752,8 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
 Spain's Spanish (es-ES) is the base (most textbooks and the DELE exam used in East Asia follow it); Latin American
 words and ustedes/vosotros are to be noted in lessons. Course color #c2410c, glyph Ññ, speech `es-ES`. Its pages
 offer all five UI languages (Spanish is not a UI language). The sentences app teaches it: Spanish sources
-(`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` and `@taught es`; `build.py` stores the
+(`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` (from B2 on `@cols es en de zh-Hans ja ko`)
+and `@taught es`; `build.py` stores the
 column order in the data (`cols`), and the app and the review read columns through it. Typing ignores ¿ ¡ and accepts
 o/a endings (cansado/cansada). Not in the arcade (`noArcade`).
 Live (complete first level):
@@ -774,7 +775,22 @@ Live (complete first level):
   texts, 24 questions: column, story, formal email, report, interview, review), lessons for every part, a note for
   every grammar and conversation row, a goal for every part. No word of the A1-A2 word parts repeats. Proofread
   once (12 fixes) before going live.
-Next: B2, then C1 and C2.
+- B2 (`spanish/b2/`, `sentences/src/es-b2*.txt`, live 2026-11-11): the first level written with German in place of
+  French (`@cols es en de zh-Hans ja ko`; its part names, goals, lessons and notes are in en, de, zh-Hans, ja, ko).
+  Words 6 x 50 (work, business and the economy; science, technology and the environment; politics, law and society;
+  media, culture and the arts; health, psychology and relationships; formal connectors, abstract verbs and set
+  expressions), grammar 2 x 40 (imperfect subjunctive in -ra and -se, irregular stems, sequence of tenses, ojalá,
+  como si, quisiera, pluperfect subjunctive, third and mixed conditionals, de haberlo sabido; subjunctive in
+  relative, time, condition and concession clauses, aunque + indicative or subjunctive, por mucho que, causal links,
+  reported speech in full, passive with ser and estar, periphrases llevar + gerund, acabar de, ponerse a, dejar de,
+  volver a, lo + adjective, nominalisation), conversation 2 x 30 (nuanced opinion, negotiating, formal complaints,
+  job interviews; presentations, conflict and diplomacy, passing on and reacting to news, guesses and hypotheses),
+  reading and listening (6 texts of 230-250 words, 24 questions with inference and attitude: opinion column, science
+  report, short story, interview, letter to the editor, film review), lessons for every part (grammar 10 and 9
+  sections with tables and common mistakes, talk 5 and 6, words 3 each, with Latin American notes), a note for every
+  grammar and conversation row, a goal for every part. No word of the A1-B1 word parts repeats. Proofread once (16
+  fixes) before going live.
+Next: C1, then C2.
 
 ## Resuming in a new session
 
@@ -796,6 +812,8 @@ continue the next unfinished step." Update the tables above when a step goes liv
   for every grammar and talk row, a goal for every part. It is the first level with German instead of French:
   `@cols en de zh-Hans ja ko`, `@names en de zh-Hans ja ko`; titles, goals, lessons and notes in de, zh-Hans, ja, ko
   (sentences/tools/build.py now knows the name "German"). Proofread once (10 fixes) before going live.
+- 2026-11-11 (UTC), last: Spanish B2 written (German column in place of French), proofread (16 fixes) and live
+  (`spanish/b2/`). Next for Spanish: C1.
 - 2026-11-11 (UTC), later still: Spanish B1 proofread (12 fixes) and live (`spanish/b1/`). Next for Spanish: B2.
 - 2026-11-11 (UTC), TOPIK 3 live: lessons for words.1-6 written (3-4 sections each, with verb and particle tables);
   a separate proofread pass over words, grammar, conversation, reading, notes and lessons (16 fixes: translations,
@@ -914,7 +932,7 @@ factor.
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
      spoken 157, character notes 65), Spanish 2,393 (A1 762, A2 760, B1 755, sounds 116), Korean 2,326 (TOPIK 1 742,
      TOPIK 2 762, TOPIK 3 762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874
-     (A1 762, sounds 112), English and French C2 300: about 16,700 in all after Spanish B1 and TOPIK 3. Chinese counts
+     (A1 762, sounds 112), English and French C2 300: about 16,700 in all after Spanish B1 and TOPIK 3; levels from English A2 and Spanish B2 on are written with German. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
