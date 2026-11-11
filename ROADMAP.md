@@ -744,7 +744,13 @@ continue the next unfinished step." Update the tables above when a step goes liv
     shared/toybox.js; `sentences/tools/golive.py <level> <step id> <folder> <previous folder>` takes a sentences
     level live (build with catalog, copy the previous level page, link the step), e.g.
     `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
-  - After Chinese HSK 4-6: example sentences for HSK 2-6, then resume Spanish (B1 proofread and go live, B2-C2)
+  - Example sentences for HSK 2-6 are being written in chunks of about 240 words: `chinese/data/src/hsk<N>-examples.<k>.txt`
+    (HSK 2: 1 chunk, 1-197; HSK 3: 2 chunks, 1-244 and 245-487; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5 and 6
+    still to start, about 6-7 chunks each). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
+    <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
+    into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
+    the catalog), bump data.js / toybox.js `?v=`, test, commit. Then delete the chunk files.
+  - After Chinese HSK 4-6: resume Spanish (B1 proofread and go live, B2-C2)
     and Korean (TOPIK 3 word lessons, proofread, go live, TOPIK 4-6).
 
 ### Handoff (2026-11-11, UTC): Spanish, Korean and Chinese to the top level
