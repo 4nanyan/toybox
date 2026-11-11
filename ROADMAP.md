@@ -627,6 +627,13 @@ Course page review boxes (2026-11-11): folded into one line ("Review boxes · 20
 small strip of the eight boxes); a tap opens the chart and how it works, and the open state is remembered
 (`toybox-dist-open`). Nothing is shown until something is in review; the due-today banner is unchanged.
 
+List tab as a deck of cards (2026-11-11, shared/study.js `ToyboxStudy.deck`, sentences and Chinese study apps): one
+card at a time, the language taught on the front, tap (or Space) to turn it over and hear it, then "Again" (back at
+the end of the set) or "Got it" (or swipe right / left, → / ←). Sets of at most 8, of even size, with numbered set
+circles (seen, all mastered) and a summary at the end of each ("6 of 7 known the first time", next set, practise).
+Turning cards is not mastery: nothing is saved but the chosen view (`toybox-list-view`: cards or the full list).
+Reading parts keep their list of texts.
+
 8. **Level test (live 2026-11-11, `placement/?c=<course>`)**: a link on every course page with a words part
    ("Not sure where to start?"). Multistage: each level step with words parts asks up to 6 word meanings (4
    options and "I don't know"); 5 right passes and moves up, 2 wrong stops. Passed levels and the script step
