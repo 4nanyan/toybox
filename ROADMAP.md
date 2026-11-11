@@ -15,7 +15,7 @@ dictation, goals, spaced review):
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-3 (+ lessons, reading); typing for HSK 1-6 | HSK 4+ lessons and reading; example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2 | TOPIK 3 |
 | Spanish | Sounds and spelling; A1; A2; B1 | B2 |
-| English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
+| English | Sounds and spelling; A1; A2 (C2 sentences from before) | B1 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5 | N4 |
 
@@ -208,7 +208,8 @@ grouped by situation. No exam names are used.
   but the taught one); `@names` after them lists more. The English course sources (en-a1, en-a1-reading, en-sounds)
   have `@names en fr zh-Hans ja ko` (2026-11-11): its pages offer no English, but the home and course pages do, and
   without `en` their part names showed "undefined", then French. Every part name and goal of the English course
-  now has English, Chinese, Japanese and Korean (and French).
+  now has English, Chinese, Japanese and Korean (and French). From A2 on, English levels write German instead of
+  French (`@cols en de zh-Hans ja ko`, `@names en de zh-Hans ja ko`).
   The app shows "Why learn this / When you finish, you can" on top of the list and "Now you can" on the finish
   screen; the level page shows the can-do line under each part (`SENT_PARTS`, a block build.py writes into
   shared/toybox.js, with the part names). C2 has goals for all six parts. Chinese has goals for pinyin, every grammar and conversation part of HSK 1-6,
@@ -771,6 +772,19 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-11 (UTC), English A2 live (`english/a2/`, `sentences/src/en-a2*.txt`): words 6 x 50 (travel and transport;
+  health and the body; shopping, money and services; work and school; home, town and nature; useful verbs, adjectives
+  and linking words; no word of the A1 word parts repeats), grammar 2 x 40 (past simple regular and irregular, past
+  continuous with when/while, present perfect with ever/never/just/already/yet, present perfect or past simple,
+  countable and uncountable with some/any/much/many/a lot of/a few/a little; going to, will, present continuous for
+  arrangements, comparatives and superlatives, can/could, must/have to/mustn't/don't have to, should, adverbs of
+  frequency, first conditional, -ing or to after a verb), talk 2 x 30 (directions, delays and lost luggage, the
+  doctor's, shopping and returns; invitations, plans, phone calls, work, small talk), reading (6 texts of 135-157
+  words, 24 questions: travel story, email, notice, blog post, advice article, complaint), lessons for every part
+  (grammar 10 sections each with tables and common mistakes per reader's language, talk 5 and 6, words 3 each), a note
+  for every grammar and talk row, a goal for every part. It is the first level with German instead of French:
+  `@cols en de zh-Hans ja ko`, `@names en de zh-Hans ja ko`; titles, goals, lessons and notes in de, zh-Hans, ja, ko
+  (sentences/tools/build.py now knows the name "German"). Proofread once (10 fixes) before going live.
 - 2026-11-11 (UTC), later still: Spanish B1 proofread (12 fixes) and live (`spanish/b1/`). Next for Spanish: B2.
 - 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
   - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
@@ -909,7 +923,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
 - Chinese HSK 5, 6; then example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1); later HSK 7-9.
-- Paused for the other courses: French A1 proofread, English A2, French A2, Japanese N4.
+- Paused for the other courses: French A1 proofread, French A2, Japanese N4 (English A2 is live; next English B1).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
