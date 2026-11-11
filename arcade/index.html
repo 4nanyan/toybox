@@ -789,7 +789,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.21"></script>
+  <script src="i18n.js?v=2026-11-11.22"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
@@ -1864,6 +1864,7 @@
 
     // ---------- Game ----------
     let G = null;
+    const SIDEWAYS = matchMedia('(orientation: landscape) and (max-height: 500px) and (pointer: coarse)');
     // Timed modes: 60 seconds, from the whole pack (the lane rush is one too)
     const timed = m => m === 'time' || m === 'rush';
     // Special cards: about one in twelve is GOLD (x2 points, never two in a row, not in the first few); the FINAL
@@ -1944,6 +1945,7 @@
         Music.level = Math.max(0, DIFF_IDS.indexOf(G.diff));
         if (prefs.music && Audio.ctx) Music.start(bpm, 'game', Audio.ctx.currentTime + 0.005);
         G.raf = requestAnimationFrame(loop);
+        if (SIDEWAYS.matches) pauseGame(T.rotate);
       }, 4 * beatMs);
     }
     // The line sits at 86% of the stage; read it each frame because the stage changes size (lanes, phone toolbars)
@@ -2824,18 +2826,24 @@
     window.addEventListener('hashchange', () => { applyHash(); if (!$('lobby').hidden) renderLobby(); });
     // Leaving the tab pauses nothing; it simply ends the round so no stale timers run
     // Leaving the tab pauses the round; a tap continues it on the next beat
+    function pauseGame(text) {
+      if (G && !G.over && G.start && !G.pausedAt) {
+        Music.stop();
+        G.pausedAt = performance.now();
+        cancelAnimationFrame(G.raf);
+      }
+      if (G && G.pausedAt) { $('paused').textContent = text; $('paused').hidden = false; }
+    }
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) return;
       Music.stop();
-      if (G && !G.over && G.start && !G.pausedAt) {
-        G.pausedAt = performance.now();
-        cancelAnimationFrame(G.raf);
-        $('paused').textContent = T.paused;
-        $('paused').hidden = false;
-      }
+      pauseGame(SIDEWAYS.matches ? T.rotate : T.paused);
     });
+    // A phone on its side has no room for the lanes: the round waits until it is upright again (iPhone Safari cannot
+    // lock the orientation, so the page asks)
+    SIDEWAYS.addEventListener('change', () => { if ($('game').hidden) return; if (SIDEWAYS.matches) pauseGame(T.rotate); else if (G && G.pausedAt) $('paused').textContent = T.paused; });
     function resume() {
-      if (!G || G.over || !G.pausedAt) return;
+      if (!G || G.over || !G.pausedAt || SIDEWAYS.matches) return;
       Audio.init();
       const gap = performance.now() - G.pausedAt;
       G.start += gap;
