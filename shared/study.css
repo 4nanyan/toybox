@@ -223,7 +223,9 @@ body.fit .progress > span:last-child { font-variant-numeric: tabular-nums; font-
   transition: transform 0.22s var(--ease, ease), opacity 0.22s; }
 .deck-inner { display: grid; transition: transform 0.5s cubic-bezier(.3, 1.25, .5, 1); transform-style: preserve-3d; }
 .deck-card.flipped .deck-inner { transform: rotateY(180deg); }
-.deck-face { grid-area: 1 / 1; min-height: 280px; padding: 40px 22px 26px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-2, var(--shadow-1));
+/* The card takes the room left on a phone screen (top bar, tabs and the deck's own rows: about 440px); a long back
+   (a sentence with its note) scrolls inside the card, so the page itself does not */
+.deck-face { grid-area: 1 / 1; min-height: 240px; max-height: max(240px, calc(100dvh - 440px)); overflow-y: auto; overscroll-behavior: contain; padding: 40px 22px 26px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-2, var(--shadow-1));
   display: grid; align-content: center; justify-items: center; gap: 10px; text-align: center; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .deck-face.back { transform: rotateY(180deg); background: linear-gradient(180deg, var(--c-soft, var(--surface-2)), var(--surface) 46%); }
 .deck-card[data-lean="know"] .deck-face { box-shadow: 0 0 0 3px var(--good), var(--shadow-2, var(--shadow-1)); }
@@ -258,5 +260,7 @@ body.fit .progress > span:last-child { font-variant-numeric: tabular-nums; font-
 .dk-a .who, .dk-b .who { font-size: 11px; font-weight: 800; color: var(--text-3, var(--text-2)); }
 .dk-extra { display: grid; gap: 4px; justify-self: stretch; padding-top: 10px; border-top: 1px solid var(--line); text-align: left; font-size: 14px; color: var(--text-2); }
 .dk-extra:empty { display: none; }
+.dk-blank { display: inline-block; min-width: 2.6em; height: 1.1em; vertical-align: -0.15em; margin: 0 2px; border-bottom: 3px solid var(--c-ink, var(--c)); }
+.dk-hint { font-size: 15px; color: var(--text-2); line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) { .deck-inner, .deck-card { transition: none; } .deck-card.enter, .deck-card.enter-back { animation: none; } }
 @media (hover: hover) { .deck-card:hover .deck-face { box-shadow: var(--shadow-2, var(--shadow-1)), 0 0 0 1px var(--line); } }

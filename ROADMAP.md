@@ -632,7 +632,9 @@ card at a time, the language taught on the front, tap (or Space) to turn it over
 the end of the set) or "Got it" (or swipe left / right, ← / →; "Got it" sits on the left). Sets of at most 8, of even size, with numbered set
 circles (seen, all mastered) and a summary at the end of each ("6 of 7 known the first time", next set, practise).
 Turning cards is not mastery: nothing is saved but the chosen view (`toybox-list-view`: cards or the full list).
-Reading parts keep their list of texts.
+Reading parts keep their list of texts. Grammar and example-sentence cards are gap cards: the key phrase is a blank
+and the meaning the clue ("Show the answer"), so the form is recalled, not just read. The card fits the phone screen
+and a long back scrolls inside it.
 
 8. **Level test (live 2026-11-11, `placement/?c=<course>`)**: a link on every course page with a words part
    ("Not sure where to start?"). Multistage: each level step with words parts asks up to 6 word meanings (4

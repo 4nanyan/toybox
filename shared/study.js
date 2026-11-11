@@ -152,23 +152,23 @@
     en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over',
       swipe: 'Swipe left if you knew it, right to see it again', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
       done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
-      allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered' },
+      allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?' },
     fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner',
       swipe: 'Glissez à gauche si vous saviez, à droite pour la revoir', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
       done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
-      allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé' },
+      allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé', answer: 'Voir la réponse', blank: 'Que manque-t-il ?' },
     'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面',
       swipe: '记住了向左滑，要再看向右滑', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
       done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
-      allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握' },
+      allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握', answer: '看答案', blank: '空白处填什么？' },
     ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す',
       swipe: 'わかったら左へ、もう一度なら右へスワイプ', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
       done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
-      allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた' },
+      allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた', answer: '答えを見る', blank: '空欄に入るのは？' },
     ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
       swipe: '알면 왼쪽, 다시 볼 거면 오른쪽으로 밀기', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
       done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
-      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움' }
+      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?' }
   };
   const VIEW_KEY = 'toybox-list-view';
   const MAX_SET = 8;
@@ -223,11 +223,12 @@
     }
     const it = D.items.find(x => D.key(x) === s.queue[0]);
     const f = D.face(it);
+    s.gap = !!f.gap;
     const done = s.total - s.queue.length;
     const segs = Array.from({ length: s.total }, (_, i) => `<span class="${i < done ? 'on' : ''}"></span>`).join('');
     return `${sets}<div class="deck-meta"><span class="deck-segs" aria-hidden="true">${segs}</span><span>${escH(n > 1 ? L.set(s.g + 1, n) : L.left(s.queue.length))}${n > 1 ? ' · ' + escH(L.left(s.queue.length)) : ''}</span></div>
       <div class="deck-stage"><div class="deck-card ${s.flipped ? 'flipped' : ''} ${calm() ? '' : s.enter}" data-deck="flip">
-        <div class="deck-inner"><div class="deck-face front">${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
+        <div class="deck-inner"><div class="deck-face front">${f.gap ? `<span class="dk-sub">${escH(L.blank)}</span>` : ''}${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
         ${D.mastered.has(D.key(it)) ? `<span class="deck-tick" role="img" aria-label="${escH(Lof().mastered)}">✓</span>` : ''}
         ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
       </div></div>
@@ -236,8 +237,8 @@
   }
   const actionsHtml = (s, L) => s.flipped
     ? `<button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button><button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button>`
-    : `<button type="button" class="dk-show" data-deck="flip">${escH(L.show)}</button>`;
-  // The app's list tab calls this. o: { id, items, key(it), face(it) -> { front, back, say }, mastered (Set), lang,
+    : `<button type="button" class="dk-show" data-deck="flip">${escH(s.gap ? L.answer : L.show)}</button>`;
+  // The app's list tab calls this. o: { id, items, key(it), face(it) -> { front, back, say, gap (a fill-in card) }, mastered (Set), lang,
   // all() -> the full list html, after (html under the deck), update() -> the app redraws, say(text), tone(freqs), playLabel, speakIcon }
   function deck(o) {
     D = o;
