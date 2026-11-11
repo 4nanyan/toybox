@@ -144,29 +144,29 @@
   };
   // ---------- The list as a deck of cards ----------
   // The list tab shows one card at a time: the word or sentence on the front, tap to turn it over (and hear it),
-  // then "Again" (it comes back at the end of the set) or "Got it" (swipe right or left on a phone). The cards come
+  // then "Again" (it comes back at the end of the set) or "Got it" (swipe left or right on a phone). The cards come
   // in sets of at most 8 (working memory holds about 7 ± 2 items, Miller 1956; a convention, not a measured optimum),
   // and each set ends with a short summary. The full list stays one tap away. Seeing a card is not mastering it:
   // mastery still comes from practice, so nothing here is saved except which view was chosen.
   const DK = {
     en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over',
-      swipe: 'Swipe right if you knew it, left to see it again', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
+      swipe: 'Swipe left if you knew it, right to see it again', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
       done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
       allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered' },
     fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner',
-      swipe: 'Glissez à droite si vous saviez, à gauche pour la revoir', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
+      swipe: 'Glissez à gauche si vous saviez, à droite pour la revoir', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
       done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
       allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé' },
     'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面',
-      swipe: '记住了向右滑，要再看向左滑', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
+      swipe: '记住了向左滑，要再看向右滑', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
       done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
       allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握' },
     ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す',
-      swipe: 'わかったら右へ、もう一度なら左へスワイプ', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
+      swipe: 'わかったら左へ、もう一度なら右へスワイプ', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
       done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
       allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた' },
     ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
-      swipe: '알면 오른쪽, 다시 볼 거면 왼쪽으로 밀기', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
+      swipe: '알면 왼쪽, 다시 볼 거면 오른쪽으로 밀기', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
       done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
       allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움' }
   };
@@ -235,7 +235,7 @@
       <p class="deck-hint" aria-live="polite">${escH(s.flipped ? L.swipe : L.tap)}</p>`;
   }
   const actionsHtml = (s, L) => s.flipped
-    ? `<button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button><button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button>`
+    ? `<button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button><button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button>`
     : `<button type="button" class="dk-show" data-deck="flip">${escH(L.show)}</button>`;
   // The app's list tab calls this. o: { id, items, key(it), face(it) -> { front, back, say }, mastered (Set), lang,
   // all() -> the full list html, after (html under the deck), update() -> the app redraws, say(text), tone(freqs), playLabel, speakIcon }
@@ -310,7 +310,7 @@
     if (!b || !D || e.target.closest('[data-say]')) return;
     act(b.dataset.deck, b);
   }, true);
-  // Swipe a turned card: right = got it, left = again
+  // Swipe a turned card: left = got it (on to the next, like turning a page), right = again; the buttons sit the same way
   let drag = null;
   document.addEventListener('pointerdown', e => {
     const c = e.target.closest && e.target.closest('#deck .deck-card.flipped');
@@ -325,7 +325,7 @@
     drag.dx = dx;
     drag.c.style.transition = 'none';
     drag.c.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
-    drag.c.dataset.lean = dx > 50 ? 'know' : dx < -50 ? 'again' : '';
+    drag.c.dataset.lean = dx < -50 ? 'know' : dx > 50 ? 'again' : '';
   });
   const endDrag = () => {
     if (!drag) return;
@@ -335,11 +335,11 @@
     swiped = true; setTimeout(() => { swiped = false; }, 400);
     c.style.transition = ''; c.dataset.lean = '';
     const W = Math.min(110, c.offsetWidth * 0.28);
-    if (Math.abs(dx) >= W) answer(dx > 0); else c.style.transform = '';
+    if (Math.abs(dx) >= W) answer(dx < 0); else c.style.transform = '';
   };
   document.addEventListener('pointerup', endDrag);
   document.addEventListener('pointercancel', () => { if (drag) { drag.c.style.transition = ''; drag.c.style.transform = ''; drag.c.dataset.lean = ''; drag = null; } });
-  // Keys: Space or Enter turns the card; → got it, ← again
+  // Keys: Space or Enter turns the card; ← got it, → again (as the swipe)
   document.addEventListener('keydown', e => {
     const el = document.getElementById('deck');
     if (!el || !D || !el.querySelector('.deck-card') || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -347,8 +347,8 @@
     const onBtn = e.target.closest && e.target.closest('button, a');
     const s = deckState();
     if ((e.key === ' ' || e.key === 'Enter') && !onBtn) { flip(); e.preventDefault(); }
-    else if (e.key === 'ArrowRight' && s.flipped) { answer(true); e.preventDefault(); }
-    else if (e.key === 'ArrowLeft' && s.flipped) { answer(false); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' && s.flipped) { answer(true); e.preventDefault(); }
+    else if (e.key === 'ArrowRight' && s.flipped) { answer(false); e.preventDefault(); }
   });
   window.ToyboxStudy = { setup, drawer, paras, ja, deck };
 })();
