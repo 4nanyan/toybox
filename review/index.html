@@ -388,7 +388,7 @@
       {
         // Chinese study app: words, grammar, conversation, idioms
         re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|typing|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-05.5`, global: 'ZH_LEVEL',
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-11.20`, global: 'ZH_LEVEL',
         items(D, m) {
           // Typing parts hold the words of the word part with the same number (asked here like words)
           const kind = m[2] === 'typing' ? 'words' : m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
