@@ -388,6 +388,10 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     A timing offset (settings, ±10 ms steps, ±200 ms) shifts the judgement; after a lane rush with 5+ hits the
     result shows the average tap offset (rounded to 5 ms) and can apply it. Beat lines (every 4th brighter)
     flow down at the notes' speed and cross the hit line on each beat.
+  - 2026-11-11: the lane rush is the only way to play; stages, 60 s and all cards all run as lane rushes
+    (records `s<n>r`, `rush`, `allr`). Classic records stay saved and still mark stages cleared; the classic
+    card engine (spawn / judge, speed zones) is still in the file but no longer reached. The "finish a lane
+    rush" mission became "hold 10 long notes to the end".
   - Lane rush (mode `rush`, 60 s; on each stage as `s<n>r`, which also clears the stage). Two rules, as in any
     rhythm game (2026-11-10, after the first version with falling answers and decoys proved confusing): every
     note that falls is hit as it reaches the line, long notes held to their end; a question bar across all four

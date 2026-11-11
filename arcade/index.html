@@ -531,7 +531,7 @@
     .lane.pad .key i { display: none; }
     .lane-burst { width: calc((100% - 24px) / 4 + 30px) !important; margin-left: calc(((100% - 24px) / 4 + 30px) / -2) !important; transform: none; }
     .calm .rnote.enter, .calm .note.target.enter { animation: none; }
-    .extra-modes { grid-template-columns: repeat(3, 1fr); }
+    .extra-modes { grid-template-columns: repeat(2, 1fr); }
     .extra-modes .mode { padding: 8px 4px; font-size: 13px; line-height: 1.2; }
     .extra-modes .mode-est { font-size: 11px; }
     .mode.rush { color: var(--text); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.8), 0 0 14px rgba(var(--neon-rgb), 0.25); }
@@ -776,7 +776,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-10.8"></script>
+  <script src="i18n.js?v=2026-11-11.1"></script>
   <script src="../shared/review.js?v=2026-11-10.2"></script>
   <script>
   (() => {
@@ -971,8 +971,9 @@
     function estMinutes(c, t, cards) {
       const n = cards || lvCount(c, t);
       if (!n) return 0;
-      const beat = 60000 / bpmOf(t), fall = beat * fallBeatsOf(DIFFS[prefs.diff], beat, t);
-      return (n * 1.1 * (0.5 * beat + 0.45 * fall + 260)) / 60000;
+      // A lane rush lands one question bar per fall (RUSH_FALL beats); about 10% more for misses coming back
+      const beat = 60000 / bpmOf(t);
+      return (n * 1.1 * RUSH_FALL[prefs.diff] * beat) / 60000;
     }
     // How many beats a card takes to reach the line: longer prompts get more time
     const FALL_BEATS = { script: 6, tones: 6, zh: 8, sent: 14 };
@@ -1575,7 +1576,10 @@
     const diffBlock = () => `
         <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}" title="${esc(T.diffHint[d])}" aria-description="${esc(T.diffHint[d])}">${d}</button>`).join('')}</div>`;
     // The best 60-second / all-cards run of a pack, shown on its mode button
-    const modeBest = (t, mode) => { const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${b.rank}</small>` : ''; };
+    // Every run is a lane rush (2026-11-11): its records use their own keys (stage s<n>r, 60 s 'rush', all cards
+    // 'allr'); the classic records stay saved and still mark stages cleared
+    const recKey = m => (m === 'time' ? 'rush' : m === 'all' ? 'allr' : m);
+    const modeBest = (t, mode) => { mode = recKey(mode); const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${b.rank}</small>` : ''; };
     const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${b.rank}">${b.rank}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
     // The detail panel's head: language and title, with the study link on the right
     const headHtml = (c, title, sub) => `<div class="d-head"><div class="d-titles"><span class="detail-lang"${sub ? '' : ` lang="${c.lang}"`}>${esc(sub || c.name)}</span><h2 class="detail-title">${esc(title)}</h2></div><a class="study-link" href="${c.study}">${esc(T.study)} →</a></div>`;
@@ -1605,7 +1609,6 @@
         <div class="extra-modes">
           <button type="button" class="mode" data-start="time" ${n ? '' : 'disabled'}>${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${n ? '' : 'disabled'}>${esc(T.modeAll)}${n ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}</button>
-          <button type="button" class="mode rush" data-start="rush" ${n ? '' : 'disabled'}>${esc(T.modeRush)}<small class="mode-est">${esc(T.rushEst)}</small>${modeBest(t, 'rush')}</button>
         </div>
         <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
@@ -1642,7 +1645,6 @@
         <div class="extra-modes">
           <button type="button" class="mode" data-start="time">${esc(T.modeTime)}<small class="mode-est">${esc(T.mix)}</small>${modeBest(t, 'time')}</button>
           <button type="button" class="mode" data-start="all" ${songs ? '' : 'disabled'}>${esc(T.modeAll)}${estMinutes(c, t) ? `<small class="mode-est">${esc(T.about(estMinutes(c, t)))}</small>` : ''}${modeBest(t, 'all')}</button>
-          <button type="button" class="mode rush" data-start="rush">${esc(T.modeRush)}<small class="mode-est">${esc(T.rushEst)}</small>${modeBest(t, 'rush')}</button>
         </div>`;
       } else {
         // Stages of the open pack, like songs on an album
@@ -1663,9 +1665,8 @@
         <div class="d-titles"><h2 class="detail-title">${esc(T.stage(sg.n))}${topic ? ` <span class="detail-topic">${esc(topic)}</span>` : ''}</h2></div>
         <div class="detail-meta"><span>${bpmOf(t)} BPM</span><span>· ${esc(T.items(sg.size))} · ${esc(T.about(estMinutes(c, t, sg.size)))}</span></div>
         ${diffBlock()}
-        ${bestBox(getBest(t, prefs.diff, songMode(sg)))}
-        <div class="stage-play"><button type="button" class="play-btn" id="play">▶ ${esc(T.play)}</button>
-          <button type="button" class="mode rush" data-start="songRush">${esc(T.modeRush)}<small class="mode-est">${esc(T.rushStage)}</small>${modeBest(t, songMode(sg) + 'r')}</button></div>`;
+        ${bestBox(getBest(t, prefs.diff, songMode(sg) + 'r'))}
+        <button type="button" class="play-btn" id="play">▶ ${esc(T.play)}</button>`;
       }
       sizeWheel();
       // Load the selected pack in the background: stages show up and PLAY starts at once
@@ -1785,14 +1786,14 @@
     // ---------- Level and daily missions (this device only) ----------
     // XP: a run earns its score / 100; each mission done adds 300. Level L needs 500 x L more XP than the one before
     const XP_KEY = 'arcade-xp-v1', DAILY_KEY = 'arcade-daily-v1';
-    const MISSIONS = { runs: 3, combo: 30, perfect: 20, rush: 1, rankS: 1, gold: 3, fc: 1 };
+    const MISSIONS = { runs: 3, combo: 30, perfect: 20, hold: 10, rankS: 1, gold: 3, fc: 1 };
     const xpNow = () => Math.max(0, Number((store.get(XP_KEY) || {}).xp) || 0);
     function levelOf(xp) { let L = 1, need = 500; while (xp >= need) { xp -= need; L++; need = 500 * L; } return { L, into: Math.round(xp), need }; }
     // Missions follow the local calendar day; three are drawn from the list, the same three all day
     const dayId = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
     function daily() {
       const day = dayId(); let d = store.get(DAILY_KEY);
-      if (!d || d.date !== day || !Array.isArray(d.ids)) {
+      if (!d || d.date !== day || !Array.isArray(d.ids) || d.ids.some(id => !MISSIONS[id])) {
         let h = 0; for (const ch of day) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
         const ids = Object.keys(MISSIONS);
         for (let i = ids.length - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = h % (i + 1); [ids[i], ids[j]] = [ids[j], ids[i]]; }
@@ -1814,7 +1815,7 @@
       if (run.finished) bump('runs', 1);
       bump('combo', run.combo, true);
       bump('perfect', run.perfect, true);
-      if (run.finished && run.rush) bump('rush', 1);
+      bump('hold', run.holds);
       if (run.finished && ['S', 'SS', 'SSS'].includes(run.rank)) bump('rankS', 1);
       bump('gold', run.golds);
       if (run.finished && run.song && run.fc) bump('fc', 1);
@@ -1848,6 +1849,8 @@
       if (COURSES[view.course].tracks[view.track].kind === 'soon') return;
       Audio.init();
       mode = mode || (G && G.mode) || 'song';
+      // Old names from when the lane rush was a separate mode
+      mode = mode === 'songRush' ? 'song' : mode === 'rush' ? 'time' : mode;
       const c = COURSES[view.course], t = c.tracks[view.track];
       $('lobby').hidden = true; $('result').hidden = true; $('game').hidden = false;
       $('notes').innerHTML = `<p class="msg">${esc(T.loading)}</p>`;
@@ -1861,12 +1864,12 @@
       const id = (G ? G.id : 0) + 1;
       Music.stop();
       const pool = buildPool(c, t, data);
-      const song = mode === 'song' || mode === 'songRush' ? songsOf(c, t)[view.song] : null;
+      const song = mode === 'song' ? songsOf(c, t)[view.song] : null;
       const deck = makeDeck(pool, timed(mode) ? 'time' : 'all', song);
-      const fallMs = beatMs * (mode === 'rush' || mode === 'songRush' ? RUSH_FALL[prefs.diff] : fallBeatsOf(D, beatMs, t));
-      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: mode === 'rush' || mode === 'songRush' ? RUSH_WIN[prefs.diff] : windowsFor(D, fallMs), deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
+      const fallMs = beatMs * RUSH_FALL[prefs.diff];
+      G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: RUSH_WIN[prefs.diff], deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: mode === 'rush' || mode === 'songRush', rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {} };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: true, rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {} };
       $('game').classList.toggle('rush', G.rush);
       // Lane rush: the question stays still in the box on top and its answers in the strip under the line (moving
       // text smears on phone screens); notes fall from under the box
@@ -1874,7 +1877,7 @@
       G.top0 = G.rush ? 100 : 0; $('stage').style.setProperty('--top0', G.rush ? '100px' : '8px');
       renderLife();
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
-      G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, mode) : null;
+      G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, recKey(mode)) : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
       $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       $('notes').innerHTML = '';
@@ -1891,7 +1894,7 @@
       for (let i = 0; i < 4; i++) setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
         Audio.kick();
-        $('count').innerHTML = `<span>${i < 3 ? 3 - i : 'GO'}</span><small class="count-tip">${esc(G.rush ? T.rushTip : T.beatTip)}</small>`;
+        $('count').innerHTML = `<span>${i < 3 ? 3 - i : 'GO'}</span><small class="count-tip">${esc(T.rushTip)}</small>`;
       }, i * beatMs);
       setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
@@ -2145,7 +2148,7 @@
           if (n.holding) { bottom = ly + TAP_H / 2; h = Math.max(TAP_H, (n.tail - now) * sp + TAP_H); }
           const hs = `${h.toFixed(1)}px`;
           if (n.el.style.height !== hs) n.el.style.height = hs;
-          if (n.holding && now >= n.tail) { n.done = true; G.held[n.holdLane] = null; fillerJudge('PERFECT', n, n.holdLane, true); return; }
+          if (n.holding && now >= n.tail) { n.done = true; G.held[n.holdLane] = null; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.holdLane, true); return; }
         }
         const y = snap(bottom - h);
         n.y = y;
@@ -2213,6 +2216,7 @@
       G.held[lane] = null;
       const t = (at || performance.now()) - (prefs.offset || 0);
       n.done = true;
+      if (t >= n.tail - G.win[1]) G.holds = (G.holds || 0) + 1;
       fillerJudge(t >= n.tail - G.win[1] ? 'PERFECT' : 'MISS', n, lane, true);
     }
     // A chart note judged: smaller points than a question (300 / 200 / 100), the same combo rules and half the life
@@ -2487,7 +2491,7 @@
       const failed = G.failed, rank = failed ? 'F' : rankOf(acc, fc);
       // Records count finished runs only (an all-cards run stopped early doesn't), and never a run whose life ran out
       const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (timed(G.mode) && G.allBoxes));
-      const recMode = G.song ? songMode(G.song) + (G.rush ? 'r' : '') : G.mode;
+      const recMode = G.song ? songMode(G.song) + 'r' : recKey(G.mode);
       const prev = getBest(G.t, G.diff, recMode);
       if (timed(G.mode)) while (G.curve.length < 12) G.curve.push(G.score);
       const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
@@ -2497,7 +2501,7 @@
       const offs = G.rush && G.offs && G.offs.length >= 5 ? G.offs : null;
       const avgOff = offs ? Math.round(offs.reduce((a, b) => a + b, 0) / offs.length / 5) * 5 : 0;
       const offHtml = offs && Math.abs(avgOff - (prefs.offset || 0)) >= 15 ? `<p class="off-note">${esc(T.avgOff(avgOff))} · <button type="button" class="off-apply" data-apply-offset="${Math.max(-200, Math.min(200, avgOff))}">${esc(T.apply)} ${avgOff > 0 ? '+' : ''}${avgOff} ms</button></p>` : offs ? `<p class="off-note">${esc(T.avgOff(avgOff))}</p>` : '';
-      const aw = G.total ? award({ finished: !stopped && !failed, score: G.score, combo: G.maxCombo, perfect: G.counts.PERFECT, rush: G.rush, rank, golds: G.golds || 0, song: !!G.song, fc }) : null;
+      const aw = G.total ? award({ finished: !stopped && !failed, score: G.score, combo: G.maxCombo, perfect: G.counts.PERFECT, holds: G.holds || 0, rank, golds: G.golds || 0, song: !!G.song, fc }) : null;
       const xpHtml = aw ? `<div class="xp-box">
           <div class="xp-head"><b class="xp-lv" id="xplv">Lv.${aw.from.L}</b><span class="xp-gain">+${aw.gain.toLocaleString()} XP</span></div>
           <div class="xpbar"><i id="xpfill" style="width:${Math.round(aw.from.into / aw.from.need * 100)}%" data-to="${aw.to.L > aw.from.L ? 100 : Math.round(aw.to.into / aw.to.need * 100)}" data-after="${Math.round(aw.to.into / aw.to.need * 100)}" data-lv="${aw.to.L}" data-up="${aw.to.L > aw.from.L ? 1 : 0}"></i></div>
@@ -2506,7 +2510,7 @@
       const nextSong = G.song && songs[G.song.n] ? songs[G.song.n] : null;
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
-        <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) + (G.rush ? ' · ' + T.modeRush : '') : G.mode === 'time' ? T.modeTime : G.rush ? T.modeRush : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
+        <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
         ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
         <div class="result-score" id="rscore" data-to="${G.score}">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
