@@ -673,12 +673,8 @@
     @media (prefers-reduced-motion: reduce) { .ri-tap, .ri-bar { animation: none; } }
 
     /* Question bar: the question on top, the four answers below it, one over each lane */
-    .rnote.qbar { height: 104px; padding: 0; width: calc(100% - 24px); justify-content: stretch; gap: 0; }
-    .qb-top { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 4px 14px 2px; overflow: hidden; }
-    .rnote.qbar { align-items: stretch; place-items: stretch; }
-    .qb-opts { flex: none; width: 100%; height: 44px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(46, 230, 214, 0.35); }
-    .qb-opts span { display: flex; align-items: center; justify-content: center; padding: 2px 4px 6px; overflow: hidden; font-size: 16px; font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; color: var(--text); }
-    .qb-opts span + span { border-left: 1px solid rgba(255, 255, 255, 0.1); }
+    .rnote.qbar { height: 40px; padding: 0; width: calc(100% - 24px); display: grid; place-items: center; }
+    .rnote.qbar { display: grid; place-items: center; align-items: center; justify-content: center; }
     .rnotes { contain: strict; }
 
     /* The bar pulse is a glow layer that only fades (opacity runs on the GPU); animating the rails' own border and
@@ -690,6 +686,16 @@
     @keyframes railGlow { from { opacity: 1; } to { opacity: 0; } }
     .calm .highway.beat::after { animation: none; }
     @media (prefers-reduced-motion: reduce) { .highway.beat::after { animation: none; } }
+
+    .qb-mark { font-size: 22px; font-weight: 900; color: var(--cyan); text-shadow: 0 0 10px rgba(46, 230, 214, 0.8); line-height: 1; }
+    .rnote.qbar.gold .qb-mark { color: var(--gold); text-shadow: 0 0 10px rgba(255, 210, 63, 0.8); }
+    /* The answers, still, under the hit line: one per lane, above the pads (fingers on the pads hide their labels) */
+    .astrip { position: absolute; left: 12px; right: 12px; top: calc(86% + 12px); height: 44px; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+      border-radius: 12px; background: rgba(23, 21, 42, 0.92); box-shadow: inset 0 0 0 1.5px rgba(46, 230, 214, 0.45); }
+    .astrip[hidden] { display: none; }
+    .astrip span { display: flex; align-items: center; justify-content: center; padding: 2px 4px; overflow: hidden; font-size: 17px; font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
+    .astrip span + span { border-left: 1px solid rgba(255, 255, 255, 0.1); }
+    .game.rush .note.target { transition: none; }
     html { touch-action: manipulation; }
   </style>
 </head>
@@ -757,6 +763,7 @@
       <div id="notes"></div>
       <div class="rnotes" id="rnotes" aria-hidden="true"></div>
       <div class="note target" id="target" hidden></div>
+      <div class="astrip" id="astrip" hidden></div>
       <div class="judge" id="judge" role="status"></div>
       <div class="count" id="count" aria-hidden="true"></div>
       <div class="score" id="score" aria-hidden="true"></div>
@@ -1861,7 +1868,10 @@
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
         allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: mode === 'rush' || mode === 'songRush', rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {} };
       $('game').classList.toggle('rush', G.rush);
-      $('target').hidden = true; $('target').innerHTML = ''; G.top0 = 0; $('stage').style.setProperty('--top0', '8px');
+      // Lane rush: the question stays still in the box on top and its answers in the strip under the line (moving
+      // text smears on phone screens); notes fall from under the box
+      $('target').hidden = !G.rush; $('target').innerHTML = ''; $('target').className = 'note target'; $('astrip').hidden = true;
+      G.top0 = G.rush ? 100 : 0; $('stage').style.setProperty('--top0', G.rush ? '100px' : '8px');
       renderLife();
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, mode) : null;
@@ -1957,7 +1967,7 @@
       if (G.note && !G.note.done) {
         const f = (now - G.note.born) / G.fallMs;
         const h = G.noteH || G.note.el.offsetHeight, line = lineY() - h;
-        const y = Math.max(0, line) * Math.min(f, 1);
+        const y = snap(Math.max(0, line) * Math.min(f, 1));
         // Zones follow the card's bottom edge: PERFECT until win[0] of the fall, GREAT until win[1]
         const st = $('stage').style;
         st.setProperty('--zp', `${h + line * G.win[0]}px`); st.setProperty('--zg', `${h + line * G.win[1]}px`); st.setProperty('--zl', `${lineY()}px`);
@@ -2057,7 +2067,9 @@
     // its end), and a question bar across all four lanes is answered as it reaches the line by tapping the pad
     // that shows the right answer. The pads show the answers of the next question bar to land
     const laneX = i => `calc(12px + (100% - 24px) * ${(0.125 + i * 0.25).toFixed(3)})`;
-    const ANS_H = 104, TAP_H = 26;
+    const ANS_H = 40, TAP_H = 26;
+    // Moving things land on whole device pixels: fractional positions make edges and text shimmer as they move
+    const snap = v => { const d = window.devicePixelRatio || 1; return Math.round(v * d) / d; };
     const rushSpeed = () => Math.max(0.01, (lineY() - (G.top0 || 0) - ANS_H) / G.fallMs);
     // A question bar is born on a beat; the next one starts falling as this one lands
     function rushQueue(born) {
@@ -2085,6 +2097,14 @@
       const cur = G.rnotes.filter(n => n.kind === 'qbar' && !n.done).sort((x, y) => x.arrive - y.arrive)[0] || null;
       if (cur === G.cur) return;
       G.cur = cur;
+      // The question, still, in the box on top; its answers, still, in the strip under the line, one per lane
+      const tg = $('target'), st = $('astrip');
+      tg.classList.toggle('gold', !!(cur && cur.q.gold));
+      tg.innerHTML = cur ? `${cur.q.gold ? '<b class="gold-tag">GOLD ×2</b>' : ''}<span class="note-label">${esc(cur.q.label)}</span><span class="note-main ${cur.q.cls}" lang="${cur.q.lang}">${cur.q.html}</span>${cur.q.sub ? `<span class="note-sub">${esc(cur.q.sub)}</span>` : ''}` : '';
+      if (cur) fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
+      st.hidden = !cur;
+      st.innerHTML = cur ? cur.q.opts.map(o => `<span lang="${cur.q.optLang || cur.q.lang}">${esc(o)}</span>`).join('') : '';
+      st.querySelectorAll('span').forEach(o => fit(o, () => o.scrollHeight <= o.clientHeight + 1 && o.scrollWidth <= o.clientWidth + 1, 10));
       document.querySelectorAll('.lane.pad').forEach((b, i) => {
         const t = b.querySelector('.pad-text');
         t.style.fontSize = '';
@@ -2106,14 +2126,9 @@
           if (n.kind === 'qbar') {
             const q = n.q;
             n.el.className = 'rnote qbar' + (prefs.calm ? '' : ' enter') + (q.gold ? ' gold' : '');
-            // The question on top, and under it the four answers, each over its own lane (fingers on the pads
-            // cover the pads' own labels)
-            n.el.innerHTML = `${q.gold ? '<b class="gold-tag">GOLD ×2</b>' : ''}<span class="qb-top"><span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span></span>
-              <span class="qb-opts" lang="${q.optLang || q.lang}">${q.opts.map(o => `<span>${esc(o)}</span>`).join('')}</span>`;
+            // A timing marker only: the question and its answers stay still on screen (moving text smears)
+            n.el.innerHTML = `<span class="qb-mark" aria-hidden="true">${q.gold ? '★' : '?'}</span>`;
             $('rnotes').appendChild(n.el);
-            const top = n.el.querySelector('.qb-top');
-            fit(n.el.querySelector('.note-main'), () => top.scrollHeight <= top.clientHeight + 1 && top.scrollWidth <= top.clientWidth + 1, 13);
-            n.el.querySelectorAll('.qb-opts span').forEach(o => fit(o, () => o.scrollHeight <= o.clientHeight + 1 && o.scrollWidth <= o.clientWidth + 1, 10));
           } else {
             n.el.className = `rnote ${n.kind === 'hold' ? 'holdn' : 'tapn'}`;
             n.el.style.left = laneX(n.lane);
@@ -2132,9 +2147,9 @@
           if (n.el.style.height !== hs) n.el.style.height = hs;
           if (n.holding && now >= n.tail) { n.done = true; G.held[n.holdLane] = null; fillerJudge('PERFECT', n, n.holdLane, true); return; }
         }
-        const y = bottom - h;
+        const y = snap(bottom - h);
         n.y = y;
-        n.el.style.transform = `translate3d(-50%, ${y.toFixed(1)}px, 0)`;
+        n.el.style.transform = `translate3d(-50%, ${y}px, 0)`;
         if (!n.holding && now > n.arrive + late) {
           n.done = true;
           if (n.kind === 'qbar') rushResolve('MISS', n, null); else fillerJudge('MISS', n, null);
@@ -2407,7 +2422,7 @@
       [...box.children].forEach((ln, i) => {
         const k = k0 + i, y = ly - (G.start + k * G.beatMs - now) * speed;
         const vis = y > -4 && y < ly + 30;
-        ln.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
+        ln.style.transform = `translate3d(0, ${snap(y)}px, 0)`;
         const o = vis ? Math.max(0.15, Math.min(1, y / ly)).toFixed(2) : '0';
         if (ln.dataset.o !== o) { ln.dataset.o = o; ln.style.opacity = o; }
         if (ln.dataset.k !== String(k)) { ln.dataset.k = k; ln.classList.toggle('bar', k % 4 === 0); }
