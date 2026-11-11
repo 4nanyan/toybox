@@ -35,7 +35,7 @@ TOPIK 3-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 2 grammar parts (81 = 32 + 49, the full official count), 2 conversation parts (60 exchanges) |
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
 | `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45), 2 conversation parts (60 exchanges) |
-| `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges) |
+| `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
 | `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
@@ -758,7 +758,10 @@ continue the next unfinished step." Update the tables above when a step goes liv
 - 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
   - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
     needs its proofread and go-live); the B1 and TOPIK 3 drafts (TOPIK 3 still lacks lessons for words.1-6).
-  - Chinese HSK 4, 5 and 6 grammar lessons, conversation lessons and reading are being written; check which of
+  - Chinese HSK 5 complete and live: `chinese/study/lessons/hsk5-grammar.js` (23 sections, the cut-off draft repaired),
+    `hsk5-talk.js` (10 sections, one per situation), `chinese/data/src/hsk5-reading.txt` (6 texts of 208-223
+    characters, main-idea and inference questions), proofread once, reading goal in part-goals.txt.
+  - Chinese HSK 4 and 6 grammar lessons, conversation lessons and reading are being written; check which of
     `chinese/study/lessons/hsk{4,5,6}-{grammar,talk}.js` and `chinese/data/src/hsk{4,5,6}-reading.txt` exist and are
     complete (every pattern / exchange covered), finish what is missing, proofread, then go live per level as
     "To finish a Chinese level" says (a reading goal line in part-goals.txt for each).
@@ -871,7 +874,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
-- Chinese HSK 5, 6; then example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1); later HSK 7-9.
+- Chinese HSK 6 (HSK 5 done); then example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1); later HSK 7-9.
 - Paused for the other courses: French A1 proofread, English A2, French A2, Japanese N4.
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
