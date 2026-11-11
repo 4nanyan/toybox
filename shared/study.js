@@ -251,13 +251,14 @@
     ? `<button type="button" class="dk-know" data-deck="know">${escH(L.know)}</button><button type="button" class="dk-again" data-deck="again">${escH(L.again)}</button>`
     : `<button type="button" class="dk-show" data-deck="flip">${escH(s.gap ? L.answer : L.show)}</button>`;
   // The app's list tab calls this. o: { id, items, key(it), face(it) -> { front, back, say, gap (a fill-in card) }, mastered (Set), lang,
-  // all() -> the full list html, after (html under the deck), update() -> the app redraws, say(text), tone(freqs), playLabel, speakIcon }
+  // all() -> the full list html, after (html above the full list, not shown with the cards), update() -> the app redraws, say(text), tone(freqs), playLabel, speakIcon }
   function deck(o) {
     D = o;
     const L = Lof();
     if (view() === 'all') return `<div id="deck" class="deck view-all">${switchHtml(L)}</div>${o.after || ''}${o.all()}`;
     const s = deckState();
-    const html = `<div id="deck" class="deck">${switchHtml(L)}${bodyHtml(s, L)}</div>${o.after || ''}`;
+    // The cards stand alone: the part's goal (o.after) shows only with the full list (and on the lesson tab)
+    const html = `<div id="deck" class="deck">${switchHtml(L)}${bodyHtml(s, L)}</div>`;
     s.enter = '';
     return html;
   }
