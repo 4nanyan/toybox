@@ -3,7 +3,7 @@
 // The study apps have no background music (taken out 2026-11-11: it did not help learning); the arcade keeps its own.
 (() => {
   'use strict';
-  let ctx = null, out = null, noiseBuf = null, stuckSince = 0;
+  let ctx = null, out = null, noiseBuf = null, stuckSince = 0, keep = null, keepTimer = 0;
 
   function init() {
     // iPhone and iPad: play even with the silent switch on (only touch devices; desktop Safari keeps its default)
@@ -40,14 +40,37 @@
     // (one tap fires several of these events, so only a context still stuck a second after an earlier tap is rebuilt)
     if (ctx && !running() && stuckSince && Date.now() - stuckSince > 1000) {
       try { ctx.close(); } catch (e) {}
-      ctx = null; stuckSince = 0;
+      ctx = null; stuckSince = 0; keep = null;
     }
     if (!init()) return;
-    if (running()) { stuckSince = 0; return; }
+    if (running()) { stuckSince = 0; keepAwake(); return; }
     if (!stuckSince) stuckSince = Date.now();
     try { const b = ctx.createBufferSource(); b.buffer = ctx.createBuffer(1, 1, 22050); b.connect(ctx.destination); b.start(0); } catch (e) {}
-    ctx.resume().then(() => { if (running()) stuckSince = 0; }).catch(() => {});
+    ctx.resume().then(() => { if (running()) { stuckSince = 0; keepAwake(); } }).catch(() => {});
   }
+
+  // Keep-awake: a phone (above all with Bluetooth earphones) puts its audio output to sleep after a moment of
+  // silence and needs a fraction of a second to wake, longer than a short effect lasts, so the effect is never
+  // heard. The background music used to keep it awake; now an inaudible signal (about -100 dB) does, from a tap
+  // until a minute without one, or until the page is hidden
+  const KEEP_MS = 60000;
+  function keepAwake() {
+    if (!running() || document.hidden) return;
+    clearTimeout(keepTimer);
+    keepTimer = setTimeout(stopKeep, KEEP_MS);
+    if (keep) return;
+    try {
+      const src = ctx.createBufferSource(); src.buffer = noiseBuf; src.loop = true;
+      const g = ctx.createGain(); g.gain.value = 0.00001;
+      src.connect(g).connect(ctx.destination); src.start();
+      keep = src;
+    } catch (e) { keep = null; }
+  }
+  function stopKeep() {
+    clearTimeout(keepTimer);
+    if (keep) { try { keep.stop(); } catch (e) {} keep = null; }
+  }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stopKeep(); });
 
   function env(node, dest, t, vol, attack, dur) {
     const g = ctx.createGain();
@@ -66,6 +89,7 @@
   function marimba(freqs, gap, vol) {
     if (!init()) return;
     // Not running yet (the first tap, or Safari interrupted it): play as soon as it resumes, if that is quick
+    if (running()) keepAwake();
     if (!running()) { const asked = Date.now(); ctx.resume().then(() => { if (running() && Date.now() - asked < 700) marimba(freqs, gap, vol); }).catch(() => {}); return; }
     const t0 = ctx.currentTime;
     freqs.forEach((f, i) => {
