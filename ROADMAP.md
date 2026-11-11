@@ -618,8 +618,9 @@ items and arcade records of the old steps are deleted from the browser on the ne
 Sound effects on iPhone (2026-11-11, shared/cafe.js): without background music nothing kept the audio going, so it
 now starts only on a finished tap (touchend, pointerup, click, key), not on a finger going down, and a context still
 stuck a second after a tap (iOS "interrupted") is rebuilt at the next tap. Phones put the audio output to sleep after
-silence and short effects ended before it woke (the music used to keep it awake): an inaudible signal (about -100 dB)
-now keeps it awake from a tap until a minute without one, or until the page is hidden. Hover styles on answers apply only with a
+silence and short effects ended before it woke (the music used to keep it awake): a 20 Hz tone at -50 dBFS (below the
+threshold of hearing, ISO 226) keeps it awake from a tap until a minute without one, or until the page is hidden; on
+iPhone and iPad a silent looping media element also plays, as in the arcade, so Bluetooth earphones stay connected. Hover styles on answers apply only with a
 mouse (`@media (hover: hover)`), so no outline stays on the next card under the finger.
 
 Course page review boxes (2026-11-11): folded into one line ("Review boxes · 20 items · about 2 tomorrow" and a
