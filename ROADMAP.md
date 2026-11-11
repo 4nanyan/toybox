@@ -617,7 +617,9 @@ items and arcade records of the old steps are deleted from the browser on the ne
      `chinese/study/`, taking part in the spaced review; the existing sentences app keeps the phrases.
 Sound effects on iPhone (2026-11-11, shared/cafe.js): without background music nothing kept the audio going, so it
 now starts only on a finished tap (touchend, pointerup, click, key), not on a finger going down, and a context still
-stuck a second after a tap (iOS "interrupted") is rebuilt at the next tap. Hover styles on answers apply only with a
+stuck a second after a tap (iOS "interrupted") is rebuilt at the next tap. Phones put the audio output to sleep after
+silence and short effects ended before it woke (the music used to keep it awake): an inaudible signal (about -100 dB)
+now keeps it awake from a tap until a minute without one, or until the page is hidden. Hover styles on answers apply only with a
 mouse (`@media (hover: hover)`), so no outline stays on the next card under the finger.
 
 Course page review boxes (2026-11-11): folded into one line ("Review boxes · 20 items · about 2 tomorrow" and a
