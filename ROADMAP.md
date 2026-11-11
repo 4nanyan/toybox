@@ -14,7 +14,7 @@ dictation, goals, spaced review):
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-3 (+ lessons, reading); typing for HSK 1-6 | HSK 4+ lessons and reading; example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2 | TOPIK 3 |
-| Spanish | Sounds and spelling; A1; A2 | B1 |
+| Spanish | Sounds and spelling; A1; A2; B1 | B2 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5 | N4 |
@@ -751,7 +751,18 @@ Live (complete first level):
   reflexives, routine), conversation 2 x 30, reading and listening (6 texts, 24 questions), lessons for every part
   (present-tense tables, ser/estar, tú/usted/vosotros vs ustedes, gustar, Spain vs Latin America words), a goal for
   every part.
-Next: A2.
+- A2 (`spanish/a2/`, `sentences/src/es-a2*.txt`): same template (words 6 parts, grammar 2 x 40, conversation 2 x 30,
+  reading, lessons, notes, goals).
+- B1 (`spanish/b1/`, `sentences/src/es-b1*.txt`, live 2026-11-11): words 6 x 50 (work and the economy; media and the
+  internet; society, politics and the environment; culture and free time; health, emotions and growth; connectors,
+  set expressions and useful verbs), grammar 2 x 40 (present subjunctive: wishes, aims, cuando, para que, negative
+  commands; pluperfect, guessing with the future and conditional, si + imperfect subjunctive, reported speech,
+  relatives, se, por and para, ser/estar adjectives, connectors), conversation 2 x 30 (opinions, complaints,
+  meetings and emails, the doctor; travel problems, anecdotes, feelings, suggestions), reading and listening (6
+  texts, 24 questions: column, story, formal email, report, interview, review), lessons for every part, a note for
+  every grammar and conversation row, a goal for every part. No word of the A1-A2 word parts repeats. Proofread
+  once (12 fixes) before going live.
+Next: B2, then C1 and C2.
 
 ## Resuming in a new session
 
@@ -760,6 +771,7 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-11 (UTC), later still: Spanish B1 proofread (12 fixes) and live (`spanish/b1/`). Next for Spanish: B2.
 - 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
   - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
     needs its proofread and go-live); the B1 and TOPIK 3 drafts (TOPIK 3 still lacks lessons for words.1-6).
@@ -777,7 +789,7 @@ continue the next unfinished step." Update the tables above when a step goes liv
     <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
     into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
     the catalog), bump data.js / toybox.js `?v=`, test, commit. Then delete the chunk files.
-  - After Chinese HSK 4-6: resume Spanish (B1 proofread and go live, B2-C2)
+  - After Chinese HSK 4-6: resume Spanish (B2-C2; B1 is live)
     and Korean (TOPIK 3 word lessons, proofread, go live, TOPIK 4-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
@@ -854,9 +866,9 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 1,638 (A1 762, A2 760, sounds 116), Korean 1,564 (TOPIK 1 742, TOPIK 2
+     spoken 157, character notes 65), Spanish 2,393 (A1 762, A2 760, B1 755, sounds 116), Korean 1,564 (TOPIK 1 742, TOPIK 2
      762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874 (A1 762, sounds
-     112), English and French C2 300: 15,196 in all. Drafts not yet linked: Spanish B1 755, TOPIK 3 739. Chinese counts
+     112), English and French C2 300: 15,951 in all (Spanish B1 went live later on 2026-11-11). Drafts not yet linked: TOPIK 3 739. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
@@ -869,7 +881,7 @@ main. Status table above is partly stale: Spanish A2, TOPIK 2 and HSK 3 lessons 
 
 **Drafts on branch `claude/pensive-mendel-rslwwy`** (one commit on top of main; not linked, not proofread). Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- sentences/src sentences/data`.
-- Spanish B1 (`sentences/src/es-b1*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading (6 texts, 24 questions),
+- Spanish B1 (now live, see the Spanish section) (`sentences/src/es-b1*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading (6 texts, 24 questions),
   lessons for every part; builds. Missing: `es-b1-notes.txt` (a note for each of the 140 grammar and talk rows, as in
   `es-a2-notes.txt`).
 - Korean TOPIK 3 (`sentences/src/ko-topik3*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading, notes; builds.
