@@ -276,7 +276,7 @@ window.I18N = {
       qComplete: '단어를 완성하는 한자는?',
       streak: (s, n) => `${n}번 중 ${s}번 연속 정답`,
       correct: '정답',
-      answer: '정답:',
+      answer: '정답은',
       next: '다음', masteredNext: '외웠어요!',
       play: '듣기',
       example: '예',
