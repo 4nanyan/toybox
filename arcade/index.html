@@ -181,6 +181,9 @@
     .game { position: fixed; inset: 0; padding-top: env(safe-area-inset-top); display: grid; grid-template-rows: auto 1fr auto; background: radial-gradient(ellipse at 50% 120%, rgba(var(--neon-rgb), 0.25), transparent 60%), var(--bg);
       padding: env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 10px); }
     .game[hidden] { display: none; }
+    /* the lobby is display: flex below, which would beat the hidden attribute: it must leave the screen during a game
+       (its stage arrows sat on top of the game) */
+    .lobby[hidden] { display: none; }
     .hud { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 16px 6px; max-width: 760px; width: 100%; margin: 0 auto; }
     .hud-close { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
     /* Life: green, orange, red (the usual gauge colours, the same in every theme). The red zone and its line
@@ -695,6 +698,10 @@
     .astrip { position: absolute; left: 12px; right: 12px; top: calc(86% + 12px); height: 44px; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
       border-radius: 12px; background: rgba(23, 21, 42, 0.92); box-shadow: inset 0 0 0 1.5px rgba(46, 230, 214, 0.45); }
     .astrip[hidden] { display: none; }
+    /* The answers show once: on a mouse and keyboard on the pads (with their key numbers), so no strip; on a touch screen
+       in the strip, where fingers do not cover them, so the pads under the fingers carry no text */
+    @media (hover: hover) and (pointer: fine) { .astrip { display: none; } }
+    @media (hover: none), (pointer: coarse) { .lane.pad .pad-text { visibility: hidden; } }
     .astrip span { display: flex; align-items: center; justify-content: center; padding: 2px 4px; overflow: hidden; font-size: 17px; font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
     .astrip span + span { border-left: 1px solid rgba(255, 255, 255, 0.1); }
     .game.rush .note.target { transition: none; }
