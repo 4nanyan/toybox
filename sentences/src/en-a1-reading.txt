@@ -3,8 +3,9 @@
 # q|question|right answer|wrong|wrong|wrong
 @cols en fr zh-Hans ja ko
 @taught en
-@title reading.1|La vie de tous les jours en textes courts|短文里的日常生活|短い文で読む毎日の生活|짧은 글로 읽는 일상
-@goal reading.1|My name is Anna and I live in London.|Les textes courts réunissent le vocabulaire et la grammaire du niveau A1 : une présentation, une famille, une journée, des projets, un message, la carte d'un café. « {ex} »|短文把A1的词汇和语法串在一起：自我介绍、家庭、一天、计划、一条消息、咖啡馆的菜单。“{ex}”|短い文章で、A1の単語と文法がつながります。自己紹介、家族、一日、予定、メッセージ、カフェのメニュー。「{ex}」|짧은 글에서 A1 단어와 문법이 하나로 이어져요. 자기소개, 가족, 하루, 계획, 메시지, 카페 메뉴. “{ex}”|Lire des textes courts et simples sur la vie quotidienne et choisir la bonne réponse à des questions sur les faits principaux.|读懂关于日常生活的简短文章，并选出有关主要信息的正确答案。|日常生活についての短くやさしい文章を読み、大事な点についての質問に正しい答えを選べます。|일상생활에 관한 짧고 쉬운 글을 읽고, 주요 내용에 관한 질문에 알맞은 답을 고를 수 있어요.
+@names en fr zh-Hans ja ko
+@title reading.1|Everyday life in short texts|La vie de tous les jours en textes courts|短文里的日常生活|短い文で読む毎日の生活|짧은 글로 읽는 일상
+@goal reading.1|My name is Anna and I live in London.|Short texts bring together the words and grammar of A1: an introduction, a family, a day, plans, a message, a café menu. “{ex}”|Les textes courts réunissent le vocabulaire et la grammaire du niveau A1 : une présentation, une famille, une journée, des projets, un message, la carte d'un café. « {ex} »|短文把A1的词汇和语法串在一起：自我介绍、家庭、一天、计划、一条消息、咖啡馆的菜单。“{ex}”|短い文章で、A1の単語と文法がつながります。自己紹介、家族、一日、予定、メッセージ、カフェのメニュー。「{ex}」|짧은 글에서 A1 단어와 문법이 하나로 이어져요. 자기소개, 가족, 하루, 계획, 메시지, 카페 메뉴. “{ex}”|Read short, simple texts about everyday life and choose the right answer to questions about the main facts.|Lire des textes courts et simples sur la vie quotidienne et choisir la bonne réponse à des questions sur les faits principaux.|读懂关于日常生活的简短文章，并选出有关主要信息的正确答案。|日常生活についての短くやさしい文章を読み、大事な点についての質問に正しい答えを選べます。|일상생활에 관한 짧고 쉬운 글을 읽고, 주요 내용에 관한 질문에 알맞은 답을 고를 수 있어요.
 
 === reading.1
 title|About me|Je me présente|自我介绍|自己紹介|제 소개

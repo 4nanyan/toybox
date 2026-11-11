@@ -204,6 +204,11 @@ grouped by situation. No exam names are used.
   word parts exist), reading 1 x 24. Words for C2 are still to come.
 - Every part says why it is worth learning and what you can do after it: `@goal part|example en|example fr|why x5|can
   x5` in the source (`{ex}` in "why" becomes the example in the language taught, so one line serves both courses).
+  A source that declares `@cols`/`@taught` writes its `@title` and `@goal` lines in its UI languages only (the columns
+  but the taught one); `@names` after them lists more. The English course sources (en-a1, en-a1-reading, en-sounds)
+  have `@names en fr zh-Hans ja ko` (2026-11-11): its pages offer no English, but the home and course pages do, and
+  without `en` their part names showed "undefined", then French. Every part name and goal of the English course
+  now has English, Chinese, Japanese and Korean (and French).
   The app shows "Why learn this / When you finish, you can" on top of the list and "Now you can" on the finish
   screen; the level page shows the can-do line under each part (`SENT_PARTS`, a block build.py writes into
   shared/toybox.js, with the part names). C2 has goals for all six parts. Chinese has goals for pinyin, every grammar and conversation part of HSK 1-6,
@@ -787,7 +792,7 @@ factor.
     aria-label/title/placeholder/alt attributes whose nearest `[lang]` is zh-Hant (a MutationObserver; switching back
     restores the zh-Hans text). The conversion is OpenCC 1.4.2 s2tw (Taiwan standard characters, words left as they
     are, so it reads naturally in Hong Kong too); shared/hant.js keeps only the mappings the site's zh-Hans text needs
-    (about 770 characters and 250 phrases, 16 KB) and matches OpenCC on every scanned text. Pages load it only when
+    (about 770 characters and 250 phrases, then about 100 Taiwan words: 19 KB) and matches OpenCC on every scanned text. Pages load it only when
     the page language is zh-Hant (the page stays hidden until it has loaded). Taught text carries its own lang (ja,
     zh-CN, ko, es, en, fr) and is never converted, nor is anything inside `translate="no"`; Japanese kanji words quoted
     in the Chinese notes (学生です) stay as written when they sit next to kana. Detection: zh-TW, zh-HK, zh-MO and
@@ -798,10 +803,29 @@ factor.
     `python3 shared/tools/build_hant.py <scratch>/package/data/dictionary` and bump `shared/hant.js?v=` where it is
     loaded (shared/toybox.js, sentences/, review/, hangul/, hiragana/, arcade/, placement/, privacy/). A new page with
     a picker copies the `loadHant` lines of one of those pages.
-    Still to do: a read-through by a Taiwan reader. s2tw keeps mainland words, so some zh-Hans words read as
-    mainland usage in Taiwan (counts of scanned texts: 公交 58, 地铁 40, 手机 33, 信息 18, 网络 13, 出租车 13,
-    屏幕 10, 设置 7, 打车 5, 土豆 4 (a peanut in Taiwan), 软件 3, 视频 2, 下载 2); where a neutral word exists, prefer
-    it in the zh-Hans text. A few Japanese words in the Japanese course's Chinese notes that are not next to kana
+    **Taiwan words (2026-11-11):** s2tw converts characters only, so after it shared/hant.js replaces mainland words
+    with Taiwan usage, from a short table in shared/tools/build_hant.py (`TW_WORDS`, 105 entries; zh-Hans stays as
+    it is). Where OpenCC's own Taiwan phrase data (TWPhrases, used by its s2twp) has the word, its value is taken:
+    出租车 計程車, 软件 軟體, 屏幕 螢幕, 网络 網路, 视频 影片, 设置 設定, 鼠标 滑鼠, 默认 預設, 打印 列印 (打印机 印表機),
+    互联网 網際網路, 人工智能 人工智慧, 笔记本电脑 筆記型電腦, 演示文稿 簡報, 意大利 義大利, 文件夹 資料夾, 服务器 伺服器,
+    用户(名) 使用者(名稱), 博客 部落格, 咖喱 咖哩, 在线 線上, 塑料 塑膠, 奶酪 乳酪, 字符 字元, 字体 字型, 存储 儲存,
+    搜索 搜尋, 加载 載入, 登录 登入, 发送 傳送, 短信 簡訊, 粘贴 貼上, 缓存 快取, 链接 連結, 点击 點選, 复印 影印,
+    全角 全形, 信号 訊號, 设备 裝置, 项目 專案, 元音 母音, 辅音 子音, 保存 儲存, 添加 新增, 数据 資料, 信息 資訊
+    (确认信息 確認訊息), 联系 聯絡 (之间的联系 and 联系在一起 keep 聯繫). Our own: 公交(车) 公車, 打车 搭計程車,
+    土豆 馬鈴薯, 西红柿 番茄, 质量 品質, 空调 冷氣, 外卖 外送, 大巴 客運, 服务员 服務生, 方便面 泡麵, 扑热息痛 乙醯胺酚,
+    智能手机 智慧型手機, 连字符 連字號, 发布 發布, 远程办公 遠距辦公, 访问 造訪, 应用 應用程式, 网上 網路 (在网上
+    在網路上), 充值 加值, 换乘 轉乘, 便利店 便利商店, 读卡器 讀卡機, 工资 薪資 (领/发工资 領/發薪水), 账单/结账/账户 帳;
+    消息 訊息 and 文件 檔案 only in the phrases where they mean a message or a computer file (发消息 傳訊息, 备份文件
+    備份檔案...), since elsewhere they mean news or a paper document. 手机 and 下载 need only characters (手機, 下載).
+    Left out after checking every context: 地铁 (the texts are about Seoul, Paris, London and Madrid, where Taiwan
+    also says 地鐵; 捷運 is for its own systems), 自行车 (自行車道, 公共自行車 are Taiwan terms), 前缀/后缀, 菜单, 支持,
+    打开, 对象, 扩展, 数字, 连接, 类型, 社区, 程序, 窗口, 查看, 地址, 声明, 水平, 卫生间, 快递 (right or usual in Taiwan
+    as they are). **To add a word:** add `'<zh-Hans word>': None` (TWPhrases value) or `'<word>': '<Taiwan word>'` to
+    `TW_WORDS`, run the build with `--contexts` and read every listed context (add a longer key for a context that
+    needs another word, or a key equal to its value to keep it), then bump `shared/hant.js?v=`. The build warns
+    when an entry is unused or a key is split by the conversion. Kanji words of the Japanese course (JA_WORDS) that
+    only the Taiwan step would change are kept next to kana like the others.
+    Still to do: a read-through by a Taiwan reader (verbs like 坐 vs 搭 are left as they are). A few Japanese words in the Japanese course's Chinese notes that are not next to kana
     (学生 读 がくせい, 一万 读 いちまん) are converted; wrapping them in `<b>` in the notes would keep them. A separate Hong
     Kong version (zh-Hant-HK, s2hk) only if Hong Kong users grow.
   To add next:
@@ -816,7 +840,8 @@ factor.
      and readings in German spelling (ㅅ ss, ㅈ tsch/dsch, ㅐ ä, ㅡ ü (flach); し schi, ち tschi, や ja, わ ua).
      Content that has no German shows English (sentence columns, Chinese meanings by position, notes, lessons,
      goals, part titles, reading texts); the English course, which has no English column, shows its first other
-     language (French), and the lang attribute of a translation names the language actually shown.
+     language (French) for sentences, notes and lessons (its part titles and goals have English), and the lang
+     attribute of a translation names the language actually shown.
      **The switch:** German sits first in every language list with `hidden: true`, which keeps it out of the picker
      and out of detection (a de browser or a saved `de` gets English): `{ id: 'de', name: 'Deutsch', hidden: true }`
      in shared/toybox.js (LANGS) and in sentences/, chinese/study/, review/, hangul/, hiragana/ and arcade/ i18n.js;
