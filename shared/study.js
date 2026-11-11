@@ -6,7 +6,8 @@
 (function () {
   const LONG = 16; // characters: an answer longer than this makes the row of cards
   const SWIPE = { en: 'Swipe sideways to see them all · tap one to choose', fr: 'Glissez sur le côté pour tout voir · touchez pour choisir', 'zh-Hans': '左右滑动查看全部 · 点按选择',
-    ja: '左右にスワイプして全部見る・タップで選ぶ', ko: '옆으로 밀어서 모두 보고, 눌러서 고르세요' };
+    ja: '左右にスワイプして全部見る・タップで選ぶ', ko: '옆으로 밀어서 모두 보고, 눌러서 고르세요',
+    de: 'Zur Seite wischen, um alle zu sehen · zum Auswählen antippen' };
   let t = 0;
   function setup() {
     if (!document.body.classList.contains('fit')) return;
@@ -49,7 +50,7 @@
   // be read in full, and unfold again to answer. A question starts with its tiles out unless it does not fit beside
   // them; once opened the tiles stay open while the same question is on screen
   const TILES = { en: ['Hide the words', 'Show the words'], fr: ['Masquer les mots', 'Afficher les mots'], 'zh-Hans': ['收起词块', '展开词块'],
-    ja: ['単語を閉じる', '単語を開く'], ko: ['단어 조각 접기', '단어 조각 펼치기'] };
+    ja: ['単語を閉じる', '単語を開く'], ko: ['단어 조각 접기', '단어 조각 펼치기'], de: ['Wörter ausblenden', 'Wörter einblenden'] };
   let openFor = null;
   const folded = new Set();
   function drawer() {
@@ -168,7 +169,11 @@
     ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기',
       swipe: '고르고 싶은 버튼 쪽으로 카드를 밀어도 돼요', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
       done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
-      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?', reset: '카드 처음부터', resetAsk: '이 파트의 \'알아요\'를 모두 지울까요?', allKnown: '이 묶음은 모두 알아요' }
+      allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?', reset: '카드 처음부터', resetAsk: '이 파트의 \'알아요\'를 모두 지울까요?', allKnown: '이 묶음은 모두 알아요' },
+    de: { cards: 'Karten', all: 'Ganze Liste', show: 'Bedeutung zeigen', again: 'Nochmal', know: 'Kann ich', tap: 'Tippe auf die Karte, um sie umzudrehen',
+      swipe: 'Oder schieb die Karte zu dem Knopf, den du willst', set: (i, n) => `Runde ${i} von ${n}`, setShort: i => `Runde ${i}`,
+      done: 'Runde geschafft', first: (f, k) => `${f} von ${k} gleich beim ersten Mal gewusst`, next: 'Nächste Runde', redo: 'Noch einmal durchgehen',
+      allDone: 'Alle Karten gesehen', restart: 'Zurück zur ersten Runde', practice: 'Jetzt üben', left: n => `noch ${n}`, mastered: 'Gelernt', answer: 'Antwort zeigen', blank: 'Was gehört in die Lücke?', reset: 'Karten neu beginnen', resetAsk: 'Alle „Kann ich“ in diesem Teil löschen?', allKnown: 'Du kennst alle Karten dieser Runde' }
   };
   const VIEW_KEY = 'toybox-list-view';
   // The cards marked "Got it", per part, kept on this device (and in backups, shared/toybox.js) until the learner starts

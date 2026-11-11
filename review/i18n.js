@@ -1,6 +1,8 @@
 // UI text for the shared review app. Each course leaves out the language it teaches.
 window.I18N = {
+  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
+    { id: 'de', name: 'Deutsch', hidden: true },
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'zh-Hant', name: '中文（繁體）' },
@@ -92,6 +94,23 @@ window.I18N = {
       howTitle: "복습 상자는 어떻게 움직여요?", how: ["외운 건 상자 1에 들어가고 다음 날 처음 나와요.", "맞히면 한 상자 올라가요. 1일, 3일, 1주, 2주, 1달, 2달, 4달 뒤에 다시 나와요.", "상자 7에서 맞히면 졸업(★)이에요.", "틀리면 두 상자 내려가고 다음 날 다시 나와요.", "하루 20개 정도면 충분해요. 밀린 건 원하면 20개씩 더 할 수 있고, 날짜가 안 된 건 미리 당기지 않아요."],
       boxes: '내 상자', boxLabel: n => `상자 ${n}`, gradLabel: '졸업', toCourse: '코스로 돌아가기',
       hint: '<kbd>1</kbd>–<kbd>4</kbd>로 답하기 · <kbd>Enter</kbd>로 다음'
+    },
+    de: {
+      course: { chinese: 'Chinesisch', english: 'Englisch', french: 'Französisch', japanese: 'Japanisch', korean: 'Koreanisch', spanish: 'Spanisch' },
+      title: c => `Wiederholung: ${c}`, more: c => `${c}: mehr wiederholen`, back: 'Zurück', language: 'Sprache', pinyin: 'Pinyin', play: 'Anhören',
+      soundOn: 'Ton an', soundOff: 'Ton aus', settings: 'Einstellungen', loading: 'Wird geladen …', loadFailed: 'Die Einträge konnten nicht geladen werden. Prüfe die Verbindung und versuch es noch einmal.',
+      qMeaning: 'Was bedeutet das?', qHanzi: 'Welches Wort bedeutet das?', qBlank: 'Füll die Lücke', qReply: 'Wähle die beste Antwort',
+      qPick: 'Welcher Satz bedeutet das?', qMeanLine: 'Was bedeutet dieser Satz?', qCloze: 'Welche Wendung passt?',
+      qRead: 'Wie wird es gelesen?', qChar: 'Welches Zeichen ist das?',
+      correct: 'Richtig!', answer: 'Antwort:', next: 'Weiter', of: (i, n) => `${i} / ${n}`,
+      move: (a, b) => `Box ${a} → ${b}`, graduated: 'Gemeistert: Das sitzt für immer',
+      nextIn: d => (d === 1 ? 'nächste Wiederholung morgen' : `nächste Wiederholung in ${d} Tagen`), again: 'morgen wieder',
+      doneTitle: 'Wiederholung geschafft!', doneStats: (r, n) => `${r} von ${n} gleich beim ersten Mal richtig`,
+      more20: '20 weitere wiederholen', left: n => `bis zu ${n} verfügbar`, cont: 'Weiterlernen', allDone: 'Im Moment gibt es nichts mehr zu wiederholen. Zeit für etwas Neues!',
+      empty: 'Gerade gibt es nichts zu wiederholen. Was du lernst, kommt am nächsten Tag in die Wiederholung.',
+      howTitle: 'Wie funktionieren die Boxen?', how: ['Was du gelernt hast, kommt in Box 1 und erscheint am nächsten Tag zum ersten Mal wieder.', 'Eine richtige Antwort schiebt es eine Box weiter: Es kommt nach 1 Tag, 3 Tagen, einer Woche, 2 Wochen, einem Monat, 2 Monaten und dann 4 Monaten wieder.', 'Richtig in Box 7: gemeistert (★).', 'Eine falsche Antwort schiebt es zwei Boxen zurück und holt es am nächsten Tag wieder.', 'Etwa 20 am Tag reichen völlig. Was überfällig ist, kannst du in zusätzlichen Runden zu je 20 erledigen; nichts wird vor seinem Tag vorgezogen.'],
+      boxes: 'Deine Boxen', boxLabel: n => `Box ${n}`, gradLabel: 'Gemeistert', toCourse: 'Zurück zum Kurs',
+      hint: '<kbd>1</kbd>–<kbd>4</kbd> zum Antworten · <kbd>Enter</kbd> für weiter'
     }
   }
 };

@@ -35,7 +35,9 @@
     <div class="top">
       <a class="back" href="../">‹ Toybox</a>
       <label>
+        <!-- data-hidden: prepared, not offered yet (the script removes it; ROADMAP.md, Language plan) -->
         <select id="lang" aria-label="Language">
+          <option value="de" lang="de" data-hidden>Deutsch</option>
           <option value="en" lang="en">English</option>
           <option value="zh-Hans" lang="zh-Hans">中文（简体）</option>
           <option value="zh-Hant" lang="zh-Hant">中文（繁體）</option>
@@ -68,6 +70,31 @@
       <p>The site collects no personal data from anyone, including children.</p>
       <h2>Changes</h2>
       <p>If this policy changes, the new version will be published on this page with its date.</p>
+    </section>
+
+    <section lang="de" data-lang="de" hidden>
+      <h1>Datenschutz</h1>
+      <p class="date">Gültig ab 2026-11-10</p>
+      <h2>Kurz gesagt</h2>
+      <p>Toybox hat keine Konten, keine Analyse, keine Werbung und keine Cookies. Dein Fortschritt bleibt auf deinem Gerät. Wir erheben keine personenbezogenen Daten.</p>
+      <h2>Was gespeichert wird und wo</h2>
+      <ul>
+        <li>Dein Fortschritt, deine Wiederholungsboxen, Rekorde und Einstellungen (etwa Sprache und Ton) werden nur im Speicher deines Browsers auf diesem Gerät gespeichert. Sie werden nie an uns gesendet.</li>
+        <li>Eine Sicherungsdatei wird auf deinem Gerät erstellt, wenn du sie anforderst. Sie landet dort, wo du sie speicherst oder teilst.</li>
+        <li>Damit sie offline startet, behält die Website in deinem Browser Kopien der Seiten und Dateien, die du schon besucht hast (ein Service-Worker-Cache). Er enthält nur die eigenen Dateien der Website.</li>
+      </ul>
+      <h2>Andere Dienste, die die Website nutzt</h2>
+      <ul>
+        <li><b>Hosting:</b> Die Website wird über GitHub Pages ausgeliefert. Wie jeder Webserver erhält GitHub beim Laden einer Seite deine IP-Adresse und Angaben zu deinem Browser (siehe die Datenschutzerklärung von GitHub).</li>
+        <li><b>Schriften:</b> Einige Seiten laden Schriften von Google Fonts, das dabei deine IP-Adresse und Angaben zu deinem Browser erhält. Sind sie blockiert, nutzt die Seite die Schriften deines Geräts.</li>
+        <li><b>Stimmen:</b> Wörter und Sätze werden von der Sprachausgabe deines Geräts oder Browsers vorgelesen. Auf manchen Geräten ist das ein Online-Dienst des Browser- oder Systemherstellers, der dann den vorgelesenen Text erhält (Sätze aus den Kursen, nie deine Daten).</li>
+      </ul>
+      <h2>Deine Möglichkeiten</h2>
+      <p>Du kannst deine Daten jederzeit löschen: „Diesen Teil zurücksetzen“ in den Einstellungen einer Lern-App löscht einen Teil, und wenn du die Daten dieser Website in deinen Browsereinstellungen löschst, ist alles weg. Da wir keine personenbezogenen Daten haben, gibt es bei uns nichts anzufordern oder zu löschen.</p>
+      <h2>Kinder</h2>
+      <p>Die Website erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.</p>
+      <h2>Änderungen</h2>
+      <p>Ändert sich diese Erklärung, wird die neue Fassung mit ihrem Datum auf dieser Seite veröffentlicht.</p>
     </section>
 
     <section lang="fr" data-lang="fr" hidden>
@@ -173,6 +200,8 @@
   <script>
     (() => {
       const KEY = 'toybox-lang', sel = document.getElementById('lang');
+      // A language marked data-hidden (German, until its content is ready) is not offered
+      sel.querySelectorAll('option[data-hidden]').forEach(o => o.remove());
       const ids = [...sel.options].map(o => o.value);
       let lang = 'en';
       try { const s = localStorage.getItem(KEY); if (ids.includes(s)) lang = s; } catch (e) {}

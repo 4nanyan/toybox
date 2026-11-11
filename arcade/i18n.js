@@ -1,7 +1,9 @@
 // UI text for the Toybox arcade. Judgments (PERFECT, GREAT, GOOD, MISS), tiers and ranks stay in
 // English capitals in every language, as is usual for arcade rhythm games.
 window.ARCADE_I18N = {
+  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
+    { id: 'de', name: 'Deutsch', hidden: true },
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'zh-Hant', name: '中文（繁體）' },
@@ -118,6 +120,28 @@ window.ARCADE_I18N = {
       random: '랜덤 스테이지', soonSub: '몸 푸는 중', soonTag: '무대 뒤에서 몸 푸는 중', soonMsg: '이 팩은 아직 무대 뒤에서 튜닝 중이에요 🎧 곧 단어들이 비트에 맞춰 떨어질 거예요. 막이 오를 때까지 학습 모드로 몸을 풀어 둬요!', mine: '내 복습 상자', mineSub: '외운 것만', boxes: '상자', allBoxes: '전체', grad: '졸업',
       mineEmpty: '이 언어에서 아직 외운 게 없어요. 학습 모드에서 몇 개 외우면 여기에 나와요.',
       mineNote: '기록은 상자 전체를 고른 60초 모드에서만 남아요. 여기서 플레이해도 복습 상자는 바뀌지 않아요.', stopped: '중단', life: '라이프', lifeZero: '라이프가 다 떨어지면', lifeGo: '계속하기', lifeStop: '바로 끝내기', lifeGoHint: '0이 돼도 끝까지 할 수 있어요. 라이프가 0이 된 판만 기록되지 않아요.', lifeStopHint: '보통 리듬게임처럼 그 자리에서 게임 오버예요.', failed: 'FAILED', failedNote: '라이프가 다 떨어져서 이 판은 기록되지 않았어요.', notRecorded: '기록 안 됨'
+    },
+    de: {
+      stage: n => `Stage ${n}`, stages: n => `${n} Stages`, chooseStage: 'STAGE WÄHLEN', nextStage: n => `WEITER · STAGE ${n}`, stagesOf: x => `Stages: ${x}`, mix: 'ganzes Pack, gemischt', cyIdioms: 'Redewendungen (Chengyu)', cyPhrases: 'Sprüche und Slang', zhTopics: { expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen' },
+      about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `etwa ${m} Min.`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `etwa ${h} Std.`)(h + 1) : m ? `etwa ${h} Std. ${m} Min.` : `etwa ${h} Std.`; },
+      longRun: 'Langer Lauf: Wenn du die App verlässt, pausiert er, und ✕ zeigt, wie weit du gekommen bist.',
+      modeTime: '60 Sekunden', modeAll: 'Alle Karten', modeTimeHint: 'So viele Karten wie möglich in 60 Sekunden.', modeAllHint: 'Jede Karte einmal, bis zum Ende. Fehler kommen später wieder.',
+      noRecord: 'noch kein Rekord', paused: 'Pause · tippen zum Weitermachen', stoppedAt: (n, t) => `Bei ${n}/${t} gestoppt. Rekorde zählen nur beendete Läufe.`,
+      difficulty: 'SCHWIERIGKEIT', music: 'Musik',
+      diffHint: { EASY: 'Langsamer, mit mehr Zeit zum Lesen', NORMAL: 'Das Originaltempo des Tracks', HARD: 'Schneller, mit weniger Zeit', EXTREME: 'Sehr schnell, mit knappem Timing' },
+      tagline: 'Jedes Pack hat Stages von 2–4 Minuten, wie Songs auf einem Album. Bestwerte bleiben auf diesem Gerät.',
+      play: 'SPIELEN', playAgain: 'NOCH MAL', tracks: 'Tracks', home: 'Toybox',
+      calm: 'Ruhiger Modus', calmHint: 'Kein Blinken, Wackeln oder Funkeln', sound: 'Ton', language: 'Sprache',
+      items: n => `${n} ${n === 1 ? 'Karte' : 'Karten'}`, combo: 'COMBO', maxCombo: 'Max. Combo', accuracy: 'Genauigkeit', time: 'Zeit',
+      how: 'Triff jede Note, wenn sie die Linie erreicht, und halte lange Noten bis zum Ende. Erreicht ein Fragebalken (?) die Linie, tippe auf die Spur der richtigen Antwort: Die Frage steht im Kasten oben, die Antworten in der Leiste unter der Linie. Tasten: 1–4 / QWER / ←↑↓→.', rushIntro: ['Lane Rush: So geht’s', 'Kleine Noten: Tippe auf ihre Spur, wenn sie die Linie erreichen.', 'Lange Noten: Drück, wenn sie ankommen, und halte bis zum Ende.', 'Fragebalken: Wenn er die Linie erreicht, tippe auf den Knopf mit der richtigen Antwort.', 'Verstanden'], offsetTitle: 'Timing-Versatz', offsetHint: 'Wirken Treffer zu spät, erhöhe ihn; zu früh, senke ihn. Nach einem Lane Rush zeigt das Ergebnis deinen Durchschnitt und kann ihn übernehmen.', avgOff: n => `Deine Taps lagen im Schnitt ${Math.abs(n)} ms zu ${n > 0 ? 'spät' : 'früh'}`, apply: 'Übernehmen', beatTip: 'Antworte schnell: Je früher, desto besser', modeRush: 'Lane Rush', rushStage: '4 Spuren', rushEst: '4 Spuren · 60 s', rushTip: 'Triff die Noten; beantworte den Fragebalken an der Linie', missions: 'Heutige Missionen', level: 'Level', xpNote: 'Jeder Lauf bringt XP; jede Mission gibt 300 dazu. Die Missionen wechseln jeden Tag.', levelUp: 'LEVEL UP', m: { runs: n => `Beende ${n} Läufe`, combo: n => `Erreiche eine ${n}er-Combo`, perfect: n => `${n} PERFECTs in einem Lauf`, hold: n => `Halte ${n} lange Noten bis zum Ende`, rankS: 'Hol dir Rang S oder besser', gold: n => `Triff ${n} goldene Karten`, fc: 'Full Combo in einer Stage' }, soundTitle: 'Ton', settings: 'Einstellungen', close: 'Schließen', howTitle: 'So wird gespielt',
+      qMeaning: 'Bedeutung?', qWord: 'Welches Wort?', qGap: 'Lücke füllen', qTone: 'Welcher Ton?', qReading: 'Lesung?', qChar: 'Welches Zeichen?',
+      loading: 'Wird geladen …', loadFailed: 'Dieser Track konnte nicht geladen werden. Prüfe die Verbindung und versuch es noch einmal.',
+      study: 'Lernmodus', prev: 'Vorheriger Track', next: 'Nächster Track', answer: 'Antwort',
+      ahead: 'voraus', behind: 'zurück', newPace: 'NEUER BESTWERT IN SICHT!', comboCall: n => `${n} COMBO!`, vsBest: d => (d >= 0 ? `+${d.toLocaleString('de')} über deinem Bestwert` : `${(-d).toLocaleString('de')} unter deinem Bestwert`), cards: 'Karten',
+      theme: 'Theme', themeNames: { neon: 'Neon', sunset: 'Sunset', aurora: 'Aurora', gold: 'Gold', ocean: 'Ozean', volt: 'Volt' }, themeDone: { neon: 'Standard', sunset: 'Rang S erreicht', aurora: '100er-Combo erreicht', gold: 'SSS erreicht', ocean: 'Ein ganzes Pack geschafft', volt: 'Jede Schwierigkeit geschafft' }, toNext: n => `noch ${n} bis zum nächsten Level`, feverBreak: 'FEVER BREAK', unlockPack: 'Schaffe alle Stages eines Packs mit 3+ Stages', unlockDiffs: n => `Beende einen Lauf auf jeder Schwierigkeit ${n}/4`, unlockS: 'Hol dir Rang S in irgendeinem Pack', unlockCombo: (have, need) => `Beste Combo ${have}/${need}`, unlockSSS: 'Hol dir Rang SSS (Full Combo, 95 %+)', themeHint: 'Gewinne Themes mit Arcade-Erfolgen in jedem Pack. Ein Theme ändert Farben, Musik und Treffer-Sound zusammen.', themeDesc: { neon: 'Synthwave · Lila und Pink', sunset: 'City Pop · Orange und Koralle', aurora: 'Ambient-Glocken · Grün und Himmelblau', ocean: 'Chill-Echos · Tiefblau', volt: 'Electro · Limette und Gelb', gold: 'Disco-Funk · Gold und Bernstein' },
+      random: 'Zufällige Stage', soonSub: 'wärmt sich auf', soonTag: 'Wärmt sich hinter der Bühne auf', soonMsg: 'Dieses Pack stimmt sich noch hinter der Bühne ein 🎧 Bald fallen seine Wörter im Takt. Bis der Vorhang aufgeht, wärm dich im Lernmodus auf!', mine: 'Meine Boxen', mineSub: 'nur Gelerntes', boxes: 'Boxen', allBoxes: 'Alle', grad: 'Gemeistert',
+      mineEmpty: 'In dieser Sprache hast du noch nichts gelernt. Lerne ein paar Wörter im Lernmodus, dann tauchen sie hier auf.',
+      mineNote: 'Rekorde zählen 60-Sekunden-Läufe mit allen Boxen. Spielen hier verschiebt keine Wörter zwischen den Wiederholungsboxen.', stopped: 'GESTOPPT', life: 'Leben', lifeZero: 'Wenn das Leben ausgeht', lifeGo: 'Weiterspielen', lifeStop: 'Lauf beenden', lifeGoHint: 'Auch bei null spielst du bis zum Ende weiter. Nur ein Lauf, bei dem das Leben auf null fiel, wird nicht gespeichert.', lifeStopHint: 'Der Lauf endet sofort, wie in einem klassischen Rhythmusspiel.', failed: 'FAILED', failedNote: 'Das Leben ist ausgegangen, deshalb wird dieser Lauf nicht gespeichert.', notRecorded: 'Nicht gespeichert'
     }
   }
 };

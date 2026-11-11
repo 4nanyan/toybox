@@ -247,7 +247,7 @@
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.11">
-  <script src="../shared/study.js?v=2026-11-11.9" defer></script>
+  <script src="../shared/study.js?v=2026-11-11.21" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -261,8 +261,8 @@
     </div>
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
-  <script src="i18n.js?v=2026-11-11.11"></script>
-  <script src="../shared/review.js?v=2026-11-10.2"></script>
+  <script src="i18n.js?v=2026-11-11.21"></script>
+  <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
     'use strict';
@@ -308,7 +308,8 @@
     };
 
     // ---------- Language: every UI language except the one this course teaches (Chinese: neither script) ----------
-    const LANGS = I18N.langs.filter(l => l.id.split('-')[0] !== C.taught.split('-')[0]);
+    // A language marked hidden (German, until its content is ready) is neither offered nor detected
+    const LANGS = I18N.langs.filter(l => l.id.split('-')[0] !== C.taught.split('-')[0] && !l.hidden);
     const LANG_IDS = LANGS.map(l => l.id);
     function detectLang() {
       let stored = null;
@@ -319,7 +320,8 @@
         const id = low.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(low) ? 'zh-Hant' : 'zh-Hans') : low.split('-')[0];
         if (LANG_IDS.includes(id)) return id;
       }
-      return LANG_IDS[0];
+      // English, or in the English course the first language after it (the list's order starts with Deutsch)
+      return ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'].find(id => LANG_IDS.includes(id)) || LANG_IDS[0];
     }
     // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
     // zh-Hant reads the zh-Hans texts, and shared/hant.js converts them on the page.
@@ -365,8 +367,9 @@
     if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
 
     // ---------- Sources: how to load each kind of saved part and ask about its items ----------
-    const LI = () => ({ en: 0, fr: 1, ja: 2, ko: 3 }[lang] ?? 0); // Chinese data has no Chinese meanings
-    const COL = () => ({ en: 0, fr: 1, 'zh-Hans': 2, ja: 3, ko: 4 }[lang]);
+    // Chinese data has no Chinese meanings; a language without a position (German, for now) reads English
+    const LI = () => ({ en: 0, fr: 1, ja: 2, ko: 3 }[lang] ?? 0);
+    const COL = { en: 0, fr: 1, 'zh-Hans': 2, ja: 3, ko: 4 };
     const plain = s => s.replace(/[[\]]/g, '');
     const slice = (rows, sizes, n) => {
       if (!rows || !sizes || n < 1 || n > sizes.length) return { start: 0, rows: [] };
@@ -462,7 +465,12 @@
               after: `<span class="after-target" lang="${tl}">${esc(it.q[1])}</span>`,
               prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${esc(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${esc(p.title[tl])}</b><br>${show(p.body[tl])}</span>${speakBtn(say(p.body[tl]))}` };
           }
-          const others = part.items.filter(x => x !== it), tr = x => plain(x.row[x.cols ? x.cols.indexOf(lang) : COL()]);
+          const others = part.items.filter(x => x !== it), tr = x => {
+            // The page language's column; where the data has none (German, until it is written) English, and in the
+            // English course the first other language
+            const ix = l => (x.cols ? x.cols.indexOf(l) : COL[l] ?? -1);
+            return plain(x.row[ix([lang, 'en', 'fr', 'zh-Hans', 'ja', 'ko'].find(l => l !== tl && ix(l) >= 0))] || '');
+          };
           const after = `<span class="after-target" lang="${tl}">${esc(it.text)}</span><span>${esc(tr(it))}</span>`;
           const r = Math.random(), withChunk = others.filter(x => x.chunk && x.chunk !== it.chunk);
           // A word part's row is all key phrase: no gap to fill, ask it from its meaning or the other way round

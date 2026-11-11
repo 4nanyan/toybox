@@ -1230,7 +1230,7 @@
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.11">
-  <script src="../shared/study.js?v=2026-11-11.9" defer></script>
+  <script src="../shared/study.js?v=2026-11-11.21" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -1292,8 +1292,8 @@
 
   <div class="sheet-backdrop" id="backdrop"></div>
 
-  <script src="i18n.js?v=2026-11-11.10"></script>
-  <script src="../shared/review.js?v=2026-11-10.2"></script>
+  <script src="i18n.js?v=2026-11-11.21"></script>
+  <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
     // plus starter syllables (consonant + ㅏ).
@@ -1442,15 +1442,17 @@
     const LANG_KEY = 'toybox-lang';
 
     const dataLang = l => (l === 'zh-Hant' ? 'zh-Hans' : l);
+    // A language marked hidden (German, until its content is ready) is neither offered nor detected
+    const LANGS = I18N.langs.filter(l => !l.hidden);
     function detectLang() {
       try {
         const stored = localStorage.getItem(LANG_KEY) || '';
-        if (stored && I18N.ui[dataLang(stored)] && I18N.langs.some(x => x.id === stored)) return stored;
+        if (stored && I18N.ui[dataLang(stored)] && LANGS.some(x => x.id === stored)) return stored;
       } catch (e) {}
       for (const l of navigator.languages || [navigator.language || 'en']) {
         const x = l.toLowerCase();
         const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
-        if (I18N.ui[dataLang(id)] && I18N.langs.some(x => x.id === id)) return id;
+        if (I18N.ui[dataLang(id)] && LANGS.some(x => x.id === id)) return id;
       }
       return 'en';
     }
@@ -1480,16 +1482,16 @@
     function tipFor(a, b) {
       const i = TIP_INDEX.get(pairKey(a, b));
       if (i === undefined) return null;
-      return wrapChars(lang === 'en' ? CONFUSABLE[i][2] : I18N.tips[lang][i]);
+      return wrapChars((lang !== 'en' && I18N.tips[lang] && I18N.tips[lang][i]) || CONFUSABLE[i][2]);
     }
 
     function mnemonicOf(item) {
       if (item.parts) return wrapChars(T.syllable(item.parts, reading(item)));
-      return wrapChars(lang === 'en' ? item.mnemonic : I18N.chars[lang][item.char][0]);
+      return wrapChars((lang !== 'en' && I18N.chars[lang] && I18N.chars[lang][item.char] && I18N.chars[lang][item.char][0]) || item.mnemonic);
     }
 
     function meaningOf(item) {
-      return lang === 'en' ? item.example.meaning : I18N.chars[lang][item.char][1];
+      return (lang !== 'en' && I18N.chars[lang] && I18N.chars[lang][item.char] && I18N.chars[lang][item.char][1]) || item.example.meaning;
     }
 
     // English readers get the standard romanization; others get a hint in their own system
@@ -1498,7 +1500,7 @@
     }
 
     function reading(item) {
-      return nativeMode() ? I18N.sound[lang][item.char] : item.romaji;
+      return (nativeMode() && I18N.sound[lang][item.char]) || item.romaji;
     }
 
     function catLabel(id) {
@@ -2375,7 +2377,7 @@
       }
     });
 
-    $lang.innerHTML = I18N.langs.map(l => `<option value="${l.id}" lang="${l.id}">${l.name}</option>`).join('');
+    $lang.innerHTML = LANGS.map(l => `<option value="${l.id}" lang="${l.id}">${l.name}</option>`).join('');
     applyLanguage();
     render();
     if (window.ToyboxReview) ToyboxReview.voiceCheck('ko', lang);

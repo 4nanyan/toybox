@@ -8,7 +8,11 @@
     if ('serviceWorker' in navigator && location.pathname.startsWith('/toybox/')) navigator.serviceWorker.register('/toybox/sw.js', { scope: '/toybox/' }).catch(() => {});
   } catch (e) {}
 
+  // German (de) is prepared but not offered yet: `hidden: true` keeps it out of the picker and out of detection.
+  // The same entry sits in every page's language list (ROADMAP.md, Language plan): remove `hidden: true` from all of
+  // them at once to turn German on.
   const LANGS = [
+    { id: 'de', name: 'Deutsch', hidden: true },
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'zh-Hant', name: '中文（繁體）' },
@@ -321,6 +325,67 @@
       copyFailed: '이 코드를 복사해서 보관하세요:',
       invalid: '코드가 올바르지 않은 것 같아요.',
       iosTip: '아이폰에서는 Toybox를 홈 화면에 추가하세요. 일주일 동안 안 들어가면 Safari가 기록을 지울 수 있어요.'
+    },
+    de: {
+      tagline: 'Kleine Dinge zum Spielen und Benutzen.',
+      learn: 'Eine Sprache lernen',
+      ready: (r, t) => `${r} von ${t} Etappen verfügbar`,
+      overall: p => `${p} % insgesamt`,
+      readyShort: (r, t) => `${r}/${t} Etappen`,
+      items: n => `${n} ${n === 1 ? 'Eintrag' : 'Einträge'}`,
+      lessonCards: n => `Lektion (${n} ${n === 1 ? 'Karte' : 'Karten'})`,
+      mastered: (d, t) => `${d}/${t} gelernt`,
+      skipped: 'Übersprungen', placeAsk: 'Weißt du nicht, wo du anfangen sollst? Mach den Einstufungstest', placeMeta: 'Etwa 3 Minuten · nichts wird gespeichert, bevor du wählst', placeDone: n => `Einstufungstest: ${n} übersprungen`, placeAgain: 'Wiederholen',
+      notStarted: 'Noch nicht begonnen',
+      done: 'Fertig',
+      soon: 'Demnächst',
+      step: n => `Etappe ${n}`,
+      more: 'Bald gibt es mehr.',
+      language: 'Sprache',
+      confirmRestore: 'Den Fortschritt aus diesem Link wiederherstellen? Er wird zu dem hinzugefügt, was schon hier ist.',
+      share: 'Teilen',
+      restoredList: list => `Wiederhergestellt: ${list}`,
+      arcadeRecords: n => `Arcade-Rekorde ${n}`,
+      emptyCode: 'In diesem Code ist kein Fortschritt gespeichert. Erstelle einen neuen Code auf dem Gerät, auf dem du geübt hast.',
+      nothingHere: 'In diesem Browser ist noch kein Fortschritt gespeichert.',
+      continue: 'Weiter',
+      arcade: 'Arcade',
+      arcadeSub: 'Rhythmusspiel Stufe für Stufe, dazu ein 60-Sekunden-Modus. Deine Bestwerte bleiben gespeichert.',
+      arcadeCourse: 'In der Arcade spielen',
+      start: 'Los geht’s',
+      allSteps: 'Alle Etappen',
+      groups: { base: 'Grundlagen', level: 'Niveaus', real: 'Sprache im Alltag' },
+      kinds: { talk: 'Gespräche', words: 'Wörter', chars: 'Schriftzeichen', grammar: 'Grammatik', tones: 'Töne', initials: 'Anlaute', finals: 'Auslaute', meet: 'Leute kennenlernen', daily: 'Alltag', out: 'Unterwegs', past: 'Die Vergangenheit', plans: 'Pläne und Einladungen', health: 'Gesundheit und Dienste', opinions: 'Meinungen und Gefühle', work: 'Arbeit und Studium', stories: 'Erzählen', debate: 'Argumentieren', society: 'Gesellschaft und Welt', tact: 'Takt und höfliche Bitten', idioms: 'Redewendungen (Chengyu)', phrases: 'Sprüche und Slang', feelings: 'Gefühle und Menschen', effort: 'Arbeit, Fleiß und Geld', chatter: 'Gespräche und Alltag', sayings: 'Sprichwörter und Redensarten', linking: 'Gedanken verbinden', essays: 'Aufsätze und Argumente', emails: 'E-Mails und Briefe', reports: 'Berichte und Zusammenfassungen', examples: 'Beispielsätze', typing: 'Tippen üben', reading: 'Lesen und Hören', kanji: 'Kanji', expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen', meetings: 'Besprechungen', calls: 'Telefonate', fourchar: 'Vier-Zeichen-Redewendungen', alphabet: 'Das Alphabet', sounds: 'Laute', spelling: 'Rechtschreibung', phrasal: 'Phrasal Verbs', idiomatic: 'Redewendungen', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: stimmhafte Laute und Kombinationen', katakana: 'Katakana', katakanaPlus: 'Katakana: stimmhafte Laute und Kombinationen', jamo: 'Buchstaben und Silben', batchim: 'Batchim (Endkonsonanten)' },
+      part: n => `Teil ${n}`,
+      backup: 'Fortschritt sichern oder wiederherstellen',
+      backupSub: 'Auf diesem Gerät speichern oder laden',
+      editCourses: 'Bearbeiten', editDone: 'Fertig', chooseNote: 'Tippe auf einen Kurs, um ihn ein- oder auszublenden. Ausgeblendete Kurse behalten ihren Fortschritt und fehlen in der täglichen Wiederholung, bis du sie wieder einblendest.', hiddenCount: n => (n === 1 ? '1 Kurs ausgeblendet' : `${n} Kurse ausgeblendet`), shown: 'Sichtbar', hiddenLbl: 'Ausgeblendet',
+      reviewToday: (n, m) => `Heutige Wiederholung: ${n} · etwa ${m} Min.`,
+      reviewIntro: 'Was du gelernt hast, kommt ab dem nächsten Tag hierher zurück, in wachsenden Abständen (1 Tag, 3 Tage, eine Woche …), damit es für immer bleibt.', reviewIntroCheer: 'Lerne dein erstes Wort, und morgen beginnt deine Wiederholung.',
+      reviewEnough: 'Die heutige Runde reicht völlig.', reviewMax: 'Lust auf mehr? Bis zu',
+      reviewHowTitle: 'Wie funktionieren die Boxen?', reviewHow: ['Was du gelernt hast, kommt in Box 1 und erscheint am nächsten Tag zum ersten Mal wieder.', 'Eine richtige Antwort schiebt es eine Box weiter: Es kommt nach 1 Tag, 3 Tagen, einer Woche, 2 Wochen, einem Monat, 2 Monaten und dann 4 Monaten wieder.', 'Richtig in Box 7: gemeistert (★).', 'Eine falsche Antwort schiebt es zwei Boxen zurück und holt es am nächsten Tag wieder.', 'Etwa 20 am Tag reichen völlig. Was überfällig ist, kannst du in zusätzlichen Runden zu je 20 erledigen; nichts wird vor seinem Tag vorgezogen.'],
+      reviewEmptyBoxes: 'Noch leer: Was du lernst, landet hier und kommt ab dem nächsten Tag wieder.',
+      installTitle: 'Toybox als App installieren', installText: 'Sie öffnet sich im Vollbild von deinem Home-Bildschirm, funktioniert offline für Seiten, die du schon geöffnet hast, und speichert deinen Fortschritt auf diesem Gerät.', installGo: 'Installieren', iosKeepTitle: 'Deinen Fortschritt auf iPhone und iPad behalten', iosKeepHow: 'Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“.',
+      introTitle: 'So funktioniert Toybox', introSteps: [['Lernen', 'Wähle eine Sprache und schaffe kleine Teile von je ein paar Minuten.'], ['Wiederholen', 'Was du gelernt hast, kommt am nächsten Tag wieder, dann immer seltener, damit es hängen bleibt.'], ['Spielen', 'Spiel, was du kannst, noch einmal in der Arcade, einem Rhythmusspiel.']], introGo: 'Sprache wählen', introClose: 'Schließen',
+      reviewTitle: 'Heutige Wiederholung', reviewNone: 'Heute gibt es nichts zu wiederholen', reviewTomorrow: n => `Morgen: etwa ${n}`, reviewGrad: n => `${n} gemeistert`,
+      cheer: {
+        due: ['Ein paar Minuten jetzt halten die Wörter monatelang.', 'Wenig und oft schlägt viel und selten.', 'Das Schwierige hast du schon geschafft. Nur ein kurzer Check.'],
+        done: ['Fertig für heute. Bis morgen!', 'Gut gemacht: Jede Wiederholung lässt die Erinnerung länger halten.', 'Das war die heutige Runde. Dranbleiben zahlt sich aus.'],
+        rest: ['Heute ist nichts fällig. Ein guter Tag für neue Wörter!', 'Freier Tag: Deine Boxen ruhen sich aus.']
+      }, reviewDone: 'Heutige Wiederholung erledigt', reviewBoxes: 'Wiederholungsboxen',
+      boxLabel: n => `Box ${n}`, gradLabel: 'Gemeistert',
+      saveFile: 'Als Datei speichern', loadFile: 'Aus Datei laden', fileSaved: name => `Gespeichert als ${name}.`, fileBad: 'Diese Datei ist keine Toybox-Sicherung.',
+      totalSteps: n => `${n} ${n === 1 ? 'Etappe' : 'Etappen'}`,
+      arcadeGo: 'Spielen',
+      backupNote: 'Der Fortschritt wird nur in diesem Browser gespeichert. Kopiere einen Sicherungscode, um ihn aufzubewahren oder auf ein anderes Gerät zu übertragen.',
+      copy: 'Sicherungscode kopieren',
+      restore: 'Mit Code wiederherstellen',
+      paste: 'Füge deinen Sicherungscode hier ein',
+      apply: 'Wiederherstellen',
+      copied: 'Kopiert. Bewahre ihn an einem sicheren Ort auf, etwa in einer Notiz oder einer Nachricht an dich selbst.',
+      copyFailed: 'Kopiere diesen Code und bewahre ihn sicher auf:',
+      invalid: 'Dieser Code sieht nicht richtig aus.',
+      iosTip: 'Füge Toybox auf dem iPhone zum Home-Bildschirm hinzu. Safari löscht den gespeicherten Fortschritt sonst eventuell, wenn du eine Woche nicht vorbeischaust.'
     }
   };
 
@@ -413,64 +478,64 @@
       glyph: 'あ',
       glyphClass: 'glyph-ja',
       color: '#d9452b',
-      name: { en: 'Japanese', fr: 'Japonais', 'zh-Hans': '日语', ja: '日本語', ko: '일본어' },
-      goal: { en: 'From the first kana to the art of the unsaid', fr: 'Du premier kana à l’art du non-dit', 'zh-Hans': '从第一个假名，到言外之意的艺术', ja: 'はじめの一文字から、行間を読む日本語へ', ko: '첫 가나에서, 말하지 않아도 통하는 일본어까지' },
+      name: { en: 'Japanese', fr: 'Japonais', 'zh-Hans': '日语', ja: '日本語', ko: '일본어', de: 'Japanisch' },
+      goal: { en: 'From the first kana to the art of the unsaid', fr: 'Du premier kana à l’art du non-dit', 'zh-Hans': '从第一个假名，到言外之意的艺术', ja: 'はじめの一文字から、行間を読む日本語へ', ko: '첫 가나에서, 말하지 않아도 통하는 일본어까지', de: 'Vom ersten Kana bis zur Kunst des Ungesagten' },
       steps: [
         {
           id: 'kana', href: 'japanese/kana/',
           // Basic hiragana in Hiragana Studio; voiced sounds, combinations and katakana in the sentences app (ja-kana)
           parts: [{ kind: 'hiragana', n: 1, total: 55, storageKey: 'hiragana-studio-v1', href: 'hiragana/' },
             ...makeParts('sentences/', 'ja-kana', SENT_PARTS['ja-kana'].sizes, SENT_PARTS['ja-kana'].titles, SENT_PARTS['ja-kana'].goals)],
-          name: { en: 'Hiragana and katakana', fr: 'Hiragana et katakana', 'zh-Hans': '平假名和片假名', ja: 'ひらがな・カタカナ', ko: '히라가나와 가타카나' },
-          desc: { en: 'The two kana scripts and their sounds', fr: 'Les deux syllabaires et leurs sons', 'zh-Hans': '两套假名及其发音', ja: '二つのかなとその音', ko: '두 가지 가나와 그 소리' }
+          name: { en: 'Hiragana and katakana', fr: 'Hiragana et katakana', 'zh-Hans': '平假名和片假名', ja: 'ひらがな・カタカナ', ko: '히라가나와 가타카나', de: 'Hiragana und Katakana' },
+          desc: { en: 'The two kana scripts and their sounds', fr: 'Les deux syllabaires et leurs sons', 'zh-Hans': '两套假名及其发音', ja: '二つのかなとその音', ko: '두 가지 가나와 그 소리', de: 'Die beiden Kana-Schriften und ihre Laute' }
         },
         {
           id: 'jlpt-n5', href: 'japanese/n5/',
           parts: makeParts('sentences/', 'ja-n5', SENT_PARTS['ja-n5'].sizes, SENT_PARTS['ja-n5'].titles, SENT_PARTS['ja-n5'].goals),
-          name: { en: 'JLPT N5', fr: 'JLPT N5', 'zh-Hans': 'JLPT N5', ja: 'JLPT N5', ko: 'JLPT N5' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'JLPT N5', fr: 'JLPT N5', 'zh-Hans': 'JLPT N5', ja: 'JLPT N5', ko: 'JLPT N5', de: 'JLPT N5' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'jlpt-n4',
           soon: ['words', 'kanji', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'JLPT N4', fr: 'JLPT N4', 'zh-Hans': 'JLPT N4', ja: 'JLPT N4', ko: 'JLPT N4' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
+          name: { en: 'JLPT N4', fr: 'JLPT N4', 'zh-Hans': 'JLPT N4', ja: 'JLPT N4', ko: 'JLPT N4', de: 'JLPT N4' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'jlpt-n3',
           soon: ['words', 'kanji', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'JLPT N3', fr: 'JLPT N3', 'zh-Hans': 'JLPT N3', ja: 'JLPT N3', ko: 'JLPT N3' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'JLPT N3', fr: 'JLPT N3', 'zh-Hans': 'JLPT N3', ja: 'JLPT N3', ko: 'JLPT N3', de: 'JLPT N3' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'jlpt-n2',
           soon: ['words', 'kanji', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'JLPT N2', fr: 'JLPT N2', 'zh-Hans': 'JLPT N2', ja: 'JLPT N2', ko: 'JLPT N2' },
-          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
+          name: { en: 'JLPT N2', fr: 'JLPT N2', 'zh-Hans': 'JLPT N2', ja: 'JLPT N2', ko: 'JLPT N2', de: 'JLPT N2' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현', de: 'Obere Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'jlpt-n1',
           soon: ['words', 'kanji', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'JLPT N1', fr: 'JLPT N1', 'zh-Hans': 'JLPT N1', ja: 'JLPT N1', ko: 'JLPT N1' },
-          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
+          name: { en: 'JLPT N1', fr: 'JLPT N1', 'zh-Hans': 'JLPT N1', ja: 'JLPT N1', ko: 'JLPT N1', de: 'JLPT N1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글', de: 'Fortgeschritten · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'ja-idioms',
           soon: ['fourchar', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말' }
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담', de: 'Redewendungen und Sprichwörter' },
+          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
         },
         {
           id: 'ja-spoken',
           soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
+          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
         },
         {
           id: 'ja-work',
           soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
+          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -479,85 +544,85 @@
       glyph: '中',
       glyphClass: 'glyph-zh',
       color: '#0f8b6c',
-      name: { en: 'Chinese', fr: 'Chinois', 'zh-Hans': '中文', ja: '中国語', ko: '중국어' },
-      goal: { en: 'From four tones to the poetry between the lines', fr: 'Des quatre tons à la poésie entre les lignes', 'zh-Hans': '从四个声调，到字里行间的诗意', ja: '四つの声調から、行間に息づく詩情へ', ko: '네 개의 성조에서, 글자 사이에 숨은 시까지' },
+      name: { en: 'Chinese', fr: 'Chinois', 'zh-Hans': '中文', ja: '中国語', ko: '중국어', de: 'Chinesisch' },
+      goal: { en: 'From four tones to the poetry between the lines', fr: 'Des quatre tons à la poésie entre les lignes', 'zh-Hans': '从四个声调，到字里行间的诗意', ja: '四つの声調から、行間に息づく詩情へ', ko: '네 개의 성조에서, 글자 사이에 숨은 시까지', de: 'Von vier Tönen bis zur Poesie zwischen den Zeilen' },
       steps: [
         {
           id: 'pinyin', href: 'chinese/pinyin/',
           parts: makeParts('chinese/study/', 'zh-pinyin', { tones: [45], initials: [23], finals: [38] }),
           // Each part opens on a short lesson (chinese/study/lessons.js); the level page lists what it covers
           lessons: {
-            tones: { cards: 10, topics: { en: 'Pitch chart · four tones and the light tone · where the mark goes · tones that change', fr: 'Schéma des hauteurs · quatre tons et ton léger · place du signe · tons qui changent', 'zh-Hans': '音高图 · 四个声调和轻声 · 标调位置 · 变调', ja: '声の高さの図・4つの声調と軽声・記号の位置・変わる声調', ko: '음높이 그림 · 1~4성과 경성 · 부호 위치 · 바뀌는 성조' } },
-            initials: { cards: 8, topics: { en: 'The puff of air (b/p) · j q x · curled tongue zh ch sh r · z c s · the buzzing i', fr: 'Le souffle (b/p) · j q x · langue retroussée zh ch sh r · z c s · le i qui bourdonne', 'zh-Hans': '送气与不送气 (b/p) · j q x · 卷舌音 zh ch sh r · z c s · 舌尖元音 i', ja: '息の強さ (b/p)・j q x・そり舌 zh ch sh r・z c s・「イ」と読まない i', ko: '바람 세기 (b/p) · j q x · 혀를 마는 zh ch sh r · z c s · "이"가 아닌 i' } },
-            finals: { cards: 6, topics: { en: 'Six vowels and ü · ai ei ao ou · -n or -ng · spelling shortcuts · the faces of e', fr: 'Six voyelles et ü · ai ei ao ou · -n ou -ng · raccourcis d’écriture · les visages du e', 'zh-Hans': '六个单元音和 ü · ai ei ao ou · 前鼻音与后鼻音 · 拼写省略 · e 的不同读音', ja: '6つの母音と ü・ai ei ao ou・-n と -ng・綴りの省略・e のいろいろな音', ko: '단모음과 ü · ai ei ao ou · -n과 -ng · 줄여 쓰는 규칙 · e의 여러 소리' } }
+            tones: { cards: 10, topics: { en: 'Pitch chart · four tones and the light tone · where the mark goes · tones that change', fr: 'Schéma des hauteurs · quatre tons et ton léger · place du signe · tons qui changent', 'zh-Hans': '音高图 · 四个声调和轻声 · 标调位置 · 变调', ja: '声の高さの図・4つの声調と軽声・記号の位置・変わる声調', ko: '음높이 그림 · 1~4성과 경성 · 부호 위치 · 바뀌는 성조', de: 'Tonhöhen-Diagramm · vier Töne und der neutrale Ton · wohin das Zeichen kommt · Töne, die sich ändern' } },
+            initials: { cards: 8, topics: { en: 'The puff of air (b/p) · j q x · curled tongue zh ch sh r · z c s · the buzzing i', fr: 'Le souffle (b/p) · j q x · langue retroussée zh ch sh r · z c s · le i qui bourdonne', 'zh-Hans': '送气与不送气 (b/p) · j q x · 卷舌音 zh ch sh r · z c s · 舌尖元音 i', ja: '息の強さ (b/p)・j q x・そり舌 zh ch sh r・z c s・「イ」と読まない i', ko: '바람 세기 (b/p) · j q x · 혀를 마는 zh ch sh r · z c s · "이"가 아닌 i', de: 'Der Lufthauch (b/p) · j q x · gerollte Zunge zh ch sh r · z c s · das summende i' } },
+            finals: { cards: 6, topics: { en: 'Six vowels and ü · ai ei ao ou · -n or -ng · spelling shortcuts · the faces of e', fr: 'Six voyelles et ü · ai ei ao ou · -n ou -ng · raccourcis d’écriture · les visages du e', 'zh-Hans': '六个单元音和 ü · ai ei ao ou · 前鼻音与后鼻音 · 拼写省略 · e 的不同读音', ja: '6つの母音と ü・ai ei ao ou・-n と -ng・綴りの省略・e のいろいろな音', ko: '단모음과 ü · ai ei ao ou · -n과 -ng · 줄여 쓰는 규칙 · e의 여러 소리', de: 'Sechs Vokale und ü · ai ei ao ou · -n oder -ng · Schreibabkürzungen · die Gesichter des e' } }
           },
-          name: { en: 'Pinyin and tones', fr: 'Pinyin et tons', 'zh-Hans': '拼音和声调', ja: 'ピンインと声調', ko: '병음과 성조' },
-          desc: { en: 'Sounds and the four tones', fr: 'Les sons et les quatre tons', 'zh-Hans': '声母、韵母和四个声调', ja: '音と4つの声調', ko: '소리와 네 가지 성조' }
+          name: { en: 'Pinyin and tones', fr: 'Pinyin et tons', 'zh-Hans': '拼音和声调', ja: 'ピンインと声調', ko: '병음과 성조', de: 'Pinyin und Töne' },
+          desc: { en: 'Sounds and the four tones', fr: 'Les sons et les quatre tons', 'zh-Hans': '声母、韵母和四个声调', ja: '音と4つの声調', ko: '소리와 네 가지 성조', de: 'Laute und die vier Töne' }
         },
         {
           id: 'hsk1', href: 'chinese/hsk1/',
           parts: makeParts('chinese/study/', 'zh-hsk1', { words: [51, 50, 50, 48, 50, 45], grammar: [48], examples: [51, 50, 50, 48, 50, 45], talk: [30, 30], typing: [51, 50, 50, 48, 50, 45], reading: [24] }),
-          name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'HSK 1', fr: 'HSK 1', 'zh-Hans': 'HSK 1级', ja: 'HSK 1級', ko: 'HSK 1급', de: 'HSK 1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'hsk2', href: 'chinese/hsk2/',
           soon: ['examples'],
           parts: makeParts('chinese/study/', 'zh-hsk2', { words: [55, 66, 63, 13], grammar: [32, 49], talk: [30, 30], typing: [55, 66, 63, 13], reading: [24] }),
-          name: { en: 'HSK 2', fr: 'HSK 2', 'zh-Hans': 'HSK 2级', ja: 'HSK 2級', ko: 'HSK 2급' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
+          name: { en: 'HSK 2', fr: 'HSK 2', 'zh-Hans': 'HSK 2级', ja: 'HSK 2級', ko: 'HSK 2급', de: 'HSK 2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'hsk3', href: 'chinese/hsk3/',
           soon: ['examples'],
           parts: makeParts('chinese/study/', 'zh-hsk3', { words: [64, 56, 41, 48, 62, 59, 66, 64, 27], grammar: [33, 50], talk: [30, 30], typing: [64, 56, 41, 48, 62, 59, 66, 64, 27], reading: [24] }),
-          name: { en: 'HSK 3', fr: 'HSK 3', 'zh-Hans': 'HSK 3级', ja: 'HSK 3級', ko: 'HSK 3급' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'HSK 3', fr: 'HSK 3', 'zh-Hans': 'HSK 3级', ja: 'HSK 3級', ko: 'HSK 3급', de: 'HSK 3' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'hsk4', href: 'chinese/hsk4/',
           soon: ['examples', 'reading'],
           parts: makeParts('chinese/study/', 'zh-hsk4', { words: [34, 40, 45, 37, 37, 36, 34, 38, 33, 32, 40, 62, 56, 55, 43, 25, 64, 62, 62, 24, 61, 52], grammar: [31, 45], talk: [30, 30], typing: [34, 40, 45, 37, 37, 36, 34, 38, 33, 32, 40, 62, 56, 55, 43, 25, 64, 62, 62, 24, 61, 52] }),
-          name: { en: 'HSK 4', fr: 'HSK 4', 'zh-Hans': 'HSK 4级', ja: 'HSK 4級', ko: 'HSK 4급' },
-          desc: { en: 'Intermediate · news, society, formal speech', fr: 'Intermédiaire · actualité, société, registre soutenu', 'zh-Hans': '中级 · 新闻、社会、正式表达', ja: '中級 · ニュース、社会、改まった表現', ko: '중급 · 뉴스, 사회, 격식 있는 표현' }
+          name: { en: 'HSK 4', fr: 'HSK 4', 'zh-Hans': 'HSK 4级', ja: 'HSK 4級', ko: 'HSK 4급', de: 'HSK 4' },
+          desc: { en: 'Intermediate · news, society, formal speech', fr: 'Intermédiaire · actualité, société, registre soutenu', 'zh-Hans': '中级 · 新闻、社会、正式表达', ja: '中級 · ニュース、社会、改まった表現', ko: '중급 · 뉴스, 사회, 격식 있는 표현', de: 'Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'hsk5', href: 'chinese/hsk5/',
           soon: ['examples', 'reading'],
           parts: makeParts('chinese/study/', 'zh-hsk5', { words: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], grammar: [30, 41], talk: [30, 30], typing: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34] }),
-          name: { en: 'HSK 5', fr: 'HSK 5', 'zh-Hans': 'HSK 5级', ja: 'HSK 5級', ko: 'HSK 5급' },
-          desc: { en: 'Upper intermediate · debate, abstract topics, long texts', fr: 'Intermédiaire avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '中高级 · 辩论、抽象话题、长文', ja: '中上級 · 議論、抽象的な話題、長文', ko: '중상급 · 토론, 추상적 주제, 긴 글' }
+          name: { en: 'HSK 5', fr: 'HSK 5', 'zh-Hans': 'HSK 5级', ja: 'HSK 5級', ko: 'HSK 5급', de: 'HSK 5' },
+          desc: { en: 'Upper intermediate · debate, abstract topics, long texts', fr: 'Intermédiaire avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '中高级 · 辩论、抽象话题、长文', ja: '中上級 · 議論、抽象的な話題、長文', ko: '중상급 · 토론, 추상적 주제, 긴 글', de: 'Obere Mittelstufe · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'hsk6', href: 'chinese/hsk6/',
           soon: ['examples', 'reading'],
           parts: makeParts('chinese/study/', 'zh-hsk6', { words: [49, 51, 51, 44, 35, 49, 54, 56, 50, 36, 35, 47, 47, 40, 40, 38, 37, 37, 36, 42, 33, 32, 39, 53, 37, 37, 50, 50, 66, 33, 33, 34, 46, 45, 45, 13, 40, 39, 58, 27], grammar: [30, 37], talk: [30, 30], typing: [49, 51, 51, 44, 35, 49, 54, 56, 50, 36, 35, 47, 47, 40, 40, 38, 37, 37, 36, 42, 33, 32, 39, 53, 37, 37, 50, 50, 66, 33, 33, 34, 46, 45, 45, 13, 40, 39, 58, 27] }),
-          name: { en: 'HSK 6', fr: 'HSK 6', 'zh-Hans': 'HSK 6级', ja: 'HSK 6級', ko: 'HSK 6급' },
-          desc: { en: 'Upper intermediate · nuance, academic and professional texts, literature', fr: 'Intermédiaire avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '中高级 · 细微差别、学术与专业文章、文学', ja: '中上級 · ニュアンス、学術・専門の文章、文学', ko: '중상급 · 뉘앙스, 학술·전문 글, 문학' }
+          name: { en: 'HSK 6', fr: 'HSK 6', 'zh-Hans': 'HSK 6级', ja: 'HSK 6級', ko: 'HSK 6급', de: 'HSK 6' },
+          desc: { en: 'Upper intermediate · nuance, academic and professional texts, literature', fr: 'Intermédiaire avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '中高级 · 细微差别、学术与专业文章、文学', ja: '中上級 · ニュアンス、学術・専門の文章、文学', ko: '중상급 · 뉘앙스, 학술·전문 글, 문학', de: 'Obere Mittelstufe · Nuancen, wissenschaftliche und berufliche Texte, Literatur' }
         },
         {
           id: 'hsk7-9',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'HSK 7–9', fr: 'HSK 7–9', 'zh-Hans': 'HSK 7–9级', ja: 'HSK 7–9級', ko: 'HSK 7–9급' },
-          desc: { en: 'Advanced · about 5,600 words and 150 grammar points', fr: 'Avancé · environ 5 600 mots et 150 points de grammaire', 'zh-Hans': '高级 · 约 5600 个词和 150 个语法点', ja: '上級 · 約5,600語と文法150項目', ko: '고급 · 단어 약 5,600개, 문법 약 150개' }
+          name: { en: 'HSK 7–9', fr: 'HSK 7–9', 'zh-Hans': 'HSK 7–9级', ja: 'HSK 7–9級', ko: 'HSK 7–9급', de: 'HSK 7–9' },
+          desc: { en: 'Advanced · about 5,600 words and 150 grammar points', fr: 'Avancé · environ 5 600 mots et 150 points de grammaire', 'zh-Hans': '高级 · 约 5600 个词和 150 个语法点', ja: '上級 · 約5,600語と文法150項目', ko: '고급 · 단어 약 5,600개, 문법 약 150개', de: 'Fortgeschritten · etwa 5600 Wörter und 150 Grammatikpunkte' }
         },
         {
           id: 'chengyu', href: 'chinese/chengyu/',
           parts: makeParts('chinese/study/', 'zh-chengyu', { idioms: [50, 50, 50], phrases: [50] }),
-          name: { en: 'Idioms and sayings', fr: 'Expressions et dictons', 'zh-Hans': '成语和俗语', ja: '成語とことわざ', ko: '성어와 속담' },
-          desc: { en: '150 chengyu, 50 sayings and slang', fr: '150 chengyu, 50 dictons et mots d\'argot', 'zh-Hans': '150个成语，50个俗语和口语', ja: '成語150、ことわざと口語50', ko: '성어 150개, 속담과 구어 50개' }
+          name: { en: 'Idioms and sayings', fr: 'Expressions et dictons', 'zh-Hans': '成语和俗语', ja: '成語とことわざ', ko: '성어와 속담', de: 'Redewendungen und Sprichwörter' },
+          desc: { en: '150 chengyu, 50 sayings and slang', fr: '150 chengyu, 50 dictons et mots d\'argot', 'zh-Hans': '150个成语，50个俗语和口语', ja: '成語150、ことわざと口語50', ko: '성어 150개, 속담과 구어 50개', de: '150 Chengyu, 50 Sprüche und Slang' }
         },
         {
           id: 'zh-spoken', href: 'chinese/spoken/',
           parts: makeParts('chinese/study/', 'zh-spoken', { expressions: [50], address: [50], screen: [50] }),
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
+          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
         },
         {
           id: 'zh-work',
           soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
+          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -566,71 +631,71 @@
       glyph: '한',
       glyphClass: 'glyph-ko',
       color: '#2f5bd3',
-      name: { en: 'Korean', fr: 'Coréen', 'zh-Hans': '韩语', ja: '韓国語', ko: '한국어' },
-      goal: { en: 'An alphabet for a morning, a language for a lifetime', fr: 'Un alphabet en une matinée, une langue pour la vie', 'zh-Hans': '一个上午学会的字母，一生相伴的语言', ja: '半日で覚える文字、一生付き合える言葉', ko: '한나절에 익히는 글자, 평생 함께할 언어' },
+      name: { en: 'Korean', fr: 'Coréen', 'zh-Hans': '韩语', ja: '韓国語', ko: '한국어', de: 'Koreanisch' },
+      goal: { en: 'An alphabet for a morning, a language for a lifetime', fr: 'Un alphabet en une matinée, une langue pour la vie', 'zh-Hans': '一个上午学会的字母，一生相伴的语言', ja: '半日で覚える文字、一生付き合える言葉', ko: '한나절에 익히는 글자, 평생 함께할 언어', de: 'Ein Alphabet für einen Vormittag, eine Sprache fürs Leben' },
       steps: [
         {
           id: 'hangul', href: 'korean/hangul/',
           // Letters and syllables in Hangul Studio; final consonants in the sentences app (sentences/src/ko-hangul.txt)
           parts: [{ kind: 'jamo', n: 1, total: 54, storageKey: 'hangul-studio-v1', href: 'hangul/' },
             ...makeParts('sentences/', 'ko-hangul', SENT_PARTS['ko-hangul'].sizes, SENT_PARTS['ko-hangul'].titles, SENT_PARTS['ko-hangul'].goals)],
-          name: { en: 'Hangul', fr: 'Hangul', 'zh-Hans': '韩文字母', ja: 'ハングル', ko: '한글' },
-          desc: { en: 'Every letter, the syllables they build and final consonants', fr: 'Toutes les lettres, les syllabes et les consonnes finales', 'zh-Hans': '全部字母、音节和收音', ja: 'すべての字母、音節、パッチム', ko: '모든 자모, 음절, 받침' }
+          name: { en: 'Hangul', fr: 'Hangul', 'zh-Hans': '韩文字母', ja: 'ハングル', ko: '한글', de: 'Hangul' },
+          desc: { en: 'Every letter, the syllables they build and final consonants', fr: 'Toutes les lettres, les syllabes et les consonnes finales', 'zh-Hans': '全部字母、音节和收音', ja: 'すべての字母、音節、パッチム', ko: '모든 자모, 음절, 받침', de: 'Alle Buchstaben, die Silben daraus und die Endkonsonanten' }
         },
         {
           id: 'topik1', href: 'korean/topik1/',
           // The sentences app teaches it: sentences/src/ko-topik1.txt (with -reading and -lessons)
           parts: makeParts('sentences/', 'ko-topik1', SENT_PARTS['ko-topik1'].sizes, SENT_PARTS['ko-topik1'].titles, SENT_PARTS['ko-topik1'].goals),
-          name: { en: 'TOPIK 1', fr: 'TOPIK 1', 'zh-Hans': 'TOPIK 1级', ja: 'TOPIK 1級', ko: 'TOPIK 1급' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'TOPIK 1', fr: 'TOPIK 1', 'zh-Hans': 'TOPIK 1级', ja: 'TOPIK 1級', ko: 'TOPIK 1급', de: 'TOPIK 1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'topik2', href: 'korean/topik2/',
           parts: makeParts('sentences/', 'ko-topik2', SENT_PARTS['ko-topik2'].sizes, SENT_PARTS['ko-topik2'].titles, SENT_PARTS['ko-topik2'].goals),
-          name: { en: 'TOPIK 2', fr: 'TOPIK 2', 'zh-Hans': 'TOPIK 2级', ja: 'TOPIK 2級', ko: 'TOPIK 2급' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
+          name: { en: 'TOPIK 2', fr: 'TOPIK 2', 'zh-Hans': 'TOPIK 2级', ja: 'TOPIK 2級', ko: 'TOPIK 2급', de: 'TOPIK 2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'topik3',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'TOPIK 3', fr: 'TOPIK 3', 'zh-Hans': 'TOPIK 3级', ja: 'TOPIK 3級', ko: 'TOPIK 3급' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'TOPIK 3', fr: 'TOPIK 3', 'zh-Hans': 'TOPIK 3级', ja: 'TOPIK 3級', ko: 'TOPIK 3급', de: 'TOPIK 3' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'topik4',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'TOPIK 4', fr: 'TOPIK 4', 'zh-Hans': 'TOPIK 4级', ja: 'TOPIK 4級', ko: 'TOPIK 4급' },
-          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
+          name: { en: 'TOPIK 4', fr: 'TOPIK 4', 'zh-Hans': 'TOPIK 4级', ja: 'TOPIK 4級', ko: 'TOPIK 4급', de: 'TOPIK 4' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현', de: 'Obere Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'topik5',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'TOPIK 5', fr: 'TOPIK 5', 'zh-Hans': 'TOPIK 5级', ja: 'TOPIK 5級', ko: 'TOPIK 5급' },
-          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
+          name: { en: 'TOPIK 5', fr: 'TOPIK 5', 'zh-Hans': 'TOPIK 5级', ja: 'TOPIK 5級', ko: 'TOPIK 5급', de: 'TOPIK 5' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글', de: 'Fortgeschritten · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'topik6',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'TOPIK 6', fr: 'TOPIK 6', 'zh-Hans': 'TOPIK 6级', ja: 'TOPIK 6級', ko: 'TOPIK 6급' },
-          desc: { en: 'Advanced · nuance, academic and professional texts, literature', fr: 'Avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '高级 · 细微差别、学术与专业文章、文学', ja: '上級 · ニュアンス、学術・専門の文章、文学', ko: '고급 · 뉘앙스, 학술·전문 글, 문학' }
+          name: { en: 'TOPIK 6', fr: 'TOPIK 6', 'zh-Hans': 'TOPIK 6级', ja: 'TOPIK 6級', ko: 'TOPIK 6급', de: 'TOPIK 6' },
+          desc: { en: 'Advanced · nuance, academic and professional texts, literature', fr: 'Avancé · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '高级 · 细微差别、学术与专业文章、文学', ja: '上級 · ニュアンス、学術・専門の文章、文学', ko: '고급 · 뉘앙스, 학술·전문 글, 문학', de: 'Fortgeschritten · Nuancen, wissenschaftliche und berufliche Texte, Literatur' }
         },
         {
           id: 'ko-idioms',
           soon: ['fourchar', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말' }
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담', de: 'Redewendungen und Sprichwörter' },
+          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
         },
         {
           id: 'ko-spoken',
           soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
+          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
         },
         {
           id: 'ko-work',
           soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
+          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -640,69 +705,69 @@
       glyph: 'Aa',
       glyphClass: 'glyph-latin',
       color: '#6d4bd8',
-      name: { en: 'English', fr: 'Anglais', 'zh-Hans': '英语', ja: '英語', ko: '영어' },
-      goal: { en: 'The language the world meets in, from hello to the perfect phrase', fr: 'La langue où le monde se retrouve, du premier bonjour à la phrase juste', 'zh-Hans': '世界相遇的语言，从一声问候到恰到好处的一句话', ja: '世界が出会う言葉。最初のあいさつから、ぴたりと決まる一文まで', ko: '세상이 만나는 언어, 첫인사부터 꼭 맞는 한 문장까지' },
+      name: { en: 'English', fr: 'Anglais', 'zh-Hans': '英语', ja: '英語', ko: '영어', de: 'Englisch' },
+      goal: { en: 'The language the world meets in, from hello to the perfect phrase', fr: 'La langue où le monde se retrouve, du premier bonjour à la phrase juste', 'zh-Hans': '世界相遇的语言，从一声问候到恰到好处的一句话', ja: '世界が出会う言葉。最初のあいさつから、ぴたりと決まる一文まで', ko: '세상이 만나는 언어, 첫인사부터 꼭 맞는 한 문장까지', de: 'Die Sprache, in der sich die Welt trifft, vom ersten Hello bis zur perfekten Formulierung' },
       steps: [
         {
           id: 'en-sounds', href: 'english/sounds/',
           parts: makeParts('sentences/', 'en-sounds', SENT_PARTS['en-sounds'].sizes, SENT_PARTS['en-sounds'].titles, SENT_PARTS['en-sounds'].goals),
-          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자' },
-          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기' }
+          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자', de: 'Laute und Rechtschreibung' },
+          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기', de: 'Hören, sprechen, schreiben' }
         },
         {
           id: 'en-a1', href: 'english/a1/',
           parts: makeParts('sentences/', 'en-a1', SENT_PARTS['en-a1'].sizes, SENT_PARTS['en-a1'].titles, SENT_PARTS['en-a1'].goals),
-          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1', de: 'A1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'en-a2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2', de: 'A2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'en-b1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1', de: 'B1' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'en-b2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
-          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2', de: 'B2' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현', de: 'Obere Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'en-c1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
-          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1', de: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글', de: 'Fortgeschritten · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'en-c2', href: 'english/c2/',
           soon: ['words'],
           parts: makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, SENT_PARTS.c2.titles, SENT_PARTS.c2.goals),
-          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
-          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학', de: 'Sehr fortgeschritten · Nuancen, wissenschaftliche und berufliche Texte, Literatur' }
         },
         {
           id: 'en-idioms',
           soon: ['phrasal', 'idiomatic', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말' }
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담', de: 'Redewendungen und Sprichwörter' },
+          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
         },
         {
           id: 'en-spoken',
           soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
+          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
         },
         {
           id: 'en-work',
           soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
+          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -712,69 +777,69 @@
       glyph: 'Éé',
       glyphClass: 'glyph-latin',
       color: '#1f7a8c',
-      name: { en: 'French', fr: 'Français', 'zh-Hans': '法语', ja: 'フランス語', ko: '프랑스어' },
-      goal: { en: 'From your first bonjour to the well-turned phrase', fr: 'Du premier bonjour à l’élégance de la phrase bien tournée', 'zh-Hans': '从第一声 bonjour，到字斟句酌的优雅', ja: '最初の bonjour から、洗練された言い回しへ', ko: '첫 봉주르에서, 잘 다듬은 문장의 우아함까지' },
+      name: { en: 'French', fr: 'Français', 'zh-Hans': '法语', ja: 'フランス語', ko: '프랑스어', de: 'Französisch' },
+      goal: { en: 'From your first bonjour to the well-turned phrase', fr: 'Du premier bonjour à l’élégance de la phrase bien tournée', 'zh-Hans': '从第一声 bonjour，到字斟句酌的优雅', ja: '最初の bonjour から、洗練された言い回しへ', ko: '첫 봉주르에서, 잘 다듬은 문장의 우아함까지', de: 'Vom ersten Bonjour bis zur geschliffenen Formulierung' },
       steps: [
         {
           id: 'fr-sounds', href: 'french/sounds/',
           parts: makeParts('sentences/', 'fr-sounds', SENT_PARTS['fr-sounds'].sizes, SENT_PARTS['fr-sounds'].titles, SENT_PARTS['fr-sounds'].goals),
-          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자' },
-          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기' }
+          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자', de: 'Laute und Rechtschreibung' },
+          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기', de: 'Hören, sprechen, schreiben' }
         },
         {
           id: 'fr-a1', href: 'french/a1/',
           parts: makeParts('sentences/', 'fr-a1', SENT_PARTS['fr-a1'].sizes, SENT_PARTS['fr-a1'].titles, SENT_PARTS['fr-a1'].goals),
-          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1', de: 'A1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'fr-a2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강' }
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2', de: 'A2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'fr-b1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1', de: 'B1' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'fr-b2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
-          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현' }
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2', de: 'B2' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 표현', de: 'Obere Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'fr-c1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
-          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글' }
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1', de: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적 주제, 긴 글', de: 'Fortgeschritten · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'fr-c2', href: 'french/c2/',
           soon: ['words'],
           parts: makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, SENT_PARTS.c2.titles, SENT_PARTS.c2.goals),
-          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
-          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학', de: 'Sehr fortgeschritten · Nuancen, wissenschaftliche und berufliche Texte, Literatur' }
         },
         {
           id: 'fr-idioms',
           soon: ['idiomatic', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말' }
+          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담', de: 'Redewendungen und Sprichwörter' },
+          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
         },
         {
           id: 'fr-spoken',
           soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말' }
+          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
+          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
         },
         {
           id: 'fr-work',
           soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말' }
+          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
+          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -784,52 +849,52 @@
       glyph: 'Ññ',
       glyphClass: 'glyph-latin',
       color: '#c2410c',
-      name: { en: 'Spanish', fr: 'Espagnol', 'zh-Hans': '西班牙语', ja: 'スペイン語', ko: '스페인어' },
-      goal: { en: 'From your first hola to talking with ease', fr: 'Du premier hola à la conversation facile', 'zh-Hans': '从第一声 hola，到自如地交谈', ja: '最初の hola から、気軽な会話まで', ko: '첫 hola부터 편안한 대화까지' },
+      name: { en: 'Spanish', fr: 'Espagnol', 'zh-Hans': '西班牙语', ja: 'スペイン語', ko: '스페인어', de: 'Spanisch' },
+      goal: { en: 'From your first hola to talking with ease', fr: 'Du premier hola à la conversation facile', 'zh-Hans': '从第一声 hola，到自如地交谈', ja: '最初の hola から、気軽な会話まで', ko: '첫 hola부터 편안한 대화까지', de: 'Vom ersten Hola bis zum mühelosen Gespräch' },
       // Spain's Spanish (es-ES) is the base; Latin American words and usage are noted in the lessons
       steps: [
         {
           id: 'es-sounds', href: 'spanish/sounds/',
           // The sentences app teaches it as word parts: sentences/src/es-sounds.txt (with -lessons)
           parts: makeParts('sentences/', 'es-sounds', SENT_PARTS['es-sounds'].sizes, SENT_PARTS['es-sounds'].titles, SENT_PARTS['es-sounds'].goals),
-          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자' },
-          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기' }
+          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자', de: 'Laute und Rechtschreibung' },
+          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기', de: 'Hören, sprechen, schreiben' }
         },
         {
           id: 'es-a1', href: 'spanish/a1/',
           parts: makeParts('sentences/', 'es-a1', SENT_PARTS['es-a1'].sizes, SENT_PARTS['es-a1'].titles, SENT_PARTS['es-a1'].goals),
-          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족' }
+          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1', de: 'A1' },
+          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
         },
         {
           id: 'es-a2', href: 'spanish/a2/',
           parts: makeParts('sentences/', 'es-a2', SENT_PARTS['es-a2'].sizes, SENT_PARTS['es-a2'].titles, SENT_PARTS['es-a2'].goals),
-          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 과거, 계획, 교통, 건강' }
+          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2', de: 'A2' },
+          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 과거, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
         },
         {
           id: 'es-b1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1' },
-          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행' }
+          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1', de: 'B1' },
+          desc: { en: 'Intermediate · opinions, work and study, travel', fr: 'Intermédiaire · opinions, travail et études, voyages', 'zh-Hans': '中级 · 观点、工作与学习、旅行', ja: '中級 · 意見、仕事と勉強、旅行', ko: '중급 · 의견, 일과 공부, 여행', de: 'Mittelstufe · Meinungen, Arbeit und Studium, Reisen' }
         },
         {
           id: 'es-b2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2' },
-          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 말' }
+          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2', de: 'B2' },
+          desc: { en: 'Upper intermediate · news, society, formal speech', fr: 'Intermédiaire avancé · actualité, société, registre soutenu', 'zh-Hans': '中高级 · 新闻、社会、正式表达', ja: '中上級 · ニュース、社会、改まった表現', ko: '중상급 · 뉴스, 사회, 격식 있는 말', de: 'Obere Mittelstufe · Nachrichten, Gesellschaft, gehobene Sprache' }
         },
         {
           id: 'es-c1',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1' },
-          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적인 주제, 긴 글' }
+          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1', de: 'C1' },
+          desc: { en: 'Advanced · debate, abstract topics, long texts', fr: 'Avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '高级 · 辩论、抽象话题、长文', ja: '上級 · 議論、抽象的な話題、長文', ko: '고급 · 토론, 추상적인 주제, 긴 글', de: 'Fortgeschritten · Debatten, abstrakte Themen, lange Texte' }
         },
         {
           id: 'es-c2',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2' },
-          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학' }
+          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
+          desc: { en: 'Proficient · nuance, academic and professional texts, literature', fr: 'Maîtrise · nuances, textes universitaires et professionnels, littérature', 'zh-Hans': '精通 · 细微差别、学术与专业文章、文学', ja: '最上級 · ニュアンス、学術・専門の文章、文学', ko: '최고급 · 뉘앙스, 학술·전문 글, 문학', de: 'Sehr fortgeschritten · Nuancen, wissenschaftliche und berufliche Texte, Literatur' }
         }
       ]
     }
@@ -856,8 +921,10 @@
   const root = document.body.dataset.root || '';
   const course = COURSES.find(c => c.id === document.body.dataset.course);
 
-  // Only the languages in LANGS are offered (French is no longer a page language: its texts stay, unused)
-  const OFFERED = id => LANGS.some(l => l.id === id);
+  // Only the languages in LANGS are offered (French is no longer a page language: its texts stay, unused), and not
+  // one marked hidden (German, until its content is ready)
+  const SHOWN = LANGS.filter(l => !l.hidden);
+  const OFFERED = id => SHOWN.some(l => l.id === id);
   function detectLang() {
     try {
       const stored = localStorage.getItem(LANG_KEY) || '';
@@ -873,7 +940,9 @@
   }
 
   let lang = detectLang();
-  const pick = field => field[lang] || (lang === 'zh-Hant' && field['zh-Hans']) || field.en;
+  // Content missing in the page language falls back to English (a course with no English, the English course, to its
+  // first language), never to "undefined"
+  const pick = field => field[lang] || (lang === 'zh-Hant' && field['zh-Hans']) || field.en || Object.values(field).find(v => v) || '';
 
   // zh-Hant: shared/hant.js converts the page's zh-Hans text; the page stays hidden until it has loaded
   function loadHant() {
@@ -1204,7 +1273,7 @@
         <label class="lang">
           ${ICON_GLOBE}
           <select id="lang" aria-label="${TEXT[lang].language}">
-            ${LANGS.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('')}
+            ${SHOWN.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('')}
           </select>
         </label>
         </span>
@@ -1820,7 +1889,7 @@
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-02.6`;
+    rv.src = `${root}shared/review.js?v=2026-11-11.21`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();

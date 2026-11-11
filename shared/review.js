@@ -168,7 +168,12 @@
       dots: ['카드마다 점이 있어요. 맞히면 하나씩 채워지고, 다 채우면 외움이 돼요 (연속 2번, 틀린 적 있으면 3번).', '외운 카드는 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.', '서두를 필요 없어요. 스피커 버튼으로 발음도 들어 보세요.'],
       words: ['단어마다 3단계예요: 뜻 보고 단어 고르기 → 단어의 뜻 고르기 → 직접 입력하기(또는 듣고 쓰기).', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 3단계를 마치면 외움이에요.', '외운 단어는 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'],
       read: ['글을 읽거나 듣고 질문에 답하세요.', '두 번 맞히면 그 질문은 외움이에요. 틀리면 한 단계 뒤로 가요.', '외운 질문은 다음 날부터 글과 함께 복습에 다시 나와요.'],
-      steps: ['문장마다 4단계예요: 고르기 → 핵심 표현 채우기 → 순서대로 놓기 → 직접 쓰기.', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 4단계를 마치면 외움이에요.', '외운 문장은 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'] }
+      steps: ['문장마다 4단계예요: 고르기 → 핵심 표현 채우기 → 순서대로 놓기 → 직접 쓰기.', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 4단계를 마치면 외움이에요.', '외운 문장은 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'] },
+    de: { noVoice: 'Auf diesem Gerät gibt es keine Stimme für diese Sprache, darum werden Wörter eventuell nicht vorgelesen. Du kannst eine in den Sprachausgabe-Einstellungen deines Geräts hinzufügen.', toast: 'In Wiederholungsbox 1 · morgen wieder da', title: 'So funktioniert das Üben', ok: 'Verstanden',
+      dots: ['Jede Karte hat Punkte. Eine richtige Antwort füllt einen; sind alle gefüllt, hast du die Karte gelernt (2 hintereinander, 3 nach einem Fehler).', 'Gelernte Karten kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.', 'Keine Eile: Lass dir Zeit und tippe auf den Lautsprecher, um es zu hören.'],
+      words: ['Jedes Wort hat 3 Schritte: es nach seiner Bedeutung auswählen, seine Bedeutung auswählen, dann es tippen (oder aufschreiben, was du hörst).', 'Eine richtige Antwort bringt es einen Schritt weiter, ein Fehler einen zurück. Nach dem 3. Schritt hast du es gelernt.', 'Gelernte Wörter kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.'],
+      read: ['Lies den Text oder hör ihn dir an und beantworte dann seine Frage.', 'Zwei richtige Antworten, und die Frage ist gelernt; ein Fehler wirft sie einen Schritt zurück.', 'Gelernte Fragen kommen ab dem nächsten Tag mit ihrem Text in deiner Wiederholung zurück.'],
+      steps: ['Jeder Satz hat 4 Schritte: ihn auswählen, die Schlüsselwendung ergänzen, die Wörter ordnen und ihn dann tippen.', 'Eine richtige Antwort bringt ihn einen Schritt weiter, ein Fehler einen zurück. Nach dem 4. Schritt hast du ihn gelernt.', 'Gelernte Sätze kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.'] }
   };
   const msg = lang => MSG[lang] || MSG.en;
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
