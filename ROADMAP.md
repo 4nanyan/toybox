@@ -730,3 +730,50 @@ Next: A2.
 
 Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the toybox repo and
 continue the next unfinished step." Update the tables above when a step goes live.
+
+### Handoff (2026-11-11, UTC): Spanish, Korean and Chinese to the top level
+
+The owner asked to finish Spanish, Korean and Chinese to the end. Work was paused on purpose; nothing unfinished is on
+main. Status table above is partly stale: Spanish A2, TOPIK 2 and HSK 3 lessons and reading are live.
+
+**Drafts on branch `claude/pensive-mendel-rslwwy`** (one commit on top of main; not linked, not proofread). Get them with
+`git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- sentences/src sentences/data`.
+- Spanish B1 (`sentences/src/es-b1*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading (6 texts, 24 questions),
+  lessons for every part; builds. Missing: `es-b1-notes.txt` (a note for each of the 140 grammar and talk rows, as in
+  `es-a2-notes.txt`).
+- Korean TOPIK 3 (`sentences/src/ko-topik3*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading, notes; builds.
+  Missing: lessons for words.1-6 (2-4 sections each, as in `ko-topik2-lessons.txt`).
+- Chinese HSK 4 lessons and reading: nothing saved; start again (same brief as HSK 3 below).
+
+**To finish a sentences level** (Spanish, Korean): complete the missing file; check with
+`python3 sentences/tools/build.py <level> --no-catalog`; a separate proofread pass (fix in place, report the count);
+then build without `--no-catalog` (writes the catalog block), copy the previous level page (`spanish/a2/` ->
+`spanish/b1/`, `korean/topik2/` -> `korean/topik3/`) and adjust it, in shared/toybox.js replace the level's `soon`
+with `href` and `parts: makeParts('sentences/', '<level>', SENT_PARTS[...]...)` as for es-a2 / ko-topik2, bump
+`shared/toybox.js?v=` in every page, test the level page and a few parts (lesson, list, practice), update this file,
+commit and push to main.
+
+**To finish a Chinese level** (HSK 4, 5, 6): write `chinese/study/lessons/hsk<N>-grammar.js` and `hsk<N>-talk.js`
+(format and the coverage check as in hsk3: every pattern / exchange in exactly one section; en, fr, ja, ko; tables under
+`---`; common mistakes) and `chinese/data/src/hsk<N>-reading.txt` (6 texts, 4 questions each, HSK 1-N words only,
+`python3 chinese/tools/build_reading.py <N>`); proofread pass; then add `'hsk<N>'` to `GRAMMAR_LESSONS` and
+`TALK_LESSONS` in chinese/study/index.html and bump its lessons / reading `?v=`; in shared/toybox.js drop `'reading'`
+from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> reading 1` line in
+`chinese/data/src/part-goals.txt`, then `python3 chinese/tools/build_goals.py` and bump `goals.js?v=`; bump
+`shared/toybox.js?v=` everywhere; test; commit and push.
+
+**Queue after that**, each level modelled on the one before, no word overlap with lower levels:
+- Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
+- Korean TOPIK 4, 5, 6.
+- Chinese HSK 5, 6; then example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1); later HSK 7-9.
+- Paused for the other courses: French A1 proofread, English A2, French A2, Japanese N4.
+
+Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
+grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
+questions each (main idea and inference from B1 / TOPIK 3); lessons for every part (grammar 8-10 sections with tables
+under the fold, talk 5-6, words 2-4); notes for every grammar and talk row; `@title` and `@goal` for every part, can-do
+lines only claim recognising, understanding, choosing or typing.
+
+Recent app changes (all live): the list tab is a deck of cards (shared/study.js `ToyboxStudy.deck`), grammar and example
+cards are gap cards, swipes work on touch screens; level test (`placement/`); iPhone sound keep-awake in shared/cafe.js
+(not yet confirmed on a real iPhone).
