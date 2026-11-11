@@ -250,8 +250,8 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.7">
-  <script src="../shared/study.js?v=2026-11-11.3" defer></script>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-11.8">
+  <script src="../shared/study.js?v=2026-11-11.4" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -757,6 +757,11 @@
           back: `<span class="dk-a"><span class="who">A</span><span lang="${lang}">${esc(it.ctx[colOf(lang)])}</span></span><span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`,
           say: it.text
         };
+      }
+      // Grammar and example sentences: the key phrase is a gap to fill in your head, with the meaning as the clue
+      if (!isWords() && /\[[^\]]+\]/.test(it.raw)) {
+        return { gap: true, front: `<span class="dk-text" lang="${taught}">${showT(it.raw).replace(/\[[^\]]+\]/, '<span class="dk-blank"></span>')}</span><span class="dk-hint" lang="${lang}">${esc(trOf(it))}</span>`,
+          back: `<span class="dk-text" lang="${taught}">${highlight(it.raw)}</span>${mean}`, say: it.text };
       }
       return { front: `<span class="${isWords() ? 'dk-big' : 'dk-text'}" lang="${taught}">${highlight(it.raw)}</span>`,
         back: `<span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`, say: it.text };

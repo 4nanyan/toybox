@@ -297,8 +297,8 @@
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
-  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-11.7">
-  <script src="../../shared/study.js?v=2026-11-11.3" defer></script>
+  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-11.8">
+  <script src="../../shared/study.js?v=2026-11-11.4" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -904,8 +904,10 @@
       }
       if (isCloze()) {
         const sent = `<span class="dk-text" lang="zh-CN">${esc(it.sentence).replace('＿', `<b>${esc(it.zh)}</b>`)}</span>`;
-        return { front: `<span class="dk-sub">${esc(it.label)}</span>${sent}`,
-          back: `${sent.replace('dk-text', 'dk-small')}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(it.tr[LI[lang]])}</span><span class="dk-extra">${esc(it.note[LI[lang]])}</span>`,
+        // The word or pattern is a gap to fill in your head, the meaning as the clue (the pattern's name would give it
+        // away, so it is on the back)
+        return { gap: true, front: `<span class="dk-text" lang="zh-CN">${esc(it.sentence).replace('＿', '<span class="dk-blank"></span>')}</span><span class="dk-hint">${esc(it.tr[LI[lang]])}</span>`,
+          back: `${it.label ? `<span class="dk-sub">${esc(it.label)}</span>` : ''}${sent}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(it.tr[LI[lang]])}</span><span class="dk-extra">${esc(it.note[LI[lang]])}</span>`,
           say: full(it) };
       }
       return { front: `${zh(it.zh, 'dk-big')}${tradHtml(it)}`,
