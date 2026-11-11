@@ -229,7 +229,6 @@
     return `${sets}<div class="deck-meta"><span class="deck-segs" aria-hidden="true">${segs}</span><span>${escH(n > 1 ? L.set(s.g + 1, n) : L.left(s.queue.length))}${n > 1 ? ' · ' + escH(L.left(s.queue.length)) : ''}</span></div>
       <div class="deck-stage"><div class="deck-card ${s.flipped ? 'flipped' : ''} ${calm() ? '' : s.enter}" data-deck="flip">
         <div class="deck-inner"><div class="deck-face front">${f.gap ? `<span class="dk-sub">${escH(L.blank)}</span>` : ''}${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
-        <span class="deck-tag know" aria-hidden="true">${escH(L.know)}</span><span class="deck-tag again" aria-hidden="true">${escH(L.again)}</span>
         ${D.mastered.has(D.key(it)) ? `<span class="deck-tick" role="img" aria-label="${escH(Lof().mastered)}">✓</span>` : ''}
         ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
       </div></div>
@@ -313,8 +312,8 @@
     if (!b || !D || e.target.closest('[data-say]')) return;
     act(b.dataset.deck, b);
   }, true);
-  // Push the card towards a button: left = got it (its button is on the left), right = again. While it moves, the card
-  // shows which one it will be, so no direction has to be remembered
+  // Push the card towards a button: left = got it (its button is on the left), right = again. While it moves, only its
+  // edge turns green or red (a label on the card flashed by too fast)
   let drag = null;
   document.addEventListener('pointerdown', e => {
     const c = e.target.closest && e.target.closest('#deck .deck-card');
@@ -330,7 +329,6 @@
     drag.c.style.transition = 'none';
     drag.c.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
     drag.c.dataset.lean = dx < -40 ? 'know' : dx > 40 ? 'again' : '';
-    drag.c.style.setProperty('--lean', Math.min(1, Math.abs(dx) / Math.max(1, Math.min(110, drag.c.offsetWidth * 0.28))).toFixed(2));
   });
   const endDrag = () => {
     if (!drag) return;
