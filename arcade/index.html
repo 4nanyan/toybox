@@ -628,6 +628,34 @@
     .rnote.holdn.holding { box-shadow: inset 0 0 0 2px #fff, 0 0 26px rgba(var(--neon-rgb), 1); background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(var(--neon-rgb), 0.7)); }
     .game.fever .rnote.tapn, .game.fever .rnote.holdn::after { background: linear-gradient(180deg, #fff, var(--gold) 50%); box-shadow: 0 0 14px rgba(255, 210, 63, 0.8); }
     .lane.pad.held { box-shadow: inset 0 0 0 2px var(--neon), 0 0 18px rgba(var(--neon-rgb), 0.55); }
+    /* Flick notes: a hot bar with an up chevron (press, then swipe up); slide notes: a ribbon that moves across lanes */
+    .rnote.flickn { overflow: visible; background: linear-gradient(180deg, #fff, var(--hot) 50%); box-shadow: 0 0 16px var(--hot), inset 0 -3px 0 rgba(0, 0, 0, 0.25); }
+    .rnote.flickn svg { position: absolute; left: 50%; bottom: 16px; width: 34px; height: 22px; margin-left: -17px; overflow: visible; }
+    .rnote.flickn path { fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 4px var(--hot)); }
+    .game.fever .rnote.flickn { background: linear-gradient(180deg, #fff, var(--hot) 50%); box-shadow: 0 0 16px var(--hot); }
+    .rnote.flickn.hit { animation: flickOut 0.24s ease-out forwards; }
+    @keyframes flickOut { to { transform: translate(-50%, calc(var(--y) - 70px)) scale(0.7, 1.5); opacity: 0; filter: brightness(1.6); } }
+    /* The whoosh: a streak shooting up the lane from the line */
+    .fstreak { position: absolute; z-index: 2; width: 10px; height: 150px; margin: -150px 0 0 -5px; border-radius: 6px; pointer-events: none;
+      background: linear-gradient(0deg, #fff, var(--hot) 35%, transparent); transform-origin: 50% 100%; animation: fstreak 0.34s cubic-bezier(.1,.8,.3,1) forwards; }
+    @keyframes fstreak { from { transform: scaleY(0.2); opacity: 1; } to { transform: translateY(-60px) scaleY(1.1); opacity: 0; } }
+    .rnote.sliden { left: 0; width: 100%; padding: 0; overflow: visible; border-radius: 0; background: none; box-shadow: none; }
+    .rnote.sliden svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .sliden .s-glow { fill: none; stroke: var(--hot); stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+    .sliden .s-body { fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: 0.6; }
+    .sliden .s-core { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; }
+    .sliden .s-head { fill: #fff; stroke: var(--hot); stroke-width: 3; filter: drop-shadow(0 0 6px var(--hot)); }
+    .sliden .s-puck { fill: #fff; opacity: 0; }
+    .sliden.holding .s-glow { opacity: 0.45; }
+    .sliden.holding .s-body { opacity: 0.95; }
+    .sliden.holding .s-puck { opacity: 1; filter: drop-shadow(0 0 10px var(--hot)); }
+    .sliden.lost .s-glow { opacity: 0; } .sliden.lost .s-body { opacity: 0.45; } .sliden.lost .s-puck { opacity: 0.5; }
+    .rnote.sliden.hit { animation: slideOut 0.3s ease-out forwards; }
+    .rnote.sliden.missed { animation: slideMiss 0.45s ease-in forwards; }
+    @keyframes slideOut { 40% { filter: brightness(1.7); } to { opacity: 0; filter: brightness(1.7); } }
+    @keyframes slideMiss { to { opacity: 0; filter: grayscale(1); } }
+    .calm .fstreak { display: none; }
+    @media (prefers-reduced-motion: reduce) { .fstreak { display: none; } .rnote.flickn.hit { animation: noteHit 0.22s ease-in forwards; } }
 
     /* ---------- Calmer light (WCAG 2.3.1: no more than three flashes a second) ---------- */
     @keyframes railBeat { 0% { border-color: rgba(255, 255, 255, 0.45); box-shadow: inset 16px 0 20px -14px rgba(var(--neon-rgb), 0.85), inset -16px 0 20px -14px rgba(var(--neon-rgb), 0.85); } }
@@ -674,8 +702,15 @@
     .ri-pads b.on { background: var(--cyan); }
     @keyframes riFall { from { transform: translateY(-30px); opacity: 0.4; } to { transform: translateY(10px); } }
     .ri-go { min-height: 52px; border-radius: 14px; font-size: 18px; font-weight: 900; color: var(--on-neon); background: linear-gradient(90deg, var(--neon), var(--hot)); }
-    .calm .ri-tap, .calm .ri-bar { animation: none; }
-    @media (prefers-reduced-motion: reduce) { .ri-tap, .ri-bar { animation: none; } }
+    .ri-flick { left: 24px; width: 28px; height: 10px; bottom: 26px; border-radius: 4px; background: linear-gradient(180deg, #fff, var(--hot)); box-shadow: 0 0 10px var(--hot); animation: riFlick 1.4s ease-in infinite; }
+    .ri-flick::before { content: ''; position: absolute; left: 8px; top: -10px; width: 9px; height: 9px; border: solid #fff; border-width: 3px 0 0 3px; transform: rotate(45deg); }
+    .ri-pic svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ri-slide path { fill: none; stroke: var(--hot); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; }
+    .ri-slide circle { fill: #fff; animation: riSlide 1.6s ease-in-out infinite alternate; }
+    @keyframes riFlick { 0% { transform: translateY(-26px); opacity: 0.4; } 60% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(-34px); opacity: 0; } }
+    @keyframes riSlide { 0%, 25% { transform: translate(0, 0); } 75%, 100% { transform: translate(24px, 0); } }
+    .calm .ri-tap, .calm .ri-bar, .calm .ri-flick, .calm .ri-slide circle { animation: none; }
+    @media (prefers-reduced-motion: reduce) { .ri-tap, .ri-bar, .ri-flick, .ri-slide circle { animation: none; } }
 
     /* Question bar: the question on top, the four answers below it, one over each lane */
     .rnote.qbar { height: 40px; padding: 0; width: calc(100% - 24px); display: grid; place-items: center; }
@@ -789,7 +824,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.22"></script>
+  <script src="i18n.js?v=2026-11-11.23"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
@@ -1124,6 +1159,16 @@
         o.frequency.setValueAtTime(520, t); o.frequency.exponentialRampToValueAtTime(110, t + 0.28);
         this.env(o, t, 0.18, 0.3); o.start(t); o.stop(t + 0.32);
       },
+      // A flick: an airy whoosh swept upward with a rising chirp on top (softer in calm mode)
+      whoosh() {
+        if (!this.ok()) return;
+        const t = this.ctx.currentTime, k = prefs.calm ? 0.5 : 1;
+        const f = this.noise(t, 0.2, 0.32 * k, 'bandpass', 700);
+        f.frequency.exponentialRampToValueAtTime(5500, t + 0.18); f.Q.value = 1.6;
+        const o = this.ctx.createOscillator(); o.type = 'triangle';
+        o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
+        this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
+      },
       // A short "click" for each step of the wheel (drrrr when dragged)
       tick(high) {
         if (!this.ok()) return;
@@ -1351,7 +1396,9 @@
     window.toyboxArcadeAudio = () => (Audio.ctx ? Audio.ctx.state : 'none');
     // For tests: the beat clock and the lane of the right answer of the card falling now (read-only)
     window.toyboxArcadeBeat = () => (G && G.note && !G.note.done ? { start: G.start, beatMs: G.beatMs, born: G.note.born, fallMs: G.fallMs, lane: G.note.q.opts.indexOf(G.note.q.right) } : null);
-    window.toyboxArcadeChart = () => (G && G.rush ? G.rnotes.filter(n => !n.done).map(n => ({ kind: n.kind, lane: n.kind === 'qbar' ? n.q.opts.indexOf(n.q.right) : n.lane, arrive: n.arrive, tail: n.tail || 0, holding: !!n.holding })) : null);
+    window.toyboxArcadeChart = () => (G && G.rush ? G.rnotes.filter(n => !n.done).map(n => ({ kind: n.kind, lane: n.kind === 'qbar' ? n.q.opts.indexOf(n.q.right) : n.lane, arrive: n.arrive, tail: n.tail || 0, holding: !!n.holding,
+      flick: !!n.flick, path: n.path || null, tr: n.tr || 0 })) : null);
+    window.toyboxArcadeStats = () => (G ? { counts: Object.assign({}, G.counts), score: G.score, combo: G.combo, holds: G.holds || 0, flicks: G.flicks || 0, over: G.over, start: G.start } : null);
     window.toyboxArcadeRush = () => { const n = G && G.rush && G.cur; return n ? { arrive: n.arrive, lane: n.q.opts.indexOf(n.q.right), wrong: { lane: (n.q.opts.indexOf(n.q.right) + 1) % 4, arrive: n.arrive } } : null; };
 
     // ---------- Loading track data ----------
@@ -1907,7 +1954,7 @@
       const fallMs = beatMs * RUSH_FALL[prefs.diff];
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: RUSH_WIN[prefs.diff], deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: true, rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {} };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: true, rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {}, ptrLane: {}, keyLane: {}, spaceAt: 0 };
       $('game').classList.toggle('rush', G.rush);
       // Lane rush: the question stays still in the box on top and its answers in the strip under the line (moving
       // text smears on phone screens); notes fall from under the box
@@ -1952,7 +1999,8 @@
     // The stage height is cached and refreshed on resize, so frames never read the layout after moving notes
     let stageH = 0;
     const TQ_BELOW = 150;
-    if (window.ResizeObserver) new ResizeObserver(es => { stageH = es[0].contentRect.height; }).observe($('stage'));
+    let stageW = 0;
+    if (window.ResizeObserver) new ResizeObserver(es => { stageH = es[0].contentRect.height; stageW = es[0].contentRect.width; }).observe($('stage'));
     // (in lane rush: 150px above the bottom, leaving room for the question box and the answers)
     const lineY = () => { const h = stageH || $('stage').clientHeight; return G && G.tq ? h - TQ_BELOW : h * 0.86; };
     function spawn(now, beatAt) {
@@ -2093,16 +2141,19 @@
     }
 
     // ---------- Lane rush ----------
-    const RUSH_INTRO = 'arcade-rush-intro-v1';
-    // The rules card: three drawn examples (a small note, a long note, a question bar over the answer pads)
+    // v2: shown again once to players who saw v1, for the flick and slide notes
+    const RUSH_INTRO = 'arcade-rush-intro-v2';
+    // The rules card: drawn examples (a small note, a long note, a flick, a slide, a question bar over the answer pads)
     function rushIntro() {
       return new Promise(done => {
-        const [title, r1, r2, r3, go] = T.rushIntro;
+        const [title, r1, r2, r3, go, r4, r5] = T.rushIntro;
         const box = document.createElement('div');
         box.className = 'rintro'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', title);
         box.innerHTML = `<div class="ri-card"><h2>${esc(title)}</h2>
           <div class="ri-row"><span class="ri-pic"><i class="ri-tap"></i><i class="ri-line"></i></span><p>${esc(r1)}</p></div>
           <div class="ri-row"><span class="ri-pic"><i class="ri-hold"></i><i class="ri-line"></i></span><p>${esc(r2)}</p></div>
+          ${r4 ? `<div class="ri-row"><span class="ri-pic"><i class="ri-flick"></i><i class="ri-line"></i></span><p>${esc(r4)}</p></div>` : ''}
+          ${r5 ? `<div class="ri-row"><span class="ri-pic"><svg class="ri-slide" viewBox="0 0 76 64" aria-hidden="true"><path d="M26 46V32L50 18V2"/><circle cx="26" cy="46" r="5"/></svg><i class="ri-line"></i></span><p>${esc(r5)}</p></div>` : ''}
           <div class="ri-row"><span class="ri-pic"><i class="ri-bar"></i><i class="ri-line"></i><i class="ri-pads"><b></b><b class="on"></b><b></b><b></b></i></span><p>${esc(r3)}</p></div>
           <button type="button" class="ri-go">${esc(go)}</button></div>`;
         $('stage').appendChild(box);
@@ -2119,6 +2170,104 @@
     // Moving things land on whole device pixels: fractional positions make edges and text shimmer as they move
     const snap = v => { const d = window.devicePixelRatio || 1; return Math.round(v * d) / d; };
     const rushSpeed = () => Math.max(0.01, (lineY() - (G.top0 || 0) - ANS_H) / G.fallMs);
+    // ---------- Flick and slide notes ----------
+    // A flick is a tap note pressed and then swiped up (FLICK_PX or more, before its GOOD window closes; judged on
+    // the press time). On a keyboard: the lane key, then Space before the window closes (or Space up to
+    // FLICK_KEY_EARLY before the key; holding Space down does not count, so the keyboard needs an extra press as
+    // the finger needs an extra move). A plain tap on a flick is a MISS
+    const FLICK_PX = 30, FLICK_KEY_EARLY = 100;
+    // A slide is a long note whose path moves to the next lane (or two steps) while it falls. It is followed while a
+    // finger (by its column, wherever it is up or down) or a held key is on the lane the path is in at that moment;
+    // during a lane change both lanes count, and SLIDE_GRACE more on either side. Off the path longer than that, or
+    // let go before the end (beyond the GREAT window), it breaks like a hold
+    const SLIDE_GRACE = 120;
+    let slideIds = 0;
+    // Path times are kept relative to the head (r = ms after the note reaches the line), so pauses need no update.
+    // Lane changes are centred on equal segments of the note and take n.tr ms
+    function slideX(n, r) {
+      const p = n.path, seg = (n.tail - n.arrive) / p.length;
+      for (let i = 1; i < p.length; i++) {
+        const a = seg * i - n.tr / 2;
+        if (r < a) return p[i - 1];
+        if (r <= a + n.tr) return p[i - 1] + (p[i] - p[i - 1]) * (r - a) / n.tr;
+      }
+      return p[p.length - 1];
+    }
+    function slideOk(n, r, lane) {
+      const p = n.path, seg = (n.tail - n.arrive) / p.length;
+      for (let i = 1; i < p.length; i++) {
+        const a = seg * i - n.tr / 2;
+        if (r < a) return lane === p[i - 1];
+        if (r <= a + n.tr) return lane === p[i - 1] || lane === p[i];
+      }
+      return lane === p[p.length - 1];
+    }
+    // Lanes pressed right now: held lane keys, and each finger or mouse button by the column it is over
+    function pressedLanes() {
+      const on = [false, false, false, false];
+      Object.values(G.keyLane).forEach(l => { on[l] = true; });
+      Object.values(G.ptrLane).forEach(l => { on[l] = true; });
+      return on;
+    }
+    // A followed slide each frame: true once it ended (completed or broken)
+    function slideFollow(n, now) {
+      const on = pressedLanes(), r = now - n.arrive - (prefs.offset || 0);
+      const lane = [0, 1, 2, 3].find(l => on[l] && slideOk(n, r, l));
+      if (now >= n.tail) { n.done = true; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, Math.round(slideX(n, n.tail - n.arrive)), true); return true; }
+      if (lane !== undefined) {
+        n.offSince = 0;
+        if (n.el.classList.contains('lost')) n.el.classList.remove('lost');
+        // Catching the next lane: a small tick and spark, so every step of the path has weight
+        if (n.onLane != null && lane !== n.onLane) { Audio.tick(true); burst('GREAT', lane, true); }
+        n.onLane = lane;
+        return false;
+      }
+      // Off the path (or let go) near the end counts as held to the end, as for holds
+      if (now >= n.tail - G.win[1]) { n.done = true; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.onLane, true); return true; }
+      if (!n.offSince) { n.offSince = now; n.el.classList.add('lost'); }
+      if (now - n.offSince > SLIDE_GRACE) { n.done = true; n.el.classList.remove('holding', 'lost'); fillerJudge('MISS', n, n.onLane, true); return true; }
+      return false;
+    }
+    // Draws a slide from r0 (ms after its head reached the line) to its end, in an element h px tall
+    function drawSlide(n, r0, h, sp) {
+      const W = stageW || $('stage').clientWidth, lw = (W - 24) / 4, x = r => 12 + lw * (0.5 + slideX(n, r));
+      const len = n.tail - n.arrive, seg = len / n.path.length, y = r => h - TAP_H / 2 - (r - r0) * sp;
+      const rs = [r0];
+      for (let i = 1; i < n.path.length; i++) [seg * i - n.tr / 2, seg * i + n.tr / 2].forEach(r => { if (r > r0 && r < len) rs.push(r); });
+      rs.push(len);
+      const d = rs.map((r, i) => `${i ? 'L' : 'M'}${x(r).toFixed(1)} ${y(r).toFixed(1)}`).join('');
+      const P = n.parts, bw = Math.max(14, lw * 0.5);
+      if (P.d !== d) { P.d = d; P.glow.setAttribute('d', d); P.body.setAttribute('d', d); P.core.setAttribute('d', d); }
+      if (P.bw !== bw) { P.bw = bw; P.body.setAttribute('stroke-width', bw.toFixed(1)); P.glow.setAttribute('stroke-width', (bw + 18).toFixed(1)); }
+      const hx = x(r0), hy = h - TAP_H / 2;
+      if (n.holding) {
+        if (!P.held) { P.held = true; P.head.setAttribute('width', '0'); }
+        P.puck.setAttribute('cx', hx.toFixed(1)); P.puck.setAttribute('cy', hy.toFixed(1));
+      } else {
+        const nw = lw - 10;
+        P.head.setAttribute('x', (hx - nw / 2).toFixed(1)); P.head.setAttribute('y', (h - TAP_H).toFixed(1)); P.head.setAttribute('width', nw.toFixed(1));
+      }
+      const hs = `${h.toFixed(1)}px`;
+      if (n.el.style.height !== hs) n.el.style.height = hs;
+    }
+    // A flick that swiped (or met Space) in time: graded on its press, with a whoosh and a streak up its lane
+    function flickHit(n) {
+      if (n.done) return;
+      n.done = true;
+      (G.offs = G.offs || []).push(n.fp.off + (prefs.offset || 0));
+      G.flicks = (G.flicks || 0) + 1;
+      Audio.whoosh();
+      if (!prefs.calm) {
+        const s = document.createElement('div');
+        s.className = 'fstreak'; s.style.left = laneX(n.lane); s.style.top = `${lineY()}px`;
+        $('stage').appendChild(s); setTimeout(() => s.remove(), 360);
+      }
+      fillerJudge(n.fp.grade, n, n.lane);
+    }
+    // A flick pressed but not swiped: MISS when the finger lifts
+    function flickLift(id) {
+      G.rnotes.forEach(n => { if (n.fp && n.fp.id === id && !n.done) { n.done = true; fillerJudge('MISS', n, n.lane); } });
+    }
     // A question bar is born on a beat; the next one starts falling as this one lands
     function rushQueue(born) {
       const q = G.next();
@@ -2177,8 +2326,19 @@
             // A timing marker only: the question and its answers stay still on screen (moving text smears)
             n.el.innerHTML = `<span class="qb-mark" aria-hidden="true">${q.gold ? '★' : '?'}</span>`;
             $('rnotes').appendChild(n.el);
+          } else if (n.path) {
+            // A slide: one SVG across the whole highway, redrawn each frame from the path (a glow, the ribbon, a white
+            // core, the head and the puck that rides the line while followed)
+            const gid = `sg${++slideIds}`;
+            n.el.className = 'rnote sliden';
+            n.el.innerHTML = `<svg aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient></defs>`
+              + `<path class="s-glow"/><path class="s-body" stroke="url(#${gid})"/><path class="s-core"/><rect class="s-head" rx="9" height="${TAP_H}"/><circle class="s-puck" r="${TAP_H / 2}"/></svg>`;
+            const q = sel => n.el.querySelector(sel);
+            n.parts = { glow: q('.s-glow'), body: q('.s-body'), core: q('.s-core'), head: q('.s-head'), puck: q('.s-puck') };
+            $('rnotes').appendChild(n.el);
           } else {
-            n.el.className = `rnote ${n.kind === 'hold' ? 'holdn' : 'tapn'}`;
+            n.el.className = `rnote ${n.kind === 'hold' ? 'holdn' : n.flick ? 'tapn flickn' : 'tapn'}`;
+            if (n.flick) n.el.innerHTML = '<svg viewBox="0 0 34 22" aria-hidden="true"><path d="M5 18L17 6L29 18"/></svg>';
             n.el.style.left = laneX(n.lane);
             $('rnotes').appendChild(n.el);
           }
@@ -2187,6 +2347,19 @@
       G.rnotes.forEach(n => {
         if (n.done || !n.el) return;
         let bottom = ly - (n.arrive - now) * sp, h = n.kind === 'qbar' ? ANS_H : TAP_H;
+        if (n.path) {
+          if (n.holding && slideFollow(n, now)) return;
+          if (n.done) return;
+          const r0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0;
+          h = TAP_H + (n.tail - n.arrive - r0) * sp;
+          if (n.holding) bottom = ly + TAP_H / 2;
+          drawSlide(n, r0, h, sp);
+          const y = snap(bottom - h);
+          n.y = y;
+          n.el.style.transform = `translate3d(0, ${y}px, 0)`;
+          if (!n.holding && now > n.arrive + late) { n.done = true; fillerJudge('MISS', n, null); }
+          return;
+        }
         if (n.kind === 'hold') {
           h = TAP_H + (n.tail - n.arrive) * sp;
           // While held, the head stays on the line and the body shrinks into it
@@ -2208,9 +2381,12 @@
     }
     // ---------- The rhythm chart around the questions ----------
     // Plain tap notes on the beat and off it, hold notes and two-lane chords, more of them on harder levels. Densities
-    // are tuned by feel (no standard exists); EASY keeps to a few taps
-    const FILL = { EASY: { on: 0.25, off: 0, hold: 0, chord: 0 }, NORMAL: { on: 0.4, off: 0.1, hold: 0.08, chord: 0 },
-      HARD: { on: 0.5, off: 0.25, hold: 0.12, chord: 0.1 }, EXTREME: { on: 0.6, off: 0.4, hold: 0.15, chord: 0.2 } };
+    // are tuned by feel (no standard exists); EASY keeps to a few taps. flick: share of single taps that are flicks;
+    // slide: chance that a note starts a slide (when one fits); slide2: share of slides that take two steps
+    const FILL = { EASY: { on: 0.25, off: 0, hold: 0, chord: 0, flick: 0, slide: 0, slide2: 0 },
+      NORMAL: { on: 0.4, off: 0.1, hold: 0.08, chord: 0, flick: 0.14, slide: 0, slide2: 0 },
+      HARD: { on: 0.5, off: 0.25, hold: 0.12, chord: 0.1, flick: 0.14, slide: 0.08, slide2: 0 },
+      EXTREME: { on: 0.6, off: 0.4, hold: 0.15, chord: 0.2, flick: 0.18, slide: 0.3, slide2: 0.4 } };
     const laneBusy = (lane, t0, t1) => G.rnotes.some(n => !n.done && n.lane === lane && n.arrive < t1 && (n.tail || n.arrive) > t0);
     // No chart note near the moment a question bar lands (a bar already falling, or the next one, planned)
     const nearQuestion = (t0, t1) => { const pad = G.beatMs * 0.6, at = [...G.rnotes.filter(n => n.kind === 'qbar' && !n.done).map(n => n.arrive), G.nextBorn ? G.nextBorn + G.fallMs : -1e9];
@@ -2218,6 +2394,10 @@
     // Long notes held at some moment in [t0, t1], and taps landing in it
     const holdsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'hold' && n.arrive < t1 && n.tail > t0).length;
     const tapsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'tap' && n.arrive >= t0 && n.arrive <= t1).length;
+    // Any chart note at all in [t0, t1]; slides falling over it; flicks landing in it
+    const notesOver = (t0, t1) => G.rnotes.some(n => !n.done && n.kind !== 'qbar' && n.arrive <= t1 && (n.tail || n.arrive) >= t0);
+    const slidesOver = (t0, t1) => G.rnotes.some(n => !n.done && n.path && n.arrive < t1 && n.tail > t0);
+    const flicksOver = (t0, t1) => G.rnotes.some(n => !n.done && n.flick && n.arrive >= t0 && n.arrive <= t1);
     function chartFill(now) {
       if (G.deckOut) return;
       const half = G.beatMs / 2, pad = G.beatMs * 0.4, F = FILL[G.diff];
@@ -2226,20 +2406,37 @@
         const t = G.chartT, onBeat = Math.round((t - G.start) / half) % 2 === 0;
         G.chartT += half;
         if (Math.random() >= (onBeat ? F.on : F.off) || nearQuestion(t, t)) continue;
+        // A slide takes one thumb across lanes: nothing else falls while it does
+        if (slidesOver(t - pad, t + pad)) continue;
         const free = shuffle([0, 1, 2, 3]).filter(l => !laneBusy(l, t - pad, t + pad));
         if (!free.length) continue;
         // Playable with two thumbs: never more than two notes to press at once. While a long note is held only
         // single taps come (no chord, no second long note); a long note starts only when no other is held
         const holding = holdsOver(t - pad, t + pad);
         if (holding >= 2) continue;
+        if (!holding && Math.random() < F.slide) {
+          // A slide: one step over 2 beats or, on EXTREME, sometimes two steps the same way over 2 beats (a sweep
+          // across three lanes); only with no other note anywhere from just before it to just after it. If it does
+          // not fit here, a plain note is tried instead
+          const two = Math.random() < F.slide2, len = G.beatMs * 2, l0 = free[0];
+          const dirs = [-1, 1].filter(d => l0 + d * (two ? 2 : 1) >= 0 && l0 + d * (two ? 2 : 1) <= 3), d = dirs[Math.floor(Math.random() * dirs.length)];
+          if (d !== undefined && !notesOver(t - pad, t + len + pad) && !nearQuestion(t, t + len)) {
+            const path = two ? [l0, l0 + d, l0 + 2 * d] : [l0, l0 + d];
+            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: G.beatMs / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, el: null, done: false });
+            continue;
+          }
+        }
         const hold = !holding && Math.random() < F.hold;
         const len = hold ? G.beatMs * (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1) : 0;
         if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len) || holdsOver(t - pad, t + len + pad) || tapsOver(t + G.beatMs * 0.25, t + len + pad) > 0)) continue;
-        G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, el: null, done: false });
-        if (!hold && !holding && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, el: null, done: false });
+        // A flick: a single note (no chord, no long note held meanwhile), its lane free for a beat either side so the
+        // finger is back down in time, and never two flicks within a beat
+        const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - G.beatMs, t + G.beatMs) && !flicksOver(t - G.beatMs, t + G.beatMs) && !tapsOver(t - 1, t + 1);
+        G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, el: null, done: false });
+        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, el: null, done: false });
       }
     }
-    function rushTap(lane, at) {
+    function rushTap(lane, at, ptrId, ptrY) {
       // The player's offset moves the judgement (positive: taps tend to land late)
       const t = (at || performance.now()) - (prefs.offset || 0), late = G.win[2];
       const gradeOf = off => (Math.abs(off) <= G.win[0] ? 'PERFECT' : Math.abs(off) <= G.win[1] ? 'GREAT' : 'GOOD');
@@ -2253,10 +2450,18 @@
         return;
       }
       let best = null;
-      G.rnotes.forEach(n => { if (!n.done && !n.holding && n.el && n.kind !== 'qbar' && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
+      G.rnotes.forEach(n => { if (!n.done && !n.holding && !n.fp && n.el && n.kind !== 'qbar' && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
       if (!best) return; // nothing near the line in this lane: the tap does nothing
       const off = t - best.arrive, grade = gradeOf(off);
+      // A flick waits for its swipe (or Space), graded now on the press
+      if (best.flick) {
+        best.fp = { id: ptrId == null ? 'key' : ptrId, y0: ptrY, off, grade };
+        if (ptrId == null && G.spaceAt && (at || performance.now()) - G.spaceAt <= FLICK_KEY_EARLY) flickHit(best);
+        return;
+      }
       (G.offs = G.offs || []).push(off + (prefs.offset || 0));
+      // A slide is followed by whatever is pressed on its path from now on (see slideFollow)
+      if (best.path) { best.holding = true; best.onLane = lane; best.el.classList.add('holding'); fillerJudge(grade, best, lane); return; }
       if (best.kind === 'hold') { best.holding = true; best.holdLane = lane; G.held[lane] = best; best.el.classList.add('holding'); fillerJudge(grade, best, lane); return; }
       best.done = true;
       fillerJudge(grade, best, lane);
@@ -2716,9 +2921,10 @@
       Audio.init();
       if (b && G && !G.over && G.rush && G.start && !G.pausedAt) {
         e.preventDefault(); b.classList.add('down', 'held'); setTimeout(() => b.classList.remove('down'), 110);
-        G.ptr[e.pointerId] = Number(b.dataset.lane);
+        G.ptr[e.pointerId] = Number(b.dataset.lane); G.ptrLane[e.pointerId] = Number(b.dataset.lane);
+        G.lanesRect = $('lanes').getBoundingClientRect();
         try { b.releasePointerCapture(e.pointerId); } catch (err) {}
-        rushTap(Number(b.dataset.lane), e.timeStamp); return;
+        rushTap(Number(b.dataset.lane), e.timeStamp, e.pointerId, e.clientY); return;
       }
       if (b && G && !G.over && G.note && !G.note.done) { e.preventDefault(); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 110); judge(Number(b.dataset.lane), e.timeStamp); }
     });
@@ -2727,12 +2933,30 @@
       const pad = document.querySelector(`[data-lane="${lane}"]`); if (pad) pad.classList.remove('held');
       if (G && !G.over && G.rush) rushRelease(lane, at);
     };
+    // A finger or mouse button moving while down: a flick swipes up from its press; a slide follows the column it is over
+    const flickUp = e => G.rnotes.forEach(n => { if (n.fp && n.fp.id === e.pointerId && !n.done && n.fp.y0 - e.clientY >= FLICK_PX) flickHit(n); });
+    document.addEventListener('pointermove', e => {
+      if (!G || !G.rush || G.over || !G.ptrLane || G.ptrLane[e.pointerId] == null) return;
+      flickUp(e);
+      const r = G.lanesRect; if (!r || !r.width) return;
+      const lane = Math.max(0, Math.min(3, Math.floor((e.clientX - r.left) / (r.width / 4)))), old = G.ptrLane[e.pointerId];
+      if (lane === old) return;
+      G.ptrLane[e.pointerId] = lane;
+      // The pads light under a finger that follows a slide
+      if (G.rnotes.some(n => n.path && n.holding && !n.done)) {
+        const pads = document.querySelectorAll('.lane.pad');
+        if (pads[old] && old !== G.ptr[e.pointerId]) pads[old].classList.remove('held');
+        if (pads[lane]) pads[lane].classList.add('held');
+      }
+    });
     ['pointerup', 'pointercancel'].forEach(type => document.addEventListener(type, e => {
       if (!G || !G.ptr || G.ptr[e.pointerId] == null) return;
-      const lane = G.ptr[e.pointerId]; delete G.ptr[e.pointerId];
+      const lane = G.ptr[e.pointerId], over = G.ptrLane[e.pointerId]; delete G.ptr[e.pointerId]; delete G.ptrLane[e.pointerId];
+      if (G.rush && !G.over) { if (type === 'pointerup') flickUp(e); flickLift(e.pointerId); }
+      if (over != null && over !== lane) { const p = document.querySelector(`[data-lane="${over}"]`); if (p) p.classList.remove('held'); }
       liftLane(lane, e.timeStamp);
     }));
-    document.addEventListener('keyup', e => { const lane = LANE_CODES[e.code]; if (lane !== undefined && !$('game').hidden) liftLane(lane, e.timeStamp); });
+    document.addEventListener('keyup', e => { const lane = LANE_CODES[e.code]; if (G && G.keyLane) delete G.keyLane[e.code]; if (lane !== undefined && !$('game').hidden) liftLane(lane, e.timeStamp); });
     document.addEventListener('keydown', e => {
       if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest('select'))) return;
       if ($('sheet').open) return; // the settings sheet has its own keys (Tab, Esc)
@@ -2742,8 +2966,16 @@
       if (!$('game').hidden) {
         const lane = LANE_CODES[e.code];
         if (lane !== undefined || e.code === 'Space') e.preventDefault(); // no page scrolling from arrows or Space
+        // Space: the flick key (after the lane key, or just before it)
+        if (e.code === 'Space' && G && G.rush && G.start && !G.over && !e.repeat) {
+          G.spaceAt = e.timeStamp;
+          const n = G.rnotes.filter(x => x.fp && x.fp.id === 'key' && !x.done).sort((x, y) => x.arrive - y.arrive)[0];
+          if (n) flickHit(n);
+          return;
+        }
         if (lane !== undefined && G && G.rush && G.start && !G.pausedAt) {
           if (e.repeat) return;
+          G.keyLane[e.code] = lane;
           const b = document.querySelector(`[data-lane="${lane}"]`);
           if (b) { b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 90); }
           rushTap(lane, e.timeStamp);
@@ -2831,6 +3063,8 @@
         Music.stop();
         G.pausedAt = performance.now();
         cancelAnimationFrame(G.raf);
+        // Keys let go while the page was away send no keyup: a slide must not stay followed by them
+        G.keyLane = {};
       }
       if (G && G.pausedAt) { $('paused').textContent = text; $('paused').hidden = false; }
     }

@@ -406,6 +406,26 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     for a beat, and dropped about 1 frame in 10 with the CPU slowed 4x; now 5-7 in 15 s), the stage height is
     cached, and notes are created before any are moved in a frame. Bot runs on HSK 2 stage 1: NORMAL 99 taps, 9 holds,
     55 questions; EXTREME 142 taps, 14 holds, 25 chords, 55 questions; no misses.
+  - 2026-11-11: flick and slide notes in the lane rush chart (never in question bars, which stay as they are).
+    Flick: a tap note with an up chevron (hot colour). Touch or mouse: press its lane and move up 30 px or more
+    before its GOOD window closes (graded on the press time); keyboard: the lane key, then Space before the window
+    closes (or Space up to 100 ms before the key; holding Space down does not count). A plain tap on a flick is a
+    MISS. A burst, a whoosh (Web Audio, softer in calm mode) and a streak up the lane (not in calm mode or with
+    reduced motion). Slide: a long note drawn as a ribbon (one SVG per note) whose path moves to the next lane
+    over 2 beats, or on EXTREME sometimes two steps the same way over 2 beats. Press the head as for a hold, then
+    keep a finger (by the column it is over, anywhere up or down) or a held key on the lane the path is in: during a
+    lane change both lanes count, plus 120 ms grace on either side; off the path longer, or let go before the end
+    (beyond the GREAT window), it breaks (MISS) as holds do. It glows with a puck on the line while followed, dims in
+    the grace, and ticks and sparks on each caught lane; it counts for the hold mission. Per difficulty (tuned by
+    feel): EASY none; NORMAL 14% of single taps are flicks, no slides; HARD flicks 14%, slides 8% of notes when one
+    fits; EXTREME flicks 18%, slides 30% (40% of them two steps). Fairness: a flick is never in a chord, never while
+    a long note is held, its lane is free a beat either side and no two flicks come within a beat; nothing else
+    falls during a slide (from 0.4 beat before to 0.4 beat after), and neither comes near a question landing.
+    Keyboard and touch need a comparable extra action and share the same timing windows. The rules card (now
+    `arcade-rush-intro-v2`, so players who saw v1 see it once more) and the how-to-play text explain both. Bot runs
+    on HSK 1 60 s (iPhone 13 emulation, CDP touch): EASY 0 / 0 flicks / slides, NORMAL 4 / 0, HARD 4-7 / 1-6,
+    EXTREME 8-15 / 2-5; no misses when played right (touch, keyboard); plain taps on flicks and unfollowed slides
+    are MISS; frame time unchanged (16.9 ms average with the CPU slowed 4x, before and after).
   - Gold cards (about 1 in 12, x2) and a FINAL stretch (last 10 s or last 5 cards, x1.5, red sky).
   - Hit bursts at the line, hotter combo numbers (25+, 100+), rails that pulse on the beat, Android vibration.
   - Level and daily missions: XP = score / 100 per run, +300 per mission; level L needs 500 x L more. Three
