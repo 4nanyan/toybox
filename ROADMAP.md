@@ -763,7 +763,9 @@ factor.
 - **UI languages:** English, 中文（简体）, 日本語, 한국어 now. French was taken out of every picker (its texts and
   columns stay, unused; a saved or browser French falls back to English). To add, in this order:
   1. **中文（繁體） (zh-Hant, Taiwan and Hong Kong):** generated from the zh-Hans texts at build time with OpenCC
-     (s2twp: Taiwan characters and phrases; Apache-2.0, to be listed in LICENSE), then read through; detection maps
+     (s2tw: Taiwan standard characters, words left as they are, so it reads naturally in Hong Kong too; words strongly
+     tied to one region, e.g. 軟體/軟件, are avoided; Apache-2.0, to be listed in LICENSE), then read through; a separate
+     Hong Kong version (zh-Hant-HK, s2hk) only if Hong Kong users grow; detection maps
      zh-TW, zh-HK and zh-Hant to it (today they map to zh-Hans).
   2. **Deutsch (de):** the UI strings first, then the content translations level by level. New sentence levels
      write a `de` column in place of `fr` (`@cols <taught> en de zh-Hans ja ko`; the app reads columns by name).
