@@ -731,6 +731,22 @@ Next: A2.
 Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the toybox repo and
 continue the next unfinished step." Update the tables above when a step goes live.
 
+### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
+  - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
+    needs its proofread and go-live); the B1 and TOPIK 3 drafts (TOPIK 3 still lacks lessons for words.1-6).
+  - Chinese HSK 4, 5 and 6 grammar lessons, conversation lessons and reading are being written; check which of
+    `chinese/study/lessons/hsk{4,5,6}-{grammar,talk}.js` and `chinese/data/src/hsk{4,5,6}-reading.txt` exist and are
+    complete (every pattern / exchange covered), finish what is missing, proofread, then go live per level as
+    "To finish a Chinese level" says (a reading goal line in part-goals.txt for each).
+  - Tools: `chinese/tools/build_reading.py <N> --no-catalog` checks a reading draft without touching
+    shared/toybox.js; `sentences/tools/golive.py <level> <step id> <folder> <previous folder>` takes a sentences
+    level live (build with catalog, copy the previous level page, link the step), e.g.
+    `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
+  - After Chinese HSK 4-6: example sentences for HSK 2-6, then resume Spanish (B1 proofread and go live, B2-C2)
+    and Korean (TOPIK 3 word lessons, proofread, go live, TOPIK 4-6).
+
 ### Handoff (2026-11-11, UTC): Spanish, Korean and Chinese to the top level
 
 The owner asked to finish Spanish, Korean and Chinese to the end. Work was paused on purpose; nothing unfinished is on
