@@ -1374,7 +1374,7 @@
     script.src = `../${m[1]}/data.js?v=2026-11-05.5`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-11.1`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-11.2`;
       ls.onload = () => ready(() => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } });
       document.head.appendChild(ls);
     }
@@ -1395,7 +1395,7 @@
     let readingWait = null;
     if (kind === 'reading') {
       const rs = document.createElement('script');
-      rs.src = `../${m[1]}/reading.js?v=2026-11-11.1`;
+      rs.src = `../${m[1]}/reading.js?v=2026-11-11.2`;
       rs.onload = () => { if (readingWait) readingWait(); };
       rs.onerror = () => fail(T.loadFailed);
       document.head.appendChild(rs);
