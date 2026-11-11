@@ -630,7 +630,8 @@ small strip of the eight boxes); a tap opens the chart and how it works, and the
    before them are saved as skipped (`toybox-placed-v1`: `{ course: { skip: [stepIds], date } }`, only when the
    learner chooses "Skip these and start"); skipped steps count as done and say "Skipped", but nothing is added to
    `mastered`, so their items join the review only once practised. The course page link then shows the result and
-   "Retake"; the test page can clear it. Backups carry and merge it. Covers only the levels live so far.
+   "Retake"; the test page can clear it. Backups carry and merge it. Sounds as in practice (shared/cafe.js: right, wrong, a level
+   passed, the result), following that course's study-app sound setting. Covers only the levels live so far.
 
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.

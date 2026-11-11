@@ -99,6 +99,7 @@
 
   <script src="../shared/toybox.js?v=2026-11-11.3"></script>
   <script src="i18n.js?v=2026-11-11.1"></script>
+  <script src="../shared/cafe.js?v=2026-11-11.2"></script>
   <script>
   (() => {
     'use strict';
@@ -117,6 +118,18 @@
       set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
     };
     const today = () => new Date().toISOString().slice(0, 10);
+    // The study apps' sounds (shared/cafe.js marimba), and their sound setting: off there means off here too
+    const sfx = (freqs, gap, vol) => {
+      const pr = store.get(course && course.id === 'chinese' ? 'zh-study-prefs' : 'sentences-prefs');
+      if (pr && pr.sound === false) return;
+      if (window.ToyboxCafe) ToyboxCafe.marimba(freqs, gap, vol);
+    };
+    const Sound = {
+      correct: () => sfx([660, 880], 0.09, 0.245),
+      wrong: () => sfx([220], 0.07, 0.21),
+      level: () => sfx([660, 880, 1175], 0.09, 0.245),
+      complete: () => sfx([523, 659, 784, 1047], 0.12, 0.245)
+    };
 
     let lang = 'en', T = I.ui.en;
     let course = null, levels = [], before = [];
@@ -264,6 +277,7 @@
       const ok = choice === st.q.right;
       st.marks.push(ok ? 'ok' : 'no');
       if (ok) st.right++; else st.wrong++;
+      if (ok && st.right >= PASS) Sound.level(); else if (ok) Sound.correct(); else Sound.wrong();
       // The chosen answer turns green or red, the right one is shown; then the next word
       $('page').querySelectorAll('.opt').forEach(b => {
         const o = st.q.opts[Number(b.dataset.i)];
@@ -287,6 +301,7 @@
       } else result();
     }
     function result() {
+      if (!st.done && st.results.some(r => r.pass)) setTimeout(Sound.complete, 150);
       st.done = true;
       document.body.classList.remove('fit');
       const passed = st.results.filter(r => r.pass).map(r => r.step);
