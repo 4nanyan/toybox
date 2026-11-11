@@ -13,7 +13,7 @@ dictation, goals, spaced review):
 | Course | Live | Writing now |
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-3 (+ lessons, reading); typing for HSK 1-6 | HSK 4+ lessons and reading; example parts beyond HSK 1 |
-| Korean | Hangul + batchim; TOPIK 1; TOPIK 2 | TOPIK 3 |
+| Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2 | B1 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -21,7 +21,7 @@ dictation, goals, spaced review):
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
 live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 3-6,
-TOPIK 3-6, N4-N1), a placement check per course, and arcade word packs for the newer courses.
+TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the newer courses.
 
 ## What exists (live on GitHub Pages)
 
@@ -40,7 +40,7 @@ TOPIK 3-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
-| `korean/` | Course page | Hangul live; Batchim, TOPIK 1-6 "coming soon" |
+| `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-3 live; TOPIK 4-6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
@@ -715,12 +715,12 @@ correction of essays or free writing, handwriting. Courses only teach what can b
   lesson examples carry `lang` (3.1.2). Not yet checked: screen readers on real devices.
 - Typing: Chinese pinyin needs only a Latin keyboard; Spanish accepts missing accents as "almost"; Korean says a
   Korean keyboard is needed and does not grade an answer typed in Latin letters.
-- Content proofread once per course by a separate pass (Chinese 20 fixes, Korean 5, Spanish see git log); not
+- Content proofread once per course by a separate pass (Chinese 20 fixes, Korean 5 for TOPIK 1 and 16 for TOPIK 3, Spanish see git log); not
   yet reviewed by native speakers.
 
 ## Korean course (`korean/`)
 
-TOPIK 1 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
+TOPIK 1-3 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
 `@taught ko`; names, goals and lessons in en, fr, zh-Hans and ja). Polite 해요 style, 반말 only between friends and then
 consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores spacing.
 - Hangul: letters and syllables in Hangul Studio (`hangul/`), then `batchim.1` (50 words: the seven final sounds,
@@ -729,6 +729,17 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
   time, verbs and adjectives), grammar 2 x 40 (particles and the polite present; past, plans, wishes, linking),
   conversation 2 x 30, reading and listening (6 texts, 24 questions), lessons for grammar and conversation, a goal
   for every part.
+- TOPIK 2 (`korean/topik2/`, `sentences/src/ko-topik2*.txt`): words 6 parts, grammar 2 x 40, conversation 2 x 30,
+  reading (6 texts, 24 questions), lessons for every part, notes for every grammar and conversation row.
+- TOPIK 3 (`korean/topik3/`, `sentences/src/ko-topik3*.txt`, live 2026-11-11): words 6 x 50 (work and the economy;
+  society, news and the environment; culture, media and technology; health and lifestyle; emotions, personality and
+  relationships; useful verbs, adjectives and adverbs), none repeated from TOPIK 1-2; grammar 2 x 40 (the written
+  -는다 style, reported speech, guesses, -는 동안, -(으)ㄴ 지, -기로 하다, -게 되다, -아/어지다, -아/어하다; -(으)ㄹ 수밖에
+  없다, -는 바람에, 덕분에 / 탓에, -는데도, -더라도, -(으)ㄹ 정도로, -(으)ㄹ수록, -거나, -든지, -자마자, -는 대로,
+  -(으)ㄹ 뻔하다, passive and causative), conversation 2 x 30 (meetings, complaints, opinions, advice; excuses, news,
+  planning, polite refusals), reading (6 texts in the plain written style, 24 questions with main idea and inference),
+  lessons for every part (words 3-4 sections each), notes for every grammar and conversation row, a goal for every
+  part. Proofread once (16 fixes).
 
 ## Spanish course (`spanish/`)
 
@@ -754,6 +765,15 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-11 (UTC), TOPIK 3 live: lessons for words.1-6 written (3-4 sections each, with verb and particle tables);
+  a separate proofread pass over words, grammar, conversation, reading, notes and lessons (16 fixes: translations,
+  표준국어대사전 spacing 쓰레기봉투 and 전해, and grammar claims in notes on 낫다, -는 대로 vs -자마자, 읽히다, -(으)ㄴ데);
+  built with the catalog, `korean/topik3/` copied from topik2, step linked with a new description, sentences/ and
+  review/ data versions, shared/toybox.js and shared/hant.js `?v=` bumped, hant.js regenerated. Tested in Chromium
+  (390 x 844, en, zh-Hans, zh-Hant, ja): course and level pages, every part (lesson, cards, practice), review with
+  seeded TOPIK 3 items, the level test up to TOPIK 3. Next for Korean: TOPIK 4. The arcade still lists TOPIK 1-6 as
+  coming soon (no Korean TOPIK word packs yet).
 
 - 2026-11-11 (UTC), later: the owner asked to pause Spanish and Korean and finish Chinese first.
   - On main, not linked yet: `sentences/src/es-b1-notes.txt` (all 140 notes, so Spanish B1 is complete and only
@@ -829,9 +849,9 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 1,638 (A1 762, A2 760, sounds 116), Korean 1,564 (TOPIK 1 742, TOPIK 2
-     762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874 (A1 762, sounds
-     112), English and French C2 300: 15,196 in all. Drafts not yet linked: Spanish B1 755, TOPIK 3 739. Chinese counts
+     spoken 157, character notes 65), Spanish 1,638 (A1 762, A2 760, sounds 116), Korean 2,326 (TOPIK 1 742, TOPIK 2
+     762, TOPIK 3 762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874 (A1 762, sounds
+     112), English and French C2 300: 15,958 in all. Drafts not yet linked: Spanish B1 755. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
@@ -847,8 +867,7 @@ main. Status table above is partly stale: Spanish A2, TOPIK 2 and HSK 3 lessons 
 - Spanish B1 (`sentences/src/es-b1*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading (6 texts, 24 questions),
   lessons for every part; builds. Missing: `es-b1-notes.txt` (a note for each of the 140 grammar and talk rows, as in
   `es-a2-notes.txt`).
-- Korean TOPIK 3 (`sentences/src/ko-topik3*.txt`): words 6 x 50, grammar 2 x 40, talk 2 x 30, reading, notes; builds.
-  Missing: lessons for words.1-6 (2-4 sections each, as in `ko-topik2-lessons.txt`).
+- Korean TOPIK 3: done and live 2026-11-11 (word lessons written, proofread, `korean/topik3/`).
 - Chinese HSK 4 lessons and reading: nothing saved; start again (same brief as HSK 3 below).
 
 **To finish a sentences level** (Spanish, Korean): complete the missing file; check with
