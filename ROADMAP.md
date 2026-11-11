@@ -629,7 +629,7 @@ small strip of the eight boxes); a tap opens the chart and how it works, and the
 
 List tab as a deck of cards (2026-11-11, shared/study.js `ToyboxStudy.deck`, sentences and Chinese study apps): one
 card at a time, the language taught on the front, tap (or Space) to turn it over and hear it, then "Again" (back at
-the end of the set) or "Got it" (or swipe right / left, → / ←). Sets of at most 8, of even size, with numbered set
+the end of the set) or "Got it" (or swipe left / right, ← / →; "Got it" sits on the left). Sets of at most 8, of even size, with numbered set
 circles (seen, all mastered) and a summary at the end of each ("6 of 7 known the first time", next set, practise).
 Turning cards is not mastery: nothing is saved but the chosen view (`toybox-list-view`: cards or the full list).
 Reading parts keep their list of texts.
