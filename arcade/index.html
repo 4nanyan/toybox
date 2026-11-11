@@ -702,6 +702,11 @@
        in the strip, where fingers do not cover them, so the pads under the fingers carry no text */
     @media (hover: hover) and (pointer: fine) { .astrip { display: none; } }
     @media (hover: none), (pointer: coarse) { .lane.pad .pad-text { visibility: hidden; } }
+    /* Touch screens, lane rush (G.tq): the line 150px above the bottom (TQ_BELOW), then the question box, then the
+       answers, so the question, the answers and the notes reaching the line are seen at once */
+    .game.rush.tq .hitline { top: calc(100% - 150px); }
+    .game.rush.tq .note.target { top: calc(100% - 140px); height: 78px; padding-bottom: 4px; }
+    .game.rush.tq .astrip { top: auto; bottom: 8px; }
     .astrip span { display: flex; align-items: center; justify-content: center; padding: 2px 4px; overflow: hidden; font-size: 17px; font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
     .astrip span + span { border-left: 1px solid rgba(255, 255, 255, 0.1); }
     .game.rush .note.target { transition: none; }
@@ -1906,8 +1911,12 @@
       $('game').classList.toggle('rush', G.rush);
       // Lane rush: the question stays still in the box on top and its answers in the strip under the line (moving
       // text smears on phone screens); notes fall from under the box
+      // On a touch screen the eyes stay at the line: the question box sits just under it, above the answers, and the
+      // notes fall from the top (on a phone the box on top was out of sight while playing the notes)
+      G.tq = G.rush && matchMedia('(hover: none), (pointer: coarse)').matches;
+      $('game').classList.toggle('tq', G.tq);
       $('target').hidden = !G.rush; $('target').innerHTML = ''; $('target').className = 'note target'; $('astrip').hidden = true;
-      G.top0 = G.rush ? 100 : 0; $('stage').style.setProperty('--top0', G.rush ? '100px' : '8px');
+      G.top0 = G.rush && !G.tq ? 100 : 0; $('stage').style.setProperty('--top0', G.rush && !G.tq ? '100px' : '8px');
       renderLife();
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, recKey(mode)) : null;
@@ -1941,8 +1950,10 @@
     // The line sits at 86% of the stage; read it each frame because the stage changes size (lanes, phone toolbars)
     // The stage height is cached and refreshed on resize, so frames never read the layout after moving notes
     let stageH = 0;
+    const TQ_BELOW = 150;
     if (window.ResizeObserver) new ResizeObserver(es => { stageH = es[0].contentRect.height; }).observe($('stage'));
-    const lineY = () => (stageH || $('stage').clientHeight) * 0.86;
+    // (on a touch screen in lane rush: 150px above the bottom, leaving room for the question box and the answers)
+    const lineY = () => { const h = stageH || $('stage').clientHeight; return G && G.tq ? h - TQ_BELOW : h * 0.86; };
     function spawn(now, beatAt) {
       const q = G.next();
       if (!q) { finish(); return; }
