@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6 | Example parts beyond HSK 1 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-2 | Example parts for HSK 3-6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1 | B2 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -690,7 +690,8 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    three wrong options from the same word part (same part of speech first), lists words outside the level's lists
    for a check, and adds `examples` parts (same sizes as the word parts) to the catalog. The study app shows the
    sentence under each word in the words list and asks the examples parts like grammar (fill in the word, now and
-   then word order); the review asks them the same way. Next: HSK 2, then 3-6.
+   then word order); the review asks them the same way. HSK 2 done (197, 4 parts of 55, 66, 63, 13; written, checked
+   with check_examples.py and proofread once in a second pass, not yet by native speakers). Next: HSK 3-6.
 3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
    phones write Chinese); no handwriting.
    HSK 1 live: `typing` parts mirror the word parts (same words, sizes and names; `?set=zh-hsk1-typing-n`). The card
@@ -816,7 +817,7 @@ continue the next unfinished step." Update the tables above when a step goes liv
     level live (build with catalog, copy the previous level page, link the step), e.g.
     `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
   - Example sentences for HSK 2-6 are being written in chunks of about 240 words: `chinese/data/src/hsk<N>-examples.<k>.txt`
-    (HSK 2: 1 chunk, 1-197; HSK 3: 2 chunks, 1-244 and 245-487; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5: 6 chunks,
+    (HSK 2: done, joined into hsk2-examples.txt; HSK 3: 2 chunks, 1-244 and 245-487; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5: 6 chunks,
     1-258, 259-516, 517-774, 775-1032, 1033-1290, 1291-1547; HSK 6 still to start, about 7 chunks of 241). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
     <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
     into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
@@ -939,7 +940,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
-- Chinese: example sentences for HSK 2-6 (`hsk<N>-examples.txt`, as HSK 1; HSK 1-6 lessons and reading are done); later HSK 7-9.
+- Chinese: example sentences for HSK 3-6 (`hsk<N>-examples.txt`, as HSK 1 and 2; HSK 1-6 lessons and reading are done); later HSK 7-9.
 - Paused for the other courses: French A1 proofread, English A2, French A2, Japanese N4.
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
