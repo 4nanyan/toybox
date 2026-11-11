@@ -746,6 +746,18 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
   planning, polite refusals), reading (6 texts in the plain written style, 24 questions with main idea and inference),
   lessons for every part (words 3-4 sections each), notes for every grammar and conversation row, a goal for every
   part. Proofread once (16 fixes).
+- TOPIK 4 (`korean/topik4/`, `sentences/src/ko-topik4*.txt`, live 2026-11-11): the first Korean level with German in
+  place of French (`@cols ko en de zh-Hans ja`; names, goals, notes and lessons in en, de, zh-Hans and ja). Words 6 x 50
+  (economy, business and work; politics, law and administration; science, technology and the environment; culture,
+  history and traditions; society, education and media; abstract verbs, adjectives, adverbs and -적 words), none
+  repeated from TOPIK 1-3; grammar 2 x 40 (-(으)ㄴ/는 반면에, -는 한, -(으)ㄹ 뿐만 아니라, -는 데다가, -(으)ㄴ/는 셈이다,
+  -기 마련이다, -(으)ㄹ 리가 없다, -(으)ㄹ 만하다, -는 탓에, -(으)ㄴ/는 김에; -다 보면, -더니 / -았/었더니, -(으)ㄹ 텐데,
+  -(으)ㄹ걸요, -던데, -도록 하다, -고 말다, -(으)ㄴ 채로, -에 따라, -(으)로 인해, written connectors), conversation
+  2 x 30 (meetings and reports, negotiation, formal complaints and apologies, interviews; announcements, news and
+  social issues, advice, polite disagreement), reading (6 texts: a column, a notice, a news report, an explanatory
+  text, an essay and an interview, 24 questions with main idea, purpose, attitude and inference), lessons for every
+  part but reading (grammar 10 sections each with tables and common mistakes per reader's language, talk 5, words 3),
+  notes for every grammar and conversation row, a goal for every part. Proofread once (15 fixes).
 
 ## Spanish course (`spanish/`)
 
@@ -814,6 +826,14 @@ continue the next unfinished step." Update the tables above when a step goes liv
   (sentences/tools/build.py now knows the name "German"). Proofread once (10 fixes) before going live.
 - 2026-11-11 (UTC), last: Spanish B2 written (German column in place of French), proofread (16 fixes) and live
   (`spanish/b2/`). Next for Spanish: C1.
+- 2026-11-11 (UTC), TOPIK 4 live: written with German in place of French (sentences/tools/build.py names the `de`
+  column), words, grammar, conversation, reading, notes and lessons; a separate proofread pass (15 fixes: lesson
+  claims on -는 한 and on 탓에 at level 3, 잊혀지다 called a double passive rather than non-standard, 행정복지센터
+  spacing, a -냬요 example, a reading sentence, a German translation, two unhelpful asides in lessons); built with
+  golive.py (`korean/topik4/` from topik3, step linked with a new description in every UI language), sentences/
+  and review/ data versions, shared/hant.js regenerated, shared/toybox.js and shared/hant.js `?v=` bumped. Tested in
+  Chromium (390 x 844, en, zh-Hans, zh-Hant, ja): level page, every part (lesson, cards, practice), review with seeded
+  TOPIK 4 items, the level test through TOPIK 4; no console errors. Next for Korean: TOPIK 5.
 - 2026-11-11 (UTC), later still: Spanish B1 proofread (12 fixes) and live (`spanish/b1/`). Next for Spanish: B2.
 - 2026-11-11 (UTC), TOPIK 3 live: lessons for words.1-6 written (3-4 sections each, with verb and particle tables);
   a separate proofread pass over words, grammar, conversation, reading, notes and lessons (16 fixes: translations,
