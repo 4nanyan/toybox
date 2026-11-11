@@ -755,6 +755,24 @@ continue the next unfinished step." Update the tables above when a step goes liv
   - After Chinese HSK 4-6: resume Spanish (B1 proofread and go live, B2-C2)
     and Korean (TOPIK 3 word lessons, proofread, go live, TOPIK 4-6).
 
+### Language plan (2026-11-11, UTC): what earns the most
+
+Chosen by where learners spend on apps (Sensor Tower 2025: United States, China, Japan, Korea, then the United
+Kingdom, Germany, Taiwan, France) and what they learn there (Duolingo Language Report 2024). Competition is not a
+factor.
+- **UI languages:** English, 中文（简体）, 日本語, 한국어 now. French was taken out of every picker (its texts and
+  columns stay, unused; a saved or browser French falls back to English). To add, in this order:
+  1. **中文（繁體） (zh-Hant, Taiwan and Hong Kong):** generated from the zh-Hans texts at build time with OpenCC
+     (s2twp: Taiwan characters and phrases; Apache-2.0, to be listed in LICENSE), then read through; detection maps
+     zh-TW, zh-HK and zh-Hant to it (today they map to zh-Hans).
+  2. **Deutsch (de):** the UI strings first, then the content translations level by level. New sentence levels
+     write a `de` column in place of `fr` (`@cols <taught> en de zh-Hans ja ko`; the app reads columns by name).
+     The Chinese data reads meanings by position (`LI = { en: 0, fr: 1, ja: 2, ko: 3 }`): adding German there needs
+     a new position, not the French one. Until a level has German, the page shows English for it.
+- **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
+  (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
+  and up, Korean TOPIK 4 and up, French A2 and up, then the rest of Chinese.
+
 ### Handoff (2026-11-11, UTC): Spanish, Korean and Chinese to the top level
 
 The owner asked to finish Spanish, Korean and Chinese to the end. Work was paused on purpose; nothing unfinished is on

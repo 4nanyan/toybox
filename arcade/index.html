@@ -776,7 +776,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.1"></script>
+  <script src="i18n.js?v=2026-11-11.9"></script>
   <script src="../shared/review.js?v=2026-11-10.2"></script>
   <script>
   (() => {
@@ -1400,7 +1400,7 @@
     // Topic names of the sentence parts come from the sentence app's own translations
     let KIND_NAMES = null;
     async function loadKindNames() {
-      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-11.2', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
+      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-11.9', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
     }
     function topicName(t, topic) {
       if (!topic) return '';

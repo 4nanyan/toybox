@@ -10,7 +10,6 @@
 
   const LANGS = [
     { id: 'en', name: 'English' },
-    { id: 'fr', name: 'Français' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'ja', name: '日本語' },
     { id: 'ko', name: '한국어' }
@@ -853,15 +852,17 @@
   const root = document.body.dataset.root || '';
   const course = COURSES.find(c => c.id === document.body.dataset.course);
 
+  // Only the languages in LANGS are offered (French is no longer a page language: its texts stay, unused)
+  const OFFERED = id => LANGS.some(l => l.id === id);
   function detectLang() {
     try {
       const stored = (localStorage.getItem(LANG_KEY) || '').replace(/^zh-Hant.*/, 'zh-Hans');
-      if (stored && TEXT[stored]) return stored;
+      if (stored && TEXT[stored] && OFFERED(stored)) return stored;
     } catch (e) {}
     for (const l of navigator.languages || [navigator.language || 'en']) {
       const x = l.toLowerCase();
       const id = x.startsWith('zh') ? 'zh-Hans' : x.split('-')[0];
-      if (TEXT[id]) return id;
+      if (TEXT[id] && OFFERED(id)) return id;
     }
     return 'en';
   }

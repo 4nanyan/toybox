@@ -12,13 +12,14 @@ This repository is public. Never put personal or sensitive information in it:
 - Keep the owner's nationality, native language and location unguessable: English is the base
   language, and other languages are added together for every supported language, never one alone.
 - Language pickers list languages by their own names: Latin-script names first in
-  alphabetical order, then other scripts in Unicode order. Currently: English, Français,
-  中文（简体）, 日本語, 한국어. English is the default. A learning app leaves out
-  the language it teaches (Hiragana Studio has no 日本語, Hangul Studio has no 한국어, the English
-  course has no English and the French course no Français). Spanish is a course, not a UI language: its
-  pages offer all five UI languages.
+  alphabetical order, then other scripts in Unicode order. Currently: English, 中文（简体）, 日本語, 한국어.
+  Planned (ROADMAP.md, language plan): Deutsch and 中文（繁體）, giving Deutsch, English, 中文（简体）, 中文（繁體）,
+  日本語, 한국어. French is no longer a UI language (2026-11-11): its texts and data columns stay in the files,
+  unused; new content does not need French. English is the default. A learning app leaves out the language it
+  teaches (Hiragana Studio has no 日本語, Hangul Studio has no 한국어, the English course has no English). Spanish and
+  French are courses, not UI languages: their pages offer every UI language.
 - Follow international standards and widely accepted conventions wherever one exists, e.g.
-  BCP 47 language tags (en, fr, zh-Hans, ja, ko), ISO 8601 dates, ISO 639/3166 codes,
+  BCP 47 language tags (en, de, zh-Hans, zh-Hant, ja, ko), ISO 8601 dates, ISO 639/3166 codes,
   Unicode and UTF-8, WCAG accessibility, semantic HTML, and established romanization systems
   (Hepburn for Japanese, Revised Romanization for Korean, Hanyu Pinyin for Chinese).
   When no standard exists, use the most common practice and note the choice.

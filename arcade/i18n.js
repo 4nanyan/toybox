@@ -3,7 +3,6 @@
 window.ARCADE_I18N = {
   langs: [
     { id: 'en', name: 'English' },
-    { id: 'fr', name: 'Français' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'ja', name: '日本語' },
     { id: 'ko', name: '한국어' }
