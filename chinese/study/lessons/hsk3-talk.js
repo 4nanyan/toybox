@@ -9,35 +9,35 @@ window.ZH_TALK_LESSONS.hsk3 = [
     {
       pats: [1, 2, 3, 4, 5, 6],
       en: { h: 'At the bank', p: [
-        'China\'s money is the <b>人民币</b>; prices are said in <b>块</b> (written 元). To change money, say <b>我想换一些人民币</b>; to open an account or get a card, <b>办银行卡</b>. 办 is the all-purpose verb for paperwork: 办手续, 办签证. Foreign visitors are always asked for their <b>护照</b>, and the clerk will often add <b>您先填一下这张表</b>: 一下 makes any request softer.',
+        'China\'s money is the <b>人民币</b>; prices are said in <b>块</b> (written 元). To change money, say <b>我想换一些人民币</b>; to open an account or get a card, <b>办银行卡</b>. 办 is the all-purpose verb for paperwork: 办手续, 办护照. Foreign visitors are always asked for their <b>护照</b>, and the clerk will often add <b>您先填一下这张表</b>: 一下 makes any request softer.',
         'Most banks give you a number when you arrive; the screen calls it and the clerk may tell you <b>前面还有十个人</b> (ten people ahead of you). If a cash machine keeps your card, <b>我的卡被机器吃了</b> is exactly what people say: 被 for something that went wrong. The staff\'s <b>别着急</b> (don\'t worry) and <b>我帮您拿出来</b> show 您, the polite "you", used with every customer.',
-        'Day to day, most people in China pay by phone (scanning a QR code), so cash machines are less common than in many countries: <b>附近有可以取钱的地方吗？</b> is a useful question. <b>不过</b> in <b>能用，不过要先在网上打开这个功能</b> is a mild "but, only": yes, with one condition.'
+        'Day to day, most people in China pay by phone (scanning a QR code) and carry little cash, so a cash machine is not always close by: <b>附近有可以取钱的地方吗？</b> is a useful question. <b>不过</b> (HSK 4) in <b>能用，不过要先在网上打开这个功能</b> is a mild "but, only": yes, with one condition.'
       ] },
       fr: { h: 'À la banque', p: [
-        'La monnaie chinoise est le <b>人民币</b> ; les prix se disent en <b>块</b> (écrit 元). Pour changer de l\'argent : <b>我想换一些人民币</b> ; pour ouvrir un compte ou avoir une carte : <b>办银行卡</b>. 办 est le verbe passe-partout des démarches : 办手续, 办签证. On demande toujours son <b>护照</b> à un étranger, et l\'employé ajoute souvent <b>您先填一下这张表</b> : 一下 adoucit n\'importe quelle demande.',
+        'La monnaie chinoise est le <b>人民币</b> ; les prix se disent en <b>块</b> (écrit 元). Pour changer de l\'argent : <b>我想换一些人民币</b> ; pour ouvrir un compte ou avoir une carte : <b>办银行卡</b>. 办 est le verbe passe-partout des démarches : 办手续, 办护照. On demande toujours son <b>护照</b> à un étranger, et l\'employé ajoute souvent <b>您先填一下这张表</b> : 一下 adoucit n\'importe quelle demande.',
         'Dans la plupart des banques, on prend un ticket à l\'entrée ; l\'écran appelle les numéros et l\'employé peut vous dire <b>前面还有十个人</b> (il y a dix personnes avant vous). Si un distributeur avale votre carte, on dit justement <b>我的卡被机器吃了</b> : 被 pour un ennui. Le <b>别着急</b> (ne vous inquiétez pas) et le <b>我帮您拿出来</b> du personnel emploient 您, le « vous » de politesse, avec chaque client.',
-        'Au quotidien, la plupart des gens en Chine paient avec leur téléphone (en scannant un code QR) : les distributeurs sont moins nombreux qu\'en France, et <b>附近有可以取钱的地方吗？</b> est une question utile. <b>不过</b> dans <b>能用，不过要先在网上打开这个功能</b> est un « mais » léger : oui, à une condition.'
+        'Au quotidien, la plupart des gens en Chine paient avec leur téléphone (en scannant un code QR) et ont peu d\'espèces sur eux : un distributeur n\'est pas toujours tout près, et <b>附近有可以取钱的地方吗？</b> est une question utile. <b>不过</b> (HSK 4) dans <b>能用，不过要先在网上打开这个功能</b> est un « mais » léger : oui, à une condition.'
       ] },
       ja: { h: '銀行で', p: [
-        '中国のお金は <b>人民币</b>。値段は <b>块</b>（書くときは 元）で言います。両替は <b>我想换一些人民币</b>、口座やカードを作るのは <b>办银行卡</b>。办 は手続き全般の動詞です：办手续、办签证。外国人は必ず <b>护照</b> を求められ、窓口では <b>您先填一下这张表</b> とよく言われます。一下 を付けるとどんな頼みもやわらかくなります。',
+        '中国のお金は <b>人民币</b>。値段は <b>块</b>（書くときは 元）で言います。両替は <b>我想换一些人民币</b>、口座やカードを作るのは <b>办银行卡</b>。办 は手続き全般の動詞です：办手续、办护照。外国人は必ず <b>护照</b> を求められ、窓口では <b>您先填一下这张表</b> とよく言われます。一下 を付けるとどんな頼みもやわらかくなります。',
         '多くの銀行では入口で番号札を取り、画面で呼ばれます。<b>前面还有十个人</b>（前にまだ10人います）と言われることも。ATMにカードが吸い込まれたら、まさに <b>我的卡被机器吃了</b>。困ったことの 被 です。行員の <b>别着急</b>（ご心配なく）、<b>我帮您拿出来</b> では、どの客にも丁寧な「あなた」の 您 を使っています。',
-        '中国ではふだんスマホ決済（QRコードを読み取る）が中心なので、ATMは日本ほど多くありません。<b>附近有可以取钱的地方吗？</b> は役に立つ質問です。<b>能用，不过要先在网上打开这个功能</b> の <b>不过</b> は軽い「ただし」：使えるけれど条件がある、ということです。'
+        '中国ではふだんスマホ決済（QRコードを読み取る）が中心で、現金をあまり持ち歩かないため、ATMがいつも近くにあるとは限りません。<b>附近有可以取钱的地方吗？</b> は役に立つ質問です。<b>能用，不过要先在网上打开这个功能</b> の <b>不过</b>（HSK 4）は軽い「ただし」：使えるけれど条件がある、ということです。'
       ] },
       ko: { h: '은행에서', p: [
-        '중국 돈은 <b>人民币</b>이고, 값은 <b>块</b>(글로는 元)로 말해요. 환전은 <b>我想换一些人民币</b>, 계좌나 카드를 만드는 건 <b>办银行卡</b>. 办은 온갖 수속에 쓰는 동사예요: 办手续, 办签证. 외국인은 꼭 <b>护照</b>를 보여 달라는 말을 듣고, 창구에서 <b>您先填一下这张表</b>라는 말도 자주 들어요. 一下를 붙이면 어떤 부탁이든 부드러워져요.',
+        '중국 돈은 <b>人民币</b>이고, 값은 <b>块</b>(글로는 元)로 말해요. 환전은 <b>我想换一些人民币</b>, 계좌나 카드를 만드는 건 <b>办银行卡</b>. 办은 온갖 수속에 쓰는 동사예요: 办手续, 办护照. 외국인은 꼭 <b>护照</b>를 보여 달라는 말을 듣고, 창구에서 <b>您先填一下这张表</b>라는 말도 자주 들어요. 一下를 붙이면 어떤 부탁이든 부드러워져요.',
         '대부분의 은행은 입구에서 번호표를 뽑고 화면이 번호를 불러요. <b>前面还有十个人</b>(앞에 열 명 있어요)이라는 말을 들을 수도 있어요. ATM이 카드를 먹으면 바로 <b>我的卡被机器吃了</b>. 곤란한 일의 被예요. 직원의 <b>别着急</b>(걱정 마세요), <b>我帮您拿出来</b>에서는 손님 누구에게나 공손한 "당신" 您을 써요.',
-        '중국에서는 평소에 휴대폰 결제(QR 코드 스캔)를 주로 해서, ATM이 한국만큼 많지 않아요. <b>附近有可以取钱的地方吗？</b>는 쓸모 있는 질문이에요. <b>能用，不过要先在网上打开这个功能</b>의 <b>不过</b>는 가벼운 "다만": 되긴 하는데 조건이 있다는 뜻이에요.'
+        '중국에서는 평소에 휴대폰 결제(QR 코드 스캔)를 주로 하고 현금을 잘 안 들고 다녀서, ATM이 늘 가까이 있지는 않아요. <b>附近有可以取钱的地方吗？</b>는 쓸모 있는 질문이에요. <b>能用，不过要先在网上打开这个功能</b>의 <b>不过</b>(HSK 4)는 가벼운 "다만": 되긴 하는데 조건이 있다는 뜻이에요.'
       ] }
     },
     {
       pats: [7, 8, 9, 10, 11, 12],
       en: { h: 'Moving house', p: [
-        'Asking friends to help you move is common, and so is saying yes: <b>你能来帮忙吗？</b> 帮忙 already has its object inside, so the person goes in the middle: <b>帮我一个忙</b>, never 帮忙我. Afterwards, the helpers are usually thanked with a meal, and once the new place is ready, friends are invited round to see it.',
+        'Asking friends to help you move is common, and so is saying yes: <b>你能来帮忙吗？</b> 帮忙 already has its object inside, so the person goes in the middle: <b>帮我一个忙</b>, never 帮忙我. Afterwards, the helpers are usually thanked with a meal, and once the new place is ready, friends are often invited round to see it.',
         'Listen for the complements: <b>我搬不动</b> (I can\'t lift it: 不 between the verb and its result says it can\'t be done), <b>放在厨房的左边</b> (verb + 在 + where it ends up). <b>骑自行车十分钟就到</b> uses 就 for "quick, easily": just ten minutes.',
         '<b>整整一天</b> stresses "a whole, full day". To say what is still missing, use <b>还缺</b> + number + measure word: <b>还缺一张桌子和两把椅子</b>. Note <b>把</b> as the measure word for chairs (and umbrellas, keys): it has nothing to do with the 把 of 把 sentences.'
       ] },
       fr: { h: 'Le déménagement', p: [
-        'Demander à des amis d\'aider à déménager est courant, et accepter aussi : <b>你能来帮忙吗？</b> 帮忙 contient déjà son objet ; la personne se met au milieu : <b>帮我一个忙</b>, jamais 帮忙我. Ensuite, on remercie les amis par un repas, et quand le logement est prêt, on les invite à venir le voir.',
+        'Demander à des amis d\'aider à déménager est courant, et accepter aussi : <b>你能来帮忙吗？</b> 帮忙 contient déjà son objet ; la personne se met au milieu : <b>帮我一个忙</b>, jamais 帮忙我. Ensuite, on remercie en général les amis par un repas, et quand le logement est prêt, on les invite souvent à venir le voir.',
         'Repérez les compléments : <b>我搬不动</b> (je n\'arrive pas à le porter : 不 entre le verbe et son résultat dit que c\'est impossible), <b>放在厨房的左边</b> (verbe + 在 + là où ça finit). <b>骑自行车十分钟就到</b> emploie 就 pour « vite, facilement » : dix minutes à peine.',
         '<b>整整一天</b> insiste : « toute une journée ». Pour dire ce qui manque encore : <b>还缺</b> + nombre + classificateur : <b>还缺一张桌子和两把椅子</b>. Notez <b>把</b>, classificateur des chaises (et des parapluies, des clés) : rien à voir avec le 把 des phrases en 把.'
       ] },
@@ -101,22 +101,22 @@ window.ZH_TALK_LESSONS.hsk3 = [
     {
       pats: [25, 26, 27, 28, 29, 30],
       en: { h: 'At the airport', p: [
-        'Checking in is <b>办登机手续</b>; the counter staff will say <b>请把护照和行李给我</b>, a typical 把 sentence. Ask for a <b>靠窗的座位</b> (window seat) or a <b>靠过道的座位</b> (aisle seat). Delays are announced as 晚点; in conversation <b>可能要晚一个小时</b> is enough.',
+        'Checking in is <b>办登机手续</b>; the counter staff will say <b>请把护照和行李给我</b>, a typical 把 sentence. Ask for a <b>靠窗的座位</b> (window seat) or a <b>靠过道的座位</b> (aisle seat). A delayed flight is 晚点 (late); in conversation <b>可能要晚一个小时</b> is enough.',
         'Describing your suitcase is good practice for 的: <b>那个黄色的</b> (the yellow one), <b>旁边有个熊猫</b> (with a panda on the side). 有个 is a spoken 有一个.',
         'Meeting someone off a plane, people say <b>欢迎回来！</b> or <b>一路上怎么样？</b>, and often <b>一路辛苦了</b> (you must be tired from the journey). The reply <b>还不错，就是有点儿累</b> uses 就是 for "only, just that". Airport metro lines and airport buses link most big airports to the city; <b>半个小时就到</b> again uses 就 for "only, quickly".'
       ] },
       fr: { h: 'À l\'aéroport', p: [
-        'S\'enregistrer se dit <b>办登机手续</b> ; au comptoir, on vous dira <b>请把护照和行李给我</b>, une phrase en 把 typique. Demandez une <b>靠窗的座位</b> (place côté hublot) ou une <b>靠过道的座位</b> (côté couloir). Les retards s\'annoncent avec 晚点 ; dans la conversation, <b>可能要晚一个小时</b> suffit.',
+        'S\'enregistrer se dit <b>办登机手续</b> ; au comptoir, on vous dira <b>请把护照和行李给我</b>, une phrase en 把 typique. Demandez une <b>靠窗的座位</b> (place côté hublot) ou une <b>靠过道的座位</b> (côté couloir). Un vol en retard est 晚点 ; dans la conversation, <b>可能要晚一个小时</b> suffit.',
         'Décrire sa valise est un bon exercice de 的 : <b>那个黄色的</b> (la jaune), <b>旁边有个熊猫</b> (avec un panda sur le côté). 有个 est la forme orale de 有一个.',
         'Pour accueillir quelqu\'un à l\'arrivée, on dit <b>欢迎回来！</b> ou <b>一路上怎么样？</b>, et souvent <b>一路辛苦了</b> (le voyage a dû être fatigant). La réponse <b>还不错，就是有点儿累</b> emploie 就是 pour « seulement, juste ». Des lignes de métro et des bus relient la plupart des grands aéroports à la ville ; <b>半个小时就到</b> utilise encore 就 pour « vite, seulement ».'
       ] },
       ja: { h: '空港で', p: [
-        '搭乗手続きは <b>办登机手续</b>。カウンターでは <b>请把护照和行李给我</b> と言われます。典型的な 把 の文です。<b>靠窗的座位</b>（窓側の席）か <b>靠过道的座位</b>（通路側）を頼みましょう。遅延の放送は 晚点 ですが、会話なら <b>可能要晚一个小时</b> で十分です。',
+        '搭乗手続きは <b>办登机手续</b>。カウンターでは <b>请把护照和行李给我</b> と言われます。典型的な 把 の文です。<b>靠窗的座位</b>（窓側の席）か <b>靠过道的座位</b>（通路側）を頼みましょう。遅れることは 晚点 と言いますが、会話なら <b>可能要晚一个小时</b> で十分です。',
         'スーツケースの説明は 的 のいい練習です：<b>那个黄色的</b>（あの黄色いの）、<b>旁边有个熊猫</b>（横にパンダが付いている）。有个 は 有一个 の話し言葉です。',
         '出迎えでは <b>欢迎回来！</b> や <b>一路上怎么样？</b>、よく <b>一路辛苦了</b>（長旅お疲れさま）とも言います。返事の <b>还不错，就是有点儿累</b> の 就是 は「ただ〜だけ」。大きな空港の多くは空港線の地下鉄やリムジンバスで市内とつながっています。<b>半个小时就到</b> の 就 も「すぐ、たった」です。'
       ] },
       ko: { h: '공항에서', p: [
-        '탑승 수속은 <b>办登机手续</b>. 카운터에서는 <b>请把护照和行李给我</b>라고 해요. 전형적인 把 문장이에요. <b>靠窗的座位</b>(창가 자리)나 <b>靠过道的座位</b>(통로 자리)를 부탁해 보세요. 지연 안내는 晚点이지만, 대화에서는 <b>可能要晚一个小时</b>로 충분해요.',
+        '탑승 수속은 <b>办登机手续</b>. 카운터에서는 <b>请把护照和行李给我</b>라고 해요. 전형적인 把 문장이에요. <b>靠窗的座位</b>(창가 자리)나 <b>靠过道的座位</b>(통로 자리)를 부탁해 보세요. 늦어지는 건 晚点이라고 하지만, 대화에서는 <b>可能要晚一个小时</b>로 충분해요.',
         '여행 가방 설명은 的의 좋은 연습이에요: <b>那个黄色的</b>(저 노란 거), <b>旁边有个熊猫</b>(옆에 판다가 있는 거). 有个는 有一个의 구어예요.',
         '마중 나가서는 <b>欢迎回来！</b>나 <b>一路上怎么样？</b>, 그리고 자주 <b>一路辛苦了</b>(오시느라 고생 많았어요)라고 해요. 대답 <b>还不错，就是有点儿累</b>의 就是는 "다만 ~할 뿐". 큰 공항 대부분은 공항 지하철이나 공항버스로 시내와 이어져 있어요. <b>半个小时就到</b>의 就도 "금방, 겨우"예요.'
       ] }
@@ -173,22 +173,22 @@ window.ZH_TALK_LESSONS.hsk3 = [
     {
       pats: [43, 44, 45, 46, 47, 48],
       en: { h: 'Staying healthy', p: [
-        'Remarks on someone\'s weight are common and friendly in China: <b>你最近怎么瘦了？</b> (and also 胖了). Taking it as care, not rudeness, is the usual reading. The answer lists habits with 也: <b>我每天都运动，也少吃甜的了</b>. 少 + verb means "less": 少吃, 少喝.',
+        'Remarks on someone\'s weight are common in China and usually meant kindly: <b>你最近怎么瘦了？</b> (and also 胖了). Most people take them as care, not rudeness, though some, especially younger people, find them too personal. The answer lists habits with 也: <b>我每天都运动，也少吃甜的了</b>. 少 + verb means "less": 少吃, 少喝.',
         'Colds are often blamed on the weather: <b>昨天下雨没带伞</b>. Going to bed late is a common confession: <b>十二点以后</b>, followed by <b>这样对身体不好</b> (对 … 好 / 不好: good or bad for). Advice comes as 多 + verb: <b>多喝水</b>, 多吃水果和蔬菜.',
         'Accidents: <b>不小心受伤了</b> (got hurt by accident); 不小心 is the usual "accidentally". <b>每天走路三十分钟也很有用</b> shows 也 as "even": even a half-hour walk helps. 锻炼 is "to exercise", 运动 both "sport" and "to exercise".'
       ] },
       fr: { h: 'La santé', p: [
-        'Remarquer que quelqu\'un a maigri (ou grossi, 胖了) est courant et amical en Chine : <b>你最近怎么瘦了？</b> On y voit de l\'attention, pas de l\'impolitesse. La réponse énumère ses habitudes avec 也 : <b>我每天都运动，也少吃甜的了</b>. 少 + verbe signifie « moins » : 少吃, 少喝.',
+        'Remarquer que quelqu\'un a maigri (ou grossi, 胖了) est courant en Chine et se veut en général amical : <b>你最近怎么瘦了？</b> La plupart y voient de l\'attention, pas de l\'impolitesse, même si certains, surtout les jeunes, trouvent cela trop personnel. La réponse énumère ses habitudes avec 也 : <b>我每天都运动，也少吃甜的了</b>. 少 + verbe signifie « moins » : 少吃, 少喝.',
         'On attribue souvent un rhume au temps : <b>昨天下雨没带伞</b>. Se coucher tard est un aveu fréquent : <b>十二点以后</b>, suivi de <b>这样对身体不好</b> (对 … 好 / 不好 : bon ou mauvais pour). Les conseils prennent la forme 多 + verbe : <b>多喝水</b>, 多吃水果和蔬菜.',
         'Les accidents : <b>不小心受伤了</b> (s\'est blessé par mégarde) ; 不小心 est le « par accident » habituel. <b>每天走路三十分钟也很有用</b> montre 也 au sens de « même » : même une demi-heure de marche aide. 锻炼 veut dire « faire de l\'exercice » ; 运动, à la fois « sport » et « faire du sport ».'
       ] },
       ja: { h: '健康', p: [
-        '中国では体重の変化に触れるのは親しみのあるごく普通の会話です：<b>你最近怎么瘦了？</b>（胖了 も言います）。失礼ではなく気づかいとして受け取るのがふつうです。答えは 也 で習慣を並べます：<b>我每天都运动，也少吃甜的了</b>。少 + 動詞で「控える」：少吃、少喝。',
+        '中国では体重の変化に触れるのはよくあることで、たいていは親しみからです：<b>你最近怎么瘦了？</b>（胖了 も言います）。多くの人は失礼ではなく気づかいとして受け取りますが、若い人を中心に立ち入りすぎだと感じる人もいます。答えは 也 で習慣を並べます：<b>我每天都运动，也少吃甜的了</b>。少 + 動詞で「控える」：少吃、少喝。',
         '風邪はよく天気のせいにされます：<b>昨天下雨没带伞</b>。夜ふかしはよくある告白：<b>十二点以后</b>、続けて <b>这样对身体不好</b>（对 … 好 / 不好：〜に良い・悪い）。助言は 多 + 動詞：<b>多喝水</b>、多吃水果和蔬菜。',
         'けが：<b>不小心受伤了</b>（うっかりけがをした）。不小心 が「うっかり」のふつうの言い方です。<b>每天走路三十分钟也很有用</b> の 也 は「〜でも」：30分歩くだけでも効果がある。锻炼 は「体を鍛える」、运动 は「スポーツ」と「運動する」の両方です。'
       ] },
       ko: { h: '건강', p: [
-        '중국에서는 몸무게 변화를 말하는 게 친근하고 흔한 대화예요: <b>你最近怎么瘦了？</b>(胖了도 해요). 무례가 아니라 관심으로 받아들이는 게 보통이에요. 대답은 也로 습관을 늘어놓아요: <b>我每天都运动，也少吃甜的了</b>. 少 + 동사는 "덜 ~하다": 少吃, 少喝.',
+        '중국에서는 몸무게 변화를 말하는 일이 흔하고, 대개 친근한 마음에서예요: <b>你最近怎么瘦了？</b>(胖了도 해요). 대부분 무례가 아니라 관심으로 받아들이지만, 젊은 사람을 중심으로 지나치게 사적이라고 느끼는 사람도 있어요. 대답은 也로 습관을 늘어놓아요: <b>我每天都运动，也少吃甜的了</b>. 少 + 동사는 "덜 ~하다": 少吃, 少喝.',
         '감기는 날씨 탓을 많이 해요: <b>昨天下雨没带伞</b>. 늦게 자는 건 흔한 고백이에요: <b>十二点以后</b>, 이어서 <b>这样对身体不好</b>(对 … 好 / 不好: ~에 좋다 / 나쁘다). 조언은 多 + 동사: <b>多喝水</b>, 多吃水果和蔬菜.',
         '다쳤을 때: <b>不小心受伤了</b>(실수로 다쳤어요). 不小心이 "실수로, 부주의로"의 보통 말이에요. <b>每天走路三十分钟也很有用</b>의 也는 "~도": 30분 걷기만 해도 도움이 돼요. 锻炼은 "몸을 단련하다", 运动은 "운동"과 "운동하다" 둘 다예요.'
       ] }
@@ -221,22 +221,22 @@ window.ZH_TALK_LESSONS.hsk3 = [
       en: { h: 'Phones and the internet', p: [
         'A phone with a flat battery has <b>没电了</b>. <b>我玩了一个下午的游戏</b> puts the length of time between the verb and its object with 的: 看了两个小时的电视. The internet is simply <b>网</b>: 网很慢, 上网, 在网上买.',
         'Online shopping is everywhere in China, and <b>又便宜又方便</b> (又 … 又 …: both … and …) is the usual reason. Sharing photos: <b>我把照片发给你了</b> (verb + 给 + person), answered with <b>收到了</b> (got it) and a compliment: <b>你拍得真好看</b>.',
-        'An app is <b>软件</b> (also 应用 or simply "App" in speech). Signing up is <b>注册</b>, and a friend may offer <b>我教你</b>. <b>差不多五个小时，太多了</b>: 差不多 before a number means "about".'
+        'An app is <b>软件</b> (in speech often just "App"). Signing up is <b>注册</b>, and a friend may offer <b>我教你</b>. <b>差不多五个小时，太多了</b>: 差不多 before a number means "about".'
       ] },
       fr: { h: 'Téléphone et internet', p: [
         'Un téléphone à plat : <b>没电了</b>. <b>我玩了一个下午的游戏</b> place la durée entre le verbe et l\'objet, avec 的 : 看了两个小时的电视. Internet se dit simplement <b>网</b> : 网很慢, 上网, 在网上买.',
         'Les achats en ligne sont partout en Chine, et <b>又便宜又方便</b> (又 … 又 … : à la fois … et …) en est la raison habituelle. Pour partager des photos : <b>我把照片发给你了</b> (verbe + 给 + personne), avec pour réponse <b>收到了</b> (bien reçu) et un compliment : <b>你拍得真好看</b>.',
-        'Une appli se dit <b>软件</b> (ou 应用, ou simplement « App » à l\'oral). S\'inscrire se dit <b>注册</b>, et un ami peut proposer <b>我教你</b>. <b>差不多五个小时，太多了</b> : 差不多 devant un nombre veut dire « environ ».'
+        'Une appli se dit <b>软件</b> (à l\'oral, souvent simplement « App »). S\'inscrire se dit <b>注册</b>, et un ami peut proposer <b>我教你</b>. <b>差不多五个小时，太多了</b> : 差不多 devant un nombre veut dire « environ ».'
       ] },
       ja: { h: 'スマホとネット', p: [
         'スマホの電池切れは <b>没电了</b>。<b>我玩了一个下午的游戏</b> は時間の長さを動詞と目的語の間に 的 で入れる形：看了两个小时的电视。インターネットはただ <b>网</b>：网很慢、上网、在网上买。',
         '中国ではネットショッピングがどこでも使われ、理由はたいてい <b>又便宜又方便</b>（又 … 又 …：〜でもあり〜でもある）。写真を送るときは <b>我把照片发给你了</b>（動詞 + 给 + 人）、返事は <b>收到了</b>（届いたよ）とほめ言葉：<b>你拍得真好看</b>。',
-        'アプリは <b>软件</b>（应用、話し言葉では「App」とも）。登録は <b>注册</b>、友だちが <b>我教你</b>（教えてあげる）と言ってくれることも。<b>差不多五个小时，太多了</b>：数の前の 差不多 は「だいたい」です。'
+        'アプリは <b>软件</b>（話し言葉では「App」とも）。登録は <b>注册</b>、友だちが <b>我教你</b>（教えてあげる）と言ってくれることも。<b>差不多五个小时，太多了</b>：数の前の 差不多 は「だいたい」です。'
       ] },
       ko: { h: '휴대폰과 인터넷', p: [
         '휴대폰 배터리가 다 되면 <b>没电了</b>. <b>我玩了一个下午的游戏</b>는 시간의 길이를 동사와 목적어 사이에 的로 넣는 형태예요: 看了两个小时的电视. 인터넷은 그냥 <b>网</b>: 网很慢, 上网, 在网上买.',
         '중국에서는 온라인 쇼핑을 어디서나 하고, 이유는 대개 <b>又便宜又方便</b>(又 … 又 …: ~하고 ~하다)이에요. 사진을 보낼 때는 <b>我把照片发给你了</b>(동사 + 给 + 사람), 대답은 <b>收到了</b>(받았어)와 칭찬: <b>你拍得真好看</b>.',
-        '앱은 <b>软件</b>(应用, 구어로는 "App"도). 가입은 <b>注册</b>, 친구가 <b>我教你</b>(알려 줄게)라고 해 주기도 해요. <b>差不多五个小时，太多了</b>: 수 앞의 差不多는 "대략"이에요.'
+        '앱은 <b>软件</b>(구어로는 "App"도). 가입은 <b>注册</b>, 친구가 <b>我教你</b>(알려 줄게)라고 해 주기도 해요. <b>差不多五个小时，太多了</b>: 수 앞의 差不多는 "대략"이에요.'
       ] }
     }
   ]
