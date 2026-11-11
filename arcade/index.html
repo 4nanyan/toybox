@@ -778,8 +778,8 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.10"></script>
-  <script src="../shared/review.js?v=2026-11-10.2"></script>
+  <script src="i18n.js?v=2026-11-11.21"></script>
+  <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
     'use strict';
@@ -800,7 +800,11 @@
 
     // ---------- Courses and tracks ----------
     // Course tabs use each language's own name: Latin script first (alphabetical), then other scripts in Unicode order
-    const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko });
+    // German names, by the English one (names that are the same in German, such as HSK 1, are not listed)
+    const DE_NAMES = { 'A1 words': 'A1-Wörter', 'A2 words': 'A2-Wörter', 'B1 words': 'B1-Wörter', 'B2 words': 'B2-Wörter',
+      'C1 words': 'C1-Wörter', 'C2 words': 'C2-Wörter', 'Everyday and screen': 'Alltag und Bildschirm', 'Idioms and sayings': 'Redewendungen und Sprichwörter',
+      'My review boxes': 'Meine Boxen', 'Pinyin tones': 'Pinyin-Töne' };
+    const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko, de: DE_NAMES[en] || en });
     const ALL_COURSES = [
       // English and French: word packs like the other languages (the sentence packs were too long for the lanes)
       { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
@@ -981,7 +985,9 @@
     const FALL_BEATS = { script: 6, tones: 6, zh: 8, sent: 14 };
 
     // ---------- Language and prefs ----------
-    const LANG_IDS = I18N.langs.map(l => l.id);
+    // A language marked hidden (German, until its content is ready) is neither offered nor detected
+    const LANGS = I18N.langs.filter(l => !l.hidden);
+    const LANG_IDS = LANGS.map(l => l.id);
     function detectLang() {
       let stored = null;
       try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
@@ -1417,7 +1423,7 @@
     // Topic names of the sentence parts come from the sentence app's own translations
     let KIND_NAMES = null;
     async function loadKindNames() {
-      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-11.9', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
+      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-11.21', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
     }
     function topicName(t, topic) {
       if (!topic) return '';
@@ -1451,7 +1457,9 @@
       if (t.kind === 'sent') {
         const col = c.lang === 'en' ? 0 : 1;
         // The translation shown under the sentence: the UI language, or English when the UI is the language being played
-        const tcol = SCOL[lang] === col ? (col === 0 ? 1 : 0) : SCOL[lang];
+        // (a UI language without a column, German for now, reads English)
+        const ui = SCOL[lang] !== undefined ? SCOL[lang] : SCOL.en;
+        const tcol = ui === col ? (col === 0 ? 1 : 0) : ui;
         const rows = Object.values(data.rows).flat();
         const chunks = rows.map(r => chunkOf(r[col]));
         // Sentences that differ only in the key phrase: those phrases must not be wrong options for each other
@@ -1578,7 +1586,7 @@
       $('sheet-x').textContent = '✕'; $('sheet-x').setAttribute('aria-label', T.close);
       if ($('sheet').open) renderSheet();
       $('lang').setAttribute('aria-label', T.language);
-      $('lang').innerHTML = I18N.langs.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === pageLang ? 'selected' : ''}>${l.name}</option>`).join('');
+      $('lang').innerHTML = LANGS.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === pageLang ? 'selected' : ''}>${l.name}</option>`).join('');
       $('quit').setAttribute('aria-label', T.tracks);
       $('up').setAttribute('aria-label', T.prev);
       $('down').setAttribute('aria-label', T.next);

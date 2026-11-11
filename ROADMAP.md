@@ -789,6 +789,30 @@ factor.
      write a `de` column in place of `fr` (`@cols <taught> en de zh-Hans ja ko`; the app reads columns by name).
      The Chinese data reads meanings by position (`LI = { en: 0, fr: 1, ja: 2, ko: 3 }`): adding German there needs
      a new position, not the French one. Until a level has German, the page shows English for it.
+     **UI prepared 2026-11-11, not shown yet.** Every UI text has German (du, Duden spelling): shared/toybox.js
+     (TEXT, the catalog's course and step names, descriptions and lesson topics), shared/study.js, shared/review.js,
+     the i18n.js of sentences/, chinese/study/, review/, hangul/, hiragana/, arcade/ and placement/, and a German
+     section in privacy/. Hangul Studio and Hiragana Studio have German mnemonics, example meanings, look-alike tips
+     and readings in German spelling (ㅅ ss, ㅈ tsch/dsch, ㅐ ä, ㅡ ü (flach); し schi, ち tschi, や ja, わ ua).
+     Content that has no German shows English (sentence columns, Chinese meanings by position, notes, lessons,
+     goals, part titles, reading texts); the English course, which has no English column, shows its first other
+     language (French), and the lang attribute of a translation names the language actually shown.
+     **The switch:** German sits first in every language list with `hidden: true`, which keeps it out of the picker
+     and out of detection (a de browser or a saved `de` gets English): `{ id: 'de', name: 'Deutsch', hidden: true }`
+     in shared/toybox.js (LANGS) and in sentences/, chinese/study/, review/, hangul/, hiragana/ and arcade/ i18n.js;
+     `hidden: ['de']` in placement/i18n.js; `data-hidden` on the Deutsch option in privacy/index.html. To turn German
+     on, remove all three forms at once (search for `Deutsch`), bump `?v=` of the changed files, and test. When shown
+     the order is Deutsch, English, 中文（简体）, 中文（繁體）, 日本語, 한국어; English stays the default (pages that fall
+     back to the first language pick English, or 中文（简体） in the English course, never Deutsch). Turn it on once
+     the live courses have their German content, or earlier if English for the missing content is acceptable.
+     **German still missing** (`python3 shared/tools/missing_de.py`, per level; `--total` per course): texts of
+     the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
+     conversation line, note, lesson section, goal (why and can), part title and reading text once:
+     Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
+     spoken 157, character notes 65), Spanish 1,638 (A1 762, A2 760, sounds 116), Korean 1,564 (TOPIK 1 742, TOPIK 2
+     762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874 (A1 762, sounds
+     112), English and French C2 300: 15,196 in all. Drafts not yet linked: Spanish B1 755, TOPIK 3 739. Chinese counts
+     every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
   and up, Korean TOPIK 4 and up, French A2 and up, then the rest of Chinese.

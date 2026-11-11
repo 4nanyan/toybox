@@ -1,6 +1,8 @@
 // Level test (placement/): interface text in every UI language. A course does not offer the language it teaches.
 window.PLACE_I18N = {
-  names: { en: 'English', 'zh-Hans': '中文（简体）', 'zh-Hant': '中文（繁體）', ja: '日本語', ko: '한국어' },
+  names: { de: 'Deutsch', en: 'English', 'zh-Hans': '中文（简体）', 'zh-Hant': '中文（繁體）', ja: '日本語', ko: '한국어' },
+  // Prepared, not offered yet: neither in the picker nor detected (ROADMAP.md, Language plan)
+  hidden: ['de'],
   ui: {
     en: {
       title: 'Level test',
@@ -151,6 +153,36 @@ window.PLACE_I18N = {
       toCourse: '코스로 돌아가기',
       loadFailed: '단어를 불러오지 못했어요. 연결을 확인하고 다시 시도하세요.',
       noTest: '이 코스에는 아직 레벨 테스트가 없어요.'
+    },
+    de: {
+      title: 'Einstufungstest',
+      back: 'Zurück zum Kurs',
+      language: 'Sprache',
+      heading: c => `${c}: Wo solltest du anfangen?`,
+      points: ['Wähle, was jedes Wort bedeutet. Jedes Niveau fragt bis zu 6 Wörter ab.',
+        'Mit 5 richtigen Antworten steigst du ein Niveau auf; bei 2 falschen endet der Test dort.',
+        'Bestandene Niveaus werden als „Übersprungen“ markiert und zählen als erledigt. Ihre Wörter kommen erst in deine Wiederholung, wenn du sie übst.'],
+      minutes: 'Etwa 3 Minuten · nichts wird gespeichert, bevor du wählst',
+      start: 'Test starten',
+      now: n => `Aktuelles Ergebnis: bis ${n} übersprungen`,
+      clear: 'Ergebnis löschen',
+      cleared: 'Ergebnis gelöscht. Alle Etappen sind wieder wie vorher.',
+      ask: 'Was bedeutet das?',
+      idk: 'Weiß ich nicht',
+      count: (i, n) => `${i} / ${n}`,
+      startAt: n => `Fang bei ${n} an`,
+      allPassed: 'Du hast alle bisher verfügbaren Niveaus bestanden',
+      none: 'Fang von vorne an',
+      noneSub: 'Die ersten Etappen bauen genau das auf, was dieser Test abfragt.',
+      passed: 'Bestanden',
+      notPassed: 'Noch nicht',
+      score: (r, n) => `${r} von ${n} richtig`,
+      skipList: 'Zu überspringende Etappen',
+      apply: 'Diese überspringen und loslegen',
+      keep: 'Nichts überspringen',
+      toCourse: 'Zurück zum Kurs',
+      loadFailed: 'Die Wörter konnten nicht geladen werden. Prüfe die Verbindung und versuch es noch einmal.',
+      noTest: 'Für diesen Kurs gibt es noch keinen Einstufungstest.'
     }
   }
 };
