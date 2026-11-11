@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2 (+ lessons, reading); typing for HSK 1-6 | HSK 3+ lessons and reading; example parts beyond HSK 1 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-3 (+ lessons, reading); typing for HSK 1-6 | HSK 4+ lessons and reading; example parts beyond HSK 1 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2 | TOPIK 3 |
 | Spanish | Sounds and spelling; A1; A2 | B1 |
 | English | Sounds and spelling; A1 (C2 sentences from before) | A2 |
