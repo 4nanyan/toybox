@@ -745,8 +745,8 @@ continue the next unfinished step." Update the tables above when a step goes liv
     level live (build with catalog, copy the previous level page, link the step), e.g.
     `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
   - Example sentences for HSK 2-6 are being written in chunks of about 240 words: `chinese/data/src/hsk<N>-examples.<k>.txt`
-    (HSK 2: 1 chunk, 1-197; HSK 3: 2 chunks, 1-244 and 245-487; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5 and 6
-    still to start, about 6-7 chunks each). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
+    (HSK 2: 1 chunk, 1-197; HSK 3: 2 chunks, 1-244 and 245-487; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5: 6 chunks,
+    1-258, 259-516, 517-774, 775-1032, 1033-1290, 1291-1547; HSK 6 still to start, about 7 chunks of 241). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
     <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
     into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
     the catalog), bump data.js / toybox.js `?v=`, test, commit. Then delete the chunk files.
