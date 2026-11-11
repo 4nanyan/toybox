@@ -155,3 +155,12 @@ body .topbar { padding-top: env(safe-area-inset-top); }
    into a text box or menu when it is tapped (it does so below 16px) */
 html { touch-action: manipulation; }
 @supports (-webkit-touch-callout: none) { input, select, textarea { font-size: max(16px, 1em) !important; } }
+
+/* Finish screen: phrases to keep (tap to hear), under the can-do line */
+.keep { display: grid; gap: 6px; width: 100%; max-width: 34em; margin: 4px auto 6px; text-align: left; justify-items: stretch; box-sizing: border-box; }
+.keep .gx { width: 100%; box-sizing: border-box; }
+.keep h3 { margin: 0 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--text-2); }
+.keep .gx { background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.keep .gx-zh { font-size: 17px; font-weight: 700; }
+.keep .gx-py { font-size: 13px; color: var(--c-ink, var(--c)); font-weight: 600; }
+.keep-note { margin: 2px 2px 0; font-size: 12px; text-align: center; color: var(--text-3, var(--text-2)); }
