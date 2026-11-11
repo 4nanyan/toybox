@@ -400,7 +400,10 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     Question bars fall 6 / 5 / 5 / 4 beats (EASY to EXTREME) and the next starts as one lands. Around them the
     chart carries tap notes on and off the beat, holds and two-lane chords (per beat, on / off the beat, hold,
     chord: EASY 25% / 0 / 0 / 0, NORMAL 40% / 10% / 8% / 0, HARD 50% / 25% / 12% / 10%, EXTREME 60% / 40% / 15% /
-    20%; tuned by feel, no standard exists), never within 0.6 beat of a question landing. Chart notes score
+    20%; tuned by feel, no standard exists), never within 0.6 beat of a question landing.
+    Playable with two thumbs: never more than two notes to press at once; while a long note is held only
+    single taps come (no chord, no second long note). Checked on HSK 2-1 and 3-2 (EXTREME) and 1-1 (HARD):
+    at most 2 at once. Chart notes score
     300 / 200 / 100 with half the life swing and a small judgement over their lane; questions score as before.
     Fever and combo calls use 4x thresholds there. Timing windows: ±110/180/260, 90/150/230, 75/125/200,
     60/105/170 ms with EARLY / LATE; a timing offset in settings (±10 ms steps), and after a rush with 5+ hits
