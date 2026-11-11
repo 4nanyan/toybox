@@ -37,6 +37,7 @@
   // Without background music nothing keeps the audio going, so after spoken words, a call or the screen locking
   // iOS can leave it "interrupted" for good: if it is still not running at the next tap, it is built afresh there
   function unlock() {
+    mediaOn();
     // (one tap fires several of these events, so only a context still stuck a second after an earlier tap is rebuilt)
     if (ctx && !running() && stuckSince && Date.now() - stuckSince > 1000) {
       try { ctx.close(); } catch (e) {}
@@ -51,24 +52,45 @@
 
   // Keep-awake: a phone (above all with Bluetooth earphones) puts its audio output to sleep after a moment of
   // silence and needs a fraction of a second to wake, longer than a short effect lasts, so the effect is never
-  // heard. The background music used to keep it awake; now an inaudible signal (about -100 dB) does, from a tap
-  // until a minute without one, or until the page is hidden
+  // heard. The background music used to keep it awake; now a signal no one hears does, from a tap until a minute
+  // without one, or until the page is hidden: a 20 Hz tone at -50 dBFS, below the threshold of hearing at that
+  // pitch (ISO 226: about 78 dB SPL) even at full volume, but real sound, not near-silence that may count as none.
+  // On iPhones and iPads a silent looping media element also plays (as in the arcade): it holds the audio route
+  // for media playback, so Bluetooth earphones stay connected to the page
   const KEEP_MS = 60000;
+  const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && 'ontouchend' in document);
+  let media = null;
+  function silentWav() {
+    const n = 4000, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+    const w = (o, str) => [...str].forEach((c, i) => { b[o + i] = c.charCodeAt(0); });
+    w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true);
+    b.fill(128, 44);
+    return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+  }
+  function mediaOn() {
+    if (!IOS) return;
+    try {
+      if (!media) { media = document.createElement('audio'); media.src = silentWav(); media.loop = true; media.setAttribute('playsinline', ''); }
+      if (media.paused) { const pr = media.play(); if (pr) pr.catch(() => {}); }
+    } catch (e) {}
+  }
   function keepAwake() {
     if (!running() || document.hidden) return;
     clearTimeout(keepTimer);
     keepTimer = setTimeout(stopKeep, KEEP_MS);
     if (keep) return;
     try {
-      const src = ctx.createBufferSource(); src.buffer = noiseBuf; src.loop = true;
-      const g = ctx.createGain(); g.gain.value = 0.00001;
-      src.connect(g).connect(ctx.destination); src.start();
-      keep = src;
+      const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = 20;
+      const g = ctx.createGain(); g.gain.value = 0.003;
+      o.connect(g).connect(ctx.destination); o.start();
+      keep = o;
     } catch (e) { keep = null; }
   }
   function stopKeep() {
     clearTimeout(keepTimer);
     if (keep) { try { keep.stop(); } catch (e) {} keep = null; }
+    if (media) { try { media.pause(); } catch (e) {} }
   }
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopKeep(); });
 
