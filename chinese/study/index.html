@@ -292,7 +292,7 @@
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
-  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-11.1">
+  <link rel="stylesheet" href="../../shared/study.css?v=2026-11-11.3">
   <script src="../../shared/study.js?v=2026-11-11.1" defer></script>
 </head>
 <body>
@@ -312,7 +312,7 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-08.7"></script>
+  <script src="i18n.js?v=2026-11-11.1"></script>
   <script src="../data/goals.js?v=2026-11-10.4"></script>
   <script src="../data/word-notes.js?v=2026-11-10.1"></script>
   <script src="../../shared/review.js?v=2026-11-10.2"></script>
@@ -1079,13 +1079,23 @@
       return k ? `?set=zh-${D.id}-${k}-1` : null;
     }
 
+    // Three items from the part to take away, each tap to hear: the ones missed on the way first, else three spread
+    // through the part
+    function keepHtml() {
+      const slips = items.filter(it => qz.missed.has(it.key));
+      const pick3 = slips.length ? slips.slice(0, 3) : [0, Math.floor(items.length / 2), items.length - 1].map(i => items[i]).filter((it, i, a) => it && a.indexOf(it) === i);
+      if (!pick3.length || !pick3.every(it => it.zh)) return '';
+      return `<section class="keep"><h3>${esc(slips.length ? T.againTitle : T.keepTitle)}</h3>${pick3.map(it => `
+        <button type="button" class="gx" data-say="${esc(sayText(it))}" aria-label="${esc(T.play || '')}: ${esc(it.zh)}"><span class="gx-zh" lang="zh-CN">${esc(isCloze() ? full(it) : it.zh)}</span>${it.py ? `<span class="gx-py">${esc(it.py)}</span>` : ''}<span class="gx-mean">${esc(quizMean(it))}</span></button>`).join('')}
+        <p class="keep-note">${esc(T.keepTap)}</p></section>`;
+    }
     function doneHtml() {
       const nextHref = nextPartHref();
       const stats = qz.answers ? `<p>${esc(T.stats(qz.answers, Math.round((qz.right / qz.answers) * 100)))}</p>` : '';
       const g = goalOf();
       const can = g ? `<p class="goal-done">${ICON_CHECK}<span><b>${esc(T.nowCan)}</b>${esc(g.can[lang] || g.can.en)}</span></p>` : '';
       return `<div class="done">
-        <h2>${esc(T.allMastered(items.length))}</h2>${can}${stats}
+        <h2>${esc(T.allMastered(items.length))}</h2>${can}${keepHtml()}${stats}
         <div class="actions">
           ${nextHref ? `<a class="btn-solid" href="${nextHref}">${esc(T.nextPart)}</a>` : ''}
           <button type="button" class="btn-soft" id="review">${esc(T.review)}</button>

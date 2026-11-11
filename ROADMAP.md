@@ -580,6 +580,8 @@ The brand line is drawn as SVG from Nunito ExtraBold outlines (Google Fonts, SIL
 outlines of this one sentence are used, no font file ships), to match the wordmark's rounded strokes.
 The arcade's music is on by default and starts on the first tap or key press, since browsers allow no sound before
 one; turning it off is remembered (the arcade's prefs). Learning pages have no music.
+Finish screen (2026-11-11): under the can-do line, three phrases to keep, each a tap to hear (sentences app and
+Chinese app): the ones missed on the way first ("worth another look"), else three spread through the part.
 Study apps share one mastered moment: when a card is just mastered, the Next button reads "✓ Mastered! →" (soft
 green, `.mastered-next`, `masteredNext` text) in Hiragana, Hangul, Chinese and sentences; otherwise it is plain Next.
 Study app top bars keep only Back, the mode tabs (where an app has them) and Settings; music and sound are

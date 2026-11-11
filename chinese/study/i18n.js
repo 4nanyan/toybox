@@ -8,6 +8,7 @@ window.I18N = {
   ],
   ui: {
     en: {
+      keepTitle: 'Phrases to keep', againTitle: 'Worth another look', keepTap: 'Tap one to hear it again.',
       kinds: { words: 'Words', typing: 'Typing practice', reading: 'Reading and listening', chars: 'Characters', grammar: 'Grammar', examples: 'Example sentences', tones: 'Tones', initials: 'Initials', finals: 'Finals', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', talk: 'Conversation' },
       toneNames: ['Neutral tone · light and short', '1st tone · high and level', '2nd tone · rising', '3rd tone · low, dipping', '4th tone · falling'],
       qTone: 'Which tone do you hear?',
@@ -82,6 +83,7 @@ window.I18N = {
       loadFailed: 'Could not load this part. Check the connection and try again.'
     },
     fr: {
+      keepTitle: 'Expressions à retenir', againTitle: 'À revoir', keepTap: 'Touchez-en une pour la réécouter.',
       kinds: { words: 'Vocabulaire', typing: 'Saisie au clavier', reading: 'Lecture et écoute', chars: 'Caractères', grammar: 'Grammaire', examples: 'Phrases d’exemple', tones: 'Tons', initials: 'Initiales', finals: 'Finales', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', talk: 'Conversation' },
       toneNames: ['Ton neutre · léger et bref', '1er ton · haut et plat', '2e ton · montant', '3e ton · bas, qui plonge', '4e ton · descendant'],
       qTone: 'Quel ton entendez-vous ?',
@@ -156,6 +158,7 @@ window.I18N = {
       loadFailed: 'Impossible de charger cette partie. Vérifiez la connexion et réessayez.'
     },
     ja: {
+      keepTitle: '覚えておきたい表現', againTitle: 'もう一度見ておきたい表現', keepTap: 'タップしてもう一度聞けます。',
       kinds: { words: '語彙', typing: 'タイピング練習', reading: '読解と聴解', chars: '漢字', grammar: '文法', examples: '例文', tones: '声調', initials: '声母', finals: '韻母', idioms: '成語', phrases: 'ことわざと口語', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', talk: '場面別会話' },
       toneNames: ['軽声 · 軽く短く', '第1声 · 高く平ら', '第2声 · 上がる', '第3声 · 低く抑える', '第4声 · 下がる'],
       qTone: '聞こえた声調はどれ？',
@@ -230,6 +233,7 @@ window.I18N = {
       loadFailed: 'このパートを読み込めませんでした。接続を確認してもう一度お試しください。'
     },
     ko: {
+      keepTitle: '기억해 둘 표현', againTitle: '한 번 더 볼 표현', keepTap: '눌러서 다시 들어 보세요.',
       kinds: { words: '어휘', typing: '타이핑 연습', reading: '읽기와 듣기', chars: '한자', grammar: '문법', examples: '예문', tones: '성조', initials: '성모', finals: '운모', idioms: '성어', phrases: '속담과 구어', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', talk: '상황 회화' },
       toneNames: ['경성 · 가볍고 짧게', '1성 · 높고 평평하게', '2성 · 올라가게', '3성 · 낮게 눌러서', '4성 · 뚝 떨어지게'],
       qTone: '들리는 성조는?',
