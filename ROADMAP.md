@@ -258,13 +258,9 @@ set the scope, but every new step should also pass this check: is it short, vari
   there is room (a long question starts at the top and scrolls inside, "safe" centring) (Hiragana and Hangul, whose card holds its answers, use `.holds-answers`), and the answer, the explanation and Next rise in a bottom sheet
   (`.answer-sheet.up`). `shared/study.js` turns long answers (over 16
   characters: conversation replies, sentences) into a row of large cards to swipe, one at a time, with numbered
-  circles 1-4 under it; tap the one you want (keys 1-4 still work), or swipe it
-  up (finger or mouse) like sending a message: a copy of the card follows the finger one to one, clicks ready past
-  64 px (course-coloured edge, a short buzz on phones that can vibrate), and on release shoots up and docks under the
-  question, where it turns green or red and stays until the next question (its place in the row stays empty); let go
-  early and it springs back. The row itself never moves, so sideways swiping keeps working natively. On a laptop a two-finger swipe up on the trackpad (no click)
-  sends the card the same way, with natural scrolling on or off (the direction the gesture starts in counts as up). In "put the words in order" questions the build area
-  and the tiles fold away under one button ("단어 조각 펼치기 / 접기"): each question starts folded so it is read first,
+  circles 1-4 under it; tap the one you want (keys 1-4 still work). Choosing by swiping a card up was taken out (2026-11-11): it was
+  easy to set off while scrolling. In "put the words in order" questions the build area
+  and the tiles fold away under one button ("단어 조각 펼치기 / 접기"): a question starts with its tiles out unless it does not fit beside them,
   and once opened they stay open while the same question is on screen. Answers in the 2x2 grid all have one height (76 px, 64 px on short
   screens, room for two lines), so a long meaning never makes its box or row taller, and a note in brackets at the
   end of a meaning ("아기, 자기 (애칭)") is set smaller and paler. A kind with a single part shows no part number in
