@@ -1136,7 +1136,6 @@
       <header class="top">
         ${back}
         <span class="top-tools">
-        <button type="button" class="cafe-btn" id="cafe-btn" aria-pressed="false" aria-label="Music"></button>
         <label class="lang">
           ${ICON_GLOBE}
           <select id="lang" aria-label="${TEXT[lang].language}">
@@ -1602,7 +1601,6 @@
   function render() {
     document.documentElement.lang = lang;
     const app = document.getElementById('app');
-    setTimeout(() => { if (window.ToyboxCafe) ToyboxCafe.sync(); });
     app.innerHTML = page === 'level' ? renderLevel() : page === 'course' ? renderCourse() : renderHome();
     app.querySelector('#lang').addEventListener('change', e => {
       lang = e.target.value;
@@ -1737,12 +1735,6 @@
       render();
     };
     document.head.appendChild(rv);
-  }
-  // The same lo-fi cafe music as the study apps (one shared on/off setting); the arcade has its own
-  if (!window.ToyboxCafe) {
-    const sc = document.createElement('script');
-    sc.src = `${root}shared/cafe.js?v=2026-11-02.2`;
-    document.head.appendChild(sc);
   }
   // Coming back with the browser's back button can show a cached page; refresh the progress
   window.addEventListener('pageshow', e => { if (e.persisted) render(); });
