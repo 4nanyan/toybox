@@ -9,7 +9,7 @@ window.I18N = {
   ],
   ui: {
     en: {
-      course: { chinese: 'Chinese', english: 'English', french: 'French', japanese: 'Japanese', korean: 'Korean' },
+      course: { chinese: 'Chinese', english: 'English', french: 'French', japanese: 'Japanese', korean: 'Korean', spanish: 'Spanish' },
       title: c => `${c} review`, more: c => `${c}: more review`, back: 'Back', language: 'Language', pinyin: 'Pinyin', play: 'Listen',
       soundOn: 'Sound on', soundOff: 'Sound off', settings: 'Settings', loading: 'Loading…', loadFailed: 'Could not load the items. Check the connection and try again.',
       qMeaning: 'What does it mean?', qHanzi: 'Which word means this?', qBlank: 'Fill in the blank', qReply: 'Choose the best reply',
@@ -26,7 +26,7 @@ window.I18N = {
       hint: '<kbd>1</kbd>–<kbd>4</kbd> to answer · <kbd>Enter</kbd> for next'
     },
     fr: {
-      course: { chinese: 'chinois', english: 'anglais', french: 'français', japanese: 'japonais', korean: 'coréen' },
+      course: { chinese: 'chinois', english: 'anglais', french: 'français', japanese: 'japonais', korean: 'coréen', spanish: 'espagnol' },
       title: c => `Révision de ${c}`, more: c => `Révision de ${c} en plus`, back: 'Retour', language: 'Langue', pinyin: 'Pinyin', play: 'Écouter',
       soundOn: 'Son activé', soundOff: 'Son coupé', settings: 'Réglages', loading: 'Chargement…', loadFailed: 'Impossible de charger les éléments. Vérifiez la connexion et réessayez.',
       qMeaning: 'Que signifie ce mot ?', qHanzi: 'Quel mot a ce sens ?', qBlank: 'Complétez la phrase', qReply: 'Choisissez la meilleure réponse',
@@ -43,7 +43,7 @@ window.I18N = {
       hint: '<kbd>1</kbd>–<kbd>4</kbd> pour répondre · <kbd>Entrée</kbd> pour continuer'
     },
     'zh-Hans': {
-      course: { chinese: '中文', english: '英语', french: '法语', japanese: '日语', korean: '韩语' },
+      course: { chinese: '中文', english: '英语', french: '法语', japanese: '日语', korean: '韩语', spanish: '西班牙语' },
       title: c => `${c}复习`, more: c => `${c}追加复习`, back: '返回', language: '语言', pinyin: '拼音', play: '听',
       soundOn: '声音开', soundOff: '声音关', settings: '设置', loading: '加载中…', loadFailed: '无法加载内容。请检查网络后重试。',
       qMeaning: '是什么意思？', qHanzi: '哪个词是这个意思？', qBlank: '填空', qReply: '选择最合适的回答',
@@ -60,7 +60,7 @@ window.I18N = {
       hint: '按 <kbd>1</kbd>–<kbd>4</kbd> 作答 · <kbd>Enter</kbd> 下一题'
     },
     ja: {
-      course: { chinese: '中国語', english: '英語', french: 'フランス語', japanese: '日本語', korean: '韓国語' },
+      course: { chinese: '中国語', english: '英語', french: 'フランス語', japanese: '日本語', korean: '韓国語', spanish: 'スペイン語' },
       title: c => `${c}の復習`, more: c => `${c}の追加復習`, back: '戻る', language: '言語', pinyin: 'ピンイン', play: '聞く',
       soundOn: '音あり', soundOff: '音なし', settings: '設定', loading: '読み込み中…', loadFailed: '読み込めませんでした。接続を確認して、もう一度お試しください。',
       qMeaning: '意味はどれ？', qHanzi: 'この意味の語はどれ？', qBlank: '空欄を埋めよう', qReply: 'ふさわしい返事はどれ？',
@@ -77,7 +77,7 @@ window.I18N = {
       hint: '<kbd>1</kbd>–<kbd>4</kbd> で回答 · <kbd>Enter</kbd> で次へ'
     },
     ko: {
-      course: { chinese: '중국어', english: '영어', french: '프랑스어', japanese: '일본어', korean: '한국어' },
+      course: { chinese: '중국어', english: '영어', french: '프랑스어', japanese: '일본어', korean: '한국어', spanish: '스페인어' },
       title: c => `${c} 복습`, more: c => `${c} 추가 복습`, back: '뒤로', language: '언어', pinyin: '병음', play: '듣기',
       soundOn: '소리 켜짐', soundOff: '소리 꺼짐', settings: '설정', loading: '불러오는 중…', loadFailed: '불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.',
       qMeaning: '뜻이 뭘까요?', qHanzi: '이 뜻의 단어는?', qBlank: '빈칸을 채우세요', qReply: '알맞은 대답은?',
