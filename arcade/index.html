@@ -649,7 +649,12 @@
     .sliden.holding .s-glow { opacity: 0.45; }
     .sliden.holding .s-body { opacity: 0.95; }
     .sliden.holding .s-puck { opacity: 1; filter: drop-shadow(0 0 10px var(--hot)); }
-    .sliden.lost .s-glow { opacity: 0; } .sliden.lost .s-body { opacity: 0.45; } .sliden.lost .s-puck { opacity: 0.5; }
+    /* Off the path (inside the grace): no glow and no puck, only followed slides light up */
+    .sliden.lost .s-glow { opacity: 0; } .sliden.lost .s-body { opacity: 0.45; } .sliden.lost .s-puck { opacity: 0; filter: none; }
+    /* Broken: grey, falling on past the line */
+    .sliden.broken .s-glow, .sliden.broken .s-puck, .sliden.broken .s-head { display: none; }
+    .sliden.broken .s-body { stroke: #8a8699; opacity: 0.55; }
+    .sliden.broken .s-core { stroke: #c9c5d8; opacity: 0.5; stroke-dasharray: 6 8; }
     .rnote.sliden.hit { animation: slideOut 0.3s ease-out forwards; }
     .rnote.sliden.missed { animation: slideMiss 0.45s ease-in forwards; }
     @keyframes slideOut { 40% { filter: brightness(1.7); } to { opacity: 0; filter: brightness(1.7); } }
@@ -2252,8 +2257,30 @@
       // Off the path (or let go) near the end counts as held to the end, as for holds
       if (now >= n.tail - G.win[1]) { n.done = true; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.onLane, true); return true; }
       if (!n.offSince) { n.offSince = now; n.el.classList.add('lost'); }
-      if (now - n.offSince > SLIDE_GRACE) { n.done = true; n.el.classList.remove('holding', 'lost'); fillerJudge('MISS', n, n.onLane, true); return true; }
+      if (now - n.offSince > SLIDE_GRACE) { breakSlide(n, now, n.onLane); return true; }
       return false;
+    }
+    // A slide let go or left: it turns grey and falls on past the line with the part not yet played, so the miss is
+    // seen; it no longer takes input (it is done) and is drawn by ghostFrame until it leaves the stage
+    function breakSlide(n, now, lane) {
+      n.g0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0;
+      n.done = true; n.ghost = true; n.holding = false;
+      n.el.classList.remove('holding', 'lost'); n.el.classList.add('broken');
+      (G.ghosts = G.ghosts || []).push(n);
+      fillerJudge('MISS', n, lane, true);
+    }
+    function ghostFrame(now, ly, sp) {
+      if (!G.ghosts || !G.ghosts.length) return;
+      const H = stageH || $('stage').clientHeight;
+      G.ghosts = G.ghosts.filter(n => {
+        const h = TAP_H + (n.tail - n.arrive - n.g0) * sp;
+        drawSlide(n, n.g0, h, sp);
+        const y = snap(ly - (n.arrive + n.g0 - now) * sp + (n.g0 ? TAP_H / 2 : 0) - h);
+        n.el.style.transform = `translate3d(0, ${y}px, 0)`;
+        if (y < H) return true;
+        n.el.remove();
+        return false;
+      });
     }
     // Draws a slide from r0 (ms after its head reached the line) to its end, in an element h px tall
     function drawSlide(n, r0, h, sp) {
@@ -2384,7 +2411,7 @@
           const y = snap(bottom - h);
           n.y = y;
           n.el.style.transform = `translate3d(0, ${y}px, 0)`;
-          if (!n.holding && now > n.arrive + late) { n.done = true; fillerJudge('MISS', n, null); }
+          if (!n.holding && now > n.arrive + late) breakSlide(n, now, null);
           return;
         }
         if (n.kind === 'hold') {
@@ -2404,6 +2431,7 @@
         }
       });
       G.rnotes = G.rnotes.filter(n => !n.done);
+      ghostFrame(now, ly, sp);
       rushPads();
     }
     // ---------- The rhythm chart around the questions ----------
@@ -2520,7 +2548,7 @@
         if (G.combo >= 5) shatter(G.combo);
         G.combo = 0; Audio.scratch(); buzz([20, 30, 20]);
       }
-      if (n.el && (!ok || n.kind === 'tap' || tail)) {
+      if (n.el && !n.ghost && (!ok || n.kind === 'tap' || tail)) {
         n.el.style.setProperty('--y', `${(n.y || 0).toFixed(1)}px`);
         n.el.classList.add(ok ? 'hit' : 'missed');
         const el = n.el; setTimeout(() => el.remove(), ok ? 220 : 450);
@@ -3120,7 +3148,7 @@
       const gap = performance.now() - G.pausedAt;
       G.start += gap;
       if (G.note) G.note.born += gap;
-      if (G.rush) { if (G.chartT) G.chartT += gap; if (G.nextBorn) G.nextBorn += gap; G.rnotes.forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
+      if (G.rush) { if (G.chartT) G.chartT += gap; if (G.nextBorn) G.nextBorn += gap; G.rnotes.concat(G.ghosts || []).forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
       G.pausedAt = null;
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {
