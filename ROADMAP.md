@@ -760,14 +760,32 @@ continue the next unfinished step." Update the tables above when a step goes liv
 Chosen by where learners spend on apps (Sensor Tower 2025: United States, China, Japan, Korea, then the United
 Kingdom, Germany, Taiwan, France) and what they learn there (Duolingo Language Report 2024). Competition is not a
 factor.
-- **UI languages:** English, 中文（简体）, 日本語, 한국어 now. French was taken out of every picker (its texts and
-  columns stay, unused; a saved or browser French falls back to English). To add, in this order:
-  1. **中文（繁體） (zh-Hant, Taiwan and Hong Kong):** generated from the zh-Hans texts at build time with OpenCC
-     (s2tw: Taiwan standard characters, words left as they are, so it reads naturally in Hong Kong too; words strongly
-     tied to one region, e.g. 軟體/軟件, are avoided; Apache-2.0, to be listed in LICENSE), then read through; a separate
-     Hong Kong version (zh-Hant-HK, s2hk) only if Hong Kong users grow; detection maps
-     zh-TW, zh-HK and zh-Hant to it (today they map to zh-Hans).
-  2. **Deutsch (de):** the UI strings first, then the content translations level by level. New sentence levels
+- **UI languages:** English, 中文（简体）, 中文（繁體）, 日本語, 한국어 now. French was taken out of every picker (its texts
+  and columns stay, unused; a saved or browser French falls back to English).
+  - **中文（繁體） (zh-Hant, Taiwan and Hong Kong): live 2026-11-11.** It has no texts of its own: every page reads the
+    zh-Hans texts and data, sets `<html lang="zh-Hant">`, and shared/hant.js converts the page's text nodes and
+    aria-label/title/placeholder/alt attributes whose nearest `[lang]` is zh-Hant (a MutationObserver; switching back
+    restores the zh-Hans text). The conversion is OpenCC 1.4.2 s2tw (Taiwan standard characters, words left as they
+    are, so it reads naturally in Hong Kong too); shared/hant.js keeps only the mappings the site's zh-Hans text needs
+    (about 770 characters and 250 phrases, 16 KB) and matches OpenCC on every scanned text. Pages load it only when
+    the page language is zh-Hant (the page stays hidden until it has loaded). Taught text carries its own lang (ja,
+    zh-CN, ko, es, en, fr) and is never converted, nor is anything inside `translate="no"`; Japanese kanji words quoted
+    in the Chinese notes (学生です) stay as written when they sit next to kana. Detection: zh-TW, zh-HK, zh-MO and
+    zh-Hant browsers get zh-Hant, other zh get zh-Hans; the choice is saved as `zh-Hant` under `toybox-lang`. The
+    Chinese course (chinese/study, review and placement for Chinese) offers neither Chinese script.
+    **When zh-Hans text changes** (UI i18n files, shared/*.js, sentences/data, part titles): in a scratch folder
+    outside the repo `npm pack opencc@1.4.2 && tar xzf opencc-1.4.2.tgz`, then from the repo root
+    `python3 shared/tools/build_hant.py <scratch>/package/data/dictionary` and bump `shared/hant.js?v=` where it is
+    loaded (shared/toybox.js, sentences/, review/, hangul/, hiragana/, arcade/, placement/, privacy/). A new page with
+    a picker copies the `loadHant` lines of one of those pages.
+    Still to do: a read-through by a Taiwan reader. s2tw keeps mainland words, so some zh-Hans words read as
+    mainland usage in Taiwan (counts of scanned texts: 公交 58, 地铁 40, 手机 33, 信息 18, 网络 13, 出租车 13,
+    屏幕 10, 设置 7, 打车 5, 土豆 4 (a peanut in Taiwan), 软件 3, 视频 2, 下载 2); where a neutral word exists, prefer
+    it in the zh-Hans text. A few Japanese words in the Japanese course's Chinese notes that are not next to kana
+    (学生 读 がくせい, 一万 读 いちまん) are converted; wrapping them in `<b>` in the notes would keep them. A separate Hong
+    Kong version (zh-Hant-HK, s2hk) only if Hong Kong users grow.
+  To add next:
+  1. **Deutsch (de):** the UI strings first, then the content translations level by level. New sentence levels
      write a `de` column in place of `fr` (`@cols <taught> en de zh-Hans ja ko`; the app reads columns by name).
      The Chinese data reads meanings by position (`LI = { en: 0, fr: 1, ja: 2, ko: 3 }`): adding German there needs
      a new position, not the French one. Until a level has German, the page shows English for it.

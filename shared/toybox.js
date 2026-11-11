@@ -11,6 +11,7 @@
   const LANGS = [
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
+    { id: 'zh-Hant', name: '中文（繁體）' },
     { id: 'ja', name: '日本語' },
     { id: 'ko', name: '한국어' }
   ];
@@ -323,7 +324,10 @@
     }
   };
 
-  // Text fields are keyed by language id; English is the fallback
+  // zh-Hant (Traditional Chinese) reads the zh-Hans texts; shared/hant.js converts them on the page
+  TEXT['zh-Hant'] = TEXT['zh-Hans'];
+
+  // Text fields are keyed by language id; English is the fallback (zh-Hant falls back to zh-Hans first)
   // A level step made of small parts (about 50 items each) that share one study app.
   // counts: { words: [49, 49], chars: [50], grammar: [44] }
   // titles (optional): { kind: [name in every language, …] }, a short name for each part saying what is in it
@@ -856,19 +860,33 @@
   const OFFERED = id => LANGS.some(l => l.id === id);
   function detectLang() {
     try {
-      const stored = (localStorage.getItem(LANG_KEY) || '').replace(/^zh-Hant.*/, 'zh-Hans');
+      const stored = localStorage.getItem(LANG_KEY) || '';
       if (stored && TEXT[stored] && OFFERED(stored)) return stored;
     } catch (e) {}
     for (const l of navigator.languages || [navigator.language || 'en']) {
       const x = l.toLowerCase();
-      const id = x.startsWith('zh') ? 'zh-Hans' : x.split('-')[0];
+      // Traditional Chinese for zh-Hant, Taiwan, Hong Kong and Macao; Simplified for every other Chinese
+      const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
       if (TEXT[id] && OFFERED(id)) return id;
     }
     return 'en';
   }
 
   let lang = detectLang();
-  const pick = field => field[lang] || field.en;
+  const pick = field => field[lang] || (lang === 'zh-Hant' && field['zh-Hans']) || field.en;
+
+  // zh-Hant: shared/hant.js converts the page's zh-Hans text; the page stays hidden until it has loaded
+  function loadHant() {
+    if (lang !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
+    const de = document.documentElement, show = () => { de.style.visibility = ''; };
+    de.style.visibility = 'hidden';
+    const s = document.createElement('script');
+    s.id = 'hant-js';
+    s.src = `${document.body.dataset.root || ''}shared/hant.js?v=2026-11-11.1`;
+    s.onload = s.onerror = show;
+    setTimeout(show, 4000);
+    document.head.appendChild(s);
+  }
 
   // Ask the browser not to clear saved progress when space runs low
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
@@ -1186,7 +1204,7 @@
         <label class="lang">
           ${ICON_GLOBE}
           <select id="lang" aria-label="${TEXT[lang].language}">
-            ${LANGS.map(l => `<option value="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('')}
+            ${LANGS.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('')}
           </select>
         </label>
         </span>
@@ -1547,7 +1565,7 @@
       <main class="split" style="${colorVars(course)}">
         <div class="split-side">
         <section class="banner">
-          <span class="banner-glyph ${course.glyphClass}" aria-hidden="true">${course.glyph}</span>
+          <span class="banner-glyph ${course.glyphClass}" lang="${GLYPH_LANG[course.id] || 'en'}" aria-hidden="true">${course.glyph}</span>
           <h1>${pick(course.name)}</h1>
           <p>${pick(course.goal)}</p>
           <div class="banner-progress">
@@ -1636,7 +1654,7 @@
       <main class="split" style="${colorVars(course)}">
         <div class="split-side">
         <section class="banner">
-          <span class="banner-glyph ${course.glyphClass}" aria-hidden="true">${course.glyph}</span>
+          <span class="banner-glyph ${course.glyphClass}" lang="${GLYPH_LANG[course.id] || 'en'}" aria-hidden="true">${course.glyph}</span>
           <h1>${pick(step.name)}</h1>
           <p>${pick(step.desc)}</p>
           <div class="banner-progress">
@@ -1671,6 +1689,7 @@
   function render() {
     loadSkips();
     document.documentElement.lang = lang;
+    loadHant();
     const app = document.getElementById('app');
     app.innerHTML = page === 'level' ? renderLevel() : page === 'course' ? renderCourse() : renderHome();
     app.querySelector('#lang').addEventListener('change', e => {

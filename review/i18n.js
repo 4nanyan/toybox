@@ -3,6 +3,7 @@ window.I18N = {
   langs: [
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
+    { id: 'zh-Hant', name: '中文（繁體）' },
     { id: 'ja', name: '日本語' },
     { id: 'ko', name: '한국어' }
   ],

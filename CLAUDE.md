@@ -12,9 +12,11 @@ This repository is public. Never put personal or sensitive information in it:
 - Keep the owner's nationality, native language and location unguessable: English is the base
   language, and other languages are added together for every supported language, never one alone.
 - Language pickers list languages by their own names: Latin-script names first in
-  alphabetical order, then other scripts in Unicode order. Currently: English, 中文（简体）, 日本語, 한국어.
-  Planned (ROADMAP.md, language plan): Deutsch and 中文（繁體）, giving Deutsch, English, 中文（简体）, 中文（繁體）,
-  日本語, 한국어. French is no longer a UI language (2026-11-11): its texts and data columns stay in the files,
+  alphabetical order, then other scripts in Unicode order. Currently: English, 中文（简体）, 中文（繁體）, 日本語,
+  한국어. Planned (ROADMAP.md, language plan): Deutsch, giving Deutsch, English, 中文（简体）, 中文（繁體）, 日本語,
+  한국어. 中文（繁體） (zh-Hant) has no texts of its own: pages read the zh-Hans texts and shared/hant.js converts
+  them (regenerate it with shared/tools/build_hant.py when zh-Hans text changes; taught text keeps its own lang so
+  it is never converted). French is no longer a UI language (2026-11-11): its texts and data columns stay in the files,
   unused; new content does not need French. English is the default. A learning app leaves out the language it
   teaches (Hiragana Studio has no 日本語, Hangul Studio has no 한국어, the English course has no English). Spanish and
   French are courses, not UI languages: their pages offer every UI language.
