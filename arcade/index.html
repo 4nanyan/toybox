@@ -686,8 +686,18 @@
     .lane.pad:not(.has-ans) .key { left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 18px; }
     .pad-text { display: block; width: 100%; font-size: 17px; font-weight: 800; line-height: 1.15; text-align: center; word-break: break-word; }
     .lane.pad.has-ans { box-shadow: inset 0 0 0 1.5px rgba(46, 230, 214, 0.45), 0 4px 0 #09080f; }
+    .kb { display: grid; gap: 8px; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .kb h4 { margin: 0; font-size: 15px; font-weight: 900; }
+    .kb-row { display: grid; grid-template-columns: 116px 1fr; gap: 10px; align-items: center; }
+    .kb-row p { margin: 0; font-size: 13px; line-height: 1.4; font-weight: 700; }
+    .kb-pic { display: grid; gap: 3px; justify-items: start; }
+    .kb-line { display: flex; align-items: center; gap: 3px; }
+    .kb-line b { font-size: 12px; color: var(--text-2); }
+    .kb kbd { min-width: 22px; height: 22px; padding: 0 5px; display: inline-grid; place-items: center; border-radius: 5px; font: 800 11px/1 inherit; color: var(--text);
+      background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line), 0 2px 0 rgba(0, 0, 0, 0.5); }
+    .kb-held { width: 34px; height: 6px; border-radius: 3px; background: rgba(var(--neon-rgb), 0.5); box-shadow: inset 0 0 0 1px var(--neon); }
     .rintro { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; padding: 16px; background: rgba(5, 4, 10, 0.86); }
-    .ri-card { width: min(420px, 100%); display: grid; gap: 12px; padding: 18px; border-radius: 20px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line), 0 20px 50px rgba(0,0,0,0.5); }
+    .ri-card { width: min(420px, 100%); max-height: 100%; overflow-y: auto; display: grid; gap: 12px; padding: 18px; border-radius: 20px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line), 0 20px 50px rgba(0,0,0,0.5); }
     .ri-card h2 { margin: 0 0 2px; font-size: 19px; font-weight: 900; }
     .ri-row { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: center; }
     .ri-row p { margin: 0; font-size: 14px; line-height: 1.45; font-weight: 700; }
@@ -701,7 +711,8 @@
     .ri-pads b { border-radius: 3px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
     .ri-pads b.on { background: var(--cyan); }
     @keyframes riFall { from { transform: translateY(-30px); opacity: 0.4; } to { transform: translateY(10px); } }
-    .ri-go { min-height: 52px; border-radius: 14px; font-size: 18px; font-weight: 900; color: var(--on-neon); background: linear-gradient(90deg, var(--neon), var(--hot)); }
+    /* the card scrolls on short screens; its button stays in sight at the bottom */
+    .ri-go { position: sticky; bottom: 0; min-height: 52px; border-radius: 14px; font-size: 18px; font-weight: 900; color: var(--on-neon); background: linear-gradient(90deg, var(--neon), var(--hot)); }
     .ri-flick { left: 24px; width: 28px; height: 10px; bottom: 26px; border-radius: 4px; background: linear-gradient(180deg, #fff, var(--hot)); box-shadow: 0 0 10px var(--hot); animation: riFlick 1.4s ease-in infinite; }
     .ri-flick::before { content: ''; position: absolute; left: 8px; top: -10px; width: 9px; height: 9px; border: solid #fff; border-width: 3px 0 0 3px; transform: rotate(45deg); }
     .ri-pic svg { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -824,7 +835,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.24"></script>
+  <script src="i18n.js?v=2026-11-11.25"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
@@ -983,7 +994,7 @@
         <section class="sheet-sec"><h3>${esc(T.offsetTitle)}</h3>
           <div class="offset-row"><button type="button" class="off-btn" data-offset="-10" aria-label="−10 ms">−</button><b class="off-val" aria-live="polite">${(prefs.offset || 0) > 0 ? '+' : ''}${prefs.offset || 0} ms</b><button type="button" class="off-btn" data-offset="10" aria-label="+10 ms">+</button></div>
           <p class="sheet-note">${esc(T.offsetHint)}</p></section>
-        <section class="sheet-sec"><h3>${esc(T.howTitle)}</h3><p>${esc(T.how)}</p><p class="sheet-note">${esc(T.tagline)}</p></section>
+        <section class="sheet-sec"><h3>${esc(T.howTitle)}</h3><p>${esc(T.how)}</p>${keysHtml()}<p class="sheet-note">${esc(T.tagline)}</p></section>
         <section class="sheet-sec">${sw('data-calm', prefs.calm, T.calm, T.calmHint)}</section>
         <section class="sheet-sec"><h3>${esc(T.lifeZero)}</h3>
           <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
@@ -2142,7 +2153,22 @@
 
     // ---------- Lane rush ----------
     // v2: shown again once to players who saw v1, for the flick and slide notes
-    const RUSH_INTRO = 'arcade-rush-intro-v2';
+    const RUSH_INTRO = 'arcade-rush-intro-v3';
+    // How to play on a keyboard, row by row, each with its keys drawn (the texts in T.keys: title, then one per row)
+    function keysHtml() {
+      const [title, ...rows] = T.keys || [];
+      if (!title) return '';
+      const k = x => `<kbd>${esc(x)}</kbd>`, row = keys => `<span class="kb-line">${keys.map(k).join('')}</span>`;
+      const pics = [
+        row(['1', '2', '3', '4']) + row(['Q', 'W', 'E', 'R']) + row(['←', '↑', '↓', '→']),
+        row(['1']),
+        `<span class="kb-line">${k('1')}<i class="kb-held"></i></span>`,
+        `<span class="kb-line">${k('1')}<b>+</b>${k('Space')}</span>`,
+        `<span class="kb-line">${k('1')}<b>→</b>${k('2')}</span>`,
+        row(['3'])
+      ];
+      return `<div class="kb"><h4>${esc(title)}</h4>${rows.map((t, i) => `<div class="kb-row"><span class="kb-pic" aria-hidden="true">${pics[i] || ''}</span><p>${esc(t)}</p></div>`).join('')}</div>`;
+    }
     // The rules card: drawn examples (a small note, a long note, a flick, a slide, a question bar over the answer pads)
     function rushIntro() {
       return new Promise(done => {
@@ -2155,10 +2181,11 @@
           ${r4 ? `<div class="ri-row"><span class="ri-pic"><i class="ri-flick"></i><i class="ri-line"></i></span><p>${esc(r4)}</p></div>` : ''}
           ${r5 ? `<div class="ri-row"><span class="ri-pic"><svg class="ri-slide" viewBox="0 0 76 64" aria-hidden="true"><path d="M26 46V32L50 18V2"/><circle cx="26" cy="46" r="5"/></svg><i class="ri-line"></i></span><p>${esc(r5)}</p></div>` : ''}
           <div class="ri-row"><span class="ri-pic"><i class="ri-bar"></i><i class="ri-line"></i><i class="ri-pads"><b></b><b class="on"></b><b></b><b></b></i></span><p>${esc(r3)}</p></div>
+          ${matchMedia('(hover: hover) and (pointer: fine)').matches ? keysHtml() : ''}
           <button type="button" class="ri-go">${esc(go)}</button></div>`;
         $('stage').appendChild(box);
         const btn = box.querySelector('.ri-go');
-        btn.focus();
+        btn.focus({ preventScroll: true });
         btn.addEventListener('click', () => { store.set(RUSH_INTRO, 1); box.remove(); done(); });
       });
     }
