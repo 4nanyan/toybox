@@ -2170,6 +2170,9 @@
     // No chart note near the moment a question bar lands (a bar already falling, or the next one, planned)
     const nearQuestion = (t0, t1) => { const pad = G.beatMs * 0.6, at = [...G.rnotes.filter(n => n.kind === 'qbar' && !n.done).map(n => n.arrive), G.nextBorn ? G.nextBorn + G.fallMs : -1e9];
       return at.some(x => x > t0 - pad && x < t1 + pad); };
+    // Long notes held at some moment in [t0, t1], and taps landing in it
+    const holdsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'hold' && n.arrive < t1 && n.tail > t0).length;
+    const tapsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'tap' && n.arrive >= t0 && n.arrive <= t1).length;
     function chartFill(now) {
       if (G.deckOut) return;
       const half = G.beatMs / 2, pad = G.beatMs * 0.4, F = FILL[G.diff];
@@ -2180,11 +2183,15 @@
         if (Math.random() >= (onBeat ? F.on : F.off) || nearQuestion(t, t)) continue;
         const free = shuffle([0, 1, 2, 3]).filter(l => !laneBusy(l, t - pad, t + pad));
         if (!free.length) continue;
-        const hold = Math.random() < F.hold;
+        // Playable with two thumbs: never more than two notes to press at once. While a long note is held only
+        // single taps come (no chord, no second long note); a long note starts only when no other is held
+        const holding = holdsOver(t - pad, t + pad);
+        if (holding >= 2) continue;
+        const hold = !holding && Math.random() < F.hold;
         const len = hold ? G.beatMs * (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1) : 0;
-        if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len))) continue;
+        if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len) || holdsOver(t - pad, t + len + pad) || tapsOver(t + G.beatMs * 0.25, t + len + pad) > 0)) continue;
         G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, el: null, done: false });
-        if (!hold && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, el: null, done: false });
+        if (!hold && !holding && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, el: null, done: false });
       }
     }
     function rushTap(lane, at) {
