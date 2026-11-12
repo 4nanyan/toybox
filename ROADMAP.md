@@ -15,7 +15,7 @@ dictation, goals, spaced review):
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-5 | Example parts for HSK 6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5 | TOPIK 6 |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
+| English | Sounds and spelling; A1; A2; B1; B2 (C2 sentences from before) | C1 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4 | N3 |
 
@@ -909,6 +909,23 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), English B2 live (`english/b2/`, `sentences/src/en-b2*.txt`): words 6 x 50 (business, work and money;
+  science, technology and the environment; politics, law and society; media, arts and culture; psychology, health and
+  relationships; B2 abstract verbs, collocations, phrasal verbs and connectors; no word of the A1-B1 word parts repeats),
+  grammar 2 x 40 (narrative tenses, future continuous and perfect, third and mixed conditionals, wish / if only / would
+  rather, the passive in every tense, it is said that / he is thought to, have / get something done; reported speech
+  with reporting verbs, relative clauses with prepositions and reduced relatives, must / can't / might / should /
+  needn't have, participle clauses, inversion, clefts, stop / remember / try + to or -ing, whereas / nevertheless /
+  provided that / even if), talk 2 x 30 (debates, negotiating, job interviews, formal complaints; presentations,
+  disagreeing politely, news, speculating), reading (6 texts of 285-320 words, 24 questions on details, implication,
+  attitude and purpose: opinion column, science report, short story, interview, letter to the editor, book review),
+  lessons for every part (grammar 10 + 10 sections with tables of at most 3 columns and common mistakes per reader's
+  language including German, talk 5 + 5, words 3 each), a note for all 140 grammar and talk rows, a goal for every part.
+  Proofread once (12 fixes), then 2 zh-Hans rewordings for Taiwan conversion (信息, 联系). Content checker: 0 findings.
+  In lessons and notes, `<b>` holds only English: the app gives `<b>` the taught language's lang, so Chinese inside it
+  is not converted to zh-Hant (en-b1-lessons.txt still has 21 such `<b>` with Chinese inside; to fix). The step's
+  description now names debate, business, science and society. Next for English: C1.
+
 - 2026-11-12 (UTC): Japanese N4 live (`japanese/n4/`, `sentences/src/ja-n4*.txt`): words 8 parts (406, no N5 word repeated),
   grammar 2 x 40, talk 2 x 30, reading 6 texts / 24 questions, lessons for every part (grammar 9 + 10 sections, talk
   6 + 6, words 3-4), notes for all 140 grammar and talk rows. First level written with German in place of French
@@ -1020,7 +1037,10 @@ Work stopped mid-way (usage limit) and saved, not linked and not proofread, on b
 HSK 3 examples are live and build_level.py drops an empty `soon: []`.) Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
 each level as in the handoff below (complete, proofread, go live with golive.py, rebuild shared/hant.js, bump `?v=`).
-Live so far: Spanish to C1, English to B1, Japanese to N4, Korean to TOPIK 5, Chinese HSK 1-6 (lessons, reading; examples HSK 1-5).
+Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
+course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
+
+Live so far: Spanish to C1, English to B2, Japanese to N4, Korean to TOPIK 5, Chinese HSK 1-6 (lessons, reading; examples HSK 1-5).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1138,7 +1158,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 6 (TOPIK 4 and 5 are live).
 - Chinese: example sentences for HSK 5-6 (`hsk<N>-examples.txt`, as HSK 1-4; HSK 1-6 lessons and reading are done); later HSK 7-9.
-- Paused for the other courses: French A1 proofread, French A2 (English A2 and B1 are live; next English B2; Japanese N4 is live, next N3).
+- Paused for the other courses: French A1 proofread, French A2 (English A2, B1 and B2 are live; next English C1; Japanese N4 is live, next N3).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4

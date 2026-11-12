@@ -251,7 +251,7 @@
 </style>
 
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.11">
-  <script src="../shared/study.js?v=2026-11-12.11" defer></script>
+  <script src="../shared/study.js?v=2026-11-12.30" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -308,7 +308,7 @@
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
     // Cache versions of the data files that changed after 2026-10-31
-    const DATA_V = { c2: '2026-11-06.1', 'es-a1': '2026-11-10.1', 'es-sounds': '2026-11-10.1', 'ko-topik1': '2026-11-10.1', 'ko-hangul': '2026-11-08.1', 'en-a1': '2026-11-11.1', 'en-sounds': '2026-11-11.1', 'es-a2': '2026-11-10.3', 'es-b1': '2026-11-11.1', 'fr-a1': '2026-11-10.2', 'fr-sounds': '2026-11-10.1', 'ja-kana': '2026-11-10.3', 'ja-n4': '2026-11-12.1', 'ja-n5': '2026-11-10.3', 'ko-topik2': '2026-11-10.3', 'ko-topik3': '2026-11-11.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1' };
+    const DATA_V = { c2: '2026-11-06.1', 'es-a1': '2026-11-10.1', 'es-sounds': '2026-11-10.1', 'ko-topik1': '2026-11-10.1', 'ko-hangul': '2026-11-08.1', 'en-a1': '2026-11-11.1', 'en-sounds': '2026-11-11.1', 'es-a2': '2026-11-10.3', 'es-b1': '2026-11-11.1', 'fr-a1': '2026-11-10.2', 'fr-sounds': '2026-11-10.1', 'ja-kana': '2026-11-10.3', 'ja-n4': '2026-11-12.1', 'ja-n5': '2026-11-10.3', 'ko-topik2': '2026-11-10.3', 'ko-topik3': '2026-11-11.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1' };
     const m = setId.match(/^(en|fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|idioms|writing|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
     const LV = m ? m[2] : '';
     const taught = m ? m[1] : 'en';
@@ -344,7 +344,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.26';
+      s.src = '../shared/hant.js?v=2026-11-12.27';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
