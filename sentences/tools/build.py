@@ -16,6 +16,9 @@ languages: the English course writes "@names en fr zh-Hans ja ko" so its part na
 which the course pages show in an English page (the sentences app itself offers no English for it).
 In long sentences (more than LONG words) the app types only the key phrase and keeps it as one
 tile when ordering, so there the brackets must sit on word boundaries.
+"@shared <set>" (French C2: "@shared c2") says that the course also uses the parts of a set shared with another
+course (data/<set>.js, built first). Its -lessons and -notes files may then explain the shared parts too, in this
+course's UI languages; the sentences app reads them from this set's data when it shows a shared part.
 """
 import json, re, sys
 
@@ -32,8 +35,9 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     names, goal_by = {}, {}
     UI = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
     COLS, TAUGHT = UI, ['en', 'fr']
-    declared, NAMES_L = False, None
+    declared, NAMES_L, SHARED_SET = False, None, None
     for l in lines:
+        if l.startswith('@shared '): SHARED_SET = l[8:].strip()
         if l.startswith('@cols '): COLS = l[6:].split(); declared = True
         if l.startswith('@taught '): TAUGHT = l[8:].split(); declared = True
         if l.startswith('@names '): NAMES_L = l[7:].split()
@@ -45,7 +49,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     NAMES_L = NAMES_L or UI
     assert set(UI) <= set(NAMES_L), ('@names must list every UI language', NAMES_L)
     TC = [COLS.index(t) - N for t in TAUGHT]  # the taught columns, counted from the end of a row
-    lines = [l for l in lines if not l.startswith(('@cols ', '@taught ', '@names '))]
+    lines = [l for l in lines if not l.startswith(('@cols ', '@taught ', '@names ', '@shared '))]
     def goal_line(l):
         # @goal part|an example in each taught language|why x5|can x5 ({ex} in "why" becomes the example)
         k, *f = l[6:].split('|')
@@ -123,6 +127,13 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         else: raise AssertionError(('unknown reading line', l[:60]))
     for k, ts in texts.items():
         for t in ts: assert set(t['title']) == set(LANGS) and set(t['body']) == set(LANGS), (k, t['title'])
+    # The parts of the shared set (its sizes), which this set's lessons and notes may explain as well
+    every = dict(sizes)
+    if SHARED_SET:
+        js = open(f'sentences/data/{SHARED_SET}.js', encoding='utf-8').read()
+        shared_parts = json.loads(js[js.index('window.SENTENCES = ') + 19:js.rindex(';')])['parts']
+        assert not set(shared_parts) & set(sizes), ('a kind is in both sets', SHARED_SET)
+        every.update(shared_parts)
     # Lessons (sentences/src/<level>-lessons.txt): "=== kind.N" starts a part's lesson, "@section 1 2 3" a section
     # showing those rows of the part (numbered from 1), then one line per UI language: lang|heading|paragraph|...
     # (<b> allowed). Every row of a part with a lesson appears in exactly one of its sections.
@@ -135,8 +146,8 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     for l in ll:
         if l.startswith('=== '):
             p = l[4:].strip(); k, _, n = p.partition('.'); n = int(n or 1)
-            assert k in sizes and n <= len(sizes[k]), ('no such part', p)
-            lp = (k, n); lessons.setdefault(k, [None] * len(sizes[k]))[n - 1] = []
+            assert k in every and n <= len(every[k]), ('no such part', p)
+            lp = (k, n); lessons.setdefault(k, [None] * len(every[k]))[n - 1] = []
         elif l.startswith('@section '):
             lessons[lp[0]][lp[1] - 1].append({'pats': [int(x) for x in l[9:].split()]})
         else:
@@ -148,7 +159,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         for n, secs in enumerate(ps):
             if secs is None: continue
             got = sorted(x for sec in secs for x in sec['pats'])
-            assert got == list(range(1, sizes[k][n] + 1)), ('every row of the part in exactly one section', k, n + 1)
+            assert got == list(range(1, every[k][n] + 1)), ('every row of the part in exactly one section', k, n + 1)
             for sec in secs: assert set(UI) <= set(sec), ('a section needs every UI language', k, n + 1, sec['pats'])
     # Notes (sentences/src/<level>-notes.txt): "kind.N|row|note per UI language" explains one row (why this form),
     # shown after answering and in the list (<b> only). Stored as data.notes[kind], one entry per row or null.
@@ -160,17 +171,18 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     for l in nl:
         p, row, *t = l.split('|')
         k, _, n = p.partition('.'); n = int(n or 1); row = int(row)
-        assert k in sizes and n <= len(sizes[k]) and 1 <= row <= sizes[k][n - 1], ('no such row', l[:40])
+        assert k in every and n <= len(every[k]) and 1 <= row <= every[k][n - 1], ('no such row', l[:40])
         assert len(t) == len(UI) and all(x.strip() for x in t), ('a note in every UI language', l[:60])
         assert not re.findall(r'<(?!/?b>)', ''.join(t)), ('only <b> in notes', l[:60])
-        i = sum(sizes[k][:n - 1]) + row - 1
-        arr = notes.setdefault(k, [None] * sum(sizes[k]))
+        i = sum(every[k][:n - 1]) + row - 1
+        arr = notes.setdefault(k, [None] * sum(every[k]))
         assert arr[i] is None, ('two notes for one row', l[:40])
         arr[i] = dict(zip(UI, t))
     data = {'id': level, 'name': level.split('-')[-1].upper(), 'parts': sizes, 'rows': parts}
     if lessons: data['lessons'] = lessons
     if notes: data['notes'] = notes
     if declared: data['cols'] = COLS
+    if SHARED_SET: data['shared'] = SHARED_SET
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
     if titles: data['titles'] = titles

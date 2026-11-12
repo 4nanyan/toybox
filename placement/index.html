@@ -97,7 +97,7 @@
   </header>
   <main class="page" id="page"></main>
 
-  <script src="../shared/toybox.js?v=2026-11-12.62"></script>
+  <script src="../shared/toybox.js?v=2026-11-12.63"></script>
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/cafe.js?v=2026-11-11.4"></script>
   <script>
@@ -141,7 +141,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.61';
+      s.src = '../shared/hant.js?v=2026-11-12.63';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -206,7 +206,7 @@
         words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: l => r[col[l] || 2] || r[2] }));
       } else {
         const file = set.replace(/-words-\d+$/, '');
-        const D = await loadScript(`../sentences/data/${file}.js?v=2026-11-12.10`, 'SENTENCES');
+        const D = await loadScript(`../sentences/data/${file}.js?v=2026-11-12.11`, 'SENTENCES');
         const cols = D.cols || ['es', 'en', 'fr', 'zh-Hans', 'ja', 'ko'];
         const taught = cols[0];
         words = ((D.rows && D.rows.words) || []).map(r => ({

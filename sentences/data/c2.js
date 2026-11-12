@@ -159,7 +159,7 @@ window.SENTENCES = {"id":"c2","name":"C2","parts":{"grammar":[40,40],"examples":
 ["[I'll believe it when I see it].","[Je le croirai quand je le verrai].","Das glaube ich erst, wenn ich es sehe.","等我亲眼看到再说吧。","実際に見るまでは信じません。","직접 보기 전엔 못 믿겠어요."],
 ["[I'll try to get over it].","[Je vais tâcher de m'en remettre].","Ich werde versuchen, darüber hinwegzukommen.","我会努力挺过去的。","何とか立ち直ってみせます。","어떻게든 이겨 내 볼게요."],
 ["[It could have done with a bit of trimming].","[Il aurait mérité quelques coupes].","Ein paar Kürzungen hätten ihm gutgetan.","本可以剪掉一些的。","もう少し短くしてもよかったですね。","좀 잘라 내도 됐겠네요."],
-["[Cosy is one word for it].","[« Douillet », c'est une façon de le dire].","„Gemütlich“ ist ein Wort dafür.","说是“温馨”也行吧。","「こぢんまりしている」とも言えますね。","'아늑하다'고 할 수도 있겠죠."],
+["[Cosy is one word for it].","[Douillet, c'est un mot comme un autre].","„Gemütlich“ ist ein Wort dafür.","说是“温馨”也行吧。","「こぢんまりしている」とも言えますね。","'아늑하다'고 할 수도 있겠죠."],
 ["[Just a tad].","[Juste un chouïa].","Nur ein klitzekleines bisschen.","就一点点。","ほんの少しだけ。","아주 조금요."],
 ["[The smoke alarm might beg to differ].","[Le détecteur de fumée n'est peut-être pas de cet avis].","Der Rauchmelder sieht das vielleicht anders.","烟雾报警器可能不这么认为。","火災報知器は異論がありそうですけど。","화재경보기 생각은 다를 것 같은데요."],
 ["[Oh, is that all]?","[Ah, c'est tout] ?","Ach, ist das alles?","哦，就这点要求吗？","ああ、それだけですか？","아, 그게 다예요?"],
