@@ -335,7 +335,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.60';
+      s.src = '../shared/hant.js?v=2026-11-12.61';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -385,7 +385,7 @@
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
     // Cache versions of the Spanish and Korean sentence data (bump with the data)
-    const SENT_V = { 'es-a1': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'ja-n5': '2026-11-12.2', 'ja-n4': '2026-11-12.2', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'ko-topik2': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'ja-kana': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'en-c2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1' };
+    const SENT_V = { 'es-a1': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'ja-n5': '2026-11-12.2', 'ja-n4': '2026-11-12.2', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'ko-topik2': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'ja-kana': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'en-c2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1' };
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
