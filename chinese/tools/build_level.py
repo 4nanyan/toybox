@@ -226,6 +226,7 @@ if os.path.exists(tp):
 # Wrong options are words of the same word part (same part of speech first) that are not in the sentence.
 import random
 examples = []
+PAIRED = {'越', '一边'}
 ep = SP+f'hsk{n}-examples.txt'
 if os.path.exists(ep):
     pos = {l.split('\t')[0]: l.split('\t')[3] for l in open(tsvp) if not l.startswith('#')}
@@ -242,9 +243,10 @@ if os.path.exists(ep):
     seen = set()
     for word, sent, *tr in E:
         assert sent[-1] in '。？！' and not re.search(r'[A-Za-z0-9]', sent), ('sentence', word, sent)
-        assert sent.count(word) == 1, ('the word must appear exactly once', word, sent)
+        # A paired word (越…越…, 一边…一边…) appears twice; the first one becomes the blank
+        assert sent.count(word) == (2 if word in PAIRED else 1), ('the word must appear exactly once', word, sent)
         assert sent not in seen, ('duplicate sentence', sent); seen.add(sent)
-        blank = sent.replace(word, '＿')
+        blank = sent.replace(word, '＿', 1)
         same = [w[0] for w in W if part_of[w[0]] == part_of[word] and w[0] != word]
         ok = lambda o: o not in sent and word not in o and o not in word
         cands = [o for o in same if ok(o) and pos.get(o) == pos.get(word)]
@@ -332,6 +334,7 @@ if examples:
     blk=re.search(r"(          id: 'hsk%d',[^\n]*\n)((?:          (?!id:)[^\n]*\n)*)" % n, s)
     body=blk.group(2)
     body2=re.sub(r"soon: \[([^\]]*)\]", lambda m: "soon: [" + ", ".join(x for x in m.group(1).split(", ") if x != "'examples'") + "]", body)
+    body2=re.sub(r"          soon: \[\],?\n", "", body2)  # nothing else coming: drop the empty list
     if 'examples:' not in body2:
         body2=re.sub(r"(grammar: \[[\d, ]*\])", lambda m: m.group(1) + ", examples: " + json.dumps(sizes), body2, count=1)
     if body2!=body: open(p,'w').write(s.replace(body, body2, 1))
