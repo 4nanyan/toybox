@@ -906,7 +906,11 @@ Live (complete first level):
   crisis), lessons for every part (grammar 9 and 9 sections with tables of at most 3 columns and common mistakes per
   reader's language, talk 6 and 6, words 3 each), a note for every grammar and conversation row, a goal for every part.
   No word of the A1-C1 word parts repeats. Proofread once (7 fixes) before going live. The Spanish course is complete
-  from Sounds to C2; what remains is native-speaker review and German for A1-B1.
+  from Sounds to C2; what remains is native-speaker review.
+- German for sounds, A1, A2 and B1 (2026-11-12): these four levels, written before German, now have a `de` column
+  next to `fr` (`@cols es en fr de zh-Hans ja ko`) and German part names, goals, lessons (with comparisons and common
+  mistakes for German speakers), notes and reading texts; card keys and order unchanged. Proofread once (17 fixes).
+  The whole Spanish course now has German (`python3 shared/tools/missing_de.py`: Spanish 0).
 
 ## Resuming in a new session
 
@@ -1144,7 +1148,7 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 2,393 (A1 762, A2 760, B1 755, sounds 116), Korean 2,326 (TOPIK 1 742,
+     spoken 157, character notes 65), Spanish 0 (A1 762, A2 760, B1 755 and sounds 116 got German on 2026-11-12: `@cols es en fr de zh-Hans ja ko`, French kept as it was), Korean 2,326 (TOPIK 1 742,
      TOPIK 2 762, TOPIK 3 762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874
      (A1 762, sounds 112), English and French C2 300: about 16,700 in all after Spanish B1 and TOPIK 3; levels from English A2 and Spanish B2 on are written with German. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
