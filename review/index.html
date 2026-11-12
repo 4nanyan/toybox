@@ -335,7 +335,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.35';
+      s.src = '../shared/hant.js?v=2026-11-12.39';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -383,7 +383,7 @@
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
     // Cache versions of the Spanish and Korean sentence data (bump with the data)
-    const SENT_V = { 'es-a1': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'ja-n5': '2026-11-12.1', 'ja-n4': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.1', 'ko-topik6': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'ko-topik2': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'ja-kana': '2026-11-12.1' };
+    const SENT_V = { 'es-a1': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'ja-n5': '2026-11-12.2', 'ja-n4': '2026-11-12.2', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'ko-topik2': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'ja-kana': '2026-11-12.1', 'ja-n2': '2026-11-12.1' };
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
@@ -461,9 +461,11 @@
           if (it.reading) {
             // The question again, with its text (to read or hear) under it
             const p = it.passage;
-            return { label: '', options: four(it.q[1], it.q.slice(2, 5)), answer: it.q[1], optLang: tl, lines: true,
-              after: `<span class="after-target" lang="${tl}">${esc(it.q[1])}</span>`,
-              prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${esc(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${esc(p.title[tl])}</b><br>${show(p.body[tl])}</span>${speakBtn(say(p.body[tl]))}` };
+            // Japanese questions and answers carry tile spaces and 漢字{かな} readings: shown as text (answers) or ruby
+            const jt = say;
+            return { label: '', options: four(jt(it.q[1]), it.q.slice(2, 5).map(jt)), answer: jt(it.q[1]), optLang: tl, lines: true,
+              after: `<span class="after-target" lang="${tl}">${show(it.q[1])}</span>`,
+              prompt: () => `<span class="q-line" lang="${tl}" style="font-size:19px">${show(it.q[0])}</span><span class="q-sub" lang="${tl}" style="text-align:left;line-height:1.6"><b>${show(p.title[tl])}</b><br>${show(p.body[tl])}</span>${speakBtn(say(p.body[tl]))}` };
           }
           const others = part.items.filter(x => x !== it), tr = x => {
             // The page language's column; where the data has none (German, until it is written) English, and in the
