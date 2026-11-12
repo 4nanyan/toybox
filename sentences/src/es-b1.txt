@@ -1,468 +1,469 @@
 # Spanish B1 (CEFR), written for this repo. Spain's Spanish (es-ES) is the base; Latin American usage is noted
 # in the lessons. [brackets] mark the key phrase in Spanish. Builds on es-a1 and es-a2 (no word of their word parts repeats).
-# Grammar and example lines: part|Spanish|English|French|Chinese (Simplified)|Japanese|Korean
-# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
-@cols es en fr zh-Hans ja ko
+# Grammar and example lines: part|Spanish|English|French|German|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the seven languages|B's reply in the seven languages (the reply carries the brackets)
+# German (de) was added on 2026-11-12, after the level went live; French stays as it was (no longer a UI language).
+@cols es en fr de zh-Hans ja ko
 @taught es
-@title grammar.1|The present subjunctive: wishes, aims and what is ahead|Le subjonctif présent : souhaits, buts et ce qui vient|虚拟式现在时：愿望、目的和将来的事|接続法現在：願い・目的・これからのこと|접속법 현재: 바람, 목적, 앞으로의 일
-@title talk.1|Opinions, complaints, meetings and the doctor's|Opinions, réclamations, réunions et médecin|发表看法、投诉、开会和看病|意見・苦情・会議・診察|의견, 불만 제기, 회의, 진료
+@title grammar.1|The present subjunctive: wishes, aims and what is ahead|Le subjonctif présent : souhaits, buts et ce qui vient|Der Subjuntivo Präsens: Wünsche, Ziele und was noch kommt|虚拟式现在时：愿望、目的和将来的事|接続法現在：願い・目的・これからのこと|접속법 현재: 바람, 목적, 앞으로의 일
+@title talk.1|Opinions, complaints, meetings and the doctor's|Opinions, réclamations, réunions et médecin|Meinungen, Beschwerden, Besprechungen und Arztbesuch|发表看法、投诉、开会和看病|意見・苦情・会議・診察|의견, 불만 제기, 회의, 진료
 # @goal part|example in Spanish|why x5|can x5
-@goal grammar.1|Espero que te salga bien la entrevista.|The subjunctive is the big step of B1. Spanish uses it whenever you want, hope or need someone else to do something, after ojalá, after para que, after cuando for a moment still ahead, and in every negative command. “{ex}”|Le subjonctif est la grande étape du niveau B1. L'espagnol l'emploie dès qu'on veut, espère ou a besoin que quelqu'un d'autre fasse quelque chose, après ojalá, après para que, après cuando pour un moment encore à venir, et dans toute défense. « {ex} »|虚拟式是B1最重要的一步。想要、希望或需要别人做某事时，在 ojalá、para que 之后，在 cuando 表示还没到的时候，以及所有否定命令里，西班牙语都用虚拟式。“{ex}”|接続法は B1 のいちばん大きな一歩です。だれかに何かをしてほしい・望む・必要とするとき、ojalá や para que のあと、まだ来ていない時を表す cuando のあと、そしてすべての否定命令で使います。「{ex}」|접속법은 B1의 가장 큰 한 걸음이에요. 다른 사람이 무언가를 하기를 원하거나 바라거나 필요로 할 때, ojalá와 para que 뒤, 아직 오지 않은 때를 말하는 cuando 뒤, 그리고 모든 부정 명령에서 써요. “{ex}”|Understand sentences with wishes, hopes, aims and future moments, recognise the present subjunctive, and choose and type its regular, irregular and stem-changing forms and negative commands.|Comprendre des phrases qui expriment souhaits, espoirs, buts et moments à venir, reconnaître le subjonctif présent, et choisir et écrire ses formes régulières, irrégulières et à diphtongue, ainsi que les défenses.|看懂表达愿望、希望、目的和将来时刻的句子，认出虚拟式现在时，并选出、拼写它的规则、不规则和变元音形式以及否定命令。|願い・期待・目的・これからの時を表す文を理解し、接続法現在を見分け、規則形・不規則形・語幹母音変化形と否定命令を選んで入力できます。|바람, 기대, 목적, 앞으로의 때를 말하는 문장을 이해하고, 접속법 현재를 알아보고, 규칙형, 불규칙형, 어간 모음 변화형과 부정 명령을 골라 입력할 수 있어요.
-@goal talk.1|En mi opinión, tiene más ventajas que inconvenientes.|At B1 you take part instead of just getting by: you say what you think and agree or disagree, make a complaint politely but firmly, follow a meeting and a work email, and describe your symptoms in detail. “{ex}”|Au niveau B1, on participe au lieu de simplement se débrouiller : dire ce qu'on pense, être d'accord ou non, faire une réclamation avec politesse et fermeté, suivre une réunion et un e-mail professionnel, décrire ses symptômes en détail. « {ex} »|到了B1，你不只是应付，而是真正参与：说出自己的看法、表示同意或反对、礼貌而坚定地投诉、跟上会议和工作邮件、详细描述症状。“{ex}”|B1 では、なんとかやりとりするだけでなく、会話に参加します。考えを言い、賛成・反対を伝え、ていねいかつはっきり苦情を言い、会議や仕事のメールについていき、症状をくわしく説明します。「{ex}」|B1에서는 겨우 버티는 게 아니라 대화에 참여해요. 생각을 말하고, 동의하거나 반대하고, 정중하지만 단호하게 불만을 제기하고, 회의와 업무 메일을 따라가고, 증상을 자세히 설명해요. “{ex}”|Understand common lines when people give opinions, agree and disagree, make complaints, hold meetings, write work emails and explain symptoms to a doctor, and choose a fitting reply.|Comprendre des phrases courantes quand on donne son avis, qu'on est d'accord ou non, qu'on fait une réclamation, en réunion, dans un e-mail professionnel et chez le médecin, et choisir une réponse adaptée.|在发表看法、表示同意或反对、投诉、开会、写工作邮件和向医生说明症状时，能听懂常用的话并选出合适的回答。|意見を言うとき、賛成・反対するとき、苦情を言うとき、会議、仕事のメール、医師に症状を説明するときによく使う言葉を理解し、ふさわしい返事を選べます。|의견을 말할 때, 동의하거나 반대할 때, 불만을 제기할 때, 회의, 업무 메일, 의사에게 증상을 설명할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
-grammar.1|Quiero que [hables] con tu jefe.|I want you to talk to your boss.|Je veux que tu parles à ton chef.|我想让你跟你的上司谈谈。|上司と話してほしいんだ。|네가 상사랑 얘기해 봤으면 좋겠어.
-grammar.1|Mis padres quieren que [estudie] Medicina.|My parents want me to study medicine.|Mes parents veulent que je fasse médecine.|我父母想让我学医。|両親は私に医学部に進んでほしいと思っています。|부모님은 제가 의대에 가기를 원하세요.
-grammar.1|¿Quieres que te [ayude] con la mudanza?|Do you want me to help you with the move?|Tu veux que je t'aide pour le déménagement ?|要我帮你搬家吗？|引っ越し、手伝おうか。|이사하는 거 도와줄까?
-grammar.1|El médico quiere que [coma] menos sal.|The doctor wants me to eat less salt.|Le médecin veut que je mange moins salé.|医生让我少吃盐。|医者は私に塩分を控えてほしいそうです。|의사 선생님이 저보고 소금을 덜 먹으래요.
-grammar.1|Prefiero que [cenemos] en casa esta noche.|I'd rather we had dinner at home tonight.|Je préfère qu'on dîne à la maison ce soir.|我更想今晚我们在家吃饭。|今夜は家で晩ごはんにしたいな。|오늘 저녁은 집에서 먹었으면 좋겠어.
-grammar.1|Necesito que me [escribáis] antes del viernes.|I need you all to write to me before Friday.|J'ai besoin que vous m'écriviez avant vendredi.|我需要你们星期五之前给我写邮件。|みんな、金曜日までに連絡をちょうだい。|너희가 금요일 전까지 나한테 연락을 줘야 해.
-grammar.1|No quiero que [lleguen] tarde a la reunión.|I don't want them to be late for the meeting.|Je ne veux pas qu'ils arrivent en retard à la réunion.|我不希望他们开会迟到。|彼らには会議に遅れてほしくありません。|그 사람들이 회의에 늦지 않았으면 해요.
-grammar.1|Quiero que [hagas] los deberes ahora.|I want you to do your homework now.|Je veux que tu fasses tes devoirs maintenant.|我要你现在就做作业。|今すぐ宿題をしてほしいの。|지금 숙제했으면 좋겠어.
-grammar.1|Es importante que [tengas] paciencia.|It's important for you to be patient.|Il est important que tu sois patient.|你要有耐心，这很重要。|辛抱強くいることが大切だよ。|인내심을 갖는 게 중요해.
-grammar.1|Espero que [vengas] a mi fiesta.|I hope you come to my party.|J'espère que tu viendras à ma fête.|希望你来参加我的派对。|パーティーに来てくれるといいな。|내 파티에 와 주면 좋겠어.
-grammar.1|Es mejor que le [digas] la verdad.|It's better if you tell him the truth.|Il vaut mieux que tu lui dises la vérité.|你最好跟他说实话。|彼には本当のことを言ったほうがいいよ。|그 사람한테 사실대로 말하는 게 나아.
-grammar.1|¿Quieres que [ponga] la mesa?|Do you want me to lay the table?|Tu veux que je mette la table ?|要我摆餐具吗？|テーブルの用意をしようか。|상 차릴까?
-grammar.1|Espero que te [salga] bien la entrevista.|I hope the interview goes well for you.|J'espère que ton entretien se passera bien.|祝你面试顺利。|面接がうまくいくといいね。|면접 잘 보길 바라.
-grammar.1|Espero que [sea] un buen año para todos.|I hope it's a good year for everyone.|J'espère que ce sera une bonne année pour tout le monde.|希望这对大家来说都是美好的一年。|みんなにとっていい一年になりますように。|모두에게 좋은 한 해가 되길 바라요.
-grammar.1|Es importante que [estés] tranquilo antes del examen.|It's important to stay calm before the exam.|Il est important que tu restes calme avant l'examen.|考试前保持冷静很重要。|試験の前は落ち着いていることが大事だよ。|시험 전에는 마음을 편하게 갖는 게 중요해.
-grammar.1|Quiero que [vayamos] juntos al concierto.|I want us to go to the concert together.|Je veux qu'on aille au concert ensemble.|我想我们一起去听音乐会。|コンサートにはいっしょに行きたいな。|콘서트에 같이 갔으면 좋겠어.
-grammar.1|Ojalá [haya] entradas todavía.|I hope there are still tickets.|Pourvu qu'il reste encore des places.|但愿还有票。|まだチケットがあるといいけど。|아직 표가 있으면 좋겠다.
-grammar.1|Es necesario que [sepas] usar este programa.|You need to know how to use this software.|Il faut que tu saches utiliser ce logiciel.|你必须会用这个软件。|このソフトの使い方を知っておく必要があります。|이 프로그램을 쓸 줄 알아야 해요.
-grammar.1|Espero que te [den] el puesto.|I hope they give you the job.|J'espère qu'ils te donneront le poste.|希望他们录用你。|その仕事、もらえるといいね。|네가 그 자리를 얻길 바라.
-grammar.1|Espero que [puedas] venir mañana.|I hope you can come tomorrow.|J'espère que tu pourras venir demain.|希望你明天能来。|明日来られるといいな。|내일 올 수 있으면 좋겠어.
-grammar.1|Quiero que [vuelvas] pronto.|I want you to come back soon.|Je veux que tu reviennes vite.|我希望你早点回来。|早く帰ってきてほしい。|빨리 돌아왔으면 좋겠어.
-grammar.1|Ojalá [encuentres] trabajo pronto.|I hope you find work soon.|J'espère que tu trouveras vite du travail.|但愿你早点找到工作。|早く仕事が見つかるといいね。|빨리 일자리를 찾으면 좋겠다.
-grammar.1|Es importante que los niños [duerman] bien.|It's important for children to sleep well.|Il est important que les enfants dorment bien.|孩子睡好觉很重要。|子どもがよく眠ることは大切です。|아이들이 잘 자는 게 중요해요.
-grammar.1|Espero que os [divirtáis] en el viaje.|I hope you all have fun on the trip.|J'espère que vous vous amuserez pendant le voyage.|祝你们旅途愉快。|みんな、旅行を楽しんできてね。|너희 여행 재미있게 다녀와.
-grammar.1|Prefiero que [pidamos] una pizza.|I'd rather we ordered a pizza.|Je préfère qu'on commande une pizza.|我更想我们点个比萨。|ピザを頼むほうがいいな。|피자를 시키는 게 좋겠어.
-grammar.1|Es importante que [empecemos] a la hora.|It's important that we start on time.|Il est important que nous commencions à l'heure.|我们准时开始很重要。|時間どおりに始めることが大切です。|제시간에 시작하는 게 중요해요.
-grammar.1|Es necesario que [reciclemos] más.|We need to recycle more.|Il faut que nous recyclions davantage.|我们需要多做垃圾回收。|もっとリサイクルする必要があります。|우리는 재활용을 더 해야 해요.
-grammar.1|[Ojalá] no llueva el sábado.|I hope it doesn't rain on Saturday.|Pourvu qu'il ne pleuve pas samedi.|但愿星期六别下雨。|土曜日、雨が降らないといいな。|토요일에 비가 안 오면 좋겠다.
-grammar.1|Ojalá [aprobemos] el examen.|I hope we pass the exam.|Pourvu qu'on réussisse l'examen.|但愿我们考试能及格。|試験に受かるといいね。|우리 시험에 붙으면 좋겠다.
-grammar.1|Cuando [llegues] a casa, llámame.|When you get home, call me.|Quand tu arriveras à la maison, appelle-moi.|你到家了给我打电话。|家に着いたら電話してね。|집에 도착하면 전화해.
-grammar.1|Cuando [termine] la carrera, viajaré por Asia.|When I finish my degree, I'll travel around Asia.|Quand j'aurai fini mes études, je voyagerai en Asie.|等我大学毕业，我要去亚洲旅行。|大学を卒業したら、アジアを旅行します。|대학을 졸업하면 아시아를 여행할 거예요.
-grammar.1|Te lo diré cuando lo [sepa].|I'll tell you when I know.|Je te le dirai quand je le saurai.|等我知道了就告诉你。|わかったら教えるね。|알게 되면 말해 줄게.
-grammar.1|Cuando [tengamos] dinero, compraremos una casa.|When we have money, we'll buy a house.|Quand nous aurons de l'argent, nous achèterons une maison.|等我们有了钱，就买房子。|お金ができたら、家を買います。|돈이 생기면 집을 살 거예요.
-grammar.1|Te lo explico para que lo [entiendas].|I'll explain it to you so that you understand.|Je te l'explique pour que tu comprennes.|我给你解释一下，好让你明白。|わかるように説明するね。|이해할 수 있게 설명해 줄게.
-grammar.1|Habla más alto para que te [oigan] todos.|Speak louder so that everyone can hear you.|Parle plus fort pour que tout le monde t'entende.|说大声点，让大家都听得见。|みんなに聞こえるように、もっと大きな声で話して。|다들 들을 수 있게 더 크게 말해.
-grammar.1|Te mando la dirección para que no te [pierdas].|I'll send you the address so you don't get lost.|Je t'envoie l'adresse pour que tu ne te perdes pas.|我把地址发给你，免得你迷路。|迷わないように住所を送るね。|길 잃지 않게 주소 보내 줄게.
-grammar.1|[No llegues] tarde, por favor.|Please don't be late.|Ne sois pas en retard, s'il te plaît.|请别迟到。|遅れないでね。|늦지 마, 부탁이야.
-grammar.1|[No toques] eso, está caliente.|Don't touch that, it's hot.|Ne touche pas à ça, c'est chaud.|别碰那个，很烫。|それにさわらないで、熱いから。|그거 만지지 마, 뜨거워.
-grammar.1|[No se lo digas] a nadie.|Don't tell anyone.|Ne le dis à personne.|这件事别告诉任何人。|だれにも言わないで。|아무한테도 말하지 마.
-grammar.1|[No fume] aquí, por favor.|Please don't smoke here.|Ne fumez pas ici, s'il vous plaît.|请不要在这里吸烟。|ここではたばこを吸わないでください。|여기서 담배 피우지 마세요.
-talk.1|¿Qué opinas del teletrabajo?|What do you think of working from home?|Qu'est-ce que tu penses du télétravail ?|你觉得远程办公怎么样？|在宅勤務についてどう思う？|재택근무에 대해 어떻게 생각해?|[En mi opinión], tiene más ventajas que inconvenientes.|In my opinion, it has more advantages than disadvantages.|À mon avis, il a plus d'avantages que d'inconvénients.|在我看来，它的优点多于缺点。|私の意見では、デメリットよりメリットのほうが多いよ。|내 생각에는 단점보다 장점이 더 많아.
-talk.1|Creo que deberíamos bajar los precios.|I think we should lower our prices.|Je pense qu'on devrait baisser les prix.|我觉得我们应该降价。|値下げしたほうがいいと思います。|가격을 내려야 한다고 생각해요.|[Estoy totalmente de acuerdo].|I completely agree.|Je suis tout à fait d'accord.|我完全同意。|まったく同感です。|전적으로 동의해요.
-talk.1|Las redes sociales son un peligro para los jóvenes.|Social media is a danger to young people.|Les réseaux sociaux sont un danger pour les jeunes.|社交网络对年轻人来说很危险。|SNS は若者にとって危険だよ。|소셜 미디어는 젊은이들에게 위험해.|[No estoy de acuerdo]: también tienen cosas buenas.|I don't agree: they have good sides too.|Je ne suis pas d'accord : ils ont aussi du bon.|我不同意，它们也有好的一面。|そうは思わないな。いいところもあるよ。|난 동의 안 해. 좋은 점도 있어.
-talk.1|¿Crees que el centro debería ser peatonal?|Do you think the centre should be pedestrianised?|Tu crois que le centre devrait être piéton ?|你觉得市中心应该改成步行区吗？|中心部は歩行者専用にするべきだと思う？|시내를 보행자 전용으로 해야 한다고 생각해?|Sí, [creo que sería] mucho mejor para todos.|Yes, I think it would be much better for everyone.|Oui, je crois que ce serait beaucoup mieux pour tout le monde.|对，我觉得那样对大家都好得多。|うん、そのほうがみんなにとってずっといいと思う。|응, 그게 모두에게 훨씬 좋을 것 같아.
-talk.1|¿Alquilamos un coche para el viaje?|Shall we hire a car for the trip?|On loue une voiture pour le voyage ?|我们旅行要租辆车吗？|旅行のとき、車を借りようか。|여행 때 차를 빌릴까?|[No creo que haga falta]; hay buen transporte público.|I don't think we need to; there's good public transport.|Je ne crois pas que ce soit nécessaire ; il y a de bons transports en commun.|我觉得没必要，公共交通很方便。|必要ないと思うよ。公共交通が便利だから。|필요 없을 것 같아. 대중교통이 잘돼 있어.
-talk.1|Para mí, la película fue muy lenta.|For me, the film was really slow.|Pour moi, le film était très lent.|我觉得这部电影节奏太慢了。|私には、あの映画はすごくテンポが遅かった。|나한테는 그 영화가 너무 느렸어.|[Tienes razón], pero el final era genial.|You're right, but the ending was great.|Tu as raison, mais la fin était géniale.|你说得对，不过结尾很精彩。|そうだね。でも結末は最高だった。|맞아, 그래도 결말은 최고였어.
-talk.1|El problema es el precio, ¿no?|The problem is the price, isn't it?|Le problème, c'est le prix, non ?|问题在于价格，对吧？|問題は値段でしょう？|문제는 가격이지, 그렇지?|[Hasta cierto punto], pero no es lo único.|Up to a point, but it's not the only thing.|Jusqu'à un certain point, mais ce n'est pas tout.|在一定程度上是，但不是唯一的问题。|ある程度はね。でも、それだけじゃないよ。|어느 정도는. 하지만 그게 전부는 아니야.
-talk.1|¿Y tú qué piensas?|And what do you think?|Et toi, qu'est-ce que tu en penses ?|那你怎么想？|で、あなたはどう思う？|그럼 넌 어떻게 생각해?|[La verdad es que] no lo tengo claro.|To be honest, I'm not sure.|À vrai dire, je ne sais pas trop.|说实话，我也说不准。|正直、よくわからないんだ。|솔직히 잘 모르겠어.
-talk.1|Buenos días, ¿en qué puedo ayudarle?|Good morning, how can I help you?|Bonjour, que puis-je faire pour vous ?|早上好，有什么可以帮您的？|おはようございます。ご用件をお伺いします。|안녕하세요, 무엇을 도와드릴까요?|[Quería poner una reclamación].|I'd like to make a complaint.|Je voudrais faire une réclamation.|我想投诉。|苦情を申し立てたいのですが。|불만 사항을 접수하고 싶은데요.
-talk.1|¿Cuál es el problema?|What's the problem?|Quel est le problème ?|出了什么问题？|どのような問題でしょうか。|무슨 문제가 있으세요?|[Me han cobrado] dos veces el mismo producto.|I've been charged twice for the same product.|On m'a fait payer deux fois le même produit.|同一件商品扣了我两次钱。|同じ商品の代金を2回請求されました。|같은 제품 값이 두 번 결제됐어요.
-talk.1|¿Tiene el recibo?|Do you have the receipt?|Vous avez le ticket de caisse ?|您有收据吗？|レシートはお持ちですか。|영수증 있으세요?|Sí, [aquí lo tiene].|Yes, here you are.|Oui, le voici.|有，给您。|はい、こちらです。|네, 여기 있어요.
-talk.1|Lo siento, no podemos devolverle el dinero.|I'm sorry, we can't give you a refund.|Je suis désolé, nous ne pouvons pas vous rembourser.|抱歉，我们不能给您退款。|申し訳ありませんが、返金はできません。|죄송하지만 환불은 해 드릴 수 없어요.|Entonces [quiero hablar con] el encargado.|Then I want to speak to the manager.|Alors je veux parler au responsable.|那我要找你们的负责人。|それなら責任者の方と話したいです。|그럼 책임자와 이야기하고 싶어요.
-talk.1|Le podemos cambiar el producto por otro.|We can exchange the product for another one.|Nous pouvons vous l'échanger contre un autre.|我们可以给您换一件。|別の商品とお取り替えできますが。|다른 제품으로 교환해 드릴 수 있어요.|[Prefiero que me devuelvan] el dinero.|I'd rather you gave me my money back.|Je préfère que vous me remboursiez.|我更希望你们退款。|返金してもらうほうがいいです。|차라리 환불해 주셨으면 해요.
-talk.1|¿Qué le pasa a la lavadora?|What's wrong with the washing machine?|Qu'est-ce qu'elle a, la machine à laver ?|洗衣机怎么了？|洗濯機はどうしましたか。|세탁기에 무슨 문제가 있나요?|[Hace un ruido muy raro] desde el primer día.|It's made a very strange noise since day one.|Elle fait un bruit très bizarre depuis le premier jour.|从第一天起就有很奇怪的响声。|初日からすごく変な音がするんです。|첫날부터 아주 이상한 소리가 나요.
-talk.1|Sentimos mucho las molestias.|We're very sorry for the inconvenience.|Nous sommes vraiment désolés pour le dérangement.|给您带来不便，非常抱歉。|ご迷惑をおかけして大変申し訳ありません。|불편을 드려 정말 죄송합니다.|Bueno, [espero que no vuelva a pasar].|Well, I hope it doesn't happen again.|Bon, j'espère que ça ne se reproduira pas.|好吧，希望别再发生了。|まあ、二度とないようにお願いします。|뭐, 다시는 이런 일이 없길 바라요.
-talk.1|¿Empezamos la reunión?|Shall we start the meeting?|On commence la réunion ?|我们开始开会吧？|会議を始めましょうか。|회의 시작할까요?|Sí, [el primer punto] es el presupuesto.|Yes, the first item is the budget.|Oui, le premier point, c'est le budget.|好，第一项是预算。|はい、最初の議題は予算です。|네, 첫 번째 안건은 예산이에요.
-talk.1|¿Puedo decir algo?|Can I say something?|Je peux dire quelque chose ?|我可以说几句吗？|ちょっといいですか。|한마디 해도 될까요?|[Claro, adelante].|Of course, go ahead.|Bien sûr, vas-y.|当然，请说。|もちろん、どうぞ。|물론이죠, 말씀하세요.
-talk.1|¿Para cuándo necesitas el informe?|When do you need the report by?|Tu as besoin du rapport pour quand ?|你什么时候要这份报告？|報告書はいつまでに必要？|보고서 언제까지 필요해?|[Lo necesito para] el viernes como muy tarde.|I need it by Friday at the latest.|J'en ai besoin pour vendredi au plus tard.|最晚星期五要。|遅くとも金曜日までに必要なんだ。|늦어도 금요일까지는 필요해.
-talk.1|No me ha llegado tu correo.|Your email hasn't reached me.|Je n'ai pas reçu ton e-mail.|我没收到你的邮件。|君のメールが届いていないんだけど。|네 메일을 못 받았어.|Qué raro, [te lo reenvío] ahora mismo.|That's strange, I'll send it again right now.|C'est bizarre, je te le renvoie tout de suite.|奇怪，我现在再发一遍。|おかしいな、今すぐもう一度送るね。|이상하네, 지금 바로 다시 보낼게.
-talk.1|¿Cómo termino el correo?|How do I end the email?|Comment je termine l'e-mail ?|邮件怎么结尾？|メールはどう締めればいい？|메일은 어떻게 끝내?|Pon «[Un cordial saludo]» y tu nombre.|Put "Kind regards" and your name.|Mets « Cordialement » et ton nom.|写上“此致敬礼”，再加上你的名字。|「よろしくお願いいたします」と書いて、名前を入れて。|“감사합니다”라고 쓰고 이름을 넣어.
-talk.1|¿Podemos pasar la reunión al jueves?|Can we move the meeting to Thursday?|On peut déplacer la réunion à jeudi ?|我们能把会议改到星期四吗？|会議を木曜日に移せますか。|회의를 목요일로 옮길 수 있을까요?|[Me viene mal]; ¿qué tal el viernes?|That's not good for me; how about Friday?|Ça ne m'arrange pas ; et vendredi ?|那天我不方便，星期五怎么样？|その日は都合が悪いです。金曜日はどうですか。|그날은 곤란해요. 금요일은 어때요?
-talk.1|¿Quién se encarga de los clientes nuevos?|Who's in charge of the new clients?|Qui s'occupe des nouveaux clients ?|谁负责新客户？|新しいお客さんはだれが担当しますか。|신규 고객은 누가 담당하나요?|[Me encargo yo], si os parece bien.|I'll take care of it, if that's all right with you.|Je m'en occupe, si ça vous va.|我来负责吧，如果大家没意见的话。|よければ、私が担当します。|괜찮으시면 제가 맡을게요.
-talk.1|Bueno, ¿algo más?|Right, anything else?|Bon, autre chose ?|好，还有别的吗？|では、ほかに何かありますか。|자, 더 있나요?|No, [por mi parte] eso es todo.|No, that's all from me.|Non, de mon côté, c'est tout.|没有了，我这边就这些。|いいえ、私からは以上です。|아니요, 저는 이상입니다.
-talk.1|¿Qué le pasa?|What's the matter?|Qu'est-ce qui ne va pas ?|您哪里不舒服？|どうしましたか。|어디가 불편하세요?|[Llevo tres días] con dolor de cabeza.|I've had a headache for three days.|J'ai mal à la tête depuis trois jours.|我头疼三天了。|3日前から頭が痛いんです。|사흘째 머리가 아파요.
-talk.1|¿Cómo es el dolor?|What's the pain like?|Comment est la douleur ?|是什么样的疼？|どんな痛みですか。|어떻게 아프세요?|Es [un dolor punzante], sobre todo por la noche.|It's a sharp, stabbing pain, especially at night.|C'est une douleur lancinante, surtout la nuit.|是刺痛，晚上尤其厉害。|刺すような痛みで、特に夜がひどいです。|찌르는 듯한 통증이고, 특히 밤에 심해요.
-talk.1|¿Ha tomado algo?|Have you taken anything?|Vous avez pris quelque chose ?|您吃过什么药吗？|何か薬を飲みましたか。|드신 약 있으세요?|Un paracetamol, pero [no me ha hecho efecto].|A paracetamol, but it hasn't worked.|Un paracétamol, mais ça n'a pas fait effet.|吃了一片扑热息痛，可是没起作用。|アセトアミノフェンを飲みましたが、効きませんでした。|아세트아미노펜을 먹었는데 효과가 없었어요.
-talk.1|¿Tiene algún otro síntoma?|Do you have any other symptoms?|Vous avez d'autres symptômes ?|还有别的症状吗？|ほかに症状はありますか。|다른 증상도 있으세요?|Sí, [estoy mareado] y no tengo hambre.|Yes, I feel dizzy and I'm not hungry.|Oui, j'ai des vertiges et je n'ai pas faim.|有，我头晕，也没有胃口。|はい、めまいがして、食欲がありません。|네, 어지럽고 입맛이 없어요.
-talk.1|Le voy a pedir un análisis de sangre.|I'm going to send you for a blood test.|Je vais vous prescrire une prise de sang.|我给您开个验血单。|血液検査をしましょう。|혈액 검사를 받아 보시죠.|¿[Tengo que ir en ayunas]?|Do I have to go without eating?|Je dois venir à jeun ?|要空腹去吗？|何も食べずに行かないといけませんか。|공복으로 가야 하나요?
-talk.1|Es importante que descanse unos días.|It's important that you rest for a few days.|Il est important que vous vous reposiez quelques jours.|您要休息几天，这很重要。|数日休むことが大切です。|며칠 쉬시는 게 중요해요.|¿[Me puede dar] un justificante para el trabajo?|Can you give me a note for work?|Vous pouvez me faire un justificatif pour le travail ?|能给我开张证明交给公司吗？|職場に出す証明書をいただけますか。|회사에 낼 진단서를 주실 수 있나요?
-talk.1|Si no mejora, vuelva la semana que viene.|If it doesn't get better, come back next week.|Si ça ne va pas mieux, revenez la semaine prochaine.|如果不见好，下周再来。|よくならなければ、来週また来てください。|나아지지 않으면 다음 주에 다시 오세요.|Vale, [pediré cita] si sigo igual.|OK, I'll make an appointment if I'm no better.|D'accord, je prendrai rendez-vous si ça ne change pas.|好的，如果还是这样我就再预约。|わかりました。変わらなければ予約します。|네, 계속 그러면 예약할게요.
+@goal grammar.1|Espero que te salga bien la entrevista.|The subjunctive is the big step of B1. Spanish uses it whenever you want, hope or need someone else to do something, after ojalá, after para que, after cuando for a moment still ahead, and in every negative command. “{ex}”|Le subjonctif est la grande étape du niveau B1. L'espagnol l'emploie dès qu'on veut, espère ou a besoin que quelqu'un d'autre fasse quelque chose, après ojalá, après para que, après cuando pour un moment encore à venir, et dans toute défense. « {ex} »|Der Subjuntivo ist der große Schritt von B1. Das Spanische nimmt ihn immer, wenn du willst, hoffst oder brauchst, dass jemand anderes etwas tut, nach ojalá, nach para que, nach cuando für einen Moment, der noch kommt, und bei jedem verneinten Imperativ. „{ex}“|虚拟式是B1最重要的一步。想要、希望或需要别人做某事时，在 ojalá、para que 之后，在 cuando 表示还没到的时候，以及所有否定命令里，西班牙语都用虚拟式。“{ex}”|接続法は B1 のいちばん大きな一歩です。だれかに何かをしてほしい・望む・必要とするとき、ojalá や para que のあと、まだ来ていない時を表す cuando のあと、そしてすべての否定命令で使います。「{ex}」|접속법은 B1의 가장 큰 한 걸음이에요. 다른 사람이 무언가를 하기를 원하거나 바라거나 필요로 할 때, ojalá와 para que 뒤, 아직 오지 않은 때를 말하는 cuando 뒤, 그리고 모든 부정 명령에서 써요. “{ex}”|Understand sentences with wishes, hopes, aims and future moments, recognise the present subjunctive, and choose and type its regular, irregular and stem-changing forms and negative commands.|Comprendre des phrases qui expriment souhaits, espoirs, buts et moments à venir, reconnaître le subjonctif présent, et choisir et écrire ses formes régulières, irrégulières et à diphtongue, ainsi que les défenses.|Sätze mit Wünschen, Hoffnungen, Zielen und künftigen Momenten verstehen, den Subjuntivo Präsens erkennen und seine regelmäßigen, unregelmäßigen und stammwechselnden Formen sowie verneinte Imperative auswählen und eintippen.|看懂表达愿望、希望、目的和将来时刻的句子，认出虚拟式现在时，并选出、拼写它的规则、不规则和变元音形式以及否定命令。|願い・期待・目的・これからの時を表す文を理解し、接続法現在を見分け、規則形・不規則形・語幹母音変化形と否定命令を選んで入力できます。|바람, 기대, 목적, 앞으로의 때를 말하는 문장을 이해하고, 접속법 현재를 알아보고, 규칙형, 불규칙형, 어간 모음 변화형과 부정 명령을 골라 입력할 수 있어요.
+@goal talk.1|En mi opinión, tiene más ventajas que inconvenientes.|At B1 you take part instead of just getting by: you say what you think and agree or disagree, make a complaint politely but firmly, follow a meeting and a work email, and describe your symptoms in detail. “{ex}”|Au niveau B1, on participe au lieu de simplement se débrouiller : dire ce qu'on pense, être d'accord ou non, faire une réclamation avec politesse et fermeté, suivre une réunion et un e-mail professionnel, décrire ses symptômes en détail. « {ex} »|Auf B1-Niveau kommst du nicht nur durch, du machst mit: Du sagst, was du denkst, stimmst zu oder widersprichst, beschwerst dich höflich, aber bestimmt, folgst einer Besprechung und einer dienstlichen E-Mail und beschreibst deine Beschwerden genau. „{ex}“|到了B1，你不只是应付，而是真正参与：说出自己的看法、表示同意或反对、礼貌而坚定地投诉、跟上会议和工作邮件、详细描述症状。“{ex}”|B1 では、なんとかやりとりするだけでなく、会話に参加します。考えを言い、賛成・反対を伝え、ていねいかつはっきり苦情を言い、会議や仕事のメールについていき、症状をくわしく説明します。「{ex}」|B1에서는 겨우 버티는 게 아니라 대화에 참여해요. 생각을 말하고, 동의하거나 반대하고, 정중하지만 단호하게 불만을 제기하고, 회의와 업무 메일을 따라가고, 증상을 자세히 설명해요. “{ex}”|Understand common lines when people give opinions, agree and disagree, make complaints, hold meetings, write work emails and explain symptoms to a doctor, and choose a fitting reply.|Comprendre des phrases courantes quand on donne son avis, qu'on est d'accord ou non, qu'on fait une réclamation, en réunion, dans un e-mail professionnel et chez le médecin, et choisir une réponse adaptée.|Häufige Sätze verstehen, wenn Leute ihre Meinung sagen, zustimmen und widersprechen, sich beschweren, Besprechungen führen, dienstliche E-Mails schreiben und einem Arzt ihre Beschwerden erklären, und eine passende Antwort auswählen.|在发表看法、表示同意或反对、投诉、开会、写工作邮件和向医生说明症状时，能听懂常用的话并选出合适的回答。|意見を言うとき、賛成・反対するとき、苦情を言うとき、会議、仕事のメール、医師に症状を説明するときによく使う言葉を理解し、ふさわしい返事を選べます。|의견을 말할 때, 동의하거나 반대할 때, 불만을 제기할 때, 회의, 업무 메일, 의사에게 증상을 설명할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|Quiero que [hables] con tu jefe.|I want you to talk to your boss.|Je veux que tu parles à ton chef.|Ich möchte, dass du mit deinem Chef sprichst.|我想让你跟你的上司谈谈。|上司と話してほしいんだ。|네가 상사랑 얘기해 봤으면 좋겠어.
+grammar.1|Mis padres quieren que [estudie] Medicina.|My parents want me to study medicine.|Mes parents veulent que je fasse médecine.|Meine Eltern wollen, dass ich Medizin studiere.|我父母想让我学医。|両親は私に医学部に進んでほしいと思っています。|부모님은 제가 의대에 가기를 원하세요.
+grammar.1|¿Quieres que te [ayude] con la mudanza?|Do you want me to help you with the move?|Tu veux que je t'aide pour le déménagement ?|Soll ich dir beim Umzug helfen?|要我帮你搬家吗？|引っ越し、手伝おうか。|이사하는 거 도와줄까?
+grammar.1|El médico quiere que [coma] menos sal.|The doctor wants me to eat less salt.|Le médecin veut que je mange moins salé.|Der Arzt will, dass ich weniger Salz esse.|医生让我少吃盐。|医者は私に塩分を控えてほしいそうです。|의사 선생님이 저보고 소금을 덜 먹으래요.
+grammar.1|Prefiero que [cenemos] en casa esta noche.|I'd rather we had dinner at home tonight.|Je préfère qu'on dîne à la maison ce soir.|Mir wäre lieber, wir essen heute Abend zu Hause.|我更想今晚我们在家吃饭。|今夜は家で晩ごはんにしたいな。|오늘 저녁은 집에서 먹었으면 좋겠어.
+grammar.1|Necesito que me [escribáis] antes del viernes.|I need you all to write to me before Friday.|J'ai besoin que vous m'écriviez avant vendredi.|Ihr müsst mir unbedingt vor Freitag schreiben.|我需要你们星期五之前给我写邮件。|みんな、金曜日までに連絡をちょうだい。|너희가 금요일 전까지 나한테 연락을 줘야 해.
+grammar.1|No quiero que [lleguen] tarde a la reunión.|I don't want them to be late for the meeting.|Je ne veux pas qu'ils arrivent en retard à la réunion.|Ich will nicht, dass sie zu spät zur Besprechung kommen.|我不希望他们开会迟到。|彼らには会議に遅れてほしくありません。|그 사람들이 회의에 늦지 않았으면 해요.
+grammar.1|Quiero que [hagas] los deberes ahora.|I want you to do your homework now.|Je veux que tu fasses tes devoirs maintenant.|Ich will, dass du jetzt deine Hausaufgaben machst.|我要你现在就做作业。|今すぐ宿題をしてほしいの。|지금 숙제했으면 좋겠어.
+grammar.1|Es importante que [tengas] paciencia.|It's important for you to be patient.|Il est important que tu sois patient.|Es ist wichtig, dass du Geduld hast.|你要有耐心，这很重要。|辛抱強くいることが大切だよ。|인내심을 갖는 게 중요해.
+grammar.1|Espero que [vengas] a mi fiesta.|I hope you come to my party.|J'espère que tu viendras à ma fête.|Ich hoffe, du kommst zu meiner Party.|希望你来参加我的派对。|パーティーに来てくれるといいな。|내 파티에 와 주면 좋겠어.
+grammar.1|Es mejor que le [digas] la verdad.|It's better if you tell him the truth.|Il vaut mieux que tu lui dises la vérité.|Es ist besser, wenn du ihm die Wahrheit sagst.|你最好跟他说实话。|彼には本当のことを言ったほうがいいよ。|그 사람한테 사실대로 말하는 게 나아.
+grammar.1|¿Quieres que [ponga] la mesa?|Do you want me to lay the table?|Tu veux que je mette la table ?|Soll ich den Tisch decken?|要我摆餐具吗？|テーブルの用意をしようか。|상 차릴까?
+grammar.1|Espero que te [salga] bien la entrevista.|I hope the interview goes well for you.|J'espère que ton entretien se passera bien.|Ich hoffe, dein Vorstellungsgespräch läuft gut.|祝你面试顺利。|面接がうまくいくといいね。|면접 잘 보길 바라.
+grammar.1|Espero que [sea] un buen año para todos.|I hope it's a good year for everyone.|J'espère que ce sera une bonne année pour tout le monde.|Ich hoffe, es wird ein gutes Jahr für alle.|希望这对大家来说都是美好的一年。|みんなにとっていい一年になりますように。|모두에게 좋은 한 해가 되길 바라요.
+grammar.1|Es importante que [estés] tranquilo antes del examen.|It's important to stay calm before the exam.|Il est important que tu restes calme avant l'examen.|Es ist wichtig, dass du vor der Prüfung ruhig bleibst.|考试前保持冷静很重要。|試験の前は落ち着いていることが大事だよ。|시험 전에는 마음을 편하게 갖는 게 중요해.
+grammar.1|Quiero que [vayamos] juntos al concierto.|I want us to go to the concert together.|Je veux qu'on aille au concert ensemble.|Ich möchte, dass wir zusammen aufs Konzert gehen.|我想我们一起去听音乐会。|コンサートにはいっしょに行きたいな。|콘서트에 같이 갔으면 좋겠어.
+grammar.1|Ojalá [haya] entradas todavía.|I hope there are still tickets.|Pourvu qu'il reste encore des places.|Hoffentlich gibt es noch Karten.|但愿还有票。|まだチケットがあるといいけど。|아직 표가 있으면 좋겠다.
+grammar.1|Es necesario que [sepas] usar este programa.|You need to know how to use this software.|Il faut que tu saches utiliser ce logiciel.|Du musst dieses Programm bedienen können.|你必须会用这个软件。|このソフトの使い方を知っておく必要があります。|이 프로그램을 쓸 줄 알아야 해요.
+grammar.1|Espero que te [den] el puesto.|I hope they give you the job.|J'espère qu'ils te donneront le poste.|Ich hoffe, du bekommst die Stelle.|希望他们录用你。|その仕事、もらえるといいね。|네가 그 자리를 얻길 바라.
+grammar.1|Espero que [puedas] venir mañana.|I hope you can come tomorrow.|J'espère que tu pourras venir demain.|Ich hoffe, du kannst morgen kommen.|希望你明天能来。|明日来られるといいな。|내일 올 수 있으면 좋겠어.
+grammar.1|Quiero que [vuelvas] pronto.|I want you to come back soon.|Je veux que tu reviennes vite.|Ich will, dass du bald zurückkommst.|我希望你早点回来。|早く帰ってきてほしい。|빨리 돌아왔으면 좋겠어.
+grammar.1|Ojalá [encuentres] trabajo pronto.|I hope you find work soon.|J'espère que tu trouveras vite du travail.|Hoffentlich findest du bald Arbeit.|但愿你早点找到工作。|早く仕事が見つかるといいね。|빨리 일자리를 찾으면 좋겠다.
+grammar.1|Es importante que los niños [duerman] bien.|It's important for children to sleep well.|Il est important que les enfants dorment bien.|Es ist wichtig, dass Kinder gut schlafen.|孩子睡好觉很重要。|子どもがよく眠ることは大切です。|아이들이 잘 자는 게 중요해요.
+grammar.1|Espero que os [divirtáis] en el viaje.|I hope you all have fun on the trip.|J'espère que vous vous amuserez pendant le voyage.|Ich hoffe, ihr habt Spaß auf der Reise.|祝你们旅途愉快。|みんな、旅行を楽しんできてね。|너희 여행 재미있게 다녀와.
+grammar.1|Prefiero que [pidamos] una pizza.|I'd rather we ordered a pizza.|Je préfère qu'on commande une pizza.|Mir wäre lieber, wir bestellen eine Pizza.|我更想我们点个比萨。|ピザを頼むほうがいいな。|피자를 시키는 게 좋겠어.
+grammar.1|Es importante que [empecemos] a la hora.|It's important that we start on time.|Il est important que nous commencions à l'heure.|Es ist wichtig, dass wir pünktlich anfangen.|我们准时开始很重要。|時間どおりに始めることが大切です。|제시간에 시작하는 게 중요해요.
+grammar.1|Es necesario que [reciclemos] más.|We need to recycle more.|Il faut que nous recyclions davantage.|Wir müssen mehr recyceln.|我们需要多做垃圾回收。|もっとリサイクルする必要があります。|우리는 재활용을 더 해야 해요.
+grammar.1|[Ojalá] no llueva el sábado.|I hope it doesn't rain on Saturday.|Pourvu qu'il ne pleuve pas samedi.|Hoffentlich regnet es am Samstag nicht.|但愿星期六别下雨。|土曜日、雨が降らないといいな。|토요일에 비가 안 오면 좋겠다.
+grammar.1|Ojalá [aprobemos] el examen.|I hope we pass the exam.|Pourvu qu'on réussisse l'examen.|Hoffentlich bestehen wir die Prüfung.|但愿我们考试能及格。|試験に受かるといいね。|우리 시험에 붙으면 좋겠다.
+grammar.1|Cuando [llegues] a casa, llámame.|When you get home, call me.|Quand tu arriveras à la maison, appelle-moi.|Wenn du zu Hause ankommst, ruf mich an.|你到家了给我打电话。|家に着いたら電話してね。|집에 도착하면 전화해.
+grammar.1|Cuando [termine] la carrera, viajaré por Asia.|When I finish my degree, I'll travel around Asia.|Quand j'aurai fini mes études, je voyagerai en Asie.|Wenn ich mit dem Studium fertig bin, reise ich durch Asien.|等我大学毕业，我要去亚洲旅行。|大学を卒業したら、アジアを旅行します。|대학을 졸업하면 아시아를 여행할 거예요.
+grammar.1|Te lo diré cuando lo [sepa].|I'll tell you when I know.|Je te le dirai quand je le saurai.|Ich sage es dir, wenn ich es weiß.|等我知道了就告诉你。|わかったら教えるね。|알게 되면 말해 줄게.
+grammar.1|Cuando [tengamos] dinero, compraremos una casa.|When we have money, we'll buy a house.|Quand nous aurons de l'argent, nous achèterons une maison.|Wenn wir Geld haben, kaufen wir ein Haus.|等我们有了钱，就买房子。|お金ができたら、家を買います。|돈이 생기면 집을 살 거예요.
+grammar.1|Te lo explico para que lo [entiendas].|I'll explain it to you so that you understand.|Je te l'explique pour que tu comprennes.|Ich erkläre es dir, damit du es verstehst.|我给你解释一下，好让你明白。|わかるように説明するね。|이해할 수 있게 설명해 줄게.
+grammar.1|Habla más alto para que te [oigan] todos.|Speak louder so that everyone can hear you.|Parle plus fort pour que tout le monde t'entende.|Sprich lauter, damit dich alle hören.|说大声点，让大家都听得见。|みんなに聞こえるように、もっと大きな声で話して。|다들 들을 수 있게 더 크게 말해.
+grammar.1|Te mando la dirección para que no te [pierdas].|I'll send you the address so you don't get lost.|Je t'envoie l'adresse pour que tu ne te perdes pas.|Ich schicke dir die Adresse, damit du dich nicht verläufst.|我把地址发给你，免得你迷路。|迷わないように住所を送るね。|길 잃지 않게 주소 보내 줄게.
+grammar.1|[No llegues] tarde, por favor.|Please don't be late.|Ne sois pas en retard, s'il te plaît.|Komm bitte nicht zu spät.|请别迟到。|遅れないでね。|늦지 마, 부탁이야.
+grammar.1|[No toques] eso, está caliente.|Don't touch that, it's hot.|Ne touche pas à ça, c'est chaud.|Fass das nicht an, es ist heiß.|别碰那个，很烫。|それにさわらないで、熱いから。|그거 만지지 마, 뜨거워.
+grammar.1|[No se lo digas] a nadie.|Don't tell anyone.|Ne le dis à personne.|Sag es niemandem.|这件事别告诉任何人。|だれにも言わないで。|아무한테도 말하지 마.
+grammar.1|[No fume] aquí, por favor.|Please don't smoke here.|Ne fumez pas ici, s'il vous plaît.|Bitte rauchen Sie hier nicht.|请不要在这里吸烟。|ここではたばこを吸わないでください。|여기서 담배 피우지 마세요.
+talk.1|¿Qué opinas del teletrabajo?|What do you think of working from home?|Qu'est-ce que tu penses du télétravail ?|Was hältst du vom Homeoffice?|你觉得远程办公怎么样？|在宅勤務についてどう思う？|재택근무에 대해 어떻게 생각해?|[En mi opinión], tiene más ventajas que inconvenientes.|In my opinion, it has more advantages than disadvantages.|À mon avis, il a plus d'avantages que d'inconvénients.|Meiner Meinung nach hat es mehr Vorteile als Nachteile.|在我看来，它的优点多于缺点。|私の意見では、デメリットよりメリットのほうが多いよ。|내 생각에는 단점보다 장점이 더 많아.
+talk.1|Creo que deberíamos bajar los precios.|I think we should lower our prices.|Je pense qu'on devrait baisser les prix.|Ich finde, wir sollten die Preise senken.|我觉得我们应该降价。|値下げしたほうがいいと思います。|가격을 내려야 한다고 생각해요.|[Estoy totalmente de acuerdo].|I completely agree.|Je suis tout à fait d'accord.|Da bin ich völlig deiner Meinung.|我完全同意。|まったく同感です。|전적으로 동의해요.
+talk.1|Las redes sociales son un peligro para los jóvenes.|Social media is a danger to young people.|Les réseaux sociaux sont un danger pour les jeunes.|Soziale Medien sind eine Gefahr für junge Leute.|社交网络对年轻人来说很危险。|SNS は若者にとって危険だよ。|소셜 미디어는 젊은이들에게 위험해.|[No estoy de acuerdo]: también tienen cosas buenas.|I don't agree: they have good sides too.|Je ne suis pas d'accord : ils ont aussi du bon.|Das sehe ich nicht so: Sie haben auch gute Seiten.|我不同意，它们也有好的一面。|そうは思わないな。いいところもあるよ。|난 동의 안 해. 좋은 점도 있어.
+talk.1|¿Crees que el centro debería ser peatonal?|Do you think the centre should be pedestrianised?|Tu crois que le centre devrait être piéton ?|Meinst du, die Innenstadt sollte eine Fußgängerzone sein?|你觉得市中心应该改成步行区吗？|中心部は歩行者専用にするべきだと思う？|시내를 보행자 전용으로 해야 한다고 생각해?|Sí, [creo que sería] mucho mejor para todos.|Yes, I think it would be much better for everyone.|Oui, je crois que ce serait beaucoup mieux pour tout le monde.|Ja, ich glaube, das wäre für alle viel besser.|对，我觉得那样对大家都好得多。|うん、そのほうがみんなにとってずっといいと思う。|응, 그게 모두에게 훨씬 좋을 것 같아.
+talk.1|¿Alquilamos un coche para el viaje?|Shall we hire a car for the trip?|On loue une voiture pour le voyage ?|Mieten wir ein Auto für die Reise?|我们旅行要租辆车吗？|旅行のとき、車を借りようか。|여행 때 차를 빌릴까?|[No creo que haga falta]; hay buen transporte público.|I don't think we need to; there's good public transport.|Je ne crois pas que ce soit nécessaire ; il y a de bons transports en commun.|Ich glaube nicht, dass das nötig ist; es gibt gute öffentliche Verkehrsmittel.|我觉得没必要，公共交通很方便。|必要ないと思うよ。公共交通が便利だから。|필요 없을 것 같아. 대중교통이 잘돼 있어.
+talk.1|Para mí, la película fue muy lenta.|For me, the film was really slow.|Pour moi, le film était très lent.|Für mich war der Film sehr langatmig.|我觉得这部电影节奏太慢了。|私には、あの映画はすごくテンポが遅かった。|나한테는 그 영화가 너무 느렸어.|[Tienes razón], pero el final era genial.|You're right, but the ending was great.|Tu as raison, mais la fin était géniale.|Da hast du recht, aber das Ende war genial.|你说得对，不过结尾很精彩。|そうだね。でも結末は最高だった。|맞아, 그래도 결말은 최고였어.
+talk.1|El problema es el precio, ¿no?|The problem is the price, isn't it?|Le problème, c'est le prix, non ?|Das Problem ist der Preis, oder?|问题在于价格，对吧？|問題は値段でしょう？|문제는 가격이지, 그렇지?|[Hasta cierto punto], pero no es lo único.|Up to a point, but it's not the only thing.|Jusqu'à un certain point, mais ce n'est pas tout.|Bis zu einem gewissen Punkt, aber das ist nicht das Einzige.|在一定程度上是，但不是唯一的问题。|ある程度はね。でも、それだけじゃないよ。|어느 정도는. 하지만 그게 전부는 아니야.
+talk.1|¿Y tú qué piensas?|And what do you think?|Et toi, qu'est-ce que tu en penses ?|Und was denkst du?|那你怎么想？|で、あなたはどう思う？|그럼 넌 어떻게 생각해?|[La verdad es que] no lo tengo claro.|To be honest, I'm not sure.|À vrai dire, je ne sais pas trop.|Ehrlich gesagt bin ich mir nicht sicher.|说实话，我也说不准。|正直、よくわからないんだ。|솔직히 잘 모르겠어.
+talk.1|Buenos días, ¿en qué puedo ayudarle?|Good morning, how can I help you?|Bonjour, que puis-je faire pour vous ?|Guten Morgen, wie kann ich Ihnen helfen?|早上好，有什么可以帮您的？|おはようございます。ご用件をお伺いします。|안녕하세요, 무엇을 도와드릴까요?|[Quería poner una reclamación].|I'd like to make a complaint.|Je voudrais faire une réclamation.|Ich möchte eine Reklamation einreichen.|我想投诉。|苦情を申し立てたいのですが。|불만 사항을 접수하고 싶은데요.
+talk.1|¿Cuál es el problema?|What's the problem?|Quel est le problème ?|Worum geht es?|出了什么问题？|どのような問題でしょうか。|무슨 문제가 있으세요?|[Me han cobrado] dos veces el mismo producto.|I've been charged twice for the same product.|On m'a fait payer deux fois le même produit.|Man hat mir dasselbe Produkt zweimal berechnet.|同一件商品扣了我两次钱。|同じ商品の代金を2回請求されました。|같은 제품 값이 두 번 결제됐어요.
+talk.1|¿Tiene el recibo?|Do you have the receipt?|Vous avez le ticket de caisse ?|Haben Sie den Kassenbon?|您有收据吗？|レシートはお持ちですか。|영수증 있으세요?|Sí, [aquí lo tiene].|Yes, here you are.|Oui, le voici.|Ja, hier, bitte.|有，给您。|はい、こちらです。|네, 여기 있어요.
+talk.1|Lo siento, no podemos devolverle el dinero.|I'm sorry, we can't give you a refund.|Je suis désolé, nous ne pouvons pas vous rembourser.|Tut mir leid, wir können Ihnen das Geld nicht zurückgeben.|抱歉，我们不能给您退款。|申し訳ありませんが、返金はできません。|죄송하지만 환불은 해 드릴 수 없어요.|Entonces [quiero hablar con] el encargado.|Then I want to speak to the manager.|Alors je veux parler au responsable.|Dann möchte ich mit dem Geschäftsführer sprechen.|那我要找你们的负责人。|それなら責任者の方と話したいです。|그럼 책임자와 이야기하고 싶어요.
+talk.1|Le podemos cambiar el producto por otro.|We can exchange the product for another one.|Nous pouvons vous l'échanger contre un autre.|Wir können Ihnen das Produkt gegen ein anderes umtauschen.|我们可以给您换一件。|別の商品とお取り替えできますが。|다른 제품으로 교환해 드릴 수 있어요.|[Prefiero que me devuelvan] el dinero.|I'd rather you gave me my money back.|Je préfère que vous me remboursiez.|Mir wäre lieber, Sie geben mir das Geld zurück.|我更希望你们退款。|返金してもらうほうがいいです。|차라리 환불해 주셨으면 해요.
+talk.1|¿Qué le pasa a la lavadora?|What's wrong with the washing machine?|Qu'est-ce qu'elle a, la machine à laver ?|Was ist mit der Waschmaschine?|洗衣机怎么了？|洗濯機はどうしましたか。|세탁기에 무슨 문제가 있나요?|[Hace un ruido muy raro] desde el primer día.|It's made a very strange noise since day one.|Elle fait un bruit très bizarre depuis le premier jour.|Sie macht seit dem ersten Tag ein sehr seltsames Geräusch.|从第一天起就有很奇怪的响声。|初日からすごく変な音がするんです。|첫날부터 아주 이상한 소리가 나요.
+talk.1|Sentimos mucho las molestias.|We're very sorry for the inconvenience.|Nous sommes vraiment désolés pour le dérangement.|Wir bitten vielmals um Entschuldigung für die Unannehmlichkeiten.|给您带来不便，非常抱歉。|ご迷惑をおかけして大変申し訳ありません。|불편을 드려 정말 죄송합니다.|Bueno, [espero que no vuelva a pasar].|Well, I hope it doesn't happen again.|Bon, j'espère que ça ne se reproduira pas.|Na gut, ich hoffe, das passiert nicht noch einmal.|好吧，希望别再发生了。|まあ、二度とないようにお願いします。|뭐, 다시는 이런 일이 없길 바라요.
+talk.1|¿Empezamos la reunión?|Shall we start the meeting?|On commence la réunion ?|Fangen wir mit der Besprechung an?|我们开始开会吧？|会議を始めましょうか。|회의 시작할까요?|Sí, [el primer punto] es el presupuesto.|Yes, the first item is the budget.|Oui, le premier point, c'est le budget.|Ja, der erste Punkt ist das Budget.|好，第一项是预算。|はい、最初の議題は予算です。|네, 첫 번째 안건은 예산이에요.
+talk.1|¿Puedo decir algo?|Can I say something?|Je peux dire quelque chose ?|Darf ich etwas sagen?|我可以说几句吗？|ちょっといいですか。|한마디 해도 될까요?|[Claro, adelante].|Of course, go ahead.|Bien sûr, vas-y.|Klar, bitte.|当然，请说。|もちろん、どうぞ。|물론이죠, 말씀하세요.
+talk.1|¿Para cuándo necesitas el informe?|When do you need the report by?|Tu as besoin du rapport pour quand ?|Bis wann brauchst du den Bericht?|你什么时候要这份报告？|報告書はいつまでに必要？|보고서 언제까지 필요해?|[Lo necesito para] el viernes como muy tarde.|I need it by Friday at the latest.|J'en ai besoin pour vendredi au plus tard.|Ich brauche ihn spätestens bis Freitag.|最晚星期五要。|遅くとも金曜日までに必要なんだ。|늦어도 금요일까지는 필요해.
+talk.1|No me ha llegado tu correo.|Your email hasn't reached me.|Je n'ai pas reçu ton e-mail.|Deine E-Mail ist bei mir nicht angekommen.|我没收到你的邮件。|君のメールが届いていないんだけど。|네 메일을 못 받았어.|Qué raro, [te lo reenvío] ahora mismo.|That's strange, I'll send it again right now.|C'est bizarre, je te le renvoie tout de suite.|Komisch, ich schicke sie dir sofort noch mal.|奇怪，我现在再发一遍。|おかしいな、今すぐもう一度送るね。|이상하네, 지금 바로 다시 보낼게.
+talk.1|¿Cómo termino el correo?|How do I end the email?|Comment je termine l'e-mail ?|Wie beende ich die E-Mail?|邮件怎么结尾？|メールはどう締めればいい？|메일은 어떻게 끝내?|Pon «[Un cordial saludo]» y tu nombre.|Put "Kind regards" and your name.|Mets « Cordialement » et ton nom.|Schreib „Mit freundlichen Grüßen“ und deinen Namen.|写上“此致敬礼”，再加上你的名字。|「よろしくお願いいたします」と書いて、名前を入れて。|“감사합니다”라고 쓰고 이름을 넣어.
+talk.1|¿Podemos pasar la reunión al jueves?|Can we move the meeting to Thursday?|On peut déplacer la réunion à jeudi ?|Können wir die Besprechung auf Donnerstag verschieben?|我们能把会议改到星期四吗？|会議を木曜日に移せますか。|회의를 목요일로 옮길 수 있을까요?|[Me viene mal]; ¿qué tal el viernes?|That's not good for me; how about Friday?|Ça ne m'arrange pas ; et vendredi ?|Das passt mir schlecht; wie wäre es mit Freitag?|那天我不方便，星期五怎么样？|その日は都合が悪いです。金曜日はどうですか。|그날은 곤란해요. 금요일은 어때요?
+talk.1|¿Quién se encarga de los clientes nuevos?|Who's in charge of the new clients?|Qui s'occupe des nouveaux clients ?|Wer kümmert sich um die neuen Kunden?|谁负责新客户？|新しいお客さんはだれが担当しますか。|신규 고객은 누가 담당하나요?|[Me encargo yo], si os parece bien.|I'll take care of it, if that's all right with you.|Je m'en occupe, si ça vous va.|Das übernehme ich, wenn ihr einverstanden seid.|我来负责吧，如果大家没意见的话。|よければ、私が担当します。|괜찮으시면 제가 맡을게요.
+talk.1|Bueno, ¿algo más?|Right, anything else?|Bon, autre chose ?|Gut, sonst noch etwas?|好，还有别的吗？|では、ほかに何かありますか。|자, 더 있나요?|No, [por mi parte] eso es todo.|No, that's all from me.|Non, de mon côté, c'est tout.|Nein, von meiner Seite ist das alles.|没有了，我这边就这些。|いいえ、私からは以上です。|아니요, 저는 이상입니다.
+talk.1|¿Qué le pasa?|What's the matter?|Qu'est-ce qui ne va pas ?|Was fehlt Ihnen?|您哪里不舒服？|どうしましたか。|어디가 불편하세요?|[Llevo tres días] con dolor de cabeza.|I've had a headache for three days.|J'ai mal à la tête depuis trois jours.|Ich habe seit drei Tagen Kopfschmerzen.|我头疼三天了。|3日前から頭が痛いんです。|사흘째 머리가 아파요.
+talk.1|¿Cómo es el dolor?|What's the pain like?|Comment est la douleur ?|Wie ist der Schmerz?|是什么样的疼？|どんな痛みですか。|어떻게 아프세요?|Es [un dolor punzante], sobre todo por la noche.|It's a sharp, stabbing pain, especially at night.|C'est une douleur lancinante, surtout la nuit.|Es ist ein stechender Schmerz, vor allem nachts.|是刺痛，晚上尤其厉害。|刺すような痛みで、特に夜がひどいです。|찌르는 듯한 통증이고, 특히 밤에 심해요.
+talk.1|¿Ha tomado algo?|Have you taken anything?|Vous avez pris quelque chose ?|Haben Sie etwas genommen?|您吃过什么药吗？|何か薬を飲みましたか。|드신 약 있으세요?|Un paracetamol, pero [no me ha hecho efecto].|A paracetamol, but it hasn't worked.|Un paracétamol, mais ça n'a pas fait effet.|Eine Paracetamol, aber sie hat nicht gewirkt.|吃了一片扑热息痛，可是没起作用。|アセトアミノフェンを飲みましたが、効きませんでした。|아세트아미노펜을 먹었는데 효과가 없었어요.
+talk.1|¿Tiene algún otro síntoma?|Do you have any other symptoms?|Vous avez d'autres symptômes ?|Haben Sie noch andere Beschwerden?|还有别的症状吗？|ほかに症状はありますか。|다른 증상도 있으세요?|Sí, [estoy mareado] y no tengo hambre.|Yes, I feel dizzy and I'm not hungry.|Oui, j'ai des vertiges et je n'ai pas faim.|Ja, mir ist schwindelig, und ich habe keinen Hunger.|有，我头晕，也没有胃口。|はい、めまいがして、食欲がありません。|네, 어지럽고 입맛이 없어요.
+talk.1|Le voy a pedir un análisis de sangre.|I'm going to send you for a blood test.|Je vais vous prescrire une prise de sang.|Ich veranlasse eine Blutuntersuchung.|我给您开个验血单。|血液検査をしましょう。|혈액 검사를 받아 보시죠.|¿[Tengo que ir en ayunas]?|Do I have to go without eating?|Je dois venir à jeun ?|Muss ich nüchtern kommen?|要空腹去吗？|何も食べずに行かないといけませんか。|공복으로 가야 하나요?
+talk.1|Es importante que descanse unos días.|It's important that you rest for a few days.|Il est important que vous vous reposiez quelques jours.|Es ist wichtig, dass Sie sich ein paar Tage ausruhen.|您要休息几天，这很重要。|数日休むことが大切です。|며칠 쉬시는 게 중요해요.|¿[Me puede dar] un justificante para el trabajo?|Can you give me a note for work?|Vous pouvez me faire un justificatif pour le travail ?|Können Sie mir eine Bescheinigung für die Arbeit geben?|能给我开张证明交给公司吗？|職場に出す証明書をいただけますか。|회사에 낼 진단서를 주실 수 있나요?
+talk.1|Si no mejora, vuelva la semana que viene.|If it doesn't get better, come back next week.|Si ça ne va pas mieux, revenez la semaine prochaine.|Wenn es nicht besser wird, kommen Sie nächste Woche wieder.|如果不见好，下周再来。|よくならなければ、来週また来てください。|나아지지 않으면 다음 주에 다시 오세요.|Vale, [pediré cita] si sigo igual.|OK, I'll make an appointment if I'm no better.|D'accord, je prendrai rendez-vous si ça ne change pas.|Gut, ich mache einen Termin, wenn es nicht besser wird.|好的，如果还是这样我就再预约。|わかりました。変わらなければ予約します。|네, 계속 그러면 예약할게요.
 # Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article.
-@title words.1|Work and the economy|Le travail et l'économie|工作和经济|仕事と経済|일과 경제
-@title words.2|Media, technology and the internet|Les médias, la technologie et Internet|媒体、科技和互联网|メディア・テクノロジー・インターネット|미디어, 기술, 인터넷
-@title words.3|Society, politics and the environment|Société, politique et environnement|社会、政治和环境|社会・政治・環境|사회, 정치, 환경
-@title words.4|Culture, the arts and free time|La culture, les arts et les loisirs|文化、艺术和休闲|文化・芸術・余暇|문화, 예술, 여가
-@title words.5|Health, emotions and personal growth|Santé, émotions et développement personnel|健康、情绪和个人成长|健康・感情・自己成長|건강, 감정, 자기 성장
-@title words.6|Linking words, expressions and useful verbs|Connecteurs, expressions et verbes utiles|连接词、常用表达和实用动词|つなぎの言葉・表現・便利な動詞|연결어, 표현, 유용한 동사
-@goal words.1|el teletrabajo, la nómina|{ex}: at B1, talk about work goes beyond your job title to pay, contracts, taxes and the economy in the news. A few words change across the Atlantic: el coste is el costo in Latin America, and el teletrabajo is often el trabajo remoto.|{ex} : au niveau B1, parler du travail, ce n'est plus seulement dire son métier, c'est aussi le salaire, les contrats, les impôts et l'économie dont parlent les journaux. Certains mots changent de l'autre côté de l'Atlantique : el coste se dit el costo en Amérique latine, et el teletrabajo souvent el trabajo remoto.|{ex}（远程办公、工资单）：到了B1，谈工作不再只是说职业，还要谈工资、合同、税和新闻里的经济。有些词在大西洋两岸不同：el coste（成本）在拉丁美洲说 el costo，el teletrabajo 常说 el trabajo remoto。|{ex}（在宅勤務、給与明細）：B1 では、仕事の話は職業名だけでなく、給料・契約・税金・ニュースの経済にまで広がります。大西洋の向こうで変わる言葉もあります。el coste（費用）は中南米では el costo、el teletrabajo はよく el trabajo remoto と言います。|{ex}(재택근무, 급여 명세서): B1에서는 일 이야기가 직업 이름을 넘어 월급, 계약, 세금, 뉴스 속 경제로 넓어져요. 대서양 건너편에서 달라지는 단어도 있어요. el coste(비용)는 중남미에서 el costo, el teletrabajo는 흔히 el trabajo remoto라고 해요.|Recognise and type 50 words for jobs and the workplace, pay and money, business and the economy.|Reconnaître et écrire 50 mots pour les métiers et l'entreprise, le salaire et l'argent, le commerce et l'économie.|认出并拼写50个关于职业和职场、工资和钱、商业和经济的词。|職業と職場、給料とお金、ビジネスと経済についての50語を見分け、入力できます。|직업과 직장, 급여와 돈, 비즈니스와 경제에 관한 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.2|la contraseña, el enlace|Most of what you read now comes through a screen. With {ex} and the other words here you can follow the news, set up a phone or an app and talk about social media. Some differ by region: el portátil is often la laptop in Latin America.|Aujourd'hui, presque tout ce qu'on lit passe par un écran. Avec {ex} et les autres mots de cette partie, vous pouvez suivre l'actualité, configurer un téléphone ou une appli et parler des réseaux sociaux. Certains changent selon la région : el portátil se dit souvent la laptop en Amérique latine.|如今我们读到的东西大多来自屏幕。学会 {ex}（密码、链接）和这一部分的其他词，就能看新闻、设置手机和应用、聊社交网络。有些词因地区而异：el portátil（笔记本电脑）在拉丁美洲常说 la laptop。|今、読むもののほとんどは画面を通して届きます。{ex}（パスワード、リンク）などの言葉があれば、ニュースを追い、スマホやアプリを設定し、SNS の話ができます。地域で変わる言葉もあります。el portátil（ノートパソコン）は中南米ではよく la laptop と言います。|요즘 읽는 것은 대부분 화면을 통해 와요. {ex}(비밀번호, 링크)와 이 부분의 다른 단어가 있으면 뉴스를 따라가고, 휴대폰이나 앱을 설정하고, 소셜 미디어 이야기를 할 수 있어요. 지역에 따라 다른 단어도 있어요. el portátil(노트북)은 중남미에서 흔히 la laptop이라고 해요.|Recognise and type 50 words for the press, TV and radio, computers and phones, and life online.|Reconnaître et écrire 50 mots pour la presse, la télévision et la radio, l'ordinateur et le téléphone, et la vie en ligne.|认出并拼写50个关于报刊、电视和广播、电脑和手机以及网络生活的词。|新聞・雑誌、テレビとラジオ、パソコンとスマホ、ネットの生活についての50語を見分け、入力できます。|신문과 잡지, 텔레비전과 라디오, 컴퓨터와 휴대폰, 온라인 생활에 관한 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.3|las elecciones, el cambio climático|News and debates keep coming back to a few themes: housing, health care, {ex}. These words let you follow them and say where you stand.|L'actualité et les débats reviennent toujours aux mêmes thèmes : le logement, la santé, {ex}. Ces mots vous permettent de les suivre et de dire ce que vous en pensez.|新闻和讨论总是围绕几个话题：住房、医疗、{ex}（选举、气候变化）。有了这些词，你就能跟上讨论并说出自己的立场。|ニュースや議論は、いつもいくつかのテーマに戻ってきます。住宅、医療、{ex}（選挙、気候変動）。これらの言葉で話についていき、自分の立場を言えます。|뉴스와 토론은 늘 몇 가지 주제로 돌아와요. 주택, 의료, {ex}(선거, 기후 변화). 이 단어들로 이야기를 따라가고 자기 입장을 말할 수 있어요.|Recognise and type 50 words for society, politics, the environment and what people do about them.|Reconnaître et écrire 50 mots pour la société, la politique, l'environnement et ce qu'on fait pour eux.|认出并拼写50个关于社会、政治、环境以及人们为此做些什么的词。|社会、政治、環境と、それについて人々がすることを表す50語を見分け、入力できます。|사회, 정치, 환경과 그에 관해 사람들이 하는 일에 관한 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.4|el estreno, la taquilla|Culture is one of the easiest ways into a conversation: what you watched, read or heard at the weekend. With {ex} and the other words here you can go from the box office to the review.|La culture est l'une des façons les plus simples d'engager la conversation : ce qu'on a vu, lu ou écouté le week-end. Avec {ex} et les autres mots de cette partie, vous allez du guichet jusqu'à la critique.|文化是最容易开启的话题之一：周末看了什么、读了什么、听了什么。有了 {ex}（首映、售票处）和这一部分的其他词，从买票到评论都能聊。|文化は、会話のきっかけとしていちばん手軽な話題の一つです。週末に何を見て、読んで、聴いたか。{ex}（初公開、チケット売り場）などの言葉で、チケット購入から批評まで話せます。|문화는 대화를 시작하기 가장 쉬운 주제 중 하나예요. 주말에 무엇을 보고, 읽고, 들었는지. {ex}(개봉, 매표소)와 이 부분의 다른 단어로 매표소에서 리뷰까지 이야기할 수 있어요.|Recognise and type 50 words for art, books, theatre and film, music, hobbies and enjoying them.|Reconnaître et écrire 50 mots pour l'art, les livres, le théâtre et le cinéma, la musique, les loisirs et le plaisir qu'on y prend.|认出并拼写50个关于艺术、书籍、戏剧和电影、音乐、爱好以及享受它们的词。|芸術、本、演劇と映画、音楽、趣味とその楽しみ方についての50語を見分け、入力できます。|예술, 책, 연극과 영화, 음악, 취미와 그것을 즐기는 일에 관한 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.5|el estrés, la autoestima|At B1 you can say more than “I'm fine” or “I'm ill”: how you sleep and eat, what worries or excites you, what you are working towards. Words like {ex} sit next to words for effort, success and failure.|Au niveau B1, on peut dire plus que « ça va » ou « je suis malade » : comment on dort et on mange, ce qui nous inquiète ou nous enthousiasme, vers quoi on avance. Des mots comme {ex} côtoient ceux de l'effort, du succès et de l'échec.|到了B1，你能说的不只是“我很好”或“我病了”：睡得怎么样、吃得怎么样、什么让你担心或兴奋、你在朝什么目标努力。像 {ex}（压力、自尊心）这样的词，和努力、成功、失败这些词放在一起学。|B1 では「元気」「具合が悪い」以上のことが言えます。睡眠や食事のこと、何が心配で何にわくわくするか、何を目指しているか。{ex}（ストレス、自己肯定感）のような言葉を、努力・成功・失敗の言葉といっしょに覚えます。|B1에서는 "잘 지내"나 "아파"보다 더 많은 걸 말할 수 있어요. 잠과 식사, 무엇이 걱정되고 무엇이 설레는지, 무엇을 향해 노력하는지. {ex}(스트레스, 자존감) 같은 단어를 노력, 성공, 실패에 관한 단어와 함께 배워요.|Recognise and type 50 words for health and treatment, feelings, and goals and personal growth.|Reconnaître et écrire 50 mots pour la santé et les soins, les sentiments, les objectifs et le développement personnel.|认出并拼写50个关于健康和治疗、情绪以及目标和个人成长的词。|健康と治療、気持ち、目標と自己成長についての50語を見分け、入力できます。|건강과 치료, 감정, 목표와 자기 성장에 관한 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.6|sin embargo, a lo mejor|Connectors turn a list of sentences into an argument, and set expressions make your Spanish sound natural. {ex}, and verbs for complaining, suggesting, checking and finding out, are what B1 speakers reach for most often.|Les connecteurs transforment une suite de phrases en raisonnement, et les expressions toutes faites rendent votre espagnol naturel. {ex}, et des verbes pour se plaindre, suggérer, vérifier et apprendre une nouvelle : voilà ce qu'on utilise le plus au niveau B1.|连接词把一串句子变成有条理的论述，固定表达让你的西班牙语更自然。{ex}（然而、也许），以及表示抱怨、建议、核实、得知的动词，是B1最常用的。|つなぎの言葉は文の羅列を筋の通った話に変え、決まった表現はスペイン語を自然にします。{ex}（しかし、もしかすると）や、文句を言う・提案する・確かめる・知るといった動詞は、B1 でいちばんよく使います。|연결어는 문장의 나열을 논리 있는 말로 바꾸고, 관용 표현은 스페인어를 자연스럽게 해 줘요. {ex}(그러나, 아마)와 불평하기, 제안하기, 확인하기, 알게 되기 같은 동사는 B1에서 가장 자주 써요.|Recognise and type 50 connectors, set expressions and useful verbs.|Reconnaître et écrire 50 connecteurs, expressions toutes faites et verbes utiles.|认出并拼写50个连接词、固定表达和实用动词。|つなぎの言葉、決まった表現、便利な動詞、合わせて50語を見分け、入力できます。|연결어, 관용 표현, 유용한 동사 50개를 알아보고 입력할 수 있어요.
-words.1|[la plantilla]|staff, workforce; template|le personnel ; le modèle|全体员工；模板|全従業員・テンプレート|전 직원, 템플릿
-words.1|[el director]|director, head|le directeur|主管，负责人；校长|責任者・校長|책임자, 교장
-words.1|[el gerente]|manager|le gérant|经理|支配人・マネージャー|매니저, 지배인
-words.1|[el socio]|partner; member|l'associé ; le membre|合伙人；会员|共同経営者・会員|동업자, 회원
-words.1|[el autónomo]|self-employed person, freelancer|le travailleur indépendant|个体经营者，自由职业者|自営業者・フリーランス|자영업자, 프리랜서
-words.1|[el funcionario]|civil servant|le fonctionnaire|公务员|公務員|공무원
-words.1|[el becario]|intern, trainee|le stagiaire|实习生|研修生・インターン|인턴
-words.1|[el sindicato]|trade union (US labor union)|le syndicat|工会|労働組合|노동조합
-words.1|[la huelga]|strike|la grève|罢工|ストライキ|파업
-words.1|[el despido]|dismissal, sacking|le licenciement|解雇|解雇|해고
-words.1|[el ascenso]|promotion|la promotion|升职|昇進|승진
-words.1|[la formación]|training|la formation|培训|研修・教育|교육, 연수
-words.1|[el teletrabajo]|working from home, remote work|le télétravail|远程办公|在宅勤務・テレワーク|재택근무
-words.1|[la nómina]|payslip; payroll|la fiche de paie|工资单|給与明細|급여 명세서
-words.1|[el impuesto]|tax|l'impôt|税|税金|세금
-words.1|[la factura]|invoice; bill|la facture|发票；账单|請求書|청구서, 계산서
-words.1|[el presupuesto]|budget; quote|le budget ; le devis|预算；报价|予算・見積もり|예산, 견적
-words.1|[el beneficio]|profit; benefit|le bénéfice|利润；好处|利益|이익
-words.1|[la pérdida]|loss|la perte|损失|損失|손실
-words.1|[la economía]|economy; economics|l'économie|经济；经济学|経済・経済学|경제, 경제학
-words.1|[la crisis]|crisis|la crise|危机|危機|위기
-words.1|[el desempleo]|unemployment|le chômage|失业|失業|실업
-words.1|[la inflación]|inflation|l'inflation|通货膨胀|インフレ|인플레이션
-words.1|[el coste]|cost|le coût|成本，费用|費用・コスト|비용
-words.1|[la deuda]|debt|la dette|债务|借金・負債|빚
-words.1|[el préstamo]|loan|le prêt|贷款|ローン・貸付|대출
-words.1|[la hipoteca]|mortgage|le prêt immobilier|房贷|住宅ローン|주택 담보 대출
-words.1|[la inversión]|investment|l'investissement|投资|投資|투자
-words.1|[el comercio]|trade; shop|le commerce|贸易；商店|商業・商店|무역, 상점
-words.1|[la exportación]|export|l'exportation|出口|輸出|수출
-words.1|[la fábrica]|factory|l'usine|工厂|工場|공장
-words.1|[la industria]|industry|l'industrie|工业，产业|産業・工業|산업
-words.1|[el sector]|sector|le secteur|行业，领域|分野・業界|분야, 업계
-words.1|[la competencia]|competition; competitors|la concurrence|竞争；竞争对手|競争・競合相手|경쟁, 경쟁사
-words.1|[la marca]|brand|la marque|品牌|ブランド|브랜드
-words.1|[el producto]|product|le produit|产品|製品|제품
-words.1|[el consumidor]|consumer|le consommateur|消费者|消費者|소비자
-words.1|[el pedido]|order|la commande|订单|注文|주문
-words.1|[el plazo]|deadline; instalment|le délai ; la mensualité|期限；分期付款|期限・分割払い|기한, 할부
-words.1|[el informe]|report|le rapport|报告|報告書|보고서
-words.1|[el departamento]|department|le service|部门|部署|부서
-words.1|[la sede]|headquarters, head office|le siège|总部|本社・本部|본사
-words.1|[despedir]|to dismiss, to fire; to see off|licencier ; dire au revoir à|解雇；送别|解雇する・見送る|해고하다, 배웅하다
-words.1|[dimitir]|to resign|démissionner|辞职|辞任する|사임하다
-words.1|[negociar]|to negotiate|négocier|谈判|交渉する|협상하다
-words.1|[invertir]|to invest|investir|投资|投資する|투자하다
-words.1|[cobrar]|to be paid; to charge|toucher (un salaire) ; faire payer|领（工资）；收（钱）|（給料を）もらう・（料金を）取る|(돈을) 받다, 청구하다
-words.1|[firmar]|to sign|signer|签字|署名する|서명하다
-words.1|[solicitar]|to apply for|postuler à, demander|申请|申し込む・申請する|신청하다, 지원하다
-words.1|[rentable]|profitable|rentable|有利可图的|もうかる・採算がとれる|수익성 있는
-words.2|[los medios de comunicación]|the media|les médias|媒体|メディア・報道機関|언론, 미디어
-words.2|[la prensa]|the press|la presse|报刊；新闻界|新聞・雑誌（報道）|언론(신문·잡지)
-words.2|[el periódico]|newspaper|le journal|报纸|新聞|신문
-words.2|[la revista]|magazine|le magazine|杂志|雑誌|잡지
-words.2|[la noticia]|piece of news|la nouvelle, l'information|新闻，消息|ニュース・知らせ|뉴스, 소식
-words.2|[el titular]|headline|le titre|标题|見出し|헤드라인
-words.2|[el artículo]|article|l'article|文章|記事|기사
-words.2|[la radio]|radio|la radio|广播；收音机|ラジオ|라디오
-words.2|[el programa]|programme (US program); software|l'émission ; le logiciel|节目；软件|番組・ソフト|프로그램
-words.2|[la cadena]|(TV) channel; chain|la chaîne|频道；连锁|チャンネル・チェーン|채널, 체인
-words.2|[el anuncio]|advert, ad|la publicité, l'annonce|广告|広告|광고
-words.2|[la publicidad]|advertising|la publicité|广告（业）|宣伝・広告業|광고(업)
-words.2|[el presentador]|presenter (US host)|le présentateur|主持人|司会者|진행자
-words.2|[la pantalla]|screen|l'écran|屏幕|画面|화면
-words.2|[el teclado]|keyboard|le clavier|键盘|キーボード|키보드
-words.2|[el ratón]|mouse|la souris|鼠标|マウス|마우스
-words.2|[el portátil]|laptop|l'ordinateur portable|笔记本电脑|ノートパソコン|노트북
-words.2|[la tableta]|tablet|la tablette|平板电脑|タブレット|태블릿
-words.2|[el cargador]|charger|le chargeur|充电器|充電器|충전기
-words.2|[los auriculares]|headphones, earphones|les écouteurs, le casque|耳机|イヤホン・ヘッドホン|이어폰, 헤드폰
-words.2|[el archivo]|file|le fichier|文件|ファイル|파일
-words.2|[la carpeta]|folder|le dossier|文件夹|フォルダ|폴더
-words.2|[la contraseña]|password|le mot de passe|密码|パスワード|비밀번호
-words.2|[el usuario]|user|l'utilisateur|用户|ユーザー|사용자
-words.2|[el perfil]|profile|le profil|个人主页|プロフィール|프로필
-words.2|[la red social]|social network|le réseau social|社交网络|SNS|소셜 미디어
-words.2|[la página web]|website, web page|le site web, la page web|网站，网页|ウェブサイト|웹사이트
-words.2|[el enlace]|link|le lien|链接|リンク|링크
-words.2|[el buscador]|search engine|le moteur de recherche|搜索引擎|検索エンジン|검색 엔진
-words.2|[la aplicación]|app|l'application|应用，App|アプリ|앱
-words.2|[la conexión]|connection|la connexion|连接，网络|接続|연결, 접속
-words.2|[la nube]|cloud|le nuage ; le cloud|云；云端|雲・クラウド|구름, 클라우드
-words.2|[los datos]|data|les données|数据|データ|데이터
-words.2|[la privacidad]|privacy|la vie privée, la confidentialité|隐私|プライバシー|사생활, 개인 정보
-words.2|[el virus]|virus|le virus|病毒|ウイルス|바이러스
-words.2|[la copia de seguridad]|backup|la sauvegarde|备份|バックアップ|백업
-words.2|[la actualización]|update|la mise à jour|更新|アップデート|업데이트
-words.2|[el seguidor]|follower|l'abonné|粉丝，关注者|フォロワー|팔로워
-words.2|[el comentario]|comment|le commentaire|评论|コメント|댓글
-words.2|[el bulo]|hoax, fake news|la fausse information, l'intox|谣言|デマ|가짜 뉴스
-words.2|[descargar]|to download|télécharger|下载|ダウンロードする|다운로드하다
-words.2|[guardar]|to save; to keep|enregistrer ; garder|保存；保管|保存する・しまう|저장하다, 보관하다
-words.2|[borrar]|to delete, to erase|effacer, supprimer|删除|消す・削除する|지우다, 삭제하다
-words.2|[compartir]|to share|partager|分享|共有する・シェアする|공유하다
-words.2|[conectarse]|to go online, to connect|se connecter|上网，连接|接続する・ログインする|접속하다
-words.2|[navegar]|to browse; to sail|naviguer|上网浏览；航行|ネットを見る・航海する|인터넷을 하다, 항해하다
-words.2|[hacer clic]|to click|cliquer|点击|クリックする|클릭하다
-words.2|[instalar]|to install|installer|安装|インストールする|설치하다
-words.2|[publicar]|to publish, to post|publier|发表，发布|投稿する・出版する|게시하다, 출판하다
-words.2|[en directo]|live|en direct|直播|生放送で・ライブで|생방송으로
-words.3|[la sociedad]|society|la société|社会|社会|사회
-words.3|[la población]|population|la population|人口|人口|인구
-words.3|[el ciudadano]|citizen|le citoyen|公民，市民|市民・国民|시민
-words.3|[el habitante]|inhabitant, resident|l'habitant|居民|住民|주민
-words.3|[el inmigrante]|immigrant|l'immigré|移民|移民|이민자
-words.3|[la vivienda]|housing; home|le logement|住房|住宅|주택
-words.3|[la educación]|education; manners|l'éducation|教育；教养|教育・しつけ|교육, 예절
-words.3|[la sanidad]|health care, public health system|le système de santé|医疗卫生|医療制度|의료, 보건
-words.3|[la seguridad]|safety, security|la sécurité|安全|安全・治安|안전, 치안
-words.3|[la pobreza]|poverty|la pauvreté|贫困|貧困|빈곤
-words.3|[la igualdad]|equality|l'égalité|平等|平等|평등
-words.3|[la libertad]|freedom|la liberté|自由|自由|자유
-words.3|[el derecho]|right; law (subject)|le droit|权利；法律（学）|権利・法律学|권리, 법학
-words.3|[la ley]|law|la loi|法律|法律|법
-words.3|[el voluntario]|volunteer|le bénévole|志愿者|ボランティア|자원봉사자
-words.3|[la ONG]|NGO, charity|l'ONG|非政府组织，公益组织|NGO|비정부 기구
-words.3|[la manifestación]|demonstration, protest march|la manifestation|示威游行|デモ|시위
-words.3|[el gobierno]|government|le gouvernement|政府|政府|정부
-words.3|[el presidente]|president; (Spain) prime minister|le président|总统；主席|大統領・首相・会長|대통령, 총리, 회장
-words.3|[el ministro]|minister|le ministre|部长|大臣|장관
-words.3|[el político]|politician|l'homme politique|政治家|政治家|정치인
-words.3|[el partido]|(political) party; match|le parti ; le match|政党；比赛|政党・試合|정당, 경기
-words.3|[las elecciones]|election|les élections|选举|選挙|선거
-words.3|[el voto]|vote|le vote, la voix|选票，投票|票・投票|투표, 표
-words.3|[la democracia]|democracy|la démocratie|民主|民主主義|민주주의
-words.3|[el cambio climático]|climate change|le changement climatique|气候变化|気候変動|기후 변화
-words.3|[el calentamiento global]|global warming|le réchauffement climatique|全球变暖|地球温暖化|지구 온난화
-words.3|[el clima]|climate|le climat|气候|気候|기후
-words.3|[la sequía]|drought|la sécheresse|干旱|干ばつ|가뭄
-words.3|[la inundación]|flood|l'inondation|洪水|洪水|홍수
-words.3|[el incendio]|fire (large, destructive)|l'incendie|火灾|火事・火災|화재
-words.3|[la energía]|energy|l'énergie|能源|エネルギー|에너지
-words.3|[el planeta]|planet|la planète|地球，行星|惑星・地球|지구, 행성
-words.3|[la especie]|species|l'espèce|物种|（生物の）種|종
-words.3|[el recurso]|resource|la ressource|资源|資源|자원
-words.3|[el residuo]|waste|le déchet|废弃物|廃棄物|폐기물
-words.3|[el plástico]|plastic|le plastique|塑料|プラスチック|플라스틱
-words.3|[el envase]|container, packaging|l'emballage|包装，容器|容器・パッケージ|용기, 포장
-words.3|[el contenedor]|(recycling) bin, container|le conteneur de tri|分类垃圾箱|（分別用の）大型ごみ箱|분리수거함
-words.3|[votar]|to vote|voter|投票|投票する|투표하다
-words.3|[proteger]|to protect|protéger|保护|守る・保護する|보호하다
-words.3|[contaminar]|to pollute|polluer|污染|汚染する|오염시키다
-words.3|[malgastar]|to waste|gaspiller|浪费|無駄にする|낭비하다
-words.3|[reducir]|to reduce|réduire|减少|減らす|줄이다
-words.3|[luchar]|to fight, to struggle|lutter, se battre|斗争，奋斗|闘う|싸우다, 투쟁하다
-words.3|[apoyar]|to support|soutenir|支持|支持する・支える|지지하다
-words.3|[protestar]|to protest; to complain|protester|抗议|抗議する|항의하다
-words.3|[sostenible]|sustainable|durable|可持续的|持続可能な|지속 가능한
-words.3|[público]|public|public|公共的；公立的|公共の・公立の|공공의
-words.3|[privado]|private|privé|私人的；私立的|私的な・私立の|사적인, 사립의
-words.4|[la cultura]|culture|la culture|文化|文化|문화
-words.4|[el arte]|art|l'art|艺术|芸術|예술
-words.4|[la obra]|work (of art); play; building work|l'œuvre ; la pièce ; les travaux|作品；剧目；工程|作品・劇・工事|작품, 연극, 공사
-words.4|[el cuadro]|painting, picture|le tableau|画|絵画|그림
-words.4|[el pintor]|painter|le peintre|画家|画家|화가
-words.4|[la escultura]|sculpture|la sculpture|雕塑|彫刻|조각
-words.4|[la exposición]|exhibition|l'exposition|展览|展覧会|전시회
-words.4|[la galería]|gallery|la galerie|画廊|ギャラリー|갤러리
-words.4|[el escritor]|writer|l'écrivain|作家|作家|작가
-words.4|[la novela]|novel|le roman|小说|小説|소설
-words.4|[la poesía]|poetry; poem|la poésie|诗歌|詩|시
-words.4|[el personaje]|character (in a story)|le personnage|人物，角色|登場人物|등장인물
-words.4|[el argumento]|plot; argument|l'intrigue ; l'argument|情节；论据|あらすじ・論拠|줄거리, 논거
-words.4|[la crítica]|review; criticism|la critique|评论；批评|批評・批判|비평, 비판
-words.4|[el premio]|prize, award|le prix|奖|賞|상
-words.4|[el teatro]|theatre (US theater)|le théâtre|剧院；戏剧|劇場・演劇|극장, 연극
-words.4|[el escenario]|stage|la scène|舞台|舞台|무대
-words.4|[el actor]|actor|l'acteur|男演员|俳優|남자 배우
-words.4|[la actriz]|actress|l'actrice|女演员|女優|여자 배우
-words.4|[el espectador]|spectator, viewer|le spectateur|观众|観客・視聴者|관객, 시청자
-words.4|[el concierto]|concert|le concert|音乐会|コンサート|콘서트
-words.4|[el grupo]|band; group|le groupe|乐队；小组|バンド・グループ|밴드, 그룹
-words.4|[el cantante]|singer|le chanteur|歌手|歌手|가수
-words.4|[la canción]|song|la chanson|歌曲|歌|노래
-words.4|[el disco]|album, record|l'album, le disque|唱片，专辑|アルバム・レコード|음반, 앨범
-words.4|[el instrumento]|instrument|l'instrument|乐器|楽器|악기
-words.4|[la orquesta]|orchestra|l'orchestre|管弦乐队|オーケストラ|오케스트라
-words.4|[el baile]|dance; dancing|la danse|舞蹈|ダンス・踊り|춤
-words.4|[el festival]|festival|le festival|节，音乐节|フェスティバル|축제, 페스티벌
-words.4|[el estreno]|premiere, release|la première, la sortie|首映，首演|初公開・封切り|개봉, 초연
-words.4|[la serie]|(TV) series|la série|电视剧|ドラマ・シリーズ|드라마, 시리즈
-words.4|[el documental]|documentary|le documentaire|纪录片|ドキュメンタリー|다큐멘터리
-words.4|[la taquilla]|box office, ticket office|le guichet, la billetterie|售票处|チケット売り場|매표소
-words.4|[el ocio]|leisure, free time|les loisirs|休闲|余暇・レジャー|여가
-words.4|[la afición]|hobby, interest|le passe-temps, la passion|爱好|趣味|취미
-words.4|[el aficionado]|fan; amateur|le fan ; l'amateur|爱好者，迷|ファン・愛好家|팬, 애호가
-words.4|[el ajedrez]|chess|les échecs|国际象棋|チェス|체스
-words.4|[el senderismo]|hiking|la randonnée|徒步|ハイキング|하이킹, 트레킹
-words.4|[el juego de mesa]|board game|le jeu de société|桌游|ボードゲーム|보드게임
-words.4|[la fotografía]|photography|la photographie|摄影|写真（撮影）|사진(술)
-words.4|[pintar]|to paint|peindre|画画；涂漆|（絵の具で）描く・塗る|그림을 그리다, 칠하다
-words.4|[dibujar]|to draw|dessiner|画（素描）|（線で）描く|(선으로) 그리다
-words.4|[actuar]|to act, to perform|jouer (un rôle), se produire|表演|演じる・出演する|연기하다, 공연하다
-words.4|[ensayar]|to rehearse|répéter|排练|リハーサルする|리허설하다
-words.4|[aplaudir]|to applaud, to clap|applaudir|鼓掌|拍手する|박수 치다
-words.4|[tocar]|to play (an instrument); to touch|jouer (d'un instrument) ; toucher|演奏；触摸|演奏する・さわる|연주하다, 만지다
-words.4|[disfrutar]|to enjoy|profiter, apprécier|享受|楽しむ|즐기다
-words.4|[apuntarse]|to sign up, to join|s'inscrire|报名|申し込む・参加する|등록하다, 신청하다
-words.4|[emocionante]|exciting; moving|passionnant ; émouvant|激动人心的；感人的|わくわくする・感動的な|흥미진진한, 감동적인
-words.4|[entretenido]|entertaining|divertissant|有意思的|おもしろい（退屈しない）|재미있는(지루하지 않은)
-words.5|[el síntoma]|symptom|le symptôme|症状|症状|증상
-words.5|[el tratamiento]|treatment|le traitement|治疗|治療|치료
-words.5|[la vacuna]|vaccine, jab|le vaccin|疫苗|ワクチン|백신
-words.5|[la operación]|operation, surgery|l'opération|手术|手術|수술
-words.5|[el análisis]|(medical) test; analysis|l'analyse|化验；分析|検査・分析|검사, 분석
-words.5|[el mareo]|dizziness; travel sickness|le vertige ; le mal des transports|头晕；晕车|めまい・乗り物酔い|어지럼증, 멀미
-words.5|[la lesión]|injury|la lésion, la blessure (sportive)|（运动）损伤|けが・負傷|부상
-words.5|[la dieta]|diet|le régime, l'alimentation|饮食；节食|食生活・ダイエット|식단, 다이어트
-words.5|[el peso]|weight|le poids|体重，重量|体重・重さ|무게, 체중
-words.5|[el sueño]|sleep; dream|le sommeil ; le rêve|睡眠；梦|眠り・夢|잠, 꿈
-words.5|[el hábito]|habit|l'habitude|习惯|習慣|습관
-words.5|[el estrés]|stress|le stress|压力|ストレス|스트레스
-words.5|[la ansiedad]|anxiety|l'anxiété|焦虑|不安|불안
-words.5|[la emoción]|emotion; excitement|l'émotion|情绪；激动|感情・感動|감정, 감격
-words.5|[el sentimiento]|feeling|le sentiment|感情|気持ち|느낌, 마음
-words.5|[la vergüenza]|embarrassment; shame|la honte, la gêne|难为情；羞耻|恥ずかしさ|창피함, 부끄러움
-words.5|[la culpa]|blame, fault; guilt|la faute ; la culpabilité|过错；内疚|責任・罪悪感|잘못, 죄책감
-words.5|[la ilusión]|excitement, hope; illusion|l'enthousiasme ; l'illusion|期待，憧憬；幻想|期待・夢・錯覚|기대, 설렘, 환상
-words.5|[la esperanza]|hope|l'espoir|希望|希望|희망
-words.5|[la envidia]|envy|l'envie, la jalousie|嫉妒，羡慕|うらやましさ・ねたみ|부러움, 시기
-words.5|[la rabia]|anger, rage|la rage, la colère|愤怒；恼火|怒り・悔しさ|분노, 화
-words.5|[agobiado]|overwhelmed, stressed out|débordé, oppressé|压力大的，喘不过气|追いつめられた・いっぱいいっぱいの|압박감에 시달리는
-words.5|[decepcionado]|disappointed|déçu|失望的|がっかりした|실망한
-words.5|[emocionado]|excited; moved|ému ; tout excité|激动的；感动的|わくわくした・感動した|설레는, 감동한
-words.5|[asustado]|frightened, scared|effrayé|害怕的|おびえた・怖がった|겁먹은
-words.5|[agradecido]|grateful|reconnaissant|感激的|感謝している|고마워하는
-words.5|[satisfecho]|satisfied|satisfait|满意的|満足した|만족한
-words.5|[deprimido]|depressed|déprimé|抑郁的；消沉的|落ち込んだ|우울한
-words.5|[inseguro]|insecure, unsure of yourself|pas sûr de soi|没有自信的|自信のない|자신 없는
-words.5|[optimista]|optimistic|optimiste|乐观的|楽観的な|낙관적인
-words.5|[pesimista]|pessimistic|pessimiste|悲观的|悲観的な|비관적인
-words.5|[la autoestima]|self-esteem|l'estime de soi|自尊心|自己肯定感|자존감
-words.5|[la meta]|goal, aim; finishing line|le but ; la ligne d'arrivée|目标；终点|目標・ゴール|목표, 결승점
-words.5|[el reto]|challenge|le défi|挑战|挑戦・課題|도전
-words.5|[el esfuerzo]|effort|l'effort|努力|努力|노력
-words.5|[el éxito]|success|le succès|成功|成功|성공
-words.5|[el fracaso]|failure|l'échec|失败|失敗|실패
-words.5|[el consejo]|piece of advice|le conseil|建议|アドバイス・助言|조언
-words.5|[la fuerza de voluntad]|willpower|la volonté|意志力|意志の力|의지력
-words.5|[superar]|to overcome; to exceed|surmonter ; dépasser|克服；超过|乗り越える・上回る|극복하다, 넘다
-words.5|[relajarse]|to relax|se détendre|放松|リラックスする|긴장을 풀다, 쉬다
-words.5|[adelgazar]|to lose weight|maigrir|变瘦，减肥|やせる|살이 빠지다
-words.5|[engordar]|to put on weight|grossir|变胖|太る|살이 찌다
-words.5|[animar]|to cheer up; to encourage|remonter le moral ; encourager|鼓励；使振作|元気づける・励ます|격려하다, 기운을 북돋다
-words.5|[madurar]|to mature, to grow up; to ripen|mûrir|成熟|成長する・熟す|성숙하다, 익다
-words.5|[crecer]|to grow|grandir, pousser|成长；增长|成長する・増える|자라다, 성장하다
-words.5|[lograr]|to achieve, to manage to|réussir à, obtenir|实现，做到|達成する|이루다, 해내다
-words.5|[equivocarse]|to make a mistake, to be wrong|se tromper|弄错|間違える|실수하다, 틀리다
-words.5|[aguantar]|to put up with, to bear|supporter|忍受|がまんする・耐える|참다, 견디다
-words.5|[desahogarse]|to let off steam, to get it off your chest|vider son sac|发泄，倾诉|気持ちを吐き出す|속마음을 털어놓다
-words.6|[sin embargo]|however|cependant|然而|しかし|그러나
-words.6|[aunque]|although, even though; even if|bien que, même si|虽然；即使|〜けれども・たとえ〜でも|비록 ~지만
-words.6|[por eso]|that's why, so|c'est pour ça que|所以|だから|그래서
-words.6|[además]|besides, what's more; as well|en plus, de plus|而且，此外|さらに・そのうえ|게다가
-words.6|[en cambio]|on the other hand, whereas|en revanche|相反，而|それに対して|반면에
-words.6|[por lo tanto]|therefore|par conséquent, donc|因此|したがって|따라서
-words.6|[es decir]|that is, I mean|c'est-à-dire|也就是说|つまり|즉
-words.6|[a pesar de]|despite, in spite of|malgré|尽管|〜にもかかわらず|~에도 불구하고
-words.6|[sino]|but (rather)|mais (plutôt)|而是|〜ではなく…|~가 아니라
-words.6|[mientras que]|whereas, while|alors que|而，然而|〜一方で|~하는 반면
-words.6|[por un lado]|on the one hand|d'un côté, d'une part|一方面|一方では|한편으로는
-words.6|[por otro lado]|on the other hand; besides|d'un autre côté, d'autre part|另一方面|他方では|다른 한편으로는
-words.6|[de hecho]|in fact, actually|en fait, d'ailleurs|事实上|実際・実は|사실은
-words.6|[en resumen]|in short, to sum up|en résumé|总之|要するに|요약하면
-words.6|[darse cuenta]|to realise (US realize), to notice|se rendre compte|意识到，发现|気づく|깨닫다, 알아차리다
-words.6|[tener en cuenta]|to bear in mind|tenir compte de|考虑到|考慮に入れる|고려하다
-words.6|[echar una mano]|to lend a hand|donner un coup de main|帮一把|手を貸す|도와주다
-words.6|[estar a punto de]|to be about to|être sur le point de|正要，眼看就要|今にも〜するところだ|막 ~하려던 참이다
-words.6|[merecer la pena]|to be worth it|valoir la peine|值得|〜する価値がある|~할 만하다
-words.6|[dar igual]|not to matter, to be all the same|être égal|无所谓|どうでもいい|상관없다
-words.6|[hacer falta]|to be needed|falloir, être nécessaire|需要|必要だ|필요하다
-words.6|[ponerse de acuerdo]|to agree, to reach an agreement|se mettre d'accord|达成一致|意見がまとまる|합의하다
-words.6|[tener ganas de]|to feel like, to look forward to|avoir envie de|想要|〜したい気分だ|~하고 싶다
-words.6|[a lo mejor]|maybe, perhaps|peut-être|也许|もしかすると|아마
-words.6|[menos mal]|thank goodness, just as well|heureusement|幸好|よかった・助かった|다행이다
-words.6|[en serio]|seriously; really?|sérieusement ; sérieux ?|认真地；真的吗|本気で・本当に？|진지하게, 정말?
-words.6|[de repente]|suddenly|tout à coup|突然|突然|갑자기
-words.6|[al final]|in the end|à la fin, finalement|最后|結局・最後に|결국
-words.6|[cada vez más]|more and more|de plus en plus|越来越|ますます|점점 더
-words.6|[por fin]|at last, finally|enfin|终于|やっと|드디어
-words.6|[quejarse]|to complain|se plaindre|抱怨|文句を言う|불평하다
-words.6|[reclamar]|to claim, to demand; to complain formally|réclamer|要求；投诉|請求する・苦情を申し立てる|요구하다, 항의하다
-words.6|[sugerir]|to suggest|suggérer|建议|勧める・提案する|제안하다
-words.6|[proponer]|to propose|proposer|提议|持ちかける・提案する|제의하다
-words.6|[aconsejar]|to advise|conseiller|劝告|助言する|충고하다
-words.6|[convencer]|to convince, to persuade|convaincre|说服|説得する|설득하다
-words.6|[evitar]|to avoid|éviter|避免|避ける|피하다
-words.6|[ocurrir]|to happen, to occur|arriver, se produire|发生|起こる|일어나다, 발생하다
-words.6|[seguir]|to continue, to go on; to follow|continuer ; suivre|继续；跟随|続ける・ついていく|계속하다, 따라가다
-words.6|[comprobar]|to check|vérifier|检查，核实|確かめる|확인하다
-words.6|[resolver]|to solve, to resolve|résoudre|解决|解決する|해결하다
-words.6|[avisar]|to let someone know; to warn|prévenir|通知；提醒|知らせる・警告する|알리다, 경고하다
-words.6|[depender de]|to depend on|dépendre de|取决于|〜次第だ・〜に頼る|~에 달려 있다
-words.6|[aprovechar]|to make the most of|profiter de|利用，趁着|活用する・生かす|활용하다
-words.6|[arrepentirse]|to regret|regretter|后悔|後悔する|후회하다
-words.6|[atreverse]|to dare|oser|敢|思い切って〜する|감히 ~하다
-words.6|[enterarse]|to find out, to hear about|apprendre, être au courant|得知|（話を聞いて）知る|알게 되다
-words.6|[cumplir]|to keep (a promise); to turn (an age)|tenir (une promesse) ; avoir (un âge)|履行；满（岁）|（約束を）果たす・〜歳になる|(약속을) 지키다, (나이가) 되다
-words.6|[tratar de]|to try to|essayer de|试图|〜しようとする|~하려고 하다
-words.6|[acostumbrarse]|to get used to|s'habituer|习惯于|慣れる|익숙해지다
-@title grammar.2|The pluperfect, if-clauses, reported speech and linking|Le plus-que-parfait, l'hypothèse, le discours rapporté et les liens|过去完成时、条件句、间接引语和连接|過去完了・仮定・間接話法・つなぎの言葉|과거 완료, 가정, 간접 화법, 연결
-@title talk.2|Travel problems, stories, feelings and suggestions|Imprévus de voyage, anecdotes, sentiments et suggestions|旅途问题、讲故事、表达感受和提建议|旅のトラブル・体験談・気持ち・提案|여행 중 문제, 일화, 감정, 제안
-@goal grammar.2|Si tuviera más tiempo, aprendería a tocar la guitarra.|To tell a fuller story and argue a point you need more tools: the pluperfect for what had already happened, the future for guesses, si + imperfecto de subjuntivo for situations that are not real, reported speech, relative clauses, se, por and para, and linking words. “{ex}”|Pour raconter plus en détail et défendre une idée, il faut plus d'outils : le plus-que-parfait pour ce qui s'était déjà passé, le futur pour les suppositions, si + imparfait du subjonctif pour l'irréel, le discours rapporté, les relatives, se, por et para, et les connecteurs. « {ex} »|要把故事讲得更完整、把观点说清楚，需要更多工具：过去完成时说已经发生过的事，将来时表示猜测，si + 虚拟式过去未完成时说不真实的情况，还有间接引语、关系从句、se、por 和 para 以及连接词。“{ex}”|もっとくわしく語り、意見を筋道立てて言うには、道具が増えます。それより前に起きていたことの過去完了、推測の未来形、現実でないことを言う si + 接続法過去、間接話法、関係節、se、por と para、そしてつなぎの言葉。「{ex}」|이야기를 더 풍부하게 하고 의견을 논리적으로 말하려면 도구가 더 필요해요. 이미 일어났던 일의 과거 완료, 추측의 미래형, 사실이 아닌 상황의 si + 접속법 과거, 간접 화법, 관계절, se, por와 para, 그리고 연결어. “{ex}”|Understand stories, guesses, hypotheses, reported words and linked arguments, and choose and type the right verb form, relative word, por or para, ser or estar, and connector.|Comprendre des récits, des suppositions, des hypothèses, des paroles rapportées et des arguments enchaînés, et choisir et écrire la bonne forme du verbe, le bon relatif, por ou para, ser ou estar, et le bon connecteur.|看懂叙述、猜测、假设、转述的话和有逻辑的论述，并选出、拼写正确的动词形式、关系词、por 还是 para、ser 还是 estar，以及连接词。|出来事の語り、推測、仮定、伝えられた言葉、つながった議論を理解し、正しい動詞の形、関係詞、por か para か、ser か estar か、つなぎの言葉を選んで入力できます。|이야기, 추측, 가정, 전달된 말, 연결된 논리를 이해하고, 알맞은 동사 형태, 관계사, por인지 para인지, ser인지 estar인지, 연결어를 골라 입력할 수 있어요.
-@goal talk.2|¿Qué te parece si vamos a Galicia?|Plans change and stories need telling: these lines get a trip back on track, keep a listener hooked, share good and bad news with feeling, and make a suggestion without sounding bossy. “{ex}”|Les projets changent et les histoires se racontent : ces phrases remettent un voyage sur les rails, tiennent l'auditeur en haleine, partagent bonnes et mauvaises nouvelles avec émotion, et font une suggestion sans paraître autoritaire. « {ex} »|计划会变，故事要讲：这些话能让旅行回到正轨，让听的人听得入迷，带着感情分享好消息和坏消息，还能提建议又不显得强势。“{ex}”|予定は変わるもの、話は語るもの。これらの言葉で、旅をもとの流れに戻し、聞き手を引きつけ、いい知らせも悪い知らせも気持ちを込めて伝え、押しつけがましくなく提案できます。「{ex}」|계획은 바뀌고 이야기는 전해야 하죠. 이 말들로 여행을 다시 제자리로 돌리고, 듣는 사람을 빠져들게 하고, 좋은 소식과 나쁜 소식을 마음을 담아 나누고, 강요하는 느낌 없이 제안할 수 있어요. “{ex}”|Understand common lines when people plan a trip and sort out travel problems, tell anecdotes, express feelings and wishes, and make suggestions, and choose a fitting reply.|Comprendre des phrases courantes quand on prépare un voyage et règle un imprévu, raconte une anecdote, exprime ses sentiments et ses souhaits, ou fait une suggestion, et choisir une réponse adaptée.|在计划旅行和解决旅途问题、讲趣事、表达感受和愿望、提建议时，能听懂常用的话并选出合适的回答。|旅行の計画と旅先のトラブル、体験談、気持ちや願い、提案のときによく使う言葉を理解し、ふさわしい返事を選べます。|여행 계획과 여행 중 문제 해결, 일화, 감정과 바람, 제안할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
-grammar.2|Cuando llegué, la película ya [había empezado].|When I arrived, the film had already started.|Quand je suis arrivé, le film avait déjà commencé.|我到的时候，电影已经开始了。|私が着いたとき、映画はもう始まっていました。|내가 도착했을 때 영화는 이미 시작한 뒤였어요.
-grammar.2|Nunca [había visto] el mar antes.|I had never seen the sea before.|Je n'avais jamais vu la mer avant.|我以前从来没见过大海。|それまで海を見たことがありませんでした。|그전에는 바다를 본 적이 없었어요.
-grammar.2|No pude entrar porque [había perdido] las llaves.|I couldn't get in because I had lost my keys.|Je n'ai pas pu entrer parce que j'avais perdu mes clés.|我进不去，因为我把钥匙弄丢了。|鍵をなくしていたので、中に入れませんでした。|열쇠를 잃어버린 상태라 들어갈 수 없었어요.
-grammar.2|¿[Habías estado] antes en Sevilla?|Had you been to Seville before?|Tu étais déjà allé à Séville avant ?|你那之前去过塞维利亚吗？|それより前にセビリアに行ったことはあった？|그 전에 세비야에 가 본 적 있었어?
-grammar.2|A las ocho ya [habíamos terminado] de cenar.|By eight we had already finished dinner.|À huit heures, nous avions déjà fini de dîner.|八点的时候我们已经吃完晚饭了。|8時にはもう夕食を食べ終わっていました。|8시에는 벌써 저녁을 다 먹은 뒤였어요.
-grammar.2|No contesta; [estará] en una reunión.|She isn't answering; she must be in a meeting.|Elle ne répond pas ; elle doit être en réunion.|她不接电话，可能在开会。|出ないね。会議中なんだろう。|전화를 안 받네. 회의 중인가 봐.
-grammar.2|No sé qué hora es; [serán] las diez.|I don't know what time it is; it's probably about ten.|Je ne sais pas quelle heure il est ; il doit être dix heures.|我不知道几点了，大概十点吧。|何時かわからないけど、10時ごろだろう。|몇 시인지 모르겠는데, 10시쯤 됐을 거야.
-grammar.2|Ayer no vino a clase; [estaría] enfermo.|He didn't come to class yesterday; he must have been ill.|Il n'est pas venu en cours hier ; il devait être malade.|他昨天没来上课，可能是病了。|昨日は授業に来なかった。具合が悪かったんだろう。|어제 수업에 안 왔어. 아팠나 봐.
-grammar.2|Cuando se casaron, [tendrían] unos veinte años.|When they got married, they must have been about twenty.|Quand ils se sont mariés, ils devaient avoir une vingtaine d'années.|他们结婚的时候大概二十岁左右。|結婚したとき、二人は20歳くらいだったのでしょう。|결혼했을 때 두 사람은 스무 살쯤이었을 거예요.
-grammar.2|Si [tuviera] más tiempo, aprendería a tocar la guitarra.|If I had more time, I'd learn to play the guitar.|Si j'avais plus de temps, j'apprendrais à jouer de la guitare.|如果我有更多时间，我会学弹吉他。|もっと時間があれば、ギターを習うのに。|시간이 더 있으면 기타를 배울 텐데.
-grammar.2|Si yo [fuera] tú, aceptaría el trabajo.|If I were you, I'd take the job.|Si j'étais toi, j'accepterais le poste.|如果我是你，我就接受这份工作。|私があなたなら、その仕事を引き受けるよ。|내가 너라면 그 일을 받아들이겠어.
-grammar.2|Si me tocara la lotería, [viajaría] por todo el mundo.|If I won the lottery, I'd travel all over the world.|Si je gagnais au loto, je voyagerais dans le monde entier.|如果我中了彩票，我会去环游世界。|宝くじが当たったら、世界中を旅行するのに。|복권에 당첨되면 전 세계를 여행할 텐데.
-grammar.2|¿Qué [harías] si perdieras el trabajo?|What would you do if you lost your job?|Que ferais-tu si tu perdais ton travail ?|如果你丢了工作，你会怎么办？|もし仕事を失ったら、どうする？|일자리를 잃는다면 어떻게 할 거야?
-grammar.2|Si [viviéramos] en el campo, tendríamos un perro.|If we lived in the country, we'd have a dog.|Si nous vivions à la campagne, nous aurions un chien.|如果我们住在乡下，就会养一只狗。|田舎に住んでいたら、犬を飼うのに。|우리가 시골에 살면 개를 키울 텐데.
-grammar.2|Marta dijo que [estaba] cansada.|Marta said she was tired.|Marta a dit qu'elle était fatiguée.|玛尔塔说她累了。|マルタは疲れていると言いました。|마르타는 피곤하다고 했어요.
-grammar.2|Me dijo que [vendría] a las ocho.|He told me he would come at eight.|Il m'a dit qu'il viendrait à huit heures.|他跟我说他八点来。|彼は8時に来ると言っていました。|그는 8시에 오겠다고 했어요.
-grammar.2|El jefe dice que mañana [hay] reunión.|The boss says there's a meeting tomorrow.|Le chef dit qu'il y a une réunion demain.|老板说明天要开会。|上司が明日会議があると言っています。|팀장님이 내일 회의가 있대요.
-grammar.2|Me preguntó [si] quería un café.|She asked me if I wanted a coffee.|Elle m'a demandé si je voulais un café.|她问我要不要喝咖啡。|彼女はコーヒーが要るかと私に聞きました。|그녀가 커피 마실 거냐고 물었어요.
-grammar.2|Nos contaron que [habían comprado] una casa.|They told us they had bought a house.|Ils nous ont raconté qu'ils avaient acheté une maison.|他们告诉我们他们买了房子。|彼らは家を買ったと話してくれました。|그들은 집을 샀다고 우리에게 말해 줬어요.
-grammar.2|La chica [que] trabaja conmigo es de Chile.|The girl who works with me is from Chile.|La fille qui travaille avec moi est chilienne.|和我一起工作的那个女孩是智利人。|私といっしょに働いている女の子はチリ出身です。|저랑 같이 일하는 여자는 칠레 사람이에요.
-grammar.2|Es el pueblo [donde] nació mi abuela.|It's the village where my grandmother was born.|C'est le village où ma grand-mère est née.|这是我奶奶出生的村子。|ここは祖母が生まれた村です。|여기가 우리 할머니가 태어나신 마을이에요.
-grammar.2|[Lo que] más me gusta es viajar.|What I like most is travelling.|Ce que j'aime le plus, c'est voyager.|我最喜欢的是旅行。|いちばん好きなのは旅行です。|제가 제일 좋아하는 건 여행이에요.
-grammar.2|El amigo [con quien] vivo es muy ordenado.|The friend I live with is very tidy.|L'ami avec qui je vis est très ordonné.|和我住在一起的朋友很爱整洁。|いっしょに住んでいる友だちはとてもきれい好きです。|같이 사는 친구는 정리를 아주 잘해요.
-grammar.2|Esta es la empresa [en la que] trabajo.|This is the company I work for.|Voici l'entreprise dans laquelle je travaille.|这就是我工作的公司。|これが私の働いている会社です。|여기가 제가 일하는 회사예요.
-grammar.2|En España [se cena] muy tarde.|In Spain people have dinner very late.|En Espagne, on dîne très tard.|在西班牙，人们晚饭吃得很晚。|スペインでは夕食がとても遅いです。|스페인에서는 저녁을 아주 늦게 먹어요.
-grammar.2|[Se habla] español en más de veinte países.|Spanish is spoken in more than twenty countries.|On parle espagnol dans plus de vingt pays.|二十多个国家说西班牙语。|スペイン語は20か国以上で話されています。|스페인어는 20개가 넘는 나라에서 쓰여요.
-grammar.2|[Se alquilan] habitaciones cerca de la universidad.|Rooms to let near the university.|Chambres à louer près de l'université.|大学附近有房间出租。|大学の近くに貸し部屋あり。|대학교 근처 방 세놓습니다.
-grammar.2|Aquí no [se puede] fumar.|You can't smoke here.|Ici, on ne peut pas fumer.|这里不能吸烟。|ここではたばこは吸えません。|여기서는 담배를 피울 수 없어요.
-grammar.2|Te cambio mi libro [por] el tuyo.|I'll swap my book for yours.|Je t'échange mon livre contre le tien.|我用我的书换你的书。|私の本と君の本を交換しよう。|내 책이랑 네 책이랑 바꾸자.
-grammar.2|Este informe es [para] el lunes.|This report is due on Monday.|Ce rapport est pour lundi.|这份报告周一要交。|この報告書は月曜日までです。|이 보고서는 월요일까지예요.
-grammar.2|Lo hice [por] ti.|I did it for you.|Je l'ai fait pour toi.|我是为了你才这么做的。|君のためにやったんだ。|너를 위해서 한 거야.
-grammar.2|[Para] mí, es la mejor película del año.|For me, it's the best film of the year.|Pour moi, c'est le meilleur film de l'année.|在我看来，这是今年最好的电影。|私にとっては、今年いちばんの映画です。|내 생각에는 올해 최고의 영화야.
-grammar.2|Mi sobrina [es muy lista].|My niece is very clever.|Ma nièce est très intelligente.|我侄女很聪明。|私の姪はとても頭がいいです。|제 조카는 아주 똑똑해요.
-grammar.2|¿[Estás lista]? Nos vamos ya.|Are you ready? We're leaving now.|Tu es prête ? On y va.|你准备好了吗？我们要走了。|準備できた？もう出るよ。|준비됐어? 이제 나가자.
-grammar.2|Este plátano todavía [está verde].|This banana isn't ripe yet.|Cette banane n'est pas encore mûre.|这根香蕉还没熟。|このバナナはまだ熟していません。|이 바나나는 아직 덜 익었어요.
-grammar.2|Su familia [es muy rica].|Her family is very rich.|Sa famille est très riche.|她家很有钱。|彼女の家はとても裕福です。|그녀의 집안은 아주 부자예요.
-grammar.2|Hacía frío; [sin embargo], salimos a pasear.|It was cold; however, we went out for a walk.|Il faisait froid ; cependant, nous sommes sortis nous promener.|天很冷，不过我们还是出去散步了。|寒かった。しかし、私たちは散歩に出かけた。|추웠어요. 그런데도 우리는 산책하러 나갔어요.
-grammar.2|[Aunque] estaba cansado, terminé el informe.|Although I was tired, I finished the report.|Même si j'étais fatigué, j'ai fini le rapport.|虽然很累，我还是写完了报告。|疲れていたけれど、報告書を仕上げました。|피곤했지만 보고서를 끝냈어요.
-grammar.2|Perdí el autobús; [por eso] llegué tarde.|I missed the bus; that's why I was late.|J'ai raté le bus ; c'est pour ça que je suis arrivé en retard.|我没赶上公交车，所以迟到了。|バスに乗り遅れました。だから遅刻したんです。|버스를 놓쳤어요. 그래서 늦었어요.
-grammar.2|El piso es bonito y, [además], es barato.|The flat is nice and, what's more, it's cheap.|L'appartement est joli et, en plus, il n'est pas cher.|这套公寓很漂亮，而且很便宜。|その部屋はきれいで、しかも安いです。|그 아파트는 예쁘고, 게다가 싸요.
-talk.2|¿Adónde podríamos ir en Semana Santa?|Where could we go at Easter?|Où est-ce qu'on pourrait aller à Pâques ?|复活节假期我们可以去哪儿？|聖週間の休みはどこに行こうか。|부활절 연휴에 어디 갈까?|[¿Qué te parece si] vamos a Galicia?|How about going to Galicia?|Et si on allait en Galice ?|去加利西亚怎么样？|ガリシアに行くのはどう？|갈리시아에 가는 건 어때?
-talk.2|¿Vamos en tren o en coche?|Shall we go by train or by car?|On y va en train ou en voiture ?|我们坐火车去还是开车去？|電車で行く？それとも車？|기차로 갈까, 차로 갈까?|[Sería mejor] ir en tren; es más cómodo.|It'd be better to go by train; it's more comfortable.|Ce serait mieux d'y aller en train ; c'est plus confortable.|坐火车会更好，更舒服。|電車のほうがいいと思う。楽だから。|기차로 가는 게 낫겠어. 더 편하니까.
-talk.2|¿Dónde nos alojamos?|Where shall we stay?|On loge où ?|我们住哪儿？|どこに泊まる？|어디서 묵을까?|[He encontrado] un apartamento muy bien de precio.|I've found a really well-priced apartment.|J'ai trouvé un appartement à très bon prix.|我找到了一套价格很划算的公寓。|すごく手頃な値段のアパートを見つけたよ。|가격이 아주 괜찮은 아파트를 찾았어.
-talk.2|¿Qué tenemos que llevar?|What do we need to take?|Qu'est-ce qu'il faut emporter ?|我们需要带什么？|何を持っていけばいい？|뭘 가져가야 해?|[No te olvides del] paraguas; allí llueve mucho.|Don't forget the umbrella; it rains a lot there.|N'oublie pas le parapluie ; il pleut beaucoup là-bas.|别忘了带伞，那儿经常下雨。|傘を忘れないで。あそこは雨が多いから。|우산 잊지 마. 거기는 비가 많이 와.
-talk.2|Han cancelado nuestro vuelo.|They've cancelled our flight.|Ils ont annulé notre vol.|我们的航班被取消了。|私たちの便が欠航になった。|우리 비행기가 취소됐어.|[Vamos a preguntar] en el mostrador de la compañía.|Let's ask at the airline's desk.|Allons demander au comptoir de la compagnie.|我们去航空公司柜台问问吧。|航空会社のカウンターで聞いてみよう。|항공사 카운터에 가서 물어보자.
-talk.2|Mi maleta no ha llegado.|My suitcase hasn't arrived.|Ma valise n'est pas arrivée.|我的行李箱没到。|スーツケースが出てこないんです。|제 여행 가방이 안 나왔어요.|Tiene que [rellenar este formulario].|You need to fill in this form.|Vous devez remplir ce formulaire.|您需要填一下这张表。|こちらの用紙にご記入ください。|이 서류를 작성하셔야 해요.
-talk.2|Hemos perdido el último tren.|We've missed the last train.|On a raté le dernier train.|我们错过了末班火车。|終電に乗り遅れちゃった。|막차를 놓쳤어.|[No pasa nada], cogemos un taxi.|Never mind, we'll get a taxi.|C'est pas grave, on prend un taxi.|没事，我们打车。|大丈夫、タクシーに乗ろう。|괜찮아, 택시 타자.
-talk.2|El hotel no encuentra nuestra reserva.|The hotel can't find our booking.|L'hôtel ne trouve pas notre réservation.|酒店找不到我们的预订。|ホテルが私たちの予約を見つけられないって。|호텔에서 우리 예약을 못 찾겠대.|[Aquí tengo] el correo de confirmación.|I've got the confirmation email here.|J'ai l'e-mail de confirmation ici.|我这儿有确认邮件。|確認メールならここにあるよ。|확인 메일 여기 있어.
-talk.2|¿Sabes lo que me pasó ayer?|Do you know what happened to me yesterday?|Tu sais ce qui m'est arrivé hier ?|你知道我昨天遇到什么事了吗？|昨日、何があったと思う？|어제 나한테 무슨 일이 있었는지 알아?|No, [cuéntame].|No, tell me.|Non, raconte-moi.|不知道，快说说。|ううん、聞かせて。|아니, 얘기해 봐.
-talk.2|Me quedé encerrado en el ascensor del trabajo.|I got stuck in the lift at work.|Je suis resté coincé dans l'ascenseur au travail.|我被困在公司的电梯里了。|会社のエレベーターに閉じ込められちゃったんだ。|회사 엘리베이터에 갇혔었어.|[¡No me digas!] ¿Y qué hiciste?|No way! And what did you do?|C'est pas vrai ! Et qu'est-ce que tu as fait ?|真的假的！那你怎么办的？|うそでしょ！それでどうしたの？|설마! 그래서 어떻게 했어?
-talk.2|¿Y cómo terminó la historia?|And how did it end?|Et comment ça s'est terminé ?|那最后怎么样了？|で、どうなったの？|그래서 어떻게 끝났어?|[Al cabo de una hora] vino un técnico.|After an hour a technician came.|Au bout d'une heure, un technicien est venu.|一个小时以后来了个维修工。|1時間たって、修理の人が来たよ。|한 시간 뒤에 기사가 왔어.
-talk.2|¿Qué tal el viaje a Roma?|How was the trip to Rome?|C'était comment, le voyage à Rome ?|去罗马旅行怎么样？|ローマ旅行はどうだった？|로마 여행 어땠어?|Un desastre: [resulta que] nos equivocamos de tren.|A disaster: it turns out we took the wrong train.|Une catastrophe : en fait, on s'est trompés de train.|一团糟：结果我们坐错了火车。|散々だったよ。なんと電車を間違えちゃって。|엉망이었어. 글쎄 기차를 잘못 탔지 뭐야.
-talk.2|¿Cómo conociste a Laura?|How did you meet Laura?|Comment tu as rencontré Laura ?|你是怎么认识劳拉的？|ラウラとはどうやって知り合ったの？|라우라는 어떻게 알게 됐어?|[Fue por casualidad], en una librería.|It was by chance, in a bookshop.|C'était par hasard, dans une librairie.|纯属偶然，在一家书店。|偶然だったんだ。本屋さんで。|우연이었어, 서점에서.
-talk.2|¿Pasaste miedo?|Were you scared?|Tu as eu peur ?|你害怕了吗？|怖かった？|무서웠어?|[Al principio sí], pero luego me reí mucho.|At first, yes, but then I laughed a lot.|Au début, oui, mais après j'ai beaucoup ri.|一开始是，但后来我笑得不行。|最初はね。でもそのあと大笑いしたよ。|처음엔 그랬는데, 나중엔 엄청 웃었어.
-talk.2|¡Qué historia tan increíble!|What an incredible story!|Quelle histoire incroyable !|真是难以置信的故事！|信じられない話だね！|정말 믿기 힘든 이야기다!|[Te lo juro], pasó tal cual.|I swear, it happened just like that.|Je te jure, ça s'est passé exactement comme ça.|我发誓，事情就是这样的。|本当だって。そのとおりに起きたんだから。|진짜야, 정말 그대로 있었던 일이야.
-talk.2|¿Qué tal con el nuevo trabajo?|How's it going with the new job?|Ça se passe comment, le nouveau travail ?|新工作怎么样？|新しい仕事はどう？|새 직장은 어때?|[Estoy muy ilusionada], la verdad.|I'm really excited about it, to be honest.|Je suis très enthousiaste, vraiment.|说实话，我特别期待。|正直、すごくわくわくしてる。|솔직히 정말 설레.
-talk.2|¿Qué te pasa? Te veo cansado.|What's up? You look tired.|Qu'est-ce qui t'arrive ? Tu as l'air fatigué.|你怎么了？看起来很累。|どうしたの？疲れてるみたい。|무슨 일 있어? 피곤해 보여.|[Estoy un poco agobiado] con los exámenes.|I'm a bit overwhelmed with exams.|Je suis un peu débordé avec les examens.|考试让我有点儿喘不过气。|試験でちょっといっぱいいっぱいなんだ。|시험 때문에 좀 벅차.
-talk.2|Mañana tengo la entrevista.|I've got the interview tomorrow.|Demain, j'ai l'entretien.|我明天面试。|明日、面接なんだ。|내일 면접이야.|[¡Que tengas suerte!]|Good luck!|Bonne chance !|祝你好运！|うまくいくといいね！|행운을 빌어!
-talk.2|Me voy a vivir a Chile.|I'm going to live in Chile.|Je pars vivre au Chili.|我要搬去智利住了。|チリに住むことになったんだ。|칠레로 이사 가.|[Me da pena que te vayas], pero me alegro por ti.|I'm sad you're leaving, but I'm happy for you.|Ça me fait de la peine que tu partes, mais je suis content pour toi.|你要走了我很难过，不过我为你高兴。|行っちゃうのはさびしいけど、よかったね。|네가 떠나서 섭섭하지만 잘됐다.
-talk.2|¿Qué es lo que más deseas ahora mismo?|What do you want most right now?|Qu'est-ce que tu souhaites le plus en ce moment ?|你现在最想要的是什么？|今いちばん望んでいることは何？|지금 가장 바라는 게 뭐야?|[Lo que más quiero es] tener más tiempo libre.|What I want most is to have more free time.|Ce que je veux le plus, c'est avoir plus de temps libre.|我最想要的是有更多空闲时间。|いちばん欲しいのは、自由な時間を増やすことだよ。|제일 원하는 건 자유 시간이 더 많아지는 거야.
-talk.2|Mi abuela está en el hospital.|My grandmother is in hospital.|Ma grand-mère est à l'hôpital.|我奶奶住院了。|祖母が入院しているんです。|우리 할머니가 입원하셨어.|Vaya, [espero que se recupere] pronto.|Oh dear, I hope she gets better soon.|Oh, j'espère qu'elle se rétablira vite.|哎呀，希望她早日康复。|そうなんだ。早くよくなるといいね。|저런, 빨리 회복하시길 바라.
-talk.2|¡He aprobado el examen de conducir!|I've passed my driving test!|J'ai eu mon permis !|我驾照考试通过了！|運転免許の試験に受かった！|운전면허 시험에 붙었어!|[¡Cuánto me alegro!] Enhorabuena.|I'm so pleased! Congratulations.|Je suis tellement content ! Félicitations.|太为你高兴了！恭喜。|よかったね！おめでとう。|정말 잘됐다! 축하해.
-talk.2|¿Te importa que ponga música?|Do you mind if I put some music on?|Ça te dérange si je mets de la musique ?|你介意我放点儿音乐吗？|音楽をかけてもいい？|음악 틀어도 돼?|[No, para nada], ponla.|No, not at all, put it on.|Non, pas du tout, mets-la.|不介意，放吧。|うん、全然いいよ。かけて。|응, 전혀 상관없어. 틀어.
-talk.2|Estoy aburrido.|I'm bored.|Je m'ennuie.|我好无聊。|退屈だなあ。|심심해.|[¿Y si] vamos al cine?|What if we go to the cinema?|Et si on allait au cinéma ?|要不我们去看电影？|映画に行くのはどう？|영화 보러 가는 건 어때?
-talk.2|No sé qué regalarle a mi madre.|I don't know what to give my mother.|Je ne sais pas quoi offrir à ma mère.|我不知道送我妈妈什么礼物。|母に何をあげたらいいかわからない。|엄마한테 뭘 선물해야 할지 모르겠어.|[Podrías] invitarla a cenar a un buen restaurante.|You could take her out to dinner at a good restaurant.|Tu pourrais l'inviter à dîner dans un bon restaurant.|你可以请她去好餐厅吃顿饭。|いいレストランでの食事に招待してもいいんじゃない？|좋은 식당에서 저녁을 대접해 드려도 되잖아.
-talk.2|El proyecto va muy lento.|The project is going very slowly.|Le projet avance très lentement.|项目进展很慢。|プロジェクトがなかなか進まないんだ。|프로젝트가 너무 느리게 진행돼.|[Te sugiero que] pidas ayuda al equipo.|I suggest you ask the team for help.|Je te suggère de demander de l'aide à l'équipe.|我建议你请团队帮忙。|チームに助けを求めることをおすすめするよ。|팀에 도움을 요청해 보는 게 좋겠어.
-talk.2|¿Qué hacemos este sábado?|What shall we do this Saturday?|Qu'est-ce qu'on fait ce samedi ?|这个星期六我们做什么？|今度の土曜日、何する？|이번 토요일에 뭐 할까?|[Propongo que] hagamos una ruta en bici.|I suggest we go on a bike ride.|Je propose qu'on fasse une balade à vélo.|我提议我们去骑车。|提案なんだけど、サイクリングに行かない？|내 제안은 자전거 타러 가는 거야.
-talk.2|Quiero ponerme en forma.|I want to get fit.|Je veux me remettre en forme.|我想把身体练好。|体を鍛えたいんだ。|몸을 만들고 싶어.|[Yo en tu lugar] empezaría caminando cada día.|In your place, I'd start by walking every day.|À ta place, je commencerais par marcher tous les jours.|换作是我，我会从每天走路开始。|私だったら、毎日歩くことから始めるな。|나라면 매일 걷기부터 시작하겠어.
-talk.2|¿Quedamos a las seis?|Shall we meet at six?|On se retrouve à six heures ?|我们六点见？|6時に会う？|6시에 만날까?|[Mejor a las siete], que salgo tarde.|Better at seven, I finish late.|Plutôt à sept heures, je finis tard.|七点吧，我下班晚。|7時のほうがいいな。仕事が遅く終わるから。|7시가 낫겠어, 늦게 끝나거든.
-talk.2|¿Te apetece cenar fuera esta noche?|Do you fancy eating out tonight?|Ça te dit de dîner dehors ce soir ?|今晚想出去吃饭吗？|今夜、外で食べない？|오늘 저녁에 외식할래?|[Vale, pero] esta vez elijo yo el sitio.|OK, but this time I choose the place.|D'accord, mais cette fois, c'est moi qui choisis.|好啊，不过这次我来选地方。|いいよ。でも今度は私が店を選ぶね。|좋아, 근데 이번엔 내가 장소를 고를게.
+@title words.1|Work and the economy|Le travail et l'économie|Arbeit und Wirtschaft|工作和经济|仕事と経済|일과 경제
+@title words.2|Media, technology and the internet|Les médias, la technologie et Internet|Medien, Technik und Internet|媒体、科技和互联网|メディア・テクノロジー・インターネット|미디어, 기술, 인터넷
+@title words.3|Society, politics and the environment|Société, politique et environnement|Gesellschaft, Politik und Umwelt|社会、政治和环境|社会・政治・環境|사회, 정치, 환경
+@title words.4|Culture, the arts and free time|La culture, les arts et les loisirs|Kultur, Kunst und Freizeit|文化、艺术和休闲|文化・芸術・余暇|문화, 예술, 여가
+@title words.5|Health, emotions and personal growth|Santé, émotions et développement personnel|Gesundheit, Gefühle und persönliche Entwicklung|健康、情绪和个人成长|健康・感情・自己成長|건강, 감정, 자기 성장
+@title words.6|Linking words, expressions and useful verbs|Connecteurs, expressions et verbes utiles|Bindewörter, Wendungen und nützliche Verben|连接词、常用表达和实用动词|つなぎの言葉・表現・便利な動詞|연결어, 표현, 유용한 동사
+@goal words.1|el teletrabajo, la nómina|{ex}: at B1, talk about work goes beyond your job title to pay, contracts, taxes and the economy in the news. A few words change across the Atlantic: el coste is el costo in Latin America, and el teletrabajo is often el trabajo remoto.|{ex} : au niveau B1, parler du travail, ce n'est plus seulement dire son métier, c'est aussi le salaire, les contrats, les impôts et l'économie dont parlent les journaux. Certains mots changent de l'autre côté de l'Atlantique : el coste se dit el costo en Amérique latine, et el teletrabajo souvent el trabajo remoto.|{ex}: Auf B1 geht das Gespräch über die Arbeit über die Berufsbezeichnung hinaus, hin zu Gehalt, Verträgen, Steuern und der Wirtschaft in den Nachrichten. Ein paar Wörter ändern sich auf der anderen Seite des Atlantiks: el coste heißt in Lateinamerika el costo, und el teletrabajo oft el trabajo remoto.|{ex}（远程办公、工资单）：到了B1，谈工作不再只是说职业，还要谈工资、合同、税和新闻里的经济。有些词在大西洋两岸不同：el coste（成本）在拉丁美洲说 el costo，el teletrabajo 常说 el trabajo remoto。|{ex}（在宅勤務、給与明細）：B1 では、仕事の話は職業名だけでなく、給料・契約・税金・ニュースの経済にまで広がります。大西洋の向こうで変わる言葉もあります。el coste（費用）は中南米では el costo、el teletrabajo はよく el trabajo remoto と言います。|{ex}(재택근무, 급여 명세서): B1에서는 일 이야기가 직업 이름을 넘어 월급, 계약, 세금, 뉴스 속 경제로 넓어져요. 대서양 건너편에서 달라지는 단어도 있어요. el coste(비용)는 중남미에서 el costo, el teletrabajo는 흔히 el trabajo remoto라고 해요.|Recognise and type 50 words for jobs and the workplace, pay and money, business and the economy.|Reconnaître et écrire 50 mots pour les métiers et l'entreprise, le salaire et l'argent, le commerce et l'économie.|50 Wörter für Berufe und Arbeitsplatz, Gehalt und Geld, Unternehmen und Wirtschaft erkennen und eintippen.|认出并拼写50个关于职业和职场、工资和钱、商业和经济的词。|職業と職場、給料とお金、ビジネスと経済についての50語を見分け、入力できます。|직업과 직장, 급여와 돈, 비즈니스와 경제에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|la contraseña, el enlace|Most of what you read now comes through a screen. With {ex} and the other words here you can follow the news, set up a phone or an app and talk about social media. Some differ by region: el portátil is often la laptop in Latin America.|Aujourd'hui, presque tout ce qu'on lit passe par un écran. Avec {ex} et les autres mots de cette partie, vous pouvez suivre l'actualité, configurer un téléphone ou une appli et parler des réseaux sociaux. Certains changent selon la région : el portátil se dit souvent la laptop en Amérique latine.|Das meiste, was du heute liest, kommt über einen Bildschirm. Mit {ex} und den anderen Wörtern hier kannst du den Nachrichten folgen, ein Handy oder eine App einrichten und über soziale Medien sprechen. Manche sind regional verschieden: el portátil heißt in Lateinamerika oft la laptop.|如今我们读到的东西大多来自屏幕。学会 {ex}（密码、链接）和这一部分的其他词，就能看新闻、设置手机和应用、聊社交网络。有些词因地区而异：el portátil（笔记本电脑）在拉丁美洲常说 la laptop。|今、読むもののほとんどは画面を通して届きます。{ex}（パスワード、リンク）などの言葉があれば、ニュースを追い、スマホやアプリを設定し、SNS の話ができます。地域で変わる言葉もあります。el portátil（ノートパソコン）は中南米ではよく la laptop と言います。|요즘 읽는 것은 대부분 화면을 통해 와요. {ex}(비밀번호, 링크)와 이 부분의 다른 단어가 있으면 뉴스를 따라가고, 휴대폰이나 앱을 설정하고, 소셜 미디어 이야기를 할 수 있어요. 지역에 따라 다른 단어도 있어요. el portátil(노트북)은 중남미에서 흔히 la laptop이라고 해요.|Recognise and type 50 words for the press, TV and radio, computers and phones, and life online.|Reconnaître et écrire 50 mots pour la presse, la télévision et la radio, l'ordinateur et le téléphone, et la vie en ligne.|50 Wörter für Presse, Fernsehen und Radio, Computer und Handys und das Leben im Netz erkennen und eintippen.|认出并拼写50个关于报刊、电视和广播、电脑和手机以及网络生活的词。|新聞・雑誌、テレビとラジオ、パソコンとスマホ、ネットの生活についての50語を見分け、入力できます。|신문과 잡지, 텔레비전과 라디오, 컴퓨터와 휴대폰, 온라인 생활에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.3|las elecciones, el cambio climático|News and debates keep coming back to a few themes: housing, health care, {ex}. These words let you follow them and say where you stand.|L'actualité et les débats reviennent toujours aux mêmes thèmes : le logement, la santé, {ex}. Ces mots vous permettent de les suivre et de dire ce que vous en pensez.|Nachrichten und Debatten kommen immer wieder auf ein paar Themen zurück: Wohnen, Gesundheitsversorgung, {ex}. Mit diesen Wörtern kannst du ihnen folgen und sagen, wo du stehst.|新闻和讨论总是围绕几个话题：住房、医疗、{ex}（选举、气候变化）。有了这些词，你就能跟上讨论并说出自己的立场。|ニュースや議論は、いつもいくつかのテーマに戻ってきます。住宅、医療、{ex}（選挙、気候変動）。これらの言葉で話についていき、自分の立場を言えます。|뉴스와 토론은 늘 몇 가지 주제로 돌아와요. 주택, 의료, {ex}(선거, 기후 변화). 이 단어들로 이야기를 따라가고 자기 입장을 말할 수 있어요.|Recognise and type 50 words for society, politics, the environment and what people do about them.|Reconnaître et écrire 50 mots pour la société, la politique, l'environnement et ce qu'on fait pour eux.|50 Wörter für Gesellschaft, Politik, Umwelt und das, was Menschen dafür tun, erkennen und eintippen.|认出并拼写50个关于社会、政治、环境以及人们为此做些什么的词。|社会、政治、環境と、それについて人々がすることを表す50語を見分け、入力できます。|사회, 정치, 환경과 그에 관해 사람들이 하는 일에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|el estreno, la taquilla|Culture is one of the easiest ways into a conversation: what you watched, read or heard at the weekend. With {ex} and the other words here you can go from the box office to the review.|La culture est l'une des façons les plus simples d'engager la conversation : ce qu'on a vu, lu ou écouté le week-end. Avec {ex} et les autres mots de cette partie, vous allez du guichet jusqu'à la critique.|Kultur ist einer der leichtesten Einstiege in ein Gespräch: was du am Wochenende gesehen, gelesen oder gehört hast. Mit {ex} und den anderen Wörtern hier kommst du von der Kinokasse bis zur Kritik.|文化是最容易开启的话题之一：周末看了什么、读了什么、听了什么。有了 {ex}（首映、售票处）和这一部分的其他词，从买票到评论都能聊。|文化は、会話のきっかけとしていちばん手軽な話題の一つです。週末に何を見て、読んで、聴いたか。{ex}（初公開、チケット売り場）などの言葉で、チケット購入から批評まで話せます。|문화는 대화를 시작하기 가장 쉬운 주제 중 하나예요. 주말에 무엇을 보고, 읽고, 들었는지. {ex}(개봉, 매표소)와 이 부분의 다른 단어로 매표소에서 리뷰까지 이야기할 수 있어요.|Recognise and type 50 words for art, books, theatre and film, music, hobbies and enjoying them.|Reconnaître et écrire 50 mots pour l'art, les livres, le théâtre et le cinéma, la musique, les loisirs et le plaisir qu'on y prend.|50 Wörter für Kunst, Bücher, Theater und Film, Musik, Hobbys und das Genießen erkennen und eintippen.|认出并拼写50个关于艺术、书籍、戏剧和电影、音乐、爱好以及享受它们的词。|芸術、本、演劇と映画、音楽、趣味とその楽しみ方についての50語を見分け、入力できます。|예술, 책, 연극과 영화, 음악, 취미와 그것을 즐기는 일에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.5|el estrés, la autoestima|At B1 you can say more than “I'm fine” or “I'm ill”: how you sleep and eat, what worries or excites you, what you are working towards. Words like {ex} sit next to words for effort, success and failure.|Au niveau B1, on peut dire plus que « ça va » ou « je suis malade » : comment on dort et on mange, ce qui nous inquiète ou nous enthousiasme, vers quoi on avance. Des mots comme {ex} côtoient ceux de l'effort, du succès et de l'échec.|Auf B1 kannst du mehr sagen als „mir geht's gut“ oder „ich bin krank“: wie du schläfst und isst, was dir Sorgen macht oder Vorfreude, worauf du hinarbeitest. Wörter wie {ex} stehen neben Wörtern für Anstrengung, Erfolg und Scheitern.|到了B1，你能说的不只是“我很好”或“我病了”：睡得怎么样、吃得怎么样、什么让你担心或兴奋、你在朝什么目标努力。像 {ex}（压力、自尊心）这样的词，和努力、成功、失败这些词放在一起学。|B1 では「元気」「具合が悪い」以上のことが言えます。睡眠や食事のこと、何が心配で何にわくわくするか、何を目指しているか。{ex}（ストレス、自己肯定感）のような言葉を、努力・成功・失敗の言葉といっしょに覚えます。|B1에서는 "잘 지내"나 "아파"보다 더 많은 걸 말할 수 있어요. 잠과 식사, 무엇이 걱정되고 무엇이 설레는지, 무엇을 향해 노력하는지. {ex}(스트레스, 자존감) 같은 단어를 노력, 성공, 실패에 관한 단어와 함께 배워요.|Recognise and type 50 words for health and treatment, feelings, and goals and personal growth.|Reconnaître et écrire 50 mots pour la santé et les soins, les sentiments, les objectifs et le développement personnel.|50 Wörter für Gesundheit und Behandlung, Gefühle sowie Ziele und persönliche Entwicklung erkennen und eintippen.|认出并拼写50个关于健康和治疗、情绪以及目标和个人成长的词。|健康と治療、気持ち、目標と自己成長についての50語を見分け、入力できます。|건강과 치료, 감정, 목표와 자기 성장에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.6|sin embargo, a lo mejor|Connectors turn a list of sentences into an argument, and set expressions make your Spanish sound natural. {ex}, and verbs for complaining, suggesting, checking and finding out, are what B1 speakers reach for most often.|Les connecteurs transforment une suite de phrases en raisonnement, et les expressions toutes faites rendent votre espagnol naturel. {ex}, et des verbes pour se plaindre, suggérer, vérifier et apprendre une nouvelle : voilà ce qu'on utilise le plus au niveau B1.|Bindewörter machen aus einer Liste von Sätzen eine Argumentation, und feste Wendungen lassen dein Spanisch natürlich klingen. {ex} und Verben zum Beschweren, Vorschlagen, Überprüfen und Herausfinden sind das, wonach B1-Sprecher am häufigsten greifen.|连接词把一串句子变成有条理的论述，固定表达让你的西班牙语更自然。{ex}（然而、也许），以及表示抱怨、建议、核实、得知的动词，是B1最常用的。|つなぎの言葉は文の羅列を筋の通った話に変え、決まった表現はスペイン語を自然にします。{ex}（しかし、もしかすると）や、文句を言う・提案する・確かめる・知るといった動詞は、B1 でいちばんよく使います。|연결어는 문장의 나열을 논리 있는 말로 바꾸고, 관용 표현은 스페인어를 자연스럽게 해 줘요. {ex}(그러나, 아마)와 불평하기, 제안하기, 확인하기, 알게 되기 같은 동사는 B1에서 가장 자주 써요.|Recognise and type 50 connectors, set expressions and useful verbs.|Reconnaître et écrire 50 connecteurs, expressions toutes faites et verbes utiles.|50 Bindewörter, feste Wendungen und nützliche Verben erkennen und eintippen.|认出并拼写50个连接词、固定表达和实用动词。|つなぎの言葉、決まった表現、便利な動詞、合わせて50語を見分け、入力できます。|연결어, 관용 표현, 유용한 동사 50개를 알아보고 입력할 수 있어요.
+words.1|[la plantilla]|staff, workforce; template|le personnel ; le modèle|die Belegschaft; die Vorlage|全体员工；模板|全従業員・テンプレート|전 직원, 템플릿
+words.1|[el director]|director, head|le directeur|der Direktor, der Leiter|主管，负责人；校长|責任者・校長|책임자, 교장
+words.1|[el gerente]|manager|le gérant|der Geschäftsführer|经理|支配人・マネージャー|매니저, 지배인
+words.1|[el socio]|partner; member|l'associé ; le membre|der Teilhaber; das Mitglied|合伙人；会员|共同経営者・会員|동업자, 회원
+words.1|[el autónomo]|self-employed person, freelancer|le travailleur indépendant|der Selbstständige, der Freiberufler|个体经营者，自由职业者|自営業者・フリーランス|자영업자, 프리랜서
+words.1|[el funcionario]|civil servant|le fonctionnaire|der Beamte|公务员|公務員|공무원
+words.1|[el becario]|intern, trainee|le stagiaire|der Praktikant|实习生|研修生・インターン|인턴
+words.1|[el sindicato]|trade union (US labor union)|le syndicat|die Gewerkschaft|工会|労働組合|노동조합
+words.1|[la huelga]|strike|la grève|der Streik|罢工|ストライキ|파업
+words.1|[el despido]|dismissal, sacking|le licenciement|die Kündigung, die Entlassung|解雇|解雇|해고
+words.1|[el ascenso]|promotion|la promotion|die Beförderung|升职|昇進|승진
+words.1|[la formación]|training|la formation|die Ausbildung, die Weiterbildung|培训|研修・教育|교육, 연수
+words.1|[el teletrabajo]|working from home, remote work|le télétravail|das Homeoffice|远程办公|在宅勤務・テレワーク|재택근무
+words.1|[la nómina]|payslip; payroll|la fiche de paie|die Gehaltsabrechnung|工资单|給与明細|급여 명세서
+words.1|[el impuesto]|tax|l'impôt|die Steuer|税|税金|세금
+words.1|[la factura]|invoice; bill|la facture|die Rechnung|发票；账单|請求書|청구서, 계산서
+words.1|[el presupuesto]|budget; quote|le budget ; le devis|das Budget; der Kostenvoranschlag|预算；报价|予算・見積もり|예산, 견적
+words.1|[el beneficio]|profit; benefit|le bénéfice|der Gewinn; der Nutzen|利润；好处|利益|이익
+words.1|[la pérdida]|loss|la perte|der Verlust|损失|損失|손실
+words.1|[la economía]|economy; economics|l'économie|die Wirtschaft; die Wirtschaftswissenschaft|经济；经济学|経済・経済学|경제, 경제학
+words.1|[la crisis]|crisis|la crise|die Krise|危机|危機|위기
+words.1|[el desempleo]|unemployment|le chômage|die Arbeitslosigkeit|失业|失業|실업
+words.1|[la inflación]|inflation|l'inflation|die Inflation|通货膨胀|インフレ|인플레이션
+words.1|[el coste]|cost|le coût|die Kosten|成本，费用|費用・コスト|비용
+words.1|[la deuda]|debt|la dette|die Schuld, die Schulden|债务|借金・負債|빚
+words.1|[el préstamo]|loan|le prêt|der Kredit, das Darlehen|贷款|ローン・貸付|대출
+words.1|[la hipoteca]|mortgage|le prêt immobilier|die Hypothek|房贷|住宅ローン|주택 담보 대출
+words.1|[la inversión]|investment|l'investissement|die Investition|投资|投資|투자
+words.1|[el comercio]|trade; shop|le commerce|der Handel; das Geschäft|贸易；商店|商業・商店|무역, 상점
+words.1|[la exportación]|export|l'exportation|der Export|出口|輸出|수출
+words.1|[la fábrica]|factory|l'usine|die Fabrik|工厂|工場|공장
+words.1|[la industria]|industry|l'industrie|die Industrie|工业，产业|産業・工業|산업
+words.1|[el sector]|sector|le secteur|die Branche, der Sektor|行业，领域|分野・業界|분야, 업계
+words.1|[la competencia]|competition; competitors|la concurrence|der Wettbewerb; die Konkurrenz|竞争；竞争对手|競争・競合相手|경쟁, 경쟁사
+words.1|[la marca]|brand|la marque|die Marke|品牌|ブランド|브랜드
+words.1|[el producto]|product|le produit|das Produkt|产品|製品|제품
+words.1|[el consumidor]|consumer|le consommateur|der Verbraucher|消费者|消費者|소비자
+words.1|[el pedido]|order|la commande|die Bestellung|订单|注文|주문
+words.1|[el plazo]|deadline; instalment|le délai ; la mensualité|die Frist; die Rate|期限；分期付款|期限・分割払い|기한, 할부
+words.1|[el informe]|report|le rapport|der Bericht|报告|報告書|보고서
+words.1|[el departamento]|department|le service|die Abteilung|部门|部署|부서
+words.1|[la sede]|headquarters, head office|le siège|der Hauptsitz, die Zentrale|总部|本社・本部|본사
+words.1|[despedir]|to dismiss, to fire; to see off|licencier ; dire au revoir à|entlassen, kündigen; verabschieden|解雇；送别|解雇する・見送る|해고하다, 배웅하다
+words.1|[dimitir]|to resign|démissionner|zurücktreten, kündigen|辞职|辞任する|사임하다
+words.1|[negociar]|to negotiate|négocier|verhandeln|谈判|交渉する|협상하다
+words.1|[invertir]|to invest|investir|investieren|投资|投資する|투자하다
+words.1|[cobrar]|to be paid; to charge|toucher (un salaire) ; faire payer|bezahlt werden; berechnen|领（工资）；收（钱）|（給料を）もらう・（料金を）取る|(돈을) 받다, 청구하다
+words.1|[firmar]|to sign|signer|unterschreiben|签字|署名する|서명하다
+words.1|[solicitar]|to apply for|postuler à, demander|beantragen, sich bewerben um|申请|申し込む・申請する|신청하다, 지원하다
+words.1|[rentable]|profitable|rentable|rentabel|有利可图的|もうかる・採算がとれる|수익성 있는
+words.2|[los medios de comunicación]|the media|les médias|die Medien|媒体|メディア・報道機関|언론, 미디어
+words.2|[la prensa]|the press|la presse|die Presse|报刊；新闻界|新聞・雑誌（報道）|언론(신문·잡지)
+words.2|[el periódico]|newspaper|le journal|die Zeitung|报纸|新聞|신문
+words.2|[la revista]|magazine|le magazine|die Zeitschrift|杂志|雑誌|잡지
+words.2|[la noticia]|piece of news|la nouvelle, l'information|die Nachricht, die Meldung|新闻，消息|ニュース・知らせ|뉴스, 소식
+words.2|[el titular]|headline|le titre|die Schlagzeile|标题|見出し|헤드라인
+words.2|[el artículo]|article|l'article|der Artikel|文章|記事|기사
+words.2|[la radio]|radio|la radio|das Radio|广播；收音机|ラジオ|라디오
+words.2|[el programa]|programme (US program); software|l'émission ; le logiciel|die Sendung; das Programm (Software)|节目；软件|番組・ソフト|프로그램
+words.2|[la cadena]|(TV) channel; chain|la chaîne|der Sender; die Kette|频道；连锁|チャンネル・チェーン|채널, 체인
+words.2|[el anuncio]|advert, ad|la publicité, l'annonce|die Werbung, die Anzeige|广告|広告|광고
+words.2|[la publicidad]|advertising|la publicité|die Werbung (allgemein)|广告（业）|宣伝・広告業|광고(업)
+words.2|[el presentador]|presenter (US host)|le présentateur|der Moderator|主持人|司会者|진행자
+words.2|[la pantalla]|screen|l'écran|der Bildschirm|屏幕|画面|화면
+words.2|[el teclado]|keyboard|le clavier|die Tastatur|键盘|キーボード|키보드
+words.2|[el ratón]|mouse|la souris|die Maus|鼠标|マウス|마우스
+words.2|[el portátil]|laptop|l'ordinateur portable|der Laptop|笔记本电脑|ノートパソコン|노트북
+words.2|[la tableta]|tablet|la tablette|das Tablet|平板电脑|タブレット|태블릿
+words.2|[el cargador]|charger|le chargeur|das Ladegerät|充电器|充電器|충전기
+words.2|[los auriculares]|headphones, earphones|les écouteurs, le casque|die Kopfhörer|耳机|イヤホン・ヘッドホン|이어폰, 헤드폰
+words.2|[el archivo]|file|le fichier|die Datei|文件|ファイル|파일
+words.2|[la carpeta]|folder|le dossier|der Ordner|文件夹|フォルダ|폴더
+words.2|[la contraseña]|password|le mot de passe|das Passwort|密码|パスワード|비밀번호
+words.2|[el usuario]|user|l'utilisateur|der Nutzer|用户|ユーザー|사용자
+words.2|[el perfil]|profile|le profil|das Profil|个人主页|プロフィール|프로필
+words.2|[la red social]|social network|le réseau social|das soziale Netzwerk|社交网络|SNS|소셜 미디어
+words.2|[la página web]|website, web page|le site web, la page web|die Website, die Webseite|网站，网页|ウェブサイト|웹사이트
+words.2|[el enlace]|link|le lien|der Link|链接|リンク|링크
+words.2|[el buscador]|search engine|le moteur de recherche|die Suchmaschine|搜索引擎|検索エンジン|검색 엔진
+words.2|[la aplicación]|app|l'application|die App|应用，App|アプリ|앱
+words.2|[la conexión]|connection|la connexion|die Verbindung|连接，网络|接続|연결, 접속
+words.2|[la nube]|cloud|le nuage ; le cloud|die Cloud|云；云端|雲・クラウド|구름, 클라우드
+words.2|[los datos]|data|les données|die Daten|数据|データ|데이터
+words.2|[la privacidad]|privacy|la vie privée, la confidentialité|die Privatsphäre, der Datenschutz|隐私|プライバシー|사생활, 개인 정보
+words.2|[el virus]|virus|le virus|der Virus|病毒|ウイルス|바이러스
+words.2|[la copia de seguridad]|backup|la sauvegarde|die Sicherungskopie, das Backup|备份|バックアップ|백업
+words.2|[la actualización]|update|la mise à jour|das Update|更新|アップデート|업데이트
+words.2|[el seguidor]|follower|l'abonné|der Follower|粉丝，关注者|フォロワー|팔로워
+words.2|[el comentario]|comment|le commentaire|der Kommentar|评论|コメント|댓글
+words.2|[el bulo]|hoax, fake news|la fausse information, l'intox|die Falschmeldung, der Fake|谣言|デマ|가짜 뉴스
+words.2|[descargar]|to download|télécharger|herunterladen|下载|ダウンロードする|다운로드하다
+words.2|[guardar]|to save; to keep|enregistrer ; garder|speichern; aufbewahren|保存；保管|保存する・しまう|저장하다, 보관하다
+words.2|[borrar]|to delete, to erase|effacer, supprimer|löschen|删除|消す・削除する|지우다, 삭제하다
+words.2|[compartir]|to share|partager|teilen|分享|共有する・シェアする|공유하다
+words.2|[conectarse]|to go online, to connect|se connecter|online gehen, sich verbinden|上网，连接|接続する・ログインする|접속하다
+words.2|[navegar]|to browse; to sail|naviguer|surfen; segeln|上网浏览；航行|ネットを見る・航海する|인터넷을 하다, 항해하다
+words.2|[hacer clic]|to click|cliquer|klicken|点击|クリックする|클릭하다
+words.2|[instalar]|to install|installer|installieren|安装|インストールする|설치하다
+words.2|[publicar]|to publish, to post|publier|veröffentlichen, posten|发表，发布|投稿する・出版する|게시하다, 출판하다
+words.2|[en directo]|live|en direct|live|直播|生放送で・ライブで|생방송으로
+words.3|[la sociedad]|society|la société|die Gesellschaft|社会|社会|사회
+words.3|[la población]|population|la population|die Bevölkerung|人口|人口|인구
+words.3|[el ciudadano]|citizen|le citoyen|der Bürger|公民，市民|市民・国民|시민
+words.3|[el habitante]|inhabitant, resident|l'habitant|der Einwohner|居民|住民|주민
+words.3|[el inmigrante]|immigrant|l'immigré|der Einwanderer|移民|移民|이민자
+words.3|[la vivienda]|housing; home|le logement|der Wohnraum; die Wohnung|住房|住宅|주택
+words.3|[la educación]|education; manners|l'éducation|die Bildung; die Erziehung, die Manieren|教育；教养|教育・しつけ|교육, 예절
+words.3|[la sanidad]|health care, public health system|le système de santé|das Gesundheitswesen|医疗卫生|医療制度|의료, 보건
+words.3|[la seguridad]|safety, security|la sécurité|die Sicherheit|安全|安全・治安|안전, 치안
+words.3|[la pobreza]|poverty|la pauvreté|die Armut|贫困|貧困|빈곤
+words.3|[la igualdad]|equality|l'égalité|die Gleichberechtigung, die Gleichheit|平等|平等|평등
+words.3|[la libertad]|freedom|la liberté|die Freiheit|自由|自由|자유
+words.3|[el derecho]|right; law (subject)|le droit|das Recht; Jura (Fach)|权利；法律（学）|権利・法律学|권리, 법학
+words.3|[la ley]|law|la loi|das Gesetz|法律|法律|법
+words.3|[el voluntario]|volunteer|le bénévole|der Freiwillige, der Ehrenamtliche|志愿者|ボランティア|자원봉사자
+words.3|[la ONG]|NGO, charity|l'ONG|die NGO, die Hilfsorganisation|非政府组织，公益组织|NGO|비정부 기구
+words.3|[la manifestación]|demonstration, protest march|la manifestation|die Demonstration|示威游行|デモ|시위
+words.3|[el gobierno]|government|le gouvernement|die Regierung|政府|政府|정부
+words.3|[el presidente]|president; (Spain) prime minister|le président|der Präsident; (Spanien) der Regierungschef|总统；主席|大統領・首相・会長|대통령, 총리, 회장
+words.3|[el ministro]|minister|le ministre|der Minister|部长|大臣|장관
+words.3|[el político]|politician|l'homme politique|der Politiker|政治家|政治家|정치인
+words.3|[el partido]|(political) party; match|le parti ; le match|die Partei; das Spiel|政党；比赛|政党・試合|정당, 경기
+words.3|[las elecciones]|election|les élections|die Wahl|选举|選挙|선거
+words.3|[el voto]|vote|le vote, la voix|die Stimme (bei einer Wahl)|选票，投票|票・投票|투표, 표
+words.3|[la democracia]|democracy|la démocratie|die Demokratie|民主|民主主義|민주주의
+words.3|[el cambio climático]|climate change|le changement climatique|der Klimawandel|气候变化|気候変動|기후 변화
+words.3|[el calentamiento global]|global warming|le réchauffement climatique|die Erderwärmung|全球变暖|地球温暖化|지구 온난화
+words.3|[el clima]|climate|le climat|das Klima|气候|気候|기후
+words.3|[la sequía]|drought|la sécheresse|die Dürre|干旱|干ばつ|가뭄
+words.3|[la inundación]|flood|l'inondation|die Überschwemmung|洪水|洪水|홍수
+words.3|[el incendio]|fire (large, destructive)|l'incendie|der Brand|火灾|火事・火災|화재
+words.3|[la energía]|energy|l'énergie|die Energie|能源|エネルギー|에너지
+words.3|[el planeta]|planet|la planète|der Planet|地球，行星|惑星・地球|지구, 행성
+words.3|[la especie]|species|l'espèce|die Art (Tier- oder Pflanzenart)|物种|（生物の）種|종
+words.3|[el recurso]|resource|la ressource|die Ressource|资源|資源|자원
+words.3|[el residuo]|waste|le déchet|der Abfall|废弃物|廃棄物|폐기물
+words.3|[el plástico]|plastic|le plastique|das Plastik|塑料|プラスチック|플라스틱
+words.3|[el envase]|container, packaging|l'emballage|die Verpackung, der Behälter|包装，容器|容器・パッケージ|용기, 포장
+words.3|[el contenedor]|(recycling) bin, container|le conteneur de tri|der Container, die Tonne|分类垃圾箱|（分別用の）大型ごみ箱|분리수거함
+words.3|[votar]|to vote|voter|wählen, abstimmen|投票|投票する|투표하다
+words.3|[proteger]|to protect|protéger|schützen|保护|守る・保護する|보호하다
+words.3|[contaminar]|to pollute|polluer|verschmutzen|污染|汚染する|오염시키다
+words.3|[malgastar]|to waste|gaspiller|verschwenden|浪费|無駄にする|낭비하다
+words.3|[reducir]|to reduce|réduire|reduzieren, verringern|减少|減らす|줄이다
+words.3|[luchar]|to fight, to struggle|lutter, se battre|kämpfen|斗争，奋斗|闘う|싸우다, 투쟁하다
+words.3|[apoyar]|to support|soutenir|unterstützen|支持|支持する・支える|지지하다
+words.3|[protestar]|to protest; to complain|protester|protestieren; sich beschweren|抗议|抗議する|항의하다
+words.3|[sostenible]|sustainable|durable|nachhaltig|可持续的|持続可能な|지속 가능한
+words.3|[público]|public|public|öffentlich|公共的；公立的|公共の・公立の|공공의
+words.3|[privado]|private|privé|privat|私人的；私立的|私的な・私立の|사적인, 사립의
+words.4|[la cultura]|culture|la culture|die Kultur|文化|文化|문화
+words.4|[el arte]|art|l'art|die Kunst|艺术|芸術|예술
+words.4|[la obra]|work (of art); play; building work|l'œuvre ; la pièce ; les travaux|das Werk; das Theaterstück; die Baustelle|作品；剧目；工程|作品・劇・工事|작품, 연극, 공사
+words.4|[el cuadro]|painting, picture|le tableau|das Gemälde, das Bild|画|絵画|그림
+words.4|[el pintor]|painter|le peintre|der Maler|画家|画家|화가
+words.4|[la escultura]|sculpture|la sculpture|die Skulptur|雕塑|彫刻|조각
+words.4|[la exposición]|exhibition|l'exposition|die Ausstellung|展览|展覧会|전시회
+words.4|[la galería]|gallery|la galerie|die Galerie|画廊|ギャラリー|갤러리
+words.4|[el escritor]|writer|l'écrivain|der Schriftsteller|作家|作家|작가
+words.4|[la novela]|novel|le roman|der Roman|小说|小説|소설
+words.4|[la poesía]|poetry; poem|la poésie|die Dichtung; das Gedicht|诗歌|詩|시
+words.4|[el personaje]|character (in a story)|le personnage|die Figur (in einer Geschichte)|人物，角色|登場人物|등장인물
+words.4|[el argumento]|plot; argument|l'intrigue ; l'argument|die Handlung; das Argument|情节；论据|あらすじ・論拠|줄거리, 논거
+words.4|[la crítica]|review; criticism|la critique|die Kritik, die Rezension|评论；批评|批評・批判|비평, 비판
+words.4|[el premio]|prize, award|le prix|der Preis, die Auszeichnung|奖|賞|상
+words.4|[el teatro]|theatre (US theater)|le théâtre|das Theater|剧院；戏剧|劇場・演劇|극장, 연극
+words.4|[el escenario]|stage|la scène|die Bühne|舞台|舞台|무대
+words.4|[el actor]|actor|l'acteur|der Schauspieler|男演员|俳優|남자 배우
+words.4|[la actriz]|actress|l'actrice|die Schauspielerin|女演员|女優|여자 배우
+words.4|[el espectador]|spectator, viewer|le spectateur|der Zuschauer|观众|観客・視聴者|관객, 시청자
+words.4|[el concierto]|concert|le concert|das Konzert|音乐会|コンサート|콘서트
+words.4|[el grupo]|band; group|le groupe|die Band; die Gruppe|乐队；小组|バンド・グループ|밴드, 그룹
+words.4|[el cantante]|singer|le chanteur|der Sänger|歌手|歌手|가수
+words.4|[la canción]|song|la chanson|das Lied|歌曲|歌|노래
+words.4|[el disco]|album, record|l'album, le disque|das Album, die Platte|唱片，专辑|アルバム・レコード|음반, 앨범
+words.4|[el instrumento]|instrument|l'instrument|das Instrument|乐器|楽器|악기
+words.4|[la orquesta]|orchestra|l'orchestre|das Orchester|管弦乐队|オーケストラ|오케스트라
+words.4|[el baile]|dance; dancing|la danse|der Tanz|舞蹈|ダンス・踊り|춤
+words.4|[el festival]|festival|le festival|das Festival|节，音乐节|フェスティバル|축제, 페스티벌
+words.4|[el estreno]|premiere, release|la première, la sortie|die Premiere, der Kinostart|首映，首演|初公開・封切り|개봉, 초연
+words.4|[la serie]|(TV) series|la série|die Serie|电视剧|ドラマ・シリーズ|드라마, 시리즈
+words.4|[el documental]|documentary|le documentaire|der Dokumentarfilm|纪录片|ドキュメンタリー|다큐멘터리
+words.4|[la taquilla]|box office, ticket office|le guichet, la billetterie|die Kasse (Kino, Theater)|售票处|チケット売り場|매표소
+words.4|[el ocio]|leisure, free time|les loisirs|die Freizeit|休闲|余暇・レジャー|여가
+words.4|[la afición]|hobby, interest|le passe-temps, la passion|das Hobby|爱好|趣味|취미
+words.4|[el aficionado]|fan; amateur|le fan ; l'amateur|der Fan; der Amateur|爱好者，迷|ファン・愛好家|팬, 애호가
+words.4|[el ajedrez]|chess|les échecs|das Schach|国际象棋|チェス|체스
+words.4|[el senderismo]|hiking|la randonnée|das Wandern|徒步|ハイキング|하이킹, 트레킹
+words.4|[el juego de mesa]|board game|le jeu de société|das Brettspiel|桌游|ボードゲーム|보드게임
+words.4|[la fotografía]|photography|la photographie|die Fotografie|摄影|写真（撮影）|사진(술)
+words.4|[pintar]|to paint|peindre|malen|画画；涂漆|（絵の具で）描く・塗る|그림을 그리다, 칠하다
+words.4|[dibujar]|to draw|dessiner|zeichnen|画（素描）|（線で）描く|(선으로) 그리다
+words.4|[actuar]|to act, to perform|jouer (un rôle), se produire|spielen, auftreten|表演|演じる・出演する|연기하다, 공연하다
+words.4|[ensayar]|to rehearse|répéter|proben|排练|リハーサルする|리허설하다
+words.4|[aplaudir]|to applaud, to clap|applaudir|applaudieren, klatschen|鼓掌|拍手する|박수 치다
+words.4|[tocar]|to play (an instrument); to touch|jouer (d'un instrument) ; toucher|spielen (ein Instrument); berühren|演奏；触摸|演奏する・さわる|연주하다, 만지다
+words.4|[disfrutar]|to enjoy|profiter, apprécier|genießen|享受|楽しむ|즐기다
+words.4|[apuntarse]|to sign up, to join|s'inscrire|sich anmelden, mitmachen|报名|申し込む・参加する|등록하다, 신청하다
+words.4|[emocionante]|exciting; moving|passionnant ; émouvant|spannend; bewegend|激动人心的；感人的|わくわくする・感動的な|흥미진진한, 감동적인
+words.4|[entretenido]|entertaining|divertissant|unterhaltsam|有意思的|おもしろい（退屈しない）|재미있는(지루하지 않은)
+words.5|[el síntoma]|symptom|le symptôme|das Symptom|症状|症状|증상
+words.5|[el tratamiento]|treatment|le traitement|die Behandlung|治疗|治療|치료
+words.5|[la vacuna]|vaccine, jab|le vaccin|die Impfung, der Impfstoff|疫苗|ワクチン|백신
+words.5|[la operación]|operation, surgery|l'opération|die Operation|手术|手術|수술
+words.5|[el análisis]|(medical) test; analysis|l'analyse|die Untersuchung; die Analyse|化验；分析|検査・分析|검사, 분석
+words.5|[el mareo]|dizziness; travel sickness|le vertige ; le mal des transports|der Schwindel; die Reiseübelkeit|头晕；晕车|めまい・乗り物酔い|어지럼증, 멀미
+words.5|[la lesión]|injury|la lésion, la blessure (sportive)|die Verletzung|（运动）损伤|けが・負傷|부상
+words.5|[la dieta]|diet|le régime, l'alimentation|die Ernährung; die Diät|饮食；节食|食生活・ダイエット|식단, 다이어트
+words.5|[el peso]|weight|le poids|das Gewicht|体重，重量|体重・重さ|무게, 체중
+words.5|[el sueño]|sleep; dream|le sommeil ; le rêve|der Schlaf; der Traum|睡眠；梦|眠り・夢|잠, 꿈
+words.5|[el hábito]|habit|l'habitude|die Gewohnheit|习惯|習慣|습관
+words.5|[el estrés]|stress|le stress|der Stress|压力|ストレス|스트레스
+words.5|[la ansiedad]|anxiety|l'anxiété|die Angst, die Angststörung|焦虑|不安|불안
+words.5|[la emoción]|emotion; excitement|l'émotion|das Gefühl; die Aufregung|情绪；激动|感情・感動|감정, 감격
+words.5|[el sentimiento]|feeling|le sentiment|das Gefühl|感情|気持ち|느낌, 마음
+words.5|[la vergüenza]|embarrassment; shame|la honte, la gêne|die Peinlichkeit; die Scham|难为情；羞耻|恥ずかしさ|창피함, 부끄러움
+words.5|[la culpa]|blame, fault; guilt|la faute ; la culpabilité|die Schuld|过错；内疚|責任・罪悪感|잘못, 죄책감
+words.5|[la ilusión]|excitement, hope; illusion|l'enthousiasme ; l'illusion|die Vorfreude, die Hoffnung; die Illusion|期待，憧憬；幻想|期待・夢・錯覚|기대, 설렘, 환상
+words.5|[la esperanza]|hope|l'espoir|die Hoffnung|希望|希望|희망
+words.5|[la envidia]|envy|l'envie, la jalousie|der Neid|嫉妒，羡慕|うらやましさ・ねたみ|부러움, 시기
+words.5|[la rabia]|anger, rage|la rage, la colère|die Wut|愤怒；恼火|怒り・悔しさ|분노, 화
+words.5|[agobiado]|overwhelmed, stressed out|débordé, oppressé|überfordert, gestresst|压力大的，喘不过气|追いつめられた・いっぱいいっぱいの|압박감에 시달리는
+words.5|[decepcionado]|disappointed|déçu|enttäuscht|失望的|がっかりした|실망한
+words.5|[emocionado]|excited; moved|ému ; tout excité|aufgeregt; gerührt|激动的；感动的|わくわくした・感動した|설레는, 감동한
+words.5|[asustado]|frightened, scared|effrayé|erschrocken, verängstigt|害怕的|おびえた・怖がった|겁먹은
+words.5|[agradecido]|grateful|reconnaissant|dankbar|感激的|感謝している|고마워하는
+words.5|[satisfecho]|satisfied|satisfait|zufrieden|满意的|満足した|만족한
+words.5|[deprimido]|depressed|déprimé|deprimiert|抑郁的；消沉的|落ち込んだ|우울한
+words.5|[inseguro]|insecure, unsure of yourself|pas sûr de soi|unsicher|没有自信的|自信のない|자신 없는
+words.5|[optimista]|optimistic|optimiste|optimistisch|乐观的|楽観的な|낙관적인
+words.5|[pesimista]|pessimistic|pessimiste|pessimistisch|悲观的|悲観的な|비관적인
+words.5|[la autoestima]|self-esteem|l'estime de soi|das Selbstwertgefühl|自尊心|自己肯定感|자존감
+words.5|[la meta]|goal, aim; finishing line|le but ; la ligne d'arrivée|das Ziel|目标；终点|目標・ゴール|목표, 결승점
+words.5|[el reto]|challenge|le défi|die Herausforderung|挑战|挑戦・課題|도전
+words.5|[el esfuerzo]|effort|l'effort|die Anstrengung|努力|努力|노력
+words.5|[el éxito]|success|le succès|der Erfolg|成功|成功|성공
+words.5|[el fracaso]|failure|l'échec|das Scheitern, der Misserfolg|失败|失敗|실패
+words.5|[el consejo]|piece of advice|le conseil|der Rat, der Ratschlag|建议|アドバイス・助言|조언
+words.5|[la fuerza de voluntad]|willpower|la volonté|die Willenskraft|意志力|意志の力|의지력
+words.5|[superar]|to overcome; to exceed|surmonter ; dépasser|überwinden; übertreffen|克服；超过|乗り越える・上回る|극복하다, 넘다
+words.5|[relajarse]|to relax|se détendre|sich entspannen|放松|リラックスする|긴장을 풀다, 쉬다
+words.5|[adelgazar]|to lose weight|maigrir|abnehmen|变瘦，减肥|やせる|살이 빠지다
+words.5|[engordar]|to put on weight|grossir|zunehmen|变胖|太る|살이 찌다
+words.5|[animar]|to cheer up; to encourage|remonter le moral ; encourager|aufmuntern; ermutigen|鼓励；使振作|元気づける・励ます|격려하다, 기운을 북돋다
+words.5|[madurar]|to mature, to grow up; to ripen|mûrir|reifen, erwachsen werden|成熟|成長する・熟す|성숙하다, 익다
+words.5|[crecer]|to grow|grandir, pousser|wachsen|成长；增长|成長する・増える|자라다, 성장하다
+words.5|[lograr]|to achieve, to manage to|réussir à, obtenir|erreichen, schaffen|实现，做到|達成する|이루다, 해내다
+words.5|[equivocarse]|to make a mistake, to be wrong|se tromper|sich irren, einen Fehler machen|弄错|間違える|실수하다, 틀리다
+words.5|[aguantar]|to put up with, to bear|supporter|aushalten, ertragen|忍受|がまんする・耐える|참다, 견디다
+words.5|[desahogarse]|to let off steam, to get it off your chest|vider son sac|Dampf ablassen, sich etwas von der Seele reden|发泄，倾诉|気持ちを吐き出す|속마음을 털어놓다
+words.6|[sin embargo]|however|cependant|jedoch, trotzdem|然而|しかし|그러나
+words.6|[aunque]|although, even though; even if|bien que, même si|obwohl; auch wenn|虽然；即使|〜けれども・たとえ〜でも|비록 ~지만
+words.6|[por eso]|that's why, so|c'est pour ça que|deshalb|所以|だから|그래서
+words.6|[además]|besides, what's more; as well|en plus, de plus|außerdem|而且，此外|さらに・そのうえ|게다가
+words.6|[en cambio]|on the other hand, whereas|en revanche|dagegen, hingegen|相反，而|それに対して|반면에
+words.6|[por lo tanto]|therefore|par conséquent, donc|daher, folglich|因此|したがって|따라서
+words.6|[es decir]|that is, I mean|c'est-à-dire|das heißt|也就是说|つまり|즉
+words.6|[a pesar de]|despite, in spite of|malgré|trotz|尽管|〜にもかかわらず|~에도 불구하고
+words.6|[sino]|but (rather)|mais (plutôt)|sondern|而是|〜ではなく…|~가 아니라
+words.6|[mientras que]|whereas, while|alors que|während (Gegensatz)|而，然而|〜一方で|~하는 반면
+words.6|[por un lado]|on the one hand|d'un côté, d'une part|einerseits|一方面|一方では|한편으로는
+words.6|[por otro lado]|on the other hand; besides|d'un autre côté, d'autre part|andererseits; außerdem|另一方面|他方では|다른 한편으로는
+words.6|[de hecho]|in fact, actually|en fait, d'ailleurs|tatsächlich, in der Tat|事实上|実際・実は|사실은
+words.6|[en resumen]|in short, to sum up|en résumé|kurz gesagt, zusammengefasst|总之|要するに|요약하면
+words.6|[darse cuenta]|to realise (US realize), to notice|se rendre compte|merken, bemerken|意识到，发现|気づく|깨닫다, 알아차리다
+words.6|[tener en cuenta]|to bear in mind|tenir compte de|berücksichtigen|考虑到|考慮に入れる|고려하다
+words.6|[echar una mano]|to lend a hand|donner un coup de main|mit anpacken, helfen|帮一把|手を貸す|도와주다
+words.6|[estar a punto de]|to be about to|être sur le point de|gerade dabei sein, im Begriff sein|正要，眼看就要|今にも〜するところだ|막 ~하려던 참이다
+words.6|[merecer la pena]|to be worth it|valoir la peine|sich lohnen|值得|〜する価値がある|~할 만하다
+words.6|[dar igual]|not to matter, to be all the same|être égal|egal sein|无所谓|どうでもいい|상관없다
+words.6|[hacer falta]|to be needed|falloir, être nécessaire|nötig sein|需要|必要だ|필요하다
+words.6|[ponerse de acuerdo]|to agree, to reach an agreement|se mettre d'accord|sich einigen|达成一致|意見がまとまる|합의하다
+words.6|[tener ganas de]|to feel like, to look forward to|avoir envie de|Lust haben auf; sich freuen auf|想要|〜したい気分だ|~하고 싶다
+words.6|[a lo mejor]|maybe, perhaps|peut-être|vielleicht|也许|もしかすると|아마
+words.6|[menos mal]|thank goodness, just as well|heureusement|zum Glück, gut, dass|幸好|よかった・助かった|다행이다
+words.6|[en serio]|seriously; really?|sérieusement ; sérieux ?|im Ernst; echt?|认真地；真的吗|本気で・本当に？|진지하게, 정말?
+words.6|[de repente]|suddenly|tout à coup|plötzlich|突然|突然|갑자기
+words.6|[al final]|in the end|à la fin, finalement|am Ende|最后|結局・最後に|결국
+words.6|[cada vez más]|more and more|de plus en plus|immer mehr|越来越|ますます|점점 더
+words.6|[por fin]|at last, finally|enfin|endlich|终于|やっと|드디어
+words.6|[quejarse]|to complain|se plaindre|sich beschweren|抱怨|文句を言う|불평하다
+words.6|[reclamar]|to claim, to demand; to complain formally|réclamer|fordern; reklamieren|要求；投诉|請求する・苦情を申し立てる|요구하다, 항의하다
+words.6|[sugerir]|to suggest|suggérer|vorschlagen, anregen|建议|勧める・提案する|제안하다
+words.6|[proponer]|to propose|proposer|vorschlagen|提议|持ちかける・提案する|제의하다
+words.6|[aconsejar]|to advise|conseiller|raten|劝告|助言する|충고하다
+words.6|[convencer]|to convince, to persuade|convaincre|überzeugen|说服|説得する|설득하다
+words.6|[evitar]|to avoid|éviter|vermeiden|避免|避ける|피하다
+words.6|[ocurrir]|to happen, to occur|arriver, se produire|geschehen, passieren|发生|起こる|일어나다, 발생하다
+words.6|[seguir]|to continue, to go on; to follow|continuer ; suivre|weitermachen; folgen|继续；跟随|続ける・ついていく|계속하다, 따라가다
+words.6|[comprobar]|to check|vérifier|überprüfen|检查，核实|確かめる|확인하다
+words.6|[resolver]|to solve, to resolve|résoudre|lösen|解决|解決する|해결하다
+words.6|[avisar]|to let someone know; to warn|prévenir|Bescheid sagen; warnen|通知；提醒|知らせる・警告する|알리다, 경고하다
+words.6|[depender de]|to depend on|dépendre de|abhängen von|取决于|〜次第だ・〜に頼る|~에 달려 있다
+words.6|[aprovechar]|to make the most of|profiter de|nutzen, ausnutzen|利用，趁着|活用する・生かす|활용하다
+words.6|[arrepentirse]|to regret|regretter|bereuen|后悔|後悔する|후회하다
+words.6|[atreverse]|to dare|oser|sich trauen|敢|思い切って〜する|감히 ~하다
+words.6|[enterarse]|to find out, to hear about|apprendre, être au courant|erfahren, mitbekommen|得知|（話を聞いて）知る|알게 되다
+words.6|[cumplir]|to keep (a promise); to turn (an age)|tenir (une promesse) ; avoir (un âge)|halten (ein Versprechen); werden (ein Alter)|履行；满（岁）|（約束を）果たす・〜歳になる|(약속을) 지키다, (나이가) 되다
+words.6|[tratar de]|to try to|essayer de|versuchen|试图|〜しようとする|~하려고 하다
+words.6|[acostumbrarse]|to get used to|s'habituer|sich gewöhnen|习惯于|慣れる|익숙해지다
+@title grammar.2|The pluperfect, if-clauses, reported speech and linking|Le plus-que-parfait, l'hypothèse, le discours rapporté et les liens|Plusquamperfekt, Bedingungssätze, indirekte Rede und Verknüpfungen|过去完成时、条件句、间接引语和连接|過去完了・仮定・間接話法・つなぎの言葉|과거 완료, 가정, 간접 화법, 연결
+@title talk.2|Travel problems, stories, feelings and suggestions|Imprévus de voyage, anecdotes, sentiments et suggestions|Reiseprobleme, Geschichten, Gefühle und Vorschläge|旅途问题、讲故事、表达感受和提建议|旅のトラブル・体験談・気持ち・提案|여행 중 문제, 일화, 감정, 제안
+@goal grammar.2|Si tuviera más tiempo, aprendería a tocar la guitarra.|To tell a fuller story and argue a point you need more tools: the pluperfect for what had already happened, the future for guesses, si + imperfecto de subjuntivo for situations that are not real, reported speech, relative clauses, se, por and para, and linking words. “{ex}”|Pour raconter plus en détail et défendre une idée, il faut plus d'outils : le plus-que-parfait pour ce qui s'était déjà passé, le futur pour les suppositions, si + imparfait du subjonctif pour l'irréel, le discours rapporté, les relatives, se, por et para, et les connecteurs. « {ex} »|Um eine Geschichte ausführlicher zu erzählen und etwas zu begründen, brauchst du mehr Werkzeuge: das Plusquamperfekt für das, was schon passiert war, das Futur für Vermutungen, si + Subjuntivo Imperfekt für Situationen, die nicht wirklich sind, die indirekte Rede, Relativsätze, se, por und para und Bindewörter. „{ex}“|要把故事讲得更完整、把观点说清楚，需要更多工具：过去完成时说已经发生过的事，将来时表示猜测，si + 虚拟式过去未完成时说不真实的情况，还有间接引语、关系从句、se、por 和 para 以及连接词。“{ex}”|もっとくわしく語り、意見を筋道立てて言うには、道具が増えます。それより前に起きていたことの過去完了、推測の未来形、現実でないことを言う si + 接続法過去、間接話法、関係節、se、por と para、そしてつなぎの言葉。「{ex}」|이야기를 더 풍부하게 하고 의견을 논리적으로 말하려면 도구가 더 필요해요. 이미 일어났던 일의 과거 완료, 추측의 미래형, 사실이 아닌 상황의 si + 접속법 과거, 간접 화법, 관계절, se, por와 para, 그리고 연결어. “{ex}”|Understand stories, guesses, hypotheses, reported words and linked arguments, and choose and type the right verb form, relative word, por or para, ser or estar, and connector.|Comprendre des récits, des suppositions, des hypothèses, des paroles rapportées et des arguments enchaînés, et choisir et écrire la bonne forme du verbe, le bon relatif, por ou para, ser ou estar, et le bon connecteur.|Geschichten, Vermutungen, Annahmen, wiedergegebene Worte und verknüpfte Argumente verstehen und die richtige Verbform, das richtige Relativwort, por oder para, ser oder estar und das richtige Bindewort auswählen und eintippen.|看懂叙述、猜测、假设、转述的话和有逻辑的论述，并选出、拼写正确的动词形式、关系词、por 还是 para、ser 还是 estar，以及连接词。|出来事の語り、推測、仮定、伝えられた言葉、つながった議論を理解し、正しい動詞の形、関係詞、por か para か、ser か estar か、つなぎの言葉を選んで入力できます。|이야기, 추측, 가정, 전달된 말, 연결된 논리를 이해하고, 알맞은 동사 형태, 관계사, por인지 para인지, ser인지 estar인지, 연결어를 골라 입력할 수 있어요.
+@goal talk.2|¿Qué te parece si vamos a Galicia?|Plans change and stories need telling: these lines get a trip back on track, keep a listener hooked, share good and bad news with feeling, and make a suggestion without sounding bossy. “{ex}”|Les projets changent et les histoires se racontent : ces phrases remettent un voyage sur les rails, tiennent l'auditeur en haleine, partagent bonnes et mauvaises nouvelles avec émotion, et font une suggestion sans paraître autoritaire. « {ex} »|Pläne ändern sich, und Geschichten wollen erzählt werden: Diese Sätze bringen eine Reise wieder in die Spur, halten Zuhörer bei der Stange, teilen gute und schlechte Nachrichten mit Gefühl und machen einen Vorschlag, ohne herrisch zu klingen. „{ex}“|计划会变，故事要讲：这些话能让旅行回到正轨，让听的人听得入迷，带着感情分享好消息和坏消息，还能提建议又不显得强势。“{ex}”|予定は変わるもの、話は語るもの。これらの言葉で、旅をもとの流れに戻し、聞き手を引きつけ、いい知らせも悪い知らせも気持ちを込めて伝え、押しつけがましくなく提案できます。「{ex}」|계획은 바뀌고 이야기는 전해야 하죠. 이 말들로 여행을 다시 제자리로 돌리고, 듣는 사람을 빠져들게 하고, 좋은 소식과 나쁜 소식을 마음을 담아 나누고, 강요하는 느낌 없이 제안할 수 있어요. “{ex}”|Understand common lines when people plan a trip and sort out travel problems, tell anecdotes, express feelings and wishes, and make suggestions, and choose a fitting reply.|Comprendre des phrases courantes quand on prépare un voyage et règle un imprévu, raconte une anecdote, exprime ses sentiments et ses souhaits, ou fait une suggestion, et choisir une réponse adaptée.|Häufige Sätze verstehen, wenn Leute eine Reise planen und Reiseprobleme lösen, Anekdoten erzählen, Gefühle und Wünsche ausdrücken und Vorschläge machen, und eine passende Antwort auswählen.|在计划旅行和解决旅途问题、讲趣事、表达感受和愿望、提建议时，能听懂常用的话并选出合适的回答。|旅行の計画と旅先のトラブル、体験談、気持ちや願い、提案のときによく使う言葉を理解し、ふさわしい返事を選べます。|여행 계획과 여행 중 문제 해결, 일화, 감정과 바람, 제안할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|Cuando llegué, la película ya [había empezado].|When I arrived, the film had already started.|Quand je suis arrivé, le film avait déjà commencé.|Als ich ankam, hatte der Film schon angefangen.|我到的时候，电影已经开始了。|私が着いたとき、映画はもう始まっていました。|내가 도착했을 때 영화는 이미 시작한 뒤였어요.
+grammar.2|Nunca [había visto] el mar antes.|I had never seen the sea before.|Je n'avais jamais vu la mer avant.|Ich hatte das Meer noch nie gesehen.|我以前从来没见过大海。|それまで海を見たことがありませんでした。|그전에는 바다를 본 적이 없었어요.
+grammar.2|No pude entrar porque [había perdido] las llaves.|I couldn't get in because I had lost my keys.|Je n'ai pas pu entrer parce que j'avais perdu mes clés.|Ich konnte nicht rein, weil ich meine Schlüssel verloren hatte.|我进不去，因为我把钥匙弄丢了。|鍵をなくしていたので、中に入れませんでした。|열쇠를 잃어버린 상태라 들어갈 수 없었어요.
+grammar.2|¿[Habías estado] antes en Sevilla?|Had you been to Seville before?|Tu étais déjà allé à Séville avant ?|Warst du vorher schon mal in Sevilla gewesen?|你那之前去过塞维利亚吗？|それより前にセビリアに行ったことはあった？|그 전에 세비야에 가 본 적 있었어?
+grammar.2|A las ocho ya [habíamos terminado] de cenar.|By eight we had already finished dinner.|À huit heures, nous avions déjà fini de dîner.|Um acht hatten wir schon zu Abend gegessen.|八点的时候我们已经吃完晚饭了。|8時にはもう夕食を食べ終わっていました。|8시에는 벌써 저녁을 다 먹은 뒤였어요.
+grammar.2|No contesta; [estará] en una reunión.|She isn't answering; she must be in a meeting.|Elle ne répond pas ; elle doit être en réunion.|Sie geht nicht ran; sie wird wohl in einer Besprechung sein.|她不接电话，可能在开会。|出ないね。会議中なんだろう。|전화를 안 받네. 회의 중인가 봐.
+grammar.2|No sé qué hora es; [serán] las diez.|I don't know what time it is; it's probably about ten.|Je ne sais pas quelle heure il est ; il doit être dix heures.|Ich weiß nicht, wie spät es ist; es wird so zehn sein.|我不知道几点了，大概十点吧。|何時かわからないけど、10時ごろだろう。|몇 시인지 모르겠는데, 10시쯤 됐을 거야.
+grammar.2|Ayer no vino a clase; [estaría] enfermo.|He didn't come to class yesterday; he must have been ill.|Il n'est pas venu en cours hier ; il devait être malade.|Gestern kam er nicht zum Unterricht; er war wohl krank.|他昨天没来上课，可能是病了。|昨日は授業に来なかった。具合が悪かったんだろう。|어제 수업에 안 왔어. 아팠나 봐.
+grammar.2|Cuando se casaron, [tendrían] unos veinte años.|When they got married, they must have been about twenty.|Quand ils se sont mariés, ils devaient avoir une vingtaine d'années.|Als sie heirateten, waren sie wohl etwa zwanzig.|他们结婚的时候大概二十岁左右。|結婚したとき、二人は20歳くらいだったのでしょう。|결혼했을 때 두 사람은 스무 살쯤이었을 거예요.
+grammar.2|Si [tuviera] más tiempo, aprendería a tocar la guitarra.|If I had more time, I'd learn to play the guitar.|Si j'avais plus de temps, j'apprendrais à jouer de la guitare.|Wenn ich mehr Zeit hätte, würde ich Gitarre spielen lernen.|如果我有更多时间，我会学弹吉他。|もっと時間があれば、ギターを習うのに。|시간이 더 있으면 기타를 배울 텐데.
+grammar.2|Si yo [fuera] tú, aceptaría el trabajo.|If I were you, I'd take the job.|Si j'étais toi, j'accepterais le poste.|Wenn ich du wäre, würde ich die Stelle annehmen.|如果我是你，我就接受这份工作。|私があなたなら、その仕事を引き受けるよ。|내가 너라면 그 일을 받아들이겠어.
+grammar.2|Si me tocara la lotería, [viajaría] por todo el mundo.|If I won the lottery, I'd travel all over the world.|Si je gagnais au loto, je voyagerais dans le monde entier.|Wenn ich im Lotto gewinnen würde, würde ich um die ganze Welt reisen.|如果我中了彩票，我会去环游世界。|宝くじが当たったら、世界中を旅行するのに。|복권에 당첨되면 전 세계를 여행할 텐데.
+grammar.2|¿Qué [harías] si perdieras el trabajo?|What would you do if you lost your job?|Que ferais-tu si tu perdais ton travail ?|Was würdest du machen, wenn du deine Arbeit verlieren würdest?|如果你丢了工作，你会怎么办？|もし仕事を失ったら、どうする？|일자리를 잃는다면 어떻게 할 거야?
+grammar.2|Si [viviéramos] en el campo, tendríamos un perro.|If we lived in the country, we'd have a dog.|Si nous vivions à la campagne, nous aurions un chien.|Wenn wir auf dem Land wohnen würden, hätten wir einen Hund.|如果我们住在乡下，就会养一只狗。|田舎に住んでいたら、犬を飼うのに。|우리가 시골에 살면 개를 키울 텐데.
+grammar.2|Marta dijo que [estaba] cansada.|Marta said she was tired.|Marta a dit qu'elle était fatiguée.|Marta sagte, sie sei müde.|玛尔塔说她累了。|マルタは疲れていると言いました。|마르타는 피곤하다고 했어요.
+grammar.2|Me dijo que [vendría] a las ocho.|He told me he would come at eight.|Il m'a dit qu'il viendrait à huit heures.|Er sagte mir, er würde um acht kommen.|他跟我说他八点来。|彼は8時に来ると言っていました。|그는 8시에 오겠다고 했어요.
+grammar.2|El jefe dice que mañana [hay] reunión.|The boss says there's a meeting tomorrow.|Le chef dit qu'il y a une réunion demain.|Der Chef sagt, dass morgen eine Besprechung ist.|老板说明天要开会。|上司が明日会議があると言っています。|팀장님이 내일 회의가 있대요.
+grammar.2|Me preguntó [si] quería un café.|She asked me if I wanted a coffee.|Elle m'a demandé si je voulais un café.|Sie fragte mich, ob ich einen Kaffee wolle.|她问我要不要喝咖啡。|彼女はコーヒーが要るかと私に聞きました。|그녀가 커피 마실 거냐고 물었어요.
+grammar.2|Nos contaron que [habían comprado] una casa.|They told us they had bought a house.|Ils nous ont raconté qu'ils avaient acheté une maison.|Sie erzählten uns, dass sie ein Haus gekauft hätten.|他们告诉我们他们买了房子。|彼らは家を買ったと話してくれました。|그들은 집을 샀다고 우리에게 말해 줬어요.
+grammar.2|La chica [que] trabaja conmigo es de Chile.|The girl who works with me is from Chile.|La fille qui travaille avec moi est chilienne.|Das Mädchen, das mit mir arbeitet, kommt aus Chile.|和我一起工作的那个女孩是智利人。|私といっしょに働いている女の子はチリ出身です。|저랑 같이 일하는 여자는 칠레 사람이에요.
+grammar.2|Es el pueblo [donde] nació mi abuela.|It's the village where my grandmother was born.|C'est le village où ma grand-mère est née.|Das ist das Dorf, in dem meine Großmutter geboren wurde.|这是我奶奶出生的村子。|ここは祖母が生まれた村です。|여기가 우리 할머니가 태어나신 마을이에요.
+grammar.2|[Lo que] más me gusta es viajar.|What I like most is travelling.|Ce que j'aime le plus, c'est voyager.|Was ich am liebsten mache, ist reisen.|我最喜欢的是旅行。|いちばん好きなのは旅行です。|제가 제일 좋아하는 건 여행이에요.
+grammar.2|El amigo [con quien] vivo es muy ordenado.|The friend I live with is very tidy.|L'ami avec qui je vis est très ordonné.|Der Freund, mit dem ich wohne, ist sehr ordentlich.|和我住在一起的朋友很爱整洁。|いっしょに住んでいる友だちはとてもきれい好きです。|같이 사는 친구는 정리를 아주 잘해요.
+grammar.2|Esta es la empresa [en la que] trabajo.|This is the company I work for.|Voici l'entreprise dans laquelle je travaille.|Das ist die Firma, in der ich arbeite.|这就是我工作的公司。|これが私の働いている会社です。|여기가 제가 일하는 회사예요.
+grammar.2|En España [se cena] muy tarde.|In Spain people have dinner very late.|En Espagne, on dîne très tard.|In Spanien isst man sehr spät zu Abend.|在西班牙，人们晚饭吃得很晚。|スペインでは夕食がとても遅いです。|스페인에서는 저녁을 아주 늦게 먹어요.
+grammar.2|[Se habla] español en más de veinte países.|Spanish is spoken in more than twenty countries.|On parle espagnol dans plus de vingt pays.|Spanisch wird in mehr als zwanzig Ländern gesprochen.|二十多个国家说西班牙语。|スペイン語は20か国以上で話されています。|스페인어는 20개가 넘는 나라에서 쓰여요.
+grammar.2|[Se alquilan] habitaciones cerca de la universidad.|Rooms to let near the university.|Chambres à louer près de l'université.|Zimmer in Uninähe zu vermieten.|大学附近有房间出租。|大学の近くに貸し部屋あり。|대학교 근처 방 세놓습니다.
+grammar.2|Aquí no [se puede] fumar.|You can't smoke here.|Ici, on ne peut pas fumer.|Hier darf man nicht rauchen.|这里不能吸烟。|ここではたばこは吸えません。|여기서는 담배를 피울 수 없어요.
+grammar.2|Te cambio mi libro [por] el tuyo.|I'll swap my book for yours.|Je t'échange mon livre contre le tien.|Ich tausche mein Buch gegen deins.|我用我的书换你的书。|私の本と君の本を交換しよう。|내 책이랑 네 책이랑 바꾸자.
+grammar.2|Este informe es [para] el lunes.|This report is due on Monday.|Ce rapport est pour lundi.|Dieser Bericht muss bis Montag fertig sein.|这份报告周一要交。|この報告書は月曜日までです。|이 보고서는 월요일까지예요.
+grammar.2|Lo hice [por] ti.|I did it for you.|Je l'ai fait pour toi.|Ich habe es für dich getan.|我是为了你才这么做的。|君のためにやったんだ。|너를 위해서 한 거야.
+grammar.2|[Para] mí, es la mejor película del año.|For me, it's the best film of the year.|Pour moi, c'est le meilleur film de l'année.|Für mich ist es der beste Film des Jahres.|在我看来，这是今年最好的电影。|私にとっては、今年いちばんの映画です。|내 생각에는 올해 최고의 영화야.
+grammar.2|Mi sobrina [es muy lista].|My niece is very clever.|Ma nièce est très intelligente.|Meine Nichte ist sehr klug.|我侄女很聪明。|私の姪はとても頭がいいです。|제 조카는 아주 똑똑해요.
+grammar.2|¿[Estás lista]? Nos vamos ya.|Are you ready? We're leaving now.|Tu es prête ? On y va.|Bist du fertig? Wir gehen jetzt.|你准备好了吗？我们要走了。|準備できた？もう出るよ。|준비됐어? 이제 나가자.
+grammar.2|Este plátano todavía [está verde].|This banana isn't ripe yet.|Cette banane n'est pas encore mûre.|Diese Banane ist noch nicht reif.|这根香蕉还没熟。|このバナナはまだ熟していません。|이 바나나는 아직 덜 익었어요.
+grammar.2|Su familia [es muy rica].|Her family is very rich.|Sa famille est très riche.|Ihre Familie ist sehr reich.|她家很有钱。|彼女の家はとても裕福です。|그녀의 집안은 아주 부자예요.
+grammar.2|Hacía frío; [sin embargo], salimos a pasear.|It was cold; however, we went out for a walk.|Il faisait froid ; cependant, nous sommes sortis nous promener.|Es war kalt; trotzdem sind wir spazieren gegangen.|天很冷，不过我们还是出去散步了。|寒かった。しかし、私たちは散歩に出かけた。|추웠어요. 그런데도 우리는 산책하러 나갔어요.
+grammar.2|[Aunque] estaba cansado, terminé el informe.|Although I was tired, I finished the report.|Même si j'étais fatigué, j'ai fini le rapport.|Obwohl ich müde war, habe ich den Bericht fertig gemacht.|虽然很累，我还是写完了报告。|疲れていたけれど、報告書を仕上げました。|피곤했지만 보고서를 끝냈어요.
+grammar.2|Perdí el autobús; [por eso] llegué tarde.|I missed the bus; that's why I was late.|J'ai raté le bus ; c'est pour ça que je suis arrivé en retard.|Ich habe den Bus verpasst; deshalb bin ich zu spät gekommen.|我没赶上公交车，所以迟到了。|バスに乗り遅れました。だから遅刻したんです。|버스를 놓쳤어요. 그래서 늦었어요.
+grammar.2|El piso es bonito y, [además], es barato.|The flat is nice and, what's more, it's cheap.|L'appartement est joli et, en plus, il n'est pas cher.|Die Wohnung ist schön und außerdem günstig.|这套公寓很漂亮，而且很便宜。|その部屋はきれいで、しかも安いです。|그 아파트는 예쁘고, 게다가 싸요.
+talk.2|¿Adónde podríamos ir en Semana Santa?|Where could we go at Easter?|Où est-ce qu'on pourrait aller à Pâques ?|Wohin könnten wir an Ostern fahren?|复活节假期我们可以去哪儿？|聖週間の休みはどこに行こうか。|부활절 연휴에 어디 갈까?|[¿Qué te parece si] vamos a Galicia?|How about going to Galicia?|Et si on allait en Galice ?|Was hältst du davon, nach Galicien zu fahren?|去加利西亚怎么样？|ガリシアに行くのはどう？|갈리시아에 가는 건 어때?
+talk.2|¿Vamos en tren o en coche?|Shall we go by train or by car?|On y va en train ou en voiture ?|Fahren wir mit dem Zug oder mit dem Auto?|我们坐火车去还是开车去？|電車で行く？それとも車？|기차로 갈까, 차로 갈까?|[Sería mejor] ir en tren; es más cómodo.|It'd be better to go by train; it's more comfortable.|Ce serait mieux d'y aller en train ; c'est plus confortable.|Mit dem Zug wäre besser; das ist bequemer.|坐火车会更好，更舒服。|電車のほうがいいと思う。楽だから。|기차로 가는 게 낫겠어. 더 편하니까.
+talk.2|¿Dónde nos alojamos?|Where shall we stay?|On loge où ?|Wo übernachten wir?|我们住哪儿？|どこに泊まる？|어디서 묵을까?|[He encontrado] un apartamento muy bien de precio.|I've found a really well-priced apartment.|J'ai trouvé un appartement à très bon prix.|Ich habe eine sehr günstige Ferienwohnung gefunden.|我找到了一套价格很划算的公寓。|すごく手頃な値段のアパートを見つけたよ。|가격이 아주 괜찮은 아파트를 찾았어.
+talk.2|¿Qué tenemos que llevar?|What do we need to take?|Qu'est-ce qu'il faut emporter ?|Was müssen wir mitnehmen?|我们需要带什么？|何を持っていけばいい？|뭘 가져가야 해?|[No te olvides del] paraguas; allí llueve mucho.|Don't forget the umbrella; it rains a lot there.|N'oublie pas le parapluie ; il pleut beaucoup là-bas.|Vergiss den Regenschirm nicht; dort regnet es viel.|别忘了带伞，那儿经常下雨。|傘を忘れないで。あそこは雨が多いから。|우산 잊지 마. 거기는 비가 많이 와.
+talk.2|Han cancelado nuestro vuelo.|They've cancelled our flight.|Ils ont annulé notre vol.|Unser Flug wurde gestrichen.|我们的航班被取消了。|私たちの便が欠航になった。|우리 비행기가 취소됐어.|[Vamos a preguntar] en el mostrador de la compañía.|Let's ask at the airline's desk.|Allons demander au comptoir de la compagnie.|Fragen wir am Schalter der Fluggesellschaft nach.|我们去航空公司柜台问问吧。|航空会社のカウンターで聞いてみよう。|항공사 카운터에 가서 물어보자.
+talk.2|Mi maleta no ha llegado.|My suitcase hasn't arrived.|Ma valise n'est pas arrivée.|Mein Koffer ist nicht angekommen.|我的行李箱没到。|スーツケースが出てこないんです。|제 여행 가방이 안 나왔어요.|Tiene que [rellenar este formulario].|You need to fill in this form.|Vous devez remplir ce formulaire.|Sie müssen dieses Formular ausfüllen.|您需要填一下这张表。|こちらの用紙にご記入ください。|이 서류를 작성하셔야 해요.
+talk.2|Hemos perdido el último tren.|We've missed the last train.|On a raté le dernier train.|Wir haben den letzten Zug verpasst.|我们错过了末班火车。|終電に乗り遅れちゃった。|막차를 놓쳤어.|[No pasa nada], cogemos un taxi.|Never mind, we'll get a taxi.|C'est pas grave, on prend un taxi.|Macht nichts, wir nehmen ein Taxi.|没事，我们打车。|大丈夫、タクシーに乗ろう。|괜찮아, 택시 타자.
+talk.2|El hotel no encuentra nuestra reserva.|The hotel can't find our booking.|L'hôtel ne trouve pas notre réservation.|Das Hotel findet unsere Buchung nicht.|酒店找不到我们的预订。|ホテルが私たちの予約を見つけられないって。|호텔에서 우리 예약을 못 찾겠대.|[Aquí tengo] el correo de confirmación.|I've got the confirmation email here.|J'ai l'e-mail de confirmation ici.|Ich habe hier die Bestätigungsmail.|我这儿有确认邮件。|確認メールならここにあるよ。|확인 메일 여기 있어.
+talk.2|¿Sabes lo que me pasó ayer?|Do you know what happened to me yesterday?|Tu sais ce qui m'est arrivé hier ?|Weißt du, was mir gestern passiert ist?|你知道我昨天遇到什么事了吗？|昨日、何があったと思う？|어제 나한테 무슨 일이 있었는지 알아?|No, [cuéntame].|No, tell me.|Non, raconte-moi.|Nein, erzähl.|不知道，快说说。|ううん、聞かせて。|아니, 얘기해 봐.
+talk.2|Me quedé encerrado en el ascensor del trabajo.|I got stuck in the lift at work.|Je suis resté coincé dans l'ascenseur au travail.|Ich bin bei der Arbeit im Aufzug stecken geblieben.|我被困在公司的电梯里了。|会社のエレベーターに閉じ込められちゃったんだ。|회사 엘리베이터에 갇혔었어.|[¡No me digas!] ¿Y qué hiciste?|No way! And what did you do?|C'est pas vrai ! Et qu'est-ce que tu as fait ?|Echt jetzt? Und was hast du gemacht?|真的假的！那你怎么办的？|うそでしょ！それでどうしたの？|설마! 그래서 어떻게 했어?
+talk.2|¿Y cómo terminó la historia?|And how did it end?|Et comment ça s'est terminé ?|Und wie ging die Geschichte aus?|那最后怎么样了？|で、どうなったの？|그래서 어떻게 끝났어?|[Al cabo de una hora] vino un técnico.|After an hour a technician came.|Au bout d'une heure, un technicien est venu.|Nach einer Stunde kam ein Techniker.|一个小时以后来了个维修工。|1時間たって、修理の人が来たよ。|한 시간 뒤에 기사가 왔어.
+talk.2|¿Qué tal el viaje a Roma?|How was the trip to Rome?|C'était comment, le voyage à Rome ?|Wie war die Reise nach Rom?|去罗马旅行怎么样？|ローマ旅行はどうだった？|로마 여행 어땠어?|Un desastre: [resulta que] nos equivocamos de tren.|A disaster: it turns out we took the wrong train.|Une catastrophe : en fait, on s'est trompés de train.|Eine Katastrophe: Wir sind doch tatsächlich in den falschen Zug gestiegen.|一团糟：结果我们坐错了火车。|散々だったよ。なんと電車を間違えちゃって。|엉망이었어. 글쎄 기차를 잘못 탔지 뭐야.
+talk.2|¿Cómo conociste a Laura?|How did you meet Laura?|Comment tu as rencontré Laura ?|Wie hast du Laura kennengelernt?|你是怎么认识劳拉的？|ラウラとはどうやって知り合ったの？|라우라는 어떻게 알게 됐어?|[Fue por casualidad], en una librería.|It was by chance, in a bookshop.|C'était par hasard, dans une librairie.|Das war Zufall, in einer Buchhandlung.|纯属偶然，在一家书店。|偶然だったんだ。本屋さんで。|우연이었어, 서점에서.
+talk.2|¿Pasaste miedo?|Were you scared?|Tu as eu peur ?|Hattest du Angst?|你害怕了吗？|怖かった？|무서웠어?|[Al principio sí], pero luego me reí mucho.|At first, yes, but then I laughed a lot.|Au début, oui, mais après j'ai beaucoup ri.|Am Anfang schon, aber dann habe ich viel gelacht.|一开始是，但后来我笑得不行。|最初はね。でもそのあと大笑いしたよ。|처음엔 그랬는데, 나중엔 엄청 웃었어.
+talk.2|¡Qué historia tan increíble!|What an incredible story!|Quelle histoire incroyable !|Was für eine unglaubliche Geschichte!|真是难以置信的故事！|信じられない話だね！|정말 믿기 힘든 이야기다!|[Te lo juro], pasó tal cual.|I swear, it happened just like that.|Je te jure, ça s'est passé exactement comme ça.|Ich schwöre es dir, es ist genau so passiert.|我发誓，事情就是这样的。|本当だって。そのとおりに起きたんだから。|진짜야, 정말 그대로 있었던 일이야.
+talk.2|¿Qué tal con el nuevo trabajo?|How's it going with the new job?|Ça se passe comment, le nouveau travail ?|Wie läuft's mit der neuen Stelle?|新工作怎么样？|新しい仕事はどう？|새 직장은 어때?|[Estoy muy ilusionada], la verdad.|I'm really excited about it, to be honest.|Je suis très enthousiaste, vraiment.|Ehrlich gesagt freue ich mich riesig darauf.|说实话，我特别期待。|正直、すごくわくわくしてる。|솔직히 정말 설레.
+talk.2|¿Qué te pasa? Te veo cansado.|What's up? You look tired.|Qu'est-ce qui t'arrive ? Tu as l'air fatigué.|Was ist los? Du siehst müde aus.|你怎么了？看起来很累。|どうしたの？疲れてるみたい。|무슨 일 있어? 피곤해 보여.|[Estoy un poco agobiado] con los exámenes.|I'm a bit overwhelmed with exams.|Je suis un peu débordé avec les examens.|Ich bin mit den Prüfungen ein bisschen überfordert.|考试让我有点儿喘不过气。|試験でちょっといっぱいいっぱいなんだ。|시험 때문에 좀 벅차.
+talk.2|Mañana tengo la entrevista.|I've got the interview tomorrow.|Demain, j'ai l'entretien.|Morgen habe ich das Vorstellungsgespräch.|我明天面试。|明日、面接なんだ。|내일 면접이야.|[¡Que tengas suerte!]|Good luck!|Bonne chance !|Viel Glück!|祝你好运！|うまくいくといいね！|행운을 빌어!
+talk.2|Me voy a vivir a Chile.|I'm going to live in Chile.|Je pars vivre au Chili.|Ich ziehe nach Chile.|我要搬去智利住了。|チリに住むことになったんだ。|칠레로 이사 가.|[Me da pena que te vayas], pero me alegro por ti.|I'm sad you're leaving, but I'm happy for you.|Ça me fait de la peine que tu partes, mais je suis content pour toi.|Schade, dass du gehst, aber ich freue mich für dich.|你要走了我很难过，不过我为你高兴。|行っちゃうのはさびしいけど、よかったね。|네가 떠나서 섭섭하지만 잘됐다.
+talk.2|¿Qué es lo que más deseas ahora mismo?|What do you want most right now?|Qu'est-ce que tu souhaites le plus en ce moment ?|Was wünschst du dir gerade am meisten?|你现在最想要的是什么？|今いちばん望んでいることは何？|지금 가장 바라는 게 뭐야?|[Lo que más quiero es] tener más tiempo libre.|What I want most is to have more free time.|Ce que je veux le plus, c'est avoir plus de temps libre.|Am meisten wünsche ich mir mehr Freizeit.|我最想要的是有更多空闲时间。|いちばん欲しいのは、自由な時間を増やすことだよ。|제일 원하는 건 자유 시간이 더 많아지는 거야.
+talk.2|Mi abuela está en el hospital.|My grandmother is in hospital.|Ma grand-mère est à l'hôpital.|Meine Oma liegt im Krankenhaus.|我奶奶住院了。|祖母が入院しているんです。|우리 할머니가 입원하셨어.|Vaya, [espero que se recupere] pronto.|Oh dear, I hope she gets better soon.|Oh, j'espère qu'elle se rétablira vite.|Oh je, ich hoffe, sie erholt sich bald.|哎呀，希望她早日康复。|そうなんだ。早くよくなるといいね。|저런, 빨리 회복하시길 바라.
+talk.2|¡He aprobado el examen de conducir!|I've passed my driving test!|J'ai eu mon permis !|Ich habe die Führerscheinprüfung bestanden!|我驾照考试通过了！|運転免許の試験に受かった！|운전면허 시험에 붙었어!|[¡Cuánto me alegro!] Enhorabuena.|I'm so pleased! Congratulations.|Je suis tellement content ! Félicitations.|Wie schön, das freut mich! Herzlichen Glückwunsch.|太为你高兴了！恭喜。|よかったね！おめでとう。|정말 잘됐다! 축하해.
+talk.2|¿Te importa que ponga música?|Do you mind if I put some music on?|Ça te dérange si je mets de la musique ?|Stört es dich, wenn ich Musik anmache?|你介意我放点儿音乐吗？|音楽をかけてもいい？|음악 틀어도 돼?|[No, para nada], ponla.|No, not at all, put it on.|Non, pas du tout, mets-la.|Nein, überhaupt nicht, mach sie an.|不介意，放吧。|うん、全然いいよ。かけて。|응, 전혀 상관없어. 틀어.
+talk.2|Estoy aburrido.|I'm bored.|Je m'ennuie.|Mir ist langweilig.|我好无聊。|退屈だなあ。|심심해.|[¿Y si] vamos al cine?|What if we go to the cinema?|Et si on allait au cinéma ?|Und wenn wir ins Kino gehen?|要不我们去看电影？|映画に行くのはどう？|영화 보러 가는 건 어때?
+talk.2|No sé qué regalarle a mi madre.|I don't know what to give my mother.|Je ne sais pas quoi offrir à ma mère.|Ich weiß nicht, was ich meiner Mutter schenken soll.|我不知道送我妈妈什么礼物。|母に何をあげたらいいかわからない。|엄마한테 뭘 선물해야 할지 모르겠어.|[Podrías] invitarla a cenar a un buen restaurante.|You could take her out to dinner at a good restaurant.|Tu pourrais l'inviter à dîner dans un bon restaurant.|Du könntest sie in ein gutes Restaurant zum Essen einladen.|你可以请她去好餐厅吃顿饭。|いいレストランでの食事に招待してもいいんじゃない？|좋은 식당에서 저녁을 대접해 드려도 되잖아.
+talk.2|El proyecto va muy lento.|The project is going very slowly.|Le projet avance très lentement.|Das Projekt kommt nur sehr langsam voran.|项目进展很慢。|プロジェクトがなかなか進まないんだ。|프로젝트가 너무 느리게 진행돼.|[Te sugiero que] pidas ayuda al equipo.|I suggest you ask the team for help.|Je te suggère de demander de l'aide à l'équipe.|Ich schlage vor, dass du das Team um Hilfe bittest.|我建议你请团队帮忙。|チームに助けを求めることをおすすめするよ。|팀에 도움을 요청해 보는 게 좋겠어.
+talk.2|¿Qué hacemos este sábado?|What shall we do this Saturday?|Qu'est-ce qu'on fait ce samedi ?|Was machen wir diesen Samstag?|这个星期六我们做什么？|今度の土曜日、何する？|이번 토요일에 뭐 할까?|[Propongo que] hagamos una ruta en bici.|I suggest we go on a bike ride.|Je propose qu'on fasse une balade à vélo.|Ich schlage vor, wir machen eine Radtour.|我提议我们去骑车。|提案なんだけど、サイクリングに行かない？|내 제안은 자전거 타러 가는 거야.
+talk.2|Quiero ponerme en forma.|I want to get fit.|Je veux me remettre en forme.|Ich will fit werden.|我想把身体练好。|体を鍛えたいんだ。|몸을 만들고 싶어.|[Yo en tu lugar] empezaría caminando cada día.|In your place, I'd start by walking every day.|À ta place, je commencerais par marcher tous les jours.|An deiner Stelle würde ich damit anfangen, jeden Tag spazieren zu gehen.|换作是我，我会从每天走路开始。|私だったら、毎日歩くことから始めるな。|나라면 매일 걷기부터 시작하겠어.
+talk.2|¿Quedamos a las seis?|Shall we meet at six?|On se retrouve à six heures ?|Treffen wir uns um sechs?|我们六点见？|6時に会う？|6시에 만날까?|[Mejor a las siete], que salgo tarde.|Better at seven, I finish late.|Plutôt à sept heures, je finis tard.|Lieber um sieben, ich habe spät Feierabend.|七点吧，我下班晚。|7時のほうがいいな。仕事が遅く終わるから。|7시가 낫겠어, 늦게 끝나거든.
+talk.2|¿Te apetece cenar fuera esta noche?|Do you fancy eating out tonight?|Ça te dit de dîner dehors ce soir ?|Hast du Lust, heute Abend essen zu gehen?|今晚想出去吃饭吗？|今夜、外で食べない？|오늘 저녁에 외식할래?|[Vale, pero] esta vez elijo yo el sitio.|OK, but this time I choose the place.|D'accord, mais cette fois, c'est moi qui choisis.|Okay, aber diesmal suche ich das Lokal aus.|好啊，不过这次我来选地方。|いいよ。でも今度は私が店を選ぶね。|좋아, 근데 이번엔 내가 장소를 고를게.
