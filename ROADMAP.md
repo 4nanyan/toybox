@@ -14,7 +14,7 @@ dictation, goals, spaced review):
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-3 | Example parts for HSK 4-6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
-| Spanish | Sounds and spelling; A1; A2; B1; B2; C1 | C2 |
+| Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4 | N3 |
@@ -860,7 +860,26 @@ Live (complete first level):
   and 9 sections with tables of at most 3 columns and common mistakes per reader's language, talk 6 and 6, words 3
   each), a note for every grammar and conversation row, a goal for every part. No word of the A1-B2 word parts
   repeats. Proofread once (12 fixes) before going live.
-Next: C2.
+- C2 (`spanish/c2/`, `sentences/src/es-c2*.txt`, live 2026-11-12), the last CEFR level: German column as B2. Words 6 x 50
+  (legal, administrative and institutional language; academic and scientific discourse; economics and business in
+  depth; literature, arts and criticism; colloquial Spain and Latin America, each word labelled with its region and
+  register; idioms, proverbs and set phrases), grammar 2 x 40 (the mood changing the meaning of como, de manera que,
+  mientras, entender, sentir, no negar; el que + subjunctive; por más que, sea cual sea, lo diga quien lo diga; the
+  future subjunctive in laws and proverbs (abonare, incumplieren, fueres, sea como fuere) and a quien corresponda;
+  de + infinitive and the gerund as conditions, aun + gerund, con lo… que, así + subjunctive, a poco que, en el
+  supuesto de que, bien sea… bien, ¡ni que fuera!; the impersonal formulas of notices and reports (quedan prohibidas,
+  se ruega, se hace saber, dícese, hay quien, uno, cabe, es de suponer, huelga decir); nominal style, el cual and cuyo
+  after prepositions, quien, cosa que, fronting and focus, clitic doubling with leísmo, laísmo and the RAE position,
+  academic signposts and markers (en lo sucesivo, véase, este último, dicho, con todo, antes bien, a saber), letter
+  formulas, periphrases romper a, dar por, llevar + participle, estar por, haber de), conversation 2 x 30 (rebuttal,
+  conceding, high-level negotiation, questions after a paper, mediation; irony and understatement, informal Spain,
+  Mexico, Río de la Plata, Chile and Colombia, condolences and delicate news, official speeches), reading and listening
+  (6 texts of 325-341 words, 24 questions on detail, inference, attitude, purpose and style: an essay on pluricentric
+  Spanish, a literary short story, plain legal language, tourism economics, a mixed novel review, the replication
+  crisis), lessons for every part (grammar 9 and 9 sections with tables of at most 3 columns and common mistakes per
+  reader's language, talk 6 and 6, words 3 each), a note for every grammar and conversation row, a goal for every part.
+  No word of the A1-C1 word parts repeats. Proofread once (7 fixes) before going live. The Spanish course is complete
+  from Sounds to C2; what remains is native-speaker review and German for A1-B1.
 
 ## Resuming in a new session
 
@@ -890,6 +909,10 @@ continue the next unfinished step." Update the tables above when a step goes liv
   row, a goal for every part; `@cols en de zh-Hans ja ko`. Proofread once (16 fixes) before going live. The step's
   description now names opinions, work, media and feelings.
 
+- 2026-11-12 (UTC), Spanish C2 written, proofread (7 fixes) and live (`spanish/c2/`; see the Spanish section): the
+  Spanish course now runs from Sounds to C2. Step description: law, literature, regional Spanish, idioms. Tested in
+  Chromium (390 x 844, en, zh-Hans, zh-Hant, ja, ko): level and course pages, every part (lesson, cards, practice),
+  review with seeded C2 items, the level test through C2, no console errors.
 - 2026-11-12 (UTC), Spanish C1 written, proofread (12 fixes) and live (`spanish/c1/`; see the Spanish section). Tested
   in Chromium (390 x 844, en, zh-Hans, zh-Hant, ja, ko): level and course pages, every part (lesson, cards, practice),
   review with seeded C1 items, the level test through C1, no console errors. Next for Spanish: C2.
