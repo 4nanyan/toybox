@@ -17,16 +17,16 @@ zh-hsk3 words 8|Describing words and adverbs|Décrire et nuancer|描述与副词
 zh-hsk3 words 9|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
 zh-hsk3 talk 1|Banks, moving house and repairs|Banque, déménagement et réparations|银行、搬家和修理|銀行・引っ越し・修理|은행, 이사, 수리
 zh-hsk3 talk 2|Neighbours, health and phones|Voisins, santé et téléphones|邻居、健康和手机|近所・健康・スマホ|이웃, 건강, 휴대폰
-zh-hsk4 words 13|Society, arts and contests|Société, arts et compétitions|社会、艺术和比赛|社会・芸術・競争|사회, 예술, 경쟁
-zh-hsk4 words 14|Media, tech and talking things over|Médias, technologie et discussions|媒体、科技和交流|メディア・技術・話し合い|미디어, 기술, 의견 나누기
-zh-hsk4 words 15|Thinking and getting along|Penser et vivre avec les autres|思考与相处|考えることと人付き合い|생각과 어울리기
-zh-hsk4 words 17|Getting things done|Mener à bien|办事与完成|物事を進める|일을 해내기
-zh-hsk4 words 18|Change, cause and effect|Changement, cause et effet|变化与因果|変化と因果|변화, 원인과 결과
-zh-hsk4 words 19|Good, bad and how things are|Bon, mauvais et états|好坏与状态|良し悪しと様子|좋고 나쁨, 상태
-zh-hsk4 words 20|Ways, aims and strengths|Méthodes, buts et points forts|方式、目标和优缺点|方法・目的・長所短所|방식, 목표, 장단점
-zh-hsk4 words 22|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
-zh-hsk4 talk 1|Interviews, flats and complaints|Entretiens, logement et réclamations|面试、租房和投诉|面接・部屋探し・苦情|면접, 집 구하기, 불만
-zh-hsk4 talk 2|Dating, tech and advice|Amour, technologie et conseils|恋爱、科技和建议|恋愛・テクノロジー・アドバイス|연애, 기술, 조언
+zh-hsk4 words 13|Society, arts and contests|Société, arts et compétitions|社会、艺术和比赛|社会・芸術・競争|사회, 예술, 경쟁|Gesellschaft, Kunst und Wettbewerbe
+zh-hsk4 words 14|Media, tech and talking things over|Médias, technologie et discussions|媒体、科技和交流|メディア・技術・話し合い|미디어, 기술, 의견 나누기|Medien, Technik und Besprechen
+zh-hsk4 words 15|Thinking and getting along|Penser et vivre avec les autres|思考与相处|考えることと人付き合い|생각과 어울리기|Denken und Miteinander
+zh-hsk4 words 17|Getting things done|Mener à bien|办事与完成|物事を進める|일을 해내기|Dinge erledigen
+zh-hsk4 words 18|Change, cause and effect|Changement, cause et effet|变化与因果|変化と因果|변화, 원인과 결과|Veränderung, Ursache und Wirkung
+zh-hsk4 words 19|Good, bad and how things are|Bon, mauvais et états|好坏与状态|良し悪しと様子|좋고 나쁨, 상태|Gut, schlecht und wie die Dinge sind
+zh-hsk4 words 20|Ways, aims and strengths|Méthodes, buts et points forts|方式、目标和优缺点|方法・目的・長所短所|방식, 목표, 장단점|Wege, Ziele und Stärken
+zh-hsk4 words 22|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
+zh-hsk4 talk 1|Interviews, flats and complaints|Entretiens, logement et réclamations|面试、租房和投诉|面接・部屋探し・苦情|면접, 집 구하기, 불만|Vorstellungsgespräche, Wohnungen und Beschwerden
+zh-hsk4 talk 2|Dating, tech and advice|Amour, technologie et conseils|恋爱、科技和建议|恋愛・テクノロジー・アドバイス|연애, 기술, 조언|Liebe, Technik und Ratschläge
 zh-hsk5 words 30|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질
 zh-hsk5 words 33|Viewpoints, roles and facts|Points de vue, rôles et faits|观点、角色和事实|観点・役割・事実|관점, 역할, 사실
 zh-hsk5 words 36|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
