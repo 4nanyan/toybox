@@ -318,8 +318,8 @@
   <main class="page" id="page"><p class="msg">…</p></main>
 
   <script src="i18n.js?v=2026-11-11.21"></script>
-  <script src="../data/goals.js?v=2026-11-11.4"></script>
-  <script src="../data/word-notes.js?v=2026-11-10.1"></script>
+  <script src="../data/goals.js?v=2026-11-12.1"></script>
+  <script src="../data/word-notes.js?v=2026-11-12.1"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
@@ -361,10 +361,25 @@
     }
     let lang = detectLang();
     let T = I18N.ui[lang];
-    // Where each language's meaning sits in the data rows. German has no position yet: li() reads English for it
-    // (and for any language without one) until the data gains a German position
-    const LI = { en: 0, fr: 1, ja: 2, ko: 3 };
+    // Where each language's meaning sits in the meaning lists built from the data rows ([en, fr, ja, ko, de]).
+    // German sits at the end of each data row (after everything else), never in French's place; tx() reads English
+    // where a German (or any) entry is missing or empty, so a level without German shows English
+    const LI = { en: 0, fr: 1, ja: 2, ko: 3, de: 4 };
     const li = () => (LI[lang] !== undefined ? LI[lang] : LI.en);
+    const tx = a => (a && (a[li()] || a[0])) || '';
+    // Meaning lists from the data rows (German at the end of each row; see chinese/tools/build_level.py)
+    const ZR = {
+      // talk [situation, A, B, A en, B en, A fr, B fr, A ja, B ja, A ko, B ko, A py, B py, tiles, A de, B de]
+      talkA: r => [r[3], r[5], r[7], r[9], r[14] || ''],
+      talkB: r => [r[4], r[6], r[8], r[10], r[15] || ''],
+      // grammar [pattern, sentence, answer, wrong, en, fr, ja, ko, note en … note ko, py, tiles, de, note de]
+      grammarTr: r => [...r.slice(4, 8), r[14] || ''],
+      grammarNote: r => [...r.slice(8, 12), r[15] || ''],
+      // examples [word, sentence, wrong, en, fr, ja, ko, py, tiles, de]
+      exampleTr: e => [...e.slice(3, 7), e[9] || ''],
+      // words [hanzi, pinyin, en, fr, ja, ko, traditional, de]; idioms and spoken words [hanzi, pinyin, en, fr, ja, ko, de]
+      mean: (r, k) => [...r.slice(2, 6), r[k === 'words' ? 7 : 6] || '']
+    };
 
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
@@ -445,7 +460,7 @@
     // Fill-in sentence cards: grammar patterns and example sentences
     const isCloze = () => kind === 'grammar' || kind === 'examples';
     // Meaning of a grammar option: the grammar glossary, else the word lists
-    const glossOf = o => (D.gloss && D.gloss[o]) || (wordRow(o) ? wordRow(o).slice(1, 6) : []);
+    const glossOf = o => (D.gloss && D.gloss[o]) || (wordRow(o) ? [wordRow(o)[1], ...ZR.mean(wordRow(o), 'words')] : []);
     function buildItems() {
       if (kind === 'reading') {
         // Reading and listening (../<level>/reading.js): a question about a short text, answered with one of four
@@ -465,31 +480,32 @@
           return { key: r[0], py: r[0], hz: r[1], tone: r[2], opts: r[3] };
         }
         if (kind === 'initials' || kind === 'finals') {
-          return { key: r[0], label: r[0], py: r[1], hz: r[2], mean: r.slice(3, 7) };
+          return { key: r[0], label: r[0], py: r[1], hz: r[2], mean: [...r.slice(3, 7), r[7] || ''] };
         }
         if (kind === 'talk') {
           // An everyday exchange: A says something, B replies. B is what the learner practices
-          return { key: r[2], sit: r[0], a: r[1], zh: r[2], trA: [r[3], r[5], r[7], r[9]], tr: [r[4], r[6], r[8], r[10]], pyA: r[11], py: r[12], tiles: r[13] || null };
+          return { key: r[2], sit: r[0], a: r[1], zh: r[2], trA: ZR.talkA(r), tr: ZR.talkB(r), pyA: r[11], py: r[12], tiles: r[13] || null };
         }
         if (kind === 'examples') {
           // An example sentence for a word: the word is the blank, asked like a grammar card
           const w = wordRow(r[0]);
-          return { key: r[0], label: w ? `${r[0]} · ${w[1]}` : r[0], sentence: r[1], zh: r[0], wrong: r[2], tr: r.slice(3, 7), note: w ? w.slice(2, 6) : ['', '', '', ''], py: r[7] || '', tiles: r[8] || null };
+          return { key: r[0], label: w ? `${r[0]} · ${w[1]}` : r[0], sentence: r[1], zh: r[0], wrong: r[2], tr: ZR.exampleTr(r), note: w ? ZR.mean(w, 'words') : ['', '', '', '', ''], py: r[7] || '', tiles: r[8] || null };
         }
         if (kind === 'grammar') {
-          return { key: `g${start + i + 1}`, label: r[0], sentence: r[1], zh: r[2], wrong: r[3], tr: r.slice(4, 8), note: r.slice(8, 12), py: r[12] || '', tiles: r[13] || null };
+          return { key: `g${start + i + 1}`, label: r[0], sentence: r[1], zh: r[2], wrong: r[3], tr: ZR.grammarTr(r), note: ZR.grammarNote(r), py: r[12] || '', tiles: r[13] || null };
         }
-        const it = { key: r[0], zh: r[0], py: r[1], mean: r.slice(2, 6), trad: r[6] || '' };
+        // Only the HSK word rows carry traditional characters (idioms and spoken words have German in that place)
+        const it = { key: r[0], zh: r[0], py: r[1], mean: ZR.mean(r, srcKind()), trad: srcKind() === 'words' ? r[6] || '' : '' };
         return it;
       });
       return true;
     }
     const toneName = it => T.toneNames[it.tone];
-    const meanOf = it => (kind === 'tones' ? toneName(it) : kind === 'talk' ? it.tr[li()] : it.mean[li()]);
+    const meanOf = it => (kind === 'tones' ? toneName(it) : kind === 'talk' ? tx(it.tr) : tx(it.mean));
     const quizMean = it => (LEAD_KINDS.includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
     const isPinyin = () => PINYIN_KINDS.includes(kind);
-    // Meaning of a pinyin part's example character (D.gloss: {character: [en, fr, ja, ko]})
-    const hzGloss = hz => (D && D.gloss && D.gloss[hz] ? D.gloss[hz][li()] || D.gloss[hz][0] : '');
+    // Meaning of a pinyin part's example character (D.gloss: {character: [en, fr, ja, ko, de]})
+    const hzGloss = hz => (D && D.gloss && D.gloss[hz] ? tx(D.gloss[hz]) : '');
     const sayText = it => (isPinyin() ? it.hz : isCloze() ? full(it) : it.zh);
     const textOf = it => window.ZH_READING.texts[it.t];
     // A short text: title, play button, the text (with pinyin when it is on) and its translation folded underneath
@@ -804,8 +820,8 @@
       if (kind === 'talk') {
         return `<button type="button" class="card talk" data-say="${esc(it.a + ' ' + it.zh)}">
           ${tick}
-          <span class="line"><span class="who">A</span><span><span class="sent" lang="zh-CN">${esc(it.a)}</span><span class="py">${esc(it.pyA)}</span><span class="mean">${esc(it.trA[li()])}</span></span></span>
-          <span class="line"><span class="who b">B</span><span><span class="sent" lang="zh-CN">${esc(it.zh)}</span><span class="py">${esc(it.py)}</span><span class="mean">${esc(it.tr[li()])}</span></span></span>
+          <span class="line"><span class="who">A</span><span><span class="sent" lang="zh-CN">${esc(it.a)}</span><span class="py">${esc(it.pyA)}</span><span class="mean">${esc(tx(it.trA))}</span></span></span>
+          <span class="line"><span class="who b">B</span><span><span class="sent" lang="zh-CN">${esc(it.zh)}</span><span class="py">${esc(it.py)}</span><span class="mean">${esc(tx(it.tr))}</span></span></span>
         </button>`;
       }
       if (isCloze()) {
@@ -814,8 +830,8 @@
           <span class="label">${esc(it.label)}</span>
           <span class="sent" lang="zh-CN">${esc(it.sentence).replace('＿', `<b>${esc(it.zh)}</b>`)}</span>
           <span class="py">${esc(it.py)}</span>
-          <span class="mean">${esc(it.tr[li()])}</span>
-          <span class="note">${esc(it.note[li()])}</span>
+          <span class="mean">${esc(tx(it.tr))}</span>
+          <span class="note">${esc(tx(it.note))}</span>
         </button>`;
       }
 
@@ -832,7 +848,7 @@
     function notesHtml(zh) {
       const N = window.ZH_NOTES;
       if (!N || !['words', 'typing'].includes(kind)) return '';
-      // Texts keyed by language; a language without one (German, for now) reads English
+      // Texts keyed by language; a language without one (German where it is not written yet) reads English
       const L = o => (o ? o[lang] || o.en : ''), zhs = x => `<span lang="zh-CN">${esc(x)}</span>`;
       const out = [];
       for (const c of new Set(zh)) {
@@ -851,7 +867,7 @@
     function exampleHtml(it) {
       const e = kind === 'words' && exampleOf(it.zh);
       if (!e) return '';
-      return `<span class="ex"><span class="ex-zh" lang="zh-CN">${esc(e[1]).replace('＿', `<b>${esc(it.zh)}</b>`)}</span><span class="ex-mean">${esc(e[3 + li()])}</span></span>`;
+      return `<span class="ex"><span class="ex-zh" lang="zh-CN">${esc(e[1]).replace('＿', `<b>${esc(it.zh)}</b>`)}</span><span class="ex-mean">${esc(tx(ZR.exampleTr(e)))}</span></span>`;
     }
     // Traditional characters (Taiwan, Hong Kong), shown under the word when the setting is on
     const tradHtml = it => (prefs.trad && it.trad ? `<span class="trad"><span class="trad-tag">${esc(T.tradTag)}</span> <span lang="zh-Hant">${esc(it.trad)}</span></span>` : '');
@@ -887,7 +903,7 @@
       const sitHead = (it, i) => {
         if (kind !== 'talk' || (i && items[i - 1].sit === it.sit)) return '';
         const s = (D.situations && D.situations[it.sit]) || [];
-        return `<h2 class="sit-head">${esc(s[li() + 1] || '')} <span lang="zh-CN">${esc(s[0] || '')}</span></h2>`;
+        return `<h2 class="sit-head">${esc(tx(s.slice(1)))} <span lang="zh-CN">${esc(s[0] || '')}</span></h2>`;
       };
       const all = () => `<div class="grid ${isCloze() || kind === 'talk' ? 'wide' : ''}">${items.map((it, i) => sitHead(it, i) + cardHtml(it)).join('')}</div>`;
       if (!window.ToyboxStudy || !ToyboxStudy.deck) return progressHtml() + goalHtml() + all();
@@ -905,15 +921,15 @@
       }
       if (kind === 'talk') {
         return { front: `<span class="dk-a"><span class="who">A</span>${zh(it.a, '')}</span>${zh(it.zh, 'dk-text')}`,
-          back: `<span class="dk-a"><span class="who">A</span><span class="dk-py">${esc(it.pyA)}</span><span>${esc(it.trA[li()])}</span></span>${zh(it.zh, 'dk-small')}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(it.tr[li()])}</span>`,
+          back: `<span class="dk-a"><span class="who">A</span><span class="dk-py">${esc(it.pyA)}</span><span>${esc(tx(it.trA))}</span></span>${zh(it.zh, 'dk-small')}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(tx(it.tr))}</span>`,
           say: it.zh };
       }
       if (isCloze()) {
         const sent = `<span class="dk-text" lang="zh-CN">${esc(it.sentence).replace('＿', `<b>${esc(it.zh)}</b>`)}</span>`;
         // The word or pattern is a gap to fill in your head, the meaning as the clue (the pattern's name would give it
         // away, so it is on the back)
-        return { gap: true, front: `<span class="dk-text" lang="zh-CN">${esc(it.sentence).replace('＿', '<span class="dk-blank"></span>')}</span><span class="dk-hint">${esc(it.tr[li()])}</span>`,
-          back: `${it.label ? `<span class="dk-sub">${esc(it.label)}</span>` : ''}${sent}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(it.tr[li()])}</span><span class="dk-extra">${esc(it.note[li()])}</span>`,
+        return { gap: true, front: `<span class="dk-text" lang="zh-CN">${esc(it.sentence).replace('＿', '<span class="dk-blank"></span>')}</span><span class="dk-hint">${esc(tx(it.tr))}</span>`,
+          back: `${it.label ? `<span class="dk-sub">${esc(it.label)}</span>` : ''}${sent}<span class="dk-py">${esc(it.py)}</span><span class="dk-mean">${esc(tx(it.tr))}</span><span class="dk-extra">${esc(tx(it.note))}</span>`,
           say: full(it) };
       }
       return { front: `${zh(it.zh, 'dk-big')}${tradHtml(it)}`,
@@ -926,7 +942,7 @@
       if (qz.type === 'read' || qz.type === 'listen-read') {
         return `<span class="q-label">${esc(qz.type === 'read' ? T.qRead : T.qListenRead)}</span>
           <span class="q-read" lang="zh-CN">${esc(it.q)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.qpy)}</span>` : ''}
-          <span class="q-sub">${esc(it.qtr[li()])}</span>${passageHtml(textOf(it), qz.type === 'listen-read' && !qz.answered)}`;
+          <span class="q-sub">${esc(tx(it.qtr))}</span>${passageHtml(textOf(it), qz.type === 'listen-read' && !qz.answered)}`;
       }
       if (qz.type === 'ime') {
         // As on a phone: the meaning (and the sound) only
@@ -970,10 +986,10 @@
         // In the order step A was already read in full, so its line stays short and B's task keeps the room
         const slimA = qz.type === 'order';
         const lineA = slimA ? `<span class="q-ctx slim"><span class="who">A</span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>
-          <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>` : `<span class="q-ctx"><span class="who">A</span><span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.pyA)}</span>` : ''}<span class="q-sub">${esc(it.trA[li()])}</span></span>
+          <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>` : `<span class="q-ctx"><span class="who">A</span><span><span class="q-sent" lang="zh-CN">${esc(it.a)}</span>${prefs.pinyin ? `<span class="q-py">${esc(it.pyA)}</span>` : ''}<span class="q-sub">${esc(tx(it.trA))}</span></span>
           <button type="button" class="speak" data-say="${esc(it.a)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></span>`;
         if (qz.type === 'reply') return `<span class="q-label">${esc(T.qReply)}</span>${lineA}`;
-        if (qz.type === 'order') return `<span class="q-label">${esc(T.qOrderReply)}</span>${lineA}<span class="q-mean talk-b"><span class="who b">B</span> ${esc(it.tr[li()])}</span>`;
+        if (qz.type === 'order') return `<span class="q-label">${esc(T.qOrderReply)}</span>${lineA}<span class="q-mean talk-b"><span class="who b">B</span> ${esc(tx(it.tr))}</span>`;
         if (qz.type === 'meaning') {
           return `<span class="q-label">${esc(T.qMeaningLine)}</span><span class="q-sent" lang="zh-CN">${esc(it.zh)}</span>${py}
             <button type="button" class="speak" data-say="${esc(it.zh)}">${ICON_SPEAK}${esc(T.play)}</button>`;
@@ -982,13 +998,13 @@
           <button type="button" class="speak big" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
       }
       if (qz.type === 'order') {
-        return `<span class="q-label">${esc(T.qOrder)}</span><span class="q-mean">${esc(it.tr[li()])}</span>`;
+        return `<span class="q-label">${esc(T.qOrder)}</span><span class="q-mean">${esc(tx(it.tr))}</span>`;
       }
       if (qz.type === 'blank') {
         const sent = esc(it.sentence).replace('＿', `<span class="blank">${qz.answered ? esc(it.zh) : '&nbsp;'}</span>`);
         return `<span class="q-label">${esc(T.qBlank)}</span>
           <span class="q-sent" lang="zh-CN">${sent}</span>
-          <span class="q-sub">${esc(it.tr[li()])}</span>`;
+          <span class="q-sub">${esc(tx(it.tr))}</span>`;
       }
       if (qz.type === 'meaning') {
         return `<span class="q-label">${esc(T.qMeaning)}</span>
@@ -1004,7 +1020,7 @@
 
     function afterHtml(it) {
       if (!qz.answered) return '';
-      if (it.reading) return `<div class="after"><span class="zh" lang="zh-CN">${esc(it.zh)}</span><span>${esc(it.qtr[li()])}</span></div>`;
+      if (it.reading) return `<div class="after"><span class="zh" lang="zh-CN">${esc(it.zh)}</span><span>${esc(tx(it.qtr))}</span></div>`;
       if (isPinyin()) {
         const head = kind === 'tones' ? esc(it.py) : `${esc(it.label)} · ${esc(it.py)}`;
         return `<div class="after"><span>${head} <span class="zh" lang="zh-CN">${esc(it.hz)}</span>${hzGloss(it.hz) ? ` · ${esc(hzGloss(it.hz))}` : ''}</span><span>${esc(meanOf(it))}</span></div>`;
@@ -1012,21 +1028,21 @@
       if (kind === 'talk') {
         return `<div class="after talk-after">
           <span><span class="who">A</span> <span class="zh" lang="zh-CN">${esc(it.a)}</span></span>
-          <span class="after-py">${esc(it.pyA)} · ${esc(it.trA[li()])}</span>
+          <span class="after-py">${esc(it.pyA)} · ${esc(tx(it.trA))}</span>
           <span><span class="who b">B</span> <span class="zh" lang="zh-CN">${esc(it.zh)}</span></span>
-          <span class="after-py">${esc(it.py)} · ${esc(it.tr[li()])}</span>
+          <span class="after-py">${esc(it.py)} · ${esc(tx(it.tr))}</span>
         </div>`;
       }
       if (isCloze()) {
         const opts = qz.options.map(o => {
           const g = glossOf(o);
-          const mean = g[li() + 1] || '';
+          const mean = tx(g.slice(1));
           return `<li class="${o === it.zh ? 'is-answer' : ''}"><span class="zh" lang="zh-CN">${esc(o)}</span> <span class="opt-py">${esc(g[0] || '')}</span>${mean ? ` · ${esc(mean)}` : ''}</li>`;
         }).join('');
         return `<div class="after">
           <span class="zh" lang="zh-CN">${esc(full(it))}</span>
           ${it.py ? `<span class="after-py">${esc(it.py)}</span>` : ''}
-          <span><strong lang="zh-CN">${esc(it.label)}</strong> · ${esc(it.note[li()])}</span>
+          <span><strong lang="zh-CN">${esc(it.label)}</strong> · ${esc(tx(it.note))}</span>
           ${opts ? `<ul class="opt-gloss">${opts}</ul>` : ''}
         </div>`;
       }
@@ -1176,19 +1192,18 @@
     }
     // A grammar lesson: each section explains a few patterns, then shows each one with its example sentence
     function grammarLessonHtml() {
-      const L = LI[lang] !== undefined ? lang : 'en';
       const secs = grammarLesson().map((sec, i) => {
         const t = sec[lang] || sec.en;
         const para = window.ToyboxStudy && ToyboxStudy.paras ? ToyboxStudy.paras(t.p, esc, T.more, 'zh-CN') : t.p.map(x => `<p>${esc(x).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</p>`).join('');
         const pats = sec.pats.map(n => {
           if (kind === 'talk') {
             // An exchange: A's line, then B's reply, each with pinyin (when on) and meaning
-            const r = D.talk[n - 1], k = LI[L];
+            const r = D.talk[n - 1];
             const line = (who, zh, py, tr) => `<span class="gx-line"><span class="who${who === 'B' ? ' b' : ''}">${who}</span><span>
               <span class="gx-zh" lang="zh-CN">${esc(zh)}</span>${prefs.pinyin && py ? `<span class="gx-py">${esc(py)}</span>` : ''}
               <span class="gx-mean">${esc(tr)}</span></span></span>`;
             return `<button type="button" class="gx" data-say="${esc(r[1] + ' ' + r[2])}" aria-label="${esc(T.play)} ${esc(r[1])} ${esc(r[2])}">
-              ${line('A', r[1], r[11], r[3 + 2 * k])}${line('B', r[2], r[12], r[4 + 2 * k])}</button>`;
+              ${line('A', r[1], r[11], tx(ZR.talkA(r)))}${line('B', r[2], r[12], tx(ZR.talkB(r)))}</button>`;
           }
           const r = D.grammar[n - 1];
           const full = r[1].replace('＿', r[2]);
@@ -1196,7 +1211,7 @@
           return `<button type="button" class="gx" data-say="${esc(full)}" aria-label="${esc(T.play)} ${esc(full)}">
             <span class="gx-pat" lang="zh-CN">${esc(r[0])}</span>
             <span class="gx-zh" lang="zh-CN">${shown}</span>${prefs.pinyin && r[12] ? `<span class="gx-py">${esc(r[12])}</span>` : ''}
-            <span class="gx-mean">${esc(r[4 + LI[L]])}</span></button>`;
+            <span class="gx-mean">${esc(tx(ZR.grammarTr(r)))}</span></button>`;
         }).join('');
         return `<section class="lesson-sec"><h2><span class="n">${i + 1}</span>${esc(t.h)}</h2>${para}<div class="gx-list">${pats}</div></section>`;
       }).join('');
@@ -1376,10 +1391,10 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-11-12.16`;
+    script.src = `../${m[1]}/data.js?v=2026-11-12.17`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-11.20`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-12.1' : `lessons/${m[1]}-${kind}.js?v=2026-11-12.1`;
       ls.onload = () => ready(() => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } });
       document.head.appendChild(ls);
     }
@@ -1400,7 +1415,7 @@
     let readingWait = null;
     if (kind === 'reading') {
       const rs = document.createElement('script');
-      rs.src = `../${m[1]}/reading.js?v=2026-11-11.5`;
+      rs.src = `../${m[1]}/reading.js?v=2026-11-12.1`;
       rs.onload = () => { if (readingWait) readingWait(); };
       rs.onerror = () => fail(T.loadFailed);
       document.head.appendChild(rs);

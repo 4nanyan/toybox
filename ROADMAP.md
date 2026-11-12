@@ -733,6 +733,31 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    topic packs for dramas and films (feelings and arguments, family and dating, work, crime and law, hospital,
    period-drama basics), and idioms from 200 to about 500.
 Later: HSK 7-9 (advanced band, about 5,600 more words and about 150 more grammar points).
+
+**German in the Chinese course (2026-11-12; German still switched off).** German (de) is a new position at the END of
+every row, never French's place, so files without German keep their exact shape and card keys: built rows are words
+`[hz, py, en, fr, ja, ko, traditional, de]`, grammar `[..., py, tiles, de, note de]`, examples `[..., py, tiles, de]`,
+talk `[..., A py, B py, B tiles, A de, B de]`, situations `[zh, en, fr, ja, ko, de]`, gloss `[py, en, fr, ja, ko, de]`,
+pinyin initials and finals `[label, py, hz, en, fr, ja, ko, de]`, pinyin gloss `[en, fr, ja, ko, de]`, idioms and spoken
+words `[hz, py, en, fr, ja, ko, de]`, reading questions `[en, fr, ja, ko, de]`; titles, goals, notes, texts and lessons
+take a `de` key. Every reader (chinese/study `tx()` and `ZR`, review `zt()`, placement, arcade `zcol`) shows English
+where a German entry is missing or empty. Done: pinyin (`chinese/pinyin/data.js` is its own source; lessons.js) and HSK 1
+(words, examples, grammar, conversation, reading, goals, part names, all character notes, grammar and conversation
+lessons), written for German speakers (du, Duden spelling, nouns with article; mistakes: tones vs German intonation,
+b/d/g without voice, z = ds but c = German z, s always sharp, ch/j/w/ei/ie not read the German way, measure words like
+„eine Tasse Tee“, time and place before the verb, „halb neun“ = 八点半, „kein“, questions that keep the verb in place) and proofread once.
+**To add German to the next level (HSK 2 on):** in `chinese/data/src/` add one last column `|de` to every line of
+`hsk<N>-words.txt` (a level gets German positions only when its words file has the column; then add it everywhere in
+the level), `hsk<N>-examples.txt` (`|de`), `hsk<N>-grammar.txt` (`|de|note de`), `hsk<N>-talk.txt` (lines `|A de|B de`,
+situations `@id|…|ko|de`), `hsk<N>-reading.txt` (`@part`, `@text`, `@tr` and question lines `|de`), `part-names.txt`
+(`|de`), `part-goals.txt` (`|why de|can de`), and the level's themes in `chinese/tools/themes.py` (a sixth name in
+NAMES, SHORT and STAGE: `g-core`/`g-more` and the HSK 2-6 themes have none yet; they are shared by every level that
+uses them, so a theme with German shows German in every level that uses it); lessons get a `de: { h, p }` after each
+`ko` block of `chinese/study/lessons/hsk<N>-grammar.js` and `-talk.js`. Then run `python3 chinese/tools/build_level.py
+<N> <parts>`, `build_reading.py <N>` and `build_goals.py`, compare the old and new data in node (every old field, row,
+part size and key unchanged), run `python3 shared/tools/missing_de.py`, and bump `data.js?v=` (chinese/study, review,
+placement, arcade `V_ZH`), `reading.js?v=`, `goals.js?v=`, the lessons `?v=` in chinese/study and `shared/toybox.js?v=`.
+The gloss of grammar options takes German from lower levels' words too once the level itself has German.
 Not planned for now: full mock exams, faster speech playback.
 Not built (the app and the web can't do them well): speaking practice and pronunciation scoring, free conversation,
 correction of essays or free writing, handwriting. Courses only teach what can be checked by choosing, ordering or typing.
@@ -942,6 +967,17 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-12 (UTC), a German position for the Chinese course, and German for pinyin and HSK 1 (still hidden): German
+  sits at the end of every Chinese data row (`LI` de: 4, never French's place; see **German in the Chinese course**
+  under "Completing Chinese"), the build tools (`build_level.py`, `build_reading.py`, `build_goals.py`,
+  `build_word_notes.py`, `build_chengyu.py`, `build_spoken.py`, `check_examples.py`, `themes.py`) take sources with or
+  without the de column, and every reader (chinese/study, review, placement, arcade, shared/tools/check_content.py,
+  missing_de.py) falls back to English where German is missing. Pinyin (hints, example glosses, lessons, goals) and
+  HSK 1 (294 words and examples, 48 grammar cards, 60 exchanges, 6 reading texts with 24 questions, part names, goals,
+  11 grammar and 10 conversation lesson sections) and all 65 character notes have German, written for German speakers.
+  Node comparison against the base: no existing field, row, part size or card key changed; HSK 2-6, chengyu and spoken
+  rebuild byte for byte. `missing_de.py`: pinyin 189 → 0, HSK 1 960 → 0, character notes 65 → 0. Proofread once.
 
 - 2026-11-12 (UTC), German for the French course's sounds and A1 (still hidden): `sentences/src/fr-sounds*.txt` and
   `sentences/src/fr-a1*.txt`, written before German, have a `de` column right after `en` (`@cols fr en de zh-Hans ja
@@ -1256,8 +1292,10 @@ factor.
   To add next:
   1. **Deutsch (de):** the UI strings first, then the content translations level by level. New sentence levels
      write a `de` column in place of `fr` (`@cols <taught> en de zh-Hans ja ko`; the app reads columns by name).
-     The Chinese data reads meanings by position (`LI = { en: 0, fr: 1, ja: 2, ko: 3 }`): adding German there needs
-     a new position, not the French one. Until a level has German, the page shows English for it.
+     The Chinese data reads meanings by position: German got its own position on 2026-11-12 (`LI = { en: 0, fr: 1,
+     ja: 2, ko: 3, de: 4 }`, never French's), stored at the END of each data row, so data without German keeps its
+     exact shape; see **German in the Chinese course** under "Completing Chinese". Until a level has German, the
+     page shows English for it.
      **UI prepared 2026-11-11, not shown yet.** Every UI text has German (du, Duden spelling): shared/toybox.js
      (TEXT, the catalog's course and step names, descriptions and lesson topics), shared/study.js, shared/review.js,
      the i18n.js of sentences/, chinese/study/, review/, hangul/, hiragana/, arcade/ and placement/, and a German
@@ -1278,11 +1316,13 @@ factor.
      **German still missing** (`python3 shared/tools/missing_de.py`, per level; `--total` per course): texts of
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
-     Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 0, Korean 0, English 0, Japanese 0 and French 0 (their older levels, and
+     Chinese 12,868 on 2026-11-12 (HSK 2 877, HSK 3 1,494, HSK 4 2,495, HSK 5 3,687, HSK 6 3,945, chengyu 213,
+     spoken 157; pinyin 189 → 0, HSK 1 960 → 0 and character notes 65 → 0 on 2026-11-12), Spanish 0, Korean 0,
+     English 0, Japanese 0 and French 0 (their older levels, and
      the C2 file shared by English and French, got German on 2026-11-12; French columns kept; French sounds and A1 had
      878: A1 764, sounds 114); levels from English A2, Spanish B2, TOPIK 4 and Japanese N4 on were written with German. Chinese counts
-     every meaning, translation and note by position, as LI has no German position yet.
+     every meaning, translation, note, hint and gloss whose German position is missing or empty (`ZH_DE_AT` in
+     missing_de.py), so its numbers are higher than the old count of 8,867, which counted rows rather than texts.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
   and up, Korean TOPIK 4 and up, French A2 and up, then the rest of Chinese.
