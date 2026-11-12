@@ -15,7 +15,7 @@ dictation, goals, spaced review):
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-6 | HSK 7-9 later |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| English | Sounds and spelling; A1; A2; B1; B2; C1 (C2 sentences from before) | C2 words |
+| English | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3; JLPT N2 | N1 |
 
@@ -43,7 +43,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-6 live |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
-| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
+| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
@@ -201,7 +201,7 @@ grouped by situation. No exam names are used.
   C2 (`sentences/src/c2.txt`): grammar 2 x 40 (inversion, clefts and emphasis; subjunctive, conditionals, modal
   perfects, participle clauses and concessive patterns), conversation 2 x 30 (debate and diplomacy; irony,
   understatement and banter), example sentences 1 x 40 (one precise C2 word in brackets per sentence, until the
-  word parts exist), reading 1 x 24. Words for C2 are still to come.
+  word parts exist), reading 1 x 24. English C2 words (2026-11-12) are a set of their own, see the progress log.
 - Every part says why it is worth learning and what you can do after it: `@goal part|example en|example fr|why x5|can
   x5` in the source (`{ex}` in "why" becomes the example in the language taught, so one line serves both courses).
   A source that declares `@cols`/`@taught` writes its `@title` and `@goal` lines in its UI languages only (the columns
@@ -966,6 +966,33 @@ continue the next unfinished step." Update the tables above when a step goes liv
   other column, row order and card keys unchanged. Proofread once (18 fixes). `missing_de.py`: Japanese 1,075 → 0, so
   the whole Japanese course has German; German stays switched off. Hiragana Studio's German was already complete
   (UI, 55 mnemonics and examples, readings, 30 look-alike tips).
+- 2026-11-12 (UTC), English C2 words live: the English course is complete from Sounds to C2. Words 6 x 50
+  (`sentences/src/en-c2.txt`, `en-c2-lessons.txt`; `@cols en de zh-Hans ja ko`): academic and formal register;
+  law, politics and institutions; economics, finance and business; science, medicine and technology; literature,
+  arts and criticism; idioms, phrasal verbs and nuanced expressions, each labelled with its register (formal,
+  neutral, informal, British, British informal) in every column. British spelling with US notes in the lessons
+  (aetiology/etiology, by-election/special election, flotation/IPO, on the cards/in the cards, a moot point UK/US).
+  No word of the A1-C1 word parts repeats, nor a word of the C2 examples part. Lessons 3 sections per part (4 for
+  part 6), tables of at most 3 columns, `<b>` for English only; a title and goal for every part in en, de, zh-Hans,
+  ja, ko. **How it is built (the shared C2 untouched):** the rest of C2 is the set shared with the French course
+  (`c2.txt`, `@taught en fr`, data/c2.js); English words have no French column, so they are a set of their own,
+  built by build.py into data/en-c2.js and SENT_PARTS['en-c2']. The en-c2 catalog step lists two makeParts calls
+  (words from SENT_PARTS['en-c2'], then the shared kinds from SENT_PARTS.c2). The storage and set ids stay
+  `en-c2-<kind>-<n>`, so every existing card key is unchanged; a word part's key is new (`en-c2-words-N-v1`).
+  The sentences app and the review read a shared set's word parts from the course's own file (`data/<lang>-<set>.js`,
+  rule "word parts are never shared"); after the last word part the app goes on to grammar 1 of the shared set.
+  check_content.py checks both files of a step (`sentence_files`); missing_de.py already counts en-c2. A future
+  French C2 word set would work the same way (`fr-c2.txt`). Proofread once (16 fixes: Korean and Chinese glosses of
+  inter alia, putative, obsolescence, palliative care and pastiche; a moot point given its US sense; a storm in a
+  teacup labelled British; a German gloss of bandy about; six German lesson sentences (a wrong pronunciation aside,
+  grammar, an article, an overclaim on balance, a heading, weigh in); a Korean lesson aside; and 设备 reworded to
+  机器 so the Taiwan step does not turn equipment into 裝置). Content checker: 0 findings. Step description: law,
+  finance, literature, idioms. Tested in Chromium (390 x 844, zh-Hans, zh-Hant, ja, ko, the level page also en):
+  english/c2/ lists the 6 word parts and no coming-soon note; every word part (lesson with folds open, card deck,
+  three practice answers); the shared C2 parts of English and French load data/c2.js and show the same text and
+  counts as the base commit, as do french/ and french/c2/; review with seeded C2 word items; the level test
+  through C2 (all six levels passed); no console errors, nothing wider than the screen, no simplified text on
+  zh-Hant pages.
 
 - 2026-11-12 (UTC), English C1 live (`english/c1/`, `sentences/src/en-c1*.txt`): words 6 x 50 (academic and professional
   language; economy, finance and law; science, health and the environment; politics, history and society; arts,
@@ -1203,7 +1230,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C2 (complete), English to C1, Japanese to N2, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
+Live so far: Spanish to C2 (complete), English to C2 (complete), Japanese to N2, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
