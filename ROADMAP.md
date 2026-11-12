@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-4 | Example parts for HSK 5-6 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-4 and 6 | Example parts for HSK 5 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1 | C2 |
 | English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
@@ -699,7 +699,12 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    (972, 22 examples parts mirroring the 22 word parts; same checks, proofread once, and every card's wrong options read
    for ones that would also fit: sentences rewritten, and near-synonyms that fit the same blank (无论/不论/不管, 互相/相互,
    正确/准确, 价格/价钱, 底/末, 将来/今后, 意见/看法, the 东部/南部/西部/北部 set...) kept apart by `SYN` in build_level.py,
-   mirrored in `ZH_SYNONYMS` of shared/tools/check_content.py). Next: HSK 5-6.
+   mirrored in `ZH_SYNONYMS` of shared/tools/check_content.py). HSK 6 done (1,684, 40 examples parts mirroring the
+   40 word parts; written in 7 chunks, checked with check_examples.py and for copies of HSK 6 grammar and conversation
+   lines and of lower-level examples and for a word hidden in a longer one, every line read in all four translation
+   languages and every card's wrong options read: about 100 sentences rewritten, and 81 near-synonym sets that
+   fit the same blank (家属/亲属, 孤独/寂寞, 职位/岗位/职务, 凌晨/清晨/深夜, 惩罚/处罚, 时机/机遇, 描写/描绘/叙述, 创建/创办/创立,
+   特意/特地, 就算/即便...) added at the end of `SYN` and `ZH_SYNONYMS`). Next: HSK 5.
 3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
    phones write Chinese); no handwriting.
    HSK 1 live: `typing` parts mirror the word parts (same words, sizes and names; `?set=zh-hsk1-typing-n`). The card
@@ -873,6 +878,14 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), latest: Chinese HSK 6 example sentences live: `chinese/data/src/hsk6-examples.txt` (1,684, one per
+  word; names 王小月 and 李明 only), built into chinese/hsk6/data.js with 40 examples parts (same sizes and names as the
+  word parts), no longer coming soon; checks and proofread as in "Completing Chinese" item 2; check_content.py on
+  zh-hsk6 leaves only two word-list findings (讲解/解说 share a ja and ko gloss in words-22). Chinese data.js and
+  shared/toybox.js `?v=` bumped; shared/hant.js regenerated with no change. Tested in Chromium (390 x 844; en, ja, ko):
+  chinese/hsk6/ lists 40 examples parts and no coming-soon note, every part opens (card deck gap sentence, practice
+  fill-in and word order), the words list shows each example (49 of 49 in words-1), the review asks a seeded examples
+  item; no console errors. Next for Chinese: HSK 5 examples (being written in parallel).
 - 2026-11-12 (UTC): Japanese N4 live (`japanese/n4/`, `sentences/src/ja-n4*.txt`): words 8 parts (406, no N5 word repeated),
   grammar 2 x 40, talk 2 x 30, reading 6 texts / 24 questions, lessons for every part (grammar 9 + 10 sections, talk
   6 + 6, words 3-4), notes for all 140 grammar and talk rows. First level written with German in place of French
@@ -955,7 +968,7 @@ continue the next unfinished step." Update the tables above when a step goes liv
     `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
   - Example sentences for HSK 2-6 are being written in chunks of about 240 words: `chinese/data/src/hsk<N>-examples.<k>.txt`
     (HSK 2-4: done, joined into hsk2-, hsk3- and hsk4-examples.txt; HSK 5: 6 chunks,
-    1-258, 259-516, 517-774, 775-1032, 1033-1290, 1291-1547; HSK 6 still to start, about 7 chunks of 241). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
+    1-258, 259-516, 517-774, 775-1032, 1033-1290, 1291-1547; HSK 6: done, joined into hsk6-examples.txt). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
     <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
     into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
     the catalog), bump data.js / toybox.js `?v=`, test, commit. Then delete the chunk files.
@@ -971,7 +984,7 @@ Work stopped mid-way (usage limit) and saved, not linked and not proofread, on b
 HSK 3 examples are live and build_level.py drops an empty `soon: []`.) Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
 each level as in the handoff below (complete, proofread, go live with golive.py, rebuild shared/hant.js, bump `?v=`).
-Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-4).
+Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-4 and 6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1088,7 +1101,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
-- Chinese: example sentences for HSK 5-6 (`hsk<N>-examples.txt`, as HSK 1-4; HSK 1-6 lessons and reading are done); later HSK 7-9.
+- Chinese: example sentences for HSK 5 (`hsk5-examples.txt`, as HSK 1-4 and 6; HSK 1-6 lessons and reading are done); later HSK 7-9.
 - Paused for the other courses: French A1 proofread, French A2 (English A2 and B1 are live; next English B2; Japanese N4 is live, next N3).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
