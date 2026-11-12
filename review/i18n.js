@@ -1,6 +1,5 @@
 // UI text for the shared review app. Each course leaves out the language it teaches.
 window.I18N = {
-  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
     { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },

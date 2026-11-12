@@ -1,7 +1,6 @@
 // Translations for Hiragana Studio.
 // English text lives in index.html (HIRAGANA_DATA and CONFUSABLE); this file adds the other languages.
 window.I18N = {
-  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
     { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },
