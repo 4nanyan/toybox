@@ -360,7 +360,7 @@ words.7|[免税{めんぜい}]|tax-free; duty-free|steuerfrei; zollfrei|免税|�
 words.7|[時差{じさ}]|time difference|Zeitverschiebung|时差|시차
 words.7|[乗客{じょうきゃく}]|passenger|Fahrgast; Passagier|乘客|승객
 words.7|[満員{まんいん}]|full (of people)|voll besetzt|满员；客满|만원
-words.7|[混雑{こんざつ}]|congestion; crowds|Gedränge; Andrang|拥挤|혼잡
+words.7|[混雑{こんざつ}]|congestion; crowds|Gedränge; Andrang|混杂；拥挤（名词）|혼잡
 words.7|[遊園地{ゆうえんち}]|amusement park|Vergnügungspark|游乐园|놀이공원
 words.7|[登山{とざん}]|mountain climbing|Bergsteigen|登山|등산
 words.7|[茶道{さどう}]|tea ceremony|Teezeremonie|茶道|다도
@@ -398,7 +398,7 @@ words.8|[疑{うたが}う]|to doubt; to suspect|bezweifeln; verdächtigen|怀�
 words.8|[信{しん}じる]|to believe|glauben|相信|믿다
 words.8|[避{さ}ける]|to avoid|vermeiden; meiden|避开；避免|피하다
 words.8|[扱{あつか}う]|to handle; to treat|behandeln; umgehen mit|对待；处理|다루다
-words.8|[確{たし}かめる]|to make sure; to check|sich vergewissern; nachprüfen|确认；查明|확인하다; 확인해 보다
+words.8|[確{たし}かめる]|to make sure; to check|sich vergewissern; nachprüfen|确认；查明|확인해 보다; 알아보다
 words.8|[慣{な}れる]|to get used to|sich gewöhnen an|习惯|익숙해지다
 words.8|[似合{にあ}う]|to suit; to look good on|stehen (Kleidung); passen|合适；相配|어울리다
 words.8|[当{あ}たり前{まえ}]|natural; obvious|selbstverständlich|理所当然|당연하다
@@ -470,7 +470,7 @@ grammar.1|[狭{せま}い ながらも]、 自分{じぶん} の 家{いえ} が
 grammar.1|彼{かれ} は 体{からだ} に 悪{わる}い と [知{し}り ながら]、 たばこ を やめません。|He knows it's bad for him, yet he won't stop smoking.|Obwohl er weiß, dass es ungesund ist, hört er nicht auf zu rauchen.|他明知对身体不好，却不戒烟。|그는 몸에 나쁜 줄 알면서도 담배를 끊지 않아요.
 grammar.1|[残念{ざんねん} ながら]、 今回{こんかい} は 参加{さんか} できません。|Unfortunately, I can't take part this time.|Leider kann ich diesmal nicht teilnehmen.|很遗憾，这次我不能参加。|아쉽지만 이번에는 참가할 수 없어요.
 grammar.1|買{か}い物{もの} の [ついでに]、 郵便局{ゆうびんきょく} に 寄{よ}りました。|While I was out shopping, I dropped in at the post office.|Beim Einkaufen bin ich gleich noch bei der Post vorbeigegangen.|去买东西的时候，顺便去了趟邮局。|장 보는 김에 우체국에 들렀어요.
-grammar.1|コンビニ に [行{い}く ついでに]、 牛乳{ぎゅうにゅう} を 買{か}って きて くれる？|Since you're going to the convenience store, could you get some milk?|Wo du schon zum Konbini gehst, bringst du Milch mit?|你去便利店的话，顺便帮我买瓶牛奶好吗？|편의점 가는 김에 우유 좀 사다 줄래?
+grammar.1|コンビニ に [行{い}く ついでに]、 牛乳{ぎゅうにゅう} を 買{か}って きて くれる？|Since you're going to the convenience store, could you get some milk?|Wo du schon zum Laden an der Ecke gehst, bringst du Milch mit?|你去便利店的话，顺便帮我买瓶牛奶好吗？|편의점 가는 김에 우유 좀 사다 줄래?
 grammar.1|[若{わか}い うちに]、 いろいろ な 国{くに} へ 行{い}って みたい です。|I want to visit lots of countries while I'm young.|Solange ich jung bin, möchte ich viele Länder besuchen.|趁年轻，我想去各个国家看看。|젊을 때 여러 나라에 가 보고 싶어요.
 grammar.1|[温{あたた}かい うちに] 召{め}し上{あ}がって ください。|Please eat it while it's hot.|Bitte essen Sie, solange es noch warm ist.|请趁热吃。|따뜻할 때 드세요.
 grammar.1|[暗{くら}く ならない うちに] 帰{かえ}りましょう。|Let's go home before it gets dark.|Gehen wir nach Hause, bevor es dunkel wird.|趁天还没黑，我们回家吧。|어두워지기 전에 돌아갑시다.
@@ -509,7 +509,7 @@ grammar.2|子{こ}ども の 頃{ころ}、 母{はは} に 野菜{やさい} �
 grammar.2|昨日{きのう} は 部長{ぶちょう} に 遅{おそ}く まで [残業{ざんぎょう} させられました]。|Yesterday the manager made me work overtime until late.|Gestern musste ich auf Anweisung des Abteilungsleiters bis spät Überstunden machen.|昨天被部长要求加班到很晚。|어제는 부장님 때문에 늦게까지 야근을 해야 했어요.
 grammar.2|駅{えき} で 一時間{いちじかん} も [待{ま}たされました]。|I was kept waiting at the station for a whole hour.|Ich musste am Bahnhof eine ganze Stunde warten.|在车站被晾了整整一个小时。|역에서 한 시간이나 기다려야 했어요.
 grammar.2|社長{しゃちょう} は もう [お帰{かえ}り に なりました]。|The company president has already left for the day.|Der Firmenchef ist schon gegangen.|社长已经回去了。|사장님은 벌써 퇴근하셨어요.
-grammar.2|先生{せんせい} が [おっしゃった] とおり に やって みました。|I tried doing it just as you said, sensei.|Ich habe es so gemacht, wie Sie gesagt haben.|我按照老师说的做了。|선생님께서 말씀하신 대로 해 봤어요.
+grammar.2|先生{せんせい} が [おっしゃった] とおり に やって みました。|I tried doing it exactly as you said.|Ich habe es so gemacht, wie Sie gesagt haben.|我按照老师说的做了。|선생님께서 말씀하신 대로 해 봤어요.
 grammar.2|こちら の 資料{しりょう} を [ご覧{らん} ください]。|Please take a look at these materials.|Bitte sehen Sie sich diese Unterlagen an.|请看这份资料。|이 자료를 봐 주십시오.
 grammar.2|明日{あした} 三時{さんじ} に、 そちら に [伺{うかが}います]。|I'll come to your office at three tomorrow.|Ich komme morgen um drei zu Ihnen.|我明天三点去拜访您。|내일 3시에 찾아뵙겠습니다.
 grammar.2|会議{かいぎ} の 日程{にってい} は、 後{のち}ほど メール で [ご連絡{れんらく} します]。|I'll send you the meeting schedule by email later.|Den Termin der Besprechung teile ich Ihnen später per E-Mail mit.|会议日程稍后用邮件通知您。|회의 일정은 나중에 메일로 연락드리겠습니다.
@@ -574,5 +574,5 @@ talk.2|いつも 夜{よる} 遅{おそ}く まで うるさくて、 すみま�
 talk.2|これ、 田舎{いなか} から 送{おく}って きた みかん です。 よかったら どうぞ。|These are mandarins sent from my home town. Help yourself if you like.|Das sind Mandarinen aus meiner Heimat. Bedienen Sie sich gern.|这是老家寄来的橘子，不嫌弃的话请尝尝。|이거 고향에서 보내온 귤이에요. 괜찮으시면 드세요.|わあ、 [いつも すみません]。 いただきます。|Oh, you're always so kind. Thank you.|Oh, Sie sind immer so nett. Danke schön.|哇，总是让您费心了。那我就收下了。|와, 늘 감사해요. 잘 먹겠습니다.
 talk.2|最近{さいきん}、 お子{こ}さん、 大{おお}きく なりました ね。|Your child's really grown lately.|Ihr Kind ist in letzter Zeit richtig groß geworden.|您家孩子最近长大了不少啊。|요즘 아이가 많이 컸네요.|ええ、 [もう すぐ 小学生{しょうがくせい} な ん です] よ。|Yes, she'll be starting primary school soon.|Ja, bald kommt sie schon in die Grundschule.|是啊，马上就要上小学了。|네, 이제 곧 초등학생이에요.
 talk.2|来週{らいしゅう} の 日曜日{にちようび}、 町内{ちょうない} の 掃除{そうじ} が ある そう です よ。|I hear there's a neighbourhood clean-up next Sunday.|Nächsten Sonntag soll es eine Putzaktion im Viertel geben.|听说下个星期天社区要大扫除。|다음 주 일요일에 동네 청소가 있대요.|そう です か。 [何時{なんじ} から です か]。|Oh, really? What time does it start?|Ach so? Ab wie viel Uhr?|是吗？几点开始？|그래요? 몇 시부터예요?
-talk.2|旅行{りょこう} です か。 いい です ね。|Going on a trip? How nice.|Sie verreisen? Wie schön.|去旅行吗？真好啊。|여행 가세요? 좋겠네요.|ええ、 [ちょっと 実家{じっか} まで]。 三日{みっか} ほど 留守{るす} に します。|Yes, just back to my parents' place. I'll be away for about three days.|Ja, nur zu meinen Eltern. Ich bin etwa drei Tage weg.|是啊，回趟老家。大概三天不在家。|네, 잠깐 본가에요. 사흘쯤 집을 비워요.
+talk.2|旅行{りょこう} です か。 いい です ね。|Going on a trip? How nice.|Sie verreisen? Wie schön.|去旅行吗？真好啊。|여행 가세요? 좋겠네요.|ええ、 [ちょっと 実家{じっか} まで]。 三日{みっか} ほど 留守{るす} に します。|Yes, just back to my parents' place. I'll be away for about three days.|Ja, nur zu meinen Eltern. Ich bin etwa drei Tage weg.|是啊，回趟老家。大概三天不在家。|네, 잠깐 본가에 가요. 사흘쯤 집을 비워요.
 talk.2|何{なに} か 困{こま}った こと が あったら、 いつでも 言{い}って ください ね。|If you ever have any problems, just let me know.|Wenn Sie mal ein Problem haben, sagen Sie jederzeit Bescheid.|有什么困难的话，随时跟我说。|무슨 곤란한 일이 있으면 언제든지 말씀하세요.|[そう 言{い}って いただける と 心強{こころづよ}い です]。|It's reassuring to hear you say that.|Es beruhigt mich sehr, dass Sie das sagen.|听您这么说，我心里踏实多了。|그렇게 말씀해 주시니 든든해요.
