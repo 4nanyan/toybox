@@ -1,0 +1,473 @@
+# French B2 (CEFR), written for this repo. Standard metropolitan French (fr-FR) is the base; common Belgian, Swiss
+# and Québec usage is noted in the lessons and notes. Builds on fr-a1, fr-a2 and fr-b1 (no word of their word parts
+# repeats). [brackets] mark the key phrase in French. The course explains in English, German, Chinese, Japanese and
+# Korean.
+# Grammar lines: part|French|English|German|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+# Rows of the ordering exercise never contain guillemets: they would become word tiles of their own.
+@cols fr en de zh-Hans ja ko
+@taught fr
+@title grammar.1|The subjunctive in depth and the past conditional|Subjonctif vertieft und Konditional der Vergangenheit|深入学习虚拟式和条件式过去时|接続法の発展と条件法過去|접속법 심화와 조건법 과거
+@title talk.1|Debates, negotiations and complaints|Debatten, Verhandlungen und Beschwerden|辩论、谈判和投诉|議論・交渉・苦情|토론, 협상, 불만 제기
+# @goal part|example in French|why x5|can x5
+@goal grammar.1|Si j'avais su, je serais venu plus tôt.|At B2 you set conditions, make concessions and talk about what might have been. After à condition que, à moins que or sans que, in a relative clause after le seul or le meilleur, and in the past (qu'il soit venu), French needs the subjunctive. “{ex}” The conditionnel passé carries regrets, reproaches and news that is not yet confirmed.|Auf B2 stellst du Bedingungen, räumst etwas ein und sprichst darüber, was hätte sein können. Nach à condition que, à moins que oder sans que, in einem Relativsatz nach le seul oder le meilleur und in der Vergangenheit (qu'il soit venu) braucht das Französische den Subjonctif. „{ex}“ Das conditionnel passé drückt Bedauern, Vorwürfe und noch nicht bestätigte Nachrichten aus.|到了B2，你要会提条件、做让步，还要谈“本来可能怎样”。在 à condition que、à moins que、sans que 后面，在 le seul、le meilleur 后面的关系从句里，以及表示过去的情况时（qu'il soit venu），法语都要用虚拟式。“{ex}”条件式过去时用来表达后悔、责备和尚未证实的消息。|B2では、条件をつけたり、譲歩したり、「ありえたこと」について話したりします。à condition que、à moins que、sans que のあと、le seul や le meilleur のあとの関係節、そして過去のこと（qu'il soit venu）では、フランス語は接続法を使います。「{ex}」 条件法過去は、後悔、非難、まだ確認されていない情報を表します。|B2에서는 조건을 걸고, 양보하고, '그랬을 수도 있는 일'에 대해 말해요. à condition que, à moins que, sans que 뒤, le seul이나 le meilleur 뒤의 관계절, 그리고 과거의 일(qu'il soit venu)에는 프랑스어가 접속법을 써요. “{ex}” 조건법 과거는 후회, 비난, 아직 확인되지 않은 소식을 나타내요.|Understand and type sentences with the subjunctive after conjunctions (à condition que, pourvu que, à moins que, de peur que, sans que, jusqu'à ce que, quoique, afin que), in relative clauses and in the past; tell where French keeps the indicative (espérer que, après que, il est probable que); and choose the conditionnel passé for regrets, reproaches, unconfirmed news and si + plus-que-parfait.|Sätze mit dem Subjonctif nach Konjunktionen (à condition que, pourvu que, à moins que, de peur que, sans que, jusqu'à ce que, quoique, afin que), in Relativsätzen und in der Vergangenheit verstehen und schreiben; erkennen, wo das Französische beim Indikativ bleibt (espérer que, après que, il est probable que); und das conditionnel passé für Bedauern, Vorwürfe, unbestätigte Nachrichten und si + plus-que-parfait wählen.|能理解并输入带虚拟式的句子：用在连词后面（à condition que、pourvu que、à moins que、de peur que、sans que、jusqu'à ce que、quoique、afin que）、关系从句里和表示过去的情况；分辨法语在哪些地方仍用直陈式（espérer que、après que、il est probable que）；并在表达后悔、责备、未证实的消息和 si + 愈过去时的句子里选用条件式过去时。|接続詞（à condition que、pourvu que、à moins que、de peur que、sans que、jusqu'à ce que、quoique、afin que）のあと、関係節の中、過去のことを表す接続法の文を理解して入力できます。直説法のままの場合（espérer que、après que、il est probable que）を見分け、後悔・非難・未確認の情報・si ＋大過去の文で条件法過去を選べます。|접속사(à condition que, pourvu que, à moins que, de peur que, sans que, jusqu'à ce que, quoique, afin que) 뒤, 관계절 안, 과거의 일을 나타내는 접속법 문장을 이해하고 입력할 수 있어요. 직설법을 그대로 쓰는 경우(espérer que, après que, il est probable que)를 구별하고, 후회·비난·확인되지 않은 소식·si + 대과거 문장에서 조건법 과거를 고를 수 있어요.
+@goal talk.1|Je ne partage pas ton avis : tout dépend de la sécurité.|At B2 you argue your case: you challenge a claim, concede a point without giving in, bargain for a better deal and make a formal complaint until it is settled. “{ex}”|Auf B2 vertrittst du deinen Standpunkt: Du stellst eine Behauptung infrage, gibst einen Punkt zu, ohne nachzugeben, handelst bessere Bedingungen aus und beschwerst dich förmlich, bis die Sache geregelt ist. „{ex}“|到了B2，你要能为自己的观点辩护：质疑别人的说法，承认对方有道理却不让步，谈出更好的条件，并正式投诉直到问题解决。“{ex}”|B2では、自分の立場を主張します。相手の主張に疑問を投げかけ、譲らずに一部を認め、よりよい条件を交渉し、問題が解決するまで正式に苦情を申し立てます。「{ex}」|B2에서는 자기 주장을 펼쳐요. 상대의 주장에 이의를 제기하고, 물러서지 않으면서 일부를 인정하고, 더 나은 조건을 협상하고, 문제가 해결될 때까지 공식적으로 불만을 제기해요. “{ex}”|Understand common lines and choose the right reply when you challenge or qualify an argument, concede a point, ask for evidence, negotiate a price, a deadline or a contract, and make a formal complaint, ask for a refund and turn down an offer that is not enough.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du ein Argument infrage stellst oder relativierst, einen Punkt zugibst, nach Belegen fragst, über einen Preis, eine Frist oder einen Vertrag verhandelst, dich förmlich beschwerst, eine Erstattung verlangst und ein Angebot ablehnst, das nicht reicht.|在质疑或修正别人的论点、承认对方的某一点、要求拿出依据、就价格、期限或合同进行谈判、正式投诉、要求退款以及拒绝不够满意的补偿时，能听懂常用的话并选出合适的回答。|議論に疑問を投げかけたり修正したりするとき、一部を認めるとき、根拠を求めるとき、価格・納期・契約を交渉するとき、正式に苦情を言い、返金を求め、不十分な提案を断るときに、よく使う言葉を理解し、合う返事を選べます。|논점에 이의를 제기하거나 보완할 때, 일부를 인정할 때, 근거를 요구할 때, 가격·납기·계약을 협상할 때, 공식적으로 불만을 제기하고 환불을 요구하고 불충분한 제안을 거절할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|On partira demain, [à condition qu'il fasse] beau.|We'll leave tomorrow, provided the weather is good.|Wir fahren morgen los, vorausgesetzt, das Wetter ist schön.|只要天气好，我们明天就出发。|天気がよければ、明日出発します。|날씨만 좋으면 내일 떠날 거예요.
+grammar.1|Tu peux sortir, [pourvu que tu rentres] avant minuit.|You can go out, as long as you're back before midnight.|Du kannst ausgehen, solange du vor Mitternacht zurück bist.|你可以出去，只要半夜十二点以前回来就行。|夜12時までに帰ってくるなら、出かけてもいいよ。|자정 전에만 들어오면 나가도 돼.
+grammar.1|Je viendrai, [à moins que je ne sois] retenu au bureau.|I'll come, unless I'm kept late at the office.|Ich komme, es sei denn, ich werde im Büro aufgehalten.|我会来的，除非公司有事走不开。|会社で足止めされない限り、行きます。|회사에서 붙잡히지 않는 한 갈게요.
+grammar.1|Il a fermé la porte [de peur que le chat ne sorte].|He shut the door for fear the cat would get out.|Er hat die Tür zugemacht, aus Angst, die Katze könnte hinauslaufen.|他把门关上了，怕猫跑出去。|猫が出ていかないように、彼はドアを閉めました。|그는 고양이가 나갈까 봐 문을 닫았어요.
+grammar.1|Elle est partie [sans que personne la voie].|She left without anyone seeing her.|Sie ist gegangen, ohne dass jemand sie gesehen hat.|她走了，谁也没看见。|彼女はだれにも見られずに出ていきました。|그녀는 아무도 모르게 떠났어요.
+grammar.1|Je resterai ici [jusqu'à ce que tu reviennes].|I'll stay here until you come back.|Ich bleibe hier, bis du zurückkommst.|我会一直在这儿等到你回来。|君が戻ってくるまで、ここにいるよ。|네가 돌아올 때까지 여기 있을게.
+grammar.1|[En attendant que les invités arrivent], on prépare l'apéritif.|While we wait for the guests to arrive, we're getting the drinks ready.|Bis die Gäste kommen, bereiten wir den Aperitif vor.|等客人来的时候，我们先准备开胃酒。|お客さんが来るまでのあいだに、アペリティフの用意をしよう。|손님들이 올 때까지 식전주를 준비하자.
+grammar.1|[Quoiqu'il soit] très jeune, il dirige toute l'équipe.|Although he's very young, he runs the whole team.|Obwohl er sehr jung ist, leitet er das ganze Team.|他虽然很年轻，却领导着整个团队。|彼はとても若いのに、チーム全体を率いています。|그는 아주 젊은데도 팀 전체를 이끌고 있어요.
+grammar.1|Je vous envoie le plan [afin que vous trouviez] la salle facilement.|I'm sending you the map so that you can find the room easily.|Ich schicke Ihnen den Plan, damit Sie den Raum leicht finden.|我把平面图发给您，好让您容易找到会议室。|会場がすぐわかるように、地図をお送りします。|회의실을 쉽게 찾으실 수 있도록 약도를 보내 드릴게요.
+grammar.1|Parle lentement, [de sorte qu'elle te comprenne].|Speak slowly so that she understands you.|Sprich langsam, sodass sie dich versteht.|说慢一点，好让她听得懂。|彼女にわかるように、ゆっくり話して。|그녀가 알아들을 수 있게 천천히 말해.
+grammar.1|C'est [le seul restaurant qui soit] ouvert le lundi.|It's the only restaurant that's open on Mondays.|Das ist das einzige Restaurant, das montags geöffnet hat.|这是唯一一家星期一营业的餐厅。|月曜日に開いている唯一のレストランです。|월요일에 문을 여는 유일한 식당이에요.
+grammar.1|C'est le meilleur film [que j'aie jamais vu].|It's the best film I've ever seen.|Das ist der beste Film, den ich je gesehen habe.|这是我看过的最好的电影。|今まで見た中で最高の映画です。|지금까지 본 영화 중에 최고예요.
+grammar.1|Je cherche un appartement [qui soit] proche de la gare.|I'm looking for a flat that's close to the station.|Ich suche eine Wohnung, die nah am Bahnhof liegt.|我在找一套离火车站近的公寓。|駅に近いアパートを探しています。|역에서 가까운 아파트를 찾고 있어요.
+grammar.1|Il n'y a personne [qui puisse] m'aider ?|Isn't there anyone who can help me?|Gibt es niemanden, der mir helfen kann?|没有人能帮我吗？|だれか手伝ってくれる人はいませんか。|저를 도와줄 수 있는 사람이 아무도 없나요?
+grammar.1|Connaissez-vous quelqu'un [qui sache] parler japonais ?|Do you know anyone who can speak Japanese?|Kennen Sie jemanden, der Japanisch spricht?|您认识会说日语的人吗？|日本語が話せる人をご存じありませんか。|일본어를 할 줄 아는 사람을 아세요?
+grammar.1|Vous êtes la première personne [qui m'ait] remercié aujourd'hui.|You're the first person who has thanked me today.|Sie sind heute der erste Mensch, der sich bei mir bedankt hat.|您是今天第一个向我道谢的人。|今日お礼を言ってくれたのは、あなたが初めてです。|오늘 저한테 고맙다고 한 사람은 당신이 처음이에요.
+grammar.1|Je suis ravi que vous [soyez venus].|I'm delighted you came.|Ich freue mich sehr, dass ihr gekommen seid.|你们能来，我真高兴。|来てくれて本当にうれしいです。|와 주셔서 정말 기뻐요.
+grammar.1|Bien qu'il [ait beaucoup travaillé], il a raté son examen.|Although he worked hard, he failed his exam.|Obwohl er viel gelernt hat, ist er durch die Prüfung gefallen.|他虽然很用功，考试还是没及格。|一生懸命勉強したのに、彼は試験に落ちました。|그는 열심히 공부했는데도 시험에 떨어졌어요.
+grammar.1|Je doute qu'elle [ait compris] la question.|I doubt she understood the question.|Ich bezweifle, dass sie die Frage verstanden hat.|我怀疑她没听懂这个问题。|彼女が質問をわかったかどうか疑問です。|그녀가 질문을 이해했는지 의문이에요.
+grammar.1|C'est dommage que vous [n'ayez pas pu] venir.|It's a pity you weren't able to come.|Schade, dass Sie nicht kommen konnten.|您没能来，真遗憾。|いらっしゃれなくて残念でした。|못 오셔서 아쉬웠어요.
+grammar.1|Il est possible qu'il [se soit trompé] d'adresse.|It's possible he got the wrong address.|Es ist möglich, dass er sich in der Adresse geirrt hat.|他可能弄错了地址。|彼は住所を間違えたのかもしれません。|그가 주소를 잘못 알았을 수도 있어요.
+grammar.1|Je ne pense pas qu'ils [soient déjà partis].|I don't think they've left yet.|Ich glaube nicht, dass sie schon gegangen sind.|我觉得他们还没走。|彼らがもう出発したとは思いません。|그들이 벌써 떠났을 것 같지는 않아요.
+grammar.1|Il est probable [qu'il pleuvra] demain.|It will probably rain tomorrow.|Wahrscheinlich regnet es morgen.|明天很可能会下雨。|明日はたぶん雨が降るでしょう。|내일은 비가 올 가능성이 높아요.
+grammar.1|J'espère [que tu as passé] un bon week-end.|I hope you had a good weekend.|Ich hoffe, du hattest ein schönes Wochenende.|希望你周末过得愉快。|いい週末を過ごせたならいいな。|주말 잘 보냈길 바라.
+grammar.1|Après [qu'il est parti], tout le monde s'est mis à rire.|After he left, everyone started laughing.|Nachdem er gegangen war, fingen alle an zu lachen.|他走了以后，大家都笑了起来。|彼が帰ったあと、みんな笑い出しました。|그가 떠난 뒤에 모두 웃기 시작했어요.
+grammar.1|Il me semble [que vous avez] raison.|It seems to me you're right.|Mir scheint, Sie haben recht.|我觉得您说得对。|あなたのおっしゃるとおりだと思います。|선생님 말씀이 맞는 것 같아요.
+grammar.1|[J'aurais dû] t'écouter.|I should have listened to you.|Ich hätte auf dich hören sollen.|我当初应该听你的。|君の言うことを聞くべきだった。|네 말을 들었어야 했어.
+grammar.1|[J'aurais aimé] te voir avant ton départ.|I would have liked to see you before you left.|Ich hätte dich gern vor deiner Abreise gesehen.|真希望在你走之前见你一面。|出発の前に会いたかったな。|네가 떠나기 전에 보고 싶었어.
+grammar.1|[Tu aurais pu] me prévenir !|You could have warned me!|Du hättest mir Bescheid sagen können!|你本来可以提前告诉我的！|前もって言ってくれればよかったのに！|미리 말해 줄 수도 있었잖아!
+grammar.1|À ta place, [je n'aurais pas accepté].|If I'd been you, I wouldn't have accepted.|An deiner Stelle hätte ich nicht zugesagt.|换了我，我就不会答应。|私だったら引き受けなかったな。|나라면 받아들이지 않았을 거야.
+grammar.1|Selon la presse, le ministre [aurait démissionné].|According to the press, the minister has reportedly resigned.|Laut Presse soll der Minister zurückgetreten sein.|据媒体报道，部长已经辞职了。|報道によると、大臣は辞任したもようです。|언론에 따르면 장관이 사임했다고 해요.
+grammar.1|L'incendie [aurait fait] trois blessés.|The fire is said to have injured three people.|Bei dem Brand soll es drei Verletzte gegeben haben.|据说这场火灾造成三人受伤。|火事で3人がけがをしたもようです。|화재로 세 명이 다친 것으로 알려졌어요.
+grammar.1|[Il aurait fallu] réserver plus tôt.|We should have booked earlier.|Man hätte früher reservieren müssen.|早就应该提前预订的。|もっと早く予約しておくべきでした。|더 일찍 예약했어야 했어요.
+grammar.1|Sans ton aide, [nous serions arrivés] en retard.|Without your help, we would have arrived late.|Ohne deine Hilfe wären wir zu spät gekommen.|要不是你帮忙，我们就迟到了。|君の助けがなかったら、遅刻していたよ。|네 도움이 없었으면 우리는 늦었을 거야.
+grammar.1|Si j'avais su, [je serais venu] plus tôt.|If I'd known, I would have come earlier.|Wenn ich das gewusst hätte, wäre ich früher gekommen.|早知道的话，我就早点来了。|知っていたら、もっと早く来たのに。|알았더라면 더 일찍 왔을 텐데.
+grammar.1|[Si tu m'avais appelé], je t'aurais aidé.|If you had called me, I would have helped you.|Wenn du mich angerufen hättest, hätte ich dir geholfen.|要是你给我打了电话，我就会帮你了。|電話してくれていたら、手伝ったのに。|나한테 전화했으면 도와줬을 텐데.
+grammar.1|S'il n'avait pas plu, [nous aurions dîné] dehors.|If it hadn't rained, we would have had dinner outside.|Wenn es nicht geregnet hätte, hätten wir draußen gegessen.|要不是下雨，我们就在外面吃晚饭了。|雨が降らなかったら、外で夕食をとったのに。|비가 안 왔으면 밖에서 저녁을 먹었을 텐데.
+grammar.1|Si j'avais accepté ce poste, [je vivrais] à Lyon aujourd'hui.|If I'd accepted that job, I'd be living in Lyon today.|Wenn ich die Stelle angenommen hätte, würde ich heute in Lyon leben.|要是我当初接受了那个职位，现在就住在里昂了。|あのポストを引き受けていたら、今ごろはリヨンに住んでいるでしょう。|그 자리를 받아들였더라면 지금쯤 리옹에 살고 있을 거예요.
+grammar.1|Si tu étais plus prudent, [tu n'aurais pas eu] cet accident.|If you were more careful, you wouldn't have had that accident.|Wenn du vorsichtiger wärst, hättest du diesen Unfall nicht gehabt.|你要是更小心一点，就不会出这次事故了。|君がもっと慎重な人なら、あんな事故は起こさなかったはずだよ。|네가 더 조심성이 있었으면 그 사고는 안 났을 거야.
+grammar.1|Prends un parapluie [au cas où il pleuvrait].|Take an umbrella in case it rains.|Nimm einen Schirm mit, falls es regnet.|带把伞吧，万一下雨呢。|雨が降るといけないから、傘を持っていきなさい。|비 올지도 모르니까 우산 챙겨.
+talk.1|Les jeunes ne lisent plus du tout, c'est un fait.|Young people don't read at all any more, it's a fact.|Junge Leute lesen überhaupt nicht mehr, das ist eine Tatsache.|年轻人根本不读书了，这是事实。|若者はもう全然本を読まない。それは事実だよ。|젊은 사람들은 이제 책을 전혀 안 읽어. 그건 사실이야.|[C'est un peu exagéré] : ils lisent autrement, sur écran.|That's a bit of an exaggeration: they read differently, on screens.|Das ist ein bisschen übertrieben: Sie lesen anders, am Bildschirm.|这么说有点夸张了：他们只是换了种方式，在屏幕上读。|それはちょっと大げさだよ。読み方が変わって、画面で読んでいるんだ。|그건 좀 과장이야. 읽는 방식이 달라져서 화면으로 읽는 거지.
+talk.1|Selon vous, faut-il interdire les voitures en centre-ville ?|In your view, should cars be banned from the city centre?|Sollte man Ihrer Meinung nach Autos in der Innenstadt verbieten?|您认为应该禁止汽车进入市中心吗？|都心では車を禁止すべきだと思いますか。|도심에서 차량 운행을 금지해야 한다고 보세요?|[Je suis partagé] : c'est bon pour l'air, mais pas pour les commerces.|I'm torn: it's good for the air, but not for the shops.|Ich bin hin- und hergerissen: Für die Luft ist es gut, aber nicht für die Geschäfte.|我很矛盾：这对空气有好处，但对商店不利。|迷うところです。空気にはいいけれど、お店にはよくありません。|저는 생각이 반반이에요. 공기에는 좋지만 상점에는 안 좋거든요.
+talk.1|Tout le monde sait que le nucléaire est dangereux.|Everyone knows nuclear power is dangerous.|Jeder weiß, dass Atomkraft gefährlich ist.|谁都知道核能很危险。|原子力が危険なのはみんな知っているよ。|원자력이 위험하다는 건 다들 알잖아.|[Je ne partage pas ton avis] : tout dépend de la sécurité.|I don't share your view: it all depends on safety.|Da bin ich anderer Meinung: Alles hängt von der Sicherheit ab.|我不同意你的看法：关键在于安全措施。|その意見には賛成できないな。すべては安全対策しだいだよ。|난 생각이 달라. 모든 건 안전에 달려 있어.
+talk.1|Il faut augmenter les impôts des plus riches.|We need to raise taxes on the richest.|Man muss die Steuern für die Reichsten erhöhen.|应该给最富有的人加税。|いちばん裕福な人たちの税金を上げるべきだ。|최고 부자들의 세금을 올려야 해.|[Je te l'accorde], mais il faut aussi éviter qu'ils partent à l'étranger.|I'll grant you that, but we also have to stop them from moving abroad.|Das gebe ich zu, aber man muss auch verhindern, dass sie ins Ausland gehen.|这一点我同意，但也得防止他们跑到国外去。|それは認めるけど、彼らが海外に出ていかないようにもしないとね。|그건 인정해. 하지만 그 사람들이 해외로 떠나지 않게 하는 것도 필요해.
+talk.1|Les écrans sont mauvais pour les enfants, point final.|Screens are bad for children, full stop.|Bildschirme sind schlecht für Kinder, Punkt.|屏幕对孩子有害，没什么好说的。|画面は子どもに悪い。それだけのことだよ。|화면은 아이들한테 나빠. 더 말할 것도 없어.|[Il faut nuancer] : tout dépend de l'usage qu'on en fait.|We need to qualify that: it all depends on how they're used.|Das muss man differenzierter sehen: Es kommt darauf an, wie man sie nutzt.|这要具体分析：关键看怎么使用。|もう少し細かく考えないと。どう使うかによるよ。|좀 더 따져 봐야 해. 어떻게 쓰느냐에 달렸어.
+talk.1|Vous dites que la ville est sale. Sur quoi vous basez-vous ?|You say the town is dirty. What are you basing that on?|Sie sagen, die Stadt ist schmutzig. Worauf stützen Sie sich?|您说这座城市很脏。您有什么依据？|町が汚いとおっしゃいますが、何を根拠にしているんですか。|도시가 더럽다고 하셨는데, 근거가 뭔가요?|[Je m'appuie sur] les chiffres de la mairie.|I'm going by the town hall's figures.|Ich stütze mich auf die Zahlen der Stadtverwaltung.|我的依据是市政府的数据。|市役所の数字をもとにしています。|시청 통계를 근거로 하는 거예요.
+talk.1|Donc, pour vous, la réforme est une erreur ?|So for you, the reform is a mistake?|Für Sie ist die Reform also ein Fehler?|所以在您看来，这项改革是个错误？|つまり、この改革は間違いだということですか。|그러니까 이번 개혁이 잘못이라고 보시는 거죠?|[Ce n'est pas ce que j'ai dit] : je dis qu'elle arrive trop tôt.|That's not what I said: I'm saying it comes too soon.|Das habe ich nicht gesagt: Ich sage, dass sie zu früh kommt.|我没这么说：我是说它来得太早了。|そうは言っていません。時期が早すぎると言っているんです。|그런 말은 안 했어요. 시기가 너무 이르다는 거예요.
+talk.1|Le vélo en ville, c'est trop dangereux.|Cycling in town is too dangerous.|Radfahren in der Stadt ist zu gefährlich.|在城里骑自行车太危险了。|町なかの自転車は危なすぎるよ。|시내에서 자전거 타는 건 너무 위험해.|[Je le reconnais], mais c'est parce qu'il manque des pistes cyclables.|I admit it, but that's because there aren't enough cycle lanes.|Das gebe ich zu, aber das liegt daran, dass Radwege fehlen.|这我承认，但那是因为自行车道不够。|それは認めるよ。でもそれは自転車レーンが足りないからだよ。|그건 인정해. 하지만 자전거 도로가 부족해서 그런 거야.
+talk.1|Bref, vous êtes contre le projet.|In short, you're against the project.|Kurz gesagt, Sie sind gegen das Projekt.|总之，您反对这个项目。|要するに、計画に反対なんですね。|결국 그 계획에 반대하신다는 거죠?|[Loin de là] : je demande seulement qu'on en discute.|Far from it: I'm only asking that we discuss it.|Keineswegs: Ich möchte nur, dass wir darüber sprechen.|根本不是这样，我只是希望大家讨论一下。|とんでもない。話し合おうと言っているだけです。|전혀 그렇지 않아요. 그냥 같이 논의하자는 거예요.
+talk.1|On n'a pas le temps de tout analyser.|We don't have time to analyse everything.|Wir haben keine Zeit, alles zu analysieren.|我们没时间把所有情况都分析一遍。|全部を分析している時間はないよ。|모든 걸 분석할 시간은 없어.|[Il n'empêche que] c'est une décision importante.|All the same, it's an important decision.|Trotzdem ist es eine wichtige Entscheidung.|即便如此，这也是个重要的决定。|それでも、これは大事な決定だよ。|그래도 이건 중요한 결정이야.
+talk.1|Notre prix est de deux mille euros pour l'ensemble.|Our price is two thousand euros for the lot.|Unser Preis liegt bei zweitausend Euro für alles.|全部一共两千欧元。|一式で2,000ユーロになります。|전부 해서 2,000유로입니다.|[C'est au-dessus de] notre budget.|That's above our budget.|Das liegt über unserem Budget.|这超出了我们的预算。|予算を超えています。|저희 예산을 넘어요.
+talk.1|Que proposez-vous, alors ?|What do you suggest, then?|Was schlagen Sie dann vor?|那您有什么建议？|では、どのようなご提案ですか。|그럼 어떻게 하자는 말씀이세요?|[Nous pourrions aller jusqu'à] mille six cents euros.|We could go as high as sixteen hundred euros.|Wir könnten bis eintausendsechshundert Euro gehen.|我们最多可以出到一千六百欧元。|1,600ユーロまでなら出せます。|1,600유로까지는 가능합니다.
+talk.1|Pour cent pièces, nous faisons une remise de dix pour cent.|For a hundred units, we give a ten per cent discount.|Bei hundert Stück geben wir zehn Prozent Rabatt.|订一百件，我们打九折。|100個ご注文いただければ、10パーセント値引きします。|100개를 주문하시면 10퍼센트 할인해 드려요.|[Et si nous en prenions] deux cents ?|And what if we took two hundred?|Und wenn wir zweihundert nehmen würden?|那如果我们订两百件呢？|では、200個ならどうですか。|그럼 200개를 사면요?
+talk.1|Le délai de livraison est de six semaines.|Delivery takes six weeks.|Die Lieferzeit beträgt sechs Wochen.|交货期是六个星期。|納期は6週間です。|납기는 6주입니다.|[Ce n'est pas envisageable] : il nous faut les produits en mai.|That's out of the question: we need the products in May.|Das kommt für uns nicht infrage: Wir brauchen die Ware im Mai.|这不可行：我们五月就需要这批货。|それは無理です。5月には製品が必要なんです。|그건 곤란해요. 5월에는 제품이 있어야 하거든요.
+talk.1|Nous ne pouvons pas baisser le prix davantage.|We can't lower the price any further.|Wir können den Preis nicht weiter senken.|价格我们没法再降了。|これ以上は値下げできません。|가격을 더 내릴 수는 없어요.|[Dans ce cas], pourriez-vous inclure l'installation ?|In that case, could you include installation?|Könnten Sie in diesem Fall die Installation mit einschließen?|既然这样，能不能把安装也包括在内？|それなら、設置も含めていただけますか。|그렇다면 설치까지 포함해 주실 수 있나요?
+talk.1|Nous voulons un contrat d'un an minimum.|We want a contract of at least a year.|Wir wollen einen Vertrag über mindestens ein Jahr.|我们要求合同至少签一年。|契約は最低1年でお願いしたいです。|계약은 최소 1년으로 하고 싶습니다.|[Trouvons un compromis] : six mois, renouvelables.|Let's find a compromise: six months, renewable.|Lassen Sie uns einen Kompromiss finden: sechs Monate, verlängerbar.|我们折中一下吧：先签六个月，可以续签。|間を取りましょう。6か月で、更新可能ということで。|절충합시다. 6개월로 하고 갱신 가능하게요.
+talk.1|C'est notre dernière offre.|This is our final offer.|Das ist unser letztes Angebot.|这是我们的最后报价。|これが最終のご提案です。|이게 저희 마지막 제안입니다.|[Laissez-moi en parler à] ma direction.|Let me talk it over with my management.|Lassen Sie mich mit meiner Geschäftsleitung darüber sprechen.|让我跟领导商量一下。|上の者と相談させてください。|제 상사와 상의해 보겠습니다.
+talk.1|Alors, nous sommes d'accord sur les conditions ?|So, are we agreed on the terms?|Sind wir uns also über die Bedingungen einig?|那么，条件我们就谈妥了？|では、条件はこれで合意ということでよろしいですか。|그럼 조건은 합의된 거죠?|[Sur le principe, oui], mais je veux le voir par écrit.|In principle, yes, but I want it in writing.|Im Prinzip ja, aber ich will es schriftlich haben.|原则上同意，但我要书面的。|原則としてはそうですが、書面で確認したいです。|원칙적으로는 그래요. 하지만 서면으로 받고 싶어요.
+talk.1|Vous pouvez payer en trois fois si vous voulez.|You can pay in three instalments if you like.|Sie können auch in drei Raten zahlen, wenn Sie möchten.|您愿意的话，可以分三期付款。|ご希望なら3回払いもできますよ。|원하시면 3회 분할로 내셔도 돼요.|[Ça m'arrangerait] beaucoup, merci.|That would suit me very well, thank you.|Das käme mir sehr entgegen, danke.|那对我太方便了，谢谢。|それは本当に助かります。ありがとうございます。|그러면 정말 좋겠어요, 감사합니다.
+talk.1|Je ne peux pas accepter moins de trois mille euros.|I can't accept less than three thousand euros.|Unter dreitausend Euro kann ich nicht gehen.|少于三千欧元我不能接受。|3,000ユーロ未満ではお受けできません。|3,000유로 미만으로는 받아들일 수 없어요.|[Coupons la poire en deux] : deux mille cinq cents.|Let's split the difference: two thousand five hundred.|Treffen wir uns in der Mitte: zweitausendfünfhundert.|那我们各让一步：两千五百。|間を取って2,500にしましょう。|반반 양보해서 2,500으로 하죠.
+talk.1|Service clients, bonjour. Que puis-je pour vous ?|Customer service, hello. How can I help you?|Kundenservice, guten Tag. Was kann ich für Sie tun?|您好，这里是客服中心。有什么可以帮您？|お客様センターでございます。どのようなご用件でしょうか。|고객 센터입니다. 무엇을 도와드릴까요?|[Je vous appelle au sujet de] ma commande du 3 mars.|I'm calling about my order of 3 March.|Ich rufe wegen meiner Bestellung vom 3. März an.|我打电话是为了我三月三号的订单。|3月3日の注文の件でお電話しました。|3월 3일 주문 건으로 전화드렸어요.
+talk.1|Quel est le problème exactement ?|What exactly is the problem?|Was genau ist das Problem?|具体是什么问题？|具体的にはどのような問題でしょうか。|정확히 어떤 문제인가요?|[L'appareil est tombé en panne] au bout d'une semaine.|The machine broke down after a week.|Das Gerät ist nach einer Woche kaputtgegangen.|机器用了一个星期就坏了。|1週間で機械が故障したんです。|기기가 일주일 만에 고장 났어요.
+talk.1|Avez-vous essayé de le redémarrer ?|Have you tried restarting it?|Haben Sie versucht, es neu zu starten?|您试过重启吗？|再起動はお試しになりましたか。|다시 켜 보셨나요?|[Évidemment], et ça ne change rien.|Of course, and it makes no difference.|Natürlich, und es ändert nichts.|当然试过了，可是没用。|もちろんです。でも何も変わりません。|당연하죠. 그래도 똑같아요.
+talk.1|Nous pouvons vous proposer un bon d'achat.|We can offer you a voucher.|Wir können Ihnen einen Gutschein anbieten.|我们可以给您一张购物券。|商品券をお出しすることができます。|상품권을 드릴 수 있습니다.|[Je souhaiterais plutôt être remboursé].|I'd rather have a refund.|Mir wäre eine Rückerstattung lieber.|我更希望退款。|できれば返金していただきたいのですが。|저는 환불을 받고 싶은데요.
+talk.1|Malheureusement, la garantie ne couvre pas ce problème.|Unfortunately, the warranty doesn't cover this problem.|Leider deckt die Garantie dieses Problem nicht ab.|很遗憾，这个问题不在保修范围内。|申し訳ありませんが、この故障は保証の対象外です。|죄송하지만 이 문제는 보증 대상이 아니에요.|[Je ne peux pas me contenter de] cette réponse.|I can't accept that answer.|Mit dieser Antwort kann ich mich nicht zufriedengeben.|我不能接受这样的答复。|そのお答えでは納得できません。|그런 답변으로는 납득할 수 없어요.
+talk.1|Je comprends votre mécontentement, madame.|I understand your dissatisfaction, madam.|Ich verstehe Ihren Ärger.|女士，我理解您的不满。|ご不満はごもっともです。|고객님, 불만스러우신 거 이해합니다.|[Je demande à parler à] un responsable.|I'm asking to speak to a manager.|Ich möchte mit einem Verantwortlichen sprechen.|我要求跟负责人谈。|責任者の方と話をさせてください。|책임자와 통화하고 싶어요.
+talk.1|Le responsable n'est pas disponible aujourd'hui.|The manager isn't available today.|Der Verantwortliche ist heute nicht erreichbar.|负责人今天不在。|責任者は本日不在でございます。|책임자는 오늘 자리에 안 계세요.|[Je vais donc saisir] le médiateur de la consommation.|Then I'm going to take it to the consumer ombudsman.|Dann wende ich mich an die Verbraucherschlichtungsstelle.|那我就去找消费纠纷调解机构。|それでは、消費者調停委員に申し立てます。|그럼 소비자 분쟁 조정 기관에 신청하겠습니다.
+talk.1|Votre dossier sera traité sous quarante-huit heures.|Your case will be dealt with within forty-eight hours.|Ihr Anliegen wird innerhalb von 48 Stunden bearbeitet.|您的问题会在四十八小时内处理。|48時間以内に対応いたします。|48시간 이내에 처리해 드리겠습니다.|[J'attends une réponse écrite], s'il vous plaît.|I expect a written reply, please.|Ich erwarte bitte eine schriftliche Antwort.|我希望得到书面答复。|書面での回答をお願いします。|서면으로 답변 부탁드려요.
+talk.1|Nous sommes vraiment désolés pour ce désagrément.|We're really sorry for the inconvenience.|Wir entschuldigen uns vielmals für die Unannehmlichkeiten.|给您带来不便，我们深表歉意。|ご迷惑をおかけして、誠に申し訳ございません。|불편을 드려 정말 죄송합니다.|[Ce n'est pas la première fois que] ça arrive.|It's not the first time this has happened.|Es ist nicht das erste Mal, dass so etwas passiert.|这已经不是第一次了。|こういうことは初めてじゃありませんよ。|이런 일이 처음이 아니에요.
+talk.1|Pour vous dédommager, nous vous offrons la livraison.|To make up for it, we're giving you free delivery.|Als Entschädigung übernehmen wir die Lieferkosten.|作为补偿，我们给您免运费。|おわびとして、配送料を無料にいたします。|보상으로 배송비를 무료로 해 드릴게요.|[C'est la moindre des choses].|It's the least you can do.|Das ist ja wohl das Mindeste.|这是应该的。|それくらいは当然でしょう。|그 정도는 당연하죠.
+# Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article. A noun after l'
+# shows its French gender in the meanings: (m.)/(f.) in English and German, （阳性）/（阴性）, （男性名詞）/（女性名詞）,
+# (남성 명사)/(여성 명사).
+@title words.1|Work, business and the economy|Arbeit, Unternehmen und Wirtschaft|工作、企业和经济|仕事・ビジネス・経済|일, 비즈니스, 경제
+@title words.2|Science, technology and the environment|Wissenschaft, Technik und Umwelt|科学、技术和环境|科学・技術・環境|과학, 기술, 환경
+@title words.3|Politics, law and society|Politik, Recht und Gesellschaft|政治、法律和社会|政治・法律・社会|정치, 법, 사회
+@title words.4|Media, culture and the arts|Medien, Kultur und Kunst|媒体、文化和艺术|メディア・文化・芸術|미디어, 문화, 예술
+@title words.5|Health, psychology and relationships|Gesundheit, Psychologie und Beziehungen|健康、心理和人际关系|健康・心理・人間関係|건강, 심리, 인간관계
+@title words.6|Connectors, abstract verbs and expressions|Konnektoren, abstrakte Verben und Wendungen|连接词、抽象动词和惯用表达|つなぎの言葉・抽象的な動詞・表現|연결어, 추상 동사, 표현
+@goal words.1|la croissance, le pouvoir d'achat|The economy is in every news bulletin and in every meeting: {ex}, la faillite, le licenciement. With these 50 words you can follow business news, describe how a company is doing and discuss a change of career.|Die Wirtschaft kommt in jeder Nachrichtensendung und in jeder Besprechung vor: {ex}, la faillite, le licenciement. Mit diesen 50 Wörtern kannst du Wirtschaftsnachrichten folgen, beschreiben, wie es einer Firma geht, und über einen Berufswechsel sprechen.|每条新闻、每次开会都离不开经济：{ex}、la faillite、le licenciement。学会这50个词，你就能看懂经济新闻，说明一家公司的经营状况，还能讨论转行的事。|経済の話は、どのニュースにもどの会議にも出てきます：{ex}、la faillite、le licenciement。この50語で、経済ニュースを理解し、会社の状況を説明し、キャリアチェンジについて話し合えます。|경제 이야기는 모든 뉴스와 모든 회의에 나와요: {ex}, la faillite, le licenciement. 이 50개 단어면 경제 뉴스를 이해하고, 회사 상황을 설명하고, 직업 전환에 대해 이야기할 수 있어요.|Recognise and type 50 words for growth and prices, companies and their results, money and loans, the job market and trade.|50 Wörter für Wachstum und Preise, Unternehmen und ihre Ergebnisse, Geld und Kredite, den Arbeitsmarkt und den Handel erkennen und schreiben.|认出并输入50个关于经济增长和物价、企业及其业绩、资金和贷款、劳动力市场和贸易的词。|成長と物価、企業とその業績、お金とローン、労働市場、貿易についての50語を見分け、入力できます。|성장과 물가, 기업과 실적, 돈과 대출, 노동 시장, 무역에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|l'empreinte carbone, la biodiversité|Science and the climate are in the headlines every week: {ex}, la canicule, les gaz à effet de serre. Learn the words of research, technology and the environment and you can follow a report or a debate on them.|Wissenschaft und Klima stehen jede Woche in den Schlagzeilen: {ex}, la canicule, les gaz à effet de serre. Lerne die Wörter für Forschung, Technik und Umwelt, dann kannst du einem Bericht oder einer Debatte darüber folgen.|科学和气候每周都上头条：{ex}、la canicule、les gaz à effet de serre。学会关于科研、技术和环境的词，你就能看懂相关的报道，听懂相关的辩论。|科学と気候は毎週のように見出しになります：{ex}、la canicule、les gaz à effet de serre。研究、技術、環境の言葉を覚えれば、それについての報道や議論についていけます。|과학과 기후는 매주 헤드라인에 올라요: {ex}, la canicule, les gaz à effet de serre. 연구, 기술, 환경에 관한 단어를 익히면 관련 보도나 토론을 따라갈 수 있어요.|Recognise and type 50 words for research and discoveries, digital technology, energy, the climate and waste.|50 Wörter für Forschung und Entdeckungen, digitale Technik, Energie, Klima und Abfall erkennen und schreiben.|认出并输入50个关于研究和发现、数字技术、能源、气候和废弃物的词。|研究と発見、デジタル技術、エネルギー、気候、ごみについての50語を見分け、入力できます。|연구와 발견, 디지털 기술, 에너지, 기후, 쓰레기에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.3|le projet de loi, le scrutin|Public life has precise words, and the news uses them every day: {ex}, le procès, la laïcité. With these you can follow French politics, a trial or a debate about society.|Das öffentliche Leben hat genaue Wörter, und die Nachrichten benutzen sie jeden Tag: {ex}, le procès, la laïcité. Mit ihnen kannst du der französischen Politik, einem Prozess oder einer Gesellschaftsdebatte folgen.|公共生活有一套精确的用词，新闻里天天都在用：{ex}、le procès、la laïcité。学会这些词，你就能看懂法国政治、一场审判或一场社会议题的辩论。|公の場には正確な言葉があり、ニュースで毎日使われています：{ex}、le procès、la laïcité。これらの言葉で、フランスの政治や裁判、社会問題の議論についていけます。|공적인 삶에는 정확한 단어가 있고, 뉴스는 매일 그 단어를 써요: {ex}, le procès, la laïcité. 이 단어들로 프랑스 정치, 재판, 사회 문제 토론을 따라갈 수 있어요.|Recognise and type 50 words for institutions and elections, justice, rights and inequality, and Europe and the world.|50 Wörter für Institutionen und Wahlen, Justiz, Rechte und Ungleichheit sowie Europa und die Welt erkennen und schreiben.|认出并输入50个关于国家机构和选举、司法、权利和不平等以及欧洲和世界的词。|制度と選挙、司法、権利と不平等、ヨーロッパと世界についての50語を見分け、入力できます。|제도와 선거, 사법, 권리와 불평등, 유럽과 세계에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|la une, le long métrage|Newspapers, films, books and the stage each have their own words: {ex}, la mise en scène, la maison d'édition. With them you can read the culture pages and give a real opinion on a book or a show.|Zeitungen, Filme, Bücher und Bühne haben jeweils ihre eigenen Wörter: {ex}, la mise en scène, la maison d'édition. Mit ihnen kannst du den Kulturteil lesen und eine echte Meinung zu einem Buch oder einer Aufführung äußern.|报纸、电影、书籍和舞台各有各的用词：{ex}、la mise en scène、la maison d'édition。学会它们，你就能读懂文化版，对一本书或一场演出说出像样的看法。|新聞、映画、本、舞台には、それぞれの言葉があります：{ex}、la mise en scène、la maison d'édition。これで文化面を読み、本や舞台についてきちんと意見を言えます。|신문, 영화, 책, 무대에는 저마다의 단어가 있어요: {ex}, la mise en scène, la maison d'édition. 이 단어들로 문화면을 읽고 책이나 공연에 대해 제대로 의견을 말할 수 있어요.|Recognise and type 50 words for the press, cinema, the stage and music, books and publishing, and judging a work.|50 Wörter für Presse, Kino, Bühne und Musik, Bücher und Verlage sowie die Bewertung eines Werks erkennen und schreiben.|认出并输入50个关于报刊、电影、舞台和音乐、图书和出版以及评价作品的词。|新聞・雑誌、映画、舞台と音楽、本と出版、作品の評価についての50語を見分け、入力できます。|신문·잡지, 영화, 무대와 음악, 책과 출판, 작품 평가에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.5|la confiance en soi, le malentendu|At B2 you talk about the mind as well as the body: {ex}, l'épuisement professionnel, le deuil. These words let you describe feelings and relationships with nuance and understand a doctor or a health article.|Auf B2 sprichst du über die Psyche ebenso wie über den Körper: {ex}, l'épuisement professionnel, le deuil. Mit diesen Wörtern beschreibst du Gefühle und Beziehungen differenziert und verstehst einen Arzt oder einen Gesundheitsartikel.|到了B2，你不仅谈身体，也谈心理：{ex}、l'épuisement professionnel、le deuil。这些词让你能细致地描述情感和人际关系，也能听懂医生的话、看懂健康类文章。|B2では、体だけでなく心についても話します：{ex}、l'épuisement professionnel、le deuil。これらの言葉で、気持ちや人間関係を細やかに表し、医師の話や健康の記事を理解できます。|B2에서는 몸뿐 아니라 마음에 대해서도 이야기해요: {ex}, l'épuisement professionnel, le deuil. 이 단어들로 감정과 인간관계를 섬세하게 표현하고, 의사의 말이나 건강 기사를 이해할 수 있어요.|Recognise and type 50 words for mental health, character and feelings, couples and the people around you, medical care and a healthy life.|50 Wörter für psychische Gesundheit, Charakter und Gefühle, Paarbeziehungen und Umfeld, ärztliche Versorgung und gesunde Lebensweise erkennen und schreiben.|认出并输入50个关于心理健康、性格和情感、伴侣和身边的人、医疗和健康生活的词。|心の健康、性格と気持ち、カップルと周りの人、医療、健康な暮らしについての50語を見分け、入力できます。|정신 건강, 성격과 감정, 연인과 주변 사람, 의료, 건강한 생활에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.6|en outre, quant à, dès lors|B2 French holds a line of thought together: {ex}. These connectors, and verbs such as susciter, constater and remettre en question, are what make an essay, a report or a debate sound structured.|Französisch auf B2 hält einen Gedankengang zusammen: {ex}. Diese Konnektoren und Verben wie susciter, constater und remettre en question sorgen dafür, dass ein Aufsatz, ein Bericht oder eine Debatte strukturiert klingt.|B2水平的法语能把思路连贯起来：{ex}。这些连接词，加上 susciter、constater、remettre en question 这样的动词，能让文章、报告或辩论显得条理分明。|B2のフランス語は、考えの流れをまとめます：{ex}。こうしたつなぎの言葉と、susciter、constater、remettre en question などの動詞があると、作文や報告、議論が筋道立って聞こえます。|B2 프랑스어는 생각의 흐름을 하나로 엮어요: {ex}. 이런 연결어와 susciter, constater, remettre en question 같은 동사가 있어야 글, 보고서, 토론이 체계적으로 들려요.|Recognise and type 50 B2 connectors, abstract verbs and set expressions for adding, contrasting, concluding and nuancing an argument.|50 Konnektoren, abstrakte Verben und feste Wendungen der Stufe B2 erkennen und schreiben, mit denen du ein Argument ergänzt, abgrenzt, abschließt und abstufst.|认出并输入50个B2的连接词、抽象动词和固定表达，用来补充、对比、总结论点以及让论点更有分寸。|論点を付け加え、対比し、まとめ、ニュアンスをつけるためのB2のつなぎの言葉・抽象的な動詞・決まった表現50語を見分け、入力できます。|논점을 덧붙이고, 대비하고, 마무리하고, 뉘앙스를 더하는 B2 연결어, 추상 동사, 관용 표현 50개를 알아보고 입력할 수 있어요.
+words.1|[la croissance]|growth (economic)|das Wachstum|增长|成長|성장
+words.1|[l'inflation]|inflation (f.)|die Inflation (f.)|通货膨胀（阴性）|インフレ（女性名詞）|인플레이션 (여성 명사)
+words.1|[le pouvoir d'achat]|purchasing power|die Kaufkraft|购买力|購買力|구매력
+words.1|[l'entrepreneur]|entrepreneur, business owner (m.)|der Unternehmer (m.)|企业家（阳性）|起業家（男性名詞）|기업가 (남성 명사)
+words.1|[la PME]|small or medium-sized business|das kleine oder mittlere Unternehmen (KMU)|中小企业|中小企業|중소기업
+words.1|[la start-up]|start-up|das Start-up|初创企业|スタートアップ|스타트업
+words.1|[l'investissement]|investment (m.)|die Investition (m.)|投资（阳性）|投資（男性名詞）|투자 (남성 명사)
+words.1|[la Bourse]|stock exchange|die Börse|股市|株式市場|증권 거래소
+words.1|[la faillite]|bankruptcy|die Pleite, die Insolvenz|破产|倒産|파산
+words.1|[le bénéfice]|profit|der Gewinn|利润|利益|이익
+words.1|[la perte]|loss|der Verlust|亏损|損失|손실
+words.1|[la dette]|debt|die Schulden|债务|借金、負債|빚, 부채
+words.1|[l'emprunt]|loan (money borrowed) (m.)|der Kredit, das Darlehen (m.)|贷款（阳性）|借入金、ローン（男性名詞）|대출 (남성 명사)
+words.1|[le taux d'intérêt]|interest rate|der Zinssatz|利率|金利|금리
+words.1|[le marché du travail]|job market|der Arbeitsmarkt|劳动力市场|労働市場|노동 시장
+words.1|[le recrutement]|recruitment, hiring|die Personalgewinnung|人员招聘|採用|채용
+words.1|[le licenciement]|dismissal, redundancy|die Entlassung|解雇|解雇|해고
+words.1|[la reconversion]|career change, retraining|die Umschulung, der Berufswechsel|转行|キャリアチェンジ|직업 전환
+words.1|[le cadre]|executive, manager (in a company)|die Führungskraft|公司管理人员|管理職|관리직
+words.1|[le dirigeant]|business leader, head|der Unternehmensleiter|企业领导人|経営者|경영자
+words.1|[le siège social]|head office|der Firmensitz|总部|本社|본사
+words.1|[la filiale]|subsidiary|die Tochtergesellschaft|子公司|子会社|자회사
+words.1|[la mondialisation]|globalisation|die Globalisierung|全球化|グローバル化|세계화
+words.1|[la délocalisation]|moving production abroad, offshoring|die Verlagerung ins Ausland|生产外移|海外移転|해외 이전
+words.1|[l'exportation]|export (f.)|der Export (f.)|出口（阴性）|輸出（女性名詞）|수출 (여성 명사)
+words.1|[l'importation]|import (f.)|der Import (f.)|进口（阴性）|輸入（女性名詞）|수입 (여성 명사)
+words.1|[la consommation]|consumption|der Konsum, der Verbrauch|消费|消費|소비
+words.1|[le consommateur]|consumer|der Verbraucher|消费者|消費者|소비자
+words.1|[la rentabilité]|profitability|die Rentabilität|盈利能力|収益性|수익성
+words.1|[rentable]|profitable|rentabel|赚钱的|採算が取れる|수익이 나는
+words.1|[le devis]|quote, estimate (of a price)|der Kostenvoranschlag|报价单|見積もり|견적서
+words.1|[le bilan]|assessment, review; balance sheet|die Bilanz|总结；资产负债表|総括、決算|결산, 총평
+words.1|[l'échéance]|due date, deadline for payment (f.)|der Fälligkeitstermin (f.)|到期日（阴性）|支払期日、満期（女性名詞）|만기 (여성 명사)
+words.1|[la hausse]|rise, increase|der Anstieg|上涨|上昇|상승
+words.1|[la baisse]|fall, drop|der Rückgang|下降|低下|하락
+words.1|[le SMIC]|minimum wage (in France)|der Mindestlohn (in Frankreich)|（法国的）最低工资|（フランスの）最低賃金|(프랑스의) 최저 임금
+words.1|[l'indemnité]|allowance, compensation (f.)|die Entschädigung, die Zulage (f.)|赔偿金、津贴（阴性）|手当、補償金（女性名詞）|수당, 보상금 (여성 명사)
+words.1|[le chômeur]|unemployed person|der Arbeitslose|失业者|失業者|실업자
+words.1|[l'intérim]|temporary work, temping (m.)|die Zeitarbeit (m.)|派遣工作（阳性）|派遣の仕事（男性名詞）|파견 근무 (남성 명사)
+words.1|[la main-d'œuvre]|workforce, labour|die Arbeitskräfte|劳动力|労働力|노동력
+words.1|[le savoir-faire]|know-how|das Know-how|专业技能|ノウハウ|노하우
+words.1|[l'atout]|asset, strong point (m.)|der Trumpf, der Vorteil (m.)|优势（阳性）|強み（男性名詞）|강점 (남성 명사)
+words.1|[la gestion]|management, running (of a business)|die Verwaltung, das Management|管理|管理、運営|관리, 운영
+words.1|[le partenariat]|partnership|die Partnerschaft|合作关系|提携|제휴
+words.1|[le rendement]|yield, return; efficiency|der Ertrag, die Leistung|收益率；效率|利回り、効率|수익률, 효율
+words.1|[la productivité]|productivity|die Produktivität|生产率|生産性|생산성
+words.1|[investir]|to invest|investieren|进行投资|投資する|투자하다
+words.1|[financer]|to finance, fund|finanzieren|资助|資金を出す|자금을 대다
+words.1|[la subvention]|subsidy, grant|die Subvention, der Zuschuss|政府补助|補助金|보조금
+words.1|[la fiscalité]|taxation, tax system|das Steuersystem|税制|税制|세제
+words.2|[la recherche]|research|die Forschung|研究|研究|연구
+words.2|[le chercheur]|researcher|der Forscher|研究人员|研究者|연구원
+words.2|[la découverte]|discovery|die Entdeckung|发现|発見|발견
+words.2|[l'hypothèse]|hypothesis (f.)|die Hypothese (f.)|假设（阴性）|仮説（女性名詞）|가설 (여성 명사)
+words.2|[le laboratoire]|laboratory|das Labor|实验室|研究所、実験室|실험실
+words.2|[l'échantillon]|sample (m.)|die Probe, die Stichprobe (m.)|样本（阳性）|サンプル（男性名詞）|표본 (남성 명사)
+words.2|[la preuve]|proof, evidence|der Beweis|证据|証拠|증거
+words.2|[démontrer]|to demonstrate, prove|nachweisen|证明|証明する|증명하다
+words.2|[l'innovation]|innovation (f.)|die Innovation (f.)|创新（阴性）|イノベーション（女性名詞）|혁신 (여성 명사)
+words.2|[le brevet]|patent|das Patent|专利|特許|특허
+words.2|[l'algorithme]|algorithm (m.)|der Algorithmus (m.)|算法（阳性）|アルゴリズム（男性名詞）|알고리즘 (남성 명사)
+words.2|[le piratage]|hacking|das Hacken, der Hackerangriff|黑客攻击|ハッキング|해킹
+words.2|[le réseau]|network|das Netz, das Netzwerk|网络|ネットワーク|네트워크
+words.2|[la puce]|chip (electronic)|der Chip|芯片|チップ|칩
+words.2|[l'appareil]|device, appliance (m.)|das Gerät (m.)|设备（阳性）|機器（男性名詞）|기기 (남성 명사)
+words.2|[numériser]|to digitise|digitalisieren|数字化|デジタル化する|디지털화하다
+words.2|[la panne]|breakdown, failure|die Panne, der Ausfall|故障|故障|고장
+words.2|[le panneau solaire]|solar panel|das Solarmodul|太阳能电池板|ソーラーパネル|태양광 패널
+words.2|[l'éolienne]|wind turbine (f.)|das Windrad (f.)|风力发电机（阴性）|風力発電機（女性名詞）|풍력 발전기 (여성 명사)
+words.2|[le nucléaire]|nuclear power|die Atomkraft|核能|原子力|원자력
+words.2|[les gaz à effet de serre]|greenhouse gases|die Treibhausgase|温室气体|温室効果ガス|온실가스
+words.2|[l'empreinte carbone]|carbon footprint (f.)|der CO₂-Fußabdruck (f.)|碳足迹（阴性）|カーボンフットプリント（女性名詞）|탄소 발자국 (여성 명사)
+words.2|[la biodiversité]|biodiversity|die Artenvielfalt|生物多样性|生物多様性|생물 다양성
+words.2|[l'écosystème]|ecosystem (m.)|das Ökosystem (m.)|生态系统（阳性）|生態系（男性名詞）|생태계 (남성 명사)
+words.2|[la déforestation]|deforestation|die Abholzung|森林砍伐|森林破壊|삼림 벌채
+words.2|[la canicule]|heatwave|die Hitzewelle|热浪|猛暑|폭염
+words.2|[la fonte des glaces]|melting of the ice|die Eisschmelze|冰川融化|氷の融解|빙하가 녹는 현상
+words.2|[la montée des eaux]|rising sea levels|der Anstieg des Meeresspiegels|海平面上升|海面上昇|해수면 상승
+words.2|[les matières premières]|raw materials|die Rohstoffe|原材料|原材料|원자재
+words.2|[le gaspillage alimentaire]|food waste|die Lebensmittelverschwendung|食物浪费|食品ロス|음식물 낭비
+words.2|[les emballages]|packaging|die Verpackungen|包装|包装|포장재
+words.2|[jetable]|disposable|Einweg-, wegwerfbar|一次性的|使い捨ての|일회용의
+words.2|[réutilisable]|reusable|wiederverwendbar|可重复使用的|再利用できる|재사용할 수 있는
+words.2|[la sobriété énergétique]|using less energy, energy restraint|der sparsame Energieverbrauch|节约能源|省エネ|에너지 절약
+words.2|[la transition écologique]|ecological transition, green transition|der ökologische Wandel|生态转型|グリーン・トランジション|생태 전환
+words.2|[le carburant]|fuel|der Kraftstoff|燃料|燃料|연료
+words.2|[la voiture électrique]|electric car|das Elektroauto|电动汽车|電気自動車|전기차
+words.2|[la centrale]|power station|das Kraftwerk|发电站|発電所|발전소
+words.2|[le satellite]|satellite|der Satellit|卫星|人工衛星|인공위성
+words.2|[la fusée]|rocket|die Rakete|火箭|ロケット|로켓
+words.2|[la génétique]|genetics|die Genetik|遗传学|遺伝学|유전학
+words.2|[le cerveau]|brain|das Gehirn|大脑|脳|뇌
+words.2|[la molécule]|molecule|das Molekül|分子|分子|분자
+words.2|[l'outil]|tool (m.)|das Werkzeug (m.)|工具（阳性）|道具（男性名詞）|도구 (남성 명사)
+words.2|[mettre au point]|to develop, perfect (a method, a product)|entwickeln|研制|開発する|개발하다
+words.2|[inventer]|to invent|erfinden|发明|発明する|발명하다
+words.2|[le stockage]|storage|die Speicherung|储存|保存|저장
+words.2|[le capteur]|sensor|der Sensor|传感器|センサー|센서
+words.2|[l'avancée]|advance, breakthrough (f.)|der Fortschritt (f.)|进展（阴性）|進歩（女性名詞）|진전 (여성 명사)
+words.2|[polluant]|polluting|umweltschädlich|有污染的|汚染を引き起こす|오염을 일으키는
+words.3|[le chef d'État]|head of state|das Staatsoberhaupt|国家元首|国家元首|국가 원수
+words.3|[le Parlement]|parliament|das Parlament|议会|議会|의회
+words.3|[le Sénat]|Senate|der Senat|参议院|上院|상원
+words.3|[l'Assemblée nationale]|National Assembly (f.)|die Nationalversammlung (f.)|国民议会（阴性）|国民議会（女性名詞）|국민 의회 (여성 명사)
+words.3|[le projet de loi]|bill (a draft law)|der Gesetzentwurf|法案|法案|법안
+words.3|[adopter]|to pass, adopt (a law)|verabschieden|通过|可決する|통과시키다
+words.3|[le scrutin]|ballot, vote|die Abstimmung, der Wahlgang|投票|投票|투표
+words.3|[le candidat]|candidate|der Kandidat|候选人|候補者|후보
+words.3|[la campagne électorale]|election campaign|der Wahlkampf|竞选活动|選挙運動|선거 운동
+words.3|[l'opposition]|opposition (f.)|die Opposition (f.)|反对派（阴性）|野党（女性名詞）|야당 (여성 명사)
+words.3|[la majorité]|majority|die Mehrheit|多数|多数派|다수
+words.3|[le Premier ministre]|Prime Minister|der Premierminister|总理|首相|총리
+words.3|[la réforme]|reform|die Reform|改革|改革|개혁
+words.3|[la mesure]|measure, step|die Maßnahme|措施|措置、対策|조치
+words.3|[le juge]|judge|der Richter|法官|裁判官|판사
+words.3|[le procès]|trial|der Prozess|审判|裁判|재판
+words.3|[l'accusé]|defendant, the accused (m.)|der Angeklagte (m.)|被告（阳性）|被告人（男性名詞）|피고인 (남성 명사)
+words.3|[la victime]|victim|das Opfer|受害者|被害者|피해자
+words.3|[le témoin]|witness|der Zeuge|证人|証人|증인
+words.3|[la peine]|sentence, penalty|die Strafe|刑罚|刑罰|형벌
+words.3|[l'amende]|fine (f.)|die Geldstrafe (f.)|罚款（阴性）|罰金（女性名詞）|벌금 (여성 명사)
+words.3|[le délit]|offence (less serious crime)|das Vergehen|轻罪|軽罪|경범죄
+words.3|[le crime]|serious crime|das Verbrechen|重罪|重罪|중범죄
+words.3|[condamner]|to sentence, condemn|verurteilen|判刑|有罪判決を下す|유죄 판결을 내리다
+words.3|[porter plainte]|to report a crime, press charges|Anzeige erstatten|报案|被害届を出す|고소하다
+words.3|[les droits de l'homme]|human rights|die Menschenrechte|人权|人権|인권
+words.3|[la discrimination]|discrimination|die Diskriminierung|歧视|差別|차별
+words.3|[l'inégalité]|inequality (f.)|die Ungleichheit (f.)|不平等（阴性）|不平等（女性名詞）|불평등 (여성 명사)
+words.3|[la précarité]|insecurity, precariousness (of jobs, housing)|die prekäre Lage|生活不稳定|不安定な生活|불안정한 생활
+words.3|[le sans-abri]|homeless person|der Obdachlose|无家可归的人|ホームレス|노숙인
+words.3|[le logement social]|social housing|die Sozialwohnung|社会住房|公営住宅|공공 임대 주택
+words.3|[les allocations]|benefits (from the state)|die Sozialleistungen|社会福利金|社会保障給付|사회 수당
+words.3|[la Sécurité sociale]|social security (France's state health insurance)|die Sozialversicherung|社会保障|社会保障制度|사회 보장 제도
+words.3|[la laïcité]|secularism (separation of religion and state)|der Laizismus|政教分离|政教分離|정교분리
+words.3|[le manifestant]|demonstrator, protester|der Demonstrant|示威者|デモ参加者|시위 참가자
+words.3|[la mobilisation]|mobilisation|die Mobilisierung|动员|動員|동원
+words.3|[le référendum]|referendum|das Referendum, der Volksentscheid|全民公决|国民投票|국민 투표
+words.3|[la citoyenneté]|citizenship|die Staatsbürgerschaft|公民身份|市民権|시민권
+words.3|[l'immigré]|immigrant (m.)|der Einwanderer (m.)|移民（阳性）|移民（男性名詞）|이민자 (남성 명사)
+words.3|[l'intégration]|integration (f.)|die Integration (f.)|融入（阴性）|統合（女性名詞）|통합 (여성 명사)
+words.3|[la collectivité locale]|local authority|die Kommune, die Gebietskörperschaft|地方政府|地方自治体|지방 자치 단체
+words.3|[l'État]|the State (m.)|der Staat (m.)|国家（阳性）|国家（男性名詞）|국가 (남성 명사)
+words.3|[la frontière]|border|die Grenze|边境|国境|국경
+words.3|[l'Union européenne]|European Union (f.)|die Europäische Union (f.)|欧盟（阴性）|欧州連合（女性名詞）|유럽 연합 (여성 명사)
+words.3|[le traité]|treaty|der Vertrag|条约|条約|조약
+words.3|[le conflit]|conflict|der Konflikt|冲突|紛争|분쟁
+words.3|[la paix]|peace|der Frieden|和平|平和|평화
+words.3|[le sondage]|opinion poll|die Umfrage|民意调查|世論調査|여론 조사
+words.3|[l'opinion publique]|public opinion (f.)|die öffentliche Meinung (f.)|公众舆论（阴性）|世論（女性名詞）|여론 (여성 명사)
+words.3|[l'élu]|elected representative (m.)|der Mandatsträger (m.)|民选代表（阳性）|選挙で選ばれた議員（男性名詞）|선출직 의원 (남성 명사)
+words.4|[le quotidien]|daily newspaper|die Tageszeitung|日报|日刊紙|일간지
+words.4|[l'hebdomadaire]|weekly (magazine) (m.)|die Wochenzeitschrift (m.)|周刊（阳性）|週刊誌（男性名詞）|주간지 (남성 명사)
+words.4|[le rédacteur en chef]|editor-in-chief|der Chefredakteur|主编|編集長|편집장
+words.4|[la une]|front page|die Titelseite|头版|一面|1면
+words.4|[le reportage]|report, feature (in the media)|die Reportage|新闻专题|ルポルタージュ|르포
+words.4|[l'enquête]|investigation, inquiry (f.)|die Untersuchung, die Recherche (f.)|调查（阴性）|調査（女性名詞）|조사 (여성 명사)
+words.4|[la source]|source|die Quelle|消息来源|情報源|출처
+words.4|[la liberté de la presse]|freedom of the press|die Pressefreiheit|新闻自由|報道の自由|언론의 자유
+words.4|[la censure]|censorship|die Zensur|审查制度|検閲|검열
+words.4|[l'audience]|audience, ratings (f.)|die Einschaltquote (f.)|收视率（阴性）|視聴率（女性名詞）|시청률 (여성 명사)
+words.4|[le documentaire]|documentary|der Dokumentarfilm|纪录片|ドキュメンタリー|다큐멘터리
+words.4|[le court métrage]|short film|der Kurzfilm|短片|短編映画|단편 영화
+words.4|[le long métrage]|feature film|der Spielfilm|故事片|長編映画|장편 영화
+words.4|[le tournage]|filming, shoot|die Dreharbeiten|拍摄|撮影|촬영
+words.4|[le scénario]|screenplay, script|das Drehbuch|剧本|脚本|시나리오
+words.4|[les sous-titres]|subtitles|die Untertitel|字幕|字幕|자막
+words.4|[la bande-annonce]|trailer|der Trailer|预告片|予告編|예고편
+words.4|[l'œuvre]|work (of art) (f.)|das Werk (f.)|作品（阴性）|作品（女性名詞）|작품 (여성 명사)
+words.4|[le chef-d'œuvre]|masterpiece|das Meisterwerk|杰作|傑作|걸작
+words.4|[le vernissage]|opening (of an exhibition)|die Vernissage|展览开幕式|展覧会のオープニング|전시회 개막식
+words.4|[le metteur en scène]|director (in the theatre)|der Regisseur (am Theater)|戏剧导演|演出家|연출가
+words.4|[la mise en scène]|staging, production|die Inszenierung|导演手法|演出|연출
+words.4|[la représentation]|performance (of a play)|die Aufführung|演出|公演|공연
+words.4|[la répétition]|rehearsal|die Probe|排练|リハーサル|리허설
+words.4|[les applaudissements]|applause|der Applaus|掌声|拍手|박수
+words.4|[le chef d'orchestre]|conductor|der Dirigent|指挥|指揮者|지휘자
+words.4|[le roman policier]|crime novel, detective story|der Krimi|侦探小说|推理小説|추리 소설
+words.4|[l'auteur]|author (m.)|der Autor (m.)|作者（阳性）|作者（男性名詞）|작가 (남성 명사)
+words.4|[la maison d'édition]|publishing house|der Verlag|出版社|出版社|출판사
+words.4|[le recueil]|collection (of poems, stories)|der Sammelband|文集|作品集|모음집
+words.4|[le chapitre]|chapter|das Kapitel|章|章|(책의) 장
+words.4|[le récit]|story, account|die Erzählung|叙述|物語|서사, 이야기
+words.4|[l'intrigue]|plot (f.)|die Handlung (f.)|情节（阴性）|筋書き（女性名詞）|줄거리 (여성 명사)
+words.4|[le dénouement]|ending, outcome (of a story)|der Ausgang (einer Geschichte)|结局|結末|결말
+words.4|[le genre]|genre|das Genre, die Gattung|类型|ジャンル|장르
+words.4|[la plateforme de streaming]|streaming platform|die Streamingplattform|流媒体平台|動画配信サービス|스트리밍 플랫폼
+words.4|[le chroniqueur]|columnist|der Kolumnist|专栏作家|コラムニスト|칼럼니스트
+words.4|[l'éditorial]|editorial (m.)|der Leitartikel (m.)|社论（阳性）|社説（男性名詞）|사설 (남성 명사)
+words.4|[le droit d'auteur]|copyright|das Urheberrecht|版权|著作権|저작권
+words.4|[le spectateur]|spectator, viewer|der Zuschauer|观众|観客|관객
+words.4|[le lecteur]|reader|der Leser|读者|読者|독자
+words.4|[la tournée]|tour (of a band, a show)|die Tournee|巡演|ツアー、巡業|순회공연
+words.4|[le succès]|success, hit|der Erfolg|成功|成功、ヒット|성공, 히트
+words.4|[l'échec]|failure, flop (m.)|der Misserfolg (m.)|失败（阳性）|失敗（男性名詞）|실패 (남성 명사)
+words.4|[l'artisanat]|crafts, craftsmanship (m.)|das Kunsthandwerk (m.)|手工艺（阳性）|工芸（男性名詞）|공예 (남성 명사)
+words.4|[la mode]|fashion|die Mode|时尚|ファッション|패션
+words.4|[l'architecture]|architecture (f.)|die Architektur (f.)|建筑（阴性）|建築（女性名詞）|건축 (여성 명사)
+words.4|[émouvant]|moving, touching|bewegend|感人的|感動的な|감동적인
+words.4|[divertissant]|entertaining|unterhaltsam|有趣的|楽しめる|재미있는
+words.4|[décevant]|disappointing|enttäuschend|令人失望的|期待外れの|실망스러운
+words.5|[le bien-être]|well-being|das Wohlbefinden|身心健康|幸福感|웰빙
+words.5|[l'épuisement professionnel]|burnout (m.)|das Burn-out (m.)|职业倦怠（阳性）|燃え尽き症候群（男性名詞）|번아웃 (남성 명사)
+words.5|[l'anxiété]|anxiety (f.)|die Ängstlichkeit, die Angst (f.)|焦虑（阴性）|不安（女性名詞）|불안 (여성 명사)
+words.5|[la dépression]|depression|die Depression|抑郁症|うつ病|우울증
+words.5|[le trouble]|disorder (medical)|die Störung|失调|障害|장애
+words.5|[la confiance en soi]|self-confidence|das Selbstvertrauen|自信|自信|자신감
+words.5|[l'estime de soi]|self-esteem (f.)|das Selbstwertgefühl (f.)|自尊心（阴性）|自尊心（女性名詞）|자존감 (여성 명사)
+words.5|[le comportement]|behaviour|das Verhalten|行为|行動|행동
+words.5|[la sensibilité]|sensitivity|die Empfindsamkeit|敏感|感受性|감수성
+words.5|[l'empathie]|empathy (f.)|die Empathie (f.)|同理心（阴性）|共感（女性名詞）|공감 (여성 명사)
+words.5|[la culpabilité]|guilt|das Schuldgefühl|内疚|罪悪感|죄책감
+words.5|[la rancune]|grudge, resentment|der Groll|怨恨|恨み|원한
+words.5|[la méfiance]|mistrust|das Misstrauen|不信任|不信感|불신
+words.5|[la timidité]|shyness|die Schüchternheit|害羞|内気|수줍음
+words.5|[se confier]|to confide (in someone)|sich anvertrauen|吐露心事|打ち明ける|털어놓다
+words.5|[rompre]|to break up (end a relationship)|Schluss machen|分手|（恋人と）別れる|헤어지다
+words.5|[la rupture]|break-up|die Trennung|关系破裂|破局|결별
+words.5|[le conjoint]|spouse, partner|der Ehepartner|配偶|配偶者|배우자
+words.5|[la vie de couple]|life as a couple|das Zusammenleben als Paar|伴侣生活|カップルとしての生活|부부 생활
+words.5|[le PACS]|civil partnership (in France)|die eingetragene Partnerschaft (in Frankreich)|（法国的）民事伴侣关系|（フランスの）民事連帯契約|(프랑스의) 시민 연대 계약
+words.5|[l'entourage]|the people around you (m.)|das Umfeld (m.)|身边的人（阳性）|周りの人たち（男性名詞）|주변 사람들 (남성 명사)
+words.5|[le soutien]|support|die Unterstützung|支持|支え|지지
+words.5|[le malentendu]|misunderstanding|das Missverständnis|误会|誤解|오해
+words.5|[l'épanouissement]|fulfilment, personal growth (m.)|die Entfaltung (m.)|自我实现（阳性）|自己実現（男性名詞）|자아실현 (남성 명사)
+words.5|[le deuil]|grief, mourning|die Trauer|丧亲之痛|喪、悲嘆|애도
+words.5|[le médecin traitant]|GP, family doctor|der Hausarzt|家庭医生|かかりつけ医|주치의
+words.5|[le spécialiste]|specialist (doctor)|der Facharzt|专科医生|専門医|전문의
+words.5|[le diagnostic]|diagnosis|die Diagnose|诊断|診断|진단
+words.5|[le dépistage]|screening (for a disease)|die Vorsorgeuntersuchung|筛查|検診|검진
+words.5|[la prévention]|prevention|die Vorbeugung|预防|予防|예방
+words.5|[l'effet secondaire]|side effect (m.)|die Nebenwirkung (m.)|副作用（阳性）|副作用（男性名詞）|부작용 (남성 명사)
+words.5|[la chirurgie]|surgery|die Chirurgie|外科手术|外科手術|외과 수술
+words.5|[la convalescence]|recovery period, convalescence|die Genesungszeit|康复期|回復期|회복기
+words.5|[chronique]|chronic|chronisch|慢性的|慢性の|만성의
+words.5|[contagieux]|contagious|ansteckend|传染性的|伝染性の|전염성의
+words.5|[l'addiction]|addiction (f.)|die Sucht (f.)|成瘾（阴性）|依存症（女性名詞）|중독 (여성 명사)
+words.5|[le surpoids]|being overweight|das Übergewicht|超重|太りすぎ|과체중
+words.5|[la sédentarité]|sedentary lifestyle|die Bewegungsarmut|久坐不动的生活方式|運動不足の生活|좌식 생활
+words.5|[l'hygiène de vie]|healthy living, lifestyle habits (f.)|die gesunde Lebensweise (f.)|生活习惯（阴性）|生活習慣（女性名詞）|생활 습관 (여성 명사)
+words.5|[la mutuelle]|top-up health insurance|die Zusatzkrankenversicherung|补充医疗保险|補足医療保険|보충 건강 보험
+words.5|[l'arrêt maladie]|sick leave (m.)|die Krankschreibung (m.)|病假（阳性）|病気休暇（男性名詞）|병가 (남성 명사)
+words.5|[soigner]|to treat, care for|behandeln|治疗|治療する|치료하다
+words.5|[se rétablir]|to recover|sich erholen|康复|回復する|회복하다
+words.5|[apaiser]|to soothe, calm|beruhigen|安抚|和らげる|진정시키다
+words.5|[éprouver]|to feel, experience (a feeling)|empfinden|感受到|（感情を）抱く|(감정을) 느끼다
+words.5|[vexé]|offended, hurt|gekränkt|觉得被冒犯的|気を悪くした|기분이 상한
+words.5|[bouleversé]|deeply upset, shaken|erschüttert|深受震撼的|動揺した|큰 충격을 받은
+words.5|[épanoui]|fulfilled, happy|ausgeglichen, erfüllt|充实的|充実した|충만한
+words.5|[rancunier]|resentful, holding grudges|nachtragend|记仇的|根に持つ|뒤끝 있는
+words.5|[bienveillant]|kind, caring|wohlwollend|友善的|思いやりのある|배려심 있는
+words.6|[toutefois]|however|allerdings|不过|しかしながら|그러나
+words.6|[en outre]|moreover, furthermore|zudem, ferner|此外|その上|게다가
+words.6|[de plus]|what's more, in addition|außerdem|而且|さらに|더욱이
+words.6|[par ailleurs]|besides; on another note|im Übrigen|另外|他方で、また|한편
+words.6|[d'une part… d'autre part]|on the one hand… on the other hand|einerseits … andererseits|一方面……另一方面|一方では……他方では|한편으로는… 다른 한편으로는
+words.6|[en fait]|in fact, actually|eigentlich|其实|実は|사실은
+words.6|[or]|now, yet (moving an argument on)|nun aber|然而|ところが|그런데
+words.6|[ainsi]|thus, in this way|so, auf diese Weise|这样|このように|이렇게 하여
+words.6|[dès lors]|from then on; consequently|von da an; folglich|从那时起；因此|それ以来、したがって|그때부터, 따라서
+words.6|[en somme]|in short, all in all|alles in allem|总之|要するに|요컨대
+words.6|[quant à]|as for|was … betrifft|至于|～については|~로 말하자면
+words.6|[en ce qui concerne]|as far as … is concerned|was … angeht|就……而言|～に関しては|~와 관련해서는
+words.6|[face à]|faced with, in the face of|angesichts|面对|～に直面して|~에 직면하여
+words.6|[à force de]|by dint of, by constantly (doing)|durch viel …, durch ständiges …|由于不断地|～を重ねて|거듭한 끝에
+words.6|[au fur et à mesure]|gradually, as you go along|nach und nach|逐步|次第に|차츰
+words.6|[à la rigueur]|if need be, at a push|notfalls|实在不行的话|いざとなれば|정 안 되면
+words.6|[en fin de compte]|in the end, when all is said and done|letzten Endes|归根结底|結局のところ|따지고 보면
+words.6|[tant bien que mal]|after a fashion, somehow or other|mehr schlecht als recht|勉勉强强|どうにかこうにか|그럭저럭
+words.6|[il n'en reste pas moins que]|the fact remains that|das ändert nichts daran, dass|尽管如此，事实仍然是|それでもやはり|그렇다 해도 ~라는 사실은 변함없다
+words.6|[susciter]|to arouse, give rise to|hervorrufen|引起|呼び起こす|불러일으키다
+words.6|[engendrer]|to generate, bring about|erzeugen|产生|生み出す|낳다, 초래하다
+words.6|[favoriser]|to encourage, promote|fördern, begünstigen|促进|後押しする|촉진하다
+words.6|[freiner]|to slow down, hold back|bremsen|抑制|歯止めをかける|억제하다
+words.6|[constater]|to note, observe|feststellen|发现|確認する|확인하다
+words.6|[souligner]|to emphasise, point out|betonen|强调|強調する|강조하다
+words.6|[prendre en compte]|to take into account|berücksichtigen|考虑到|考慮に入れる|감안하다
+words.6|[remettre en question]|to question, call into question|infrage stellen|质疑|問い直す|의문을 제기하다
+words.6|[aboutir à]|to lead to, end in|führen zu|最终导致|（結果に）至る|~에 이르다
+words.6|[parvenir à]|to manage to, succeed in|es schaffen|设法做到|なんとか～できる|해내다
+words.6|[s'avérer]|to turn out, prove to be|sich erweisen|结果证明是|～であると判明する|~로 판명되다
+words.6|[envisager]|to consider, plan|in Betracht ziehen|打算、设想|検討する|고려하다
+words.6|[attribuer]|to attribute; to award|zuschreiben; verleihen|归因于；授予|（原因などを）帰する、与える|(원인을) 돌리다, 수여하다
+words.6|[s'engager]|to commit oneself|sich verpflichten|承诺|約束する、取り組む|약속하다
+words.6|[renoncer à]|to give up|verzichten auf|放弃|あきらめる|포기하다
+words.6|[faire face à]|to cope with, deal with|bewältigen|应对|～に立ち向かう|~에 맞서다
+words.6|[mettre en œuvre]|to implement|umsetzen|实施|実施する|시행하다
+words.6|[avoir tendance à]|to tend to|dazu neigen|往往会|～しがちだ|~하는 경향이 있다
+words.6|[être censé]|to be supposed to|eigentlich sollen|按理应该|～することになっている|~하기로 되어 있다
+words.6|[il est question de]|there is talk of|es ist die Rede von|据说要|～という話が出ている|~라는 얘기가 있다
+words.6|[mettre en évidence]|to highlight, bring to light|hervorheben|突显|浮き彫りにする|부각하다
+words.6|[sans doute]|probably, no doubt|wohl, vermutlich|大概|おそらく|아마
+words.6|[à vrai dire]|to tell the truth|ehrlich gesagt|说实话|実を言うと|솔직히 말하면
+words.6|[en l'occurrence]|in this case, as it happens|in diesem Fall|具体来说|この場合は|이 경우에는
+words.6|[dans la mesure où]|insofar as|insofern als|在……的范围内|～である限りにおいて|~하는 한에서
+words.6|[pour autant]|for all that, even so|deshalb noch lange nicht|并不因此|だからといって|그렇다고 해서
+words.6|[du moins]|at least|zumindest|至少|少なくとも|적어도
+words.6|[notamment]|notably, in particular|insbesondere|尤其|特に|특히
+words.6|[globalement]|on the whole|im Großen und Ganzen|总体上|全体的に|전반적으로
+words.6|[davantage]|more, further|mehr|更加|もっと|더욱
+words.6|[désormais]|from now on|von nun an|从今以后|今後は|앞으로는
+@title grammar.2|Reported speech, the passé simple, participles, emphasis and connectors|Indirekte Rede, Passé simple, Partizipien, Hervorhebung und Konnektoren|间接引语、简单过去时、分词、强调和连接词|間接話法・単純過去・分詞・強調・つなぎの言葉|간접 화법, 단순과거, 분사, 강조, 연결어
+@title talk.2|Meetings, nuance and tact|Besprechungen, Nuancen und Taktgefühl|开会、委婉表达和分寸|会議・微妙な言い回し・気配り|회의, 뉘앙스, 배려
+@goal grammar.2|Il m'a demandé ce qui s'était passé.|At B2 you report exactly what was said, read stories and the press in their own style and put the stress where you want it. “{ex}” Reported speech with every shift of tense and time word, the passé simple of written stories, participles and the gérondif, c'est… qui and ce que…, c'est, pronoun chains with en and y, and connectors such as avoir beau, faute de and si bien que.|Auf B2 gibst du genau wieder, was gesagt wurde, liest Erzählungen und Presse in ihrem eigenen Stil und setzt die Betonung, wohin du willst. „{ex}“ Indirekte Rede mit allen Verschiebungen von Zeiten und Zeitangaben, das Passé simple geschriebener Geschichten, Partizipien und Gérondif, c'est… qui und ce que…, c'est, Pronomenketten mit en und y sowie Konnektoren wie avoir beau, faute de und si bien que.|到了B2，你要能准确转述别人说过的话，按原有的文体读小说和报刊，还要把重点放在你想强调的地方。“{ex}”这里有时态和时间词全面变化的间接引语、书面叙事用的简单过去时、分词和副动词、c'est… qui 和 ce que…, c'est 强调句、带 en 和 y 的代词连用，以及 avoir beau、faute de、si bien que 等连接词。|B2では、言われたことを正確に伝え、物語や新聞をその文体のまま読み、強調したいところを強調します。「{ex}」 時制と時の表現がすべて変わる間接話法、書き言葉の物語の単純過去、分詞とジェロンディフ、c'est… qui や ce que…, c'est の強調構文、en と y を含む代名詞の並び、avoir beau、faute de、si bien que などのつなぎの言葉を学びます。|B2에서는 들은 말을 정확하게 전하고, 소설과 신문을 그 문체 그대로 읽고, 강조하고 싶은 곳에 힘을 줘요. “{ex}” 시제와 시간 표현이 모두 바뀌는 간접 화법, 글로 쓴 이야기의 단순과거, 분사와 제롱디프, c'est… qui와 ce que…, c'est 강조 구문, en과 y가 들어간 대명사 순서, avoir beau, faute de, si bien que 같은 연결어를 배워요.|Understand and type sentences in reported speech with all the shifts (tenses, la veille, le lendemain), recognise the passé simple, choose between participe présent, gérondif and adjectif verbal, put words in focus with c'est… qui/que and ce qui/ce que…, c'est, order pronouns with en and y, and choose connectors of concession, opposition, cause and consequence.|Sätze in indirekter Rede mit allen Verschiebungen (Zeiten, la veille, le lendemain) verstehen und schreiben, das Passé simple erkennen, zwischen participe présent, Gérondif und adjectif verbal wählen, Wörter mit c'est… qui/que und ce qui/ce que…, c'est hervorheben, Pronomen mit en und y richtig anordnen und Konnektoren der Einräumung, des Gegensatzes, des Grundes und der Folge wählen.|能理解并输入时态和时间词（la veille、le lendemain）全面变化的间接引语，认出简单过去时，在现在分词、副动词和动词派生形容词之间做出选择，用 c'est… qui/que 和 ce qui/ce que…, c'est 突出重点，排好带 en 和 y 的代词顺序，并选用表示让步、对立、原因和结果的连接词。|すべての変化（時制、la veille、le lendemain）を伴う間接話法の文を理解して入力し、単純過去を見分け、現在分詞・ジェロンディフ・動詞的形容詞を使い分け、c'est… qui/que や ce qui/ce que…, c'est で強調し、en と y を含む代名詞を正しい順に並べ、譲歩・対立・原因・結果のつなぎの言葉を選べます。|모든 변화(시제, la veille, le lendemain)가 일어나는 간접 화법 문장을 이해하고 입력하고, 단순과거를 알아보고, 현재분사·제롱디프·동사적 형용사를 구별하고, c'est… qui/que와 ce qui/ce que…, c'est로 강조하고, en과 y가 들어간 대명사를 올바른 순서로 놓고, 양보·대립·원인·결과의 연결어를 고를 수 있어요.
+@goal talk.2|Je n'irais pas jusqu'à dire ça.|At work, B2 means running and following meetings; in conversation it means saying exactly how sure you are, giving feedback with tact and reacting to news. “{ex}”|Bei der Arbeit heißt B2, Besprechungen zu leiten und ihnen zu folgen; im Gespräch heißt es, genau zu sagen, wie sicher du dir bist, taktvoll Rückmeldung zu geben und auf Neuigkeiten zu reagieren. „{ex}“|在工作中，B2意味着能主持会议、跟上会议；在交谈中，意味着能准确说出自己有多大把握，有分寸地提意见，并对消息作出反应。“{ex}”|仕事でのB2とは、会議を進め、会議についていけることです。会話では、どのくらい確かかを正確に言い、気配りをしながら意見を伝え、ニュースに反応できることです。「{ex}」|직장에서 B2란 회의를 진행하고 따라갈 수 있다는 뜻이고, 대화에서는 얼마나 확신하는지 정확히 말하고, 배려하며 의견을 전하고, 소식에 반응할 수 있다는 뜻이에요. “{ex}”|Understand common lines and choose the right reply when you open, run and sum up a meeting, interrupt politely, take on a task or a deadline, hedge and qualify what you say, soften criticism, and react to news, rumours and guesses.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du eine Besprechung eröffnest, leitest und zusammenfasst, höflich unterbrichst, eine Aufgabe oder Frist übernimmst, deine Aussagen abschwächst und einschränkst, Kritik abfederst und auf Neuigkeiten, Gerüchte und Vermutungen reagierst.|在开会、主持会议和总结会议，礼貌地打断别人，接下任务或期限，委婉、有保留地表达看法，缓和批评，以及对消息、传闻和猜测作出反应时，能听懂常用的话并选出合适的回答。|会議を始め、進め、まとめるとき、丁寧に話をさえぎるとき、仕事や期限を引き受けるとき、言い方をぼかしたり限定したりするとき、批判を和らげるとき、ニュース・うわさ・推測に反応するときに、よく使う言葉を理解し、合う返事を選べます。|회의를 시작하고 진행하고 정리할 때, 정중하게 말을 끊을 때, 업무나 기한을 맡을 때, 말을 완곡하게 하거나 한정할 때, 비판을 누그러뜨릴 때, 소식·소문·추측에 반응할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|Il a dit qu'il viendrait [le lendemain].|He said he would come the next day.|Er hat gesagt, dass er am nächsten Tag kommen würde.|他说他第二天会来。|彼は翌日来ると言いました。|그는 다음 날 오겠다고 했어요.
+grammar.2|Elle m'a expliqué qu'elle [avait démissionné] la veille.|She explained to me that she had resigned the day before.|Sie hat mir erklärt, dass sie am Vortag gekündigt hatte.|她跟我解释说，她前一天辞职了。|彼女は前日に辞めたのだと私に説明しました。|그녀는 전날 사표를 냈다고 나한테 설명했어요.
+grammar.2|Il m'a demandé [ce qui s'était passé].|He asked me what had happened.|Er hat mich gefragt, was passiert war.|他问我发生了什么事。|彼は何があったのかと私にたずねました。|그는 무슨 일이 있었냐고 나한테 물었어요.
+grammar.2|Elle a annoncé qu'elle partirait [la semaine suivante].|She announced that she would leave the following week.|Sie hat angekündigt, dass sie in der Woche darauf gehen würde.|她宣布她将在下一周离开。|彼女は翌週にここを去ると発表しました。|그녀는 그다음 주에 떠나겠다고 발표했어요.
+grammar.2|Il m'a assuré qu'il [aurait fini] avant midi.|He assured me he would have finished before noon.|Er hat mir versichert, dass er bis Mittag fertig sein würde.|他向我保证中午前会做完。|彼は昼までには終わっていると私に約束しました。|그는 정오 전에 끝내 놓겠다고 장담했어요.
+grammar.2|Le directeur nous a ordonné [de quitter] la salle.|The director ordered us to leave the room.|Der Direktor hat uns befohlen, den Raum zu verlassen.|主任命令我们离开房间。|部長は私たちに部屋を出るよう命じました。|국장은 우리에게 방에서 나가라고 명령했어요.
+grammar.2|Ils voulaient savoir [ce que nous ferions] après nos études.|They wanted to know what we would do after our studies.|Sie wollten wissen, was wir nach dem Studium machen würden.|他们想知道我们毕业后要做什么。|彼らは卒業後に私たちが何をするのか知りたがっていました。|그들은 우리가 졸업 후에 뭘 할지 알고 싶어 했어요.
+grammar.2|Le roi [mourut] en 1715.|The king died in 1715.|Der König starb 1715.|国王于1715年去世。|王は1715年に亡くなりました。|왕은 1715년에 세상을 떠났어요.
+grammar.2|Victor Hugo [naquit] à Besançon en 1802.|Victor Hugo was born in Besançon in 1802.|Victor Hugo wurde 1802 in Besançon geboren.|维克多·雨果1802年生于贝桑松。|ヴィクトル・ユゴーは1802年にブザンソンで生まれました。|빅토르 위고는 1802년에 브장송에서 태어났어요.
+grammar.2|Elle [ouvrit] la lettre et pâlit.|She opened the letter and turned pale.|Sie öffnete den Brief und wurde blass.|她拆开信，脸色一下子白了。|彼女は手紙を開けると、青ざめました。|그녀는 편지를 열더니 얼굴이 하얗게 질렸어요.
+grammar.2|Ils [firent] le tour du monde en bateau.|They sailed around the world.|Sie machten mit dem Schiff eine Weltreise.|他们乘船环游了世界。|彼らは船で世界一周をしました。|그들은 배로 세계 일주를 했어요.
+grammar.2|Soudain, quelqu'un [frappa] à la porte.|Suddenly someone knocked at the door.|Plötzlich klopfte jemand an die Tür.|突然，有人敲门。|突然、だれかがドアをノックしました。|갑자기 누군가 문을 두드렸어요.
+grammar.2|Il [vint] me voir le lendemain matin.|He came to see me the next morning.|Er kam am nächsten Morgen zu mir.|第二天早上他来看我。|翌朝、彼は私に会いに来ました。|그는 다음 날 아침에 나를 보러 왔어요.
+grammar.2|[Ayant terminé] son rapport, il est rentré chez lui.|Having finished his report, he went home.|Nachdem er seinen Bericht fertig hatte, ging er nach Hause.|他写完报告就回家了。|報告書を書き終えると、彼は家に帰りました。|그는 보고서를 끝내고 집에 갔어요.
+grammar.2|Les personnes [souhaitant] participer doivent s'inscrire.|People wishing to take part must sign up.|Personen, die teilnehmen möchten, müssen sich anmelden.|想参加的人必须报名。|参加を希望する方は申し込みが必要です。|참가를 원하는 분은 신청해야 해요.
+grammar.2|[Étant] malade, elle n'a pas pu venir.|Being ill, she couldn't come.|Da sie krank war, konnte sie nicht kommen.|她因为生病没能来。|病気だったので、彼女は来られませんでした。|그녀는 아파서 오지 못했어요.
+grammar.2|[En travaillant] davantage, tu réussiras.|By working harder, you'll succeed.|Wenn du mehr arbeitest, schaffst du es.|多努力一点，你就会成功。|もっと努力すれば、うまくいくよ。|더 열심히 하면 성공할 거야.
+grammar.2|Elle lit ses messages [tout en conduisant], c'est dangereux.|She reads her messages while driving, which is dangerous.|Sie liest ihre Nachrichten beim Autofahren, das ist gefährlich.|她边开车边看消息，这很危险。|彼女は運転しながらメッセージを読んでいます。危ないですよ。|그녀는 운전하면서 메시지를 읽어요. 위험해요.
+grammar.2|C'est un travail très [fatigant].|It's a very tiring job.|Das ist eine sehr anstrengende Arbeit.|这份工作很累人。|とても疲れる仕事です。|아주 피곤한 일이에요.
+grammar.2|Ses arguments sont très [convaincants].|Her arguments are very convincing.|Ihre Argumente sind sehr überzeugend.|她的论据很有说服力。|彼女の論拠はとても説得力があります。|그녀의 논거는 아주 설득력이 있어요.
+grammar.2|[En convainquant] son patron, il a obtenu deux jours de télétravail.|By convincing his boss, he got two days of working from home.|Indem er seinen Chef überzeugt hat, hat er zwei Tage Homeoffice bekommen.|他说服了老板，争取到了两天远程办公。|上司を説得して、在宅勤務を2日認めてもらいました。|그는 상사를 설득해서 재택근무 이틀을 얻어 냈어요.
+grammar.2|[C'est lui qui] a eu l'idée.|He's the one who had the idea.|Er war es, der die Idee hatte.|是他想出的这个主意。|そのアイデアを出したのは彼です。|그 아이디어를 낸 건 바로 그 사람이에요.
+grammar.2|[C'est à toi que] je parle !|It's you I'm talking to!|Mit dir rede ich!|我是在跟你说话！|あなたに言ってるのよ！|너한테 말하는 거야!
+grammar.2|[Ce qui me gêne], c'est son manque de franchise.|What bothers me is his lack of honesty.|Was mich stört, ist seine mangelnde Offenheit.|让我不舒服的是他不够坦诚。|私が気になるのは、彼に率直さが欠けていることです。|내가 거슬리는 건 그가 솔직하지 못하다는 거야.
+grammar.2|Ce dont nous avons besoin, [c'est de temps].|What we need is time.|Was wir brauchen, ist Zeit.|我们需要的是时间。|私たちに必要なのは時間です。|우리에게 필요한 건 시간이에요.
+grammar.2|[Ce que je ne comprends pas], c'est pourquoi il a menti.|What I don't understand is why he lied.|Was ich nicht verstehe, ist, warum er gelogen hat.|我不明白的是他为什么撒谎。|私がわからないのは、なぜ彼がうそをついたのかです。|내가 이해 못 하는 건 그가 왜 거짓말을 했냐는 거야.
+grammar.2|Je [lui en ai parlé] hier.|I talked to him about it yesterday.|Ich habe gestern mit ihm darüber gesprochen.|我昨天跟他说过这件事了。|昨日、彼にそのことを話しました。|어제 그에게 그 얘기를 했어요.
+grammar.2|Des problèmes ? [Il y en a] toujours.|Problems? There always are some.|Probleme? Die gibt es immer.|问题？总是会有的。|問題？いつだってあるよ。|문제? 늘 있지.
+grammar.2|Je [vous y conduirai] demain.|I'll drive you there tomorrow.|Ich fahre Sie morgen hin.|我明天开车送您过去。|明日そこまで車でお送りします。|내일 거기까지 모셔다 드릴게요.
+grammar.2|Ce livre, [donne-le-moi], s'il te plaît.|That book, give it to me, please.|Das Buch, gib es mir bitte.|那本书，请把它给我。|その本、私にちょうだい。|그 책 나한테 줘.
+grammar.2|Les nouveaux horaires ? Je [m'y suis habitué].|The new hours? I've got used to them.|Die neuen Arbeitszeiten? Ich habe mich daran gewöhnt.|新的工作时间？我已经习惯了。|新しい勤務時間？もう慣れました。|새 근무 시간이요? 이제 익숙해졌어요.
+grammar.2|[Il a beau] s'entraîner, il perd toujours.|However much he trains, he always loses.|Er kann noch so viel trainieren, er verliert immer.|他再怎么练也总是输。|いくら練習しても、彼はいつも負けます。|그는 아무리 연습해도 늘 져요.
+grammar.2|[Certes], le projet coûte cher, mais il créera des emplois.|Admittedly the project is expensive, but it will create jobs.|Zwar ist das Projekt teuer, aber es wird Arbeitsplätze schaffen.|诚然，这个项目花费很大，但它会创造就业机会。|確かにこの計画は費用がかかりますが、雇用を生むでしょう。|물론 그 사업은 비용이 많이 들지만 일자리를 만들 거예요.
+grammar.2|[Contrairement à] son frère, il adore les maths.|Unlike his brother, he loves maths.|Im Gegensatz zu seinem Bruder liebt er Mathe.|和他哥哥不同，他很喜欢数学。|兄と違って、彼は数学が大好きです。|형과 달리 그는 수학을 아주 좋아해요.
+grammar.2|Le produit est bon ; [néanmoins], il est trop cher.|The product is good; nevertheless, it's too expensive.|Das Produkt ist gut; dennoch ist es zu teuer.|这个产品不错，尽管如此，还是太贵了。|製品はいいのですが、それでも高すぎます。|제품은 좋아요. 그렇지만 너무 비싸요.
+grammar.2|[Étant donné que] le train est annulé, la réunion est reportée.|Given that the train is cancelled, the meeting is postponed.|Da der Zug ausfällt, wird die Besprechung verschoben.|由于火车取消了，会议推迟。|電車が運休になったので、会議は延期です。|기차가 취소됐기 때문에 회의는 연기됐어요.
+grammar.2|[Faute de] temps, nous n'avons pas visité le musée.|For lack of time, we didn't visit the museum.|Aus Zeitmangel haben wir das Museum nicht besucht.|由于时间不够，我们没去参观博物馆。|時間がなくて、美術館には行けませんでした。|시간이 없어서 박물관은 못 갔어요.
+grammar.2|Il a beaucoup neigé, [si bien que] les écoles sont fermées.|It snowed heavily, so the schools are closed.|Es hat stark geschneit, sodass die Schulen geschlossen sind.|雪下得很大，结果学校都停课了。|大雪が降ったので、学校は休校になっています。|눈이 많이 와서 학교들이 문을 닫았어요.
+grammar.2|Il était [tellement] fatigué qu'il s'est endormi au cinéma.|He was so tired that he fell asleep at the cinema.|Er war so müde, dass er im Kino eingeschlafen ist.|他累得在电影院里睡着了。|彼はとても疲れていて、映画館で眠ってしまいました。|그는 너무 피곤해서 영화관에서 잠들었어요.
+grammar.2|Les prix ont augmenté, [d'où] le mécontentement des clients.|Prices have gone up, hence the customers' dissatisfaction.|Die Preise sind gestiegen, daher die Unzufriedenheit der Kunden.|价格上涨了，因此顾客很不满。|値上がりしました。そのため客の不満が高まっています。|가격이 올랐고, 그래서 고객들이 불만이에요.
+talk.2|Bon, tout le monde est là ?|Right, is everyone here?|Gut, sind alle da?|好，大家都到齐了吗？|では、全員そろいましたか。|자, 다들 오셨나요?|[On peut commencer], il ne manque que Julie.|We can start, only Julie is missing.|Wir können anfangen, nur Julie fehlt.|可以开始了，就差朱莉了。|始めましょう。ジュリーだけまだです。|시작해도 돼요. 쥘리만 안 왔어요.
+talk.2|Quel est le premier point à l'ordre du jour ?|What's the first item on the agenda?|Was ist der erste Punkt auf der Tagesordnung?|议程上的第一项是什么？|議題の最初の項目は何ですか。|첫 번째 안건이 뭐죠?|[Nous commençons par] le budget de l'année prochaine.|We're starting with next year's budget.|Wir beginnen mit dem Budget für nächstes Jahr.|我们先讨论明年的预算。|来年度の予算から始めます。|내년 예산부터 시작하겠습니다.
+talk.2|Je peux dire quelque chose ?|Can I say something?|Darf ich etwas sagen?|我可以说两句吗？|ちょっといいですか。|한마디 해도 될까요?|[Je vous en prie], Marc, vous avez la parole.|Please do, Marc, you have the floor.|Bitte, Marc, Sie haben das Wort.|请讲，马克，您来发言。|どうぞ、マルクさん、ご発言ください。|그럼요, 마르크 씨, 말씀하세요.
+talk.2|Et le problème, c'est que les clients…|And the problem is that the customers…|Und das Problem ist, dass die Kunden …|问题是，客户们……|それで問題は、お客さんが……|그리고 문제는 고객들이…|[Excusez-moi de vous interrompre], mais c'est important.|Sorry to interrupt, but this is important.|Entschuldigen Sie, dass ich unterbreche, aber das ist wichtig.|不好意思打断一下，不过这一点很重要。|お話の途中ですみませんが、大事なことなので。|말씀 중에 죄송한데요, 중요한 거라서요.
+talk.2|Et puis il y a aussi la question des vacances d'été…|And then there's also the question of the summer holidays…|Und dann ist da noch die Frage des Sommerurlaubs …|然后还有暑假安排的问题……|それから夏休みの件もあって……|그리고 여름휴가 문제도 있고…|[Revenons à nos moutons] : on parlait du budget.|Let's get back to the point: we were talking about the budget.|Zurück zum Thema: Wir haben über das Budget gesprochen.|我们言归正传吧：刚才在说预算。|本題に戻りましょう。予算の話をしていたんです。|본론으로 돌아가죠. 예산 얘기를 하고 있었잖아요.
+talk.2|Je n'ai pas bien suivi. Où en sommes-nous ?|I didn't quite follow. Where are we?|Ich bin nicht ganz mitgekommen. Wo stehen wir?|我没太跟上。我们讨论到哪儿了？|よくついていけませんでした。今どこまで進みましたか。|제가 잘 못 따라갔는데, 지금 어디까지 했죠?|[Pour résumer], on garde le projet mais on réduit les coûts.|To sum up, we're keeping the project but cutting costs.|Zusammengefasst: Wir behalten das Projekt, senken aber die Kosten.|总结一下：项目保留，但要压缩成本。|まとめると、計画は続けますが、コストは削ります。|요약하자면 프로젝트는 유지하되 비용은 줄이는 거예요.
+talk.2|Qui s'occupe de contacter le fournisseur ?|Who's going to contact the supplier?|Wer kümmert sich darum, den Lieferanten zu kontaktieren?|谁负责联系供应商？|仕入れ先への連絡はだれが担当しますか。|공급업체 연락은 누가 맡나요?|[Je m'en charge].|I'll take care of it.|Das übernehme ich.|我来负责。|私が引き受けます。|제가 맡을게요.
+talk.2|Pour quand faut-il rendre le rapport ?|When does the report have to be in?|Bis wann muss der Bericht abgegeben werden?|报告什么时候要交？|報告書はいつまでに出せばいいですか。|보고서는 언제까지 내야 해요?|[Au plus tard] vendredi midi.|By Friday midday at the latest.|Spätestens Freitagmittag.|最晚星期五中午。|遅くとも金曜日の昼までです。|늦어도 금요일 정오까지요.
+talk.2|On n'arrivera jamais à finir à temps.|We'll never manage to finish in time.|Wir schaffen das nie rechtzeitig.|我们根本不可能按时完成。|時間内に終わるわけがないよ。|우리 절대 제시간에 못 끝내.|[Il faudrait peut-être revoir] le calendrier.|Perhaps we should rethink the schedule.|Vielleicht sollten wir den Zeitplan überdenken.|也许我们得调整一下时间表。|スケジュールを見直したほうがいいかもしれません。|일정을 다시 검토해야 할 것 같아요.
+talk.2|Quelqu'un a d'autres questions ?|Does anyone have any other questions?|Hat noch jemand Fragen?|还有人有别的问题吗？|ほかに質問はありますか。|다른 질문 있으신 분?|[Juste une précision] : la réunion de lundi est maintenue ?|Just one thing to check: is Monday's meeting still on?|Nur eine kurze Rückfrage: Bleibt es bei der Besprechung am Montag?|再确认一点：星期一的会照常开吗？|一点だけ確認です。月曜日の会議は予定どおりですか。|하나만 확인할게요. 월요일 회의는 그대로 하나요?
+talk.2|Alors, on vote ?|So, shall we vote?|Also, stimmen wir ab?|那我们表决吧？|では、採決しますか。|그럼 투표할까요?|[Je propose qu'on attende] l'avis de la direction.|I suggest we wait for management's opinion.|Ich schlage vor, dass wir die Meinung der Geschäftsleitung abwarten.|我建议等管理层的意见。|経営陣の意見を待つことを提案します。|경영진 의견을 기다리자고 제안합니다.
+talk.2|Je vous envoie le compte rendu demain.|I'll send you the minutes tomorrow.|Ich schicke Ihnen morgen das Protokoll.|我明天把会议纪要发给您。|議事録は明日お送りします。|회의록은 내일 보내 드릴게요.|[Merci, je le ferai suivre] à l'équipe.|Thanks, I'll pass it on to the team.|Danke, ich leite es ans Team weiter.|谢谢，我会转发给团队。|ありがとうございます。チームに転送します。|감사합니다. 팀에 전달할게요.
+talk.2|Tu penses que le projet va réussir ?|Do you think the project will succeed?|Glaubst du, dass das Projekt Erfolg haben wird?|你觉得这个项目会成功吗？|この計画、うまくいくと思う？|그 프로젝트가 성공할 것 같아?|[Dans une certaine mesure], oui.|To some extent, yes.|Bis zu einem gewissen Grad, ja.|在某种程度上会吧。|ある程度はね。|어느 정도는 그렇지.
+talk.2|Donc, le film t'a plu ?|So, did you like the film?|Und, hat dir der Film gefallen?|那么，这部电影你喜欢吗？|で、映画は気に入った？|그래서 영화 마음에 들었어?|[Plus ou moins] : la fin m'a déçu.|More or less: the ending disappointed me.|Mehr oder weniger: Das Ende hat mich enttäuscht.|还行吧，结尾让我有点失望。|まあまあかな。結末にはがっかりしたよ。|그럭저럭. 결말이 실망스러웠어.
+talk.2|Est-ce que c'est un bon investissement ?|Is it a good investment?|Ist das eine gute Investition?|这是一项好的投资吗？|それはいい投資ですか。|그게 좋은 투자일까요?|[À première vue], oui, mais il y a des risques.|At first sight, yes, but there are risks.|Auf den ersten Blick ja, aber es gibt Risiken.|乍一看是的，但也有风险。|一見するとそうですが、リスクもあります。|언뜻 보기엔 그런데, 위험도 있어요.
+talk.2|Tu trouves que Paul est incompétent ?|Do you think Paul is incompetent?|Findest du, dass Paul inkompetent ist?|你觉得保罗不称职吗？|ポールは無能だと思う？|폴이 무능하다고 생각해?|[Je n'irais pas jusqu'à dire ça].|I wouldn't go so far as to say that.|So weit würde ich nicht gehen.|我倒不至于这么说。|そこまでは言わないけど。|그렇게까지 말하진 않겠어.
+talk.2|Le directeur va-t-il démissionner ?|Is the director going to resign?|Wird der Direktor zurücktreten?|主任会辞职吗？|部長は辞任するのでしょうか。|국장님이 사임하실까요?|[Il se peut] qu'il parte en juin, mais rien n'est officiel.|He may leave in June, but nothing is official.|Es kann sein, dass er im Juni geht, aber nichts ist offiziell.|他可能六月走，但还没有正式消息。|6月に辞めるかもしれませんが、正式には何も決まっていません。|6월에 떠날 수도 있지만, 공식적으로 정해진 건 없어요.
+talk.2|Tu crois vraiment que c'est de ma faute ?|Do you really think it's my fault?|Glaubst du wirklich, dass es meine Schuld ist?|你真觉得这是我的错吗？|本当に私のせいだと思う？|정말 내 잘못이라고 생각해?|[En partie], mais pas seulement.|Partly, but not only.|Zum Teil, aber nicht nur.|有一部分是，但不全是。|一部はね。でもそれだけじゃない。|일부는 그렇지만, 그것만은 아니야.
+talk.2|Le nouveau logiciel est plus rapide, non ?|The new software is faster, isn't it?|Die neue Software ist schneller, oder?|新软件更快一些，对吧？|新しいソフトのほうが速いよね？|새 소프트웨어가 더 빠르지 않아?|[Ce n'est pas faux], mais il est moins fiable.|That's true enough, but it's less reliable.|Da ist was dran, aber sie ist weniger zuverlässig.|这话没错，但它没那么可靠。|それはそうだけど、信頼性は低いよ。|틀린 말은 아니지만 덜 안정적이야.
+talk.2|C'est une démission, alors ?|So it's a resignation?|Ist das also eine Kündigung?|那这算辞职吗？|じゃあ、辞めるってこと？|그럼 그만두는 거야?|[En quelque sorte] : il prend une longue pause.|In a way: he's taking a long break.|Gewissermaßen: Er nimmt sich eine lange Auszeit.|可以这么说吧：他要休息很长一段时间。|ある意味ではね。長い休みを取るんだ。|어떻게 보면 그렇지. 오래 쉬는 거야.
+talk.2|Elle ne répond pas à mes messages.|She isn't answering my messages.|Sie antwortet nicht auf meine Nachrichten.|她不回我的消息。|彼女がメッセージに返事をくれないんだ。|그녀가 내 메시지에 답을 안 해.|[Elle a dû] changer de numéro.|She must have changed her number.|Sie muss ihre Nummer geändert haben.|她肯定是换号码了。|番号を変えたに違いないよ。|번호를 바꿨나 봐.
+talk.2|Tu crois qu'il va accepter notre offre ?|Do you think he'll accept our offer?|Glaubst du, dass er unser Angebot annimmt?|你觉得他会接受我们的报价吗？|彼はこちらの提案を受け入れると思う？|그 사람이 우리 제안을 받아들일까?|[Ça m'étonnerait] : il trouve le prix trop bas.|I'd be surprised: he thinks the price is too low.|Das würde mich wundern: Er findet den Preis zu niedrig.|我看不太可能：他嫌价格太低。|それはどうかな。値段が安すぎると思っているから。|글쎄, 아닐걸. 가격이 너무 낮다고 생각하거든.
+talk.2|Tu as lu mon rapport ? Qu'en penses-tu ?|Have you read my report? What do you think?|Hast du meinen Bericht gelesen? Was hältst du davon?|你看了我的报告吗？你觉得怎么样？|私の報告書、読んだ？どう思う？|내 보고서 읽었어? 어때?|[Sans vouloir te vexer], la conclusion est un peu faible.|No offence, but the conclusion is a bit weak.|Ohne dich kränken zu wollen: Der Schluss ist etwas schwach.|我说了你别介意，结论有点弱。|気を悪くしないでほしいんだけど、結論が少し弱いね。|기분 나쁘게 듣지 마. 결론이 좀 약해.
+talk.2|J'ai raté l'entretien, je suis nul.|I messed up the interview, I'm useless.|Ich habe das Vorstellungsgespräch vermasselt, ich bin eine Niete.|面试我搞砸了，我真没用。|面接に失敗しちゃった。私ってだめだな。|면접 망쳤어. 난 정말 바보야.|[Tu n'as rien à te reprocher] : ils cherchaient un profil différent.|You've nothing to blame yourself for: they were looking for a different profile.|Du hast dir nichts vorzuwerfen: Sie haben ein anderes Profil gesucht.|你没什么可自责的：他们要找的是另一类人。|君は何も悪くないよ。別のタイプの人を探していたんだ。|네가 자책할 건 없어. 그쪽에서 다른 유형의 사람을 찾았던 거야.
+talk.2|Tu as entendu ? L'usine va fermer.|Have you heard? The factory is going to close.|Hast du gehört? Die Fabrik macht zu.|你听说了吗？工厂要关门了。|聞いた？工場が閉鎖されるんだって。|들었어? 공장이 문을 닫는대.|[Je m'en doutais] : les commandes baissaient depuis des mois.|I suspected as much: orders had been falling for months.|Das habe ich mir schon gedacht: Die Aufträge gingen seit Monaten zurück.|我早就料到了：订单好几个月来一直在减少。|やっぱりね。何か月も前から注文が減っていたから。|그럴 줄 알았어. 몇 달째 주문이 줄고 있었잖아.
+talk.2|Marie a été promue directrice !|Marie has been promoted to director!|Marie ist zur Direktorin befördert worden!|玛丽升任主任了！|マリーが部長に昇進したよ！|마리가 국장으로 승진했어!|[Elle l'a bien mérité].|She really deserves it.|Das hat sie sich wirklich verdient.|这是她应得的。|当然の結果だね。|그럴 만하지.
+talk.2|Il paraît que le patron vend l'entreprise.|Apparently the boss is selling the company.|Angeblich verkauft der Chef die Firma.|听说老板要把公司卖了。|社長が会社を売るらしいよ。|사장님이 회사를 판대.|[Ce ne sont que des rumeurs] : attendons l'annonce officielle.|They're only rumours: let's wait for the official announcement.|Das sind nur Gerüchte: Warten wir die offizielle Mitteilung ab.|那只是传闻：等官方消息吧。|ただのうわさだよ。正式な発表を待とう。|그냥 소문일 뿐이야. 공식 발표를 기다려 보자.
+talk.2|Pourquoi est-ce qu'il n'est pas venu, à ton avis ?|Why didn't he come, do you think?|Warum ist er wohl nicht gekommen?|你说他为什么没来？|彼はどうして来なかったんだと思う？|그 사람이 왜 안 왔을까?|[Il aura oublié], comme d'habitude.|He'll have forgotten, as usual.|Er wird es vergessen haben, wie immer.|估计又忘了，跟往常一样。|また忘れたんだろうね、いつものことだよ。|또 깜빡했겠지, 늘 그렇듯이.
+talk.2|J'ai une idée pour réduire les coûts.|I have an idea for cutting costs.|Ich habe eine Idee, wie wir Kosten senken können.|我有个降低成本的主意。|コストを下げるアイデアがあるんです。|비용을 줄일 아이디어가 있어요.|[C'est une piste intéressante], creusons-la.|That's an interesting lead, let's look into it.|Das ist ein interessanter Ansatz, lass uns den vertiefen.|这个思路很有意思，我们深入研究一下。|面白い方向性ですね。掘り下げてみましょう。|흥미로운 방향이네요. 더 파고들어 봐요.
+talk.2|Je pense qu'on devrait changer de fournisseur.|I think we should change supplier.|Ich finde, wir sollten den Lieferanten wechseln.|我觉得我们应该换一家供应商。|仕入れ先を変えたほうがいいと思います。|공급업체를 바꿔야 할 것 같아요.|[J'en prends note], on en reparlera lundi.|I'll make a note of that, we'll talk about it again on Monday.|Ich notiere mir das, wir sprechen am Montag noch mal darüber.|我记下了，星期一再讨论。|承知しました。月曜日にまた話しましょう。|메모해 둘게요. 월요일에 다시 얘기해요.
