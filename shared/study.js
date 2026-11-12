@@ -115,7 +115,11 @@
   // and paragraphs starting with "::" are table rows, their cells split by ";;" (the first row of a table is its head)
   // bLang: the language of the bold examples (the language taught), so screen readers say them right (WCAG 3.1.2)
   function paras(list, esc, moreLabel, bLang) {
-    const fmt = x => esc(x).replace(/&lt;b&gt;/g, bLang ? `<b lang="${bLang}">` : '<b>').replace(/&lt;\/b&gt;/g, '</b>');
+    // A bold run that is only Chinese characters in a course that does not teach Chinese or Japanese is the reader's
+    // own Chinese (a gloss in a zh-Hans lesson): it keeps the page language, so 中文（繁體） pages convert it
+    const own = t => bLang && !/^(ja|zh)/.test(bLang) && /[\u3400-\u9fff]/.test(t) && !/[A-Za-z\u00c0-\u024f\u3040-\u30ff\uac00-\ud7af]/.test(t);
+    const fmt = x => esc(x).replace(/&lt;b&gt;([\s\S]*?)&lt;\/b&gt;/g, (m, t) => (bLang && !own(t) ? `<b lang="${bLang}">${t}</b>` : `<b>${t}</b>`))
+      .replace(/&lt;b&gt;/g, bLang ? `<b lang="${bLang}">` : '<b>').replace(/&lt;\/b&gt;/g, '</b>');
     let out = '', rows = [], more = null;
     const flushTable = () => {
       if (!rows.length) return;
