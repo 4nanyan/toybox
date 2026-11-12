@@ -242,7 +242,12 @@ if os.path.exists(ep):
     # Same meaning: the same English meaning in the word list, or a pair of known synonyms (shared/tools/check_content.py
     # reports any that slip through)
     mean_en = {w[0]: re.sub(r'\W+', ' ', w[2].lower()).strip() for w in W}
-    SYN = [{'这儿', '这里'}, {'那儿', '那里'}, {'哪儿', '哪里'}, {'一点儿', '一点'}, {'有点儿', '有点'}, {'爸爸', '父亲'}, {'妈妈', '母亲'}]
+    SYN = [{'这儿', '这里'}, {'那儿', '那里'}, {'哪儿', '哪里'}, {'一点儿', '一点'}, {'有点儿', '有点'}, {'爸爸', '父亲'}, {'妈妈', '母亲'},
+           # HSK 4
+           {'无论', '不论', '不管'}, {'正确', '准确'}, {'互相', '相互'}, {'仍然', '仍'}, {'仅', '仅仅'}, {'稍', '稍微'},
+           {'赶紧', '赶快'}, {'将', '将要'}, {'不仅', '不光'}, {'价格', '价钱'}, {'底', '末'}, {'将来', '今后'}, {'意见', '看法'},
+           # not synonyms, but either fits most sentences
+           {'东部', '南部', '西部', '北部'}]
     same_meaning = lambda a, b: mean_en.get(a) == mean_en.get(b) or any(a in s and b in s for s in SYN)
     outside = {}
     seen = set()

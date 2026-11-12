@@ -59,7 +59,11 @@ DRILL_KINDS = {'hiraganaPlus', 'katakana', 'katakanaPlus', 'batchim', 'sounds', 
 SENTENCE_KINDS = {'grammar', 'talk', 'examples', 'reading'}
 # Chinese words that mean the same in most contexts (a gap card must not offer one for the other)
 ZH_SYNONYMS = [{'这儿', '这里'}, {'那儿', '那里'}, {'哪儿', '哪里'}, {'一点儿', '一点'}, {'有点儿', '有点'},
-               {'爸爸', '父亲'}, {'妈妈', '母亲'}, {'一块儿', '一起'}, {'别', '不要'}, {'所以', '因此'}]
+               {'爸爸', '父亲'}, {'妈妈', '母亲'}, {'一块儿', '一起'}, {'别', '不要'}, {'所以', '因此'},
+               {'无论', '不论', '不管'}, {'正确', '准确'}, {'互相', '相互'}, {'仍然', '仍'}, {'仅', '仅仅'}, {'稍', '稍微'},
+               {'赶紧', '赶快'}, {'将', '将要'}, {'不仅', '不光'}, {'价格', '价钱'}, {'底', '末'}, {'将来', '今后'}, {'意见', '看法'},
+               # not synonyms, but either fits most sentences
+               {'东部', '南部', '西部', '北部'}]
 # Short capitalised acronyms are normal in CJK text (OK, PC, SNS, DVD, ATM, AI, IT, CEO, SNS, QR)
 ACRONYM = re.compile(r'^[A-Z]{1,5}s?$')
 
