@@ -97,7 +97,8 @@ def sentence_levels(live):
             'context': 0 if has_de else sum(len(r) for r in (D.get('ctx') or {}).values()),
             'notes': keyed_missing(D.get('notes')),
             'lessons': keyed_missing(D.get('lessons')),
-            'goals': keyed_missing(D.get('goals')),
+            # A goal's example ("ex") is in the language(s) taught, never in German (C2: en and fr)
+            'goals': keyed_missing([{k: v for k, v in g.items() if k != 'ex'} for gs in (D.get('goals') or {}).values() for g in gs]),
             'titles': keyed_missing(D.get('titles')),
             'texts': keyed_missing(D.get('texts')),
         }

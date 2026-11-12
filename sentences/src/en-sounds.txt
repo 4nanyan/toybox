@@ -1,101 +1,102 @@
 # English sounds and spelling, written for this repo. British English (en-GB, standard southern pronunciation) is
 # the base; US differences are noted in the lessons (en-sounds-lessons.txt).
-# Word lines: part|[English word]|French|Chinese (Simplified)|Japanese|Korean
-@cols en fr zh-Hans ja ko
+# Word lines: part|[English word]|French|German|Chinese (Simplified)|Japanese|Korean
+# German (de) was added on 2026-11-12, after the level went live; French stays as it was (no longer a UI language).
+@cols en fr de zh-Hans ja ko
 @taught en
-@names en fr zh-Hans ja ko
-@title sounds.1|The difficult sounds|Les sons difficiles|难发的音|難しい音|어려운 소리
-@title spelling.1|Spelling patterns|Les régularités de l'orthographe|拼写规律|つづりのパターン|철자 규칙
-@goal sounds.1|ship, sheep|English has about twenty vowels and consonants many languages lack, and one sound can change the word: {ex} are a boat and a farm animal. Train your ear on the pairs that matter.|L'anglais a une vingtaine de voyelles et des consonnes que le français n'a pas, et un seul son peut changer le mot : {ex}, c'est un navire et un mouton. Entraînez votre oreille aux paires qui comptent.|英语有二十来个元音，还有中文没有的辅音，一个音就能改变意思：{ex} 分别是“轮船”和“羊”。先练好最关键的几对音。|英語には母音が二十ほどあり、日本語にない子音もあります。音が一つ違うだけで別の単語になります。{ex} は「船」と「羊」。大事なペアから耳を慣らしましょう。|영어에는 모음이 스무 개쯤 있고, 한국어에 없는 자음도 있어요. 소리 하나로 단어가 바뀌어요. {ex}는 '배'와 '양'이에요. 중요한 짝부터 귀에 익히세요.|Recognise and tell apart the difficult English sounds (th, r and l, v, b and w, long and short vowels, schwa, h, silent letters) and spell 50 words that show them.|Reconnaître et distinguer les sons anglais difficiles (th, r et l, v, b et w, voyelles longues et brèves, schwa, h, lettres muettes) et écrire 50 mots qui les montrent.|认出并区分英语里难发的音（th、r 和 l、v、b 和 w、长短元音、弱读的 schwa、h、不发音的字母），并拼写体现这些音的50个词。|英語の難しい音（th、r と l、v・b・w、長い母音と短い母音、あいまい母音、h、発音しない文字）を聞き分け、それを示す50語を入力できます。|영어의 어려운 소리(th, r과 l, v·b·w, 긴 모음과 짧은 모음, 약한 모음 schwa, h, 소리 나지 않는 글자)를 구별하고, 그 소리가 담긴 단어 50개를 입력할 수 있어요.
-@goal spelling.1|not, note|English spelling looks chaotic, but it follows patterns: a final e changes the vowel, so {ex} sound different. About ten rules are enough to read most words.|L'orthographe anglaise semble chaotique, mais elle suit des régularités : un e final change la voyelle, et {ex} ne se prononcent pas pareil. Une dizaine de règles suffisent pour lire la plupart des mots.|英语拼写看起来很乱，其实有规律：词尾加一个 e，元音就变了，{ex} 读音不同。掌握十来条规律，大多数单词就能读出来。|英語のつづりはでたらめに見えますが、パターンがあります。最後に e を付けると母音の読み方が変わり、{ex} は発音が違います。十ほどのルールで、たいていの単語が読めます。|영어 철자는 엉망처럼 보이지만 규칙이 있어요. 끝에 e를 붙이면 모음 소리가 바뀌어서 {ex}는 발음이 달라요. 열 가지 정도의 규칙만 알면 대부분의 단어를 읽을 수 있어요.|Recognise the most useful patterns (final e, ee and ea, oo, -ight, ph, kn and wr, -tion, double consonants) and spell 41 words that follow them.|Reconnaître les régularités les plus utiles (e final, ee et ea, oo, -ight, ph, kn et wr, -tion, consonne doublée) et écrire 41 mots qui les suivent.|认出最有用的拼写规律（词尾 e、ee 和 ea、oo、-ight、ph、kn 和 wr、-tion、双写辅音），并拼写符合这些规律的41个词。|いちばん役に立つつづりのパターン（語末の e、ee と ea、oo、-ight、ph、kn と wr、-tion、子音の重ね書き）を見分け、それに従う41語を入力できます。|가장 유용한 철자 규칙(끝의 e, ee와 ea, oo, -ight, ph, kn과 wr, -tion, 자음 겹치기)을 알아보고, 그 규칙을 따르는 단어 41개를 입력할 수 있어요.
-sounds.1|[three]|trois|三|3（数）|셋, 3
-sounds.1|[thin]|mince|瘦；薄|薄い・やせた|얇다, 마르다
-sounds.1|[mouth]|la bouche|嘴|口|입
-sounds.1|[they]|ils, elles|他们|彼ら|그들
-sounds.1|[mother]|la mère|母亲|母|어머니
-sounds.1|[together]|ensemble|一起|いっしょに|함께
-sounds.1|[right]|à droite ; juste|右；对|右・正しい|오른쪽, 옳은
-sounds.1|[light]|la lumière ; léger|光；轻|光・軽い|빛, 가벼운
-sounds.1|[fry]|faire frire|油炸|揚げる・炒める|튀기다
-sounds.1|[fly]|voler (dans l'air)|飞|飛ぶ|날다
-sounds.1|[grass]|l'herbe|草|草|풀
-sounds.1|[glass]|le verre|玻璃杯|ガラス・コップ|유리잔
-sounds.1|[wrong]|faux, erroné|错的|間違った|틀린
-sounds.1|[long]|long|长|長い|길다
-sounds.1|[very]|très|很|とても|아주
-sounds.1|[berry]|la baie (fruit)|浆果|ベリー|베리
-sounds.1|[vet]|le vétérinaire|兽医|獣医|수의사
-sounds.1|[wet]|mouillé|湿|ぬれた|젖은
-sounds.1|[vine]|la vigne|葡萄藤|ぶどうの木|포도나무
-sounds.1|[wine]|le vin|葡萄酒|ワイン|와인
-sounds.1|[ship]|le navire|轮船|船|배(큰 배)
-sounds.1|[sheep]|le mouton|羊|羊|양
-sounds.1|[live]|vivre, habiter|住；生活|住む|살다
-sounds.1|[leave]|partir, quitter|离开|出発する・去る|떠나다
-sounds.1|[full]|plein|满的|いっぱいの|가득 찬
-sounds.1|[fool]|l'idiot|傻瓜|ばか者|바보
-sounds.1|[cat]|le chat|猫|猫|고양이
-sounds.1|[cut]|couper|切|切る|자르다
-sounds.1|[about]|environ ; au sujet de|大约；关于|約・〜について|약, ~에 대해
-sounds.1|[banana]|la banane|香蕉|バナナ|바나나
-sounds.1|[doctor]|le médecin|医生|医者|의사
-sounds.1|[seven]|sept|七|7（数）|일곱, 7
-sounds.1|[lemon]|le citron|柠檬|レモン|레몬
-sounds.1|[comfortable]|confortable|舒适|快適な|편안한
-sounds.1|[knee]|le genou|膝盖|ひざ|무릎
-sounds.1|[write]|écrire|写|書く|쓰다
-sounds.1|[listen]|écouter|听|聞く|듣다
-sounds.1|[island]|l'île|岛|島|섬
-sounds.1|[half]|la moitié|一半|半分|절반
-sounds.1|[hour]|l'heure (durée)|小时|1時間|한 시간
-sounds.1|[climb]|grimper|爬|登る|오르다
-sounds.1|[answer]|la réponse ; répondre|回答|答え・答える|대답, 대답하다
-sounds.1|[hair]|les cheveux|头发|髪|머리카락
-sounds.1|[air]|l'air|空气|空気|공기
-sounds.1|[heat]|la chaleur|热|暑さ・熱|열, 더위
-sounds.1|[eat]|manger|吃|食べる|먹다
-sounds.1|[sea]|la mer|海|海|바다
-sounds.1|[she]|elle|她|彼女|그녀
-sounds.1|[zoo]|le zoo|动物园|動物園|동물원
-sounds.1|[zero]|zéro|零|ゼロ|영, 0
-spelling.1|[hat]|le chapeau|帽子|帽子|모자
-spelling.1|[hate]|détester|讨厌|大嫌いだ|몹시 싫어하다
-spelling.1|[kit]|le kit, la trousse|成套工具|道具一式|도구 세트
-spelling.1|[kite]|le cerf-volant|风筝|凧|연
-spelling.1|[not]|ne … pas|不|〜ない|~ 아니다
-spelling.1|[note]|la note, le petit mot|便条|メモ|메모
-spelling.1|[tree]|l'arbre|树|木|나무
-spelling.1|[green]|vert|绿色|緑|초록색
-spelling.1|[meet]|rencontrer|见面|会う|만나다
-spelling.1|[meat]|la viande|肉|肉|고기
-spelling.1|[read]|lire|读|読む|읽다
-spelling.1|[bread]|le pain|面包|パン|빵
-spelling.1|[head]|la tête|头|頭|머리
-spelling.1|[great]|super, formidable|很棒的|すばらしい|아주 좋은
-spelling.1|[food]|la nourriture|食物|食べ物|음식
-spelling.1|[moon]|la lune|月亮|月|달
-spelling.1|[school]|l'école|学校|学校|학교
-spelling.1|[book]|le livre|书|本|책
-spelling.1|[foot]|le pied|脚|足|발
-spelling.1|[night]|la nuit|夜晚|夜|밤
-spelling.1|[bright]|lumineux|明亮|明るい|밝은
-spelling.1|[flight]|le vol (en avion)|航班|フライト・便|항공편
-spelling.1|[eight]|huit|八|8（数）|여덟, 8
-spelling.1|[phone]|le téléphone|电话|電話|전화
-spelling.1|[photo]|la photo|照片|写真|사진
-spelling.1|[elephant]|l'éléphant|大象|ゾウ|코끼리
-spelling.1|[alphabet]|l'alphabet|字母表|アルファベット|알파벳
-spelling.1|[knife]|le couteau|刀|ナイフ|칼
-spelling.1|[know]|savoir, connaître|知道|知っている|알다
-spelling.1|[wrap]|emballer|包；裹|包む|포장하다
-spelling.1|[wrist]|le poignet|手腕|手首|손목
-spelling.1|[station]|la gare|车站|駅|역
-spelling.1|[information]|les informations|信息|情報|정보
-spelling.1|[question]|la question|问题|質問|질문
-spelling.1|[education]|l'éducation|教育|教育|교육
-spelling.1|[swimming]|la natation|游泳|水泳|수영
-spelling.1|[running]|la course à pied|跑步|ランニング|달리기
-spelling.1|[bigger]|plus grand|更大|もっと大きい|더 큰
-spelling.1|[hoping]|espérant (de hope)|希望着（hope 的 -ing 形式）|望んでいる（hope の -ing 形）|바라는(hope의 -ing형)
-spelling.1|[hopping]|sautillant (de hop)|单脚跳着（hop 的 -ing 形式）|跳ねている（hop の -ing 形）|깡충 뛰는(hop의 -ing형)
-spelling.1|[dinner]|le dîner|晚饭|夕食|저녁 식사
+@names en fr de zh-Hans ja ko
+@title sounds.1|The difficult sounds|Les sons difficiles|Die schwierigen Laute|难发的音|難しい音|어려운 소리
+@title spelling.1|Spelling patterns|Les régularités de l'orthographe|Rechtschreibmuster|拼写规律|つづりのパターン|철자 규칙
+@goal sounds.1|ship, sheep|English has about twenty vowels and consonants many languages lack, and one sound can change the word: {ex} are a boat and a farm animal. Train your ear on the pairs that matter.|L'anglais a une vingtaine de voyelles et des consonnes que le français n'a pas, et un seul son peut changer le mot : {ex}, c'est un navire et un mouton. Entraînez votre oreille aux paires qui comptent.|Englisch hat rund zwanzig Vokale und dazu Konsonanten, die das Deutsche nicht kennt, und ein einziger Laut kann das Wort ändern: {ex} sind ein Schiff und ein Schaf. Trainiere dein Ohr an den Paaren, auf die es ankommt.|英语有二十来个元音，还有中文没有的辅音，一个音就能改变意思：{ex} 分别是“轮船”和“羊”。先练好最关键的几对音。|英語には母音が二十ほどあり、日本語にない子音もあります。音が一つ違うだけで別の単語になります。{ex} は「船」と「羊」。大事なペアから耳を慣らしましょう。|영어에는 모음이 스무 개쯤 있고, 한국어에 없는 자음도 있어요. 소리 하나로 단어가 바뀌어요. {ex}는 '배'와 '양'이에요. 중요한 짝부터 귀에 익히세요.|Recognise and tell apart the difficult English sounds (th, r and l, v, b and w, long and short vowels, schwa, h, silent letters) and spell 50 words that show them.|Reconnaître et distinguer les sons anglais difficiles (th, r et l, v, b et w, voyelles longues et brèves, schwa, h, lettres muettes) et écrire 50 mots qui les montrent.|Die schwierigen englischen Laute (th, r und l, v, b und w, lange und kurze Vokale, Schwa, h, stumme Buchstaben) erkennen und unterscheiden und 50 Wörter schreiben, die sie zeigen.|认出并区分英语里难发的音（th、r 和 l、v、b 和 w、长短元音、弱读的 schwa、h、不发音的字母），并拼写体现这些音的50个词。|英語の難しい音（th、r と l、v・b・w、長い母音と短い母音、あいまい母音、h、発音しない文字）を聞き分け、それを示す50語を入力できます。|영어의 어려운 소리(th, r과 l, v·b·w, 긴 모음과 짧은 모음, 약한 모음 schwa, h, 소리 나지 않는 글자)를 구별하고, 그 소리가 담긴 단어 50개를 입력할 수 있어요.
+@goal spelling.1|not, note|English spelling looks chaotic, but it follows patterns: a final e changes the vowel, so {ex} sound different. About ten rules are enough to read most words.|L'orthographe anglaise semble chaotique, mais elle suit des régularités : un e final change la voyelle, et {ex} ne se prononcent pas pareil. Une dizaine de règles suffisent pour lire la plupart des mots.|Die englische Rechtschreibung wirkt chaotisch, folgt aber Mustern: Ein e am Ende ändert den Vokal, deshalb klingen {ex} verschieden. Rund zehn Regeln reichen, um die meisten Wörter zu lesen.|英语拼写看起来很乱，其实有规律：词尾加一个 e，元音就变了，{ex} 读音不同。掌握十来条规律，大多数单词就能读出来。|英語のつづりはでたらめに見えますが、パターンがあります。最後に e を付けると母音の読み方が変わり、{ex} は発音が違います。十ほどのルールで、たいていの単語が読めます。|영어 철자는 엉망처럼 보이지만 규칙이 있어요. 끝에 e를 붙이면 모음 소리가 바뀌어서 {ex}는 발음이 달라요. 열 가지 정도의 규칙만 알면 대부분의 단어를 읽을 수 있어요.|Recognise the most useful patterns (final e, ee and ea, oo, -ight, ph, kn and wr, -tion, double consonants) and spell 41 words that follow them.|Reconnaître les régularités les plus utiles (e final, ee et ea, oo, -ight, ph, kn et wr, -tion, consonne doublée) et écrire 41 mots qui les suivent.|Die nützlichsten Muster erkennen (e am Ende, ee und ea, oo, -ight, ph, kn und wr, -tion, doppelte Konsonanten) und 41 Wörter schreiben, die ihnen folgen.|认出最有用的拼写规律（词尾 e、ee 和 ea、oo、-ight、ph、kn 和 wr、-tion、双写辅音），并拼写符合这些规律的41个词。|いちばん役に立つつづりのパターン（語末の e、ee と ea、oo、-ight、ph、kn と wr、-tion、子音の重ね書き）を見分け、それに従う41語を入力できます。|가장 유용한 철자 규칙(끝의 e, ee와 ea, oo, -ight, ph, kn과 wr, -tion, 자음 겹치기)을 알아보고, 그 규칙을 따르는 단어 41개를 입력할 수 있어요.
+sounds.1|[three]|trois|drei|三|3（数）|셋, 3
+sounds.1|[thin]|mince|dünn|瘦；薄|薄い・やせた|얇다, 마르다
+sounds.1|[mouth]|la bouche|der Mund|嘴|口|입
+sounds.1|[they]|ils, elles|sie (Plural)|他们|彼ら|그들
+sounds.1|[mother]|la mère|die Mutter|母亲|母|어머니
+sounds.1|[together]|ensemble|zusammen|一起|いっしょに|함께
+sounds.1|[right]|à droite ; juste|rechts; richtig|右；对|右・正しい|오른쪽, 옳은
+sounds.1|[light]|la lumière ; léger|das Licht; leicht|光；轻|光・軽い|빛, 가벼운
+sounds.1|[fry]|faire frire|braten, frittieren|油炸|揚げる・炒める|튀기다
+sounds.1|[fly]|voler (dans l'air)|fliegen|飞|飛ぶ|날다
+sounds.1|[grass]|l'herbe|das Gras|草|草|풀
+sounds.1|[glass]|le verre|das Glas|玻璃杯|ガラス・コップ|유리잔
+sounds.1|[wrong]|faux, erroné|falsch|错的|間違った|틀린
+sounds.1|[long]|long|lang|长|長い|길다
+sounds.1|[very]|très|sehr|很|とても|아주
+sounds.1|[berry]|la baie (fruit)|die Beere|浆果|ベリー|베리
+sounds.1|[vet]|le vétérinaire|der Tierarzt, die Tierärztin|兽医|獣医|수의사
+sounds.1|[wet]|mouillé|nass|湿|ぬれた|젖은
+sounds.1|[vine]|la vigne|die Weinrebe|葡萄藤|ぶどうの木|포도나무
+sounds.1|[wine]|le vin|der Wein|葡萄酒|ワイン|와인
+sounds.1|[ship]|le navire|das Schiff|轮船|船|배(큰 배)
+sounds.1|[sheep]|le mouton|das Schaf|羊|羊|양
+sounds.1|[live]|vivre, habiter|leben, wohnen|住；生活|住む|살다
+sounds.1|[leave]|partir, quitter|weggehen, verlassen|离开|出発する・去る|떠나다
+sounds.1|[full]|plein|voll|满的|いっぱいの|가득 찬
+sounds.1|[fool]|l'idiot|der Dummkopf|傻瓜|ばか者|바보
+sounds.1|[cat]|le chat|die Katze|猫|猫|고양이
+sounds.1|[cut]|couper|schneiden|切|切る|자르다
+sounds.1|[about]|environ ; au sujet de|ungefähr; über (ein Thema)|大约；关于|約・〜について|약, ~에 대해
+sounds.1|[banana]|la banane|die Banane|香蕉|バナナ|바나나
+sounds.1|[doctor]|le médecin|der Arzt, die Ärztin|医生|医者|의사
+sounds.1|[seven]|sept|sieben|七|7（数）|일곱, 7
+sounds.1|[lemon]|le citron|die Zitrone|柠檬|レモン|레몬
+sounds.1|[comfortable]|confortable|bequem|舒适|快適な|편안한
+sounds.1|[knee]|le genou|das Knie|膝盖|ひざ|무릎
+sounds.1|[write]|écrire|schreiben|写|書く|쓰다
+sounds.1|[listen]|écouter|zuhören|听|聞く|듣다
+sounds.1|[island]|l'île|die Insel|岛|島|섬
+sounds.1|[half]|la moitié|die Hälfte|一半|半分|절반
+sounds.1|[hour]|l'heure (durée)|die Stunde|小时|1時間|한 시간
+sounds.1|[climb]|grimper|klettern, steigen|爬|登る|오르다
+sounds.1|[answer]|la réponse ; répondre|die Antwort; antworten|回答|答え・答える|대답, 대답하다
+sounds.1|[hair]|les cheveux|die Haare|头发|髪|머리카락
+sounds.1|[air]|l'air|die Luft|空气|空気|공기
+sounds.1|[heat]|la chaleur|die Hitze|热|暑さ・熱|열, 더위
+sounds.1|[eat]|manger|essen|吃|食べる|먹다
+sounds.1|[sea]|la mer|das Meer|海|海|바다
+sounds.1|[she]|elle|sie (Singular)|她|彼女|그녀
+sounds.1|[zoo]|le zoo|der Zoo|动物园|動物園|동물원
+sounds.1|[zero]|zéro|null|零|ゼロ|영, 0
+spelling.1|[hat]|le chapeau|der Hut|帽子|帽子|모자
+spelling.1|[hate]|détester|hassen|讨厌|大嫌いだ|몹시 싫어하다
+spelling.1|[kit]|le kit, la trousse|die Ausrüstung, das Set|成套工具|道具一式|도구 세트
+spelling.1|[kite]|le cerf-volant|der Drachen (zum Steigenlassen)|风筝|凧|연
+spelling.1|[not]|ne … pas|nicht|不|〜ない|~ 아니다
+spelling.1|[note]|la note, le petit mot|die Notiz, der Zettel|便条|メモ|메모
+spelling.1|[tree]|l'arbre|der Baum|树|木|나무
+spelling.1|[green]|vert|grün|绿色|緑|초록색
+spelling.1|[meet]|rencontrer|treffen|见面|会う|만나다
+spelling.1|[meat]|la viande|das Fleisch|肉|肉|고기
+spelling.1|[read]|lire|lesen|读|読む|읽다
+spelling.1|[bread]|le pain|das Brot|面包|パン|빵
+spelling.1|[head]|la tête|der Kopf|头|頭|머리
+spelling.1|[great]|super, formidable|großartig, toll|很棒的|すばらしい|아주 좋은
+spelling.1|[food]|la nourriture|das Essen|食物|食べ物|음식
+spelling.1|[moon]|la lune|der Mond|月亮|月|달
+spelling.1|[school]|l'école|die Schule|学校|学校|학교
+spelling.1|[book]|le livre|das Buch|书|本|책
+spelling.1|[foot]|le pied|der Fuß|脚|足|발
+spelling.1|[night]|la nuit|die Nacht|夜晚|夜|밤
+spelling.1|[bright]|lumineux|hell|明亮|明るい|밝은
+spelling.1|[flight]|le vol (en avion)|der Flug|航班|フライト・便|항공편
+spelling.1|[eight]|huit|acht|八|8（数）|여덟, 8
+spelling.1|[phone]|le téléphone|das Telefon|电话|電話|전화
+spelling.1|[photo]|la photo|das Foto|照片|写真|사진
+spelling.1|[elephant]|l'éléphant|der Elefant|大象|ゾウ|코끼리
+spelling.1|[alphabet]|l'alphabet|das Alphabet|字母表|アルファベット|알파벳
+spelling.1|[knife]|le couteau|das Messer|刀|ナイフ|칼
+spelling.1|[know]|savoir, connaître|wissen, kennen|知道|知っている|알다
+spelling.1|[wrap]|emballer|einpacken, einwickeln|包；裹|包む|포장하다
+spelling.1|[wrist]|le poignet|das Handgelenk|手腕|手首|손목
+spelling.1|[station]|la gare|der Bahnhof|车站|駅|역
+spelling.1|[information]|les informations|die Informationen|信息|情報|정보
+spelling.1|[question]|la question|die Frage|问题|質問|질문
+spelling.1|[education]|l'éducation|die Bildung|教育|教育|교육
+spelling.1|[swimming]|la natation|das Schwimmen|游泳|水泳|수영
+spelling.1|[running]|la course à pied|das Laufen|跑步|ランニング|달리기
+spelling.1|[bigger]|plus grand|größer|更大|もっと大きい|더 큰
+spelling.1|[hoping]|espérant (de hope)|hoffend (von hope)|希望着（hope 的 -ing 形式）|望んでいる（hope の -ing 形）|바라는(hope의 -ing형)
+spelling.1|[hopping]|sautillant (de hop)|hüpfend (von hop)|单脚跳着（hop 的 -ing 形式）|跳ねている（hop の -ing 形）|깡충 뛰는(hop의 -ing형)
+spelling.1|[dinner]|le dîner|das Abendessen|晚饭|夕食|저녁 식사
