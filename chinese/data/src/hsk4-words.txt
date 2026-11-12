@@ -1,995 +1,995 @@
 # HSK 4 words grouped by theme with group_words.py; "=== part: <themes>" starts each part.
 === part: people
-者|zhě|person who (suffix)|celui qui (suffixe)|〜する人|~하는 사람
-家庭|jiātíng|family, household|famille, foyer|家庭|가정
-父亲|fùqīn|father|père|父親|아버지
-父母|fùmǔ|parents|parents|両親|부모
-人生|rénshēng|life (of a person)|vie (d'une personne)|人生|인생
-母亲|mǔqīn|mother|mère|母親|어머니
-兄弟|xiōngdì|brothers|frères|兄弟|형제
-对方|duìfāng|the other side|l'autre partie|相手|상대방
-爱情|àiqíng|love (romantic)|amour|恋愛|사랑, 애정
-女性|nǚxìng|female, woman|femme (sexe féminin)|女性|여성
-俩|liǎ|two (people)|deux (personnes)|二人|두 사람
-姑娘|gūniang|girl, young woman|jeune fille|娘さん|아가씨
-儿童|értóng|children|enfants|児童|어린이
-作者|zuòzhě|author|auteur|作者|작가, 저자
-负责人|fùzérén|person in charge|responsable|責任者|책임자
-男性|nánxìng|male, man|homme (sexe masculin)|男性|남성
-作家|zuòjiā|writer|écrivain|作家|작가
-人数|rénshù|number of people|nombre de personnes|人数|인원수
-乘客|chéngkè|passenger|passager|乗客|승객
-少年|shàonián|teenager|adolescent|少年|소년
-会员|huìyuán|member|membre|会員|회원
-小伙子|xiǎohuǒzi|young man|jeune homme|若者|젊은이, 총각
-师傅|shīfu|master; driver (polite)|maître ; chauffeur (poli)|親方；運転手さん|기사님, 사부
-亲戚|qīnqi|relative|parent (famille)|親戚|친척
-男士|nánshì|gentleman|monsieur|男性（敬称）|남성분
-孙子|sūnzi|grandson|petit-fils|孫（男）|손자
-父子|fùzǐ|father and son|père et fils|父と息子|부자 (아버지와 아들)
-房东|fángdōng|landlord|propriétaire|大家|집주인
-孙女|sūnnǚ|granddaughter|petite-fille|孫娘|손녀
-母女|mǔnǚ|mother and daughter|mère et fille|母と娘|모녀
-母子|mǔzǐ|mother and son|mère et fils|母と息子|모자 (어머니와 아들)
-父女|fùnǚ|father and daughter|père et fille|父と娘|부녀
-师生|shīshēng|teachers and students|professeurs et élèves|教師と学生|사제, 선생님과 학생
-网友|wǎngyǒu|online friend|ami en ligne|ネット友達|인터넷 친구
+者|zhě|person who (suffix)|celui qui (suffixe)|〜する人|~하는 사람|jemand, der … (Suffix)
+家庭|jiātíng|family, household|famille, foyer|家庭|가정|die Familie, der Haushalt
+父亲|fùqīn|father|père|父親|아버지|der Vater
+父母|fùmǔ|parents|parents|両親|부모|die Eltern
+人生|rénshēng|life (of a person)|vie (d'une personne)|人生|인생|das Leben (eines Menschen)
+母亲|mǔqīn|mother|mère|母親|어머니|die Mutter
+兄弟|xiōngdì|brothers|frères|兄弟|형제|die Brüder
+对方|duìfāng|the other side|l'autre partie|相手|상대방|die Gegenseite, das Gegenüber
+爱情|àiqíng|love (romantic)|amour|恋愛|사랑, 애정|die Liebe (romantisch)
+女性|nǚxìng|female, woman|femme (sexe féminin)|女性|여성|weiblich; die Frau
+俩|liǎ|two (people)|deux (personnes)|二人|두 사람|zwei (Personen)
+姑娘|gūniang|girl, young woman|jeune fille|娘さん|아가씨|das Mädchen, die junge Frau
+儿童|értóng|children|enfants|児童|어린이|die Kinder
+作者|zuòzhě|author|auteur|作者|작가, 저자|der Autor, die Autorin
+负责人|fùzérén|person in charge|responsable|責任者|책임자|die verantwortliche Person
+男性|nánxìng|male, man|homme (sexe masculin)|男性|남성|männlich; der Mann
+作家|zuòjiā|writer|écrivain|作家|작가|der Schriftsteller, die Schriftstellerin
+人数|rénshù|number of people|nombre de personnes|人数|인원수|die Personenzahl
+乘客|chéngkè|passenger|passager|乗客|승객|der Fahrgast, der Passagier
+少年|shàonián|teenager|adolescent|少年|소년|der Jugendliche
+会员|huìyuán|member|membre|会員|회원|das Mitglied
+小伙子|xiǎohuǒzi|young man|jeune homme|若者|젊은이, 총각|der junge Mann
+师傅|shīfu|master; driver (polite)|maître ; chauffeur (poli)|親方；運転手さん|기사님, 사부|der Meister; der Fahrer (höflich)
+亲戚|qīnqi|relative|parent (famille)|親戚|친척|der/die Verwandte
+男士|nánshì|gentleman|monsieur|男性（敬称）|남성분|der Herr
+孙子|sūnzi|grandson|petit-fils|孫（男）|손자|der Enkel
+父子|fùzǐ|father and son|père et fils|父と息子|부자 (아버지와 아들)|Vater und Sohn
+房东|fángdōng|landlord|propriétaire|大家|집주인|der Vermieter, die Vermieterin
+孙女|sūnnǚ|granddaughter|petite-fille|孫娘|손녀|die Enkelin
+母女|mǔnǚ|mother and daughter|mère et fille|母と娘|모녀|Mutter und Tochter
+母子|mǔzǐ|mother and son|mère et fils|母と息子|모자 (어머니와 아들)|Mutter und Sohn
+父女|fùnǚ|father and daughter|père et fille|父と娘|부녀|Vater und Tochter
+师生|shīshēng|teachers and students|professeurs et élèves|教師と学生|사제, 선생님과 학생|Lehrer und Schüler
+网友|wǎngyǒu|online friend|ami en ligne|ネット友達|인터넷 친구|der Online-Freund, die Online-Freundin
 === part: body
-死|sǐ|to die; dead|mourir ; mort|死ぬ|죽다
-心|xīn|heart|cœur|心|마음
-生|shēng|to give birth; raw|naître ; cru|生む；生の|낳다; 날것의
-生命|shēngmìng|life|vie|生命|생명
-交|jiāo|to hand in; to make (friends)|remettre ; se faire (des amis)|提出する；（友達を）作る|내다; (친구를) 사귀다
-血|xuè|blood|sang|血|피
-面对|miànduì|to face|faire face à|直面する|마주하다
-痛|tòng|pain; painful|douleur ; douloureux|痛い|아프다
-受伤|shòushāng|to be injured|se blesser|けがをする|다치다
-背|bèi|back; to recite|dos ; réciter|背中；暗唱する|등; 외우다
-轻|qīng|light (weight)|léger|軽い|가볍다
-困|kùn|sleepy|avoir sommeil|眠い|졸리다
-皮肤|pífū|skin|peau|皮膚|피부
-内心|nèixīn|inner heart|for intérieur|内心|내심
-年龄|niánlíng|age|âge|年齢|나이
-博士|bóshì|doctor (PhD)|docteur (doctorat)|博士|박사
-伤心|shāngxīn|heartbroken|avoir le cœur brisé|悲しむ|상심하다
-肚子|dùzi|belly|ventre|お腹|배 (신체)
-全身|quánshēn|whole body|tout le corps|全身|온몸
-青年|qīngnián|youth, young people|jeunesse, jeunes|青年|청년
-鼻子|bízi|nose|nez|鼻|코
-细|xì|thin, fine|fin, mince|細い|가늘다
-护士|hùshi|nurse|infirmier|看護師|간호사
-耐心|nàixīn|patient; patience|patient ; patience|根気強い；忍耐|인내심 있다; 인내심
-体重|tǐzhòng|body weight|poids|体重|체중
-凉|liáng|cool, cold|frais, froid|冷たい|서늘하다, 차다
-汗|hàn|sweat|sueur|汗|땀
-力气|lìqi|strength|force|力|힘
-胳膊|gēbo|arm|bras|腕|팔
-点头|diǎntóu|to nod|hocher la tête|うなずく|고개를 끄덕이다
-大夫|dàifu|doctor|médecin|医者|의사 (구어)
-抬头|táitóu|to raise one's head|lever la tête|顔を上げる|고개를 들다
-中年|zhōngnián|middle age|âge mûr|中年|중년
-寒冷|hánlěng|cold, frigid|glacial|寒い|춥다
-咳嗽|késou|to cough|tousser|咳をする|기침하다
-咳|ké|to cough|tousser|咳をする|기침하다
-体温|tǐwēn|body temperature|température du corps|体温|체온
-老年|lǎonián|old age|vieillesse|老年|노년
-健身房|jiànshēnfáng|gym|salle de sport|ジム|헬스장
-回信|huíxìn|to write back; reply|répondre (par lettre)|返信する|답장하다
+死|sǐ|to die; dead|mourir ; mort|死ぬ|죽다|sterben; tot
+心|xīn|heart|cœur|心|마음|das Herz
+生|shēng|to give birth; raw|naître ; cru|生む；生の|낳다; 날것의|gebären; roh
+生命|shēngmìng|life|vie|生命|생명|das Leben
+交|jiāo|to hand in; to make (friends)|remettre ; se faire (des amis)|提出する；（友達を）作る|내다; (친구를) 사귀다|abgeben; (Freunde) finden
+血|xuè|blood|sang|血|피|das Blut
+面对|miànduì|to face|faire face à|直面する|마주하다|gegenüberstehen, sich stellen
+痛|tòng|pain; painful|douleur ; douloureux|痛い|아프다|der Schmerz; schmerzhaft
+受伤|shòushāng|to be injured|se blesser|けがをする|다치다|sich verletzen
+背|bèi|back; to recite|dos ; réciter|背中；暗唱する|등; 외우다|der Rücken; auswendig aufsagen
+轻|qīng|light (weight)|léger|軽い|가볍다|leicht (Gewicht)
+困|kùn|sleepy|avoir sommeil|眠い|졸리다|müde, schläfrig
+皮肤|pífū|skin|peau|皮膚|피부|die Haut
+内心|nèixīn|inner heart|for intérieur|内心|내심|das Innere, das Herz
+年龄|niánlíng|age|âge|年齢|나이|das Alter
+博士|bóshì|doctor (PhD)|docteur (doctorat)|博士|박사|der Doktor (Dr.)
+伤心|shāngxīn|heartbroken|avoir le cœur brisé|悲しむ|상심하다|traurig, untröstlich
+肚子|dùzi|belly|ventre|お腹|배 (신체)|der Bauch
+全身|quánshēn|whole body|tout le corps|全身|온몸|der ganze Körper
+青年|qīngnián|youth, young people|jeunesse, jeunes|青年|청년|die Jugend, junge Leute
+鼻子|bízi|nose|nez|鼻|코|die Nase
+细|xì|thin, fine|fin, mince|細い|가늘다|dünn, fein
+护士|hùshi|nurse|infirmier|看護師|간호사|die Krankenpflegerin, der Krankenpfleger
+耐心|nàixīn|patient; patience|patient ; patience|根気強い；忍耐|인내심 있다; 인내심|geduldig; die Geduld
+体重|tǐzhòng|body weight|poids|体重|체중|das Körpergewicht
+凉|liáng|cool, cold|frais, froid|冷たい|서늘하다, 차다|kühl, kalt
+汗|hàn|sweat|sueur|汗|땀|der Schweiß
+力气|lìqi|strength|force|力|힘|die Kraft
+胳膊|gēbo|arm|bras|腕|팔|der Arm
+点头|diǎntóu|to nod|hocher la tête|うなずく|고개를 끄덕이다|nicken
+大夫|dàifu|doctor|médecin|医者|의사 (구어)|der Arzt, die Ärztin
+抬头|táitóu|to raise one's head|lever la tête|顔を上げる|고개를 들다|den Kopf heben
+中年|zhōngnián|middle age|âge mûr|中年|중년|das mittlere Alter
+寒冷|hánlěng|cold, frigid|glacial|寒い|춥다|kalt, eisig
+咳嗽|késou|to cough|tousser|咳をする|기침하다|husten
+咳|ké|to cough|tousser|咳をする|기침하다|husten
+体温|tǐwēn|body temperature|température du corps|体温|체온|die Körpertemperatur
+老年|lǎonián|old age|vieillesse|老年|노년|das hohe Alter
+健身房|jiànshēnfáng|gym|salle de sport|ジム|헬스장|das Fitnessstudio
+回信|huíxìn|to write back; reply|répondre (par lettre)|返信する|답장하다|zurückschreiben; die Antwort
 === part: feelings
-情况|qíngkuàng|situation|situation|状況|상황
-感觉|gǎnjué|feeling; to feel|sensation ; sentir|感覚；感じる|느낌; 느끼다
-各位|gèwèi|everyone (polite)|chacun (poli)|皆様|여러분
-幸福|xìngfú|happy; happiness|heureux ; bonheur|幸せ|행복하다; 행복
-感|gǎn|sense, feeling|sens, sentiment|感じ|느낌
-压力|yālì|pressure, stress|pression, stress|プレッシャー|스트레스, 압력
-紧张|jǐnzhāng|nervous; tense|nerveux ; tendu|緊張している|긴장하다
-祝|zhù|to wish|souhaiter|祈る|기원하다, 축하하다
-感情|gǎnqíng|emotion, feelings|sentiments|感情|감정
-感受|gǎnshòu|to feel; impression|ressentir ; ressenti|感じる；感想|느끼다; 느낌
-心情|xīnqíng|mood|humeur|気分|기분
-讨厌|tǎoyàn|to dislike; annoying|détester ; agaçant|嫌う；嫌だ|싫어하다; 싫다
-梦想|mèngxiǎng|dream (wish)|rêve (souhait)|夢、理想|꿈, 이상
-态度|tàidu|attitude|attitude|態度|태도
-兴奋|xīngfèn|excited|excité, enthousiaste|興奮している|흥분하다
-激动|jīdòng|excited, moved|ému|感動する、興奮する|감격하다
-可惜|kěxī|it's a pity|dommage|惜しい|아깝다
-随便|suíbiàn|as you like; casual|comme tu veux ; désinvolte|ご自由に；いい加減だ|마음대로; 대충
-烦|fán|annoyed|agacé|うんざりする|귀찮다, 짜증 나다
-失望|shīwàng|disappointed|déçu|失望する|실망하다
-印象|yìnxiàng|impression|impression|印象|인상
-仔细|zǐxì|careful, thorough|minutieux|注意深い|자세하다
-信心|xìnxīn|confidence|confiance|自信|자신감
-自信|zìxìn|self-confident|sûr de soi|自信がある|자신 있다
-理想|lǐxiǎng|ideal|idéal|理想|이상
-后悔|hòuhuǐ|to regret|regretter|後悔する|후회하다
-感动|gǎndòng|moved, touched|ému, touché|感動する|감동하다
-愉快|yúkuài|pleasant, happy|agréable|愉快だ|유쾌하다
-冷静|lěngjìng|calm|calme|冷静だ|침착하다
-勇敢|yǒnggǎn|brave|courageux|勇敢だ|용감하다
-骄傲|jiāo'ào|proud; arrogant|fier ; arrogant|誇り；傲慢だ|자랑스럽다; 거만하다
-性格|xìnggé|personality|caractère|性格|성격
-友谊|yǒuyì|friendship|amitié|友情|우의, 우정
-脾气|píqi|temper|caractère, humeur|気性|성질
-烦恼|fánnǎo|worry, trouble|souci|悩み|고민
-吃惊|chījīng|surprised|surpris|驚く|놀라다
-客气|kèqi|polite; to stand on ceremony|poli ; faire des manières|遠慮する；丁寧だ|예의 바르다; 사양하다
-诚实|chéngshí|honest|honnête|誠実だ|정직하다
-爱心|àixīn|compassion|bienveillance|思いやり|사랑하는 마음
-懒|lǎn|lazy|paresseux|怠惰だ|게으르다
-得意|déyì|pleased with oneself|content de soi|得意になる|득의양양하다
-感人|gǎnrén|moving, touching|émouvant|感動的だ|감동적이다
-友情|yǒuqíng|friendship|amitié|友情|우정
-害羞|hàixiū|shy|timide|恥ずかしがる|수줍어하다
-细心|xìxīn|careful|attentif|注意深い|세심하다
+情况|qíngkuàng|situation|situation|状況|상황|die Lage, die Situation
+感觉|gǎnjué|feeling; to feel|sensation ; sentir|感覚；感じる|느낌; 느끼다|das Gefühl; fühlen
+各位|gèwèi|everyone (polite)|chacun (poli)|皆様|여러분|alle (höflich), meine Damen und Herren
+幸福|xìngfú|happy; happiness|heureux ; bonheur|幸せ|행복하다; 행복|glücklich; das Glück
+感|gǎn|sense, feeling|sens, sentiment|感じ|느낌|der Sinn, das Gefühl
+压力|yālì|pressure, stress|pression, stress|プレッシャー|스트레스, 압력|der Druck, der Stress
+紧张|jǐnzhāng|nervous; tense|nerveux ; tendu|緊張している|긴장하다|nervös; angespannt
+祝|zhù|to wish|souhaiter|祈る|기원하다, 축하하다|wünschen
+感情|gǎnqíng|emotion, feelings|sentiments|感情|감정|das Gefühl, die Gefühle
+感受|gǎnshòu|to feel; impression|ressentir ; ressenti|感じる；感想|느끼다; 느낌|empfinden; der Eindruck
+心情|xīnqíng|mood|humeur|気分|기분|die Stimmung, die Laune
+讨厌|tǎoyàn|to dislike; annoying|détester ; agaçant|嫌う；嫌だ|싫어하다; 싫다|nicht mögen; nervig
+梦想|mèngxiǎng|dream (wish)|rêve (souhait)|夢、理想|꿈, 이상|der Traum (Wunsch)
+态度|tàidu|attitude|attitude|態度|태도|die Einstellung, die Haltung
+兴奋|xīngfèn|excited|excité, enthousiaste|興奮している|흥분하다|aufgeregt, begeistert
+激动|jīdòng|excited, moved|ému|感動する、興奮する|감격하다|aufgeregt, gerührt
+可惜|kěxī|it's a pity|dommage|惜しい|아깝다|schade
+随便|suíbiàn|as you like; casual|comme tu veux ; désinvolte|ご自由に；いい加減だ|마음대로; 대충|wie du willst; locker
+烦|fán|annoyed|agacé|うんざりする|귀찮다, 짜증 나다|genervt
+失望|shīwàng|disappointed|déçu|失望する|실망하다|enttäuscht
+印象|yìnxiàng|impression|impression|印象|인상|der Eindruck
+仔细|zǐxì|careful, thorough|minutieux|注意深い|자세하다|sorgfältig, gründlich
+信心|xìnxīn|confidence|confiance|自信|자신감|das Vertrauen, die Zuversicht
+自信|zìxìn|self-confident|sûr de soi|自信がある|자신 있다|selbstbewusst
+理想|lǐxiǎng|ideal|idéal|理想|이상|das Ideal
+后悔|hòuhuǐ|to regret|regretter|後悔する|후회하다|bereuen
+感动|gǎndòng|moved, touched|ému, touché|感動する|감동하다|gerührt, bewegt
+愉快|yúkuài|pleasant, happy|agréable|愉快だ|유쾌하다|angenehm, fröhlich
+冷静|lěngjìng|calm|calme|冷静だ|침착하다|ruhig, gelassen
+勇敢|yǒnggǎn|brave|courageux|勇敢だ|용감하다|mutig
+骄傲|jiāo'ào|proud; arrogant|fier ; arrogant|誇り；傲慢だ|자랑스럽다; 거만하다|stolz; hochmütig
+性格|xìnggé|personality|caractère|性格|성격|der Charakter
+友谊|yǒuyì|friendship|amitié|友情|우의, 우정|die Freundschaft
+脾气|píqi|temper|caractère, humeur|気性|성질|das Temperament, die Laune
+烦恼|fánnǎo|worry, trouble|souci|悩み|고민|die Sorge, der Kummer
+吃惊|chījīng|surprised|surpris|驚く|놀라다|überrascht, erstaunt
+客气|kèqi|polite; to stand on ceremony|poli ; faire des manières|遠慮する；丁寧だ|예의 바르다; 사양하다|höflich; sich zieren
+诚实|chéngshí|honest|honnête|誠実だ|정직하다|ehrlich
+爱心|àixīn|compassion|bienveillance|思いやり|사랑하는 마음|das Mitgefühl
+懒|lǎn|lazy|paresseux|怠惰だ|게으르다|faul
+得意|déyì|pleased with oneself|content de soi|得意になる|득의양양하다|selbstzufrieden
+感人|gǎnrén|moving, touching|émouvant|感動的だ|감동적이다|rührend, bewegend
+友情|yǒuqíng|friendship|amitié|友情|우정|die Freundschaft
+害羞|hàixiū|shy|timide|恥ずかしがる|수줍어하다|schüchtern
+细心|xìxīn|careful|attentif|注意深い|세심하다|sorgfältig, achtsam
 === part: food
-油|yóu|oil|huile|油|기름
-味道|wèidao|taste, flavor|goût|味|맛
-食物|shíwù|food|nourriture|食べ物|음식
-香|xiāng|fragrant|parfumé|いい香り|향기롭다
-食品|shípǐn|food product|produit alimentaire|食品|식품
-汤|tāng|soup|soupe|スープ|국
-苦|kǔ|bitter; hard|amer ; dur|苦い；つらい|쓰다; 고생스럽다
-闻|wén|to smell|sentir (odeur)|においをかぐ|냄새를 맡다
-辣|là|spicy|piquant|辛い|맵다
-早餐|zǎocān|breakfast|petit-déjeuner|朝食|아침 식사
-巧克力|qiǎokèlì|chocolate|chocolat|チョコレート|초콜릿
-厨房|chúfáng|kitchen|cuisine (pièce)|台所|부엌
-餐厅|cāntīng|restaurant, dining hall|restaurant, salle à manger|レストラン|레스토랑, 식당
-烤|kǎo|to roast, to bake|griller, rôtir|焼く|굽다
-酸|suān|sour|acide|酸っぱい|시다
-晚餐|wǎncān|dinner|dîner|夕食|저녁 식사
-盐|yán|salt|sel|塩|소금
-午餐|wǔcān|lunch|déjeuner|昼食|점심 식사
-美食|měishí|delicious food|bonne cuisine|グルメ|맛있는 음식
-饼干|bǐnggān|biscuit|biscuit|ビスケット|과자, 비스킷
-葡萄|pútao|grape|raisin|ぶどう|포도
-葡萄酒|pútaojiǔ|wine|vin|ワイン|와인
-酸奶|suānnǎi|yogurt|yaourt|ヨーグルト|요구르트
-果汁|guǒzhī|juice|jus de fruit|ジュース|주스
-厨师|chúshī|cook, chef|cuisinier|料理人|요리사
-食堂|shítáng|canteen|cantine|食堂|구내식당
-零食|língshí|snack|en-cas|おやつ|간식
-小吃|xiǎochī|snack (street food)|en-cas (cuisine de rue)|軽食|간단한 먹거리
-西红柿|xīhóngshì|tomato|tomate|トマト|토마토
-快餐|kuàicān|fast food|restauration rapide|ファストフード|패스트푸드
-茶叶|cháyè|tea leaves|feuilles de thé|茶葉|찻잎
-白酒|báijiǔ|Chinese liquor|alcool blanc chinois|白酒（中国の蒸留酒）|바이주 (중국 술)
-干杯|gānbēi|cheers!|santé !|乾杯|건배
-中餐|zhōngcān|Chinese food|cuisine chinoise|中華料理|중국 음식
-汽水|qìshuǐ|soda|soda|炭酸飲料|탄산음료
-馒头|mántou|steamed bun (plain)|pain vapeur nature|マントウ|찐빵 (소 없는)
-月饼|yuèbǐng|mooncake|gâteau de lune|月餅|월병
+油|yóu|oil|huile|油|기름|das Öl
+味道|wèidao|taste, flavor|goût|味|맛|der Geschmack
+食物|shíwù|food|nourriture|食べ物|음식|das Essen, die Nahrung
+香|xiāng|fragrant|parfumé|いい香り|향기롭다|duftend, gut riechend
+食品|shípǐn|food product|produit alimentaire|食品|식품|das Lebensmittel
+汤|tāng|soup|soupe|スープ|국|die Suppe
+苦|kǔ|bitter; hard|amer ; dur|苦い；つらい|쓰다; 고생스럽다|bitter; hart
+闻|wén|to smell|sentir (odeur)|においをかぐ|냄새를 맡다|riechen
+辣|là|spicy|piquant|辛い|맵다|scharf
+早餐|zǎocān|breakfast|petit-déjeuner|朝食|아침 식사|das Frühstück
+巧克力|qiǎokèlì|chocolate|chocolat|チョコレート|초콜릿|die Schokolade
+厨房|chúfáng|kitchen|cuisine (pièce)|台所|부엌|die Küche
+餐厅|cāntīng|restaurant, dining hall|restaurant, salle à manger|レストラン|레스토랑, 식당|das Restaurant, der Speisesaal
+烤|kǎo|to roast, to bake|griller, rôtir|焼く|굽다|braten, backen
+酸|suān|sour|acide|酸っぱい|시다|sauer
+晚餐|wǎncān|dinner|dîner|夕食|저녁 식사|das Abendessen
+盐|yán|salt|sel|塩|소금|das Salz
+午餐|wǔcān|lunch|déjeuner|昼食|점심 식사|das Mittagessen
+美食|měishí|delicious food|bonne cuisine|グルメ|맛있는 음식|leckeres Essen
+饼干|bǐnggān|biscuit|biscuit|ビスケット|과자, 비스킷|der Keks
+葡萄|pútao|grape|raisin|ぶどう|포도|die Weintraube
+葡萄酒|pútaojiǔ|wine|vin|ワイン|와인|der Wein
+酸奶|suānnǎi|yogurt|yaourt|ヨーグルト|요구르트|der Joghurt
+果汁|guǒzhī|juice|jus de fruit|ジュース|주스|der Saft
+厨师|chúshī|cook, chef|cuisinier|料理人|요리사|der Koch, die Köchin
+食堂|shítáng|canteen|cantine|食堂|구내식당|die Kantine, die Mensa
+零食|língshí|snack|en-cas|おやつ|간식|der Snack
+小吃|xiǎochī|snack (street food)|en-cas (cuisine de rue)|軽食|간단한 먹거리|der Imbiss (Straßenessen)
+西红柿|xīhóngshì|tomato|tomate|トマト|토마토|die Tomate
+快餐|kuàicān|fast food|restauration rapide|ファストフード|패스트푸드|das Fast Food
+茶叶|cháyè|tea leaves|feuilles de thé|茶葉|찻잎|die Teeblätter
+白酒|báijiǔ|Chinese liquor|alcool blanc chinois|白酒（中国の蒸留酒）|바이주 (중국 술)|der Schnaps (chinesischer)
+干杯|gānbēi|cheers!|santé !|乾杯|건배|Prost!
+中餐|zhōngcān|Chinese food|cuisine chinoise|中華料理|중국 음식|das chinesische Essen
+汽水|qìshuǐ|soda|soda|炭酸飲料|탄산음료|die Limonade
+馒头|mántou|steamed bun (plain)|pain vapeur nature|マントウ|찐빵 (소 없는)|das gedämpfte Brötchen
+月饼|yuèbǐng|mooncake|gâteau de lune|月餅|월병|der Mondkuchen
 === part: home
-光|guāng|light; only|lumière ; seulement|光；〜だけ|빛; 오직
-关键|guānjiàn|key, crucial|clé, crucial|鍵、肝心な点|관건, 핵심
-刀|dāo|knife|couteau|ナイフ|칼
-表|biǎo|form, table; watch|formulaire ; montre|表；腕時計|표; 시계
-重点|zhòngdiǎn|key point|point essentiel|重点|중점
-戴|dài|to wear (glasses, hat)|porter (lunettes, chapeau)|（眼鏡・帽子を）つける|(안경·모자를) 쓰다
-响|xiǎng|to ring, to sound|sonner|鳴る|울리다
-脱|tuō|to take off (clothes)|enlever (vêtement)|脱ぐ|벗다
-举|jǔ|to raise, to lift|lever|挙げる|들다
-订|dìng|to book, to order|réserver, commander|予約する|예약하다
-外套|wàitào|coat, jacket|manteau, veste|コート|외투
-钥匙|yàoshi|key|clé|鍵|열쇠
-厕所|cèsuǒ|toilet|toilettes|トイレ|화장실 (변소)
-帽子|màozi|hat|chapeau|帽子|모자
-抬|tái|to lift, to raise|lever|持ち上げる|들어 올리다
-桶|tǒng|bucket|seau|おけ、バケツ|통
-观看|guānkàn|to watch|regarder|観る|관람하다
-眼镜|yǎnjìng|glasses|lunettes|眼鏡|안경
-窗户|chuānghu|window|fenêtre|窓|창문
-家具|jiājù|furniture|meubles|家具|가구
-电视剧|diànshìjù|TV drama|série télévisée|テレビドラマ|드라마
-座位|zuòwèi|seat|place assise|座席|좌석
-塑料|sùliào|plastic|plastique|プラスチック|플라스틱
-镜子|jìngzi|mirror|miroir|鏡|거울
-毛衣|máoyī|sweater|pull|セーター|스웨터
-上门|shàngmén|to come to the door|venir à domicile|訪問する|방문하다
-客厅|kètīng|living room|salon|リビング|거실
-盒子|hézi|box|boîte|箱|상자
-老家|lǎojiā|hometown, family home|maison natale|故郷、実家|고향, 고향 집
-院子|yuànzi|courtyard|cour|庭|뜰, 마당
-袜子|wàzi|socks|chaussettes|靴下|양말
-毛巾|máojīn|towel|serviette|タオル|수건
-背包|bēibāo|backpack|sac à dos|リュック|배낭
-表格|biǎogé|form, table|formulaire, tableau|表、書式|표, 양식
-牙膏|yágāo|toothpaste|dentifrice|歯磨き粉|치약
-乒乓球|pīngpāngqiú|table tennis|tennis de table|卓球|탁구
-皮鞋|píxié|leather shoes|chaussures en cuir|革靴|구두
+光|guāng|light; only|lumière ; seulement|光；〜だけ|빛; 오직|das Licht; nur
+关键|guānjiàn|key, crucial|clé, crucial|鍵、肝心な点|관건, 핵심|der Schlüssel; entscheidend
+刀|dāo|knife|couteau|ナイフ|칼|das Messer
+表|biǎo|form, table; watch|formulaire ; montre|表；腕時計|표; 시계|das Formular, die Tabelle; die Uhr
+重点|zhòngdiǎn|key point|point essentiel|重点|중점|der Schwerpunkt
+戴|dài|to wear (glasses, hat)|porter (lunettes, chapeau)|（眼鏡・帽子を）つける|(안경·모자를) 쓰다|tragen (Brille, Hut)
+响|xiǎng|to ring, to sound|sonner|鳴る|울리다|klingeln, ertönen
+脱|tuō|to take off (clothes)|enlever (vêtement)|脱ぐ|벗다|ausziehen (Kleidung)
+举|jǔ|to raise, to lift|lever|挙げる|들다|heben, hochhalten
+订|dìng|to book, to order|réserver, commander|予約する|예약하다|buchen, bestellen
+外套|wàitào|coat, jacket|manteau, veste|コート|외투|die Jacke, der Mantel
+钥匙|yàoshi|key|clé|鍵|열쇠|der Schlüssel
+厕所|cèsuǒ|toilet|toilettes|トイレ|화장실 (변소)|die Toilette
+帽子|màozi|hat|chapeau|帽子|모자|der Hut, die Mütze
+抬|tái|to lift, to raise|lever|持ち上げる|들어 올리다|heben, hochheben
+桶|tǒng|bucket|seau|おけ、バケツ|통|der Eimer
+观看|guānkàn|to watch|regarder|観る|관람하다|anschauen
+眼镜|yǎnjìng|glasses|lunettes|眼鏡|안경|die Brille
+窗户|chuānghu|window|fenêtre|窓|창문|das Fenster
+家具|jiājù|furniture|meubles|家具|가구|die Möbel
+电视剧|diànshìjù|TV drama|série télévisée|テレビドラマ|드라마|die Fernsehserie
+座位|zuòwèi|seat|place assise|座席|좌석|der Sitzplatz
+塑料|sùliào|plastic|plastique|プラスチック|플라스틱|das Plastik
+镜子|jìngzi|mirror|miroir|鏡|거울|der Spiegel
+毛衣|máoyī|sweater|pull|セーター|스웨터|der Pullover
+上门|shàngmén|to come to the door|venir à domicile|訪問する|방문하다|vorbeikommen, an die Tür kommen
+客厅|kètīng|living room|salon|リビング|거실|das Wohnzimmer
+盒子|hézi|box|boîte|箱|상자|die Schachtel, die Dose
+老家|lǎojiā|hometown, family home|maison natale|故郷、実家|고향, 고향 집|die Heimat, das Elternhaus
+院子|yuànzi|courtyard|cour|庭|뜰, 마당|der Hof
+袜子|wàzi|socks|chaussettes|靴下|양말|die Socken
+毛巾|máojīn|towel|serviette|タオル|수건|das Handtuch
+背包|bēibāo|backpack|sac à dos|リュック|배낭|der Rucksack
+表格|biǎogé|form, table|formulaire, tableau|表、書式|표, 양식|das Formular, die Tabelle
+牙膏|yágāo|toothpaste|dentifrice|歯磨き粉|치약|die Zahnpasta
+乒乓球|pīngpāngqiú|table tennis|tennis de table|卓球|탁구|das Tischtennis
+皮鞋|píxié|leather shoes|chaussures en cuir|革靴|구두|die Lederschuhe
 === part: money
-表示|biǎoshì|to express, to indicate|exprimer, indiquer|表す|나타내다
-市场|shìchǎng|market|marché|市場|시장
-货|huò|goods|marchandises|品物|물건, 상품
-价格|jiàgé|price|prix|価格|가격
-交流|jiāoliú|to exchange; exchange|échanger ; échange|交流する|교류하다
-付|fù|to pay|payer|払う|지불하다
-浪费|làngfèi|to waste|gaspiller|無駄にする|낭비하다
-费|fèi|fee; to cost|frais ; coûter|費用；費やす|비용; 들다
-现金|xiànjīn|cash|espèces|現金|현금
-存|cún|to store; to deposit|stocker ; déposer|保存する；預ける|저장하다; 예금하다
-赚|zhuàn|to earn (money)|gagner (de l'argent)|稼ぐ|(돈을) 벌다
-收入|shōurù|income|revenu|収入|수입
-租|zū|to rent|louer|借りる、貸す|빌리다, 세내다
-费用|fèiyòng|cost, expenses|frais|費用|비용
-顾客|gùkè|customer|client|顧客|고객
-支付|zhīfù|to pay|payer|支払う|지불하다
-丰富|fēngfù|rich, plentiful|riche, abondant|豊富だ|풍부하다
-购物|gòuwù|to shop|faire les courses|買い物する|쇼핑하다
-购买|gòumǎi|to purchase|acheter|購入する|구매하다
-奖金|jiǎngjīn|bonus|prime|ボーナス|상금, 보너스
-商品|shāngpǐn|goods, product|marchandise|商品|상품
-身份证|shēnfènzhèng|ID card|carte d'identité|身分証|신분증
-收费|shōufèi|to charge (a fee)|faire payer|料金を取る|요금을 받다
-出租|chūzū|to rent out|louer (à qqn)|貸し出す|세를 주다
-价钱|jiàqian|price (spoken)|prix (oral)|値段|값
-快递|kuàidì|express delivery|livraison express|宅配便|택배
-节约|jiéyuē|to economize|économiser|節約する|절약하다
-不便|búbiàn|inconvenient|incommode|不便だ|불편하다
-房租|fángzū|rent|loyer|家賃|집세
-打折|dǎzhé|to give a discount|faire une réduction|割引する|할인하다
-低价|dījià|low price|bas prix|低価格|저가
-高价|gāojià|high price|prix élevé|高価格|고가
-降价|jiàngjià|to cut prices|baisser les prix|値下げする|값을 내리다
-红包|hóngbāo|red envelope (gift money)|enveloppe rouge|お年玉袋|훙바오 (세뱃돈 봉투)
-结账|jiézhàng|to pay the bill|régler l'addition|会計する|계산하다
-零花钱|línghuāqián|pocket money|argent de poche|小遣い|용돈
+表示|biǎoshì|to express, to indicate|exprimer, indiquer|表す|나타내다|ausdrücken, zeigen
+市场|shìchǎng|market|marché|市場|시장|der Markt
+货|huò|goods|marchandises|品物|물건, 상품|die Ware
+价格|jiàgé|price|prix|価格|가격|der Preis
+交流|jiāoliú|to exchange; exchange|échanger ; échange|交流する|교류하다|austauschen; der Austausch
+付|fù|to pay|payer|払う|지불하다|bezahlen
+浪费|làngfèi|to waste|gaspiller|無駄にする|낭비하다|verschwenden
+费|fèi|fee; to cost|frais ; coûter|費用；費やす|비용; 들다|die Gebühr; kosten
+现金|xiànjīn|cash|espèces|現金|현금|das Bargeld
+存|cún|to store; to deposit|stocker ; déposer|保存する；預ける|저장하다; 예금하다|aufbewahren; einzahlen
+赚|zhuàn|to earn (money)|gagner (de l'argent)|稼ぐ|(돈을) 벌다|verdienen (Geld)
+收入|shōurù|income|revenu|収入|수입|das Einkommen
+租|zū|to rent|louer|借りる、貸す|빌리다, 세내다|mieten
+费用|fèiyòng|cost, expenses|frais|費用|비용|die Kosten
+顾客|gùkè|customer|client|顧客|고객|der Kunde, die Kundin
+支付|zhīfù|to pay|payer|支払う|지불하다|bezahlen
+丰富|fēngfù|rich, plentiful|riche, abondant|豊富だ|풍부하다|reich, vielfältig
+购物|gòuwù|to shop|faire les courses|買い物する|쇼핑하다|einkaufen
+购买|gòumǎi|to purchase|acheter|購入する|구매하다|kaufen, erwerben
+奖金|jiǎngjīn|bonus|prime|ボーナス|상금, 보너스|der Bonus, die Prämie
+商品|shāngpǐn|goods, product|marchandise|商品|상품|die Ware, das Produkt
+身份证|shēnfènzhèng|ID card|carte d'identité|身分証|신분증|der Personalausweis
+收费|shōufèi|to charge (a fee)|faire payer|料金を取る|요금을 받다|eine Gebühr verlangen
+出租|chūzū|to rent out|louer (à qqn)|貸し出す|세를 주다|vermieten
+价钱|jiàqian|price (spoken)|prix (oral)|値段|값|der Preis (mündlich)
+快递|kuàidì|express delivery|livraison express|宅配便|택배|die Expresslieferung
+节约|jiéyuē|to economize|économiser|節約する|절약하다|sparen
+不便|búbiàn|inconvenient|incommode|不便だ|불편하다|unpraktisch, umständlich
+房租|fángzū|rent|loyer|家賃|집세|die Miete
+打折|dǎzhé|to give a discount|faire une réduction|割引する|할인하다|Rabatt geben
+低价|dījià|low price|bas prix|低価格|저가|der niedrige Preis
+高价|gāojià|high price|prix élevé|高価格|고가|der hohe Preis
+降价|jiàngjià|to cut prices|baisser les prix|値下げする|값을 내리다|die Preise senken
+红包|hóngbāo|red envelope (gift money)|enveloppe rouge|お年玉袋|훙바오 (세뱃돈 봉투)|der rote Umschlag (Geldgeschenk)
+结账|jiézhàng|to pay the bill|régler l'addition|会計する|계산하다|die Rechnung bezahlen
+零花钱|línghuāqián|pocket money|argent de poche|小遣い|용돈|das Taschengeld
 === part: work
-队|duì|team|équipe|チーム|팀
-管|guǎn|to manage; to care about|gérer ; se mêler de|管理する；かまう|관리하다; 상관하다
-任务|rènwu|task|tâche, mission|任務|임무
-人员|rényuán|staff, personnel|personnel|人員、スタッフ|인원, 직원
-负责|fùzé|to be in charge of|être responsable de|責任を負う|책임지다
-部门|bùmén|department|service, département|部門|부서
-产生|chǎnshēng|to produce, to arise|produire, apparaître|生じる|생기다
-管理|guǎnlǐ|to manage; management|gérer ; gestion|管理する|관리하다
-律师|lǜshī|lawyer|avocat|弁護士|변호사
-职业|zhíyè|occupation|profession|職業|직업
-经济|jīngjì|economy|économie|経済|경제
-作品|zuòpǐn|work (of art)|œuvre|作品|작품
-队员|duìyuán|team member|membre de l'équipe|チームメンバー|팀원
-材料|cáiliào|material|matériau|材料|재료
-生意|shēngyi|business|affaires, commerce|商売|장사
-厂|chǎng|factory|usine|工場|공장
-球队|qiúduì|team (ball game)|équipe (de ballon)|チーム（球技）|구단, 팀
-单位|dānwèi|unit; workplace|unité ; lieu de travail|単位；職場|단위; 직장
-工人|gōngrén|worker|ouvrier|労働者|노동자
-工资|gōngzī|salary|salaire|給料|월급
-工厂|gōngchǎng|factory|usine|工場|공장 (대형)
-队长|duìzhǎng|team captain|capitaine|キャプテン|주장, 대장
-面试|miànshì|interview|entretien|面接|면접
-健身|jiànshēn|to work out|faire de la musculation|フィットネス|헬스하다
-打工|dǎgōng|to work part-time|travailler à temps partiel|アルバイトする|아르바이트하다
-办公|bàngōng|to work (in an office)|travailler (au bureau)|執務する|사무를 보다
-加班|jiābān|to work overtime|faire des heures sup|残業する|야근하다
-院长|yuànzhǎng|dean, director|doyen, directeur|院長、学部長|원장
-出差|chūchāi|to go on a business trip|partir en déplacement|出張する|출장 가다
-招聘|zhāopìn|to recruit|recruter|募集する|채용하다
-打印|dǎyìn|to print|imprimer|印刷する|인쇄하다
-应聘|yìngpìn|to apply for a job|postuler|応募する|지원하다
-复印|fùyìn|to photocopy|photocopier|コピーする|복사하다
-干活儿|gànhuór|to work (do chores)|travailler (tâches)|仕事をする|일하다
+队|duì|team|équipe|チーム|팀|die Mannschaft, das Team
+管|guǎn|to manage; to care about|gérer ; se mêler de|管理する；かまう|관리하다; 상관하다|leiten; sich kümmern um
+任务|rènwu|task|tâche, mission|任務|임무|die Aufgabe
+人员|rényuán|staff, personnel|personnel|人員、スタッフ|인원, 직원|das Personal
+负责|fùzé|to be in charge of|être responsable de|責任を負う|책임지다|verantwortlich sein für
+部门|bùmén|department|service, département|部門|부서|die Abteilung
+产生|chǎnshēng|to produce, to arise|produire, apparaître|生じる|생기다|hervorbringen, entstehen
+管理|guǎnlǐ|to manage; management|gérer ; gestion|管理する|관리하다|verwalten; die Verwaltung
+律师|lǜshī|lawyer|avocat|弁護士|변호사|der Rechtsanwalt, die Rechtsanwältin
+职业|zhíyè|occupation|profession|職業|직업|der Beruf
+经济|jīngjì|economy|économie|経済|경제|die Wirtschaft
+作品|zuòpǐn|work (of art)|œuvre|作品|작품|das Werk (Kunst)
+队员|duìyuán|team member|membre de l'équipe|チームメンバー|팀원|das Teammitglied
+材料|cáiliào|material|matériau|材料|재료|das Material
+生意|shēngyi|business|affaires, commerce|商売|장사|das Geschäft
+厂|chǎng|factory|usine|工場|공장|die Fabrik
+球队|qiúduì|team (ball game)|équipe (de ballon)|チーム（球技）|구단, 팀|die Mannschaft (Ballsport)
+单位|dānwèi|unit; workplace|unité ; lieu de travail|単位；職場|단위; 직장|die Einheit; die Arbeitsstelle
+工人|gōngrén|worker|ouvrier|労働者|노동자|der Arbeiter, die Arbeiterin
+工资|gōngzī|salary|salaire|給料|월급|das Gehalt, der Lohn
+工厂|gōngchǎng|factory|usine|工場|공장 (대형)|die Fabrik
+队长|duìzhǎng|team captain|capitaine|キャプテン|주장, 대장|der Kapitän, die Kapitänin (Team)
+面试|miànshì|interview|entretien|面接|면접|das Vorstellungsgespräch
+健身|jiànshēn|to work out|faire de la musculation|フィットネス|헬스하다|trainieren (Fitness)
+打工|dǎgōng|to work part-time|travailler à temps partiel|アルバイトする|아르바이트하다|jobben, nebenher arbeiten
+办公|bàngōng|to work (in an office)|travailler (au bureau)|執務する|사무를 보다|im Büro arbeiten
+加班|jiābān|to work overtime|faire des heures sup|残業する|야근하다|Überstunden machen
+院长|yuànzhǎng|dean, director|doyen, directeur|院長、学部長|원장|der Dekan, der Direktor
+出差|chūchāi|to go on a business trip|partir en déplacement|出張する|출장 가다|eine Dienstreise machen
+招聘|zhāopìn|to recruit|recruter|募集する|채용하다|Personal einstellen, ausschreiben
+打印|dǎyìn|to print|imprimer|印刷する|인쇄하다|drucken
+应聘|yìngpìn|to apply for a job|postuler|応募する|지원하다|sich bewerben
+复印|fùyìn|to photocopy|photocopier|コピーする|복사하다|kopieren
+干活儿|gànhuór|to work (do chores)|travailler (tâches)|仕事をする|일하다|arbeiten (anpacken)
 === part: study
-研究|yánjiū|to research; research|rechercher ; recherche|研究する；研究|연구하다; 연구
-专业|zhuānyè|major; professional|spécialité ; professionnel|専攻；専門的|전공; 전문적
-教育|jiàoyù|education; to educate|éducation ; éduquer|教育；教育する|교육; 교육하다
-证|zhèng|certificate, ID|certificat, carte|証明書|증, 증명서
-教授|jiàoshòu|professor|professeur (université)|教授|교수
-毕业|bìyè|to graduate|obtenir son diplôme|卒業する|졸업하다
-文章|wénzhāng|article, essay|article, texte|文章|글
-知识|zhīshi|knowledge|connaissances|知識|지식
-学院|xuéyuàn|college, institute|institut, faculté|学院|단과대학
-家长|jiāzhǎng|parent (of a student)|parent d'élève|保護者|학부모
-教师|jiàoshī|teacher|enseignant|教師|교사
-课程|kèchéng|course, curriculum|cursus, cours|課程|과정, 교과
-文字|wénzì|writing, characters|écriture|文字|문자
-阅读|yuèdú|to read|lire|読む|읽다
-读者|dúzhě|reader|lecteur|読者|독자
-教学|jiàoxué|teaching|enseignement|教育、授業|교육, 수업
-例子|lìzi|example|exemple|例|예
-学费|xuéfèi|tuition|frais de scolarité|学費|학비
-毕业生|bìyèshēng|graduate|diplômé|卒業生|졸업생
-分数|fēnshù|score|note, score|点数|점수
-课堂|kètáng|classroom (in class)|en classe|教室、授業|교실, 수업
-研究生|yánjiūshēng|graduate student|étudiant de master ou doctorat|大学院生|대학원생
-奖学金|jiǎngxuéjīn|scholarship|bourse d'études|奨学金|장학금
-入学|rùxué|to start school|entrer à l'école|入学する|입학하다
-功课|gōngkè|schoolwork|devoirs|勉強、宿題|학업, 숙제
-硕士|shuòshì|master's degree|master|修士|석사
-网页|wǎngyè|web page|page web|ウェブページ|웹페이지
-听力|tīnglì|listening (skill)|compréhension orale|聴解力|듣기 능력
-说明书|shuōmíngshū|instruction manual|mode d'emploi|説明書|설명서
-期末|qīmò|end of term|fin de semestre|期末|기말
-作文|zuòwén|composition, essay|rédaction|作文|작문
-高考|gāokǎo|college entrance exam|examen d'entrée à l'université|大学入試|대학 입시
-摄氏度|shèshìdù|degree Celsius|degré Celsius|摂氏〜度|섭씨 ~도
-自学|zìxué|to teach oneself|apprendre seul|独学する|독학하다
-试题|shìtí|exam questions|sujet d'examen|試験問題|시험 문제
-报考|bàokǎo|to register for an exam|s'inscrire à un examen|受験を申し込む|시험에 응시하다
-笔试|bǐshì|written exam|examen écrit|筆記試験|필기시험
-考生|kǎoshēng|examinee|candidat|受験生|수험생
+研究|yánjiū|to research; research|rechercher ; recherche|研究する；研究|연구하다; 연구|forschen; die Forschung
+专业|zhuānyè|major; professional|spécialité ; professionnel|専攻；専門的|전공; 전문적|das Studienfach; professionell
+教育|jiàoyù|education; to educate|éducation ; éduquer|教育；教育する|교육; 교육하다|die Bildung; erziehen
+证|zhèng|certificate, ID|certificat, carte|証明書|증, 증명서|die Bescheinigung, der Ausweis
+教授|jiàoshòu|professor|professeur (université)|教授|교수|der Professor, die Professorin
+毕业|bìyè|to graduate|obtenir son diplôme|卒業する|졸업하다|den Abschluss machen
+文章|wénzhāng|article, essay|article, texte|文章|글|der Artikel, der Aufsatz
+知识|zhīshi|knowledge|connaissances|知識|지식|das Wissen
+学院|xuéyuàn|college, institute|institut, faculté|学院|단과대학|die Hochschule, das Institut
+家长|jiāzhǎng|parent (of a student)|parent d'élève|保護者|학부모|die Eltern (eines Schülers)
+教师|jiàoshī|teacher|enseignant|教師|교사|der Lehrer, die Lehrerin
+课程|kèchéng|course, curriculum|cursus, cours|課程|과정, 교과|der Kurs, der Lehrplan
+文字|wénzì|writing, characters|écriture|文字|문자|die Schrift, die Schriftzeichen
+阅读|yuèdú|to read|lire|読む|읽다|lesen
+读者|dúzhě|reader|lecteur|読者|독자|der Leser, die Leserin
+教学|jiàoxué|teaching|enseignement|教育、授業|교육, 수업|der Unterricht
+例子|lìzi|example|exemple|例|예|das Beispiel
+学费|xuéfèi|tuition|frais de scolarité|学費|학비|die Studiengebühren
+毕业生|bìyèshēng|graduate|diplômé|卒業生|졸업생|der Absolvent, die Absolventin
+分数|fēnshù|score|note, score|点数|점수|die Punktzahl, die Note
+课堂|kètáng|classroom (in class)|en classe|教室、授業|교실, 수업|das Klassenzimmer (im Unterricht)
+研究生|yánjiūshēng|graduate student|étudiant de master ou doctorat|大学院生|대학원생|der Masterstudent, die Masterstudentin
+奖学金|jiǎngxuéjīn|scholarship|bourse d'études|奨学金|장학금|das Stipendium
+入学|rùxué|to start school|entrer à l'école|入学する|입학하다|eingeschult werden, das Studium beginnen
+功课|gōngkè|schoolwork|devoirs|勉強、宿題|학업, 숙제|die Hausaufgaben, der Schulstoff
+硕士|shuòshì|master's degree|master|修士|석사|der Master (Abschluss)
+网页|wǎngyè|web page|page web|ウェブページ|웹페이지|die Webseite
+听力|tīnglì|listening (skill)|compréhension orale|聴解力|듣기 능력|das Hörverstehen
+说明书|shuōmíngshū|instruction manual|mode d'emploi|説明書|설명서|die Bedienungsanleitung
+期末|qīmò|end of term|fin de semestre|期末|기말|das Semesterende
+作文|zuòwén|composition, essay|rédaction|作文|작문|der Aufsatz
+高考|gāokǎo|college entrance exam|examen d'entrée à l'université|大学入試|대학 입시|die Hochschulaufnahmeprüfung
+摄氏度|shèshìdù|degree Celsius|degré Celsius|摂氏〜度|섭씨 ~도|Grad Celsius
+自学|zìxué|to teach oneself|apprendre seul|独学する|독학하다|sich selbst beibringen
+试题|shìtí|exam questions|sujet d'examen|試験問題|시험 문제|die Prüfungsfragen
+报考|bàokǎo|to register for an exam|s'inscrire à un examen|受験を申し込む|시험에 응시하다|sich zur Prüfung anmelden
+笔试|bǐshì|written exam|examen écrit|筆記試験|필기시험|die schriftliche Prüfung
+考生|kǎoshēng|examinee|candidat|受験生|수험생|der Prüfling
 === part: travel#1
-内|nèi|inside, within|à l'intérieur de|〜内|안, 내
-之间|zhījiān|between|entre|〜の間|~ 사이
-之前|zhīqián|before|avant|〜の前|~ 전에
-区|qū|district, area|district, zone|区、地区|구, 지역
-底|dǐ|bottom; end (of a month, year)|fond ; fin (de mois, d'année)|底；末|밑; 말
-城|chéng|city; city wall|ville ; remparts|都市；城壁|도시; 성
-地址|dìzhǐ|address|adresse|住所|주소
-省|shěng|province; to save|province ; économiser|省；節約する|성; 아끼다
-错过|cuòguò|to miss (a chance, a train)|manquer, rater|逃す|놓치다
-之中|zhīzhōng|in the midst of|au milieu de|〜の中|~ 가운데
-周围|zhōuwéi|surroundings|alentours|周り|주위
-交通|jiāotōng|traffic, transport|circulation, transport|交通|교통
-距离|jùlí|distance|distance|距離|거리
-桥|qiáo|bridge|pont|橋|다리 (건축물)
-道路|dàolù|road|route|道路|도로
-旅行|lǚxíng|to travel; trip|voyager ; voyage|旅行する|여행하다
-公路|gōnglù|highway|route nationale|道路、ハイウェイ|도로, 고속도로
-村|cūn|village|village|村|마을
-剩|shèng|to be left over|rester (en surplus)|残る|남다
-正好|zhènghǎo|just right; happen to|juste ce qu'il faut ; justement|ちょうどいい；ちょうど|딱 맞다; 마침
-区别|qūbié|difference|différence|区別、違い|차이
-乘|chéng|to ride; to multiply|prendre (un transport) ; multiplier|乗る；掛ける|타다; 곱하다
-亚洲|Yàzhōu|Asia|Asie|アジア|아시아
-西部|xībù|western part|partie ouest|西部|서부
-停车|tíngchē|to park|se garer|駐車する|주차하다
-街道|jiēdào|street|rue|街路|거리
-航班|hángbān|flight|vol|フライト|항공편
-末|mò|end|fin|末|말, 끝
-参观|cānguān|to visit (a place)|visiter|見学する|참관하다
-大厅|dàtīng|hall, lobby|hall|ロビー|로비, 홀
-对面|duìmiàn|opposite side|en face|向かい側|맞은편
-排队|páiduì|to queue|faire la queue|列に並ぶ|줄을 서다
-家乡|jiāxiāng|hometown|ville natale|故郷|고향
+内|nèi|inside, within|à l'intérieur de|〜内|안, 내|innerhalb, in
+之间|zhījiān|between|entre|〜の間|~ 사이|zwischen
+之前|zhīqián|before|avant|〜の前|~ 전에|vor (zeitlich)
+区|qū|district, area|district, zone|区、地区|구, 지역|der Bezirk, das Gebiet
+底|dǐ|bottom; end (of a month, year)|fond ; fin (de mois, d'année)|底；末|밑; 말|der Boden; das Ende (Monat, Jahr)
+城|chéng|city; city wall|ville ; remparts|都市；城壁|도시; 성|die Stadt; die Stadtmauer
+地址|dìzhǐ|address|adresse|住所|주소|die Adresse
+省|shěng|province; to save|province ; économiser|省；節約する|성; 아끼다|die Provinz; sparen
+错过|cuòguò|to miss (a chance, a train)|manquer, rater|逃す|놓치다|verpassen (Chance, Zug)
+之中|zhīzhōng|in the midst of|au milieu de|〜の中|~ 가운데|mitten in, unter
+周围|zhōuwéi|surroundings|alentours|周り|주위|die Umgebung
+交通|jiāotōng|traffic, transport|circulation, transport|交通|교통|der Verkehr
+距离|jùlí|distance|distance|距離|거리|die Entfernung
+桥|qiáo|bridge|pont|橋|다리 (건축물)|die Brücke
+道路|dàolù|road|route|道路|도로|die Straße, der Weg
+旅行|lǚxíng|to travel; trip|voyager ; voyage|旅行する|여행하다|reisen; die Reise
+公路|gōnglù|highway|route nationale|道路、ハイウェイ|도로, 고속도로|die Landstraße, die Fernstraße
+村|cūn|village|village|村|마을|das Dorf
+剩|shèng|to be left over|rester (en surplus)|残る|남다|übrig bleiben
+正好|zhènghǎo|just right; happen to|juste ce qu'il faut ; justement|ちょうどいい；ちょうど|딱 맞다; 마침|genau richtig; zufällig
+区别|qūbié|difference|différence|区別、違い|차이|der Unterschied
+乘|chéng|to ride; to multiply|prendre (un transport) ; multiplier|乗る；掛ける|타다; 곱하다|fahren mit; multiplizieren
+亚洲|Yàzhōu|Asia|Asie|アジア|아시아|Asien
+西部|xībù|western part|partie ouest|西部|서부|der Westen (Landesteil)
+停车|tíngchē|to park|se garer|駐車する|주차하다|parken
+街道|jiēdào|street|rue|街路|거리|die Straße
+航班|hángbān|flight|vol|フライト|항공편|der Flug
+末|mò|end|fin|末|말, 끝|das Ende
+参观|cānguān|to visit (a place)|visiter|見学する|참관하다|besichtigen
+大厅|dàtīng|hall, lobby|hall|ロビー|로비, 홀|die Halle, die Lobby
+对面|duìmiàn|opposite side|en face|向かい側|맞은편|gegenüber
+排队|páiduì|to queue|faire la queue|列に並ぶ|줄을 서다|Schlange stehen
+家乡|jiāxiāng|hometown|ville natale|故郷|고향|die Heimatstadt
 === part: travel#2
-首都|shǒudū|capital|capitale|首都|수도
-南部|nánbù|southern part|partie sud|南部|남부
-东部|dōngbù|eastern part|partie est|東部|동부
-北部|běibù|northern part|partie nord|北部|북부
-停车场|tíngchēchǎng|parking lot|parking|駐車場|주차장
-乘坐|chéngzuò|to ride (a vehicle)|prendre (un transport)|乗る|타다
-市区|shìqū|urban area|centre-ville|市街地|시내
-旅馆|lǚguǎn|inn, hotel|auberge|旅館|여관
-旅客|lǚkè|traveler|voyageur|旅客|여행객
-证件|zhèngjiàn|papers, ID|papiers d'identité|証明書類|증명서
-入口|rùkǒu|entrance|entrée|入口|입구
-底下|dǐxia|under, below|en dessous|下|밑
-前方|qiánfāng|ahead|devant|前方|전방
-以内|yǐnèi|within|en deçà de|以内|이내
-郊区|jiāoqū|suburbs|banlieue|郊外|교외
-签证|qiānzhèng|visa|visa|ビザ|비자
-农村|nóngcūn|countryside|campagne|農村|농촌
-出行|chūxíng|to travel, to go out|se déplacer|出かける|외출하다, 이동하다
-景色|jǐngsè|scenery|paysage|景色|경치
-导游|dǎoyóu|tour guide|guide touristique|ガイド|관광 가이드
-登机|dēngjī|to board a plane|embarquer|搭乗する|탑승하다
-堵车|dǔchē|traffic jam|embouteillage|渋滞|차가 막히다
-操场|cāochǎng|sports ground|terrain de sport|運動場|운동장
-大巴|dàbā|coach, bus|car|大型バス|대형 버스
-交警|jiāojǐng|traffic police|agent de la circulation|交通警察|교통경찰
-景点|jǐngdiǎn|scenic spot|site touristique|観光スポット|명소
-零下|língxià|below zero|en dessous de zéro|零下|영하
-十字路口|shízì lùkǒu|crossroads|carrefour|十字路|사거리
-车速|chēsù|vehicle speed|vitesse du véhicule|車の速度|차의 속도
-网址|wǎngzhǐ|web address|adresse web|URL|웹 주소
-电动车|diàndòngchē|electric vehicle, e-bike|véhicule électrique|電動自転車|전동차
-景区|jǐngqū|scenic area|zone touristique|観光地|관광지
+首都|shǒudū|capital|capitale|首都|수도|die Hauptstadt
+南部|nánbù|southern part|partie sud|南部|남부|der Süden (Landesteil)
+东部|dōngbù|eastern part|partie est|東部|동부|der Osten (Landesteil)
+北部|běibù|northern part|partie nord|北部|북부|der Norden (Landesteil)
+停车场|tíngchēchǎng|parking lot|parking|駐車場|주차장|der Parkplatz
+乘坐|chéngzuò|to ride (a vehicle)|prendre (un transport)|乗る|타다|fahren mit (Verkehrsmittel)
+市区|shìqū|urban area|centre-ville|市街地|시내|die Innenstadt, das Stadtgebiet
+旅馆|lǚguǎn|inn, hotel|auberge|旅館|여관|das Gasthaus, das Hotel
+旅客|lǚkè|traveler|voyageur|旅客|여행객|der/die Reisende
+证件|zhèngjiàn|papers, ID|papiers d'identité|証明書類|증명서|die Papiere, der Ausweis
+入口|rùkǒu|entrance|entrée|入口|입구|der Eingang
+底下|dǐxia|under, below|en dessous|下|밑|unter, unten
+前方|qiánfāng|ahead|devant|前方|전방|vorn, voraus
+以内|yǐnèi|within|en deçà de|以内|이내|innerhalb
+郊区|jiāoqū|suburbs|banlieue|郊外|교외|der Vorort, der Stadtrand
+签证|qiānzhèng|visa|visa|ビザ|비자|das Visum
+农村|nóngcūn|countryside|campagne|農村|농촌|das Land, die ländliche Gegend
+出行|chūxíng|to travel, to go out|se déplacer|出かける|외출하다, 이동하다|unterwegs sein, verreisen
+景色|jǐngsè|scenery|paysage|景色|경치|die Landschaft, die Aussicht
+导游|dǎoyóu|tour guide|guide touristique|ガイド|관광 가이드|der Reiseleiter, die Reiseleiterin
+登机|dēngjī|to board a plane|embarquer|搭乗する|탑승하다|an Bord gehen (Flugzeug)
+堵车|dǔchē|traffic jam|embouteillage|渋滞|차가 막히다|der Stau
+操场|cāochǎng|sports ground|terrain de sport|運動場|운동장|der Sportplatz
+大巴|dàbā|coach, bus|car|大型バス|대형 버스|der Reisebus
+交警|jiāojǐng|traffic police|agent de la circulation|交通警察|교통경찰|die Verkehrspolizei
+景点|jǐngdiǎn|scenic spot|site touristique|観光スポット|명소|die Sehenswürdigkeit
+零下|língxià|below zero|en dessous de zéro|零下|영하|unter null
+十字路口|shízì lùkǒu|crossroads|carrefour|十字路|사거리|die Kreuzung
+车速|chēsù|vehicle speed|vitesse du véhicule|車の速度|차의 속도|die Fahrgeschwindigkeit
+网址|wǎngzhǐ|web address|adresse web|URL|웹 주소|die Internetadresse
+电动车|diàndòngchē|electric vehicle, e-bike|véhicule électrique|電動自転車|전동차|das Elektrofahrzeug, das E-Bike
+景区|jǐngqū|scenic area|zone touristique|観光地|관광지|das Ausflugsgebiet
 === part: nature
-气|qì|air; to be angry|air ; se fâcher|空気；怒る|공기; 화나다
-性|xìng|nature; sex|nature ; sexe|性質；性|성질; 성
-自然|zìrán|nature; natural|nature ; naturel|自然；自然だ|자연; 자연스럽다
-火|huǒ|fire|feu|火|불
-流|liú|to flow|couler|流れる|흐르다
-垃圾|lājī|garbage|ordures|ごみ|쓰레기
-地球|dìqiú|the Earth|la Terre|地球|지구
-阳光|yángguāng|sunlight|lumière du soleil|日光|햇빛
-空气|kōngqì|air|air|空気|공기
-烟|yān|smoke; cigarette|fumée ; cigarette|煙；たばこ|연기; 담배
-土|tǔ|soil, earth|terre|土|흙
-熊|xióng|bear|ours|熊|곰
-各地|gèdì|everywhere, all places|partout|各地|각지
-森林|sēnlín|forest|forêt|森林|숲
-云|yún|cloud|nuage|雲|구름
-污染|wūrǎn|pollution; to pollute|pollution ; polluer|汚染|오염
-温度|wēndù|temperature|température|温度|온도
-植物|zhíwù|plant|plante|植物|식물
-风景|fēngjǐng|scenery|paysage|風景|풍경
-海洋|hǎiyáng|ocean|océan|海洋|해양
-环保|huánbǎo|environmental protection|protection de l'environnement|環境保護|환경 보호
-江|jiāng|large river|fleuve|大河|강
-星星|xīngxing|star|étoile|星|별
-老虎|lǎohǔ|tiger|tigre|トラ|호랑이
-气候|qìhòu|climate|climat|気候|기후
-鲜花|xiānhuā|fresh flowers|fleurs fraîches|生花|생화
-降落|jiàngluò|to land|atterrir|着陸する|착륙하다
-树林|shùlín|woods|bois|林|숲
-目的地|mùdìdì|destination|destination|目的地|목적지
-气温|qìwēn|air temperature|température (de l'air)|気温|기온
-暑假|shǔjià|summer vacation|vacances d'été|夏休み|여름방학
-加油站|jiāyóuzhàn|gas station|station-service|ガソリンスタンド|주유소
-大自然|dàzìrán|nature|la nature|大自然|대자연
-暖和|nuǎnhuo|warm|doux, chaud|暖かい|따뜻하다
-着火|zháohuǒ|to catch fire|prendre feu|火事になる|불이 나다
-高温|gāowēn|high temperature|haute température|高温|고온
-叶子|yèzi|leaf|feuille|葉|잎
-低温|dīwēn|low temperature|basse température|低温|저온
-降温|jiàngwēn|temperature drops|baisse de température|気温が下がる|기온이 내려가다
-寒假|hánjià|winter vacation|vacances d'hiver|冬休み|겨울방학
+气|qì|air; to be angry|air ; se fâcher|空気；怒る|공기; 화나다|die Luft; sich ärgern
+性|xìng|nature; sex|nature ; sexe|性質；性|성질; 성|die Natur, die Eigenschaft; das Geschlecht
+自然|zìrán|nature; natural|nature ; naturel|自然；自然だ|자연; 자연스럽다|die Natur; natürlich
+火|huǒ|fire|feu|火|불|das Feuer
+流|liú|to flow|couler|流れる|흐르다|fließen
+垃圾|lājī|garbage|ordures|ごみ|쓰레기|der Müll
+地球|dìqiú|the Earth|la Terre|地球|지구|die Erde
+阳光|yángguāng|sunlight|lumière du soleil|日光|햇빛|das Sonnenlicht
+空气|kōngqì|air|air|空気|공기|die Luft
+烟|yān|smoke; cigarette|fumée ; cigarette|煙；たばこ|연기; 담배|der Rauch; die Zigarette
+土|tǔ|soil, earth|terre|土|흙|die Erde, der Boden
+熊|xióng|bear|ours|熊|곰|der Bär
+各地|gèdì|everywhere, all places|partout|各地|각지|überall, alle Orte
+森林|sēnlín|forest|forêt|森林|숲|der Wald
+云|yún|cloud|nuage|雲|구름|die Wolke
+污染|wūrǎn|pollution; to pollute|pollution ; polluer|汚染|오염|die Verschmutzung; verschmutzen
+温度|wēndù|temperature|température|温度|온도|die Temperatur
+植物|zhíwù|plant|plante|植物|식물|die Pflanze
+风景|fēngjǐng|scenery|paysage|風景|풍경|die Landschaft
+海洋|hǎiyáng|ocean|océan|海洋|해양|der Ozean
+环保|huánbǎo|environmental protection|protection de l'environnement|環境保護|환경 보호|der Umweltschutz
+江|jiāng|large river|fleuve|大河|강|der große Fluss, der Strom
+星星|xīngxing|star|étoile|星|별|der Stern
+老虎|lǎohǔ|tiger|tigre|トラ|호랑이|der Tiger
+气候|qìhòu|climate|climat|気候|기후|das Klima
+鲜花|xiānhuā|fresh flowers|fleurs fraîches|生花|생화|die frischen Blumen
+降落|jiàngluò|to land|atterrir|着陸する|착륙하다|landen
+树林|shùlín|woods|bois|林|숲|das Wäldchen, der Wald
+目的地|mùdìdì|destination|destination|目的地|목적지|das Reiseziel
+气温|qìwēn|air temperature|température (de l'air)|気温|기온|die Lufttemperatur
+暑假|shǔjià|summer vacation|vacances d'été|夏休み|여름방학|die Sommerferien
+加油站|jiāyóuzhàn|gas station|station-service|ガソリンスタンド|주유소|die Tankstelle
+大自然|dàzìrán|nature|la nature|大自然|대자연|die Natur
+暖和|nuǎnhuo|warm|doux, chaud|暖かい|따뜻하다|warm
+着火|zháohuǒ|to catch fire|prendre feu|火事になる|불이 나다|Feuer fangen
+高温|gāowēn|high temperature|haute température|高温|고온|die hohe Temperatur
+叶子|yèzi|leaf|feuille|葉|잎|das Blatt
+低温|dīwēn|low temperature|basse température|低温|저온|die niedrige Temperatur
+降温|jiàngwēn|temperature drops|baisse de température|気温が下がる|기온이 내려가다|die Temperatur sinkt
+寒假|hánjià|winter vacation|vacances d'hiver|冬休み|겨울방학|die Winterferien
 === part: time
-部|bù|part; (measure word for films)|partie ; (classificateur : films)|部分；〜本（映画）|부분; 편 (영화 양사)
-当时|dāngshí|at that time|à ce moment-là|当時|당시
-片|piàn|slice; (measure word for flat pieces)|tranche ; (classificateur)|〜枚、〜切れ|조각, 장
-份|fèn|portion; (measure word for jobs, papers)|portion ; (classificateur : emplois, journaux)|〜人前；〜部|몫; 부 (양사)
-台|tái|platform; (measure word for machines)|plateforme ; (classificateur : machines)|台；〜台（機械）|대 (기계 양사)
-全部|quánbù|all, whole|en entier|全部|전부
-克|kè|gram|gramme|グラム|그램
-项|xiàng|item; (measure word for tasks)|article ; (classificateur : tâches)|項目；〜件|항목
-许多|xǔduō|many|beaucoup de|多くの|많은
-各|gè|each|chaque|各|각
-秒|miǎo|second (time)|seconde|秒|초
-夜|yè|night|nuit|夜|밤
-晚安|wǎn'ān|good night|bonne nuit|おやすみなさい|안녕히 주무세요
-日子|rìzi|day; life|jour ; vie quotidienne|日；暮らし|날; 생활
-抱|bào|to hold in one's arms, to hug|serrer dans ses bras|抱く|안다
-整|zhěng|whole; to tidy|entier ; ranger|まるごと；整える|온전하다; 정리하다
-速度|sùdù|speed|vitesse|速度|속도
-左右|zuǒyòu|about, around|environ|〜くらい|쯤, 가량
-倍|bèi|times (multiple)|fois (multiple)|〜倍|배
-期|qī|period, issue|période, numéro|期、〜号|기간, 호
-各种|gèzhǒng|all kinds of|toutes sortes de|各種の|각종
-世纪|shìjì|century|siècle|世紀|세기
-一生|yìshēng|all one's life|toute la vie|一生|일생
-数字|shùzì|number, digit|chiffre|数字|숫자
-千万|qiānwàn|be sure to; ten million|surtout ; dix millions|くれぐれも；一千万|절대로, 꼭; 천만
-大量|dàliàng|large amount|grande quantité|大量の|대량
-量|liáng|to measure|mesurer|測る|재다
-提前|tíqián|in advance|à l'avance|前もって|미리
-及时|jíshí|in time|à temps|タイミングよく|제때에
-能否|néngfǒu|whether (one can)|si l'on peut|〜できるかどうか|~할 수 있을지
-公里|gōnglǐ|kilometer|kilomètre|キロメートル|킬로미터
-眼前|yǎnqián|before one's eyes; at present|devant les yeux ; actuellement|目の前|눈앞
-将来|jiānglái|future|avenir|将来|장래
-到来|dàolái|arrival; to arrive|arrivée ; arriver|到来|도래하다
-数量|shùliàng|quantity|quantité|数量|수량
-早晨|zǎochén|early morning|tôt le matin|早朝|새벽, 이른 아침
-今后|jīnhòu|from now on|désormais|今後|앞으로
-夜晚|yèwǎn|night|nuit|夜|밤
-约会|yuēhuì|date, appointment|rendez-vous|デート、約束|데이트, 약속
-各个|gègè|each, every|chaque|それぞれの|각각의
-日期|rìqī|date|date|日付|날짜
-迟|chí|late|tard|遅い|늦다
-等到|děngdào|by the time; until|quand ; jusqu'à|〜になって（から）|~할 때가 되어
-多数|duōshù|majority|majorité|多数|다수
-暂停|zàntíng|to pause|mettre en pause|一時停止する|일시 정지하다
-此次|cǐcì|this time|cette fois|今回|이번
-总结|zǒngjié|to sum up; summary|résumer ; bilan|まとめる；総括|총정리하다; 총결산
-少数|shǎoshù|minority|minorité|少数|소수
-童年|tóngnián|childhood|enfance|子ども時代|어린 시절
-月份|yuèfèn|month|mois|月|월
-来不及|lái bu jí|there's not enough time|ne pas avoir le temps|間に合わない|늦다, 시간이 없다
-顺序|shùnxù|order, sequence|ordre|順序|순서
-准时|zhǔnshí|on time|à l'heure|時間どおり|정시에
-前后|qiánhòu|around (time); front and back|vers ; devant et derrière|前後|전후
-推迟|tuīchí|to postpone|reporter|延期する|연기하다
-来得及|lái de jí|there's still time|avoir encore le temps|間に合う|늦지 않다
-少量|shǎoliàng|a small amount|petite quantité|少量|소량
-时间表|shíjiānbiǎo|timetable|horaire|時間割|시간표
-年底|niándǐ|end of the year|fin d'année|年末|연말
-期中|qīzhōng|midterm|mi-semestre|中間（学期）|중간 (학기)
-千克|qiānkè|kilogram|kilogramme|キログラム|킬로그램
-多样|duōyàng|diverse|varié|多様だ|다양하다
+部|bù|part; (measure word for films)|partie ; (classificateur : films)|部分；〜本（映画）|부분; 편 (영화 양사)|der Teil; (Zählwort für Filme)
+当时|dāngshí|at that time|à ce moment-là|当時|당시|damals
+片|piàn|slice; (measure word for flat pieces)|tranche ; (classificateur)|〜枚、〜切れ|조각, 장|die Scheibe; (Zählwort für flache Stücke)
+份|fèn|portion; (measure word for jobs, papers)|portion ; (classificateur : emplois, journaux)|〜人前；〜部|몫; 부 (양사)|die Portion; (Zählwort für Stellen, Zeitungen)
+台|tái|platform; (measure word for machines)|plateforme ; (classificateur : machines)|台；〜台（機械）|대 (기계 양사)|die Bühne; (Zählwort für Geräte)
+全部|quánbù|all, whole|en entier|全部|전부|alle, ganz
+克|kè|gram|gramme|グラム|그램|das Gramm
+项|xiàng|item; (measure word for tasks)|article ; (classificateur : tâches)|項目；〜件|항목|der Punkt, der Posten; (Zählwort für Aufgaben)
+许多|xǔduō|many|beaucoup de|多くの|많은|viele
+各|gè|each|chaque|各|각|jeder, jede, jedes
+秒|miǎo|second (time)|seconde|秒|초|die Sekunde
+夜|yè|night|nuit|夜|밤|die Nacht
+晚安|wǎn'ān|good night|bonne nuit|おやすみなさい|안녕히 주무세요|gute Nacht
+日子|rìzi|day; life|jour ; vie quotidienne|日；暮らし|날; 생활|der Tag; das Leben
+抱|bào|to hold in one's arms, to hug|serrer dans ses bras|抱く|안다|in den Arm nehmen, umarmen
+整|zhěng|whole; to tidy|entier ; ranger|まるごと；整える|온전하다; 정리하다|ganz; aufräumen
+速度|sùdù|speed|vitesse|速度|속도|die Geschwindigkeit
+左右|zuǒyòu|about, around|environ|〜くらい|쯤, 가량|ungefähr, etwa
+倍|bèi|times (multiple)|fois (multiple)|〜倍|배|-mal, das Vielfache
+期|qī|period, issue|période, numéro|期、〜号|기간, 호|der Zeitraum, die Ausgabe
+各种|gèzhǒng|all kinds of|toutes sortes de|各種の|각종|alle möglichen
+世纪|shìjì|century|siècle|世紀|세기|das Jahrhundert
+一生|yìshēng|all one's life|toute la vie|一生|일생|das ganze Leben
+数字|shùzì|number, digit|chiffre|数字|숫자|die Zahl, die Ziffer
+千万|qiānwàn|be sure to; ten million|surtout ; dix millions|くれぐれも；一千万|절대로, 꼭; 천만|unbedingt; zehn Millionen
+大量|dàliàng|large amount|grande quantité|大量の|대량|die große Menge
+量|liáng|to measure|mesurer|測る|재다|messen
+提前|tíqián|in advance|à l'avance|前もって|미리|im Voraus, vorher
+及时|jíshí|in time|à temps|タイミングよく|제때에|rechtzeitig
+能否|néngfǒu|whether (one can)|si l'on peut|〜できるかどうか|~할 수 있을지|ob (man kann)
+公里|gōnglǐ|kilometer|kilomètre|キロメートル|킬로미터|der Kilometer
+眼前|yǎnqián|before one's eyes; at present|devant les yeux ; actuellement|目の前|눈앞|vor Augen; im Moment
+将来|jiānglái|future|avenir|将来|장래|die Zukunft
+到来|dàolái|arrival; to arrive|arrivée ; arriver|到来|도래하다|die Ankunft; kommen
+数量|shùliàng|quantity|quantité|数量|수량|die Menge, die Anzahl
+早晨|zǎochén|early morning|tôt le matin|早朝|새벽, 이른 아침|der frühe Morgen
+今后|jīnhòu|from now on|désormais|今後|앞으로|von nun an
+夜晚|yèwǎn|night|nuit|夜|밤|die Nacht
+约会|yuēhuì|date, appointment|rendez-vous|デート、約束|데이트, 약속|das Date, die Verabredung
+各个|gègè|each, every|chaque|それぞれの|각각의|jeder einzelne
+日期|rìqī|date|date|日付|날짜|das Datum
+迟|chí|late|tard|遅い|늦다|spät
+等到|děngdào|by the time; until|quand ; jusqu'à|〜になって（から）|~할 때가 되어|bis, sobald
+多数|duōshù|majority|majorité|多数|다수|die Mehrheit
+暂停|zàntíng|to pause|mettre en pause|一時停止する|일시 정지하다|pausieren
+此次|cǐcì|this time|cette fois|今回|이번|dieses Mal
+总结|zǒngjié|to sum up; summary|résumer ; bilan|まとめる；総括|총정리하다; 총결산|zusammenfassen; die Zusammenfassung
+少数|shǎoshù|minority|minorité|少数|소수|die Minderheit
+童年|tóngnián|childhood|enfance|子ども時代|어린 시절|die Kindheit
+月份|yuèfèn|month|mois|月|월|der Monat
+来不及|lái bu jí|there's not enough time|ne pas avoir le temps|間に合わない|늦다, 시간이 없다|es reicht zeitlich nicht
+顺序|shùnxù|order, sequence|ordre|順序|순서|die Reihenfolge
+准时|zhǔnshí|on time|à l'heure|時間どおり|정시에|pünktlich
+前后|qiánhòu|around (time); front and back|vers ; devant et derrière|前後|전후|um … herum (zeitlich); vorn und hinten
+推迟|tuīchí|to postpone|reporter|延期する|연기하다|verschieben
+来得及|lái de jí|there's still time|avoir encore le temps|間に合う|늦지 않다|es reicht noch
+少量|shǎoliàng|a small amount|petite quantité|少量|소량|eine kleine Menge
+时间表|shíjiānbiǎo|timetable|horaire|時間割|시간표|der Zeitplan, der Fahrplan
+年底|niándǐ|end of the year|fin d'année|年末|연말|das Jahresende
+期中|qīzhōng|midterm|mi-semestre|中間（学期）|중간 (학기)|die Semestermitte
+千克|qiānkè|kilogram|kilogramme|キログラム|킬로그램|das Kilogramm
+多样|duōyàng|diverse|varié|多様だ|다양하다|vielfältig
 === part: society+culture
-无法|wúfǎ|unable to|ne pas pouvoir|〜できない|~할 수 없다
-法|fǎ|law; method|loi ; méthode|法；方法|법; 방법
-法律|fǎlǜ|law|loi|法律|법률
-社会|shèhuì|society|société|社会|사회
-责任|zérèn|responsibility|responsabilité|責任|책임
-警察|jǐngchá|police|police|警察|경찰
-规定|guīdìng|rule; to stipulate|règle ; stipuler|規定；定める|규정; 규정하다
-正式|zhèngshì|formal, official|officiel|正式な|정식의
-国际|guójì|international|international|国際的な|국제적인
-全球|quánqiú|global|mondial|全世界|전 세계
-实际|shíjì|actual, practical|réel, pratique|実際|실제
-公共|gōnggòng|public|public|公共の|공공의
-民族|mínzú|ethnic group, nation|ethnie, nation|民族|민족
-语法|yǔfǎ|grammar|grammaire|文法|문법
-安检|ānjiǎn|security check|contrôle de sécurité|保安検査|보안 검색
-国籍|guójí|nationality|nationalité|国籍|국적
-节假日|jiéjiàrì|public holidays|jours fériés|祝祭日|공휴일
-表现|biǎoxiàn|performance; to show|performance ; montrer|表現；態度|태도, 활약; 드러내다
-赢|yíng|to win|gagner|勝つ|이기다
-广告|guǎnggào|advertisement|publicité|広告|광고
-图|tú|picture, chart|image, schéma|図|그림, 도표
-观众|guānzhòng|audience|public, spectateurs|観客|관중
-精彩|jīngcǎi|wonderful (show)|formidable (spectacle)|素晴らしい|훌륭하다, 멋지다
-输|shū|to lose (a game)|perdre (un match)|負ける|지다
-著名|zhùmíng|famous|célèbre|著名な|저명하다
-艺术|yìshù|art|art|芸術|예술
-演出|yǎnchū|performance; to perform|spectacle ; se produire|公演；上演する|공연; 공연하다
-竞争|jìngzhēng|competition; to compete|concurrence ; rivaliser|競争；競争する|경쟁; 경쟁하다
-演|yǎn|to act, to perform|jouer (un rôle)|演じる|연기하다
-演员|yǎnyuán|actor|acteur|俳優|배우
-教练|jiàoliàn|coach|entraîneur|コーチ|코치
-奖|jiǎng|prize, award|prix, récompense|賞|상
-弹|tán|to play (piano); to bounce|jouer (du piano) ; rebondir|弾く|(악기를) 치다; 튕기다
-有趣|yǒuqù|interesting, fun|intéressant, amusant|面白い|재미있다
-庆祝|qìngzhù|to celebrate|célébrer|祝う|경축하다
-小说|xiǎoshuō|novel|roman|小説|소설
-大赛|dàsài|big contest|grand concours|大会|대회
-图片|túpiàn|picture, image|image|画像、写真|사진, 그림
-歌手|gēshǒu|singer|chanteur|歌手|가수
-聚会|jùhuì|party, gathering|fête, réunion|集まり|모임
-功夫|gōngfu|kung fu; time and effort|kung-fu ; temps et effort|カンフー；手間|무술; 공, 시간
-参赛|cānsài|to take part in a contest|participer à une compétition|試合に参加する|경기에 참가하다
-演唱|yǎnchàng|to sing (on stage)|chanter (sur scène)|歌う（舞台で）|노래 공연을 하다
-播放|bōfàng|to play (a video), to broadcast|diffuser, lire (vidéo)|放送する、再生する|방송하다, 재생하다
-钢琴|gāngqín|piano|piano|ピアノ|피아노
-琴|qín|stringed instrument; piano|instrument à cordes ; piano|琴、楽器|악기, 거문고
-度假|dùjià|to go on holiday|passer des vacances|休暇を過ごす|휴가를 보내다
-歌声|gēshēng|singing|chant|歌声|노랫소리
-剧院|jùyuàn|theater|théâtre|劇場|극장
-获奖|huòjiǎng|to win a prize|remporter un prix|受賞する|수상하다
-听众|tīngzhòng|audience (listeners)|auditeurs|聴衆|청중
-假日|jiàrì|holiday|jour de congé|休日|휴일
-话剧|huàjù|stage play|pièce de théâtre|演劇|연극
-排球|páiqiú|volleyball|volley-ball|バレーボール|배구
-起到|qǐdào|to play (a role)|jouer (un rôle)|（役割を）果たす|(역할을) 하다
-京剧|jīngjù|Peking opera|opéra de Pékin|京劇|경극
+无法|wúfǎ|unable to|ne pas pouvoir|〜できない|~할 수 없다|nicht können, außerstande sein
+法|fǎ|law; method|loi ; méthode|法；方法|법; 방법|das Gesetz; die Methode
+法律|fǎlǜ|law|loi|法律|법률|das Recht, das Gesetz
+社会|shèhuì|society|société|社会|사회|die Gesellschaft
+责任|zérèn|responsibility|responsabilité|責任|책임|die Verantwortung
+警察|jǐngchá|police|police|警察|경찰|die Polizei, der Polizist
+规定|guīdìng|rule; to stipulate|règle ; stipuler|規定；定める|규정; 규정하다|die Vorschrift; festlegen
+正式|zhèngshì|formal, official|officiel|正式な|정식의|formell, offiziell
+国际|guójì|international|international|国際的な|국제적인|international
+全球|quánqiú|global|mondial|全世界|전 세계|global, weltweit
+实际|shíjì|actual, practical|réel, pratique|実際|실제|tatsächlich, praktisch
+公共|gōnggòng|public|public|公共の|공공의|öffentlich
+民族|mínzú|ethnic group, nation|ethnie, nation|民族|민족|die Volksgruppe, die Nation
+语法|yǔfǎ|grammar|grammaire|文法|문법|die Grammatik
+安检|ānjiǎn|security check|contrôle de sécurité|保安検査|보안 검색|die Sicherheitskontrolle
+国籍|guójí|nationality|nationalité|国籍|국적|die Staatsangehörigkeit
+节假日|jiéjiàrì|public holidays|jours fériés|祝祭日|공휴일|die Feiertage
+表现|biǎoxiàn|performance; to show|performance ; montrer|表現；態度|태도, 활약; 드러내다|die Leistung; zeigen
+赢|yíng|to win|gagner|勝つ|이기다|gewinnen
+广告|guǎnggào|advertisement|publicité|広告|광고|die Werbung
+图|tú|picture, chart|image, schéma|図|그림, 도표|das Bild, die Grafik
+观众|guānzhòng|audience|public, spectateurs|観客|관중|das Publikum, die Zuschauer
+精彩|jīngcǎi|wonderful (show)|formidable (spectacle)|素晴らしい|훌륭하다, 멋지다|großartig (Vorstellung)
+输|shū|to lose (a game)|perdre (un match)|負ける|지다|verlieren (Spiel)
+著名|zhùmíng|famous|célèbre|著名な|저명하다|berühmt
+艺术|yìshù|art|art|芸術|예술|die Kunst
+演出|yǎnchū|performance; to perform|spectacle ; se produire|公演；上演する|공연; 공연하다|die Aufführung; auftreten
+竞争|jìngzhēng|competition; to compete|concurrence ; rivaliser|競争；競争する|경쟁; 경쟁하다|der Wettbewerb; konkurrieren
+演|yǎn|to act, to perform|jouer (un rôle)|演じる|연기하다|spielen (Rolle), aufführen
+演员|yǎnyuán|actor|acteur|俳優|배우|der Schauspieler, die Schauspielerin
+教练|jiàoliàn|coach|entraîneur|コーチ|코치|der Trainer, die Trainerin
+奖|jiǎng|prize, award|prix, récompense|賞|상|der Preis, die Auszeichnung
+弹|tán|to play (piano); to bounce|jouer (du piano) ; rebondir|弾く|(악기를) 치다; 튕기다|spielen (Klavier); springen
+有趣|yǒuqù|interesting, fun|intéressant, amusant|面白い|재미있다|interessant, lustig
+庆祝|qìngzhù|to celebrate|célébrer|祝う|경축하다|feiern
+小说|xiǎoshuō|novel|roman|小説|소설|der Roman
+大赛|dàsài|big contest|grand concours|大会|대회|der große Wettbewerb
+图片|túpiàn|picture, image|image|画像、写真|사진, 그림|das Bild, die Abbildung
+歌手|gēshǒu|singer|chanteur|歌手|가수|der Sänger, die Sängerin
+聚会|jùhuì|party, gathering|fête, réunion|集まり|모임|die Party, das Treffen
+功夫|gōngfu|kung fu; time and effort|kung-fu ; temps et effort|カンフー；手間|무술; 공, 시간|das Kung-Fu; Zeit und Mühe
+参赛|cānsài|to take part in a contest|participer à une compétition|試合に参加する|경기에 참가하다|an einem Wettbewerb teilnehmen
+演唱|yǎnchàng|to sing (on stage)|chanter (sur scène)|歌う（舞台で）|노래 공연을 하다|singen (auf der Bühne)
+播放|bōfàng|to play (a video), to broadcast|diffuser, lire (vidéo)|放送する、再生する|방송하다, 재생하다|abspielen, senden
+钢琴|gāngqín|piano|piano|ピアノ|피아노|das Klavier
+琴|qín|stringed instrument; piano|instrument à cordes ; piano|琴、楽器|악기, 거문고|das Saiteninstrument; das Klavier
+度假|dùjià|to go on holiday|passer des vacances|休暇を過ごす|휴가를 보내다|Urlaub machen
+歌声|gēshēng|singing|chant|歌声|노랫소리|der Gesang
+剧院|jùyuàn|theater|théâtre|劇場|극장|das Theater
+获奖|huòjiǎng|to win a prize|remporter un prix|受賞する|수상하다|einen Preis gewinnen
+听众|tīngzhòng|audience (listeners)|auditeurs|聴衆|청중|die Zuhörer
+假日|jiàrì|holiday|jour de congé|休日|휴일|der freie Tag, der Feiertag
+话剧|huàjù|stage play|pièce de théâtre|演劇|연극|das Theaterstück
+排球|páiqiú|volleyball|volley-ball|バレーボール|배구|der Volleyball
+起到|qǐdào|to play (a role)|jouer (un rôle)|（役割を）果たす|(역할을) 하다|(eine Rolle) spielen, bewirken
+京剧|jīngjù|Peking opera|opéra de Pékin|京劇|경극|die Peking-Oper
 === part: science+talk
-消息|xiāoxi|news, message|nouvelle, message|知らせ|소식
-信息|xìnxī|information|information|情報|정보
-算|suàn|to calculate; to count as|calculer ; compter comme|計算する；〜とみなす|계산하다; ~로 치다
-技术|jìshù|technology, skill|technique|技術|기술
-记者|jìzhě|reporter|journaliste|記者|기자
-资料|zīliào|materials, data|documentation, données|資料|자료
-科学|kēxué|science|science|科学|과학
-文件|wénjiàn|document, file|document, fichier|書類、ファイル|문서, 파일
-杂志|zázhì|magazine|magazine|雑誌|잡지
-信号|xìnhào|signal|signal|信号|신호
-科技|kējì|science and technology|science et technologie|科学技術|과학기술
-视频|shìpín|video|vidéo|動画|동영상
-密码|mìmǎ|password|mot de passe|パスワード|비밀번호
-广播|guǎngbō|broadcast|émission (radio)|放送|방송
-互联网|hùliánwǎng|internet|internet|インターネット|인터넷
-收听|shōutīng|to listen in (radio)|écouter (la radio)|聴取する|청취하다
-车位|chēwèi|parking space|place de parking|駐車スペース|주차 공간
-打印机|dǎyìnjī|printer|imprimante|プリンター|프린터
-本科|běnkē|undergraduate|licence|学部課程|학부
-短信|duǎnxìn|text message|SMS|ショートメッセージ|문자 메시지
-定|dìng|to decide; to book|décider ; réserver|決める；予約する|정하다; 예약하다
-考虑|kǎolǜ|to consider|considérer|考える|고려하다
-联系|liánxì|to contact; connection|contacter ; lien|連絡する；つながり|연락하다; 관계
-感谢|gǎnxiè|to thank|remercier|感謝する|감사하다
-建议|jiànyì|to suggest; suggestion|suggérer ; suggestion|提案する；提案|제안하다; 제안
-谈|tán|to talk, to discuss|parler, discuter|話す、話し合う|이야기하다
-解释|jiěshì|to explain|expliquer|説明する|설명하다
-理解|lǐjiě|to understand|comprendre|理解する|이해하다
-说明|shuōmíng|to explain; instructions|expliquer ; mode d'emploi|説明する；説明|설명하다; 설명
-意见|yìjiàn|opinion|avis|意見|의견
-讨论|tǎolùn|to discuss|discuter|討論する|토론하다
-通知|tōngzhī|to notify; notice|informer ; avis|知らせる；通知|통지하다; 통지
-经验|jīngyàn|experience (know-how)|expérience (savoir-faire)|経験|경험
-嗯|en|uh-huh, hmm|hum, oui|うん|응
-想法|xiǎngfǎ|idea, opinion|idée|考え|생각
-提醒|tíxǐng|to remind|rappeler|注意を促す|일깨우다
-怀疑|huáiyí|to doubt, to suspect|douter, soupçonner|疑う|의심하다
-答案|dá'àn|answer|réponse|答え|답안
-答应|dāying|to agree; to answer|accepter ; répondre|承諾する；返事をする|승낙하다; 대답하다
-猜|cāi|to guess|deviner|当てる、推測する|추측하다
-再说|zàishuō|besides; later|en plus ; plus tard|それに；後にする|게다가; 나중에 다시
-看法|kànfǎ|view, opinion|point de vue|見方|견해
-回复|huífù|to reply|répondre|返信する|회신하다
-提到|tídào|to mention|mentionner|言及する|언급하다
-答|dá|to answer|répondre|答える|답하다
-道歉|dàoqiàn|to apologize|s'excuser|謝る|사과하다
-主意|zhǔyi|idea|idée|考え、アイデア|생각, 아이디어
-翻译|fānyì|to translate; translator|traduire ; traducteur|翻訳する；通訳|번역하다; 통역
-商量|shāngliang|to discuss|discuter, se concerter|相談する|상의하다
-日记|rìjì|diary|journal intime|日記|일기
-打招呼|dǎ zhāohu|to greet|saluer|あいさつする|인사하다
-词语|cíyǔ|words and phrases|mots et expressions|語句|어휘
-点名|diǎnmíng|to call the roll|faire l'appel|出席をとる|출석을 부르다
-叫作|jiàozuò|to be called|s'appeler, se nommer|〜と呼ばれる|~라고 부르다
-口语|kǒuyǔ|spoken language|langue parlée|口語|구어
+消息|xiāoxi|news, message|nouvelle, message|知らせ|소식|die Nachricht
+信息|xìnxī|information|information|情報|정보|die Information
+算|suàn|to calculate; to count as|calculer ; compter comme|計算する；〜とみなす|계산하다; ~로 치다|rechnen; gelten als
+技术|jìshù|technology, skill|technique|技術|기술|die Technik, die Fertigkeit
+记者|jìzhě|reporter|journaliste|記者|기자|der Journalist, die Journalistin
+资料|zīliào|materials, data|documentation, données|資料|자료|die Unterlagen, die Daten
+科学|kēxué|science|science|科学|과학|die Wissenschaft
+文件|wénjiàn|document, file|document, fichier|書類、ファイル|문서, 파일|das Dokument, die Datei
+杂志|zázhì|magazine|magazine|雑誌|잡지|die Zeitschrift
+信号|xìnhào|signal|signal|信号|신호|das Signal, der Empfang
+科技|kējì|science and technology|science et technologie|科学技術|과학기술|Wissenschaft und Technik
+视频|shìpín|video|vidéo|動画|동영상|das Video
+密码|mìmǎ|password|mot de passe|パスワード|비밀번호|das Passwort
+广播|guǎngbō|broadcast|émission (radio)|放送|방송|die Durchsage, der Rundfunk
+互联网|hùliánwǎng|internet|internet|インターネット|인터넷|das Internet
+收听|shōutīng|to listen in (radio)|écouter (la radio)|聴取する|청취하다|(Radio) hören
+车位|chēwèi|parking space|place de parking|駐車スペース|주차 공간|der Stellplatz
+打印机|dǎyìnjī|printer|imprimante|プリンター|프린터|der Drucker
+本科|běnkē|undergraduate|licence|学部課程|학부|das Bachelorstudium
+短信|duǎnxìn|text message|SMS|ショートメッセージ|문자 메시지|die SMS, die Kurznachricht
+定|dìng|to decide; to book|décider ; réserver|決める；予約する|정하다; 예약하다|festlegen; buchen
+考虑|kǎolǜ|to consider|considérer|考える|고려하다|überlegen, in Betracht ziehen
+联系|liánxì|to contact; connection|contacter ; lien|連絡する；つながり|연락하다; 관계|Kontakt aufnehmen; die Verbindung
+感谢|gǎnxiè|to thank|remercier|感謝する|감사하다|danken
+建议|jiànyì|to suggest; suggestion|suggérer ; suggestion|提案する；提案|제안하다; 제안|vorschlagen; der Vorschlag
+谈|tán|to talk, to discuss|parler, discuter|話す、話し合う|이야기하다|sprechen, besprechen
+解释|jiěshì|to explain|expliquer|説明する|설명하다|erklären
+理解|lǐjiě|to understand|comprendre|理解する|이해하다|verstehen
+说明|shuōmíng|to explain; instructions|expliquer ; mode d'emploi|説明する；説明|설명하다; 설명|erklären; die Erläuterung
+意见|yìjiàn|opinion|avis|意見|의견|die Meinung
+讨论|tǎolùn|to discuss|discuter|討論する|토론하다|diskutieren
+通知|tōngzhī|to notify; notice|informer ; avis|知らせる；通知|통지하다; 통지|benachrichtigen; die Mitteilung
+经验|jīngyàn|experience (know-how)|expérience (savoir-faire)|経験|경험|die Erfahrung (Know-how)
+嗯|en|uh-huh, hmm|hum, oui|うん|응|mhm, hm
+想法|xiǎngfǎ|idea, opinion|idée|考え|생각|die Idee, die Meinung
+提醒|tíxǐng|to remind|rappeler|注意を促す|일깨우다|erinnern (an etwas)
+怀疑|huáiyí|to doubt, to suspect|douter, soupçonner|疑う|의심하다|zweifeln, verdächtigen
+答案|dá'àn|answer|réponse|答え|답안|die Antwort, die Lösung
+答应|dāying|to agree; to answer|accepter ; répondre|承諾する；返事をする|승낙하다; 대답하다|zusagen; antworten
+猜|cāi|to guess|deviner|当てる、推測する|추측하다|raten
+再说|zàishuō|besides; later|en plus ; plus tard|それに；後にする|게다가; 나중에 다시|außerdem; später
+看法|kànfǎ|view, opinion|point de vue|見方|견해|die Ansicht, die Meinung
+回复|huífù|to reply|répondre|返信する|회신하다|antworten
+提到|tídào|to mention|mentionner|言及する|언급하다|erwähnen
+答|dá|to answer|répondre|答える|답하다|antworten
+道歉|dàoqiàn|to apologize|s'excuser|謝る|사과하다|sich entschuldigen
+主意|zhǔyi|idea|idée|考え、アイデア|생각, 아이디어|die Idee
+翻译|fānyì|to translate; translator|traduire ; traducteur|翻訳する；通訳|번역하다; 통역|übersetzen; der Übersetzer, die Übersetzerin
+商量|shāngliang|to discuss|discuter, se concerter|相談する|상의하다|besprechen, beraten
+日记|rìjì|diary|journal intime|日記|일기|das Tagebuch
+打招呼|dǎ zhāohu|to greet|saluer|あいさつする|인사하다|grüßen
+词语|cíyǔ|words and phrases|mots et expressions|語句|어휘|die Wörter und Wendungen
+点名|diǎnmíng|to call the roll|faire l'appel|出席をとる|출석을 부르다|die Anwesenheit prüfen
+叫作|jiàozuò|to be called|s'appeler, se nommer|〜と呼ばれる|~라고 부르다|heißen, genannt werden
+口语|kǒuyǔ|spoken language|langue parlée|口語|구어|die gesprochene Sprache
 === part: mind+social
-计划|jìhuà|plan; to plan|plan ; prévoir|計画；計画する|계획; 계획하다
-能够|nénggòu|to be able to|être capable de|〜できる|~할 수 있다
-是否|shìfǒu|whether|si (oui ou non)|〜かどうか|~인지 아닌지
-数|shǔ|to count|compter|数える|세다
-敢|gǎn|to dare|oser|あえて〜する|감히 ~하다
-梦|mèng|dream|rêve|夢|꿈
-值得|zhíde|to be worth|valoir la peine|〜する価値がある|~할 가치가 있다
-提出|tíchū|to put forward|proposer|提出する|제기하다
-值|zhí|to be worth|valoir|値する|가치가 있다
-估计|gūjì|to estimate; probably|estimer ; probablement|推測する；たぶん|추측하다; 아마
-回忆|huíyì|to recall; memories|se souvenir ; souvenirs|思い出す；思い出|회상하다; 추억
-判断|pànduàn|to judge; judgment|juger ; jugement|判断する|판단하다
-不如|bùrú|not as good as; might as well|moins bien que ; autant|〜に及ばない；〜したほうがいい|~만 못하다; ~하는 편이 낫다
-重视|zhòngshì|to value|attacher de l'importance à|重視する|중시하다
-查看|chákàn|to check, to look over|consulter, vérifier|調べる、確認する|살펴보다
-做梦|zuòmèng|to dream|rêver|夢を見る|꿈을 꾸다
-之后|zhīhòu|after|après|〜の後|~ 후에
-支持|zhīchí|to support|soutenir|支持する|지지하다
-加油|jiāyóu|come on!; to refuel|allez ! ; faire le plein|がんばれ；給油する|힘내; 주유하다
-陪|péi|to accompany|accompagner|付き添う|모시다, 함께하다
-反对|fǎnduì|to oppose|s'opposer|反対する|반대하다
-拒绝|jùjué|to refuse|refuser|断る|거절하다
-允许|yǔnxǔ|to allow|permettre|許す|허락하다
-吸引|xīyǐn|to attract|attirer|引きつける|끌어당기다
-邀请|yāoqǐng|to invite; invitation|inviter ; invitation|招待する；招待|초청하다; 초청
-躺|tǎng|to lie down|s'allonger|横になる|눕다
-尊重|zūnzhòng|to respect|respecter|尊重する|존중하다
-鼓励|gǔlì|to encourage|encourager|励ます|격려하다
-原谅|yuánliàng|to forgive|pardonner|許す|용서하다
-禁止|jìnzhǐ|to forbid|interdire|禁止する|금지하다
-用于|yòngyú|to be used for|servir à|〜に用いる|~에 쓰이다
-例如|lìrú|for example|par exemple|例えば|예를 들어
-祝贺|zhùhè|to congratulate|féliciter|祝う|축하하다
-批评|pīpíng|to criticize|critiquer|批判する|비판하다
-开玩笑|kāi wánxiào|to joke|plaisanter|冗談を言う|농담하다
-笑话|xiàohua|joke|blague|笑い話|농담, 우스운 이야기
-羡慕|xiànmù|to envy|envier|うらやむ|부러워하다
-打扰|dǎrǎo|to disturb|déranger|邪魔する|방해하다
-误会|wùhuì|misunderstanding; to misunderstand|malentendu ; mal comprendre|誤解|오해
-表扬|biǎoyáng|to praise|féliciter, louer|ほめる|칭찬하다
-查找|cházhǎo|to search for|rechercher|探す|찾다
-打针|dǎzhēn|to get an injection|faire une piqûre|注射する|주사를 맞다
-理发|lǐfà|to get a haircut|se faire couper les cheveux|散髪する|이발하다
+计划|jìhuà|plan; to plan|plan ; prévoir|計画；計画する|계획; 계획하다|der Plan; planen
+能够|nénggòu|to be able to|être capable de|〜できる|~할 수 있다|können, in der Lage sein
+是否|shìfǒu|whether|si (oui ou non)|〜かどうか|~인지 아닌지|ob
+数|shǔ|to count|compter|数える|세다|zählen
+敢|gǎn|to dare|oser|あえて〜する|감히 ~하다|sich trauen
+梦|mèng|dream|rêve|夢|꿈|der Traum
+值得|zhíde|to be worth|valoir la peine|〜する価値がある|~할 가치가 있다|sich lohnen, wert sein
+提出|tíchū|to put forward|proposer|提出する|제기하다|vorbringen, vorschlagen
+值|zhí|to be worth|valoir|値する|가치가 있다|wert sein
+估计|gūjì|to estimate; probably|estimer ; probablement|推測する；たぶん|추측하다; 아마|schätzen; wahrscheinlich
+回忆|huíyì|to recall; memories|se souvenir ; souvenirs|思い出す；思い出|회상하다; 추억|sich erinnern; die Erinnerungen
+判断|pànduàn|to judge; judgment|juger ; jugement|判断する|판단하다|beurteilen; das Urteil
+不如|bùrú|not as good as; might as well|moins bien que ; autant|〜に及ばない；〜したほうがいい|~만 못하다; ~하는 편이 낫다|nicht so gut wie; lieber gleich
+重视|zhòngshì|to value|attacher de l'importance à|重視する|중시하다|Wert legen auf
+查看|chákàn|to check, to look over|consulter, vérifier|調べる、確認する|살펴보다|nachsehen, prüfen
+做梦|zuòmèng|to dream|rêver|夢を見る|꿈을 꾸다|träumen
+之后|zhīhòu|after|après|〜の後|~ 후에|nach (zeitlich)
+支持|zhīchí|to support|soutenir|支持する|지지하다|unterstützen
+加油|jiāyóu|come on!; to refuel|allez ! ; faire le plein|がんばれ；給油する|힘내; 주유하다|los, weiter so!; tanken
+陪|péi|to accompany|accompagner|付き添う|모시다, 함께하다|begleiten
+反对|fǎnduì|to oppose|s'opposer|反対する|반대하다|dagegen sein
+拒绝|jùjué|to refuse|refuser|断る|거절하다|ablehnen
+允许|yǔnxǔ|to allow|permettre|許す|허락하다|erlauben
+吸引|xīyǐn|to attract|attirer|引きつける|끌어당기다|anziehen
+邀请|yāoqǐng|to invite; invitation|inviter ; invitation|招待する；招待|초청하다; 초청|einladen; die Einladung
+躺|tǎng|to lie down|s'allonger|横になる|눕다|liegen, sich hinlegen
+尊重|zūnzhòng|to respect|respecter|尊重する|존중하다|respektieren
+鼓励|gǔlì|to encourage|encourager|励ます|격려하다|ermutigen
+原谅|yuánliàng|to forgive|pardonner|許す|용서하다|verzeihen
+禁止|jìnzhǐ|to forbid|interdire|禁止する|금지하다|verbieten
+用于|yòngyú|to be used for|servir à|〜に用いる|~에 쓰이다|verwendet werden für
+例如|lìrú|for example|par exemple|例えば|예를 들어|zum Beispiel
+祝贺|zhùhè|to congratulate|féliciter|祝う|축하하다|gratulieren
+批评|pīpíng|to criticize|critiquer|批判する|비판하다|kritisieren
+开玩笑|kāi wánxiào|to joke|plaisanter|冗談を言う|농담하다|Witze machen, scherzen
+笑话|xiàohua|joke|blague|笑い話|농담, 우스운 이야기|der Witz
+羡慕|xiànmù|to envy|envier|うらやむ|부러워하다|beneiden
+打扰|dǎrǎo|to disturb|déranger|邪魔する|방해하다|stören
+误会|wùhuì|misunderstanding; to misunderstand|malentendu ; mal comprendre|誤解|오해|das Missverständnis; missverstehen
+表扬|biǎoyáng|to praise|féliciter, louer|ほめる|칭찬하다|loben
+查找|cházhǎo|to search for|rechercher|探す|찾다|suchen
+打针|dǎzhēn|to get an injection|faire une piqûre|注射する|주사를 맞다|eine Spritze bekommen
+理发|lǐfà|to get a haircut|se faire couper les cheveux|散髪する|이발하다|sich die Haare schneiden lassen
 === part: move
-进入|jìnrù|to enter|entrer dans|入る|진입하다
-拉|lā|to pull|tirer|引く|당기다
-拍|pāi|to clap; to shoot (a photo, film)|taper ; filmer, photographier|たたく；撮影する|치다; 찍다
-装|zhuāng|to load; to install; to pretend|charger ; installer ; faire semblant|詰める；取り付ける；ふりをする|담다; 설치하다; ~인 척하다
-入|rù|to enter|entrer|入る|들어가다
-倒|dào|to pour; on the contrary|verser ; au contraire|注ぐ；かえって|붓다; 오히려
-步|bù|step|pas|歩み|걸음
-挂|guà|to hang; to hang up|accrocher ; raccrocher|掛ける；（電話を）切る|걸다; (전화를) 끊다
-通|tōng|to go through; to connect|passer ; relier|通じる|통하다
-留下|liúxià|to leave behind; to stay|laisser ; rester|残す；残る|남기다; 남다
-破|pò|broken; to break|cassé ; casser|破れた；破る|깨지다; 깨다
-推|tuī|to push|pousser|押す|밀다
-压|yā|to press|presser|押さえる|누르다
-出口|chūkǒu|exit; to export|sortie ; exporter|出口；輸出する|출구; 수출하다
-吹|chuī|to blow|souffler|吹く|불다
-擦|cā|to wipe|essuyer|拭く|닦다
-吸|xī|to inhale, to absorb|aspirer, absorber|吸う|들이마시다
-扔|rēng|to throw|jeter|投げる、捨てる|던지다
-受不了|shòu bu liǎo|can't stand|ne pas supporter|耐えられない|견딜 수 없다
-敲|qiāo|to knock|frapper (à la porte)|たたく、ノックする|두드리다
-路过|lùguò|to pass by|passer par|通りかかる|지나가다
-逛|guàng|to stroll, to go around|se promener|ぶらつく|구경하다, 돌아다니다
-散步|sànbù|to take a walk|se promener|散歩する|산책하다
-低于|dīyú|lower than|inférieur à|〜より低い|~보다 낮다
-游玩|yóuwán|to go sightseeing|se promener, s'amuser|遊覧する|놀러 다니다
+进入|jìnrù|to enter|entrer dans|入る|진입하다|eintreten, hineingehen
+拉|lā|to pull|tirer|引く|당기다|ziehen
+拍|pāi|to clap; to shoot (a photo, film)|taper ; filmer, photographier|たたく；撮影する|치다; 찍다|klatschen; aufnehmen (Foto, Film)
+装|zhuāng|to load; to install; to pretend|charger ; installer ; faire semblant|詰める；取り付ける；ふりをする|담다; 설치하다; ~인 척하다|laden; installieren; so tun, als ob
+入|rù|to enter|entrer|入る|들어가다|eintreten
+倒|dào|to pour; on the contrary|verser ; au contraire|注ぐ；かえって|붓다; 오히려|eingießen; im Gegenteil
+步|bù|step|pas|歩み|걸음|der Schritt
+挂|guà|to hang; to hang up|accrocher ; raccrocher|掛ける；（電話を）切る|걸다; (전화를) 끊다|aufhängen; auflegen
+通|tōng|to go through; to connect|passer ; relier|通じる|통하다|durchgehen; verbinden
+留下|liúxià|to leave behind; to stay|laisser ; rester|残す；残る|남기다; 남다|zurücklassen; bleiben
+破|pò|broken; to break|cassé ; casser|破れた；破る|깨지다; 깨다|kaputt; zerbrechen
+推|tuī|to push|pousser|押す|밀다|schieben, drücken
+压|yā|to press|presser|押さえる|누르다|drücken, pressen
+出口|chūkǒu|exit; to export|sortie ; exporter|出口；輸出する|출구; 수출하다|der Ausgang; exportieren
+吹|chuī|to blow|souffler|吹く|불다|blasen, pusten
+擦|cā|to wipe|essuyer|拭く|닦다|wischen, abwischen
+吸|xī|to inhale, to absorb|aspirer, absorber|吸う|들이마시다|einatmen, aufsaugen
+扔|rēng|to throw|jeter|投げる、捨てる|던지다|werfen
+受不了|shòu bu liǎo|can't stand|ne pas supporter|耐えられない|견딜 수 없다|nicht aushalten
+敲|qiāo|to knock|frapper (à la porte)|たたく、ノックする|두드리다|klopfen
+路过|lùguò|to pass by|passer par|通りかかる|지나가다|vorbeikommen
+逛|guàng|to stroll, to go around|se promener|ぶらつく|구경하다, 돌아다니다|bummeln, herumschlendern
+散步|sànbù|to take a walk|se promener|散歩する|산책하다|spazieren gehen
+低于|dīyú|lower than|inférieur à|〜より低い|~보다 낮다|niedriger als
+游玩|yóuwán|to go sightseeing|se promener, s'amuser|遊覧する|놀러 다니다|sich vergnügen, Ausflüge machen
 === part: getdone+have
-继续|jìxù|to continue|continuer|続ける|계속하다
-进行|jìnxíng|to carry out|effectuer, mener|行う|진행하다
-调查|diàochá|to investigate; survey|enquêter ; enquête|調査する；調査|조사하다; 조사
-保护|bǎohù|to protect|protéger|保護する|보호하다
-组|zǔ|group|groupe|組、グループ|조, 그룹
-保证|bǎozhèng|to guarantee|garantir|保証する|보증하다
-使用|shǐyòng|to use|utiliser|使用する|사용하다
-停|tíng|to stop; to park|arrêter ; se garer|止まる；駐車する|멈추다; 주차하다
-证明|zhèngmíng|to prove; certificate|prouver ; certificat|証明する；証明書|증명하다; 증명서
-安排|ānpái|to arrange|organiser|手配する|안배하다, 계획하다
-提|tí|to carry; to mention|porter ; mentionner|提げる；言及する|들다; 언급하다
-弄|nòng|to do, to make (spoken)|faire (oral)|する、いじる|하다, 만지다
-放弃|fàngqì|to give up|abandonner|あきらめる|포기하다
-过程|guòchéng|process|processus|過程|과정
-超过|chāoguò|to exceed|dépasser|超える|초과하다
-加入|jiārù|to join|rejoindre|加入する|가입하다
-排|pái|to line up; row|faire la queue ; rangée|並ぶ；列|줄을 서다; 줄
-达到|dádào|to reach|atteindre|達する|도달하다
-醒|xǐng|to wake up|se réveiller|目が覚める|깨다
-牌|pái|sign; brand; cards|panneau ; marque ; cartes|看板；ブランド；カード|간판; 상표; 카드
-举行|jǔxíng|to hold (an event)|organiser (un événement)|開催する|거행하다
-申请|shēnqǐng|to apply|faire une demande|申請する|신청하다
-取得|qǔdé|to achieve, to obtain|obtenir, remporter|得る、収める|얻다, 거두다
-停止|tíngzhǐ|to stop|arrêter|停止する|정지하다
-修|xiū|to repair|réparer|修理する|수리하다
-取消|qǔxiāo|to cancel|annuler|取り消す|취소하다
-发出|fāchū|to emit, to send out|émettre|発する|내다, 발송하다
-列|liè|to list; (measure word for trains)|énumérer ; (classificateur : trains)|並べる；〜本（列車）|열거하다; 열차의 양사
-指出|zhǐchū|to point out|souligner|指摘する|지적하다
-举办|jǔbàn|to hold, to host|organiser|開催する|개최하다
-整理|zhěnglǐ|to tidy up|ranger|整理する|정리하다
-加强|jiāqiáng|to strengthen|renforcer|強化する|강화하다
-聚|jù|to gather|se rassembler|集まる|모이다
-收拾|shōushi|to tidy up, to pack|ranger|片付ける|치우다, 정리하다
-加快|jiākuài|to speed up|accélérer|速める|빠르게 하다
-推出|tuīchū|to launch|lancer (un produit)|売り出す|내놓다, 출시하다
-报名|bàomíng|to sign up|s'inscrire|申し込む|신청하다, 등록하다
-办事|bànshì|to handle affairs|régler des affaires|用事をする|일을 처리하다
-赶上|gǎnshàng|to catch up; to make it in time|rattraper ; arriver à temps|追いつく；間に合う|따라잡다; 시간에 대다
-打败|dǎbài|to defeat|vaincre|打ち負かす|물리치다
-牌子|páizi|sign; brand|panneau ; marque|看板；ブランド|팻말; 브랜드
-外出|wàichū|to go out|sortir|外出する|외출하다
-修理|xiūlǐ|to repair|réparer|修理する|수리하다
-办理|bànlǐ|to handle, to process|traiter (un dossier)|処理する、手続きする|처리하다
-体检|tǐjiǎn|physical check-up|bilan de santé|健康診断|건강 검진
-积累|jīlěi|to accumulate|accumuler|蓄積する|쌓다
-填写|tiánxiě|to fill in (a form)|remplir (un formulaire)|記入する|기입하다
-养成|yǎngchéng|to form (a habit)|prendre (une habitude)|身につける（習慣）|기르다 (습관)
-预习|yùxí|to prepare lessons|préparer la leçon|予習する|예습하다
-接受|jiēshòu|to accept|accepter|受け入れる|받아들이다
-提供|tígōng|to provide|fournir|提供する|제공하다
-获得|huòdé|to obtain|obtenir, remporter|獲得する|획득하다
-留|liú|to stay; to leave (behind)|rester ; laisser|残る；残す|머무르다; 남기다
-失去|shīqù|to lose|perdre|失う|잃다
-取|qǔ|to take, to fetch|prendre, retirer|取る|찾다, 가지다
-赢得|yíngdé|to win, to gain|gagner, remporter|勝ち取る|얻다, 따내다
-有着|yǒuzhe|to have (written)|avoir (écrit)|持っている（書き言葉）|가지고 있다 (문어)
-缺|quē|to lack|manquer|欠ける|부족하다
-寄|jì|to mail, to send|envoyer (par la poste)|郵送する|부치다
-缺少|quēshǎo|to lack|manquer de|欠く|부족하다
-发送|fāsòng|to send|envoyer|送信する|보내다, 발송하다
-获取|huòqǔ|to obtain|obtenir|得る|얻다
-现有|xiànyǒu|existing|existant|現有の|현재 있는
-举例|jǔlì|to give an example|donner un exemple|例を挙げる|예를 들다
+继续|jìxù|to continue|continuer|続ける|계속하다|weitermachen, fortsetzen
+进行|jìnxíng|to carry out|effectuer, mener|行う|진행하다|durchführen
+调查|diàochá|to investigate; survey|enquêter ; enquête|調査する；調査|조사하다; 조사|untersuchen; die Umfrage
+保护|bǎohù|to protect|protéger|保護する|보호하다|schützen
+组|zǔ|group|groupe|組、グループ|조, 그룹|die Gruppe
+保证|bǎozhèng|to guarantee|garantir|保証する|보증하다|garantieren
+使用|shǐyòng|to use|utiliser|使用する|사용하다|benutzen, verwenden
+停|tíng|to stop; to park|arrêter ; se garer|止まる；駐車する|멈추다; 주차하다|anhalten; parken
+证明|zhèngmíng|to prove; certificate|prouver ; certificat|証明する；証明書|증명하다; 증명서|beweisen; die Bescheinigung
+安排|ānpái|to arrange|organiser|手配する|안배하다, 계획하다|organisieren, einplanen
+提|tí|to carry; to mention|porter ; mentionner|提げる；言及する|들다; 언급하다|tragen; erwähnen
+弄|nòng|to do, to make (spoken)|faire (oral)|する、いじる|하다, 만지다|machen, tun (mündlich)
+放弃|fàngqì|to give up|abandonner|あきらめる|포기하다|aufgeben
+过程|guòchéng|process|processus|過程|과정|der Vorgang, der Ablauf
+超过|chāoguò|to exceed|dépasser|超える|초과하다|übersteigen, überholen
+加入|jiārù|to join|rejoindre|加入する|가입하다|beitreten
+排|pái|to line up; row|faire la queue ; rangée|並ぶ；列|줄을 서다; 줄|sich anstellen; die Reihe
+达到|dádào|to reach|atteindre|達する|도달하다|erreichen
+醒|xǐng|to wake up|se réveiller|目が覚める|깨다|aufwachen
+牌|pái|sign; brand; cards|panneau ; marque ; cartes|看板；ブランド；カード|간판; 상표; 카드|das Schild; die Marke; die Spielkarten
+举行|jǔxíng|to hold (an event)|organiser (un événement)|開催する|거행하다|abhalten (Veranstaltung)
+申请|shēnqǐng|to apply|faire une demande|申請する|신청하다|beantragen, sich bewerben
+取得|qǔdé|to achieve, to obtain|obtenir, remporter|得る、収める|얻다, 거두다|erzielen, erlangen
+停止|tíngzhǐ|to stop|arrêter|停止する|정지하다|aufhören, stoppen
+修|xiū|to repair|réparer|修理する|수리하다|reparieren
+取消|qǔxiāo|to cancel|annuler|取り消す|취소하다|absagen, stornieren
+发出|fāchū|to emit, to send out|émettre|発する|내다, 발송하다|aussenden, von sich geben
+列|liè|to list; (measure word for trains)|énumérer ; (classificateur : trains)|並べる；〜本（列車）|열거하다; 열차의 양사|auflisten; (Zählwort für Züge)
+指出|zhǐchū|to point out|souligner|指摘する|지적하다|hinweisen auf
+举办|jǔbàn|to hold, to host|organiser|開催する|개최하다|veranstalten, ausrichten
+整理|zhěnglǐ|to tidy up|ranger|整理する|정리하다|aufräumen, ordnen
+加强|jiāqiáng|to strengthen|renforcer|強化する|강화하다|verstärken
+聚|jù|to gather|se rassembler|集まる|모이다|sich versammeln, zusammenkommen
+收拾|shōushi|to tidy up, to pack|ranger|片付ける|치우다, 정리하다|aufräumen, packen
+加快|jiākuài|to speed up|accélérer|速める|빠르게 하다|beschleunigen
+推出|tuīchū|to launch|lancer (un produit)|売り出す|내놓다, 출시하다|auf den Markt bringen
+报名|bàomíng|to sign up|s'inscrire|申し込む|신청하다, 등록하다|sich anmelden
+办事|bànshì|to handle affairs|régler des affaires|用事をする|일을 처리하다|etwas erledigen
+赶上|gǎnshàng|to catch up; to make it in time|rattraper ; arriver à temps|追いつく；間に合う|따라잡다; 시간에 대다|einholen; rechtzeitig schaffen
+打败|dǎbài|to defeat|vaincre|打ち負かす|물리치다|besiegen
+牌子|páizi|sign; brand|panneau ; marque|看板；ブランド|팻말; 브랜드|das Schild; die Marke
+外出|wàichū|to go out|sortir|外出する|외출하다|ausgehen
+修理|xiūlǐ|to repair|réparer|修理する|수리하다|reparieren
+办理|bànlǐ|to handle, to process|traiter (un dossier)|処理する、手続きする|처리하다|erledigen, bearbeiten
+体检|tǐjiǎn|physical check-up|bilan de santé|健康診断|건강 검진|die ärztliche Untersuchung
+积累|jīlěi|to accumulate|accumuler|蓄積する|쌓다|ansammeln
+填写|tiánxiě|to fill in (a form)|remplir (un formulaire)|記入する|기입하다|ausfüllen (Formular)
+养成|yǎngchéng|to form (a habit)|prendre (une habitude)|身につける（習慣）|기르다 (습관)|sich angewöhnen
+预习|yùxí|to prepare lessons|préparer la leçon|予習する|예습하다|(Unterricht) vorbereiten
+接受|jiēshòu|to accept|accepter|受け入れる|받아들이다|annehmen, akzeptieren
+提供|tígōng|to provide|fournir|提供する|제공하다|anbieten, bereitstellen
+获得|huòdé|to obtain|obtenir, remporter|獲得する|획득하다|erhalten
+留|liú|to stay; to leave (behind)|rester ; laisser|残る；残す|머무르다; 남기다|bleiben; zurücklassen
+失去|shīqù|to lose|perdre|失う|잃다|verlieren
+取|qǔ|to take, to fetch|prendre, retirer|取る|찾다, 가지다|nehmen, abholen
+赢得|yíngdé|to win, to gain|gagner, remporter|勝ち取る|얻다, 따내다|gewinnen, erringen
+有着|yǒuzhe|to have (written)|avoir (écrit)|持っている（書き言葉）|가지고 있다 (문어)|haben (schriftlich)
+缺|quē|to lack|manquer|欠ける|부족하다|fehlen
+寄|jì|to mail, to send|envoyer (par la poste)|郵送する|부치다|schicken (per Post)
+缺少|quēshǎo|to lack|manquer de|欠く|부족하다|fehlen, mangeln
+发送|fāsòng|to send|envoyer|送信する|보내다, 발송하다|senden
+获取|huòqǔ|to obtain|obtenir|得る|얻다|gewinnen, erhalten
+现有|xiànyǒu|existing|existant|現有の|현재 있는|vorhanden, bestehend
+举例|jǔlì|to give an example|donner un exemple|例を挙げる|예를 들다|ein Beispiel geben
 === part: change+actions+looks
-成为|chéngwéi|to become|devenir|〜になる|~이 되다
-出现|chūxiàn|to appear|apparaître|現れる|나타나다
-结果|jiéguǒ|result; as a result|résultat ; finalement|結果|결과
-使|shǐ|to make, to cause|faire, rendre|〜させる|~하게 하다
-原因|yuányīn|reason|raison, cause|原因|원인
-成功|chénggōng|success; to succeed|succès ; réussir|成功；成功する|성공; 성공하다
-转|zhuǎn|to turn; to transfer|tourner ; transférer|向きを変える；転送する|돌다; 옮기다
-掉|diào|to fall, to drop|tomber|落ちる|떨어지다
-改变|gǎibiàn|to change|changer, modifier|変える|바꾸다
-作用|zuòyòng|effect, role|effet, rôle|作用、役割|작용, 역할
-改|gǎi|to change, to correct|changer, corriger|直す|고치다
-于是|yúshì|so, thereupon|alors, sur ce|そこで|그래서
-适合|shìhé|to suit|convenir à|〜に合う|적합하다
-引起|yǐnqǐ|to cause|provoquer|引き起こす|일으키다
-效果|xiàoguǒ|effect|effet|効果|효과
-增加|zēngjiā|to increase|augmenter|増える、増やす|증가하다
-落|luò|to fall, to drop|tomber|落ちる|떨어지다
-失败|shībài|to fail; failure|échouer ; échec|失敗する；失敗|실패하다; 실패
-符合|fúhé|to conform to|correspondre à|合致する|부합하다
-适应|shìyìng|to adapt|s'adapter|適応する|적응하다
-下降|xiàjiàng|to fall, to decline|baisser|下降する|하락하다
-减少|jiǎnshǎo|to reduce|réduire|減らす|줄이다
-流行|liúxíng|popular; to be in fashion|populaire ; à la mode|流行する|유행하다
-降|jiàng|to fall, to lower|baisser|下がる、下げる|내리다
-降低|jiàngdī|to reduce, to lower|baisser, réduire|下げる|낮추다
-增长|zēngzhǎng|to grow; growth|croître ; croissance|増加する|증가하다
-减|jiǎn|to subtract, to reduce|soustraire, réduire|減らす|빼다, 줄이다
-减轻|jiǎnqīng|to lighten, to ease|alléger|軽減する|경감하다
-转机|zhuǎnjī|to change planes|faire une correspondance|乗り継ぐ|비행기를 갈아타다
-零钱|língqián|small change|monnaie|小銭|잔돈
-就是|jiùshì|exactly; that is|justement ; c'est-à-dire|まさに；つまり|바로 ~이다
-无|wú|without, no (written)|sans (écrit)|無い（書き言葉）|없다 (문어)
-活|huó|to live; alive|vivre ; vivant|生きる|살다
-活动|huódòng|activity, event|activité, événement|活動、イベント|활동, 행사
-经历|jīnglì|experience; to go through|expérience ; vivre|経験；経験する|경험; 겪다
-待|dāi|to stay|rester|とどまる|머물다
-加上|jiāshàng|plus; in addition|plus ; en plus|それに加えて|게다가
-喊|hǎn|to shout|crier|叫ぶ|외치다
-熟悉|shúxī|familiar|familier|よく知っている|익숙하다
-赶|gǎn|to hurry; to catch (a bus)|se dépêcher ; attraper (un bus)|急ぐ；間に合わせる|서두르다; (차를) 잡다
-放松|fàngsōng|to relax|se détendre|リラックスする|긴장을 풀다
-相比|xiāngbǐ|compared with|comparé à|〜と比べて|~와 비교하여
-用来|yònglái|to be used to|servir à|〜するのに使う|~하는 데 쓰다
-相反|xiāngfǎn|opposite; on the contrary|opposé ; au contraire|反対だ；逆に|상반되다; 반대로
-远离|yuǎnlí|to stay away from|s'éloigner de|遠ざかる|멀리하다
-合格|hégé|qualified; to pass|qualifié ; réussir|合格する|합격하다
-高于|gāoyú|higher than|supérieur à|〜より高い|~보다 높다
-分为|fēnwéi|to be divided into|se diviser en|〜に分ける|~로 나누다
-美|měi|beautiful|beau|美しい|아름답다
-重|zhòng|heavy|lourd|重い|무겁다
-低|dī|low|bas|低い|낮다
-深|shēn|deep|profond|深い|깊다
-美丽|měilì|beautiful|beau|美しい|아름답다
-帅|shuài|handsome|beau (garçon)|かっこいい|잘생기다
-顺利|shùnlì|smooth, without trouble|sans encombre|順調だ|순조롭다
-小组|xiǎozǔ|small group|petit groupe|グループ|소그룹
-亮|liàng|bright|lumineux|明るい|밝다
-辛苦|xīnkǔ|hard, toilsome|pénible|大変だ|고생스럽다
-高速|gāosù|high-speed; expressway|grande vitesse ; autoroute|高速；高速道路|고속; 고속도로
-厚|hòu|thick|épais|厚い|두껍다
-粗|cū|thick; rough|épais ; grossier|太い；粗い|굵다; 거칠다
-美景|měijǐng|beautiful scenery|beau paysage|美しい景色|아름다운 경치
+成为|chéngwéi|to become|devenir|〜になる|~이 되다|werden
+出现|chūxiàn|to appear|apparaître|現れる|나타나다|erscheinen, auftauchen
+结果|jiéguǒ|result; as a result|résultat ; finalement|結果|결과|das Ergebnis; schließlich
+使|shǐ|to make, to cause|faire, rendre|〜させる|~하게 하다|veranlassen, machen, dass
+原因|yuányīn|reason|raison, cause|原因|원인|der Grund
+成功|chénggōng|success; to succeed|succès ; réussir|成功；成功する|성공; 성공하다|der Erfolg; Erfolg haben
+转|zhuǎn|to turn; to transfer|tourner ; transférer|向きを変える；転送する|돌다; 옮기다|drehen; überweisen
+掉|diào|to fall, to drop|tomber|落ちる|떨어지다|fallen, herunterfallen
+改变|gǎibiàn|to change|changer, modifier|変える|바꾸다|ändern, verändern
+作用|zuòyòng|effect, role|effet, rôle|作用、役割|작용, 역할|die Wirkung, die Rolle
+改|gǎi|to change, to correct|changer, corriger|直す|고치다|ändern, korrigieren
+于是|yúshì|so, thereupon|alors, sur ce|そこで|그래서|daraufhin, also
+适合|shìhé|to suit|convenir à|〜に合う|적합하다|passen zu
+引起|yǐnqǐ|to cause|provoquer|引き起こす|일으키다|verursachen
+效果|xiàoguǒ|effect|effet|効果|효과|die Wirkung
+增加|zēngjiā|to increase|augmenter|増える、増やす|증가하다|zunehmen, erhöhen
+落|luò|to fall, to drop|tomber|落ちる|떨어지다|fallen
+失败|shībài|to fail; failure|échouer ; échec|失敗する；失敗|실패하다; 실패|scheitern; der Misserfolg
+符合|fúhé|to conform to|correspondre à|合致する|부합하다|entsprechen
+适应|shìyìng|to adapt|s'adapter|適応する|적응하다|sich anpassen
+下降|xiàjiàng|to fall, to decline|baisser|下降する|하락하다|sinken, zurückgehen
+减少|jiǎnshǎo|to reduce|réduire|減らす|줄이다|verringern, abnehmen
+流行|liúxíng|popular; to be in fashion|populaire ; à la mode|流行する|유행하다|beliebt; in Mode sein
+降|jiàng|to fall, to lower|baisser|下がる、下げる|내리다|sinken, senken
+降低|jiàngdī|to reduce, to lower|baisser, réduire|下げる|낮추다|senken, verringern
+增长|zēngzhǎng|to grow; growth|croître ; croissance|増加する|증가하다|wachsen; das Wachstum
+减|jiǎn|to subtract, to reduce|soustraire, réduire|減らす|빼다, 줄이다|abziehen, verringern
+减轻|jiǎnqīng|to lighten, to ease|alléger|軽減する|경감하다|erleichtern, lindern
+转机|zhuǎnjī|to change planes|faire une correspondance|乗り継ぐ|비행기를 갈아타다|umsteigen (Flug)
+零钱|língqián|small change|monnaie|小銭|잔돈|das Kleingeld
+就是|jiùshì|exactly; that is|justement ; c'est-à-dire|まさに；つまり|바로 ~이다|genau; das heißt
+无|wú|without, no (written)|sans (écrit)|無い（書き言葉）|없다 (문어)|ohne, kein (schriftlich)
+活|huó|to live; alive|vivre ; vivant|生きる|살다|leben; lebendig
+活动|huódòng|activity, event|activité, événement|活動、イベント|활동, 행사|die Aktivität, die Veranstaltung
+经历|jīnglì|experience; to go through|expérience ; vivre|経験；経験する|경험; 겪다|das Erlebnis; erleben
+待|dāi|to stay|rester|とどまる|머물다|bleiben
+加上|jiāshàng|plus; in addition|plus ; en plus|それに加えて|게다가|plus; dazu
+喊|hǎn|to shout|crier|叫ぶ|외치다|rufen, schreien
+熟悉|shúxī|familiar|familier|よく知っている|익숙하다|vertraut
+赶|gǎn|to hurry; to catch (a bus)|se dépêcher ; attraper (un bus)|急ぐ；間に合わせる|서두르다; (차를) 잡다|sich beeilen; (den Bus) erwischen
+放松|fàngsōng|to relax|se détendre|リラックスする|긴장을 풀다|sich entspannen
+相比|xiāngbǐ|compared with|comparé à|〜と比べて|~와 비교하여|verglichen mit
+用来|yònglái|to be used to|servir à|〜するのに使う|~하는 데 쓰다|dienen zu
+相反|xiāngfǎn|opposite; on the contrary|opposé ; au contraire|反対だ；逆に|상반되다; 반대로|entgegengesetzt; im Gegenteil
+远离|yuǎnlí|to stay away from|s'éloigner de|遠ざかる|멀리하다|sich fernhalten von
+合格|hégé|qualified; to pass|qualifié ; réussir|合格する|합격하다|qualifiziert; bestehen
+高于|gāoyú|higher than|supérieur à|〜より高い|~보다 높다|höher als
+分为|fēnwéi|to be divided into|se diviser en|〜に分ける|~로 나누다|eingeteilt werden in
+美|měi|beautiful|beau|美しい|아름답다|schön
+重|zhòng|heavy|lourd|重い|무겁다|schwer
+低|dī|low|bas|低い|낮다|niedrig
+深|shēn|deep|profond|深い|깊다|tief
+美丽|měilì|beautiful|beau|美しい|아름답다|schön
+帅|shuài|handsome|beau (garçon)|かっこいい|잘생기다|gut aussehend
+顺利|shùnlì|smooth, without trouble|sans encombre|順調だ|순조롭다|reibungslos, glatt
+小组|xiǎozǔ|small group|petit groupe|グループ|소그룹|die kleine Gruppe
+亮|liàng|bright|lumineux|明るい|밝다|hell
+辛苦|xīnkǔ|hard, toilsome|pénible|大変だ|고생스럽다|mühsam, anstrengend
+高速|gāosù|high-speed; expressway|grande vitesse ; autoroute|高速；高速道路|고속; 고속도로|Hochgeschwindigkeits-; die Autobahn
+厚|hòu|thick|épais|厚い|두껍다|dick
+粗|cū|thick; rough|épais ; grossier|太い；粗い|굵다; 거칠다|dick; grob
+美景|měijǐng|beautiful scenery|beau paysage|美しい景色|아름다운 경치|die schöne Landschaft
 === part: quality+manner
-真正|zhēnzhèng|real, true|vrai, véritable|本当の|진정한
-严重|yánzhòng|serious|grave|深刻だ|심각하다
-假|jiǎ|fake, false|faux|偽の|가짜의
-基本|jīběn|basic|de base|基本的な|기본적인
-正确|zhèngquè|correct|correct|正しい|정확하다
-棒|bàng|great, excellent|super|すごい|훌륭하다
-美好|měihǎo|wonderful, fine|beau, heureux|すばらしい|아름답다, 좋다
-优秀|yōuxiù|excellent|excellent|優秀だ|우수하다
-质量|zhìliàng|quality|qualité|品質|품질
-笨|bèn|stupid, clumsy|bête, maladroit|愚かだ、不器用だ|멍청하다
-所有|suǒyǒu|all|tout, tous|すべての|모든
-完全|wánquán|completely|complètement|完全に|완전히
-强|qiáng|strong|fort|強い|강하다
-整个|zhěnggè|whole, entire|entier|全体の|전체의
-直接|zhíjiē|direct, directly|direct, directement|直接|직접
-目前|mùqián|at present|actuellement|目下|현재
-正常|zhèngcháng|normal|normal|正常だ|정상이다
-确实|quèshí|indeed|effectivement|確かに|확실히
-满|mǎn|full|plein|満ちている|가득하다
-同样|tóngyàng|the same; likewise|de même|同じように|마찬가지로
-困难|kùnnan|difficulty; difficult|difficulté ; difficile|困難；困難だ|어려움; 어렵다
-够|gòu|enough|assez|足りる|충분하다
-危险|wēixiǎn|dangerous; danger|dangereux ; danger|危険だ；危険|위험하다; 위험
-空|kōng|empty|vide|空っぽの|비다
-普通|pǔtōng|ordinary|ordinaire|普通の|보통의
-有效|yǒuxiào|effective, valid|efficace, valable|有効だ|유효하다
-准|zhǔn|accurate; to allow|exact ; permettre|正確だ；許す|정확하다; 허락하다
-免费|miǎnfèi|free (of charge)|gratuit|無料の|무료의
-不够|búgòu|not enough|pas assez|足りない|부족하다
-麻烦|máfan|troublesome; to bother|ennuyeux ; déranger|面倒だ；迷惑をかける|귀찮다; 폐를 끼치다
-复杂|fùzá|complicated|compliqué|複雑だ|복잡하다
-轻松|qīngsōng|relaxed, easy|détendu, facile|気楽だ|홀가분하다, 수월하다
-厉害|lìhai|awesome; severe|incroyable ; sévère|すごい；ひどい|대단하다; 심하다
-无聊|wúliáo|boring|ennuyeux|退屈だ|심심하다
-相同|xiāngtóng|identical|identique|同じだ|서로 같다
-积极|jījí|active, positive|actif, positif|積極的だ|적극적이다
-严格|yángé|strict|strict|厳しい|엄격하다
-浪漫|làngmàn|romantic|romantique|ロマンチック|낭만적이다
-准确|zhǔnquè|accurate|précis|正確だ|정확하다
-详细|xiángxì|detailed|détaillé|詳しい|상세하다
-卫生|wèishēng|hygiene; clean|hygiène ; propre|衛生|위생
-熟|shú|ripe; cooked; familiar|mûr ; cuit ; familier|熟した；煮えた；よく知っている|익다; 잘 알다
-友好|yǒuhǎo|friendly|amical|友好的だ|우호적이다
-难受|nánshòu|unwell; upset|mal à l'aise ; peiné|つらい|괴롭다, 불편하다
-平常|píngcháng|ordinary; usually|ordinaire ; d'habitude|普段|평소
-巧|qiǎo|skillful; coincidental|habile ; par hasard|上手だ；ちょうど|솜씨 있다; 공교롭다
-好笑|hǎoxiào|funny|drôle|おかしい|우습다
-幽默|yōumò|humorous|humoristique|ユーモアがある|유머러스하다
-抱歉|bàoqiàn|sorry|désolé|申し訳ない|미안하다
-不满|bùmǎn|dissatisfied|mécontent|不満だ|불만스럽다
-日常|rìcháng|daily|quotidien|日常|일상
-难忘|nánwàng|unforgettable|inoubliable|忘れがたい|잊기 어렵다
-普遍|pǔbiàn|common, universal|répandu|普遍的だ|보편적이다
-鲜|xiān|fresh|frais|新鮮な|신선하다
-热闹|rènao|lively, bustling|animé|にぎやかだ|떠들썩하다
-礼貌|lǐmào|politeness; polite|politesse ; poli|礼儀|예의
-咸|xián|salty|salé|しょっぱい|짜다
-活泼|huópo|lively|vif, plein d'entrain|活発だ|활발하다
-少见|shǎojiàn|rare|rare|珍しい|보기 드물다
-便于|biànyú|easy to|facile à|〜しやすい|~하기 편하다
-流利|liúlì|fluent|couramment|流暢だ|유창하다
-粗心|cūxīn|careless|étourdi|そそっかしい|부주의하다
+真正|zhēnzhèng|real, true|vrai, véritable|本当の|진정한|echt, wirklich
+严重|yánzhòng|serious|grave|深刻だ|심각하다|ernst, schwer
+假|jiǎ|fake, false|faux|偽の|가짜의|falsch, gefälscht
+基本|jīběn|basic|de base|基本的な|기본적인|grundlegend
+正确|zhèngquè|correct|correct|正しい|정확하다|richtig
+棒|bàng|great, excellent|super|すごい|훌륭하다|toll, super
+美好|měihǎo|wonderful, fine|beau, heureux|すばらしい|아름답다, 좋다|wunderbar, schön
+优秀|yōuxiù|excellent|excellent|優秀だ|우수하다|hervorragend
+质量|zhìliàng|quality|qualité|品質|품질|die Qualität
+笨|bèn|stupid, clumsy|bête, maladroit|愚かだ、不器用だ|멍청하다|dumm, ungeschickt
+所有|suǒyǒu|all|tout, tous|すべての|모든|alle
+完全|wánquán|completely|complètement|完全に|완전히|völlig
+强|qiáng|strong|fort|強い|강하다|stark
+整个|zhěnggè|whole, entire|entier|全体の|전체의|ganz, gesamt
+直接|zhíjiē|direct, directly|direct, directement|直接|직접|direkt
+目前|mùqián|at present|actuellement|目下|현재|zurzeit
+正常|zhèngcháng|normal|normal|正常だ|정상이다|normal
+确实|quèshí|indeed|effectivement|確かに|확실히|tatsächlich
+满|mǎn|full|plein|満ちている|가득하다|voll
+同样|tóngyàng|the same; likewise|de même|同じように|마찬가지로|gleich; ebenso
+困难|kùnnan|difficulty; difficult|difficulté ; difficile|困難；困難だ|어려움; 어렵다|die Schwierigkeit; schwierig
+够|gòu|enough|assez|足りる|충분하다|genug
+危险|wēixiǎn|dangerous; danger|dangereux ; danger|危険だ；危険|위험하다; 위험|gefährlich; die Gefahr
+空|kōng|empty|vide|空っぽの|비다|leer
+普通|pǔtōng|ordinary|ordinaire|普通の|보통의|gewöhnlich
+有效|yǒuxiào|effective, valid|efficace, valable|有効だ|유효하다|wirksam, gültig
+准|zhǔn|accurate; to allow|exact ; permettre|正確だ；許す|정확하다; 허락하다|genau; erlauben
+免费|miǎnfèi|free (of charge)|gratuit|無料の|무료의|kostenlos
+不够|búgòu|not enough|pas assez|足りない|부족하다|nicht genug
+麻烦|máfan|troublesome; to bother|ennuyeux ; déranger|面倒だ；迷惑をかける|귀찮다; 폐를 끼치다|lästig; belästigen
+复杂|fùzá|complicated|compliqué|複雑だ|복잡하다|kompliziert
+轻松|qīngsōng|relaxed, easy|détendu, facile|気楽だ|홀가분하다, 수월하다|entspannt, leicht
+厉害|lìhai|awesome; severe|incroyable ; sévère|すごい；ひどい|대단하다; 심하다|beeindruckend; heftig
+无聊|wúliáo|boring|ennuyeux|退屈だ|심심하다|langweilig
+相同|xiāngtóng|identical|identique|同じだ|서로 같다|gleich, identisch
+积极|jījí|active, positive|actif, positif|積極的だ|적극적이다|aktiv, positiv
+严格|yángé|strict|strict|厳しい|엄격하다|streng
+浪漫|làngmàn|romantic|romantique|ロマンチック|낭만적이다|romantisch
+准确|zhǔnquè|accurate|précis|正確だ|정확하다|genau, präzise
+详细|xiángxì|detailed|détaillé|詳しい|상세하다|ausführlich
+卫生|wèishēng|hygiene; clean|hygiène ; propre|衛生|위생|die Hygiene; sauber
+熟|shú|ripe; cooked; familiar|mûr ; cuit ; familier|熟した；煮えた；よく知っている|익다; 잘 알다|reif; gar; vertraut
+友好|yǒuhǎo|friendly|amical|友好的だ|우호적이다|freundlich
+难受|nánshòu|unwell; upset|mal à l'aise ; peiné|つらい|괴롭다, 불편하다|unwohl; bedrückt
+平常|píngcháng|ordinary; usually|ordinaire ; d'habitude|普段|평소|gewöhnlich; normalerweise
+巧|qiǎo|skillful; coincidental|habile ; par hasard|上手だ；ちょうど|솜씨 있다; 공교롭다|geschickt; zufällig
+好笑|hǎoxiào|funny|drôle|おかしい|우습다|lustig, zum Lachen
+幽默|yōumò|humorous|humoristique|ユーモアがある|유머러스하다|humorvoll
+抱歉|bàoqiàn|sorry|désolé|申し訳ない|미안하다|Entschuldigung, es tut mir leid
+不满|bùmǎn|dissatisfied|mécontent|不満だ|불만스럽다|unzufrieden
+日常|rìcháng|daily|quotidien|日常|일상|alltäglich
+难忘|nánwàng|unforgettable|inoubliable|忘れがたい|잊기 어렵다|unvergesslich
+普遍|pǔbiàn|common, universal|répandu|普遍的だ|보편적이다|verbreitet, allgemein
+鲜|xiān|fresh|frais|新鮮な|신선하다|frisch
+热闹|rènao|lively, bustling|animé|にぎやかだ|떠들썩하다|belebt, lebhaft
+礼貌|lǐmào|politeness; polite|politesse ; poli|礼儀|예의|die Höflichkeit; höflich
+咸|xián|salty|salé|しょっぱい|짜다|salzig
+活泼|huópo|lively|vif, plein d'entrain|活発だ|활발하다|lebhaft
+少见|shǎojiàn|rare|rare|珍しい|보기 드물다|selten
+便于|biànyú|easy to|facile à|〜しやすい|~하기 편하다|gut geeignet für, leicht zu
+流利|liúlì|fluent|couramment|流暢だ|유창하다|fließend
+粗心|cūxīn|careless|étourdi|そそっかしい|부주의하다|unachtsam, schlampig
 === part: plans+ideas
-方式|fāngshì|way, manner|manière|方式|방식
-方面|fāngmiàn|aspect, side|aspect|方面|방면
-指|zhǐ|to point; finger|montrer du doigt ; doigt|指す；指|가리키다; 손가락
-目标|mùbiāo|goal, target|objectif|目標|목표
-目的|mùdì|purpose|but|目的|목적
-标准|biāozhǔn|standard|norme|標準|표준
-说法|shuōfǎ|way of saying, version|façon de dire, version|言い方|표현, 견해
-做法|zuòfǎ|way of doing|façon de faire|やり方|방법
-普通话|pǔtōnghuà|Mandarin (standard Chinese)|mandarin standard|標準中国語|표준 중국어
-而|ér|and; but (written)|et ; mais (écrit)|そして；しかし（書き言葉）|그리고; 그러나 (문어)
-部分|bùfen|part|partie|部分|부분
-能力|nénglì|ability|capacité|能力|능력
-条件|tiáojiàn|condition|condition|条件|조건
-样子|yàngzi|appearance|apparence|様子|모양, 모습
-内容|nèiróng|content|contenu|内容|내용
-错误|cuòwù|mistake|erreur|誤り|잘못, 오류
-动作|dòngzuò|movement, action|mouvement|動作|동작
-基础|jīchǔ|foundation, basis|base, fondation|基礎|기초
-好处|hǎochu|benefit|avantage|利点|좋은 점
-特点|tèdiǎn|characteristic|caractéristique|特徴|특징
-缺点|quēdiǎn|shortcoming|défaut|欠点|단점
-优点|yōudiǎn|strength, merit|qualité, atout|長所|장점
-性别|xìngbié|gender|sexe|性別|성별
-坏处|huàichu|harm, disadvantage|inconvénient|悪い点|나쁜 점
+方式|fāngshì|way, manner|manière|方式|방식|die Art und Weise
+方面|fāngmiàn|aspect, side|aspect|方面|방면|der Aspekt, die Seite
+指|zhǐ|to point; finger|montrer du doigt ; doigt|指す；指|가리키다; 손가락|zeigen; der Finger
+目标|mùbiāo|goal, target|objectif|目標|목표|das Ziel
+目的|mùdì|purpose|but|目的|목적|der Zweck
+标准|biāozhǔn|standard|norme|標準|표준|der Standard, die Norm
+说法|shuōfǎ|way of saying, version|façon de dire, version|言い方|표현, 견해|die Ausdrucksweise, die Version
+做法|zuòfǎ|way of doing|façon de faire|やり方|방법|die Vorgehensweise
+普通话|pǔtōnghuà|Mandarin (standard Chinese)|mandarin standard|標準中国語|표준 중국어|das Hochchinesisch (Mandarin)
+而|ér|and; but (written)|et ; mais (écrit)|そして；しかし（書き言葉）|그리고; 그러나 (문어)|und; aber (schriftlich)
+部分|bùfen|part|partie|部分|부분|der Teil
+能力|nénglì|ability|capacité|能力|능력|die Fähigkeit
+条件|tiáojiàn|condition|condition|条件|조건|die Bedingung
+样子|yàngzi|appearance|apparence|様子|모양, 모습|das Aussehen
+内容|nèiróng|content|contenu|内容|내용|der Inhalt
+错误|cuòwù|mistake|erreur|誤り|잘못, 오류|der Fehler
+动作|dòngzuò|movement, action|mouvement|動作|동작|die Bewegung
+基础|jīchǔ|foundation, basis|base, fondation|基礎|기초|die Grundlage
+好处|hǎochu|benefit|avantage|利点|좋은 점|der Vorteil, der Nutzen
+特点|tèdiǎn|characteristic|caractéristique|特徴|특징|das Merkmal
+缺点|quēdiǎn|shortcoming|défaut|欠点|단점|die Schwäche
+优点|yōudiǎn|strength, merit|qualité, atout|長所|장점|die Stärke, der Vorzug
+性别|xìngbié|gender|sexe|性別|성별|das Geschlecht
+坏处|huàichu|harm, disadvantage|inconvénient|悪い点|나쁜 점|der Nachteil, der Schaden
 === part: adverbs
-将|jiāng|will (written)|futur (écrit)|〜するだろう（書き言葉）|~할 것이다 (문어)
-并|bìng|and; (not) at all|et ; (pas) du tout|そして；決して（〜ない）|그리고; 결코
-已|yǐ|already (written)|déjà (écrit)|すでに（書き言葉）|이미 (문어)
-全|quán|whole, all|entier, tout|全部の|전부, 온
-甚至|shènzhì|even|même|さらには|심지어
-肯定|kěndìng|certainly; to affirm|certainement ; affirmer|きっと；肯定する|틀림없이; 긍정하다
-永远|yǒngyuǎn|forever|pour toujours|永遠に|영원히
-也许|yěxǔ|perhaps|peut-être|もしかしたら|어쩌면
-到底|dàodǐ|after all; on earth|au fond ; enfin (question)|一体；結局|도대체; 결국
-好好|hǎohǎo|properly, well|bien, comme il faut|よく、しっかり|잘, 제대로
-约|yuē|to arrange (to meet); about|donner rendez-vous ; environ|約束する；約|약속하다; 약
-至少|zhìshǎo|at least|au moins|少なくとも|적어도
-首先|shǒuxiān|first of all|tout d'abord|まず|우선
-最终|zuìzhōng|final, finally|final, finalement|最終的に|최종적으로
-重新|chóngxīn|again, anew|à nouveau|改めて|다시
-再次|zàicì|once again|une fois de plus|再び|재차
-仍然|réngrán|still|toujours (encore)|依然として|여전히
-仍|réng|still (written)|toujours (écrit)|依然（書き言葉）|여전히 (문어)
-仅|jǐn|only (written)|seulement (écrit)|わずかに|겨우
-十分|shífēn|very, fully|très, tout à fait|十分に、非常に|매우
-本来|běnlái|originally|à l'origine|本来|본래
-难道|nándào|could it be that|se pourrait-il que|まさか〜ではあるまい|설마 ~란 말인가
-更加|gèngjiā|even more|encore plus|ますます|더욱
-乱|luàn|messy|en désordre|乱れている|어지럽다
-从来|cónglái|always; (never) ever|toujours ; (jamais)|これまで（ずっと）|지금까지, 여태
-共|gòng|in total; together|en tout ; ensemble|合計で；共に|모두; 함께
-实际上|shíjìshàng|in fact|en réalité|実際には|실제로는
-不断|búduàn|continuously|sans cesse|絶えず|끊임없이
-实在|shízài|really; honest|vraiment ; honnête|本当に|정말로
-竟然|jìngrán|unexpectedly|contre toute attente|意外にも|뜻밖에도
-不得不|bùdébù|to have to|être obligé de|〜せざるを得ない|~하지 않을 수 없다
-共同|gòngtóng|common, together|commun, ensemble|共同の|공동의
-究竟|jiūjìng|after all; exactly|au juste|一体、結局|도대체
-多么|duōme|how (exclamation)|comme, que (exclamation)|なんと|얼마나
-赶紧|gǎnjǐn|hurriedly|vite|急いで|서둘러
-不必|búbì|need not|il n'est pas nécessaire de|〜する必要はない|~할 필요 없다
-互相|hùxiāng|each other|mutuellement|互いに|서로
-仅仅|jǐnjǐn|merely|seulement|ただ〜だけ|단지
-大约|dàyuē|approximately|environ|およそ|대략
-暂时|zànshí|temporarily|temporairement|しばらく|잠시
-恐怕|kǒngpà|I'm afraid that|je crains que|おそらく〜だろう|아마 ~일 것이다
-专门|zhuānmén|specially|spécialement|専門に、わざわざ|전문적으로, 특별히
-快速|kuàisù|fast|rapide|高速の|빠르다
-尤其|yóuqí|especially|surtout|特に|특히
-故意|gùyì|on purpose|exprès|わざと|일부러
-相互|xiānghù|mutual|mutuel|相互の|상호
-稍|shāo|slightly|légèrement|少し|약간
-赶快|gǎnkuài|quickly|vite|急いで|빨리
-全都|quándōu|all, without exception|tous sans exception|すべて|모두 다
-大大|dàdà|greatly|grandement|大いに|크게
-基本上|jīběnshang|basically|en gros|基本的に|기본적으로
-偶尔|ǒu'ěr|occasionally|de temps en temps|たまに|가끔
-顺便|shùnbiàn|on the way, in passing|au passage|ついでに|김에
-从此|cóngcǐ|from then on|dès lors|それ以来|이때부터
-往往|wǎngwǎng|often, usually|souvent|往々にして|자주, 흔히
-稍微|shāowēi|a little|un peu|少し|조금
-忽然|hūrán|suddenly|tout à coup|急に|갑자기
-老是|lǎoshi|always (complaining)|tout le temps|いつも（不満）|늘, 자꾸
-从中|cóngzhōng|from it, out of it|de cela|その中から|그 속에서
-将要|jiāngyào|to be going to|être sur le point de|まもなく〜する|장차 ~하려고 하다
-按时|ànshí|on schedule|à temps|時間どおりに|제때에
+将|jiāng|will (written)|futur (écrit)|〜するだろう（書き言葉）|~할 것이다 (문어)|werden (schriftlich)
+并|bìng|and; (not) at all|et ; (pas) du tout|そして；決して（〜ない）|그리고; 결코|und; (gar) nicht
+已|yǐ|already (written)|déjà (écrit)|すでに（書き言葉）|이미 (문어)|schon (schriftlich)
+全|quán|whole, all|entier, tout|全部の|전부, 온|ganz, alle
+甚至|shènzhì|even|même|さらには|심지어|sogar
+肯定|kěndìng|certainly; to affirm|certainement ; affirmer|きっと；肯定する|틀림없이; 긍정하다|sicher; bestätigen
+永远|yǒngyuǎn|forever|pour toujours|永遠に|영원히|für immer
+也许|yěxǔ|perhaps|peut-être|もしかしたら|어쩌면|vielleicht
+到底|dàodǐ|after all; on earth|au fond ; enfin (question)|一体；結局|도대체; 결국|letztendlich; eigentlich (in Fragen)
+好好|hǎohǎo|properly, well|bien, comme il faut|よく、しっかり|잘, 제대로|ordentlich, gut
+约|yuē|to arrange (to meet); about|donner rendez-vous ; environ|約束する；約|약속하다; 약|sich verabreden; etwa
+至少|zhìshǎo|at least|au moins|少なくとも|적어도|mindestens
+首先|shǒuxiān|first of all|tout d'abord|まず|우선|zuerst, zunächst
+最终|zuìzhōng|final, finally|final, finalement|最終的に|최종적으로|endgültig; schließlich
+重新|chóngxīn|again, anew|à nouveau|改めて|다시|neu, von vorn
+再次|zàicì|once again|une fois de plus|再び|재차|noch einmal
+仍然|réngrán|still|toujours (encore)|依然として|여전히|immer noch
+仍|réng|still (written)|toujours (écrit)|依然（書き言葉）|여전히 (문어)|immer noch (schriftlich)
+仅|jǐn|only (written)|seulement (écrit)|わずかに|겨우|nur (schriftlich)
+十分|shífēn|very, fully|très, tout à fait|十分に、非常に|매우|sehr, äußerst
+本来|běnlái|originally|à l'origine|本来|본래|ursprünglich
+难道|nándào|could it be that|se pourrait-il que|まさか〜ではあるまい|설마 ~란 말인가|etwa, doch nicht etwa
+更加|gèngjiā|even more|encore plus|ますます|더욱|noch mehr
+乱|luàn|messy|en désordre|乱れている|어지럽다|unordentlich
+从来|cónglái|always; (never) ever|toujours ; (jamais)|これまで（ずっと）|지금까지, 여태|schon immer; noch nie
+共|gòng|in total; together|en tout ; ensemble|合計で；共に|모두; 함께|insgesamt; zusammen
+实际上|shíjìshàng|in fact|en réalité|実際には|실제로는|in Wirklichkeit
+不断|búduàn|continuously|sans cesse|絶えず|끊임없이|ständig, unaufhörlich
+实在|shízài|really; honest|vraiment ; honnête|本当に|정말로|wirklich; ehrlich
+竟然|jìngrán|unexpectedly|contre toute attente|意外にも|뜻밖에도|unerwartet, tatsächlich
+不得不|bùdébù|to have to|être obligé de|〜せざるを得ない|~하지 않을 수 없다|müssen, nicht umhinkönnen
+共同|gòngtóng|common, together|commun, ensemble|共同の|공동의|gemeinsam
+究竟|jiūjìng|after all; exactly|au juste|一体、結局|도대체|letztendlich; genau
+多么|duōme|how (exclamation)|comme, que (exclamation)|なんと|얼마나|wie (Ausruf)
+赶紧|gǎnjǐn|hurriedly|vite|急いで|서둘러|schnell, eilig
+不必|búbì|need not|il n'est pas nécessaire de|〜する必要はない|~할 필요 없다|nicht müssen
+互相|hùxiāng|each other|mutuellement|互いに|서로|einander, gegenseitig
+仅仅|jǐnjǐn|merely|seulement|ただ〜だけ|단지|bloß
+大约|dàyuē|approximately|environ|およそ|대략|ungefähr
+暂时|zànshí|temporarily|temporairement|しばらく|잠시|vorübergehend
+恐怕|kǒngpà|I'm afraid that|je crains que|おそらく〜だろう|아마 ~일 것이다|ich fürchte, dass
+专门|zhuānmén|specially|spécialement|専門に、わざわざ|전문적으로, 특별히|eigens, speziell
+快速|kuàisù|fast|rapide|高速の|빠르다|schnell
+尤其|yóuqí|especially|surtout|特に|특히|besonders
+故意|gùyì|on purpose|exprès|わざと|일부러|absichtlich
+相互|xiānghù|mutual|mutuel|相互の|상호|gegenseitig
+稍|shāo|slightly|légèrement|少し|약간|etwas, ein wenig
+赶快|gǎnkuài|quickly|vite|急いで|빨리|schnell
+全都|quándōu|all, without exception|tous sans exception|すべて|모두 다|alle, ohne Ausnahme
+大大|dàdà|greatly|grandement|大いに|크게|stark, erheblich
+基本上|jīběnshang|basically|en gros|基本的に|기본적으로|im Grunde
+偶尔|ǒu'ěr|occasionally|de temps en temps|たまに|가끔|gelegentlich
+顺便|shùnbiàn|on the way, in passing|au passage|ついでに|김에|nebenbei, auf dem Weg
+从此|cóngcǐ|from then on|dès lors|それ以来|이때부터|von da an
+往往|wǎngwǎng|often, usually|souvent|往々にして|자주, 흔히|oft, meistens
+稍微|shāowēi|a little|un peu|少し|조금|ein bisschen
+忽然|hūrán|suddenly|tout à coup|急に|갑자기|plötzlich
+老是|lǎoshi|always (complaining)|tout le temps|いつも（不満）|늘, 자꾸|ständig (klagend)
+从中|cóngzhōng|from it, out of it|de cela|その中から|그 속에서|daraus, dabei
+将要|jiāngyào|to be going to|être sur le point de|まもなく〜する|장차 ~하려고 하다|im Begriff sein zu
+按时|ànshí|on schedule|à temps|時間どおりに|제때에|pünktlich, nach Plan
 === part: logic+grammar+linking
-却|què|but, yet|pourtant|ところが|오히려, 그러나
-不过|búguò|but; only|mais ; seulement|ただし；〜にすぎない|그런데; ~에 불과하다
-连|lián|even; to connect|même ; relier|〜さえ；つなぐ|~조차; 잇다
-同时|tóngshí|at the same time|en même temps|同時に|동시에
-因此|yīncǐ|therefore|par conséquent|そのため|그러므로
-原来|yuánlái|originally; so it turns out|à l'origine ; en fait|もともと；なんと|원래; 알고 보니
-并且|bìngqiě|and also|et de plus|しかも|또한
-不管|bùguǎn|no matter|peu importe|〜にかかわらず|~에 상관없이
-即使|jíshǐ|even if|même si|たとえ〜でも|설령 ~하더라도
-尽管|jǐnguǎn|although; feel free to|bien que ; ne pas hésiter à|〜だけれども；遠慮なく|비록 ~지만; 얼마든지
-无论|wúlùn|no matter (what, how)|quel que soit|〜であろうと|~을 막론하고
-接着|jiēzhe|next, then|ensuite|続いて|이어서
-要是|yàoshi|if|si|もし|만약
-否则|fǒuzé|otherwise|sinon|さもなければ|그렇지 않으면
-不仅|bùjǐn|not only|non seulement|〜だけでなく|~뿐만 아니라
-既然|jìrán|since (given that)|puisque|〜である以上|기왕 ~한 이상
-既|jì|both … and; since|à la fois ; puisque|〜でもあり；〜である以上|~할 뿐 아니라; ~한 이상
-然而|rán'ér|however|cependant|しかしながら|그러나
-只好|zhǐhǎo|to have no choice but|ne pouvoir que|〜するしかない|할 수 없이
-不论|búlùn|no matter|peu importe|〜を問わず|~을 막론하고
-此外|cǐwài|besides|en outre|このほか|이 밖에
-其次|qícì|next, secondly|ensuite|次に|그다음
-不光|bùguāng|not only|non seulement|〜だけでなく|~뿐만 아니라 (구어)
-差点儿|chàdiǎnr|almost (but not)|faillir|もう少しで|하마터면
-与|yǔ|and; with (written)|et ; avec (écrit)|〜と（書き言葉）|~와 (문어)
-当|dāng|when; to serve as|quand ; servir de|〜のとき；〜になる|~할 때; ~가 되다
-之|zhī|(written form of 的)|(forme écrite de 的)|〜の（書き言葉）|~의 (문어)
-场|chǎng|(measure word for games, shows); field|(classificateur : matchs, spectacles) ; terrain|〜回（試合・公演）；場|번 (경기·공연); 장소
-通过|tōngguò|through; to pass|par le biais de ; passer|〜を通して；通過する|~을 통해; 통과하다
-由|yóu|by; from|par ; de|〜によって；〜から|~에 의해; ~로부터
-作为|zuòwéi|as (in the role of)|en tant que|〜として|~로서
-道|dào|(measure word for questions, dishes)|(classificateur : questions, plats)|〜問、〜品|문제, 요리의 양사
-对于|duìyú|regarding|en ce qui concerne|〜に対して|~에 대해
-自|zì|from; self|de ; soi|〜から；自分|~로부터; 스스로
-首|shǒu|(measure word for songs, poems)|(classificateur : chansons, poèmes)|〜曲、〜首|곡, 수 (노래·시 양사)
-按|àn|to press; according to|appuyer ; selon|押す；〜に従って|누르다; ~에 따라
-座|zuò|(measure word for buildings, mountains)|(classificateur : bâtiments, montagnes)|〜棟、〜座|채, 좌 (건물·산 양사)
-由于|yóuyú|because of|en raison de|〜のために（理由）|~때문에
-按照|ànzhào|according to|selon|〜に従って|~에 따라
-顿|dùn|(measure word for meals)|(classificateur : repas)|〜回（食事）|끼 (식사 양사)
-幅|fú|(measure word for pictures)|(classificateur : tableaux)|〜枚、〜幅（絵）|폭 (그림 양사)
-篇|piān|(measure word for articles, essays)|(classificateur : articles, textes)|〜編|편 (글 양사)
-随着|suízhe|along with|avec, au fur et à mesure|〜につれて|~에 따라
-趟|tàng|(measure word for trips)|(classificateur : trajets)|〜回（往復）|번 (왕복 양사)
-球迷|qiúmí|(ball game) fan|fan (de sport)|サッカーファンなど|축구·농구 팬
-棵|kē|(measure word for trees)|(classificateur : arbres)|〜本（木）|그루
-一切|yíqiè|everything|tout|すべて|일체, 모든 것
-任何|rènhé|any|n'importe quel|いかなる|어떠한
-此|cǐ|this (written)|ce, ceci (écrit)|これ（書き言葉）|이 (문어)
-其中|qízhōng|among them|parmi eux|その中|그중
-另|lìng|another|autre|別の|다른
-另外|lìngwài|in addition|en outre|そのほか|그 밖에
+却|què|but, yet|pourtant|ところが|오히려, 그러나|aber, jedoch
+不过|búguò|but; only|mais ; seulement|ただし；〜にすぎない|그런데; ~에 불과하다|aber; nur
+连|lián|even; to connect|même ; relier|〜さえ；つなぐ|~조차; 잇다|sogar; verbinden
+同时|tóngshí|at the same time|en même temps|同時に|동시에|gleichzeitig
+因此|yīncǐ|therefore|par conséquent|そのため|그러므로|deshalb
+原来|yuánlái|originally; so it turns out|à l'origine ; en fait|もともと；なんと|원래; 알고 보니|ursprünglich; ach so, also doch
+并且|bìngqiě|and also|et de plus|しかも|또한|und außerdem
+不管|bùguǎn|no matter|peu importe|〜にかかわらず|~에 상관없이|egal, ob
+即使|jíshǐ|even if|même si|たとえ〜でも|설령 ~하더라도|selbst wenn
+尽管|jǐnguǎn|although; feel free to|bien que ; ne pas hésiter à|〜だけれども；遠慮なく|비록 ~지만; 얼마든지|obwohl; ruhig, ohne Bedenken
+无论|wúlùn|no matter (what, how)|quel que soit|〜であろうと|~을 막론하고|egal (was, wie)
+接着|jiēzhe|next, then|ensuite|続いて|이어서|danach, dann
+要是|yàoshi|if|si|もし|만약|wenn, falls
+否则|fǒuzé|otherwise|sinon|さもなければ|그렇지 않으면|sonst
+不仅|bùjǐn|not only|non seulement|〜だけでなく|~뿐만 아니라|nicht nur
+既然|jìrán|since (given that)|puisque|〜である以上|기왕 ~한 이상|da (ja)
+既|jì|both … and; since|à la fois ; puisque|〜でもあり；〜である以上|~할 뿐 아니라; ~한 이상|sowohl … als auch; da
+然而|rán'ér|however|cependant|しかしながら|그러나|jedoch
+只好|zhǐhǎo|to have no choice but|ne pouvoir que|〜するしかない|할 수 없이|nicht anders können als
+不论|búlùn|no matter|peu importe|〜を問わず|~을 막론하고|egal, gleichgültig
+此外|cǐwài|besides|en outre|このほか|이 밖에|außerdem
+其次|qícì|next, secondly|ensuite|次に|그다음|zweitens, als Nächstes
+不光|bùguāng|not only|non seulement|〜だけでなく|~뿐만 아니라 (구어)|nicht nur
+差点儿|chàdiǎnr|almost (but not)|faillir|もう少しで|하마터면|beinahe (aber nicht)
+与|yǔ|and; with (written)|et ; avec (écrit)|〜と（書き言葉）|~와 (문어)|und; mit (schriftlich)
+当|dāng|when; to serve as|quand ; servir de|〜のとき；〜になる|~할 때; ~가 되다|als, wenn; dienen als
+之|zhī|(written form of 的)|(forme écrite de 的)|〜の（書き言葉）|~의 (문어)|(schriftliche Form von 的)
+场|chǎng|(measure word for games, shows); field|(classificateur : matchs, spectacles) ; terrain|〜回（試合・公演）；場|번 (경기·공연); 장소|(Zählwort für Spiele, Vorstellungen); das Feld
+通过|tōngguò|through; to pass|par le biais de ; passer|〜を通して；通過する|~을 통해; 통과하다|durch; bestehen
+由|yóu|by; from|par ; de|〜によって；〜から|~에 의해; ~로부터|von; aus
+作为|zuòwéi|as (in the role of)|en tant que|〜として|~로서|als (in der Rolle)
+道|dào|(measure word for questions, dishes)|(classificateur : questions, plats)|〜問、〜品|문제, 요리의 양사|(Zählwort für Fragen, Gerichte)
+对于|duìyú|regarding|en ce qui concerne|〜に対して|~에 대해|was … betrifft
+自|zì|from; self|de ; soi|〜から；自分|~로부터; 스스로|von, seit; selbst
+首|shǒu|(measure word for songs, poems)|(classificateur : chansons, poèmes)|〜曲、〜首|곡, 수 (노래·시 양사)|(Zählwort für Lieder, Gedichte)
+按|àn|to press; according to|appuyer ; selon|押す；〜に従って|누르다; ~에 따라|drücken; gemäß
+座|zuò|(measure word for buildings, mountains)|(classificateur : bâtiments, montagnes)|〜棟、〜座|채, 좌 (건물·산 양사)|(Zählwort für Gebäude, Berge)
+由于|yóuyú|because of|en raison de|〜のために（理由）|~때문에|wegen, aufgrund
+按照|ànzhào|according to|selon|〜に従って|~에 따라|gemäß, nach
+顿|dùn|(measure word for meals)|(classificateur : repas)|〜回（食事）|끼 (식사 양사)|(Zählwort für Mahlzeiten)
+幅|fú|(measure word for pictures)|(classificateur : tableaux)|〜枚、〜幅（絵）|폭 (그림 양사)|(Zählwort für Bilder)
+篇|piān|(measure word for articles, essays)|(classificateur : articles, textes)|〜編|편 (글 양사)|(Zählwort für Artikel, Aufsätze)
+随着|suízhe|along with|avec, au fur et à mesure|〜につれて|~에 따라|mit, im Zuge von
+趟|tàng|(measure word for trips)|(classificateur : trajets)|〜回（往復）|번 (왕복 양사)|(Zählwort für Fahrten)
+球迷|qiúmí|(ball game) fan|fan (de sport)|サッカーファンなど|축구·농구 팬|der Fan (Ballsport)
+棵|kē|(measure word for trees)|(classificateur : arbres)|〜本（木）|그루|(Zählwort für Bäume)
+一切|yíqiè|everything|tout|すべて|일체, 모든 것|alles
+任何|rènhé|any|n'importe quel|いかなる|어떠한|jeder beliebige, irgendein
+此|cǐ|this (written)|ce, ceci (écrit)|これ（書き言葉）|이 (문어)|dies (schriftlich)
+其中|qízhōng|among them|parmi eux|その中|그중|darunter
+另|lìng|another|autre|別の|다른|ein anderer
+另外|lìngwài|in addition|en outre|そのほか|그 밖에|außerdem
