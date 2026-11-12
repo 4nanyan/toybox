@@ -574,14 +574,26 @@ def live_levels():
     for m in re.finditer(r"makeParts\('(sentences/|chinese/study/)', '([^']+)', (\{[^}]*\}|SENT_PARTS)", src):
         app, level, counts = m.group(1), m.group(2), m.group(3)
         kinds = None if counts == 'SENT_PARTS' else re.findall(r'(\w+):\s*\[', counts)
-        if (level, app) not in [(l, a) for l, a, _ in out]:
+        done = [i for i, (l, a, _) in enumerate(out) if (l, a) == (level, app)]
+        if not done:
             out.append((level, app, kinds))
+        elif out[done[0]][2] is not None:
+            # A step listing parts from two sets (English C2: its own words, then the shared C2): all kinds of each
+            out[done[0]] = (level, app, None if kinds is None else out[done[0]][2] + kinds)
     return out
 
 
-def sentence_file(level):
+SHARED_SETS = ('c2', 'idioms', 'writing')
+
+
+def sentence_files(level):
+    """The data files of a sentences level: English and French share their C2, idioms and writing sets
+    (sentences/data/<set>.js); word parts are never shared and live in sentences/data/<level>.js (English C2)."""
     taught, rest = level.split('-', 1)
-    return f'sentences/data/{rest}.js' if taught in ('en', 'fr') and rest in ('c2', 'idioms', 'writing') else f'sentences/data/{level}.js'
+    if taught in ('en', 'fr') and rest in SHARED_SETS:
+        own = f'sentences/data/{level}.js'
+        return [f'sentences/data/{rest}.js'] + ([own] if os.path.exists(os.path.join(ROOT, own)) else [])
+    return [f'sentences/data/{level}.js']
 
 
 def main():
@@ -599,7 +611,7 @@ def main():
     files = []
     for level, app, _ in levels:
         if app == 'sentences/':
-            files.append(sentence_file(level))
+            files += sentence_files(level)
         else:
             d = level[3:]
             files += [f'chinese/{d}/data.js', f'chinese/{d}/reading.js']
@@ -620,10 +632,10 @@ def main():
         if want and level not in want:
             continue
         if app == 'sentences/':
-            D = (data.get(sentence_file(level)) or {}).get('SENTENCES')
-            if not D:
-                continue
-            check_sentences(R, level, D, kinds or list(D['parts']), words_by_level)
+            for f in sentence_files(level):
+                D = (data.get(f) or {}).get('SENTENCES')
+                if D:
+                    check_sentences(R, level, D, [k for k in (kinds or D['parts']) if k in D['parts']], words_by_level)
         else:
             d = level[3:]
             D = (data.get(f'chinese/{d}/data.js') or {}).get('ZH_LEVEL')
