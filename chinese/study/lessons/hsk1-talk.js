@@ -27,6 +27,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '<b>你好</b>는 어디서나 쓰는 인사예요. <b>你好吗？</b>도 있지만 대화를 시작할 때는 잘 쓰지 않아요. 아는 사이끼리는 吃了吗？(밥 먹었어?)나 去哪儿？(어디 가?) 같은 질문이 인사 대신이고, 진지하게 대답하지 않아도 돼요.',
         '나이(<b>多大</b>), 국적(<b>哪国人</b>), 사는 곳을 묻는 건 중국에서는 처음 만난 사이에도 흔한 친근한 관심이에요.',
         '대답을 보세요. 질문을 그대로 쓰고 의문사 자리에 답을 넣어요. 你叫什么名字？ → 我叫…, 你住在哪儿？ → 我住在…. 认识你很高兴이라는 말에는 <b>也</b>를 넣어 认识你我也很高兴이라고 답해요.'
+      ] },
+      de: { h: 'Jemanden kennenlernen', p: [
+        '<b>你好</b> ist das Hallo für alle Fälle. <b>你好吗？</b> gibt es, aber man fängt selten damit an; unter Bekannten ist ein Gruß oft eine Frage danach, was man gerade tut, wie 吃了吗？ oder 去哪儿？, die keine echte Antwort braucht.',
+        'Fragen nach dem Alter (<b>多大</b>), der Herkunft (<b>哪国人</b>) oder dem Wohnort sind in China freundliche Neugier, auch bei jemandem, den man gerade erst kennengelernt hat. Was im Deutschen schnell zu persönlich wirkt, ist hier ganz normal.',
+        'Achte auf die Antworten: Sie greifen die Frage auf und setzen die Antwort ein. 你叫什么名字？ → 我叫…; 你住在哪儿？ → 我住在…. Sagt jemand 认识你很高兴, antworte mit <b>也</b>: 认识你我也很高兴.'
       ] }
     },
     {
@@ -50,6 +55,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '중국어에는 "형제", "자매"를 한 단어로 뭉뚱그리는 말이 없고, <b>哥哥</b>(형·오빠), <b>弟弟</b>(남동생), <b>姐姐</b>(누나·언니), <b>妹妹</b>(여동생)로 나눠 말해요.',
         '어떤 질문에나 쓰는 "네"가 없어요. 동사로 대답해요: 是 / 不是, 有 / 没有. "형(오빠) 있어요?"에는 <b>没有</b>라고 하고, 不有라고 하지 않아요.',
         '가족 수는 几个人도 되고 几口人도 많이 써요(口로 식구 수를 세요). <b>做什么工作</b>는 직업을 묻는 말이에요.'
+      ] },
+      de: { h: 'Familie: älter oder jünger, und Ja oder Nein', p: [
+        'Chinesisch hat kein einzelnes Wort für „Bruder“ oder „Schwester“: <b>哥哥</b> ist ein älterer Bruder, <b>弟弟</b> ein jüngerer, <b>姐姐</b> und <b>妹妹</b> dasselbe für Schwestern.',
+        'Es gibt kein Wort, das wie „ja“ zu jeder Frage passt. Man antwortet mit dem Verb: 是 / 不是, 有 / 没有. Auf „Hast du einen älteren Bruder?“ heißt die Antwort <b>没有</b>, nie 不有.',
+        'Um zu fragen, wie viele Personen zu einer Familie gehören, passt 几个人, und 几口人 ist ebenfalls sehr üblich (口, ein Mund, zählt Personen in einem Haushalt). <b>做什么工作</b> fragt nach dem Beruf.'
       ] }
     },
     {
@@ -73,6 +83,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '대답은 의문사 자리에 그대로 넣어요. 现在<b>几点</b>？ → 现在<b>八点半</b>. 今天<b>星期几</b>？ → 今天<b>星期五</b>.',
         '요일은 번호로 말해요. 星期一가 월요일이고 星期六가 토요일, 일요일은 <b>星期天</b>(또는 星期日)이에요. 날짜는 큰 단위부터: 十月三十一号.',
         '시간을 나타내는 말은 동사 앞에 와요: 我早上九点<b>上班</b>.'
+      ] },
+      de: { h: 'Uhrzeit und Datum', p: [
+        'Antworten ersetzen das Fragewort an derselben Stelle: 现在<b>几点</b>？ → 现在<b>八点半</b>. 今天<b>星期几</b>？ → 今天<b>星期五</b>.',
+        'Wochentage sind nummeriert: 星期一 ist Montag, bis 星期六 für Samstag; Sonntag ist <b>星期天</b> (oder 星期日). Daten gehen vom Großen zum Kleinen: 十月三十一号. Und <b>八点半</b> ist 8:30, auf Deutsch „halb neun“, nicht 九点半.',
+        'Ein Zeitwort steht vor dem Verb: 我早上九点<b>上班</b>, nicht dahinter wie oft im Deutschen („ich fange um neun an“).'
       ] }
     },
     {
@@ -96,6 +111,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '직원은 보통 <b>几位？</b>(몇 분이세요?)나 你们几个人？으로 시작해요. 인원수로 대답하면 돼요: 我们两个人.',
         '주문할 때는 <b>要</b>(~로 할게요)나 <b>请给我…</b>(~ 주세요)가 자연스러워요. 음식은 보통 테이블 전체가 나눠 먹어서, 你也吃一点儿吧(너도 좀 먹어 봐)는 다정한 말이에요.',
         '더 필요 없으면 <b>不要了，谢谢</b>. 계산할 때는 多少钱？이면 어디서나 통하고, 식당에서는 买单이나 结账도 많이 들려요.'
+      ] },
+      de: { h: 'Essen gehen', p: [
+        'Das Personal fragt meist zuerst <b>几位？</b> (wie viele Personen, höflich) oder 你们几个人？. Antworte mit der Zahl: 我们两个人.',
+        'Zum Bestellen sind <b>要</b> („wir nehmen“) und <b>请给我…</b> („bitte geben Sie mir …“) beide natürlich. Die Gerichte teilt meist der ganze Tisch, deshalb ist 你也吃一点儿吧 („nimm dir auch etwas“) ein freundlicher Satz.',
+        'Wenn du nichts mehr möchtest, sag <b>不要了，谢谢</b>. Für die Rechnung passt 多少钱？ überall; im Restaurant hört man auch 买单 oder 结账.'
       ] }
     },
     {
@@ -119,6 +139,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '값은 "가격 + 수량" 순서로 자주 말해요: <b>三块钱一个</b>(한 개에 3위안). 말할 때 돈은 <b>块</b>이고, 元은 글말이에요.',
         '<b>太贵了</b>(너무 비싸요)는 시장 노점에서 흥정을 시작하는 말이에요. 슈퍼나 체인점은 정가예요. <b>有大一点儿的吗？</b>는 "좀 더 큰 거 있어요?"예요.',
         '동사를 겹치면 말이 부드러워져요: <b>你看看</b>(한번 봐 봐요). 卖(팔다)는 买(사다) 위에 十이 붙은 글자이고 성조도 달라요(mài, mǎi). 잘 듣고 잘 보세요.'
+      ] },
+      de: { h: 'Einkaufen', p: [
+        'Preise nennt man oft als Preis + Menge: <b>三块钱一个</b>, „drei Yuan das Stück“. Gesprochen heißt das Geld <b>块</b>; 元 ist die Schriftform.',
+        'Mit <b>太贵了</b> beginnt das Handeln am Marktstand; in Supermärkten und Ladenketten sind die Preise fest. <b>有大一点儿的吗？</b> fragt nach einem größeren: 大一点儿 = „ein bisschen größer“.',
+        'Ein verdoppeltes Verb klingt weicher: <b>你看看</b>, „schau mal“. 卖 (verkaufen) ist 买 (kaufen) mit 十 obendrauf, und die Töne unterscheiden sich (mài, mǎi): Hör und schau genau hin.'
       ] }
     }
   ],
@@ -145,6 +170,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '<b>请问</b>(실례합니다)으로 시작해서 在哪儿이나 在哪里로 물어요. 장소는 랜드마크를 기준으로 말해요: <b>饭店的后边</b>(식당 뒤), 前边은 앞.',
         '前边就有一个의 <b>就</b>는 "바로 거기"라는 느낌으로, 가깝다는 뜻이에요.',
         '<b>还是</b>는 질문에서 "A야 B야?"를 물어요: 坐火车去还是开车去？ 대답은 하나를 고르고, 흔히 吧를 붙여 제안해요.'
+      ] },
+      de: { h: 'Nach dem Weg fragen', p: [
+        'Beginne mit <b>请问</b> („darf ich fragen“) und frag mit 在哪儿 oder 在哪里. Orte beschreibt man von einem Bezugspunkt aus: <b>饭店的后边</b>, „hinter dem Restaurant“; 前边 ist davor.',
+        '<b>就</b> in 前边就有一个 heißt „gleich da“: Es ist ganz nah.',
+        '<b>还是</b> bietet in einer Frage eine Wahl an: 坐火车去还是开车去？ Die Antwort wählt eins davon, oft mit 吧 als Vorschlag.'
       ] }
     },
     {
@@ -168,6 +198,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '선생님은 "성 + <b>老师</b>"로 불러요: 王老师. 존중받는 여러 전문직에도 써요.',
         '<b>我写给你看</b>은 편리한 형태예요: 동사 + 给你看 = "해서 보여 줄게".',
         '<b>觉得</b>는 의견을 말할 때 써요: 我觉得汉语很好玩儿. 学校的饭店은 학교 식당을 뜻해요(보통 쓰는 말 食堂은 HSK 1 범위 밖이에요).'
+      ] },
+      de: { h: 'In der Schule', p: [
+        'Lehrkräfte spricht man mit Familienname + <b>老师</b> an: 王老师. So redet man auch viele angesehene Fachleute an.',
+        '<b>我写给你看</b> ist ein praktisches Muster: Verb + 给你看, „ich mache es dir vor“.',
+        '<b>觉得</b> drückt eine Meinung aus: 我觉得汉语很好玩儿. 学校的饭店 versteht man als die Mensa der Schule (食堂 ist das übliche Wort, liegt aber außerhalb von HSK 1).'
       ] }
     },
     {
@@ -191,6 +226,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '형용사나 동사를 不를 사이에 두고 두 번 말해도 예/아니요 질문이 돼요: <b>冷不冷？</b>(추워?). 이 형태에는 吗를 붙이지 않아요.',
         '<b>有点儿冷</b>은 가벼운 불평이에요. <b>多穿一点儿衣服</b>(옷 더 껴입어) 같은 걱정해 주는 말은 마음을 표현하는 아주 흔한 방법이에요.',
         '<b>是啊</b>는 상대 말에 맞장구치는 말이에요. 下雨, 下雪에는 下(내리다)를 써요.'
+      ] },
+      de: { h: 'Wetter', p: [
+        'Eine Ja-Nein-Frage kann man auch bilden, indem man das Adjektiv oder Verb mit 不 dazwischen wiederholt: <b>冷不冷？</b> (ist es kalt?). Sie bekommt nie 吗.',
+        '<b>有点儿冷</b> ist eine milde Klage. Ein fürsorglicher Rat wie <b>多穿一点儿衣服</b> („zieh dir mehr an“) ist eine sehr übliche Art zu zeigen, dass einem jemand am Herzen liegt.',
+        '<b>是啊</b> stimmt dem Gesagten herzlich zu. 下雨 und 下雪 verwenden 下, „herunterkommen“.'
       ] }
     },
     {
@@ -214,6 +254,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '전화에서 <b>喂</b>는 "여보세요"예요. 사전에는 wèi로 나오지만, 전화에서는 보통 올라가는 wéi로 말해요.',
         '전화번호는 한 자리씩 읽고, 1은 七 qī와 헷갈리지 않게 <b>yāo</b>로 읽을 때가 많아요.',
         '<b>在…呢</b>는 지금 하고 있는 일이에요: 我在家看书呢. 听不见은 "안 들려요"로, 동사 + 不 + 결과 형태예요.'
+      ] },
+      de: { h: 'Am Telefon', p: [
+        'Am Telefon heißt <b>喂</b> „hallo?“ und wird meist mit steigendem Ton gesagt, wéi, auch wenn Wörterbücher wèi angeben.',
+        'Telefonnummern liest man Ziffer für Ziffer, und die 1 liest man meist <b>yāo</b>, damit man sie nicht mit 七 qī verwechselt.',
+        '<b>在…呢</b> sagt, was jemand gerade tut: 我在家看书呢. 听不见 heißt „ich kann nichts hören“: Verb + 不 + Ergebnis.'
       ] }
     },
     {
@@ -237,6 +282,11 @@ window.ZH_TALK_LESSONS.hsk1 = [
         '<b>吧</b>를 붙이면 제안이 돼요: 我们去看电影吧. 좋으면 <b>好啊</b>, 그리고 자세히: 几点见？',
         '정중하게 거절할 때는 그냥 不라고 하지 않고 이유를 덧붙여요: <b>不了，我今天有点儿忙</b>.',
         '对不起 하며 약속을 취소하면, 다정한 대답은 <b>没关系</b>예요. 再를 써서 다음 계획을 덧붙이곤 해요: 我们明天再去.'
+      ] },
+      de: { h: 'Verabredungen', p: [
+        '<b>吧</b> macht aus einem Satz einen Vorschlag: 我们去看电影吧. Sag mit <b>好啊</b> zu und frag nach den Einzelheiten: 几点见？',
+        'Ein höfliches Nein nennt einen Grund statt eines knappen 不: <b>不了，我今天有点儿忙</b>.',
+        'Sagt jemand mit 对不起 ab, ist die freundliche Antwort <b>没关系</b>, oft mit einem neuen Plan mit 再: 我们明天再去.'
       ] }
     }
   ]

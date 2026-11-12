@@ -2,6 +2,7 @@
 
 Writes chinese/data/goals.js (read by the study app) and the PART_GOALS block in shared/toybox.js
 (read by the course and level pages). Run from the repository root: python3 chinese/tools/build_goals.py
+German (de) is optional: two more texts at the end of a line, "why" and then "can".
 """
 import json, re
 
@@ -21,13 +22,15 @@ for l in open(SRC, encoding='utf-8'):
         continue
     key, ex, *f = l.split('|')
     set_id, kind, n = key.split(' ')
-    assert len(f) == 8 and all(x.strip() for x in f), ('8 texts needed', key)
+    assert len(f) in (8, 10) and all(x.strip() for x in f), ('8 texts needed (10 with German)', key)
     assert set_id in sizes and kind in sizes[set_id] and 1 <= int(n) <= sizes[set_id][kind], ('no such part', key)
-    why = dict(zip(LANGS, f[:4]))
+    why, can = dict(zip(LANGS, f[:4])), dict(zip(LANGS, f[4:8]))
+    if len(f) == 10:
+        why['de'], can['de'] = f[8], f[9]
     assert all(('{ex}' in w) == bool(ex) for w in why.values()), ('{ex} in every "why" when there is an example', key)
     parts = goals.setdefault(set_id, {}).setdefault(kind, [None] * sizes[set_id][kind])
     assert parts[int(n) - 1] is None, ('twice', key)
-    parts[int(n) - 1] = {'ex': ex, 'why': why, 'can': dict(zip(LANGS, f[4:]))}
+    parts[int(n) - 1] = {'ex': ex, 'why': why, 'can': can}
 for set_id, kinds in goals.items():
     for kind, parts in kinds.items():
         assert all(parts), ('give every part of a kind a goal, or none', set_id, kind)
