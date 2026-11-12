@@ -1,7 +1,7 @@
 # Hand-written part names; they replace the names build_level.py makes from themes and situations.
-# "<set> <kind> <part number>|en|fr|zh-Hans|ja|ko". Part numbers follow the "=== part" lines of the source.
-zh-hsk1 talk 1|Meeting, eating, shopping|Rencontres, repas, achats|认识、吃饭、买东西|出会い・食事・買い物|만남, 식사, 쇼핑
-zh-hsk1 talk 2|Directions, weather and plans|Chemin, météo et projets|问路、天气和约会|道案内・天気・約束|길 찾기, 날씨, 약속
+# "<set> <kind> <part number>|en|fr|zh-Hans|ja|ko[|de]". Part numbers follow the "=== part" lines of the source.
+zh-hsk1 talk 1|Meeting, eating, shopping|Rencontres, repas, achats|认识、吃饭、买东西|出会い・食事・買い物|만남, 식사, 쇼핑|Kennenlernen, Essen, Einkaufen
+zh-hsk1 talk 2|Directions, weather and plans|Chemin, météo et projets|问路、天气和约会|道案内・天気・約束|길 찾기, 날씨, 약속|Wege, Wetter und Verabredungen
 zh-hsk2 words 1|Family, body and everyday things|Famille, corps et quotidien|家人、身体和日常|家族・体・日常|가족, 몸, 일상
 zh-hsk2 words 2|Directions, travel and time|Directions, voyages et temps|方位、出行和时间|方向・移動・時間|방향, 이동, 시간
 zh-hsk2 words 3|Coming, going and colours|Aller, venir et couleurs|来去动作和颜色|行き来する動作と色|오가는 동작과 색깔

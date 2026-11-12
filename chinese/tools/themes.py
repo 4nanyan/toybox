@@ -3,17 +3,18 @@
 Used by group_words.py (which sorts a level's words into themed parts) and build_level.py (which turns the
 "=== part: <theme>" lines of a words file into part names). A theme that fills several parts is numbered
 (Work and business 1, 2, …). Grammar parts use the g-… names; HSK 1 has its own names.
+German (de) is an optional sixth name, the last in LANGS: a name without it gives no "de" key (pages show English).
 """
 import os, re
 
 NAMES = {
     # HSK 1 (hand-grouped)
-    'who': ('Who, what, where', 'Qui, quoi, où', '谁、什么、哪儿', 'だれ・なに・どこ', '누가, 무엇을, 어디서'),
-    'small': ('Small words, big jobs', 'Petits mots, grands rôles', '小词大用', '小さな言葉、大きな役割', '작지만 꼭 필요한 말'),
-    'numbers': ('Numbers, time and weather', 'Nombres, heures et météo', '数字、时间和天气', '数字・時間・天気', '숫자, 시간, 날씨'),
-    'family': ('Family, friends and school', 'Famille, amis et école', '家人、朋友和学校', '家族・友だち・学校', '가족, 친구, 학교'),
-    'life': ('Work, home and getting around', 'Travail, maison et transports', '工作、家里和出行', '仕事・家・移動', '일, 집, 이동'),
-    'meals': ('Food, shopping and good manners', 'Repas, achats et politesse', '吃饭、购物和礼貌用语', '食事・買い物・あいさつ', '음식, 쇼핑, 예의 표현'),
+    'who': ('Who, what, where', 'Qui, quoi, où', '谁、什么、哪儿', 'だれ・なに・どこ', '누가, 무엇을, 어디서', 'Wer, was, wo'),
+    'small': ('Small words, big jobs', 'Petits mots, grands rôles', '小词大用', '小さな言葉、大きな役割', '작지만 꼭 필요한 말', 'Kleine Wörter, große Wirkung'),
+    'numbers': ('Numbers, time and weather', 'Nombres, heures et météo', '数字、时间和天气', '数字・時間・天気', '숫자, 시간, 날씨', 'Zahlen, Uhrzeit und Wetter'),
+    'family': ('Family, friends and school', 'Famille, amis et école', '家人、朋友和学校', '家族・友だち・学校', '가족, 친구, 학교', 'Familie, Freunde und Schule'),
+    'life': ('Work, home and getting around', 'Travail, maison et transports', '工作、家里和出行', '仕事・家・移動', '일, 집, 이동', 'Arbeit, Zuhause und unterwegs'),
+    'meals': ('Food, shopping and good manners', 'Repas, achats et politesse', '吃饭、购物和礼貌用语', '食事・買い物・あいさつ', '음식, 쇼핑, 예의 표현', 'Essen, Einkaufen und Höflichkeit'),
     # Themes for HSK 2-6
     'people': ('People and relationships', 'Les gens et les relations', '人与关系', '人と人間関係', '사람과 관계'),
     'body': ('Body and health', 'Corps et santé', '身体与健康', '体と健康', '몸과 건강'),
@@ -48,7 +49,7 @@ NAMES = {
     'logic': ('Linking ideas', 'Relier les idées', '连接观点', '考えをつなぐ', '생각을 잇는 말'),
     'grammar': ('Prepositions and particles', 'Prépositions et particules', '介词与助词', '前置詞と助詞', '전치사와 조사'),
     # Grammar parts
-    'g-first': ('First sentence patterns', 'Premières structures', '最基础的句型', 'はじめての文型', '첫 문장 패턴'),
+    'g-first': ('First sentence patterns', 'Premières structures', '最基础的句型', 'はじめての文型', '첫 문장 패턴', 'Die ersten Satzmuster'),
     'g-core': ('Core patterns', 'Structures essentielles', '核心句型', '基本の文型', '핵심 문형'),
     'g-more': ('More patterns and nuance', 'Plus de structures et de nuances', '更多句型与语气', '文型とニュアンス', '더 많은 문형과 뉘앙스'),
     # Idioms
@@ -57,7 +58,7 @@ NAMES = {
     'cy-wisdom': ('Situations and wisdom', 'Situations et sagesse', '处境与智慧', '状況と知恵', '상황과 지혜'),
     'cy-sayings': ('Everyday sayings and slang', 'Dictons et argot du quotidien', '日常俗语和口语', '日常のことわざと口語', '일상 속담과 구어'),
 }
-LANGS = ('en', 'fr', 'zh-Hans', 'ja', 'ko')
+LANGS = ('en', 'fr', 'zh-Hans', 'ja', 'ko', 'de')
 
 # Short names, joined when one part holds several small themes (Food · Home · Money)
 SHORT = {
@@ -96,17 +97,17 @@ def title(themes, samples=''):
     parts), several small themes by their short names joined with a middle dot."""
     if len(themes) == 1 and '#' in themes[0]:
         th, k = themes[0].split('#'); t, st = NAMES[th], STAGE[min(int(k), 3) - 1]
-        return {l: f'{t[i]} · {st[i]}' for i, l in enumerate(LANGS)}
+        return {l: f'{t[i]} · {st[i]}' for i, l in enumerate(LANGS) if i < min(len(t), len(st))}
     if len(themes) == 1:
         t = NAMES[themes[0]]
-        return {l: (f'{t[i]} · {samples}' if samples else t[i]) for i, l in enumerate(LANGS)}
-    return {l: ' · '.join(SHORT[x][i] for x in themes) for i, l in enumerate(LANGS)}
+        return {l: (f'{t[i]} · {samples}' if samples else t[i]) for i, l in enumerate(LANGS) if i < len(t)}
+    return {l: ' · '.join(SHORT[x][i] for x in themes) for i, l in enumerate(LANGS) if all(i < len(SHORT[x]) for x in themes)}
 
 
 def name(theme, number=None):
     """Part name in every language; number is added when a theme fills several parts."""
     t = NAMES[theme]
-    return {l: (f'{t[i]} {number}' if number else t[i]) for i, l in enumerate(LANGS)}
+    return {l: (f'{t[i]} {number}' if number else t[i]) for i, l in enumerate(LANGS) if i < len(t)}
 
 
 # Keywords in the English meaning, first match wins (more specific themes first)

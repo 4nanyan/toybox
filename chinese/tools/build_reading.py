@@ -3,11 +3,13 @@
 Writes chinese/hsk<N>/reading.js (window.ZH_READING). Every Chinese character must come from the level's word
 list (or a lower one) or a listed name, and every pinyin line must have one syllable per character.
 Run from the repository root: python3 chinese/tools/build_reading.py 1
+German (de) is an optional last column of every line with translations (@part, @text, @tr and the questions):
+titles and texts get a "de" key, a question's translations [en, fr, ja, ko] get de as a fifth entry.
 """
 import json, re, sys
 
 n = int(sys.argv[1])
-LANGS = ['en', 'fr', 'ja', 'ko']
+LANGS = ['en', 'fr', 'ja', 'ko', 'de']
 NAMES = {'王小月', '李明'}
 known = set()
 for k in range(1, n + 1):
@@ -34,19 +36,19 @@ for l in open(f'chinese/data/src/hsk{n}-reading.txt', encoding='utf-8'):
     if not l.strip() or l.startswith('#') or l.startswith('==='):
         continue
     if l.startswith('@part '):
-        k, *nm = l[6:].split('|'); assert len(nm) == 5 and all(nm), l[:40]
-        titles.append(dict(zip(['en', 'fr', 'zh-Hans', 'ja', 'ko'], nm)))
+        k, *nm = l[6:].split('|'); assert len(nm) in (5, 6) and all(nm), l[:40]
+        titles.append(dict(zip(['en', 'fr', 'zh-Hans', 'ja', 'ko', 'de'], nm)))
     elif l.startswith('@text '):
-        t, zh, py, *tr = l[6:].split('|'); assert len(tr) == 4, l[:40]
+        t, zh, py, *tr = l[6:].split('|'); assert len(tr) in (4, 5), l[:40]
         check(zh, py, t); texts[t] = {'title': dict(zip(['zh', 'py'] + LANGS, [zh, py] + tr))}
     elif l.startswith('@body '):
         t, zh, py = l[6:].split('|'); check(zh, py, t); texts[t].update(zh=zh, py=py)
     elif l.startswith('@tr '):
-        t, *tr = l[4:].split('|'); assert len(tr) == 4 and all(tr), l[:40]; texts[t]['tr'] = dict(zip(LANGS, tr))
+        t, *tr = l[4:].split('|'); assert len(tr) in (4, 5) and all(tr), l[:40]; texts[t]['tr'] = dict(zip(LANGS, tr))
     else:
         t, q, qpy, right, *rest = l.split('|')
         wrong, qtr = rest[:3], rest[3:]
-        assert t in texts and len(wrong) == 3 and len(qtr) == 4 and all(qtr), l[:40]
+        assert t in texts and len(wrong) == 3 and len(qtr) in (4, 5) and all(qtr), l[:40]
         assert len({right, *wrong}) == 4, ('options must differ', l[:40])
         check(q, qpy, q)
         for o in [right, *wrong]:

@@ -13,8 +13,8 @@ What counts as one text:
   column (`@cols` in sentences/src), a conversation context line likewise, and every note, lesson section, part
   goal, part title and reading text that has other languages but no "de";
 - Chinese levels (chinese/<level>/data.js, reading.js, chinese/study/lessons, chinese/data/goals.js): the data
-  rows read meanings by position (LI in chinese/study/index.html has no German position yet), so every meaning,
-  translation, note and hint counts until the data gains a German position (then mark it in POSITIONAL_DE below);
+  rows read meanings by position, and German sits at the END of each row (LI in chinese/study/index.html: de 4;
+  ZH_DE_AT below), so every meaning, translation, note and hint counts whose German entry is missing or empty;
   lessons, goals, titles and reading texts count per object with other languages but no "de";
 - chinese/data/word-notes.js (character notes shared by every Chinese level) is counted on its own line.
 The part names and goals in shared/toybox.js (PART_TITLES, SENT_PARTS, PART_GOALS) are written from these sources
@@ -28,11 +28,14 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LANGS = {'en', 'fr', 'zh-Hans', 'ja', 'ko', 'es'}
-# Chinese data that has gained a German position (none yet): {'hsk1', ...}
-POSITIONAL_DE = set()
-# Texts per row in the Chinese data that are read by position
-ZH_ROW_TEXTS = {'words': 1, 'grammar': 2, 'examples': 1, 'talk': 2, 'initials': 1, 'finals': 1,
-                'idioms': 1, 'phrases': 1, 'expressions': 1, 'address': 1, 'screen': 1}
+# Where German sits in each kind of Chinese data row (at the end, after everything else): one index per text read
+# by position (grammar: translation and note; talk: A and B)
+ZH_DE_AT = {'words': [7], 'grammar': [14, 15], 'examples': [9], 'talk': [14, 15], 'initials': [7], 'finals': [7],
+            'idioms': [6], 'phrases': [6], 'expressions': [6], 'address': [6], 'screen': [6]}
+
+
+def no_de(row, i):
+    return len(row) <= i or not str(row[i] or '').strip()
 COURSE_OF = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'ja': 'Japanese'}
 
 LOADER = r"""
@@ -118,16 +121,20 @@ def chinese_levels(live):
             continue
         D = load(data)['ZH_LEVEL']
         positional = 0
-        if lvl not in POSITIONAL_DE:
-            for kind, per in ZH_ROW_TEXTS.items():
-                positional += per * len(D.get(kind) or [])
-            positional += sum(1 for v in (D.get('gloss') or {}).values() if isinstance(v, list) and any(v[1:]))
-            positional += len(D.get('situations') or {})
+        for kind, at in ZH_DE_AT.items():
+            positional += sum(no_de(r, i) for r in (D.get(kind) or []) for i in at)
+        # Glosses: HSK levels {word: [pinyin, en, fr, ja, ko, de]}, pinyin {character: [en, fr, ja, ko, de]}; only
+        # those with meanings count
+        first = 0 if lvl == 'pinyin' else 1
+        positional += sum(1 for v in (D.get('gloss') or {}).values()
+                          if isinstance(v, list) and any(v[first:first + 4]) and no_de(v, first + 4))
+        positional += sum(no_de(v, 5) for v in (D.get('situations') or {}).values())
         reading_rows, reading_texts = 0, 0
         rpath = os.path.join(ROOT, 'chinese', lvl, 'reading.js')
         if os.path.exists(rpath):
             R = load(os.path.join('chinese', lvl, 'reading.js'))['ZH_READING']
-            reading_rows = 0 if lvl in POSITIONAL_DE else len(R.get('rows') or [])
+            # A question's translations [en, fr, ja, ko, de]
+            reading_rows = sum(no_de(r[5], 4) for r in (R.get('rows') or []))
             reading_texts = keyed_missing(R.get('texts')) + keyed_missing(R.get('titles'))
         lesson = keyed_missing((lessons.get('ZH_GRAMMAR_LESSONS') or {}).get(lvl)) + \
             keyed_missing((lessons.get('ZH_TALK_LESSONS') or {}).get(lvl))

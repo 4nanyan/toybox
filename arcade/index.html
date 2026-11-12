@@ -850,7 +850,7 @@
     const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'arcade-prefs';
     // Versions of the data files, kept in step with the study apps that load them
-    const V_SENT = '2026-11-12.7', V_ZH = '2026-11-12.16';
+    const V_SENT = '2026-11-12.7', V_ZH = '2026-11-12.50';
 
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1435,7 +1435,8 @@
       const items = mineList(c.id).filter(([, b]) => sel.has(b)).map(([id]) => id);
       const fileOf = f => (f.kind === 'sent' ? `../sentences/data/${f.m[1]}.js?v=${V_SENT}` : f.kind === 'script' ? 'data/scripts.js?v=2026-10-31.1' : `../chinese/${f.m[1]}/data.js?v=${V_ZH}`);
       const globalOf = f => (f.kind === 'sent' ? 'SENTENCES' : f.kind === 'script' ? 'ARCADE_SCRIPTS' : 'ZH_LEVEL');
-      const GRAMMAR_TR = { en: 4, fr: 5, ja: 6, ko: 7 };
+      // Grammar rows: translations en, fr, ja, ko at 4-7, German at the end (14)
+      const GRAMMAR_TR = { en: 4, fr: 5, ja: 6, ko: 7, de: 14 };
       for (const id of items) {
         const pk = id.slice(0, id.indexOf('|')), itemKey = id.slice(id.indexOf('|') + 1), f = minePart(pk);
         const url = fileOf(f);
@@ -1452,7 +1453,7 @@
           if (row) rows.push({ pool, row });
         } else if (f.m[2] === 'grammar') {
           const g = (data.grammar || [])[Number(itemKey.slice(1)) - 1];
-          if (g) rows.push({ make: () => ({ label: T.qGap, html: esc(g[1]).replace('＿', '<span class="gap">&nbsp;</span>'), cls: '', sub: g[GRAMMAR_TR[lang] || 4],
+          if (g) rows.push({ make: () => ({ label: T.qGap, html: esc(g[1]).replace('＿', '<span class="gap">&nbsp;</span>'), cls: '', sub: g[GRAMMAR_TR[lang] || 4] || g[4],
             right: g[2], opts: shuffle([g[2], ...g[3]]), laneCls: 'big', lang: 'zh-CN', optLang: 'zh-CN' }) });
         } else {
           const file = f.m[1];
@@ -1509,16 +1510,19 @@
     }
 
     // ---------- Questions ----------
-    // Meaning columns: sentences [en, fr, zh, ja, ko]; Chinese words [hanzi, pinyin, en, fr, ja, ko]
+    // Meaning columns: sentences [en, fr, zh, ja, ko]; Chinese words [hanzi, pinyin, en, fr, ja, ko, traditional, de]
+    // and idioms and spoken words [hanzi, pinyin, en, fr, ja, ko, de]: German sits at the end of the row, and a row
+    // without it (a level without German) reads English
     const SCOL = { en: 0, fr: 1, 'zh-Hans': 2, ja: 3, ko: 4 };
     const ZCOL = { en: 2, fr: 3, ja: 4, ko: 5 };
+    const zcol = (r, chengyu) => (lang === 'de' ? (chengyu ? 6 : 7) : ZCOL[lang] || 2);
     const plain = s => s.replace(/[[\]]/g, '');
     const chunkOf = s => (s.match(/\[([^\]]+)\]/) || [, ''])[1];
     // Chengyu meanings start with the same-character idiom ("一挙両得：…"); questions show only the explanation
-    const meanLang = () => (ZCOL[lang] ? lang : 'en');
+    const meanLang = (r, chengyu) => (ZCOL[lang] || (lang === 'de' && r && r[zcol(r, chengyu)]) ? lang : 'en');
     // Packs made of several kinds of words (idioms, spoken words), in stage order
     const ZH_SETS = { chengyu: ['idioms', 'phrases'], spoken: ['expressions', 'address', 'screen'] };
-    const zhMean = (r, chengyu) => { const m = r[ZCOL[lang] || 2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
+    const zhMean = (r, chengyu) => { const m = r[zcol(r, chengyu)] || r[2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
     // Wrong options: distinct, and never another answer that would also be right (banned)
     function others(pool, right, n, banned) {
       const out = [], seen = new Set([right]);
@@ -1567,8 +1571,8 @@
       return { rows, make: r => {
         const m = zhMean(r, chengyu);
         return Math.random() < 0.5 && !(G && G.rush)
-          ? { label: T.qMeaning, html: esc(r[0]), cls: r[0].length <= 4 ? 'big' : '', sub: r[1], right: m, opts: shuffle([m, ...others(means, m, 3, byHz.get(r[0]))]), laneCls: 'small', lang: 'zh-CN', optLang: meanLang() }
-          : { label: T.qWord, html: esc(m), cls: m.length > 40 ? 'long' : '', sub: '', right: r[0], opts: shuffle([r[0], ...others(hz, r[0], 3, byMean.get(m))]), laneCls: r[0].length <= 4 ? 'big' : '', lang: meanLang(), optLang: 'zh-CN' };
+          ? { label: T.qMeaning, html: esc(r[0]), cls: r[0].length <= 4 ? 'big' : '', sub: r[1], right: m, opts: shuffle([m, ...others(means, m, 3, byHz.get(r[0]))]), laneCls: 'small', lang: 'zh-CN', optLang: meanLang(r, chengyu) }
+          : { label: T.qWord, html: esc(m), cls: m.length > 40 ? 'long' : '', sub: '', right: r[0], opts: shuffle([r[0], ...others(hz, r[0], 3, byMean.get(m))]), laneCls: r[0].length <= 4 ? 'big' : '', lang: meanLang(r, chengyu), optLang: 'zh-CN' };
       } };
     }
 
