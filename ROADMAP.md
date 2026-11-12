@@ -14,7 +14,7 @@ dictation, goals, spaced review):
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-3 | Example parts for HSK 4-6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
-| Spanish | Sounds and spelling; A1; A2; B1; B2 | C1 |
+| Spanish | Sounds and spelling; A1; A2; B1; B2; C1 | C2 |
 | English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4 | N3 |
@@ -844,7 +844,23 @@ Live (complete first level):
   sections with tables and common mistakes, talk 5 and 6, words 3 each, with Latin American notes), a note for every
   grammar and conversation row, a goal for every part. No word of the A1-B1 word parts repeats. Proofread once (16
   fixes) before going live.
-Next: C1, then C2.
+- C1 (`spanish/c1/`, `sentences/src/es-c1*.txt`, live 2026-11-12): German column as B2. Words 6 x 50 (academic
+  and professional language; economy, finance and law; science, health and the environment; politics, history and
+  society; arts, culture and media; abstract verbs, nuanced adjectives, connectors and set phrases), grammar 2 x 40
+  (aunque + indicative or subjunctive, el hecho de que, no es que… sino que, subjunctive formulas, perfect subjunctive,
+  politeness with the conditional, hypotheses without si, the reporter's conditional, probability with the future and
+  conditional (simple and perfect), impersonal se and absolute participles, relatives with prepositions, cuyo, lo
+  cual; por muy… que, aun cuando, si bien, de modo que, de ahí que, a fin de que, con tal de que, so pena de, no fuera
+  que, lo que pasa es que, clefts (fue por eso por lo que) and fronting, periphrases venir/andar + gerund, llevar sin,
+  acabar por, tener + participle, venir a, ser and estar beyond the basics, verbs with fixed prepositions, discourse
+  markers), conversation 2 x 30 (formal debate, negotiation, academic presentations, persuading; tactful criticism,
+  disagreement, irony and understatement, formal requests), reading and listening (6 texts of 290-320 words, 24
+  questions with inference, attitude and purpose: essay on attention, analysis of housing and leaving home, antibiotic
+  resistance, the Transition debate, an exhibition review, an ironic short story), lessons for every part (grammar 10
+  and 9 sections with tables of at most 3 columns and common mistakes per reader's language, talk 6 and 6, words 3
+  each), a note for every grammar and conversation row, a goal for every part. No word of the A1-B2 word parts
+  repeats. Proofread once (12 fixes) before going live.
+Next: C2.
 
 ## Resuming in a new session
 
@@ -874,6 +890,9 @@ continue the next unfinished step." Update the tables above when a step goes liv
   row, a goal for every part; `@cols en de zh-Hans ja ko`. Proofread once (16 fixes) before going live. The step's
   description now names opinions, work, media and feelings.
 
+- 2026-11-12 (UTC), Spanish C1 written, proofread (12 fixes) and live (`spanish/c1/`; see the Spanish section). Tested
+  in Chromium (390 x 844, en, zh-Hans, zh-Hant, ja, ko): level and course pages, every part (lesson, cards, practice),
+  review with seeded C1 items, the level test through C1, no console errors. Next for Spanish: C2.
 - 2026-11-11 (UTC), English A2 live (`english/a2/`, `sentences/src/en-a2*.txt`): words 6 x 50 (travel and transport;
   health and the body; shopping, money and services; work and school; home, town and nature; useful verbs, adjectives
   and linking words; no word of the A1 word parts repeats), grammar 2 x 40 (past simple regular and irregular, past
@@ -942,8 +961,8 @@ continue the next unfinished step." Update the tables above when a step goes liv
 ### Drafts saved 2026-11-12 (UTC)
 
 Work stopped mid-way (usage limit) and saved, not linked and not proofread, on branch `claude/pensive-mendel-rslwwy`
-(one commit on top of main): Spanish C1 (`sentences/src/es-c1.txt`, reading; lessons and notes missing), English B1
-(`en-b1.txt`, notes, reading; lessons missing), Japanese N4 (superseded: N4 is live), TOPIK 5
+(one commit on top of main): Spanish C1 (superseded: C1 is live), English B1
+(superseded: B1 is live), Japanese N4 (superseded: N4 is live), TOPIK 5
 (`ko-topik5.txt`, reading; notes and lessons missing). (Its HSK 3 example chunk and build_level.py fix are superseded:
 HSK 3 examples are live and build_level.py drops an empty `soon: []`.) Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
