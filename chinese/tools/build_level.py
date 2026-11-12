@@ -2,12 +2,18 @@
 
 Usage (from the repo root): python3 chinese/tools/build_level.py <N> <number of word parts>
 Needs: pip install pypinyin (for sentence pinyin of words outside the HSK lists).
-Sources: hsk<N>-words.txt  hanzi|pinyin|en|fr|ja|ko, in the order of chinese/data/hsk<N>.tsv
-         hsk<N>-grammar.txt pattern|sentence with ＿|answer|wrong,wrong,wrong|en|fr|ja|ko|note en|note fr|note ja|note ko
+Sources: hsk<N>-words.txt  hanzi|pinyin|en|fr|ja|ko[|de], in the order of chinese/data/hsk<N>.tsv
+         hsk<N>-grammar.txt pattern|sentence with ＿|answer|wrong,wrong,wrong|en|fr|ja|ko|note en|note fr|note ja|note ko[|de|note de]
                             "=== part" starts a new part; new patterns go at the end, since saved progress
                             and the review know grammar cards by position (g1, g2, …)
-         hsk<N>-talk.txt    (optional) everyday exchanges, one per line: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko
-                            situations first: @id|Chinese|en|fr|ja|ko; "=== part" starts a new part
+         hsk<N>-talk.txt    (optional) everyday exchanges, one per line: situation|A|B|A en|B en|A fr|B fr|A ja|B ja|A ko|B ko[|A de|B de]
+                            situations first: @id|Chinese|en|fr|ja|ko[|de]; "=== part" starts a new part
+         hsk<N>-examples.txt (optional) word|sentence|en|fr|ja|ko[|de], one per word in word order
+German (de) is an optional last column in every source. It goes at the END of each built row (words [..., traditional,
+de], grammar [..., tiles, de, note de], examples [..., tiles, de], talk [..., B tiles, A de, B de], situations
+[..., ko, de], gloss [..., ko, de]), never in French's place, so data without German keeps its exact shape and
+readers fall back to English where a German entry is missing or empty. A level gets German positions only when
+its words file has the de column.
 It checks the order, field counts and that no answer still shows in its sentence, fixes the
 TSV readings, and adds the level to shared/toybox.js if the step has no href yet.
 """
@@ -32,7 +38,11 @@ for l in wl:
         if not wparts: wparts.append([[], 0])
         wparts[-1][1]+=1
 wbreaks=[c for _, c in wparts]
-bad=[w for w in W if len(w)!=6]; assert not bad, bad
+bad=[w for w in W if len(w) not in (6, 7)]; assert not bad, bad
+# German meanings (optional last column); the level's rows get German positions only when its words have them
+HAS_DE=any(len(w)==7 for w in W)
+WDE={w[0]: (w[6] if len(w)==7 else '') for w in W}
+W=[w[:6] for w in W]
 got=[w[0] for w in W]
 def word_sizes():
     if len(wbreaks) > 1: return wbreaks
@@ -48,8 +58,10 @@ for l in open(SP+f'hsk{n}-grammar.txt'):
     if l.startswith('==='): gparts.append(0); continue
     G.append(l.rstrip('\n').split('|')); gparts[-1]+=1
 gparts=[x for x in gparts if x]
-assert all(len(g)==12 for g in G), [g[0] for g in G if len(g)!=12]
-grow=[[g[0],g[1],g[2],g[3].split(',')]+g[4:] for g in G]
+assert all(len(g) in (12, 14) for g in G), [g[0] for g in G if len(g) not in (12, 14)]
+# German translation and note (optional, the last two columns) go after the pinyin and tiles
+GDE=[(g[12:14] if len(g)==14 else ['','']) for g in G]
+grow=[[g[0],g[1],g[2],g[3].split(',')]+g[4:12] for g in G]
 dup=[g[1] for i,g in enumerate(G) if g[1] in [h[1] for h in G[:i]]]; assert not dup, ('duplicate sentence', dup)
 for g in grow:
     assert g[2] not in g[3] and len(g[3])==3 and g[1].count('＿')==1, g[:4]
@@ -59,10 +71,10 @@ gl={}
 for k in range(1,n+1):
     for l in word_lines(k):
         if not l.startswith('==='):
-            c=l.split('|'); gl.setdefault(c[0], c[1:6])
-for w in W: gl[w[0]]=w[1:6]
+            c=l.split('|'); gl.setdefault(c[0], c[1:6] + ([c[6] if len(c) > 6 else ''] if HAS_DE else []))
+for w in W: gl[w[0]]=w[1:6] + ([WDE[w[0]]] if HAS_DE else [])
 # Options that are not separate HSK words
-gl.setdefault('没', ['méi','not (past); not have','ne… pas (passé) ; ne pas avoir','〜しなかった；ない','안 했다; 없다'])
+gl.setdefault('没', ['méi','not (past); not have','ne… pas (passé) ; ne pas avoir','〜しなかった；ない','안 했다; 없다'] + (['nicht (getan); nicht haben'] if HAS_DE else []))
 def py_word(w):
     if w in OVR: return OVR[w]
     if w in gl: return gl[w][0]
@@ -180,11 +192,12 @@ def tiles(g):
 # Capital letter at the start of each sentence inside a line (你好！你…: Nǐ hǎo! Nǐ…)
 caps = lambda t: re.sub(r'([.!?] )(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
 gloss={}
-for g in grow:
+for g, de in zip(grow, GDE):
     g.append(caps(py_sentence(g[1].replace('＿', g[2]))))
     g.append(tiles(g))
+    if HAS_DE: g.extend(de)
     for o in [g[2]]+g[3]:
-        gloss[o]=gl.get(o) or [py_word(o),'','','','']
+        gloss[o]=gl.get(o) or [py_word(o),'','','','']+([''] if HAS_DE else [])
 # Everyday exchanges (situational conversation): A says something, B replies. Original to this repo.
 import os
 talk, sits, tparts = [], {}, []
@@ -196,8 +209,8 @@ if os.path.exists(tp):
         if l.startswith('==='): tparts.append(0); continue
         c = l.split('|')
         if l.startswith('@'):
-            assert len(c) == 6, c; sits[c[0][1:]] = c[1:]; continue
-        assert len(c) == 11 and c[0] in sits and all(x.strip() for x in c), c
+            assert len(c) in (6, 7), c; sits[c[0][1:]] = c[1:]; continue
+        assert len(c) in (11, 13) and c[0] in sits and all(x.strip() for x in c), c
         assert c[2][-1] in '。？！' and c[1][-1] in '。？！', ('end punctuation', c[:3])
         assert not re.search(r'[A-Za-z0-9]', c[1] + c[2]), ('latin or digits in Chinese', c[:3])
         if not tparts: tparts.append(0)
@@ -218,7 +231,8 @@ if os.path.exists(tp):
                 if not best: break
                 _, j, i = best; out[j][i:i + 2] = [out[j][i] + out[j][i + 1]]
             return [w for cl in out for w in cl]
-        talk.append(c + [caps(py_sentence(c[1])), caps(py_sentence(c[2])), line_tiles(c[2])])
+        # German (A, B) after the pinyin and tiles
+        talk.append(c[:11] + [caps(py_sentence(c[1])), caps(py_sentence(c[2])), line_tiles(c[2])] + c[11:13])
     seen = set()
     for t in talk:
         assert t[2] not in seen, ('duplicate reply', t[2]); seen.add(t[2])
@@ -231,7 +245,7 @@ ep = SP+f'hsk{n}-examples.txt'
 if os.path.exists(ep):
     pos = {l.split('\t')[0]: l.split('\t')[3] for l in open(tsvp) if not l.startswith('#')}
     E = [l.rstrip('\n').split('|') for l in open(ep, encoding='utf-8') if l.strip() and not l.startswith('#')]
-    assert all(len(e) == 6 and all(x.strip() for x in e) for e in E), [e[0] for e in E if len(e) != 6]
+    assert all(len(e) in (6, 7) and all(x.strip() for x in e) for e in E), [e[0] for e in E if len(e) not in (6, 7)]
     assert [e[0] for e in E] == [w[0] for w in W], [(i, a[0], b[0]) for i, (a, b) in enumerate(zip(E, W)) if a[0] != b[0]][:5] or (len(E), len(W))
     wsizes = word_sizes()
     part_of, k = {}, 0
@@ -285,12 +299,13 @@ if os.path.exists(ep):
         for t in cut(sent):
             if re.fullmatch(r'[\u4e00-\u9fff]+', t) and t not in known and t not in OVR:
                 outside.setdefault(t, []).append(word)
-        examples.append([word, blank, wrong] + tr + [caps(py_sentence(sent)), tiles([word, blank, word])])
+        # German (optional) after the pinyin and tiles
+        examples.append([word, blank, wrong] + tr[:4] + [caps(py_sentence(sent)), tiles([word, blank, word])] + tr[4:5])
     if outside:
         print('Words outside HSK 1-%d in example sentences (check they stay simple):' % n, ' '.join(f'{t}({",".join(v)})' for t, v in outside.items()))
 # Traditional characters from the word list, kept only where they differ (shown with a setting)
 trad={l.split('\t')[0]: l.split('\t')[1] for l in open(tsvp) if not l.startswith('#')}
-W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else ''] for w in W]
+W=[w[:6]+[trad.get(w[0],'') if trad.get(w[0],'')!=w[0] else '']+([WDE[w[0]]] if HAS_DE else []) for w in W]
 sizes=word_sizes()
 # Part names: themed word parts (themes.py), grammar parts, conversation parts named after their situations
 sys.path.insert(0, os.path.dirname(__file__))
@@ -318,13 +333,14 @@ if talk:
     tt, k = [], 0
     for c in tparts:
         ids=list(dict.fromkeys(t[0] for t in talk[k:k+c])); k+=c
-        tt.append({l: ' · '.join(sits[i][li+1] if li < 4 else sits[i][0] for i in ids[:3]) + (' …' if len(ids) > 3 else '') for l, li in (('en',0),('fr',1),('ja',2),('ko',3),('zh-Hans',4))})
+        langs = (('en',0),('fr',1),('ja',2),('ko',3),('zh-Hans',4)) + ((('de',5),) if all(len(sits[i]) > 5 for i in ids) else ())
+        tt.append({l: ' · '.join(sits[i][0] if li == 4 else sits[i][li+1 if li < 4 else li] for i in ids[:3]) + (' …' if len(ids) > 3 else '') for l, li in langs})
     titles['talk']=tt
 # Hand-written names (chinese/data/src/part-names.txt) replace the made ones
 for l in open(SP+'part-names.txt', encoding='utf-8'):
     if l.startswith(f'zh-hsk{n} '):
         key, *nm = l.rstrip('\n').split('|'); _, kind, k = key.split()
-        assert len(nm) == 5 and kind in titles and int(k) <= len(titles[kind]), l
+        assert len(nm) in (5, 6) and kind in titles and int(k) <= len(titles[kind]), l
         titles[kind][int(k)-1] = dict(zip(TH.LANGS, nm))
         if kind == 'words' and 'examples' in titles: titles['examples'][int(k)-1] = titles[kind][int(k)-1]
 data={'id':f'hsk{n}','name':f'HSK {n}','titles':titles,'words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
@@ -339,7 +355,9 @@ with open(f'chinese/hsk{n}/data.js','w') as o:
             '// gloss: grammar options {word: [pinyin, en, fr, ja, ko]} (empty meanings when not in the word lists).\n'
             + ('// examples: [word, sentence with ＿, [wrong options], en, fr, ja, ko, sentence pinyin, [word tiles]];\n' if examples else '')
             + ('// talk: [situation, A, B, A en, B en, A fr, B fr, A ja, B ja, A ko, B ko, A pinyin, B pinyin, [B word tiles]];\n'
-               '// situations: {id: [Chinese, en, fr, ja, ko]}.\n' if talk else '') +
+               '// situations: {id: [Chinese, en, fr, ja, ko]}.\n' if talk else '')
+            + ('// German (de) is added at the end of each row: words [..., traditional, de]; grammar [..., tiles, de, note de];\n'
+               '// gloss [..., ko, de]; examples [..., tiles, de]; talk [..., B tiles, A de, B de]; situations [..., ko, de].\n' if HAS_DE else '') +
             'window.ZH_LEVEL = '+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('],[','],\n[')+';\n')
 wmap={w[0]:w for w in W}; out=[]
 for l in open(tsvp):

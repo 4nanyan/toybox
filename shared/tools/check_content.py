@@ -451,6 +451,8 @@ def check_sentence_reading(R, level, D, kind, rows, cols, taught, ratio_rows):
 
 # ---------- Chinese levels ----------
 ZH_TR = ['en', 'fr', 'ja', 'ko']  # the meaning columns of the Chinese data, in this order
+# German (de), where a level has it, sits at the end of each row: words [..., traditional, de], idioms and spoken
+# words [..., ko, de], grammar [..., tiles, de, note de], examples [..., tiles, de], talk [..., B tiles, A de, B de]
 
 
 def zh_syn(a, b):
@@ -480,6 +482,8 @@ def check_chinese(R, level, D, kinds, reading, words_by_level, zh_meaning):
                 if kind == 'grammar':
                     pattern, sent, ans, wrong = r[0], r[1], r[2], r[3]
                     trs, py = dict(zip(ZH_TR, r[4:8])), r[12] if len(r) > 12 else ''
+                    if len(r) > 14:
+                        trs['de'] = r[14]
                     full = sent.replace('＿', ans)
                     where = f'{part} {i + 1} {full}'
                     gap_options(R, level, where, sent, ans, wrong, lambda w: gloss.get(w), full_sentences, f'{kind} {i + 1}')
@@ -487,6 +491,8 @@ def check_chinese(R, level, D, kinds, reading, words_by_level, zh_meaning):
                 elif kind == 'examples':
                     ans, sent, wrong = r[0], r[1], r[2]
                     trs, py = dict(zip(ZH_TR, r[3:7])), r[7] if len(r) > 7 else ''
+                    if len(r) > 9:
+                        trs['de'] = r[9]
                     full = sent.replace('＿', ans)
                     where = f'{part} {i + 1} {full}'
                     gap_options(R, level, where, sent, ans, wrong, zh_meaning.get, full_sentences, f'{kind} {i + 1}')
@@ -495,6 +501,8 @@ def check_chinese(R, level, D, kinds, reading, words_by_level, zh_meaning):
                     a_line, full = r[1], r[2]
                     trs = {'en': r[4], 'fr': r[6], 'ja': r[8], 'ko': r[10]}
                     tra = {'en': r[3], 'fr': r[5], 'ja': r[7], 'ko': r[9]}
+                    if len(r) > 15:
+                        tra['de'], trs['de'] = r[14], r[15]
                     py = r[12]
                     where = f'{part} {i + 1} {full}'
                     for e in check_pinyin(a_line, r[11]):
@@ -506,6 +514,9 @@ def check_chinese(R, level, D, kinds, reading, words_by_level, zh_meaning):
                 else:  # words and the word-like kinds (idioms, phrases, expressions, address, screen)
                     full, py = r[0], r[1]
                     trs = dict(zip(ZH_TR, r[2:6]))
+                    de_at = 7 if kind == 'words' else 6
+                    if len(r) > de_at:
+                        trs['de'] = r[de_at]
                     where = f'{part} {i + 1} {full}'
                     seen_text[norm(full)].append(f'{part} {i + 1}')
                 cards.append((str(i + 1), full, trs))
@@ -533,7 +544,7 @@ def check_chinese(R, level, D, kinds, reading, words_by_level, zh_meaning):
                 R.add(level, 'a', where, 'an option is the question itself')
             for e in check_pinyin(q, qpy):
                 R.add(level, 'e', where, e)
-            for lang, tr in zip(ZH_TR, qtr):
+            for lang, tr in zip(ZH_TR + ['de'], qtr):
                 check_translation(R, level, where, q, tr, lang, 'zh-Hans')
     words = D.get('words') if 'words' in kinds else None
     if words:
