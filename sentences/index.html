@@ -308,7 +308,7 @@
     // ---------- Which part ----------
     const setId = new URLSearchParams(location.search).get('set') || '';
     // Cache versions of the data files that changed after 2026-10-31
-    const DATA_V = { c2: '2026-11-12.2', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'en-c2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1' };
+    const DATA_V = { c2: '2026-11-12.3', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'en-c2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1', 'fr-c2': '2026-11-12.1' };
     const SHARED = ['c2', 'idioms', 'writing'];
     const m = setId.match(/^(en|fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|idioms|writing|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
     const LV = m ? m[2] : '';
@@ -345,7 +345,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.61';
+      s.src = '../shared/hant.js?v=2026-11-12.63';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -1066,10 +1066,29 @@
     // per language (data/<lang>-<level>.js). Word parts are never shared: English C2 words are in data/en-c2.js
     const FILE = (taught === 'en' || taught === 'fr') && SHARED.includes(m[2]) && m[3] !== 'words' ? m[2] : `${taught}-${m[2]}`;
     script.src = `data/${FILE}.js?v=${DATA_V[FILE] || '2026-10-31.3'}`;
+    // A course whose own set also explains the shared parts (French C2: data/fr-c2.js, "@shared c2" in its source)
+    // adds that set's lessons and notes for this part to the shared data
+    const OWN = `${taught}-${m[2]}`;
+    const OVERLAY = FILE !== OWN && ['fr-c2'].includes(OWN) ? OWN : null;
+    function withOverlay(f) {
+      if (!OVERLAY) return f();
+      const base = window.SENTENCES;
+      const o = document.createElement('script');
+      o.src = `data/${OVERLAY}.js?v=${DATA_V[OVERLAY] || '2026-10-31.3'}`;
+      o.onload = o.onerror = () => {
+        const own = window.SENTENCES;
+        window.SENTENCES = base;
+        if (base && own && own !== base) {
+          for (const k of ['lessons', 'notes']) if (own[k] && own[k][kind]) base[k] = Object.assign({}, base[k], { [kind]: own[k][kind] });
+        }
+        f();
+      };
+      document.head.appendChild(o);
+    }
     // Data scripts can arrive (from the cache) before the deferred shared/study.js has run; the lesson tables and the
     // Japanese text helpers live there, so building waits until the page has been parsed
     const ready = f => (window.ToyboxStudy || document.readyState !== 'loading' ? f() : document.addEventListener('DOMContentLoaded', f, { once: true }));
-    script.onload = () => ready(() => {
+    script.onload = () => withOverlay(() => ready(() => {
       if (window.ToyboxReview) ToyboxReview.voiceCheck(taught, lang);
       D = window.SENTENCES;
       if (!D || !buildItems()) { D = null; fail(T.notFound); return; }
@@ -1079,7 +1098,7 @@
       if (lessonOf() && !mastered.size) state.mode = 'lesson';
       try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
       update();
-    });
+    }));
     script.onerror = () => fail(T.loadFailed);
     document.head.appendChild(script);
   })();
