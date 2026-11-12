@@ -1,469 +1,469 @@
 # Korean, TOPIK I level 2, written for this repo. Standard Korean (표준어, 한글 맞춤법 and 띄어쓰기); polite 해요
 # style unless a line is clearly formal (합니다, at a counter or in a notice). [brackets] mark the key phrase in Korean.
 # No word of TOPIK I level 1 (ko-topik1.txt) is repeated here; the grammar builds on level 1.
-# Word and grammar lines: part|Korean|English|French|Chinese (Simplified)|Japanese
+# Word and grammar lines: part|Korean|English|French|German|Chinese (Simplified)|Japanese
 # Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
-@cols ko en fr zh-Hans ja
+@cols ko en fr de zh-Hans ja
 @taught ko
-@title words.1|Body, health and the hospital|Le corps, la santé et l'hôpital|身体、健康和医院|体・健康・病院
-@title words.2|Travel and transport|Voyages et transports|旅行和交通|旅行と交通
-@title words.3|Work, school and appointments|Travail, études et rendez-vous|工作、学习和约定|仕事・学校・約束
-@title words.4|Shopping, clothes and services|Achats, vêtements et services|购物、服装和服务|買い物・服・サービス
-@title words.5|Feelings, character and relationships|Sentiments, caractère et relations|情感、性格和人际关系|気持ち・性格・人間関係
-@title words.6|Nature, hobbies and useful verbs|Nature, loisirs et verbes utiles|自然、爱好和常用动词|自然・趣味・よく使う動詞
-@title grammar.1|When, if, because and rules|Quand, si, parce que et règles|时间、条件、原因和规则|時・条件・理由・ルール
-@title grammar.2|Describing, suggesting and honorifics|Décrire, proposer et parler poliment|修饰、提议和敬语|名詞の修飾・誘い・敬語
-@title talk.1|Clinic, bookings, bank and getting around|Médecin, réservations, banque et déplacements|看病、预约、银行和出行|病院・予約・銀行・移動
-@title talk.2|Help, invitations, apologies, phone and work|Aide, invitations, excuses, téléphone et travail|求助、邀请、道歉、电话和工作|助け・誘い・おわび・電話・職場
-# @goal part|example in Korean|why en|why fr|why zh-Hans|why ja|can en|can fr|can zh-Hans|can ja
-@goal words.1|감기에 걸려서 기침이 나요.|Sooner or later every trip includes a pharmacy or a clinic, and there you need the words for the body, the symptoms and the people who help. “{ex}”|Tôt ou tard, chaque séjour passe par une pharmacie ou un cabinet médical, et il faut alors les mots du corps, des symptômes et des soignants. « {ex} »|旅途中迟早会去药店或诊所，这时就需要身体、症状和医护人员的说法。“{ex}”|旅先では遅かれ早かれ薬局や病院に行くことになります。そこでは体、症状、医療スタッフの言葉が必要です。「{ex}」|Recognise and type about 50 words for parts of the body, symptoms, the clinic, medicine and how you feel, and understand them on a pharmacy label or a clinic sign.|Reconnaître et taper une cinquantaine de mots pour les parties du corps, les symptômes, le cabinet médical, les médicaments et ce que l'on ressent, et les comprendre sur une boîte de médicaments ou un panneau de clinique.|认识并能打出约50个关于身体部位、症状、医院、药物和身体感受的词，并能在药盒和医院指示牌上看懂。|体の部位・症状・病院・薬・体調を表す約50語を見分けて入力でき、薬の袋や病院の案内で理解できます。
-@goal words.2|부산까지 왕복 표 두 장 주세요.|Booking a ticket, finding your seat and changing lines are the moments where travel Korean really counts. “{ex}”|Réserver un billet, trouver sa place, changer de ligne : c'est là que le coréen du voyage compte vraiment. « {ex} »|订票、找座位、换乘，正是旅行韩语真正派上用场的时候。“{ex}”|切符を予約し、席を見つけ、乗り換える。旅行の韓国語が本当に役立つのはそういう場面です。「{ex}」|Recognise and type about 50 words for trips, tickets, seats, buses and the subway, roads and landscapes, and understand them on signs, tickets and route maps.|Reconnaître et taper une cinquantaine de mots pour les voyages, les billets, les places, le bus et le métro, les routes et les paysages, et les comprendre sur les panneaux, les billets et les plans du réseau.|认识并能打出约50个关于旅行、票务、座位、公交地铁、道路和风景的词，并能在指示牌、车票和线路图上看懂。|旅行・切符・座席・バスと地下鉄・道路・風景を表す約50語を見分けて入力でき、案内表示や切符、路線図で理解できます。
-@goal words.3|내일 회의를 다음 주로 미뤘어요.|Most of your week is work or classes, meetings and homework, and the plans you make and change around them. “{ex}”|L'essentiel de la semaine, ce sont le travail ou les cours, les réunions et les devoirs, et les rendez-vous qu'on fixe et qu'on déplace autour. « {ex} »|一周的大部分时间都花在工作或上课、开会和作业上，还有围绕它们定下又改掉的约定。“{ex}”|一週間の大半は仕事や授業、会議や宿題、そしてそのまわりで決めたり変えたりする約束です。「{ex}」|Recognise and type about 50 words for the office, school and university, and verbs for starting, finishing, preparing, cancelling and putting things off.|Reconnaître et taper une cinquantaine de mots du bureau, de l'école et de l'université, et des verbes pour commencer, finir, préparer, annuler et reporter.|认识并能打出约50个关于办公室、学校和大学的词，以及开始、结束、准备、取消和推迟等动词。|職場・学校・大学の言葉と、始める・終わる・準備する・キャンセルする・延ばすなどの動詞、約50語を見分けて入力できます。
-@goal words.4|이 셔츠를 다른 사이즈로 바꿀 수 있어요?|Shops in Korea are a great place to practise: sizes, colours, a discount, an exchange or a parcel to send. “{ex}”|Les magasins sont un excellent terrain d'entraînement : tailles, couleurs, une réduction, un échange ou un colis à envoyer. « {ex} »|在韩国的商店里最适合练习：尺码、颜色、打折、换货或者寄快递。“{ex}”|韓国のお店は練習にぴったりの場所です。サイズ、色、割引、交換、宅配便。「{ex}」|Recognise and type about 50 words for paying, refunds and exchanges, clothes and accessories, delivery and services, and the different Korean verbs for putting on shoes, rings or a tie.|Reconnaître et taper une cinquantaine de mots pour payer, se faire rembourser ou échanger, les vêtements et accessoires, la livraison et les services, et les différents verbes coréens pour mettre des chaussures, une bague ou une cravate.|认识并能打出约50个关于付款、退换货、服装配饰、快递和服务的词，以及穿鞋、戴戒指、系领带等不同的“穿戴”动词。|支払い・返品と交換・服と小物・配達やサービスを表す約50語を見分けて入力でき、靴・指輪・ネクタイなどで使い分ける「身につける」動詞を選べます。
-@goal words.5|친구가 생일을 축하해 줘서 정말 기뻤어요.|Once small talk is easy, people start telling you how they feel and what others are like. These words let you follow, and answer kindly. “{ex}”|Quand les échanges simples deviennent faciles, on commence à vous dire ce qu'on ressent et comment sont les autres. Ces mots permettent de suivre et de répondre avec gentillesse. « {ex} »|寒暄变得容易之后，人们就会开始说自己的感受和别人的性格。有了这些词，你就能听懂并友好地回应。“{ex}”|あいさつが楽になると、相手は気持ちや人柄の話を始めます。この言葉があれば、話についていき、やさしく返事ができます。「{ex}」|Recognise and type about 50 words for moods and feelings, character, and what people do in relationships, such as inviting, helping, fighting and making up.|Reconnaître et taper une cinquantaine de mots pour l'humeur et les sentiments, le caractère, et ce qu'on fait dans les relations : inviter, aider, se disputer, se réconcilier.|认识并能打出约50个关于心情和情感、性格以及人际交往（邀请、帮助、吵架、和好等）的词。|気分や気持ち、性格、そして誘う・助ける・けんかする・仲直りするなど人付き合いを表す約50語を見分けて入力できます。
-@goal words.6|바람이 불고 하늘이 맑아요.|Weather and hobbies are the topics everyone can talk about, and the verbs here (open, close, turn on, lose, find) are used every day. “{ex}”|La météo et les loisirs sont des sujets que tout le monde aborde, et les verbes de cette partie (ouvrir, fermer, allumer, perdre, trouver) servent tous les jours. « {ex} »|天气和爱好是人人都能聊的话题，这里的动词（开、关、打开、丢、找）每天都会用到。“{ex}”|天気と趣味はだれとでも話せる話題で、ここの動詞（開ける・閉める・つける・なくす・探す）は毎日使います。「{ex}」|Recognise and type about 50 words for the sky, the seasons and nature, hobbies and the verbs that go with them, and common verbs and adjectives such as 켜다, 끄다, 빠르다 and 무겁다.|Reconnaître et taper une cinquantaine de mots pour le ciel, les saisons et la nature, les loisirs et leurs verbes, et des verbes et adjectifs courants comme 켜다, 끄다, 빠르다 et 무겁다.|认识并能打出约50个关于天空、季节和自然、爱好及其搭配动词的词，以及켜다、끄다、빠르다、무겁다等常用动词和形容词。|空・季節・自然、趣味とそれに使う動詞、켜다・끄다・빠르다・무겁다などのよく使う動詞と形容詞、約50語を見分けて入力できます。
-@goal grammar.1|시간이 없으니까 택시를 타세요.|Level 2 is where Korean sentences start to link up: when something happens, if, because, but, and what you must, may or may not do. “{ex}” These endings sit on the stems you met in level 1.|Au niveau 2, les phrases coréennes commencent à s'enchaîner : quand, si, parce que, mais, et ce qu'on doit, peut ou ne doit pas faire. « {ex} » Ces terminaisons s'ajoutent aux radicaux vus au niveau 1.|到了二级，韩语句子开始连起来：什么时候、如果、因为、但是，以及必须做、可以做、不能做什么。“{ex}” 这些词尾都接在一级学过的词干后面。|レベル2では、文がつながり始めます。〜とき、〜たら、〜から、〜けど、そして、しなければならないこと、してもいいこと、してはいけないこと。「{ex}」 これらの語尾は、レベル1で覚えた語幹に付きます。|Recognise and type -(으)ㄹ 때, -(으)면, -(으)니까, -는데/-(으)ㄴ데, -아/어 주다, -아/어 보다, -아/어야 하다, -(으)면 안 되다, -아/어도 되다, -기 전에, -(으)ㄴ 후에 and -(으)ㄹ게요, choose the right form after a consonant, a vowel or ㄹ, and choose between -(으)니까 and -아서.|Reconnaître et taper -(으)ㄹ 때, -(으)면, -(으)니까, -는데/-(으)ㄴ데, -아/어 주다, -아/어 보다, -아/어야 하다, -(으)면 안 되다, -아/어도 되다, -기 전에, -(으)ㄴ 후에 et -(으)ㄹ게요, choisir la bonne forme après une consonne, une voyelle ou ㄹ, et choisir entre -(으)니까 et -아서.|认识并能打出-(으)ㄹ 때、-(으)면、-(으)니까、-는데/-(으)ㄴ데、-아/어 주다、-아/어 보다、-아/어야 하다、-(으)면 안 되다、-아/어도 되다、-기 전에、-(으)ㄴ 후에和-(으)ㄹ게요，能根据辅音、元音或ㄹ结尾选对形式，并能区分-(으)니까和-아서。|-(으)ㄹ 때、-(으)면、-(으)니까、-는데/-(으)ㄴ데、-아/어 주다、-아/어 보다、-아/어야 하다、-(으)면 안 되다、-아/어도 되다、-기 전에、-(으)ㄴ 후에、-(으)ㄹ게요 を見分けて入力でき、子音・母音・ㄹ のどれで終わるかに合わせて形を選び、-(으)니까 と -아서 を使い分けられます。
-@goal grammar.2|할머니께서 주신 선물이에요.|Two things make your Korean sound grown-up: describing things with whole clauses (“the film I saw yesterday”) and speaking politely about older people. “{ex}” This part adds both, plus suggestions, guesses and comparisons.|Deux choses donnent à votre coréen un air adulte : décrire avec des propositions entières (« le film que j'ai vu hier ») et parler poliment des personnes plus âgées. « {ex} » Cette partie apporte les deux, plus les propositions, les suppositions et les comparaisons.|有两样东西能让你的韩语显得成熟：用整个小句来修饰名词（“我昨天看的电影”），以及有礼貌地谈论长辈。“{ex}” 这一部分把两者都教给你，还有提议、推测和比较。|韓国語を大人らしくするのは二つ。文で名詞を説明すること（「昨日見た映画」）と、目上の人について丁寧に話すことです。「{ex}」 この課では、その二つに加えて、誘い・推量・比較を学びます。|Recognise and type noun modifiers -는, -(으)ㄴ and -(으)ㄹ, -고 있다, -(으)ㄹ까요?, -(으)ㅂ시다, -지요?, -네요, -겠어요, -(으)려고 하다, -기 때문에, 보다 and 제일, adverbs in -게, and basic honorifics (-(으)시-, 께서, 드리다, 계시다, 연세, 댁).|Reconnaître et taper les formes déterminantes -는, -(으)ㄴ et -(으)ㄹ, -고 있다, -(으)ㄹ까요?, -(으)ㅂ시다, -지요?, -네요, -겠어요, -(으)려고 하다, -기 때문에, 보다 et 제일, les adverbes en -게 et les bases du langage honorifique (-(으)시-, 께서, 드리다, 계시다, 연세, 댁).|认识并能打出定语形式-는、-(으)ㄴ、-(으)ㄹ，以及-고 있다、-(으)ㄹ까요?、-(으)ㅂ시다、-지요?、-네요、-겠어요、-(으)려고 하다、-기 때문에、보다和제일、副词形-게，还有基础敬语（-(으)시-、께서、드리다、계시다、연세、댁）。|連体形 -는・-(으)ㄴ・-(으)ㄹ、-고 있다、-(으)ㄹ까요?、-(으)ㅂ시다、-지요?、-네요、-겠어요、-(으)려고 하다、-기 때문에、보다と제일、副詞の -게、敬語の基本（-(으)시-、께서、드리다、계시다、연세、댁）を見分けて入力できます。
-@goal talk.1|목요일 오후로 예약해 주세요.|Level 2 conversations happen at counters: the clinic, the pharmacy, the bank, the post office, the station and the hotel desk. The staff speak politely and quickly, and a few set phrases carry you through. “{ex}”|Les conversations du niveau 2 se passent aux guichets : cabinet médical, pharmacie, banque, poste, gare et réception d'hôtel. Le personnel parle poliment et vite, et quelques formules toutes faites vous tirent d'affaire. « {ex} »|二级的对话大多发生在柜台前：诊所、药店、银行、邮局、车站和酒店前台。工作人员说话礼貌又快，掌握几句固定说法就能应付。“{ex}”|レベル2の会話は窓口で起こります。病院、薬局、銀行、郵便局、駅、ホテルのフロント。スタッフは丁寧に早口で話しますが、決まった言い方をいくつか知っていれば乗り切れます。「{ex}」|Understand and choose the right reply when a doctor or pharmacist asks about your symptoms, when you make, move or cancel a booking, open an account, send a parcel, change lines or take a taxi, and book a room or a train ticket.|Comprendre et choisir la bonne réponse quand un médecin ou un pharmacien vous interroge, quand vous prenez, déplacez ou annulez un rendez-vous, ouvrez un compte, envoyez un colis, changez de ligne, prenez un taxi, ou réservez une chambre ou un billet de train.|在医生或药剂师询问症状、预约或改约取消、开户、寄包裹、换乘、坐出租车，以及订房间或火车票时，能听懂并选出合适的回答。|医師や薬剤師に症状を聞かれたとき、予約をする・変える・取り消すとき、口座を作る、小包を送る、乗り換える、タクシーに乗る、部屋や列車の切符を予約するときに、相手の言葉を理解して正しい返事を選べます。
-@goal talk.2|미안해요, 다시는 안 그럴게요.|Living in Korean means more than buying things: asking for help, accepting or turning down an invitation, saying sorry, handling a phone call and talking with colleagues and teachers. “{ex}”|Vivre en coréen, c'est plus qu'acheter : demander de l'aide, accepter ou refuser une invitation, s'excuser, gérer un appel et parler avec des collègues et des professeurs. « {ex} »|用韩语生活不只是买东西：还要求助、接受或婉拒邀请、道歉、打电话，以及和同事、老师交谈。“{ex}”|韓国語で暮らすことは、買い物だけではありません。助けを求める、誘いを受ける・断る、謝る、電話に対応する、同僚や先生と話す。「{ex}」|Understand and choose the right reply when you need help, are invited or have to say no politely, apologise or accept an apology, make or take a phone call, and talk about meetings, deadlines, homework and exams.|Comprendre et choisir la bonne réponse quand vous avez besoin d'aide, êtes invité ou devez refuser poliment, présentez ou acceptez des excuses, passez ou recevez un appel, et parlez de réunions, d'échéances, de devoirs et d'examens.|在需要帮助、受到邀请或要委婉拒绝、道歉或接受道歉、打电话或接电话，以及谈论会议、截止时间、作业和考试时，能听懂并选出合适的回答。|助けが必要なとき、誘われたときや丁寧に断るとき、謝るときや謝られたとき、電話をかける・受けるとき、会議・締め切り・宿題・試験について話すときに、相手の言葉を理解して正しい返事を選べます。
-words.1|[몸]|body|corps|身体|体
-words.1|[머리]|head; hair|tête ; cheveux|头；头发|頭、髪
-words.1|[얼굴]|face|visage|脸|顔
-words.1|[코]|nose|nez|鼻子|鼻
-words.1|[입]|mouth|bouche|嘴|口
-words.1|[귀]|ear|oreille|耳朵|耳
-words.1|[목]|neck; throat|cou ; gorge|脖子；嗓子|首、のど
-words.1|[어깨]|shoulder|épaule|肩膀|肩
-words.1|[손]|hand|main|手|手
-words.1|[발]|foot|pied|脚|足
-words.1|[다리]|leg|jambe|腿|脚
-words.1|[허리]|lower back; waist|bas du dos ; taille|腰|腰
-words.1|[무릎]|knee|genou|膝盖|ひざ
-words.1|[건강]|health|santé|健康|健康
-words.1|[병]|illness|maladie|病|病気
-words.1|[감기]|cold (illness)|rhume|感冒|風邪
-words.1|[기침]|cough|toux|咳嗽|せき
-words.1|[콧물]|runny nose|nez qui coule|鼻涕|鼻水
-words.1|[두통]|headache|mal de tête|头疼|頭痛
-words.1|[배탈]|upset stomach|indigestion|闹肚子|おなかをこわすこと
-words.1|[상처]|wound|blessure|伤口|傷
-words.1|[환자]|patient|patient|病人|患者
-words.1|[약]|medicine|médicament|药|薬
-words.1|[약사]|pharmacist|pharmacien|药剂师|薬剤師
-words.1|[진찰]|medical examination|consultation (examen médical)|看病（诊察）|診察
-words.1|[주사]|injection|piqûre|打针|注射
-words.1|[수술]|operation (surgery)|opération (chirurgie)|手术|手術
-words.1|[입원]|admission to hospital|hospitalisation|住院|入院
-words.1|[퇴원]|leaving hospital|sortie de l'hôpital|出院|退院
-words.1|[응급실]|emergency room|urgences|急诊室|救急室
-words.1|[내과]|internal medicine (general clinic)|médecine générale|内科|内科
-words.1|[치과]|dentist's|dentiste|牙科|歯医者
-words.1|[안과]|eye clinic|ophtalmologie|眼科|眼科
-words.1|[처방전]|prescription|ordonnance|处方|処方箋
-words.1|[접수]|reception (registration)|accueil (enregistrement)|挂号（登记）|受付
-words.1|[보험]|insurance|assurance|保险|保険
-words.1|[증상]|symptom|symptôme|症状|症状
-words.1|[알약]|tablet (pill)|comprimé|药片|錠剤
-words.1|[연고]|ointment|pommade|药膏|軟膏
-words.1|[반창고]|plaster (adhesive bandage)|pansement|创可贴|ばんそうこう
-words.1|[체온]|body temperature|température du corps|体温|体温
-words.1|[다치다]|to get hurt|se blesser|受伤|けがをする
-words.1|[낫다]|to get better|guérir|（病）好|治る
-words.1|[부러지다]|to break (a bone)|se casser|断|折れる
-words.1|[붓다]|to swell|enfler|肿|腫れる
-words.1|[피곤하다]|tired|fatigué|累|疲れている
-words.1|[건강하다]|healthy|en bonne santé|健康的|健康だ
-words.1|[가렵다]|itchy|qui démange|痒|かゆい
-words.1|[어지럽다]|dizzy|qui a la tête qui tourne|头晕|めまいがする
-words.1|[토하다]|to vomit|vomir|呕吐|吐く
-words.2|[여권]|passport|passeport|护照|パスポート
-words.2|[비자]|visa|visa|签证|ビザ
-words.2|[짐]|luggage|bagages|行李|荷物
-words.2|[숙소]|accommodation|hébergement|住处|宿
-words.2|[예약]|reservation|réservation|预订|予約
-words.2|[관광]|sightseeing|tourisme|观光|観光
-words.2|[관광객]|tourist|touriste|游客|観光客
-words.2|[관광지]|tourist spot|site touristique|旅游景点|観光地
-words.2|[기념품]|souvenir|souvenir|纪念品|お土産
-words.2|[경치]|scenery|paysage|风景|景色
-words.2|[출국]|leaving the country|sortie du territoire|出境|出国
-words.2|[입국]|entering the country|entrée sur le territoire|入境|入国
-words.2|[환전]|currency exchange|change (de devises)|换钱|両替
-words.2|[출발]|departure|départ|出发|出発
-words.2|[도착]|arrival|arrivée|到达|到着
-words.2|[항공권]|plane ticket|billet d'avion|机票|航空券
-words.2|[왕복]|return (round trip)|aller-retour|往返|往復
-words.2|[편도]|one way|aller simple|单程|片道
-words.2|[좌석]|seat|place assise|座位|座席
-words.2|[창가]|window side|côté fenêtre|靠窗|窓側
-words.2|[통로]|aisle|couloir (allée)|过道|通路
-words.2|[고속버스]|express bus|car express|高速大巴|高速バス
-words.2|[터미널]|bus terminal|gare routière|客运站|ターミナル
-words.2|[기사님]|driver (polite)|chauffeur (poli)|司机师傅|運転手さん
-words.2|[승객]|passenger|passager|乘客|乗客
-words.2|[교통카드]|transport card|carte de transport|交通卡|交通カード
-words.2|[요금]|fare (charge)|tarif|费用|料金
-words.2|[환승]|transfer (between lines)|correspondance|换乘|乗り換え
-words.2|[노선도]|route map|plan du réseau|线路图|路線図
-words.2|[호선]|(subway) line number|ligne (de métro) n°|（地铁）号线|（地下鉄の）〜号線
-words.2|[안내소]|information desk|bureau d'information|咨询处|案内所
-words.2|[매표소]|ticket office|guichet|售票处|切符売り場
-words.2|[방향]|direction|direction|方向|方向
-words.2|[횡단보도]|pedestrian crossing|passage piéton|人行横道|横断歩道
-words.2|[신호등]|traffic lights|feu de circulation|红绿灯|信号
-words.2|[교통]|traffic (transport)|circulation (transports)|交通|交通
-words.2|[고속도로]|motorway|autoroute|高速公路|高速道路
-words.2|[주차장]|car park|parking|停车场|駐車場
-words.2|[주유소]|petrol station|station-service|加油站|ガソリンスタンド
-words.2|[섬]|island|île|岛|島
-words.2|[해변]|beach|plage|海滩|海辺
-words.2|[호수]|lake|lac|湖|湖
-words.2|[시골]|countryside|campagne|乡下|田舎
-words.2|[갈아타다]|to change (trains, buses)|changer (de ligne)|换车|乗り換える
-words.2|[내리다]|to get off|descendre (d'un véhicule)|下（车）|降りる
-words.2|[걷다]|to walk|marcher|走路|歩く
-words.2|[건너다]|to cross|traverser|过（马路）|渡る
-words.2|[늦다]|to be late|être en retard|晚、迟|遅れる
-words.2|[막히다]|to be jammed (traffic)|être embouteillé|堵（车）|渋滞する
-words.2|[떠나다]|to leave|partir|离开|発つ
-words.3|[회의]|meeting|réunion|会议|会議
-words.3|[출근]|going to work|départ au travail|上班|出勤
-words.3|[퇴근]|leaving work|sortie du travail|下班|退勤
-words.3|[출장]|business trip|déplacement professionnel|出差|出張
-words.3|[휴가]|leave (holiday from work)|congés|休假|休暇
-words.3|[월급]|monthly salary|salaire mensuel|月薪|月給
-words.3|[동료]|colleague|collègue|同事|同僚
-words.3|[팀장님]|team leader|chef d'équipe|组长|チーム長
-words.3|[사무실]|office (room)|bureau (pièce)|办公室|事務室
-words.3|[직장]|workplace|lieu de travail|工作单位|職場
-words.3|[면접]|interview (for a job or school)|entretien (d'embauche ou d'admission)|面试|面接
-words.3|[아르바이트]|part-time job|petit boulot|打工|アルバイト
-words.3|[서류]|documents (papers)|documents (papiers)|文件|書類
-words.3|[일정]|schedule|programme (emploi du temps)|日程|日程
-words.3|[계획]|plan|plan (projet)|计划|計画
-words.3|[약속]|appointment (promise)|rendez-vous (promesse)|约会、约定|約束
-words.3|[연락]|contact (getting in touch)|nouvelles (contact)|联系|連絡
-words.3|[이메일]|email|e-mail|电子邮件|メール
-words.3|[수업]|class (lesson)|cours|课|授業
-words.3|[숙제]|homework|devoirs|作业|宿題
-words.3|[시험]|exam|examen|考试|試験
-words.3|[성적]|grades|notes (résultats)|成绩|成績
-words.3|[교과서]|textbook|manuel scolaire|教科书|教科書
-words.3|[강의]|lecture|cours magistral|讲课|講義
-words.3|[발표]|presentation|exposé|发言（报告）|発表
-words.3|[질문]|question|question|提问|質問
-words.3|[대답]|answer|réponse|回答|答え
-words.3|[문제]|problem; question (in a test)|problème ; question (d'examen)|问题；题|問題
-words.3|[단어]|word|mot|单词|単語
-words.3|[문법]|grammar|grammaire|语法|文法
-words.3|[사전]|dictionary|dictionnaire|词典|辞書
-words.3|[전공]|major (main subject)|matière principale|专业|専攻
-words.3|[학기]|semester|semestre|学期|学期
-words.3|[방학]|school holidays|vacances scolaires|假期（寒暑假）|学校の長期休み
-words.3|[입학]|starting school|entrée à l'école|入学|入学
-words.3|[졸업]|graduation|fin des études (diplôme)|毕业|卒業
-words.3|[장학금]|scholarship|bourse d'études|奖学金|奨学金
-words.3|[기숙사]|dormitory|résidence universitaire|宿舍|寮
-words.3|[선배]|senior (at school or work)|aîné (à l'école, au travail)|前辈|先輩
-words.3|[후배]|junior (at school or work)|cadet (à l'école, au travail)|后辈|後輩
-words.3|[학원]|private academy (course centre)|institut de cours privés|补习班（培训班）|塾（スクール）
-words.3|[시작하다]|to start|commencer|开始|始める
-words.3|[끝나다]|to end|finir|结束|終わる
-words.3|[준비하다]|to prepare|préparer|准备|準備する
-words.3|[취소하다]|to cancel|annuler|取消|取り消す
-words.3|[미루다]|to put off|reporter|推迟|延ばす
-words.3|[연습하다]|to practise|s'entraîner|练习|練習する
-words.3|[복습하다]|to review (a lesson)|réviser|复习|復習する
-words.3|[다니다]|to attend (go regularly)|fréquenter (aller régulièrement)|上（学、班）|通う
-words.3|[지각하다]|to be late (for school or work)|arriver en retard (en cours, au travail)|迟到|遅刻する
-words.4|[쇼핑]|shopping|shopping|购物|ショッピング
-words.4|[가격]|price|prix|价格|価格
-words.4|[할인]|discount|réduction|打折|割引
-words.4|[세일]|sale|soldes|促销|セール
-words.4|[영수증]|receipt|reçu|收据|レシート
-words.4|[현금]|cash|espèces|现金|現金
-words.4|[신용카드]|credit card|carte de crédit|信用卡|クレジットカード
-words.4|[거스름돈]|change (money given back)|monnaie (rendue)|找的零钱|おつり
-words.4|[계산대]|checkout|caisse|收银台|レジ
-words.4|[교환]|exchange|échange|换货|交換
-words.4|[환불]|refund|remboursement|退款|払い戻し
-words.4|[품절]|sold out|épuisé (rupture de stock)|售罄|品切れ
-words.4|[사이즈]|size|taille|尺码|サイズ
-words.4|[색깔]|colour|couleur|颜色|色
-words.4|[셔츠]|shirt|chemise|衬衫|シャツ
-words.4|[티셔츠]|T-shirt|tee-shirt|T恤|Tシャツ
-words.4|[청바지]|jeans|jean|牛仔裤|ジーンズ
-words.4|[원피스]|dress|robe|连衣裙|ワンピース
-words.4|[코트]|coat|manteau|大衣|コート
-words.4|[스웨터]|jumper (sweater)|pull|毛衣|セーター
-words.4|[운동화]|trainers|baskets|运动鞋|スニーカー
-words.4|[구두]|leather shoes|chaussures de ville|皮鞋|革靴
-words.4|[장갑]|gloves|gants|手套|手袋
-words.4|[목도리]|scarf|écharpe|围巾|マフラー
-words.4|[넥타이]|tie|cravate|领带|ネクタイ
-words.4|[반지]|ring|bague|戒指|指輪
-words.4|[목걸이]|necklace|collier|项链|ネックレス
-words.4|[화장품]|cosmetics|cosmétiques|化妆品|化粧品
-words.4|[점원]|shop assistant|vendeur|店员|店員
-words.4|[직원]|staff member|employé|职员|職員
-words.4|[주문]|order|commande|订购（点单）|注文
-words.4|[배달]|delivery|livraison|送货（外卖）|配達
-words.4|[택배]|parcel delivery|colis (livraison)|快递|宅配便
-words.4|[포장]|wrapping; takeaway|emballage ; à emporter|包装；打包|包装、持ち帰り
-words.4|[봉투]|bag; envelope|sac ; enveloppe|袋子；信封|袋、封筒
-words.4|[무료]|free (of charge)|gratuit|免费|無料
-words.4|[세탁소]|dry cleaner's|pressing|洗衣店|クリーニング店
-words.4|[고르다]|to choose|choisir|挑选|選ぶ
-words.4|[신다]|to put on (shoes, socks)|mettre (chaussures, chaussettes)|穿（鞋、袜子）|履く
-words.4|[벗다]|to take off|enlever|脱|脱ぐ
-words.4|[끼다]|to put on (ring, gloves)|mettre (bague, gants)|戴（戒指、手套）|はめる
-words.4|[매다]|to tie (a tie, a belt)|nouer (cravate, ceinture)|系（领带、腰带）|締める
-words.4|[어울리다]|to suit|aller bien (à quelqu'un)|适合|似合う
-words.4|[맞다]|to fit; to be right|aller (à la bonne taille) ; être juste|合适；对|合う
-words.4|[깎다]|to bring down (a price)|faire baisser (un prix)|砍价|値切る
-words.4|[빌리다]|to borrow|emprunter|借|借りる
-words.4|[바꾸다]|to change (exchange)|changer (échanger)|换|替える
-words.4|[길다]|long|long|长|長い
-words.4|[짧다]|short|court|短|短い
-words.4|[두껍다]|thick|épais|厚|厚い
-words.4|[얇다]|thin|fin (mince)|薄|薄い
-words.5|[기분]|mood (feeling)|humeur|心情|気分
-words.5|[마음]|heart (mind)|cœur (esprit)|心|心
-words.5|[사랑]|love|amour|爱|愛
-words.5|[걱정]|worry|inquiétude|担心|心配
-words.5|[성격]|personality|caractère|性格|性格
-words.5|[관계]|relationship|relation|关系|関係
-words.5|[사이]|relations (between people)|relations (entre personnes)|（人与人之间的）关系|仲
-words.5|[이웃]|neighbour|voisin|邻居|隣人
-words.5|[기쁘다]|glad|content|高兴|うれしい
-words.5|[슬프다]|sad|triste|难过|悲しい
-words.5|[행복하다]|happy|heureux|幸福|幸せだ
-words.5|[즐겁다]|enjoyable (fun)|joyeux (agréable)|愉快|楽しい
-words.5|[외롭다]|lonely|seul (qui se sent seul)|孤单|寂しい
-words.5|[심심하다]|bored|qui s'ennuie|无聊|退屈だ
-words.5|[무섭다]|scary; scared|effrayant ; qui a peur|可怕；害怕|怖い
-words.5|[부끄럽다]|embarrassed (shy)|gêné (timide)|害羞|恥ずかしい
-words.5|[답답하다]|stifling (frustrating)|étouffant (frustrant)|憋闷|もどかしい
-words.5|[편하다]|comfortable (at ease)|à l'aise|舒服（自在）|楽だ
-words.5|[고맙다]|grateful|reconnaissant|感谢|ありがたい
-words.5|[미안하다]|sorry|désolé|抱歉|すまない
-words.5|[화나다]|to get angry|se fâcher|生气|腹が立つ
-words.5|[놀라다]|to be surprised|être surpris|吃惊|驚く
-words.5|[긴장하다]|to be nervous|être nerveux|紧张|緊張する
-words.5|[실망하다]|to be disappointed|être déçu|失望|がっかりする
-words.5|[감동하다]|to be moved|être ému|感动|感動する
-words.5|[웃다]|to laugh (smile)|rire (sourire)|笑|笑う
-words.5|[울다]|to cry|pleurer|哭|泣く
-words.5|[친절하다]|kind|aimable|亲切|親切だ
-words.5|[착하다]|good-natured|gentil (bon)|善良|優しい
-words.5|[조용하다]|quiet|calme|安静|静かだ
-words.5|[활발하다]|outgoing (lively)|plein d'entrain|活泼|活発だ
-words.5|[성실하다]|conscientious|consciencieux|诚实认真|まじめだ
-words.5|[부지런하다]|hard-working|travailleur|勤快|勤勉だ
-words.5|[게으르다]|lazy|paresseux|懒|怠惰だ
-words.5|[귀엽다]|cute|mignon|可爱|かわいい
-words.5|[친하다]|close (friends)|proche (ami)|亲近|親しい
-words.5|[사귀다]|to make friends; to go out with|se lier d'amitié ; sortir avec|交（朋友）；交往|付き合う
-words.5|[헤어지다]|to part; to break up|se quitter ; rompre|分开；分手|別れる
-words.5|[싸우다]|to fight (argue)|se disputer|吵架|けんかする
-words.5|[화해하다]|to make up|se réconcilier|和好|仲直りする
-words.5|[믿다]|to trust (believe)|faire confiance (croire)|相信|信じる
-words.5|[돕다]|to help|aider|帮助|助ける
-words.5|[이해하다]|to understand|comprendre|理解|理解する
-words.5|[소개하다]|to introduce|présenter|介绍|紹介する
-words.5|[초대하다]|to invite|inviter|邀请|招待する
-words.5|[축하하다]|to congratulate|féliciter|祝贺|祝う
-words.5|[부탁하다]|to ask a favour|demander un service|拜托|頼む
-words.5|[사과하다]|to apologise|s'excuser|道歉|謝る
-words.5|[자랑하다]|to boast (show off)|se vanter|炫耀|自慢する
-words.5|[칭찬하다]|to praise|faire des compliments|称赞|ほめる
-words.6|[계절]|season|saison|季节|季節
-words.6|[장마]|rainy season|saison des pluies|梅雨|梅雨
-words.6|[바람]|wind|vent|风|風
-words.6|[구름]|cloud|nuage|云|雲
-words.6|[하늘]|sky|ciel|天空|空
-words.6|[해]|sun|soleil|太阳|太陽
-words.6|[달]|moon|lune|月亮|月
-words.6|[별]|star|étoile|星星|星
-words.6|[꽃]|flower|fleur|花|花
-words.6|[나무]|tree|arbre|树|木
-words.6|[단풍]|autumn leaves|feuilles d'automne|红叶|紅葉
-words.6|[자연]|nature|nature|自然|自然
-words.6|[맑다]|clear (sky)|dégagé (ciel)|晴朗|晴れている
-words.6|[흐리다]|cloudy|nuageux|阴|曇っている
-words.6|[불다]|to blow|souffler|刮（风）|吹く
-words.6|[쌀쌀하다]|chilly|frais (frisquet)|凉飕飕的|肌寒い
-words.6|[취미]|hobby|loisir|爱好|趣味
-words.6|[운동]|exercise (sport)|sport (exercice)|运动|運動
-words.6|[등산]|hiking|randonnée en montagne|登山|登山
-words.6|[낚시]|fishing|pêche|钓鱼|釣り
-words.6|[산책]|walk (stroll)|promenade|散步|散歩
-words.6|[음악]|music|musique|音乐|音楽
-words.6|[노래]|song|chanson|歌|歌
-words.6|[그림]|picture (painting)|dessin (peinture)|图画|絵
-words.6|[요리]|cooking|cuisine|做菜|料理
-words.6|[독서]|reading|lecture|读书|読書
-words.6|[축구]|football|football|足球|サッカー
-words.6|[야구]|baseball|baseball|棒球|野球
-words.6|[춤]|dance|danse|舞蹈|踊り
-words.6|[피아노]|piano|piano|钢琴|ピアノ
-words.6|[찍다]|to take (a photo)|prendre (une photo)|拍（照）|撮る
-words.6|[그리다]|to draw (paint)|dessiner (peindre)|画|描く
-words.6|[부르다]|to sing|chanter|唱|歌う
-words.6|[치다]|to play (piano, tennis)|jouer (du piano, au tennis)|弹（琴）；打（球）|弾く、（テニスを）する
-words.6|[추다]|to dance|danser|跳（舞）|踊る
-words.6|[즐기다]|to enjoy|profiter de (apprécier)|享受|楽しむ
-words.6|[모으다]|to collect|collectionner|收集|集める
-words.6|[잃어버리다]|to lose|perdre|丢|なくす
-words.6|[찾다]|to look for; to find|chercher ; trouver|找|探す、見つける
-words.6|[열다]|to open|ouvrir|开|開ける
-words.6|[닫다]|to close|fermer|关|閉める
-words.6|[켜다]|to turn on|allumer|打开（电器）|つける
-words.6|[끄다]|to turn off|éteindre|关掉（电器）|消す
-words.6|[씻다]|to wash|laver|洗|洗う
-words.6|[빠르다]|fast|rapide|快|速い
-words.6|[느리다]|slow|lent|慢|遅い
-words.6|[무겁다]|heavy|lourd|重|重い
-words.6|[가볍다]|light (not heavy)|léger|轻|軽い
-words.6|[깨끗하다]|clean|propre|干净|きれいだ
-words.6|[더럽다]|dirty|sale|脏|汚い
-grammar.1|[어릴 때] 부산에 살았어요.|When I was little, I lived in Busan.|Quand j'étais petit, j'habitais à Busan.|我小时候住在釜山。|小さいころ、釜山に住んでいました。
-grammar.1|저는 밥을 [먹을 때] 텔레비전을 봐요.|I watch TV when I eat.|Je regarde la télé quand je mange.|我吃饭的时候看电视。|私はご飯を食べるとき、テレビを見ます。
-grammar.1|[심심할 때] 음악을 들어요.|When I'm bored, I listen to music.|Quand je m'ennuie, j'écoute de la musique.|无聊的时候我听音乐。|退屈なとき、音楽を聞きます。
-grammar.1|한국에 [왔을 때] 한국어를 하나도 몰랐어요.|When I came to Korea, I didn't know any Korean at all.|Quand je suis arrivé en Corée, je ne savais pas un mot de coréen.|我刚来韩国的时候，一点儿韩语也不会。|韓国に来たとき、韓国語がまったく分かりませんでした。
-grammar.1|비가 [오면] 집에 있을 거예요.|If it rains, I'll stay at home.|S'il pleut, je resterai à la maison.|如果下雨，我就待在家里。|雨が降ったら、家にいるつもりです。
-grammar.1|[피곤하면] 좀 쉬세요.|If you're tired, have a rest.|Si vous êtes fatigué, reposez-vous un peu.|累的话就休息一下吧。|疲れたら少し休んでください。
-grammar.1|이 약을 [먹으면] 괜찮을 거예요.|If you take this medicine, you'll be fine.|Si vous prenez ce médicament, ça ira mieux.|吃了这个药就会好的。|この薬を飲めば大丈夫でしょう。
-grammar.1|서울에 [살면] 지하철이 편해요.|If you live in Seoul, the subway is convenient.|Quand on habite à Séoul, le métro est pratique.|住在首尔的话，坐地铁很方便。|ソウルに住んでいれば、地下鉄が便利です。
-grammar.1|[추우니까] 창문을 닫으세요.|It's cold, so please close the window.|Il fait froid, alors fermez la fenêtre.|天冷，请把窗户关上。|寒いから窓を閉めてください。
-grammar.1|지금 [바쁘니까] 나중에 전화할게요.|I'm busy now, so I'll call you later.|Je suis occupé en ce moment, je vous rappelle plus tard.|我现在忙，等会儿给你打电话。|今忙しいので、あとで電話します。
-grammar.1|시간이 [없으니까] 택시를 타세요.|There's no time, so take a taxi.|Il n'y a pas le temps, prenez un taxi.|没时间了，坐出租车吧。|時間がないから、タクシーに乗ってください。
-grammar.1|[도와줘서] 고마워요.|Thank you for helping me.|Merci de m'avoir aidé.|谢谢你帮我。|手伝ってくれてありがとうございます。
-grammar.1|비가 [오는데] 우산 있어요?|It's raining – do you have an umbrella?|Il pleut : vous avez un parapluie ?|下雨了，你有伞吗？|雨が降っていますが、傘はありますか。
-grammar.1|저는 [학생인데] 할인돼요?|I'm a student – is there a discount?|Je suis étudiant : il y a une réduction ?|我是学生，可以打折吗？|学生なんですが、割引になりますか。
-grammar.1|이 식당은 [비싼데] 정말 맛있어요.|This restaurant is expensive, but it's really good.|Ce restaurant est cher, mais vraiment bon.|这家餐厅很贵，但是真的很好吃。|この食堂は高いけど、本当においしいです。
-grammar.1|형은 키가 [큰데] 저는 작아요.|My older brother is tall, but I'm short.|Mon grand frère est grand, mais moi, je suis petit.|哥哥个子高，我却很矮。|兄は背が高いですが、私は低いです。
-grammar.1|사진 좀 [찍어 주세요].|Please take a photo for me.|Prenez-moi en photo, s'il vous plaît.|请帮我拍张照片。|写真を撮ってください。
-grammar.1|주소를 문자로 [보내 주세요].|Please text me the address.|Envoyez-moi l'adresse par SMS, s'il vous plaît.|请把地址发短信给我。|住所をメッセージで送ってください。
-grammar.1|친구가 길을 [가르쳐 줬어요].|A friend showed me the way.|Un ami m'a indiqué le chemin.|朋友给我指了路。|友だちが道を教えてくれました。
-grammar.1|동생에게 책을 [읽어 줬어요].|I read a book to my younger sibling.|J'ai lu un livre à mon petit frère.|我给弟弟读了书。|弟に本を読んであげました。
-grammar.1|이 옷 한번 [입어 보세요].|Try these clothes on.|Essayez donc ce vêtement.|试穿一下这件衣服吧。|この服、一度着てみてください。
-grammar.1|한국 음식을 [먹어 봤어요]?|Have you tried Korean food?|Vous avez déjà goûté la cuisine coréenne ?|你吃过韩国菜吗？|韓国料理を食べてみましたか。
-grammar.1|제주도에 꼭 [가 보고 싶어요].|I'd really like to go to Jeju Island.|J'aimerais vraiment aller sur l'île de Jeju.|我很想去济州岛看看。|済州島にぜひ行ってみたいです。
-grammar.1|내일은 일찍 [일어나야 해요].|I have to get up early tomorrow.|Demain, je dois me lever tôt.|明天得早起。|明日は早く起きなければなりません。
-grammar.1|여권을 꼭 [가져가야 돼요].|You must take your passport with you.|Il faut absolument prendre son passeport.|一定要带护照。|パスポートを必ず持っていかなければなりません。
-grammar.1|숙제를 오늘까지 [내야 돼요].|I have to hand in my homework by today.|Je dois rendre mes devoirs aujourd'hui au plus tard.|作业今天之前必须交。|宿題を今日までに出さなければなりません。
-grammar.1|이 약은 하루에 세 번 [먹어야 해요].|You have to take this medicine three times a day.|Ce médicament se prend trois fois par jour.|这个药一天要吃三次。|この薬は一日に三回飲まなければなりません。
-grammar.1|여기에서 사진을 [찍으면 안 돼요].|You mustn't take photos here.|Il est interdit de prendre des photos ici.|这里不能拍照。|ここで写真を撮ってはいけません。
-grammar.1|수업 시간에 [늦으면 안 돼요].|You mustn't be late for class.|Il ne faut pas être en retard en cours.|上课不能迟到。|授業に遅れてはいけません。
-grammar.1|술을 [마시면 안 돼요].|You mustn't drink alcohol.|Vous ne devez pas boire d'alcool.|不能喝酒。|お酒を飲んではいけません。
-grammar.1|창문을 [열어도 돼요]?|May I open the window?|Je peux ouvrir la fenêtre ?|我可以开窗户吗？|窓を開けてもいいですか。
-grammar.1|이 펜 [써도 돼요]?|May I use this pen?|Je peux utiliser ce stylo ?|我可以用这支笔吗？|このペン、使ってもいいですか。
-grammar.1|네, 여기 [앉아도 돼요].|Yes, you can sit here.|Oui, vous pouvez vous asseoir ici.|可以，你坐这儿吧。|はい、ここに座ってもいいですよ。
-grammar.1|[자기 전에] 이를 닦아요.|I brush my teeth before I go to bed.|Je me brosse les dents avant de me coucher.|我睡觉前刷牙。|寝る前に歯を磨きます。
-grammar.1|[출발하기 전에] 연락 주세요.|Get in touch before you set off.|Prévenez-moi avant de partir.|出发前请联系我。|出発する前に連絡してください。
-grammar.1|수업이 [끝난 후에] 도서관에 가요.|After class, I go to the library.|Après les cours, je vais à la bibliothèque.|下课以后我去图书馆。|授業が終わった後、図書館に行きます。
-grammar.1|밥을 [먹은 후에] 이 약을 드세요.|Take this medicine after eating.|Prenez ce médicament après avoir mangé.|饭后请吃这个药。|ご飯を食べた後にこの薬を飲んでください。
-grammar.1|내일 다시 [전화할게요].|I'll call again tomorrow.|Je rappellerai demain.|我明天再打电话。|明日また電話します。
-grammar.1|가방이 무거우면 제가 [들게요].|If your bag is heavy, I'll carry it.|Si votre sac est lourd, je le porte.|包重的话我来拿吧。|かばんが重いなら、私が持ちます。
-grammar.1|다음에는 [늦지 않을게요].|I won't be late next time.|La prochaine fois, je ne serai pas en retard.|下次我不会迟到了。|次は遅れないようにします。
-grammar.2|지금 [듣는] 노래가 뭐예요?|What's the song you're listening to now?|C'est quoi, la chanson que tu écoutes là ?|你现在听的歌是什么？|今聞いている歌は何ですか。
-grammar.2|커피를 [마시는] 사람이 제 동생이에요.|The person drinking coffee is my younger sibling.|La personne qui boit un café, c'est mon petit frère.|在喝咖啡的那个人是我弟弟。|コーヒーを飲んでいる人が私の弟です。
-grammar.2|서울에 [사는] 친구를 만나요.|I'm meeting a friend who lives in Seoul.|Je vois un ami qui habite à Séoul.|我要见一个住在首尔的朋友。|ソウルに住んでいる友だちに会います。
-grammar.2|어제 [본] 영화가 재미있었어요.|The film I saw yesterday was good.|Le film que j'ai vu hier était bien.|昨天看的电影很有意思。|昨日見た映画は面白かったです。
-grammar.2|이건 친구가 [만든] 케이크예요.|This is a cake my friend made.|C'est un gâteau que mon ami a fait.|这是朋友做的蛋糕。|これは友だちが作ったケーキです。
-grammar.2|지난주에 [산] 옷이 작아요.|The clothes I bought last week are too small.|Les vêtements que j'ai achetés la semaine dernière sont trop petits.|上周买的衣服太小了。|先週買った服が小さいです。
-grammar.2|내일 [할] 일이 많아요.|I have a lot to do tomorrow.|J'ai beaucoup de choses à faire demain.|明天要做的事很多。|明日やることがたくさんあります。
-grammar.2|주말에 [먹을] 음식을 샀어요.|I bought food to eat at the weekend.|J'ai acheté de quoi manger pour le week-end.|我买了周末要吃的东西。|週末に食べる物を買いました。
-grammar.2|지금 비가 [오고 있어요].|It's raining now.|Il est en train de pleuvoir.|现在正在下雨。|今、雨が降っています。
-grammar.2|요즘 운전을 [배우고 있어요].|I'm learning to drive these days.|En ce moment, j'apprends à conduire.|我最近在学开车。|最近、運転を習っています。
-grammar.2|같이 점심 [먹을까요]?|Shall we have lunch together?|On déjeune ensemble ?|一起吃午饭好吗？|一緒にお昼を食べましょうか。
-grammar.2|내일 날씨가 [추울까요]?|Do you think it will be cold tomorrow?|Vous pensez qu'il fera froid demain ?|明天会冷吗？|明日は寒いでしょうか。
-grammar.2|창문을 [열까요]?|Shall I open the window?|J'ouvre la fenêtre ?|要我开窗吗？|窓を開けましょうか。
-grammar.2|여기에서 잠깐 [쉽시다].|Let's take a short break here.|Faisons une petite pause ici.|我们在这儿休息一会儿吧。|ここで少し休みましょう。
-grammar.2|이번 주말에 같이 김밥을 [만듭시다].|Let's make gimbap together this weekend.|Préparons des gimbap ensemble ce week-end.|这个周末我们一起做紫菜包饭吧。|今週末、一緒にキンパを作りましょう。
-grammar.2|오늘 날씨가 [덥지요]?|It's hot today, isn't it?|Il fait chaud aujourd'hui, hein ?|今天很热吧？|今日は暑いでしょう？
-grammar.2|한국어 공부 [어렵죠]?|Studying Korean is hard, isn't it?|Apprendre le coréen, c'est difficile, non ?|学韩语很难吧？|韓国語の勉強、難しいでしょう？
-grammar.2|민수 씨는 [학생이죠]?|Minsu, you're a student, right?|Minsu, vous êtes étudiant, c'est ça ?|敏秀是学生吧？|ミンスさんは学生ですよね。
-grammar.2|한국어를 정말 [잘하네요].|You speak Korean really well!|Vous parlez vraiment bien coréen !|你韩语说得真好啊！|韓国語が本当に上手ですね。
-grammar.2|와, 경치가 [아름답네요].|Wow, the view is beautiful!|Oh, le paysage est magnifique !|哇，风景真美啊！|わあ、景色がきれいですね。
-grammar.2|오늘은 사람이 정말 [많네요].|There are so many people today!|Il y a vraiment beaucoup de monde aujourd'hui !|今天人真多啊！|今日は本当に人が多いですね。
-grammar.2|와, 정말 [맛있겠어요].|Wow, that looks delicious!|Oh, ça a l'air délicieux !|哇，看起来真好吃！|わあ、本当においしそうですね。
-grammar.2|밤새 일했어요? 많이 [피곤하겠어요].|You worked all night? You must be very tired.|Vous avez travaillé toute la nuit ? Vous devez être très fatigué.|你熬夜工作了？一定很累吧。|徹夜で仕事したんですか。とても疲れているでしょう。
-grammar.2|잘 [먹겠습니다].|Thank you for the meal. (before eating)|Bon appétit, merci. (avant de manger)|我开动了。（饭前）|いただきます。
-grammar.2|내년에 한국에서 [살려고 해요].|I'm planning to live in Korea next year.|J'ai l'intention de vivre en Corée l'année prochaine.|我打算明年在韩国生活。|来年、韓国で暮らそうと思っています。
-grammar.2|한국어를 [배우려고] 학원에 다녀요.|I go to a language school to learn Korean.|Je fréquente un institut pour apprendre le coréen.|我为了学韩语去补习班。|韓国語を習おうと思って塾に通っています。
-grammar.2|내일 시험이 [있기 때문에] 오늘은 공부해야 해요.|I have an exam tomorrow, so I have to study today.|J'ai un examen demain, alors je dois réviser aujourd'hui.|因为明天有考试，所以今天得学习。|明日試験があるので、今日は勉強しなければなりません。
-grammar.2|[감기 때문에] 일찍 잤어요.|I went to bed early because of my cold.|Je me suis couché tôt à cause de mon rhume.|因为感冒，我早早就睡了。|風邪のせいで早く寝ました。
-grammar.2|길이 [막혔기 때문에] 늦었어요.|I was late because the traffic was bad.|J'étais en retard parce qu'il y avait des bouchons.|因为堵车，所以迟到了。|道が混んでいたので遅れました。
-grammar.2|오늘이 [어제보다] 더 추워요.|Today is colder than yesterday.|Aujourd'hui, il fait plus froid qu'hier.|今天比昨天更冷。|今日は昨日より寒いです。
-grammar.2|지하철이 [버스보다] 빨라요.|The subway is faster than the bus.|Le métro est plus rapide que le bus.|地铁比公交车快。|地下鉄はバスより速いです。
-grammar.2|과일 중에서 딸기를 [제일] 좋아해요.|Of all fruit, I like strawberries best.|De tous les fruits, ce sont les fraises que je préfère.|水果中我最喜欢草莓。|果物の中でいちごがいちばん好きです。
-grammar.2|[맛있게] 드세요.|Enjoy your meal.|Bon appétit.|请慢用。|おいしく召し上がってください。
-grammar.2|좀 [크게] 말해 주세요.|Please speak a bit louder.|Parlez un peu plus fort, s'il vous plaît.|请大声一点说。|もう少し大きな声で話してください。
-grammar.2|부모님은 어디에 [사세요]?|Where do your parents live?|Où habitent vos parents ?|您父母住在哪里？|ご両親はどちらにお住まいですか。
-grammar.2|[아버지께서] 신문을 읽으세요.|My father is reading the newspaper.|Mon père lit le journal.|爸爸在看报纸。|父が新聞を読んでいます。
-grammar.2|선생님은 지금 사무실에 [계세요].|The teacher is in the office now.|Le professeur est dans son bureau en ce moment.|老师现在在办公室。|先生は今、事務室にいらっしゃいます。
-grammar.2|할아버지께 선물을 [드렸어요].|I gave my grandfather a present.|J'ai offert un cadeau à mon grand-père.|我给爷爷送了礼物。|祖父にプレゼントを差し上げました。
-grammar.2|실례지만 [연세가] 어떻게 되세요?|Excuse me, may I ask how old you are?|Excusez-moi, puis-je vous demander votre âge ?|冒昧问一下，您多大年纪了？|失礼ですが、おいくつでいらっしゃいますか。
-grammar.2|선생님 [댁이] 어디세요?|Where do you live? (said to a teacher)|Professeur, où habitez-vous ?|老师，您家在哪里？|先生のお宅はどちらですか。
-talk.1|어떻게 오셨어요?|What brings you here today?|Qu'est-ce qui vous amène ?|您哪里不舒服？|どうなさいましたか。|[감기에 걸려서] 왔어요.|I've caught a cold.|J'ai attrapé un rhume.|我感冒了。|風邪をひいて来ました。
-talk.1|언제부터 그랬어요?|Since when has it been like this?|Depuis quand est-ce comme ça ?|从什么时候开始的？|いつからですか。|[사흘 전부터] 기침을 해요.|I've been coughing for three days.|Je tousse depuis trois jours.|三天前开始咳嗽。|三日前からせきが出ます。
-talk.1|저희 병원에 처음 오셨어요?|Is this your first visit to our clinic?|C'est votre première visite chez nous ?|您是第一次来我们医院吗？|当院は初めてですか。|네, [오늘 처음 왔어요].|Yes, today is my first time.|Oui, je viens pour la première fois.|是的，今天第一次来。|はい、今日が初めてです。
-talk.1|알레르기 있으세요?|Do you have any allergies?|Vous avez des allergies ?|您有过敏吗？|アレルギーはありますか。|아니요, [알레르기는 없어요].|No, I don't have any allergies.|Non, je n'ai pas d'allergies.|没有，我没有过敏。|いいえ、アレルギーはありません。
-talk.1|이 약은 식사하고 삼십 분 후에 드세요.|Take this medicine thirty minutes after a meal.|Prenez ce médicament trente minutes après le repas.|这个药饭后三十分钟吃。|この薬は食後三十分たってから飲んでください。|[하루에 몇 번] 먹어야 돼요?|How many times a day do I have to take it?|Je dois le prendre combien de fois par jour ?|一天要吃几次？|一日に何回飲まなければなりませんか。
-talk.1|이 약을 드시면 졸릴 수 있어요.|This medicine may make you sleepy.|Ce médicament peut donner envie de dormir.|吃了这个药可能会犯困。|この薬を飲むと眠くなることがあります。|그럼 [운전하면 안 돼요]?|So I shouldn't drive?|Alors je ne dois pas conduire ?|那就不能开车吗？|じゃあ、運転してはいけませんか。
-talk.1|언제로 예약해 드릴까요?|When would you like to book?|Pour quand voulez-vous réserver ?|给您约在什么时候？|ご予約はいつにいたしましょうか。|[목요일 오후로] 해 주세요.|Thursday afternoon, please.|Jeudi après-midi, s'il vous plaît.|请约星期四下午。|木曜日の午後でお願いします。
-talk.1|몇 시가 괜찮으세요?|What time suits you?|Quelle heure vous convient ?|您几点方便？|何時がよろしいですか。|[세 시 이후에는] 다 괜찮아요.|Any time after three is fine.|Après trois heures, tout me va.|三点以后都可以。|三時以降ならいつでも大丈夫です。
-talk.1|예약을 좀 바꾸고 싶은데요.|I'd like to change my booking.|Je voudrais modifier mon rendez-vous.|我想改一下预约。|予約を変更したいんですが。|네, [언제로] 바꿔 드릴까요?|Certainly. To when?|Bien sûr. Pour quand ?|好的，给您改到什么时候？|はい、いつに変更しましょうか。
-talk.1|약속을 다음 주로 미뤄도 돼요?|Can we put off our meeting until next week?|On peut reporter notre rendez-vous à la semaine prochaine ?|我们的约会可以推到下周吗？|約束を来週に延ばしてもいいですか。|그럼요. [다음 주 화요일은] 어때요?|Of course. How about next Tuesday?|Bien sûr. Mardi prochain, ça vous va ?|当然可以。下周二怎么样？|もちろんです。来週の火曜日はどうですか。
-talk.1|죄송한데, 예약을 취소해도 돼요?|Sorry, may I cancel my booking?|Désolé, je peux annuler ma réservation ?|不好意思，可以取消预约吗？|すみませんが、予約を取り消してもいいですか。|네, [취소해 드릴게요].|Yes, I'll cancel it for you.|Oui, je vous l'annule.|好的，我帮您取消。|はい、お取り消しします。
-talk.1|성함이 어떻게 되세요?|May I have your name, please?|Puis-je avoir votre nom ?|请问您叫什么名字？|お名前をお願いします。|[박서연입니다].|It's Park Seoyeon.|Park Seoyeon.|我叫朴瑞妍。|パク・ソヨンです。
-talk.1|무엇을 도와드릴까요?|How can I help you?|Que puis-je faire pour vous ?|有什么可以帮您的？|どのようなご用件でしょうか。|[통장을 만들고 싶어요].|I'd like to open an account.|Je voudrais ouvrir un compte.|我想开个账户。|口座を作りたいです。
-talk.1|신분증 있으세요?|Do you have any ID?|Vous avez une pièce d'identité ?|您带身份证件了吗？|身分証はお持ちですか。|네, [여권 여기 있어요].|Yes, here's my passport.|Oui, voici mon passeport.|带了，这是我的护照。|はい、パスポートはこちらです。
-talk.1|환전하시겠어요?|Would you like to exchange some money?|Vous souhaitez changer de l'argent ?|您要换钱吗？|両替なさいますか。|네, [이 돈을 원으로] 바꿔 주세요.|Yes, please change this money into won.|Oui, changez cet argent en wons, s'il vous plaît.|是的，请把这些钱换成韩元。|はい、このお金をウォンに替えてください。
-talk.1|소포를 어디로 보내세요?|Where are you sending the parcel?|Où envoyez-vous ce colis ?|包裹寄到哪里？|小包はどちらに送りますか。|[제주도로] 보내 주세요.|To Jeju Island, please.|À l'île de Jeju, s'il vous plaît.|请寄到济州岛。|済州島に送ってください。
-talk.1|안에 뭐가 들어 있어요?|What's inside?|Qu'est-ce qu'il y a dedans ?|里面装的是什么？|中に何が入っていますか。|[책하고 옷이에요].|Books and clothes.|Des livres et des vêtements.|书和衣服。|本と服です。
-talk.1|언제쯤 도착해요?|When will it arrive?|Il arrivera vers quand ?|大概什么时候到？|いつごろ着きますか。|[모레쯤] 도착할 거예요.|It should arrive the day after tomorrow.|Il devrait arriver après-demain.|大概后天到。|あさってごろ着くでしょう。
-talk.1|시청까지 몇 정거장 가야 돼요?|How many stops is it to City Hall?|Combien d'arrêts jusqu'à l'hôtel de ville ?|到市政府要坐几站？|市庁までいくつ目ですか。|[세 정거장만] 가면 돼요.|Just three stops.|Seulement trois arrêts.|只要坐三站就行。|三つ目で降りれば大丈夫です。
-talk.1|어디에서 갈아타야 돼요?|Where do I have to change?|Où dois-je changer ?|要在哪儿换乘？|どこで乗り換えればいいですか。|[시청역에서] 2호선으로 갈아타세요.|Change to Line 2 at City Hall Station.|Changez pour la ligne 2 à la station City Hall.|在市政府站换乘2号线。|市庁駅で2号線に乗り換えてください。
-talk.1|교통카드는 어디에서 충전해요?|Where can I top up my transport card?|Où peut-on recharger sa carte de transport ?|交通卡在哪儿充值？|交通カードはどこでチャージしますか。|[편의점에서] 충전할 수 있어요.|You can top it up at a convenience store.|Vous pouvez la recharger dans une supérette.|可以在便利店充值。|コンビニでチャージできます。
-talk.1|손님, 어디로 모실까요?|Where can I take you?|Où puis-je vous conduire ?|您去哪儿？|お客さん、どちらまでお送りしましょうか。|[이 주소로] 가 주세요.|To this address, please.|À cette adresse, s'il vous plaît.|请去这个地址。|この住所までお願いします。
-talk.1|길이 많이 막히네요.|The traffic is really bad.|Ça bouchonne beaucoup.|路上很堵啊。|道がすごく混んでいますね。|그럼 [여기에서] 내릴게요.|Then I'll get out here.|Alors je descends ici.|那我在这儿下车吧。|じゃあ、ここで降ります。
-talk.1|기사님, 카드로 계산할게요.|I'll pay by card, please.|Je vais payer par carte.|师傅，我刷卡。|運転手さん、カードで払います。|네, [여기에 카드를 대 주세요].|OK, tap your card here.|D'accord, posez votre carte ici.|好的，请在这里刷卡。|はい、ここにカードをタッチしてください。
-talk.1|이번 주말에 방 있어요?|Do you have a room this weekend?|Vous avez une chambre ce week-end ?|这个周末有房间吗？|今週末、部屋は空いていますか。|네, [두 사람이 쓰는 방이] 있어요.|Yes, we have a room for two.|Oui, nous avons une chambre pour deux.|有，有双人间。|はい、二人用の部屋があります。
-talk.1|하룻밤에 얼마예요?|How much is it per night?|C'est combien la nuit ?|一晚多少钱？|一泊いくらですか。|[십이만 원이에요].|It's 120,000 won.|C'est 120 000 wons.|十二万韩元。|十二万ウォンです。
-talk.1|아침 식사도 포함돼요?|Is breakfast included?|Le petit-déjeuner est compris ?|含早餐吗？|朝食も含まれていますか。|네, [아침은 무료예요].|Yes, breakfast is free.|Oui, le petit-déjeuner est offert.|含，早餐免费。|はい、朝食は無料です。
-talk.1|부산 가는 기차표 있어요?|Are there any train tickets to Busan?|Il reste des billets de train pour Busan ?|有去釜山的火车票吗？|釜山行きの列車の切符はありますか。|[오후 두 시 표만] 남았어요.|Only tickets for 2 p.m. are left.|Il ne reste que des billets pour 14 h.|只剩下午两点的票了。|午後二時の切符しか残っていません。
-talk.1|왕복으로 드릴까요?|Would you like a return ticket?|Je vous mets un aller-retour ?|要往返票吗？|往復になさいますか。|아니요, [편도로] 주세요.|No, one way, please.|Non, un aller simple, s'il vous plaît.|不用，请给我单程票。|いいえ、片道でお願いします。
-talk.1|창가 자리로 드릴까요?|Would you like a window seat?|Vous voulez une place côté fenêtre ?|要靠窗的座位吗？|窓側の席になさいますか。|네, [창가 자리가] 좋아요.|Yes, a window seat would be great.|Oui, côté fenêtre, ce serait bien.|好的，靠窗的就好。|はい、窓側がいいです。
-talk.2|무슨 일 있어요?|Is something wrong?|Il y a un problème ?|出什么事了？|どうしたんですか。|[지갑을 잃어버렸어요].|I've lost my wallet.|J'ai perdu mon portefeuille.|我的钱包丢了。|財布をなくしました。
-talk.2|제가 도와드릴까요?|Shall I help you?|Je peux vous aider ?|要我帮您吗？|お手伝いしましょうか。|네, [이것 좀 들어 주세요].|Yes, could you hold this for me, please?|Oui, tenez ça un instant, s'il vous plaît.|好的，请帮我拿一下这个。|はい、これをちょっと持ってください。
-talk.2|길을 잃으셨어요?|Are you lost?|Vous êtes perdu ?|您迷路了吗？|道に迷われましたか。|네, [이 주소를] 찾고 있어요.|Yes, I'm looking for this address.|Oui, je cherche cette adresse.|是的，我在找这个地址。|はい、この住所を探しています。
-talk.2|이 기계는 어떻게 써요?|How do you use this machine?|Comment marche cette machine ?|这台机器怎么用？|この機械はどうやって使いますか。|[이 버튼을] 누르세요.|Press this button.|Appuyez sur ce bouton.|按这个按钮。|このボタンを押してください。
-talk.2|사진 좀 찍어 주시겠어요?|Could you take a photo of us?|Vous pourriez nous prendre en photo ?|能帮我们拍张照吗？|写真を撮っていただけますか。|그럼요, [어디를 누르면 돼요]?|Sure, where do I press?|Bien sûr, j'appuie où ?|当然，按哪里？|いいですよ、どこを押せばいいですか。
-talk.2|토요일이 제 생일인데 파티에 올 수 있어요?|Saturday is my birthday – can you come to the party?|Samedi, c'est mon anniversaire : vous pouvez venir à la fête ?|星期六是我的生日，你能来参加派对吗？|土曜日が誕生日なんですが、パーティーに来られますか。|그럼요, [꼭 갈게요].|Of course, I'll definitely be there.|Bien sûr, je viendrai sans faute.|当然，我一定去。|もちろん、必ず行きます。
-talk.2|금요일에 우리 집에서 저녁 먹을까요?|Shall we have dinner at my place on Friday?|On dîne chez moi vendredi ?|星期五在我家吃晚饭怎么样？|金曜日にうちで夕食を食べませんか。|좋아요. [뭐 가져갈까요]?|Great. What shall I bring?|Avec plaisir. J'apporte quoi ?|好啊。我带点什么去？|いいですね。何を持っていきましょうか。
-talk.2|내일 같이 등산 갈 수 있어요?|Can you come hiking with us tomorrow?|Vous pouvez venir en randonnée avec nous demain ?|明天能一起去爬山吗？|明日一緒に山登りに行けますか。|미안해요, 내일은 [일이 있어서] 못 가요.|Sorry, I've got something on tomorrow, so I can't.|Désolé, demain j'ai un empêchement, je ne peux pas.|抱歉，明天有事去不了。|すみません、明日は用事があって行けません。
-talk.2|커피 한잔할까요?|Shall we grab a coffee?|On prend un café ?|一起喝杯咖啡吧？|コーヒーでも飲みましょうか。|좋아요, [제가 살게요].|Sounds good – my treat.|Bonne idée, c'est moi qui invite.|好啊，我请客。|いいですね、私がおごります。
-talk.2|다음 주에 같이 영화 봐요.|Let's see a film together next week.|Allons voir un film ensemble la semaine prochaine.|下周一起看电影吧。|来週一緒に映画を見ましょう。|다음 주는 좀 바쁜데, [그다음 주는] 어때요?|Next week is a bit busy – how about the week after?|La semaine prochaine, je suis un peu pris ; et la suivante ?|下周有点忙，再下一周怎么样？|来週は少し忙しいんですが、その次の週はどうですか。
-talk.2|이번 모임에 오실 거죠?|You're coming to the get-together, aren't you?|Vous venez à la réunion entre amis, n'est-ce pas ?|这次聚会您会来吧？|今度の集まりにはいらっしゃいますよね。|죄송해요, [이번에는] 어려워요.|Sorry, this time I can't make it.|Désolé, cette fois, ça va être difficile.|抱歉，这次恐怕不行。|すみません、今回は難しいです。
-talk.2|왜 이렇게 늦었어요?|Why are you so late?|Pourquoi êtes-vous si en retard ?|怎么来得这么晚？|どうしてこんなに遅れたんですか。|죄송해요, [길이 많이 막혔어요].|Sorry, the traffic was terrible.|Désolé, il y avait beaucoup de bouchons.|对不起，路上太堵了。|すみません、道がすごく混んでいました。
-talk.2|저기요, 제 발을 밟으셨어요.|Excuse me, you stepped on my foot.|Excusez-moi, vous m'avez marché sur le pied.|不好意思，您踩到我的脚了。|あの、足を踏まれましたよ。|아, [정말 죄송합니다].|Oh, I'm terribly sorry.|Oh, je suis vraiment désolé.|啊，真对不起。|あ、本当に申し訳ありません。
-talk.2|어제 왜 전화 안 받았어요?|Why didn't you answer the phone yesterday?|Pourquoi n'avez-vous pas répondu au téléphone hier ?|昨天怎么不接电话？|昨日どうして電話に出なかったんですか。|미안해요, [휴대폰을 집에 두고 나갔어요].|Sorry, I left my phone at home.|Désolé, j'avais laissé mon portable à la maison.|对不起，我把手机忘在家里了。|ごめんなさい、携帯を家に置いて出かけました。
-talk.2|다음부터는 조심하세요.|Please be careful from now on.|Faites attention à l'avenir.|下次注意一点。|次からは気をつけてください。|네, [다시는 안 그럴게요].|I will – it won't happen again.|Oui, ça ne se reproduira plus.|好的，我再也不会这样了。|はい、二度としません。
-talk.2|정말 미안해요.|I'm really sorry.|Je suis vraiment désolé.|真的很抱歉。|本当にごめんなさい。|[신경 쓰지 마세요].|Don't worry about it.|Ne vous en faites pas.|别在意。|気にしないでください。
-talk.2|여보세요, 거기 서울치과죠?|Hello, is that Seoul Dental Clinic?|Allô, c'est bien le cabinet dentaire Séoul ?|喂，是首尔牙科吗？|もしもし、ソウル歯科ですよね。|아니요, [전화 잘못 거셨어요].|No, you've got the wrong number.|Non, vous vous êtes trompé de numéro.|不是，您打错了。|いいえ、番号をお間違えです。
-talk.2|민수 씨 좀 바꿔 주시겠어요?|Could I speak to Minsu, please?|Pourrais-je parler à Minsu, s'il vous plaît ?|能请敏秀接一下电话吗？|ミンスさんに代わっていただけますか。|네, [잠깐만 기다리세요].|Sure, just a moment.|Oui, un instant, s'il vous plaît.|好的，请稍等。|はい、少々お待ちください。
-talk.2|팀장님은 지금 회의 중이세요.|The team leader is in a meeting at the moment.|Le chef d'équipe est en réunion en ce moment.|组长现在在开会。|チーム長は今、会議中です。|그럼 [나중에 다시] 전화할게요.|Then I'll call back later.|Alors je rappellerai plus tard.|那我晚点再打。|では、あとでまた電話します。
-talk.2|연락처 좀 알려 주시겠어요?|Could you give me your contact details?|Pourriez-vous me donner vos coordonnées ?|能告诉我您的联系方式吗？|連絡先を教えていただけますか。|네, [제 번호를] 문자로 보내 드릴게요.|Sure, I'll text you my number.|Oui, je vous envoie mon numéro par SMS.|好的，我把号码发短信给您。|はい、私の番号をメッセージで送ります。
-talk.2|잘 안 들려요.|I can't hear you very well.|Je vous entends mal.|听不太清楚。|よく聞こえません。|그럼 제가 [다시 걸게요].|Then I'll call you back.|Alors je vous rappelle.|那我重新打过去。|では、かけ直します。
-talk.2|문자 보냈는데 봤어요?|I sent you a text – did you see it?|Je vous ai envoyé un SMS, vous l'avez vu ?|我发了短信，你看到了吗？|メッセージを送ったんですが、見ましたか。|아직 못 봤어요. [지금 확인할게요].|Not yet. I'll check now.|Pas encore. Je regarde tout de suite.|还没看，我现在就看。|まだ見ていません。今確認します。
-talk.2|몇 시쯤 전화하면 돼요?|About what time should I call?|Vers quelle heure puis-je appeler ?|大概几点打电话合适？|何時ごろ電話すればいいですか。|[저녁 일곱 시 이후에] 전화 주세요.|Call me after seven in the evening.|Appelez-moi après sept heures du soir.|请晚上七点以后打给我。|夜七時以降に電話してください。
-talk.2|회의는 몇 시에 시작해요?|What time does the meeting start?|La réunion commence à quelle heure ?|会议几点开始？|会議は何時に始まりますか。|[오후 두 시부터] 한 시간 동안 해요.|It's from 2 p.m., for an hour.|À partir de 14 h, pendant une heure.|从下午两点开始，开一个小时。|午後二時から一時間です。
-talk.2|이 서류는 언제까지 보내야 돼요?|By when do I have to send this document?|Je dois envoyer ce document avant quand ?|这份文件要在什么时候之前发？|この書類はいつまでに送ればいいですか。|[금요일까지] 보내 주세요.|Please send it by Friday.|Envoyez-le d'ici vendredi, s'il vous plaît.|请在星期五之前发。|金曜日までに送ってください。
-talk.2|팀장님, 내일 하루 쉬어도 될까요?|Could I take tomorrow off?|Est-ce que je pourrais prendre ma journée demain ?|组长，我明天可以请一天假吗？|チーム長、明日一日休んでもいいでしょうか。|네, [그렇게 하세요].|Yes, go ahead.|Oui, faites donc.|好的，就这样吧。|はい、そうしてください。
-talk.2|선생님, 질문이 있는데요.|Excuse me, I have a question.|Professeur, j'ai une question.|老师，我有个问题。|先生、質問があるんですが。|네, [뭐든지] 물어보세요.|Sure, ask me anything.|Oui, demandez-moi ce que vous voulez.|好，什么都可以问。|はい、何でも聞いてください。
-talk.2|숙제 다 했어요?|Have you finished your homework?|Vous avez fini vos devoirs ?|作业都做完了吗？|宿題は全部終わりましたか。|아니요, [아직 못 했어요].|No, I haven't managed to yet.|Non, je n'ai pas encore pu.|没有，还没做完。|いいえ、まだできていません。
-talk.2|기말고사가 언제예요?|When is the end-of-term exam?|C'est quand, l'examen de fin de semestre ?|期末考试是什么时候？|期末試験はいつですか。|[다음 주 월요일이에요].|It's next Monday.|C'est lundi prochain.|下周一。|来週の月曜日です。
-talk.2|오늘 수업 어땠어요?|How was class today?|Comment était le cours aujourd'hui ?|今天的课怎么样？|今日の授業はどうでしたか。|좀 어려웠지만 [재미있었어요].|It was a bit hard, but fun.|Un peu difficile, mais intéressant.|有点难，但很有意思。|少し難しかったけど、面白かったです。
+@title words.1|Body, health and the hospital|Le corps, la santé et l'hôpital|Körper, Gesundheit und Krankenhaus|身体、健康和医院|体・健康・病院
+@title words.2|Travel and transport|Voyages et transports|Reisen und Verkehr|旅行和交通|旅行と交通
+@title words.3|Work, school and appointments|Travail, études et rendez-vous|Arbeit, Schule und Termine|工作、学习和约定|仕事・学校・約束
+@title words.4|Shopping, clothes and services|Achats, vêtements et services|Einkaufen, Kleidung und Dienstleistungen|购物、服装和服务|買い物・服・サービス
+@title words.5|Feelings, character and relationships|Sentiments, caractère et relations|Gefühle, Charakter und Beziehungen|情感、性格和人际关系|気持ち・性格・人間関係
+@title words.6|Nature, hobbies and useful verbs|Nature, loisirs et verbes utiles|Natur, Hobbys und nützliche Verben|自然、爱好和常用动词|自然・趣味・よく使う動詞
+@title grammar.1|When, if, because and rules|Quand, si, parce que et règles|Wann, wenn, weil und Regeln|时间、条件、原因和规则|時・条件・理由・ルール
+@title grammar.2|Describing, suggesting and honorifics|Décrire, proposer et parler poliment|Beschreiben, vorschlagen und Ehrformen|修饰、提议和敬语|名詞の修飾・誘い・敬語
+@title talk.1|Clinic, bookings, bank and getting around|Médecin, réservations, banque et déplacements|Praxis, Reservierungen, Bank und unterwegs|看病、预约、银行和出行|病院・予約・銀行・移動
+@title talk.2|Help, invitations, apologies, phone and work|Aide, invitations, excuses, téléphone et travail|Hilfe, Einladungen, Entschuldigungen, Telefon und Arbeit|求助、邀请、道歉、电话和工作|助け・誘い・おわび・電話・職場
+# @goal part|example in Korean|why en|why fr|why de|why zh-Hans|why ja|can en|can fr|can de|can zh-Hans|can ja
+@goal words.1|감기에 걸려서 기침이 나요.|Sooner or later every trip includes a pharmacy or a clinic, and there you need the words for the body, the symptoms and the people who help. “{ex}”|Tôt ou tard, chaque séjour passe par une pharmacie ou un cabinet médical, et il faut alors les mots du corps, des symptômes et des soignants. « {ex} »|Früher oder später gehört zu jeder Reise eine Apotheke oder eine Arztpraxis, und dort brauchst du die Wörter für den Körper, die Beschwerden und die Menschen, die dir helfen. „{ex}“|旅途中迟早会去药店或诊所，这时就需要身体、症状和医护人员的说法。“{ex}”|旅先では遅かれ早かれ薬局や病院に行くことになります。そこでは体、症状、医療スタッフの言葉が必要です。「{ex}」|Recognise and type about 50 words for parts of the body, symptoms, the clinic, medicine and how you feel, and understand them on a pharmacy label or a clinic sign.|Reconnaître et taper une cinquantaine de mots pour les parties du corps, les symptômes, le cabinet médical, les médicaments et ce que l'on ressent, et les comprendre sur une boîte de médicaments ou un panneau de clinique.|Etwa 50 Wörter für Körperteile, Beschwerden, die Praxis, Medikamente und dein Befinden erkennen und tippen und sie auf einem Apothekenetikett oder einem Praxisschild verstehen.|认识并能打出约50个关于身体部位、症状、医院、药物和身体感受的词，并能在药盒和医院指示牌上看懂。|体の部位・症状・病院・薬・体調を表す約50語を見分けて入力でき、薬の袋や病院の案内で理解できます。
+@goal words.2|부산까지 왕복 표 두 장 주세요.|Booking a ticket, finding your seat and changing lines are the moments where travel Korean really counts. “{ex}”|Réserver un billet, trouver sa place, changer de ligne : c'est là que le coréen du voyage compte vraiment. « {ex} »|Eine Fahrkarte buchen, deinen Platz finden und die Linie wechseln: In diesen Momenten zählt Reisekoreanisch wirklich. „{ex}“|订票、找座位、换乘，正是旅行韩语真正派上用场的时候。“{ex}”|切符を予約し、席を見つけ、乗り換える。旅行の韓国語が本当に役立つのはそういう場面です。「{ex}」|Recognise and type about 50 words for trips, tickets, seats, buses and the subway, roads and landscapes, and understand them on signs, tickets and route maps.|Reconnaître et taper une cinquantaine de mots pour les voyages, les billets, les places, le bus et le métro, les routes et les paysages, et les comprendre sur les panneaux, les billets et les plans du réseau.|Etwa 50 Wörter für Reisen, Fahrkarten, Sitzplätze, Busse und U-Bahn, Straßen und Landschaften erkennen und tippen und sie auf Schildern, Fahrkarten und Linienplänen verstehen.|认识并能打出约50个关于旅行、票务、座位、公交地铁、道路和风景的词，并能在指示牌、车票和线路图上看懂。|旅行・切符・座席・バスと地下鉄・道路・風景を表す約50語を見分けて入力でき、案内表示や切符、路線図で理解できます。
+@goal words.3|내일 회의를 다음 주로 미뤘어요.|Most of your week is work or classes, meetings and homework, and the plans you make and change around them. “{ex}”|L'essentiel de la semaine, ce sont le travail ou les cours, les réunions et les devoirs, et les rendez-vous qu'on fixe et qu'on déplace autour. « {ex} »|Den Großteil deiner Woche füllen Arbeit oder Unterricht, Besprechungen und Hausaufgaben, und die Pläne, die du darum herum machst und änderst. „{ex}“|一周的大部分时间都花在工作或上课、开会和作业上，还有围绕它们定下又改掉的约定。“{ex}”|一週間の大半は仕事や授業、会議や宿題、そしてそのまわりで決めたり変えたりする約束です。「{ex}」|Recognise and type about 50 words for the office, school and university, and verbs for starting, finishing, preparing, cancelling and putting things off.|Reconnaître et taper une cinquantaine de mots du bureau, de l'école et de l'université, et des verbes pour commencer, finir, préparer, annuler et reporter.|Etwa 50 Wörter für Büro, Schule und Uni erkennen und tippen, dazu Verben für Anfangen, Beenden, Vorbereiten, Absagen und Verschieben.|认识并能打出约50个关于办公室、学校和大学的词，以及开始、结束、准备、取消和推迟等动词。|職場・学校・大学の言葉と、始める・終わる・準備する・キャンセルする・延ばすなどの動詞、約50語を見分けて入力できます。
+@goal words.4|이 셔츠를 다른 사이즈로 바꿀 수 있어요?|Shops in Korea are a great place to practise: sizes, colours, a discount, an exchange or a parcel to send. “{ex}”|Les magasins sont un excellent terrain d'entraînement : tailles, couleurs, une réduction, un échange ou un colis à envoyer. « {ex} »|Läden in Korea sind ein toller Ort zum Üben: Größen, Farben, ein Rabatt, ein Umtausch oder ein Paket, das du verschicken willst. „{ex}“|在韩国的商店里最适合练习：尺码、颜色、打折、换货或者寄快递。“{ex}”|韓国のお店は練習にぴったりの場所です。サイズ、色、割引、交換、宅配便。「{ex}」|Recognise and type about 50 words for paying, refunds and exchanges, clothes and accessories, delivery and services, and the different Korean verbs for putting on shoes, rings or a tie.|Reconnaître et taper une cinquantaine de mots pour payer, se faire rembourser ou échanger, les vêtements et accessoires, la livraison et les services, et les différents verbes coréens pour mettre des chaussures, une bague ou une cravate.|Etwa 50 Wörter für Bezahlen, Erstattung und Umtausch, Kleidung und Accessoires, Lieferung und Dienstleistungen erkennen und tippen, dazu die verschiedenen koreanischen Verben für das Anziehen von Schuhen, Ringen oder einer Krawatte.|认识并能打出约50个关于付款、退换货、服装配饰、快递和服务的词，以及穿鞋、戴戒指、系领带等不同的“穿戴”动词。|支払い・返品と交換・服と小物・配達やサービスを表す約50語を見分けて入力でき、靴・指輪・ネクタイなどで使い分ける「身につける」動詞を選べます。
+@goal words.5|친구가 생일을 축하해 줘서 정말 기뻤어요.|Once small talk is easy, people start telling you how they feel and what others are like. These words let you follow, and answer kindly. “{ex}”|Quand les échanges simples deviennent faciles, on commence à vous dire ce qu'on ressent et comment sont les autres. Ces mots permettent de suivre et de répondre avec gentillesse. « {ex} »|Wenn Smalltalk leicht fällt, erzählen dir die Leute, wie sie sich fühlen und wie andere sind. Mit diesen Wörtern kannst du folgen und freundlich antworten. „{ex}“|寒暄变得容易之后，人们就会开始说自己的感受和别人的性格。有了这些词，你就能听懂并友好地回应。“{ex}”|あいさつが楽になると、相手は気持ちや人柄の話を始めます。この言葉があれば、話についていき、やさしく返事ができます。「{ex}」|Recognise and type about 50 words for moods and feelings, character, and what people do in relationships, such as inviting, helping, fighting and making up.|Reconnaître et taper une cinquantaine de mots pour l'humeur et les sentiments, le caractère, et ce qu'on fait dans les relations : inviter, aider, se disputer, se réconcilier.|Etwa 50 Wörter für Stimmungen und Gefühle, Charakter und das, was Menschen in Beziehungen tun, etwa einladen, helfen, streiten und sich versöhnen, erkennen und tippen.|认识并能打出约50个关于心情和情感、性格以及人际交往（邀请、帮助、吵架、和好等）的词。|気分や気持ち、性格、そして誘う・助ける・けんかする・仲直りするなど人付き合いを表す約50語を見分けて入力できます。
+@goal words.6|바람이 불고 하늘이 맑아요.|Weather and hobbies are the topics everyone can talk about, and the verbs here (open, close, turn on, lose, find) are used every day. “{ex}”|La météo et les loisirs sont des sujets que tout le monde aborde, et les verbes de cette partie (ouvrir, fermer, allumer, perdre, trouver) servent tous les jours. « {ex} »|Wetter und Hobbys sind Themen, über die jeder sprechen kann, und die Verben hier (öffnen, schließen, einschalten, verlieren, finden) braucht man jeden Tag. „{ex}“|天气和爱好是人人都能聊的话题，这里的动词（开、关、打开、丢、找）每天都会用到。“{ex}”|天気と趣味はだれとでも話せる話題で、ここの動詞（開ける・閉める・つける・なくす・探す）は毎日使います。「{ex}」|Recognise and type about 50 words for the sky, the seasons and nature, hobbies and the verbs that go with them, and common verbs and adjectives such as 켜다, 끄다, 빠르다 and 무겁다.|Reconnaître et taper une cinquantaine de mots pour le ciel, les saisons et la nature, les loisirs et leurs verbes, et des verbes et adjectifs courants comme 켜다, 끄다, 빠르다 et 무겁다.|Etwa 50 Wörter für Himmel, Jahreszeiten und Natur, Hobbys und die passenden Verben sowie häufige Verben und Adjektive wie 켜다, 끄다, 빠르다 und 무겁다 erkennen und tippen.|认识并能打出约50个关于天空、季节和自然、爱好及其搭配动词的词，以及켜다、끄다、빠르다、무겁다等常用动词和形容词。|空・季節・自然、趣味とそれに使う動詞、켜다・끄다・빠르다・무겁다などのよく使う動詞と形容詞、約50語を見分けて入力できます。
+@goal grammar.1|시간이 없으니까 택시를 타세요.|Level 2 is where Korean sentences start to link up: when something happens, if, because, but, and what you must, may or may not do. “{ex}” These endings sit on the stems you met in level 1.|Au niveau 2, les phrases coréennes commencent à s'enchaîner : quand, si, parce que, mais, et ce qu'on doit, peut ou ne doit pas faire. « {ex} » Ces terminaisons s'ajoutent aux radicaux vus au niveau 1.|Auf Stufe 2 beginnen koreanische Sätze, sich zu verbinden: wann etwas passiert, wenn, weil, aber und was man muss, darf oder nicht darf. „{ex}“ Diese Endungen hängen an den Stämmen, die du auf Stufe 1 kennengelernt hast.|到了二级，韩语句子开始连起来：什么时候、如果、因为、但是，以及必须做、可以做、不能做什么。“{ex}” 这些词尾都接在一级学过的词干后面。|レベル2では、文がつながり始めます。〜とき、〜たら、〜から、〜けど、そして、しなければならないこと、してもいいこと、してはいけないこと。「{ex}」 これらの語尾は、レベル1で覚えた語幹に付きます。|Recognise and type -(으)ㄹ 때, -(으)면, -(으)니까, -는데/-(으)ㄴ데, -아/어 주다, -아/어 보다, -아/어야 하다, -(으)면 안 되다, -아/어도 되다, -기 전에, -(으)ㄴ 후에 and -(으)ㄹ게요, choose the right form after a consonant, a vowel or ㄹ, and choose between -(으)니까 and -아서.|Reconnaître et taper -(으)ㄹ 때, -(으)면, -(으)니까, -는데/-(으)ㄴ데, -아/어 주다, -아/어 보다, -아/어야 하다, -(으)면 안 되다, -아/어도 되다, -기 전에, -(으)ㄴ 후에 et -(으)ㄹ게요, choisir la bonne forme après une consonne, une voyelle ou ㄹ, et choisir entre -(으)니까 et -아서.|-(으)ㄹ 때, -(으)면, -(으)니까, -는데/-(으)ㄴ데, -아/어 주다, -아/어 보다, -아/어야 하다, -(으)면 안 되다, -아/어도 되다, -기 전에, -(으)ㄴ 후에 und -(으)ㄹ게요 erkennen und tippen, die richtige Form nach Konsonant, Vokal oder ㄹ wählen und zwischen -(으)니까 und -아서 entscheiden.|认识并能打出-(으)ㄹ 때、-(으)면、-(으)니까、-는데/-(으)ㄴ데、-아/어 주다、-아/어 보다、-아/어야 하다、-(으)면 안 되다、-아/어도 되다、-기 전에、-(으)ㄴ 후에和-(으)ㄹ게요，能根据辅音、元音或ㄹ结尾选对形式，并能区分-(으)니까和-아서。|-(으)ㄹ 때、-(으)면、-(으)니까、-는데/-(으)ㄴ데、-아/어 주다、-아/어 보다、-아/어야 하다、-(으)면 안 되다、-아/어도 되다、-기 전에、-(으)ㄴ 후에、-(으)ㄹ게요 を見分けて入力でき、子音・母音・ㄹ のどれで終わるかに合わせて形を選び、-(으)니까 と -아서 を使い分けられます。
+@goal grammar.2|할머니께서 주신 선물이에요.|Two things make your Korean sound grown-up: describing things with whole clauses (“the film I saw yesterday”) and speaking politely about older people. “{ex}” This part adds both, plus suggestions, guesses and comparisons.|Deux choses donnent à votre coréen un air adulte : décrire avec des propositions entières (« le film que j'ai vu hier ») et parler poliment des personnes plus âgées. « {ex} » Cette partie apporte les deux, plus les propositions, les suppositions et les comparaisons.|Zwei Dinge lassen dein Koreanisch erwachsen klingen: Dinge mit ganzen Satzteilen beschreiben („der Film, den ich gestern gesehen habe“) und höflich über ältere Menschen sprechen. „{ex}“ Dieser Teil bringt beides, dazu Vorschläge, Vermutungen und Vergleiche.|有两样东西能让你的韩语显得成熟：用整个小句来修饰名词（“我昨天看的电影”），以及有礼貌地谈论长辈。“{ex}” 这一部分把两者都教给你，还有提议、推测和比较。|韓国語を大人らしくするのは二つ。文で名詞を説明すること（「昨日見た映画」）と、目上の人について丁寧に話すことです。「{ex}」 この課では、その二つに加えて、誘い・推量・比較を学びます。|Recognise and type noun modifiers -는, -(으)ㄴ and -(으)ㄹ, -고 있다, -(으)ㄹ까요?, -(으)ㅂ시다, -지요?, -네요, -겠어요, -(으)려고 하다, -기 때문에, 보다 and 제일, adverbs in -게, and basic honorifics (-(으)시-, 께서, 드리다, 계시다, 연세, 댁).|Reconnaître et taper les formes déterminantes -는, -(으)ㄴ et -(으)ㄹ, -고 있다, -(으)ㄹ까요?, -(으)ㅂ시다, -지요?, -네요, -겠어요, -(으)려고 하다, -기 때문에, 보다 et 제일, les adverbes en -게 et les bases du langage honorifique (-(으)시-, 께서, 드리다, 계시다, 연세, 댁).|Die Nomen-Attribute -는, -(으)ㄴ und -(으)ㄹ, -고 있다, -(으)ㄹ까요?, -(으)ㅂ시다, -지요?, -네요, -겠어요, -(으)려고 하다, -기 때문에, 보다 und 제일, Adverbien auf -게 und grundlegende Ehrformen (-(으)시-, 께서, 드리다, 계시다, 연세, 댁) erkennen und tippen.|认识并能打出定语形式-는、-(으)ㄴ、-(으)ㄹ，以及-고 있다、-(으)ㄹ까요?、-(으)ㅂ시다、-지요?、-네요、-겠어요、-(으)려고 하다、-기 때문에、보다和제일、副词形-게，还有基础敬语（-(으)시-、께서、드리다、계시다、연세、댁）。|連体形 -는・-(으)ㄴ・-(으)ㄹ、-고 있다、-(으)ㄹ까요?、-(으)ㅂ시다、-지요?、-네요、-겠어요、-(으)려고 하다、-기 때문에、보다と제일、副詞の -게、敬語の基本（-(으)시-、께서、드리다、계시다、연세、댁）を見分けて入力できます。
+@goal talk.1|목요일 오후로 예약해 주세요.|Level 2 conversations happen at counters: the clinic, the pharmacy, the bank, the post office, the station and the hotel desk. The staff speak politely and quickly, and a few set phrases carry you through. “{ex}”|Les conversations du niveau 2 se passent aux guichets : cabinet médical, pharmacie, banque, poste, gare et réception d'hôtel. Le personnel parle poliment et vite, et quelques formules toutes faites vous tirent d'affaire. « {ex} »|Gespräche auf Stufe 2 finden am Schalter statt: in der Praxis, der Apotheke, der Bank, der Post, am Bahnhof und an der Hotelrezeption. Das Personal spricht höflich und schnell, und ein paar feste Wendungen bringen dich durch. „{ex}“|二级的对话大多发生在柜台前：诊所、药店、银行、邮局、车站和酒店前台。工作人员说话礼貌又快，掌握几句固定说法就能应付。“{ex}”|レベル2の会話は窓口で起こります。病院、薬局、銀行、郵便局、駅、ホテルのフロント。スタッフは丁寧に早口で話しますが、決まった言い方をいくつか知っていれば乗り切れます。「{ex}」|Understand and choose the right reply when a doctor or pharmacist asks about your symptoms, when you make, move or cancel a booking, open an account, send a parcel, change lines or take a taxi, and book a room or a train ticket.|Comprendre et choisir la bonne réponse quand un médecin ou un pharmacien vous interroge, quand vous prenez, déplacez ou annulez un rendez-vous, ouvrez un compte, envoyez un colis, changez de ligne, prenez un taxi, ou réservez une chambre ou un billet de train.|Die richtige Antwort verstehen und wählen, wenn eine Ärztin oder ein Apotheker nach deinen Beschwerden fragt, wenn du eine Reservierung machst, verschiebst oder absagst, ein Konto eröffnest, ein Paket verschickst, umsteigst oder Taxi fährst und ein Zimmer oder eine Zugfahrkarte buchst.|在医生或药剂师询问症状、预约或改约取消、开户、寄包裹、换乘、坐出租车，以及订房间或火车票时，能听懂并选出合适的回答。|医師や薬剤師に症状を聞かれたとき、予約をする・変える・取り消すとき、口座を作る、小包を送る、乗り換える、タクシーに乗る、部屋や列車の切符を予約するときに、相手の言葉を理解して正しい返事を選べます。
+@goal talk.2|미안해요, 다시는 안 그럴게요.|Living in Korean means more than buying things: asking for help, accepting or turning down an invitation, saying sorry, handling a phone call and talking with colleagues and teachers. “{ex}”|Vivre en coréen, c'est plus qu'acheter : demander de l'aide, accepter ou refuser une invitation, s'excuser, gérer un appel et parler avec des collègues et des professeurs. « {ex} »|Auf Koreanisch leben heißt mehr als einkaufen: um Hilfe bitten, eine Einladung annehmen oder ablehnen, sich entschuldigen, ein Telefonat führen und mit Kollegen und Lehrern sprechen. „{ex}“|用韩语生活不只是买东西：还要求助、接受或婉拒邀请、道歉、打电话，以及和同事、老师交谈。“{ex}”|韓国語で暮らすことは、買い物だけではありません。助けを求める、誘いを受ける・断る、謝る、電話に対応する、同僚や先生と話す。「{ex}」|Understand and choose the right reply when you need help, are invited or have to say no politely, apologise or accept an apology, make or take a phone call, and talk about meetings, deadlines, homework and exams.|Comprendre et choisir la bonne réponse quand vous avez besoin d'aide, êtes invité ou devez refuser poliment, présentez ou acceptez des excuses, passez ou recevez un appel, et parlez de réunions, d'échéances, de devoirs et d'examens.|Die richtige Antwort verstehen und wählen, wenn du Hilfe brauchst, eingeladen wirst oder höflich absagen musst, dich entschuldigst oder eine Entschuldigung annimmst, anrufst oder angerufen wirst und über Besprechungen, Fristen, Hausaufgaben und Prüfungen sprichst.|在需要帮助、受到邀请或要委婉拒绝、道歉或接受道歉、打电话或接电话，以及谈论会议、截止时间、作业和考试时，能听懂并选出合适的回答。|助けが必要なとき、誘われたときや丁寧に断るとき、謝るときや謝られたとき、電話をかける・受けるとき、会議・締め切り・宿題・試験について話すときに、相手の言葉を理解して正しい返事を選べます。
+words.1|[몸]|body|corps|der Körper|身体|体
+words.1|[머리]|head; hair|tête ; cheveux|der Kopf; die Haare|头；头发|頭、髪
+words.1|[얼굴]|face|visage|das Gesicht|脸|顔
+words.1|[코]|nose|nez|die Nase|鼻子|鼻
+words.1|[입]|mouth|bouche|der Mund|嘴|口
+words.1|[귀]|ear|oreille|das Ohr|耳朵|耳
+words.1|[목]|neck; throat|cou ; gorge|der Hals; die Kehle|脖子；嗓子|首、のど
+words.1|[어깨]|shoulder|épaule|die Schulter|肩膀|肩
+words.1|[손]|hand|main|die Hand|手|手
+words.1|[발]|foot|pied|der Fuß|脚|足
+words.1|[다리]|leg|jambe|das Bein|腿|脚
+words.1|[허리]|lower back; waist|bas du dos ; taille|der untere Rücken; die Taille|腰|腰
+words.1|[무릎]|knee|genou|das Knie|膝盖|ひざ
+words.1|[건강]|health|santé|die Gesundheit|健康|健康
+words.1|[병]|illness|maladie|die Krankheit|病|病気
+words.1|[감기]|cold (illness)|rhume|die Erkältung|感冒|風邪
+words.1|[기침]|cough|toux|der Husten|咳嗽|せき
+words.1|[콧물]|runny nose|nez qui coule|die laufende Nase|鼻涕|鼻水
+words.1|[두통]|headache|mal de tête|die Kopfschmerzen|头疼|頭痛
+words.1|[배탈]|upset stomach|indigestion|die Magenverstimmung|闹肚子|おなかをこわすこと
+words.1|[상처]|wound|blessure|die Wunde|伤口|傷
+words.1|[환자]|patient|patient|der Patient|病人|患者
+words.1|[약]|medicine|médicament|das Medikament|药|薬
+words.1|[약사]|pharmacist|pharmacien|der Apotheker|药剂师|薬剤師
+words.1|[진찰]|medical examination|consultation (examen médical)|die ärztliche Untersuchung|看病（诊察）|診察
+words.1|[주사]|injection|piqûre|die Spritze|打针|注射
+words.1|[수술]|operation (surgery)|opération (chirurgie)|die Operation|手术|手術
+words.1|[입원]|admission to hospital|hospitalisation|die Aufnahme ins Krankenhaus|住院|入院
+words.1|[퇴원]|leaving hospital|sortie de l'hôpital|die Entlassung aus dem Krankenhaus|出院|退院
+words.1|[응급실]|emergency room|urgences|die Notaufnahme|急诊室|救急室
+words.1|[내과]|internal medicine (general clinic)|médecine générale|die Innere Medizin (Hausarztpraxis)|内科|内科
+words.1|[치과]|dentist's|dentiste|der Zahnarzt|牙科|歯医者
+words.1|[안과]|eye clinic|ophtalmologie|die Augenarztpraxis|眼科|眼科
+words.1|[처방전]|prescription|ordonnance|das Rezept|处方|処方箋
+words.1|[접수]|reception (registration)|accueil (enregistrement)|die Anmeldung (Empfang)|挂号（登记）|受付
+words.1|[보험]|insurance|assurance|die Versicherung|保险|保険
+words.1|[증상]|symptom|symptôme|das Symptom|症状|症状
+words.1|[알약]|tablet (pill)|comprimé|die Tablette|药片|錠剤
+words.1|[연고]|ointment|pommade|die Salbe|药膏|軟膏
+words.1|[반창고]|plaster (adhesive bandage)|pansement|das Pflaster|创可贴|ばんそうこう
+words.1|[체온]|body temperature|température du corps|die Körpertemperatur|体温|体温
+words.1|[다치다]|to get hurt|se blesser|sich verletzen|受伤|けがをする
+words.1|[낫다]|to get better|guérir|gesund werden|（病）好|治る
+words.1|[부러지다]|to break (a bone)|se casser|brechen (Knochen)|断|折れる
+words.1|[붓다]|to swell|enfler|anschwellen|肿|腫れる
+words.1|[피곤하다]|tired|fatigué|müde|累|疲れている
+words.1|[건강하다]|healthy|en bonne santé|gesund|健康的|健康だ
+words.1|[가렵다]|itchy|qui démange|juckend|痒|かゆい
+words.1|[어지럽다]|dizzy|qui a la tête qui tourne|schwindlig|头晕|めまいがする
+words.1|[토하다]|to vomit|vomir|sich übergeben|呕吐|吐く
+words.2|[여권]|passport|passeport|der Reisepass|护照|パスポート
+words.2|[비자]|visa|visa|das Visum|签证|ビザ
+words.2|[짐]|luggage|bagages|das Gepäck|行李|荷物
+words.2|[숙소]|accommodation|hébergement|die Unterkunft|住处|宿
+words.2|[예약]|reservation|réservation|die Reservierung|预订|予約
+words.2|[관광]|sightseeing|tourisme|die Besichtigung|观光|観光
+words.2|[관광객]|tourist|touriste|der Tourist|游客|観光客
+words.2|[관광지]|tourist spot|site touristique|die Sehenswürdigkeit|旅游景点|観光地
+words.2|[기념품]|souvenir|souvenir|das Souvenir|纪念品|お土産
+words.2|[경치]|scenery|paysage|die Landschaft (Aussicht)|风景|景色
+words.2|[출국]|leaving the country|sortie du territoire|die Ausreise|出境|出国
+words.2|[입국]|entering the country|entrée sur le territoire|die Einreise|入境|入国
+words.2|[환전]|currency exchange|change (de devises)|der Geldwechsel|换钱|両替
+words.2|[출발]|departure|départ|die Abfahrt, der Abflug|出发|出発
+words.2|[도착]|arrival|arrivée|die Ankunft|到达|到着
+words.2|[항공권]|plane ticket|billet d'avion|das Flugticket|机票|航空券
+words.2|[왕복]|return (round trip)|aller-retour|hin und zurück|往返|往復
+words.2|[편도]|one way|aller simple|die einfache Fahrt|单程|片道
+words.2|[좌석]|seat|place assise|der Sitzplatz|座位|座席
+words.2|[창가]|window side|côté fenêtre|der Fensterplatz|靠窗|窓側
+words.2|[통로]|aisle|couloir (allée)|der Gang|过道|通路
+words.2|[고속버스]|express bus|car express|der Fernbus|高速大巴|高速バス
+words.2|[터미널]|bus terminal|gare routière|der Busbahnhof|客运站|ターミナル
+words.2|[기사님]|driver (polite)|chauffeur (poli)|der Fahrer (höflich)|司机师傅|運転手さん
+words.2|[승객]|passenger|passager|der Fahrgast|乘客|乗客
+words.2|[교통카드]|transport card|carte de transport|die Verkehrskarte|交通卡|交通カード
+words.2|[요금]|fare (charge)|tarif|der Fahrpreis (die Gebühr)|费用|料金
+words.2|[환승]|transfer (between lines)|correspondance|das Umsteigen|换乘|乗り換え
+words.2|[노선도]|route map|plan du réseau|der Linienplan|线路图|路線図
+words.2|[호선]|(subway) line number|ligne (de métro) n°|die Linie (U-Bahn-Nummer)|（地铁）号线|（地下鉄の）〜号線
+words.2|[안내소]|information desk|bureau d'information|die Information (Auskunftsschalter)|咨询处|案内所
+words.2|[매표소]|ticket office|guichet|der Fahrkartenschalter|售票处|切符売り場
+words.2|[방향]|direction|direction|die Richtung|方向|方向
+words.2|[횡단보도]|pedestrian crossing|passage piéton|der Zebrastreifen|人行横道|横断歩道
+words.2|[신호등]|traffic lights|feu de circulation|die Ampel|红绿灯|信号
+words.2|[교통]|traffic (transport)|circulation (transports)|der Verkehr|交通|交通
+words.2|[고속도로]|motorway|autoroute|die Autobahn|高速公路|高速道路
+words.2|[주차장]|car park|parking|der Parkplatz|停车场|駐車場
+words.2|[주유소]|petrol station|station-service|die Tankstelle|加油站|ガソリンスタンド
+words.2|[섬]|island|île|die Insel|岛|島
+words.2|[해변]|beach|plage|der Strand|海滩|海辺
+words.2|[호수]|lake|lac|der See|湖|湖
+words.2|[시골]|countryside|campagne|das Land (auf dem Land)|乡下|田舎
+words.2|[갈아타다]|to change (trains, buses)|changer (de ligne)|umsteigen|换车|乗り換える
+words.2|[내리다]|to get off|descendre (d'un véhicule)|aussteigen|下（车）|降りる
+words.2|[걷다]|to walk|marcher|gehen (zu Fuß)|走路|歩く
+words.2|[건너다]|to cross|traverser|überqueren|过（马路）|渡る
+words.2|[늦다]|to be late|être en retard|spät sein, sich verspäten|晚、迟|遅れる
+words.2|[막히다]|to be jammed (traffic)|être embouteillé|verstopft sein (Verkehr)|堵（车）|渋滞する
+words.2|[떠나다]|to leave|partir|abfahren, weggehen|离开|発つ
+words.3|[회의]|meeting|réunion|die Besprechung, die Sitzung|会议|会議
+words.3|[출근]|going to work|départ au travail|der Weg zur Arbeit|上班|出勤
+words.3|[퇴근]|leaving work|sortie du travail|der Feierabend|下班|退勤
+words.3|[출장]|business trip|déplacement professionnel|die Dienstreise|出差|出張
+words.3|[휴가]|leave (holiday from work)|congés|der Urlaub (von der Arbeit)|休假|休暇
+words.3|[월급]|monthly salary|salaire mensuel|das Monatsgehalt|月薪|月給
+words.3|[동료]|colleague|collègue|der Kollege|同事|同僚
+words.3|[팀장님]|team leader|chef d'équipe|der Teamleiter|组长|チーム長
+words.3|[사무실]|office (room)|bureau (pièce)|das Büro (Raum)|办公室|事務室
+words.3|[직장]|workplace|lieu de travail|der Arbeitsplatz|工作单位|職場
+words.3|[면접]|interview (for a job or school)|entretien (d'embauche ou d'admission)|das Vorstellungsgespräch|面试|面接
+words.3|[아르바이트]|part-time job|petit boulot|der Nebenjob|打工|アルバイト
+words.3|[서류]|documents (papers)|documents (papiers)|die Unterlagen|文件|書類
+words.3|[일정]|schedule|programme (emploi du temps)|der Zeitplan|日程|日程
+words.3|[계획]|plan|plan (projet)|der Plan|计划|計画
+words.3|[약속]|appointment (promise)|rendez-vous (promesse)|die Verabredung (das Versprechen)|约会、约定|約束
+words.3|[연락]|contact (getting in touch)|nouvelles (contact)|der Kontakt (sich melden)|联系|連絡
+words.3|[이메일]|email|e-mail|die E-Mail|电子邮件|メール
+words.3|[수업]|class (lesson)|cours|der Unterricht (die Stunde)|课|授業
+words.3|[숙제]|homework|devoirs|die Hausaufgaben|作业|宿題
+words.3|[시험]|exam|examen|die Prüfung|考试|試験
+words.3|[성적]|grades|notes (résultats)|die Noten|成绩|成績
+words.3|[교과서]|textbook|manuel scolaire|das Lehrbuch|教科书|教科書
+words.3|[강의]|lecture|cours magistral|die Vorlesung|讲课|講義
+words.3|[발표]|presentation|exposé|das Referat, die Präsentation|发言（报告）|発表
+words.3|[질문]|question|question|die Frage|提问|質問
+words.3|[대답]|answer|réponse|die Antwort|回答|答え
+words.3|[문제]|problem; question (in a test)|problème ; question (d'examen)|das Problem; die Aufgabe (im Test)|问题；题|問題
+words.3|[단어]|word|mot|das Wort|单词|単語
+words.3|[문법]|grammar|grammaire|die Grammatik|语法|文法
+words.3|[사전]|dictionary|dictionnaire|das Wörterbuch|词典|辞書
+words.3|[전공]|major (main subject)|matière principale|das Hauptfach|专业|専攻
+words.3|[학기]|semester|semestre|das Semester|学期|学期
+words.3|[방학]|school holidays|vacances scolaires|die Schulferien|假期（寒暑假）|学校の長期休み
+words.3|[입학]|starting school|entrée à l'école|die Einschulung, der Studienbeginn|入学|入学
+words.3|[졸업]|graduation|fin des études (diplôme)|der Abschluss|毕业|卒業
+words.3|[장학금]|scholarship|bourse d'études|das Stipendium|奖学金|奨学金
+words.3|[기숙사]|dormitory|résidence universitaire|das Wohnheim|宿舍|寮
+words.3|[선배]|senior (at school or work)|aîné (à l'école, au travail)|der ältere Kommilitone, der ältere Kollege|前辈|先輩
+words.3|[후배]|junior (at school or work)|cadet (à l'école, au travail)|der jüngere Kommilitone, der jüngere Kollege|后辈|後輩
+words.3|[학원]|private academy (course centre)|institut de cours privés|die Nachhilfeschule (das Kursinstitut)|补习班（培训班）|塾（スクール）
+words.3|[시작하다]|to start|commencer|anfangen|开始|始める
+words.3|[끝나다]|to end|finir|enden|结束|終わる
+words.3|[준비하다]|to prepare|préparer|vorbereiten|准备|準備する
+words.3|[취소하다]|to cancel|annuler|absagen|取消|取り消す
+words.3|[미루다]|to put off|reporter|verschieben|推迟|延ばす
+words.3|[연습하다]|to practise|s'entraîner|üben|练习|練習する
+words.3|[복습하다]|to review (a lesson)|réviser|wiederholen (eine Lektion)|复习|復習する
+words.3|[다니다]|to attend (go regularly)|fréquenter (aller régulièrement)|besuchen (regelmäßig hingehen)|上（学、班）|通う
+words.3|[지각하다]|to be late (for school or work)|arriver en retard (en cours, au travail)|zu spät kommen (zur Schule, zur Arbeit)|迟到|遅刻する
+words.4|[쇼핑]|shopping|shopping|das Einkaufen, das Shopping|购物|ショッピング
+words.4|[가격]|price|prix|der Preis|价格|価格
+words.4|[할인]|discount|réduction|der Rabatt|打折|割引
+words.4|[세일]|sale|soldes|der Ausverkauf (Sale)|促销|セール
+words.4|[영수증]|receipt|reçu|die Quittung|收据|レシート
+words.4|[현금]|cash|espèces|das Bargeld|现金|現金
+words.4|[신용카드]|credit card|carte de crédit|die Kreditkarte|信用卡|クレジットカード
+words.4|[거스름돈]|change (money given back)|monnaie (rendue)|das Wechselgeld|找的零钱|おつり
+words.4|[계산대]|checkout|caisse|die Kasse|收银台|レジ
+words.4|[교환]|exchange|échange|der Umtausch|换货|交換
+words.4|[환불]|refund|remboursement|die Rückerstattung|退款|払い戻し
+words.4|[품절]|sold out|épuisé (rupture de stock)|ausverkauft|售罄|品切れ
+words.4|[사이즈]|size|taille|die Größe|尺码|サイズ
+words.4|[색깔]|colour|couleur|die Farbe|颜色|色
+words.4|[셔츠]|shirt|chemise|das Hemd|衬衫|シャツ
+words.4|[티셔츠]|T-shirt|tee-shirt|das T-Shirt|T恤|Tシャツ
+words.4|[청바지]|jeans|jean|die Jeans|牛仔裤|ジーンズ
+words.4|[원피스]|dress|robe|das Kleid|连衣裙|ワンピース
+words.4|[코트]|coat|manteau|der Mantel|大衣|コート
+words.4|[스웨터]|jumper (sweater)|pull|der Pullover|毛衣|セーター
+words.4|[운동화]|trainers|baskets|die Turnschuhe|运动鞋|スニーカー
+words.4|[구두]|leather shoes|chaussures de ville|die Lederschuhe|皮鞋|革靴
+words.4|[장갑]|gloves|gants|die Handschuhe|手套|手袋
+words.4|[목도리]|scarf|écharpe|der Schal|围巾|マフラー
+words.4|[넥타이]|tie|cravate|die Krawatte|领带|ネクタイ
+words.4|[반지]|ring|bague|der Ring|戒指|指輪
+words.4|[목걸이]|necklace|collier|die Halskette|项链|ネックレス
+words.4|[화장품]|cosmetics|cosmétiques|die Kosmetik|化妆品|化粧品
+words.4|[점원]|shop assistant|vendeur|der Verkäufer|店员|店員
+words.4|[직원]|staff member|employé|der Mitarbeiter|职员|職員
+words.4|[주문]|order|commande|die Bestellung|订购（点单）|注文
+words.4|[배달]|delivery|livraison|die Lieferung|送货（外卖）|配達
+words.4|[택배]|parcel delivery|colis (livraison)|der Paketdienst|快递|宅配便
+words.4|[포장]|wrapping; takeaway|emballage ; à emporter|die Verpackung; zum Mitnehmen|包装；打包|包装、持ち帰り
+words.4|[봉투]|bag; envelope|sac ; enveloppe|die Tüte; der Umschlag|袋子；信封|袋、封筒
+words.4|[무료]|free (of charge)|gratuit|kostenlos|免费|無料
+words.4|[세탁소]|dry cleaner's|pressing|die Reinigung|洗衣店|クリーニング店
+words.4|[고르다]|to choose|choisir|auswählen|挑选|選ぶ
+words.4|[신다]|to put on (shoes, socks)|mettre (chaussures, chaussettes)|anziehen (Schuhe, Socken)|穿（鞋、袜子）|履く
+words.4|[벗다]|to take off|enlever|ausziehen|脱|脱ぐ
+words.4|[끼다]|to put on (ring, gloves)|mettre (bague, gants)|anstecken, anziehen (Ring, Handschuhe)|戴（戒指、手套）|はめる
+words.4|[매다]|to tie (a tie, a belt)|nouer (cravate, ceinture)|binden (Krawatte, Gürtel)|系（领带、腰带）|締める
+words.4|[어울리다]|to suit|aller bien (à quelqu'un)|passen, stehen (zu jemandem)|适合|似合う
+words.4|[맞다]|to fit; to be right|aller (à la bonne taille) ; être juste|passen (Größe); stimmen|合适；对|合う
+words.4|[깎다]|to bring down (a price)|faire baisser (un prix)|herunterhandeln (Preis)|砍价|値切る
+words.4|[빌리다]|to borrow|emprunter|ausleihen|借|借りる
+words.4|[바꾸다]|to change (exchange)|changer (échanger)|umtauschen, wechseln|换|替える
+words.4|[길다]|long|long|lang|长|長い
+words.4|[짧다]|short|court|kurz|短|短い
+words.4|[두껍다]|thick|épais|dick|厚|厚い
+words.4|[얇다]|thin|fin (mince)|dünn|薄|薄い
+words.5|[기분]|mood (feeling)|humeur|die Stimmung (die Laune)|心情|気分
+words.5|[마음]|heart (mind)|cœur (esprit)|das Herz (das Gemüt)|心|心
+words.5|[사랑]|love|amour|die Liebe|爱|愛
+words.5|[걱정]|worry|inquiétude|die Sorge|担心|心配
+words.5|[성격]|personality|caractère|der Charakter|性格|性格
+words.5|[관계]|relationship|relation|die Beziehung|关系|関係
+words.5|[사이]|relations (between people)|relations (entre personnes)|das Verhältnis (zwischen Menschen)|（人与人之间的）关系|仲
+words.5|[이웃]|neighbour|voisin|der Nachbar|邻居|隣人
+words.5|[기쁘다]|glad|content|froh|高兴|うれしい
+words.5|[슬프다]|sad|triste|traurig|难过|悲しい
+words.5|[행복하다]|happy|heureux|glücklich|幸福|幸せだ
+words.5|[즐겁다]|enjoyable (fun)|joyeux (agréable)|fröhlich (vergnüglich)|愉快|楽しい
+words.5|[외롭다]|lonely|seul (qui se sent seul)|einsam|孤单|寂しい
+words.5|[심심하다]|bored|qui s'ennuie|gelangweilt|无聊|退屈だ
+words.5|[무섭다]|scary; scared|effrayant ; qui a peur|unheimlich; ängstlich|可怕；害怕|怖い
+words.5|[부끄럽다]|embarrassed (shy)|gêné (timide)|verlegen (schüchtern)|害羞|恥ずかしい
+words.5|[답답하다]|stifling (frustrating)|étouffant (frustrant)|beklemmend (frustrierend)|憋闷|もどかしい
+words.5|[편하다]|comfortable (at ease)|à l'aise|bequem (entspannt)|舒服（自在）|楽だ
+words.5|[고맙다]|grateful|reconnaissant|dankbar|感谢|ありがたい
+words.5|[미안하다]|sorry|désolé|leidtun|抱歉|すまない
+words.5|[화나다]|to get angry|se fâcher|wütend werden|生气|腹が立つ
+words.5|[놀라다]|to be surprised|être surpris|überrascht sein|吃惊|驚く
+words.5|[긴장하다]|to be nervous|être nerveux|nervös sein|紧张|緊張する
+words.5|[실망하다]|to be disappointed|être déçu|enttäuscht sein|失望|がっかりする
+words.5|[감동하다]|to be moved|être ému|gerührt sein|感动|感動する
+words.5|[웃다]|to laugh (smile)|rire (sourire)|lachen (lächeln)|笑|笑う
+words.5|[울다]|to cry|pleurer|weinen|哭|泣く
+words.5|[친절하다]|kind|aimable|freundlich|亲切|親切だ
+words.5|[착하다]|good-natured|gentil (bon)|gutmütig|善良|優しい
+words.5|[조용하다]|quiet|calme|ruhig|安静|静かだ
+words.5|[활발하다]|outgoing (lively)|plein d'entrain|aufgeschlossen (lebhaft)|活泼|活発だ
+words.5|[성실하다]|conscientious|consciencieux|gewissenhaft|诚实认真|まじめだ
+words.5|[부지런하다]|hard-working|travailleur|fleißig|勤快|勤勉だ
+words.5|[게으르다]|lazy|paresseux|faul|懒|怠惰だ
+words.5|[귀엽다]|cute|mignon|süß, niedlich|可爱|かわいい
+words.5|[친하다]|close (friends)|proche (ami)|befreundet, eng|亲近|親しい
+words.5|[사귀다]|to make friends; to go out with|se lier d'amitié ; sortir avec|sich anfreunden; zusammen sein (mit)|交（朋友）；交往|付き合う
+words.5|[헤어지다]|to part; to break up|se quitter ; rompre|sich trennen; Schluss machen|分开；分手|別れる
+words.5|[싸우다]|to fight (argue)|se disputer|sich streiten|吵架|けんかする
+words.5|[화해하다]|to make up|se réconcilier|sich versöhnen|和好|仲直りする
+words.5|[믿다]|to trust (believe)|faire confiance (croire)|vertrauen (glauben)|相信|信じる
+words.5|[돕다]|to help|aider|helfen|帮助|助ける
+words.5|[이해하다]|to understand|comprendre|verstehen|理解|理解する
+words.5|[소개하다]|to introduce|présenter|vorstellen|介绍|紹介する
+words.5|[초대하다]|to invite|inviter|einladen|邀请|招待する
+words.5|[축하하다]|to congratulate|féliciter|gratulieren|祝贺|祝う
+words.5|[부탁하다]|to ask a favour|demander un service|um einen Gefallen bitten|拜托|頼む
+words.5|[사과하다]|to apologise|s'excuser|sich entschuldigen|道歉|謝る
+words.5|[자랑하다]|to boast (show off)|se vanter|angeben (prahlen)|炫耀|自慢する
+words.5|[칭찬하다]|to praise|faire des compliments|loben|称赞|ほめる
+words.6|[계절]|season|saison|die Jahreszeit|季节|季節
+words.6|[장마]|rainy season|saison des pluies|die Regenzeit|梅雨|梅雨
+words.6|[바람]|wind|vent|der Wind|风|風
+words.6|[구름]|cloud|nuage|die Wolke|云|雲
+words.6|[하늘]|sky|ciel|der Himmel|天空|空
+words.6|[해]|sun|soleil|die Sonne|太阳|太陽
+words.6|[달]|moon|lune|der Mond|月亮|月
+words.6|[별]|star|étoile|der Stern|星星|星
+words.6|[꽃]|flower|fleur|die Blume|花|花
+words.6|[나무]|tree|arbre|der Baum|树|木
+words.6|[단풍]|autumn leaves|feuilles d'automne|das Herbstlaub|红叶|紅葉
+words.6|[자연]|nature|nature|die Natur|自然|自然
+words.6|[맑다]|clear (sky)|dégagé (ciel)|klar (Himmel)|晴朗|晴れている
+words.6|[흐리다]|cloudy|nuageux|bewölkt|阴|曇っている
+words.6|[불다]|to blow|souffler|wehen|刮（风）|吹く
+words.6|[쌀쌀하다]|chilly|frais (frisquet)|frisch, kühl|凉飕飕的|肌寒い
+words.6|[취미]|hobby|loisir|das Hobby|爱好|趣味
+words.6|[운동]|exercise (sport)|sport (exercice)|der Sport (die Bewegung)|运动|運動
+words.6|[등산]|hiking|randonnée en montagne|das Wandern|登山|登山
+words.6|[낚시]|fishing|pêche|das Angeln|钓鱼|釣り
+words.6|[산책]|walk (stroll)|promenade|der Spaziergang|散步|散歩
+words.6|[음악]|music|musique|die Musik|音乐|音楽
+words.6|[노래]|song|chanson|das Lied|歌|歌
+words.6|[그림]|picture (painting)|dessin (peinture)|das Bild (die Malerei)|图画|絵
+words.6|[요리]|cooking|cuisine|das Kochen|做菜|料理
+words.6|[독서]|reading|lecture|das Lesen|读书|読書
+words.6|[축구]|football|football|der Fußball|足球|サッカー
+words.6|[야구]|baseball|baseball|der Baseball|棒球|野球
+words.6|[춤]|dance|danse|der Tanz|舞蹈|踊り
+words.6|[피아노]|piano|piano|das Klavier|钢琴|ピアノ
+words.6|[찍다]|to take (a photo)|prendre (une photo)|machen (ein Foto)|拍（照）|撮る
+words.6|[그리다]|to draw (paint)|dessiner (peindre)|zeichnen (malen)|画|描く
+words.6|[부르다]|to sing|chanter|singen|唱|歌う
+words.6|[치다]|to play (piano, tennis)|jouer (du piano, au tennis)|spielen (Klavier, Tennis)|弹（琴）；打（球）|弾く、（テニスを）する
+words.6|[추다]|to dance|danser|tanzen|跳（舞）|踊る
+words.6|[즐기다]|to enjoy|profiter de (apprécier)|genießen|享受|楽しむ
+words.6|[모으다]|to collect|collectionner|sammeln|收集|集める
+words.6|[잃어버리다]|to lose|perdre|verlieren|丢|なくす
+words.6|[찾다]|to look for; to find|chercher ; trouver|suchen; finden|找|探す、見つける
+words.6|[열다]|to open|ouvrir|öffnen|开|開ける
+words.6|[닫다]|to close|fermer|schließen|关|閉める
+words.6|[켜다]|to turn on|allumer|einschalten|打开（电器）|つける
+words.6|[끄다]|to turn off|éteindre|ausschalten|关掉（电器）|消す
+words.6|[씻다]|to wash|laver|waschen|洗|洗う
+words.6|[빠르다]|fast|rapide|schnell|快|速い
+words.6|[느리다]|slow|lent|langsam|慢|遅い
+words.6|[무겁다]|heavy|lourd|schwer|重|重い
+words.6|[가볍다]|light (not heavy)|léger|leicht (nicht schwer)|轻|軽い
+words.6|[깨끗하다]|clean|propre|sauber|干净|きれいだ
+words.6|[더럽다]|dirty|sale|schmutzig|脏|汚い
+grammar.1|[어릴 때] 부산에 살았어요.|When I was little, I lived in Busan.|Quand j'étais petit, j'habitais à Busan.|Als ich klein war, habe ich in Busan gewohnt.|我小时候住在釜山。|小さいころ、釜山に住んでいました。
+grammar.1|저는 밥을 [먹을 때] 텔레비전을 봐요.|I watch TV when I eat.|Je regarde la télé quand je mange.|Beim Essen schaue ich fern.|我吃饭的时候看电视。|私はご飯を食べるとき、テレビを見ます。
+grammar.1|[심심할 때] 음악을 들어요.|When I'm bored, I listen to music.|Quand je m'ennuie, j'écoute de la musique.|Wenn mir langweilig ist, höre ich Musik.|无聊的时候我听音乐。|退屈なとき、音楽を聞きます。
+grammar.1|한국에 [왔을 때] 한국어를 하나도 몰랐어요.|When I came to Korea, I didn't know any Korean at all.|Quand je suis arrivé en Corée, je ne savais pas un mot de coréen.|Als ich nach Korea kam, konnte ich überhaupt kein Koreanisch.|我刚来韩国的时候，一点儿韩语也不会。|韓国に来たとき、韓国語がまったく分かりませんでした。
+grammar.1|비가 [오면] 집에 있을 거예요.|If it rains, I'll stay at home.|S'il pleut, je resterai à la maison.|Wenn es regnet, bleibe ich zu Hause.|如果下雨，我就待在家里。|雨が降ったら、家にいるつもりです。
+grammar.1|[피곤하면] 좀 쉬세요.|If you're tired, have a rest.|Si vous êtes fatigué, reposez-vous un peu.|Wenn Sie müde sind, ruhen Sie sich ein bisschen aus.|累的话就休息一下吧。|疲れたら少し休んでください。
+grammar.1|이 약을 [먹으면] 괜찮을 거예요.|If you take this medicine, you'll be fine.|Si vous prenez ce médicament, ça ira mieux.|Wenn Sie dieses Medikament nehmen, wird es Ihnen bald besser gehen.|吃了这个药就会好的。|この薬を飲めば大丈夫でしょう。
+grammar.1|서울에 [살면] 지하철이 편해요.|If you live in Seoul, the subway is convenient.|Quand on habite à Séoul, le métro est pratique.|Wenn man in Seoul wohnt, ist die U-Bahn praktisch.|住在首尔的话，坐地铁很方便。|ソウルに住んでいれば、地下鉄が便利です。
+grammar.1|[추우니까] 창문을 닫으세요.|It's cold, so please close the window.|Il fait froid, alors fermez la fenêtre.|Es ist kalt, also schließen Sie bitte das Fenster.|天冷，请把窗户关上。|寒いから窓を閉めてください。
+grammar.1|지금 [바쁘니까] 나중에 전화할게요.|I'm busy now, so I'll call you later.|Je suis occupé en ce moment, je vous rappelle plus tard.|Ich bin gerade beschäftigt, deshalb rufe ich dich später an.|我现在忙，等会儿给你打电话。|今忙しいので、あとで電話します。
+grammar.1|시간이 [없으니까] 택시를 타세요.|There's no time, so take a taxi.|Il n'y a pas le temps, prenez un taxi.|Es ist keine Zeit mehr, nehmen Sie also ein Taxi.|没时间了，坐出租车吧。|時間がないから、タクシーに乗ってください。
+grammar.1|[도와줘서] 고마워요.|Thank you for helping me.|Merci de m'avoir aidé.|Danke, dass du mir geholfen hast.|谢谢你帮我。|手伝ってくれてありがとうございます。
+grammar.1|비가 [오는데] 우산 있어요?|It's raining – do you have an umbrella?|Il pleut : vous avez un parapluie ?|Es regnet – hast du einen Regenschirm?|下雨了，你有伞吗？|雨が降っていますが、傘はありますか。
+grammar.1|저는 [학생인데] 할인돼요?|I'm a student – is there a discount?|Je suis étudiant : il y a une réduction ?|Ich bin Student – gibt es eine Ermäßigung?|我是学生，可以打折吗？|学生なんですが、割引になりますか。
+grammar.1|이 식당은 [비싼데] 정말 맛있어요.|This restaurant is expensive, but it's really good.|Ce restaurant est cher, mais vraiment bon.|Dieses Restaurant ist teuer, aber wirklich gut.|这家餐厅很贵，但是真的很好吃。|この食堂は高いけど、本当においしいです。
+grammar.1|형은 키가 [큰데] 저는 작아요.|My older brother is tall, but I'm short.|Mon grand frère est grand, mais moi, je suis petit.|Mein älterer Bruder ist groß, ich dagegen bin klein.|哥哥个子高，我却很矮。|兄は背が高いですが、私は低いです。
+grammar.1|사진 좀 [찍어 주세요].|Please take a photo for me.|Prenez-moi en photo, s'il vous plaît.|Mach bitte ein Foto von mir.|请帮我拍张照片。|写真を撮ってください。
+grammar.1|주소를 문자로 [보내 주세요].|Please text me the address.|Envoyez-moi l'adresse par SMS, s'il vous plaît.|Schick mir bitte die Adresse per SMS.|请把地址发短信给我。|住所をメッセージで送ってください。
+grammar.1|친구가 길을 [가르쳐 줬어요].|A friend showed me the way.|Un ami m'a indiqué le chemin.|Ein Freund hat mir den Weg gezeigt.|朋友给我指了路。|友だちが道を教えてくれました。
+grammar.1|동생에게 책을 [읽어 줬어요].|I read a book to my younger sibling.|J'ai lu un livre à mon petit frère.|Ich habe meinem kleinen Bruder ein Buch vorgelesen.|我给弟弟读了书。|弟に本を読んであげました。
+grammar.1|이 옷 한번 [입어 보세요].|Try these clothes on.|Essayez donc ce vêtement.|Probier diese Sachen mal an.|试穿一下这件衣服吧。|この服、一度着てみてください。
+grammar.1|한국 음식을 [먹어 봤어요]?|Have you tried Korean food?|Vous avez déjà goûté la cuisine coréenne ?|Hast du schon mal koreanisches Essen probiert?|你吃过韩国菜吗？|韓国料理を食べてみましたか。
+grammar.1|제주도에 꼭 [가 보고 싶어요].|I'd really like to go to Jeju Island.|J'aimerais vraiment aller sur l'île de Jeju.|Ich möchte unbedingt mal auf die Insel Jeju.|我很想去济州岛看看。|済州島にぜひ行ってみたいです。
+grammar.1|내일은 일찍 [일어나야 해요].|I have to get up early tomorrow.|Demain, je dois me lever tôt.|Morgen muss ich früh aufstehen.|明天得早起。|明日は早く起きなければなりません。
+grammar.1|여권을 꼭 [가져가야 돼요].|You must take your passport with you.|Il faut absolument prendre son passeport.|Du musst unbedingt deinen Reisepass mitnehmen.|一定要带护照。|パスポートを必ず持っていかなければなりません。
+grammar.1|숙제를 오늘까지 [내야 돼요].|I have to hand in my homework by today.|Je dois rendre mes devoirs aujourd'hui au plus tard.|Ich muss meine Hausaufgaben bis heute abgeben.|作业今天之前必须交。|宿題を今日までに出さなければなりません。
+grammar.1|이 약은 하루에 세 번 [먹어야 해요].|You have to take this medicine three times a day.|Ce médicament se prend trois fois par jour.|Dieses Medikament muss man dreimal täglich nehmen.|这个药一天要吃三次。|この薬は一日に三回飲まなければなりません。
+grammar.1|여기에서 사진을 [찍으면 안 돼요].|You mustn't take photos here.|Il est interdit de prendre des photos ici.|Hier darf man nicht fotografieren.|这里不能拍照。|ここで写真を撮ってはいけません。
+grammar.1|수업 시간에 [늦으면 안 돼요].|You mustn't be late for class.|Il ne faut pas être en retard en cours.|Man darf nicht zu spät zum Unterricht kommen.|上课不能迟到。|授業に遅れてはいけません。
+grammar.1|술을 [마시면 안 돼요].|You mustn't drink alcohol.|Vous ne devez pas boire d'alcool.|Du darfst keinen Alkohol trinken.|不能喝酒。|お酒を飲んではいけません。
+grammar.1|창문을 [열어도 돼요]?|May I open the window?|Je peux ouvrir la fenêtre ?|Darf ich das Fenster öffnen?|我可以开窗户吗？|窓を開けてもいいですか。
+grammar.1|이 펜 [써도 돼요]?|May I use this pen?|Je peux utiliser ce stylo ?|Darf ich diesen Stift benutzen?|我可以用这支笔吗？|このペン、使ってもいいですか。
+grammar.1|네, 여기 [앉아도 돼요].|Yes, you can sit here.|Oui, vous pouvez vous asseoir ici.|Ja, du kannst dich hierhin setzen.|可以，你坐这儿吧。|はい、ここに座ってもいいですよ。
+grammar.1|[자기 전에] 이를 닦아요.|I brush my teeth before I go to bed.|Je me brosse les dents avant de me coucher.|Vor dem Schlafengehen putze ich mir die Zähne.|我睡觉前刷牙。|寝る前に歯を磨きます。
+grammar.1|[출발하기 전에] 연락 주세요.|Get in touch before you set off.|Prévenez-moi avant de partir.|Melde dich, bevor du losfährst.|出发前请联系我。|出発する前に連絡してください。
+grammar.1|수업이 [끝난 후에] 도서관에 가요.|After class, I go to the library.|Après les cours, je vais à la bibliothèque.|Nach dem Unterricht gehe ich in die Bibliothek.|下课以后我去图书馆。|授業が終わった後、図書館に行きます。
+grammar.1|밥을 [먹은 후에] 이 약을 드세요.|Take this medicine after eating.|Prenez ce médicament après avoir mangé.|Nehmen Sie dieses Medikament nach dem Essen.|饭后请吃这个药。|ご飯を食べた後にこの薬を飲んでください。
+grammar.1|내일 다시 [전화할게요].|I'll call again tomorrow.|Je rappellerai demain.|Ich rufe morgen noch einmal an.|我明天再打电话。|明日また電話します。
+grammar.1|가방이 무거우면 제가 [들게요].|If your bag is heavy, I'll carry it.|Si votre sac est lourd, je le porte.|Wenn deine Tasche schwer ist, trage ich sie.|包重的话我来拿吧。|かばんが重いなら、私が持ちます。
+grammar.1|다음에는 [늦지 않을게요].|I won't be late next time.|La prochaine fois, je ne serai pas en retard.|Nächstes Mal komme ich nicht zu spät.|下次我不会迟到了。|次は遅れないようにします。
+grammar.2|지금 [듣는] 노래가 뭐예요?|What's the song you're listening to now?|C'est quoi, la chanson que tu écoutes là ?|Was ist das für ein Lied, das du gerade hörst?|你现在听的歌是什么？|今聞いている歌は何ですか。
+grammar.2|커피를 [마시는] 사람이 제 동생이에요.|The person drinking coffee is my younger sibling.|La personne qui boit un café, c'est mon petit frère.|Die Person, die Kaffee trinkt, ist meine jüngere Schwester.|在喝咖啡的那个人是我弟弟。|コーヒーを飲んでいる人が私の弟です。
+grammar.2|서울에 [사는] 친구를 만나요.|I'm meeting a friend who lives in Seoul.|Je vois un ami qui habite à Séoul.|Ich treffe einen Freund, der in Seoul wohnt.|我要见一个住在首尔的朋友。|ソウルに住んでいる友だちに会います。
+grammar.2|어제 [본] 영화가 재미있었어요.|The film I saw yesterday was good.|Le film que j'ai vu hier était bien.|Der Film, den ich gestern gesehen habe, war gut.|昨天看的电影很有意思。|昨日見た映画は面白かったです。
+grammar.2|이건 친구가 [만든] 케이크예요.|This is a cake my friend made.|C'est un gâteau que mon ami a fait.|Das ist ein Kuchen, den mein Freund gebacken hat.|这是朋友做的蛋糕。|これは友だちが作ったケーキです。
+grammar.2|지난주에 [산] 옷이 작아요.|The clothes I bought last week are too small.|Les vêtements que j'ai achetés la semaine dernière sont trop petits.|Die Kleidung, die ich letzte Woche gekauft habe, ist zu klein.|上周买的衣服太小了。|先週買った服が小さいです。
+grammar.2|내일 [할] 일이 많아요.|I have a lot to do tomorrow.|J'ai beaucoup de choses à faire demain.|Morgen habe ich viel zu tun.|明天要做的事很多。|明日やることがたくさんあります。
+grammar.2|주말에 [먹을] 음식을 샀어요.|I bought food to eat at the weekend.|J'ai acheté de quoi manger pour le week-end.|Ich habe Essen fürs Wochenende gekauft.|我买了周末要吃的东西。|週末に食べる物を買いました。
+grammar.2|지금 비가 [오고 있어요].|It's raining now.|Il est en train de pleuvoir.|Gerade regnet es.|现在正在下雨。|今、雨が降っています。
+grammar.2|요즘 운전을 [배우고 있어요].|I'm learning to drive these days.|En ce moment, j'apprends à conduire.|Zurzeit lerne ich Autofahren.|我最近在学开车。|最近、運転を習っています。
+grammar.2|같이 점심 [먹을까요]?|Shall we have lunch together?|On déjeune ensemble ?|Wollen wir zusammen zu Mittag essen?|一起吃午饭好吗？|一緒にお昼を食べましょうか。
+grammar.2|내일 날씨가 [추울까요]?|Do you think it will be cold tomorrow?|Vous pensez qu'il fera froid demain ?|Ob es morgen kalt wird?|明天会冷吗？|明日は寒いでしょうか。
+grammar.2|창문을 [열까요]?|Shall I open the window?|J'ouvre la fenêtre ?|Soll ich das Fenster öffnen?|要我开窗吗？|窓を開けましょうか。
+grammar.2|여기에서 잠깐 [쉽시다].|Let's take a short break here.|Faisons une petite pause ici.|Machen wir hier eine kurze Pause.|我们在这儿休息一会儿吧。|ここで少し休みましょう。
+grammar.2|이번 주말에 같이 김밥을 [만듭시다].|Let's make gimbap together this weekend.|Préparons des gimbap ensemble ce week-end.|Lass uns dieses Wochenende zusammen Gimbap machen.|这个周末我们一起做紫菜包饭吧。|今週末、一緒にキンパを作りましょう。
+grammar.2|오늘 날씨가 [덥지요]?|It's hot today, isn't it?|Il fait chaud aujourd'hui, hein ?|Heute ist es heiß, nicht wahr?|今天很热吧？|今日は暑いでしょう？
+grammar.2|한국어 공부 [어렵죠]?|Studying Korean is hard, isn't it?|Apprendre le coréen, c'est difficile, non ?|Koreanisch lernen ist schwer, oder?|学韩语很难吧？|韓国語の勉強、難しいでしょう？
+grammar.2|민수 씨는 [학생이죠]?|Minsu, you're a student, right?|Minsu, vous êtes étudiant, c'est ça ?|Minsu, du bist Student, oder?|敏秀是学生吧？|ミンスさんは学生ですよね。
+grammar.2|한국어를 정말 [잘하네요].|You speak Korean really well!|Vous parlez vraiment bien coréen !|Du sprichst ja wirklich gut Koreanisch!|你韩语说得真好啊！|韓国語が本当に上手ですね。
+grammar.2|와, 경치가 [아름답네요].|Wow, the view is beautiful!|Oh, le paysage est magnifique !|Wow, die Aussicht ist ja wunderschön!|哇，风景真美啊！|わあ、景色がきれいですね。
+grammar.2|오늘은 사람이 정말 [많네요].|There are so many people today!|Il y a vraiment beaucoup de monde aujourd'hui !|Heute sind ja wirklich viele Leute da!|今天人真多啊！|今日は本当に人が多いですね。
+grammar.2|와, 정말 [맛있겠어요].|Wow, that looks delicious!|Oh, ça a l'air délicieux !|Wow, das sieht wirklich lecker aus!|哇，看起来真好吃！|わあ、本当においしそうですね。
+grammar.2|밤새 일했어요? 많이 [피곤하겠어요].|You worked all night? You must be very tired.|Vous avez travaillé toute la nuit ? Vous devez être très fatigué.|Du hast die ganze Nacht gearbeitet? Du musst sehr müde sein.|你熬夜工作了？一定很累吧。|徹夜で仕事したんですか。とても疲れているでしょう。
+grammar.2|잘 [먹겠습니다].|Thank you for the meal. (before eating)|Bon appétit, merci. (avant de manger)|Danke fürs Essen! (vor dem Essen gesagt)|我开动了。（饭前）|いただきます。
+grammar.2|내년에 한국에서 [살려고 해요].|I'm planning to live in Korea next year.|J'ai l'intention de vivre en Corée l'année prochaine.|Ich habe vor, nächstes Jahr in Korea zu leben.|我打算明年在韩国生活。|来年、韓国で暮らそうと思っています。
+grammar.2|한국어를 [배우려고] 학원에 다녀요.|I go to a language school to learn Korean.|Je fréquente un institut pour apprendre le coréen.|Ich besuche eine Sprachschule, um Koreanisch zu lernen.|我为了学韩语去补习班。|韓国語を習おうと思って塾に通っています。
+grammar.2|내일 시험이 [있기 때문에] 오늘은 공부해야 해요.|I have an exam tomorrow, so I have to study today.|J'ai un examen demain, alors je dois réviser aujourd'hui.|Ich habe morgen eine Prüfung, deshalb muss ich heute lernen.|因为明天有考试，所以今天得学习。|明日試験があるので、今日は勉強しなければなりません。
+grammar.2|[감기 때문에] 일찍 잤어요.|I went to bed early because of my cold.|Je me suis couché tôt à cause de mon rhume.|Wegen meiner Erkältung bin ich früh schlafen gegangen.|因为感冒，我早早就睡了。|風邪のせいで早く寝ました。
+grammar.2|길이 [막혔기 때문에] 늦었어요.|I was late because the traffic was bad.|J'étais en retard parce qu'il y avait des bouchons.|Ich war zu spät, weil viel Verkehr war.|因为堵车，所以迟到了。|道が混んでいたので遅れました。
+grammar.2|오늘이 [어제보다] 더 추워요.|Today is colder than yesterday.|Aujourd'hui, il fait plus froid qu'hier.|Heute ist es kälter als gestern.|今天比昨天更冷。|今日は昨日より寒いです。
+grammar.2|지하철이 [버스보다] 빨라요.|The subway is faster than the bus.|Le métro est plus rapide que le bus.|Die U-Bahn ist schneller als der Bus.|地铁比公交车快。|地下鉄はバスより速いです。
+grammar.2|과일 중에서 딸기를 [제일] 좋아해요.|Of all fruit, I like strawberries best.|De tous les fruits, ce sont les fraises que je préfère.|Von allen Obstsorten mag ich Erdbeeren am liebsten.|水果中我最喜欢草莓。|果物の中でいちごがいちばん好きです。
+grammar.2|[맛있게] 드세요.|Enjoy your meal.|Bon appétit.|Guten Appetit.|请慢用。|おいしく召し上がってください。
+grammar.2|좀 [크게] 말해 주세요.|Please speak a bit louder.|Parlez un peu plus fort, s'il vous plaît.|Sprechen Sie bitte etwas lauter.|请大声一点说。|もう少し大きな声で話してください。
+grammar.2|부모님은 어디에 [사세요]?|Where do your parents live?|Où habitent vos parents ?|Wo wohnen deine Eltern?|您父母住在哪里？|ご両親はどちらにお住まいですか。
+grammar.2|[아버지께서] 신문을 읽으세요.|My father is reading the newspaper.|Mon père lit le journal.|Mein Vater liest Zeitung.|爸爸在看报纸。|父が新聞を読んでいます。
+grammar.2|선생님은 지금 사무실에 [계세요].|The teacher is in the office now.|Le professeur est dans son bureau en ce moment.|Die Lehrerin ist gerade im Büro.|老师现在在办公室。|先生は今、事務室にいらっしゃいます。
+grammar.2|할아버지께 선물을 [드렸어요].|I gave my grandfather a present.|J'ai offert un cadeau à mon grand-père.|Ich habe meinem Großvater ein Geschenk gemacht.|我给爷爷送了礼物。|祖父にプレゼントを差し上げました。
+grammar.2|실례지만 [연세가] 어떻게 되세요?|Excuse me, may I ask how old you are?|Excusez-moi, puis-je vous demander votre âge ?|Entschuldigen Sie, darf ich fragen, wie alt Sie sind?|冒昧问一下，您多大年纪了？|失礼ですが、おいくつでいらっしゃいますか。
+grammar.2|선생님 [댁이] 어디세요?|Where do you live? (said to a teacher)|Professeur, où habitez-vous ?|Wo wohnen Sie? (zu einer Lehrkraft)|老师，您家在哪里？|先生のお宅はどちらですか。
+talk.1|어떻게 오셨어요?|What brings you here today?|Qu'est-ce qui vous amène ?|Was führt Sie heute zu uns?|您哪里不舒服？|どうなさいましたか。|[감기에 걸려서] 왔어요.|I've caught a cold.|J'ai attrapé un rhume.|Ich habe mich erkältet.|我感冒了。|風邪をひいて来ました。
+talk.1|언제부터 그랬어요?|Since when has it been like this?|Depuis quand est-ce comme ça ?|Seit wann ist das so?|从什么时候开始的？|いつからですか。|[사흘 전부터] 기침을 해요.|I've been coughing for three days.|Je tousse depuis trois jours.|Ich huste seit drei Tagen.|三天前开始咳嗽。|三日前からせきが出ます。
+talk.1|저희 병원에 처음 오셨어요?|Is this your first visit to our clinic?|C'est votre première visite chez nous ?|Sind Sie zum ersten Mal in unserer Praxis?|您是第一次来我们医院吗？|当院は初めてですか。|네, [오늘 처음 왔어요].|Yes, today is my first time.|Oui, je viens pour la première fois.|Ja, heute bin ich zum ersten Mal hier.|是的，今天第一次来。|はい、今日が初めてです。
+talk.1|알레르기 있으세요?|Do you have any allergies?|Vous avez des allergies ?|Haben Sie Allergien?|您有过敏吗？|アレルギーはありますか。|아니요, [알레르기는 없어요].|No, I don't have any allergies.|Non, je n'ai pas d'allergies.|Nein, Allergien habe ich keine.|没有，我没有过敏。|いいえ、アレルギーはありません。
+talk.1|이 약은 식사하고 삼십 분 후에 드세요.|Take this medicine thirty minutes after a meal.|Prenez ce médicament trente minutes après le repas.|Nehmen Sie dieses Medikament dreißig Minuten nach dem Essen.|这个药饭后三十分钟吃。|この薬は食後三十分たってから飲んでください。|[하루에 몇 번] 먹어야 돼요?|How many times a day do I have to take it?|Je dois le prendre combien de fois par jour ?|Wie oft am Tag muss ich es nehmen?|一天要吃几次？|一日に何回飲まなければなりませんか。
+talk.1|이 약을 드시면 졸릴 수 있어요.|This medicine may make you sleepy.|Ce médicament peut donner envie de dormir.|Dieses Medikament kann müde machen.|吃了这个药可能会犯困。|この薬を飲むと眠くなることがあります。|그럼 [운전하면 안 돼요]?|So I shouldn't drive?|Alors je ne dois pas conduire ?|Dann darf ich nicht Auto fahren?|那就不能开车吗？|じゃあ、運転してはいけませんか。
+talk.1|언제로 예약해 드릴까요?|When would you like to book?|Pour quand voulez-vous réserver ?|Für wann darf ich den Termin eintragen?|给您约在什么时候？|ご予約はいつにいたしましょうか。|[목요일 오후로] 해 주세요.|Thursday afternoon, please.|Jeudi après-midi, s'il vous plaît.|Donnerstagnachmittag, bitte.|请约星期四下午。|木曜日の午後でお願いします。
+talk.1|몇 시가 괜찮으세요?|What time suits you?|Quelle heure vous convient ?|Welche Uhrzeit passt Ihnen?|您几点方便？|何時がよろしいですか。|[세 시 이후에는] 다 괜찮아요.|Any time after three is fine.|Après trois heures, tout me va.|Nach drei Uhr passt alles.|三点以后都可以。|三時以降ならいつでも大丈夫です。
+talk.1|예약을 좀 바꾸고 싶은데요.|I'd like to change my booking.|Je voudrais modifier mon rendez-vous.|Ich würde gern meinen Termin ändern.|我想改一下预约。|予約を変更したいんですが。|네, [언제로] 바꿔 드릴까요?|Certainly. To when?|Bien sûr. Pour quand ?|Gern. Auf wann soll ich ihn verlegen?|好的，给您改到什么时候？|はい、いつに変更しましょうか。
+talk.1|약속을 다음 주로 미뤄도 돼요?|Can we put off our meeting until next week?|On peut reporter notre rendez-vous à la semaine prochaine ?|Können wir unser Treffen auf nächste Woche verschieben?|我们的约会可以推到下周吗？|約束を来週に延ばしてもいいですか。|그럼요. [다음 주 화요일은] 어때요?|Of course. How about next Tuesday?|Bien sûr. Mardi prochain, ça vous va ?|Natürlich. Wie wäre es mit nächstem Dienstag?|当然可以。下周二怎么样？|もちろんです。来週の火曜日はどうですか。
+talk.1|죄송한데, 예약을 취소해도 돼요?|Sorry, may I cancel my booking?|Désolé, je peux annuler ma réservation ?|Entschuldigung, kann ich meine Reservierung stornieren?|不好意思，可以取消预约吗？|すみませんが、予約を取り消してもいいですか。|네, [취소해 드릴게요].|Yes, I'll cancel it for you.|Oui, je vous l'annule.|Ja, ich storniere sie für Sie.|好的，我帮您取消。|はい、お取り消しします。
+talk.1|성함이 어떻게 되세요?|May I have your name, please?|Puis-je avoir votre nom ?|Wie ist Ihr Name, bitte?|请问您叫什么名字？|お名前をお願いします。|[박서연입니다].|It's Park Seoyeon.|Park Seoyeon.|Park Seoyeon.|我叫朴瑞妍。|パク・ソヨンです。
+talk.1|무엇을 도와드릴까요?|How can I help you?|Que puis-je faire pour vous ?|Wie kann ich Ihnen helfen?|有什么可以帮您的？|どのようなご用件でしょうか。|[통장을 만들고 싶어요].|I'd like to open an account.|Je voudrais ouvrir un compte.|Ich möchte ein Konto eröffnen.|我想开个账户。|口座を作りたいです。
+talk.1|신분증 있으세요?|Do you have any ID?|Vous avez une pièce d'identité ?|Haben Sie einen Ausweis dabei?|您带身份证件了吗？|身分証はお持ちですか。|네, [여권 여기 있어요].|Yes, here's my passport.|Oui, voici mon passeport.|Ja, hier ist mein Reisepass.|带了，这是我的护照。|はい、パスポートはこちらです。
+talk.1|환전하시겠어요?|Would you like to exchange some money?|Vous souhaitez changer de l'argent ?|Möchten Sie Geld wechseln?|您要换钱吗？|両替なさいますか。|네, [이 돈을 원으로] 바꿔 주세요.|Yes, please change this money into won.|Oui, changez cet argent en wons, s'il vous plaît.|Ja, wechseln Sie mir dieses Geld bitte in Won.|是的，请把这些钱换成韩元。|はい、このお金をウォンに替えてください。
+talk.1|소포를 어디로 보내세요?|Where are you sending the parcel?|Où envoyez-vous ce colis ?|Wohin schicken Sie das Paket?|包裹寄到哪里？|小包はどちらに送りますか。|[제주도로] 보내 주세요.|To Jeju Island, please.|À l'île de Jeju, s'il vous plaît.|Nach Jeju, bitte.|请寄到济州岛。|済州島に送ってください。
+talk.1|안에 뭐가 들어 있어요?|What's inside?|Qu'est-ce qu'il y a dedans ?|Was ist drin?|里面装的是什么？|中に何が入っていますか。|[책하고 옷이에요].|Books and clothes.|Des livres et des vêtements.|Bücher und Kleidung.|书和衣服。|本と服です。
+talk.1|언제쯤 도착해요?|When will it arrive?|Il arrivera vers quand ?|Wann kommt es ungefähr an?|大概什么时候到？|いつごろ着きますか。|[모레쯤] 도착할 거예요.|It should arrive the day after tomorrow.|Il devrait arriver après-demain.|Es sollte übermorgen ankommen.|大概后天到。|あさってごろ着くでしょう。
+talk.1|시청까지 몇 정거장 가야 돼요?|How many stops is it to City Hall?|Combien d'arrêts jusqu'à l'hôtel de ville ?|Wie viele Haltestellen sind es bis zum Rathaus?|到市政府要坐几站？|市庁までいくつ目ですか。|[세 정거장만] 가면 돼요.|Just three stops.|Seulement trois arrêts.|Nur drei Haltestellen.|只要坐三站就行。|三つ目で降りれば大丈夫です。
+talk.1|어디에서 갈아타야 돼요?|Where do I have to change?|Où dois-je changer ?|Wo muss ich umsteigen?|要在哪儿换乘？|どこで乗り換えればいいですか。|[시청역에서] 2호선으로 갈아타세요.|Change to Line 2 at City Hall Station.|Changez pour la ligne 2 à la station City Hall.|Steigen Sie an der Station Rathaus in die Linie 2 um.|在市政府站换乘2号线。|市庁駅で2号線に乗り換えてください。
+talk.1|교통카드는 어디에서 충전해요?|Where can I top up my transport card?|Où peut-on recharger sa carte de transport ?|Wo kann ich meine Verkehrskarte aufladen?|交通卡在哪儿充值？|交通カードはどこでチャージしますか。|[편의점에서] 충전할 수 있어요.|You can top it up at a convenience store.|Vous pouvez la recharger dans une supérette.|Im Convenience-Store.|可以在便利店充值。|コンビニでチャージできます。
+talk.1|손님, 어디로 모실까요?|Where can I take you?|Où puis-je vous conduire ?|Wohin darf ich Sie bringen?|您去哪儿？|お客さん、どちらまでお送りしましょうか。|[이 주소로] 가 주세요.|To this address, please.|À cette adresse, s'il vous plaît.|Zu dieser Adresse, bitte.|请去这个地址。|この住所までお願いします。
+talk.1|길이 많이 막히네요.|The traffic is really bad.|Ça bouchonne beaucoup.|Es ist ja wirklich viel Verkehr.|路上很堵啊。|道がすごく混んでいますね。|그럼 [여기에서] 내릴게요.|Then I'll get out here.|Alors je descends ici.|Dann steige ich hier aus.|那我在这儿下车吧。|じゃあ、ここで降ります。
+talk.1|기사님, 카드로 계산할게요.|I'll pay by card, please.|Je vais payer par carte.|Ich zahle mit Karte, bitte.|师傅，我刷卡。|運転手さん、カードで払います。|네, [여기에 카드를 대 주세요].|OK, tap your card here.|D'accord, posez votre carte ici.|Gut, halten Sie die Karte bitte hier dran.|好的，请在这里刷卡。|はい、ここにカードをタッチしてください。
+talk.1|이번 주말에 방 있어요?|Do you have a room this weekend?|Vous avez une chambre ce week-end ?|Haben Sie dieses Wochenende ein Zimmer frei?|这个周末有房间吗？|今週末、部屋は空いていますか。|네, [두 사람이 쓰는 방이] 있어요.|Yes, we have a room for two.|Oui, nous avons une chambre pour deux.|Ja, wir haben ein Doppelzimmer.|有，有双人间。|はい、二人用の部屋があります。
+talk.1|하룻밤에 얼마예요?|How much is it per night?|C'est combien la nuit ?|Wie viel kostet eine Nacht?|一晚多少钱？|一泊いくらですか。|[십이만 원이에요].|It's 120,000 won.|C'est 120 000 wons.|120.000 Won.|十二万韩元。|十二万ウォンです。
+talk.1|아침 식사도 포함돼요?|Is breakfast included?|Le petit-déjeuner est compris ?|Ist das Frühstück inbegriffen?|含早餐吗？|朝食も含まれていますか。|네, [아침은 무료예요].|Yes, breakfast is free.|Oui, le petit-déjeuner est offert.|Ja, das Frühstück ist kostenlos.|含，早餐免费。|はい、朝食は無料です。
+talk.1|부산 가는 기차표 있어요?|Are there any train tickets to Busan?|Il reste des billets de train pour Busan ?|Gibt es noch Zugfahrkarten nach Busan?|有去釜山的火车票吗？|釜山行きの列車の切符はありますか。|[오후 두 시 표만] 남았어요.|Only tickets for 2 p.m. are left.|Il ne reste que des billets pour 14 h.|Es sind nur noch Fahrkarten für 14 Uhr übrig.|只剩下午两点的票了。|午後二時の切符しか残っていません。
+talk.1|왕복으로 드릴까요?|Would you like a return ticket?|Je vous mets un aller-retour ?|Möchten Sie eine Rückfahrkarte?|要往返票吗？|往復になさいますか。|아니요, [편도로] 주세요.|No, one way, please.|Non, un aller simple, s'il vous plaît.|Nein, nur die einfache Fahrt, bitte.|不用，请给我单程票。|いいえ、片道でお願いします。
+talk.1|창가 자리로 드릴까요?|Would you like a window seat?|Vous voulez une place côté fenêtre ?|Möchten Sie einen Fensterplatz?|要靠窗的座位吗？|窓側の席になさいますか。|네, [창가 자리가] 좋아요.|Yes, a window seat would be great.|Oui, côté fenêtre, ce serait bien.|Ja, ein Fensterplatz wäre super.|好的，靠窗的就好。|はい、窓側がいいです。
+talk.2|무슨 일 있어요?|Is something wrong?|Il y a un problème ?|Ist etwas passiert?|出什么事了？|どうしたんですか。|[지갑을 잃어버렸어요].|I've lost my wallet.|J'ai perdu mon portefeuille.|Ich habe mein Portemonnaie verloren.|我的钱包丢了。|財布をなくしました。
+talk.2|제가 도와드릴까요?|Shall I help you?|Je peux vous aider ?|Soll ich Ihnen helfen?|要我帮您吗？|お手伝いしましょうか。|네, [이것 좀 들어 주세요].|Yes, could you hold this for me, please?|Oui, tenez ça un instant, s'il vous plaît.|Ja, könnten Sie das bitte kurz halten?|好的，请帮我拿一下这个。|はい、これをちょっと持ってください。
+talk.2|길을 잃으셨어요?|Are you lost?|Vous êtes perdu ?|Haben Sie sich verlaufen?|您迷路了吗？|道に迷われましたか。|네, [이 주소를] 찾고 있어요.|Yes, I'm looking for this address.|Oui, je cherche cette adresse.|Ja, ich suche diese Adresse.|是的，我在找这个地址。|はい、この住所を探しています。
+talk.2|이 기계는 어떻게 써요?|How do you use this machine?|Comment marche cette machine ?|Wie benutzt man diesen Automaten?|这台机器怎么用？|この機械はどうやって使いますか。|[이 버튼을] 누르세요.|Press this button.|Appuyez sur ce bouton.|Drücken Sie diesen Knopf.|按这个按钮。|このボタンを押してください。
+talk.2|사진 좀 찍어 주시겠어요?|Could you take a photo of us?|Vous pourriez nous prendre en photo ?|Könnten Sie ein Foto von uns machen?|能帮我们拍张照吗？|写真を撮っていただけますか。|그럼요, [어디를 누르면 돼요]?|Sure, where do I press?|Bien sûr, j'appuie où ?|Gern, wo muss ich drücken?|当然，按哪里？|いいですよ、どこを押せばいいですか。
+talk.2|토요일이 제 생일인데 파티에 올 수 있어요?|Saturday is my birthday – can you come to the party?|Samedi, c'est mon anniversaire : vous pouvez venir à la fête ?|Samstag ist mein Geburtstag – kannst du zur Party kommen?|星期六是我的生日，你能来参加派对吗？|土曜日が誕生日なんですが、パーティーに来られますか。|그럼요, [꼭 갈게요].|Of course, I'll definitely be there.|Bien sûr, je viendrai sans faute.|Klar, ich komme auf jeden Fall.|当然，我一定去。|もちろん、必ず行きます。
+talk.2|금요일에 우리 집에서 저녁 먹을까요?|Shall we have dinner at my place on Friday?|On dîne chez moi vendredi ?|Wollen wir am Freitag bei mir zu Abend essen?|星期五在我家吃晚饭怎么样？|金曜日にうちで夕食を食べませんか。|좋아요. [뭐 가져갈까요]?|Great. What shall I bring?|Avec plaisir. J'apporte quoi ?|Gern. Was soll ich mitbringen?|好啊。我带点什么去？|いいですね。何を持っていきましょうか。
+talk.2|내일 같이 등산 갈 수 있어요?|Can you come hiking with us tomorrow?|Vous pouvez venir en randonnée avec nous demain ?|Kannst du morgen mit wandern gehen?|明天能一起去爬山吗？|明日一緒に山登りに行けますか。|미안해요, 내일은 [일이 있어서] 못 가요.|Sorry, I've got something on tomorrow, so I can't.|Désolé, demain j'ai un empêchement, je ne peux pas.|Tut mir leid, morgen habe ich etwas vor, deshalb kann ich nicht.|抱歉，明天有事去不了。|すみません、明日は用事があって行けません。
+talk.2|커피 한잔할까요?|Shall we grab a coffee?|On prend un café ?|Gehen wir einen Kaffee trinken?|一起喝杯咖啡吧？|コーヒーでも飲みましょうか。|좋아요, [제가 살게요].|Sounds good – my treat.|Bonne idée, c'est moi qui invite.|Gern – ich lade dich ein.|好啊，我请客。|いいですね、私がおごります。
+talk.2|다음 주에 같이 영화 봐요.|Let's see a film together next week.|Allons voir un film ensemble la semaine prochaine.|Lass uns nächste Woche zusammen einen Film schauen.|下周一起看电影吧。|来週一緒に映画を見ましょう。|다음 주는 좀 바쁜데, [그다음 주는] 어때요?|Next week is a bit busy – how about the week after?|La semaine prochaine, je suis un peu pris ; et la suivante ?|Nächste Woche bin ich ziemlich beschäftigt – wie wäre es mit der Woche danach?|下周有点忙，再下一周怎么样？|来週は少し忙しいんですが、その次の週はどうですか。
+talk.2|이번 모임에 오실 거죠?|You're coming to the get-together, aren't you?|Vous venez à la réunion entre amis, n'est-ce pas ?|Sie kommen doch zu dem Treffen, oder?|这次聚会您会来吧？|今度の集まりにはいらっしゃいますよね。|죄송해요, [이번에는] 어려워요.|Sorry, this time I can't make it.|Désolé, cette fois, ça va être difficile.|Tut mir leid, diesmal schaffe ich es nicht.|抱歉，这次恐怕不行。|すみません、今回は難しいです。
+talk.2|왜 이렇게 늦었어요?|Why are you so late?|Pourquoi êtes-vous si en retard ?|Warum bist du so spät?|怎么来得这么晚？|どうしてこんなに遅れたんですか。|죄송해요, [길이 많이 막혔어요].|Sorry, the traffic was terrible.|Désolé, il y avait beaucoup de bouchons.|Tut mir leid, es war furchtbar viel Verkehr.|对不起，路上太堵了。|すみません、道がすごく混んでいました。
+talk.2|저기요, 제 발을 밟으셨어요.|Excuse me, you stepped on my foot.|Excusez-moi, vous m'avez marché sur le pied.|Entschuldigung, Sie sind mir auf den Fuß getreten.|不好意思，您踩到我的脚了。|あの、足を踏まれましたよ。|아, [정말 죄송합니다].|Oh, I'm terribly sorry.|Oh, je suis vraiment désolé.|Oh, das tut mir wirklich leid.|啊，真对不起。|あ、本当に申し訳ありません。
+talk.2|어제 왜 전화 안 받았어요?|Why didn't you answer the phone yesterday?|Pourquoi n'avez-vous pas répondu au téléphone hier ?|Warum bist du gestern nicht ans Telefon gegangen?|昨天怎么不接电话？|昨日どうして電話に出なかったんですか。|미안해요, [휴대폰을 집에 두고 나갔어요].|Sorry, I left my phone at home.|Désolé, j'avais laissé mon portable à la maison.|Tut mir leid, ich habe mein Handy zu Hause liegen lassen.|对不起，我把手机忘在家里了。|ごめんなさい、携帯を家に置いて出かけました。
+talk.2|다음부터는 조심하세요.|Please be careful from now on.|Faites attention à l'avenir.|Passen Sie in Zukunft bitte auf.|下次注意一点。|次からは気をつけてください。|네, [다시는 안 그럴게요].|I will – it won't happen again.|Oui, ça ne se reproduira plus.|Mache ich – es kommt nicht wieder vor.|好的，我再也不会这样了。|はい、二度としません。
+talk.2|정말 미안해요.|I'm really sorry.|Je suis vraiment désolé.|Es tut mir wirklich leid.|真的很抱歉。|本当にごめんなさい。|[신경 쓰지 마세요].|Don't worry about it.|Ne vous en faites pas.|Mach dir keine Gedanken.|别在意。|気にしないでください。
+talk.2|여보세요, 거기 서울치과죠?|Hello, is that Seoul Dental Clinic?|Allô, c'est bien le cabinet dentaire Séoul ?|Hallo, ist dort die Zahnarztpraxis Seoul?|喂，是首尔牙科吗？|もしもし、ソウル歯科ですよね。|아니요, [전화 잘못 거셨어요].|No, you've got the wrong number.|Non, vous vous êtes trompé de numéro.|Nein, Sie haben sich verwählt.|不是，您打错了。|いいえ、番号をお間違えです。
+talk.2|민수 씨 좀 바꿔 주시겠어요?|Could I speak to Minsu, please?|Pourrais-je parler à Minsu, s'il vous plaît ?|Könnte ich bitte Minsu sprechen?|能请敏秀接一下电话吗？|ミンスさんに代わっていただけますか。|네, [잠깐만 기다리세요].|Sure, just a moment.|Oui, un instant, s'il vous plaît.|Gern, einen Moment bitte.|好的，请稍等。|はい、少々お待ちください。
+talk.2|팀장님은 지금 회의 중이세요.|The team leader is in a meeting at the moment.|Le chef d'équipe est en réunion en ce moment.|Die Teamleiterin ist gerade in einer Besprechung.|组长现在在开会。|チーム長は今、会議中です。|그럼 [나중에 다시] 전화할게요.|Then I'll call back later.|Alors je rappellerai plus tard.|Dann rufe ich später noch einmal an.|那我晚点再打。|では、あとでまた電話します。
+talk.2|연락처 좀 알려 주시겠어요?|Could you give me your contact details?|Pourriez-vous me donner vos coordonnées ?|Könnten Sie mir Ihre Kontaktdaten geben?|能告诉我您的联系方式吗？|連絡先を教えていただけますか。|네, [제 번호를] 문자로 보내 드릴게요.|Sure, I'll text you my number.|Oui, je vous envoie mon numéro par SMS.|Gern, ich schicke Ihnen meine Nummer per SMS.|好的，我把号码发短信给您。|はい、私の番号をメッセージで送ります。
+talk.2|잘 안 들려요.|I can't hear you very well.|Je vous entends mal.|Ich verstehe Sie schlecht.|听不太清楚。|よく聞こえません。|그럼 제가 [다시 걸게요].|Then I'll call you back.|Alors je vous rappelle.|Dann rufe ich noch einmal an.|那我重新打过去。|では、かけ直します。
+talk.2|문자 보냈는데 봤어요?|I sent you a text – did you see it?|Je vous ai envoyé un SMS, vous l'avez vu ?|Ich habe dir eine Nachricht geschickt – hast du sie gesehen?|我发了短信，你看到了吗？|メッセージを送ったんですが、見ましたか。|아직 못 봤어요. [지금 확인할게요].|Not yet. I'll check now.|Pas encore. Je regarde tout de suite.|Noch nicht. Ich schaue gleich nach.|还没看，我现在就看。|まだ見ていません。今確認します。
+talk.2|몇 시쯤 전화하면 돼요?|About what time should I call?|Vers quelle heure puis-je appeler ?|Um wie viel Uhr soll ich ungefähr anrufen?|大概几点打电话合适？|何時ごろ電話すればいいですか。|[저녁 일곱 시 이후에] 전화 주세요.|Call me after seven in the evening.|Appelez-moi après sept heures du soir.|Ruf mich nach sieben Uhr abends an.|请晚上七点以后打给我。|夜七時以降に電話してください。
+talk.2|회의는 몇 시에 시작해요?|What time does the meeting start?|La réunion commence à quelle heure ?|Um wie viel Uhr fängt die Besprechung an?|会议几点开始？|会議は何時に始まりますか。|[오후 두 시부터] 한 시간 동안 해요.|It's from 2 p.m., for an hour.|À partir de 14 h, pendant une heure.|Ab 14 Uhr, eine Stunde lang.|从下午两点开始，开一个小时。|午後二時から一時間です。
+talk.2|이 서류는 언제까지 보내야 돼요?|By when do I have to send this document?|Je dois envoyer ce document avant quand ?|Bis wann muss ich dieses Dokument schicken?|这份文件要在什么时候之前发？|この書類はいつまでに送ればいいですか。|[금요일까지] 보내 주세요.|Please send it by Friday.|Envoyez-le d'ici vendredi, s'il vous plaît.|Schicken Sie es bitte bis Freitag.|请在星期五之前发。|金曜日までに送ってください。
+talk.2|팀장님, 내일 하루 쉬어도 될까요?|Could I take tomorrow off?|Est-ce que je pourrais prendre ma journée demain ?|Dürfte ich mir morgen einen Tag freinehmen?|组长，我明天可以请一天假吗？|チーム長、明日一日休んでもいいでしょうか。|네, [그렇게 하세요].|Yes, go ahead.|Oui, faites donc.|Ja, machen Sie das.|好的，就这样吧。|はい、そうしてください。
+talk.2|선생님, 질문이 있는데요.|Excuse me, I have a question.|Professeur, j'ai une question.|Entschuldigung, ich habe eine Frage.|老师，我有个问题。|先生、質問があるんですが。|네, [뭐든지] 물어보세요.|Sure, ask me anything.|Oui, demandez-moi ce que vous voulez.|Ja, frag ruhig alles.|好，什么都可以问。|はい、何でも聞いてください。
+talk.2|숙제 다 했어요?|Have you finished your homework?|Vous avez fini vos devoirs ?|Hast du deine Hausaufgaben fertig?|作业都做完了吗？|宿題は全部終わりましたか。|아니요, [아직 못 했어요].|No, I haven't managed to yet.|Non, je n'ai pas encore pu.|Nein, ich habe es noch nicht geschafft.|没有，还没做完。|いいえ、まだできていません。
+talk.2|기말고사가 언제예요?|When is the end-of-term exam?|C'est quand, l'examen de fin de semestre ?|Wann ist die Abschlussprüfung des Semesters?|期末考试是什么时候？|期末試験はいつですか。|[다음 주 월요일이에요].|It's next Monday.|C'est lundi prochain.|Nächsten Montag.|下周一。|来週の月曜日です。
+talk.2|오늘 수업 어땠어요?|How was class today?|Comment était le cours aujourd'hui ?|Wie war der Unterricht heute?|今天的课怎么样？|今日の授業はどうでしたか。|좀 어려웠지만 [재미있었어요].|It was a bit hard, but fun.|Un peu difficile, mais intéressant.|Etwas schwer, aber er hat Spaß gemacht.|有点难，但很有意思。|少し難しかったけど、面白かったです。
