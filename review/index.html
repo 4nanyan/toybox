@@ -335,7 +335,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.53';
+      s.src = '../shared/hant.js?v=2026-11-12.56';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -390,7 +390,7 @@
       {
         // Chinese study app: words, grammar, conversation, idioms
         re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|typing|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-12.53`, global: 'ZH_LEVEL',
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-12.56`, global: 'ZH_LEVEL',
         items(D, m) {
           // Typing parts hold the words of the word part with the same number (asked here like words)
           const kind = m[2] === 'typing' ? 'words' : m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
@@ -431,7 +431,7 @@
       {
         // Chinese reading and listening: a question about a short text (../chinese/<level>/reading.js)
         re: /^zh-(hsk[1-6])-reading-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/reading.js?v=2026-11-12.53`, global: 'ZH_READING',
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/reading.js?v=2026-11-12.56`, global: 'ZH_READING',
         items(D, m) {
           const { start, rows } = slice(D.rows, D.parts, Number(m[2]));
           return rows.map((r, i) => ({ key: `r${start + i + 1}`, text: D.texts[r[0]], q: r[1], qpy: r[2], zh: r[3], wrong: r[4], qtr: r[5] }));

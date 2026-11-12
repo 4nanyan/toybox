@@ -79,6 +79,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"~하느니 차라리"에 끌려 宁可와 与其를 섞기: 고르는 쪽이 먼저면 宁可, 버리는 쪽이 먼저면 <b>与其 A，不如 B</b>.',
         '宁可 뒤의 也 빠뜨리기: <b>宁可 … 也不 …</b>라고 해요.',
         '不如 뒤에 부정적인 형용사: 他不如你矮가 아니라 <b>他不如你高</b>.'
+      ] },
+      de: { h: 'Zwischen zwei Dingen wählen: 宁可…也不…, 与其…不如…, A 不如 B', p: [
+        '<b>宁可 A，也不 B</b> sagt, dass du lieber A in Kauf nimmst, als B zu tun: <b>我宁可走路去，也不坐他的车</b> (ich gehe lieber zu Fuß, als in seinem Auto mitzufahren). Was du wählst, steht zuerst, und meist ist es das Unbequemere.',
+        '<b>与其 A，不如 B</b> wägt zwei Möglichkeiten ab und entscheidet sich für die zweite: <b>与其在家等，不如出去找</b> (statt zu Hause zu warten, lieber rausgehen und suchen). Hier steht zuerst, was du ablehnst.',
+        '<b>A 不如 B</b> heißt „A ist nicht so gut wie B“, mit einem Adjektiv dahinter „A ist nicht so … wie B“: <b>坐火车不如坐飞机快</b> (mit dem Zug ist man nicht so schnell wie mit dem Flugzeug).',
+        '---',
+        '::Muster;;Steht zuerst;;Beispiel',
+        '::宁可 A，也不 B;;was du wählst;;<b>我宁可饿着，也不吃这个</b> (lieber hungere ich, als das zu essen)',
+        '::宁可 A，也要 B;;der Preis, den du zahlst;;<b>我宁可少睡一会儿，也要把报告写完</b> (notfalls schlafe ich weniger, aber den Bericht schreibe ich fertig)',
+        '::与其 A，不如 B;;was du ablehnst;;<b>与其抱怨，不如想想办法</b> (statt zu jammern, lieber eine Lösung suchen)',
+        '::A 不如 B (+ Adjektiv);;das Schwächere;;<b>我的汉语不如他好</b> (mein Chinesisch ist nicht so gut wie seins)',
+        '<b>宁可 hat zwei Fortsetzungen.</b> Mit 也不 sagt es, was du ablehnst; mit <b>也要</b> sagt es, was du unbedingt erreichen willst, koste es, was es wolle. 宁愿 bedeutet dasselbe wie 宁可.',
+        '<b>与其 … 不如 … ist ein Rat.</b> So sagt man natürlich „du solltest lieber …“: <b>与其花钱买新的，不如把旧的修一修</b>. Vertausch nie die beiden Hälften: Was nach 与其 steht, ist das, wovon du abrätst.',
+        '<b>不如 nimmt ein „positives“ Adjektiv.</b> Sag <b>他不如你高</b> (er ist nicht so groß wie du), nicht 他不如你矮. 不如 kann auch am Ende stehen: <b>我唱歌不如他</b> (ich singe nicht so gut wie er). Im Vergleich zu 没有 ist 不如 etwas gehobener und sagt immer, dass das Erste schlechter ist.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        'Die deutsche Reihenfolge von „lieber B als A“ auf 与其 übertragen: Bei <b>与其 A，不如 B</b> steht das Abgelehnte zuerst, das Bevorzugte danach.',
+        'Ein nacktes 不 nach 宁可: Sag <b>宁可 … 也不 …</b>; das 也 ist nötig.',
+        'Ein negatives Adjektiv nach 不如: Sag <b>他不如你高</b>, nicht 他不如你矮.'
       ] }
     },
     {
@@ -150,6 +168,23 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"~하도록"을 앞에 두고 以便으로 문장 시작하기: 앞에 둘 때는 <b>为了</b>.',
         '"~하지 않도록"에 끌려 부정어 더하기: 以免不迟到가 아니라 <b>以免迟到</b>.',
         '친구 사이 대화에 以便 쓰기: <b>你给我发个消息，我好去接你</b>가 자연스러워요.'
+      ] },
+      de: { h: 'Damit und damit nicht: 以便 und 以免', p: [
+        '<b>以便</b> leitet die zweite Satzhälfte ein und sagt, was die erste möglich macht: <b>请留下电话，以便我们联系你</b> (hinterlass bitte deine Nummer, damit wir dich erreichen können).',
+        '<b>以免</b> leitet ebenfalls die zweite Hälfte ein, nennt aber, was du vermeiden willst: <b>出门带把伞，以免被雨淋湿</b> (nimm einen Schirm mit, damit du nicht nass wirst).',
+        'Beide gehören zum geschriebenen und förmlichen Chinesisch: Aushänge, E-Mails, Anleitungen. Im Alltag sagt man <b>好</b> (damit) und <b>免得</b> (damit nicht).',
+        '---',
+        '::Wort;;Sagt;;Gesprochen;;Beispiel',
+        '::以便;;damit (ein Ziel);;好, 为了;;<b>早点儿出发，以便按时到达</b> (früher losfahren, um pünktlich anzukommen)',
+        '::以免;;damit nicht (ein Risiko);;免得, 省得;;<b>请保存好文件，以免丢失</b> (bewahr die Datei gut auf, damit sie nicht verloren geht)',
+        '::为了;;um zu (steht vorn);;—;;<b>为了按时到达，我们早点儿出发</b>',
+        '<b>Die Stellung ist fest.</b> 以便 und 以免 stehen am Anfang der zweiten Satzhälfte, nie am Satzanfang. Steht der Zweck vorn, nimm <b>为了</b>: <b>为了联系方便，请留下电话</b>.',
+        '<b>Die zweite Hälfte kann ein eigenes Subjekt haben.</b> <b>请写清楚地址，以便快递员找到</b> (schreib die Adresse deutlich, damit der Paketbote sie findet). Die erste Hälfte ist meist eine Anweisung oder etwas, das man absichtlich tut.',
+        '<b>以免 enthält das „nicht“ schon.</b> Danach kommt das Unerwünschte selbst: 以免迟到 (damit man nicht zu spät kommt), nicht 以免不迟到.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        'Den Satz wie im Deutschen mit „damit“ beginnen: „Damit wir dich erreichen können, …“ ist <b>为了 …</b>, nicht 以便 ….',
+        'Ein „nicht“ nach 以免 wie in „damit nicht“: Sag <b>以免迟到</b>, nicht 以免不迟到.',
+        '以便 im lockeren Gespräch: Unter Freunden klingt <b>你给我发个消息，我好去接你</b> natürlich.'
       ] }
     },
     {
@@ -229,6 +264,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '之所以 뒤를 因为만으로: <b>我之所以迟到，是因为 …</b>처럼 是를 넣어요.',
         '"그럼으로써"를 아무 데나: 날씨나 사고처럼 고르지 않은 원인 뒤에는 <b>因而</b>이나 所以.',
         '"어쨌든 ~니까"를 总之로: 고려해야 할 이유는 <b>毕竟</b>(6절). 总之는 정리예요.'
+      ] },
+      de: { h: 'Gründe, Folgen und Zusammenfassen: 之所以…是因为…, 因而, 从而, 总之', p: [
+        '<b>之所以 A，是因为 B</b> nennt zuerst die Folge und legt dann das Gewicht auf den Grund: <b>我之所以迟到，是因为路上堵车</b> (dass ich zu spät gekommen bin, lag am Stau).',
+        '<b>因而</b> (daher) leitet eine Folge dessen ein, was vorher kam: <b>雨太大了，比赛因而推迟了</b>. <b>从而</b> (dadurch) leitet ein, was eine Handlung erreicht: <b>他每天锻炼，从而保持了健康</b>.',
+        '<b>总之</b> (kurz gesagt) fasst das Gesagte zusammen: <b>总之，这次旅行非常愉快</b>.',
+        '---',
+        '::Wort;;Verbindet;;Beispiel',
+        '::之所以 … 是因为 …;;Folge, dann Grund (betont);;<b>他之所以成功，是因为从不放弃</b> (er hatte Erfolg, weil er nie aufgegeben hat)',
+        '::因而;;Ursache → Folge;;<b>他没有经验，因而出了不少错</b> (er hatte keine Erfahrung und machte daher einige Fehler)',
+        '::从而;;Handlung, Methode → was sie erreicht;;<b>公司改进了服务，从而吸引了更多顾客</b> (die Firma hat ihren Service verbessert und dadurch mehr Kunden gewonnen)',
+        '::总之;;alles Vorherige → das Fazit;;<b>总之，我们要提前做好准备</b>',
+        '<b>因为 … 所以 … umgedreht.</b> 之所以 ist die gehobene Art, die Folge zuerst zu nennen. Beide Hälften sind nötig: 之所以 … 是因为 …, seltener 之所以 … 是由于 ….',
+        '<b>因而 oder 从而?</b> 因而 passt zu jeder Ursache, auch zu einer, die niemand gewählt hat (Wetter, Pech). 从而 folgt auf eine bewusste Handlung oder eine Methode, und danach steht das erreichte Ergebnis, meist mit demselben Subjekt: 雨太大了，从而比赛推迟了 ist falsch. Beide sind schriftlich; gesprochen sagt man 所以.',
+        '<b>Die Stellung.</b> 因而 kann am Anfang der Satzhälfte oder nach dem Subjekt stehen (<b>比赛因而推迟了</b>). 从而 steht am Anfang der Satzhälfte; das Subjekt ist dasselbe wie vorher und wird nicht wiederholt.',
+        '<b>总之 schließt ab.</b> Es steht am Ende einer Aufzählung oder Argumentation, gefolgt von einem Komma. Es kann auch eine Diskussion abkürzen: <b>总之，你别担心</b> (wie auch immer, mach dir keine Sorgen).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '之所以 ohne 是因为: Sag <b>我之所以迟到，是因为 …</b>, nicht 我之所以迟到，因为 ….',
+        '从而 nach einer Ursache, die niemand gewählt hat: Nach Wetter oder einem Unfall nimm <b>因而</b> oder 所以.',
+        '总之 für „schließlich“: Den Grund, an den man denken soll, nennt <b>毕竟</b> (Abschnitt 6); 总之 fasst nur zusammen.'
       ] }
     },
     {
@@ -304,6 +358,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '평범한 "만약"에 万一: "내일 시간 있으면 만나자"는 <b>如果你明天有空</b>. 万一을 쓰면 시간이 있는 게 불운처럼 들려요.',
         '"~하지 않는 한"에 끌려 除非 뒤에 부정어 넣기: 除非 뒤에는 필요한 조건 자체를 써요: <b>除非你去，否则我不去</b>.',
         '除非만 쓰고 끝내기: 除非你去，我不去는 어색해요. <b>否则</b>를 넣거나 <b>除非你去，我才去</b>라고 해요.'
+      ] },
+      de: { h: 'Wenn, falls, es sei denn: 假如, 万一, 除非…否则…', p: [
+        '<b>假如</b> ist ein etwas gehobenes „wenn, angenommen“, oft für eine vorgestellte Lage: <b>假如你是我，你会怎么做？</b> (wenn du ich wärst, was würdest du tun?). Es funktioniert wie 如果, mit 就 oder 会 in der zweiten Hälfte.',
+        '<b>万一</b> heißt „falls, sollte … doch“ und ist für etwas Unwahrscheinliches und Unerwünschtes reserviert: <b>万一下雨，我们就改天再去</b> (falls es regnet, gehen wir an einem anderen Tag).',
+        '<b>除非 A，否则 B</b> heißt „es sei denn A, sonst B“: A ist das Einzige, was den Ausgang ändern würde. <b>除非你去，否则我不去</b> (ich gehe nur, wenn du auch gehst).',
+        '---',
+        '::Wort;;Wofür;;Beispiel',
+        '::如果 / 假如;;jede Bedingung; 假如 etwas gehoben oder vorgestellt;;<b>假如明天不上班，你想做什么？</b> (angenommen, du müsstest morgen nicht arbeiten, was würdest du tun?)',
+        '::万一;;ein unwahrscheinlicher, unerwünschter Fall;;<b>带上药吧，万一路上不舒服呢</b> (nimm Medikamente mit, falls dir unterwegs schlecht wird)',
+        '::除非 A，否则 B;;ohne A passiert B;;<b>除非有特殊情况，否则会议不会推迟</b> (die Sitzung wird nicht verschoben, es sei denn, es kommt etwas Besonderes dazwischen)',
+        '::除非 A，才 B;;nur wenn A, dann B;;<b>除非你亲自去，他才会同意</b> (er stimmt nur zu, wenn du persönlich hingehst)',
+        '<b>万一 rechnet mit Ärger.</b> Es bereitet auf ein Risiko vor: <b>多带点儿钱，万一不够呢？</b> (nimm etwas mehr Geld mit, was, wenn es nicht reicht?). <b>万一呢？</b> allein heißt „und wenn doch?“.',
+        '<b>Zwei Fortsetzungen für 除非.</b> 除非 A，否则（不然）B sagt, was ohne A passiert; 除非 A，才 B sagt, was A möglich macht. Beide stellen A als einzigen Weg dar. Die Hälfte mit 否则 ist meist negativ oder unerwünscht.',
+        '<b>要是, 如果, 假如.</b> 要是 ist gesprochen, 如果 neutral, 假如 schriftlich oder fantasievoll: <b>假如我是一只鸟</b> (wenn ich ein Vogel wäre). Alle drei können am Ende der Bedingung 的话 bekommen.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '万一 für ein gewöhnliches „falls“: Im Deutschen ist „falls“ neutral, 万一 nicht. „Falls du morgen Zeit hast, treffen wir uns“ ist <b>如果你明天有空</b>; mit 万一 klänge Zeit haben wie ein Unglück.',
+        'Das Falsche nach 除非: Danach steht die Bedingung, die erfüllt sein muss, wie nach „es sei denn“. „Ich gehe nicht, es sei denn, du gehst“ ist <b>除非你去，否则我不去</b>.',
+        '除非 ohne Partner: 除非你去，我不去 klingt unvollständig; ergänze <b>否则</b> oder sag <b>除非你去，我才去</b>.'
       ] }
     },
     {
@@ -379,6 +451,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '哪怕 뒤의 也 빠뜨리기: 哪怕很累，我要去가 아니라 <b>哪怕很累，我也要去</b>.',
         '"~지만"에 哪怕: 사실이면 虽然, 가정이면 哪怕: <b>虽然很累，但是很高兴</b>(피곤하지만 기뻐요).',
         '凡是 뒤의 都 빠뜨리기: <b>凡是 … 的人，都 …</b>처럼 都가 꼭 필요해요.'
+      ] },
+      de: { h: 'Selbst wenn, alle, die: 哪怕…也…, 凡是…都…', p: [
+        '<b>哪怕 A，也 B</b> heißt „selbst wenn A, trotzdem B“, und A ist oft extrem: <b>哪怕再忙，也要吃早饭</b> (egal wie viel du zu tun hast, frühstücke). Es ist in der gesprochenen Sprache häufig und etwas stärker als 即使.',
+        '<b>凡是 A，都 B</b> heißt „alle oder alles, was A ist, B, ohne Ausnahme“: <b>凡是去过那里的人，都说很美</b> (alle, die schon dort waren, sagen, dass es schön ist).',
+        'Beide brauchen ihren Partner in der zweiten Hälfte: 也 (oder 还) nach 哪怕, 都 nach 凡是.',
+        '---',
+        '::Muster;;Sagt;;Beispiel',
+        '::哪怕 A，也 B;;selbst wenn (gesprochen, stark);;<b>哪怕只有一个学生，我也要把课上完</b> (selbst wenn nur ein Schüler kommt, halte ich den Unterricht zu Ende)',
+        '::即使 A，也 B;;selbst wenn (neutral, schriftlich);;<b>即使失败了，也没关系</b> (selbst wenn es schiefgeht, macht das nichts)',
+        '::无论 A，都 B;;egal (A ist eine Frage oder eine Wahl);;<b>无论多忙，他都坚持锻炼</b> (egal wie viel er zu tun hat, er treibt weiter Sport)',
+        '::凡是 A，都 B;;alle A, ohne Ausnahme;;<b>凡是报了名的同学，都可以参加</b> (alle, die sich angemeldet haben, können teilnehmen)',
+        '<b>哪怕 + 再 oder 多.</b> Der Extremfall wird oft mit 再 oder 多 + Adjektiv gebildet: <b>哪怕再难</b> (egal wie schwer), <b>哪怕多花点儿钱</b> (selbst wenn es etwas mehr kostet).',
+        '<b>哪怕 kann auch hinten stehen.</b> Es kann dem Hauptsatz folgen: <b>我一定要去，哪怕只待五分钟</b> (ich gehe auf jeden Fall hin, selbst wenn ich nur fünf Minuten bleibe).',
+        '<b>凡是 eröffnet den Satz.</b> Es steht vor einer ganzen Nominalgruppe (凡是 + Beschreibung + 的 + Nomen), und 都 steht vor dem Verb. Es klingt etwas förmlich und ist typisch für Regeln: <b>凡是迟到的，都不能进去</b> (wer zu spät kommt, darf nicht hinein).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '哪怕 ohne 也, weil das deutsche „selbst wenn“ keinen Partner braucht: Sag <b>哪怕很累，我也要去</b>, nicht 哪怕很累，我要去.',
+        '哪怕 für „obwohl“: 虽然 steht für etwas, das wahr ist, 哪怕 für etwas, das sein könnte: <b>虽然很累，但是很高兴</b> (obwohl ich müde bin, bin ich froh).',
+        '凡是 ohne 都: Sag <b>凡是 … 的人，都 …</b>; das 都 ist Pflicht, auch wenn das deutsche „alle, die …“ es nicht verlangt.'
       ] }
     },
     {
@@ -458,6 +548,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"결국"의 뜻으로 毕竟: "결국 그는 왔다"는 <b>他最后还是来了</b>. 毕竟은 이유만 대요.',
         '뜻밖의 일에 果然: 아무도 예상 못 했다면 <b>竟然</b>이나 没想到.',
         '难怪 뒤에 이유 쓰기: 难怪 뒤에는 설명되는 사실이 와요. <b>难怪他没来，原来他病了</b>.'
+      ] },
+      de: { h: 'Wie der Sprecher es sieht: 毕竟, 果然, 难怪, 幸亏', p: [
+        'Diese vier Adverbien fügen einer Tatsache die Sicht des Sprechers hinzu. <b>毕竟</b> (schließlich, immerhin) nennt den Grund, der die Sache klären sollte: <b>别怪他了，他毕竟还是个孩子</b> (gib ihm nicht die Schuld, er ist schließlich noch ein Kind).',
+        '<b>果然</b> (tatsächlich, wie erwartet) sagt, dass etwas wie vorhergesagt eingetreten ist: <b>天气预报说有雨，果然下雨了</b>. <b>难怪</b> (kein Wunder) sagt, dass eine Tatsache jetzt verständlich ist: <b>原来他生病了，难怪今天没来</b>.',
+        '<b>幸亏</b> (zum Glück) sagt, dass dich etwas Gutes vor etwas Schlechtem bewahrt hat: <b>幸亏你提醒我，不然我就忘了</b>.',
+        '---',
+        '::Wort;;Bedeutet;;Typische Form;;Beispiel',
+        '::毕竟;;schließlich (der entscheidende Grund);;毕竟 + Grund;;<b>他毕竟刚来，很多事还不熟悉</b> (er ist schließlich gerade erst gekommen und kennt sich noch nicht aus)',
+        '::果然;;tatsächlich, wie erwartet;;eine Vorhersage, dann 果然 + Ergebnis;;<b>我就说他会迟到，他果然迟到了</b> (ich habe ja gesagt, dass er zu spät kommt, und tatsächlich kam er zu spät)',
+        '::难怪;;kein Wunder;;难怪 + Tatsache, 原来 + Grund;;<b>难怪这么冷，原来下雪了</b> (kein Wunder, dass es so kalt ist: es schneit)',
+        '::幸亏;;zum Glück;;幸亏 + Gutes, 不然 + Schlechtes;;<b>幸亏带了伞，不然就淋湿了</b> (zum Glück hatte ich einen Schirm dabei, sonst wäre ich nass geworden)',
+        '<b>毕竟 ist ein Argument.</b> Man entschuldigt, erklärt oder beruhigt damit: Der Grund danach ist etwas, das alle akzeptieren sollten. Es steht nach dem Subjekt oder am Anfang: <b>他毕竟是你哥哥</b> / <b>毕竟他是你哥哥</b>.',
+        '<b>果然 braucht eine Erwartung.</b> Jemand muss es vorher gesagt oder gedacht haben. Für das Gegenteil, eine Überraschung, nimm <b>竟然</b>: <b>我以为他会来，他竟然没来</b> (ich dachte, er kommt, aber er kam nicht).',
+        '<b>难怪 und 原来 gehören zusammen.</b> 原来 nennt den Grund, den du gerade erfahren hast, 难怪 die Tatsache, die er erklärt; beide können zuerst stehen. 难怪 kann allein stehen: <b>难怪！</b> (das erklärt es!).',
+        '<b>幸亏 hat oft eine Hälfte mit 不然.</b> Die zweite Hälfte sagt, was sonst passiert wäre: 不然, 要不然 oder 否则. 幸好 bedeutet dasselbe und ist gesprochen häufig.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '毕竟 für das „schließlich“ im Sinn von „am Ende“: „Schließlich ist er doch gekommen“ ist <b>他最后还是来了</b>; 毕竟 nennt nur einen Grund.',
+        '果然 für eine Überraschung, weil „tatsächlich“ im Deutschen beides kann: Wenn niemand damit gerechnet hat, nimm <b>竟然</b> oder 没想到.',
+        '难怪 vor dem Grund: Nach 难怪 steht die erklärte Tatsache. Sag <b>难怪他没来，原来他病了</b>.'
       ] }
     },
     {
@@ -537,6 +646,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '何必를 한국어 "하필"처럼 쓰기: 何必는 "왜 하필"이 아니라 "굳이 ~할 필요 있나"예요: <b>何必等他呢？</b>(굳이 그를 기다릴 필요 있어요?).',
         '何必를 진짜 질문으로: 이유를 묻는 게 아니에요. 이유를 물을 땐 <b>为什么</b>.',
         '何况 앞에 약한 예 없이 쓰기: <b>A 都 …，何况 B 呢</b>의 형태로 해요.'
+      ] },
+      de: { h: 'Seinen Standpunkt klarmachen: 何况, 何必, 未必', p: [
+        '<b>何况</b> (geschweige denn, erst recht) setzt nach einem schwächeren Fall einen stärkeren hinzu: <b>这个问题老师都不会，何况我们呢？</b> (nicht einmal der Lehrer kann es, geschweige denn wir). In der ersten Hälfte steht meist 都 oder 连 … 都.',
+        '<b>何必</b> (wozu) ist eine Frage, die „das ist nicht nötig“ bedeutet: <b>这么近，何必打车呢？</b> (es ist so nah, wozu ein Taxi?).',
+        '<b>未必</b> (nicht unbedingt) schwächt ein „nein“ ab: <b>贵的东西未必好</b> (teure Sachen sind nicht unbedingt gut).',
+        '---',
+        '::Wort;;Wörtlich;;Sagt;;Beispiel',
+        '::何况;;„wie viel mehr“;;der zweite Fall erst recht;;<b>大人都觉得累，何况孩子呢</b> (schon Erwachsene werden müde, erst recht Kinder)',
+        '::何必;;„warum muss“;;lass es;;<b>何必为这点儿小事生气？</b> (wozu sich über so eine Kleinigkeit ärgern?)',
+        '::未必;;„noch nicht muss“;;nicht unbedingt;;<b>他说的未必是真的</b> (was er sagt, muss nicht stimmen)',
+        '::不一定;;„nicht sicher“;;wie 未必, gesprochen;;<b>明天不一定下雨</b> (morgen regnet es nicht unbedingt)',
+        '<b>何 ist klassisches „was, warum“.</b> Es lebt in Wörtern wie 何况, 何必, 如何 (wie) und 任何 (jeder beliebige) weiter. 何况 und 何必 enden oft mit 呢.',
+        '<b>何况 kann auch „außerdem“ heißen.</b> Dann fügt es noch einen Grund hinzu: <b>今天太晚了，何况还在下雨，明天再去吧</b> (heute ist es zu spät, außerdem regnet es noch; gehen wir morgen).',
+        '<b>何必 oder 不必?</b> 不必 sagt schlicht „nicht nötig“; 何必 fragt es, was nach sanfter Missbilligung klingt: <b>你何必这么客气？</b> (du musst doch nicht so förmlich sein).',
+        '<b>未必 ist weicher als 不.</b> 他不会来 heißt „er kommt nicht“; <b>他未必会来</b> heißt „er kommt vielleicht gar nicht“. So widerspricht man höflich. <b>未必不好</b> (nicht unbedingt schlecht) neigt zu „gut“.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '何况 ohne schwächeren Fall davor: Bau <b>A 都 …，何况 B 呢</b>.',
+        '何必 als echte Frage nach dem Grund: 何必 will keine Antwort. Um nach dem Grund zu fragen, sag <b>为什么</b>.',
+        '未必 für „nie“: 未必 lässt die Tür offen; „er kommt nie“ ist <b>他从来不来</b>.'
       ] }
     },
     {
@@ -612,6 +740,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"거의"에 简直: 양을 말할 땐 <b>几乎没有人</b>(거의 아무도 없어요).',
         '简直를 주어 앞에: 주어 뒤, 동사나 是 앞이에요: <b>这简直是 …</b>. 简直这是 …가 아니에요.',
         '친구와의 대화에 似乎: <b>好像</b>이 더 자연스러워요.'
+      ] },
+      de: { h: 'Abschwächen und übertreiben: 似乎, 简直', p: [
+        '<b>似乎</b> (anscheinend) macht eine Aussage weniger sicher: <b>他似乎不太高兴</b> (er scheint nicht besonders froh zu sein). Es steht vor dem Verb oder Adjektiv und ist etwas gehoben; gesprochen sagt man 好像.',
+        '<b>简直</b> (geradezu, schlichtweg) treibt eine Aussage auf die Spitze, oft mit 像 oder 是: <b>他跑得简直像风一样快</b> (er läuft geradezu so schnell wie der Wind).',
+        'Das eine dreht die Lautstärke herunter, das andere herauf.',
+        '---',
+        '::Wort;;Wirkung;;Gesprochen;;Beispiel',
+        '::似乎;;weniger sicher;;好像;;<b>问题似乎已经解决了</b> (das Problem scheint gelöst zu sein)',
+        '::好像;;weniger sicher, oder „wie“;;—;;<b>他好像感冒了</b> (er scheint erkältet zu sein)',
+        '::简直;;stärker, fast übertrieben;;太 … 了;;<b>这简直是浪费时间</b> (das ist schlichtweg Zeitverschwendung)',
+        '::几乎;;fast (ein Maß);;差不多;;<b>我几乎每天都去</b> (ich gehe fast jeden Tag hin)',
+        '<b>简直 ist gefühlsbetont.</b> Es zeigt Überraschung, Ärger oder Freude und steht oft mit 是, 像 … 一样, 太 … 了 oder einer Verneinung: <b>简直不敢相信</b> (ich kann es kaum glauben), <b>简直太好了</b> (das ist ja wunderbar).',
+        '<b>简直 oder 几乎?</b> 几乎 misst: fast alle, fast jeden Tag. 简直 urteilt: „man könnte geradezu sagen“. Also <b>我几乎做完了</b> (ich bin fast fertig), nicht 我简直做完了.',
+        '<b>Wo 似乎 steht.</b> Nach dem Subjekt: <b>他似乎知道什么</b> (er scheint etwas zu wissen); oder am Anfang: <b>似乎有人来过</b> (anscheinend war jemand hier). Es ist in Texten und sorgfältiger Sprache häufig.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '简直 für ein messbares „fast“: Wenn du eine Menge meinst, sag <b>几乎没有人</b> (fast niemand).',
+        '简直 vor dem Subjekt, wie „geradezu“ am Satzanfang: Es steht nach dem Subjekt, vor dem Verb oder 是: <b>这简直是 …</b>, nicht 简直这是 ….',
+        '似乎 im lockeren Gespräch: Unter Freunden klingt <b>好像</b> natürlicher.'
       ] }
     },
     {
@@ -691,6 +837,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '반대 결과에 不但 … 而且 …: 而且는 같은 방향으로 더해요. 반대면 <b>不但不 … 反而 …</b>.',
         '"A가 아니라 B"에 不是 … 就是 …: 정정은 <b>不是 A，而是 B</b>.',
         '既를 주어 앞에: 既她聪明 …이 아니라 <b>她既聪明又努力</b>.'
+      ] },
+      de: { h: 'Verbindungen in Paaren: 不是…就是…, 既…又…, 不但不…反而…', p: [
+        '<b>不是 A，就是 B</b> heißt „wenn nicht A, dann B; entweder A oder B“, meist für eine Gewohnheit oder eine Vermutung: <b>周末他不是在家睡觉，就是去打球</b> (am Wochenende schläft er entweder zu Hause oder spielt Ball).',
+        '<b>既 A 又 B</b> heißt „sowohl A als auch B“, zwei Eigenschaften derselben Sache: <b>这家饭馆的菜既便宜又好吃</b>.',
+        '<b>不但不（没）A，反而 B</b> sagt, dass das Ergebnis in die Gegenrichtung ging: <b>吃了药，病不但没好，反而更严重了</b> (nach der Tablette ging es ihm nicht besser, sondern sogar schlechter).',
+        '---',
+        '::Muster;;Sagt;;Beispiel',
+        '::不是 A，就是 B;;eins von beiden, sonst nichts;;<b>这几天不是刮风就是下雨</b> (in diesen Tagen ist es entweder windig oder es regnet)',
+        '::不是 A，而是 B;;nicht A, sondern B (eine Korrektur);;<b>他不是不想去，而是没时间</b> (es ist nicht so, dass er nicht will, er hat keine Zeit)',
+        '::既 A 又 B;;sowohl A als auch B;;<b>她既聪明又努力</b> (sie ist klug und fleißig zugleich)',
+        '::既 A 也 B;;sowohl A als auch B (etwas gehoben);;<b>这个办法既省钱，也省时间</b> (diese Methode spart sowohl Geld als auch Zeit)',
+        '::不但不 A，反而 B;;nicht A, sondern das Gegenteil;;<b>他不但不道歉，反而怪我</b> (statt sich zu entschuldigen, gab er mir die Schuld)',
+        '<b>不是 … 就是 … oder 不是 … 而是 …?</b> Das erste nennt zwei Möglichkeiten, die beide vorkommen; das zweite verwirft A und nennt die Wahrheit, B. Lernende verwechseln die beiden oft.',
+        '<b>既 … 又 … verbindet Ähnliches.</b> Beide Hälften zeigen in dieselbe Richtung (beide gut oder beide schlecht) und sind etwa gleich lang: 既便宜又好吃, 既累又饿. Für gegensätzliche Eigenschaften nimm 虽然 … 但是 ….',
+        '<b>反而 braucht eine Erwartung.</b> Es ist das Gegenteil des Erwarteten, also baut die erste Hälfte diese Erwartung auf, mit 不但不 / 不但没 oder mit einem Grund: <b>我想帮忙，反而让事情更麻烦了</b> (ich wollte helfen, habe die Sache aber nur komplizierter gemacht).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '不但 … 而且 … für das Gegenteil: 而且 fügt mehr vom Gleichen hinzu; wenn das Ergebnis umgekehrt ist, nimm <b>不但不 … 反而 …</b>.',
+        '不是 … 就是 … für „nicht A, sondern B“: Eine Korrektur ist <b>不是 A，而是 B</b>, so wie das deutsche „sondern“.',
+        '既 vor dem Subjekt wie „sowohl“ am Satzanfang: Sag <b>她既聪明又努力</b>, nicht 既她聪明 ….'
       ] }
     },
     {
@@ -762,6 +927,23 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"~할 때까지 안 했다"의 부정을 옮기기: 直到他来，我没走가 아니라 <b>直到他来，我才走</b>.',
         '그냥 "~하면서"에 趁: "달리면서 음악을 들어요"는 <b>我一边跑步一边听音乐</b>. 趁은 오래가지 않는 기회를 이용하는 거예요.',
         '才를 주어 앞에: 直到十二点才他回家가 아니라 <b>直到十二点他才回家</b>.'
+      ] },
+      de: { h: 'Zeitpunkte: 直到…才…, 趁', p: [
+        '<b>直到 A 才 B</b> heißt „B geschah erst, als A“: <b>直到十二点他才回家</b> (er kam erst um zwölf nach Hause). 才 zeigt, dass es später war als erwartet.',
+        '<b>趁</b> heißt „solange (die Gelegenheit besteht), die Gelegenheit nutzen“: <b>趁天还没黑，我们快回家吧</b> (lass uns schnell nach Hause gehen, solange es noch hell ist).',
+        '---',
+        '::Muster;;Sagt;;Beispiel',
+        '::直到 A，才 B;;erst als A;;<b>直到毕业，我才明白老师的话</b> (erst nach dem Abschluss habe ich verstanden, was mein Lehrer meinte)',
+        '::直到 A，还 B;;bis A immer noch B;;<b>直到现在，我还记得那天</b> (bis heute erinnere ich mich an diesen Tag)',
+        '::趁 + Lage;;solange sie andauert;;<b>趁热吃吧</b> (iss, solange es heiß ist)',
+        '::趁 + Gelegenheit;;eine Gelegenheit nutzen;;<b>趁这个机会，我想感谢大家</b> (ich möchte die Gelegenheit nutzen, allen zu danken)',
+        '<b>Das deutsche „erst“ und das chinesische 才.</b> Wo das Deutsche „erst“ sagt, steht im Chinesischen 才 vor dem Verb: 直到十二点他才回家. Ein „nicht“ gibt es dabei nicht: 直到十二点他没回家 ist falsch.',
+        '<b>直到 ohne 才.</b> 直到 kann auch „bis zu“ heißen: <b>直到现在，我还没收到回复</b> (bis jetzt habe ich noch keine Antwort bekommen). Dann steht in der zweiten Hälfte 还 oder 都.',
+        '<b>趁 ist kurz und gesprochen häufig.</b> <b>趁热吃</b>, <b>趁年轻多出去走走</b> (reise, solange du jung bist), <b>趁我还在，你快问吧</b> (frag jetzt, solange ich noch da bin). Was nach 趁 steht, hält nicht an, deshalb handelt man jetzt. 趁着 bedeutet dasselbe.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '才 vergessen, weil „bis“ im Deutschen allein reicht: „Ich bin geblieben, bis er kam“ ist <b>直到他来，我才走</b> (ich bin erst gegangen, als er kam).',
+        '趁 für ein bloßes „während“: „Ich höre beim Laufen Musik“ ist <b>我一边跑步一边听音乐</b>; 趁 heißt, eine Gelegenheit zu nutzen, die nicht bleibt.',
+        '才 vor dem Subjekt: Sag <b>直到十二点他才回家</b>, nicht 直到十二点才他回家.'
       ] }
     },
     {
@@ -849,6 +1031,27 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '为를 wèi로 읽기: 以 … 为 …의 为는 <b>wéi</b>(~로 삼다).',
         '"~에 대해서는"에 关于: 关于는 말이나 글 전체의 주제를 내세워요(<b>关于这个问题，…</b>). 다른 점으로 넘어갈 땐 <b>至于</b>.',
         '친구와의 대화에 以 … 为 …: <b>这里的菜主要是辣的</b>가 以辣为主보다 자연스러워요.'
+      ] },
+      de: { h: 'Ein Thema einrahmen: 以…为…, 至于', p: [
+        '<b>以 A 为 B</b> ist ein schriftlicher Rahmen und bedeutet „A als B nehmen“: <b>我们公司以顾客为中心</b> (bei unserer Firma steht der Kunde im Mittelpunkt). Er ist in Leitbildern, Nachrichten und Regeln häufig.',
+        '<b>至于</b> (was … angeht) wechselt zu einem verwandten, aber neuen Thema, oft einem, das man offenlässt: <b>我只负责买票，至于住哪儿，你决定吧</b> (ich kümmere mich nur um die Tickets; was die Unterkunft angeht, entscheidest du).',
+        '---',
+        '::Ausdruck;;Bedeutet;;Beispiel',
+        '::以 A 为主;;hauptsächlich A;;<b>这里的菜以辣为主</b> (das Essen hier ist überwiegend scharf)',
+        '::以 A 为中心 / 重点;;A im Mittelpunkt, A zuerst;;<b>这次会议以安全问题为重点</b> (diese Sitzung konzentriert sich auf Sicherheitsfragen)',
+        '::以 A 为例;;A als Beispiel;;<b>以北京为例</b> (nehmen wir Peking als Beispiel)',
+        '::以 A 为目标;;mit A als Ziel;;<b>我以通过考试为目标</b> (mein Ziel ist es, die Prüfung zu bestehen)',
+        '至于 hat zwei Verwendungen:',
+        '::Verwendung;;Bedeutet;;Beispiel',
+        '::至于 + Thema;;was … angeht;;<b>至于价格，我们可以再商量</b> (über den Preis können wir noch reden)',
+        '::不至于;;nicht so weit gehen;;<b>他不至于这么做吧？</b> (so weit wird er doch nicht gehen?)',
+        '<b>以 … 为 … ist ein fester Rahmen.</b> 以 markiert die Sache und 为 (wéi, nicht wèi) die Rolle, die sie spielt. Gesprochen sagt man 把 A 当作 B oder 主要是 …: 这里的菜主要是辣的.',
+        '<b>至于 beginnt eine neue Satzhälfte.</b> Es folgt oft auf einen Satz über etwas anderes, danach steht ein Komma. Das Thema danach ist meist zweitrangig oder noch offen.',
+        '<b>不至于 ist gesprochen häufig.</b> Es sagt, dass es nicht so schlimm ist: <b>不至于吧！</b> (so schlimm wird es doch nicht sein!).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '为 als wèi lesen: In 以 … 为 … heißt 为 <b>wéi</b> („sein, dienen als“).',
+        '关于 für „was … angeht“: 关于 heißt „über, bezüglich“ und nennt das Thema eines ganzen Gesprächs oder Textes (<b>关于这个问题，…</b>); um zu einem anderen Punkt überzugehen, nimm <b>至于</b>.',
+        '以 … 为 … im Plauderton: Unter Freunden klingt <b>这里的菜主要是辣的</b> natürlicher als 以辣为主.'
       ] }
     }
   ],
@@ -923,6 +1126,23 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '늘 일어나는 "~하면"에 一旦: "집에 가면 요리해요"는 <b>我回家以后做饭</b>. 一旦은 올지 안 올지 모르는 순간에 써요.',
         '就是 … 就 …: "설령 ~라도"에는 也: <b>就是下雨，我也去</b>.',
         '예정된 다음 행동에 一旦: "다 하면 전화할게"는 <b>等我做完了，就给你打电话</b>. 一旦을 쓰면 끝낼 수 있을지 모르는 큰일처럼 들려요.'
+      ] },
+      de: { h: 'Sobald, selbst wenn: 一旦…就…, 就是…也…', p: [
+        '<b>一旦 A，就 B</b>: Sobald A eintritt, folgt B. A ist oft ein Risiko oder ein Wendepunkt: <b>一旦出了问题，就马上告诉我</b> (sobald etwas schiefgeht, sag mir sofort Bescheid).',
+        '<b>就是 A，也 B</b>: selbst wenn A, trotzdem B. Es ist die gesprochene Form von 即使: <b>就是下雨，我也要去</b> (selbst wenn es regnet, gehe ich hin).',
+        '---',
+        '::Muster;;Sagt;;Ton;;Beispiel',
+        '::一旦 A，就 B;;sobald A (eintreten sollte);;etwas gehoben;;<b>一旦决定了，就不要后悔</b> (wenn du dich einmal entschieden hast, bereue es nicht)',
+        '::只要 A，就 B;;solange A;;neutral;;<b>只要努力，就能进步</b> (solange du dich anstrengst, machst du Fortschritte)',
+        '::就是 A，也 B;;selbst wenn;;gesprochen;;<b>就是再贵，我也要买</b> (selbst wenn es noch teurer wäre, würde ich es kaufen)',
+        '::即使 A，也 B;;selbst wenn;;neutral, schriftlich;;<b>即使失败了，也不要放弃</b> (auch wenn es schiefgeht, gib nicht auf)',
+        '<b>一旦 markiert einen Wendepunkt.</b> Es geht um einen Moment, in dem sich etwas ändert, oft etwas Ernstes: 一旦生病, 一旦失去. Es beschreibt auch, was folgt, wenn sich etwas einmal geändert hat: <b>一旦习惯了，就觉得很方便</b> (hat man sich einmal daran gewöhnt, ist es sehr praktisch).',
+        '<b>就是 hat viele Aufgaben.</b> Vor einer Bedingung mit 也 in der zweiten Hälfte heißt es „selbst wenn“. Sonst heißt es „ist genau“ (<b>这就是我的家</b>) oder „nur dass“ (<b>就是有点儿贵</b>). Achte auf das 也.',
+        '<b>就 oder 也?</b> 一旦 nimmt 就: B folgt aus A. 就是 nimmt 也: B gilt trotz A.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '一旦 für ein sicheres, regelmäßiges „wenn“: „Wenn ich nach Hause komme, koche ich“ ist <b>我回家以后做饭</b>; 一旦 ist für einen Moment, der kommen kann oder nicht.',
+        '就是 … 就 …: „Selbst wenn“ braucht 也: <b>就是下雨，我也去</b>.',
+        '一旦 für einen geplanten nächsten Schritt wie „sobald ich fertig bin“: Das ist <b>等我做完了，就给你打电话</b>; mit 一旦 klänge das Fertigwerden unsicher oder dramatisch.'
       ] }
     },
     {
@@ -998,6 +1218,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"가능한 한 빨리"에 尽量: <b>尽快回复</b>라고 해요. 尽量回复는 "최대한 답장하다"가 돼요.',
         '"제시간에"에 随时: 제시간은 <b>按时</b>나 准时, 随时는 "언제든지"예요.',
         '尽量을 jìnliàng으로 읽기: <b>jǐnliàng</b>이에요.'
+      ] },
+      de: { h: 'Wie bald, wie viel: 尽量, 尽快, 立刻, 随时', p: [
+        '<b>尽量</b> (jǐnliàng) heißt „so weit wie möglich, sein Bestes tun“: <b>我会尽量早点儿到</b> (ich versuche, etwas früher da zu sein). <b>尽快</b> heißt „so bald wie möglich“: <b>请尽快回复我</b>.',
+        '<b>立刻</b> (sofort) sagt, dass etwas direkt nach etwas anderem geschieht: <b>听到消息，他立刻出发了</b>. <b>随时</b> (jederzeit) sagt, dass etwas geschehen kann, wann immer es nötig ist: <b>有问题可以随时问我</b>.',
+        '---',
+        '::Wort;;Bedeutet;;Beispiel',
+        '::尽量 + Verb;;so viel wie möglich;;<b>你尽量少喝酒</b> (trink möglichst wenig Alkohol)',
+        '::尽快 + Verb;;so bald wie möglich;;<b>我们会尽快通知您</b> (wir benachrichtigen Sie so bald wie möglich)',
+        '::立刻 / 立即 / 马上;;sofort;;<b>请立即停车</b> (halten Sie sofort an)',
+        '::随时 + Verb;;wann immer nötig, jederzeit;;<b>欢迎随时来玩</b> (komm vorbei, wann immer du willst)',
+        '<b>尽 hat zwei Lesungen.</b> In 尽量, 尽快 und 尽管 heißt es <b>jǐn</b>, in 尽力 (sein Bestes geben) aber <b>jìn</b>.',
+        '<b>立刻, 立即, 马上.</b> Alle heißen „sofort“. 马上 ist gesprochen und kann auch „gleich“ heißen: <b>我马上就到</b> (ich bin gleich da). 立刻 ist neutral; 立即 ist förmlich, typisch für Aushänge und Anweisungen.',
+        '<b>随时 oder 及时?</b> 随时 heißt jederzeit, wann du willst; <b>及时</b> heißt rechtzeitig, bevor es zu spät ist: <b>他及时赶到了医院</b> (er kam rechtzeitig im Krankenhaus an).',
+        '<b>尽量 mit Verneinung.</b> Es steht vor 不 oder 别: <b>尽量别迟到</b> (versuch, nicht zu spät zu kommen), <b>尽量不要用手机</b>.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '尽量 für „möglichst bald“: „Antworte möglichst bald“ ist <b>尽快回复</b>; 尽量回复 hieße „antworte so viel wie möglich“.',
+        '随时 für „rechtzeitig“ oder „pünktlich“: „pünktlich“ ist <b>按时</b> oder 准时, „rechtzeitig“ ist 及时; 随时 heißt „jederzeit“.',
+        '尽量 als jìnliàng lesen: Es heißt <b>jǐnliàng</b>.'
       ] }
     },
     {
@@ -1081,6 +1319,26 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '从不에 过: 我从不去过가 아니라 <b>我从来没去过</b>.',
         '갑작스러운 변화에 渐渐: 渐渐은 천천히예요. 갑작스러운 일에는 <b>突然</b>.',
         '"~까지"에 至今: 至今은 "지금까지". "다섯 시까지 기다려"는 <b>等到五点</b>.'
+      ] },
+      de: { h: 'Im Lauf der Zeit: 始终, 渐渐, 从不, 至今', p: [
+        '<b>始终</b> heißt „von Anfang bis Ende, die ganze Zeit“: <b>他始终没有放弃</b> (er hat nie aufgegeben). <b>渐渐</b> heißt „allmählich“: <b>天渐渐黑了</b> (es wird langsam dunkel).',
+        '<b>从不</b> heißt „nie (aus Gewohnheit)“: <b>他从不迟到</b>. <b>至今</b> heißt „bis jetzt, bis heute“: <b>这件事我至今还记得</b>.',
+        '---',
+        '::Wort;;Umfasst;;Beispiel',
+        '::始终;;einen ganzen Zeitraum, von Anfang bis Ende;;<b>会上他始终没说话</b> (in der ganzen Sitzung hat er kein Wort gesagt)',
+        '::一直;;ununterbrochen, bis jetzt oder bis zu einem Punkt;;<b>雨一直下到晚上</b> (es regnete bis zum Abend)',
+        '::渐渐 / 逐渐;;nach und nach;;<b>我逐渐习惯了这里的生活</b> (ich habe mich allmählich an das Leben hier gewöhnt)',
+        '::从不 / 从来不;;nie, aus Gewohnheit;;<b>她从来不吃肉</b> (sie isst nie Fleisch)',
+        '::从没 / 从来没;;noch nie (Erfahrung);;<b>我从来没去过上海</b> (ich war noch nie in Shanghai)',
+        '::至今;;von damals bis jetzt;;<b>他至今还住在那里</b> (er wohnt bis heute dort)',
+        '<b>始终 oder 一直?</b> Beide heißen „die ganze Zeit“. 始终 fasst einen Zeitraum als Ganzes zusammen und betrifft oft eine Haltung oder eine Verneinung: 始终不同意, 始终相信. Nach 一直 kann 到 + Zeit oder Ort stehen (<b>一直走到路口</b>, geh geradeaus bis zur Kreuzung); nach 始终 nicht.',
+        '<b>从不 oder 从没?</b> 从不 ist eine Gewohnheit oder Regel (tut nie); 从没 ist Erfahrung (hat noch nie getan) und nimmt deshalb 过: <b>从没见过</b>.',
+        '<b>渐渐 + 地 und 了.</b> 渐渐 steht oft mit 地 (渐渐地), und der Satz endet für den neuen Zustand mit 了: <b>他渐渐地胖了</b>. 逐渐 ist schriftlicher.',
+        '<b>至今 steht nach dem Subjekt.</b> Danach folgt oft 还 oder 仍然 (immer noch) oder 没 für etwas, das noch nicht geschehen ist: <b>问题至今没有解决</b> (das Problem ist bis heute nicht gelöst).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        'Ein einziges „nie“ für beides: „Ich war noch nie dort“ ist Erfahrung, also <b>我从来没去过</b>, nicht 我从不去过.',
+        '渐渐 für eine plötzliche Veränderung: 渐渐 ist langsam; für etwas Plötzliches nimm <b>突然</b>.',
+        '至今 für „bis“: 至今 heißt „bis jetzt“; „warte bis fünf“ ist <b>等到五点</b>.'
       ] }
     },
     {
@@ -1156,6 +1414,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '미래에 自从: "다음 달부터"는 <b>从下个月起</b>. 自从下个月가 아니에요.',
         '한 번으로 끝난 일에 以来: "졸업 후 그는 상하이에 갔어요"는 <b>毕业以后，他去了上海</b>. 以来는 지금까지 이어지는 일에 써요.',
         '快要 뒤의 了 빠뜨리기: <b>火车快要开了</b>. 即将이면 了가 필요 없어요.'
+      ] },
+      de: { h: 'Seit und bald: 自从, …以来, 即将', p: [
+        '<b>自从</b> + vergangenes Ereignis heißt „seit“: <b>自从来到北京，他就爱上了这里</b>. <b>… 以来</b> nach einer Zeit oder einem Ereignis heißt „seit … (bis jetzt)“: <b>毕业以来，我们没见过面</b> (seit dem Abschluss haben wir uns nicht gesehen).',
+        '<b>即将</b> (gleich, bald) ist ein förmliches „bald“: <b>飞机即将起飞</b> (das Flugzeug startet gleich).',
+        '---',
+        '::Muster;;Sagt;;Beispiel',
+        '::自从 + Ereignis (+ 以后 / 以来);;seit;;<b>自从有了孩子，她很少出去玩</b> (seit sie ein Kind hat, geht sie selten aus)',
+        '::Zeit / Ereignis + 以来;;seit, bis jetzt;;<b>今年以来，物价一直在涨</b> (seit Jahresbeginn steigen die Preise ständig)',
+        '::从 … 起 / 开始;;ab (jeder Zeitpunkt);;<b>从明天起，我要早睡早起</b> (ab morgen gehe ich früh ins Bett und stehe früh auf)',
+        '::即将 + Verb;;gleich, bald (förmlich);;<b>新学期即将开始</b> (das neue Semester beginnt bald)',
+        '::快要 … 了 / 就要 … 了;;gleich (gesprochen);;<b>火车快要开了</b> (der Zug fährt gleich ab)',
+        '<b>自从 blickt zurück.</b> Es steht nur für Vergangenes: 从明天起 geht, 自从明天 nicht. In der zweiten Hälfte stehen oft 就, 一直 oder 再也没 (nie wieder).',
+        '<b>以来 braucht einen Anfangspunkt.</b> Es folgt auf ein Datum, einen Zeitraum oder ein Ereignis: 2020年以来, 长期以来 (seit Langem), 来中国以来. Was danach kommt, dauert meist bis jetzt an oder wiederholt sich.',
+        '<b>即将 braucht kein 了.</b> Anders als 快要 … 了 steht es meist ohne 了: <b>比赛即将结束</b> (das Spiel ist gleich zu Ende). Es ist in Durchsagen und Nachrichten häufig.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '自从 für die Zukunft, weil „ab“ und „seit“ leicht verschwimmen: „Ab nächstem Monat“ ist <b>从下个月起</b>, nicht 自从下个月.',
+        '以来 vor die Zeit stellen wie das deutsche „seit“: Es steht dahinter: <b>毕业以来</b>, nicht 以来毕业.',
+        '快要 ohne 了: Sag <b>火车快要开了</b>; mit 即将 ist kein 了 nötig.'
       ] }
     },
     {
@@ -1235,6 +1511,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"요컨대"에 反正: 정리할 땐 <b>总之</b>. 反正은 "어차피, 어쨌든"이에요.',
         '"들었어요"에 我据说: 据说만으로 "~라고 한다"예요. 내가 들었다면 <b>我听说</b>.',
         '的确를 de què로 읽기: <b>díquè</b>예요.'
+      ] },
+      de: { h: 'Sicher, klar, sowieso, man sagt: 的确, 显然, 反正, 据说', p: [
+        '<b>的确</b> (díquè) bestätigt: „wirklich, tatsächlich“: <b>这个办法的确不错</b> (diese Methode ist wirklich gut). <b>显然</b> sagt, dass es offensichtlich ist: <b>显然，他不想去</b> (offensichtlich will er nicht hin).',
+        '<b>反正</b> (sowieso) sagt, dass das Fazit gilt, egal was passiert: <b>你去不去都可以，反正我要去</b>. <b>据说</b> (man sagt) gibt weiter, was du gehört hast: <b>据说这家饭馆的菜很好吃</b>.',
+        '---',
+        '::Wort;;Der Sprecher sagt;;Beispiel',
+        '::的确;;ich stimme zu, es ist wirklich so;;<b>你说得的确有道理</b> (was du sagst, ist wirklich vernünftig)',
+        '::确实;;dasselbe, häufiger;;<b>他确实很努力</b> (er strengt sich wirklich an)',
+        '::显然;;das sieht jeder;;<b>他显然没准备好</b> (er ist offensichtlich nicht vorbereitet)',
+        '::反正;;wie auch immer, das gilt;;<b>别着急，反正还有时间</b> (keine Eile, wir haben sowieso noch Zeit)',
+        '::据说;;ich habe es gehört, es ist nicht meine Behauptung;;<b>据说明年要涨工资</b> (es heißt, nächstes Jahr steigen die Gehälter)',
+        '<b>的 wird hier dí gelesen.</b> In 的确 heißt es <b>dí</b>, nicht de. 的确 und 确实 antworten oft auf jemanden: <b>的确是这样</b> (das stimmt wirklich).',
+        '<b>反正 hat zwei Verwendungen.</b> Nach einer Wahl (去不去, 不管 …) nennt es die Tatsache, die alles entscheidet. Allein nennt es einen beiläufigen Grund: <b>反正没事，我们出去走走吧</b> (wir haben sowieso nichts vor, lass uns spazieren gehen).',
+        '<b>据说 hält dich heraus.</b> Es sagt nicht, wer es gesagt hat. Um die Quelle zu nennen, nimm <b>据 … 说</b> oder <b>听 … 说</b>: <b>听朋友说，他搬家了</b> (ein Freund hat mir erzählt, dass er umgezogen ist).',
+        '<b>显然 oder 明显?</b> 显然 kommentiert eine ganze Aussage, oft am Anfang mit Komma. <b>明显</b> ist ein Adjektiv, das etwas beschreibt: <b>变化很明显</b> (die Veränderung ist deutlich).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '反正 für „kurz gesagt“: Zum Zusammenfassen nimm <b>总之</b>; 反正 heißt „egal was passiert“.',
+        '我据说 für „ich habe gehört“: 据说 heißt schon „man sagt“; für dich selbst sag <b>我听说</b>.',
+        '的确 als de què lesen: Es heißt <b>díquè</b>.'
       ] }
     },
     {
@@ -1310,6 +1605,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '和와 以及 겹치기: A、B 和以及 C가 아니라 <b>A、B 以及 C</b>.',
         '친구와의 대화에 否则: <b>不然</b>이 더 자연스러워요.',
         '질문의 "아니면"에 要不: "차 아니면 커피?"는 <b>喝茶还是喝咖啡？</b>'
+      ] },
+      de: { h: 'Sonst, wie wäre es, sowie: 不然, 要不, 以及', p: [
+        '<b>不然</b> (sonst) sagt, was passiert, wenn du nicht handelst: <b>快走吧，不然要迟到了</b> (beeil dich, sonst kommen wir zu spät). Es ist das gesprochene Gegenstück zu 否则.',
+        '<b>要不</b> schlägt etwas anderes vor: <b>要不我们明天再去？</b> (wie wäre es, wenn wir morgen gehen?). Es kann auch „sonst“ heißen, wie 不然.',
+        '<b>以及</b> (sowie) verbindet das letzte Glied einer Aufzählung, meist in Texten: <b>老师、学生以及家长都来了</b>.',
+        '---',
+        '::Wort;;Verwendung;;Stil;;Beispiel',
+        '::否则;;sonst;;schriftlich;;<b>请按时交作业，否则会影响成绩</b> (gib die Hausaufgaben pünktlich ab, sonst wirkt sich das auf deine Note aus)',
+        '::不然 / 要不然;;sonst;;gesprochen;;<b>多穿点儿，不然会感冒</b> (zieh dir mehr an, sonst erkältest du dich)',
+        '::要不;;wie wäre es; oder sonst;;gesprochen;;<b>要不你先回去吧</b> (geh doch schon mal zurück)',
+        '::以及;;und, sowie (Aufzählungen);;schriftlich;;<b>时间、地点以及要求都写在通知上</b> (Zeit, Ort sowie Anforderungen stehen alle in der Mitteilung)',
+        '<b>要不 hat zwei Aufgaben.</b> Am Anfang eines Vorschlags, oft mit 吧 oder als Frage, heißt es „wie wäre es“: <b>要不我们打车吧</b>. Zwischen zwei Satzhälften heißt es „sonst“: <b>快点儿，要不就来不及了</b> (beeil dich, sonst schaffen wir es nicht). 要不然 kann beides.',
+        '<b>以及 oder 和?</b> 和 verbindet Wörter. 以及 steht vor dem letzten von mehreren Gliedern, oft einer längeren Gruppe, und kann ganze Ausdrücke verbinden: <b>…，以及怎么解决</b> (… sowie, wie man es löst). Davor steht kein 和.',
+        '<b>不然 kann eine Antwort beginnen.</b> Locker gesprochen heißt <b>不然呢？</b> „was denn sonst?“.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '和 und 以及 zusammen: Sag <b>A、B 以及 C</b>, nicht A、B 和以及 C.',
+        '否则 im lockeren Gespräch: Unter Freunden ist <b>不然</b> natürlicher.',
+        '要不 für „oder“ in einer Frage: „Tee oder Kaffee?“ ist <b>喝茶还是喝咖啡？</b>'
       ] }
     },
     {
@@ -1389,6 +1702,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '추상적인 동사에 朝: 朝他道歉보다 <b>向他道歉</b>.',
         '"~에 대한"에 针对: 중국에 대한 책은 <b>关于中国的书</b>. 针对는 무언가를 해결하거나 대응하는 대상이에요.',
         '靠 + 수단에서 문장 끝내기: "그는 중국어를 가르쳐서 먹고살아요"는 <b>他靠教汉语生活</b>. 마지막 동사(生活, 赚钱)로 무엇을 얻는지 말해요.'
+      ] },
+      de: { h: 'Womit, wohin: 凭, 靠, 朝, 针对', p: [
+        '<b>凭</b> (aufgrund, kraft) nennt, worauf etwas beruht: <b>他凭自己的努力考上了大学</b> (er hat es aus eigener Kraft an die Uni geschafft). <b>靠</b> (sich verlassen auf) nennt, wovon man lebt oder womit man durchkommt: <b>他靠写小说生活</b>.',
+        '<b>朝</b> (in Richtung) nennt eine Richtung oder die Person, der man sich zuwendet: <b>他朝我笑了笑</b> (er lächelte mich an). <b>针对</b> (gerichtet auf) nennt das Problem oder die Gruppe, um die es geht: <b>针对这个问题，我们开了一个会</b>.',
+        '---',
+        '::Wort;;Nennt;;Beispiel',
+        '::凭;;worauf es beruht;;<b>凭身份证取票</b> (Karten gegen Vorlage des Ausweises abholen)',
+        '::靠;;wovon man abhängt;;<b>这次能成功，全靠大家</b> (diesen Erfolg verdanken wir ganz euch allen)',
+        '::朝;;Richtung, Person, der man sich zuwendet;;<b>窗户朝南</b> (das Fenster geht nach Süden)',
+        '::向;;Richtung, auch übertragen;;<b>我们应该向他学习</b> (wir sollten uns ein Beispiel an ihm nehmen)',
+        '::针对;;das Ziel einer Maßnahme;;<b>针对年轻人的产品</b> (Produkte für junge Leute)',
+        '<b>凭 oder 靠?</b> Beide heißen „mithilfe von“. Bei 凭 geht es um die Grundlage oder den Nachweis, den du hast: eine Karte, Können, Erfahrung (<b>凭经验</b>). Bei 靠 geht es um eine Stütze, von der du abhängst, oft über längere Zeit: <b>靠父母</b>, <b>靠工资生活</b>. 靠 ist auch ein Verb, „sich lehnen an, neben etwas sein“: 靠窗的座位.',
+        '<b>凭什么？ klingt wütend.</b> Es heißt „mit welchem Recht?“. Sei vorsichtig damit.',
+        '<b>朝 oder 向?</b> Beide nennen eine Richtung bei einer Bewegung oder einem Blick: 朝前走, 向前走. Übertragenes „gegenüber“, etwa beim Entschuldigen oder Lernen von jemandem, nimmt 向: 向他道歉, 向老师请教. 朝 sagt auch, wohin etwas ausgerichtet ist: 大门朝东.',
+        '<b>针对 ist förmlich.</b> Man verwendet es für Pläne, Regeln und Kritik: <b>针对这种情况，学校制定了新规定</b> (für diesen Fall hat die Schule neue Regeln aufgestellt).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '朝 bei übertragenen Verben: Sag <b>向他道歉</b> statt 朝他道歉.',
+        '针对 für „über“ ein Thema: Ein Buch über China ist <b>关于中国的书</b>; 针对 heißt, dass etwas ein Problem lösen oder beantworten soll.',
+        'Nach 靠 + Mittel aufhören: „Er verdient sein Geld mit Chinesischunterricht“ ist <b>他靠教汉语生活</b>; das letzte Verb (生活, 赚钱) sagt, was die Stütze bringt.'
       ] }
     },
     {
@@ -1464,6 +1796,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '장소의 "~에 있다"에 在于: 장소는 <b>在</b>. 在于는 "(핵심이) ~에 있다"만이에요.',
         '属于 뒤에 的: 这本书属于我的가 아니라 <b>这本书属于我</b>.',
         '着 빠뜨리기: 意味가 아니라 <b>意味着</b>.'
+      ] },
+      de: { h: 'Zwei Dinge verbinden: 在于, 属于, 等于, 意味着', p: [
+        'Diese Verben verbinden zwei Dinge wie ein genaueres 是. <b>A 在于 B</b>: A liegt in B: <b>问题在于我们没有经验</b> (das Problem liegt darin, dass wir keine Erfahrung haben). <b>属于</b>: gehören zu: <b>这本书属于我</b>.',
+        '<b>等于</b>: gleich sein, hinauslaufen auf: <b>一加一等于二</b>. <b>意味着</b>: bedeuten, zur Folge haben: <b>迟到意味着你会错过很多内容</b> (zu spät zu kommen bedeutet, dass du viel verpasst).',
+        '---',
+        '::Verb;;Verbindet;;Beispiel',
+        '::在于;;eine Sache → ihren Kernpunkt;;<b>成功的关键在于坚持</b> (der Schlüssel zum Erfolg liegt im Durchhalten)',
+        '::属于;;eine Sache → ihren Besitzer oder ihre Gruppe;;<b>这属于个人问题</b> (das ist eine persönliche Angelegenheit)',
+        '::等于;;gleich, oder „so gut wie“;;<b>不说话就等于同意</b> (wer schweigt, stimmt so gut wie zu)',
+        '::意味着;;eine Tatsache → was daraus folgt;;<b>搬家意味着孩子要换学校</b> (ein Umzug bedeutet, dass die Kinder die Schule wechseln müssen)',
+        '<b>在于 braucht eine Sache als Subjekt.</b> Wörter wie 问题, 关键, 区别 (Unterschied), 原因: <b>区别在于价格</b> (der Unterschied liegt im Preis). Häufig verneint: <b>不在于 … 而在于 …</b> (es geht nicht um …, sondern um …).',
+        '<b>属于 für Gruppen.</b> Über Besitz hinaus ordnet es etwas einer Kategorie zu: 这种水果属于南方水果. Für alltäglichen Besitz sagt man einfach <b>是我的</b>.',
+        '<b>等于 in Argumenten.</b> Es heißt oft „ist nichts anderes als“: <b>说了等于没说</b> (das zu sagen ist so gut wie nichts gesagt). Die Verneinung ist häufig: <b>有钱不等于幸福</b> (Geld bedeutet nicht Glück).',
+        '<b>意味着 geht um Folgen.</b> Das 着 gehört zum Wort. Es verbindet eine Tatsache oder Veränderung mit dem, was sie mit sich bringt.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '在于 für „sich befinden in“: Ein Ort nimmt <b>在</b>; 在于 heißt nur „liegt in“ im übertragenen Sinn.',
+        '属于 + 的, als hieße es „ist meins“: Sag <b>这本书属于我</b>, nicht 这本书属于我的.',
+        '着 weglassen: Sag <b>意味着</b>, nicht 意味.'
       ] }
     },
     {
@@ -1539,6 +1889,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '把 빠뜨리기: 当作他朋友가 아니라 <b>把他当作朋友</b>.',
         '좋은 일에 导致: <b>他的努力带来了成功</b>이 자연스럽고, 导致了成功은 어색해요.',
         '"~하게 시키다"(지시)에 使得: "상사가 야근을 시켰어요"는 <b>老板让我加班</b>. 使得는 원인에 쓰고, 남에게 무언가를 시킬 때는 쓰지 않아요.'
+      ] },
+      de: { h: 'Ansehen als und verursachen: 把 A 当作 B, 使得, 导致', p: [
+        '<b>把 A 当作（当成）B</b> heißt „A als B behandeln oder ansehen“: <b>我把他当作好朋友</b> (ich betrachte ihn als guten Freund).',
+        '<b>使得</b> (bewirken) und <b>导致</b> (führen zu) verbinden beide eine Ursache mit einer Folge. Nach 使得 steht ein ganzer Satz: <b>大雨使得比赛推迟了</b>. 导致 führt meist zu etwas Schlechtem: <b>他的错误导致了这次事故</b>.',
+        '---',
+        '::Muster;;Sagt;;Beispiel',
+        '::把 A 当作 / 当成 B;;A wie B behandeln;;<b>别把我当成孩子</b> (behandle mich nicht wie ein Kind)',
+        '::把 A 看作 B;;A als B betrachten (schriftlich);;<b>很多人把读书看作一种享受</b> (viele betrachten Lesen als Genuss)',
+        '::A 让 / 使 B + Verb;;A lässt B …;;<b>这个消息让大家很高兴</b> (die Nachricht hat alle sehr gefreut)',
+        '::A 使得 B + Verb;;A bewirkt, dass B … (schriftlich);;<b>新的交通规定使得路上更安全了</b> (die neuen Verkehrsregeln haben die Straßen sicherer gemacht)',
+        '::A 导致 B;;A führt zu B (meist schlecht);;<b>压力太大导致他生病了</b> (zu viel Stress hat ihn krank gemacht)',
+        '<b>当成 oder 当作?</b> Beides geht. 当成 deutet oft einen Irrtum an, „für etwas halten“: <b>我把盐当成糖了</b> (ich habe das Salz für Zucker gehalten). 当作 ist neutraler.',
+        '<b>使得, 使, 让.</b> 让 ist gesprochen, 使 schriftlich; auch 使得 ist schriftlich und hat meist ein Ereignis oder eine Veränderung als Subjekt (大雨, 新规定). Wenn eine Person bei jemandem ein Gefühl auslöst, sag 让: <b>他让我很生气</b>.',
+        '<b>导致 deutet auf Ärger.</b> Seine Objekte sind Dinge wie 事故, 失败, 问题, 堵车. Für eine gute Folge sag <b>带来</b>: <b>新技术带来了很多方便</b> (neue Technik hat vieles bequemer gemacht).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '当作 ohne 把: Sag <b>把他当作朋友</b>, nicht 当作他朋友.',
+        '导致 für gute Nachrichten, weil „führen zu“ im Deutschen neutral ist: <b>他的努力带来了成功</b> klingt natürlich; 导致了成功 klingt seltsam.',
+        '使得 für Anweisungen wie „lassen“: „Mein Chef hat mich länger arbeiten lassen“ ist <b>老板让我加班</b>; 使得 steht für Ursachen, nicht dafür, jemandem etwas aufzutragen.'
       ] }
     },
     {
@@ -1610,6 +1978,23 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '似的를 sì de로 읽기: <b>shìde</b>예요.',
         '사실에 像 … 似的: 정말 그렇다면 是. <b>他是医生</b>은 의사라는 말, <b>他像医生似的</b>는 의사처럼 보일 뿐이라는 말이에요.',
         '친구와의 대화에 仿佛: <b>好像</b>이 더 자연스러워요.'
+      ] },
+      de: { h: 'Als ob: 像…似的, 仿佛', p: [
+        '<b>像 A 似的</b> (shìde) heißt „wie A, als ob A“: <b>他像孩子似的笑了</b> (er lachte wie ein Kind). <b>仿佛</b> heißt „als ob, scheinbar“, ein schriftliches Wort: <b>他说起话来，仿佛是个专家</b> (wenn er redet, klingt er wie ein Experte).',
+        'Beide vergleichen, was man sieht, mit etwas, dem es ähnelt; 似的 schließt den Vergleich ab, 仿佛 eröffnet ihn.',
+        '---',
+        '::Muster;;Stil;;Beispiel',
+        '::像 A 似的;;gesprochen;;<b>她高兴得像个孩子似的</b> (sie freute sich wie ein Kind)',
+        '::像 A 一样;;gesprochen, neutral;;<b>他跑得像风一样快</b> (er läuft so schnell wie der Wind)',
+        '::好像 A（似的）;;gesprochen, „scheint“;;<b>他好像什么都知道似的</b> (er tut so, als wüsste er alles)',
+        '::仿佛 A;;schriftlich;;<b>时间仿佛停了下来</b> (die Zeit schien stillzustehen)',
+        '<b>似的 wird shìde gelesen.</b> In 像 … 似的 und 好像 … 似的 heißt 似 <b>shì</b>; in 似乎 heißt es sì.',
+        '<b>Wo der Ausdruck steht.</b> 像 … 似的 kann vor einem Verb stehen (像孩子似的笑了), nach 得 (高兴得像孩子似的) oder vor einem Adjektiv: <b>像雪似的白</b> (weiß wie Schnee). Gesprochen kann 像 wegfallen: <b>他飞似的跑了出去</b> (er rannte hinaus, als würde er fliegen).',
+        '<b>仿佛 malt eine Szene.</b> Es ist in Geschichten und Beschreibungen häufig: <b>听到这首歌，我仿佛回到了小时候</b> (als ich dieses Lied hörte, war es, als wäre ich wieder ein Kind).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '似的 als sì de lesen: Es heißt <b>shìde</b>.',
+        '像 … 似的 für eine Tatsache: Wenn es wirklich so ist, nimm 是. <b>他是医生</b> sagt, dass er Arzt ist; <b>他像医生似的</b> sagt, dass er nur so aussieht.',
+        '仿佛 im lockeren Gespräch: Unter Freunden klingt <b>好像</b> natürlicher.'
       ] }
     },
     {
@@ -1685,6 +2070,24 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '칭찬에 过于: "너무 좋다!"는 <b>太好了</b>. 过于는 늘 비판이에요.',
         '整整에 막연한 양: 整整很长时间이 아니라 <b>整整两个小时</b>.',
         '难以에 한 음절 동사: 难以说가 아니라 <b>很难说</b>.'
+      ] },
+      de: { h: 'Wie sehr: 难以, 过于, 相当, 整整', p: [
+        '<b>难以</b> + Verb heißt „schwer zu …“: <b>这件事让人难以相信</b> (das ist kaum zu glauben). <b>过于</b> + Adjektiv heißt „zu, übermäßig“: <b>你过于紧张了</b> (du bist zu nervös).',
+        '<b>相当</b> + Adjektiv heißt „ziemlich, beträchtlich“: <b>这个问题相当复杂</b>. <b>整整</b> + Menge heißt „ganze …, volle …“: <b>我等了你整整两个小时</b> (ich habe ganze zwei Stunden auf dich gewartet).',
+        '---',
+        '::Wort;;Fügt hinzu;;Beispiel',
+        '::难以 + Verb;;schwer zu (gesprochen: 很难);;<b>难以想象</b> (kaum vorstellbar), <b>难以接受</b> (schwer zu akzeptieren)',
+        '::过于 + Adjektiv;;zu, eine Kritik (gesprochen: 太 … 了);;<b>要求过于严格</b> (die Anforderungen sind zu streng)',
+        '::相当 + Adjektiv;;ziemlich, recht hoch (gesprochen: 挺, 很);;<b>他的汉语相当不错</b> (sein Chinesisch ist ziemlich gut)',
+        '::整整 + Zahl;;volle …, nicht weniger;;<b>整整一天没吃东西</b> (einen ganzen Tag nichts gegessen)',
+        '<b>难以 nimmt ein zweisilbiges Verb.</b> 难以相信, 难以理解, 难以接受, 难以忘记 (schwer zu vergessen). Nach 难以 klingt ein einsilbiges Verb seltsam: Sag 很难说, nicht 难以说.',
+        '<b>过于 ist schriftlich und kritisch.</b> Es sagt, dass etwas das richtige Maß überschritten hat. Es nimmt zweisilbige Adjektive: 过于紧张, 过于简单. Gesprochen: 太紧张了.',
+        '<b>相当 ist auch ein Verb.</b> Als Adverb heißt es „ziemlich“, als Verb „gleichkommen, entsprechen“: <b>两个队的水平相当</b> (die beiden Mannschaften sind gleich stark). <b>相当于</b> heißt „entspricht“: 一公斤相当于两斤 (ein Kilo sind zwei Jin).',
+        '<b>整整 betont die Größe.</b> Es verdoppelt 整 (ganz) und steht vor Zahl + Zählwort: 整整三年, 整整一百块. Es schwingt mit: „und das ist viel“.',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '过于 als Lob, wie das umgangssprachliche „zu gut!“: Das ist <b>太好了</b>; 过于 kritisiert immer.',
+        '整整 mit einer ungenauen Menge: Sag <b>整整两个小时</b>, nicht 整整很长时间.',
+        '难以 mit einem einsilbigen Verb: Sag <b>很难说</b>, nicht 难以说.'
       ] }
     },
     {
@@ -1764,6 +2167,25 @@ window.ZH_GRAMMAR_LESSONS.hsk5 = [
         '"독자적인"의 뜻으로 独自: "독자적인 방법"은 <b>自己的方法</b>나 特别的方法. 중국어 独自는 "혼자서"예요.',
         '그냥 "내가 직접"에 亲自: "제가 직접 만들었어요"는 <b>我自己做的</b>. 亲自는 무게를 더해요.',
         '各自를 주어 앞에: 주어 뒤예요: <b>大家各自回家</b>.'
+      ] },
+      de: { h: 'Einander, jeder für sich, persönlich, allein: 彼此, 各自, 亲自, 独自', p: [
+        '<b>彼此</b> (einander) bezieht sich auf beide Seiten zugleich: <b>我们彼此很了解</b> (wir kennen einander gut). <b>各自</b> (jeder für sich) sagt, dass jedes Mitglied es getrennt tut: <b>大家各自回家了</b>.',
+        '<b>亲自</b> (persönlich) sagt, dass jemand es selbst getan hat, statt es andere tun zu lassen: <b>经理亲自来接我们</b>. <b>独自</b> (allein) sagt, dass jemand es ohne andere getan hat: <b>她独自去旅行了</b>.',
+        '---',
+        '::Wort;;Schwerpunkt;;Beispiel',
+        '::彼此;;zwei Seiten, gegenseitig;;<b>彼此帮助</b> (einander helfen), <b>彼此的关系</b> (ihre Beziehung zueinander)',
+        '::互相;;gegenseitig (vor einem Verb);;<b>我们互相帮助</b> (wir helfen einander)',
+        '::各自;;jeder für sich;;<b>两个人各自付钱</b> (die beiden haben getrennt bezahlt)',
+        '::亲自;;persönlich, nicht über andere;;<b>这件事我要亲自问他</b> (ich will ihn selbst danach fragen)',
+        '::独自;;allein, ohne Begleitung;;<b>他独自在国外生活了三年</b> (er hat drei Jahre allein im Ausland gelebt)',
+        '<b>彼此 oder 互相?</b> 互相 ist normalerweise ein Adverb vor dem Verb. 彼此 kann auch ein Pronomen sein: 彼此的关系, 不分彼此 (alles teilen, keinen Unterschied machen).',
+        '<b>彼此彼此.</b> Doppelt gesagt antwortet es auf ein Kompliment oder eine Bemerkung: „gleichfalls, du auch“. Es ist bescheiden und ein wenig verspielt.',
+        '<b>亲自 verleiht Gewicht.</b> Es deutet an, dass die Person auch jemand anderen hätte schicken können: 校长亲自来了 (der Schulleiter kam persönlich). Man würde nicht 孩子亲自吃饭 sagen.',
+        '<b>独自, 一个人, 自己.</b> 独自 ist schriftlich; gesprochen sagt man <b>一个人</b>: 她一个人去旅行了. 自己 heißt „selbst, ohne Hilfe“: <b>这是我自己做的</b> (das habe ich selbst gemacht).',
+        '<b>Häufige Fehler deutschsprachiger Lernender</b>',
+        '亲自 für ein einfaches „selbst“: „Das habe ich selbst gemacht“ ist <b>我自己做的</b>; 亲自 verleiht Gewicht.',
+        '独自 für „allein“ im Sinn von „nur“: „Nur er weiß es“ (er allein weiß es) ist <b>只有他知道</b>.',
+        '各自 vor dem Subjekt: 各自 steht danach: <b>大家各自回家</b>.'
       ] }
     }
   ]
