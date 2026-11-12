@@ -17,7 +17,7 @@ dictation, goals, spaced review):
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2; C1 (C2 sentences from before) | C2 words |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
-| Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3 | N2 |
+| Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3; JLPT N2 | N1 |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
 live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 4 and 6 examples,
@@ -28,7 +28,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | Path | What | Notes |
 |---|---|---|
 | `/` | Home | Review card, arcade card, course cards, backup (code, link and file) |
-| `japanese/` | Course page | Kana, JLPT N5, N4 and N3 live (`japanese/n5/`, `japanese/n4/`, `japanese/n3/`); N2-N1 "coming soon" |
+| `japanese/` | Course page | Kana, JLPT N5, N4, N3 and N2 live (`japanese/n5/`, `japanese/n4/`, `japanese/n3/`, `japanese/n2/`); N1 "coming soon" |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
 | `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (48, the full official count), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
@@ -996,6 +996,34 @@ continue the next unfinished step." Update the tables above when a step goes liv
   terms as in A2 (present simple, present continuous, past simple). Card keys, order and every other column
   unchanged (node comparison against the base). Proofread once (20 fixes). `missing_de.py`: English 874 and C2 300
   before, 0 after; it no longer counts a goal's example (`ex`, in the languages taught) as missing German.
+- 2026-11-12 (UTC): Japanese N2 live (`japanese/n2/`, `sentences/src/ja-n2*.txt`, `@cols ja en de zh-Hans ko`): words 8 x 50
+  (business and economics; politics, law and society; science, technology and the environment; health, medicine and
+  welfare; education and culture; media and communication; abstract nouns and Sino-Japanese words; N2 verbs, adjectives,
+  adverbs, sound words and set phrases; no N5-N3 word repeated), grammar 2 x 40 (にかかわらず/にもかかわらず, にしては/わりに,
+  ものの, にしろ/にせよ, ばかりか/ばかりでなく, 上で/上は, 以上(は), からには, おかげで/せいで, につれて/に伴って, にわたって,
+  をめぐって, に基づいて, に沿って, をきっかけに; ことだ/ことはない, ものだ/ものではない, わけにはいかない, ざるを得ない,
+  かねない/かねる, っこない, ようがない, がたい, ずにはいられない, てならない, 次第, とたん, かと思うと, ばかりに, だけあって,
+  business keigo お～いたす, でございます, ていただけますか), talk 2 x 30 (meetings and negotiation, client calls, emails read
+  aloud, complaints, job interviews; presentations, office counters (immigration, job centre, day care, tax, bank, city
+  office, counselling), the news and social issues, polite disagreement), reading (6 texts of 385-421 characters: a company
+  notice, a news article, an explanatory text, three essays or columns; 24 questions with main-idea, intent and
+  inference questions), lessons for every part (grammar 9 + 8 sections, talk 5 + 5, words 2 each; tables of at most 3
+  columns, common mistakes per reader's language), notes for all 140 grammar and talk rows, a goal for every part. The
+  step's description names business, society, science, media and keigo at work. Proofread once (11 fixes); 6 zh-Hans
+  rewordings for the zh-Hant step, checked with the real shared/hant.js over every zh-Hans text: a Japanese phrase that
+  only phrase-level conversion would change (注文 -> 註文) is not protected by JA_WORDS, which lists only words whose
+  characters convert, so such words stay out of the Chinese notes or sit in a lesson `<b>`; company names and counted
+  nouns in notes are written as one reading in the source (緑商会{みどりしょうかい}, 写真一枚{しゃしんいちまい}) so the whole run is a
+  JA word. check_content.py: 0 findings. sentences/tools/golive.py now replaces any `soon: [...]` list of the step
+  (Japanese steps list 'kanji'). To fix in N5, N4 and N3 (not touched here): their Chinese lessons put the heading
+  `<b>中文母语者的常见错误。</b>` in bold, which takes lang="ja" in the Japanese course and stays Simplified on 中文（繁體）
+  pages; N2 writes it without `<b>`. Also seen, not N2-specific (N3 the same): the review app shows reading questions
+  of the Japanese course with raw tile spaces and 漢字{かな} (review/index.html does not run the `ja` helpers on them).
+  Tested in Chromium (390 x 844, en, zh-Hans, zh-Hant, ko): course and level pages, every part (lesson with folds open,
+  card deck, practice; in English 40 answers per word part with typing accepted every time, and the grammar, talk and
+  reading parts), review with 18 seeded N2 items, the level test through N2; Japanese text the same on zh-Hans and
+  zh-Hant pages; no console errors, nothing wider than the screen. Next for Japanese: N1.
+
 - 2026-11-12 (UTC), English B2 live (`english/b2/`, `sentences/src/en-b2*.txt`): words 6 x 50 (business, work and money;
   science, technology and the environment; politics, law and society; media, arts and culture; psychology, health and
   relationships; B2 abstract verbs, collocations, phrasal verbs and connectors; no word of the A1-B1 word parts repeats),
@@ -1160,7 +1188,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C2 (complete), English to C1, Japanese to N3, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
+Live so far: Spanish to C2 (complete), English to C1, Japanese to N2, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1278,7 +1306,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean: the TOPIK levels are complete (TOPIK 6 live 2026-11-12); next, if wanted, the Korean idioms and everyday steps.
 - Chinese: example sentences for HSK 1-6 are done; later HSK 7-9.
-- Paused for the other courses: French A1 proofread (English A2, B1 and B2 are live; next English C1; Japanese N3 is live, next N2; French A2 being written).
+- Paused for the other courses: French A1 proofread (English A2, B1 and B2 are live; next English C1; Japanese N2 is live, next N1; French A2 being written).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
