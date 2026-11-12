@@ -246,8 +246,8 @@
     .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.2">
-  <script src="../shared/study.js?v=2026-11-12.3" defer></script>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.11">
+  <script src="../shared/study.js?v=2026-11-12.11" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -383,12 +383,12 @@
     const py = s => (prefs.pinyin && s ? `<span class="q-py">${esc(s)}</span>` : '');
     const speakBtn = (text, big) => `<button type="button" class="speak${big ? ' big' : ''}" data-say="${esc(text)}" aria-label="${esc(T.play)}">${ICON_SPEAK}${big ? '' : esc(T.play)}</button>`;
     // Cache versions of the Spanish and Korean sentence data (bump with the data)
-    const SENT_V = { 'es-a1': '2026-11-10.1', 'es-b1': '2026-11-11.1', 'ko-topik1': '2026-11-10.1', 'ko-topik3': '2026-11-11.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1' };
+    const SENT_V = { 'es-a1': '2026-11-10.1', 'es-b1': '2026-11-11.1', 'ko-topik1': '2026-11-10.1', 'ko-topik3': '2026-11-11.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ja-n5': '2026-11-10.3' };
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
         re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|typing|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
-        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-12.1`, global: 'ZH_LEVEL',
+        course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-12.12`, global: 'ZH_LEVEL',
         items(D, m) {
           // Typing parts hold the words of the word part with the same number (asked here like words)
           const kind = m[2] === 'typing' ? 'words' : m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
@@ -598,7 +598,7 @@
         <div class="quiz">
           <div class="q-card">${q.label ? `<span class="q-label">${esc(q.label)}</span>` : ''}${q.prompt(q.answered)}</div>
           <div class="options${q.lines ? ' lines' : ''}">${opts}</div>
-          <div class="answer-sheet${q.answered ? ' up' : ''}">
+          <div class="answer-sheet${q.answered ? ' up' : ''}" data-report-set="${esc(q.id.slice(0, q.id.indexOf('|')))}" data-report-key="${esc(q.id.slice(q.id.indexOf('|') + 1))}">
           ${fb}${q.answered ? moveHtml(q.move) : ''}${q.answered ? `<div class="after">${q.after}</div>` : ''}
           ${q.answered ? `<button type="button" class="next-btn" id="next">${esc(T.next)}</button>` : ''}
           </div>
