@@ -938,6 +938,17 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), German for the Japanese course: the kana step (`sentences/src/ja-kana*.txt`) and JLPT N5
+  (`sentences/src/ja-n5*.txt`) have a `de` column (`@cols ja en fr de zh-Hans ko`; French kept), German part names,
+  goals, notes, lesson sections (common mistakes written for German speakers: Hepburn z is a voiced s, not German z;
+  j is „dsch“, y is German j; German loanwords such as アルバイト; verb-final order, no articles, 半 = „halb“ after
+  the hour) and reading texts, translated from the English and checked against the Japanese (du in lessons, Sie for
+  polite Japanese, Duden spelling, nouns with article in the word parts). The kana step's readings stay Hepburn in
+  every column, as in en, fr, zh-Hans and ko (Hiragana Studio keeps its own German spelling). Japanese text, every
+  other column, row order and card keys unchanged. Proofread once (18 fixes). `missing_de.py`: Japanese 1,075 → 0, so
+  the whole Japanese course has German; German stays switched off. Hiragana Studio's German was already complete
+  (UI, 55 mnemonics and examples, readings, 30 look-alike tips).
+
 - 2026-11-12 (UTC), English C1 live (`english/c1/`, `sentences/src/en-c1*.txt`): words 6 x 50 (academic and professional
   language; economy, finance and law; science, health and the environment; politics, history and society; arts,
   culture and media; C1 abstract verbs, nuanced adjectives, collocations and idioms; no word of the A1-B2 word parts
@@ -1214,9 +1225,10 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 0 and Korean 0 (both courses got German for their older levels on
-     2026-11-12; French columns kept), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874
-     (A1 762, sounds 112), English and French C2 300; levels from English A2, Spanish B2 and TOPIK 4 on were written with German. Chinese counts
+     spoken 157, character notes 65), Spanish 0, Korean 0 and Japanese 0 (all three courses got German for their older
+     levels on 2026-11-12; French columns kept; Japanese was 1,075: N5 865, kana 210), French 878 (A1 764, sounds 114),
+     English 874 (A1 762, sounds 112), English and French C2 300; levels from English A2, Spanish B2, TOPIK 4 and
+     Japanese N4 on were written with German. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
