@@ -711,6 +711,12 @@ wants to learn words quickly is never slowed down. Word cards may show the marks
 information, but no question asks about them outside the pronunciation parts. Pronunciation parts count toward a
 level like any part but are not required to finish its words, and the spaced review keeps them as their own kind of
 item, so they can be skipped without breaking progress.
+How the separation shows: on the level page pronunciation parts sit in their own section after words, grammar,
+conversation and reading, never inside the "next part" path; the level's progress counts only the main parts (the
+pronunciation section has its own count); "Next part" and the finish screen never send a learner into pronunciation;
+the level test and the arcade do not ask about it; one setting ("Show pronunciation marks") hides tone, stress and
+pitch marks on cards for those who only want the words; the review asks pronunciation items only when the learner has
+started a pronunciation part.
 
 Data (check each licence before use and list it in LICENSE and credits/): Japanese accents from UniDic (its `aType`
 field; UniDic is offered under BSD 3-clause, GPL or LGPL), checked against the NHK accent dictionary as the reference
