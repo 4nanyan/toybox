@@ -27,6 +27,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '비즈니스 자리에서는 예의 바르지만 돈 이야기는 분명하게 해요. 사는 쪽이 <b>你们的价格比别家高了不少</b>(다른 데보다 가격이 꽤 높네요)라고 하면, 파는 쪽은 값을 깎기 전에 먼저 가치를 설명하는 게 보통이에요: <b>我们的质量更可靠，而且提供三年的免费维修</b>. 别家는 "다른 회사, 다른 가게", 비교 뒤의 不少는 "꽤"예요.',
         '할인은 정가에서 따져요. <b>打九折</b>는 정가의 90%를 낸다는 뜻, 즉 10% 할인이고, 打八折는 20% 할인이에요. 물을 때는 <b>能打几折？</b>. <b>订</b>은 주문하다, <b>台</b>는 기계를 세는 양사, <b>交货</b>는 납품하다, <b>签合同</b>은 계약하다. 조건 끝의 的话(<b>订一千台的话</b>)는 자연스러운 구어 "~라면"이에요.',
         '그 자리에서 결정하지 않는 협상 상대도 많아요. <b>我们还需要再研究一下</b>나 <b>我要跟老板商量一下</b>는 정중하게 시간을 버는 말이고, 완곡한 거절일 수도 있으니 그다음을 잘 들어 보세요. <b>有问题随时联系我</b>로 관계를 이어 가요. 마무리에는 오랜 관계에 대한 기대를 자주 말해요: <b>希望这是我们长期合作的开始</b>, 그리고 건배사 같은 <b>祝我们合作愉快！</b>'
+      ] },
+      de: { h: 'Geschäfte verhandeln', p: [
+        'Bei Geschäftsgesprächen ist man höflich, beim Geld aber direkt. Sagt ein Käufer <b>你们的价格比别家高了不少</b> (Ihre Preise liegen deutlich über denen anderer Anbieter), verteidigt der Verkäufer meist erst den Wert, bevor er über den Preis spricht: <b>我们的质量更可靠，而且提供三年的免费维修</b>. 别家 heißt „andere Firmen, andere Läden“; 不少 nach einem Vergleich heißt „ziemlich viel“.',
+        'Rabatte werden vom vollen Preis aus gezählt: <b>打九折</b> heißt, man zahlt 90 Prozent, also zehn Prozent Rabatt, und 打八折 sind zwanzig Prozent Rabatt. Gefragt wird mit <b>能打几折？</b>. <b>订</b> heißt bestellen, <b>台</b> zählt Geräte, <b>交货</b> heißt Ware liefern und <b>签合同</b> einen Vertrag unterschreiben. 的话 am Ende einer Bedingung (<b>订一千台的话</b>) ist ein natürliches gesprochenes „wenn“.',
+        'Viele Verhandelnde entscheiden nicht am Tisch. <b>我们还需要再研究一下</b> und <b>我要跟老板商量一下</b> verschaffen höflich Zeit und können auch ein sanftes Nein sein, also achte darauf, was folgt. <b>有问题随时联系我</b> hält die Tür offen. Abschlüsse enden oft mit dem Wunsch nach einer langen Beziehung: <b>希望这是我们长期合作的开始</b> und <b>祝我们合作愉快！</b>, das wie ein Trinkspruch wirkt.'
       ] }
     },
     {
@@ -50,6 +55,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '<b>您好，有什么可以帮您的？</b>는 창구나 콜센터의 정해진 첫인사예요. 문제는 간단히 말해요: <b>一直有奇怪的声音</b>(계속 이상한 소리가 나요). <b>订单号码</b>(주문 번호)를 물으면 <b>请稍等</b>(잠시만요)으로 시간을 얻어요.',
         '<b>对于给您带来的不便，我们深表歉意</b>는 "불편을 드려 대단히 죄송합니다"에 해당하는 정해진 사과예요. <b>这个问题我们已经记录下来了</b>는 접수됐다는 뜻이니 <b>那大概什么时候能给我答复？</b>라고 묻는 게 자연스러워요. <b>理解，只要能尽快解决就好</b>처럼 차분하지만 분명하게 말하는 편이 화내는 것보다 일이 잘 풀리는 경우가 많아요.',
         '만족하느냐는 질문에 <b>总的来说还不错，就是等的时间有点儿长</b>은 부드럽게 불만을 말하는 방법이에요. 就是로 하나뿐인 문제를 꺼내요. 환불은 <b>全额退款</b>(전액 환불), 직원은 흔히 <b>按照规定</b>(규정에 따라)라고 답해요. 중국 본토에서는 온라인으로 산 많은 상품을 7일 안에 이유 없이 반품할 수 있지만 예외도 있으니 가게의 조건을 확인하세요.'
+      ] },
+      de: { h: 'Kundenservice', p: [
+        '<b>您好，有什么可以帮您的？</b> ist die übliche Begrüßung am Serviceschalter oder in der Hotline. Beschreib das Problem einfach: <b>一直有奇怪的声音</b> (macht ständig ein seltsames Geräusch). Man fragt dich nach der <b>订单号码</b> (Bestellnummer); <b>请稍等</b> (einen Moment bitte) ist die höfliche Art, um Zeit zu bitten.',
+        '<b>对于给您带来的不便，我们深表歉意</b> ist eine feste, förmliche Entschuldigung, ähnlich wie „wir bitten, die Unannehmlichkeiten zu entschuldigen“. <b>这个问题我们已经记录下来了</b> heißt, dass es aufgenommen wurde, also kannst du ruhig fragen: <b>那大概什么时候能给我答复？</b>. Eine ruhige, bestimmte Antwort wie <b>理解，只要能尽快解决就好</b> bringt oft mehr als Ärger.',
+        'Fragt man dich, ob du zufrieden bist, ist <b>总的来说还不错，就是等的时间有点儿长</b> eine sanfte Beschwerde: 就是 bringt das eine Problem ins Spiel. Für Geld zurück ist <b>全额退款</b> die volle Erstattung, und das Personal antwortet oft mit <b>按照规定</b> (nach unseren Regeln). In Festlandchina können viele online gekaufte Waren innerhalb von sieben Tagen ohne Angabe von Gründen zurückgegeben werden, es gibt aber Ausnahmen, also prüf die Bedingungen des Shops.'
       ] }
     },
     {
@@ -73,6 +83,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '마감일은 <b>截止日期</b>. <b>时间非常紧张</b>의 紧张은 긴장뿐 아니라 일정이 빠듯하다는 뜻으로도 써요. 늦어질 것 같으면 <b>恐怕</b>(아마, 유감이지만)로 나쁜 소식을 누그러뜨려요: <b>我们恐怕没办法按时完成了</b>. 해결책은 <b>调整计划</b>(계획 조정)와 <b>最重要的部分</b>부터 끝내는 것이에요.',
         '<b>由</b>는 담당자를 가리켜요: <b>这部分工作由谁负责？</b> — <b>由小王负责</b>. 나이 어린 동료를 小 + 성으로 부르는 건 친근하고 직장에서 흔해요. 나이 많은 동료는 老 + 성, 상사는 보통 성 + 직함(王经理)으로 불러요. 고객이 요구를 더하면 <b>先问清楚具体内容</b>(먼저 구체적인 내용을 확인)하고, <b>进度</b>(진행 상황)에 영향이 있는지 봐요.',
         '공은 흔히 함께 나누고 위로 돌려요. <b>这次项目能成功，多亏了大家的努力</b>에 <b>主要是因为经理安排得好</b>라고 답해서 상사를 세워 줘요. 이런 겸손을 중시하는 팀이 많지만, 젊은 팀이나 국제적인 팀은 더 직설적이기도 해요. <b>基本上准备好了，就差最后几页的数据</b>의 就差는 "…만 남았다"예요.'
+      ] },
+      de: { h: 'Projekte und Fristen', p: [
+        'Eine Frist ist ein <b>截止日期</b>. In <b>时间非常紧张</b> steht 紧张 für einen knappen Zeitplan, nicht nur für Nervosität. Wenn etwas aus dem Ruder läuft, mildert <b>恐怕</b> (ich fürchte) die schlechte Nachricht: <b>我们恐怕没办法按时完成了</b>. Die Lösung ist <b>调整计划</b> (den Plan anpassen) und zuerst die <b>最重要的部分</b> zu erledigen.',
+        '<b>由</b> nennt, wer zuständig ist: <b>这部分工作由谁负责？</b> — <b>由小王负责</b>. Jüngere Kollegen mit 小 + Nachname anzusprechen ist bei der Arbeit freundlich und üblich; ältere Kollegen heißen manchmal 老 + Nachname, und Vorgesetzte spricht man meist mit Nachname + Titel an, etwa 王经理. Will ein Kunde mehr, <b>先问清楚具体内容</b> (erst die Einzelheiten klären) und dann den <b>进度</b> (Zeitplan, Fortschritt) prüfen.',
+        'Lob wird oft geteilt und nach oben weitergereicht: Auf <b>这次项目能成功，多亏了大家的努力</b> antwortet <b>主要是因为经理安排得好</b> und gibt das Lob an den Chef weiter. Viele Teams schätzen diese Bescheidenheit, junge und internationale Teams sind aber oft direkter. <b>基本上准备好了，就差最后几页的数据</b>: 就差 heißt „es fehlt nur noch …“.'
       ] }
     },
     {
@@ -96,6 +111,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '<b>保险</b>은 보험, <b>医疗保险</b>은 의료 보험, <b>保障范围</b>는 보장 범위예요. <b>份</b>은 보험이나 서류를 세요. 수속에는 역시 办: <b>办签证</b>, <b>办手续</b>. 비자 서류에는 흔히 <b>在职证明</b>(재직 증명서)과 <b>银行流水</b>(은행 거래 내역, 직역하면 "은행의 흐름")가 들어가요. 조건은 나라마다 다르고 바뀌기도 하니 공식 목록을 확인하세요.',
         '사고 뒤의 <b>我的车被撞了</b>(차를 받혔어요)는 곤란한 일을 말하는 被 문장이에요. 보험사가 보상해 주는지(<b>赔</b>)에는 신중하게 <b>要看具体情况</b>(구체적인 상황에 따라 달라요)라고 답해요. <b>报警</b>은 경찰에 신고하는 것으로, 중국 본토에서는 110, 교통사고는 122예요.',
         '서류의 <b>签字</b>는 서명하다: <b>最下面别忘了签字</b>. <b>手续为什么这么复杂？</b>는 흔한 불만이고, <b>规定就是这样</b>(규정이 그래요)이 흔한 대답이에요. 요즘은 많은 수속을 <b>在网上</b>에서 할 수 있어요. <b>过期</b>는 기한이 지나다, <b>最好早点儿去办</b>은 最好(~하는 게 좋다)로 하는 조언이에요.'
+      ] },
+      de: { h: 'Versicherungen und Formalitäten', p: [
+        '<b>保险</b> ist eine Versicherung; <b>医疗保险</b> ist eine Krankenversicherung und <b>保障范围</b> das, was eine Police abdeckt. <b>份</b> zählt Policen und Dokumente. Behördengänge laufen wieder mit 办: <b>办签证</b>, <b>办手续</b>. Zu einem Visumantrag gehören oft ein <b>在职证明</b> (Bescheinigung des Arbeitgebers) und <b>银行流水</b> (Kontoauszüge, wörtlich „Bankfluss“); die Anforderungen unterscheiden sich je nach Land und ändern sich, also prüf die offizielle Liste.',
+        'Nach einem Unfall ist <b>我的车被撞了</b> (jemand ist mir ins Auto gefahren) ein 被-Satz für etwas Unerwünschtes. Ob die Versicherung zahlt (<b>赔</b>), beantwortet man vorsichtig mit <b>要看具体情况</b> (das kommt auf die Einzelheiten an). <b>报警</b> heißt die Polizei rufen: in Festlandchina 110, bei Verkehrsunfällen 122.',
+        'Auf Formularen heißt unterschreiben <b>签字</b>: <b>最下面别忘了签字</b>. <b>手续为什么这么复杂？</b> ist eine häufige Klage und <b>规定就是这样</b> (so sind die Vorschriften) die häufige Antwort; heute lässt sich vieles <b>在网上</b> erledigen. <b>过期</b> heißt ablaufen, und <b>最好早点儿去办</b> gibt mit 最好 (am besten) einen Rat.'
       ] }
     },
     {
@@ -119,6 +139,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '<b>快五年了</b>는 "곧 5년이에요". <b>换个环境</b>(환경을 바꾸다)은 이직을 생각한다는 걸 부드럽게 말하는 표현이에요. <b>升职</b>은 승진. <b>恭喜你！</b>에는 감사와 약간의 겸손으로 답해요: <b>谢谢！不过压力也比以前大多了</b>.',
         '<b>创业</b>는 창업, <b>真正感兴趣的事情</b>은 정말 관심 있는 일이에요. <b>加班</b>(야근, 초과 근무)은 자주 나오는 화제예요. 업종에 따라 긴 근무 시간이 흔하고, <b>工资</b>와 여가 시간을 저울질하는 사람이 많아요: <b>哪个对你更重要</b>.',
         '유학이라면 <b>读研究生</b>(대학원에 가다), <b>开阔眼界</b>(시야를 넓히다), <b>提前申请</b>(미리 지원하다). <b>面试</b>(면접)에서는 <b>正式一点儿</b> 입고 <b>诚实、具体</b>하게 대답하라고 조언해요. 형용사 뒤의 一点儿은 조언을 부드럽게 해요: "좀 더 격식 있게".'
+      ] },
+      de: { h: 'Beruflicher Werdegang', p: [
+        '<b>快五年了</b> heißt „jetzt bald fünf Jahre“. <b>换个环境</b> (eine andere Umgebung) ist eine sanfte Art zu sagen, dass man über einen Jobwechsel nachdenkt. <b>升职</b> ist eine Beförderung; auf <b>恭喜你！</b> antwortet man mit Dank und etwas Bescheidenheit: <b>谢谢！不过压力也比以前大多了</b>.',
+        '<b>创业</b> heißt, sich selbstständig zu machen, und <b>真正感兴趣的事情</b> ist das, was einen wirklich interessiert. <b>加班</b> (Überstunden) ist ein häufiges Thema: In manchen Branchen sind lange Arbeitszeiten üblich, und viele wägen das <b>工资</b> gegen ihre Freizeit ab, wie in <b>哪个对你更重要</b>.',
+        'Zum Studium im Ausland: <b>读研究生</b> (einen Master machen), <b>开阔眼界</b> (den Horizont erweitern), <b>提前申请</b> (sich früh bewerben). Für ein <b>面试</b> (Vorstellungsgespräch) lautet der Rat, sich <b>正式一点儿</b> anzuziehen und <b>诚实、具体</b> zu antworten. 一点儿 nach einem Adjektiv macht einen Rat sanfter: „etwas förmlicher“.'
       ] }
     }
   ],
@@ -145,6 +170,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '숙제는 중국 부모들에게 큰 화제예요. <b>孩子不爱写作业，怎么办？</b>는 흔한 질문이고, <b>先陪他一起写，慢慢培养他的习惯</b>은 흔한 대답이에요. <b>陪</b>는 곁에 있어 주다, <b>培养</b>은 습관, 능력, 흥미를 길러 주다예요.',
         '스마트폰 같은 화면 시간에 규칙을 정하는 집이 많아요: <b>每天只能玩半个小时</b>. <b>学了几年了</b>는 지금까지 몇 년째인지 묻는 형태로, 두 번째 了가 "지금까지"를 나타내요. <b>我们从来不逼她</b>의 <b>逼</b>는 억지로 시키다예요. 학교 말고도 <b>辅导班</b>(학원, 보충 수업)에 다니는 아이가 많아요. 중국 본토는 최근 몇 년 사이 교과목 유료 학원을 제한했지만, 아이들의 <b>压力</b>를 둘러싼 논쟁은 계속되고 있어요.',
         '훈육에서 <b>批评</b>은 "꾸짖다, 지적하다". 요즘은 <b>先听他解释原因</b>(먼저 아이의 이유를 듣다)을 중시하는 부모도 많아요. 주말의 <b>又好玩又能学东西</b>(재미있고 공부도 되는)은 又 … 又 … 형태예요. 박물관은 무료이거나 싼 곳이 많지만, 인기 있는 곳은 예약이 필요할 수도 있어요.'
+      ] },
+      de: { h: 'Kindererziehung', p: [
+        'Hausaufgaben sind für Eltern in China ein großes Thema. <b>孩子不爱写作业，怎么办？</b> ist eine typische Frage und <b>先陪他一起写，慢慢培养他的习惯</b> eine typische Antwort: <b>陪</b> heißt, jemandem Gesellschaft zu leisten, <b>培养</b>, eine Gewohnheit, eine Fähigkeit oder ein Interesse aufzubauen.',
+        'Regeln für Bildschirme sind üblich: <b>每天只能玩半个小时</b>. <b>学了几年了</b> fragt, wie lange etwas bis jetzt schon dauert; das zweite 了 heißt „bis jetzt“. In <b>我们从来不逼她</b> heißt <b>逼</b> zwingen oder stark drängen. Neben der Schule gehen viele Kinder in <b>辅导班</b> (Nachhilfe- und Zusatzkurse); in den letzten Jahren hat Festlandchina bezahlte Nachhilfe in Schulfächern eingeschränkt, und die Debatte über den <b>压力</b> der Kinder geht weiter.',
+        'Bei der Erziehung heißt <b>批评</b> kritisieren oder schimpfen, und viele Eltern betonen heute <b>先听他解释原因</b> (sich zuerst die Gründe des Kindes anzuhören). Fürs Wochenende verwendet <b>又好玩又能学东西</b> (macht Spaß, und man lernt etwas) das Muster 又 … 又 …; Museen sind oft kostenlos oder günstig, beliebte muss man aber manchmal vorher buchen.'
       ] }
     },
     {
@@ -168,6 +198,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '<b>你看今天的新闻了吗？</b>는 가볍게 말을 꺼내는 방법이에요. <b>听说</b>는 보증하지 않고 소식을 전해요: <b>听说明年油价还要上涨</b>. <b>上涨</b>(오르다)은 물가에 쓰는 뉴스 말투이고, 구어에서는 涨만 써요. 믿을 만한지에 대해서는 <b>网上的消息不一定都是真的</b>, 그러니 <b>多找几个来源</b>(여러 출처를 찾아보다).',
         '<b>人工智能</b>(인공지능, AI)은 흔한 화제이고, <b>它会改变很多行业，也会带来新的工作</b>는 걱정과 기대의 균형을 맞춘 말이에요. 스포츠 예상은 조심스럽게: <b>很难说</b>(뭐라 말하기 어렵다), <b>两个队的实力差不多</b>(두 팀 실력이 비슷해요). 实力는 진짜 실력이에요.',
         '<b>是吗？</b>(그래요?)는 찬성도 반대도 하지 않고 관심을 보여요. <b>没去成</b>의 成은 계획이 이루어지지 않았다는 뜻으로, "가려고 했는데 못 갔다"예요. <b>获奖的电影</b>는 수상작, <b>电影节</b>는 영화제예요.'
+      ] },
+      de: { h: 'Nachrichten und Gesprächsthemen', p: [
+        '<b>你看今天的新闻了吗？</b> ist ein leichter Gesprächseinstieg. <b>听说</b> gibt Nachrichten weiter, ohne sich dafür zu verbürgen: <b>听说明年油价还要上涨</b>. <b>上涨</b> (steigen) ist das Nachrichtenwort für Preise; gesprochen sagt man einfach 涨. Zur Glaubwürdigkeit: <b>网上的消息不一定都是真的</b>, also <b>多找几个来源</b> (mehrere Quellen prüfen).',
+        '<b>人工智能</b> (künstliche Intelligenz) ist ein häufiges Gesprächsthema; <b>它会改变很多行业，也会带来新的工作</b> wiegt Sorge und Hoffnung gegeneinander ab. Sportprognosen bleiben vorsichtig: <b>很难说</b> (schwer zu sagen), <b>两个队的实力差不多</b> (die beiden Mannschaften sind ungefähr gleich stark). 实力 ist die echte Stärke oder Leistungsfähigkeit.',
+        '<b>是吗？</b> (wirklich?) zeigt Interesse, ohne zuzustimmen oder zu widersprechen. In <b>没去成</b> zeigt 成, dass ein Plan nicht geklappt hat: „wollte hin, konnte aber nicht“. <b>获奖的电影</b> sind preisgekrönte Filme; <b>电影节</b> ist ein Filmfestival.'
       ] }
     },
     {
@@ -191,6 +226,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '식탁에서 밥에 젓가락을 꽂아 세우면 장례식의 향을 떠올리는 사람이 많아서 <b>别把筷子插在米饭上</b>라고 해요. 한국에서도 비슷하게 여기죠. <b>那样不太礼貌</b>라는 부드러운 표현에 주목하세요. 관습은 집안과 지역마다 다르고, 대부분 손님에게는 너그러워요.',
         '<b>你吃饭了没有？</b>는 전통적인 인사로, 특히 나이 든 사람이나 이웃 사이에서 들려요. 한국어 "밥 먹었어?"처럼 <b>一种打招呼的方式</b>이지 초대가 아니니 <b>吃了，你呢？</b>라고 하면 충분해요. 선물은 전통적으로 준 사람 앞에서 열지 않지만(<b>不当面打开</b>) 젊은 사람들은 여는 경우도 많아요. 잘 모르겠으면 <b>我现在可以打开吗？</b>라고 물어보세요.',
         '생활 리듬에 놀랄 수도 있어요. <b>晚饭吃得特别早</b>는 한 사람의 경험이고, 중국의 많은 지역에서 저녁은 6시쯤이에요. <b>春节</b>(춘절)에는 온 가족이 <b>年夜饭</b>(섣달그믐 저녁)를 먹고, 아이들은 <b>红包</b>(돈을 넣은 빨간 봉투, 세뱃돈)를 받아요. <b>很多表达方式背后都有文化的影子</b>: 많은 표현 뒤에는 문화가 있어요.'
+      ] },
+      de: { h: 'Kulturelle Unterschiede', p: [
+        'Am Tisch erinnern senkrecht in einer Schale Reis steckende Stäbchen viele an Räucherstäbchen bei Beerdigungen, daher <b>别把筷子插在米饭上</b>. Beachte das milde Urteil <b>那样不太礼貌</b>: Bräuche unterscheiden sich je nach Familie und Region, und die meisten Gastgeber sehen einem Besucher vieles nach.',
+        '<b>你吃饭了没有？</b> ist ein traditioneller Gruß, den man vor allem von Älteren und Nachbarn hört; es ist <b>一种打招呼的方式</b>, keine Einladung, und ein einfaches <b>吃了，你呢？</b> genügt. Geschenke werden traditionell nicht vor dem Schenkenden geöffnet (<b>不当面打开</b>), viele jüngere Leute tun es aber doch; wenn du unsicher bist, frag <b>我现在可以打开吗？</b>.',
+        'Der Tagesrhythmus kann Neuankömmlinge überraschen: <b>晚饭吃得特别早</b> ist die Erfahrung einer Person, und in weiten Teilen Chinas isst man gegen sechs zu Abend. Zum <b>春节</b> (Frühlingsfest) isst die ganze Familie das <b>年夜饭</b> (Silvesteressen), und die Kinder bekommen <b>红包</b>, rote Umschläge mit Geld. <b>很多表达方式背后都有文化的影子</b>: Hinter vielen Ausdrücken steckt Kultur.'
       ] }
     },
     {
@@ -214,6 +254,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '저축을 습관으로 하는 사람이 많아요: <b>我一般把工资的三分之一存起来</b>. 분수는 분모부터 말해요: <b>三分之一</b>은 "3분의 1"로 한국어와 같은 순서예요. <b>股票</b>(주식)는 <b>跌</b>(떨어지다), 涨(오르다). 중국 주식 시세판은 오르면 빨간색, 내리면 초록색으로 표시해요. 상승이 빨간색인 건 한국과 같지만, 서양의 많은 시장과는 반대예요. <b>投资</b>는 투자, <b>不能只看眼前</b>은 "눈앞만 보면 안 된다"예요.',
         '<b>信用卡</b>(신용카드)는 <b>用起来方便</b>(쓰기 편하다), <b>很容易花多</b>(과소비하기 쉽다), <b>按时还清</b>(제때 다 갚다). 중국에서는 일상 결제 대부분을 휴대폰으로 해서 신용카드의 비중이 다른 나라보다 작은 편이에요.',
         '살까 빌릴까: <b>这要看你打算在这个城市住多久</b>(이 도시에 얼마나 살 계획인지에 달렸어요)는 신중하고 현실적인 대답이에요. 집을 갖는 걸 중요하게 여기는 가정이 많지만, 생각은 바뀌고 있어요. <b>先存一年钱再说吧</b>의 先 … 再说는 "먼저 …하고 그다음에 보자"예요. 친구에게 돈을 빌려줄 때 <b>如果他不还钱，你能不能接受</b>라는 조언은 솔직하지만 따뜻해요.'
+      ] },
+      de: { h: 'Mit Geld umgehen', p: [
+        'Sparen ist für viele eine Gewohnheit: <b>我一般把工资的三分之一存起来</b>. Bei Brüchen nennt man zuerst den Nenner: <b>三分之一</b> ist „von drei Teilen einer“, ein Drittel. <b>股票</b> (Aktien) <b>跌</b> (fallen) und 涨 (steigen). Auf chinesischen Börsenbildschirmen sind steigende Kurse rot und fallende grün, also genau umgekehrt wie an vielen westlichen Börsen. <b>投资</b> heißt anlegen, investieren; <b>不能只看眼前</b> heißt „nicht nur auf das schauen, was direkt vor einem liegt“.',
+        '<b>信用卡</b>: <b>用起来方便</b> (praktisch zu benutzen), <b>很容易花多</b> (man gibt leicht zu viel aus), <b>按时还清</b> (pünktlich komplett abzahlen). In China bezahlt man im Alltag meist mit dem Handy, deshalb spielen Kreditkarten eine kleinere Rolle als in manchen anderen Ländern.',
+        'Kaufen oder mieten: <b>这要看你打算在这个城市住多久</b> (das hängt davon ab, wie lange du in der Stadt bleiben willst) ist eine vorsichtige, praktische Antwort. Für viele Familien ist Wohneigentum wichtig, doch die Ansichten ändern sich. <b>先存一年钱再说吧</b>: 先 … 再说 heißt „erst mal …, dann sehen wir weiter“. Geld an einen Freund verleihen: Der Rat <b>如果他不还钱，你能不能接受</b> ist offen, aber freundlich.'
       ] }
     },
     {
@@ -237,6 +282,11 @@ window.ZH_TALK_LESSONS.hsk5 = [
         '<b>误会</b>는 오해, <b>说开</b>는 응어리가 풀릴 때까지 터놓고 이야기하다예요: <b>还没说开</b>. <b>根本不</b>(전혀 ~하지 않다)는 강한 말이에요: <b>他根本不尊重我的意见</b>. 조언은 마음을 가라앉히는 쪽이 많고, <b>心平气和地跟他谈谈</b>의 心平气和는 직역하면 "마음은 평온하고 숨은 고르게"예요.',
         '<b>后悔的话</b>는 하고 나서 후회하는 말이에요. <b>生气的时候先别说话，等冷静下来再说</b>는 어디서나 통하는 조언이죠. <b>双方都有责任</b>(양쪽 모두 책임이 있다)에서 <b>各让一步</b>(서로 한 발씩 양보하다)로 가는 것이 다툼을 푸는 전통적인 방법이고, 논쟁에서 이기는 것보다 관계를 지키는 걸 중시하는 사람이 많아요.',
         '이웃: <b>我受不了了</b>(더는 못 참겠어요). 먼저 <b>礼貌地</b>(정중하게) 말하고, 안 되면 <b>不行再找物业</b>. <b>物业</b>는 중국 도시의 아파트 단지 대부분을 관리하는 관리 회사예요. 사과한 뒤의 <b>给他一点儿时间吧，过几天就好了</b>는 부드럽고 현실적인 조언이에요.'
+      ] },
+      de: { h: 'Konflikte lösen', p: [
+        '<b>误会</b> ist ein Missverständnis, und <b>说开</b> heißt, so lange darüber zu reden, bis es ausgeräumt ist: <b>还没说开</b>. <b>根本不</b> (überhaupt nicht) ist stark: <b>他根本不尊重我的意见</b>. Ratschläge sollen meist beruhigen: <b>心平气和地跟他谈谈</b>, wobei 心平气和 wörtlich „ruhiges Herz und gleichmäßiger Atem“ heißt.',
+        '<b>后悔的话</b> sind Dinge, die man hinterher bereut, und der Rat <b>生气的时候先别说话，等冷静下来再说</b> gilt überall. <b>双方都有责任</b> (beide Seiten tragen Schuld) führt zu <b>各让一步</b> (jede Seite gibt einen Schritt nach), eine klassische Art, einen Streit beizulegen: Vielen ist die Beziehung wichtiger, als den Streit zu gewinnen.',
+        'Nachbarn: <b>我受不了了</b> (ich halte es nicht mehr aus). Die übliche Reihenfolge ist, sie zuerst <b>礼貌地</b> anzusprechen und erst <b>不行再找物业</b>: Das <b>物业</b> ist die Verwaltungsfirma, die in chinesischen Städten die meisten Wohnanlagen betreibt. Nach einer Entschuldigung ist <b>给他一点儿时间吧，过几天就好了</b> ein sanfter, realistischer Rat.'
       ] }
     }
   ]

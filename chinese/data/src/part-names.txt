@@ -27,11 +27,11 @@ zh-hsk4 words 20|Ways, aims and strengths|Méthodes, buts et points forts|方式
 zh-hsk4 words 22|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
 zh-hsk4 talk 1|Interviews, flats and complaints|Entretiens, logement et réclamations|面试、租房和投诉|面接・部屋探し・苦情|면접, 집 구하기, 불만
 zh-hsk4 talk 2|Dating, tech and advice|Amour, technologie et conseils|恋爱、科技和建议|恋愛・テクノロジー・アドバイス|연애, 기술, 조언
-zh-hsk5 words 30|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질
-zh-hsk5 words 33|Viewpoints, roles and facts|Points de vue, rôles et faits|观点、角色和事实|観点・役割・事実|관점, 역할, 사실
-zh-hsk5 words 36|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
-zh-hsk5 talk 1|Deals, deadlines and careers|Négociations, échéances et carrière|谈判、截止日期和职业|商談・締め切り・キャリア|협상, 마감, 커리어
-zh-hsk5 talk 2|Kids, news and settling disputes|Enfants, actualité et conflits|孩子、新闻和化解矛盾|子育て・ニュース・もめごと|육아, 뉴스, 갈등 풀기
+zh-hsk5 words 30|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질|Farbe, Form und Qualität
+zh-hsk5 words 33|Viewpoints, roles and facts|Points de vue, rôles et faits|观点、角色和事实|観点・役割・事実|관점, 역할, 사실|Standpunkte, Rollen und Tatsachen
+zh-hsk5 words 36|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
+zh-hsk5 talk 1|Deals, deadlines and careers|Négociations, échéances et carrière|谈判、截止日期和职业|商談・締め切り・キャリア|협상, 마감, 커리어|Verhandlungen, Fristen und Karriere
+zh-hsk5 talk 2|Kids, news and settling disputes|Enfants, actualité et conflits|孩子、新闻和化解矛盾|子育て・ニュース・もめごと|육아, 뉴스, 갈등 풀기|Kinder, Nachrichten und Streit schlichten
 zh-hsk6 words 29|Gaining, losing and turning points|Gagner, perdre et tournants|得失与转变|得るもの失うもの、転機|얻고 잃고 바뀌기
 zh-hsk6 words 32|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질
 zh-hsk6 words 40|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
