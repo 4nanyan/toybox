@@ -850,7 +850,7 @@
     const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'arcade-prefs';
     // Versions of the data files, kept in step with the study apps that load them
-    const V_SENT = '2026-11-12.7', V_ZH = '2026-11-12.58';
+    const V_SENT = '2026-11-12.8', V_ZH = '2026-11-12.58';
 
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -868,21 +868,30 @@
       'My review boxes': 'Meine Boxen', 'Pinyin tones': 'Pinyin-Töne' };
     const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko, de: DE_NAMES[en] || en });
     const ALL_COURSES = [
-      // English and French: word packs like the other languages (the sentence packs were too long for the lanes)
+      // English, Spanish and French: the word parts of each level (sentences/data/<set>.js), like the other languages
+      // (the sentence packs were too long for the lanes)
       { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
-        { id: 'en-a1-words', bpm: 95, kind: 'soon', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'en-a2-words', bpm: 105, kind: 'soon', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'en-b1-words', bpm: 115, kind: 'soon', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'en-b2-words', bpm: 125, kind: 'soon', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'en-c1-words', bpm: 135, kind: 'soon', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'en-c2-words', bpm: 145, kind: 'soon', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'en-a1-words', file: 'en-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'en-a2-words', file: 'en-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'en-b1-words', file: 'en-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'en-b2-words', file: 'en-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'en-c1-words', file: 'en-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'en-c2-words', file: 'en-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+      ] },
+      { id: 'spanish', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
+        { id: 'es-a1-words', file: 'es-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'es-a2-words', file: 'es-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'es-b1-words', file: 'es-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'es-b2-words', file: 'es-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'es-c1-words', file: 'es-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'es-c2-words', file: 'es-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'french', name: 'Français', lang: 'fr', study: '../french/', tracks: [
-        { id: 'fr-a1-words', bpm: 95, kind: 'soon', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'fr-a2-words', bpm: 105, kind: 'soon', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'fr-b1-words', bpm: 115, kind: 'soon', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'fr-b2-words', bpm: 125, kind: 'soon', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'fr-c1-words', bpm: 135, kind: 'soon', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'fr-a1-words', file: 'fr-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'fr-a2-words', file: 'fr-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'fr-b1-words', file: 'fr-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'fr-b2-words', file: 'fr-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'fr-c1-words', file: 'fr-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
         { id: 'fr-c2-words', bpm: 145, kind: 'soon', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'chinese', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
@@ -899,29 +908,29 @@
       ] },
       { id: 'japanese', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
         { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
-        { id: 'katakana', bpm: 105, kind: 'soon', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
-        { id: 'jlpt-n5', bpm: 110, kind: 'soon', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
-        { id: 'jlpt-n4', bpm: 120, kind: 'soon', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
-        { id: 'jlpt-n3', bpm: 130, kind: 'soon', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
-        { id: 'jlpt-n2', bpm: 140, kind: 'soon', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
-        { id: 'jlpt-n1', bpm: 150, kind: 'soon', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
+        { id: 'katakana', bpm: 105, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
+        { id: 'jlpt-n5', file: 'ja-n5', bpm: 110, kind: 'words', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
+        { id: 'jlpt-n4', file: 'ja-n4', bpm: 120, kind: 'words', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
+        { id: 'jlpt-n3', file: 'ja-n3', bpm: 130, kind: 'words', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
+        { id: 'jlpt-n2', file: 'ja-n2', bpm: 140, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
+        { id: 'jlpt-n1', file: 'ja-n1', bpm: 150, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
       ] },
       { id: 'korean', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
         { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') },
-        { id: 'topik1', bpm: 110, kind: 'soon', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
-        { id: 'topik2', bpm: 120, kind: 'soon', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
-        { id: 'topik3', bpm: 130, kind: 'soon', name: N('TOPIK 3', 'TOPIK 3', 'TOPIK 3级', 'TOPIK 3級', 'TOPIK 3급') },
-        { id: 'topik4', bpm: 140, kind: 'soon', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
-        { id: 'topik5', bpm: 150, kind: 'soon', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
-        { id: 'topik6', bpm: 160, kind: 'soon', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
+        { id: 'topik1', file: 'ko-topik1', bpm: 110, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
+        { id: 'topik2', file: 'ko-topik2', bpm: 120, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
+        { id: 'topik3', file: 'ko-topik3', bpm: 130, kind: 'words', name: N('TOPIK 3', 'TOPIK 3', 'TOPIK 3级', 'TOPIK 3級', 'TOPIK 3급') },
+        { id: 'topik4', file: 'ko-topik4', bpm: 140, kind: 'words', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
+        { id: 'topik5', file: 'ko-topik5', bpm: 150, kind: 'words', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
+        { id: 'topik6', file: 'ko-topik6', bpm: 160, kind: 'words', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
-    // Courses not shown here for now: paused (`paused` in shared/toybox.js) or without word packs yet; nothing deleted
-    const PAUSED = ['english', 'french'];
+    // Courses not shown here for now (paused in shared/toybox.js, or without word packs yet); nothing is deleted
+    const PAUSED = [];
     const COURSES = ALL_COURSES.filter(c => !PAUSED.includes(c.id));
     // My review boxes: one extra pack per language with only what the learner has mastered (shared/review.js).
     // Playing it never moves words between review boxes; the review in the study apps stays separate.
-    const MINE_BASE = { english: 'sent', french: 'sent', chinese: 'zh', japanese: 'script', korean: 'script' };
+    const MINE_BASE = { english: 'words', spanish: 'words', french: 'words', chinese: 'zh', japanese: 'script', korean: 'script' };
     COURSES.filter(c => c.tracks.some(t => t.kind !== 'soon')).forEach(c => c.tracks.unshift({ id: `mine-${c.id}`, bpm: 110, kind: 'mine', base: MINE_BASE[c.id], course: c.id,
       name: N('My review boxes', 'Mes boîtes de révision', '我的复习盒', '私の復習ボックス', '내 복습 상자') }));
     // Saved parts that can be played here. The arcade standard, the same in every language: cards are
@@ -930,9 +939,18 @@
     const MINE_PART = [
       [/^zh-(hsk[1-6]|chengyu|spoken)-(words|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/, 'chinese', 'zh'],
       [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
-      [/^(hangul)-studio-v1$/, 'korean', 'script']
+      [/^(hangul)-studio-v1$/, 'korean', 'script'],
+      // Word parts of the sentences app (en-a1-words-3-v1, ja-n5-words-1-v1, ko-topik2-words-4-v1) and its katakana
+      // parts (ja-kana-katakana-1-v1), for the sets that have a pack here
+      [/^((?:en|es|fr)-(?:a1|a2|b1|b2|c1|c2)|ja-n[1-5]|ko-topik[1-6])-(words)-(\d{1,2})-v1$/, null, 'words'],
+      [/^(ja-kana)-(katakana|katakanaPlus)-(\d{1,2})-v1$/, null, 'kana']
     ];
-    const minePart = pk => { for (const [re, course, kind] of MINE_PART) { const m = re.exec(pk); if (m) return { m, course, kind }; } return null; };
+    // Which course plays a sentences-app set: the one with a live pack made from that file
+    const courseOfFile = file => { const c = ALL_COURSES.find(x => x.tracks.some(t => t.file === file && (t.kind === 'words' || t.kind === 'kana'))); return c ? c.id : null; };
+    const minePart = pk => {
+      for (const [re, course, kind] of MINE_PART) { const m = re.exec(pk); if (m) { const cid = course || courseOfFile(m[1]); return cid ? { m, course: cid, kind } : null; } }
+      return null;
+    };
     const mineList = courseId => (window.ToyboxReview ? ToyboxReview.boxes(id => { const f = minePart(id.slice(0, id.indexOf('|'))); return !!f && f.course === courseId; }) : []);
     const ALL_BOXES = [1, 2, 3, 4, 5, 6, 7, 8];
     // Only the boxes the player turned off are saved, so a box that fills up later is played by default
@@ -1044,7 +1062,7 @@
       return (n * 1.1 * RUSH_FALL[prefs.diff] * beat) / 60000;
     }
     // How many beats a card takes to reach the line: longer prompts get more time
-    const FALL_BEATS = { script: 6, tones: 6, zh: 8, sent: 14 };
+    const FALL_BEATS = { script: 6, kana: 6, tones: 6, zh: 8, words: 8, sent: 14 };
 
     // ---------- Language and prefs ----------
     // A language marked hidden (German, until its content is ready) is neither offered nor detected
@@ -1428,22 +1446,41 @@
         document.head.appendChild(s);
       });
     }
-    // My review boxes: the selected boxes' items, each asked the way its own pack asks it
+    // Data files by URL (promises, kept). The sentences app's files all set window.SENTENCES, so they load one at a
+    // time: two loading together (the lobby's background load and a tap) could read each other's data
     const FILES = {};
+    let sentQueue = Promise.resolve();
+    const sentUrl = file => `../sentences/data/${file}.js?v=${V_SENT}`;
+    function loadSent(file) {
+      const url = sentUrl(file);
+      if (!FILES[url]) {
+        FILES[url] = sentQueue = sentQueue.catch(() => {}).then(() => { window.SENTENCES = null; return loadScript(url, 'SENTENCES'); });
+        FILES[url].catch(() => { delete FILES[url]; });
+      }
+      return FILES[url];
+    }
+    // My review boxes: the selected boxes' items, each asked the way its own pack asks it
     async function loadMine(c, t) {
       const key = c.id + '/' + t.id, sel = mineBoxes(), pools = {}, rows = [];
       const items = mineList(c.id).filter(([, b]) => sel.has(b)).map(([id]) => id);
-      const fileOf = f => (f.kind === 'sent' ? `../sentences/data/${f.m[1]}.js?v=${V_SENT}` : f.kind === 'script' ? 'data/scripts.js?v=2026-10-31.1' : `../chinese/${f.m[1]}/data.js?v=${V_ZH}`);
-      const globalOf = f => (f.kind === 'sent' ? 'SENTENCES' : f.kind === 'script' ? 'ARCADE_SCRIPTS' : 'ZH_LEVEL');
+      const fromSent = f => f.kind === 'sent' || f.kind === 'words' || f.kind === 'kana';
+      const fileOf = f => (fromSent(f) ? sentUrl(f.m[1]) : f.kind === 'script' ? 'data/scripts.js?v=2026-10-31.1' : `../chinese/${f.m[1]}/data.js?v=${V_ZH}`);
+      const globalOf = f => (f.kind === 'script' ? 'ARCADE_SCRIPTS' : 'ZH_LEVEL');
       // Grammar rows: translations en, fr, ja, ko at 4-7, German at the end (14)
       const GRAMMAR_TR = { en: 4, fr: 5, ja: 6, ko: 7, de: 14 };
       for (const id of items) {
         const pk = id.slice(0, id.indexOf('|')), itemKey = id.slice(id.indexOf('|') + 1), f = minePart(pk);
         const url = fileOf(f);
-        if (!FILES[url]) { window[globalOf(f)] = null; FILES[url] = await loadScript(url, globalOf(f)); }
-        const data = FILES[url];
+        if (fromSent(f)) loadSent(f.m[1]);
+        else if (!FILES[url]) { window[globalOf(f)] = null; FILES[url] = loadScript(url, globalOf(f)); }
+        const data = await FILES[url];
         if (!data) continue;
-        if (f.kind === 'sent') {
+        if (f.kind === 'words' || f.kind === 'kana') {
+          // Rows are numbered within their kind (s1, s2…), as the sentences app saves them
+          const pool = pools[url] = pools[url] || buildPool(c, { kind: f.kind, file: f.m[1] }, data);
+          const row = (data.rows[f.m[2]] || [])[Number(itemKey.slice(1)) - 1];
+          if (row && padFits(c, { kind: f.kind }, data)(row)) rows.push({ pool, row });
+        } else if (f.kind === 'sent') {
           const pool = pools[url] = pools[url] || buildPool(c, { kind: 'sent', file: f.m[1] }, data);
           const row = (data.rows[f.m[2]] || [])[Number(itemKey.slice(1)) - 1];
           if (row) rows.push({ pool, row });
@@ -1471,7 +1508,7 @@
       const key = c.id + '/' + t.id;
       if (cache[key]) return cache[key];
       let data;
-      if (t.kind === 'sent') { window.SENTENCES = null; data = await loadScript(`../sentences/data/${t.file}.js?v=${V_SENT}`, 'SENTENCES'); }
+      if (t.kind === 'sent' || t.kind === 'words' || t.kind === 'kana') data = await loadSent(t.file);
       else if (t.kind === 'script') data = window.ARCADE_SCRIPTS || await loadScript('data/scripts.js?v=2026-10-31.1', 'ARCADE_SCRIPTS');
       else { window.ZH_LEVEL = null; data = await loadScript(`../chinese/${t.file}/data.js?v=${V_ZH}`, 'ZH_LEVEL'); }
       if (!data) throw new Error('no data');
@@ -1491,6 +1528,8 @@
       // Chinese parts carry their names from the build (data.titles), shown under each stage
       else if (t.kind === 'zh' && ZH_SETS[t.file]) parts = ZH_SETS[t.file].flatMap(k => data.parts[k].map((size, i) => ({ size, topic: k, title: data.titles && data.titles[k] && data.titles[k][i] })));
       else if (t.kind === 'zh') parts = data.parts.words.map((size, i) => ({ size, title: data.titles && data.titles.words && data.titles.words[i] }));
+      // Word and katakana packs: the sentences app's parts of those kinds, with their names
+      else if (SENT_KINDS[t.kind]) parts = sentParts(c, t, data).parts;
       else parts = [{ size: total }];
       let start = 0;
       return parts.map((x, i) => { const song = { n: i + 1, start, size: x.size, topic: x.topic || '', title: x.title || null }; start += x.size; return song; });
@@ -1522,6 +1561,33 @@
     const meanLang = (r, chengyu) => (ZCOL[lang] || (lang === 'de' && r && r[zcol(r, chengyu)]) ? lang : 'en');
     // Packs made of several kinds of words (idioms, spoken words), in stage order
     const ZH_SETS = { chengyu: ['idioms', 'phrases'], spoken: ['expressions', 'address', 'screen'] };
+    // Packs from the sentences app's files: the kinds of rows they play, in stage order
+    const SENT_KINDS = { words: ['words'], kana: ['katakana', 'katakanaPlus'] };
+    // Sentences-app rows: [brackets] mark the key phrase; Japanese gives readings after kanji (漢字{かんじ}) and spaces
+    // between word tiles. The arcade shows the plain written form (the same rule as ToyboxStudy.ja.text)
+    const KANJI_READ = /([\u3400-\u9fff\uf900-\ufaff々〆ヶ]+)\{([^}]+)\}/g;
+    const sentText = (s, taught) => (taught === 'ja' ? plain(s).replace(KANJI_READ, '$1').replace(/\s+/g, '') : plain(s).trim());
+    // Meanings: the UI language, else (the language taught, or a cell not written yet) the next of these with text
+    const MEAN_ORDER = ['en', 'de', 'zh-Hans', 'ja', 'ko'];
+    // Longer words do not fit a pad even at the smallest size: left out of the arcade (a few C2 proverbs, Spanish only)
+    const PAD_MAX = 32;
+    const sentWordOf = (c, data) => { const wc = Math.max(0, (data.cols || []).indexOf(c.lang)); return r => sentText(r[wc], c.lang); };
+    const padFits = (c, t, data) => { const w = sentWordOf(c, data); return r => t.kind !== 'words' || w(r).length <= PAD_MAX; };
+    // A word or katakana pack: its rows in stage order (one stage per part of the study app, with the part's name)
+    function sentParts(c, t, data) {
+      const fits = padFits(c, t, data), rows = [], parts = [];
+      for (const k of SENT_KINDS[t.kind]) {
+        let at = 0;
+        (data.parts[k] || []).forEach((size, i) => {
+          const part = (data.rows[k] || []).slice(at, at + size).filter(fits);
+          at += size;
+          if (!part.length) return;
+          rows.push(...part);
+          parts.push({ size: part.length, title: data.titles && data.titles[k] && data.titles[k][i] });
+        });
+      }
+      return { rows, parts };
+    }
     const zhMean = (r, chengyu) => { const m = r[zcol(r, chengyu)] || r[2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
     // Wrong options: distinct, and never another answer that would also be right (banned)
     function others(pool, right, n, banned) {
@@ -1548,6 +1614,35 @@
           return { label: T.qGap, html: esc(r[col]).replace(/\[[^\]]+\]/, '<span class="gap">&nbsp;</span>'), cls: 'long', sub: plain(r[tcol]),
             right, opts: shuffle([right, ...others(chunks, right, 3, byFrame.get(frame(r)))]), laneCls: 'small', lang: c.lang };
         } };
+      }
+      if (t.kind === 'words') {
+        // A word pack: the meaning in the box, the words of the language taught on the pads (short, read at a glance;
+        // the same direction as the Chinese words in the lane rush)
+        const cols = data.cols || [], rows = sentParts(c, t, data).rows;
+        const order = [lang, ...MEAN_ORDER].filter((l, i, a) => l !== c.lang && a.indexOf(l) === i && cols.includes(l));
+        const meanOf = r => { for (const l of order) { const v = r[cols.indexOf(l)]; if (v && v.trim()) return [plain(v).trim(), l]; } return ['', 'en']; };
+        const wordOf = sentWordOf(c, data);
+        const words = rows.map(wordOf);
+        // Words that share a meaning must not be wrong options for each other
+        const byMean = groupBy(rows, r => meanOf(r)[0], wordOf);
+        return { rows, make: r => {
+          const [m, ml] = meanOf(r), w = wordOf(r);
+          // zh-Hant reads the zh-Hans column: tagged with the page language so shared/hant.js converts it
+          return { label: T.qWord, html: esc(m), cls: m.length > 40 ? 'long' : '', sub: '', right: w, opts: shuffle([w, ...others(words, w, 3, byMean.get(m))]),
+            laneCls: 'small', lang: ml === lang ? pageLang : ml, optLang: c.lang };
+        } };
+      }
+      if (t.kind === 'kana') {
+        // Katakana, asked as Hiragana is: the character and its reading (romaji, without notes such as "(rare)")
+        const cols = data.cols || [], rc = Math.max(1, cols.indexOf('en'));
+        const rows = sentParts(c, t, data).rows;
+        const ch = r => plain(r[0]), rd = r => r[rc].replace(/\s*\(.*\)\s*$/, '').trim();
+        const chars = rows.map(ch), reads = rows.map(rd);
+        // ジ and ヂ are both ji: never wrong options for each other
+        const byRead = groupBy(rows, rd, ch);
+        return { rows, make: r => Math.random() < 0.6
+            ? { label: T.qReading, html: esc(ch(r)), cls: 'big', sub: '', right: rd(r), opts: shuffle([rd(r), ...others(reads, rd(r), 3)]), laneCls: 'big', lang: 'ja', optLang: 'en' }
+            : { label: T.qChar, html: esc(rd(r)), cls: 'big', sub: '', right: ch(r), opts: shuffle([ch(r), ...others(chars, ch(r), 3, byRead.get(rd(r)))]), laneCls: 'big', lang: 'en', optLang: 'ja' } };
       }
       if (t.kind === 'tones') {
         const rows = data.tones;
