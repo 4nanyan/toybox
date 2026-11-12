@@ -16,7 +16,7 @@ dictation, goals, spaced review):
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
+| French | Sounds and spelling; A1; A2 (C2 sentences from before) | B1 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3; JLPT N2 | N1 |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
@@ -936,6 +936,28 @@ Live (complete first level):
   mistakes for German speakers), notes and reading texts; card keys and order unchanged. Proofread once (17 fixes).
   The whole Spanish course now has German (`python3 shared/tools/missing_de.py`: Spanish 0).
 
+## French course (`french/`)
+
+Same template as Spanish (`@taught fr`); standard metropolitan French (fr-FR) with Belgian, Swiss and Québec notes in
+lessons and notes where useful. French is not a UI language: from A2 on the sources write German in its column
+(`@cols fr en de zh-Hans ja ko`; titles, goals, lessons and notes in en, de, zh-Hans, ja, ko).
+- Sounds and spelling, A1 (`french/a1/`, `sentences/src/fr-a1*.txt`, `@cols fr en zh-Hans ja ko`): live; its separate
+  proofread pass is still to do.
+- A2 (`french/a2/`, `sentences/src/fr-a2*.txt`, live 2026-11-12): words 6 x 50 (travel and transport; health and the
+  body; shopping, money and services; work and school; home, town and nature; useful verbs, adjectives, adverbs and
+  linking words; no word of the A1 or sounds word parts repeats), grammar 2 x 40 (passé composé with avoir and être,
+  agreement with être and with a preceding direct object, imparfait forms and uses, passé composé or imparfait,
+  reflexive verbs in the past, ne… plus / jamais / rien / personne; futur proche and futur simple, si + present,
+  comparatives and superlatives, le/la/les, lui/leur, y, en and their order, qui/que/où, il faut, devoir, pouvoir,
+  vouloir, adverbs of time and frequency), talk 2 x 30 (directions, delays and lost luggage, theft and hotel problems,
+  the doctor's, shopping and returns; invitations, meeting up, phone calls, at work, a new job, small talk), reading
+  (6 texts of 131-160 words with 4 questions in French each: travel story, email, notice, blog post, advice article,
+  complaint), lessons for every part (grammar 9 and 10 sections with tables of at most 3 columns and common mistakes
+  per reader's language, talk 5 and 6, words 3 each), a note for every grammar and talk row, a goal for every part.
+  Proofread once (10 fixes) before going live; check_content: 24 gap hints of the usual kind (short replies such as
+  Oui, [...] where another key phrase also fits; the A line and translation decide) and les yeux quoted in three
+  CJK glosses (on purpose). Next for French: B1.
+
 ## Resuming in a new session
 
 Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the toybox repo and
@@ -1116,6 +1138,11 @@ continue the next unfinished step." Update the tables above when a step goes liv
   Tested in Chromium (390 x 844, en, zh-Hans, zh-Hant, ja): level and course pages, every part (lesson with folds open,
   card deck, practice answered with its note), review with seeded TOPIK 6 items, the level test through TOPIK 6; no
   console errors, nothing wider than the screen, no unconverted zh-Hant text.
+- 2026-11-12 (UTC), French A2 written, proofread (10 fixes) and live (`french/a2/`; see the French section): German
+  column in place of French, step description "the past, travel, health, work", sentences/ and review/ data versions,
+  shared/hant.js regenerated, shared/toybox.js and shared/hant.js `?v=` bumped. Tested in Chromium (390 x 844, en,
+  zh-Hans, zh-Hant, ja, ko): level and course pages, every part (lesson with folds open, card deck, practice answered
+  from the data up to ordering and typing), review with seeded A2 items, the level test through A2.
 - 2026-11-12 (UTC): Japanese N4 live (`japanese/n4/`, `sentences/src/ja-n4*.txt`): words 8 parts (406, no N5 word repeated),
   grammar 2 x 40, talk 2 x 30, reading 6 texts / 24 questions, lessons for every part (grammar 9 + 10 sections, talk
   6 + 6, words 3-4), notes for all 140 grammar and talk rows. First level written with German in place of French
@@ -1348,7 +1375,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean: the TOPIK levels are complete (TOPIK 6 live 2026-11-12); next, if wanted, the Korean idioms and everyday steps.
 - Chinese: example sentences for HSK 1-6 are done; later HSK 7-9.
-- Paused for the other courses: French A1 proofread (English A2, B1 and B2 are live; next English C1; Japanese N2 is live, next N1; French A2 being written).
+- Paused for the other courses: French A1 proofread (French A2 is live, next B1; Japanese N2 is live, N1 being written).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4

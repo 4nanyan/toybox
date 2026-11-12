@@ -1,0 +1,472 @@
+# French A2 (CEFR), written for this repo. Standard metropolitan French (fr-FR) is the base; common Belgian, Swiss
+# and Québec usage is noted in the lessons and notes. Builds on fr-a1 (no word of its word parts repeats).
+# [brackets] mark the key phrase in French. The course explains in English, German, Chinese, Japanese and Korean
+# (German replaces the unused French UI column from A2 on).
+# Grammar lines: part|French|English|German|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+@cols fr en de zh-Hans ja ko
+@taught fr
+@title grammar.1|The past: passé composé, imparfait and negation|Die Vergangenheit: passé composé, imparfait und Verneinung|过去：复合过去时、未完成过去时和否定|過去：複合過去・半過去・否定|과거: 복합과거, 반과거, 부정
+@title talk.1|Directions, travel problems, the doctor's and shops|Wegbeschreibungen, Reiseprobleme, beim Arzt und im Geschäft|问路、旅途问题、看病和购物|道案内・旅のトラブル・病院・買い物|길 안내, 여행 중 문제, 병원, 쇼핑
+# @goal part|example in French|why x5|can x5
+@goal grammar.1|Quand j'étais petit, j'habitais à la campagne.|At A2 you start telling stories, and French has two past tenses for them: the passé composé for what happened, the imparfait for how things were and what used to happen. “{ex}” Add ne… plus, jamais, rien and personne, and you can say what no longer happens or never did.|Auf A2 fängst du an zu erzählen, und das Französische hat dafür zwei Vergangenheitsformen: das passé composé für das, was passiert ist, und das imparfait für das, wie es war und was früher immer geschah. „{ex}“ Dazu ne… plus, jamais, rien und personne, und du kannst sagen, was nicht mehr oder nie passiert.|到了A2，你开始讲故事。法语讲过去的事有两种时态：复合过去时（passé composé）说发生了什么，未完成过去时（imparfait）说当时的情况和过去的习惯。“{ex}”再学会 ne… plus、jamais、rien 和 personne，就能说什么不再发生、什么从来没有过。|A2では出来事を話し始めます。フランス語では過去に二つの形を使います。複合過去（passé composé）は起きたこと、半過去（imparfait）はそのときの様子や昔の習慣です。「{ex}」 ne… plus、jamais、rien、personne を加えれば、もうしないことや一度もないことも言えます。|A2에서는 이야기를 하기 시작해요. 프랑스어는 과거를 두 가지 시제로 말해요. 복합과거(passé composé)는 일어난 일, 반과거(imparfait)는 그때의 상황과 예전의 습관이에요. “{ex}” ne… plus, jamais, rien, personne까지 더하면 더 이상 하지 않는 일, 한 번도 없었던 일도 말할 수 있어요.|Understand and type sentences about what happened and how things used to be; choose avoir or être in the passé composé, make the participle agree, choose the passé composé or the imparfait, and recognise ne… plus, jamais, rien and personne.|Sätze verstehen und schreiben über das, was passiert ist und wie es früher war; im passé composé zwischen avoir und être wählen, das Partizip angleichen, zwischen passé composé und imparfait wählen und ne… plus, jamais, rien und personne erkennen.|能理解并输入句子，说发生过的事和过去的情况；在复合过去时里选对 avoir 或 être，让过去分词配合，在复合过去时和未完成过去时之间做出选择，并认出 ne… plus、jamais、rien 和 personne。|起きたことや昔の様子についての文を理解して入力できます。複合過去で avoir と être を選び、過去分詞を一致させ、複合過去と半過去を選び分け、ne… plus・jamais・rien・personne を見分けられます。|일어난 일과 예전 상황에 관한 문장을 이해하고 입력할 수 있어요. 복합과거에서 avoir와 être를 고르고, 과거분사를 일치시키고, 복합과거와 반과거를 구별해 고르고, ne… plus, jamais, rien, personne를 알아볼 수 있어요.
+@goal talk.1|Ma valise n'est pas arrivée.|When you travel, things go wrong: a late train, a lost suitcase, a sore knee, a jumper with a hole. At A2 you can sort them out in French, politely. “{ex}”|Auf Reisen geht auch mal etwas schief: ein verspäteter Zug, ein verlorener Koffer, ein schmerzendes Knie, ein Pullover mit Loch. Auf A2 klärst du das auf Französisch, und zwar höflich. „{ex}“|旅行中总会出点儿状况：火车晚点、行李箱丢了、膝盖疼、毛衣上有个洞。到了A2，你能用法语礼貌地把这些事情处理好。“{ex}”|旅先ではトラブルもつきものです。遅れる電車、出てこないスーツケース、痛むひざ、穴の開いたセーター。A2では、それをフランス語で丁寧に解決できます。「{ex}」|여행하다 보면 문제가 생기기 마련이에요. 늦는 기차, 안 나오는 여행 가방, 아픈 무릎, 구멍 난 스웨터. A2에서는 이런 일을 프랑스어로 정중하게 해결할 수 있어요. “{ex}”|Understand common lines and choose the right reply when you ask the way, deal with delays, lost luggage and theft, explain what is wrong at the doctor's, and try on, return or exchange things in a shop.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du nach dem Weg fragst, mit Verspätungen, verlorenem Gepäck und Diebstahl zu tun hast, beim Arzt sagst, was dir fehlt, und im Geschäft etwas anprobierst, zurückgibst oder umtauschst.|在问路、遇到延误、行李丢失和被偷、看病时说明哪里不舒服、在商店试穿、退货或换货时，能听懂常用的话并选出合适的回答。|道をたずねるとき、遅延や荷物の紛失、盗難に対処するとき、病院で具合の悪いところを伝えるとき、店で試着・返品・交換をするときに、よく使う言葉を理解し、合う返事を選べます。|길을 물을 때, 지연이나 짐 분실, 도난에 대처할 때, 병원에서 어디가 아픈지 말할 때, 가게에서 옷을 입어 보거나 반품·교환할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|Hier soir, [j'ai pris] le dernier métro.|Last night I took the last metro.|Gestern Abend habe ich die letzte U-Bahn genommen.|昨晚我坐了末班地铁。|昨夜は地下鉄の終電に乗りました。|어젯밤에 지하철 막차를 탔어요.
+grammar.1|Tu [as reçu] mon message ?|Did you get my message?|Hast du meine Nachricht bekommen?|你收到我的消息了吗？|私のメッセージ、届いた？|내 메시지 받았어?
+grammar.1|Nous [avons attendu] le bus pendant vingt minutes.|We waited twenty minutes for the bus.|Wir haben zwanzig Minuten auf den Bus gewartet.|我们等公交车等了二十分钟。|バスを20分待ちました。|우리는 버스를 20분 동안 기다렸어요.
+grammar.1|Elle [a mis] son manteau et elle est sortie.|She put her coat on and went out.|Sie hat ihren Mantel angezogen und ist hinausgegangen.|她穿上大衣出去了。|彼女はコートを着て出かけました。|그녀는 코트를 입고 나갔어요.
+grammar.1|Vous [avez pu] dormir dans l'avion ?|Were you able to sleep on the plane?|Konnten Sie im Flugzeug schlafen?|您在飞机上睡着了吗？|飛行機の中で眠れましたか。|비행기에서 주무실 수 있었어요?
+grammar.1|[J'ai dû] courir pour avoir mon train.|I had to run to catch my train.|Ich musste rennen, um meinen Zug zu erwischen.|我是跑着才赶上火车的。|電車に間に合うように走らなければなりませんでした。|기차를 타려고 뛰어야 했어요.
+grammar.1|Ma sœur [est née] en 2001.|My sister was born in 2001.|Meine Schwester ist 2001 geboren.|我妹妹是2001年出生的。|妹は2001年に生まれました。|제 여동생은 2001년에 태어났어요.
+grammar.1|Nous [sommes montés] en haut de la tour.|We went up to the top of the tower.|Wir sind bis ganz oben auf den Turm gestiegen.|我们登上了塔顶。|私たちは塔のてっぺんまで上りました。|우리는 탑 꼭대기까지 올라갔어요.
+grammar.1|Les invités [sont venus] à huit heures.|The guests came at eight.|Die Gäste sind um acht gekommen.|客人是八点来的。|お客さんは8時に来ました。|손님들은 8시에 왔어요.
+grammar.1|Elle [est tombée] dans l'escalier.|She fell on the stairs.|Sie ist auf der Treppe gestürzt.|她在楼梯上摔倒了。|彼女は階段で転びました。|그녀는 계단에서 넘어졌어요.
+grammar.1|Mes parents [sont rentrés] tard hier soir.|My parents got home late last night.|Meine Eltern sind gestern Abend spät nach Hause gekommen.|我父母昨晚很晚才回家。|両親は昨夜遅く帰ってきました。|부모님은 어젯밤 늦게 들어오셨어요.
+grammar.1|Il [est resté] trois jours à l'hôpital.|He stayed in hospital for three days.|Er war drei Tage im Krankenhaus.|他在医院住了三天。|彼は3日間入院していました。|그는 사흘 동안 병원에 입원해 있었어요.
+grammar.1|Vous [êtes descendue] à quelle station, madame ?|Which station did you get off at, madam?|An welcher Station sind Sie ausgestiegen?|女士，您是在哪一站下车的？|どの駅で降りられましたか。|어느 역에서 내리셨어요?
+grammar.1|Le chat [est sorti] par la fenêtre.|The cat went out through the window.|Die Katze ist durchs Fenster hinausgelaufen.|猫从窗户出去了。|猫は窓から出ていきました。|고양이가 창문으로 나갔어요.
+grammar.1|Les photos ? Je [les ai envoyées] hier.|The photos? I sent them yesterday.|Die Fotos? Die habe ich gestern geschickt.|照片？我昨天发过去了。|写真？昨日送ったよ。|사진? 어제 보냈어.
+grammar.1|La robe que [j'ai achetée] est trop petite.|The dress I bought is too small.|Das Kleid, das ich gekauft habe, ist zu klein.|我买的那条连衣裙太小了。|買ったワンピースが小さすぎます。|내가 산 원피스가 너무 작아요.
+grammar.1|Quand j'étais petit, [j'habitais] à la campagne.|When I was little, I lived in the country.|Als ich klein war, habe ich auf dem Land gewohnt.|我小时候住在乡下。|子どものころ、田舎に住んでいました。|어렸을 때 시골에 살았어요.
+grammar.1|Avant, on [allait] à la plage tous les étés.|We used to go to the beach every summer.|Früher sind wir jeden Sommer an den Strand gefahren.|以前我们每年夏天都去海边。|昔は毎年夏に海へ行っていました。|예전에는 여름마다 바닷가에 갔어요.
+grammar.1|Il [faisait] très froid ce matin-là.|It was very cold that morning.|An dem Morgen war es sehr kalt.|那天早上很冷。|その朝はとても寒かったです。|그날 아침은 아주 추웠어요.
+grammar.1|Mon père [avait] une vieille moto rouge.|My father had an old red motorbike.|Mein Vater hatte ein altes rotes Motorrad.|我爸爸以前有一辆旧的红色摩托车。|父は古い赤いバイクを持っていました。|아버지는 오래된 빨간 오토바이가 있었어요.
+grammar.1|Avant, le quartier [était] plus calme.|The neighbourhood used to be quieter.|Früher war das Viertel ruhiger.|以前这个街区更安静。|前はこの地区はもっと静かでした。|예전에는 이 동네가 더 조용했어요.
+grammar.1|Nous [regardions] des dessins animés le mercredi.|We used to watch cartoons on Wednesdays.|Mittwochs haben wir immer Zeichentrickfilme geschaut.|以前我们每个星期三都看动画片。|水曜日にはいつもアニメを見ていました。|우리는 수요일마다 만화 영화를 봤어요.
+grammar.1|Tu [voulais] me dire quelque chose ?|Did you want to tell me something?|Wolltest du mir etwas sagen?|你是想跟我说什么吗？|何か言いたかったの？|나한테 뭐 할 말 있었어?
+grammar.1|Les enfants [dormaient] déjà.|The children were already asleep.|Die Kinder schliefen schon.|孩子们已经睡了。|子どもたちはもう寝ていました。|아이들은 벌써 자고 있었어요.
+grammar.1|Je [prenais] ma douche quand le téléphone a sonné.|I was in the shower when the phone rang.|Ich stand gerade unter der Dusche, als das Telefon klingelte.|我正在洗澡，电话响了。|シャワーを浴びていたら、電話が鳴りました。|샤워하고 있는데 전화가 울렸어요.
+grammar.1|Il pleuvait, alors [on a pris] un taxi.|It was raining, so we took a taxi.|Es regnete, also haben wir ein Taxi genommen.|当时在下雨，所以我们叫了一辆出租车。|雨が降っていたので、タクシーに乗りました。|비가 와서 택시를 탔어요.
+grammar.1|Quand [je suis arrivé], tout le monde dansait.|When I arrived, everyone was dancing.|Als ich ankam, tanzten alle.|我到的时候，大家都在跳舞。|私が着いたとき、みんな踊っていました。|내가 도착했을 때 다들 춤추고 있었어요.
+grammar.1|On [marchait] dans la rue quand on a vu Paul.|We were walking down the street when we saw Paul.|Wir gingen gerade die Straße entlang, als wir Paul sahen.|我们正在街上走，看见了保罗。|道を歩いていたら、ポールを見かけました。|길을 걷고 있는데 폴을 봤어요.
+grammar.1|Hier, [j'ai travaillé] jusqu'à vingt heures.|Yesterday I worked until 8 p.m.|Gestern habe ich bis 20 Uhr gearbeitet.|我昨天工作到晚上八点。|昨日は20時まで働きました。|어제는 저녁 8시까지 일했어요.
+grammar.1|[Il était] midi et j'avais faim.|It was midday and I was hungry.|Es war Mittag, und ich hatte Hunger.|那时是中午，我饿了。|お昼で、お腹が空いていました。|정오였고 나는 배가 고팠어요.
+grammar.1|[Je me suis levé] à six heures ce matin.|I got up at six this morning.|Ich bin heute Morgen um sechs aufgestanden.|我今天早上六点起的床。|今朝は6時に起きました。|오늘 아침 6시에 일어났어요.
+grammar.1|Elle [s'est trompée] de rue.|She went to the wrong street.|Sie hat sich in der Straße geirrt.|她走错街了。|彼女は通りを間違えました。|그녀는 길을 잘못 찾아갔어요.
+grammar.1|Nous [nous sommes rencontrés] à Lyon.|We met in Lyon.|Wir haben uns in Lyon kennengelernt.|我们是在里昂认识的。|私たちはリヨンで知り合いました。|우리는 리옹에서 처음 만났어요.
+grammar.1|Les filles [se sont bien amusées] à la fête.|The girls had a great time at the party.|Die Mädchen haben sich auf der Party gut amüsiert.|女孩们在聚会上玩得很开心。|女の子たちはパーティーでとても楽しみました。|여자아이들은 파티에서 아주 즐겁게 놀았어요.
+grammar.1|Je [ne fume plus] depuis deux ans.|I haven't smoked for two years.|Ich rauche seit zwei Jahren nicht mehr.|我已经两年不抽烟了。|もう2年タバコを吸っていません。|담배를 끊은 지 2년 됐어요.
+grammar.1|Elle [n'est jamais allée] au Japon.|She has never been to Japan.|Sie war noch nie in Japan.|她从来没去过日本。|彼女は日本に行ったことがありません。|그녀는 일본에 가 본 적이 없어요.
+grammar.1|[Je n'ai rien] compris.|I didn't understand anything.|Ich habe nichts verstanden.|我什么都没听懂。|何もわかりませんでした。|하나도 못 알아들었어요.
+grammar.1|[Personne n'a] appelé.|Nobody called.|Niemand hat angerufen.|没有人打电话来。|だれからも電話はありませんでした。|아무도 전화 안 했어요.
+grammar.1|Je [ne connais personne] ici.|I don't know anyone here.|Ich kenne hier niemanden.|我在这儿谁也不认识。|ここには知り合いがだれもいません。|여기엔 아는 사람이 아무도 없어요.
+grammar.1|Il [n'y a plus de] lait.|There's no milk left.|Es ist keine Milch mehr da.|牛奶没有了。|牛乳がもうありません。|우유가 다 떨어졌어요.
+talk.1|Pardon, je cherche la station de métro.|Excuse me, I'm looking for the metro station.|Entschuldigung, ich suche die U-Bahn-Station.|打扰一下，我在找地铁站。|すみません、地下鉄の駅を探しているんですが。|실례합니다, 지하철역을 찾고 있는데요.|[Continuez tout droit] jusqu'au feu.|Keep going straight on to the traffic lights.|Gehen Sie geradeaus weiter bis zur Ampel.|一直往前走，走到红绿灯那儿。|信号までまっすぐ行ってください。|신호등까지 쭉 가세요.
+talk.1|C'est loin d'ici, la cathédrale ?|Is the cathedral far from here?|Ist die Kathedrale weit von hier?|大教堂离这儿远吗？|大聖堂はここから遠いですか。|대성당이 여기서 멀어요?|[Vous en avez pour] dix minutes à pied.|It'll take you ten minutes on foot.|Zu Fuß brauchen Sie zehn Minuten.|走路十分钟就到。|歩いて10分ほどです。|걸어서 10분쯤 걸려요.
+talk.1|Je tourne à gauche après le pont ?|Do I turn left after the bridge?|Biege ich nach der Brücke links ab?|过了桥往左拐吗？|橋を過ぎたら左ですか。|다리를 지나서 왼쪽으로 가요?|Non, [traversez le pont] et tournez à droite.|No, cross the bridge and turn right.|Nein, gehen Sie über die Brücke und biegen Sie rechts ab.|不是，过了桥往右拐。|いいえ、橋を渡って右に曲がってください。|아니요, 다리를 건너서 오른쪽으로 도세요.
+talk.1|Vous pouvez me montrer sur le plan ?|Can you show me on the map?|Können Sie es mir auf dem Stadtplan zeigen?|您能在地图上指给我看吗？|地図で教えてもらえますか。|지도에서 보여 주실 수 있어요?|Bien sûr. [Nous sommes ici], devant la gare.|Of course. We're here, in front of the station.|Natürlich. Wir sind hier, vor dem Bahnhof.|当然可以。我们在这儿，火车站前面。|もちろん。今ここ、駅の前にいます。|그럼요. 우리는 여기, 역 앞에 있어요.
+talk.1|Le musée est au bout de cette rue ?|Is the museum at the end of this street?|Ist das Museum am Ende dieser Straße?|博物馆在这条街的尽头吗？|美術館はこの通りの突き当たりですか。|박물관이 이 길 끝에 있어요?|Oui, [vous ne pouvez pas le rater].|Yes, you can't miss it.|Ja, Sie können es nicht verfehlen.|对，一眼就能看到。|ええ、すぐわかりますよ。|네, 못 찾을 리가 없어요.
+talk.1|Je me suis perdue. Où est la rue Victor-Hugo ?|I'm lost. Where's Rue Victor-Hugo?|Ich habe mich verlaufen. Wo ist die Rue Victor-Hugo?|我迷路了。维克多·雨果街在哪儿？|道に迷ってしまいました。ヴィクトル・ユゴー通りはどこですか。|길을 잃었어요. 빅토르위고 거리가 어디예요?|[C'est la deuxième] à gauche.|It's the second on the left.|Das ist die zweite links.|左边第二条街就是。|2本目を左です。|두 번째 길에서 왼쪽이에요.
+talk.1|Il y a un arrêt de bus par ici ?|Is there a bus stop round here?|Gibt es hier in der Nähe eine Bushaltestelle?|这附近有公交车站吗？|この辺にバス停はありますか。|이 근처에 버스 정류장 있어요?|Oui, [juste en face de] la banque.|Yes, right opposite the bank.|Ja, direkt gegenüber der Bank.|有，就在银行对面。|はい、銀行の真向かいです。|네, 은행 바로 맞은편에 있어요.
+talk.1|Le train pour Nice a du retard ?|Is the train to Nice late?|Hat der Zug nach Nizza Verspätung?|去尼斯的火车晚点了吗？|ニース行きの電車は遅れていますか。|니스행 기차가 늦어요?|Oui, [environ quarante minutes].|Yes, about forty minutes.|Ja, ungefähr vierzig Minuten.|是的，大约晚四十分钟。|はい、40分ほどです。|네, 40분 정도요.
+talk.1|Mon vol a été annulé. Qu'est-ce que je fais ?|My flight has been cancelled. What do I do?|Mein Flug ist gestrichen worden. Was mache ich jetzt?|我的航班取消了。我该怎么办？|便が欠航になりました。どうすればいいですか。|제 비행기가 결항됐어요. 어떻게 해야 해요?|[Adressez-vous au] comptoir de la compagnie.|Go to the airline's desk.|Wenden Sie sich an den Schalter der Fluggesellschaft.|请到航空公司的柜台去问。|航空会社のカウンターでお問い合わせください。|항공사 카운터에 문의하세요.
+talk.1|Ma valise n'est pas arrivée.|My suitcase hasn't arrived.|Mein Koffer ist nicht angekommen.|我的行李箱没到。|スーツケースが出てきません。|제 여행 가방이 안 나왔어요.|[Remplissez ce formulaire], s'il vous plaît.|Please fill in this form.|Füllen Sie bitte dieses Formular aus.|请填一下这张表。|この用紙にご記入ください。|이 서류를 작성해 주세요.
+talk.1|Elle ressemble à quoi, votre valise ?|What does your suitcase look like?|Wie sieht Ihr Koffer aus?|您的行李箱是什么样的？|スーツケースはどんな感じですか。|가방이 어떻게 생겼어요?|[Elle est grande], bleue, avec des roulettes.|It's big and blue, with wheels.|Er ist groß und blau, mit Rollen.|很大，蓝色的，带轮子。|大きくて青くて、キャスターが付いています。|크고 파란색이고 바퀴가 달려 있어요.
+talk.1|J'ai raté ma correspondance.|I've missed my connection.|Ich habe meinen Anschluss verpasst.|我没赶上换乘的车。|乗り継ぎに間に合いませんでした。|환승 열차를 놓쳤어요.|[Le prochain part] dans une heure.|The next one leaves in an hour.|Der nächste fährt in einer Stunde.|下一班一小时后出发。|次の便は1時間後に出ます。|다음 열차는 한 시간 후에 출발해요.
+talk.1|On m'a volé mon portefeuille.|My wallet's been stolen.|Mir ist mein Portemonnaie gestohlen worden.|我的钱包被偷了。|財布を盗まれました。|지갑을 도둑맞았어요.|[Il faut porter plainte] au commissariat.|You need to report it at the police station.|Sie müssen bei der Polizei Anzeige erstatten.|您得去警察局报案。|警察署で被害届を出してください。|경찰서에 신고하셔야 해요.
+talk.1|Excusez-moi, je crois que vous êtes à ma place.|Excuse me, I think you're in my seat.|Entschuldigung, ich glaube, Sie sitzen auf meinem Platz.|不好意思，您好像坐了我的座位。|すみません、そこは私の席だと思うんですが。|실례지만, 거기 제 자리인 것 같은데요.|Oh pardon, [je me suis trompé] de voiture.|Oh, sorry, I'm in the wrong carriage.|Oh, Entschuldigung, ich habe mich im Wagen geirrt.|哦，对不起，我上错车厢了。|あっ、すみません、車両を間違えました。|아, 죄송해요. 칸을 잘못 탔네요.
+talk.1|La climatisation ne marche pas dans ma chambre.|The air conditioning in my room isn't working.|Die Klimaanlage in meinem Zimmer funktioniert nicht.|我房间的空调坏了。|部屋のエアコンが動きません。|제 방 에어컨이 안 돼요.|[Je vous envoie quelqu'un] tout de suite.|I'll send someone up right away.|Ich schicke sofort jemanden vorbei.|我马上派人过去。|すぐに係の者を行かせます。|바로 사람을 보내 드릴게요.
+talk.1|Bonjour docteur, j'ai mal au ventre depuis deux jours.|Hello, doctor. I've had a stomach ache for two days.|Guten Tag, Herr Doktor, ich habe seit zwei Tagen Bauchschmerzen.|医生您好，我肚子疼了两天了。|先生、2日前からお腹が痛いんです。|선생님, 이틀 전부터 배가 아파요.|[Vous avez mangé] quelque chose de spécial ?|Have you eaten anything unusual?|Haben Sie etwas Besonderes gegessen?|您吃了什么特别的东西吗？|何か変わったものを食べましたか。|뭔가 특별한 걸 드셨어요?
+talk.1|Où est-ce que vous avez mal ?|Where does it hurt?|Wo tut es Ihnen weh?|您哪儿疼？|どこが痛みますか。|어디가 아프세요?|[Ici, au genou] droit.|Here, in my right knee.|Hier, am rechten Knie.|这儿，右膝盖。|ここ、右のひざです。|여기, 오른쪽 무릎이요.
+talk.1|Vous dormez bien ?|Are you sleeping well?|Schlafen Sie gut?|您睡得好吗？|よく眠れていますか。|잠은 잘 주무세요?|Non, [je me réveille] souvent la nuit.|No, I often wake up in the night.|Nein, ich wache nachts oft auf.|不好，我夜里经常醒。|いいえ、夜中によく目が覚めます。|아니요, 밤에 자주 깨요.
+talk.1|Vous êtes allergique à quelque chose ?|Are you allergic to anything?|Sind Sie gegen etwas allergisch?|您对什么过敏吗？|何かアレルギーはありますか。|알레르기 있으세요?|Oui, [à la pénicilline].|Yes, to penicillin.|Ja, gegen Penicillin.|有，我对青霉素过敏。|はい、ペニシリンにアレルギーがあります。|네, 페니실린 알레르기가 있어요.
+talk.1|Je vous fais une ordonnance.|I'll write you a prescription.|Ich schreibe Ihnen ein Rezept.|我给您开个处方。|処方箋を出しますね。|처방전을 써 드릴게요.|Merci. Je prends les médicaments [pendant combien de temps] ?|Thank you. How long do I take the medicine for?|Danke. Wie lange nehme ich die Medikamente?|谢谢。这些药我要吃多久？|ありがとうございます。薬はどのくらいの期間飲めばいいですか。|감사합니다. 약은 얼마 동안 먹어요?
+talk.1|Vous avez besoin d'un arrêt de travail ?|Do you need a sick note?|Brauchen Sie eine Krankschreibung?|您需要开病假条吗？|仕事を休むための診断書は要りますか。|병가용 진단서가 필요하세요?|[Oui, pour trois jours], si possible.|Yes, for three days, if possible.|Ja, für drei Tage, wenn möglich.|要，可以的话开三天。|はい、できれば3日分お願いします。|네, 가능하면 사흘이요.
+talk.1|Il faut prendre rendez-vous pour voir le médecin ?|Do I need an appointment to see the doctor?|Braucht man einen Termin beim Arzt?|看医生要预约吗？|診察には予約が必要ですか。|진료를 받으려면 예약해야 해요?|Non, [c'est sans rendez-vous] le matin.|No, in the morning you don't need an appointment.|Nein, vormittags geht es ohne Termin.|不用，上午不用预约。|いいえ、午前中は予約なしで診てもらえます。|아니요, 오전에는 예약 없이 진료해요.
+talk.1|Je voudrais rendre ce pantalon.|I'd like to return these trousers.|Ich möchte diese Hose zurückgeben.|我想退这条裤子。|このズボンを返品したいんですが。|이 바지를 반품하고 싶어요.|[Vous avez le ticket] de caisse ?|Do you have the receipt?|Haben Sie den Kassenbon?|您有购物小票吗？|レシートはお持ちですか。|영수증 있으세요?
+talk.1|Il y a un trou dans ce pull.|There's a hole in this jumper.|In diesem Pullover ist ein Loch.|这件毛衣上有个洞。|このセーターに穴が開いています。|이 스웨터에 구멍이 났어요.|[On peut vous l'échanger] ou vous rembourser.|We can exchange it or give you a refund.|Wir können ihn umtauschen oder Ihnen das Geld zurückgeben.|我们可以给您换一件，或者退款。|交換か返金をいたします。|교환해 드리거나 환불해 드릴 수 있어요.
+talk.1|Vous l'avez en plus petit ?|Do you have it in a smaller size?|Haben Sie das eine Nummer kleiner?|有小一号的吗？|もう少し小さいサイズはありますか。|더 작은 사이즈 있어요?|[Je vais voir] en réserve.|I'll go and look in the stockroom.|Ich schaue mal im Lager nach.|我去仓库看看。|在庫を見てきます。|창고에 가서 볼게요.
+talk.1|Il vous va très bien, ce manteau.|That coat really suits you.|Der Mantel steht Ihnen sehr gut.|这件大衣您穿着很好看。|そのコート、とてもお似合いですよ。|그 코트 정말 잘 어울리세요.|Merci, mais [il est un peu large].|Thanks, but it's a bit big.|Danke, aber er ist ein bisschen weit.|谢谢，不过有点儿肥。|ありがとう。でも少しゆるいです。|감사해요. 그런데 좀 헐렁해요.
+talk.1|Il est en solde ?|Is it in the sale?|Ist das reduziert?|这件打折吗？|これはセール品ですか。|이거 세일해요?|Oui, [moins trente pour cent].|Yes, thirty per cent off.|Ja, dreißig Prozent reduziert.|是的，打七折。|はい、30パーセント引きです。|네, 30퍼센트 할인이에요.
+talk.1|Vous payez comment ?|How would you like to pay?|Wie möchten Sie bezahlen?|您怎么付款？|お支払いはどうなさいますか。|어떻게 계산하시겠어요?|[En espèces], s'il vous plaît.|In cash, please.|Bar, bitte.|付现金。|現金でお願いします。|현금으로 할게요.
+talk.1|Vous voulez un sac ?|Would you like a bag?|Möchten Sie eine Tüte?|要袋子吗？|袋はご入用ですか。|봉투 필요하세요?|[Non merci, j'en ai un].|No thanks, I've got one.|Nein danke, ich habe eine dabei.|不用了，谢谢，我自己带了。|いいえ、結構です。持っていますので。|아니요, 괜찮아요. 가져왔어요.
+talk.1|C'est pour offrir ?|Is it a present?|Ist das zum Verschenken?|是送人的吗？|プレゼント用ですか。|선물하실 거예요?|Oui, [vous pouvez faire un paquet cadeau] ?|Yes, could you gift-wrap it?|Ja, können Sie es als Geschenk einpacken?|是的，可以帮我包装一下吗？|はい、プレゼント用に包んでもらえますか。|네, 선물 포장해 주실 수 있어요?
+# Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article. A noun after l'
+# shows its French gender in the meanings: (m.)/(f.) in English and German, （阳性）/（阴性）, （男性名詞）/（女性名詞）,
+# (남성 명사)/(여성 명사).
+@title words.1|Travel and transport|Reisen und Verkehr|旅行和交通|旅行と交通|여행과 교통
+@title words.2|Health and the body|Gesundheit und Körper|健康和身体|健康と体|건강과 몸
+@title words.3|Shopping, money and services|Einkaufen, Geld und Dienstleistungen|购物、钱和日常服务|買い物・お金・サービス|쇼핑, 돈, 서비스
+@title words.4|Work and school|Arbeit und Schule|工作和学校|仕事と学校|일과 학교
+@title words.5|Home, town and nature|Wohnen, Stadt und Natur|家、城镇和大自然|家・町・自然|집, 동네, 자연
+@title words.6|Useful verbs, adjectives, adverbs and linking words|Nützliche Verben, Adjektive, Adverbien und Bindewörter|常用动词、形容词、副词和连接词|よく使う動詞・形容詞・副詞・つなぎの言葉|자주 쓰는 동사, 형용사, 부사, 연결어
+@goal words.1|l'aller simple, l'aller-retour|Stations and airports speak their own language, and every sign and screen uses it: {ex}, la voie, l'embarquement. With these 50 words you can book, travel and find your way.|Bahnhöfe und Flughäfen haben ihre eigene Sprache, und jedes Schild und jede Anzeige benutzt sie: {ex}, la voie, l'embarquement. Mit diesen 50 Wörtern kannst du buchen, reisen und dich zurechtfinden.|火车站和机场有自己的一套用语，每块指示牌、每块屏幕都在用：{ex}、la voie、l'embarquement。学会这50个词，订票、出行、找路都不成问题。|駅や空港には独自の言葉があり、どの標識や画面にも出てきます：{ex}、la voie、l'embarquement。この50語があれば、予約も移動も道探しもできます。|역과 공항에는 그곳만의 말이 있고, 모든 표지판과 화면에 나와요: {ex}, la voie, l'embarquement. 이 50개 단어면 예약하고, 이동하고, 길을 찾을 수 있어요.|Recognise and type 50 words for tickets, stations, airports, roads and holidays.|50 Wörter für Fahrkarten, Bahnhöfe, Flughäfen, Straßen und Urlaub erkennen und schreiben.|认出并输入50个关于车票、车站、机场、道路和度假的词。|切符、駅、空港、道路、休暇についての50語を見分け、入力できます。|표, 역, 공항, 도로, 휴가에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|le dos, la gorge, le genou|French says where it hurts with avoir mal à and a part of the body: j'ai mal au dos. Learn the body and the words of the doctor's and the pharmacy, and you can explain the problem: {ex}.|Auf Französisch sagt man mit avoir mal à und einem Körperteil, wo es wehtut: j'ai mal au dos. Lern den Körper und die Wörter für Arztpraxis und Apotheke, dann kannst du das Problem erklären: {ex}.|法语用 avoir mal à 加身体部位来说哪里疼：j'ai mal au dos（我背疼）。学会身体部位和看病、买药的词，就能把问题说清楚：{ex}。|フランス語では、avoir mal à ＋体の部分で痛いところを言います：j'ai mal au dos（背中が痛い）。体の言葉と病院・薬局の言葉を覚えれば、症状を説明できます：{ex}。|프랑스어는 avoir mal à + 신체 부위로 어디가 아픈지 말해요: j'ai mal au dos(등이 아파요). 몸과 병원, 약국 단어를 익히면 증상을 설명할 수 있어요: {ex}.|Recognise and type 50 words for the body, illness, medicine and the doctor's.|50 Wörter für den Körper, Krankheiten, Medikamente und den Arztbesuch erkennen und schreiben.|认出并输入50个关于身体、疾病、药品和看病的词。|体、病気、薬、病院についての50語を見分け、入力できます。|몸, 질병, 약, 병원에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.3|les soldes, la caisse|Shops, banks and the post office: {ex} and the other words here are on every receipt, sign and screen you meet when you pay, send or take something back.|Geschäfte, Bank und Post: {ex} und die anderen Wörter hier stehen auf jedem Kassenbon, jedem Schild und jedem Bildschirm, wenn du bezahlst, etwas verschickst oder zurückbringst.|商店、银行和邮局：{ex} 和这里的其他词，在你付款、寄东西或退货时，会出现在每张小票、每块牌子和每个屏幕上。|店、銀行、郵便局。{ex} などここにある言葉は、支払い、発送、返品のときに、レシートや表示や画面で必ず目にします。|가게, 은행, 우체국. {ex}를 비롯한 여기 단어들은 계산하거나 물건을 보내거나 반품할 때 영수증, 안내판, 화면에서 꼭 보게 돼요.|Recognise and type 50 words for shops, prices, paying, the bank and the post office.|50 Wörter für Geschäfte, Preise, das Bezahlen, die Bank und die Post erkennen und schreiben.|认出并输入50个关于商店、价格、付款、银行和邮局的词。|店、値段、支払い、銀行、郵便局についての50語を見分け、入力できます。|가게, 가격, 계산, 은행, 우체국에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|le collège, le lycée|French school words are false friends: {ex} are not a college and a lycée of your own country but the two stages of secondary school, from 11 to 15 and from 15 to 18. Here are the words for jobs, the office and studies.|Französische Schulwörter sind falsche Freunde: {ex} sind die zwei Stufen der weiterführenden Schule, von 11 bis 15 und von 15 bis 18, und le collège ist kein College. Hier sind die Wörter für Berufe, Büro und Studium.|法国的学校词容易误解：{ex} 是中学的两个阶段，分别是11到15岁和15到18岁，collège 不是“学院”。这里还有职业、办公室和学业的词。|フランスの学校の言葉は勘違いしやすいものです。{ex} は中等教育の二つの段階で、11〜15歳と15〜18歳。collège は「カレッジ」ではありません。仕事、オフィス、勉強の言葉もここで覚えます。|프랑스의 학교 단어는 헷갈리기 쉬워요. {ex}는 중등 교육의 두 단계로, 11~15세와 15~18세예요. collège는 '칼리지'가 아니에요. 직업, 사무실, 공부에 관한 단어도 여기서 배워요.|Recognise and type 50 words for jobs, the office, school and studies.|50 Wörter für Berufe, das Büro, die Schule und das Studium erkennen und schreiben.|认出并输入50个关于职业、办公室、学校和学业的词。|職業、オフィス、学校、勉強についての50語を見分け、入力できます。|직업, 사무실, 학교, 공부에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.5|la rivière, le fleuve|French sometimes has two words where you have one: {ex} are both rivers, but only a fleuve flows into the sea, like the Seine and the Loire. Learn the words for your building, the town and the countryside.|Das Französische hat manchmal zwei Wörter, wo du eins hast: {ex} sind beide Flüsse, aber nur ein fleuve mündet ins Meer, wie die Seine und die Loire. Lern die Wörter für dein Haus, die Stadt und das Land.|法语有时用两个词说一样东西：{ex} 都是“河”，但只有 fleuve 流入大海，比如塞纳河和卢瓦尔河。来学住房、城镇和乡村的词吧。|フランス語では一つのものに二つの言葉があることがあります。{ex} はどちらも川ですが、海に注ぐのは fleuve だけです（セーヌ川、ロワール川など）。建物、町、田舎の言葉を覚えましょう。|프랑스어는 가끔 한 가지를 두 단어로 말해요. {ex}는 둘 다 강이지만, 바다로 흘러가는 건 fleuve뿐이에요(센강, 루아르강). 집, 도시, 시골에 관한 단어를 익혀요.|Recognise and type 50 words for the home, the town, the countryside, animals and the weather.|50 Wörter für Wohnung, Stadt, Land, Tiere und Wetter erkennen und schreiben.|认出并输入50个关于住房、城镇、乡村、动物和天气的词。|住まい、町、田舎、動物、天気についての50語を見分け、入力できます。|집, 도시, 시골, 동물, 날씨에 관한 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.6|d'abord, ensuite, enfin|Short words carry a story: {ex} put it in order, and parce que, donc and pourtant link it. With these verbs, adjectives and adverbs your French sounds like A2.|Kurze Wörter tragen eine Geschichte: {ex} bringen sie in eine Reihenfolge, und parce que, donc und pourtant verbinden sie. Mit diesen Verben, Adjektiven und Adverbien klingt dein Französisch nach A2.|短短的词撑起整个故事：{ex} 给事情排好顺序，parce que、donc 和 pourtant 把句子连起来。学会这些动词、形容词和副词，你的法语就有A2的样子了。|短い言葉が話を運びます。{ex} で順序を示し、parce que・donc・pourtant でつなぎます。この動詞・形容詞・副詞で、フランス語がA2らしくなります。|짧은 단어가 이야기를 이끌어요. {ex}로 순서를 정하고, parce que, donc, pourtant으로 이어요. 이 동사, 형용사, 부사로 프랑스어가 A2답게 들려요.|Recognise and type 50 everyday verbs, adjectives, adverbs and linking words.|50 alltägliche Verben, Adjektive, Adverbien und Bindewörter erkennen und schreiben.|认出并输入50个常用的动词、形容词、副词和连接词。|よく使う動詞・形容詞・副詞・つなぎの言葉50語を見分け、入力できます。|자주 쓰는 동사, 형용사, 부사, 연결어 50개를 알아보고 입력할 수 있어요.
+words.1|[le voyage]|journey, trip|die Reise|旅行，旅程|旅行、旅|여행
+words.1|[les vacances]|holidays (always plural)|die Ferien, der Urlaub (immer Plural)|假期（总用复数）|休暇、バカンス（常に複数形）|휴가, 방학 (항상 복수형)
+words.1|[le passeport]|passport|der Reisepass|护照|パスポート|여권
+words.1|[la carte d'identité]|identity card|der Personalausweis|身份证|身分証明書|신분증
+words.1|[la valise]|suitcase|der Koffer|行李箱|スーツケース|여행 가방
+words.1|[les bagages]|luggage|das Gepäck|行李|荷物|짐
+words.1|[le sac à dos]|backpack, rucksack|der Rucksack|双肩背包|リュックサック|배낭
+words.1|[le vol]|flight|der Flug|航班|（飛行機の）便、フライト|항공편, 비행
+words.1|[la compagnie aérienne]|airline|die Fluggesellschaft|航空公司|航空会社|항공사
+words.1|[l'embarquement]|boarding (m.)|das Boarding, das Einsteigen (m.)|登机（阳性）|搭乗（男性名詞）|탑승 (남성 명사)
+words.1|[la porte d'embarquement]|(departure) gate|das Gate, der Flugsteig|登机口|搭乗口、ゲート|탑승구
+words.1|[la carte d'embarquement]|boarding pass|die Bordkarte|登机牌|搭乗券|탑승권
+words.1|[la douane]|customs|der Zoll|海关|税関|세관
+words.1|[le retard]|delay|die Verspätung|晚点，延误|遅れ、遅延|지연
+words.1|[annulé]|cancelled|gestrichen, abgesagt|被取消的|欠航の、中止になった|취소된
+words.1|[la correspondance]|connection (train, flight)|der Anschluss (Zug, Flug)|换乘，转机|乗り継ぎ、乗り換え|환승, 연결편
+words.1|[la gare routière]|bus station, coach station|der Busbahnhof|长途汽车站|バスターミナル|버스 터미널
+words.1|[le car]|coach|der Reisebus, der Fernbus|长途大巴|長距離バス、観光バス|시외버스, 관광버스
+words.1|[la voie]|track, platform (at a station)|das Gleis|（火车站的）站台，轨道|（駅の）番線|(역의) 선로, 승강장
+words.1|[le siège]|seat|der Sitz, der Sitzplatz|座位|座席|좌석
+words.1|[l'aller simple]|single, one-way ticket (m.)|die einfache Fahrt (m.)|单程票（阳性）|片道切符（男性名詞）|편도표 (남성 명사)
+words.1|[l'aller-retour]|return ticket, round trip (m.)|die Hin- und Rückfahrt (m.)|往返票（阳性）|往復切符（男性名詞）|왕복표 (남성 명사)
+words.1|[le tarif]|fare, rate|der Tarif, der Fahrpreis|票价，价格|料金|요금
+words.1|[la réservation]|booking, reservation|die Reservierung, die Buchung|预订（名词）|予約|예약
+words.1|[réserver]|to book, to reserve|reservieren, buchen|预订（动词）|予約する|예약하다
+words.1|[valider]|to validate (a ticket)|(einen Fahrschein) entwerten|（上车时）验票，刷票|（切符を）改札機に通す、タッチする|(표를) 찍다, 개찰하다
+words.1|[le contrôleur]|ticket inspector|der Kontrolleur, der Schaffner|查票员|検札係、車掌|검표원
+words.1|[le conducteur]|driver|der Fahrer|司机|運転手|운전자, 기사
+words.1|[le permis de conduire]|driving licence|der Führerschein|驾照|運転免許証|운전면허증
+words.1|[l'autoroute]|motorway (f.)|die Autobahn (f.)|高速公路（阴性）|高速道路（女性名詞）|고속도로 (여성 명사)
+words.1|[le péage]|toll, tollbooth|die Maut, die Mautstelle|收费站；过路费|料金所、通行料|톨게이트, 통행료
+words.1|[l'essence]|petrol (f.)|das Benzin (f.)|汽油（阴性）|ガソリン（女性名詞）|휘발유 (여성 명사)
+words.1|[la station-service]|petrol station|die Tankstelle|加油站|ガソリンスタンド|주유소
+words.1|[le parking]|car park|der Parkplatz, das Parkhaus|停车场|駐車場|주차장
+words.1|[le feu rouge]|red light|die rote Ampel|红灯|赤信号|빨간불
+words.1|[le carrefour]|crossroads, junction|die Kreuzung|十字路口|交差点|교차로, 사거리
+words.1|[le rond-point]|roundabout|der Kreisverkehr|环岛|ロータリー、環状交差点|로터리, 회전 교차로
+words.1|[le trottoir]|pavement|der Gehweg, der Bürgersteig|人行道|歩道|인도, 보도
+words.1|[le passage piéton]|pedestrian crossing|der Zebrastreifen|人行横道|横断歩道|횡단보도
+words.1|[l'embouteillage]|traffic jam (m.)|der Stau (m.)|堵车（阳性）|渋滞（男性名詞）|교통 체증 (남성 명사)
+words.1|[le port]|port, harbour|der Hafen|港口|港|항구
+words.1|[le ferry]|ferry|die Fähre|渡轮|フェリー|페리, 여객선
+words.1|[l'office de tourisme]|tourist office (m.)|die Touristeninformation (m.)|旅游咨询处（阳性）|観光案内所（男性名詞）|관광 안내소 (남성 명사)
+words.1|[la visite guidée]|guided tour|die Führung|有导游的参观|ガイドツアー|가이드 투어
+words.1|[le séjour]|stay|der Aufenthalt|逗留，停留期间|滞在|체류, 머무름
+words.1|[l'auberge de jeunesse]|youth hostel (f.)|die Jugendherberge (f.)|青年旅舍（阴性）|ユースホステル（女性名詞）|유스호스텔 (여성 명사)
+words.1|[le camping]|campsite; camping|der Campingplatz; das Camping|露营地；露营|キャンプ場、キャンプ|캠핑장; 캠핑
+words.1|[louer]|to rent, to hire|mieten|租|（お金を払って）借りる、レンタルする|빌리다, 렌트하다
+words.1|[atterrir]|to land|landen|降落|着陸する|착륙하다
+words.1|[décoller]|to take off|starten, abheben|起飞|離陸する|이륙하다
+words.2|[le corps]|body|der Körper|身体|体|몸
+words.2|[le visage]|face|das Gesicht|脸|顔|얼굴
+words.2|[les cheveux]|hair|die Haare|头发|髪の毛|머리카락
+words.2|[l'œil]|eye (m.); plural les yeux|das Auge (m.); Plural les yeux|眼睛（阳性）；复数是 les yeux|目（男性名詞）、複数形は les yeux|눈 (남성 명사); 복수형은 les yeux
+words.2|[l'oreille]|ear (f.)|das Ohr (f.)|耳朵（阴性）|耳（女性名詞）|귀 (여성 명사)
+words.2|[la bouche]|mouth|der Mund|嘴|口|입
+words.2|[la dent]|tooth|der Zahn|牙齿|歯|이, 치아
+words.2|[le cou]|neck|der Hals, der Nacken|脖子|首|목
+words.2|[la gorge]|throat|die Kehle, der Rachen|嗓子，喉咙|のど|목구멍
+words.2|[l'épaule]|shoulder (f.)|die Schulter (f.)|肩膀（阴性）|肩（女性名詞）|어깨 (여성 명사)
+words.2|[le bras]|arm|der Arm|胳膊|腕|팔
+words.2|[la main]|hand|die Hand|手|手|손
+words.2|[le doigt]|finger|der Finger|手指|指|손가락
+words.2|[le dos]|back|der Rücken|背，后背|背中|등
+words.2|[le ventre]|stomach, belly|der Bauch|肚子|お腹|배
+words.2|[la jambe]|leg|das Bein|腿|脚（もも・すね）|다리
+words.2|[le genou]|knee|das Knie|膝盖|ひざ|무릎
+words.2|[le pied]|foot|der Fuß|脚|足（足首から先）|발
+words.2|[le cœur]|heart|das Herz|心脏|心臓|심장
+words.2|[la peau]|skin|die Haut|皮肤|肌、皮膚|피부
+words.2|[la santé]|health|die Gesundheit|健康|健康|건강
+words.2|[malade]|ill, sick|krank|生病的|病気の|아픈, 병이 난
+words.2|[en forme]|fit, in good shape|fit, in Form|身体好，状态好|元気な、体調がいい|컨디션이 좋은
+words.2|[la douleur]|pain|der Schmerz|疼痛|痛み|통증
+words.2|[avoir mal à]|to have a pain in, to hurt|Schmerzen haben an, wehtun|（某处）疼|〜が痛い|~이/가 아프다
+words.2|[la fièvre]|fever, temperature|das Fieber|发烧|熱|열
+words.2|[la toux]|cough|der Husten|咳嗽（名词）|せき|기침
+words.2|[tousser]|to cough|husten|咳嗽（动词）|せきをする|기침하다
+words.2|[le rhume]|cold|die Erkältung, der Schnupfen|感冒|風邪|감기
+words.2|[la grippe]|flu|die Grippe|流感|インフルエンザ|독감
+words.2|[l'allergie]|allergy (f.)|die Allergie (f.)|过敏（阴性）|アレルギー（女性名詞）|알레르기 (여성 명사)
+words.2|[se blesser]|to hurt oneself, to get injured|sich verletzen|受伤|けがをする|다치다
+words.2|[la blessure]|injury, wound|die Verletzung, die Wunde|伤，伤口|けが、傷|부상, 상처
+words.2|[le pansement]|plaster, dressing|das Pflaster, der Verband|创可贴；绷带|ばんそうこう、包帯|반창고, 붕대
+words.2|[le médicament]|medicine, drug|das Medikament|药|薬|약
+words.2|[le comprimé]|tablet, pill|die Tablette|药片|錠剤|알약
+words.2|[l'ordonnance]|prescription (f.)|das Rezept (f.)|处方（阴性）|処方箋（女性名詞）|처방전 (여성 명사)
+words.2|[le rendez-vous]|appointment|der Termin|预约；约会|予約、約束|예약, 약속
+words.2|[le cabinet médical]|doctor's surgery|die Arztpraxis|诊所|診療所、クリニック|의원, 진료실
+words.2|[le dentiste]|dentist|der Zahnarzt|牙医|歯医者|치과 의사
+words.2|[le pharmacien]|pharmacist|der Apotheker|药剂师|薬剤師|약사
+words.2|[les urgences]|A&E, emergency department|die Notaufnahme|急诊室|救急外来|응급실
+words.2|[l'ambulance]|ambulance (f.)|der Krankenwagen (f.)|救护车（阴性）|救急車（女性名詞）|구급차 (여성 명사)
+words.2|[guérir]|to get better; to cure|gesund werden; heilen|痊愈；治好|治る；治す|낫다; 치료하다
+words.2|[se reposer]|to rest|sich ausruhen|休息|休む|쉬다
+words.2|[respirer]|to breathe|atmen|呼吸|息をする|숨 쉬다
+words.2|[le sang]|blood|das Blut|血|血|피
+words.2|[enceinte]|pregnant|schwanger|怀孕的|妊娠している|임신한
+words.2|[le régime]|diet|die Diät|节食，饮食控制|ダイエット、食事制限|다이어트, 식이 요법
+words.2|[l'assurance maladie]|health insurance (f.)|die Krankenversicherung (f.)|医疗保险（阴性）|健康保険（女性名詞）|건강 보험 (여성 명사)
+words.3|[les courses]|shopping (for food), errands|die Einkäufe|（日常）买东西|（日々の）買い物|장보기
+words.3|[le centre commercial]|shopping centre|das Einkaufszentrum|购物中心|ショッピングセンター|쇼핑센터
+words.3|[la boutique]|(small) shop, boutique|der Laden, die Boutique|小店|（小さな）店、ブティック|가게, 상점
+words.3|[le vendeur]|shop assistant|der Verkäufer|售货员|店員|점원
+words.3|[le client]|customer|der Kunde|顾客|客|손님, 고객
+words.3|[la caisse]|checkout, till|die Kasse|收银台|レジ|계산대
+words.3|[le ticket de caisse]|receipt|der Kassenbon|购物小票|レシート|영수증
+words.3|[le prix]|price|der Preis|价格|値段、価格|가격
+words.3|[la réduction]|discount|die Ermäßigung, der Rabatt|折扣|割引|할인
+words.3|[les soldes]|the sales|der Schlussverkauf, der Sale|打折季，大减价|（バーゲン）セール|바겐세일, 세일 기간
+words.3|[le rayon]|department, aisle|die Abteilung, das Regal|（商店的）货架区，柜台|売り場|매장 코너, 진열대
+words.3|[la taille]|size (clothes)|die Größe (Kleidung)|（衣服的）尺码|（服の）サイズ|(옷) 사이즈
+words.3|[la pointure]|shoe size|die Schuhgröße|鞋码|靴のサイズ|신발 사이즈
+words.3|[essayer]|to try on; to try|anprobieren; versuchen|试穿；尝试|試着する；試す|입어 보다; 해 보다
+words.3|[la cabine d'essayage]|fitting room|die Umkleidekabine|试衣间|試着室|탈의실
+words.3|[rembourser]|to refund, to pay back|erstatten, zurückzahlen|退款；还钱|返金する、払い戻す|환불하다; 갚다
+words.3|[échanger]|to exchange|umtauschen|换，调换|交換する|교환하다
+words.3|[coûter]|to cost|kosten|值（多少钱）|（値段が）かかる|(값이) 나가다, 들다
+words.3|[bon marché]|cheap|billig, günstig|便宜|安い|싸다
+words.3|[gratuit]|free (of charge)|kostenlos, gratis|免费的|無料の|무료의
+words.3|[la monnaie]|change, coins|das Kleingeld, das Wechselgeld|零钱|小銭、おつり|잔돈, 거스름돈
+words.3|[les espèces]|cash|das Bargeld|现金|現金|현금
+words.3|[la carte bancaire]|bank card|die Bankkarte|银行卡|キャッシュカード、デビットカード|은행 카드
+words.3|[le distributeur]|cash machine, ATM|der Geldautomat|自动取款机|ATM、現金自動預払機|현금 인출기
+words.3|[le compte]|account|das Konto|账户|口座|계좌
+words.3|[retirer]|to withdraw (money)|abheben|取（钱）|（お金を）引き出す|(돈을) 찾다, 인출하다
+words.3|[dépenser]|to spend|ausgeben|花（钱）|（お金を）使う|(돈을) 쓰다
+words.3|[économiser]|to save (money)|sparen|攒钱，节省|節約する、貯める|절약하다, 모으다
+words.3|[la facture]|bill, invoice|die Rechnung|账单，发票|請求書|청구서
+words.3|[le loyer]|rent|die Miete|房租|家賃|월세, 집세
+words.3|[emprunter]|to borrow|(sich) ausleihen|借（进来）|借りる|빌리다
+words.3|[prêter]|to lend|leihen, verleihen|借给，借出|貸す|빌려주다
+words.3|[le colis]|parcel|das Paket|包裹|小包|소포
+words.3|[la lettre]|letter|der Brief|信|手紙|편지
+words.3|[le timbre]|stamp|die Briefmarke|邮票|切手|우표
+words.3|[l'enveloppe]|envelope (f.)|der Umschlag (f.)|信封（阴性）|封筒（女性名詞）|봉투 (여성 명사)
+words.3|[envoyer]|to send|schicken|寄，发|送る|보내다
+words.3|[la boîte aux lettres]|letterbox, postbox|der Briefkasten|信箱，邮筒|郵便受け、ポスト|우편함, 우체통
+words.3|[le coiffeur]|hairdresser|der Friseur|理发师|美容師、理容師|미용사
+words.3|[le pressing]|dry cleaner's|die Reinigung|干洗店|クリーニング店|세탁소
+words.3|[la librairie]|bookshop|die Buchhandlung|书店|書店|서점
+words.3|[la boucherie]|butcher's|die Metzgerei|肉店|肉屋|정육점
+words.3|[l'épicerie]|grocer's, corner shop (f.)|der Lebensmittelladen (f.)|食品杂货店（阴性）|食料品店（女性名詞）|식료품점 (여성 명사)
+words.3|[le kilo]|kilo|das Kilo|公斤|キロ|킬로그램
+words.3|[le paquet]|packet|die Packung, das Päckchen|包，盒|パック、包み|봉지, 갑
+words.3|[la commande]|order|die Bestellung|订单|注文|주문
+words.3|[commander]|to order|bestellen|订购；点（菜）|注文する|주문하다
+words.3|[livrer]|to deliver|liefern|送货|配達する|배달하다
+words.3|[la livraison]|delivery|die Lieferung|送货，配送|配達|배달, 배송
+words.3|[en ligne]|online|online|在线|オンラインで|온라인으로
+words.4|[l'entreprise]|company, firm (f.)|das Unternehmen, die Firma (f.)|公司，企业（阴性）|会社、企業（女性名詞）|회사, 기업 (여성 명사)
+words.4|[le bureau]|office; desk|das Büro; der Schreibtisch|办公室；书桌|オフィス、事務所；机|사무실; 책상
+words.4|[le collègue]|colleague|der Kollege|同事|同僚|동료
+words.4|[le chef]|boss|der Chef|老板，上司|上司、ボス|상사
+words.4|[l'employé]|employee (m.)|der Angestellte (m.)|职员（阳性）|社員、従業員（男性名詞）|직원 (남성 명사)
+words.4|[le salaire]|salary, pay|das Gehalt, der Lohn|工资|給料|월급, 급여
+words.4|[le contrat]|contract|der Vertrag|合同|契約|계약
+words.4|[l'emploi]|job, employment (m.)|die Stelle, die Beschäftigung (m.)|工作，就业（阳性）|職、雇用（男性名詞）|일자리, 고용 (남성 명사)
+words.4|[le chômage]|unemployment|die Arbeitslosigkeit|失业|失業|실업
+words.4|[le CV]|CV|der Lebenslauf|简历|履歴書|이력서
+words.4|[l'entretien]|interview (m.)|das Vorstellungsgespräch (m.)|面试（阳性）|面接（男性名詞）|면접 (남성 명사)
+words.4|[la réunion]|meeting|die Besprechung, die Sitzung|会议|会議|회의
+words.4|[le projet]|project; plan|das Projekt; der Plan|项目；计划|プロジェクト；計画|프로젝트; 계획
+words.4|[le rapport]|report|der Bericht|报告|報告書|보고서
+words.4|[le dossier]|file|die Akte, der Vorgang|档案，案卷|書類、案件|서류, 사안
+words.4|[l'imprimante]|printer (f.)|der Drucker (f.)|打印机（阴性）|プリンター（女性名詞）|프린터 (여성 명사)
+words.4|[le congé]|leave, time off|freie Tage (von der Arbeit)|假，休假|（仕事の）休み|(직장의) 휴가, 휴무
+words.4|[le télétravail]|working from home, remote work|das Homeoffice|远程办公|在宅勤務、テレワーク|재택근무
+words.4|[embaucher]|to hire, to take on|einstellen|雇用，招聘|雇う、採用する|채용하다
+words.4|[démissionner]|to resign|kündigen|辞职|辞職する、仕事を辞める|사직하다, 회사를 그만두다
+words.4|[gagner]|to earn; to win|verdienen; gewinnen|挣（钱）；赢|稼ぐ；勝つ|(돈을) 벌다; 이기다
+words.4|[l'usine]|factory (f.)|die Fabrik (f.)|工厂（阴性）|工場（女性名詞）|공장 (여성 명사)
+words.4|[le métier]|trade, occupation|der Beruf|职业，行当|職業、仕事|직업
+words.4|[l'ingénieur]|engineer (m.)|der Ingenieur (m.)|工程师（阳性）|エンジニア、技師（男性名詞）|엔지니어 (남성 명사)
+words.4|[l'avocat]|lawyer (m.)|der Anwalt (m.)|律师（阳性）|弁護士（男性名詞）|변호사 (남성 명사)
+words.4|[le cuisinier]|cook|der Koch|厨师|料理人、コック|요리사
+words.4|[l'agriculteur]|farmer (m.)|der Landwirt (m.)|农民（阳性）|農業経営者、農家の人（男性名詞）|농부 (남성 명사)
+words.4|[le facteur]|postman, postal worker|der Briefträger|邮递员|郵便配達員|집배원
+words.4|[le policier]|police officer|der Polizist|警察|警察官|경찰관
+words.4|[l'université]|university (f.)|die Universität (f.)|大学（阴性）|大学（女性名詞）|대학교 (여성 명사)
+words.4|[le collège]|secondary school (ages 11 to 15)|die weiterführende Schule (11 bis 15 Jahre)|初中|中学校|중학교
+words.4|[le lycée]|secondary school (ages 15 to 18)|die gymnasiale Oberstufe (15 bis 18 Jahre)|高中|高校|고등학교
+words.4|[la classe]|class; classroom|die Klasse; das Klassenzimmer|班；教室|クラス；教室|반; 교실
+words.4|[le cours]|lesson, class, course|der Unterricht, die Stunde, der Kurs|课|授業、講座|수업, 강좌
+words.4|[l'élève]|pupil (m. or f.)|der Schüler, die Schülerin (m. oder f.)|中小学生（阳性或阴性）|生徒（男性名詞・女性名詞）|(초중고) 학생 (남성·여성 명사)
+words.4|[le cahier]|exercise book|das Heft|练习本|ノート|공책
+words.4|[les devoirs]|homework|die Hausaufgaben|作业|宿題|숙제
+words.4|[l'examen]|exam (m.)|die Prüfung (m.)|考试（阳性）|試験（男性名詞）|시험 (남성 명사)
+words.4|[réussir]|to pass (an exam); to succeed|(eine Prüfung) bestehen; Erfolg haben|通过（考试）；成功|（試験に）合格する；成功する|(시험에) 붙다; 성공하다
+words.4|[échouer]|to fail|durchfallen, scheitern|没通过；失败|（試験に）落ちる；失敗する|(시험에) 떨어지다; 실패하다
+words.4|[la note]|mark, grade|die Note|分数，成绩|点数、成績|점수, 성적
+words.4|[le diplôme]|diploma, qualification|das Diplom, der Abschluss|文凭，学位证书|卒業証書、資格|졸업장, 학위
+words.4|[les études]|studies|das Studium|学业|学業、（大学などでの）勉強|학업, 공부
+words.4|[apprendre]|to learn; to teach|lernen; beibringen|学习；教|学ぶ；教える|배우다; 가르치다
+words.4|[expliquer]|to explain|erklären|解释|説明する|설명하다
+words.4|[la question]|question|die Frage|问题|質問|질문
+words.4|[la réponse]|answer|die Antwort|回答|答え|대답
+words.4|[le dictionnaire]|dictionary|das Wörterbuch|词典|辞書|사전
+words.4|[la bibliothèque]|library|die Bibliothek|图书馆|図書館|도서관
+words.4|[le stage]|internship, work placement|das Praktikum|实习|インターンシップ、研修|인턴십, 실습
+words.5|[le propriétaire]|owner, landlord|der Eigentümer, der Vermieter|房东；业主|大家、持ち主|집주인, 소유자
+words.5|[le locataire]|tenant|der Mieter|房客，租户|借り主、入居者|세입자
+words.5|[déménager]|to move (house)|umziehen|搬家|引っ越す|이사하다
+words.5|[l'immeuble]|block of flats, building (m.)|das Wohnhaus, das Gebäude (m.)|楼房（阳性）|建物、マンション（男性名詞）|건물, 아파트 건물 (남성 명사)
+words.5|[l'étage]|floor, storey (m.)|das Stockwerk (m.)|楼层（阳性）|階（男性名詞）|층 (남성 명사)
+words.5|[le rez-de-chaussée]|ground floor|das Erdgeschoss|一楼（底层）|1階|1층
+words.5|[le balcon]|balcony|der Balkon|阳台|バルコニー、ベランダ|발코니
+words.5|[la cave]|cellar|der Keller|地下室|地下室、地下倉庫|지하실
+words.5|[le grenier]|attic, loft|der Dachboden|阁楼|屋根裏部屋|다락방
+words.5|[le toit]|roof|das Dach|屋顶|屋根|지붕
+words.5|[le chauffage]|heating|die Heizung|暖气|暖房|난방
+words.5|[la machine à laver]|washing machine|die Waschmaschine|洗衣机|洗濯機|세탁기
+words.5|[le four]|oven|der Backofen|烤箱|オーブン|오븐
+words.5|[le lave-vaisselle]|dishwasher|die Spülmaschine|洗碗机|食器洗い機|식기세척기
+words.5|[le ménage]|housework, cleaning|der Haushalt, das Putzen|家务，打扫|家事、掃除|집안일, 청소
+words.5|[la poubelle]|bin|der Mülleimer|垃圾桶|ごみ箱|쓰레기통
+words.5|[ranger]|to tidy (up), to put away|aufräumen|收拾，整理|片付ける|정리하다
+words.5|[la mairie]|town hall|das Rathaus|市政厅|市役所、町役場|시청
+words.5|[le commissariat]|police station|die Polizeiwache|警察局|警察署|경찰서
+words.5|[la piscine]|swimming pool|das Schwimmbad|游泳池|プール|수영장
+words.5|[le stade]|stadium|das Stadion|体育场|スタジアム、競技場|경기장
+words.5|[le château]|castle, chateau|das Schloss, die Burg|城堡|城|성
+words.5|[la banlieue]|suburbs|der Vorort, die Vorstadt|郊区|郊外|교외
+words.5|[la campagne]|countryside|das Land (nicht die Stadt)|乡下，农村|田舎|시골
+words.5|[la mer]|sea|das Meer|大海|海|바다
+words.5|[la plage]|beach|der Strand|海滩|海辺、ビーチ|해변
+words.5|[la colline]|hill|der Hügel|小山，丘陵|丘|언덕
+words.5|[le lac]|lake|der See|湖|湖|호수
+words.5|[la rivière]|river|der Fluss|河（流入别的河）|川|강, 하천
+words.5|[le fleuve]|(large) river flowing into the sea|der Strom (mündet ins Meer)|大河（流入大海）|大河（海に注ぐ川）|(바다로 흐르는) 큰 강
+words.5|[l'île]|island (f.)|die Insel (f.)|岛（阴性）|島（女性名詞）|섬 (여성 명사)
+words.5|[le bois]|wood (small forest); wood (material)|der Wald, das Wäldchen; das Holz|树林；木头|林、森；木材|숲; 나무(재료)
+words.5|[l'arbre]|tree (m.)|der Baum (m.)|树（阳性）|木（男性名詞）|나무 (남성 명사)
+words.5|[l'herbe]|grass (f.)|das Gras (f.)|草（阴性）|草（女性名詞）|풀 (여성 명사)
+words.5|[la plante]|plant|die Pflanze|植物|植物|식물
+words.5|[l'animal]|animal (m.)|das Tier (m.)|动物（阳性）|動物（男性名詞）|동물 (남성 명사)
+words.5|[l'oiseau]|bird (m.)|der Vogel (m.)|鸟（阳性）|鳥（男性名詞）|새 (남성 명사)
+words.5|[le chien]|dog|der Hund|狗|犬|개
+words.5|[la vache]|cow|die Kuh|奶牛|牛（雌牛）|소, 암소
+words.5|[le cheval]|horse|das Pferd|马|馬|말
+words.5|[le ciel]|sky|der Himmel|天空|空|하늘
+words.5|[le nuage]|cloud|die Wolke|云|雲|구름
+words.5|[la pluie]|rain|der Regen|雨|雨|비
+words.5|[l'orage]|thunderstorm (m.)|das Gewitter (m.)|雷雨（阳性）|雷雨（男性名詞）|뇌우 (남성 명사)
+words.5|[la température]|temperature|die Temperatur|温度，气温|気温、温度|기온, 온도
+words.5|[le paysage]|landscape, scenery|die Landschaft|风景|景色|풍경
+words.5|[la nature]|nature|die Natur|大自然|自然|자연
+words.5|[l'environnement]|environment (m.)|die Umwelt (m.)|环境（阳性）|環境（男性名詞）|환경 (남성 명사)
+words.5|[recycler]|to recycle|recyceln|回收利用|リサイクルする|재활용하다
+words.5|[la région]|region|die Region|地区|地方、地域|지역
+words.6|[oublier]|to forget|vergessen|忘记|忘れる|잊다
+words.6|[se souvenir de]|to remember|sich erinnern an|记得，想起|覚えている、思い出す|기억하다
+words.6|[décider]|to decide|entscheiden, beschließen|决定|決める|결정하다
+words.6|[choisir]|to choose|wählen, aussuchen|选择|選ぶ|고르다
+words.6|[finir]|to finish|beenden, fertig machen|结束，做完|終える|끝내다
+words.6|[commencer]|to begin, to start|anfangen, beginnen|开始|始める、始まる|시작하다
+words.6|[continuer]|to continue, to carry on|weitermachen, fortsetzen|继续|続ける|계속하다
+words.6|[arrêter]|to stop|aufhören, anhalten|停止，停下|止める、やめる|멈추다, 그만두다
+words.6|[montrer]|to show|zeigen|给…看|見せる|보여 주다
+words.6|[raconter]|to tell (a story)|erzählen|讲（故事、经过）|（出来事を）話す、語る|이야기하다
+words.6|[demander]|to ask|fragen, bitten|问；请求|たずねる、頼む|묻다; 부탁하다
+words.6|[répondre]|to answer, to reply|antworten|回答|答える|대답하다
+words.6|[aider]|to help|helfen|帮助|手伝う、助ける|돕다
+words.6|[rencontrer]|to meet|treffen, kennenlernen|遇见，结识|会う、出会う|만나다
+words.6|[rester]|to stay|bleiben|待，留下|とどまる、いる|머무르다
+words.6|[rentrer]|to go home, to come back|nach Hause gehen, zurückkommen|回家，回来|帰る|돌아가다, 귀가하다
+words.6|[tomber]|to fall|fallen, hinfallen|掉，摔倒|落ちる、転ぶ|떨어지다, 넘어지다
+words.6|[mettre]|to put; to put on (clothes)|legen, stellen; anziehen|放；穿|置く；着る|놓다; 입다
+words.6|[recevoir]|to receive, to get|bekommen, erhalten|收到|受け取る|받다
+words.6|[se dépêcher]|to hurry|sich beeilen|赶快|急ぐ|서두르다
+words.6|[s'inquiéter]|to worry|sich Sorgen machen|担心|心配する|걱정하다
+words.6|[triste]|sad|traurig|难过|悲しい|슬픈
+words.6|[inquiet]|worried|besorgt|担心的|心配な|걱정하는
+words.6|[prêt]|ready|bereit, fertig|准备好的|準備ができた|준비된
+words.6|[pressé]|in a hurry|in Eile|赶时间的|急いでいる|바쁜, 서두르는
+words.6|[occupé]|busy; taken (a seat)|beschäftigt; besetzt|忙；（座位）有人|忙しい；（席が）ふさがっている|바쁜; (자리가) 차 있는
+words.6|[lourd]|heavy|schwer|重|重い|무거운
+words.6|[léger]|light|leicht|轻|軽い|가벼운
+words.6|[plein]|full|voll|满的|いっぱいの|가득 찬
+words.6|[vide]|empty|leer|空的|空の|빈
+words.6|[bruyant]|noisy|laut|吵闹的|うるさい、騒がしい|시끄러운
+words.6|[dangereux]|dangerous|gefährlich|危险的|危険な|위험한
+words.6|[étroit]|narrow; tight|eng, schmal|窄|狭い、きつい|좁은, 꽉 끼는
+words.6|[toujours]|always; still|immer; noch|总是；仍然|いつも；まだ|항상; 아직도
+words.6|[parfois]|sometimes|manchmal|有时|ときどき|가끔
+words.6|[jamais]|never (with ne)|nie (mit ne)|从不（与 ne 连用）|一度も〜ない（ne と使う）|결코, 한 번도 (ne와 함께)
+words.6|[bientôt]|soon|bald|很快，不久|もうすぐ|곧
+words.6|[tôt]|early|früh|早|早く|일찍
+words.6|[tard]|late|spät|晚|遅く|늦게
+words.6|[vite]|quickly, fast|schnell|快|速く|빨리
+words.6|[ensemble]|together|zusammen|一起|一緒に|함께
+words.6|[d'abord]|first, first of all|zuerst|首先|まず|먼저
+words.6|[ensuite]|then, next|dann, danach|然后|それから|그다음에
+words.6|[enfin]|finally, at last|endlich; schließlich|终于；最后|やっと；最後に|드디어; 마지막으로
+words.6|[parce que]|because|weil|因为|〜だから|왜냐하면, ~ 때문에
+words.6|[donc]|so, therefore|also, deshalb|所以|だから、それで|그래서, 따라서
+words.6|[pourtant]|yet, however|trotzdem, dennoch|可是，然而|それなのに|그런데도, 그렇지만
+words.6|[pendant que]|while|während|在…的时候|〜している間に|~하는 동안
+words.6|[sinon]|otherwise, or else|sonst|否则，不然|そうでないと|그렇지 않으면
+words.6|[comme]|as, like; since|wie; da|像；因为|〜のように；〜なので|~처럼; ~이니까
+@title grammar.2|The future, comparisons, pronouns and relative clauses|Zukunft, Vergleiche, Pronomen und Relativsätze|将来、比较、代词和关系从句|未来・比較・代名詞・関係詞|미래, 비교, 대명사, 관계절
+@title talk.2|Invitations, phone calls, work and small talk|Einladungen, Telefonate, Arbeit und Smalltalk|邀请、打电话、工作和闲聊|誘い・電話・仕事・雑談|초대, 전화, 직장, 가벼운 대화
+@goal grammar.2|S'il fait beau, on ira à la plage.|Plans and promises need the future, choices need comparisons, and natural French needs the little pronouns le, lui, y and en, which go before the verb. “{ex}” With qui, que and où you can join two ideas in one sentence.|Pläne und Versprechen brauchen die Zukunft, Entscheidungen brauchen Vergleiche, und natürliches Französisch braucht die kleinen Pronomen le, lui, y und en, die vor dem Verb stehen. „{ex}“ Mit qui, que und où verbindest du zwei Gedanken in einem Satz.|计划和承诺要用将来时，做选择要用比较，地道的法语离不开 le、lui、y、en 这些放在动词前面的小代词。“{ex}”用 qui、que 和 où，还能把两个意思连成一句话。|予定や約束には未来形、選ぶには比較が要ります。自然なフランス語には、動詞の前に置く小さな代名詞 le・lui・y・en が欠かせません。「{ex}」 qui・que・où を使えば、二つの内容を一つの文にまとめられます。|계획과 약속에는 미래형, 선택에는 비교가 필요하고, 자연스러운 프랑스어에는 동사 앞에 오는 작은 대명사 le, lui, y, en이 꼭 필요해요. “{ex}” qui, que, où로 두 가지 생각을 한 문장으로 이을 수도 있어요.|Understand and type sentences about plans, conditions and comparisons; choose aller + infinitive or the futur simple, plus, moins, aussi, meilleur or mieux, the right object pronoun and its place, qui, que or où, and il faut, devoir, pouvoir or vouloir.|Sätze über Pläne, Bedingungen und Vergleiche verstehen und schreiben; zwischen aller + Infinitiv und futur simple wählen; plus, moins, aussi, meilleur oder mieux, das richtige Objektpronomen und seine Stellung, qui, que oder où sowie il faut, devoir, pouvoir oder vouloir auswählen.|能理解并输入关于计划、条件和比较的句子；选对 aller + 不定式或简单将来时，选对 plus、moins、aussi、meilleur 或 mieux，选对宾语代词和它的位置，选对 qui、que 或 où，以及 il faut、devoir、pouvoir 或 vouloir。|予定・条件・比較についての文を理解して入力できます。aller ＋不定詞と単純未来、plus・moins・aussi・meilleur・mieux、正しい目的語代名詞とその位置、qui・que・où、il faut・devoir・pouvoir・vouloir を選べます。|계획, 조건, 비교에 관한 문장을 이해하고 입력할 수 있어요. aller + 동사 원형과 단순미래, plus, moins, aussi, meilleur, mieux, 알맞은 목적어 대명사와 그 위치, qui, que, où, il faut, devoir, pouvoir, vouloir를 고를 수 있어요.
+@goal talk.2|Ne quittez pas, je vous le passe.|Daily life in French means plans with friends, calls with strangers, colleagues at work and a few words with a neighbour. Each has its set phrases, and on the phone they are all you have. “{ex}”|Alltag auf Französisch heißt: Pläne mit Freunden, Anrufe mit Fremden, Kollegen bei der Arbeit und ein paar Worte mit dem Nachbarn. Für alles gibt es feste Wendungen, und am Telefon hast du nur sie. „{ex}“|用法语过日子，少不了和朋友约时间、跟陌生人打电话、和同事共事、跟邻居聊几句。每种场合都有固定说法，打电话时更是只能靠它们。“{ex}”|フランス語での毎日には、友だちとの約束、知らない人との電話、職場の同僚、近所の人とのちょっとした会話があります。どれにも決まった言い方があり、電話ではそれがすべてです。「{ex}」|프랑스어로 생활하다 보면 친구와 약속하고, 모르는 사람과 통화하고, 직장 동료와 일하고, 이웃과 몇 마디 나누게 돼요. 상황마다 정해진 표현이 있고, 전화에서는 그 표현이 전부예요. “{ex}”|Understand common lines and choose the right reply when you invite, accept or refuse, change plans, make and take phone calls, talk with colleagues and make small talk.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du einlädst, zusagst oder absagst, Pläne änderst, telefonierst, mit Kollegen sprichst und Smalltalk machst.|在邀请别人、接受或拒绝邀请、改变计划、打电话和接电话、和同事交谈以及闲聊时，能听懂常用的话并选出合适的回答。|誘う・受ける・断るとき、予定を変えるとき、電話をかける・受けるとき、同僚と話すとき、雑談するときに、よく使う言葉を理解し、合う返事を選べます。|초대하거나 수락·거절할 때, 계획을 바꿀 때, 전화를 걸고 받을 때, 동료와 이야기할 때, 가볍게 대화할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|[On va rater] le train !|We're going to miss the train!|Wir verpassen gleich den Zug!|我们要赶不上火车了！|電車に乗り遅れちゃう！|기차 놓치겠어!
+grammar.2|Je [vais t'appeler] ce soir.|I'll call you this evening.|Ich rufe dich heute Abend an.|我今晚给你打电话。|今夜電話するね。|오늘 저녁에 전화할게.
+grammar.2|L'année prochaine, [je travaillerai] à Montréal.|Next year I'll be working in Montreal.|Nächstes Jahr werde ich in Montreal arbeiten.|明年我会在蒙特利尔工作。|来年はモントリオールで働きます。|내년에는 몬트리올에서 일할 거예요.
+grammar.2|Tu [seras] à la maison demain ?|Will you be at home tomorrow?|Bist du morgen zu Hause?|你明天在家吗？|明日は家にいる？|내일 집에 있을 거야?
+grammar.2|Nous [aurons] les résultats lundi.|We'll have the results on Monday.|Wir bekommen die Ergebnisse am Montag.|我们星期一会拿到结果。|月曜日に結果がわかります。|월요일에 결과가 나올 거예요.
+grammar.2|Je [ferai] les courses après le travail.|I'll do the shopping after work.|Ich gehe nach der Arbeit einkaufen.|下班后我去买东西。|仕事のあとで買い物をします。|퇴근하고 장을 볼게요.
+grammar.2|Il [viendra] avec sa copine.|He'll come with his girlfriend.|Er kommt mit seiner Freundin.|他会和女朋友一起来。|彼は彼女と一緒に来ます。|그는 여자 친구랑 같이 올 거예요.
+grammar.2|Vous [pourrez] payer sur place.|You'll be able to pay on the spot.|Sie können vor Ort bezahlen.|您可以到现场付款。|お支払いは現地でできます。|현장에서 결제하실 수 있어요.
+grammar.2|[S'il fait beau], on ira à la plage.|If the weather's nice, we'll go to the beach.|Wenn das Wetter schön ist, fahren wir an den Strand.|如果天气好，我们就去海边。|天気がよければ、海に行きます。|날씨가 좋으면 바닷가에 갈 거예요.
+grammar.2|Si tu as le temps, [appelle-moi].|If you have time, call me.|Wenn du Zeit hast, ruf mich an.|你有空的话，给我打个电话。|時間があったら電話して。|시간 있으면 전화해.
+grammar.2|[Si tu veux], je peux t'aider.|If you like, I can help you.|Wenn du willst, kann ich dir helfen.|你愿意的话，我可以帮你。|よかったら手伝うよ。|원하면 내가 도와줄 수 있어.
+grammar.2|La Belgique est [moins grande que] la France.|Belgium is smaller than France.|Belgien ist kleiner als Frankreich.|比利时没有法国大。|ベルギーはフランスほど大きくありません。|벨기에는 프랑스보다 작아요.
+grammar.2|Mon frère est [aussi grand que] moi.|My brother is as tall as me.|Mein Bruder ist so groß wie ich.|我哥哥和我一样高。|兄は私と同じくらいの背です。|우리 형은 나만큼 키가 커요.
+grammar.2|Elle chante [mieux que] moi.|She sings better than me.|Sie singt besser als ich.|她唱得比我好。|彼女は私より歌がうまいです。|그녀는 나보다 노래를 잘해요.
+grammar.2|Je gagne [plus d'argent] qu'avant.|I earn more money than before.|Ich verdiene mehr Geld als früher.|我现在挣的钱比以前多。|前より稼いでいます。|예전보다 돈을 더 벌어요.
+grammar.2|C'est [le plus beau] musée de la ville.|It's the most beautiful museum in the city.|Das ist das schönste Museum der Stadt.|这是城里最美的博物馆。|町でいちばん美しい美術館です。|이 도시에서 가장 아름다운 박물관이에요.
+grammar.2|C'est [la meilleure] pizza du quartier.|It's the best pizza in the neighbourhood.|Das ist die beste Pizza im Viertel.|这是这一带最好吃的披萨。|この辺りでいちばんおいしいピザです。|이 동네에서 제일 맛있는 피자예요.
+grammar.2|Ce film ? [Je l'ai vu] deux fois.|That film? I've seen it twice.|Der Film? Den habe ich zweimal gesehen.|那部电影？我看过两遍。|その映画？2回見たよ。|그 영화? 두 번 봤어.
+grammar.2|Ta clé ? [Je la cherche] partout.|Your key? I'm looking everywhere for it.|Dein Schlüssel? Den suche ich überall.|你的钥匙？我到处在找呢。|君の鍵？あちこち探してるんだけど。|네 열쇠? 여기저기 찾고 있어.
+grammar.2|Je [lui ai téléphoné] hier.|I phoned him yesterday.|Ich habe ihn gestern angerufen.|我昨天给他打了电话。|昨日彼に電話しました。|어제 그 사람한테 전화했어요.
+grammar.2|On [leur a offert] des fleurs.|We gave them flowers.|Wir haben ihnen Blumen geschenkt.|我们送了他们一些花。|あの人たちに花を贈りました。|그분들에게 꽃을 선물했어요.
+grammar.2|Tu vas à la gare ? [J'y vais] aussi.|Are you going to the station? I'm going there too.|Gehst du zum Bahnhof? Da gehe ich auch hin.|你去火车站？我也去。|駅に行くの？私も行くよ。|역에 가? 나도 거기 가.
+grammar.2|Des pommes ? [J'en ai] acheté deux kilos.|Apples? I bought two kilos.|Äpfel? Davon habe ich zwei Kilo gekauft.|苹果？我买了两公斤。|りんご？2キロ買ったよ。|사과? 2킬로 샀어.
+grammar.2|Du café ? Non merci, [je n'en bois pas].|Coffee? No thanks, I don't drink it.|Kaffee? Nein danke, ich trinke keinen.|咖啡？不用了，谢谢，我不喝。|コーヒー？いえ、結構です。飲まないので。|커피요? 아니요, 괜찮아요. 커피는 안 마셔요.
+grammar.2|Mon vélo ? Je [te le] prête jusqu'à lundi.|My bike? I'll lend it to you until Monday.|Mein Fahrrad? Ich leihe es dir bis Montag.|我的自行车？借你骑到星期一。|僕の自転車？月曜日まで貸してあげる。|내 자전거? 월요일까지 빌려줄게.
+grammar.2|Le livre ? Je [le lui] ai donné.|The book? I gave it to her.|Das Buch? Das habe ich ihr gegeben.|那本书？我给她了。|その本？彼女にあげたよ。|그 책? 그녀에게 줬어.
+grammar.2|[Ne le dis pas] à Paul !|Don't tell Paul!|Sag es Paul nicht!|别告诉保罗！|ポールには言わないで！|폴한테 말하지 마!
+grammar.2|C'est le collègue [qui] parle japonais.|He's the colleague who speaks Japanese.|Das ist der Kollege, der Japanisch spricht.|他就是那个会说日语的同事。|日本語を話す同僚です。|일본어를 하는 동료예요.
+grammar.2|Le gâteau [que] tu as fait est délicieux.|The cake you made is delicious.|Der Kuchen, den du gebacken hast, ist köstlich.|你做的蛋糕很好吃。|あなたが作ったケーキ、おいしいです。|네가 만든 케이크 정말 맛있어.
+grammar.2|C'est la ville [où] je suis née.|It's the town where I was born.|Das ist die Stadt, in der ich geboren bin.|这是我出生的城市。|私が生まれた町です。|내가 태어난 도시예요.
+grammar.2|Je me souviens [du jour où] on s'est rencontrés.|I remember the day we met.|Ich erinnere mich an den Tag, an dem wir uns kennengelernt haben.|我记得我们认识的那一天。|私たちが出会った日を覚えています。|우리가 처음 만난 날을 기억해요.
+grammar.2|La personne [que j'ai appelée] n'a pas répondu.|The person I called didn't answer.|Die Person, die ich angerufen habe, ist nicht rangegangen.|我打电话找的那个人没接。|電話した相手は出ませんでした。|내가 전화한 사람은 안 받았어요.
+grammar.2|Il [ne faut pas] fumer ici.|You mustn't smoke here.|Hier darf man nicht rauchen.|这里不能抽烟。|ここでタバコを吸ってはいけません。|여기서 담배를 피우면 안 돼요.
+grammar.2|Tu [dois] prendre ce médicament deux fois par jour.|You have to take this medicine twice a day.|Du musst dieses Medikament zweimal am Tag nehmen.|这个药你一天要吃两次。|この薬は1日2回飲まないといけないよ。|이 약은 하루에 두 번 먹어야 해.
+grammar.2|Il [doit être] malade : il n'est pas venu.|He must be ill: he didn't come.|Er muss krank sein, er ist nicht gekommen.|他肯定是病了，他没来。|彼は病気に違いない。来なかったから。|그 사람 아픈가 봐요. 안 왔어요.
+grammar.2|[Pourriez-vous] parler plus lentement ?|Could you speak more slowly?|Könnten Sie langsamer sprechen?|您能说慢一点吗？|もう少しゆっくり話していただけますか。|좀 더 천천히 말씀해 주시겠어요?
+grammar.2|Mes enfants [veulent] un chien.|My children want a dog.|Meine Kinder wollen einen Hund.|我的孩子们想要一只狗。|うちの子どもたちは犬を欲しがっています。|우리 아이들은 강아지를 갖고 싶어 해요.
+grammar.2|Je vais [rarement] au théâtre.|I rarely go to the theatre.|Ich gehe selten ins Theater.|我很少去看戏。|劇場にはめったに行きません。|저는 극장에 거의 안 가요.
+grammar.2|[D'habitude], je déjeune à midi et demi.|I usually have lunch at half past twelve.|Normalerweise esse ich um halb eins zu Mittag.|我一般十二点半吃午饭。|ふだんは12時半にお昼を食べます。|저는 보통 12시 반에 점심을 먹어요.
+grammar.2|Tu as [déjà] mangé des escargots ?|Have you ever eaten snails?|Hast du schon mal Schnecken gegessen?|你吃过蜗牛吗？|エスカルゴを食べたことある？|달팽이 요리 먹어 본 적 있어?
+talk.2|Tu veux venir dîner samedi ?|Do you want to come for dinner on Saturday?|Willst du am Samstag zum Abendessen kommen?|星期六来我家吃晚饭吗？|土曜日、晩ご飯を食べに来ない？|토요일에 저녁 먹으러 올래?|[Volontiers] ! J'apporte quelque chose ?|Gladly! Shall I bring something?|Gern! Soll ich etwas mitbringen?|好啊！要我带点儿什么吗？|ぜひ！何か持っていこうか。|좋아! 뭐 가져갈까?
+talk.2|On va au concert vendredi soir ?|Shall we go to the concert on Friday evening?|Gehen wir Freitagabend ins Konzert?|星期五晚上我们去听音乐会吧？|金曜の夜、コンサートに行かない？|금요일 저녁에 콘서트 갈래?|[Désolé, je ne peux pas], je travaille.|Sorry, I can't, I'm working.|Tut mir leid, ich kann nicht, ich arbeite.|抱歉，我去不了，我要上班。|ごめん、行けないんだ。仕事なの。|미안, 못 가. 일해야 해.
+talk.2|Et dimanche, tu es libre ?|What about Sunday, are you free?|Und am Sonntag, hast du Zeit?|那星期天你有空吗？|じゃあ日曜日は空いてる？|그럼 일요일엔 시간 있어?|[Ça dépend] de l'heure.|It depends on the time.|Kommt auf die Uhrzeit an.|要看几点。|時間によるかな。|시간에 따라 달라.
+talk.2|Qu'est-ce que tu vas faire pendant les vacances ?|What are you going to do in the holidays?|Was machst du in den Ferien?|假期你打算做什么？|休みの間、何をするの？|휴가 때 뭐 할 거야?|[Je vais partir] en Bretagne avec des amis.|I'm going to Brittany with some friends.|Ich fahre mit Freunden in die Bretagne.|我要和朋友去布列塔尼。|友だちとブルターニュに行くよ。|친구들이랑 브르타뉴에 갈 거야.
+talk.2|On se retrouve à quelle heure ?|What time shall we meet?|Um wie viel Uhr treffen wir uns?|我们几点见面？|何時に待ち合わせる？|몇 시에 만날까?|[Vers dix-neuf heures], ça te va ?|Around seven, does that suit you?|Gegen neunzehn Uhr, passt dir das?|晚上七点左右，行吗？|19時ごろでどう？|저녁 7시쯤 어때?
+talk.2|Désolée, je vais être en retard.|Sorry, I'm going to be late.|Tut mir leid, ich komme zu spät.|不好意思，我要迟到了。|ごめん、遅れそう。|미안, 좀 늦을 것 같아.|[Pas de souci], je t'attends au café.|No worries, I'll wait for you at the café.|Kein Problem, ich warte im Café auf dich.|没事，我在咖啡馆等你。|大丈夫、カフェで待ってるね。|괜찮아, 카페에서 기다릴게.
+talk.2|On pourrait remettre ça à la semaine prochaine ?|Could we put it off until next week?|Könnten wir das auf nächste Woche verschieben?|我们能改到下周吗？|来週に延ばせる？|다음 주로 미룰 수 있을까?|[Oui, aucun problème].|Yes, no problem at all.|Ja, gar kein Problem.|可以，完全没问题。|うん、全然大丈夫。|응, 전혀 문제없어.
+talk.2|Allô, je suis bien chez Mme Lefèvre ?|Hello, is that Mrs Lefèvre's house?|Hallo, bin ich richtig bei Frau Lefèvre?|喂，请问是勒费弗尔太太家吗？|もしもし、ルフェーヴルさんのお宅ですか。|여보세요, 르페브르 씨 댁인가요?|Non, [vous vous êtes trompé] de numéro.|No, you've got the wrong number.|Nein, Sie haben sich verwählt.|不是，您打错电话了。|いいえ、番号をお間違えですよ。|아니요, 전화 잘못 거셨어요.
+talk.2|Je peux parler à M. Garnier, s'il vous plaît ?|Can I speak to Mr Garnier, please?|Kann ich bitte mit Herrn Garnier sprechen?|请问加尼耶先生在吗？|ガルニエさんをお願いできますか。|가르니에 씨 좀 바꿔 주시겠어요?|[Ne quittez pas], je vous le passe.|Hold the line, I'll put you through.|Bleiben Sie dran, ich verbinde Sie.|请别挂，我给您转过去。|少々お待ちください。おつなぎします。|끊지 말고 기다리세요. 바꿔 드릴게요.
+talk.2|Il est en réunion. Je peux prendre un message ?|He's in a meeting. Can I take a message?|Er ist in einer Besprechung. Kann ich etwas ausrichten?|他在开会。要我帮您留个话吗？|会議中です。ご伝言を承りましょうか。|회의 중이세요. 메시지 남겨 드릴까요?|Oui, [dites-lui de me rappeler].|Yes, tell him to call me back.|Ja, sagen Sie ihm, er soll mich zurückrufen.|好的，请他给我回个电话。|はい、折り返し電話するよう伝えてください。|네, 저한테 다시 전화해 달라고 전해 주세요.
+talk.2|Je t'entends très mal.|I can hardly hear you.|Ich verstehe dich ganz schlecht.|我听不太清你说话。|声がよく聞こえないよ。|잘 안 들려.|[Attends, je te rappelle].|Hang on, I'll call you back.|Warte, ich rufe dich zurück.|等一下，我再打给你。|待って、かけ直すね。|잠깐, 다시 걸게.
+talk.2|C'est de la part de qui ?|Who's calling, please?|Wer ist am Apparat, bitte?|请问您是哪位？|どちら様ですか。|누구시라고 전해 드릴까요?|[C'est Julie Martin], de la banque.|It's Julie Martin, from the bank.|Hier ist Julie Martin von der Bank.|我是银行的朱莉·马丁。|銀行のジュリー・マルタンです。|은행의 쥘리 마르탱입니다.
+talk.2|Le portable de Léa ne répond pas.|Léa's mobile isn't answering.|An Léas Handy geht keiner ran.|莱娅的手机没人接。|レアの携帯に出ないよ。|레아 휴대폰을 안 받아.|[Laisse-lui un message] sur son répondeur.|Leave her a message on her voicemail.|Sprich ihr auf die Mailbox.|在她的语音信箱里给她留个言吧。|留守電にメッセージを残しておいて。|음성 사서함에 메시지를 남겨.
+talk.2|Tu as fini le rapport ?|Have you finished the report?|Bist du mit dem Bericht fertig?|报告你写完了吗？|報告書、終わった？|보고서 다 썼어?|[Pas encore], je le termine ce soir.|Not yet, I'll finish it tonight.|Noch nicht, ich mache ihn heute Abend fertig.|还没，我今晚写完。|まだ。今夜仕上げるよ。|아직, 오늘 저녁에 끝낼게.
+talk.2|La réunion commence à quelle heure ?|What time does the meeting start?|Um wie viel Uhr fängt die Besprechung an?|会议几点开始？|会議は何時に始まりますか。|회의 몇 시에 시작해요?|[Elle a été reportée] à demain.|It's been postponed until tomorrow.|Sie ist auf morgen verschoben worden.|改到明天了。|明日に延期されました。|내일로 미뤄졌어요.
+talk.2|Vous pouvez m'envoyer le document par mail ?|Can you send me the document by email?|Können Sie mir das Dokument per Mail schicken?|您能把那份资料用邮件发给我吗？|書類をメールで送っていただけますか。|서류를 메일로 보내 주실 수 있어요?|Oui, [je vous l'envoie] tout de suite.|Yes, I'll send it to you right away.|Ja, ich schicke es Ihnen sofort.|好的，我马上发给您。|はい、すぐにお送りします。|네, 바로 보내 드릴게요.
+talk.2|Tu peux m'aider avec l'imprimante ?|Can you help me with the printer?|Kannst du mir mit dem Drucker helfen?|你能帮我弄一下打印机吗？|プリンター、ちょっと手伝ってくれる？|프린터 좀 도와줄래?|[J'arrive], je finis juste ce mail.|Coming, I'm just finishing this email.|Ich komme, ich schreibe nur noch diese Mail fertig.|马上来，我把这封邮件写完。|今行くよ、このメールだけ書き終えるね。|갈게, 이 메일만 마저 쓰고.
+talk.2|Je peux prendre mon vendredi ?|Can I take Friday off?|Kann ich mir den Freitag freinehmen?|我星期五能请假吗？|金曜日、休みを取ってもいいですか。|금요일에 쉬어도 될까요?|Oui, [si ton travail est fini].|Yes, if your work is done.|Ja, wenn deine Arbeit erledigt ist.|可以，只要你的工作做完了。|うん、仕事が終わっていればいいよ。|응, 일이 끝났으면.
+talk.2|Qui s'occupe de ce dossier ?|Who's dealing with this file?|Wer kümmert sich um diesen Vorgang?|这件事由谁负责？|この案件はだれが担当していますか。|이 건은 누가 담당해요?|[C'est Sophie qui] s'en occupe.|Sophie's dealing with it.|Sophie kümmert sich darum.|是索菲负责的。|ソフィーが担当しています。|소피가 맡고 있어요.
+talk.2|Bienvenue dans l'équipe !|Welcome to the team!|Willkommen im Team!|欢迎加入我们团队！|チームへようこそ！|우리 팀에 온 걸 환영해요!|Merci, [je suis ravie] d'être ici.|Thank you, I'm delighted to be here.|Danke, ich freue mich sehr, hier zu sein.|谢谢，很高兴来到这里。|ありがとうございます。ここに来られてうれしいです。|감사해요. 여기 오게 돼서 정말 기뻐요.
+talk.2|Tu travailles à distance aujourd'hui ?|Are you working remotely today?|Arbeitest du heute von zu Hause aus?|你今天远程办公吗？|今日はリモート？|오늘 재택근무해?|[Oui, je suis en télétravail] le lundi.|Yes, I work from home on Mondays.|Ja, montags bin ich im Homeoffice.|对，我每周一居家办公。|うん、月曜日は在宅勤務なんだ。|응, 월요일엔 재택근무해.
+talk.2|Ton entretien s'est bien passé ?|Did your interview go well?|Ist dein Vorstellungsgespräch gut gelaufen?|你的面试顺利吗？|面接、うまくいった？|면접 잘 봤어?|[Je crois que oui], ils vont me rappeler.|I think so, they're going to call me back.|Ich glaube schon, sie rufen mich wieder an.|我觉得还行，他们会再给我打电话。|たぶんね。また連絡をくれるって。|그런 것 같아. 다시 연락 준대.
+talk.2|Il fait un temps magnifique, hein ?|Lovely weather, isn't it?|Herrliches Wetter, oder?|天气真好啊，是吧？|いい天気ですね。|날씨 정말 좋죠?|[Oui, enfin] un peu de soleil !|Yes, a bit of sun at last!|Ja, endlich ein bisschen Sonne!|是啊，终于出太阳了！|ええ、やっと晴れましたね！|네, 드디어 해가 났네요!
+talk.2|Ça fait longtemps que vous habitez ici ?|Have you lived here long?|Wohnen Sie schon lange hier?|您在这儿住很久了吗？|ここに住んで長いんですか。|여기 사신 지 오래됐어요?|[Depuis cinq ans], à peu près.|For about five years.|Seit ungefähr fünf Jahren.|大概有五年了。|5年くらいになります。|한 5년쯤 됐어요.
+talk.2|Vous êtes d'ici ?|Are you from around here?|Sind Sie von hier?|您是本地人吗？|こちらのご出身ですか。|이 지역 분이세요?|Non, [je viens de] Belgique, de Liège.|No, I'm from Belgium, from Liège.|Nein, ich komme aus Belgien, aus Lüttich.|不是，我是比利时人，从列日来的。|いいえ、ベルギーのリエージュから来ました。|아니요, 벨기에 리에주에서 왔어요.
+talk.2|Tu as passé un bon week-end ?|Did you have a good weekend?|Hattest du ein schönes Wochenende?|周末过得好吗？|週末はどうだった？|주말 잘 보냈어?|[Oui, très reposant].|Yes, very relaxing.|Ja, sehr erholsam.|很好，好好休息了一下。|うん、ゆっくりできたよ。|응, 푹 쉬었어.
+talk.2|Tu as vu le match hier soir ?|Did you see the match last night?|Hast du gestern Abend das Spiel gesehen?|你昨晚看比赛了吗？|昨日の夜、試合見た？|어젯밤에 경기 봤어?|[Non, je l'ai raté]. Qui a gagné ?|No, I missed it. Who won?|Nein, das habe ich verpasst. Wer hat gewonnen?|没有，错过了。谁赢了？|ううん、見逃した。どっちが勝った？|아니, 놓쳤어. 누가 이겼어?
+talk.2|Qu'est-ce que tu fais dans la vie ?|What do you do for a living?|Was machst du beruflich?|你是做什么工作的？|仕事は何をしているの？|무슨 일 해?|[Je suis infirmier] à l'hôpital Saint-Louis.|I'm a nurse at Saint-Louis Hospital.|Ich bin Krankenpfleger im Krankenhaus Saint-Louis.|我在圣路易医院当护士。|サン・ルイ病院で看護師をしています。|생루이 병원에서 간호사로 일해.
+talk.2|Ça fait plaisir de te revoir !|It's so good to see you again!|Schön, dich wiederzusehen!|真高兴又见到你！|また会えてうれしい！|다시 보니까 반갑다!|[Moi aussi] ! Tu n'as pas changé.|You too! You haven't changed.|Finde ich auch! Du hast dich gar nicht verändert.|我也是！你一点儿都没变。|私も！全然変わってないね。|나도! 하나도 안 변했네.
+talk.2|Bon, je dois y aller.|Right, I have to go.|So, ich muss los.|好了，我得走了。|さて、もう行かなきゃ。|자, 이제 가 봐야겠다.|[À la prochaine] !|See you next time!|Bis zum nächsten Mal!|下次见！|またね！|다음에 또 봐!
