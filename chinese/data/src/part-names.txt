@@ -2,21 +2,21 @@
 # "<set> <kind> <part number>|en|fr|zh-Hans|ja|ko[|de]". Part numbers follow the "=== part" lines of the source.
 zh-hsk1 talk 1|Meeting, eating, shopping|Rencontres, repas, achats|认识、吃饭、买东西|出会い・食事・買い物|만남, 식사, 쇼핑|Kennenlernen, Essen, Einkaufen
 zh-hsk1 talk 2|Directions, weather and plans|Chemin, météo et projets|问路、天气和约会|道案内・天気・約束|길 찾기, 날씨, 약속|Wege, Wetter und Verabredungen
-zh-hsk2 words 1|Family, body and everyday things|Famille, corps et quotidien|家人、身体和日常|家族・体・日常|가족, 몸, 일상
-zh-hsk2 words 2|Directions, travel and time|Directions, voyages et temps|方位、出行和时间|方向・移動・時間|방향, 이동, 시간
-zh-hsk2 words 3|Coming, going and colours|Aller, venir et couleurs|来去动作和颜色|行き来する動作と色|오가는 동작과 색깔
-zh-hsk2 talk 1|Getting around, doctors and birthdays|Transports, médecin et anniversaires|出行、看病和生日|移動・病院・誕生日|이동, 병원, 생일
-zh-hsk2 talk 2|Home, work and days out|Maison, travail et sorties|家里、公司和休闲|家・会社・お出かけ|집, 회사, 나들이
-zh-hsk3 words 1|People, body and health|Les gens, le corps et la santé|人、身体和健康|人・体・健康|사람, 몸, 건강
-zh-hsk3 words 2|Food, home and clothes|Cuisine, maison et vêtements|饮食、家居和衣服|食べ物・家・服|음식, 집, 옷
-zh-hsk3 words 3|Office and school|Bureau et école|办公室和学校|オフィスと学校|사무실과 학교
-zh-hsk3 words 5|Nature, seasons and time|Nature, saisons et temps|自然、季节和时间|自然・季節・時間|자연, 계절, 시간
-zh-hsk3 words 6|Festivals, hobbies and news|Fêtes, loisirs et actualités|节日、爱好和新闻|祝日・趣味・ニュース|명절, 취미, 뉴스
-zh-hsk3 words 7|Choosing, meeting and doing|Choisir, rencontrer, agir|选择、见面和做事|選ぶ・会う・する|고르고 만나고 해내기
-zh-hsk3 words 8|Describing words and adverbs|Décrire et nuancer|描述与副词|形容と副詞|묘사하는 말과 부사
-zh-hsk3 words 9|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
-zh-hsk3 talk 1|Banks, moving house and repairs|Banque, déménagement et réparations|银行、搬家和修理|銀行・引っ越し・修理|은행, 이사, 수리
-zh-hsk3 talk 2|Neighbours, health and phones|Voisins, santé et téléphones|邻居、健康和手机|近所・健康・スマホ|이웃, 건강, 휴대폰
+zh-hsk2 words 1|Family, body and everyday things|Famille, corps et quotidien|家人、身体和日常|家族・体・日常|가족, 몸, 일상|Familie, Körper und Alltag
+zh-hsk2 words 2|Directions, travel and time|Directions, voyages et temps|方位、出行和时间|方向・移動・時間|방향, 이동, 시간|Richtungen, Reisen und Zeit
+zh-hsk2 words 3|Coming, going and colours|Aller, venir et couleurs|来去动作和颜色|行き来する動作と色|오가는 동작과 색깔|Kommen, Gehen und Farben
+zh-hsk2 talk 1|Getting around, doctors and birthdays|Transports, médecin et anniversaires|出行、看病和生日|移動・病院・誕生日|이동, 병원, 생일|Unterwegs, beim Arzt und Geburtstage
+zh-hsk2 talk 2|Home, work and days out|Maison, travail et sorties|家里、公司和休闲|家・会社・お出かけ|집, 회사, 나들이|Zuhause, Arbeit und Ausflüge
+zh-hsk3 words 1|People, body and health|Les gens, le corps et la santé|人、身体和健康|人・体・健康|사람, 몸, 건강|Menschen, Körper und Gesundheit
+zh-hsk3 words 2|Food, home and clothes|Cuisine, maison et vêtements|饮食、家居和衣服|食べ物・家・服|음식, 집, 옷|Essen, Wohnen und Kleidung
+zh-hsk3 words 3|Office and school|Bureau et école|办公室和学校|オフィスと学校|사무실과 학교|Büro und Schule
+zh-hsk3 words 5|Nature, seasons and time|Nature, saisons et temps|自然、季节和时间|自然・季節・時間|자연, 계절, 시간|Natur, Jahreszeiten und Zeit
+zh-hsk3 words 6|Festivals, hobbies and news|Fêtes, loisirs et actualités|节日、爱好和新闻|祝日・趣味・ニュース|명절, 취미, 뉴스|Feste, Hobbys und Nachrichten
+zh-hsk3 words 7|Choosing, meeting and doing|Choisir, rencontrer, agir|选择、见面和做事|選ぶ・会う・する|고르고 만나고 해내기|Wählen, Treffen und Erledigen
+zh-hsk3 words 8|Describing words and adverbs|Décrire et nuancer|描述与副词|形容と副詞|묘사하는 말과 부사|Beschreibende Wörter und Adverbien
+zh-hsk3 words 9|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
+zh-hsk3 talk 1|Banks, moving house and repairs|Banque, déménagement et réparations|银行、搬家和修理|銀行・引っ越し・修理|은행, 이사, 수리|Bank, Umzug und Reparaturen
+zh-hsk3 talk 2|Neighbours, health and phones|Voisins, santé et téléphones|邻居、健康和手机|近所・健康・スマホ|이웃, 건강, 휴대폰|Nachbarn, Gesundheit und Handys
 zh-hsk4 words 13|Society, arts and contests|Société, arts et compétitions|社会、艺术和比赛|社会・芸術・競争|사회, 예술, 경쟁
 zh-hsk4 words 14|Media, tech and talking things over|Médias, technologie et discussions|媒体、科技和交流|メディア・技術・話し合い|미디어, 기술, 의견 나누기
 zh-hsk4 words 15|Thinking and getting along|Penser et vivre avec les autres|思考与相处|考えることと人付き合い|생각과 어울리기
