@@ -13,7 +13,7 @@ dictation, goals, spaced review):
 | Course | Live | Writing now |
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-6 | HSK 7-9 later |
-| Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5 | TOPIK 6 |
+| Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2 (C2 sentences from before) | C1 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -40,7 +40,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
-| `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-5 live; TOPIK 6 "coming soon" |
+| `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-6 live |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
@@ -827,6 +827,24 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
   Annals, a press release, an essay; 24 questions on main idea, purpose, detail, attitude and inference), lessons for
   every part but reading (grammar 10 sections each with tables and common mistakes per reader's language, talk 5,
   words 3), notes for every grammar and conversation row, a goal for every part. Proofread once (10 fixes).
+- TOPIK 6 (`korean/topik6/`, `sentences/src/ko-topik6*.txt`, live 2026-11-12), the top level: `@cols ko en de zh-Hans ja`.
+  Words 6 x 50 (academic and scholarly vocabulary; law, policy and international affairs; economy, industry and
+  technology in depth; philosophy, religion, arts and literature; society, population and the environment; 16
+  사자성어, 12 관용구, 10 속담 and 12 words of official writing), none repeated from TOPIK 1-5 (newer terms such as
+  블록체인, 젠트리피케이션, 탈탄소, 비혼 come from 우리말샘); grammar 2 x 40 (-건마는 / -건만, -(으)ㄴ들, -기로서니, -고서야,
+  -(으)ㄹ라치면, -답시고, -는 통에, -(으)ㄴ/는 터에, -는 양, -거늘 contrasted with -(으)ㄹ진대; the noun 바 contrasted with
+  level 5's -는바, -(으)ㄹ 법하다, -기 나름이다, -(으)ㄹ 소지가 있다, -에 즈음하여, -에 힘입어, -을/를 막론하고, -(으)로
+  말미암아, -노라 / -도다 / -(으)리라 / -(으)ㄹ지어다 for recognition, -(으)ㄹ세라 with the spelling rule (not -ㄹ새라),
+  citing, summing up and rebutting in academic writing), conversation 2 x 30 (academic debate and rebuttal, policy
+  discussion, a press conference after an accident, high-level negotiation; ceremonial speeches, condolences,
+  mediation, expert interviews, lectures with questions), reading (6 texts of 182-196 어절: an editorial, Kuhn's
+  paradigms, blank space in painting, platform monopolies, the plastics treaty talks, self-driving cars and the trolley
+  problem; 24 questions on main idea, purpose, detail, attitude and inference, three of them fill-in-the-blank),
+  lessons for every part but reading (grammar 10 sections each with tables and common mistakes per reader's language,
+  talk 5 each, words 3 or 4), notes for every grammar and conversation row, a goal for every part. Proofread once
+  (16 fixes). In the zh-Hans lessons the "common mistakes" label is plain text, not <b>: shared/study.js gives every
+  <b> in a lesson the taught language's lang, so a bold Chinese label is not converted for zh-Hant (still the case in
+  the TOPIK 4 and 5 lessons and possibly others; worth fixing once in shared/study.js).
 
 ## Spanish course (`spanish/`)
 
@@ -954,6 +972,17 @@ continue the next unfinished step." Update the tables above when a step goes liv
   chinese/hsk6/ lists 40 examples parts and no coming-soon note, every part opens (card deck gap sentence, practice
   fill-in and word order), the words list shows each example (49 of 49 in words-1), the review asks a seeded examples
   item; no console errors. Next for Chinese: HSK 5 examples (being written in parallel).
+- 2026-11-12 (UTC): Korean TOPIK 6 live, the last TOPIK level (see the Korean section): words, grammar, conversation,
+  reading, notes and lessons; a separate proofread pass (16 fixes: a reading option that could also be right, a poem
+  wrongly cited for -리라, a Chinese typo, an escaped ampersand, a -거늘 example and its note completed, Chinese glosses
+  of 아전인수 and 조삼모사 (whose modern Chinese meaning differs), 한술 더 뜨다 given its negative sense, an overclaim on
+  Korea's birth rate, a level claim on 기후 변화, two talk cards whose gap options fitted each other, a Latin word in a
+  Japanese column, Chinese rewordings so the Taiwan step does not turn 保存 or 联系 into the computer or contact sense);
+  check_content.py: 0 findings. Built with golive.py (`korean/topik6/` from topik5, step linked with a new description),
+  sentences/ and review/ data versions, shared/hant.js regenerated, shared/toybox.js and shared/hant.js `?v=` bumped.
+  Tested in Chromium (390 x 844, en, zh-Hans, zh-Hant, ja): level and course pages, every part (lesson with folds open,
+  card deck, practice answered with its note), review with seeded TOPIK 6 items, the level test through TOPIK 6; no
+  console errors, nothing wider than the screen, no unconverted zh-Hant text.
 - 2026-11-12 (UTC): Japanese N4 live (`japanese/n4/`, `sentences/src/ja-n4*.txt`): words 8 parts (406, no N5 word repeated),
   grammar 2 x 40, talk 2 x 30, reading 6 texts / 24 questions, lessons for every part (grammar 9 + 10 sections, talk
   6 + 6, words 3-4), notes for all 140 grammar and talk rows. First level written with German in place of French
@@ -1068,7 +1097,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C1, English to B2, Japanese to N3, Korean to TOPIK 5, Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
+Live so far: Spanish to C1, English to B2, Japanese to N3, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1184,7 +1213,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
-- Korean TOPIK 6 (TOPIK 4 and 5 are live).
+- Korean: the TOPIK levels are complete (TOPIK 6 live 2026-11-12); next, if wanted, the Korean idioms and everyday steps.
 - Chinese: example sentences for HSK 1-6 are done; later HSK 7-9.
 - Paused for the other courses: French A1 proofread (English A2, B1 and B2 are live; next English C1; Japanese N3 is live, next N2; French A2 being written).
 
