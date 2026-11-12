@@ -16,7 +16,7 @@ dictation, goals, spaced review):
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| French | Sounds and spelling; A1; A2; B1; B2; C1 (C2 sentences from before) | C2 words |
+| French | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3; JLPT N2; JLPT N1 (top level) | Idioms, everyday and work steps (coming soon) |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
@@ -43,7 +43,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-6 live |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
-| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
+| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in French only: C2 words (6 parts of 50, `sentences/src/fr-c2*.txt`, 2026-11-12) and the French lessons and notes of the shared C2 grammar and conversation parts. Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
@@ -201,7 +201,11 @@ grouped by situation. No exam names are used.
   C2 (`sentences/src/c2.txt`): grammar 2 x 40 (inversion, clefts and emphasis; subjunctive, conditionals, modal
   perfects, participle clauses and concessive patterns), conversation 2 x 30 (debate and diplomacy; irony,
   understatement and banter), example sentences 1 x 40 (one precise C2 word in brackets per sentence, until the
-  word parts exist), reading 1 x 24. English C2 words (2026-11-12) are a set of their own, see the progress log.
+  word parts exist), reading 1 x 24. English C2 words and French C2 words (2026-11-12) are sets of their own
+  (`en-c2`, `fr-c2`), see the progress log. `fr-c2` also declares `@shared c2`: its -lessons and -notes files explain
+  the shared grammar and conversation parts for the French course (in en, de, zh-Hans, ja, ko), stored in data/fr-c2.js;
+  the sentences app adds them to the shared data when the French course opens a shared part (the English course is
+  unchanged and has no lessons or notes for them yet).
 - Every part says why it is worth learning and what you can do after it: `@goal part|example en|example fr|why x5|can
   x5` in the source (`{ex}` in "why" becomes the example in the language taught, so one line serves both courses).
   A source that declares `@cols`/`@taught` writes its `@title` and `@goal` lines in its UI languages only (the columns
@@ -1107,8 +1111,23 @@ lessons and notes where useful. French is not a UI language: from A2 on the sour
   theatre review with an ironic sting, a short story in the passé simple), lessons for every part (grammar 11 and 11
   sections with tables of at most 3 columns and common mistakes per reader's language, German included, talk 6 and 6,
   words 3 each), a note for every grammar and talk row, a goal for every part. Step description: hypotheses,
-  inversion, presentations, diplomacy. Proofread once (8 fixes) before going live; check_content: 0 findings. Next for
-  French: the C2 word parts (`fr-c2.txt`, as English C2 did; C2's sentence parts are the shared `c2.txt`).
+  inversion, presentations, diplomacy. Proofread once (8 fixes) before going live; check_content: 0 findings.
+- C2 (`french/c2/`, `sentences/src/fr-c2*.txt` plus the shared `c2.txt`, words live 2026-11-12): the French course is
+  complete from Sounds to C2. Words 6 x 50 (academic and formal register; law, politics and institutions; economics,
+  finance and business; science, medicine and technology; literature, arts and criticism; idioms, colloquial French
+  and nuanced expressions, each labelled formal, literary, neutral, informal, Belgium or Quebec in every column; the
+  same part names as English C2 for parts 1-5; no word of the sounds, A1, A2, B1, B2 or C1 word parts repeats, nor the
+  key word of a C2 examples row, nor any within C2). Grammar 2 x 40, talk 2 x 30, examples 1 x 40 and reading 1 x 24
+  are the set shared with English (`c2.txt`); the French course now has its own lessons for them (grammar 7 and 7
+  sections: inversion after à peine / rares sont, a negative word in front, ce n'est que… que, clefts, tellement / tel
+  / non seulement, concession (avoir beau, aussi… que, tout… que, ce n'est pas que), the speaker's emphasis; si and its
+  relatives, the subjunctive of will and need, modal verbs about the past, quoi que / quel que / que… ou non,
+  participles and causes, on / se faire / faire faire, discourse frames; talk 4 and 4: agreeing in part, disagreeing,
+  conceding, steering and closing; understatement, irony, teasing, warmth) and a note for all 140 grammar and talk
+  rows, with common mistakes per reader's language, German included. Word lessons 3 sections per part (4 for part 6).
+  Tables of at most 3 columns, `<b>` only on French. Step description: rhetoric, French institutions, literature,
+  idioms. The only French row of the ordering exercise with guillemets (talk.2 row 12) was reworded. Next for French:
+  native-speaker review; if wanted, the idioms and everyday steps (coming soon).
 
 ## Resuming in a new session
 
@@ -1116,6 +1135,36 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-12 (UTC), French C2 words live, with French lessons and notes for the shared C2 parts: the French course is
+  complete from Sounds to C2 (see the French section). Words 6 x 50 (`sentences/src/fr-c2.txt`, `fr-c2-lessons.txt`;
+  `@cols fr en de zh-Hans ja ko`, `@taught fr`), a title and goal for every word part in en, de, zh-Hans, ja, ko. No word
+  of fr-sounds or the A1-C1 word parts repeats, nor the key word of a C2 examples row, nor any within C2 (checked with a
+  script on the sources, articles and notes in brackets ignored; check_content agrees: 0 findings for fr-c2 and en-c2,
+  and the whole site still has the base commit's 292). **How it is built:** like English C2, the words are a set of
+  their own (data/fr-c2.js, SENT_PARTS['fr-c2']) and the fr-c2 step lists two makeParts calls (its words, then the
+  shared kinds); card keys of the shared parts are unchanged. New: `@shared c2` in fr-c2.txt lets `fr-c2-lessons.txt`
+  and `fr-c2-notes.txt` explain the shared grammar and talk parts for the French course (build.py checks them against
+  the parts of data/c2.js and stores them in data/fr-c2.js); the sentences app loads data/fr-c2.js after data/c2.js
+  for a French C2 shared part (`OVERLAY`, only fr-c2) and adds that part's lessons and notes. The English course is
+  untouched (it still loads only data/c2.js; no lesson or note for those parts). Lessons: words 3 sections each (4 for
+  part 6), grammar 7 + 7, talk 4 + 4, each with a fold whose last paragraph is written for the reader's language
+  (English, German, Chinese, Japanese, Korean: false friends such as pamphlet, plus-value, plan social, Euthanasie,
+  Treppenwitz, Rohrkrepierer, 火中取栗, 火中の栗, パンフレット), tables of at most 3 columns, `<b>` only on French (checked:
+  no CJK, English or German inside <b>); 140 notes. One shared French row (talk.2 row 12) had guillemets in the ordering
+  exercise and now reads « Douillet, c'est un mot comme un autre » without them (data/c2.js `?v=` bumped). Proofread once
+  (6 fixes: the dates of the bouclier fiscal in five languages, a wrong claim that le 49.3 became a verb, a table gloss of
+  passer sous les fourches caudines, the German gloss of la partie civile, a German aside on the Untersuchungsrichter, a
+  German word for a carrier). missing_de: nothing missing for fr-c2 (all live levels 0). DATA_V knows fr-c2 and c2
+  2026-11-12.3, SENT_V knows fr-c2 (and the c2 file version), the level test's sentences data `?v=` bumped,
+  shared/hant.js regenerated with OpenCC 1.4.2, shared/toybox.js and shared/hant.js `?v=` bumped everywhere except
+  arcade/index.html (another session was working in arcade/; its hant.js `?v=` still needs the bump). Step description:
+  rhetoric, French institutions, literature, idioms. Tested in Chromium (390 x 844, de, en, zh-Hans, zh-Hant, ja, ko):
+  french/, french/c2/ (all 12 parts listed, no coming-soon note) and the home page; every C2 part (lesson with the
+  expected number of sections and folds open, card deck with meaning and, for grammar and talk, the note, three practice
+  answers from the data: all right); review with seeded C2 word, grammar and talk items; the level test through C2 (A1-C2
+  passed); the English course's shared C2 parts load only data/c2.js and have no lesson or notes, as before; no console
+  errors, nothing wider than the screen, no simplified text on zh-Hant pages.
 
 - 2026-11-12 (UTC), French C1 written, proofread (8 fixes) and live (`french/c1/`; see the French section):
   `@cols fr en de zh-Hans ja ko`, `<b>` in lessons and notes for French only (6 bold runs around CJK grammar terms
@@ -1529,7 +1578,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C2 (complete), English to C2 (complete), Japanese to N1 (complete), Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6), French sounds and A1-C1.
+Live so far: Spanish to C2 (complete), English to C2 (complete), French to C2 (complete), Japanese to N1 (complete), Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1649,7 +1698,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean: the TOPIK levels are complete (TOPIK 6 live 2026-11-12); next, if wanted, the Korean idioms and everyday steps.
 - Chinese: example sentences for HSK 1-6 are done; later HSK 7-9.
-- Paused for the other courses: French A1 proofread (French C1 is live, next the C2 word parts; the Japanese JLPT levels are complete).
+- Paused for the other courses: French A1 proofread (the French CEFR levels are complete to C2; the Japanese JLPT levels are complete).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
