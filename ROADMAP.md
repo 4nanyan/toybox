@@ -17,7 +17,7 @@ dictation, goals, spaced review):
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2 (C2 sentences from before) | C1 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
-| Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4 | N3 |
+| Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3 | N2 |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
 live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 4 and 6 examples,
@@ -28,7 +28,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | Path | What | Notes |
 |---|---|---|
 | `/` | Home | Review card, arcade card, course cards, backup (code, link and file) |
-| `japanese/` | Course page | Kana, JLPT N5 and N4 live (`japanese/n5/`, `japanese/n4/`); N3-N1 "coming soon" |
+| `japanese/` | Course page | Kana, JLPT N5, N4 and N3 live (`japanese/n5/`, `japanese/n4/`, `japanese/n3/`); N2-N1 "coming soon" |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
 | `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (48, the full official count), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
@@ -925,6 +925,20 @@ continue the next unfinished step." Update the tables above when a step goes liv
   In lessons and notes, `<b>` holds only English: the app gives `<b>` the taught language's lang, so Chinese inside it
   is not converted to zh-Hant (en-b1-lessons.txt still has 21 such `<b>` with Chinese inside; to fix). The step's
   description now names debate, business, science and society. Next for English: C1.
+- 2026-11-12 (UTC): Japanese N3 live (`japanese/n3/`, `sentences/src/ja-n3*.txt`, `@cols ja en de zh-Hans ko`): words 8 x 50
+  (work and business; society and news; nature, weather and the environment; health and the body; feelings and
+  personality; daily life and housing; travel, culture and leisure; verbs, adjectives, adverbs and set phrases; no N5 or
+  N4 word repeated), grammar 2 x 40 (ようにする/ようになる, ことにする/ことになる, ばかり, ところ, はず, わけ/わけではない,
+  べき, ながら(も), ついでに, うちに, 最中に; によって/によると, として, について/に対して/にとって, っぽい/がち/気味,
+  さえ…ば, ても/としても, とか/やら, the passive-causative, honorific and humble verbs, させていただく), talk 2 x 30
+  (meetings, requests and refusals at work, business phone calls, complaints and apologies; the city office and the bank,
+  advice, making and changing plans, small talk with neighbours), reading (6 texts of 256-361 characters, 24 questions,
+  the last of each a main-idea or inference question), lessons for every part (grammar 9 + 10 sections with tables of at
+  most 3 columns and common mistakes per reader's language, talk 5 + 5, words 3 each), notes for all 140 grammar and talk
+  rows, a goal for every part. Japanese in the Chinese lessons is wrapped in <b> (lang="ja"), purely Japanese table cells
+  included; notes keep Japanese next to kana so the converter leaves it. Proofread once (18 fixes). check_content.py: 16
+  gap cards where the translation shown decides (short replies after はい, as in N4), no other findings.
+  Next for Japanese: N2.
 
 - 2026-11-12 (UTC): Japanese N4 live (`japanese/n4/`, `sentences/src/ja-n4*.txt`): words 8 parts (406, no N5 word repeated),
   grammar 2 x 40, talk 2 x 30, reading 6 texts / 24 questions, lessons for every part (grammar 9 + 10 sections, talk
@@ -1158,7 +1172,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 6 (TOPIK 4 and 5 are live).
 - Chinese: example sentences for HSK 5-6 (`hsk<N>-examples.txt`, as HSK 1-4; HSK 1-6 lessons and reading are done); later HSK 7-9.
-- Paused for the other courses: French A1 proofread, French A2 (English A2, B1 and B2 are live; next English C1; Japanese N4 is live, next N3).
+- Paused for the other courses: French A1 proofread (English A2, B1 and B2 are live; next English C1; Japanese N3 is live, next N2; French A2 being written).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
