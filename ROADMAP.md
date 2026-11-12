@@ -15,7 +15,7 @@ dictation, goals, spaced review):
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-3 | Example parts for HSK 4-6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1; B2 | C1 |
-| English | Sounds and spelling; A1; A2 (C2 sentences from before) | B1 |
+| English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5 | N4 |
 
@@ -815,6 +815,21 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), English B1 live (`english/b1/`, `sentences/src/en-b1*.txt`): words 6 x 50 (work and careers; media,
+  technology and the internet; society and the environment; culture, arts and free time; health, feelings and
+  relationships; B1 verbs, phrasal verbs and linking words; no word of the A1 or A2 word parts repeats), grammar 2 x 40
+  (present perfect continuous, past perfect, used to / would / be used to, zero and first conditional with unless and
+  as soon as, second conditional, wish + past, too / enough, so / such; passive in the present, past and present
+  perfect, reported statements, commands and questions, defining and non-defining relative clauses with who / which /
+  that / where / whose, must / might / may / could / can't for deduction, -ing or to after a verb, phrasal verbs and
+  where the pronoun goes, although / despite / however / in order to), talk 2 x 30 (opinions, agreeing and disagreeing,
+  complaints and refunds, the doctor's, travel problems; meetings, emails, telling a story, feelings and wishes,
+  suggestions), reading (6 texts of 206-222 words, 24 questions with an inference question per text: opinion column,
+  short story, work email, local news, series review, advice column), lessons for every part (grammar 8 and 9 sections
+  with tables and common mistakes per reader's language, talk 5 each, words 3 each), a note for every grammar and talk
+  row, a goal for every part; `@cols en de zh-Hans ja ko`. Proofread once (16 fixes) before going live. The step's
+  description now names opinions, work, media and feelings.
+
 - 2026-11-11 (UTC), English A2 live (`english/a2/`, `sentences/src/en-a2*.txt`): words 6 x 50 (travel and transport;
   health and the body; shopping, money and services; work and school; home, town and nature; useful verbs, adjectives
   and linking words; no word of the A1 word parts repeats), grammar 2 x 40 (past simple regular and irregular, past
@@ -1007,7 +1022,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean TOPIK 4, 5, 6.
 - Chinese: example sentences for HSK 4-6 (`hsk<N>-examples.txt`, as HSK 1-3; HSK 1-6 lessons and reading are done); later HSK 7-9.
-- Paused for the other courses: French A1 proofread, French A2 (English A2 is live; next English B1; Japanese N4 being written).
+- Paused for the other courses: French A1 proofread, French A2 (English A2 and B1 are live; next English B2; Japanese N4 being written).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
