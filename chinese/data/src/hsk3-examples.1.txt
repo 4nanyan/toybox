@@ -1,0 +1,244 @@
+老|我爷爷老了，走得很慢。|My grandpa has got old and walks slowly.|Mon grand-père a vieilli, il marche lentement.|祖父は年をとって、歩くのが遅くなりました。|우리 할아버지는 늙으셔서 걸음이 느려요.
+关系|我和邻居的关系很好。|I get on well with my neighbours.|Je m'entends bien avec mes voisins.|私は近所の人と仲がいいです。|저는 이웃들과 사이가 좋아요.
+女人|门口有一个女人在等你。|There's a woman waiting for you at the door.|Il y a une femme qui t'attend à la porte.|入口で女の人があなたを待っています。|문 앞에서 어떤 여자가 당신을 기다리고 있어요.
+别人|不要拿别人的东西。|Don't take other people's things.|Ne prends pas les affaires des autres.|人のものを取ってはいけません。|남의 물건을 가져가면 안 돼요.
+男人|那个男人是李明的爸爸。|That man is Li Ming's dad.|Cet homme est le père de Li Ming.|あの男の人は李明のお父さんです。|저 남자는 리밍의 아빠예요.
+子|他们家有一子一女。|They have a son and a daughter.|Ils ont un fils et une fille.|あの家には息子が一人と娘が一人います。|그 집에는 아들 하나, 딸 하나가 있어요.
+结婚|我姐姐明年要结婚了。|My older sister is getting married next year.|Ma grande sœur se marie l'année prochaine.|姉は来年結婚します。|우리 언니는 내년에 결혼해요.
+咱们|咱们一起去吃饭吧！|Let's go and eat together!|Allons manger ensemble !|一緒にご飯を食べに行こう！|우리 같이 밥 먹으러 가자!
+旧|这件衣服太旧了，别穿了。|This top is too old, stop wearing it.|Ce vêtement est trop vieux, ne le mets plus.|この服は古すぎるから、もう着ないで。|이 옷은 너무 낡았어, 그만 입어.
+大人|孩子们在玩，大人们在聊天。|The children are playing and the adults are chatting.|Les enfants jouent et les adultes bavardent.|子どもたちは遊んでいて、大人たちはおしゃべりしています。|아이들은 놀고 어른들은 이야기를 나누고 있어요.
+客人|今天家里来了几位客人。|We had a few guests at home today.|Nous avons eu quelques invités à la maison aujourd'hui.|今日、家にお客さんが何人か来ました。|오늘 집에 손님이 몇 분 오셨어요.
+运动员|他是一名足球运动员。|He's a football player.|Il est joueur de football.|彼はサッカー選手です。|그는 축구 선수예요.
+姐妹|她们姐妹两个长得很像。|The two sisters look very much alike.|Les deux sœurs se ressemblent beaucoup.|あの姉妹二人はとてもよく似ています。|그 두 자매는 아주 닮았어요.
+邻居|我的邻居是一位医生。|My neighbour is a doctor.|Mon voisin est médecin.|私の隣人はお医者さんです。|제 이웃은 의사예요.
+夫妻|这对夫妻都在银行工作。|This couple both work at a bank.|Ce couple travaille dans une banque, tous les deux.|この夫婦は二人とも銀行で働いています。|이 부부는 둘 다 은행에서 일해요.
+叔叔|叔叔，请问去火车站怎么走？|Excuse me, sir, how do I get to the train station?|Pardon, monsieur, comment va-t-on à la gare ?|すみません、駅へはどう行けばいいですか。|아저씨, 기차역에 어떻게 가요?
+名人|他现在是个名人了。|He's a celebrity now.|C'est une célébrité maintenant.|彼は今では有名人です。|그는 이제 유명인이 됐어요.
+喜爱|孩子们都很喜爱这只小狗。|The children all love this puppy.|Les enfants adorent tous ce petit chien.|子どもたちはみんなこの子犬が大好きです。|아이들은 모두 이 강아지를 아주 좋아해요.
+阿姨|我阿姨住在上海。|My aunt lives in Shanghai.|Ma tante habite à Shanghai.|おばは上海に住んでいます。|우리 이모는 상하이에 살아요.
+做客|欢迎你来我家做客！|You're welcome to come and visit us!|Viens donc nous rendre visite !|ぜひうちに遊びに来てください！|우리 집에 놀러 오세요!
+脸|你的脸怎么这么红？|Why is your face so red?|Pourquoi as-tu le visage si rouge ?|どうしてそんなに顔が赤いの？|얼굴이 왜 이렇게 빨개?
+哭|孩子哭了，快去看看。|The baby is crying, go and have a look.|L'enfant pleure, va vite voir.|子どもが泣いているよ、早く見に行って。|아이가 울어요, 빨리 가 봐요.
+健康|祝你身体健康！|Wishing you good health!|Je te souhaite une bonne santé !|どうぞお体を大切に！|건강하세요!
+脚|我的脚很累，走不动了。|My feet are tired, I can't walk any more.|J'ai mal aux pieds, je ne peux plus marcher.|足が疲れて、もう歩けません。|발이 너무 피곤해서 더 못 걷겠어요.
+嘴|她的嘴很小，眼睛很大。|She has a small mouth and big eyes.|Elle a une petite bouche et de grands yeux.|彼女は口が小さくて、目が大きいです。|그녀는 입이 작고 눈이 커요.
+病人|医生正在给病人看病。|The doctor is seeing a patient.|Le médecin est en train d'examiner un patient.|医者は今、患者を診察しています。|의사가 지금 환자를 진찰하고 있어요.
+心里|她心里很高兴，可是没说。|She was happy inside but didn't say so.|Elle était contente au fond, mais elle ne l'a pas dit.|彼女は心の中ではうれしかったけれど、言いませんでした。|그녀는 속으로 기뻤지만 말하지 않았어요.
+腿|我跑了一天，腿很疼。|I've been running around all day and my legs hurt.|J'ai couru toute la journée, j'ai mal aux jambes.|一日中走り回って、足が痛いです。|하루 종일 뛰어다녀서 다리가 아파요.
+毛|这只小猫的毛是白色的。|This kitten has white fur.|Ce chaton a le poil blanc.|この子猫の毛は白いです。|이 새끼 고양이는 털이 하얘요.
+头发|她的头发又黑又长。|Her hair is long and black.|Elle a les cheveux longs et noirs.|彼女の髪は黒くて長いです。|그녀의 머리는 까맣고 길어요.
+出生|我是在北京出生的。|I was born in Beijing.|Je suis né à Pékin.|私は北京で生まれました。|저는 베이징에서 태어났어요.
+体育|我最喜欢上体育课。|PE is my favourite class.|Le sport est mon cours préféré.|体育の授業がいちばん好きです。|저는 체육 시간이 제일 좋아요.
+老人|公园里有很多老人在跑步。|There are lots of old people jogging in the park.|Il y a beaucoup de personnes âgées qui courent dans le parc.|公園でたくさんのお年寄りがジョギングしています。|공원에서 많은 노인들이 달리기를 하고 있어요.
+胖|我最近吃得太多，胖了。|I've been eating too much lately and put on weight.|J'ai trop mangé ces temps-ci, j'ai grossi.|最近食べすぎて太りました。|요즘 너무 많이 먹어서 살이 쪘어요.
+牙|睡觉前要刷牙。|Brush your teeth before bed.|Il faut se brosser les dents avant de dormir.|寝る前に歯をみがきましょう。|자기 전에 이를 닦아야 해요.
+瘦|你怎么瘦了这么多？|How did you get so thin?|Comment as-tu autant maigri ?|どうしてそんなにやせたの？|어떻게 이렇게 많이 말랐어?
+耳朵|我的耳朵有点儿疼。|My ear hurts a bit.|J'ai un peu mal à l'oreille.|耳が少し痛いです。|귀가 좀 아파요.
+感冒|我感冒了，今天不去上班。|I've caught a cold, I'm not going to work today.|J'ai attrapé un rhume, je ne vais pas au travail aujourd'hui.|風邪をひいたので、今日は会社を休みます。|감기에 걸려서 오늘은 출근 안 해요.
+锻炼|爸爸每天早上锻炼身体。|Dad exercises every morning.|Papa fait du sport tous les matins.|父は毎朝体を鍛えています。|아빠는 매일 아침 운동을 해요.
+住院|奶奶生病住院了。|Grandma is ill and in hospital.|Grand-mère est malade, elle est à l'hôpital.|祖母は病気で入院しました。|할머니가 아프셔서 입원하셨어요.
+发烧|孩子发烧了，要去医院。|The child has a fever and needs to go to hospital.|L'enfant a de la fièvre, il faut aller à l'hôpital.|子どもが熱を出したので、病院に行かないと。|아이가 열이 나서 병원에 가야 해요.
+耳机|我的耳机找不到了。|I can't find my earphones.|Je ne trouve plus mes écouteurs.|イヤホンが見つかりません。|이어폰을 못 찾겠어요.
+出院|医生说他下星期就能出院。|The doctor says he can leave hospital next week.|Le médecin dit qu'il pourra sortir de l'hôpital la semaine prochaine.|医者は彼が来週には退院できると言っています。|의사가 그는 다음 주에 퇴원할 수 있대요.
+体育馆|我们学校的体育馆很大。|Our school's sports hall is very big.|Le gymnase de notre école est très grand.|うちの学校の体育館はとても大きいです。|우리 학교 체육관은 아주 커요.
+请客|今天我请客，大家别客气。|It's my treat today, help yourselves.|C'est moi qui invite aujourd'hui, faites-vous plaisir.|今日は私のおごりです、遠慮しないでね。|오늘은 제가 살게요, 다들 사양하지 마세요.
+像|你长得很像你妈妈。|You look a lot like your mum.|Tu ressembles beaucoup à ta mère.|あなたはお母さんによく似ていますね。|너는 엄마를 많이 닮았구나.
+种|这种水果我没吃过。|I've never eaten this kind of fruit.|Je n'ai jamais mangé ce genre de fruit.|この種類の果物は食べたことがありません。|이런 과일은 먹어 본 적이 없어요.
+担心|别担心，我很快就回来。|Don't worry, I'll be back soon.|Ne t'inquiète pas, je reviens vite.|心配しないで、すぐ戻るから。|걱정하지 마, 금방 돌아올게.
+开心|看到你，我真开心！|I'm so happy to see you!|Je suis vraiment content de te voir !|会えて本当にうれしい！|너를 보니까 정말 기뻐!
+愿意|你愿意跟我一起去吗？|Would you like to come with me?|Est-ce que tu veux bien venir avec moi ?|私と一緒に行ってくれますか。|나랑 같이 가 줄래?
+感到|听到这件事，我感到很难过。|I felt very sad when I heard about it.|En apprenant cela, j'ai été très triste.|そのことを聞いて、とても悲しくなりました。|그 일을 듣고 아주 슬펐어요.
+怕|我怕狗，你别让它过来。|I'm scared of dogs, don't let it come over here.|J'ai peur des chiens, ne le laisse pas approcher.|犬が怖いから、こっちに来させないで。|저는 개가 무서워요, 이쪽으로 못 오게 해 주세요.
+认真|王小月上课听得很认真。|Wang Xiaoyue listens carefully in class.|Wang Xiaoyue écoute attentivement en cours.|王小月は授業をとても真剣に聞いています。|왕샤오웨는 수업을 아주 열심히 들어요.
+小心|路上车多，小心点儿！|There's a lot of traffic, be careful!|Il y a beaucoup de voitures, fais attention !|車が多いから、気をつけてね！|길에 차가 많으니까 조심해!
+害怕|晚上一个人走路，她有点儿害怕。|She's a little scared of walking alone at night.|Elle a un peu peur de marcher seule le soir.|夜一人で歩くのが、彼女は少し怖いです。|그녀는 밤에 혼자 걸으면 좀 무서워해요.
+急|别急，慢慢说。|Don't rush, take your time.|Ne t'énerve pas, parle doucement.|焦らないで、ゆっくり話して。|서두르지 말고 천천히 말해.
+奇怪|真奇怪，他怎么还没来？|That's strange, why isn't he here yet?|C'est bizarre, pourquoi n'est-il pas encore là ?|おかしいな、彼はどうしてまだ来ないんだろう。|이상하네, 그는 왜 아직 안 오지?
+满意|你对这个房间满意吗？|Are you happy with this room?|Est-ce que cette chambre te convient ?|この部屋に満足していますか。|이 방이 마음에 드세요?
+生气|我回家太晚，妈妈生气了。|I got home too late and Mum got angry.|Je suis rentré trop tard et maman s'est fâchée.|帰りが遅すぎて、母が怒りました。|집에 너무 늦게 들어가서 엄마가 화가 났어요.
+放心|你放心，我会照顾好自己的。|Don't worry, I'll take good care of myself.|Sois tranquille, je prendrai bien soin de moi.|安心して、自分のことはちゃんとするから。|걱정 마, 내 몸은 내가 잘 챙길게.
+难过|小狗丢了，孩子很难过。|The puppy got lost and the child is very sad.|Le petit chien s'est perdu, l'enfant est très triste.|子犬がいなくなって、子どもはとても悲しんでいます。|강아지를 잃어버려서 아이가 많이 슬퍼해요.
+爱人|这是我爱人，她是医生。|This is my wife; she's a doctor.|Voici ma femme, elle est médecin.|こちらは妻です。医者をしています。|이쪽은 제 아내예요. 의사예요.
+着急|火车快开了，他很着急。|The train was about to leave and he was anxious.|Le train allait partir, il était très inquiet.|電車がもうすぐ出るので、彼はとても焦っています。|기차가 곧 떠나서 그는 아주 조급해요.
+感兴趣|我对中国历史很感兴趣。|I'm very interested in Chinese history.|L'histoire de la Chine m'intéresse beaucoup.|私は中国の歴史にとても興味があります。|저는 중국 역사에 관심이 많아요.
+酒|开车的时候不能喝酒。|You can't drink alcohol when you're driving.|On ne doit pas boire d'alcool quand on conduit.|運転するときはお酒を飲んではいけません。|운전할 때는 술을 마시면 안 돼요.
+鸡|我家养了几只鸡。|My family keeps a few chickens.|Nous avons quelques poules à la maison.|うちでは鶏を何羽か飼っています。|우리 집은 닭을 몇 마리 키워요.
+饿|我饿了，咱们去吃饭吧。|I'm hungry, let's go and eat.|J'ai faim, allons manger.|おなかがすいた、ご飯を食べに行こう。|배고파, 우리 밥 먹으러 가자.
+糖|我的咖啡里不要放糖。|No sugar in my coffee, please.|Pas de sucre dans mon café.|私のコーヒーに砂糖は入れないでください。|제 커피에는 설탕 넣지 마세요.
+甜|这个西瓜真甜！|This watermelon is really sweet!|Cette pastèque est vraiment sucrée !|このスイカ、本当に甘い！|이 수박 정말 달다!
+啤酒|天太热了，来一瓶啤酒吧。|It's so hot, let's have a bottle of beer.|Il fait trop chaud, une bouteille de bière, s'il vous plaît.|暑すぎるから、ビールを一本ください。|너무 덥네요, 맥주 한 병 주세요.
+蛋糕|妈妈给我做了一个生日蛋糕。|Mum made me a birthday cake.|Maman m'a fait un gâteau d'anniversaire.|母が誕生日ケーキを作ってくれました。|엄마가 생일 케이크를 만들어 주셨어요.
+碗|我吃了两碗米饭。|I ate two bowls of rice.|J'ai mangé deux bols de riz.|ご飯を二杯食べました。|밥을 두 공기 먹었어요.
+尝|你尝一下，看看好不好吃。|Have a taste and see if it's good.|Goûte, pour voir si c'est bon.|ちょっと味見して、おいしいかどうか見てみて。|맛 좀 보고 맛있는지 봐 봐.
+饮料|你想喝什么饮料？|What would you like to drink?|Qu'est-ce que tu veux boire ?|飲み物は何がいいですか。|무슨 음료 마실래요?
+香蕉|这些香蕉多少钱一斤？|How much are these bananas per jin?|Combien coûtent ces bananes la livre ?|このバナナは一斤いくらですか。|이 바나나는 한 근에 얼마예요?
+菜单|服务员，请给我们菜单。|Excuse me, could we have the menu?|S'il vous plaît, la carte !|すみません、メニューをください。|여기요, 메뉴판 좀 주세요.
+西瓜|夏天我最喜欢吃西瓜。|In summer I love eating watermelon most of all.|En été, ce que je préfère manger, c'est la pastèque.|夏はスイカを食べるのがいちばん好きです。|여름에는 수박 먹는 걸 제일 좋아해요.
+渴|我渴了，有水吗？|I'm thirsty, is there any water?|J'ai soif, il y a de l'eau ?|のどが渇いた、水ある？|목말라, 물 있어?
+筷子|你会用筷子吗？|Can you use chopsticks?|Tu sais te servir de baguettes ?|お箸を使えますか。|젓가락 쓸 줄 알아요?
+方便面|没时间做饭，就吃方便面吧。|No time to cook, let's just have instant noodles.|Pas le temps de cuisiner, mangeons des nouilles instantanées.|ご飯を作る時間がないから、カップ麺にしよう。|밥 할 시간 없으니까 라면 먹자.
+比赛|今天晚上有一场足球比赛。|There's a football match tonight.|Il y a un match de foot ce soir.|今晩サッカーの試合があります。|오늘 밤에 축구 경기가 있어요.
+声音|她的声音很好听。|She has a lovely voice.|Elle a une très jolie voix.|彼女の声はとてもきれいです。|그녀는 목소리가 아주 좋아요.
+房子|他们在城里买了新房子。|They've bought a new house in town.|Ils ont acheté une nouvelle maison en ville.|彼らは町に新しい家を買いました。|그들은 시내에 새집을 샀어요.
+鞋|这双鞋有点儿小。|These shoes are a bit small.|Ces chaussures sont un peu petites.|この靴は少し小さいです。|이 신발은 좀 작아요.
+室|会议室在三楼左边。|The meeting room is on the third floor, on the left.|La salle de réunion est au deuxième étage, à gauche.|会議室は三階の左側です。|회의실은 3층 왼쪽에 있어요.
+纸|请给我一张纸。|Please give me a sheet of paper.|Donne-moi une feuille de papier, s'il te plaît.|紙を一枚ください。|종이 한 장 주세요.
+灯|出门的时候别忘了关灯。|Don't forget to turn off the lights when you go out.|N'oublie pas d'éteindre la lumière en sortant.|出かけるときは電気を消すのを忘れないで。|나갈 때 불 끄는 거 잊지 마.
+干净|房间打扫得很干净。|The room has been cleaned very well.|La chambre est bien propre.|部屋はきれいに掃除してあります。|방이 아주 깨끗하게 청소됐어요.
+花园|我家后面有个小花园。|There's a small garden behind my house.|Il y a un petit jardin derrière chez moi.|家の裏に小さな庭があります。|우리 집 뒤에 작은 정원이 있어요.
+沙发|爸爸在沙发上睡着了。|Dad fell asleep on the sofa.|Papa s'est endormi sur le canapé.|父はソファで寝てしまいました。|아빠가 소파에서 잠드셨어요.
+电梯|电梯坏了，我们走楼梯吧。|The lift is broken, let's take the stairs.|L'ascenseur est en panne, prenons l'escalier.|エレベーターが故障しているから、階段で行こう。|엘리베이터가 고장 났어요, 계단으로 가요.
+冰箱|冰箱里还有两瓶牛奶。|There are still two bottles of milk in the fridge.|Il reste deux bouteilles de lait dans le frigo.|冷蔵庫にまだ牛乳が二本あります。|냉장고에 우유가 아직 두 병 있어요.
+屋子|这间屋子不大，但是很干净。|This room isn't big, but it's very clean.|Cette pièce n'est pas grande, mais elle est très propre.|この部屋は広くないけれど、とてもきれいです。|이 방은 크지 않지만 아주 깨끗해요.
+空调|太热了，把空调打开吧。|It's too hot, turn on the air conditioning.|Il fait trop chaud, allume la climatisation.|暑すぎるから、エアコンをつけよう。|너무 더워요, 에어컨 켜요.
+园|奶奶在园子里种了很多菜。|Grandma has grown lots of vegetables in her garden.|Grand-mère a planté beaucoup de légumes dans son jardin.|祖母は畑にたくさん野菜を植えました。|할머니가 텃밭에 채소를 많이 심으셨어요.
+衬衫|这件白衬衫很好看。|This white shirt looks nice.|Cette chemise blanche est très jolie.|この白いシャツはすてきです。|이 흰 셔츠 예쁘네요.
+楼梯|他每天走楼梯上六楼。|He takes the stairs up to the sixth floor every day.|Il monte au sixième par l'escalier tous les jours.|彼は毎日階段で六階まで上がります。|그는 매일 계단으로 6층까지 올라가요.
+裙子|她今天穿了一条红裙子。|She's wearing a red skirt today.|Elle porte une jupe rouge aujourd'hui.|彼女は今日、赤いスカートをはいています。|그녀는 오늘 빨간 치마를 입었어요.
+大衣|外面很冷，穿上大衣吧。|It's cold outside, put on your coat.|Il fait froid dehors, mets ton manteau.|外は寒いから、コートを着なさい。|밖이 추우니까 코트 입어.
+伞|下雨了，你带伞了吗？|It's raining, did you bring an umbrella?|Il pleut, tu as pris un parapluie ?|雨が降ってきた、傘持ってきた？|비 와요, 우산 가져왔어요?
+打扫|周末我要打扫房间。|I'm going to clean my room at the weekend.|Ce week-end, je vais faire le ménage dans ma chambre.|週末は部屋を掃除します。|주말에 방 청소를 할 거예요.
+瓶子|这个瓶子里是什么？|What's in this bottle?|Qu'est-ce qu'il y a dans cette bouteille ?|この瓶には何が入っていますか。|이 병 안에 뭐가 들어 있어요?
+卫生间|请问，卫生间在哪儿？|Excuse me, where's the toilet?|Excusez-moi, où sont les toilettes ?|すみません、トイレはどこですか。|실례지만 화장실이 어디예요?
+上衣|这件上衣有点儿大。|This top is a bit big.|Ce haut est un peu grand.|この上着は少し大きいです。|이 윗옷은 좀 커요.
+搬家|我们下个月搬家。|We're moving house next month.|Nous déménageons le mois prochain.|私たちは来月引っ越します。|우리는 다음 달에 이사해요.
+邮箱|我已经发到你的邮箱了。|I've already sent it to your email.|Je te l'ai déjà envoyé par e-mail.|もうあなたのメールアドレスに送りました。|벌써 네 메일로 보냈어.
+盘子|请把盘子放在桌子上。|Please put the plates on the table.|Pose les assiettes sur la table, s'il te plaît.|お皿をテーブルに置いてください。|접시를 식탁 위에 놓아 주세요.
+短裤|夏天他总是穿短裤。|He always wears shorts in summer.|L'été, il est toujours en short.|夏、彼はいつも短パンをはいています。|여름에 그는 항상 반바지를 입어요.
+牙刷|我忘了带牙刷。|I forgot to bring my toothbrush.|J'ai oublié ma brosse à dents.|歯ブラシを持ってくるのを忘れました。|칫솔 가져오는 걸 깜빡했어요.
+勺子|给我一个勺子，好吗？|Could you give me a spoon?|Tu peux me donner une cuillère ?|スプーンを一つもらえますか。|숟가락 하나 줄래요?
+注意|过马路要注意安全。|Be careful when you cross the road.|Fais attention en traversant la rue.|道を渡るときは安全に気をつけましょう。|길을 건널 때는 안전에 주의해야 해요.
+换|这件太大了，能换一件吗？|This one is too big, can I change it?|Celui-ci est trop grand, je peux l'échanger ?|これは大きすぎるので、取り替えてもらえますか。|이건 너무 커요, 다른 걸로 바꿀 수 있어요?
+卡|这张卡里没有钱了。|There's no money left on this card.|Il n'y a plus d'argent sur cette carte.|このカードにはもうお金が入っていません。|이 카드에는 돈이 다 떨어졌어요.
+银行|我去银行取钱。|I'm going to the bank to get some money.|Je vais à la banque retirer de l'argent.|銀行にお金を下ろしに行きます。|은행에 돈 찾으러 가요.
+差|这家饭店的服务很差。|The service in this restaurant is very poor.|Le service dans ce restaurant est très mauvais.|このレストランはサービスがとても悪いです。|이 식당은 서비스가 아주 별로예요.
+兴趣|你有什么兴趣爱好？|What hobbies do you have?|Quels sont tes centres d'intérêt ?|どんな趣味がありますか。|취미가 뭐예요?
+方便|住在这儿，买东西很方便。|Living here, shopping is very convenient.|En habitant ici, c'est très pratique pour faire les courses.|ここに住んでいると、買い物がとても便利です。|여기 살면 장 보기가 아주 편해요.
+信用卡|可以用信用卡吗？|Can I pay by credit card?|Je peux payer par carte de crédit ?|クレジットカードは使えますか。|신용카드 돼요?
+外卖|今天不想做饭，叫外卖吧。|I don't feel like cooking today, let's order a takeaway.|Je n'ai pas envie de cuisiner aujourd'hui, commandons à emporter.|今日はご飯を作りたくないから、出前を頼もう。|오늘은 밥 하기 싫으니까 배달시키자.
+银行卡|我的银行卡丢了。|I've lost my bank card.|J'ai perdu ma carte bancaire.|キャッシュカードをなくしました。|은행 카드를 잃어버렸어요.
+干|你在干什么呢？|What are you doing?|Qu'est-ce que tu fais ?|何してるの？|뭐 하고 있어?
+努力|他学习非常努力。|He studies very hard.|Il travaille très dur à l'école.|彼はとても一生懸命勉強しています。|그는 아주 열심히 공부해요.
+段|这段时间我很忙。|I've been very busy lately.|Je suis très occupé en ce moment.|この頃とても忙しいです。|요즘 저는 아주 바빠요.
+服务|这家宾馆的服务很好。|The service at this hotel is very good.|Le service de cet hôtel est très bon.|このホテルはサービスがとてもいいです。|이 호텔은 서비스가 아주 좋아요.
+会议|明天上午有一个重要的会议。|There's an important meeting tomorrow morning.|Il y a une réunion importante demain matin.|明日の午前、大事な会議があります。|내일 오전에 중요한 회의가 있어요.
+办公室|经理在办公室等你。|The manager is waiting for you in the office.|Le directeur t'attend dans son bureau.|部長がオフィスであなたを待っています。|매니저님이 사무실에서 기다리고 계세요.
+经理|我们经理今天不在。|Our manager isn't in today.|Notre directeur n'est pas là aujourd'hui.|部長は今日いません。|우리 매니저님은 오늘 안 계세요.
+员|公司给每位员工发了礼物。|The company gave every employee a gift.|L'entreprise a offert un cadeau à chaque employé.|会社は社員一人一人にプレゼントを配りました。|회사가 직원 모두에게 선물을 줬어요.
+差不多|我们两个人差不多高。|The two of us are about the same height.|Nous sommes à peu près de la même taille.|私たち二人は背の高さがだいたい同じです。|우리 둘은 키가 비슷해요.
+同事|我和同事一起吃午饭。|I have lunch with my colleagues.|Je déjeune avec mes collègues.|同僚と一緒に昼ご飯を食べます。|동료와 같이 점심을 먹어요.
+开会|经理在开会，请等一下。|The manager is in a meeting, please wait a moment.|Le directeur est en réunion, attendez un instant.|部長は会議中です、少々お待ちください。|매니저님은 회의 중이세요, 잠시만 기다려 주세요.
+工作日|工作日我七点起床。|On workdays I get up at seven.|Les jours de semaine, je me lève à sept heures.|平日は七時に起きます。|평일에는 일곱 시에 일어나요.
+试|这件衣服我可以试一下吗？|Can I try this on?|Je peux essayer ce vêtement ?|この服、試着してもいいですか。|이 옷 입어 봐도 돼요?
+习惯|我已经习惯了这里的生活。|I've got used to life here.|Je me suis habitué à la vie ici.|ここの生活にもう慣れました。|여기 생활에 벌써 익숙해졌어요.
+成绩|这次考试他的成绩很好。|He did very well in this exam.|Il a eu de très bonnes notes à cet examen.|今回の試験で、彼はとてもいい成績でした。|이번 시험에서 그는 성적이 아주 좋았어요.
+女生|我们班女生比男生多。|There are more girls than boys in our class.|Dans notre classe, il y a plus de filles que de garçons.|うちのクラスは女子のほうが男子より多いです。|우리 반은 여학생이 남학생보다 많아요.
+名单|你的名字不在名单上。|Your name isn't on the list.|Ton nom n'est pas sur la liste.|あなたの名前は名簿にありません。|당신 이름은 명단에 없어요.
+练|别着急，多练几次就会了。|Don't worry, practise a few more times and you'll get it.|Ne t'en fais pas, entraîne-toi encore quelques fois et tu y arriveras.|焦らないで、何回か練習すればできるようになるよ。|조급해하지 마, 몇 번 더 연습하면 할 수 있을 거야.
+页|请打开书，看第十页。|Please open your books to page ten.|Ouvrez vos livres à la page dix.|本を開いて、十ページを見てください。|책을 펴서 10쪽을 보세요.
+作业|你的作业写完了吗？|Have you finished your homework?|Tu as fini tes devoirs ?|宿題は終わった？|숙제 다 했어?
+男生|那个高高的男生是我哥哥。|That tall boy is my older brother.|Ce grand garçon, c'est mon grand frère.|あの背の高い男の子は私の兄です。|저 키 큰 남학생이 우리 오빠예요.
+刷|这里可以刷卡吗？|Can I pay by card here?|Je peux payer par carte ici ?|ここはカードで払えますか。|여기 카드 돼요?
+练习|这些练习我都做完了。|I've done all these exercises.|J'ai fait tous ces exercices.|この練習問題は全部やりました。|이 연습 문제는 다 풀었어요.
+校长|校长明天来我们班听课。|The head teacher is sitting in on our class tomorrow.|Le directeur vient assister à notre cours demain.|校長先生が明日うちのクラスの授業を見に来ます。|교장 선생님이 내일 우리 반 수업을 참관하러 오세요.
+得分|他这场比赛得分最多。|He scored the most points in this match.|C'est lui qui a marqué le plus de points dans ce match.|この試合では彼がいちばん多く得点しました。|그가 이번 경기에서 가장 많이 득점했어요.
+图书馆|我常去图书馆看书。|I often go to the library to read.|Je vais souvent lire à la bibliothèque.|よく図書館に本を読みに行きます。|저는 자주 도서관에 가서 책을 읽어요.
+校园|我们的校园很漂亮。|Our campus is very beautiful.|Notre campus est très beau.|私たちのキャンパスはとてもきれいです。|우리 캠퍼스는 아주 예뻐요.
+学期|这个学期我有五门课。|I have five courses this semester.|Ce semestre, j'ai cinq cours.|今学期は授業が五つあります。|이번 학기에 수업이 다섯 과목 있어요.
+初中|我弟弟在上初中。|My younger brother is at junior high school.|Mon petit frère est au collège.|弟は中学校に通っています。|제 남동생은 중학교에 다녀요.
+放学|下午四点放学。|School finishes at four in the afternoon.|Les cours finissent à seize heures.|学校は午後四時に終わります。|오후 네 시에 학교가 끝나요.
+年级|我妹妹上三年级。|My younger sister is in year three.|Ma petite sœur est en CE2.|妹は三年生です。|제 여동생은 3학년이에요.
+笔记|你的笔记能借我看看吗？|Could I borrow your notes?|Je peux t'emprunter tes notes ?|ノートをちょっと見せてもらえる？|네 필기 좀 빌려 줄 수 있어?
+铅笔|考试要带铅笔吗？|Do we need to bring pencils to the exam?|Faut-il apporter un crayon à l'examen ?|試験には鉛筆を持っていく必要がありますか。|시험 볼 때 연필 가져가야 해요?
+班级|我们班级一共有四十个学生。|Our class has forty students in all.|Notre classe compte quarante élèves en tout.|私たちのクラスには全部で四十人の学生がいます。|우리 반에는 모두 마흔 명의 학생이 있어요.
+课本|上课别忘了带课本。|Don't forget to bring your textbook to class.|N'oublie pas ton manuel pour le cours.|授業に教科書を持ってくるのを忘れないで。|수업에 교과서 가져오는 거 잊지 마.
+字典|这个字我不认识，查一下字典吧。|I don't know this character, let's look it up in the dictionary.|Je ne connais pas ce caractère, cherchons-le dans le dictionnaire.|この字は知らないから、字典で調べよう。|이 글자는 모르니까 자전을 찾아보자.
+黑板|老师在黑板上写字。|The teacher is writing on the blackboard.|Le professeur écrit au tableau.|先生が黒板に字を書いています。|선생님이 칠판에 글씨를 쓰고 계세요.
+留学|她想去英国留学。|She wants to go and study in the UK.|Elle veut aller faire ses études au Royaume-Uni.|彼女はイギリスに留学したいと思っています。|그녀는 영국에 유학 가고 싶어 해요.
+词典|这本词典很有用。|This dictionary is very useful.|Ce dictionnaire est très utile.|この辞書はとても役に立ちます。|이 사전은 아주 유용해요.
+留学生|我们学校有很多留学生。|There are many international students at our school.|Il y a beaucoup d'étudiants étrangers dans notre école.|うちの学校には留学生がたくさんいます。|우리 학교에는 유학생이 많아요.
+课文|请大家读一下课文。|Everyone, please read the text.|Lisez le texte, s'il vous plaît.|皆さん、本文を読んでください。|여러분, 본문을 읽어 보세요.
+中|在这些颜色中，我最喜欢蓝色。|Of these colours, I like blue best.|Parmi ces couleurs, je préfère le bleu.|この色の中で、青がいちばん好きです。|이 색깔들 중에서 파란색이 제일 좋아요.
+地方|这个地方我以前来过。|I've been to this place before.|Je suis déjà venu ici.|ここには前に来たことがあります。|이곳은 전에 와 본 적이 있어요.
+最后|最后，我们决定坐高铁去。|In the end we decided to take the high-speed train.|Finalement, nous avons décidé de prendre le TGV.|最終的に、私たちは高速鉄道で行くことにしました。|결국 우리는 고속철도를 타고 가기로 했어요.
+放|把书放在桌子上吧。|Put the book on the table.|Pose le livre sur la table.|本は机の上に置いて。|책은 책상 위에 놓아 둬.
+国家|你去过哪些国家？|Which countries have you been to?|Dans quels pays es-tu allé ?|どの国に行ったことがありますか。|어느 나라에 가 봤어요?
+以前|我以前不喜欢吃鱼。|I didn't use to like fish.|Avant, je n'aimais pas le poisson.|以前は魚が好きではありませんでした。|예전에는 생선을 안 좋아했어요.
+城市|上海是一个很大的城市。|Shanghai is a very big city.|Shanghai est une très grande ville.|上海はとても大きな都市です。|상하이는 아주 큰 도시예요.
+汽车|路上的汽车越来越多了。|There are more and more cars on the roads.|Il y a de plus en plus de voitures sur les routes.|道路を走る車がどんどん増えています。|도로에 자동차가 점점 많아지고 있어요.
+面前|他就站在我面前。|He was standing right in front of me.|Il était juste devant moi.|彼は私の目の前に立っていました。|그는 바로 내 앞에 서 있었어요.
+西|往西走两百米就到了。|Walk two hundred metres west and you're there.|Marchez deux cents mètres vers l'ouest et vous y êtes.|西へ二百メートル歩けば着きます。|서쪽으로 200미터 걸어가면 도착해요.
+附近|附近有没有银行？|Is there a bank nearby?|Il y a une banque près d'ici ?|近くに銀行はありますか。|근처에 은행 있어요?
+市|从市里坐车到机场要一个小时。|It takes an hour to get from the city to the airport.|Il faut une heure pour aller du centre-ville à l'aéroport.|市内から空港まで車で一時間かかります。|시내에서 공항까지 차로 한 시간 걸려요.
+方向|我们是不是走错方向了？|Are we going the wrong way?|On ne s'est pas trompés de direction ?|私たち、方向を間違えていない？|우리 방향 잘못 온 거 아니야?
+层|我家住在五层。|We live on the fifth floor.|J'habite au cinquième étage.|うちは五階に住んでいます。|우리 집은 5층이에요.
+街|这条街上有很多饭店。|There are lots of restaurants on this street.|Il y a beaucoup de restaurants dans cette rue.|この通りにはレストランがたくさんあります。|이 거리에는 식당이 많아요.
+船|我们坐船过河吧。|Let's take a boat across the river.|Traversons la rivière en bateau.|船で川を渡りましょう。|우리 배 타고 강을 건너자.
+东|我们从东门进去吧。|Let's go in through the east gate.|Entrons par la porte est.|東門から入りましょう。|우리 동문으로 들어가자.
+南|一直往南开，就能到海边。|Keep driving south and you'll reach the sea.|Continuez vers le sud et vous arriverez à la mer.|ずっと南へ走れば、海に出ます。|계속 남쪽으로 가면 바닷가에 닿아요.
+北|他家在城北，离这儿很远。|He lives in the north of the city, far from here.|Il habite au nord de la ville, loin d'ici.|彼の家は町の北にあって、ここから遠いです。|그의 집은 도시 북쪽이라 여기서 멀어요.
+中间|坐在中间的那个人是我哥哥。|The person sitting in the middle is my older brother.|La personne assise au milieu, c'est mon grand frère.|真ん中に座っている人は私の兄です。|가운데 앉아 있는 사람이 우리 형이에요.
+以下|六岁以下的孩子不用买票。|Children under six don't need a ticket.|Les enfants de moins de six ans n'ont pas besoin de billet.|六歳以下の子どもはチケットがいりません。|여섯 살 이하 어린이는 표를 안 사도 돼요.
+以上|他每天工作十个小时以上。|He works more than ten hours a day.|Il travaille plus de dix heures par jour.|彼は毎日十時間以上働いています。|그는 매일 열 시간 이상 일해요.
+公园|吃完晚饭，我们去公园走走吧。|After dinner, let's go for a walk in the park.|Après le dîner, allons nous promener au parc.|晩ご飯を食べたら、公園を散歩しよう。|저녁 먹고 공원에 산책하러 가자.
+骑|我每天骑车上班。|I cycle to work every day.|Je vais au travail à vélo tous les jours.|毎日自転車で通勤しています。|저는 매일 자전거를 타고 출근해요.
+角|这个本子两块五角钱。|This notebook costs two yuan fifty.|Ce cahier coûte deux yuans cinquante.|このノートは二元五角です。|이 공책은 2위안 5자오예요.
+以外|除了李明以外，大家都来了。|Everyone came except Li Ming.|Tout le monde est venu, sauf Li Ming.|李明以外は、みんな来ました。|리밍 말고는 다 왔어요.
+南方|南方的冬天不太冷。|Winters in the south aren't very cold.|Dans le Sud, l'hiver n'est pas très froid.|南の地方の冬はあまり寒くありません。|남쪽 지방의 겨울은 그다지 춥지 않아요.
+自行车|我的自行车是新买的。|My bike is new.|Mon vélo est tout neuf.|私の自転車は買ったばかりです。|제 자전거는 새로 산 거예요.
+地图|我们先看看地图吧。|Let's have a look at the map first.|Regardons d'abord la carte.|まず地図を見てみよう。|먼저 지도를 좀 보자.
+西方|很多西方人喜欢中国菜。|Many Westerners like Chinese food.|Beaucoup d'Occidentaux aiment la cuisine chinoise.|中華料理が好きな西洋人はたくさんいます。|중국 음식을 좋아하는 서양인이 많아요.
+游客|夏天这里游客很多。|There are lots of tourists here in summer.|Il y a beaucoup de touristes ici en été.|夏はここに観光客がたくさん来ます。|여름에는 여기에 관광객이 많아요.
+北方|北方人喜欢吃面条。|People in the north like noodles.|Dans le Nord, les gens aiment les nouilles.|北の人は麺が好きです。|북쪽 사람들은 국수를 좋아해요.
+行李|你的行李太多了，我帮你拿。|You've got so much luggage, let me help you carry it.|Tu as beaucoup de bagages, je vais t'aider à les porter.|荷物が多いですね、持ちますよ。|짐이 너무 많네요, 제가 들어 드릴게요.
+宾馆|我们住的宾馆离车站很近。|Our hotel is very close to the station.|Notre hôtel est tout près de la gare.|私たちが泊まっているホテルは駅のすぐ近くです。|우리가 묵는 호텔은 역에서 아주 가까워요.
+马路|马路对面有一家银行。|There's a bank across the road.|Il y a une banque de l'autre côté de la rue.|道の向こう側に銀行があります。|길 건너편에 은행이 하나 있어요.
+东方|太阳从东方出来了。|The sun has risen in the east.|Le soleil s'est levé à l'est.|太陽が東から昇ってきました。|해가 동쪽에서 떠올랐어요.
+箱子|这个箱子太重了。|This suitcase is too heavy.|Cette valise est trop lourde.|このスーツケースは重すぎます。|이 여행 가방은 너무 무거워요.
+路边|车停在路边就行。|You can just park by the side of the road.|Tu peux te garer au bord de la route.|車は道ばたに止めればいいですよ。|차는 길가에 세우면 돼요.
+路口|在下一个路口往左走。|Turn left at the next junction.|Tournez à gauche au prochain carrefour.|次の交差点を左に曲がってください。|다음 사거리에서 왼쪽으로 가세요.
+东北|东北的冬天特别冷。|Winters in the north-east are especially cold.|Dans le Nord-Est, l'hiver est particulièrement froid.|東北地方の冬は特に寒いです。|동북 지방의 겨울은 특히 추워요.
+小区|我们小区里有个小公园。|There's a little park in our housing estate.|Il y a un petit parc dans notre résidence.|うちの団地の中に小さな公園があります。|우리 아파트 단지 안에 작은 공원이 있어요.
+护照|出国别忘了带护照。|Don't forget your passport when you go abroad.|N'oublie pas ton passeport quand tu pars à l'étranger.|海外に行くときはパスポートを忘れないで。|해외에 갈 때 여권 챙기는 거 잊지 마.
+西南|他老家在中国西南。|His hometown is in south-west China.|Sa ville natale se trouve dans le sud-ouest de la Chine.|彼の故郷は中国の西南部にあります。|그의 고향은 중국 서남부에 있어요.
+西北|我们去西北旅游了一个星期。|We spent a week travelling in the north-west.|Nous avons voyagé une semaine dans le Nord-Ouest.|私たちは一週間、西北地方を旅行しました。|우리는 일주일 동안 서북 지방을 여행했어요.
+晚点|飞机晚点了一个小时。|The plane was an hour late.|L'avion a eu une heure de retard.|飛行機が一時間遅れました。|비행기가 한 시간 연착됐어요.
+动物园|孩子们都喜欢去动物园。|Children all love going to the zoo.|Les enfants adorent aller au zoo.|子どもたちはみんな動物園に行くのが好きです。|아이들은 모두 동물원에 가는 걸 좋아해요.
+东南|机场在城市的东南边。|The airport is to the south-east of the city.|L'aéroport se trouve au sud-est de la ville.|空港は町の東南にあります。|공항은 도시 동남쪽에 있어요.
+高铁|从北京坐高铁到上海很方便。|It's easy to get from Beijing to Shanghai by high-speed train.|C'est pratique d'aller de Pékin à Shanghai en TGV.|北京から上海へは高速鉄道で行くと便利です。|베이징에서 상하이까지는 고속철도로 가면 편해요.
+马|小时候我骑过马。|I rode a horse when I was little.|Quand j'étais petit, j'ai fait du cheval.|子どもの頃、馬に乗ったことがあります。|어렸을 때 말을 타 본 적이 있어요.
+山|周末我们去爬山吧。|Let's go hiking in the hills at the weekend.|Allons faire de la randonnée en montagne ce week-end.|週末、山登りに行こうよ。|주말에 등산 가자.
+海|我第一次看到大海。|It was the first time I'd seen the sea.|C'était la première fois que je voyais la mer.|初めて海を見ました。|처음으로 바다를 봤어요.
+牛|草地上有几头牛。|There are a few cows in the meadow.|Il y a quelques vaches dans le pré.|草原に牛が何頭かいます。|풀밭에 소가 몇 마리 있어요.
+风|今天风很大，多穿点儿。|It's very windy today, wrap up warm.|Il y a beaucoup de vent aujourd'hui, couvre-toi bien.|今日は風が強いから、多めに着てね。|오늘 바람이 세니까 옷 좀 더 입어.
+环境|这里的环境很好，很安静。|It's a nice place here, very quiet.|L'environnement est agréable ici, très calme.|ここは環境がよくて、とても静かです。|여기는 환경이 좋고 아주 조용해요.
+动物|你最喜欢什么动物？|What's your favourite animal?|Quel est ton animal préféré ?|いちばん好きな動物は何ですか。|어떤 동물을 제일 좋아해요?
+树|路边种了很多树。|Lots of trees have been planted along the road.|On a planté beaucoup d'arbres au bord de la route.|道ばたにたくさん木が植えてあります。|길가에 나무를 많이 심었어요.
+季|这里七八月是雨季。|July and August are the rainy season here.|Ici, juillet et août, c'est la saison des pluies.|ここでは七月と八月が雨季です。|여기는 7, 8월이 우기예요.
+地点|请告诉我见面的地点。|Please tell me where we're meeting.|Dis-moi où on se retrouve, s'il te plaît.|待ち合わせの場所を教えてください。|만날 장소를 알려 주세요.
+太阳|今天太阳很好，出去走走吧。|It's nice and sunny today, let's go for a walk.|Il fait beau soleil aujourd'hui, allons nous promener.|今日はいい天気だから、散歩に出かけよう。|오늘 햇볕이 좋으니까 산책하러 나가자.
+冰|我的饮料里不要加冰。|No ice in my drink, please.|Pas de glaçons dans ma boisson, s'il vous plaît.|私の飲み物には氷を入れないでください。|제 음료에는 얼음 넣지 마세요.
+热情|这里的人都很热情。|People here are very friendly.|Les gens d'ici sont très chaleureux.|ここの人はみんなとても親切です。|여기 사람들은 모두 아주 친절해요.
+河|我们家前面有一条小河。|There's a little river in front of our house.|Il y a une petite rivière devant chez nous.|うちの前に小さな川があります。|우리 집 앞에 작은 개울이 있어요.
+草|山上的羊在吃草。|The sheep on the hill are eating grass.|Les moutons sur la colline broutent de l'herbe.|山の上で羊が草を食べています。|산 위에서 양들이 풀을 먹고 있어요.
+羊|我爷爷养了二十只羊。|My grandpa keeps twenty sheep.|Mon grand-père élève vingt moutons.|祖父は羊を二十頭飼っています。|우리 할아버지는 양을 스무 마리 키우세요.
+夏天|夏天我们常去海边游泳。|In summer we often go swimming at the seaside.|L'été, nous allons souvent nager à la mer.|夏はよく海に泳ぎに行きます。|여름에 우리는 자주 바닷가에 수영하러 가요.
+冬天|北京的冬天很冷。|Winters in Beijing are very cold.|L'hiver est très froid à Pékin.|北京の冬はとても寒いです。|베이징의 겨울은 아주 추워요.
+刮|外面在刮大风。|There's a strong wind blowing outside.|Il y a beaucoup de vent dehors.|外は強い風が吹いています。|밖에 바람이 세게 불고 있어요.
+春天|春天到了，花都开了。|Spring is here and the flowers are all out.|Le printemps est arrivé, toutes les fleurs sont écloses.|春が来て、花がみんな咲きました。|봄이 와서 꽃이 다 피었어요.
+球场|下课后我们去球场打球。|After class we go to the court to play ball.|Après les cours, nous allons jouer au ballon sur le terrain.|授業のあと、コートに行ってボール遊びをします。|수업 끝나고 우리는 운동장에 가서 공놀이를 해요.
+季节|你最喜欢哪个季节？|Which season do you like best?|Quelle est ta saison préférée ?|どの季節がいちばん好きですか。|어느 계절을 제일 좋아해요?
+月亮|今天晚上的月亮真漂亮！|The moon is beautiful tonight!|La lune est magnifique ce soir !|今夜の月は本当にきれい！|오늘 밤 달이 정말 예쁘다!
+秋天|秋天是北京最好的季节。|Autumn is the best season in Beijing.|L'automne est la plus belle saison à Pékin.|秋は北京でいちばんいい季節です。|가을은 베이징에서 가장 좋은 계절이에요.
+外地|他是外地人，刚来这里。|He's not from around here; he's just arrived.|Il n'est pas d'ici, il vient d'arriver.|彼はよその土地から来たばかりです。|그는 타지 사람인데 여기 막 왔어요.
+草地|请不要走在草地上。|Please keep off the grass.|Merci de ne pas marcher sur la pelouse.|芝生に入らないでください。|잔디밭에 들어가지 마세요.
+开花|这些树四月开花。|These trees blossom in April.|Ces arbres fleurissent en avril.|これらの木は四月に花が咲きます。|이 나무들은 4월에 꽃이 피어요.
+四季|这个城市四季都很漂亮。|This city is beautiful all year round.|Cette ville est belle en toute saison.|この町は四季を通じてきれいです。|이 도시는 사계절 내내 아름다워요.
+矿泉水|请给我一瓶矿泉水。|A bottle of mineral water, please.|Une bouteille d'eau minérale, s'il vous plaît.|ミネラルウォーターを一本ください。|생수 한 병 주세요.
+凉快|下了一场雨，天气凉快多了。|After the rain it's much cooler.|Après la pluie, il fait beaucoup plus frais.|雨が降って、ずいぶん涼しくなりました。|비가 한바탕 오더니 날씨가 훨씬 시원해졌어요.
+大熊猫|我在动物园看到了大熊猫。|I saw a giant panda at the zoo.|J'ai vu un panda géant au zoo.|動物園でジャイアントパンダを見ました。|동물원에서 판다를 봤어요.
+雨衣|下雨了，快穿上雨衣。|It's raining, put your raincoat on.|Il pleut, mets vite ton imperméable.|雨だよ、早くレインコートを着て。|비 온다, 빨리 비옷 입어.
+声|请小声一点儿，孩子在睡觉。|Please keep your voice down, the baby is sleeping.|Parle moins fort, s'il te plaît, l'enfant dort.|子どもが寝ているので、小さな声で話してください。|아이가 자고 있으니까 좀 작은 소리로 말해 주세요.
+最近|你最近忙不忙？|Have you been busy lately?|Tu es occupé ces temps-ci ?|最近忙しいですか。|요즘 바빠요?
+双|我想买一双运动鞋。|I'd like to buy a pair of trainers.|Je voudrais acheter une paire de baskets.|スニーカーを一足買いたいです。|운동화 한 켤레 사고 싶어요.

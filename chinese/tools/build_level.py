@@ -332,6 +332,7 @@ if examples:
     blk=re.search(r"(          id: 'hsk%d',[^\n]*\n)((?:          (?!id:)[^\n]*\n)*)" % n, s)
     body=blk.group(2)
     body2=re.sub(r"soon: \[([^\]]*)\]", lambda m: "soon: [" + ", ".join(x for x in m.group(1).split(", ") if x != "'examples'") + "]", body)
+    body2=re.sub(r"          soon: \[\],?\n", "", body2)  # nothing else coming: drop the empty list
     if 'examples:' not in body2:
         body2=re.sub(r"(grammar: \[[\d, ]*\])", lambda m: m.group(1) + ", examples: " + json.dumps(sizes), body2, count=1)
     if body2!=body: open(p,'w').write(s.replace(body, body2, 1))
