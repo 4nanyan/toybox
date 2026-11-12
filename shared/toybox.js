@@ -719,7 +719,6 @@
     },
     {
       id: 'english',
-      noArcade: true, // the arcade plays words and characters; English has no packs there yet
       glyph: 'Aa',
       glyphClass: 'glyph-latin',
       color: '#6d4bd8',
@@ -792,7 +791,6 @@
     },
     {
       id: 'french',
-      noArcade: true, // the arcade plays words and characters; French has no packs there yet
       glyph: 'Éé',
       glyphClass: 'glyph-latin',
       color: '#1f7a8c',
@@ -864,7 +862,6 @@
     },
     {
       id: 'spanish',
-      noArcade: true, // the arcade plays words and characters; Spanish has none there yet
       glyph: 'Ññ',
       glyphClass: 'glyph-latin',
       color: '#c2410c',

@@ -21,7 +21,7 @@ dictation, goals, spaced review):
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
 live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 4 and 6 examples,
-TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the newer courses.
+TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for every live word level (2026-11-12).
 
 ## What exists (live on GitHub Pages)
 
@@ -449,6 +449,20 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
 - Track list and BPM live in `arcade/index.html` (`COURSES`); add a track there when a step goes live.
   It loads the study apps' data files with `V_SENT` and `V_ZH`: bump them with those apps' versions.
   Hiragana and Hangul cards come from the apps via `node arcade/tools/build_scripts.js`.
+- Word packs from the sentences app (2026-11-12): English A1-C2, Español A1-C2, Français A1-C1 (C2 stays
+  `soon` until its word parts exist), JLPT N5-N1, TOPIK 1-6 (`kind: 'words'`, `file: '<set>'`) read the `words`
+  rows of `sentences/data/<set>.js` through the file's `cols`; one stage per word part (about 50 words), named with
+  the part's title. A question shows the meaning in the box and four words of the language taught on the pads (the
+  lane rush direction of the Chinese words; Japanese shows the written form without the ruby readings). Meaning:
+  the UI language, or where that is the language taught or a cell is empty, the first of en, de, zh-Hans, ja, ko
+  with text (the English packs in the English UI read German, the picker's first other language); zh-Hant reads zh-Hans and is
+  tagged `zh-Hant` so shared/hant.js converts it, the words keep their own lang. Words sharing a meaning are never
+  wrong options for each other. Katakana (`kind: 'kana'`) plays the `katakana` and `katakanaPlus` rows of
+  `ja-kana.js` (3 stages: 46, 25, 45) like Hiragana, readings without notes such as "(rare)", ジ/ヂ never options
+  for each other. The sentences files all set `window.SENTENCES`, so they load one at a time (`loadSent`).
+  My review boxes plays mastered word and katakana parts of these sets too (`MINE_PART`), for English, Español and
+  Français as well. Course tabs: English, Español, Français, 中文, 日本語, 한국어; the course pages link to the arcade
+  (`noArcade` removed from English, French and Spanish in shared/toybox.js).
 
 ## Course design (same for all three languages)
 
@@ -595,8 +609,7 @@ In-game signals are English in every language (COMBO, n COMBO!, FEVER, NEW BEST 
 LIFE, FAILED, NO RECORD, STOPPED); card questions, the answer under MISS, notes and settings stay localized.
 Arcade standard (every language): cards are characters, words, idioms and short set sayings, never sentences
 (grammar blanks, conversation lines and sentence packs stay in the study apps). Packs not built yet are listed
-with `kind: 'soon'` and show a "warming up backstage" card; English and French get word packs (A1-C2) when their
-word parts exist. Gap questions (sentences app and review) show every option in one letter case.
+with `kind: 'soon'` and show a "warming up backstage" card (now only HSK 7-9 and French C2 words). Gap questions (sentences app and review) show every option in one letter case.
 Deploy: .github/workflows/pages.yml publishes only the site (no *.md, *.py, *.tsv, *.txt, tools or source
 folders) and adds robots.txt (Disallow: /) while the site is shared with testers only. It takes over once
 Settings > Pages > Source is set to GitHub Actions (with the repository private on GitHub Pro). A new folder
@@ -949,7 +962,7 @@ offer all five UI languages (Spanish is not a UI language). The sentences app te
 (`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` (from B2 on `@cols es en de zh-Hans ja ko`)
 and `@taught es`; `build.py` stores the
 column order in the data (`cols`), and the app and the review read columns through it. Typing ignores ¿ ¡ and accepts
-o/a endings (cansado/cansada). Not in the arcade (`noArcade`).
+o/a endings (cansado/cansada). In the arcade since 2026-11-12: A1-C2 word packs (see the Arcade section).
 Live (complete first level):
 - Sounds and spelling (`spanish/sounds/`, `sentences/src/es-sounds*.txt`): letters and sounds (51 words) and stress
   and written accents (41 words), word parts with lessons that compare each sound with the reader's own language.
@@ -1117,6 +1130,22 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), arcade word packs for every live word level: English A1-C2, Español A1-C2 (a new course tab),
+  Français A1-C1, JLPT N5-N1, TOPIK 1-6 and Katakana are playable (they were `soon`; French C2 and HSK 7-9 stay `soon`
+  until their content exists). Packs read `sentences/data/<set>.js` (`V_SENT` bumped) through its `cols`, one stage per
+  word part with the part's name; the meaning shows in the UI language (German included, English or the next language
+  with text otherwise, zh-Hant converted by shared/hant.js) and the pads show the words of the language taught. Twelve
+  Spanish C2 proverbs longer than 32 characters are left out (they did not fit a pad at the smallest size). My review
+  boxes plays mastered word and katakana parts of these sets. `noArcade` removed from English, French and Spanish in
+  shared/toybox.js, so their course pages link to the arcade (`shared/toybox.js?v=` bumped in every page). Tested in
+  Chromium (390 x 844 and iPhone 13 emulation, a bot playing with pointer events): every new pack's 60-second round to
+  the result screen (SSS with right answers, 0 misses; three empty taps each broke the combo and cost 2.5 life without
+  points), full stages to the end (Katakana 2, Spanish C2 6, and Hiragana 1, Hangul 1, HSK 2 1 as before), 1,067
+  questions checked against the data (meaning in the expected language and lang tag, no wrong option sharing the
+  meaning), peeks in de, en, zh-Hans, zh-Hant (no Simplified text left), ja and ko, the review boxes of all five
+  non-Chinese courses with seeded items, the first-run rules card, the landscape pause on a phone, the existing Chinese
+  packs (pinyin, HSK 1-6, chengyu, spoken) and the course pages' arcade links; no console errors, no "undefined",
+  nothing wider than the screen.
 - 2026-11-12 (UTC), French C1 written, proofread (8 fixes) and live (`french/c1/`; see the French section):
   `@cols fr en de zh-Hans ja ko`, `<b>` in lessons and notes for French only (6 bold runs around CJK grammar terms
   unwrapped before the proofread), the step's description rewritten in every UI language, DATA_V / SENT_V know fr-c1,
