@@ -21,12 +21,11 @@ open(os.path.join(folder, 'index.html'), 'w', encoding='utf-8').write(page)
 # Catalog: the step gets its link and parts instead of "coming soon"
 p = 'shared/toybox.js'
 s = open(p, encoding='utf-8').read()
-old = f"""          id: '{step}',
-          soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
-"""
+# Any "coming soon" list (Japanese steps also list 'kanji', which the sentence levels practise inside the words)
+old = re.compile(r"(?m)^          id: '" + re.escape(step) + r"',\n          soon: \[[^\]\n]*\],\n")
 new = f"""          id: '{step}', href: '{folder}/',
           parts: makeParts('sentences/', '{level}', SENT_PARTS['{level}'].sizes, SENT_PARTS['{level}'].titles, SENT_PARTS['{level}'].goals),
 """
-assert s.count(old) == 1, ('step entry not found', step)
-open(p, 'w', encoding='utf-8').write(s.replace(old, new))
+assert len(old.findall(s)) == 1, ('step entry not found', step)
+open(p, 'w', encoding='utf-8').write(old.sub(lambda m: new, s))
 print('live:', level, '->', folder, '(page from', prev + ')')
