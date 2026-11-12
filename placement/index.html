@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
   <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-11.4">
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.2">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.11">
   <style>
     :root { --c: #3d6fd9; --c-rgb: 61, 111, 217; }
     body { --c-soft: rgba(var(--c-rgb), 0.13); }
@@ -199,7 +199,7 @@
       let words = [];
       if (href.startsWith('chinese/study/')) {
         const lvl = set.replace(/^zh-/, '').replace(/-words-\d+$/, '');
-        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-11.20`, 'ZH_LEVEL');
+        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.11`, 'ZH_LEVEL');
         const col = { en: 2, fr: 3, ja: 4, ko: 5 };
         words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: l => r[col[l] || 2] }));
       } else {

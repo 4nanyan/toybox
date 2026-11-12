@@ -726,6 +726,44 @@ correction of essays or free writing, handwriting. Courses only teach what can b
 - Content proofread once per course by a separate pass (Chinese 20 fixes, Korean 5 for TOPIK 1 and 16 for TOPIK 3, Spanish see git log); not
   yet reviewed by native speakers.
 
+## Finding content errors without paid review
+
+**Mistake reports (learners).** The study apps (sentences/, chinese/study/, review/, and any app on shared/study.js)
+show a small "Report a mistake" link on the back of a card in the card deck and in the answer sheet once a practice
+card is answered. It opens a short sheet (what is wrong: the translation, the word or sentence taught, the
+explanation, the answer choices, something else; an optional comment) and builds a plain-text report: set id, card
+key, the texts on screen, the choice, the comment, the page language, the page address and the `?v=` versions of
+shared/study.js and the data loaded. Nothing about the device, the learner or their saved progress goes in, and
+nothing is sent by the page: the learner copies the report (clipboard, or a box to select by hand) or opens it in
+their own mail app. The sheet's texts are in `RP` in shared/study.js (en, de, zh-Hans, ja, ko; zh-Hant converts).
+- **Where the address is set:** `REPORT_TO` at the top of the "Report a mistake" block in `shared/study.js` (one
+  constant, empty in the repo). While it is empty only "Copy report" is shown. To receive reports by email, create a
+  dedicated mailbox that names no one (not a personal address: this repository is public), put it there, and bump
+  `study.js?v=` in every page that loads it. Never put a personal address in the repo.
+- Tested with Playwright (390x844): the link on a card back and after an answer in sentences/, chinese/study/ and
+  review/; the sheet in ko, ja, zh-Hans, zh-Hant and en; Copy (clipboard and the fallback box); the mail link hidden
+  while `REPORT_TO` is empty and its body equal to the report when set; axe-core clean on the sheet; keyboard (Enter
+  on the link does not also go to the next card or turn the card; Escape closes and focus returns to the link).
+
+**Content checker (machine).** `python3 shared/tools/check_content.py [level ...] [--out <folder>]` reads every live
+level's built data (the makeParts levels in shared/toybox.js, only the kinds listed there) and reports per level:
+(a) answer options that could also be right, (b) the same card twice in a level, (c) translations that are empty,
+the same as the source, far shorter or longer than usual, or left untranslated, (d) word cards repeated from a lower
+level, (e) Chinese pinyin against the characters and tone marks, (f) Japanese kanji without a reading. It prints a
+summary and writes the details outside the repo (default: toybox-check in the system temporary folder). Findings
+are hints: several need a person to judge. Run it before a level goes live and after a proofreading pass.
+- First run (2026-11-12, UTC), 218 findings: no pinyin, reading or word-level errors. Fixed: three HSK 1 example
+  cards offered a synonym of the answer as a wrong option (星期天 for 星期日, 汉语 for 中文 and back);
+  `chinese/tools/build_level.py` now leaves out wrong options with the same English meaning or in a short synonym
+  list. To judge (not changed): 161 gap cards where another card's key phrase also makes a real sentence (the
+  translation shown decides; mostly short replies such as はい、＿。 in ja-n5 and TOPIK conversation); 32 HSK 1-2
+  sentences used both as a grammar and an example card; same meaning for two cards of one part in a UI language
+  (en-a2 arrival/arrive and es-b1 la inversión/invertir in zh-Hans 到达, 投资; 右/右边, 西/西方 and similar
+  pairs in HSK 2-6 English, Japanese and Korean meanings, which differ only by an article, so the apps' exact-match
+  filter lets both through); Latin-script cognates the same in English (six, legal, viral, biodegradable); fr-a1 tu
+  quoted in Japanese; one short casual Korean translation in en-a1. The sentences app and the review do not yet
+  leave out an option whose meaning equals the answer's (the Chinese apps do): doing so would settle the first group.
+
 ## Korean course (`korean/`)
 
 TOPIK 1-3 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
