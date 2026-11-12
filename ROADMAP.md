@@ -659,7 +659,8 @@ the end of the set) or "Got it" (or swipe left / right, ← / →; "Got it" sits
 circles (seen, all mastered) and a summary at the end of each ("6 of 7 known the first time", next set, practise).
 Turning cards is not mastery: the cards marked "Got it" are kept per part on the device (`toybox-deck-v1`:
 `{ setId: [card keys] }`, in backups, merged on restore) until "Start the cards over" (or "Go through it again" for one
-set); the chosen view is `toybox-list-view` (cards or the full list).
+set); the chosen view is `toybox-list-view` (cards or the full list). A card is answered only once turned (no pushing it away unseen); "Back one card" (↶, Backspace
+or Z) undoes the last answers of the set, also from its summary.
 Reading parts keep their list of texts. Grammar and example-sentence cards are gap cards: the key phrase is a blank
 and the meaning the clue ("Show the answer"), so the form is recalled, not just read. The card fits the phone screen
 and a long back scrolls inside it.
