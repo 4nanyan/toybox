@@ -13,7 +13,7 @@ dictation, goals, spaced review):
 | Course | Live | Writing now |
 |---|---|---|
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-4 | Example parts for HSK 5-6 |
-| Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
+| Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5 | TOPIK 6 |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1 | C2 |
 | English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
@@ -40,7 +40,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
 | `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
-| `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-3 live; TOPIK 4-6 "coming soon" |
+| `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-5 live; TOPIK 6 "coming soon" |
 | `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
@@ -804,6 +804,18 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
   text, an essay and an interview, 24 questions with main idea, purpose, attitude and inference), lessons for every
   part but reading (grammar 10 sections each with tables and common mistakes per reader's language, talk 5, words 3),
   notes for every grammar and conversation row, a goal for every part. Proofread once (15 fixes).
+- TOPIK 5 (`korean/topik5/`, `sentences/src/ko-topik5*.txt`, live 2026-11-12): `@cols ko en de zh-Hans ja` like TOPIK 4.
+  Words 6 x 50 (economics, finance and industry; law, politics and public administration; science, medicine and
+  technology; history, philosophy and culture; society, media and the environment; formal nouns, verbs, adjectives
+  and adverbs with ten 사자성어 and ten 관용구), none repeated from TOPIK 1-4; grammar 2 x 40 (-(으)ㄴ/는 데 반해,
+  -(으)ㄴ/는 마당에, -는 한편, -(으)ㄹ지언정, -거니와, -기에, -노라면, -(으)ㄹ뿐더러, -(으)ㄴ/는 이상, -(으)ㄹ세라;
+  -다시피, -는바 / 바, -(으)ㄹ 따름이다, -기 십상이다, -(으)ㄴ/는 듯싶다, -(으)ㄹ망정, -느니 차라리, -건대, -(으)ㄹ진대, -되,
+  하게체 and 하오체 for recognition, -음 / -기 in writing, layered quotations), conversation 2 x 30 (debates, academic
+  presentations, negotiation, press briefings; counselling and mediation, polite criticism, persuasion, interviews),
+  reading (6 texts of 155-163 words: an opinion column, a science text, an economics feature, a history text on the
+  Annals, a press release, an essay; 24 questions on main idea, purpose, detail, attitude and inference), lessons for
+  every part but reading (grammar 10 sections each with tables and common mistakes per reader's language, talk 5,
+  words 3), notes for every grammar and conversation row, a goal for every part. Proofread once (10 fixes).
 
 ## Spanish course (`spanish/`)
 
@@ -912,6 +924,16 @@ continue the next unfinished step." Update the tables above when a step goes liv
   (sentences/tools/build.py now knows the name "German"). Proofread once (10 fixes) before going live.
 - 2026-11-11 (UTC), last: Spanish B2 written (German column in place of French), proofread (16 fixes) and live
   (`spanish/b2/`). Next for Spanish: C1.
+- 2026-11-12 (UTC), TOPIK 5 live: words, grammar, conversation, reading, notes and lessons written (German column);
+  a separate proofread pass (10 fixes: -(으)ㄴ바 and -는바 written together as connective endings per the
+  표준국어대사전 in two grammar rows, their notes, the lesson and the goals; a Japanese translation (関の山), a Chinese
+  translation, a lesson claim on spacing 빅데이터, a Chinese gloss of 민원); built with golive.py (`korean/topik5/` from
+  topik4, step linked with a new description in every UI language), sentences/ and review/ data versions, shared/hant.js
+  regenerated (four TOPIK 5 Taiwan entries in `TW_WORDS`: 个人信息, 虚假信息, 大数据, 分别保存; a few zh-Hans words chosen so
+  the Taiwan step reads right), shared/toybox.js and shared/hant.js `?v=` bumped. Tested in Chromium (390 x 844, en,
+  zh-Hans, zh-Hant, ja): level and course pages, every part (lesson with folds open, card deck, practice answered with
+  its note), review with seeded TOPIK 5 items, the level test through TOPIK 5; no console errors, nothing wider than
+  the screen. Next for Korean: TOPIK 6.
 - 2026-11-11 (UTC), TOPIK 4 live: written with German in place of French (sentences/tools/build.py names the `de`
   column), words, grammar, conversation, reading, notes and lessons; a separate proofread pass (15 fixes: lesson
   claims on -는 한 and on 탓에 at level 3, 잊혀지다 called a double passive rather than non-standard, 행정복지센터
@@ -967,11 +989,11 @@ continue the next unfinished step." Update the tables above when a step goes liv
 Work stopped mid-way (usage limit) and saved, not linked and not proofread, on branch `claude/pensive-mendel-rslwwy`
 (one commit on top of main): Spanish C1 (superseded: C1 is live), English B1
 (superseded: B1 is live), Japanese N4 (superseded: N4 is live), TOPIK 5
-(`ko-topik5.txt`, reading; notes and lessons missing). (Its HSK 3 example chunk and build_level.py fix are superseded:
+(superseded: TOPIK 5 is live). (Its HSK 3 example chunk and build_level.py fix are superseded:
 HSK 3 examples are live and build_level.py drops an empty `soon: []`.) Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
 each level as in the handoff below (complete, proofread, go live with golive.py, rebuild shared/hant.js, bump `?v=`).
-Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-4).
+Live so far: Spanish to B2, English to A2, Korean to TOPIK 5, Chinese HSK 1-6 (lessons, reading; examples HSK 1-4).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1087,7 +1109,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 
 **Queue after that**, each level modelled on the one before, no word overlap with lower levels:
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
-- Korean TOPIK 4, 5, 6.
+- Korean TOPIK 6 (TOPIK 4 and 5 are live).
 - Chinese: example sentences for HSK 5-6 (`hsk<N>-examples.txt`, as HSK 1-4; HSK 1-6 lessons and reading are done); later HSK 7-9.
 - Paused for the other courses: French A1 proofread, French A2 (English A2 and B1 are live; next English B2; Japanese N4 is live, next N3).
 
