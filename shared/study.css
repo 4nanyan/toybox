@@ -231,6 +231,10 @@ body.fit .progress > span:last-child { font-variant-numeric: tabular-nums; font-
      scroll container, so the card's own pan-y does not reach in here) */
   touch-action: pan-y; padding: 40px 22px 26px; border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-2, var(--shadow-1));
   display: grid; align-content: center; justify-items: center; gap: 10px; text-align: center; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+/* iOS Safari lets a face's contents show through mirrored (backface-visibility is not enough there): the hidden face
+   is made invisible halfway through the turn (the turn takes 0.5s) */
+.deck-face { transition: visibility 0s 0.2s; }
+.deck-card.flipped .deck-face.front, .deck-card:not(.flipped) .deck-face.back { visibility: hidden; }
 .deck-face.back { transform: rotateY(180deg); background: linear-gradient(180deg, var(--c-soft, var(--surface-2)), var(--surface) 46%); }
 .deck-card[data-lean="know"] .deck-face { box-shadow: 0 0 0 3px var(--good), var(--shadow-2, var(--shadow-1)); }
 .deck-card[data-lean="again"] .deck-face { box-shadow: 0 0 0 3px var(--bad), var(--shadow-2, var(--shadow-1)); }
@@ -268,7 +272,7 @@ body.fit .progress > span:last-child { font-variant-numeric: tabular-nums; font-
 .dk-extra:empty { display: none; }
 .dk-blank { display: inline-block; min-width: 2.6em; height: 1.1em; vertical-align: -0.15em; margin: 0 2px; border-bottom: 3px solid var(--c-ink, var(--c)); }
 .dk-hint { font-size: 15px; color: var(--text-2); line-height: 1.5; }
-@media (prefers-reduced-motion: reduce) { .deck-inner, .deck-card { transition: none; } .deck-card.enter, .deck-card.enter-back { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .deck-inner, .deck-card, .deck-face { transition: none; } .deck-card.enter, .deck-card.enter-back { animation: none; } }
 @media (hover: hover) { .deck-card:hover .deck-face { box-shadow: var(--shadow-2, var(--shadow-1)), 0 0 0 1px var(--line); } }
 /* ---------- Report a mistake (shared/study.js): a quiet link, and a short sheet that rises from the bottom ---------- */
 .report-row { display: flex; justify-content: flex-end; justify-self: stretch; margin: -4px 0 -2px; }
