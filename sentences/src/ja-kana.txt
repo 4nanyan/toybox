@@ -1,191 +1,191 @@
 # Japanese kana step, written for this repo: the voiced and combined hiragana, then katakana with its voiced,
 # combined and extended sounds (the 46 basic hiragana have their own app). [brackets] mark the kana.
 # Romanization: modified Hepburn. Where two kana share a sound, the rarer one says so, so every answer is unique.
-# Lines: part|kana|English|French|Chinese (Simplified)|Korean
-@cols ja en fr zh-Hans ko
+# Lines: part|kana|English|French|German|Chinese (Simplified)|Korean
+@cols ja en fr de zh-Hans ko
 @taught ja
-@title hiraganaPlus.1|Hiragana with ゛ and ゜|Les hiragana avec ゛ et ゜|平假名的浊音和半浊音|히라가나 탁음·반탁음
-@title hiraganaPlus.2|Hiragana combinations (きゃ, しゅ…)|Hiragana combinés (きゃ, しゅ…)|平假名拗音（きゃ、しゅ……）|히라가나 요음 (きゃ, しゅ…)
-@title katakana.1|The 46 basic katakana|Les 46 katakana de base|46个基本片假名|기본 가타카나 46자
-@title katakanaPlus.1|Katakana with ゛ and ゜|Les katakana avec ゛ et ゜|片假名的浊音和半浊音|가타카나 탁음·반탁음
-@title katakanaPlus.2|Katakana combinations and foreign sounds|Katakana combinés et sons étrangers|片假名拗音和外来语音|가타카나 요음과 외래어 소리
-# @goal part|example in Japanese|why en|why fr|why zh-Hans|why ko|can en|can fr|can zh-Hans|can ko
-@goal hiraganaPlus.1|か → が、は → ば → ぱ|Two small marks turn the basic hiragana into 25 more sounds: ゛ makes a sound voiced, and ゜ turns h into p. “{ex}” They are in almost every sentence, from the particle が to です.|Deux petits signes ajoutent 25 sons aux hiragana de base : ゛ rend un son voisé, et ゜ change le h en p. « {ex} » On les trouve dans presque chaque phrase, de la particule が jusqu'à です.|两个小符号让基本平假名多出25个音：゛让音变成浊音，゜把 h 变成 p。“{ex}” 从助词が到です，几乎每句话里都有它们。|작은 표시 두 개로 기본 히라가나에 25개의 소리가 더해집니다. ゛는 소리를 탁하게 만들고, ゜는 h를 p로 바꿉니다. “{ex}” 조사 が부터 です까지, 거의 모든 문장에 나옵니다.|Recognise the 25 hiragana with ゛ and ゜, know which basic letter each one comes from, and type them.|Reconnaître les 25 hiragana avec ゛ et ゜, savoir de quel caractère de base vient chacun, et les taper.|认识25个带゛和゜的平假名，知道它们分别来自哪个基本假名，并能打出来。|゛와 ゜가 붙은 히라가나 25자를 알아보고, 각각 어떤 기본 글자에서 왔는지 알고, 입력할 수 있습니다.
-@goal hiraganaPlus.2|き + ゃ → きゃ、とうきょう|A small ゃ, ゅ or ょ after a letter makes one quick syllable out of two: this is how Japanese writes sounds like kya, sho and ju. “{ex}” Tōkyō, kyō (today) and shashin (photo) all need them.|Un petit ゃ, ゅ ou ょ après un caractère fond deux syllabes en une seule, rapide : c'est ainsi que le japonais écrit kya, sho ou ju. « {ex} » Tōkyō, kyō (aujourd'hui) et shashin (photo) en ont besoin.|在假名后面加一个小写的ゃ、ゅ、ょ，两个音就合成一个短音节：日语就是这样写 kya、sho、ju 的。“{ex}” 东京、今天（きょう）、照片（しゃしん）都要用到。|글자 뒤에 작은 ゃ, ゅ, ょ를 붙이면 두 음절이 짧은 한 음절이 됩니다. 일본어는 이렇게 kya, sho, ju 같은 소리를 씁니다. “{ex}” 도쿄, 오늘(きょう), 사진(しゃしん)에 모두 필요합니다.|Recognise the 33 combinations with a small ゃ, ゅ or ょ, recognise the small っ and long vowels in words, and type them.|Reconnaître les 33 combinaisons avec un petit ゃ, ゅ ou ょ, reconnaître le petit っ et les voyelles longues dans les mots, et les taper.|认识33个带小写ゃ、ゅ、ょ的拗音，认出词里的促音っ和长音，并能打出来。|작은 ゃ, ゅ, ょ가 붙은 요음 33개를 알아보고, 단어 속의 작은 っ와 장음을 알아보고, 입력할 수 있습니다.
-@goal katakana.1|コーヒー、テレビ、ホテル|Katakana is the second alphabet: the same 46 sounds as hiragana, in straighter shapes, used for words from other languages, names and emphasis. “{ex}” Menus, signs and shop shelves are full of it.|Les katakana forment le deuxième syllabaire : les mêmes 46 sons que les hiragana, en traits plus droits, pour les mots venus d'autres langues, les noms et l'emphase. « {ex} » Les menus, les panneaux et les rayons en sont remplis.|片假名是第二套假名：和平假名同样的46个音，笔画更直，用来写外来语、外国人名和需要强调的词。“{ex}” 菜单、招牌和货架上到处都是。|가타카나는 두 번째 문자입니다. 히라가나와 같은 46개 소리를 더 곧은 모양으로 쓰며, 외래어, 외국 이름, 강조에 씁니다. “{ex}” 메뉴, 간판, 가게 진열대가 가타카나로 가득합니다.|Recognise the 46 basic katakana, tell apart look-alikes such as シ and ツ or ソ and ン, recognise the long-vowel mark ー, and type them.|Reconnaître les 46 katakana de base, distinguer les caractères qui se ressemblent comme シ et ツ ou ソ et ン, reconnaître le trait de voyelle longue ー, et les taper.|认识46个基本片假名，分清シ和ツ、ソ和ン等形近字，认出长音符号ー，并能打出来。|기본 가타카나 46자를 알아보고, シ와 ツ, ソ와 ン처럼 닮은 글자를 구별하고, 장음 표시 ー를 알아보고, 입력할 수 있습니다.
-@goal katakanaPlus.1|バス、パン、ゲーム|Words from abroad are full of b, p, g and d, so the voiced katakana come up all the time. “{ex}” The marks work exactly as in hiragana.|Les mots venus de l'étranger sont pleins de b, p, g et d : les katakana voisés reviennent sans cesse. « {ex} » Les signes fonctionnent exactement comme pour les hiragana.|外来语里有很多 b、p、g、d，所以片假名的浊音随处可见。“{ex}” 这些符号的用法和平假名完全一样。|외래어에는 b, p, g, d가 많아서 가타카나 탁음이 늘 나옵니다. “{ex}” 표시의 쓰임은 히라가나와 똑같습니다.|Recognise the 25 katakana with ゛ and ゜ and type them in common loanwords.|Reconnaître les 25 katakana avec ゛ et ゜ et les taper dans des mots d'emprunt courants.|认识25个带゛和゜的片假名，并能在常见外来语中打出来。|゛와 ゜가 붙은 가타카나 25자를 알아보고, 자주 쓰는 외래어에서 입력할 수 있습니다.
-@goal katakanaPlus.2|パーティー、フォーク、ジュース|To write foreign words, katakana adds small vowels to make sounds Japanese did not have: ti, fa, che, she. “{ex}” With these, you can read most menus and shop signs.|Pour écrire les mots étrangers, les katakana ajoutent de petites voyelles et créent des sons que le japonais n'avait pas : ti, fa, che, she. « {ex} » Avec eux, on lit la plupart des menus et des enseignes.|为了写外来语，片假名会加上小写元音，造出日语原来没有的音：ti、fa、che、she。“{ex}” 学会这些，大部分菜单和招牌就能读懂了。|외래어를 쓰기 위해 가타카나는 작은 모음을 붙여 일본어에 원래 없던 소리를 만듭니다. ti, fa, che, she. “{ex}” 이것만 알면 메뉴와 간판 대부분을 읽을 수 있습니다.|Recognise the 33 katakana combinations and 12 extended ones such as ティ, ファ and ジェ, understand how English and French words are adapted into katakana, and type them.|Reconnaître les 33 combinaisons de katakana et 12 combinaisons étendues comme ティ, ファ et ジェ, comprendre comment les mots anglais et français passent en katakana, et les taper.|认识33个片假名拗音和ティ、ファ、ジェ等12个扩展组合，了解英语和法语单词怎样变成片假名，并能打出来。|가타카나 요음 33개와 ティ, ファ, ジェ 같은 확장 표기 12개를 알아보고, 영어와 프랑스어 단어가 가타카나로 어떻게 바뀌는지 이해하고, 입력할 수 있습니다.
-hiraganaPlus.1|[が]|ga|ga|ga|ga
-hiraganaPlus.1|[ぎ]|gi|gi|gi|gi
-hiraganaPlus.1|[ぐ]|gu|gu|gu|gu
-hiraganaPlus.1|[げ]|ge|ge|ge|ge
-hiraganaPlus.1|[ご]|go|go|go|go
-hiraganaPlus.1|[ざ]|za|za|za|za
-hiraganaPlus.1|[じ]|ji|ji|ji|ji
-hiraganaPlus.1|[ず]|zu|zu|zu|zu
-hiraganaPlus.1|[ぜ]|ze|ze|ze|ze
-hiraganaPlus.1|[ぞ]|zo|zo|zo|zo
-hiraganaPlus.1|[だ]|da|da|da|da
-hiraganaPlus.1|[ぢ]|ji (ぢ, rare)|ji (ぢ, rare)|ji（ぢ，少用）|ji (ぢ, 드묾)
-hiraganaPlus.1|[づ]|zu (づ, rare)|zu (づ, rare)|zu（づ，少用）|zu (づ, 드묾)
-hiraganaPlus.1|[で]|de|de|de|de
-hiraganaPlus.1|[ど]|do|do|do|do
-hiraganaPlus.1|[ば]|ba|ba|ba|ba
-hiraganaPlus.1|[び]|bi|bi|bi|bi
-hiraganaPlus.1|[ぶ]|bu|bu|bu|bu
-hiraganaPlus.1|[べ]|be|be|be|be
-hiraganaPlus.1|[ぼ]|bo|bo|bo|bo
-hiraganaPlus.1|[ぱ]|pa|pa|pa|pa
-hiraganaPlus.1|[ぴ]|pi|pi|pi|pi
-hiraganaPlus.1|[ぷ]|pu|pu|pu|pu
-hiraganaPlus.1|[ぺ]|pe|pe|pe|pe
-hiraganaPlus.1|[ぽ]|po|po|po|po
-hiraganaPlus.2|[きゃ]|kya|kya|kya|kya
-hiraganaPlus.2|[きゅ]|kyu|kyu|kyu|kyu
-hiraganaPlus.2|[きょ]|kyo|kyo|kyo|kyo
-hiraganaPlus.2|[しゃ]|sha|sha|sha|sha
-hiraganaPlus.2|[しゅ]|shu|shu|shu|shu
-hiraganaPlus.2|[しょ]|sho|sho|sho|sho
-hiraganaPlus.2|[ちゃ]|cha|cha|cha|cha
-hiraganaPlus.2|[ちゅ]|chu|chu|chu|chu
-hiraganaPlus.2|[ちょ]|cho|cho|cho|cho
-hiraganaPlus.2|[にゃ]|nya|nya|nya|nya
-hiraganaPlus.2|[にゅ]|nyu|nyu|nyu|nyu
-hiraganaPlus.2|[にょ]|nyo|nyo|nyo|nyo
-hiraganaPlus.2|[ひゃ]|hya|hya|hya|hya
-hiraganaPlus.2|[ひゅ]|hyu|hyu|hyu|hyu
-hiraganaPlus.2|[ひょ]|hyo|hyo|hyo|hyo
-hiraganaPlus.2|[みゃ]|mya|mya|mya|mya
-hiraganaPlus.2|[みゅ]|myu|myu|myu|myu
-hiraganaPlus.2|[みょ]|myo|myo|myo|myo
-hiraganaPlus.2|[りゃ]|rya|rya|rya|rya
-hiraganaPlus.2|[りゅ]|ryu|ryu|ryu|ryu
-hiraganaPlus.2|[りょ]|ryo|ryo|ryo|ryo
-hiraganaPlus.2|[ぎゃ]|gya|gya|gya|gya
-hiraganaPlus.2|[ぎゅ]|gyu|gyu|gyu|gyu
-hiraganaPlus.2|[ぎょ]|gyo|gyo|gyo|gyo
-hiraganaPlus.2|[じゃ]|ja|ja|ja|ja
-hiraganaPlus.2|[じゅ]|ju|ju|ju|ju
-hiraganaPlus.2|[じょ]|jo|jo|jo|jo
-hiraganaPlus.2|[びゃ]|bya|bya|bya|bya
-hiraganaPlus.2|[びゅ]|byu|byu|byu|byu
-hiraganaPlus.2|[びょ]|byo|byo|byo|byo
-hiraganaPlus.2|[ぴゃ]|pya|pya|pya|pya
-hiraganaPlus.2|[ぴゅ]|pyu|pyu|pyu|pyu
-hiraganaPlus.2|[ぴょ]|pyo|pyo|pyo|pyo
-katakana.1|[ア]|a|a|a|a
-katakana.1|[イ]|i|i|i|i
-katakana.1|[ウ]|u|u|u|u
-katakana.1|[エ]|e|e|e|e
-katakana.1|[オ]|o|o|o|o
-katakana.1|[カ]|ka|ka|ka|ka
-katakana.1|[キ]|ki|ki|ki|ki
-katakana.1|[ク]|ku|ku|ku|ku
-katakana.1|[ケ]|ke|ke|ke|ke
-katakana.1|[コ]|ko|ko|ko|ko
-katakana.1|[サ]|sa|sa|sa|sa
-katakana.1|[シ]|shi|shi|shi|shi
-katakana.1|[ス]|su|su|su|su
-katakana.1|[セ]|se|se|se|se
-katakana.1|[ソ]|so|so|so|so
-katakana.1|[タ]|ta|ta|ta|ta
-katakana.1|[チ]|chi|chi|chi|chi
-katakana.1|[ツ]|tsu|tsu|tsu|tsu
-katakana.1|[テ]|te|te|te|te
-katakana.1|[ト]|to|to|to|to
-katakana.1|[ナ]|na|na|na|na
-katakana.1|[ニ]|ni|ni|ni|ni
-katakana.1|[ヌ]|nu|nu|nu|nu
-katakana.1|[ネ]|ne|ne|ne|ne
-katakana.1|[ノ]|no|no|no|no
-katakana.1|[ハ]|ha|ha|ha|ha
-katakana.1|[ヒ]|hi|hi|hi|hi
-katakana.1|[フ]|fu|fu|fu|fu
-katakana.1|[ヘ]|he|he|he|he
-katakana.1|[ホ]|ho|ho|ho|ho
-katakana.1|[マ]|ma|ma|ma|ma
-katakana.1|[ミ]|mi|mi|mi|mi
-katakana.1|[ム]|mu|mu|mu|mu
-katakana.1|[メ]|me|me|me|me
-katakana.1|[モ]|mo|mo|mo|mo
-katakana.1|[ヤ]|ya|ya|ya|ya
-katakana.1|[ユ]|yu|yu|yu|yu
-katakana.1|[ヨ]|yo|yo|yo|yo
-katakana.1|[ラ]|ra|ra|ra|ra
-katakana.1|[リ]|ri|ri|ri|ri
-katakana.1|[ル]|ru|ru|ru|ru
-katakana.1|[レ]|re|re|re|re
-katakana.1|[ロ]|ro|ro|ro|ro
-katakana.1|[ワ]|wa|wa|wa|wa
-katakana.1|[ヲ]|wo (o)|wo (o)|wo (o)|wo (o)
-katakana.1|[ン]|n|n|n|n
-katakanaPlus.1|[ガ]|ga|ga|ga|ga
-katakanaPlus.1|[ギ]|gi|gi|gi|gi
-katakanaPlus.1|[グ]|gu|gu|gu|gu
-katakanaPlus.1|[ゲ]|ge|ge|ge|ge
-katakanaPlus.1|[ゴ]|go|go|go|go
-katakanaPlus.1|[ザ]|za|za|za|za
-katakanaPlus.1|[ジ]|ji|ji|ji|ji
-katakanaPlus.1|[ズ]|zu|zu|zu|zu
-katakanaPlus.1|[ゼ]|ze|ze|ze|ze
-katakanaPlus.1|[ゾ]|zo|zo|zo|zo
-katakanaPlus.1|[ダ]|da|da|da|da
-katakanaPlus.1|[ヂ]|ji (ヂ, rare)|ji (ヂ, rare)|ji（ヂ，少用）|ji (ヂ, 드묾)
-katakanaPlus.1|[ヅ]|zu (ヅ, rare)|zu (ヅ, rare)|zu（ヅ，少用）|zu (ヅ, 드묾)
-katakanaPlus.1|[デ]|de|de|de|de
-katakanaPlus.1|[ド]|do|do|do|do
-katakanaPlus.1|[バ]|ba|ba|ba|ba
-katakanaPlus.1|[ビ]|bi|bi|bi|bi
-katakanaPlus.1|[ブ]|bu|bu|bu|bu
-katakanaPlus.1|[ベ]|be|be|be|be
-katakanaPlus.1|[ボ]|bo|bo|bo|bo
-katakanaPlus.1|[パ]|pa|pa|pa|pa
-katakanaPlus.1|[ピ]|pi|pi|pi|pi
-katakanaPlus.1|[プ]|pu|pu|pu|pu
-katakanaPlus.1|[ペ]|pe|pe|pe|pe
-katakanaPlus.1|[ポ]|po|po|po|po
-katakanaPlus.2|[キャ]|kya|kya|kya|kya
-katakanaPlus.2|[キュ]|kyu|kyu|kyu|kyu
-katakanaPlus.2|[キョ]|kyo|kyo|kyo|kyo
-katakanaPlus.2|[シャ]|sha|sha|sha|sha
-katakanaPlus.2|[シュ]|shu|shu|shu|shu
-katakanaPlus.2|[ショ]|sho|sho|sho|sho
-katakanaPlus.2|[チャ]|cha|cha|cha|cha
-katakanaPlus.2|[チュ]|chu|chu|chu|chu
-katakanaPlus.2|[チョ]|cho|cho|cho|cho
-katakanaPlus.2|[ニャ]|nya|nya|nya|nya
-katakanaPlus.2|[ニュ]|nyu|nyu|nyu|nyu
-katakanaPlus.2|[ニョ]|nyo|nyo|nyo|nyo
-katakanaPlus.2|[ヒャ]|hya|hya|hya|hya
-katakanaPlus.2|[ヒュ]|hyu|hyu|hyu|hyu
-katakanaPlus.2|[ヒョ]|hyo|hyo|hyo|hyo
-katakanaPlus.2|[ミャ]|mya|mya|mya|mya
-katakanaPlus.2|[ミュ]|myu|myu|myu|myu
-katakanaPlus.2|[ミョ]|myo|myo|myo|myo
-katakanaPlus.2|[リャ]|rya|rya|rya|rya
-katakanaPlus.2|[リュ]|ryu|ryu|ryu|ryu
-katakanaPlus.2|[リョ]|ryo|ryo|ryo|ryo
-katakanaPlus.2|[ギャ]|gya|gya|gya|gya
-katakanaPlus.2|[ギュ]|gyu|gyu|gyu|gyu
-katakanaPlus.2|[ギョ]|gyo|gyo|gyo|gyo
-katakanaPlus.2|[ジャ]|ja|ja|ja|ja
-katakanaPlus.2|[ジュ]|ju|ju|ju|ju
-katakanaPlus.2|[ジョ]|jo|jo|jo|jo
-katakanaPlus.2|[ビャ]|bya|bya|bya|bya
-katakanaPlus.2|[ビュ]|byu|byu|byu|byu
-katakanaPlus.2|[ビョ]|byo|byo|byo|byo
-katakanaPlus.2|[ピャ]|pya|pya|pya|pya
-katakanaPlus.2|[ピュ]|pyu|pyu|pyu|pyu
-katakanaPlus.2|[ピョ]|pyo|pyo|pyo|pyo
-katakanaPlus.2|[ティ]|ti|ti|ti|ti
-katakanaPlus.2|[ディ]|di|di|di|di
-katakanaPlus.2|[ファ]|fa|fa|fa|fa
-katakanaPlus.2|[フィ]|fi|fi|fi|fi
-katakanaPlus.2|[フェ]|fe|fe|fe|fe
-katakanaPlus.2|[フォ]|fo|fo|fo|fo
-katakanaPlus.2|[ウィ]|wi|wi|wi|wi
-katakanaPlus.2|[ウェ]|we|we|we|we
-katakanaPlus.2|[ヴ]|vu|vu|vu|vu
-katakanaPlus.2|[チェ]|che|che|che|che
-katakanaPlus.2|[シェ]|she|she|she|she
-katakanaPlus.2|[ジェ]|je|je|je|je
+@title hiraganaPlus.1|Hiragana with ゛ and ゜|Les hiragana avec ゛ et ゜|Hiragana mit ゛ und ゜|平假名的浊音和半浊音|히라가나 탁음·반탁음
+@title hiraganaPlus.2|Hiragana combinations (きゃ, しゅ…)|Hiragana combinés (きゃ, しゅ…)|Hiragana-Kombinationen (きゃ, しゅ…)|平假名拗音（きゃ、しゅ……）|히라가나 요음 (きゃ, しゅ…)
+@title katakana.1|The 46 basic katakana|Les 46 katakana de base|Die 46 Grund-Katakana|46个基本片假名|기본 가타카나 46자
+@title katakanaPlus.1|Katakana with ゛ and ゜|Les katakana avec ゛ et ゜|Katakana mit ゛ und ゜|片假名的浊音和半浊音|가타카나 탁음·반탁음
+@title katakanaPlus.2|Katakana combinations and foreign sounds|Katakana combinés et sons étrangers|Katakana-Kombinationen und fremde Laute|片假名拗音和外来语音|가타카나 요음과 외래어 소리
+# @goal part|example in Japanese|why en|why fr|why de|why zh-Hans|why ko|can en|can fr|can de|can zh-Hans|can ko
+@goal hiraganaPlus.1|か → が、は → ば → ぱ|Two small marks turn the basic hiragana into 25 more sounds: ゛ makes a sound voiced, and ゜ turns h into p. “{ex}” They are in almost every sentence, from the particle が to です.|Deux petits signes ajoutent 25 sons aux hiragana de base : ゛ rend un son voisé, et ゜ change le h en p. « {ex} » On les trouve dans presque chaque phrase, de la particule が jusqu'à です.|Zwei kleine Zeichen machen aus den Grund-Hiragana 25 weitere Laute: ゛ macht einen Laut stimmhaft, und ゜ macht aus h ein p. „{ex}“ Sie stehen in fast jedem Satz, von der Partikel が bis zu です.|两个小符号让基本平假名多出25个音：゛让音变成浊音，゜把 h 变成 p。“{ex}” 从助词が到です，几乎每句话里都有它们。|작은 표시 두 개로 기본 히라가나에 25개의 소리가 더해집니다. ゛는 소리를 탁하게 만들고, ゜는 h를 p로 바꿉니다. “{ex}” 조사 が부터 です까지, 거의 모든 문장에 나옵니다.|Recognise the 25 hiragana with ゛ and ゜, know which basic letter each one comes from, and type them.|Reconnaître les 25 hiragana avec ゛ et ゜, savoir de quel caractère de base vient chacun, et les taper.|Die 25 Hiragana mit ゛ und ゜ erkennen, wissen, von welchem Grundzeichen jedes kommt, und sie tippen.|认识25个带゛和゜的平假名，知道它们分别来自哪个基本假名，并能打出来。|゛와 ゜가 붙은 히라가나 25자를 알아보고, 각각 어떤 기본 글자에서 왔는지 알고, 입력할 수 있습니다.
+@goal hiraganaPlus.2|き + ゃ → きゃ、とうきょう|A small ゃ, ゅ or ょ after a letter makes one quick syllable out of two: this is how Japanese writes sounds like kya, sho and ju. “{ex}” Tōkyō, kyō (today) and shashin (photo) all need them.|Un petit ゃ, ゅ ou ょ après un caractère fond deux syllabes en une seule, rapide : c'est ainsi que le japonais écrit kya, sho ou ju. « {ex} » Tōkyō, kyō (aujourd'hui) et shashin (photo) en ont besoin.|Ein kleines ゃ, ゅ oder ょ nach einem Zeichen macht aus zwei Silben eine schnelle: So schreibt das Japanische Laute wie kya, sho und ju. „{ex}“ Tōkyō, kyō (heute) und shashin (Foto) brauchen sie alle.|在假名后面加一个小写的ゃ、ゅ、ょ，两个音就合成一个短音节：日语就是这样写 kya、sho、ju 的。“{ex}” 东京、今天（きょう）、照片（しゃしん）都要用到。|글자 뒤에 작은 ゃ, ゅ, ょ를 붙이면 두 음절이 짧은 한 음절이 됩니다. 일본어는 이렇게 kya, sho, ju 같은 소리를 씁니다. “{ex}” 도쿄, 오늘(きょう), 사진(しゃしん)에 모두 필요합니다.|Recognise the 33 combinations with a small ゃ, ゅ or ょ, recognise the small っ and long vowels in words, and type them.|Reconnaître les 33 combinaisons avec un petit ゃ, ゅ ou ょ, reconnaître le petit っ et les voyelles longues dans les mots, et les taper.|Die 33 Kombinationen mit kleinem ゃ, ゅ oder ょ erkennen, das kleine っ und lange Vokale in Wörtern erkennen und sie tippen.|认识33个带小写ゃ、ゅ、ょ的拗音，认出词里的促音っ和长音，并能打出来。|작은 ゃ, ゅ, ょ가 붙은 요음 33개를 알아보고, 단어 속의 작은 っ와 장음을 알아보고, 입력할 수 있습니다.
+@goal katakana.1|コーヒー、テレビ、ホテル|Katakana is the second alphabet: the same 46 sounds as hiragana, in straighter shapes, used for words from other languages, names and emphasis. “{ex}” Menus, signs and shop shelves are full of it.|Les katakana forment le deuxième syllabaire : les mêmes 46 sons que les hiragana, en traits plus droits, pour les mots venus d'autres langues, les noms et l'emphase. « {ex} » Les menus, les panneaux et les rayons en sont remplis.|Katakana ist die zweite Silbenschrift: dieselben 46 Laute wie Hiragana in geraderen Formen, für Wörter aus anderen Sprachen, Namen und Betonung. „{ex}“ Speisekarten, Schilder und Ladenregale sind voll davon.|片假名是第二套假名：和平假名同样的46个音，笔画更直，用来写外来语、外国人名和需要强调的词。“{ex}” 菜单、招牌和货架上到处都是。|가타카나는 두 번째 문자입니다. 히라가나와 같은 46개 소리를 더 곧은 모양으로 쓰며, 외래어, 외국 이름, 강조에 씁니다. “{ex}” 메뉴, 간판, 가게 진열대가 가타카나로 가득합니다.|Recognise the 46 basic katakana, tell apart look-alikes such as シ and ツ or ソ and ン, recognise the long-vowel mark ー, and type them.|Reconnaître les 46 katakana de base, distinguer les caractères qui se ressemblent comme シ et ツ ou ソ et ン, reconnaître le trait de voyelle longue ー, et les taper.|Die 46 Grund-Katakana erkennen, Doppelgänger wie シ und ツ oder ソ und ン unterscheiden, den Längenstrich ー erkennen und sie tippen.|认识46个基本片假名，分清シ和ツ、ソ和ン等形近字，认出长音符号ー，并能打出来。|기본 가타카나 46자를 알아보고, シ와 ツ, ソ와 ン처럼 닮은 글자를 구별하고, 장음 표시 ー를 알아보고, 입력할 수 있습니다.
+@goal katakanaPlus.1|バス、パン、ゲーム|Words from abroad are full of b, p, g and d, so the voiced katakana come up all the time. “{ex}” The marks work exactly as in hiragana.|Les mots venus de l'étranger sont pleins de b, p, g et d : les katakana voisés reviennent sans cesse. « {ex} » Les signes fonctionnent exactement comme pour les hiragana.|Wörter aus dem Ausland sind voller b, p, g und d, deshalb kommen die stimmhaften Katakana ständig vor. „{ex}“ Die Zeichen funktionieren genau wie bei Hiragana.|外来语里有很多 b、p、g、d，所以片假名的浊音随处可见。“{ex}” 这些符号的用法和平假名完全一样。|외래어에는 b, p, g, d가 많아서 가타카나 탁음이 늘 나옵니다. “{ex}” 표시의 쓰임은 히라가나와 똑같습니다.|Recognise the 25 katakana with ゛ and ゜ and type them in common loanwords.|Reconnaître les 25 katakana avec ゛ et ゜ et les taper dans des mots d'emprunt courants.|Die 25 Katakana mit ゛ und ゜ erkennen und in häufigen Lehnwörtern tippen.|认识25个带゛和゜的片假名，并能在常见外来语中打出来。|゛와 ゜가 붙은 가타카나 25자를 알아보고, 자주 쓰는 외래어에서 입력할 수 있습니다.
+@goal katakanaPlus.2|パーティー、フォーク、ジュース|To write foreign words, katakana adds small vowels to make sounds Japanese did not have: ti, fa, che, she. “{ex}” With these, you can read most menus and shop signs.|Pour écrire les mots étrangers, les katakana ajoutent de petites voyelles et créent des sons que le japonais n'avait pas : ti, fa, che, she. « {ex} » Avec eux, on lit la plupart des menus et des enseignes.|Für fremde Wörter hängt Katakana kleine Vokale an und bildet so Laute, die das Japanische nicht hatte: ti, fa, che, she. „{ex}“ Damit kannst du die meisten Speisekarten und Ladenschilder lesen.|为了写外来语，片假名会加上小写元音，造出日语原来没有的音：ti、fa、che、she。“{ex}” 学会这些，大部分菜单和招牌就能读懂了。|외래어를 쓰기 위해 가타카나는 작은 모음을 붙여 일본어에 원래 없던 소리를 만듭니다. ti, fa, che, she. “{ex}” 이것만 알면 메뉴와 간판 대부분을 읽을 수 있습니다.|Recognise the 33 katakana combinations and 12 extended ones such as ティ, ファ and ジェ, understand how English and French words are adapted into katakana, and type them.|Reconnaître les 33 combinaisons de katakana et 12 combinaisons étendues comme ティ, ファ et ジェ, comprendre comment les mots anglais et français passent en katakana, et les taper.|Die 33 Katakana-Kombinationen und 12 erweiterte wie ティ, ファ und ジェ erkennen, verstehen, wie englische und deutsche Wörter zu Katakana werden, und sie tippen.|认识33个片假名拗音和ティ、ファ、ジェ等12个扩展组合，了解英语和法语单词怎样变成片假名，并能打出来。|가타카나 요음 33개와 ティ, ファ, ジェ 같은 확장 표기 12개를 알아보고, 영어와 프랑스어 단어가 가타카나로 어떻게 바뀌는지 이해하고, 입력할 수 있습니다.
+hiraganaPlus.1|[が]|ga|ga|ga|ga|ga
+hiraganaPlus.1|[ぎ]|gi|gi|gi|gi|gi
+hiraganaPlus.1|[ぐ]|gu|gu|gu|gu|gu
+hiraganaPlus.1|[げ]|ge|ge|ge|ge|ge
+hiraganaPlus.1|[ご]|go|go|go|go|go
+hiraganaPlus.1|[ざ]|za|za|za|za|za
+hiraganaPlus.1|[じ]|ji|ji|ji|ji|ji
+hiraganaPlus.1|[ず]|zu|zu|zu|zu|zu
+hiraganaPlus.1|[ぜ]|ze|ze|ze|ze|ze
+hiraganaPlus.1|[ぞ]|zo|zo|zo|zo|zo
+hiraganaPlus.1|[だ]|da|da|da|da|da
+hiraganaPlus.1|[ぢ]|ji (ぢ, rare)|ji (ぢ, rare)|ji (ぢ, selten)|ji（ぢ，少用）|ji (ぢ, 드묾)
+hiraganaPlus.1|[づ]|zu (づ, rare)|zu (づ, rare)|zu (づ, selten)|zu（づ，少用）|zu (づ, 드묾)
+hiraganaPlus.1|[で]|de|de|de|de|de
+hiraganaPlus.1|[ど]|do|do|do|do|do
+hiraganaPlus.1|[ば]|ba|ba|ba|ba|ba
+hiraganaPlus.1|[び]|bi|bi|bi|bi|bi
+hiraganaPlus.1|[ぶ]|bu|bu|bu|bu|bu
+hiraganaPlus.1|[べ]|be|be|be|be|be
+hiraganaPlus.1|[ぼ]|bo|bo|bo|bo|bo
+hiraganaPlus.1|[ぱ]|pa|pa|pa|pa|pa
+hiraganaPlus.1|[ぴ]|pi|pi|pi|pi|pi
+hiraganaPlus.1|[ぷ]|pu|pu|pu|pu|pu
+hiraganaPlus.1|[ぺ]|pe|pe|pe|pe|pe
+hiraganaPlus.1|[ぽ]|po|po|po|po|po
+hiraganaPlus.2|[きゃ]|kya|kya|kya|kya|kya
+hiraganaPlus.2|[きゅ]|kyu|kyu|kyu|kyu|kyu
+hiraganaPlus.2|[きょ]|kyo|kyo|kyo|kyo|kyo
+hiraganaPlus.2|[しゃ]|sha|sha|sha|sha|sha
+hiraganaPlus.2|[しゅ]|shu|shu|shu|shu|shu
+hiraganaPlus.2|[しょ]|sho|sho|sho|sho|sho
+hiraganaPlus.2|[ちゃ]|cha|cha|cha|cha|cha
+hiraganaPlus.2|[ちゅ]|chu|chu|chu|chu|chu
+hiraganaPlus.2|[ちょ]|cho|cho|cho|cho|cho
+hiraganaPlus.2|[にゃ]|nya|nya|nya|nya|nya
+hiraganaPlus.2|[にゅ]|nyu|nyu|nyu|nyu|nyu
+hiraganaPlus.2|[にょ]|nyo|nyo|nyo|nyo|nyo
+hiraganaPlus.2|[ひゃ]|hya|hya|hya|hya|hya
+hiraganaPlus.2|[ひゅ]|hyu|hyu|hyu|hyu|hyu
+hiraganaPlus.2|[ひょ]|hyo|hyo|hyo|hyo|hyo
+hiraganaPlus.2|[みゃ]|mya|mya|mya|mya|mya
+hiraganaPlus.2|[みゅ]|myu|myu|myu|myu|myu
+hiraganaPlus.2|[みょ]|myo|myo|myo|myo|myo
+hiraganaPlus.2|[りゃ]|rya|rya|rya|rya|rya
+hiraganaPlus.2|[りゅ]|ryu|ryu|ryu|ryu|ryu
+hiraganaPlus.2|[りょ]|ryo|ryo|ryo|ryo|ryo
+hiraganaPlus.2|[ぎゃ]|gya|gya|gya|gya|gya
+hiraganaPlus.2|[ぎゅ]|gyu|gyu|gyu|gyu|gyu
+hiraganaPlus.2|[ぎょ]|gyo|gyo|gyo|gyo|gyo
+hiraganaPlus.2|[じゃ]|ja|ja|ja|ja|ja
+hiraganaPlus.2|[じゅ]|ju|ju|ju|ju|ju
+hiraganaPlus.2|[じょ]|jo|jo|jo|jo|jo
+hiraganaPlus.2|[びゃ]|bya|bya|bya|bya|bya
+hiraganaPlus.2|[びゅ]|byu|byu|byu|byu|byu
+hiraganaPlus.2|[びょ]|byo|byo|byo|byo|byo
+hiraganaPlus.2|[ぴゃ]|pya|pya|pya|pya|pya
+hiraganaPlus.2|[ぴゅ]|pyu|pyu|pyu|pyu|pyu
+hiraganaPlus.2|[ぴょ]|pyo|pyo|pyo|pyo|pyo
+katakana.1|[ア]|a|a|a|a|a
+katakana.1|[イ]|i|i|i|i|i
+katakana.1|[ウ]|u|u|u|u|u
+katakana.1|[エ]|e|e|e|e|e
+katakana.1|[オ]|o|o|o|o|o
+katakana.1|[カ]|ka|ka|ka|ka|ka
+katakana.1|[キ]|ki|ki|ki|ki|ki
+katakana.1|[ク]|ku|ku|ku|ku|ku
+katakana.1|[ケ]|ke|ke|ke|ke|ke
+katakana.1|[コ]|ko|ko|ko|ko|ko
+katakana.1|[サ]|sa|sa|sa|sa|sa
+katakana.1|[シ]|shi|shi|shi|shi|shi
+katakana.1|[ス]|su|su|su|su|su
+katakana.1|[セ]|se|se|se|se|se
+katakana.1|[ソ]|so|so|so|so|so
+katakana.1|[タ]|ta|ta|ta|ta|ta
+katakana.1|[チ]|chi|chi|chi|chi|chi
+katakana.1|[ツ]|tsu|tsu|tsu|tsu|tsu
+katakana.1|[テ]|te|te|te|te|te
+katakana.1|[ト]|to|to|to|to|to
+katakana.1|[ナ]|na|na|na|na|na
+katakana.1|[ニ]|ni|ni|ni|ni|ni
+katakana.1|[ヌ]|nu|nu|nu|nu|nu
+katakana.1|[ネ]|ne|ne|ne|ne|ne
+katakana.1|[ノ]|no|no|no|no|no
+katakana.1|[ハ]|ha|ha|ha|ha|ha
+katakana.1|[ヒ]|hi|hi|hi|hi|hi
+katakana.1|[フ]|fu|fu|fu|fu|fu
+katakana.1|[ヘ]|he|he|he|he|he
+katakana.1|[ホ]|ho|ho|ho|ho|ho
+katakana.1|[マ]|ma|ma|ma|ma|ma
+katakana.1|[ミ]|mi|mi|mi|mi|mi
+katakana.1|[ム]|mu|mu|mu|mu|mu
+katakana.1|[メ]|me|me|me|me|me
+katakana.1|[モ]|mo|mo|mo|mo|mo
+katakana.1|[ヤ]|ya|ya|ya|ya|ya
+katakana.1|[ユ]|yu|yu|yu|yu|yu
+katakana.1|[ヨ]|yo|yo|yo|yo|yo
+katakana.1|[ラ]|ra|ra|ra|ra|ra
+katakana.1|[リ]|ri|ri|ri|ri|ri
+katakana.1|[ル]|ru|ru|ru|ru|ru
+katakana.1|[レ]|re|re|re|re|re
+katakana.1|[ロ]|ro|ro|ro|ro|ro
+katakana.1|[ワ]|wa|wa|wa|wa|wa
+katakana.1|[ヲ]|wo (o)|wo (o)|wo (o)|wo (o)|wo (o)
+katakana.1|[ン]|n|n|n|n|n
+katakanaPlus.1|[ガ]|ga|ga|ga|ga|ga
+katakanaPlus.1|[ギ]|gi|gi|gi|gi|gi
+katakanaPlus.1|[グ]|gu|gu|gu|gu|gu
+katakanaPlus.1|[ゲ]|ge|ge|ge|ge|ge
+katakanaPlus.1|[ゴ]|go|go|go|go|go
+katakanaPlus.1|[ザ]|za|za|za|za|za
+katakanaPlus.1|[ジ]|ji|ji|ji|ji|ji
+katakanaPlus.1|[ズ]|zu|zu|zu|zu|zu
+katakanaPlus.1|[ゼ]|ze|ze|ze|ze|ze
+katakanaPlus.1|[ゾ]|zo|zo|zo|zo|zo
+katakanaPlus.1|[ダ]|da|da|da|da|da
+katakanaPlus.1|[ヂ]|ji (ヂ, rare)|ji (ヂ, rare)|ji (ヂ, selten)|ji（ヂ，少用）|ji (ヂ, 드묾)
+katakanaPlus.1|[ヅ]|zu (ヅ, rare)|zu (ヅ, rare)|zu (ヅ, selten)|zu（ヅ，少用）|zu (ヅ, 드묾)
+katakanaPlus.1|[デ]|de|de|de|de|de
+katakanaPlus.1|[ド]|do|do|do|do|do
+katakanaPlus.1|[バ]|ba|ba|ba|ba|ba
+katakanaPlus.1|[ビ]|bi|bi|bi|bi|bi
+katakanaPlus.1|[ブ]|bu|bu|bu|bu|bu
+katakanaPlus.1|[ベ]|be|be|be|be|be
+katakanaPlus.1|[ボ]|bo|bo|bo|bo|bo
+katakanaPlus.1|[パ]|pa|pa|pa|pa|pa
+katakanaPlus.1|[ピ]|pi|pi|pi|pi|pi
+katakanaPlus.1|[プ]|pu|pu|pu|pu|pu
+katakanaPlus.1|[ペ]|pe|pe|pe|pe|pe
+katakanaPlus.1|[ポ]|po|po|po|po|po
+katakanaPlus.2|[キャ]|kya|kya|kya|kya|kya
+katakanaPlus.2|[キュ]|kyu|kyu|kyu|kyu|kyu
+katakanaPlus.2|[キョ]|kyo|kyo|kyo|kyo|kyo
+katakanaPlus.2|[シャ]|sha|sha|sha|sha|sha
+katakanaPlus.2|[シュ]|shu|shu|shu|shu|shu
+katakanaPlus.2|[ショ]|sho|sho|sho|sho|sho
+katakanaPlus.2|[チャ]|cha|cha|cha|cha|cha
+katakanaPlus.2|[チュ]|chu|chu|chu|chu|chu
+katakanaPlus.2|[チョ]|cho|cho|cho|cho|cho
+katakanaPlus.2|[ニャ]|nya|nya|nya|nya|nya
+katakanaPlus.2|[ニュ]|nyu|nyu|nyu|nyu|nyu
+katakanaPlus.2|[ニョ]|nyo|nyo|nyo|nyo|nyo
+katakanaPlus.2|[ヒャ]|hya|hya|hya|hya|hya
+katakanaPlus.2|[ヒュ]|hyu|hyu|hyu|hyu|hyu
+katakanaPlus.2|[ヒョ]|hyo|hyo|hyo|hyo|hyo
+katakanaPlus.2|[ミャ]|mya|mya|mya|mya|mya
+katakanaPlus.2|[ミュ]|myu|myu|myu|myu|myu
+katakanaPlus.2|[ミョ]|myo|myo|myo|myo|myo
+katakanaPlus.2|[リャ]|rya|rya|rya|rya|rya
+katakanaPlus.2|[リュ]|ryu|ryu|ryu|ryu|ryu
+katakanaPlus.2|[リョ]|ryo|ryo|ryo|ryo|ryo
+katakanaPlus.2|[ギャ]|gya|gya|gya|gya|gya
+katakanaPlus.2|[ギュ]|gyu|gyu|gyu|gyu|gyu
+katakanaPlus.2|[ギョ]|gyo|gyo|gyo|gyo|gyo
+katakanaPlus.2|[ジャ]|ja|ja|ja|ja|ja
+katakanaPlus.2|[ジュ]|ju|ju|ju|ju|ju
+katakanaPlus.2|[ジョ]|jo|jo|jo|jo|jo
+katakanaPlus.2|[ビャ]|bya|bya|bya|bya|bya
+katakanaPlus.2|[ビュ]|byu|byu|byu|byu|byu
+katakanaPlus.2|[ビョ]|byo|byo|byo|byo|byo
+katakanaPlus.2|[ピャ]|pya|pya|pya|pya|pya
+katakanaPlus.2|[ピュ]|pyu|pyu|pyu|pyu|pyu
+katakanaPlus.2|[ピョ]|pyo|pyo|pyo|pyo|pyo
+katakanaPlus.2|[ティ]|ti|ti|ti|ti|ti
+katakanaPlus.2|[ディ]|di|di|di|di|di
+katakanaPlus.2|[ファ]|fa|fa|fa|fa|fa
+katakanaPlus.2|[フィ]|fi|fi|fi|fi|fi
+katakanaPlus.2|[フェ]|fe|fe|fe|fe|fe
+katakanaPlus.2|[フォ]|fo|fo|fo|fo|fo
+katakanaPlus.2|[ウィ]|wi|wi|wi|wi|wi
+katakanaPlus.2|[ウェ]|we|we|we|we|we
+katakanaPlus.2|[ヴ]|vu|vu|vu|vu|vu
+katakanaPlus.2|[チェ]|che|che|che|che|che
+katakanaPlus.2|[シェ]|she|she|she|she|she
+katakanaPlus.2|[ジェ]|je|je|je|je|je
