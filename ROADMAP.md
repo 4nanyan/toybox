@@ -802,7 +802,15 @@ like „nicht müssen“ vs „nicht dürfen“, 一楼 = Erdgeschoss); its them
 HSK 2-3 words got German when HSK 4 was rebuilt after the HSK 2-3 merge.
 HSK 5 has German the same way (words, examples, grammar, conversation, reading, goals, its own part names, grammar and
 conversation lessons; proofread once, 49 fixes); theme part names and grammar-option glosses from HSK 2-4 filled in on a rebuild.
-**To add German to the next level (HSK 6 on):** in `chinese/data/src/` add one last column `|de` to every line of
+HSK 6, the idioms step and everyday and screen Chinese done the same way (2026-11-12): HSK 6 words (1,684), examples
+(1,684), grammar (67, sentence and note), conversation (60 exchanges, 10 situations), reading (6 texts, 24 questions,
+part name), goals (45), the hand-written part names (words 29, 32, 40, talk 1-2) and the 23 grammar and 10
+conversation lesson sections (mistakes written for German speakers: 固然 is no sentence-initial „zwar“, 以至于 sits like
+„sodass“ in the second half, 就 / 也 / 下 that German leaves unsaid, 毫无 + noun vs 毫不 + verb, 出于 is never an outer
+cause); chengyu (200; a German equivalent saying follows in brackets, marked „dt. Redensart“ / „dt. Sprichwort“, never
+with a colon, so quizzes show the whole meaning) and spoken (150) rows `[…, ko, de]`; German step names for both in
+build_chengyu.py / build_spoken.py. Proofread once (29 fixes). Theme part names (including the idiom themes) and grammar-option glosses from HSK 2-5 got German on the rebuild after merging.
+**To add German to further Chinese steps (HSK 7-9):** in `chinese/data/src/` add one last column `|de` to every line of
 `hsk<N>-words.txt` (a level gets German positions only when its words file has the column; then add it everywhere in
 the level), `hsk<N>-examples.txt` (`|de`), `hsk<N>-grammar.txt` (`|de|note de`), `hsk<N>-talk.txt` (lines `|A de|B de`,
 situations `@id|…|ko|de`), `hsk<N>-reading.txt` (`@part`, `@text`, `@tr` and question lines `|de`), `part-names.txt`
@@ -1094,6 +1102,14 @@ continue the next unfinished step." Update the tables above when a step goes liv
   names that come from the shared themes in `themes.py` (33 word parts, the same 33 example parts and the grammar
   names `g-core`/`g-more`) and 32 grammar-option glosses from HSK 2-4 words, which fill in when those levels have
   German and HSK 5 is rebuilt.
+- 2026-11-12 (UTC), German for HSK 6, the idioms step and everyday and screen Chinese (still hidden): the HSK 6
+  sources, `chengyu.txt` and `spoken.txt` have the last `de` column, with German goals, part names, reading texts and
+  grammar and conversation lessons written for German speakers (see **German in the Chinese course**). Node
+  comparison against the base: no existing field, row, part size, row order or card key changed; HSK 1-5 rebuild byte
+  for byte. `missing_de.py`: HSK 6 3,945 → 96 (76 part names made from themes.py, 20 glosses from HSK 2-5 words),
+  idioms 213 → 4 (the theme-made part names), spoken 157 → 0. Proofread once (29 fixes). Data, reading, goals and
+  lesson `?v=` (chinese/study, review, placement, arcade `V_ZH`) and `shared/toybox.js?v=` bumped.
+
 - 2026-11-12 (UTC), a German position for the Chinese course, and German for pinyin and HSK 1 (still hidden): German
   sits at the end of every Chinese data row (`LI` de: 4, never French's place; see **German in the Chinese course**
   under "Completing Chinese"), the build tools (`build_level.py`, `build_reading.py`, `build_goals.py`,
@@ -1509,13 +1525,13 @@ factor.
      `hidden: ['de']` in placement/i18n.js; `data-hidden` on the Deutsch option in privacy/index.html. To turn German
      on, remove all three forms at once (search for `Deutsch`), bump `?v=` of the changed files, and test. When shown
      the order is Deutsch, English, 中文（简体）, 中文（繁體）, 日本語, 한국어; English stays the default (pages that fall
-     back to the first language pick English, or 中文（简体） in the English course, never Deutsch). Turn it on once
-     the live courses have their German content, or earlier if English for the missing content is acceptable.
+     back to the first language pick English, or 中文（简体） in the English course, never Deutsch). Every live level has its German
+     content since 2026-11-12 (missing_de.py lists only unused old sets); German can be turned on once the owner decides.
      **German still missing** (`python3 shared/tools/missing_de.py`, per level; `--total` per course): texts of
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
-     Chinese 12,868 on 2026-11-12 (HSK 2 877, HSK 3 1,494, HSK 4 2,495, HSK 5 3,687, HSK 6 3,945, chengyu 213,
-     spoken 157; pinyin 189 → 0, HSK 1 960 → 0 and character notes 65 → 0 on 2026-11-12), Spanish 0, Korean 0,
+     Chinese 0 on 2026-11-12 (was 12,868: HSK 2 877, HSK 3 1,494, HSK 4 2,495, HSK 5 3,687, HSK 6 3,945, chengyu 213,
+     spoken 157; pinyin, HSK 1 and character notes done first), Spanish 0, Korean 0,
      English 0, Japanese 0 and French 0 (their older levels, and
      the C2 file shared by English and French, got German on 2026-11-12; French columns kept; French sounds and A1 had
      878: A1 764, sounds 114); levels from English A2, Spanish B2, TOPIK 4 and Japanese N4 on were written with German. Chinese counts
