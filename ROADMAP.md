@@ -682,6 +682,28 @@ and a long back scrolls inside it.
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
+## Stress, pitch and intonation (planned, 2026-11-12, UTC)
+
+Every course teaches where the voice rises, falls or gets stronger, since in most of these languages it changes the
+meaning or decides whether a speaker is understood. Same pattern everywhere: a short lesson section in the sounds step
+or in the level where it first matters, a mark on the cards, and practice that asks "which one did you hear?".
+
+| Course | What it teaches | Already | To build |
+|---|---|---|---|
+| Japanese | Tokyo pitch accent (高低アクセント): 箸 / 橋 / 端, 雨 / 飴, the drop after the accented mora, how particles show it; note that Kansai differs | nothing | a pitch line over the kana on word cards (N5 up), a kana-step lesson, "which word did you hear" pairs |
+| English | word stress (PHO-to, REcord / reCORD), weak forms (schwa), sentence stress on new or contrasted words, rising and falling questions | word stress and schwa in Sounds and spelling | stress marks on word cards, a sentence-stress and intonation part in Sounds and spelling, contrast drills (I didn't say HE took it) |
+| Chinese | four tones, the light tone, tone changes (Pinyin step); intonation on top of tones, 吗 and question words, emphasis with 是…的 and stress | tones in Pinyin | a sentence-intonation section, tone-pair drills |
+| Spanish | stress rules and the written accent (papa / papá), rising questions | rules in Sounds | minimal pairs as listening practice |
+| French | no word stress; the last syllable of each phrase is stronger; rising voice makes a question | rising questions in A1 lessons | a phrase-stress section in Sounds and spelling |
+| Korean | no meaning-changing stress in the standard language; sentence-final intonation separates statement, question and suggestion (가요. / 가요?) | one line in TOPIK 1 lessons | an intonation section in Hangul or TOPIK 1 with audio |
+
+Data (check each licence before use and list it in LICENSE and credits/): Japanese accents from UniDic (its `aType`
+field; UniDic is offered under BSD 3-clause, GPL or LGPL), checked against the NHK accent dictionary as the reference
+(not copied; it is a commercial book); English stress from the CMU Pronouncing Dictionary (BSD-style licence, US
+pronunciation, so mark where southern British differs). Wiktionary is CC BY-SA (share-alike), so it is not used.
+Audio: the browser's speech voices do not reliably follow pitch accent or contrastive stress, so listening drills
+need recorded or carefully checked audio; until then only the marks and lessons ship.
+
 ## Completing Chinese (in progress)
 
 Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
