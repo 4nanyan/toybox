@@ -789,18 +789,23 @@ where a German entry is missing or empty. Done: pinyin (`chinese/pinyin/data.js`
 lessons), written for German speakers (du, Duden spelling, nouns with article; mistakes: tones vs German intonation,
 b/d/g without voice, z = ds but c = German z, s always sharp, ch/j/w/ei/ie not read the German way, measure words like
 „eine Tasse Tee“, time and place before the verb, „halb neun“ = 八点半, „kein“, questions that keep the verb in place) and proofread once.
+HSK 2 and HSK 3 done the same way (2026-11-12): words, examples, grammar, conversation, reading, goals, part names and
+grammar and conversation lessons (mistakes for German speakers: 了 vs the Perfekt, the verb-final order of German
+subordinate clauses after 因为 / 虽然 / 如果, 等我 without „auf“, 不用 vs 不能 for „nicht müssen / nicht dürfen“,
+不是…而是… as „nicht …, sondern …“, 又 / 再 both „wieder“, 以后 / 后来 both „später“, 来 / 去 as „her-“ / „hin-“,
+Chinese floors counted from the ground floor); proofread once. The character notes cover HSK 1 characters only, so
+HSK 2-3 needed none.
 HSK 4 has German too (words, examples, grammar, conversation, reading, goals, its hand-written part names, grammar and
 conversation lessons; mistakes such as „nicht einmal“ after the verb, the verb kept in place after 所以 where German
 says „deshalb lerne ich“, 和 never between clauses, the time word before 之前 / 之后, 互相 before the verb, 不必 vs 不要
-like „nicht müssen“ vs „nicht dürfen“, 一楼 = Erdgeschoss); its part names from shared themes (and the stage names
-„Basics“, „Going further“ of travel#1/#2, used from HSK 4 on) wait for German in `themes.py`, and 13 grammar-option
-glosses come from HSK 2-3 words, so rebuild HSK 4 once those have German.
-**To add German to the next level (HSK 2 on):** in `chinese/data/src/` add one last column `|de` to every line of
+like „nicht müssen“ vs „nicht dürfen“, 一楼 = Erdgeschoss); its theme part names and 13 grammar-option glosses from
+HSK 2-3 words got German when HSK 4 was rebuilt after the HSK 2-3 merge.
+**To add German to the next level (HSK 5 on):** in `chinese/data/src/` add one last column `|de` to every line of
 `hsk<N>-words.txt` (a level gets German positions only when its words file has the column; then add it everywhere in
 the level), `hsk<N>-examples.txt` (`|de`), `hsk<N>-grammar.txt` (`|de|note de`), `hsk<N>-talk.txt` (lines `|A de|B de`,
 situations `@id|…|ko|de`), `hsk<N>-reading.txt` (`@part`, `@text`, `@tr` and question lines `|de`), `part-names.txt`
 (`|de`), `part-goals.txt` (`|why de|can de`), and the level's themes in `chinese/tools/themes.py` (a sixth name in
-NAMES, SHORT and STAGE: `g-core`/`g-more` and the HSK 2-6 themes have none yet; they are shared by every level that
+NAMES, SHORT and STAGE: every theme in NAMES, SHORT and STAGE, `g-core` and `g-more` have one since HSK 2-3; they are shared by every level that
 uses them, so a theme with German shows German in every level that uses it); lessons get a `de: { h, p }` after each
 `ko` block of `chinese/study/lessons/hsk<N>-grammar.js` and `-talk.js`. Then run `python3 chinese/tools/build_level.py
 <N> <parts>`, `build_reading.py <N>` and `build_goals.py`, compare the old and new data in node (every old field, row,
@@ -1048,6 +1053,15 @@ continue the next unfinished step." Update the tables above when a step goes liv
   part size and card key unchanged. `missing_de.py`: HSK 4 2,495 → 43 (30 part names from shared themes, 13 glosses of
   HSK 2-3 words; both fill in when themes.py and HSK 2-3 have German and HSK 4 is rebuilt).
 
+- 2026-11-12 (UTC), German for Chinese HSK 2 and HSK 3 (still hidden), as for HSK 1: a last `de` column in
+  `hsk2-*.txt` and `hsk3-*.txt` (words, examples, grammar translation and note, conversation lines and situations,
+  reading part names, titles, texts and questions), German part names and goals (the typing goals reuse HSK 1's), a
+  German name for every HSK 2-6 theme (NAMES, SHORT and STAGE: Grundlagen, Vertiefung, Noch mehr; HSK 4-6 not rebuilt here) and for `g-core` / `g-more`, and a `de` block for all 23 + 21 grammar and 10 + 10
+  conversation lesson sections, with common mistakes written for German speakers. HSK 2 (197 words, 81 grammar
+  cards, 60 exchanges, 6 texts with 24 questions) and HSK 3 (487 words, 83 grammar cards, 60 exchanges, 6 texts with
+  24 questions) rebuilt; node comparison against the base: no existing field, row, part size or card key changed, only
+  German added at the end of rows and as `de` keys. `missing_de.py`: HSK 2 877 → 0, HSK 3 1,494 → 0. Proofread once.
+  Data, lesson, reading and goals `?v=` (chinese/study, review, placement, arcade `V_ZH`) and `shared/toybox.js?v=` bumped.
 - 2026-11-12 (UTC), a German position for the Chinese course, and German for pinyin and HSK 1 (still hidden): German
   sits at the end of every Chinese data row (`LI` de: 4, never French's place; see **German in the Chinese course**
   under "Completing Chinese"), the build tools (`build_level.py`, `build_reading.py`, `build_goals.py`,
