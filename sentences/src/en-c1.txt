@@ -1,0 +1,471 @@
+# English C1 (CEFR), written for this repo. British English (en-GB) is the base; US usage is noted in the lessons.
+# Builds on en-a1, en-a2, en-b1 and en-b2 (no word of their word parts repeats, nor a word of the C2 examples part).
+# [brackets] mark the key phrase in English.
+# The course explains in German, Chinese, Japanese and Korean (no English UI; German replaces French from A2 on).
+# Grammar lines: part|English|German|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
+# The people named in the sentences are invented.
+@cols en de zh-Hans ja ko
+@taught en
+@names en de zh-Hans ja ko
+@title grammar.1|Inversion, the subjunctive, conditionals, the passive and modals|Inversion, Konjunktiv, Bedingungssätze, Passiv und Modalverben|倒装、虚拟语气、条件句、被动语态和情态动词|倒置・仮定法・条件文・受け身・助動詞|도치, 가정법, 조건문, 수동태, 조동사
+@title talk.1|Formal debate, negotiation, presentations and persuasion|Förmliche Debatten, Verhandlungen, Vorträge und Überzeugen|正式辩论、谈判、学术报告和说服|正式な討論・交渉・発表・説得|공식 토론, 협상, 발표, 설득
+# @goal part|example in English|why x5|can x5
+@goal grammar.1|Under no circumstances are visitors allowed to feed the animals.|C1 English sounds formal when it needs to: it puts a negative word first for weight, uses the subjunctive in rules and recommendations, states conditions without if and packs whole events into nouns. Modals such as needn't have and be bound to add the fine shades of meaning. “{ex}”|Auf C1 klingt dein Englisch förmlich, wenn es darauf ankommt: Es stellt ein verneinendes Wort für mehr Gewicht nach vorn, benutzt in Regeln und Empfehlungen den Konjunktiv, drückt Bedingungen ohne if aus und fasst ganze Vorgänge in Nomen. Modalverben wie needn't have und be bound to fügen die feinen Abstufungen hinzu. „{ex}“|到了C1，你的英语在需要时能显得正式：把否定词提到句首以加重语气，在规定和建议中使用虚拟语气，不用 if 也能表达条件，还能把整件事浓缩成一个名词。needn't have、be bound to 等情态表达则增添细微的差别。“{ex}”|C1の英語は、必要なときにきちんと改まった響きになります。否定の語を文頭に出して重みを加え、規則や勧告では仮定法現在を使い、if を使わずに条件を表し、出来事全体を名詞にまとめます。needn't have や be bound to などの助動詞表現が、細かなニュアンスを添えます。「{ex}」|C1 영어는 필요할 때 격식 있게 들려요. 부정어를 문장 앞에 두어 무게를 싣고, 규칙과 권고에서는 가정법 현재를 쓰고, if 없이 조건을 나타내고, 사건 전체를 명사 하나로 압축해요. needn't have, be bound to 같은 조동사 표현이 미묘한 뉘앙스를 더해요. “{ex}”|Understand and build sentences with inversion after negative words (no sooner, hardly, little, under no circumstances), the subjunctive after essential and recommend, formal conditions (were it not for, should you, had the warning been heeded), mixed and implied conditionals, the advanced passive and nominalisation; choose between needn't have and didn't need to.|Sätze verstehen und bilden mit Inversion nach verneinenden Wörtern (no sooner, hardly, little, under no circumstances), dem Konjunktiv nach essential und recommend, förmlichen Bedingungen (were it not for, should you, had the warning been heeded), gemischten und angedeuteten Bedingungssätzen, dem erweiterten Passiv und Nominalisierungen; zwischen needn't have und didn't need to wählen.|能理解并组成以下句子：否定词（no sooner、hardly、little、under no circumstances）后的倒装，essential 和 recommend 后的虚拟语气，正式的条件表达（were it not for、should you、had the warning been heeded），混合条件句和隐含条件句，复杂的被动语态和名词化；能在 needn't have 和 didn't need to 之间做出选择。|否定の語（no sooner・hardly・little・under no circumstances）のあとの倒置、essential や recommend のあとの仮定法現在、改まった条件表現（were it not for・should you・had the warning been heeded）、混合条件文や if を使わない条件文、高度な受け身と名詞化を含む文を理解し、組み立てられます。needn't have と didn't need to を使い分けられます。|부정어(no sooner, hardly, little, under no circumstances) 뒤의 도치, essential·recommend 뒤의 가정법 현재, 격식 있는 조건 표현(were it not for, should you, had the warning been heeded), 혼합 조건문과 숨은 조건문, 고급 수동태와 명사화가 들어간 문장을 이해하고 만들 수 있어요. needn't have와 didn't need to 중에서 알맞은 것을 고를 수 있어요.
+@goal talk.1|Is there any room for manoeuvre on the delivery date?|At C1 you take part in formal exchanges on equal terms: you speak for or against a motion, answer an opponent point by point, look for room to move in a negotiation, present your research and handle the questions, and win people round. “{ex}”|Auf C1 nimmst du gleichberechtigt an förmlichen Gesprächen teil: Du sprichst für oder gegen einen Antrag, antwortest der Gegenseite Punkt für Punkt, suchst in Verhandlungen nach Spielraum, stellst deine Forschung vor, beantwortest die Fragen dazu und gewinnst andere für dich. „{ex}“|到了C1，你能平等地参与正式交流：就辩题发表支持或反对的意见，逐条回应对方，在谈判中寻找回旋余地，介绍自己的研究并回答提问，还能说服别人。“{ex}”|C1では、改まったやりとりに対等に加われます。論題に賛成・反対の立場で発言し、相手に一つずつ反論し、交渉で調整の余地を探り、研究を発表して質問に答え、人を説得します。「{ex}」|C1에서는 격식 있는 대화에 대등하게 참여해요. 논제에 찬성하거나 반대하는 발언을 하고, 상대에게 하나하나 반박하고, 협상에서 조정의 여지를 찾고, 연구를 발표하고 질문에 답하고, 사람들을 설득해요. “{ex}”|Understand and choose the right reply in a formal debate, in a negotiation, in the questions after an academic presentation and when you want to persuade someone.|Die passende Antwort verstehen und auswählen in einer förmlichen Debatte, in einer Verhandlung, bei den Fragen nach einem wissenschaftlichen Vortrag und wenn du jemanden überzeugen willst.|在正式辩论中、谈判中、学术报告后的问答中以及想说服别人时，能听懂并选出合适的回答。|正式な討論、交渉、学術発表のあとの質疑、人を説得したい場面で、相手の言葉を理解し、合う答えを選べます。|공식 토론, 협상, 학술 발표 뒤의 질의응답, 누군가를 설득하고 싶을 때 상대의 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|[No sooner had the speech begun] than the lights went out.|Kaum hatte die Rede begonnen, da ging das Licht aus.|演讲刚一开始，灯就灭了。|スピーチが始まるやいなや、明かりが消えました。|연설이 시작되자마자 불이 꺼졌어요.
+grammar.1|[Hardly had I closed my eyes] when the baby started crying.|Kaum hatte ich die Augen zugemacht, als das Baby anfing zu weinen.|我刚闭上眼睛，宝宝就哭了起来。|目を閉じたとたん、赤ちゃんが泣き出しました。|눈을 감자마자 아기가 울기 시작했어요.
+grammar.1|[Little did they realise] that the deal would collapse within a year.|Sie ahnten nicht im Geringsten, dass das Geschäft innerhalb eines Jahres platzen würde.|他们万万没想到，这笔交易不到一年就告吹了。|その取引が1年もたたずに破談になるとは、彼らは思いもしませんでした。|그들은 그 거래가 1년도 안 돼 무산될 줄은 꿈에도 몰랐어요.
+grammar.1|[Under no circumstances are] visitors allowed to feed the animals.|Besucher dürfen die Tiere unter keinen Umständen füttern.|游客在任何情况下都不得给动物喂食。|いかなる場合も、来園者が動物にえさを与えることは禁止されています。|관람객은 어떤 경우에도 동물에게 먹이를 주면 안 돼요.
+grammar.1|[Not until the results came out] did we know who had won.|Erst als die Ergebnisse veröffentlicht wurden, wussten wir, wer gewonnen hatte.|直到结果公布，我们才知道谁赢了。|結果が出て初めて、誰が勝ったのかわかりました。|결과가 나오고 나서야 누가 이겼는지 알았어요.
+grammar.1|[Only when the snow melted] was the damage visible.|Erst als der Schnee schmolz, wurde der Schaden sichtbar.|直到雪化了，损坏才显露出来。|雪が解けて初めて、被害が見えてきました。|눈이 녹고 나서야 피해가 드러났어요.
+grammar.1|[At no time was] the public told about the risk.|Die Öffentlichkeit wurde zu keinem Zeitpunkt über das Risiko informiert.|公众自始至终都没有被告知这一风险。|一般市民がその危険について知らされたことは、一度もありませんでした。|대중은 그 위험에 대해 한 번도 듣지 못했어요.
+grammar.1|The company did not apologise, [nor did it offer] any compensation.|Die Firma entschuldigte sich nicht und bot auch keine Entschädigung an.|公司没有道歉，也没有提供任何赔偿。|会社は謝罪せず、補償も一切申し出ませんでした。|회사는 사과하지 않았고 보상도 전혀 제시하지 않았어요.
+grammar.1|[It is essential that he be] informed before the board meets.|Es ist unerlässlich, dass er informiert wird, bevor der Vorstand tagt.|务必在董事会开会之前通知他。|取締役会が開かれる前に、彼に知らせておくことが不可欠です。|이사회가 열리기 전에 반드시 그에게 알려야 해요.
+grammar.1|The committee [recommended that the rule be] changed.|Der Ausschuss empfahl, die Regel zu ändern.|委员会建议修改这条规定。|委員会は、その規則を改めるよう勧告しました。|위원회는 그 규칙을 바꾸라고 권고했어요.
+grammar.1|[We request that all phones be] switched off during the exam.|Wir bitten darum, während der Prüfung alle Handys auszuschalten.|考试期间，请将所有手机关机。|試験中は、すべての携帯電話の電源をお切りください。|시험 중에는 모든 휴대폰을 꺼 주시기 바랍니다.
+grammar.1|[Were it not for] the volunteers, the festival could not take place.|Gäbe es die Freiwilligen nicht, könnte das Festival nicht stattfinden.|要不是有志愿者，这个节日就办不起来。|ボランティアがいなければ、この祭りは開けないでしょう。|자원봉사자들이 없다면 이 축제는 열릴 수 없을 거예요.
+grammar.1|[Should you require] further assistance, please contact reception.|Sollten Sie weitere Hilfe benötigen, wenden Sie sich bitte an die Rezeption.|如需进一步协助，请与前台联系。|さらにお手伝いが必要な場合は、受付までご連絡ください。|추가로 도움이 필요하시면 안내 데스크에 연락해 주십시오.
+grammar.1|[Had the warning been heeded], the disaster might have been avoided.|Hätte man die Warnung beachtet, hätte die Katastrophe vielleicht verhindert werden können.|如果当初重视了警告，这场灾难也许本可以避免。|警告に耳を傾けていれば、惨事は避けられたかもしれません。|경고에 귀를 기울였더라면 그 참사는 막을 수 있었을지도 몰라요.
+grammar.1|[Be it] at home or at work, she never stops planning.|Ob zu Hause oder bei der Arbeit, sie plant ununterbrochen.|无论在家还是在工作中，她总是在做计划。|家でも職場でも、彼女はいつも計画を立てています。|집에서든 직장에서든 그녀는 늘 계획을 세워요.
+grammar.1|[Far be it from me to] criticise, but the report is rather late.|Es liegt mir fern zu kritisieren, aber der Bericht ist ziemlich spät dran.|我无意批评，不过这份报告确实交得有点晚。|批判するつもりは毛頭ありませんが、報告書はかなり遅れていますね。|비판하려는 건 절대 아니지만, 보고서가 꽤 늦었네요.
+grammar.1|If we [hadn't invested] in solar panels, our bills would be much higher today.|Hätten wir nicht in Solarmodule investiert, wären unsere Rechnungen heute viel höher.|要是我们当初没有投资太阳能板，现在的电费会高得多。|ソーラーパネルに投資していなかったら、今の光熱費はずっと高かったでしょう。|태양광 패널에 투자하지 않았다면 지금 요금이 훨씬 더 많이 나올 거예요.
+grammar.1|[But for] your advice, I would have signed the wrong contract.|Ohne deinen Rat hätte ich den falschen Vertrag unterschrieben.|要不是你的建议，我就签错合同了。|あなたの助言がなかったら、間違った契約書にサインしていたでしょう。|당신의 조언이 아니었다면 엉뚱한 계약서에 서명했을 거예요.
+grammar.1|Leave now; [otherwise] you'll miss the last train.|Geh jetzt los, sonst verpasst du den letzten Zug.|现在就走吧，不然你会错过末班车。|もう出なさい。さもないと終電に乗り遅れるよ。|지금 출발해. 안 그러면 막차를 놓칠 거야.
+grammar.1|[Supposing] the flight is cancelled, how will we get home?|Angenommen, der Flug wird gestrichen, wie kommen wir dann nach Hause?|假如航班取消了，我们怎么回家？|もし便が欠航になったら、どうやって帰るの？|만약 항공편이 취소되면 집에 어떻게 가지?
+grammar.1|[Without her support], I would never have finished the degree.|Ohne ihre Unterstützung hätte ich das Studium nie abgeschlossen.|要是没有她的支持，我根本拿不到这个学位。|彼女の支えがなかったら、学位を取ることはできなかったでしょう。|그녀의 도움이 없었다면 학위를 절대 마치지 못했을 거예요.
+grammar.1|[I'd have phoned you], but my battery was dead.|Ich hätte dich angerufen, aber mein Akku war leer.|我本来会给你打电话的，可是我手机没电了。|電話したかったんだけど、バッテリーが切れていたんだ。|전화했을 텐데, 배터리가 나갔었어.
+grammar.1|[Assuming] the figures are correct, we will break even next year.|Vorausgesetzt, die Zahlen stimmen, erreichen wir nächstes Jahr die Gewinnschwelle.|假设这些数字没错，我们明年就能收支平衡。|数字が正しいとすれば、来年は収支がとんとんになります。|수치가 맞다고 가정하면 내년에는 손익분기점에 도달해요.
+grammar.1|[In the event of] a fire, use the stairs, not the lift.|Im Brandfall die Treppe benutzen, nicht den Aufzug.|万一发生火灾，请走楼梯，不要乘电梯。|火災の際は、エレベーターではなく階段を使ってください。|화재 시에는 엘리베이터가 아니라 계단을 이용하세요.
+grammar.1|The suspect [is alleged to have stolen] more than a million pounds.|Der Verdächtige soll mehr als eine Million Pfund gestohlen haben.|据称这名嫌疑人盗窃了一百多万英镑。|容疑者は100万ポンド以上を盗んだとされています。|용의자는 100만 파운드 이상을 훔친 혐의를 받고 있어요.
+grammar.1|The bridge [is reported to be] in urgent need of repair.|Die Brücke muss Berichten zufolge dringend repariert werden.|据报道，这座桥急需维修。|その橋は緊急に修理が必要だと報じられています。|그 다리는 시급히 보수가 필요한 것으로 보도됐어요.
+grammar.1|[There are thought to be] fewer than a hundred of these birds left.|Man geht davon aus, dass es von diesen Vögeln weniger als hundert gibt.|据认为，这种鸟现存不到一百只。|この鳥は、残り100羽を切っていると考えられています。|이 새는 100마리도 남지 않은 것으로 여겨져요.
+grammar.1|She [objected to being treated] like a child.|Sie wehrte sich dagegen, wie ein Kind behandelt zu werden.|她不愿被当成小孩子对待，提出了抗议。|彼女は子ども扱いされることに異を唱えました。|그녀는 어린애 취급을 받는 데 반발했어요.
+grammar.1|The decision [has yet to be] announced.|Die Entscheidung ist noch nicht bekannt gegeben worden.|决定尚未公布。|決定はまだ発表されていません。|결정은 아직 발표되지 않았어요.
+grammar.1|[The introduction of] the new tax led to widespread protests.|Die Einführung der neuen Steuer führte zu breiten Protesten.|新税的出台引发了大范围的抗议。|新しい税の導入は、各地で抗議を引き起こしました。|새 세금의 도입은 광범위한 시위로 이어졌어요.
+grammar.1|[Their failure to act] made the crisis worse.|Dass sie nicht handelten, verschärfte die Krise.|他们的不作为使危机更加严重。|彼らが手を打たなかったことで、危機は悪化しました。|그들이 손을 쓰지 않아서 위기가 더 심해졌어요.
+grammar.1|[The rapid growth in] online shopping has changed our high streets.|Das rasante Wachstum des Onlinehandels hat unsere Einkaufsstraßen verändert.|网购的迅速增长改变了我们的商业街。|ネット通販の急成長で、商店街の姿が変わりました。|온라인 쇼핑의 급성장으로 번화가의 모습이 바뀌었어요.
+grammar.1|We [needn't have hurried]; the train was twenty minutes late.|Wir hätten uns nicht beeilen müssen; der Zug hatte zwanzig Minuten Verspätung.|我们其实不必那么赶，火车晚点了二十分钟。|急ぐ必要はなかったね。電車が20分遅れていたから。|서두를 필요가 없었네. 기차가 20분 늦었거든.
+grammar.1|I [didn't need to show] my passport, so I left it in the car.|Ich musste meinen Pass nicht zeigen, also ließ ich ihn im Auto.|我不需要出示护照，所以把它留在了车里。|パスポートを見せる必要がなかったので、車に置いてきました。|여권을 보여 줄 필요가 없어서 차에 두고 왔어요.
+grammar.1|Prices [are bound to] rise after the election.|Nach der Wahl werden die Preise mit Sicherheit steigen.|选举之后物价肯定会上涨。|選挙のあとは、物価がきっと上がります。|선거가 끝나면 물가가 오를 게 뻔해요.
+grammar.1|The minister [is to visit] Brussels next week.|Der Minister wird nächste Woche Brüssel besuchen.|部长定于下周出访布鲁塞尔。|大臣は来週ブリュッセルを訪問する予定です。|장관은 다음 주에 브뤼셀을 방문할 예정이에요.
+grammar.1|All staff [are to report] to reception on arrival.|Alle Mitarbeiter haben sich bei ihrer Ankunft am Empfang zu melden.|全体员工到达后须到前台报到。|全職員は、到着したら受付に来ること。|모든 직원은 도착하는 대로 안내 데스크로 와야 해요.
+grammar.1|[You would think] they'd have learnt from their mistakes.|Man sollte meinen, sie hätten aus ihren Fehlern gelernt.|按理说，他们早该吸取教训了。|失敗から学んでいてもよさそうなものなのに。|실수에서 뭔가 배웠을 법도 한데 말이에요.
+grammar.1|She [may well be] right, but we need more evidence.|Sie könnte durchaus recht haben, aber wir brauchen mehr Belege.|她很可能是对的，但我们需要更多证据。|彼女の言うとおりということも十分ありえますが、もっと証拠が必要です。|그녀 말이 맞을 가능성도 충분하지만, 증거가 더 필요해요.
+grammar.1|[You might have told] me you were bringing guests!|Du hättest mir ruhig sagen können, dass du Gäste mitbringst!|你要带客人来，也该提前跟我说一声啊！|お客さんを連れてくるなら、言ってくれてもよかったのに！|손님을 데려온다고 말이라도 해 주지 그랬어!
+talk.1|The motion is that social media does more harm than good.|Der Antrag lautet: Soziale Medien schaden mehr, als sie nützen.|本次辩题是：社交媒体弊大于利。|論題は「ソーシャルメディアは益より害が大きい」です。|논제는 '소셜 미디어는 득보다 실이 크다'입니다.|[I'd like to speak against the motion].|Ich möchte gegen den Antrag sprechen.|我想作为反方发言。|私はこの論題に反対の立場から発言します。|저는 이 논제에 반대하는 입장에서 발언하겠습니다.
+talk.1|Isn't taxing meat a bit extreme?|Ist eine Steuer auf Fleisch nicht etwas extrem?|对肉类征税不是有点极端吗？|肉に税金をかけるのは、ちょっと極端じゃない？|고기에 세금을 매기는 건 좀 극단적이지 않아요?|[On the contrary], it's long overdue.|Im Gegenteil, das ist längst überfällig.|恰恰相反，这早就该做了。|それどころか、とっくにやるべきだったことです。|오히려 그 반대예요. 진작 했어야 할 일이에요.
+talk.1|My opponent's figures are ten years out of date.|Die Zahlen der Gegenseite sind zehn Jahre alt.|对方的数字已经过时十年了。|相手側の数字は10年も前のものです。|상대측 수치는 10년이나 지난 거예요.|[That's a fair criticism], and I'll update them.|Diese Kritik ist berechtigt, und ich werde sie aktualisieren.|这个批评很中肯，我会更新数字的。|ごもっともなご指摘です。数字を新しくします。|타당한 지적입니다. 수치를 업데이트하겠습니다.
+talk.1|Would you accept that the policy has failed?|Würden Sie zugeben, dass die Politik gescheitert ist?|您是否承认这项政策失败了？|この政策は失敗だったと認めますか？|이 정책이 실패했다는 걸 인정하시나요?|[Not entirely]; it has met two of its three targets.|Nicht ganz; sie hat zwei ihrer drei Ziele erreicht.|不完全是，它实现了三个目标中的两个。|全面的には認めません。三つの目標のうち二つは達成しています。|꼭 그렇지는 않습니다. 세 가지 목표 중 두 가지는 달성했으니까요.
+talk.1|You're simply ignoring the economic argument.|Sie ignorieren einfach das wirtschaftliche Argument.|您根本就是在回避经济方面的论点。|あなたは経済面の論点を無視しているだけです。|당신은 경제적 논거를 그냥 무시하고 있어요.|[I'd dispute that]; I dealt with it in my opening remarks.|Das bestreite ich; ich bin in meiner Eröffnungsrede darauf eingegangen.|我不同意这种说法，我在开场陈述中已经谈过了。|それには異論があります。冒頭の発言で取り上げました。|그 말에는 동의할 수 없습니다. 모두 발언에서 이미 다뤘습니다.
+talk.1|Can you give us a concrete example?|Können Sie uns ein konkretes Beispiel nennen?|您能举个具体的例子吗？|具体的な例を挙げてもらえますか？|구체적인 예를 들어 주시겠어요?|[Take the case of] Copenhagen, where cycling has doubled.|Nehmen wir Kopenhagen, wo sich der Radverkehr verdoppelt hat.|就拿哥本哈根来说，那里骑自行车的人翻了一番。|コペンハーゲンの例を見てください。自転車の利用が倍になりました。|코펜하겐을 예로 들어 보죠. 자전거 이용이 두 배로 늘었어요.
+talk.1|Isn't that just an exception to the rule?|Ist das nicht nur eine Ausnahme?|那不过是个例外吧？|それは単なる例外では？|그건 그냥 예외 아닌가요?|[Even if it were], it shows that change is possible.|Selbst wenn, es zeigt, dass Veränderung möglich ist.|就算是，它也说明改变是可能的。|仮にそうだとしても、変化が可能だということを示しています。|설령 그렇다 해도 변화가 가능하다는 걸 보여 주죠.
+talk.1|So what conclusion do you draw?|Welchen Schluss ziehen Sie also?|那么您得出什么结论？|では、どんな結論になりますか？|그래서 어떤 결론을 내리시나요?|[It follows that] we need stricter rules, not fewer.|Daraus folgt, dass wir strengere Regeln brauchen, nicht weniger.|由此可见，我们需要的是更严格的规定，而不是更少的规定。|したがって、必要なのは規制を減らすことではなく、強めることです。|따라서 규제를 줄일 게 아니라 더 엄격하게 해야 합니다.
+talk.1|That's our final offer.|Das ist unser letztes Angebot.|这是我们的最终报价。|これが最終の提示額です。|이게 저희 최종 제안입니다.|[Is there any room for manoeuvre] on the delivery date?|Gibt es beim Liefertermin irgendeinen Spielraum?|交货日期方面还有没有回旋余地？|納期については、調整の余地はありませんか？|납기일에 대해서는 조정할 여지가 있을까요?
+talk.1|We can't go below ten thousand.|Unter zehntausend können wir nicht gehen.|我们不能低于一万。|1万を下回ることはできません。|만 이하로는 안 됩니다.|[What if we were to] sign a three-year contract?|Und wenn wir einen Vertrag über drei Jahre abschließen würden?|如果我们签三年的合同呢？|では、3年契約を結ぶとしたらどうでしょう？|그럼 저희가 3년 계약을 맺는다면요?
+talk.1|We'd need payment in advance.|Wir bräuchten die Zahlung im Voraus.|我们需要预先付款。|前払いをお願いすることになります。|선불로 결제해 주셔야 합니다.|[That would be a deal-breaker] for us, I'm afraid.|Das wäre für uns leider ein K.-o.-Kriterium.|恐怕这一条会让我们没法成交。|残念ながら、それでは契約は難しいですね。|죄송하지만 그건 저희에게 거래를 접을 만한 조건이에요.
+talk.1|Could you include free installation?|Könnten Sie die Installation kostenlos dazugeben?|能免费安装吗？|設置を無料にしてもらえますか？|설치를 무료로 해 주실 수 있나요?|[I'm sure we can come to some arrangement].|Da finden wir bestimmt eine Lösung.|我相信我们可以商量出个办法。|きっと何とか折り合いがつくと思います。|분명 어떻게든 조율할 수 있을 거예요.
+talk.1|So, are we agreed on the price?|Sind wir uns also über den Preis einig?|那么，价格就这么定了？|では、価格は合意ということで？|그럼 가격은 합의된 거죠?|[In principle, yes], subject to the board's approval.|Im Prinzip ja, vorbehaltlich der Zustimmung des Vorstands.|原则上是的，但还需董事会批准。|原則としてはそうです。取締役会の承認が条件ですが。|원칙적으로는 그렇습니다. 이사회 승인을 받는 조건으로요.
+talk.1|We're not in a position to commit today.|Wir können uns heute noch nicht festlegen.|我们今天还不能做出承诺。|今日はまだお約束できる立場にありません。|오늘은 확답을 드릴 수 있는 상황이 아닙니다.|[Shall we pencil in] another meeting next week?|Sollen wir vorläufig ein weiteres Treffen nächste Woche einplanen?|那我们先暂定下周再开一次会？|では、来週もう一度会うことを仮で決めておきましょうか？|그럼 다음 주에 회의를 한 번 더 잡아 둘까요?
+talk.1|Your competitors are offering a better rate.|Ihre Konkurrenz bietet bessere Konditionen.|你们的竞争对手报价更优惠。|競合他社はもっといい条件を出していますよ。|경쟁사가 더 좋은 조건을 제시하고 있어요.|[We're prepared to match it], provided the volume stays the same.|Wir sind bereit mitzuziehen, sofern die Menge gleich bleibt.|只要订货量不变，我们愿意给出同样的价格。|数量が変わらなければ、同じ条件にいたします。|물량이 그대로라면 같은 조건으로 맞춰 드리겠습니다.
+talk.1|I need to run this past my manager.|Ich muss das mit meiner Vorgesetzten absprechen.|我得先跟我的上司确认一下。|上司に確認しなければなりません。|이건 상사와 상의해 봐야 해요.|[By all means]; just let us know by Friday.|Selbstverständlich; geben Sie uns einfach bis Freitag Bescheid.|当然可以，请在周五前给我们答复。|もちろんです。金曜日までにお知らせください。|물론이죠. 금요일까지만 알려 주세요.
+talk.1|Could you start by outlining your research?|Könnten Sie zuerst Ihre Forschung kurz umreißen?|能先简单介绍一下您的研究吗？|まず研究の概要を話していただけますか？|먼저 연구를 간략히 설명해 주시겠어요?|[In a nutshell], I'm looking at how sleep affects memory.|Kurz gesagt untersuche ich, wie Schlaf das Gedächtnis beeinflusst.|简而言之，我研究的是睡眠如何影响记忆。|一言で言えば、睡眠が記憶にどう影響するかを調べています。|한마디로, 수면이 기억에 어떤 영향을 주는지 연구하고 있어요.
+talk.1|What's the main aim of today's talk?|Was ist das Hauptziel des heutigen Vortrags?|今天讲座的主要目的是什么？|今日の発表の主な目的は何ですか？|오늘 발표의 주된 목적은 무엇인가요?|[What I want to argue is that] the data has been misread.|Ich möchte zeigen, dass die Daten falsch gedeutet worden sind.|我想论证的是，这些数据被误读了。|私が主張したいのは、データが誤って読まれてきたということです。|제가 주장하고 싶은 건 데이터가 잘못 해석되어 왔다는 점입니다.
+talk.1|How did you collect your data?|Wie haben Sie Ihre Daten erhoben?|你们是怎么收集数据的？|データはどのように集めたのですか？|데이터는 어떻게 수집하셨나요?|[We drew on] interviews with two hundred teachers.|Wir stützten uns auf Interviews mit zweihundert Lehrkräften.|我们依据的是对两百名教师的访谈。|200人の教員へのインタビューをもとにしました。|교사 200명과의 인터뷰를 바탕으로 했습니다.
+talk.1|Isn't your sample rather small?|Ist Ihre Stichprobe nicht ziemlich klein?|您的样本是不是有点小？|サンプルがやや小さくありませんか？|표본이 좀 작지 않나요?|[Admittedly, it is], which is why the results are preliminary.|Zugegeben, das ist sie, deshalb sind die Ergebnisse vorläufig.|确实如此，所以这些结果只是初步的。|確かにそうです。ですから結果はまだ暫定的なものです。|그건 인정합니다. 그래서 결과가 아직 예비적인 거예요.
+talk.1|I'm afraid we're running out of time.|Ich fürchte, uns läuft die Zeit davon.|恐怕我们时间不多了。|申し訳ありませんが、時間が残り少なくなっています。|죄송하지만 시간이 얼마 남지 않았어요.|[I'll skip ahead to] the conclusions, then.|Dann springe ich gleich zu den Schlussfolgerungen.|那我就直接跳到结论部分。|では、結論まで飛ばします。|그럼 결론으로 바로 넘어가겠습니다.
+talk.1|Does your theory apply to adults as well?|Gilt Ihre Theorie auch für Erwachsene?|您的理论也适用于成年人吗？|その理論は大人にも当てはまりますか？|그 이론은 성인에게도 적용되나요?|[That's beyond the scope of] this study, but it's a good question.|Das geht über den Rahmen dieser Studie hinaus, aber das ist eine gute Frage.|这超出了本研究的范围，不过这个问题问得很好。|それはこの研究の範囲を超えていますが、よい質問ですね。|그건 이 연구의 범위를 벗어나지만, 좋은 질문이에요.
+talk.1|Could you clarify what you mean by “resilience”?|Könnten Sie erläutern, was Sie mit „Resilienz“ meinen?|您能解释一下“韧性”指的是什么吗？|「レジリエンス」とはどういう意味か、説明していただけますか？|'회복탄력성'이 무슨 뜻인지 설명해 주시겠어요?|[By that I mean] the ability to recover after a setback.|Damit meine ich die Fähigkeit, sich nach einem Rückschlag zu erholen.|我指的是在挫折之后恢复过来的能力。|挫折から立ち直る力のことです。|좌절 후에 다시 일어서는 능력을 말하는 거예요.
+talk.1|Are there any more questions from the floor?|Gibt es noch Fragen aus dem Publikum?|台下还有问题吗？|会場からほかに質問はありますか？|객석에서 더 질문 있으신가요?|[Could I come back to] the point about funding?|Darf ich noch einmal auf den Punkt mit der Finanzierung zurückkommen?|我能再回到经费那个问题上吗？|資金についての点に、もう一度戻ってもいいですか？|자금 문제로 다시 돌아가도 될까요?
+talk.1|I'm not sure the new system is worth the money.|Ich weiß nicht, ob das neue System das Geld wert ist.|我不确定新系统值不值这个钱。|新しいシステムがお金に見合うかどうか、わからないな。|새 시스템이 그만한 돈값을 할지 모르겠어요.|[Think of it as] an investment rather than a cost.|Sieh es als Investition, nicht als Kostenfaktor.|把它看作一项投资，而不是一笔开销。|コストではなく、投資だと考えてみて。|비용이 아니라 투자라고 생각해 보세요.
+talk.1|Why should I volunteer this weekend?|Warum sollte ich mich dieses Wochenende freiwillig melden?|我这个周末为什么要去当志愿者？|なんで今週末ボランティアをしなきゃいけないの？|내가 왜 이번 주말에 자원봉사를 해야 해?|[You'd be doing us a huge favour], and it's fun.|Du würdest uns einen riesigen Gefallen tun, und es macht Spaß.|你会帮我们一个大忙，而且很好玩。|すごく助かるし、楽しいよ。|우리를 크게 도와주는 거고, 재미있기도 해.
+talk.1|I can't see the point of changing suppliers.|Ich sehe keinen Sinn darin, den Lieferanten zu wechseln.|我看不出换供应商有什么意义。|仕入れ先を変える意味がわからないよ。|공급업체를 바꿀 이유를 모르겠어요.|[Just imagine] what we could do with the savings.|Stell dir nur vor, was wir mit dem Ersparten machen könnten.|你想想看，省下来的钱能干多少事。|浮いたお金で何ができるか、想像してみて。|아낀 돈으로 뭘 할 수 있을지 한번 상상해 보세요.
+talk.1|I'm still not convinced.|Ich bin immer noch nicht überzeugt.|我还是没被说服。|まだ納得できないな。|아직 설득이 안 돼요.|[Hear me out]: what have we got to lose?|Hör mich erst mal an: Was haben wir schon zu verlieren?|听我说完：我们又有什么可损失的呢？|最後まで聞いて。失うものなんてある？|끝까지 들어 봐요. 우리가 잃을 게 뭐가 있어요?
+talk.1|It sounds too good to be true.|Das klingt zu schön, um wahr zu sein.|听起来好得令人难以置信。|話がうますぎるよ。|너무 좋아서 믿기지가 않네요.|[Don't just take my word for it]; read the reviews.|Verlass dich nicht nur auf mein Wort; lies die Bewertungen.|别光听我说，你看看评价吧。|私の言葉だけを信じなくていいよ。レビューを読んでみて。|제 말만 믿지 말고 후기를 읽어 보세요.
+talk.1|All right, I'll give it a try.|Na gut, ich probiere es aus.|好吧，我试试。|わかった、試してみるよ。|좋아요, 한번 해 볼게요.|[You won't regret it].|Du wirst es nicht bereuen.|你不会后悔的。|後悔はさせないよ。|후회하지 않을 거예요.
+@title words.1|Academic and professional language|Wissenschafts- und Berufssprache|学术和职场用语|学術・仕事の言葉|학술 및 직업 언어
+@title words.2|Economy, finance and law|Wirtschaft, Finanzen und Recht|经济、金融和法律|経済・金融・法律|경제, 금융, 법
+@title words.3|Science, health and the environment|Wissenschaft, Gesundheit und Umwelt|科学、健康和环境|科学・健康・環境|과학, 건강, 환경
+@title words.4|Politics, history and society|Politik, Geschichte und Gesellschaft|政治、历史和社会|政治・歴史・社会|정치, 역사, 사회
+@title words.5|Arts, culture and media|Kunst, Kultur und Medien|艺术、文化和媒体|芸術・文化・メディア|예술, 문화, 미디어
+@title words.6|C1 verbs, nuanced adjectives, collocations and idioms|C1-Verben, nuancierte Adjektive, Kollokationen und Redewendungen|C1 动词、细腻的形容词、搭配和习语|C1の動詞・微妙な形容詞・コロケーション・慣用句|C1 동사, 미묘한 형용사, 연어, 관용구
+@goal words.1|peer review, empirical|Lectures, papers and meetings at work share a vocabulary of their own: {ex}, a coherent argument, the minutes of a meeting. With this part you can follow an academic text and the language of a professional project.|Vorlesungen, Fachartikel und Besprechungen im Beruf haben ihren eigenen Wortschatz: {ex}, ein schlüssiges Argument, das Protokoll einer Sitzung. Mit diesem Teil verstehst du einen wissenschaftlichen Text und die Sprache eines beruflichen Projekts.|讲座、论文和工作会议都有一套自己的词汇：{ex}，条理清楚的论证，会议记录。学完这一部分，你能看懂学术文章，也能听懂职场项目中的用语。|講義、論文、職場の会議には独自の語彙があります。{ex}、首尾一貫した議論、会議の議事録。このパートで、学術的な文章と仕事のプロジェクトの言葉がわかるようになります。|강의, 논문, 직장 회의에는 그만의 어휘가 있어요. {ex}, 일관성 있는 논증, 회의록. 이 파트를 마치면 학술 글과 업무 프로젝트에서 쓰는 말을 이해할 수 있어요.|Recognise and spell 50 words of academic and professional English, from methodology and correlation to stakeholder and deliverable.|50 Wörter der Wissenschafts- und Berufssprache erkennen und schreiben, von methodology und correlation bis stakeholder und deliverable.|认出并拼写50个学术和职场英语词汇，从 methodology、correlation 到 stakeholder、deliverable。|methodology や correlation から stakeholder や deliverable まで、学術・仕事の英語50語を見分け、入力できます。|methodology, correlation부터 stakeholder, deliverable까지 학술 및 업무 영어 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.2|austerity, injunction|Financial news and legal reports use precise terms: {ex}, a bailout, a breach of contract. This part lets you follow how governments manage money, how markets move and how a case goes through the courts.|Finanznachrichten und Gerichtsberichte benutzen genaue Begriffe: {ex}, eine Rettungsaktion, ein Vertragsbruch. Mit diesem Teil verstehst du, wie Regierungen mit Geld umgehen, wie sich Märkte bewegen und wie ein Fall durch die Instanzen geht.|财经新闻和法律报道用词精确：{ex}，纾困，违反合同。学完这一部分，你能看懂政府如何管理财政、市场如何波动，以及一个案件如何走完司法程序。|経済ニュースや裁判の報道では、正確な用語が使われます。{ex}、救済措置、契約違反。このパートで、政府のお金の管理、市場の動き、裁判の流れがわかるようになります。|경제 뉴스와 법률 보도는 정확한 용어를 써요. {ex}, 구제 금융, 계약 위반. 이 파트를 마치면 정부가 돈을 어떻게 관리하는지, 시장이 어떻게 움직이는지, 사건이 법정에서 어떻게 진행되는지 이해할 수 있어요.|Recognise and spell 50 words of economics, finance and law, from fiscal and liquidity to defendant and precedent.|50 Wörter aus Wirtschaft, Finanzen und Recht erkennen und schreiben, von fiscal und liquidity bis defendant und precedent.|认出并拼写50个经济、金融和法律词汇，从 fiscal、liquidity 到 defendant、precedent。|fiscal や liquidity から defendant や precedent まで、経済・金融・法律の50語を見分け、入力できます。|fiscal, liquidity부터 defendant, precedent까지 경제·금융·법 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.3|pathogen, tipping point|Health and climate stories are full of words that have to be exact: {ex}, a clinical trial, a carbon sink. With them you can read a science feature and tell a careful claim from an exaggerated one.|Berichte über Gesundheit und Klima sind voller Wörter, die genau sein müssen: {ex}, eine klinische Studie, eine Kohlenstoffsenke. Mit ihnen liest du einen Wissenschaftsartikel und unterscheidest eine vorsichtige Aussage von einer übertriebenen.|健康和气候报道里满是必须用得精确的词：{ex}，临床试验，碳汇。掌握它们，你就能读懂科学报道，分辨谨慎的说法和夸大的说法。|健康や気候の記事には、正確でなければならない言葉があふれています。{ex}、臨床試験、炭素吸収源。これらがわかれば、科学記事を読み、慎重な主張と大げさな主張を見分けられます。|건강과 기후 기사에는 정확해야 하는 단어가 가득해요. {ex}, 임상 시험, 탄소 흡수원. 이 단어들을 알면 과학 기사를 읽고 신중한 주장과 과장된 주장을 구별할 수 있어요.|Recognise and spell 50 words of medicine, science and the environment, from genome and prognosis to permafrost and rewilding.|50 Wörter aus Medizin, Naturwissenschaft und Umwelt erkennen und schreiben, von genome und prognosis bis permafrost und rewilding.|认出并拼写50个医学、科学和环境词汇，从 genome、prognosis 到 permafrost、rewilding。|genome や prognosis から permafrost や rewilding まで、医学・科学・環境の50語を見分け、入力できます。|genome, prognosis부터 permafrost, rewilding까지 의학·과학·환경 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.4|coalition, gentrification|Elections, history and social change come with words of their own: {ex}, the rule of law, social mobility. They let you follow political analysis, a history documentary and a debate about how society is changing.|Wahlen, Geschichte und gesellschaftlicher Wandel haben ihre eigenen Wörter: {ex}, die Rechtsstaatlichkeit, die soziale Mobilität. Mit ihnen verstehst du politische Analysen, eine Geschichtsdokumentation und eine Debatte darüber, wie sich die Gesellschaft verändert.|选举、历史和社会变迁都有各自的词汇：{ex}，法治，社会流动性。掌握它们，你就能看懂政治分析、历史纪录片，以及关于社会如何变化的讨论。|選挙、歴史、社会の変化には、それぞれの言葉があります。{ex}、法の支配、社会的流動性。これらがわかれば、政治の分析、歴史のドキュメンタリー、社会の変化をめぐる議論についていけます。|선거, 역사, 사회 변화에는 저마다의 단어가 있어요. {ex}, 법치주의, 사회 이동성. 이 단어들을 알면 정치 분석, 역사 다큐멘터리, 사회 변화에 관한 토론을 따라갈 수 있어요.|Recognise and spell 50 words of politics, history and society, from sovereignty and incumbent to meritocracy and accountability.|50 Wörter aus Politik, Geschichte und Gesellschaft erkennen und schreiben, von sovereignty und incumbent bis meritocracy und accountability.|认出并拼写50个政治、历史和社会词汇，从 sovereignty、incumbent 到 meritocracy、accountability。|sovereignty や incumbent から meritocracy や accountability まで、政治・歴史・社会の50語を見分け、入力できます。|sovereignty, incumbent부터 meritocracy, accountability까지 정치·역사·사회 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.5|poignant, echo chamber|At C1 you talk about a novel, a film or an exhibition with real precision and read the media with a critical eye: {ex}, a derivative plot, a paywall. This part gives you the words of the arts pages and of media criticism.|Auf C1 sprichst du ganz präzise über einen Roman, einen Film oder eine Ausstellung und liest die Medien mit kritischem Blick: {ex}, eine unoriginelle Handlung, eine Bezahlschranke. Dieser Teil gibt dir die Wörter des Feuilletons und der Medienkritik.|到了C1，你能精确地谈论小说、电影或展览，并以批判的眼光看待媒体：{ex}，缺乏原创的情节，付费墙。这一部分为你提供文艺版面和媒体评论的用词。|C1では、小説や映画や展覧会について的確に語り、メディアを批判的な目で読みます。{ex}、独創性のない筋書き、ペイウォール。このパートでは、文化欄やメディア批評の言葉を学びます。|C1에서는 소설, 영화, 전시회에 대해 정확하게 이야기하고, 미디어를 비판적인 눈으로 읽어요. {ex}, 독창성 없는 줄거리, 페이월. 이 파트에서는 문화면과 미디어 비평의 단어를 배워요.|Recognise and spell 50 words of the arts, literature, film and the media, from curator and allegory to clickbait and fact-check.|50 Wörter aus Kunst, Literatur, Film und Medien erkennen und schreiben, von curator und allegory bis clickbait und fact-check.|认出并拼写50个艺术、文学、电影和媒体词汇，从 curator、allegory 到 clickbait、fact-check。|curator や allegory から clickbait や fact-check まで、芸術・文学・映画・メディアの50語を見分け、入力できます。|curator, allegory부터 clickbait, fact-check까지 예술·문학·영화·미디어 단어 50개를 알아보고 입력할 수 있어요.
+@goal words.6|underpin, a grey area|What makes English sound like C1 is often not rare words but the right verb and the fixed phrase: {ex}, strike a balance, the tip of the iceberg. These are the words that make an argument precise and an opinion vivid.|Was Englisch nach C1 klingen lässt, sind oft nicht seltene Wörter, sondern das passende Verb und die feste Wendung: {ex}, strike a balance, the tip of the iceberg. Mit diesen Wörtern wird ein Argument genau und eine Meinung anschaulich.|让英语听起来达到C1水平的，往往不是生僻词，而是恰当的动词和固定搭配：{ex}，strike a balance，the tip of the iceberg。这些词让论证更精确，让观点更生动。|英語をC1らしく聞こえさせるのは、珍しい単語よりも、ぴったりの動詞と決まった言い回しです。{ex}、strike a balance、the tip of the iceberg。こうした言葉が、議論を正確にし、意見を生き生きとさせます。|영어를 C1답게 들리게 하는 건 어려운 단어보다 딱 맞는 동사와 굳어진 표현이에요. {ex}, strike a balance, the tip of the iceberg. 이런 표현이 논증을 정확하게, 의견을 생생하게 만들어요.|Recognise and spell 50 C1 verbs, adjectives, collocations and idioms, such as substantiate, adamant, bear the brunt of and sit on the fence, and choose the right one in context.|50 C1-Verben, Adjektive, Kollokationen und Redewendungen wie substantiate, adamant, bear the brunt of und sit on the fence erkennen und schreiben und im Zusammenhang die passende wählen.|认出并拼写50个C1动词、形容词、搭配和习语，如 substantiate、adamant、bear the brunt of、sit on the fence，并能根据语境选出合适的那个。|substantiate、adamant、bear the brunt of、sit on the fence など、C1の動詞・形容詞・コロケーション・慣用句50個を見分けて入力し、文脈に合うものを選べます。|substantiate, adamant, bear the brunt of, sit on the fence 같은 C1 동사·형용사·연어·관용구 50개를 알아보고 입력하며, 문맥에 맞는 것을 고를 수 있어요.
+words.1|[methodology]|die Methodik|方法论|方法論|방법론
+words.1|[framework]|der Rahmen, das Gerüst (einer Theorie)|框架|枠組み|틀, 체계
+words.1|[premise]|die Prämisse, die Voraussetzung|前提|前提|전제
+words.1|[paradigm]|das Paradigma|范式|パラダイム|패러다임
+words.1|[thesis]|die These, die Kernaussage|论点、主旨|主張、論旨|논지, 주장
+words.1|[dissertation]|die Dissertation, die Abschlussarbeit|学位论文|学位論文|학위 논문
+words.1|[peer review]|die Begutachtung durch Fachkollegen (Peer-Review)|同行评审|査読|동료 심사
+words.1|[citation]|das Zitat, die Quellenangabe|引用、引文|引用|인용
+words.1|[bibliography]|das Literaturverzeichnis|参考文献目录|参考文献一覧|참고 문헌 목록
+words.1|[plagiarism]|das Plagiat|剽窃、抄袭|盗用、剽窃|표절
+words.1|[empirical]|empirisch|实证的|実証的な|실증적인
+words.1|[qualitative]|qualitativ|定性的|定性的な、質的な|질적인
+words.1|[quantitative]|quantitativ|定量的|定量的な、量的な|양적인
+words.1|[sample]|die Stichprobe|样本|標本、サンプル|표본
+words.1|[variable]|die Variable|变量|変数|변수
+words.1|[correlation]|die Korrelation, der Zusammenhang|相关性|相関（関係）|상관관계
+words.1|[causation]|die Kausalität, die Ursächlichkeit|因果关系|因果関係|인과관계
+words.1|[anomaly]|die Anomalie, die Unregelmäßigkeit|异常、反常现象|異常、例外的な事例|이상 현상, 변칙
+words.1|[criterion]|das Kriterium|标准、准则|判断基準|기준
+words.1|[coherent]|schlüssig, zusammenhängend|连贯的、条理清楚的|首尾一貫した|일관성 있는
+words.1|[rigorous]|streng, gründlich|严谨的|厳密な|엄밀한
+words.1|[comprehensive]|umfassend|全面的|包括的な|포괄적인
+words.1|[preliminary]|vorläufig|初步的|予備的な、暫定的な|예비의
+words.1|[subsequent]|nachfolgend, später|随后的|その後の|그 후의, 이후의
+words.1|[hence]|daher, deshalb|因此|それゆえ|그러므로
+words.1|[thereby]|dadurch|从而|それによって|그렇게 함으로써
+words.1|[notwithstanding]|ungeachtet, trotz|尽管|〜にもかかわらず|~에도 불구하고
+words.1|[insofar as]|insofern als|在……的范围内|〜する限りにおいて|~하는 한에서
+words.1|[stakeholder]|die Interessengruppe, die Beteiligten|利益相关方|利害関係者|이해관계자
+words.1|[remit]|der Aufgabenbereich|职权范围|担当範囲、権限|소관, 권한 범위
+words.1|[liaise]|sich abstimmen, als Verbindung dienen|联络、协调|連携する、橋渡しをする|연락을 맡다, 협력하다
+words.1|[delegate]|delegieren, übertragen|委派、授权|任せる、委任する|위임하다
+words.1|[benchmark]|der Maßstab, der Richtwert|基准、参照标准|比較の基準、ベンチマーク|벤치마크, 비교 기준
+words.1|[feasibility]|die Machbarkeit|可行性|実現可能性|실현 가능성
+words.1|[deliverable]|das Arbeitsergebnis (das geliefert werden muss)|可交付成果|成果物|산출물
+words.1|[milestone]|der Meilenstein|里程碑|節目、マイルストーン|이정표, 중요한 단계
+words.1|[minutes]|das Protokoll (einer Sitzung)|会议记录|議事録|회의록
+words.1|[memo]|die interne Mitteilung, die Notiz|备忘录|社内連絡、メモ|메모, 사내 연락문
+words.1|[consensus]|der Konsens|共识|合意、コンセンサス|합의, 공감대
+words.1|[expertise]|das Fachwissen|专业知识|専門知識|전문 지식
+words.1|[track record]|die Erfolgsbilanz, die bisherigen Leistungen|过往业绩|実績|실적, 이력
+words.1|[keynote]|die Grundsatzrede, der Hauptvortrag|主旨演讲|基調講演|기조연설
+words.1|[tenure]|die Amtszeit; die feste Professur|任期；终身教职|在任期間；終身在職権|재임 기간; 종신 재직권
+words.1|[sabbatical]|das Forschungssemester, das Sabbatjahr|学术休假|研究休暇、サバティカル|안식년, 연구년
+words.1|[brief]|der Auftrag, die Vorgaben|任务说明|指示、依頼内容|업무 지침, 의뢰 내용
+words.1|[proposal]|der Vorschlag, der Antrag|提案、计划书|提案、提案書|제안, 제안서
+words.1|[protocol]|das Verfahren, die festen Regeln|规程、礼仪规范|手順、規定|규약, 절차
+words.1|[outcome]|das Ergebnis, der Ausgang|结果、成效|結果、成り行き|결과
+words.1|[synthesis]|die Synthese, die Zusammenführung|综合|統合、総合|종합
+words.1|[discipline]|das Fachgebiet, die Disziplin|学科|学問分野|학문 분야
+words.2|[fiscal]|fiskalisch, Haushalts-|财政的|財政の|재정의
+words.2|[monetary]|monetär, Geld-|货币的|金融の、通貨の|통화의, 금융의
+words.2|[austerity]|die Sparpolitik|紧缩政策|緊縮財政|긴축 정책
+words.2|[stimulus]|das Konjunkturpaket, der Anreiz|经济刺激措施|景気刺激策|경기 부양책
+words.2|[deficit]|das Defizit|赤字、逆差|赤字|적자
+words.2|[surplus]|der Überschuss|盈余、顺差|黒字、余剰|흑자, 잉여
+words.2|[GDP]|das BIP (Bruttoinlandsprodukt)|国内生产总值（GDP）|国内総生産（GDP）|국내 총생산(GDP)
+words.2|[equity]|das Eigenkapital; die Aktien|股本、股权|株式、自己資本|자기 자본, 주식
+words.2|[dividend]|die Dividende|股息、红利|配当（金）|배당금
+words.2|[stock exchange]|die Börse|证券交易所|証券取引所|증권 거래소
+words.2|[commodity]|der Rohstoff, das Handelsgut|大宗商品|商品、一次産品|원자재, 상품
+words.2|[speculation]|die Spekulation|投机|投機|투기
+words.2|[volatile]|schwankend, unbeständig|波动大的、不稳定的|変動の激しい|변동성이 큰
+words.2|[liquidity]|die Liquidität|流动性|流動性|유동성
+words.2|[collateral]|die Sicherheit (für einen Kredit)|抵押品、担保物|担保|담보
+words.2|[creditor]|der Gläubiger, die Gläubigerin|债权人|債権者|채권자
+words.2|[default]|der Zahlungsausfall|拖欠债务|債務不履行（デフォルト）|채무 불이행
+words.2|[bailout]|die Rettungsaktion (mit Staatsgeld)|纾困、紧急援助|救済措置|구제 금융
+words.2|[audit]|die Rechnungsprüfung|审计|会計監査|회계 감사
+words.2|[tax evasion]|die Steuerhinterziehung|逃税|脱税|탈세
+words.2|[tax haven]|die Steueroase|避税天堂|租税回避地、タックスヘイブン|조세 피난처
+words.2|[subsidy]|die Subvention|补贴|補助金|보조금
+words.2|[tariff]|der Zoll|关税|関税|관세
+words.2|[monopoly]|das Monopol|垄断|独占|독점
+words.2|[deregulation]|die Deregulierung|放松管制|規制緩和|규제 완화
+words.2|[privatisation]|die Privatisierung|私有化|民営化|민영화
+words.2|[overheads]|die Gemeinkosten, die laufenden Kosten|间接费用、日常开支|諸経費、間接費|간접비, 고정 경비
+words.2|[turnover]|der Umsatz; die Fluktuation|营业额；人员流动|売上高；離職率|매출액; 이직률
+words.2|[hedge fund]|der Hedgefonds|对冲基金|ヘッジファンド|헤지 펀드
+words.2|[defendant]|der/die Angeklagte, der/die Beklagte|被告|被告（人）|피고
+words.2|[claimant]|der Kläger, die Klägerin|原告|原告|원고
+words.2|[prosecution]|die Anklage, die Staatsanwaltschaft|控方、检方|検察側、起訴|검찰 측, 기소
+words.2|[barrister]|der Rechtsanwalt vor Gericht (britisch)|出庭律师（英国）|法廷弁護士（英国）|법정 변호사(영국)
+words.2|[solicitor]|der beratende Rechtsanwalt (britisch)|事务律师（英国）|事務弁護士（英国）|사무 변호사(영국)
+words.2|[lawsuit]|die Klage, der Prozess|诉讼|訴訟|소송
+words.2|[settlement]|der Vergleich, die Einigung|和解|和解、示談|합의, 화해
+words.2|[damages]|der Schadenersatz|损害赔偿金|損害賠償金|손해 배상금
+words.2|[injunction]|die einstweilige Verfügung|禁令|差し止め命令|금지 명령
+words.2|[appeal]|die Berufung; Berufung einlegen|上诉|控訴、上訴|항소
+words.2|[acquit]|freisprechen|宣判无罪|無罪を言い渡す|무죄를 선고하다
+words.2|[convict]|verurteilen (schuldig sprechen)|定罪|有罪判決を下す|유죄를 선고하다
+words.2|[testify]|aussagen (vor Gericht)|作证|証言する|증언하다
+words.2|[plead guilty]|sich schuldig bekennen|认罪|罪を認める|유죄를 인정하다
+words.2|[breach of contract]|der Vertragsbruch|违反合同|契約違反|계약 위반
+words.2|[clause]|die Klausel|条款|条項|조항
+words.2|[loophole]|die Gesetzeslücke, das Schlupfloch|漏洞|抜け穴|허점, 빈틈
+words.2|[statute]|das (vom Parlament erlassene) Gesetz|成文法、法规|制定法、法令|성문법, 법령
+words.2|[jurisdiction]|die Zuständigkeit, die Gerichtsbarkeit|管辖权|管轄（権）|관할권
+words.2|[precedent]|der Präzedenzfall|先例、判例|先例、判例|선례, 판례
+words.2|[liable]|haftbar|负有法律责任的|法的責任がある|법적 책임이 있는
+words.3|[genome]|das Genom|基因组|ゲノム|유전체, 게놈
+words.3|[mutation]|die Mutation|突变|突然変異|돌연변이
+words.3|[pathogen]|der Krankheitserreger|病原体|病原体|병원체
+words.3|[antibiotic]|das Antibiotikum|抗生素|抗生物質|항생제
+words.3|[pandemic]|die Pandemie|全球大流行病|パンデミック、世界的大流行|팬데믹, 세계적 대유행
+words.3|[outbreak]|der Ausbruch (einer Krankheit)|（疾病的）暴发|（病気の）発生|(질병의) 발생
+words.3|[contagious]|ansteckend|传染性的|伝染性の、うつる|전염성의
+words.3|[immunity]|die Immunität|免疫力|免疫|면역
+words.3|[placebo]|das Placebo|安慰剂|偽薬、プラセボ|위약, 플라세보
+words.3|[clinical trial]|die klinische Studie|临床试验|臨床試験|임상 시험
+words.3|[dosage]|die Dosierung|剂量|投与量|복용량, 투여량
+words.3|[prognosis]|die Prognose (Krankheitsverlauf)|预后|予後|예후
+words.3|[relapse]|der Rückfall|复发|再発|재발
+words.3|[terminal]|unheilbar, im Endstadium|晚期的、不治的|末期の|말기의
+words.3|[benign]|gutartig|良性的|良性の|양성의
+words.3|[malignant]|bösartig|恶性的|悪性の|악성의
+words.3|[life expectancy]|die Lebenserwartung|预期寿命|平均寿命|기대 수명
+words.3|[sedentary]|sitzend, bewegungsarm|久坐不动的|座りがちな|주로 앉아서 지내는
+words.3|[mortality]|die Sterblichkeit|死亡率|死亡率|사망률
+words.3|[hereditary]|erblich|遗传的|遺伝性の|유전성의
+words.3|[metabolism]|der Stoffwechsel|新陈代谢|代謝|신진대사
+words.3|[neuroscience]|die Neurowissenschaft|神经科学|神経科学|신경 과학
+words.3|[cognitive]|kognitiv|认知的|認知の|인지의
+words.3|[particle]|das Teilchen|粒子|粒子|입자
+words.3|[radiation]|die Strahlung|辐射|放射線|방사선
+words.3|[compound]|die (chemische) Verbindung|化合物|化合物|화합물
+words.3|[catalyst]|der Katalysator|催化剂|触媒|촉매
+words.3|[photosynthesis]|die Fotosynthese|光合作用|光合成|광합성
+words.3|[dementia]|die Demenz|失智症、痴呆症|認知症|치매
+words.3|[replicate]|(Ergebnisse) wiederholen, nachbilden|重复（实验结果）|（実験結果を）再現する|(실험 결과를) 재현하다
+words.3|[erosion]|die Erosion|侵蚀|浸食|침식
+words.3|[desertification]|die Wüstenbildung|荒漠化|砂漠化|사막화
+words.3|[glacier]|der Gletscher|冰川|氷河|빙하
+words.3|[permafrost]|der Permafrost|永久冻土|永久凍土|영구 동토층
+words.3|[carbon capture]|die CO₂-Abscheidung|碳捕集|炭素回収|탄소 포집
+words.3|[offset]|ausgleichen, kompensieren|抵消|相殺する、埋め合わせる|상쇄하다
+words.3|[pollutant]|der Schadstoff|污染物|汚染物質|오염 물질
+words.3|[landfill]|die Mülldeponie|垃圾填埋场|埋め立て処分場|쓰레기 매립지
+words.3|[overfishing]|die Überfischung|过度捕捞|乱獲|남획
+words.3|[depletion]|die Erschöpfung (von Vorräten)|枯竭、耗尽|枯渇|고갈
+words.3|[tipping point]|der Kipppunkt|临界点|転換点、ティッピング・ポイント|임계점, 티핑 포인트
+words.3|[carbon sink]|die Kohlenstoffsenke|碳汇|炭素吸収源|탄소 흡수원
+words.3|[biodegradable]|biologisch abbaubar|可生物降解的|生分解性の|생분해성의
+words.3|[flood defences]|der Hochwasserschutz|防洪设施|洪水対策の設備|홍수 방어 시설
+words.3|[invasive species]|die invasive Art|入侵物种|侵略的外来種|침입종
+words.3|[pesticide]|das Pestizid|杀虫剂、农药|農薬、殺虫剤|농약, 살충제
+words.3|[fertiliser]|der Dünger|化肥|肥料|비료
+words.3|[smog]|der Smog|烟雾|スモッグ|스모그
+words.3|[microplastics]|das Mikroplastik|微塑料|マイクロプラスチック|미세 플라스틱
+words.3|[rewilding]|die Renaturierung, die Auswilderung|再野化|再野生化|재야생화
+words.4|[sovereignty]|die Souveränität|主权|主権|주권
+words.4|[coalition]|die Koalition|联合政府|連立（政権）|연립 정부
+words.4|[constituency]|der Wahlkreis|选区|選挙区|선거구
+words.4|[manifesto]|das Wahlprogramm|竞选纲领|（選挙の）公約、マニフェスト|선거 공약
+words.4|[incumbent]|der Amtsinhaber, die Amtsinhaberin|现任者|現職（者）|현직자
+words.4|[cross-party]|parteiübergreifend|跨党派的|超党派の|초당적인
+words.4|[backbencher]|der/die Hinterbänkler(in)|后座议员|（英国の）平議員|평의원
+words.4|[lobbying]|die Lobbyarbeit|游说|ロビー活動|로비 활동
+words.4|[grassroots]|die Basis; Basis-|基层的、草根的|草の根の|풀뿌리의
+words.4|[populism]|der Populismus|民粹主义|ポピュリズム、大衆迎合主義|포퓰리즘
+words.4|[polarisation]|die Polarisierung|两极分化|分極化、二極化|양극화
+words.4|[ideology]|die Ideologie|意识形态|イデオロギー|이데올로기, 이념
+words.4|[propaganda]|die Propaganda|（政治）宣传|プロパガンダ|선전, 프로파간다
+words.4|[dissent]|der Widerspruch, abweichende Meinungen|异议|異議、反対意見|반대 의견
+words.4|[uprising]|der Aufstand|起义|蜂起、反乱|봉기
+words.4|[coup]|der Putsch|政变|クーデター|쿠데타
+words.4|[regime]|das Regime|政权|政権、体制|정권
+words.4|[dictatorship]|die Diktatur|独裁统治|独裁政治|독재
+words.4|[empire]|das Weltreich, das Imperium|帝国|帝国|제국
+words.4|[colonialism]|der Kolonialismus|殖民主义|植民地主義|식민주의
+words.4|[treaty]|der (Staats-)Vertrag|条约|条約|조약
+words.4|[alliance]|das Bündnis|联盟|同盟|동맹
+words.4|[diplomacy]|die Diplomatie|外交|外交|외교
+words.4|[sanctions]|die Sanktionen|制裁|制裁|제재
+words.4|[ceasefire]|der Waffenstillstand|停火|停戦|휴전
+words.4|[civil war]|der Bürgerkrieg|内战|内戦|내전
+words.4|[the Industrial Revolution]|die Industrielle Revolution|工业革命|産業革命|산업 혁명
+words.4|[abolition]|die Abschaffung|废除|廃止|폐지
+words.4|[suffrage]|das Wahlrecht|选举权|参政権、選挙権|참정권, 선거권
+words.4|[emancipation]|die Emanzipation, die Befreiung|解放|解放|해방
+words.4|[feudal]|feudal|封建的|封建的な|봉건적인
+words.4|[medieval]|mittelalterlich|中世纪的|中世の|중세의
+words.4|[archive]|das Archiv|档案馆|公文書館、アーカイブ|기록 보관소
+words.4|[historian]|der Historiker, die Historikerin|历史学家|歴史家|역사가
+words.4|[secular]|weltlich, säkular|世俗的|世俗の、宗教から独立した|세속의
+words.4|[marginalised]|an den Rand gedrängt|被边缘化的|社会の片隅に追いやられた|소외된
+words.4|[social mobility]|die soziale Mobilität|社会流动性|社会的流動性|사회 이동성
+words.4|[meritocracy]|die Leistungsgesellschaft|精英制度、任人唯贤|実力主義（の社会）|능력주의
+words.4|[gentrification]|die Gentrifizierung|中产阶级化、士绅化|ジェントリフィケーション|젠트리피케이션
+words.4|[demographic]|demografisch; die Bevölkerungsgruppe|人口的；人群|人口統計の；（ある）層|인구 통계의; 인구 집단
+words.4|[ageing population]|die alternde Bevölkerung|人口老龄化|高齢化する人口|고령화 인구
+words.4|[integration]|die Integration|融合、融入|統合、社会への融和|통합
+words.4|[xenophobia]|die Fremdenfeindlichkeit|仇外心理|外国人嫌悪|외국인 혐오
+words.4|[prejudice]|das Vorurteil|偏见|偏見|편견
+words.4|[stereotype]|das Klischee, das Stereotyp|刻板印象|固定観念、ステレオタイプ|고정 관념
+words.4|[civil liberties]|die bürgerlichen Freiheiten|公民自由|市民的自由|시민적 자유
+words.4|[the rule of law]|die Rechtsstaatlichkeit|法治|法の支配|법치주의
+words.4|[transparency]|die Transparenz|透明度|透明性|투명성
+words.4|[accountability]|die Rechenschaftspflicht|问责|説明責任|책임성, 책무성
+words.4|[head of state]|das Staatsoberhaupt|国家元首|国家元首|국가 원수
+words.5|[aesthetic]|ästhetisch; die Ästhetik|美学的；审美风格|美的な；美意識|미적인; 미학
+words.5|[avant-garde]|avantgardistisch|先锋派的|前衛的な|전위적인, 아방가르드의
+words.5|[retrospective]|die Retrospektive|回顾展|回顧展|회고전
+words.5|[curator]|der Kurator, die Kuratorin|策展人|学芸員、キュレーター|큐레이터
+words.5|[installation]|die Installation (Kunstwerk)|装置艺术|インスタレーション|설치 미술
+words.5|[medium]|das Medium, das Ausdrucksmittel (in der Kunst)|（艺术的）媒介、材料|表現手段、画材|(예술의) 매체, 재료
+words.5|[composition]|die Komposition, der Bildaufbau|构图；作品|構図；作品|구도; 작품
+words.5|[brushstroke]|der Pinselstrich|笔触|筆づかい、筆致|붓놀림, 필치
+words.5|[still life]|das Stillleben|静物画|静物画|정물화
+words.5|[fresco]|das Fresko|湿壁画|フレスコ画|프레스코화
+words.5|[narrative]|die Erzählung, das Narrativ|叙事|物語、語り|서사, 내러티브
+words.5|[protagonist]|der Protagonist, die Hauptfigur|主人公、主角|主人公|주인공
+words.5|[antagonist]|der Gegenspieler, die Gegenspielerin|反派、对手|敵役|적대자, 악역
+words.5|[satire]|die Satire|讽刺作品|風刺|풍자
+words.5|[parody]|die Parodie|戏仿|パロディー|패러디
+words.5|[allegory]|die Allegorie|寓言、讽喻|寓話、アレゴリー|우화, 알레고리
+words.5|[metaphor]|die Metapher|隐喻|隠喩、メタファー|은유
+words.5|[irony]|die Ironie|反讽|皮肉、アイロニー|아이러니, 반어
+words.5|[prose]|die Prosa|散文|散文|산문
+words.5|[verse]|der Vers, die gebundene Sprache|韵文、诗句|韻文、詩|운문
+words.5|[anthology]|die Anthologie|选集|アンソロジー、選集|선집
+words.5|[playwright]|der Dramatiker, die Dramatikerin|剧作家|劇作家|극작가
+words.5|[choreography]|die Choreografie|编舞|振り付け|안무
+words.5|[repertoire]|das Repertoire|保留剧目、曲目|レパートリー|레퍼토리
+words.5|[ensemble]|das Ensemble|合奏团、全体演员|アンサンブル|앙상블
+words.5|[encore]|die Zugabe|返场、加演|アンコール|앙코르
+words.5|[improvise]|improvisieren|即兴表演|即興で演じる|즉흥으로 하다
+words.5|[cinematography]|die Kameraarbeit|电影摄影|撮影技術|촬영 기법
+words.5|[screenplay]|das Drehbuch|电影剧本|脚本|각본, 시나리오
+words.5|[arthouse]|Arthouse-, Programmkino-|艺术电影的|芸術映画の、アートハウス系の|예술 영화의
+words.5|[cameo]|der Kurzauftritt|客串|カメオ出演|카메오 출연
+words.5|[typecast]|auf eine Rolle festlegen|让演员总演同类角色|はまり役ばかりを与える|(배우를) 비슷한 역에만 캐스팅하다
+words.5|[understated]|zurückhaltend, dezent|低调的、含蓄的|控えめな|절제된
+words.5|[evocative]|stimmungsvoll, Erinnerungen weckend|唤起回忆的、引人遐想的|（記憶や感情を）呼び起こす|(기억이나 감정을) 불러일으키는
+words.5|[derivative]|unoriginell, nachgemacht|模仿的、缺乏原创的|独創性のない|독창성 없는
+words.5|[pretentious]|prätentiös, angeberisch|做作的、自命不凡的|気取った|허세 부리는
+words.5|[poignant]|ergreifend|令人心酸的|胸を打つ、痛切な|가슴 저미는
+words.5|[highbrow]|anspruchsvoll, intellektuell|高雅的、阳春白雪的|インテリ向けの、高尚な|고상한, 지식인 취향의
+words.5|[mainstream]|der Mainstream; gängig|主流|主流、メインストリーム|주류
+words.5|[niche]|die Nische; Nischen-|小众的；细分市场|ニッチ、すき間|틈새
+words.5|[editorial]|der Leitartikel|社论|社説|사설
+words.5|[columnist]|der Kolumnist, die Kolumnistin|专栏作家|コラムニスト|칼럼니스트
+words.5|[byline]|die Autorenzeile|署名行|（記事の）署名欄|바이라인(기사 필자 표시)
+words.5|[broadsheet]|die seriöse Tageszeitung|大报、严肃报纸|高級紙|고급 신문
+words.5|[paywall]|die Bezahlschranke|付费墙|ペイウォール（有料の壁）|페이월, 유료 장벽
+words.5|[clickbait]|der Klickköder|标题党|釣り記事、クリックベイト|낚시성 기사
+words.5|[misinformation]|die Fehlinformation|错误信息|誤情報|잘못된 정보
+words.5|[echo chamber]|die Echokammer|回音室|エコーチェンバー|반향실, 에코 체임버
+words.5|[public broadcaster]|der öffentlich-rechtliche Sender|公共广播机构|公共放送局|공영 방송사
+words.5|[fact-check]|einen Faktencheck machen|核查事实|ファクトチェックする|팩트 체크하다
+words.6|[undertake]|unternehmen, übernehmen|着手、承担|引き受ける、着手する|착수하다, 맡다
+words.6|[encompass]|umfassen|包含、涵盖|包含する、網羅する|아우르다, 포함하다
+words.6|[underpin]|stützen, die Grundlage bilden für|支撑、构成……的基础|下支えする、根底にある|뒷받침하다, 토대가 되다
+words.6|[substantiate]|belegen (mit Beweisen)|证实|立証する|입증하다
+words.6|[reconcile]|in Einklang bringen; versöhnen|调和；使和解|両立させる；和解させる|조화시키다; 화해시키다
+words.6|[discern]|erkennen, wahrnehmen|辨别、看出|見分ける、見抜く|분별하다, 알아차리다
+words.6|[deem]|erachten, halten für|认为、视为|〜とみなす|~로 여기다
+words.6|[entail]|mit sich bringen|需要、牵涉|伴う、必要とする|수반하다
+words.6|[constitute]|darstellen, bilden|构成|構成する、〜に当たる|구성하다, ~에 해당하다
+words.6|[foster]|fördern|促进、培养|育む、促す|육성하다, 조성하다
+words.6|[curtail]|einschränken, kürzen|削减、限制|削減する、制限する|축소하다, 제한하다
+words.6|[bolster]|stärken|增强、提振|強化する、支える|강화하다, 북돋우다
+words.6|[hinder]|behindern|阻碍|妨げる|방해하다
+words.6|[compel]|zwingen|迫使|強いる|강요하다, ~하게 만들다
+words.6|[refute]|widerlegen|驳斥、反驳|論破する、反駁する|반박하다
+words.6|[concede]|einräumen|（勉强）承认、让步|（しぶしぶ）認める|(마지못해) 인정하다
+words.6|[envisage]|sich vorstellen, vorsehen|设想|心に描く、想定する|구상하다, 예상하다
+words.6|[advocate]|befürworten|提倡、拥护|提唱する、擁護する|옹호하다, 지지하다
+words.6|[exert]|ausüben (Druck, Einfluss)|施加|（力や影響を）及ぼす|(영향력을) 행사하다
+words.6|[circumvent]|umgehen|规避|回避する、すり抜ける|우회하다, 피해 가다
+words.6|[profound]|tiefgreifend, tief|深刻的、深远的|深い、重大な|심오한, 깊은
+words.6|[notorious]|berüchtigt|臭名昭著的|悪名高い|악명 높은
+words.6|[meagre]|dürftig, mager|微薄的|乏しい、わずかな|빈약한, 쥐꼬리만 한
+words.6|[blatant]|offensichtlich, unverhohlen|明目张胆的|露骨な|노골적인
+words.6|[subtle]|subtil, fein|微妙的|微妙な、さりげない|미묘한
+words.6|[shrewd]|scharfsinnig, gerissen|精明的|抜け目のない|약삭빠른, 기민한
+words.6|[wary]|vorsichtig, misstrauisch|小心提防的|用心深い|경계하는, 조심스러운
+words.6|[adamant]|unnachgiebig, fest entschlossen|坚定不移的|断固とした|단호한
+words.6|[erratic]|unberechenbar, sprunghaft|反复无常的|不安定な、むらのある|변덕스러운, 불규칙한
+words.6|[trivial]|belanglos|琐碎的、微不足道的|ささいな|사소한
+words.6|[viable]|tragfähig, realisierbar|切实可行的|実行可能な|실행 가능한
+words.6|[daunting]|entmutigend, einschüchternd|令人生畏的|気が遠くなるような|벅찬, 엄두가 안 나는
+words.6|[far-fetched]|weit hergeholt|牵强的|こじつけの、現実離れした|억지스러운
+words.6|[contentious]|umstritten|引起争论的|論争を呼ぶ|논쟁을 불러일으키는
+words.6|[commendable]|lobenswert|值得称赞的|称賛に値する|칭찬할 만한
+words.6|[a vested interest]|ein Eigeninteresse|既得利益|利害関係、既得権益|이해관계, 기득권
+words.6|[a foregone conclusion]|eine ausgemachte Sache|预料之中的结果|初めからわかりきった結論|뻔한 결론
+words.6|[a sweeping generalisation]|eine pauschale Verallgemeinerung|以偏概全的笼统说法|乱暴な一般化|지나친 일반화
+words.6|[bear the brunt of]|die Hauptlast tragen von|首当其冲|〜の矢面に立つ|~의 직격탄을 맞다
+words.6|[come under fire]|unter Beschuss geraten|受到抨击|非難を浴びる|비난을 받다
+words.6|[strike a balance]|ein Gleichgewicht finden|找到平衡|バランスをとる|균형을 맞추다
+words.6|[pay lip service to]|ein Lippenbekenntnis ablegen zu|口头上支持|口先だけ賛成する|말로만 지지하다
+words.6|[draw the line at]|die Grenze ziehen bei|在……上划清界限|〜には一線を引く|~에는 선을 긋다
+words.6|[a steep learning curve]|eine steile Lernkurve|短时间内要学很多东西|短期間で多くを学ぶ必要|단기간에 많이 배워야 하는 상황
+words.6|[take something for granted]|etwas für selbstverständlich halten|视为理所当然|当たり前だと思う|당연하게 여기다
+words.6|[the elephant in the room]|das offensichtliche Problem, über das keiner spricht|明摆着却没人提的问题|誰もが気づいているのに触れない問題|모두 알지만 말하지 않는 문제
+words.6|[a double-edged sword]|ein zweischneidiges Schwert|双刃剑|もろ刃の剣|양날의 검
+words.6|[the tip of the iceberg]|die Spitze des Eisbergs|冰山一角|氷山の一角|빙산의 일각
+words.6|[a grey area]|eine Grauzone|灰色地带|グレーゾーン|회색 지대
+words.6|[sit on the fence]|sich nicht festlegen|骑墙、不表态|どっちつかずの態度をとる|중립을 지키며 눈치를 보다
+@title grammar.2|Ellipsis, fronting, relatives, participle clauses, hedging and the future|Ellipse, Voranstellung, Relativsätze, Partizipialsätze, vorsichtiges Formulieren und Zukunft|省略、前置、关系从句、分词结构、模糊限制语和将来表达|省略・前置・関係詞・分詞構文・ぼかし表現・未来の表現|생략, 전치, 관계절, 분사구문, 완곡 표현, 미래 표현
+@title talk.2|Tactful criticism, disagreement, irony and formal requests|Taktvolle Kritik, Widerspruch, Ironie und förmliche Bitten|委婉批评、处理分歧、反讽和正式请求|角の立たない批判・意見の対立・皮肉・改まった依頼|요령 있는 비판, 의견 차이, 반어, 격식 있는 요청
+@goal grammar.2|You may be asked for ID, in which case show your passport.|C1 grammar shapes a whole text, not only a sentence: it leaves out what is understood, puts the important part first, links ideas with whereby and in which case, compresses clauses with participles, hedges a claim the way academic writers do and picks the exact shade of the future. “{ex}”|C1-Grammatik formt einen ganzen Text, nicht nur einen Satz: Sie lässt weg, was sich von selbst versteht, stellt das Wichtige an den Anfang, verknüpft Gedanken mit whereby und in which case, verdichtet Nebensätze mit Partizipien, formuliert Behauptungen so vorsichtig wie wissenschaftliche Texte und trifft genau die richtige Zukunftsform. „{ex}“|C1的语法塑造的是整篇文章，而不只是一个句子：省略不言自明的部分，把重要的内容放在前面，用 whereby、in which case 连接观点，用分词压缩从句，像学术文章那样谨慎地表述观点，还能选出恰如其分的将来表达。“{ex}”|C1の文法は、一文だけでなく文章全体を形づくります。わかりきったことを省き、大事なことを前に出し、whereby や in which case で考えをつなぎ、分詞で節を短くまとめ、学術的な文章のように主張を慎重にぼかし、未来をぴったりの形で表します。「{ex}」|C1 문법은 문장 하나가 아니라 글 전체를 다듬어요. 뻔한 부분은 생략하고, 중요한 것을 앞에 두고, whereby와 in which case로 생각을 잇고, 분사로 절을 압축하고, 학술 글처럼 주장을 신중하게 표현하고, 미래를 꼭 맞는 형태로 나타내요. “{ex}”|Understand and build sentences with ellipsis and substitution (so, not, do so, one), fronting and cleft sentences, complex relative clauses (whereby, all of whom, in which case), participle and absolute clauses, hedging and discourse markers, and nuanced future forms (be due to, be on the verge of, be set to).|Sätze verstehen und bilden mit Ellipse und Ersatzformen (so, not, do so, one), Voranstellung und Spaltsätzen, komplexen Relativsätzen (whereby, all of whom, in which case), Partizipial- und absoluten Konstruktionen, vorsichtigen Formulierungen und Diskursmarkern sowie nuancierten Zukunftsformen (be due to, be on the verge of, be set to).|能理解并组成以下句子：省略和替代（so、not、do so、one），前置和分裂句，复杂的关系从句（whereby、all of whom、in which case），分词结构和独立主格结构，模糊限制语和话语标记，以及细致的将来表达（be due to、be on the verge of、be set to）。|省略と代用（so・not・do so・one）、前置と強調構文、複雑な関係詞節（whereby・all of whom・in which case）、分詞構文と独立分詞構文、ぼかし表現と談話標識、細かなニュアンスの未来表現（be due to・be on the verge of・be set to）を含む文を理解し、組み立てられます。|생략과 대용(so, not, do so, one), 전치와 분열문, 복잡한 관계절(whereby, all of whom, in which case), 분사구문과 독립 분사구문, 완곡 표현과 담화 표지, 미묘한 미래 표현(be due to, be on the verge of, be set to)이 들어간 문장을 이해하고 만들 수 있어요.
+@goal talk.2|It's a good start, but the conclusion needs work.|The hardest conversations are often the politest ones. At C1 you criticise without hurting, disagree without a fight, hear the irony in an understatement and make a formal request that is hard to refuse. “{ex}”|Die schwierigsten Gespräche sind oft die höflichsten. Auf C1 kritisierst du, ohne zu verletzen, widersprichst, ohne zu streiten, hörst die Ironie in einer Untertreibung und bringst eine förmliche Bitte so vor, dass man sie kaum ablehnen kann. „{ex}“|最难的对话往往是最客气的对话。到了C1，你能批评而不伤人，表示反对而不起冲突，听出轻描淡写背后的反讽，还能提出让人难以拒绝的正式请求。“{ex}”|いちばん難しい会話は、たいてい一番丁寧な会話です。C1では、相手を傷つけずに批判し、けんかにならずに反対し、控えめな言い方に込められた皮肉を聞き取り、断りにくい改まった依頼をします。「{ex}」|가장 어려운 대화는 대개 가장 정중한 대화예요. C1에서는 상처 주지 않고 비판하고, 싸우지 않고 반대하고, 절제된 말 속의 반어를 알아듣고, 거절하기 어려운 격식 있는 요청을 해요. “{ex}”|Understand and choose the right reply when you give or receive tactful criticism, handle a disagreement, recognise irony and understatement, and make or answer a formal request.|Die passende Antwort verstehen und auswählen, wenn du taktvoll Kritik übst oder bekommst, mit einer Meinungsverschiedenheit umgehst, Ironie und Untertreibung erkennst und eine förmliche Bitte vorbringst oder beantwortest.|在委婉地提出或接受批评、处理意见分歧、识别反讽和轻描淡写、提出或回应正式请求时，能听懂并选出合适的回答。|角の立たない批判をしたり受けたりするとき、意見の対立に対処するとき、皮肉や控えめな表現を見抜くとき、改まった依頼をしたり応じたりするときに、相手の言葉を理解し、合う答えを選べます。|요령 있게 비판하거나 비판을 받을 때, 의견 차이를 다룰 때, 반어와 절제된 표현을 알아차릴 때, 격식 있는 요청을 하거나 답할 때 상대의 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|Is the shop open on Sundays? [I believe so].|Hat der Laden sonntags geöffnet? Ich glaube schon.|那家店星期天开门吗？我想是的。|その店は日曜日も開いてる？開いていると思うよ。|그 가게 일요일에도 열어? 그럴 거야.
+grammar.2|She promised to finish it, and she [did so] within a week.|Sie versprach, es fertigzustellen, und tat das innerhalb einer Woche.|她答应完成这项工作，而且一周之内就做到了。|彼女は仕上げると約束し、1週間以内にそのとおりにしました。|그녀는 끝내겠다고 약속했고, 일주일 만에 그렇게 했어요.
+grammar.2|I meant to call you, but I [forgot to].|Ich wollte dich anrufen, aber ich habe es vergessen.|我本想给你打电话，结果忘了。|電話するつもりだったけど、忘れちゃった。|전화하려고 했는데 깜빡했어.
+grammar.2|Few people expected him to win, but he [did].|Kaum jemand hatte erwartet, dass er gewinnt, aber er tat es.|没几个人料到他会赢，可他偏偏赢了。|彼が勝つと思っていた人はほとんどいませんでしたが、彼は勝ちました。|그가 이길 거라고 예상한 사람은 거의 없었지만, 그는 이겼어요.
+grammar.2|Are they coming tonight? [I'm afraid not].|Kommen sie heute Abend? Leider nicht.|他们今晚来吗？恐怕不来了。|今夜、彼らは来るの？残念ながら来ないよ。|그 사람들 오늘 밤에 와? 아쉽지만 안 와.
+grammar.2|I'd love to come, but I [can't afford to].|Ich würde gern mitkommen, aber ich kann es mir nicht leisten.|我很想去，可是我负担不起。|行きたいけど、そんな余裕はないんだ。|가고 싶지만 그럴 형편이 안 돼.
+grammar.2|I've read most of her novels, but not [the most recent one].|Ich habe die meisten ihrer Romane gelesen, aber nicht den neuesten.|她的小说我大多读过，但最新的那本还没读。|彼女の小説はほとんど読んだけど、最新作はまだです。|그녀의 소설은 대부분 읽었지만 최신작은 아직이에요.
+grammar.2|[This point I accept]; the rest I reject.|Diesen Punkt akzeptiere ich; den Rest lehne ich ab.|这一点我接受，其余的我不接受。|この点は認めますが、残りは受け入れません。|이 점은 받아들이지만 나머지는 거부해요.
+grammar.2|[Hard as she tried], she couldn't get the lid off.|So sehr sie sich auch bemühte, sie bekam den Deckel nicht ab.|她怎么使劲也打不开盖子。|どんなに頑張っても、彼女はふたを開けられませんでした。|아무리 애를 써도 그녀는 뚜껑을 열 수 없었어요.
+grammar.2|[What really annoys me is] people who don't listen.|Was mich wirklich ärgert, sind Leute, die nicht zuhören.|真正让我恼火的是不听别人说话的人。|本当に頭にくるのは、人の話を聞かない人です。|정말 짜증 나는 건 남의 말을 듣지 않는 사람들이에요.
+grammar.2|[It's the cost that] worries me, not the time.|Was mir Sorgen macht, sind die Kosten, nicht die Zeit.|让我担心的是费用，而不是时间。|気になるのは時間ではなく、費用のほうです。|내가 걱정하는 건 시간이 아니라 비용이에요.
+grammar.2|[In the corner stood] an old piano.|In der Ecke stand ein altes Klavier.|角落里放着一架旧钢琴。|部屋の隅には、古いピアノが置いてありました。|구석에는 낡은 피아노 한 대가 놓여 있었어요.
+grammar.2|[What we did was] call the police.|Was wir dann gemacht haben: Wir haben die Polizei gerufen.|我们当时的做法是报警。|私たちがしたのは、警察を呼ぶことでした。|우리가 한 일은 경찰을 부르는 것이었어요.
+grammar.2|We agreed on a system [whereby] each team checks the other's work.|Wir einigten uns auf ein System, bei dem jedes Team die Arbeit des anderen prüft.|我们商定了一种制度，由各个团队互相检查对方的工作。|各チームが互いの仕事をチェックする仕組みで合意しました。|각 팀이 서로의 작업을 점검하는 방식에 합의했어요.
+grammar.2|You may be asked for ID, [in which case] show your passport.|Vielleicht wirst du nach einem Ausweis gefragt; in dem Fall zeig deinen Pass.|你可能会被要求出示身份证件，这种情况下就出示护照。|身分証明書を求められるかもしれません。その場合はパスポートを見せてください。|신분증을 보여 달라고 할 수도 있는데, 그럴 경우에는 여권을 보여 주세요.
+grammar.2|She has three brothers, [all of whom] live abroad.|Sie hat drei Brüder, die alle im Ausland leben.|她有三个兄弟，全都住在国外。|彼女には兄弟が3人いて、全員が海外に住んでいます。|그녀에게는 남자 형제가 셋 있는데, 모두 외국에 살아요.
+grammar.2|The report, [the findings of which] were leaked, caused a scandal.|Der Bericht, dessen Ergebnisse durchgesickert waren, löste einen Skandal aus.|那份报告的调查结果遭到泄露，引发了一场丑闻。|調査結果が外部に漏れたその報告書は、スキャンダルを巻き起こしました。|조사 결과가 유출된 그 보고서는 스캔들을 일으켰어요.
+grammar.2|That was the moment [at which] I knew I had to leave.|Das war der Moment, in dem ich wusste, dass ich gehen musste.|就在那一刻，我知道我必须离开。|それは、自分が去らなければならないと悟った瞬間でした。|그때가 바로 떠나야 한다는 걸 깨달은 순간이었어요.
+grammar.2|He lost his job, [which is why] he moved back home.|Er verlor seine Stelle, weshalb er wieder zu seinen Eltern zog.|他丢了工作，所以搬回了老家。|彼は仕事を失い、そのため実家に戻りました。|그는 일자리를 잃었고, 그래서 본가로 돌아갔어요.
+grammar.2|[Having been warned] twice, he had no excuse.|Da er zweimal gewarnt worden war, hatte er keine Ausrede.|他已经被警告过两次，没有任何借口可找。|2度も警告されていたので、彼に言い訳の余地はありませんでした。|두 번이나 경고를 받았으니 그에게는 변명의 여지가 없었어요.
+grammar.2|[The meeting over], we went for a drink.|Nach dem Ende der Sitzung gingen wir etwas trinken.|会议一结束，我们就去喝了一杯。|会議が終わると、私たちは飲みに行きました。|회의가 끝나자 우리는 한잔하러 갔어요.
+grammar.2|[Weather permitting], the concert will be held outdoors.|Wenn das Wetter mitspielt, findet das Konzert im Freien statt.|如果天气允许，音乐会将在户外举行。|天候が許せば、コンサートは屋外で行われます。|날씨가 허락하면 콘서트는 야외에서 열려요.
+grammar.2|[All things considered], it went rather well.|Alles in allem lief es ziemlich gut.|总的来说，事情进展得还挺顺利。|いろいろ考え合わせると、かなりうまくいきました。|모든 걸 고려하면 꽤 잘된 편이에요.
+grammar.2|[Generally speaking], older patients recover more slowly.|Im Allgemeinen erholen sich ältere Patienten langsamer.|一般来说，年纪大的病人恢复得比较慢。|一般的に言って、高齢の患者は回復が遅めです。|일반적으로 나이 든 환자는 회복이 더 느려요.
+grammar.2|[Seen from above], the city looks like a circuit board.|Von oben gesehen sieht die Stadt aus wie eine Leiterplatte.|从空中俯瞰，这座城市就像一块电路板。|上から見ると、街は電子回路の基板のように見えます。|위에서 보면 도시가 회로 기판처럼 보여요.
+grammar.2|[With prices rising], many families are cutting back.|Da die Preise steigen, schränken sich viele Familien ein.|随着物价上涨，许多家庭都在节衣缩食。|物価が上がる中、多くの家庭が出費を切り詰めています。|물가가 오르면서 많은 가정이 지출을 줄이고 있어요.
+grammar.2|[It would appear that] the problem lies in the software.|Es scheint, dass das Problem in der Software liegt.|问题似乎出在软件上。|問題はソフトウェアにあるようです。|문제는 소프트웨어에 있는 것으로 보여요.
+grammar.2|The results [seem to suggest] a link between diet and mood.|Die Ergebnisse scheinen auf einen Zusammenhang zwischen Ernährung und Stimmung hinzudeuten.|结果似乎表明饮食和情绪之间存在关联。|結果からは、食事と気分の間に関係があることがうかがえます。|결과는 식단과 기분 사이에 관련이 있음을 시사하는 듯해요.
+grammar.2|[Arguably], it is the most important novel of the century.|Man kann wohl sagen, dass es der wichtigste Roman des Jahrhunderts ist.|可以说，这是本世纪最重要的小说。|今世紀で最も重要な小説だと言えるでしょう。|아마 금세기 가장 중요한 소설이라고 할 수 있을 거예요.
+grammar.2|[There is some evidence that] the drug slows the disease.|Es gibt gewisse Hinweise darauf, dass das Medikament die Krankheit verlangsamt.|有一些证据表明这种药能延缓病情。|その薬が病気の進行を遅らせるという証拠が、いくつかあります。|그 약이 병의 진행을 늦춘다는 증거가 어느 정도 있어요.
+grammar.2|[Admittedly], the sample was small, but the effect was clear.|Zugegeben, die Stichprobe war klein, aber der Effekt war deutlich.|诚然，样本很小，但效果很明显。|確かにサンプルは小さかったのですが、効果ははっきりしていました。|물론 표본은 작았지만 효과는 분명했어요.
+grammar.2|[That said], the plan is not without risks.|Allerdings ist der Plan nicht ohne Risiken.|话虽如此，这个计划并非没有风险。|とはいえ、この計画にリスクがないわけではありません。|그렇긴 하지만 이 계획에 위험이 없는 건 아니에요.
+grammar.2|[By and large], the reforms have been welcomed.|Im Großen und Ganzen wurden die Reformen begrüßt.|总体而言，这些改革受到了欢迎。|全体として、改革は歓迎されています。|대체로 개혁은 환영받았어요.
+grammar.2|The prime minister [is due to] speak at noon.|Der Premierminister soll planmäßig um zwölf Uhr sprechen.|首相预定于中午发表讲话。|首相は正午に演説する予定です。|총리는 정오에 연설할 예정이에요.
+grammar.2|We [are on the verge of] a major breakthrough.|Wir stehen kurz vor einem großen Durchbruch.|我们即将取得重大突破。|私たちは大きな突破口を目前にしています。|우리는 큰 돌파구를 눈앞에 두고 있어요.
+grammar.2|We [were going to] eat outside, but it started to rain.|Wir wollten draußen essen, aber dann fing es an zu regnen.|我们本来打算在外面吃饭，结果下起雨来了。|外で食べるつもりだったのに、雨が降り出しました。|밖에서 먹으려고 했는데 비가 오기 시작했어요.
+grammar.2|[By this time next year], the tunnel will have been completed.|Nächstes Jahr um diese Zeit wird der Tunnel fertiggestellt sein.|到明年这个时候，隧道就已经完工了。|来年の今ごろには、トンネルは完成しているでしょう。|내년 이맘때면 터널이 완공되어 있을 거예요.
+grammar.2|Little did she know that she [would never see] him again.|Sie ahnte nicht, dass sie ihn nie wiedersehen würde.|她万万没想到，从此再也见不到他了。|彼にもう二度と会えないとは、彼女は知る由もありませんでした。|그녀는 그를 다시는 못 보게 될 줄 꿈에도 몰랐어요.
+grammar.2|The talks [are set to] continue next week.|Die Gespräche sollen nächste Woche weitergehen.|会谈预计将于下周继续进行。|協議は来週も続く見通しです。|회담은 다음 주에도 이어질 예정이에요.
+grammar.2|The company [is poised to] become the market leader.|Das Unternehmen steht in den Startlöchern, Marktführer zu werden.|这家公司已蓄势待发，准备成为行业龙头。|その会社は、市場トップの座をうかがっています。|그 회사는 시장 선두로 올라설 태세예요.
+talk.2|What did you think of my report?|Was hältst du von meinem Bericht?|你觉得我的报告怎么样？|私の報告書、どう思った？|제 보고서 어땠어요?|[It's a good start], but the conclusion needs work.|Das ist ein guter Anfang, aber am Schluss musst du noch arbeiten.|开了个好头，不过结论部分还得再改改。|出だしはいいけど、結論はもう少し手を入れたほうがいいね。|시작은 좋은데 결론은 좀 더 다듬어야겠어요.
+talk.2|Be honest: is my presentation too long?|Sei ehrlich: Ist meine Präsentation zu lang?|说实话，我的演讲是不是太长了？|正直に言って、私のプレゼン長すぎる？|솔직히 말해 줘. 내 발표 너무 길어?|[You might want to] cut a few slides.|Vielleicht solltest du ein paar Folien streichen.|你也许可以删掉几页。|スライドを何枚か削ってもいいかもね。|슬라이드를 몇 장 빼는 게 좋을 것 같아.
+talk.2|Did the client like the design?|Hat dem Kunden das Design gefallen?|客户喜欢这个设计吗？|クライアントはデザインを気に入った？|고객이 디자인을 마음에 들어 했어요?|[They weren't entirely convinced] by the colours.|Von den Farben waren sie nicht ganz überzeugt.|他们对配色不是很满意。|色使いには、あまり納得していなかったみたい。|색상은 썩 마음에 들어 하지 않더라고요.
+talk.2|Any feedback on my interview?|Gibt es Feedback zu meinem Vorstellungsgespräch?|我的面试表现有什么反馈吗？|私の面接について、何かフィードバックはありますか？|제 면접에 대해 피드백이 있을까요?|[There's room for improvement] in your answers on teamwork.|Bei deinen Antworten zur Teamarbeit gibt es noch Luft nach oben.|你关于团队合作的回答还有提升空间。|チームワークについての答えには、まだ改善の余地がありますね。|팀워크에 관한 답변은 개선할 여지가 있어요.
+talk.2|Is my essay ready to hand in?|Kann ich meinen Aufsatz so abgeben?|我的论文可以交了吗？|このエッセイ、もう提出して大丈夫？|제 에세이 이제 제출해도 될까요?|[I wonder whether] the second part could be a little clearer.|Ich frage mich, ob der zweite Teil nicht etwas klarer sein könnte.|我在想，第二部分是不是可以再清楚一些。|後半をもう少しわかりやすくできないかな。|두 번째 부분을 조금 더 명확하게 할 수 있지 않을까 싶어요.
+talk.2|Any comments on my draft?|Hast du Anmerkungen zu meinem Entwurf?|对我的草稿有什么意见吗？|下書きに何かコメントある？|제 초안에 의견 있으세요?|[It might be worth] checking the figures again.|Es könnte sich lohnen, die Zahlen noch einmal zu prüfen.|也许值得再核对一下数字。|数字をもう一度確認してみる価値はあるかも。|수치를 한 번 더 확인해 보는 게 좋겠어요.
+talk.2|Was I too hard on the new intern?|War ich zu streng mit dem neuen Praktikanten?|我对新来的实习生是不是太严厉了？|新しいインターンに厳しすぎたかな？|내가 새 인턴한테 너무 심했나?|[Perhaps you could have been] a little gentler.|Vielleicht hättest du etwas sanfter sein können.|当时你或许可以稍微温和一点。|もう少し優しくてもよかったかもね。|조금 더 부드럽게 해도 됐을 것 같아.
+talk.2|What's wrong with my plan?|Was stimmt nicht mit meinem Plan?|我的计划有什么问题？|私の計画のどこがまずいの？|내 계획이 뭐가 문제야?|[Nothing's wrong with it as such]; it's just rather ambitious.|An sich ist nichts falsch daran; er ist nur ziemlich ehrgeizig.|计划本身没什么问题，只是有点太有野心了。|それ自体は問題ないよ。ただ、ちょっと野心的すぎるかな。|그 자체로는 문제없어. 그냥 좀 야심 찬 편이야.
+talk.2|I think we should outsource the whole department.|Ich finde, wir sollten die ganze Abteilung auslagern.|我认为应该把整个部门外包出去。|部署ごと外部に委託すべきだと思う。|부서 전체를 외주로 돌려야 한다고 봐요.|[I see it slightly differently].|Ich sehe das etwas anders.|我的看法稍有不同。|私は少し違う見方をしています。|저는 조금 다르게 봐요.
+talk.2|You're overreacting.|Du übertreibst.|你反应过度了。|大げさだよ。|너무 과민 반응이야.|[I'd appreciate it if you didn't] dismiss my concerns.|Ich fände es gut, wenn du meine Bedenken nicht einfach abtun würdest.|希望你不要轻易否定我的顾虑。|私の懸念を簡単に片付けないでもらえるとありがたいんだけど。|내 걱정을 그냥 무시하지 않았으면 좋겠어.
+talk.2|This approach is clearly the only option.|Dieser Ansatz ist eindeutig die einzige Möglichkeit.|这个办法显然是唯一的选择。|このやり方しかないのは明らかです。|이 방법이 유일한 선택지인 게 분명해요.|[I'm not entirely convinced].|Ich bin nicht ganz überzeugt.|我不完全认同。|私は完全には納得していません。|저는 완전히 납득되지는 않아요.
+talk.2|We'll never agree on this.|Darüber werden wir uns nie einig.|在这件事上我们永远不会达成一致。|この件では、絶対に意見が合わないね。|이 문제로는 절대 합의 못 할 거예요.|[Let's focus on what we do agree on].|Konzentrieren wir uns auf das, worin wir uns einig sind.|我们先关注双方意见一致的地方吧。|意見が一致している点に目を向けましょう。|우리가 동의하는 부분에 집중해 봐요.
+talk.2|Your team missed the deadline again.|Dein Team hat die Frist schon wieder verpasst.|你们团队又没按时完成。|あなたのチーム、また締め切りに遅れたね。|당신 팀이 또 마감을 놓쳤네요.|[That's not the whole story]; the brief changed twice.|Das ist nur die halbe Wahrheit; der Auftrag hat sich zweimal geändert.|事情没那么简单，任务要求改了两次。|それだけの話じゃないんです。依頼内容が2回変わったんですよ。|그게 전부가 아니에요. 요구 사항이 두 번이나 바뀌었거든요.
+talk.2|Can we at least agree that the budget is too tight?|Können wir uns wenigstens darauf einigen, dass das Budget zu knapp ist?|我们至少能同意预算太紧了吧？|少なくとも、予算が厳しすぎるという点では一致できるよね？|적어도 예산이 너무 빠듯하다는 데는 동의하죠?|[On that, we agree].|Da sind wir uns einig.|这一点我们意见一致。|その点は同感です。|그 점에서는 같은 생각이에요.
+talk.2|Why do you always side with management?|Warum stellst du dich immer auf die Seite der Geschäftsleitung?|你为什么总是站在管理层那边？|どうしていつも経営陣の肩を持つの？|왜 늘 경영진 편만 들어요?|[That's hardly fair]; I've backed you many times.|Das ist nicht gerade fair; ich habe dich oft unterstützt.|这么说可不太公平，我支持过你很多次。|それはあんまりだよ。何度もあなたの味方をしてきたのに。|그건 좀 불공평해요. 제가 당신 편을 든 게 몇 번인데요.
+talk.2|So you admit you were wrong?|Du gibst also zu, dass du falschlagst?|所以你承认你错了？|じゃあ、間違っていたと認めるんだね？|그러니까 틀렸다는 걸 인정하는 거죠?|[I admit I could have handled it better].|Ich gebe zu, dass ich es besser hätte machen können.|我承认我本可以处理得更好。|もっとうまく対処できたはずだということは認めます。|더 잘 처리할 수도 있었다는 건 인정해요.
+talk.2|We lost five nil.|Wir haben fünf zu null verloren.|我们零比五输了。|0対5で負けたよ。|우리가 5 대 0으로 졌어.|[Not our finest hour], then.|Nicht gerade unsere Sternstunde also.|那可不是我们最光彩的时刻。|晴れ舞台とは言えないね。|우리 최고의 순간은 아니었네.
+talk.2|The car broke down twice on the way.|Das Auto ist unterwegs zweimal liegen geblieben.|路上车坏了两次。|途中で車が2回も故障したんだ。|가는 길에 차가 두 번이나 고장 났어.|[Sounds like a relaxing trip].|Klingt nach einer erholsamen Reise.|听起来真是一趟轻松愉快的旅行啊。|ずいぶんのんびりした旅だったみたいだね。|아주 여유로운 여행이었겠네.
+talk.2|How was camping in the rain?|Wie war das Zelten im Regen?|雨中露营怎么样？|雨の中のキャンプはどうだった？|빗속 캠핑은 어땠어?|[It had its moments].|Es hatte so seine Momente.|也有不错的时候吧。|まあ、いいときもあったよ。|그래도 좋은 순간이 있긴 했어.
+talk.2|She's won three Olympic gold medals.|Sie hat drei olympische Goldmedaillen gewonnen.|她赢过三枚奥运金牌。|彼女、オリンピックで金メダルを3つ取ったんだって。|그녀는 올림픽 금메달을 세 개나 땄어요.|[She's not bad at it], then.|Dann ist sie ja nicht schlecht darin.|那她还算可以嘛。|じゃあ、まあまあ上手なんだね。|그럼 꽤 하는 편이네요.
+talk.2|The printer's jammed again.|Der Drucker hat schon wieder Papierstau.|打印机又卡纸了。|プリンターがまた紙詰まりだよ。|프린터에 또 종이가 걸렸어.|[What a surprise].|Wer hätte das gedacht.|真是太意外了。|それは意外だね。|이거 참 놀랍네.
+talk.2|The venue has double-booked us.|Der Veranstaltungsort hat uns doppelt gebucht.|场地方把我们重复预订了。|会場がダブルブッキングしちゃったんだ。|행사장이 우리를 이중으로 예약했대.|[That's a bit of a setback].|Das ist ein kleiner Rückschlag.|这可有点麻烦了。|それはちょっとした痛手だね。|그거 좀 곤란하게 됐네.
+talk.2|Do you like working weekends?|Arbeitest du gern am Wochenende?|你喜欢周末加班吗？|週末に働くのは好き？|주말에 일하는 거 좋아해?|[It's not exactly my idea of fun].|Das ist nicht gerade meine Vorstellung von Spaß.|这可不是我心目中的乐子。|楽しいとは言いがたいね。|내가 생각하는 재미와는 거리가 멀지.
+talk.2|My brother's new car cost a fortune.|Das neue Auto meines Bruders hat ein Vermögen gekostet.|我哥哥的新车花了一大笔钱。|兄の新しい車、すごく高かったんだ。|우리 형 새 차는 엄청 비쌌어.|[Money is clearly no object], then.|Geld spielt da wohl keine Rolle.|看来他是不差钱啊。|お金に糸目はつけないってわけだね。|돈은 문제가 안 되나 보네.
+talk.2|How can I help you?|Wie kann ich Ihnen helfen?|有什么可以帮您的？|どのようなご用件でしょうか？|무엇을 도와드릴까요?|[I was wondering if you could] extend the deadline.|Ich wollte fragen, ob Sie die Frist verlängern könnten.|我想问一下，您能否延长截止日期。|締め切りを延ばしていただけないかと思いまして。|혹시 마감을 연장해 주실 수 있을까 해서요.
+talk.2|Is there anything else you need?|Brauchen Sie sonst noch etwas?|您还需要什么吗？|ほかに何か必要なものはありますか？|그 밖에 필요하신 게 있나요?|[I'd be grateful if you could] send me the minutes.|Ich wäre Ihnen dankbar, wenn Sie mir das Protokoll schicken könnten.|如果您能把会议记录发给我，我将不胜感激。|議事録を送っていただけるとありがたいです。|회의록을 보내 주시면 감사하겠습니다.
+talk.2|Would you be willing to give a talk next month?|Wären Sie bereit, nächsten Monat einen Vortrag zu halten?|您愿意下个月来做个讲座吗？|来月、講演をお願いできますか？|다음 달에 강연을 해 주실 수 있을까요?|[I'd be delighted to].|Sehr gern.|我非常乐意。|喜んでお引き受けします。|기꺼이 하겠습니다.
+talk.2|I'm afraid the director is unavailable today.|Die Direktorin ist heute leider nicht erreichbar.|很抱歉，主任今天没空。|あいにく所長は本日不在です。|죄송하지만 오늘은 원장님이 시간이 안 되십니다.|[Would it be possible to] arrange a call next week?|Wäre es möglich, nächste Woche ein Telefonat zu vereinbaren?|能不能安排下周通个电话？|来週お電話の時間をいただくことは可能でしょうか？|다음 주에 통화 일정을 잡을 수 있을까요?
+talk.2|Please let us know if you have any requests.|Sagen Sie uns bitte Bescheid, wenn Sie Wünsche haben.|如果您有任何要求，请告诉我们。|ご要望があればお知らせください。|요청 사항이 있으면 알려 주세요.|[Would you mind if I] recorded the session?|Hätten Sie etwas dagegen, wenn ich die Sitzung aufnehme?|您介意我把这次课录下来吗？|セッションを録音してもかまいませんか？|이 세션을 녹음해도 괜찮을까요?
+talk.2|We'll be in touch about the next steps.|Wir melden uns wegen der nächsten Schritte.|关于下一步，我们会再和您联系。|次のステップについては、追ってご連絡します。|다음 단계에 대해 연락드리겠습니다.|[I look forward to hearing from you].|Ich freue mich darauf, von Ihnen zu hören.|期待您的回复。|ご連絡をお待ちしております。|연락 기다리겠습니다.
