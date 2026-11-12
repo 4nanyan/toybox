@@ -27,6 +27,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '<b>打车</b>는 "택시를 타다"의 일상어예요(出租车는 택시 자체). 대도시에서는 휴대폰 앱으로 부르는 게 보통이에요. 버스 노선은 <b>路</b>로 말해요: <b>这路公交车</b>, <b>你坐几路车？</b>(몇 번 버스 타요?). 정류장은 <b>站</b>: 坐五站(다섯 정거장 가요).',
         '걸리는 시간은 <b>要多长时间？</b>. 대답은 수단을 먼저 말해요: <b>走路要二十分钟</b>(걸어서 20분), 坐地铁要半个小时. 거리는 <b>离这儿远吗？</b>. 길 안내는 <b>往前走</b>(앞으로 쭉)와 표지물만으로 끝나는 일도 많아요.',
         '대답 속 문법을 보세요: <b>买好了</b>(사 놨어요), <b>车要开了</b>(곧 출발해요), <b>就到了</b>(그러면 도착해요). 재촉받으면 <b>等等我！</b>(기다려!), <b>我马上来！</b>(금방 갈게!)가 자연스러운 대답이에요.'
+      ] },
+      de: { h: 'Unterwegs', p: [
+        '<b>打车</b> ist das Alltagswort für „Taxi nehmen“ (出租车 ist das Taxi selbst); in großen Städten bestellen die meisten eins per App. Buslinien werden mit <b>路</b> nummeriert: <b>这路公交车</b>, <b>你坐几路车？</b> (welche Linie nimmst du?). Haltestellen zählt man mit <b>站</b>: 坐五站.',
+        'Nach der Fahrzeit fragst du mit <b>要多长时间？</b>, und die Antwort nennt zuerst das Verkehrsmittel: <b>走路要二十分钟</b>, 坐地铁要半个小时. Nach der Entfernung fragst du mit <b>离这儿远吗？</b>; eine Wegbeschreibung ist oft nur <b>往前走</b> (immer geradeaus) plus ein Orientierungspunkt.',
+        'Achte in den Antworten auf die Grammatik: <b>买好了</b> (gekauft und erledigt), <b>车要开了</b> (fährt gleich ab), <b>就到了</b> (dann bist du da). Wenn dich jemand drängt, sind <b>等等我！</b> und <b>我马上来！</b> (ich komme sofort!) die natürlichen Antworten.'
       ] }
     },
     {
@@ -50,6 +55,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '<b>你哪儿不舒服？</b>(어디가 불편하세요?)는 의사(나 걱정하는 친구)의 정해진 첫마디예요. 대답은 몸 부위 + 증상: <b>我头疼</b>(머리가 아파요), 我肚子疼(배가 아파요), 我发烧了(열이 나요). 不舒服는 "몸이 안 좋다"를 공손하고 넓게 말하는 표현이에요.',
         '약 먹는 법은 순서가 정해져 있어요. 하루 몇 번, 그다음 언제: <b>一天三次，饭后吃</b>(하루 세 번, 식후에). <b>最好</b> + 동사는 "~하는 게 좋겠다"는 부드러운 조언: <b>最好在家休息两天</b>. <b>多喝热水</b>(따뜻한 물 많이 마셔)도 자주 들어요. 중국에서는 거의 모든 병에 하는 단골 조언이에요.',
         '중국에서는 가벼운 병도 동네 의원보다 병원 외래로 바로 가는 일이 많아요. 약국(<b>药店</b>)은 어디에나 있고, <b>这附近有药店吗？</b>는 여행할 때 아주 쓸모 있는 질문이에요. <b>看手机看得太晚</b>은 목적어가 있어서 得 앞에서 동사를 반복한 거예요.'
+      ] },
+      de: { h: 'Beim Arzt', p: [
+        'Mit <b>你哪儿不舒服？</b> beginnt der Arzt (oder ein besorgter Freund): „Wo fehlt es dir?“ Antworte mit Körperteil + Beschwerde: <b>我头疼</b>, 我肚子疼 (ich habe Bauchschmerzen), 我发烧了 (ich habe Fieber). 不舒服 ist die höfliche, allgemeine Art zu sagen, dass es dir nicht gut geht.',
+        'Einnahmehinweise haben eine feste Reihenfolge: wie oft am Tag, dann wann: <b>一天三次，饭后吃</b> (dreimal am Tag, nach dem Essen). <b>最好</b> + Verb ist ein sanfter Rat, „am besten“: <b>最好在家休息两天</b>. Rechne auch mit <b>多喝热水</b> (trink viel heißes Wasser): der klassische chinesische Rat bei fast jeder Krankheit.',
+        'In China gehen Leute auch mit leichten Beschwerden oft direkt in die Ambulanz eines Krankenhauses statt zu einem Hausarzt; Apotheken (<b>药店</b>) gibt es überall, und <b>这附近有药店吗？</b> ist eine der nützlichsten Fragen auf Reisen. Beachte <b>看手机看得太晚</b>: Das Verb wird vor 得 wiederholt, weil es ein Objekt hat.'
       ] }
     },
     {
@@ -73,6 +83,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '<b>你有什么爱好？</b>(취미가 뭐예요?)는 서로 알아 갈 때 단골 질문이에요. 대답은 <b>我喜欢</b> + 활동. <b>会</b>는 배워서 익힌 기술을 물어요: <b>你会唱中文歌吗？</b>. 잘하는 정도는 得로: <b>唱得不好</b>.',
         '겸손도 중요해요. 칭찬을 들으면(<b>你跳舞跳得真好！</b>) 哪里哪里, 还可以, 一般般(아니에요, 그냥 그래요)처럼 낮추는 일이 많아요. 요즘은 특히 젊은 사람들 사이에서 <b>谢谢</b>만 해도 자연스럽고, 뒤에 이유를 붙이기도 해요: <b>我从小就开始学了</b>.',
         '습관 말하기: <b>经常</b>(자주), <b>不经常</b>(자주는 아니다), <b>一般</b>(보통), <b>有时候 … 有时候 …</b>(~할 때도 있고 ~할 때도 있다). <b>更喜欢</b>는 "~를 더 좋아하다". 색은 色로 끝나요: 绿色, 红色. 你喜欢什么颜色？에는 <b>我最喜欢绿色</b>.'
+      ] },
+      de: { h: 'Hobbys', p: [
+        '<b>你有什么爱好？</b> ist eine typische Frage zum Kennenlernen. Antworte mit <b>我喜欢</b> + Tätigkeit. <b>会</b> fragt nach einer gelernten Fähigkeit: <b>你会唱中文歌吗？</b>; für den Grad nimmst du 得: <b>唱得不好</b>.',
+        'Bescheidenheit zählt. Bei einem Lob (<b>你跳舞跳得真好！</b>) spielen viele es herunter: 哪里哪里, 还可以, 一般般 (ach was, geht so). Ein einfaches <b>谢谢</b> ist heute auch in Ordnung, besonders unter jungen Leuten, oft mit einem Grund dazu: <b>我从小就开始学了</b>.',
+        'Über Gewohnheiten sprechen: <b>经常</b> (oft), <b>不经常</b> (nicht oft), <b>一般</b> (normalerweise) und das Paar <b>有时候 … 有时候 …</b> (manchmal …, manchmal …). <b>更喜欢</b> heißt „lieber mögen“. Farben enden auf 色: 绿色, 红色; <b>我最喜欢绿色</b> beantwortet 你喜欢什么颜色？'
       ] }
     },
     {
@@ -96,6 +111,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '호텔 직원은 <b>您</b>과 <b>请问</b>을 써요. 손님은 你로 말해도 되지만 您을 쓰면 좋은 인상을 줘요. <b>我想要一个房间</b> / <b>我想订一个房间</b>(방을 예약하고 싶어요)으로 시작하고, 숙박 일수는 "일"로 세요: <b>住几天？</b> → <b>住三天</b>. 체크인 때 여권이나 신분증을 보여 달라고 해요.',
         '와이파이는 <b>可以上网吗？</b>라고 묻고, 대답에는 보통 <b>密码</b>(비밀번호)가 나와요. 층 세는 법은 한국과 같아서 <b>二楼</b>는 2층이에요. 아침 식사(<b>早饭</b>·早餐)는 7시쯤부터 일찍 시작해요.',
         '문제가 있으면 짧게 말해요(<b>我的房间太冷了</b>). 대답은 <b>我马上让人去看看</b>(바로 사람을 보낼게요). <b>把包放在这儿</b>는 把(HSK 3)를 쓴 형태예요. 지금은 <b>我可以把包放在这儿吗？</b>(짐을 여기 둬도 돼요?)를 통째로 외워 두세요.'
+      ] },
+      de: { h: 'Im Hotel', p: [
+        'Hotelpersonal verwendet <b>您</b> und <b>请问</b>; du kannst mit 你 antworten, aber 您 macht einen guten Eindruck. Mit <b>我想要一个房间</b> oder <b>我想订一个房间</b> (ich möchte ein Zimmer buchen) beginnt das Gespräch; Nächte werden als Tage gezählt: <b>住几天？</b> → <b>住三天</b>. Beim Einchecken musst du deinen Reisepass oder Ausweis zeigen.',
+        'Die WLAN-Frage ist <b>可以上网吗？</b>, und die Antwort hat meist mit dem <b>密码</b> (Passwort) zu tun. Stockwerke: <b>二楼</b> ist ein Stockwerk über dem Erdgeschoss (一楼), also der deutsche erste Stock. Frühstück heißt oft <b>早饭</b> oder 早餐 und beginnt früh, gegen sieben.',
+        'Bei einem Problem sag es einfach (<b>我的房间太冷了</b>), und das Personal antwortet <b>我马上让人去看看</b> (ich schicke sofort jemanden vorbei). <b>把包放在这儿</b> verwendet 把 (HSK 3), um zu sagen, was du mit der Tasche machst; merk dir <b>我可以把包放在这儿吗？</b> vorerst als feste Wendung, um Gepäck abzugeben.'
       ] }
     },
     {
@@ -119,6 +139,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '<b>祝你生日快乐！</b>가 생일 축하 인사예요. 祝는 축하·기원의 동사예요(祝你一路平安: 조심히 다녀와요). 노래는 "생일 축하합니다"와 같은 멜로디에 祝你生日快乐를 반복해요. 시작할 때는 <b>一、二、三！</b>',
         '선물을 줄 때는 <b>这是送给你的</b>. 예전에는 준 사람 앞에서 선물을 열지 않는 게 예의였지만, 요즘은 <b>打开看看吧</b>(열어 봐)라고 하는 일이 많고, <b>我非常喜欢</b>라고 기뻐하는 게 좋은 반응이에요. 탁상시계는 어르신 선물로는 조심해야 해요. 送钟(시계를 선물하다)이 죽음을 떠올리는 말과 발음이 같기 때문이에요. 친구끼리 손목시계는 괜찮아요.',
         '어르신께는 多大 대신 <b>多大年纪了？</b>. 60세, 80세 같은 꺾어지는 생일은 집안의 큰 행사이고, 장수를 비는 긴 국수(장수면)가 대표 음식이에요. <b>想跟家人一起吃顿饭</b>의 顿은 식사를 세는 양사, <b>我做了一个下午</b>는 걸린 시간을 동사 뒤에 둔 형태예요.'
+      ] },
+      de: { h: 'Geburtstage', p: [
+        '<b>祝你生日快乐！</b> ist der Geburtstagswunsch; 祝 ist das Verb für gute Wünsche (祝你一路平安, gute Reise). Das Lied wird auf dieselbe Melodie wie „Happy Birthday“ gesungen, mit den Worten 祝你生日快乐 immer wieder. Angezählt wird mit <b>一、二、三！</b>',
+        'Geschenke: Wer schenkt, sagt <b>这是送给你的</b>. Früher öffnete man Geschenke nicht vor dem Schenkenden; heute sagt der Schenkende oft <b>打开看看吧</b> (mach es ruhig auf), und ein begeistertes <b>我非常喜欢</b> ist die richtige Reaktion. Eine Uhr als Geschenk ist für ältere Menschen heikel, denn 送钟 (eine Uhr schenken) klingt wie eine Wendung über den Tod; eine Armbanduhr unter Freunden ist in Ordnung.',
+        'Ältere Verwandte fragst du mit <b>多大年纪了？</b> statt 多大. Runde Geburtstage wie sechzig oder achtzig sind große Familienfeste, und eine Schüssel lange Nudeln für ein langes Leben ist ein klassisches Geburtstagsgericht. <b>想跟家人一起吃顿饭</b> verwendet 顿, das Zählwort für Mahlzeiten; <b>我做了一个下午</b> stellt die aufgewendete Zeit hinter das Verb.'
       ] }
     }
   ],
@@ -145,6 +170,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '가족끼리는 짧고 직접적으로 말해요. 부탁할 때도 请을 붙이지 않고, <b>一下</b>나 동사를 겹쳐서 부드럽게 해요: <b>帮我开一下门</b>, <b>你自己找找</b>. 집에서 请이나 谢谢를 너무 자주 하면 오히려 거리감 있게 들리기도 해요.',
         '누가 부를 때 <b>我来了！</b>는 "지금 가!". <b>你怎么还没起床？</b>은 怎么(어째서)와 还没(아직 안)를 합친 말이에요. 대답 <b>让我再睡一会儿</b>에는 让(~하게 해 줘), 再(더), 一会儿(잠깐)이 들어 있어요.',
         '안 되는 물건에는 동사 + 不 + 결과: <b>打不开</b>(안 켜져요, 안 열려요). 이어서 <b>可能坏了</b>(고장 났나 봐), <b>找人来看看</b>(사람 불러서 보게 하자)가 흔한 흐름이에요. 밥 먹기 전 <b>快洗手吧</b>는 중국 아이라면 누구나 듣는 말이에요.'
+      ] },
+      de: { h: 'Zu Hause', p: [
+        'In der Familie spricht man kurz und direkt: Bitten kommen ohne 请, stattdessen weicher gemacht mit <b>一下</b> oder einem verdoppelten Verb: <b>帮我开一下门</b>, <b>你自己找找</b>. Zu Hause zu oft 请 oder 谢谢 zu sagen kann sogar distanziert klingen.',
+        '<b>我来了！</b> heißt „ich komme!“, wenn dich jemand ruft. <b>你怎么还没起床？</b> verbindet 怎么 (wieso) und 还没 (noch nicht); die Antwort <b>让我再睡一会儿</b> verwendet 让 (lass mich), 再 (noch) und 一会儿 (eine Weile).',
+        'Für Dinge, die nicht funktionieren, nimmst du Verb + 不 + Ergebnis: <b>打不开</b> (geht nicht an, geht nicht auf). <b>可能坏了</b> (vielleicht ist es kaputt) und <b>找人来看看</b> (jemanden zum Nachsehen holen) sind die üblichen nächsten Schritte. <b>快洗手吧</b> vor dem Essen hört jedes Kind in China.'
       ] }
     },
     {
@@ -168,6 +198,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '소개에는 틀이 있어요: <b>我来介绍一下，这是 …</b>. 동료는 "성 + 직함"으로 불러요: <b>王经理</b>(왕 부장님), 李老师. 성을 먼저 말하는 일이 많아요: <b>她姓李，叫李明</b>. 성을 공손하게 물을 때는 <b>您贵姓？</b>, 대답은 <b>我姓 …</b>이고 我贵姓이라고 하지 않아요.',
         '소개받았을 때의 정해진 대답은 <b>认识您很高兴</b>(또는 很高兴认识您). 부탁할 때는 <b>能帮我一下吗？</b>와 <b>没问题</b>가 일상적인 짝이에요. <b>你等我五分钟</b>은 "5분만 기다려 줘".',
         '회사에서는 下班(퇴근), 上班(출근), 그리고 야근도: <b>可能要很晚</b>(늦을 것 같아요). <b>准备好了吗？</b> → <b>还没有</b>는 솔직한 "아직요". 컴퓨터 고장을 말하는 <b>打开以后什么都没有</b>는 什么都 + 부정으로 "아무것도 없다"예요.'
+      ] },
+      de: { h: 'Im Büro', p: [
+        'Vorstellungen folgen einem Muster: <b>我来介绍一下，这是 …</b>, und Kollegen nennt man mit Familienname + Titel: <b>王经理</b>, 李老师. Der Familienname kommt oft zuerst: <b>她姓李，叫李明</b>. Höflich nach dem Familiennamen fragst du mit <b>您贵姓？</b>; die Antwort ist <b>我姓 …</b>, nie 我贵姓.',
+        'Die übliche Antwort beim Kennenlernen ist <b>认识您很高兴</b> (oder 很高兴认识您). Für Gefallen sind <b>能帮我一下吗？</b> und <b>没问题</b> das Alltagspaar; <b>你等我五分钟</b> heißt „gib mir fünf Minuten“.',
+        'Im Büro gibt es 下班 (Feierabend), 上班 (Arbeitsbeginn) und oft Überstunden: <b>可能要很晚</b>. <b>准备好了吗？</b> → <b>还没有</b> ist das ehrliche „noch nicht“. Bei Computerproblemen zeigt <b>打开以后什么都没有</b> das Muster 什么都 + Verneinung, „gar nichts“.'
       ] }
     },
     {
@@ -191,6 +226,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '여행 이야기는 <b>你去过 … 吗？</b>로 시작해요. 대답은 过와 횟수로: <b>去过一次</b>(한 번 가 봤어요), 去过好几次(여러 번), 또는 <b>没去过</b>. <b>准备</b> + 동사는 "~할 계획이다": <b>你们准备去几天？</b>',
         '중국 사람들이 가장 많이 여행하는 때는 연휴, 특히 10월 1일부터의 일주일과 춘절이에요. 기차도 관광지도 아주 붐벼요. 관광지 대부분은 <b>门票</b>(입장권)가 있고, 학생과 노인은 할인돼요: <b>学生只要一半的钱</b>.',
         '모르는 사람에게 사진을 부탁하는 건 흔하고 자연스러워요: <b>你给我们照张相，好吗？</b> 찍는 사람은 <b>大家笑一笑！</b>(다들 웃어요!)나 장난스럽게 <b>茄子</b>(qiézi, 가지)라고 해요. 중국판 "김치~"예요. <b>第一次出国</b>는 처음 해외에 나가는 것, <b>有点儿紧张</b>은 "좀 긴장돼요".'
+      ] },
+      de: { h: 'Reisepläne', p: [
+        'Mit <b>你去过 … 吗？</b> fängt ein Gespräch übers Reisen an; antworte mit 过 und einer Zahl: <b>去过一次</b>, 去过好几次 (schon mehrmals) oder <b>没去过</b>. <b>准备</b> + Verb heißt „vorhaben“: <b>你们准备去几天？</b>',
+        'In China reist man am meisten an den Nationalfeiertagen, besonders in der Woche ab dem 1. Oktober und zum Frühlingsfest; dann sind Züge und Sehenswürdigkeiten überfüllt. Viele Sehenswürdigkeiten verkaufen <b>门票</b>, mit Ermäßigung für Studenten und ältere Menschen: <b>学生只要一半的钱</b>.',
+        'Fremde um ein Foto zu bitten ist üblich und freundlich: <b>你给我们照张相，好吗？</b> Wer fotografiert, sagt <b>大家笑一笑！</b> (alle mal lächeln!) oder scherzhaft <b>茄子</b> (qiézi, „Aubergine“), das chinesische „Cheese“. <b>第一次出国</b> heißt zum ersten Mal ins Ausland fahren; <b>有点儿紧张</b> gibt zu, ein bisschen nervös zu sein.'
       ] }
     },
     {
@@ -214,6 +254,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '구기 종목은 동사가 달라요. 축구는 <b>踢</b>(차다), 손이나 라켓으로 하는 건 <b>打</b>(치다): 打篮球, 打乒乓球(탁구), 打羽毛球(배드민턴). <b>打球</b>만 쓰면 "공놀이하다"로, 보통 농구예요.',
         '중국 공원은 아침부터 운동하는 사람으로 가득해요. 조깅, 태극권, 그리고 저녁에는 어르신들의 유명한 광장춤. <b>每天早上跑半个小时</b>는 "언제·동사·얼마나" 순서예요.',
         '운동 이야기는 HSK 2 문법투성이예요: <b>游泳游得快吗？</b>(得 앞에서 동사 반복), <b>我刚开始学</b>(막 배우기 시작했어요), <b>运动完了</b>(운동 끝났다). <b>好累啊！</b>의 好는 "너무, 정말": 好累, 好热, 好高兴. 약속할 때 <b>几点在哪儿见？</b>은 시간과 장소를 한꺼번에 묻는 말이에요.'
+      ] },
+      de: { h: 'Sport', p: [
+        'Ballspiele haben verschiedene Verben: <b>踢</b> (treten) für Fußball, <b>打</b> (schlagen) für Spiele mit den Händen oder einem Schläger: 打篮球, 打乒乓球 (Tischtennis), 打羽毛球 (Badminton). <b>打球</b> allein heißt „Ball spielen“, meist Basketball.',
+        'In China sind die Parks morgens voller Sport: Laufen, Tai-Chi und abends der berühmte Platztanz älterer Leute. <b>每天早上跑半个小时</b> zeigt die Reihenfolge: wann, dann das Verb, dann wie lange.',
+        'Gespräche über Sport sind voller HSK-2-Grammatik: <b>游泳游得快吗？</b> (Verb vor 得 wiederholt), <b>我刚开始学</b> (gerade erst angefangen), <b>运动完了</b> (fertig mit Sport). <b>好累啊！</b> verwendet 好 als „so“: 好累, 好热, 好高兴. Für eine Verabredung fragt <b>几点在哪儿见？</b> Zeit und Ort auf einmal.'
       ] }
     },
     {
@@ -237,6 +282,11 @@ window.ZH_TALK_LESSONS.hsk2 = [
         '직원은 <b>您要喝点儿什么？</b>라고 물어요. 주문은 수량 + 음료로 <b>一杯咖啡</b>, 원하는 건 <b>不要</b>로: <b>不要太热的</b>(너무 뜨겁지 않은 걸로), 不要糖(설탕 빼고), 少冰(얼음 적게). 다음 질문은 거의 항상 <b>在这儿喝还是带走？</b>(드시고 가세요, 가져가세요?).',
         '밀크티(<b>奶茶</b>) 가게는 중국 어디에나 있고 젊은 사람들에게 아주 인기예요. 타피오카 펄이 든 게 많고, 당도와 얼음 양도 고를 수 있어요. 도시에서는 커피도 많이 마셔요. <b>晚上喝咖啡我睡不着</b>는 睡不着(잠이 안 오다)라는 불가능 형태예요.',
         '<b>这儿有人吗？</b>는 자리가 비었는지 묻는 공손한 말이고, <b>没有，你坐吧</b>는 "비었어요, 앉으세요". <b>就是有点儿贵</b>는 칭찬 뒤에 작은 불만을 붙이는 "다만 좀 비싸요". 화장실은 <b>洗手间</b>이 공손한 말이에요(卫生间도 많이 써요): <b>洗手间在哪儿？</b>'
+      ] },
+      de: { h: 'Im Café', p: [
+        'Das Personal beginnt mit <b>您要喝点儿什么？</b>; du bestellst mit Menge und Getränk, <b>一杯咖啡</b>, und fügst Wünsche mit <b>不要</b> hinzu: <b>不要太热的</b>, 不要糖 (ohne Zucker), 少冰 (wenig Eis). Die nächste Frage ist fast immer <b>在这儿喝还是带走？</b> (zum Hiertrinken oder zum Mitnehmen?).',
+        'Milchtee-Läden (<b>奶茶</b>) gibt es in China überall, und sie sind bei jungen Leuten sehr beliebt, oft mit Tapiokaperlen und wählbarer Süße und Eismenge. Kaffee ist in den Städten auch verbreitet; <b>晚上喝咖啡我睡不着</b> verwendet die „nicht können“-Form 睡不着 (kann nicht einschlafen).',
+        '<b>这儿有人吗？</b> ist die höfliche Frage, ob ein Platz frei ist; <b>没有，你坐吧</b> heißt, dass er frei ist. <b>就是有点儿贵</b> hängt nach einem Lob eine kleine Klage an: „nur eben etwas teuer“. Für die Toilette ist <b>洗手间</b> das höfliche Wort (卫生间 ist auch üblich): <b>洗手间在哪儿？</b>'
       ] }
     }
   ]

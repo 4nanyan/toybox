@@ -97,7 +97,7 @@
   </header>
   <main class="page" id="page"></main>
 
-  <script src="../shared/toybox.js?v=2026-11-12.52"></script>
+  <script src="../shared/toybox.js?v=2026-11-12.53"></script>
   <script src="i18n.js?v=2026-11-11.21"></script>
   <script src="../shared/cafe.js?v=2026-11-11.4"></script>
   <script>
@@ -141,7 +141,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.52';
+      s.src = '../shared/hant.js?v=2026-11-12.53';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -199,7 +199,7 @@
       let words = [];
       if (href.startsWith('chinese/study/')) {
         const lvl = set.replace(/^zh-/, '').replace(/-words-\d+$/, '');
-        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.52`, 'ZH_LEVEL');
+        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.53`, 'ZH_LEVEL');
         // Word rows [hanzi, pinyin, en, fr, ja, ko, traditional, de]: German sits at the end; where it is missing or
         // empty (a level without German) the meaning is English
         const col = { en: 2, fr: 3, ja: 4, ko: 5, de: 7 };
