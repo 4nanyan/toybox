@@ -1,8 +1,8 @@
 // Level test (placement/): interface text in every UI language. A course does not offer the language it teaches.
 window.PLACE_I18N = {
   names: { de: 'Deutsch', en: 'English', 'zh-Hans': '中文（简体）', 'zh-Hant': '中文（繁體）', ja: '日本語', ko: '한국어' },
-  // Prepared, not offered yet: neither in the picker nor detected (ROADMAP.md, Language plan)
-  hidden: ['de'],
+  // A language listed here is neither in the picker nor detected (none at present)
+  hidden: [],
   ui: {
     en: {
       title: 'Level test',

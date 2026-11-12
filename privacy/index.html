@@ -35,9 +35,8 @@
     <div class="top">
       <a class="back" href="../">‹ Toybox</a>
       <label>
-        <!-- data-hidden: prepared, not offered yet (the script removes it; ROADMAP.md, Language plan) -->
         <select id="lang" aria-label="Language">
-          <option value="de" lang="de" data-hidden>Deutsch</option>
+          <option value="de" lang="de">Deutsch</option>
           <option value="en" lang="en">English</option>
           <option value="zh-Hans" lang="zh-Hans">中文（简体）</option>
           <option value="zh-Hant" lang="zh-Hant">中文（繁體）</option>
@@ -200,7 +199,7 @@
   <script>
     (() => {
       const KEY = 'toybox-lang', sel = document.getElementById('lang');
-      // A language marked data-hidden (German, until its content is ready) is not offered
+      // A language marked data-hidden (none at present) is not offered
       sel.querySelectorAll('option[data-hidden]').forEach(o => o.remove());
       const ids = [...sel.options].map(o => o.value);
       let lang = 'en';
@@ -217,7 +216,7 @@
           const de = document.documentElement, done = () => { de.style.visibility = ''; };
           de.style.visibility = 'hidden';
           const s = document.createElement('script');
-          s.id = 'hant-js'; s.src = '../shared/hant.js?v=2026-11-12.58'; s.onload = s.onerror = done;
+          s.id = 'hant-js'; s.src = '../shared/hant.js?v=2026-11-12.59'; s.onload = s.onerror = done;
           setTimeout(done, 4000);
           document.head.appendChild(s);
         }
