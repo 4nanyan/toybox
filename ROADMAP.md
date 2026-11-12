@@ -877,6 +877,17 @@ continue the next unfinished step." Update the tables above when a step goes liv
   - After Chinese HSK 4-6: resume Spanish (B2-C2; B1 is live)
     and Korean (TOPIK 3 word lessons, proofread, go live, TOPIK 4-6).
 
+### Drafts saved 2026-11-12 (UTC)
+
+Work stopped mid-way (usage limit) and saved, not linked and not proofread, on branch `claude/pensive-mendel-rslwwy`
+(one commit on top of main): Spanish C1 (`sentences/src/es-c1.txt`, reading; lessons and notes missing), English B1
+(`en-b1.txt`, notes, reading; lessons missing), Japanese N4 (all sources; lessons may be incomplete), TOPIK 5
+(`ko-topik5.txt`, reading; notes and lessons missing), HSK 3 example sentences (`chinese/data/src/hsk3-examples.1.txt`,
+first chunk of about 244 words) and a fix to `chinese/tools/build_level.py` (no empty `soon: []`). Get them with
+`git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
+each level as in the handoff below (complete, proofread, go live with golive.py, rebuild shared/hant.js, bump `?v=`).
+Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-2).
+
 ### Language plan (2026-11-11, UTC): what earns the most
 
 Chosen by where learners spend on apps (Sensor Tower 2025: United States, China, Japan, Korea, then the United
