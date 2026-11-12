@@ -270,3 +270,33 @@ body.fit .progress > span:last-child { font-variant-numeric: tabular-nums; font-
 .dk-hint { font-size: 15px; color: var(--text-2); line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) { .deck-inner, .deck-card { transition: none; } .deck-card.enter, .deck-card.enter-back { animation: none; } }
 @media (hover: hover) { .deck-card:hover .deck-face { box-shadow: var(--shadow-2, var(--shadow-1)), 0 0 0 1px var(--line); } }
+/* ---------- Report a mistake (shared/study.js): a quiet link, and a short sheet that rises from the bottom ---------- */
+.report-row { display: flex; justify-content: flex-end; justify-self: stretch; margin: -4px 0 -2px; }
+.deck-face .report-row { justify-content: center; margin: 4px 0 -12px; }
+.report-link { min-height: 32px; padding: 4px 6px; font-size: 12px; font-weight: 600; color: var(--text-3, var(--text-2)); text-decoration: underline; text-decoration-color: var(--line-strong, currentColor); text-underline-offset: 3px; background: none; }
+.report-link:hover { color: var(--text-2); text-decoration-color: currentColor; }
+.report-dialog { width: min(560px, 100%); max-width: 100%; max-height: min(92dvh, 720px); margin: auto auto 0; padding: 0; border: 0; border-radius: 22px 22px 0 0;
+  background: var(--surface, #fff); color: var(--text, #1d1b18); box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.18); overflow-y: auto; overscroll-behavior: contain; }
+.report-dialog[open] { animation: sheet-in 0.26s var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1)) both; }
+@keyframes sheet-in { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+.report-dialog::backdrop { background: rgba(20, 16, 10, 0.38); }
+.report-form { display: grid; gap: 10px; padding: 18px 18px max(18px, env(safe-area-inset-bottom)); text-align: left; }
+.report-form h2 { margin: 0; font-size: 18px; }
+.report-kinds { display: grid; gap: 2px; margin: 0; padding: 0; border: 0; }
+.report-kinds legend { padding: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--text-2); }
+.report-kinds label { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 4px 10px; border-radius: 12px; font-size: 15px; cursor: pointer; }
+.report-kinds label:has(input:checked) { background: var(--c-soft, var(--surface-2)); font-weight: 600; }
+.report-kinds input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--c-ink, var(--c)); }
+.report-label { font-size: 14px; font-weight: 700; color: var(--text-2); }
+.report-form textarea { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--line-strong, #cfc8bb); border-radius: 12px; font: inherit; font-size: 16px; color: inherit; background: var(--surface, #fff); resize: vertical; }
+.report-form .report-text { min-height: 9em; font-size: 13px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.report-note { margin: 0; font-size: 13px; line-height: 1.5; color: var(--text-2); }
+.report-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; }
+.report-copy, .report-mail { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 6px 12px; border-radius: 14px; font-size: 15px; font-weight: 700; text-align: center; text-decoration: none; }
+.report-copy { color: #fff; background: var(--c-ink, var(--c, #333)); }
+.report-mail { color: var(--c-ink, var(--c, #333)); background: var(--surface); box-shadow: inset 0 0 0 2px var(--c-soft, var(--line)); }
+.report-status { margin: 0; min-height: 1.4em; font-size: 14px; font-weight: 600; color: var(--good); text-align: center; }
+.report-status:empty { min-height: 0; }
+.report-status.fail { color: var(--bad); }
+.report-close { justify-self: center; min-height: 40px; padding: 4px 16px; font-size: 14px; font-weight: 600; color: var(--text-2); }
+@media (prefers-reduced-motion: reduce) { .report-dialog[open] { animation: none; } }
