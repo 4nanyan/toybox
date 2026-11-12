@@ -27,6 +27,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '전략 회의에서는 선택지를 소리 내어 따져 봐요. <b>我们要不要跟进？</b>(우리도 따라가야 할까요?) 같은 질문에는 근거 있는 답이 필요하고, 좋은 답은 위험을 짚고 대안을 내놓아요: <b>盲目跟进只会两败俱伤，不如突出我们的服务优势</b>. 两败俱伤은 "양쪽 다 손해를 본다"는 사자성어이고, <b>不如</b> + 제안은 "~하는 게 낫다"의 흔한 표현이에요.',
         '신중한 제안은 작게 시작해요: <b>先小规模试点</b>(먼저 소규모로 시범 운영), <b>看看反应再决定</b>(반응을 보고 결정). <b>是否</b>는 문어체 "~인지 아닌지"로 회의에서 자주 써요. 실적이 안 좋을 때는 <b>业绩</b>(실적), <b>成本上涨</b>(원가 상승), <b>控制开支</b>(지출 통제)가 핵심 단어예요. <b>收购</b>는 기업 인수, <b>曝光率</b>는 노출도예요.',
         '윗사람의 지적에는 반박보다 동의와 약속으로 답하는 경우가 많아요: <b>您说得对，我回去把细节再完善一下</b>. 중국 직장에서는 여러 사람 앞에서 논쟁하기보다 회의 뒤에 따로 조율하는 걸 선호하는 사람이 많지만, 회사마다 달라요. 계획을 검토할 때는 <b>漏洞</b>(허점)과 <b>执行层面</b>(실행 면에서)이 자주 나와요.'
+      ] },
+      de: { h: 'Unternehmensstrategie', p: [
+        'In Strategiesitzungen werden Möglichkeiten laut abgewogen. Eine Frage wie <b>我们要不要跟进？</b> (sollen wir nachziehen?) lädt zu einer begründeten Antwort ein, und eine gute Antwort nennt das Risiko und bietet eine Alternative: <b>盲目跟进只会两败俱伤，不如突出我们的服务优势</b>. 两败俱伤 ist eine Redewendung aus vier Schriftzeichen, „beide Seiten verlieren“; <b>不如</b> + Vorschlag ist die übliche Art zu sagen „wir täten besser daran“.',
+        'Vorsichtige Vorschläge fangen klein an: <b>先小规模试点</b> (erst ein kleiner Pilotversuch), dann <b>看看反应再决定</b> (die Resonanz abwarten und dann entscheiden). <b>是否</b> ist das schriftliche „ob“, häufig in Sitzungen. Wenn die Ergebnisse enttäuschen, sind <b>业绩</b> (Ergebnisse, Leistung), <b>成本上涨</b> (steigende Kosten) und <b>控制开支</b> (Ausgaben senken) die Schlüsselwörter. <b>收购</b> heißt, eine Firma zu übernehmen, und <b>曝光率</b> ist die Sichtbarkeit in den Medien.',
+        'Auf Kritik von Vorgesetzten antwortet man oft mit Zustimmung und einem Versprechen statt mit Verteidigung: <b>您说得对，我回去把细节再完善一下</b>. Viele in chinesischen Firmen klären Meinungsverschiedenheiten lieber nach der Sitzung unter vier Augen, als vor anderen zu streiten, auch wenn das von Firma zu Firma verschieden ist. <b>漏洞</b> (Lücke, Schwachstelle) und <b>执行层面</b> (auf der Ebene der Umsetzung) sind typische Wörter, wenn jemand einen Plan prüft.'
       ] }
     },
     {
@@ -50,6 +55,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '토론에 들어갈 때는 먼저 의견을 묻는 게 정중해요: <b>……你怎么看？</b>(~에 대해 어떻게 생각해?). 균형 잡힌 대답은 한쪽을 인정한 뒤 조건을 붙여요: <b>我能理解它的必要性，但应该……</b>(필요성은 이해하지만 ~해야 한다). <b>支持</b>(지지하다)에 이유를 붙인 <b>个人自由不应该以损害他人健康为代价</b> 같은 대답은 입장을 분명히 밝히는 방식이에요. <b>以 … 为代价</b>는 "~을 대가로".',
         '시간 표현이 논리를 정리해 줘요: <b>从长远看</b>(길게 보면), <b>短期内</b>(단기적으로), <b>长期来看</b>(장기적으로 보면). 정책 어휘는 말할 때도 문어가 많아요: <b>政策</b>(정책), <b>出台</b>(시행되다, 나오다), <b>法规</b>(법규), <b>保障房</b>(공공 임대 주택), <b>城乡差距</b>(도농 격차), <b>人口老龄化</b>(인구 고령화), <b>养老金</b>(연금).',
         '이런 주제는 중국에서도 SNS나 뉴스 등에서 널리 이야기돼요: 집값, 정년(2025년부터 단계적으로 연장), 고령화 등. 친구끼리는 편하게 이야기하는 사람이 많지만, 처음 보는 사람이나 직장에서는 일반론에 그치는 사람도 있어요. 여기 대답처럼 중립적이고 논리적인 말투라면 대부분의 자리에서 무난해요.'
+      ] },
+      de: { h: 'Gesellschaftliche Themen', p: [
+        'Höflich steigt man in eine Debatte ein, indem man nach einer Meinung fragt: <b>……你怎么看？</b> (was hältst du von …?). Ausgewogene Antworten räumen erst eine Seite ein und fügen dann eine Bedingung hinzu: <b>我能理解它的必要性，但应该……</b> (ich verstehe, warum es nötig ist, aber …). <b>支持</b> (unterstützen) mit einer Begründung, wie in <b>个人自由不应该以损害他人健康为代价</b>, ist die Art, klar Stellung zu beziehen; <b>以 … 为代价</b> heißt „auf Kosten von …“.',
+        'Zeitangaben gliedern das Argument: <b>从长远看</b> (auf lange Sicht), <b>短期内</b> (kurzfristig), <b>长期来看</b> (langfristig gesehen). Wörter aus der Politik sind oft schriftliche Wörter, die man auch im Gespräch verwendet: <b>政策</b> (Politik, Maßnahmen), <b>出台</b> (erlassen werden), <b>法规</b> (Vorschriften), <b>保障房</b> (bezahlbarer Wohnraum), <b>城乡差距</b> (das Gefälle zwischen Stadt und Land), <b>人口老龄化</b> (eine alternde Bevölkerung), <b>养老金</b> (Renten).',
+        'Diese Themen werden in China viel diskutiert, etwa in den sozialen Medien und in den Nachrichten: Immobilienpreise, das Rentenalter (seit 2025 schrittweise angehoben) und die Alterung. Viele sprechen darüber mit Freunden ganz offen, während manche bei Fremden oder bei der Arbeit lieber allgemein bleiben. Ein neutraler, sachlicher Ton wie in den Antworten hier passt fast überall.'
       ] }
     },
     {
@@ -73,6 +83,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '위기 때는 차분한 목소리로 정해진 순서대로 분명하게 지시해요. 먼저 사실, 그다음 대응이에요. <b>先别急着回应</b>(서둘러 대응하지 마세요), <b>查清事实以后再……</b>(사실을 확인한 다음에 ~)는 단골 표현이에요. <b>立刻</b>(즉시), <b>主动</b>(먼저 나서서), <b>统一由……回答</b>(~가 일괄해서 답한다)는 단호하게 들려요. <b>其他人不要随便发表意见</b>은 다른 사람은 함부로 의견을 내지 말라는 뜻이에요.',
         '자주 쓰는 어휘: <b>负面评论</b>(부정적인 후기), <b>正式声明</b>(공식 성명), <b>出故障</b>(고장 나다), <b>抢修</b>(긴급 수리하다), <b>安抚用户</b>(사용자를 안심시키다), <b>终止合同</b>(계약을 해지하다), <b>召回</b>(리콜하다), <b>承担全部费用</b>(비용을 전부 부담하다), <b>公关部</b>(홍보부). <b>亲自</b> + <b>当面</b>(직접, 얼굴을 보고)은 상대를 중요하게 여긴다는 걸 보여 줘요.',
         '<b>吃一堑，长一智</b>는 "한 번 넘어지면 그만큼 지혜로워진다"는 흔한 속담이에요. 힘든 일을 건설적으로 마무리하고 교훈으로 넘어가요: <b>建立更完善的预警机制</b>(더 나은 조기 경보 체계를 만들다). 불만이 있는 고객을 직접 찾아가는 건 다른 많은 나라처럼 중국 비즈니스에서도 성의의 표시로 받아들여지는 경우가 많아요.'
+      ] },
+      de: { h: 'Krisenmanagement', p: [
+        'In einer Krise gibt die ruhige Stimme klare Anweisungen in fester Reihenfolge: erst die Fakten, dann eine Reaktion. <b>先别急着回应</b> (nicht überstürzt antworten) und <b>查清事实以后再……</b> (erst die Fakten klären, dann …) sind klassisch. <b>立刻</b> (sofort), <b>主动</b> (von uns aus) und <b>统一由……回答</b> (… antwortet für alle) klingen entschlossen. <b>其他人不要随便发表意见</b> bittet alle anderen, sich nicht zu äußern.',
+        'Typischer Wortschatz: <b>负面评论</b> (negative Bewertungen), <b>正式声明</b> (offizielle Stellungnahme), <b>出故障</b> (ausfallen), <b>抢修</b> (Notreparatur), <b>安抚用户</b> (die Nutzer beruhigen), <b>终止合同</b> (den Vertrag kündigen), <b>召回</b> (ein Produkt zurückrufen), <b>承担全部费用</b> (alle Kosten übernehmen), <b>公关部</b> (PR-Abteilung). <b>亲自</b> + <b>当面</b> (persönlich, von Angesicht zu Angesicht) zeigt dem Kunden, dass er wichtig ist.',
+        '<b>吃一堑，长一智</b> ist ein gängiger Spruch: Jeder Rückschlag macht klüger, ähnlich wie „aus Fehlern wird man klug“. Er schließt eine schlechte Episode konstruktiv ab und leitet zur Lehre über: <b>建立更完善的预警机制</b> (ein besseres Frühwarnsystem aufbauen). Einen unzufriedenen Kunden persönlich zu besuchen gilt im chinesischen Geschäftsleben, wie anderswo auch, als Zeichen von Respekt.'
       ] }
     },
     {
@@ -96,6 +111,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '발표 뒤 질문은 정중하지만 핵심을 찔러요. 발표자에게는 <b>您</b>을 쓰고, 반론은 "작은 의문"의 형태로 꺼내요: <b>我对您报告中的方法有一点疑问</b>(발표하신 방법에 대해 조금 의문이 있습니다). 발표자는 이를 반겨요: <b>请讲，欢迎大家提出不同的看法</b>. 칭찬에는 감사와 겸손한 한마디로 답하는 경우가 많아요: <b>谢谢，不过论证部分还需要进一步加强</b>.',
         '연구 어휘: <b>研究结论</b>(연구 결론), <b>数据支持</b>(데이터 뒷받침), <b>样本</b>(표본), <b>结果基本一致</b>(결과가 대체로 일치), <b>论文</b>(논문), <b>观点很新颖</b>(관점이 참신하다), <b>论证</b>(논증), <b>验证</b>(검증하다), <b>实验室</b>(실험실), <b>领域</b>(분야), <b>空白</b>(공백, 연구되지 않은 부분), <b>跨学科</b>(학제 간), <b>入门的参考书</b>(입문서).',
         '<b>待会儿</b>은 구어체 "이따가", <b>书单</b>은 도서 목록, <b>邮箱</b>은 메일함이에요. 자기 연구에 아직 보완할 점이 있다고 말하는 건 중국 학계에서 흔한 겸손의 방식이고, 자신이 없다는 뜻은 아니에요.'
+      ] },
+      de: { h: 'Wissenschaftlicher Austausch', p: [
+        'Fragen nach einem Vortrag sind höflich, aber gezielt. <b>您</b> spricht den Vortragenden an, und ein Einwand wird als kleiner Zweifel verpackt: <b>我对您报告中的方法有一点疑问</b> (ich habe eine kleine Frage zu Ihrer Methode). Der Vortragende begrüßt das: <b>请讲，欢迎大家提出不同的看法</b>. Auf Lob antwortet man oft mit Dank und einem bescheidenen Eingeständnis: <b>谢谢，不过论证部分还需要进一步加强</b>.',
+        'Wörter aus der Forschung: <b>研究结论</b> (Schlussfolgerung), <b>数据支持</b> (durch Daten gestützt), <b>样本</b> (Proben, Stichproben), <b>结果基本一致</b> (die Ergebnisse stimmen weitgehend überein), <b>论文</b> (Aufsatz, Arbeit), <b>观点很新颖</b> (eine originelle These), <b>论证</b> (Beweisführung), <b>验证</b> (überprüfen), <b>实验室</b> (Labor), <b>领域</b> (Fachgebiet), <b>空白</b> (eine Lücke), <b>跨学科</b> (fächerübergreifend), <b>入门的参考书</b> (einführende Literatur).',
+        '<b>待会儿</b> ist ein gesprochenes „gleich“; <b>书单</b> ist eine Literaturliste und <b>邮箱</b> ein E-Mail-Postfach. Zu sagen, dass die eigene Arbeit noch verbessert werden muss, ist in chinesischen Fachkreisen eine übliche Form der Bescheidenheit und heißt nicht, dass es dem Sprecher an Selbstvertrauen fehlt.'
       ] }
     },
     {
@@ -119,6 +139,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '의견을 줄 때는 "칭찬, 그다음 제안"의 틀이 많아요: <b>整体思路挺好，如果颜色再统一一些，效果可能会更好</b>. 如果 … 可能会更好(~하면 더 좋을 것 같다)나 <b>要是能再 … 就更 … 了</b>는 비판을 개선안으로 바꿔 줘요. 듣는 사람은 제안을 분명히 알아듣고, 칭찬이 분위기를 부드럽게 해요.',
         '"안 돼요" 없이 거절하기: 먼저 호의를 보이고(<b>我很想帮忙</b>), 이유를 말하고(<b>只是那天正好家里有事</b>), 분명하게 마무리해요(<b>实在走不开</b>). 돈 이야기라면 <b>恐怕有点儿超出我们的预算</b>(죄송하지만 예산을 조금 넘네요)에 <b>能不能再商量商量？</b>를 이어 협상의 여지를 남겨요. 조건을 달고 수락할 때도 마찬가지예요: <b>没问题，不过……可能要下周才能给你</b>.',
         '사람들 앞이 아니라 따로 지적하는 건, 체면(<b>面子</b>)을 중시하는 사람이 많은 중국 직장에서 널리 존중받는 방식이에요: <b>我找时间私下跟他聊聊，帮他提高</b>. 돌려 말하는 건 애매하게 말하는 게 아니에요. 할 말은 하되 정중하게 감싸서 전하는 거예요. 얼마나 돌려 말하는지는 지역, 세대, 회사에 따라 크게 달라요.'
+      ] },
+      de: { h: 'Etwas taktvoll sagen', p: [
+        'Rückmeldungen folgen oft dem Muster „erst loben, dann vorschlagen“: <b>整体思路挺好，如果颜色再统一一些，效果可能会更好</b>. 如果 … 可能会更好 (wenn …, wäre es vielleicht noch besser) und <b>要是能再 … 就更 … 了</b> machen aus Kritik einen Verbesserungsvorschlag. Der Zuhörer versteht den Vorschlag genau; das Lob hält den Ton freundlich.',
+        'Ablehnen, ohne Nein zu sagen: erst guten Willen zeigen (<b>我很想帮忙</b>), dann einen Grund nennen (<b>只是那天正好家里有事</b>), dann es endgültig machen (<b>实在走不开</b>). Beim Geld hält <b>恐怕有点儿超出我们的预算</b> (ich fürchte, das liegt etwas über unserem Budget) plus <b>能不能再商量商量？</b> die Verhandlung offen. Eine Zusage mit Einschränkung funktioniert genauso: <b>没问题，不过……可能要下周才能给你</b>.',
+        'Jemanden unter vier Augen zu korrigieren wird in chinesischen Firmen sehr geschätzt, weil es vielen wichtig ist, das Gesicht nicht zu verlieren (<b>面子</b>): <b>我找时间私下跟他聊聊，帮他提高</b>. Taktvoll heißt nicht vage: Die Botschaft ist noch da, nur höflich verpackt. Wie indirekt Menschen sind, hängt stark von Region, Generation und Firma ab. Wer Deutsch gewohnt ist, wo direkte Kritik oft als ehrlich gilt, sollte hier besonders auf die Verpackung achten.'
       ] }
     }
   ],
@@ -145,6 +170,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '예술에 대해 말한다는 건 왜 마음에 와닿는지 설명하는 거예요. <b>为什么那么有名？</b>는 이유를 묻는 질문이고, 좋은 대답은 그 영향을 짚어요: <b>它打破了当时的传统，影响了后来整整一代画家</b>. <b>整整</b>은 "꼬박, 온전히"라며 양을 강조해요(한 세대 전체). <b>哪里写得最打动人？</b>은 무엇이 가장 감동적인지 물어요. <b>细腻</b>(섬세하다)와 <b>感同身受</b>(내 일처럼 느끼다)는 대표적인 칭찬의 말이에요.',
         '영화와 무대 어휘: <b>结尾</b>(결말), <b>导演</b>(감독, 연출가), <b>悬念</b>(긴장감, 여운), <b>观众</b>(관객), <b>剧团</b>(극단), <b>现代元素</b>(현대적 요소), <b>指挥家</b>(지휘자), <b>演出</b>(공연하다), <b>票卖光了</b>(표가 매진됐다). 뜻밖의 일을 설명 들었을 때는 <b>难怪</b>(어쩐지)가 자연스러운 대답이에요.',
         '<b>传统戏曲</b>는 경극과 여러 지방극 같은 중국 전통극을 말해요. 현대적인 연출이나 인터넷 영상으로 젊은 관객을 모으는 극단도 있고, 전통을 지키는 극단도 있으며 양쪽 모두 팬이 있어요. <b>文物</b>는 역사적 문화재, <b>古人</b>은 옛사람이에요: <b>好像能跟古人对话</b>(옛사람과 대화하는 것 같다)는 박물관의 매력을 말할 때 자주 쓰는 표현이에요.'
+      ] },
+      de: { h: 'Über Kunst sprechen', p: [
+        'Über Kunst sprechen heißt erklären, warum etwas wirkt. <b>为什么那么有名？</b> lädt zu einer Begründung ein, und eine gute Antwort nennt die Wirkung: <b>它打破了当时的传统，影响了后来整整一代画家</b>. <b>整整</b> betont eine ganze Menge („eine ganze Generation“). <b>哪里写得最打动人？</b> fragt, was am bewegendsten ist; <b>细腻</b> (feinfühlig, zart) und <b>感同身受</b> (es fühlen, als wäre es das eigene) sind typische Wörter des Lobes.',
+        'Wörter zu Film und Bühne: <b>结尾</b> (Ende, Schluss), <b>导演</b> (Regisseur), <b>悬念</b> (Spannung, eine offene Frage), <b>观众</b> (Publikum), <b>剧团</b> (Ensemble, Theatertruppe), <b>现代元素</b> (moderne Elemente), <b>指挥家</b> (Dirigent), <b>演出</b> (auftreten), <b>票卖光了</b> (ausverkauft). <b>难怪</b> (kein Wunder) ist eine natürliche Antwort, wenn jemand etwas Überraschendes erklärt.',
+        '<b>传统戏曲</b> umfasst chinesische Opernformen wie die Peking-Oper und viele regionale Stile. Manche Ensembles haben mit moderner Inszenierung und Clips im Internet jüngeres Publikum gewonnen, andere bleiben bei der Tradition; beide haben ihre Fans. <b>文物</b> sind historische Fundstücke, und <b>古人</b> sind die Menschen alter Zeiten: <b>好像能跟古人对话</b> (als könnte man mit Menschen aus der Vergangenheit sprechen) ist eine verbreitete Art, Museen zu beschreiben.'
       ] }
     },
     {
@@ -168,6 +198,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '환자는 <b>最近总是</b>(요즘 자꾸)나 <b>容易</b>(쉽게 ~하다)로 증상을 말해요: <b>我最近总是失眠，而且容易焦虑</b>. 의사는 신중하고 차분한 말로 답해요: <b>任何手术都有一定风险</b>(어떤 수술이든 어느 정도 위험이 있다), <b>成功率在百分之九十五以上</b>, <b>各项指标基本正常</b>(각 수치가 대체로 정상), <b>稍微偏高</b>(약간 높은 편). 偏 + 형용사는 "~한 편"이에요.',
         '지시는 짧고 분명해요: <b>调整作息</b>(생활 리듬을 조절하다), <b>注意饮食</b>(식사에 주의하다), <b>马上停药</b>(바로 약을 끊다), <b>空腹</b>(공복으로). <b>副作用</b>는 부작용, <b>症状</b>은 증상, <b>心理咨询</b>은 심리 상담이에요. 피검사 전에는 전날 밤부터 금식하는 게 일반적이에요.',
         '심각한 소식일 때 의사는 보통 약속을 피하고 노력을 강조해요: <b>我们会尽最大的努力</b>(최선을 다하겠습니다). 중국에서는 중병 치료 결정에 가족이 깊이 관여하는 경우가 많아요. 스트레스나 불안에 대한 상담(<b>心理咨询</b>)은 특히 대도시에서 점점 늘고 있지만, 받아들이는 태도는 아직 사람마다 달라요.'
+      ] },
+      de: { h: 'Beim Arzt', p: [
+        'Patienten beschreiben Beschwerden mit <b>最近总是</b> (in letzter Zeit ständig …) und <b>容易</b> (leicht, schnell): <b>我最近总是失眠，而且容易焦虑</b>. Ärzte antworten in vorsichtiger, abgewogener Sprache: <b>任何手术都有一定风险</b> (jede Operation birgt ein gewisses Risiko), <b>成功率在百分之九十五以上</b>, <b>各项指标基本正常</b> (alle Werte im Großen und Ganzen normal), <b>稍微偏高</b> (leicht erhöht). 偏 + Adjektiv heißt „eher …“.',
+        'Anweisungen sind kurz und klar: <b>调整作息</b> (den Tagesablauf ändern), <b>注意饮食</b> (auf die Ernährung achten), <b>马上停药</b> (das Medikament sofort absetzen), <b>空腹</b> (nüchtern, mit leerem Magen). <b>副作用</b> ist eine Nebenwirkung, <b>症状</b> ein Symptom, <b>心理咨询</b> psychologische Beratung. Vor Blutuntersuchungen ist es üblich, ab dem Vorabend nichts mehr zu essen.',
+        'Bei ernsten Nachrichten vermeiden Ärzte meist Versprechen und betonen den Einsatz: <b>我们会尽最大的努力</b> (wir tun alles, was wir können). In China sind Angehörige bei ernsten medizinischen Entscheidungen oft eng eingebunden. Psychologische Beratung bei Stress und Angst (<b>心理咨询</b>) wird immer üblicher, vor allem in Großstädten, auch wenn die Einstellungen dazu verschieden sind.'
       ] }
     },
     {
@@ -191,6 +226,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '법률 조언은 단계별로 말해요: <b>先收集……，然后可以……</b>(먼저 ~을 모으고, 그다음에 ~할 수 있어요). 사실관계에 따라 달라지니 대답에 여지를 둬요: <b>要看合同怎么写</b>(계약서에 어떻게 쓰여 있는지에 달렸어요), <b>一般来说</b>(일반적으로), <b>如果……就……</b>. <b>只要……就……</b>는 효력이 있는 조건을 밝혀요: <b>只要是本人亲笔书写，并且签名和日期齐全，就有效</b>.',
         '핵심 단어: <b>拖欠工资</b>(임금을 체불하다), <b>劳动合同</b>(근로 계약), <b>劳动仲裁</b>(노동 중재), <b>条款</b>(조항), <b>违约责任</b>(위약 책임), <b>解除合同</b>(계약을 해지하다), <b>房东</b>(집주인), <b>合法</b>(합법적이다), <b>补偿</b>(보상), <b>起诉</b>(고소하다, 소송하다), <b>侵犯……权</b>(~권을 침해하다), <b>肖像权</b>(초상권), <b>交警</b>(교통경찰), <b>监控录像</b>(CCTV 영상), <b>遗嘱</b>(유언장), <b>法律效力</b>(법적 효력).',
         '중국 본토에서는 임금 분쟁이 보통 소송 전에 노동 중재를 거치고, 교통사고는 교통경찰이 책임에 대한 판단을 서면으로 내려요. 본인이 직접 손으로 쓰고 서명과 날짜를 갖춘 유언장은 법이 인정하는 형식 중 하나예요. 규정은 지역마다 다르고 바뀌기도 하니, 여기 설명은 일반적인 관행이지 법률 자문이 아니에요.'
+      ] },
+      de: { h: 'Rechtsfragen', p: [
+        'Rechtlicher Rat kommt in Schritten: <b>先收集……，然后可以……</b> (sammeln Sie zuerst …, dann können Sie …). Die Antworten sind vorsichtig, weil die Fakten entscheiden: <b>要看合同怎么写</b> (das hängt davon ab, was im Vertrag steht), <b>一般来说</b> (in der Regel), <b>如果……就……</b>. <b>只要……就……</b> nennt die Bedingungen, unter denen etwas gilt: <b>只要是本人亲笔书写，并且签名和日期齐全，就有效</b>.',
+        'Schlüsselwörter: <b>拖欠工资</b> (Lohn zurückhalten), <b>劳动合同</b> (Arbeitsvertrag), <b>劳动仲裁</b> (arbeitsrechtliche Schlichtung), <b>条款</b> (Klausel), <b>违约责任</b> (Haftung bei Vertragsbruch), <b>解除合同</b> (einen Vertrag auflösen), <b>房东</b> (Vermieter), <b>合法</b> (rechtmäßig), <b>补偿</b> (Entschädigung), <b>起诉</b> (klagen), <b>侵犯……权</b> (das Recht auf … verletzen), <b>肖像权</b> (das Recht am eigenen Bild), <b>交警</b> (Verkehrspolizei), <b>监控录像</b> (Kameraaufnahmen), <b>遗嘱</b> (Testament), <b>法律效力</b> (Rechtskraft).',
+        'In Festlandchina gehen Lohnstreitigkeiten meist zuerst in die arbeitsrechtliche Schlichtung, bevor ein Gericht angerufen wird, und die Verkehrspolizei stellt schriftlich fest, wer an einem Unfall schuld ist. Ein eigenhändig geschriebenes, unterschriebenes und datiertes Testament ist eine der Formen, die das Gesetz anerkennt. Die Regeln sind von Ort zu Ort verschieden und ändern sich mit der Zeit; diese Sätze beschreiben die allgemeine Praxis und sind keine Rechtsberatung.'
       ] }
     },
     {
@@ -214,6 +254,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '큰 결정은 친구와 이야기하며 정하는 경우가 많고, 대답은 솔직함과 격려 사이에서 균형을 잡아요. <b>说不后悔是假的，但……</b>(후회 안 한다면 거짓말이지만…)는 감정을 인정한 뒤 좋은 면을 찾아요. <b>如果你已经做好了准备，现在开始也不算晚</b>은 밀어붙이지 않고 격려해요. <b>不妨</b>(~해 봐도 괜찮다)는 부드러운 제안이에요: <b>不妨跟他们坦诚地谈谈</b>.',
         '유용한 표현: <b>追求梦想</b>(꿈을 좇다), <b>辞职</b>(일을 그만두다), <b>当初</b>(그때), <b>闯一闯</b>(한번 부딪혀 보다. 동사를 겹치면 가볍게 들려요), <b>考公务员</b>(공무원 시험을 보다), <b>坦诚</b>(솔직하다), <b>算成功</b>(성공이라고 할 만하다), <b>补上</b>(메우다, 만회하다). <b>对我来说</b>(나한테는)로 대답을 개인 의견으로 남겨요.',
         '중국에서는 공무원이 안정적인 직업으로 여겨지는 경우가 많아 권하는 부모도 많지만, 보람 있는 일이나 여유 있는 삶 같은 다른 목표를 고민하는 젊은이도 늘고 있어요. 큰 결정에 가족이 함께하는 경우가 많아서, 여기 조언처럼 솔직하게 이야기하고 계획을 설명하는 건 합의에 이르는 흔한 방법이에요.'
+      ] },
+      de: { h: 'Lebensentscheidungen', p: [
+        'Große Entscheidungen bespricht man oft mit Freunden, und die Antworten verbinden Ehrlichkeit mit Ermutigung. <b>说不后悔是假的，但……</b> (ich würde lügen, wenn ich sagte, ich bereue nichts, aber …) gibt ein Gefühl zu und findet dann die gute Seite. <b>如果你已经做好了准备，现在开始也不算晚</b> ermutigt, ohne zu drängen. <b>不妨</b> (warum nicht, es schadet nicht) ist eine sanfte Art, etwas vorzuschlagen: <b>不妨跟他们坦诚地谈谈</b>.',
+        'Nützliche Wendungen: <b>追求梦想</b> (einem Traum folgen), <b>辞职</b> (kündigen), <b>当初</b> (damals), <b>闯一闯</b> (sein Glück versuchen; verdoppelte Verben klingen leicht), <b>考公务员</b> (die Beamtenprüfung ablegen), <b>坦诚</b> (offen, ehrlich), <b>算成功</b> (als Erfolg gelten), <b>补上</b> (nachholen). <b>对我来说</b> (für mich) hält eine Antwort persönlich.',
+        'In China gilt eine Stelle im Staatsdienst oft als sicher, und viele Eltern raten dazu, während immer mehr junge Menschen andere Ziele abwägen, etwa eine sinnvolle Arbeit oder ein ruhigeres Leben. Familien reden bei vielen großen Entscheidungen mit, deshalb ist der Rat hier, offen zu sprechen und den eigenen Plan zu erklären, ein üblicher Weg zur Einigung.'
       ] }
     },
     {
@@ -237,6 +282,11 @@ window.ZH_TALK_LESSONS.hsk6 = [
         '변화에 대한 이야기는 놀라움에서 시작하는 경우가 많아요: <b>十年前谁能想到……</b>(10년 전에 누가 상상이나 했겠어요). <b>连……都……</b>(~조차)로 말이 생생해져요: <b>出门连钱包都不用带</b>. 좋은 대답은 개인적인 한마디를 덧붙여요: <b>有时候我都有点儿跟不上</b>(가끔은 따라가기 벅차요), <b>比以前联系多了</b>.',
         '균형 잡힌 판단에는 <b>反映了……</b>(~을 반영한다), <b>也和……有关</b>(~와도 관련이 있다), <b>并不矛盾</b>(모순되지 않는다), <b>关键在于……</b>(관건은 ~에 있다)를 써요. 다른 단어: <b>观念</b>(가치관, 생각), <b>生活成本</b>(생활비), <b>远程办公</b>(재택·원격 근무), <b>主流</b>(주류), <b>灵活</b>(유연하다), <b>不可替代</b>(대체할 수 없다), <b>智能手机</b>(스마트폰), <b>视频聊天</b>(영상 통화), <b>规划</b>(계획, 도시 계획), <b>预测</b>(예측하다), <b>陪伴</b>(곁에 있어 주다).',
         '중국 도시에서는 모바일 결제가 일상이 되었고, 가족의 도움을 받아 스마트폰을 쓰는 노인도 많아졌어요. 결혼, 일, 주거도 바뀌고 있고, 이런 변화를 바라보는 시각은 사람마다 달라요. 미래에 대해 물으면 <b>很难预测，但我希望……</b>(예측하긴 어렵지만 ~하면 좋겠어요)가 자연스럽고 열린 대답이에요.'
+      ] },
+      de: { h: 'Eine Gesellschaft im Wandel', p: [
+        'Gespräche über den Wandel beginnen oft mit Staunen: <b>十年前谁能想到……</b> (wer hätte vor zehn Jahren gedacht …). <b>连……都……</b> (sogar) macht den Punkt anschaulich: <b>出门连钱包都不用带</b>. Eine gute Antwort fügt etwas Persönliches hinzu: <b>有时候我都有点儿跟不上</b> (manchmal komme ich kaum hinterher) oder <b>比以前联系多了</b>.',
+        'Ausgewogene Urteile verwenden <b>反映了……</b> (es spiegelt … wider), <b>也和……有关</b> (es hat auch mit … zu tun), <b>并不矛盾</b> (sind kein Widerspruch) und <b>关键在于……</b> (entscheidend ist …). Weitere Wörter: <b>观念</b> (Einstellungen, Vorstellungen), <b>生活成本</b> (Lebenshaltungskosten), <b>远程办公</b> (Arbeiten aus der Ferne), <b>主流</b> (der Mainstream), <b>灵活</b> (flexibel), <b>不可替代</b> (unersetzlich), <b>智能手机</b> (Smartphone), <b>视频聊天</b> (Videochat), <b>规划</b> (Planung), <b>预测</b> (vorhersagen), <b>陪伴</b> (jemandem Gesellschaft leisten).',
+        'Mobiles Bezahlen ist in chinesischen Städten Alltag geworden, und viele ältere Menschen nutzen heute Smartphones, oft mit Hilfe ihrer Familien. Auch Ehe, Arbeit und Wohnen verändern sich, und die Menschen sehen diese Veränderungen unterschiedlich. Auf die Frage nach der Zukunft ist <b>很难预测，但我希望……</b> (schwer zu sagen, aber ich hoffe …) eine natürliche, offene Antwort.'
       ] }
     }
   ]

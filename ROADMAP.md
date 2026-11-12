@@ -746,6 +746,17 @@ where a German entry is missing or empty. Done: pinyin (`chinese/pinyin/data.js`
 lessons), written for German speakers (du, Duden spelling, nouns with article; mistakes: tones vs German intonation,
 b/d/g without voice, z = ds but c = German z, s always sharp, ch/j/w/ei/ie not read the German way, measure words like
 „eine Tasse Tee“, time and place before the verb, „halb neun“ = 八点半, „kein“, questions that keep the verb in place) and proofread once.
+HSK 6, the idioms step and everyday and screen Chinese done the same way (2026-11-12): HSK 6 words (1,684), examples
+(1,684), grammar (67, sentence and note), conversation (60 exchanges, 10 situations), reading (6 texts, 24 questions,
+part name), goals (45), the hand-written part names (words 29, 32, 40, talk 1-2) and the 23 grammar and 10
+conversation lesson sections (mistakes written for German speakers: 固然 is no sentence-initial „zwar“, 以至于 sits like
+„sodass“ in the second half, 就 / 也 / 下 that German leaves unsaid, 毫无 + noun vs 毫不 + verb, 出于 is never an outer
+cause); chengyu (200; a German equivalent saying follows in brackets, marked „dt. Redensart“ / „dt. Sprichwort“, never
+with a colon, so quizzes show the whole meaning) and spoken (150) rows `[…, ko, de]`; German step names for both in
+build_chengyu.py / build_spoken.py. Proofread once (29 fixes). Still English until themes.py gets German names: the
+HSK 6 word and example part names made from themes (37 + 37), the grammar part names (`g-core`, `g-more`) and the
+idiom part names (`cy-effort`, `cy-people`, `cy-wisdom`, `cy-sayings`); 20 grammar-option glosses come from HSK 2-5
+words and get German when those levels have it and HSK 6 is rebuilt.
 **To add German to the next level (HSK 2 on):** in `chinese/data/src/` add one last column `|de` to every line of
 `hsk<N>-words.txt` (a level gets German positions only when its words file has the column; then add it everywhere in
 the level), `hsk<N>-examples.txt` (`|de`), `hsk<N>-grammar.txt` (`|de|note de`), `hsk<N>-talk.txt` (lines `|A de|B de`,
@@ -989,6 +1000,14 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-12 (UTC), German for HSK 6, the idioms step and everyday and screen Chinese (still hidden): the HSK 6
+  sources, `chengyu.txt` and `spoken.txt` have the last `de` column, with German goals, part names, reading texts and
+  grammar and conversation lessons written for German speakers (see **German in the Chinese course**). Node
+  comparison against the base: no existing field, row, part size, row order or card key changed; HSK 1-5 rebuild byte
+  for byte. `missing_de.py`: HSK 6 3,945 → 96 (76 part names made from themes.py, 20 glosses from HSK 2-5 words),
+  idioms 213 → 4 (the theme-made part names), spoken 157 → 0. Proofread once (29 fixes). Data, reading, goals and
+  lesson `?v=` (chinese/study, review, placement, arcade `V_ZH`) and `shared/toybox.js?v=` bumped.
 
 - 2026-11-12 (UTC), a German position for the Chinese course, and German for pinyin and HSK 1 (still hidden): German
   sits at the end of every Chinese data row (`LI` de: 4, never French's place; see **German in the Chinese course**
