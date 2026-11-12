@@ -32,8 +32,8 @@ zh-hsk5 words 33|Viewpoints, roles and facts|Points de vue, rôles et faits|观�
 zh-hsk5 words 36|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
 zh-hsk5 talk 1|Deals, deadlines and careers|Négociations, échéances et carrière|谈判、截止日期和职业|商談・締め切り・キャリア|협상, 마감, 커리어
 zh-hsk5 talk 2|Kids, news and settling disputes|Enfants, actualité et conflits|孩子、新闻和化解矛盾|子育て・ニュース・もめごと|육아, 뉴스, 갈등 풀기
-zh-hsk6 words 29|Gaining, losing and turning points|Gagner, perdre et tournants|得失与转变|得るもの失うもの、転機|얻고 잃고 바뀌기
-zh-hsk6 words 32|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질
-zh-hsk6 words 40|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사
-zh-hsk6 talk 1|Strategy, crises and tact|Stratégie, crises et diplomatie|战略、危机和委婉表达|戦略・危機・婉曲表現|전략, 위기, 돌려 말하기
-zh-hsk6 talk 2|Art, law and life choices|Art, droit et choix de vie|艺术、法律和人生选择|芸術・法律・人生の選択|예술, 법, 인생의 선택
+zh-hsk6 words 29|Gaining, losing and turning points|Gagner, perdre et tournants|得失与转变|得るもの失うもの、転機|얻고 잃고 바뀌기|Gewinnen, verlieren und Wendepunkte
+zh-hsk6 words 32|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질|Farbe, Form und Qualität
+zh-hsk6 words 40|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
+zh-hsk6 talk 1|Strategy, crises and tact|Stratégie, crises et diplomatie|战略、危机和委婉表达|戦略・危機・婉曲表現|전략, 위기, 돌려 말하기|Strategie, Krisen und Takt
+zh-hsk6 talk 2|Art, law and life choices|Art, droit et choix de vie|艺术、法律和人生选择|芸術・法律・人生の選択|예술, 법, 인생의 선택|Kunst, Recht und Lebensentscheidungen
