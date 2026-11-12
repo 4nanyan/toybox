@@ -235,7 +235,7 @@
         <div class="deck-done-actions">${last
           ? `<button type="button" class="lesson-go" data-mode="practice">${escH(L.practice)}</button><button type="button" class="deck-quiet" data-deck="set" data-i="0">${escH(L.restart)}</button>`
           : `<button type="button" class="lesson-go" data-deck="next">${escH(L.next)}</button><button type="button" class="deck-quiet" data-mode="practice">${escH(L.practice)}</button>`}
-        <button type="button" class="deck-quiet" data-deck="redo">${escH(L.redo)}</button>${s.hist.length ? `<button type="button" class="deck-quiet" data-deck="undo">↶ ${escH(L.undo)}</button>` : ''}</div></div>${resetHtml(s, L)}`;
+        <button type="button" class="deck-quiet" data-deck="redo">${escH(L.redo)}</button></div>${s.hist.length ? `<button type="button" class="deck-back" data-deck="undo">↶ ${escH(L.undo)}</button>` : ''}</div>${resetHtml(s, L)}`;
     }
     const it = D.items.find(x => D.key(x) === s.queue[0]);
     const f = D.face(it);
