@@ -248,6 +248,7 @@ if os.path.exists(ep):
            {'赶紧', '赶快'}, {'将', '将要'}, {'不仅', '不光'}, {'价格', '价钱'}, {'底', '末'}, {'将来', '今后'}, {'意见', '看法'},
            # not synonyms, but either fits most sentences
            {'东部', '南部', '西部', '北部'}]
+    SYN += [{'唉', '哎呀'}, {'注册', '登记'}, {'包括', '包含', '含', '含有'}, {'导致', '造成'}, {'急忙', '连忙'}]  # HSK 5
     same_meaning = lambda a, b: mean_en.get(a) == mean_en.get(b) or any(a in s and b in s for s in SYN)
     outside = {}
     seen = set()
