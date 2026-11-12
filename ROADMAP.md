@@ -12,7 +12,7 @@ dictation, goals, spaced review):
 
 | Course | Live | Writing now |
 |---|---|---|
-| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-3 | Example parts for HSK 4-6 |
+| Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-3 and 5 | Example parts for HSK 4 and 6 |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3 | TOPIK 4 |
 | Spanish | Sounds and spelling; A1; A2; B1; B2 | C1 |
 | English | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
@@ -20,7 +20,7 @@ dictation, goals, spaced review):
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4 | N3 |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
-live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 4-6 examples,
+live; none of it has been reviewed by native speakers yet. Next: the remaining levels in order (A2-C2, HSK 4 and 6 examples,
 TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the newer courses.
 
 ## What exists (live on GitHub Pages)
@@ -35,7 +35,7 @@ TOPIK 4-6, N4-N1), a placement check per course, and arcade word packs for the n
 | `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 2 grammar parts (81 = 32 + 49, the full official count), 2 conversation parts (60 exchanges) |
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
 | `chinese/hsk4/` | HSK 4 level page | 20 word parts (972), 2 grammar parts (76 = 31 + 45, lessons of 12 + 12 sections), 2 conversation parts (60 exchanges, lessons of 5 + 5 sections), reading and listening (6 texts, 24 questions) |
-| `chinese/hsk5/` | HSK 5 level page | 31 word parts (1,547), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
+| `chinese/hsk5/` | HSK 5 level page | 36 word parts (1,547), 36 example-sentence parts (the same words), 2 grammar parts (71 = 30 + 41), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
 | `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
@@ -695,7 +695,12 @@ Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
    then word order); the review asks them the same way. HSK 2 done (197, 4 parts of 55, 66, 63, 13; written, checked
    with check_examples.py and proofread once in a second pass, not yet by native speakers). HSK 3 done (487, 9 parts
    of 64, 56, 41, 48, 62, 59, 66, 64, 27; same checks and proofread). Paired words (越…越…, 一边…一边…) keep both
-   halves in the sentence and the first is the blank (`PAIRED` in build_level.py and check_examples.py). Next: HSK 4-6.
+   halves in the sentence and the first is the blank (`PAIRED` in build_level.py and check_examples.py).
+   HSK 5 done (1,547, 36 parts mirroring the word parts; written in 6 chunks with check_examples.py, a near-copy check
+   against the HSK 5 grammar and conversation lines and the HSK 1-4 examples (no sentence 70% alike or more), a check
+   that a one-character word is not just part of a longer word, the sentences kept to HSK 1-5 words, then proofread
+   once in a second pass; 5 groups of near-synonyms in one part are kept apart as wrong options, `SYN` in
+   build_level.py). Next: HSK 4 and 6.
 3. **Typing pinyin**: recall practice where the learner types the pinyin (how the HSK computer test and
    phones write Chinese); no handwriting.
    HSK 1 live: `typing` parts mirror the word parts (same words, sizes and names; `?set=zh-hsk1-typing-n`). The card
@@ -931,8 +936,8 @@ continue the next unfinished step." Update the tables above when a step goes liv
     level live (build with catalog, copy the previous level page, link the step), e.g.
     `python3 sentences/tools/golive.py es-b1 es-b1 spanish/b1 spanish/a2`; then bump `shared/toybox.js?v=` everywhere.
   - Example sentences for HSK 2-6 are being written in chunks of about 240 words: `chinese/data/src/hsk<N>-examples.<k>.txt`
-    (HSK 2 and 3: done, joined into hsk2-examples.txt and hsk3-examples.txt; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5: 6 chunks,
-    1-258, 259-516, 517-774, 775-1032, 1033-1290, 1291-1547; HSK 6 still to start, about 7 chunks of 241). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
+    (HSK 2 and 3: done, joined into hsk2-examples.txt and hsk3-examples.txt; HSK 4: 4 chunks of 243, 1-243 ... 730-972; HSK 5: done, joined into
+    hsk5-examples.txt; HSK 6 still to start, about 7 chunks of 241). Check a chunk with `python3 chinese/tools/check_examples.py <N> <file>
     <first> <last>`; when a level's chunks are all complete, join them in order (with the hsk1-examples.txt header)
     into `hsk<N>-examples.txt`, run `python3 chinese/tools/build_level.py <N> <parts>` (it adds the examples parts to
     the catalog), bump data.js / toybox.js `?v=`, test, commit. Then delete the chunk files.
@@ -948,7 +953,7 @@ Work stopped mid-way (usage limit) and saved, not linked and not proofread, on b
 HSK 3 examples are live and build_level.py drops an empty `soon: []`.) Get them with
 `git fetch origin claude/pensive-mendel-rslwwy && git checkout origin/claude/pensive-mendel-rslwwy -- <paths>`, finish
 each level as in the handoff below (complete, proofread, go live with golive.py, rebuild shared/hant.js, bump `?v=`).
-Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-3).
+Live so far: Spanish to B2, English to A2, Korean to TOPIK 4, Chinese HSK 1-6 (lessons, reading; examples HSK 1-3 and 5).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 

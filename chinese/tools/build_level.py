@@ -243,6 +243,7 @@ if os.path.exists(ep):
     # reports any that slip through)
     mean_en = {w[0]: re.sub(r'\W+', ' ', w[2].lower()).strip() for w in W}
     SYN = [{'这儿', '这里'}, {'那儿', '那里'}, {'哪儿', '哪里'}, {'一点儿', '一点'}, {'有点儿', '有点'}, {'爸爸', '父亲'}, {'妈妈', '母亲'}]
+    SYN += [{'唉', '哎呀'}, {'注册', '登记'}, {'包括', '包含', '含', '含有'}, {'导致', '造成'}, {'急忙', '连忙'}]  # HSK 5
     same_meaning = lambda a, b: mean_en.get(a) == mean_en.get(b) or any(a in s and b in s for s in SYN)
     outside = {}
     seen = set()
