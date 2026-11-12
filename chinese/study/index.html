@@ -1376,7 +1376,7 @@
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-11-12.15`;
+    script.src = `../${m[1]}/data.js?v=2026-11-12.16`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
       ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-05.3' : `lessons/${m[1]}-${kind}.js?v=2026-11-11.20`;
