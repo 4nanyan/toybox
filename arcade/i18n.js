@@ -1,7 +1,6 @@
 // UI text for the Toybox arcade. Judgments (PERFECT, GREAT, GOOD, MISS), tiers and ranks stay in
 // English capitals in every language, as is usual for arcade rhythm games.
 window.ARCADE_I18N = {
-  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
     { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },

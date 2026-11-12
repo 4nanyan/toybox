@@ -1,7 +1,6 @@
 // UI text for the sentence study app (English and French courses).
 // The language being learned is left out of the picker at run time.
 window.I18N = {
-  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
     { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },

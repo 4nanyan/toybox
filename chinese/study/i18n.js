@@ -1,6 +1,5 @@
 // UI text for the Chinese study app. No 中文: the app teaches Chinese.
 window.I18N = {
-  // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
     { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },
