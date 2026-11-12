@@ -97,7 +97,7 @@
   </header>
   <main class="page" id="page"></main>
 
-  <script src="../shared/toybox.js?v=2026-11-12.21"></script>
+  <script src="../shared/toybox.js?v=2026-11-12.22"></script>
   <script src="i18n.js?v=2026-11-11.21"></script>
   <script src="../shared/cafe.js?v=2026-11-11.4"></script>
   <script>
@@ -199,7 +199,7 @@
       let words = [];
       if (href.startsWith('chinese/study/')) {
         const lvl = set.replace(/^zh-/, '').replace(/-words-\d+$/, '');
-        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.12`, 'ZH_LEVEL');
+        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.13`, 'ZH_LEVEL');
         const col = { en: 2, fr: 3, ja: 4, ko: 5 };
         words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: l => r[col[l] || 2] }));
       } else {
