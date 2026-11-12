@@ -697,6 +697,21 @@ or in the level where it first matters, a mark on the cards, and practice that a
 | French | no word stress; the last syllable of each phrase is stronger; rising voice makes a question | rising questions in A1 lessons | a phrase-stress section in Sounds and spelling |
 | Korean | no meaning-changing stress in the standard language; sentence-final intonation separates statement, question and suggestion (가요. / 가요?) | one line in TOPIK 1 lessons | an intonation section in Hangul or TOPIK 1 with audio |
 
+Also missing (same plan: lesson section, card note, practice): Korean sound changes beyond linking (nasalization
+국물 → [궁물], tensing 학교 → [학꾜], ㅎ dropping and aspiration 좋아 → [조아], 축하 → [추카], palatalization
+같이 → [가치]); Japanese vowel devoicing (です → [des], すき → [ski]), mora timing (long vowels, っ and ん each take
+a beat) and は, へ, を read as particles; Chinese erhua (一点儿, 哪儿). These three come first: every standard textbook
+teaches them. Then: politeness levels used the same way at every level (존댓말, 敬語, du/Sie, tú/usted, tu/vous),
+written and spoken registers (书面语 / 口语, だ / です), simplified and traditional character shapes, stroke order
+(only once there is a writing mode).
+
+Kept apart from word study: pronunciation practice (tones, stress, pitch accent, intonation, sound changes) is its
+own part and its own practice mode, never mixed into word, grammar or conversation questions, so a learner who only
+wants to learn words quickly is never slowed down. Word cards may show the marks (tone, stress, pitch line) as quiet
+information, but no question asks about them outside the pronunciation parts. Pronunciation parts count toward a
+level like any part but are not required to finish its words, and the spaced review keeps them as their own kind of
+item, so they can be skipped without breaking progress.
+
 Data (check each licence before use and list it in LICENSE and credits/): Japanese accents from UniDic (its `aType`
 field; UniDic is offered under BSD 3-clause, GPL or LGPL), checked against the NHK accent dictionary as the reference
 (not copied; it is a commercial book); English stress from the CMU Pronouncing Dictionary (BSD-style licence, US
