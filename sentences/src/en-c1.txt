@@ -29,7 +29,7 @@ grammar.1|[Should you require] further assistance, please contact reception.|Sol
 grammar.1|[Had the warning been heeded], the disaster might have been avoided.|Hätte man die Warnung beachtet, hätte die Katastrophe vielleicht verhindert werden können.|如果当初重视了警告，这场灾难也许本可以避免。|警告に耳を傾けていれば、惨事は避けられたかもしれません。|경고에 귀를 기울였더라면 그 참사는 막을 수 있었을지도 몰라요.
 grammar.1|[Be it] at home or at work, she never stops planning.|Ob zu Hause oder bei der Arbeit, sie plant ununterbrochen.|无论在家还是在工作中，她总是在做计划。|家でも職場でも、彼女はいつも計画を立てています。|집에서든 직장에서든 그녀는 늘 계획을 세워요.
 grammar.1|[Far be it from me to] criticise, but the report is rather late.|Es liegt mir fern zu kritisieren, aber der Bericht ist ziemlich spät dran.|我无意批评，不过这份报告确实交得有点晚。|批判するつもりは毛頭ありませんが、報告書はかなり遅れていますね。|비판하려는 건 절대 아니지만, 보고서가 꽤 늦었네요.
-grammar.1|If we [hadn't invested] in solar panels, our bills would be much higher today.|Hätten wir nicht in Solarmodule investiert, wären unsere Rechnungen heute viel höher.|要是我们当初没有投资太阳能板，现在的电费会高得多。|ソーラーパネルに投資していなかったら、今の光熱費はずっと高かったでしょう。|태양광 패널에 투자하지 않았다면 지금 요금이 훨씬 더 많이 나올 거예요.
+grammar.1|If we [hadn't invested] in solar panels, our bills would be much higher today.|Hätten wir nicht in Solarmodule investiert, wären unsere Rechnungen heute viel höher.|要是我们当初没有投资太阳能板，现在的电费会高得多。|ソーラーパネルに投資していなかったら、今の光熱費はずっと高いはずです。|태양광 패널에 투자하지 않았다면 지금 요금이 훨씬 더 많이 나올 거예요.
 grammar.1|[But for] your advice, I would have signed the wrong contract.|Ohne deinen Rat hätte ich den falschen Vertrag unterschrieben.|要不是你的建议，我就签错合同了。|あなたの助言がなかったら、間違った契約書にサインしていたでしょう。|당신의 조언이 아니었다면 엉뚱한 계약서에 서명했을 거예요.
 grammar.1|Leave now; [otherwise] you'll miss the last train.|Geh jetzt los, sonst verpasst du den letzten Zug.|现在就走吧，不然你会错过末班车。|もう出なさい。さもないと終電に乗り遅れるよ。|지금 출발해. 안 그러면 막차를 놓칠 거야.
 grammar.1|[Supposing] the flight is cancelled, how will we get home?|Angenommen, der Flug wird gestrichen, wie kommen wir dann nach Hause?|假如航班取消了，我们怎么回家？|もし便が欠航になったら、どうやって帰るの？|만약 항공편이 취소되면 집에 어떻게 가지?
@@ -39,7 +39,7 @@ grammar.1|[Assuming] the figures are correct, we will break even next year.|Vora
 grammar.1|[In the event of] a fire, use the stairs, not the lift.|Im Brandfall die Treppe benutzen, nicht den Aufzug.|万一发生火灾，请走楼梯，不要乘电梯。|火災の際は、エレベーターではなく階段を使ってください。|화재 시에는 엘리베이터가 아니라 계단을 이용하세요.
 grammar.1|The suspect [is alleged to have stolen] more than a million pounds.|Der Verdächtige soll mehr als eine Million Pfund gestohlen haben.|据称这名嫌疑人盗窃了一百多万英镑。|容疑者は100万ポンド以上を盗んだとされています。|용의자는 100만 파운드 이상을 훔친 혐의를 받고 있어요.
 grammar.1|The bridge [is reported to be] in urgent need of repair.|Die Brücke muss Berichten zufolge dringend repariert werden.|据报道，这座桥急需维修。|その橋は緊急に修理が必要だと報じられています。|그 다리는 시급히 보수가 필요한 것으로 보도됐어요.
-grammar.1|[There are thought to be] fewer than a hundred of these birds left.|Man geht davon aus, dass es von diesen Vögeln weniger als hundert gibt.|据认为，这种鸟现存不到一百只。|この鳥は、残り100羽を切っていると考えられています。|이 새는 100마리도 남지 않은 것으로 여겨져요.
+grammar.1|[There are thought to be] fewer than a hundred of these birds left.|Man geht davon aus, dass es nur noch weniger als hundert dieser Vögel gibt.|据认为，这种鸟现存不到一百只。|この鳥は、残り100羽を切っていると考えられています。|이 새는 100마리도 남지 않은 것으로 여겨져요.
 grammar.1|She [objected to being treated] like a child.|Sie wehrte sich dagegen, wie ein Kind behandelt zu werden.|她不愿被当成小孩子对待，提出了抗议。|彼女は子ども扱いされることに異を唱えました。|그녀는 어린애 취급을 받는 데 반발했어요.
 grammar.1|The decision [has yet to be] announced.|Die Entscheidung ist noch nicht bekannt gegeben worden.|决定尚未公布。|決定はまだ発表されていません。|결정은 아직 발표되지 않았어요.
 grammar.1|[The introduction of] the new tax led to widespread protests.|Die Einführung der neuen Steuer führte zu breiten Protesten.|新税的出台引发了大范围的抗议。|新しい税の導入は、各地で抗議を引き起こしました。|새 세금의 도입은 광범위한 시위로 이어졌어요.
@@ -275,7 +275,7 @@ words.4|[the Industrial Revolution]|die Industrielle Revolution|工业革命|産
 words.4|[abolition]|die Abschaffung|废除|廃止|폐지
 words.4|[suffrage]|das Wahlrecht|选举权|参政権、選挙権|참정권, 선거권
 words.4|[emancipation]|die Emanzipation, die Befreiung|解放|解放|해방
-words.4|[feudal]|feudal|封建的|封建的な|봉건적인
+words.4|[feudal]|feudal, Feudal-|封建的|封建的な|봉건적인
 words.4|[medieval]|mittelalterlich|中世纪的|中世の|중세의
 words.4|[archive]|das Archiv|档案馆|公文書館、アーカイブ|기록 보관소
 words.4|[historian]|der Historiker, die Historikerin|历史学家|歴史家|역사가
@@ -455,14 +455,14 @@ talk.2|Your team missed the deadline again.|Dein Team hat die Frist schon wieder
 talk.2|Can we at least agree that the budget is too tight?|Können wir uns wenigstens darauf einigen, dass das Budget zu knapp ist?|我们至少能同意预算太紧了吧？|少なくとも、予算が厳しすぎるという点では一致できるよね？|적어도 예산이 너무 빠듯하다는 데는 동의하죠?|[On that, we agree].|Da sind wir uns einig.|这一点我们意见一致。|その点は同感です。|그 점에서는 같은 생각이에요.
 talk.2|Why do you always side with management?|Warum stellst du dich immer auf die Seite der Geschäftsleitung?|你为什么总是站在管理层那边？|どうしていつも経営陣の肩を持つの？|왜 늘 경영진 편만 들어요?|[That's hardly fair]; I've backed you many times.|Das ist nicht gerade fair; ich habe dich oft unterstützt.|这么说可不太公平，我支持过你很多次。|それはあんまりだよ。何度もあなたの味方をしてきたのに。|그건 좀 불공평해요. 제가 당신 편을 든 게 몇 번인데요.
 talk.2|So you admit you were wrong?|Du gibst also zu, dass du falschlagst?|所以你承认你错了？|じゃあ、間違っていたと認めるんだね？|그러니까 틀렸다는 걸 인정하는 거죠?|[I admit I could have handled it better].|Ich gebe zu, dass ich es besser hätte machen können.|我承认我本可以处理得更好。|もっとうまく対処できたはずだということは認めます。|더 잘 처리할 수도 있었다는 건 인정해요.
-talk.2|We lost five nil.|Wir haben fünf zu null verloren.|我们零比五输了。|0対5で負けたよ。|우리가 5 대 0으로 졌어.|[Not our finest hour], then.|Nicht gerade unsere Sternstunde also.|那可不是我们最光彩的时刻。|晴れ舞台とは言えないね。|우리 최고의 순간은 아니었네.
+talk.2|We lost five nil.|Wir haben fünf zu null verloren.|我们零比五输了。|0対5で負けたよ。|우리가 5 대 0으로 졌어.|Well, that was [not our finest hour].|Tja, das war nicht gerade unsere Sternstunde.|唉，那可不是我们最光彩的时刻。|まあ、最高の出来とは言えないね。|음, 우리 최고의 순간은 아니었네.
 talk.2|The car broke down twice on the way.|Das Auto ist unterwegs zweimal liegen geblieben.|路上车坏了两次。|途中で車が2回も故障したんだ。|가는 길에 차가 두 번이나 고장 났어.|[Sounds like a relaxing trip].|Klingt nach einer erholsamen Reise.|听起来真是一趟轻松愉快的旅行啊。|ずいぶんのんびりした旅だったみたいだね。|아주 여유로운 여행이었겠네.
 talk.2|How was camping in the rain?|Wie war das Zelten im Regen?|雨中露营怎么样？|雨の中のキャンプはどうだった？|빗속 캠핑은 어땠어?|[It had its moments].|Es hatte so seine Momente.|也有不错的时候吧。|まあ、いいときもあったよ。|그래도 좋은 순간이 있긴 했어.
 talk.2|She's won three Olympic gold medals.|Sie hat drei olympische Goldmedaillen gewonnen.|她赢过三枚奥运金牌。|彼女、オリンピックで金メダルを3つ取ったんだって。|그녀는 올림픽 금메달을 세 개나 땄어요.|[She's not bad at it], then.|Dann ist sie ja nicht schlecht darin.|那她还算可以嘛。|じゃあ、まあまあ上手なんだね。|그럼 꽤 하는 편이네요.
 talk.2|The printer's jammed again.|Der Drucker hat schon wieder Papierstau.|打印机又卡纸了。|プリンターがまた紙詰まりだよ。|프린터에 또 종이가 걸렸어.|[What a surprise].|Wer hätte das gedacht.|真是太意外了。|それは意外だね。|이거 참 놀랍네.
-talk.2|The venue has double-booked us.|Der Veranstaltungsort hat uns doppelt gebucht.|场地方把我们重复预订了。|会場がダブルブッキングしちゃったんだ。|행사장이 우리를 이중으로 예약했대.|[That's a bit of a setback].|Das ist ein kleiner Rückschlag.|这可有点麻烦了。|それはちょっとした痛手だね。|그거 좀 곤란하게 됐네.
+talk.2|The venue has double-booked us.|Der Veranstaltungsort hat uns doppelt gebucht.|场地那边把我们的时间重复订给了别人。|会場がダブルブッキングしちゃったんだ。|행사장이 우리를 이중으로 예약했대.|[That's a bit of a setback].|Das ist ein kleiner Rückschlag.|这可有点麻烦了。|それはちょっとした痛手だね。|그거 좀 곤란하게 됐네.
 talk.2|Do you like working weekends?|Arbeitest du gern am Wochenende?|你喜欢周末加班吗？|週末に働くのは好き？|주말에 일하는 거 좋아해?|[It's not exactly my idea of fun].|Das ist nicht gerade meine Vorstellung von Spaß.|这可不是我心目中的乐子。|楽しいとは言いがたいね。|내가 생각하는 재미와는 거리가 멀지.
-talk.2|My brother's new car cost a fortune.|Das neue Auto meines Bruders hat ein Vermögen gekostet.|我哥哥的新车花了一大笔钱。|兄の新しい車、すごく高かったんだ。|우리 형 새 차는 엄청 비쌌어.|[Money is clearly no object], then.|Geld spielt da wohl keine Rolle.|看来他是不差钱啊。|お金に糸目はつけないってわけだね。|돈은 문제가 안 되나 보네.
+talk.2|My brother's new car cost a fortune.|Das neue Auto meines Bruders hat ein Vermögen gekostet.|我哥哥的新车花了一大笔钱。|兄の新しい車、すごく高かったんだ。|우리 형 새 차는 엄청 비쌌어.|So [money is clearly no object].|Geld spielt da also wohl keine Rolle.|看来他是不差钱啊。|お金に糸目はつけないってわけだね。|돈은 문제가 안 되나 보네.
 talk.2|How can I help you?|Wie kann ich Ihnen helfen?|有什么可以帮您的？|どのようなご用件でしょうか？|무엇을 도와드릴까요?|[I was wondering if you could] extend the deadline.|Ich wollte fragen, ob Sie die Frist verlängern könnten.|我想问一下，您能否延长截止日期。|締め切りを延ばしていただけないかと思いまして。|혹시 마감을 연장해 주실 수 있을까 해서요.
 talk.2|Is there anything else you need?|Brauchen Sie sonst noch etwas?|您还需要什么吗？|ほかに何か必要なものはありますか？|그 밖에 필요하신 게 있나요?|[I'd be grateful if you could] send me the minutes.|Ich wäre Ihnen dankbar, wenn Sie mir das Protokoll schicken könnten.|如果您能把会议记录发给我，我将不胜感激。|議事録を送っていただけるとありがたいです。|회의록을 보내 주시면 감사하겠습니다.
 talk.2|Would you be willing to give a talk next month?|Wären Sie bereit, nächsten Monat einen Vortrag zu halten?|您愿意下个月来做个讲座吗？|来月、講演をお願いできますか？|다음 달에 강연을 해 주실 수 있을까요?|[I'd be delighted to].|Sehr gern.|我非常乐意。|喜んでお引き受けします。|기꺼이 하겠습니다.
