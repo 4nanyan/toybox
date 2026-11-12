@@ -789,6 +789,12 @@ where a German entry is missing or empty. Done: pinyin (`chinese/pinyin/data.js`
 lessons), written for German speakers (du, Duden spelling, nouns with article; mistakes: tones vs German intonation,
 b/d/g without voice, z = ds but c = German z, s always sharp, ch/j/w/ei/ie not read the German way, measure words like
 „eine Tasse Tee“, time and place before the verb, „halb neun“ = 八点半, „kein“, questions that keep the verb in place) and proofread once.
+HSK 4 has German too (words, examples, grammar, conversation, reading, goals, its hand-written part names, grammar and
+conversation lessons; mistakes such as „nicht einmal“ after the verb, the verb kept in place after 所以 where German
+says „deshalb lerne ich“, 和 never between clauses, the time word before 之前 / 之后, 互相 before the verb, 不必 vs 不要
+like „nicht müssen“ vs „nicht dürfen“, 一楼 = Erdgeschoss); its part names from shared themes (and the stage names
+„Basics“, „Going further“ of travel#1/#2, used from HSK 4 on) wait for German in `themes.py`, and 13 grammar-option
+glosses come from HSK 2-3 words, so rebuild HSK 4 once those have German.
 **To add German to the next level (HSK 2 on):** in `chinese/data/src/` add one last column `|de` to every line of
 `hsk<N>-words.txt` (a level gets German positions only when its words file has the column; then add it everywhere in
 the level), `hsk<N>-examples.txt` (`|de`), `hsk<N>-grammar.txt` (`|de|note de`), `hsk<N>-talk.txt` (lines `|A de|B de`,
@@ -1032,6 +1038,15 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-12 (UTC), German for Chinese HSK 4 (still hidden), the HSK 1 way: a last `|de` column in
+  `hsk4-words.txt` and `hsk4-examples.txt` (972 each), `|de|note de` in `hsk4-grammar.txt` (76 cards), `|A de|B de` and
+  situation names in `hsk4-talk.txt` (60 exchanges, 10 situations), `hsk4-reading.txt` (6 texts, 24 questions, part
+  name), the 10 hand-written HSK 4 part names, 27 goals, and `de` sections in `lessons/hsk4-grammar.js` (24) and
+  `hsk4-talk.js` (10), with common mistakes written for German speakers (du; Sie for staff and interviews; Duden
+  spelling; nouns with article). Proofread once (17 fixes). Node comparison against the base: every old field, row,
+  part size and card key unchanged. `missing_de.py`: HSK 4 2,495 → 43 (30 part names from shared themes, 13 glosses of
+  HSK 2-3 words; both fill in when themes.py and HSK 2-3 have German and HSK 4 is rebuilt).
 
 - 2026-11-12 (UTC), a German position for the Chinese course, and German for pinyin and HSK 1 (still hidden): German
   sits at the end of every Chinese data row (`LI` de: 4, never French's place; see **German in the Chinese course**
