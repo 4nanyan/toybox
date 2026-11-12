@@ -53,10 +53,10 @@ NAMES = {
     'g-core': ('Core patterns', 'Structures essentielles', '核心句型', '基本の文型', '핵심 문형', 'Grundlegende Muster'),
     'g-more': ('More patterns and nuance', 'Plus de structures et de nuances', '更多句型与语气', '文型とニュアンス', '더 많은 문형과 뉘앙스', 'Weitere Muster und Nuancen'),
     # Idioms
-    'cy-effort': ('Effort, study and success', 'Effort, étude et réussite', '努力、学习与成功', '努力・学び・成功', '노력, 공부, 성공'),
-    'cy-people': ('People, feelings and relationships', 'Gens, sentiments et relations', '人、情感与关系', '人・気持ち・人間関係', '사람, 감정, 관계'),
-    'cy-wisdom': ('Situations and wisdom', 'Situations et sagesse', '处境与智慧', '状況と知恵', '상황과 지혜'),
-    'cy-sayings': ('Everyday sayings and slang', 'Dictons et argot du quotidien', '日常俗语和口语', '日常のことわざと口語', '일상 속담과 구어'),
+    'cy-effort': ('Effort, study and success', 'Effort, étude et réussite', '努力、学习与成功', '努力・学び・成功', '노력, 공부, 성공', 'Fleiß, Lernen und Erfolg'),
+    'cy-people': ('People, feelings and relationships', 'Gens, sentiments et relations', '人、情感与关系', '人・気持ち・人間関係', '사람, 감정, 관계', 'Menschen, Gefühle und Beziehungen'),
+    'cy-wisdom': ('Situations and wisdom', 'Situations et sagesse', '处境与智慧', '状況と知恵', '상황과 지혜', 'Lebenslagen und Weisheit'),
+    'cy-sayings': ('Everyday sayings and slang', 'Dictons et argot du quotidien', '日常俗语和口语', '日常のことわざと口語', '일상 속담과 구어', 'Alltagssprüche und Umgangssprache'),
 }
 LANGS = ('en', 'fr', 'zh-Hans', 'ja', 'ko', 'de')
 
