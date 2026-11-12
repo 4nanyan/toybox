@@ -16,7 +16,7 @@ dictation, goals, spaced review):
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
 | English | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| French | Sounds and spelling; A1; A2 (C2 sentences from before) | B1 |
+| French | Sounds and spelling; A1; A2; B1 (C2 sentences from before) | B2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3; JLPT N2; JLPT N1 (top level) | Idioms, everyday and work steps (coming soon) |
 
 Content is written in parallel per level and proofread once in a separate pass before or right after it goes
@@ -1037,7 +1037,23 @@ lessons and notes where useful. French is not a UI language: from A2 on the sour
   per reader's language, talk 5 and 6, words 3 each), a note for every grammar and talk row, a goal for every part.
   Proofread once (10 fixes) before going live; check_content: 24 gap hints of the usual kind (short replies such as
   Oui, [...] where another key phrase also fits; the A line and translation decide) and les yeux quoted in three
-  CJK glosses (on purpose). Next for French: B1.
+  CJK glosses (on purpose).
+- B1 (`french/b1/`, `sentences/src/fr-b1*.txt`, live 2026-11-12): words 6 x 50 (work and careers; media, technology and
+  the internet; society, politics and the environment; culture, the arts and free time; health, feelings and
+  relationships; B1 verbs, linking words and expressions; no word of the A1 or A2 word parts repeats), grammar 2 x 40
+  (present subjunctive forms, il faut que, vouloir / préférer que, feelings, doubt and importance, pour que, bien que,
+  avant que; conditional forms, polite requests, wishes, advice and suggestions, si + imparfait -> conditionnel, et si
+  on…?; plus-que-parfait, reported speech in the present and the past with the tense shifts, dont / ce qui / ce que /
+  ce dont, lequel after a preposition, celui and le mien, gérondif, passive, futur antérieur, pourtant / cependant /
+  donc / puisque / alors que), talk 2 x 30 (opinions, agreeing and disagreeing, complaints and claims, booking and
+  seeing the doctor, travel problems; meetings, work emails, anecdotes, feelings and wishes, suggestions), reading (6
+  texts of 192-211 words with 4 questions in French each, the last one an inference question: opinion column, short
+  story, work email, local news, film review, advice column), lessons for every part (grammar 9 and 10 sections with
+  tables of at most 3 columns and common mistakes per reader's language, talk 5 each, words 3 each), a note for every
+  grammar and talk row, a goal for every part. Step description: the subjunctive, complaints, work, society.
+  Proofread once (21 fixes) before going live; check_content: 6 hints, all Madame, Monsieur and Cordialement quoted in
+  the CJK translations of two email replies (on purpose). Rows of the ordering exercise must not contain « »: the
+  guillemets become word tiles of their own. Next for French: B2.
 
 ## Resuming in a new session
 
@@ -1089,6 +1105,21 @@ continue the next unfinished step." Update the tables above when a step goes liv
   Node comparison against the base: no existing field, row, part size or card key changed; HSK 2-6, chengyu and spoken
   rebuild byte for byte. `missing_de.py`: pinyin 189 → 0, HSK 1 960 → 0, character notes 65 → 0. Proofread once.
 
+- 2026-11-12 (UTC), French B1 written, proofread (21 fixes) and live (`french/b1/`; see the French section):
+  `@cols fr en de zh-Hans ja ko`, `<b>` in lessons for French only (66 bold runs around English, German or CJK words
+  unwrapped before the proofread), step description in every UI language, DATA_V / SENT_V know fr-b1, the level
+  test's sentences data `?v=` bumped, shared/hant.js regenerated with OpenCC 1.4.2, shared/toybox.js and
+  shared/hant.js `?v=` bumped everywhere. Fixes: a Japanese translation that said "needn't" for "mustn't", a doubled
+  にとって, word glosses that two cards shared (alors que / tandis que, en revanche / par contre, d'ailleurs / au
+  fait, se rendre compte / s'apercevoir, le spectacle / la séance in German), 尊敬 for le respect, a German Konjunktiv
+  and a Korean tense, an overclaim on the Journées du patrimoine in five languages, and zh-Hans rewordings for the
+  Taiwan step (视频会议, 网上买, 电脑文件 / 这个文件). Found by the browser test and fixed: two email replies whose
+  guillemets « » became separate tiles in the ordering exercise (now Commencez par Madame, Monsieur / Terminez par
+  Cordialement). Tested in Chromium (390 x 844, en, zh-Hans, zh-Hant, ja, ko): home, course and level pages (11 parts,
+  no coming-soon note), every part (lesson with folds open, card deck, practice answered from the data: 40 answers per
+  part in English with typing and ordering, 16 in the other languages), review with 10 seeded B1 items, the level
+  test through B1 (A1, A2 and B1 passed); no console errors, nothing wider than the screen, no simplified text on
+  zh-Hant pages.
 - 2026-11-12 (UTC), German for the French course's sounds and A1 (still hidden): `sentences/src/fr-sounds*.txt` and
   `sentences/src/fr-a1*.txt`, written before German, have a `de` column right after `en` (`@cols fr en de zh-Hans ja
   ko`; French is the taught column and stays the source), German part names, goals, notes, lesson sections and reading
@@ -1406,7 +1437,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C2 (complete), English to C2 (complete), Japanese to N1 (complete), Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
+Live so far: Spanish to C2 (complete), English to C2 (complete), Japanese to N1 (complete), Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6), French sounds and A1-B1.
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
@@ -1528,7 +1559,7 @@ from the level's `soon` and add `reading: [24]` to its parts; a `zh-hsk<N> readi
 - Spanish B2, C1, C2 (CEFR; Spain's Spanish with Latin American notes).
 - Korean: the TOPIK levels are complete (TOPIK 6 live 2026-11-12); next, if wanted, the Korean idioms and everyday steps.
 - Chinese: example sentences for HSK 1-6 are done; later HSK 7-9.
-- Paused for the other courses: French A1 proofread (French A2 is live, B1 being written; the Japanese JLPT levels are complete).
+- Paused for the other courses: French A1 proofread (French B1 is live, next B2; the Japanese JLPT levels are complete).
 
 Level briefs used so far (B1 and TOPIK 3 drafts followed them): words 6 parts of about 50 on the level's themes;
 grammar 2 x 40 on the level's official points; talk 2 x 30 on everyday and work situations; reading 6 texts with 4
