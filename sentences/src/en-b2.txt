@@ -18,19 +18,19 @@ grammar.1|His hands were dirty because he [had been fixing] the car.|Seine Händ
 grammar.1|By the time the police arrived, the thieves [had disappeared].|Als die Polizei ankam, waren die Diebe schon verschwunden.|等警察赶到的时候，小偷已经不见了。|警察が着いたころには、泥棒たちはもう姿を消していました。|경찰이 도착했을 무렵 도둑들은 이미 사라지고 없었어요.
 grammar.1|I [was just about to] leave when the phone rang.|Ich wollte gerade gehen, als das Telefon klingelte.|我正要走，电话就响了。|ちょうど出かけようとしたとき、電話が鳴りました。|막 나가려던 참에 전화가 울렸어요.
 grammar.1|We [hadn't been waiting] long when the doors opened.|Wir hatten noch nicht lange gewartet, als die Türen aufgingen.|我们没等多久，门就开了。|それほど待たないうちに、ドアが開きました。|오래 기다리지도 않았는데 문이 열렸어요.
-grammar.1|[How long had you been living] in Rome before you met her?|Wie lange hattest du schon in Rom gewohnt, bevor du sie kennengelernt hast?|你认识她之前，在罗马住了多久了？|彼女に出会う前、ローマにどのくらい住んでいたの？|그녀를 만나기 전에 로마에서 얼마나 살고 있었어?
+grammar.1|[How long had you been living] in Rome before you met her?|Wie lange hattest du schon in Rom gewohnt, bevor du sie kennengelernt hast?|你认识她之前，在罗马住了多久了？|彼女に出会う前、ローマにどのくらい住んでいたの？|그녀를 만나기 전에 로마에 산 지 얼마나 됐었어?
 grammar.1|This time tomorrow [I'll be lying] on a beach.|Morgen um diese Zeit liege ich am Strand.|明天这个时候，我正躺在沙滩上呢。|明日の今ごろは、ビーチで寝そべっているでしょう。|내일 이맘때면 해변에 누워 있을 거예요.
 grammar.1|Don't call at eight; [we'll be having] dinner.|Ruf nicht um acht an, da essen wir gerade zu Abend.|别八点打电话，那时我们正在吃晚饭。|8時には電話しないで。夕食の最中だから。|8시에는 전화하지 마. 그때 저녁 먹고 있을 거야.
 grammar.1|[Will you be using] the car this evening?|Brauchst du heute Abend das Auto?|你今晚要用车吗？|今晩、車を使う予定はある？|오늘 저녁에 차 쓸 거야?
 grammar.1|By the end of the year, we [will have finished] the new bridge.|Bis Ende des Jahres werden wir die neue Brücke fertiggestellt haben.|到今年年底，我们就会建好那座新桥了。|年末までには、新しい橋を完成させているでしょう。|연말까지는 새 다리를 다 지어 놓았을 거예요.
 grammar.1|She [won't have arrived] by then.|Bis dahin wird sie noch nicht angekommen sein.|到那时她还到不了。|その時までには、彼女はまだ着いていないでしょう。|그때까지 그녀는 아직 도착하지 않았을 거예요.
-grammar.1|Next month I [will have been working] here for five years.|Nächsten Monat arbeite ich seit fünf Jahren hier.|到下个月，我就在这里工作满五年了。|来月で、ここで働いて5年になります。|다음 달이면 여기서 일한 지 5년이 돼요.
+grammar.1|Next month I [will have been working] here for five years.|Nächsten Monat arbeite ich schon fünf Jahre hier.|到下个月，我就在这里工作满五年了。|来月で、ここで働いて5年になります。|다음 달이면 여기서 일한 지 5년이 돼요.
 grammar.1|If we [had left] earlier, we would have caught the train.|Wenn wir früher losgefahren wären, hätten wir den Zug erwischt.|要是我们早点儿出发，就赶上火车了。|もっと早く出ていれば、電車に間に合ったのに。|더 일찍 출발했더라면 기차를 탈 수 있었을 텐데.
 grammar.1|If you had told me, I [would have helped] you.|Wenn du es mir gesagt hättest, hätte ich dir geholfen.|你要是告诉了我，我就会帮你了。|言ってくれていたら、手伝ったのに。|나한테 말했더라면 도와줬을 텐데.
 grammar.1|She [wouldn't have passed] if she hadn't studied so hard.|Sie hätte nicht bestanden, wenn sie nicht so viel gelernt hätte.|要不是她那么用功，她就考不过了。|あんなに一生懸命勉強していなかったら、彼女は合格していなかったでしょう。|그렇게 열심히 공부하지 않았다면 그녀는 합격하지 못했을 거예요.
-grammar.1|[What would you have done] if you'd missed the flight?|Was hättest du gemacht, wenn du den Flug verpasst hättest?|要是你错过了航班，你会怎么办？|もし飛行機に乗り遅れていたら、どうしていた？|비행기를 놓쳤다면 어떻게 했을 거야?
+grammar.1|[What would you have done] if you'd missed the flight?|Was hättest du gemacht, wenn du den Flug verpasst hättest?|要是当时你错过了航班，你会怎么办？|もし飛行機に乗り遅れていたら、どうしていた？|비행기를 놓쳤다면 어떻게 했을 거야?
 grammar.1|If I had taken that job, I [would be living] in Berlin now.|Wenn ich die Stelle angenommen hätte, würde ich jetzt in Berlin leben.|要是我当初接受了那份工作，现在就住在柏林了。|あの仕事を引き受けていたら、今ごろベルリンに住んでいるでしょう。|그 일자리를 받아들였다면 지금쯤 베를린에 살고 있을 거예요.
-grammar.1|If he [weren't so stubborn], he would have apologised.|Wenn er nicht so stur wäre, hätte er sich entschuldigt.|他要不是那么固执，早就道歉了。|彼があんなに頑固でなければ、謝っていたでしょう。|그가 그렇게 고집이 세지 않았다면 사과했을 거예요.
+grammar.1|If he [weren't so stubborn], he would have apologised.|Wenn er nicht so stur wäre, hätte er sich entschuldigt.|他要不是那么固执，早就道歉了。|彼があんなに頑固でなければ、謝っていたでしょう。|그가 그렇게 고집이 센 사람이 아니라면 벌써 사과했을 거예요.
 grammar.1|If you'd listened to me, we [wouldn't be] lost now.|Wenn du auf mich gehört hättest, hätten wir uns jetzt nicht verlaufen.|你要是听了我的话，我们现在就不会迷路了。|私の言うことを聞いていたら、今ごろ道に迷っていなかったのに。|내 말을 들었으면 지금 길을 잃지 않았을 텐데.
 grammar.1|I [wish I had studied] harder at school.|Ich wünschte, ich hätte in der Schule mehr gelernt.|真后悔上学的时候没更用功。|学生時代にもっと勉強しておけばよかった。|학교 다닐 때 더 열심히 공부했더라면 좋았을 텐데.
 grammar.1|[If only] I hadn't said that!|Hätte ich das bloß nicht gesagt!|我要是没说那句话就好了！|あんなこと言わなければよかった！|그 말만 안 했더라면!
@@ -61,7 +61,7 @@ talk.1|Are you for or against the new law?|Bist du für oder gegen das neue Gese
 talk.1|Everyone agrees the old system didn't work.|Alle sind sich einig, dass das alte System nicht funktioniert hat.|大家都同意旧制度行不通。|古い制度がうまくいかなかったことは、みんな認めているよ。|예전 제도가 제대로 안 됐다는 데는 모두 동의해요.|[I'd go along with that] up to a point.|Bis zu einem gewissen Punkt würde ich da mitgehen.|在一定程度上我同意这个说法。|ある程度までは、その意見に賛成だな。|어느 정도까지는 저도 그 말에 동의해요.
 talk.1|What's your main argument against it?|Was ist dein Hauptargument dagegen?|你反对的主要理由是什么？|反対するいちばんの理由は何？|반대하는 가장 큰 이유가 뭐예요?|[The main thing is] the cost.|Das Wichtigste sind die Kosten.|最主要的是成本。|一番は費用だね。|가장 큰 건 비용이에요.
 talk.1|We can offer you a five per cent discount.|Wir können Ihnen fünf Prozent Rabatt anbieten.|我们可以给您百分之五的折扣。|5パーセントの値引きができます。|5퍼센트 할인해 드릴 수 있습니다.|[Could you go any higher]?|Ginge es noch etwas mehr?|还能再多给一点儿吗？|もう少し上げていただけませんか。|조금 더 해 주실 수는 없나요?
-talk.1|The price is final, I'm afraid.|Der Preis ist leider endgültig.|恐怕价格不能再变了。|申し訳ありませんが、価格はこれで最終です。|죄송하지만 가격은 더 이상 조정이 안 됩니다.|[In that case], could you include delivery?|In dem Fall, könnten Sie die Lieferung mit einschließen?|那样的话，能包送货吗？|それでしたら、配送料込みにしていただけますか。|그렇다면 배송비를 포함해 주실 수 있나요?
+talk.1|The price is final, I'm afraid.|Der Preis ist leider endgültig.|恐怕价格不能再变了。|申し訳ありませんが、価格はこれで最終です。|죄송하지만 가격은 더 이상 조정이 안 됩니다.|[In that case], could you include delivery?|Könnten Sie in dem Fall die Lieferung mit einschließen?|那样的话，能包送货吗？|それでしたら、配送料込みにしていただけますか。|그렇다면 배송비를 포함해 주실 수 있나요?
 talk.1|We need the goods by the end of the month.|Wir brauchen die Ware bis Ende des Monats.|我们月底前需要拿到货。|月末までに品物が必要です。|월말까지 물건이 필요합니다.|[That should be possible] if you order this week.|Das dürfte möglich sein, wenn Sie diese Woche bestellen.|如果您这周下单，应该没问题。|今週ご注文いただければ、可能だと思います。|이번 주에 주문하시면 가능할 겁니다.
 talk.1|What if we paid in advance?|Und wenn wir im Voraus zahlen würden?|如果我们提前付款呢？|前払いにしたらどうでしょう？|저희가 선불로 지급하면 어떨까요?|[We could meet you halfway] on the price.|Dann könnten wir Ihnen beim Preis entgegenkommen.|那价格上我们可以各让一步。|それなら、価格で歩み寄れます。|그렇다면 가격을 절충해 드릴 수 있습니다.
 talk.1|So, do we have a deal?|Also, sind wir uns einig?|那么，我们成交了吗？|では、これで決まりですか。|그럼 거래 성사된 건가요?|[Let me sleep on it].|Lassen Sie mich eine Nacht darüber schlafen.|让我考虑一晚再说。|一晩考えさせてください。|하룻밤 생각해 볼게요.
@@ -194,7 +194,7 @@ words.2|[toxic]|giftig|有毒的|有毒な|유독한
 words.2|[conservation]|der Naturschutz|自然保护|自然保護|자연 보호
 words.2|[heatwave]|die Hitzewelle|热浪|熱波|폭염
 words.2|[sea level]|der Meeresspiegel|海平面|海面（の高さ）|해수면
-words.2|[carbon-neutral]|klimaneutral|碳中和的|カーボンニュートラルの|탄소 중립의
+words.2|[carbon-neutral]|CO₂-neutral, klimaneutral|碳中和的|カーボンニュートラルの|탄소 중립의
 words.2|[wildfire]|der Waldbrand|山火，野火|山火事|산불
 words.3|[parliament]|das Parlament|议会|議会、国会|의회
 words.3|[democracy]|die Demokratie|民主，民主制度|民主主義|민주주의
@@ -440,7 +440,7 @@ grammar.2|Tom loves sport, [whereas] I prefer reading.|Tom liebt Sport, während
 grammar.2|The plan was risky. [Nevertheless], we decided to try it.|Der Plan war riskant. Trotzdem beschlossen wir, es zu versuchen.|这个计划有风险。尽管如此，我们还是决定试一试。|その計画は危険でした。それでも、私たちはやってみることにしました。|그 계획은 위험했어요. 그럼에도 불구하고 우리는 해 보기로 했어요.
 grammar.2|You can borrow my car, [provided that] you fill it up.|Du kannst mein Auto leihen, vorausgesetzt, du tankst es voll.|你可以借我的车，前提是你得把油加满。|ガソリンを満タンにしてくれるなら、車を貸してあげるよ。|기름을 가득 채워 준다면 내 차를 빌려줘도 돼.
 grammar.2|[Even if] it rains, the match will go ahead.|Selbst wenn es regnet, findet das Spiel statt.|即使下雨，比赛也会照常进行。|たとえ雨が降っても、試合は行われます。|비가 와도 경기는 예정대로 열려요.
-talk.2|The room's full. Are you ready?|Der Raum ist voll. Bist du bereit?|会议室坐满了。你准备好了吗？|会場はいっぱいだよ。準備はいい？|회의실이 꽉 찼어요. 준비됐어요?|[Good morning, everyone], and thank you for coming.|Guten Morgen zusammen, und danke, dass Sie gekommen sind.|大家早上好，感谢各位的到来。|皆さん、おはようございます。お越しいただきありがとうございます。|여러분, 안녕하세요. 와 주셔서 감사합니다.
+talk.2|Everyone's here. Over to you.|Alle sind da. Du bist dran.|大家都到齐了，该你了。|みんなそろったよ。じゃあ、どうぞ。|다 모였어요. 시작하세요.|[Good morning, everyone], and thank you for coming.|Guten Morgen zusammen, und danke, dass Sie gekommen sind.|大家早上好，感谢各位的到来。|皆さん、おはようございます。お越しいただきありがとうございます。|여러분, 안녕하세요. 와 주셔서 감사합니다.
 talk.2|How will you structure the talk?|Wie wirst du den Vortrag aufbauen?|你的演讲打算怎么安排？|発表はどんな構成にするの？|발표를 어떻게 구성할 거예요?|[I've divided my talk into] three parts.|Ich habe meinen Vortrag in drei Teile gegliedert.|我把演讲分成了三个部分。|発表を三つのパートに分けました。|발표를 세 부분으로 나눴어요.
 talk.2|What's the first thing you'll talk about?|Worüber sprichst du zuerst?|你首先要讲什么？|最初は何について話すの？|먼저 뭘 이야기할 거예요?|[To begin with], I'll look at last year's figures.|Zunächst schaue ich mir die Zahlen vom letzten Jahr an.|首先，我会看一下去年的数据。|まず、昨年の数字を見ていきます。|우선 작년 수치를 살펴볼게요.
 talk.2|What does this chart show?|Was zeigt dieses Diagramm?|这张图表说明了什么？|このグラフは何を示していますか。|이 차트는 뭘 보여 주나요?|[As you can see], sales rose sharply in March.|Wie Sie sehen, sind die Verkäufe im März stark gestiegen.|大家可以看到，三月份销售额大幅上升。|ご覧のとおり、3月に売り上げが急増しました。|보시다시피 3월에 매출이 급격히 늘었습니다.
