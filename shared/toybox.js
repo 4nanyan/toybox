@@ -596,8 +596,7 @@
         },
         {
           id: 'hsk5', href: 'chinese/hsk5/',
-          soon: ['examples'],
-          parts: makeParts('chinese/study/', 'zh-hsk5', { words: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], grammar: [30, 41], talk: [30, 30], typing: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], reading: [24] }),
+          parts: makeParts('chinese/study/', 'zh-hsk5', { words: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], grammar: [30, 41], examples: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], talk: [30, 30], typing: [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34], reading: [24] }),
           name: { en: 'HSK 5', fr: 'HSK 5', 'zh-Hans': 'HSK 5级', ja: 'HSK 5級', ko: 'HSK 5급', de: 'HSK 5' },
           desc: { en: 'Upper intermediate · debate, abstract topics, long texts', fr: 'Intermédiaire avancé · débats, sujets abstraits, textes longs', 'zh-Hans': '中高级 · 辩论、抽象话题、长文', ja: '中上級 · 議論、抽象的な話題、長文', ko: '중상급 · 토론, 추상적 주제, 긴 글', de: 'Obere Mittelstufe · Debatten, abstrakte Themen, lange Texte' }
         },
