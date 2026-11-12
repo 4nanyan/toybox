@@ -15,7 +15,7 @@ dictation, goals, spaced review):
 | Chinese | Pinyin; HSK 1 (all parts, word notes); HSK 2-6 (+ lessons, reading); typing for HSK 1-6; example sentences for HSK 1-6 | HSK 7-9 later |
 | Korean | Hangul + batchim; TOPIK 1; TOPIK 2; TOPIK 3; TOPIK 4; TOPIK 5; TOPIK 6 (top level) | Idioms and sayings, everyday and screen (coming soon) |
 | Spanish | Sounds and spelling; A1; A2; B1; B2; C1; C2 (complete) | – |
-| English | Sounds and spelling; A1; A2; B1; B2 (C2 sentences from before) | C1 |
+| English | Sounds and spelling; A1; A2; B1; B2; C1 (C2 sentences from before) | C2 words |
 | French | Sounds and spelling; A1 (C2 sentences from before) | A2 |
 | Japanese | Hiragana Studio + voiced sounds, combinations, katakana; JLPT N5; JLPT N4; JLPT N3 | N2 |
 
@@ -937,6 +937,36 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), English C1 live (`english/c1/`, `sentences/src/en-c1*.txt`): words 6 x 50 (academic and professional
+  language; economy, finance and law; science, health and the environment; politics, history and society; arts,
+  culture and media; C1 abstract verbs, nuanced adjectives, collocations and idioms; no word of the A1-B2 word parts
+  repeats, nor a word of the C2 examples part), grammar 2 x 40 (inversion after no sooner / hardly / little / under no
+  circumstances / not until / only when / at no time / nor, the subjunctive after essential / recommend / request,
+  were it not for / should you / had + participle, be it, far be it from me, mixed and implied conditionals with but
+  for / without / otherwise / supposing / assuming / in the event of, the reporting passive (is alleged to have),
+  has yet to be, nominalisation, needn't have vs didn't need to, be bound to, be to, may well, might have as a
+  reproach; ellipsis and substitution with so / not / do so / one / bare to, fronting, clefts, whereby / in which case
+  / all of whom / the findings of which / which is why, participle and absolute clauses, hedging (it would appear,
+  seem to suggest, arguably, there is some evidence), admittedly / that said / by and large, be due to / be on the
+  verge of / be set to / be poised to / was going to / future in the past), talk 2 x 30 (formal debate, negotiation,
+  academic presentations and questions, persuading; tactful criticism, handling disagreement, irony and
+  understatement, formal requests), reading (6 texts of 313-331 words, 24 questions on details, implication,
+  attitude, purpose and tone: an opinion essay on the four-day week, a science feature on the gut microbiome, an
+  ironic short story, an exhibition review, a history of London coffee houses, an interview on rewilding), lessons
+  for every part (grammar 10 + 9 sections with tables of at most 3 columns and common mistakes per reader's language
+  including German, talk 6 + 5, words 3 each), a note for all 140 grammar and talk rows, a goal for every part.
+  Proofread once (19 fixes: six lesson claims made accurate (recommend + object + to, advocate for, what … is / are,
+  leading article, notorisch, wanted to vs were going to); two lesson asides rewritten (one turned into nonsense by
+  the Taiwan step's 项目 -> 專案, one Japanese aside off the point); a Chinese gloss list that the Taiwan step turned
+  into 資料、資料; litotes in Chinese (曲言法); five translations (two Japanese, one German, two Chinese) and a German
+  grammar slip; a hedging table whose two columns did not match; and, from the content checker, three ", then."
+  replies that made each other's gap sentences and a German gloss equal to the English). Content checker: 0 findings. The step's
+  description now names academic English, negotiation, law and the arts. Tested in Chromium (390 x 844, zh-Hans,
+  zh-Hant, ja, ko): level and course pages, every part (lesson with folds open, card deck, three practice answers),
+  review with seeded C1 items, the level test through C1; no console errors, nothing wider than the screen, no
+  simplified text left on zh-Hant pages. Next for English: C2 words (the C2 grammar, talk, examples and reading are
+  live from before).
+
 - 2026-11-12 (UTC), English B2 live (`english/b2/`, `sentences/src/en-b2*.txt`): words 6 x 50 (business, work and money;
   science, technology and the environment; politics, law and society; media, arts and culture; psychology, health and
   relationships; B2 abstract verbs, collocations, phrasal verbs and connectors; no word of the A1-B1 word parts repeats),
@@ -1101,7 +1131,7 @@ each level as in the handoff below (complete, proofread, go live with golive.py,
 Lesson bold text: shared/study.js `paras` gives a `<b>` the taught language's `lang` unless it is only Chinese characters in a
 course that does not teach Chinese or Japanese (then it is the reader's own gloss and converts on 中文（繁體） pages).
 
-Live so far: Spanish to C1, English to B2, Japanese to N3, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
+Live so far: Spanish to C2 (complete), English to C1, Japanese to N3, Korean to TOPIK 6 (complete), Chinese HSK 1-6 (lessons, reading; examples HSK 1-6).
 
 ### Language plan (2026-11-11, UTC): what earns the most
 
