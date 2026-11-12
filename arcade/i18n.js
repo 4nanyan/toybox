@@ -3,7 +3,7 @@
 window.ARCADE_I18N = {
   // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
-    { id: 'de', name: 'Deutsch', hidden: true },
+    { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'zh-Hant', name: '中文（繁體）' },

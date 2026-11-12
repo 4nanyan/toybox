@@ -2,7 +2,7 @@
 window.I18N = {
   // de: prepared, not offered yet (hidden: true; ROADMAP.md, Language plan)
   langs: [
-    { id: 'de', name: 'Deutsch', hidden: true },
+    { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },
     { id: 'ja', name: '日本語' },
     { id: 'ko', name: '한국어' }

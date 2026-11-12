@@ -840,7 +840,7 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-11.25"></script>
+  <script src="i18n.js?v=2026-11-12.1"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script>
   (() => {
@@ -1072,7 +1072,7 @@
       de.style.visibility = 'hidden';
       const s = document.createElement('script');
       s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-12.58';
+      s.src = '../shared/hant.js?v=2026-11-12.59';
       s.onload = s.onerror = show;
       setTimeout(show, 4000);
       document.head.appendChild(s);
@@ -1498,7 +1498,7 @@
     // Topic names of the sentence parts come from the sentence app's own translations
     let KIND_NAMES = null;
     async function loadKindNames() {
-      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-11.21', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
+      try { const v = window.I18N || await loadScript('../sentences/i18n.js?v=2026-11-12.1', 'I18N'); KIND_NAMES = v && v.ui; } catch (e) {}
     }
     function topicName(t, topic) {
       if (!topic) return '';

@@ -12,7 +12,7 @@
   // The same entry sits in every page's language list (ROADMAP.md, Language plan): remove `hidden: true` from all of
   // them at once to turn German on.
   const LANGS = [
-    { id: 'de', name: 'Deutsch', hidden: true },
+    { id: 'de', name: 'Deutsch' },
     { id: 'en', name: 'English' },
     { id: 'zh-Hans', name: '中文（简体）' },
     { id: 'zh-Hant', name: '中文（繁體）' },

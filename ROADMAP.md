@@ -1519,14 +1519,12 @@ factor.
      goals, part titles, reading texts); the English course, which has no English column, shows its first other
      language (French) for sentences, notes and lessons (its part titles and goals have English), and the lang
      attribute of a translation names the language actually shown.
-     **The switch:** German sits first in every language list with `hidden: true`, which keeps it out of the picker
-     and out of detection (a de browser or a saved `de` gets English): `{ id: 'de', name: 'Deutsch', hidden: true }`
-     in shared/toybox.js (LANGS) and in sentences/, chinese/study/, review/, hangul/, hiragana/ and arcade/ i18n.js;
-     `hidden: ['de']` in placement/i18n.js; `data-hidden` on the Deutsch option in privacy/index.html. To turn German
-     on, remove all three forms at once (search for `Deutsch`), bump `?v=` of the changed files, and test. When shown
-     the order is Deutsch, English, 中文（简体）, 中文（繁體）, 日本語, 한국어; English stays the default (pages that fall
+     **The switch (German on since 2026-11-12, UTC):** German sits first in every language list. A language can be
+     hidden again with `hidden: true` on its entry in shared/toybox.js (LANGS) and in sentences/, chinese/study/,
+     review/, hangul/, hiragana/ and arcade/ i18n.js, its id in `hidden` in placement/i18n.js and `data-hidden` on
+     its option in privacy/index.html (all at once, then bump `?v=`). Shown, the order is Deutsch, English, 中文（简体）, 中文（繁體）, 日本語, 한국어; English stays the default (pages that fall
      back to the first language pick English, or 中文（简体） in the English course, never Deutsch). Every live level has its German
-     content since 2026-11-12 (missing_de.py lists only unused old sets); German can be turned on once the owner decides.
+     content since 2026-11-12 (missing_de.py lists only unused old sets); German was turned on the same day.
      **German still missing** (`python3 shared/tools/missing_de.py`, per level; `--total` per course): texts of
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
