@@ -213,6 +213,8 @@ grouped by situation. No exam names are used.
   `de` column next to `fr` on 2026-11-12 (`@cols en fr de zh-Hans ja ko`, `@names en fr de zh-Hans ja ko`), and so
   did the C2 shared with the French course (`sentences/src/c2.txt` now declares `@cols en fr de zh-Hans ja ko`,
   `@taught en fr`, `@names en fr de zh-Hans ja ko`; the data gained `cols`, which every reader of it already uses).
+  The French course's sounds and A1 (`@cols fr en zh-Hans ja ko`) got their `de` column right after `en` on
+  2026-11-12 (`@cols fr en de zh-Hans ja ko`), so the live French course has German throughout.
   The app shows "Why learn this / When you finish, you can" on top of the list and "Now you can" on the finish
   screen; the level page shows the can-do line under each part (`SENT_PARTS`, a block build.py writes into
   shared/toybox.js, with the part names). C2 has goals for all six parts. Chinese has goals for pinyin, every grammar and conversation part of HSK 1-6,
@@ -941,6 +943,19 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), German for the French course's sounds and A1 (still hidden): `sentences/src/fr-sounds*.txt` and
+  `sentences/src/fr-a1*.txt`, written before German, have a `de` column right after `en` (`@cols fr en de zh-Hans ja
+  ko`; French is the taught column and stays the source), German part names, goals, notes, lesson sections and reading
+  texts. Lessons are written for German speakers: the French u is the German ü and ou the German u, eu is ö, ai/ei/au/
+  eau/oi are never read the German way, nasal vowels without „ng“, the r stays a consonant at the end of a syllable,
+  no glottal stop before liaison, voiced and voiceless s, gender mismatches (la table / der Tisch, le soleil / die
+  Sonne, no neuter), the partitive where German has no article, passé composé built like the Perfekt but with the
+  participle right after the helper, être vs sein (j'ai été, j'ai couru), halb vier = trois heures et demie, jouer
+  à / de. Register du (Sie where the scene is formal), Duden spelling, word glosses with their German article and the
+  French gender of l' nouns as (m.) / (f.). Row order, card keys, part sizes and every other column unchanged (node
+  comparison against the base). Proofread once (16 fixes). `missing_de.py`: French 878 (A1 764, sounds 114) → 0, so
+  every live level outside Chinese has German; German stays switched off.
+
 - 2026-11-12 (UTC), German for the Japanese course: the kana step (`sentences/src/ja-kana*.txt`) and JLPT N5
   (`sentences/src/ja-n5*.txt`) have a `de` column (`@cols ja en fr de zh-Hans ko`; French kept), German part names,
   goals, notes, lesson sections (common mistakes written for German speakers: Hepburn z is a voiced s, not German z;
@@ -1236,9 +1251,9 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 0, Korean 0, English 0 and Japanese 0 (their older levels, and the C2 file
-     shared by English and French, got German on 2026-11-12; French columns kept), French 878 (A1 764, sounds 114);
-     levels from English A2, Spanish B2, TOPIK 4 and Japanese N4 on were written with German. Chinese counts
+     spoken 157, character notes 65), Spanish 0, Korean 0, English 0, Japanese 0 and French 0 (their older levels, and
+     the C2 file shared by English and French, got German on 2026-11-12; French columns kept; French sounds and A1 had
+     878: A1 764, sounds 114); levels from English A2, Spanish B2, TOPIK 4 and Japanese N4 on were written with German. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
