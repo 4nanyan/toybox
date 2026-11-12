@@ -3,11 +3,15 @@
 Usage (from the repo root): python3 chinese/tools/check_examples.py <N> <chunk file> <first> <last>
 <first> and <last> are word positions (from 1) in chinese/data/src/hsk<N>-words.txt, counting word lines only
 (not comments or "=== part" lines). The chunk must have one line per word in that range, in order:
-word|sentence|en|fr|ja|ko, the word exactly once in its sentence. Lines starting with # are ignored.
+word|sentence|en|fr|ja|ko, the word exactly once in its sentence
+(a paired word, 越…越… or 一边…一边…, twice: the first becomes the blank). Lines starting with # are ignored.
 Also lists words in each sentence that are not in HSK 1-N (a rough check by longest match on the word lists).
 Writes nothing.
 """
 import sys
+
+# Words used only in pairs (越…越…, 一边…一边…): the sentence has both, the first becomes the blank
+PAIRED = {'越', '一边'}
 
 n, path, first, last = int(sys.argv[1]), sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 SP = 'chinese/data/src/'
@@ -25,8 +29,8 @@ for i, (r, w) in enumerate(zip(rows, want)):
         continue
     if r[0] != w:
         errors.append(f'{pos}: word is {r[0]}, expected {w}')
-    if r[1].count(r[0]) != 1:
-        errors.append(f'{pos}: {r[0]} must appear exactly once in {r[1]}')
+    if r[1].count(r[0]) != (2 if r[0] in PAIRED else 1):
+        errors.append(f'{pos}: {r[0]} must appear exactly once (a paired word twice) in {r[1]}')
 known = set()
 for k in range(1, n + 1):
     known |= {l.split('|')[0] for l in open(SP + f'hsk{k}-words.txt', encoding='utf-8')
