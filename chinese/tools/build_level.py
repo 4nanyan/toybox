@@ -239,6 +239,11 @@ if os.path.exists(ep):
         for _ in range(size): part_of[W[k][0]] = pi; k += 1
     known = {l.split('|')[0] for k2 in range(1, n + 1) for l in word_lines(k2) if not l.startswith('===')}
     rnd = random.Random(n)
+    # Same meaning: the same English meaning in the word list, or a pair of known synonyms (shared/tools/check_content.py
+    # reports any that slip through)
+    mean_en = {w[0]: re.sub(r'\W+', ' ', w[2].lower()).strip() for w in W}
+    SYN = [{'这儿', '这里'}, {'那儿', '那里'}, {'哪儿', '哪里'}, {'一点儿', '一点'}, {'有点儿', '有点'}, {'爸爸', '父亲'}, {'妈妈', '母亲'}]
+    same_meaning = lambda a, b: mean_en.get(a) == mean_en.get(b) or any(a in s and b in s for s in SYN)
     outside = {}
     seen = set()
     for word, sent, *tr in E:
@@ -252,7 +257,9 @@ if os.path.exists(ep):
         cands = [o for o in same if ok(o) and pos.get(o) == pos.get(word)]
         rest = [o for o in same if ok(o) and o not in cands]
         rnd.shuffle(cands); rnd.shuffle(rest)
-        wrong = (cands + rest)[:3]
+        # A word with the same meaning would also be right in the blank (星期天 for 星期日, 汉语 for 中文): leave it out
+        # (after the shuffle, so the other cards keep their options)
+        wrong = [o for o in cands + rest if not same_meaning(o, word)][:3]
         assert len(wrong) == 3, word
         for t in cut(sent):
             if re.fullmatch(r'[\u4e00-\u9fff]+', t) and t not in known and t not in OVR:

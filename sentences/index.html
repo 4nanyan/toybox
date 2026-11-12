@@ -250,8 +250,8 @@
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
 </style>
 
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.2">
-  <script src="../shared/study.js?v=2026-11-12.3" defer></script>
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-12.11">
+  <script src="../shared/study.js?v=2026-11-12.11" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -897,7 +897,7 @@
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
         ${answerHtml(it)}
-        <div class="answer-sheet${qz.answered ? ' up' : ''}">
+        <div class="answer-sheet${qz.answered ? ' up' : ''}" data-report-set="${esc(setId)}" data-report-key="${esc(it.key || '')}">
         ${feedbackHtml(it)}
         ${qz.answered ? (qz.justMastered
           // Just mastered: the Next button says so (the same in every study app)

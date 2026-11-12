@@ -94,7 +94,7 @@
       tn.after(note);
     });
   }
-  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); notes(); }); };
+  const later = () => { cancelAnimationFrame(t); t = requestAnimationFrame(() => { setup(); drawer(); notes(); reportLinks(); }); };
   // A one-screen practice page must not keep an offset after a pinch zoom: once zoomed back out, iOS can leave the
   // page shifted (top bar cut, bottom out of reach) with no way to scroll it back, so put it back in place
   if (window.visualViewport) {
@@ -244,7 +244,7 @@
     const segs = Array.from({ length: s.total }, (_, i) => `<span class="${i < done ? 'on' : ''}"></span>`).join('');
     return `${sets}<div class="deck-meta">${undoHtml(s, L)}<span class="deck-segs" aria-hidden="true">${segs}</span><span>${escH(n > 1 ? L.set(s.g + 1, n) : L.left(s.queue.length))}${n > 1 ? ' · ' + escH(L.left(s.queue.length)) : ''}</span></div>
       <div class="deck-stage"><div class="deck-card ${s.flipped ? 'flipped' : ''} ${calm() ? '' : s.enter}" data-deck="flip">
-        <div class="deck-inner"><div class="deck-face front">${f.gap ? `<span class="dk-sub">${escH(L.blank)}</span>` : ''}${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}</div></div>
+        <div class="deck-inner"><div class="deck-face front">${f.gap ? `<span class="dk-sub">${escH(L.blank)}</span>` : ''}${f.front}</div><div class="deck-face back" aria-hidden="${!s.flipped}">${f.back}<div class="report-row">${linkHtml('deck', s.flipped)}</div></div></div>
         ${D.mastered.has(D.key(it)) ? `<span class="deck-tick" role="img" aria-label="${escH(Lof().mastered)}">✓</span>` : ''}
         ${f.say ? `<button type="button" class="speak deck-say" data-say="${escH(f.say)}" aria-label="${escH(D.playLabel || '')}">${D.speakIcon || '▶'}</button>` : ''}
       </div></div>
@@ -286,6 +286,9 @@
     if (!card) return;
     card.classList.toggle('flipped', s.flipped);
     card.querySelector('.deck-face.back').setAttribute('aria-hidden', String(!s.flipped));
+    // The report link on the back can be reached by keyboard only while the back is shown
+    const rl = card.querySelector('.deck-face.back .report-link');
+    if (rl) { if (s.flipped) rl.removeAttribute('tabindex'); else rl.setAttribute('tabindex', '-1'); }
     const had = el.querySelector('.deck-actions').contains(document.activeElement);
     el.querySelector('.deck-actions').innerHTML = actionsHtml(s, L);
     el.querySelector('.deck-hint').textContent = s.flipped ? L.swipe : s.hist && s.hist.length ? L.tapBack : L.tap;
@@ -354,7 +357,7 @@
   let drag = null;
   document.addEventListener('pointerdown', e => {
     const c = e.target.closest && e.target.closest('#deck .deck-card');
-    if (!c || busy || e.target.closest('[data-say]') || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    if (!c || busy || e.target.closest('[data-say], .report-link') || (e.pointerType === 'mouse' && e.button !== 0)) return;
     // A card not yet turned only goes back (pushed right: the previous card returns); it cannot be answered unseen
     const s = deckState();
     drag = { x: e.clientX, y: e.clientY, c, moved: false, dx: 0, turned: c.classList.contains('flipped'), canBack: !!(s.hist && s.hist.length) };
@@ -396,5 +399,178 @@
     else if (e.key === 'ArrowRight' && s.flipped) { answer(false); e.preventDefault(); }
     else if ((e.key === 'Backspace' || e.key === 'z' || e.key === 'Z') && s.hist && s.hist.length && !onBtn) { act('undo'); e.preventDefault(); }
   });
+  // ---------- Report a mistake ----------
+  // A small link on a card's back and in the answer sheet once answered opens a short sheet: what is wrong and an
+  // optional comment. Nothing is sent by the page: the learner copies a plain-text report or, when REPORT_TO is set,
+  // opens it in their own mail app (mailto:). The report holds the set, the card key, the texts on screen, the choice,
+  // the comment and the versions of the files loaded; nothing about the device, the learner or their saved progress.
+  // REPORT_TO: the one address reports go to, a dedicated mailbox that is no one's personal address (ROADMAP.md,
+  // "Mistake reports"). Empty: only "Copy report" is offered.
+  const REPORT_TO = '';
+  const RP = {
+    en: { link: 'Report a mistake', title: 'Report a mistake', what: 'What is wrong?',
+      kinds: { translation: 'The translation', taught: 'The word or sentence being learned', note: 'The explanation or note', options: 'The answer choices', other: 'Something else' },
+      comment: 'Comment (optional)', holder: 'What should it say?', note: 'Nothing is sent automatically. The report holds only this card, your choice and your comment.',
+      copy: 'Copy report', copied: 'Copied.', copyFail: 'Copying did not work: select the text below and copy it.', mail: 'Send by email', close: 'Close', text: 'Report' },
+    de: { link: 'Fehler melden', title: 'Fehler melden', what: 'Was ist falsch?',
+      kinds: { translation: 'Die Übersetzung', taught: 'Das Wort oder der Satz, der gelernt wird', note: 'Die Erklärung oder Anmerkung', options: 'Die Antwortmöglichkeiten', other: 'Etwas anderes' },
+      comment: 'Kommentar (freiwillig)', holder: 'Was sollte dort stehen?', note: 'Es wird nichts automatisch gesendet. Der Bericht enthält nur diese Karte, deine Auswahl und deinen Kommentar.',
+      copy: 'Bericht kopieren', copied: 'Kopiert.', copyFail: 'Kopieren hat nicht geklappt: Markiere den Text unten und kopiere ihn.', mail: 'Per E-Mail senden', close: 'Schließen', text: 'Bericht' },
+    'zh-Hans': { link: '报告错误', title: '报告错误', what: '哪里有错？',
+      kinds: { translation: '翻译', taught: '所学的词或句子', note: '讲解或说明', options: '答案选项', other: '其他' },
+      comment: '补充说明（可不填）', holder: '应该是什么？', note: '不会自动发送任何内容。报告只包含这张卡片、你的选择和你的说明。',
+      copy: '复制报告', copied: '已复制。', copyFail: '没能复制：请选中下面的文字再复制。', mail: '用邮件发送', close: '关闭', text: '报告' },
+    ja: { link: '間違いを報告', title: '間違いを報告', what: 'どこが間違っていますか？',
+      kinds: { translation: '訳', taught: '学んでいる単語・文', note: '説明・メモ', options: '答えの選択肢', other: 'その他' },
+      comment: 'コメント（任意）', holder: '正しくはどうなりますか？', note: '自動では何も送信されません。報告に含まれるのは、このカードと選んだ項目、コメントだけです。',
+      copy: '報告をコピー', copied: 'コピーしました。', copyFail: 'コピーできませんでした。下の文を選択してコピーしてください。', mail: 'メールで送る', close: '閉じる', text: '報告' },
+    ko: { link: '오류 신고', title: '오류 신고', what: '무엇이 틀렸나요?',
+      kinds: { translation: '번역', taught: '배우는 단어나 문장', note: '설명이나 메모', options: '답 선택지', other: '기타' },
+      comment: '의견 (선택)', holder: '어떻게 되어야 하나요?', note: '자동으로 보내지는 것은 없어요. 신고에는 이 카드와 고른 항목, 의견만 들어가요.',
+      copy: '신고 내용 복사', copied: '복사했어요.', copyFail: '복사하지 못했어요. 아래 글을 선택해서 복사해 주세요.', mail: '이메일로 보내기', close: '닫기', text: '신고 내용' }
+  };
+  const KINDS = ['translation', 'taught', 'note', 'options', 'other'];
+  const pageLang = () => document.documentElement.lang || 'en';
+  const RL = () => { const l = pageLang().replace(/^zh-Hant/, 'zh-Hans'); return RP[l] || RP[l.split('-')[0]] || RP.en; };
+  const linkHtml = (where, focusable) => `<button type="button" class="report-link" data-report="${where}"${focusable === false ? ' tabindex="-1"' : ''}>${escH(RL().link)}</button>`;
+  // The texts on screen as plain lines: a block box starts a new line, a ruby reading follows in brackets
+  const SKIP = '.report-link, .report-row, .speak, .deck-say, .deck-tick, svg, .pips, .num, .boxmove, .carousel-dots, .carousel-tip, .tiles-btn, script, style';
+  function textOf(el) {
+    if (!el) return '';
+    let out = '';
+    (function walk(n) {
+      for (const c of n.childNodes) {
+        if (c.nodeType === 3) { out += c.textContent; continue; }
+        if (c.nodeType !== 1 || c.matches(SKIP) || c.tagName === 'RP') continue;
+        if (c.tagName === 'RT') { out += `(${c.textContent.trim()})`; continue; }
+        if (c.tagName === 'BR') { out += '\n'; continue; }
+        const d = getComputedStyle(c).display;
+        if (d === 'none') continue;
+        const block = !/^(inline|ruby|contents)/.test(d);
+        if (block) out += '\n';
+        walk(c);
+        if (block) out += '\n';
+      }
+    })(el);
+    return out.split('\n').map(s => s.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
+  }
+  // The versions of the files that hold content (this script and the data loaded), from their ?v= query
+  function versions() {
+    const out = [];
+    document.querySelectorAll('script[src]').forEach(s => {
+      const u = new URL(s.src, location.href), v = u.searchParams.get('v');
+      if (v && /study\.js$|\/data\/[^/]+\.js$|\/(data|reading|lessons)\.js$|\/lessons\/[^/]+\.js$/.test(u.pathname)) out.push(`${u.pathname.split('/').slice(-2).join('/')} ${v}`);
+    });
+    return [...new Set(out)];
+  }
+  const indent = (t, n) => t.split('\n').map(l => ' '.repeat(n) + l).join('\n');
+  // What a report says about the card: { set, key, where, shown: [[label, text], ...] }
+  function cardContext(btn) {
+    const urlSet = new URLSearchParams(location.search).get('set') || '';
+    if (btn.dataset.report === 'deck' && D) {
+      const s = deckState(), card = btn.closest('.deck-card');
+      return { set: D.id || urlSet, key: s.queue[0] || '', where: 'card list, back of the card',
+        shown: [['Front', textOf(card && card.querySelector('.deck-face.front'))], ['Back', textOf(card && card.querySelector('.deck-face.back'))]] };
+    }
+    const sheet = btn.closest('.answer-sheet'), quiz = btn.closest('.quiz') || document;
+    const shown = [['Question', textOf(quiz.querySelector('.q-card'))]];
+    const opts = [...quiz.querySelectorAll('.options > button')];
+    if (opts.length) shown.push(['Options', opts.map((b, i) => `${i + 1}. ${textOf(b).replace(/\n/g, ' ')}${b.classList.contains('right') ? '  [answer]' : ''}${b.classList.contains('wrong') ? '  [chosen]' : ''}`).join('\n')]);
+    const built = [...quiz.querySelectorAll('.build .wtile')].map(b => textOf(b)).filter(Boolean);
+    if (built.length) shown.push(['Built', built.join(' ')]);
+    const typed = quiz.querySelector('input[type="text"]');
+    if (typed && typed.value) shown.push(['Typed', typed.value]);
+    if (sheet) shown.push(['Result', textOf(sheet.querySelector('.feedback'))], ['Explanation', textOf(sheet.querySelector('.after'))]);
+    return { set: (sheet && sheet.dataset.reportSet) || urlSet, key: (sheet && sheet.dataset.reportKey) || '', where: 'practice, after answering', shown };
+  }
+  function reportText(ctx, kind, comment) {
+    const c = comment.trim();
+    const lines = ['Toybox mistake report', `Set: ${ctx.set || '-'}`, `Card: ${ctx.key || '-'}`, `Where: ${ctx.where}`,
+      `Problem: ${kind ? RP.en.kinds[kind] : '-'}`, `Comment: ${c ? '\n' + indent(c, 2) : '-'}`, 'On screen:'];
+    ctx.shown.forEach(([label, text]) => { if (text) lines.push(`  ${label}:`, indent(text, 4)); });
+    lines.push(`Page language: ${pageLang()}`, `Page: ${location.pathname}${location.search}`, `Versions: ${versions().join(', ') || '-'}`);
+    return lines.join('\n');
+  }
+  let rpReturn = null;
+  function openReport(btn) {
+    const L = RL(), ctx = cardContext(btn);
+    rpReturn = btn;
+    const old = document.getElementById('report-dialog');
+    if (old) old.remove();
+    const dlg = document.createElement('dialog');
+    dlg.id = 'report-dialog';
+    dlg.className = 'report-dialog';
+    dlg.setAttribute('aria-labelledby', 'report-title');
+    dlg.innerHTML = `<form method="dialog" class="report-form">
+      <h2 id="report-title">${escH(L.title)}</h2>
+      <fieldset class="report-kinds"><legend>${escH(L.what)}</legend>
+        ${KINDS.map(k => `<label><input type="radio" name="report-kind" value="${k}"><span>${escH(L.kinds[k])}</span></label>`).join('')}
+      </fieldset>
+      <label class="report-label" for="report-comment">${escH(L.comment)}</label>
+      <textarea id="report-comment" rows="3" maxlength="1000" placeholder="${escH(L.holder)}"></textarea>
+      <p class="report-note">${escH(L.note)}</p>
+      <div class="report-actions">
+        <button type="button" class="report-copy" data-report-do="copy">${escH(L.copy)}</button>
+        ${REPORT_TO ? `<a class="report-mail" href="#">${escH(L.mail)}</a>` : ''}
+      </div>
+      <p class="report-status" role="status"></p>
+      <textarea class="report-text" readonly hidden aria-label="${escH(L.text)}"></textarea>
+      <button type="submit" class="report-close">${escH(L.close)}</button>
+    </form>`;
+    document.body.appendChild(dlg);
+    const text = () => reportText(ctx, (dlg.querySelector('input[name="report-kind"]:checked') || {}).value, dlg.querySelector('#report-comment').value);
+    const mail = dlg.querySelector('.report-mail'), box = dlg.querySelector('.report-text'), status = dlg.querySelector('.report-status');
+    const sync = () => {
+      if (mail) mail.href = `mailto:${REPORT_TO}?subject=${encodeURIComponent(`Toybox report: ${ctx.set || '-'} ${ctx.key || ''}`.trim())}&body=${encodeURIComponent(text())}`;
+      if (!box.hidden) box.value = text();
+    };
+    dlg.addEventListener('input', e => { if (e.target !== box) { status.textContent = ''; sync(); } });
+    dlg.addEventListener('change', sync);
+    sync();
+    dlg.querySelector('[data-report-do="copy"]').addEventListener('click', () => {
+      const t = text();
+      // No clipboard (an old browser, or a page that is not secure): show the report to select and copy by hand
+      const fallback = () => {
+        box.hidden = false; box.value = t; box.focus(); box.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        status.textContent = ok ? L.copied : L.copyFail;
+        status.classList.toggle('fail', !ok);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => { status.textContent = L.copied; status.classList.remove('fail'); }, fallback);
+      else fallback();
+    });
+    dlg.addEventListener('close', () => {
+      dlg.remove();
+      const back = rpReturn && rpReturn.isConnected ? rpReturn : document.getElementById('next');
+      if (back) back.focus({ preventScroll: true });
+      rpReturn = null;
+    });
+    // A tap on the dimmed page around the sheet closes it
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  // The link in the answer sheet, added here once a practice card is answered, so every app has it
+  function reportLinks() {
+    document.querySelectorAll('.quiz .answer-sheet.up').forEach(sheet => {
+      if (sheet.querySelector('.report-row') || !sheet.querySelector('.feedback.good, .feedback.bad')) return;
+      const row = document.createElement('div');
+      row.className = 'report-row';
+      row.innerHTML = linkHtml('sheet');
+      const next = sheet.querySelector('#next');
+      if (next) next.before(row); else sheet.append(row);
+    });
+  }
+  // On the window, so it runs before the deck's own handlers (the link sits on the card, which turns on a tap)
+  window.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.report-link');
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    openReport(b);
+  }, true);
+  // Keys on the link or in the sheet belong to them, not to the app (Enter on the link must not also go to the next card)
+  window.addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('.report-link, .report-dialog')) e.stopPropagation();
+  }, true);
   window.ToyboxStudy = { setup, drawer, paras, ja, deck };
 })();
