@@ -783,8 +783,9 @@ are hints: several need a person to judge. Run it before a level goes live and a
 
 ## Korean course (`korean/`)
 
-TOPIK 1-3 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr zh-Hans ja`,
-`@taught ko`; names, goals and lessons in en, fr, zh-Hans and ja). Polite 해요 style, 반말 only between friends and then
+TOPIK 1-3 and the Hangul step's final consonants use the shared sentences app (`@cols ko en fr de zh-Hans ja`,
+`@taught ko`; names, goals, notes and lessons in en, fr, de, zh-Hans and ja; German added 2026-11-12, French kept as
+it was). TOPIK 4-6 are written with German in place of French (`@cols ko en de zh-Hans ja`). Polite 해요 style, 반말 only between friends and then
 consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores spacing.
 - Hangul: letters and syllables in Hangul Studio (`hangul/`), then `batchim.1` (50 words: the seven final sounds,
   which letters share them, double finals, linking), with a lesson (`sentences/src/ko-hangul*.txt`).
@@ -933,6 +934,12 @@ continue the next unfinished step." Update the tables above when a step goes liv
 
 ### Progress log (newest first; read this before the handoff below)
 
+- 2026-11-12 (UTC), German for the Korean course: the Hangul step's batchim part and TOPIK 1-3 have a `de` column
+  (`@cols ko en fr de zh-Hans ja`; French kept), German part names, goals, notes, lesson sections (with common mistakes
+  written for German speakers) and reading texts, translated from the English and checked against the Korean (informal
+  du, Duden spelling, nouns with article in the word parts). Every existing column, row and card key is unchanged.
+  Proofread once (27 fixes). `missing_de.py`: Korean 2,326 → 0, so the whole Korean course has German; German stays
+  switched off. Hangul Studio's German was already complete.
 - 2026-11-12 (UTC), English B2 live (`english/b2/`, `sentences/src/en-b2*.txt`): words 6 x 50 (business, work and money;
   science, technology and the environment; politics, law and society; media, arts and culture; psychology, health and
   relationships; B2 abstract verbs, collocations, phrasal verbs and connectors; no word of the A1-B1 word parts repeats),
@@ -1173,9 +1180,9 @@ factor.
      the live levels without German on 2026-11-11, counting a sentence, word or reading question row once, and every
      conversation line, note, lesson section, goal (why and can), part title and reading text once:
      Chinese 8,867 (HSK 1 960, HSK 2 676, HSK 3 998, HSK 4 1,428, HSK 5 2,032, HSK 6 2,149, pinyin 189, chengyu 213,
-     spoken 157, character notes 65), Spanish 2,393 (A1 762, A2 760, B1 755, sounds 116), Korean 2,326 (TOPIK 1 742,
-     TOPIK 2 762, TOPIK 3 762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874
-     (A1 762, sounds 112), English and French C2 300: about 16,700 in all after Spanish B1 and TOPIK 3; levels from English A2 and Spanish B2 on are written with German. Chinese counts
+     spoken 157, character notes 65), Spanish 2,393 (A1 762, A2 760, B1 755, sounds 116), Korean 0 (TOPIK 1-3 and the
+     Hangul step gained German on 2026-11-12: 2,326 texts, TOPIK 1 742, TOPIK 2 762, TOPIK 3 762, Hangul 60), Japanese 1,075 (N5 865, kana 210), French 878 (A1 764, sounds 114), English 874
+     (A1 762, sounds 112), English and French C2 300: about 14,400 in all after Spanish B1, TOPIK 3 and German for Korean; levels from English A2 and Spanish B2 on are written with German. Chinese counts
      every meaning, translation and note by position, as LI has no German position yet.
 - **Courses, by value:** English, Spanish, Japanese, Korean, French, Chinese (all kept). After the drafts in progress
   (Spanish B1, TOPIK 3, HSK 4), the next levels go in that order: English A2 and up, Spanish B2 and up, Japanese N4
