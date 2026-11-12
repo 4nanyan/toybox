@@ -1,0 +1,468 @@
+# Spanish C1 (CEFR), written for this repo. Spain's Spanish (es-ES) is the base; Latin American usage is noted
+# in the lessons. [brackets] mark the key phrase in Spanish. Builds on es-a1, es-a2, es-b1 and es-b2 (no word of their
+# word parts repeats). German takes the place of French (the language plan in ROADMAP.md).
+# Grammar and example lines: part|Spanish|English|German|Chinese (Simplified)|Japanese|Korean
+# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+@cols es en de zh-Hans ja ko
+@taught es
+@title grammar.1|Subjunctive nuances, politeness, probability, se and relatives|Feinheiten des Subjuntivo, Höflichkeit, Vermutung, se und Relativsätze|虚拟式的细微差别、礼貌、推测、se 和关系从句|接続法の使い分け・丁寧表現・推量・se・関係詞|접속법의 미묘한 차이, 공손 표현, 추측, se, 관계절
+@title talk.1|Debates, negotiations, presentations and persuasion|Debatten, Verhandlungen, Präsentationen und Überzeugen|辩论、谈判、学术报告和说服|討論・交渉・研究発表・説得|토론, 협상, 학술 발표, 설득
+# @goal part|example in Spanish|why x5|can x5
+@goal grammar.1|No es que no quiera ir, sino que no puedo.|At C1 the choice between indicative and subjunctive carries meaning: aunque tiene states a fact, aunque tenga waves it aside, and no es que… sino que corrects a wrong reading. You also soften requests with the conditional, guess with the future and conditional perfect, and link ideas with en el que, cuyo and lo cual: “{ex}”|Auf C1-Niveau trägt die Wahl zwischen Indikativ und Subjuntivo Bedeutung: aunque tiene stellt eine Tatsache fest, aunque tenga wischt sie beiseite, und no es que… sino que korrigiert ein Missverständnis. Dazu kommen höfliche Bitten im Konditional, Vermutungen mit dem Futur II und dem Konditional II und Relativsätze mit en el que, cuyo und lo cual: „{ex}“|到了 C1，直陈式和虚拟式的选择本身就带有意思：aunque tiene 陈述事实，aunque tenga 则是“就算是又怎样”；no es que… sino que 用来纠正误解。你还会用条件式委婉地提请求，用将来完成时和条件完成时推测，用 en el que、cuyo、lo cual 连接句子：“{ex}”|C1 では直説法か接続法かの選択そのものが意味を持ちます。aunque tiene は事実を述べ、aunque tenga はそれを「だとしても」と退け、no es que… sino que は誤解を正します。さらに過去未来で依頼をやわらげ、未来完了と過去未来完了で推量し、en el que・cuyo・lo cual で文をつなぎます。「{ex}」|C1에서는 직설법과 접속법 중 무엇을 고르느냐가 곧 의미가 돼요. aunque tiene는 사실을 말하고, aunque tenga는 '그렇다 해도'라며 넘기고, no es que… sino que는 오해를 바로잡아요. 가정법 미래로 부탁을 부드럽게 하고, 미래완료와 가정법 미래완료로 추측하고, en el que, cuyo, lo cual로 문장을 이어요. “{ex}”|Understand sentences that concede, correct and evaluate with the subjunctive, polite requests in the conditional, guesses about the present and the past, impersonal se and relative clauses with prepositions, and choose and type the right form.|Sätze verstehen, die mit dem Subjuntivo einräumen, korrigieren und bewerten, höfliche Bitten im Konditional, Vermutungen über Gegenwart und Vergangenheit, unpersönliches se und Relativsätze mit Präposition, und die richtige Form auswählen und eintippen.|看懂用虚拟式表示让步、纠正和评价的句子、用条件式提出的礼貌请求、对现在和过去的推测、无人称 se 和带介词的关系从句，并选出、拼写正确的形式。|接続法で譲歩・訂正・評価をする文、過去未来による丁寧な依頼、現在と過去についての推量、無人称の se、前置詞つきの関係節を理解し、正しい形を選んで入力できます。|접속법으로 양보, 정정, 평가를 하는 문장, 가정법 미래로 하는 공손한 부탁, 현재와 과거에 대한 추측, 무인칭 se, 전치사가 붙은 관계절을 이해하고, 알맞은 형태를 골라 입력할 수 있어요.
+@goal talk.1|Con el debido respeto, los datos dicen lo contrario.|C1 means taking part in formal talk on equal terms: keeping the floor in a debate, contradicting politely, bargaining over price and terms, presenting research and answering questions, and bringing someone round to your view. “{ex}”|C1 heißt, gleichberechtigt an formellen Gesprächen teilzunehmen: in einer Debatte das Wort behalten, höflich widersprechen, über Preis und Bedingungen verhandeln, eine Untersuchung vorstellen und Fragen beantworten und jemanden von deiner Sicht überzeugen. „{ex}“|C1 意味着能平等地参与正式交谈：在辩论中掌握发言权、礼貌地反驳、就价格和条件讨价还价、介绍研究并回答提问，还能说服别人接受你的看法。“{ex}”|C1 では改まった場で対等に話せます。討論で発言を続け、丁寧に反論し、価格や条件を交渉し、研究を発表して質問に答え、相手を自分の考えに引き寄せます。「{ex}」|C1은 격식 있는 대화에 대등하게 참여한다는 뜻이에요. 토론에서 발언권을 지키고, 정중하게 반박하고, 가격과 조건을 협상하고, 연구를 발표하며 질문에 답하고, 상대를 내 생각 쪽으로 설득해요. “{ex}”|Understand the lines people use in formal debates, negotiations, academic presentations and when persuading, and choose a fitting reply.|Die Sätze verstehen, die man in formellen Debatten, Verhandlungen, wissenschaftlichen Präsentationen und beim Überzeugen benutzt, und eine passende Antwort auswählen.|听懂正式辩论、谈判、学术报告和说服别人时常用的话，并选出合适的回答。|正式な討論、交渉、研究発表、説得の場でよく使う言葉を理解し、ふさわしい返事を選べます。|공식 토론, 협상, 학술 발표, 설득할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.1|Aunque [sea] tu jefe, no tiene derecho a hablarte así.|He may be your boss, but he has no right to talk to you like that.|Auch wenn er dein Chef ist, hat er kein Recht, so mit dir zu reden.|就算他是你的上司，也没有权利这样跟你说话。|たとえ上司だとしても、あなたにそんな口をきく権利はありません。|아무리 네 상사라고 해도 너한테 그렇게 말할 권리는 없어.
+grammar.1|Aunque [tenía] experiencia, no la contrataron.|Although she had experience, they didn't hire her.|Obwohl sie Erfahrung hatte, wurde sie nicht eingestellt.|虽然她有经验，但还是没被录用。|経験があったのに、彼女は採用されませんでした。|그녀는 경험이 있었는데도 채용되지 않았어요.
+grammar.1|Aunque me lo [hubieras pedido], no habría podido ayudarte.|Even if you had asked me, I wouldn't have been able to help you.|Selbst wenn du mich darum gebeten hättest, hätte ich dir nicht helfen können.|就算你当时求我，我也帮不了你。|たとえ頼まれていたとしても、手伝えなかったでしょう。|네가 부탁했더라도 도와줄 수 없었을 거야.
+grammar.1|El hecho de que no [haya] respondido no significa que esté de acuerdo.|The fact that he hasn't replied doesn't mean he agrees.|Dass er nicht geantwortet hat, heißt nicht, dass er einverstanden ist.|他没有回复，并不代表他同意。|彼が返事をしていないからといって、賛成しているわけではありません。|그가 답하지 않았다고 해서 동의한다는 뜻은 아니에요.
+grammar.1|[El hecho de que] vivamos lejos complica las cosas.|The fact that we live far away makes things harder.|Dass wir weit weg wohnen, macht die Sache schwieriger.|我们住得远，这让事情变得麻烦。|私たちが遠くに住んでいることが、事を難しくしています。|우리가 멀리 산다는 사실이 일을 복잡하게 만들어요.
+grammar.1|No es que no [quiera] ir, sino que no puedo.|It's not that I don't want to go; it's that I can't.|Es ist nicht so, dass ich nicht hingehen will, sondern ich kann nicht.|不是我不想去，而是去不了。|行きたくないわけじゃなくて、行けないんです。|가기 싫은 게 아니라 갈 수가 없는 거예요.
+grammar.1|No es que [sea] difícil, sino que requiere mucha paciencia.|It isn't that it's difficult; it's that it takes a lot of patience.|Es ist nicht schwierig, sondern es erfordert viel Geduld.|不是说难，而是需要很大的耐心。|難しいというより、とても忍耐が要るんです。|어렵다기보다는 인내심이 많이 필요한 거예요.
+grammar.1|No digo que [tengas] razón, pero entiendo tu punto de vista.|I'm not saying you're right, but I understand your point of view.|Ich sage nicht, dass du recht hast, aber ich verstehe deinen Standpunkt.|我不是说你对，但我理解你的观点。|君が正しいとは言わないけど、言いたいことはわかるよ。|네 말이 맞다는 건 아니지만 네 관점은 이해해.
+grammar.1|Que yo [sepa], la reunión sigue en pie.|As far as I know, the meeting is still on.|Soweit ich weiß, findet die Besprechung noch statt.|据我所知，会议照常进行。|私の知る限り、会議は予定どおりです。|내가 알기로는 회의는 예정대로예요.
+grammar.1|[Sea como sea], tenemos que entregarlo el lunes.|Whatever happens, we have to hand it in on Monday.|Wie auch immer, wir müssen es am Montag abgeben.|无论如何，我们周一都得交。|何はともあれ、月曜日には提出しないといけません。|어쨌든 월요일에는 제출해야 해요.
+grammar.1|Pase lo que [pase], estaré a tu lado.|Whatever happens, I'll be by your side.|Was auch passiert, ich werde an deiner Seite sein.|不管发生什么，我都会在你身边。|何があっても、そばにいるよ。|무슨 일이 있어도 네 곁에 있을게.
+grammar.1|No creo que lo [haya hecho] a propósito.|I don't think he did it on purpose.|Ich glaube nicht, dass er es absichtlich gemacht hat.|我不认为他是故意的。|彼がわざとやったとは思いません。|그가 일부러 그랬다고는 생각하지 않아요.
+grammar.1|Me extraña que todavía no [haya llegado].|I'm surprised she hasn't arrived yet.|Es wundert mich, dass sie noch nicht angekommen ist.|她到现在还没到，我觉得奇怪。|彼女がまだ着いていないのは変だな。|그녀가 아직 안 온 게 이상하네요.
+grammar.1|¿[Podría] indicarme dónde está la sala de conferencias?|Could you tell me where the conference room is?|Könnten Sie mir sagen, wo der Konferenzraum ist?|您能告诉我会议室在哪儿吗？|会議室がどこか教えていただけますか。|회의실이 어디인지 알려 주시겠어요?
+grammar.1|Le [agradecería] que me respondiera cuanto antes.|I would be grateful if you could reply as soon as possible.|Ich wäre Ihnen dankbar, wenn Sie mir so bald wie möglich antworten würden.|如能尽快回复，不胜感激。|至急ご返信いただけますと幸いです。|가능한 한 빨리 답장해 주시면 감사하겠습니다.
+grammar.1|¿Le [importaría] cerrar la ventana?|Would you mind closing the window?|Würde es Ihnen etwas ausmachen, das Fenster zu schließen?|您介意关一下窗户吗？|窓を閉めていただいてもよろしいですか。|창문 좀 닫아 주시겠어요?
+grammar.1|[Sería] conveniente revisar los datos antes de publicarlos.|It would be advisable to check the data before publishing it.|Es wäre ratsam, die Daten vor der Veröffentlichung zu prüfen.|发布之前最好先核对一下数据。|公表する前にデータを見直したほうがよいでしょう。|발표하기 전에 데이터를 다시 확인하는 게 좋겠어요.
+grammar.1|[Convendría] que lo consultáramos con el equipo jurídico.|It would be a good idea for us to check it with the legal team.|Es wäre gut, wenn wir das mit der Rechtsabteilung absprechen würden.|这件事我们最好跟法务团队商量一下。|法務チームに相談したほうがいいでしょう。|법무팀과 상의하는 게 좋겠어요.
+grammar.1|[Quería] pedirle un favor, si no es molestia.|I wanted to ask you a favour, if it's no trouble.|Ich wollte Sie um einen Gefallen bitten, wenn es keine Umstände macht.|如果不麻烦的话，我想请您帮个忙。|ご迷惑でなければ、お願いがあるのですが。|폐가 안 된다면 부탁 하나 드리고 싶은데요.
+grammar.1|Yo, en tu lugar, [hablaría] con ella directamente.|If I were you, I'd talk to her directly.|An deiner Stelle würde ich direkt mit ihr reden.|换作是我，就直接跟她谈。|私が君の立場なら、彼女と直接話すよ。|내가 너라면 그녀와 직접 이야기하겠어.
+grammar.1|[De ser] así, tendríamos que cancelar el viaje.|If that were the case, we would have to cancel the trip.|Sollte das so sein, müssten wir die Reise absagen.|如果真是这样，我们就得取消旅行。|もしそうなら、旅行を中止しなければならないでしょう。|만약 그렇다면 여행을 취소해야 할 거예요.
+grammar.1|[Con un poco más de esfuerzo], habrías aprobado.|With a little more effort, you would have passed.|Mit etwas mehr Einsatz hättest du bestanden.|再努力一点，你就能及格了。|もう少し頑張っていれば、合格していたよ。|조금만 더 노력했으면 합격했을 거야.
+grammar.1|Según fuentes oficiales, el ministro [habría dimitido] esta mañana.|According to official sources, the minister is said to have resigned this morning.|Offiziellen Quellen zufolge soll der Minister heute Morgen zurückgetreten sein.|据官方消息，部长今天上午可能已经辞职。|公式筋によると、大臣は今朝辞任したとみられます。|공식 소식통에 따르면 장관이 오늘 아침 사임한 것으로 알려졌어요.
+grammar.1|[Debería haberte avisado] antes; lo siento.|I should have told you earlier; I'm sorry.|Ich hätte dir früher Bescheid sagen sollen; tut mir leid.|我应该早点告诉你的，对不起。|もっと早く知らせるべきだったね。ごめん。|더 일찍 알려 줬어야 했는데, 미안해.
+grammar.1|No contesta; [habrá salido] ya.|She isn't answering; she must have gone out already.|Sie geht nicht ran; sie wird schon weggegangen sein.|她没接电话，大概已经出门了。|電話に出ないね。もう出かけたんだろう。|전화를 안 받네. 벌써 나갔나 봐.
+grammar.1|¿Dónde [habré puesto] las llaves?|Where can I have put the keys?|Wo habe ich bloß die Schlüssel hingelegt?|我把钥匙放哪儿了呢？|鍵をどこに置いたんだろう。|열쇠를 어디에 뒀더라?
+grammar.1|[Serían] las diez cuando llegamos.|It must have been about ten when we arrived.|Es wird so gegen zehn gewesen sein, als wir ankamen.|我们到的时候大概十点了。|着いたのは10時ごろだったでしょう。|우리가 도착했을 때 열 시쯤이었을 거예요.
+grammar.1|[Habría] unas doscientas personas en la sala.|There must have been about two hundred people in the hall.|Im Saal waren wohl etwa zweihundert Leute.|大厅里大概有两百人。|会場には200人ほどいたでしょう。|홀에 이백 명쯤 있었을 거예요.
+grammar.1|Si no vino, [tendría] sus razones.|If he didn't come, he must have had his reasons.|Wenn er nicht gekommen ist, wird er seine Gründe gehabt haben.|他没来，想必有他的理由。|来なかったのなら、何か理由があったんだろう。|안 왔다면 나름의 이유가 있었겠지.
+grammar.1|Para entonces ya [habremos terminado] el proyecto.|By then we will have finished the project.|Bis dahin werden wir das Projekt abgeschlossen haben.|到那时我们已经完成这个项目了。|その頃にはもうプロジェクトを終えているでしょう。|그때쯤이면 이미 프로젝트를 끝냈을 거예요.
+grammar.1|Me prometió que para el viernes lo [habría arreglado].|He promised me he would have fixed it by Friday.|Er hat mir versprochen, dass er es bis Freitag repariert haben würde.|他答应我周五之前会修好。|金曜日までには直しておくと彼は約束しました。|그는 금요일까지는 고쳐 놓겠다고 약속했어요.
+grammar.1|[Se cree] que el incendio fue provocado.|The fire is believed to have been started deliberately.|Man glaubt, dass der Brand gelegt wurde.|据信这场火灾是人为纵火。|火事は放火だったとみられています。|화재는 방화였던 것으로 보여요.
+grammar.1|[Se busca] a dos testigos del accidente.|Two witnesses to the accident are being sought.|Zwei Zeugen des Unfalls werden gesucht.|正在寻找两名事故目击者。|事故の目撃者2名を探しています。|사고 목격자 두 명을 찾고 있어요.
+grammar.1|[Se les] informó de los cambios con antelación.|They were informed of the changes in advance.|Sie wurden im Voraus über die Änderungen informiert.|已经提前通知他们变更事项了。|彼らには変更が前もって知らされました。|그들에게는 변경 사항이 미리 통보됐어요.
+grammar.1|[Una vez firmado] el contrato, empezaremos las obras.|Once the contract is signed, we will start the building work.|Sobald der Vertrag unterschrieben ist, beginnen wir mit den Bauarbeiten.|合同一签，我们就开工。|契約が結ばれ次第、工事を始めます。|계약이 체결되면 바로 공사를 시작할 거예요.
+grammar.1|La empresa [en la que] trabajo tiene su sede en Bilbao.|The company I work for has its head office in Bilbao.|Die Firma, in der ich arbeite, hat ihren Sitz in Bilbao.|我工作的公司总部在毕尔巴鄂。|私が働いている会社の本社はビルバオにあります。|제가 일하는 회사는 본사가 빌바오에 있어요.
+grammar.1|Es un autor [cuyas] novelas se han traducido a treinta idiomas.|He is an author whose novels have been translated into thirty languages.|Er ist ein Autor, dessen Romane in dreißig Sprachen übersetzt wurden.|他是一位作品被译成三十种语言的作家。|彼は、小説が30か国語に翻訳されている作家です。|그는 소설이 서른 개 언어로 번역된 작가예요.
+grammar.1|No llamó, [lo cual] me pareció muy extraño.|He didn't call, which I found very strange.|Er hat nicht angerufen, was mir sehr seltsam vorkam.|他没打电话，这让我觉得很奇怪。|彼は電話してこなかった。それがとても妙だと思った。|그는 전화하지 않았는데, 그게 무척 이상하게 느껴졌어요.
+grammar.1|El motivo [por el que] dimitió sigue sin estar claro.|The reason why he resigned is still unclear.|Der Grund, aus dem er zurückgetreten ist, ist noch immer unklar.|他辞职的原因至今仍不清楚。|彼が辞任した理由は今もはっきりしていません。|그가 사임한 이유는 아직도 분명하지 않아요.
+grammar.1|Los compañeros [con quienes] trabajo son muy competentes.|The colleagues I work with are very capable.|Die Kollegen, mit denen ich arbeite, sind sehr kompetent.|和我共事的同事都很能干。|一緒に働いている同僚はとても有能です。|함께 일하는 동료들은 아주 유능해요.
+talk.1|Señora ministra, ¿no cree que su reforma llega tarde?|Minister, don't you think your reform comes too late?|Frau Ministerin, glauben Sie nicht, dass Ihre Reform zu spät kommt?|部长女士，您不认为您的改革来得太迟了吗？|大臣、改革は遅すぎたとお考えになりませんか。|장관님, 개혁이 너무 늦었다고 생각하지 않으십니까?|[Permítame que le corrija]: la anunciamos hace dos años.|Allow me to correct you: we announced it two years ago.|Gestatten Sie, dass ich Sie korrigiere: Wir haben sie vor zwei Jahren angekündigt.|请允许我纠正一下：我们两年前就宣布了。|訂正させてください。発表したのは2年前です。|정정하겠습니다. 저희는 2년 전에 이미 발표했습니다.
+talk.1|Su propuesta es sencillamente inviable.|Your proposal is simply unworkable.|Ihr Vorschlag ist schlicht nicht umsetzbar.|您的提议根本不可行。|あなたの提案はまったく実現不可能です。|당신의 제안은 한마디로 실현 불가능합니다.|[Con el debido respeto], los datos dicen lo contrario.|With all due respect, the data say the opposite.|Bei allem Respekt, die Daten sagen etwas anderes.|恕我直言，数据显示的恰恰相反。|お言葉ですが、データは逆のことを示しています。|외람되지만 데이터는 정반대를 말하고 있습니다.
+talk.1|Los jóvenes de hoy no quieren esforzarse.|Young people today don't want to make an effort.|Die jungen Leute von heute wollen sich nicht anstrengen.|现在的年轻人不愿意吃苦。|今の若者は努力しようとしません。|요즘 젊은이들은 노력하려고 하지 않아요.|[Discrepo profundamente de esa afirmación].|I strongly disagree with that statement.|Dieser Behauptung widerspreche ich entschieden.|我完全不同意这种说法。|その主張にはまったく賛同できません。|그 주장에는 전혀 동의할 수 없습니다.
+talk.1|Perdone, ¿puedo añadir algo?|Sorry, may I add something?|Entschuldigung, darf ich etwas ergänzen?|对不起，我能补充一句吗？|すみません、一言付け加えてもいいですか。|죄송하지만 한마디 덧붙여도 될까요?|[Si me permite terminar], enseguida le cedo la palabra.|If you'll allow me to finish, I'll give you the floor straight away.|Wenn Sie mich ausreden lassen, gebe ich Ihnen gleich das Wort.|请让我说完，马上就请您发言。|最後まで言わせていただければ、すぐにお譲りします。|제 말을 끝까지 하게 해 주시면 바로 발언권을 드리겠습니다.
+talk.1|Hay que recortar el gasto en sanidad.|Health spending has to be cut.|Die Gesundheitsausgaben müssen gekürzt werden.|必须削减医疗开支。|医療費は削減しなければなりません。|의료비 지출을 줄여야 합니다.|[Eso equivaldría a] abandonar a los más vulnerables.|That would amount to abandoning the most vulnerable.|Das würde bedeuten, die Schwächsten im Stich zu lassen.|那就等于抛弃最弱势的人。|それは最も弱い立場の人を見捨てるのと同じです。|그건 가장 취약한 사람들을 버리는 것과 같습니다.
+talk.1|¿Cuál es su postura sobre la energía nuclear?|What is your position on nuclear energy?|Wie stehen Sie zur Atomenergie?|您对核能持什么立场？|原子力発電についてのお立場は？|원자력에 대한 입장은 무엇입니까?|[Mi postura al respecto es clara]: no es la solución a largo plazo.|My position on this is clear: it isn't the long-term solution.|Meine Haltung dazu ist klar: Sie ist keine langfristige Lösung.|我在这个问题上的立场很明确：它不是长远之计。|その点についての私の立場は明確です。長期的な解決策ではありません。|그 문제에 대한 제 입장은 분명합니다. 장기적인 해결책이 아닙니다.
+talk.1|Los datos que ha citado son de hace diez años.|The data you quoted are ten years old.|Die Daten, die Sie zitiert haben, sind zehn Jahre alt.|您引用的数据是十年前的。|引用されたデータは10年前のものです。|인용하신 데이터는 10년 전 것입니다.|[Admito que] no son recientes, pero la tendencia se mantiene.|I admit they aren't recent, but the trend still holds.|Ich gebe zu, dass sie nicht aktuell sind, aber der Trend hält an.|我承认这些数据不新，但趋势没有变。|最新のものでないことは認めますが、傾向は変わっていません。|최신 자료가 아니라는 건 인정하지만 추세는 그대로입니다.
+talk.1|¿Mantiene usted lo que dijo ayer?|Do you stand by what you said yesterday?|Bleiben Sie bei dem, was Sie gestern gesagt haben?|您坚持昨天说的话吗？|昨日のご発言は今も変わりませんか。|어제 하신 말씀을 그대로 유지하십니까?|[Me reafirmo en lo dicho]: no hay alternativa.|I stand by what I said: there is no alternative.|Ich bleibe bei dem, was ich gesagt habe: Es gibt keine Alternative.|我坚持我说过的话：别无选择。|発言どおりです。ほかに道はありません。|제가 한 말에 변함이 없습니다. 대안은 없습니다.
+talk.1|Nuestro precio final es de diez mil euros.|Our final price is ten thousand euros.|Unser Endpreis liegt bei zehntausend Euro.|我们的最终报价是一万欧元。|最終価格は1万ユーロです。|저희 최종 가격은 만 유로입니다.|[Estamos dispuestos a llegar a] ocho mil, no más.|We are prepared to go up to eight thousand, no more.|Wir sind bereit, bis achttausend zu gehen, nicht mehr.|我们最多能出到八千，不能再多了。|8,000までなら出せますが、それ以上は無理です。|8천까지는 낼 수 있지만 그 이상은 안 됩니다.
+talk.1|No podemos bajar más el precio.|We can't lower the price any further.|Wir können mit dem Preis nicht weiter runtergehen.|价格我们不能再降了。|これ以上は値下げできません。|가격을 더는 내릴 수 없습니다.|[¿Y si lo compensamos con] un contrato de tres años?|What if we make up for it with a three-year contract?|Und wenn wir das mit einem Dreijahresvertrag ausgleichen?|那如果用一份三年的合同来弥补呢？|では、3年契約で埋め合わせるのはどうでしょう。|그럼 3년 계약으로 보완하면 어떨까요?
+talk.1|¿Qué nos ofrecen a cambio?|What do you offer us in return?|Was bieten Sie uns im Gegenzug?|你们能给我们什么作为交换？|見返りに何を提示していただけますか。|그 대가로 무엇을 제시하시겠습니까?|[A cambio, nos comprometeríamos a] pagar por adelantado.|In return, we would undertake to pay in advance.|Im Gegenzug würden wir uns verpflichten, im Voraus zu zahlen.|作为交换，我们可以承诺预付款项。|その代わり、前払いをお約束します。|그 대신 선불로 지불할 것을 약속드리겠습니다.
+talk.1|Necesitamos la entrega en dos semanas.|We need delivery within two weeks.|Wir brauchen die Lieferung in zwei Wochen.|我们需要两周内交货。|2週間以内に納品していただきたいのですが。|2주 안에 납품해 주셔야 합니다.|[Me temo que eso no es viable]; como mínimo necesitamos un mes.|I'm afraid that isn't feasible; we need a month at the very least.|Ich fürchte, das ist nicht machbar; wir brauchen mindestens einen Monat.|恐怕做不到，我们至少需要一个月。|残念ながらそれは無理です。最低でも1か月必要です。|유감스럽지만 그건 어렵습니다. 최소한 한 달은 필요합니다.
+talk.1|¿Cerramos el acuerdo hoy mismo?|Shall we close the deal today?|Machen wir den Vertrag noch heute fest?|我们今天就把协议定下来吧？|今日のうちに合意をまとめましょうか。|오늘 바로 합의를 마무리할까요?|[Antes de cerrar nada], tendría que consultarlo con mi socio.|Before agreeing to anything, I would have to check with my partner.|Bevor wir etwas festmachen, müsste ich das mit meinem Partner besprechen.|在敲定之前，我得先和合伙人商量一下。|何か決める前に、共同経営者に相談しなければなりません。|무엇이든 확정하기 전에 동업자와 상의해야 합니다.
+talk.1|Es nuestra última oferta.|It's our final offer.|Das ist unser letztes Angebot.|这是我们的最后报价。|これが最終提示です。|이게 저희의 마지막 제안입니다.|[Siendo así], no nos queda más remedio que aceptar.|In that case, we have no choice but to accept.|Wenn das so ist, bleibt uns nichts anderes übrig, als anzunehmen.|既然如此，我们只能接受了。|そういうことなら、受け入れるしかありません。|그렇다면 받아들일 수밖에 없겠네요.
+talk.1|Les ofrecemos un cinco por ciento de descuento.|We are offering you a five per cent discount.|Wir bieten Ihnen fünf Prozent Rabatt an.|我们给你们打九五折。|5パーセントの値引きをご提案します。|5퍼센트 할인을 제안드립니다.|[Lo valoramos positivamente], pero esperábamos algo más.|We appreciate that, but we were hoping for a little more.|Das sehen wir positiv, aber wir hatten auf etwas mehr gehofft.|我们很欢迎，但原本期望能多一些。|ありがたく思いますが、もう少し期待していました。|긍정적으로 생각하지만 조금 더 기대했습니다.
+talk.1|¿Qué es lo mínimo que aceptarían?|What is the least you would accept?|Was ist das Mindeste, das Sie akzeptieren würden?|你们最低能接受多少？|最低どこまでなら受け入れられますか。|최소한 어느 선까지 받아들이시겠습니까?|[Nuestro margen de maniobra es muy limitado].|Our room for manoeuvre is very limited.|Unser Spielraum ist sehr begrenzt.|我们的回旋余地非常有限。|私たちの交渉の余地はごく限られています。|저희의 운신의 폭은 매우 좁습니다.
+talk.1|Adelante, tienes la palabra.|Go ahead, you have the floor.|Bitte, du hast das Wort.|请吧，轮到你发言了。|どうぞ、発言をお願いします。|자, 발표하세요.|Gracias. [Mi intervención se centrará en] tres aspectos.|Thank you. My talk will focus on three aspects.|Danke. Mein Beitrag wird sich auf drei Aspekte konzentrieren.|谢谢。我的发言将集中在三个方面。|ありがとうございます。私の発表では三つの点を取り上げます。|감사합니다. 제 발표는 세 가지 측면에 초점을 맞추겠습니다.
+talk.1|¿Por qué elegiste este tema?|Why did you choose this topic?|Warum hast du dieses Thema gewählt?|你为什么选这个题目？|なぜこのテーマを選んだのですか。|왜 이 주제를 골랐어요?|[Lo que me llevó a investigarlo fue] una pregunta muy sencilla.|What led me to research it was a very simple question.|Was mich dazu gebracht hat, es zu erforschen, war eine ganz einfache Frage.|促使我研究它的，是一个很简单的问题。|研究するきっかけになったのは、とても単純な疑問でした。|제가 이 주제를 연구하게 된 계기는 아주 단순한 질문이었어요.
+talk.1|¿Qué método habéis utilizado?|What method did you use?|Welche Methode habt ihr verwendet?|你们用了什么方法？|どんな方法を使ったのですか。|어떤 방법을 썼어요?|[Hemos optado por un enfoque] cualitativo, basado en entrevistas.|We chose a qualitative approach, based on interviews.|Wir haben uns für einen qualitativen Ansatz entschieden, der auf Interviews beruht.|我们选择了以访谈为基础的定性研究方法。|インタビューにもとづく質的なアプローチを選びました。|인터뷰를 바탕으로 한 질적 접근법을 택했어요.
+talk.1|¿Y qué conclusiones sacáis?|And what conclusions do you draw?|Und welche Schlüsse zieht ihr daraus?|那你们得出了什么结论？|それで、どんな結論が得られましたか。|그래서 어떤 결론을 얻었어요?|[Los resultados apuntan a que] la variable clave es la edad.|The results suggest that the key variable is age.|Die Ergebnisse deuten darauf hin, dass das Alter die entscheidende Variable ist.|结果表明，关键变量是年龄。|結果から、重要な変数は年齢だと考えられます。|결과는 핵심 변수가 나이라는 것을 보여 줘요.
+talk.1|¿No es la muestra demasiado pequeña?|Isn't the sample too small?|Ist die Stichprobe nicht zu klein?|样本是不是太小了？|サンプルが小さすぎませんか。|표본이 너무 작지 않나요?|[Es una limitación que reconocemos]; por eso hablamos de resultados provisionales.|It's a limitation we acknowledge; that's why we speak of provisional results.|Das ist eine Einschränkung, die wir anerkennen; deshalb sprechen wir von vorläufigen Ergebnissen.|这是我们承认的一个局限，所以我们说这是初步结果。|それは私たちも認める限界です。ですから暫定的な結果と言っています。|그건 저희도 인정하는 한계예요. 그래서 잠정적인 결과라고 말하는 거예요.
+talk.1|¿Podrías aclarar ese punto?|Could you clarify that point?|Könntest du diesen Punkt erläutern?|你能把这一点说清楚一些吗？|その点をもう少し説明してもらえますか。|그 부분을 좀 더 설명해 줄 수 있어요?|Por supuesto. [Lo ilustraré con un ejemplo].|Of course. I'll illustrate it with an example.|Natürlich. Ich veranschauliche es an einem Beispiel.|当然。我举个例子来说明。|もちろんです。例を挙げて説明します。|물론이죠. 예를 들어 설명할게요.
+talk.1|Se nos acaba el tiempo.|We are running out of time.|Uns läuft die Zeit davon.|我们时间快到了。|そろそろ時間です。|시간이 다 돼 가요.|[A modo de conclusión], quisiera subrayar una idea.|By way of conclusion, I would like to underline one idea.|Zum Abschluss möchte ich einen Gedanken hervorheben.|最后，我想强调一个观点。|まとめとして、一つの考えを強調したいと思います。|결론적으로 한 가지 생각을 강조하고 싶습니다.
+talk.1|No sé si apuntarme al máster.|I don't know whether to sign up for the master's.|Ich weiß nicht, ob ich mich für den Master anmelden soll.|我不知道要不要报那个硕士。|修士課程に申し込むか迷っているんだ。|석사 과정에 등록할지 모르겠어.|[Piénsalo bien]: te abriría muchas puertas.|Think it over carefully: it would open a lot of doors for you.|Überleg es dir gut: Es würde dir viele Türen öffnen.|好好想想：它会给你带来很多机会。|よく考えてみて。いろんな道が開けるよ。|잘 생각해 봐. 많은 기회가 열릴 거야.
+talk.1|No me convence invertir en esto.|I'm not convinced about investing in this.|Ich bin nicht überzeugt, dass ich darin investieren soll.|我对投资这个没信心。|これに投資するのは気が進まないな。|여기에 투자하는 건 내키지 않아.|[Fíjate en las cifras]: en dos años ha duplicado su valor.|Look at the figures: it has doubled in value in two years.|Schau dir die Zahlen an: In zwei Jahren hat sich der Wert verdoppelt.|你看看数据：两年里它的价值翻了一倍。|数字を見てよ。2年で価値が倍になってる。|숫자를 봐. 2년 만에 가치가 두 배가 됐어.
+talk.1|Es demasiado arriesgado.|It's too risky.|Das ist zu riskant.|风险太大了。|リスクが大きすぎるよ。|너무 위험해.|Vale, pero [¿qué es lo peor que podría pasar]?|OK, but what's the worst that could happen?|Okay, aber was ist das Schlimmste, das passieren könnte?|好吧，可最坏又能怎么样呢？|うん、でも最悪どうなるっていうの？|그래, 그런데 최악의 경우라고 해 봐야 뭐겠어?
+talk.1|Prefiero esperar un poco más.|I'd rather wait a little longer.|Ich warte lieber noch ein bisschen.|我宁愿再等等。|もう少し待ちたいな。|조금 더 기다리는 게 낫겠어.|[Si no lo hacemos ahora], otros lo harán por nosotros.|If we don't do it now, others will do it instead of us.|Wenn wir es nicht jetzt machen, machen es andere an unserer Stelle.|如果我们现在不做，别人就会抢先做了。|今やらなければ、ほかの人に先を越されるよ。|지금 하지 않으면 다른 사람들이 먼저 할 거야.
+talk.1|No sé si merece la pena el esfuerzo.|I don't know if it's worth the effort.|Ich weiß nicht, ob sich die Mühe lohnt.|我不知道是否值得花这份力气。|苦労する価値があるのかわからない。|그만큼 노력할 가치가 있는지 모르겠어.|[Te aseguro que no te arrepentirás].|I promise you won't regret it.|Ich versichere dir, du wirst es nicht bereuen.|我保证你不会后悔的。|絶対に後悔しないって。|장담하는데 후회하지 않을 거야.
+talk.1|Mis padres no me dejan ir al viaje.|My parents won't let me go on the trip.|Meine Eltern lassen mich nicht mit auf die Reise.|我父母不让我去旅行。|両親が旅行に行かせてくれないんだ。|부모님이 여행을 못 가게 하셔.|[¿Y si les explicas] que irás con un grupo organizado?|What if you explain to them that you'll go with an organised group?|Und wenn du ihnen erklärst, dass du mit einer organisierten Gruppe fährst?|那你跟他们解释一下，说你会跟一个组织好的团去，怎么样？|ちゃんとした団体で行くって説明してみたら？|단체로 간다고 설명해 보면 어때?
+talk.1|¿Por qué debería votar a su partido?|Why should I vote for your party?|Warum sollte ich Ihre Partei wählen?|我为什么要投票给你们党？|なぜあなたの党に投票すべきなのですか。|왜 당신의 정당에 투표해야 합니까?|[Le invito a comparar] nuestras propuestas con las de los demás.|I invite you to compare our proposals with those of the others.|Ich lade Sie ein, unsere Vorschläge mit denen der anderen zu vergleichen.|我请您把我们的方案和其他党的比较一下。|私たちの政策を他党のものと比べてみてください。|저희 공약을 다른 당의 공약과 비교해 보시기 바랍니다.
+@title words.1|Academic and professional language|Wissenschaftliche und berufliche Sprache|学术和职场用语|学術と仕事の言葉|학술 및 직업 언어
+@title words.2|Economy, finance and law|Wirtschaft, Finanzen und Recht|经济、金融和法律|経済・金融・法律|경제, 금융, 법
+@title words.3|Science, health and the environment|Wissenschaft, Gesundheit und Umwelt|科学、健康和环境|科学・健康・環境|과학, 건강, 환경
+@title words.4|Politics, history and society|Politik, Geschichte und Gesellschaft|政治、历史和社会|政治・歴史・社会|정치, 역사, 사회
+@title words.5|Arts, culture and media|Kunst, Kultur und Medien|艺术、文化和媒体|芸術・文化・メディア|예술, 문화, 미디어
+@title words.6|Abstract verbs, nuanced adjectives and set phrases|Abstrakte Verben, nuancierte Adjektive und feste Wendungen|抽象动词、细腻的形容词和固定表达|抽象的な動詞・微妙な形容詞・決まった言い回し|추상 동사, 섬세한 형용사, 관용 표현
+@goal words.1|el marco teórico, la ponencia|University and the office have their own vocabulary: a thesis, a conference paper, minutes, a board. With {ex} and the rest of these words you can follow a seminar, read a job offer for a skilled post and understand how a Spanish organisation is run.|Universität und Büro haben ihren eigenen Wortschatz: Doktorarbeit, Vortrag, Protokoll, Vorstand. Mit {ex} und den anderen Wörtern hier folgst du einem Seminar, liest eine Stellenanzeige für Fachkräfte und verstehst, wie eine spanische Organisation funktioniert.|大学和职场都有自己的词汇：论文、会议报告、会议记录、董事会。掌握 {ex} 等这些词，你就能听懂研讨课、读懂高端职位的招聘启事，并了解西班牙机构如何运作。|大学と職場にはそれぞれの語彙があります。論文、学会発表、議事録、取締役会。{ex} などの言葉で、ゼミについていき、専門職の求人を読み、スペインの組織の仕組みを理解できます。|대학과 직장에는 저마다의 어휘가 있어요. 논문, 학회 발표, 회의록, 이사회. {ex} 같은 단어로 세미나를 따라가고, 전문직 구인 공고를 읽고, 스페인 조직이 어떻게 돌아가는지 이해할 수 있어요.|Recognise and understand the words of university study, research, recruitment and company structure, and type them.|Die Wörter aus Studium, Forschung, Personalauswahl und Unternehmensaufbau erkennen, verstehen und eintippen.|认出并理解大学学习、科研、招聘和企业结构方面的词，并能拼写出来。|大学での学び、研究、採用、組織の構造に関する言葉を見分け、理解し、入力できます。|대학 공부, 연구, 채용, 조직 구조에 관한 단어를 알아보고 이해하고 입력할 수 있어요.
+@goal words.2|la prima de riesgo, la sentencia|Economic and legal news has its own code. With {ex} and the rest of these words you can follow a report on interest rates and public debt, read a tenancy contract and understand what a court has decided.|Wirtschafts- und Rechtsnachrichten haben ihren eigenen Code. Mit {ex} und den anderen Wörtern hier folgst du einem Bericht über Zinsen und Staatsschulden, liest einen Mietvertrag und verstehst, was ein Gericht entschieden hat.|经济新闻和法律新闻都有自己的一套说法。掌握 {ex} 等这些词，你就能看懂关于利率和公共债务的报道、读懂租房合同，并明白法院作出了什么判决。|経済と法律のニュースには独特の言葉があります。{ex} などの言葉で、金利や公的債務の報道を追い、賃貸契約書を読み、裁判所の判断を理解できます。|경제와 법 뉴스에는 고유한 말이 있어요. {ex} 같은 단어로 금리와 국가 부채에 관한 보도를 따라가고, 임대 계약서를 읽고, 법원이 무엇을 판결했는지 이해할 수 있어요.|Recognise and understand the words of markets, public finance, taxes, contracts and the courts, and type them.|Die Wörter aus Märkten, öffentlichen Finanzen, Steuern, Verträgen und Gerichten erkennen, verstehen und eintippen.|认出并理解市场、公共财政、税收、合同和法院方面的词，并能拼写出来。|市場、財政、税金、契約、裁判に関する言葉を見分け、理解し、入力できます。|시장, 공공 재정, 세금, 계약, 법원에 관한 단어를 알아보고 이해하고 입력할 수 있어요.
+@goal words.3|el sesgo, la transición energética|A C1 reader can judge a study, not only read about it. With {ex} and the rest of these words you can follow how a trial was designed, what a doctor tells you about a treatment and what the energy transition involves.|Auf C1-Niveau liest du eine Studie nicht nur, du kannst sie auch beurteilen. Mit {ex} und den anderen Wörtern hier verstehst du, wie eine Studie aufgebaut war, was dir ein Arzt über eine Behandlung sagt und was die Energiewende bedeutet.|到了 C1，你不只是读研究报道，还能判断它的可信度。掌握 {ex} 等这些词，你就能看懂研究是怎样设计的、医生对治疗的说明，以及能源转型意味着什么。|C1 の読み手は研究について読むだけでなく、評価もできます。{ex} などの言葉で、研究の設計、医師の治療の説明、エネルギー転換の中身が理解できます。|C1에서는 연구에 대해 읽기만 하는 게 아니라 평가도 할 수 있어요. {ex} 같은 단어로 연구가 어떻게 설계됐는지, 의사가 치료에 대해 하는 설명, 에너지 전환이 무엇을 뜻하는지 이해할 수 있어요.|Recognise and understand the words of research methods, epidemiology, medicine and climate policy, and type them.|Die Wörter aus Forschungsmethoden, Epidemiologie, Medizin und Klimapolitik erkennen, verstehen und eintippen.|认出并理解研究方法、流行病学、医学和气候政策方面的词，并能拼写出来。|研究方法、疫学、医療、気候政策に関する言葉を見分け、理解し、入力できます。|연구 방법, 역학, 의학, 기후 정책에 관한 단어를 알아보고 이해하고 입력할 수 있어요.
+@goal words.4|la moción de censura, la Transición|Spanish politics and history are full of terms that textbooks rarely explain: {ex}, the autonomous communities, the España vaciada. These words let you follow a parliamentary debate and an article about the twentieth century.|Spanische Politik und Geschichte sind voller Begriffe, die Lehrbücher selten erklären: {ex}, die autonomen Gemeinschaften, die España vaciada. Mit diesen Wörtern folgst du einer Parlamentsdebatte und einem Artikel über das 20. Jahrhundert.|西班牙的政治和历史里有很多课本很少解释的词：{ex}、自治区、“空心化的西班牙”。学会这些词，你就能听懂议会辩论，读懂关于二十世纪的文章。|スペインの政治と歴史には、教科書があまり説明しない言葉がたくさんあります。{ex}、自治州、España vaciada。これらの言葉で、議会の討論や20世紀についての記事を追えます。|스페인의 정치와 역사에는 교과서가 잘 설명하지 않는 용어가 많아요. {ex}, 자치 지방, España vaciada. 이 단어들로 의회 토론과 20세기에 관한 기사를 따라갈 수 있어요.|Recognise and understand the words of parliament, elections, Spain's recent history and social change, and type them.|Die Wörter aus Parlament, Wahlen, der jüngeren Geschichte Spaniens und dem gesellschaftlichen Wandel erkennen, verstehen und eintippen.|认出并理解议会、选举、西班牙近代史和社会变迁方面的词，并能拼写出来。|議会、選挙、スペインの近現代史、社会の変化に関する言葉を見分け、理解し、入力できます。|의회, 선거, 스페인 근현대사, 사회 변화에 관한 단어를 알아보고 이해하고 입력할 수 있어요.
+@goal words.5|el claroscuro, la rueda de prensa|To talk about a painting, a play or a news story with precision you need the words critics use: {ex}, the staging, the editorial line. With them you can read an exhibition review and see how the media shape a story.|Um präzise über ein Gemälde, ein Theaterstück oder eine Nachricht zu sprechen, brauchst du die Wörter der Kritiker: {ex}, die Inszenierung, die redaktionelle Linie. Damit liest du eine Ausstellungskritik und erkennst, wie Medien eine Geschichte formen.|要准确地谈论一幅画、一出戏或一条新闻，就需要评论家用的词：{ex}、舞台呈现、编辑方针。学会这些词，你就能读懂展览评论，看出媒体如何塑造一则新闻。|絵画や演劇やニュースを正確に語るには、批評家の言葉が必要です。{ex}、演出、編集方針。これで展覧会評を読み、メディアが話をどう形作るかが見えてきます。|그림, 연극, 뉴스에 대해 정확하게 말하려면 비평가들이 쓰는 말이 필요해요. {ex}, 무대 연출, 편집 방침. 이 단어들로 전시 비평을 읽고 언론이 이야기를 어떻게 만드는지 알 수 있어요.|Recognise and understand the words of painting, literature, theatre, film and journalism, and type them.|Die Wörter aus Malerei, Literatur, Theater, Film und Journalismus erkennen, verstehen und eintippen.|认出并理解绘画、文学、戏剧、电影和新闻方面的词，并能拼写出来。|絵画、文学、演劇、映画、報道に関する言葉を見分け、理解し、入力できます。|회화, 문학, 연극, 영화, 저널리즘에 관한 단어를 알아보고 이해하고 입력할 수 있어요.
+@goal words.6|conllevar, habida cuenta de|What makes a text sound C1 is its glue: verbs like {ex}, adjectives that weigh their words (somero, contundente) and set phrases such as a todas luces. These are the words of reports, essays and serious journalism.|Was einen Text nach C1 klingen lässt, ist sein Bindemittel: Verben wie {ex}, Adjektive, die ihre Worte abwägen (somero, contundente), und feste Wendungen wie a todas luces. Das sind die Wörter von Berichten, Essays und seriösem Journalismus.|让文章有 C1 水平的，是那些起连接作用的词：像 {ex} 这样的动词，措辞讲究的形容词（somero、contundente），还有 a todas luces 这样的固定表达。这些都是报告、论文和严肃新闻里的词。|文章を C1 らしくするのは、文と文をつなぐ言葉です。{ex} のような動詞、言葉を選んだ形容詞（somero、contundente）、a todas luces のような決まった言い回し。報告書、論文、硬派な報道の言葉です。|글을 C1답게 만드는 건 문장을 잇는 말이에요. {ex} 같은 동사, 신중하게 고른 형용사(somero, contundente), a todas luces 같은 관용 표현. 보고서, 논문, 무게 있는 기사에 나오는 말이에요.|Recognise and understand formal verbs, precise adjectives, connectors and set phrases in written texts, and type them.|Formelle Verben, präzise Adjektive, Konnektoren und feste Wendungen in geschriebenen Texten erkennen, verstehen und eintippen.|在书面文章中认出并理解正式的动词、精确的形容词、连接词和固定表达，并能拼写出来。|書き言葉の改まった動詞、正確な形容詞、つなぎの言葉、決まった言い回しを見分け、理解し、入力できます。|글에 나오는 격식 있는 동사, 정확한 형용사, 연결어, 관용 표현을 알아보고 이해하고 입력할 수 있어요.
+words.1|[la tesis doctoral]|doctoral thesis|die Doktorarbeit, die Dissertation|博士论文|博士論文|박사 논문
+words.1|[el doctorado]|doctorate, PhD|die Promotion, das Doktorat|博士学位；博士课程|博士課程・博士号|박사 과정, 박사 학위
+words.1|[el posgrado]|postgraduate studies|das Aufbaustudium, das Postgraduiertenstudium|研究生课程|大学院課程|대학원 과정
+words.1|[el expediente académico]|academic record, transcript|der Notenspiegel, das Leistungszeugnis|学业成绩单|成績証明書・学業成績|학업 성적, 성적 증명서
+words.1|[la convocatoria]|call (for applications); exam session|die Ausschreibung; der Prüfungstermin|（申请、报名的）公告；考期|募集・公募；試験の回|공고, 모집; 시험 회차
+words.1|[la matrícula]|enrolment; registration fee|die Einschreibung; die Studiengebühr|注册，报名；学费|履修登録・登録料|등록, 등록금
+words.1|[la bibliografía]|bibliography, reading list|die Bibliografie, das Literaturverzeichnis|参考书目|参考文献|참고 문헌
+words.1|[el plagio]|plagiarism|das Plagiat|抄袭，剽窃|盗用・剽窃|표절
+words.1|[la ponencia]|paper, talk (at a conference)|der Vortrag, das Referat|（会议上的）报告，发言|（学会での）発表|(학회) 발표
+words.1|[el ponente]|speaker (at a conference)|der Referent, der Redner|（会议）报告人，发言人|発表者・講演者|발표자, 연사
+words.1|[el congreso]|conference, congress|der Kongress, die Tagung|大会，学术会议|学会・大会|학술 대회, 대회
+words.1|[el marco teórico]|theoretical framework|der theoretische Rahmen|理论框架|理論的枠組み|이론적 틀
+words.1|[la metodología]|methodology|die Methodik, die Methodologie|方法论，研究方法|方法論|방법론
+words.1|[el enfoque]|approach, focus|der Ansatz|角度，思路|アプローチ・視点|접근법, 관점
+words.1|[el planteamiento]|approach; way of framing a problem|die Herangehensweise, die Fragestellung|思路，提法|問題の立て方・考え方|문제 제기 방식, 접근
+words.1|[la premisa]|premise|die Prämisse, die Voraussetzung|前提|前提|전제
+words.1|[el rigor]|rigour|die Genauigkeit, die Strenge|严谨|厳密さ|엄밀함
+words.1|[la salvedad]|exception, reservation|die Einschränkung, der Vorbehalt|保留，例外|但し書き・例外|예외, 단서
+words.1|[la docencia]|teaching (as a profession)|die Lehre, die Lehrtätigkeit|教学工作|教職・教育活動|교육 활동, 강의
+words.1|[el profesorado]|teaching staff|der Lehrkörper, die Lehrkräfte|全体教师，师资|教員（全体）|교원, 교수진
+words.1|[la aptitud]|aptitude, ability|die Eignung, die Fähigkeit|能力，资质|適性・能力|적성, 능력
+words.1|[la destreza]|skill, dexterity|die Geschicklichkeit, die Fertigkeit|技能，熟练|技能・腕前|기량, 솜씨
+words.1|[la vacante]|vacancy|die freie Stelle|空缺职位|欠員・空きポスト|공석, 결원
+words.1|[el proceso de selección]|selection process|das Auswahlverfahren|选拔程序，招聘流程|選考過程|선발 과정
+words.1|[la carta de presentación]|cover letter|das Anschreiben|求职信|カバーレター・添え状|자기소개서, 커버 레터
+words.1|[las oposiciones]|competitive exams (for public posts)|das Auswahlverfahren für den öffentlichen Dienst|（西班牙）公职竞争考试|公務員採用試験（スペイン）|(스페인) 공무원 채용 시험
+words.1|[el opositor]|candidate (in public-service exams)|der Bewerber (im Auswahlverfahren für den öffentlichen Dienst)|公职考试考生|公務員試験の受験者|공무원 시험 준비생
+words.1|[el organigrama]|organisation chart|das Organigramm|组织结构图|組織図|조직도
+words.1|[la jerarquía]|hierarchy|die Hierarchie|等级制度，层级|階層・ヒエラルキー|위계, 서열
+words.1|[el mando intermedio]|middle manager|die mittlere Führungskraft|中层管理人员|中間管理職|중간 관리자
+words.1|[el directivo]|executive, senior manager|die Führungskraft|高管，领导层成员|経営幹部|임원, 경영진
+words.1|[la junta directiva]|board of directors|der Vorstand|董事会，理事会|取締役会・理事会|이사회
+words.1|[el orden del día]|agenda (of a meeting)|die Tagesordnung|议程|議事日程|안건, 회의 안건
+words.1|[el acta]|minutes (of a meeting)|das Protokoll|会议记录|議事録|회의록
+words.1|[la memoria]|annual report; dissertation; memory|der Jahresbericht; die Abschlussarbeit; das Gedächtnis|年度报告；论文；记忆|年次報告書・論文・記憶|연례 보고서, 논문, 기억
+words.1|[el borrador]|draft|der Entwurf|草稿|草案・下書き|초안
+words.1|[la prórroga]|extension (of a deadline)|die Verlängerung, der Aufschub|延期，延长|延長・猶予|연장, 유예
+words.1|[el visto bueno]|approval, go-ahead|die Zustimmung, das grüne Licht|批准，同意|承認・ゴーサイン|승인, 허락
+words.1|[el desempeño]|performance (in a job)|die Leistung, die Ausübung|（工作）表现|職務遂行・業績|업무 수행, 성과
+words.1|[desempeñar]|to perform, hold (a role)|ausüben, bekleiden|担任，履行|（職務を）果たす・務める|(직무를) 수행하다, 맡다
+words.1|[delegar]|to delegate|delegieren|委派，授权|任せる・委任する|위임하다
+words.1|[redactar]|to write, draft|verfassen, abfassen|撰写，起草|（文書を）書く・作成する|작성하다
+words.1|[exponer]|to set out, present; to exhibit|darlegen; ausstellen|阐述；展出|述べる・発表する；展示する|설명하다, 발표하다; 전시하다
+words.1|[argumentar]|to argue (a case)|argumentieren|论证，论述|論じる・根拠を示す|논증하다, 주장하다
+words.1|[sintetizar]|to summarise, synthesise|zusammenfassen|概括，归纳|要約する・まとめる|요약하다, 종합하다
+words.1|[titularse]|to graduate|einen Abschluss machen|获得学位，毕业|学位を取る・卒業する|학위를 받다, 졸업하다
+words.1|[cualificado]|qualified, skilled|qualifiziert|有资质的，熟练的|資格のある・熟練した|자격을 갖춘, 숙련된
+words.1|[riguroso]|rigorous|gründlich, streng|严谨的|厳密な|엄밀한
+words.1|[interdisciplinar]|interdisciplinary|interdisziplinär|跨学科的|学際的な|학제 간의
+words.1|[polivalente]|versatile, multi-skilled|vielseitig einsetzbar|多面手的，多功能的|多能な・何でもこなせる|다재다능한, 다목적의
+words.2|[el tipo de interés]|interest rate|der Zinssatz|利率|金利|금리, 이자율
+words.2|[la prima de riesgo]|risk premium (bond spread)|der Risikoaufschlag|风险溢价|リスクプレミアム（国債の利回り差）|리스크 프리미엄, 국채 가산 금리
+words.2|[el déficit]|deficit|das Defizit|赤字|赤字|적자
+words.2|[el superávit]|surplus|der Überschuss|盈余，顺差|黒字|흑자
+words.2|[el endeudamiento]|indebtedness, borrowing|die Verschuldung|负债|負債・借り入れ|부채, 채무
+words.2|[la liquidez]|liquidity|die Liquidität|流动性，流动资金|流動性・手元資金|유동성
+words.2|[el activo]|asset|der Vermögenswert, das Aktivum|资产|資産|자산
+words.2|[el pasivo]|liability|die Verbindlichkeit, das Passivum|负债|負債|부채
+words.2|[el dividendo]|dividend|die Dividende|股息，红利|配当|배당금
+words.2|[la plusvalía]|capital gain|der Wertzuwachs, der Veräußerungsgewinn|增值，资本收益|値上がり益・キャピタルゲイン|양도 차익, 시세 차익
+words.2|[la especulación]|speculation|die Spekulation|投机|投機|투기
+words.2|[la burbuja inmobiliaria]|housing bubble|die Immobilienblase|房地产泡沫|不動産バブル|부동산 거품
+words.2|[el rescate]|bailout; rescue|die Rettung, das Rettungspaket|救助，纾困|救済（措置）・救助|구제 금융; 구조
+words.2|[la austeridad]|austerity|die Sparpolitik|紧缩|緊縮|긴축
+words.2|[la evasión fiscal]|tax evasion|die Steuerhinterziehung|逃税|脱税|탈세
+words.2|[el blanqueo de capitales]|money laundering|die Geldwäsche|洗钱|資金洗浄・マネーロンダリング|자금 세탁
+words.2|[el paraíso fiscal]|tax haven|die Steueroase|避税天堂|租税回避地・タックスヘイブン|조세 피난처
+words.2|[Hacienda]|the Tax Agency, the Treasury (Spain)|das Finanzamt, das Finanzministerium (Spanien)|（西班牙）税务机关，财政部|（スペインの）税務当局・財務省|(스페인) 국세청, 재무부
+words.2|[la desgravación]|tax deduction|der Steuerabzug, die Steuerermäßigung|税收减免|税控除|세금 공제
+words.2|[el arancel]|tariff, customs duty|der Zoll|关税|関税|관세
+words.2|[la balanza comercial]|trade balance|die Handelsbilanz|贸易差额|貿易収支|무역 수지
+words.2|[el IPC]|consumer price index (CPI)|der Verbraucherpreisindex|居民消费价格指数|消費者物価指数|소비자 물가 지수
+words.2|[la devaluación]|devaluation|die Abwertung|贬值|切り下げ・通貨安|평가 절하
+words.2|[el moroso]|defaulter, late payer|der säumige Schuldner|拖欠债务的人|滞納者|체납자, 연체자
+words.2|[el aval]|guarantee; guarantor|die Bürgschaft; der Bürge|担保；担保人|保証・保証人|보증, 보증인
+words.2|[amortizar]|to pay off; to recoup|tilgen; amortisieren|分期偿还；收回成本|返済する・元を取る|상환하다; 본전을 뽑다
+words.2|[embargar]|to seize (property)|pfänden, beschlagnahmen|查封，扣押|差し押さえる|압류하다
+words.2|[desahuciar]|to evict|zwangsräumen|（强制）驱逐租户或房主|立ち退かせる|강제 퇴거시키다
+words.2|[la sentencia]|ruling, judgment|das Urteil|判决|判決|판결
+words.2|[el fallo]|ruling, verdict; flaw|das Urteil; der Fehler|裁决；故障，缺陷|判決・裁定；欠陥|판결; 결함
+words.2|[la jurisprudencia]|case law|die Rechtsprechung|判例|判例|판례
+words.2|[el fiscal]|public prosecutor|der Staatsanwalt|检察官|検察官|검사
+words.2|[el letrado]|lawyer (formal)|der Rechtsanwalt (gehoben)|律师（正式用语）|弁護士（改まった言い方）|변호사(격식체)
+words.2|[el notario]|notary|der Notar|公证人|公証人|공증인
+words.2|[la escritura]|deed; writing|die Urkunde; die Schrift|契据，地契；文字|証書・登記証書；文字|증서; 문자
+words.2|[la cláusula]|clause|die Klausel|条款|条項|조항
+words.2|[la rescisión]|cancellation (of a contract)|die Aufhebung, die Kündigung (eines Vertrags)|（合同的）解除|（契約の）解除|(계약) 해지
+words.2|[el incumplimiento]|breach, non-compliance|der Verstoß, die Nichterfüllung|违约，不履行|不履行・違反|불이행, 위반
+words.2|[la fianza]|deposit; bail|die Kaution|押金；保释金|保証金・敷金；保釈金|보증금; 보석금
+words.2|[la herencia]|inheritance|das Erbe|遗产|遺産・相続|유산, 상속
+words.2|[el testamento]|will|das Testament|遗嘱|遺言・遺言書|유언장
+words.2|[la estafa]|fraud, swindle|der Betrug|诈骗|詐欺|사기
+words.2|[el soborno]|bribe, bribery|die Bestechung|贿赂|賄賂|뇌물
+words.2|[la presunción de inocencia]|presumption of innocence|die Unschuldsvermutung|无罪推定|推定無罪|무죄 추정
+words.2|[el indulto]|pardon|die Begnadigung|特赦|恩赦|사면
+words.2|[recurrir]|to appeal; to resort to|Berufung einlegen; zurückgreifen auf|上诉；求助于|上訴する；頼る|항소하다; 의지하다
+words.2|[absolver]|to acquit|freisprechen|宣告无罪|無罪にする|무죄를 선고하다
+words.2|[imputar]|to charge, accuse|beschuldigen, zur Last legen|指控，归咎|（罪を）問う・帰する|혐의를 두다, 기소하다
+words.2|[heredar]|to inherit|erben|继承|相続する・受け継ぐ|상속하다, 물려받다
+words.2|[lucrativo]|lucrative|lukrativ, gewinnbringend|有利可图的|もうかる・営利の|수익성 높은
+words.3|[el método científico]|scientific method|die wissenschaftliche Methode|科学方法|科学的方法|과학적 방법
+words.3|[la variable]|variable|die Variable|变量|変数|변수
+words.3|[el grupo de control]|control group|die Kontrollgruppe|对照组|対照群|대조군
+words.3|[el placebo]|placebo|das Placebo|安慰剂|偽薬・プラセボ|위약
+words.3|[la correlación]|correlation|die Korrelation|相关性|相関|상관관계
+words.3|[la causalidad]|causality|die Kausalität|因果关系|因果関係|인과 관계
+words.3|[el sesgo]|bias|die Verzerrung, der Bias|偏差，偏见|偏り・バイアス|편향
+words.3|[el umbral]|threshold|die Schwelle|门槛，阈值|しきい値・境目|문턱, 한계치
+words.3|[la tasa]|rate; fee|die Rate, die Quote; die Gebühr|比率；费用|率；料金|비율; 요금
+words.3|[la incidencia]|incidence; impact|die Häufigkeit, die Inzidenz; die Auswirkung|发病率；影响|発生率；影響|발생률; 영향
+words.3|[el contagio]|infection, contagion|die Ansteckung|传染|感染|전염, 감염
+words.3|[el patógeno]|pathogen|der Krankheitserreger|病原体|病原体|병원체
+words.3|[el anticuerpo]|antibody|der Antikörper|抗体|抗体|항체
+words.3|[la cepa]|strain (of a virus or bacterium)|der Stamm|毒株，菌株|（ウイルスや菌の）株|(바이러스, 세균의) 균주
+words.3|[la mutación]|mutation|die Mutation|突变|突然変異|돌연변이
+words.3|[el genoma]|genome|das Genom|基因组|ゲノム|게놈, 유전체
+words.3|[la esperanza de vida]|life expectancy|die Lebenserwartung|预期寿命|平均寿命|기대 수명
+words.3|[la mortalidad]|mortality|die Sterblichkeit|死亡率|死亡率|사망률
+words.3|[la dolencia]|ailment|das Leiden, die Beschwerde|疾病，病痛|病気・持病|질환, 병
+words.3|[el cribado]|screening|das Screening, die Vorsorgeuntersuchung|筛查|検診・スクリーニング|선별 검사
+words.3|[el pronóstico]|prognosis; forecast|die Prognose; die Vorhersage|预后；预报|予後；予報|예후; 예보
+words.3|[la secuela]|after-effect; sequel|die Folgeerscheinung; die Fortsetzung|后遗症；续集|後遺症；続編|후유증; 속편
+words.3|[el quirófano]|operating theatre|der Operationssaal|手术室|手術室|수술실
+words.3|[el trasplante]|transplant|die Transplantation|移植|移植|이식
+words.3|[el donante]|donor|der Spender|捐献者|ドナー・提供者|기증자
+words.3|[la dosis]|dose|die Dosis|剂量|服用量・用量|복용량, 투여량
+words.3|[el principio activo]|active ingredient|der Wirkstoff|有效成分|有効成分|유효 성분
+words.3|[la transición energética]|energy transition|die Energiewende|能源转型|エネルギー転換|에너지 전환
+words.3|[la descarbonización]|decarbonisation|die Dekarbonisierung|去碳化，脱碳|脱炭素化|탈탄소화
+words.3|[la eficiencia energética]|energy efficiency|die Energieeffizienz|能效|エネルギー効率|에너지 효율
+words.3|[la economía circular]|circular economy|die Kreislaufwirtschaft|循环经济|循環型経済|순환 경제
+words.3|[la capa de ozono]|ozone layer|die Ozonschicht|臭氧层|オゾン層|오존층
+words.3|[el acuífero]|aquifer|der Grundwasserleiter|含水层|帯水層|대수층
+words.3|[el caudal]|flow (of a river); fortune|die Wassermenge, der Durchfluss; das Vermögen|流量；财富|（川の）流量；財産|유량; 재산
+words.3|[la ola de calor]|heatwave|die Hitzewelle|热浪|熱波|폭염
+words.3|[la dana]|cut-off low (storm with torrential rain)|das Höhentief (Unwetter mit Starkregen)|孤立低压（带来暴雨）|寒冷渦（豪雨をもたらす）|절리 저기압(폭우를 부름)
+words.3|[la especie invasora]|invasive species|die invasive Art|入侵物种|外来侵入種|침입종
+words.3|[el hábitat]|habitat|der Lebensraum|栖息地|生息地|서식지
+words.3|[el monocultivo]|monoculture|die Monokultur|单一种植|単一栽培|단일 경작
+words.3|[el compostaje]|composting|die Kompostierung|堆肥制作|堆肥化|퇴비화
+words.3|[mitigar]|to mitigate|abmildern|减轻，缓解|和らげる・緩和する|완화하다
+words.3|[paliar]|to alleviate|lindern|缓解，减轻|軽減する・和らげる|경감하다, 덜다
+words.3|[erradicar]|to eradicate|ausrotten|根除|根絶する|근절하다
+words.3|[propagarse]|to spread|sich ausbreiten|传播，蔓延|広がる・まん延する|퍼지다, 확산되다
+words.3|[contagiar]|to infect, pass on|anstecken|传染|うつす・感染させる|옮기다, 전염시키다
+words.3|[crónico]|chronic|chronisch|慢性的|慢性の|만성의
+words.3|[nocivo]|harmful|schädlich|有害的|有害な|해로운
+words.3|[contagioso]|contagious|ansteckend|有传染性的|感染力のある・うつりやすい|전염성의
+words.3|[transgénico]|genetically modified|gentechnisch verändert|转基因的|遺伝子組み換えの|유전자 변형의
+words.3|[endémico]|endemic|endemisch|地方性的；特有的|風土病の・固有の|풍토성의, 고유의
+words.4|[la legislatura]|parliamentary term|die Legislaturperiode|（议会的）任期，届|（議会の）任期・会期|(의회) 임기
+words.4|[el escaño]|seat (in parliament)|der Sitz, das Mandat|议席|議席|의석
+words.4|[el Senado]|Senate|der Senat|参议院|上院|상원
+words.4|[la moción de censura]|motion of no confidence|das Misstrauensvotum|不信任动议|不信任決議案|불신임 동의안
+words.4|[la investidura]|investiture (the vote that elects the head of government)|die Wahl des Regierungschefs|（议会对政府首脑的）授权投票|首相指名投票|(총리) 선출 투표, 취임
+words.4|[la coalición]|coalition|die Koalition|联盟，联合政府|連立|연립, 연합
+words.4|[el pacto]|pact, agreement|der Pakt, die Vereinbarung|协议，盟约|協定・合意|협정, 합의
+words.4|[el decreto]|decree|das Dekret, die Verordnung|法令|政令|법령, 시행령
+words.4|[la enmienda]|amendment|der Änderungsantrag|修正案|修正案|수정안
+words.4|[el proyecto de ley]|bill|der Gesetzentwurf|法案|法案|법안
+words.4|[la soberanía]|sovereignty|die Souveränität|主权|主権|주권
+words.4|[la comunidad autónoma]|autonomous community (one of Spain's regions)|die autonome Gemeinschaft (Region Spaniens)|（西班牙的）自治区|（スペインの）自治州|(스페인의) 자치 지방
+words.4|[la monarquía parlamentaria]|parliamentary monarchy|die parlamentarische Monarchie|议会君主制|議会君主制|의회 군주제
+words.4|[la dictadura]|dictatorship|die Diktatur|独裁|独裁（政治）|독재
+words.4|[la Transición]|the Transition (Spain, 1975–1982)|die Transición (Spaniens Übergang zur Demokratie)|（西班牙的）民主过渡时期|（スペインの）民主化移行期|(스페인의) 민주화 이행기
+words.4|[la Guerra Civil]|the Civil War (Spain, 1936–1939)|der Spanische Bürgerkrieg|（西班牙）内战|（スペイン）内戦|(스페인) 내전
+words.4|[el exilio]|exile|das Exil|流亡|亡命・追放|망명
+words.4|[la posguerra]|post-war period|die Nachkriegszeit|战后时期|戦後|전후 시기
+words.4|[la memoria histórica]|historical memory|die Erinnerungskultur, das historische Gedächtnis|历史记忆|歴史の記憶|역사적 기억
+words.4|[el golpe de Estado]|coup d'état|der Staatsstreich, der Putsch|政变|クーデター|쿠데타
+words.4|[el régimen]|regime; diet|das Regime; die Diät|政权；（饮食）规定|体制・政権；食事療法|정권, 체제; 식이 요법
+words.4|[la amnistía]|amnesty|die Amnestie|大赦|大赦|사면
+words.4|[el tratado]|treaty|der Vertrag|条约|条約|조약
+words.4|[la cumbre]|summit|der Gipfel|峰会；山顶|首脳会議・サミット；頂上|정상 회담; 정상
+words.4|[el embajador]|ambassador|der Botschafter|大使|大使|대사
+words.4|[la polarización]|polarisation|die Polarisierung|两极分化|分極化・二極化|양극화
+words.4|[el populismo]|populism|der Populismus|民粹主义|ポピュリズム|포퓰리즘
+words.4|[el electorado]|electorate|die Wählerschaft|选民|有権者|유권자
+words.4|[la abstención]|abstention|die Stimmenthaltung, die Wahlenthaltung|弃权|棄権|기권
+words.4|[el escrutinio]|vote count|die Stimmenauszählung|计票|開票|개표
+words.4|[la urna]|ballot box|die Wahlurne|投票箱|投票箱|투표함
+words.4|[el padrón]|register of residents|das Einwohnermelderegister|居民登记册|住民登録|주민 등록부
+words.4|[la burocracia]|bureaucracy, red tape|die Bürokratie|官僚主义，繁文缛节|お役所仕事・官僚制|관료주의, 번거로운 절차
+words.4|[la brecha]|gap; breach|die Kluft, die Lücke|差距；缺口|格差・隔たり；裂け目|격차; 틈
+words.4|[la exclusión social]|social exclusion|die soziale Ausgrenzung|社会排斥|社会的排除|사회적 배제
+words.4|[la movilidad social]|social mobility|die soziale Mobilität|社会流动性|社会的流動性|사회적 이동성
+words.4|[la España vaciada]|“emptied Spain” (depopulated rural areas)|das „entleerte Spanien“ (entvölkerte ländliche Gebiete)|“被掏空的西班牙”（人口流失的农村地区）|「空っぽにされたスペイン」（過疎の農村部）|'텅 빈 스페인'(인구가 빠져나간 농촌)
+words.4|[el éxodo rural]|rural exodus|die Landflucht|农村人口外流|農村からの人口流出|이농 현상
+words.4|[la gentrificación]|gentrification|die Gentrifizierung|绅士化，中产阶级化|ジェントリフィケーション・高級化|젠트리피케이션
+words.4|[el colectivo]|group (of people), community|die Gruppe, die Gemeinschaft|群体|（社会的な）集団・層|집단, 계층
+words.4|[legislar]|to legislate|Gesetze erlassen|立法|法律を制定する|입법하다
+words.4|[promulgar]|to enact, promulgate|verkünden, erlassen|颁布|公布する|공포하다
+words.4|[ratificar]|to ratify|ratifizieren|批准|批准する|비준하다
+words.4|[destituir]|to dismiss, remove from office|absetzen, entlassen|撤职，罢免|解任する・罷免する|해임하다
+words.4|[abstenerse]|to abstain|sich enthalten|弃权；克制|棄権する・控える|기권하다, 삼가다
+words.4|[sublevarse]|to rise up, rebel|sich erheben, rebellieren|起义，造反|反乱を起こす・蜂起する|봉기하다, 반란을 일으키다
+words.4|[exiliarse]|to go into exile|ins Exil gehen|流亡|亡命する|망명하다
+words.4|[autonómico]|regional (of an autonomous community)|regional (einer autonomen Gemeinschaft)|自治区的|自治州の|자치 지방의
+words.4|[partidista]|partisan|parteiisch|党派的，偏袒本党的|党派的な|당파적인
+words.4|[demagógico]|demagogic|demagogisch|蛊惑人心的，煽动性的|扇動的な・デマゴギー的な|선동적인
+words.5|[el lienzo]|canvas|die Leinwand|画布|画布・キャンバス|캔버스, 화폭
+words.5|[el óleo]|oil painting; oil paint|das Ölgemälde; die Ölfarbe|油画；油画颜料|油絵；油絵の具|유화; 유화 물감
+words.5|[la acuarela]|watercolour|das Aquarell|水彩画|水彩画|수채화
+words.5|[el boceto]|sketch|die Skizze|草图|スケッチ・下絵|스케치, 밑그림
+words.5|[el autorretrato]|self-portrait|das Selbstporträt|自画像|自画像|자화상
+words.5|[el bodegón]|still life|das Stillleben|静物画|静物画|정물화
+words.5|[el claroscuro]|chiaroscuro (light and shade)|das Helldunkel|明暗对比|明暗法・キアロスクーロ|명암법
+words.5|[el mural]|mural|das Wandgemälde|壁画|壁画|벽화
+words.5|[el grabado]|engraving, print|der Stich, die Druckgrafik|版画|版画|판화
+words.5|[la instalación]|installation (art)|die Installation|装置艺术|インスタレーション|설치 미술
+words.5|[el comisario]|curator (in Spain; Latin America: curador)|der Kurator|策展人|（展覧会の）キュレーター|큐레이터
+words.5|[la retrospectiva]|retrospective|die Retrospektive|回顾展|回顧展|회고전
+words.5|[la pinacoteca]|picture gallery (museum)|die Gemäldegalerie|美术馆，画廊|絵画館・美術館|미술관, 회화관
+words.5|[la restauración]|restoration|die Restaurierung|修复|修復|복원
+words.5|[el manuscrito]|manuscript|das Manuskript, die Handschrift|手稿|原稿・写本|원고, 필사본
+words.5|[el narrador]|narrator|der Erzähler|叙述者|語り手|서술자, 화자
+words.5|[la metáfora]|metaphor|die Metapher|隐喻|隠喩・メタファー|은유
+words.5|[la prosa]|prose|die Prosa|散文|散文|산문
+words.5|[la estrofa]|stanza|die Strophe|诗节|連・スタンザ|(시의) 연
+words.5|[el soneto]|sonnet|das Sonett|十四行诗|ソネット|소네트
+words.5|[el género]|genre; gender; goods|die Gattung, das Genre; das Geschlecht; die Ware|体裁，类型；性别；货物|ジャンル；性別；商品|장르; 성별; 상품
+words.5|[el superventas]|bestseller|der Bestseller|畅销书|ベストセラー|베스트셀러
+words.5|[el dramaturgo]|playwright|der Dramatiker|剧作家|劇作家|극작가
+words.5|[la puesta en escena]|staging, production|die Inszenierung|舞台呈现，导演手法|演出|무대 연출
+words.5|[la escenografía]|set design|das Bühnenbild|舞台布景|舞台美術|무대 미술
+words.5|[el vestuario]|costumes; changing room|die Kostüme; die Umkleide|服装；更衣室|衣装；更衣室|의상; 탈의실
+words.5|[el montaje]|editing (of a film); staging|der Schnitt; die Inszenierung|剪辑；（舞台）制作|編集；（舞台の）演出|편집; 연출
+words.5|[el plano]|shot (in film); plan, map|die Einstellung; der Plan|镜头；平面图|ショット；図面|숏, 장면; 도면
+words.5|[el largometraje]|feature film|der Spielfilm|长片，故事片|長編映画|장편 영화
+words.5|[el cortometraje]|short film|der Kurzfilm|短片|短編映画|단편 영화
+words.5|[la productora]|production company|die Produktionsfirma|制片公司|制作会社|제작사
+words.5|[la cartelera]|listings (what's on)|das Programm, der Spielplan|（电影、演出的）节目单|上映・上演案内|상영 시간표, 공연 안내
+words.5|[la exclusiva]|exclusive (story)|die Exklusivmeldung|独家新闻|独占記事・スクープ|독점 기사, 단독 보도
+words.5|[la rueda de prensa]|press conference|die Pressekonferenz|新闻发布会|記者会見|기자 회견
+words.5|[el comunicado]|statement, press release|die Mitteilung, die Pressemitteilung|声明，公报|声明・発表文|성명, 발표문
+words.5|[la agencia de noticias]|news agency|die Nachrichtenagentur|通讯社|通信社|통신사
+words.5|[el periodismo de investigación]|investigative journalism|der investigative Journalismus|调查性新闻|調査報道|탐사 보도
+words.5|[la línea editorial]|editorial line|die redaktionelle Linie|编辑方针|編集方針|편집 방침
+words.5|[el pódcast]|podcast|der Podcast|播客|ポッドキャスト|팟캐스트
+words.5|[plasmar]|to capture, express|darstellen, festhalten|表现，体现|表現する・描き出す|표현하다, 담아내다
+words.5|[retratar]|to portray|porträtieren, darstellen|描绘，刻画|描写する・描く|묘사하다, 그리다
+words.5|[evocar]|to evoke|heraufbeschwören, wachrufen|唤起，使人想起|呼び起こす・思い起こさせる|불러일으키다, 떠올리게 하다
+words.5|[ambientar]|to set (a story somewhere)|ansiedeln, spielen lassen|把（故事）背景设在|（物語の）舞台を設定する|(이야기의) 배경을 설정하다
+words.5|[divulgar]|to popularise; to disclose|verbreiten, allgemeinverständlich vermitteln|普及，传播；泄露|広める・普及させる；公表する|대중화하다, 알리다; 누설하다
+words.5|[desmentir]|to deny (a report)|dementieren|否认，辟谣|否定する・打ち消す|부인하다
+words.5|[filtrar]|to leak; to filter|durchsickern lassen; filtern|泄露；过滤|漏らす・リークする；ろ過する|유출하다; 거르다
+words.5|[tergiversar]|to distort, twist|verdrehen, verfälschen|歪曲|歪曲する・ねじ曲げる|왜곡하다
+words.5|[costumbrista]|depicting local customs and manners|sittenschildernd|描写风土人情的|風俗描写の|풍속을 묘사하는
+words.5|[efímero]|ephemeral|vergänglich, kurzlebig|短暂的|はかない・つかの間の|덧없는, 순간적인
+words.5|[sobrecogedor]|awe-inspiring, overwhelming|überwältigend, ergreifend|震撼人心的|圧倒的な・胸を打つ|압도적인, 숙연하게 하는
+words.6|[conllevar]|to entail, involve|mit sich bringen|带来，意味着|伴う・もたらす|수반하다
+words.6|[acarrear]|to bring about (trouble)|nach sich ziehen|招致，引起（麻烦）|（悪い結果を）招く|(나쁜 결과를) 초래하다
+words.6|[desencadenar]|to trigger, unleash|auslösen|引发|引き起こす|촉발하다
+words.6|[propiciar]|to favour, foster|begünstigen|促成，有利于|促す・助長する|조성하다, 유리하게 하다
+words.6|[subyacer]|to underlie|zugrunde liegen|隐含在……之下，作为根源|根底にある|기저에 깔려 있다
+words.6|[atenuar]|to tone down, lessen|abschwächen, mildern|减弱，减轻|弱める・和らげる|약화시키다, 누그러뜨리다
+words.6|[agravar]|to make worse|verschärfen, verschlimmern|加剧，恶化|悪化させる|악화시키다
+words.6|[matizar]|to qualify, add nuance to|präzisieren, differenzieren|补充说明，使更细致|ニュアンスを加える・補足する|단서를 달다, 미묘하게 조정하다
+words.6|[sopesar]|to weigh up|abwägen|权衡|比較検討する・はかりにかける|따져 보다, 저울질하다
+words.6|[vislumbrar]|to glimpse, begin to see|erahnen, sich abzeichnen sehen|隐约看到，初见端倪|かすかに見える・見通す|어렴풋이 보다, 짐작하다
+words.6|[constatar]|to confirm, note|feststellen|证实，确认|確認する・確かめる|확인하다
+words.6|[esclarecer]|to clear up, shed light on|aufklären|查明，澄清|解明する|규명하다, 밝히다
+words.6|[eludir]|to avoid, evade|umgehen, ausweichen|回避，逃避|回避する・逃れる|회피하다
+words.6|[recabar]|to gather, collect (information, support)|einholen, sammeln|收集，征集|（情報や支持を）集める|(정보, 지지를) 모으다
+words.6|[solventar]|to resolve, settle|lösen, regeln|解决|解決する・片づける|해결하다
+words.6|[menoscabar]|to undermine|beeinträchtigen, schmälern|损害，削弱|損なう・傷つける|손상시키다, 훼손하다
+words.6|[ahondar]|to go deeper (into)|vertiefen|深入（探讨）|掘り下げる|깊이 파고들다
+words.6|[ineludible]|unavoidable|unumgänglich|不可回避的|避けられない|피할 수 없는
+words.6|[inherente]|inherent|innewohnend, inhärent|固有的|本来備わっている・固有の|내재된, 고유한
+words.6|[exhaustivo]|thorough, exhaustive|erschöpfend, gründlich|详尽的，全面的|徹底的な・網羅的な|철저한, 빠짐없는
+words.6|[somero]|brief, superficial|oberflächlich, knapp|粗略的，简略的|大まかな・ざっとした|간략한, 피상적인
+words.6|[sesgado]|biased, slanted|einseitig, verzerrt|有偏向的|偏った|편향된
+words.6|[contundente]|forceful, conclusive|überzeugend, durchschlagend|有力的，确凿的|説得力のある・決定的な|설득력 있는, 단호한
+words.6|[pertinente]|relevant, appropriate|zutreffend, angebracht|相关的，恰当的|適切な・関連のある|적절한, 관련 있는
+words.6|[fehaciente]|reliable, irrefutable (proof)|beweiskräftig, glaubwürdig|确凿的|確かな・信頼できる（証拠）|확실한, 믿을 만한
+words.6|[paulatino]|gradual|allmählich|逐渐的|徐々の・段階的な|점진적인
+words.6|[inminente]|imminent|unmittelbar bevorstehend|迫在眉睫的|差し迫った|임박한
+words.6|[ostensible]|obvious, evident|offensichtlich|明显的|明白な・目に見える|뚜렷한, 명백한
+words.6|[no en vano]|not for nothing|nicht umsonst|难怪，并非偶然|だてに〜ない・それもそのはず|괜히 그런 게 아니라
+words.6|[así las cosas]|as things stand|bei dieser Lage der Dinge|既然情况如此|こうした状況で|상황이 이러하니
+words.6|[en lo que respecta a]|as regards|was … betrifft|至于，就……而言|〜に関しては|~에 관해서는
+words.6|[a tenor de]|in the light of, according to|gemäß, angesichts|根据，按照|〜によれば・〜からすると|~에 따르면, ~에 비추어
+words.6|[con vistas a]|with a view to|im Hinblick auf|着眼于，为了|〜を見据えて|~을 염두에 두고
+words.6|[habida cuenta de]|bearing in mind|in Anbetracht|考虑到|〜を考慮すると|~을 고려하면
+words.6|[por ende]|therefore, hence|folglich, daher|因此|それゆえ|그러므로
+words.6|[en aras de]|for the sake of|um … willen, zugunsten|为了|〜のために|~을 위하여
+words.6|[a la postre]|in the end|letztlich, am Ende|最终|結局は|결국
+words.6|[a juzgar por]|judging by|nach … zu urteilen|从……来看|〜から判断すると|~으로 보아
+words.6|[en detrimento de]|to the detriment of|zum Nachteil von|以损害……为代价|〜を犠牲にして・〜を損ねて|~을 희생하여, ~에 손해가 되게
+words.6|[acto seguido]|immediately afterwards|gleich darauf|随即|その直後に|곧이어
+words.6|[a ciencia cierta]|for certain|mit Sicherheit|确切地|確実に・はっきりと|확실히
+words.6|[a todas luces]|clearly, by any standard|ganz offensichtlich|显然|どう見ても・明らかに|누가 봐도, 분명히
+words.6|[poner en tela de juicio]|to call into question|infrage stellen|质疑|疑問視する|의문을 제기하다
+words.6|[a rajatabla]|to the letter, strictly|strikt, aufs Wort|严格地|厳格に・きっちりと|엄격하게, 철저히
+words.6|[dar pie a]|to give rise to, give cause for|Anlass geben zu|引起，给……以口实|〜のきっかけになる|~의 빌미가 되다
+words.6|[sacar a relucir]|to bring up (a topic)|zur Sprache bringen|提起（旧事）|（話を）持ち出す|(이야기를) 끄집어내다
+words.6|[tener en vilo]|to keep in suspense|in Atem halten|让人提心吊胆|はらはらさせる|조마조마하게 하다
+words.6|[hacer hincapié en]|to stress, emphasise|betonen, Nachdruck legen auf|强调|強調する|강조하다
+words.6|[salvando las distancias]|allowing for the differences|bei allen Unterschieden|尽管有所不同|違いはあるにせよ|차이는 있지만
+words.6|[a duras penas]|only just, with great difficulty|mit Mühe und Not|好不容易才|やっとのことで|간신히
+@title grammar.2|Concession, result, purpose, emphasis, periphrases and markers|Einräumung, Folge, Zweck, Hervorhebung, Periphrasen und Diskursmarker|让步、结果、目的、强调、动词短语和话语标记|譲歩・結果・目的・強調・迂言形式・談話標識|양보, 결과, 목적, 강조, 동사 우언 구조, 담화 표지
+@title talk.2|Tactful criticism, disagreement, irony and formal requests|Taktvolle Kritik, Widerspruch, Ironie und förmliche Bitten|委婉批评、处理分歧、反讽和正式请求|やんわりした批判・意見の対立・皮肉・改まった依頼|완곡한 비판, 의견 차이, 반어, 격식 있는 요청
+@goal grammar.2|Por muy cansado que estés, tienes que terminarlo.|C1 Spanish builds long, controlled sentences: it concedes (por muy… que, si bien), draws consequences (de ahí que), states aims and conditions (a fin de que, so pena de), puts the stress where it wants (lo que pasa es que, fue ella quien) and uses periphrases and markers that show attitude: “{ex}”|Spanisch auf C1-Niveau baut lange, kontrollierte Sätze: Es räumt ein (por muy… que, si bien), zieht Folgerungen (de ahí que), nennt Ziele und Bedingungen (a fin de que, so pena de), setzt den Akzent, wo es will (lo que pasa es que, fue ella quien), und nutzt Periphrasen und Marker, die eine Haltung zeigen: „{ex}“|C1 的西班牙语会造出长而有条理的句子：表示让步（por muy… que、si bien），推出结果（de ahí que），说明目的和条件（a fin de que、so pena de），把重点放在想强调的地方（lo que pasa es que、fue ella quien），并用动词短语和话语标记表明态度：“{ex}”|C1 のスペイン語は長くても整った文を作ります。譲歩し（por muy… que、si bien）、結果を導き（de ahí que）、目的や条件を述べ（a fin de que、so pena de）、強調したいところに焦点を当て（lo que pasa es que、fue ella quien）、態度を表す迂言形式や談話標識を使います。「{ex}」|C1 스페인어는 길면서도 짜임새 있는 문장을 만들어요. 양보하고(por muy… que, si bien), 결과를 이끌어 내고(de ahí que), 목적과 조건을 말하고(a fin de que, so pena de), 강조하고 싶은 곳에 초점을 두고(lo que pasa es que, fue ella quien), 태도를 드러내는 동사 우언 구조와 담화 표지를 써요. “{ex}”|Understand concessive, consecutive and final clauses, cleft sentences and fronting, periphrases such as venir + gerund, advanced uses of ser and estar, verbs with fixed prepositions and discourse markers, and choose and type the right form.|Einräumende, folgernde und finale Sätze, Spaltsätze und Voranstellung, Periphrasen wie venir + Gerundium, fortgeschrittene Verwendungen von ser und estar, Verben mit festen Präpositionen und Diskursmarker verstehen und die richtige Form auswählen und eintippen.|看懂让步句、结果句和目的句、分裂句和前置、venir + 副动词之类的动词短语、ser 和 estar 的高级用法、固定搭配介词的动词以及话语标记，并选出、拼写正确的形式。|譲歩・結果・目的の節、分裂文と前置、venir + 現在分詞などの迂言形式、ser と estar の上級の使い分け、前置詞が決まった動詞、談話標識を理解し、正しい形を選んで入力できます。|양보절, 결과절, 목적절, 분열문과 전치, venir + 현재분사 같은 동사 우언 구조, ser와 estar의 고급 용법, 전치사가 정해진 동사, 담화 표지를 이해하고, 알맞은 형태를 골라 입력할 수 있어요.
+@goal talk.2|Respeto tu opinión, pero no la comparto.|Much of C1 conversation is about saying hard things gently: pointing out a weakness without hurting, disagreeing without a fight, using irony and understatement the way Spaniards do, and making formal requests in writing and at a counter. “{ex}”|Ein großer Teil der Gespräche auf C1-Niveau besteht darin, Schwieriges sanft zu sagen: eine Schwäche ansprechen, ohne zu verletzen, widersprechen, ohne zu streiten, Ironie und Untertreibung so einsetzen, wie Spanier es tun, und förmliche Bitten schriftlich und am Schalter vorbringen. „{ex}“|C1 的对话很多时候是要把难听的话说得温和：指出不足而不伤人，表达不同意见而不吵架，像西班牙人那样使用反讽和轻描淡写，还要在书面和窗口办事时提出正式请求。“{ex}”|C1 の会話の多くは、言いにくいことをやわらかく言うことです。傷つけずに弱点を指摘し、けんかせずに反対し、スペイン人のように皮肉や控えめな表現を使い、書面や窓口で改まった依頼をします。「{ex}」|C1 대화의 상당 부분은 하기 어려운 말을 부드럽게 하는 거예요. 상처 주지 않고 약점을 짚고, 싸우지 않고 반대하고, 스페인 사람들처럼 반어와 절제된 표현을 쓰고, 서면이나 창구에서 격식 있게 요청해요. “{ex}”|Understand the lines people use to criticise tactfully, handle disagreement, speak with irony and understatement and make formal requests, and choose a fitting reply.|Die Sätze verstehen, mit denen man taktvoll kritisiert, mit Meinungsverschiedenheiten umgeht, ironisch oder untertreibend spricht und förmliche Bitten vorbringt, und eine passende Antwort auswählen.|听懂委婉批评、处理分歧、反讽和轻描淡写以及提出正式请求时常用的话，并选出合适的回答。|やんわりと批判するとき、意見が対立したとき、皮肉や控えめな言い方をするとき、改まって依頼するときによく使う言葉を理解し、ふさわしい返事を選べます。|완곡하게 비판할 때, 의견이 엇갈릴 때, 반어나 절제된 표현을 쓸 때, 격식 있게 요청할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
+grammar.2|[Por muy] cansado que estés, tienes que terminarlo.|However tired you are, you have to finish it.|Egal wie müde du bist, du musst es fertig machen.|不管你有多累，都得把它做完。|どんなに疲れていても、終わらせないといけないよ。|아무리 피곤해도 끝내야 해.
+grammar.2|[Aun cuando] tuviera dinero, no me compraría ese coche.|Even if I had the money, I wouldn't buy that car.|Selbst wenn ich das Geld hätte, würde ich mir das Auto nicht kaufen.|即使我有钱，也不会买那辆车。|たとえお金があっても、あの車は買わないね。|돈이 있다 해도 그 차는 안 살 거야.
+grammar.2|[Si bien] el plan es ambicioso, nos parece viable.|Although the plan is ambitious, we think it is feasible.|Der Plan ist zwar ehrgeizig, aber wir halten ihn für machbar.|虽然这个计划雄心勃勃，但我们认为可行。|計画は野心的ではあるが、実現可能だと考えます。|계획이 야심 차긴 하지만 실현 가능하다고 봅니다.
+grammar.2|[Diga lo que diga], no pienso cambiar de idea.|Whatever she says, I'm not going to change my mind.|Was sie auch sagt, ich werde meine Meinung nicht ändern.|不管她说什么，我都不打算改变主意。|彼女が何と言おうと、考えを変えるつもりはありません。|그녀가 뭐라고 하든 생각을 바꿀 생각은 없어요.
+grammar.2|[Aun a riesgo de] parecer pesado, insisto en que lo revisemos.|Even at the risk of seeming tiresome, I insist that we check it.|Auch auf die Gefahr hin, lästig zu wirken, bestehe ich darauf, dass wir es überprüfen.|哪怕显得啰唆，我还是坚持要再检查一遍。|しつこいと思われるかもしれませんが、見直すべきだと重ねて申し上げます。|귀찮게 들릴지 모르지만 다시 검토하자고 거듭 말씀드려요.
+grammar.2|Llovía a cántaros, [de modo que] nos quedamos en casa.|It was pouring with rain, so we stayed at home.|Es goss in Strömen, sodass wir zu Hause blieben.|雨下得很大，所以我们待在家里。|土砂降りだったので、家にいました。|비가 억수같이 와서 우리는 집에 있었어요.
+grammar.2|Habló [tan deprisa que] nadie lo entendió.|He spoke so fast that nobody understood him.|Er sprach so schnell, dass ihn niemand verstand.|他说得太快了，没人听得懂。|彼はあまりに早口だったので、だれも理解できなかった。|그는 너무 빨리 말해서 아무도 알아듣지 못했어요.
+grammar.2|No ha estudiado nada; [de ahí que] esté tan nervioso.|He hasn't studied at all; hence his nerves.|Er hat gar nichts gelernt; daher ist er so nervös.|他什么都没复习，所以才这么紧张。|全然勉強していない。だからあんなに緊張しているんだ。|공부를 전혀 안 했어요. 그래서 저렇게 긴장한 거예요.
+grammar.2|Ha nevado muchísimo, [por lo que] se ha suspendido el partido.|It has snowed heavily, so the match has been called off.|Es hat sehr viel geschneit, weshalb das Spiel abgesagt wurde.|雪下得很大，因此比赛被取消了。|大雪が降ったため、試合は中止になりました。|눈이 아주 많이 와서 경기가 취소됐어요.
+grammar.2|Te lo digo [a fin de que] estés preparado.|I'm telling you so that you are prepared.|Ich sage es dir, damit du vorbereitet bist.|我告诉你，是为了让你有所准备。|心の準備ができるように言っておくよ。|네가 준비할 수 있도록 말해 주는 거야.
+grammar.2|Haría lo que fuera [con tal de que] mis hijos fueran felices.|I would do anything as long as my children were happy.|Ich würde alles tun, wenn nur meine Kinder glücklich wären.|只要我的孩子们幸福，我做什么都愿意。|子どもたちが幸せでいてくれるなら、何だってするよ。|아이들이 행복하기만 하다면 무엇이든 하겠어요.
+grammar.2|Hay que presentar la solicitud antes del lunes, [so pena de] perder la plaza.|The application must be submitted before Monday, on pain of losing the place.|Der Antrag muss vor Montag eingereicht werden, sonst verliert man den Platz.|申请必须在周一前提交，否则将失去名额。|申請は月曜日までに提出すること。さもないと枠を失います。|신청서는 월요일 전에 내야 해요. 그렇지 않으면 자리를 잃게 돼요.
+grammar.2|Guardé la tarta en el armario, [no fuera que] se la comieran los niños.|I put the cake away in the cupboard in case the children ate it.|Ich habe den Kuchen in den Schrank gestellt, damit die Kinder ihn nicht aufessen.|我把蛋糕收进了柜子，免得被孩子们吃掉。|子どもたちに食べられないよう、ケーキを戸棚にしまいました。|아이들이 먹어 버리지 않도록 케이크를 찬장에 넣어 뒀어요.
+grammar.2|[Lo que pasa es que] no tengo tiempo.|The thing is, I don't have time.|Das Problem ist, dass ich keine Zeit habe.|问题是我没时间。|実は、時間がないんです。|문제는 제가 시간이 없다는 거예요.
+grammar.2|Fue la directora [quien] tomó la decisión.|It was the director who took the decision.|Es war die Direktorin, die die Entscheidung getroffen hat.|做出决定的是主任。|決定を下したのは所長でした。|결정을 내린 사람은 원장이었어요.
+grammar.2|[Es aquí donde] empezó todo.|It's here that it all began.|Hier hat alles angefangen.|一切就是从这里开始的。|すべてはここから始まったのです。|모든 게 시작된 곳이 바로 여기예요.
+grammar.2|[Lo que más me molesta es] su falta de respeto.|What bothers me most is his lack of respect.|Was mich am meisten stört, ist sein mangelnder Respekt.|最让我恼火的是他不尊重人。|いちばん腹が立つのは、彼の失礼な態度です。|가장 거슬리는 건 그의 무례함이에요.
+grammar.2|Fue [por eso por lo que] dimitió.|That was why she resigned.|Genau deshalb ist sie zurückgetreten.|她正是因为这个才辞职的。|彼女が辞任したのは、まさにそのためでした。|그녀가 사임한 건 바로 그 때문이었어요.
+grammar.2|Esa película [la vi] el año pasado.|That film, I saw it last year.|Den Film habe ich letztes Jahr gesehen.|那部电影我去年看过了。|その映画なら去年見たよ。|그 영화는 작년에 봤어.
+grammar.2|[Vengo diciendo] lo mismo desde hace meses.|I've been saying the same thing for months.|Ich sage schon seit Monaten dasselbe.|几个月来我一直都在说同样的话。|何か月も前から同じことを言い続けています。|몇 달 전부터 계속 같은 말을 해 왔어요.
+grammar.2|[Ando buscando] piso por el centro.|I'm on the lookout for a flat in the centre.|Ich bin gerade auf der Suche nach einer Wohnung im Zentrum.|我最近在市中心一带找房子。|最近、中心部で部屋を探して回っているんです。|요즘 시내 쪽에 집을 알아보고 다니고 있어요.
+grammar.2|[Llevo sin] dormir bien una semana.|I haven't slept well for a week.|Ich schlafe seit einer Woche nicht gut.|我已经一个星期没睡好了。|もう1週間、よく眠れていません。|일주일째 잠을 제대로 못 자고 있어요.
+grammar.2|Al final [acabó por] aceptar la oferta.|In the end he ended up accepting the offer.|Am Ende hat er das Angebot doch angenommen.|最后他还是接受了这个提议。|結局、彼はその申し出を受け入れることになった。|결국 그는 그 제안을 받아들이고 말았어요.
+grammar.2|[Tengo corregidos] treinta exámenes; me quedan diez.|I've got thirty exams marked; ten to go.|Dreißig Prüfungen habe ich schon korrigiert; zehn fehlen noch.|我已经批改了三十份试卷，还剩十份。|試験を30枚採点し終えて、残りは10枚です。|시험지 서른 장을 채점해 놨고 열 장 남았어요.
+grammar.2|El arreglo [vino a costar] unos mil euros.|The repair came to about a thousand euros.|Die Reparatur kam auf etwa tausend Euro.|修理费大概花了一千欧元左右。|修理代は結局1,000ユーロほどになりました。|수리비가 대략 천 유로쯤 들었어요.
+grammar.2|La reunión [es] en la sala dos.|The meeting is in room two.|Die Besprechung findet in Raum zwei statt.|会议在二号会议室开。|会議は2号室で行われます。|회의는 2번 회의실에서 열려요.
+grammar.2|Tu abuela [está] muy joven para su edad.|Your grandmother looks very young for her age.|Deine Oma wirkt sehr jung für ihr Alter.|你奶奶看起来比实际年龄年轻多了。|君のおばあさん、年の割にとても若々しいね。|너희 할머니는 연세에 비해 아주 젊어 보이셔.
+grammar.2|Este verano [está de] camarero en un hotel.|This summer he's working as a waiter in a hotel.|Diesen Sommer jobbt er als Kellner in einem Hotel.|今年夏天他在一家酒店当服务员。|この夏、彼はホテルでウェイターをしています。|이번 여름에 그는 호텔에서 웨이터로 일하고 있어요.
+grammar.2|Hoy [estamos a] quince de marzo.|Today is the fifteenth of March.|Heute ist der fünfzehnte März.|今天是三月十五日。|今日は3月15日です。|오늘은 3월 15일이에요.
+grammar.2|Su sinceridad [es de agradecer].|Her honesty is to be appreciated.|Ihre Ehrlichkeit ist anerkennenswert.|她的坦诚值得感激。|彼女の率直さはありがたいことです。|그녀의 솔직함은 고마운 일이에요.
+grammar.2|La empresa [carece de] experiencia en este sector.|The company lacks experience in this sector.|Dem Unternehmen fehlt Erfahrung in dieser Branche.|这家公司在这个行业缺乏经验。|その会社はこの分野での経験に欠けています。|그 회사는 이 분야의 경험이 부족해요.
+grammar.2|Al final [optaron por] una solución intermedia.|In the end they opted for a compromise solution.|Am Ende entschieden sie sich für eine Kompromisslösung.|最后他们选择了一个折中方案。|結局、彼らは折衷案を選びました。|결국 그들은 절충안을 택했어요.
+grammar.2|[Se negó a] firmar el documento.|She refused to sign the document.|Sie weigerte sich, das Dokument zu unterschreiben.|她拒绝在文件上签字。|彼女は書類への署名を拒みました。|그녀는 서류에 서명하기를 거부했어요.
+grammar.2|Siempre [se jacta de] no haber suspendido nunca.|He always boasts of never having failed an exam.|Er prahlt immer damit, nie durchgefallen zu sein.|他总是吹嘘自己从没挂过科。|彼はいつも、一度も落第したことがないと自慢します。|그는 시험에 한 번도 떨어진 적이 없다고 늘 자랑해요.
+grammar.2|Mi trabajo [consiste en] coordinar a varios equipos.|My job consists in coordinating several teams.|Meine Arbeit besteht darin, mehrere Teams zu koordinieren.|我的工作是协调几个团队。|私の仕事は複数のチームの調整です。|제 일은 여러 팀을 조율하는 거예요.
+grammar.2|El precio es razonable. [Ahora bien], la calidad deja mucho que desear.|The price is reasonable. That said, the quality leaves a lot to be desired.|Der Preis ist angemessen. Allerdings lässt die Qualität sehr zu wünschen übrig.|价格还算合理。不过，质量就差强人意了。|値段は手ごろです。ただし、品質はかなり物足りません。|가격은 적당해요. 다만 품질은 아쉬운 점이 많아요.
+grammar.2|No me gusta la idea; [es más], me parece peligrosa.|I don't like the idea; what's more, I think it's dangerous.|Die Idee gefällt mir nicht; mehr noch, ich halte sie für gefährlich.|我不喜欢这个主意，而且我觉得它很危险。|その考えは好きじゃない。それどころか危ないと思う。|그 생각은 마음에 안 들어요. 게다가 위험하다고 생각해요.
+grammar.2|Ha tenido mala suerte; [con todo], ha sabido salir adelante.|She's had bad luck; even so, she has managed to get by.|Sie hatte Pech; trotz allem hat sie es geschafft, sich durchzuschlagen.|她运气不好，尽管如此，她还是挺过来了。|彼女は運が悪かった。それでも、なんとか乗り越えてきた。|그녀는 운이 나빴어요. 그래도 잘 헤쳐 나왔어요.
+grammar.2|[Por cierto], ¿sabes algo de Luis?|By the way, have you heard from Luis?|Übrigens, hast du was von Luis gehört?|对了，你有路易斯的消息吗？|ところで、ルイスから何か連絡ある？|그런데 루이스 소식 들었어?
+grammar.2|Discutimos un buen rato; [total, que] al final no fuimos.|We argued for a good while; in the end, we didn't go.|Wir haben lange diskutiert; kurz und gut, am Ende sind wir nicht hingegangen.|我们争了好一阵子，结果到最后也没去。|しばらく言い合いになって、結局行かなかったんだ。|한참 말다툼을 했는데, 결국 안 갔어.
+talk.2|¿Qué te ha parecido mi informe?|What did you think of my report?|Wie fandest du meinen Bericht?|你觉得我的报告怎么样？|私の報告書、どうだった？|내 보고서 어땠어?|[En general está bien, pero yo revisaría] la conclusión.|On the whole it's good, but I'd go over the conclusion again.|Im Großen und Ganzen ist er gut, aber ich würde den Schluss noch einmal überarbeiten.|总体不错，不过我会再改改结论部分。|全体的にはいいけど、私なら結論を見直すかな。|전체적으로 괜찮은데, 나라면 결론을 다시 볼 것 같아.
+talk.2|Sé sincero: ¿te gusta mi diseño?|Be honest: do you like my design?|Sei ehrlich: Gefällt dir mein Entwurf?|说实话，你喜欢我的设计吗？|正直に言って。私のデザイン、好き？|솔직하게 말해 줘. 내 디자인 마음에 들어?|[Tiene cosas interesantes]; quizá podrías simplificar los colores.|It has some interesting things; maybe you could simplify the colours.|Er hat interessante Ansätze; vielleicht könntest du die Farben vereinfachen.|有些地方挺有意思的，也许你可以把颜色简化一下。|面白いところもあるよ。色を少し減らしてもいいかも。|흥미로운 부분이 있어. 색을 좀 단순하게 해도 좋을 것 같아.
+talk.2|Ya he terminado la presentación.|I've finished the presentation.|Ich bin mit der Präsentation fertig.|我的演示文稿做完了。|プレゼン資料、できたよ。|발표 자료 다 만들었어.|Muy bien. [Quizá se podría mejorar un poco] el principio.|Very good. Perhaps the beginning could be improved a little.|Sehr gut. Vielleicht könnte man den Anfang noch etwas verbessern.|很好。也许开头部分还可以再改进一点。|いいね。最初の部分はもう少しよくできるかも。|좋아. 도입부는 조금 더 다듬을 수 있을 것 같아.
+talk.2|¿Por qué me miras así?|Why are you looking at me like that?|Warum schaust du mich so an?|你为什么这样看着我？|なんでそんな目で見るの？|왜 나를 그렇게 쳐다봐?|[No te lo tomes a mal], pero llegas tarde otra vez.|Don't take it the wrong way, but you're late again.|Versteh das nicht falsch, aber du bist schon wieder zu spät.|别往心里去，不过你又迟到了。|悪く取らないでほしいんだけど、また遅刻だよ。|기분 나쁘게 듣지 마. 그런데 너 또 늦었어.
+talk.2|¿Qué opinas de la propuesta de Ana?|What do you think of Ana's proposal?|Was hältst du von Anas Vorschlag?|你怎么看安娜的提议？|アナの提案、どう思う？|아나의 제안에 대해 어떻게 생각해?|[Me pregunto si no sería mejor] empezar por algo más pequeño.|I wonder whether it might not be better to start with something smaller.|Ich frage mich, ob es nicht besser wäre, mit etwas Kleinerem anzufangen.|我在想，从小一点的事做起会不会更好。|もっと小さなことから始めたほうがいいんじゃないかな。|좀 더 작은 것부터 시작하는 게 낫지 않을까 싶어.
+talk.2|¿Algún comentario sobre mi artículo?|Any comments on my article?|Hast du Anmerkungen zu meinem Artikel?|对我的文章有什么意见吗？|私の記事について何かコメントある？|내 기사에 대해 의견 있어?|[Echo en falta] algún dato que respalde tus afirmaciones.|I miss some data to back up your claims.|Mir fehlen Daten, die deine Behauptungen stützen.|我觉得缺少一些能支持你观点的数据。|主張を裏づけるデータが少し足りない気がする。|네 주장을 뒷받침할 자료가 좀 아쉬워.
+talk.2|El cliente se ha quejado de tu correo.|The client has complained about your email.|Der Kunde hat sich über deine E-Mail beschwert.|客户投诉了你的邮件。|お客さんが君のメールに苦情を言ってきたよ。|고객이 네 이메일에 대해 항의했어.|[Quizá no fue la mejor manera de decirlo]; lo reconozco.|Perhaps it wasn't the best way to put it; I admit it.|Vielleicht war das nicht die beste Art, es zu sagen; das gebe ich zu.|也许我的说法不太妥当，这我承认。|言い方がよくなかったかもしれない。それは認めるよ。|말하는 방식이 최선은 아니었을지도 몰라. 그건 인정해.
+talk.2|¿Qué tal mi discurso?|How was my speech?|Wie war meine Rede?|我的演讲怎么样？|私のスピーチ、どうだった？|내 연설 어땠어?|Muy emotivo; [quizá un pelín largo], eso sí.|Very moving; maybe a tiny bit long, mind you.|Sehr bewegend; vielleicht ein kleines bisschen lang, das schon.|非常感人，不过可能稍微长了一点。|すごく感動的だったよ。ちょっとだけ長かったかもしれないけどね。|아주 감동적이었어. 다만 살짝 길었을지도 몰라.
+talk.2|Creo que te equivocas.|I think you're wrong.|Ich glaube, du irrst dich.|我觉得你错了。|君は間違っていると思う。|네가 틀린 것 같아.|[Respeto tu opinión, pero no la comparto].|I respect your opinion, but I don't share it.|Ich respektiere deine Meinung, aber ich teile sie nicht.|我尊重你的意见，但我不认同。|君の意見は尊重するけど、同じ考えではないよ。|네 의견은 존중하지만 동의하지는 않아.
+talk.2|Eso que dices no tiene sentido.|What you're saying makes no sense.|Was du sagst, ergibt keinen Sinn.|你说的话毫无道理。|君の言っていることは筋が通らないよ。|네 말은 말이 안 돼.|[Creo que no nos estamos entendiendo]; déjame explicarlo de otra forma.|I don't think we're understanding each other; let me explain it another way.|Ich glaube, wir reden aneinander vorbei; lass es mich anders erklären.|我想我们没理解对方的意思，我换个方式解释吧。|お互い誤解しているみたいだね。別の言い方で説明させて。|우리가 서로 오해하고 있는 것 같아. 다르게 설명해 볼게.
+talk.2|Estás completamente equivocado.|You're completely wrong.|Du liegst völlig falsch.|你完全错了。|君は完全に間違っている。|너는 완전히 틀렸어.|[Quizá los dos tengamos parte de razón].|Perhaps we're both partly right.|Vielleicht haben wir beide ein bisschen recht.|也许我们俩都有一部分道理。|たぶん二人とも一理あるんだよ。|아마 우리 둘 다 일리가 있을 거야.
+talk.2|No pienso ceder ni un milímetro.|I'm not going to give an inch.|Ich werde keinen Millimeter nachgeben.|我一步也不会让。|一歩も譲るつもりはないよ。|한 발짝도 물러설 생각 없어.|[Entonces tendremos que aceptar que discrepamos].|Then we'll have to agree to disagree.|Dann müssen wir uns wohl darauf einigen, dass wir uns nicht einig sind.|那我们只好承认彼此意见不同了。|それなら、意見が違うことを認め合うしかないね。|그럼 서로 생각이 다르다는 걸 받아들일 수밖에 없겠네.
+talk.2|¡Siempre tienes que llevar la razón!|You always have to be right!|Du musst immer recht haben!|你总要争个对错！|いつも自分が正しくないと気がすまないんだね！|넌 항상 네가 옳아야 하지!|[No se trata de quién tiene razón], sino de encontrar una solución.|It's not about who's right, but about finding a solution.|Es geht nicht darum, wer recht hat, sondern darum, eine Lösung zu finden.|问题不在于谁对谁错，而在于找到解决办法。|どちらが正しいかじゃなくて、解決策を見つけることが大事なんだ。|누가 옳은지가 아니라 해결책을 찾는 게 중요해.
+talk.2|Lo hiciste mal desde el principio.|You got it wrong from the start.|Du hast es von Anfang an falsch gemacht.|你从一开始就做错了。|最初からやり方が間違っていたんだよ。|처음부터 잘못했잖아.|[Me parece injusto que lo plantees así].|I think it's unfair of you to put it that way.|Ich finde es unfair, dass du es so darstellst.|你这样说我觉得不公平。|そういう言い方は不公平だと思う。|그렇게 말하는 건 불공평하다고 생각해.
+talk.2|¿Lo dejamos para otro día?|Shall we leave it for another day?|Verschieben wir das auf einen anderen Tag?|我们改天再谈吧？|また別の日にしようか。|다음에 다시 얘기할까?|[Me parece lo más sensato]; ahora estamos los dos alterados.|I think that's the most sensible thing; we're both upset right now.|Das halte ich für das Vernünftigste; wir sind gerade beide aufgebracht.|我觉得这样最明智，我们俩现在都有点激动。|それがいちばん賢明だね。今は二人とも気が立っているから。|그게 가장 현명할 것 같아. 지금은 둘 다 흥분해 있으니까.
+talk.2|Tu idea no funcionará.|Your idea won't work.|Deine Idee wird nicht funktionieren.|你的主意行不通。|君のアイデアはうまくいかないよ。|네 아이디어는 안 될 거야.|[¿En qué te basas para decir eso]?|What are you basing that on?|Worauf stützt du diese Aussage?|你凭什么这么说？|何を根拠にそう言うの？|무슨 근거로 그렇게 말하는 거야?
+talk.2|Mi hermano se ha comido toda la tarta.|My brother has eaten the whole cake.|Mein Bruder hat den ganzen Kuchen aufgegessen.|我弟弟把整个蛋糕都吃了。|弟がケーキを全部食べちゃった。|남동생이 케이크를 다 먹어 버렸어.|[¡Qué detalle por su parte!]|How thoughtful of him!|Wie aufmerksam von ihm!|他可真“体贴”啊！|なんて気が利くんだろうね！|참 '배려심'도 깊네!
+talk.2|El jefe ha vuelto a cambiar el plan.|The boss has changed the plan again.|Der Chef hat den Plan schon wieder geändert.|老板又改计划了。|上司がまた計画を変えたよ。|상사가 또 계획을 바꿨어.|[Para variar].|For a change.|Zur Abwechslung mal.|真是“难得”啊。|珍しいこともあるもんだね。|웬일이래, 처음 있는 일이네.
+talk.2|¿Qué tal el examen? Dicen que era durísimo.|How was the exam? They say it was really hard.|Wie war die Prüfung? Man sagt, sie war sehr schwer.|考试怎么样？听说特别难。|試験どうだった？すごく難しかったって聞いたけど。|시험 어땠어? 엄청 어려웠다던데.|[No fue precisamente fácil].|It wasn't exactly easy.|Es war nicht gerade leicht.|可不算容易。|簡単とは言えなかったね。|쉽다고는 할 수 없었지.
+talk.2|¿Te gustó la película?|Did you like the film?|Hat dir der Film gefallen?|你喜欢那部电影吗？|映画、気に入った？|영화 마음에 들었어?|[No es que me entusiasmara], la verdad.|I wasn't exactly thrilled by it, to be honest.|Ehrlich gesagt, war ich nicht gerade begeistert.|说实话，我没那么喜欢。|正直、それほど夢中にはならなかったな。|솔직히 그렇게 열광할 정도는 아니었어.
+talk.2|Hoy estamos a cuarenta grados.|It's forty degrees today.|Heute haben wir vierzig Grad.|今天四十度。|今日は40度だよ。|오늘 40도야.|Sí, [hace un poquito de calor].|Yes, it's a little bit warm.|Ja, es ist ein klein bisschen warm.|是啊，“稍微”有点热。|うん、ちょっとだけ暑いね。|응, 조금 덥긴 하네.
+talk.2|Ha ganado el premio por quinta vez.|She has won the prize for the fifth time.|Sie hat den Preis zum fünften Mal gewonnen.|她第五次获得这个奖了。|彼女、5回目の受賞だって。|그녀가 다섯 번째로 그 상을 받았대.|[No se le da nada mal], ¿eh?|She's not bad at it, is she?|Sie ist gar nicht so schlecht darin, was?|她还真有两下子，是吧？|なかなかやるじゃない？|꽤 잘하는 편이네, 그치?
+talk.2|Llueve otra vez, y yo sin paraguas.|It's raining again, and me without an umbrella.|Es regnet schon wieder, und ich habe keinen Schirm.|又下雨了，我还没带伞。|また雨だ。しかも傘を持ってない。|또 비 오네. 난 우산도 없는데.|[¡Lo que nos faltaba!]|That's all we needed!|Das hat uns gerade noch gefehlt!|真是雪上加霜！|泣きっ面に蜂だね！|엎친 데 덮친 격이네!
+talk.2|Buenos días, ¿en qué puedo ayudarle?|Good morning, how can I help you?|Guten Tag, wie kann ich Ihnen helfen?|早上好，有什么可以帮您的？|おはようございます。ご用件は何でしょうか。|안녕하세요, 무엇을 도와드릴까요?|[Quisiera solicitar] una copia de mi expediente académico.|I would like to request a copy of my academic record.|Ich möchte eine Kopie meines Notenspiegels beantragen.|我想申请一份成绩单副本。|成績証明書の写しを申請したいのですが。|성적 증명서 사본을 신청하고 싶습니다.
+talk.2|¿Prefiere que se lo enviemos por correo?|Would you prefer us to send it to you by post?|Möchten Sie es lieber per Post zugeschickt bekommen?|您希望我们邮寄给您吗？|郵送をご希望ですか。|우편으로 보내 드릴까요?|Sí, [le estaría muy agradecido si] pudiera enviármelo a casa.|Yes, I would be very grateful if you could send it to my home.|Ja, ich wäre Ihnen sehr dankbar, wenn Sie es mir nach Hause schicken könnten.|是的，如果能寄到我家，我将不胜感激。|はい、自宅に送っていただけると大変ありがたいです。|네, 집으로 보내 주시면 정말 감사하겠습니다.
+talk.2|¿Cuál es el motivo de su escrito?|What is the purpose of your letter?|Was ist der Anlass Ihres Schreibens?|您来函的目的是什么？|書面のご用件は何でしょうか。|서신을 보내신 목적이 무엇입니까?|[Me dirijo a ustedes para] solicitar una prórroga.|I am writing to you to request an extension.|Ich wende mich an Sie, um eine Verlängerung zu beantragen.|特此致函，申请延期。|延長をお願いしたく、ご連絡いたしました。|연장을 요청드리고자 연락드립니다.
+talk.2|Necesitamos su firma en este impreso.|We need your signature on this form.|Wir brauchen Ihre Unterschrift auf diesem Formular.|这张表格需要您签字。|この用紙にご署名をお願いします。|이 양식에 서명이 필요합니다.|[¿Sería tan amable de] indicarme dónde tengo que firmar?|Would you be so kind as to show me where I have to sign?|Wären Sie so freundlich, mir zu zeigen, wo ich unterschreiben muss?|劳驾您告诉我在哪里签字好吗？|どこに署名すればよいか、教えていただけますか。|어디에 서명해야 하는지 알려 주시겠어요?
+talk.2|Lo siento, el plazo ya ha terminado.|I'm sorry, the deadline has already passed.|Es tut mir leid, die Frist ist schon abgelaufen.|很抱歉，期限已经过了。|申し訳ありませんが、期限はもう過ぎました。|죄송하지만 기한이 이미 지났습니다.|[¿Cabría la posibilidad de] hacer una excepción?|Would there be any possibility of making an exception?|Bestünde die Möglichkeit, eine Ausnahme zu machen?|有没有可能破例一次？|例外にしていただく余地はありませんか。|예외로 해 주실 가능성은 없을까요?
+talk.2|Hemos recibido su solicitud.|We have received your application.|Wir haben Ihren Antrag erhalten.|我们已收到您的申请。|申請書を受け取りました。|신청서를 받았습니다.|[Agradecería que me informaran] del estado del trámite.|I would appreciate it if you kept me informed of the progress of the application.|Ich wäre dankbar, wenn Sie mich über den Stand des Verfahrens informieren würden.|如能告知办理进度，将不胜感激。|手続きの進み具合をお知らせいただけるとありがたいです。|처리 상황을 알려 주시면 감사하겠습니다.
+talk.2|¿Cómo termino una carta formal?|How do I end a formal letter?|Wie beende ich einen förmlichen Brief?|正式信函怎么结尾？|改まった手紙はどう締めくくればいい？|격식 있는 편지는 어떻게 끝내?|[Sin otro particular], le saluda atentamente.|With nothing further to add, yours faithfully.|Ohne weiteres Anliegen verbleibe ich mit freundlichen Grüßen.|特此函达，此致敬礼。|まずは用件のみにて失礼いたします。敬具|이만 줄이겠습니다.
