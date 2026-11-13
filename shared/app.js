@@ -385,7 +385,9 @@
       // Back to the real state when the page comes back from the back/forward cache
       window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
     }
-    if (!nav.tbSwipe) { nav.tbSwipe = true; swipeTabs(nav, opts.swipe || (active === 'arcade' ? { view: () => document.getElementById('lobby') } : null)); }
+    // No slide between tabs: a tap opens the tab at once (the owner tried a finger swipe and a tap slide and wanted
+    // neither, 2026-11-13). SLIDE_TABS switches the slide below back on.
+    if (SLIDE_TABS && !nav.tbSwipe) { nav.tbSwipe = true; swipeTabs(nav, opts.swipe || (active === 'arcade' ? { view: () => document.getElementById('lobby') } : null)); }
     return nav;
   }
 
@@ -397,7 +399,7 @@
   //   target's picture (a .tb-peek layer with real content; none: a plain stand-in with the tab's name) and
   //   go(tab), which draws the tab in place and returns true, or returns false to have its page loaded.
   // - Reduced motion, a key press or a second tap during the move: no slide, the tab just opens.
-  const ORDER = Object.keys(HREF);
+  const ORDER = Object.keys(HREF), SLIDE_TABS = false;
   function swipeTabs(nav, o) {
     if (!o) return;
     const MS = 220, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
