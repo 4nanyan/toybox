@@ -1299,6 +1299,9 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), the tab slide is off too (owner: no sideways motion wanted): a tab tap opens the tab at once, as
+  measured before (31-85 ms in place). The slide code stays behind `SLIDE_TABS = false` in shared/app.js and the
+  neighbour pictures are no longer prepared.
 - 2026-11-13 (UTC), finger swipe between tabs removed (owner: it fought scrolling on a real iPhone even after two
   rounds of tuning; on the web the gesture competes with the browser's own scroll and back swipe). Instead a tap on a
   tab slides the page out and the tapped tab's page in from its side (220 ms, shared/app.js `slide`; the picture

@@ -2145,7 +2145,8 @@
   let peekTimer = 0;
   function peeksLater() {
     Object.values(peeks).forEach(el => { el.dataset.fresh = '0'; });
-    if (!inPlace || !VIEWS.hasOwnProperty(page) || !(navigator.maxTouchPoints > 0)) return;
+    // The pictures are only needed for a slide between tabs, which is off (shared/app.js, SLIDE_TABS)
+    if (!(window.ToyboxApp && ToyboxApp.slideTabs) || !inPlace || !VIEWS.hasOwnProperty(page) || !(navigator.maxTouchPoints > 0)) return;
     clearTimeout(peekTimer);
     peekTimer = setTimeout(() => (window.requestIdleCallback || (f => f()))(() => {
       const order = Object.keys(PAGE_OF), i = order.findIndex(t => PAGE_OF[t] === page);
