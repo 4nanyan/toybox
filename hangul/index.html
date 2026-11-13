@@ -20,10 +20,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preload" href="../shared/fonts/inter-latin.woff2?v=b216e13f" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-13.1">
   <style>
     :root {
       --bg: #f7f4ee;
@@ -50,12 +48,12 @@
       --r-s: 10px;
       --r-m: 14px;
       --r-l: 20px;
-      --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Noto Sans CJK SC', sans-serif;
+      --ff-ui: 'Inter Studio', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Noto Sans CJK SC', sans-serif;
       --ff-char: 'Gowun Dodum', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     }
     /* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
-    :root:lang(zh-Hant) { --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+    :root:lang(zh-Hant) { --ff-ui: 'Inter Studio', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
     *, *::before, *::after { box-sizing: border-box; }
 
