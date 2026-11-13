@@ -17,6 +17,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
+  <style>@view-transition { navigation: auto; }</style>
+  <link rel="stylesheet" href="../shared/app.css?v=2026-11-13.1">
   <style>
     :root {
       --bg: #0b0a12; --bg-2: #15131f; --panel: #1c1a29; --line: #2c2940; --text: #f4f2ff; --text-2: #a9a4c4;
@@ -761,18 +763,47 @@
     .astrip span + span { border-left: 1px solid rgba(255, 255, 255, 0.1); }
     .game.rush .note.target { transition: none; }
     html { touch-action: manipulation; }
+
+    /* ---------- App shell (2026-11-13): header, today's challenge, stat tiles, the tab bar ----------
+       The lobby scrolls under the header now (today's challenge and the stats sit above the packs); the wheel keeps a
+       fixed height so it still steps one pack per swipe, and the dark tab bar (shared/app.css) leaves during a round */
+    .top .arcade-logo { margin: 0; line-height: 0; flex: none; }
+    .top .arcade-logo svg { height: 34px; }
+    .lobby { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+    .wheel-wrap { flex: none; }
+    .wheel-col { flex: none; height: clamp(230px, 36dvh, 380px); }
+    .wheel .track { top: calc(50% - var(--lift, 0px)); }
+    .lang-tabs::after { content: ''; flex: none; width: var(--tabs-end, 0px); margin-left: -8px; }
+    @media (max-width: 759px) { .wheel { mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); } }
+    @media (min-width: 760px) { .wheel-col { flex: 1.2 1 0; min-width: 0; height: 400px; } }
+    body:has(#lobby[hidden]) .tabbar, .tabbar[hidden] { display: none; }
+    .chal { flex: none; position: relative; overflow: hidden; display: grid; gap: 2px; margin: 4px 0 10px; padding: 18px 18px 16px; border-radius: 24px;
+      background: radial-gradient(120% 90% at 100% 0%, rgba(var(--neon-rgb), 0.55) 0, transparent 60%), linear-gradient(160deg, var(--panel), var(--bg));
+      box-shadow: inset 0 0 0 1px var(--line), 0 18px 40px -24px rgba(var(--neon-rgb), 0.8); }
+    .chal-k { font-size: 12px; font-weight: 900; letter-spacing: 0.14em; color: #c4b5fd; }
+    .chal-t { margin: 2px 0 0; font-size: clamp(24px, 7.4vw, 32px); font-weight: 900; font-style: italic; letter-spacing: -0.02em; line-height: 1.1; overflow-wrap: anywhere; }
+    .chal-t .dtag { font-style: normal; vertical-align: 5px; margin-left: 4px; }
+    .chal-s { margin: 4px 0 0; color: #d6cff5; font-size: 15px; font-weight: 700; }
+    .chal-r { margin: 0; color: var(--gold); font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .chal-r small { color: var(--text-2); font-weight: 700; font-size: 12px; margin-left: 6px; }
+    .chal-go { margin-top: 12px; min-height: 56px; border-radius: 18px; font-size: 19px; font-weight: 900; color: var(--on-neon); letter-spacing: 0.02em;
+      background: linear-gradient(90deg, var(--neon), var(--hot)); box-shadow: 0 10px 30px -10px var(--hot); transition: transform 0.12s; }
+    .chal-go:active { transform: scale(0.97); }
+    .chal.done { background: radial-gradient(120% 90% at 100% 0%, rgba(255, 210, 63, 0.32) 0, transparent 60%), linear-gradient(160deg, var(--panel), var(--bg)); }
+    .chal-stamp { justify-self: start; margin-top: 10px; padding: 6px 14px; border-radius: 999px; background: var(--gold); color: #0b0a12; font-weight: 900; letter-spacing: 0.08em; font-size: 14px; }
+    .chal-next { margin: 6px 0 0; color: var(--text-2); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .chal-next b { color: var(--text); }
+    .astats { flex: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 12px; }
+    .ast { min-width: 0; padding: 12px; border-radius: 16px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+    .ast b { display: block; font-size: 22px; font-weight: 900; font-style: italic; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ast small { display: block; color: var(--text-2); font-size: 12px; font-weight: 700; word-break: keep-all; overflow-wrap: anywhere; }
+    .ch-clear { margin: 0; font-size: 14px; font-weight: 900; color: var(--gold); letter-spacing: 0.04em; }
+    .calm .chal-go { transition: none; }
+    @media (prefers-reduced-motion: reduce) { .chal-go { transition: none; } .chal-go:active { transform: none; } }
   </style>
 </head>
 <body>
   <header class="top">
-    <a class="home" href="../" id="home"><svg class="wordmark" viewBox="0 0 352 132" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V74Q16 92 34 92"/><path d="M4 42H32"/><path d="M106 42L128 90"/><path d="M152 42L124 112Q119 124 106 124"/><path d="M170 10V92"/><circle cx="198" cy="66" r="19"/><path d="M300 42L342 92"/><path d="M342 42L300 92"/></g><circle cx="69" cy="66" r="27" fill="#f2b33d"/><circle cx="260" cy="66" r="27" fill="#3f8f6b"/></svg><span class="sr-only">Toybox</span></a>
-    <span class="spacer"></span>
-    <button type="button" class="player-chip" id="player-btn" aria-haspopup="dialog"></button>
-    <button type="button" class="pill-btn" id="settings-btn" aria-haspopup="dialog"></button>
-    <select class="lang-sel" id="lang" aria-label="Language"></select>
-  </header>
-
-  <main class="lobby" id="lobby">
     <h1 class="arcade-logo"><svg viewBox="-34 -14 430 124" role="img" aria-label="Arcade"><title>Arcade</title>
       <defs>
         <linearGradient id="arc-grad" x1="0" y1="0" x2="372" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color: var(--cyan)"/><stop offset="0.5" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient>
@@ -794,7 +825,15 @@
       <path class="arc-spark" d="M382 -8l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff"/>
       <path class="arc-spark arc-spark2" d="M360 -12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/>
     </svg></h1>
+    <span class="spacer"></span>
+    <button type="button" class="player-chip" id="player-btn" aria-haspopup="dialog"></button>
+    <button type="button" class="pill-btn" id="settings-btn" aria-haspopup="dialog"></button>
+  </header>
+
+  <main class="lobby" id="lobby">
     <div class="lobby-row"><div class="lang-tabs" role="tablist" id="tabs"></div><button type="button" class="dice-btn" id="dice" aria-label="Random stage"><span class="die" id="die" aria-hidden="true"></span></button></div>
+    <section class="chal" id="chal" aria-labelledby="chal-k"></section>
+    <div class="astats" id="astats"></div>
     <div class="wheel-wrap">
       <div class="wheel-col">
         <div class="wheel" id="wheel" aria-live="polite"></div>
@@ -840,8 +879,9 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-12.2"></script>
+  <script src="i18n.js?v=2026-11-13.1"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/app.js?v=2026-11-13.1"></script>
   <script>
   (() => {
     'use strict';
@@ -1012,7 +1052,7 @@
           <p class="sheet-note">${lv.into.toLocaleString()} / ${lv.need.toLocaleString()} XP · ${esc(T.xpNote)}</p></section>
         <section class="sheet-sec"><h3>${esc(T.missions)}</h3>
           <ul class="missions">${d.ids.map(id => { const n = MISSIONS[id], have = Math.min(n, d.have[id] || 0), done = have >= n;
-            return `<li class="${done ? 'done' : ''}"><span class="m-check" aria-hidden="true">${done ? '✓' : ''}</span><span class="m-text">${esc(missionText(id))}</span><span class="m-prog">${done ? '+300' : `${have}/${n}`}</span></li>`; }).join('')}</ul></section>
+            return `<li class="${done ? 'done' : ''}"><span class="m-check" aria-hidden="true">${done ? '✓' : ''}</span><span class="m-text">${esc(missionText(id))}</span><span class="m-prog">${done ? '+300' : `${have}/${n}`}</span></li>`; }).join('')}${(ch => (ch ? `<li class="${ch.done ? 'done' : ''}"><span class="m-check" aria-hidden="true">${ch.done ? '✓' : ''}</span><span class="m-text">${esc(T.chMission)}: ${esc(chTrackName(ch))} · ${esc(chGoal(ch))}</span><span class="m-prog">${ch.done ? `+${CH_XP}` : ''}</span></li>` : ''))(challenge())}</ul></section>
         <section class="sheet-sec"><h3>${esc(T.soundTitle)}</h3>${sw('data-music', prefs.music, T.music)}${sw('data-sound', prefs.sound, T.sound)}</section>
         <section class="sheet-sec"><h3>${esc(T.offsetTitle)}</h3>
           <div class="offset-row"><button type="button" class="off-btn" data-offset="-10" aria-label="−10 ms">−</button><b class="off-val" aria-live="polite">${(prefs.offset || 0) > 0 ? '+' : ''}${prefs.offset || 0} ms</b><button type="button" class="off-btn" data-offset="10" aria-label="+10 ms">+</button></div>
@@ -1751,15 +1791,14 @@
       document.documentElement.lang = pageLang;
       loadHant();
       document.body.classList.toggle('calm', prefs.calm);
-      $('home').querySelector('.sr-only').textContent = T.home;
       renderPlayer();
       $('settings-btn').innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="txt">${esc(T.settings)}</span>`;
       $('settings-btn').setAttribute('aria-label', T.settings); $('settings-btn').title = T.settings;
       $('sheet-title').textContent = T.settings;
       $('sheet-x').textContent = '✕'; $('sheet-x').setAttribute('aria-label', T.close);
       if ($('sheet').open) renderSheet();
-      $('lang').setAttribute('aria-label', T.language);
-      $('lang').innerHTML = LANGS.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === pageLang ? 'selected' : ''}>${l.name}</option>`).join('');
+      // The dark tab bar under the lobby (shared/app.js); the language is chosen under Me
+      if (window.ToyboxApp) ToyboxApp.mountTabs('arcade', { dark: true, lang: pageLang });
       $('quit').setAttribute('aria-label', T.tracks);
       $('up').setAttribute('aria-label', T.prev);
       $('down').setAttribute('aria-label', T.next);
@@ -1814,6 +1853,7 @@
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
+      renderChallenge();
       const c = COURSES[view.course];
       const t = c.tracks[view.track];
       const songs = songsOf(c, t);
@@ -1821,6 +1861,7 @@
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
       $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
+      alignTabs();
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = `
@@ -1877,8 +1918,33 @@
       const w = $('wheel'), h = w.clientHeight;
       if (!h) return;
       const step = Math.max(52, Math.min(84, Math.round(h / 5)));
+      const cardH = Math.min(76, step - 8);
       w.style.setProperty('--step', step + 'px');
-      w.style.setProperty('--card-h', Math.min(76, step - 8) + 'px');
+      w.style.setProperty('--card-h', cardH + 'px');
+      // In the scrolling phone lobby the wheel starts right under the stat tiles: the first pack (or stage) sits at
+      // the top instead of the middle, and later ones keep one card above them; wide screens keep the centred wheel
+      const sel = w.querySelector('.track.sel'), i = sel ? Number(sel.dataset.track) || 0 : 0;
+      const lift = matchMedia('(max-width: 759px)').matches ? Math.max(0, h / 2 - 12 - cardH / 2 - Math.min(i, 1) * step) : 0;
+      w.style.setProperty('--lift', Math.round(lift) + 'px');
+    }
+    // Course tabs: the chosen tab fully in view with a small gutter on its left and no tab cut at the left edge
+    // (the row starts at a tab's left edge); only when the chosen course changes or its tab is out of view
+    let tabsFor = -1;
+    function alignTabs() {
+      const tb = $('tabs'), tabs = [...tb.querySelectorAll('.lang-tab')], on = tabs[view.course];
+      if (!on || !tb.clientWidth) return;
+      const a = tb.getBoundingClientRect(), r = on.getBoundingClientRect();
+      if (tabsFor === view.course && r.left >= a.left && r.right <= a.right) return;
+      tabsFor = view.course;
+      const GUTTER = 2, leftOf = el => el.getBoundingClientRect().left - a.left + tb.scrollLeft;
+      const right = leftOf(on) + on.offsetWidth;
+      // the least scroll that starts at a tab and shows the chosen one whole; the row gets room at its end if needed
+      let to = 0;
+      for (let j = 1; j <= view.course && right - to > tb.clientWidth; j++) to = leftOf(tabs[j]) - GUTTER;
+      tb.style.setProperty('--tabs-end', '0px');
+      const short = to - (tb.scrollWidth - tb.clientWidth);
+      if (short > 0) tb.style.setProperty('--tabs-end', `${Math.ceil(short)}px`);
+      tb.scrollLeft = Math.max(0, to);
     }
     window.addEventListener('resize', sizeWheel);
     function moveTrack(d) {
@@ -2003,9 +2069,10 @@
     }
     const missionText = id => { const m = T.m[id]; return typeof m === 'function' ? m(MISSIONS[id]) : m; };
     function renderPlayer() {
-      const lv = levelOf(xpNow()), d = daily(), done = d.ids.filter(id => (d.have[id] || 0) >= MISSIONS[id]).length;
-      $('player-btn').innerHTML = `<span class="pc-lv">Lv.${lv.L}</span><i class="pc-bar" aria-hidden="true"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></i><span class="pc-m">★ ${done}/3</span>`;
-      $('player-btn').setAttribute('aria-label', `${T.level} ${lv.L} · ${T.missions} ${done}/3`);
+      const ch = challenge();
+      const lv = levelOf(xpNow()), d = daily(), done = d.ids.filter(id => (d.have[id] || 0) >= MISSIONS[id]).length + (ch && ch.done ? 1 : 0), all = ch ? 4 : 3;
+      $('player-btn').innerHTML = `<span class="pc-lv">Lv.${lv.L}</span><i class="pc-bar" aria-hidden="true"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></i><span class="pc-m">★ ${done}/${all}</span>`;
+      $('player-btn').setAttribute('aria-label', `${T.level} ${lv.L} · ${T.missions} ${done}/${all}`);
     }
     // After a run: XP and mission progress. Returns what to show on the result screen
     function award(run) {
@@ -2019,10 +2086,128 @@
       bump('gold', run.golds);
       if (run.finished && run.song && run.fc) bump('fc', 1);
       store.set(DAILY_KEY, d);
-      const gain = Math.round(run.score / 100) + done.length * 300;
+      notePlayDay();
+      const ch = challengeMet(run);
+      const gain = Math.round(run.score / 100) + done.length * 300 + (ch ? CH_XP : 0);
       store.set(XP_KEY, { xp: before + gain });
-      return { gain, from: levelOf(before), to: levelOf(before + gain), done };
+      return { gain, from: levelOf(before), to: levelOf(before + gain), done, ch };
     }
+
+    // ---------- Today's challenge: one a day, the same rule for everyone that day (seeded by the date, no server) ----------
+    // The day's seed picks the kind (combo, rank or accuracy in the 60-second mode) and which of the player's packs: the
+    // packs already played (any record), or before any, the first pack of each course shown. The target sits just
+    // above the player's own best 60-second run on that pack at its difficulty (hard but reachable). It is worked out
+    // once a day and kept, so a new record the same day does not move it; clearing it once gives CH_XP (the fourth
+    // star of the day next to the three missions)
+    const CH_KEY = 'arcade-challenge-v1', DAYS_KEY = 'arcade-days-v1', CH_XP = 600, CH_TYPES = ['combo', 'rank', 'acc'];
+    const daySeed = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; } return h; };
+    const findTrack = id => { for (let ci = 0; ci < COURSES.length; ci++) { const ti = COURSES[ci].tracks.findIndex(t => t.id === id); if (ti >= 0) return { c: COURSES[ci], ci, t: COURSES[ci].tracks[ti], ti }; } return null; };
+    function chCandidates() {
+      let hid = store.get('toybox-home-hidden'); if (!Array.isArray(hid)) hid = [];
+      const shown = COURSES.filter(c => !hid.includes(c.id));
+      const list = [];
+      (shown.length ? shown : COURSES).forEach(c => c.tracks.forEach(t => { if (t.kind !== 'soon' && t.kind !== 'mine') list.push(t); }));
+      const ids = new Set([BEST_KEY, OLD_BEST_KEY].flatMap(k => Object.keys(store.get(k) || {})).map(k => k.split('|')[0]));
+      const played = list.filter(t => ids.has(t.id));
+      if (played.length) return played;
+      const seen = new Set();
+      return list.filter(t => { const c = findTrack(t.id).c.id; if (seen.has(c)) return false; seen.add(c); return true; });
+    }
+    function challenge() {
+      const day = dayId();
+      let ch = store.get(CH_KEY);
+      if (ch && ch.date === day && findTrack(ch.track) && CH_TYPES.includes(ch.type) && DIFFS[ch.diff]) return ch;
+      const cand = chCandidates();
+      if (!cand.length) return null;
+      const h = daySeed(day), type = CH_TYPES[h % CH_TYPES.length], t = cand[Math.floor(h / CH_TYPES.length) % cand.length];
+      const recs = store.get(BEST_KEY) || {};
+      const withRush = DIFF_IDS.filter(d => recs[bestKey(t, d, 'rush')]);
+      const withAny = DIFF_IDS.filter(d => Object.keys(recs).some(k => k.startsWith(`${t.id}|${d}|`)));
+      const diff = (withRush.length ? withRush : withAny).pop() || prefs.diff;
+      const b = recs[bestKey(t, diff, 'rush')] || null;
+      const target = type === 'combo' ? (b ? Math.max(b.combo + 5, Math.ceil((b.combo * 1.1) / 5) * 5) : 40)
+        : type === 'rank' ? (b ? RANKS[Math.min(RANKS.length - 1, Math.max(RANKS.indexOf('B'), RANKS.indexOf(b.rank) + 1))] : 'B')
+        : (b ? Math.min(100, Math.max(70, (b.acc || 0) + 3)) : 75);
+      ch = { date: day, track: t.id, diff, type, target, best: b ? (type === 'combo' ? b.combo : type === 'rank' ? b.rank : b.acc) : null, done: false };
+      store.set(CH_KEY, ch);
+      return ch;
+    }
+    const chGoal = ch => (ch.type === 'combo' ? T.chCombo(ch.target) : ch.type === 'rank' ? T.chRank(ch.target) : T.chAcc(ch.target));
+    const chTrackName = ch => { const x = findTrack(ch.track); return x ? (x.c.tracks.some(t => t.kind === 'words') && /^(english|french|spanish)$/.test(x.c.id) ? `${x.c.name} ${pick(x.t.name)}` : pick(x.t.name)) : ''; };
+    // A finished 60-second run on the day's pack and difficulty that reaches the target clears it (once)
+    function challengeMet(run) {
+      const ch = challenge();
+      if (!ch || ch.done || !run.finished || run.mode !== 'time' || run.track !== ch.track || run.diff !== ch.diff) return false;
+      const ok = ch.type === 'combo' ? run.combo >= ch.target : ch.type === 'rank' ? RANKS.indexOf(run.rank) >= RANKS.indexOf(ch.target) : run.acc >= ch.target;
+      if (!ok) return false;
+      ch.done = true; ch.at = new Date().toISOString();
+      store.set(CH_KEY, ch);
+      return true;
+    }
+    function startChallenge() {
+      const ch = challenge(), x = ch && findTrack(ch.track);
+      if (!x || ch.done) return;
+      view.course = x.ci; view.track = x.ti; view.open = false;
+      if (prefs.diff !== ch.diff) { prefs.diff = ch.diff; store.set(PREFS_KEY, prefs); }
+      setHash();
+      start('time');
+    }
+    // Days with a run played (ISO 8601 dates), for the play-day streak; before this list existed, the dates of the
+    // saved best records stand in
+    function playDays() {
+      let days = store.get(DAYS_KEY);
+      if (!Array.isArray(days)) {
+        days = [...new Set([BEST_KEY, OLD_BEST_KEY].flatMap(k => Object.values(store.get(k) || {})).map(r => r && r.date).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d || '')))].sort();
+        store.set(DAYS_KEY, days);
+      }
+      return days;
+    }
+    function notePlayDay() {
+      const days = playDays(), day = dayId();
+      if (!days.includes(day)) { days.push(day); days.sort(); store.set(DAYS_KEY, days.slice(-400)); }
+    }
+    const dayNum = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 86400000);
+    function playStreak() {
+      const set = new Set(playDays().map(dayNum)), t = dayNum(dayId());
+      let n = set.has(t) ? t : t - 1, k = 0;
+      while (set.has(n)) { k++; n--; }
+      return k;
+    }
+    // Best rank, longest combo and the play-day streak, from the saved records
+    function statsHtml() {
+      let rank = -1, combo = 0;
+      [BEST_KEY, OLD_BEST_KEY].forEach(k => Object.values(store.get(k) || {}).forEach(r => {
+        if (!r) return;
+        rank = Math.max(rank, RANKS.indexOf(r.rank)); combo = Math.max(combo, r.combo || 0);
+      }));
+      const days = playStreak();
+      return `<div class="ast"><b class="${rank >= 0 ? `r-${RANKS[rank]}` : ''}">${rank >= 0 ? RANKS[rank] : '—'}</b><small>${esc(T.statRank)}</small></div>
+        <div class="ast"><b>${combo || '—'}</b><small>${esc(T.maxCombo)}</small></div>
+        <div class="ast"><b>${days ? esc(T.statDaysVal(days)) : '—'}</b><small>${esc(T.statDays)}</small></div>`;
+    }
+    const hms = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return [Math.floor(s / 3600), Math.floor((s % 3600) / 60), s % 60].map(n => String(n).padStart(2, '0')).join(':'); };
+    const toMidnight = () => { const d = new Date(), m = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1); return m - d; };
+    function renderChallenge() {
+      const ch = challenge(), box = $('chal');
+      $('astats').innerHTML = statsHtml();
+      if (!ch) { box.hidden = true; return; }
+      box.hidden = false;
+      box.classList.toggle('done', !!ch.done);
+      const best = ch.best === null || ch.best === undefined ? '' : ch.type === 'acc' ? `${ch.best}%` : String(ch.best);
+      box.innerHTML = `<span class="chal-k" id="chal-k">${esc(T.chKicker)}</span>
+        <h2 class="chal-t">${esc(chTrackName(ch))} <span class="dtag ${ch.diff}">${ch.diff}</span></h2>
+        <p class="chal-s">${esc(chGoal(ch))}</p>
+        <p class="chal-r">${esc(T.chReward(CH_XP))}${best && !ch.done ? `<small>${esc(T.chBest(best))}</small>` : ''}</p>
+        ${ch.done ? `<span class="chal-stamp">✓ ${esc(T.chDone)}</span><p class="chal-next" id="chal-next">${esc(T.chNext('')).trim()} <b>${hms(toMidnight())}</b></p>`
+          : `<button type="button" class="chal-go" id="chal-go">▶ ${esc(T.chGo)}</button>`}`;
+    }
+    // The countdown to the next challenge ticks while the lobby shows; at midnight the new one appears
+    setInterval(() => {
+      if ($('lobby').hidden) return;
+      const ch = store.get(CH_KEY);
+      if (ch && ch.date !== dayId()) { renderLobby(); renderPlayer(); return; }
+      const el = $('chal-next'); if (el && el.querySelector('b')) el.querySelector('b').textContent = hms(toMidnight());
+    }, 1000);
 
     // ---------- Game ----------
     let G = null;
@@ -2053,6 +2238,7 @@
       mode = mode === 'songRush' ? 'song' : mode === 'rush' ? 'time' : mode;
       const c = COURSES[view.course], t = c.tracks[view.track];
       $('lobby').hidden = true; $('result').hidden = true; $('game').hidden = false;
+      if ($('tabbar')) $('tabbar').hidden = true;
       $('notes').innerHTML = `<p class="msg">${esc(T.loading)}</p>`;
       $('lanes').innerHTML = '';
       let data;
@@ -2923,11 +3109,13 @@
       const offs = G.rush && G.offs && G.offs.length >= 5 ? G.offs : null;
       const avgOff = offs ? Math.round(offs.reduce((a, b) => a + b, 0) / offs.length / 5) * 5 : 0;
       const offHtml = offs && Math.abs(avgOff - (prefs.offset || 0)) >= 15 ? `<p class="off-note">${esc(T.avgOff(avgOff))} · <button type="button" class="off-apply" data-apply-offset="${Math.max(-200, Math.min(200, avgOff))}">${esc(T.apply)} ${avgOff > 0 ? '+' : ''}${avgOff} ms</button></p>` : offs ? `<p class="off-note">${esc(T.avgOff(avgOff))}</p>` : '';
-      const aw = G.total ? award({ finished: !stopped && !failed, score: G.score, combo: G.maxCombo, perfect: G.counts.PERFECT, holds: G.holds || 0, rank, golds: G.golds || 0, song: !!G.song, fc }) : null;
+      const aw = G.total ? award({ finished: !stopped && !failed, score: G.score, combo: G.maxCombo, perfect: G.counts.PERFECT, holds: G.holds || 0, rank, golds: G.golds || 0, song: !!G.song, fc,
+        track: G.t.id, diff: G.diff, mode: G.mode, acc }) : null;
       const xpHtml = aw ? `<div class="xp-box">
           <div class="xp-head"><b class="xp-lv" id="xplv">Lv.${aw.from.L}</b><span class="xp-gain">+${aw.gain.toLocaleString()} XP</span></div>
           <div class="xpbar"><i id="xpfill" style="width:${Math.round(aw.from.into / aw.from.need * 100)}%" data-to="${aw.to.L > aw.from.L ? 100 : Math.round(aw.to.into / aw.to.need * 100)}" data-after="${Math.round(aw.to.into / aw.to.need * 100)}" data-lv="${aw.to.L}" data-up="${aw.to.L > aw.from.L ? 1 : 0}"></i></div>
           ${aw.done.length ? `<ul class="m-done">${aw.done.map(id => `<li>✓ ${esc(missionText(id))} <b>+300</b></li>`).join('')}</ul>` : ''}
+          ${aw.ch ? `<p class="ch-clear" role="status">CHALLENGE CLEAR! ★ +${CH_XP} XP</p>` : ''}
         </div>` : '';
       const nextSong = G.song && songs[G.song.n] ? songs[G.song.n] : null;
       $('result').hidden = false;
@@ -2954,6 +3142,8 @@
       ($('next-stage') || $('again')).focus({ preventScroll: true });
       notePackCleared(G.c, G.t);
       resultFx(stopped ? null : rank, isNew);
+      // Today's challenge cleared: a banner, a fanfare and confetti on top of the result
+      if (aw && aw.ch) setTimeout(() => { if ($('result').hidden) return; milestoneIn($('result'), 'CHALLENGE CLEAR!'); Audio.milestone(); confetti(); }, prefs.calm ? 0 : 1300);
       lobbyMusic();
     }
     // Result effects: the score counts up, the rank lands with a sound, a new record gets confetti
@@ -3014,6 +3204,7 @@
       if (G) { G.over = true; cancelAnimationFrame(G.raf); }
       G = null;
       $('game').hidden = true; $('result').hidden = true; $('lobby').hidden = false;
+      if ($('tabbar')) $('tabbar').hidden = false;
       $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       renderLobby();
       lobbyMusic();
@@ -3029,6 +3220,7 @@
 
     // ---------- Events ----------
     document.addEventListener('click', e => {
+      if (e.target.closest('#chal-go')) { startChallenge(); return; }
       const tab = e.target.closest('[data-course]');
       if (tab) { view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
@@ -3215,11 +3407,6 @@
     $('sheet-x').addEventListener('click', () => $('sheet').close());
     // A tap on the dimmed backdrop (outside the sheet's box) closes it
     $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) $('sheet').close(); });
-    $('lang').addEventListener('change', e => {
-      pageLang = e.target.value; lang = dataLang(pageLang); T = textsFor(lang);
-      try { localStorage.setItem(LANG_KEY, pageLang); } catch (err) {}
-      renderChrome(); renderLobby();
-    });
     window.addEventListener('hashchange', () => { applyHash(); if (!$('lobby').hidden) renderLobby(); });
     // Leaving the tab pauses nothing; it simply ends the round so no stale timers run
     // Leaving the tab pauses the round; a tap continues it on the next beat
