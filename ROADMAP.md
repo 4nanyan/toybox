@@ -1284,7 +1284,7 @@ continue the next unfinished step." Update the tables above when a step goes liv
   Today, Learn, Me and course pages 8 → 8, 528 → 341 kB; level pages 10 → 10, 1609 → 872 kB; a sentences part
   (en-a1-words-1) 12 → 12, 871 → 786 kB; a Chinese part (HSK 1 words 1) 14 → 14, 896 → 572 kB, (HSK 6 words 1)
   14 → 13, 1875 → 1593 kB; Hiragana 11 → 11, 607 → 321 kB; Hangul 19 → 10, 507 → 317 kB; review session 12 → 12,
-  572 → 488 kB; level test 8 → 8, 369 → 351 kB; arcade lobby 6 → 5, 790 → 358 kB. Requests to other hosts: 2-12
+  569 → 488 kB; level test 8 → 8, 369 → 351 kB; arcade lobby 6 → 5, 790 → 358 kB. Requests to other hosts: 2-12
   per page (60-343 kB) → 0. Tested: 100 page types in de, en, zh-Hans, zh-Hant, ja and ko (600 loads) show the
   same text as before except privacy and credits, with no console error, no request to another host, no
   "undefined", nothing wider than the screen; 210 of them again with the service worker on; lesson, list and
