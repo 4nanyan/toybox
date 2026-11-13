@@ -65,12 +65,24 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
   (`ToyboxApp.dueToday`, the same count as the Today tile). `ToyboxApp.mountTabs(tab, { dark, lang })` puts it
   at the end of <body>; pages load `shared/app.css`, `shared/review.js` and `shared/app.js` before `shared/toybox.js`
   (level pages also `shared/part-names.js` and `shared/part-goals.js`).
-- **Page transitions**: tab pages opt in to cross-document view transitions with an inline
-  `<style>@view-transition { navigation: auto; }</style>` in their <head> (from a stylesheet file Chromium read it
-  too late on these pages and dropped the transition with an error); the review page adds it from a head script
-  only without `?course=`. Leaving for any other page skips the transition (`pageswap` in app.js), so practice,
-  lessons and plain pages open as before. A 120 ms crossfade: the new page fades in over the old one, which stays
-  as it is (both with normal blending), and the tab bar is swapped at once; none with reduced motion.
+- **Tabs in place** (2026-11-13): Today, Learn, Me and the Review overview are all drawn by shared/toybox.js, so a
+  tap on one of their tabs (or any link to them, e.g. the streak chip or the Start card) draws the page in the open
+  document instead of loading it: content, tab highlight, title and address (`history.pushState` to the real URL)
+  change in the same frame, with no transition. It works from every document toybox.js draws (the four tab pages,
+  course and level pages; review/ without `?course=` switches its session styles off to be one of them). Back and
+  forward draw the right page (`popstate`), reload and direct loads work as before, each page keeps its scroll
+  position while the document lives (top on first show; the open tab tapped again goes to the top), focus moves
+  to the new page's heading, and what a fresh load would reset is reset (edit mode in Learn, the open backup). The
+  switch happens on the click (finger up), not on pointerdown: a touch starting on the bar can still become a
+  swipe (the iPhone Home gesture) or a long press; pointerdown only presses the icon in. Everything else (the
+  arcade, a course, a part, a review session) is a page load. A document can opt out with
+  `<body data-inplace="off">`.
+- **Page loads between tab pages** (the arcade, and to tabs from it): no transition. The pages' <head> still has
+  the inline `<style>@view-transition { navigation: auto; }</style>` from the earlier crossfade; shared/app.js skips
+  every transition (`pageswap` and `pagereveal`) and shared/app.css gives it no animation, so the line is inert and
+  can be removed from the pages. The tab bar keeps every tab page, and the files a first visit loaded before the
+  service worker took over, in the cache, so every tab address opens offline after a reload. Speculation Rules
+  (prerender on pointerdown) were tried for these loads and left out: see the progress log.
 - **Speed** (2026-11-13): a tab page runs about 0.25 MB of script instead of 1.3 MB. shared/toybox.js keeps the
   courses, steps, names and part sizes (`SENT_SIZES` for the sentence levels); the part names (`PART_TITLES`,
   `READING_TITLES`, `SENT_TITLES`) are in shared/part-names.js and the goals (`PART_GOALS`, `SENT_GOALS`) in

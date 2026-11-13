@@ -2040,7 +2040,7 @@
     app.querySelectorAll('.review-dist').forEach(dist => dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} }));
     if (window.ToyboxApp && TAB_OF[page]) {
       const ofPart = k => REVIEW_COURSE[k] || null;
-      ToyboxApp.mountTabs(TAB_OF[page], { lang, courseOf: ofPart, due: window.ToyboxReview ? dueTotal() : 0, inPlace: inPlace ? Object.keys(VIEWS).map(k => TAB_OF[k]) : [] });
+      ToyboxApp.mountTabs(TAB_OF[page], { lang, courseOf: ofPart, due: window.ToyboxReview ? dueTotal() : 0 });
     }
     if (page === 'home') nameLater();
   }
@@ -2052,8 +2052,9 @@
   // becomes the page's real one (history.pushState), so reload, sharing, back and forward and the service worker work
   // as before, and a direct load of each address draws the same page. It works from every page this file draws
   // (course and level pages too: going back to them draws them again). Anything else (a course, a part, the arcade, a
-  // review session) is an ordinary page load. A document that is not built like the tab pages opts out with
-  // <body data-inplace="off"> (review/, which carries the session's styles and not the course tiles' fonts).
+  // review session) is an ordinary page load. review/ without a course is such a tab page too: it switches its
+  // session styles off, so only the styles every tab page loads apply. A document built differently can opt out with
+  // <body data-inplace="off">.
   const VIEWS = { home: '', learn: 'learn/', review: 'review/', me: 'me/' };
   const SITE = (() => { try { return new URL(window.ToyboxApp.ROOT, location.href); } catch (e) { return null; } })();
   const cleanPath = x => x.replace(/index\.html$/, '');
