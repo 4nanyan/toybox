@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-11.4">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-13.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -321,6 +321,7 @@
   <script src="../data/goals.js?v=2026-11-12.58"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../../shared/app.js?v=2026-11-13.1"></script>
   <script>
   (() => {
     'use strict';
@@ -741,6 +742,8 @@
 
     function settle(ok) {
       const it = qz.current;
+      // Every answered card counts toward the daily goal (shared/app.js)
+      if (window.ToyboxApp) ToyboxApp.answered(storageKey, { sound: prefs.sound });
       qz.answered = true;
       qz.ok = ok;
       qz.popped = false;
@@ -1390,6 +1393,8 @@
 
     if (!m) { fail(T.notFound); return; }
     kind = m[2]; partNo = Number(m[3]); storageKey = `${setId}-v1`;
+    // The part opened last: Today's Continue card opens it again (shared/app.js)
+    if (window.ToyboxApp) ToyboxApp.opened(storageKey);
     const script = document.createElement('script');
     script.src = `../${m[1]}/data.js?v=2026-11-12.58`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {

@@ -27,7 +27,11 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 
 | Path | What | Notes |
 |---|---|---|
-| `/` | Home | Review card, arcade card, course cards, backup (code, link and file) |
+| `/` | Today (home) | Streak chip, daily goal (ring and this week), Continue (the part opened last) or Start, review and arcade tiles, My courses; brand line and install hint only as described under App shell |
+| `learn/` | Learn tab | Course cards with the level now and progress, Edit (show or hide courses), the level test chooser (`learn/#level-test`) |
+| `me/` | Me tab | Streak, freezes and totals, daily goal, language, install (where the browser offers it), backup (code, link and file), how Toybox works, privacy, credits |
+| `review/` | Review tab | Without `?course=`: today's sets of every course shown and each course's boxes (drawn by shared/toybox.js); with `?course=`: the session, full screen |
+| `shared/app.js`, `shared/app.css` | App shell | Tab bar, daily goal and streak (`toybox-daily-v1`), part to continue (`toybox-last-v1`), goal moment, page transitions |
 | `japanese/` | Course page | Kana and JLPT N5-N1 live (`japanese/n5/`, `japanese/n4/`, `japanese/n3/`, `japanese/n2/`, `japanese/n1/`) |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
 | `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
@@ -48,6 +52,63 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses and steps live in `shared/toybox.js` |
 | `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
 
+## App shell (2026-11-13): tab bar, Today, Learn, Me
+
+The site feels like an app on a phone (the owner likes Douyin's interface: immersive, minimal chrome, big tap
+targets, instant feedback). One shared file draws the shell: `shared/app.js` (`window.ToyboxApp`) with
+`shared/app.css`.
+
+- **Tab bar** (Today · Learn · Review · Arcade · Me, icons and labels, fixed, safe-area aware, current tab
+  highlighted with `aria-current`): on Today, Learn, Me, the Review tab, course and level pages (both part of
+  Learn) and the arcade lobby (dark). Not in practice, lessons, a review session, the level test, a running
+  arcade round or its result. Review shows a badge: the items in today's review sets of the courses shown
+  (`ToyboxApp.dueToday`, the same count as the Today tile). `ToyboxApp.mountTabs(tab, { dark, lang })` puts it
+  at the end of <body>; pages load `shared/app.css` and `shared/app.js` before `shared/toybox.js`.
+- **Page transitions**: tab pages opt in to cross-document view transitions with an inline
+  `<style>@view-transition { navigation: auto; }</style>` in their <head> (from a stylesheet file Chromium read it
+  too late on these pages and dropped the transition with an error); the review page adds it from a head script
+  only without `?course=`. Leaving for any other page skips the transition (`pageswap` in app.js), so practice,
+  lessons and plain pages open as before. Fade and a 10 px rise; none with reduced motion.
+- **Daily goal** (decided by the owner on behavioural-science grounds): cards answered in any study practice
+  (sentences, chinese/study), the review and the Hiragana and Hangul studios (`ToyboxApp.answered(key)` or
+  `count(1)` in each app's answer function; arcade notes do not count). 10 / 20 / 40 / 60, default 20, picked once on
+  Today at first use (a self-chosen goal raises commitment; goal-setting theory, Locke and Latham) and changed
+  under Me. Today shows "8 more" and a ring that fills toward the goal (goal-gradient effect). The first time the
+  goal is met on a day the study app shows a calm moment once (a ring closing with a check, a soft rising chime
+  where the app's sound is on, a short vibration; no confetti; still with reduced motion).
+- **Streak**: a day counts when its goal is met (each day keeps the goal it had). Every 7 days met in a run earn a
+  streak freeze (at most 2 held); a missed day uses one by itself and keeps the streak (fewer "what-the-hell" quits).
+  Worked out again from the days on every read. Me shows the streak, best, freezes and totals (cards practised,
+  mastered, days practised); this week on Today (Monday first, ISO 8601) fills days met, shows a day kept by a
+  freeze in ice blue and outlines today.
+- **Storage**: `toybox-daily-v1` `{ v, goal, chosen, days: { "YYYY-MM-DD": [cards, goal that day] }, shown, carry }`
+  (local calendar days; days older than 400 fold into `carry`: streak, run, freezes, best and totals up to then, so
+  the key stays under about 10 kB). It travels in the backup code and file (the higher count of each day wins).
+  `toybox-last-v1` `{ v, key, url, course, total, at }`: the part opened last, written by each study app when a part
+  opens and on every answer (Today reads level, part name and progress from the catalog, so they are always in the
+  page language; the older `toybox-recent` key still works). `toybox-shell-v1` counts visits (an opening of Today
+  30 minutes or more after the last) for the install hint.
+- **Today** (`index.html`): streak chip (opens Me), goal card (or the goal choice), Continue in the course colour
+  (level · part, part name and done/total, opens exactly that URL), or before anything is started a Start card
+  (the level test of the only course shown, else Learn's level test chooser), a tile with today's review (one course
+  due: straight into its session) and one with the best arcade rank and its pack, then My courses (a row to swipe,
+  with the level now). The brand line only until something is started; the install hint only on iPhone and iPad
+  in Safari, not from the Home Screen, from the third visit, until closed. Backup links (`#restore=`) go on to Me.
+- **Learn** is its own page (`learn/`) so the tab has a URL of its own; course and level pages link back to it.
+- **Me** (`me/`): the language picker lives here (Today, Learn, Review, course and level pages and the arcade lobby
+  no longer have one; the study apps keep theirs), plus everything that was at the bottom of the home page.
+- **Arcade lobby**: header with the neon ARCADE logo and the level chip (Lv and ★ n/4: the three missions and today's
+  challenge), course tabs (Latin first alphabetically, then other scripts), then **Today's challenge** and three
+  stat tiles (best rank, max combo, play days in a row from `arcade-days-v1`, seeded once from the record dates), then
+  the pack wheel and play modes as before; the lobby scrolls and the wheel keeps a fixed height. Today's challenge:
+  one a day, the same rule for everyone (FNV-1a of the ISO date picks the kind, combo, rank or accuracy in the
+  60-second mode, and which of the player's packs: those already played, or the first pack of each course shown);
+  the difficulty is the hardest with a 60-second record on that pack; the target sits just above the player's best
+  there (combo +10% rounded to 5, at least +5; the next rank, at least B; accuracy +3 points, 70-100; defaults 40,
+  B, 75%). Worked out once a day and kept (`arcade-challenge-v1`). One-tap start; a finished 60-second run on that
+  pack and difficulty that reaches it clears it once: +600 XP toward the arcade level, a banner, fanfare and
+  confetti; the card then says CLEARED with a countdown (hh:mm:ss) to the next one at local midnight.
+
 ## Spaced review (`shared/review.js`, `review/`) — every course
 
 Leitner boxes for everything mastered in any course: Chinese words, grammar, conversation and idioms;
@@ -60,13 +121,13 @@ again at the end of the session without moving further.
   `toybox-review-v1` `{ v, items: { "<part key>|<item key>": [box, due, last review] }, log: { day: { course: n } } }`.
 - Dates are never moved forward: only items whose day has come are asked. 20 a day per course as today's
   set, least settled first (lowest box, then most overdue), shuffled within the session. When more is due
-  (after a break), "20 more" sessions take the rest, 20 at a time, as often as wanted; the home card and the
+  (after a break), "20 more" sessions take the rest, 20 at a time, as often as wanted; the Review tab and the
   end screen show how many are due in all.
 - One app for all courses: `review/?course=chinese|english|french|japanese|korean` (`chinese/review/`
   forwards there). Its UI languages leave out the language the course teaches. Question makers per kind
   of data (`SOURCES` in `review/index.html`): Chinese (meaning, word, blank, reply), sentences (which
   sentence, what it means, which phrase fits), scripts (reading, character; Hepburn and Revised Romanization).
-- Never mixed into normal practice. The home page always has one review card
+- Never mixed into normal practice. The Review tab (`review/`, until 2026-11-13 the home page) always has one review card
   (for new visitors it explains the review in two lines): a button per course with items due today, a "done" line or "nothing today",
   "today's set is plenty" with everything due per course (more "20" sets), linking to those sessions,
   then tomorrow's estimate, graduated items and a short encouragement that changes by day. Each course
@@ -343,12 +404,13 @@ set the scope, but every new step should also pass this check: is it short, vari
   white text use a deeper shade. The look stays the same otherwise.
 - Level pages: a "continue / start" button for the next part (the first started but unfinished one), and section
   chips (words, grammar, conversation with finished/total parts) that stay at the top and follow the scroll.
-- Guidance: on first visit the home page explains Toybox in three steps (learn, review, play) until closed or until
-  anything is learned (a link at the bottom of the home page opens it again). Each study app shows "How practice works" once on its first practice (dots, or the four
+- Guidance: "How Toybox works" in three steps (learn, review, play) opens from Me (it was a link at the bottom of
+  the home page until 2026-11-13). Each study app shows "How practice works" once on its first practice (dots, or the four
   sentence steps; again from Settings), and mastering an item shows "Into review box 1 · back tomorrow"
   (shared/review.js: `toast`, `mastered`, `coach`).
-- Help for any visitor: on iPhone and iPad in Safari (not from the Home Screen) the home page explains once that
-  Safari may clear saved progress after a week without a visit and how to add Toybox to the Home Screen. Study
+- Help for any visitor: on iPhone and iPad in Safari (not from the Home Screen) Today shows, from the third visit,
+  a small line on adding Toybox to the Home Screen (closed for good with ×); the backup under Me says Safari may
+  clear saved progress after a week without a visit. Study
   apps and the review say once per language when the device has no voice for it. Pages ask the browser to keep
   the site's data (`navigator.storage.persist`).
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
@@ -618,12 +680,13 @@ Deploy: .github/workflows/pages.yml publishes only the site (no *.md, *.py, *.ts
 folders) and adds robots.txt (Disallow: /) while the site is shared with testers only. It takes over once
 Settings > Pages > Source is set to GitHub Actions (with the repository private on GitHub Pro). A new folder
 with internal files must be added to the excludes.
-Legal: LICENSE (all rights reserved, no owner name) in the repository; the home page ends with "© 2026 Toybox ·
-All rights reserved · Credits", and credits/ lists third-party material with the full MIT notice for the HSK
+Legal: LICENSE (all rights reserved, no owner name) in the repository; Me ends with "© 2026 Toybox ·
+All rights reserved" under its Privacy and Credits links", and credits/ lists third-party material with the full MIT notice for the HSK
 word lists. Add anything new to both.
-Brand: the drawn toybox wordmark sits top left on home, course pages and the arcade (it links home); level
-pages show a back link to their course. The home headline is one English brand line in every language
-("Small things to play with and use."), like the wordmark; everything else is localized.
+Brand: the drawn toybox wordmark sits top left on Today; course pages show a back link to Learn and level
+pages one to their course; the arcade header shows the neon ARCADE logo. The brand line is one English line in
+every language ("Small things to play with and use."), like the wordmark, shown on Today only until the learner
+has started anything; everything else is localized.
 The brand line is drawn as SVG from Nunito ExtraBold outlines (Google Fonts, SIL Open Font Licence; only the
 outlines of this one sentence are used, no font file ships), to match the wordmark's rounded strokes.
 The arcade's music is on by default and starts on the first tap or key press, since browsers allow no sound before
@@ -1148,6 +1211,29 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+
+- 2026-11-13 (UTC), app feel: bottom tab bar (Today, Learn, Review with a badge, Arcade, Me), Today as the home page,
+  learn/ and me/, the Review tab at review/, a daily goal with a calm goal moment, a streak with automatic freezes,
+  Continue to the part opened last, Today's challenge and stat tiles in the arcade lobby, page transitions between
+  tab pages (see App shell). New: shared/app.js, shared/app.css, learn/index.html, me/index.html; changed:
+  shared/toybox.js (Today, Learn, Me, the review overview, back links, streak chip, backups carry the daily record),
+  shared/toybox.css, review/index.html (overview without ?course=, counting), sentences, chinese/study, hiragana,
+  hangul (counting and the part opened last), arcade/index.html and arcade/i18n.js (header, challenge, stats, tab
+  bar). `?v=2026-11-13.1` for shared/toybox.js, shared/toybox.css, shared/app.js, shared/app.css and arcade/i18n.js
+  in every page that loads them; shared/hant.js regenerated with OpenCC 1.4.2 (unchanged: every new zh-Hans character
+  and phrase was already in it). Tested in Chromium (iPhone 13 emulation and 390 x 844, also 360 x 640 and
+  1280 x 800): first visit (brand line, goal choice, Start) and returning visits (install hint from the third visit on
+  iPhone Safari, closed for good, never from the Home Screen); goal counting from sentences practice, Chinese
+  practice, a review session and Hiragana Studio; the goal moment once a day (also converted on zh-Hant); streaks
+  over simulated days with a freeze used, two freezes at most, three missed days ending it, 400-day trimming with
+  the same streak and totals; backup code and file round trip with the daily record; Continue opening exactly the
+  last part (and from the older toybox-recent key); the tab bar on the right pages with the right tab and badge
+  (hidden courses left out) and absent in practice, review sessions, the studios, the level test and an arcade
+  round; today's challenge for six dates the same in two browsers and as the rule says, its one-tap start,
+  completion with +600 XP, the countdown, the fourth star; a stage and a 60-second round still play; course edit,
+  level test, language and goal under Me; every tab page in de, en, zh-Hans, zh-Hant, ja and ko with no
+  "undefined", no Simplified text on zh-Hant, nothing wider than the screen and no console errors; taps between
+  tab pages with transitions, out to practice and plain pages and back, with and without reduced motion.
 
 - 2026-11-12 (UTC), arcade word packs for every live word level: English A1-C2, Español A1-C2 (a new course tab),
   Français A1-C2 (C2 added with its words, 2026-11-12), JLPT N5-N1, TOPIK 1-6 and Katakana are playable (they were `soon`; HSK 7-9 stays `soon`

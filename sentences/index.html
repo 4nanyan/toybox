@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-11.4">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-13.1">
     <style>
     :root {
       --c: #6d4bd8;
@@ -270,6 +270,7 @@
 
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/app.js?v=2026-11-13.1"></script>
   <script>
   (() => {
     'use strict';
@@ -618,6 +619,8 @@
 
     function finish(ok) {
       const it = qz.current;
+      // Every answered card counts toward the daily goal (shared/app.js)
+      if (window.ToyboxApp) ToyboxApp.answered(storageKey, { sound: prefs.sound });
       qz.popped = false;
       qz.answered = true; qz.ok = ok;
       if (qz.review) {
@@ -1061,6 +1064,8 @@
     }
     if (!m) { fail(T.notFound); return; }
     kind = m[3]; partNo = Number(m[4]); storageKey = `${setId}-v1`;
+    // The part opened last: Today's Continue card opens it again (shared/app.js)
+    if (window.ToyboxApp) ToyboxApp.opened(storageKey);
     const script = document.createElement('script');
     // English and French share their C2, idioms and writing sets (data/<level>.js); every other level has a file
     // per language (data/<lang>-<level>.js). Word parts are never shared: English C2 words are in data/en-c2.js
