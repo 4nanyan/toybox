@@ -17,10 +17,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="preload" href="../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-13.1">
   <style>
     :root {
@@ -318,7 +316,6 @@
   <main class="page" id="page"><p class="msg">…</p></main>
 
   <script src="i18n.js?v=2026-11-12.2"></script>
-  <script src="../data/goals.js?v=2026-11-12.58"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
   <script src="../../shared/app.js?v=2026-11-13.4"></script>
@@ -882,7 +879,7 @@
         <span>${esc(T.mastered(mastered.size, items.length))}${left ? ' · ' + esc(T.toGo(left)) : ''}</span></div>`;
     }
 
-    // This part's goal (chinese/data/goals.js): why it is worth learning, with an example in Chinese
+    // This part's goal (chinese/<level>/goals.js): why it is worth learning, with an example in Chinese
     const goalOf = () => {
       const g = window.ZH_GOALS && ZH_GOALS[`zh-${D.id}`];
       return (g && g[kind] && g[kind][partNo - 1]) || null;
@@ -1412,6 +1409,8 @@
     script.onload = () => ready(() => {
       // Reading parts also need the texts: wait for them before building the cards
       if (kind === 'reading' && !window.ZH_READING) { readingWait = script.onload; return; }
+      // The goal box sits on top of the first screen: wait for the level's goals too (or for their failing to load)
+      if (!goalsDone) { goalsWait = script.onload; return; }
       if (window.ToyboxReview) ToyboxReview.voiceCheck('zh', lang);
       D = window.ZH_LEVEL;
       if (!D || !buildItems()) { D = null; fail(T.notFound); return; }
@@ -1428,6 +1427,13 @@
       rs.onerror = () => fail(T.loadFailed);
       document.head.appendChild(rs);
     }
+    // Goals: one small file per level next to its data (chinese/<level>/goals.js), so a part does not fetch the
+    // goals of every level. A part without goals still opens if the file cannot be read
+    let goalsDone = false, goalsWait = null;
+    const gs = document.createElement('script');
+    gs.src = `../${m[1]}/goals.js?v=2026-11-13.1`;
+    gs.onload = gs.onerror = () => { goalsDone = true; if (goalsWait) goalsWait(); };
+    document.head.appendChild(gs);
     document.head.appendChild(script);
   })();
   </script>
