@@ -49,6 +49,27 @@ body.has-tabbar { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
   .tabbar .tab { flex: 0 1 120px; }
 }
 
+/* Swiping between tabs (shared/app.js): the page follows a horizontal drag; up and down stays the browser's own
+   scrolling. A neighbour's picture (.tb-peek) lies over the screen under the tab bar, off to the side until a drag
+   brings it in; it is never read or tapped. */
+.tb-swipe { touch-action: pan-y pinch-zoom; }
+body.has-tabbar { overflow-x: clip; }
+.tb-peek {
+  position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 40; overflow: hidden; visibility: hidden; pointer-events: none;
+  padding: env(safe-area-inset-top) 0 calc(74px + env(safe-area-inset-bottom)); background: #f7f4ee;
+  transform: translate3d(100%, 0, 0); will-change: transform; contain: layout paint style;
+}
+.tb-peek.dark { background: #0e0d16; }
+/* The stand-in for a tab whose page is loaded on arrival: its name where the heading will be, and quiet blocks */
+.tb-stand-top { padding: 10px max(16px, calc((100% - 688px) / 2)) 8px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', sans-serif; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; color: #1d1b18; }
+.tb-stand-body { display: grid; gap: 14px; padding: 8px max(16px, calc((100% - 688px) / 2)); }
+.tb-stand-body i { display: block; height: 96px; border-radius: 20px; background: rgba(40, 30, 20, 0.06); }
+.tb-stand-body i:first-child { height: 132px; }
+.tb-peek.dark .tb-stand-top { color: #fff; text-transform: uppercase; letter-spacing: 0.08em; font-size: 20px; padding-top: 16px; }
+.tb-peek.dark .tb-stand-body i { background: rgba(255, 255, 255, 0.06); }
+
+/* The heading that takes the focus after a tab was switched by a tap or a swipe shows no ring (after a key it does) */
+.tb-quiet:focus { outline: none; }
 /* Should a browser run the transition all the same, it has no animation (so nothing waits for it) */
 ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 @media (prefers-reduced-motion: reduce) {

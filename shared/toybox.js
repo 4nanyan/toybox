@@ -1426,7 +1426,7 @@
       render();
     }));
     app.querySelectorAll('[data-intro]').forEach(btn => btn.addEventListener('click', () => {
-      if (btn.dataset.intro === 'again') { introAgain = true; render(); const c = document.querySelector('.intro'); if (c) c.scrollIntoView({ block: 'center' }); return; }
+      if (btn.dataset.intro === 'again') { introAgain = true; render(); const c = document.querySelector('#app .intro'); if (c) c.scrollIntoView({ block: 'center' }); return; }
       try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
       introAgain = false;
       const go = btn.dataset.intro === 'go';
@@ -1577,7 +1577,7 @@
       s.onload = () => {
         nameParts();
         if (ToyboxApp.named) ToyboxApp.named(u.storageKey, u.title || {});
-        const sub = document.querySelector('.cont-card:not(.start) .cont-sub');
+        const sub = document.querySelector('#app .cont-card:not(.start) .cont-sub');
         if (u.title && sub && sub.firstChild && sub.firstChild.nodeType === 1) sub.insertBefore(document.createTextNode(`${pick(u.title)} · `), sub.firstChild);
       };
       document.head.appendChild(s);
@@ -2024,13 +2024,13 @@
       lang = b.dataset.lang;
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
       render();
-      const again = document.querySelector(`[data-lang="${lang}"]`); if (again) again.focus();
+      const again = document.querySelector(`#app [data-lang="${lang}"]`); if (again) again.focus();
     }));
     // The daily goal: picked once on Today, changed under Me
     app.querySelectorAll('[data-goal]').forEach(b => b.addEventListener('click', () => {
       if (window.ToyboxApp) ToyboxApp.setGoal(Number(b.dataset.goal));
       render();
-      const again = document.querySelector(`[data-goal="${b.dataset.goal}"]`) || document.querySelector('.goal-card');
+      const again = document.querySelector(`#app [data-goal="${b.dataset.goal}"]`) || document.querySelector('#app .goal-card');
       if (again) { if (!again.hasAttribute('tabindex') && again.tagName !== 'BUTTON') again.setAttribute('tabindex', '-1'); again.focus({ preventScroll: true }); }
     }));
     if (page === 'me') { bindBackup(app); }
@@ -2040,7 +2040,8 @@
     app.querySelectorAll('.review-dist').forEach(dist => dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} }));
     if (window.ToyboxApp && TAB_OF[page]) {
       const ofPart = k => REVIEW_COURSE[k] || null;
-      ToyboxApp.mountTabs(TAB_OF[page], { lang, courseOf: ofPart, due: window.ToyboxReview ? dueTotal() : 0 });
+      ToyboxApp.mountTabs(TAB_OF[page], { lang, courseOf: ofPart, due: window.ToyboxReview ? dueTotal() : 0, swipe: inPlace ? SWIPE : null });
+      peeksLater();
     }
     if (page === 'home') nameLater();
   }
@@ -2070,6 +2071,10 @@
   }
   // Each page keeps its scroll position while this document lives: back where it was on return, the top the first time
   const scrolls = {};
+  // Whether the last thing the learner used was the keyboard (a tap or a swipe leaves no focus ring on the heading)
+  let byKey = false;
+  window.addEventListener('keydown', () => { byKey = true; }, true);
+  window.addEventListener('pointerdown', () => { byKey = false; }, true);
   const jump = y => { try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); } };
   function show(id, hash, top) {
     scrolls[page] = window.scrollY;
@@ -2084,9 +2089,9 @@
     let at = null;
     try { at = hash && hash.length > 1 ? document.getElementById(decodeURIComponent(hash.slice(1))) : null; } catch (e) {}
     if (at) at.scrollIntoView({ block: 'start', behavior: 'instant' }); else jump(top ? 0 : scrolls[page] || 0);
-    // Focus goes to the new page's heading (read once by a screen reader; no ring after a tap)
+    // Focus goes to the new page's heading (read once by a screen reader). The ring shows only when a key did it
     const head = document.querySelector('#app h1') || document.querySelector('#app main');
-    if (head) { head.setAttribute('tabindex', '-1'); head.focus({ preventScroll: true }); }
+    if (head) { head.setAttribute('tabindex', '-1'); head.classList.toggle('tb-quiet', !byKey); head.focus({ preventScroll: true }); }
   }
   // Opens an address: in place when it is a tab page, else not at all (false: the caller loads it)
   function visitUrl(href) {
@@ -2106,6 +2111,57 @@
     if (!to) { location.reload(); return; }
     if (to.page !== page) show(to.page, location.hash);
   }
+  // Swiping between tabs (shared/app.js) shows the neighbour beside the page under the finger: its picture is the
+  // page's own markup, drawn here without touching the page shown (no ids, never read or tapped), kept in a layer
+  // off screen and drawn again whenever the page shown is (so its numbers are current). It is prepared when the
+  // page is idle, on touch screens only, and at the latest when a drag starts. Only the four tab pages swipe (not
+  // course or level pages, and not Learn while its courses are edited).
+  const PAGE_OF = { today: 'home', learn: 'learn', review: 'review', me: 'me' };
+  const peeks = {};
+  function drawOnly(id) {
+    const keep = [page, root, document.title];
+    page = id; root = VIEWS[id] ? '../' : '';
+    drawing = new Map();
+    try { return ({ learn: renderLearn, me: renderMe, review: renderReviewHub }[id] || renderToday)(); }
+    finally { drawing = null; [page, root] = keep; document.title = keep[2]; }
+  }
+  function peekOf(tab) {
+    const id = PAGE_OF[tab];
+    if (!id || id === page) return null;
+    let el = peeks[id];
+    if (!el) {
+      el = peeks[id] = document.createElement('div');
+      el.className = 'tb-peek';
+      el.setAttribute('aria-hidden', 'true'); el.setAttribute('inert', '');
+      document.body.appendChild(el);
+    }
+    if (el.dataset.fresh !== '1') {
+      el.innerHTML = drawOnly(id).replace(/ id="[^"]*"/g, '').replace(/ (aria-labelledby|aria-controls|for)="[^"]*"/g, '');
+      el.dataset.fresh = '1';
+    }
+    el.scrollTop = scrolls[id] || 0;
+    return el;
+  }
+  let peekTimer = 0;
+  function peeksLater() {
+    Object.values(peeks).forEach(el => { el.dataset.fresh = '0'; });
+    if (!inPlace || !VIEWS.hasOwnProperty(page) || !(navigator.maxTouchPoints > 0)) return;
+    clearTimeout(peekTimer);
+    peekTimer = setTimeout(() => (window.requestIdleCallback || (f => f()))(() => {
+      const order = Object.keys(PAGE_OF), i = order.findIndex(t => PAGE_OF[t] === page);
+      // One neighbour per idle moment, so a tap never waits for both
+      const next = [order[i - 1], order[i + 1]].filter(t => t && PAGE_OF[t] && (!peeks[PAGE_OF[t]] || peeks[PAGE_OF[t]].dataset.fresh !== '1'));
+      if (!next.length) return;
+      peekOf(next[0]);
+      if (next.length > 1) peekTimer = setTimeout(() => (window.requestIdleCallback || (f => f()))(() => peekOf(next[1]), { timeout: 1500 }), 60);
+    }, { timeout: 1500 }), 350);
+  }
+  const SWIPE = {
+    view: () => document.getElementById('app'),
+    active: () => (VIEWS.hasOwnProperty(page) && !coursesOpen ? TAB_OF[page] : null),
+    peek: peekOf,
+    go: tab => !!PAGE_OF[tab] && visitUrl(SITE.href + VIEWS[PAGE_OF[tab]])
+  };
   if (inPlace) {
     document.addEventListener('click', e => {
       if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -2132,7 +2188,7 @@
   function bindChoose(app) {
     app.querySelectorAll('[data-choose]').forEach(btn => btn.addEventListener('click', () => {
       coursesOpen = !coursesOpen; render();
-      const head = document.querySelector('.edit-btn'); if (head) head.focus();
+      const head = document.querySelector('#app .edit-btn'); if (head) head.focus();
     }));
     app.querySelectorAll('.edit-card').forEach(card => card.addEventListener('click', () => {
       if (card.getAttribute('aria-disabled') === 'true') { card.classList.remove('nudge'); void card.offsetWidth; card.classList.add('nudge'); return; }
@@ -2140,7 +2196,7 @@
       const next = hid.includes(id) ? hid.filter(x => x !== id) : [...hid, id];
       try { localStorage.setItem(HIDE_KEY, JSON.stringify(next)); } catch (e) {}
       render();
-      const again = document.querySelector(`.edit-card[data-course="${id}"]`); if (again) again.focus();
+      const again = document.querySelector(`#app .edit-card[data-course="${id}"]`); if (again) again.focus();
     }));
   }
 
