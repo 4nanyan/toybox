@@ -1089,9 +1089,55 @@
     const DIFF_IDS = Object.keys(DIFFS);
     // Track level from its base tempo: 90 BPM is Lv.1, 150 BPM is Lv.7
     const lvOf = t => 1 + Math.round((t.bpm - 90) / 10);
-    // Card counts per track, filled in when a track's data has been loaded (shown as "…" before)
+    // Stage sizes of every pack, so the lobby shows stages, cards and cleared counts without fetching a pack's data
+    // PACK_SIZES:START (written by arcade/tools/build_packs.js; do not edit by hand)
+    const PACK_SIZES = {
+      'en-a1': [50, 51, 50, 50, 51, 50],
+      'en-a2': [50, 50, 50, 50, 50, 50],
+      'en-b1': [50, 50, 50, 50, 50, 50],
+      'en-b2': [50, 50, 50, 50, 50, 50],
+      'en-c1': [50, 50, 50, 50, 50, 50],
+      'en-c2': [50, 50, 50, 50, 50, 50],
+      'es-a1': [50, 53, 51, 50, 50, 50],
+      'es-a2': [50, 50, 50, 51, 50, 50],
+      'es-b1': [50, 50, 50, 50, 50, 50],
+      'es-b2': [50, 50, 50, 50, 50, 50],
+      'es-c1': [50, 50, 50, 50, 50, 50],
+      'es-c2': [50, 50, 50, 50, 50, 38],
+      'fr-a1': [50, 52, 50, 50, 51, 51],
+      'fr-a2': [50, 50, 50, 50, 50, 50],
+      'fr-b1': [50, 50, 50, 50, 50, 50],
+      'fr-b2': [50, 50, 50, 50, 50, 50],
+      'fr-c1': [50, 50, 50, 50, 50, 50],
+      'fr-c2': [50, 50, 50, 50, 50, 48],
+      'pinyin': [45],
+      'hsk1': [51, 50, 50, 48, 50, 45],
+      'hsk2': [55, 66, 63, 13],
+      'hsk3': [64, 56, 41, 48, 62, 59, 66, 64, 27],
+      'hsk4': [34, 40, 45, 37, 37, 36, 34, 38, 33, 32, 40, 62, 56, 55, 43, 25, 64, 62, 62, 24, 61, 52],
+      'hsk5': [51, 40, 39, 35, 37, 52, 60, 35, 34, 55, 33, 33, 62, 36, 36, 31, 33, 32, 52, 50, 42, 30, 32, 31, 52, 51, 25, 46, 51, 64, 58, 57, 65, 37, 36, 34],
+      'hsk6': [49, 51, 51, 44, 35, 49, 54, 56, 50, 36, 35, 47, 47, 40, 40, 38, 37, 37, 36, 42, 33, 32, 39, 53, 37, 37, 50, 50, 66, 33, 33, 34, 46, 45, 45, 13, 40, 39, 58, 27],
+      'chengyu': [50, 50, 50, 50],
+      'spoken': [50, 50, 50],
+      'hiragana': [55],
+      'ja-kana': [46, 25, 45],
+      'ja-n5': [50, 51, 51, 52, 53, 50, 52, 51],
+      'ja-n4': [50, 51, 53, 51, 50, 50, 51, 50],
+      'ja-n3': [50, 50, 50, 50, 50, 50, 50, 50],
+      'ja-n2': [50, 50, 50, 50, 50, 50, 50, 50],
+      'ja-n1': [50, 50, 50, 50, 50, 50, 50, 50],
+      'hangul': [54],
+      'ko-topik1': [50, 51, 50, 50, 52, 50],
+      'ko-topik2': [50, 50, 50, 51, 50, 50],
+      'ko-topik3': [50, 50, 50, 50, 50, 50],
+      'ko-topik4': [50, 50, 50, 50, 50, 50],
+      'ko-topik5': [50, 50, 50, 50, 50, 50],
+      'ko-topik6': [50, 50, 50, 50, 50, 50]
+    };
+    // PACK_SIZES:END
+    // Card counts per track: counted from a track's data once it is loaded, from PACK_SIZES before that
     const COUNTS = {};
-    const lvCount = (c, t) => COUNTS[c.id + '/' + t.id] || 0;
+    const lvCount = (c, t) => COUNTS[c.id + '/' + t.id] || (previewOf(c, t) || []).reduce((n, sg) => n + sg.size, 0);
     // Rough playing time of an all-cards run: per card, half a beat waiting for the spawn, about 45% of
     // the fall time to answer, and the short pause after a hit; plus ~10% for missed cards coming back
     function estMinutes(c, t, cards) {
@@ -1561,7 +1607,20 @@
     // A pack (track) is split into stages like songs on an album: the same parts as the study apps,
     // so a stage takes about 2-4 minutes (HSK: 50 words; sentences: 40; chengyu: 50)
     const SONGS = {};
-    const songsOf = (c, t) => SONGS[c.id + '/' + t.id] || null;
+    // Before a pack's data is loaded its stages are known from PACK_SIZES: number and size, no names yet
+    const PREVIEW = {};
+    function previewOf(c, t) {
+      const key = c.id + '/' + t.id;
+      if (PREVIEW[key] === undefined) {
+        const sizes = t.kind !== 'mine' && t.kind !== 'soon' && t.file ? PACK_SIZES[t.file] : null;
+        let start = 0;
+        PREVIEW[key] = sizes && sizes.length ? sizes.map((size, i) => { const sg = { n: i + 1, start, size, topic: '', title: null }; start += size; return sg; }) : null;
+      }
+      return PREVIEW[key];
+    }
+    const songsOf = (c, t) => SONGS[c.id + '/' + t.id] || previewOf(c, t);
+    // Packs selected in this visit
+    const SEEN = {};
     function makeSongs(c, t, data, total) {
       let parts;
       if (t.kind === 'sent') parts = Object.entries(data.parts).flatMap(([k, sizes]) => sizes.map(size => ({ size, topic: k })));
@@ -1824,7 +1883,8 @@
     // Packs of a course on the wheel
     function wheelHtml(c) {
       return c.tracks.map((x, i) => {
-        const sg = songsOf(c, x);
+        // A card shows its stages once its pack has been looked at (or rolled over by the dice), as before
+        const sg = SEEN[c.id + '/' + x.id] || SONGS[c.id + '/' + x.id] ? songsOf(c, x) : null;
         return card(i, view.track, `
           <span class="track-num">${String(c.tracks[0].kind === 'mine' ? i : i + 1).padStart(2, '0')}</span>
           <span class="track-text"><span class="track-title">${esc(pick(x.name))}</span><span class="track-sub"><span class="lv">Lv.${lvOf(x)}</span>${x.kind === 'soon' ? esc(T.soonSub) : x.kind === 'mine' ? esc(T.mineSub) : sg ? esc(T.stages(sg.length)) : esc(c.name)}</span></span>
@@ -1856,6 +1916,7 @@
       renderChallenge();
       const c = COURSES[view.course];
       const t = c.tracks[view.track];
+      SEEN[c.id + '/' + t.id] = true;
       const songs = songsOf(c, t);
       // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
       const showSongs = view.open && !!songs;
@@ -1909,8 +1970,18 @@
         <button type="button" class="play-btn" id="play">▶ ${esc(T.play)}</button>`;
       }
       sizeWheel();
-      // Load the selected pack in the background: stages show up and PLAY starts at once
-      if (!songs) loadTrack(c, t).then(() => { if (COURSES[view.course] === c && c.tracks[view.track] === t && !$('lobby').hidden) renderLobby(); }).catch(() => {});
+      wantPack();
+    }
+    // The selected pack's data is fetched only when something on screen needs it: an open stage list (the stages'
+    // names come with the data), the review boxes (their count does) or a pack PACK_SIZES does not know.
+    // A run fetches its pack when it starts (start). Not while the dice roll through the packs.
+    const WANTED = {};
+    function wantPack() {
+      const c = COURSES[view.course], t = c.tracks[view.track], key = c.id + '/' + t.id;
+      if (t.kind === 'soon' || SONGS[key] || WANTED[key] || rolling || $('lobby').hidden) return;
+      if (!(view.open || t.kind === 'mine' || !previewOf(c, t))) return;
+      WANTED[key] = true;
+      loadTrack(c, t).then(() => { if (COURSES[view.course] === c && c.tracks[view.track] === t && !$('lobby').hidden) renderLobby(); }).catch(() => {}).then(() => { delete WANTED[key]; });
     }
     // The wheel fills what the screen leaves: the step between cards and their height follow its height, so the
     // lobby fits one phone screen without scrolling
@@ -2001,12 +2072,15 @@
       try {
         const all = [];
         for (const t of packs) {
+          SEEN[c.id + '/' + t.id] = true;
           if (!songsOf(c, t)) { try { await loadTrack(c, t); } catch (e) { continue; } }
           (songsOf(c, t) || []).forEach((sg, i) => all.push({ t, i, done: !!stageBest(t, prefs.diff, sg) }));
         }
         const fresh = all.filter(x => !x.done), pool = fresh.length ? fresh : all;
         if (!pool.length || COURSES[view.course] !== c) return;
         const won = pool[Math.floor(Math.random() * pool.length)];
+        // Only the pack the dice will land on is fetched (its stage names), while the wheel rolls
+        const ready = loadTrack(c, won.t).catch(() => {});
         const show = x => { view.track = c.tracks.indexOf(x.t); view.open = true; view.song = x.i; renderLobby(); };
         // Slot-machine roll: the wheel flicks through random stages, fast at first, then slower and slower, and
         // lands on the pick with a fanfare. Calm mode and reduced motion skip straight to the result
@@ -2022,6 +2096,7 @@
             await new Promise(r => setTimeout(r, wait));
           }
         }
+        await ready;
         if (COURSES[view.course] !== c || $('lobby').hidden) return;
         show(won); setHash(); Audio.milestone();
         dieLand(1 + Math.floor(Math.random() * 6));
@@ -2250,7 +2325,8 @@
       const id = (G ? G.id : 0) + 1;
       Music.stop();
       const pool = buildPool(c, t, data);
-      const song = mode === 'song' ? songsOf(c, t)[view.song] : null;
+      const stages = songsOf(c, t);
+      const song = mode === 'song' ? stages[Math.min(view.song, stages.length - 1)] : null;
       const deck = makeDeck(pool, timed(mode) ? 'time' : 'all', song);
       const fallMs = beatMs * RUSH_FALL[prefs.diff];
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: RUSH_WIN[prefs.diff], deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
