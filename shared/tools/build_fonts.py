@@ -25,8 +25,9 @@ page that loads it; when inter-latin.woff2 changes, also update the preload link
 it and checks it).
 
 What is kept:
-- Inter: one variable file per Google Fonts subset the site needs, weights 400-800 only (the weights the pages
-  use; a heavier weight asked for in CSS shows as 800, as it did with the five weights loaded from Google Fonts).
+- Inter: one variable file per Google Fonts subset the site needs, without the light half of the weight axis
+  (the pages use 400-800; a heavier weight asked for in CSS shows as 800, as it did with the five weights loaded
+  from Google Fonts).
   latin is kept whole (English, German, French and Spanish need nothing else). Of every other subset only the
   characters found in the site's files are kept, plus KEEP below (pinyin, Hepburn and IPA letters), each with the
   unicode-range Google Fonts gives that subset, in the same order, so text is split between the files exactly as
@@ -40,7 +41,7 @@ What is kept:
   hiragana block or the modern compatibility jamo. Vertical-writing tables and features are dropped (no page writes vertically).
 Characters a font does not have, or that are left out here, show in the device's fonts, as before.
 """
-import hashlib, io, os, re, sys
+import hashlib, html, io, os, re, sys
 
 from fontTools import subset
 from fontTools.ttLib import TTFont
@@ -70,7 +71,11 @@ INTER_SUBSETS = [
     ('latin', 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD'),
 ]
 INTER_UNUSED = 'U+0400-052F, U+1C80-1C8A, U+2DE0-2DFF, U+A640-A69F, U+1F00-1FFF'  # cyrillic, cyrillic-ext, greek-ext
-INTER_WEIGHTS = (400, 800)
+INTER_WEIGHTS = (400, 800)  # what the @font-face rules offer: the five weights the pages loaded before
+# What the files keep of the weight axis (100-900 in the source). The light half is dropped; the heavy end stays at
+# 900 although nothing above 800 is shown, because moving that end would rescale and round every outline and
+# width: kept as it is, each weight draws exactly as the Google Fonts file did.
+INTER_AXIS = (400, 900)
 STUDIO_FAMILY, STUDIO_MAX_WEIGHT = 'Inter Studio', 700  # hiragana/ and hangul/ name this family in --ff-ui
 
 # Kept in the Inter subsets even when no text has them yet, so the next lesson does not fall out of the font:
@@ -87,15 +92,28 @@ def read(rel):
         return f.read()
 
 
+ESCAPES = re.compile(r'\\u\{([0-9a-fA-F]{1,6})\}|\\u([0-9a-fA-F]{4})|\\x([0-9a-fA-F]{2})|\\([0-9a-fA-F]{2,6})|&#x([0-9a-fA-F]{1,6});|&#([0-9]{1,7});')
+ENTITIES = re.compile(r'&[A-Za-z][A-Za-z0-9]{1,30};')
+
+
 def site_chars():
-    """Every character in the files the site serves (pages, scripts and styles)."""
+    """Every character in the files the site serves (pages, scripts and styles): written as itself, as a script or
+    style escape (\\u00e9, \\u{1f600}, \\2713) or as an HTML entity. More than is shown, never less."""
     chars = set()
     for folder, dirs, names in os.walk(ROOT):
         dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ('src', 'tools', 'node_modules')]
         for name in names:
             if name.endswith(('.html', '.js', '.css', '.webmanifest')):
                 with open(os.path.join(folder, name), encoding='utf-8') as f:
-                    chars.update(map(ord, f.read()))
+                    text = f.read()
+                chars.update(map(ord, text))
+                for m in ESCAPES.finditer(text):
+                    digits = next(g for g in m.groups() if g)
+                    cp = int(digits, 10 if m.group(6) else 16)
+                    if cp < 0x110000:
+                        chars.add(cp)
+                for m in ENTITIES.finditer(text):
+                    chars.update(map(ord, html.unescape(m.group(0))))
     return chars
 
 
@@ -191,7 +209,7 @@ def build(scratch):
             face_range = format_ranges(keep & rng)
             font = cut(font, keep)
         covered |= keep & rng
-        data = woff2(font, INTER_WEIGHTS)
+        data = woff2(font, INTER_AXIS)
         files[f'inter-{name}.woff2'] = data
         faces.append(('Inter', f'{INTER_WEIGHTS[0]} {INTER_WEIGHTS[1]}', f'inter-{name}.woff2', face_range))
         notes.append(f'inter-{name}: {len(keep & rng)} characters in its range, {len(data)} bytes')
