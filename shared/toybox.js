@@ -1069,6 +1069,8 @@
     { const pl = readPlaced(); if (Object.keys(pl).length) data[PLACED_KEY] = pl; }
     // Cards marked "Got it" in the study apps' card deck (shared/study.js)
     try { const dk = JSON.parse(localStorage.getItem(DECK_KEY)); if (dk && typeof dk === 'object' && Object.keys(dk).length) data[DECK_KEY] = dk; } catch (e) {}
+    // The daily goal, cards per day and the streak (shared/app.js; older versions ignore the extra entry)
+    if (window.ToyboxApp) { const dl = ToyboxApp.exportData(); if (dl) data[ToyboxApp.DAILY_KEY] = dl; }
     return Object.keys(data).length ? data : null;
   }
 
@@ -1107,6 +1109,8 @@
   function restoreData(data) {
     const found = [];
     let arcade = 0;
+    // Cards per day and the streak: the higher count of each day
+    const daily = !!(window.ToyboxApp && data['toybox-daily-v1'] && ToyboxApp.importData(data['toybox-daily-v1']));
     // Arcade records: keep the better of each (higher score, best rank, longest combo)
     ARCADE_RECS.forEach(key => {
     if (data[key] && typeof data[key] === 'object') {
@@ -1177,25 +1181,30 @@
       }
     });
     seedReview();
-    return { found, arcade };
+    return { found, arcade, daily };
   }
 
-  function restoredMessage(found, arcade) {
+  function restoredMessage(found, arcade, daily) {
     const T = TEXT[lang];
     const parts = found.map(([step, n]) => `${unitName(step)} ${n}`);
     if (arcade) parts.push(T.arcadeRecords(arcade));
+    if (daily && window.ToyboxApp) parts.push(ToyboxApp.text(lang).goalSet);
     return T.restoredList(parts.join(' · '));
   }
 
   // Opening a backup link restores it after asking once
+  // Backup links point at the home page (#restore=…); the backup lives under Me, so the link is handed on there
   function restoreFromLink() {
-    if (page !== 'home' || !location.hash.startsWith('#restore=')) return;
+    if (!location.hash.startsWith('#restore=')) return false;
+    if (page === 'home') { location.replace(`${root}me/${location.hash}`); return true; }
+    if (page !== 'me') return false;
     const link = location.hash;
     history.replaceState(null, '', location.pathname + location.search);
-    if (!window.confirm(TEXT[lang].confirmRestore)) return;
-    const { found, arcade, error } = restoreCode(link);
-    backupMessage = error ? `${TEXT[lang].invalid} (${error})` : found.length || arcade ? restoredMessage(found, arcade) : TEXT[lang].emptyCode;
+    if (!window.confirm(TEXT[lang].confirmRestore)) return false;
+    const { found, arcade, daily, error } = restoreCode(link);
+    backupMessage = error ? `${TEXT[lang].invalid} (${error})` : found.length || arcade || daily ? restoredMessage(found, arcade, daily) : TEXT[lang].emptyCode;
     backupOpen = true;
+    return false;
   }
 
   // iPhone and iPad in Safari (iPads may report as a Mac with touch), not when opened from the Home Screen
@@ -1277,26 +1286,30 @@
     return `<span class="ring" style="--p: ${percent}" aria-hidden="true"><span>${percent}%</span></span>`;
   }
 
+  // Course and level pages: a quiet back link named after where it goes (a course goes back to Learn, a level to its
+  // course). The language is chosen under Me; the tab bar takes the learner anywhere else
   function topBar() {
-    // Home: the logo mark alone (the page title says Toybox). Inner pages: a quiet back link named after
-    // where it goes, without the logo
     const back = page === 'level'
       ? `<a class="home-link back-link" href="${root}${course.id}/">${ICON_BACK}<span>${pick(course.name)}</span></a>`
-      : page === 'course'
-      ? `<a class="home-link top-wordmark" href="${root}">${WORDMARK}</a>`
-      : `<span class="home-link top-wordmark">${WORDMARK}</span>`;
+      : `<a class="home-link back-link" href="${root}learn/">${ICON_BACK}<span>${A().tabs.learn}</span></a>`;
     return `
       <header class="top">
         ${back}
-        <span class="top-tools">
-        <label class="lang">
-          ${ICON_GLOBE}
-          <select id="lang" aria-label="${TEXT[lang].language}">
-            ${SHOWN.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === lang ? 'selected' : ''}>${l.name}</option>`).join('')}
-          </select>
-        </label>
-        </span>
+        <span class="top-tools">${streakChip()}</span>
       </header>`;
+  }
+  // The app shell's texts (shared/app.js) in the page language
+  const A = () => (window.ToyboxApp ? ToyboxApp.text(lang) : { tabs: {} });
+  const ICON_FLAME = '<svg class="flame" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.6 2.2c.5 3-1 4.6-2.6 6.3C8.3 10.3 6.5 12.2 6.5 15a5.5 5.5 0 0 0 11 0c0-2.4-1.2-4-2.3-5.3-.2 1.3-.8 2.3-1.8 2.8.6-3.6-.2-7.4-.8-10.3z" fill="#f08a24"/><path d="M12 21a3.2 3.2 0 0 1-3.2-3.2c0-1.9 1.6-2.9 2.4-4.6.9 1.4 4 2.6 4 4.6A3.2 3.2 0 0 1 12 21z" fill="#ffc94a"/></svg>';
+  // The streak, top right on the tab pages (opens Me, where freezes and totals are)
+  function streakChip() {
+    if (!window.ToyboxApp) return '';
+    const s = ToyboxApp.streak();
+    return `<a class="streak-chip${s.days ? '' : ' zero'}${s.met ? ' lit' : ''}" href="${root}me/" aria-label="${A().streak(s.days)}">${ICON_FLAME}<b>${s.days}</b></a>`;
+  }
+  // The header of Today, Learn, Me and Review: the page title (Today shows the wordmark) and the streak
+  function appTop(title, tools) {
+    return `<header class="apptop">${page === 'home' ? `<h1 class="apptop-mark">${WORDMARK}</h1>` : `<h1>${title}</h1>`}<span class="top-tools">${tools || ''}${streakChip()}</span></header>`;
   }
 
   // The step to go on with, in the same light card as a level page's next part, with the step's progress
@@ -1383,20 +1396,9 @@
   const runningAsApp = () => { try { return navigator.standalone === true || matchMedia('(display-mode: standalone)').matches; } catch (e) { return false; } };
   window.addEventListener('beforeinstallprompt', e => {
     e.preventDefault(); installPrompt = e;
-    if (document.body && document.body.dataset.page === 'home') render();
+    if (document.body && document.body.dataset.page === 'me') render();
   });
-  window.addEventListener('appinstalled', () => { installPrompt = null; try { localStorage.setItem(INSTALL_KEY, '1'); } catch (e) {} if (document.body && document.body.dataset.page === 'home') render(); });
-  function iosCard() {
-    if (runningAsApp()) return '';
-    if (!isIOS) return installCard();
-    try { if (localStorage.getItem(IOS_KEY)) return ''; } catch (e) { return ''; }
-    const T = TEXT[lang];
-    return `<section class="ios-keep" aria-labelledby="ios-keep-title">
-      <span class="ios-keep-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></span>
-      <span class="ios-keep-text"><b id="ios-keep-title">${T.iosKeepTitle}</b><span>${T.iosTip}</span><span class="ios-keep-how">${T.iosKeepHow}</span></span>
-      <button type="button" class="intro-close" data-ios="close" aria-label="${T.introClose}">×</button>
-    </section>`;
-  }
+  window.addEventListener('appinstalled', () => { installPrompt = null; try { localStorage.setItem(INSTALL_KEY, '1'); } catch (e) {} if (document.body && document.body.dataset.page === 'me') render(); });
   function installCard() {
     if (!installPrompt) return '';
     try { if (localStorage.getItem(INSTALL_KEY)) return ''; } catch (e) { return ''; }
@@ -1441,7 +1443,7 @@
       introAgain = false;
       const go = btn.dataset.intro === 'go';
       render();
-      if (go) { const t = document.querySelector('.course-grid'); if (t) t.scrollIntoView({ block: 'start' }); }
+      if (go) location.href = `${root}learn/`;
     }));
   }
   // Home: one review card whenever anything is in the review. Today's courses as buttons (or done / nothing due),
@@ -1513,42 +1515,241 @@
   }
 
 
-  function renderHome() {
+  // ---------- The tab pages: Today (home), Learn, Me and the review overview ----------
+  const shownCourses = () => COURSES.filter(c => !c.paused && !hiddenCourses().includes(c.id));
+  const courseOfStep = s => COURSES.find(c => c.steps.includes(s));
+  const unitOfKey = key => allUnits().find(u => u.storageKey === key) || null;
+  // A part's place in its level: "Grammar 2" (the kind and, when the level has several, its number)
+  function partLabel(u) {
     const T = TEXT[lang];
+    if (!u.parent) return pick(u.name);
+    const same = u.parent.parts.filter(x => x.kind === u.kind);
+    return `${T.kinds[u.kind]}${same.length > 1 ? ` ${same.indexOf(u) + 1}` : ''}`;
+  }
+  // Whether the learner has started anything yet (until then the brand line and the Start card show)
+  function started() {
+    if (window.ToyboxApp && (ToyboxApp.last() || ToyboxApp.streak().total > 0)) return true;
+    return allUnits().some(u => masteredOf(u.storageKey).length > 0);
+  }
+  // The level a learner is at in a course: the step practised last, else one started, else the first open one
+  const levelNow = c => nextStep(c) || c.steps.filter(s => s.href).pop() || null;
+  // Visits (for the install hint), counted once per opening of Today
+  let visits = 0;
+  if (page === 'home' && window.ToyboxApp) visits = ToyboxApp.visit();
+  // iPhone and iPad in Safari only, from the third visit on, until closed: a small line, not a card on top
+  function installBanner() {
+    if (!isIOS || runningAsApp() || visits < 3) return '';
+    try { if (localStorage.getItem(IOS_KEY)) return ''; } catch (e) { return ''; }
+    return `<div class="install-hint" role="note">
+      <span class="install-hint-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></span>
+      <span class="install-hint-text">${A().install}</span>
+      <button type="button" class="install-hint-x" data-ios="close" aria-label="${A().close}">×</button></div>`;
+  }
+  // Today's goal: a ring that fills toward it (the goal-gradient effect), how many cards are left, and this week
+  // (Monday first, ISO 8601): days met filled, a day kept by a streak freeze in ice blue, today outlined. On first use
+  // the learner picks the goal (10, 20, 40 or 60 cards) once
+  function goalCard() {
+    if (!window.ToyboxApp) return '';
+    const L = A(), t = ToyboxApp.todayInfo();
+    if (!t.chosen) {
+      return `<section class="goal-card goal-ask" aria-labelledby="goal-ask-title">
+        <h2 id="goal-ask-title">${L.goalAsk}</h2><p>${L.goalAskSub}</p>
+        <div class="goal-opts" role="group" aria-labelledby="goal-ask-title">${ToyboxApp.GOALS.map(g => `<button type="button" class="goal-opt${g === t.goal ? ' rec' : ''}" data-goal="${g}"><b>${g}</b><span>${L.unit}</span></button>`).join('')}</div>
+      </section>`;
+    }
+    const wk = ToyboxApp.week();
+    const wd = (iso, style) => { try { return new Intl.DateTimeFormat(lang, { weekday: style, timeZone: 'UTC' }).format(new Date(iso + 'T12:00:00Z')); } catch (e) { return iso; } };
+    const p = Math.min(1, t.n / t.goal);
+    return `<section class="goal-card${t.met ? ' met' : ''}" aria-label="${L.goalTitle}">
+      <span class="goal-ring" style="--p:${p.toFixed(3)}" role="img" aria-label="${L.ring(t.n, t.goal)}"><b>${t.met ? ICON_CHECK : `${t.n}<small>/${t.goal}</small>`}</b></span>
+      <span class="goal-text">
+        <span class="goal-kicker">${L.goalTitle}</span>
+        <span class="goal-big">${t.met ? L.goalMet : L.goalMore(t.left)}</span>
+        ${t.met ? `<span class="goal-sub">${L.goalMetSub}</span>` : ''}
+        <span class="week" role="list" aria-label="${L.week}">${wk.map(d => `<span role="listitem" class="wd${d.met ? ' on' : ''}${d.frozen ? ' ice' : ''}${d.today ? ' today' : ''}${d.future ? ' later' : ''}" aria-label="${wd(d.iso, 'long')}${d.today ? ` (${L.dayToday})` : ''}${d.met ? `: ${L.dayMet}` : d.frozen ? `: ${L.dayFrozen}` : ''}"><span aria-hidden="true">${wd(d.iso, 'narrow')}</span></span>`).join('')}</span>
+      </span>
+    </section>`;
+  }
+  // Continue: exactly the part opened last (course colour, level, part, progress); before anything is started, a
+  // Start card to the level test or the first step
+  function continueCard() {
+    const L = A();
+    const rec = window.ToyboxApp ? ToyboxApp.last() : null, u = rec && unitOfKey(rec.key);
+    const step = u && (u.parent || u), c = step && courseOfStep(step);
+    if (c) {
+      const p = savedProgress(u), href = rec.url && /^[a-z]/.test(rec.url) ? `${root}${rec.url}` : `${root}${u.href}`;
+      return `<a class="cont-card" href="${href}" style="${colorVars(c)}">
+        <span class="cont-glyph ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
+        <span class="cont-kicker">${L.cont}</span>
+        <span class="cont-title">${pick(step.name)} · ${partLabel(u)}</span>
+        <span class="cont-sub">${u.title ? `${pick(u.title)} · ` : ''}<span class="num">${p.done}/${p.total}</span></span>
+        <span class="cont-bar" aria-hidden="true"><i style="width:${p.total ? Math.max(2, pct(p.done, p.total)) : 0}%"></i></span>
+        <span class="cont-go" aria-hidden="true">${ICON_ARROW}</span>
+      </a>`;
+    }
+    const list = shownCourses();
+    const one = list.length === 1 ? list[0] : null;
+    const hasTest = x => x.steps.some(s => s.href && s.parts && s.parts.some(part => part.kind === 'words'));
+    const first = one && one.steps.find(s => s.href);
+    const href = one ? (hasTest(one) ? `${root}placement/?c=${one.id}` : `${root}${first.href}`) : `${root}learn/#level-test`;
+    return `<a class="cont-card start" href="${href}" style="${colorVars(one || { color: '#3f8f6b' })}">
+      ${one ? `<span class="cont-glyph ${one.glyphClass}" lang="${GLYPH_LANG[one.id] || 'en'}" aria-hidden="true">${one.glyph}</span>` : ''}
+      <span class="cont-kicker">${L.startKicker}</span>
+      <span class="cont-title">${L.startTitle}</span>
+      <span class="cont-sub">${L.startSub}</span>
+      <span class="cont-go" aria-hidden="true">${ICON_ARROW}</span>
+    </a>`;
+  }
+  // Courses that have something in today's review, with how many
+  function dueByCourse() {
+    const R = window.ToyboxReview;
+    if (!R) return [];
+    return shownCourses().map(c => [c, R.todayCount(inCourse(c.id), c.id)]).filter(([, n]) => n);
+  }
+  const dueTotal = () => dueByCourse().reduce((a, [, x]) => a + x, 0);
+  function reviewTile() {
+    const L = A(), R = window.ToyboxReview;
+    const due = dueByCourse(), n = due.reduce((a, [, x]) => a + x, 0);
+    const any = R && R.ids().some(id => shownCourses().some(c => inCourse(c.id)(id)));
+    const done = R && shownCourses().some(c => R.doneToday(c.id));
+    const href = due.length === 1 ? `${root}review/?course=${due[0][0].id}` : `${root}review/`;
+    return `<a class="t-tile" href="${href}">
+      <span class="t-num${n ? '' : ' zero'}">${n}</span>
+      <span class="t-label">${L.reviewDue}</span>
+      <span class="t-go">${n ? `${L.reviewGo} →` : !any ? L.reviewSoon : done ? `${ICON_CHECK} ${L.reviewClear}` : L.reviewRest}</span>
+    </a>`;
+  }
+  // The best arcade rank so far (any pack, difficulty or mode), with the pack it was won in
+  const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
+  function arcadeBest() {
+    let best = null;
+    ARCADE_RECS.forEach(key => {
+      let all = null; try { all = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+      if (!all || typeof all !== 'object') return;
+      Object.entries(all).forEach(([k, r]) => {
+        if (!r || !RANKS.includes(r.rank)) return;
+        if (!best || RANKS.indexOf(r.rank) > RANKS.indexOf(best.rank) || (r.rank === best.rank && (r.score || 0) > best.score)) best = { rank: r.rank, score: r.score || 0, track: k.split('|')[0] };
+      });
+    });
+    return best;
+  }
+  // An arcade pack's name from its id (hsk2, en-a1-words, jlpt-n4, mine-korean…)
+  function packName(id) {
+    const T = TEXT[lang];
+    const mine = /^mine-(\w+)$/.exec(id);
+    if (mine) { const c = COURSES.find(x => x.id === mine[1]); return c ? `${pick(c.name)} · ${T.reviewBoxes}` : ''; }
+    const sid = { hiragana: 'kana', katakana: 'kana', spoken: 'zh-spoken' }[id] || id.replace(/-words$/, '');
+    for (const c of COURSES) {
+      const s = c.steps.find(x => x.id === sid);
+      if (s) return /^(english|french|spanish)$/.test(c.id) ? `${pick(c.name)} ${pick(s.name)}` : pick(s.name);
+    }
+    return '';
+  }
+  function arcadeTile() {
+    const L = A(), b = arcadeBest(), name = b ? packName(b.track) : '';
+    return `<a class="t-tile arc" href="${root}arcade/">
+      <span class="t-num">${b ? b.rank : '▶'}</span>
+      <span class="t-label">${b ? `${L.arcadeBest}${name ? ` · ${name}` : ''}` : L.arcadeNew}</span>
+      <span class="t-go">${b ? L.arcadeAgain : L.arcadePlay} →</span>
+    </a>`;
+  }
+  // A course's level now and how far through that level the learner is
+  function courseNow(c) {
+    const s = levelNow(c);
+    const p = s ? progressOf(s) : { done: 0, total: 0 };
+    return { s, p, pct: s && p.total ? pct(p.done, p.total) : 0, startedAny: liveStats(c).done > 0 };
+  }
+  function miniCourses() {
+    const L = A();
+    return `<h2 class="today-h2">${L.myCourses}</h2>
+      <div class="mini-row">${shownCourses().map(c => {
+        const n = courseNow(c);
+        return `<a class="mini" href="${root}${c.id}/" style="${colorVars(c)}">
+          <span class="tile ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
+          <span class="mini-name">${pick(c.name)}</span>
+          <span class="mini-lv">${n.startedAny && n.s ? pick(n.s.name) : L.notStarted}</span>
+          <span class="mini-bar" aria-hidden="true"><i style="width:${n.startedAny ? Math.max(3, n.pct) : 0}%"></i></span>
+        </a>`;
+      }).join('')}</div>`;
+  }
+  function renderToday() {
     document.title = 'Toybox';
+    const fresh = !started();
     return `
-      ${topBar()}
-      <main>
-        <section class="hero">
-          <h1 class="hero-title" lang="en">${BRAND_SVG}</h1>
-        </section>
-        ${iosCard()}
-        ${introCard()}
-        ${homeReview()}
-        <div class="hero-row">
-        <a class="arcade-card" href="${root}arcade/">
-          <span class="arcade-title">${T.arcade}</span>
-          <span class="arcade-sub">${T.arcadeSub}</span>
-          <span class="arcade-cta">${T.arcadeGo} →</span>
-        </a></div>
-        <div class="section-head"><h2 class="section-title">${T.learn}</h2>
-          <button type="button" class="edit-btn${coursesOpen ? ' on' : ''}" data-choose aria-pressed="${coursesOpen}">${coursesOpen ? T.editDone : T.editCourses}</button></div>
+      ${appTop('Toybox')}
+      <main class="today">
+        ${fresh ? `<section class="hero brand"><p class="hero-title" lang="en">${BRAND_SVG}</p></section>` : ''}
+        ${installBanner()}
+        ${goalCard()}
+        ${continueCard()}
+        <div class="t-row">${reviewTile()}${arcadeTile()}</div>
+        ${miniCourses()}
+      </main>`;
+  }
+  // Learn: every course shown with its level now and its progress, Edit to show or hide courses, and the level test
+  function renderLearn() {
+    const T = TEXT[lang], L = A();
+    document.title = `${L.learnTitle} · Toybox`;
+    const withTest = shownCourses().filter(c => c.steps.some(s => s.href && s.parts && s.parts.some(part => part.kind === 'words')));
+    return `
+      ${appTop(L.learnTitle, `<button type="button" class="edit-btn${coursesOpen ? ' on' : ''}" data-choose aria-pressed="${coursesOpen}">${coursesOpen ? T.editDone : T.editCourses}</button>`)}
+      <main class="learn">
         ${coursesOpen ? `<p class="edit-note">${T.chooseNote}</p>` : ''}
         <div class="course-grid${coursesOpen ? ' editing' : ''}">
-          ${coursesOpen ? editCards(T) : ''}
-          ${coursesOpen ? '' : COURSES.filter(c => !c.paused && !hiddenCourses().includes(c.id)).map(c => {
-            const st = liveStats(c);
+          ${coursesOpen ? editCards(T) : shownCourses().map(c => {
+            const st = liveStats(c), n = courseNow(c), all = overallPct(c);
             return `
               <a class="course-card" href="${root}${c.id}/" style="${colorVars(c)}">
                 <span class="tile ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
                 <span class="course-card-text">
                   <span class="course-card-title">${pick(c.name)}</span>
-                  <span class="course-card-sub">${pick(c.goal)}</span>
-                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${!st.live.length ? T.soon : overallPct(c) ? T.overall(overallPct(c)) : `${T.start} →`}</span></span>
+                  <span class="course-card-sub">${n.startedAny && n.s ? `${L.now(pick(n.s.name))} · ${n.pct}%` : pick(c.goal)}</span>
+                  <span class="course-card-bar">${segMeter(c)}<span class="course-card-meta">${!st.live.length ? T.soon : all ? T.overall(all) : `${T.start} →`}</span></span>
                 </span>
+                ${ICON_CHEVRON}
               </a>`;
           }).join('')}
-        ${!coursesOpen && hiddenCourses().length ? `<button type="button" class="hidden-line" data-choose>${T.hiddenCount(hiddenCourses().filter(id => COURSES.some(c => c.id === id && !c.paused)).length)} · ${T.editCourses}</button>` : ''}
+          ${!coursesOpen && hiddenCourses().length ? `<button type="button" class="hidden-line" data-choose>${T.hiddenCount(hiddenCourses().filter(id => COURSES.some(c => c.id === id && !c.paused)).length)} · ${T.editCourses}</button>` : ''}
+        </div>
+        ${!coursesOpen && withTest.length ? `<details class="lt-card" id="level-test"${location.hash === '#level-test' ? ' open' : ''}>
+          <summary><span class="tile lt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span>
+            <span class="course-card-text"><span class="course-card-title">${L.levelTest}</span><span class="course-card-sub">${L.levelTestSub}</span></span>${ICON_CHEVRON}</summary>
+          <div class="lt-body"><p>${L.levelTestPick}</p><div class="lt-chips">${withTest.map(c => `<a class="lt-chip" href="${root}placement/?c=${c.id}" style="${colorVars(c)}"><span class="${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>${pick(c.name)}</a>`).join('')}</div></div>
+        </details>` : ''}
+      </main>`;
+  }
+  // Me: streak and freezes, totals, the daily goal, language, installing, backup, and about
+  function renderMe() {
+    const T = TEXT[lang], L = A();
+    document.title = `${L.meTitle} · Toybox`;
+    const s = window.ToyboxApp ? ToyboxApp.streak() : { days: 0, best: 0, freezes: 0, max: 2, total: 0, active: 0 };
+    const goal = window.ToyboxApp ? ToyboxApp.goal() : 20;
+    const goals = window.ToyboxApp ? ToyboxApp.GOALS : [10, 20, 40, 60];
+    const mastered = allUnits().reduce((n, u) => n + Math.min(masteredOf(u.storageKey).length, u.total || Infinity), 0);
+    const num = n => n.toLocaleString(lang);
+    // Browsers that can install (beforeinstallprompt) get the Install button here; iPhone gets the hint on Today
+    const card = !runningAsApp() ? installCard() : '';
+    const install = card ? `<section class="me-sec"><h2>${L.appTitle}</h2>${card}</section>` : '';
+    return `
+      ${appTop(L.meTitle)}
+      <main class="me">
+        <section class="me-stats" aria-label="${L.streakNow}">
+          <div class="me-streak">${ICON_FLAME}<span><b>${L.days(s.days)}</b><small>${L.streakNow} · ${L.bestStreak(L.days(s.best))}</small></span></div>
+          <div class="me-freeze"><span class="ice" aria-hidden="true">${Array.from({ length: s.max }, (_, i) => `<i class="${i < s.freezes ? 'on' : ''}"></i>`).join('')}</span>
+            <span><b>${L.freezes} · ${L.freezeHave(s.freezes, s.max)}</b><small>${L.freezeNote}</small></span></div>
+          <div class="me-totals">
+            <span><b>${num(s.total)}</b><small>${L.totalCards}</small></span>
+            <span><b>${num(mastered)}</b><small>${L.totalMastered}</small></span>
+            <span><b>${num(s.active)}</b><small>${L.totalDays}</small></span>
+          </div>
+        </section>
+        <section class="me-sec"><h2 id="goal-title">${L.goalSet}</h2>
+          <div class="seg-pick" role="radiogroup" aria-labelledby="goal-title">${goals.map(g => `<button type="button" role="radio" aria-checked="${g === goal}" data-goal="${g}"><b>${g}</b><span>${L.unit}</span></button>`).join('')}</div>
+          <p class="me-note">${L.goalSetNote}</p></section>
+        <section class="me-sec"><h2 id="lang-title">${T.language}</h2>
+          <div class="lang-pick" role="radiogroup" aria-labelledby="lang-title">${SHOWN.map(l => `<button type="button" role="radio" aria-checked="${l.id === lang}" data-lang="${l.id}" lang="${l.id}">${l.name}</button>`).join('')}</div></section>
+        ${install}
+        <section class="me-sec">
         <details class="backup" ${backupMessage || backupOpen ? 'open' : ''}>
           <summary>
             <span class="tile backup-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg></span>
@@ -1565,19 +1766,37 @@
               <label class="btn btn-ghost file-btn">${T.loadFile}<input type="file" accept=".json,application/json" data-act="load-file"></label>
             </div>
             <div class="backup-panel" data-panel="out" hidden>
-              <textarea id="backup-out" rows="3" readonly spellcheck="false" autocapitalize="off" autocorrect="off"></textarea>
+              <textarea id="backup-out" rows="3" readonly spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="${T.copy}"></textarea>
               ${navigator.share ? `<button type="button" class="btn" data-act="share">${T.share}</button>` : ''}
             </div>
             <div class="backup-panel" data-panel="in" hidden>
-              <textarea id="backup-code" rows="3" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="${T.paste}"></textarea>
+              <textarea id="backup-code" rows="3" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="${T.paste}" aria-label="${T.paste}"></textarea>
               <button type="button" class="btn" data-act="apply">${T.apply}</button>
             </div>
             <p class="backup-msg" role="status">${backupMessage}</p>
           </div>
-        </details>
-        </div>
-        <footer class="more">${T.more}<br><button type="button" class="intro-again" data-intro="again">${T.introTitle}</button>
-          <p class="legal" lang="en">© 2026 Toybox · All rights reserved · <a href="${root}privacy/">Privacy</a> · <a href="${root}credits/">Credits</a></p></footer>
+        </details></section>
+        ${introCard()}
+        <section class="me-sec"><h2>${L.aboutTitle}</h2>
+          <div class="me-links">
+            <button type="button" class="me-link" data-intro="again">${T.introTitle}${ICON_CHEVRON}</button>
+            <a class="me-link" href="${root}privacy/">${L.privacy}${ICON_CHEVRON}</a>
+            <a class="me-link" href="${root}credits/">${L.credits}${ICON_CHEVRON}</a>
+          </div>
+          <p class="me-note">${L.deviceNote}</p>
+          <p class="legal" lang="en">© 2026 Toybox · All rights reserved</p></section>
+      </main>`;
+  }
+  // Review: today's sets for every course shown (the card the home page had), then each course's boxes
+  function renderReviewHub() {
+    const T = TEXT[lang], L = A(), R = window.ToyboxReview;
+    document.title = `${L.reviewTitle} · Toybox`;
+    const withItems = R ? shownCourses().filter(c => R.distribution(inCourse(c.id)).some(Boolean)) : [];
+    return `
+      ${appTop(L.reviewTitle)}
+      <main class="review-hub">
+        ${!R ? '' : withItems.length ? homeReview() : `<section class="review-card"><div class="review-head"><span class="review-title">${T.reviewTitle}</span></div><p class="review-foot">${T.reviewIntro}</p><p class="review-state">${T.reviewIntroCheer}</p></section>`}
+        ${withItems.map(c => `<div class="hub-course" style="${colorVars(c)}"><h2 class="section-title">${pick(c.name)}</h2>${reviewDist(c)}</div>`).join('')}
       </main>`;
   }
 
@@ -1774,23 +1993,38 @@
       </main>`;
   }
 
+  // Which tab each page belongs to (course and level pages are part of Learn)
+  const TAB_OF = { home: 'today', learn: 'learn', course: 'learn', level: 'learn', review: 'review', me: 'me' };
   function render() {
     loadSkips();
     document.documentElement.lang = lang;
     loadHant();
     const app = document.getElementById('app');
-    app.innerHTML = page === 'level' ? renderLevel() : page === 'course' ? renderCourse() : renderHome();
-    app.querySelector('#lang').addEventListener('change', e => {
-      lang = e.target.value;
-      try {
-        localStorage.setItem(LANG_KEY, lang);
-      } catch (err) {}
+    const draw = { level: renderLevel, course: renderCourse, learn: renderLearn, me: renderMe, review: renderReviewHub }[page] || renderToday;
+    app.innerHTML = draw();
+    // The language is chosen under Me; the choice carries to every page and app
+    app.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
+      lang = b.dataset.lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
       render();
-    });
-    if (page === 'home') { bindBackup(app); bindIntro(app); bindChoose(app); }
+      const again = document.querySelector(`[data-lang="${lang}"]`); if (again) again.focus();
+    }));
+    // The daily goal: picked once on Today, changed under Me
+    app.querySelectorAll('[data-goal]').forEach(b => b.addEventListener('click', () => {
+      if (window.ToyboxApp) ToyboxApp.setGoal(Number(b.dataset.goal));
+      render();
+      const again = document.querySelector(`[data-goal="${b.dataset.goal}"]`) || document.querySelector('.goal-card');
+      if (again) { if (!again.hasAttribute('tabindex') && again.tagName !== 'BUTTON') again.setAttribute('tabindex', '-1'); again.focus({ preventScroll: true }); }
+    }));
+    if (page === 'me') { bindBackup(app); }
+    if (page === 'me' || page === 'home') bindIntro(app);
+    if (page === 'learn') bindChoose(app);
     if (page === 'level') bindJump(app);
-    const dist = app.querySelector('.review-dist');
-    if (dist) dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} });
+    app.querySelectorAll('.review-dist').forEach(dist => dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} }));
+    if (window.ToyboxApp && TAB_OF[page]) {
+      const ofPart = k => REVIEW_COURSE[k] || null;
+      ToyboxApp.mountTabs(TAB_OF[page], { lang, courseOf: ofPart, due: window.ToyboxReview ? dueTotal() : 0 });
+    }
   }
 
   // Edit mode: every course card turns into a switch; a hidden one fades, and the last one shown cannot be hidden
@@ -1887,23 +2121,27 @@
         let obj = null;
         try { obj = JSON.parse(text); } catch (err) {}
         if (!obj || obj.format !== 'toybox-backup' || obj.v !== 1 || !obj.data || typeof obj.data !== 'object') return say(T.fileBad, true);
-        const { found, arcade } = restoreData(obj.data);
-        if (!found.length && !arcade) return say(T.emptyCode, true);
-        backupMessage = restoredMessage(found, arcade);
+        const { found, arcade, daily } = restoreData(obj.data);
+        if (!found.length && !arcade && !daily) return say(T.emptyCode, true);
+        backupMessage = restoredMessage(found, arcade, daily);
         render();
       }, () => say(T.fileBad, true));
     });
 
     app.querySelector('[data-act="apply"]').addEventListener('click', () => {
-      const { found, arcade, error } = restoreCode(box.value);
+      const { found, arcade, daily, error } = restoreCode(box.value);
       if (error) return say(`${T.invalid} (${error})`, true);
-      if (!found.length && !arcade) return say(T.emptyCode, true);
-      backupMessage = restoredMessage(found, arcade);
+      if (!found.length && !arcade && !daily) return say(T.emptyCode, true);
+      backupMessage = restoredMessage(found, arcade, daily);
       render();
     });
   }
 
-  restoreFromLink();
+  // A backup link opened while Today is already open changes only the hash
+  if (page === 'home') window.addEventListener('hashchange', () => { if (location.hash.startsWith('#restore=')) location.replace(`${root}me/${location.hash}`); });
+  if (restoreFromLink()) return;
+  // The review overview (review/) has the review engine already: older mastered items join it before the first draw
+  if (window.ToyboxReview) seedReview();
   render();
   // The spaced review engine; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {

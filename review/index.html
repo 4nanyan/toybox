@@ -21,7 +21,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-11.4">
+  <!-- review/ without a course is the Review tab (a tab page: it slides in like the others); a session stays as it was -->
+  <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: '@view-transition { navigation: auto; }' }));</script>
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-13.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -263,6 +265,7 @@
   <main class="page" id="page"><p class="msg">…</p></main>
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/app.js?v=2026-11-13.1"></script>
   <script>
   (() => {
     'use strict';
@@ -278,6 +281,21 @@
       korean: { color: '#2f5bd3', rgb: '47, 91, 211', taught: 'ko', speech: 'ko-KR', home: '../korean/' }
     };
     const params = new URLSearchParams(location.search);
+    // review/ without a course is the Review tab: today's sets of every course and their boxes, drawn by
+    // shared/toybox.js with the tab bar (the same card the home page had). A session (?course=…) stays full screen
+    if (!params.get('course')) {
+      document.body.dataset.page = 'review';
+      document.body.dataset.root = '../';
+      const bar = document.querySelector('header.bar'); if (bar) bar.remove();
+      const pg = document.getElementById('page'); if (pg) pg.outerHTML = '<div id="app"></div>';
+      const css = document.createElement('link');
+      css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-13.1';
+      document.head.appendChild(css);
+      const tb = document.createElement('script');
+      tb.src = '../shared/toybox.js?v=2026-11-13.1';
+      document.body.appendChild(tb);
+      return;
+    }
     const courseId = COURSES[params.get('course')] ? params.get('course') : 'chinese';
     const C = COURSES[courseId];
     const more = params.get('more') === '1';
@@ -543,6 +561,8 @@
     function choose(i) {
       if (!cur || cur.answered || !cur.options[i]) return;
       cur.answered = true; cur.chosen = i; cur.ok = cur.options[i] === cur.answer;
+      // Every answered card counts toward the daily goal (shared/app.js)
+      if (window.ToyboxApp) ToyboxApp.count(1, { sound: prefs.sound });
       // Only the first answer of each item in a session moves its box; a miss comes back at the end
       if (!graded.has(cur.id)) { graded.add(cur.id); cur.move = R.grade(cur.id, cur.ok, courseId); if (cur.ok) firstRight++; }
       if (!cur.ok) { queue.push(cur.id); Sound.wrong(); }

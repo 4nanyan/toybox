@@ -11,6 +11,7 @@ window.ARCADE_I18N = {
   ],
   ui: {
     en: {
+      chKicker: 'TODAY\'S CHALLENGE', chCombo: n => `${n} combo in 60 seconds`, chRank: r => `Rank ${r} or better in 60 seconds`, chAcc: p => `${p}% accuracy in 60 seconds`, chReward: x => `Reward ★ +${x} XP`, chGo: 'START NOW', chDone: 'CLEARED', chNext: t => `Next challenge in ${t}`, chBest: s => `Your best: ${s}`, chMission: 'Today\'s challenge', statRank: 'Best rank', statDays: 'Days in a row', statDaysVal: n => `${n}`,
       stage: n => `Stage ${n}`, stages: n => `${n} stages`, chooseStage: 'CHOOSE A STAGE', nextStage: n => `NEXT · STAGE ${n}`, stagesOf: x => `${x} stages`, mix: 'whole pack, mixed', cyIdioms: 'Idioms (chengyu)', cyPhrases: 'Sayings and slang', zhTopics: { expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `about ${m} min`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `about ${h} h`)(h + 1) : m ? `about ${h} h ${m} min` : `about ${h} h`; },
       longRun: 'Long run: leaving the app pauses it, and ✕ shows how far you got.',
@@ -55,6 +56,7 @@ window.ARCADE_I18N = {
       mineNote: 'Les records comptent les parties de 60 secondes avec toutes les boîtes. Jouer ici ne change pas les boîtes de révision.', stopped: 'ARRÊTÉ', life: 'Vie', lifeZero: 'Quand la vie est vide', lifeGo: 'Continuer', lifeStop: 'Arrêter la partie', lifeGoHint: 'Même à zéro, vous jouez jusqu\'au bout. Seule une partie où la vie est tombée à zéro n\'est pas enregistrée.', lifeStopHint: 'La partie s\'arrête aussitôt, comme dans un jeu de rythme classique.', failed: 'ÉCHEC', failedNote: 'Plus de vie : cette partie n\'est pas enregistrée.', notRecorded: 'Non enregistré'
     },
     'zh-Hans': {
+      chKicker: '今日挑战', chCombo: n => `60 秒内打出 ${n} 连击`, chRank: r => `60 秒内拿到 ${r} 或更高评级`, chAcc: p => `60 秒内准确率达到 ${p}%`, chReward: x => `奖励 ★ +${x} XP`, chGo: '马上开始', chDone: '已完成', chNext: t => `下一个挑战还有 ${t}`, chBest: s => `你的最佳：${s}`, chMission: '今日挑战', statRank: '最佳评级', statDays: '连续游玩', statDaysVal: n => `${n} 天`,
       stage: n => `第 ${n} 关`, stages: n => `${n} 关`, chooseStage: '选择关卡', nextStage: n => `下一关 · 第 ${n} 关`, stagesOf: x => `${x}的关卡`, mix: '整包随机', cyIdioms: '成语', cyPhrases: '俗语和口语', zhTopics: { expressions: '口语表达', address: '称呼', screen: '影视剧词汇' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `约 ${m} 分钟`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `约 ${h} 小时`)(h + 1) : m ? `约 ${h} 小时 ${m} 分钟` : `约 ${h} 小时`; },
       longRun: '时间较长：离开应用会自动暂停，点 ✕ 可以看到进度。',
@@ -77,6 +79,7 @@ window.ARCADE_I18N = {
       mineNote: '只有选择全部盒子的 60 秒模式会记录成绩。在这里玩不会改变复习盒子。', stopped: '已中止', life: '生命', lifeZero: '生命耗尽时', lifeGo: '继续玩', lifeStop: '结束本局', lifeGoHint: '生命归零后也能玩到最后。只有生命归零过的那一局不计入记录。', lifeStopHint: '本局立即结束，和经典音游一样。', failed: '失败', failedNote: '生命耗尽，这一局不计入记录。', notRecorded: '不计入记录'
     },
     ja: {
+      chKicker: '今日のチャレンジ', chCombo: n => `60秒で${n}コンボ`, chRank: r => `60秒でランク${r}以上`, chAcc: p => `60秒で正確率${p}%以上`, chReward: x => `報酬 ★ +${x} XP`, chGo: '今すぐスタート', chDone: 'クリア', chNext: t => `次のチャレンジまで ${t}`, chBest: s => `自己ベスト：${s}`, chMission: '今日のチャレンジ', statRank: '最高ランク', statDays: '連続プレイ', statDaysVal: n => `${n}日`,
       stage: n => `ステージ ${n}`, stages: n => `${n}ステージ`, chooseStage: 'ステージを選ぶ', nextStage: n => `次へ · ステージ ${n}`, stagesOf: x => `${x}のステージ`, mix: 'パック全体から', cyIdioms: '成語', cyPhrases: 'ことわざと口語', zhTopics: { expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `約${m}分`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `約${h}時間`)(h + 1) : m ? `約${h}時間${m}分` : `約${h}時間`; },
       longRun: '長めです。アプリを離れると一時停止し、✕で途中結果を見られます。',
@@ -99,6 +102,7 @@ window.ARCADE_I18N = {
       mineNote: '記録は、すべての箱を選んだ60秒モードだけです。ここで遊んでも復習の箱は変わりません。', stopped: '中断', life: 'ライフ', lifeZero: 'ライフが尽きたら', lifeGo: 'そのまま続ける', lifeStop: 'その場で終了', lifeGoHint: 'ゼロになっても最後までプレイできます。記録されないのは、ライフがゼロになった回だけです。', lifeStopHint: '定番の音ゲーのように、その場でゲームオーバーです。', failed: 'FAILED', failedNote: 'ライフが尽きたので、この回は記録されません。', notRecorded: '記録されません'
     },
     ko: {
+      chKicker: '오늘의 도전', chCombo: n => `60초 안에 콤보 ${n}`, chRank: r => `60초 안에 ${r} 랭크 이상`, chAcc: p => `60초 안에 정확도 ${p}%`, chReward: x => `보상 ★ +${x} XP`, chGo: '바로 시작', chDone: '클리어', chNext: t => `다음 도전까지 ${t}`, chBest: s => `내 최고: ${s}`, chMission: '오늘의 도전', statRank: '최고 랭크', statDays: '연속 플레이', statDaysVal: n => `${n}일`,
       stage: n => `스테이지 ${n}`, stages: n => `스테이지 ${n}개`, chooseStage: '스테이지 고르기', nextStage: n => `다음 · 스테이지 ${n}`, stagesOf: x => `${x} 스테이지`, mix: '팩 전체 랜덤', cyIdioms: '성어', cyPhrases: '속담과 구어', zhTopics: { expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `약 ${m}분`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `약 ${h}시간`)(h + 1) : m ? `약 ${h}시간 ${m}분` : `약 ${h}시간`; },
       longRun: '오래 걸려요. 앱을 나가면 일시 정지되고, ✕를 누르면 거기까지의 결과를 볼 수 있어요.',
@@ -121,6 +125,7 @@ window.ARCADE_I18N = {
       mineNote: '기록은 상자 전체를 고른 60초 모드에서만 남아요. 여기서 플레이해도 복습 상자는 바뀌지 않아요.', stopped: '중단', life: '라이프', lifeZero: '라이프가 다 떨어지면', lifeGo: '계속하기', lifeStop: '바로 끝내기', lifeGoHint: '0이 돼도 끝까지 할 수 있어요. 라이프가 0이 된 판만 기록되지 않아요.', lifeStopHint: '보통 리듬게임처럼 그 자리에서 게임 오버예요.', failed: 'FAILED', failedNote: '라이프가 다 떨어져서 이 판은 기록되지 않았어요.', notRecorded: '기록 안 됨'
     },
     de: {
+      chKicker: 'HEUTIGE CHALLENGE', chCombo: n => `${n}er-Combo in 60 Sekunden`, chRank: r => `Rang ${r} oder besser in 60 Sekunden`, chAcc: p => `${p} % Genauigkeit in 60 Sekunden`, chReward: x => `Belohnung ★ +${x} XP`, chGo: 'JETZT STARTEN', chDone: 'GESCHAFFT', chNext: t => `Nächste Challenge in ${t}`, chBest: s => `Dein Bestwert: ${s}`, chMission: 'Heutige Challenge', statRank: 'Bester Rang', statDays: 'Tage in Folge', statDaysVal: n => `${n}`,
       stage: n => `Stage ${n}`, stages: n => `${n} Stages`, chooseStage: 'STAGE WÄHLEN', nextStage: n => `WEITER · STAGE ${n}`, stagesOf: x => `Stages: ${x}`, mix: 'ganzes Pack, gemischt', cyIdioms: 'Redewendungen (Chengyu)', cyPhrases: 'Sprüche und Slang', zhTopics: { expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen' },
       about: x => { if (x < 59.5) { const m = Math.max(1, Math.round(x)); return `etwa ${m} Min.`; } const h = Math.floor(x / 60), m = Math.round((x % 60) / 5) * 5; return m === 60 ? (h => `etwa ${h} Std.`)(h + 1) : m ? `etwa ${h} Std. ${m} Min.` : `etwa ${h} Std.`; },
       longRun: 'Langer Lauf: Wenn du die App verlässt, pausiert er, und ✕ zeigt, wie weit du gekommen bist.',

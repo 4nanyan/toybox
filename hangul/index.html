@@ -1294,6 +1294,7 @@
 
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/app.js?v=2026-11-13.1"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
     // plus starter syllables (consonant + ㅏ).
@@ -1528,6 +1529,8 @@
         localStorage.setItem('toybox-recent', STORAGE_KEY);
       } catch (e) {}
     }
+    // The part opened last: Today's Continue card opens it again (shared/app.js)
+    if (window.ToyboxApp) ToyboxApp.opened(STORAGE_KEY);
 
     function persist() {
       try {
@@ -2107,6 +2110,8 @@
       qz.isAnswered = true;
       qz.answers += 1;
       markRecent();
+      // Every answered card counts toward the daily goal (shared/app.js)
+      if (window.ToyboxApp) ToyboxApp.answered(STORAGE_KEY, { sound: Sound.on });
 
       if (ok) {
         qz.correct += 1;
