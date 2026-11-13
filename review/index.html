@@ -19,9 +19,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-13.1">
-  <!-- review/ without a course is the Review tab (a tab page: it slides in like the others); a session stays as it was.
-       The tab hides the session's top bar and page from the start, so they never show before shared/toybox.js draws it -->
-  <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: '@view-transition { navigation: auto; } body > header.bar, body > #page { display: none; }' }));</script>
+  <!-- review/ without a course is the Review tab; a session stays as it was. The tab hides the session's top bar and
+       page from the start, so they never show before shared/toybox.js draws it -->
+  <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: 'body > header.bar, body > #page { display: none; }' }));</script>
   <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-13.1">
   <style>
     :root {
@@ -264,7 +264,7 @@
   <main class="page" id="page"><p class="msg">…</p></main>
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-13.4"></script>
+  <script src="../shared/app.js?v=2026-11-13.6"></script>
   <script>
   (() => {
     'use strict';
@@ -285,13 +285,16 @@
     if (!params.get('course')) {
       document.body.dataset.page = 'review';
       document.body.dataset.root = '../';
+      // The overview is a tab page like Today, Learn and Me, and they are drawn in place from here (shared/toybox.js,
+      // Tabs in place), so the session's own styles are switched off: only what every tab page loads applies
+      document.querySelectorAll('head > style, head > link[rel="stylesheet"][href*="study.css"]').forEach(x => { if (x.sheet) x.sheet.disabled = true; x.disabled = true; x.media = 'not all'; });
       const bar = document.querySelector('header.bar'); if (bar) bar.remove();
       const pg = document.getElementById('page'); if (pg) pg.outerHTML = '<div id="app"></div>';
       const css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-13.4';
+      css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-13.6';
       document.head.appendChild(css);
       const tb = document.createElement('script');
-      tb.src = '../shared/toybox.js?v=2026-11-13.4';
+      tb.src = '../shared/toybox.js?v=2026-11-13.6';
       document.body.appendChild(tb);
       return;
     }
