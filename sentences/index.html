@@ -270,7 +270,7 @@
 
   <script src="i18n.js?v=2026-11-12.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-13.2"></script>
+  <script src="../shared/app.js?v=2026-11-13.3"></script>
   <script>
   (() => {
     'use strict';
@@ -965,10 +965,13 @@
       const focus = $('next') || (state.mode === 'practice' && isTyping() && !qz.answered && $('typed'));
       if (focus) focus.focus({ preventScroll: true });
     }
+    // Today's Continue card shows the part's name saved with the part opened last (shared/app.js)
+    let nameSaved = false;
     function syncChrome() {
       document.documentElement.lang = pageLang;
       loadHant();
       const pt = D && D.titles && D.titles[kind] && D.titles[kind][partNo - 1];
+      if (D && !nameSaved && window.ToyboxApp && ToyboxApp.named) { nameSaved = true; ToyboxApp.named(storageKey, pt || {}); }
       // English and French name their old sentence levels; other courses use CEFR or TOPIK, or the step's name
       const lvName = /^[abc][12]$/.test(LV) ? LV.toUpperCase() : /^topik/.test(LV) ? LV.replace('topik', 'TOPIK ')
         : /^n[1-5]$/.test(LV) ? 'JLPT ' + LV.toUpperCase() : T.levels[LV] || LV;
