@@ -1213,6 +1213,12 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), faster tab switches: sw.js serves pages from the device and refreshes them in the background
+  (was network first; a new version now shows from the next visit), the tab bar lights the tapped tab on pointerdown
+  and keeps the other tab pages cached once the service worker controls the page, and the tab transition is shorter
+  (90 ms out, 180 ms in). Measured in Chromium (iPhone 13 profile): a cached tab page answers in about 5 ms and paints
+  in 80-130 ms, also with 600 ms network latency. Not tried on a real iPhone. Next if still slow: split the 1.3 MB
+  shared/toybox.js so tab pages do not load every course's part titles and goals.
 
 - 2026-11-13 (UTC), app feel: bottom tab bar (Today, Learn, Review with a badge, Arcade, Me), Today as the home page,
   learn/ and me/, the Review tab at review/, a daily goal with a calm goal moment, a streak with automatic freezes,

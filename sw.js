@@ -1,6 +1,6 @@
 // Toybox service worker: keeps the pages and files already visited on the device, so they open offline.
-// Pages (HTML) come from the network first, so a new version shows as soon as there is a connection; other
-// same-site files are versioned (?v=…), so the cached copy is served and refreshed in the background.
+// Pages (HTML) and other same-site files are served from the cache and refreshed in the background (files are
+// versioned with ?v=…, so a page and its files always match).
 // Nothing leaves the device: the cache holds only the site's own files. Other sites (fonts) are not cached here.
 const CACHE = 'toybox-v1';
 self.addEventListener('install', () => self.skipWaiting());
@@ -13,11 +13,14 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith('/toybox/')) return;
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(res => {
-      const copy = res.clone();
-      if (res.ok) caches.open(CACHE).then(c => c.put(req, copy));
-      return res;
-    }).catch(() => caches.match(req).then(hit => hit || caches.match('/toybox/'))));
+    // Pages open from the device at once and are refreshed in the background, so a tap shows the page without waiting
+    // for the network; a new version shows from the next visit (its ?v= files come with it). First visits and pages
+    // not yet kept still come from the network.
+    e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => {
+      const fresh = fetch(req).then(res => { if (res.ok) c.put(req, res.clone()); return res; });
+      if (hit) { e.waitUntil(fresh.catch(() => {})); return hit; }
+      return fresh.catch(() => c.match('/toybox/'));
+    })));
     return;
   }
   e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => {
