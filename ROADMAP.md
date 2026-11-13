@@ -65,12 +65,39 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
   (`ToyboxApp.dueToday`, the same count as the Today tile). `ToyboxApp.mountTabs(tab, { dark, lang })` puts it
   at the end of <body>; pages load `shared/app.css`, `shared/review.js` and `shared/app.js` before `shared/toybox.js`
   (level pages also `shared/part-names.js` and `shared/part-goals.js`).
-- **Page transitions**: tab pages opt in to cross-document view transitions with an inline
-  `<style>@view-transition { navigation: auto; }</style>` in their <head> (from a stylesheet file Chromium read it
-  too late on these pages and dropped the transition with an error); the review page adds it from a head script
-  only without `?course=`. Leaving for any other page skips the transition (`pageswap` in app.js), so practice,
-  lessons and plain pages open as before. A 120 ms crossfade: the new page fades in over the old one, which stays
-  as it is (both with normal blending), and the tab bar is swapped at once; none with reduced motion.
+- **Tabs in place** (2026-11-13): Today, Learn, Me and the Review overview are all drawn by shared/toybox.js, so a
+  tap on one of their tabs (or any link to them, e.g. the streak chip or the Start card) draws the page in the open
+  document instead of loading it: content, tab highlight, title and address (`history.pushState` to the real URL)
+  change in the same frame, with no transition. It works from every document toybox.js draws (the four tab pages,
+  course and level pages; review/ without `?course=` switches its session styles off to be one of them). Back and
+  forward draw the right page (`popstate`), reload and direct loads work as before, each page keeps its scroll
+  position while the document lives (top on first show; the open tab tapped again goes to the top), focus moves
+  to the new page's heading, and what a fresh load would reset is reset (edit mode in Learn, the open backup). The
+  switch happens on the click (finger up), not on pointerdown: a touch starting on the bar can still become a
+  swipe (the iPhone Home gesture) or a long press; pointerdown only presses the icon in. Everything else (the
+  arcade, a course, a part, a review session) is a page load. A document can opt out with
+  `<body data-inplace="off">`.
+- **Swiping between tabs** (2026-11-13, `swipeTabs` in shared/app.js): a horizontal drag on Today, Learn, Review,
+  Me or the arcade lobby moves to the tab beside it in the order of the bar. The page follows the finger (only
+  `transform`, one write per frame), the neighbour slides in beside it, and on release it settles in 240 ms on
+  the neighbour when the drag passed 33 % of the width or was a flick (over 0.4 px/ms), else back; the first and
+  last tab give 28 % of the finger and spring back; the highlight shows the tab that fills most of the screen.
+  For Today, Learn, Review and Me the neighbour is its real page (`.tb-peek`: the page's markup without ids, inert,
+  at the scroll position it was left at, drawn when idle after every drawing and at the latest when a drag
+  starts) and the switch is the same as a tap (pushState, scroll, focus). The arcade and the tabs beside it load
+  a page: a stand-in (background, the tab's name, quiet blocks) slides in and the page loads on release. Only a
+  horizontal start counts (after 10 px, |dx| > 1.2 |dy|); `touch-action: pan-y pinch-zoom` on the page keeps up
+  and down the browser's own scrolling and every listener passive. No swipe from the 20 px at either screen edge
+  (the browser's back and forward swipes), the tab bar, a row that scrolls sideways (My courses, the arcade's
+  course tabs), an element with `touch-action: none` (the arcade's wheel), a text field, `[data-noswipe]`, Learn
+  while courses are edited, course and level pages, or anywhere without the tab bar. Reduced motion: nothing
+  follows the finger and a swipe past the threshold switches at once.
+- **Page loads between tab pages** (the arcade, and to tabs from it): no transition. The pages' <head> still has
+  the inline `<style>@view-transition { navigation: auto; }</style>` from the earlier crossfade; shared/app.js skips
+  every transition (`pageswap` and `pagereveal`) and shared/app.css gives it no animation, so the line is inert and
+  can be removed from the pages. The tab bar keeps every tab page, and the files a first visit loaded before the
+  service worker took over, in the cache, so every tab address opens offline after a reload. Speculation Rules
+  (prerender on pointerdown) were tried for these loads and left out: see the progress log.
 - **Speed** (2026-11-13): a tab page runs about 0.25 MB of script instead of 1.3 MB. shared/toybox.js keeps the
   courses, steps, names and part sizes (`SENT_SIZES` for the sentence levels); the part names (`PART_TITLES`,
   `READING_TITLES`, `SENT_TITLES`) are in shared/part-names.js and the goals (`PART_GOALS`, `SENT_GOALS`) in
@@ -1272,6 +1299,46 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), instant tabs and swiping: (1) Today, Learn, Review and Me switch in place (see Tabs in
+  place): a tab tap, or any link to one of them, draws the page in the open document with `history.pushState`
+  to its real address, no transition, the highlight in the same frame (its 0.2 s background fade is gone); from
+  every page shared/toybox.js draws, review/ without `?course=` included (it switches its session styles off).
+  (2) Page loads between tab pages (the arcade) have no crossfade any more: app.js skips the view transition
+  (the opt-in line in the pages' <head> is left in place, inert). (3) Swiping between tabs (see Swiping between
+  tabs). (4) The tab bar keeps every tab page and a first visit's own files in the cache (a reload on an address
+  reached in place opens offline, also right after the first visit); it is updated in place (compared with what
+  was written last, so a label converted for zh-Hant is not rewritten under the finger, which left the tab looking
+  pressed). `?v=2026-11-13.6` for shared/app.js, shared/app.css and shared/toybox.js in every page that loads them.
+  Measured in Chromium (Playwright, iPhone 13 profile, service worker on, everything cached, CPU slowed 4x through
+  CDP), median of 7, from pointerup to the first frame with the tab's content, before -> after (in brackets: until
+  the page is whole, i.e. the end of the crossfade before, the end of that frame's painting after):
+  Today -> Learn 164 -> 40 ms (311 -> 50), Today -> Review 183 -> 39 (283 -> 47), Today -> Me 160 -> 42 (309 -> 50),
+  Learn -> Today 154 -> 53 (300 -> 62), Learn -> Review 169 -> 37 (261 -> 44), Learn -> Me 163 -> 56 (310 -> 62),
+  Review -> Today 212 -> 85 (341 -> 116), Review -> Learn 180 -> 58 (314 -> 69), Review -> Me 184 -> 54 (328 -> 66),
+  Me -> Today 157 -> 54 (316 -> 71), Me -> Learn 168 -> 43 (326 -> 51), Me -> Review 172 -> 31 (315 -> 39), all in
+  place (the Review rows start from review/ loaded directly, the heaviest document); page loads:
+  Today -> Arcade 154 -> 136 (297 -> 202), Learn -> Arcade 178 -> 157 (297 -> 239), Review -> Arcade 182 -> 178
+  (330 -> 240), Me -> Arcade 189 -> 160 (356 -> 255), Arcade -> Today 194 -> 147 (344 -> 184), Arcade -> Learn
+  178 -> 134 (330 -> 171), Arcade -> Review 312 -> 150 (347 -> 220), Arcade -> Me 179 -> 128 (328 -> 170).
+  Swipe, same profile and slowdown, touches through CDP: every frame of the steady drag 16.7 ms (max 16.8, about 90
+  frames each for Today -> Learn, Learn -> Review, Review -> Learn and Me -> Arcade), no long task; one frame of
+  33-67 ms right after the settle animation, when the page is drawn under the identical picture (not visible).
+  Tested: each of the four pages reached in place from Today, Learn, Me, review/, a course page and a level page
+  has the same markup, text, tab bar, title and settings as a direct load in de, en, zh-Hans, zh-Hant, ja and ko
+  (600 comparisons, seeded and first visit) and the same pixels (en and zh-Hant); back and forward, reload on
+  every address, `learn/#level-test`, language, goal and course changes carried to the other tabs, Continue and
+  back, the review badge, a session from the overview and back, backup link and code, the install hint and visit
+  count, offline (also after one visit), pressed state, focus on the heading (ring only after a key), reduced
+  motion; swipe thresholds (36 % commits, 30 % springs back, a 70 px flick commits), edges, vertical and slanted
+  drags scroll, the My courses row, the arcade's wheel and course tabs, text fields, edit mode, course pages,
+  practice and an arcade round do not swipe; practice, a review session, the level test and an arcade round
+  work as before; no console errors. Left out: Speculation Rules prerender for the arcade (prerendering is
+  switched off under the test browser's debugging connection; with a raw connection a prerender started on
+  pointerdown was not ready after an 80 ms press at 4x slowdown and some activations took seconds in the harness,
+  so nothing could be shown to be gained; Safari has no support). Not tried on a real iPhone: check there the
+  swipe against Safari's own edge swipes and rubber band, scroll against swipe on slanted drags, the heading
+  focus with VoiceOver, sticky headers during a drag, and the Home Screen app.
+
 - 2026-11-13 (UTC), lighter loading: (1) fonts served by the site, cut to what the pages show (see Fonts): no
   request to Google Fonts or any other host from any page; privacy (all languages, dated 2026-11-13), credits,
   LICENSE and the sw.js comment say so. (2) The arcade lobby no longer fetches a pack's data on opening (see
