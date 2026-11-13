@@ -1,6 +1,7 @@
 // Toybox service worker: keeps the pages and files already visited on the device, so they open offline.
-// Pages (HTML) and other same-site files are served from the cache and refreshed in the background (files are
-// versioned with ?v=…, so a page and its files always match).
+// Pages (HTML) and other same-site files are served from the cache and refreshed in the background. A file with a
+// version (?v=…) never changes under the same address, so once kept it is not fetched again (a page and its files
+// always match: a new version is a new address).
 // Nothing leaves the device: the cache holds only the site's own files. Other sites (fonts) are not cached here.
 const CACHE = 'toybox-v1';
 self.addEventListener('install', () => self.skipWaiting());
@@ -23,7 +24,9 @@ self.addEventListener('fetch', e => {
     })));
     return;
   }
+  const versioned = /[?&]v=/.test(url.search);
   e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => {
+    if (hit && versioned) return hit;
     const fresh = fetch(req).then(res => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit);
     return hit || fresh;
   })));

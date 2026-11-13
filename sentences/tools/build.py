@@ -28,7 +28,8 @@ LONG = 12  # keep in sync with LONG_WORDS in sentences/index.html
 def words(s):
     return [w for w in re.sub(r'\s+([?!:;])', r'\1', s.replace('[', '').replace(']', '')).split() if w.strip('.,!?;:…')]
 
-# --no-catalog: check and build the data only, without writing shared/toybox.js (for drafts made in parallel)
+# --no-catalog: check and build the data only, without writing the catalog (shared/toybox.js, part-names.js and
+# part-goals.js; for drafts made in parallel)
 CATALOG = '--no-catalog' not in sys.argv
 for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     lines = [l.rstrip('\n') for l in open(f'sentences/src/{level}.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
@@ -193,19 +194,22 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         assert all(g) or not any(g), ('give every part of a kind a goal, or none', k)
         if all(g): goals[k] = g
     if goals: data['goals'] = goals
-    # The course pages show the same names and goals: SENT_PARTS in shared/toybox.js (a generated block)
+    # The catalog shows the same parts, names and goals: the sizes in shared/toybox.js (SENT_SIZES), the names in
+    # shared/part-names.js (SENT_TITLES) and the goals in shared/part-goals.js (SENT_GOALS), generated blocks
     if CATALOG and (titles or goals):
-        tb = open('shared/toybox.js', encoding='utf-8').read()
-        a, b = tb.index('  // BEGIN SENT_PARTS'), tb.index('  // END SENT_PARTS')
-        block = tb[a:b].split('\n')
-        entries = {}
-        for line in block:
-            m = re.match(r"    '([a-z0-9-]+)': (\{.*\}),$", line)
-            if m: entries[m.group(1)] = m.group(2)
-        entries[level] = json.dumps({'sizes': sizes, 'titles': titles, 'goals': goals}, ensure_ascii=False, separators=(',', ':'))
-        out = ['  // BEGIN SENT_PARTS (written by sentences/tools/build.py from the @title and @goal lines; do not edit by hand)',
-               '  const SENT_PARTS = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
-        open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
+        for path, name, note, value in (('shared/toybox.js', 'SENT_SIZES', '', sizes),
+                                        ('shared/part-names.js', 'SENT_TITLES', ' from the @title lines', titles),
+                                        ('shared/part-goals.js', 'SENT_GOALS', ' from the @goal lines', goals)):
+            tb = open(path, encoding='utf-8').read()
+            a, b = tb.index(f'  // BEGIN {name}'), tb.index(f'  // END {name}')
+            entries = {}
+            for line in tb[a:b].split('\n'):
+                m = re.match(r"    '([a-z0-9-]+)': (\{.*\}),$", line)
+                if m: entries[m.group(1)] = m.group(2)
+            entries[level] = json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+            out = [f'  // BEGIN {name} (written by sentences/tools/build.py{note}; do not edit by hand)',
+                   f'  const {name} = {{'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
+            open(path, 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
         NAMES = {'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese'}
         ln = [NAMES[c] for c in COLS]

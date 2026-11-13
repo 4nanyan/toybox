@@ -24,7 +24,7 @@ s = open(p, encoding='utf-8').read()
 # Any "coming soon" list (Japanese steps also list 'kanji', which the sentence levels practise inside the words)
 old = re.compile(r"(?m)^          id: '" + re.escape(step) + r"',\n          soon: \[[^\]\n]*\],\n")
 new = f"""          id: '{step}', href: '{folder}/',
-          parts: makeParts('sentences/', '{level}', SENT_PARTS['{level}'].sizes, SENT_PARTS['{level}'].titles, SENT_PARTS['{level}'].goals),
+          parts: makeParts('sentences/', '{level}', SENT_SIZES['{level}']),
 """
 assert len(old.findall(s)) == 1, ('step entry not found', step)
 open(p, 'w', encoding='utf-8').write(old.sub(lambda m: new, s))
