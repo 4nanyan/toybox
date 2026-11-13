@@ -2,7 +2,7 @@
 // Pages (HTML) and other same-site files are served from the cache and refreshed in the background. A file with a
 // version (?v=…) never changes under the same address, so once kept it is not fetched again (a page and its files
 // always match: a new version is a new address).
-// Nothing leaves the device: the cache holds only the site's own files. Other sites (fonts) are not cached here.
+// Nothing leaves the device: the cache holds only the site's own files (the fonts are among them: shared/fonts/).
 const CACHE = 'toybox-v1';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => {
