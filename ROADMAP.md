@@ -1299,6 +1299,12 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), finger swipe between tabs removed (owner: it fought scrolling on a real iPhone even after two
+  rounds of tuning; on the web the gesture competes with the browser's own scroll and back swipe). Instead a tap on a
+  tab slides the page out and the tapped tab's page in from its side (220 ms, shared/app.js `slide`; the picture
+  layers `.tb-peek` and the arcade stand-in are reused); the highlight changes as the slide starts; reduced motion
+  and keyboard: no slide. Entries below that describe the swipe are history. Chromium tests: slides between all five
+  tabs end clean, a sideways drag does nothing, vertical scroll works; not tried on a real iPhone.
 - 2026-11-13 (UTC), easier tab swipes (owner: swipes sprang back too often): a swipe now switches past a fifth of the
   width (was a third), on a flick of 0.2 px/ms over at least 16 px, or when its speed would carry the page past 45 %
   within 200 ms; the distance counts from where the finger came down (none lost to the first 8 px); a touch the
