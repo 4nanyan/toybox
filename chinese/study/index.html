@@ -319,7 +319,7 @@
   <script src="../data/goals.js?v=2026-11-12.58"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/app.js?v=2026-11-13.2"></script>
+  <script src="../../shared/app.js?v=2026-11-13.3"></script>
   <script>
   (() => {
     'use strict';
@@ -1251,12 +1251,15 @@
       if (ti && !qz.answered) ti.focus({ preventScroll: true });
     }
 
+    // Today's Continue card shows the part's name saved with the part opened last (shared/app.js)
+    let nameSaved = false;
     function syncChrome() {
       document.documentElement.lang = lang;
       const name = D && (typeof D.name === 'object' ? D.name[lang] || D.name.en : D.name);
       // The part's own name (D.titles, from the build) where it has one, else its number
       const pt = kind === 'reading' ? window.ZH_READING && ZH_READING.titles && ZH_READING.titles[partNo - 1]
         : D && D.titles && D.titles[srcKind()] && D.titles[srcKind()][partNo - 1];
+      if (D && (kind !== 'reading' || window.ZH_READING) && !nameSaved && window.ToyboxApp && ToyboxApp.named) { nameSaved = true; ToyboxApp.named(storageKey, pt || {}); }
       // A kind with a single part needs no part number ("Everyday and screen · Spoken expressions")
       const onlyPart = kind === 'reading' ? false : D && D.parts && D.parts[srcKind()] && D.parts[srcKind()].length === 1;
       const title = D ? (isPinyin() || (onlyPart && !pt) ? `${name} · ${T.kinds[kind]}` : `${name} · ${T.kinds[kind]} · ${pt ? (pt[lang] || pt.en) : T.part(partNo)}`) : 'Chinese';

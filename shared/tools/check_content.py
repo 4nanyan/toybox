@@ -582,9 +582,9 @@ def live_levels():
     """[(level id, app, {kind: sizes} or None)] from the makeParts calls in shared/toybox.js."""
     src = open(os.path.join(ROOT, 'shared', 'toybox.js'), encoding='utf-8').read()
     out = []
-    for m in re.finditer(r"makeParts\('(sentences/|chinese/study/)', '([^']+)', (\{[^}]*\}|SENT_PARTS)", src):
+    for m in re.finditer(r"makeParts\('(sentences/|chinese/study/)', '([^']+)', (\{[^}]*\}|SENT_SIZES)", src):
         app, level, counts = m.group(1), m.group(2), m.group(3)
-        kinds = None if counts == 'SENT_PARTS' else re.findall(r'(\w+):\s*\[', counts)
+        kinds = None if counts == 'SENT_SIZES' else re.findall(r'(\w+):\s*\[', counts)
         done = [i for i, (l, a, _) in enumerate(out) if (l, a) == (level, app)]
         if not done:
             out.append((level, app, kinds))

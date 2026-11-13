@@ -29,7 +29,7 @@ This repository is public. Never put personal or sensitive information in it:
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
-  `PART_TITLES` in shared/toybox.js, written by the build scripts. Group similar items into a part (Chinese words:
+  `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
 - One shared platform for every language: a study app is built from the shared parts so any course (and any
   future language) works and looks the same. Practice uses shared/study.css and shared/study.js (body.fit, .page > .quiz > .q-card,
@@ -41,7 +41,8 @@ This repository is public. Never put personal or sensitive information in it:
   the arcade is dopamine and addictive. Keep the two moods apart.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
-  the version in every page that loads it.
+  the version in every page that loads it: the service worker (sw.js) never fetches a versioned file again once it is
+  kept, so a change without a bump never reaches returning visitors.
 - Every learning app takes part in the spaced review (shared/review.js, review/): it saves
   `{ mastered: [...] }` under the storageKey listed in shared/toybox.js (the home and course pages then
   add and remove its items by themselves), calls `ToyboxReview.enroll` on mastery, and review/index.html
