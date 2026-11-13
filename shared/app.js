@@ -406,7 +406,7 @@
   const ORDER = Object.keys(HREF);
   function swipeTabs(nav, o) {
     if (!o) return;
-    const EDGE = 20, SLOP = 8, PASS = 0.33, FLICK = 0.3, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
+    const EDGE = 20, SLOP = 8, PASS = 0.2, FLICK = 0.2, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
     const activeNow = () => {
       if (o.active) return o.active();
       const cur = nav.querySelector('a.tab[aria-current]');
@@ -512,7 +512,7 @@
         });
       }
       if (ev && ev.cancelable) ev.preventDefault();
-      g.dx = dx - g.start;
+      g.dx = dx; // the whole way from where the finger came down, so no distance is lost to the start
       g.track.push([t, x]);
       if (g.track.length > 6) g.track.shift();
       if (!frame) frame = requestAnimationFrame(draw);
@@ -527,7 +527,11 @@
       let tr = g.track.filter(p => t - p[0] <= 100);
       if (tr.length < 2) tr = g.track.slice(-2);
       const v = tr.length > 1 && tr[tr.length - 1][0] > tr[0][0] ? (tr[tr.length - 1][1] - tr[0][1]) / (tr[tr.length - 1][0] - tr[0][0]) : 0;
-      const commit = !cancelled && !!to && (Math.abs(g.dx) > g.w * PASS || (Math.abs(v) > FLICK && v * g.dx > 0 && Math.abs(g.dx) > SLOP));
+      // Like a native pager: past a fifth of the width, or a flick, or where the finger's speed would carry the page
+      // (its position 200 ms on) past almost half. A touch the browser cancels counts by the same rules (iOS cancels a
+      // touch for its own reasons mid-swipe), so a clear swipe is never thrown back
+      const ahead = g.dx + v * 200, same = v * g.dx >= 0;
+      const commit = !!to && (Math.abs(g.dx) > g.w * PASS || (same && Math.abs(ahead) > g.w * 0.45) || (same && Math.abs(v) > FLICK && Math.abs(g.dx) > 16));
       settle(commit);
     };
     let touchId = null;
