@@ -1,12 +1,16 @@
 """Build the Chinese part goals from chinese/data/src/part-goals.txt.
 
-Writes chinese/data/goals.js (read by the study app) and the PART_GOALS block in shared/part-goals.js
-(read by the level pages). Run from the repository root: python3 chinese/tools/build_goals.py
+Writes chinese/<level>/goals.js, one small file per level next to its data (read by the study app, which loads
+only the level of the part it shows), and the PART_GOALS block in shared/part-goals.js (read by the level pages:
+only the "can" line of each part, which is all they show).
+Run from the repository root: python3 chinese/tools/build_goals.py
+When a level's goals.js changes, bump its ?v= in chinese/study/index.html (one version for every level).
 German (de) is optional: two more texts at the end of a line, "why" and then "can".
 """
-import json, re
+import json, os, re
 
-SRC, OUT, TB = 'chinese/data/src/part-goals.txt', 'chinese/data/goals.js', 'shared/part-goals.js'
+SRC, TB = 'chinese/data/src/part-goals.txt', 'shared/part-goals.js'
+OUT = 'chinese/{level}/goals.js'  # the set zh-hsk1 lives in chinese/hsk1/
 LANGS = ['en', 'fr', 'ja', 'ko']
 
 tb = open(TB, encoding='utf-8').read()
@@ -35,13 +39,24 @@ for set_id, kinds in goals.items():
     for kind, parts in kinds.items():
         assert all(parts), ('give every part of a kind a goal, or none', set_id, kind)
 
-with open(OUT, 'w', encoding='utf-8') as o:
-    o.write('// Why each Chinese part is worth learning and what you can do after it. Written for this repo.\n'
-            '// Built by chinese/tools/build_goals.py from chinese/data/src/part-goals.txt; do not edit by hand.\n')
-    o.write('window.ZH_GOALS = ' + json.dumps(goals, ensure_ascii=False, separators=(',', ':')) + ';\n')
+# One file per level of the study app (also for a level without goals yet, so the page never asks for a missing file)
+changed = []
+for set_id in sizes:
+    path = OUT.format(level=set_id[len('zh-'):])
+    text = ('// Why each part of this level is worth learning and what you can do after it. Written for this repo.\n'
+            '// Built by chinese/tools/build_goals.py from chinese/data/src/part-goals.txt; do not edit by hand.\n'
+            'window.ZH_GOALS = ' + json.dumps({set_id: goals.get(set_id, {})}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    if not os.path.exists(path) or open(path, encoding='utf-8').read() != text:
+        changed.append(path)
+        with open(path, 'w', encoding='utf-8') as o:
+            o.write(text)
 
+# The level pages show only the "can" line of a goal, so only that goes to shared/part-goals.js
+can = lambda kinds: {k: [{'can': g['can']} for g in gs] for k, gs in kinds.items()}
 a, b = tb.index('  // BEGIN PART_GOALS'), tb.index('  // END PART_GOALS')
 block = ['  // BEGIN PART_GOALS (written by chinese/tools/build_goals.py from chinese/data/src/part-goals.txt; do not edit by hand)',
-         '  const PART_GOALS = {'] + [f"    '{k}': {json.dumps(v, ensure_ascii=False, separators=(',', ':'))}," for k, v in goals.items()] + ['  };', '']
+         '  const PART_GOALS = {'] + [f"    '{k}': {json.dumps(can(v), ensure_ascii=False, separators=(',', ':'))}," for k, v in goals.items()] + ['  };', '']
 open(TB, 'w', encoding='utf-8').write(tb[:a] + '\n'.join(block) + tb[b:])
 print(len(goals), 'sets,', sum(len(p) for k in goals.values() for p in k.values()), 'parts')
+if changed:
+    print('changed (bump goals.js?v= in chinese/study/index.html):', ', '.join(changed))
