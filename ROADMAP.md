@@ -49,7 +49,7 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in French only: C2 words (6 parts of 50, `sentences/src/fr-c2*.txt`, 2026-11-12) and the French lessons and notes of the shared C2 grammar and conversation parts. Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
-| `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and goals in `shared/part-goals.js` (generated; only the level pages load them) |
+| `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and the goals' can lines in `shared/part-goals.js` (generated; only the level pages load them); the web fonts in `shared/fonts/` with `shared/fonts.css` (see Fonts) |
 | `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
 
 ## App shell (2026-11-13): tab bar, Today, Learn, Me
@@ -126,6 +126,40 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
   B, 75%). Worked out once a day and kept (`arcade-challenge-v1`). One-tap start; a finished 60-second run on that
   pack and difficulty that reaches it clears it once: +600 XP toward the arcade level, a banner, fanfare and
   confetti; the card then says CLEARED with a countdown (hh:mm:ss) to the next one at local midnight.
+
+## Fonts (2026-11-13): served by the site
+
+No page asks another site for a font (before, every page fetched a 12-240 kB stylesheet and font files from Google
+Fonts: a third-party request with the visitor's IP on every page, blocked in mainland China). The three families
+are cut down to what the pages show and live in `shared/fonts/` (93 kB in 8 woff2 files), declared in
+`shared/fonts.css`; every page that uses them has two lines in its <head>:
+`<link rel="preload" href="…/shared/fonts/inter-latin.woff2?v=<hash>" as="font" type="font/woff2" crossorigin>` and
+`<link rel="stylesheet" href="…/shared/fonts.css?v=YYYY-MM-DD.N">` (the arcade, privacy and credits pages use device
+fonts, as before). `font-display: swap`, the same system fallbacks as before; the service worker keeps the files like
+any other, so they also show offline.
+
+- **Inter** (interface): one variable file per Google Fonts subset the texts need, with that subset's
+  unicode-range and order: latin whole (38 kB, the one file preloaded; German, French and Spanish need nothing
+  else), latin-ext (18 kB: pinyin, Hepburn and IPA letters, fetched only where one shows), greek and vietnamese
+  (2 kB each: θ, π and two combining marks). The light half of the weight axis is dropped; weights 400-800 as before.
+  `'Inter Studio'` is the same files with weights 400-700 for the Hiragana and Hangul Studio, which had always
+  loaded four weights (their 800 text shows as 700; to give them 800 like every other page, name `'Inter'` in their
+  `--ff-ui` and drop `STUDIO_FAMILY` in the build script).
+- **Klee One** SemiBold and **Gowun Dodum** Regular: a 1 kB file with the course glyph (あ, 한: Today's Continue
+  card, the level test chips) and a 16 kB file with what the Hiragana or Hangul Studio shows in it (the kana or
+  hangul found in the studio's two files, plus the whole hiragana block or the modern jamo).
+- **Build**: `python3 shared/tools/build_fonts.py <scratch>` (fonttools, brotli) from the pinned npm packages
+  @fontsource-variable/inter 5.3.0, @fontsource/klee-one 5.3.1 and @fontsource/gowun-dodum 5.3.0 (the Google Fonts
+  builds; their files are checked by SHA-256), reproducible byte for byte; `--check` fails if a rebuild would
+  change a file or a page's preload link is out of date. Run it when text may need a new character (a new
+  accented or tone-marked letter, an IPA symbol, a new example word in a studio): a character missing from the
+  files shows in the device's font. Each font file's `?v=` in fonts.css is the start of its SHA-256; when
+  fonts.css changes, bump its `?v=` in every page (and the preload link when inter-latin.woff2 changes).
+- **Licences**: all three SIL OFL 1.1; copyright lines and the licence text in `shared/fonts/LICENSE-OFL.txt`,
+  listed in LICENSE and credits/.
+- **Checked**: 28 page states in Korean and German (Today, Learn, Me, course and level pages, sentence and Chinese
+  parts with lesson, list, practice and the coach sheet, pinyin and IPA pages, both studios with a card and
+  practice, review, level test) are pixel-identical to the Google Fonts version in Chromium, with no box moved.
 
 ## Spaced review (`shared/review.js`, `review/`) — every course
 
@@ -242,7 +276,8 @@ An exchange is A says something, B replies; the learner practices B. Questions: 
   with `storageKey` and `total` in `shared/toybox.js` so home, course pages and backups see it.
 - Speech: `Sound.utterance()` sets the language tag (`ja-JP`, `ko-KR`; Chinese uses `zh-CN`).
 - After changing `shared/*` or an `i18n.js`, bump `?v=YYYY-MM-DD.N` everywhere it is loaded.
-- Fonts load without blocking (mainland China blocks Google Fonts); color tints use `rgba(var(--c-rgb))`.
+- Fonts are the site's own files (`shared/fonts.css`, see Fonts; no page asks another site for one, so they also
+  work where font services are blocked); color tints use `rgba(var(--c-rgb))`.
 - Test locally: `python3 -m http.server 8765` in the repo root, ## English and French courses (sentence based)
 
 Words alone are too easy for these learners (many basic words are known or shared between English
@@ -303,8 +338,10 @@ grouped by situation. No exam names are used.
   build.py writes, like the part names in `SENT_TITLES` of shared/part-names.js and the sizes in `SENT_SIZES` of
   shared/toybox.js). C2 has goals for all six parts. Chinese has goals for pinyin, every grammar and conversation part of HSK 1-6,
   idioms and everyday and screen Chinese (33 parts): `chinese/data/src/part-goals.txt` (`<set> <kind> <n>|example|why x4|can x4`,
-  en, fr, ja, ko), built by `chinese/tools/build_goals.py` into `chinese/data/goals.js` (study app: on top of the list
-  and the lesson, and on the finish screen) and the PART_GOALS block in shared/part-goals.js (level pages). "Can" lines
+  en, fr, ja, ko), built by `chinese/tools/build_goals.py` into `chinese/<level>/goals.js`, one file per level
+  (study app: on top of the list and the lesson, and on the finish screen; a part loads only its level's file) and
+  the PART_GOALS block in shared/part-goals.js (level pages; only the "can" line of each part goes there, like
+  SENT_GOALS, since that is all a level page shows). "Can" lines
   only claim what the part trains (recognising, understanding, choosing a reply), never fluent speech. Next: the word
   and example-sentence parts (123).
 - Word notes: under a word (list cards and the answer sheet of word and typing parts) the study app shows how its
@@ -336,7 +373,7 @@ grouped by situation. No exam names are used.
   Next ideas: a listening-only review, or more advanced parts (abstract topics, hedging and nuance), 40 per part.
 
 then Playwright (Chromium is
-  preinstalled) at mobile (390x844) and desktop widths, light and dark, and with Google Fonts blocked.
+  preinstalled) at mobile (390x844) and desktop widths, light and dark; no page may ask another host for anything.
   Report anything not tested (e.g. real Safari) instead of claiming it works.
 
 ## Guiding principle (all five languages)
@@ -533,6 +570,11 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   sharing a meaning). Chengyu show only the explanation, as in the study app.
 - Track list and BPM live in `arcade/index.html` (`COURSES`); add a track there when a step goes live.
   It loads the study apps' data files with `V_SENT` and `V_ZH`: bump them with those apps' versions.
+  The lobby does not fetch a pack's data: stages, cards and cleared counts come from `PACK_SIZES` in
+  arcade/index.html, written by `node arcade/tools/build_packs.js` (run it when a pack's data changes or a pack
+  is added; `--check` fails if it is out of date). The data is fetched when a stage list opens (the stage names
+  come with it), for the review boxes (their count does) and when a run starts; the dice fetch only the pack
+  they land on.
   Hiragana and Hangul cards come from the apps via `node arcade/tools/build_scripts.js`.
 - Word packs from the sentences app (2026-11-12): English A1-C2, Español A1-C2, Français A1-C1 (C2 stays
   `soon` until its word parts exist), JLPT N5-N1, TOPIK 1-6 (`kind: 'words'`, `file: '<set>'`) read the `words`
@@ -1230,6 +1272,35 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), lighter loading: (1) fonts served by the site, cut to what the pages show (see Fonts): no
+  request to Google Fonts or any other host from any page; privacy (all languages, dated 2026-11-13), credits,
+  LICENSE and the sw.js comment say so. (2) The arcade lobby no longer fetches a pack's data on opening (see
+  Arcade: `PACK_SIZES`, arcade/tools/build_packs.js); its texts for all 48 packs, the stage lists and the first
+  screen are the same as before. (3) Chinese goals: `chinese/<level>/goals.js` (5-78 kB) instead of
+  chinese/data/goals.js (262 kB for every part). (4) shared/part-goals.js keeps only the "can" line of each part,
+  all a level page shows: 0.97 MB to 0.41 MB (`?v=2026-11-13.5`); both builders write it that way and rebuilding
+  six sentence levels and the Chinese goals gave the same bytes. Measured in Chromium (Playwright, iPhone 13
+  profile, service worker blocked, English, bodies uncompressed, first visit), requests and bytes before → after:
+  Today, Learn, Me and course pages 8 → 8, 528 → 341 kB; level pages 10 → 10, 1609 → 872 kB; a sentences part
+  (en-a1-words-1) 12 → 12, 871 → 786 kB; a Chinese part (HSK 1 words 1) 14 → 14, 896 → 572 kB, (HSK 6 words 1)
+  14 → 13, 1875 → 1593 kB; Hiragana 11 → 11, 607 → 321 kB; Hangul 19 → 10, 507 → 317 kB; review session 12 → 12,
+  572 → 488 kB; level test 8 → 8, 369 → 351 kB; arcade lobby 6 → 5, 790 → 358 kB. Requests to other hosts: 2-12
+  per page (60-343 kB) → 0. Tested: 100 page types in de, en, zh-Hans, zh-Hant, ja and ko (600 loads) show the
+  same text as before except privacy and credits, with no console error, no request to another host, no
+  "undefined", nothing wider than the screen; 210 of them again with the service worker on; lesson, list and
+  practice screens of ten study parts the same as before with a seeded bot; practice in four sentence parts, five
+  Chinese parts and both studios counts toward the daily goal, a review session of 12 completes, the level test
+  reaches its result, a 60-second arcade round loads its pack on start and ends on the result screen; offline
+  after a visit the pages show the same fonts (screenshots identical). Not tried on a real iPhone or in Safari.
+  Level data left as it is: with the CPU slowed 4x a level file takes 8-11 ms (sentence levels, 0.35-0.7 MB) to
+  35 ms (HSK 5 and 6, 1.0-1.2 MB) to load as a script, 15-77 ms when parsed on the main thread, so parsing is not
+  what costs. The bytes are: a part downloads its whole level once (160-260 kB gzipped for a sentence level,
+  450-535 kB for HSK 5 and 6) and keeps it. Next if wanted: Chinese `examples` (45-71% of a level file, read only
+  by word and example parts) in a file of their own, so grammar, conversation and reading parts, the arcade, the
+  level test and the review fetch a third of HSK 4-6; the sentence levels' `lessons` (48-62%) per kind likewise;
+  per-course goal files for the level pages; the Review tab loads the study scripts it only needs in a session
+  (about 95 kB); chinese/data/word-notes.js (23 kB) is loaded by parts that show no word notes.
+
 - 2026-11-13 (UTC), lighter tab pages: shared/toybox.js went from 1.28 MB to 0.19 MB. The part names and goals
   (1.1 MB of generated blocks, 0.96 MB of it goals) moved to shared/part-names.js (0.14 MB: `PART_TITLES`,
   `READING_TITLES`, `SENT_TITLES`) and shared/part-goals.js (0.96 MB: `PART_GOALS`, `SENT_GOALS`), which only the 43
