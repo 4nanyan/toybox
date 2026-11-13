@@ -226,8 +226,8 @@ def classify(meaning, pos, word=''):
     return POS_THEME.get(p, 'ideas')
 
 
-def write_titles(key, titles, path='shared/toybox.js'):
-    """Store one set's part names in the catalog, between the PART_TITLES markers (one line per set)."""
+def write_titles(key, titles, path='shared/part-names.js'):
+    """Store one set's part names in the catalog's names file, between the PART_TITLES markers (one line per set)."""
     import json
     s = open(path, encoding='utf-8').read()
     a, b = '  // BEGIN PART_TITLES', '  // END PART_TITLES'

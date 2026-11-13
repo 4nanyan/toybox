@@ -64,14 +64,14 @@ with open(f'chinese/hsk{n}/reading.js', 'w', encoding='utf-8') as o:
     o.write(f'// HSK {n} reading and listening: short texts and questions with HSK {n} words. Written for this repo.\n'
             f'// Built by chinese/tools/build_reading.py from chinese/data/src/hsk{n}-reading.txt; do not edit by hand.\n')
     o.write('window.ZH_READING = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
-# The course pages show the part name too: READING_TITLES in shared/toybox.js (a generated block);
+# The level pages show the part name too: READING_TITLES in shared/part-names.js (a generated block);
 # --no-catalog checks and builds the data only (for drafts made in parallel)
-tb = None if '--no-catalog' in sys.argv else open('shared/toybox.js', encoding='utf-8').read()
+tb = None if '--no-catalog' in sys.argv else open('shared/part-names.js', encoding='utf-8').read()
 if tb is None: print(len(texts), 'texts,', len(rows), 'questions (catalog not written)'); sys.exit(0)
 a, b = tb.index('  // BEGIN READING_TITLES'), tb.index('  // END READING_TITLES')
 entries = dict(re.findall(r"    '([a-z0-9-]+)': (\[.*\]),\n", tb[a:b]))
 entries[f'zh-hsk{n}'] = json.dumps(titles, ensure_ascii=False, separators=(',', ':'))
 block = ['  // BEGIN READING_TITLES (written by chinese/tools/build_reading.py; do not edit by hand)',
          '  const READING_TITLES = {'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
-open('shared/toybox.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(block) + tb[b:])
+open('shared/part-names.js', 'w', encoding='utf-8').write(tb[:a] + '\n'.join(block) + tb[b:])
 print(len(texts), 'texts,', len(rows), 'questions')

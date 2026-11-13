@@ -7,8 +7,9 @@
 // - Streak: a day counts when its goal is met. Every 7 days met in a row earn one streak freeze (at most 2 held);
 //   a missed day uses one by itself and keeps the streak. Worked out again from the days on every read, so nothing
 //   else is stored.
-// - Continue: the study apps record the part opened last in `toybox-last-v1` { v, key, url, course, total, at };
-//   the Today page reads names, level and progress for it from the catalog (shared/toybox.js).
+// - Continue: the study apps record the part opened last in `toybox-last-v1` { v, key, url, course, total, at, title };
+//   title is the part's name in every language ({} when it has none), saved once the app's data has loaded, so
+//   Today shows it without loading every part's name; level and progress come from the catalog (shared/toybox.js).
 // - Tab bar: Today, Learn, Review (with the number due today), Arcade, Me. Only on the browsing pages; practice,
 //   lessons, the level test and a running arcade round stay full screen.
 (() => {
@@ -248,8 +249,11 @@
   const relUrl = () => (location.href.startsWith(ROOT) ? location.href.slice(ROOT.length).split('#')[0] : '');
   function opened(key, total) {
     if (!key) return;
+    const was = store.get(LAST_KEY);
     const rec = { v: 1, key, url: relUrl(), course: courseOfKey(key), at: new Date().toISOString() };
     if (total > 0) rec.total = total;
+    // The same part again keeps its name until the app gives it anew
+    if (was && was.key === key && was.title && typeof was.title === 'object') rec.title = was.title;
     store.set(LAST_KEY, rec);
     try { localStorage.setItem('toybox-recent', key); } catch (e) {}
   }
@@ -259,6 +263,16 @@
     // Before this record existed the apps kept only the key practised last
     let k = null; try { k = localStorage.getItem('toybox-recent'); } catch (e) {}
     return k ? { v: 1, key: k, url: '', course: courseOfKey(k), at: '' } : null;
+  }
+  // The name of the part opened last, in every language ({ en, de, … }; {} for a part without one), from the app's data
+  function named(key, title) {
+    const r = store.get(LAST_KEY);
+    if (!r || r.key !== key || !title || typeof title !== 'object' || Array.isArray(title)) return;
+    const t = {};
+    Object.keys(title).forEach(k => { if (typeof title[k] === 'string') t[k] = title[k]; });
+    if (JSON.stringify(r.title) === JSON.stringify(t)) return;
+    r.title = t;
+    store.set(LAST_KEY, r);
   }
   // A card answered in a study app: counts toward the goal and keeps its part as the one to continue
   function answered(key, opts) {
@@ -331,9 +345,15 @@
         nav.querySelectorAll('a.tab.on').forEach(x => x.classList.remove('on'));
         a.classList.add('on');
       });
-      // Keeps the other tab pages on the device (sw.js caches them), so a tap opens them without the network
-      const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => { try { fetch(a.href, { credentials: 'same-origin' }).catch(() => {}); } catch (err) {} });
-      if (navigator.serviceWorker && navigator.serviceWorker.controller) (window.requestIdleCallback || (f => setTimeout(f, 1500)))(warm);
+      // Keeps the other tab pages on the device (sw.js caches them), so a tap opens them without the network: only
+      // those not kept yet, a moment after the page has loaded, so it never competes with the first paint
+      const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => {
+        try { caches.match(a.href).then(hit => { if (!hit) fetch(a.href, { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
+      });
+      const later = () => setTimeout(() => (window.requestIdleCallback || (f => f()))(warm, { timeout: 3000 }), 1000);
+      if (navigator.serviceWorker && navigator.serviceWorker.controller && window.caches) {
+        if (document.readyState === 'complete') later(); else window.addEventListener('load', later, { once: true });
+      }
     }
     // Back to the real state when the page comes back from the back/forward cache
     window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => x.classList.toggle('on', x.hasAttribute('aria-current'))); }, { once: true });
@@ -416,7 +436,7 @@
 
   window.ToyboxApp = {
     ROOT, DAILY_KEY, LAST_KEY, GOALS, FREEZE_MAX, text, today, numOf, isoFromNum,
-    goal: () => read().goal, chosen: () => read().chosen, setGoal, count, answered, opened, last, courseOfKey,
+    goal: () => read().goal, chosen: () => read().chosen, setGoal, count, answered, opened, named, last, courseOfKey,
     todayInfo, streak: streakInfo, week, dueToday, visit, mountTabs, moment, exportData, importData
   };
 })();

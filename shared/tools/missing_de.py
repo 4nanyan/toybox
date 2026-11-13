@@ -17,8 +17,8 @@ What counts as one text:
   ZH_DE_AT below), so every meaning, translation, note and hint counts whose German entry is missing or empty;
   lessons, goals, titles and reading texts count per object with other languages but no "de";
 - chinese/data/word-notes.js (character notes shared by every Chinese level) is counted on its own line.
-The part names and goals in shared/toybox.js (PART_TITLES, SENT_PARTS, PART_GOALS) are written from these sources
-by the build scripts, so they are not counted twice.
+The part names and goals in shared/part-names.js (PART_TITLES, SENT_TITLES) and shared/part-goals.js (PART_GOALS,
+SENT_GOALS) are written from these sources by the build scripts, so they are not counted twice.
 """
 import json
 import os
