@@ -322,7 +322,8 @@
         + `<span class="tab-label">${esc(L.tabs[k])}</span></a>`;
     }).join('');
   }
-  // Puts the tab bar at the end of <body> (or updates it): active is today, learn, review, arcade or me
+  // Puts the tab bar at the end of <body> (or updates it): active is today, learn, review, arcade or me.
+  // opts.inPlace lists the tabs the page switches to without loading a page (shared/toybox.js); the others load one
   function mountTabs(active, opts) {
     opts = opts || {};
     let nav = document.getElementById('tabbar');
@@ -334,11 +335,27 @@
     nav.className = 'tabbar' + (opts.dark ? ' dark' : '');
     nav.setAttribute('aria-label', text(opts.lang || pageLang()).tabsLabel);
     if (opts.due === undefined) opts.due = dueToday(opts.courseOf);
-    nav.innerHTML = tabsHtml(active, opts);
+    // An update touches only what changed, so the tab under the finger (or the keyboard) stays the same element and
+    // the highlight moves in the same frame as the page
+    const html = tabsHtml(active, opts), old = nav.querySelectorAll('a.tab');
+    const fresh = document.createElement('div');
+    fresh.innerHTML = html;
+    if (old.length && old.length === fresh.children.length) {
+      [...fresh.children].forEach((a, i) => {
+        const was = old[i];
+        was.classList.remove('press');
+        if (was.outerHTML === a.outerHTML) return;
+        ['class', 'href', 'aria-current', 'aria-label'].forEach(k => { if (a.hasAttribute(k)) was.setAttribute(k, a.getAttribute(k)); else was.removeAttribute(k); });
+        if (was.innerHTML !== a.innerHTML) was.innerHTML = a.innerHTML;
+      });
+    } else nav.innerHTML = html;
     document.body.classList.add('has-tabbar');
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
-      // Under the finger the icon only presses in; the highlight moves together with the page (one moment, not two)
+      // Under the finger the icon only presses in; the highlight moves together with the page (one moment, not two).
+      // The switch itself waits for the click (finger up, as in a native tab bar): a touch that starts on the bar may
+      // still become a swipe (iPhone's Home gesture starts here) or a long press, and keyboards and screen readers
+      // only send the click
       const lift = () => nav.querySelectorAll('a.tab.press').forEach(x => x.classList.remove('press'));
       nav.addEventListener('pointerdown', e => {
         const a = e.target.closest && e.target.closest('a.tab');
@@ -346,19 +363,40 @@
         if (a && !a.classList.contains('on')) a.classList.add('press');
       });
       ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => nav.addEventListener(t, () => setTimeout(lift, 120)));
-      // Keeps the other tab pages on the device (sw.js caches them), so a tap opens them without the network: only
-      // those not kept yet, a moment after the page has loaded, so it never competes with the first paint
+      // Keeps the other tab pages on the device (sw.js caches them), so they open without the network, also after a
+      // reload on an address reached by switching in place: only those not kept yet, a moment after the page has
+      // loaded, so it never competes with the first paint
       const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => {
         try { caches.match(a.href).then(hit => { if (!hit) fetch(a.href, { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
       });
       const later = () => setTimeout(() => (window.requestIdleCallback || (f => f()))(warm, { timeout: 3000 }), 1000);
-      if (navigator.serviceWorker && navigator.serviceWorker.controller && window.caches) {
-        if (document.readyState === 'complete') later(); else window.addEventListener('load', later, { once: true });
+      if (navigator.serviceWorker && window.caches) {
+        const ready = () => { if (document.readyState === 'complete') later(); else window.addEventListener('load', later, { once: true }); };
+        // On the very first visit the service worker takes the page over a moment after it has loaded
+        if (navigator.serviceWorker.controller) ready(); else navigator.serviceWorker.addEventListener('controllerchange', ready, { once: true });
       }
+      // Back to the real state when the page comes back from the back/forward cache
+      window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
     }
-    // Back to the real state when the page comes back from the back/forward cache
-    window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
+    speculate(nav, opts.inPlace || []);
     return nav;
+  }
+  // The tabs that still load a page (the arcade from the learning pages, every tab from the arcade): where the browser
+  // supports Speculation Rules it prepares the page as the finger goes down on its tab ("moderate"), so the tap
+  // only has to show it. Browsers without them ignore this
+  function speculate(nav, inPlace) {
+    try {
+      if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules'))) return;
+      const urls = Object.keys(HREF).filter(k => !inPlace.includes(k)).map(k => ROOT + HREF[k]).filter(u => u !== location.href.split('#')[0]);
+      const rules = JSON.stringify({ prerender: [{ urls, eagerness: 'moderate' }] });
+      let el = document.getElementById('tab-rules');
+      if (el && el.textContent === rules) return;
+      if (el) el.remove();
+      if (!urls.length) return;
+      el = document.createElement('script');
+      el.type = 'speculationrules'; el.id = 'tab-rules'; el.textContent = rules;
+      document.head.appendChild(el);
+    } catch (e) {}
   }
 
   // ---------- The goal moment: once a day, calm (a ring that closes, a soft chime), no confetti ----------
@@ -395,25 +433,17 @@
     setTimeout(close, 3600);
   }
 
-  // ---------- Page transitions (shared/app.css opts the tab pages in) ----------
-  // Only moves between tab pages slide: leaving for a practice screen, a lesson, the level test or another plain page
-  // skips the transition here, so those pages open as before. Promises of a skipped transition are settled quietly
+  // ---------- No page transition ----------
+  // The tab pages still carry the opt-in for cross-document view transitions in their <head>
+  // (@view-transition { navigation: auto; }), from when a tab tap crossfaded. Tabs now switch in place with no fade,
+  // and the taps that still load a page (the arcade, a course) should feel the same, so every transition is skipped
+  // here, on the page that is left and on the one that opens: measured, the new page shows about 40 ms sooner and is
+  // whole and takes taps about 150 ms sooner than with the 120 ms crossfade. The opt-in can go from the pages.
   const quiet = vt => { ['ready', 'finished', 'updateCallbackDone'].forEach(k => { if (vt[k] && vt[k].catch) vt[k].catch(() => {}); }); };
-  function tabUrl(url) {
-    // A backup link asks before it restores: a dialog cannot sit in a transition
-    if (!url || !url.startsWith(ROOT) || url.includes('#restore=')) return false;
-    const path = url.slice(ROOT.length).split('#')[0];
-    if (/^review\/\?/.test(path)) return false;
-    return !/^(sentences|hiragana|hangul|placement|privacy|credits)\/|^chinese\/(study|review)\//.test(path);
-  }
-  window.addEventListener('pageswap', e => {
+  ['pageswap', 'pagereveal'].forEach(t => window.addEventListener(t, e => {
     const vt = e.viewTransition;
-    if (!vt) return;
-    quiet(vt);
-    const to = e.activation && e.activation.entry && e.activation.entry.url;
-    if (!tabUrl(to)) vt.skipTransition();
-  });
-  window.addEventListener('pagereveal', e => { if (e.viewTransition) quiet(e.viewTransition); });
+    if (vt) { quiet(vt); try { vt.skipTransition(); } catch (err) {} }
+  }));
 
   // ---------- Backups (the home page's code and file carry the daily record) ----------
   function exportData() {

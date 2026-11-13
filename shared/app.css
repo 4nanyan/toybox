@@ -1,8 +1,6 @@
 /* The app shell (shared/app.js): the bottom tab bar on the browsing pages, light on the learning pages and dark in
-   the arcade, and a slide between those pages where the browser supports cross-document view transitions.
-   Only the tab pages load this file, so practice, lessons and the level test open as before. The opt-in itself,
-   @view-transition { navigation: auto; }, sits inline in each tab page's <head>: Chromium read it too late from a
-   stylesheet file on these pages and dropped the transition with an error (tested 2026-11-13). */
+   the arcade. Today, Learn, Review and Me switch in place (shared/toybox.js) and the other tab taps load their page;
+   neither has a transition (shared/app.js skips the cross-document view transition the pages' <head> still opts in to). */
 
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
@@ -20,7 +18,8 @@
   color: #6f6a62; text-decoration: none; font-size: clamp(10px, 2.9vw, 11px); font-weight: 700; line-height: 1.2; letter-spacing: 0;
   border-radius: 14px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
-.tabbar .tab-ic { position: relative; width: 52px; height: 30px; display: grid; place-items: center; border-radius: 999px; transition: background 0.2s, transform 0.15s; }
+/* The highlight has no fade: it changes in the same frame as the page (only the press under the finger eases) */
+.tabbar .tab-ic { position: relative; width: 52px; height: 30px; display: grid; place-items: center; border-radius: 999px; transition: transform 0.15s; }
 .tabbar .tab-ic svg { width: 24px; height: 24px; }
 .tabbar .tab-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tabbar .tab.on { color: #1d1b18; }
@@ -50,15 +49,8 @@ body.has-tabbar { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
   .tabbar .tab { flex: 0 1 120px; }
 }
 
-/* Moving between tab pages: a short crossfade, the new page fading in over the old one (which stays as it is, so
-   nothing goes blank), the tab bar stays put. Both blend normally: the default plus-lighter would brighten the
-   overlap. The groups take the same 120 ms (the default is 250 ms, and the page takes no taps until the end) */
-::view-transition-group(*) { animation-duration: 120ms; }
-::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
-::view-transition-new(root) { animation: 120ms ease-out both tb-in; mix-blend-mode: normal; }
-@keyframes tb-in { from { opacity: 0; } }
-/* The tab bar is part of the page picture, so its highlight and the page change in the same moment */
+/* Should a browser run the transition all the same, it has no animation (so nothing waits for it) */
+::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   .tabbar .tab-ic { transition: none; }
 }
