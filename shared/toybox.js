@@ -1572,7 +1572,7 @@
     namesAsked = true;
     const go = () => {
       const s = document.createElement('script');
-      s.src = `${root}shared/part-names.js?v=2026-11-13.3`;
+      s.src = `${root}shared/part-names.js?v=2026-11-13.4`;
       s.onload = () => {
         nameParts();
         if (ToyboxApp.named) ToyboxApp.named(u.storageKey, u.title || {});
