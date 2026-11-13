@@ -394,8 +394,8 @@
   // (only its transform changes, once per frame), the neighbour slides in beside it, and on release it settles on the
   // neighbour when the drag passed a third of the width or was a flick, else back. At the first and last tab the page
   // gives a little and springs back. The highlight shows the tab that fills most of the screen.
-  // - Only a horizontal start counts (after 10 px, |dx| > 1.2 |dy|); up and down stays the browser's own scrolling
-  //   (touch-action: pan-y on the page, so no listener has to hold a scroll back and all listeners are passive).
+  // - Only a sideways start counts (after 8 px, within 45 degrees of level); up and down stays the browser's own
+  //   scrolling. A sideways drag holds the scroll back (non-passive touchmove), so a slanted swipe is not lost.
   // - Never from the 20 px at the screen edges (the browser's back and forward swipes), the tab bar, a row that
   //   scrolls sideways, a control with its own gesture (touch-action none, e.g. the arcade's wheel), a text field
   //   or [data-noswipe], and only where the tab bar shows.
@@ -405,8 +405,8 @@
   // - Reduced motion: nothing follows the finger; a swipe past the threshold switches at once.
   const ORDER = Object.keys(HREF);
   function swipeTabs(nav, o) {
-    if (!o || !window.PointerEvent) return;
-    const EDGE = 20, SLOP = 10, PASS = 0.33, FLICK = 0.4, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
+    if (!o) return;
+    const EDGE = 20, SLOP = 8, PASS = 0.33, FLICK = 0.3, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
     const activeNow = () => {
       if (o.active) return o.active();
       const cur = nav.querySelector('a.tab[aria-current]');
@@ -483,46 +483,73 @@
         setTimeout(end, MS + 80);
       });
     };
-    document.addEventListener('pointerdown', e => {
-      if (busy || e.pointerType === 'mouse' || !e.isPrimary) return;
+    // Touch events, not pointer events: Safari starts its own vertical scroll on a slanted drag and then cancels the
+    // pointer, so a swipe that is not perfectly level was lost. Here the direction is decided on the first few pixels
+    // (within 45 degrees of level counts as sideways, as in common swipe libraries) and, once sideways, every move is
+    // held back from scrolling (a non-passive touchmove; Safari honours it until its own scroll has begun). Once the
+    // page has started to scroll up or down, the touch stays a scroll.
+    const start = (x, y, target) => {
+      if (busy) return;
       const w = document.documentElement.clientWidth;
-      if (e.clientX < EDGE || e.clientX > w - EDGE) { g = null; return; }
-      g = { id: e.pointerId, x0: e.clientX, y0: e.clientY, target: e.target, state: 'wait', w, dx: 0, track: [] };
-    }, { passive: true });
-    document.addEventListener('pointermove', e => {
-      if (!g || e.pointerId !== g.id || g.state === 'settle') return;
-      const dx = e.clientX - g.x0, dy = e.clientY - g.y0;
+      if (x < EDGE || x > w - EDGE) { g = null; return; }
+      g = { x0: x, y0: y, target, state: 'wait', w, dx: 0, track: [] };
+    };
+    const move = (x, y, t, ev) => {
+      if (!g || g.state === 'settle') return;
+      const dx = x - g.x0, dy = y - g.y0;
       if (g.state === 'wait') {
         if (dx * dx + dy * dy < SLOP * SLOP) return;
-        const view = o.view(), from = Math.abs(dx) > Math.abs(dy) * 1.2 && view && shown() ? activeNow() : null;
+        const view = o.view(), from = Math.abs(dx) >= Math.abs(dy) && view && shown() ? activeNow() : null;
         const inside = view && (view.contains(g.target) || g.target === document.body || g.target === document.documentElement);
-        if (!from || !inside || blocked(g.target)) { g = null; return; }
+        if (!from || !inside || blocked(g.target) || (ev && ev.cancelable === false)) { g = null; return; }
         Object.assign(g, { state: 'drag', view, from, at: ORDER.indexOf(from), lit: from, start: dx, still: calm() });
+        g.track.push([t, x - dx]); // the touch's first point, so even a three-move flick has a speed
         if (!g.still) view.style.willChange = 'transform';
         // A page the swipe may have to load is fetched now if it is not kept yet (sw.js keeps it)
         [-1, 1].forEach(d => {
-          const t = ORDER[g.at + d];
-          try { if (t && window.caches) caches.match(ROOT + HREF[t]).then(hit => { if (!hit) fetch(ROOT + HREF[t], { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
+          const tab = ORDER[g.at + d];
+          try { if (tab && window.caches) caches.match(ROOT + HREF[tab]).then(hit => { if (!hit) fetch(ROOT + HREF[tab], { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
         });
       }
+      if (ev && ev.cancelable) ev.preventDefault();
       g.dx = dx - g.start;
-      g.track.push([e.timeStamp, e.clientX]);
+      g.track.push([t, x]);
       if (g.track.length > 6) g.track.shift();
       if (!frame) frame = requestAnimationFrame(draw);
-    }, { passive: true });
-    const up = (e, cancelled) => {
-      if (!g || e.pointerId !== g.id) return;
+    };
+    const up = (t, cancelled) => {
+      if (!g) return;
       if (g.state !== 'drag') { if (g.state === 'wait') g = null; return; }
       if (frame) { cancelAnimationFrame(frame); draw(); }
       const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir];
-      // Speed over the last 100 ms of the drag
-      const tr = g.track.filter(p => e.timeStamp - p[0] <= 100);
+      // Speed over the last 100 ms of the drag; with fewer samples there (a quick flick, or a busy first frame), over
+      // the last two samples at least
+      let tr = g.track.filter(p => t - p[0] <= 100);
+      if (tr.length < 2) tr = g.track.slice(-2);
       const v = tr.length > 1 && tr[tr.length - 1][0] > tr[0][0] ? (tr[tr.length - 1][1] - tr[0][1]) / (tr[tr.length - 1][0] - tr[0][0]) : 0;
       const commit = !cancelled && !!to && (Math.abs(g.dx) > g.w * PASS || (Math.abs(v) > FLICK && v * g.dx > 0 && Math.abs(g.dx) > SLOP));
       settle(commit);
     };
-    document.addEventListener('pointerup', e => up(e, false), { passive: true });
-    document.addEventListener('pointercancel', e => up(e, true), { passive: true });
+    let touchId = null;
+    const find = (list, id) => { for (let i = 0; i < list.length; i++) if (list[i].identifier === id) return list[i]; return null; };
+    document.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) { if (g && g.state === 'wait') g = null; touchId = null; return; }
+      const p = e.changedTouches[0]; touchId = p.identifier;
+      start(p.clientX, p.clientY, e.target);
+    }, { passive: true });
+    document.addEventListener('touchmove', e => {
+      if (touchId === null || !g) return;
+      const p = find(e.changedTouches, touchId); if (!p) return;
+      move(p.clientX, p.clientY, e.timeStamp, e);
+    }, { passive: false });
+    document.addEventListener('touchend', e => { const p = touchId !== null && find(e.changedTouches, touchId); if (!p) return; touchId = null; up(e.timeStamp, false); }, { passive: true });
+    document.addEventListener('touchcancel', e => { const p = touchId !== null && find(e.changedTouches, touchId); if (!p) return; touchId = null; up(e.timeStamp, true); }, { passive: true });
+    // Pen on a tablet (no touch events for it in some browsers): the same rules through pointer events
+    let penId = null;
+    document.addEventListener('pointerdown', e => { if (e.pointerType !== 'pen' || !e.isPrimary) return; penId = e.pointerId; start(e.clientX, e.clientY, e.target); }, { passive: true });
+    document.addEventListener('pointermove', e => { if (e.pointerId === penId) move(e.clientX, e.clientY, e.timeStamp, null); }, { passive: true });
+    document.addEventListener('pointerup', e => { if (e.pointerId === penId) { penId = null; up(e.timeStamp, false); } }, { passive: true });
+    document.addEventListener('pointercancel', e => { if (e.pointerId === penId) { penId = null; up(e.timeStamp, true); } }, { passive: true });
     // A page the browser brings back (back after a swipe that loaded another page) is put straight again
     window.addEventListener('pageshow', ev => {
       if (!ev.persisted) return;
