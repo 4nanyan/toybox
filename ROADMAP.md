@@ -1247,8 +1247,8 @@ continue the next unfinished step." Update the tables above when a step goes liv
   the tab bar warms only tab pages not kept yet, after load; `touch-action: manipulation` on tab links; the tab
   transition is a 120 ms crossfade of the new page over the old one (no fade-out), the groups 120 ms too (they were
   250 ms by default, and a page takes no taps during a transition), the tab bar swapped at once; the Review tab no
-  longer shows the session's top bar for a moment before its overview. `?v=2026-11-13.3` for shared/toybox.js,
-  shared/app.js, shared/app.css and the two new files in every page that loads them. Measured in Chromium
+  longer shows the session's top bar for a moment before its overview. `?v=2026-11-13.3` for shared/app.js and
+  shared/app.css, `?v=2026-11-13.4` for shared/toybox.js and the two new files, in every page that loads them. Measured in Chromium
   (Playwright, iPhone 13 profile, service worker on and every page cached, CPU slowed 4x through CDP), median of 7
   taps, from pointerdown to the first frame showing the tab's content (to the end of the transition):
   Today → Learn 213 → 155 ms (395 → 298), Learn → Review 258 → 165 ms (416 → 266), Review → Arcade 192 → 192 ms
