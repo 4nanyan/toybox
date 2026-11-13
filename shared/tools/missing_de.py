@@ -12,7 +12,7 @@ What counts as one text:
 - sentence levels (sentences/data/*.js): a row (sentence, word or reading question) when the data has no "de"
   column (`@cols` in sentences/src), a conversation context line likewise, and every note, lesson section, part
   goal, part title and reading text that has other languages but no "de";
-- Chinese levels (chinese/<level>/data.js, reading.js, chinese/study/lessons, chinese/data/goals.js): the data
+- Chinese levels (chinese/<level>/data.js, reading.js, goals.js, chinese/study/lessons): the data
   rows read meanings by position, and German sits at the END of each row (LI in chinese/study/index.html: de 4;
   ZH_DE_AT below), so every meaning, translation, note and hint counts whose German entry is missing or empty;
   lessons, goals, titles and reading texts count per object with other languages but no "de";
@@ -111,7 +111,6 @@ def sentence_levels(live):
 
 def chinese_levels(live):
     rows = []
-    goals = load(os.path.join('chinese', 'data', 'goals.js'))['ZH_GOALS']
     lesson_files = [os.path.join('chinese', 'study', 'lessons', f)
                     for f in sorted(os.listdir(os.path.join(ROOT, 'chinese', 'study', 'lessons'))) if f.endswith('.js')]
     lessons = load(os.path.join('chinese', 'study', 'lessons.js'), *lesson_files)
@@ -120,6 +119,7 @@ def chinese_levels(live):
         if not os.path.exists(os.path.join(ROOT, data)):
             continue
         D = load(data)['ZH_LEVEL']
+        gpath = os.path.join('chinese', lvl, 'goals.js')
         positional = 0
         for kind, at in ZH_DE_AT.items():
             positional += sum(no_de(r, i) for r in (D.get(kind) or []) for i in at)
@@ -145,7 +145,7 @@ def chinese_levels(live):
             'context': 0,
             'notes': 0,
             'lessons': lesson,
-            'goals': keyed_missing(goals.get('zh-' + lvl)),
+            'goals': keyed_missing(load(gpath)['ZH_GOALS'].get('zh-' + lvl)) if os.path.exists(os.path.join(ROOT, gpath)) else 0,
             'titles': keyed_missing(D.get('titles')) + (0 if isinstance(D.get('name'), str) else keyed_missing(D.get('name'))),
             'texts': reading_texts,
         }
