@@ -353,6 +353,7 @@
     } else nav.innerHTML = html;
     nav.tbSrc = src;
     document.body.classList.add('has-tabbar');
+    if (nav.tbMark) nav.tbMark();
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
       // Under the finger the icon only presses in; the highlight moves together with the page (one moment, not two).
@@ -384,8 +385,155 @@
       // Back to the real state when the page comes back from the back/forward cache
       window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
     }
+    if (!nav.tbSwipe) { nav.tbSwipe = true; swipeTabs(nav, opts.swipe || (active === 'arcade' ? { view: () => document.getElementById('lobby') } : null)); }
     return nav;
   }
+
+  // ---------- Swiping between tabs ----------
+  // A horizontal drag on a tab page moves to the tab beside it, in the order of the bar. The page follows the finger
+  // (only its transform changes, once per frame), the neighbour slides in beside it, and on release it settles on the
+  // neighbour when the drag passed a third of the width or was a flick, else back. At the first and last tab the page
+  // gives a little and springs back. The highlight shows the tab that fills most of the screen.
+  // - Only a horizontal start counts (after 10 px, |dx| > 1.2 |dy|); up and down stays the browser's own scrolling
+  //   (touch-action: pan-y on the page, so no listener has to hold a scroll back and all listeners are passive).
+  // - Never from the 20 px at the screen edges (the browser's back and forward swipes), the tab bar, a row that
+  //   scrolls sideways, a control with its own gesture (touch-action none, e.g. the arcade's wheel), a text field
+  //   or [data-noswipe], and only where the tab bar shows.
+  // - The page gives: view() the element that moves, active() the tab shown (null: no swipe now), peek(tab) the
+  //   neighbour's picture (a .tb-peek layer with real content; none: a plain stand-in with the tab's name) and
+  //   go(tab), which draws the tab in place and returns true, or returns false to have its page loaded.
+  // - Reduced motion: nothing follows the finger; a swipe past the threshold switches at once.
+  const ORDER = Object.keys(HREF);
+  function swipeTabs(nav, o) {
+    if (!o || !window.PointerEvent) return;
+    const EDGE = 20, SLOP = 10, PASS = 0.33, FLICK = 0.4, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
+    const activeNow = () => {
+      if (o.active) return o.active();
+      const cur = nav.querySelector('a.tab[aria-current]');
+      return cur ? ORDER[[...nav.children].indexOf(cur)] : null;
+    };
+    let g = null, busy = false, frame = 0;
+    const stand = {};
+    const shown = () => !nav.hidden && getComputedStyle(nav).display !== 'none';
+    const blocked = el => {
+      for (let n = el; n && n.nodeType === 1 && n !== document.documentElement; n = n.parentElement) {
+        if (n === nav || /^(INPUT|TEXTAREA|SELECT)$/.test(n.tagName) || n.isContentEditable || n.hasAttribute('data-noswipe')) return true;
+        const cs = getComputedStyle(n);
+        if (cs.touchAction === 'none' || cs.touchAction === 'pan-x') return true;
+        if (/auto|scroll/.test(cs.overflowX) && n.scrollWidth > n.clientWidth + 1) return true;
+      }
+      return false;
+    };
+    // The stand-in for a tab whose page has to be loaded: its background, its name where the heading will be, and
+    // a few quiet blocks
+    const standIn = tab => {
+      if (stand[tab]) return stand[tab];
+      const el = document.createElement('div');
+      el.className = 'tb-peek tb-stand' + (tab === 'arcade' ? ' dark' : '');
+      el.setAttribute('aria-hidden', 'true');
+      el.innerHTML = `<div class="tb-stand-top"><b>${esc(text(pageLang()).tabs[tab])}</b></div><div class="tb-stand-body"><i></i><i></i><i></i></div>`;
+      document.body.appendChild(el);
+      return (stand[tab] = el);
+    };
+    const peekOf = tab => (o.peek && o.peek(tab)) || standIn(tab);
+    const light = tab => nav.querySelectorAll('a.tab').forEach((a, i) => a.classList.toggle('on', ORDER[i] === tab));
+    const put = (el, x) => { el.style.transform = `translate3d(${x}px,0,0)`; };
+    const rest = () => {
+      if (g && g.view) { g.view.style.transform = ''; g.view.style.transition = ''; g.view.style.willChange = ''; }
+      document.querySelectorAll('.tb-peek').forEach(el => { el.style.visibility = ''; el.style.transform = ''; el.style.transition = ''; });
+      g = null; busy = false;
+    };
+    const draw = () => {
+      frame = 0;
+      if (!g || g.state !== 'drag' || g.still) return;
+      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir];
+      const x = to ? Math.max(-g.w, Math.min(g.w, g.dx)) : g.dx * 0.28;
+      put(g.view, x);
+      if (g.peek && g.peekTab !== to) { g.peek.style.visibility = ''; g.peek.style.transform = ''; g.peek = null; }
+      if (to && !g.peek) { g.peek = peekOf(to); g.peekTab = to; g.peek.style.visibility = 'visible'; }
+      if (g.peek) put(g.peek, x + dir * g.w);
+      const lit = to && Math.abs(x) > g.w / 2 ? to : g.from;
+      if (lit !== g.lit) { g.lit = lit; light(lit); }
+    };
+    const settle = commit => {
+      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir], w = g.w, view = g.view, peek = g.peek, from = g.from;
+      const done = () => {
+        if (commit && o.go && o.go(to)) { rest(); return; }
+        if (commit) {
+          // Its page is loaded now; the stand-in stays on the screen until that page shows
+          busy = false; g = null;
+          location.href = ROOT + HREF[to];
+          return;
+        }
+        light(from); rest();
+      };
+      busy = true;
+      if (g.still) { done(); return; }
+      g.state = 'settle';
+      light(commit ? to : from);
+      const t = `transform ${MS}ms ${EASE}`;
+      view.style.transition = t; if (peek) peek.style.transition = t;
+      // The browser draws the last dragged position first, then eases from it
+      requestAnimationFrame(() => {
+        put(view, commit ? -dir * w : 0);
+        if (peek) put(peek, commit ? 0 : dir * w);
+        let over = false;
+        const end = ev => { if (over || (ev && ev.target !== view)) return; over = true; view.removeEventListener('transitionend', end); done(); };
+        view.addEventListener('transitionend', end);
+        setTimeout(end, MS + 80);
+      });
+    };
+    document.addEventListener('pointerdown', e => {
+      if (busy || e.pointerType === 'mouse' || !e.isPrimary) return;
+      const w = document.documentElement.clientWidth;
+      if (e.clientX < EDGE || e.clientX > w - EDGE) { g = null; return; }
+      g = { id: e.pointerId, x0: e.clientX, y0: e.clientY, target: e.target, state: 'wait', w, dx: 0, track: [] };
+    }, { passive: true });
+    document.addEventListener('pointermove', e => {
+      if (!g || e.pointerId !== g.id || g.state === 'settle') return;
+      const dx = e.clientX - g.x0, dy = e.clientY - g.y0;
+      if (g.state === 'wait') {
+        if (dx * dx + dy * dy < SLOP * SLOP) return;
+        const view = o.view(), from = Math.abs(dx) > Math.abs(dy) * 1.2 && view && shown() ? activeNow() : null;
+        const inside = view && (view.contains(g.target) || g.target === document.body || g.target === document.documentElement);
+        if (!from || !inside || blocked(g.target)) { g = null; return; }
+        Object.assign(g, { state: 'drag', view, from, at: ORDER.indexOf(from), lit: from, start: dx, still: calm() });
+        if (!g.still) view.style.willChange = 'transform';
+        // A page the swipe may have to load is fetched now if it is not kept yet (sw.js keeps it)
+        [-1, 1].forEach(d => {
+          const t = ORDER[g.at + d];
+          try { if (t && window.caches) caches.match(ROOT + HREF[t]).then(hit => { if (!hit) fetch(ROOT + HREF[t], { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
+        });
+      }
+      g.dx = dx - g.start;
+      g.track.push([e.timeStamp, e.clientX]);
+      if (g.track.length > 6) g.track.shift();
+      if (!frame) frame = requestAnimationFrame(draw);
+    }, { passive: true });
+    const up = (e, cancelled) => {
+      if (!g || e.pointerId !== g.id) return;
+      if (g.state !== 'drag') { if (g.state === 'wait') g = null; return; }
+      if (frame) { cancelAnimationFrame(frame); draw(); }
+      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir];
+      // Speed over the last 100 ms of the drag
+      const tr = g.track.filter(p => e.timeStamp - p[0] <= 100);
+      const v = tr.length > 1 && tr[tr.length - 1][0] > tr[0][0] ? (tr[tr.length - 1][1] - tr[0][1]) / (tr[tr.length - 1][0] - tr[0][0]) : 0;
+      const commit = !cancelled && !!to && (Math.abs(g.dx) > g.w * PASS || (Math.abs(v) > FLICK && v * g.dx > 0 && Math.abs(g.dx) > SLOP));
+      settle(commit);
+    };
+    document.addEventListener('pointerup', e => up(e, false), { passive: true });
+    document.addEventListener('pointercancel', e => up(e, true), { passive: true });
+    // A page the browser brings back (back after a swipe that loaded another page) is put straight again
+    window.addEventListener('pageshow', ev => {
+      if (!ev.persisted) return;
+      const v = o.view(); if (v) { v.style.transform = ''; v.style.transition = ''; v.style.willChange = ''; }
+      g = null; rest();
+      nav.querySelectorAll('a.tab').forEach(x => x.classList.toggle('on', x.hasAttribute('aria-current')));
+    });
+    nav.tbMark = () => { const v = o.view(); if (v) v.classList.add('tb-swipe'); };
+    nav.tbMark();
+  }
+
   // ---------- The goal moment: once a day, calm (a ring that closes, a soft chime), no confetti ----------
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function moment(opts) {
