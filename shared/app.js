@@ -322,6 +322,21 @@
     if (opts.due === undefined) opts.due = dueToday(opts.courseOf);
     nav.innerHTML = tabsHtml(active, opts);
     document.body.classList.add('has-tabbar');
+    if (!nav.dataset.fast) {
+      nav.dataset.fast = '1';
+      // The tab lights up under the finger before the next page has loaded
+      nav.addEventListener('pointerdown', e => {
+        const a = e.target.closest && e.target.closest('a.tab');
+        if (!a || a.classList.contains('on')) return;
+        nav.querySelectorAll('a.tab.on').forEach(x => x.classList.remove('on'));
+        a.classList.add('on');
+      });
+      // Keeps the other tab pages on the device (sw.js caches them), so a tap opens them without the network
+      const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => { try { fetch(a.href, { credentials: 'same-origin' }).catch(() => {}); } catch (err) {} });
+      if (navigator.serviceWorker && navigator.serviceWorker.controller) (window.requestIdleCallback || (f => setTimeout(f, 1500)))(warm);
+    }
+    // Back to the real state when the page comes back from the back/forward cache
+    window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => x.classList.toggle('on', x.hasAttribute('aria-current'))); }, { once: true });
     return nav;
   }
 
