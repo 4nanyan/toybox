@@ -21,9 +21,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-  <!-- review/ without a course is the Review tab (a tab page: it slides in like the others); a session stays as it was.
-       The tab hides the session's top bar and page from the start, so they never show before shared/toybox.js draws it -->
-  <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: '@view-transition { navigation: auto; } body > header.bar, body > #page { display: none; }' }));</script>
+  <!-- review/ without a course is the Review tab; a session stays as it was. The tab hides the session's top bar and
+       page from the start, so they never show before shared/toybox.js draws it -->
+  <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: 'body > header.bar, body > #page { display: none; }' }));</script>
   <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-13.1">
   <style>
     :root {
@@ -287,6 +287,9 @@
     if (!params.get('course')) {
       document.body.dataset.page = 'review';
       document.body.dataset.root = '../';
+      // This document carries the session's styles and not the fonts of the course tiles, so the other tabs are
+      // loaded from here, not drawn in place (shared/toybox.js, Tabs in place); they draw this overview in place
+      document.body.dataset.inplace = 'off';
       const bar = document.querySelector('header.bar'); if (bar) bar.remove();
       const pg = document.getElementById('page'); if (pg) pg.outerHTML = '<div id="app"></div>';
       const css = document.createElement('link');
