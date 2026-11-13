@@ -338,13 +338,14 @@
     document.body.classList.add('has-tabbar');
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
-      // The tab lights up under the finger before the next page has loaded
+      // Under the finger the icon only presses in; the highlight moves together with the page (one moment, not two)
+      const lift = () => nav.querySelectorAll('a.tab.press').forEach(x => x.classList.remove('press'));
       nav.addEventListener('pointerdown', e => {
         const a = e.target.closest && e.target.closest('a.tab');
-        if (!a || a.classList.contains('on')) return;
-        nav.querySelectorAll('a.tab.on').forEach(x => x.classList.remove('on'));
-        a.classList.add('on');
+        lift();
+        if (a && !a.classList.contains('on')) a.classList.add('press');
       });
+      ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => nav.addEventListener(t, () => setTimeout(lift, 120)));
       // Keeps the other tab pages on the device (sw.js caches them), so a tap opens them without the network: only
       // those not kept yet, a moment after the page has loaded, so it never competes with the first paint
       const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => {
@@ -356,7 +357,7 @@
       }
     }
     // Back to the real state when the page comes back from the back/forward cache
-    window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => x.classList.toggle('on', x.hasAttribute('aria-current'))); }, { once: true });
+    window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
     return nav;
   }
 
