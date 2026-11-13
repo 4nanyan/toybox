@@ -1,18 +1,18 @@
 """Build the Chinese part goals from chinese/data/src/part-goals.txt.
 
-Writes chinese/data/goals.js (read by the study app) and the PART_GOALS block in shared/toybox.js
-(read by the course and level pages). Run from the repository root: python3 chinese/tools/build_goals.py
+Writes chinese/data/goals.js (read by the study app) and the PART_GOALS block in shared/part-goals.js
+(read by the level pages). Run from the repository root: python3 chinese/tools/build_goals.py
 German (de) is optional: two more texts at the end of a line, "why" and then "can".
 """
 import json, re
 
-SRC, OUT, TB = 'chinese/data/src/part-goals.txt', 'chinese/data/goals.js', 'shared/toybox.js'
+SRC, OUT, TB = 'chinese/data/src/part-goals.txt', 'chinese/data/goals.js', 'shared/part-goals.js'
 LANGS = ['en', 'fr', 'ja', 'ko']
 
 tb = open(TB, encoding='utf-8').read()
-# Part sizes per set, from the catalog: makeParts('chinese/study/', 'zh-hsk1', { words: [51, 50], ... })
+# Part sizes per set, from the catalog (shared/toybox.js): makeParts('chinese/study/', 'zh-hsk1', { words: [51, 50], ... })
 sizes = {}
-for set_id, counts in re.findall(r"makeParts\('chinese/study/', '([a-z0-9-]+)', \{([^}]*)\}", tb):
+for set_id, counts in re.findall(r"makeParts\('chinese/study/', '([a-z0-9-]+)', \{([^}]*)\}", open('shared/toybox.js', encoding='utf-8').read()):
     sizes[set_id] = {k: len(v.split(',')) for k, v in re.findall(r'(\w+): \[([^\]]*)\]', counts)}
 
 goals = {}
