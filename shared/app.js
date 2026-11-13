@@ -389,41 +389,26 @@
     return nav;
   }
 
-  // ---------- Swiping between tabs ----------
-  // A horizontal drag on a tab page moves to the tab beside it, in the order of the bar. The page follows the finger
-  // (only its transform changes, once per frame), the neighbour slides in beside it, and on release it settles on the
-  // neighbour when the drag passed a third of the width or was a flick, else back. At the first and last tab the page
-  // gives a little and springs back. The highlight shows the tab that fills most of the screen.
-  // - Only a sideways start counts (after 8 px, within 45 degrees of level); up and down stays the browser's own
-  //   scrolling. A sideways drag holds the scroll back (non-passive touchmove), so a slanted swipe is not lost.
-  // - Never from the 20 px at the screen edges (the browser's back and forward swipes), the tab bar, a row that
-  //   scrolls sideways, a control with its own gesture (touch-action none, e.g. the arcade's wheel), a text field
-  //   or [data-noswipe], and only where the tab bar shows.
-  // - The page gives: view() the element that moves, active() the tab shown (null: no swipe now), peek(tab) the
-  //   neighbour's picture (a .tb-peek layer with real content; none: a plain stand-in with the tab's name) and
+  // ---------- Sliding between tabs ----------
+  // A tap on a tab slides the page out and the tapped tab's page in from its side of the bar (left or right by the
+  // order of the tabs), in one short move; the highlight changes as the move starts. There is no finger swipe: on the
+  // web it fights the browser's own scrolling and back gesture (tried and removed 2026-11-13).
+  // - The page gives: view() the element that moves, active() the tab shown (null: no slide now), peek(tab) the
+  //   target's picture (a .tb-peek layer with real content; none: a plain stand-in with the tab's name) and
   //   go(tab), which draws the tab in place and returns true, or returns false to have its page loaded.
-  // - Reduced motion: nothing follows the finger; a swipe past the threshold switches at once.
+  // - Reduced motion, a key press or a second tap during the move: no slide, the tab just opens.
   const ORDER = Object.keys(HREF);
   function swipeTabs(nav, o) {
     if (!o) return;
-    const EDGE = 20, SLOP = 8, PASS = 0.2, FLICK = 0.2, MS = 240, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
+    const MS = 220, EASE = 'cubic-bezier(0.22, 0.9, 0.28, 1)';
     const activeNow = () => {
       if (o.active) return o.active();
       const cur = nav.querySelector('a.tab[aria-current]');
       return cur ? ORDER[[...nav.children].indexOf(cur)] : null;
     };
-    let g = null, busy = false, frame = 0;
+    let g = null, busy = false;
     const stand = {};
     const shown = () => !nav.hidden && getComputedStyle(nav).display !== 'none';
-    const blocked = el => {
-      for (let n = el; n && n.nodeType === 1 && n !== document.documentElement; n = n.parentElement) {
-        if (n === nav || /^(INPUT|TEXTAREA|SELECT)$/.test(n.tagName) || n.isContentEditable || n.hasAttribute('data-noswipe')) return true;
-        const cs = getComputedStyle(n);
-        if (cs.touchAction === 'none' || cs.touchAction === 'pan-x') return true;
-        if (/auto|scroll/.test(cs.overflowX) && n.scrollWidth > n.clientWidth + 1) return true;
-      }
-      return false;
-    };
     // The stand-in for a tab whose page has to be loaded: its background, its name where the heading will be, and
     // a few quiet blocks
     const standIn = tab => {
@@ -443,117 +428,38 @@
       document.querySelectorAll('.tb-peek').forEach(el => { el.style.visibility = ''; el.style.transform = ''; el.style.transition = ''; });
       g = null; busy = false;
     };
-    const draw = () => {
-      frame = 0;
-      if (!g || g.state !== 'drag' || g.still) return;
-      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir];
-      const x = to ? Math.max(-g.w, Math.min(g.w, g.dx)) : g.dx * 0.28;
-      put(g.view, x);
-      if (g.peek && g.peekTab !== to) { g.peek.style.visibility = ''; g.peek.style.transform = ''; g.peek = null; }
-      if (to && !g.peek) { g.peek = peekOf(to); g.peekTab = to; g.peek.style.visibility = 'visible'; }
-      if (g.peek) put(g.peek, x + dir * g.w);
-      const lit = to && Math.abs(x) > g.w / 2 ? to : g.from;
-      if (lit !== g.lit) { g.lit = lit; light(lit); }
-    };
-    const settle = commit => {
-      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir], w = g.w, view = g.view, peek = g.peek, from = g.from;
-      const done = () => {
-        if (commit && o.go && o.go(to)) { rest(); return; }
-        if (commit) {
-          // Its page is loaded now; the stand-in stays on the screen until that page shows
-          busy = false; g = null;
-          location.href = ROOT + HREF[to];
-          return;
-        }
-        light(from); rest();
-      };
-      busy = true;
-      if (g.still) { done(); return; }
-      g.state = 'settle';
-      light(commit ? to : from);
+    // Slides to a tab; false when it did not (the caller opens the tab the plain way)
+    const slide = to => {
+      if (busy) return true;
+      const view = o.view(), from = shown() && view ? activeNow() : null;
+      if (!from || from === to || ORDER.indexOf(to) < 0 || calm()) return false;
+      const dir = ORDER.indexOf(to) > ORDER.indexOf(from) ? 1 : -1, w = document.documentElement.clientWidth, peek = peekOf(to);
+      busy = true; g = { view };
+      light(to);
+      put(peek, dir * w); peek.style.visibility = 'visible';
+      view.style.willChange = 'transform';
+      void peek.offsetWidth; // the start position is taken before the move begins
       const t = `transform ${MS}ms ${EASE}`;
-      view.style.transition = t; if (peek) peek.style.transition = t;
-      // The browser draws the last dragged position first, then eases from it
-      requestAnimationFrame(() => {
-        put(view, commit ? -dir * w : 0);
-        if (peek) put(peek, commit ? 0 : dir * w);
-        let over = false;
-        const end = ev => { if (over || (ev && ev.target !== view)) return; over = true; view.removeEventListener('transitionend', end); done(); };
-        view.addEventListener('transitionend', end);
-        setTimeout(end, MS + 80);
-      });
+      view.style.transition = t; peek.style.transition = t;
+      put(view, -dir * w); put(peek, 0);
+      let over = false;
+      const end = ev => {
+        if (over || (ev && ev.target !== view)) return;
+        over = true; view.removeEventListener('transitionend', end);
+        if (o.go && o.go(to)) { rest(); return; }
+        // Its page is loaded now; the stand-in stays on the screen until that page shows
+        busy = false; g = null;
+        location.href = ROOT + HREF[to];
+      };
+      view.addEventListener('transitionend', end);
+      setTimeout(end, MS + 80);
+      return true;
     };
-    // Touch events, not pointer events: Safari starts its own vertical scroll on a slanted drag and then cancels the
-    // pointer, so a swipe that is not perfectly level was lost. Here the direction is decided on the first few pixels
-    // (within 45 degrees of level counts as sideways, as in common swipe libraries) and, once sideways, every move is
-    // held back from scrolling (a non-passive touchmove; Safari honours it until its own scroll has begun). Once the
-    // page has started to scroll up or down, the touch stays a scroll.
-    const start = (x, y, target) => {
-      if (busy) return;
-      const w = document.documentElement.clientWidth;
-      if (x < EDGE || x > w - EDGE) { g = null; return; }
-      g = { x0: x, y0: y, target, state: 'wait', w, dx: 0, track: [] };
-    };
-    const move = (x, y, t, ev) => {
-      if (!g || g.state === 'settle') return;
-      const dx = x - g.x0, dy = y - g.y0;
-      if (g.state === 'wait') {
-        if (dx * dx + dy * dy < SLOP * SLOP) return;
-        const view = o.view(), from = Math.abs(dx) >= Math.abs(dy) && view && shown() ? activeNow() : null;
-        const inside = view && (view.contains(g.target) || g.target === document.body || g.target === document.documentElement);
-        if (!from || !inside || blocked(g.target) || (ev && ev.cancelable === false)) { g = null; return; }
-        Object.assign(g, { state: 'drag', view, from, at: ORDER.indexOf(from), lit: from, start: dx, still: calm() });
-        g.track.push([t, x - dx]); // the touch's first point, so even a three-move flick has a speed
-        if (!g.still) view.style.willChange = 'transform';
-        // A page the swipe may have to load is fetched now if it is not kept yet (sw.js keeps it)
-        [-1, 1].forEach(d => {
-          const tab = ORDER[g.at + d];
-          try { if (tab && window.caches) caches.match(ROOT + HREF[tab]).then(hit => { if (!hit) fetch(ROOT + HREF[tab], { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
-        });
-      }
-      if (ev && ev.cancelable) ev.preventDefault();
-      g.dx = dx; // the whole way from where the finger came down, so no distance is lost to the start
-      g.track.push([t, x]);
-      if (g.track.length > 6) g.track.shift();
-      if (!frame) frame = requestAnimationFrame(draw);
-    };
-    const up = (t, cancelled) => {
-      if (!g) return;
-      if (g.state !== 'drag') { if (g.state === 'wait') g = null; return; }
-      if (frame) { cancelAnimationFrame(frame); draw(); }
-      const dir = g.dx < 0 ? 1 : -1, to = ORDER[g.at + dir];
-      // Speed over the last 100 ms of the drag; with fewer samples there (a quick flick, or a busy first frame), over
-      // the last two samples at least
-      let tr = g.track.filter(p => t - p[0] <= 100);
-      if (tr.length < 2) tr = g.track.slice(-2);
-      const v = tr.length > 1 && tr[tr.length - 1][0] > tr[0][0] ? (tr[tr.length - 1][1] - tr[0][1]) / (tr[tr.length - 1][0] - tr[0][0]) : 0;
-      // Like a native pager: past a fifth of the width, or a flick, or where the finger's speed would carry the page
-      // (its position 200 ms on) past almost half. A touch the browser cancels counts by the same rules (iOS cancels a
-      // touch for its own reasons mid-swipe), so a clear swipe is never thrown back
-      const ahead = g.dx + v * 200, same = v * g.dx >= 0;
-      const commit = !!to && (Math.abs(g.dx) > g.w * PASS || (same && Math.abs(ahead) > g.w * 0.45) || (same && Math.abs(v) > FLICK && Math.abs(g.dx) > 16));
-      settle(commit);
-    };
-    let touchId = null;
-    const find = (list, id) => { for (let i = 0; i < list.length; i++) if (list[i].identifier === id) return list[i]; return null; };
-    document.addEventListener('touchstart', e => {
-      if (e.touches.length !== 1) { if (g && g.state === 'wait') g = null; touchId = null; return; }
-      const p = e.changedTouches[0]; touchId = p.identifier;
-      start(p.clientX, p.clientY, e.target);
-    }, { passive: true });
-    document.addEventListener('touchmove', e => {
-      if (touchId === null || !g) return;
-      const p = find(e.changedTouches, touchId); if (!p) return;
-      move(p.clientX, p.clientY, e.timeStamp, e);
-    }, { passive: false });
-    document.addEventListener('touchend', e => { const p = touchId !== null && find(e.changedTouches, touchId); if (!p) return; touchId = null; up(e.timeStamp, false); }, { passive: true });
-    document.addEventListener('touchcancel', e => { const p = touchId !== null && find(e.changedTouches, touchId); if (!p) return; touchId = null; up(e.timeStamp, true); }, { passive: true });
-    // Pen on a tablet (no touch events for it in some browsers): the same rules through pointer events
-    let penId = null;
-    document.addEventListener('pointerdown', e => { if (e.pointerType !== 'pen' || !e.isPrimary) return; penId = e.pointerId; start(e.clientX, e.clientY, e.target); }, { passive: true });
-    document.addEventListener('pointermove', e => { if (e.pointerId === penId) move(e.clientX, e.clientY, e.timeStamp, null); }, { passive: true });
-    document.addEventListener('pointerup', e => { if (e.pointerId === penId) { penId = null; up(e.timeStamp, false); } }, { passive: true });
-    document.addEventListener('pointercancel', e => { if (e.pointerId === penId) { penId = null; up(e.timeStamp, true); } }, { passive: true });
+    nav.addEventListener('click', e => {
+      if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.detail === 0) return;
+      const a = e.target.closest && e.target.closest('a.tab'), i = a ? [...nav.children].indexOf(a) : -1;
+      if (i >= 0 && slide(ORDER[i])) e.preventDefault();
+    });
     // A page the browser brings back (back after a swipe that loaded another page) is put straight again
     window.addEventListener('pageshow', ev => {
       if (!ev.persisted) return;
@@ -561,8 +467,6 @@
       g = null; rest();
       nav.querySelectorAll('a.tab').forEach(x => x.classList.toggle('on', x.hasAttribute('aria-current')));
     });
-    nav.tbMark = () => { const v = o.view(); if (v) v.classList.add('tb-swipe'); };
-    nav.tbMark();
   }
 
   // ---------- The goal moment: once a day, calm (a ring that closes, a soft chime), no confetti ----------

@@ -36,7 +36,7 @@ This repository is public. Never put personal or sensitive information in it:
   answers, then an .answer-sheet that rises with the feedback, the explanation and Next), so practice fills the
   phone screen without scrolling (long answers become a row of cards to swipe, with numbered circles) and nothing moves when a card is answered; lists and lessons scroll. Keep new
   apps compatible with it and with shared/toybox.js, shared/review.js and shared/cafe.js rather than copying.
-- Tab bar (shared/app.js, app.css): only on browsing pages (Today, Learn, Me, Review overview, course and level pages, arcade lobby); practice, lessons, the level test and arcade rounds stay full screen. A new study app calls `ToyboxApp.opened` on open and `ToyboxApp.answered` per answered card (daily goal, Continue). Today, Learn, Review and Me switch in place and swipe (shared/toybox.js, shared/app.js); a new tab page must be drawable by toybox.js or opt out with `data-inplace="off"`.
+- Tab bar (shared/app.js, app.css): only on browsing pages (Today, Learn, Me, Review overview, course and level pages, arcade lobby); practice, lessons, the level test and arcade rounds stay full screen. A new study app calls `ToyboxApp.opened` on open and `ToyboxApp.answered` per answered card (daily goal, Continue). Today, Learn, Review and Me switch in place with a short slide on a tab tap, no finger swipe (shared/toybox.js, shared/app.js); a new tab page must be drawable by toybox.js or opt out with `data-inplace="off"`.
 - Feel: learning pages are clean, calm and still addictive (every action has weight and a satisfying finish);
   the arcade is dopamine and addictive. Keep the two moods apart.
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
