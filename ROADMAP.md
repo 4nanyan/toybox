@@ -1299,6 +1299,12 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), swipe vs scroll: the tab swipe now reads touch events and decides the direction on the first
+  8 px (within 45 degrees of level is sideways, as common swipe libraries do); a sideways drag then holds the page's
+  scroll back (non-passive touchmove), so a slanted swipe no longer turns into a scroll that cancels it. A flick needs
+  0.3 px/ms (was 0.4) and its speed is taken from at least two samples, so a quick flick right after a page opens
+  counts. Pen input keeps pointer events. Tested in Chromium with CDP touch (level, 30 and 40 degree drags switch;
+  60 and 70 degree drags scroll; the My courses row scrolls without switching); not tried on a real iPhone.
 - 2026-11-13 (UTC), instant tabs and swiping: (1) Today, Learn, Review and Me switch in place (see Tabs in
   place): a tab tap, or any link to one of them, draws the page in the open document with `history.pushState`
   to its real address, no transition, the highlight in the same frame (its 0.2 s background fade is gone); from
