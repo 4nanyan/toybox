@@ -11,7 +11,6 @@
   background: rgba(255, 253, 249, 0.94);
   border-top: 1px solid #e7e1d6;
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', sans-serif;
-  view-transition-name: tabbar;
 }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .tabbar { background: rgba(255, 253, 249, 0.9); -webkit-backdrop-filter: saturate(1.6) blur(16px); backdrop-filter: saturate(1.6) blur(16px); }
@@ -26,7 +25,9 @@
 .tabbar .tab-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tabbar .tab.on { color: #1d1b18; }
 .tabbar .tab.on .tab-ic { background: #ece5d6; }
-.tabbar .tab:active .tab-ic { transform: scale(0.92); }
+.tabbar .tab:active .tab-ic, .tabbar .tab.press .tab-ic { transform: scale(0.88); }
+.tabbar .tab.press { color: #1d1b18; }
+.tabbar.dark .tab.press { color: #fff; }
 .tabbar .tab:focus-visible { outline: 2px solid #1d1b18; outline-offset: -2px; }
 .tabbar .tab-badge {
   position: absolute; top: -3px; left: 30px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
@@ -56,9 +57,7 @@ body.has-tabbar { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
 ::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-new(root) { animation: 120ms ease-out both tb-in; mix-blend-mode: normal; }
 @keyframes tb-in { from { opacity: 0; } }
-/* The tab bar already shows the tapped tab (lit on pointerdown): the new bar replaces the old one at once */
-::view-transition-old(tabbar) { animation: none; opacity: 0; }
-::view-transition-new(tabbar) { animation: none; }
+/* The tab bar is part of the page picture, so its highlight and the page change in the same moment */
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   .tabbar .tab-ic { transition: none; }
