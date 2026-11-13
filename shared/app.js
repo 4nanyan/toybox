@@ -322,8 +322,7 @@
         + `<span class="tab-label">${esc(L.tabs[k])}</span></a>`;
     }).join('');
   }
-  // Puts the tab bar at the end of <body> (or updates it): active is today, learn, review, arcade or me.
-  // opts.inPlace lists the tabs the page switches to without loading a page (shared/toybox.js); the others load one
+  // Puts the tab bar at the end of <body> (or updates it): active is today, learn, review, arcade or me
   function mountTabs(active, opts) {
     opts = opts || {};
     let nav = document.getElementById('tabbar');
@@ -340,15 +339,19 @@
     const html = tabsHtml(active, opts), old = nav.querySelectorAll('a.tab');
     const fresh = document.createElement('div');
     fresh.innerHTML = html;
-    if (old.length && old.length === fresh.children.length) {
+    // Compared with what was written last time, not with the live markup: on zh-Hant shared/hant.js converts the
+    // labels in place, and rewriting a label under the finger would leave the tab looking pressed
+    const src = [...fresh.children].map(a => [a.outerHTML, a.innerHTML]);
+    if (old.length && old.length === src.length && nav.tbSrc) {
       [...fresh.children].forEach((a, i) => {
         const was = old[i];
         was.classList.remove('press');
-        if (was.outerHTML === a.outerHTML) return;
+        if (nav.tbSrc[i][0] === src[i][0]) return;
         ['class', 'href', 'aria-current', 'aria-label'].forEach(k => { if (a.hasAttribute(k)) was.setAttribute(k, a.getAttribute(k)); else was.removeAttribute(k); });
-        if (was.innerHTML !== a.innerHTML) was.innerHTML = a.innerHTML;
+        if (nav.tbSrc[i][1] !== src[i][1]) was.innerHTML = src[i][1];
       });
     } else nav.innerHTML = html;
+    nav.tbSrc = src;
     document.body.classList.add('has-tabbar');
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
@@ -363,12 +366,15 @@
         if (a && !a.classList.contains('on')) a.classList.add('press');
       });
       ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => nav.addEventListener(t, () => setTimeout(lift, 120)));
-      // Keeps the other tab pages on the device (sw.js caches them), so they open without the network, also after a
-      // reload on an address reached by switching in place: only those not kept yet, a moment after the page has
-      // loaded, so it never competes with the first paint
-      const warm = () => nav.querySelectorAll('a.tab:not([aria-current])').forEach(a => {
-        try { caches.match(a.href).then(hit => { if (!hit) fetch(a.href, { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {}
-      });
+      // Keeps every tab page on the device (sw.js caches what is fetched), and the files this page itself loaded
+      // before the service worker took it over (the very first visit), so each tab's address opens without the
+      // network, also after a reload on an address reached by switching in place. Only what is not kept yet, a
+      // moment after the page has loaded, so it never competes with the first paint
+      const keep = url => { try { caches.match(url).then(hit => { if (!hit) fetch(url, { credentials: 'same-origin' }).catch(() => {}); }).catch(() => {}); } catch (err) {} };
+      const warm = () => {
+        nav.querySelectorAll('a.tab').forEach(a => keep(a.href));
+        try { performance.getEntriesByType('resource').forEach(r => { if (r.name.startsWith(ROOT) && !/\/sw\.js/.test(r.name)) keep(r.name); }); } catch (err) {}
+      };
       const later = () => setTimeout(() => (window.requestIdleCallback || (f => f()))(warm, { timeout: 3000 }), 1000);
       if (navigator.serviceWorker && window.caches) {
         const ready = () => { if (document.readyState === 'complete') later(); else window.addEventListener('load', later, { once: true }); };
@@ -378,27 +384,8 @@
       // Back to the real state when the page comes back from the back/forward cache
       window.addEventListener('pageshow', ev => { if (ev.persisted) nav.querySelectorAll('a.tab').forEach(x => { x.classList.remove('press'); x.classList.toggle('on', x.hasAttribute('aria-current')); }); });
     }
-    speculate(nav, opts.inPlace || []);
     return nav;
   }
-  // The tabs that still load a page (the arcade from the learning pages, every tab from the arcade): where the browser
-  // supports Speculation Rules it prepares the page as the finger goes down on its tab ("moderate"), so the tap
-  // only has to show it. Browsers without them ignore this
-  function speculate(nav, inPlace) {
-    try {
-      if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules'))) return;
-      const urls = Object.keys(HREF).filter(k => !inPlace.includes(k)).map(k => ROOT + HREF[k]).filter(u => u !== location.href.split('#')[0]);
-      const rules = JSON.stringify({ prerender: [{ urls, eagerness: 'moderate' }] });
-      let el = document.getElementById('tab-rules');
-      if (el && el.textContent === rules) return;
-      if (el) el.remove();
-      if (!urls.length) return;
-      el = document.createElement('script');
-      el.type = 'speculationrules'; el.id = 'tab-rules'; el.textContent = rules;
-      document.head.appendChild(el);
-    } catch (e) {}
-  }
-
   // ---------- The goal moment: once a day, calm (a ring that closes, a soft chime), no confetti ----------
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function moment(opts) {
