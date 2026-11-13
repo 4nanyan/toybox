@@ -772,6 +772,9 @@
     .lobby { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
     .wheel-wrap { flex: none; }
     .wheel-col { flex: none; height: clamp(230px, 36dvh, 380px); }
+    .wheel .track { top: calc(50% - var(--lift, 0px)); }
+    .lang-tabs::after { content: ''; flex: none; width: var(--tabs-end, 0px); margin-left: -8px; }
+    @media (max-width: 759px) { .wheel { mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); } }
     @media (min-width: 760px) { .wheel-col { flex: 1.2 1 0; min-width: 0; height: 400px; } }
     body:has(#lobby[hidden]) .tabbar, .tabbar[hidden] { display: none; }
     .chal { flex: none; position: relative; overflow: hidden; display: grid; gap: 2px; margin: 4px 0 10px; padding: 18px 18px 16px; border-radius: 24px;
@@ -1858,9 +1861,7 @@
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
       $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
-      // The chosen course's tab in view (today's challenge can switch to a course whose tab is off to the side)
-      { const tb = $('tabs'), on = tb.querySelector('[aria-selected="true"]');
-        if (on) { const a = tb.getBoundingClientRect(), r = on.getBoundingClientRect(); if (r.left < a.left || r.right > a.right) tb.scrollLeft += r.left - a.left - 8; } }
+      alignTabs();
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
         $('detail').innerHTML = `
@@ -1917,8 +1918,33 @@
       const w = $('wheel'), h = w.clientHeight;
       if (!h) return;
       const step = Math.max(52, Math.min(84, Math.round(h / 5)));
+      const cardH = Math.min(76, step - 8);
       w.style.setProperty('--step', step + 'px');
-      w.style.setProperty('--card-h', Math.min(76, step - 8) + 'px');
+      w.style.setProperty('--card-h', cardH + 'px');
+      // In the scrolling phone lobby the wheel starts right under the stat tiles: the first pack (or stage) sits at
+      // the top instead of the middle, and later ones keep one card above them; wide screens keep the centred wheel
+      const sel = w.querySelector('.track.sel'), i = sel ? Number(sel.dataset.track) || 0 : 0;
+      const lift = matchMedia('(max-width: 759px)').matches ? Math.max(0, h / 2 - 12 - cardH / 2 - Math.min(i, 1) * step) : 0;
+      w.style.setProperty('--lift', Math.round(lift) + 'px');
+    }
+    // Course tabs: the chosen tab fully in view with a small gutter on its left and no tab cut at the left edge
+    // (the row starts at a tab's left edge); only when the chosen course changes or its tab is out of view
+    let tabsFor = -1;
+    function alignTabs() {
+      const tb = $('tabs'), tabs = [...tb.querySelectorAll('.lang-tab')], on = tabs[view.course];
+      if (!on || !tb.clientWidth) return;
+      const a = tb.getBoundingClientRect(), r = on.getBoundingClientRect();
+      if (tabsFor === view.course && r.left >= a.left && r.right <= a.right) return;
+      tabsFor = view.course;
+      const GUTTER = 2, leftOf = el => el.getBoundingClientRect().left - a.left + tb.scrollLeft;
+      const right = leftOf(on) + on.offsetWidth;
+      // the least scroll that starts at a tab and shows the chosen one whole; the row gets room at its end if needed
+      let to = 0;
+      for (let j = 1; j <= view.course && right - to > tb.clientWidth; j++) to = leftOf(tabs[j]) - GUTTER;
+      tb.style.setProperty('--tabs-end', '0px');
+      const short = to - (tb.scrollWidth - tb.clientWidth);
+      if (short > 0) tb.style.setProperty('--tabs-end', `${Math.ceil(short)}px`);
+      tb.scrollLeft = Math.max(0, to);
     }
     window.addEventListener('resize', sizeWheel);
     function moveTrack(d) {

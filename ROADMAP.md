@@ -100,7 +100,9 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
 - **Arcade lobby**: header with the neon ARCADE logo and the level chip (Lv and ★ n/4: the three missions and today's
   challenge), course tabs (Latin first alphabetically, then other scripts), then **Today's challenge** and three
   stat tiles (best rank, max combo, play days in a row from `arcade-days-v1`, seeded once from the record dates), then
-  the pack wheel and play modes as before; the lobby scrolls and the wheel keeps a fixed height. Today's challenge:
+  the pack wheel and play modes as before; the lobby scrolls and the wheel keeps a fixed height. On phones the wheel
+  starts right under the stat tiles (the first pack at the top, later ones with one card above), and the course tab
+  row starts at a tab edge with the chosen tab whole (room is added at the end of the row when needed). Today's challenge:
   one a day, the same rule for everyone (FNV-1a of the ISO date picks the kind, combo, rank or accuracy in the
   60-second mode, and which of the player's packs: those already played, or the first pack of each course shown);
   the difficulty is the hardest with a 60-second record on that pack; the target sits just above the player's best
