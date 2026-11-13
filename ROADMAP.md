@@ -1299,6 +1299,11 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-13 (UTC), easier tab swipes (owner: swipes sprang back too often): a swipe now switches past a fifth of the
+  width (was a third), on a flick of 0.2 px/ms over at least 16 px, or when its speed would carry the page past 45 %
+  within 200 ms; the distance counts from where the finger came down (none lost to the first 8 px); a touch the
+  browser cancels mid-swipe is judged by the same rules instead of springing back. Steep drags still only scroll.
+  Chromium CDP touch tests pass; not tried on a real iPhone.
 - 2026-11-13 (UTC), swipe vs scroll: the tab swipe now reads touch events and decides the direction on the first
   8 px (within 45 degrees of level is sideways, as common swipe libraries do); a sideways drag then holds the page's
   scroll back (non-passive touchmove), so a slanted swipe no longer turns into a scroll that cancels it. A flick needs
