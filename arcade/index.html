@@ -735,7 +735,10 @@
     /* Boxes whose text changes during play keep their layout to themselves */
     .hud .score, .note.target, .astrip, .lane.pad { contain: layout style; }
     /* A press counts from the judgement line down (arcade.js): no scrolling, zooming or text selection under a finger */
-    .game.rush .stage { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    /* The whole round: no double-tap or pinch zoom, no text selection and no long-press menu (Look Up, Copy) under
+       fast fingers. Elsewhere in the arcade a double tap does not zoom either; scrolling and pinching still work */
+    body { touch-action: manipulation; }
+    .game, .game * { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
     .pace b { display: inline-block; min-width: 6ch; text-align: center; }
     /* Pads: the near end of each lane. A light on the top edge, and a glow (drawn once; only its opacity moves)
        that flashes with a hit on the lane, red when the press was wrong or met nothing */
@@ -879,6 +882,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-14.10"></script>
+  <script src="arcade.js?v=2026-11-14.11"></script>
 </body>
 </html>
