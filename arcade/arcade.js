@@ -386,29 +386,20 @@
         o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
         this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
       },
-      // A neon sign coming on (the neonOn keyframes, 0.75 s), kept quiet: one smooth "wooom" that swells and glides up
-      // to its pitch as the sign lights, with a slow waver (a 5 Hz vibrato), then fades. A hum around 176 Hz (two saws
-      // a little apart, so they beat slowly, low-passed), high enough for a phone speaker. The saws give it an edge
-      // while it rises and leave before the tail, which is two sine tones: a low saw fading out on a phone speaker is
-      // heard as a rasp. The owner's ear, over seven versions: no clicks, buzz, crackle, stutter or loud start, not
-      // too low
-      neon() {
+      // A neon sign being written in light (see SIGNS): one soft glass note for each stroke as the light starts down
+      // it, climbing the minor pentatonic scale in the pack's key, so each sign has its own little run; then, as the
+      // whole sign swells, an open fifth an octave up that rings out. Pure tones only (a sine with a faint overtone
+      // above it): nothing buzzes, clicks or crackles. Calm mode: only the closing fifth, softer
+      neon(strokes) {
         if (!this.ok()) return;
-        const c = this.ctx, t = c.currentTime + 0.01, k = prefs.calm ? 0.5 : 1, LIT = 0.338, END = 1.3;
-        const gate = c.createGain(); gate.gain.setValueAtTime(0.0001, t);
-        gate.gain.setTargetAtTime(0.85, t, 0.12); gate.gain.setTargetAtTime(0.55, t + 0.5, 0.15); gate.gain.setTargetAtTime(0.0001, t + 0.8, 0.16);
-        const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 1; lp.frequency.setValueAtTime(500, t); lp.frequency.setTargetAtTime(1500, t + 0.1, 0.12);
-        const out = c.createGain(); out.gain.value = 0.06 * k;
-        lp.connect(gate).connect(out).connect(this.out);
-        const lfo = c.createOscillator(), depth = c.createGain(); lfo.frequency.value = 5; depth.gain.value = 3;
-        lfo.connect(depth); lfo.start(t); lfo.stop(t + END);
-        [[176, 'sawtooth', 0.8, true], [178.2, 'sawtooth', 0.8, true], [352, 'sine', 0.9, false], [528, 'sine', 0.3, false]].forEach(([f, type, v, edge]) => {
-          const o = c.createOscillator(), g = c.createGain(); o.type = type; g.gain.setValueAtTime(v, t);
-          if (edge) g.gain.setTargetAtTime(0.0001, t + 0.55, 0.06);
-          o.frequency.setValueAtTime(f * 0.7, t); o.frequency.setTargetAtTime(f, t, LIT / 3);
-          depth.connect(o.detune);
-          o.connect(g).connect(lp); o.start(t); o.stop(t + END);
-        });
+        const t = this.ctx.currentTime + 0.01, k = prefs.calm ? 0.6 : 1, base = 440 * Math.pow(2, Music.key().shift / 12);
+        const PENTA = [0, 3, 5, 7, 10, 12, 15, 17], n = prefs.calm ? 0 : Math.min(strokes || 0, PENTA.length), step = SIGN_STEP / 1000;
+        for (let i = 0; i < n; i++) {
+          const f = base * Math.pow(2, PENTA[i] / 12), at = t + i * step;
+          this.tone(f, at, 0.2, 0.1, 'sine'); this.tone(f * 2.76, at, 0.09, 0.012, 'sine');
+        }
+        const end = t + n * step + 0.14;
+        [2, 3].forEach((m, i) => this.tone(base * m, end, 0.7, (i ? 0.045 : 0.08) * k, 'sine'));
       },
       // A short "click" for each step of the wheel (drrrr when dragged)
       tick(high) {
@@ -1116,25 +1107,31 @@
     }
     // Course chips are neon signs (2026-11-14): each course is named the way its own speakers name it, as one sign:
     // EN, ES, FR (their own two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as Hunminjeongeum wrote it,
-    // with arae-a). Each is drawn here from a centre line (no font): ᄒᆞᆫ as one bent tube, the others as hollow tubes, lit in the theme's colour like the
-    // rest of the arcade: unlit glass when not picked; picked, a near-white core with the theme's glow and a soft pool
-    // of light on the wall behind it. A chip picked by a tap flickers on with a starter's clicks and a hum
-    let igniteCourse = -1;
+    // with arae-a). Each is drawn here from centre lines, one per stroke (no font): ᄒᆞᆫ as one bent tube, the others
+    // as hollow tubes (the strokes drawn wide with the same strokes drawn narrow cut out through a mask, so the
+    // inside is empty and the glow follows the walls). They take the theme's colour like the rest of the arcade:
+    // unlit glass when not picked; picked, a near-white tube with the theme's glow and a pool of light behind it.
+    // Picking one by a tap writes it in light: the light runs along each stroke, one stroke starting just after
+    // another (SIGN_STEP apart), a soft note for each (Audio.neon), then the whole sign swells once and settles;
+    // the sign left behind fades out like an afterglow. Calm mode and reduced motion: it simply comes on
+    let igniteCourse = -1, dyingCourse = -1;
+    const SIGN_STEP = 45; // ms between the starts of two strokes
     const SIGNS = {
-      english: 'M12 24H40M12 24V76H40M12 50H35M56 76V24L88 76V24',
-      spanish: 'M12 24H40M12 24V76H40M12 50H35M87 32Q83 24 72 24Q57 24 57 37Q57 47 72 50Q88 53 88 64Q88 76 72 76Q60 76 55 68',
+      english: 'M12 24V76M12 24H40M12 50H35M12 76H40M56 76V24L88 76V24',
+      spanish: 'M12 24V76M12 24H40M12 50H35M12 76H40M87 32Q83 24 72 24Q57 24 57 37Q57 47 72 50Q88 53 88 64Q88 76 72 76Q60 76 55 68',
       french: 'M14 24V76M14 24H42M14 49H37M58 76V24H74Q88 24 88 37Q88 50 74 50H58M72 50L88 76',
       chinese: 'M14 20L22 27M10 44L19 51M9 84L23 62M38 24H82Q77 58 42 86M50 38Q62 68 91 85',
-      japanese: 'M28 14H72V86H28ZM28 50H72',
-      korean: 'M50 4V13M14 20H86M36 37a14 14 0 1 0 28 0a14 14 0 1 0-28 0M50 61h0M18 69V90H86'
+      japanese: 'M28 14V86M28 14H72V86M28 50H72M28 86H72',
+      korean: 'M50 4V13M14 20H86M36 37a14 14 0 1 0 28 0a14 14 0 1 0-28 0M50 60.5v1M18 69V90H86'
     };
-    // ᄒᆞᆫ is one tube; the others are hollow tubes (owner: as single tubes they looked thin and odd): the path stroked
-    // wide, with the same path stroked narrow cut out through a mask, so the inside is empty and the glow follows the
-    // walls only
     const HOLLOW = new Set(['english', 'spanish', 'french', 'chinese', 'japanese']);
-    const neonGlyph = x => (HOLLOW.has(x.id)
-      ? `<svg viewBox="0 0 100 100" class="sign hollow"><mask id="sign-${x.id}" maskUnits="userSpaceOnUse" x="-12" y="-12" width="124" height="124"><rect x="-12" y="-12" width="124" height="124" fill="#fff"/><path class="cut" d="${SIGNS[x.id]}"/></mask><path d="${SIGNS[x.id]}" mask="url(#sign-${x.id})"/></svg>`
-      : `<svg viewBox="0 0 100 100" class="sign"><path d="${SIGNS[x.id] || ''}"/></svg>`);
+    const strokesOf = id => (SIGNS[id] || '').split(/(?=M)/);
+    // lit: the tube drawn again in light on top, stroke by stroke (pathLength 1, so the same dash values draw any stroke)
+    const neonGlyph = (x, lit) => {
+      const d = SIGNS[x.id] || '', hollow = HOLLOW.has(x.id);
+      const body = `<path class="dim" d="${d}"/>${lit ? `<g class="lit">${strokesOf(x.id).map((p, i) => `<path d="${p}" pathLength="1" style="--d:${i * SIGN_STEP}ms"/>`).join('')}</g>` : ''}`;
+      return `<svg viewBox="0 0 100 100" class="sign${hollow ? ' hollow' : ''}">${hollow ? `<mask id="sign-${x.id}" maskUnits="userSpaceOnUse" x="-12" y="-12" width="124" height="124"><rect x="-12" y="-12" width="124" height="124" fill="#fff"/><path class="cut" d="${d}"/></mask><g mask="url(#sign-${x.id})">${body}</g>` : body}</svg>`;
+    };
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
@@ -1146,8 +1143,11 @@
       // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
-      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab${i === view.course && igniteCourse === i ? ' ignite' : ''}" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}"><span class="lt-g" aria-hidden="true">${neonGlyph(x)}</span></button>`).join('');
-      igniteCourse = -1;
+      $('tabs').innerHTML = COURSES.map((x, i) => {
+        const on = i === view.course, state = on && igniteCourse === i ? ' ignite' : !on && dyingCourse === i ? ' dying' : '';
+        return `<button type="button" class="lang-tab${state}" role="tab" aria-selected="${on}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}" style="--bloom:${strokesOf(x.id).length * SIGN_STEP + 140}ms"><span class="lt-g" aria-hidden="true">${neonGlyph(x, on || state === ' dying')}</span></button>`;
+      }).join('');
+      igniteCourse = dyingCourse = -1;
       alignTabs();
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
@@ -2881,7 +2881,7 @@
     document.addEventListener('click', e => {
       if (e.target.closest('#chal-go')) { startChallenge(); return; }
       const tab = e.target.closest('[data-course]');
-      if (tab) { if (Number(tab.dataset.course) !== view.course) { igniteCourse = Number(tab.dataset.course); Audio.neon(); } view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
+      if (tab) { const to = Number(tab.dataset.course), fresh = to !== view.course; if (fresh) { dyingCourse = view.course; igniteCourse = to; } view.course = to; if (fresh) Audio.neon(strokesOf(COURSES[to].id).length); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
       const lf = e.target.closest('[data-life]');
