@@ -2269,11 +2269,12 @@
     // ---------- The rhythm chart around the questions ----------
     // Plain tap notes on the beat and off it, hold notes and two-lane chords, more of them on harder levels. Densities
     // are tuned by feel (no standard exists); EASY keeps to a few taps. flick: share of single taps that are flicks;
-    // slide: chance that a note starts a slide (when one fits); slide2: share of slides that take two steps
-    const FILL = { EASY: { on: 0.25, off: 0, hold: 0, chord: 0, flick: 0, slide: 0, slide2: 0 },
-      NORMAL: { on: 0.4, off: 0.1, hold: 0.08, chord: 0, flick: 0.14, slide: 0, slide2: 0 },
-      HARD: { on: 0.5, off: 0.25, hold: 0.12, chord: 0.1, flick: 0.14, slide: 0.08, slide2: 0 },
-      EXTREME: { on: 0.6, off: 0.4, hold: 0.15, chord: 0.2, flick: 0.18, slide: 0.3, slide2: 0.4 } };
+    // slide: chance that a note starts a slide (when one fits); slide2: share of slides that go on for two or three
+    // steps; hold2: share of long notes that come as a pair, one for each thumb
+    const FILL = { EASY: { on: 0.25, off: 0, hold: 0, hold2: 0, chord: 0, flick: 0, slide: 0, slide2: 0 },
+      NORMAL: { on: 0.4, off: 0.1, hold: 0.08, hold2: 0, chord: 0, flick: 0.14, slide: 0, slide2: 0 },
+      HARD: { on: 0.5, off: 0.25, hold: 0.12, hold2: 0.25, chord: 0.1, flick: 0.14, slide: 0.08, slide2: 0.25 },
+      EXTREME: { on: 0.6, off: 0.4, hold: 0.15, hold2: 0.4, chord: 0.2, flick: 0.18, slide: 0.3, slide2: 0.4 } };
     const laneBusy = (lane, t0, t1) => G.rnotes.some(n => !n.done && n.lane === lane && n.arrive < t1 && (n.tail || n.arrive) > t0);
     // No chart note near the moment a question bar lands (a bar already falling, or the next one, planned)
     const nearQuestion = (t0, t1) => { const pad = beatMsAt(t0) * 0.6;
@@ -2304,30 +2305,39 @@
         if (slidesOver(t - pad, t + pad)) continue;
         const free = shuffle([0, 1, 2, 3]).filter(l => !laneBusy(l, t - pad, t + pad));
         if (!free.length) continue;
-        // Playable with two thumbs: never more than two notes to press at once. While a long note is held only
-        // single taps come (no chord, no second long note); a long note starts only when no other is held
-        const holding = holdsOver(t - pad, t + pad);
-        if (holding >= 2) continue;
-        if (!holding && Math.random() < F.slide) {
-          // A slide: one step over 2 beats or, on EXTREME, sometimes two steps the same way over 2 beats (a sweep
-          // across three lanes); only with no other note anywhere from just before it to just after it. If it does
-          // not fit here, a plain note is tried instead
-          const two = Math.random() < F.slide2, len = timeOf(hb + 2) - t, l0 = free[0];
-          const dirs = [-1, 1].filter(d => l0 + d * (two ? 2 : 1) >= 0 && l0 + d * (two ? 2 : 1) <= 3), d = dirs[Math.floor(Math.random() * dirs.length)];
-          if (d !== undefined && !notesOver(t - pad, t + len + pad) && !nearQuestion(t, t + len)) {
-            const path = two ? [l0, l0 + d, l0 + 2 * d] : [l0, l0 + d];
-            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: bm / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, done: false });
+        // Playable with two thumbs on an upright phone (the owner's play test, 2026-11-14): while a long note or a
+        // slide is held nothing else comes, no tap, no flick, no chord (a hand that holds cannot reach across, and a
+        // tap in between broke the hold more often than not). What may come together is two long notes that start
+        // and end at once, one for each thumb (one in lanes 1-2, one in lanes 3-4)
+        if (holdsOver(t - pad, t + pad)) continue;
+        if (Math.random() < F.slide) {
+          // A slide: one beat in each lane, one step to a neighbouring lane at a time; a share of them (slide2) go on
+          // for two or three steps and may turn back (a zigzag). Only with no other note anywhere from just before
+          // it to just after it. If it does not fit here, a plain note is tried instead
+          const l0 = free[0], path = [l0], steps = Math.random() < F.slide2 ? 2 + Math.floor(Math.random() * 2) : 1;
+          for (let i = 0; i < steps; i++) { const at = path[path.length - 1], dirs = [-1, 1].filter(d => at + d >= 0 && at + d <= 3); path.push(at + dirs[Math.floor(Math.random() * dirs.length)]); }
+          // (a beat per lane where that fits between two question bars; on EXTREME a longer path may instead be
+          // swept in two beats, as its three-lane sweep always was)
+          const fits = beats => { const len = timeOf(hb + beats) - t; return !notesOver(t - pad, t + len + pad) && !nearQuestion(t, t + len) ? len : 0; };
+          const len = fits(path.length) || (G.diff === 'EXTREME' && path.length > 2 ? fits(2) : 0);
+          if (len) {
+            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: len / path.length / 2, born: t - G.fallMs, arrive: t, tail: t + len, done: false });
             continue;
           }
         }
-        const hold = !holding && Math.random() < F.hold;
+        const hold = Math.random() < F.hold;
         const len = hold ? timeOf(hb + (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1)) - t : 0;
-        if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len) || holdsOver(t - pad, t + len + pad) || tapsOver(t + bm * 0.25, t + len + pad) > 0)) continue;
-        // A flick: a single note (no chord, no long note held meanwhile), its lane free for a beat either side so the
-        // finger is back down in time, and never two flicks within a beat
-        const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - bm, t + bm) && !flicksOver(t - bm, t + bm) && !tapsOver(t - 1, t + 1);
+        // A long note needs its whole length free of every other note and of question bars
+        if (hold && (notesOver(t - pad, t + len + pad) || nearQuestion(t, t + len))) continue;
+        // A flick: a single note, its lane free for a beat either side so the finger is back down in time, and never
+        // two flicks within a beat
+        const flick = !hold && Math.random() < F.flick && !laneBusy(free[0], t - bm, t + bm) && !flicksOver(t - bm, t + bm) && !tapsOver(t - 1, t + 1);
         G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, done: false });
-        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord * dens) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
+        if (hold) {
+          // The second long note of a pair: the other thumb's side
+          const other = free.find(l => (l < 2) !== (free[0] < 2));
+          if (other != null && Math.random() < F.hold2) G.rnotes.push({ kind: 'hold', lane: other, born: t - G.fallMs, arrive: t, tail: t + len, flick: false, done: false });
+        } else if (!flick && free[1] != null && Math.random() < F.chord * dens) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
       }
     }
     function rushTap(lane, at, ptrId, ptrY) {
