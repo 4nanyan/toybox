@@ -706,7 +706,9 @@ the arcade. No box around them (the owner found the tall boxes distracting): unl
 near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with an
 quiet, low, warm hum like an energy blade (two saws about 88 Hz a little apart, low-passed): it wavers in loudness
 and pitch while the sign flickers, then swells a little, rises to pitch and opens up as the tube stays lit, and
-fades (owner, by ear, over five versions: no clicks, no buzz, no crackle, no loud start) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
+fades on two sine tones (owner, by ear, over six versions: no clicks, no buzz, no crackle, no loud start; the
+"crackle at the end" the owner still heard was the low saws fading out, heard on a phone speaker as a rasp, so the
+saws now leave before the tail) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
 (W3C internationalisation guidance). The dice button beside them has no box either; it glows behind while it rolls. Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
 course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 

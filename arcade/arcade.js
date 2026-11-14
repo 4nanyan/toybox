@@ -398,10 +398,14 @@
         gate.gain.cancelScheduledValues(t + LIT); gate.gain.setTargetAtTime(0.8, t + LIT, 0.06);
         gate.gain.setTargetAtTime(0.55, t + 0.6, 0.15); gate.gain.setTargetAtTime(0.0001, t + 0.85, 0.16);
         const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 1.2; lp.frequency.setValueAtTime(260, t); lp.frequency.setTargetAtTime(720, t + LIT, 0.08);
-        const out = c.createGain(); out.gain.value = 0.075 * k;
+        const out = c.createGain(); out.gain.value = 0.06 * k;
         lp.connect(gate).connect(out).connect(this.out);
-        [[88, 'sawtooth', 1], [89.4, 'sawtooth', 1], [176, 'sine', 0.6]].forEach(([f, type, v]) => {
-          const o = c.createOscillator(), g = c.createGain(); o.type = type; g.gain.value = v;
+        // The saws give the blade its edge while it comes on and leave before the tail: a low saw fading out on a
+        // phone speaker (which cannot play 88 Hz, only its overtones) is heard as a rasp, a "crackle" at the end.
+        // The fade-out itself is two sine tones
+        [[88, 'sawtooth', 1, true], [89.4, 'sawtooth', 1, true], [176, 'sine', 0.9, false], [264, 'sine', 0.35, false]].forEach(([f, type, v, edge]) => {
+          const o = c.createOscillator(), g = c.createGain(); o.type = type; g.gain.setValueAtTime(v, t);
+          if (edge) g.gain.setTargetAtTime(0.0001, t + 0.55, 0.06);
           o.frequency.setValueAtTime(f * 0.86, t);
           for (let a = 0.03; a < LIT; a += 0.06) o.frequency.setTargetAtTime(f * (0.84 + 0.08 * r()), t + a, 0.03);
           o.frequency.setTargetAtTime(f, t + LIT, 0.07);
