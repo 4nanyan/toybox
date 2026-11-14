@@ -692,6 +692,17 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### Course chips as neon signs (2026-11-14, UTC; live)
+Owner: the course row is important and plain letters felt flat; chose neon signs from three mock-ups (cartridges,
+records, neon), glyph only, hollow tubes, flicker on with a sound. Each course has its own tube colour (`NEON` in
+arcade/arcade.js). Aa, Ññ, Éé are outlined letters; 中, あ and 한 are drawn as tubes (`TUBES`: one path stroked wide
+with the same path stroked narrow masked out, so they are hollow and the glow follows the walls), because the site's
+fonts drew 中 and 한 as brush strokes (owner: 한 looked like Hunminjeongeum) and an outlined あ filled in. Picked: the
+tube lit near white with a glow in its colour; a tap flickers it on over 0.75 s with starter clicks and a hum (calm
+mode and reduced motion: it simply comes on). No flags: a language is not a country (W3C internationalisation
+guidance). Checked in Chromium at 390 and 320 px (no overflow, names kept as labels for screen readers); the sound
+is not heard by anyone yet, Safari not tested.
+
 ### Long notes for two thumbs on an upright phone (2026-11-14, UTC; live)
 Owner's play test on a phone: with the phone upright there is no room for fingers to cross, and a tap arriving
 while a long note is held broke the hold far too often. Chart rules now (`chartFill`):

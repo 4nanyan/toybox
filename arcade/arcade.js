@@ -382,6 +382,15 @@
         o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
         this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
       },
+      // A neon sign coming on: a few clicks of the starter as it flickers, then the hum of the lit tube fading out
+      neon() {
+        if (!this.ok()) return;
+        const t = this.ctx.currentTime, k = prefs.calm ? 0.5 : 1;
+        [0, 0.07, 0.16, 0.28].forEach((d, i) => this.noise(t + d, 0.014, (0.1 + 0.03 * i) * k, 'bandpass', 2600 + 500 * i));
+        const o = this.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = 120;
+        const f = this.ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 480; f.Q.value = 3;
+        o.connect(f); this.env(f, t + 0.28, 0.07 * k, 0.55); o.start(t + 0.28); o.stop(t + 0.86);
+      },
       // A short "click" for each step of the wheel (drrrr when dragged)
       tick(high) {
         if (!this.ok()) return;
@@ -1086,6 +1095,21 @@
         </div>
         <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
+    // Course chips are neon signs (2026-11-14): each course has its own tube colour (h; hl: the lit tube, near white).
+    // Latin glyphs are letters drawn as outlines; 中, あ and 한 are drawn here as tubes (one path stroked wide, with the
+    // same path stroked narrow cut out of it, so the tube is hollow like the outlined letters), because the fonts the site has drew them as brush strokes (and an outlined あ filled in). A chip picked by a tap flickers on
+    let igniteCourse = -1;
+    const NEON = {
+      english: { h: '#3d8bff', hl: '#d6e6ff' }, spanish: { h: '#ff5a4e', hl: '#ffe0dc' }, french: { h: '#a07bff', hl: '#ece4ff' },
+      chinese: { h: '#ff8a3d', hl: '#ffe6d2' }, japanese: { h: '#ff5fa8', hl: '#ffe0ef' }, korean: { h: '#22d3b6', hl: '#d4fff6' }
+    };
+    const TUBES = {
+      chinese: 'M20 28H80V66H20ZM50 8V92',
+      japanese: 'M22 30Q48 28 74 26M44 12Q42 54 60 88M68 42Q52 72 32 76Q16 78 22 62Q32 46 62 47Q84 50 82 69Q80 85 60 89',
+      korean: 'M22 10H38M10 24H50M18 44a12 12 0 1 0 24 0a12 12 0 1 0-24 0M68 8V60M68 34H84M20 70V90H84'
+    };
+    // (the narrow stroke cuts the wide one through a mask, so the inside is empty and the glow follows the walls only)
+    const neonGlyph = x => (TUBES[x.id] ? `<svg viewBox="0 0 100 100" class="tube"><mask id="tube-${x.id}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path class="ti" d="${TUBES[x.id]}"/></mask><path class="to" d="${TUBES[x.id]}" mask="url(#tube-${x.id})"/></svg>` : esc(x.glyph));
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
@@ -1097,7 +1121,8 @@
       // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
-      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}"><span class="lt-g" aria-hidden="true">${esc(x.glyph)}</span><span class="lt-n">${esc(x.name)}</span></button>`).join('');
+      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab${i === view.course && igniteCourse === i ? ' ignite' : ''}" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}" style="--h:${(NEON[x.id] || NEON.english).h};--hl:${(NEON[x.id] || NEON.english).hl}"><span class="lt-g${TUBES[x.id] ? ' lt-t' : ''}" aria-hidden="true">${neonGlyph(x)}</span></button>`).join('');
+      igniteCourse = -1;
       alignTabs();
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
@@ -2831,7 +2856,7 @@
     document.addEventListener('click', e => {
       if (e.target.closest('#chal-go')) { startChallenge(); return; }
       const tab = e.target.closest('[data-course]');
-      if (tab) { view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
+      if (tab) { if (Number(tab.dataset.course) !== view.course) { igniteCourse = Number(tab.dataset.course); Audio.neon(); } view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
       const lf = e.target.closest('[data-life]');
