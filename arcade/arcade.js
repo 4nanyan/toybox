@@ -382,14 +382,35 @@
         o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
         this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
       },
-      // A neon sign coming on: a few clicks of the starter as it flickers, then the hum of the lit tube fading out
+      // A neon sign coming on, in time with its flicker (the neonOn keyframes, 0.75 s): each time the tube catches
+      // there is a burst of electric buzz (a 120 Hz saw, mains hum, clipped hard and band-passed: the "zzzt") with
+      // the crackle of the arc on top (sparse random pops); between bursts it is dark and silent; at the end it
+      // stays lit and the buzz settles into a quiet hum that fades out
       neon() {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime, k = prefs.calm ? 0.5 : 1;
-        [0, 0.07, 0.16, 0.28].forEach((d, i) => this.noise(t + d, 0.014, (0.1 + 0.03 * i) * k, 'bandpass', 2600 + 500 * i));
-        const o = this.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = 120;
-        const f = this.ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 480; f.Q.value = 3;
-        o.connect(f); this.env(f, t + 0.28, 0.07 * k, 0.55); o.start(t + 0.28); o.stop(t + 0.86);
+        const c = this.ctx, t = c.currentTime + 0.01, k = prefs.calm ? 0.5 : 1;
+        if (!this.crackleBuf) {
+          const n = Math.floor(c.sampleRate * 0.9), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0);
+          for (let i = 0; i < n; i++) if (Math.random() < 0.0016) { const len = 20 + Math.floor(Math.random() * 120), a = 0.4 + Math.random() * 0.6; for (let j = 0; j < len && i + j < n; j++) d[i + j] += (Math.random() * 2 - 1) * a * (1 - j / len); }
+          this.crackleBuf = b;
+          const curve = new Float32Array(256); for (let i = 0; i < 256; i++) { const x = i / 127.5 - 1; curve[i] = Math.max(-0.6, Math.min(0.6, x * 3)); }
+          this.clipCurve = curve;
+        }
+        const gate = c.createGain(); gate.gain.setValueAtTime(0, t);
+        // on/off moments of the flicker (seconds), then lit for good from 0.34 s
+        [[0, 0.035, 1], [0.068, 0.112, 0.8], [0.13, 0.15, 0.5], [0.203, 0.24, 1]].forEach(([a, b, v]) => { gate.gain.setValueAtTime(v, t + a); gate.gain.setValueAtTime(0, t + b); });
+        gate.gain.setValueAtTime(1, t + 0.338); gate.gain.setTargetAtTime(0.35, t + 0.42, 0.12); gate.gain.setTargetAtTime(0.0001, t + 0.75, 0.15);
+        const out = c.createGain(); out.gain.value = 0.16 * k; gate.connect(out).connect(this.out);
+        const saw = c.createOscillator(); saw.type = 'sawtooth'; saw.frequency.value = 120;
+        const sh = c.createWaveShaper(); sh.curve = this.clipCurve;
+        const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1400; bp.Q.value = 0.8;
+        saw.connect(sh).connect(bp).connect(gate);
+        const hum = c.createOscillator(); hum.type = 'triangle'; hum.frequency.value = 240;
+        const hg = c.createGain(); hg.gain.value = 0.35; hum.connect(hg).connect(gate);
+        const cr = c.createBufferSource(); cr.buffer = this.crackleBuf;
+        const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 2500;
+        const cg = c.createGain(); cg.gain.value = 1.6; cr.connect(hp).connect(cg).connect(gate);
+        [saw, hum, cr].forEach(n => { n.start(t); n.stop(t + 1.4); });
       },
       // A short "click" for each step of the wheel (drrrr when dragged)
       tick(high) {
