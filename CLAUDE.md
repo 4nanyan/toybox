@@ -28,6 +28,10 @@ This repository is public. Never put personal or sensitive information in it:
   (japanese/, chinese/, korean/, english/, french/, spanish/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
+- Courses follow word frequency and what learners can do, not exams (owner, 2026-11-14): levels are filled by
+  frequency bands (most frequent first), exam names are to be taken out of the pages, and steps that research shows
+  give little for the effort are not built (idiom-only steps, a work-only step in the main path). Plan in ROADMAP.md,
+  "Every course to reading level, without exam names". Ids and storage keys of live steps never change.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
