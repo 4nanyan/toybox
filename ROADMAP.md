@@ -592,6 +592,39 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     missions a day (local calendar day, the same three all day) from: finish 3 runs, 30 combo, 20 PERFECT
     in one run, finish a lane rush, S rank or better, 3 gold cards, full combo a stage.
   - The result screen fits one phone screen (compact under 820 px height) with an XP bar and LEVEL UP.
+- 2026-11-14 update (the field: a highway in perspective, drawn on canvas; `Field` in arcade/arcade.js):
+  - Look (an homage to arcade rhythm games, in this game's own neon themes): the four lanes run from a far end at the
+    top of the stage (0.4 of the near width, `FAR`; tuned by eye, no standard exists) down to a bright judgement line
+    150 px above the pads. Rails and lane dividers meet in one vanishing point; a slot on the line marks where each
+    lane's notes land. Under the line, as before, sit the question box, the answer strip (one answer per lane) and the
+    four pads: the near end of the lanes (a light on each pad's top edge, a glow with every hit on its lane). The
+    question and the answers stay between the line and the pads (the 2026-11-10/11 decisions: eyes at the line,
+    answers not under the fingers), so the pads are not directly under the line; pad row, strip and question box
+    keep their place and size.
+  - One projection for everything (`Field.project`, also `window.toyboxArcadeField` for tests): u = time left to the
+    line / fall time (1 as a note appears, 0 on the line); scale s = 1 / (1 + 1.5 u); x = centre + (lane position - 2)
+    x lane width x s; y = vanishing y + (line y - vanishing y) x s. That is a thing approaching at steady speed: small
+    and slow far away, full size and fast at the line (the last half of the way takes 29% of the fall). Beat lines,
+    taps, flicks, question bars (a bar across all four lanes), long notes, slides (ribbons whose corners are
+    projected; a held one is eaten at the line), broken long notes and every hit effect use it. Judging is untouched:
+    same clock, windows, chart, scores, life and penalties.
+  - Hits: a beam up the lane, the slot flashes, a ring on the line (two for an answer), sparks (a pool of 48), the
+    note bursts, the pad glows. Misses: the lane (the whole line for a question) goes red and the note falls on
+    grey; a long note let go or never pressed falls on as a grey ghost. The small lane judgement and the points of
+    an answer are drawn on the canvas; the big judgement word (DOM, `role="status"`) sits high on the field, the
+    combo big in the middle of the road behind the notes, the live rank in the top left corner. Calm mode or
+    prefers-reduced-motion: notes travel as usual; a hit is one soft flash of its slot, a still lane judgement and a
+    soft pad glow; no beams, rings, sparks, streaks or beat pulses.
+  - Where the time went and what was done (numbers in the progress log): the page header stayed under the game with
+    its logo animating (now not rendered during a round and its result: `body.playing`); notes were elements moved
+    one by one, long notes changed height and slides rebuilt an SVG path every frame, the clock text was rewritten
+    every frame (now two canvases: the road drawn once, moving things each frame from pre-drawn sprites; a frame
+    writes nothing to the DOM); every hit and every beat restarted CSS animations by reading the layout (now the Web
+    Animations API, `kick`); a new question cost one layout per box (now one). The canvases end 12 px under the line
+    and follow the screen's pixel density up to 2; if frames keep coming late they step down to 3/4 and 1/2 of that
+    (never under 1), judged against the fastest frame of the same two seconds so a steady 30 fps is left alone.
+  - The classic single-card mode (unreachable since 2026-11-11) was left flat and untouched, apart from its hit-line
+    flash, which went with the element.
 - Calm mode (on by default with prefers-reduced-motion) turns off glow pulses, shaking and sparks.
 - Wrong options never include another answer that is also right (sentences sharing a frame, words
   sharing a meaning). Chengyu show only the explanation, as in the study app.
@@ -1300,6 +1333,46 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-14 (UTC), arcade field in perspective and frame rate (owner: the field should feel like an arcade rhythm
+  game; slight frame drops on an iPhone). The lane rush (the only way to play: stages, 60 s, all cards, challenge,
+  review boxes) now runs on a highway drawn in perspective on canvas; see "2026-11-14 update (the field)" in the
+  Arcade section. Measured in Chromium 153 (Playwright, headless), iPhone 13 profile (390x664, 3x), CPU slowed 4x,
+  HSK 1 60 s HARD, a seeded chart played by a bot (89 notes: 22 questions, 38 taps, 5 flicks, 8 holds, 4 slides);
+  one run each, and runs differ by about a percentage point of late frames, so small differences mean nothing:
+
+  | renderer | code | frames | p50 / p95 / p99 / max (ms) | over 16.7 ms | over 33 ms | main thread (ms/s) | GPU or compositor (ms/s) | layouts | tasks over 50 ms |
+  |---|---|---|---|---|---|---|---|---|---|
+  | GPU process (SwiftShader) | before | 2679 | 16.7 / 66.7 / 100 / 183 | 13.2% | 8.1% | 585 | 438 | 3622 | 3 |
+  | GPU process (SwiftShader) | before, header hidden only | 3383 | 16.7 / 16.8 / 33.4 / 200 | 3.7% | 0.83% | 627 | 138 | 4322 | 5 |
+  | GPU process (SwiftShader) | after | 3550 | 16.7 / 16.8 / 16.8 / 50 | 0.82% | 0.08% | 357 | 80 | 547 | 0 |
+  | software only | before | 3551 | 16.7 / 16.8 / 16.8 / 50 | 0.84% (1.3% in another run) | 0.03% (0.26%) | 511 | 380 | 4472 | 0 |
+  | software only | after | 3557 | 16.7 / 16.8 / 16.8 / 50 | 0.67% (1.2-2.1% in other runs) | 0.03% (0.1-0.2%) | 668 | 169 | 549 | 0 |
+
+  ("Over 16.7 ms" counts frames over 17.7 ms, 1 ms of slack for timer noise. Layers: 39-56 before, 22-31 after.
+  EXTREME, software only: 1.1% / 0.08% before, 1.6% / 0.06% after. CPU not slowed: no late frame before or after.)
+  The first renderer puts canvas, raster and compositing in the GPU process as phones do, but the graphics chip is
+  emulated on the CPU here, so its times are inflated; the second is headless Chromium's default, where a 2D canvas
+  is copied to the screen on the main thread (500 of the 668 ms/s; the copy grows with the pixel count, 4 times the
+  pixels took 4 times as long), which no phone browser is known to do. Causes found, largest first: the page header
+  under the game (its logo's two drop-shadows animate on the beat, sparkles and speed lines animate inside the SVG,
+  all behind the opaque game); 40-56 layers, most of them notes with shadows, re-laid-out and repainted while long
+  notes changed height and slides rebuilt their path; the clock text rewritten every frame (a layout per frame, 74
+  a second); CSS animations restarted with a layout read on every hit and beat; one layout per box for a new
+  question. Canvas was chosen over moving elements because perspective long notes and slides would need a new
+  shape every frame in the DOM, and it measured better where a GPU process exists (main thread 627 to 357 ms/s and
+  GPU process 138 to 80 ms/s beyond hiding the header); in software-only rendering it is neutral for late frames
+  and costs main-thread time, which is why the canvases are cropped, capped at 2x and step down by themselves.
+  Tests: 29 seeded rounds (hsk1, en-a1-words, jlpt-n5, topik1, katakana, pinyin; EASY to EXTREME; perfect play and
+  a fixed mix of late, early, skipped, wrong and empty presses, dropped holds and slides; 60 s and whole stages) give
+  the same chart, judgements, score, combo and counts on the old and the new code; projection checks (lanes straight
+  to one vanishing point, on the line over the pad at hit time; 12,000 canvas samples of taps, flicks, bars, holds,
+  slides and ghosts where the projection says, at 390 and 320 px); de, en, zh-Hans, zh-Hant, ja, ko rounds with
+  pause, landscape pause, result and the way back, calm mode and reduced motion, 320 / 375 / 390 px: no
+  "undefined", nothing wider than the screen, answers fit, no console errors; 16 lobby, stage-list and settings
+  screenshots byte-identical to before. Not tried on a real iPhone: Safari's canvas and compositor are not measured
+  here. Known and not fixable in code: Low Power Mode holds Safari to 30 frames a second, and Safari gives pages
+  60 frames a second on 120 Hz iPhones unless its "prefer page rendering updates near 60fps" feature flag is off
+  (the second from WebKit's notes, not verified here).
 - 2026-11-14 (UTC), arcade lobby look (owner): the neon ARCADE logo is hand-set and larger (a tall first A, letters
   stepping off the baseline, a dropped C, an E with unequal arms, the word climbing 5 degrees over a double underline;
   52-64 px high in the top bar), and the course row no longer scrolls: six chips with each course's glyph (Aa, Ññ, Éé,
