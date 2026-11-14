@@ -693,19 +693,15 @@ hard the words are, the difficulty how hard the playing is. Records made at the 
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
 ### Course chips as neon signs (2026-11-14, UTC; live)
-Owner: the course row is important and plain letters felt flat; chose neon signs from three mock-ups (cartridges,
-records, neon), glyph only, hollow tubes, flicker on with a sound. Each course has its own tube colour (`NEON` in
-arcade/arcade.js). Aa, Ññ, Éé are outlined letters; 中, あ and 한 are drawn as tubes (`TUBES`: one path stroked wide
-with the same path stroked narrow masked out, so they are hollow and the glow follows the walls), because the site's
-fonts drew 中 and 한 as brush strokes (owner: 한 looked like Hunminjeongeum) and an outlined あ filled in. Later
-the same day (owner: the drawn 한 still read like the old Hunminjeongeum letterforms; picked 汉 from Noto Sans SC
-Black among 17 mock-ups): Chinese shows 汉 and Korean 한, both outlines of Noto Sans SC / KR Black (`OUTLINES`; listed
-in LICENSE), drawn as a wide stroke with the letter's own shape masked out, so the overlaps inside the font's
-strokes do not show. あ stays a drawn tube. Picked: the
-tube lit near white with a glow in its colour; a tap flickers it on over 0.75 s with starter clicks and a hum (calm
-mode and reduced motion: it simply comes on). No flags: a language is not a country (W3C internationalisation
-guidance). Checked in Chromium at 390 and 320 px (no overflow, names kept as labels for screen readers); the sound
-is not heard by anyone yet, Safari not tested.
+Owner's choice after mock-ups and two rounds of changes the same day: each course is one neon sign named the way its
+own speakers name it: EN, ES, FR (their two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as
+Hunminjeongeum wrote it, with arae-a). All six are drawn by hand as one bent tube each (`SIGNS` in arcade/arcade.js,
+centre lines, no font, nothing to license) and take the theme's colour, the same for every course, like the rest of
+the arcade. No box around them (the owner found the tall boxes distracting): unlit glass when not picked; picked, a
+near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with a
+starter's clicks and a hum (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
+(W3C internationalisation guidance). Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
+course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 
 ### Long notes for two thumbs on an upright phone (2026-11-14, UTC; live)
 Owner's play test on a phone: with the phone upright there is no room for fingers to cross, and a tap arriving
