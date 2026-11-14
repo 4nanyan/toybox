@@ -386,29 +386,27 @@
         o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
         this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
       },
-      // A neon sign coming on (the neonOn keyframes, 0.75 s), kept quiet: a low, warm hum like an energy blade
-      // (two saws about 88 Hz a little apart, so they beat slowly, through a low-pass filter). While the sign
-      // flickers the hum wavers in loudness and pitch, muffled; as the tube stays lit (0.34 s) it swells a little,
-      // rises to its pitch and opens up, then fades. No clicks, buzz or crackle (the owner's ear)
+      // A neon sign coming on (the neonOn keyframes, 0.75 s), kept quiet: one smooth "wooom" that swells and glides up
+      // to its pitch as the sign lights, with a slow waver (a 5 Hz vibrato), then fades. A hum around 176 Hz (two saws
+      // a little apart, so they beat slowly, low-passed), high enough for a phone speaker. The saws give it an edge
+      // while it rises and leave before the tail, which is two sine tones: a low saw fading out on a phone speaker is
+      // heard as a rasp. The owner's ear, over seven versions: no clicks, buzz, crackle, stutter or loud start, not
+      // too low
       neon() {
         if (!this.ok()) return;
-        const c = this.ctx, t = c.currentTime + 0.01, k = prefs.calm ? 0.5 : 1, r = () => Math.random(), LIT = 0.338, END = 1.3;
+        const c = this.ctx, t = c.currentTime + 0.01, k = prefs.calm ? 0.5 : 1, LIT = 0.338, END = 1.3;
         const gate = c.createGain(); gate.gain.setValueAtTime(0.0001, t);
-        for (let a = 0; a < LIT - 0.03;) { gate.gain.setTargetAtTime(0.25 + 0.25 * r(), t + a, 0.035); a += 0.04 + 0.04 * r(); gate.gain.setTargetAtTime(0.08 + 0.1 * r(), t + a, 0.03); a += 0.03 + 0.03 * r(); }
-        gate.gain.cancelScheduledValues(t + LIT); gate.gain.setTargetAtTime(0.8, t + LIT, 0.06);
-        gate.gain.setTargetAtTime(0.55, t + 0.6, 0.15); gate.gain.setTargetAtTime(0.0001, t + 0.85, 0.16);
-        const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 1.2; lp.frequency.setValueAtTime(260, t); lp.frequency.setTargetAtTime(720, t + LIT, 0.08);
+        gate.gain.setTargetAtTime(0.85, t, 0.12); gate.gain.setTargetAtTime(0.55, t + 0.5, 0.15); gate.gain.setTargetAtTime(0.0001, t + 0.8, 0.16);
+        const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 1; lp.frequency.setValueAtTime(500, t); lp.frequency.setTargetAtTime(1500, t + 0.1, 0.12);
         const out = c.createGain(); out.gain.value = 0.06 * k;
         lp.connect(gate).connect(out).connect(this.out);
-        // The saws give the blade its edge while it comes on and leave before the tail: a low saw fading out on a
-        // phone speaker (which cannot play 88 Hz, only its overtones) is heard as a rasp, a "crackle" at the end.
-        // The fade-out itself is two sine tones
-        [[88, 'sawtooth', 1, true], [89.4, 'sawtooth', 1, true], [176, 'sine', 0.9, false], [264, 'sine', 0.35, false]].forEach(([f, type, v, edge]) => {
+        const lfo = c.createOscillator(), depth = c.createGain(); lfo.frequency.value = 5; depth.gain.value = 3;
+        lfo.connect(depth); lfo.start(t); lfo.stop(t + END);
+        [[176, 'sawtooth', 0.8, true], [178.2, 'sawtooth', 0.8, true], [352, 'sine', 0.9, false], [528, 'sine', 0.3, false]].forEach(([f, type, v, edge]) => {
           const o = c.createOscillator(), g = c.createGain(); o.type = type; g.gain.setValueAtTime(v, t);
           if (edge) g.gain.setTargetAtTime(0.0001, t + 0.55, 0.06);
-          o.frequency.setValueAtTime(f * 0.86, t);
-          for (let a = 0.03; a < LIT; a += 0.06) o.frequency.setTargetAtTime(f * (0.84 + 0.08 * r()), t + a, 0.03);
-          o.frequency.setTargetAtTime(f, t + LIT, 0.07);
+          o.frequency.setValueAtTime(f * 0.7, t); o.frequency.setTargetAtTime(f, t, LIT / 3);
+          depth.connect(o.detune);
           o.connect(g).connect(lp); o.start(t); o.stop(t + END);
         });
       },
