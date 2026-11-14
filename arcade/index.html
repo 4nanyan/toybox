@@ -501,7 +501,15 @@
     .note.target[hidden] { display: none; }
     .note.target.enter { animation: noteIn 0.22s cubic-bezier(.2,1.4,.4,1); }
     .note.target::after { display: none; }
-    .game.rush .score { left: auto; right: 16px; top: calc(var(--top0, 100px) - 2px); font-size: 15px; text-align: right; opacity: 0.75; }
+    /* The score sits in the header under the left end of the life bar, with its own label (beside the LIFE label it
+       read as the life) */
+    .hud .lifebar { grid-row: 1; }
+    .hud .score { position: static; grid-column: 2; grid-row: 1; align-self: end; justify-self: start; margin-bottom: -5px; display: flex; align-items: baseline; gap: 6px; font-size: 14px; line-height: 1; opacity: 1; }
+    .hud .score small { font-size: 10px; letter-spacing: 0.15em; color: var(--text-2); }
+    /* The digits roll many times a second: a box of a fixed size on a layer of its own, so a new number is laid out
+       and painted alone (7ch: SCORE_DIGITS tabular digits; a longer score overflows to the right) */
+    .hud .score b { display: block; width: 7ch; height: 1em; white-space: nowrap; font-variant-numeric: tabular-nums; contain: size layout style; will-change: transform; }
+    .hud .score i { font-style: normal; opacity: 0.3; }
     .game.rush .lanes { grid-template-columns: repeat(4, 1fr); gap: 10px; }
     .lane.pad { height: 66px; padding: 0; background: linear-gradient(180deg, #23203a, var(--panel)); }
     .lane.pad .key { left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 18px; color: var(--text-2); }
@@ -706,18 +714,20 @@
     #fieldbg { z-index: 0; }
     #field { z-index: 1; }
     .count { z-index: 3; }
-    /* On the field: the judgement word high up, the combo big in the middle of the road behind the notes (as in
-       arcade rhythm games), the live rank in the top left corner beside the far end of the road. One-shot
+    /* On the field: the judgement word high up; the live rank in the top left corner beside the far end of the road
+       and the combo opposite it in the top right corner, the same size and shape (label over value). One-shot
        animations (judgement, banner, combo bump, pad glow) are started from arcade.js (kick) */
     .judge { top: calc((100% - 150px) * 0.2); opacity: 0; }
     .milestone { top: calc((100% - 150px) * 0.05); }
-    .combo { left: 0; right: 0; top: calc((100% - 150px) * 0.42); text-align: center; opacity: 0.55; visibility: hidden; contain: layout style; }
+    .combo { left: auto; right: 14px; top: 50px; display: grid; justify-items: end; opacity: 0.8; visibility: hidden; contain: layout style; }
     .combo.on { visibility: visible; }
-    .combo b { display: inline-block; transition: none; will-change: transform; }
-    .combo small { display: block; }
+    .combo b, .combo.hot b, .combo.blaze b { font-size: 26px; transition: none; will-change: transform; transform-origin: 100% 50%; }
+    .combo small { font-size: 10px; font-style: normal; }
     .live-rank { top: 50px; left: 14px; font-size: 26px; contain: layout style; }
     /* Boxes whose text changes during play keep their layout to themselves */
-    .game.rush .score, .note.target, .astrip, .lane.pad { contain: layout style; }
+    .hud .score, .note.target, .astrip, .lane.pad { contain: layout style; }
+    /* A press counts from the judgement line down (arcade.js): no scrolling, zooming or text selection under a finger */
+    .game.rush .stage { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
     .pace b { display: inline-block; min-width: 6ch; text-align: center; }
     /* Pads: the near end of each lane. A light on the top edge, and a glow (drawn once; only its opacity moves)
        that flashes with a hit on the lane, red when the press was wrong or met nothing */
@@ -783,6 +793,7 @@
     <div class="hud">
       <button type="button" class="hud-close" id="quit" aria-label="Tracks">✕</button>
       <div class="lifebar" id="lifebar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i class="life-zone" aria-hidden="true"></i><span class="life-trail" id="lifetrail"></span><span class="life-fill" id="lifefill"></span><i class="life-line" aria-hidden="true"></i><b id="lifetag"></b></div>
+      <div class="score" id="score" aria-hidden="true"></div>
       <span class="hud-time" id="time">1:00</span>
       <div class="pace" id="pace" aria-hidden="true"></div>
     </div>
@@ -797,7 +808,6 @@
       <div class="astrip" id="astrip" hidden></div>
       <div class="judge" id="judge" role="status"></div>
       <div class="count" id="count" aria-hidden="true"></div>
-      <div class="score" id="score" aria-hidden="true"></div>
       <div class="live-rank" id="liverank" aria-hidden="true"></div>
       <div class="milestone" id="milestone" role="status"></div>
       <button type="button" class="paused" id="paused" hidden></button>
@@ -860,6 +870,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-14.4"></script>
+  <script src="arcade.js?v=2026-11-14.5"></script>
 </body>
 </html>

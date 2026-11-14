@@ -612,7 +612,7 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     note bursts, the pad glows. Misses: the lane (the whole line for a question) goes red and the note falls on
     grey; a long note let go or never pressed falls on as a grey ghost. The small lane judgement and the points of
     an answer are drawn on the canvas; the big judgement word (DOM, `role="status"`) sits high on the field, the
-    combo big in the middle of the road behind the notes, the live rank in the top left corner. Calm mode or
+    live rank in the top left corner and the combo opposite it in the top right corner (same size, label over value). Calm mode or
     prefers-reduced-motion: notes travel as usual; a hit is one soft flash of its slot, a still lane judgement and a
     soft pad glow; no beams, rings, sparks, streaks or beat pulses.
   - Where the time went and what was done (numbers in the progress log): the page header stayed under the game with
@@ -625,6 +625,23 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
     (never under 1), judged against the fastest frame of the same two seconds so a steady 30 fps is left alone.
   - The classic single-card mode (unreachable since 2026-11-11) was left flat and untouched, apart from its hit-line
     flash, which went with the element.
+  - Later the same day (owner: presses were hard to land, the number under LIFE read as the life and only rose in
+    round hundreds):
+    - Presses: a press counts on a pad and anywhere from the judgement line down (question box, answer strip, the
+      gaps between pads, the screen edges); its column is its lane (`laneAtX`). Above the line and on the header
+      nothing is pressed.
+    - Score: moved into the header under the left end of the life bar with its own SCORE label, seven digits with
+      dimmed leading zeros (a common arcade form; no standard), rolling up to its value (half of what is left per
+      step, 30 steps a second; at once in calm mode).
+    - Points: a timing bonus of up to +10% for a press exactly on the beat, falling evenly to nothing at the edge of
+      the GOOD window (`pointsFor`; +10% is the size of one combo step, a choice: no standard exists). Grades,
+      ranks, accuracy, combo and life are unchanged. Scores can now be up to 10% higher than records made before, so
+      an old best is slightly easier to beat; nothing saved was changed.
+    - Tests (Chromium): presses at 26 points (each column of the strip, the question box, just under the line, the
+      pads, pad gaps, both edges; above the line and the header do nothing) at 320x568, 390x664 and 820x1180; four
+      full bot rounds and the six-language UI run without errors. Frame times with and without the change, two runs
+      each (GPU process, CPU 4x): 0.31% and 0.39% of frames late against 0.78% and 0.57%: no difference beyond the
+      run-to-run spread. Not tried on a real phone.
 - Calm mode (on by default with prefers-reduced-motion) turns off glow pulses, shaking and sparks.
 - Wrong options never include another answer that is also right (sentences sharing a frame, words
   sharing a meaning). Chengyu show only the explanation, as in the study app.

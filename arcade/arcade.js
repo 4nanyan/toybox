@@ -1479,6 +1479,7 @@
         setText($('time'), !timed(G.mode) ? `${G.deck.done}/${G.deck.total}` : `${Math.floor(tick / 60)}:${String(tick % 60).padStart(2, '0')}`);
         if (timed(G.mode)) $('time').classList.toggle('soon', tick <= 5);
       }
+      renderScore(now);
       // Beat pulse: kick on every beat, hi-hat on the off-beat
       const b = Math.floor(el / G.beatMs);
       if (b !== G.beat) {
@@ -2050,7 +2051,7 @@
       function shatter(num) {
         if (!g.ok || quiet()) return;
         const s = String(num);
-        for (let i = 0; i < s.length; i++) add('shard', 620, { s: s[i], x: g.mx + (i - (s.length - 1) / 2) * 27, y: g.ly * 0.42 + 40, dx: (Math.random() - 0.5) * 120, dy: 60 + Math.random() * 80, r: (Math.random() - 0.5) * 1.6 });
+        for (let i = 0; i < s.length; i++) add('shard', 620, { s: s[i], x: g.W - 24 - (s.length - 1 - i) * 17, y: 76, dx: (Math.random() - 0.5) * 120, dy: 60 + Math.random() * 80, r: (Math.random() - 0.5) * 1.6 });
       }
 
       function frame(now) {
@@ -2214,11 +2215,14 @@
       // The player's offset moves the judgement (positive: taps tend to land late)
       const t = (at || performance.now()) - (prefs.offset || 0), late = G.win[2];
       const gradeOf = off => (Math.abs(off) <= G.win[0] ? 'PERFECT' : Math.abs(off) <= G.win[1] ? 'GREAT' : 'GOOD');
+      // How exact the press was: 1 on the beat, falling evenly to 0 at the edge of the GOOD window (see pointsFor)
+      const exactOf = off => Math.max(0, 1 - Math.abs(off) / late);
       // A question bar at the line takes the tap, whatever the lane: the pad's answer is the answer given
       const qb = G.rnotes.find(n => n.kind === 'qbar' && !n.done && n.on && Math.abs(t - n.arrive) <= late);
       if (qb) {
         qb.done = true;
         const off = t - qb.arrive, ok = qb.q.opts[lane] === qb.q.right, grade = ok ? gradeOf(off) : 'MISS';
+        qb.exact = exactOf(off);
         if (ok) { (G.offs = G.offs || []).push(off + (prefs.offset || 0)); qb.timing = grade !== 'PERFECT' ? (off < 0 ? 'EARLY' : 'LATE') : ''; }
         rushResolve(grade, qb, lane);
         return;
@@ -2228,6 +2232,7 @@
       // Nothing near the line in this lane: an empty press, unless it follows a slide being held (moving to its next lane)
       if (!best) { if (!G.rnotes.some(n => n.path && n.holding && !n.done)) emptyTap(lane); return; }
       const off = t - best.arrive, grade = gradeOf(off);
+      best.exact = exactOf(off);
       // A flick waits for its swipe (or Space), graded now on the press
       if (best.flick) {
         best.fp = { id: ptrId == null ? 'key' : ptrId, y0: ptrY, off, grade };
@@ -2251,6 +2256,10 @@
       if (t >= n.tail - G.win[1]) G.holds = (G.holds || 0) + 1;
       fillerJudge(t >= n.tail - G.win[1] ? 'PERFECT' : 'MISS', n, lane, true);
     }
+    // Points for a hit: the grade's points, a combo bonus of +10% per 10 in a row (up to x2) and a timing bonus of up
+    // to +10% for a press exactly on the beat (the size of one combo step: a choice, no standard exists), so the
+    // score follows the timing inside a grade too. The end of a long note has no press and no timing bonus
+    const pointsFor = (base, exact, k) => Math.round(base * (1 + 0.1 * (exact || 0)) * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * k);
     // A chart note judged: smaller points than a question (300 / 200 / 100), the same combo rules and half the life
     // swing; its judgement shows small over its lane
     function fillerJudge(grade, n, lane, tail) {
@@ -2259,7 +2268,7 @@
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
-        const gain = Math.round({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * (G.final ? 1.5 : 1));
+        const gain = pointsFor({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade], tail ? 0 : n.exact, G.final ? 1.5 : 1);
         G.score += gain; renderScore(); Audio.hit(G.combo);
         Field.hit(at, grade, tail ? 'end' : 'tap'); padFx(at, true);
         buzz(6);
@@ -2299,7 +2308,7 @@
       const pads = G.pads, pad = lane === null ? null : pads[lane];
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
-        const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * multOf(q));
+        const gain = pointsFor({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade], n.exact, multOf(q));
         G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo);
         if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); padFx(lane, true); }
@@ -2469,10 +2478,25 @@
     }
     // (changing the text node's own data keeps the node; setting textContent replaces it)
     const setText = (el, s) => { if (el.firstChild && el.firstChild.nodeType === 3) el.firstChild.data = s; else el.textContent = s; };
-    function renderScore() { setText($('score'), G.score.toLocaleString()); }
+    // The score: a labelled counter of SCORE_DIGITS digits (leading zeros dimmed) that rolls up to its new value, half
+    // of what is left on each step, 30 steps a second (calm mode: at once). Its box never changes size
+    const SCORE_DIGITS = 7;
+    function renderScore(now) {
+      if (!G.scoreEl) {
+        $('score').innerHTML = '<small>SCORE</small><b><i></i><span></span></b>';
+        const b = $('score').lastChild; G.scoreEl = [b.firstChild, b.lastChild]; G.scoreShown = -1;
+      }
+      if (now === undefined) { if (G.scoreShown >= 0 && !prefs.calm) return; } // a hit: the frame loop rolls it
+      else if (G.scoreShown === G.score || now - (G.scoreAt || 0) < 33) return;
+      const left = G.score - G.scoreShown;
+      G.scoreShown = now === undefined || prefs.calm || left < 0 ? G.score : G.score - Math.floor(left / 2);
+      G.scoreAt = now || 0;
+      const v = String(G.scoreShown);
+      setText(G.scoreEl[0], '0'.repeat(Math.max(0, SCORE_DIGITS - v.length))); setText(G.scoreEl[1], v);
+    }
     function renderCombo() {
       const el = $('combo'), c = G.combo;
-      if (!G.comboB) { el.innerHTML = `<b></b><small>${esc(T.combo)}</small>`; G.comboB = el.firstChild; }
+      if (!G.comboB) { el.innerHTML = `<small>${esc(T.combo)}</small><b></b>`; G.comboB = el.lastChild; }
       setText(G.comboB, c >= 2 ? String(c) : '');
       el.classList.toggle('on', c >= 2);
       el.classList.toggle('hot', c >= 25 && c < 100); el.classList.toggle('blaze', c >= 100);
@@ -2719,16 +2743,24 @@
       if (e.target.closest('#dice')) { randomStage(); return; }
       if (e.target.closest('#down')) { moveTrack(1); return; }
     });
-    // Lanes answer on pointer-down for a quick response
-    $('lanes').addEventListener('pointerdown', e => {
+    // The lane under a point of the screen: the four columns of the road, the answer strip and the pads (LANE_PAD:
+    // the 12px the three keep clear on each side)
+    const LANE_PAD = 12;
+    const laneAtX = x => { const r = G.lanesRect; return Math.max(0, Math.min(3, Math.floor((x - r.left - LANE_PAD) / ((r.width - 2 * LANE_PAD) / 4)))); };
+    // Lanes answer on pointer-down for a quick response. A press counts on a pad and anywhere from the judgement
+    // line down (the question box, the answers, the gaps between pads): its column is its lane
+    $('game').addEventListener('pointerdown', e => {
       const b = e.target.closest('[data-lane]');
       Audio.init();
-      if (b && G && !G.over && G.rush && G.start && !G.pausedAt) {
-        e.preventDefault(); b.classList.add('down', 'held'); setTimeout(() => b.classList.remove('down'), 110);
-        G.ptr[e.pointerId] = Number(b.dataset.lane); G.ptrLane[e.pointerId] = Number(b.dataset.lane);
+      if (G && !G.over && G.rush && G.start && !G.pausedAt && !e.target.closest('.hud, .paused, .rintro')) {
         G.lanesRect = $('lanes').getBoundingClientRect();
-        try { b.releasePointerCapture(e.pointerId); } catch (err) {}
-        rushTap(Number(b.dataset.lane), e.timeStamp, e.pointerId, e.clientY); return;
+        if (!b && e.clientY < $('stage').getBoundingClientRect().top + lineY()) return;
+        const lane = b ? Number(b.dataset.lane) : laneAtX(e.clientX), pad = G.pads[lane];
+        e.preventDefault();
+        if (pad) { pad.classList.add('down', 'held'); setTimeout(() => pad.classList.remove('down'), 110); }
+        G.ptr[e.pointerId] = lane; G.ptrLane[e.pointerId] = lane;
+        try { e.target.releasePointerCapture(e.pointerId); } catch (err) {}
+        rushTap(lane, e.timeStamp, e.pointerId, e.clientY); return;
       }
       if (b && G && !G.over && G.note && !G.note.done) { e.preventDefault(); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 110); judge(Number(b.dataset.lane), e.timeStamp); }
     });
@@ -2743,7 +2775,7 @@
       if (!G || !G.rush || G.over || !G.ptrLane || G.ptrLane[e.pointerId] == null) return;
       flickUp(e);
       const r = G.lanesRect; if (!r || !r.width) return;
-      const lane = Math.max(0, Math.min(3, Math.floor((e.clientX - r.left) / (r.width / 4)))), old = G.ptrLane[e.pointerId];
+      const lane = laneAtX(e.clientX), old = G.ptrLane[e.pointerId];
       if (lane === old) return;
       G.ptrLane[e.pointerId] = lane;
       // The pads light under a finger that follows a slide
