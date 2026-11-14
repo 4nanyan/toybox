@@ -26,7 +26,7 @@
     const ALL_COURSES = [
       // English, Spanish and French: the word parts of each level (sentences/data/<set>.js), like the other languages
       // (the sentence packs were too long for the lanes)
-      { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
+      { id: 'english', glyph: 'Aa', name: 'English', lang: 'en', study: '../english/', tracks: [
         { id: 'en-a1-words', file: 'en-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
         { id: 'en-a2-words', file: 'en-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
         { id: 'en-b1-words', file: 'en-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
@@ -34,7 +34,7 @@
         { id: 'en-c1-words', file: 'en-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
         { id: 'en-c2-words', file: 'en-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
-      { id: 'spanish', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
+      { id: 'spanish', glyph: 'Ññ', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
         { id: 'es-a1-words', file: 'es-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
         { id: 'es-a2-words', file: 'es-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
         { id: 'es-b1-words', file: 'es-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
@@ -42,7 +42,7 @@
         { id: 'es-c1-words', file: 'es-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
         { id: 'es-c2-words', file: 'es-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
-      { id: 'french', name: 'Français', lang: 'fr', study: '../french/', tracks: [
+      { id: 'french', glyph: 'Éé', name: 'Français', lang: 'fr', study: '../french/', tracks: [
         { id: 'fr-a1-words', file: 'fr-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
         { id: 'fr-a2-words', file: 'fr-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
         { id: 'fr-b1-words', file: 'fr-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
@@ -50,7 +50,7 @@
         { id: 'fr-c1-words', file: 'fr-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
         { id: 'fr-c2-words', file: 'fr-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
-      { id: 'chinese', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
+      { id: 'chinese', glyph: '中', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
         { id: 'pinyin', bpm: 90, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
         { id: 'hsk1', bpm: 100, kind: 'zh', file: 'hsk1', name: N('HSK 1', 'HSK 1', 'HSK 1级', 'HSK 1級', 'HSK 1급') },
         { id: 'hsk2', bpm: 110, kind: 'zh', file: 'hsk2', name: N('HSK 2', 'HSK 2', 'HSK 2级', 'HSK 2級', 'HSK 2급') },
@@ -62,7 +62,7 @@
         { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
         { id: 'spoken', bpm: 125, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
       ] },
-      { id: 'japanese', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
+      { id: 'japanese', glyph: 'あ', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
         { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
         { id: 'katakana', bpm: 105, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
         { id: 'jlpt-n5', file: 'ja-n5', bpm: 110, kind: 'words', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
@@ -71,7 +71,7 @@
         { id: 'jlpt-n2', file: 'ja-n2', bpm: 140, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
         { id: 'jlpt-n1', file: 'ja-n1', bpm: 150, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
       ] },
-      { id: 'korean', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
+      { id: 'korean', glyph: '한', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
         { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') },
         { id: 'topik1', file: 'ko-topik1', bpm: 110, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
         { id: 'topik2', file: 'ko-topik2', bpm: 120, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
@@ -992,7 +992,7 @@
       // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
-      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" data-course="${i}" lang="${x.lang}">${esc(x.name)}</button>`).join('');
+      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}"><span class="lt-g" aria-hidden="true">${esc(x.glyph)}</span><span class="lt-n">${esc(x.name)}</span></button>`).join('');
       alignTabs();
       if (t.kind === 'soon') {
         $('wheel').innerHTML = wheelHtml(c);
@@ -1072,22 +1072,8 @@
     // Course tabs: the chosen tab fully in view with a small gutter on its left and no tab cut at the left edge
     // (the row starts at a tab's left edge); only when the chosen course changes or its tab is out of view
     let tabsFor = -1;
-    function alignTabs() {
-      const tb = $('tabs'), tabs = [...tb.querySelectorAll('.lang-tab')], on = tabs[view.course];
-      if (!on || !tb.clientWidth) return;
-      const a = tb.getBoundingClientRect(), r = on.getBoundingClientRect();
-      if (tabsFor === view.course && r.left >= a.left && r.right <= a.right) return;
-      tabsFor = view.course;
-      const GUTTER = 2, leftOf = el => el.getBoundingClientRect().left - a.left + tb.scrollLeft;
-      const right = leftOf(on) + on.offsetWidth;
-      // the least scroll that starts at a tab and shows the chosen one whole; the row gets room at its end if needed
-      let to = 0;
-      for (let j = 1; j <= view.course && right - to > tb.clientWidth; j++) to = leftOf(tabs[j]) - GUTTER;
-      tb.style.setProperty('--tabs-end', '0px');
-      const short = to - (tb.scrollWidth - tb.clientWidth);
-      if (short > 0) tb.style.setProperty('--tabs-end', `${Math.ceil(short)}px`);
-      tb.scrollLeft = Math.max(0, to);
-    }
+    // The course row fits the screen without scrolling (glyph chips), so nothing has to be brought into view
+    function alignTabs() {}
     window.addEventListener('resize', sizeWheel);
     function moveTrack(d) {
       const c = COURSES[view.course];

@@ -1300,6 +1300,12 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-14 (UTC), arcade lobby look (owner): the neon ARCADE logo is hand-set and larger (a tall first A, letters
+  stepping off the baseline, a dropped C, an E with unequal arms, the word climbing 5 degrees over a double underline;
+  52-64 px high in the top bar), and the course row no longer scrolls: six chips with each course's glyph (Aa, Ññ, Éé,
+  中, あ, 한; `glyph` in ALL_COURSES), the chosen one opened out to its name from 370 px of screen width (six equal
+  glyphs below that); names stay as aria-label and title. Chromium at 320, 375, 390 and 1280 px: no overflow, no name
+  cut, a 60-second round still runs. Not tried on a real iPhone.
 - 2026-11-14 (UTC), the arcade opens in one step: its 170 KB script moved out of the page into arcade/arcade.js
   (versioned, so the browser keeps the compiled code between visits; an inline script is compiled on every load).
   `V_SENT`, `V_ZH` and the PACK_SIZES block stay in arcade/index.html as top-level consts (build_packs.js reads both
