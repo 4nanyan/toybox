@@ -27,58 +27,58 @@
       // English, Spanish and French: the word parts of each level (sentences/data/<set>.js), like the other languages
       // (the sentence packs were too long for the lanes)
       { id: 'english', glyph: 'Aa', name: 'English', lang: 'en', study: '../english/', tracks: [
-        { id: 'en-a1-words', file: 'en-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'en-a2-words', file: 'en-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'en-b1-words', file: 'en-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'en-b2-words', file: 'en-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'en-c1-words', file: 'en-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'en-c2-words', file: 'en-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'en-a1-words', file: 'en-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'en-a2-words', file: 'en-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'en-b1-words', file: 'en-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'en-b2-words', file: 'en-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'en-c1-words', file: 'en-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'en-c2-words', file: 'en-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'spanish', glyph: 'Ññ', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
-        { id: 'es-a1-words', file: 'es-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'es-a2-words', file: 'es-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'es-b1-words', file: 'es-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'es-b2-words', file: 'es-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'es-c1-words', file: 'es-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'es-c2-words', file: 'es-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'es-a1-words', file: 'es-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'es-a2-words', file: 'es-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'es-b1-words', file: 'es-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'es-b2-words', file: 'es-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'es-c1-words', file: 'es-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'es-c2-words', file: 'es-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'french', glyph: 'Éé', name: 'Français', lang: 'fr', study: '../french/', tracks: [
-        { id: 'fr-a1-words', file: 'fr-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'fr-a2-words', file: 'fr-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'fr-b1-words', file: 'fr-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'fr-b2-words', file: 'fr-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'fr-c1-words', file: 'fr-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'fr-c2-words', file: 'fr-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'fr-a1-words', file: 'fr-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'fr-a2-words', file: 'fr-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'fr-b1-words', file: 'fr-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'fr-b2-words', file: 'fr-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'fr-c1-words', file: 'fr-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'fr-c2-words', file: 'fr-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'chinese', glyph: '中', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
-        { id: 'pinyin', bpm: 90, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
-        { id: 'hsk1', bpm: 100, kind: 'zh', file: 'hsk1', name: N('HSK 1', 'HSK 1', 'HSK 1级', 'HSK 1級', 'HSK 1급') },
+        { id: 'pinyin', bpm: 100, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
+        { id: 'hsk1', bpm: 120, kind: 'zh', file: 'hsk1', name: N('HSK 1', 'HSK 1', 'HSK 1级', 'HSK 1級', 'HSK 1급') },
         { id: 'hsk2', bpm: 110, kind: 'zh', file: 'hsk2', name: N('HSK 2', 'HSK 2', 'HSK 2级', 'HSK 2級', 'HSK 2급') },
-        { id: 'hsk3', bpm: 120, kind: 'zh', file: 'hsk3', name: N('HSK 3', 'HSK 3', 'HSK 3级', 'HSK 3級', 'HSK 3급') },
-        { id: 'hsk4', bpm: 130, kind: 'zh', file: 'hsk4', name: N('HSK 4', 'HSK 4', 'HSK 4级', 'HSK 4級', 'HSK 4급') },
-        { id: 'hsk5', bpm: 140, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
-        { id: 'hsk6', bpm: 150, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
-        { id: 'hsk7-9', bpm: 160, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
-        { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
-        { id: 'spoken', bpm: 125, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
+        { id: 'hsk3', bpm: 130, kind: 'zh', file: 'hsk3', name: N('HSK 3', 'HSK 3', 'HSK 3级', 'HSK 3級', 'HSK 3급') },
+        { id: 'hsk4', bpm: 105, kind: 'zh', file: 'hsk4', name: N('HSK 4', 'HSK 4', 'HSK 4级', 'HSK 4級', 'HSK 4급') },
+        { id: 'hsk5', bpm: 125, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
+        { id: 'hsk6', bpm: 100, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
+        { id: 'hsk7-9', bpm: 120, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
+        { id: 'chengyu', bpm: 110, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
+        { id: 'spoken', bpm: 130, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
       ] },
       { id: 'japanese', glyph: 'あ', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
         { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
-        { id: 'katakana', bpm: 105, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
+        { id: 'katakana', bpm: 120, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
         { id: 'jlpt-n5', file: 'ja-n5', bpm: 110, kind: 'words', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
-        { id: 'jlpt-n4', file: 'ja-n4', bpm: 120, kind: 'words', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
-        { id: 'jlpt-n3', file: 'ja-n3', bpm: 130, kind: 'words', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
-        { id: 'jlpt-n2', file: 'ja-n2', bpm: 140, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
-        { id: 'jlpt-n1', file: 'ja-n1', bpm: 150, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
+        { id: 'jlpt-n4', file: 'ja-n4', bpm: 130, kind: 'words', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
+        { id: 'jlpt-n3', file: 'ja-n3', bpm: 105, kind: 'words', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
+        { id: 'jlpt-n2', file: 'ja-n2', bpm: 125, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
+        { id: 'jlpt-n1', file: 'ja-n1', bpm: 100, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
       ] },
       { id: 'korean', glyph: '한', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
         { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') },
-        { id: 'topik1', file: 'ko-topik1', bpm: 110, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
-        { id: 'topik2', file: 'ko-topik2', bpm: 120, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
+        { id: 'topik1', file: 'ko-topik1', bpm: 120, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
+        { id: 'topik2', file: 'ko-topik2', bpm: 110, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
         { id: 'topik3', file: 'ko-topik3', bpm: 130, kind: 'words', name: N('TOPIK 3', 'TOPIK 3', 'TOPIK 3级', 'TOPIK 3級', 'TOPIK 3급') },
-        { id: 'topik4', file: 'ko-topik4', bpm: 140, kind: 'words', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
-        { id: 'topik5', file: 'ko-topik5', bpm: 150, kind: 'words', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
-        { id: 'topik6', file: 'ko-topik6', bpm: 160, kind: 'words', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
+        { id: 'topik4', file: 'ko-topik4', bpm: 105, kind: 'words', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
+        { id: 'topik5', file: 'ko-topik5', bpm: 125, kind: 'words', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
+        { id: 'topik6', file: 'ko-topik6', bpm: 100, kind: 'words', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
     // Courses not shown here for now (paused in shared/toybox.js, or without word packs yet); nothing is deleted
@@ -184,6 +184,9 @@
         <section class="sheet-sec">${themesHtml()}</section>`;
       $('sheet-body').scrollTop = y;
     }
+    // A pack's tempo (bpm in COURSES) gives it its own feel and does not rise with the level (2026-11-14): the level
+    // decides how hard the words are, the difficulty how hard the playing is. Tempos cycle through 100, 120, 110, 130,
+    // 105, 125 in a course, so neighbours differ (100 to 130 is the usual range of pop songs; the order is a choice)
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
     // PERFECT / GREAT are answer times in ms (reading, choosing and tapping take a native speaker about a second),
     // capped at a share of the fall; minFall keeps fast packs readable. Fractions of the fall alone made EXTREME
@@ -272,12 +275,31 @@
     const textsFor = l => Object.assign({}, I18N.ui[l], GAME_EN);
     let T = textsFor(lang);
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
+    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, auto: true, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
     // Music is on by default (it starts on the first tap or key press, since browsers allow no sound before
     // one); turning it off is remembered
     if (!['time', 'all'].includes(prefs.mode)) prefs.mode = 'time';
     if (!DIFFS[prefs.diff]) prefs.diff = 'NORMAL';
     const bpmOf = t => Math.round(t.bpm * DIFFS[prefs.diff].bpm);
+    // AUTO difficulty (prefs.auto, on by default): each pack has its own level, which follows the player. A finished
+    // run with an accuracy of AUTO_UP or more (rank S) moves the pack up one difficulty; under AUTO_DOWN (rank C or
+    // lower is under 70) or a run whose life ran out moves it down one. prefs.diff is always the level in use, so
+    // records stay per difficulty and comparable. Choosing a difficulty by hand turns AUTO off
+    const AUTO_UP = 90, AUTO_DOWN = 70;
+    const autoKey = (c, t) => c.id + '/' + t.id;
+    function autoApply(c, t) {
+      if (!prefs.auto) return;
+      const d = (prefs.autoLv || {})[autoKey(c, t)];
+      if (!d || !DIFFS[d] || d === prefs.diff) return;
+      prefs.diff = d; store.set(PREFS_KEY, prefs);
+      if (Music.playing() && Music.mode === 'lobby') Music.bpm = bpmOf(t);
+    }
+    // After a run: the pack's next level; returns -1, 0 or 1 (the step taken)
+    function autoStep(c, t, diff, acc, failed) {
+      const i = DIFF_IDS.indexOf(diff), j = Math.max(0, Math.min(DIFF_IDS.length - 1, i + (failed || acc < AUTO_DOWN ? -1 : acc >= AUTO_UP ? 1 : 0)));
+      (prefs.autoLv = prefs.autoLv || {})[autoKey(c, t)] = DIFF_IDS[j]; prefs.diff = DIFF_IDS[j]; store.set(PREFS_KEY, prefs);
+      return j - i;
+    }
     const pick = f => f[lang] || f.en;
 
     // ---------- Sound (Web Audio, synthesized; no files) ----------
@@ -927,7 +949,14 @@
     const songMode = song => `s${song.n}`;
     // A stage is cleared by a classic run or a lane rush of it (record mode s<n> or s<n>r); the better one shows
     const stageBest = (t, d, sg) => { const a = cleared(t, d, songMode(sg)), r = getBest(t, d, songMode(sg) + 'r'); return !a ? r : !r ? a : RANKS.indexOf(r.rank) > RANKS.indexOf(a.rank) ? r : a; };
-    const clearedOf = (t, songs) => songs.filter(sg => stageBest(t, prefs.diff, sg)).length;
+    // A stage's record as the lobby shows it: at the chosen difficulty, or with AUTO (where the level moves) its
+    // record at the highest difficulty played, so a stage once cleared stays cleared
+    const stageRec = (t, sg) => {
+      if (!prefs.auto) return stageBest(t, prefs.diff, sg);
+      for (let i = DIFF_IDS.length - 1; i >= 0; i--) { const b = stageBest(t, DIFF_IDS[i], sg); if (b) return b; }
+      return null;
+    };
+    const clearedOf = (t, songs) => songs.filter(sg => stageRec(t, sg)).length;
     function saveBest(t, diff, mode, rec) {
       const all = store.get(BEST_KEY) || {};
       const k = bestKey(t, diff, mode), old = all[k];
@@ -987,7 +1016,7 @@
     };
     // Difficulty: four chips, the chosen one's meaning as their tooltip and for screen readers
     const diffBlock = () => `
-        <div class="diffs" role="group" aria-label="${esc(T.difficulty)}">${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}" title="${esc(T.diffHint[d])}" aria-description="${esc(T.diffHint[d])}">${d}</button>`).join('')}</div>`;
+        <div class="diffs" role="group" aria-label="${esc(T.difficulty)}"><button type="button" class="diff AUTO" data-auto aria-pressed="${!!prefs.auto}" title="${esc(T.autoHint)}" aria-description="${esc(T.autoHint)}">AUTO</button>${DIFF_IDS.map(d => `<button type="button" class="diff ${d}" data-diff="${d}" aria-pressed="${d === prefs.diff}" title="${esc(T.diffHint[d])}" aria-description="${esc(T.diffHint[d])}">${d}</button>`).join('')}</div>`;
     // The best 60-second / all-cards run of a pack, shown on its mode button
     // Every run is a lane rush (2026-11-11): its records use their own keys (stage s<n>r, 60 s 'rush', all cards
     // 'allr'); the classic records stay saved and still mark stages cleared
@@ -1027,6 +1056,7 @@
         <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
     function renderLobby() {
+      autoApply(COURSES[view.course], COURSES[view.course].tracks[view.track]);
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
       renderChallenge();
@@ -1068,7 +1098,7 @@
         const sel = Math.min(view.song, songs.length - 1);
         view.song = sel;
         $('wheel').innerHTML = songs.map((sg, i) => {
-          const b = stageBest(t, prefs.diff, sg);
+          const b = stageRec(t, sg);
           const topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
           return card(i, sel, `
           <span class="track-num">${String(i + 1).padStart(2, '0')}</span>
@@ -1176,7 +1206,7 @@
         for (const t of packs) {
           SEEN[c.id + '/' + t.id] = true;
           if (!songsOf(c, t)) { try { await loadTrack(c, t); } catch (e) { continue; } }
-          (songsOf(c, t) || []).forEach((sg, i) => all.push({ t, i, done: !!stageBest(t, prefs.diff, sg) }));
+          (songsOf(c, t) || []).forEach((sg, i) => all.push({ t, i, done: !!stageRec(t, sg) }));
         }
         const fresh = all.filter(x => !x.done), pool = fresh.length ? fresh : all;
         if (!pool.length || COURSES[view.course] !== c) return;
@@ -1219,7 +1249,7 @@
       const c = COURSES[view.course], t = c.tracks[view.track], songs = t.kind === 'soon' ? null : songsOf(c, t);
       if (!songs) return;
       // Start at the first stage without a record at this difficulty
-      const first = songs.findIndex(sg => !stageBest(t, prefs.diff, sg));
+      const first = songs.findIndex(sg => !stageRec(t, sg));
       view.open = true; view.song = first < 0 ? 0 : first;
       Audio.tick(true); setHash(); renderLobby();
     }
@@ -2629,6 +2659,8 @@
       const prev = getBest(G.t, G.diff, recMode);
       if (timed(G.mode)) while (G.curve.length < 12) G.curve.push(G.score);
       const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
+      // AUTO: the pack's level for the next run (a run stopped by hand changes nothing)
+      const autoMove = prefs.auto && !stopped && G.total > 0 ? autoStep(G.c, G.t, G.diff, acc, failed) : null;
       const songs = songsOf(G.c, G.t);
       // After a lane rush: the average tap offset (median is steadier, but the mean of 5+ hits is what players read
       // as "late by n"), rounded to 5 ms, with a button that sets it as the offset
@@ -2647,6 +2679,7 @@
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
         <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
+        ${autoMove !== null ? `<p class="auto-next">AUTO ${autoMove > 0 ? '▲' : autoMove < 0 ? '▼' : '→'} <span class="dtag ${prefs.diff}">${prefs.diff}</span></p>` : ''}
         ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
         <div class="result-score" id="rscore" data-to="${G.score}">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
@@ -2752,6 +2785,7 @@
       if (tab) { view.course = Number(tab.dataset.course); view.track = firstTrack(COURSES[view.course]); view.open = false; history.replaceState(null, '', '#' + COURSES[view.course].id); renderLobby(); return; }
       const df = e.target.closest('[data-diff]');
       if (df) { setDiff(df.dataset.diff); return; }
+      if (e.target.closest('[data-auto]')) { prefs.auto = !prefs.auto; store.set(PREFS_KEY, prefs); Audio.tick(true); renderLobby(); return; }
       const lf = e.target.closest('[data-life]');
       if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
       const ob = e.target.closest('[data-offset]');
@@ -2931,8 +2965,8 @@
     $('wheel').addEventListener('pointerup', endDrag);
     $('wheel').addEventListener('pointercancel', endDrag);
     function setDiff(d) {
-      if (!DIFFS[d] || d === prefs.diff) return;
-      prefs.diff = d; store.set(PREFS_KEY, prefs);
+      if (!DIFFS[d] || (d === prefs.diff && !prefs.auto)) return;
+      prefs.diff = d; prefs.auto = false; store.set(PREFS_KEY, prefs);
       Audio.tick(true);
       if (Music.playing() && Music.mode === 'lobby') Music.bpm = bpmOf(COURSES[view.course].tracks[view.track]);
       renderLobby();
