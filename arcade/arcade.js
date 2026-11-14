@@ -1097,7 +1097,7 @@
     }
     // Course chips are neon signs (2026-11-14): each course is named the way its own speakers name it, as one sign:
     // EN, ES, FR (their own two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as Hunminjeongeum wrote it,
-    // with arae-a). Each is drawn here as one bent tube (a centre line, no font), lit in the theme's colour like the
+    // with arae-a). Each is drawn here from a centre line (no font): ᄒᆞᆫ as one bent tube, the others as hollow tubes, lit in the theme's colour like the
     // rest of the arcade: unlit glass when not picked; picked, a near-white core with the theme's glow and a soft pool
     // of light on the wall behind it. A chip picked by a tap flickers on with a starter's clicks and a hum
     let igniteCourse = -1;
@@ -1109,7 +1109,13 @@
       japanese: 'M28 14H72V86H28ZM28 50H72',
       korean: 'M50 4V13M14 20H86M36 37a14 14 0 1 0 28 0a14 14 0 1 0-28 0M50 61h0M18 69V90H86'
     };
-    const neonGlyph = x => `<svg viewBox="0 0 100 100" class="sign"><path d="${SIGNS[x.id] || ''}"/></svg>`;
+    // ᄒᆞᆫ is one tube; the others are hollow tubes (owner: as single tubes they looked thin and odd): the path stroked
+    // wide, with the same path stroked narrow cut out through a mask, so the inside is empty and the glow follows the
+    // walls only
+    const HOLLOW = new Set(['english', 'spanish', 'french', 'chinese', 'japanese']);
+    const neonGlyph = x => (HOLLOW.has(x.id)
+      ? `<svg viewBox="0 0 100 100" class="sign hollow"><mask id="sign-${x.id}" maskUnits="userSpaceOnUse" x="-12" y="-12" width="124" height="124"><rect x="-12" y="-12" width="124" height="124" fill="#fff"/><path class="cut" d="${SIGNS[x.id]}"/></mask><path d="${SIGNS[x.id]}" mask="url(#sign-${x.id})"/></svg>`
+      : `<svg viewBox="0 0 100 100" class="sign"><path d="${SIGNS[x.id] || ''}"/></svg>`);
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
