@@ -154,6 +154,11 @@
     .result-note { color: var(--text-2); font-size: 14px; margin: 0; }
     .paused { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(11, 10, 18, 0.82); z-index: 4; font-weight: 900; font-size: 22px; text-align: center; padding: 20px; }
     .paused[hidden] { display: none; }
+    .paused { align-content: center; gap: 22px; cursor: pointer; }
+    .pz-text { margin: 0; }
+    .pz-speed { display: grid; gap: 8px; justify-items: center; padding: 14px 18px; border-radius: 18px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); cursor: default; }
+    .pz-speed small { font-size: 12px; letter-spacing: 0.08em; color: var(--text-2); }
+    .off-btn:disabled { opacity: 0.35; }
     .detail { padding: 18px; border-radius: 20px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); display: grid; gap: 12px; }
     .detail-lang { font-weight: 800; color: var(--text-2); }
     .detail-title { font-size: 30px; font-weight: 900; margin: 0; line-height: 1.1; }
@@ -199,7 +204,7 @@
     /* the lobby is display: flex below, which would beat the hidden attribute: it must leave the screen during a game
        (its stage arrows sat on top of the game) */
     .lobby[hidden] { display: none; }
-    .hud { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 16px 6px; max-width: 760px; width: 100%; margin: 0 auto; }
+    .hud { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 12px; padding: 12px 16px 6px; max-width: 760px; width: 100%; margin: 0 auto; }
     .hud-close { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-2); font-size: 18px; }
     /* Life: green, orange, red (the usual gauge colours, the same in every theme). The red zone and its line
        show where danger starts; a white trail shows what a miss just cost, then drains away */
@@ -504,6 +509,9 @@
     /* The score sits in the header under the left end of the life bar, with its own label (beside the LIFE label it
        read as the life) */
     .hud .lifebar { grid-row: 1; }
+    /* Pause: two bars drawn in CSS */
+    .hud-pause { display: grid; place-items: center; }
+    .hud-pause i { width: 12px; height: 14px; border: solid currentColor; border-width: 0 4px; }
     .hud .score { position: static; grid-column: 2; grid-row: 1; align-self: end; justify-self: start; margin-bottom: -5px; display: flex; align-items: baseline; gap: 6px; font-size: 14px; line-height: 1; opacity: 1; }
     .hud .score small { font-size: 10px; letter-spacing: 0.15em; color: var(--text-2); }
     /* The digits roll many times a second: a box of a fixed size on a layer of its own, so a new number is laid out
@@ -795,6 +803,7 @@
       <div class="lifebar" id="lifebar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i class="life-zone" aria-hidden="true"></i><span class="life-trail" id="lifetrail"></span><span class="life-fill" id="lifefill"></span><i class="life-line" aria-hidden="true"></i><b id="lifetag"></b></div>
       <div class="score" id="score" aria-hidden="true"></div>
       <span class="hud-time" id="time">1:00</span>
+      <button type="button" class="hud-close hud-pause" id="pause" aria-label="Pause"><i aria-hidden="true"></i></button>
       <div class="pace" id="pace" aria-hidden="true"></div>
     </div>
     <div class="stage" id="stage">
@@ -810,14 +819,14 @@
       <div class="count" id="count" aria-hidden="true"></div>
       <div class="live-rank" id="liverank" aria-hidden="true"></div>
       <div class="milestone" id="milestone" role="status"></div>
-      <button type="button" class="paused" id="paused" hidden></button>
+      <div class="paused" id="paused" role="button" tabindex="0" hidden></div>
     </div>
     <div class="lanes" id="lanes"></div>
   </section>
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-13.1"></script>
+  <script src="i18n.js?v=2026-11-14.1"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
   <script src="../shared/app.js?v=2026-11-14.2"></script>
   <script>
@@ -870,6 +879,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-14.6"></script>
+  <script src="arcade.js?v=2026-11-14.7"></script>
 </body>
 </html>

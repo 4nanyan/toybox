@@ -685,6 +685,15 @@ Built on the synthesized music that was there (no files, nothing composed by han
   within 0.02 bar of the game clock, also after a pause; layers rise and fall as described; four full bot rounds and
   the six-language UI run without errors. Nobody has listened to it: how it sounds is not tested.
 
+### Note speed and pause (2026-11-14, UTC; live)
+- Note speed (`prefs.speed`, `speedOf`, `viewMs`): x1 to x3 in steps of 0.25 (a choice; games differ, no standard).
+  Only the picture changes: a note lands at the same moment, it appears later and moves faster. The chart, the time
+  to read a question and the judging are the same at every speed. Set in the settings sheet or on the pause panel.
+- Pause: a button in the header (and, as before, leaving the page or turning the phone). The pause panel shows the
+  note speed, changeable mid-round; a tap anywhere else on it (or any key but Tab) goes on.
+- Tests (Chromium): at x2 the farthest note on the field is half the fall away; pause from the header, speed changed
+  twice, resume, no missed note by the bot; the settings row in ja; six-language UI run. Not tried on a real phone.
+
 ### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
 Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
 game, a stage would play the same pattern every time, so practice pays off:
