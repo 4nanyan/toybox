@@ -77,24 +77,42 @@
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .tagline { color: var(--text-2); margin: 0 0 18px; }
     /* Courses: six neon signs in one row with no scrolling (arcade.js: SIGNS), hung on the wall with no box around
-       them. Unlit: the glass tube, dim, a little of the theme's colour in it. Picked: a near-white core, the theme's
-       glow around it and a soft pool of light behind. A tap makes it flicker on (calm mode and reduced motion: it
-       simply comes on). The name is the chip's label for screen readers. Each sign is a 54 px high tap area at
-       least 38 px wide (WCAG 2.5.8: 24 px) */
+       them. Unlit: the glass tube, dim, a little of the theme's colour in it. Picked: the tube drawn again in light on
+       top (.lit), near white, with the theme's glow and a soft pool of light behind (::before). A tap writes the sign
+       in light: each stroke is drawn along its length, one starting just after another (--d), then the sign swells
+       once (--bloom: when the last stroke is nearly done) while the pool comes up; the sign left behind fades like an
+       afterglow. Calm mode and reduced motion: it simply comes on. Only stroke-dashoffset on a 34 px drawing,
+       transform and opacity move. The name is the chip's label for screen readers. Each sign is a 54 px high tap
+       area at least 38 px wide (WCAG 2.5.8: 24 px) */
     .lang-tabs { display: flex; gap: 4px; padding: 2px 0 8px; }
-    .lang-tab { flex: 1 1 0; min-width: 0; height: 54px; display: grid; place-items: center; border-radius: 16px; background: none; box-shadow: none; transition: transform 0.15s; }
-    .lang-tab .lt-g { display: block; line-height: 0; }
+    .lang-tab { position: relative; flex: 1 1 0; min-width: 0; height: 54px; display: grid; place-items: center; border-radius: 16px; background: none; box-shadow: none; transition: transform 0.15s; }
+    .lang-tab .lt-g { position: relative; display: block; line-height: 0; }
     .lang-tab .sign { display: block; width: min(34px, 8.6vw); height: min(34px, 8.6vw); overflow: visible; }
-    .sign path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 7.5; stroke: color-mix(in srgb, var(--neon) 30%, #3a3036); }
+    .sign path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 7.5; }
+    .sign .dim { stroke: color-mix(in srgb, var(--neon) 30%, #3a3036); }
+    .sign .lit path { stroke: color-mix(in srgb, var(--neon) 22%, #fff); }
     .sign.hollow path { stroke-width: 14; }
     .sign.hollow .cut { stroke: #000; stroke-width: 6.5; }
-    .lang-tab[aria-selected="true"] { background: radial-gradient(closest-side, rgba(var(--neon-rgb), 0.22), transparent); }
-    .lang-tab[aria-selected="true"] .sign path { stroke: color-mix(in srgb, var(--neon) 22%, #fff); }
-    .lang-tab[aria-selected="true"] .sign { filter: drop-shadow(0 0 1.5px var(--neon)) drop-shadow(0 0 5px var(--neon)) drop-shadow(0 0 12px rgba(var(--neon-rgb), 0.6)); }
-    .lang-tab.ignite .sign, .lang-tab.ignite { animation: neonOn 0.75s steps(1, end); }
-    @keyframes neonOn { 0% { opacity: 0.35; } 9% { opacity: 1; } 15% { opacity: 0.3; } 27% { opacity: 1; } 32% { opacity: 0.5; } 45%, 100% { opacity: 1; } }
-    .calm .lang-tab.ignite, .calm .lang-tab.ignite .sign { animation: none; }
-    @media (prefers-reduced-motion: reduce) { .lang-tab.ignite, .lang-tab.ignite .sign { animation: none; } }
+    .lang-tab[aria-selected="true"]::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(closest-side, rgba(var(--neon-rgb), 0.24), transparent); }
+    /* (the glow belongs to the light only: on the whole drawing it lit up the dark glass before the light arrived) */
+    .lang-tab[aria-selected="true"] .sign .lit { filter: drop-shadow(0 0 1.5px var(--neon)) drop-shadow(0 0 5px var(--neon)) drop-shadow(0 0 12px rgba(var(--neon-rgb), 0.6)); }
+    .lang-tab.dying .sign .lit { filter: drop-shadow(0 0 4px var(--neon)); }
+    .lang-tab.ignite .lit path { stroke-dasharray: 1 2; stroke-dashoffset: 1.05; animation: signTrace 0.3s cubic-bezier(.35, 0, .2, 1) forwards; animation-delay: var(--d); }
+    .lang-tab.ignite .sign { animation: signBloom 0.42s cubic-bezier(.2, .8, .3, 1) both; animation-delay: var(--bloom); }
+    .lang-tab.ignite::before { animation: signPool 0.5s ease-out both; animation-delay: var(--bloom); }
+    .lang-tab.dying .lit { animation: signAfter 0.45s ease-out forwards; }
+    @keyframes signTrace { to { stroke-dashoffset: 0; } }
+    @keyframes signBloom { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
+    @keyframes signPool { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+    @keyframes signAfter { from { opacity: 0.85; } to { opacity: 0; } }
+    .calm .lang-tab.ignite .lit path { stroke-dasharray: none; animation: none; }
+    .calm .lang-tab.ignite .sign, .calm .lang-tab.ignite::before { animation: none; }
+    .calm .lang-tab.dying .lit { animation: none; opacity: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .lang-tab.ignite .lit path { stroke-dasharray: none; animation: none; }
+      .lang-tab.ignite .sign, .lang-tab.ignite::before { animation: none; }
+      .lang-tab.dying .lit { animation: none; opacity: 0; }
+    }
     .lang-tab:hover { transform: translateY(-1px); }
 
     .wheel-wrap { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 8px; }
@@ -889,6 +907,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-14.24"></script>
+  <script src="arcade.js?v=2026-11-14.25"></script>
 </body>
 </html>

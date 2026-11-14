@@ -703,11 +703,13 @@ Hunminjeongeum wrote it, with arae-a). All six are drawn by hand from centre lin
 nothing to license): ᄒᆞᆫ as one bent tube, the other five as hollow tubes (owner: as single tubes they looked odd; a
 wide stroke with a narrow one masked out) and take the theme's colour, the same for every course, like the rest of
 the arcade. No box around them (the owner found the tall boxes distracting): unlit glass when not picked; picked, a
-near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with an
-quiet, smooth "wooom" that swells and glides up to its pitch as the sign lights, with a slow waver, then fades (a
-hum around 176 Hz: two saws a little apart, low-passed, leaving before the tail, which is two sine tones). Owner, by
-ear, over seven versions: no clicks, buzz, crackle, stutter or loud start, not too low; the "crackle at the end" was
-low saws fading out, heard on a phone speaker as a rasp) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
+near-white tube with the theme's glow and a soft pool of light behind it. Picking one (redesigned from scratch the
+same day, at the owner's request, after seven versions of a flicker and its sound): the sign is written in light.
+The light runs along each stroke, one stroke starting 45 ms after another, with one soft glass note per stroke
+climbing the minor pentatonic scale in the pack's key (so each sign has its own run); then the sign swells once while
+the pool of light comes up, on an open fifth that rings out; the sign left behind fades like an afterglow. Pure
+tones only. Calm mode and reduced motion: it simply comes on, with the closing fifth alone. Two other sounds were
+rendered for the owner to compare (a glide up; a soft switch and shimmer) and are not in the code. No flags: a language is not a country
 (W3C internationalisation guidance). The dice button beside them has no box either; it glows behind while it rolls. Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
 course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 
