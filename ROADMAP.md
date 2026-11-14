@@ -1107,6 +1107,14 @@ Lining up 50-word parts (about 140 more per course) shows no end in sight. Inste
   their frequency puts them in. Japanese also needs kanji (about 2,000 jōyō kanji) as its own track, not yet planned.
 - Script and sounds steps (kana, Hangul, pinyin and tones) and the level test stay as they are.
 
+**Decided (owner, 2026-11-14): frequency, not exams.** Words go to the level their frequency puts them in; the
+app does not aim to help with exams; whatever learners and research show to be of little use is filtered out first,
+before new content is made. Done the same day: the 13 planned, unbuilt steps "Idioms and sayings", "Everyday and
+screen" and "At work" in Japanese, Korean, English and French, and "At work" in Chinese, are taken out of the
+catalog (shared/toybox.js; they held no content, and their "coming soon" cards are gone). Spoken words come back as
+theme units inside levels 3-6, work words as an optional add-on later. Chinese "Idioms and sayings" and "Everyday
+and screen" are live and keep learners' progress: they stay until their words move into the frequency levels.
+
 **Steps**
 1. Decide the level scale and its names in every UI language (owner).
 2. Choose and licence-check word sources per language (owner approves licences).

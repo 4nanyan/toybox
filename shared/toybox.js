@@ -524,24 +524,6 @@
           parts: makeParts('sentences/', 'ja-n1', SENT_SIZES['ja-n1']),
           name: { en: 'JLPT N1', fr: 'JLPT N1', 'zh-Hans': 'JLPT N1', ja: 'JLPT N1', ko: 'JLPT N1', de: 'JLPT N1' },
           desc: { en: 'Advanced · editorials, law and economics, literature, ceremonies, formal keigo', fr: 'Avancé · éditoriaux, droit et économie, littérature, cérémonies, keigo soutenu', 'zh-Hans': '高级 · 社论、法律与经济、文学、典礼致辞、正式敬语', ja: '上級 · 社説、法律と経済、文学、式典のあいさつ、改まった敬語', ko: '고급 · 사설, 법과 경제, 문학, 의식의 인사말, 격식 경어', de: 'Fortgeschritten · Leitartikel, Recht und Wirtschaft, Literatur, Zeremonien, förmliches Keigo' }
-        },
-        {
-          id: 'ja-idioms',
-          soon: ['fourchar', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담', de: 'Redewendungen und Sprichwörter' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
-        },
-        {
-          id: 'ja-spoken',
-          soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
-        },
-        {
-          id: 'ja-work',
-          soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -618,12 +600,6 @@
           parts: makeParts('chinese/study/', 'zh-spoken', { expressions: [50], address: [50], screen: [50] }),
           name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
           desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
-        },
-        {
-          id: 'zh-work',
-          soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -679,24 +655,6 @@
           parts: makeParts('sentences/', 'ko-topik6', SENT_SIZES['ko-topik6']),
           name: { en: 'TOPIK 6', fr: 'TOPIK 6', 'zh-Hans': 'TOPIK 6级', ja: 'TOPIK 6級', ko: 'TOPIK 6급', de: 'TOPIK 6' },
           desc: { en: 'Top level · academic writing, law and diplomacy, philosophy and literature, proverbs, literary and old endings', fr: 'Niveau supérieur · écrit universitaire, droit et diplomatie, philosophie et littérature, proverbes, terminaisons littéraires et anciennes', 'zh-Hans': '最高级 · 学术写作、法律与外交、哲学与文学、俗语、文学性和古语语尾', ja: '最上級 · 学術的な文章、法律と外交、哲学と文学、ことわざ、文語と古い語尾', ko: '최고급 · 학술적 글쓰기, 법과 외교, 철학과 문학, 속담, 문어와 옛 어미', de: 'Höchste Stufe · wissenschaftliches Schreiben, Recht und Diplomatie, Philosophie und Literatur, Sprichwörter, literarische und alte Endungen' }
-        },
-        {
-          id: 'ko-idioms',
-          soon: ['fourchar', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '成语和谚语', ja: '四字熟語・ことわざ', ko: '사자성어·속담', de: 'Redewendungen und Sprichwörter' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
-        },
-        {
-          id: 'ko-spoken',
-          soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
-        },
-        {
-          id: 'ko-work',
-          soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -751,24 +709,6 @@
             ...makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, 'c2')],
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
           desc: { en: 'Proficient · nuance, law, finance, literature, idioms', fr: 'Maîtrise · nuances, droit, finance, littérature, expressions', 'zh-Hans': '精通 · 细微差别、法律、金融、文学、习语', ja: '最上級 · ニュアンス、法律、金融、文学、慣用句', ko: '최고급 · 뉘앙스, 법, 금융, 문학, 관용구', de: 'Sehr fortgeschritten · Nuancen, Recht, Finanzen, Literatur, Redewendungen' }
-        },
-        {
-          id: 'en-idioms',
-          soon: ['phrasal', 'idiomatic', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담', de: 'Redewendungen und Sprichwörter' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
-        },
-        {
-          id: 'en-spoken',
-          soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
-        },
-        {
-          id: 'en-work',
-          soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
@@ -824,24 +764,6 @@
             ...makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, 'c2')],
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
           desc: { en: 'Proficient · rhetoric, French institutions, literature, idioms', fr: 'Maîtrise · rhétorique, institutions françaises, littérature, expressions', 'zh-Hans': '精通 · 修辞、法国制度、文学、习语', ja: '最上級 · 修辞、フランスの制度、文学、慣用句', ko: '최고급 · 수사법, 프랑스의 제도, 문학, 관용구', de: 'Sehr fortgeschritten · Rhetorik, französische Institutionen, Literatur, Redewendungen' }
-        },
-        {
-          id: 'fr-idioms',
-          soon: ['idiomatic', 'sayings'],
-          name: { en: 'Idioms and sayings', fr: 'Expressions et proverbes', 'zh-Hans': '惯用语和谚语', ja: '慣用句・ことわざ', ko: '관용 표현·속담', de: 'Redewendungen und Sprichwörter' },
-          desc: { en: 'What native speakers say without thinking', fr: 'Ce que les natifs disent sans y penser', 'zh-Hans': '母语者脱口而出的说法', ja: 'ネイティブが自然に口にする表現', ko: '원어민이 입에 붙이고 사는 말', de: 'Was Muttersprachler ganz selbstverständlich sagen' }
-        },
-        {
-          id: 'fr-spoken',
-          soon: ['expressions', 'address', 'screen'],
-          name: { en: 'Everyday and screen', fr: 'Quotidien et écrans', 'zh-Hans': '日常与影视', ja: '日常とドラマ', ko: '일상과 드라마', de: 'Alltag und Bildschirm' },
-          desc: { en: 'Talk the way people really talk, on screen and off', fr: 'Parler comme on parle vraiment, à l’écran comme ailleurs', 'zh-Hans': '像真实生活和影视剧里那样说话', ja: 'ドラマでも日常でも、本当に使われる話し方', ko: '드라마 속에서도, 현실에서도 진짜 쓰는 말', de: 'So reden, wie Leute wirklich reden, in Serien und im echten Leben' }
-        },
-        {
-          id: 'fr-work',
-          soon: ['emails', 'meetings', 'calls'],
-          name: { en: 'At work', fr: 'Au travail', 'zh-Hans': '职场', ja: '仕事で', ko: '직장에서', de: 'Bei der Arbeit' },
-          desc: { en: 'The words that get things done at work', fr: 'Les mots qui font avancer le travail', 'zh-Hans': '让工作顺利推进的表达', ja: '仕事を前に進める言葉', ko: '일이 술술 풀리는 직장의 말', de: 'Die Wörter, mit denen bei der Arbeit etwas vorangeht' }
         }
       ]
     },
