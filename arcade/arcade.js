@@ -1371,6 +1371,9 @@
       const c = COURSES[view.course], t = c.tracks[view.track];
       $('lobby').hidden = true; $('result').hidden = true; $('game').hidden = false;
       if ($('tabbar')) $('tabbar').hidden = true;
+      // The page header (its logo glows and twinkles) lies under the game: taken out, so it is not animated and
+      // painted behind every frame of a round
+      document.body.classList.add('playing');
       $('notes').innerHTML = `<p class="msg">${esc(T.loading)}</p>`;
       $('lanes').innerHTML = '';
       let data;
@@ -1402,13 +1405,16 @@
       // The ghost: the best 60-second run at this difficulty (only when this run could beat it)
       G.ghost = timed(mode) && (t.kind !== 'mine' || G.allBoxes) ? getBest(t, prefs.diff, recKey(mode)) : null;
       $('pace').textContent = ''; $('pace').className = 'pace'; $('liverank').textContent = ''; $('milestone').className = 'milestone';
+      kick($('milestone')); kick($('judge'));
       $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       $('notes').innerHTML = '';
       $('paused').hidden = true;
-      $('rnotes').innerHTML = ''; $('beats').innerHTML = '';
       document.querySelectorAll('.zone').forEach(z => { z.hidden = true; });
       renderCombo(); renderScore();
-      if (G.rush) $('lanes').innerHTML = [0, 1, 2, 3].map(i => `<button type="button" class="lane pad" data-lane="${i}"><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span><span class="pad-text"></span></button>`).join('');
+      if (G.rush) $('lanes').innerHTML = [0, 1, 2, 3].map(i => `<button type="button" class="lane pad" data-lane="${i}"><i class="pad-glow" aria-hidden="true"></i><span class="key">${i + 1}<i>${KEY_HINT[i]}</i></span><span class="pad-text"></span></button>`).join('');
+      // Nodes the game writes to during play, found once
+      G.pads = [...$('lanes').children]; G.glow = G.pads.map(p => ({ el: p.firstChild, bad: false }));
+      Field.reset();
       $('time').textContent = !timed(G.mode) ? `0/${deck.total}` : '1:00';
       $('time').classList.remove('soon');
       // The first lane rush starts with its rules, on a card the player closes
@@ -1434,7 +1440,9 @@
     let stageH = 0;
     const TQ_BELOW = 150;
     let stageW = 0;
-    if (window.ResizeObserver) new ResizeObserver(es => { stageH = es[0].contentRect.height; stageW = es[0].contentRect.width; }).observe($('stage'));
+    if (window.ResizeObserver) new ResizeObserver(es => { stageH = es[0].contentRect.height; stageW = es[0].contentRect.width; Field.resize(); }).observe($('stage'));
+    // Zooming changes the pixel density without changing the stage's size
+    window.addEventListener('resize', () => Field.resize());
     // (in lane rush: 150px above the bottom, leaving room for the question box and the answers)
     const lineY = () => { const h = stageH || $('stage').clientHeight; return G && G.tq ? h - TQ_BELOW : h * 0.86; };
     function spawn(now, beatAt) {
@@ -1464,12 +1472,12 @@
       if (!G || G.over) return;
       const el = now - G.start;
       const left = !timed(G.mode) ? 1 : Math.max(0, ROUND_MS - el);
-      if (!timed(G.mode)) {
-        $('time').textContent = `${G.deck.done}/${G.deck.total}`;
-      } else {
-        const sec = Math.ceil(left / 1000);
-        $('time').textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
-        $('time').classList.toggle('soon', left <= 5000);
+      // The clock is written when it changes, not every frame (writing the same text again still dirties the layout)
+      const tick = !timed(G.mode) ? G.deck.done : Math.ceil(left / 1000);
+      if (tick !== G.tick) {
+        G.tick = tick;
+        setText($('time'), !timed(G.mode) ? `${G.deck.done}/${G.deck.total}` : `${Math.floor(tick / 60)}:${String(tick % 60).padStart(2, '0')}`);
+        if (timed(G.mode)) $('time').classList.toggle('soon', tick <= 5);
       }
       // Beat pulse: kick on every beat, hi-hat on the off-beat
       const b = Math.floor(el / G.beatMs);
@@ -1477,16 +1485,14 @@
         G.beat = b;
         // Without music the beat is a plain kick and hi-hat
         if (!Music.playing()) { Audio.kick(); setTimeout(() => { if (G && !G.over) Audio.hat(); }, G.beatMs / 2); }
-        const hl = $('hitline'); hl.classList.remove('pulse'); void hl.offsetWidth; hl.classList.add('pulse');
-        // New cards spawn on a beat
+        // New cards spawn on a beat (the line's pulse and the rails' glow on the beat are drawn by the field)
         if (G.rush) { rushPhrase(b); if (G.over) return; }
         else if (!G.note && !G.lock) { spawn(now, G.start + b * G.beatMs); if (G.over) return; }
-        beatFx();
       }
-      if (G.rush) drawBeats(now);
+      // The lane rush: first the rules for this moment, then one drawing of the field
+      if (G.rush) { rushFrame(now); Field.frame(now); }
       // Life drains while a card falls (scaled to its fall time), so waiting until the last moment costs life;
       // never between cards or during a pause
-      if (G.rush) rushFrame(now);
       if (!G.failed && ((G.note && !G.note.done) || (G.rush && G.cur))) {
         const dt = Math.min(100, now - (G.lifeT || now));
         G.life = Math.max(0, G.life - LIFE_DRAIN[G.diff] * dt / G.fallMs);
@@ -1507,7 +1513,7 @@
       }
       if (timed(G.mode)) {
         while (G.curve.length < Math.min(12, Math.floor(el / 5000))) G.curve.push(G.score);
-        if (G.ghost && now - G.paceAt > 120) { G.paceAt = now; renderPace(el); }
+        if (G.ghost && now - G.paceAt > 250) { G.paceAt = now; renderPace(el); }
       }
       if (timed(G.mode) && left <= 10000 && !G.final) goFinal();
       if (left <= 0) return finish();
@@ -1545,8 +1551,6 @@
         sparks(lanes[lane]);
         burst(grade);
         if (grade === 'PERFECT') {
-          // PERFECT: the hit line flashes (the stage no longer shakes, which broke focus)
-          if (!prefs.calm) { const hl = $('hitline'); hl.classList.remove('perfect'); void hl.offsetWidth; hl.classList.add('perfect'); }
         }
         buzz(grade === 'PERFECT' ? 14 : 8);
       } else {
@@ -1615,11 +1619,9 @@
     // Two rules, as in any rhythm game: every note that falls is hit as it reaches the line (a long note is held to
     // its end), and a question bar across all four lanes is answered as it reaches the line by tapping the pad
     // that shows the right answer. The pads show the answers of the next question bar to land
-    const laneX = i => `calc(12px + (100% - 24px) * ${(0.125 + i * 0.25).toFixed(3)})`;
     const ANS_H = 40, TAP_H = 26;
     // Moving things land on whole device pixels: fractional positions make edges and text shimmer as they move
     const snap = v => { const d = window.devicePixelRatio || 1; return Math.round(v * d) / d; };
-    const rushSpeed = () => Math.max(0.01, (lineY() - (G.top0 || 0) - ANS_H) / G.fallMs);
     // ---------- Flick and slide notes ----------
     // A flick is a tap note pressed and then swiped up (FLICK_PX or more, before its GOOD window closes; judged on
     // the press time). On a keyboard: the lane key, then Space before the window closes (or Space up to
@@ -1631,7 +1633,6 @@
     // during a lane change both lanes count, and SLIDE_GRACE more on either side. Off the path longer than that, or
     // let go before the end (beyond the GREAT window), it breaks like a hold
     const SLIDE_GRACE = 120;
-    let slideIds = 0;
     // Path times are kept relative to the head (r = ms after the note reaches the line), so pauses need no update.
     // Lane changes are centred on equal segments of the note and take n.tr ms
     function slideX(n, r) {
@@ -1665,62 +1666,25 @@
       const lane = [0, 1, 2, 3].find(l => on[l] && slideOk(n, r, l));
       if (now >= n.tail) { n.done = true; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, Math.round(slideX(n, n.tail - n.arrive)), true); return true; }
       if (lane !== undefined) {
-        n.offSince = 0;
-        if (n.el.classList.contains('lost')) n.el.classList.remove('lost');
-        // Catching the next lane: a small tick and spark, so every step of the path has weight
-        if (n.onLane != null && lane !== n.onLane) { Audio.tick(true); burst('GREAT', lane, true); }
+        n.offSince = 0; n.lost = false;
+        // Catching the next lane: a small tick and ring, so every step of the path has weight
+        if (n.onLane != null && lane !== n.onLane) { Audio.tick(true); Field.hit(lane, 'GREAT', 'catch'); }
         n.onLane = lane;
         return false;
       }
       // Off the path (or let go) near the end counts as held to the end, as for holds
       if (now >= n.tail - G.win[1]) { n.done = true; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.onLane, true); return true; }
-      if (!n.offSince) { n.offSince = now; n.el.classList.add('lost'); }
+      if (!n.offSince) { n.offSince = now; n.lost = true; }
       if (now - n.offSince > SLIDE_GRACE) { breakSlide(n, now, n.onLane); return true; }
       return false;
     }
     // A slide let go or left: it turns grey and falls on past the line with the part not yet played, so the miss is
-    // seen; it no longer takes input (it is done) and is drawn by ghostFrame until it leaves the stage
+    // seen; it no longer takes input (it is done) and stays in G.ghosts until it has passed the line
     function breakSlide(n, now, lane) {
       n.g0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0;
-      n.done = true; n.ghost = true; n.holding = false;
-      n.el.classList.remove('holding', 'lost'); n.el.classList.add('broken');
+      n.done = true; n.ghost = true; n.holding = false; n.lost = false;
       (G.ghosts = G.ghosts || []).push(n);
       fillerJudge('MISS', n, lane, true);
-    }
-    function ghostFrame(now, ly, sp) {
-      if (!G.ghosts || !G.ghosts.length) return;
-      const H = stageH || $('stage').clientHeight;
-      G.ghosts = G.ghosts.filter(n => {
-        const h = TAP_H + (n.tail - n.arrive - n.g0) * sp;
-        drawSlide(n, n.g0, h, sp);
-        const y = snap(ly - (n.arrive + n.g0 - now) * sp + (n.g0 ? TAP_H / 2 : 0) - h);
-        n.el.style.transform = `translate3d(0, ${y}px, 0)`;
-        if (y < H) return true;
-        n.el.remove();
-        return false;
-      });
-    }
-    // Draws a slide from r0 (ms after its head reached the line) to its end, in an element h px tall
-    function drawSlide(n, r0, h, sp) {
-      const W = stageW || $('stage').clientWidth, lw = (W - 24) / 4, x = r => 12 + lw * (0.5 + slideX(n, r));
-      const len = n.tail - n.arrive, seg = len / n.path.length, y = r => h - TAP_H / 2 - (r - r0) * sp;
-      const rs = [r0];
-      for (let i = 1; i < n.path.length; i++) [seg * i - n.tr / 2, seg * i + n.tr / 2].forEach(r => { if (r > r0 && r < len) rs.push(r); });
-      rs.push(len);
-      const d = rs.map((r, i) => `${i ? 'L' : 'M'}${x(r).toFixed(1)} ${y(r).toFixed(1)}`).join('');
-      const P = n.parts, bw = Math.max(14, lw * 0.5);
-      if (P.d !== d) { P.d = d; P.glow.setAttribute('d', d); P.body.setAttribute('d', d); P.core.setAttribute('d', d); }
-      if (P.bw !== bw) { P.bw = bw; P.body.setAttribute('stroke-width', bw.toFixed(1)); P.glow.setAttribute('stroke-width', (bw + 18).toFixed(1)); }
-      const hx = x(r0), hy = h - TAP_H / 2;
-      if (n.holding) {
-        if (!P.held) { P.held = true; P.head.setAttribute('width', '0'); }
-        P.puck.setAttribute('cx', hx.toFixed(1)); P.puck.setAttribute('cy', hy.toFixed(1));
-      } else {
-        const nw = lw - 10;
-        P.head.setAttribute('x', (hx - nw / 2).toFixed(1)); P.head.setAttribute('y', (h - TAP_H).toFixed(1)); P.head.setAttribute('width', nw.toFixed(1));
-      }
-      const hs = `${h.toFixed(1)}px`;
-      if (n.el.style.height !== hs) n.el.style.height = hs;
     }
     // A flick that swiped (or met Space) in time: graded on its press, with a whoosh and a streak up its lane
     function flickHit(n) {
@@ -1729,11 +1693,7 @@
       (G.offs = G.offs || []).push(n.fp.off + (prefs.offset || 0));
       G.flicks = (G.flicks || 0) + 1;
       Audio.whoosh();
-      if (!prefs.calm) {
-        const s = document.createElement('div');
-        s.className = 'fstreak'; s.style.left = laneX(n.lane); s.style.top = `${lineY()}px`;
-        $('stage').appendChild(s); setTimeout(() => s.remove(), 360);
-      }
+      Field.streak(n.lane);
       fillerJudge(n.fp.grade, n, n.lane);
     }
     // A flick pressed but not swiped: MISS when the finger lifts
@@ -1745,11 +1705,11 @@
       const q = G.next();
       if (!q) { G.deckOut = true; G.nextBorn = 0; return null; }
       specials(q);
-      const n = { kind: 'qbar', q, lane: null, born, arrive: born + G.fallMs, el: null, done: false };
+      const n = { kind: 'qbar', q, lane: null, born, arrive: born + G.fallMs, done: false };
       G.rnotes.push(n);
       // The moment a question lands stays free of other notes, in every lane
       const pad = G.beatMs * 0.6;
-      G.rnotes.forEach(x => { if (x.kind !== 'qbar' && !x.done && x.arrive < n.arrive + pad && (x.tail || x.arrive) > n.arrive - pad) { x.done = true; if (x.el) x.el.remove(); } });
+      G.rnotes.forEach(x => { if (x.kind !== 'qbar' && !x.done && x.arrive < n.arrive + pad && (x.tail || x.arrive) > n.arrive - pad) x.done = true; });
       G.rnotes = G.rnotes.filter(x => !x.done);
       G.nextBorn = n.arrive;
       return n;
@@ -1763,95 +1723,436 @@
     }
     // The pads show the answers of the nearest question bar still to answer
     function rushPads() {
-      const cur = G.rnotes.filter(n => n.kind === 'qbar' && !n.done).sort((x, y) => x.arrive - y.arrive)[0] || null;
+      let cur = null;
+      for (let i = 0, ns = G.rnotes; i < ns.length; i++) { const n = ns[i]; if (n.kind === 'qbar' && !n.done && (!cur || n.arrive < cur.arrive)) cur = n; }
       if (cur === G.cur) return;
       G.cur = cur;
-      // The question, still, in the box on top; its answers, still, in the strip under the line, one per lane
-      const tg = $('target'), st = $('astrip');
-      tg.classList.toggle('gold', !!(cur && cur.q.gold));
-      tg.innerHTML = cur ? `${cur.q.gold ? '<b class="gold-tag">GOLD ×2</b>' : ''}<span class="note-label">${esc(cur.q.label)}</span><span class="note-main ${cur.q.cls}" lang="${cur.q.lang}">${cur.q.html}</span>${cur.q.sub ? `<span class="note-sub">${esc(cur.q.sub)}</span>` : ''}` : '';
-      if (cur) fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
-      st.hidden = !cur;
-      st.innerHTML = cur ? cur.q.opts.map(o => `<span lang="${cur.q.optLang || cur.q.lang}">${esc(o)}</span>`).join('') : '';
-      st.querySelectorAll('span').forEach(o => fit(o, () => o.scrollHeight <= o.clientHeight + 1 && o.scrollWidth <= o.clientWidth + 1, 10));
-      document.querySelectorAll('.lane.pad').forEach((b, i) => {
-        const t = b.querySelector('.pad-text');
-        t.style.fontSize = '';
-        t.textContent = cur ? cur.q.opts[i] : '';
-        t.lang = cur ? (cur.q.optLang || cur.q.lang) : '';
-        b.classList.toggle('has-ans', !!cur);
-        if (cur) fit(t, () => b.scrollHeight <= b.clientHeight + 1 && t.scrollWidth <= t.clientWidth + 1, 11);
+      // The question, still, in the box under the line; its answers, still, in the strip, one per lane. Every write
+      // comes first and the measuring after, so a new question costs one layout, not one per box
+      const tg = $('target'), st = $('astrip'), q = cur && cur.q;
+      tg.classList.toggle('gold', !!(q && q.gold));
+      tg.innerHTML = q ? `${q.gold ? '<b class="gold-tag">GOLD ×2</b>' : ''}<span class="note-label">${esc(q.label)}</span><span class="note-main ${q.cls}" lang="${q.lang}">${q.html}</span>${q.sub ? `<span class="note-sub">${esc(q.sub)}</span>` : ''}` : '';
+      st.hidden = !q;
+      st.innerHTML = q ? q.opts.map(o => `<span lang="${q.optLang || q.lang}">${esc(o)}</span>`).join('') : '';
+      // The pads carry the answers as text too (not shown: the strip is where they are read)
+      G.pads.forEach((b, i) => {
+        const t = b.lastChild;
+        t.textContent = q ? q.opts[i] : '';
+        t.lang = q ? (q.optLang || q.lang) : '';
+        b.classList.toggle('has-ans', !!q);
       });
+      if (!q) return;
+      fit(tg.querySelector('.note-main'), () => tg.scrollHeight <= tg.clientHeight + 1, 14);
+      st.querySelectorAll('span').forEach(o => fit(o, () => o.scrollHeight <= o.clientHeight + 1 && o.scrollWidth <= o.clientWidth + 1, 10));
     }
+    // The rules of one frame: what appears, what is held to its end, what ran past the line. Nothing is drawn or
+    // measured here (Field.frame draws from the same notes right after)
     function rushFrame(now) {
-      const ly = lineY(), late = G.win[2] + (prefs.offset || 0), sp = rushSpeed();
+      const late = G.win[2] + (prefs.offset || 0);
       if (!G.deckOut && G.nextBorn && now >= G.nextBorn - G.beatMs) rushQueue(G.nextBorn);
       chartFill(now);
-      // First every new note (each measures itself to fit its text), then the moves: no layout read after a write
-      G.rnotes.forEach(n => {
-        if (n.done) return;
-        if (!n.el && now >= n.born - 120) {
-          n.el = document.createElement('div');
-          if (n.kind === 'qbar') {
-            const q = n.q;
-            n.el.className = 'rnote qbar' + (prefs.calm ? '' : ' enter') + (q.gold ? ' gold' : '');
-            // A timing marker only: the question and its answers stay still on screen (moving text smears)
-            n.el.innerHTML = `<span class="qb-mark" aria-hidden="true">${q.gold ? '★' : '?'}</span>`;
-            $('rnotes').appendChild(n.el);
-          } else if (n.path) {
-            // A slide: one SVG across the whole highway, redrawn each frame from the path (a glow, the ribbon, a white
-            // core, the head and the puck that rides the line while followed)
-            const gid = `sg${++slideIds}`;
-            n.el.className = 'rnote sliden';
-            n.el.innerHTML = `<svg aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color: var(--neon)"/><stop offset="1" style="stop-color: var(--hot)"/></linearGradient></defs>`
-              + `<path class="s-glow"/><path class="s-body" stroke="url(#${gid})"/><path class="s-core"/><rect class="s-head" rx="9" height="${TAP_H}"/><circle class="s-puck" r="${TAP_H / 2}"/></svg>`;
-            const q = sel => n.el.querySelector(sel);
-            n.parts = { glow: q('.s-glow'), body: q('.s-body'), core: q('.s-core'), head: q('.s-head'), puck: q('.s-puck') };
-            $('rnotes').appendChild(n.el);
-          } else {
-            n.el.className = `rnote ${n.kind === 'hold' ? 'holdn' : n.flick ? 'tapn flickn' : 'tapn'}`;
-            if (n.flick) n.el.innerHTML = '<svg viewBox="0 0 34 22" aria-hidden="true"><path d="M5 18L17 6L29 18"/></svg>';
-            n.el.style.left = laneX(n.lane);
-            $('rnotes').appendChild(n.el);
-          }
-        }
-      });
-      G.rnotes.forEach(n => {
-        if (n.done || !n.el) return;
-        let bottom = ly - (n.arrive - now) * sp, h = n.kind === 'qbar' ? ANS_H : TAP_H;
+      let gone = false;
+      for (let i = 0, ns = G.rnotes; i < ns.length; i++) {
+        const n = ns[i];
+        if (n.done) { gone = true; continue; }
+        // A note is on the field (and can be played) from just before its fall begins
+        if (!n.on) { if (now < n.born - 120) continue; n.on = true; }
         if (n.path) {
-          if (n.holding && slideFollow(n, now)) return;
-          if (n.done) return;
-          const r0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0;
-          h = TAP_H + (n.tail - n.arrive - r0) * sp;
-          if (n.holding) bottom = ly + TAP_H / 2;
-          drawSlide(n, r0, h, sp);
-          const y = snap(bottom - h);
-          n.y = y;
-          n.el.style.transform = `translate3d(0, ${y}px, 0)`;
-          if (!n.holding && now > n.arrive + late) breakSlide(n, now, null);
-          return;
-        }
-        if (n.kind === 'hold') {
-          h = TAP_H + (n.tail - n.arrive) * sp;
-          // While held, the head stays on the line and the body shrinks into it
-          if (n.holding) { bottom = ly + TAP_H / 2; h = Math.max(TAP_H, (n.tail - now) * sp + TAP_H); }
-          const hs = `${h.toFixed(1)}px`;
-          if (n.el.style.height !== hs) n.el.style.height = hs;
-          if (n.holding && now >= n.tail) { n.done = true; G.held[n.holdLane] = null; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.holdLane, true); return; }
-        }
-        const y = snap(bottom - h);
-        n.y = y;
-        n.el.style.transform = `translate3d(-50%, ${y}px, 0)`;
-        if (!n.holding && now > n.arrive + late) {
+          if (n.holding) slideFollow(n, now);
+          else if (now > n.arrive + late) breakSlide(n, now, null);
+        } else if (n.kind === 'hold' && n.holding) {
+          // While held, the head stays on the line and the body runs into it
+          if (now >= n.tail) { n.done = true; G.held[n.holdLane] = null; G.holds = (G.holds || 0) + 1; fillerJudge('PERFECT', n, n.holdLane, true); }
+        } else if (now > n.arrive + late) {
           n.done = true;
           if (n.kind === 'qbar') rushResolve('MISS', n, null); else fillerJudge('MISS', n, null);
         }
-      });
-      G.rnotes = G.rnotes.filter(n => !n.done);
-      ghostFrame(now, ly, sp);
+        if (n.done) gone = true;
+      }
+      if (gone) G.rnotes = G.rnotes.filter(n => !n.done);
+      // Broken long notes fall on, grey, until their end has passed the line
+      if (G.ghosts) for (let i = G.ghosts.length - 1; i >= 0; i--) if (G.ghosts[i].tail < now - G.fallMs * 0.12) G.ghosts.splice(i, 1);
       rushPads();
     }
+    // ---------- The field ----------
+    // FIELD:START (the tests give the effects between these two marks their own random numbers)
+    // The highway is drawn in perspective on two canvases: the road once (fieldbg), and every frame only what moves
+    // or flashes (field): rails, beat lines, the judgement line, notes, long notes and hit effects. A frame writes
+    // nothing to the DOM, so it costs no style recalculation, layout or layer update (the notes used to be elements
+    // moved one by one; long notes changed height and slides rebuilt their SVG path every frame). The question, the
+    // answers, the pads and the HUD stay real text in the DOM. Sizes are read on resize, never in a frame.
+    const Field = (() => {
+      const bgc = $('fieldbg'), fgc = $('field');
+      const bx = bgc.getContext('2d'), cx = fgc.getContext('2d');
+      // FAR: width of the far end of the highway as a share of the near end (the judgement line); tuned by eye, no
+      // standard exists. The canvases follow the screen's pixel density up to DPR_MAX (a 3x phone shows no gain from
+      // the extra pixels on moving glows, and pays for them every frame)
+      const FAR = 0.4, U_MIN = -0.45, DPR_MAX = 2;
+      // The canvases end just under the line (CUT px below it; the question box covers the rest of the stage)
+      const CUT = 12;
+      const g = { ok: false, W: 0, H: 0, ch: 0, dpr: 1, ly: 0, fy: 0, vy: 0, mx: 0, lw: 0, nw: 0, k: 1 / FAR - 1, far: FAR };
+      const still = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+      // Calm mode, or the system asking for less motion: notes still travel, hits only glow softly
+      const quiet = () => prefs.calm || still.matches;
+      let C = null, GR = {}, SP = {}, FONT = {}, last = 0, lineHot = 0;
+      // If frames keep coming late, the field draws fewer pixels: full density, then 3/4, then half (never under
+      // one canvas pixel per CSS pixel). Where a browser shows a canvas without the graphics chip, copying it to
+      // the screen is the cost and it grows with the pixel count (measured in software-rendered Chromium: 4 times
+      // the pixels, 4 times the time). A steady slower rate (30 frames a second in a phone's low power mode) is
+      // not late: each frame is compared with the fastest frame of the same two seconds
+      let fine = 1, wN = 0, wLate = 0, wMin = 1e9;
+      function watch(dt) {
+        if (dt < wMin) wMin = dt;
+        if (dt > wMin * 1.5 + 2) wLate++;
+        if (++wN < 120) return;
+        const late = wLate;
+        wN = wLate = 0; wMin = 1e9;
+        if (late >= 8 && fine > 0.5 && g.dpr > 1) { fine -= 0.25; resize(); }
+      }
+
+      // One projection for everything on the field (road, beat lines, notes, long notes, slides, effects).
+      // u: the time left until the line as a share of the fall (1 as a note appears, 0 on the line, below 0 once
+      // past it). Something approaching at a steady speed grows as 1 / distance, so its scale is 1 / (1 + k u):
+      // slow and small far away, fast and full size at the line. The hit moment itself (u = 0) is the same clock
+      // as ever; only where a note is drawn before and after it changed.
+      const sc = u => 1 / (1 + g.k * (u < U_MIN ? U_MIN : u));
+      // Screen position at scale s of lane position X (0 is the left edge of the highway, 4 the right edge; lane i
+      // is centred on i + 0.5)
+      const px = (X, s) => g.mx + (X - 2) * g.lw * s;
+      const py = s => g.vy + (g.ly - g.vy) * s;
+      const project = (X, u) => { const s = sc(u); return { x: px(X, s), y: py(s), s }; };
+      // Notes fade in out of the far end
+      const far = u => (u >= 1 ? 0 : u > 0.88 ? (1 - u) / 0.12 : 1);
+
+      function theme() {
+        const cs = getComputedStyle(document.body);
+        const v = (n, d) => { const s = cs.getPropertyValue(n).trim(); return /^#[0-9a-f]{6}$/i.test(s) ? s : d; };
+        const rgb = hex => { const n = parseInt(hex.slice(1), 16); return `${n >> 16}, ${(n >> 8) & 255}, ${n & 255}`; };
+        const neon = v('--neon', '#7c5cff'), hot = v('--hot', '#ff4fa3'), cyan = v('--cyan', '#2ee6d6'), gold = v('--gold', '#ffd23f'), miss = v('--miss', '#ff5d5d');
+        C = { neon, hot, cyan, gold, miss, good: '#8be36b', font: cs.fontFamily || 'sans-serif',
+          rgb: { neon: rgb(neon), hot: rgb(hot), cyan: rgb(cyan), gold: rgb(gold), miss: rgb(miss), good: '139, 227, 107', final: '255, 77, 109' } };
+        FONT = {};
+      }
+      const font = size => FONT[size] || (FONT[size] = `italic 900 ${size}px ${C.font}`);
+      const rrect = (x, l, t, w, h, r) => { x.beginPath(); x.moveTo(l + r, t); x.arcTo(l + w, t, l + w, t + h, r); x.arcTo(l + w, t + h, l, t + h, r); x.arcTo(l, t + h, l, t, r); x.arcTo(l, t, l + w, t, r); x.closePath(); };
+      // A piece of road between two lane positions and two depths (u0 nearer, u1 farther)
+      const quad = (x, X0, X1, u0, u1) => { const s0 = sc(u0), s1 = sc(u1); x.beginPath(); x.moveTo(px(X0, s0), py(s0)); x.lineTo(px(X1, s0), py(s0)); x.lineTo(px(X1, s1), py(s1)); x.lineTo(px(X0, s1), py(s1)); x.closePath(); };
+      const img = (sp, x, y, s) => cx.drawImage(sp.c, x - sp.w * s / 2, y - sp.h * s / 2, sp.w * s, sp.h * s);
+
+      // Notes are drawn once, glow included, and then only copied and scaled each frame (a blurred shadow per note
+      // per frame is the slow way)
+      function sprite(w, h, pad, paint) {
+        const c = document.createElement('canvas'), x = c.getContext('2d');
+        c.width = Math.ceil((w + pad * 2) * g.dpr); c.height = Math.ceil((h + pad * 2) * g.dpr);
+        x.scale(g.dpr, g.dpr); x.translate(pad, pad);
+        paint(x, w, h);
+        return { c, w: w + pad * 2, h: h + pad * 2 };
+      }
+      function sprites() {
+        const d = g.dpr, R = C.rgb;
+        const bar = (c1, c2, glow) => sprite(g.nw, TAP_H, 16, (x, w, h) => {
+          if (glow) { x.shadowColor = glow; x.shadowBlur = 12 * d; }
+          const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#fff'); gr.addColorStop(0.5, c1); gr.addColorStop(1, c2);
+          x.fillStyle = gr; rrect(x, 0, 0, w, h, 9); x.fill();
+          x.shadowColor = 'transparent'; x.save(); x.clip(); x.fillStyle = 'rgba(0, 0, 0, 0.25)'; x.fillRect(0, h - 3, w, 3); x.restore();
+        });
+        SP.tap = bar(C.neon, `rgba(${R.neon}, 0.85)`, `rgba(${R.neon}, 0.85)`);
+        SP.tapGold = bar(C.gold, C.gold, `rgba(${R.gold}, 0.85)`);
+        SP.grey = bar('#a09cb4', '#6d697c', null);
+        // A flick: a hot bar with an up chevron
+        SP.flick = sprite(g.nw, TAP_H, 16, (x, w, h) => {
+          x.shadowColor = C.hot; x.shadowBlur = 12 * d;
+          const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#fff'); gr.addColorStop(0.5, C.hot); gr.addColorStop(1, C.hot);
+          x.fillStyle = gr; rrect(x, 0, 0, w, h, 9); x.fill();
+          x.shadowBlur = 4 * d; x.strokeStyle = '#fff'; x.lineWidth = 4.5; x.lineCap = 'round'; x.lineJoin = 'round';
+          x.beginPath(); x.moveTo(w / 2 - 12, 6); x.lineTo(w / 2, -6); x.lineTo(w / 2 + 12, 6); x.stroke();
+        });
+        // A slide's head, and the puck that rides the line while the slide is followed
+        SP.head = sprite(g.nw, TAP_H, 16, (x, w, h) => {
+          x.shadowColor = C.hot; x.shadowBlur = 6 * d; x.fillStyle = '#fff'; rrect(x, 1.5, 1.5, w - 3, h - 3, 8); x.fill();
+          x.shadowColor = 'transparent'; x.strokeStyle = C.hot; x.lineWidth = 3; x.stroke();
+        });
+        SP.puck = sprite(TAP_H, TAP_H, 16, (x, w, h) => { x.shadowColor = C.hot; x.shadowBlur = 10 * d; x.fillStyle = '#fff'; x.beginPath(); x.arc(w / 2, h / 2, w / 2, 0, 6.2832); x.fill(); });
+        // A question bar: a timing marker across all four lanes ("?", a star for gold); the question and its
+        // answers stay still in the DOM
+        const qbar = (edge, rgbv, mark, top) => sprite(g.W - 24, ANS_H, 14, (x, w, h) => {
+          x.shadowColor = `rgba(${rgbv}, 0.45)`; x.shadowBlur = 12 * d;
+          const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, top); gr.addColorStop(1, '#17152a');
+          rrect(x, 0, 0, w, h, 14); x.fillStyle = gr; x.fill();
+          x.shadowColor = 'transparent'; x.save(); x.clip(); x.fillStyle = edge; x.fillRect(0, h - 5, w, 5); x.restore();
+          rrect(x, 0.75, 0.75, w - 1.5, h - 1.5, 13.5); x.strokeStyle = `rgba(${rgbv}, 0.7)`; x.lineWidth = 1.5; x.stroke();
+          x.font = `900 22px ${C.font}`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = edge;
+          x.shadowColor = `rgba(${rgbv}, 0.8)`; x.shadowBlur = 8 * d; x.fillText(mark, w / 2, h / 2 - 2);
+        });
+        SP.qbar = qbar(C.cyan, R.cyan, '?', '#34305a');
+        SP.qgold = qbar(C.gold, R.gold, '★', '#4a3a12');
+        SP.qgrey = qbar('#8a8699', '138, 134, 153', '?', '#2a2838');
+      }
+      function gradients() {
+        const v = (y0, y1, stops) => { const gr = cx.createLinearGradient(0, y0, 0, y1); stops.forEach(s => gr.addColorStop(s[0], s[1])); return gr; };
+        const R = C.rgb, fade = g.fy + (g.ly - g.fy) * 0.3;
+        // Rails: the theme colour, gold in fever, red in the final stretch; they fade out toward the far end
+        GR.rail = [R.neon, R.gold, R.final].map(c => v(g.fy, fade, [[0, `rgba(${c}, 0)`], [1, `rgba(${c}, 1)`]]));
+        GR.line = v(g.ly - 16, g.ly + 16, [[0, `rgba(${R.hot}, 0)`], [0.5, `rgba(${R.hot}, 0.65)`], [1, `rgba(${R.hot}, 0)`]]);
+        GR.slide = v(g.fy, g.ly, [[0, C.hot], [1, C.neon]]);
+        // Light up a lane from the line: three heights (BEAM_U) per colour
+        GR.beam = {};
+        Object.keys(R).forEach(c => { GR.beam[c] = BEAM_U.map(t => v(g.ly, py(sc(t)), [[0, `rgba(${R[c]}, 0.75)`], [1, `rgba(${R[c]}, 0)`]])); });
+      }
+      const BEAM_U = [0.16, 0.4, 0.75];
+      // The road itself, drawn once per size and theme
+      function road() {
+        const x = bx, R = C.rgb;
+        x.setTransform(g.dpr, 0, 0, g.dpr, 0, 0); x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, g.W, g.ch);
+        quad(x, 0, 4, 0, 1);
+        x.fillStyle = 'rgba(8, 7, 16, 0.62)'; x.fill();
+        const gr = x.createLinearGradient(0, g.fy, 0, g.ly); gr.addColorStop(0, `rgba(${R.neon}, 0.04)`); gr.addColorStop(1, `rgba(${R.neon}, 0.22)`);
+        x.fillStyle = gr; x.fill();
+        // Every other lane a shade lighter, and the dividers that run to the vanishing point
+        x.fillStyle = 'rgba(255, 255, 255, 0.035)';
+        for (let i = 1; i < 4; i += 2) { quad(x, i, i + 1, 0, 1); x.fill(); }
+        x.strokeStyle = 'rgba(255, 255, 255, 0.17)'; x.lineWidth = 1.5; x.beginPath();
+        for (let i = 1; i < 4; i++) { x.moveTo(px(i, FAR), g.fy); x.lineTo(px(i, 1), g.ly); }
+        x.stroke();
+        // Where each lane's notes land: a slot on the line, over its pad
+        for (let i = 0; i < 4; i++) {
+          rrect(x, px(i + 0.5, 1) - g.nw / 2, g.ly - TAP_H / 2, g.nw, TAP_H, 9);
+          x.fillStyle = `rgba(${R.neon}, 0.14)`; x.fill(); x.strokeStyle = 'rgba(255, 255, 255, 0.28)'; x.lineWidth = 1.5; x.stroke();
+        }
+        // The far end fades into the dark
+        x.globalCompositeOperation = 'destination-in';
+        const fd = x.createLinearGradient(0, g.fy, 0, g.fy + (g.ly - g.fy) * 0.3); fd.addColorStop(0, 'rgba(0, 0, 0, 0)'); fd.addColorStop(1, '#000');
+        x.fillStyle = fd; x.fillRect(0, 0, g.W, g.ch);
+        x.globalCompositeOperation = 'source-over';
+      }
+      function build() { if (!C) theme(); gradients(); sprites(); road(); }
+      // Called when the stage changes size (and once when a round starts): the only place sizes are read
+      function resize() {
+        const W = stageW || $('stage').clientWidth, H = stageH || $('stage').clientHeight;
+        if (!(W >= 120 && H > TQ_BELOW + 20)) return; // hidden, or far too small to play
+        const dpr = Math.max(1, Math.min(DPR_MAX, window.devicePixelRatio || 1) * fine);
+        if (g.ok && W === g.W && H === g.H && dpr === g.dpr) return;
+        g.W = W; g.H = H; g.dpr = dpr; g.ly = H - TQ_BELOW; g.ch = g.ly + CUT; g.fy = 6; g.vy = (g.fy - g.ly * FAR) / (1 - FAR); g.mx = W / 2; g.lw = (W - 24) / 4; g.nw = g.lw - 10;
+        bgc.width = fgc.width = Math.round(W * dpr); bgc.height = fgc.height = Math.round(g.ch * dpr);
+        g.ok = true;
+        build();
+        if (G && !G.over) frame(G.pausedAt || last || performance.now());
+      }
+      // A new round: the theme's colours, a clean field
+      function reset() {
+        theme(); clear();
+        if (g.ok) build();
+        resize();
+        if (g.ok) frame(performance.now());
+      }
+
+      // ---- Long notes (holds and slides): a ribbon of road from the part still to play to the far end ----
+      const PX = new Float32Array(12), PU = new Float32Array(12);
+      let pm = 0;
+      const pt = (n, r, now, fall) => { PX[pm] = (n.path ? slideX(n, r) : n.lane) + 0.5; PU[pm++] = (n.arrive + r - now) / fall; };
+      function longPath(n, now, fall) {
+        const len = n.tail - n.arrive, p = n.path;
+        // Played so far: a held note is eaten at the line, a broken one keeps what was left of it
+        const r0 = n.ghost ? n.g0 : n.holding ? Math.min(Math.max(0, now - n.arrive), len) : 0;
+        pm = 0; pt(n, r0, now, fall);
+        if (p) {
+          const seg = len / p.length;
+          for (let i = 1; i < p.length; i++) { const a = seg * i - n.tr / 2, b = a + n.tr; if (a > r0 && a < len) pt(n, a, now, fall); if (b > r0 && b < len) pt(n, b, now, fall); }
+        }
+        pt(n, len, now, fall);
+        if (PU[0] >= 1 || PU[pm - 1] < U_MIN) return false;
+        // Nothing is drawn beyond the far end: the last piece is cut there (lane position is linear along a piece)
+        while (pm > 2 && PU[pm - 2] >= 1) pm--;
+        if (PU[pm - 1] > 1) { const a = pm - 2, t = (1 - PU[a]) / (PU[pm - 1] - PU[a]); PX[pm - 1] = PX[a] + (PX[pm - 1] - PX[a]) * t; PU[pm - 1] = 1; }
+        return true;
+      }
+      const ribbon = hw => {
+        cx.beginPath();
+        for (let i = 0; i < pm; i++) { const s = sc(PU[i]); if (i) cx.lineTo(px(PX[i] - hw, s), py(s)); else cx.moveTo(px(PX[i] - hw, s), py(s)); }
+        for (let i = pm - 1; i >= 0; i--) { const s = sc(PU[i]); cx.lineTo(px(PX[i] + hw, s), py(s)); }
+        cx.closePath();
+      };
+      const spine = () => { cx.beginPath(); for (let i = 0; i < pm; i++) { const s = sc(PU[i]); if (i) cx.lineTo(px(PX[i], s), py(s)); else cx.moveTo(px(PX[i], s), py(s)); } };
+      function drawLong(n, now, fall, tapSp, q) {
+        if (!longPath(n, now, fall)) return;
+        const x = cx, slide = !!n.path, a = far(PU[0]), s0 = sc(PU[0]), hx = px(PX[0], s0), hy = py(s0);
+        x.lineJoin = 'round';
+        if (n.ghost) {
+          // Let go, left or never pressed: grey, falling on past the line so the miss is seen
+          ribbon(slide ? 0.26 : g.nw / g.lw / 2);
+          x.globalAlpha = 0.5; x.fillStyle = '#8a8699'; x.fill();
+          if (slide) { spine(); x.globalAlpha = 0.5; x.strokeStyle = '#c9c5d8'; x.lineWidth = 3; x.setLineDash([6, 8]); x.stroke(); x.setLineDash([]); }
+          return;
+        }
+        const on = n.holding && !n.lost;
+        if (slide) {
+          ribbon(0.26);
+          if (on && !q) { x.globalAlpha = 0.4; x.strokeStyle = C.hot; x.lineWidth = 10; x.stroke(); }
+          x.globalAlpha = a * (on ? 0.95 : n.holding ? 0.45 : 0.62); x.fillStyle = GR.slide; x.fill();
+          spine(); x.globalAlpha = a * 0.75; x.strokeStyle = '#fff'; x.lineWidth = 3; x.stroke();
+          x.globalAlpha = a;
+          if (!n.holding) img(SP.head, hx, hy, s0);
+          else if (on) img(SP.puck, hx, hy, q ? 1 : 1 + 0.1 * Math.sin(now / 70));
+        } else {
+          ribbon(g.nw / g.lw / 2);
+          if (on && !q) { x.globalAlpha = 0.45; x.strokeStyle = tapSp === SP.tapGold ? C.gold : C.neon; x.lineWidth = 8; x.stroke(); }
+          x.globalAlpha = a * (on ? 0.7 : 0.4); x.fillStyle = tapSp === SP.tapGold ? C.gold : C.neon; x.fill();
+          x.globalAlpha = a * 0.9; x.strokeStyle = on ? '#fff' : tapSp === SP.tapGold ? C.gold : C.neon; x.lineWidth = 2; x.stroke();
+          x.globalAlpha = a; img(tapSp, hx, hy, s0);
+          if (on && !q) { x.globalCompositeOperation = 'lighter'; x.globalAlpha = 0.35 + 0.2 * Math.sin(now / 70); img(tapSp, hx, hy, s0 * 1.12); x.globalCompositeOperation = 'source-over'; }
+        }
+      }
+
+      // ---- Effects: a short list of flashes, and a fixed pool of sparks (never more than SPARKS on screen) ----
+      const fx = [], FX_MAX = 40, SPARKS = 48;
+      const sk = { i: 0, x: new Float32Array(SPARKS), y: new Float32Array(SPARKS), vx: new Float32Array(SPARKS), vy: new Float32Array(SPARKS), t0: new Float64Array(SPARKS), life: new Float32Array(SPARKS), c: new Uint8Array(SPARKS) };
+      const add = (t, life, o) => { if (fx.length >= FX_MAX) fx.shift(); o.t = t; o.t0 = performance.now(); o.life = life; fx.push(o); return o; };
+      function sparks(X, count) {
+        const t = performance.now();
+        for (let j = 0; j < count; j++) {
+          const i = sk.i++ % SPARKS, a = -Math.PI * (0.15 + 0.7 * Math.random()), v = 0.12 + 0.3 * Math.random();
+          sk.x[i] = px(X, 1) + (Math.random() - 0.5) * g.nw * 0.6; sk.y[i] = g.ly; sk.vx[i] = Math.cos(a) * v; sk.vy[i] = Math.sin(a) * v;
+          sk.t0[i] = t; sk.life[i] = 300 + 220 * Math.random(); sk.c[i] = j & 3;
+        }
+      }
+      function clear() { fx.length = 0; sk.life.fill(0); lineHot = 0; }
+      // A hit on a lane. kind: 'tap' a chart note, 'end' the end of a long note, 'catch' a slide caught on its next
+      // lane, 'q' a question bar (bigger: the answer is what the game is about)
+      function hit(lane, grade, kind, fever) {
+        if (!g.ok || lane == null) return;
+        const X = lane + 0.5, c = grade === 'PERFECT' ? 'gold' : grade === 'GREAT' ? 'cyan' : 'good', big = kind === 'q';
+        if (quiet()) { add('flash', 260, { X, a: 0.4 }); return; }
+        add('flash', 150, { X, a: 0.95 });
+        if (kind !== 'catch') add('beam', big ? 340 : 230, { X, c: grade === 'PERFECT' ? 'gold' : 'neon', h: big ? 2 : 1 });
+        add('ring', big ? 420 : 300, { X, c: C[c], r0: g.lw * 0.3, r1: g.lw * (big ? 1.3 : 0.72), flat: 0.3 });
+        if (big) { add('ring', 500, { X: 2, c: C[c], r0: g.lw * 0.9, r1: g.lw * 2.4, flat: 0.11 }); if (grade === 'PERFECT') lineHot = performance.now(); }
+        sparks(X, big ? (fever >= 2 ? 16 : fever ? 12 : 8) : grade === 'PERFECT' || kind === 'end' ? 3 : 0);
+      }
+      // A miss: no ring, no sparks; the lane (or the whole line for a question) goes red for a moment
+      function miss(lane) { if (g.ok) add('tint', 340, lane == null ? { X0: 0, X1: 4, a: quiet() ? 0.5 : 0.9 } : { X0: lane, X1: lane + 1, a: quiet() ? 0.5 : 1 }); }
+      // The small judgement over a lane (one at a time per lane), and the points of an answer floating up
+      const GRADE_C = { PERFECT: 'gold', GREAT: 'cyan', GOOD: 'good', MISS: 'miss' };
+      function text(lane, grade) {
+        if (!g.ok || lane == null) return;
+        for (let i = 0; i < fx.length; i++) if (fx[i].t === 'text' && fx[i].lane === lane) fx[i].life = 0;
+        add('text', 420, { lane, X: lane + 0.5, s: grade, c: C[GRADE_C[grade]], size: 13, y0: 24, rise: quiet() ? 0 : 14 });
+      }
+      function gain(lane, points, fever) {
+        if (!g.ok || lane == null || quiet()) return;
+        add('text', 750, { lane: -1, X: lane + 0.5, s: `+${points.toLocaleString()}`, c: fever >= 4 ? C.hot : fever >= 3 ? C.cyan : fever ? C.gold : '#fff', size: [18, 22, 22, 25, 28][fever] || 18, y0: 30, rise: 46 });
+      }
+      // What is left of a note: a hit bursts where it is; a miss goes grey and falls on
+      function pop(X, u, sp) { if (g.ok && !quiet()) add('pop', 160, { X, u, sp }); }
+      function drop(X, arrive, sp) { if (g.ok) add('drop', 340, { X, arrive, sp }); }
+      // A flick: a streak shooting up the lane
+      function streak(lane) { if (g.ok && !quiet()) add('streak', 340, { X: lane + 0.5 }); }
+      // The combo number breaks into pieces on a miss
+      function shatter(num) {
+        if (!g.ok || quiet()) return;
+        const s = String(num);
+        for (let i = 0; i < s.length; i++) add('shard', 620, { s: s[i], x: g.mx + (i - (s.length - 1) / 2) * 27, y: g.ly * 0.42 + 40, dx: (Math.random() - 0.5) * 120, dy: 60 + Math.random() * 80, r: (Math.random() - 0.5) * 1.6 });
+      }
+
+      function frame(now) {
+        if (!g.ok || !G) return;
+        const x = cx, fall = G.fallMs, q = quiet(), live = G.start > 0, beat = G.beatMs, dt = now - last;
+        last = now;
+        if (live && !G.pausedAt && dt > 0 && dt < 250) watch(dt);
+        const el = live ? now - G.start : -1, since = el >= 0 ? el % beat : 1e9, mood = G.final ? 2 : G.fever ? 1 : 0;
+        x.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
+        x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
+        x.clearRect(0, 0, g.W, g.ch);
+        // Rails: they breathe once a bar (every 4th beat), never faster, so nothing flickers
+        const bar = !q && el >= 0 && Math.floor(el / beat) % 4 === 0 ? 1 - since / beat : 0;
+        x.beginPath(); x.moveTo(px(0, FAR), g.fy); x.lineTo(px(0, 1), g.ly); x.moveTo(px(4, FAR), g.fy); x.lineTo(px(4, 1), g.ly);
+        x.strokeStyle = GR.rail[mood]; x.lineCap = 'butt';
+        x.globalAlpha = 0.22 + 0.45 * bar; x.lineWidth = 8; x.stroke();
+        x.globalAlpha = 0.9; x.lineWidth = 2; x.stroke();
+        // Beat lines ride the road at the notes' own speed and cross the line exactly on each beat
+        if (el >= 0) {
+          for (let k = Math.ceil(el / beat); ; k++) {
+            const u = (k * beat - el) / fall;
+            if (u >= 1) break;
+            const s = sc(u), four = k % 4 === 0, h = four ? 1 + 1.5 * s : 0.5 + s;
+            x.globalAlpha = (four ? 0.7 : 0.2) * far(u); x.fillStyle = four ? C.neon : '#fff';
+            x.fillRect(px(0, s), py(s) - h / 2, 4 * g.lw * s, h);
+          }
+        }
+        // The judgement line: a bright bar with a glow; it thickens for a moment on each beat
+        const pulse = !q && since < 180 ? 1 - since / 180 : 0, hotK = !q && now - lineHot < 280 ? 1 - (now - lineHot) / 280 : 0, th = 5 + 3 * pulse + 3 * hotK;
+        x.globalAlpha = Math.min(1, 0.75 + 0.25 * pulse + hotK); x.fillStyle = GR.line; x.fillRect(12, g.ly - 16, g.W - 24, 32);
+        x.globalAlpha = 1; x.fillStyle = C.hot; rrect(x, 12, g.ly - th / 2, g.W - 24, th, th / 2); x.fill();
+        x.globalAlpha = 0.8 + 0.2 * hotK; x.fillStyle = '#fff'; x.fillRect(16, g.ly - 0.75 - hotK, g.W - 32, 1.5 + 2 * hotK);
+        // Notes: question bars, then long notes, then taps and flicks
+        const ns = G.rnotes, gh = G.ghosts, tapSp = mood === 1 ? SP.tapGold : SP.tap;
+        for (let i = 0; i < ns.length; i++) {
+          const n = ns[i];
+          if (n.done || !n.on || n.kind !== 'qbar') continue;
+          const u = (n.arrive - now) / fall;
+          if (u >= 1) continue;
+          const s = sc(u); x.globalAlpha = far(u); img(n.q.gold ? SP.qgold : SP.qbar, g.mx, py(s), s);
+        }
+        if (gh) for (let i = 0; i < gh.length; i++) drawLong(gh[i], now, fall, tapSp, q);
+        for (let i = 0; i < ns.length; i++) { const n = ns[i]; if (!n.done && n.on && n.kind === 'hold') drawLong(n, now, fall, tapSp, q); }
+        for (let i = 0; i < ns.length; i++) {
+          const n = ns[i];
+          if (n.done || !n.on || n.kind !== 'tap') continue;
+          const u = (n.arrive - now) / fall;
+          if (u >= 1) continue;
+          const s = sc(u); x.globalAlpha = far(u); img(n.flick ? SP.flick : tapSp, px(n.lane + 0.5, s), py(s), s);
+        }
+        x.globalAlpha = 1;
+        if (!fx.length && !sk.i) return;
+        // Light: flashes, beams, rings, bursting notes and sparks add up like light
+        x.globalCompositeOperation = 'lighter';
+        for (let i = fx.length - 1; i >= 0; i--) {
+          const e = fx[i], age = now - e.t0;
+          if (age >= e.life) { fx.splice(i, 1); continue; }
+          const k = age < 0 ? 0 : age / e.life, f = 1 - k;
+          if (e.t === 'flash') { x.globalAlpha = e.a * f; x.fillStyle = '#fff'; rrect(x, px(e.X, 1) - g.nw / 2, g.ly - TAP_H / 2, g.nw, TAP_H, 9); x.fill(); }
+          else if (e.t === 'beam') { x.globalAlpha = f; x.fillStyle = GR.beam[e.c][e.h]; quad(x, e.X - 0.47, e.X + 0.47, 0, BEAM_U[e.h]); x.fill(); }
+          else if (e.t === 'tint') { x.globalAlpha = e.a * f; x.fillStyle = GR.beam.miss[0]; quad(x, e.X0, e.X1, 0, BEAM_U[0]); x.fill(); }
+          else if (e.t === 'ring') {
+            const rx = e.r0 + (e.r1 - e.r0) * (1 - f * f);
+            x.globalAlpha = f; x.strokeStyle = e.c; x.lineWidth = 1 + 3 * f; x.beginPath(); x.ellipse(px(e.X, 1), g.ly, rx, rx * e.flat, 0, 0, 6.2832); x.stroke();
+          } else if (e.t === 'pop') { const s = sc(e.u); x.globalAlpha = f; img(SP[e.sp], px(e.X, s), py(s), s * (1 + 0.45 * k)); }
+          else if (e.t === 'streak') {
+            const top = 0.03 + 0.6 * (1 - f * f), s1 = sc(top);
+            x.globalAlpha = f * 0.55; x.fillStyle = C.hot; quad(x, e.X - 0.13, e.X + 0.13, top * 0.3, top); x.fill();
+            x.globalAlpha = f; x.fillStyle = '#fff'; quad(x, e.X - 0.05, e.X + 0.05, top * 0.3, top); x.fill();
+            x.beginPath(); x.arc(px(e.X, s1), py(s1), 5 * s1 + 1, 0, 6.2832); x.fill();
+          }
+        }
+        for (let i = 0; i < SPARKS; i++) {
+          const t = now - sk.t0[i], life = sk.life[i];
+          if (!life || t >= life) continue;
+          const f = 1 - (t < 0 ? 0 : t) / life, tt = t < 0 ? 0 : t, d = 2 + 2.5 * f;
+          x.globalAlpha = f; x.fillStyle = i & 1 ? (sk.c[i] & 2 ? C.cyan : C.hot) : (sk.c[i] & 2 ? '#fff' : C.gold);
+          x.fillRect(sk.x[i] + sk.vx[i] * tt - d / 2, sk.y[i] + sk.vy[i] * tt + 0.0005 * tt * tt - d / 2, d, d);
+        }
+        x.globalCompositeOperation = 'source-over';
+        // Solid: a missed note going grey, lane judgements, points, pieces of a broken combo
+        for (let i = 0; i < fx.length; i++) {
+          const e = fx[i], age = now - e.t0;
+          if (age >= e.life) continue;
+          const k = age < 0 ? 0 : age / e.life, f = 1 - k;
+          if (e.t === 'drop') { const s = sc((e.arrive - now) / fall); x.globalAlpha = 0.85 * f; img(SP[e.sp], px(e.X, s), py(s), s); }
+          else if (e.t === 'text') {
+            x.globalAlpha = k < 0.6 ? 1 : f / 0.4; x.font = font(e.size); x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+            const tx = px(e.X, 1), ty = g.ly - e.y0 - e.rise * (1 - f * f);
+            x.lineWidth = 3; x.strokeStyle = 'rgba(8, 7, 16, 0.7)'; x.strokeText(e.s, tx, ty); x.fillStyle = e.c; x.fillText(e.s, tx, ty);
+          } else if (e.t === 'shard') {
+            x.globalAlpha = f; x.font = font(44); x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.fillStyle = C.miss;
+            x.translate(e.x + e.dx * k, e.y + e.dy * k * k); x.rotate(e.r * k); x.fillText(e.s, 0, 0); x.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
+          }
+        }
+        x.globalAlpha = 1;
+      }
+      return { geo: g, project, resize, reset, frame, clear, quiet, hit, miss, text, gain, pop, drop, streak, shatter };
+    })();
+    // FIELD:END
+    // For tests: where the field draws lane position X at u falls from the line, and its geometry (read-only)
+    window.toyboxArcadeField = (X, u) => (X == null ? Object.assign({}, Field.geo) : Field.project(X, u));
     // ---------- The rhythm chart around the questions ----------
     // Plain tap notes on the beat and off it, hold notes and two-lane chords, more of them on harder levels. Densities
     // are tuned by feel (no standard exists); EASY keeps to a few taps. flick: share of single taps that are flicks;
@@ -1895,7 +2196,7 @@
           const dirs = [-1, 1].filter(d => l0 + d * (two ? 2 : 1) >= 0 && l0 + d * (two ? 2 : 1) <= 3), d = dirs[Math.floor(Math.random() * dirs.length)];
           if (d !== undefined && !notesOver(t - pad, t + len + pad) && !nearQuestion(t, t + len)) {
             const path = two ? [l0, l0 + d, l0 + 2 * d] : [l0, l0 + d];
-            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: G.beatMs / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, el: null, done: false });
+            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: G.beatMs / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, done: false });
             continue;
           }
         }
@@ -1905,8 +2206,8 @@
         // A flick: a single note (no chord, no long note held meanwhile), its lane free for a beat either side so the
         // finger is back down in time, and never two flicks within a beat
         const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - G.beatMs, t + G.beatMs) && !flicksOver(t - G.beatMs, t + G.beatMs) && !tapsOver(t - 1, t + 1);
-        G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, el: null, done: false });
-        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, el: null, done: false });
+        G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, done: false });
+        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
       }
     }
     function rushTap(lane, at, ptrId, ptrY) {
@@ -1914,7 +2215,7 @@
       const t = (at || performance.now()) - (prefs.offset || 0), late = G.win[2];
       const gradeOf = off => (Math.abs(off) <= G.win[0] ? 'PERFECT' : Math.abs(off) <= G.win[1] ? 'GREAT' : 'GOOD');
       // A question bar at the line takes the tap, whatever the lane: the pad's answer is the answer given
-      const qb = G.rnotes.find(n => n.kind === 'qbar' && !n.done && n.el && Math.abs(t - n.arrive) <= late);
+      const qb = G.rnotes.find(n => n.kind === 'qbar' && !n.done && n.on && Math.abs(t - n.arrive) <= late);
       if (qb) {
         qb.done = true;
         const off = t - qb.arrive, ok = qb.q.opts[lane] === qb.q.right, grade = ok ? gradeOf(off) : 'MISS';
@@ -1923,7 +2224,7 @@
         return;
       }
       let best = null;
-      G.rnotes.forEach(n => { if (!n.done && !n.holding && !n.fp && n.el && n.kind !== 'qbar' && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
+      G.rnotes.forEach(n => { if (!n.done && !n.holding && !n.fp && n.on && n.kind !== 'qbar' && n.lane === lane && Math.abs(t - n.arrive) <= late && (!best || Math.abs(t - n.arrive) < Math.abs(t - best.arrive))) best = n; });
       // Nothing near the line in this lane: an empty press, unless it follows a slide being held (moving to its next lane)
       if (!best) { if (!G.rnotes.some(n => n.path && n.holding && !n.done)) emptyTap(lane); return; }
       const off = t - best.arrive, grade = gradeOf(off);
@@ -1935,8 +2236,8 @@
       }
       (G.offs = G.offs || []).push(off + (prefs.offset || 0));
       // A slide is followed by whatever is pressed on its path from now on (see slideFollow)
-      if (best.path) { best.holding = true; best.onLane = lane; best.el.classList.add('holding'); fillerJudge(grade, best, lane); return; }
-      if (best.kind === 'hold') { best.holding = true; best.holdLane = lane; G.held[lane] = best; best.el.classList.add('holding'); fillerJudge(grade, best, lane); return; }
+      if (best.path) { best.holding = true; best.onLane = lane; fillerJudge(grade, best, lane); return; }
+      if (best.kind === 'hold') { best.holding = true; best.holdLane = lane; G.held[lane] = best; fillerJudge(grade, best, lane); return; }
       best.done = true;
       fillerJudge(grade, best, lane);
     }
@@ -1953,26 +2254,30 @@
     // A chart note judged: smaller points than a question (300 / 200 / 100), the same combo rules and half the life
     // swing; its judgement shows small over its lane
     function fillerJudge(grade, n, lane, tail) {
-      const ok = grade !== 'MISS';
+      const ok = grade !== 'MISS', at = lane == null ? n.lane : lane;
       G.counts[grade]++; G.total++;
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = Math.round({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * (G.final ? 1.5 : 1));
         G.score += gain; renderScore(); Audio.hit(G.combo);
-        burst(grade, lane, true);
+        Field.hit(at, grade, tail ? 'end' : 'tap'); padFx(at, true);
         buzz(6);
       } else {
         if (G.combo >= 5) shatter(G.combo);
         G.combo = 0; Audio.scratch(); buzz([20, 30, 20]);
+        Field.miss(at);
       }
-      if (n.el && !n.ghost && (!ok || n.kind === 'tap' || tail)) {
-        n.el.style.setProperty('--y', `${(n.y || 0).toFixed(1)}px`);
-        n.el.classList.add(ok ? 'hit' : 'missed');
-        const el = n.el; setTimeout(() => el.remove(), ok ? 220 : 450);
+      // What is left of the note on the field: a hit bursts where it is; a missed tap goes grey and falls on; a
+      // long note let go or never pressed turns into a grey ghost that falls on past the line
+      if (n.on && !n.ghost) {
+        const now = performance.now();
+        if (ok) { if (n.kind === 'tap') Field.pop(n.lane + 0.5, (n.arrive - now) / G.fallMs, n.flick ? 'flick' : 'tap'); else if (tail) Field.pop(at + 0.5, 0, 'tap'); }
+        else if (n.kind === 'tap') Field.drop(n.lane + 0.5, n.arrive, 'grey');
+        else { n.g0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0; n.ghost = true; n.holding = false; (G.ghosts = G.ghosts || []).push(n); }
       }
       setFever(); lifeStep(grade, 0.5); renderCombo();
-      laneJudge(grade, lane == null ? n.lane : lane);
+      Field.text(at, grade);
       renderLiveRank();
       if (ok && isMilestone(G.combo)) milestone(T.comboCall(G.combo), G.combo >= 100 ? 'hot' : '');
     }
@@ -1983,7 +2288,7 @@
       G.combo = 0; G.empty = (G.empty || 0) + 1;
       Audio.scratch(); buzz(15);
       setFever(); lifeStep('MISS', 0.25); renderCombo();
-      laneJudge('MISS', lane);
+      Field.miss(lane); Field.text(lane, 'MISS'); padFx(lane, false);
       renderLiveRank();
     }
     // A question bar judged: the full points (x2 gold, x1.5 FINAL); after a MISS the right pad lights up
@@ -1991,23 +2296,24 @@
       const ok = grade !== 'MISS', q = n.q;
       G.counts[grade]++; G.total++;
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
-      const pads = [...document.querySelectorAll('.lane.pad')], pad = lane === null ? null : pads[lane];
+      const pads = G.pads, pad = lane === null ? null : pads[lane];
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = Math.round({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade] * (1 + Math.min(Math.floor(G.combo / 10), 10) * 0.1) * multOf(q));
-        G.score += gain; renderScore(); popScore(lane, gain); Audio.hit(G.combo);
+        G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo);
         if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
-        if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); sparks(pad); }
-        burst(grade, lane);
+        if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); padFx(lane, true); }
+        Field.hit(lane, grade, 'q', G.fever);
         buzz(grade === 'PERFECT' ? 14 : 8);
       } else {
         if (G.combo >= 5) shatter(G.combo);
         G.combo = 0; G.deck.requeue(q.idx); Audio.scratch(); buzz([30, 40, 30]);
-        if (pad) { pad.classList.add('wrong'); setTimeout(() => pad.classList.remove('wrong'), 600); }
+        if (pad) { pad.classList.add('wrong'); setTimeout(() => pad.classList.remove('wrong'), 600); padFx(lane, false); }
+        Field.miss(null);
         const ri = q.opts.indexOf(q.right);
         if (pads[ri]) { pads[ri].classList.add('right'); setTimeout(() => pads[ri].classList.remove('right'), 600); }
       }
-      if (n.el) { n.el.style.setProperty('--y', `${(n.y || 0).toFixed(1)}px`); n.el.classList.add(ok ? 'hit' : 'missed'); const el = n.el; setTimeout(() => el.remove(), ok ? 260 : 600); }
+      if (n.on) { if (ok) Field.pop(2, (n.arrive - performance.now()) / G.fallMs, q.gold ? 'qgold' : 'qbar'); else Field.drop(2, n.arrive, 'qgrey'); }
       setFever(); lifeStep(grade); renderCombo();
       showJudge(grade, n);
       renderLiveRank();
@@ -2018,7 +2324,7 @@
       const el = document.createElement('span');
       el.className = `pop-score lv${G.fever}`;
       el.textContent = `+${gain.toLocaleString()}`;
-      el.style.left = G.rush ? laneX(lane) : `${lane % 2 ? 75 : 25}%`; el.style.top = `${lineY() - 30}px`; // above the pressed button
+      el.style.left = `${lane % 2 ? 75 : 25}%`; el.style.top = `${lineY() - 30}px`; // above the pressed button
       $('stage').appendChild(el);
       setTimeout(() => el.remove(), 800);
     }
@@ -2030,10 +2336,42 @@
       return Math.round(from + (c[i] - from) * ((ms - i * 5000) / 5000));
     }
     function renderPace(ms) {
-      const d = G.score - ghostAt(ms), el = $('pace');
-      el.className = 'pace ' + (d >= 0 ? 'ahead' : 'behind');
-      el.innerHTML = `<small>BEST ${G.ghost.score.toLocaleString()}</small><b>${d >= 0 ? '+' : '−'}${Math.abs(d).toLocaleString()}</b><small>${esc(d >= 0 ? T.ahead : T.behind)}</small>`;
+      const d = G.score - ghostAt(ms), el = $('pace'), up = d >= 0;
+      if (!G.paceEl) { el.innerHTML = `<small>BEST ${G.ghost.score.toLocaleString()}</small><b></b><small></small>`; G.paceEl = [el.children[1], el.children[2]]; }
+      if (up !== G.paceUp) { G.paceUp = up; el.className = 'pace ' + (up ? 'ahead' : 'behind'); G.paceEl[1].textContent = up ? T.ahead : T.behind; }
+      const txt = `${up ? '+' : '−'}${Math.abs(d).toLocaleString()}`;
+      if (txt !== G.paceTxt) { G.paceTxt = txt; setText(G.paceEl[0], txt); }
       if (!G.newPace && G.score > G.ghost.score) { G.newPace = true; milestone(T.newPace, 'gold'); }
+    }
+    // One-shot animations start through the Web Animations API. Restarting a CSS animation takes the class off,
+    // reads the layout and puts the class back, and that read forced a synchronous layout on every hit
+    const KF = {
+      judge: [[{ transform: 'scale(0.4)', opacity: 0 }, { transform: 'scale(1.15)', opacity: 1, offset: 0.25 }, { transform: 'scale(1)', opacity: 1, offset: 0.7 }, { transform: 'translateY(-14px)', opacity: 0 }], { duration: 550, easing: 'cubic-bezier(.2,.9,.4,1)' }],
+      judgeCalm: [[{ opacity: 1 }, { opacity: 1, offset: 0.7 }, { opacity: 0 }], { duration: 500 }],
+      milestone: [[{ transform: 'scale(0.5) skewX(-8deg)', opacity: 0 }, { transform: 'scale(1.08) skewX(-8deg)', opacity: 1, offset: 0.18 }, { transform: 'scale(1) skewX(-8deg)', opacity: 1, offset: 0.75 }, { transform: 'translateY(-18px) skewX(-8deg)', opacity: 0 }], { duration: 1100, easing: 'cubic-bezier(.2,.9,.4,1)' }],
+      milestoneCalm: [[{ opacity: 1 }, { opacity: 1, offset: 0.7 }, { opacity: 0 }], { duration: 1000 }],
+      bump: [[{ transform: 'scale(1.35)' }, { transform: 'scale(1)' }], { duration: 180, easing: 'ease-out' }],
+      lifeGain: [[{ filter: 'brightness(1)' }, { filter: 'brightness(1.6)', offset: 0.4 }, { filter: 'brightness(1)' }], { duration: 450, easing: 'ease-out' }],
+      glow: [[{ opacity: 1 }, { opacity: 0 }], { duration: 280, easing: 'ease-out' }],
+      glowCalm: [[{ opacity: 0.4 }, { opacity: 0 }], { duration: 320, easing: 'ease-out' }]
+    };
+    const kicked = new WeakMap();
+    // Stops the element's running one-shot animation and, with a name, starts that one
+    function kick(el, name) {
+      const old = kicked.get(el);
+      if (old) { old.cancel(); kicked.delete(el); }
+      const kf = name && KF[name];
+      if (!kf) return;
+      if (el.animate) { kicked.set(el, el.animate(kf[0], kf[1])); return; }
+      // No Web Animations (very old browsers): shown plainly for the same time
+      el.style.opacity = '1'; clearTimeout(el.kickT); el.kickT = setTimeout(() => { el.style.opacity = ''; }, kf[1].duration);
+    }
+    // The pad under a hit lights up with its lane: a glow drawn once whose opacity fades; red for a miss
+    function padFx(lane, ok) {
+      const p = G.glow && G.glow[lane];
+      if (!p) return;
+      if (p.bad === ok) { p.bad = !ok; p.el.classList.toggle('bad', !ok); }
+      kick(p.el, Field.quiet() ? 'glowCalm' : 'glow');
     }
     // A banner for combo milestones and a new best pace
     const MILESTONES = new Set([25, 50, 100, 150, 200, 300, 500, 1000]);
@@ -2041,9 +2379,9 @@
     const isMilestone = c => (G && G.rush ? RUSH_MILESTONES : MILESTONES).has(c);
     function milestone(text, tone, silent) {
       const m = $('milestone');
-      m.className = 'milestone'; void m.offsetWidth;
       m.textContent = text;
-      m.className = `milestone show ${tone || ''}`;
+      m.className = `milestone ${tone || ''}`;
+      kick(m, prefs.calm ? 'milestoneCalm' : 'milestone');
       if (!silent) Audio.milestone();
     }
     // Life: a miss costs more on harder difficulties, right answers win some back. At zero the run either ends
@@ -2066,13 +2404,18 @@
       if (prefs.life === 'stop') { const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) finish(false); }, 600); }
     }
     function renderLife(drain) {
-      const el = $('lifebar'), fill = $('lifefill'), trail = $('lifetrail'), k = `scaleX(${G.life / 100})`;
+      const el = $('lifebar'), fill = $('lifefill'), trail = $('lifetrail'), k = `scaleX(${(G.life / 100).toFixed(3)})`;
       const prev = G.lifeShown == null ? G.life : G.lifeShown, now = performance.now();
       if (drain) {
-        // The slow drain glides; the white trail of a recent miss is left to finish draining first
-        fill.style.transitionDuration = '0.2s, 0.4s, 0.4s';
-        fill.style.transform = k;
-        if (now - (G.missAt || 0) > 1000) { trail.style.transition = 'transform 0.2s linear'; trail.style.transform = k; }
+        // The slow drain moves in steps of under a pixel, five times a second, with no transition: a transition
+        // restarted that often kept the bar's style recalculated on every frame. A drop or a gain still in motion
+        // is left to finish, as is the white trail of a recent miss
+        if (now - (G.lifeMoved || 0) > 500 && k !== G.lifeK) {
+          fill.style.transitionDuration = '0s, 0.4s, 0.4s';
+          fill.style.transform = k;
+          if (now - (G.missAt || 0) > 1000) { trail.style.transition = 'none'; trail.style.transform = k; }
+          G.lifeK = k;
+        }
       } else if (G.life < prev) {
         G.missAt = now;
         // A miss: the bar drops fast, the white trail waits a moment, then drains to meet it
@@ -2082,18 +2425,26 @@
         // A right answer: the bar fills smoothly and glows for a moment
         fill.style.transitionDuration = G.lifeShown == null ? '0s, 0s, 0s' : '';
         trail.style.transition = 'none';
-        if (G.life > prev) { el.classList.remove('gain'); void el.offsetWidth; el.classList.add('gain'); }
+        if (G.life > prev && !prefs.calm) kick(fill, 'lifeGain');
       }
-      if (!drain) { fill.style.transform = k; trail.style.transform = k; }
+      if (!drain) { fill.style.transform = k; trail.style.transform = k; G.lifeMoved = now; G.lifeK = k; }
       G.lifeShown = G.life;
-      el.classList.toggle('mid', G.life < 50); el.classList.toggle('low', G.life < 25); el.classList.toggle('failed', G.failed);
-      el.setAttribute('aria-label', T.life); el.setAttribute('aria-valuenow', String(Math.round(G.life)));
-      $('lifetag').textContent = G.failed ? `${T.failed} · ${T.notRecorded}` : T.life;
-      $('lifetag').classList.toggle('on', G.failed);
+      // The colour, the tag and the meter's value are written when they change, not on every call
+      const state = (G.life < 50 ? 1 : 0) + (G.life < 25 ? 2 : 0) + (G.failed ? 4 : 0), val = Math.round(G.life);
+      if (state !== G.lifeState) {
+        G.lifeState = state;
+        el.classList.toggle('mid', G.life < 50); el.classList.toggle('low', G.life < 25); el.classList.toggle('failed', G.failed);
+        el.setAttribute('aria-label', T.life);
+        $('lifetag').textContent = G.failed ? `${T.failed} · ${T.notRecorded}` : T.life;
+        $('lifetag').classList.toggle('on', G.failed);
+      }
+      if (val !== G.lifeVal) { G.lifeVal = val; el.setAttribute('aria-valuenow', String(val)); }
     }
     function renderLiveRank() {
       if (!G.total) return;
       const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total), G.counts.MISS === 0);
+      if (r === G.rankShown) return;
+      G.rankShown = r;
       const el = $('liverank');
       el.className = `live-rank r-${r}`;
       el.innerHTML = `<small>RANK</small>${r}`;
@@ -2116,62 +2467,35 @@
       $('fevertag').querySelector('b').textContent = FEVER_NAMES[Math.max(0, lvl - 1)];
       $('fevernext').textContent = lvl && lvl < 4 ? T.toNext(FEVER_AT[lvl] * comboK() - G.combo) : '';
     }
-    function renderScore() { $('score').textContent = G.score.toLocaleString(); }
+    // (changing the text node's own data keeps the node; setting textContent replaces it)
+    const setText = (el, s) => { if (el.firstChild && el.firstChild.nodeType === 3) el.firstChild.data = s; else el.textContent = s; };
+    function renderScore() { setText($('score'), G.score.toLocaleString()); }
     function renderCombo() {
-      const el = $('combo');
-      el.innerHTML = G.combo >= 2 ? `<b>${G.combo}</b><small>${esc(T.combo)}</small>` : '';
-      el.classList.toggle('hot', G.combo >= 25 && G.combo < 100); el.classList.toggle('blaze', G.combo >= 100);
-      el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+      const el = $('combo'), c = G.combo;
+      if (!G.comboB) { el.innerHTML = `<b></b><small>${esc(T.combo)}</small>`; G.comboB = el.firstChild; }
+      setText(G.comboB, c >= 2 ? String(c) : '');
+      el.classList.toggle('on', c >= 2);
+      el.classList.toggle('hot', c >= 25 && c < 100); el.classList.toggle('blaze', c >= 100);
+      if (c >= 2 && !prefs.calm) kick(G.comboB, 'bump');
     }
     function showJudge(g, n) {
       const j = $('judge');
-      j.className = 'judge'; void j.offsetWidth;
       const tags = n && g !== 'MISS' ? `${n.timing ? `<i class="jt ${n.timing}">${n.timing}</i>` : ''}${n.fast ? '<i class="jt FAST">FAST</i>' : ''}${n.q && n.q.gold ? '<i class="jt GOLD">GOLD ×2</i>' : ''}` : '';
       j.innerHTML = g === 'MISS' ? (n && n.q ? `MISS<span class="judge-ans">${esc(T.answer)}: ${esc(n.q.right)}</span>` : 'MISS') : `${g}!${tags ? `<span class="judge-tags">${tags}</span>` : ''}`;
-      j.className = `judge show ${g}`;
+      j.className = `judge ${g}`;
+      kick(j, prefs.calm ? 'judgeCalm' : 'judge');
     }
     // Android phones buzz on hits and misses (iPhones have no web vibration); calm mode stays still
     const buzz = p => { if (prefs.calm) return; try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
-    // A ring bursts from the hit line where the card landed: gold for PERFECT, theme colours for the rest
-    function burst(grade, lane, small) {
+    // A ring bursts from the hit line where the card landed: gold for PERFECT, theme colours for the rest (classic
+    // cards only; the lane rush draws its hits on the field)
+    function burst(grade) {
       if (prefs.calm) return;
       const b = document.createElement('div');
-      b.className = `burst ${grade}${G.fever ? ' fev' : ''}${G.rush ? ' lane-burst' : ''}${small ? ' small' : ''}`;
-      if (G.rush && lane != null) b.style.left = laneX(lane);
+      b.className = `burst ${grade}${G.fever ? ' fev' : ''}`;
       b.style.top = `${lineY()}px`;
       $('stage').appendChild(b);
       setTimeout(() => b.remove(), 520);
-    }
-    // A chart note's judgement: small, over its own lane, no flash (the big centre pop is for answers)
-    function laneJudge(grade, lane) {
-      if (lane == null) return;
-      const old = $('stage').querySelector(`.ljudge[data-l="${lane}"]`); if (old) old.remove();
-      const el = document.createElement('span');
-      el.className = `ljudge ${grade}`; el.dataset.l = lane; el.textContent = grade;
-      el.style.left = laneX(lane); el.style.top = `${lineY() - 34}px`;
-      $('stage').appendChild(el);
-      setTimeout(() => el.remove(), 420);
-    }
-    // Once a bar (every 4th beat): the highway rails breathe with the music; never faster, so nothing flickers
-    function beatFx() {
-      if (prefs.calm || G.beat % 4 !== 0) return;
-      const hw = $('highway'); hw.classList.remove('beat'); void hw.offsetWidth; hw.classList.add('beat');
-    }
-    // Beat lines flow down at the card's speed and cross the hit line exactly on each beat: tap as one crosses
-    const BEAT_LINES = 9;
-    function drawBeats(now) {
-      const box = $('beats');
-      if (box.childElementCount !== BEAT_LINES) box.innerHTML = '<i></i>'.repeat(BEAT_LINES);
-      const ly = lineY(), h = G.noteH || 88, speed = Math.max(0.01, (ly - h - (G.top0 || 0)) / G.fallMs), el = now - G.start;
-      const k0 = Math.floor(el / G.beatMs);
-      [...box.children].forEach((ln, i) => {
-        const k = k0 + i, y = ly - (G.start + k * G.beatMs - now) * speed;
-        const vis = y > -4 && y < ly + 30;
-        ln.style.transform = `translate3d(0, ${snap(y)}px, 0)`;
-        const o = vis ? Math.max(0.15, Math.min(1, y / ly)).toFixed(2) : '0';
-        if (ln.dataset.o !== o) { ln.dataset.o = o; ln.style.opacity = o; }
-        if (ln.dataset.k !== String(k)) { ln.dataset.k = k; ln.classList.toggle('bar', k % 4 === 0); }
-      });
     }
     function beam(lane, ok) {
       if (prefs.calm) return;
@@ -2198,18 +2522,7 @@
       }
     }
     // The combo number breaks into pieces on a miss
-    function shatter(num) {
-      if (prefs.calm) return;
-      const box = $('combo').getBoundingClientRect(), st = $('stage').getBoundingClientRect();
-      String(num).split('').forEach((ch, i) => {
-        const s = document.createElement('span');
-        s.className = 'shard'; s.textContent = ch;
-        s.style.left = `${box.left - st.left + i * 26}px`; s.style.top = `${box.top - st.top}px`;
-        s.style.setProperty('--dx', `${(Math.random() - 0.5) * 120}px`); s.style.setProperty('--dy', `${60 + Math.random() * 80}px`); s.style.setProperty('--r', `${(Math.random() - 0.5) * 90}deg`);
-        $('stage').appendChild(s);
-        setTimeout(() => s.remove(), 650);
-      });
-    }
+    function shatter(num) { Field.shatter(num); }
     // Ranks from accuracy: SSS (full combo, 95%+), SS 95%+, S 90%+, A 80%+, B 70%+, C 60%+, D below;
     // F is only for a run whose life ran out
     function rankOf(acc, fc) {
@@ -2338,6 +2651,7 @@
       G = null;
       $('game').hidden = true; $('result').hidden = true; $('lobby').hidden = false;
       if ($('tabbar')) $('tabbar').hidden = false;
+      document.body.classList.remove('playing');
       $('game').classList.remove('fever', 'fever2', 'fever3', 'fever4', 'final');
       renderLobby();
       lobbyMusic();
@@ -2567,7 +2881,8 @@
       const gap = performance.now() - G.pausedAt;
       G.start += gap;
       if (G.note) G.note.born += gap;
-      if (G.rush) { if (G.chartT) G.chartT += gap; if (G.nextBorn) G.nextBorn += gap; G.rnotes.concat(G.ghosts || []).forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
+      // (a note can be in both lists for a frame: each is moved once)
+      if (G.rush) { if (G.chartT) G.chartT += gap; if (G.nextBorn) G.nextBorn += gap; new Set(G.rnotes.concat(G.ghosts || [])).forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
       G.pausedAt = null;
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {
