@@ -158,6 +158,9 @@
       }).join('')}<span class="themes-hint">${esc(T.themeHint)}</span></div>`;
     }
     // The settings sheet: calm mode, what happens when life runs out, themes, how to play
+    // The version of this file as the page asked for it (its ?v=), shown at the foot of the settings, so a player can
+    // tell whether the phone runs the newest build or a kept copy
+    const BUILD = (() => { try { return new URL(document.currentScript.src).searchParams.get('v') || '?'; } catch (e) { return '?'; } })();
     function renderSheet() {
       const y = $('sheet-body').scrollTop;
       const lv = levelOf(xpNow()), d = daily();
@@ -181,7 +184,8 @@
         <section class="sheet-sec"><h3>${esc(T.lifeZero)}</h3>
           <div class="lifemode" role="group" aria-label="${esc(T.lifeZero)}">${['go', 'stop'].map(m => `<button type="button" class="diff life-opt" data-life="${m}" aria-pressed="${prefs.life === m}">${esc(m === 'go' ? T.lifeGo : T.lifeStop)}</button>`).join('')}</div>
           <p class="sheet-note">${esc(prefs.life === 'go' ? T.lifeGoHint : T.lifeStopHint)}</p></section>
-        <section class="sheet-sec">${themesHtml()}</section>`;
+        <section class="sheet-sec">${themesHtml()}</section>
+        <p class="build-id">BUILD ${esc(BUILD)}</p>`;
       $('sheet-body').scrollTop = y;
     }
     // A pack's tempo (bpm in COURSES) gives it its own feel and does not rise with the level (2026-11-14): the level

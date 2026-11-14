@@ -692,6 +692,10 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### Build shown in the arcade settings (2026-11-14, UTC; live)
+The foot of the arcade's settings sheet shows "BUILD" and the version arcade/arcade.js was loaded with (its `?v=`),
+so on a phone one can tell the newest build from a copy the service worker still keeps.
+
 ### Course chips as neon signs (2026-11-14, UTC; live)
 Owner's choice after mock-ups and two rounds of changes the same day: each course is one neon sign named the way its
 own speakers name it: EN, ES, FR (their two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as
