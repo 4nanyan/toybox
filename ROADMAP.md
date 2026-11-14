@@ -669,6 +669,17 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   Français as well. Course tabs: English, Español, Français, 中文, 日本語, 한국어; the course pages link to the arcade
   (`noArcade` removed from English, French and Spanish in shared/toybox.js).
 
+### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
+Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
+game, a stage would play the same pattern every time, so practice pays off:
+1. Fixed chart: the note generator seeded by the stage id, so a stage always lays out the same notes (no data stored).
+   The words on question bars stay shuffled, so the hands learn the pattern, not the answers. 60-second mode stays random.
+2. Songs: melody, bass and sections (intro, build, chorus) composed in code, as the beat is now (no audio files).
+3. Charts from the song: taps on drums, slides on melody runs, holds on long notes, chords on the chorus.
+Risk: changing the generator changes every stage's chart, so the generator gets a version number and records are kept
+per version (or published stages keep the old rules). Licensed audio tracks with hand-made charts: maybe later for a
+few showcase songs (licence cost, about 1 MB per minute at 128 kbps, hand charting).
+
 ## Course design (same for all three languages)
 
 Every course has the same shape, so they stay consistent:
