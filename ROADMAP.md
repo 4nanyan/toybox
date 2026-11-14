@@ -1027,6 +1027,58 @@ and a long back scrolls inside it.
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
+## Every course to reading level, without exam names (planned, 2026-11-14, UTC)
+Owner: exam names (HSK, JLPT, TOPIK, CEFR letters) will be taken out of the app later; every course should go as
+far as Chinese with HSK 7-9 can, up to reading books and newspapers comfortably. Plan only; nothing built yet.
+
+**Target, from vocabulary research (word families: play, plays, played, player count as one)**
+| Can do | Word families | Source, certainty |
+|---|---|---|
+| Follow most everyday speech (95% of words known) | 2,000-3,000 | Adolphs & Schmitt 2003; medium-high |
+| Follow films and TV with ease (98%) | 6,000-7,000 | Nation 2006; high |
+| Read books and newspapers with ease (98%) | 8,000-9,000 | Nation 2006; high |
+| Educated adult native speaker | 15,000-20,000 | Goulden, Nation & Read 1990; medium |
+Chinese with HSK 3.0 levels 1-9 has 11,092 words (counted as words, not families: 学, 学习, 学生 are three), which
+is about the reading band. Other courses now hold about 1,800 words (Japanese about 2,100): the everyday-speech
+band. So the goal is the reading band for all six, about 8,000-9,000 families each (more single words).
+
+**One level scale of our own, the same for every course** (names in every UI language, no exam names)
+1. Nine levels by cumulative coverage, e.g. 1: about 500, 2: 1,000, 3: 2,000, 4: 3,000 (everyday speech),
+   5: 4,500, 6: 6,000, 7: 7,000 (films and TV), 8: 8,000, 9: 9,000+ (books and newspapers). Steps are a choice
+   (no standard for this); Chinese maps onto HSK 3.0 levels 1-9 one to one (cumulative 500 / 1,272 / 2,245 /
+   3,245 / 4,316 / 5,456 / 11,092 for 7-9 together), so its lists stay the official ones underneath.
+2. Each level says what one can do (the "can" lines in shared/part-goals.js), not which exam it matches. Exam
+   equivalences may stay in a help page for people who sit exams; the main pages drop them.
+3. Internal ids, storage keys and record keys stay as they are (hsk1, ja-n5 ...), so saved progress and review
+   boxes keep working when only the names change. Rename only what is shown.
+
+**Word lists for the other courses** (each licence must allow this proprietary use and be listed in LICENSE;
+not checked yet, so every source below is a candidate only)
+- Ranked by frequency of lemmas in large corpora (subtitles for speech, news and books for reading), then grouped
+  by theme into parts of about 50 (chinese/tools/group_words.py and themes.py as the model).
+- Japanese: candidates are the NINJAL corpus frequency lists (BCCWJ, CSJ) and older JLPT lists; Korean: the
+  National Institute of Korean Language learner vocabulary list (about 6,000 words) and corpus frequency;
+  English, Spanish, French: subtitle and news frequency lists, cross-checked with the CEFR-graded lists the
+  courses use now. Share-alike licences (e.g. CC BY-SA) need a decision before use: they may not fit an
+  all-rights-reserved app.
+- Keep what each level already has; add the missing frequency bands above it, never shuffle words learners have
+  mastered into other parts (their review boxes point at them).
+
+**Size of the work (estimate)**
+- About 7,000 new words per course for five courses (35,000 words), each with meanings in every UI language
+  (German included), examples and, for the higher levels, notes; about 140 new parts of 50 per course. Chinese
+  HSK 7-9 adds about 5,600 words and about 150 grammar points.
+- Order by value: finish the bands learners reach first (levels 4-6 for every course), then 7-9.
+- Checks: missing_de.py-style gap reports for every language column, the review and arcade packs built from the
+  parts as now (build_packs.js), the level test extended to the new levels, fonts checked with build_fonts.py.
+
+**Steps**
+1. Decide the level scale and its names in every UI language (owner).
+2. Choose and licence-check word sources per language (owner approves licences).
+3. Build each course's level 4-6 lists, then 7-9; Chinese HSK 7-9 in the same pass.
+4. Take exam names out of the pages (one change across shared/toybox.js, part names and goals, arcade track names),
+   keeping ids and keys.
+
 ## Stress, pitch and intonation (planned, 2026-11-12, UTC)
 
 Every course teaches where the voice rises, falls or gets stronger, since in most of these languages it changes the
