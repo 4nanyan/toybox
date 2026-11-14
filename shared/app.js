@@ -331,7 +331,7 @@
       nav.id = 'tabbar';
       document.body.appendChild(nav);
     }
-    nav.className = 'tabbar' + (opts.dark ? ' dark' : '');
+    nav.className = 'tabbar' + (opts.dark ? ' dark' : '') + (nav.classList.contains('tb-live') ? ' tb-live' : '');
     nav.setAttribute('aria-label', text(opts.lang || pageLang()).tabsLabel);
     if (opts.due === undefined) opts.due = dueToday(opts.courseOf);
     // An update touches only what changed, so the tab under the finger (or the keyboard) stays the same element and
@@ -353,6 +353,32 @@
     } else nav.innerHTML = html;
     nav.tbSrc = src;
     document.body.classList.add('has-tabbar');
+    // The highlight pill: under the open tab. On a fresh page it starts where the last page left it (the tab the
+    // learner came from) and glides over, so a tab that loads a page moves the same way as one drawn in place
+    let pill = nav.querySelector('.tab-pill');
+    if (!pill) { pill = document.createElement('span'); pill.className = 'tab-pill'; pill.setAttribute('aria-hidden', 'true'); nav.appendChild(pill); }
+    const tabsNow = [...nav.querySelectorAll('a.tab')], at = tabsNow.findIndex(a => a.classList.contains('on'));
+    const place = i => { const a = tabsNow[i]; if (!a) { pill.style.width = '0'; return; } pill.style.width = a.offsetWidth + 'px'; pill.style.transform = `translate3d(${a.offsetLeft}px,0,0)`; };
+    let from = -1;
+    if (!nav.tbPlaced) {
+      nav.tbPlaced = true;
+      try { from = parseInt(sessionStorage.getItem('toybox-tab'), 10); } catch (err) {}
+      if (!(from >= 0) || from === at) { place(at); from = -1; } else place(from);
+      // Transitions only after the first placing, so nothing moves or pops just because a page was opened
+      requestAnimationFrame(() => requestAnimationFrame(() => { nav.classList.add('tb-live'); if (from >= 0) place(at); }));
+      // Put straight, without a move, whenever the bar changes size or comes back (a turned phone, the bar shown
+      // again after an arcade round, a page brought back by the browser)
+      nav.tbFix = () => {
+        const all = [...nav.querySelectorAll('a.tab')], a = all.find(x => x.classList.contains('on')), pl = nav.querySelector('.tab-pill');
+        if (!a || !pl || !a.offsetWidth) return;
+        nav.classList.remove('tb-live');
+        pl.style.width = a.offsetWidth + 'px'; pl.style.transform = `translate3d(${a.offsetLeft}px,0,0)`;
+        requestAnimationFrame(() => requestAnimationFrame(() => nav.classList.add('tb-live')));
+      };
+      if (window.ResizeObserver) new ResizeObserver(nav.tbFix).observe(nav); else window.addEventListener('resize', nav.tbFix);
+      window.addEventListener('pageshow', ev => { if (ev.persisted) setTimeout(nav.tbFix, 0); });
+    } else { place(at); nav.classList.add('tb-live'); }
+    try { if (at >= 0) sessionStorage.setItem('toybox-tab', String(at)); } catch (err) {}
     if (nav.tbMark) nav.tbMark();
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
