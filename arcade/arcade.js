@@ -173,6 +173,9 @@
         <section class="sheet-sec"><h3>${esc(T.offsetTitle)}</h3>
           <div class="offset-row"><button type="button" class="off-btn" data-offset="-10" aria-label="−10 ms">−</button><b class="off-val" aria-live="polite">${(prefs.offset || 0) > 0 ? '+' : ''}${prefs.offset || 0} ms</b><button type="button" class="off-btn" data-offset="10" aria-label="+10 ms">+</button></div>
           <p class="sheet-note">${esc(T.offsetHint)}</p></section>
+        <section class="sheet-sec"><h3>${esc(T.speedTitle)}</h3>
+          ${speedRow()}
+          <p class="sheet-note">${esc(T.speedHint)}</p></section>
         <section class="sheet-sec"><h3>${esc(T.howTitle)}</h3><p>${esc(T.how)}</p>${keysHtml()}<p class="sheet-note">${esc(T.tagline)}</p></section>
         <section class="sheet-sec">${sw('data-calm', prefs.calm, T.calm, T.calmHint)}</section>
         <section class="sheet-sec"><h3>${esc(T.lifeZero)}</h3>
@@ -195,6 +198,14 @@
     // shares of it); the lane rush judges timing at the line, in ms either side: PERFECT, GREAT, GOOD (the last
     // also how long a note may run past the line). Rhythm games commonly allow about ±50 ms for the best grade and
     // ±130-150 ms in all; phones add touch delay, so these lean generous, and the player can shift them (offset)
+    // Note speed (the player's choice, as in arcade rhythm games): how fast notes travel down the road. Only the
+    // picture changes: a note still lands at the same moment, it just appears later and moves faster, so the chart,
+    // the time to read a question and the judging are the same at every speed. x1 shows a note for its whole fall;
+    // x1 to x3 in steps of 0.25 is a choice (games differ: no standard)
+    const SPEED_MIN = 1, SPEED_MAX = 3, SPEED_STEP = 0.25;
+    const speedOf = () => Math.max(SPEED_MIN, Math.min(SPEED_MAX, Number(prefs.speed) || 1));
+    const viewMs = () => G.fallMs / speedOf();
+    const speedRow = () => `<div class="offset-row"><button type="button" class="off-btn" data-speed="${-SPEED_STEP}" aria-label="−${SPEED_STEP}"${speedOf() <= SPEED_MIN ? ' disabled' : ''}>−</button><b class="off-val" aria-live="polite">×${speedOf().toFixed(2)}</b><button type="button" class="off-btn" data-speed="${SPEED_STEP}" aria-label="+${SPEED_STEP}"${speedOf() >= SPEED_MAX ? ' disabled' : ''}>+</button></div>`;
     const windowsFor = (D, fallMs) => [Math.min(D.ms[0] / fallMs, 0.6), Math.min(D.ms[1] / fallMs, 0.85)];
     // Lane rush pace: beats a note falls (short words read at a glance, so far fewer than a classic card) and the
     // gap between the question's four answers (half a beat on HARD and EXTREME: eighth notes)
@@ -1789,7 +1800,7 @@
         const n = ns[i];
         if (n.done) { gone = true; continue; }
         // A note is on the field (and can be played) from just before its fall begins
-        if (!n.on) { if (now < n.born - 120) continue; n.on = true; }
+        if (!n.on) { if (now < n.arrive - viewMs() - 120) continue; n.on = true; }
         if (n.path) {
           if (n.holding) slideFollow(n, now);
           else if (now > n.arrive + late) breakSlide(n, now, null);
@@ -1804,7 +1815,7 @@
       }
       if (gone) G.rnotes = G.rnotes.filter(n => !n.done);
       // Broken long notes fall on, grey, until their end has passed the line
-      if (G.ghosts) for (let i = G.ghosts.length - 1; i >= 0; i--) if (G.ghosts[i].tail < now - G.fallMs * 0.12) G.ghosts.splice(i, 1);
+      if (G.ghosts) for (let i = G.ghosts.length - 1; i >= 0; i--) if (G.ghosts[i].tail < now - viewMs() * 0.12) G.ghosts.splice(i, 1);
       rushPads();
     }
     // ---------- The field ----------
@@ -2088,7 +2099,7 @@
 
       function frame(now) {
         if (!g.ok || !G) return;
-        const x = cx, fall = G.fallMs, q = quiet(), live = G.start > 0, beat = G.beatMs, dt = now - last;
+        const x = cx, fall = viewMs(), q = quiet(), live = G.start > 0, beat = G.beatMs, dt = now - last;
         last = now;
         if (live && !G.pausedAt && dt > 0 && dt < 250) watch(dt);
         const el = live ? now - G.start : -1, since = el >= 0 ? el % beat : 1e9, mood = G.final ? 2 : G.fever ? 1 : 0;
@@ -2314,7 +2325,7 @@
       // long note let go or never pressed turns into a grey ghost that falls on past the line
       if (n.on && !n.ghost) {
         const now = performance.now();
-        if (ok) { if (n.kind === 'tap') Field.pop(n.lane + 0.5, (n.arrive - now) / G.fallMs, n.flick ? 'flick' : 'tap'); else if (tail) Field.pop(at + 0.5, 0, 'tap'); }
+        if (ok) { if (n.kind === 'tap') Field.pop(n.lane + 0.5, (n.arrive - now) / viewMs(), n.flick ? 'flick' : 'tap'); else if (tail) Field.pop(at + 0.5, 0, 'tap'); }
         else if (n.kind === 'tap') Field.drop(n.lane + 0.5, n.arrive, 'grey');
         else { n.g0 = n.holding ? Math.min(Math.max(0, now - n.arrive), n.tail - n.arrive) : 0; n.ghost = true; n.holding = false; (G.ghosts = G.ghosts || []).push(n); }
       }
@@ -2355,7 +2366,7 @@
         const ri = q.opts.indexOf(q.right);
         if (pads[ri]) { pads[ri].classList.add('right'); setTimeout(() => pads[ri].classList.remove('right'), 600); }
       }
-      if (n.on) { if (ok) Field.pop(2, (n.arrive - performance.now()) / G.fallMs, q.gold ? 'qgold' : 'qbar'); else Field.drop(2, n.arrive, 'qgrey'); }
+      if (n.on) { if (ok) Field.pop(2, (n.arrive - performance.now()) / viewMs(), q.gold ? 'qgold' : 'qbar'); else Field.drop(2, n.arrive, 'qgrey'); }
       setFever(); lifeStep(grade); renderCombo();
       showJudge(grade, n);
       renderLiveRank();
@@ -2737,6 +2748,13 @@
       if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
       const ob = e.target.closest('[data-offset]');
       if (ob) { prefs.offset = Math.max(-200, Math.min(200, (prefs.offset || 0) + Number(ob.dataset.offset))); store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
+      const sp = e.target.closest('[data-speed]');
+      if (sp) {
+        prefs.speed = Math.max(SPEED_MIN, Math.min(SPEED_MAX, speedOf() + Number(sp.dataset.speed))); store.set(PREFS_KEY, prefs); Audio.tick(true);
+        if (sp.closest('#paused')) showPaused(); else renderSheet();
+        return;
+      }
+      if (e.target.closest('#pause')) { pauseGame(T.paused); return; }
       const ap = e.target.closest('[data-apply-offset]');
       if (ap) { prefs.offset = Number(ap.dataset.applyOffset); store.set(PREFS_KEY, prefs); ap.disabled = true; ap.textContent = `✓ ${prefs.offset > 0 ? '+' : ''}${prefs.offset} ms`; Audio.tick(true); return; }
       if (e.target.closest('[data-music]')) { toggleMusic(); return; }
@@ -2774,6 +2792,7 @@
       // Quitting an all-cards run shows how far it got; a 60-second round just goes back
       if (e.target.closest('#quit')) { if (G && !G.over && !timed(G.mode) && G.start) finish(true); else toLobby(); return; }
       if (e.target.closest('#back')) { toLobby(); return; }
+      if (e.target.closest('.pz-speed')) return;
       if (e.target.closest('#paused')) { resume(); return; }
 
       if (e.target.closest('#up')) { moveTrack(-1); return; }
@@ -2834,7 +2853,8 @@
       if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest('select'))) return;
       if ($('sheet').open) return; // the settings sheet has its own keys (Tab, Esc)
       const k = e.key.toLowerCase();
-      if (G && G.pausedAt) { e.preventDefault(); resume(); return; }
+      // Paused: any key goes on, except Tab and the keys pressed on the speed buttons of the pause panel
+      if (G && G.pausedAt) { if (e.key === 'Tab' || (e.target.closest && e.target.closest('.pz-speed'))) return; e.preventDefault(); resume(); return; }
       // In the game, lanes follow the physical key position (e.code), so AZERTY and QWERTZ keyboards work the same
       if (!$('game').hidden) {
         const lane = LANE_CODES[e.code];
@@ -2934,7 +2954,11 @@
         // Keys let go while the page was away send no keyup: a slide must not stay followed by them
         G.keyLane = {};
       }
-      if (G && G.pausedAt) { $('paused').textContent = text; $('paused').hidden = false; }
+      if (G && G.pausedAt) { G.pausedText = text; showPaused(); $('paused').hidden = false; }
+    }
+    // The pause panel: why the round waits (a tap anywhere on it goes on) and the note speed, which can be changed here
+    function showPaused() {
+      $('paused').innerHTML = `<p class="pz-text">${esc(G.pausedText || T.paused)}</p><div class="pz-speed"><small>${esc(T.speedTitle)}</small>${speedRow()}</div>`;
     }
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) return;
@@ -2943,7 +2967,7 @@
     });
     // A phone on its side has no room for the lanes: the round waits until it is upright again (iPhone Safari cannot
     // lock the orientation, so the page asks)
-    SIDEWAYS.addEventListener('change', () => { if ($('game').hidden) return; if (SIDEWAYS.matches) pauseGame(T.rotate); else if (G && G.pausedAt) $('paused').textContent = T.paused; });
+    SIDEWAYS.addEventListener('change', () => { if ($('game').hidden) return; if (SIDEWAYS.matches) pauseGame(T.rotate); else if (G && G.pausedAt) { G.pausedText = T.paused; showPaused(); } });
     function resume() {
       if (!G || G.over || !G.pausedAt || SIDEWAYS.matches) return;
       Audio.init();
