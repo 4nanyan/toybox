@@ -700,9 +700,9 @@ nothing to license): ᄒᆞᆫ as one bent tube, the other five as hollow tubes 
 wide stroke with a narrow one masked out) and take the theme's colour, the same for every course, like the rest of
 the arcade. No box around them (the owner found the tall boxes distracting): unlit glass when not picked; picked, a
 near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with an
-quiet, unsteady, muffled "wooow" that swells, sags and wavers in pitch at random while it flickers, then opens
-gently into the electric hum of the lit tube (a clipped 120 Hz buzz) that fades out (owner, by ear: kept the closing
-hum; the clicks, the hard "zzzt" bursts, the arc's crackle and a loud start were all taken out) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
+quiet, low, warm hum like an energy blade (two saws about 88 Hz a little apart, low-passed): it wavers in loudness
+and pitch while the sign flickers, then swells a little, rises to pitch and opens up as the tube stays lit, and
+fades (owner, by ear, over five versions: no clicks, no buzz, no crackle, no loud start) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
 (W3C internationalisation guidance). The dice button beside them has no box either; it glows behind while it rolls. Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
 course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 
