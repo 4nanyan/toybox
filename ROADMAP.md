@@ -692,6 +692,21 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### Course glyphs everywhere: EN, ES, FR, 汉, 日, ᄒᆞᆫ (2026-11-14, UTC; live)
+Owner: the learning pages still showed the old glyphs (Aa, Ññ, Éé, 中, あ, 한) while the arcade's signs had changed.
+The six courses now carry the same glyphs everywhere, each the way its own speakers name the language (`glyph` in
+shared/toybox.js): language tiles on Learn and Today, the big faint glyph of course and level banners and of the
+Continue card, the level-test chips and the placement result. Learning pages keep their own look (not the arcade's
+neon): the glyphs are set in a serif of their script (Mincho, Song, a Latin serif), and ᄒᆞᆫ is drawn (`GLYPH_HON`, an
+SVG with thin horizontals and thick verticals like a Myeongjo; fonts seldom compose old Hangul) and takes the size
+and colour of the text around it. Two capitals are set smaller than one character so they take the same room. 汉
+keeps `lang="zh-Hans"`, so the Traditional Chinese page language does not convert it. The 1 kB font files with あ
+(Klee One) and 한 (Gowun Dodum) are no longer used for course glyphs (the studios still use those families); they
+are only fetched when their character is shown, so they cost nothing, and can be dropped from build_fonts.py later.
+Checked in Chromium: Today, Learn, four course pages, Continue card, 390 and 320 px, ko / de / ja / zh-Hant: no
+errors, nothing wider than the screen. Device serif fonts differ (iPhone, Android, Windows), so 汉, 日, EN, ES, FR
+look a little different per device, as the old glyphs did; not seen on a real phone.
+
 ### Build shown in the arcade settings (2026-11-14, UTC; live)
 The foot of the arcade's settings sheet shows "BUILD" and the version arcade/arcade.js was loaded with (its `?v=`),
 so on a phone one can tell the newest build from a copy the service worker still keeps.
@@ -812,7 +827,7 @@ covers the remaining 20 voiced sounds and 29 combinations (49 cards). Katakana f
 The course follows HSK, the international Chinese proficiency standard, using the 2025 syllabus
 for levels 1-6 (regular exams from December 2026). No textbook is followed.
 UI languages: English, Français, 日本語, 한국어 (no 中文, since the course teaches Chinese).
-Course color #0f8b6c, glyph 中 with system Chinese fonts. Speech uses `zh-CN`.
+Course color #0f8b6c, glyph 汉 (中 until 2026-11-14) with system Chinese fonts. Speech uses `zh-CN`.
 
 Course steps (listed in `shared/toybox.js`; all live):
 
@@ -1274,7 +1289,7 @@ consistently; the one notice uses 합니다 as TOPIK notices do. Typing ignores 
 ## Spanish course (`spanish/`)
 
 Spain's Spanish (es-ES) is the base (most textbooks and the DELE exam used in East Asia follow it); Latin American
-words and ustedes/vosotros are to be noted in lessons. Course color #c2410c, glyph Ññ, speech `es-ES`. Its pages
+words and ustedes/vosotros are to be noted in lessons. Course color #c2410c, glyph ES (Ññ until 2026-11-14), speech `es-ES`. Its pages
 offer all five UI languages (Spanish is not a UI language). The sentences app teaches it: Spanish sources
 (`sentences/src/es-<level>.txt`) start with `@cols es en fr zh-Hans ja ko` (from B2 on `@cols es en de zh-Hans ja ko`)
 and `@taught es`; `build.py` stores the

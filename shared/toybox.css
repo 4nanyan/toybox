@@ -53,10 +53,18 @@ a { color: inherit; text-decoration: none; }
   [style*="--c"] { --c-deep: color-mix(in srgb, var(--c) 78%, #000); }
 }
 
-.glyph-ja { font-family: 'Klee One', 'Hiragino Sans', 'Yu Gothic', sans-serif; font-weight: 600; }
-.glyph-zh { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 600; }
-.glyph-latin { font-family: var(--ff-ui); font-weight: 800; letter-spacing: -0.02em; }
-.glyph-ko { font-family: 'Gowun Dodum', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; font-weight: 400; }
+/* Course glyphs (toybox.js: EN, ES, FR, 汉, 日 and the drawn ᄒᆞᆫ): everywhere in a serif of their own script (Mincho,
+   Song, Myeongjo), at a medium weight */
+.glyph-ja { font-family: 'Hiragino Mincho ProN', 'Hiragino Mincho Pro', 'YuMincho', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', serif; font-weight: 500; }
+.glyph-zh { font-family: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 500; }
+.glyph-latin { font-family: var(--ff-serif); font-weight: 500; letter-spacing: 0.01em; }
+.glyph-ko { font-family: 'AppleMyungjo', 'Nanum Myeongjo', 'NanumMyeongjo', 'Batang', 'Noto Serif KR', 'Noto Serif CJK KR', 'Source Han Serif K', serif; font-weight: 500; }
+/* The drawn glyph: one em square in the text's colour; thin horizontals (.t), thick verticals (.k) */
+.glyph-svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12em; overflow: visible; }
+.glyph-svg path { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.glyph-svg .t { stroke-width: 4.6; }
+.glyph-svg .k { stroke-width: 8.2; }
+.glyph-svg circle { fill: currentColor; }
 
 /* ---------- Top bar ---------- */
 .top {
@@ -1130,3 +1138,13 @@ main.review-hub .review-card { margin-top: 4px; }
   body[data-page="learn"] .apptop { padding-left: max(32px, calc((100% - 1056px) / 2)); padding-right: max(32px, calc((100% - 1056px) / 2)); }
   main.learn .lt-card { max-width: calc((100% - 28px) / 3); }
 }
+
+/* Course glyphs of two capitals (EN, ES, FR) are wider than one character: smaller in the tiles and in the big faint
+   glyphs, so they take about the room 汉 or 日 take */
+.tile.glyph-latin { font-size: 25px; }
+.mini .tile.glyph-latin { font-size: 17px; }
+.banner-glyph.glyph-latin { font-size: 70px; top: -6px; }
+.cont-glyph.glyph-latin { font-size: 84px; bottom: -16px; }
+/* The drawn glyph fills its whole square (a letter leaves room above itself), so the big faint one sits lower and
+   a little smaller to stay inside the banner */
+.banner-glyph .glyph-svg { transform: translateY(16%) scale(0.84); }
