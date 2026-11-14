@@ -669,6 +669,22 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
   Français as well. Course tabs: English, Español, Français, 中文, 日本語, 한국어; the course pages link to the arcade
   (`noArcade` removed from English, French and Spanish in shared/toybox.js).
 
+### The round as a song (2026-11-14, UTC; live)
+Built on the synthesized music that was there (no files, nothing composed by hand):
+- A hit plays a note: a tone of the chord sounding at the note's moment, one chord tone per lane from low to high
+  (`Audio.hit(combo, lane, at)`, `Music.tonesAt`), so a pattern of notes is heard as a melody that fits the music.
+  The same with the music switched off.
+- Layers follow the play (`LAYER_RUN`, `Music.layer`): drums alone at first, then the bass, then chords and the lead,
+  one layer for every 4 hits in a row. A miss takes the top layer away; the bass, once in, stays.
+- Song form (`SEC_BARS`, `sectionOf`, `densityAt`): sections of 4 bars in the cycle verse, build, chorus. The chart is
+  30% thinner in a verse, grows evenly through a build and is 30% denser in a chorus (doubles too), so the average
+  over a cycle is unchanged; the music plays a drum roll through the last half bar of a build, a crash on the first
+  beat of a chorus and a busier lead through it. A round that goes on after a pause keeps its place in the song.
+- 4 bars, 4 hits and 30% are choices made by design, not heard on a device: no standard exists. Tuning by ear is open.
+- Tests (Chromium, sound and music on): every hit's pitch is the chord tone of its lane and bar; the music stays
+  within 0.02 bar of the game clock, also after a pause; layers rise and fall as described; four full bot rounds and
+  the six-language UI run without errors. Nobody has listened to it: how it sounds is not tested.
+
 ### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
 Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
 game, a stage would play the same pattern every time, so practice pays off:
