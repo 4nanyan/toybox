@@ -333,11 +333,17 @@
         this.noise(t, 0.02, 0.25, 'bandpass', 1800);
       },
       hat() { if (this.ok()) this.noise(this.ctx.currentTime, 0.04, 0.12, 'highpass', 6000); },
-      // A drum hit whose pitch climbs one scale step per combo (C, D, E, …), an octave up for small speakers
-      hit(combo) {
+      // A hit in a round plays a note of the chord sounding at that moment (at: the note's time on the game clock),
+      // one chord tone per lane from low to high, so a pattern of notes is heard as a melody over the music.
+      // Elsewhere (theme preview): a pitch that climbs one scale step per combo. An octave up for small speakers
+      hit(combo, lane, at) {
         if (!this.ok()) return;
         const t = this.ctx.currentTime, step = Math.min(combo - 1, 20);
-        const freq = SCALE[step % 7] * 2 * Math.pow(2, Math.floor(step / 7) + Music.key().shift / 12);
+        let freq = SCALE[step % 7] * 2 * Math.pow(2, Math.floor(step / 7) + Music.key().shift / 12);
+        if (lane != null && G && G.start) {
+          const tones = Music.tonesAt(barAt(at || performance.now()));
+          freq = (lane < tones.length ? tones[lane] : tones[lane - tones.length] * 2) * 2;
+        }
         (HITS[document.body.dataset.theme] || HITS.neon)(this, t, freq);
       },
       // A record scratch: noise and a falling saw, swept down
@@ -468,22 +474,45 @@
     // Keys a pack can be in, in semitones from A minor: small steps keep the bass where speakers can play it
     const KEYS = [0, 2, -2, 3, -3, 5, -4];
     const styleOf = () => STYLES[document.body.dataset.theme] || STYLES.neon;
+    // Song form of a round (the music and the chart both follow it): sections of SEC_BARS bars (one turn of the
+    // chord loop) in the cycle verse, build, chorus. The chart is thinner in a verse, grows through a build and is
+    // denser in a chorus, by SEC_SWING either way, so the average over a cycle is what it was (4 bars and 0.3 are
+    // choices made by ear: no standard exists). The bar count runs on the game clock from the start of the round
+    const SEC_BARS = 4, SEC_KINDS = ['verse', 'build', 'chorus'], SEC_SWING = 0.3;
+    const barAt = at => (G && G.start ? Math.max(0, Math.floor((at - G.start + 1) / (G.beatMs * 4))) : 0);
+    const sectionOf = bar => ({ kind: SEC_KINDS[Math.floor(bar / SEC_BARS) % SEC_KINDS.length], bar: bar % SEC_BARS });
+    // How dense the chart is at a moment: 1 - SEC_SWING in a verse, rising evenly through a build, 1 + SEC_SWING in a chorus
+    const densityAt = at => {
+      if (!G || !G.start) return 1;
+      const bars = Math.max(0, (at - G.start + 1) / (G.beatMs * 4)), sec = sectionOf(Math.floor(bars));
+      return sec.kind === 'verse' ? 1 - SEC_SWING : sec.kind === 'chorus' ? 1 + SEC_SWING : 1 - SEC_SWING + 2 * SEC_SWING * ((bars % SEC_BARS) / SEC_BARS);
+    };
+    // The music builds with the play: drums alone at first, then the bass, then chords and the lead, one layer for
+    // every LAYER_RUN hits in a row (a bar of beats: a choice). A miss takes the top layer away; the bass, once in,
+    // stays, so a player who misses often still hears a song
+    const LAYER_RUN = 4, LAYER_MAX = 2;
     const Music = {
-      timer: null, next: 0, step: 0, bpm: 120, mode: 'lobby', fever: 0, level: 1,
+      timer: null, next: 0, step: 0, bpm: 120, mode: 'lobby', fever: 0, level: 1, layer: 2,
       playing() { return !!this.timer; },
       // The pack playing (in a run) or shown (in the lobby) sets the key and which chord loop plays;
       // neighbouring packs always differ in both
-      key() {
-        const ci = this.mode === 'game' && G ? COURSES.indexOf(G.c) : view.course;
-        const ti = this.mode === 'game' && G ? G.c.tracks.indexOf(G.t) : view.track;
+      key(game = this.mode === 'game') {
+        const ci = game && G ? COURSES.indexOf(G.c) : view.course;
+        const ti = game && G ? G.c.tracks.indexOf(G.t) : view.track;
         const n = Math.max(0, ti) + Math.max(0, ci) * 3;
         return { shift: KEYS[n % KEYS.length], prog: n % 2 };
       },
-      // mode: 'lobby' (soft) or 'game' (full beat); at: audio time of the first step
-      start(bpm, mode, at) {
+      // The chord tones of a bar of the round's song, low to high (for the hit sounds; the same with the music off)
+      tonesAt(bar) {
+        const k = this.key(true), prog = styleOf().progs[k.prog];
+        return prog[bar % prog.length].slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12)).sort((a, b) => a - b);
+      },
+      // mode: 'lobby' (soft) or 'game' (full beat); at: audio time of the first step; step: the sixteenth it starts
+      // on (a round that goes on after a pause keeps its place in the song)
+      start(bpm, mode, at, step) {
         this.stop();
         if (!prefs.music || !Audio.ctx || Audio.ctx.state !== 'running') return;
-        this.bpm = bpm; this.mode = mode; this.step = 0; this.fever = 0;
+        this.bpm = bpm; this.mode = mode; this.step = step || 0; this.fever = 0;
         this.next = at || Audio.ctx.currentTime + 0.06;
         this.timer = setInterval(() => this.schedule(), 25);
         this.schedule();
@@ -514,7 +543,7 @@
           if (L.echo) A.tone(f, t + six * 3, six * len, vol * 0.4, L.type, L.lp);
         };
         const stab = (vol, oct) => tones.forEach(f => A.tone(f * oct, t, six * (L.stab || 1), vol * 0.6, L.type, L.lp));
-        if (S.pad && pos === 0) tones.forEach(f => A.tone(f / 2, t0, six * 15, S.pad, 'sine'));
+        if (S.pad && pos === 0 && (this.mode !== 'game' || this.layer >= 2)) tones.forEach(f => A.tone(f / 2, t0, six * 15, S.pad, 'sine'));
         if (this.mode !== 'game') {
           if (pos === 0 || pos === 8) A.kickAt(t0, 0.28);
           if (pos % 4 === 2) A.noise(t0, 0.03, 0.05, 'highpass', 7000);
@@ -527,12 +556,14 @@
         // EASY: beat, backbeat and quarter notes only. NORMAL: the style's full patterns. HARD: extra bass
         // notes and a drum fill every 4 bars. EXTREME: sixteenth hats, a busier arpeggio, a crash every 8
         // bars and a longer fill before it. Fever adds offbeat hats and lifts the lead an octave.
-        const lv = this.level, F = this.fever;
-        const fill = (lv >= 2 && bar % 4 === 3 && pos >= 12) || (lv >= 3 && bar % 8 === 7 && pos >= 8);
+        // The song form (see SEC_BARS): a drum roll through the last half bar of a build, a crash on the first
+        // beat of a chorus and a busier lead through it. The layers follow the play (see LAYER_RUN)
+        const lv = this.level, F = this.fever, sec = sectionOf(bar), ly = this.layer, chorus = sec.kind === 'chorus';
+        const fill = (lv >= 2 && bar % 4 === 3 && pos >= 12) || (lv >= 3 && bar % 8 === 7 && pos >= 8) || (sec.kind === 'build' && sec.bar === SEC_BARS - 1 && pos >= 8);
         if (pos % 4 === 0 || (lv >= 1 && S.kick[pos] === 'x')) A.kickAt(t0, 0.5);
         if (fill) A.noise(t0, 0.07, 0.1 + 0.012 * (pos - 8), 'bandpass', 1400 + 60 * pos);
         else if (pos === 4 || pos === 12) A.noise(t0, 0.09, S.snare || 0.22, 'bandpass', 1500);
-        if (lv >= 3 && bar % 8 === 0 && pos === 0 && i > 0) A.noise(t0, 0.6, 0.09, 'highpass', 5000);
+        if (((lv >= 3 && bar % 8 === 0) || (chorus && sec.bar === 0)) && pos === 0 && i > 0) A.noise(t0, 0.6, 0.09, 'highpass', 5000);
         const hv = S.hatVol || 0.09;
         let hc = lv === 0 ? (pos % 4 === 2 ? 'x' : '.') : S.hat[pos];
         if (hc === '.' && (lv >= 3 || (F && pos % 2))) hc = 'g';
@@ -541,13 +572,14 @@
         else if (hc === 'g') A.noise(t0, 0.02, hv * 0.6, 'highpass', 8000);
         let bc = lv === 0 ? (pos % 4 === 0 ? 'r' : '.') : S.bass.pat[pos];
         if (lv >= 2 && bc === '.' && (pos === 7 || pos === 15)) bc = 'o';
-        if (bc !== '.') {
+        if (bc !== '.' && ly >= 1) {
           const f = root * (bc === 'o' ? 2 : 1), B = S.bass;
           A.tone(f, t, six * B.len, B.vol, B.type, B.lp); A.tone(f * 2, t, six * B.len * 0.75, 0.07, 'sine');
         }
         let lc = lv === 0 ? (pos % 4 === 0 ? 'a' : '.') : L.pat[pos];
-        if (lc === '.' && (lv >= 3 || F >= 2)) lc = 'g';
+        if (lc === '.' && (lv >= 3 || F >= 2 || (chorus && pos % 2 === 0))) lc = 'g';
         const oct = F ? 2 : 1;
+        if (ly < 2) lc = '.';
         if (lc === 'a') arp(i >> 1, L.vol, oct, L.len);
         else if (lc === 's') stab(L.vol, oct);
         else if (lc === 'g') arp((i >> 1) + 1, L.vol * 0.6, oct, Math.min(L.len, 0.9));
@@ -1429,7 +1461,7 @@
         if (!G || G.over || G.id !== id) return;
         $('count').innerHTML = ''; G.start = performance.now();
         // The music follows the same beat as the cards
-        Music.level = Math.max(0, DIFF_IDS.indexOf(G.diff));
+        Music.level = Math.max(0, DIFF_IDS.indexOf(G.diff)); Music.layer = G.layer = 0; G.layerRun = 0;
         if (prefs.music && Audio.ctx) Music.start(bpm, 'game', Audio.ctx.currentTime + 0.005);
         G.raf = requestAnimationFrame(loop);
         if (SIDEWAYS.matches) pauseGame(T.rotate);
@@ -2180,7 +2212,8 @@
       while (G.chartT < now + G.fallMs + G.beatMs) {
         const t = G.chartT, onBeat = Math.round((t - G.start) / half) % 2 === 0;
         G.chartT += half;
-        if (Math.random() >= (onBeat ? F.on : F.off) || nearQuestion(t, t)) continue;
+        const dens = densityAt(t);
+        if (Math.random() >= (onBeat ? F.on : F.off) * dens || nearQuestion(t, t)) continue;
         // A slide takes one thumb across lanes: nothing else falls while it does
         if (slidesOver(t - pad, t + pad)) continue;
         const free = shuffle([0, 1, 2, 3]).filter(l => !laneBusy(l, t - pad, t + pad));
@@ -2208,7 +2241,7 @@
         // finger is back down in time, and never two flicks within a beat
         const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - G.beatMs, t + G.beatMs) && !flicksOver(t - G.beatMs, t + G.beatMs) && !tapsOver(t - 1, t + 1);
         G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, done: false });
-        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
+        if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord * dens) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
       }
     }
     function rushTap(lane, at, ptrId, ptrY) {
@@ -2269,7 +2302,7 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = pointsFor({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade], tail ? 0 : n.exact, G.final ? 1.5 : 1);
-        G.score += gain; renderScore(); Audio.hit(G.combo);
+        G.score += gain; renderScore(); Audio.hit(G.combo, at, tail ? n.tail : n.arrive);
         Field.hit(at, grade, tail ? 'end' : 'tap'); padFx(at, true);
         buzz(6);
       } else {
@@ -2309,7 +2342,7 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = pointsFor({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade], n.exact, multOf(q));
-        G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo);
+        G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo, lane, n.arrive);
         if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); padFx(lane, true); }
         Field.hit(lane, grade, 'q', G.fever);
@@ -2472,6 +2505,10 @@
       }
       G.fever = lvl;
       Music.fever = Math.min(lvl, 2);
+      // Called once per judgement: a combo back at zero is a miss (see LAYER_RUN)
+      if (G.combo === 0) { G.layer = Math.max(Math.min(G.layer || 0, 1), (G.layer || 0) - 1); G.layerRun = 0; }
+      else if (++G.layerRun >= LAYER_RUN && G.layer < LAYER_MAX) { G.layer++; G.layerRun = 0; }
+      Music.layer = G.layer;
       ['fever', 'fever2', 'fever3', 'fever4'].forEach((c, i) => $('game').classList.toggle(c, lvl >= i + 1));
       $('fevertag').querySelector('b').textContent = FEVER_NAMES[Math.max(0, lvl - 1)];
       $('fevernext').textContent = lvl && lvl < 4 ? T.toNext(FEVER_AT[lvl] * comboK() - G.combo) : '';
@@ -2919,8 +2956,8 @@
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {
         const el = performance.now() - G.start;
-        Music.start(G.bpm, 'game', Audio.ctx.currentTime + (G.beatMs - (el % G.beatMs)) / 1000);
-        Music.fever = G.fever;
+        Music.start(G.bpm, 'game', Audio.ctx.currentTime + (G.beatMs - (el % G.beatMs)) / 1000, Math.ceil(el / G.beatMs) * 4);
+        Music.fever = G.fever; Music.layer = G.layer || 0;
       }
       G.raf = requestAnimationFrame(loop);
     }
