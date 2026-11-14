@@ -696,6 +696,9 @@ An AUTO difficulty (a pack's level moving between runs) was drafted and dropped 
 Owner's play test on a phone: with the phone upright there is no room for fingers to cross, and a tap arriving
 while a long note is held broke the hold far too often. Chart rules now (`chartFill`):
 - While a long note or a slide is held nothing else comes: no tap, no flick, no chord, no question bar.
+  Later the same day (owner: other notes still seemed to come with a long note): the half beat before and the half
+  beat after a long note are empty too, in every lane, so the nearest other note or question bar is a full beat
+  away; a long note that would have a note half a beat before it starts half a beat later instead.
 - Two long notes may come as a pair: same start, same end, one in lanes 1-2 and one in lanes 3-4 (`hold2`: a
   quarter of long notes on HARD, 0.4 on EXTREME; tuned by feel).
 - A slide moves one lane at a time, a beat per lane; a share of them (`slide2`, now on HARD too) go on for two or
