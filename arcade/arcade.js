@@ -200,12 +200,14 @@
     // ±130-150 ms in all; phones add touch delay, so these lean generous, and the player can shift them (offset)
     // Note speed (the player's choice, as in arcade rhythm games): how fast notes travel down the road. Only the
     // picture changes: a note still lands at the same moment, it just appears later and moves faster, so the chart,
-    // the time to read a question and the judging are the same at every speed. x1 shows a note for its whole fall;
-    // x1 to x3 in steps of 0.25 is a choice (games differ: no standard)
-    const SPEED_MIN = 1, SPEED_MAX = 3, SPEED_STEP = 0.25;
-    const speedOf = () => Math.max(SPEED_MIN, Math.min(SPEED_MAX, Number(prefs.speed) || 1));
+    // the time to read a question and the judging are the same at every speed. x1 shows a note for one fall time.
+    // Below x1 a note is on the road for longer than that, so notes and question bars are made that much earlier
+    // (chartFill, rushFrame) and more of them are in sight at once: at x0.5 twice as many, which is why the range
+    // stops there. x0.5 to x2 in steps of 0.1 is a choice (games differ: no standard)
+    const SPEED_MIN = 0.5, SPEED_MAX = 2, SPEED_STEP = 0.1;
+    const speedOf = () => Math.max(SPEED_MIN, Math.min(SPEED_MAX, Math.round((Number(prefs.speed) || 1) * 10) / 10));
     const viewMs = () => G.fallMs / speedOf();
-    const speedRow = () => `<div class="offset-row"><button type="button" class="off-btn" data-speed="${-SPEED_STEP}" aria-label="−${SPEED_STEP}"${speedOf() <= SPEED_MIN ? ' disabled' : ''}>−</button><b class="off-val" aria-live="polite">×${speedOf().toFixed(2)}</b><button type="button" class="off-btn" data-speed="${SPEED_STEP}" aria-label="+${SPEED_STEP}"${speedOf() >= SPEED_MAX ? ' disabled' : ''}>+</button></div>`;
+    const speedRow = () => `<div class="offset-row"><button type="button" class="off-btn" data-speed="${-SPEED_STEP}" aria-label="−${SPEED_STEP}"${speedOf() <= SPEED_MIN ? ' disabled' : ''}>−</button><b class="off-val" aria-live="polite">×${speedOf().toFixed(1)}</b><button type="button" class="off-btn" data-speed="${SPEED_STEP}" aria-label="+${SPEED_STEP}"${speedOf() >= SPEED_MAX ? ' disabled' : ''}>+</button></div>`;
     const windowsFor = (D, fallMs) => [Math.min(D.ms[0] / fallMs, 0.6), Math.min(D.ms[1] / fallMs, 0.85)];
     // Lane rush pace: beats a note falls (short words read at a glance, so far fewer than a classic card) and the
     // gap between the question's four answers (half a beat on HARD and EXTREME: eighth notes)
@@ -1793,7 +1795,8 @@
     // measured here (Field.frame draws from the same notes right after)
     function rushFrame(now) {
       const late = G.win[2] + (prefs.offset || 0);
-      if (!G.deckOut && G.nextBorn && now >= G.nextBorn - G.beatMs) rushQueue(G.nextBorn);
+      // (at a note speed under x1 a bar is on the road for longer than its fall: it is made that much earlier)
+      while (!G.deckOut && G.nextBorn && now >= G.nextBorn - G.beatMs - Math.max(0, viewMs() - G.fallMs)) rushQueue(G.nextBorn);
       chartFill(now);
       let gone = false;
       for (let i = 0, ns = G.rnotes; i < ns.length; i++) {
@@ -2208,7 +2211,12 @@
     const laneBusy = (lane, t0, t1) => G.rnotes.some(n => !n.done && n.lane === lane && n.arrive < t1 && (n.tail || n.arrive) > t0);
     // No chart note near the moment a question bar lands (a bar already falling, or the next one, planned)
     const nearQuestion = (t0, t1) => { const pad = G.beatMs * 0.6, at = [...G.rnotes.filter(n => n.kind === 'qbar' && !n.done).map(n => n.arrive), G.nextBorn ? G.nextBorn + G.fallMs : -1e9];
-      return at.some(x => x > t0 - pad && x < t1 + pad); };
+      if (at.some(x => x > t0 - pad && x < t1 + pad)) return true;
+      // Later bars: one lands every fall time after the last one planned (the chart is filled further ahead than
+      // the bars are made when the note speed is under x1)
+      if (!G.nextBorn || G.deckOut) return false;
+      const x = G.nextBorn + Math.max(1, Math.floor((t0 - pad - G.nextBorn) / G.fallMs) + 1) * G.fallMs;
+      return x < t1 + pad; };
     // Long notes held at some moment in [t0, t1], and taps landing in it
     const holdsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'hold' && n.arrive < t1 && n.tail > t0).length;
     const tapsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'tap' && n.arrive >= t0 && n.arrive <= t1).length;
@@ -2220,7 +2228,7 @@
       if (G.deckOut) return;
       const half = G.beatMs / 2, pad = G.beatMs * 0.4, F = FILL[G.diff];
       if (!G.chartT) G.chartT = G.start + Math.ceil((now + G.fallMs - G.start) / half) * half;
-      while (G.chartT < now + G.fallMs + G.beatMs) {
+      while (G.chartT < now + Math.max(G.fallMs, viewMs()) + G.beatMs) {
         const t = G.chartT, onBeat = Math.round((t - G.start) / half) % 2 === 0;
         G.chartT += half;
         const dens = densityAt(t);
@@ -2750,7 +2758,7 @@
       if (ob) { prefs.offset = Math.max(-200, Math.min(200, (prefs.offset || 0) + Number(ob.dataset.offset))); store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
       const sp = e.target.closest('[data-speed]');
       if (sp) {
-        prefs.speed = Math.max(SPEED_MIN, Math.min(SPEED_MAX, speedOf() + Number(sp.dataset.speed))); store.set(PREFS_KEY, prefs); Audio.tick(true);
+        prefs.speed = Math.max(SPEED_MIN, Math.min(SPEED_MAX, Math.round((speedOf() + Number(sp.dataset.speed)) * 10) / 10)); store.set(PREFS_KEY, prefs); Audio.tick(true);
         if (sp.closest('#paused')) showPaused(); else renderSheet();
         return;
       }

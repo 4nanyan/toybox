@@ -686,12 +686,17 @@ Built on the synthesized music that was there (no files, nothing composed by han
   the six-language UI run without errors. Nobody has listened to it: how it sounds is not tested.
 
 ### Note speed and pause (2026-11-14, UTC; live)
-- Note speed (`prefs.speed`, `speedOf`, `viewMs`): x1 to x3 in steps of 0.25 (a choice; games differ, no standard).
-  Only the picture changes: a note lands at the same moment, it appears later and moves faster. The chart, the time
-  to read a question and the judging are the same at every speed. Set in the settings sheet or on the pause panel.
+- Note speed (`prefs.speed`, `speedOf`, `viewMs`): x0.5 to x2 in steps of 0.1 (a choice; games differ, no standard;
+  the owner asked for slower than the default, from x0.1: at x0.1 ten times as many notes would be in sight, so the
+  range stops at x0.5, twice as many). Only the picture changes: a note lands at the same moment; faster, it appears
+  later and moves faster; slower, it is on the road for longer, so notes and question bars are made that much
+  earlier (`chartFill`, `rushFrame`; `nearQuestion` knows that a bar lands every fall time). The chart, the time to
+  read a question and the judging are the same at every speed. Set in the settings sheet or on the pause panel.
 - Pause: a button in the header (and, as before, leaving the page or turning the phone). The pause panel shows the
   note speed, changeable mid-round; a tap anywhere else on it (or any key but Tab) goes on.
-- Tests (Chromium): at x2 the farthest note on the field is half the fall away; pause from the header, speed changed
+- Tests (Chromium): at x0.5 the farthest note is two falls away (three question bars in sight), at x1.5 two thirds
+  of a fall; a perfect bot misses nothing at x0.5, x1 and x1.5 (one miss in a few runs came from the test pausing at
+  the very moment a question landed, with the bot's press dropped); pause from the header, speed changed
   twice, resume, no missed note by the bot; the settings row in ja; six-language UI run. Not tried on a real phone.
 
 ### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
