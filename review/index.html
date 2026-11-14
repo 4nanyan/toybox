@@ -22,7 +22,7 @@
   <!-- review/ without a course is the Review tab; a session stays as it was. The tab hides the session's top bar and
        page from the start, so they never show before shared/toybox.js draws it -->
   <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: 'body > header.bar, body > #page { display: none; }' }));</script>
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-13.1">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-14.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -294,7 +294,7 @@
       css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-14.2';
       document.head.appendChild(css);
       const tb = document.createElement('script');
-      tb.src = '../shared/toybox.js?v=2026-11-13.7';
+      tb.src = '../shared/toybox.js?v=2026-11-14.1';
       document.body.appendChild(tb);
       return;
     }

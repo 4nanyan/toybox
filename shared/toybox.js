@@ -470,13 +470,18 @@
     });
   }
 
+  // A course's glyph is the way its own speakers name the language, as one sign (2026-11-14; the arcade's neon signs
+  // show the same six): EN, ES, FR (also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as Hunminjeongeum wrote it, with
+  // arae-a). ᄒᆞᆫ is drawn here: fonts seldom compose old Hangul. Thin horizontals and thick verticals, as in the
+  // Myeongjo the other glyphs are set in; it takes the size and colour of the text around it (.glyph-svg)
+  const GLYPH_HON = '<svg class="glyph-svg" viewBox="0 0 100 100" aria-hidden="true"><path class="k" d="M50 5V15M20 68V90"/><path class="t" d="M15 22H85M20 90H87M36 39a14 14 0 1 0 28 0a14 14 0 1 0-28 0"/><circle cx="50" cy="62" r="5.2"/></svg>';
   // Language of each course glyph, so serif fonts are matched per script
   const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr', spanish: 'es' };
 
   const COURSES = [
     {
       id: 'japanese',
-      glyph: 'あ',
+      glyph: '日',
       glyphClass: 'glyph-ja',
       color: '#d9452b',
       name: { en: 'Japanese', fr: 'Japonais', 'zh-Hans': '日语', ja: '日本語', ko: '일본어', de: 'Japanisch' },
@@ -542,7 +547,7 @@
     },
     {
       id: 'chinese',
-      glyph: '中',
+      glyph: '汉',
       glyphClass: 'glyph-zh',
       color: '#0f8b6c',
       name: { en: 'Chinese', fr: 'Chinois', 'zh-Hans': '中文', ja: '中国語', ko: '중국어', de: 'Chinesisch' },
@@ -624,7 +629,7 @@
     },
     {
       id: 'korean',
-      glyph: '한',
+      glyph: GLYPH_HON,
       glyphClass: 'glyph-ko',
       color: '#2f5bd3',
       name: { en: 'Korean', fr: 'Coréen', 'zh-Hans': '韩语', ja: '韓国語', ko: '한국어', de: 'Koreanisch' },
@@ -697,7 +702,7 @@
     },
     {
       id: 'english',
-      glyph: 'Aa',
+      glyph: 'EN',
       glyphClass: 'glyph-latin',
       color: '#6d4bd8',
       name: { en: 'English', fr: 'Anglais', 'zh-Hans': '英语', ja: '英語', ko: '영어', de: 'Englisch' },
@@ -769,7 +774,7 @@
     },
     {
       id: 'french',
-      glyph: 'Éé',
+      glyph: 'FR',
       glyphClass: 'glyph-latin',
       color: '#1f7a8c',
       name: { en: 'French', fr: 'Français', 'zh-Hans': '法语', ja: 'フランス語', ko: '프랑스어', de: 'Französisch' },
@@ -842,7 +847,7 @@
     },
     {
       id: 'spanish',
-      glyph: 'Ññ',
+      glyph: 'ES',
       glyphClass: 'glyph-latin',
       color: '#c2410c',
       name: { en: 'Spanish', fr: 'Espagnol', 'zh-Hans': '西班牙语', ja: 'スペイン語', ko: '스페인어', de: 'Spanisch' },
