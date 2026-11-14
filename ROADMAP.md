@@ -685,6 +685,13 @@ Built on the synthesized music that was there (no files, nothing composed by han
   within 0.02 bar of the game clock, also after a pause; layers rise and fall as described; four full bot rounds and
   the six-language UI run without errors. Nobody has listened to it: how it sounds is not tested.
 
+### Tempo no longer rises with the level (2026-11-14, UTC; live)
+Owner: the tempo climbed with every level, so late packs were too hard to play and early ones too easy. A pack's
+tempo now only gives it its own feel: 100, 120, 110, 130, 105, 125 BPM in turn through a course (100 to 130 is the
+usual range of pop songs; the order is a choice), times the difficulty's factor as before. The level decides how
+hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
+An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
+
 ### Note speed and pause (2026-11-14, UTC; live)
 - Note speed (`prefs.speed`, `speedOf`, `viewMs`): x0.5 to x2 in steps of 0.1 (a choice; games differ, no standard;
   the owner asked for slower than the default, from x0.1: at x0.1 ten times as many notes would be in sight, so the
