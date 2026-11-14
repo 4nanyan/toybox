@@ -27,58 +27,58 @@
       // English, Spanish and French: the word parts of each level (sentences/data/<set>.js), like the other languages
       // (the sentence packs were too long for the lanes)
       { id: 'english', glyph: 'Aa', name: 'English', lang: 'en', study: '../english/', tracks: [
-        { id: 'en-a1-words', file: 'en-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'en-a2-words', file: 'en-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'en-b1-words', file: 'en-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'en-b2-words', file: 'en-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'en-c1-words', file: 'en-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'en-c2-words', file: 'en-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'en-a1-words', file: 'en-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'en-a2-words', file: 'en-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'en-b1-words', file: 'en-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'en-b2-words', file: 'en-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'en-c1-words', file: 'en-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'en-c2-words', file: 'en-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'spanish', glyph: 'Ññ', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
-        { id: 'es-a1-words', file: 'es-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'es-a2-words', file: 'es-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'es-b1-words', file: 'es-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'es-b2-words', file: 'es-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'es-c1-words', file: 'es-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'es-c2-words', file: 'es-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'es-a1-words', file: 'es-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'es-a2-words', file: 'es-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'es-b1-words', file: 'es-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'es-b2-words', file: 'es-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'es-c1-words', file: 'es-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'es-c2-words', file: 'es-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'french', glyph: 'Éé', name: 'Français', lang: 'fr', study: '../french/', tracks: [
-        { id: 'fr-a1-words', file: 'fr-a1', bpm: 95, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-        { id: 'fr-a2-words', file: 'fr-a2', bpm: 105, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-        { id: 'fr-b1-words', file: 'fr-b1', bpm: 115, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-        { id: 'fr-b2-words', file: 'fr-b2', bpm: 125, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-        { id: 'fr-c1-words', file: 'fr-c1', bpm: 135, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-        { id: 'fr-c2-words', file: 'fr-c2', bpm: 145, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
+        { id: 'fr-a1-words', file: 'fr-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
+        { id: 'fr-a2-words', file: 'fr-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
+        { id: 'fr-b1-words', file: 'fr-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
+        { id: 'fr-b2-words', file: 'fr-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
+        { id: 'fr-c1-words', file: 'fr-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
+        { id: 'fr-c2-words', file: 'fr-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
       ] },
       { id: 'chinese', glyph: '中', name: '中文', lang: 'zh', study: '../chinese/', tracks: [
-        { id: 'pinyin', bpm: 90, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
-        { id: 'hsk1', bpm: 100, kind: 'zh', file: 'hsk1', name: N('HSK 1', 'HSK 1', 'HSK 1级', 'HSK 1級', 'HSK 1급') },
+        { id: 'pinyin', bpm: 100, kind: 'tones', file: 'pinyin', name: N('Pinyin tones', 'Tons du pinyin', '拼音声调', 'ピンインの声調', '병음 성조') },
+        { id: 'hsk1', bpm: 120, kind: 'zh', file: 'hsk1', name: N('HSK 1', 'HSK 1', 'HSK 1级', 'HSK 1級', 'HSK 1급') },
         { id: 'hsk2', bpm: 110, kind: 'zh', file: 'hsk2', name: N('HSK 2', 'HSK 2', 'HSK 2级', 'HSK 2級', 'HSK 2급') },
-        { id: 'hsk3', bpm: 120, kind: 'zh', file: 'hsk3', name: N('HSK 3', 'HSK 3', 'HSK 3级', 'HSK 3級', 'HSK 3급') },
-        { id: 'hsk4', bpm: 130, kind: 'zh', file: 'hsk4', name: N('HSK 4', 'HSK 4', 'HSK 4级', 'HSK 4級', 'HSK 4급') },
-        { id: 'hsk5', bpm: 140, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
-        { id: 'hsk6', bpm: 150, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
-        { id: 'hsk7-9', bpm: 160, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
-        { id: 'chengyu', bpm: 145, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
-        { id: 'spoken', bpm: 125, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
+        { id: 'hsk3', bpm: 130, kind: 'zh', file: 'hsk3', name: N('HSK 3', 'HSK 3', 'HSK 3级', 'HSK 3級', 'HSK 3급') },
+        { id: 'hsk4', bpm: 105, kind: 'zh', file: 'hsk4', name: N('HSK 4', 'HSK 4', 'HSK 4级', 'HSK 4級', 'HSK 4급') },
+        { id: 'hsk5', bpm: 125, kind: 'zh', file: 'hsk5', name: N('HSK 5', 'HSK 5', 'HSK 5级', 'HSK 5級', 'HSK 5급') },
+        { id: 'hsk6', bpm: 100, kind: 'zh', file: 'hsk6', name: N('HSK 6', 'HSK 6', 'HSK 6级', 'HSK 6級', 'HSK 6급') },
+        { id: 'hsk7-9', bpm: 120, kind: 'soon', name: N('HSK 7–9', 'HSK 7–9', 'HSK 7–9级', 'HSK 7–9級', 'HSK 7–9급') },
+        { id: 'chengyu', bpm: 110, kind: 'zh', file: 'chengyu', name: N('Idioms and sayings', 'Expressions et dictons', '成语和俗语', '成語とことわざ', '성어와 속담') },
+        { id: 'spoken', bpm: 130, kind: 'zh', file: 'spoken', name: N('Everyday and screen', 'Quotidien et écrans', '日常与影视', '日常とドラマ', '일상과 드라마') }
       ] },
       { id: 'japanese', glyph: 'あ', name: '日本語', lang: 'ja', study: '../japanese/', tracks: [
         { id: 'hiragana', bpm: 100, kind: 'script', file: 'hiragana', name: N('Hiragana', 'Hiragana', '平假名', 'ひらがな', '히라가나') },
-        { id: 'katakana', bpm: 105, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
+        { id: 'katakana', bpm: 120, kind: 'kana', file: 'ja-kana', name: N('Katakana', 'Katakana', '片假名', 'カタカナ', '가타카나') },
         { id: 'jlpt-n5', file: 'ja-n5', bpm: 110, kind: 'words', name: N('JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5', 'JLPT N5') },
-        { id: 'jlpt-n4', file: 'ja-n4', bpm: 120, kind: 'words', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
-        { id: 'jlpt-n3', file: 'ja-n3', bpm: 130, kind: 'words', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
-        { id: 'jlpt-n2', file: 'ja-n2', bpm: 140, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
-        { id: 'jlpt-n1', file: 'ja-n1', bpm: 150, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
+        { id: 'jlpt-n4', file: 'ja-n4', bpm: 130, kind: 'words', name: N('JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4', 'JLPT N4') },
+        { id: 'jlpt-n3', file: 'ja-n3', bpm: 105, kind: 'words', name: N('JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3', 'JLPT N3') },
+        { id: 'jlpt-n2', file: 'ja-n2', bpm: 125, kind: 'words', name: N('JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2', 'JLPT N2') },
+        { id: 'jlpt-n1', file: 'ja-n1', bpm: 100, kind: 'words', name: N('JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1', 'JLPT N1') }
       ] },
       { id: 'korean', glyph: '한', name: '한국어', lang: 'ko', study: '../korean/', tracks: [
         { id: 'hangul', bpm: 100, kind: 'script', file: 'hangul', name: N('Hangul', 'Hangul', '韩文字母', 'ハングル', '한글') },
-        { id: 'topik1', file: 'ko-topik1', bpm: 110, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
-        { id: 'topik2', file: 'ko-topik2', bpm: 120, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
+        { id: 'topik1', file: 'ko-topik1', bpm: 120, kind: 'words', name: N('TOPIK 1', 'TOPIK 1', 'TOPIK 1级', 'TOPIK 1級', 'TOPIK 1급') },
+        { id: 'topik2', file: 'ko-topik2', bpm: 110, kind: 'words', name: N('TOPIK 2', 'TOPIK 2', 'TOPIK 2级', 'TOPIK 2級', 'TOPIK 2급') },
         { id: 'topik3', file: 'ko-topik3', bpm: 130, kind: 'words', name: N('TOPIK 3', 'TOPIK 3', 'TOPIK 3级', 'TOPIK 3級', 'TOPIK 3급') },
-        { id: 'topik4', file: 'ko-topik4', bpm: 140, kind: 'words', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
-        { id: 'topik5', file: 'ko-topik5', bpm: 150, kind: 'words', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
-        { id: 'topik6', file: 'ko-topik6', bpm: 160, kind: 'words', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
+        { id: 'topik4', file: 'ko-topik4', bpm: 105, kind: 'words', name: N('TOPIK 4', 'TOPIK 4', 'TOPIK 4级', 'TOPIK 4級', 'TOPIK 4급') },
+        { id: 'topik5', file: 'ko-topik5', bpm: 125, kind: 'words', name: N('TOPIK 5', 'TOPIK 5', 'TOPIK 5级', 'TOPIK 5級', 'TOPIK 5급') },
+        { id: 'topik6', file: 'ko-topik6', bpm: 100, kind: 'words', name: N('TOPIK 6', 'TOPIK 6', 'TOPIK 6级', 'TOPIK 6級', 'TOPIK 6급') }
       ] }
     ];
     // Courses not shown here for now (paused in shared/toybox.js, or without word packs yet); nothing is deleted
@@ -184,6 +184,9 @@
         <section class="sheet-sec">${themesHtml()}</section>`;
       $('sheet-body').scrollTop = y;
     }
+    // A pack's tempo (bpm in COURSES) gives it its own feel and does not rise with the level (2026-11-14): the level
+    // decides how hard the words are, the difficulty how hard the playing is. Tempos cycle through 100, 120, 110, 130,
+    // 105, 125 in a course, so neighbours differ (100 to 130 is the usual range of pop songs; the order is a choice)
     // Difficulty chosen by the player: tempo, time for a card to fall, and the PERFECT / GREAT windows
     // PERFECT / GREAT are answer times in ms (reading, choosing and tapping take a native speaker about a second),
     // capped at a share of the fall; minFall keeps fast packs readable. Fractions of the fall alone made EXTREME
