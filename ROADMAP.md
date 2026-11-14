@@ -704,11 +704,10 @@ nothing to license): ᄒᆞᆫ as one bent tube, the other five as hollow tubes 
 wide stroke with a narrow one masked out) and take the theme's colour, the same for every course, like the rest of
 the arcade. No box around them (the owner found the tall boxes distracting): unlit glass when not picked; picked, a
 near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with an
-quiet, low, warm hum like an energy blade (two saws about 88 Hz a little apart, low-passed): it wavers in loudness
-and pitch while the sign flickers, then swells a little, rises to pitch and opens up as the tube stays lit, and
-fades on two sine tones (owner, by ear, over six versions: no clicks, no buzz, no crackle, no loud start; the
-"crackle at the end" the owner still heard was the low saws fading out, heard on a phone speaker as a rasp, so the
-saws now leave before the tail) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
+quiet, smooth "wooom" that swells and glides up to its pitch as the sign lights, with a slow waver, then fades (a
+hum around 176 Hz: two saws a little apart, low-passed, leaving before the tail, which is two sine tones). Owner, by
+ear, over seven versions: no clicks, buzz, crackle, stutter or loud start, not too low; the "crackle at the end" was
+low saws fading out, heard on a phone speaker as a rasp) (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
 (W3C internationalisation guidance). The dice button beside them has no box either; it glows behind while it rolls. Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
 course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 
