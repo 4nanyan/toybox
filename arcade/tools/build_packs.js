@@ -4,12 +4,14 @@
 // Usage (from the repo root): node arcade/tools/build_packs.js          writes the block
 //                             node arcade/tools/build_packs.js --check  writes nothing; fails if it would change
 // Run it whenever a pack's data changes (sentences/data/*.js, chinese/*/data.js, arcade/data/scripts.js) or a
-// pack is added to ALL_COURSES. The packs, their kinds and the rules below are read from arcade/index.html, and
+// pack is added to ALL_COURSES. The packs, their kinds and the rules below are read from arcade/arcade.js, and
 // the few lines copied here are checked against it, so the two cannot drift apart unnoticed.
 const fs = require('fs');
 const vm = require('vm');
-const PAGE = 'arcade/index.html';
-const html = fs.readFileSync(PAGE, 'utf8');
+const PAGE = 'arcade/index.html', CODE = 'arcade/arcade.js';
+// The block lives in the page; the packs and the rules are read from the page and its script together
+const page = fs.readFileSync(PAGE, 'utf8');
+const html = page + '\n' + fs.readFileSync(CODE, 'utf8');
 
 // Lines of the page this script mirrors: if one changes, change it here too
 const MIRRORED = [
@@ -19,7 +21,7 @@ const MIRRORED = [
   "const sentWordOf = (c, data) => { const wc = Math.max(0, (data.cols || []).indexOf(c.lang)); return r => sentText(r[wc], c.lang); };",
   "const padFits = (c, t, data) => { const w = sentWordOf(c, data); return r => t.kind !== 'words' || w(r).length <= PAD_MAX; };"
 ];
-for (const line of MIRRORED) if (!html.includes(line)) throw new Error(`arcade/index.html no longer has: ${line}`);
+for (const line of MIRRORED) if (!html.includes(line)) throw new Error(`arcade/index.html and arcade.js no longer have: ${line}`);
 const plain = s => s.replace(/[[\]]/g, '');
 const KANJI_READ = /([㐀-鿿豈-﫿々〆ヶ]+)\{([^}]+)\}/g;
 const sentText = (s, taught) => (taught === 'ja' ? plain(s).replace(KANJI_READ, '$1').replace(/\s+/g, '') : plain(s).trim());
@@ -88,11 +90,11 @@ for (const t of tracks) {
 const START = '    // PACK_SIZES:START (written by arcade/tools/build_packs.js; do not edit by hand)\n';
 const END = '    // PACK_SIZES:END\n';
 const body = '    const PACK_SIZES = {\n' + Object.entries(sizes).map(([f, s]) => `      '${f}': [${s.join(', ')}]`).join(',\n') + '\n    };\n';
-const a = html.indexOf(START), b = html.indexOf(END);
+const a = page.indexOf(START), b = page.indexOf(END);
 if (a < 0 || b < a) throw new Error('PACK_SIZES markers not found in ' + PAGE);
-const next = html.slice(0, a + START.length) + body + html.slice(b);
+const next = page.slice(0, a + START.length) + body + page.slice(b);
 const check = process.argv.includes('--check');
 console.log(`${tracks.length} packs, ${sum(Object.values(sizes).map(s => s.length))} stages, ${sum(Object.values(sizes).map(sum))} cards`);
-if (next === html) console.log('up to date');
+if (next === page) console.log('up to date');
 else if (check) { console.log('PACK_SIZES is out of date: run node arcade/tools/build_packs.js'); process.exit(1); }
 else { fs.writeFileSync(PAGE, next); console.log('written to ' + PAGE); }

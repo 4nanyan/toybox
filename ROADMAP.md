@@ -596,7 +596,8 @@ SSS (full combo and 95%+), S 90%+, A 80%+, B 60%+, F; max combo, accuracy, FULL 
 - Wrong options never include another answer that is also right (sentences sharing a frame, words
   sharing a meaning). Chengyu show only the explanation, as in the study app.
 - Track list and BPM live in `arcade/index.html` (`COURSES`); add a track there when a step goes live.
-  It loads the study apps' data files with `V_SENT` and `V_ZH`: bump them with those apps' versions.
+  It loads the study apps' data files with `V_SENT` and `V_ZH` (in arcade/index.html, next to PACK_SIZES; the game
+  itself is arcade/arcade.js since 2026-11-14): bump them with those apps' versions.
   The lobby does not fetch a pack's data: stages, cards and cleared counts come from `PACK_SIZES` in
   arcade/index.html, written by `node arcade/tools/build_packs.js` (run it when a pack's data changes or a pack
   is added; `--check` fails if it is out of date). The data is fetched when a stage list opens (the stage names
@@ -1299,6 +1300,14 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-14 (UTC), the arcade opens in one step: its 170 KB script moved out of the page into arcade/arcade.js
+  (versioned, so the browser keeps the compiled code between visits; an inline script is compiled on every load).
+  `V_SENT`, `V_ZH` and the PACK_SIZES block stay in arcade/index.html as top-level consts (build_packs.js reads both
+  files and writes the page). The page is dark from the first frame and its content stays hidden until arcade.js has
+  drawn the lobby (`html.arc-ready`; shown anyway after 1.5 s if the script fails), so there are no empty boxes
+  first. Chromium, iPhone 13 profile, CPU 4x, cached: tap to full lobby about 410 ms (was about 460 ms with empty
+  boxes from about 360 ms); the old page stays until then except one dark frame. A real zero-wait switch would need
+  the arcade drawn inside the same page as the other tabs (a large rewrite); not done.
 - 2026-11-14 (UTC), tab bar start-up fixes (owner, Safari on macOS: the pill sat to one side or had an odd size when
   a page opened, and the bar was missing for a moment in the arcade): the pill is placed by CSS alone (equal tabs,
   `--i` = the open tab's index), no measuring and no ResizeObserver; it glides on a page load only when a tab tap
