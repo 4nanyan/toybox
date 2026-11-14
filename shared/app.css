@@ -3,27 +3,41 @@
    neither has a transition (shared/app.js skips the cross-document view transition the pages' <head> still opts in to). */
 
 .tabbar {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+  /* A floating capsule (the common look of current phone apps): it clears the screen edges and the home indicator,
+     the page shows through its frosted glass, and one highlight glides under the tabs to the one that is open */
+  position: fixed; z-index: 50; bottom: calc(8px + env(safe-area-inset-bottom));
+  left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right));
+  max-width: 520px; margin: 0 auto;
   display: flex; justify-content: space-around; align-items: stretch;
-  padding: 6px max(6px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left));
-  background: rgba(255, 253, 249, 0.94);
-  border-top: 1px solid #e7e1d6;
+  padding: 5px; border-radius: 32px;
+  background: rgba(255, 253, 249, 0.96);
+  box-shadow: 0 0 0 1px rgba(40, 30, 20, 0.08), 0 10px 30px -10px rgba(40, 30, 20, 0.35), 0 2px 6px rgba(40, 30, 20, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', sans-serif;
 }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .tabbar { background: rgba(255, 253, 249, 0.9); -webkit-backdrop-filter: saturate(1.6) blur(16px); backdrop-filter: saturate(1.6) blur(16px); }
+  .tabbar { background: rgba(255, 253, 249, 0.78); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); }
 }
 .tabbar .tab {
+  position: relative; z-index: 1;
   flex: 1; min-width: 0; min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   color: #6f6a62; text-decoration: none; font-size: clamp(10px, 2.9vw, 11px); font-weight: 700; line-height: 1.2; letter-spacing: 0;
-  border-radius: 14px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+  border-radius: 27px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
-/* The highlight has no fade: it changes in the same frame as the page (only the press under the finger eases) */
-.tabbar .tab-ic { position: relative; width: 52px; height: 30px; display: grid; place-items: center; border-radius: 999px; transition: transform 0.15s; }
+/* The highlight under the open tab: one pill that glides from tab to tab and lands with a small bounce (set and
+   moved by shared/app.js). Its place changes as the page does; only its travel is eased */
+.tabbar .tab-pill {
+  position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 0; width: 0; border-radius: 27px; pointer-events: none;
+  background: #ece5d6; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+.tabbar.tb-live .tab-pill { transition: transform 0.34s cubic-bezier(0.3, 1.4, 0.5, 1), width 0.2s; }
+.tabbar .tab-ic { position: relative; width: 52px; height: 28px; display: grid; place-items: center; transition: transform 0.15s; }
 .tabbar .tab-ic svg { width: 24px; height: 24px; }
 .tabbar .tab-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* The open tab: darker, its icon filled in, and it pops once as it opens */
 .tabbar .tab.on { color: #1d1b18; }
-.tabbar .tab.on .tab-ic { background: #ece5d6; }
+.tabbar .tab.on .tab-ic svg { fill: currentColor; fill-opacity: 0.2; stroke-width: 2.3; }
+.tabbar.tb-live .tab.on .tab-ic svg { animation: tab-pop 0.34s cubic-bezier(0.3, 1.4, 0.5, 1); }
+@keyframes tab-pop { from { transform: scale(0.82); } }
 .tabbar .tab:active .tab-ic, .tabbar .tab.press .tab-ic { transform: scale(0.88); }
 .tabbar .tab.press { color: #1d1b18; }
 .tabbar.dark .tab.press { color: #fff; }
@@ -34,21 +48,23 @@
   font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; box-shadow: 0 0 0 2px rgba(255, 253, 249, 0.95);
 }
 /* The arcade: dark, with the neon of the lobby */
-.tabbar.dark { background: rgba(14, 13, 22, 0.94); border-top-color: #25213a; }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(14, 13, 22, 0.88); } }
+.tabbar.dark { background: rgba(22, 20, 34, 0.96); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 10px 30px -8px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06); }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(22, 20, 34, 0.74); } }
 .tabbar.dark .tab { color: #8e88ad; }
 .tabbar.dark .tab.on { color: #fff; }
-.tabbar.dark .tab.on .tab-ic { background: #2a2442; box-shadow: 0 0 14px rgba(124, 92, 255, 0.35); }
+.tabbar.dark .tab-pill { background: #2f2850; box-shadow: 0 0 16px rgba(124, 92, 255, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
 .tabbar.dark .tab-badge { background: #d61f69; box-shadow: 0 0 0 2px #0e0d16; }
 .tabbar[hidden] { display: none; }
 .tabbar.dark .tab:focus-visible { outline-color: #2ee6d6; }
 /* Room for the bar under the last thing on the page */
-body.has-tabbar { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
+body.has-tabbar { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
 @media (min-width: 1024px) {
-  .tabbar { justify-content: center; gap: 8px; }
-  .tabbar .tab { flex: 0 1 120px; }
+  .tabbar .tab { flex: 1 1 0; }
 }
-
+@media (prefers-reduced-motion: reduce) {
+  .tabbar.tb-live .tab-pill { transition: none; }
+  .tabbar.tb-live .tab.on .tab-ic svg { animation: none; }
+}
 /* Sliding between tabs (shared/app.js): a tap on a tab slides the page out and the next in. The next page's picture
    (.tb-peek) lies over the screen under the tab bar, off to the side until the slide brings it in; it is never read
    or tapped. */

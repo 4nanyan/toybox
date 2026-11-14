@@ -1299,6 +1299,12 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-14 (UTC), the tab bar is a floating capsule (the common look of current phone apps: clear of the screen
+  edges and the home indicator, frosted glass, max 520 px wide): one highlight pill (`.tab-pill`, placed by
+  shared/app.js) glides under the tabs to the open one and lands with a small bounce (0.34 s), the open tab's icon is
+  filled in and pops once; the page itself still changes at once, with no sideways slide. A tab that loads a page
+  (the arcade) moves the pill the same way: the last tab is kept in sessionStorage (`toybox-tab`). Reduced motion: no
+  glide, no pop. Page bottom padding 86 px. Chromium tests (iPhone 13 profile); not tried on a real iPhone.
 - 2026-11-13 (UTC), the tab slide is off too (owner: no sideways motion wanted): a tab tap opens the tab at once, as
   measured before (31-85 ms in place). The slide code stays behind `SLIDE_TABS = false` in shared/app.js and the
   neighbour pictures are no longer prepared.
