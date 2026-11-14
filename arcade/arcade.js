@@ -1096,20 +1096,25 @@
         <p class="detail-how small">${esc(T.mineNote)}</p>`;
     }
     // Course chips are neon signs (2026-11-14): each course has its own tube colour (h; hl: the lit tube, near white).
-    // Latin glyphs are letters drawn as outlines; 中, あ and 한 are drawn here as tubes (one path stroked wide, with the
+    // Latin glyphs are letters drawn as outlines; 汉 and 한 are outlines from Noto (OUTLINES), あ is drawn here as a tube (one path stroked wide, with the
     // same path stroked narrow cut out of it, so the tube is hollow like the outlined letters), because the fonts the site has drew them as brush strokes (and an outlined あ filled in). A chip picked by a tap flickers on
     let igniteCourse = -1;
     const NEON = {
       english: { h: '#3d8bff', hl: '#d6e6ff' }, spanish: { h: '#ff5a4e', hl: '#ffe0dc' }, french: { h: '#a07bff', hl: '#ece4ff' },
       chinese: { h: '#ff8a3d', hl: '#ffe6d2' }, japanese: { h: '#ff5fa8', hl: '#ffe0ef' }, korean: { h: '#22d3b6', hl: '#d4fff6' }
     };
+    // 汉 and 한: the outlines of Noto Sans SC and Noto Sans KR Black (SIL OFL 1.1, see LICENSE), scaled to the box
+    const OUTLINES = {
+      chinese: 'M36.5 9.6H81.3V22.6H36.5ZM51.3 21.6Q54.4 35.5 59.9 47.4Q65.4 59.4 74.1 68.3Q82.8 77.3 95 82.4Q93.5 83.6 91.7 85.7Q90 87.7 88.5 89.9Q86.9 92.1 85.9 93.8Q72.5 87.5 63.4 77.5Q54.3 67.5 48.3 54.1Q42.3 40.7 38.4 24.2ZM78.3 9.6H80.5L82.7 9.1L91.4 11.9Q89.5 29.3 85.3 42.6Q81.1 55.9 74.5 65.7Q67.9 75.5 58.9 82.4Q49.8 89.3 38.3 94Q37.1 91.2 34.9 87.8Q32.7 84.4 30.6 82.4Q40.8 79 49 73Q57.1 67.1 63.1 58.3Q69.1 49.6 73 38.2Q76.8 26.7 78.3 12.4ZM9.7 16.2 16.9 6Q19.9 7.2 23.2 8.9Q26.6 10.6 29.7 12.4Q32.8 14.3 34.7 16L27.1 27.2Q25.4 25.5 22.4 23.4Q19.4 21.4 16.1 19.5Q12.8 17.6 9.7 16.2ZM5 41.8 11.7 31.2Q14.8 32.4 18.3 34Q21.9 35.6 25.1 37.4Q28.4 39.1 30.6 40.7L23.4 52.4Q21.5 50.7 18.3 48.7Q15.1 46.8 11.6 44.9Q8 43.1 5 41.8ZM7.3 83.9Q9.7 80.4 12.8 75.6Q15.8 70.8 18.9 65.3Q22.1 59.9 24.9 54.4L34.5 63.6Q32 68.6 29.3 73.6Q26.7 78.7 23.9 83.6Q21.2 88.6 18.4 93.3Z',
+      korean: 'M64.9 5.2H80.5V73.2H64.9ZM76.2 31.8H91.9V44.7H76.2ZM8.1 13.8H61.7V26H8.1ZM34.9 28.3Q41.5 28.3 46.7 30.6Q51.8 32.9 54.8 36.9Q57.7 41 57.7 46.2Q57.7 51.5 54.8 55.5Q51.8 59.5 46.7 61.8Q41.5 64.1 34.9 64.1Q28.3 64.1 23.2 61.8Q18 59.5 15.1 55.5Q12.2 51.5 12.2 46.2Q12.2 41 15.1 36.9Q18 32.9 23.2 30.6Q28.3 28.3 34.9 28.3ZM34.9 40.1Q31.6 40.1 29.4 41.6Q27.3 43.1 27.3 46.2Q27.3 49.3 29.4 50.8Q31.6 52.3 34.9 52.3Q38.3 52.3 40.5 50.8Q42.6 49.3 42.6 46.2Q42.6 43.1 40.5 41.6Q38.3 40.1 34.9 40.1ZM27.1 5H42.7V19.7H27.1ZM20.6 82.6H83.3V95H20.6ZM20.6 68.3H36.4V88H20.6Z'
+    };
     const TUBES = {
-      chinese: 'M20 28H80V66H20ZM50 8V92',
       japanese: 'M22 30Q48 28 74 26M44 12Q42 54 60 88M68 42Q52 72 32 76Q16 78 22 62Q32 46 62 47Q84 50 82 69Q80 85 60 89',
-      korean: 'M22 10H38M10 24H50M18 44a12 12 0 1 0 24 0a12 12 0 1 0-24 0M68 8V60M68 34H84M20 70V90H84'
     };
     // (the narrow stroke cuts the wide one through a mask, so the inside is empty and the glow follows the walls only)
-    const neonGlyph = x => (TUBES[x.id] ? `<svg viewBox="0 0 100 100" class="tube"><mask id="tube-${x.id}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path class="ti" d="${TUBES[x.id]}"/></mask><path class="to" d="${TUBES[x.id]}" mask="url(#tube-${x.id})"/></svg>` : esc(x.glyph));
+    // An outlined letter: a wide stroke of its outline with the letter's own shape masked out, so only the outer
+    // edge shows, clean where the font's strokes overlap
+    const neonGlyph = x => (OUTLINES[x.id] ? `<svg viewBox="0 0 100 100" class="tube"><mask id="fill-${x.id}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path d="${OUTLINES[x.id]}" fill="#000"/></mask><path class="ol" d="${OUTLINES[x.id]}" mask="url(#fill-${x.id})"/></svg>` : TUBES[x.id] ? `<svg viewBox="0 0 100 100" class="tube"><mask id="tube-${x.id}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path class="ti" d="${TUBES[x.id]}"/></mask><path class="to" d="${TUBES[x.id]}" mask="url(#tube-${x.id})"/></svg>` : esc(x.glyph));
     function renderLobby() {
       { const c0 = COURSES[view.course]; notePackCleared(c0, c0.tracks[view.track]); }
       renderThemes();
@@ -1121,7 +1126,7 @@
       // A link straight to a stage (#hsk1/3) waits for the pack to load, then opens it
       const showSongs = view.open && !!songs;
       document.documentElement.style.setProperty('--beat', `${60 / bpmOf(t)}s`);
-      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab${i === view.course && igniteCourse === i ? ' ignite' : ''}" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}" style="--h:${(NEON[x.id] || NEON.english).h};--hl:${(NEON[x.id] || NEON.english).hl}"><span class="lt-g${TUBES[x.id] ? ' lt-t' : ''}" aria-hidden="true">${neonGlyph(x)}</span></button>`).join('');
+      $('tabs').innerHTML = COURSES.map((x, i) => `<button type="button" class="lang-tab${i === view.course && igniteCourse === i ? ' ignite' : ''}" role="tab" aria-selected="${i === view.course}" aria-label="${esc(x.name)}" title="${esc(x.name)}" data-course="${i}" lang="${x.lang}" style="--h:${(NEON[x.id] || NEON.english).h};--hl:${(NEON[x.id] || NEON.english).hl}"><span class="lt-g${TUBES[x.id] || OUTLINES[x.id] ? ' lt-t' : ''}" aria-hidden="true">${neonGlyph(x)}</span></button>`).join('');
       igniteCourse = -1;
       alignTabs();
       if (t.kind === 'soon') {

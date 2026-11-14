@@ -15,6 +15,9 @@ Third-party material keeps its own licence:
   chinese/data/README.md.
 - The home page brand line is drawn from outlines of Nunito ExtraBold (Copyright the Nunito
   Project Authors), SIL Open Font License 1.1. No font file is included.
+- The arcade's course signs for Chinese (汉) and Korean (한) are drawn from outlines of Noto Sans SC Black and
+  Noto Sans KR Black (Copyright 2014-2021 Adobe, https://github.com/notofonts/noto-cjk; npm @fontsource/noto-sans-sc
+  5.3.1 and @fontsource/noto-sans-kr 5.3.1), SIL Open Font License 1.1. No font file is included.
 - The Traditional Chinese (中文（繁體）) page language converts the Simplified Chinese texts with character and
   phrase mappings taken from the dictionaries of OpenCC (Open Chinese Convert, https://github.com/BYVoid/OpenCC),
   version 1.4.2, Apache License 2.0. shared/hant.js holds the selected mappings, reformatted (a modified form,
