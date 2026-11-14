@@ -357,28 +357,27 @@
     // learner came from) and glides over, so a tab that loads a page moves the same way as one drawn in place
     let pill = nav.querySelector('.tab-pill');
     if (!pill) { pill = document.createElement('span'); pill.className = 'tab-pill'; pill.setAttribute('aria-hidden', 'true'); nav.appendChild(pill); }
-    const tabsNow = [...nav.querySelectorAll('a.tab')], at = tabsNow.findIndex(a => a.classList.contains('on'));
-    const place = i => { const a = tabsNow[i]; if (!a) { pill.style.width = '0'; return; } pill.style.width = a.offsetWidth + 'px'; pill.style.transform = `translate3d(${a.offsetLeft}px,0,0)`; };
-    let from = -1;
+    const at = [...nav.querySelectorAll('a.tab')].findIndex(a => a.classList.contains('on'));
+    const place = i => { pill.hidden = i < 0; if (i >= 0) pill.style.setProperty('--i', i); };
     if (!nav.tbPlaced) {
       nav.tbPlaced = true;
-      try { from = parseInt(sessionStorage.getItem('toybox-tab'), 10); } catch (err) {}
-      if (!(from >= 0) || from === at) { place(at); from = -1; } else place(from);
-      // Transitions only after the first placing, so nothing moves or pops just because a page was opened
+      let from = -1;
+      // Only when a tap on a tab loaded this page a moment ago (the arcade); any other way of opening a page shows
+      // the pill in its place at once
+      try { const m = /^(\d),(\d+)$/.exec(sessionStorage.getItem('toybox-tab') || ''); sessionStorage.removeItem('toybox-tab'); if (m && Date.now() - m[2] < 4000) from = +m[1]; } catch (err) {}
+      if (!(from >= 0 && from < 5) || from === at || at < 0) from = -1;
+      nav.addEventListener('click', e => {
+        const a = e.target.closest && e.target.closest('a.tab');
+        if (a && nav.tbAt >= 0) { try { sessionStorage.setItem('toybox-tab', nav.tbAt + ',' + Date.now()); } catch (err) {} }
+      }, true);
+      place(from >= 0 ? from : at);
+      // Moves and pops only after the first placing, so nothing stirs just because a page was opened
       requestAnimationFrame(() => requestAnimationFrame(() => { nav.classList.add('tb-live'); if (from >= 0) place(at); }));
-      // Put straight, without a move, whenever the bar changes size or comes back (a turned phone, the bar shown
-      // again after an arcade round, a page brought back by the browser)
-      nav.tbFix = () => {
-        const all = [...nav.querySelectorAll('a.tab')], a = all.find(x => x.classList.contains('on')), pl = nav.querySelector('.tab-pill');
-        if (!a || !pl || !a.offsetWidth) return;
-        nav.classList.remove('tb-live');
-        pl.style.width = a.offsetWidth + 'px'; pl.style.transform = `translate3d(${a.offsetLeft}px,0,0)`;
-        requestAnimationFrame(() => requestAnimationFrame(() => nav.classList.add('tb-live')));
-      };
-      if (window.ResizeObserver) new ResizeObserver(nav.tbFix).observe(nav); else window.addEventListener('resize', nav.tbFix);
-      window.addEventListener('pageshow', ev => { if (ev.persisted) setTimeout(nav.tbFix, 0); });
-    } else { place(at); nav.classList.add('tb-live'); }
-    try { if (at >= 0) sessionStorage.setItem('toybox-tab', String(at)); } catch (err) {}
+    } else place(at);
+    // The icon pops only when the open tab changes under the learner's eyes, never because a page was opened
+    const tabEls = nav.querySelectorAll('a.tab');
+    tabEls.forEach((a, i) => a.classList.toggle('pop', i === at && nav.tbAt !== undefined && nav.tbAt !== at));
+    nav.tbAt = at;
     if (nav.tbMark) nav.tbMark();
     if (!nav.dataset.fast) {
       nav.dataset.fast = '1';
