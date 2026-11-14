@@ -1038,15 +1038,17 @@ far as Chinese with HSK 7-9 can, up to reading books and newspapers comfortably.
 | Follow films and TV with ease (98%) | 6,000-7,000 | Nation 2006; high |
 | Read books and newspapers with ease (98%) | 8,000-9,000 | Nation 2006; high |
 | Educated adult native speaker | 15,000-20,000 | Goulden, Nation & Read 1990; medium |
-Chinese with HSK 3.0 levels 1-9 has 11,092 words (counted as words, not families: 学, 学习, 学生 are three), which
-is about the reading band. Other courses now hold about 1,800 words (Japanese about 2,100): the everyday-speech
+Chinese follows the HSK syllabus (chinese/data/README.md: the 2025 syllabus, cumulative about 300 / 500 / 1,000 /
+2,000 / 3,600 / 5,400 words for levels 1-6; levels 7-9 add several thousand more; the earlier HSK 3.0 of 2021 lists
+11,092 words for 1-9), counted as words, not families (学, 学习, 学生 are three): with 7-9 it reaches about the
+reading band. Other courses now hold about 1,800 words (Japanese about 2,100): the everyday-speech
 band. So the goal is the reading band for all six, about 8,000-9,000 families each (more single words).
 
 **One level scale of our own, the same for every course** (names in every UI language, no exam names)
 1. Nine levels by cumulative coverage, e.g. 1: about 500, 2: 1,000, 3: 2,000, 4: 3,000 (everyday speech),
    5: 4,500, 6: 6,000, 7: 7,000 (films and TV), 8: 8,000, 9: 9,000+ (books and newspapers). Steps are a choice
-   (no standard for this); Chinese maps onto HSK 3.0 levels 1-9 one to one (cumulative 500 / 1,272 / 2,245 /
-   3,245 / 4,316 / 5,456 / 11,092 for 7-9 together), so its lists stay the official ones underneath.
+   (no standard for this); Chinese keeps its HSK levels underneath (one to one onto the nine), with the syllabus
+   counts above, so its lists stay the official ones.
 2. Each level says what one can do (the "can" lines in shared/part-goals.js), not which exam it matches. Exam
    equivalences may stay in a help page for people who sit exams; the main pages drop them.
 3. Internal ids, storage keys and record keys stay as they are (hsk1, ja-n5 ...), so saved progress and review
@@ -1071,6 +1073,39 @@ not checked yet, so every source below is a candidate only)
 - Order by value: finish the bands learners reach first (levels 4-6 for every course), then 7-9.
 - Checks: missing_de.py-style gap reports for every language column, the review and arcade packs built from the
   parts as now (build_packs.js), the level test extended to the new levels, fonts checked with build_fonts.py.
+
+**How learners get through thousands of words (owner agreed 2026-11-14; design, evidence per point)**
+Lining up 50-word parts (about 140 more per course) shows no end in sight. Instead:
+1. Show only the level, its theme units (6-8 per level) and "the next 10 minutes"; the 50-word parts stay as the
+   stored unit underneath (storage and review keys unchanged). A session mixes about 10-20 new words with the
+   reviews that are due (spacing effect: Cepeda et al. 2006 meta-analysis, high certainty; 20 new a day is Anki's
+   default, a convention, not a finding).
+2. Skip what is known: a unit opens with a quick check, and words answered right go straight to "known" (retrieval
+   practice helps on its own; testing effect, high certainty). Saves most time at higher levels.
+3. Most frequent first inside a level, and progress shown as what one can do ("you follow 92% of everyday speech"),
+   not as parts done (coverage research, Nation; high certainty).
+4. Word families together (学, 学习, 学生, 学校; play, player, replay): fewer chunks to hold, and new derived words can
+   be guessed (morphological awareness; medium certainty).
+5. Levels 7-9: flash cards for the core 2,000-3,000 only; the rarer words met in short texts, a tap shows the
+   meaning and sends the word to review (learning vocabulary from reading: medium certainty; thousands of rare words
+   by cards alone loses learners, common view).
+
+**Current steps measured against this (2026-11-14 review)**
+- Idioms and sayings (a step in all six courses; live in Chinese only): idioms and proverbs are rare in real text,
+  so a 200-item step of them gives little coverage for the effort. Fold them into levels 7-9 by frequency; for
+  Chinese, where four-character idioms are common in writing, keep them in 7-9 and remove the overlap with the HSK
+  lists.
+- At work (planned in all six): domain words lie outside the general high-frequency vocabulary; useful to some
+  learners only. Make it an optional add-on outside the main path, not a step everyone sees.
+- Everyday and screen (live in Chinese): exam lists lean to written language, and spoken vocabulary differs, so
+  this is worth keeping; spread it as theme units through levels 3-6 instead of one step at the end.
+- Sounds and spelling: keep for English and French (spelling far from sound, a deep orthography); for Spanish,
+  whose spelling is close to one letter one sound (a shallow orthography), make it short or part of level 1
+  (orthographic depth: high certainty).
+- Exam-sized levels: JLPT has five levels, the others six, and level sizes vary (HSK 2 adds about 200 words, HSK 6
+  about 1,700); the nine coverage levels make the steps even. No level is dropped: its words move to the level
+  their frequency puts them in. Japanese also needs kanji (about 2,000 jōyō kanji) as its own track, not yet planned.
+- Script and sounds steps (kana, Hangul, pinyin and tones) and the level test stay as they are.
 
 **Steps**
 1. Decide the level scale and its names in every UI language (owner).
