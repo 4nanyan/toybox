@@ -692,6 +692,26 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### Tempo that moves like a DJ's set (2026-11-14, UTC; live)
+Owner: the tempo should follow the player inside a round, feel deserved when it changes, never get too hard, and
+build up.
+- The round has a tempo map (`G.tempo`, `timeOf`, `beatOf` in arcade/arcade.js). Notes, question bars (one every
+  `G.fallBeats` beats), long notes, sections, the beat lines and the music all read it, so they stay on one grid
+  whatever the tempo does. The time a note is on the road (the fall) keeps its length.
+- The tempo can change where a section starts (every 4 bars): one step of 4% at a time, never more than 8% from the
+  pack's tempo either way (8% is the usual pitch range of a DJ deck, half of it per step: conventions, no standard).
+  A clean stretch (no miss, accuracy 95 or more) goes up; a rough one (under 80) or a run whose life ran out comes
+  down; anything else stays. The chart is laid out a fall or more ahead, so a change answers the play of about one
+  section earlier.
+- The music announces it through the last half bar (a riser going up, a falling sweep coming down) and lands with
+  a crash or a low boom; a banner shows the new tempo ("144 BPM ▲").
+- Scores of two runs are now made at somewhat different tempos; ranks (accuracy) compare as before.
+- Tests (Chromium, sound and music on): a perfect bot goes 138, 144, 149 BPM with no miss; no play and mixed play
+  come down two steps; every note lands on the half-beat grid (0.0000 off), question bars every fall; the music
+  stays within 0.11 beat of the game clock (the measuring itself is that coarse), also after a pause; note speeds
+  x0.5, x1, x1.5; six-language UI run (one miss in it came from the test pausing on the moment of a note). Nobody
+  has listened to the transitions: how they sound is not tested.
+
 ### Note speed and pause (2026-11-14, UTC; live)
 - Note speed (`prefs.speed`, `speedOf`, `viewMs`): x0.5 to x2 in steps of 0.1 (a choice; games differ, no standard;
   the owner asked for slower than the default, from x0.1: at x0.1 ten times as many notes would be in sight, so the

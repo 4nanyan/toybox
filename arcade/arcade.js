@@ -495,12 +495,47 @@
     // denser in a chorus, by SEC_SWING either way, so the average over a cycle is what it was (4 bars and 0.3 are
     // choices made by ear: no standard exists). The bar count runs on the game clock from the start of the round
     const SEC_BARS = 4, SEC_KINDS = ['verse', 'build', 'chorus'], SEC_SWING = 0.3;
-    const barAt = at => (G && G.start ? Math.max(0, Math.floor((at - G.start + 1) / (G.beatMs * 4))) : 0);
+    // The tempo of a round moves like a DJ's set (2026-11-14): it can change where a section starts, one step of
+    // TEMPO_STEP at a time and never further than TEMPO_STEPS steps from the pack's tempo (4% and 8%: 8% is the usual
+    // pitch range of a DJ deck, half of it per step; conventions, not a standard). The step follows the play since
+    // the last decision: a clean stretch (no miss, accuracy at rank SS, TEMPO_UP) goes up, a rough one (under rank
+    // A, TEMPO_DOWN) or a run whose life ran out comes down, anything else stays; fewer than TEMPO_MIN notes decide
+    // nothing. The music announces a change through the last half bar (a riser up, a falling sweep down).
+    // G.tempo is the map: segments { beat, t, ms, k } (first beat, its time, beat length, step). A section's tempo
+    // is decided when something first asks for a time in it (the chart is laid out a fall or more ahead), so a
+    // decision reflects the play of about one section earlier. Times ahead always come from timeOf
+    const TEMPO_STEP = 0.04, TEMPO_STEPS = 2, TEMPO_UP = 95, TEMPO_DOWN = 80, TEMPO_MIN = 4;
+    const segAtBeat = b => { const T = G.tempo; let i = T.length - 1; while (i > 0 && T[i].beat > b) i--; return T[i]; };
+    const segAtTime = t => { const T = G.tempo; let i = T.length - 1; while (i > 0 && T[i].t > t) i--; return T[i]; };
+    const beatOf = t => { const sg = segAtTime(t); return sg.beat + (t - sg.t) / sg.ms; };
+    const beatMsAt = t => segAtTime(t).ms;
+    function timeOf(b) {
+      while (b >= G.tempoNext) {
+        const last = G.tempo[G.tempo.length - 1], k = tempoDecide(last.k), at = G.tempoNext;
+        if (k !== last.k) G.tempo.push({ beat: at, t: last.t + (at - last.beat) * last.ms, ms: G.beatMs / (1 + k * TEMPO_STEP), k });
+        G.tempoNext += SEC_BARS * 4;
+      }
+      const sg = segAtBeat(b);
+      return sg.t + (b - sg.beat) * sg.ms;
+    }
+    function tempoDecide(k) {
+      const n = G.secN || 0, acc = n ? G.secPts / n : 0, miss = G.secMiss || 0;
+      G.secN = G.secPts = G.secMiss = 0;
+      if (n < TEMPO_MIN) return k;
+      if (G.failed || acc < TEMPO_DOWN) return Math.max(-TEMPO_STEPS, k - 1);
+      if (acc >= TEMPO_UP && !miss) return Math.min(TEMPO_STEPS, k + 1);
+      return k;
+    }
+    // Every judged note counts toward the next tempo decision
+    const tempoTally = grade => { G.secN = (G.secN || 0) + 1; G.secPts = (G.secPts || 0) + { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade]; if (grade === 'MISS') G.secMiss = (G.secMiss || 0) + 1; };
+    // -1, 0 or 1: whether the tempo changes on this beat (a section's first)
+    const tempoTurn = b => { const T = G && G.tempo; if (!T) return 0; for (let i = 1; i < T.length; i++) if (T[i].beat === b) return T[i].ms < T[i - 1].ms ? 1 : -1; return 0; };
+    const barAt = at => (G && G.start && G.tempo ? Math.max(0, Math.floor(beatOf(at + 1) / 4)) : 0);
     const sectionOf = bar => ({ kind: SEC_KINDS[Math.floor(bar / SEC_BARS) % SEC_KINDS.length], bar: bar % SEC_BARS });
     // How dense the chart is at a moment: 1 - SEC_SWING in a verse, rising evenly through a build, 1 + SEC_SWING in a chorus
     const densityAt = at => {
-      if (!G || !G.start) return 1;
-      const bars = Math.max(0, (at - G.start + 1) / (G.beatMs * 4)), sec = sectionOf(Math.floor(bars));
+      if (!G || !G.start || !G.tempo) return 1;
+      const bars = Math.max(0, beatOf(at + 1) / 4), sec = sectionOf(Math.floor(bars));
       return sec.kind === 'verse' ? 1 - SEC_SWING : sec.kind === 'chorus' ? 1 + SEC_SWING : 1 - SEC_SWING + 2 * SEC_SWING * ((bars % SEC_BARS) / SEC_BARS);
     };
     // The music builds with the play: drums alone at first, then the bass, then chords and the lead, one layer for
@@ -538,9 +573,10 @@
       schedule() {
         const ctx = Audio.ctx;
         if (!ctx || ctx.state !== 'running') return;
-        const six = 60 / this.bpm / 4;
+        // In a round a step is as long as the tempo map says for its beat
+        const six = () => (this.mode === 'game' && G && G.tempo ? segAtBeat(this.step / 4).ms / 4000 : 60 / this.bpm / 4);
         if (this.next < ctx.currentTime - 0.2) this.next = ctx.currentTime + 0.02;
-        while (this.next < ctx.currentTime + 0.12) { this.play(this.step, this.next, six); this.next += six; this.step++; }
+        while (this.next < ctx.currentTime + 0.12) { const d = six(); this.play(this.step, this.next, d); this.next += d; this.step++; }
       },
       play(i, t, six) {
         const A = Audio, fx = A.out;
@@ -577,6 +613,27 @@
         const lv = this.level, F = this.fever, sec = sectionOf(bar), ly = this.layer, chorus = sec.kind === 'chorus';
         const fill = (lv >= 2 && bar % 4 === 3 && pos >= 12) || (lv >= 3 && bar % 8 === 7 && pos >= 8) || (sec.kind === 'build' && sec.bar === SEC_BARS - 1 && pos >= 8);
         if (pos % 4 === 0 || (lv >= 1 && S.kick[pos] === 'x')) A.kickAt(t0, 0.5);
+        // A tempo change at the next section: a riser (up) or a falling sweep (down) through the last half bar, and
+        // a crash or a low boom on the first beat at the new tempo
+        if (sec.bar === SEC_BARS - 1 && pos === 8) {
+          const turn = tempoTurn((bar + 1) * 4), len = six * 8;
+          if (turn > 0) {
+            const src = A.ctx.createBufferSource(); src.buffer = A.noiseBuf; src.loop = true;
+            const f = A.ctx.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 2; f.frequency.setValueAtTime(500, t0); f.frequency.exponentialRampToValueAtTime(9000, t0 + len);
+            const gn = A.ctx.createGain(); gn.gain.setValueAtTime(0.0001, t0); gn.gain.exponentialRampToValueAtTime(0.2, t0 + len); gn.gain.exponentialRampToValueAtTime(0.0001, t0 + len + 0.05);
+            src.connect(f).connect(gn).connect(A.out); src.start(t0); src.stop(t0 + len + 0.08);
+          }
+          else if (turn < 0) {
+            const o = A.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(880, t0); o.frequency.exponentialRampToValueAtTime(110, t0 + len);
+            const f = A.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(3000, t0); f.frequency.exponentialRampToValueAtTime(300, t0 + len);
+            o.connect(f); A.env(f, t0, 0.09, len); o.start(t0); o.stop(t0 + len + 0.02);
+          }
+        }
+        if (sec.bar === 0 && pos === 0 && i > 0) {
+          const turn = tempoTurn(bar * 4);
+          if (turn > 0) A.noise(t0, 0.8, 0.12, 'highpass', 4500);
+          else if (turn < 0) { A.kickAt(t0, 0.7); A.tone(55 * Math.pow(2, k.shift / 12), t0, six * 8, 0.2, 'sine'); }
+        }
         if (fill) A.noise(t0, 0.07, 0.1 + 0.012 * (pos - 8), 'bandpass', 1400 + 60 * pos);
         else if (pos === 4 || pos === 12) A.noise(t0, 0.09, S.snare || 0.22, 'bandpass', 1500);
         if (((lv >= 3 && bar % 8 === 0) || (chorus && sec.bar === 0)) && pos === 0 && i > 0) A.noise(t0, 0.6, 0.09, 'highpass', 5000);
@@ -1439,7 +1496,7 @@
       const fallMs = beatMs * RUSH_FALL[prefs.diff];
       G = { id, c, t, song, bpm, diff: prefs.diff, mode, win: RUSH_WIN[prefs.diff], deck, next: deck.next, score: 0, beatMs, fallMs, start: 0, beat: -1, note: null, combo: 0, maxCombo: 0,
         counts: { PERFECT: 0, GREAT: 0, GOOD: 0, MISS: 0 }, points: 0, total: 0, over: false, raf: 0, lock: false, fever: 0,
-        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: true, rnotes: [], cur: null, nextBorn: 0, started: false, ending: false, deckOut: false, held: [null, null, null, null], chartT: 0, ptr: {}, ptrLane: {}, keyLane: {}, spaceAt: 0 };
+        allBoxes: t.kind === 'mine' && allBoxesOn(c.id), curve: [], newPace: false, paceAt: 0, life: 100, failed: false, rush: true, rnotes: [], cur: null, qBeat: 0, fallBeats: RUSH_FALL[prefs.diff], chartH: null, started: false, ending: false, deckOut: false, held: [null, null, null, null], ptr: {}, ptrLane: {}, keyLane: {}, spaceAt: 0 };
       $('game').classList.toggle('rush', G.rush);
       // Lane rush: the question stays still in the box on top and its answers in the strip under the line (moving
       // text smears on phone screens); notes fall from under the box
@@ -1476,6 +1533,7 @@
       setTimeout(() => {
         if (!G || G.over || G.id !== id) return;
         $('count').innerHTML = ''; G.start = performance.now();
+        G.tempo = [{ beat: 0, t: G.start, ms: G.beatMs, k: 0 }]; G.tempoNext = SEC_BARS * 4;
         // The music follows the same beat as the cards
         Music.level = Math.max(0, DIFF_IDS.indexOf(G.diff)); Music.layer = G.layer = 0; G.layerRun = 0;
         if (prefs.music && Audio.ctx) Music.start(bpm, 'game', Audio.ctx.currentTime + 0.005);
@@ -1529,11 +1587,13 @@
       }
       renderScore(now);
       // Beat pulse: kick on every beat, hi-hat on the off-beat
-      const b = Math.floor(el / G.beatMs);
+      const b = G.rush ? Math.floor(beatOf(now)) : Math.floor(el / G.beatMs);
+      // The tempo just changed: say so
+      if (G.rush) { const sg = segAtTime(now); if (sg !== G.segNow) { if (G.segNow) milestone(`${Math.round(60000 / sg.ms)} BPM ${sg.ms < G.segNow.ms ? '▲' : '▼'}`, sg.ms < G.segNow.ms ? 'gold' : '', true); G.segNow = sg; } }
       if (b !== G.beat) {
         G.beat = b;
         // Without music the beat is a plain kick and hi-hat
-        if (!Music.playing()) { Audio.kick(); setTimeout(() => { if (G && !G.over) Audio.hat(); }, G.beatMs / 2); }
+        if (!Music.playing()) { Audio.kick(); setTimeout(() => { if (G && !G.over) Audio.hat(); }, (G.rush ? beatMsAt(now) : G.beatMs) / 2); }
         // New cards spawn on a beat (the line's pulse and the rails' glow on the beat are drawn by the field)
         if (G.rush) { rushPhrase(b); if (G.over) return; }
         else if (!G.note && !G.lock) { spawn(now, G.start + b * G.beatMs); if (G.over) return; }
@@ -1750,22 +1810,24 @@
       G.rnotes.forEach(n => { if (n.fp && n.fp.id === id && !n.done) { n.done = true; fillerJudge('MISS', n, n.lane); } });
     }
     // A question bar is born on a beat; the next one starts falling as this one lands
-    function rushQueue(born) {
+    // (G.qBeat: the beat the next bar lands on; one lands every G.fallBeats beats, whatever the tempo does)
+    function rushQueue() {
       const q = G.next();
-      if (!q) { G.deckOut = true; G.nextBorn = 0; return null; }
+      if (!q) { G.deckOut = true; return null; }
       specials(q);
-      const n = { kind: 'qbar', q, lane: null, born, arrive: born + G.fallMs, done: false };
+      const arrive = timeOf(G.qBeat);
+      const n = { kind: 'qbar', q, lane: null, born: arrive - G.fallMs, arrive, done: false };
       G.rnotes.push(n);
+      G.qBeat += G.fallBeats;
       // The moment a question lands stays free of other notes, in every lane
-      const pad = G.beatMs * 0.6;
+      const pad = beatMsAt(arrive) * 0.6;
       G.rnotes.forEach(x => { if (x.kind !== 'qbar' && !x.done && x.arrive < n.arrive + pad && (x.tail || x.arrive) > n.arrive - pad) x.done = true; });
       G.rnotes = G.rnotes.filter(x => !x.done);
-      G.nextBorn = n.arrive;
       return n;
     }
     // Every beat: the first question bar, and the end of the run once the deck is out and nothing is left
     function rushPhrase(b) {
-      if (!G.started) { G.started = true; rushQueue(G.start + (b + 1) * G.beatMs); return; }
+      if (!G.started) { G.started = true; G.qBeat = b + 1 + G.fallBeats; rushQueue(); return; }
       if (G.deckOut && !G.rnotes.some(n => n.kind === 'qbar' || n.holding) && !G.ending) {
         G.ending = true; const id = G.id; setTimeout(() => { if (G && !G.over && G.id === id) finish(); }, 600);
       }
@@ -1799,7 +1861,8 @@
     function rushFrame(now) {
       const late = G.win[2] + (prefs.offset || 0);
       // (at a note speed under x1 a bar is on the road for longer than its fall: it is made that much earlier)
-      while (!G.deckOut && G.nextBorn && now >= G.nextBorn - G.beatMs - Math.max(0, viewMs() - G.fallMs)) rushQueue(G.nextBorn);
+      // The next bar is made a beat before the one ahead of it lands
+      while (!G.deckOut && G.qBeat && now >= timeOf(G.qBeat - G.fallBeats - 1) - Math.max(0, viewMs() - (timeOf(G.qBeat) - timeOf(G.qBeat - G.fallBeats)))) rushQueue();
       chartFill(now);
       let gone = false;
       for (let i = 0, ns = G.rnotes; i < ns.length; i++) {
@@ -2105,23 +2168,23 @@
 
       function frame(now) {
         if (!g.ok || !G) return;
-        const x = cx, fall = viewMs(), q = quiet(), live = G.start > 0, beat = G.beatMs, dt = now - last;
+        const x = cx, fall = viewMs(), q = quiet(), live = G.start > 0 && !!G.tempo, beat = live ? beatMsAt(now) : G.beatMs, dt = now - last;
         last = now;
         if (live && !G.pausedAt && dt > 0 && dt < 250) watch(dt);
-        const el = live ? now - G.start : -1, since = el >= 0 ? el % beat : 1e9, mood = G.final ? 2 : G.fever ? 1 : 0;
+        const el = live ? now - G.start : -1, bNow = el >= 0 ? beatOf(now) : 0, since = el >= 0 ? (bNow % 1) * beat : 1e9, mood = G.final ? 2 : G.fever ? 1 : 0;
         x.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
         x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
         x.clearRect(0, 0, g.W, g.ch);
         // Rails: they breathe once a bar (every 4th beat), never faster, so nothing flickers
-        const bar = !q && el >= 0 && Math.floor(el / beat) % 4 === 0 ? 1 - since / beat : 0;
+        const bar = !q && el >= 0 && Math.floor(bNow) % 4 === 0 ? 1 - since / beat : 0;
         x.beginPath(); x.moveTo(px(0, FAR), g.fy); x.lineTo(px(0, 1), g.ly); x.moveTo(px(4, FAR), g.fy); x.lineTo(px(4, 1), g.ly);
         x.strokeStyle = GR.rail[mood]; x.lineCap = 'butt';
         x.globalAlpha = 0.22 + 0.45 * bar; x.lineWidth = 8; x.stroke();
         x.globalAlpha = 0.9; x.lineWidth = 2; x.stroke();
         // Beat lines ride the road at the notes' own speed and cross the line exactly on each beat
         if (el >= 0) {
-          for (let k = Math.ceil(el / beat); ; k++) {
-            const u = (k * beat - el) / fall;
+          for (let k = Math.ceil(bNow); ; k++) {
+            const u = (timeOf(k) - now) / fall;
             if (u >= 1) break;
             const s = sc(u), four = k % 4 === 0, h = four ? 1 + 1.5 * s : 0.5 + s;
             x.globalAlpha = (four ? 0.7 : 0.2) * far(u); x.fillStyle = four ? C.neon : '#fff';
@@ -2213,13 +2276,11 @@
       EXTREME: { on: 0.6, off: 0.4, hold: 0.15, chord: 0.2, flick: 0.18, slide: 0.3, slide2: 0.4 } };
     const laneBusy = (lane, t0, t1) => G.rnotes.some(n => !n.done && n.lane === lane && n.arrive < t1 && (n.tail || n.arrive) > t0);
     // No chart note near the moment a question bar lands (a bar already falling, or the next one, planned)
-    const nearQuestion = (t0, t1) => { const pad = G.beatMs * 0.6, at = [...G.rnotes.filter(n => n.kind === 'qbar' && !n.done).map(n => n.arrive), G.nextBorn ? G.nextBorn + G.fallMs : -1e9];
-      if (at.some(x => x > t0 - pad && x < t1 + pad)) return true;
-      // Later bars: one lands every fall time after the last one planned (the chart is filled further ahead than
-      // the bars are made when the note speed is under x1)
-      if (!G.nextBorn || G.deckOut) return false;
-      const x = G.nextBorn + Math.max(1, Math.floor((t0 - pad - G.nextBorn) / G.fallMs) + 1) * G.fallMs;
-      return x < t1 + pad; };
+    const nearQuestion = (t0, t1) => { const pad = beatMsAt(t0) * 0.6;
+      if (G.rnotes.some(n => n.kind === 'qbar' && !n.done && n.arrive > t0 - pad && n.arrive < t1 + pad)) return true;
+      // Bars not made yet: one lands every G.fallBeats beats from G.qBeat on
+      if (!G.qBeat || G.deckOut) return false;
+      for (let b = G.qBeat; ; b += G.fallBeats) { const x = timeOf(b); if (x >= t1 + pad) return false; if (x > t0 - pad) return true; } };
     // Long notes held at some moment in [t0, t1], and taps landing in it
     const holdsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'hold' && n.arrive < t1 && n.tail > t0).length;
     const tapsOver = (t0, t1) => G.rnotes.filter(n => !n.done && n.kind === 'tap' && n.arrive >= t0 && n.arrive <= t1).length;
@@ -2229,11 +2290,14 @@
     const flicksOver = (t0, t1) => G.rnotes.some(n => !n.done && n.flick && n.arrive >= t0 && n.arrive <= t1);
     function chartFill(now) {
       if (G.deckOut) return;
-      const half = G.beatMs / 2, pad = G.beatMs * 0.4, F = FILL[G.diff];
-      if (!G.chartT) G.chartT = G.start + Math.ceil((now + G.fallMs - G.start) / half) * half;
-      while (G.chartT < now + Math.max(G.fallMs, viewMs()) + G.beatMs) {
-        const t = G.chartT, onBeat = Math.round((t - G.start) / half) % 2 === 0;
-        G.chartT += half;
+      // (G.chartH: the next half beat to fill; times come from the tempo map)
+      const F = FILL[G.diff], until = now + Math.max(G.fallMs, viewMs()) + beatMsAt(now);
+      if (G.chartH == null) G.chartH = Math.ceil(beatOf(now + G.fallMs) * 2);
+      for (;;) {
+        const hb = G.chartH / 2, t = timeOf(hb);
+        if (t >= until) break;
+        const bm = segAtBeat(hb).ms, pad = bm * 0.4, onBeat = G.chartH % 2 === 0;
+        G.chartH++;
         const dens = densityAt(t);
         if (Math.random() >= (onBeat ? F.on : F.off) * dens || nearQuestion(t, t)) continue;
         // A slide takes one thumb across lanes: nothing else falls while it does
@@ -2248,20 +2312,20 @@
           // A slide: one step over 2 beats or, on EXTREME, sometimes two steps the same way over 2 beats (a sweep
           // across three lanes); only with no other note anywhere from just before it to just after it. If it does
           // not fit here, a plain note is tried instead
-          const two = Math.random() < F.slide2, len = G.beatMs * 2, l0 = free[0];
+          const two = Math.random() < F.slide2, len = timeOf(hb + 2) - t, l0 = free[0];
           const dirs = [-1, 1].filter(d => l0 + d * (two ? 2 : 1) >= 0 && l0 + d * (two ? 2 : 1) <= 3), d = dirs[Math.floor(Math.random() * dirs.length)];
           if (d !== undefined && !notesOver(t - pad, t + len + pad) && !nearQuestion(t, t + len)) {
             const path = two ? [l0, l0 + d, l0 + 2 * d] : [l0, l0 + d];
-            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: G.beatMs / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, done: false });
+            G.rnotes.push({ kind: 'hold', lane: l0, path, tr: bm / (two ? 3 : 2), born: t - G.fallMs, arrive: t, tail: t + len, done: false });
             continue;
           }
         }
         const hold = !holding && Math.random() < F.hold;
-        const len = hold ? G.beatMs * (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1) : 0;
-        if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len) || holdsOver(t - pad, t + len + pad) || tapsOver(t + G.beatMs * 0.25, t + len + pad) > 0)) continue;
+        const len = hold ? timeOf(hb + (G.diff === 'EXTREME' && Math.random() < 0.5 ? 2 : 1)) - t : 0;
+        if (hold && (laneBusy(free[0], t - pad, t + len + pad) || nearQuestion(t, t + len) || holdsOver(t - pad, t + len + pad) || tapsOver(t + bm * 0.25, t + len + pad) > 0)) continue;
         // A flick: a single note (no chord, no long note held meanwhile), its lane free for a beat either side so the
         // finger is back down in time, and never two flicks within a beat
-        const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - G.beatMs, t + G.beatMs) && !flicksOver(t - G.beatMs, t + G.beatMs) && !tapsOver(t - 1, t + 1);
+        const flick = !hold && !holding && Math.random() < F.flick && !laneBusy(free[0], t - bm, t + bm) && !flicksOver(t - bm, t + bm) && !tapsOver(t - 1, t + 1);
         G.rnotes.push({ kind: hold ? 'hold' : 'tap', lane: free[0], born: t - G.fallMs, arrive: t, tail: hold ? t + len : 0, flick, done: false });
         if (!hold && !holding && !flick && free[1] != null && Math.random() < F.chord * dens) G.rnotes.push({ kind: 'tap', lane: free[1], born: t - G.fallMs, arrive: t, done: false });
       }
@@ -2319,7 +2383,7 @@
     // swing; its judgement shows small over its lane
     function fillerJudge(grade, n, lane, tail) {
       const ok = grade !== 'MISS', at = lane == null ? n.lane : lane;
-      G.counts[grade]++; G.total++;
+      G.counts[grade]++; G.total++; tempoTally(grade);
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
@@ -2358,7 +2422,7 @@
     // A question bar judged: the full points (x2 gold, x1.5 FINAL); after a MISS the right pad lights up
     function rushResolve(grade, n, lane) {
       const ok = grade !== 'MISS', q = n.q;
-      G.counts[grade]++; G.total++;
+      G.counts[grade]++; G.total++; tempoTally(grade);
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       const pads = G.pads, pad = lane === null ? null : pads[lane];
       if (ok) {
@@ -2986,12 +3050,13 @@
       G.start += gap;
       if (G.note) G.note.born += gap;
       // (a note can be in both lists for a frame: each is moved once)
-      if (G.rush) { if (G.chartT) G.chartT += gap; if (G.nextBorn) G.nextBorn += gap; new Set(G.rnotes.concat(G.ghosts || [])).forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
+      if (G.tempo) G.tempo.forEach(sg => { sg.t += gap; });
+      if (G.rush) { new Set(G.rnotes.concat(G.ghosts || [])).forEach(n => { n.born += gap; n.arrive += gap; if (n.tail) n.tail += gap; }); }
       G.pausedAt = null;
       $('paused').hidden = true;
       if (prefs.music && Audio.ctx) {
-        const el = performance.now() - G.start;
-        Music.start(G.bpm, 'game', Audio.ctx.currentTime + (G.beatMs - (el % G.beatMs)) / 1000, Math.ceil(el / G.beatMs) * 4);
+        const now = performance.now(), nb = Math.ceil(beatOf(now));
+        Music.start(G.bpm, 'game', Audio.ctx.currentTime + (timeOf(nb) - now) / 1000, nb * 4);
         Music.fever = G.fever; Music.layer = G.layer || 0;
       }
       G.raf = requestAnimationFrame(loop);
