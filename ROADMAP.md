@@ -692,6 +692,18 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### Long notes for two thumbs on an upright phone (2026-11-14, UTC; live)
+Owner's play test on a phone: with the phone upright there is no room for fingers to cross, and a tap arriving
+while a long note is held broke the hold far too often. Chart rules now (`chartFill`):
+- While a long note or a slide is held nothing else comes: no tap, no flick, no chord, no question bar.
+- Two long notes may come as a pair: same start, same end, one in lanes 1-2 and one in lanes 3-4 (`hold2`: a
+  quarter of long notes on HARD, 0.4 on EXTREME; tuned by feel).
+- A slide moves one lane at a time, a beat per lane; a share of them (`slide2`, now on HARD too) go on for two or
+  three steps and may turn back (zigzag, e.g. lanes 2-1-2-1). On EXTREME a longer path may be swept in two beats.
+- Tests (Chromium): five 60-second rounds (NORMAL, HARD, EXTREME; three seeds): no note inside any long note or
+  slide except its pair, every slide step to a neighbouring lane, a perfect bot holds pairs and four-lane zigzags
+  without a miss; two mixed-play rounds without errors. Not tried by a person on a phone since the change.
+
 ### No zoom, selection or Look Up in a round (2026-11-14, UTC; live)
 Owner (iPhone): a double tap zoomed the page mid-round and words under a finger were selected (Look Up). The whole
 round (`.game` and everything in it) has `touch-action: none`, `user-select: none` and no touch callout; gesturestart,
