@@ -1027,7 +1027,34 @@ and a long back scrolls inside it.
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
-## Every course to reading level, without exam names (planned, 2026-11-14, UTC)
+## Words only, arcade first (decided and live, 2026-11-14, UTC)
+Owner's decision after the day's discussion: as a full course the app cannot match the large learning apps
+(grammar, conversation, speech), and what it does better than they do is the arcade: bringing a known word back
+fast. So the app is about words: learn many, fast, and make them come fast.
+- Research behind it: deliberate learning of words on their own is efficient and carries over to use (Nation 2001;
+  Elgort 2011: high certainty). Fluency practice, getting known items back quickly, is one of Nation's four strands
+  and the one most apps leave out; timed repetition speeds up word retrieval (automatisation research: medium to
+  high certainty). That a rhythm game in particular does this is a reasonable guess, not a finding.
+- Live now: every course shows its word parts, the script and sound parts that words need (kana, Hangul, pinyin and
+  tones, sounds and spelling), the spaced review and the arcade. Grammar, conversation, example-sentence practice,
+  reading and typing parts are switched off with one list (`OFF_KINDS` in shared/app.js): the catalog leaves those
+  kinds out, so they are gone from course and level pages, progress, Continue and the review counts, and the two
+  study apps no longer lead on to them after the last word part. Nothing is deleted: the pages still open by their
+  address, saved progress and review boxes stay, and emptying the list brings everything back. Level progress is
+  now counted over words only, so percentages changed.
+- All six languages stay (words are cheap to keep; grammar and conversation were the cost). Chinese goes deepest
+  (HSK 7-9 words next). Exam names stay as the names of word sets: people look for them.
+- Next ideas, not built: sets by word frequency (top 1,000 / 2,000 / 3,000) beside the exam sets; response time per
+  word measured on the device only, shown as progress ("1.8 s to 0.9 s") and used to bring slow words back more
+  often; words missed in the arcade sent to the review.
+- Checked in Chromium: 18 page types in ko (Today, Learn, Me, Review, level test, course and level pages of every
+  course): only word and script parts are listed, no errors, nothing wider than the screen; progress saved for a
+  grammar part stays in storage and its review items are kept but not counted; the last word part of a level does
+  not lead on to grammar (Chinese study app and sentences app). Not seen on a real phone.
+- The plan below (nine frequency levels up to reading, without exam names) is on hold: its research table and its
+  design for getting through many words still apply; its full-course scope and the removal of exam names do not.
+
+## Every course to reading level, without exam names (on hold since the decision above; planned 2026-11-14, UTC)
 Owner: exam names (HSK, JLPT, TOPIK, CEFR letters) will be taken out of the app later; every course should go as
 far as Chinese with HSK 7-9 can, up to reading books and newspapers comfortably. Plan only; nothing built yet.
 

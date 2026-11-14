@@ -562,7 +562,16 @@
     return true;
   }
 
+  // Words only (owner, 2026-11-14): the app is for learning many words fast and bringing them back fast in the
+  // arcade; grammar, conversation, example-sentence practice, reading and typing parts are switched off. They are
+  // hidden, not deleted: the catalog (shared/toybox.js) leaves these kinds of part out, so they are gone from
+  // course and level pages, progress, Continue and the review counts, and the study apps do not lead on to them.
+  // Their files, saved progress and review boxes stay as they are; emptying this list brings everything back.
+  // Script and sound parts (kana, Hangul, pinyin and tones, sounds and spelling) are not in it: words cannot be
+  // read without them
+  const OFF_KINDS = ['grammar', 'talk', 'examples', 'reading', 'typing'];
   window.ToyboxApp = {
+    offKinds: OFF_KINDS,
     ROOT, DAILY_KEY, LAST_KEY, GOALS, FREEZE_MAX, text, today, numOf, isoFromNum,
     goal: () => read().goal, chosen: () => read().chosen, setGoal, count, answered, opened, named, last, courseOfKey,
     todayInfo, streak: streakInfo, week, dueToday, visit, mountTabs, moment, exportData, importData

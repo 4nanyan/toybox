@@ -445,8 +445,10 @@
   const kindRank = k => (KIND_ORDER.includes(k) ? KIND_ORDER.indexOf(k) : KIND_ORDER.length);
   // Every part with the set it takes its names and goals from (its own level, or a shared set such as 'c2')
   const NAMED = [];
+  // (kinds switched off in shared/app.js, OFF_KINDS, are left out: words only)
+  const OFF_KINDS = (window.ToyboxApp && ToyboxApp.offKinds) || [];
   function makeParts(app, level, counts, from = level) {
-    return Object.entries(counts).sort((a, b) => kindRank(a[0]) - kindRank(b[0])).flatMap(([kind, sizes]) => sizes.map((total, i) => {
+    return Object.entries(counts).filter(([kind]) => !OFF_KINDS.includes(kind)).sort((a, b) => kindRank(a[0]) - kindRank(b[0])).flatMap(([kind, sizes]) => sizes.map((total, i) => {
       const part = {
         kind,
         n: i + 1,
@@ -587,7 +589,7 @@
           id: 'hsk7-9',
           soon: ['words', 'grammar', 'talk', 'examples', 'reading'],
           name: { en: 'HSK 7–9', fr: 'HSK 7–9', 'zh-Hans': 'HSK 7–9级', ja: 'HSK 7–9級', ko: 'HSK 7–9급', de: 'HSK 7–9' },
-          desc: { en: 'Advanced · about 5,600 words and 150 grammar points', fr: 'Avancé · environ 5 600 mots et 150 points de grammaire', 'zh-Hans': '高级 · 约 5600 个词和 150 个语法点', ja: '上級 · 約5,600語と文法150項目', ko: '고급 · 단어 약 5,600개, 문법 약 150개', de: 'Fortgeschritten · etwa 5600 Wörter und 150 Grammatikpunkte' }
+          desc: { en: 'Advanced · about 5,600 words', fr: 'Avancé · environ 5 600 mots', 'zh-Hans': '高级 · 约 5600 个词', ja: '上級 · 約5,600語', ko: '고급 · 단어 약 5,600개', de: 'Fortgeschritten · etwa 5600 Wörter' }
         },
         {
           id: 'chengyu', href: 'chinese/chengyu/',
@@ -896,6 +898,8 @@
   }));
   nameParts();
   // The level test (placement/) reads the catalog and stops here: it draws its own page
+  // What a step still plans to add: only kinds that are on
+  COURSES.forEach(c => c.steps.forEach(st => { if (st.soon) st.soon = st.soon.filter(k => !OFF_KINDS.includes(k)); }));
   window.ToyboxCatalog = { courses: COURSES };
   if (page === 'placement') return;
   const units = step => step.parts || (step.storageKey ? [step] : []);
