@@ -28,10 +28,13 @@ This repository is public. Never put personal or sensitive information in it:
   (japanese/, chinese/, korean/, english/, french/, spanish/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
-- Courses follow word frequency and what learners can do, not exams (owner, 2026-11-14): levels are filled by
-  frequency bands (most frequent first), exam names are to be taken out of the pages, and steps that research shows
-  give little for the effort are not built (idiom-only steps, a work-only step in the main path). Plan in ROADMAP.md,
-  "Every course to reading level, without exam names". Ids and storage keys of live steps never change.
+- Words only, arcade first (owner, 2026-11-14): the app is for learning many words fast and bringing them back fast
+  in the arcade; it does not try to be a full course. Shown: word parts, the script and sound parts words need
+  (kana, Hangul, pinyin and tones, sounds and spelling), the spaced review and the arcade. Grammar, conversation,
+  example-sentence practice, reading and typing parts are switched off by `OFF_KINDS` in shared/app.js (hidden, not
+  deleted: files, saved progress and review boxes stay). Do not build new parts of those kinds, and no idiom-only
+  or work-only steps. Exam names (HSK, JLPT, TOPIK, CEFR letters) stay as names of word sets; sets by word frequency
+  may be added beside them. Ids and storage keys of live steps never change. Plan and reasons in ROADMAP.md.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
