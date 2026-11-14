@@ -697,7 +697,11 @@ Owner: the course row is important and plain letters felt flat; chose neon signs
 records, neon), glyph only, hollow tubes, flicker on with a sound. Each course has its own tube colour (`NEON` in
 arcade/arcade.js). Aa, Ññ, Éé are outlined letters; 中, あ and 한 are drawn as tubes (`TUBES`: one path stroked wide
 with the same path stroked narrow masked out, so they are hollow and the glow follows the walls), because the site's
-fonts drew 中 and 한 as brush strokes (owner: 한 looked like Hunminjeongeum) and an outlined あ filled in. Picked: the
+fonts drew 中 and 한 as brush strokes (owner: 한 looked like Hunminjeongeum) and an outlined あ filled in. Later
+the same day (owner: the drawn 한 still read like the old Hunminjeongeum letterforms; picked 汉 from Noto Sans SC
+Black among 17 mock-ups): Chinese shows 汉 and Korean 한, both outlines of Noto Sans SC / KR Black (`OUTLINES`; listed
+in LICENSE), drawn as a wide stroke with the letter's own shape masked out, so the overlaps inside the font's
+strokes do not show. あ stays a drawn tube. Picked: the
 tube lit near white with a glow in its colour; a tap flickers it on over 0.75 s with starter clicks and a hum (calm
 mode and reduced motion: it simply comes on). No flags: a language is not a country (W3C internationalisation
 guidance). Checked in Chromium at 390 and 320 px (no overflow, names kept as labels for screen readers); the sound

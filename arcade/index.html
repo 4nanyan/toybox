@@ -87,6 +87,8 @@
     .tube path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
     .tube .to { stroke: var(--h); stroke-width: 17; }
     .tube .ti { stroke: #000; stroke-width: 10.5; }
+    .tube .ol { fill: none; stroke: var(--h); stroke-width: 5.5; }
+    .lang-tab[aria-selected="true"] .tube .ol { stroke: var(--hl); }
     .lang-tab .lt-t, .lang-tab[aria-selected="true"] .lt-t { opacity: 1; filter: none; -webkit-text-stroke: 0; }
     .lang-tab[aria-selected="true"] { box-shadow: inset 0 0 0 2px var(--h), 0 0 16px color-mix(in srgb, var(--h) 55%, transparent); }
     .lang-tab[aria-selected="true"] .lt-g { opacity: 1; -webkit-text-stroke: 1.5px var(--hl); filter: drop-shadow(0 0 2px var(--h)) drop-shadow(0 0 7px var(--h)); }
@@ -890,6 +892,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-14.14"></script>
+  <script src="arcade.js?v=2026-11-14.15"></script>
 </body>
 </html>
