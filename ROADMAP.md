@@ -692,6 +692,13 @@ usual range of pop songs; the order is a choice), times the difficulty's factor 
 hard the words are, the difficulty how hard the playing is. Records made at the old tempos are kept as they are.
 An AUTO difficulty (a pack's level moving between runs) was drafted and dropped by the owner the same day.
 
+### No zoom, selection or Look Up in a round (2026-11-14, UTC; live)
+Owner (iPhone): a double tap zoomed the page mid-round and words under a finger were selected (Look Up). The whole
+round (`.game` and everything in it) has `touch-action: none`, `user-select: none` and no touch callout; gesturestart,
+selectstart, contextmenu and dblclick are cancelled while a round is on; the rest of the arcade has
+`touch-action: manipulation` (no double-tap zoom; scrolling and pinching work). Checked in Chromium (styles applied,
+events cancelled, a double tap leaves the scale at 1); Safari on an iPhone, where it was seen, is not tested here.
+
 ### Tempo that moves like a DJ's set (2026-11-14, UTC; live)
 Owner: the tempo should follow the player inside a round, feel deserved when it changes, never get too hard, and
 build up.

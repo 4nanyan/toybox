@@ -2895,6 +2895,9 @@
       }
       if (b && G && !G.over && G.note && !G.note.done) { e.preventDefault(); b.classList.add('down'); setTimeout(() => b.classList.remove('down'), 110); judge(Number(b.dataset.lane), e.timeStamp); }
     });
+    // During a round nothing may zoom the page, select text or open the long-press menu (iPhone: Look Up); the CSS
+    // says the same (touch-action, user-select), this covers browsers that ask anyway
+    ['gesturestart', 'selectstart', 'contextmenu', 'dblclick'].forEach(type => document.addEventListener(type, e => { if (!$('game').hidden) e.preventDefault(); }));
     // Lifting a finger (or a key) ends a hold in that lane
     const liftLane = (lane, at) => {
       const pad = document.querySelector(`[data-lane="${lane}"]`); if (pad) pad.classList.remove('held');
