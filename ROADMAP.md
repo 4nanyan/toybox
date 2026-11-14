@@ -695,12 +695,13 @@ An AUTO difficulty (a pack's level moving between runs) was drafted and dropped 
 ### Course chips as neon signs (2026-11-14, UTC; live)
 Owner's choice after mock-ups and two rounds of changes the same day: each course is one neon sign named the way its
 own speakers name it: EN, ES, FR (their two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as
-Hunminjeongeum wrote it, with arae-a). All six are drawn by hand as one bent tube each (`SIGNS` in arcade/arcade.js,
-centre lines, no font, nothing to license) and take the theme's colour, the same for every course, like the rest of
+Hunminjeongeum wrote it, with arae-a). All six are drawn by hand from centre lines (`SIGNS` in arcade/arcade.js, no font,
+nothing to license): ᄒᆞᆫ as one bent tube, the other five as hollow tubes (owner: as single tubes they looked odd; a
+wide stroke with a narrow one masked out) and take the theme's colour, the same for every course, like the rest of
 the arcade. No box around them (the owner found the tall boxes distracting): unlit glass when not picked; picked, a
 near-white core with the theme's glow and a soft pool of light behind it. A tap flickers it on over 0.75 s with a
 starter's clicks and a hum (calm mode and reduced motion: it simply comes on). No flags: a language is not a country
-(W3C internationalisation guidance). Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
+(W3C internationalisation guidance). The dice button beside them has no box either; it glows behind while it rolls. Checked in Chromium in all six themes at 390 px and at 320 px (no overflow;
 course names kept as labels for screen readers); the sound is not heard by anyone yet, Safari not tested.
 
 ### Long notes for two thumbs on an upright phone (2026-11-14, UTC; live)
