@@ -17,8 +17,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
-  <style>@view-transition { navigation: auto; }</style>
-  <link rel="stylesheet" href="../shared/app.css?v=2026-11-14.1">
+  <link rel="stylesheet" href="../shared/app.css?v=2026-11-14.2">
   <style>
     :root {
       --bg: #0b0a12; --bg-2: #15131f; --panel: #1c1a29; --line: #2c2940; --text: #f4f2ff; --text-2: #a9a4c4;
@@ -776,7 +775,7 @@
     .lang-tabs::after { content: ''; flex: none; width: var(--tabs-end, 0px); margin-left: -8px; }
     @media (max-width: 759px) { .wheel { mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 84%, transparent); } }
     @media (min-width: 760px) { .wheel-col { flex: 1.2 1 0; min-width: 0; height: 400px; } }
-    body:has(#lobby[hidden]) .tabbar, .tabbar[hidden] { display: none; }
+    .tabbar[hidden] { display: none; }
     .chal { flex: none; position: relative; overflow: hidden; display: grid; gap: 2px; margin: 4px 0 10px; padding: 18px 18px 16px; border-radius: 24px;
       background: radial-gradient(120% 90% at 100% 0%, rgba(var(--neon-rgb), 0.55) 0, transparent 60%), linear-gradient(160deg, var(--panel), var(--bg));
       box-shadow: inset 0 0 0 1px var(--line), 0 18px 40px -24px rgba(var(--neon-rgb), 0.8); }
@@ -881,7 +880,7 @@
 
   <script src="i18n.js?v=2026-11-13.1"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-14.1"></script>
+  <script src="../shared/app.js?v=2026-11-14.2"></script>
   <script>
   (() => {
     'use strict';

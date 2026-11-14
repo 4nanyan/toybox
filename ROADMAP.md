@@ -1299,6 +1299,13 @@ Attach the `toybox` repository and say: "Read CLAUDE.md and ROADMAP.md in the to
 continue the next unfinished step." Update the tables above when a step goes live.
 
 ### Progress log (newest first; read this before the handoff below)
+- 2026-11-14 (UTC), tab bar start-up fixes (owner, Safari on macOS: the pill sat to one side or had an odd size when
+  a page opened, and the bar was missing for a moment in the arcade): the pill is placed by CSS alone (equal tabs,
+  `--i` = the open tab's index), no measuring and no ResizeObserver; it glides on a page load only when a tab tap
+  loaded that page within the last 4 s; the icon pops only when the open tab changes; the unused
+  `@view-transition` opt-in is removed from every page head (Safari runs cross-document transitions its own way);
+  the arcade hides the bar by the `hidden` attribute only (no `:has()` rule). Chromium: pill on the open tab from
+  the first frame on six pages at phone and desktop sizes. Safari itself could not be tested here.
 - 2026-11-14 (UTC), the tab bar is a floating capsule (the common look of current phone apps: clear of the screen
   edges and the home indicator, frosted glass, max 520 px wide): one highlight pill (`.tab-pill`, placed by
   shared/app.js) glides under the tabs to the open one and lands with a small bounce (0.34 s), the open tab's icon is
