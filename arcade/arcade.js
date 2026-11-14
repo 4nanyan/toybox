@@ -382,25 +382,22 @@
         o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
         this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
       },
-      // A neon sign coming on (the neonOn keyframes, 0.75 s): while it flickers, a muffled, unsteady "wooow" that
-      // swells and sags at random and wavers in pitch; at 0.34 s, as the tube stays lit, it opens into the electric
-      // hum (a 120 Hz saw, mains hum, clipped and band-passed, with the arc's faint crackle) that fades out. The
-      // owner liked the closing hum and not the first version's clicks or the second's hard bursts
+      // A neon sign coming on (the neonOn keyframes, 0.75 s): while it flickers, a quiet, muffled, unsteady "wooow"
+      // that swells and sags at random and wavers in pitch; at 0.34 s, as the tube stays lit, it opens gently into the
+      // electric hum (a 120 Hz saw, mains hum, clipped and band-passed) that fades out. No crackle and no loud start
+      // (the owner's ear: the hum is liked; clicks, hard bursts, crackle and a loud start were not)
       neon() {
         if (!this.ok()) return;
         const c = this.ctx, t = c.currentTime + 0.01, k = prefs.calm ? 0.5 : 1;
-        if (!this.crackleBuf) {
-          const n = Math.floor(c.sampleRate * 0.9), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0);
-          for (let i = 0; i < n; i++) if (Math.random() < 0.0016) { const len = 20 + Math.floor(Math.random() * 120), a = 0.4 + Math.random() * 0.6; for (let j = 0; j < len && i + j < n; j++) d[i + j] += (Math.random() * 2 - 1) * a * (1 - j / len); }
-          this.crackleBuf = b;
+        if (!this.clipCurve) {
           const curve = new Float32Array(256); for (let i = 0; i < 256; i++) { const x = i / 127.5 - 1; curve[i] = Math.max(-0.6, Math.min(0.6, x * 3)); }
           this.clipCurve = curve;
         }
         const gate = c.createGain(), r = () => Math.random(), LIT = 0.338; gate.gain.setValueAtTime(0, t);
         // The flicker: smooth swells and sags of uneven height and length, a little different every time
-        for (let a = 0; a < LIT - 0.03;) { gate.gain.setTargetAtTime(0.3 + 0.5 * r(), t + a, 0.025); a += 0.035 + 0.04 * r(); gate.gain.setTargetAtTime(0.05 + 0.2 * r(), t + a, 0.02); a += 0.025 + 0.03 * r(); }
-        gate.gain.cancelScheduledValues(t + LIT); gate.gain.setTargetAtTime(1, t + LIT, 0.015); gate.gain.setTargetAtTime(0.35, t + 0.42, 0.12); gate.gain.setTargetAtTime(0.0001, t + 0.75, 0.15);
-        const out = c.createGain(); out.gain.value = 0.16 * k; gate.connect(out).connect(this.out);
+        for (let a = 0; a < LIT - 0.03;) { gate.gain.setTargetAtTime(0.12 + 0.18 * r(), t + a, 0.03); a += 0.035 + 0.04 * r(); gate.gain.setTargetAtTime(0.03 + 0.07 * r(), t + a, 0.025); a += 0.025 + 0.03 * r(); }
+        gate.gain.cancelScheduledValues(t + LIT); gate.gain.setTargetAtTime(0.45, t + LIT, 0.05); gate.gain.setTargetAtTime(0.35, t + 0.5, 0.12); gate.gain.setTargetAtTime(0.0001, t + 0.75, 0.15);
+        const out = c.createGain(); out.gain.value = 0.4 * k; gate.connect(out).connect(this.out);
         const saw = c.createOscillator(); saw.type = 'sawtooth'; saw.frequency.setValueAtTime(108, t);
         for (let a = 0.03; a < LIT; a += 0.05) saw.frequency.setTargetAtTime(104 + 18 * r(), t + a, 0.02);
         saw.frequency.setTargetAtTime(120, t + LIT, 0.02);
@@ -409,10 +406,7 @@
         saw.connect(sh).connect(bp).connect(gate);
         const hum = c.createOscillator(); hum.type = 'triangle'; hum.frequency.setValueAtTime(216, t); hum.frequency.setTargetAtTime(240, t + LIT, 0.02);
         const hg = c.createGain(); hg.gain.value = 0.35; hum.connect(hg).connect(gate);
-        const cr = c.createBufferSource(); cr.buffer = this.crackleBuf;
-        const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 2500;
-        const cg = c.createGain(); cg.gain.setValueAtTime(0, t); cg.gain.setValueAtTime(1.6, t + LIT); cr.connect(hp).connect(cg).connect(gate);
-        [saw, hum, cr].forEach(n => { n.start(t); n.stop(t + 1.4); });
+        [saw, hum].forEach(n => { n.start(t); n.stop(t + 1.4); });
       },
       // A short "click" for each step of the wheel (drrrr when dragged)
       tick(high) {
