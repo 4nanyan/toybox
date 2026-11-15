@@ -25,6 +25,8 @@
       learn: 'Learn a language',
       ready: (r, t) => `${r} of ${t} steps ready`,
       overall: p => `${p}% overall`,
+      listOfficial: 'Words from the official HSK list (2025 syllabus).',
+      listSelected: n => `A selection of ${n} core words for this level, not an official word list.`,
       readyShort: (r, t) => `${r}/${t} steps`,
       items: n => `${n} items`,
       lessonCards: n => `Lesson (${n} cards)`,
@@ -86,6 +88,8 @@
       learn: 'Apprendre une langue',
       ready: (r, t) => `${r} étape${r > 1 ? 's' : ''} sur ${t} disponible${r > 1 ? 's' : ''}`,
       overall: p => `${p} % au total`,
+      listOfficial: 'Mots de la liste officielle du HSK (programme 2025).',
+      listSelected: n => `Une sélection de ${n} mots essentiels pour ce niveau, pas une liste officielle.`,
       readyShort: (r, t) => `${r}/${t} étapes`,
       items: n => `${n} éléments`,
       lessonCards: n => `Leçon (${n} fiches)`,
@@ -147,6 +151,8 @@
       learn: '学语言',
       ready: (r, t) => `${t} 个阶段中已开放 ${r} 个`,
       overall: p => `总进度 ${p}%`,
+      listOfficial: '词汇来自 HSK 官方词表（2025 年大纲）。',
+      listSelected: n => `本级精选 ${n} 个核心词，并非官方词表。`,
       readyShort: (r, t) => `${r}/${t} 个阶段`,
       items: n => `${n} 项`,
       lessonCards: n => `讲解 ${n} 张`,
@@ -208,6 +214,8 @@
       learn: '言語を学ぶ',
       ready: (r, t) => `${t}ステップ中 ${r}つ公開中`,
       overall: p => `全体 ${p}%`,
+      listOfficial: 'HSK公式の語彙リスト（2025年版）の単語です。',
+      listSelected: n => `このレベルの基本語を${n}語選んだものです。公式の語彙リストではありません。`,
       readyShort: (r, t) => `${r}/${t}ステップ`,
       items: n => `${n}項目`,
       lessonCards: n => `レッスン ${n}枚`,
@@ -269,6 +277,8 @@
       learn: '언어 배우기',
       ready: (r, t) => `${t}단계 중 ${r}단계 공개`,
       overall: p => `전체 ${p}%`,
+      listOfficial: 'HSK 공식 단어 목록(2025년 요강)의 단어예요.',
+      listSelected: n => `이 레벨의 핵심 단어 ${n}개를 골라 담았어요. 공식 단어 목록은 아니에요.`,
       readyShort: (r, t) => `${r}/${t}단계`,
       items: n => `${n}개`,
       lessonCards: n => `강의 ${n}장`,
@@ -330,6 +340,8 @@
       learn: 'Eine Sprache lernen',
       ready: (r, t) => `${r} von ${t} Etappen verfügbar`,
       overall: p => `${p} % insgesamt`,
+      listOfficial: 'Wörter aus der offiziellen HSK-Liste (Lehrplan 2025).',
+      listSelected: n => `Eine Auswahl von ${n} Kernwörtern für diese Stufe, keine offizielle Wortliste.`,
       readyShort: (r, t) => `${r}/${t} Etappen`,
       items: n => `${n} ${n === 1 ? 'Eintrag' : 'Einträge'}`,
       lessonCards: n => `Lektion (${n} ${n === 1 ? 'Karte' : 'Karten'})`,
@@ -898,6 +910,15 @@
   }));
   nameParts();
   // The level test (placement/) reads the catalog and stops here: it draws its own page
+  // Where a level's words come from, said on its page (owner, 2026-11-15: Chinese is the course done in full, on
+  // the official HSK list; the other courses stay, with less weight, and say plainly that their words are a
+  // selection written for this app, whatever exam or level name the set carries)
+  function basisNote(course, step) {
+    const words = (step.parts || []).filter(p => p.kind === 'words');
+    if (!words.length) return '';
+    const n = words.reduce((a, p) => a + p.total, 0), T = TEXT[lang];
+    return `<p class="banner-note">${course.id === 'chinese' && /^hsk\d/.test(step.id) ? T.listOfficial : T.listSelected(n)}</p>`;
+  }
   // What a step still plans to add: only kinds that are on
   COURSES.forEach(c => c.steps.forEach(st => { if (st.soon) st.soon = st.soon.filter(k => !OFF_KINDS.includes(k)); }));
   window.ToyboxCatalog = { courses: COURSES };
@@ -1911,6 +1932,7 @@
           <span class="banner-glyph ${course.glyphClass}" lang="${GLYPH_LANG[course.id] || 'en'}" aria-hidden="true">${course.glyph}</span>
           <h1>${pick(step.name)}</h1>
           <p>${pick(step.desc)}</p>
+          ${basisNote(course, step)}
           <div class="banner-progress">
             <span class="meter"><span class="meter-fill" style="width:${pct(p.done, p.total)}%"></span></span>
             <span>${p.skipped ? T.skipped : T.mastered(p.done, p.total)}</span>

@@ -1051,6 +1051,19 @@ fast. So the app is about words: learn many, fast, and make them come fast.
   course): only word and script parts are listed, no errors, nothing wider than the screen; progress saved for a
   grammar part stays in storage and its review items are kept but not counted; the last word part of a level does
   not lead on to grammar (Chinese study app and sentences app). Not seen on a real phone.
+- Decided 2026-11-15 (owner, after weighing Chinese only, and HSK words translated into the other languages):
+  **Chinese in full, the others kept with less weight.** Chinese rests on the official HSK list and gets the new
+  work. The other five keep their word sets, which were written for this app (300-410 words a level): no large new
+  content for them for now, and each level page now says where its words come from, in one quiet line under the
+  description: "Words from the official HSK list (2025 syllabus)" on HSK levels, "A selection of N core words for
+  this level, not an official word list" elsewhere (`basisNote`, every UI language; script and idiom steps carry no
+  line). Considered and not done: translating the HSK list into the other languages (cheap, since every HSK word
+  already has en / de / ja / ko meanings, 71-94% of them one clean word, but of little worth to someone learning
+  only that language: not their exam's list, and off their language's frequency beyond the basics). If a second
+  course is ever done in full, it should rest on its own list: Korean on the National Institute of Korean Language
+  curriculum vocabulary, Japanese on the pre-2010 test lists (licences to be checked first).
+  Checked in Chromium: the line in en, de, ja, ko and zh-Hant on HSK 1, JLPT N5 and English A1, none on pinyin,
+  idioms and Hangul; no errors, nothing wider than the screen.
 - The plan below (nine frequency levels up to reading, without exam names) is on hold: its research table and its
   design for getting through many words still apply; its full-course scope and the removal of exam names do not.
 
