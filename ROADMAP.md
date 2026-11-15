@@ -1027,6 +1027,28 @@ and a long back scrolls inside it.
 Order of work: Chinese example sentences, then the Chinese level test, then the rest of Chinese (typing,
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
+## Arcade as the centre: two grades, the word mark (2026-11-15, UTC; step 1 live)
+Owner's direction: the arcade is what this app has that others do not, so it becomes the main way in. Words known
+there count; only words missed there go to the learning mode; a stage not beaten should make one want to learn its
+words. Later, with many users, a community.
+- **Step 1, live: two grades.** The rank (S, A, B, C, D; SS and SSS are gone) says how the hands did: timing
+  accuracy over every note, as before. The mark says how the words did, from the question bars alone: "+" every
+  word right, "−" fewer than 80% right (the rank scale's own line between A and B), nothing in between. Shown
+  together like school grades (S+, A, B−), live during a round and on the result, with "words right 47/50". The
+  mark outranks the rank (B+ is above a plain A): a stage keeps the best grade of one run, mark first, so a "+" once
+  won stays (`gr`, `gm` in the record; `gradeOf`, `gradeNum`, `markOf` in arcade/arcade.js). Stages and all-cards
+  runs keep their mark; a 60-second run shows it and keeps only its rank (its words differ every time).
+- A missed word no longer comes back in the same run: every word once, so a stage has a fixed length (no dragging a
+  run out on the rhythm notes) and the mark is an honest count.
+- The Gold theme, once won with SSS, stays won; it is now won with S+ on a stage. Old SS and SSS records read as S.
+- Tests (Chromium, bot): a perfect stage gives S+, 51/51, each word once, the record and the stage list show S+; a
+  mixed run with 41/50 gives A with no mark and does not replace an earlier B+; a run whose life ran out is FAILED
+  and keeps nothing; a record from the SSS days shows S. Not played by a person since the change.
+- **Next (agreed, not built):** words missed in the arcade go to a "to learn" list and only those go to the spaced
+  review (words answered right are not sent to review: too much to review); the learner can take a word off the list
+  (it was known, the miss was a slip of rhythm); a stage with a "−" or no "+" offers "learn these N words" and then
+  the stage again; a stage's "+" marks its part as known in the learning mode.
+
 ## Words only, arcade first (decided and live, 2026-11-14, UTC)
 **The core (owner, 2026-11-15):** learn words as fast as possible, and use them in the arcade. Everything else is
 secondary, research included (followed where it can be; speed of learning words wins where they differ). Every
