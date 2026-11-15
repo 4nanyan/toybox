@@ -28,6 +28,11 @@ This repository is public. Never put personal or sensitive information in it:
   (japanese/, chinese/, korean/, english/, french/, spanish/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
+- The core, above everything else on this list about what to build (owner, 2026-11-15): (1) learning words as fast
+  as possible, and (2) using those words in the arcade. Nothing else matters next to these two. Language-teaching
+  research and papers are followed as far as they can be, but they come second: when they and speed of learning
+  words pull apart, speed wins. Before building anything, ask whether it makes words go in faster or makes the
+  arcade use them better; if neither, do not build it.
 - Words only, arcade first (owner, 2026-11-14): the app is for learning many words fast and bringing them back fast
   in the arcade; it does not try to be a full course. Shown: word parts, the script and sound parts words need
   (kana, Hangul, pinyin and tones, sounds and spelling), the spaced review and the arcade. Grammar, conversation,

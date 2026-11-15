@@ -1028,6 +1028,10 @@ Order of work: Chinese example sentences, then the Chinese level test, then the 
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
 ## Words only, arcade first (decided and live, 2026-11-14, UTC)
+**The core (owner, 2026-11-15):** learn words as fast as possible, and use them in the arcade. Everything else is
+secondary, research included (followed where it can be; speed of learning words wins where they differ). Every
+idea is measured against these two before it is built.
+
 Owner's decision after the day's discussion: as a full course the app cannot match the large learning apps
 (grammar, conversation, speech), and what it does better than they do is the arcade: bringing a known word back
 fast. So the app is about words: learn many, fast, and make them come fast.
