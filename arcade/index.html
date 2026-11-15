@@ -170,6 +170,18 @@
     .best-text { display: grid; gap: 2px; font-size: 13px; color: var(--text-2); font-weight: 700; }
     .best-text b { color: var(--text); font-size: 18px; font-variant-numeric: tabular-nums; }
     .track-best { flex: none; font-weight: 900; font-style: italic; font-size: 15px; min-width: 30px; text-align: center; }
+    /* Words to learn, on the result: the words missed (EASY and NORMAL), each with a × to take it off, and the way to
+       the study app that teaches just these */
+    .learn-box { display: grid; gap: 8px; padding: 14px; border-radius: 18px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); text-align: left; }
+    .learn-box h3 { margin: 0; font-size: 15px; font-weight: 900; }
+    .learn-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+    .learn-list li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; min-height: 40px; padding: 0 4px 0 10px; border-radius: 10px; background: var(--bg-2); }
+    .learn-list b { font-size: 17px; font-weight: 800; }
+    .learn-list span { min-width: 0; font-size: 13px; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .learn-list .learn-more { display: block; min-height: 0; padding: 4px 10px; background: none; color: var(--text-2); font-weight: 800; font-size: 13px; }
+    .learn-x { width: 36px; height: 36px; border-radius: 10px; font-size: 18px; font-weight: 900; color: var(--text-2); }
+    .learn-go { display: grid; place-items: center; min-height: 48px; border-radius: 14px; font-weight: 900; font-size: 16px; color: var(--on-neon); background: linear-gradient(90deg, var(--neon), var(--hot)); text-decoration: none; }
+    .learn-hint { margin: 0; font-size: 12px; color: var(--text-2); }
     /* The word mark beside a rank (arcade.js: markOf): "+" every word right, in gold; "−" many words wrong, in the miss colour */
     .mk { font-size: 0.62em; font-style: normal; font-weight: 900; vertical-align: super; line-height: 0; margin-left: 0.04em; -webkit-text-fill-color: currentColor; }
     .mk.plus { color: var(--gold); text-shadow: 0 0 10px rgba(255, 210, 63, 0.6); }
@@ -859,7 +871,7 @@
 
   <script src="i18n.js?v=2026-11-15.1"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-14.3"></script>
+  <script src="../shared/app.js?v=2026-11-15.1"></script>
   <script>
     // Kept in the page, not in arcade.js: the data versions change with every content update and the pack sizes are
     // written by arcade/tools/build_packs.js; arcade.js reads both (top-level consts are shared between scripts)
@@ -910,6 +922,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-15.1"></script>
+  <script src="arcade.js?v=2026-11-15.2"></script>
 </body>
 </html>
