@@ -967,6 +967,63 @@
 
     // A shuffled deck: every card once, a missed card comes back once a few cards later.
     // In the 60-second mode the deck reshuffles when it runs out; in the all-cards mode the round ends.
+    // ---------- Words to learn: what the arcade tells the learning mode (shared/app.js: ToyboxApp.learn) ----------
+    // A word of a word pack is the same item as in its part of a study app: learnIdOf gives that part and the item's
+    // key there (Chinese: the word itself; the sentences app: s<n>, counted through the kind). Only on EASY and
+    // NORMAL (owner: on HARD and EXTREME one misses words one knows), and only for packs a study app can open
+    // with ?learn=1 (Chinese words, idioms and expressions; the word packs of the other courses)
+    let wordSrc = null;
+    const unesc = h => String(h).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+    const LEARN_DIFFS = ['EASY', 'NORMAL'];
+    function learnIdOf(t, data, row) {
+      const find = (kinds, rowsOf, name, keyOf) => {
+        for (const k of kinds) {
+          const rows = rowsOf(k) || [], i = rows.indexOf(row);
+          if (i < 0) continue;
+          let at = 0; const sizes = (data.parts && data.parts[k]) || [];
+          for (let n = 0; n < sizes.length; n++) { if (i < at + sizes[n]) return { part: name(k, n + 1), key: keyOf(i) }; at += sizes[n]; }
+        }
+        return null;
+      };
+      if (t.kind === 'zh') return find(ZH_SETS[t.file] || ['words'], k => data[k], (k, n) => `zh-${t.file}-${k}-${n}`, () => row[0]);
+      if (t.kind === 'words') return find(SENT_KINDS[t.kind], k => data.rows && data.rows[k], (k, n) => `${t.file}-${k}-${n}`, i => `s${i + 1}`);
+      return null;
+    }
+    const studyHref = (t, part, back) => `${t.kind === 'zh' ? '../chinese/study/' : '../sentences/'}?set=${part}&learn=1${back ? `&back=${encodeURIComponent(back)}` : ''}`;
+    // After a run: right answers come off the list, misses go on it; returns the misses now on the list, by part
+    function noteWords() {
+      const L = window.ToyboxApp && ToyboxApp.learn;
+      if (!L || !G || !wordSrc || !LEARN_DIFFS.includes(G.diff) || !(G.asked && G.asked.length)) return [];
+      const parts = new Map(), seen = new Set();
+      // (a word asked twice in a 60-second run counts by its last answer)
+      G.asked.slice().reverse().forEach(a => {
+        const row = wordSrc.pool.rows[a.idx], at = row && learnIdOf(G.t, wordSrc.data, row);
+        if (!at) return;
+        const id = `${at.part}-v1|${at.key}`;
+        if (seen.has(id)) return; seen.add(id);
+        if (a.ok) { L.remove(id); return; }
+        if (!L.add(id, { w: a.right, m: a.mean })) return;
+        if (!parts.has(at.part)) parts.set(at.part, []);
+        parts.get(at.part).push({ id, w: a.right, m: a.mean });
+      });
+      return [...parts.entries()].map(([part, items]) => ({ part, items: items.reverse() }));
+    }
+    const LEARN_SHOWN = 10;
+    function learnHtml(groups, back) {
+      const n = groups.reduce((a, g) => a + g.items.length, 0);
+      if (!n) return '';
+      const A = ToyboxApp.text(lang), optLang = G.c.lang;
+      let left = LEARN_SHOWN;
+      return `<div class="learn-box" id="learn-box">
+        <h3>${esc(A.wlTitle(n))}</h3>
+        ${groups.map(g => {
+          const show = g.items.slice(0, Math.max(0, left)); left -= show.length;
+          return `<ul class="learn-list">${show.map(x => `<li data-learn-id="${esc(x.id)}"><b lang="${optLang}">${esc(x.w)}</b><span>${esc(x.m)}</span><button type="button" class="learn-x" data-unlearn="${esc(x.id)}" aria-label="${esc(A.wlDrop)}" title="${esc(A.wlDrop)}">×</button></li>`).join('')}${g.items.length > show.length ? `<li class="learn-more">+${g.items.length - show.length}</li>` : ''}</ul>
+          <a class="learn-go" data-learn-part="${esc(g.part)}" href="${studyHref(G.t, g.part, back)}">${esc(A.wlGo(g.items.length))}</a>`;
+        }).join('')}
+        <p class="learn-hint">${esc(A.wlHint)}</p>
+      </div>`;
+    }
     function makeDeck(pool, mode, range) {
       const ids = range ? Array.from({ length: range.size }, (_, k) => range.start + k) : pool.rows.map((_, i) => i);
       const fresh = () => shuffle(ids.map(i => ({ i, retry: false })));
@@ -1558,6 +1615,7 @@
       const id = (G ? G.id : 0) + 1;
       Music.stop();
       const pool = buildPool(c, t, data);
+      wordSrc = { pool, data };
       const stages = songsOf(c, t);
       const song = mode === 'song' ? stages[Math.min(view.song, stages.length - 1)] : null;
       const deck = makeDeck(pool, timed(mode) ? 'time' : 'all', song);
@@ -2507,6 +2565,7 @@
       const ok = grade !== 'MISS', q = n.q;
       G.counts[grade]++; G.total++; tempoTally(grade);
       G.wTotal = (G.wTotal || 0) + 1; if (ok) G.wRight = (G.wRight || 0) + 1;
+      (G.asked = G.asked || []).push({ idx: q.idx, ok, right: q.right, mean: unesc(q.html) });
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       const pads = G.pads, pad = lane === null ? null : pads[lane];
       if (ok) {
@@ -2795,6 +2854,8 @@
           ${aw.ch ? `<p class="ch-clear" role="status">CHALLENGE CLEAR! ★ +${CH_XP} XP</p>` : ''}
         </div>` : '';
       const nextSong = G.song && songs[G.song.n] ? songs[G.song.n] : null;
+      // Words to learn: from finished runs and from runs that failed (the words missed are still words missed)
+      const learnGroups = stopped ? [] : noteWords();
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
         <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
@@ -2805,6 +2866,7 @@
         ${counted && prev ? `<p class="vs-best ${G.score >= prev.score ? 'up' : 'down'}">${esc(T.vsBest(G.score - prev.score))} · BEST ${Math.max(prev.score, G.score).toLocaleString()}</p>` : !counted && prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${gradeText(gradeOf(prev))}</p>` : ''}
         <div class="breakdown">${['PERFECT', 'GREAT', 'GOOD', 'MISS'].map(g => `<div class="bd-row ${g}"><span>${g}</span><i style="--w:${G.total ? Math.round((G.counts[g] / G.total) * 100) : 0}%"></i><b>${G.counts[g]}</b></div>`).join('')}</div>
         ${stopped ? `<p class="result-note">${esc(T.stoppedAt(G.deck.done, G.deck.total))}</p>` : failed ? `<p class="result-note">${esc(T.failedNote)}</p>` : ''}
+        ${learnHtml(learnGroups, G.song ? `${G.t.id}/${G.song.n}` : G.t.id)}
         ${xpHtml}
         ${offHtml}
         <div class="stats">
@@ -2907,6 +2969,17 @@
       if (lf) { prefs.life = lf.dataset.life; store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
       const ob = e.target.closest('[data-offset]');
       if (ob) { prefs.offset = Math.max(-200, Math.min(200, (prefs.offset || 0) + Number(ob.dataset.offset))); store.set(PREFS_KEY, prefs); renderSheet(); Audio.tick(true); return; }
+      const un = e.target.closest('[data-unlearn]');
+      if (un) {
+        ToyboxApp.learn.remove(un.dataset.unlearn); Audio.tick();
+        const li = un.closest('li'), ul = li.parentNode, go = ul.nextElementSibling; li.remove();
+        const left = ul.querySelectorAll('li[data-learn-id]').length + (ul.querySelector('.learn-more') ? Number(ul.querySelector('.learn-more').textContent.slice(1)) : 0);
+        const box = $('learn-box'), A = ToyboxApp.text(lang);
+        if (!left) { ul.remove(); if (go) go.remove(); } else if (go) go.textContent = A.wlGo(left);
+        const all = box.querySelectorAll('li[data-learn-id]').length + [...box.querySelectorAll('.learn-more')].reduce((a, x) => a + Number(x.textContent.slice(1)), 0);
+        if (!all) box.remove(); else box.querySelector('h3').textContent = A.wlTitle(all);
+        return;
+      }
       const sp = e.target.closest('[data-speed]');
       if (sp) {
         prefs.speed = Math.max(SPEED_MIN, Math.min(SPEED_MAX, Math.round((speedOf() + Number(sp.dataset.speed)) * 10) / 10)); store.set(PREFS_KEY, prefs); Audio.tick(true);

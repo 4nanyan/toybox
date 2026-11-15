@@ -1044,10 +1044,26 @@ words. Later, with many users, a community.
 - Tests (Chromium, bot): a perfect stage gives S+, 51/51, each word once, the record and the stage list show S+; a
   mixed run with 41/50 gives A with no mark and does not replace an earlier B+; a run whose life ran out is FAILED
   and keeps nothing; a record from the SSS days shows S. Not played by a person since the change.
-- **Next (agreed, not built):** words missed in the arcade go to a "to learn" list and only those go to the spaced
-  review (words answered right are not sent to review: too much to review); the learner can take a word off the list
-  (it was known, the miss was a slip of rhythm); a stage with a "−" or no "+" offers "learn these N words" and then
-  the stage again; a stage's "+" marks its part as known in the learning mode.
+- **Step 2, live: words to learn.** After a run on EASY or NORMAL (owner: on HARD and EXTREME one misses words one
+  knows, so nothing is noted there) the arcade notes its words on a list kept on the device (`toybox-learn-v1`,
+  `ToyboxApp.learn` in shared/app.js): a word missed goes on it, unless its part already holds it as mastered; a word
+  answered right comes off it. Words answered right are not sent to the review (far too much to review). The
+  result screen lists the words to learn (word, meaning, × to take a word off: "I know this one", the miss was a
+  slip of rhythm) with "Learn these N", which opens the part's study app on just those words (`?learn=1`, with
+  `back=` for the way back to the stage). In the study apps (chinese/study, sentences) the other words of the part
+  count as known for that visit only and are never saved as mastered, so real progress and the review are
+  untouched and wrong answers still come from the whole part; a word mastered there comes off the list, joins the
+  review as always, and the finished screen offers "Back to the stage". An arcade word is the same item as in its
+  part (`learnIdOf`: Chinese words, idioms and expressions; the word packs of the other courses; not kana, Hangul,
+  tones or the review-box pack).
+- Tests for step 2 (Chromium, bot): NORMAL stages of HSK 1 and English A1 list exactly the words missed (9 and 8),
+  × takes one off the list and the count, the button opens the study app with "N words you missed in the arcade"
+  and the right progress, nothing saved on opening; practising the listed words to the end saves only them as
+  mastered, clears them from the list, puts them in the review and shows the way back to the stage (both study
+  apps); a HARD run notes nothing. Not tried by a person or on a real phone.
+- **Next (agreed, not built):** a stage without a "+" offers its words to learn from the stage list too; a stage's
+  "+" marks its part as known in the learning mode; the list of words to learn shown on Today and Learn; the list
+  in the backup file.
 
 ## Words only, arcade first (decided and live, 2026-11-14, UTC)
 **The core (owner, 2026-11-15):** learn words as fast as possible, and use them in the arcade. Everything else is

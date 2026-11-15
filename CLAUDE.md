@@ -44,6 +44,11 @@ This repository is public. Never put personal or sensitive information in it:
   work (HSK 7-9 words next). The other five courses stay, with less weight: no large new content for them, and each
   level page says plainly that its words are a selection, not an official list (`basisNote` in shared/toybox.js).
   A course may carry an exam's name as "the official list" only when its words are that list.
+- The arcade is the way in (owner, 2026-11-15). It grades a run twice: a rank for the hands (S to D) and a mark for
+  the words ("+" every word right, "−" under 80%; the mark outranks the rank, and a "+" stays on its stage). Words
+  missed there on EASY or NORMAL go on the list of words to learn (`ToyboxApp.learn`, shared/app.js); only those are
+  taught (a study app opened with `?learn=1`) and only what is mastered there enters the review. A new study app
+  must honour `?learn=1` the way chinese/study and sentences do.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
