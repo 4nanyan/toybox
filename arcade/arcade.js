@@ -130,7 +130,7 @@
     function feats() {
       const all = Object.assign({}, store.get('arcade-best-v1') || {}, store.get('arcade-best-v2') || {}), recs = Object.values(all);
       const diffs = new Set(Object.keys(all).map(k => k.split('|')[1]).filter(d => DIFF_IDS.includes(d)));
-      return { s: recs.some(r => ['S', 'SS', 'SSS'].includes(r.rank)), sss: recs.some(r => r.rank === 'SSS'), combo: Math.max(0, ...recs.map(r => r.combo || 0)),
+      return { s: recs.some(r => /^S/.test(r.rank || '')), sss: !!(store.get(FEATS_KEY) || {}).gold || recs.some(r => r.gr === 'S' && r.gm === '+'), combo: Math.max(0, ...recs.map(r => r.combo || 0)),
         pack: !!(store.get(FEATS_KEY) || {}).pack, diffs: diffs.size };
     }
     const THEMES = [
@@ -234,9 +234,9 @@
     function estMinutes(c, t, cards) {
       const n = cards || lvCount(c, t);
       if (!n) return 0;
-      // A lane rush lands one question bar per fall (RUSH_FALL beats); about 10% more for misses coming back
+      // A lane rush lands one question bar per fall (RUSH_FALL beats)
       const beat = 60000 / bpmOf(t);
-      return (n * 1.1 * RUSH_FALL[prefs.diff] * beat) / 60000;
+      return (n * RUSH_FALL[prefs.diff] * beat) / 60000;
     }
     // How many beats a card takes to reach the line: longer prompts get more time
     const FALL_BEATS = { script: 6, kana: 6, tones: 6, zh: 8, words: 8, sent: 14 };
@@ -455,7 +455,7 @@
         const t = this.ctx.currentTime, k = this.ctx.createOscillator();
         k.frequency.setValueAtTime(140, t); k.frequency.exponentialRampToValueAtTime(45, t + 0.25);
         this.env(k, t, 0.6, 0.3); k.start(t); k.stop(t + 0.32);
-        const chord = { SSS: [523.25, 659.25, 783.99, 1046.5], SS: [523.25, 659.25, 783.99, 987.77], S: [523.25, 659.25, 783.99], A: [440, 554.37, 659.25], B: [392, 493.88], C: [349.23, 440], D: [293.66, 349.23], F: [220, 261.63] }[rank] || [];
+        const chord = { 'S+': [523.25, 659.25, 783.99, 1046.5], S: [523.25, 659.25, 783.99], A: [440, 554.37, 659.25], B: [392, 493.88], C: [349.23, 440], D: [293.66, 349.23], F: [220, 261.63] }[rank] || [];
         chord.forEach(fq => { const o = this.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = fq; const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; o.connect(f); this.env(f, t + 0.04, 0.07, 0.9); o.start(t + 0.04); o.stop(t + 1); });
       },
       fever() {
@@ -990,13 +990,27 @@
     // v2: records since beat timing. Earlier records (v1, judged on answer speed) are not compared with them, but
     // still mark stages as cleared and keep the themes they won
     const BEST_KEY = 'arcade-best-v2', OLD_BEST_KEY = 'arcade-best-v1';
-    const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
-    // Ranks are worked out from accuracy and full combo, so older records follow the current scale
+    // Two grades, side by side (owner, 2026-11-15). The rank says how the hands did: S, A, B, C, D from the timing
+    // accuracy of every note (F: life ran out). The mark says how the words did, from the question bars alone: "+"
+    // every word right, "-" fewer than MARK_MINUS % right (80: the rank scale's own line between A and B), nothing
+    // in between. Shown together like school grades (S+, A, B-). The mark outranks the rank: B+ is above a plain A,
+    // because knowing every word is the point. A stage (and an all-cards run) keeps its best grade, so a "+" once
+    // won stays; a 60-second run draws different words each time, so it shows its mark and keeps only its rank
+    const RANKS = ['F', 'D', 'C', 'B', 'A', 'S'], MARKS = ['-', '', '+'], MARK_MINUS = 80;
+    const rankIdx = r => RANKS.indexOf(/^S/.test(r || '') ? 'S' : r); // (records and challenges made when SS and SSS existed)
+    const markOf = (right, total) => (!total ? '' : right === total ? '+' : right / total * 100 < MARK_MINUS ? '-' : '');
+    const gradeOf = b => (b ? (b.gr ? { rank: b.gr, mark: b.gm || '' } : { rank: RANKS[rankIdx(b.rank)] || 'D', mark: '' }) : null);
+    const gradeNum = g => (g ? MARKS.indexOf(g.mark || '') * 10 + rankIdx(g.rank) : -99);
+    const markHtml = m => (m ? `<sup class="mk ${m === '+' ? 'plus' : 'minus'}">${m === '+' ? '+' : '−'}</sup>` : '');
+    const gradeText = g => (g ? g.rank + (g.mark === '+' ? '+' : g.mark === '-' ? '−' : '') : '');
+    // Ranks are worked out from accuracy, so older records follow the current scale. A theme won with the old SSS
+    // rank stays won
     (() => {
       [BEST_KEY, OLD_BEST_KEY].forEach(key => {
         const all = store.get(key); if (!all) return;
         let changed = false;
-        Object.values(all).forEach(r => { if (r && typeof r.acc === 'number') { const k = rankOf(r.acc, !!r.fc); if (r.rank !== k) { r.rank = k; changed = true; } } });
+        if (Object.values(all).some(r => r && r.rank === 'SSS')) { const f = store.get(FEATS_KEY) || {}; if (!f.gold) { f.gold = true; store.set(FEATS_KEY, f); } }
+        Object.values(all).forEach(r => { if (r && typeof r.acc === 'number') { const k = rankOf(r.acc); if (r.rank !== k) { r.rank = k; changed = true; } } });
         if (changed) store.set(key, all);
       });
     })();
@@ -1005,7 +1019,7 @@
     const cleared = (t, diff, mode) => getBest(t, diff, mode) || (store.get(OLD_BEST_KEY) || {})[bestKey(t, diff, mode)] || null;
     const songMode = song => `s${song.n}`;
     // A stage is cleared by a classic run or a lane rush of it (record mode s<n> or s<n>r); the better one shows
-    const stageBest = (t, d, sg) => { const a = cleared(t, d, songMode(sg)), r = getBest(t, d, songMode(sg) + 'r'); return !a ? r : !r ? a : RANKS.indexOf(r.rank) > RANKS.indexOf(a.rank) ? r : a; };
+    const stageBest = (t, d, sg) => { const a = cleared(t, d, songMode(sg)), r = getBest(t, d, songMode(sg) + 'r'); return !a ? r : !r ? a : gradeNum(gradeOf(r)) > gradeNum(gradeOf(a)) ? r : a; };
     const clearedOf = (t, songs) => songs.filter(sg => stageBest(t, prefs.diff, sg)).length;
     function saveBest(t, diff, mode, rec) {
       const all = store.get(BEST_KEY) || {};
@@ -1013,12 +1027,15 @@
       const isNew = !old || rec.score > old.score;
       all[k] = {
         score: Math.max(rec.score, old ? old.score : 0),
-        rank: old && RANKS.indexOf(old.rank) > RANKS.indexOf(rec.rank) ? old.rank : rec.rank,
+        rank: old && rankIdx(old.rank) > rankIdx(rec.rank) ? old.rank : rec.rank,
         acc: Math.max(rec.acc, old ? old.acc : 0),
         combo: Math.max(rec.combo, old ? old.combo : 0),
         fc: rec.fc || !!(old && old.fc),
         date: isNew ? new Date().toISOString().slice(0, 10) : old.date
       };
+      // The best grade (mark first, then rank) of one and the same run
+      const g = [gradeOf(old), { rank: rec.rank, mark: rec.mark || '' }].sort((a, b) => gradeNum(b) - gradeNum(a))[0];
+      all[k].gr = g.rank; all[k].gm = g.mark;
       const curve = isNew ? rec.curve : old && old.curve;
       if (Array.isArray(curve)) all[k].curve = curve;
       store.set(BEST_KEY, all);
@@ -1071,8 +1088,8 @@
     // Every run is a lane rush (2026-11-11): its records use their own keys (stage s<n>r, 60 s 'rush', all cards
     // 'allr'); the classic records stay saved and still mark stages cleared
     const recKey = m => (m === 'time' ? 'rush' : m === 'all' ? 'allr' : m);
-    const modeBest = (t, mode) => { mode = recKey(mode); const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${b.rank}</small>` : ''; };
-    const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${b.rank}">${b.rank}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
+    const modeBest = (t, mode) => { mode = recKey(mode); const b = getBest(t, prefs.diff, mode); return b ? `<small class="mode-best">BEST ${b.score.toLocaleString()} · ${gradeText(gradeOf(b))}</small>` : ''; };
+    const bestBox = b => `<div class="best">${b ? `<span class="best-rank r-${gradeOf(b).rank}">${gradeOf(b).rank}${markHtml(gradeOf(b).mark)}</span><span class="best-text">BEST <b>${b.score.toLocaleString()}</b>${esc(T.maxCombo)} ${b.combo} · ${b.acc}%${b.fc ? ' · FULL COMBO' : ''}</span>` : `<span class="best-text">BEST — ${esc(T.noRecord)}</span>`}</div>`;
     // The detail panel's head: language and title, with the study link on the right
     const headHtml = (c, title, sub) => `<div class="d-head"><div class="d-titles"><span class="detail-lang"${sub ? '' : ` lang="${c.lang}"`}>${esc(sub || c.name)}</span><h2 class="detail-title">${esc(title)}</h2></div><a class="study-link" href="${c.study}">${esc(T.study)} →</a></div>`;
     // Packs of a course on the wheel
@@ -1183,7 +1200,7 @@
           return card(i, sel, `
           <span class="track-num">${String(i + 1).padStart(2, '0')}</span>
           <span class="track-text"><span class="track-title">${esc(T.stage(sg.n))}</span><span class="track-sub">${topic ? esc(topic) + ' · ' : ''}${esc(T.items(sg.size))}</span></span>
-          ${b ? `<span class="track-best r-${b.rank}" aria-label="Best ${b.rank}">${b.rank}</span>` : ''}
+          ${b ? `<span class="track-best r-${gradeOf(b).rank}" aria-label="Best ${gradeText(gradeOf(b))}">${gradeOf(b).rank}${markHtml(gradeOf(b).mark)}</span>` : ''}
           <span class="bpm song-time">${esc(T.about(estMinutes(c, t, sg.size)))}</span>`);
         }).join('');
         const sg = songs[sel], topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
@@ -1369,7 +1386,7 @@
       bump('combo', run.combo, true);
       bump('perfect', run.perfect, true);
       bump('hold', run.holds);
-      if (run.finished && ['S', 'SS', 'SSS'].includes(run.rank)) bump('rankS', 1);
+      if (run.finished && run.rank === 'S') bump('rankS', 1);
       bump('gold', run.golds);
       if (run.finished && run.song && run.fc) bump('fc', 1);
       store.set(DAILY_KEY, d);
@@ -1413,7 +1430,7 @@
       const diff = (withRush.length ? withRush : withAny).pop() || prefs.diff;
       const b = recs[bestKey(t, diff, 'rush')] || null;
       const target = type === 'combo' ? (b ? Math.max(b.combo + 5, Math.ceil((b.combo * 1.1) / 5) * 5) : 40)
-        : type === 'rank' ? (b ? RANKS[Math.min(RANKS.length - 1, Math.max(RANKS.indexOf('B'), RANKS.indexOf(b.rank) + 1))] : 'B')
+        : type === 'rank' ? (b ? RANKS[Math.min(RANKS.length - 1, Math.max(RANKS.indexOf('B'), rankIdx(b.rank) + 1))] : 'B')
         : (b ? Math.min(100, Math.max(70, (b.acc || 0) + 3)) : 75);
       ch = { date: day, track: t.id, diff, type, target, best: b ? (type === 'combo' ? b.combo : type === 'rank' ? b.rank : b.acc) : null, done: false };
       store.set(CH_KEY, ch);
@@ -1425,7 +1442,7 @@
     function challengeMet(run) {
       const ch = challenge();
       if (!ch || ch.done || !run.finished || run.mode !== 'time' || run.track !== ch.track || run.diff !== ch.diff) return false;
-      const ok = ch.type === 'combo' ? run.combo >= ch.target : ch.type === 'rank' ? RANKS.indexOf(run.rank) >= RANKS.indexOf(ch.target) : run.acc >= ch.target;
+      const ok = ch.type === 'combo' ? run.combo >= ch.target : ch.type === 'rank' ? rankIdx(run.rank) >= rankIdx(ch.target) : run.acc >= ch.target;
       if (!ok) return false;
       ch.done = true; ch.at = new Date().toISOString();
       store.set(CH_KEY, ch);
@@ -1462,13 +1479,14 @@
     }
     // Best rank, longest combo and the play-day streak, from the saved records
     function statsHtml() {
-      let rank = -1, combo = 0;
+      let top = null, combo = 0;
       [BEST_KEY, OLD_BEST_KEY].forEach(k => Object.values(store.get(k) || {}).forEach(r => {
         if (!r) return;
-        rank = Math.max(rank, RANKS.indexOf(r.rank)); combo = Math.max(combo, r.combo || 0);
+        if (gradeNum(gradeOf(r)) > gradeNum(top)) top = gradeOf(r);
+        combo = Math.max(combo, r.combo || 0);
       }));
       const days = playStreak();
-      return `<div class="ast"><b class="${rank >= 0 ? `r-${RANKS[rank]}` : ''}">${rank >= 0 ? RANKS[rank] : '—'}</b><small>${esc(T.statRank)}</small></div>
+      return `<div class="ast"><b class="${top ? `r-${top.rank}` : ''}">${top ? top.rank + markHtml(top.mark) : '—'}</b><small>${esc(T.statRank)}</small></div>
         <div class="ast"><b>${combo || '—'}</b><small>${esc(T.maxCombo)}</small></div>
         <div class="ast"><b>${days ? esc(T.statDaysVal(days)) : '—'}</b><small>${esc(T.statDays)}</small></div>`;
     }
@@ -2488,6 +2506,7 @@
     function rushResolve(grade, n, lane) {
       const ok = grade !== 'MISS', q = n.q;
       G.counts[grade]++; G.total++; tempoTally(grade);
+      G.wTotal = (G.wTotal || 0) + 1; if (ok) G.wRight = (G.wRight || 0) + 1;
       G.points += { PERFECT: 100, GREAT: 80, GOOD: 50, MISS: 0 }[grade];
       const pads = G.pads, pad = lane === null ? null : pads[lane];
       if (ok) {
@@ -2500,7 +2519,8 @@
         buzz(grade === 'PERFECT' ? 14 : 8);
       } else {
         if (G.combo >= 5) shatter(G.combo);
-        G.combo = 0; G.deck.requeue(q.idx); Audio.scratch(); buzz([30, 40, 30]);
+        // (a missed word does not come back in the same run: every word once, so the mark is an honest count)
+        G.combo = 0; Audio.scratch(); buzz([30, 40, 30]);
         if (pad) { pad.classList.add('wrong'); setTimeout(() => pad.classList.remove('wrong'), 600); padFx(lane, false); }
         Field.miss(null);
         const ri = q.opts.indexOf(q.right);
@@ -2635,12 +2655,12 @@
     }
     function renderLiveRank() {
       if (!G.total) return;
-      const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total), G.counts.MISS === 0);
-      if (r === G.rankShown) return;
-      G.rankShown = r;
+      const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total)), m = G.failed ? '' : markOf(G.wRight || 0, G.wTotal || 0);
+      if (r + m === G.rankShown) return;
+      G.rankShown = r + m;
       const el = $('liverank');
       el.className = `live-rank r-${r}`;
-      el.innerHTML = `<small>RANK</small>${r}`;
+      el.innerHTML = `<small>RANK</small><span>${r}${markHtml(m)}</span>`;
     }
     const FEVER_AT = [10, 20, 40, 80];
     const FEVER_NAMES = ['FEVER', 'FEVER ×2', 'SUPER FEVER', 'MAX FEVER'];
@@ -2735,11 +2755,9 @@
     }
     // The combo number breaks into pieces on a miss
     function shatter(num) { Field.shatter(num); }
-    // Ranks from accuracy: SSS (full combo, 95%+), SS 95%+, S 90%+, A 80%+, B 70%+, C 60%+, D below;
-    // F is only for a run whose life ran out
-    function rankOf(acc, fc) {
-      if (fc && acc >= 95) return 'SSS';
-      if (acc >= 95) return 'SS';
+    // Ranks from accuracy: S 90%+, A 80%+, B 70%+, C 60%+, D below (SS and SSS were dropped 2026-11-15: the word
+    // mark says what they tried to); F is only for a run whose life ran out
+    function rankOf(acc) {
       if (acc >= 90) return 'S';
       if (acc >= 80) return 'A';
       if (acc >= 70) return 'B';
@@ -2754,13 +2772,14 @@
       Music.stop();
       const acc = G.total ? Math.round(G.points / G.total) : 0;
       const fc = G.total > 0 && G.counts.MISS === 0;
-      const failed = G.failed, rank = failed ? 'F' : rankOf(acc, fc);
+      const failed = G.failed, rank = failed ? 'F' : rankOf(acc);
+      const wRight = G.wRight || 0, wTotal = G.wTotal || 0, mark = failed || stopped ? '' : markOf(wRight, wTotal);
       // Records count finished runs only (an all-cards run stopped early doesn't), and never a run whose life ran out
       const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (timed(G.mode) && G.allBoxes));
       const recMode = G.song ? songMode(G.song) + 'r' : recKey(G.mode);
       const prev = getBest(G.t, G.diff, recMode);
       if (timed(G.mode)) while (G.curve.length < 12) G.curve.push(G.score);
-      const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
+      const isNew = counted && saveBest(G.t, G.diff, recMode, { score: G.score, rank, mark: timed(G.mode) ? '' : mark, acc, combo: G.maxCombo, fc, curve: timed(G.mode) ? G.curve : undefined });
       const songs = songsOf(G.c, G.t);
       // After a lane rush: the average tap offset (median is steadier, but the mean of 5+ hits is what players read
       // as "late by n"), rounded to 5 ms, with a button that sets it as the offset
@@ -2779,11 +2798,11 @@
       $('result').hidden = false;
       $('result').innerHTML = `<div class="result-card">
         <span class="result-track">${esc(pick(G.t.name))} · ${esc(G.song ? T.stage(G.song.n) : G.mode === 'time' ? T.modeTime : T.modeAll)} · <span class="dtag ${G.diff}">${G.diff}</span> ${G.bpm} BPM</span>
-        ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${rank}">${rank}</div>`}
+        ${stopped ? `<div class="rank stopped">${esc(T.stopped)}</div>` : failed ? `<div class="rank stopped failed">${esc(T.failed)}</div>` : `<div class="rank ${rank}" aria-label="Rank ${gradeText({ rank, mark })}">${rank}${markHtml(mark)}</div>`}
         <div class="result-score" id="rscore" data-to="${G.score}">${G.score.toLocaleString()}</div>
         ${fc && counted ? '<span class="fc">FULL COMBO!</span>' : ''}
         ${isNew ? '<span class="newrec">NEW RECORD!</span>' : ''}
-        ${counted && prev ? `<p class="vs-best ${G.score >= prev.score ? 'up' : 'down'}">${esc(T.vsBest(G.score - prev.score))} · BEST ${Math.max(prev.score, G.score).toLocaleString()}</p>` : !counted && prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${prev.rank}</p>` : ''}
+        ${counted && prev ? `<p class="vs-best ${G.score >= prev.score ? 'up' : 'down'}">${esc(T.vsBest(G.score - prev.score))} · BEST ${Math.max(prev.score, G.score).toLocaleString()}</p>` : !counted && prev ? `<p class="result-note">BEST ${prev.score.toLocaleString()} · ${gradeText(gradeOf(prev))}</p>` : ''}
         <div class="breakdown">${['PERFECT', 'GREAT', 'GOOD', 'MISS'].map(g => `<div class="bd-row ${g}"><span>${g}</span><i style="--w:${G.total ? Math.round((G.counts[g] / G.total) * 100) : 0}%"></i><b>${G.counts[g]}</b></div>`).join('')}</div>
         ${stopped ? `<p class="result-note">${esc(T.stoppedAt(G.deck.done, G.deck.total))}</p>` : failed ? `<p class="result-note">${esc(T.failedNote)}</p>` : ''}
         ${xpHtml}
@@ -2791,7 +2810,7 @@
         <div class="stats">
           <div class="stat"><b>${G.maxCombo}</b><span>${esc(T.maxCombo)}</span></div>
           <div class="stat"><b>${acc}%</b><span>${esc(T.accuracy)}</span></div>
-          <div class="stat"><b>${G.total}</b><span>${esc(T.cards)}</span></div>
+          <div class="stat"><b>${wRight}/${wTotal}</b><span>${esc(T.wordsStat)}</span></div>
         </div>
         ${nextSong && counted ? `<button type="button" class="again" id="next-stage">${esc(T.nextStage(nextSong.n))}<small>ENTER</small></button>` : ''}
         <button type="button" class="${nextSong && counted ? 'again-2' : 'again'}" id="again">${esc(T.playAgain)}<small>SPACE</small></button>
@@ -2799,7 +2818,7 @@
       </div>`;
       ($('next-stage') || $('again')).focus({ preventScroll: true });
       notePackCleared(G.c, G.t);
-      resultFx(stopped ? null : rank, isNew);
+      resultFx(stopped ? null : rank === 'S' && mark === '+' ? 'S+' : rank, isNew);
       // Today's challenge cleared: a banner, a fanfare and confetti on top of the result
       if (aw && aw.ch) setTimeout(() => { if ($('result').hidden) return; milestoneIn($('result'), 'CHALLENGE CLEAR!'); Audio.milestone(); confetti(); }, prefs.calm ? 0 : 1300);
       lobbyMusic();
