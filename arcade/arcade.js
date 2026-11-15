@@ -279,7 +279,7 @@
     const textsFor = l => Object.assign({}, I18N.ui[l], GAME_EN);
     let T = textsFor(lang);
     const reducedMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'NORMAL', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
+    const prefs = Object.assign({ sound: true, music: true, calm: reducedMotion, diff: 'EASY', mode: 'time', life: 'go' }, store.get(PREFS_KEY) || {});
     // Music is on by default (it starts on the first tap or key press, since browsers allow no sound before
     // one); turning it off is remembered
     if (!['time', 'all'].includes(prefs.mode)) prefs.mode = 'time';
@@ -969,12 +969,12 @@
     // In the 60-second mode the deck reshuffles when it runs out; in the all-cards mode the round ends.
     // ---------- Words to learn: what the arcade tells the learning mode (shared/app.js: ToyboxApp.learn) ----------
     // A word of a word pack is the same item as in its part of a study app: learnIdOf gives that part and the item's
-    // key there (Chinese: the word itself; the sentences app: s<n>, counted through the kind). Only on EASY and
-    // NORMAL (owner: on HARD and EXTREME one misses words one knows), and only for packs a study app can open
+    // key there (Chinese: the word itself; the sentences app: s<n>, counted through the kind). Only on EASY
+    // (owner: at the faster difficulties one misses words one knows), and only for packs a study app can open
     // with ?learn=1 (Chinese words, idioms and expressions; the word packs of the other courses)
     let wordSrc = null;
     const unesc = h => String(h).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
-    const LEARN_DIFFS = ['EASY', 'NORMAL'];
+    const MARK_DIFF = 'EASY', LEARN_DIFFS = [MARK_DIFF];
     function learnIdOf(t, data, row) {
       const find = (kinds, rowsOf, name, keyOf) => {
         for (const k of kinds) {
@@ -1053,6 +1053,10 @@
     // in between. Shown together like school grades (S+, A, B-). The mark outranks the rank: B+ is above a plain A,
     // because knowing every word is the point. A stage (and an all-cards run) keeps its best grade, so a "+" once
     // won stays; a 60-second run draws different words each time, so it shows its mark and keeps only its rank
+    // The mark is won on EASY only (owner, 2026-11-15): there the rhythm asks least, so a miss is a word not known.
+    // Everyone has a reason to play EASY first and get the "+"; NORMAL, HARD and EXTREME are then stacked on top for
+    // their ranks (the stage list shows the four as a ladder). The same goes for the words to learn (LEARN_DIFFS)
+    // (MARK_DIFF itself is declared further up, beside LEARN_DIFFS)
     const RANKS = ['F', 'D', 'C', 'B', 'A', 'S'], MARKS = ['-', '', '+'], MARK_MINUS = 80;
     const rankIdx = r => RANKS.indexOf(/^S/.test(r || '') ? 'S' : r); // (records and challenges made when SS and SSS existed)
     const markOf = (right, total) => (!total ? '' : right === total ? '+' : right / total * 100 < MARK_MINUS ? '-' : '');
@@ -1252,12 +1256,14 @@
         const sel = Math.min(view.song, songs.length - 1);
         view.song = sel;
         $('wheel').innerHTML = songs.map((sg, i) => {
-          const b = stageBest(t, prefs.diff, sg);
+          // The ladder: the stage's best at each difficulty, EASY first (with its word mark), the chosen one ringed
+          const lad = DIFF_IDS.map(d => { const g = gradeOf(stageBest(t, d, sg)); return `<i class="lad-p ${d}${g ? ` on r-${g.rank}` : ''}${d === prefs.diff ? ' cur' : ''}">${g ? g.rank + markHtml(g.mark) : d === 'EXTREME' ? 'X' : d[0]}</i>`; }).join('');
+          const ladLabel = DIFF_IDS.map(d => `${d} ${gradeText(gradeOf(stageBest(t, d, sg))) || '—'}`).join(', ');
           const topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
           return card(i, sel, `
           <span class="track-num">${String(i + 1).padStart(2, '0')}</span>
           <span class="track-text"><span class="track-title">${esc(T.stage(sg.n))}</span><span class="track-sub">${topic ? esc(topic) + ' · ' : ''}${esc(T.items(sg.size))}</span></span>
-          ${b ? `<span class="track-best r-${gradeOf(b).rank}" aria-label="Best ${gradeText(gradeOf(b))}">${gradeOf(b).rank}${markHtml(gradeOf(b).mark)}</span>` : ''}
+          <span class="ladder" role="img" aria-label="${esc(ladLabel)}">${lad}</span>
           <span class="bpm song-time">${esc(T.about(estMinutes(c, t, sg.size)))}</span>`);
         }).join('');
         const sg = songs[sel], topic = sg.title ? pick(sg.title) : topicName(t, sg.topic);
@@ -2714,7 +2720,7 @@
     }
     function renderLiveRank() {
       if (!G.total) return;
-      const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total)), m = G.failed ? '' : markOf(G.wRight || 0, G.wTotal || 0);
+      const r = G.failed ? 'F' : rankOf(Math.round(G.points / G.total)), m = G.failed || G.diff !== MARK_DIFF ? '' : markOf(G.wRight || 0, G.wTotal || 0);
       if (r + m === G.rankShown) return;
       G.rankShown = r + m;
       const el = $('liverank');
@@ -2832,7 +2838,7 @@
       const acc = G.total ? Math.round(G.points / G.total) : 0;
       const fc = G.total > 0 && G.counts.MISS === 0;
       const failed = G.failed, rank = failed ? 'F' : rankOf(acc);
-      const wRight = G.wRight || 0, wTotal = G.wTotal || 0, mark = failed || stopped ? '' : markOf(wRight, wTotal);
+      const wRight = G.wRight || 0, wTotal = G.wTotal || 0, mark = failed || stopped || G.diff !== MARK_DIFF ? '' : markOf(wRight, wTotal);
       // Records count finished runs only (an all-cards run stopped early doesn't), and never a run whose life ran out
       const counted = !stopped && !failed && G.total > 0 && (G.t.kind !== 'mine' || (timed(G.mode) && G.allBoxes));
       const recMode = G.song ? songMode(G.song) + 'r' : recKey(G.mode);
