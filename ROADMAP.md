@@ -1061,6 +1061,16 @@ words. Later, with many users, a community.
   and the right progress, nothing saved on opening; practising the listed words to the end saves only them as
   mastered, clears them from the list, puts them in the review and shows the way back to the stage (both study
   apps); a HARD run notes nothing. Not tried by a person or on a real phone.
+- **Step 3, live: EASY is where the words are judged** (owner, 2026-11-15: "record on EASY only, so everyone plays
+  EASY; get the + there first, then stack the others if one wants"). The word mark (+ / −) is given on EASY only,
+  and so are the words to learn (`MARK_DIFF`, `LEARN_DIFFS`): there the rhythm asks least, so a miss is a word not
+  known. NORMAL, HARD and EXTREME give their rank alone. The stage list shows each stage's ladder: its best at
+  EASY (with the mark), NORMAL, HARD, EXTREME side by side, the chosen difficulty underlined (in place of the
+  stage's time estimate, which the panel under the list still shows). New players start on EASY (the default
+  difficulty was NORMAL); a saved choice is kept. Marks won on other difficulties in the one day before this stay
+  in their records. Checked in Chromium: ladder "S+ A H B" / "B− N H X" at 390 and 320 px without overflow; a mixed
+  60-second run on EASY shows its mark live and lists its 2 missed words, the same on NORMAL shows a rank alone and
+  notes nothing.
 - **Next (agreed, not built):** a stage without a "+" offers its words to learn from the stage list too; a stage's
   "+" marks its part as known in the learning mode; the list of words to learn shown on Today and Learn; the list
   in the backup file.

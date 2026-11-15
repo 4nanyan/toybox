@@ -169,6 +169,16 @@
     .best-rank { font-size: 30px; font-weight: 900; font-style: italic; min-width: 52px; text-align: center; }
     .best-text { display: grid; gap: 2px; font-size: 13px; color: var(--text-2); font-weight: 700; }
     .best-text b { color: var(--text); font-size: 18px; font-variant-numeric: tabular-nums; }
+    /* A stage's ladder: its best at EASY, NORMAL, HARD and EXTREME side by side. Not played: the difficulty's letter,
+       dim. Played: the rank in its colour (EASY with its word mark). The chosen difficulty is underlined */
+    .ladder { flex: none; display: inline-flex; gap: 3px; }
+    .lad-p { min-width: 22px; height: 24px; padding: 0 3px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; border-radius: 7px; font-style: italic; font-weight: 900; font-size: 13px; color: var(--text-2); opacity: 0.35; box-shadow: inset 0 0 0 1px var(--line); }
+    .lad-p.on { opacity: 1; background: var(--bg-2); box-shadow: none; }
+    .lad-p.cur { box-shadow: inset 0 -2px 0 var(--neon); }
+    .lad-p.on.cur { box-shadow: inset 0 -2px 0 var(--neon); }
+    .lad-p .mk { font-size: 0.72em; margin-left: 1px; vertical-align: baseline; line-height: 1; transform: translateY(-4px); }
+    /* (the ladder takes the place of the stage's time estimate, which the panel under the list still shows) */
+    .track .song-time { display: none; }
     .track-best { flex: none; font-weight: 900; font-style: italic; font-size: 15px; min-width: 30px; text-align: center; }
     /* Words to learn, on the result: the words missed (EASY and NORMAL), each with a × to take it off, and the way to
        the study app that teaches just these */
@@ -869,9 +879,9 @@
 
   <section class="result" id="result" hidden aria-live="polite"></section>
 
-  <script src="i18n.js?v=2026-11-15.1"></script>
+  <script src="i18n.js?v=2026-11-15.2"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-15.1"></script>
+  <script src="../shared/app.js?v=2026-11-15.2"></script>
   <script>
     // Kept in the page, not in arcade.js: the data versions change with every content update and the pack sizes are
     // written by arcade/tools/build_packs.js; arcade.js reads both (top-level consts are shared between scripts)
@@ -922,6 +932,6 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="arcade.js?v=2026-11-15.2"></script>
+  <script src="arcade.js?v=2026-11-15.3"></script>
 </body>
 </html>
