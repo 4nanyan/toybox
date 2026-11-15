@@ -35,6 +35,10 @@ This repository is public. Never put personal or sensitive information in it:
   deleted: files, saved progress and review boxes stay). Do not build new parts of those kinds, and no idiom-only
   or work-only steps. Exam names (HSK, JLPT, TOPIK, CEFR letters) stay as names of word sets; sets by word frequency
   may be added beside them. Ids and storage keys of live steps never change. Plan and reasons in ROADMAP.md.
+- Chinese is the course done in full (owner, 2026-11-15): its words are the official HSK list and it gets the new
+  work (HSK 7-9 words next). The other five courses stay, with less weight: no large new content for them, and each
+  level page says plainly that its words are a selection, not an official list (`basisNote` in shared/toybox.js).
+  A course may carry an exam's name as "the official list" only when its words are that list.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.

@@ -1148,3 +1148,5 @@ main.review-hub .review-card { margin-top: 4px; }
 /* The drawn glyph fills its whole square (a letter leaves room above itself), so the big faint one sits lower and
    a little smaller to stay inside the banner */
 .banner-glyph .glyph-svg { transform: translateY(16%) scale(0.84); }
+/* Where a level's words come from: one quiet line under its description */
+.banner-note { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--text-2); }
