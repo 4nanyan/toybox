@@ -309,8 +309,14 @@
             } else master.connect(comp).connect(this.ctx.destination);
             this.out = master;
             // The music has its own path, so hits and misses never push it down through the compressor
+            // (through its own compressor, so the stacked voices of a drop do not clip; `pump` carries everything
+            // but the drums and is ducked on each kick: see Music.voices)
             this.musicOut = this.ctx.createGain(); this.musicOut.gain.value = 0.8;
-            this.musicOut.connect(this.ctx.destination);
+            const mc = this.ctx.createDynamicsCompressor(); mc.threshold.value = -12; mc.ratio.value = 8; mc.attack.value = 0.004; mc.release.value = 0.12;
+            // (the compressor adds make-up gain; the trim after it leaves headroom for the hit sounds: 0.75 is a choice)
+            const trim = this.ctx.createGain(); trim.gain.value = 0.75;
+            this.musicOut.connect(mc).connect(trim).connect(this.ctx.destination);
+            this.pump = this.ctx.createGain(); this.pump.connect(this.musicOut);
             const len = this.ctx.sampleRate * 0.5;
             this.noiseBuf = this.ctx.createBuffer(1, len, this.ctx.sampleRate);
             const d = this.noiseBuf.getChannelData(0);
@@ -363,6 +369,9 @@
         if (lane != null && G && G.start) {
           const tones = Music.tonesAt(barAt(at || performance.now()));
           freq = (lane < tones.length ? tones[lane] : tones[lane - tones.length] * 2) * 2;
+          // a short thump under the note, so a hit lands like a drum
+          const o = this.ctx.createOscillator(); o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(80, t + 0.05);
+          this.env(o, t, 0.22, 0.07); o.start(t); o.stop(t + 0.09);
         }
         (HITS[document.body.dataset.theme] || HITS.neon)(this, t, freq);
       },
@@ -421,6 +430,40 @@
         o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(55, t + 0.12);
         this.env(o, t, vol, 0.15); o.start(t); o.stop(t + 0.17);
         this.noise(t, 0.015, vol * 0.4, 'bandpass', 1800);
+      },
+      // Club drums and synths for the game's music (Music.voices)
+      // Kick: a sine falling fast from 160 to 45 Hz for the body, a short knock higher up (what a phone speaker can
+      // play of a kick) and a click
+      clubKick(t, vol) {
+        const c = this.ctx, o = c.createOscillator();
+        o.frequency.setValueAtTime(160, t); o.frequency.exponentialRampToValueAtTime(45, t + 0.11);
+        this.env(o, t, vol, 0.24); o.start(t); o.stop(t + 0.26);
+        const k = c.createOscillator(); k.type = 'triangle';
+        k.frequency.setValueAtTime(320, t); k.frequency.exponentialRampToValueAtTime(110, t + 0.04);
+        this.env(k, t, vol * 0.45, 0.06); k.start(t); k.stop(t + 0.08);
+        this.noise(t, 0.012, vol * 0.3, 'highpass', 3000);
+      },
+      // Clap: three quick bursts and a tail
+      clap(t, vol) {
+        [0, 0.011, 0.023].forEach(d => this.noise(t + d, 0.02, vol * 0.7, 'bandpass', 1300));
+        this.noise(t + 0.03, 0.14, vol, 'bandpass', 1500);
+      },
+      // Riser: noise swept upward, growing louder, cut off at its end
+      riser(t, len, vol) {
+        const c = this.ctx, src = c.createBufferSource(); src.buffer = this.noiseBuf; src.loop = true;
+        const f = c.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 2; f.frequency.setValueAtTime(400, t); f.frequency.exponentialRampToValueAtTime(10000, t + len);
+        const g = c.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + len); g.gain.exponentialRampToValueAtTime(0.0001, t + len + 0.03);
+        src.connect(f).connect(g).connect(this.out); src.start(t); src.stop(t + len + 0.05);
+      },
+      // Supersaw stab: each chord tone as three saws a few cents apart, through a filter that closes as it rings
+      supersaw(tones, t, dur, vol) {
+        const c = this.ctx, f = c.createBiquadFilter(); f.type = 'lowpass'; f.Q.value = 1.2;
+        f.frequency.setValueAtTime(5200, t); f.frequency.exponentialRampToValueAtTime(900, t + dur);
+        this.env(f, t, vol, dur);
+        tones.slice(0, 3).forEach(fq => [-9, 0, 9].forEach(cents => {
+          const o = c.createOscillator(); o.type = 'sawtooth'; o.frequency.value = fq; o.detune.value = cents;
+          o.connect(f); o.start(t); o.stop(t + dur + 0.02);
+        }));
       },
       // Fever level-up: a rising sweep with a shimmer, higher for each level
       feverUp(lvl) {
@@ -508,6 +551,7 @@
     };
     // Keys a pack can be in, in semitones from A minor: small steps keep the bass where speakers can play it
     const KEYS = [0, 2, -2, 3, -3, 5, -4];
+    const CLUB_STAB = 'x..x..x...x..x..';
     const styleOf = () => STYLES[document.body.dataset.theme] || STYLES.neon;
     // Song form of a round (the music and the chart both follow it): sections of SEC_BARS bars (one turn of the
     // chord loop) in the cycle verse, build, chorus. The chart is thinner in a verse, grows through a build and is
@@ -583,6 +627,7 @@
         this.stop();
         if (!prefs.music || !Audio.ctx || Audio.ctx.state !== 'running') return;
         this.bpm = bpm; this.mode = mode; this.step = step || 0; this.fever = 0;
+        if (Audio.pump) { Audio.pump.gain.cancelScheduledValues(0); Audio.pump.gain.setValueAtTime(1, Audio.ctx.currentTime); }
         this.next = at || Audio.ctx.currentTime + 0.06;
         this.timer = setInterval(() => this.schedule(), 25);
         this.schedule();
@@ -614,6 +659,7 @@
           if (L.echo) A.tone(f, t + six * 3, six * len, vol * 0.4, L.type, L.lp);
         };
         const stab = (vol, oct) => tones.forEach(f => A.tone(f * oct, t, six * (L.stab || 1), vol * 0.6, L.type, L.lp));
+        if (this.mode === 'game') A.out = A.pump;
         if (S.pad && pos === 0 && (this.mode !== 'game' || this.layer >= 2)) tones.forEach(f => A.tone(f / 2, t0, six * 15, S.pad, 'sine'));
         if (this.mode !== 'game') {
           if (pos === 0 || pos === 8) A.kickAt(t0, 0.28);
@@ -624,57 +670,86 @@
           else if (L.pat[pos] === 's') stab(0.035, 1);
           return;
         }
-        // EASY: beat, backbeat and quarter notes only. NORMAL: the style's full patterns. HARD: extra bass
-        // notes and a drum fill every 4 bars. EXTREME: sixteenth hats, a busier arpeggio, a crash every 8
-        // bars and a longer fill before it. Fever adds offbeat hats and lifts the lead an octave.
-        // The song form (see SEC_BARS): a drum roll through the last half bar of a build, a crash on the first
-        // beat of a chorus and a busier lead through it. The layers follow the play (see LAYER_RUN)
-        const lv = this.level, F = this.fever, sec = sectionOf(bar), ly = this.layer, chorus = sec.kind === 'chorus';
-        const fill = (lv >= 2 && bar % 4 === 3 && pos >= 12) || (lv >= 3 && bar % 8 === 7 && pos >= 8) || (sec.kind === 'build' && sec.bar === SEC_BARS - 1 && pos >= 8);
-        if (pos % 4 === 0 || (lv >= 1 && S.kick[pos] === 'x')) A.kickAt(t0, 0.5);
-        // A tempo change at the next section: a riser (up) or a falling sweep (down) through the last half bar, and
-        // a crash or a low boom on the first beat at the new tempo
-        if (sec.bar === SEC_BARS - 1 && pos === 8) {
+        // ---- In a round: a club track (2026-11-16, owner: EDM, the feel of a club) ----
+        // Four on the floor with a hard kick. Everything but the drums goes through the pump, whose gain dips on
+        // each kick and swells back (the sound of side-chain compression). A clap on 2 and 4, a hat on the
+        // off-beat. The song form (SEC_BARS) is a club arrangement: the verse is the groove; the build takes the
+        // kick away, rolls the snare from eighths to sixteenths under a rising noise sweep and stops dead for one
+        // beat; the chorus is the drop: a crash and a sub boom, detuned saws stabbing the chords, an off-beat bass
+        // and the lead an octave up. The layers still follow the play (LAYER_RUN: drums, then bass, then chords
+        // and lead) and the theme still gives the chords and the timbres. The difficulty adds detail (EASY has no
+        // sixteenth hats and no octave bass)
+        const lv = this.level, F = this.fever, sec = sectionOf(bar), ly = this.layer;
+        const chorus = sec.kind === 'chorus', build = sec.kind === 'build', last = sec.bar === SEC_BARS - 1, pre = sec.bar === SEC_BARS - 2;
+        const gap = build && last && pos >= 12; // the beat of silence before the drop
+        const drums = fn => { const o = A.out; A.out = A.musicOut; try { fn(); } finally { A.out = o; } };
+        A.out = A.pump;
+        // Kick: every beat; the build thins it out (one a bar in its third bar, none in its last)
+        if (pos % 4 === 0 && !(build && last) && !(build && pre && pos !== 0)) {
+          drums(() => A.clubKick(t0, chorus ? 0.95 : 0.8));
+          const g = A.pump.gain;
+          g.cancelScheduledValues(t0); g.setValueAtTime(chorus ? 0.22 : 0.45, t0); g.linearRampToValueAtTime(1, t0 + six * 3);
+        }
+        if (gap && pos === 12) { const g = A.pump.gain; g.cancelScheduledValues(t0); g.setValueAtTime(1, t0); g.linearRampToValueAtTime(0.0001, t0 + six * 0.5); g.setValueAtTime(1, t0 + six * 4); }
+        // Snare: a clap on 2 and 4; through the build's last two bars a roll, eighths then sixteenths, growing
+        const roll = build && ((pre && pos >= 8 && pos % 2 === 0) || (last && !gap));
+        if (roll) drums(() => A.noise(t0, 0.06, 0.1 + 0.14 * ((pre ? pos - 8 : 8 + pos) / 20), 'bandpass', 1600 + 40 * pos));
+        else if ((pos === 4 || pos === 12) && !(build && last)) drums(() => A.clap(t0, S.snare ? 0.2 : 0.26));
+        if (build && last && pos === 0) drums(() => A.riser(t0, six * 12, 0.16));
+        // The drop: a crash and a sub boom on the chorus's first beat
+        if (chorus && sec.bar === 0 && pos === 0 && i > 0) drums(() => { A.noise(t0, 0.9, 0.13, 'highpass', 4500); A.tone(root, t0, six * 6, 0.3, 'sine'); A.tone(root * 2, t0, six * 4, 0.1, 'triangle'); });
+        // A tempo change at the next section: a riser (up; the build has its own) or a falling sweep (down) through
+        // the last half bar, and a crash or a low boom on the first beat at the new tempo
+        if (last && pos === 8) {
           const turn = tempoTurn((bar + 1) * 4), len = six * 8;
-          if (turn > 0) {
-            const src = A.ctx.createBufferSource(); src.buffer = A.noiseBuf; src.loop = true;
-            const f = A.ctx.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 2; f.frequency.setValueAtTime(500, t0); f.frequency.exponentialRampToValueAtTime(9000, t0 + len);
-            const gn = A.ctx.createGain(); gn.gain.setValueAtTime(0.0001, t0); gn.gain.exponentialRampToValueAtTime(0.2, t0 + len); gn.gain.exponentialRampToValueAtTime(0.0001, t0 + len + 0.05);
-            src.connect(f).connect(gn).connect(A.out); src.start(t0); src.stop(t0 + len + 0.08);
-          }
-          else if (turn < 0) {
+          if (turn > 0 && !build) drums(() => A.riser(t0, len, 0.2));
+          else if (turn < 0) drums(() => {
             const o = A.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(880, t0); o.frequency.exponentialRampToValueAtTime(110, t0 + len);
             const f = A.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(3000, t0); f.frequency.exponentialRampToValueAtTime(300, t0 + len);
             o.connect(f); A.env(f, t0, 0.09, len); o.start(t0); o.stop(t0 + len + 0.02);
+          });
+        }
+        if (sec.bar === 0 && pos === 0 && i > 0 && !chorus) {
+          const turn = tempoTurn(bar * 4);
+          if (turn > 0) drums(() => A.noise(t0, 0.8, 0.12, 'highpass', 4500));
+          else if (turn < 0) drums(() => A.tone(55 * Math.pow(2, k.shift / 12), t0, six * 8, 0.2, 'sine'));
+        }
+        // Hats: the off-beat (open in the chorus), sixteenth ghosts where there is drive, the style's own in between
+        const hv = S.hatVol || 0.09;
+        if (!gap) {
+          if (pos % 4 === 2) drums(() => A.noise(t0, chorus ? 0.1 : 0.05, hv * (chorus ? 1.1 : 0.9), 'highpass', chorus ? 6000 : 7000));
+          else if (lv >= 1 && pos % 2 === 1 && (chorus || lv >= 3 || F)) drums(() => A.noise(t0, 0.02, hv * 0.5, 'highpass', 8500));
+          else if (lv >= 1 && pos % 4 !== 0 && S.hat[pos] !== '.') drums(() => A.noise(t0, 0.03, hv * 0.7, 'highpass', 7500));
+        }
+        // Bass: the style's line in the verse and the build; in the chorus the off-beat bass of a club track (the
+        // note sits between the kicks, where the pump lets it through)
+        if (ly >= 1 && !gap) {
+          const B = S.bass;
+          if (chorus) {
+            if (pos % 4 === 2 || (lv >= 2 && pos % 4 === 3)) { const f = root * (pos % 4 === 3 ? 2 : 1); A.tone(f, t0, six * 1.5, B.vol * 1.15, 'sawtooth', 650); A.tone(f * 2, t0, six * 1.2, 0.08, 'sine'); }
+          } else if (!(build && last)) {
+            let bc = lv === 0 ? (pos % 4 === 0 ? 'r' : '.') : B.pat[pos];
+            if (lv >= 2 && bc === '.' && (pos === 7 || pos === 15)) bc = 'o';
+            if (bc !== '.') { const f = root * (bc === 'o' ? 2 : 1); A.tone(f, t, six * B.len, B.vol, B.type, B.lp); A.tone(f * 2, t, six * B.len * 0.75, 0.07, 'sine'); }
           }
         }
-        if (sec.bar === 0 && pos === 0 && i > 0) {
-          const turn = tempoTurn(bar * 4);
-          if (turn > 0) A.noise(t0, 0.8, 0.12, 'highpass', 4500);
-          else if (turn < 0) { A.kickAt(t0, 0.7); A.tone(55 * Math.pow(2, k.shift / 12), t0, six * 8, 0.2, 'sine'); }
+        // Chords and lead: the style's pattern in the verse; an arpeggio that climbs through the build; in the
+        // chorus the supersaw stabs (CLUB_STAB: 3 + 3 + 4 + 3 + 3 sixteenths) with the lead on top
+        if (ly >= 2 && !gap) {
+          const oct = F || chorus ? 2 : 1;
+          if (chorus) {
+            if (CLUB_STAB[pos] === 'x') A.supersaw(tones, t0, six * 1.6, 0.03);
+            if (lv >= 1 ? pos % 2 === 0 : pos % 4 === 0) arp(i >> 1, L.vol * 0.8, oct, Math.min(L.len, 0.9));
+          } else if (build) {
+            if (pos % 2 === 0 && !(last && pos >= 8)) arp(i >> 1, L.vol * (0.5 + 0.5 * (sec.bar * 16 + pos) / (SEC_BARS * 16)), last ? 2 : 1, 0.8);
+          } else {
+            let lc = lv === 0 ? (pos % 4 === 0 ? 'a' : '.') : L.pat[pos];
+            if (lc === '.' && (lv >= 3 || F >= 2)) lc = 'g';
+            if (lc === 'a') arp(i >> 1, L.vol, oct, L.len);
+            else if (lc === 's') stab(L.vol, oct);
+            else if (lc === 'g') arp((i >> 1) + 1, L.vol * 0.6, oct, Math.min(L.len, 0.9));
+          }
         }
-        if (fill) A.noise(t0, 0.07, 0.1 + 0.012 * (pos - 8), 'bandpass', 1400 + 60 * pos);
-        else if (pos === 4 || pos === 12) A.noise(t0, 0.09, S.snare || 0.22, 'bandpass', 1500);
-        if (((lv >= 3 && bar % 8 === 0) || (chorus && sec.bar === 0)) && pos === 0 && i > 0) A.noise(t0, 0.6, 0.09, 'highpass', 5000);
-        const hv = S.hatVol || 0.09;
-        let hc = lv === 0 ? (pos % 4 === 2 ? 'x' : '.') : S.hat[pos];
-        if (hc === '.' && (lv >= 3 || (F && pos % 2))) hc = 'g';
-        if (hc === 'x') A.noise(t0, 0.03, hv, 'highpass', 7000);
-        else if (hc === 'o') A.noise(t0, 0.09, hv * 0.8, 'highpass', 6000);
-        else if (hc === 'g') A.noise(t0, 0.02, hv * 0.6, 'highpass', 8000);
-        let bc = lv === 0 ? (pos % 4 === 0 ? 'r' : '.') : S.bass.pat[pos];
-        if (lv >= 2 && bc === '.' && (pos === 7 || pos === 15)) bc = 'o';
-        if (bc !== '.' && ly >= 1) {
-          const f = root * (bc === 'o' ? 2 : 1), B = S.bass;
-          A.tone(f, t, six * B.len, B.vol, B.type, B.lp); A.tone(f * 2, t, six * B.len * 0.75, 0.07, 'sine');
-        }
-        let lc = lv === 0 ? (pos % 4 === 0 ? 'a' : '.') : L.pat[pos];
-        if (lc === '.' && (lv >= 3 || F >= 2 || (chorus && pos % 2 === 0))) lc = 'g';
-        const oct = F ? 2 : 1;
-        if (ly < 2) lc = '.';
-        if (lc === 'a') arp(i >> 1, L.vol, oct, L.len);
-        else if (lc === 's') stab(L.vol, oct);
-        else if (lc === 'g') arp((i >> 1) + 1, L.vol * 0.6, oct, Math.min(L.len, 0.9));
       }
     };
     // Each theme's hit sound: a different timbre, always with the same instant attack, so timing feels
@@ -2581,6 +2656,7 @@
         if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); padFx(lane, true); }
         Field.hit(lane, grade, 'q', G.fever);
+        if (grade === 'PERFECT' && !Field.quiet()) kick($('stage'), 'punch');
         buzz(grade === 'PERFECT' ? 14 : 8);
       } else {
         if (G.combo >= 5) shatter(G.combo);
@@ -2631,7 +2707,10 @@
       bump: [[{ transform: 'scale(1.35)' }, { transform: 'scale(1)' }], { duration: 180, easing: 'ease-out' }],
       lifeGain: [[{ filter: 'brightness(1)' }, { filter: 'brightness(1.6)', offset: 0.4 }, { filter: 'brightness(1)' }], { duration: 450, easing: 'ease-out' }],
       glow: [[{ opacity: 1 }, { opacity: 0 }], { duration: 280, easing: 'ease-out' }],
-      glowCalm: [[{ opacity: 0.4 }, { opacity: 0 }], { duration: 320, easing: 'ease-out' }]
+      glowCalm: [[{ opacity: 0.4 }, { opacity: 0 }], { duration: 320, easing: 'ease-out' }],
+      // the whole field dips a little, like a kick, when a word is answered right on time (a shift, not a scale: the
+      // field never grows wider than the screen)
+      punch: [[{ transform: 'translateY(4px)' }, { transform: 'translateY(0)' }], { duration: 130, easing: 'ease-out' }]
     };
     const kicked = new WeakMap();
     // Stops the element's running one-shot animation and, with a name, starts that one

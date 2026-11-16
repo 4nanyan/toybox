@@ -784,6 +784,27 @@ build up.
   the very moment a question landed, with the bot's press dropped); pause from the header, speed changed
   twice, resume, no missed note by the bot; the settings row in ja; six-language UI run. Not tried on a real phone.
 
+### The round's music as a club track (2026-11-16, UTC; live)
+
+Owner: the music should feel like EDM, like a club, and playing should give a rush. The in-game music
+(`Music.voices`, game branch) is rewritten; the lobby's soft loop, the themes' chords and timbres, the layers that
+follow the play, the song form and the tempo map are unchanged.
+
+- Four on the floor with a harder kick (`Audio.clubKick`), a clap on 2 and 4 (`Audio.clap`), an off-beat hat.
+- Pump: everything but the drums goes through one gain (`Audio.pump`) that dips on each kick and swells back, the
+  sound of side-chain compression.
+- Build (the middle section): the kick thins out and stops, the snare rolls from eighths to sixteenths under a
+  rising noise sweep (`Audio.riser`), then one beat of silence.
+- Drop (the chorus): a crash and a sub boom, detuned-saw chord stabs (`Audio.supersaw`, pattern `CLUB_STAB`), an
+  off-beat bass, the lead an octave up.
+- The music path has its own compressor and a trim after it (0.75, a choice: headroom for the hit sounds).
+- Feel: a hit carries a short thump under its chord tone; a word answered PERFECT dips the field 4 px for 130 ms
+  (`KF.punch`; not in calm mode). Both values are choices, not measured optima.
+- Checked: offline renders of all six themes (no sample over full scale; the build is quieter than the verse and
+  the chorus louder; silence in the gap), three full bot rounds without errors, main-thread time per second the
+  same as before (Chromium, 4x CPU slowdown). Not checked: how it sounds (rendered WAVs go to the owner), a real
+  phone's speaker, the audio thread's load on a real phone, Safari.
+
 ### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
 Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
 game, a stage would play the same pattern every time, so practice pays off:
