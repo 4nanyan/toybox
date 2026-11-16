@@ -36,14 +36,15 @@
   const GRACE = 0.12;
   const COMBO_CALLS = [50, 100, 200, 300, 500];
   // EASY's answer zone: the last beats before a word lands, where any tap is an answer (chart.js keeps them clear)
-  const ZONE = ARC.chart.LAST.EASY;
+  const ZONE = ARC.chart.ANSWER_ZONE;
   const EPS = 1e-6;
 
   // ---------- Layout numbers (01-design 6.1; the heights themselves are in round.css) ----------
   const HUD_H = 44;
   // The canvases end 12 px under the judgement line; the prompt starts 14 px under it, so its label, which sits
   // on the box's top edge, clears the line's glow
-  const LINE_GAP = 14, CANVAS_BELOW = 12, ROAD_MIN = 200, PADS_MIN = 36;
+  const LINE_GAP = 14, CANVAS_BELOW = 12, ROAD_MIN = 200;
+  const SHRINK = [['--rd-pads', 24], ['--rd-prompt', 44], ['--rd-ans', 52]];
   // Type sizes tried, largest first: the meaning, the four answers (one size for all four), a line of plain text
   const Q_SIZES = [22, 19, 16, 14], A_SIZES = [30, 24, 19, 16, 14, 13], TEXT_SIZES = [19, 16, 14, 13], HINT_SIZES = [15, 14, 13];
   const A_LH = 1.12;   // line height of an answer (round.css: .rd-w)
@@ -56,7 +57,7 @@
 
   // ---------- State ----------
   const el = {};
-  const L = { ok: false, w: 0, left: 0, top: 0, lineY: 0, hudTop: 0, lineClient: 0, qh: 60, ah: 60, readH: 16, pw: 0, ph: 0, lk: 1, padMask: -1 };
+  const L = { ok: false, sig: '', w: 0, left: 0, top: 0, lineY: 0, hudTop: 0, lineClient: 0, qh: 60, ah: 60, readH: 16, pw: 0, ph: 0, lk: 1, padMask: -1 };
   let R = null;            // the session being played: a coach step or the round
   let seq = 0;             // every start and every leave takes a new number: what was awaited for an old one is dropped
   let raf = 0, manual = false, LOG = null;
@@ -65,6 +66,9 @@
   const PTR = 10, ptrId = new Int32Array(PTR).fill(-1), ptrLane = new Int8Array(PTR), ptrCol = new Int8Array(PTR);
   const keyDown = new Uint8Array(4), PADS = new Uint8Array(4);
   let keys = {};
+  // What the field shows while no session is on: an empty road
+  const IDLE = { beat: -1, now: -1, ns: null, nt: null, gs: null, chosen: -1, end: 0, pads: PADS, score: 0, combo: 0, rank: '', mark: '', crowd: CROWD_START,
+    tape: null, word: 0, words: 0, failed: 0, paused: 1, count: 0 };
   const FXO = { lane: 0, deck: 0, wide: false, grade: '', early: false, ok: false, drop: false, n: 0, step: 0, bpm: 0, fc: false };
 
   const shown = () => !!el.root && !el.root.hidden;
@@ -145,18 +149,29 @@
     bind();
   }
 
-  // What the round measures of its own layout (on a resize or a turn, never in a frame) and tells the field
+  // What the round measures of its own layout (on a resize or a turn, never in a frame) and tells the field.
+  // Browsers also send "resize" when nothing of the round has moved (a phone's bars, a touch in an emulated
+  // phone): the boxes are read, and only when one of them has changed is anything written or drawn again
+  const boxes = () => {
+    const c = el.col.getBoundingClientRect(), p = el.prompt.getBoundingClientRect();
+    return [c.width, c.left, c.top, c.height, p.top, p.height, el.hud.getBoundingClientRect().top, el.pads.getBoundingClientRect().height, window.devicePixelRatio || 1].join('|');
+  };
   function layout() {
     if (!el.root || !shown()) return;
-    // The road keeps its room on a very short screen: the pads, a thumb rest without text, give theirs up first
-    el.col.style.removeProperty('--rd-pads');
+    if (L.ok && L.sig === boxes()) return;
+    // The road keeps its room on a very short screen: the pads, a thumb rest without text, give theirs up first,
+    // then the prompt and the answers a little (round.css sets the three heights; these are its last resort)
+    for (const name of SHRINK) el.col.style.removeProperty(name[0]);
     let cr = el.col.getBoundingClientRect(), pr = el.prompt.getBoundingClientRect();
     if (!(cr.width >= 120)) return;
     const hudTop = Math.round(el.hud.getBoundingClientRect().top - cr.top);
-    const short = ROAD_MIN - (pr.top - cr.top - LINE_GAP - hudTop - HUD_H);
+    let short = ROAD_MIN - (pr.top - cr.top - LINE_GAP - hudTop - HUD_H);
     if (short > 0) {
-      const ph = el.pads.getBoundingClientRect().height;
-      el.col.style.setProperty('--rd-pads', `${Math.max(PADS_MIN, Math.floor(ph - short))}px`);
+      const now = [el.pads, el.prompt, el.answers].map(e => e.getBoundingClientRect().height);
+      SHRINK.forEach(([name, min], i) => {
+        const take = Math.min(short, Math.max(0, now[i] - min));
+        if (take > 0) { el.col.style.setProperty(name, `${Math.floor(now[i] - take)}px`); short -= take; }
+      });
       cr = el.col.getBoundingClientRect(); pr = el.prompt.getBoundingClientRect();
     }
     const lineY = Math.round(pr.top - cr.top) - LINE_GAP, h = lineY + CANVAS_BELOW;
@@ -175,6 +190,7 @@
     L.padMask = -1;
     // Text on screen was fitted to the old width
     faces.forEach(F => { if (F.card) fit(F, F.card); });
+    L.sig = boxes();
     if (R) { drawPads(); ARC.field.frame(R.v); }
   }
   function padColours() {
@@ -769,6 +785,14 @@
     doc.addEventListener('pointercancel', onUp);
     doc.addEventListener('keydown', onKeyDown);
     doc.addEventListener('keyup', onKeyUp);
+    // (a key still down when the window loses the keyboard never sends its keyup: it is let go here)
+    window.addEventListener('blur', () => {
+      const held = [0, 1, 2, 3].filter(i => keyDown[i]);
+      if (!held.length) return;
+      keys = {}; keyDown.fill(0);
+      setPads();
+      held.forEach(lane => { if (!lanePressed(lane)) release(lane, stamp(null)); });
+    });
     // In a round nothing zooms, selects or opens a menu (iPhone: Look Up on a long press)
     for (const name of ['gesturestart', 'selectstart', 'contextmenu', 'dblclick']) doc.addEventListener(name, e => { if (shown()) e.preventDefault(); });
     el.root.addEventListener('click', onClick);
@@ -1042,6 +1066,11 @@
     ARC.field.theme();
     padColours();
     el.coach.hidden = true;
+    // (nothing of the round before stays on the road while this one loads)
+    ARC.field.reset({ chart: null, song: null, speed: prefs.speed, calm: ARC.quiet() });
+    PADS.fill(0); L.padMask = -1;
+    drawPads();
+    ARC.field.frame(IDLE);
     showText('', T.gmLoading);
     const fail = (msg, err) => { if (my === seq) { toLobby(); toast(msg); } throw err; };
     const { c, t } = opts, P = ARC.packs;
