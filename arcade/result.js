@@ -27,7 +27,8 @@
   let S = null, seq = 0, bound = false;
 
   // Sound is an extra: audio.js or deck.js may be missing, locked or broken, and the result must still show
-  const ui = (name, arg) => { try { const u = ARC.audio && ARC.audio.ui; if (u && typeof u[name] === 'function') u[name](arg); } catch (e) {} };
+  // (true when there was such a sound to ask for: `rank` and `plus` are extras of audio.js with plainer stand-bys)
+  const ui = (name, arg) => { try { const u = ARC.audio && ARC.audio.ui; if (u && typeof u[name] === 'function') { u[name](arg); return true; } } catch (e) {} return false; };
   const afterglow = on => { try { if (ARC.deck && typeof ARC.deck.afterglow === 'function') ARC.deck.afterglow(on); } catch (e) {} };
 
   const fmt = n => { try { return Number(n).toLocaleString(ARC.lang.page); } catch (e) { return String(n); } };
@@ -288,10 +289,12 @@
   }
   function reveal() {
     const { run, out } = S, flag = run.stopped || run.failed;
-    const landed = () => ui(flag ? 'off' : 'ok');
+    // The grade lands on a chord of pure tones, brighter for a better rank; a stopped run on one falling tone
+    const landed = () => { if (run.stopped) ui('off'); else if (!ui('rank', run.failed ? 'F' : rankOf(run.rank))) ui(flag ? 'off' : 'ok'); };
+    const plus = () => { if (run.mark === '+' && !flag && !ui('plus')) ui('step', 4); };
     if (S.calm) { S.done = true; landed(); return; }
     at(AT.grade, () => { stage('g'); landed(); });
-    at(AT.words, () => { stage('w'); if (run.mark === '+') ui('step', 4); });
+    at(AT.words, () => { stage('w'); plus(); });
     at(AT.score, () => { stage('s'); countUp(); });
     at(AT.badges, () => { stage('b'); if (out.record && out.record.counted && out.record.isNew) ui('on'); });
     at(AT.panel, () => stage('p'));
