@@ -619,7 +619,12 @@ sounds: nobody has listened to the tracks yet (`tools/listen.html` writes them t
 
 **Next.** The encore (missed words asked once more after the last drop, outside the count); a "words only" way to
 play for screen readers and switches; more than one kit; the list of words to learn on Today and in the backup;
-response time per word.
+response time per word. Found outside the arcade in the last check (2026-11-16) and left for now: the home page's
+backup merge keeps a record's score and rank but not its `gr` / `gm`, so a + won on one device is lost on a device
+that already has a record of that stage (shared/toybox.js, restoreData); the Today tile shows the best rank and
+never the +; a study app opened with `?learn=1` counts the part's other words as mastered on its done screen
+("All 13 mastered" after 3 words), and a word mastered there without `?learn=1` stays on the list of words to learn
+(the arcade leaves such words out since this check).
 
 ## Arcade: the demo (one file, `arcade/arcade.js`, until 2026-11-16; replaced, kept as history)
 
@@ -1210,7 +1215,7 @@ words. Later, with many users, a community.
   word right, "−" fewer than 80% right (the rank scale's own line between A and B), nothing in between. Shown
   together like school grades (S+, A, B−), live during a round and on the result, with "words right 47/50". The
   mark outranks the rank (B+ is above a plain A): a stage keeps the best grade of one run, mark first, so a "+" once
-  won stays (`gr`, `gm` in the record; `gradeOf`, `gradeNum`, `markOf` in arcade/arcade.js). Stages and all-cards
+  won stays (`gr`, `gm` in the record; `gradeOf`, `gradeNum`, `markOf`, since the rebuild in arcade/save.js). Stages and all-cards
   runs keep their mark; a 60-second run shows it and keeps only its rank (its words differ every time).
 - A missed word no longer comes back in the same run: every word once, so a stage has a fixed length (no dragging a
   run out on the rhythm notes) and the mark is an honest count.

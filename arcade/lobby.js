@@ -412,10 +412,13 @@
     }
     if (t.kind === 'mine') {
       const list = P.mine.list(c.id), on = P.mine.boxes();
-      if (!list.length) {
+      // (no words, or none of them in the course any more: a word renamed or removed by a data update stays in its
+      // box, and the loaded pack, with every box on, has no row to play)
+      const gone = list.length && mineRows === 0 && list.every(([, b]) => on.has(b));
+      if (!list.length || gone) {
         return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}</div>
           <h2 class="sr" id="lb-title" data-part="title">${esc(P.trackName(c, t))}</h2>
-          <p class="lb-msg" data-part="msg">${esc(T.lbMineEmpty)}</p>${study}`;
+          <p class="lb-msg" data-part="msg">${esc(gone ? T.lbMineGone : T.lbMineEmpty)}</p>${study}`;
       }
       const count = b => list.filter(([, x]) => x === b).length, all = list.every(([, b]) => on.has(b));
       const words = mineRows === null ? mineWords(c) : mineRows;
@@ -899,8 +902,9 @@
 
   // ---------- The interface ----------
   // view = { course, track, stage } | null: what to cue (a hash, the result's "back to the set list", a return
-  // from the study app); null keeps the cue (the first time: where the lobby was left)
-  function show(view) {
+  // from the study app); null keeps the cue (the first time: where the lobby was left). opts.learned: the result
+  // saw that stage's words learned in the study app (the browser's own Back brought it back), so the deck card says so
+  function show(view, opts) {
     build();
     const from = doc.body.dataset.screen || '';
     ARC.screen('lobby');
@@ -909,6 +913,7 @@
       const ref = doc.referrer || '';
       if (view && view.track && view.stage && /\/(chinese\/study|sentences)\/[^#]*[?&]learn=1(&|$)/.test(ref)) fromStudy = S.back(view.track, view.stage);
     }
+    if (opts && opts.learned && view && view.track && view.stage) fromStudy = S.back(view.track, view.stage);
     const q = resolve(view) || (cur.c ? null : resolve(initial()));
     if (q) setCue(q, { force: true });
     else {

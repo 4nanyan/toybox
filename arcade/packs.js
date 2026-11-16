@@ -136,8 +136,10 @@
 
   // ---------- Loading data files ----------
   // The data files belong to the study apps and announce themselves through a global each (SENTENCES, ZH_LEVEL,
-  // ARCADE_SCRIPTS), so they load one at a time: two loading together (a background load and a tap) could read
-  // each other's data. Promises are kept by URL; a failed load is forgotten so it can be tried again
+  // ARCADE_SCRIPTS), each file setting it whole in one statement. A file's global is read in its own load event,
+  // which the browser fires right after that file ran, before any other script runs: so files may load side by side
+  // and a request that never answers holds up only its own pack (they used to wait in one line, where it held up
+  // every other pack until a reload). Promises are kept by URL; a failed load is forgotten so it can be tried again
   const vOf = v => (typeof v === 'string' && v ? `?v=${v}` : '');
   const sentUrl = file => `../sentences/data/${file}.js${vOf(typeof V_SENT === 'undefined' ? '' : V_SENT)}`;
   const zhUrl = file => `../chinese/${file}/data.js${vOf(typeof V_ZH === 'undefined' ? '' : V_ZH)}`;
@@ -147,16 +149,15 @@
     return new Promise((resolve, reject) => {
       const s = document.createElement('script');
       s.src = src;
-      s.onload = () => resolve(window[global]);
+      s.onload = () => { const data = window[global]; window[global] = null; resolve(data); };
       s.onerror = () => { s.remove(); reject(new Error('load failed')); };
       document.head.appendChild(s);
     });
   }
   const FILES = {};
-  let queue = Promise.resolve();
   function loadFile(url, global) {
     if (!FILES[url]) {
-      const p = FILES[url] = queue = queue.catch(() => {}).then(() => { window[global] = null; return loadScript(url, global); })
+      const p = FILES[url] = loadScript(url, global)
         .then(data => { if (!data || typeof data !== 'object') throw new Error('no data'); return data; });
       p.catch(() => { if (FILES[url] === p) delete FILES[url]; });
     }
@@ -456,7 +457,16 @@
     if (!L || !re) return [];
     let all = null;
     try { all = L.all(); } catch (e) {}
-    return all && typeof all === 'object' ? Object.keys(all).filter(id => re.test(id)).map(id => [id, all[id]]) : [];
+    if (!all || typeof all !== 'object') return [];
+    // (a word the player has since mastered in its part, through the course and not through ?learn=1, is no longer
+    // a word to learn: the rule ToyboxApp.learn.add follows; an id saved before that is left out here)
+    const held = {};
+    const known = id => {
+      const cut = id.indexOf('|'), part = id.slice(0, cut);
+      if (!(part in held)) { const v = ARC.store.get(part); held[part] = new Set(v && Array.isArray(v.mastered) ? v.mastered : []); }
+      return held[part].has(id.slice(cut + 1));
+    };
+    return Object.keys(all).filter(id => re.test(id) && !known(id)).map(id => [id, all[id]]);
   };
   const learnCount = t => learnIds(t).length;
   // The words now on the list for a pack (n given: for stage n), in the pack's order: { id, part, key, w, m },

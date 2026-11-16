@@ -98,6 +98,7 @@
         <output class="rd-val num" id="rd-v-${k}" aria-live="polite"></output>
         <button type="button" class="chip" data-k="${k}" data-d="1" aria-label="${e(more)}">+</button></div>`;
     root.innerHTML = `<div class="rd-col" id="rd-col">
+      <h1 class="sr" id="rd-h1"></h1>
       <canvas class="rd-road" id="rd-road" aria-hidden="true"></canvas>
       <canvas class="rd-fx" id="rd-fx" aria-hidden="true"></canvas>
       <div class="rd-hud" id="rd-hud">
@@ -137,7 +138,7 @@
         </div>
       </div>
     </div>`;
-    Object.assign(el, { root, col: $('rd-col'), road: $('rd-road'), fx: $('rd-fx'), hud: $('rd-hud'), deck: $('rd-deck'), prompt: $('rd-prompt'),
+    Object.assign(el, { root, h1: $('rd-h1'), col: $('rd-col'), road: $('rd-road'), fx: $('rd-fx'), hud: $('rd-hud'), deck: $('rd-deck'), prompt: $('rd-prompt'),
       answers: $('rd-answers'), pads: $('rd-pads'), lights: $('rd-lights'), status: $('rd-status'), pausep: $('rd-pausep'), resume: $('rd-resume'),
       coach: $('rd-coach'), coachT: $('rd-coach-t'), padEls: [...root.querySelectorAll('.rd-pad')] });
     el.lx = el.lights.getContext('2d');
@@ -358,8 +359,11 @@
     clearInput();
     faces.forEach(F => { F.card = null; });
     el.status.textContent = '';
+    // (the round's one heading, for screen readers: the pack and the stage)
+    const m = r.o.meta;
+    el.h1.textContent = m && m.c && m.t ? [ARC.packs.trackName(m.c, m.t, true), m.stageName].filter(Boolean).join(' · ') : '';
     el.col.classList.remove('pz');
-    el.pausep.hidden = true;
+    panel(false);
     ARC.field.reset({ chart: r.chart, song: r.song, speed: prefs.speed, calm: ARC.quiet() });
     ARC.field.section(r.song.form[0].kind);
     ARC.field.zone(r.zone);
@@ -861,12 +865,18 @@
     ARC.savePrefs();
     drawSettings();
   }
+  // The pause panel is a modal dialog: while it is up, the round's buttons and pads behind it are inert, so the
+  // keyboard stays in the panel (Tab never reaches ✕ behind it)
+  function panel(on) {
+    el.pausep.hidden = !on;
+    el.hud.inert = on; el.deck.inert = on;
+  }
   function pause() {
     const r = R;
     if (!r || !r.live || r.over || r.done) return;
     if (r.paused) {
       // Paused again during the count: back to the panel
-      if (r.resuming) { r.resuming = false; r.v.count = 0; ARC.deck.pause(); el.pausep.hidden = false; }
+      if (r.resuming) { r.resuming = false; r.v.count = 0; ARC.deck.pause(); panel(true); }
       return;
     }
     r.paused = true; r.resuming = false;
@@ -879,7 +889,7 @@
     // The prompt and the answers go dark: a pause is never free reading time
     el.col.classList.add('pz');
     drawSettings();
-    el.pausep.hidden = false;
+    panel(true);
     try { el.resume.focus({ preventScroll: true }); } catch (e) {}
   }
   // Resume: the deck counts one bar in on four kick ticks while the field stands still under 3-2-1
@@ -888,7 +898,7 @@
     if (!r || !r.paused || r.resuming || media(LANDSCAPE)) return;
     r.resuming = true;
     const tok = ++r.tok;
-    el.pausep.hidden = true;
+    panel(false);
     kick();
     Promise.resolve(ARC.deck.resume()).then(() => {
       if (R !== r || !r.paused || !r.resuming || r.tok !== tok) return;
@@ -919,7 +929,7 @@
     try { ARC.deck.stop(250); } catch (e) { console.error(e); }
     if (el.root) {
       el.col.classList.remove('pz');
-      el.pausep.hidden = true; el.coach.hidden = true;
+      panel(false); el.coach.hidden = true;
       faces.forEach(F => { F.card = null; });
     }
   }
@@ -982,7 +992,7 @@
     plan = null;
     clearInput();
     el.col.classList.remove('pz');
-    el.pausep.hidden = true; el.coach.hidden = true;
+    panel(false); el.coach.hidden = true;
     ARC.deck.stop(stopped ? 250 : 500);
     ARC.emit('round:finish', run);
     return run;

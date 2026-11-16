@@ -25,8 +25,8 @@
   // (only as pairs that alternate thumbs)
   const GRID = { EASY: 4, NORMAL: 2, HARD: 2, EXTREME: 1 };
   // THE table to thin or thicken a difficulty: notes per four beats of free room, by section. Tuned with
-  // tools/check_charts.js against presses per second, answers included: EASY 0.6-0.7 (no busier than the demo the
-  // owner played), NORMAL about 1.3, HARD about 1.7, EXTREME about 2.6
+  // tools/check_charts.js against presses per second, answers included (medians over every stage): EASY about 0.6
+  // (no busier than the demo the owner played), NORMAL about 1.4, HARD about 1.8, EXTREME about 2.3
   const DENSITY = {
     EASY:    { intro: 1,   verse: 1.2, build: 1.4, drop: 1.6, break: 0.9 },
     NORMAL:  { intro: 2,   verse: 2.6, build: 3,   drop: 3.4, break: 1.6 },

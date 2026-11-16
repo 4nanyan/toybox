@@ -8,7 +8,7 @@
   padding: max(12px, env(safe-area-inset-top)) 16px max(14px, env(safe-area-inset-bottom));
   overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
 .rs-col > * { flex: none; }
-.rs-col p, .rs-col h2, .rs-col h3, .rs-col ul { margin: 0; }
+.rs-col p, .rs-col h1, .rs-col h2, .rs-col h3, .rs-col ul { margin: 0; }
 /* Korean breaks lines between words, not inside them; Japanese between phrases where the browser can tell them
    apart, and never in front of a small kana */
 .rs-col:lang(ko) { word-break: keep-all; }
