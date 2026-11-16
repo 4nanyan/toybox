@@ -2,11 +2,15 @@
    Light on black: the grade is the one big thing, lit like a sign; everything that has to be read is plain and
    small. One column that fits the screen: only the list of words to learn scrolls, inside itself (the column
    itself scrolls only as a last net, e.g. with the details opened on a very short screen). */
-.rs-col { width: var(--col); height: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 10px;
+/* (on a tablet or a desktop the column stops at 940 px and stands in the middle: the grade is not left alone in
+   a hall of empty black) */
+.rs-col { width: var(--col); height: 100%; max-height: 940px; margin: max(0px, calc((100vh - 940px) / 2)) auto 0; display: flex; flex-direction: column; gap: 10px;
   padding: max(12px, env(safe-area-inset-top)) 16px max(14px, env(safe-area-inset-bottom));
   overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
 .rs-col > * { flex: none; }
 .rs-col p, .rs-col h2, .rs-col h3, .rs-col ul { margin: 0; }
+/* Korean breaks lines between words, not inside them */
+.rs-col:lang(ko) { word-break: keep-all; }
 .rs-col ul { padding: 0; list-style: none; }
 
 /* ---------- Which run ---------- */
@@ -42,12 +46,14 @@
 .rs-wnum { font-size: 22px; }
 .rs-of { font-size: 15px; font-weight: 700; color: var(--text-2); }
 /* One tick per word, in the order asked: a right one stands, a missed one is short and red (shape and colour) */
+/* (result.js sets --tick, the width of a tick in half pixels, so that every tick is as wide as its neighbours) */
 .rs-tape { display: flex; justify-content: center; align-items: flex-end; gap: 2px; width: 100%; max-width: 360px; height: 12px; }
-.rs-tape i { flex: 1 1 0; min-width: 1px; max-width: 6px; height: 100%; border-radius: 1px; background: var(--line); }
+.rs-tape.dense { gap: 1px; }
+.rs-tape i { flex: 0 1 var(--tick, 4px); min-width: 0; height: 100%; border-radius: 1px; background: var(--line); }
 .rs-tape i.ok { background: var(--text); }
 .rs-tape i.no { height: 42%; background: var(--miss); }
 .rs-tape.gold i.ok { background: var(--gold); }
-.rs-wnote { font-size: 13px; color: var(--text-2); text-align: center; }
+.rs-wnote { font-size: 13px; color: var(--text-2); text-align: center; text-wrap: balance; }
 .rs-wnote.gold { font-size: 15px; font-weight: 800; color: var(--gold); }
 
 /* ---------- The score ---------- */
@@ -96,16 +102,21 @@
 .rs-counts span { font-size: 11px; letter-spacing: 0.04em; }
 .rs-stats { display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: 14px; color: var(--text-2); }
 .rs-stats b { color: var(--text); margin-left: 4px; }
-.rs-timing { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 14px; color: var(--text-2); }
-.rs-apply { color: var(--text); }
+.rs-timing { display: flex; align-items: center; gap: 12px; min-height: 20px; font-size: 14px; color: var(--text-2); }
+.rs-timing > span { flex: 1; min-width: 0; }
+.rs-apply { flex: none; color: var(--text); }
+.rs-timing .rs-applied { flex: none; }
 .rs-applied { color: var(--text); font-weight: 700; }
 
 /* ---------- The words to learn ---------- */
 /* The one part that gives way when the screen is short: at most five rows show, the rest scrolls inside */
-.rs-col > .rs-wl { flex: 0 1 auto; min-height: 150px; display: flex; flex-direction: column; border-radius: var(--r); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.rs-col > .rs-wl { position: relative; flex: 0 1 auto; min-height: 150px; display: flex; flex-direction: column; border-radius: var(--r); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+/* More words below: the list fades out at its foot (result.js sets .more) */
+.rs-wl::after { content: ''; position: absolute; left: 1px; right: 1px; bottom: 1px; height: 26px; border-radius: 0 0 13px 13px; background: linear-gradient(rgba(7, 6, 12, 0), var(--bg)); opacity: 0; pointer-events: none; transition: opacity 0.15s; }
+.rs-wl.more::after { opacity: 1; }
 .rs-wl-head { flex: none; padding: 10px 14px 9px; }
 .rs-wl-head h3 { font-size: 16px; font-weight: 800; line-height: 1.25; }
-.rs-wl-hint { margin-top: 2px; font-size: 13px; line-height: 1.3; color: var(--text-2); }
+.rs-wl-hint { margin-top: 2px; font-size: 13px; line-height: 1.3; color: var(--text-2); text-wrap: balance; }
 .rs-wl-list { flex: 1 1 auto; min-height: 0; max-height: 260px; overflow-y: auto; overscroll-behavior: contain; border-top: 1px solid var(--line); }
 .rs-wl-list li { display: flex; align-items: center; min-height: 52px; padding-left: 14px; }
 .rs-wl-list li + li { border-top: 1px solid var(--line); }
@@ -141,7 +152,7 @@
 .rs-btn-t { display: grid; gap: 2px; min-width: 0; }
 .rs-btn-t small { font-size: 12px; font-weight: 700; opacity: 0.8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rs-second { display: flex; gap: 8px; }
-.rs-second .btn { flex: 1 1 0; min-width: 0; min-height: 46px; padding: 0 8px; font-size: 15px; line-height: 1.15; }
+.rs-second .btn { flex: 1 1 auto; min-width: 0; min-height: 46px; padding: 0 8px; font-size: 15px; line-height: 1.15; }
 /* The keys are named only where there is a keyboard to press them on */
 .rs-key { display: none; font: 700 10px/1 var(--ff); letter-spacing: 0.08em; padding: 3px 5px; border-radius: 5px; box-shadow: inset 0 0 0 1px currentColor; opacity: 0.6; }
 @media (hover: hover) and (pointer: fine) { .rs-key { display: inline-block; } }
@@ -150,14 +161,16 @@
 /* (result.js sets .rs-compact by the window's height: a phone browser with its bars, a small phone) */
 .rs-compact { gap: 8px; padding-top: max(10px, env(safe-area-inset-top)); padding-bottom: max(10px, env(safe-area-inset-bottom)); }
 .rs-compact .rs-title { font-size: 17px; }
-.rs-compact .rs-top { flex: none; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 18px; }
-.rs-compact .rs-verdict { padding: 0 20px 0 6px; }
-.rs-compact .rs-grade { font-size: 92px; }
+/* (free height still goes around the grade, so the buttons stay at the bottom, under the thumbs) */
+.rs-compact .rs-top { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; align-content: center; gap: 0 18px; }
+.rs-compact .rs-verdict { padding: 0 20px 0 4px; }
+.rs-compact .rs-grade { font-size: min(92px, 24vw); }
 .rs-compact .rs-facts, .rs-compact .rs-words, .rs-compact .rs-scorebox { justify-items: start; }
 .rs-compact .rs-facts { gap: 9px; }
 .rs-compact .rs-tape { justify-content: flex-start; max-width: none; height: 10px; }
 .rs-compact .rs-wnote, .rs-compact .rs-badges { text-align: left; justify-content: flex-start; }
-.rs-compact .rs-digits { font-size: 28px; }
+.rs-compact .rs-digits { font-size: min(28px, 7.6vw); }
+.rs-compact .rs-score { gap: 8px; }
 /* STOPPED and FAILED are words, too wide for a side column: they keep the middle, the numbers go under them */
 .rs-compact .rs-top.flag { grid-template-columns: minmax(0, 1fr); gap: 10px 0; }
 .rs-compact .rs-top.flag .rs-verdict { padding: 0; }

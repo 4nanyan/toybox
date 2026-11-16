@@ -20,6 +20,8 @@
   // Under these heights (CSS px) the grade stands beside its numbers instead of above them, so the words to
   // learn keep their room: 720 with a word list (a phone browser with its bars), 600 without
   const COMPACT_H = { list: 720, bare: 600 };
+  // The word tape: more ticks than this stand 1 px apart instead of 2
+  const TAPE_DENSE = 36;
   const ICON_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></svg>';
 
@@ -111,7 +113,7 @@
       : !S.easy ? `<p class="rs-wnote">${esc(T.rsEasyOnly)}</p>` : '';
     return `<div class="rs-words" data-rv="w">
       <p class="rs-wcount"><span class="label">${esc(T.rsWords)}</span> <span class="rs-wnum"><b class="num">${right}</b><span class="num rs-of">/${total}</span></span></p>
-      ${tape.length ? `<div class="rs-tape${all ? ' gold' : ''}" aria-hidden="true">${tape.map(v => `<i${v === 1 ? ' class="ok"' : v === 2 ? ' class="no"' : ''}></i>`).join('')}</div>` : ''}
+      ${tape.length ? `<div class="rs-tape${all ? ' gold' : ''}${tape.length > TAPE_DENSE ? ' dense' : ''}" id="rs-tape" aria-hidden="true">${tape.map(v => `<i${v === 1 ? ' class="ok"' : v === 2 ? ' class="no"' : ''}></i>`).join('')}</div>` : ''}
       ${note}
     </div>`;
   }
@@ -147,10 +149,11 @@
     const mo = Number.isFinite(run.meanOffset) ? run.meanOffset : null;
     // Rounded to 5 ms: that is as exactly as a mean of taps says anything
     const m = mo === null ? 0 : Math.round(mo / 5) * 5;
-    const target = ARC.clamp(int(ARC.prefs.offset) + m, -200, 200);
-    S.offset = mo !== null && Math.abs(mo) >= OFFSET_MIN && target !== int(ARC.prefs.offset) ? target : null;
-    const timing = mo === null ? '' : `<p class="rs-timing"><span>${esc(m >= 5 ? T.rsLate(m) : m <= -5 ? T.rsEarly(-m) : T.rsOnBeat)}</span>${
-      S.offset !== null ? ` <button type="button" class="chip rs-apply" data-act="apply">${esc(T.rsApply)}</button>` : ''}</p>`;
+    const off = mo !== null && Math.abs(mo) >= OFFSET_MIN, target = ARC.clamp(int(ARC.prefs.offset) + m, -200, 200);
+    // The offset is taken off every tap before it is judged, so what is left over is added to it
+    S.offset = off && target !== int(ARC.prefs.offset) ? target : null;
+    const timing = mo === null ? '' : `<p class="rs-timing"><span>${esc(!off ? T.rsOnBeat : m > 0 ? T.rsLate(m) : T.rsEarly(-m))}</span>${
+      S.offset !== null ? `<button type="button" class="chip rs-apply" data-act="apply">${esc(T.rsApply)}</button>` : ''}</p>`;
     // Closed while there are words to learn (they are the next step); open when the hands are the whole story
     return `<details class="rs-details" id="rs-details" data-rv="p"${S.items.length ? '' : ' open'}>
       <summary><span>${esc(T.rsDetails)}</span></summary>
@@ -362,6 +365,7 @@
     $('rs-actions').innerHTML = actionsHtml();
     const to = near ? near.querySelector('.rs-wl-x') : $('rs-primary');
     if (to) to.focus({ preventScroll: !near });
+    more();
   }
   function applyOffset(btn) {
     if (S.offset === null || S.offset === undefined) return;
@@ -417,6 +421,18 @@
     const col = $('rs-col');
     if (!S || !col) return;
     col.classList.toggle('rs-compact', window.innerHeight < (S.hadList ? COMPACT_H.list : COMPACT_H.bare));
+    // The tape's ticks: one width for all, in half pixels (ticks of uneven widths look like a broken ruler)
+    const tape = $('rs-tape'), n = tape ? tape.children.length : 0;
+    if (n) {
+      const gap = n > TAPE_DENSE ? 1 : 2, w = Math.floor(((tape.clientWidth + gap) / n - gap) * 2) / 2;
+      tape.style.setProperty('--tick', `${ARC.clamp(w, 1, 6)}px`);
+    }
+    more();
+  }
+  // The list of words fades out at its foot while there is more of it below (phones show no scroll bar)
+  function more() {
+    const list = $('rs-wl-list'), box = list ? list.closest('.rs-wl') : null;
+    if (box) box.classList.toggle('more', list.scrollHeight - list.scrollTop - list.clientHeight > 4);
   }
   const onScreen = name => { if (name !== 'result') leave(); };
 
@@ -436,10 +452,13 @@
     S.items = learnItems(run, S.out);
     S.hadList = S.items.length > 0;
     root.innerHTML = html();
-    fit();
     if (!bound) { root.addEventListener('click', onClick); bound = true; }
     ARC.on('screen', onScreen);
     ARC.screen('result');
+    // (after the screen is shown: fit measures)
+    fit();
+    const list = $('rs-wl-list');
+    if (list) list.addEventListener('scroll', more, { passive: true });
     document.addEventListener('keydown', onKey);
     window.addEventListener('resize', fit);
     const primary = $('rs-primary');
