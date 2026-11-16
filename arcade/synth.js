@@ -13,7 +13,7 @@
   // of the owner or of the spec; "no ears" = a choice nobody has heard yet.
   const MIX = {
     master: {
-      floorHz: 28,                 // by rule: nothing lower is music; also keeps any DC out
+      floorHz: 20,                 // by rule: nothing lower is music; also keeps any DC out (measured: 28 Hz bent the kick's wave and raised its peak)
       phoneHz: 110, phoneQ: [0.541, 1.307],   // by rule: touch devices without "Headphones" get nothing under 110 Hz (4th-order Butterworth)
       limiter: { threshold: -10, knee: 6, ratio: 4, attack: 0.005, release: 0.12 },   // by rule (spec); knee: no ears
       trim: 0.68,                  // measured: the limiter's built-in make-up gain is 1.4708 with these settings; this undoes it
@@ -23,24 +23,32 @@
     // Peak of one sound at its bus at velocity 1 (bank buffers are normalised to peak 1 and scaled by this).
     // Balanced so that a DROP at zone 3 measures about -18 dBFS RMS with peaks under -3 dBFS before the limiter.
     level: {
-      kick: 0.5,                   // the loudest thing in the track; measured peak of the mix is set by it
+      kick: 0.48,                  // the loudest thing in the track; measured: with the bass under it the mix peaks at about 0.65 before the limiter
       clap: 0.2, snare: 0.15, hat: 0.055, ohat: 0.06, ride: 0.05,   // no ears
-      crash: 0.13, impact: 0.3,    // no ears; the impact is felt on headphones only (its knock stays on phones)
-      bass: 0.24,                  // no ears; pumped, so it never meets the kick's peak
+      crash: 0.13, impact: 0.2,    // no ears; the impact is felt on headphones only (its knock stays on phones).
+                                   // measured: at 0.3 the drop's first beat peaked at 0.89 before the limiter
+      bass: 0.23,                  // no ears; pumped, so it never meets the kick's peak (measured: the standing high-passes raise its peak to about 0.35)
       stab: 0.17, end: 0.26, pad: 0.07, arp: 0.055,   // no ears
-      hook: 0.058,                 // by rule: the tape layer, about 10 dB under the live note
-      lead: 0.185, leadL: 0.15,    // measured: one live note alone is RMS 0.035 at the master over its first half second
+      hook: 0.042,                 // by rule: the tape layer, about 10 dB under the live note (measured: 13 dB under by
+                                   // peak, 7 dB by RMS; it is the whole tune wherever the chart has no note: no ears)
+      lead: 0.185, leadL: 0.15,    // measured: one live note alone, with its touch, is RMS 0.035 at the master over its first
+                                   // 250 ms (the window in which the demo's tap measured 0.034), peak about 0.2
       riser: 0.09, sweep: 0.035, fall: 0.06,   // no ears; the sweep comes before every word, so it is the quietest thing
       brake: 0.12,                 // no ears: a wrong word must be heard without being harsh
       tick: 0.05,                  // by rule: the touch, 26 dB under full scale
       rim: 0.04, scratch: 0.03, glass: 0.07,   // no ears
       count: 0.3                   // the four kick ticks of a resume, and the plain beat with the music off
     },
-    phone: { bakeHz: 125, bakeQ: [0.5098, 0.6013, 0.9, 2.5629], lift: 1.6 },   // kick, bass and impact are also kept in a
-                                   // version with nothing under 125 Hz (8th-order), up to 4 dB louder: what a phone can play
+    // The pitched parts of the track by section (drums keep their own velocities from the song): the drop must be
+    // the loudest stretch. measured: with these a verse sits about 2 dB and a build 3 dB or more under the drop
+    section: { intro: 0.8, verse: 0.55, build: 0.6, break: 0.7, drop: 1 },
+    sectionDrums: { intro: 1, verse: 0.9, build: 0.9, break: 1, drop: 1 },
+    phone: { bakeHz: 150, bakeQ: [0.5098, 0.6013, 0.9, 2.5629], lift: 1.6 },   // kick, bass and impact are also kept in a
+                                   // version with nothing under 150 Hz (8th-order), up to 4 dB louder: what a phone can play.
+                                   // measured: with 125 Hz the band under 100 Hz was only 24 dB under 100-1000 Hz
     pump: { verse: 0.5, drop: 0.3, back: 0.75 },   // the dip per kick, and the beats it takes to swell back: no ears (the demo: 0.45 / 0.22)
     deck: {
-      openHz: 20000, floorHz: 20,
+      openHz: 20000, floorHz: 10,
       doorHz: 1400, doorGain: 0.4,     // by rule: the lobby hears the club from the street (1.4 kHz, -8 dB)
       doorBars: 1,                     // by rule: PLAY opens the door over one bar
       glowHz: 3000, glowGain: 0.28,    // by rule 3 kHz; the level (-11 dB): no ears
@@ -73,13 +81,15 @@
   // The player's live layer by theme: wave, filter and envelope of the lead, and how much of it goes into the
   // echo. Drums, bass and stabs are the one kit in every theme (a theme never changes a chart or a record)
   const TIMBRES = {
-    neon:   { wave: 'sawtooth', cut: 4200, q: 2,   decay: 0.2,  sus: 0.3,  echo: 1 },
-    sunset: { wave: 'triangle', cut: 6000, q: 1,   decay: 0.26, sus: 0.36, echo: 0.9 },
-    aurora: { wave: 'triangle', cut: 3000, q: 1,   decay: 0.34, sus: 0.42, echo: 1.25 },
-    gold:   { wave: 'sawtooth', cut: 2800, q: 3,   decay: 0.18, sus: 0.28, echo: 0.8 },
-    ocean:  { wave: 'triangle', cut: 2400, q: 1,   decay: 0.3,  sus: 0.4,  echo: 1.15 },
-    volt:   { wave: 'square',   cut: 3600, q: 2,   decay: 0.15, sus: 0.24, echo: 0.75 }
+    neon:   { wave: 'sawtooth', cut: 4200, q: 2,   decay: 0.2,  sus: 0.3,  echo: 1,    gain: 1.03 },
+    sunset: { wave: 'triangle', cut: 6000, q: 1,   decay: 0.26, sus: 0.36, echo: 0.9,  gain: 0.65 },
+    aurora: { wave: 'triangle', cut: 3000, q: 1,   decay: 0.34, sus: 0.42, echo: 1.25, gain: 0.58 },
+    gold:   { wave: 'sawtooth', cut: 2800, q: 3,   decay: 0.18, sus: 0.28, echo: 0.8,  gain: 1.08 },
+    ocean:  { wave: 'triangle', cut: 2400, q: 1,   decay: 0.3,  sus: 0.4,  echo: 1.15, gain: 0.59 },
+    volt:   { wave: 'square',   cut: 3600, q: 2,   decay: 0.15, sus: 0.24, echo: 0.75, gain: 0.72 }
   };
+  // (gain: measured, so that one live note is RMS 0.035 over its first 250 ms in every theme; a rounder wave
+  // carries more energy under the same peak)
 
   // ---------- Building blocks ----------
   const hz = m => 440 * Math.pow(2, (m - 69) / 12);
@@ -135,7 +145,7 @@
   // Each schedules nodes that stop by themselves. p = { midi, len (seconds), vel, timbre, tones }.
   // LEN: how long each rings (seconds; a function of p where the note's length sets it): the bank cuts there.
   const voices = {
-    // Body: a sine falling fast to 52 Hz (headphones, a club system). Knock: a triangle that stays above 130 Hz,
+    // Body: a sine falling fast to 52 Hz (headphones, a club system). Knock: a triangle that stays above 150 Hz,
     // what a phone speaker can play of a kick. Tick: a few ms of soft high noise, so the beat reads on any speaker
     kick(c, t, dest, p) {
       const v = vel(p);
@@ -143,7 +153,7 @@
       b.frequency.exponentialRampToValueAtTime(52, t + 0.085);
       b.connect(env(c, dest, t, 0.0015, v, 0.07, 0, 0.03));
       const k = osc(c, 'triangle', 300, t, t + 0.14);
-      k.frequency.exponentialRampToValueAtTime(135, t + 0.045);
+      k.frequency.exponentialRampToValueAtTime(150, t + 0.045);
       k.connect(env(c, dest, t, 0.001, v * 0.5, 0.022, 0));
       const hp = biq(c, 'highpass', 3500, 0.7);
       noise(c, t, 0.03).connect(hp).connect(env(c, dest, t, 0.0005, v * 0.1, 0.003, 0));
@@ -407,13 +417,17 @@
       fs.forEach((f, i) => f.connect(i + 1 < fs.length ? fs[i + 1] : c.destination));
       steep = fs[0];
     }
-    jobs.forEach(j => {
-      const inp = c.createGain(), t = j.at / sr;
-      inp.connect(j.phone ? steep : c.destination);
-      if (j.d.wet) inp.connect(gain(c, j.d.wet)).connect(room);
-      voices[j.d.voice](c, t, inp, Object.assign({}, j.d.p, { vel: 1 }));
-    });
-    return ARC.audio.render(c).then(out => {
+    // (each sound is built shortly before the render reaches it: see renderSteps in audio.js)
+    let next = 0;
+    const step = horizon => {
+      for (; next < jobs.length && jobs[next].at / sr < horizon; next++) {
+        const j = jobs[next], inp = c.createGain();
+        inp.connect(j.phone ? steep : c.destination);
+        if (j.d.wet) inp.connect(gain(c, j.d.wet)).connect(room);
+        voices[j.d.voice](c, j.at / sr, inp, Object.assign({}, j.d.p, { vel: 1 }));
+      }
+    };
+    return ARC.audio.renderSteps(c, step).then(out => {
       const fade = Math.round(0.006 * sr), peaks = new Map();
       jobs.forEach(j => {
         const buf = c.createBuffer(ch, j.n, sr);
@@ -452,7 +466,7 @@
   const DRUMS = ['kick', 'clap', 'snare', 'hat', 'ohat', 'ride', 'crash', 'impact', 'scratch'];
   function slotsOf(song, theme, chart) {
     const spb = 60 / song.bpm, slots = {}, th = TIMBRES[theme] ? theme : 'neon';
-    const put = (slot, voice, key, p, line) => { slots[slot] = { slot, voice, line: line || voice, key, p, dur: lenOf(voice, p) + (WET(line || voice) ? MIX.room.bakeLen : 0), wet: WET(line || voice) }; };
+    const put = (slot, voice, key, p, line, k) => { slots[slot] = { slot, voice, line: line || voice, key, p, k: k || 1, dur: lenOf(voice, p) + (WET(line || voice) ? MIX.room.bakeLen : 0), wet: WET(line || voice) }; };
     DRUMS.forEach(n => put(n, n, n, {}));
     put('tick', 'tick', 'tick', {});
     put('rim', 'tick', 'rim', { timbre: 'rim' }, 'rim');
@@ -484,23 +498,28 @@
       tones.add(n.midi);
       if (n.len > 0) long.set(n.midi, Math.max(long.get(n.midi) || 0, sec(n.len)));
     });
-    tones.forEach(m => put('lead:' + m, 'lead', `lead|${th}|${m}`, { midi: m, len: 0.2, timbre: th }));
-    long.forEach((len, m) => put('leadL:' + m, 'lead', `leadL|${th}|${m}|${len}`, { midi: m, len, timbre: th }, 'leadL'));
+    tones.forEach(m => put('lead:' + m, 'lead', `lead|${th}|${m}`, { midi: m, len: 0.2, timbre: th }, 'lead', TIMBRES[th].gain));
+    long.forEach((len, m) => put('leadL:' + m, 'lead', `leadL|${th}|${m}|${len}`, { midi: m, len, timbre: th }, 'leadL', TIMBRES[th].gain));
     return slots;
   }
 
   const BANKS = [];                 // the last three songs' banks
   const CAP = 24;                   // voices sounding at once when they are built live
-  function bank({ song, theme, chart }) {
+  function bank({ song, theme, chart, fresh }) {
     const id = [song.seed, song.bpm, theme || 'neon', chart ? chart.diff + (chart.coach || '') + chart.notes.length : '-'].join('|');
     const had = BANKS.find(b => b.id === id);
-    if (had) { had.touch(); return had.ready; }
+    if (had) {
+      had.touch();
+      // (a bank whose render was skipped, see `fresh`, is rendered now that it is wanted again)
+      if (!had.complete && !had.busy) had.fill(fresh);
+      return had.ready;
+    }
     let slots;
     try { slots = slotsOf(song, theme, chart); } catch (e) { console.error(e); slots = {}; }
     const keys = new Set(Object.values(slots).map(d => d.key));
     const sounding = [];
     const b = {
-      id, slots, live: !OAC(), ms: 0, rendered: 0,
+      id, slots, live: !OAC(), complete: false, busy: false, ms: 0, rendered: 0,
       touch() { keys.forEach(k => { const e = STORE.get(k); if (e) e.used = ++stamp; }); },
       has: slot => !!slots[slot],
       // Whether a slot plays from a buffer now
@@ -524,7 +543,7 @@
           }
           const c = dest.context, opt = o || {}, e = STORE.get(def.key);
           const phone = opt.phone != null ? opt.phone : !!(ARC.audio && ARC.audio.phone);
-          const level = (MIX.level[def.line] || 0) * (opt.gain == null ? 1 : opt.gain);
+          const level = (MIX.level[def.line] || 0) * def.k * (opt.gain == null ? 1 : opt.gain);
           const g = c.createGain(), out = opt.pan && c.createStereoPanner ? pan(c, opt.pan, dest) : dest;
           const t = Math.max(when, 0);
           if (opt.attack) { g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(level, t + opt.attack); } else g.gain.value = level;
@@ -567,25 +586,31 @@
     };
     BANKS.unshift(b);
     if (BANKS.length > 3) BANKS.length = 3;
-    // The render: whatever is not in the store yet, the dry mono sounds and the wet stereo ones side by side.
-    // `full` resolves when all of it is there; `ready` no later than 4 s after the call (a slow phone plays the
-    // missing sounds live until then)
-    const t0 = (typeof performance !== 'undefined' ? performance : Date).now();
-    b.full = b.live ? Promise.resolve(b) : (chain = chain.catch(() => {}).then(() => {
-      const need = [], seen = new Set();
-      Object.values(slots).forEach(d => { if (!STORE.has(d.key) && !seen.has(d.key)) { seen.add(d.key); need.push(d); } });
-      b.touch();
-      if (!need.length) return b;
-      const sr = rateNow(), st = need.filter(d => STEREO[d.voice]), mo = need.filter(d => !STEREO[d.voice]);
-      return Promise.all([mo.length ? renderSet(mo, sr, false) : null, st.length ? renderSet(st, sr, true) : null]).then(() => {
-        b.rendered = need.length;
-        b.ms = Math.round((typeof performance !== 'undefined' ? performance : Date).now() - t0);
-        prune(keys);
-        return b;
-      });
-    })).catch(e => { console.error(e); b.live = true; return b; });
-    b.ready = Promise.race([b.full, new Promise(res => setTimeout(() => res(b), 4000))]);
-    return b.ready;
+    // The render: whatever is not in the store yet, the dry mono sounds and the wet stereo ones side by side,
+    // one bank at a time. `full` resolves when its turn is over, `ready` no later than 4 s after the call (a slow
+    // phone plays the missing sounds live until they arrive). fresh(): asked when the bank's turn comes; false
+    // (the lobby has moved on to another stage) and nothing is rendered for it
+    const ms = () => (typeof performance !== 'undefined' ? performance : Date).now();
+    b.fill = isFresh => {
+      const t0 = ms();
+      b.busy = true;
+      b.full = (b.live ? Promise.resolve() : (chain = chain.catch(() => {}).then(() => {
+        if (isFresh && !isFresh()) return null;
+        const need = [], seen = new Set();
+        Object.values(slots).forEach(d => { if (!STORE.has(d.key) && !seen.has(d.key)) { seen.add(d.key); need.push(d); } });
+        b.touch();
+        const sr = rateNow(), st = need.filter(d => STEREO[d.voice]), mo = need.filter(d => !STEREO[d.voice]);
+        return Promise.all([mo.length ? renderSet(mo, sr, false) : null, st.length ? renderSet(st, sr, true) : null]).then(() => {
+          b.rendered = need.length; b.ms = Math.round(ms() - t0); b.complete = true;
+          prune(keys);
+        });
+      }))).catch(e => { console.error(e); b.live = true; }).then(() => { b.busy = false; if (b.live) b.complete = true; return b; });
+      b.ready = Promise.race([b.full, new Promise(res => setTimeout(() => res(b), 4000))]);
+      return b.ready;
+    };
+    // The bank with every buffer rendered, however long it takes (offline renders, tests)
+    b.whole = () => b.full.then(() => (b.complete ? b : (b.fill(), b.full)));
+    return b.fill(fresh);
   }
 
   ARC.synth = {

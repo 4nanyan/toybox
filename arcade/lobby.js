@@ -23,14 +23,14 @@
   let learn = null;
   // The stage the player went to learn (the back= value); back with its list empty, the deck says so
   let fromStudy = '', wentToLearn = '';
-  let built = false, shown = false, busy = false, rolling = false, clock = 0, mineRows = null, checkSet = false;
+  let built = false, shown = false, painted = false, busy = false, rolling = false, clock = 0, mineRows = null, checkSet = false;
   const pv = { timer: 0, key: '' };
   const lobbyOn = () => doc.body.dataset.screen === 'lobby';
 
   // ---------- Small helpers ----------
   const ui = (name, arg) => { const a = ARC.audio; try { if (a && a.ui && typeof a.ui[name] === 'function') a.ui[name](arg); } catch (e) {} };
   const two = n => String(n).padStart(2, '0');
-  const mmss = s => `${Math.floor(s / 60)}:${two(Math.round(s) % 60)}`;
+  const mmss = s => { const r = Math.round(s); return `${Math.floor(r / 60)}:${two(r % 60)}`; };
   const hms = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return `${two(Math.floor(s / 3600))}:${two(Math.floor(s / 60) % 60)}:${two(s % 60)}`; };
   const toMidnight = () => { const d = new Date(), m = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1); return m - d; };
   const stagesOf = (c, t) => (c && t && P.playable(t) && P.stages(c, t)) || [];
@@ -48,7 +48,8 @@
   // text (so a zh-Hant page converts only what is Chinese). A pack of one stage is named by the pack
   function nameOf(c, t, sg, many) {
     const text = P.stageName(t, sg);
-    if (!text) return { text: many ? T.lbStage(sg.n) : P.trackName(c, t), lang: '' };
+    // (bare: only its number so far; the name comes with the pack's data)
+    if (!text) return { text: many ? T.lbStage(sg.n) : P.trackName(c, t), lang: '', bare: many };
     const own = sg.title && typeof sg.title === 'object' ? !!sg.title[ARC.lang.data] : true;
     return { text, lang: own ? '' : 'en' };
   }
@@ -155,9 +156,9 @@
         <button type="button" class="lb-dice" id="lb-dice" aria-label="${esc(T.lbDie)}" title="${esc(T.lbDie)}"><span class="lb-die" id="lb-die" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(n =>
           `<span class="lb-df f${n}">${Array.from({ length: 9 }, (_, k) => (PIPS[n].includes(k + 1) ? `<i style="grid-area:${Math.floor(k / 3) + 1}/${k % 3 + 1}"></i>` : '')).join('')}</span>`).join('')}</span></button>
       </div>
-      <section class="lb-tonight" id="lb-tonight" aria-labelledby="lb-tn-k" hidden></section>
+      <section class="lb-tonight" id="lb-tonight" hidden></section>
       <div class="lb-panel" id="lb-panel" role="tabpanel" hidden>
-        <section class="lb-deck" id="lb-deck" aria-labelledby="lb-title"></section>
+        <section class="lb-deck" id="lb-deck"></section>
         <section class="lb-set" id="lb-set" aria-labelledby="lb-set-h" hidden>
           <h2 class="label" id="lb-set-h">${esc(T.lbSetList)}</h2>
           <ol class="lb-list" id="lb-list"></ol>
@@ -258,7 +259,8 @@
   }
   function onPack(pack) {
     if (!pack || pack.t !== cur.t) return;
-    if (pack.t.kind === 'mine') { mineRows = pack.pool.rows.length; drawDeck(); return; }
+    // (the review boxes are built again on every load: of two loads at once, the one asked for last is the pack)
+    if (pack.t.kind === 'mine') { mineRows = (P.loaded(pack.t) || pack).pool.rows.length; drawDeck(); return; }
     readLearn(pack);
     // (the pack may hold fewer stages than the page's table said: keep the cue inside it)
     const list = stagesOf(cur.c, cur.t);
@@ -271,8 +273,24 @@
     if (!c || !t || !P.playable(t)) return;
     if (t.kind === 'mine' && !mineWords(c)) return;
     const go = () => { if (cur.t === t) P.load(c, t).then(onPack, () => {}); };
-    // Two frames: the lobby is on the screen before the first data file is asked for
-    if (shown) go(); else requestAnimationFrame(() => requestAnimationFrame(go));
+    if (painted) go(); else afterPaint(go);
+  }
+  // The lobby is on the screen before the first data file is asked for: the browser says when it has painted
+  // (paint timing); where it does not, two frames and a moment. A page opened in the background paints nothing:
+  // it loads after a second and a half all the same
+  function afterPaint(fn) {
+    const go = () => { painted = true; fn(); };
+    let asked = false;
+    const once = () => { if (!asked) { asked = true; go(); } };
+    try {
+      if (performance.getEntriesByName('first-contentful-paint').length) { once(); return; }
+      const po = new PerformanceObserver(list => { if (list.getEntriesByName('first-contentful-paint').length) { po.disconnect(); once(); } });
+      po.observe({ type: 'paint', buffered: true });
+      setTimeout(once, 1500);
+    } catch (e) {
+      requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(once, 50)));
+      setTimeout(once, 1500);
+    }
   }
 
   // ---------- Drawing ----------
@@ -312,7 +330,8 @@
     // (a first visit has one thing to do: pick a language)
     const ch = cur.c ? S.tonight() : null, x = ch ? P.find(ch.track) : null;
     box.hidden = !x;
-    if (!x) { box.innerHTML = ''; return; }
+    if (!x) { box.innerHTML = ''; box.removeAttribute('aria-labelledby'); return; }
+    box.setAttribute('aria-labelledby', 'lb-tn-k');
     const streak = S.streak(), name = P.trackName(x.c, x.t, true);
     const goal = ch.type === 'rank' ? T.lbTnRank(ch.target) : T.lbTnAcc(ch.target);
     box.dataset.date = ch.date;
@@ -380,7 +399,7 @@
     return `<div class="lb-dk-top">${packBtn(c, t)}${bpmHtml(t)}</div>
       <div class="lb-cue">
         <span class="lb-no num" aria-hidden="true">${two(n)}</span>
-        <h2 class="lb-title" id="lb-title"><span class="sr">${esc(T.lbStage(n))}: </span><span${langAttr(nm.lang)}>${esc(nm.text)}</span></h2>
+        <h2 class="lb-title" id="lb-title">${nm.bare ? '' : `<span class="sr">${esc(T.lbStage(n))}: </span>`}<span${langAttr(nm.lang)}>${esc(nm.text)}</span></h2>
         <p class="lb-meta">${esc(T.lbWords(sg.size))}${secs ? ` · <span class="num">${mmss(secs)}</span>` : ''}</p>
       </div>
       ${ladderHtml(true)}
@@ -391,7 +410,8 @@
   }
   function drawDeck() {
     const box = $('lb-deck');
-    if (!cur.c || !cur.t) { box.innerHTML = ''; return; }
+    if (!cur.c || !cur.t) { box.innerHTML = ''; box.removeAttribute('aria-labelledby'); return; }
+    box.setAttribute('aria-labelledby', 'lb-title');
     // The logo's glow swells with the cued pack's tempo (a slow swell, never a flash)
     $('lobby').style.setProperty('--beat', `${(60 / bpmOf(cur.t)).toFixed(3)}s`);
     box.dataset.kind = !P.playable(cur.t) ? 'soon' : cur.t.kind === 'mine' ? 'mine' : 'stage';
@@ -451,7 +471,8 @@
     if (!D || typeof D.cue !== 'function' || !lobbyOn()) return;
     pv.timer = setTimeout(() => {
       if (!lobbyOn()) return;
-      const q = D.LOBBY_PREVIEW === false ? null : cue();
+      // (music switched off: nothing would be heard, so no track is prepared either)
+      const q = D.LOBBY_PREVIEW === false || prefs.music === false ? null : cue();
       try {
         if (!q || !ARC.song) { pv.key = ''; if (D.preview) D.preview(false); return; }
         const theme = S.theme(), key = `${q.t.id}|${q.stage}|${theme}`;
@@ -660,7 +681,8 @@
       const sel = i === 0 ? !on : on && level === i - 1;
       return `<button type="button" class="chip" role="radio" aria-checked="${sel}" data-vol="${k}" data-v="${i}" data-k="${k}-${i}">${esc(name)}</button>`;
     }).join('')}</div></div>`;
-    const step = (k, text, less, more, lo, hi) => `<div class="st-step"><button type="button" class="chip" data-step="${k}" data-by="-1" data-k="${k}-less" aria-label="${esc(less)}"${lo ? ' disabled' : ''}>−</button><b class="num" aria-live="polite">${text}</b><button type="button" class="chip" data-step="${k}" data-by="1" data-k="${k}-more" aria-label="${esc(more)}"${hi ? ' disabled' : ''}>+</button></div>`;
+    // − value +: at an end the button is marked aria-disabled, not disabled, so the focus is not thrown off it
+    const step = (k, text, less, more, lo, hi) => `<div class="st-step"><button type="button" class="chip" data-step="${k}" data-by="-1" data-k="${k}-less" aria-label="${esc(less)}"${lo ? ' aria-disabled="true"' : ''}>−</button><b class="num" aria-live="polite">${text}</b><button type="button" class="chip" data-step="${k}" data-by="1" data-k="${k}-more" aria-label="${esc(more)}"${hi ? ' aria-disabled="true"' : ''}>+</button></div>`;
     const got = S.THEMES.filter(x => x.unlocked(feats)).length;
     body.innerHTML = `
       <section class="st-me" aria-label="${esc(T.lbLevel(lv.L))}">
@@ -731,10 +753,13 @@
       if (music) { prefs.music = i > 0; if (i > 0) prefs.volM = i - 1; } else { prefs.sound = i > 0; if (i > 0) prefs.volS = i - 1; }
       ARC.savePrefs(); volumes(); drawSheet();
       ui(i > 0 ? 'on' : 'off');
+      if (music) cuePreview();
       return;
     }
     const st = el.closest('[data-step]');
-    if (st && !st.disabled) {
+    if (st) {
+      // (at its end a step button stays where it is, focus and all: it only stops answering)
+      if (st.getAttribute('aria-disabled') === 'true') return;
       const by = Number(st.dataset.by);
       if (st.dataset.step === 'speed') prefs.speed = ARC.clamp(Math.round((prefs.speed + by * 0.1) * 10) / 10, 0.5, 2);
       else prefs.offset = ARC.clamp(prefs.offset + by * 10, -200, 200);

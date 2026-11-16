@@ -209,11 +209,45 @@
     }
     return buf;
   }
-  // Automation helpers. A new move must start from where the value is, also in the middle of a ramp
-  // (cancelScheduledValues alone would jump back to the ramp's start)
-  function hold(p, t) {
-    if (p.cancelAndHoldAtTime) p.cancelAndHoldAtTime(t);
-    else { const v = p.value; p.cancelScheduledValues(t); p.setValueAtTime(v, t); }
+  // A parameter that is only ever moved through here, so its value at any time is known and every new move can
+  // start exactly from it, also in the middle of a ramp and also for a time still ahead (cancelScheduledValues
+  // alone jumps back to a ramp's start; cancelAndHoldAtTime is not in every browser and tells no value).
+  // The moves kept in `segs` mirror the browser's timeline: { t, kind: 'set' | 'lin' | 'exp' | 'target', ... }
+  function track(p, v0) {
+    let segs = [{ t: -1, kind: 'set', v: v0 }];
+    const active = x => { let a = segs[0]; for (let i = 1; i < segs.length && segs[i].t <= x; i++) a = segs[i]; return a; };
+    const valueAt = x => {
+      const a = active(x);
+      if (a.kind === 'set') return a.v;
+      if (a.kind === 'target') return a.v + (a.v0 - a.v) * Math.exp(-(x - a.t) / a.tc);
+      if (x >= a.t1) return a.v;
+      const k = (x - a.t) / (a.t1 - a.t);
+      return a.kind === 'exp' ? a.v0 * Math.pow(a.v / a.v0, k) : a.v0 + (a.v - a.v0) * k;
+    };
+    // Everything from time x on is taken back and the value pinned at x
+    const anchor = x => {
+      const a = active(x), v = valueAt(x);
+      p.cancelScheduledValues(x);
+      // (a ramp is one event at its END: cancelling took it away whole, so its first part is written again)
+      if ((a.kind === 'exp' || a.kind === 'lin') && a.t < x && a.t1 >= x) { if (a.kind === 'exp') p.exponentialRampToValueAtTime(v, x); else p.linearRampToValueAtTime(v, x); } else p.setValueAtTime(v, x);
+      segs = segs.filter(s => s.t < x);
+      if (segs.length > 40) segs = segs.slice(-20);
+      segs.push({ t: x, kind: 'set', v });
+      return v;
+    };
+    return {
+      valueAt,
+      ramp(v, t, len, exp) {
+        const v0 = anchor(t), t1 = t + Math.max(0.005, len);
+        if (exp) p.exponentialRampToValueAtTime(v, t1); else p.linearRampToValueAtTime(v, t1);
+        segs.push({ t: t + 1e-9, t1, kind: exp ? 'exp' : 'lin', v0, v });
+      },
+      target(v, t, tc) {
+        const v0 = anchor(t);
+        p.setTargetAtTime(v, t, tc);
+        segs.push({ t: t + 1e-9, kind: 'target', v0, v, tc });
+      }
+    };
   }
   function wire(c, opts = {}) {
     const X = MIX(), D = X.deck;
@@ -259,7 +293,18 @@
       roomIn.connect(conv).connect(g(X.room.wet)).connect(soundVol);
       gateG.connect(g(X.room.player)).connect(roomIn); fx.connect(g(X.room.fx)).connect(roomIn);
     }
-    const lpF = lp.frequency, hpF = hp.frequency, dG = deckG.gain;
+    const L = track(lp.frequency, D.openHz), H = track(hp.frequency, D.floorHz), G = track(deckG.gain, 1);
+    // Cuts of the filter armed for a time still ahead (an answer chosen early): a move that comes before them
+    // (a missed note's dip) takes the filter's timeline back from its own time on, so they are written again
+    let plans = [];
+    const cutAt = (time, len, hz) => {
+      L.target(hz || D.brakeHz, time, 0.004);
+      L.ramp(D.openHz, time + 0.02, Math.max(0.03, len - 0.02), true);
+    };
+    const replan = time => {
+      plans = plans.filter(p => p.time > c.currentTime).sort((a, b) => a.time - b.time);
+      for (const p of plans) if (p.time > time) p.apply();
+    };
     const api = {
       ctx: c, bus: { drums, music, player, fx, ui }, delay, t0: 0, phone: !!opts.phone, lite: !!opts.lite, spb: 0.5,
       nodes: { sum, lp, hp, deckG, pumpG, gateG, musicVol, soundVol, echo, throwSend, leadSend },
@@ -283,21 +328,25 @@
         throwSend.gain.setTargetAtTime(0, time + beats * api.spb, 0.02);
       },
       leadEcho(k) { leadSend.gain.setTargetAtTime(X.send.lead * k, c.currentTime, 0.02); },
+      // Takes back a throwEcho() armed for a time still ahead
+      unthrow(time) { throwSend.gain.cancelScheduledValues(Math.max(0, time - 0.006)); },
       deck: {
         // The brake and the fader cut: the low-pass closes at once and opens again over len seconds
         cut(time, len, hz) {
-          hold(lpF, time);
-          lpF.setTargetAtTime(hz || D.brakeHz, time, 0.004);
-          lpF.setValueAtTime(hz || D.brakeHz, time + 0.02);
-          lpF.exponentialRampToValueAtTime(D.openHz, time + Math.max(0.05, len));
+          cutAt(time, len, hz);
+          replan(time);
+          plans.push({ time, apply: () => cutAt(time, len, hz) });
         },
         // Takes back a cut() armed for a time still ahead
-        uncut(time) { hold(lpF, Math.max(0, time - 0.002)); lpF.setTargetAtTime(D.openHz, time, 0.03); },
+        uncut(time) {
+          plans = plans.filter(p => p.time !== time);
+          L.target(D.openHz, Math.max(0, time - 0.002), 0.03);
+          replan(time);
+        },
         open(time, len) {
           const l = Math.max(0.02, len || 0);
-          hold(lpF, time); lpF.exponentialRampToValueAtTime(D.openHz, time + l);
-          hold(hpF, time); hpF.exponentialRampToValueAtTime(D.floorHz, time + l);
-          hold(dG, time); dG.linearRampToValueAtTime(1, time + l);
+          L.ramp(D.openHz, time, l, true); H.ramp(D.floorHz, time, l, true); G.ramp(1, time, l, false);
+          replan(time);
         },
         // The lobby: the club heard from the street
         door(time, len) { api.deck.set(D.doorHz, D.doorGain, time, len); },
@@ -307,14 +356,13 @@
         close(time, len) { api.deck.set(D.pauseHz, 0, time, len); },
         set(hz, gain, time, len) {
           const l = Math.max(0.02, len || 0);
-          hold(lpF, time); lpF.exponentialRampToValueAtTime(hz, time + l);
-          hold(dG, time); dG.linearRampToValueAtTime(gain, time + l);
+          plans = [];
+          L.ramp(hz, time, l, true); G.ramp(gain, time, l, false);
         },
         // A build: the lows drain away under the snare roll and come back with the drop
-        rise(time, len) {
-          hold(hpF, time); hpF.exponentialRampToValueAtTime(D.buildHz, time + len);
-          hpF.setTargetAtTime(D.floorHz, time + len, 0.004);
-        }
+        rise(time, len) { H.ramp(D.buildHz, time, len, true); H.target(D.floorHz, time + len, 0.004); },
+        // (tests) the filter's cutoff and the deck's gain as planned for a time
+        at: time => ({ lp: L.valueAt(time), hp: H.valueAt(time), gain: G.valueAt(time) })
       },
       volumes(music, sound) {
         musicVol.gain.setTargetAtTime(music, c.currentTime, 0.015);
@@ -326,9 +374,8 @@
       },
       // Pump, gate and echo send back to rest (a round or a preview starts from a known state)
       rest(time) {
-        hold(pumpG.gain, time); pumpG.gain.setTargetAtTime(1, time, 0.01);
-        hold(gateG.gain, time); gateG.gain.setTargetAtTime(1, time, 0.005);
-        hold(throwSend.gain, time); throwSend.gain.setTargetAtTime(0, time, 0.01);
+        // (these three are moved with setTargetAtTime only: a new target takes over from wherever the value is)
+        for (const [p, v, tc] of [[pumpG.gain, 1, 0.01], [gateG.gain, 1, 0.005], [throwSend.gain, 0, 0.01]]) { p.cancelScheduledValues(time); p.setTargetAtTime(v, time, tc); }
       }
     };
     return api;
@@ -390,7 +437,8 @@
     off() { uiPlay([[7, 0, 0.2, MIX().ui.toggle, 0]]); },
     // PLAY: the open fifth that closes a sign
     go() { const v = MIX().ui.go; uiPlay([[12, 0, 0.5, v], [19, 0, 0.5, v * 0.56]]); },
-    back() { uiPlay([[-5, 0, 0.16, MIX().ui.step]]); },
+    // (down a third onto the tonic: never lower than the tonic, nothing in these sounds is low)
+    back() { uiPlay([[3, 0, 0.18, MIX().ui.step, 0]]); },
     ok() { const v = MIX().ui.toggle; uiPlay([[7, 0, 0.12, v], [12, 0.06, 0.22, v]]); },
     // The result (extras): the rank lands on a chord of pure tones, brighter for a better rank, with no thump;
     // the "+" is one glass note above it
@@ -429,8 +477,24 @@
     c.oncomplete = e => ok(e.renderedBuffer);
     try { const p = c.startRendering(); if (p && p.then) p.then(ok, rej); } catch (e) { rej(e); }
   });
+  // An offline context computes every node that exists for every block, also the ones whose sound is far ahead,
+  // so a long render with everything scheduled up front takes time that grows with the square of its length.
+  // Where the context can be suspended, `step(horizon)` is called every quarter second of the render to schedule
+  // what begins before `horizon` (context seconds): the render then works like the live scheduler does
+  const STEP = 0.25;
+  function renderSteps(c, step) {
+    if (typeof step !== 'function') return render(c);
+    if (typeof c.suspend !== 'function') { step(Infinity); return render(c); }
+    const total = c.length / c.sampleRate;
+    step(2 * STEP);
+    for (let k = 1; k * STEP < total; k++) {
+      c.suspend(k * STEP).then(() => { try { step((k + 2) * STEP); } catch (e) { console.error(e); } c.resume(); }, () => {});
+    }
+    return render(c);
+  }
   // The limiter starts closed and needs a moment to open: renders get this much silence in front, cut off again
-  // together with the limiter's own delay, so second 0 of the result is second graph.t0 of the context
+  // together with the limiter's own delay, so second 0 of the result is second graph.t0 of the context.
+  // build(ctx, graph) schedules; it may return a step(horizon) function (see renderSteps)
   const PRE = 0.5;
   function offline(seconds, build, opts = {}) {
     const C = OAC();
@@ -442,7 +506,7 @@
       g = wire(c, opts);
       g.t0 = PRE;
     } catch (e) { return Promise.reject(e); }
-    return Promise.resolve().then(() => build(c, g)).then(() => render(c)).then(buf => {
+    return Promise.resolve().then(() => build(c, g)).then(step => renderSteps(c, step)).then(buf => {
       const skip = Math.round((PRE + g.delay) * sr), out = c.createBuffer(2, n, sr);
       for (let ch = 0; ch < 2; ch++) out.getChannelData(ch).set(buf.getChannelData(ch).subarray(skip, skip + n));
       return out;
@@ -477,7 +541,7 @@
     get phone() { return graph ? graph.phone : phoneOn(); },
     setVolumes, ui, neon, offline, wav,
     // For synth.js and tests
-    render, impulse, PRE,
+    render, renderSteps, impulse, PRE,
     _latency(x) { forced = Number.isFinite(x) ? x : null; },
     _unlock: unlock
   };

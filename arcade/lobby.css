@@ -178,9 +178,10 @@
   .lb-list.has-learn .lb-st { grid-template-columns: 24px minmax(0, 1fr) auto 26px; }
   .lb-st-ln { grid-area: 1 / 4 / 3 / 5; justify-self: end; }
 }
-.lb-pip { width: 21px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 11px; font-weight: 800; font-style: normal; line-height: 1; color: var(--text-2);
-  opacity: 0.45; box-shadow: inset 0 0 0 1px var(--line); }
-.lb-pip.on { opacity: 1; font-weight: 900; font-style: italic; box-shadow: inset 0 0 0 1px currentColor; }
+/* (not played yet: the difficulty's letter, dimmed by colour and still 4.5:1 on the row's ground) */
+.lb-pip { width: 21px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 11px; font-weight: 800; font-style: normal; line-height: 1;
+  color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); box-shadow: inset 0 0 0 1px var(--line); }
+.lb-pip.on { font-weight: 900; font-style: italic; box-shadow: inset 0 0 0 1px currentColor; }
 .lb-pip.on.r-S { color: var(--gold); } .lb-pip.on.r-A { color: var(--deck-a); } .lb-pip.on.r-B { color: var(--good); } .lb-pip.on.r-C { color: #e0a64a; } .lb-pip.on.r-D { color: #c9a0a0; }
 /* The cued row: a bar of light at its edge and a raised ground (a shape as well as a colour) */
 .lb-st[aria-current="true"] { background: var(--bg-2); }
@@ -201,8 +202,10 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
 .cr-nm { font-size: 16px; font-weight: 800; overflow-wrap: anywhere; }
 .cr-sub { font-size: 13px; color: var(--text-2); }
 .cr-rt { flex: none; display: grid; justify-items: end; gap: 2px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text-2); white-space: nowrap; }
-.cr-cl { opacity: 0.6; } .cr-cl.some { opacity: 1; color: var(--text); }
-.cr-pl { opacity: 0.6; } .cr-pl.some { opacity: 1; color: var(--gold); font-weight: 800; }
+.cr-cl, .cr-pl { color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); }
+.cr-cl.some { color: var(--text); }
+.cr-pl.some { color: var(--gold); font-weight: 800; }
+.cr-pl:not(.some) .mk { color: inherit; }
 .cr-pl .mk { font-weight: 900; }
 .cr-row[aria-current="true"] { background: var(--panel); }
 .cr-row[aria-current="true"]::before { content: ''; position: absolute; left: 4px; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--neon); }
@@ -216,7 +219,7 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
 .st-xp i { display: block; height: 100%; border-radius: 3px; background: var(--neon); }
 .st-xpn { font-size: 13px; font-weight: 700; color: var(--text-2); white-space: nowrap; }
 .st-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 0; }
-.st-stats div { min-width: 0; padding: 10px 6px 8px; border-radius: 12px; text-align: center; box-shadow: inset 0 0 0 1px var(--line); }
+.st-stats div { min-width: 0; padding: 10px 6px 8px; display: grid; grid-template-rows: 1fr auto; border-radius: 12px; text-align: center; box-shadow: inset 0 0 0 1px var(--line); }
 .st-stats dt { font-size: 12px; line-height: 1.25; color: var(--text-2); overflow-wrap: anywhere; }
 .st-stats dd { margin: 4px 0 0; font-size: 22px; line-height: 1.1; }
 .st-vol { margin: 0 0 12px; }
@@ -229,7 +232,7 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
 .st-sw small { display: block; margin-top: 1px; font-size: 13px; color: var(--text-2); }
 .st-step { display: inline-flex; align-items: center; gap: 4px; }
 .st-step .chip { width: 48px; height: 48px; padding: 0; font-size: 22px; font-weight: 700; color: var(--text); }
-.st-step .chip:disabled { opacity: 0.35; cursor: default; }
+.st-step .chip[aria-disabled="true"] { opacity: 0.35; cursor: default; }
 .st-step b { min-width: 86px; text-align: center; font-size: 18px; }
 .row > b.grow { font-size: 15px; font-weight: 700; }
 .st-check { margin-top: 12px; align-items: center; }
@@ -266,7 +269,7 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
 .st-keys th span { display: block; }
 .st-keys th span + span { margin-top: 4px; }
 .st-keys kbd { display: inline-grid; place-items: center; vertical-align: middle; min-width: 24px; height: 24px; margin-right: 3px; padding: 0 6px; border-radius: 6px; font: 700 12px/1 var(--ff); color: var(--text); box-shadow: inset 0 0 0 1px var(--line), inset 0 -2px 0 var(--line); }
-.st-build { margin: 22px 0 0; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-2); opacity: 0.7; }
+.st-build { margin: 22px 0 0; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-2); }
 
 /* ---------- Short screens (a small phone, a browser with its bars): PLAY stays in sight ----------
    Everything above it is a little lower, and the hint about EASY moves under the buttons */
