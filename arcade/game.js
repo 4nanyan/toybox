@@ -578,7 +578,8 @@
   // A note is hit: a tap, a WIDE note, the head of a long note, the END bar
   function hitNote(i, lane, t, o) {
     const r = R, v = r.v, n = r.notes[i], a = Math.abs(o), grade = gradeOf(r, a);
-    timing(o);
+    // (the END bar takes any tap and ends the track: it is not counted into the mean timing)
+    if (n.type !== 'end') timing(o);
     v.nt[i] = ARC.deck.beatAt(t);
     judge(1, grade, exact(r, a));
     crowd(CROWD_HIT[grade]);

@@ -180,7 +180,7 @@
   // ui ─────────────│─│──────────────────────────────────────► sound volume ─┤
   //                 └─┴─► ECHO (3/16 note, feedback, low-pass in the loop) ─► sound volume
   //                   └─► ROOM (short impulse; not in lite mode) ──────────► sound volume
-  // sum ─► 28 Hz high-pass ─► phone high-pass (110 Hz, touch devices) ─► limiter ─► trim ─► soft clip ─► out
+  // sum ─► 20 Hz high-pass ─► phone high-pass (110 Hz, touch devices) ─► limiter ─► trim ─► soft clip ─► out
   // The kick does not go through the pump (it is what the pump makes room for); nor do the other drums.
   let clipCurve = null;
   function softClip(X) {
