@@ -172,9 +172,12 @@
   const dieSpin = { x: 0, y: 0 };
 
   // ---------- The page, built once ----------
+  // (here(): the lobby's own markup is in the page. The page replaces it with one line and a way to try again
+  // when a script of the arcade failed to load: what is still under way then, a data file, the clock, must find
+  // nothing to draw into rather than fail; a later show() builds the lobby again)
+  const here = () => !!$('lb-deck');
   function build() {
-    if (built) return;
-    built = true;
+    if (built && here()) return;
     const lobby = $('lobby');
     lobby.innerHTML = `
       <header class="lb-top">
@@ -198,6 +201,8 @@
         </section>
       </div>
       <p class="sr" id="lb-status" role="status"></p>`;
+    if (built) return;
+    built = true;
     lobby.addEventListener('click', onClick);
     const sheet = $('sheet');
     if (sheet) {
@@ -206,10 +211,10 @@
       sheet.addEventListener('close', onSheetClose);
     }
     doc.addEventListener('keydown', onKey);
-    window.addEventListener('hashchange', () => { if (lobbyOn()) { const q = resolve(S.readHash(location.hash)); if (q) setCue(q); } });
+    window.addEventListener('hashchange', () => { if (lobbyOn() && here()) { const q = resolve(S.readHash(location.hash)); if (q) setCue(q); } });
     // Back from the study app through the browser's own "back" (the page comes out of its cache as it was left):
     // the list of words to learn may be shorter now
-    window.addEventListener('pageshow', e => { if (e.persisted && lobbyOn()) { fromStudy = wentToLearn; refresh(); } });
+    window.addEventListener('pageshow', e => { if (e.persisted && lobbyOn() && here()) { fromStudy = wentToLearn; refresh(); } });
     ARC.on('screen', name => {
       busy = false;
       if (name !== 'lobby') { clearInterval(clock); clock = 0; clearTimeout(pv.timer); pv.key = ''; }
@@ -291,7 +296,7 @@
     learn = { id: pack.t.id, count, part };
   }
   function onPack(pack) {
-    if (!pack || pack.t !== cur.t) return;
+    if (!pack || pack.t !== cur.t || !here()) return;
     // (the review boxes are built again on every load: of two loads at once, the one asked for last is the pack)
     if (pack.t.kind === 'mine') { mineRows = (P.loaded(pack.t) || pack).pool.rows.length; drawDeck(); return; }
     readLearn(pack);
@@ -380,7 +385,7 @@
   }
   // Once a second while the lobby shows: the countdown to the next set, and a new day's set at midnight
   function tick() {
-    if (doc.hidden || !lobbyOn()) return;
+    if (doc.hidden || !lobbyOn() || !here()) return;
     const box = $('lb-tonight');
     if (!box || box.hidden) return;
     if (box.dataset.date !== S.today()) { drawTonight(); return; }
@@ -496,7 +501,7 @@
   }
   // Redraw from storage (after a round, a theme change, a return from the study app)
   function refresh() {
-    if (!built) return;
+    if (!built || !here()) return;
     const have = cur.t && cur.t.kind !== 'mine' ? P.loaded(cur.t) : null;
     if (have) readLearn(have);
     drawAll();
@@ -623,6 +628,7 @@
     dieTo(dieSpin.x, dieSpin.y, calm ? 0 : DIE_MS);
     const land = () => {
       rolling = false;
+      if (!here()) return;
       $('lb-dice').classList.remove('rolling');
       if (cur.c !== c || !lobbyOn()) return;
       setCue({ c, t: won.t, n: won.n });
@@ -857,7 +863,7 @@
   // Keys in the lobby: Up and Down move the cue through the set list, Left and Right change the difficulty
   // (on the signs they walk the signs, as tabs do), Enter starts when the focus is on nothing of its own
   function onKey(e) {
-    if (e.altKey || e.ctrlKey || e.metaKey || !lobbyOn()) return;
+    if (e.altKey || e.ctrlKey || e.metaKey || !lobbyOn() || !here()) return;
     const sheet = $('sheet');
     if (sheet && sheet.open) return;
     const a = doc.activeElement, tag = a && a.tagName;
