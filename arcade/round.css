@@ -96,7 +96,7 @@
   opacity: 1; border-top-color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold); background: var(--panel); color: var(--gold); }
 .s-miss.x0 .rd-ans[data-lane="0"], .s-miss.x1 .rd-ans[data-lane="1"], .s-miss.x2 .rd-ans[data-lane="2"], .s-miss.x3 .rd-ans[data-lane="3"] { opacity: 0.5; }
 .s-miss.x0 .rd-ans[data-lane="0"]::after, .s-miss.x1 .rd-ans[data-lane="1"]::after, .s-miss.x2 .rd-ans[data-lane="2"]::after, .s-miss.x3 .rd-ans[data-lane="3"]::after {
-  content: '×'; position: absolute; top: 0; right: 6px; color: var(--miss); font-size: 18px; line-height: 20px; font-weight: 900; }
+  content: '×'; position: absolute; top: -2px; right: 5px; color: var(--miss); font-size: 15px; line-height: 18px; font-weight: 900; }
 .s-ok .rd-read, .s-miss .rd-read { opacity: 1; }
 
 /* The pads: a rest for the thumbs, no text. A pressed pad is lit on the small canvas over them */

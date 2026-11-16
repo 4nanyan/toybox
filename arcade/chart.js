@@ -15,10 +15,12 @@
   const TRAVEL = { EASY: 8, NORMAL: 6, HARD: 5, EXTREME: 4 };
   const WINDOWS = { EASY: [110, 180, 260], NORMAL: [90, 150, 230], HARD: [75, 125, 200], EXTREME: [60, 105, 170] };
   // Room around a word, in beats: no note earlier than FIRST after a gate (the question is being read; on EASY
-  // these are two whole beats) and none later than LAST before the next (EASY: the answer zone, where any tap is
-  // the answer; above: one beat of air)
+  // these are two whole beats) and none later than LAST before the next (above EASY: one beat of air).
+  // EASY's answer zone is the last ANSWER_ZONE beats before a gate: any tap there chooses an answer, so the last
+  // note lies a whole beat before the zone opens and its timing window is over when the zone begins
   const FIRST = { EASY: 2, NORMAL: 1.5, HARD: 1, EXTREME: 1 };
-  const LAST = { EASY: 2, NORMAL: 1, HARD: 1, EXTREME: 1 };
+  const LAST = { EASY: 3, NORMAL: 1, HARD: 1, EXTREME: 1 };
+  const ANSWER_ZONE = 2;
   // Finest step a difficulty plays, in sixteenths: EASY whole beats, NORMAL and HARD eighths, EXTREME sixteenths
   // (only as pairs that alternate thumbs)
   const GRID = { EASY: 4, NORMAL: 2, HARD: 2, EXTREME: 1 };
@@ -284,14 +286,14 @@
     const mk = (beat, type, lane) => ({ id: 0, beat, type, lane, deck: deckOf(lane), len: 0, path: null, pair: -1, midi: 60 + [0, 3, 7, 12][lane], tone: lane });
     let song, notes, script;
     if (step === 'word') {
-      // Three gates with digit questions, a word every two bars as on EASY
-      song = ARC.song.plain({ bars: 8, gateBeats: [8, 16, 24], diff: 'EASY' });
+      // Three gates with digit questions, one a bar (a digit is read at a glance): 10 s at 120 BPM
+      song = ARC.song.plain({ bars: 5, gateBeats: [8, 12, 16], diff: 'EASY' });
       notes = [];
       script = [{ beat: 0, key: 'gmCoachWord' }];
     } else {
-      // Six wide notes, left and right in turn, one every two beats: the hands find the beat
-      song = ARC.song.plain({ bars: 5, gateBeats: [], diff: 'EASY' });
-      notes = [4, 6, 8, 10, 12, 14].map((b, i) => Object.assign(mk(b, 'wide', i % 2 ? 2 : 0), {}));
+      // Six wide notes, left and right in turn, one a beat: the hands find the beat (6 s at 120 BPM)
+      song = ARC.song.plain({ bars: 3, gateBeats: [], diff: 'EASY' });
+      notes = [4, 5, 6, 7, 8, 9].map((b, i) => Object.assign(mk(b, 'wide', i % 2 ? 2 : 0), {}));
       script = [{ beat: 0, key: 'gmCoachTap' }];
     }
     notes.push(Object.assign(mk(song.endBeat, 'end', 0), {}));
@@ -303,5 +305,5 @@
     return { song, chart, script };
   }
 
-  ARC.chart = { V, TRAVEL, WINDOWS, FIRST, LAST, GRID, DENSITY, LONG, build, check, coach };
+  ARC.chart = { V, TRAVEL, WINDOWS, FIRST, LAST, ANSWER_ZONE, GRID, DENSITY, LONG, build, check, coach };
 })();
