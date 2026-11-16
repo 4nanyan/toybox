@@ -40,7 +40,14 @@
   function lengthOf(t, words, diff) {
     try { const g = ARC.song.gatesOf(words, diff, 4); return Number.isFinite(g.endBeat) ? (g.endBeat + 4) * 60 / bpmOf(t) : 0; } catch (e) { return 0; }
   }
-  const plusOn = (t, n) => { const g = S.stageGrade(t.id, P.MARK_DIFF, n); return !!g && g.mark === '+'; };
+  // A grade comes out of storage, and a restored backup or a damaged record can put anything there: only a rank
+  // letter and a mark are ever drawn or used as a class name (the old SS and SSS read as S); anything else is
+  // no grade at all
+  const grade = g => {
+    const rank = g && typeof g.rank === 'string' ? S.RANKS[S.rankIdx(g.rank)] : '';
+    return rank ? { rank, mark: g.mark === '+' ? '+' : g.mark === '-' ? '-' : '' } : null;
+  };
+  const plusOn = (t, n) => { const g = grade(S.stageGrade(t.id, P.MARK_DIFF, n)); return !!g && g.mark === '+'; };
   // The stage a pack opens on: the first without a "+" on EASY (the words are the point), else the first
   const openStage = (c, t) => { const sg = stagesOf(c, t).find(x => !plusOn(t, x.n)); return sg ? sg.n : 1; };
   const mineWords = c => { const on = P.mine.boxes(); return P.mine.list(c.id).filter(([, b]) => on.has(b)).length; };
@@ -56,8 +63,8 @@
   const langAttr = l => (l ? ` lang="${l}"` : '');
   // A difficulty not played yet shows its letter on a pip (X for EXTREME: E is EASY)
   const DIFF_LETTER = { EASY: 'E', NORMAL: 'N', HARD: 'H', EXTREME: 'X' };
-  const gradeHtml = g => `${g.rank}${g.mark === '+' ? '<sup class="mk plus">+</sup>' : g.mark === '-' ? '<sup class="mk minus">−</sup>' : ''}`;
-  const gradeSay = g => (g ? `${g.rank}${g.mark === '+' ? ` ${T.lbPlus}` : g.mark === '-' ? ` ${T.lbMinus}` : ''}` : T.lbNotPlayed);
+  const gradeHtml = g0 => { const g = grade(g0); return g ? `${g.rank}${g.mark === '+' ? '<sup class="mk plus">+</sup>' : g.mark === '-' ? '<sup class="mk minus">−</sup>' : ''}` : ''; };
+  const gradeSay = g0 => { const g = grade(g0); return g ? `${g.rank}${g.mark === '+' ? ` ${T.lbPlus}` : g.mark === '-' ? ` ${T.lbMinus}` : ''}` : T.lbNotPlayed; };
   // A redraw replaces the markup: whatever had the focus gets it back (by id or data-k), so keys keep working
   function keepFocus(root, draw) {
     const a = doc.activeElement, inside = a && a !== doc.body && root.contains(a) ? a : null;
@@ -68,6 +75,25 @@
     if (el && el !== doc.activeElement) el.focus({ preventScroll: true });
   }
   const say = text => { const el = $('lb-status'); if (el) el.textContent = text; };
+  // Redraws a block without replacing what did not change. The new markup is compared piece by piece (the
+  // block's children, matched by data-part) with what is there, and only a piece that differs is swapped. So when
+  // the pack's data arrives (a stage name, a count of words to learn) PLAY, the ladder, the pack button and the
+  // rows of the set list stay the very nodes they were: a tap is lost when its node is replaced between finger
+  // down and finger up (game builder's finding), and the focus stays where it is. A piece is compared by the
+  // markup it was made from (kept on the node), not by what it holds now: on a zh-Hant page shared/hant.js
+  // rewrites the text of every piece after it is drawn
+  function patch(box, html) {
+    const tpl = doc.createElement('template');
+    tpl.innerHTML = html;
+    const old = new Map([...box.children].map(el => [el.dataset.part, el]));
+    let at = box.firstChild;
+    for (const el of [...tpl.content.children]) {
+      const src = el.outerHTML, was = old.get(el.dataset.part), node = was && was.lbSrc === src ? was : el;
+      node.lbSrc = src;
+      if (node === at) at = at.nextSibling; else box.insertBefore(node, at);
+    }
+    while (at) { const next = at.nextSibling; at.remove(); at = next; }
+  }
 
   // ---------- Drawings ----------
   const ICON = {
@@ -336,16 +362,14 @@
     const goal = ch.type === 'rank' ? T.lbTnRank(ch.target) : T.lbTnAcc(ch.target);
     box.dataset.date = ch.date;
     box.classList.toggle('done', !!ch.done);
-    keepFocus(box, () => {
-      box.innerHTML = `
-        <div class="lb-tn-text">
+    keepFocus(box, () => patch(box, `
+        <div class="lb-tn-text" data-part="text">
           <p class="lb-tn-k"><span class="label" id="lb-tn-k">${esc(T.lbTonight)}</span>${streak ? `<span class="lb-tn-streak">${esc(T.lbStreak(streak))}</span>` : ''}</p>
           ${ch.done
             ? `<p class="lb-tn-what"><span class="lb-tn-ok">${ICON.check}${esc(T.lbTnDone)}</span> <span class="lb-tn-next" id="lb-tn-next">${esc(T.lbTnNext(hms(toMidnight())))}</span></p>`
             : `<p class="lb-tn-what"><b>${esc(name)}</b> · <span class="lb-tn-d">${ch.diff}</span> · ${esc(goal)} · <span class="lb-tn-xp">+${S.TONIGHT_XP} XP</span></p>`}
         </div>
-        ${ch.done ? '' : `<button type="button" class="lb-tn-go" id="lb-tn-go" aria-label="${esc(`${T.lbTnPlay}: ${name}, ${ch.diff}`)}" title="${esc(T.lbTnPlay)}">${ICON.play}</button>`}`;
-    });
+        ${ch.done ? '' : `<button type="button" class="lb-tn-go" data-part="go" id="lb-tn-go" aria-label="${esc(`${T.lbTnPlay}: ${name}, ${ch.diff}`)}" title="${esc(T.lbTnPlay)}">${ICON.play}</button>`}`));
   }
   // Once a second while the lobby shows: the countdown to the next set, and a new day's set at midnight
   function tick() {
@@ -358,54 +382,59 @@
   }
   function ladderHtml(marks) {
     const lad = marks ? S.ladder(cur.t.id, cur.n) : {};
-    return `<div class="lb-ladder" role="group" aria-label="${esc(T.lbDiff)}">${DIFF_IDS.map(d => {
-      const g = lad[d] || null;
+    return `<div class="lb-ladder" data-part="ladder" role="group" aria-label="${esc(T.lbDiff)}">${DIFF_IDS.map(d => {
+      const g = grade(lad[d]);
       return `<button type="button" class="lb-rung" data-diff="${d}" data-k="d-${d}" aria-pressed="${d === prefs.diff}"${marks ? ` aria-label="${esc(`${d}, ${gradeSay(g)}`)}"` : ''}><span class="lb-rd">${d}</span>${marks ? (g ? `<span class="lb-rg signal r-${g.rank}">${gradeHtml(g)}</span>` : '<span class="lb-rg none">–</span>') : ''}</button>`;
     }).join('')}</div>`;
   }
   const packBtn = (c, t) => `<button type="button" class="lb-pack" id="lb-pack" aria-haspopup="dialog" aria-label="${esc(`${P.trackName(c, t)} · ${T.lbChoosePack}`)}"><span>${esc(P.trackName(c, t))}</span>${ICON.down}</button>`;
   const bpmHtml = t => `<span class="lb-bpm"><b class="num">${bpmOf(t)}</b>BPM</span>`;
-  const goHtml = on => `<div class="lb-go"><button type="button" class="btn btn-primary btn-big" id="lb-play"${on ? '' : ' disabled'}>${ICON.play}${esc(T.lbPlay)}</button><button type="button" class="btn lb-mix" id="lb-mix"${on ? '' : ' disabled'}>${esc(T.lbMix)}</button></div>`;
+  const goHtml = on => `<div class="lb-go" data-part="go"><button type="button" class="btn btn-primary btn-big" id="lb-play"${on ? '' : ' disabled'}>${ICON.play}${esc(T.lbPlay)}</button><button type="button" class="btn lb-mix" id="lb-mix"${on ? '' : ' disabled'}>${esc(T.lbMix)}</button></div>`;
   function deckHtml() {
     const { c, t, n } = cur;
-    const study = `<a class="lb-link" href="${esc(c.study)}">${esc(T.lbCourse)} <span aria-hidden="true">→</span></a>`;
+    const study = `<a class="lb-link" data-part="link" href="${esc(c.study)}">${esc(T.lbCourse)} <span aria-hidden="true">→</span></a>`;
     if (!P.playable(t)) {
-      return `<div class="lb-dk-top">${packBtn(c, t)}<span class="lb-tag">${esc(T.lbSoon)}</span></div>
-        <h2 class="sr" id="lb-title">${esc(P.trackName(c, t))}</h2>
-        <p class="lb-msg">${esc(T.lbSoonMsg)}</p>${study}`;
+      return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}<span class="lb-tag">${esc(T.lbSoon)}</span></div>
+        <h2 class="sr" id="lb-title" data-part="title">${esc(P.trackName(c, t))}</h2>
+        <p class="lb-msg" data-part="msg">${esc(T.lbSoonMsg)}</p>${study}`;
     }
     if (t.kind === 'mine') {
       const list = P.mine.list(c.id), on = P.mine.boxes();
       if (!list.length) {
-        return `<div class="lb-dk-top">${packBtn(c, t)}</div>
-          <h2 class="sr" id="lb-title">${esc(P.trackName(c, t))}</h2>
-          <p class="lb-msg">${esc(T.lbMineEmpty)}</p>${study}`;
+        return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}</div>
+          <h2 class="sr" id="lb-title" data-part="title">${esc(P.trackName(c, t))}</h2>
+          <p class="lb-msg" data-part="msg">${esc(T.lbMineEmpty)}</p>${study}`;
       }
       const count = b => list.filter(([, x]) => x === b).length, all = list.every(([, b]) => on.has(b));
       const words = mineRows === null ? mineWords(c) : mineRows;
       const chip = (b, label, name) => `<button type="button" class="chip lb-box" data-box="${b}" data-k="b-${b}" aria-pressed="${on.has(b) && count(b) > 0}" aria-label="${esc(`${name}: ${T.lbWords(count(b))}`)}"${count(b) ? '' : ' disabled'}><b>${label}</b><small>${count(b)}</small></button>`;
-      return `<div class="lb-dk-top">${packBtn(c, t)}${bpmHtml(t)}</div>
-        <div class="lb-cue"><h2 class="lb-title" id="lb-title">${esc(T.lbWords(words))}</h2></div>
-        <div class="lb-boxes" role="group" aria-label="${esc(T.lbBoxes)}"><button type="button" class="chip lb-box" data-box="all" data-k="b-all" aria-pressed="${all}" aria-label="${esc(`${T.lbAll}: ${T.lbWords(list.length)}`)}"><b>${esc(T.lbAll)}</b><small>${list.length}</small></button>${P.mine.ALL_BOXES.map(b => chip(b, b === 8 ? '★' : String(b), b === 8 ? T.lbBoxDone : T.lbBox(b))).join('')}</div>
+      return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t)}</div>
+        <div class="lb-cue" data-part="cue"><h2 class="lb-title" id="lb-title">${esc(T.lbWords(words))}</h2></div>
+        <div class="lb-boxes" data-part="boxes" role="group" aria-label="${esc(T.lbBoxes)}"><button type="button" class="chip lb-box" data-box="all" data-k="b-all" aria-pressed="${all}" aria-label="${esc(`${T.lbAll}: ${T.lbWords(list.length)}`)}"><b>${esc(T.lbAll)}</b><small>${list.length}</small></button>${P.mine.ALL_BOXES.map(b => chip(b, b === 8 ? '★' : String(b), b === 8 ? T.lbBoxDone : T.lbBox(b))).join('')}</div>
         ${ladderHtml(false)}
         ${goHtml(words > 0)}
-        <p class="hint lb-note">${esc(T.lbMineNote)}</p>`;
+        <p class="hint lb-note" data-part="note">${esc(T.lbMineNote)}</p>`;
     }
     const list = stagesOf(c, t), sg = list[n - 1];
-    if (!sg) return `<div class="lb-dk-top">${packBtn(c, t)}${bpmHtml(t)}</div><h2 class="sr" id="lb-title">${esc(P.trackName(c, t))}</h2>${goHtml(false)}`;
+    if (!sg) return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t)}</div><h2 class="sr" id="lb-title" data-part="title">${esc(P.trackName(c, t))}</h2>${goHtml(false)}`;
     const nm = nameOf(c, t, sg, list.length > 1), secs = lengthOf(t, sg.size, prefs.diff);
-    const back = S.back(t.id, n), words = learn && learn.id === t.id ? learn.count[n] || 0 : 0, part = learn && learn.id === t.id ? learn.part[n] : '';
+    const known = !!learn && learn.id === t.id;
+    const back = S.back(t.id, n), words = known ? learn.count[n] || 0 : 0, part = known ? learn.part[n] : '';
     const plus = plusOn(t, n);
-    return `<div class="lb-dk-top">${packBtn(c, t)}${bpmHtml(t)}</div>
-      <div class="lb-cue">
+    // The words to learn of a stage are known only with the pack's data. Until it is there, a pack that has
+    // listed words keeps the row's place empty, so PLAY does not move under a finger when the row comes
+    const learnRow = words && part ? `<a class="lb-learn" data-part="learn" id="lb-learn" href="${esc(P.studyHref(t, part, back))}" data-back="${esc(back)}"><span class="lb-ln" aria-hidden="true">${words}</span><span>${esc(wl(words))}</span><span class="lb-arrow" aria-hidden="true">→</span></a>`
+      : known ? (!plus && fromStudy === back ? `<p class="lb-learned" data-part="learn">${esc(T.lbLearned)}</p>` : '')
+      : P.learnCount(t) > 0 ? '<div class="lb-learn" data-part="learn" aria-hidden="true"></div>' : '';
+    return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t)}</div>
+      <div class="lb-cue" data-part="cue">
         <span class="lb-no num" aria-hidden="true">${two(n)}</span>
         <h2 class="lb-title" id="lb-title">${nm.bare ? '' : `<span class="sr">${esc(T.lbStage(n))}: </span>`}<span${langAttr(nm.lang)}>${esc(nm.text)}</span></h2>
         <p class="lb-meta">${esc(T.lbWords(sg.size))}${secs ? ` · <span class="num">${mmss(secs)}</span>` : ''}</p>
       </div>
       ${ladderHtml(true)}
-      ${plus ? '' : `<p class="hint lb-hint">${esc(T.lbHint)}</p>`}
-      ${words && part ? `<a class="lb-learn" id="lb-learn" href="${esc(P.studyHref(t, part, back))}" data-back="${esc(back)}"><span class="lb-ln" aria-hidden="true">${words}</span><span>${esc(wl(words))}</span><span class="lb-arrow" aria-hidden="true">→</span></a>`
-        : !plus && learn && learn.id === t.id && fromStudy === back ? `<p class="lb-learned">${esc(T.lbLearned)}</p>` : ''}
+      ${plus ? '' : `<p class="hint lb-hint" data-part="hint">${esc(T.lbHint)}</p>`}
+      ${learnRow}
       ${goHtml(true)}`;
   }
   function drawDeck() {
@@ -415,19 +444,19 @@
     // The logo's glow swells with the cued pack's tempo (a slow swell, never a flash)
     $('lobby').style.setProperty('--beat', `${(60 / bpmOf(cur.t)).toFixed(3)}s`);
     box.dataset.kind = !P.playable(cur.t) ? 'soon' : cur.t.kind === 'mine' ? 'mine' : 'stage';
-    keepFocus(box, () => { box.innerHTML = deckHtml(); });
+    keepFocus(box, () => patch(box, deckHtml()));
   }
   // The set list: one row per stage. Rows carry no listeners (one click handler on the lobby reads data-n)
-  function rowHtml(c, t, sg, many) {
-    const nm = nameOf(c, t, sg, many), lad = S.ladder(t.id, sg.n);
+  // (the inside of a row, in pieces: patch() swaps only the piece that changed, the row itself stays)
+  function rowInner(c, t, sg) {
+    const nm = nameOf(c, t, sg, true), lad = S.ladder(t.id, sg.n), gs = DIFF_IDS.map(d => grade(lad[d]));
     const words = learn && learn.id === t.id ? learn.count[sg.n] || 0 : 0;
-    return `<li><button type="button" class="lb-st" data-n="${sg.n}" data-k="s-${sg.n}" aria-current="${sg.n === cur.n}">
-      <span class="lb-st-no num">${two(sg.n)}</span>
-      <span class="lb-st-tx"><span class="lb-st-nm"${langAttr(nm.lang)}>${esc(nm.text)}</span><span class="lb-st-sz">${esc(T.lbWords(sg.size))}</span></span>
-      <span class="lb-pips" role="img" aria-label="${esc(DIFF_IDS.map(d => `${d} ${gradeSay(lad[d])}`).join(', '))}">${DIFF_IDS.map(d => (lad[d] ? `<i class="lb-pip on r-${lad[d].rank}">${gradeHtml(lad[d])}</i>` : `<i class="lb-pip">${DIFF_LETTER[d]}</i>`)).join('')}</span>
-      ${words ? `<span class="lb-st-ln"><span aria-hidden="true">${words}</span><span class="sr">${esc(wl(words))}</span></span>` : ''}
-    </button></li>`;
+    return `<span class="lb-st-no num" data-part="no">${two(sg.n)}</span>
+      <span class="lb-st-tx" data-part="tx"><span class="lb-st-nm"${langAttr(nm.lang)}>${esc(nm.text)}</span><span class="lb-st-sz">${esc(T.lbWords(sg.size))}</span></span>
+      <span class="lb-pips" data-part="pips" role="img" aria-label="${esc(DIFF_IDS.map((d, i) => `${d} ${gradeSay(gs[i])}`).join(', '))}">${DIFF_IDS.map((d, i) => (gs[i] ? `<i class="lb-pip on r-${gs[i].rank}">${gradeHtml(gs[i])}</i>` : `<i class="lb-pip">${DIFF_LETTER[d]}</i>`)).join('')}</span>
+      ${words ? `<span class="lb-st-ln" data-part="ln"><span aria-hidden="true">${words}</span><span class="sr">${esc(wl(words))}</span></span>` : ''}`;
   }
+  const rowHtml = (c, t, sg) => `<li><button type="button" class="lb-st" data-n="${sg.n}" data-k="s-${sg.n}" aria-current="${sg.n === cur.n}">${rowInner(c, t, sg)}</button></li>`;
   function drawList() {
     const { c, t } = cur, list = hasList() ? stagesOf(c, t) : [];
     const box = $('lb-set'), ol = $('lb-list');
@@ -435,7 +464,14 @@
     box.hidden = list.length < 2;
     if (list.length < 2) { ol.innerHTML = ''; return; }
     ol.classList.toggle('has-learn', !!learn && learn.id === t.id && list.some(sg => learn.count[sg.n]));
-    keepFocus(ol, () => { ol.innerHTML = list.map(sg => rowHtml(c, t, sg, true)).join(''); });
+    // The same number of rows as before (names or counts arriving, a grade won, another pack of the same length):
+    // each row is redrawn inside and stays; else the list is built anew
+    const rows = [...ol.children];
+    if (rows.length === list.length) {
+      list.forEach((sg, i) => { const b = rows[i].firstElementChild; patch(b, rowInner(c, t, sg)); b.setAttribute('aria-current', sg.n === cur.n); });
+      return;
+    }
+    keepFocus(ol, () => { ol.innerHTML = list.map(sg => rowHtml(c, t, sg)).join(''); });
   }
   function markRow() {
     const ol = $('lb-list');
@@ -674,7 +710,9 @@
   const kbd = keys => keys.map(k => `<kbd>${esc(k)}</kbd>`).join('');
   function drawSettings(body) {
     $('sheet-title').textContent = T.stTitle;
-    const lv = S.levelOf(S.xp()), stats = S.stats(), feats = S.feats(), theme = S.theme();
+    const lv = S.levelOf(S.xp()), stats = S.stats(), feats = S.feats(), theme = S.theme(), best = grade(stats.grade);
+    // (the soundcheck is waiting only while its coach step is still to play: once played, the note goes back)
+    const checkOn = checkSet && !S.coach().tap;
     const sw = (k, on, title, sub) => `<label class="row st-sw"><span class="grow"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="switch"><input type="checkbox" data-set="${k}" data-k="${k}"${on ? ' checked' : ''}><i></i></span></label>`;
     // Off, low, mid, high: the switch and its level as one choice
     const vol = (k, on, level, title) => `<div class="st-vol"><b id="st-${k}">${esc(title)}</b><div class="st-chips" role="radiogroup" aria-labelledby="st-${k}">${T.stVol.map((name, i) => {
@@ -688,7 +726,7 @@
       <section class="st-me" aria-label="${esc(T.lbLevel(lv.L))}">
         <div class="st-lv"><b class="lb-lv-n">Lv.${lv.L}</b><span class="st-xp" role="progressbar" aria-label="${esc(T.lbLevel(lv.L))}" aria-valuemin="0" aria-valuemax="${lv.need}" aria-valuenow="${lv.into}"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></span><span class="st-xpn num">${esc(T.stXp(lv.into, lv.need))}</span></div>
         <dl class="st-stats">
-          <div><dt>${esc(T.stBest)}</dt><dd class="signal${stats.grade ? ` r-${stats.grade.rank}` : ''}"${stats.grade ? ` aria-label="${esc(gradeSay(stats.grade))}"` : ''}>${stats.grade ? gradeHtml(stats.grade) : '–'}</dd></div>
+          <div><dt>${esc(T.stBest)}</dt><dd class="signal${best ? ` r-${best.rank}` : ''}"${best ? ` aria-label="${esc(gradeSay(best))}"` : ''}>${best ? gradeHtml(best) : '–'}</dd></div>
           <div><dt>${esc(T.stCombo)}</dt><dd class="num">${stats.combo || '–'}</dd></div>
           <div><dt>${esc(T.stNights)}</dt><dd class="num">${stats.streak || '–'}</dd></div>
         </dl>
@@ -703,7 +741,7 @@
       <h3 class="label" id="st-timing">${esc(T.stTiming)}</h3>
       <div class="row" role="group" aria-labelledby="st-timing"><b class="grow">${esc(T.stOffset)}</b>${step('offset', `${prefs.offset > 0 ? '+' : prefs.offset < 0 ? '−' : ''}${Math.abs(prefs.offset)} ms`, '−10 ms', '+10 ms', prefs.offset <= -200, prefs.offset >= 200)}</div>
       <p class="hint">${esc(T.stOffsetHint)}</p>
-      <div class="row st-check"><span class="grow hint" id="st-check-note" role="status">${esc(checkSet ? T.stCheckOn : T.stCheckHint)}</span><button type="button" class="btn" id="st-check" data-k="check">${esc(T.stCheck)}</button></div>
+      <div class="row st-check"><span class="grow hint" id="st-check-note" role="status">${esc(checkOn ? T.stCheckOn : T.stCheckHint)}</span><button type="button" class="btn" id="st-check" data-k="check">${esc(T.stCheck)}</button></div>
       <hr>
       ${sw('calm', !!prefs.calm, T.stCalm, T.stCalmHint)}
       <h3 class="label" id="st-life">${esc(T.stLife)}</h3>
@@ -860,7 +898,15 @@
     }
     const q = resolve(view) || (cur.c ? null : resolve(initial()));
     if (q) setCue(q, { force: true });
-    else { const have = cur.t && cur.t.kind !== 'mine' ? P.loaded(cur.t) : null; if (have) readLearn(have); drawAll(); cuePreview(); }
+    else {
+      // null keeps the cue (after a mix or tonight's set, which are not the cued stage). Whatever was saved or
+      // shown in between, the saved view and the address say what the deck shows
+      const have = cur.t && cur.t.kind !== 'mine' ? P.loaded(cur.t) : null;
+      if (have) readLearn(have);
+      if (cur.t) { S.setLast({ c: cur.c.id, t: cur.t.id, s: hasList() ? cur.n : 0 }); writeHash(); }
+      drawAll();
+      cuePreview();
+    }
     shown = true;
     if (!clock) clock = setInterval(tick, 1000);
     // Back from a round or its result: the cued track on screen, the focus on PLAY

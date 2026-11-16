@@ -499,8 +499,10 @@ set the scope, but every new step should also pass this check: is it short, vari
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
-gameplay, music and UI, the arcade only. The demo (one file, `arcade/arcade.js`) is gone from the tree; what it was
-and every decision made on it stay below under "Arcade: the demo" because the reasons still hold.
+gameplay, music and UI, the arcade only. The demo (one file, `arcade/arcade.js`) is gone; what it was and every
+decision made on it stay below under "Arcade: the demo" because the reasons still hold. A file of that name is
+still in the tree, a few lines long: a page kept by the service worker from before the rebuild asks for it, and it
+sends that page to the new one (one reload per visit, and the tab bar if that fails). Remove it in 2027-01 or later.
 
 **The idea, unchanged.** A known word comes back fast, on the beat. Two grades: a rank for the hands (S to D) and,
 on EASY only, a mark for the words (+ / −); words missed on EASY go on the list of words to learn. The player is
@@ -518,7 +520,8 @@ Between gates the player plays notes of the track's own lead line.
 | Time per word at 118 BPM | 4.07 s | 4.07 s | 3.05 / 3.05 / 2.03 s | 2.03 s |
 | Meaning and answers on screen (beats; after a wrong answer) | 7.5 (6) | 7.5 (7) | 5.5, 5.5, 3.5 (5, 5, 3) | 3.5 (3) |
 | Notes | WIDE (a bar two lanes wide: left or right thumb) | TAP, HOLD | + DOUBLE, FADE | + sixteenth pairs, HOLD pairs |
-| Presses per second, answers included (median over all stages) | 0.67 | 1.38 | 1.77 | 2.32 |
+| Presses per second, answers included (median over all stages) | 0.58 | 1.38 | 1.77 | 2.32 |
+| Words in the 1-minute mix | 15 | 15 | 22 | 30 |
 | Note travel at speed x1 (beats) | 8 | 6 | 5 | 4 |
 | Timing windows ± ms, PERFECT / GREAT / GOOD (the demo's, kept) | 110 / 180 / 260 | 90 / 150 / 230 | 75 / 125 / 200 | 60 / 105 / 170 |
 
@@ -609,8 +612,9 @@ response time per word.
 
 ## Arcade: the demo (one file, `arcade/arcade.js`, until 2026-11-16; replaced, kept as history)
 
-Everything from here to "Arcade as the centre" describes the demo as it was built and changed. The file is gone
-(the last commit that has it is the one before the rebuild); the owner's reactions and the play-test rules in these
+Everything from here to "Arcade as the centre" describes the demo as it was built and changed. The demo's code is
+gone (the last commit that has it is the one before the rebuild; the file of that name is now the small stand-in
+described above); the owner's reactions and the play-test rules in these
 sections are the reasons behind the rules the rebuilt game keeps.
 
 A rhythm-game mode on top of the same content, linked from the home page and each course page

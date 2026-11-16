@@ -1090,7 +1090,8 @@
 
   async function start(opts) {
     opts = opts || {};
-    if (R) leave();
+    // (a start still loading or a coach step still being prepared is dropped like a session)
+    if (R || dropLoad || dropCoach) leave();
     const my = ++seq;
     build();
     ARC.screen('round');

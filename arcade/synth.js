@@ -512,9 +512,13 @@
     const id = [song.seed, song.bpm, theme || 'neon', chart ? chart.diff + (chart.coach || '') + chart.notes.length : '-'].join('|');
     const had = BANKS.find(b => b.id === id);
     if (had) {
+      BANKS.splice(BANKS.indexOf(had), 1); BANKS.unshift(had);
       had.touch();
-      // (a bank whose render was skipped, see `fresh`, is rendered now that it is wanted again)
-      if (!had.complete && !had.busy) had.fill(fresh);
+      // The newest call decides whether the bank is still wanted when its turn comes (a bank waiting behind
+      // another render must not be judged by the cue that queued it first). A bank whose render was skipped,
+      // or that has lost buffers to the store's limit since, is rendered now that it is wanted again
+      had.fresh = fresh || null;
+      if (!had.busy && !had.whole_()) had.fill();
       return had.ready;
     }
     let slots;
@@ -522,7 +526,9 @@
     const keys = new Set(Object.values(slots).map(d => d.key));
     const sounding = new WeakMap();   // context -> end times of the voices built live on it
     const b = {
-      id, slots, live: !OAC(), complete: false, busy: false, ms: 0, rendered: 0,
+      id, slots, keys, live: !OAC(), complete: false, busy: false, ms: 0, rendered: 0, fresh: fresh || null,
+      // Every buffer of it is in the store (a live bank has none to wait for)
+      whole_: () => b.live || (b.complete && [...keys].every(k => STORE.has(k))),
       touch() { keys.forEach(k => { const e = STORE.get(k); if (e) e.used = ++stamp; }); },
       has: slot => !!slots[slot],
       // Whether a slot plays from a buffer now
@@ -596,26 +602,35 @@
     // phone plays the missing sounds live until they arrive). fresh(): asked when the bank's turn comes; false
     // (the lobby has moved on to another stage) and nothing is rendered for it
     const ms = () => (typeof performance !== 'undefined' ? performance : Date).now();
-    b.fill = isFresh => {
+    b.fill = () => {
       const t0 = ms();
       b.busy = true;
       b.full = (b.live ? Promise.resolve() : (chain = chain.catch(() => {}).then(() => {
-        if (isFresh && !isFresh()) return null;
+        if (b.fresh && !b.fresh()) return null;
         const need = [], seen = new Set();
         Object.values(slots).forEach(d => { if (!STORE.has(d.key) && !seen.has(d.key)) { seen.add(d.key); need.push(d); } });
         b.touch();
         const sr = rateNow(), st = need.filter(d => STEREO[d.voice]), mo = need.filter(d => !STEREO[d.voice]);
         return Promise.all([mo.length ? renderSet(mo, sr, false) : null, st.length ? renderSet(st, sr, true) : null]).then(() => {
           b.rendered = need.length; b.ms = Math.round(ms() - t0); b.complete = true;
-          prune(keys);
+          // (what this bank and the one before it need stays; older banks may lose buffers and are filled
+          // again when they are asked for: see whole_)
+          const keep = new Set(keys);
+          BANKS.slice(0, 2).forEach(x => x.keys.forEach(k => keep.add(k)));
+          prune(keep);
         });
       }))).catch(e => { console.error(e); b.live = true; }).then(() => { b.busy = false; if (b.live) b.complete = true; return b; });
       b.ready = Promise.race([b.full, new Promise(res => setTimeout(() => res(b), 4000))]);
       return b.ready;
     };
     // The bank with every buffer rendered, however long it takes (offline renders, tests)
-    b.whole = () => b.full.then(() => (b.complete ? b : (b.fill(), b.full)));
-    return b.fill(fresh);
+    b.whole = () => b.full.then(() => {
+      if (b.whole_()) return b;
+      b.fresh = null;
+      b.fill();
+      return b.full;
+    });
+    return b.fill();
   }
 
   ARC.synth = {

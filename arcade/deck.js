@@ -41,6 +41,7 @@
     let nextBar = 0, queue = [], floorBeat = -Infinity;
     let zone = o.zone == null ? 2 : o.zone, thin = false, paused = false, stopped = false;
     let pausedBeat = 0, countEnd = null, countSpb = 0.5;
+    let shut = false, ticked = 4;            // a pause closed the sound; count ticks of a resume scheduled so far
     const stats = { sources: 0, voices: 0, skipped: 0 };
 
     // Notes by bar, so a bar's events are gathered in one go
@@ -62,6 +63,7 @@
       bassLp = ctx.createBiquadFilter(); bassLp.type = 'lowpass'; bassLp.frequency.value = M.deck.openHz; bassLp.Q.value = 0.7;
       gD.connect(graph.bus.drums); gM.connect(graph.bus.music); bassLp.connect(gM); gP.connect(graph.bus.player); gF.connect(graph.bus.fx);
       handles = []; pads = []; longs.clear();
+      shut = false;
     }
     bind();
     const sound = () => !!ctx && !stopped && env.ready();
@@ -215,6 +217,7 @@
       get segs() { return segs; },
       get paused() { return paused; },
       get stopped() { return stopped; },
+      get _nodes() { return { gD, gM, gP, gF, shut }; },   // (tests)
       timeOf, beatAt,
       spb: b => segAtBeat(b).spb,
       step: () => segs[segs.length - 1].step,
@@ -248,6 +251,8 @@
         const ct = ctx.currentTime;
         for (const h of handles) { try { h.stop(ct, 0.01); } catch (err) {} }
         handles = []; pads = []; longs.clear();
+        // (the ticks of a count still running are among what was stopped: reopen() schedules those still ahead)
+        if (countEnd != null) ticked = 0;
       },
       zone(z) { zone = ARC.clamp(Math.round(z) || 0, 0, 3); },
       // A tempo segment from atBeat on; a riser (up) or a falling tone (down) through the bar before it
@@ -377,7 +382,9 @@
         pausedBeat = R.beatOf(env.heard());
         paused = true; countEnd = null; queue = [];
         if (!ctx) return;
+        // (on a context that does not run this is planned for the moment it runs again: see ARC.audio.at)
         const ct = env.at(t), len = M.deck.pauseLen;
+        shut = true;
         graph.deck.close(ct, len);
         for (const g of [gP, gF]) g.gain.setTargetAtTime(0, ct, len / 4);
         for (const h of handles) { try { h.stop(ct + len, 0.02); } catch (err) {} }
@@ -393,13 +400,29 @@
         paused = false; countEnd = go; countSpb = spb;
         floorBeat = Math.max(floorBeat, pausedBeat);
         nextBar = Math.max(0, Math.floor(pausedBeat / 4)); queue = [];
-        if (sound()) {
-          const ct = env.at(t), quiet = !!(env.musicOff && env.musicOff());
-          graph.deck.open(ct, 0.03);
-          for (const g of [gP, gF]) g.gain.setTargetAtTime(1, ct, 0.01);
-          if (allow('kick')) for (let i = 0; i < 4; i++) sample('kick', go - (4 - i) * spb, quiet ? gF : gD, { gain: M.level.count / M.level.kick });
-        }
+        ticked = 0;
+        R.reopen(t);
         return go;
+      },
+      // The sound of a round that plays: after a pause the deck's filter and the player's buses open again and
+      // the count's ticks still ahead are scheduled. Called at a resume AND whenever a context starts running:
+      // on an iPhone the tap on Resume is also the tap that asks the interrupted context back, so the context
+      // is still on its way when the round resumes, and nothing here may depend on it running at that instant
+      reopen(t) {
+        if (paused || stopped || !sound()) return;
+        const ct = env.at(t);
+        if (shut) {
+          shut = false;
+          graph.deck.open(ct, 0.03);
+          for (const g of [gP, gF]) { g.gain.cancelScheduledValues(ct); g.gain.setTargetAtTime(1, ct, 0.01); }
+        }
+        if (countEnd != null) {
+          const quiet = !!(env.musicOff && env.musicOff());
+          for (; ticked < 4; ticked++) {
+            const tt = countEnd - (4 - ticked) * countSpb;
+            if (tt >= t + 0.02 && allow('kick')) sample('kick', tt, quiet ? gF : gD, { gain: M.level.count / M.level.kick });
+          }
+        }
       },
       stop(fade, t) {
         if (stopped) return;
@@ -520,6 +543,7 @@
   let round = null, loopRun = null, loopKind = '';
   let wantPreview = false, wantGlow = false, starting = null;
   let timer = 0, cueSeq = 0, listening = false, afterStop = 0;
+  let roundSet = false;        // the graph has been made ready for this round (it cannot be while no context runs)
   const liveEnv = c => ({
     get ctx() { return A().ctx; }, get graph() { return A().graph; }, bank: c.bank,
     now: () => A().now(), at: t => A().at(t), heard: () => A().heard(), latency: () => A().latency,
@@ -578,11 +602,14 @@
     A().onstate((state, rebuilt) => {
       if (rebuilt) {
         if (loopRun) { loopRun.stop(0, nowT()); loopRun = null; loopKind = ''; }
-        if (round) { round.rebind(); if (A().graph) setRound(false); }
+        if (round) { round.rebind(); roundSet = false; }
       }
       if (state === 'running') {
-        if (round) round.rewind();
-        if (loopRun) loopRun.rewind();
+        // Whatever was scheduled before is stale (hush first: an event must never be scheduled twice). Then
+        // what could not be done while the context was away: the graph made ready for the round (PLAY pressed
+        // before the sound ran) and the sound opened again (Resume pressed before it was back)
+        if (round) { round.hush(); round.rewind(); if (!roundSet) setRound(false); round.reopen(nowT()); }
+        if (loopRun) { loopRun.hush(); loopRun.rewind(); }
         want(); pump();
       } else {
         if (round) round.hush();
@@ -599,10 +626,12 @@
     const g = A().graph, M = MIX();
     if (!g || !round) return;
     const ct = A().at(nowT()), spb = 60 / round.song.bpm;
+    roundSet = true;
     g.setTempo(spb);
     g.rest(ct);
     g.leadEcho(ARC.synth.TIMBRES[cuedNow ? cuedNow.theme : 'neon'].echo);
-    if (door) { g.deck.door(ct, 0.02); g.deck.open(A().at(round.timeOf(0)), M.deck.doorBars * 4 * spb); } else g.deck.open(ct, 0.03);
+    // (a paused round keeps its filter as the pause left it: its resume opens it)
+    if (door) { g.deck.door(ct, 0.02); g.deck.open(A().at(round.timeOf(0)), M.deck.doorBars * 4 * spb); } else if (!round.paused) g.deck.open(ct, 0.03);
   }
 
   function cue(o) {
@@ -641,6 +670,7 @@
       stopLoop(0.1);
       round = makeRun(liveEnv(c), { song: c.song, chart: c.chart });
       round.begin(nowT() + LEAD);
+      roundSet = false;
       if (A().ready()) setRound(door);
       wake(); pump();
       return true;

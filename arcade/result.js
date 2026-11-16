@@ -396,7 +396,9 @@
     $('rs-actions').innerHTML = actionsHtml();
     const primary = $('rs-primary');
     if (primary) primary.focus({ preventScroll: true });
-    more();
+    // (the player comes back to this screen, nothing is under a finger: it may arrange itself anew)
+    S.listed = left.length > 0;
+    fit();
   }
   const onPageShow = e => { if (e && e.persisted) refresh(); };
   function applyOffset(btn) {
