@@ -1,0 +1,120 @@
+/* The arcade's base: colours, type and the few shared parts (buttons, chips, labels, sheets).
+   The lobby, the round and the result have their own files (lobby.css, round.css, result.css) and use only these.
+
+   The look: light on black. A club is dark and everything seen is a light source. Surfaces are flat black with
+   one hairline and one corner radius; colour only ever means light. Two thumbs are two decks, and the two decks
+   are two colours everywhere (notes, lanes, answer cells, pads): --deck-a for lanes 1-2, --deck-b for lanes 3-4.
+   Gold is PERFECT, S, the "+" and the drop; green GOOD; red MISS. Text that has to be read never glows.
+
+   The canvas reads --deck-a, --deck-b, --neon, --gold, --good, --miss and --text from <body>: each must stay a
+   6-digit hex colour. */
+:root {
+  --bg: #07060c; --bg-2: #100e1a; --panel: #15121f; --line: #2a2540;
+  --text: #f5f3ff; --text-2: #a9a4c4;
+  --neon: #8f6bff; --neon-rgb: 143, 107, 255;
+  --deck-a: #22e3ff; --deck-b: #ff3d9a;
+  --gold: #ffd23f; --good: #7dff9b; --miss: #ff5a5a;
+  --on-neon: #07060c;
+  --r: 14px;
+  --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --col: min(520px, 100vw);
+  color-scheme: dark;
+}
+/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
+:root:lang(zh-Hant) { --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+
+/* Themes: the same black room, three other lights (signage and the two decks). Ids are the saved ones */
+body[data-theme="sunset"] { --neon: #ff7a45; --neon-rgb: 255, 122, 69; --deck-a: #ffcf5c; --deck-b: #ff5f9e; }
+body[data-theme="aurora"] { --neon: #3ee08f; --neon-rgb: 62, 224, 143; --deck-a: #5ab8ff; --deck-b: #b18cff; }
+body[data-theme="ocean"] { --neon: #2a9df4; --neon-rgb: 42, 157, 244; --deck-a: #4db8ff; --deck-b: #7ef5d2; }
+body[data-theme="volt"] { --neon: #c6ff1a; --neon-rgb: 198, 255, 26; --deck-a: #7dffb0; --deck-b: #ffe11a; }
+body[data-theme="gold"] { --neon: #ffb81c; --neon-rgb: 255, 184, 28; --deck-a: #fff0a8; --deck-b: #ff7a1c; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+/* Dark from the first frame, and nothing shows until main.js has drawn the lobby (html.arc-ready), so the page
+   appears whole; if the scripts never run it shows anyway after 1.5 s */
+html { background: var(--bg, #07060c); }
+html:not(.arc-ready) body > * { visibility: hidden; animation: arc-show 0s 1.5s forwards; }
+@keyframes arc-show { to { visibility: visible; } }
+body { background: var(--bg); color: var(--text); font-family: var(--ff); font-size: 16px; line-height: 1.35;
+  -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; overflow-x: hidden;
+  touch-action: manipulation; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+/* One focus ring for everything that takes focus (WCAG 2.4.7) */
+:focus-visible { outline: 3px solid var(--deck-a); outline-offset: 2px; border-radius: 6px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Type ---------- */
+/* Labels: small caps with tracking. Signals (SCORE, COMBO, PERFECT, ranks) are heavy italic capitals, English in
+   every language, as in arcade rhythm games; everything that must be understood is upright and localized */
+.label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); }
+.signal { font-weight: 900; font-style: italic; letter-spacing: 0.02em; text-transform: uppercase; }
+.num { font-weight: 900; font-variant-numeric: tabular-nums; }
+
+/* ---------- Buttons (targets at least 44 px, WCAG 2.5.5) ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px;
+  border-radius: var(--r); font-weight: 800; font-size: 17px; text-decoration: none; text-align: center;
+  box-shadow: inset 0 0 0 1px var(--line); background: var(--bg-2); color: var(--text); }
+.btn:active { background: var(--panel); transform: translateY(1px); }
+.btn[disabled] { opacity: 0.45; cursor: default; }
+/* The one filled button of a screen: the light itself, dark text on it (contrast 6:1 or better in every theme) */
+.btn-primary { background: var(--neon); color: var(--on-neon); box-shadow: 0 0 0 1px var(--neon), 0 0 24px rgba(var(--neon-rgb), 0.45); }
+.btn-primary:active { background: var(--neon); filter: brightness(0.9); }
+.btn-big { min-height: 60px; font-size: 20px; width: 100%; }
+.btn-ghost { background: none; }
+.icon-btn { width: 44px; height: 44px; display: inline-grid; place-items: center; border-radius: 12px; color: var(--text-2); }
+.icon-btn:active { background: var(--bg-2); }
+.icon-btn svg { width: 22px; height: 22px; }
+
+/* Chips: small choices in a row (difficulty, boxes, steps) */
+.chip { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 12px;
+  border-radius: 12px; font-weight: 800; font-size: 14px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); }
+.chip[aria-pressed="true"], .chip[aria-checked="true"] { color: var(--text); box-shadow: inset 0 0 0 2px var(--neon); background: rgba(var(--neon-rgb), 0.12); }
+
+/* ---------- Grades ---------- */
+/* The rank is a letter and the mark a sign as well as colours, so colour is never the only signal */
+.r-S, .r-SS, .r-SSS { color: var(--gold); }
+.r-A { color: var(--deck-a); }
+.r-B { color: var(--good); }
+.r-C { color: #e0a64a; }
+.r-D { color: #c9a0a0; }
+.r-F { color: var(--miss); }
+.mk { font-style: normal; }
+.mk.plus { color: var(--gold); }
+.mk.minus { color: var(--miss); }
+
+/* ---------- Screens ---------- */
+/* The lobby scrolls above the shared tab bar; a round and its result are full screen and fixed, so the body's
+   bottom padding for the tab bar (shared/app.css) never moves them */
+.lobby { width: var(--col); margin: 0 auto; padding: env(safe-area-inset-top) 16px calc(100px + env(safe-area-inset-bottom)); }
+.round, .result { position: fixed; inset: 0; background: var(--bg); z-index: 20; }
+.tabbar[hidden] { display: none; }
+
+/* ---------- Sheets (settings, the crate) ---------- */
+dialog.sheet { width: var(--col); max-width: 100vw; max-height: 86dvh; margin: auto auto 0; padding: 0; border: 0;
+  border-radius: 20px 20px 0 0; background: var(--bg-2); color: var(--text); box-shadow: 0 0 0 1px var(--line);
+  overflow: hidden; }
+dialog.sheet::backdrop { background: rgba(0, 0, 0, 0.6); }
+.sheet-head { display: flex; align-items: center; gap: 8px; padding: 14px 8px 8px 20px; }
+.sheet-head h2 { flex: 1; margin: 0; font-size: 20px; font-weight: 800; }
+.sheet-body { overflow-y: auto; max-height: calc(86dvh - 66px); padding: 4px 20px calc(24px + env(safe-area-inset-bottom)); overscroll-behavior: contain; }
+.sheet-body h3 { margin: 22px 0 8px; }
+.row { display: flex; align-items: center; gap: 12px; min-height: 48px; }
+.row > .grow { flex: 1; min-width: 0; }
+.hint { color: var(--text-2); font-size: 14px; margin: 4px 0 0; }
+
+/* A switch: a real checkbox, drawn as a track and a knob */
+.switch { position: relative; width: 52px; height: 32px; flex: none; }
+.switch input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.switch i { position: absolute; inset: 0; border-radius: 16px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); pointer-events: none; }
+.switch i::after { content: ''; position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: var(--text-2); transition: transform 0.15s; }
+.switch input:checked + i { background: rgba(var(--neon-rgb), 0.35); box-shadow: inset 0 0 0 1px var(--neon); }
+.switch input:checked + i::after { transform: translateX(20px); background: var(--text); }
+.switch input:focus-visible + i { outline: 3px solid var(--deck-a); outline-offset: 2px; }
+
+/* Calm mode and the system setting: no transitions that are only decoration */
+.calm *, .calm *::before, .calm *::after { transition: none !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
