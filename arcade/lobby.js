@@ -81,18 +81,25 @@
   // rows of the set list stay the very nodes they were: a tap is lost when its node is replaced between finger
   // down and finger up (game builder's finding), and the focus stays where it is. A piece is compared by the
   // markup it was made from (kept on the node), not by what it holds now: on a zh-Hant page shared/hant.js
-  // rewrites the text of every piece after it is drawn
+  // rewrites the text of every piece after it is drawn. A piece that stays is never moved either (taking a
+  // node out and putting it back also drops a press that is on it): what is gone leaves first, a changed piece
+  // is swapped where it stands, a new one is put in beside its neighbours
   function patch(box, html) {
     const tpl = doc.createElement('template');
     tpl.innerHTML = html;
+    const fresh = [...tpl.content.children], keys = new Set(fresh.map(el => el.dataset.part));
+    for (const n of [...box.childNodes]) if (n.nodeType !== 1 || !keys.has(n.dataset.part)) n.remove();
     const old = new Map([...box.children].map(el => [el.dataset.part, el]));
-    let at = box.firstChild;
-    for (const el of [...tpl.content.children]) {
-      const src = el.outerHTML, was = old.get(el.dataset.part), node = was && was.lbSrc === src ? was : el;
+    let prev = null;
+    for (const el of fresh) {
+      const src = el.outerHTML, was = old.get(el.dataset.part), here = prev ? prev.nextSibling : box.firstChild;
+      let node = was;
+      if (!was) { node = el; box.insertBefore(el, here); }
+      else if (was.lbSrc !== src) { node = el; was.replaceWith(el); }
+      else if (was !== here) box.insertBefore(was, here);   // (a change of order: none in today's markup)
       node.lbSrc = src;
-      if (node === at) at = at.nextSibling; else box.insertBefore(node, at);
+      prev = node;
     }
-    while (at) { const next = at.nextSibling; at.remove(); at = next; }
   }
 
   // ---------- Drawings ----------

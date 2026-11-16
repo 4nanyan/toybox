@@ -501,9 +501,8 @@
   //      holds the tap                                 -> a HIT
   //   4. else an EMPTY tap (EASY: nothing at all; NORMAL+: the combo breaks and the crowd loses 1.5; a press in
   //      a lane a held FADE passes through is its next lane being caught, not an empty tap)
-  // One seam between 2 and 3: chart.js lets a WIDE note fall on the very beat the answer zone opens (a third of
-  // EASY's notes do), so the late half of that note's window lies inside the zone. A tap that hits such a note
-  // is its hit; every other tap in the zone is an answer.
+  // 2 and 3 never meet: chart.js keeps every note's window clear of the time a gate is answerable (on EASY no
+  // note in the answer zone nor on the beat before it).
   // Pure: it decides and changes nothing. t: the tap's time on the judging clock (seconds)
   const SORT = { kind: 'ignored', gate: -1, note: -1, off: 0 };
   function sortTap(lane, t) {
@@ -511,20 +510,16 @@
     S.kind = 'ignored'; S.gate = -1; S.note = -1; S.off = 0;
     if (!r || !r.live || r.paused || r.over || r.modal) return S;                       // 1
     const D = ARC.deck, lim = r.winD + EPS, deck = lane < 2 ? 0 : 1;
-    let hit = -1, hitOff = 0;                                                           // (3, looked up first for the seam)
-    for (let i = r.ni; i < r.notes.length; i++) {
+    if (r.gi < r.gates.length && r.shown >= r.gi) {                                     // 2
+      const g = r.gates[r.gi], o = t - D.timeOf(g.beat);
+      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) { S.kind = 'answer'; S.gate = r.gi; S.off = o; return S; }
+    }
+    for (let i = r.ni; i < r.notes.length; i++) {                                       // 3
       const n = r.notes[i], o = t - D.timeOf(n.beat);
       if (o < -lim) break;
       if (o > lim || r.v.ns[i] !== 0) continue;
-      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { hit = i; hitOff = o; break; }
+      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return S; }
     }
-    if (r.gi < r.gates.length && r.shown >= r.gi) {                                     // 2
-      const g = r.gates[r.gi], o = t - D.timeOf(g.beat);
-      const open = r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim;
-      const edge = r.easy && hit >= 0 && r.notes[hit].beat <= g.beat - ZONE + EPS;
-      if (open && o <= lim && !edge) { S.kind = 'answer'; S.gate = r.gi; S.off = o; return S; }
-    }
-    if (hit >= 0) { S.kind = 'hit'; S.note = hit; S.off = hitOff; return S; }           // 3
     for (let k = 0; k < 2; k++) {                                                       // 4
       const h = r.hold[k], n = h.id >= 0 ? r.notes[h.id] : null;
       if (n && n.path && n.path.includes(lane)) return S;
