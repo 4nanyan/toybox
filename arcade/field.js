@@ -65,6 +65,11 @@
   // By index: 0 PERFECT, 1 GREAT, 2 GOOD, 3 MISS, 4 white
   const COL = ['', '', '', '', '#ffffff'];
   const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16}, ${(n >> 8) & 255}, ${n & 255}, ${a})`; };
+  // The colour a share t of the way from one 6-digit hex colour to another
+  const mix = (h0, h1, t) => {
+    const a = parseInt(h0.slice(1), 16), b = parseInt(h1.slice(1), 16), ch = sh => Math.round(((a >> sh) & 255) + (((b >> sh) & 255) - ((a >> sh) & 255)) * t);
+    return '#' + ((1 << 24) | (ch(16) << 16) | (ch(8) << 8) | ch(0)).toString(16).slice(1);
+  };
   let themed = false;
   function readTheme() {
     if (doc && doc.body) {
@@ -325,39 +330,41 @@
     if (!g.ok || !bx) return;
     const x = bx, grey = roadKey >= 1000, hot = !calm && !grey && sect === DROP;
     const light = calm ? 0.8 : ZONE_LIGHT[zoneN] * SECTION_LIGHT[sect];
-    const ca = grey ? C.grey : C.a, cb = grey ? C.grey : C.b, far = ry(FAR), near = g.ly;
-    const quad = (X0, X1) => { x.beginPath(); x.moveTo(px(X0, 1), near); x.lineTo(px(X1, 1), near); x.lineTo(px(X1, FAR), far); x.lineTo(px(X0, FAR), far); x.closePath(); };
-    const v = (c0, c1) => { const gr = x.createLinearGradient(0, far, 0, near); gr.addColorStop(0, c0); gr.addColorStop(1, c1); return gr; };
+    const ca = grey ? C.grey : C.a, cb = grey ? C.grey : C.b, far = g.fy, near = g.ly;
+    // Everything on the road comes out of the dark over its far third. The fade is part of each fill and each
+    // stroke (a gradient with the dark at its far end): painting a haze over the finished road costs a second
+    // pass over every pixel, and this is redrawn on bar lines in the middle of play
+    const DARK = 0.3;
+    const up = (col, a) => { const gr = x.createLinearGradient(0, far, 0, near); gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(DARK, rgba(col, a)); gr.addColorStop(1, rgba(col, a)); return gr; };
+    const run = (X, w, style) => { x.lineWidth = w; x.strokeStyle = style; x.beginPath(); x.moveTo(px(X, FAR), far); x.lineTo(px(X, 1), near); x.stroke(); };
     x.setTransform(g.k, 0, 0, g.k, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; glowOff(x);
     x.fillStyle = C.bg; x.fillRect(0, 0, g.w, g.h);
-    // The floor: black lifted a little, each deck's half faintly in its colour (more with the crowd)
-    quad(0, 4); x.fillStyle = 'rgba(255, 255, 255, 0.028)'; x.fill();
-    const tint = Math.min(0.21, 0.15 * light);
-    quad(0, 2); x.fillStyle = v(rgba(ca, tint * 0.25), rgba(ca, tint)); x.fill();
-    quad(2, 4); x.fillStyle = v(rgba(cb, tint * 0.25), rgba(cb, tint)); x.fill();
-    // Lane dividers to the vanishing point; the seam between the two decks (the two thumbs) is the bright one
-    x.lineCap = 'butt'; x.lineWidth = 1; x.strokeStyle = 'rgba(255, 255, 255, 0.1)';
-    x.beginPath(); x.moveTo(px(1, FAR), far); x.lineTo(px(1, 1), near); x.moveTo(px(3, FAR), far); x.lineTo(px(3, 1), near); x.stroke();
-    x.lineWidth = 1.5; x.strokeStyle = 'rgba(255, 255, 255, 0.34)';
-    x.beginPath(); x.moveTo(px(2, FAR), far); x.lineTo(px(2, 1), near); x.stroke();
-    // Rails: one tube per deck. A DROP turns them hot
-    for (let i = 0; i < 2; i++) {
-      const X = i * 4, col = i ? cb : ca;
-      const line = (w, style) => { x.lineWidth = w; x.strokeStyle = style; x.beginPath(); x.moveTo(px(X, FAR), far); x.lineTo(px(X, 1), near); x.stroke(); };
-      line(hot ? 12 : 9, rgba(col, hot ? 0.2 : 0.11));
-      line(hot ? 4.5 : 3.5, rgba(col, grey ? 0.5 : 0.85));
-      line(hot ? 2 : 1.2, `rgba(255, 255, 255, ${hot ? 0.95 : grey ? 0.3 : 0.6})`);
+    // The floor: black lifted a little, each deck's half faintly in its colour (more with the crowd and in a
+    // DROP), stronger toward the player. One opaque fill per deck
+    const tint = Math.min(0.21, 0.15 * light), base = mix(C.bg, '#ffffff', 0.028);
+    for (let d = 0; d < 2; d++) {
+      const gr = x.createLinearGradient(0, far, 0, near);
+      for (const p of [0, 0.1, 0.2, DARK, 1]) gr.addColorStop(p, mix(C.bg, mix(base, d ? cb : ca, tint * (0.25 + 0.75 * p)), Math.min(1, p / DARK)));
+      x.fillStyle = gr;
+      x.beginPath(); x.moveTo(px(d * 2, 1), near); x.lineTo(px(d * 2 + 2, 1), near); x.lineTo(px(d * 2 + 2, FAR), far); x.lineTo(px(d * 2, FAR), far); x.closePath(); x.fill();
     }
-    // The far end goes into the dark, with a little of the sign's light on the horizon
-    const hz = x.createLinearGradient(0, far, 0, far + g.len * 0.3);
-    hz.addColorStop(0, C.bg); hz.addColorStop(1, rgba(C.bg, 0));
-    x.fillStyle = hz; x.fillRect(0, far - 8, g.w, g.len * 0.3 + 8);
+    // A little of the sign's light on the horizon
     if (!grey) {
       const R = g.lw * 2.2, hl = x.createRadialGradient(g.mx, far, 0, g.mx, far, R);
       hl.addColorStop(0, rgba(C.neon, 0.2 * Math.min(1.2, light))); hl.addColorStop(1, rgba(C.neon, 0));
       x.save(); x.translate(0, far); x.scale(1, 0.42); x.translate(0, -far);
       x.fillStyle = hl; x.fillRect(g.mx - R, far - R, 2 * R, 2 * R);
       x.restore();
+    }
+    // Lane dividers to the vanishing point; the seam between the two decks (the two thumbs) is the bright one
+    x.lineCap = 'butt';
+    run(1, 1, up('#ffffff', 0.1)); run(3, 1, up('#ffffff', 0.1)); run(2, 1.5, up('#ffffff', 0.34));
+    // Rails: one tube per deck. A DROP turns them hot
+    for (let i = 0; i < 2; i++) {
+      const col = i ? cb : ca;
+      run(i * 4, hot ? 12 : 9, up(col, hot ? 0.2 : 0.11));
+      run(i * 4, hot ? 4.5 : 3.5, up(col, grey ? 0.5 : 0.85));
+      run(i * 4, hot ? 2 : 1.2, up('#ffffff', hot ? 0.95 : grey ? 0.3 : 0.6));
     }
     // The judgement line and its sockets: painted once (its glow is a blur, too slow to redo on a bar line)
     const ln = grey ? S.lineGrey : S.line;

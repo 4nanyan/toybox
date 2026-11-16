@@ -645,7 +645,7 @@
       wake(); pump();
       return true;
     };
-    if (A().ready()) return Promise.resolve(go());
+    if (A().ready() || !A().supported) return Promise.resolve(go());
     return new Promise(res => {
       let done = false;
       const fire = ok => { if (done) return; done = true; clearInterval(iv); clearTimeout(to); res(ok ? go() : false); };

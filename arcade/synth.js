@@ -517,7 +517,7 @@
     let slots;
     try { slots = slotsOf(song, theme, chart); } catch (e) { console.error(e); slots = {}; }
     const keys = new Set(Object.values(slots).map(d => d.key));
-    const sounding = [];
+    const sounding = new WeakMap();   // context -> end times of the voices built live on it
     const b = {
       id, slots, live: !OAC(), complete: false, busy: false, ms: 0, rendered: 0,
       touch() { keys.forEach(k => { const e = STORE.get(k); if (e) e.used = ++stamp; }); },
@@ -571,10 +571,12 @@
             return h;
           }
           // Not rendered (yet): the same voice built live, with a cap so a phone never drowns in nodes
+          let ring = sounding.get(c);
+          if (!ring) { ring = []; sounding.set(c, ring); }
           const nowT = c.currentTime;
-          for (let i = sounding.length - 1; i >= 0; i--) if (sounding[i] < nowT) sounding.splice(i, 1);
-          if (sounding.length >= CAP) return null;
-          sounding.push(h.end);
+          for (let i = ring.length - 1; i >= 0; i--) if (ring[i] < nowT) ring.splice(i, 1);
+          if (ring.length >= CAP) return null;
+          ring.push(h.end);
           g.gain.cancelScheduledValues(0);
           const k = level / (NATIVE[def.line] || 1), p = Object.assign({}, def.p, { vel: 1 });
           if (def.p.midi != null && rate !== 1) p.midi = def.p.midi + 12 * Math.log2(rate);

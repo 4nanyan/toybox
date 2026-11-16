@@ -77,7 +77,8 @@
     // (a browser whose event times are not on the performance clock: the time the handler runs is the best there is)
     return ARC.audio.heard(ts > 0 && ts <= now + 1 && now - ts < 1000 ? ts : now) - off();
   };
-  const log = (k, id, grade, o) => { if (LOG) LOG.push({ k, id, grade, off: Number.isFinite(o) ? Math.round(o * 1e6) / 1e3 : null, beat: R ? R.v.beat : 0 }); };
+  // (tests only: every judgement in the order it was made, with the crowd as it left it)
+  const log = (k, id, grade, o) => { if (LOG) LOG.push({ k, id, grade, off: Number.isFinite(o) ? Math.round(o * 1e6) / 1e3 : null, beat: R.v.beat, crowd: R.crowd, combo: R.combo, score: R.score }); };
 
   // ---------- The DOM (built once, on the first round) ----------
   const X_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
