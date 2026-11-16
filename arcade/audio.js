@@ -531,6 +531,8 @@
   ARC.audio = {
     init,
     get ctx() { return ctx; },
+    // Whether this browser has Web Audio at all (without it everything here is silent and nothing waits for it)
+    get supported() { return !!AC(); },
     ready: running,
     onstate(fn) { if (typeof fn === 'function' && !listeners.includes(fn)) listeners.push(fn); },
     now, at, heard,
