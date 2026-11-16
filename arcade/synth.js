@@ -71,8 +71,11 @@
     word: { stab: 1.15, clap: 0.6, attack: 0.015, throwBeats: 1.5, crash: 1, impact: 1 },   // a right word, relative to `level`
     end: { top: 0.6 },                 // the player's last tap on the END chord: glass tones over it
     pan: [-0.5, -0.17, 0.17, 0.5],     // the lead by lane, left to right
-    preview: { zone: 2, hook: 1.6, fade: 0.2 },      // the lobby: by rule 200 ms crossfade; hook lifted a little: no ears
-    afterglow: { zone: 1, hook: 1, fade: 0.4 },
+    // The lobby and the result play a loop of the track through the DECK filter. A phone speaker plays little of
+    // the kick and bass that pass a 1.4 kHz low-pass, so the tune and the chords are lifted there (measured: with
+    // the round's own balance only 9 % of the preview's energy was between 300 and 1500 Hz). Levels: no ears
+    preview: { zone: 2, hook: 3, chords: 2, fade: 0.2 },     // by rule: 200 ms crossfade
+    afterglow: { zone: 2, hook: 3, chords: 3, fade: 0.4 },
     fail: { fall: 0.8, thin: 0.7 },    // by rule: every voice falls an octave in 0.8 s; then the music 3 dB down
     ui: { gain: 1, air: 0.12, step: 0.07, toggle: 0.07, go: 0.08, rank: 0.12, neon: 1.36 }
     // ui.neon: measured, the sign's notes come out of this graph at the level the demo's chain gave them

@@ -35,7 +35,7 @@
   // Screen x at scale s of lane position X (0 = left edge of the road, 4 = right edge; lane i is centred on i + 0.5)
   const px = (X, s) => g.mx + (X - 2) * g.lw * s;
   // Numbers that change every frame live in one object: a closure variable holding a fraction is boxed anew
-  // on every write in V8, a field of an object is written in place (a frame makes no garbage).
+  // on every write in V8, a field of an object is written in place (so a frame leaves next to no garbage).
   // T: the effects' clock (ms, stands still in a pause); dip: the 4 px dip of a PERFECT word, which moves what
   // travels and never the line; score and crowd: what the HUD shows while it rolls toward the real values
   const tm = { T: 0.5, last: 0.5, beat: 0.5, prev: 0.5, dip: 0.5, score: 0.5, crowd: 50.5, sum: 0.5 };
@@ -65,11 +65,6 @@
   // By index: 0 PERFECT, 1 GREAT, 2 GOOD, 3 MISS, 4 white
   const COL = ['', '', '', '', '#ffffff'];
   const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16}, ${(n >> 8) & 255}, ${n & 255}, ${a})`; };
-  // The colour a share t of the way from one 6-digit hex colour to another
-  const mix = (h0, h1, t) => {
-    const a = parseInt(h0.slice(1), 16), b = parseInt(h1.slice(1), 16), ch = sh => Math.round(((a >> sh) & 255) + (((b >> sh) & 255) - ((a >> sh) & 255)) * t);
-    return '#' + ((1 << 24) | (ch(16) << 16) | (ch(8) << 8) | ch(0)).toString(16).slice(1);
-  };
   let themed = false;
   function readTheme() {
     if (doc && doc.body) {
@@ -80,6 +75,7 @@
       C.font = cs.fontFamily || C.font;
     }
     COL[0] = C.gold; COL[1] = C.a; COL[2] = C.good; COL[3] = C.miss;
+    LASER_COL[0] = C.a; LASER_COL[1] = C.b; LASER_COL[2] = C.gold;
     themed = true;
   }
 
@@ -162,6 +158,39 @@
       x.strokeStyle = '#ffffff'; x.lineWidth = 3.5; x.beginPath(); x.moveTo(l, y); x.lineTo(r, y); x.stroke();
     });
   }
+  // The soft parts of the road at a quarter of the size (they have no edges, so stretching them back shows
+  // nothing): a road redraw on a bar line then only copies, where gradient fills cost a frame on a slow phone.
+  // Floor: each deck's half in its colour, stronger toward the player (copied at the strength the room asks for)
+  function floor(list, ca, cb) {
+    return spr(list, g.lw, g.len / 4, x => {
+      x.scale(0.25, 0.25); x.translate(-px(0, 1), -g.fy);
+      for (let d = 0; d < 2; d++) {
+        const col = d ? cb : ca, gr = x.createLinearGradient(0, g.fy, 0, g.ly);
+        gr.addColorStop(0, rgba(col, 0.25)); gr.addColorStop(1, rgba(col, 1));
+        x.fillStyle = gr;
+        x.beginPath(); x.moveTo(px(d * 2, 1), g.ly); x.lineTo(px(d * 2 + 2, 1), g.ly); x.lineTo(px(d * 2 + 2, FAR), g.fy); x.lineTo(px(d * 2, FAR), g.fy); x.closePath(); x.fill();
+      }
+    });
+  }
+  // The dark the far end of the road goes into (a strip, stretched over the width)
+  function dark(list) {
+    const h = Math.ceil(g.len * 0.3);
+    return spr(list, 2, h, x => {
+      const gr = x.createLinearGradient(0, 0, 0, h);
+      gr.addColorStop(0, C.bg); gr.addColorStop(1, rgba(C.bg, 0));
+      x.fillStyle = gr; x.fillRect(0, 0, 2, h);
+    });
+  }
+  // A little of the sign's light on the horizon
+  function horizon(list) {
+    const w = g.lw * 1.1, h = w * 0.42;
+    return spr(list, w, h, x => {
+      x.translate(w / 2, h / 2); x.scale(1, 0.42);
+      const gr = x.createRadialGradient(0, 0, 0, 0, 0, w / 2);
+      gr.addColorStop(0, rgba(C.neon, 0.24)); gr.addColorStop(1, rgba(C.neon, 0));
+      x.fillStyle = gr; x.fillRect(-w / 2, -w / 2, w, w);
+    });
+  }
   // A soft light on the line, one lane wide (stretched for a deck note or a gate)
   function flash(list, col) {
     const w = g.lw + 16, h = 56;
@@ -190,7 +219,7 @@
     });
   }
   // A laser: a hair of light in a soft halo that thins out along its length. A frame turns and stretches it
-  const LASER_L = 256, LASER_H = 16;
+  const LASER_L = 256, LASER_H = 16, LASER_COL = ['', '', ''];
   function laser(list, col) {
     return spr(list, LASER_L, LASER_H, x => {
       const v = x.createLinearGradient(0, 0, 0, LASER_H);
@@ -278,6 +307,7 @@
     S.beam = beam(nl, C.gold);
     S.laser = [laser(nl, C.a), laser(nl, C.b), laser(nl, C.gold)];
     S.line = line(nl, C.a, C.b); S.lineGrey = line(nl, C.grey, C.grey);
+    S.floor = floor(nl, C.a, C.b); S.floorGrey = floor(nl, C.grey, C.grey); S.dark = dark(nl); S.horizon = horizon(nl);
     // What a pressed lane shows on its socket: the light of its deck
     S.press = [tube(nl, g.nw, g.nh, C.a, false, true), tube(nl, g.nw, g.nh, C.b, false, true)];
     S.notes = bake(nl);
@@ -315,14 +345,12 @@
   const GR = {};
   function gradients() {
     const v = (y0, y1, c0, c1) => { const gr = cx.createLinearGradient(0, y0, 0, y1); gr.addColorStop(0, c0); gr.addColorStop(1, c1); return gr; };
-    // A ribbon takes its colour from where it is: left of the seam deck A, right of it deck B
+    // A ribbon that crosses the seam takes its colour from where it is: left of it deck A, right of it deck B
     GR.deck = cx.createLinearGradient(g.mx - 3, 0, g.mx + 3, 0);
     GR.deck.addColorStop(0, C.a); GR.deck.addColorStop(1, C.b);
     GR.tint = v(g.ly, ry(sc(0.2)), rgba(C.miss, 0.6), rgba(C.miss, 0));
     // Rubbed out of a ribbon at the far end, so it arrives out of the dark as the notes do
     GR.haze = v(ry(sc(1)), ry(sc(1 - HAZE)), 'rgba(0, 0, 0, 1)', 'rgba(0, 0, 0, 0)');
-    GR.railA = v(g.fy, g.ly, rgba(C.a, 0), rgba(C.a, 1));
-    GR.railB = v(g.fy, g.ly, rgba(C.b, 0), rgba(C.b, 1));
   }
 
   // ---------- The road (its own canvas; drawn when the size, the theme or the room's light changes) ----------
@@ -331,44 +359,37 @@
     const x = bx, grey = roadKey >= 1000, hot = !calm && !grey && sect === DROP;
     const light = calm ? 0.8 : ZONE_LIGHT[zoneN] * SECTION_LIGHT[sect];
     const ca = grey ? C.grey : C.a, cb = grey ? C.grey : C.b, far = g.fy, near = g.ly;
-    // Everything on the road comes out of the dark over its far third. The fade is part of each fill and each
-    // stroke (a gradient with the dark at its far end): painting a haze over the finished road costs a second
-    // pass over every pixel, and this is redrawn on bar lines in the middle of play
-    const DARK = 0.3;
-    const up = (col, a) => { const gr = x.createLinearGradient(0, far, 0, near); gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(DARK, rgba(col, a)); gr.addColorStop(1, rgba(col, a)); return gr; };
+    const copy = (sp, l, t, w, h) => x.drawImage(sp.c, sp.sx, sp.sy, sp.sw, sp.sh, l, t, w, h);
     const run = (X, w, style) => { x.lineWidth = w; x.strokeStyle = style; x.beginPath(); x.moveTo(px(X, FAR), far); x.lineTo(px(X, 1), near); x.stroke(); };
     x.setTransform(g.k, 0, 0, g.k, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; glowOff(x);
     x.fillStyle = C.bg; x.fillRect(0, 0, g.w, g.h);
-    // The floor: black lifted a little, each deck's half faintly in its colour (more with the crowd and in a
-    // DROP), stronger toward the player. One opaque fill per deck
-    const tint = Math.min(0.21, 0.15 * light), base = mix(C.bg, '#ffffff', 0.028);
-    for (let d = 0; d < 2; d++) {
-      const gr = x.createLinearGradient(0, far, 0, near);
-      for (const p of [0, 0.1, 0.2, DARK, 1]) gr.addColorStop(p, mix(C.bg, mix(base, d ? cb : ca, tint * (0.25 + 0.75 * p)), Math.min(1, p / DARK)));
-      x.fillStyle = gr;
-      x.beginPath(); x.moveTo(px(d * 2, 1), near); x.lineTo(px(d * 2 + 2, 1), near); x.lineTo(px(d * 2 + 2, FAR), far); x.lineTo(px(d * 2, FAR), far); x.closePath(); x.fill();
-    }
-    // A little of the sign's light on the horizon
-    if (!grey) {
-      const R = g.lw * 2.2, hl = x.createRadialGradient(g.mx, far, 0, g.mx, far, R);
-      hl.addColorStop(0, rgba(C.neon, 0.2 * Math.min(1.2, light))); hl.addColorStop(1, rgba(C.neon, 0));
-      x.save(); x.translate(0, far); x.scale(1, 0.42); x.translate(0, -far);
-      x.fillStyle = hl; x.fillRect(g.mx - R, far - R, 2 * R, 2 * R);
-      x.restore();
-    }
+    // The floor: black lifted a little, each deck's half faintly in its colour (more with the crowd and in a DROP)
+    x.beginPath(); x.moveTo(px(0, 1), near); x.lineTo(px(4, 1), near); x.lineTo(px(4, FAR), far); x.lineTo(px(0, FAR), far); x.closePath();
+    x.fillStyle = 'rgba(255, 255, 255, 0.028)'; x.fill();
+    x.globalAlpha = Math.min(0.21, 0.15 * light);
+    copy(grey ? S.floorGrey : S.floor, px(0, 1), far, 4 * g.lw, g.len);
+    x.globalAlpha = 1;
     // Lane dividers to the vanishing point; the seam between the two decks (the two thumbs) is the bright one
     x.lineCap = 'butt';
-    run(1, 1, up('#ffffff', 0.1)); run(3, 1, up('#ffffff', 0.1)); run(2, 1.5, up('#ffffff', 0.34));
+    run(1, 1, 'rgba(255, 255, 255, 0.1)'); run(3, 1, 'rgba(255, 255, 255, 0.1)'); run(2, 1.5, 'rgba(255, 255, 255, 0.34)');
     // Rails: one tube per deck. A DROP turns them hot
     for (let i = 0; i < 2; i++) {
       const col = i ? cb : ca;
-      run(i * 4, hot ? 12 : 9, up(col, hot ? 0.2 : 0.11));
-      run(i * 4, hot ? 4.5 : 3.5, up(col, grey ? 0.5 : 0.85));
-      run(i * 4, hot ? 2 : 1.2, up('#ffffff', hot ? 0.95 : grey ? 0.3 : 0.6));
+      run(i * 4, hot ? 12 : 9, rgba(col, hot ? 0.2 : 0.11));
+      run(i * 4, hot ? 4.5 : 3.5, rgba(col, grey ? 0.5 : 0.85));
+      run(i * 4, hot ? 2 : 1.2, `rgba(255, 255, 255, ${hot ? 0.95 : grey ? 0.3 : 0.6})`);
+    }
+    // The far end goes into the dark, with a little of the sign's light on the horizon
+    copy(S.dark, 0, far - 1, g.w, S.dark.h + 1);
+    if (!grey) {
+      const hw = g.lw * 4.4;
+      x.globalAlpha = Math.min(1, light / 1.2);
+      copy(S.horizon, g.mx - hw / 2, far - hw * 0.21, hw, hw * 0.42);
+      x.globalAlpha = 1;
     }
     // The judgement line and its sockets: painted once (its glow is a blur, too slow to redo on a bar line)
     const ln = grey ? S.lineGrey : S.line;
-    x.drawImage(ln.c, ln.sx, ln.sy, ln.sw, ln.sh, 0, near - ln.h / 2, ln.w, ln.h);
+    copy(ln, 0, near - ln.h / 2, ln.w, ln.h);
   }
 
   // ---------- Size ----------
@@ -617,7 +638,7 @@
     const hw = n.path ? 0.3 : 0.34;
     outline(hw);
     if (state === 2 || state === 4) { x.globalAlpha = 0.34; x.fillStyle = C.grey; x.fill(); x.globalAlpha = 1; return; }
-    x.fillStyle = x.strokeStyle = GR.deck;
+    x.fillStyle = x.strokeStyle = !n.path || (n.path[0] < 2) === (n.path[n.path.length - 1] < 2) ? (n.lane < 2 ? C.a : C.b) : GR.deck;
     x.globalAlpha = held ? 0.62 : 0.34; x.fill();
     x.lineJoin = 'round'; x.lineWidth = held ? 2.5 : 1.75; x.globalAlpha = held ? 1 : 0.85; x.stroke();
     // The white-hot core of the tube, thin while it waits and full once it is held
@@ -642,15 +663,23 @@
     // Angles from straight down toward the outside: from just clear of the rail to nearly level. Each laser
     // starts at a far corner of the road and is gone by the edge of the column
     const a0 = Math.atan2(1.2 * g.lw, g.len) + 0.1, a1 = 1.32, k = g.k, reach = px(0, FAR);
-    x.globalCompositeOperation = 'lighter'; x.globalAlpha = power;
+    x.globalCompositeOperation = 'lighter'; x.globalAlpha = power; x.lineCap = 'butt';
     for (let side = 0; side < 2; side++) {
       const dir = side ? 1 : -1, ox = px(side ? 4 : 0, FAR), oy = g.fy;
       for (let j = 0; j < n; j++) {
         // One sweep a bar, each laser on its own part of the fan, the two sides mirrored
         const sw = 0.5 + 0.5 * Math.sin(ph + j * 2.2), a = a0 + (a1 - a0) * (j + 0.15 + 0.7 * sw) / 3;
-        const sin = Math.sin(a), cos = Math.cos(a), z = reach / sin / LASER_L, sp = S.laser[j === 2 ? 2 : side];
-        x.setTransform(k * z * dir * sin, k * z * cos, -k * cos, k * dir * sin, k * ox, k * oy);
-        x.drawImage(sp.c, sp.sx, sp.sy, sp.sw, sp.sh, 0, -LASER_H / 2, LASER_L, LASER_H); draws++;
+        const sin = Math.sin(a), cos = Math.cos(a), c = j === 2 ? 2 : side;
+        if (g.left > 0.5) {
+          // A column with room beside it (a tablet): a sprite that thins out before the column ends
+          const z = reach / sin / LASER_L, sp = S.laser[c];
+          x.setTransform(k * z * dir * sin, k * z * cos, -k * cos, k * dir * sin, k * ox, k * oy);
+          x.drawImage(sp.c, sp.sx, sp.sy, sp.sw, sp.sh, 0, -LASER_H / 2, LASER_L, LASER_H); draws++;
+        } else {
+          // A phone: the edge of the screen ends it, so one plain line does (the cheapest thing a canvas draws)
+          x.strokeStyle = LASER_COL[c]; x.globalAlpha = 0.75 * power; x.lineWidth = 1.75;
+          x.beginPath(); x.moveTo(ox, oy); x.lineTo(ox + dir * sin * 2 * reach, oy + cos * 2 * reach); x.stroke();
+        }
       }
     }
     x.setTransform(k, 0, 0, k, 0, 0);
@@ -884,9 +913,13 @@
     if (!calm && !grey) {
       const part = sect === DROP ? beat - Math.floor(beat) : (beat - 4 * Math.floor(beat / 4)), br = part < 1 ? (1 - part) * (1 - part) : 0;
       if (br > 0.01) {
-        x.globalCompositeOperation = 'lighter'; x.globalAlpha = (sect === DROP ? 0.4 : 0.28) * br; x.lineWidth = 8; x.lineCap = 'butt';
-        x.strokeStyle = GR.railA; x.beginPath(); x.moveTo(px(0, FAR), g.fy); x.lineTo(px(0, 1), g.ly); x.stroke();
-        x.strokeStyle = GR.railB; x.beginPath(); x.moveTo(px(4, FAR), g.fy); x.lineTo(px(4, 1), g.ly); x.stroke();
+        // (plain strokes, weaker in two steps toward the far end: a gradient costs several times a plain line)
+        x.globalCompositeOperation = 'lighter'; x.lineWidth = 8; x.lineCap = 'butt';
+        for (let i = 0; i < 6; i++) {
+          const X = i & 1 ? 4 : 0, j = i >> 1, s0 = j ? sc(j === 1 ? 0.3 : 0.62) : 1, s1 = sc(j === 0 ? 0.3 : j === 1 ? 0.62 : 0.85);
+          x.globalAlpha = (sect === DROP ? 0.4 : 0.28) * br * (3 - j) / 3; x.strokeStyle = i & 1 ? C.b : C.a;
+          x.beginPath(); x.moveTo(px(X, s0), ry(s0)); x.lineTo(px(X, s1), ry(s1)); x.stroke();
+        }
         x.globalCompositeOperation = 'source-over';
       }
     }
