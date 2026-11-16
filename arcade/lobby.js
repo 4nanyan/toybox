@@ -492,7 +492,7 @@
     if (!c || c === cur.c) return;
     const from = cur.c ? cur.c.id : '';
     // (the sign's sound is the picker's own: one glass note per stroke, then the open fifth)
-    try { if (ARC.audio && typeof ARC.audio.neon === 'function') ARC.audio.neon(strokesOf(c.id).length, { step: SIGN_STEP / 1000 }); } catch (e) {}
+    try { if (ARC.audio && typeof ARC.audio.neon === 'function') ARC.audio.neon(strokesOf(c.id).length, { calm: ARC.quiet() }); } catch (e) {}
     const q = resolve({ course: c.id });
     if (!q) return;
     setCue(q);

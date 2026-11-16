@@ -1,0 +1,272 @@
+/* The lobby (lobby.js): the street outside the club. One thing to do, PLAY the cued track; everything else is
+   calm around it. Light on black: the ARCADE sign, the course signs and PLAY are the only things that glow; all
+   that must be read is plain type on flat black, with one hairline and one radius. Colours, type, buttons, chips
+   and the sheet itself come from arcade.css. */
+
+/* ---------- Header: the sign, the level, the settings ---------- */
+.lb-top { display: flex; align-items: center; gap: 2px; min-height: 68px; padding-top: 8px; }
+.lb-logo { margin: 0 auto 0 0; line-height: 0; flex: none; }
+/* Neon sign: white core, the theme's three lights, a drop behind, speed lines and sparkles; the glow swells with
+   the cued pack's tempo (--beat, set by lobby.js: a slow swell, never a flash); calm mode keeps it still */
+.lb-logo svg { display: block; height: clamp(48px, 15vw, 60px); width: auto; margin: 0 0 -4px; overflow: visible;
+  filter: drop-shadow(0 0 8px rgba(var(--neon-rgb), 0.55)) drop-shadow(0 0 24px rgba(var(--neon-rgb), 0.3));
+  animation: lb-logo var(--beat, 0.5s) ease-in-out infinite alternate; }
+@keyframes lb-logo { to { filter: drop-shadow(0 0 12px rgba(var(--neon-rgb), 0.85)) drop-shadow(0 0 38px rgba(var(--neon-rgb), 0.5)); } }
+.arc-spark { transform-box: fill-box; transform-origin: center; animation: lb-twinkle 1.8s ease-in-out infinite; }
+.arc-spark2 { animation-delay: 0.7s; }
+@keyframes lb-twinkle { 50% { opacity: 0.15; transform: scale(0.5) rotate(45deg); } }
+.arc-speed { animation: lb-speed 1.2s ease-in-out infinite; }
+@keyframes lb-speed { 50% { transform: translateX(-4px); opacity: 0.6; } }
+/* The level: a quiet chip that opens the settings, with the way to the next level as a line under it */
+.lb-lv { position: relative; flex: none; min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 12px; display: inline-grid; place-items: center; color: var(--text); }
+.lb-lv:active { background: var(--bg-2); }
+.lb-lv-n { font-size: 15px; font-weight: 900; font-style: italic; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lb-lv-bar { position: absolute; left: 10px; right: 10px; bottom: 7px; height: 2px; border-radius: 1px; background: var(--line); overflow: hidden; }
+.lb-lv-bar i { display: block; height: 100%; background: var(--neon); }
+
+/* ---------- Course signs ----------
+   Six neon signs in one row that never scrolls, hung on the wall with no box around them. Unlit: the glass tube,
+   dim, a little of the theme's colour in it. Picked: the tube drawn again in light on top (.lit), near white,
+   with the theme's glow and a soft pool of light behind (::before). A pick writes the sign in light: each stroke
+   is drawn along its length, one starting just after another (--d), then the sign swells once (--bloom: when the
+   last stroke is nearly done) while the pool comes up; the sign left behind fades like an afterglow. Calm mode
+   and reduced motion: it simply comes on. Only stroke-dashoffset on a small drawing, transform and opacity move.
+   Each sign is a 54 px high tap area; its name is its label for screen readers */
+.lb-row { display: flex; align-items: center; gap: 2px; margin: 0 -6px; }
+.lb-signs { flex: 1; min-width: 0; display: flex; gap: 2px; padding: 2px 0 6px; }
+.lb-sign { position: relative; flex: 1 1 0; min-width: 0; height: 54px; display: grid; place-items: center; border-radius: 16px; }
+.lb-sg { position: relative; display: block; line-height: 0; }
+.lb-glyph { display: block; width: min(34px, 8.6vw); height: min(34px, 8.6vw); overflow: visible; }
+.lb-glyph path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 7.5; }
+.lb-glyph .dim { stroke: color-mix(in srgb, var(--neon) 30%, #3a3036); }
+.lb-glyph .lit { display: none; }
+.lb-glyph .lit path { stroke: color-mix(in srgb, var(--neon) 22%, #fff); }
+.lb-glyph.hollow path { stroke-width: 14; }
+.lb-glyph.hollow .cut { stroke: #000; stroke-width: 6.5; }
+.lb-sign[aria-selected="true"] .lit, .lb-sign.dying .lit { display: inline; }
+.lb-sign[aria-selected="true"]::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(closest-side, rgba(var(--neon-rgb), 0.24), transparent); }
+/* (the glow belongs to the light only: on the whole drawing it lit up the dark glass before the light arrived) */
+.lb-sign[aria-selected="true"] .lit { filter: drop-shadow(0 0 1.5px var(--neon)) drop-shadow(0 0 5px var(--neon)) drop-shadow(0 0 12px rgba(var(--neon-rgb), 0.6)); }
+.lb-sign.dying .lit { filter: drop-shadow(0 0 4px var(--neon)); }
+.lb-sign.ignite .lit path { stroke-dasharray: 1 2; stroke-dashoffset: 1.05; animation: lb-trace 0.3s cubic-bezier(.35, 0, .2, 1) forwards; animation-delay: var(--d); }
+.lb-sign.ignite .lb-glyph { animation: lb-bloom 0.42s cubic-bezier(.2, .8, .3, 1) both; animation-delay: var(--bloom); }
+.lb-sign.ignite::before { animation: lb-pool 0.5s ease-out both; animation-delay: var(--bloom); }
+.lb-sign.dying .lit { animation: lb-after 0.45s ease-out forwards; }
+@keyframes lb-trace { to { stroke-dashoffset: 0; } }
+@keyframes lb-bloom { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
+@keyframes lb-pool { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+@keyframes lb-after { from { opacity: 0.85; } to { opacity: 0; } }
+@media (hover: hover) { .lb-sign:hover .dim { stroke: color-mix(in srgb, var(--neon) 55%, #3a3036); } }
+/* A first visit: nothing is lit yet. The six signs are the whole page, large, each with its name under it */
+.lb-pick { margin: 20px 0 6px; text-align: center; font-size: 22px; font-weight: 800; }
+.lb-sn { display: none; }
+.lb-signs.pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding-top: 8px; }
+.lb-signs.pick .lb-sign { height: auto; min-height: 132px; align-content: center; gap: 14px; padding: 18px 0 14px; }
+.lb-signs.pick .lb-glyph { width: 60px; height: 60px; }
+.lb-signs.pick .dim { stroke: color-mix(in srgb, var(--neon) 62%, #4a4250); }
+.lb-signs.pick .lb-sn { display: block; font-size: 14px; font-weight: 700; color: var(--text-2); }
+
+/* The die (kept, box-less): six faces with pips; it turns once and lands as it cues a random stage */
+.lb-dice { flex: none; width: 48px; height: 54px; margin-bottom: 4px; border-radius: 14px; display: grid; place-items: center; perspective: 220px; }
+.lb-dice.rolling { background: radial-gradient(closest-side, rgba(var(--neon-rgb), 0.3), transparent); }
+.lb-die { position: relative; width: 24px; height: 24px; transform-style: preserve-3d; transform: rotateX(-24deg) rotateY(32deg); transition: transform 0.6s cubic-bezier(.2, 1.3, .4, 1); }
+.lb-df { position: absolute; inset: 0; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: 3px; gap: 1px; border-radius: 6px;
+  background: var(--panel); box-shadow: inset 0 0 0 1.5px rgba(var(--neon-rgb), 0.85), 0 0 6px rgba(var(--neon-rgb), 0.35); backface-visibility: hidden; }
+.lb-df i { border-radius: 50%; background: var(--neon); box-shadow: 0 0 3px rgba(var(--neon-rgb), 0.9); }
+.lb-df.f1 i, .lb-df.f4 i { background: var(--deck-b); box-shadow: 0 0 4px var(--deck-b); }
+.lb-df.f1 { padding: 4px; transform: translateZ(12px); }
+.lb-df.f6 { transform: rotateY(180deg) translateZ(12px); }
+.lb-df.f2 { transform: rotateY(90deg) translateZ(12px); }
+.lb-df.f5 { transform: rotateY(-90deg) translateZ(12px); }
+.lb-df.f3 { transform: rotateX(90deg) translateZ(12px); }
+.lb-df.f4 { transform: rotateX(-90deg) translateZ(12px); }
+
+/* ---------- Tonight's set: one line and one small button ---------- */
+.lb-tonight { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 4px 0 10px 2px; }
+.lb-tn-text { flex: 1; min-width: 0; }
+.lb-tn-k { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 0; }
+.lb-tn-streak { font-size: 12px; font-weight: 600; color: var(--text-2); }
+.lb-tn-what { margin: 3px 0 0; font-size: 14px; line-height: 1.4; color: var(--text-2); overflow-wrap: anywhere; }
+.lb-tn-what b { color: var(--text); font-weight: 800; }
+.lb-tn-d { font-weight: 800; font-size: 12px; letter-spacing: 0.04em; color: var(--text); }
+.lb-tn-xp { color: var(--gold); font-weight: 800; white-space: nowrap; }
+.lb-tn-ok { display: inline-flex; align-items: center; gap: 4px; color: var(--gold); font-weight: 800; }
+.lb-tn-ok svg { width: 16px; height: 16px; }
+.lb-tn-next { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lb-tn-go { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+.lb-tn-go:active { background: var(--bg-2); }
+.lb-tn-go svg { width: 18px; height: 18px; margin-left: 2px; }
+
+/* ---------- The deck: the cued track ---------- */
+.lb-deck { position: relative; padding: 4px 14px 14px; border-radius: var(--r); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line);
+  scroll-margin-top: calc(env(safe-area-inset-top) + 12px); }
+.lb-dk-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; }
+.lb-pack { display: inline-flex; align-items: center; gap: 4px; min-width: 0; min-height: 44px; margin-left: -8px; padding: 0 6px 0 8px; border-radius: 10px;
+  font-size: 15px; font-weight: 800; color: var(--text-2); text-align: left; }
+.lb-pack:active { background: var(--panel); }
+.lb-pack span { min-width: 0; overflow-wrap: anywhere; }
+.lb-chev { flex: none; width: 18px; height: 18px; }
+.lb-bpm { flex: none; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-2); white-space: nowrap; }
+.lb-bpm b { margin-right: 4px; font-size: 15px; letter-spacing: 0; color: var(--text); }
+.lb-tag { flex: none; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); white-space: nowrap; }
+/* The track number, large like the number on a record sleeve, and the stage's name beside it */
+.lb-cue { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: start; margin: 0 0 14px; }
+.lb-no { grid-row: 1 / span 2; font-size: 46px; line-height: 0.95; font-style: italic; letter-spacing: -0.03em; color: var(--text-2); }
+.lb-title { grid-column: 2; margin: 2px 0 0; font-size: 22px; line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.lb-cue > .lb-title:first-child { grid-column: 1 / -1; }
+.lb-meta { grid-column: 2; margin: 4px 0 0; font-size: 14px; color: var(--text-2); }
+.lb-meta .num { font-weight: 700; }
+/* The ladder: the best grade on each difficulty, and the difficulty picker. The chosen one is outlined */
+.lb-ladder { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.lb-rung { min-width: 0; min-height: 56px; padding: 4px 0; display: grid; align-content: center; justify-items: center; gap: 2px; border-radius: 12px;
+  color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); }
+.lb-rung:active { background: var(--panel); }
+.lb-rung[aria-pressed="true"] { color: var(--text); background: rgba(var(--neon-rgb), 0.12); box-shadow: inset 0 0 0 2px var(--neon); }
+.lb-rd { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; }
+.lb-rg { font-size: 20px; line-height: 1.1; }
+.lb-rg.none { font-weight: 700; color: var(--text-2); opacity: 0.55; }
+.lb-rung sup, .lb-pip sup, .st-stats sup { font-size: 0.7em; line-height: 0; vertical-align: 0.45em; margin-left: 1px; }
+.lb-deck[data-kind="mine"] .lb-rung { min-height: 44px; }
+.lb-deck[data-kind="mine"] .lb-rd { font-size: 11px; }
+.lb-hint { margin: 8px 0 0; font-size: 13px; }
+/* Words to learn: the way to the + */
+.lb-learn { display: flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 6px; color: var(--text); font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 10px; }
+.lb-ln, .lb-st-ln { flex: none; min-width: 22px; height: 22px; padding: 0 6px; display: inline-grid; place-items: center; border-radius: 11px;
+  font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--text); box-shadow: inset 0 0 0 1.5px var(--miss); }
+.lb-arrow { margin-left: auto; padding-right: 2px; color: var(--text-2); }
+.lb-learned { margin: 10px 0 0; font-size: 15px; font-weight: 700; color: var(--gold); }
+.lb-go { display: flex; gap: 8px; margin-top: 12px; }
+.lb-go .btn-big { flex: 1 1 0; width: auto; min-width: 0; letter-spacing: 0.04em; }
+.lb-tri { flex: none; width: 18px; height: 18px; }
+.lb-mix { flex: 0 1 auto; max-width: 42%; min-height: 60px; padding: 0 14px; font-size: 14px; line-height: 1.2; font-weight: 700; color: var(--text-2); background: none; }
+.lb-msg { margin: 2px 0 6px; font-size: 15px; line-height: 1.5; color: var(--text); }
+.lb-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; color: var(--text-2); text-decoration: none; border-radius: 10px; }
+.lb-note { margin: 10px 0 0; font-size: 13px; }
+/* Review boxes: All, 1 to 7 and the graduated box, each with its count */
+.lb-boxes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin: 0 0 12px; }
+.lb-box { min-width: 0; padding: 0 2px; display: grid; align-content: center; justify-items: center; gap: 0; line-height: 1.15; }
+.lb-box b { font-size: 14px; font-weight: 800; }
+.lb-box small { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; opacity: 0.8; }
+.lb-box:disabled { opacity: 0.35; cursor: default; }
+@media (min-width: 480px) { .lb-boxes { grid-template-columns: repeat(9, minmax(0, 1fr)); } }
+/* The die landed: the card answers once */
+.lb-deck.landed { animation: lb-land 0.5s ease-out; }
+@keyframes lb-land { 0% { box-shadow: inset 0 0 0 2px var(--neon), 0 0 0 0 rgba(var(--neon-rgb), 0.5); } 100% { box-shadow: inset 0 0 0 1px var(--line), 0 0 0 14px rgba(var(--neon-rgb), 0); } }
+
+/* ---------- The set list: every stage of the pack ---------- */
+.lb-set { margin-top: 24px; }
+.lb-set > h2 { margin: 0 4px 6px; }
+.lb-list { list-style: none; margin: 0; padding: 0; }
+.lb-list li + li { box-shadow: inset 0 1px 0 var(--line); }
+.lb-st { position: relative; width: 100%; min-height: 58px; padding: 8px 6px 8px 12px; display: flex; align-items: center; gap: 10px; border-radius: 12px; text-align: left; color: var(--text); }
+.lb-st:active { background: var(--bg-2); }
+.lb-st-no { flex: none; width: 24px; font-size: 14px; font-style: italic; color: var(--text-2); }
+.lb-st-tx { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.lb-st-nm { font-size: 15px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.lb-st-sz { font-size: 12px; color: var(--text-2); }
+.lb-pips { flex: none; display: flex; gap: 3px; }
+.lb-pip { width: 21px; height: 24px; display: grid; place-items: center; border-radius: 6px; font-size: 11px; font-weight: 800; font-style: normal; line-height: 1; color: var(--text-2);
+  opacity: 0.45; box-shadow: inset 0 0 0 1px var(--line); }
+.lb-pip.on { opacity: 1; font-weight: 900; font-style: italic; box-shadow: inset 0 0 0 1px currentColor; }
+.lb-pip.on.r-S { color: var(--gold); } .lb-pip.on.r-A { color: var(--deck-a); } .lb-pip.on.r-B { color: var(--good); } .lb-pip.on.r-C { color: #e0a64a; } .lb-pip.on.r-D { color: #c9a0a0; }
+.lb-list.has-learn .lb-st { padding-right: 36px; }
+.lb-st-ln { position: absolute; right: 6px; top: 50%; margin-top: -11px; }
+/* The cued row: a bar of light at its edge and a raised ground (a shape as well as a colour) */
+.lb-st[aria-current="true"] { background: var(--bg-2); }
+.lb-st[aria-current="true"]::before { content: ''; position: absolute; left: 3px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--neon); }
+.lb-st[aria-current="true"] .lb-st-no { color: var(--text); }
+.lb-list li:has(> [aria-current="true"]), .lb-list li:has(> [aria-current="true"]) + li { box-shadow: none; }
+
+/* ---------- Sheets ---------- */
+dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
+@keyframes lb-sheet { from { transform: translateY(24px); opacity: 0; } }
+.sheet-body hr { height: 1px; margin: 18px 0 6px; border: 0; background: var(--line); }
+/* The crate: the course's packs */
+.cr-list { list-style: none; margin: 0 -8px; padding: 0; }
+.cr-list li + li { box-shadow: inset 0 1px 0 var(--line); }
+.cr-row { position: relative; width: 100%; min-height: 60px; padding: 10px 10px 10px 14px; display: flex; align-items: center; gap: 12px; border-radius: 12px; text-align: left; color: var(--text); }
+.cr-row:active { background: var(--panel); }
+.cr-tx { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.cr-nm { font-size: 16px; font-weight: 800; overflow-wrap: anywhere; }
+.cr-sub { font-size: 13px; color: var(--text-2); }
+.cr-rt { flex: none; display: grid; justify-items: end; gap: 2px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text-2); white-space: nowrap; }
+.cr-cl { opacity: 0.6; } .cr-cl.some { opacity: 1; color: var(--text); }
+.cr-pl { opacity: 0.6; } .cr-pl.some { opacity: 1; color: var(--gold); font-weight: 800; }
+.cr-pl .mk { font-weight: 900; }
+.cr-row[aria-current="true"] { background: var(--panel); }
+.cr-row[aria-current="true"]::before { content: ''; position: absolute; left: 4px; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--neon); }
+.cr-list li:has(> [aria-current="true"]), .cr-list li:has(> [aria-current="true"]) + li { box-shadow: none; }
+
+/* The settings */
+.st-me { padding: 4px 0 2px; }
+.st-lv { display: flex; align-items: center; gap: 12px; }
+.st-lv .lb-lv-n { font-size: 22px; }
+.st-xp { flex: 1; height: 6px; border-radius: 3px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.st-xp i { display: block; height: 100%; border-radius: 3px; background: var(--neon); }
+.st-xpn { font-size: 13px; font-weight: 700; color: var(--text-2); white-space: nowrap; }
+.st-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 0; }
+.st-stats div { min-width: 0; padding: 10px 6px 8px; border-radius: 12px; text-align: center; box-shadow: inset 0 0 0 1px var(--line); }
+.st-stats dt { font-size: 12px; line-height: 1.25; color: var(--text-2); overflow-wrap: anywhere; }
+.st-stats dd { margin: 4px 0 0; font-size: 22px; line-height: 1.1; }
+.st-vol { margin: 0 0 12px; }
+.st-vol > b { display: block; margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.st-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.st-chips.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.st-chips .chip { min-width: 0; padding: 4px 6px; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+.st-sw { cursor: pointer; padding: 4px 0; }
+.st-sw b { display: block; font-size: 15px; font-weight: 700; }
+.st-sw small { display: block; margin-top: 1px; font-size: 13px; color: var(--text-2); }
+.st-step { display: inline-flex; align-items: center; gap: 4px; }
+.st-step .chip { width: 48px; height: 48px; padding: 0; font-size: 22px; font-weight: 700; color: var(--text); }
+.st-step .chip:disabled { opacity: 0.35; cursor: default; }
+.st-step b { min-width: 86px; text-align: center; font-size: 18px; }
+.row > b.grow { font-size: 15px; font-weight: 700; }
+.st-check { margin-top: 12px; align-items: center; }
+.st-check .hint { margin: 0; }
+.st-check .btn { flex: none; min-height: 44px; padding: 0 14px; font-size: 15px; }
+/* Themes: three lights each (deck A, the signs, deck B: the same values as the themes in arcade.css) */
+.st-themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.st-theme { min-width: 0; min-height: 64px; padding: 10px 10px 10px 12px; display: flex; align-items: center; gap: 10px; border-radius: 12px; text-align: left; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+.st-theme[aria-pressed="true"] { background: rgba(var(--neon-rgb), 0.12); box-shadow: inset 0 0 0 2px var(--neon); }
+.st-theme[aria-disabled="true"] { cursor: default; }
+.st-theme[aria-disabled="true"] .st-sw3, .st-theme[aria-disabled="true"] b { opacity: 0.45; }
+.st-sw3 { flex: none; display: grid; gap: 3px; }
+.st-sw3 i { display: block; width: 10px; height: 10px; border-radius: 50%; }
+.st-sw3 i:nth-child(1) { background: var(--a); } .st-sw3 i:nth-child(2) { background: var(--n); } .st-sw3 i:nth-child(3) { background: var(--b); }
+.t-neon { --a: #22e3ff; --n: #8f6bff; --b: #ff3d9a; }
+.t-sunset { --a: #ffcf5c; --n: #ff7a45; --b: #ff5f9e; }
+.t-aurora { --a: #5ab8ff; --n: #3ee08f; --b: #b18cff; }
+.t-gold { --a: #fff0a8; --n: #ffb81c; --b: #ff7a1c; }
+.t-ocean { --a: #4db8ff; --n: #2a9df4; --b: #7ef5d2; }
+.t-volt { --a: #7dffb0; --n: #c6ff1a; --b: #ffe11a; }
+.st-th-tx { min-width: 0; display: grid; gap: 2px; }
+.st-th-tx b { font-size: 15px; font-weight: 800; }
+.st-th-tx small { font-size: 12px; line-height: 1.3; color: var(--text-2); overflow-wrap: anywhere; }
+.st-lock svg { width: 12px; height: 12px; margin: 0 3px -1px 0; }
+/* How to play: three small drawings, three lines */
+.st-how { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.st-how li { display: flex; align-items: center; gap: 12px; }
+.st-how svg { flex: none; width: 72px; height: 48px; border-radius: 10px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
+.st-how p { margin: 0; font-size: 14px; line-height: 1.4; }
+.st-keys { width: 100%; margin: 18px 0 0; border-collapse: collapse; font-size: 14px; }
+.st-keys caption { padding: 0 0 6px; text-align: left; font-weight: 700; }
+.st-keys th, .st-keys td { padding: 7px 0; text-align: left; vertical-align: middle; font-weight: 400; box-shadow: inset 0 1px 0 var(--line); }
+.st-keys th { width: 1%; padding-right: 14px; white-space: nowrap; }
+.st-keys th span { display: block; }
+.st-keys th span + span { margin-top: 4px; }
+.st-keys kbd { display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-right: 3px; padding: 0 6px; border-radius: 6px; font: 700 12px/1 var(--ff); color: var(--text); box-shadow: inset 0 0 0 1px var(--line), inset 0 -2px 0 var(--line); }
+.st-build { margin: 22px 0 0; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-2); opacity: 0.7; }
+
+/* ---------- Calm mode and reduced motion: nothing moves that does not have to ---------- */
+.calm .lb-logo svg, .calm .arc-spark, .calm .arc-speed, .calm .lb-deck.landed, .calm dialog.sheet[open] { animation: none; }
+.calm .lb-sign.ignite .lit path { stroke-dasharray: none; animation: none; }
+.calm .lb-sign.ignite .lb-glyph, .calm .lb-sign.ignite::before { animation: none; }
+.calm .lb-sign.dying .lit { animation: none; opacity: 0; }
+.calm .lb-die { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .lb-logo svg, .arc-spark, .arc-speed, .lb-deck.landed, dialog.sheet[open] { animation: none; }
+  .lb-sign.ignite .lit path { stroke-dasharray: none; animation: none; }
+  .lb-sign.ignite .lb-glyph, .lb-sign.ignite::before { animation: none; }
+  .lb-sign.dying .lit { animation: none; opacity: 0; }
+  .lb-die { transition: none; }
+}
