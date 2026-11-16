@@ -1,0 +1,136 @@
+/* The round (game.js builds it inside #round): one play column, the same on every device.
+   Top to bottom: the HUD strip (two buttons; everything between them is canvas), the road (two canvases, drawn by
+   field.js, ending 12 px under the judgement line), then what stands still: the prompt, the four answers, the
+   four pads. The heights are fixed so the judgement line never moves; long text shrinks to fit (game.js measures).
+   Nothing in here animates: what moves in a round is on the canvases. */
+
+/* No scrolling, zooming, selecting or long-press menu while playing (CSS and events both, game.js) */
+.round { overflow: hidden; }
+.round, .round * { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+.rd-col { position: absolute; top: 0; bottom: 0; left: calc(50% - var(--col) / 2); width: var(--col); overflow: hidden;
+  --rd-prompt: 72px; --rd-ans: 72px; --rd-pads: 80px; --rd-top: calc(env(safe-area-inset-top) + 44px); }
+/* Compact: a small phone, or Safari with both of its bars showing */
+@media (max-height: 639px) { .rd-col { --rd-prompt: 60px; --rd-ans: 64px; --rd-pads: 60px; } .rd-prompt { padding: 6px 12px 3px; } }
+@media (max-height: 479px) { .rd-col { --rd-pads: 44px; } }
+
+.rd-road, .rd-fx { position: absolute; left: 0; top: 0; width: 100%; display: block; pointer-events: none; }
+.rd-hud { position: absolute; left: 0; right: 0; top: env(safe-area-inset-top); height: 44px; padding: 0 4px;
+  display: flex; justify-content: space-between; pointer-events: none; z-index: 4; }
+.rd-hud .icon-btn { pointer-events: auto; color: var(--text); }
+
+/* ---------- Under the line: prompt, answers, pads (the touch zone) ---------- */
+.rd-deck { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 12px env(safe-area-inset-bottom); }
+
+/* The meaning: the whole box is its; the small label sits on the box's top edge like a legend */
+.rd-prompt { position: relative; height: var(--rd-prompt); padding: 7px 12px 5px; border-radius: var(--r);
+  background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); display: grid; place-items: center; }
+.rd-q { grid-area: 1 / 1; width: 100%; max-height: 100%; overflow: hidden; text-align: center; color: var(--text);
+  font-weight: 800; font-size: 19px; line-height: 1.16; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
+.rd-q.txt { font-weight: 700; line-height: 1.25; }
+/* Korean breaks between words, not inside them */
+.rd-q:lang(ko), .rd-w:lang(ko) { word-break: keep-all; }
+/* The coach's question: the digit to find, and the line that says what to do */
+.rd-q.duo { display: flex; align-items: center; gap: 12px; text-align: start; font-weight: 700; line-height: 1.2; }
+.rd-cq { flex: none; min-width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+  font-size: 30px; font-weight: 800; line-height: 1; box-shadow: inset 0 0 0 1px var(--line); background: var(--bg-2); }
+.rd-ct { flex: 1; min-width: 0; color: var(--text-2); }
+
+.rd-label { position: absolute; top: 0; left: 50%; transform: translate(-50%, -60%); max-width: calc(100% - 28px);
+  height: 14px; padding: 0 8px; background: var(--bg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); }
+/* (no label, no gap in the box's edge) */
+.f-a .rd-label:has(.rd-lb.fa:empty), .f-b .rd-label:has(.rd-lb.fb:empty) { display: none; }
+.rd-lb, .rd-grade { display: none; }
+.f-a .rd-lb.fa, .f-b .rd-lb.fb { display: inline; }
+/* A word is judged: the grade takes the label's place, in the grade's colour (signals stay English capitals) */
+.s-ok .rd-lb, .s-miss .rd-lb { display: none !important; }
+.s-ok .rd-grade, .s-miss .rd-grade { display: inline; font-size: 12.5px; letter-spacing: 0.06em; padding-right: 2px; }
+.s-ok .rd-label, .s-miss .rd-label { display: block !important; overflow: visible; }
+.g-p .rd-grade { color: var(--gold); } .g-p .rd-grade::after { content: 'PERFECT'; }
+.g-g .rd-grade, .g-ge .rd-grade, .g-gl .rd-grade { color: var(--deck-a); }
+.g-g .rd-grade::after { content: 'GREAT'; } .g-ge .rd-grade::after { content: 'GREAT · EARLY'; } .g-gl .rd-grade::after { content: 'GREAT · LATE'; }
+.g-o .rd-grade, .g-oe .rd-grade, .g-ol .rd-grade { color: var(--good); }
+.g-o .rd-grade::after { content: 'GOOD'; } .g-oe .rd-grade::after { content: 'GOOD · EARLY'; } .g-ol .rd-grade::after { content: 'GOOD · LATE'; }
+.g-m .rd-grade { color: var(--miss); } .g-m .rd-grade::after { content: 'MISS'; }
+
+/* The answers: one cell per lane, in the lane's own colour (two thumbs, two decks, two colours) */
+.rd-answers { display: grid; grid-template-columns: repeat(4, 1fr); height: var(--rd-ans); margin-top: 6px; }
+.rd-ans, .rd-pad { --lane: var(--deck-a); }
+.rd-ans:nth-child(n+3), .rd-pad:nth-of-type(n+3) { --lane: var(--deck-b); }
+.rd-ans { position: relative; margin: 0 3px; border-radius: var(--r); border-top: 2px solid var(--lane);
+  background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); }
+.rd-face { position: absolute; inset: 1px 4px 2px; display: grid; grid-template-rows: minmax(0, 1fr) 0; place-items: center; }
+/* (a card with a reading keeps its line free in all four cells, so the right one moves nothing when it shows) */
+.rd-face.rd { grid-template-rows: minmax(0, 1fr) 15px; }
+.rd-w { width: 100%; max-height: 100%; overflow: hidden; text-align: center; font-weight: 800; font-size: 24px; line-height: 1.12;
+  overflow-wrap: anywhere; hyphens: auto; }
+.rd-read { width: 100%; height: 15px; overflow: hidden; text-align: center; white-space: nowrap; text-overflow: ellipsis;
+  font-size: 12px; line-height: 15px; font-weight: 700; opacity: 0; }
+/* The two faces: one shown, the other holds the next word */
+.f-a .fb, .f-b .fa { visibility: hidden; }
+/* While game.js measures a face, a word may not be broken inside and nothing is clipped */
+.ma .rd-q.fa, .mb .rd-q.fb, .ma .fa .rd-w, .mb .fb .rd-w { overflow-wrap: normal; hyphens: manual; max-height: none; overflow: visible; }
+
+/* Nothing to answer (a line of text, the end of the track) */
+.s-idle .rd-ans, .s-text .rd-ans { opacity: 0.45; }
+.s-idle .rd-q, .s-idle .rd-face, .s-idle .rd-label { visibility: hidden; }
+/* EASY, the answer zone: the cells are armed, and any tap chooses; the chosen one wears a ring */
+.s-armed .rd-ans { background: var(--panel); box-shadow: inset 0 0 0 1px var(--lane); }
+.s-armed.c0 .rd-ans[data-lane="0"], .s-armed.c1 .rd-ans[data-lane="1"], .s-armed.c2 .rd-ans[data-lane="2"], .s-armed.c3 .rd-ans[data-lane="3"] {
+  box-shadow: inset 0 0 0 3px var(--lane), 0 0 0 1px var(--lane); }
+/* Right: the cell fills with its lane's colour, the other three go dark, the reading shows */
+.s-ok .rd-ans, .s-miss .rd-ans { opacity: 0.22; }
+.s-ok.r0 .rd-ans[data-lane="0"], .s-ok.r1 .rd-ans[data-lane="1"], .s-ok.r2 .rd-ans[data-lane="2"], .s-ok.r3 .rd-ans[data-lane="3"] {
+  opacity: 1; background: var(--lane); color: var(--on-neon); box-shadow: none; }
+/* Wrong: the right cell lights in gold with its reading; the tapped one dims under a small × */
+.s-miss.r0 .rd-ans[data-lane="0"], .s-miss.r1 .rd-ans[data-lane="1"], .s-miss.r2 .rd-ans[data-lane="2"], .s-miss.r3 .rd-ans[data-lane="3"] {
+  opacity: 1; border-top-color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold); background: var(--panel); color: var(--gold); }
+.s-miss.x0 .rd-ans[data-lane="0"], .s-miss.x1 .rd-ans[data-lane="1"], .s-miss.x2 .rd-ans[data-lane="2"], .s-miss.x3 .rd-ans[data-lane="3"] { opacity: 0.5; }
+.s-miss.x0 .rd-ans[data-lane="0"]::after, .s-miss.x1 .rd-ans[data-lane="1"]::after, .s-miss.x2 .rd-ans[data-lane="2"]::after, .s-miss.x3 .rd-ans[data-lane="3"]::after {
+  content: '×'; position: absolute; top: 0; right: 6px; color: var(--miss); font-size: 18px; line-height: 20px; font-weight: 900; }
+.s-ok .rd-read, .s-miss .rd-read { opacity: 1; }
+
+/* The pads: a rest for the thumbs, no text. A pressed pad is lit on the small canvas over them */
+.rd-pads { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); height: var(--rd-pads); margin-top: 8px; }
+.rd-pad { margin: 0 3px; border-radius: var(--r); border-top: 3px solid var(--lane); background: var(--bg-2);
+  box-shadow: inset 0 0 0 1px var(--line); display: grid; place-items: center; cursor: default; }
+.rd-pad kbd { display: none; font: 700 13px var(--ff); color: var(--text-2); }
+/* Key caps only where there is a keyboard to press */
+@media (hover: hover) and (pointer: fine) { .rd-pad kbd { display: block; } }
+.rd-lights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+/* ---------- Pause ---------- */
+/* A pause is never free reading time: the prompt and the answers go dark until the count is over */
+.rd-col.pz .rd-q, .rd-col.pz .rd-face, .rd-col.pz .rd-label { visibility: hidden !important; }
+.rd-pausep { position: absolute; left: 0; right: 0; bottom: 0; top: var(--rd-top); z-index: 3; overflow-y: auto;
+  display: grid; place-items: center; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(7, 6, 12, 0.88); }
+.rd-pz { width: min(340px, 100%); display: grid; gap: 8px; }
+.rd-pz-title { margin: 0 0 4px; text-align: center; font-size: 26px; color: var(--text); }
+.rd-step .grow { font-weight: 700; }
+.rd-step .chip { font-size: 20px; }
+.rd-step .chip[disabled] { opacity: 0.35; }
+.rd-val { min-width: 64px; text-align: center; font-size: 15px; }
+.rd-rotate { display: none; margin: 0; text-align: center; font-weight: 700; }
+/* A phone turned sideways: the round waits until it is upright again */
+@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
+  .rd-pausep { top: 0; }
+  .rd-rotate { display: block; }
+  .rd-pz > .rd-step, .rd-pz > #rd-resume { display: none; }
+}
+
+/* ---------- The coach: Skip on the far end of the road; its one question as a card ---------- */
+.rd-coach { position: absolute; left: 0; right: 0; top: calc(var(--rd-top) + 72px); z-index: 2; padding: 0 16px;
+  display: grid; justify-items: center; gap: 12px; pointer-events: none; }
+.rd-coach > * { pointer-events: auto; }
+.rd-coach-t { margin: 0; max-width: 340px; text-align: center; font-weight: 700; font-size: 17px; }
+.rd-coach-b { display: flex; gap: 10px; }
+.rd-coach.skip .rd-coach-t, .rd-coach.skip #rd-coach-yes, .rd-coach.skip #rd-coach-no { display: none; }
+.rd-coach.skip #rd-skip { min-height: 44px; font-size: 15px; background: rgba(16, 14, 26, 0.86); color: var(--text-2); }
+.rd-coach.ask { top: calc(var(--rd-top) + 40px); margin: 0 16px; padding: 16px; border-radius: var(--r); background: var(--bg-2); box-shadow: 0 0 0 1px var(--line); }
+.rd-coach.ask #rd-skip { display: none; }
+
+/* A message over the lobby when a round could not start */
+.rd-toast { position: fixed; left: 50%; bottom: calc(104px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60;
+  width: min(480px, calc(100vw - 32px)); padding: 12px 16px; border-radius: var(--r); background: var(--panel); color: var(--text);
+  box-shadow: 0 0 0 1px var(--miss); font-weight: 700; text-align: center; }

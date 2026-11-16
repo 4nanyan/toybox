@@ -17,15 +17,15 @@
   const GUARD_MS = 300;
   // An average tap offset under this many ms is not worth an adjustment (the kept rule)
   const OFFSET_MIN = 15;
-  // Under these heights (CSS px) the grade stands beside its numbers instead of above them, so the words to
-  // learn keep their room: 720 with a word list (a phone browser with its bars), 600 without
-  const COMPACT_H = { list: 720, bare: 600 };
+  // The list of words to learn shows at least this much of itself (CSS px, about three and a half rows), or all
+  // of it when it is shorter: else the grade moves beside its numbers to make room (see fit)
+  const LIST_MIN = 182;
   // The word tape: more ticks than this stand 1 px apart instead of 2
   const TAPE_DENSE = 36;
   const ICON_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></svg>';
 
-  // The one result on screen: { id, run, out, root, calm, items, next, timers, raf, shownAt, done, hadList }
+  // The one result on screen: { id, run, out, root, calm, easy, items, listed, next, offset, toggled, timers, raf, shownAt, done }
   let S = null, seq = 0, bound = false;
 
   // Sound is an extra: audio.js or deck.js may be missing, locked or broken, and the result must still show
@@ -91,7 +91,7 @@
     const diff = `<span class="rs-diff signal">${esc(run.diff || '')}</span>`;
     return `<header class="rs-head">
       <p class="rs-pack label">${title ? `<span>${esc(pack)}</span>` : ''}${diff}</p>
-      <h2 class="rs-title">${esc(title || pack)}</h2>
+      <h2 class="rs-title" id="rs-title">${esc(title || pack)}</h2>
     </header>`;
   }
   function verdictHtml() {
@@ -103,7 +103,7 @@
     if (run.failed) return `<div class="rs-verdict" data-rv="g"><p class="rs-flag signal r-F">FAILED</p><p class="rs-flag2 signal">NO RECORD</p><p class="rs-note">${esc(T.rsFailedNote)}</p></div>`;
     const rank = rankOf(run.rank), mark = run.mark === '+' || run.mark === '-' ? run.mark : '';
     return `<div class="rs-verdict"><p class="rs-grade signal r-${rank}${rank === 'S' && mark === '+' ? ' top' : ''}" role="img" aria-label="${esc(T.rsGrade(gradeText({ rank, mark })))}">
-      <span class="rs-letter" data-rv="g">${rank}</span>${mark ? `<span class="rs-mark" data-rv="w">${markHtml(mark)}</span>` : ''}</p></div>`;
+      <span class="rs-halo" data-rv="g"></span><span class="rs-ring" data-rv="g"></span><span class="rs-letter" data-rv="g">${rank}</span>${mark ? `<span class="rs-mark" data-rv="w">${markHtml(mark)}</span>` : ''}</p></div>`;
   }
   function wordsHtml() {
     const { run } = S, right = int(run.wRight), total = int(run.wTotal);
@@ -138,9 +138,9 @@
   function ladderHtml() {
     const { run, out } = S, after = out.ladderAfter, before = out.ladderBefore || {};
     if (!after) return '';
-    return `<ul class="rs-ladder" aria-label="${esc(T.rsLadder)}">${ARC.DIFF_IDS.map(d => {
+    return `<ul class="rs-ladder" data-rv="b" aria-label="${esc(T.rsLadder)}">${ARC.DIFF_IDS.map(d => {
       const g = after[d], txt = gradeText(g), fresh = !!g && d === run.diff && txt !== gradeText(before[d]);
-      return `<li class="rs-pip${d === run.diff ? ' cur' : ''}${fresh ? ' new' : ''}"${fresh ? ' data-rv="b"' : ''}><span aria-hidden="true">${DIFF_LETTER[d]}</span><span class="sr">${d}</span>${
+      return `<li class="rs-pip${d === run.diff ? ' cur' : ''}${fresh ? ' new' : ''}"><span aria-hidden="true">${DIFF_LETTER[d]}</span><span class="sr">${d}</span>${
         g ? `<b class="r-${rankOf(g.rank)}">${rankOf(g.rank)}${markHtml(g.mark)}</b>` : `<b class="nil" aria-hidden="true">–</b><span class="sr">${esc(T.rsNone)}</span>`}</li>`;
     }).join('')}</ul>`;
   }
@@ -155,7 +155,7 @@
     const timing = mo === null ? '' : `<p class="rs-timing"><span>${esc(!off ? T.rsOnBeat : m > 0 ? T.rsLate(m) : T.rsEarly(-m))}</span>${
       S.offset !== null ? `<button type="button" class="chip rs-apply" data-act="apply">${esc(T.rsApply)}</button>` : ''}</p>`;
     // Closed while there are words to learn (they are the next step); open when the hands are the whole story
-    return `<details class="rs-details" id="rs-details" data-rv="p"${S.items.length ? '' : ' open'}>
+    return `<details class="rs-details" id="rs-details" data-rv="p"${S.listed ? '' : ' open'}>
       <summary><span>${esc(T.rsDetails)}</span></summary>
       <div class="rs-dbody">
         <div class="rs-bar" aria-hidden="true">${n ? COUNTS.map(k => (int(c[k]) ? `<i class="c-${k}" style="flex-grow:${int(c[k])}"></i>` : '')).join('') : ''}</div>
@@ -177,7 +177,7 @@
       <span class="rs-wl-t"><span class="rs-wl-w"><b lang="${esc(wordLang)}">${esc(x.w)}</b>${x.read ? `<span class="rs-wl-r" lang="${esc(readLang)}">${esc(x.read)}</span>` : ''}</span><span class="rs-wl-m">${esc(x.m)}</span></span>
       <button type="button" class="rs-wl-x" data-act="drop" data-id="${esc(x.id)}" aria-label="${esc(A.wlDrop)}" title="${esc(A.wlDrop)}">${ICON_X}</button>
     </li>`;
-    return `<section class="rs-wl" data-rv="p" aria-labelledby="rs-wl-title">
+    return `<section class="rs-wl${items.length < 2 ? ' few' : ''}" data-rv="p" aria-labelledby="rs-wl-title">
       <div class="rs-wl-head"><h3 id="rs-wl-title">${esc(A.wlTitle(items.length))}</h3><p class="rs-wl-hint">${esc(A.wlHint)}</p></div>
       <ul class="rs-wl-list" id="rs-wl-list">${gs.map(g => (many
         ? `<li class="rs-wl-part" data-part="${esc(g.part)}"><a href="${esc(hrefOf(g))}" data-learn-part="${esc(g.part)}"><span>${esc(g.sg ? stageLabel(g.sg) : g.part)}</span><b>${esc(A.wlGo(g.items.length))}</b></a></li>` : '')
@@ -356,6 +356,7 @@
       if (box) box.remove();
     } else {
       const gs = groups();
+      list.closest('.rs-wl').classList.toggle('few', S.items.length < 2);
       $('rs-wl-title').textContent = A.wlTitle(S.items.length);
       list.querySelectorAll('.rs-wl-part').forEach(h => {
         const g = gs.find(x => x.part === h.dataset.part);
@@ -386,6 +387,7 @@
     const el = e.target.closest ? e.target.closest('[data-act], a[href], summary') : null;
     if (!el) { finishReveal(); return; }
     if (guarded()) { e.preventDefault(); return; }
+    if (el.tagName === 'SUMMARY') S.toggled = true;
     const act = el.dataset.act;
     if (act === 'again') again();
     else if (act === 'next') next();
@@ -415,12 +417,23 @@
     }
     if (e.key !== 'Tab' && e.key !== 'Shift') finishReveal();
   }
-  // The grade beside its numbers on a short screen (see COMPACT_H); decided by the list the run came with, so
-  // taking the last word off does not rearrange the screen
+  // Three layouts, tried in this order when the result opens and when the window changes: the grade alone in the
+  // middle with its numbers under it; on a screen too short for that (a phone browser with its bars, a small
+  // phone, long texts) the grade beside its numbers; and, if even that does not fit, the same with less air.
+  // Measured, not guessed from the screen's height: the texts differ in length from language to language
   function fit() {
     const col = $('rs-col');
     if (!S || !col) return;
-    col.classList.toggle('rs-compact', window.innerHeight < (S.hadList ? COMPACT_H.list : COMPACT_H.bare));
+    const list = $('rs-wl-list');
+    const over = () => col.scrollHeight > col.clientHeight + 1;
+    const cramped = () => !!list && list.clientHeight + 1 < Math.min(list.scrollHeight, LIST_MIN);
+    // (the details stand open when there is no word list, unless the player has closed them, or they are the
+    // one thing too many on a very short screen)
+    const det = $('rs-details');
+    if (det && !S.toggled) det.open = !S.listed;
+    col.classList.remove('rs-compact', 'rs-tight');
+    if (over() || cramped()) { col.classList.add('rs-compact'); if (over()) col.classList.add('rs-tight'); }
+    if (det && det.open && !S.toggled && over()) det.open = false;
     // The tape's ticks: one width for all, in half pixels (ticks of uneven widths look like a broken ruler)
     const tape = $('rs-tape'), n = tape ? tape.children.length : 0;
     if (n) {
@@ -450,8 +463,10 @@
       // (My review boxes are one stage; a mix has no place in the set list)
       next: !mix && run.t && run.t.kind !== 'mine' ? stages.find(s => s.n === run.stage + 1) || null : null };
     S.items = learnItems(run, S.out);
-    S.hadList = S.items.length > 0;
+    // (the layout goes by the list the run came with: taking the last word off does not rearrange the screen)
+    S.listed = S.items.length > 0;
     root.innerHTML = html();
+    root.setAttribute('aria-labelledby', 'rs-title');
     if (!bound) { root.addEventListener('click', onClick); bound = true; }
     ARC.on('screen', onScreen);
     ARC.screen('result');

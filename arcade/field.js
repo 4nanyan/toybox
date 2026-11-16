@@ -34,21 +34,26 @@
   const sc = u => 1 / (1 + K * (u < U_MIN ? U_MIN : u));
   // Screen x at scale s of lane position X (0 = left edge of the road, 4 = right edge; lane i is centred on i + 0.5)
   const px = (X, s) => g.mx + (X - 2) * g.lw * s;
-  // The 4 px dip of a PERFECT word moves what travels, never the line
-  let dip = 0;
-  const py = s => g.vy + (g.ly - g.vy) * s + dip;
+  // Numbers that change every frame live in one object: a closure variable holding a fraction is boxed anew
+  // on every write in V8, a field of an object is written in place (a frame makes no garbage).
+  // T: the effects' clock (ms, stands still in a pause); dip: the 4 px dip of a PERFECT word, which moves what
+  // travels and never the line; score and crowd: what the HUD shows while it rolls toward the real values
+  const tm = { T: 0.5, last: 0.5, beat: 0.5, prev: 0.5, dip: 0.5, score: 0.5, crowd: 50.5, sum: 0.5 };
+  const py = s => g.vy + (g.ly - g.vy) * s + tm.dip;
   const ry = s => g.vy + (g.ly - g.vy) * s;
   const project = (X, u) => { const s = sc(u); return { x: px(X, s), y: ry(s), s }; };
+  // Things come out of the dark over the first part of their travel
+  const fade = u => (u > 1 - HAZE ? Math.max(0, (1 - u) / HAZE) : 1);
   const laneAt = clientX => Math.max(0, Math.min(3, Math.floor((clientX - g.left - EDGE) / (g.lw || 1))));
 
   // ---------- State ----------
   let roadC = null, fxC = null, bx = null, cx = null;
   let chart = null, notes = [], gates = [], endBeat = 0, travel = 8, calm = false;
   let sect = 0, zoneN = 2, roadKey = -1, greyUntil = -1e9, burstBeat = -1e9;
-  let T = 0, lastT = 0, beatNow = 0, lastBeat = 0, nLo = 0, gLo = 0, draws = 0, lastView = null;
+  let nLo = 0, gLo = 0, draws = 0, lastView = null;
   let rnd = Math.random;
-  // HUD numbers that move by themselves: the score rolls up, the meter eases, the combo bumps and breaks
-  let scoreShown = 0, crowdShown = 50, comboSeen = 0, comboT = -1e9, rankSeen = 0, rankT = -1e9;
+  // HUD numbers that move by themselves: the combo bumps and breaks, the live grade bumps when it changes
+  let comboSeen = 0, comboT = -1e9, rankSeen = 0, rankT = -1e9;
   // One big moment at a time: 1 DROP!, 2 FULL COMBO, 3 PITCH, 4 FAILED
   let mKind = 0, mT = 0, mLife = 0, mStep = 0, mBpm = 0;
   let dipT = -1e9;
@@ -133,6 +138,25 @@
       glowOff(x);
     });
   }
+  // The judgement line: a white tube that never moves, lit by each deck from its side, and under it where
+  // notes land: a socket per lane in its deck's colour. As wide as the column, the line through its middle
+  function line(list, ca, cb) {
+    const h = g.nh + 44, y = h / 2;
+    return spr(list, g.w, h, x => {
+      for (let i = 0; i < 4; i++) {
+        const col = i < 2 ? ca : cb;
+        rr(x, px(i + 0.5, 1) - g.nw / 2, y - g.nh / 2, g.nw, g.nh, g.nh / 2);
+        x.fillStyle = rgba(col, 0.09); x.fill();
+        x.lineWidth = 1; x.strokeStyle = rgba(col, 0.3); x.stroke();
+      }
+      const l = px(0, 1) - 3, r = px(4, 1) + 3;
+      x.lineCap = 'round';
+      const half = (x0, x1, col) => { glowOn(x, col, 14); x.strokeStyle = col; x.lineWidth = 5; x.beginPath(); x.moveTo(x0, y); x.lineTo(x1, y); x.stroke(); x.stroke(); x.stroke(); };
+      half(l, g.mx, ca); half(g.mx, r, cb);
+      glowOff(x);
+      x.strokeStyle = '#ffffff'; x.lineWidth = 3.5; x.beginPath(); x.moveTo(l, y); x.lineTo(r, y); x.stroke();
+    });
+  }
   // A soft light on the line, one lane wide (stretched for a deck note or a gate)
   function flash(list, col) {
     const w = g.lw + 16, h = 56;
@@ -158,6 +182,19 @@
         x.fillRect(0, y, w, 1.5);
         x.restore();
       }
+    });
+  }
+  // A laser: a hair of light in a soft halo that thins out along its length. A frame turns and stretches it
+  const LASER_L = 256, LASER_H = 16;
+  function laser(list, col) {
+    return spr(list, LASER_L, LASER_H, x => {
+      const v = x.createLinearGradient(0, 0, 0, LASER_H);
+      v.addColorStop(0, rgba(col, 0)); v.addColorStop(0.5, rgba(col, 0.2)); v.addColorStop(1, rgba(col, 0));
+      x.fillStyle = v; x.fillRect(0, 0, LASER_L, LASER_H);
+      x.fillStyle = rgba(col, 0.9); x.fillRect(0, LASER_H / 2 - 0.9, LASER_L, 1.8);
+      const h = x.createLinearGradient(0, 0, LASER_L, 0);
+      h.addColorStop(0, 'rgba(0, 0, 0, 0)'); h.addColorStop(0.1, 'rgba(0, 0, 0, 1)'); h.addColorStop(0.55, 'rgba(0, 0, 0, 0.55)'); h.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      x.globalCompositeOperation = 'destination-in'; x.fillStyle = h; x.fillRect(0, 0, LASER_L, LASER_H);
     });
   }
   // The light where a held ribbon meets the line
@@ -234,6 +271,10 @@
     S.flash = [flash(nl, C.gold), flash(nl, C.a), flash(nl, C.good), flash(nl, C.miss), flash(nl, '#ffffff')];
     S.puck = [puck(nl, C.a), puck(nl, C.b)];
     S.beam = beam(nl, C.gold);
+    S.laser = [laser(nl, C.a), laser(nl, C.b), laser(nl, C.gold)];
+    S.line = line(nl, C.a, C.b); S.lineGrey = line(nl, C.grey, C.grey);
+    // What a pressed lane shows on its socket: the light of its deck
+    S.press = [tube(nl, g.nw, g.nh, C.a, false, true), tube(nl, g.nw, g.nh, C.b, false, true)];
     S.notes = bake(nl);
 
     const lab = { track: 0.16 };
@@ -261,7 +302,7 @@
     S.pitchN = glyphs(tl, DIGITS + '+−%', Math.round(24 * U), C.gold, { edge: 3, glow: 6 });
     S.bpm = word(tl, 'BPM', Math.round(13 * U), C.text, { edge: 2, track: 0.1 });
     S.bpmN = glyphs(tl, DIGITS, Math.round(15 * U), C.text, { edge: 2 });
-    S.cnt = glyphs(tl, '123', Math.round(Math.min(120, g.len * 0.3)), C.text, { edge: 3, glow: 12 });
+    S.cnt = glyphs(tl, '123', Math.round(Math.min(150, g.len * 0.3)), C.text, { edge: 3, glow: 12 });
     S.text = bake(tl);
   }
 
@@ -273,14 +314,8 @@
     GR.deck = cx.createLinearGradient(g.mx - 3, 0, g.mx + 3, 0);
     GR.deck.addColorStop(0, C.a); GR.deck.addColorStop(1, C.b);
     GR.tint = v(g.ly, ry(sc(0.2)), rgba(C.miss, 0.6), rgba(C.miss, 0));
-    // Rubbed out of the moving layer at the far end, so everything arrives out of the dark
+    // Rubbed out of a ribbon at the far end, so it arrives out of the dark as the notes do
     GR.haze = v(ry(sc(1)), ry(sc(1 - HAZE)), 'rgba(0, 0, 0, 1)', 'rgba(0, 0, 0, 0)');
-    // Lasers start at the two far corners of the road and are gone by the edge of the column
-    GR.laser = [C.a, C.b, C.gold, C.gold].map((col, i) => {
-      const gr = cx.createLinearGradient(px(i & 1 ? 4 : 0, FAR), 0, i & 1 ? g.w : 0, 0);
-      gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(0.1, rgba(col, 1)); gr.addColorStop(0.55, rgba(col, 0.55)); gr.addColorStop(1, rgba(col, 0));
-      return gr;
-    });
     GR.railA = v(g.fy, g.ly, rgba(C.a, 0), rgba(C.a, 1));
     GR.railB = v(g.fy, g.ly, rgba(C.b, 0), rgba(C.b, 1));
   }
@@ -324,21 +359,9 @@
       x.fillStyle = hl; x.fillRect(g.mx - R, far - R, 2 * R, 2 * R);
       x.restore();
     }
-    // Where notes land: a socket per lane in its deck's colour
-    for (let i = 0; i < 4; i++) {
-      const col = i < 2 ? ca : cb;
-      rr(x, px(i + 0.5, 1) - g.nw / 2, near - g.nh / 2, g.nw, g.nh, g.nh / 2);
-      x.fillStyle = rgba(col, 0.09); x.fill();
-      x.lineWidth = 1; x.strokeStyle = rgba(col, 0.3); x.stroke();
-    }
-    // The judgement line: a white tube that never moves, lit by each deck from its side
-    const l = px(0, 1) - 3, r = px(4, 1) + 3;
-    x.lineCap = 'round';
-    const half = (x0, x1, col) => { glowOn(x, col, 14); x.strokeStyle = col; x.lineWidth = 5; x.beginPath(); x.moveTo(x0, near); x.lineTo(x1, near); x.stroke(); x.stroke(); x.stroke(); };
-    half(l, g.mx, ca); half(g.mx, r, cb);
-    glowOff(x);
-    x.strokeStyle = '#ffffff'; x.lineWidth = 3.5; x.beginPath(); x.moveTo(l, near); x.lineTo(r, near); x.stroke();
-    x.lineCap = 'butt';
+    // The judgement line and its sockets: painted once (its glow is a blur, too slow to redo on a bar line)
+    const ln = grey ? S.lineGrey : S.line;
+    x.drawImage(ln.c, ln.sx, ln.sy, ln.sw, ln.sh, 0, near - ln.h / 2, ln.w, ln.h);
   }
 
   // ---------- Size ----------
@@ -390,22 +413,26 @@
   }
 
   // Frames are judged against the fastest frame of the same two seconds, so a steady slower rate (30 frames a
-  // second in a phone's low power mode) is not late. Quality comes back after a calm stretch, and waits twice as
-  // long each time that turns out to have been too early.
+  // second in a phone's low power mode) is not late. Two such stretches in a row with late frames step the
+  // quality down (one alone can be the rate changing, or the page settling). It comes back after ten calm
+  // seconds, and waits twice as long each time that turns out to have been too early.
   const DT = new Float32Array(256), st = { fps: 0, late: 0, scale: 1, draws: 0 };
-  let wN = 0, wSum = 0, calmRuns = 0, calmNeed = 5, sinceUp = 99;
+  let wN = 0, badRuns = 0, calmRuns = 0, calmNeed = 5, sinceUp = 99;
   function watch(dt) {
-    DT[wN++] = dt; wSum += dt;
-    if (wSum < 2000 && wN < 256) return;
+    DT[wN++] = dt; tm.sum += dt;
+    if (tm.sum < 2000 && wN < 256) return;
     let min = 1e9, late = 0;
     for (let i = 0; i < wN; i++) if (DT[i] < min) min = DT[i];
     for (let i = 0; i < wN; i++) if (DT[i] > min * 1.5 + 2) late++;
-    st.fps = Math.round(10000 * wN / wSum) / 10; st.late = late;
+    st.fps = Math.round(10000 * wN / tm.sum) / 10; st.late = late;
     const many = late * 15 >= wN && wN >= 20, none = late * 60 <= wN;
-    wN = 0; wSum = 0; sinceUp++;
+    wN = 0; tm.sum = 0; sinceUp++;
+    if (!many) badRuns = 0;
     if (many && g.k > 1) {
-      if (sinceUp <= 3) calmNeed = Math.min(40, calmNeed * 2);
-      fine = Math.max(0.5, fine - 0.25); calmRuns = 0; resize();
+      calmRuns = 0;
+      if (++badRuns < 2) return;
+      if (sinceUp <= 4) calmNeed = Math.min(40, calmNeed * 2);
+      fine = Math.max(0.5, fine - 0.25); badRuns = 0; resize();
     } else if (none && fine < 1) {
       if (++calmRuns >= calmNeed) { fine += 0.25; calmRuns = 0; sinceUp = 0; resize(); }
     } else calmRuns = 0;
@@ -421,11 +448,11 @@
   function put(kind, life, X, c, a, b, d) {
     let i = -1, old = Infinity, oi = 0;
     for (let j = 0; j < FX; j++) {
-      if (!eK[j] || T - eT[j] >= eL[j]) { i = j; break; }
+      if (!eK[j] || tm.T - eT[j] >= eL[j]) { i = j; break; }
       if (eT[j] < old) { old = eT[j]; oi = j; }
     }
     if (i < 0) i = oi;
-    eK[i] = kind; eT[i] = T; eL[i] = life; eX[i] = X; eC[i] = c; eA[i] = a || 0; eB[i] = b || 0; eD[i] = d || 0;
+    eK[i] = kind; eT[i] = tm.T; eL[i] = life; eX[i] = X; eC[i] = c; eA[i] = a || 0; eB[i] = b || 0; eD[i] = d || 0;
   }
   const SPARKS = 48, kX = new Float32Array(SPARKS), kY = new Float32Array(SPARKS), kVX = new Float32Array(SPARKS), kVY = new Float32Array(SPARKS),
     kT = new Float64Array(SPARKS), kL = new Float32Array(SPARKS), kC = new Uint8Array(SPARKS);
@@ -435,7 +462,7 @@
       const i = kI++ % SPARKS, a = -Math.PI * (0.18 + 0.64 * rnd()), sp = 0.1 + 0.26 * rnd();
       kX[i] = px(X, 1) + (rnd() - 0.5) * g.lw * wide * 0.7; kY[i] = g.ly;
       kVX[i] = Math.cos(a) * sp; kVY[i] = Math.sin(a) * sp;
-      kT[i] = T; kL[i] = 280 + 220 * rnd(); kC[i] = j & 1 ? 4 : c;
+      kT[i] = tm.T; kL[i] = 280 + 220 * rnd(); kC[i] = j & 1 ? 4 : c;
     }
   }
   const gradeOf = s => (s === 'PERFECT' ? 0 : s === 'GREAT' ? 1 : s === 'GOOD' ? 2 : 3);
@@ -444,7 +471,7 @@
     for (let j = 0; j < FX; j++) if (eK[j] === WORD && eX[j] === X) eK[j] = 0;
     put(WORD, 460, X, gi);
   }
-  function moment(kind, life) { mKind = kind; mT = T; mLife = life; }
+  function moment(kind, life) { mKind = kind; mT = tm.T; mLife = life; }
   const NONE = {};
   function fx(kind, o) {
     if (!g.ok) return;
@@ -479,14 +506,14 @@
           put(BURST, 300, 2, o.drop ? 1 : 0);
           put(RING, 520, 2, o.drop ? 0 : gi, 0.9, 2.4, 0.11);
           if (lane >= 0) { put(FLASH, 180, lane + 0.5, gi, 1, 1); sparks(lane + 0.5, 1, o.drop ? 12 : 8, gi); }
-          if (gi === 0) { dipT = T; put(FLASH, 280, 2, 4, 4, 0.5); }
+          if (gi === 0) { dipT = tm.T; put(FLASH, 280, 2, 4, 4, 0.5); }
           // The drop: every laser once, for a bar
-          if (o.drop) burstBeat = beatNow;
+          if (o.drop) burstBeat = tm.beat;
         }
         if (o.drop) moment(1, 1200);
       } else {
         // A wrong word: the road loses its colour for a bar (the gate itself falls on grey, drawn from its state)
-        greyUntil = beatNow + 4;
+        greyUntil = tm.beat + 4;
         if (lane >= 0) put(TINT, 340, lane + 0.5, 3, 1, calm ? 0.5 : 1);
       }
     } else if (kind === 'combo') {
@@ -501,7 +528,7 @@
         put(BURST, 420, 2, 2);
         put(RING, 620, 2, 4, 0.9, 2.8, 0.11);
         sparks(2, 4, 14, 0);
-        burstBeat = beatNow;
+        burstBeat = tm.beat;
       } else if (o.ok) put(FLASH, 280, 2, 4, 4, 0.35);
       if (o.fc) moment(2, 2000);
     }
@@ -539,7 +566,7 @@
   }
   // The spine of a long note from r0 to r1 beats after its head, cut at the far end: points (lane position, u)
   const PX = new Float32Array(48), PU = new Float32Array(48);
-  let pm = 0;
+  let pm = 0, hazy = false;
   function point(n, r, beat) {
     const u = (n.beat + r - beat) / travel;
     if (u > 1) {
@@ -579,6 +606,7 @@
     if (r0 >= n.len) return;
     trace(n, r0, n.len, beat);
     if (pm < 2) return;
+    if (PU[pm - 1] > 1 - HAZE) hazy = true;
     const hw = n.path ? 0.3 : 0.34;
     outline(hw);
     if (state === 2 || state === 4) { x.globalAlpha = 0.34; x.fillStyle = C.grey; x.fill(); x.globalAlpha = 1; return; }
@@ -604,21 +632,21 @@
     const ph = beat * Math.PI / 2, kick = 1 - (beat - Math.floor(beat));
     // (breathing on the kick by a little: once a beat, far under three flashes a second)
     const power = Math.max(burst, (sect === BUILD ? 0.5 : 0.85) * (0.8 + 0.2 * kick * kick));
-    // Angles from straight down toward the outside: from just clear of the rail to nearly level
-    const a0 = Math.atan2(1.2 * g.lw, g.len) + 0.1, a1 = 1.32, R = g.w;
-    x.globalCompositeOperation = 'lighter'; x.lineCap = 'butt';
+    // Angles from straight down toward the outside: from just clear of the rail to nearly level. Each laser
+    // starts at a far corner of the road and is gone by the edge of the column
+    const a0 = Math.atan2(1.2 * g.lw, g.len) + 0.1, a1 = 1.32, k = g.k, reach = px(0, FAR);
+    x.globalCompositeOperation = 'lighter'; x.globalAlpha = power;
     for (let side = 0; side < 2; side++) {
       const dir = side ? 1 : -1, ox = px(side ? 4 : 0, FAR), oy = g.fy;
       for (let j = 0; j < n; j++) {
         // One sweep a bar, each laser on its own part of the fan, the two sides mirrored
-        const sw = 0.5 + 0.5 * Math.sin(ph + j * 2.2), fan = (j + 0.15 + 0.7 * sw) / 3;
-        const a = a0 + (a1 - a0) * fan;
-        x.strokeStyle = GR.laser[j === 2 ? 2 + side : side];
-        x.beginPath(); x.moveTo(ox, oy); x.lineTo(ox + dir * Math.sin(a) * R, oy + Math.cos(a) * R);
-        x.globalAlpha = 0.13 * power; x.lineWidth = 11; x.stroke();
-        x.globalAlpha = 0.85 * power; x.lineWidth = 1.75; x.stroke();
+        const sw = 0.5 + 0.5 * Math.sin(ph + j * 2.2), a = a0 + (a1 - a0) * (j + 0.15 + 0.7 * sw) / 3;
+        const sin = Math.sin(a), cos = Math.cos(a), z = reach / sin / LASER_L, sp = S.laser[j === 2 ? 2 : side];
+        x.setTransform(k * z * dir * sin, k * z * cos, -k * cos, k * dir * sin, k * ox, k * oy);
+        x.drawImage(sp.c, sp.sx, sp.sy, sp.sw, sp.sh, 0, -LASER_H / 2, LASER_L, LASER_H); draws++;
       }
     }
+    x.setTransform(k, 0, 0, k, 0, 0);
     x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
   }
 
@@ -628,7 +656,7 @@
     for (let i = 0; i < FX; i++) {
       const kind = eK[i];
       if (!kind) continue;
-      const age = T - eT[i];
+      const age = tm.T - eT[i];
       if (age >= eL[i]) { eK[i] = 0; continue; }
       const f = 1 - age / eL[i], X = eX[i];
       if (kind === FLASH) { x.globalAlpha = eB[i] * f; blit(S.flash[eC[i]], px(X, 1), g.ly, eA[i], 1); }
@@ -648,9 +676,9 @@
         x.globalAlpha = eB[i] * f; x.fillStyle = GR.tint;
         x.beginPath(); x.moveTo(px(X - hw, 1), g.ly); x.lineTo(px(X + hw, 1), g.ly); x.lineTo(px(X + hw, s1), ry(s1)); x.lineTo(px(X - hw, s1), ry(s1)); x.closePath(); x.fill();
       } else if (kind === BURST) {
-        // A gate that was answered right opens up on the line and is gone
-        const k = 1 - f;
-        x.globalAlpha = f; blit(eC[i] === 1 ? S.gateDrop : eC[i] === 2 ? S.end : S.gate, g.mx, g.ly, 1 + 0.05 * k, 1 + 2.2 * k);
+        // A gate that was answered right opens up from the line into a band of light and is gone
+        const sp = eC[i] === 1 ? S.gateDrop : eC[i] === 2 ? S.end : S.gate, sy = 1 + 2.4 * (1 - f * f);
+        x.globalAlpha = f * f; blit(sp, g.mx, g.ly - sp.h * (sy - 1) * 0.36, 1, sy);
       }
     }
     x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
@@ -661,7 +689,7 @@
     // Sparks: light, so they add up
     x.globalCompositeOperation = 'lighter';
     for (let i = 0; i < SPARKS; i++) {
-      const life = kL[i], t = T - kT[i];
+      const life = kL[i], t = tm.T - kT[i];
       if (!life || t >= life) continue;
       const f = 1 - t / life, d = 1.5 + 2.5 * f;
       x.globalAlpha = f; x.fillStyle = COL[kC[i]];
@@ -671,7 +699,7 @@
     for (let i = 0; i < FX; i++) {
       const kind = eK[i];
       if (kind !== WORD && kind !== DASH && kind !== SHARD) continue;
-      const age = T - eT[i];
+      const age = tm.T - eT[i];
       if (age >= eL[i]) { eK[i] = 0; continue; }
       const k = age / eL[i], f = 1 - k;
       x.globalAlpha = k < 0.6 ? 1 : f / 0.4;
@@ -701,22 +729,22 @@
     const x = cx, k = g.k, y0 = g.hudTop + (g.hudH - 44) / 2, l = g.hudL + 4, r = g.hudR - 4;
     // Score: seven digits, the leading zeros dimmed. It rolls up to its value (at once in calm mode)
     const target = v.score || 0;
-    scoreShown = calm || Math.abs(target - scoreShown) < 1 ? target : scoreShown + (target - scoreShown) * Math.min(1, dt / 90);
-    const sset = S.score, a = sset.adv, shown = Math.min(9999999, Math.round(scoreShown)), lead = 7 - digitsOf(shown);
+    tm.score = calm || Math.abs(target - tm.score) < 1 ? target : tm.score + (target - tm.score) * Math.min(1, dt / 90);
+    const sset = S.score, a = sset.adv, shown = Math.min(9999999, Math.round(tm.score)), lead = 7 - digitsOf(shown);
     const sx = r - 7 * a, sy = y0 + 20;
     let n = shown;
     for (let i = 6; i >= 0; i--) { x.globalAlpha = i < lead ? 0.26 : 1; text(sset.g[n % 10], sx + i * a, sy, 1); n = Math.floor(n / 10); }
     x.globalAlpha = 0.62; text(S.lblScore, sx + 1, y0 + 7, 1);
     // The crowd: twenty segments in four groups (the four zones). Red under 25, the zone's colour above
     const want = ARC.clamp(v.crowd || 0, 0, 100);
-    crowdShown = calm || Math.abs(want - crowdShown) < 0.2 ? want : crowdShown + (want - crowdShown) * Math.min(1, dt / 120);
+    tm.crowd = calm || Math.abs(want - tm.crowd) < 0.2 ? want : tm.crowd + (want - tm.crowd) * Math.min(1, dt / 120);
     const mw = Math.min(260, sx - 14 - l), gap = 1.5, grp = 3, seg = Math.max(1, Math.floor((mw - 3 * grp - 16 * gap) / 20 * k) / k);
-    const lit = Math.ceil(crowdShown / 5 - 0.01), my = y0 + 8, mh = 9;
+    const lit = Math.ceil(tm.crowd / 5 - 0.01), my = y0 + 8, mh = 9;
     for (let pass = 0; pass < 2; pass++) {
       x.beginPath();
       for (let i = pass ? 0 : lit; i < (pass ? lit : 20); i++) x.rect(snap(l + i * (seg + gap) + Math.floor(i / 5) * (grp - gap)), my, seg, mh);
       x.globalAlpha = pass ? 1 : 0.13;
-      x.fillStyle = pass ? (crowdShown < 25 ? C.miss : crowdShown < 50 ? C.a : crowdShown < 75 ? C.b : C.gold) : C.text;
+      x.fillStyle = pass ? (tm.crowd < 25 ? C.miss : tm.crowd < 50 ? C.a : tm.crowd < 75 ? C.b : C.gold) : C.text;
       x.fill();
     }
     const mEnd = l + 20 * (seg + gap) + 3 * (grp - gap) - gap;
@@ -728,15 +756,15 @@
     x.globalAlpha = 0.9; cl = num(cset, Math.max(0, v.word || 0), cl, ty, 1, 1);
     if (words) {
       // Two rows once one row would crowd the ticks together
-      const tw = cl - 8 - l, rows = tw / words < 1.75 ? 2 : 1, per = Math.ceil(words / rows), pitch = Math.min(6, tw / per);
+      const tw = cl - 8 - l, rows = tw / words < 1.5 ? 2 : 1, per = Math.ceil(words / rows), pitch = Math.min(6, tw / per);
       const w = Math.max(1 / k, Math.floor(pitch * 0.62 * k) / k), h = rows > 1 ? 3 : th;
       for (let pass = 0; pass < 3; pass++) {
         x.beginPath();
         for (let i = 0; i < words; i++) {
           if (tape[i] !== pass) continue;
           const tx = snap(l + (i % per) * pitch), top = ty + (rows > 1 ? Math.floor(i / per) * 5 : 0);
-          if (pass === 1) x.rect(tx, top, w, h);
-          else if (pass === 2) x.rect(tx, top + h - Math.ceil(h / 2), w, Math.ceil(h / 2));
+          if (pass === 1 || rows > 1) x.rect(tx, top, w, h);
+          else if (pass === 2) x.rect(tx, top + h / 2, w, h / 2);
           else x.rect(tx, top + h - 2, w, 2);
         }
         x.globalAlpha = pass ? 1 : 0.3; x.fillStyle = pass === 2 ? C.miss : C.text; x.fill();
@@ -750,8 +778,8 @@
     const x = cx, y0 = g.top + 10, lh = S.lblRank.cap;
     const rc = v.rank ? v.rank.charCodeAt(0) : 0, ri = rc === 83 ? 0 : rc === 65 ? 1 : rc === 66 ? 2 : rc === 67 ? 3 : rc === 68 ? 4 : rc === 70 ? 5 : -1;
     if (ri >= 0) {
-      if (rc !== rankSeen) { rankSeen = rc; rankT = T; }
-      const sp = S.rank[ri], bump = calm || T - rankT > 160 ? 1 : 1 + 0.2 * (1 - (T - rankT) / 160);
+      if (rc !== rankSeen) { rankSeen = rc; rankT = tm.T; }
+      const sp = S.rank[ri], bump = calm || tm.T - rankT > 160 ? 1 : 1 + 0.2 * (1 - (tm.T - rankT) / 160);
       x.globalAlpha = 0.62; text(S.lblRank, 14, y0, 1);
       x.globalAlpha = 1; text(sp, 13, y0 + lh + 7, bump);
       const mc = v.mark ? v.mark.charCodeAt(0) : 0, mk = mc === 43 ? S.plus : mc === 45 || mc === 8722 ? S.minus : null;
@@ -760,7 +788,7 @@
     // The combo: shown from 2, bumps on a hit, shatters on a break at 5 or more
     const combo = v.combo || 0, set = combo >= 100 ? S.comboHot : S.combo, xr = g.w - 14, ny = y0 + lh + 7;
     if (combo !== comboSeen) {
-      if (combo > comboSeen) comboT = T;
+      if (combo > comboSeen) comboT = tm.T;
       else if (comboSeen >= 5 && !calm) {
         let n = comboSeen, xs = xr - set.adv / 2;
         for (let d = digitsOf(comboSeen); d > 0; d--) { put(SHARD, 620, xs, n % 10, (rnd() - 0.5) * 110, ny + set.cap / 2, (rnd() - 0.5) * 1.8); n = Math.floor(n / 10); xs -= set.adv; }
@@ -768,14 +796,14 @@
       comboSeen = combo;
     }
     if (combo >= 2) {
-      const bump = calm || T - comboT > 150 ? 1 : 1 + 0.16 * (1 - (T - comboT) / 150);
+      const bump = calm || tm.T - comboT > 150 ? 1 : 1 + 0.16 * (1 - (tm.T - comboT) / 150);
       x.globalAlpha = 0.62; text(S.lblCombo, xr - S.lblCombo.tw, y0, 1);
       x.globalAlpha = 1; num(set, combo, xr, ny, bump, 1);
     }
     // A combo call-out: a ring of gold opens around the number
     for (let i = 0; i < FX; i++) {
       if (eK[i] !== FLARE) continue;
-      const age = T - eT[i];
+      const age = tm.T - eT[i];
       if (age >= eL[i]) { eK[i] = 0; continue; }
       const f = 1 - age / eL[i], rx = 22 + 34 * (1 - f * f);
       x.globalCompositeOperation = 'lighter'; x.globalAlpha = f; x.strokeStyle = C.gold; x.lineWidth = 1 + 3 * f;
@@ -794,7 +822,7 @@
       return;
     }
     if (!mKind) return;
-    const age = T - mT;
+    const age = tm.T - mT;
     if (age >= mLife) { mKind = 0; return; }
     const out = mLife - age < 260 ? (mLife - age) / 260 : 1, k = age / 150;
     // (on the horizon: what is under it has only just come out of the dark and is not read yet)
@@ -831,7 +859,7 @@
     const grey = key >= 1000;
     x.setTransform(k, 0, 0, k, 0, 0); x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
     x.clearRect(0, 0, g.w, g.h);
-    dip = !calm && T - dipT < 160 ? 4 * (1 - (T - dipT) / 160) * (1 - (T - dipT) / 160) : 0;
+    tm.dip = !calm && tm.T - dipT < 160 ? 4 * (1 - (tm.T - dipT) / 160) * (1 - (tm.T - dipT) / 160) : 0;
     if (!calm && !grey) lasers(beat);
 
     // Beat lines ride the road at the notes' own speed and cross the line exactly on each beat; bar lines are
@@ -841,7 +869,7 @@
       const b = j / m, u = (b - beat) / travel;
       if (u >= 1) break;
       const s = sc(u), bar = b % 4 === 0, h = bar ? Math.max(1, 2.5 * s) : Math.max(1 / k, s);
-      x.globalAlpha = bar ? 0.62 : b % 1 === 0 ? 0.11 : 0.07;
+      x.globalAlpha = (bar ? 0.62 : b % 1 === 0 ? 0.11 : 0.07) * fade(u);
       x.fillStyle = bar && !grey ? C.neon : '#ffffff';
       x.fillRect(px(0, s), snap(py(s) - h / 2), 4 * g.lw * s, h);
     }
@@ -858,51 +886,67 @@
     x.globalAlpha = 1;
     // Light on the floor goes under the notes: an effect never covers what has to be read
     lights(v);
+    // A pressed lane lights its socket in its deck's colour (the pads themselves are under the thumbs)
+    const pads = v.pads;
+    if (pads && (pads[0] | pads[1] | pads[2] | pads[3])) {
+      x.globalCompositeOperation = 'lighter'; x.globalAlpha = calm ? 0.3 : 0.5;
+      for (let i = 0; i < 4; i++) if (pads[i]) blit(S.press[i >> 1], px(i + 0.5, 1), g.ly, 1, 1);
+      x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
+    }
 
     // (a step back in time, as when a coach step is played again: look at every note again)
-    if (beat < lastBeat - 0.5) { nLo = 0; gLo = 0; }
-    lastBeat = beat;
-    const past = beat - travel * 0.5, ahead = beat + travel;
+    if (beat < tm.prev - 0.5) { nLo = 0; gLo = 0; }
+    tm.prev = beat;
+    const past = beat - travel * 0.5, ahead = beat + travel, N = notes.length;
+    while (nLo < N && notes[nLo].beat + notes[nLo].len < past) nLo++;
+    let nHi = nLo;
+    while (nHi < N && notes[nHi].beat < ahead) nHi++;
+    // Ribbons go under everything. One that reaches into the dark at the far end is rubbed out there (notes and
+    // gates fade by themselves, which costs nothing; this pass is only paid while such a ribbon is in sight)
+    hazy = false;
+    for (let i = nLo; i < nHi; i++) {
+      const n = notes[i], state = ns ? ns[i] : 0;
+      if (n.len > 0 && state !== 5 && n.type !== 'end') ribbon(n, state === 1 ? 3 : state, beat, nt ? nt[i] : 0);
+    }
+    if (hazy) {
+      x.globalCompositeOperation = 'destination-out'; x.fillStyle = GR.haze;
+      x.fillRect(px(0, FAR), g.fy - 2, 4 * g.lw * FAR, ry(sc(1 - HAZE)) - g.fy + 2);
+      x.globalCompositeOperation = 'source-over';
+    }
     // Gates: 0 to come, 3 chosen (EASY: that lane's part lit), 2 wrong (grey, falls on), 1 right (it burst)
     while (gLo < gates.length && gates[gLo].beat < past) gLo++;
     for (let i = gLo; i < gates.length; i++) {
       const gt = gates[i], state = gs ? gs[i] : 0;
       if (gt.beat >= ahead) break;
       if (state === 1) continue;
-      const s = sc((gt.beat - beat) / travel), y = py(s);
-      if (state === 2) { x.globalAlpha = 0.8; blit(S.gateGrey, g.mx, y, s, s); x.globalAlpha = 1; continue; }
+      const u = (gt.beat - beat) / travel, s = sc(u), y = py(s);
+      x.globalAlpha = (state === 2 ? 0.8 : 1) * fade(u);
+      if (state === 2) { blit(S.gateGrey, g.mx, y, s, s); continue; }
       blit(gt.drop ? S.gateDrop : S.gate, g.mx, y, s, s);
       if (state === 3 && v.chosen >= 0 && v.chosen <= 3) blit(S.lit[v.chosen < 2 ? 0 : 1], px(v.chosen + 0.5, s), y, s, s);
     }
     if (endBeat < ahead && endBeat > past && v.end !== 1) {
-      const s = sc((endBeat - beat) / travel);
+      const u = (endBeat - beat) / travel, s = sc(u);
+      x.globalAlpha = fade(u);
       blit(v.end === 2 ? S.endGrey : S.end, g.mx, py(s), s, s);
     }
-
-    // Notes: ribbons under everything, then the thin line that joins a DOUBLE, then the notes themselves
-    const N = notes.length;
-    while (nLo < N && notes[nLo].beat + notes[nLo].len < past) nLo++;
-    let nHi = nLo;
-    while (nHi < N && notes[nHi].beat < ahead) nHi++;
-    for (let i = nLo; i < nHi; i++) {
-      const n = notes[i], state = ns ? ns[i] : 0;
-      if (n.len > 0 && state !== 5 && n.type !== 'end') ribbon(n, state === 1 ? 3 : state, beat, nt ? nt[i] : 0);
-    }
+    // The thin line that joins a DOUBLE, then the notes themselves
+    x.fillStyle = '#ffffff';
     for (let i = nLo; i < nHi; i++) {
       const n = notes[i];
       if (!(n.pair > i) || n.pair >= N || (ns && (ns[i] || ns[n.pair]))) continue;
-      const s = sc((n.beat - beat) / travel), h = Math.max(1, 2.5 * s), xa = px(n.lane + 0.5, s), xb = px(notes[n.pair].lane + 0.5, s);
-      x.globalAlpha = 0.7; x.fillStyle = '#ffffff';
+      const u = (n.beat - beat) / travel, s = sc(u), h = Math.max(1, 2.5 * s), xa = px(n.lane + 0.5, s), xb = px(notes[n.pair].lane + 0.5, s);
+      x.globalAlpha = 0.7 * fade(u);
       x.fillRect(Math.min(xa, xb), snap(py(s) - h / 2), Math.abs(xb - xa), h);
     }
-    x.globalAlpha = 1;
     for (let i = nLo; i < nHi; i++) {
       const n = notes[i], state = ns ? ns[i] : 0, type = n.type;
       if (state === 5 || type === 'end') continue;
       const wide = type === 'wide', X = wide ? n.deck * 2 + 1 : n.lane + 0.5, long = n.len > 0;
       if (state === 0 || (state === 2 && !long)) {
         // To come, or missed: a missed note goes grey and falls on past the line
-        const s = sc((n.beat - beat) / travel);
+        const u = (n.beat - beat) / travel, s = sc(u);
+        x.globalAlpha = fade(u);
         blit(state ? (wide ? S.wideGrey : S.tapGrey) : wide ? S.wide[n.deck] : S.tap[n.deck], px(X, s), py(s), s, s);
       } else if (state === 1 && !long) {
         // Hit: it bursts where it was hit (above the line when early, on it when on time)
@@ -911,17 +955,15 @@
         const f = 1 - age / 0.3, s = sc((n.beat - nt[i]) / travel), z = s * (1 + 0.45 * (1 - f));
         x.globalCompositeOperation = 'lighter'; x.globalAlpha = f;
         blit(wide ? S.wide[n.deck] : S.tap[n.deck], px(X, s), py(s), z, z);
-        x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
+        x.globalCompositeOperation = 'source-over';
       } else if (long && (state === 3 || state === 1) && beat < n.beat + n.len) {
         // Held: a light rides the line where the ribbon is being eaten
         const Xn = laneX(n, Math.max(0, beat - n.beat)), z = calm ? 1 : 1 + 0.07 * Math.sin(beat * 6.2832);
+        x.globalAlpha = 1;
         blit(S.puck[Xn < 2 ? 0 : 1], px(Xn, 1), g.ly, z, z);
       }
     }
-    // Everything on the road arrives out of the dark at the far end
-    x.globalCompositeOperation = 'destination-out'; x.fillStyle = GR.haze;
-    x.fillRect(px(0, FAR) - 20, g.fy - 30, 4 * g.lw * FAR + 40, ry(sc(1 - HAZE)) - g.fy + 30);
-    x.globalCompositeOperation = 'source-over';
+    x.globalAlpha = 1;
 
     overlays();
     hud(v, dt);
@@ -932,10 +974,10 @@
   // One frame. The effects' clock stands still while the game is paused (the field is frozen under the count)
   function frame(v) {
     if (!g.ok || !v) return;
-    const t = v.now >= 0 ? v.now : performance.now(), dt = t - lastT, live = !v.paused && dt > 0 && dt < 250;
-    lastT = t;
-    if (live) { T += dt; watch(dt); }
-    beatNow = v.beat || 0;
+    const t = v.now >= 0 ? v.now : performance.now(), dt = t - tm.last, live = !v.paused && dt > 0 && dt < 250;
+    tm.last = t;
+    if (live) { tm.T += dt; watch(dt); }
+    tm.beat = v.beat || 0;
     lastView = v;
     draws = 0;
     draw(v, live ? dt : 0);
@@ -950,8 +992,8 @@
     travel = ((chart && chart.travel) || 8) / (o.speed > 0 ? o.speed : 1);
     calm = !!o.calm;
     sect = 0; zoneN = 2; roadKey = -1; greyUntil = burstBeat = dipT = comboT = rankT = -1e9;
-    nLo = gLo = 0; lastBeat = beatNow = 0; lastView = null;
-    scoreShown = 0; crowdShown = 50; comboSeen = 0; rankSeen = 0; mKind = 0;
+    nLo = gLo = 0; tm.prev = tm.beat = 0; lastView = null;
+    tm.score = 0; tm.crowd = 50; comboSeen = 0; rankSeen = 0; mKind = 0;
     eK.fill(0); kL.fill(0); kI = 0;
     // (the effects get their own numbers, the same every round: a test sees the same sparks twice)
     rnd = ARC.rng(ARC.hash32('toybox-arcade|field'));

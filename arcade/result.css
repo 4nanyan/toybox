@@ -9,8 +9,10 @@
   overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
 .rs-col > * { flex: none; }
 .rs-col p, .rs-col h2, .rs-col h3, .rs-col ul { margin: 0; }
-/* Korean breaks lines between words, not inside them */
+/* Korean breaks lines between words, not inside them; Japanese between phrases where the browser can tell them
+   apart, and never in front of a small kana */
 .rs-col:lang(ko) { word-break: keep-all; }
+.rs-col:lang(ja) { line-break: strict; word-break: auto-phrase; }
 .rs-col ul { padding: 0; list-style: none; }
 
 /* ---------- Which run ---------- */
@@ -27,10 +29,13 @@
 .rs-grade { position: relative; font-size: clamp(88px, 18vh, 176px); font-size: clamp(88px, 18dvh, 176px); line-height: 0.92; }
 /* (a slanted heavy letter leans out of its box: the room on the right keeps it optically centred) */
 .rs-letter { display: block; padding: 0 0.1em 0 0.04em; }
-/* The light behind the letter, in the grade's own colour */
-.rs-grade::before { content: ''; position: absolute; z-index: -1; left: 50%; top: 50%; width: 2.6em; height: 1.7em; transform: translate(-50%, -50%);
+/* The light behind the letter, in the grade's own colour (brighter for S with its +), and the ring that runs
+   out from it once as the letter lands */
+.rs-halo { position: absolute; z-index: -1; left: 50%; top: 50%; width: 2.6em; height: 1.7em; margin: -0.85em 0 0 -1.3em;
   background: radial-gradient(closest-side, currentColor, transparent); opacity: 0.17; pointer-events: none; }
-.rs-grade.top::before { opacity: 0.26; }
+.rs-grade.top .rs-halo { opacity: 0.26; }
+.rs-ring { position: absolute; z-index: -1; left: 50%; top: 50%; width: 1.2em; height: 1.2em; margin: -0.6em 0 0 -0.6em; border-radius: 50%;
+  box-shadow: inset 0 0 0 2px currentColor; opacity: 0; pointer-events: none; }
 /* The mark sits on the letter's shoulder and does not move the letter off the middle */
 .rs-mark { position: absolute; left: 100%; top: 0; margin: -0.04em 0 0 -0.14em; font-size: 0.5em; line-height: 1; }
 .rs-mark .mk { display: block; }
@@ -111,6 +116,8 @@
 /* ---------- The words to learn ---------- */
 /* The one part that gives way when the screen is short: at most five rows show, the rest scrolls inside */
 .rs-col > .rs-wl { position: relative; flex: 0 1 auto; min-height: 150px; display: flex; flex-direction: column; border-radius: var(--r); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+/* (one word needs no floor: the box is as tall as its row) */
+.rs-col > .rs-wl.few { min-height: 0; flex-shrink: 0; }
 /* More words below: the list fades out at its foot (result.js sets .more) */
 .rs-wl::after { content: ''; position: absolute; left: 1px; right: 1px; bottom: 1px; height: 26px; border-radius: 0 0 13px 13px; background: linear-gradient(rgba(7, 6, 12, 0), var(--bg)); opacity: 0; pointer-events: none; transition: opacity 0.15s; }
 .rs-wl.more::after { opacity: 1; }
@@ -121,10 +128,11 @@
 .rs-wl-list li { display: flex; align-items: center; min-height: 52px; padding-left: 14px; }
 .rs-wl-list li + li { border-top: 1px solid var(--line); }
 .rs-wl-t { flex: 1; min-width: 0; display: grid; gap: 1px; padding: 6px 0; }
-.rs-wl-w { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+/* (nothing in a row is cut: a long word, reading or meaning takes another line and the row grows) */
+.rs-wl-w { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; min-width: 0; }
 .rs-wl-w b { font-size: 18px; font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; }
-.rs-wl-r { flex: 0 1 auto; min-width: 0; font-size: 13px; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rs-wl-m { font-size: 13px; line-height: 1.3; color: var(--text-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.rs-wl-r { min-width: 0; font-size: 13px; color: var(--text-2); overflow-wrap: anywhere; }
+.rs-wl-m { font-size: 13px; line-height: 1.3; color: var(--text-2); overflow-wrap: anywhere; }
 .rs-wl-x { flex: none; width: 44px; height: 44px; margin: 0 2px; display: grid; place-items: center; border-radius: 12px; color: var(--text-2); }
 .rs-wl-x:active { background: var(--bg-2); color: var(--text); }
 .rs-wl-x svg { width: 20px; height: 20px; }
@@ -150,15 +158,19 @@
 /* ---------- What next ---------- */
 .rs-actions { display: grid; gap: 8px; }
 .rs-btn-t { display: grid; gap: 2px; min-width: 0; }
-.rs-btn-t small { font-size: 12px; font-weight: 700; opacity: 0.8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* (the next stage's name under "Next stage": a long one takes a second line, the button grows) */
+.rs-btn-t small { font-size: 12px; font-weight: 700; line-height: 1.25; opacity: 0.8; overflow-wrap: anywhere; text-wrap: balance; }
+.rs-actions .btn-big { padding-top: 7px; padding-bottom: 7px; }
 .rs-second { display: flex; gap: 8px; }
 .rs-second .btn { flex: 1 1 auto; min-width: 0; min-height: 46px; padding: 0 8px; font-size: 15px; line-height: 1.15; }
+/* (three buttons side by side on the narrowest phones: a size smaller, so each keeps one line) */
+@media (max-width: 359px) { .rs-second { gap: 6px; } .rs-second .btn { padding: 0 6px; font-size: 14px; } }
 /* The keys are named only where there is a keyboard to press them on */
 .rs-key { display: none; font: 700 10px/1 var(--ff); letter-spacing: 0.08em; padding: 3px 5px; border-radius: 5px; box-shadow: inset 0 0 0 1px currentColor; opacity: 0.6; }
 @media (hover: hover) and (pointer: fine) { .rs-key { display: inline-block; } }
 
 /* ---------- Short screens: the grade beside its numbers ---------- */
-/* (result.js sets .rs-compact by the window's height: a phone browser with its bars, a small phone) */
+/* (result.js sets .rs-compact when the tall layout does not fit: a phone browser with its bars, a small phone) */
 .rs-compact { gap: 8px; padding-top: max(10px, env(safe-area-inset-top)); padding-bottom: max(10px, env(safe-area-inset-bottom)); }
 .rs-compact .rs-title { font-size: 17px; }
 /* (free height still goes around the grade, so the buttons stay at the bottom, under the thumbs) */
@@ -185,21 +197,36 @@
 .rs-compact .rs-wl-list li { min-height: 48px; }
 .rs-compact .rs-wl-list li.rs-wl-part { min-height: 44px; }
 
+/* The last step when even that is too tall (result.js sets .rs-tight): the same screen with less air */
+.rs-tight { gap: 6px; padding-top: max(8px, env(safe-area-inset-top)); padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+.rs-tight .rs-title { margin-top: 1px; font-size: 16px; }
+.rs-tight .rs-facts { gap: 7px; }
+.rs-tight .rs-top.flag { gap: 6px 0; }
+.rs-tight .rs-note { margin-top: 3px; }
+.rs-tight .rs-dbody { gap: 6px; padding-top: 6px; }
+.rs-tight .btn-big { min-height: 50px; }
+.rs-tight .rs-actions { gap: 6px; }
+.rs-tight > .rs-wl { min-height: 112px; }
+
 /* ---------- The reveal ---------- */
 /* A part waits unseen (and cannot be pressed) until its moment; result.js gives it .on. Calm mode and a tap
    during the reveal show everything at once */
 .rs-col [data-rv] { visibility: hidden; }
 .rs-col [data-rv].on { visibility: visible; animation: rs-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .rs-col .rs-letter.on, .rs-col .rs-verdict.on { animation: rs-stamp 0.5s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+.rs-col .rs-halo.on { animation: rs-halo 1s ease-out both; }
+.rs-col .rs-ring.on { animation: rs-ring 0.6s 0.22s ease-out both; }
 .rs-col .rs-mark.on { animation: rs-snap 0.34s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 .rs-col .rs-words.on .rs-tape { animation: rs-wipe 0.45s ease-out both; }
-.rs-col .rs-pip.new.on { animation: rs-flip 0.5s ease-out both; }
+.rs-col .rs-ladder.on .rs-pip.new { animation: rs-flip 0.5s 0.15s ease-out both; }
 .rs-col .rs-badge.rec { display: inline-block; }
 .rs-col .rs-badges.on .rs-badge.rec { animation: rs-pop 0.4s 0.05s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
 .rs-col.rs-calm [data-rv], .rs-col.rs-done [data-rv] { visibility: visible; animation: none; }
 .rs-col.rs-calm *, .rs-col.rs-done * { animation: none !important; transition: none !important; }
 @keyframes rs-in { from { opacity: 0; transform: translateY(6px); } }
 @keyframes rs-stamp { 0% { opacity: 0; transform: scale(2.2); } 55% { opacity: 1; transform: scale(0.95); } 78% { transform: scale(1.03); } 100% { transform: none; } }
+@keyframes rs-halo { 0% { opacity: 0; transform: scale(0.6); } 30% { opacity: 0.5; transform: scale(1.08); } }
+@keyframes rs-ring { 0% { opacity: 0.8; transform: scale(0.6); } 100% { opacity: 0; transform: scale(1.6); } }
 @keyframes rs-snap { 0% { opacity: 0; transform: translate(0.5em, -0.6em) scale(1.8); } 70% { opacity: 1; transform: scale(0.92); } 100% { transform: none; } }
 @keyframes rs-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes rs-flip { 0% { transform: rotateX(90deg); } 60% { transform: rotateX(-12deg); } 100% { transform: none; } }
