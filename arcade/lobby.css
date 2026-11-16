@@ -38,9 +38,11 @@
 .lb-sg { position: relative; display: block; line-height: 0; }
 .lb-glyph { display: block; width: min(34px, 8.6vw); height: min(34px, 8.6vw); overflow: visible; }
 .lb-glyph path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 7.5; }
-.lb-glyph .dim { stroke: color-mix(in srgb, var(--neon) 30%, #3a3036); }
+/* (a plain colour stands before every color-mix(): browsers without it, Safari 15.4-16.1 and Chrome 108-110,
+   would otherwise leave the signs with no stroke at all, an empty row; they show the default theme's tint) */
+.lb-glyph .dim { stroke: #544272; stroke: color-mix(in srgb, var(--neon) 30%, #3a3036); }
 .lb-glyph .lit { display: none; }
-.lb-glyph .lit path { stroke: color-mix(in srgb, var(--neon) 22%, #fff); }
+.lb-glyph .lit path { stroke: #e6deff; stroke: color-mix(in srgb, var(--neon) 22%, #fff); }
 .lb-glyph.hollow path { stroke-width: 14; }
 .lb-glyph.hollow .cut { stroke: #000; stroke-width: 6.5; }
 .lb-sign[aria-selected="true"] .lit, .lb-sign.dying .lit { display: inline; }
@@ -56,7 +58,7 @@
 @keyframes lb-bloom { 0% { transform: scale(1); } 40% { transform: scale(1.16); } 100% { transform: scale(1); } }
 @keyframes lb-pool { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
 @keyframes lb-after { from { opacity: 0.85; } to { opacity: 0; } }
-@media (hover: hover) { .lb-sign:hover .dim { stroke: color-mix(in srgb, var(--neon) 55%, #3a3036); } }
+@media (hover: hover) { .lb-sign:hover .dim { stroke: #6950a5; stroke: color-mix(in srgb, var(--neon) 55%, #3a3036); } }
 /* On the narrowest phones the row runs from edge to edge, so each sign keeps a tap area 44 px wide */
 @media (max-width: 351px) { .lb-row { margin: 0 -14px; gap: 0; } .lb-signs:not(.pick) { gap: 0; } .lb-dice { width: 46px; } }
 /* A first visit: nothing is lit yet. The six signs are the whole page, large, each with its name under it */
@@ -65,7 +67,7 @@
 .lb-signs.pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding-top: 8px; }
 .lb-signs.pick .lb-sign { height: auto; min-height: 132px; align-content: center; gap: 14px; padding: 18px 0 14px; }
 .lb-signs.pick .lb-glyph { width: 60px; height: 60px; }
-.lb-signs.pick .dim { stroke: color-mix(in srgb, var(--neon) 62%, #4a4250); }
+.lb-signs.pick .dim { stroke: #755bbd; stroke: color-mix(in srgb, var(--neon) 62%, #4a4250); }
 .lb-signs.pick .lb-sn { display: block; font-size: 14px; font-weight: 700; color: var(--text-2); }
 
 /* The die (kept, box-less): six faces with pips; it turns once and lands as it cues a random stage */
@@ -135,7 +137,10 @@
 .lb-ln, .lb-st-ln { flex: none; min-width: 22px; height: 22px; padding: 0 6px; display: inline-grid; place-items: center; border-radius: 11px;
   font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--text); box-shadow: inset 0 0 0 1.5px var(--miss); }
 .lb-arrow { margin-left: auto; padding-right: 2px; color: var(--text-2); }
-.lb-learned { margin: 10px 0 0; font-size: 15px; font-weight: 700; color: var(--gold); }
+.lb-learned { display: flex; align-items: center; min-height: 44px; margin: 6px 0 0; font-size: 15px; font-weight: 700; color: var(--gold); }
+/* A press lands on the button itself, never on a piece inside it: a redraw may swap such a piece between finger
+   down and finger up, and the tap would be lost */
+.lb-deck button > *, .lb-st > *, .lb-tn-go > * { pointer-events: none; }
 .lb-go { display: flex; gap: 8px; margin-top: 12px; }
 .lb-go .btn-big { flex: 1 1 0; width: auto; min-width: 0; letter-spacing: 0.04em; }
 .lb-tri { flex: none; width: 18px; height: 18px; }
@@ -180,7 +185,7 @@
 }
 /* (not played yet: the difficulty's letter, dimmed by colour and still 4.5:1 on the row's ground) */
 .lb-pip { width: 21px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 11px; font-weight: 800; font-style: normal; line-height: 1;
-  color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); box-shadow: inset 0 0 0 1px var(--line); }
+  color: #807c96; color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); box-shadow: inset 0 0 0 1px var(--line); }
 .lb-pip.on { font-weight: 900; font-style: italic; box-shadow: inset 0 0 0 1px currentColor; }
 .lb-pip.on.r-S { color: var(--gold); } .lb-pip.on.r-A { color: var(--deck-a); } .lb-pip.on.r-B { color: var(--good); } .lb-pip.on.r-C { color: #e0a64a; } .lb-pip.on.r-D { color: #c9a0a0; }
 /* The cued row: a bar of light at its edge and a raised ground (a shape as well as a colour) */
@@ -202,7 +207,7 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
 .cr-nm { font-size: 16px; font-weight: 800; overflow-wrap: anywhere; }
 .cr-sub { font-size: 13px; color: var(--text-2); }
 .cr-rt { flex: none; display: grid; justify-items: end; gap: 2px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text-2); white-space: nowrap; }
-.cr-cl, .cr-pl { color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); }
+.cr-cl, .cr-pl { color: #807c96; color: color-mix(in srgb, var(--text-2) 75%, var(--bg)); }
 .cr-cl.some { color: var(--text); }
 .cr-pl.some { color: var(--gold); font-weight: 800; }
 .cr-pl:not(.some) .mk { color: inherit; }
@@ -284,7 +289,7 @@ dialog.sheet[open] { animation: lb-sheet 0.22s cubic-bezier(.2, .8, .2, 1); }
   .lb-title { font-size: 20px; }
   .lb-rung { min-height: 50px; }
   .lb-hint { order: 2; margin-top: 10px; }
-  .lb-learn { margin-top: 2px; }
+  .lb-learn, .lb-learned { margin-top: 2px; }
   .lb-go { margin-top: 8px; }
 }
 

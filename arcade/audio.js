@@ -19,7 +19,33 @@
   const MIX = () => ARC.synth.MIX;
 
   let ctx = null, graph = null, inited = false;
-  const running = () => !!ctx && ctx.state === 'running';
+
+  // "Running" is more than the context's word for it. A context can say 'running' while its time stands still
+  // (reported for iOS Safari after the background or the lock screen; a lost output device in Chrome): nothing
+  // sounds then, and a clock read from it would freeze the round for good. So the context's time is watched each
+  // time anything asks: when it has not moved through STALL ms of close watching the context counts as not
+  // running (the virtual clock takes over, listeners are told 'stalled', a later gesture rebuilds it).
+  // A healthy context must never be caught: "close watching" means readings no more than 250 ms apart (after a
+  // longer gap, a page back from the background or a clock nobody read, the watch starts again, so nothing is
+  // judged by an old reading); two readings inside one audio block only see no change for a few ms; and a
+  // context whose time has not started yet gets a full second (audio threads can be slow to start).
+  const STALL = 300, START = 1000;
+  let seenCt = -1, seenAt = 0, movedAt = 0, stalled = false;
+  function running() {
+    if (!ctx || ctx.state !== 'running') { seenCt = -1; stalled = false; return false; }
+    const p = perfNow(), c = ctx.currentTime;
+    if (c !== seenCt) {
+      seenCt = c; movedAt = p;
+      if (stalled) { stalled = false; later(); }
+    } else if (p - seenAt > 250) movedAt = p;
+    else if (!stalled && p - movedAt > (c > 0 ? STALL : START)) {
+      stalled = true;
+      if (!stuckSince) stuckSince = Date.now();
+      later();
+    }
+    seenAt = p;
+    return !stalled;
+  }
 
   // ---------- The clock ----------
   // One master clock for sound, picture and judging. While the context runs it is the context's own time plus a
@@ -42,7 +68,13 @@
     if (t > last) last = t;
     return last;
   }
-  const at = t => t - skew;
+  // A clock value as a time for a node. While a context exists but does not run (just built, suspended,
+  // interrupted) the skew is not its own yet: its time stands where it will go on from, so "now" is that time
+  // (a fade planned on it starts when it runs again, not seconds into its future)
+  const at = t => {
+    const n = now();
+    return ctx && !real ? ctx.currentTime + Math.max(0, t - n) : t - skew;
+  };
 
   // Output latency: what the browser reports, else a platform default (Safari reports none: measured values for
   // the built-in speaker; Bluetooth is far more and is what the timing offset in the settings is for), plus the
@@ -91,10 +123,17 @@
 
   // ---------- Context life cycle (the lessons of shared/cafe.js, written again for the arcade) ----------
   const listeners = [];
+  let told = '';
+  // Listeners hear a state once: a context created inside a gesture can be 'running' at once, and the browser's
+  // own event then says 'running' a second time (the deck would schedule its first beat twice)
   function tell(rebuilt) {
-    const s = ctx ? ctx.state : 'none';
+    const s = !ctx ? 'none' : stalled ? 'stalled' : ctx.state;
+    if (!rebuilt && s === told) return;
+    told = s;
     for (const fn of listeners.slice()) { try { fn(s, !!rebuilt); } catch (e) { console.error(e); } }
   }
+  // (a stall is found while the clock is being read, often in the middle of the scheduler: told afterwards)
+  const later = () => setTimeout(() => tell(false), 0);
   const resume = () => { try { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); return p; } catch (e) { return null; } };
   // "Headphones" in the settings opens the low end; a phone speaker gets nothing under 110 Hz (bass it cannot
   // play makes its protection turn the whole output down)
@@ -123,6 +162,7 @@
     try { ctx.onstatechange = null; const p = ctx.close(); if (p && p.catch) p.catch(() => {}); } catch (e) {}
     now();
     ctx = null; graph = null;
+    seenCt = -1; stalled = false;
     now();
   }
   // iPhones mute Web Audio with the silent switch. Where Safari has audioSession, "playback" lifts that (touch
