@@ -29,11 +29,12 @@
     const endBeat = Math.ceil((beat + 4) / 4) * 4;
     return { gates, endBeat };
   }
-  // How many words fill the 30 word-bars of a 1-minute mix
+  // How many words a 1-minute mix has: as many gates as fit its 30 word-bars with the END bar still inside them
+  // (15 / 15 / 22 / 30). The first gate uses no slot of the pattern
   function mixWords(diff) {
     const pat = SLOTS[diff] || SLOTS.EASY;
-    let n = 0, beat = 0;
-    while (beat < 120) { beat += pat[n % pat.length]; n++; }
+    let n = 1, at = 0;
+    while (at + pat[(n - 1) % pat.length] <= 116) { at += pat[(n - 1) % pat.length]; n++; }
     return n;
   }
   // Sections after the intro, for W bars from the first gate's bar to the END bar. Every boundary is a multiple of

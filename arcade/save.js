@@ -43,7 +43,13 @@
   const markOf = (right, total) => (!total ? '' : right === total ? '+' : right / total * 100 < MARK_MINUS ? '-' : '');
   // The grade a record shows: gr/gm are the rank and mark of its single best run; a record from before the mark
   // existed shows its rank
-  const gradeOf = b => (b ? (b.gr ? { rank: b.gr, mark: b.gm || '' } : { rank: RANKS[rankIdx(b.rank)] || 'D', mark: '' }) : null);
+  // (a grade is only ever a rank letter and a mark: anything else in a stored record, from a damaged or hand-made
+  // backup, is never shown as it stands)
+  const gradeOf = b => {
+    if (!b) return null;
+    const i = typeof b.gr === 'string' ? rankIdx(b.gr) : -1;
+    return i >= 0 ? { rank: RANKS[i], mark: b.gm === '+' ? '+' : b.gm === '-' ? '-' : '' } : { rank: RANKS[rankIdx(b.rank)] || 'D', mark: '' };
+  };
   const gradeNum = g => (g ? MARKS.indexOf(g.mark || '') * 10 + rankIdx(g.rank) : -99);
   // (a minus is stored as the hyphen '-' and shown as the minus sign, U+2212)
   const gradeText = g => (g ? g.rank + (g.mark === '+' ? '+' : g.mark === '-' ? '−' : '') : '');

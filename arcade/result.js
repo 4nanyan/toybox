@@ -25,7 +25,7 @@
   const ICON_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></svg>';
 
-  // The one result on screen: { id, run, out, root, calm, easy, items, listed, next, offset, toggled, timers, raf, shownAt, done }
+  // The one result on screen: { id, run, out, root, calm, easy, items, listed, learned, next, offset, toggled, timers, raf, shownAt, done }
   let S = null, seq = 0, bound = false;
 
   // Sound is an extra: audio.js or deck.js may be missing, locked or broken, and the result must still show
@@ -137,7 +137,8 @@
   // has just changed is marked
   function ladderHtml() {
     const { run, out } = S, after = out.ladderAfter, before = out.ladderBefore || {};
-    if (!after) return '';
+    // (no ladder for a mix, and none for My review boxes: their stage runs keep no record, the pips would all be empty)
+    if (!after || run.kind === 'mine' || (run.t && run.t.kind === 'mine')) return '';
     return `<ul class="rs-ladder" data-rv="b" aria-label="${esc(T.rsLadder)}">${ARC.DIFF_IDS.map(d => {
       const g = after[d], txt = gradeText(g), fresh = !!g && d === run.diff && txt !== gradeText(before[d]);
       return `<li class="rs-pip${d === run.diff ? ' cur' : ''}${fresh ? ' new' : ''}"><span aria-hidden="true">${DIFF_LETTER[d]}</span><span class="sr">${d}</span>${
@@ -197,13 +198,14 @@
     </div>`;
   }
   // One main button by what just happened: words to learn -> learn them; a stopped or failed run -> again; a mix
-  // has no next stage -> again; EASY without its + (and nothing left to learn) -> again, for the +; else the
-  // next stage (the last stage of a pack: back to the set list)
+  // has no next stage -> again; EASY without its + (and nothing left to learn) -> again, for the +, unless the
+  // words have just been learned in the study app (S.learned: the stage is done with); else the next stage (the
+  // last stage of a pack: back to the set list)
   function primaryKind() {
     const { run } = S;
     if (S.easy && S.items.length && wl()) return 'learn';
     if (run.stopped || run.failed || run.mode !== 'stage') return 'again';
-    if (S.easy && run.mark !== '+') return 'again';
+    if (S.easy && run.mark !== '+' && !S.learned) return 'again';
     return S.next ? 'next' : 'list';
   }
   function actionsHtml() {
@@ -312,6 +314,7 @@
     cancelAnimationFrame(S.raf);
     document.removeEventListener('keydown', onKey);
     window.removeEventListener('resize', fit);
+    window.removeEventListener('pageshow', onPageShow);
     afterglow(false);
     S = null;
   }
@@ -333,12 +336,13 @@
     try { if (ARC.save && ARC.save.setLast) ARC.save.setLast({ c: run.c.id, t: run.t.id, s: sg.n }); } catch (e) {}
     start({ c: run.c, t: run.t, stage: sg.n, mode: 'stage', diff: run.diff, tonight: false });
   }
+  // Back to the set list. Only a stage run says where: a 1-minute mix and tonight's set are played beside the
+  // set list (tonight's set even on another pack or course), so the lobby keeps the stage it had cued (null)
   function toList() {
     const { run } = S;
     leave();
     ui('back');
-    const view = run.c && run.t ? { course: run.c.id, track: run.t.id } : null;
-    if (view && run.mode === 'stage' && run.stage > 0) view.stage = run.stage;
+    const view = run.mode === 'stage' && run.stage > 0 && run.c && run.t ? { course: run.c.id, track: run.t.id, stage: run.stage } : null;
     if (ARC.lobby && typeof ARC.lobby.show === 'function') ARC.lobby.show(view); else ARC.screen('lobby');
   }
   // "I know this one": the word comes off the list; its row leaves; the count and the buttons follow
@@ -368,6 +372,33 @@
     if (to) to.focus({ preventScroll: !near });
     more();
   }
+  // Back from the study app by the browser's own Back, the page comes out of the back-forward cache as it was
+  // left: with the words listed that have just been learned, and a link that would now open the whole part.
+  // The list is read again: learned words leave it; when none is left, a line says so and the stage goes on
+  function refresh() {
+    const L = window.ToyboxApp && ToyboxApp.learn;
+    if (!S || !L || !S.items.length) return;
+    let all = null;
+    try { all = L.all(); } catch (e) { console.error(e); }
+    if (!all || typeof all !== 'object') return;
+    const left = S.items.filter(x => all[x.id]);
+    if (left.length === S.items.length) return;
+    S.items = left;
+    S.learned = !left.length;
+    const old = S.root.querySelector('.rs-wl'), tpl = document.createElement('template');
+    tpl.innerHTML = left.length ? learnHtml() : `<p class="rs-learned" role="status">${esc(T.rsLearned)}</p>`;
+    const box = tpl.content.firstElementChild;
+    if (old && box) old.replaceWith(box); else if (box) (S.root.querySelector('.rs-xpbox') || $('rs-actions')).before(box);
+    // (the reveal is long over: the new panel is simply there)
+    if (box) box.classList.add('on');
+    const list = $('rs-wl-list');
+    if (list) list.addEventListener('scroll', more, { passive: true });
+    $('rs-actions').innerHTML = actionsHtml();
+    const primary = $('rs-primary');
+    if (primary) primary.focus({ preventScroll: true });
+    more();
+  }
+  const onPageShow = e => { if (e && e.persisted) refresh(); };
   function applyOffset(btn) {
     if (S.offset === null || S.offset === undefined) return;
     ARC.prefs.offset = S.offset;
@@ -476,6 +507,7 @@
     if (list) list.addEventListener('scroll', more, { passive: true });
     document.addEventListener('keydown', onKey);
     window.addEventListener('resize', fit);
+    window.addEventListener('pageshow', onPageShow);
     const primary = $('rs-primary');
     if (primary) primary.focus({ preventScroll: true });
     afterglow(true);

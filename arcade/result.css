@@ -143,6 +143,9 @@
 .rs-wl-part a b { flex: none; color: var(--neon); font-weight: 800; }
 .rs-wl-part a b::after { content: ' ›'; }
 
+/* In place of the list once its words have been learned in the study app */
+.rs-learned { font-size: 15px; font-weight: 800; color: var(--gold); text-align: center; text-wrap: balance; }
+
 /* ---------- XP ---------- */
 .rs-xpbox { display: grid; gap: 6px; }
 .rs-xp { display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1; }

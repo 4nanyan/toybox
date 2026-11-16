@@ -19,7 +19,8 @@
 
   // A round ended (finished, failed or stopped): keep what counts, then show the result
   ARC.on('round:finish', run => {
-    const staged = run.mode === 'stage' && run.stage > 0;
+    // (the review-box pack has one "stage" and keeps no stage records: no ladder for it)
+    const staged = run.mode === 'stage' && run.stage > 0 && run.kind !== 'mine';
     const ladderBefore = staged ? save.ladder(run.trackId, run.stage) : null;
     const record = save.record(run);
     const award = save.award(run, run.words);
@@ -31,12 +32,14 @@
       if (stages) save.notePackCleared(run.trackId, stages.length);
     }
     const ladderAfter = staged ? save.ladder(run.trackId, run.stage) : null;
-    ARC.result.show(run, { record, award, noted, ladderBefore, ladderAfter });
+    // (whatever goes wrong in drawing the result, the player is never left on an empty round screen)
+    try { ARC.result.show(run, { record, award, noted, ladderBefore, ladderAfter }); } catch (e) { console.error(e); ARC.lobby.show(null); }
   });
 
-  ARC.lobby.show(save.readHash(location.hash));
-  // The shared tab bar (Today, Learn, Review, Arcade, Me): on the lobby only; ARC.screen hides it in a round
+  // The shared tab bar (Today, Learn, Review, Arcade, Me): on the lobby only; ARC.screen hides it in a round.
+  // Mounted before the lobby is drawn, so a fault in the drawing never leaves a page without a way out
   if (window.ToyboxApp && ToyboxApp.mountTabs) ToyboxApp.mountTabs('arcade', { dark: true, lang: ARC.lang.page });
+  ARC.lobby.show(save.readHash(location.hash));
   document.documentElement.classList.add('arc-ready');
 
   // For tests and for looking at a round from the console: read-only views of the game

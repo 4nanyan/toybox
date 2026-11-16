@@ -102,5 +102,18 @@
   <script src="lobby.js?v=2026-11-16.3"></script>
   <script src="result.js?v=2026-11-16.3"></script>
   <script src="main.js?v=2026-11-16.3"></script>
+  <script>
+    // One request of the many above can fail on a weak connection. The page must then not stay black with no way
+    // out: the tab bar and one line with a way to try again (English alone: the texts themselves may be missing)
+    (function () {
+      var root = document.documentElement, parts = ['packs', 'save', 'song', 'chart', 'audio', 'synth', 'deck', 'field', 'game', 'lobby', 'result'];
+      var whole = root.classList.contains('arc-ready') && window.ARC && parts.every(function (k) { return !!ARC[k]; });
+      if (whole) return;
+      try { if (window.ToyboxApp && !document.getElementById('tabbar')) ToyboxApp.mountTabs('arcade', { dark: true }); } catch (e) {}
+      var lobby = document.getElementById('lobby');
+      if (lobby) { lobby.hidden = false; lobby.innerHTML = '<p style="padding: 64px 8px; text-align: center; font-weight: 700;">The arcade could not load. <a href="./">Try again</a></p>'; }
+      root.classList.add('arc-ready');
+    })();
+  </script>
 </body>
 </html>

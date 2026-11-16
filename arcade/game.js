@@ -61,7 +61,9 @@
   let R = null;            // the session being played: a coach step or the round
   let seq = 0;             // every start and every leave takes a new number: what was awaited for an old one is dropped
   let raf = 0, manual = false, LOG = null;
-  let faces = null, face = 0, dropCoach = null;
+  let faces = null, face = 0, dropCoach = null, dropLoad = null;
+  // What is being started or played: { c, t, mode, stage, tonight } (the lobby is told where to come back to)
+  let plan = null;
   // Presses: up to ten pointers (the lane each was pressed in, the column it is over now) and the lane keys
   const PTR = 10, ptrId = new Int32Array(PTR).fill(-1), ptrLane = new Int8Array(PTR), ptrCol = new Int8Array(PTR);
   const keyDown = new Uint8Array(4), PADS = new Uint8Array(4);
@@ -586,7 +588,13 @@
     // The cells and the label line: one class. EARLY and LATE are told for GREAT and GOOD
     const side = grade === 'PERFECT' || !Number.isFinite(o) ? '' : o < 0 ? 'e' : 'l';
     setDeck(ok ? 'ok' : 'miss', { right: card.lane, wrong: ok ? -1 : lane, grade: (ok ? grade[1] === 'E' ? 'p' : grade[1] === 'R' ? 'g' : 'o' : 'm') + side });
-    if (!ok) el.status.textContent = T.gmMiss(card.right);
+    if (!ok) {
+      // (the taught word in its own lang, so a screen reader says it right and a zh-Hant page never converts it;
+      // the coach's digits have none)
+      const lang = card.optLang || card.lang || '';
+      if (lang) el.status.innerHTML = ARC.esc(T.gmMiss('\u0001')).replace('\u0001', `<span lang="${ARC.esc(lang)}">${ARC.esc(card.right)}</span>`);
+      else el.status.textContent = T.gmMiss(card.right);
+    }
     log('gate', gi, grade, o);
     r.gi = gi + 1; r.zoneOn = false; r.chosen = -1; r.armed = null;
     r.showAt = g.beat + (ok ? HOLD_OK : HOLD_MISS[r.diff]);
@@ -751,9 +759,10 @@
     if (!lanePressed(lane)) release(lane, stamp(e));
   }
   function onKeyDown(e) {
-    if (!R || !shown() || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (!shown() || e.altKey || e.ctrlKey || e.metaKey) return;
     const code = e.code, onButton = e.target && e.target.closest && e.target.closest('button');
     if (code === 'Escape') { e.preventDefault(); quit(); return; }
+    if (!R) return;
     if (code === 'Space' || code === 'KeyP') {
       // (Space on a focused button presses that button)
       if (onButton && code === 'Space') return;
@@ -804,15 +813,23 @@
     const mq = window.matchMedia ? window.matchMedia(LANDSCAPE) : null;
     const turned = () => { if (mq.matches) pause(); layout(); };
     if (mq && mq.addEventListener) mq.addEventListener('change', turned); else if (mq && mq.addListener) mq.addListener(turned);
-    ARC.audio.onstate(state => {
+    ARC.audio.onstate((state, rebuilt) => {
       if (!R) return;
-      if (state === 'running') R.hadSound = true; else if (R.hadSound) pause();
+      // (a context built again is told before it runs: that is the sound coming back, not going away)
+      if (state === 'running') R.hadSound = true; else if (R.hadSound && !rebuilt) pause();
+    });
+    // The phone's back (or the tab closed) in the middle of an EASY run: the words asked so far are still noted
+    window.addEventListener('pagehide', () => {
+      const r = R, m = r && r.o.meta;
+      if (!m || !r.easy || r.done || !r.asked.length) return;
+      try { ARC.packs.noteWords({ pack: m.pack, diff: r.diff, asked: r.asked }); } catch (e) { console.error(e); }
     });
     ARC.on('screen', name => { if (name !== 'round' && R) leave(); });
   }
   function onClick(e) {
     const b = e.target.closest ? e.target.closest('button') : null;
-    if (!b || !R) return;
+    if (!b) return;
+    if (!R) { if (b.id === 'rd-quit' || b.id === 'rd-leave') quit(); return; }
     if (b.id === 'rd-pause') pause();
     else if (b.id === 'rd-quit' || b.id === 'rd-leave') quit();
     else if (b.id === 'rd-resume') resume();
@@ -902,6 +919,8 @@
     R = null;
     clearInput();
     if (dropCoach) { const drop = dropCoach; dropCoach = null; drop(); }
+    if (dropLoad) { const drop = dropLoad; dropLoad = null; drop(); }
+    plan = null;
     try { ARC.deck.stop(250); } catch (e) { console.error(e); }
     if (el.root) {
       el.col.classList.remove('pz');
@@ -909,9 +928,13 @@
       faces.forEach(F => { F.card = null; });
     }
   }
+  // Back to the lobby. A stage of a pack with a set list: on that stage (it may have been started from the result's
+  // "Next stage", which the lobby has not seen); a mix, tonight's set and the review boxes: the lobby as it was
   function toLobby() {
+    const p = plan, staged = p && p.mode === 'stage' && p.stage > 0 && !p.tonight && p.c && p.t && p.t.kind !== 'mine';
+    const view = staged ? { course: p.c.id, track: p.t.id, stage: p.stage } : null;
     leave();
-    if (ARC.lobby && ARC.lobby.show) ARC.lobby.show(null); else ARC.screen('lobby');
+    if (ARC.lobby && ARC.lobby.show) ARC.lobby.show(view); else ARC.screen('lobby');
   }
   let toastEl = null, toastT = 0;
   function toast(msg) {
@@ -931,7 +954,11 @@
   // anything else goes back to the lobby
   function quit() {
     const r = R;
-    if (!r) return;
+    // (no session: the pack is still loading, or the result never took over: the round screen must not be a dead end)
+    if (!r) { if (shown()) toLobby(); return; }
+    // The END bar is judged and the last chord rings (or the crowd is gone and the run ends): the run is complete
+    // and is handed over as it is, never thrown away or turned into a stopped one
+    if (r.o.meta && r.over && !r.done) { finish(false); return; }
     if (r.o.meta && r.easy && r.asked.length > 0 && !r.done) finish(true); else toLobby();
   }
 
@@ -957,6 +984,7 @@
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
     R = null;
+    plan = null;
     clearInput();
     el.col.classList.remove('pz');
     el.pausep.hidden = true; el.coach.hidden = true;
@@ -978,6 +1006,9 @@
     r.hadSound = ARC.audio.ready();
     r.live = true;
     kick();
+    // The page was left or the phone turned while this was being prepared: those events came before there was
+    // anything to pause
+    if (doc.hidden || media(LANDSCAPE)) pause();
     return true;
   }
 
@@ -985,6 +1016,7 @@
   // plain beat; `word`: three gates with digit questions (no language, none of the stage's words)
   function coachStep(name, my) {
     return new Promise((res, rej) => {
+      const drop = () => res('gone');
       const run = again => {
         if (my !== seq) return res('gone');
         const c = ARC.chart.coach(name), line = c.script.length ? T[c.script[0].key] || '' : '';
@@ -997,8 +1029,8 @@
         };
         const r = makeSession({ song: c.song, chart: c.chart, coach: name, deal, meta: null });
         r.texts = c.script;
-        const done = how => { el.coach.hidden = true; r.onSkip = r.onEnd = r.onAnswer = null; dropCoach = null; res(how); };
-        dropCoach = () => res('gone');
+        const done = how => { el.coach.hidden = true; r.onSkip = r.onEnd = r.onAnswer = null; if (dropCoach === drop) dropCoach = null; res(how); };
+        dropCoach = drop;
         r.onSkip = () => {
           // Skip: the coach is over, both steps are remembered
           ARC.save.setCoach('tap'); ARC.save.setCoach('word');
@@ -1022,7 +1054,8 @@
         if (r.gates.length) showNext(); else showText(T.gmCheck, line);
         // (the first line is up before the beat starts; later lines of a script come on their beats)
         r.textI = c.script.length && c.script[0].beat <= 0 ? 1 : 0;
-        play(r, my, false).then(ok => { if (!ok) done('gone'); }, rej);
+        // (a step that was left meanwhile settles its own promise and touches nothing of the step on screen now)
+        play(r, my, false).then(ok => { if (!ok) { if (R === r) done('gone'); else res('gone'); } }, rej);
       };
       run(false);
     });
@@ -1075,8 +1108,11 @@
     const fail = (msg, err) => { if (my === seq) { toLobby(); toast(msg); } throw err; };
     const { c, t } = opts, P = ARC.packs;
     const diff = ARC.DIFF_IDS.includes(opts.diff) ? opts.diff : 'EASY', mix = opts.mode === 'mix', mine = !!t && t.kind === 'mine';
+    plan = { c, t, mode: mix ? 'mix' : 'stage', stage: mix ? 0 : opts.stage, tonight: !!opts.tonight };
     let pack = null;
-    try { pack = await P.load(c, t); } catch (e) { fail(T.gmLoadFailed, e); }
+    // (a request that never ends must not hold the screen: leaving settles this wait)
+    try { pack = await Promise.race([P.load(c, t), new Promise(res => { dropLoad = () => res(null); })]); } catch (e) { fail(T.gmLoadFailed, e); }
+    dropLoad = null;
     if (my !== seq) return false;
     let dk = null, song = null, chart = null;
     try {
