@@ -606,6 +606,17 @@ for long-time players; the list of words to learn is still not in the backup.
 **Agreed earlier, built here.** A stage without a + offers its words to learn from the lobby (the deck card and
 the set list), and coming back from the study app with the list empty says so.
 
+**Tested, and not.** Everything below ran in headless Chromium (Playwright, Linux) on the real page, with no
+server and every request outside the site blocked. The content plumbing equals a dump of the demo (15,018 rows, six
+languages); the saved data replays the demo's golden cases (3,727 equal, the rest deliberate and listed); all 1,700
+charts keep the two-thumb rules (`check_charts.js`); a bot plays every difficulty to 1,000,000 by touch, by keys
+and through the test hooks, and a model of the rules predicts every judgement of mixed play; kick onsets sit within
+0.25 ms of the grid; the field keeps up on a 4x slowed CPU (it lowers its own resolution when frames come late) and
+a round writes nothing to the DOM between words; the lobby and the result were looked at in five written languages at 320 and 390 px; an old page kept by the
+service worker, a missing file and a pack that never loads all leave a way out. Not tested: a real phone, Safari
+and iOS, Firefox, Bluetooth latency, a screen reader, a restore from the back-forward cache, and how any of it
+sounds: nobody has listened to the tracks yet (`tools/listen.html` writes them to WAV files for that).
+
 **Next.** The encore (missed words asked once more after the last drop, outside the count); a "words only" way to
 play for screen readers and switches; more than one kit; the list of words to learn on Today and in the backup;
 response time per word.
