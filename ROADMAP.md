@@ -784,26 +784,47 @@ build up.
   the very moment a question landed, with the bot's press dropped); pause from the header, speed changed
   twice, resume, no missed note by the bot; the settings row in ja; six-language UI run. Not tried on a real phone.
 
-### The round's music as a club track (2026-11-16, UTC; live)
+### The round's music as a club track, the play sounds as a DJ's kit (2026-11-16, UTC; live)
 
-Owner: the music should feel like EDM, like a club, and playing should give a rush. The in-game music
-(`Music.voices`, game branch) is rewritten; the lobby's soft loop, the themes' chords and timbres, the layers that
-follow the play, the song form and the tempo map are unchanged.
+Owner: the music should feel like EDM, like a club; then, after hearing the first version: the track still had the
+old loop's frame under it (take that out), the hits had become too loud, and every play sound should be as if the
+player were the DJ.
 
-- Four on the floor with a harder kick (`Audio.clubKick`), a clap on 2 and 4 (`Audio.clap`), an off-beat hat.
+Music (`Music.voices`, game branch). The lobby keeps the themes' soft loops (`STYLES`); a round has its own song
+and shares nothing with them: its own chord loops per theme (`CLUB`), bass, hook (`HOOK_V`, `HOOK_C`) and voices.
+The layers that follow the play, the song form and the tempo map are unchanged.
+
+- Four on the floor with a hard kick (`Audio.clubKick`), a clap on 2 and 4, an off-beat hat.
 - Pump: everything but the drums goes through one gain (`Audio.pump`) that dips on each kick and swells back, the
   sound of side-chain compression.
-- Build (the middle section): the kick thins out and stops, the snare rolls from eighths to sixteenths under a
-  rising noise sweep (`Audio.riser`), then one beat of silence.
-- Drop (the chorus): a crash and a sub boom, detuned-saw chord stabs (`Audio.supersaw`, pattern `CLUB_STAB`), an
-  off-beat bass, the lead an octave up.
-- The music path has its own compressor and a trim after it (0.75, a choice: headroom for the hit sounds).
-- Feel: a hit carries a short thump under its chord tone; a word answered PERFECT dips the field 4 px for 130 ms
-  (`KF.punch`; not in calm mode). Both values are choices, not measured optima.
-- Checked: offline renders of all six themes (no sample over full scale; the build is quieter than the verse and
-  the chorus louder; silence in the gap), three full bot rounds without errors, main-thread time per second the
-  same as before (Chromium, 4x CPU slowdown). Not checked: how it sounds (rendered WAVs go to the owner), a real
-  phone's speaker, the audio thread's load on a real phone, Safari.
+- Verse: one long bass note per half bar, breathing with the pump, and a sparse pluck hook with an echo.
+- Build: the kick thins out and stops, the bass leaves, chord stabs come twice as often with each bar under a
+  snare roll and a rising noise sweep (`Audio.riser`), then one beat of silence.
+- Drop (the chorus): a crash and a sub boom, a rolling bass on the three sixteenths between the kicks, detuned-saw
+  chord stabs (`Audio.supersaw`, `CLUB_STAB`) and the hook an octave up.
+
+Play sounds (`Audio`, "a DJ's kit"; the per-theme hit sounds `HITS` are gone, `PADS` gives each theme its colour):
+
+- Hit: a pad of the sampler, a short pluck with a click, still one chord tone per lane. No thump under it.
+- A long note held to its end: the same note higher and softer.
+- A word answered: the cue, the whole chord as a stab with a clap, thrown into an echo (two repeats a dotted
+  eighth apart).
+- Miss: the record braked (a falling tone, no noise) and the fader cut: a low-pass on the music (`Audio.deck`,
+  `Audio.cut`) closes and opens again over 0.35 s.
+- Slide caught in its next lane: one short scratch, forward to the right and back to the left (`Audio.wick`).
+- Flick: a longer scratch forward. Combo call: the home chord as a stab in an echo. Fever up: a sweep, a clap and
+  a stab. Fever break: the turntable switched off, with a longer cut.
+
+Levels (measured on offline renders through the game's own paths, `Audio.wire`): a tap is about 7 dB quieter than
+the hit before the club change (root mean square 0.035 against 0.079; peak 0.3 to 0.45 against 0.57), the same in
+all six themes. The music path has its own compressor and a trim (0.6), and both paths end in a soft clip
+(straight to 0.7, bending toward 1), so the sum never passes full scale. The volumes, the trim, the clip's knee
+and the cut's length are choices, not measured optima.
+
+Checked (Chromium): renders of all six themes with a played chart on top, at 120 and 150 BPM (no sample over full
+scale; build quieter than verse, chorus louder; silence in the gap); three full bot rounds, the UI checks and the
+tempo sync test without errors. Not checked: how it sounds (rendered WAVs go to the owner), a real phone's
+speaker, the audio thread's load on a real phone, Safari.
 
 ### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
 Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
