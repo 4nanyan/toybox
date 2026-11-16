@@ -45,6 +45,7 @@
   // existed shows its rank
   const gradeOf = b => (b ? (b.gr ? { rank: b.gr, mark: b.gm || '' } : { rank: RANKS[rankIdx(b.rank)] || 'D', mark: '' }) : null);
   const gradeNum = g => (g ? MARKS.indexOf(g.mark || '') * 10 + rankIdx(g.rank) : -99);
+  // (a minus is stored as the hyphen '-' and shown as the minus sign, U+2212)
   const gradeText = g => (g ? g.rank + (g.mark === '+' ? '+' : g.mark === '-' ? '−' : '') : '');
   const betterGrade = (a, b) => (gradeNum(b) > gradeNum(a) ? b : a);
 
@@ -69,15 +70,21 @@
     return m ? { rank: m[1], mark: m[2] === '+' ? '+' : m[2] ? '-' : '' } : null;
   };
   const shadowText = g => { const i = g ? rankIdx(g.rank) : -1; return i < 0 ? '' : RANKS[i] + (g.mark === '+' ? '+' : g.mark === '-' ? '-' : ''); };
-  // The grade to give back: the kept one, unless the merged record's rank alone already says more (the restore
-  // keeps the better rank of the two devices)
-  const regrade = (r, kept) => { const g = betterGrade(kept, gradeOf(r)); return Object.assign({}, r, { gr: g.rank, gm: g.mark }); };
+  // The grade to give back. The kept grade is this device's own best run; the restore keeps the better rank of
+  // the two devices. A merged rank above the kept grade's rank means a better run on the other device, whose mark
+  // is not known: its rank alone is shown, unless the kept grade has a "+" (which outranks any rank). With the
+  // same rank the kept grade stands, so a "-" is not lost by restoring a backup onto the device it came from
+  const regrade = (r, kept) => {
+    const i = rankIdx(r.rank), g = kept.mark !== '+' && i > rankIdx(kept.rank) ? { rank: RANKS[i], mark: '' } : kept;
+    return Object.assign({}, r, { gr: g.rank, gm: g.mark });
+  };
   // The records of one store: objects only (a null or broken entry is no record), v2 with its grades given back
   const VIEWS = {};
   function recsOf(k) {
     const src = read(k), sh = k === BEST_KEY ? read(GRADES_KEY) : null, v = VIEWS[k];
     if (v && v.src === src && v.sh === sh) return v.recs;
-    const recs = {};
+    // (no prototype: a key such as "__proto__" in a damaged store is then a key like any other)
+    const recs = Object.create(null);
     if (isObj(src)) {
       Object.keys(src).forEach(id => {
         const r = src[id];
@@ -376,7 +383,8 @@
   // with these). Returns { course } | { course, track } | { course, track, stage } or null for anything else; a
   // stage part that is not a whole number from 1 to 99 is left out (the lobby keeps n within the pack's stages)
   function readHash(hash) {
-    const [h, sg] = String(hash === null || hash === undefined ? '' : hash).replace(/^#/, '').split('/');
+    if (typeof hash !== 'string') return null;
+    const [h, sg] = hash.replace(/^#/, '').split('/');
     if (!h) return null;
     const x = P.find(h);
     if (x) { const out = { course: x.c.id, track: x.t.id }, n = stageNum(sg); if (n) out.stage = n; return out; }
