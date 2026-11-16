@@ -50,7 +50,7 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in French only: C2 words (6 parts of 50, `sentences/src/fr-c2*.txt`, 2026-11-12) and the French lessons and notes of the shared C2 grammar and conversation parts. Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
 | `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and the goals' can lines in `shared/part-goals.js` (generated; only the level pages load them); the web fonts in `shared/fonts/` with `shared/fonts.css` (see Fonts) |
-| `arcade/` | Arcade | Rhythm rounds on the beat for every live track: stages, 60 s, all cards, lane rush; level and daily missions |
+| `arcade/` | Arcade | A club rhythm game for every live track: each stage a composed track, each word a gate that lands on the beat; four difficulties, the 1-minute mix, tonight's set; level |
 
 ## App shell (2026-11-13): tab bar, Today, Learn, Me
 
@@ -140,19 +140,13 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
 - **Learn** is its own page (`learn/`) so the tab has a URL of its own; course and level pages link back to it.
 - **Me** (`me/`): the language picker lives here (Today, Learn, Review, course and level pages and the arcade lobby
   no longer have one; the study apps keep theirs), plus everything that was at the bottom of the home page.
-- **Arcade lobby**: header with the neon ARCADE logo and the level chip (Lv and ★ n/4: the three missions and today's
-  challenge), course tabs (Latin first alphabetically, then other scripts), then **Today's challenge** and three
-  stat tiles (best rank, max combo, play days in a row from `arcade-days-v1`, seeded once from the record dates), then
-  the pack wheel and play modes as before; the lobby scrolls and the wheel keeps a fixed height. On phones the wheel
-  starts right under the stat tiles (the first pack at the top, later ones with one card above), and the course tab
-  row starts at a tab edge with the chosen tab whole (room is added at the end of the row when needed). Today's challenge:
-  one a day, the same rule for everyone (FNV-1a of the ISO date picks the kind, combo, rank or accuracy in the
-  60-second mode, and which of the player's packs: those already played, or the first pack of each course shown);
-  the difficulty is the hardest with a 60-second record on that pack; the target sits just above the player's best
-  there (combo +10% rounded to 5, at least +5; the next rank, at least B; accuracy +3 points, 70-100; defaults 40,
-  B, 75%). Worked out once a day and kept (`arcade-challenge-v1`). One-tap start; a finished 60-second run on that
-  pack and difficulty that reaches it clears it once: +600 XP toward the arcade level, a banner, fanfare and
-  confetti; the card then says CLEARED with a countdown (hh:mm:ss) to the next one at local midnight.
+- **Arcade lobby** (rebuilt 2026-11-16, see "Arcade (`arcade/`): the club game"): the neon ARCADE logo, the level
+  chip and the settings button; the six course signs; **tonight's set** (the daily challenge: one a day, the same
+  rule for everyone, on a pack the player has played, a rank or accuracy goal in the 1-minute mix just above the
+  player's best there, +600 XP, kept in `arcade-challenge-v1`, CLEARED with a countdown to local midnight) and the
+  nights in a row (`arcade-days-v1`); the deck card (the cued stage, the ladder of four difficulties as the
+  difficulty picker, its words to learn, PLAY, the 1-minute mix); the set list of the pack's stages. The packs of a
+  course are in a sheet ("the crate"), the settings in another. The lobby scrolls; the shared tab bar stays.
 
 ## Fonts (2026-11-13): served by the site
 
@@ -221,7 +215,9 @@ again at the end of the session without moving further.
   mastered list (days counted from 2026-01-01; older versions ignore it, older codes still restore);
   the home page also saves and loads `YYYY-MM-DD_toybox-backup.json` files (on the device only).
 
-**Arcade: My review boxes** (pack 00 of each language). Plays only what is in that language's review: pick
+**Arcade: My review boxes** (pack 00 of each language; written for the demo: since the rebuild of 2026-11-16 a run
+is at most 50 words drawn from the boxes that are on, the 60 seconds are the 1-minute mix, there is no all-cards
+mode, and the records rule below still holds). Plays only what is in that language's review: pick
 boxes 1-7 and graduated (empty boxes cannot be picked), 60 seconds or all cards with the estimated time.
 Cards are asked the way their own packs ask them (Chinese words and idioms, grammar blanks, sentence gaps,
 Hiragana and Hangul); conversation lines are left out (too long for the lanes). Records count only
@@ -232,7 +228,8 @@ Each pack's 60-second and all-cards buttons show the best run at the chosen diff
 difficulty; resetting a study part does not touch them). The review-box pack saves only the boxes turned off,
 so a box that fills up later is played by default.
 
-**Arcade feel.** 60-second runs race a ghost: the best run's 5-second score curve (saved with the record; an even
+**Arcade feel (the demo, until 2026-11-16; replaced by "Arcade (`arcade/`): the club game" below; kept because
+the reasons still explain later choices: themes reachable by anyone, ranks from accuracy, WCAG notes).** 60-second runs race a ghost: the best run's 5-second score curve (saved with the record; an even
 pace for older records) shows ahead/behind under the time bar, and passing the best shows NEW BEST PACE. A live
 rank (from accuracy so far) sits left of the stage; combo milestones (25, 50, 100, …) get a banner and a fanfare.
 The result screen counts the score up, stamps the rank with a sound, shows the PERFECT/GREAT/GOOD/MISS breakdown,
@@ -499,7 +496,122 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
-## Arcade (`arcade/`)
+## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
+
+Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
+gameplay, music and UI, the arcade only. The demo (one file, `arcade/arcade.js`) is gone from the tree; what it was
+and every decision made on it stay below under "Arcade: the demo" because the reasons still hold.
+
+**The idea, unchanged.** A known word comes back fast, on the beat. Two grades: a rank for the hands (S to D) and,
+on EASY only, a mark for the words (+ / −); words missed on EASY go on the list of words to learn. The player is
+the DJ of a club track made in code. The arcade is the way in, and it is loud where the learning pages are calm.
+
+**The game now.** Every stage is its own composed track and every word of the stage is a GATE: a bar across the
+four lanes that lands on a strong beat. The meaning and its four answers stand still under the judgement line (the
+order the owner played: meaning, answers, pads); the lane of the right word is tapped as the gate lands; a right
+answer is the chord stab of that bar, and the gate on the first downbeat of a DROP brings the drop in (gold gate).
+Between gates the player plays notes of the track's own lead line.
+
+| | EASY | NORMAL | HARD | EXTREME |
+|---|---|---|---|---|
+| Beats from one word to the next | 8 | 8 | 6, 6, 4 (three words in four bars) | 4 |
+| Time per word at 118 BPM | 4.07 s | 4.07 s | 3.05 / 3.05 / 2.03 s | 2.03 s |
+| Meaning and answers on screen (beats; after a wrong answer) | 7.5 (6) | 7.5 (7) | 5.5, 5.5, 3.5 (5, 5, 3) | 3.5 (3) |
+| Notes | WIDE (a bar two lanes wide: left or right thumb) | TAP, HOLD | + DOUBLE, FADE | + sixteenth pairs, HOLD pairs |
+| Presses per second, answers included (median over all stages) | 0.67 | 1.38 | 1.77 | 2.32 |
+| Note travel at speed x1 (beats) | 8 | 6 | 5 | 4 |
+| Timing windows ± ms, PERFECT / GREAT / GOOD (the demo's, kept) | 110 / 180 / 260 | 90 / 150 / 230 | 75 / 125 / 200 | 60 / 105 / 170 |
+
+- One tempo per pack for all four difficulties: the stored `bpm` slot maps to a club tempo (`CLUB_BPM` in song.js:
+  100 → 112, 105 → 116, 110 → 120, 120 → 118, 125 → 124, 130 → 122), so EASY keeps the reading time the owner played
+  (3.6 s for meaning and answers at the fastest pack) and a pack's level never sets its tempo. The demo's tempo
+  factor per difficulty (x0.8 to x1.3) is gone: harder means the word comes sooner and the hands do more.
+- EASY, the answer zone: in the last two beats before a gate nothing else falls and any tap chooses an answer
+  (a ring on its cell; a later tap moves the choice; nothing is revealed before the beat). On the beat the choice is
+  judged, so a known word is never lost to timing and mashing every lane still loses. Above EASY the answer is the
+  first tap inside the GOOD window, as in the demo.
+- After a wrong answer the meaning stays with the right word lit in gold and its reading (pinyin, kana) for two
+  beats on EASY, one above (the demo showed it for half a second). Every word once per run, as before.
+- EASY cannot fail: the meter stops at zero and the track stays thin, so the whole stage is always played and its
+  missed words reach the list. Above EASY an empty floor is FAILED (no record; "keep playing" or "end the run").
+  A stopped EASY run still notes the words it asked (a change: the demo noted nothing for a stopped run).
+- One meter, the crowd (0 to 100, starts at 50), replaces life, fever and the music's layers: right words and hits
+  raise it, misses lower it, and its zone, read once per bar, sets how much of the track plays and how bright the
+  room is. No drain over time.
+- Accuracy now weighs a word as four notes, at every difficulty, so no rank above B is reachable with the words
+  ignored; the rank lines (S 90, A 80, B 70, C 60) and the mark rule (+ all right, − under 80%) are unchanged.
+- Score out of 1,000,000 (900,000 by weighted timing, 100,000 by the longest combo), no multipliers; gold cards,
+  the FINAL stretch, fever multipliers, the ghost pace, the flick note, the all-cards mode and the three daily
+  missions are cut. Kept: the 1-minute mix per pack, tonight's set (the demo's daily challenge, rank or accuracy
+  goals, +600 XP, played at its own difficulty without changing the saved one), level and XP, the six themes and
+  their unlock rules, note speed, timing offset, calm mode, the review-box pack (a run of at most 50 words).
+- The tempo still follows the player (owner, 2026-11-14): one 4% step at a section's start, at most 8% either way,
+  up after a clean section, down after a rough one; never up on EASY; never in the mix.
+- The coach replaces the rules card: before the very first run two short played steps (wide notes; three gates
+  with digit questions), skippable, and a one-line hint the first time a new kind of note appears. The tap step
+  measures the mean tap offset and offers it; it is never set silently. Offsets saved by the demo are reset to 0
+  once (`prefs.offv`), because the output latency is now taken off before the offset.
+
+**Music.** Made from the stage's id alone (`song.js`): a form of INTRO, VERSE, BUILD and DROP (and a BREAK in later
+cycles) sized to the stage's words, the first drop on word 5 on EASY (about 24 s), the pack's key and style (house,
+disco, progressive, future, electro, trance by the stored tempo slot), the stage's own chord loops and lead line.
+Charts are cut from that lead line (`chart.js`), the same for a stage every time, so the hands can learn a stage;
+the words and the lane of the right answer are shuffled every run. Sound (`audio.js`, `synth.js`, `deck.js`): the
+audio clock is the one clock (picture and judging use the time the player hears, output latency taken off, with
+defaults where the browser reports none); one-shots are rendered once into buffers (about 0.9 s for a first song on
+the test machine) and played from there; drums, a side-chain pump, a deck filter (the brake, the door), a tempo
+echo, a baked room; everything is scheduled on the grid from a tempo map; the lead is scheduled on the grid too and
+the player's bus opens and closes with hits and misses, so it is in time at any latency; a tap itself is one very
+soft tick. Levels sit in one table (`ARC.synth.MIX`). Nothing under 110 Hz reaches a touch device unless
+"Headphones" is on. The lobby hears the cued stage's drop through the wall; PLAY opens the door.
+
+**Look.** Light on black: the owner's neon ARCADE logo and course signs (kept as drawn, written in light with
+their notes), flat black surfaces with one hairline, two deck colours everywhere (left thumb, right thumb), gold
+for PERFECT, S, the + and the drop. The lobby is one deck card (the cued stage, the ladder of four difficulties as
+the difficulty picker, the words to learn of that stage with their link, PLAY) over the set list, with tonight's
+set above and the packs in a sheet. The round's field is the highway in perspective on two canvases; a frame
+writes nothing to the DOM. The result puts the grade first, then the words to learn with "Learn these N".
+
+**Three readings of earlier rules, each with a way back.** (1) Composed songs and fixed charts were an idea on
+hold "until the owner says so" (2026-11-14); the request to rebuild gameplay and music is read as that word.
+Way back: `seedMode: 'run'` in `ARC.chart.build` gives a new chart every run. (2) "The round's song shares
+nothing with the lobby's loop" (2026-11-16) was said of a round that still had the lobby loop under it; there is
+no lobby loop any more, the lobby previews the round's own track. Way back: `ARC.deck.LOBBY_PREVIEW = false`.
+(3) The flick note is cut (a swipe up at the bottom of an iPhone is the system's gesture, and it was the one note
+asking for a second kind of movement). Way back: none in the code; it would be built again.
+
+**Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
+`ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's
+content plumbing, carried over and checked equal against a dump of the demo for all 15,018 rows in six languages),
+`save.js` (records, grades, XP, tonight's set, play days, themes, hashes), `song.js`, `chart.js`, `audio.js`,
+`synth.js`, `deck.js`, `field.js`, `game.js`, `lobby.js`, `result.js`, `main.js`; styles `arcade.css` (tokens and
+shared parts), `lobby.css`, `round.css`, `result.css`; texts `i18n.js`. The track list is in `packs.js`
+(`ALL_COURSES`); `V_SENT`, `V_ZH` and the `PACK_SIZES` block stay in the page. Tools: `tools/build_packs.js`
+(as before, now reading packs.js), `tools/check_charts.js` (every stage at every difficulty and every mix: 1,700
+charts; the two-thumb rules, the form, the densities, a digest; run it when song.js or chart.js changes),
+`tools/listen.html` (renders any stage's track to a WAV: the page for ears).
+
+**Saved data.** Same keys and formats. Runs of this game are written under new modes in `arcade-best-v2` (stage n
+`s<n>d`, the mix `rushd`): a new score scale gets its own keys, as on 2026-11-11. The ladder, cleared counts,
+themes, stats, tonight's candidates and the Today tile read the demo's `s<n>r`, `s<n>`, `rush`, `allr` and v1 as
+well, so a + or an S won in the demo stays; best scores compare this game's records only. New keys, arcade only:
+`arcade-last-v1` (the last cue), `arcade-coach-v1`, `arcade-grades-v1` (a copy of each record's grade, so a +
+survives the home page's backup merge, which drops `gr` and `gm`). `arcade-daily-v1` and `arcade-rush-intro-v3`
+are no longer written. Known and left as it is: both generations of records travel in the backup link, so it grows
+for long-time players; the list of words to learn is still not in the backup.
+
+**Agreed earlier, built here.** A stage without a + offers its words to learn from the lobby (the deck card and
+the set list), and coming back from the study app with the list empty says so.
+
+**Next.** The encore (missed words asked once more after the last drop, outside the count); a "words only" way to
+play for screen readers and switches; more than one kit; the list of words to learn on Today and in the backup;
+response time per word.
+
+## Arcade: the demo (one file, `arcade/arcade.js`, until 2026-11-16; replaced, kept as history)
+
+Everything from here to "Arcade as the centre" describes the demo as it was built and changed. The file is gone
+(the last commit that has it is the one before the rebuild); the owner's reactions and the play-test rules in these
+sections are the reasons behind the rules the rebuilt game keeps.
 
 A rhythm-game mode on top of the same content, linked from the home page and each course page
 (`arcade/#chinese`, `arcade/#hsk3`). Lobby: course tabs by endonym, an angled track wheel (drag,
@@ -826,8 +938,10 @@ scale; build quieter than verse, chorus louder; silence in the gap); three full 
 tempo sync test without errors. Not checked: how it sounds (rendered WAVs go to the owner), a real phone's
 speaker, the audio thread's load on a real phone, Safari.
 
-### Songs and fixed charts (idea, on hold since 2026-11-14, UTC)
-Kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
+### Songs and fixed charts (idea of 2026-11-14, UTC; built in the rebuild of 2026-11-16)
+Steps 1 to 3 below were built with the rebuild (the owner's request to transform gameplay and music is read as
+the go-ahead; the way back is one constant, see "Three readings" in the club game's section). The text of the
+idea, as it stood: kept as an idea until the arcade's note rules settle; not to be built before the owner says so. Like a classic rhythm
 game, a stage would play the same pattern every time, so practice pays off:
 1. Fixed chart: the note generator seeded by the stage id, so a stage always lays out the same notes (no data stored).
    The words on question bars stay shuffled, so the hands learn the pattern, not the answers. 60-second mode stays random.
@@ -1070,6 +1184,9 @@ Order of work: Chinese example sentences, then the Chinese level test, then the 
 reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Korean; then English and French.
 
 ## Arcade as the centre: two grades, the word mark (2026-11-15, UTC; step 1 live)
+Carried into the rebuilt game of 2026-11-16 with these changes: a word weighs four notes in the accuracy at every
+difficulty; EASY cannot fail; a stopped EASY run notes the words it asked; records of the new game use the modes
+`s<n>d` and `rushd`; "Next" below is partly built (words to learn offered from the lobby).
 Owner's direction: the arcade is what this app has that others do not, so it becomes the main way in. Words known
 there count; only words missed there go to the learning mode; a stage not beaten should make one want to learn its
 words. Later, with many users, a community.
