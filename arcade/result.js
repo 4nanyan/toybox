@@ -91,7 +91,7 @@
     const diff = `<span class="rs-diff signal">${esc(run.diff || '')}</span>`;
     return `<header class="rs-head">
       <p class="rs-pack label">${title ? `<span>${esc(pack)}</span>` : ''}${diff}</p>
-      <h2 class="rs-title" id="rs-title">${esc(title || pack)}</h2>
+      <h1 class="rs-title" id="rs-title">${esc(title || pack)}</h1>
     </header>`;
   }
   function verdictHtml() {
@@ -206,8 +206,11 @@
     if (S.easy && S.items.length && wl()) return 'learn';
     if (run.stopped || run.failed || run.mode !== 'stage') return 'again';
     if (S.easy && run.mark !== '+' && !S.learned) return 'again';
+    // (the review boxes are one stage with no set list: again, whatever the grade)
+    if (mine()) return 'again';
     return S.next ? 'next' : 'list';
   }
+  const mine = () => !!(S.run.kind === 'mine' || (S.run.t && S.run.t.kind === 'mine'));
   function actionsHtml() {
     const kind = primaryKind(), A = wl();
     const key = k => `<kbd class="rs-key" aria-hidden="true">${k}</kbd>`;
@@ -227,7 +230,9 @@
     const second = [];
     if (kind !== 'again') second.push(`<button type="button" class="btn" data-act="again">${esc(T.rsAgain)}${key('SPACE')}</button>`);
     if (kind !== 'next' && S.next) second.push(`<button type="button" class="btn" data-act="next">${esc(T.rsNext)}</button>`);
-    if (kind !== 'list') second.push(`<button type="button" class="btn" data-act="list">${esc(T.rsList)}${key('ESC')}</button>`);
+    // (the way back is named by the screen it leads to: the set list, or the review boxes' own deck)
+    const back = mine() && S.run.c ? ARC.packs.trackName(S.run.c, S.run.t, true) || T.rsList : T.rsList;
+    if (kind !== 'list') second.push(`<button type="button" class="btn" data-act="list">${esc(back)}${key('ESC')}</button>`);
     return `${primary}<div class="rs-second">${second.join('')}</div>`;
   }
   function html() {
@@ -334,16 +339,18 @@
     if (!sg) { toList(); return; }
     leave();
     try { if (ARC.save && ARC.save.setLast) ARC.save.setLast({ c: run.c.id, t: run.t.id, s: sg.n }); } catch (e) {}
+    // (and the address: a reload, or a phone reopening the tab, goes by it and would cue the stage before)
+    try { history.replaceState(null, '', ARC.save.hashOf({ track: run.t.id, stage: sg.n }) || location.pathname + location.search); } catch (e) {}
     start({ c: run.c, t: run.t, stage: sg.n, mode: 'stage', diff: run.diff, tonight: false });
   }
   // Back to the set list. Only a stage run says where: a 1-minute mix and tonight's set are played beside the
   // set list (tonight's set even on another pack or course), so the lobby keeps the stage it had cued (null)
   function toList() {
-    const { run } = S;
+    const { run } = S, learned = !!S.learned;
     leave();
     ui('back');
     const view = run.mode === 'stage' && run.stage > 0 && run.c && run.t ? { course: run.c.id, track: run.t.id, stage: run.stage } : null;
-    if (ARC.lobby && typeof ARC.lobby.show === 'function') ARC.lobby.show(view); else ARC.screen('lobby');
+    if (ARC.lobby && typeof ARC.lobby.show === 'function') ARC.lobby.show(view, { learned }); else ARC.screen('lobby');
   }
   // "I know this one": the word comes off the list; its row leaves; the count and the buttons follow
   function drop(id, btn) {
