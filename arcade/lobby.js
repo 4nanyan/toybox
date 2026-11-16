@@ -53,6 +53,8 @@
     return { text, lang: own ? '' : 'en' };
   }
   const langAttr = l => (l ? ` lang="${l}"` : '');
+  // A difficulty not played yet shows its letter on a pip (X for EXTREME: E is EASY)
+  const DIFF_LETTER = { EASY: 'E', NORMAL: 'N', HARD: 'H', EXTREME: 'X' };
   const gradeHtml = g => `${g.rank}${g.mark === '+' ? '<sup class="mk plus">+</sup>' : g.mark === '-' ? '<sup class="mk minus">−</sup>' : ''}`;
   const gradeSay = g => (g ? `${g.rank}${g.mark === '+' ? ` ${T.lbPlus}` : g.mark === '-' ? ` ${T.lbMinus}` : ''}` : T.lbNotPlayed);
   // A redraw replaces the markup: whatever had the focus gets it back (by id or data-k), so keys keep working
@@ -402,7 +404,7 @@
     return `<li><button type="button" class="lb-st" data-n="${sg.n}" data-k="s-${sg.n}" aria-current="${sg.n === cur.n}">
       <span class="lb-st-no num">${two(sg.n)}</span>
       <span class="lb-st-tx"><span class="lb-st-nm"${langAttr(nm.lang)}>${esc(nm.text)}</span><span class="lb-st-sz">${esc(T.lbWords(sg.size))}</span></span>
-      <span class="lb-pips" role="img" aria-label="${esc(DIFF_IDS.map(d => `${d} ${gradeSay(lad[d])}`).join(', '))}">${DIFF_IDS.map(d => (lad[d] ? `<i class="lb-pip on r-${lad[d].rank}">${gradeHtml(lad[d])}</i>` : `<i class="lb-pip">${d[0]}</i>`)).join('')}</span>
+      <span class="lb-pips" role="img" aria-label="${esc(DIFF_IDS.map(d => `${d} ${gradeSay(lad[d])}`).join(', '))}">${DIFF_IDS.map(d => (lad[d] ? `<i class="lb-pip on r-${lad[d].rank}">${gradeHtml(lad[d])}</i>` : `<i class="lb-pip">${DIFF_LETTER[d]}</i>`)).join('')}</span>
       ${words ? `<span class="lb-st-ln"><span aria-hidden="true">${words}</span><span class="sr">${esc(wl(words))}</span></span>` : ''}
     </button></li>`;
   }

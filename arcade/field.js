@@ -22,6 +22,8 @@
   const HAZE = 0.2;
   // A lane change of a FADE takes half a beat, centred on the beat it happens at (the judging has its own grace)
   const BEND = 0.25;
+  // How far up its lane the beam of a PERFECT reaches (share of the travel)
+  const BEAM_U = 0.32;
   const SECTIONS = ['intro', 'verse', 'build', 'drop', 'break'];
   const BUILD = 2, DROP = 3;
   // Brightness of the floor: by the crowd zone (0 COLD .. 3 PEAK) and by the section of the song
@@ -105,13 +107,14 @@
 
   // A note: a tube of its deck's colour with a white-hot core. Grey: what is left of a missed one
   const GLOW = 14;
-  function tube(list, w, h, col, grey) {
+  function tube(list, w, h, col, grey, solid) {
     return spr(list, w + 2 * GLOW, h + 2 * GLOW, x => {
-      const l = GLOW, t = GLOW, r = h / 2, rim = Math.max(3, h * 0.17);
-      if (!grey) glowOn(x, col, 11);
+      const l = GLOW, t = GLOW, r = h / 2, rim = Math.max(3.5, h * 0.23);
+      if (!grey) glowOn(x, col, 12);
       x.fillStyle = col; rr(x, l, t, w, h, r); x.fill();
       if (!grey) x.fill();
       glowOff(x);
+      if (solid) return;
       x.fillStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff';
       rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
     });
@@ -132,12 +135,29 @@
   }
   // A soft light on the line, one lane wide (stretched for a deck note or a gate)
   function flash(list, col) {
-    const w = g.lw + 16, h = 72;
+    const w = g.lw + 16, h = 56;
     return spr(list, w, h, x => {
       x.translate(w / 2, h / 2); x.scale(w / h, 1);
       const gr = x.createRadialGradient(0, 0, 0, 0, 0, h / 2);
-      gr.addColorStop(0, rgba(col, 0.95)); gr.addColorStop(0.35, rgba(col, 0.45)); gr.addColorStop(1, rgba(col, 0));
+      gr.addColorStop(0, rgba(col, 0.85)); gr.addColorStop(0.3, rgba(col, 0.4)); gr.addColorStop(1, rgba(col, 0));
       x.fillStyle = gr; x.fillRect(-h / 2, -h / 2, h, h);
+    });
+  }
+  // The ray a PERFECT sends up its lane: brightest along its middle, thinning out upward, and narrowing as the
+  // lane does (painted in strips, once). A frame only leans it over to its lane's slant
+  function beam(list, col) {
+    const w = g.lw, h = Math.ceil(g.ly - ry(sc(BEAM_U))), s1 = sc(BEAM_U);
+    return spr(list, w, h, x => {
+      const gr = x.createLinearGradient(0, 0, w, 0);
+      gr.addColorStop(0.04, rgba(col, 0)); gr.addColorStop(0.3, rgba(col, 0.3)); gr.addColorStop(0.5, rgba(col, 0.75)); gr.addColorStop(0.7, rgba(col, 0.3)); gr.addColorStop(0.96, rgba(col, 0));
+      x.fillStyle = gr;
+      for (let y = 0; y < h; y++) {
+        const t = 1 - y / h, z = 1 + (s1 - 1) * t;
+        x.globalAlpha = (1 - t) * (1 - t);
+        x.save(); x.translate(w / 2, 0); x.scale(z, 1); x.translate(-w / 2, 0);
+        x.fillRect(0, y, w, 1.5);
+        x.restore();
+      }
     });
   }
   // The light where a held ribbon meets the line
@@ -208,11 +228,12 @@
     S.gateDrop = bar(nl, Math.round(hg * 1.8), C.gold, C.gold, true);
     S.gateGrey = bar(nl, hg, C.grey, null, true);
     // The part of a gate over the lane chosen on EASY: lit in that lane's colour
-    S.lit = [tube(nl, g.lw - 6, hg + 8, C.a), tube(nl, g.lw - 6, hg + 8, C.b)];
+    S.lit = [tube(nl, g.lw - 6, hg + 6, C.a, false, true), tube(nl, g.lw - 6, hg + 6, C.b, false, true)];
     S.end = bar(nl, hg + 6, '#ffffff', rgba(C.text, 0.9), false);
     S.endGrey = bar(nl, hg + 6, C.grey, null, false);
     S.flash = [flash(nl, C.gold), flash(nl, C.a), flash(nl, C.good), flash(nl, C.miss), flash(nl, '#ffffff')];
     S.puck = [puck(nl, C.a), puck(nl, C.b)];
+    S.beam = beam(nl, C.gold);
     S.notes = bake(nl);
 
     const lab = { track: 0.16 };
@@ -251,15 +272,13 @@
     // A ribbon takes its colour from where it is: left of the seam deck A, right of it deck B
     GR.deck = cx.createLinearGradient(g.mx - 3, 0, g.mx + 3, 0);
     GR.deck.addColorStop(0, C.a); GR.deck.addColorStop(1, C.b);
-    GR.beam = v(g.ly, ry(sc(0.45)), rgba(C.gold, 0.5), rgba(C.gold, 0));
     GR.tint = v(g.ly, ry(sc(0.2)), rgba(C.miss, 0.6), rgba(C.miss, 0));
     // Rubbed out of the moving layer at the far end, so everything arrives out of the dark
     GR.haze = v(ry(sc(1)), ry(sc(1 - HAZE)), 'rgba(0, 0, 0, 1)', 'rgba(0, 0, 0, 0)');
-    // Lasers thin out with distance from where they start, at the two far corners of the road
-    const reach = Math.max(g.w * 0.62, 200);
+    // Lasers start at the two far corners of the road and are gone by the edge of the column
     GR.laser = [C.a, C.b, C.gold, C.gold].map((col, i) => {
-      const ox = px(i & 1 ? 4 : 0, FAR), gr = cx.createRadialGradient(ox, g.fy, 0, ox, g.fy, reach);
-      gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(0.08, rgba(col, 1)); gr.addColorStop(1, rgba(col, 0));
+      const gr = cx.createLinearGradient(px(i & 1 ? 4 : 0, FAR), 0, i & 1 ? g.w : 0, 0);
+      gr.addColorStop(0, rgba(col, 0)); gr.addColorStop(0.1, rgba(col, 1)); gr.addColorStop(0.55, rgba(col, 0.55)); gr.addColorStop(1, rgba(col, 0));
       return gr;
     });
     GR.railA = v(g.fy, g.ly, rgba(C.a, 0), rgba(C.a, 1));
@@ -278,7 +297,7 @@
     x.fillStyle = C.bg; x.fillRect(0, 0, g.w, g.h);
     // The floor: black lifted a little, each deck's half faintly in its colour (more with the crowd)
     quad(0, 4); x.fillStyle = 'rgba(255, 255, 255, 0.028)'; x.fill();
-    const tint = Math.min(0.3, 0.15 * light);
+    const tint = Math.min(0.21, 0.15 * light);
     quad(0, 2); x.fillStyle = v(rgba(ca, tint * 0.25), rgba(ca, tint)); x.fill();
     quad(2, 4); x.fillStyle = v(rgba(cb, tint * 0.25), rgba(cb, tint)); x.fill();
     // Lane dividers to the vanishing point; the seam between the two decks (the two thumbs) is the bright one
@@ -309,16 +328,16 @@
     for (let i = 0; i < 4; i++) {
       const col = i < 2 ? ca : cb;
       rr(x, px(i + 0.5, 1) - g.nw / 2, near - g.nh / 2, g.nw, g.nh, g.nh / 2);
-      x.fillStyle = rgba(col, 0.07); x.fill();
-      x.lineWidth = 1.25; x.strokeStyle = rgba(col, 0.42); x.stroke();
+      x.fillStyle = rgba(col, 0.09); x.fill();
+      x.lineWidth = 1; x.strokeStyle = rgba(col, 0.3); x.stroke();
     }
     // The judgement line: a white tube that never moves, lit by each deck from its side
     const l = px(0, 1) - 3, r = px(4, 1) + 3;
     x.lineCap = 'round';
-    const half = (x0, x1, col) => { glowOn(x, col, 12); x.strokeStyle = col; x.lineWidth = 4; x.beginPath(); x.moveTo(x0, near); x.lineTo(x1, near); x.stroke(); x.stroke(); };
+    const half = (x0, x1, col) => { glowOn(x, col, 14); x.strokeStyle = col; x.lineWidth = 5; x.beginPath(); x.moveTo(x0, near); x.lineTo(x1, near); x.stroke(); x.stroke(); x.stroke(); };
     half(l, g.mx, ca); half(g.mx, r, cb);
     glowOff(x);
-    x.strokeStyle = '#ffffff'; x.lineWidth = 3; x.beginPath(); x.moveTo(l, near); x.lineTo(r, near); x.stroke();
+    x.strokeStyle = '#ffffff'; x.lineWidth = 3.5; x.beginPath(); x.moveTo(l, near); x.lineTo(r, near); x.stroke();
     x.lineCap = 'butt';
   }
 
@@ -373,7 +392,7 @@
   // Frames are judged against the fastest frame of the same two seconds, so a steady slower rate (30 frames a
   // second in a phone's low power mode) is not late. Quality comes back after a calm stretch, and waits twice as
   // long each time that turns out to have been too early.
-  const DT = new Float32Array(256), st = { fps: 0, late: 0, scale: 1 };
+  const DT = new Float32Array(256), st = { fps: 0, late: 0, scale: 1, draws: 0 };
   let wN = 0, wSum = 0, calmRuns = 0, calmNeed = 5, sinceUp = 99;
   function watch(dt) {
     DT[wN++] = dt; wSum += dt;
@@ -593,11 +612,11 @@
       for (let j = 0; j < n; j++) {
         // One sweep a bar, each laser on its own part of the fan, the two sides mirrored
         const sw = 0.5 + 0.5 * Math.sin(ph + j * 2.2), fan = (j + 0.15 + 0.7 * sw) / 3;
-        const a = a0 + (a1 - a0) * (burst ? fan + (1 - fan) * 0.25 * burst * (j - 1) : fan);
+        const a = a0 + (a1 - a0) * fan;
         x.strokeStyle = GR.laser[j === 2 ? 2 + side : side];
         x.beginPath(); x.moveTo(ox, oy); x.lineTo(ox + dir * Math.sin(a) * R, oy + Math.cos(a) * R);
-        x.globalAlpha = 0.16 * power; x.lineWidth = 6; x.stroke();
-        x.globalAlpha = 0.7 * power; x.lineWidth = 1.5; x.stroke();
+        x.globalAlpha = 0.13 * power; x.lineWidth = 11; x.stroke();
+        x.globalAlpha = 0.85 * power; x.lineWidth = 1.75; x.stroke();
       }
     }
     x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
@@ -618,9 +637,12 @@
         x.globalAlpha = f; x.strokeStyle = COL[eC[i]]; x.lineWidth = 1 + 3 * f;
         x.beginPath(); x.ellipse(px(X, 1), g.ly, rx, rx * eD[i], 0, 0, 6.2832); x.stroke();
       } else if (kind === BEAM) {
-        const hw = eA[i] * 0.46, s1 = sc(0.45);
-        x.globalAlpha = f; x.fillStyle = GR.beam;
-        x.beginPath(); x.moveTo(px(X - hw, 1), g.ly); x.lineTo(px(X + hw, 1), g.ly); x.lineTo(px(X + hw, s1), ry(s1)); x.lineTo(px(X - hw, s1), ry(s1)); x.closePath(); x.fill();
+        // The ray leans the way its lane does (a shear about the line)
+        const sp = S.beam, k = g.k, s1 = sc(BEAM_U), y1 = ry(s1), lean = (px(X, s1) - px(X, 1)) / (y1 - g.ly), w = sp.w * eA[i];
+        x.globalAlpha = f;
+        x.setTransform(k, 0, lean * k, k, -lean * g.ly * k, 0);
+        x.drawImage(sp.c, sp.sx, sp.sy, sp.sw, sp.sh, px(X, 1) - w / 2, y1, w, g.ly - y1); draws++;
+        x.setTransform(k, 0, 0, k, 0, 0);
       } else if (kind === TINT) {
         const hw = eA[i] * 0.5, s1 = sc(0.2);
         x.globalAlpha = eB[i] * f; x.fillStyle = GR.tint;
@@ -658,7 +680,7 @@
         const sp = S.grade[eC[i]], rise = calm ? 0 : 8 * (1 - f * f * f);
         blit(sp, px(eX[i], 1), g.ly - g.nh / 2 - 7 - sp.cap / 2 - rise, 1, 1);
       } else if (kind === DASH) {
-        const w = Math.round(g.lw * 0.36 * eB[i]), y = g.ly + eA[i] * 8;
+        const w = Math.round(g.lw * 0.36 * eB[i]), y = g.ly + eA[i] * 6.5;
         x.fillStyle = INK; x.fillRect(snap(px(eX[i], 1) - w / 2) - 1, snap(y - 2.5), w + 2, 5);
         x.fillStyle = COL[eC[i]]; x.fillRect(snap(px(eX[i], 1) - w / 2), snap(y - 1.5), w, 3);
       } else {
@@ -775,7 +797,8 @@
     const age = T - mT;
     if (age >= mLife) { mKind = 0; return; }
     const out = mLife - age < 260 ? (mLife - age) / 260 : 1, k = age / 150;
-    const s = calm || k >= 1 ? 1 : 0.72 + 0.28 * k * (2 - k), y = g.fy + g.len * 0.15;
+    // (on the horizon: what is under it has only just come out of the dark and is not read yet)
+    const s = calm || k >= 1 ? 1 : 0.72 + 0.28 * k * (2 - k), y = g.fy + 6 + S.drop.cap / 2;
     x.globalAlpha = out * (calm || k >= 1 ? 1 : k);
     if (mKind === 1) blit(S.drop, g.mx, y, s, s);
     else if (mKind === 2) blit(S.fc, g.mx, y, s, s);
@@ -785,12 +808,13 @@
       const set = S.pitchN, pct = Math.abs(mStep) * 4, sign = mStep > 0 ? set.g[PLUS] : mStep < 0 ? set.g[MINUS] : null;
       const nw = digitsOf(pct) * set.adv + set.g[PCT].adv + (sign ? sign.adv : 0), gap = S.pitch.cap * 0.45;
       let X = g.mx - (S.pitch.tw + gap + nw) / 2;
-      const top = y - S.pitch.cap / 2;
+      const top = g.fy + 4;
       text(S.pitch, X, top, 1); X += S.pitch.tw + gap;
       if (sign) { text(sign, X, top, 1); X += sign.adv; }
-      text(set.g[PCT], num(set, pct, X + digitsOf(pct) * set.adv, top, 1, 1) + digitsOf(pct) * set.adv, top, 1);
+      X += digitsOf(pct) * set.adv; num(set, pct, X, top, 1, 1);
+      text(set.g[PCT], X, top, 1);
       if (mBpm) {
-        const bs = S.bpmN, bw = digitsOf(mBpm) * bs.adv + 5 + S.bpm.tw, by = top + S.pitch.cap + 12;
+        const bs = S.bpmN, bw = digitsOf(mBpm) * bs.adv + 5 + S.bpm.tw, by = top + S.pitch.cap + 10;
         const bl = g.mx - bw / 2;
         num(bs, mBpm, bl + digitsOf(mBpm) * bs.adv, by, 1, 1);
         text(S.bpm, bl + digitsOf(mBpm) * bs.adv + 5, by + bs.cap - S.bpm.cap, 1);
@@ -817,7 +841,7 @@
       const b = j / m, u = (b - beat) / travel;
       if (u >= 1) break;
       const s = sc(u), bar = b % 4 === 0, h = bar ? Math.max(1, 2.5 * s) : Math.max(1 / k, s);
-      x.globalAlpha = bar ? 0.6 : b % 1 === 0 ? 0.17 : 0.1;
+      x.globalAlpha = bar ? 0.62 : b % 1 === 0 ? 0.11 : 0.07;
       x.fillStyle = bar && !grey ? C.neon : '#ffffff';
       x.fillRect(px(0, s), snap(py(s) - h / 2), 4 * g.lw * s, h);
     }
@@ -888,7 +912,7 @@
         x.globalCompositeOperation = 'lighter'; x.globalAlpha = f;
         blit(wide ? S.wide[n.deck] : S.tap[n.deck], px(X, s), py(s), z, z);
         x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
-      } else if (long && (state === 3 || state === 1)) {
+      } else if (long && (state === 3 || state === 1) && beat < n.beat + n.len) {
         // Held: a light rides the line where the ribbon is being eaten
         const Xn = laneX(n, Math.max(0, beat - n.beat)), z = calm ? 1 : 1 + 0.07 * Math.sin(beat * 6.2832);
         blit(S.puck[Xn < 2 ? 0 : 1], px(Xn, 1), g.ly, z, z);
