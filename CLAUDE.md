@@ -50,6 +50,16 @@ This repository is public. Never put personal or sensitive information in it:
   missed there on EASY go on the list of words to learn (`ToyboxApp.learn`, shared/app.js); only those are
   taught (a study app opened with `?learn=1`) and only what is mastered there enters the review. A new study app
   must honour `?learn=1` the way chinese/study and sentences do.
+- The arcade is a club rhythm game (rebuilt 2026-11-16; design, numbers and the play-test rules it keeps are in
+  ROADMAP.md under "Arcade (`arcade/`): the club game"): every stage is a track composed in code, every word a gate
+  that lands on the beat, the player the DJ. It is a set of files under arcade/ (core, packs, save, song, chart,
+  audio, synth, deck, field, game, lobby, result, main, four stylesheets, i18n.js), each adding one entry to the
+  global `ARC`; arcade/index.html loads them all with ONE `?v=`: bump every one together. Saved keys and formats,
+  hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Run
+  `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
+  never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
+  read around every word); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
+  sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
