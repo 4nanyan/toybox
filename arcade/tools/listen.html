@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Arcade: listen to a stage's track</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; padding: 16px; max-width: 760px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; }
+  p { margin: 6px 0 12px; }
+  form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 16px; }
+  label { display: grid; gap: 2px; font-size: 0.875rem; }
+  select, button { font: inherit; min-height: 44px; padding: 6px 10px; }
+  .check { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+  .check input { width: 22px; height: 22px; }
+  .go { grid-column: 1 / -1; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  audio { width: 100%; margin: 12px 0 4px; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 4px 10px 4px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+  td.n, th.n { text-align: right; }
+  .note { font-size: 0.875rem; opacity: 0.8; }
+  #status { min-height: 1.5em; }
+</style>
+</head>
+<body>
+<h1>Arcade: listen to a stage's track</h1>
+<p class="note">A page for ears. It builds the song and chart of a stage with the arcade's own code, lets a simulated player
+play it, renders the sound offline (nothing is sent anywhere) and gives it back as a WAV with its levels.
+Every level of the mix is one line of <code>MIX</code> in <code>arcade/synth.js</code>.</p>
+
+<form id="f">
+  <label>Course <select id="course"></select></label>
+  <label>Pack <select id="pack"></select></label>
+  <label>Stage <select id="stage"></select></label>
+  <label>Difficulty <select id="diff"></select></label>
+  <label>Theme (the player's lead) <select id="theme"></select></label>
+  <label>Player <select id="play">
+    <option value="perfect">perfect: every note and word right</option>
+    <option value="none">no input: everything missed</option>
+    <option value="some">some misses</option>
+  </select></label>
+  <label>Listen to <select id="only">
+    <option value="">everything</option>
+    <option value="kick,clap,snare,hat,ohat,ride,crash,impact">drums only</option>
+    <option value="bass">bass only</option>
+    <option value="stab,pad,arp">chords only</option>
+    <option value="hook">the track's own tune (tape layer) only</option>
+    <option value="lead,touch,word">the player's sounds only</option>
+    <option value="kick,clap,snare,hat,ohat,ride,crash,impact,bass,stab,pad,arp,riser,sweep,hook">the track without the player</option>
+  </select></label>
+  <label>Length <select id="len">
+    <option value="60">the first 60 seconds</option>
+    <option value="0">the whole track</option>
+  </select></label>
+  <label class="check"><input type="checkbox" id="phone"> Phone speaker (nothing under 110 Hz)</label>
+  <label class="check"><input type="checkbox" id="door"> Start behind the lobby's door (it opens over the first bar)</label>
+  <div class="go">
+    <button type="submit" id="render" disabled>Render</button>
+    <span id="status" role="status">Loading the arcade's scripts…</span>
+  </div>
+</form>
+
+<div id="out" hidden>
+  <audio id="player" controls></audio>
+  <p><a id="save" download>Download the WAV</a></p>
+  <p id="info"></p>
+  <table>
+    <thead><tr><th>Section</th><th class="n">from</th><th class="n">to</th><th class="n">peak</th><th class="n">RMS</th><th class="n">RMS dBFS</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="note" id="foot"></p>
+</div>
+
+<script>
+// The arcade's files are loaded at the build the arcade page itself names (its ?v=), so this page never needs a
+// version bump of its own; the stage sizes come from the same page (the PACK_SIZES block), as tools/build_packs.js
+// and tools/check_charts.js read them.
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const say = text => { $('status').textContent = text; };
+  const FILES = ['i18n.js', 'core.js', 'packs.js', 'song.js', 'chart.js', 'audio.js', 'synth.js', 'deck.js'];
+  const load = src => new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = src; s.onload = res; s.onerror = () => rej(new Error('could not load ' + src));
+    document.head.appendChild(s);
+  });
+  const opt = (sel, value, text) => { const o = document.createElement('option'); o.value = value; o.textContent = text; sel.appendChild(o); };
+  const fill = (sel, list) => { sel.textContent = ''; list.forEach(([v, t]) => opt(sel, v, t)); };
+  const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+  const today = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
+
+  let ARC = null, url = '';
+  async function boot() {
+    const html = await (await fetch('../index.html', { cache: 'no-store' })).text();
+    const v = (/core\.js\?v=([^"'&]+)/.exec(html) || [])[1] || '';
+    const block = /PACK_SIZES:START[\s\S]*?const PACK_SIZES = (\{[\s\S]*?\});[\s\S]*?PACK_SIZES:END/.exec(html);
+    // (a JavaScript object of quoted names and number lists: read as JSON)
+    window.PACK_SIZES = block ? JSON.parse(block[1].replace(/'/g, '"').replace(/,(\s*[}\]])/g, '$1')) : {};
+    for (const f of FILES) await load('../' + f + (v ? '?v=' + v : ''));
+    ARC = window.ARC;
+    const P = ARC.packs, courses = P.COURSES.map(c => ({ c, tracks: c.tracks.filter(t => P.playable(t) && t.kind !== 'mine' && P.stages(c, t)) })).filter(x => x.tracks.length);
+    fill($('course'), courses.map((x, i) => [i, x.c.name]));
+    fill($('diff'), ARC.DIFF_IDS.map(d => [d, d]));
+    fill($('theme'), Object.keys(ARC.synth.TIMBRES).map(t => [t, t]));
+    const packs = () => courses[$('course').value].tracks;
+    const setPacks = () => { fill($('pack'), packs().map((t, i) => [i, `${(t.name && t.name.en) || t.id} (${ARC.song.CLUB_BPM[t.bpm] || 120} BPM, ${ARC.song.STYLE_OF[t.bpm] || 'progressive'})`])); setStages(); };
+    const setStages = () => {
+      const x = courses[$('course').value], t = packs()[$('pack').value];
+      fill($('stage'), P.stages(x.c, t).map(sg => [sg.n, `${sg.n} · ${sg.size} words`]).concat([['mix', '1-minute mix']]));
+    };
+    $('course').onchange = setPacks; $('pack').onchange = setStages;
+    // (opens on HSK 1: Chinese is the course done in full)
+    const zh = courses.findIndex(x => x.c.id === 'chinese');
+    if (zh >= 0) $('course').value = zh;
+    setPacks();
+    const h1 = packs().findIndex(t => t.id === 'hsk1');
+    if (h1 >= 0) { $('pack').value = h1; setStages(); }
+    $('f').onsubmit = e => { e.preventDefault(); render(courses).catch(err => { say('Failed: ' + (err && err.message || err)); $('render').disabled = false; }); };
+    $('render').disabled = false;
+    say(window.OfflineAudioContext || window.webkitOfflineAudioContext ? 'Ready.' : 'This browser cannot render sound offline.');
+  }
+
+  async function render(courses) {
+    const x = courses[$('course').value], t = x.tracks[$('pack').value], diff = $('diff').value, mix = $('stage').value === 'mix';
+    const sg = mix ? null : ARC.packs.stages(x.c, t).find(s => String(s.n) === $('stage').value);
+    const song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : sg.n, words: mix ? ARC.song.mixWords(diff) : sg.size, diff, bpmSlot: t.bpm, mix, date: today() });
+    const chart = ARC.chart.build(song);
+    const whole = $('len').value === '0', seconds = whole ? song.duration(-2) + 3 : 60;
+    // ('bar': the deck's own bar-line work, the bass filter of a cold room and the silent beat of a build)
+    const only = $('only').value ? $('only').value.split(',').concat(['bar']) : null;
+    $('render').disabled = true;
+    say(`Rendering ${whole ? 'the whole track' : '60 seconds'}…`);
+    await new Promise(r => setTimeout(r, 30));
+    const t0 = performance.now();
+    const buf = await ARC.deck.renderOffline({ song, chart, play: $('play').value, seconds, theme: $('theme').value, phone: $('phone').checked, door: $('door').checked, only });
+    const ms = performance.now() - t0, last = ARC.deck.renderOffline.last, sr = buf.sampleRate;
+    // Peak over both channels and RMS (power mean of both) of a stretch
+    const stats = (a, b) => {
+      const i0 = Math.max(0, Math.round(a * sr)), i1 = Math.min(buf.length, Math.round(b * sr));
+      let peak = 0, sq = 0;
+      for (let c = 0; c < buf.numberOfChannels; c++) { const d = buf.getChannelData(c); for (let i = i0; i < i1; i++) { const v = Math.abs(d[i]); if (v > peak) peak = v; sq += v * v; } }
+      const rms = Math.sqrt(sq / Math.max(1, (i1 - i0) * buf.numberOfChannels));
+      return { peak, rms, db: 20 * Math.log10(rms || 1e-9) };
+    };
+    const len = buf.length / sr, all = stats(0, len), rows = $('rows');
+    rows.textContent = '';
+    const row = (name, a, b, st) => {
+      const tr = document.createElement('tr');
+      [name, a.toFixed(1) + ' s', b.toFixed(1) + ' s', st.peak.toFixed(3), st.rms.toFixed(4), st.db.toFixed(1)].forEach((v, i) => { const td = document.createElement('td'); td.textContent = v; if (i) td.className = 'n'; tr.appendChild(td); });
+      rows.appendChild(tr);
+    };
+    row('all', 0, len, all);
+    for (const sec of song.form) {
+      const a = last.timeOf(sec.bar * 4), b = Math.min(len, last.timeOf((sec.bar + sec.bars) * 4));
+      if (a >= len - 0.05) break;
+      row(sec.kind, a, b, stats(a, b));
+    }
+    if (url) URL.revokeObjectURL(url);
+    url = URL.createObjectURL(ARC.audio.wav(buf));
+    const name = [t.id, mix ? 'mix' : 's' + sg.n, diff, $('play').value, $('theme').value].concat($('phone').checked ? ['phone'] : []).concat(only ? ['part'] : []).join('-') + '.wav';
+    $('player').src = url; $('save').href = url; $('save').download = name; $('save').textContent = 'Download ' + name;
+    const steps = last.segs.slice(1).map(s => `${s.step > 0 ? '+' : ''}${s.step * 4} % from beat ${s.beat}`).join(', ');
+    $('info').textContent = `${(t.name && t.name.en) || t.id}${mix ? ', 1-minute mix' : ', stage ' + sg.n}: ${song.bpm} BPM, ${song.key.name}, ${song.style}; ${song.gates.length} words, ${chart.notes.length} notes on ${diff}; ` +
+      `the track is ${mmss(song.duration())} long. Tempo steps in this render: ${steps || 'none'}.`;
+    $('foot').textContent = `Peak ${all.peak.toFixed(3)} (${(20 * Math.log10(all.peak || 1e-9)).toFixed(1)} dBFS). Rendered ${len.toFixed(0)} s in ${(ms / 1000).toFixed(1)} s ` +
+      `(${last.stats.sources} buffer sounds, ${last.stats.voices} live voices). Targets: a DROP about -18 dBFS RMS and the loudest section, a BUILD quieter than a VERSE, peaks under -3 dBFS.`;
+    $('out').hidden = false;
+    $('render').disabled = false;
+    say('Done.');
+  }
+
+  boot().catch(e => say('Could not start: ' + (e && e.message || e) + '. Open this page from the site (it reads ../index.html and the arcade\'s scripts).'));
+})();
+</script>
+</body>
+</html>

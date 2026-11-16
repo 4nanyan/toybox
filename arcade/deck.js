@@ -29,7 +29,8 @@
   // ---------- A run: one thing playing (a round, a loop in the lobby, an offline render) ----------
   // env: { ctx, graph, bank, now() master time, at(t) node time, heard() master time heard now, latency() s,
   //        ready() sound can be scheduled, phone (offline: which bank version), musicOff() }
-  // o: { song, chart, loop: { bar, bars } | null, zone, hook (tape level), only: Set of parts | null }
+  // o: { song, chart, loop: { bar, bars } | null, zone, hook and chords (levels of the tune and the chords in a
+  //      loop), only: Set of parts | null }
   function makeRun(env, o) {
     const M = MIX(), song = o.song, chart = o.chart || null, loop = o.loop || null, only = o.only || null;
     const bank = env.bank, phone = env.phone;
@@ -117,7 +118,7 @@
     function play(e, t) {
       if (!allow(e.part)) return;
       const v = e.vel == null ? 1 : e.vel, kind = e.sec ? e.sec.kind : '';
-      const sv = v * (M.section[kind] || 1), dv = v * (M.sectionDrums[kind] || 1);
+      const sv = v * (M.section[kind] || 1), dv = v * (M.sectionDrums[kind] || 1), cv = sv * (o.chords || 1);
       switch (e.part) {
         case 'bar': barLine(e, t); return;
         case 'kick':
@@ -136,14 +137,14 @@
         }
         case 'stab':
           // (the long chord of the END bar is its own sound)
-          sample(!loop && e.beat >= song.endBeat ? 'end' : 'stab:' + e.chord, t, gM, { gain: sv }); return;
+          sample(!loop && e.beat >= song.endBeat ? 'end' : 'stab:' + e.chord, t, gM, { gain: cv }); return;
         case 'pad': {
           const ch = song.chords[e.chord] || song.chordAt(e.bar);
-          const h = voice('pad', t, gM, { tones: ch.tones, len: timeOf(e.rb + e.len) - t, vel: sv });
+          const h = voice('pad', t, gM, { tones: ch.tones, len: timeOf(e.rb + e.len) - t, vel: cv });
           if (h) pads.push(h);
           return;
         }
-        case 'arp': sample('arp:' + e.midi, t, gM, { gain: sv }); return;
+        case 'arp': sample('arp:' + e.midi, t, gM, { gain: cv }); return;
         case 'riser': voice('riser', t, gD, { len: timeOf(e.rb + e.len) - t, vel: v }); return;
         case 'sweep': voice('sweep', t, gD, { len: timeOf(e.rb + e.len) - t, vel: v }); return;
         case 'hook': {
@@ -440,13 +441,12 @@
       if (note.type === 'fade') for (let k = 1; k < note.path.length; k++) acts.push({ beat: note.beat + k, late: 0, fn: t => run.bend(note, note.path[k], t) });
       if (note.len > 0) acts.push({ beat: note.beat + note.len, late: 0, fn: t => { run.release(note, true, t); crowd += 1; tally(100, t); } });
     }
-    (song.gates || []).forEach((g, i) => {
+    (song.gates || []).forEach(g => {
       const ok = wordOk(), tap = play !== 'none';
       // (no tap: the word is judged missed when its window ends)
       const late = tap ? 0 : win, early = tap && easy ? 1 : 0;
       acts.push({ beat: g.beat - early, late, fn: t => { run.gate(g, ok, early ? run.timeOf(g.beat) : t); } });
-      acts.push({ beat: g.beat, late: late + 0.001, fn: t => { crowd += ok ? 6 + (g.drop ? 10 : 0) : wordCost; tally(ok ? 100 : 0, t); if (!ok) misses++; } });
-      void i;
+      acts.push({ beat: g.beat, late: late + 0.001, fn: t => { crowd += ok ? 6 + (g.drop ? 10 : 0) : wordCost; tally(ok ? 100 : 0, t); } });
     });
     for (let bar = 1; bar < song.bars; bar++) {
       acts.push({ beat: bar * 4 - 0.75, late: 0, fn: () => run.zone(crowd < 25 ? 0 : crowd < 50 ? 1 : crowd < 75 ? 2 : 3) });
@@ -559,7 +559,7 @@
     graph.setTempo(60 / song.bpm);
     graph.rest(ct);
     if (kind === 'preview') graph.deck.door(ct, had ? P.fade : 0.03); else graph.deck.glow(ct, had ? P.fade : 0.03);
-    loopRun = makeRun(liveEnv(cuedNow), { song, chart: null, loop, zone: P.zone, hook: P.hook });
+    loopRun = makeRun(liveEnv(cuedNow), { song, chart: null, loop, zone: P.zone, hook: P.hook, chords: P.chords });
     loopKind = kind;
     loopRun.begin(nowT() + 0.08, P.fade);
     wake(); pump();
