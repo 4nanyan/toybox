@@ -56,7 +56,7 @@
 
   // ---------- State ----------
   const el = {};
-  const L = { ok: false, w: 0, left: 0, top: 0, lineY: 0, hudTop: 0, lineClient: 0, qh: 60, ah: 60, readH: 15, pw: 0, ph: 0, lk: 1, padMask: -1 };
+  const L = { ok: false, w: 0, left: 0, top: 0, lineY: 0, hudTop: 0, lineClient: 0, qh: 60, ah: 60, readH: 16, pw: 0, ph: 0, lk: 1, padMask: -1 };
   let R = null;            // the session being played: a coach step or the round
   let seq = 0;             // every start and every leave takes a new number: what was awaited for an old one is dropped
   let raf = 0, manual = false, LOG = null;
@@ -192,7 +192,7 @@
     x.clearRect(0, 0, L.pw, L.ph);
     for (let i = 0; i < 4; i++) {
       if (!p[i]) continue;
-      const l = i * lw + 3, w = lw - 6, r = 14, d = i < 2 ? 0 : 1;
+      const l = i * lw + 2, w = lw - 4, r = 14, d = i < 2 ? 0 : 1;
       x.beginPath(); x.moveTo(l + r, 0); x.arcTo(l + w, 0, l + w, L.ph, r); x.arcTo(l + w, L.ph, l, L.ph, r); x.arcTo(l, L.ph, l, 0, r); x.arcTo(l, 0, l + w, 0, r); x.closePath();
       x.fillStyle = L.padGrad[d]; x.fill();
       x.fillStyle = '#ffffff'; x.fillRect(l + r, 0, w - 2 * r, 2);
@@ -235,19 +235,20 @@
     }
     q.style.fontSize = `${size}px`;
     if (c.opts) {
-      // At most two lines; three for long phrases in a script with spaces (Latin, Korean)
+      // At most two lines; three for long phrases in a script with spaces (Latin, Korean). A phrase too long for
+      // that at any size (32 characters in a 66 px cell of a small phone) takes the lines the cell has at 14 or
+      // 13 px rather than being cut
       const lines = c.opts.some(o => o && o.length > 14 && /\s/.test(o)) ? 3 : 2;
       const room = L.ah - (c.read ? L.readH : 0);
-      size = A_SIZES[A_SIZES.length - 1];
-      for (const s of A_SIZES) {
+      const fits = (s, max) => {
         for (let i = 0; i < 4; i++) F.w[i].style.fontSize = `${s}px`;
-        let ok = true;
-        for (let i = 0; i < 4 && ok; i++) {
+        for (let i = 0; i < 4; i++) {
           const w = F.w[i];
-          ok = w.scrollWidth <= w.clientWidth + 1 && w.offsetHeight <= Math.min(room, lines * s * A_LH) + 1;
+          if (w.scrollWidth > w.clientWidth + 1 || w.offsetHeight > Math.min(room, max * s * A_LH) + 1) return false;
         }
-        if (ok) { size = s; break; }
-      }
+        return true;
+      };
+      size = A_SIZES.find(s => fits(s, lines)) || [14, 13].find(s => fits(s, 9)) || A_SIZES[A_SIZES.length - 1];
       for (let i = 0; i < 4; i++) F.w[i].style.fontSize = `${size}px`;
     }
     el.deck.classList.remove('ma', 'mb');

@@ -185,8 +185,10 @@
       return out;
     }
     const drop = kind === 'drop', verse = kind === 'verse', build = kind === 'build', brk = kind === 'break', intro = kind === 'intro';
-    // The pick-up: the last beat before a gate has air. With a word every bar (EXTREME) the kick stays and only
-    // the hats leave; with longer slots the kick drops out too and a short sweep rises into the word
+    // The pick-up: the last beat before a gate has air: the chords and the arpeggio leave, and where words are
+    // more than a bar apart the kick drops out too while a short sweep rises into the word. The hats, the clap and
+    // the bass carry on, so the beat never stops (a whole beat of silence every two bars sounded like a stutter
+    // in the render's picture; nobody has listened to either version)
     const gateAt = song.gateBeats, breath = step => gateAt.has(b0 + (step - step % 4) / 4 + 1);
     const tight = song.slotPattern.length === 1 && song.slotPattern[0] <= 4;
 
@@ -198,7 +200,7 @@
       if (left >= 2) KICK.forEach(s => ev(s, 'kick', { vel: 0.85 }));
       else if (left === 1) [0, 8].forEach(s => ev(s, 'kick', { vel: 0.8 }));
     } else if (brk && inSec === 0) ev(0, 'kick', { vel: 0.7 });
-    if (drop || (verse && zone >= 1)) [4, 12].forEach(s => { if (!breath(s) || tight) ev(s, 'clap', { vel: drop ? 0.9 : 0.6 }); });
+    if (drop || (verse && zone >= 1)) [4, 12].forEach(s => ev(s, 'clap', { vel: drop ? 0.9 : 0.6 }));
     if (build) {
       // Snare roll: eighths, then sixteenths that grow; the last beat is silent, so the drop has room to land
       const from = left === 0 ? 0 : left === 1 ? 0 : 16;
@@ -207,9 +209,9 @@
       }
     }
     if ((intro || verse || drop) && zone >= 1) {
-      st.hat.forEach(s => { if (!breath(s)) ev(s, drop && zone >= 3 ? 'ohat' : 'hat', { vel: 0.7 }); });
-      if (drop && zone >= 2) st.shuffle.forEach(s => { if (!breath(s)) ev(s, 'hat', { vel: 0.4 }); });
-      if (drop && zone >= 3) [0, 4, 8, 12].forEach(s => { if (!breath(s)) ev(s, 'hat', { vel: 0.35 }); });
+      st.hat.forEach(s => ev(s, drop && zone >= 3 ? 'ohat' : 'hat', { vel: 0.7 }));
+      if (drop && zone >= 2) st.shuffle.forEach(s => ev(s, 'hat', { vel: 0.4 }));
+      if (drop && zone >= 3) [0, 4, 8, 12].forEach(s => ev(s, 'hat', { vel: 0.35 }));
     }
     if (drop && inSec === 0) { ev(0, 'crash', { len: 2, vel: 0.9 }); ev(0, 'impact', { len: 1, vel: 0.9 }); }
     else if (drop && inSec % 8 === 0 && zone >= 2) ev(0, 'crash', { len: 2, vel: 0.5 });
@@ -218,7 +220,6 @@
     const bv = zone === 0 ? 0.55 : 1;
     if (drop) {
       st.bass.forEach((s, i) => {
-        if (breath(s) && !tight) return;
         const up = st.octave && i % 2 === 1 ? 12 : 0;
         ev(s, 'bass', { midi: ch.root + up, len: st.bassLen / 4, vel: bv * (s % 4 === 0 ? 1 : 0.85) });
       });
