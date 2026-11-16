@@ -289,6 +289,7 @@
 
     // ---------- Sound (Web Audio, synthesized; no files) ----------
     const SCALE = [261.63, 293.66, 329.63, 349.23, 392.0, 440.0, 493.88]; // C4 D4 E4 F4 G4 A4 B4
+    const DECK_OPEN = 20000; // the deck filter's resting cutoff in Hz: everything passes
     const Audio = {
       ctx: null, out: null, noiseBuf: null, keepAlive: null,
       // Called from a tap or key press: browsers only start audio after a user gesture
@@ -298,29 +299,7 @@
         if (!this.ctx) {
           try {
             this.ctx = new (window.AudioContext || window.webkitAudioContext)();
-            // Everything goes through a compressor so loud hits don't clip and quiet ones stay audible
-            const comp = this.ctx.createDynamicsCompressor();
-            const master = this.ctx.createGain(); master.gain.value = 0.9;
-            // On phones and tablets the effects lose the deep bass the speaker cannot play anyway: that energy
-            // makes the speaker's protection turn the whole output down, which sounds like the music dipping
-            if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
-              const hp = this.ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 160; hp.Q.value = 0.7;
-              master.connect(hp).connect(comp).connect(this.ctx.destination);
-            } else master.connect(comp).connect(this.ctx.destination);
-            this.out = master;
-            // The music has its own path, so hits and misses never push it down through the compressor
-            // (through its own compressor, so the stacked voices of a drop do not clip; `pump` carries everything
-            // but the drums and is ducked on each kick: see Music.voices)
-            this.musicOut = this.ctx.createGain(); this.musicOut.gain.value = 0.8;
-            const mc = this.ctx.createDynamicsCompressor(); mc.threshold.value = -12; mc.ratio.value = 8; mc.attack.value = 0.004; mc.release.value = 0.12;
-            // (the compressor adds make-up gain; the trim after it leaves headroom for the hit sounds: 0.75 is a choice)
-            const trim = this.ctx.createGain(); trim.gain.value = 0.75;
-            this.musicOut.connect(mc).connect(trim).connect(this.ctx.destination);
-            this.pump = this.ctx.createGain(); this.pump.connect(this.musicOut);
-            const len = this.ctx.sampleRate * 0.5;
-            this.noiseBuf = this.ctx.createBuffer(1, len, this.ctx.sampleRate);
-            const d = this.noiseBuf.getChannelData(0);
-            for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+            this.wire();
           } catch (e) { this.ctx = null; return; }
         }
         if (this.ctx.state !== 'running') this.ctx.resume().catch(() => {});
@@ -335,6 +314,39 @@
         }
       },
       rest() { try { if (this.keepAlive) this.keepAlive.pause(); } catch (e) {} },
+      // The sound paths of the context (init; tests render sounds to a file through the same paths)
+      wire() {
+        const c = this.ctx;
+        // The last stage for both paths: a soft clip, so the music and the play sounds together never go past full
+        // scale (straight up to 0.7, bending toward 1 above it; the input is scaled so that sums up to 1.5 fit)
+        const end = c.createWaveShaper(), N = 2049, curve = new Float32Array(N), pre = c.createGain();
+        for (let i = 0; i < N; i++) { const x = (i / (N - 1) * 2 - 1) * 1.5, a = Math.abs(x); curve[i] = Math.sign(x) * (a <= 0.7 ? a : 0.7 + 0.3 * Math.tanh((a - 0.7) / 0.3)); }
+        end.curve = curve; pre.gain.value = 1 / 1.5; pre.connect(end).connect(c.destination);
+        // Everything goes through a compressor so loud hits don't clip and quiet ones stay audible
+        const comp = c.createDynamicsCompressor();
+        const master = c.createGain(); master.gain.value = 0.9;
+        // On phones and tablets the effects lose the deep bass the speaker cannot play anyway: that energy
+        // makes the speaker's protection turn the whole output down, which sounds like the music dipping
+        if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+          const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 160; hp.Q.value = 0.7;
+          master.connect(hp).connect(comp).connect(pre);
+        } else master.connect(comp).connect(pre);
+        this.out = master;
+        // The music has its own path, so hits and misses never push it down through a compressor: musicOut, the
+        // deck filter (open; a miss closes it for a moment: see cut), its own compressor (the stacked voices of
+        // a drop must not clip) and a trim (the compressor adds make-up gain; 0.6 leaves headroom for the play
+        // sounds: a choice). `pump` carries everything but the drums and is ducked on each kick (Music.voices)
+        this.musicOut = c.createGain(); this.musicOut.gain.value = 0.8;
+        this.deck = c.createBiquadFilter(); this.deck.type = 'lowpass'; this.deck.frequency.value = DECK_OPEN; this.deck.Q.value = 0.7;
+        const mc = c.createDynamicsCompressor(); mc.threshold.value = -12; mc.ratio.value = 8; mc.attack.value = 0.004; mc.release.value = 0.12;
+        const trim = c.createGain(); trim.gain.value = 0.6;
+        this.musicOut.connect(this.deck).connect(mc).connect(trim).connect(pre);
+        this.pump = c.createGain(); this.pump.connect(this.musicOut);
+        const len = c.sampleRate * 0.5;
+        this.noiseBuf = c.createBuffer(1, len, c.sampleRate);
+        const d = this.noiseBuf.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      },
       env(node, t, vol, dur) {
         const g = this.ctx.createGain();
         g.gain.setValueAtTime(0.0001, t);
@@ -359,41 +371,66 @@
         this.noise(t, 0.02, 0.25, 'bandpass', 1800);
       },
       hat() { if (this.ok()) this.noise(this.ctx.currentTime, 0.04, 0.12, 'highpass', 6000); },
-      // A hit in a round plays a note of the chord sounding at that moment (at: the note's time on the game clock),
-      // one chord tone per lane from low to high, so a pattern of notes is heard as a melody over the music.
-      // Elsewhere (theme preview): a pitch that climbs one scale step per combo. An octave up for small speakers
-      hit(combo, lane, at) {
+      // ---- The play sounds are a DJ's kit (2026-11-16, owner: every sound as if the player were the DJ) ----
+      // A hit is a pad of the sampler: a short pluck (PADS: the theme's colour) with a click. In a round its note is
+      // a tone of the chord sounding at that moment (at: the note's time on the game clock), one per lane from low to
+      // high, so a pattern of notes is heard as a melody over the music; elsewhere (theme preview) the pitch climbs
+      // one scale step per combo. An octave up for small speakers. kind: 'tap' (default), 'end' (a long note held to
+      // its end: the same note higher and softer, with a little air) or 'word' (a question answered: the cue of the
+      // set, the whole chord as a stab with a clap, thrown into an echo of two repeats a dotted eighth apart).
+      // Quieter than the hits before (owner: they were hard to listen to); no thump under the note
+      hit(combo, lane, at, kind) {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime, step = Math.min(combo - 1, 20);
-        let freq = SCALE[step % 7] * 2 * Math.pow(2, Math.floor(step / 7) + Music.key().shift / 12);
+        const t = this.ctx.currentTime, P = PADS[document.body.dataset.theme] || PADS.neon, step = Math.min(combo - 1, 20);
+        let freq = SCALE[step % 7] * 2 * Math.pow(2, Math.floor(step / 7) + Music.key().shift / 12), tones = null;
         if (lane != null && G && G.start) {
-          const tones = Music.tonesAt(barAt(at || performance.now()));
+          tones = Music.tonesAt(barAt(at || performance.now()));
           freq = (lane < tones.length ? tones[lane] : tones[lane - tones.length] * 2) * 2;
-          // a short thump under the note, so a hit lands like a drum
-          const o = this.ctx.createOscillator(); o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(80, t + 0.05);
-          this.env(o, t, 0.22, 0.07); o.start(t); o.stop(t + 0.09);
         }
-        (HITS[document.body.dataset.theme] || HITS.neon)(this, t, freq);
+        if (kind === 'end') { this.pluck(freq * 2, t, 0.1, P.vol * 0.5, P.wave, P.cut); this.noise(t, 0.05, 0.04, 'highpass', 7000); return; }
+        this.pluck(freq, t, 0.13, P.vol, P.wave, P.cut); this.noise(t, 0.012, 0.08, 'bandpass', 2600);
+        if (kind === 'word' && tones) {
+          const d = beatMsAt(at || performance.now()) / 1000 * 0.75;
+          this.clap(t, 0.13);
+          [1, 0.4, 0.16].forEach((k, i) => this.supersaw(tones, t + i * d, 0.2, 0.034 * k));
+        }
       },
-      // A record scratch: noise and a falling saw, swept down
+      // The fader cut: the deck filter closes on the music and opens again over len seconds
+      cut(len) {
+        if (!this.deck || !this.ctx) return;
+        const f = this.deck.frequency, t = this.ctx.currentTime;
+        f.cancelScheduledValues(t); f.setValueAtTime(420, t); f.exponentialRampToValueAtTime(DECK_OPEN, t + len);
+      },
+      // A miss: the record is braked for a moment (a tone falling away, no noise) and the music is cut and comes back
       scratch() {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime;
-        const f = this.noise(t, 0.3, 0.45, 'bandpass', 2400);
-        f.frequency.exponentialRampToValueAtTime(250, t + 0.3); f.Q.value = 3;
-        const o = this.ctx.createOscillator(); o.type = 'sawtooth';
-        o.frequency.setValueAtTime(520, t); o.frequency.exponentialRampToValueAtTime(110, t + 0.28);
-        this.env(o, t, 0.18, 0.3); o.start(t); o.stop(t + 0.32);
+        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'sawtooth';
+        o.frequency.setValueAtTime(300, t); o.frequency.exponentialRampToValueAtTime(55, t + 0.2);
+        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 900;
+        o.connect(f); this.env(f, t, 0.1, 0.22); o.start(t); o.stop(t + 0.24);
+        this.cut(0.35);
       },
-      // A flick: an airy whoosh swept upward with a rising chirp on top (softer in calm mode)
+      // A slide caught in its next lane: the record pushed (up: to the right) or pulled back (to the left) under
+      // the finger, one short scratch
+      wick(up) {
+        if (!this.ok()) return;
+        const t = this.ctx.currentTime, a = up ? 700 : 2600, b = up ? 2600 : 700;
+        const f = this.noise(t, 0.07, 0.28, 'bandpass', a); f.Q.value = 5; f.frequency.exponentialRampToValueAtTime(b, t + 0.06);
+        const o = this.ctx.createOscillator(); o.type = 'sawtooth';
+        o.frequency.setValueAtTime(a / 2, t); o.frequency.exponentialRampToValueAtTime(b / 2, t + 0.06);
+        const lp = this.ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2400;
+        o.connect(lp); this.env(lp, t, 0.1, 0.07); o.start(t); o.stop(t + 0.09);
+      },
+      // A flick: the record spun forward, a longer scratch swept upward (softer in calm mode)
       whoosh() {
         if (!this.ok()) return;
         const t = this.ctx.currentTime, k = prefs.calm ? 0.5 : 1;
-        const f = this.noise(t, 0.2, 0.32 * k, 'bandpass', 700);
-        f.frequency.exponentialRampToValueAtTime(5500, t + 0.18); f.Q.value = 1.6;
-        const o = this.ctx.createOscillator(); o.type = 'triangle';
-        o.frequency.setValueAtTime(600, t); o.frequency.exponentialRampToValueAtTime(2400, t + 0.12);
-        this.env(o, t, 0.16 * k, 0.16); o.start(t); o.stop(t + 0.18);
+        const f = this.noise(t, 0.16, 0.26 * k, 'bandpass', 600);
+        f.frequency.exponentialRampToValueAtTime(5200, t + 0.14); f.Q.value = 4;
+        const o = this.ctx.createOscillator(); o.type = 'sawtooth';
+        o.frequency.setValueAtTime(260, t); o.frequency.exponentialRampToValueAtTime(1500, t + 0.12);
+        const lp = this.ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2800;
+        o.connect(lp); this.env(lp, t, 0.08 * k, 0.14); o.start(t); o.stop(t + 0.16);
       },
       // A neon sign being written in light (see SIGNS): one soft glass note for each stroke as the light starts down
       // it, climbing the minor pentatonic scale in the pack's key, so each sign has its own little run; then, as the
@@ -443,6 +480,13 @@
         this.env(k, t, vol * 0.45, 0.06); k.start(t); k.stop(t + 0.08);
         this.noise(t, 0.012, vol * 0.3, 'highpass', 3000);
       },
+      // Pluck: a wave through a filter that snaps shut, the short bright note of club music
+      pluck(freq, t, dur, vol, type, cutoff) {
+        const o = this.ctx.createOscillator(); o.type = type || 'sawtooth'; o.frequency.value = freq;
+        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.Q.value = 2;
+        f.frequency.setValueAtTime(cutoff || 4000, t); f.frequency.exponentialRampToValueAtTime(Math.max(300, (cutoff || 4000) / 8), t + dur);
+        o.connect(f); this.env(f, t, vol, dur); o.start(t); o.stop(t + dur + 0.02);
+      },
       // Clap: three quick bursts and a tail
       clap(t, vol) {
         [0, 0.011, 0.023].forEach(d => this.noise(t + d, 0.02, vol * 0.7, 'bandpass', 1300));
@@ -465,32 +509,31 @@
           o.connect(f); o.start(t); o.stop(t + dur + 0.02);
         }));
       },
-      // Fever level-up: a rising sweep with a shimmer, higher for each level
+      // Fever level-up: a short sweep of noise upward, then a clap and the home chord as a stab, an octave up from
+      // the second level
       feverUp(lvl) {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'sawtooth';
-        o.frequency.setValueAtTime(220 * lvl, t); o.frequency.exponentialRampToValueAtTime(880 * lvl, t + 0.35);
-        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(800, t); f.frequency.exponentialRampToValueAtTime(6000, t + 0.35);
-        o.connect(f); this.env(f, t, 0.12, 0.45); o.start(t); o.stop(t + 0.5);
-        this.noise(t + 0.3, 0.25, 0.1, 'highpass', 5000);
+        const t = this.ctx.currentTime, tones = Music.homeTones().map(f => f * (lvl >= 2 ? 2 : 1));
+        this.riser(t, 0.26, 0.14);
+        this.clap(t + 0.27, 0.13); this.supersaw(tones, t + 0.27, 0.3, 0.035);
       },
-      // Fever break: the pitch falls away
+      // Fever break (or the life running out): the turntable is switched off, the pitch winds down and the music is
+      // cut for longer
       drop() {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'square';
-        o.frequency.setValueAtTime(660, t); o.frequency.exponentialRampToValueAtTime(70, t + 0.5);
-        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 1800;
-        o.connect(f); this.env(f, t, 0.12, 0.55); o.start(t); o.stop(t + 0.6);
+        const t = this.ctx.currentTime, o = this.ctx.createOscillator(); o.type = 'sawtooth';
+        o.frequency.setValueAtTime(480, t); o.frequency.exponentialRampToValueAtTime(45, t + 0.5);
+        const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(1600, t); f.frequency.exponentialRampToValueAtTime(300, t + 0.5);
+        o.connect(f); this.env(f, t, 0.1, 0.55); o.start(t); o.stop(t + 0.6);
+        this.cut(0.8);
       },
-      // A short rising fanfare for combo milestones and a new best pace
+      // Combo milestones, a gold word, a new best: the home chord as a stab thrown into an echo (three repeats, each
+      // softer) under a short splash
       milestone() {
         if (!this.ok()) return;
-        const t = this.ctx.currentTime;
-        [659.25, 783.99, 987.77, 1318.5].forEach((fq, i) => {
-          const o = this.ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = fq;
-          this.env(o, t + i * 0.05, 0.16, 0.22); o.start(t + i * 0.05); o.stop(t + i * 0.05 + 0.25);
-        });
-        this.noise(t, 0.12, 0.08, 'highpass', 7000);
+        const t = this.ctx.currentTime, tones = Music.homeTones().map(f => f * 2);
+        [1, 0.55, 0.3].forEach((k, i) => this.supersaw(tones, t + i * 0.13, 0.2, 0.03 * k));
+        this.noise(t, 0.3, 0.06, 'highpass', 6500);
       },
       // The rank lands with a low thump and a chord that is brighter for better ranks
       stamp(rank) {
@@ -501,57 +544,70 @@
         const chord = { 'S+': [523.25, 659.25, 783.99, 1046.5], S: [523.25, 659.25, 783.99], A: [440, 554.37, 659.25], B: [392, 493.88], C: [349.23, 440], D: [293.66, 349.23], F: [220, 261.63] }[rank] || [];
         chord.forEach(fq => { const o = this.ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = fq; const f = this.ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 2400; o.connect(f); this.env(f, t + 0.04, 0.07, 0.9); o.start(t + 0.04); o.stop(t + 1); });
       },
-      fever() {
-        if (!this.ok()) return;
-        const t = this.ctx.currentTime;
-        [523.25, 659.25, 783.99, 1046.5].forEach((fq, i) => {
-          const o = this.ctx.createOscillator(); o.type = 'square'; o.frequency.value = fq;
-          this.env(o, t + i * 0.06, 0.12, 0.15); o.start(t + i * 0.06); o.stop(t + i * 0.06 + 0.17);
-        });
-      }
     };
-    // ---------- Music: a synthesized loop at the track's tempo ----------
-    // The theme picks the style, the pack picks the key and one of the style's two chord loops, and the
-    // difficulty adds layers to the same song (the tempo already follows the difficulty). Judging, scoring,
-    // the miss sound and the kick on every beat stay the same everywhere, so records stay comparable.
+    // ---------- Music ----------
+    // Two kinds. The lobby plays the theme's soft loop (STYLES): the theme picks the style, the pack the key and
+    // one of the style's two chord loops. A round plays its own club song (CLUB, PADS and Music.voices below).
+    // Judging, scoring and the miss sound are the same everywhere, so records stay comparable.
     // Chords are [bass root, chord tones…] in semitones from A (A2 for the root, A4 for the tones).
-    // Patterns have one character per sixteenth: bass r = root, o = octave; lead a = arpeggio note,
-    // s = chord stab; hats x = closed, o = open; kicks x on top of the four on the floor.
+    // The lead pattern has one character per sixteenth: a = arpeggio note, s = chord stab.
     const STYLES = {
       neon: { // synthwave: the original loop
         progs: [[[0, 0, 3, 7], [-4, -4, 0, 3], [3, 3, 7, 10], [-2, -2, 2, 5]], [[0, 0, 3, 7], [-2, -2, 2, 5], [-4, -4, 0, 3], [-5, -5, -1, 2]]],
-        swing: 0, pad: 0, bass: { type: 'sawtooth', lp: 700, vol: 0.2, len: 1.6, pat: 'r.r.r.r.r.r.r.r.' },
-        lead: { type: 'triangle', vol: 0.06, len: 0.9, pat: '.a.a.a.a.a.a.a.a' }, kick: '................', hat: '..x...x...x...x.'
+        swing: 0, pad: 0,
+        lead: { type: 'triangle', vol: 0.06, len: 0.9, pat: '.a.a.a.a.a.a.a.a' }
       },
       sunset: { // city pop: seventh chords, a light swing, offbeat stabs
         progs: [[[-4, -4, 0, 3, 7], [-5, -5, -2, 2, 5], [-7, -7, -4, 0, 3], [3, 3, 7, 10, 14]], [[-7, -7, -4, 0, 3], [-2, -2, 2, 5, 8], [3, 3, 7, 10, 14], [0, 0, 3, 7, 10]]],
-        swing: 0.12, pad: 0, bass: { type: 'triangle', lp: 900, vol: 0.26, len: 1.4, pat: 'r..o..r.r..o.r..' },
-        lead: { type: 'sine', vol: 0.08, len: 1, stab: 1.5, pat: '..a...s...a...s.' }, kick: '..........x.....', hat: '..x...x...x...x.'
+        swing: 0.12, pad: 0,
+        lead: { type: 'sine', vol: 0.08, len: 1, stab: 1.5, pat: '..a...s...a...s.' }
       },
       aurora: { // ambient: a soft pad and a bell arpeggio
         progs: [[[0, 0, 3, 7, 10], [-4, -4, 0, 3, 7], [3, 3, 7, 10, 14], [-2, -2, 2, 7, 10]], [[3, 3, 7, 10, 14], [-2, -2, 2, 7, 10], [0, 0, 3, 7, 10], [-4, -4, 0, 3, 7]]],
-        swing: 0, pad: 0.045, snare: 0.14, bass: { type: 'triangle', lp: 500, vol: 0.22, len: 6, pat: 'r.......r.......' },
-        lead: { type: 'sine', vol: 0.07, len: 2, pat: 'a.a.a.a.a.a.a.a.' }, kick: '................', hat: '..x...x...x...x.'
+        swing: 0, pad: 0.045,
+        lead: { type: 'sine', vol: 0.07, len: 2, pat: 'a.a.a.a.a.a.a.a.' }
       },
       ocean: { // chill: long bass notes, a lead with an echo, soft sixteenth hats
         progs: [[[0, 0, 3, 7, 10], [-7, -7, -4, 0, 3], [-4, -4, 0, 3, 7], [-5, -5, -2, 2, 5]], [[-4, -4, 0, 3, 7], [3, 3, 7, 10, 14], [-5, -5, -2, 2, 5], [0, 0, 3, 7, 10]]],
-        swing: 0.08, pad: 0.035, snare: 0.18, hatVol: 0.05, bass: { type: 'triangle', lp: 400, vol: 0.26, len: 3, pat: 'r.....r...r.....' },
-        lead: { type: 'triangle', vol: 0.07, len: 1, echo: true, pat: '.a....a...a.....' }, kick: '.......x........', hat: 'x.x.x.x.x.x.x.x.'
+        swing: 0.08, pad: 0.035,
+        lead: { type: 'triangle', vol: 0.07, len: 1, echo: true, pat: '.a....a...a.....' }
       },
       volt: { // electro: a driving octave bass, square stabs, open hats
         progs: [[[0, 0, 3, 7], [0, 0, 3, 7], [-4, -4, 0, 3], [-2, -2, 2, 5]], [[0, 0, 3, 7], [3, 3, 7, 10], [-7, -7, -3, 0], [-4, -4, 0, 3]]],
-        swing: 0, pad: 0, bass: { type: 'square', lp: 900, vol: 0.12, len: 0.8, pat: 'rorororororororo' },
-        lead: { type: 'square', lp: 2500, vol: 0.04, len: 0.5, stab: 0.6, pat: '...s..s...s...s.' }, kick: '................', hat: 'xxoxxxoxxxoxxxox'
+        swing: 0, pad: 0,
+        lead: { type: 'square', lp: 2500, vol: 0.04, len: 0.5, stab: 0.6, pat: '...s..s...s...s.' }
       },
       gold: { // disco and funk: an octave bass, brass stabs, open hats on the offbeat
         progs: [[[0, 0, 3, 7, 10], [-7, -7, -3, 0, 3], [-4, -4, 0, 3, 7], [-5, -5, -1, 2, 5]], [[-7, -7, -4, 0, 3], [-2, -2, 2, 5, 8], [3, 3, 7, 10, 14], [0, 0, 4, 7, 10]]],
-        swing: 0.06, pad: 0, bass: { type: 'sawtooth', lp: 800, vol: 0.17, len: 1.2, pat: 'r.o.r.o.r.o.r.o.' },
-        lead: { type: 'sawtooth', lp: 2200, vol: 0.05, len: 0.8, stab: 0.9, pat: '...a..s....a..s.' }, kick: '................', hat: '..o...o...o...o.'
+        swing: 0.06, pad: 0,
+        lead: { type: 'sawtooth', lp: 2200, vol: 0.05, len: 0.8, stab: 0.9, pat: '...a..s....a..s.' }
       }
     };
     // Keys a pack can be in, in semitones from A minor: small steps keep the bass where speakers can play it
     const KEYS = [0, 2, -2, 3, -3, 5, -4];
+    // The round's song (2026-11-16): its own chords, bass, hook and voices, nothing shared with the lobby loop of
+    // STYLES (owner: the club track still had the old loop's frame under it). Per theme: two chord loops (the pack
+    // picks one, as in the lobby) and the colour of its plucks (wave, filter cutoff in Hz, volume: the same colour
+    // as the theme's pads, PADS). Chords as in STYLES: [bass root, chord tones] in semitones from A.
+    // Patterns, one character per sixteenth: CLUB_STAB the chorus's chord stabs (3 + 3 + 4 + 3 + 3 sixteenths);
+    // HOOK_V and HOOK_C the top line of the verse and of the chorus for even and odd bars (0 to 2: that tone of
+    // the chord, 3: its lowest tone an octave up)
     const CLUB_STAB = 'x..x..x...x..x..';
+    const HOOK_V = ['0.....2..1......', '0.....2..3......'], HOOK_C = ['2..2..1...0..1..', '2..2..3...2..1..'];
+    const CH = { Am: [0, 0, 3, 7], C: [3, 3, 7, 10], Dm: [-7, -7, -4, 0], Em: [-5, -5, -2, 2], F: [-4, -4, 0, 3], G: [-2, -2, 2, 5] };
+    const PADS = {
+      neon: { wave: 'sawtooth', cut: 4200, vol: 0.3 }, sunset: { wave: 'triangle', cut: 6000, vol: 0.29 }, aurora: { wave: 'triangle', cut: 3000, vol: 0.28 },
+      ocean: { wave: 'triangle', cut: 2400, vol: 0.26 }, volt: { wave: 'square', cut: 3600, vol: 0.185 }, gold: { wave: 'sawtooth', cut: 2800, vol: 0.33 }
+    };
+    const CLUB = {
+      neon: [[CH.F, CH.G, CH.Am, CH.C], [CH.Am, CH.C, CH.G, CH.Dm]],
+      sunset: [[CH.Am, CH.Em, CH.F, CH.Dm], [CH.Am, CH.G, CH.F, CH.G]],
+      aurora: [[CH.Dm, CH.F, CH.Am, CH.G], [CH.F, CH.Am, CH.G, CH.Em]],
+      ocean: [[CH.Am, CH.Am, CH.F, CH.G], [CH.Am, CH.C, CH.G, CH.Dm]],
+      volt: [[CH.Am, CH.G, CH.F, CH.G], [CH.Am, CH.Em, CH.F, CH.Dm]],
+      gold: [[CH.F, CH.Am, CH.G, CH.Em], [CH.Dm, CH.F, CH.Am, CH.G]]
+    };
+    const clubOf = () => CLUB[document.body.dataset.theme] || CLUB.neon;
     const styleOf = () => STYLES[document.body.dataset.theme] || STYLES.neon;
     // Song form of a round (the music and the chart both follow it): sections of SEC_BARS bars (one turn of the
     // chord loop) in the cycle verse, build, chorus. The chart is thinner in a verse, grows through a build and is
@@ -618,9 +674,11 @@
       },
       // The chord tones of a bar of the round's song, low to high (for the hit sounds; the same with the music off)
       tonesAt(bar) {
-        const k = this.key(true), prog = styleOf().progs[k.prog];
+        const k = this.key(true), prog = clubOf()[k.prog];
         return prog[bar % prog.length].slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12)).sort((a, b) => a - b);
       },
+      // The home chord (A minor moved to the pack's key), low to high: for sounds that belong to no bar
+      homeTones() { const k = this.key(); return CH.Am.slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12)); },
       // mode: 'lobby' (soft) or 'game' (full beat); at: audio time of the first step; step: the sixteenth it starts
       // on (a round that goes on after a pause keeps its place in the song)
       start(bpm, mode, at, step) {
@@ -648,37 +706,36 @@
         try { this.voices(i, t, six); } finally { A.out = fx; }
       },
       voices(i, t0, six) {
-        const S = styleOf(), A = Audio, pos = i % 16, bar = Math.floor(i / 16), k = this.key();
-        const prog = S.progs[k.prog], c = prog[bar % prog.length];
-        const root = 110 * Math.pow(2, (c[0] + k.shift) / 12), tones = c.slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12));
-        // Swing delays the off sixteenths of melodic parts only; drums on the beat stay exactly on time
-        const t = pos % 2 ? t0 + S.swing * six : t0, L = S.lead;
-        const arp = (n, vol, oct, len) => {
-          const f = tones[n % tones.length] * oct;
-          A.tone(f, t, six * len, vol, L.type, L.lp);
-          if (L.echo) A.tone(f, t + six * 3, six * len, vol * 0.4, L.type, L.lp);
-        };
-        const stab = (vol, oct) => tones.forEach(f => A.tone(f * oct, t, six * (L.stab || 1), vol * 0.6, L.type, L.lp));
-        if (this.mode === 'game') A.out = A.pump;
-        if (S.pad && pos === 0 && (this.mode !== 'game' || this.layer >= 2)) tones.forEach(f => A.tone(f / 2, t0, six * 15, S.pad, 'sine'));
+        const A = Audio, pos = i % 16, bar = Math.floor(i / 16), k = this.key();
         if (this.mode !== 'game') {
+          // ---- The lobby: the theme's soft loop (STYLES) ----
+          const S = styleOf(), prog = S.progs[k.prog], c = prog[bar % prog.length], L = S.lead;
+          const root = 110 * Math.pow(2, (c[0] + k.shift) / 12), tones = c.slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12));
+          // Swing delays the off sixteenths of melodic parts only; drums on the beat stay exactly on time
+          const t = pos % 2 ? t0 + S.swing * six : t0;
+          if (pos === 0) tones.forEach(f => A.tone(f / 2, t0, six * 15, S.pad || 0.035, 'sine'));
           if (pos === 0 || pos === 8) A.kickAt(t0, 0.28);
           if (pos % 4 === 2) A.noise(t0, 0.03, 0.05, 'highpass', 7000);
-          if (pos === 0 && !S.pad) tones.forEach(f => A.tone(f / 2, t0, six * 15, 0.035, 'sine'));
           if (pos % 4 === 0) A.tone(root, t0, six * 3, 0.13, 'triangle', 500);
-          if (L.pat[pos] === 'a') arp(i >> 1, 0.035, 1, 0.8);
-          else if (L.pat[pos] === 's') stab(0.035, 1);
+          if (L.pat[pos] === 'a') {
+            const f = tones[(i >> 1) % tones.length];
+            A.tone(f, t, six * 0.8, 0.035, L.type, L.lp);
+            if (L.echo) A.tone(f, t + six * 3, six * 0.8, 0.014, L.type, L.lp);
+          } else if (L.pat[pos] === 's') tones.forEach(f => A.tone(f, t, six * (L.stab || 1), 0.021, L.type, L.lp));
           return;
         }
-        // ---- In a round: a club track (2026-11-16, owner: EDM, the feel of a club) ----
+        // ---- In a round: a club track with its own song (2026-11-16, owner: EDM, the feel of a club) ----
         // Four on the floor with a hard kick. Everything but the drums goes through the pump, whose gain dips on
         // each kick and swells back (the sound of side-chain compression). A clap on 2 and 4, a hat on the
-        // off-beat. The song form (SEC_BARS) is a club arrangement: the verse is the groove; the build takes the
-        // kick away, rolls the snare from eighths to sixteenths under a rising noise sweep and stops dead for one
-        // beat; the chorus is the drop: a crash and a sub boom, detuned saws stabbing the chords, an off-beat bass
-        // and the lead an octave up. The layers still follow the play (LAYER_RUN: drums, then bass, then chords
-        // and lead) and the theme still gives the chords and the timbres. The difficulty adds detail (EASY has no
-        // sixteenth hats and no octave bass)
+        // off-beat. The song form (SEC_BARS) is a club arrangement. Verse: one long bass note per half bar,
+        // breathing with the pump, and a sparse pluck hook with an echo. Build: the kick thins out and stops, the
+        // bass leaves, chord stabs come twice as often with each bar under a snare roll and a rising noise sweep,
+        // then one beat of silence. Chorus, the drop: a crash and a sub boom, a rolling bass on the three
+        // sixteenths between the kicks, detuned saws stabbing the chords and the hook an octave up. The layers
+        // follow the play (LAYER_RUN: drums, then bass, then chords and hook). The difficulty adds detail (EASY
+        // has no sixteenth hats and an off-beat bass in place of the rolling one)
+        const P = PADS[document.body.dataset.theme] || PADS.neon, c = clubOf()[k.prog][bar % 4];
+        const root = 110 * Math.pow(2, (c[0] + k.shift) / 12), tones = c.slice(1).map(n => 440 * Math.pow(2, (n + k.shift) / 12));
         const lv = this.level, F = this.fever, sec = sectionOf(bar), ly = this.layer;
         const chorus = sec.kind === 'chorus', build = sec.kind === 'build', last = sec.bar === SEC_BARS - 1, pre = sec.bar === SEC_BARS - 2;
         const gap = build && last && pos >= 12; // the beat of silence before the drop
@@ -694,7 +751,7 @@
         // Snare: a clap on 2 and 4; through the build's last two bars a roll, eighths then sixteenths, growing
         const roll = build && ((pre && pos >= 8 && pos % 2 === 0) || (last && !gap));
         if (roll) drums(() => A.noise(t0, 0.06, 0.1 + 0.14 * ((pre ? pos - 8 : 8 + pos) / 20), 'bandpass', 1600 + 40 * pos));
-        else if ((pos === 4 || pos === 12) && !(build && last)) drums(() => A.clap(t0, S.snare ? 0.2 : 0.26));
+        else if ((pos === 4 || pos === 12) && !(build && last)) drums(() => A.clap(t0, 0.24));
         if (build && last && pos === 0) drums(() => A.riser(t0, six * 12, 0.16));
         // The drop: a crash and a sub boom on the chorus's first beat
         if (chorus && sec.bar === 0 && pos === 0 && i > 0) drums(() => { A.noise(t0, 0.9, 0.13, 'highpass', 4500); A.tone(root, t0, six * 6, 0.3, 'sine'); A.tone(root * 2, t0, six * 4, 0.1, 'triangle'); });
@@ -714,57 +771,36 @@
           if (turn > 0) drums(() => A.noise(t0, 0.8, 0.12, 'highpass', 4500));
           else if (turn < 0) drums(() => A.tone(55 * Math.pow(2, k.shift / 12), t0, six * 8, 0.2, 'sine'));
         }
-        // Hats: the off-beat (open in the chorus), sixteenth ghosts where there is drive, the style's own in between
-        const hv = S.hatVol || 0.09;
+        // Hats: the off-beat (open in the chorus) and sixteenth ghosts where there is drive
         if (!gap) {
-          if (pos % 4 === 2) drums(() => A.noise(t0, chorus ? 0.1 : 0.05, hv * (chorus ? 1.1 : 0.9), 'highpass', chorus ? 6000 : 7000));
-          else if (lv >= 1 && pos % 2 === 1 && (chorus || lv >= 3 || F)) drums(() => A.noise(t0, 0.02, hv * 0.5, 'highpass', 8500));
-          else if (lv >= 1 && pos % 4 !== 0 && S.hat[pos] !== '.') drums(() => A.noise(t0, 0.03, hv * 0.7, 'highpass', 7500));
+          if (pos % 4 === 2) drums(() => A.noise(t0, chorus ? 0.1 : 0.05, chorus ? 0.1 : 0.08, 'highpass', chorus ? 6000 : 7000));
+          else if (lv >= 1 && pos % 2 === 1 && (chorus || lv >= 3 || F)) drums(() => A.noise(t0, 0.02, 0.045, 'highpass', 8500));
         }
-        // Bass: the style's line in the verse and the build; in the chorus the off-beat bass of a club track (the
-        // note sits between the kicks, where the pump lets it through)
+        // Bass. Verse and the build's first half: a long note each half bar that the pump makes breathe. Chorus:
+        // the rolling bass (the three sixteenths between two kicks; the last an octave up from HARD; EASY keeps
+        // to the off-beat)
         if (ly >= 1 && !gap) {
-          const B = S.bass;
           if (chorus) {
-            if (pos % 4 === 2 || (lv >= 2 && pos % 4 === 3)) { const f = root * (pos % 4 === 3 ? 2 : 1); A.tone(f, t0, six * 1.5, B.vol * 1.15, 'sawtooth', 650); A.tone(f * 2, t0, six * 1.2, 0.08, 'sine'); }
-          } else if (!(build && last)) {
-            let bc = lv === 0 ? (pos % 4 === 0 ? 'r' : '.') : B.pat[pos];
-            if (lv >= 2 && bc === '.' && (pos === 7 || pos === 15)) bc = 'o';
-            if (bc !== '.') { const f = root * (bc === 'o' ? 2 : 1); A.tone(f, t, six * B.len, B.vol, B.type, B.lp); A.tone(f * 2, t, six * B.len * 0.75, 0.07, 'sine'); }
-          }
+            if (lv === 0 ? pos % 4 === 2 : pos % 4 !== 0) { const f = root * (lv >= 2 && pos % 4 === 3 ? 2 : 1); A.tone(f, t0, six * 0.9, 0.17, 'sawtooth', 600); A.tone(f * 2, t0, six * 0.8, 0.06, 'sine'); }
+          } else if (!(build && (pre || last)) && pos % 8 === 0) { A.tone(root, t0, six * 7.5, 0.15, 'sawtooth', 380); A.tone(root * 2, t0, six * 7.5, 0.07, 'sine'); }
         }
-        // Chords and lead: the style's pattern in the verse; an arpeggio that climbs through the build; in the
-        // chorus the supersaw stabs (CLUB_STAB: 3 + 3 + 4 + 3 + 3 sixteenths) with the lead on top
+        // Chords and hook
         if (ly >= 2 && !gap) {
-          const oct = F || chorus ? 2 : 1;
+          const note = ch => (ch === '3' ? tones[0] * 2 : tones[Number(ch) % tones.length]), odd = bar % 2;
           if (chorus) {
             if (CLUB_STAB[pos] === 'x') A.supersaw(tones, t0, six * 1.6, 0.03);
-            if (lv >= 1 ? pos % 2 === 0 : pos % 4 === 0) arp(i >> 1, L.vol * 0.8, oct, Math.min(L.len, 0.9));
+            const h = HOOK_C[odd][pos];
+            if (h !== '.') A.pluck(note(h) * 2, t0, six * 1.8, P.vol * 0.2, P.wave, P.cut);
           } else if (build) {
-            if (pos % 2 === 0 && !(last && pos >= 8)) arp(i >> 1, L.vol * (0.5 + 0.5 * (sec.bar * 16 + pos) / (SEC_BARS * 16)), last ? 2 : 1, 0.8);
+            // stabs: off-beats for two bars, eighths in the third, sixteenths in the last, each louder
+            const on = sec.bar < 2 ? pos % 4 === 2 : pre ? pos % 2 === 0 : true;
+            if (on) A.supersaw(tones, t0, six * (last ? 0.8 : 1.4), 0.014 + 0.016 * (sec.bar * 16 + pos) / (SEC_BARS * 16));
           } else {
-            let lc = lv === 0 ? (pos % 4 === 0 ? 'a' : '.') : L.pat[pos];
-            if (lc === '.' && (lv >= 3 || F >= 2)) lc = 'g';
-            if (lc === 'a') arp(i >> 1, L.vol, oct, L.len);
-            else if (lc === 's') stab(L.vol, oct);
-            else if (lc === 'g') arp((i >> 1) + 1, L.vol * 0.6, oct, Math.min(L.len, 0.9));
+            const h = HOOK_V[odd][pos];
+            if (h !== '.') { const f = note(h) * (F ? 2 : 1); A.pluck(f, t0, six * 2, P.vol * 0.23, P.wave, P.cut); A.pluck(f, t0 + six * 3, six * 2, P.vol * 0.09, P.wave, P.cut); }
           }
         }
       }
-    };
-    // Each theme's hit sound: a different timbre, always with the same instant attack, so timing feels
-    // the same; the pitch still climbs with the combo and follows the pack's key
-    const HITS = {
-      neon(A, t, f) { A.tone(f, t, 0.22, 0.55, 'triangle'); A.tone(f * 2, t, 0.12, 0.15, 'sine'); A.noise(t, 0.03, 0.2, 'bandpass', 3000); },
-      sunset(A, t, f) { A.tone(f, t, 0.3, 0.42, 'sine'); A.tone(f * 3, t, 0.08, 0.07, 'sine'); A.tone(f / 2, t, 0.15, 0.1, 'triangle'); A.noise(t, 0.025, 0.14, 'bandpass', 2200); },
-      aurora(A, t, f) { A.tone(f, t, 0.4, 0.36, 'sine'); A.tone(f * 2.76, t, 0.25, 0.09, 'sine'); A.noise(t, 0.02, 0.1, 'highpass', 5000); },
-      ocean(A, t, f) {
-        const o = A.ctx.createOscillator(); o.type = 'sine'; o.frequency.setValueAtTime(f * 1.6, t); o.frequency.exponentialRampToValueAtTime(f, t + 0.04);
-        A.env(o, t, 0.5, 0.2); o.start(t); o.stop(t + 0.22);
-        A.tone(f * 2, t, 0.1, 0.1, 'sine'); A.noise(t, 0.03, 0.12, 'bandpass', 2500);
-      },
-      volt(A, t, f) { A.tone(f, t, 0.12, 0.5, 'square', 3500); A.tone(f * 2, t, 0.06, 0.11, 'square', 4000); A.noise(t, 0.025, 0.2, 'highpass', 6000); },
-      gold(A, t, f) { A.tone(f, t, 0.15, 0.7, 'sawtooth', 2600); A.tone(f * 1.5, t, 0.12, 0.4, 'sawtooth', 2600); A.noise(t, 0.03, 0.18, 'bandpass', 3000); }
     };
     function lobbyMusic() {
       if (!prefs.music || ($('lobby').hidden && $('result').hidden)) return;
@@ -1984,7 +2020,7 @@
       if (lane !== undefined) {
         n.offSince = 0; n.lost = false;
         // Catching the next lane: a small tick and ring, so every step of the path has weight
-        if (n.onLane != null && lane !== n.onLane) { Audio.tick(true); Field.hit(lane, 'GREAT', 'catch'); }
+        if (n.onLane != null && lane !== n.onLane) { Audio.wick(lane > n.onLane); Field.hit(lane, 'GREAT', 'catch'); }
         n.onLane = lane;
         return false;
       }
@@ -2610,7 +2646,7 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = pointsFor({ PERFECT: 300, GREAT: 200, GOOD: 100 }[grade], tail ? 0 : n.exact, G.final ? 1.5 : 1);
-        G.score += gain; renderScore(); Audio.hit(G.combo, at, tail ? n.tail : n.arrive);
+        G.score += gain; renderScore(); Audio.hit(G.combo, at, tail ? n.tail : n.arrive, tail ? 'end' : 'tap');
         Field.hit(at, grade, tail ? 'end' : 'tap'); padFx(at, true);
         buzz(6);
       } else {
@@ -2652,7 +2688,7 @@
       if (ok) {
         G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo);
         const gain = pointsFor({ PERFECT: 1000, GREAT: 700, GOOD: 400 }[grade], n.exact, multOf(q));
-        G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo, lane, n.arrive);
+        G.score += gain; renderScore(); Field.gain(lane, gain, G.fever); Audio.hit(G.combo, lane, n.arrive, 'word');
         if (q.gold) { Audio.milestone(); G.golds = (G.golds || 0) + 1; }
         if (pad) { pad.classList.add('right'); setTimeout(() => pad.classList.remove('right'), 260); padFx(lane, true); }
         Field.hit(lane, grade, 'q', G.fever);
@@ -2813,7 +2849,7 @@
     function setFever() {
       const lvl = FEVER_AT.filter(n => G.combo >= n * comboK()).length;
       if (lvl > G.fever) {
-        Audio.fever(); Audio.feverUp(lvl);
+        Audio.feverUp(lvl);
         if (lvl >= 2) milestone(FEVER_NAMES[lvl - 1] + '!', lvl >= 4 ? 'rainbow' : lvl >= 3 ? 'hot' : 'gold');
       } else if (lvl < G.fever) {
         milestone(T.feverBreak, 'break'); Audio.drop();
