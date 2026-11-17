@@ -11,9 +11,9 @@
   // of EASY where the owner played it (a word every 8 beats: 3.9-4.3 s); the level of a pack never sets its tempo
   const CLUB_BPM = { 100: 112, 105: 116, 110: 120, 120: 118, 125: 124, 130: 122 };
   const STYLE_OF = { 100: 'house', 105: 'disco', 110: 'progressive', 120: 'future', 125: 'electro', 130: 'trance' };
-  // Beats from one gate to the next, repeating. 6-6-4 (NORMAL, HARD) is the 3-3-2 of dance music at the size of four
-  // bars: three words every four bars, each on beat 1 or 3 (about the demo's 5 beats a word, on the 16-beat form)
-  const SLOTS = { EASY: [8], NORMAL: [6, 6, 4], HARD: [6, 6, 4], EXTREME: [4] };
+  // Beats from one gate to the next, repeating. HARD's 6-6-4 is the 3-3-2 of dance music at the size of four bars:
+  // three words every four bars, each on beat 1 or 3
+  const SLOTS = { EASY: [8], NORMAL: [8], HARD: [6, 6, 4], EXTREME: [4] };
   // The demo's tempo factor per difficulty (arcade.js DIFFS.bpm: NORMAL x1, HARD x1.15, EXTREME x1.3); EASY x1, not
   // the demo's x0.8: EASY keeps the club tempo the owner played
   const TEMPO = { EASY: 1, NORMAL: 1, HARD: 1.15, EXTREME: 1.3 };
@@ -37,7 +37,7 @@
     return { gates, endBeat };
   }
   // How many words a 1-minute mix has: as many gates as fit its 30 word-bars (times the tempo factor, so a mix stays
-  // about a minute) with the END bar still inside them (15 / 22 / 25 / 38). The first gate uses no slot of the pattern
+  // about a minute) with the END bar still inside them (15 / 15 / 25 / 38). The first gate uses no slot of the pattern
   function mixWords(diff) {
     const pat = SLOTS[diff] || SLOTS.EASY;
     let n = 1, at = 0;

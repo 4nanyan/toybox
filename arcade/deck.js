@@ -279,10 +279,9 @@
         // The touch: a very short, very soft sine at tap time. Off where it would be heard late
         if (env.latency() <= M.touch.maxLatency && allow('touch')) sample('tick', t, gF, {});
       },
-      // (held: another long note is in the hand; its sound goes on, so the player's bus stays open)
-      miss(note, t, held) {
+      miss(note, t) {
         if (!sound()) return;
-        if (!held) graph.gate(false, env.at(t));
+        graph.gate(false, env.at(t));
         cutPlan(t, M.deck.dipLen, M.deck.dipHz);
         const h = note && longs.get(note.id);
         if (h) { h.stop(env.at(t), 0.05); longs.delete(note.id); }
@@ -294,12 +293,10 @@
         if (!ok) { if (h) h.stop(env.at(t), 0.04); return; }
         if (allow('touch')) voice('glass', t, gF, { midi: note.midi + 12, len: 0.12, vel: 0.5 });
       },
-      // A FADE's next lane is caught: the pitch glides to the chord tone that lane sounds (chart.js toneOf: on
-      // EXTREME a lane is not its tone's number)
       bend(note, lane, t) {
         if (!sound() || !note) return;
         const h = longs.get(note.id), tones = song.chordAt(Math.floor(note.beat / 4)).tones;
-        const to = tones[ARC.chart.toneOf(song.diff, ARC.clamp(lane, 0, 3))];
+        const to = tones[ARC.clamp(lane, 0, 3)];
         if (h && to != null) h.bend(Math.pow(2, (to - note.midi) / 12), env.at(t), 0.03);
         if (allow('touch')) sample('scratch', t, gF, { gain: 1, rate: to >= note.midi ? 1 : 0.75 });
       },
@@ -459,19 +456,13 @@
       crowd = ARC.clamp(crowd, 0, 100);
       if (crowd <= 0 && !easy && !failed) { failed = true; run.fail(t); }
     };
-    // (the long notes played so far: a tap missed while one of them is held leaves its sound on, as in the game)
-    const played = [];
     for (const note of chart ? chart.notes : []) {
       const ok = noteOk();
       if (note.type === 'end') { acts.push({ beat: note.beat, late: ok ? 0 : win, fn: t => run.end(ok, t) }); continue; }
-      if (!ok) {
-        const held = played.some(L => L.beat < note.beat - 1e-6 && note.beat < L.beat + L.len - 1e-6);
-        acts.push({ beat: note.beat, late: win, fn: t => { run.miss(note, t, held); crowd += noteCost; tally(0, t); } });
-        continue;
-      }
+      if (!ok) { acts.push({ beat: note.beat, late: win, fn: t => { run.miss(note, t); crowd += noteCost; tally(0, t); } }); continue; }
       acts.push({ beat: note.beat, late: 0, fn: t => { run.hit(note, 'PERFECT', t); crowd += 1; tally(100, t); } });
       if (note.type === 'fade') for (let k = 1; k < note.path.length; k++) acts.push({ beat: note.beat + k, late: 0, fn: t => run.bend(note, note.path[k], t) });
-      if (note.len > 0) { played.push(note); acts.push({ beat: note.beat + note.len, late: 0, fn: t => { run.release(note, true, t); crowd += 1; tally(100, t); } }); }
+      if (note.len > 0) acts.push({ beat: note.beat + note.len, late: 0, fn: t => { run.release(note, true, t); crowd += 1; tally(100, t); } });
     }
     (song.gates || []).forEach(g => {
       const ok = wordOk(), tap = play !== 'none';
@@ -741,7 +732,7 @@
     hit: (note, grade) => live('hit', note, grade, nowT()),
     release: (note, ok) => live('release', note, ok, nowT()),
     bend: (note, lane) => live('bend', note, lane, nowT()),
-    miss: (note, held) => live('miss', note, nowT(), !!held),
+    miss: note => live('miss', note, nowT()),
     gate: (g, ok, at) => (round ? round.gate(g, ok, Math.max(nowT(), Number.isFinite(at) ? at : 0)) : { cancel: () => true }),
     empty: () => live('empty', nowT()),
     fail: () => live('fail', nowT()),

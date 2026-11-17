@@ -58,12 +58,8 @@ This repository is public. Never put personal or sensitive information in it:
   global `ARC`; arcade/index.html loads them all with ONE `?v=`: bump every one together. Saved keys and formats,
   hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Run
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
-  never more than two contacts at once, a held long note counting as one; a beat of air before and after a long
-  note for the thumb that holds it (NORMAL: in every lane, nothing under it); from HARD the other thumb may tap under
-  a long note (owner, 2026-11-17): single taps on the half beat, in lanes it reaches without crossing the held note
-  or the fade's path, half a beat clear of its head and its end, nothing under a pair of long notes; room to read
-  around every word, and a word on screen at least a second after a right answer; charts stay fixed per stage and
-  difficulty, as in other rhythm games); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
+  never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
+  read around every word; charts stay fixed per stage and difficulty, as in other rhythm games); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:

@@ -20,10 +20,8 @@
   const VALUE = { PERFECT: 1, GREAT: 0.8, GOOD: 0.5, MISS: 0 };
   // A word weighs four notes: the letter cannot be had without the words at any difficulty
   const GATE_W = 4;
-  // Beats the answer stays up after a word: half a beat when right, longer when wrong (the right word is shown).
-  // chart.js keeps them with the other room around a word, so tools/check_charts.js measures the time a word is
-  // on screen from the same numbers
-  const HOLD_OK = ARC.chart.HOLD_OK, HOLD_MISS = ARC.chart.HOLD_MISS;
+  // Beats the answer stays up after a word: half a beat when right, longer when wrong (the right word is shown)
+  const HOLD_OK = 0.5, HOLD_MISS = { EASY: 2, NORMAL: 1, HARD: 1, EXTREME: 1 };
   // The crowd: 0..100. No drain over time, so a player who knows every word always reaches the end
   const CROWD_START = 50, CROWD_HIT = { PERFECT: 1, GREAT: 0.7, GOOD: 0.4 };
   const CROWD_MISS = { EASY: 2, NORMAL: 4, HARD: 5, EXTREME: 6 }, CROWD_WORD = { EASY: 6, NORMAL: 10, HARD: 12, EXTREME: 14 };
@@ -510,10 +508,24 @@
   //      holds the tap                                 -> a HIT
   //   4. else an EMPTY tap (EASY: nothing at all; NORMAL+: the combo breaks and the crowd loses 1.5; a press in
   //      a lane a held FADE passes through is its next lane being caught, not an empty tap)
-  // 2 and 3 never meet: chart.js keeps every note's window clear of the time a gate is answerable (on EASY no
-  // note in the answer zone nor on the beat before it).
+  // chart.js keeps a beat of air before a gate (on EASY no note in the answer zone nor on the beat before it).
+  // Above EASY, at the fastest packs (NORMAL and up play faster since 2026-11-17, song.tempoOf) the last note's
+  // GOOD window can reach a few ms into the gate's: a tap before the gate's beat that a waiting note of its lane
+  // can take is that note's (the earliest object takes the press, as rhythm games judge), so a late hit is never
+  // turned into an answer.
   // Pure: it decides and changes nothing. t: the tap's time on the judging clock (seconds)
   const SORT = { kind: 'ignored', gate: -1, note: -1, off: 0 };
+  // The earliest unjudged note in that lane (WIDE: that deck; END: any lane) whose GOOD window holds t: into S
+  function noteFor(S, lane, deck, t, lim) {
+    const r = R, D = ARC.deck;
+    for (let i = r.ni; i < r.notes.length; i++) {
+      const n = r.notes[i], o = t - D.timeOf(n.beat);
+      if (o < -lim) break;
+      if (o > lim || r.v.ns[i] !== 0) continue;
+      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return true; }
+    }
+    return false;
+  }
   function sortTap(lane, t) {
     const S = SORT, r = R;
     S.kind = 'ignored'; S.gate = -1; S.note = -1; S.off = 0;
@@ -521,14 +533,12 @@
     const D = ARC.deck, lim = r.winD + EPS, deck = lane < 2 ? 0 : 1;
     if (r.gi < r.gates.length && r.shown >= r.gi) {                                     // 2
       const g = r.gates[r.gi], o = t - D.timeOf(g.beat);
-      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) { S.kind = 'answer'; S.gate = r.gi; S.off = o; return S; }
+      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) {
+        if (!r.easy && o < 0 && noteFor(S, lane, deck, t, lim)) return S;
+        S.kind = 'answer'; S.gate = r.gi; S.off = o; return S;
+      }
     }
-    for (let i = r.ni; i < r.notes.length; i++) {                                       // 3
-      const n = r.notes[i], o = t - D.timeOf(n.beat);
-      if (o < -lim) break;
-      if (o > lim || r.v.ns[i] !== 0) continue;
-      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return S; }
-    }
+    if (noteFor(S, lane, deck, t, lim)) return S;                                       // 3
     for (let k = 0; k < 2; k++) {                                                       // 4
       const h = r.hold[k], n = h.id >= 0 ? r.notes[h.id] : null;
       if (n && n.path && n.path.includes(lane)) return S;
@@ -628,7 +638,6 @@
     const h = r.hold[r.hold[0].id < 0 ? 0 : 1];
     h.id = i; h.lane = lane; h.seg = 0; h.free = false;
   }
-  const inHand = h => h.id >= 0 && !h.free;
   // A note nobody played. A long note has two judgements (its head and its end) and both are lost, but it is one
   // mistake: the crowd and the sound answer once
   function missNote(i, beat) {
@@ -639,8 +648,7 @@
     crowd(-CROWD_MISS[r.diff]);
     log(n.type, i, 'MISS', NaN);
     if (n.type === 'end') { v.end = 2; ARC.deck.end(false); FXO.ok = false; FXO.fc = false; ARC.field.fx('end', FXO); return ended(); }
-    // (a long note in the hand sounds on, so the player's bus stays open; one a pause let go is silent since)
-    ARC.deck.miss(n, inHand(r.hold[0]) || inHand(r.hold[1]));
+    ARC.deck.miss(n);
     FXO.lane = n.lane; FXO.deck = n.deck; FXO.wide = n.type === 'wide';
     ARC.field.fx('miss', FXO);
   }
@@ -1091,19 +1099,13 @@
       next();
     };
   }
-  // A kind of note the player meets for the first time gets one line in the prompt through the first bars. 'under':
-  // a tap that falls while a long note is held (HARD, EXTREME since 2026-11-17), played by the other thumb
+  // A kind of note the player meets for the first time gets one line in the prompt through the first bars
   function hintFor(chart) {
-    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false, under: false };
-    const longs = chart.notes.filter(n => n.len > 0 && n.type !== 'end');
+    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false };
     for (const n of chart.notes) {
-      if (n.type === 'tap') {
-        has.lane = true;
-        if (n.pair >= 0) has.double = true;
-        if (!has.under && longs.some(L => L.beat < n.beat && n.beat < L.beat + L.len)) has.under = true;
-      } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true;
+      if (n.type === 'tap') { has.lane = true; if (n.pair >= 0) has.double = true; } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true;
     }
-    return ['lane', 'hold', 'double', 'fade', 'under'].find(k => has[k] && !seen[k]) || '';
+    return ['lane', 'hold', 'double', 'fade'].find(k => has[k] && !seen[k]) || '';
   }
 
   async function start(opts) {
