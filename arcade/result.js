@@ -1,5 +1,5 @@
 // The result of a round (ARC.result): the pay-off, and the door to learning. The grade lands first and is the one
-// big thing on the screen; the score counts up; on EASY the words that were missed are listed with the way to
+// big thing on the screen; the score counts up; the words that were missed (any difficulty) are listed with the way to
 // learn them as the screen's main button. main.js calls show(run, outcome) once the record, the XP and the words
 // to learn are stored: this file only draws, except for the × of a word ("I know this one") and the timing offset.
 (() => {
@@ -25,7 +25,7 @@
   const ICON_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z" fill="currentColor"/></svg>';
 
-  // The one result on screen: { id, run, out, root, calm, easy, items, listed, learned, next, offset, toggled, timers, raf, shownAt, done }
+  // The one result on screen: { id, run, out, root, calm, items, listed, learned, next, offset, toggled, timers, raf, shownAt, done }
   let S = null, seq = 0, bound = false;
 
   // Sound is an extra: audio.js or deck.js may be missing, locked or broken, and the result must still show
@@ -109,8 +109,7 @@
     const { run } = S, right = int(run.wRight), total = int(run.wTotal);
     const tape = Array.from(run.tape || []).slice(0, 120);
     const all = run.mark === '+';
-    const note = all ? `<p class="rs-wnote gold">${esc(T.rsAllRight)}</p>`
-      : !S.easy ? `<p class="rs-wnote">${esc(T.rsEasyOnly)}</p>` : '';
+    const note = all ? `<p class="rs-wnote gold">${esc(T.rsAllRight)}</p>` : '';
     return `<div class="rs-words" data-rv="w">
       <p class="rs-wcount"><span class="label">${esc(T.rsWords)}</span> <span class="rs-wnum"><b class="num">${right}</b><span class="num rs-of">/${total}</span></span></p>
       ${tape.length ? `<div class="rs-tape${all ? ' gold' : ''}${tape.length > TAPE_DENSE ? ' dense' : ''}" id="rs-tape" aria-hidden="true">${tape.map(v => `<i${v === 1 ? ' class="ok"' : v === 2 ? ' class="no"' : ''}></i>`).join('')}</div>` : ''}
@@ -198,14 +197,14 @@
     </div>`;
   }
   // One main button by what just happened: words to learn -> learn them; a stopped or failed run -> again; a mix
-  // has no next stage -> again; EASY without its + (and nothing left to learn) -> again, for the +, unless the
+  // has no next stage -> again; a run without its + (and nothing left to learn) -> again, for the +, unless the
   // words have just been learned in the study app (S.learned: the stage is done with); else the next stage (the
   // last stage of a pack: back to the set list)
   function primaryKind() {
     const { run } = S;
-    if (S.easy && S.items.length && wl()) return 'learn';
+    if (S.items.length && wl()) return 'learn';
     if (run.stopped || run.failed || run.mode !== 'stage') return 'again';
-    if (S.easy && run.mark !== '+' && !S.learned) return 'again';
+    if (run.mark !== '+' && !S.learned) return 'again';
     // (the review boxes are one stage with no set list: again, whatever the grade)
     if (mine()) return 'again';
     return S.next ? 'next' : 'list';
@@ -499,7 +498,7 @@
     const P = ARC.packs, mix = run.mode === 'mix';
     const stages = (run.c && run.t && P.stages(run.c, run.t)) || [];
     S = { id: ++seq, run, out: outcome || {}, root, calm: ARC.quiet(), timers: [], raf: 0, done: false, shownAt: performance.now(),
-      easy: run.diff === P.MARK_DIFF, items: [], offset: null,
+      items: [], offset: null,
       // (My review boxes are one stage; a mix has no place in the set list)
       next: !mix && run.t && run.t.kind !== 'mine' ? stages.find(s => s.n === run.stage + 1) || null : null };
     S.items = learnItems(run, S.out);

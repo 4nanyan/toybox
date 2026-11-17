@@ -11,9 +11,15 @@
   // of EASY where the owner played it (a word every 8 beats: 3.9-4.3 s); the level of a pack never sets its tempo
   const CLUB_BPM = { 100: 112, 105: 116, 110: 120, 120: 118, 125: 124, 130: 122 };
   const STYLE_OF = { 100: 'house', 105: 'disco', 110: 'progressive', 120: 'future', 125: 'electro', 130: 'trance' };
-  // Beats from one gate to the next, repeating. HARD's 6-6-4 is the 3-3-2 of dance music at the size of four bars:
-  // three words every four bars, each on beat 1 or 3
-  const SLOTS = { EASY: [8], NORMAL: [8], HARD: [6, 6, 4], EXTREME: [4] };
+  // Beats from one gate to the next, repeating. 6-6-4 (NORMAL, HARD) is the 3-3-2 of dance music at the size of four
+  // bars: three words every four bars, each on beat 1 or 3 (about the demo's 5 beats a word, on the 16-beat form)
+  const SLOTS = { EASY: [8], NORMAL: [6, 6, 4], HARD: [6, 6, 4], EXTREME: [4] };
+  // The demo's tempo factor per difficulty (arcade.js DIFFS.bpm: HARD x1.15, EXTREME x1.3); EASY and NORMAL x1
+  const TEMPO = { EASY: 1, NORMAL: 1, HARD: 1.15, EXTREME: 1.3 };
+  // A stage's tempo: EASY the club tempo (the owner's pace); above, the higher of the club tempo and the demo's
+  // pack tempo (the slot), times the demo's factor: never slower than before 2026-11-17 nor than the demo
+  const tempoOf = (slot, diff) => { const club = CLUB_BPM[slot] || 120;
+    return diff === 'EASY' || !TEMPO[diff] ? club : Math.round(Math.max(club, slot || 0) * TEMPO[diff]); };
   const V = 1;
 
   // ---------- Gates and form ----------
@@ -29,12 +35,12 @@
     const endBeat = Math.ceil((beat + 4) / 4) * 4;
     return { gates, endBeat };
   }
-  // How many words a 1-minute mix has: as many gates as fit its 30 word-bars with the END bar still inside them
-  // (15 / 15 / 22 / 30). The first gate uses no slot of the pattern
+  // How many words a 1-minute mix has: as many gates as fit its 30 word-bars (times the tempo factor, so a mix stays
+  // about a minute) with the END bar still inside them (15 / 22 / 25 / 38). The first gate uses no slot of the pattern
   function mixWords(diff) {
     const pat = SLOTS[diff] || SLOTS.EASY;
     let n = 1, at = 0;
-    while (at + pat[(n - 1) % pat.length] <= 116) { at += pat[(n - 1) % pat.length]; n++; }
+    while (at + pat[(n - 1) % pat.length] <= Math.floor(116 * (TEMPO[diff] || 1))) { at += pat[(n - 1) % pat.length]; n++; }
     return n;
   }
   // Sections after the intro, for W bars from the first gate's bar to the END bar. Every boundary is a multiple of
@@ -252,7 +258,7 @@
     const trackId = String(o.trackId || ''), stage = mix ? 0 : Math.floor(o.stage) || 0;
     const tag = 'toybox-arcade|c' + V + '|' + trackId + '|' + (mix ? 'mix|' + (o.date || '') : stage);
     const seed = ARC.hash32(tag), rnd = ARC.rng(seed);
-    const bpm = CLUB_BPM[o.bpmSlot] || 120, style = STYLE_OF[o.bpmSlot] || 'progressive';
+    const bpm = tempoOf(o.bpmSlot, diff), style = STYLE_OF[o.bpmSlot] || 'progressive';
     const introBars = mix ? 2 : 4;
     const { gates, endBeat } = gatesOf(words, diff, introBars);
     const endBar = endBeat / 4, bars = endBar + 1;
@@ -326,5 +332,5 @@
     return song;
   }
 
-  ARC.song = { V, CLUB_BPM, STYLE_OF, SLOTS, build, plain, formOf, gatesOf, mixWords };
+  ARC.song = { V, TEMPO, tempoOf, CLUB_BPM, STYLE_OF, SLOTS, build, plain, formOf, gatesOf, mixWords };
 })();

@@ -2,6 +2,8 @@
 // For every stage of every pack and every difficulty (and the 1-minute mix of every pack) it builds the song and
 // the chart exactly as the page does, runs ARC.chart.check (the two-thumb rules, the room around every word),
 // verifies the form (a gate on every section's first downbeat, the drop gate, the END bar on a downbeat) and
+// checks what a chart cannot see by itself (never more than two contacts at any onset, held long notes counted; a
+// word's GOOD window never meets a note's at the top pitch; the busiest 4 bars; the shortest time between two words),
 // prints how busy each difficulty is against its target, the share of note kinds and a digest of all charts:
 // a change of the generator changes the digest, so it is never changed by accident. Exit code 1 on any violation.
 // No dependencies. Stage sizes come from the PACK_SIZES block of arcade/index.html, the packs from arcade/packs.js.
@@ -25,7 +27,16 @@ require(path.join(DIR, 'chart.js'));
 const ARC = window.ARC;
 const DIFFS = ARC.DIFF_IDS;
 // Presses per second, answers included (the design's targets; EASY must not be busier than the demo was)
-const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.1, 1.5], HARD: [1.45, 1.95], EXTREME: [2.2, 3.0] };
+// Floors: the medians before 2026-11-17 (no difficulty gets less busy); ceilings: the reference ladder
+const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.38, 1.6], HARD: [1.77, 2.6], EXTREME: [2.32, 4.0] };
+// Busiest 4 bars at the top pitch (+8 %), presses per second: at most Project Sekai Master's highest measured
+// taps/s (6.5); EASY at most the old EASY's (1.07, mean of the 5 measured stages)
+const PEAK_MAX = { EASY: 1.07, NORMAL: 6.5, HARD: 6.5, EXTREME: 6.5 }, TOP = 1.08;
+// Shortest time from one word to the next at the top pitch, s: the old EXTREME's shortest (4 beats at 183 BPM);
+// EASY: today's (8 beats at 124 BPM)
+const WORD_MIN = { EASY: 3.87, NORMAL: 1.31, HARD: 1.31, EXTREME: 1.31 };
+const wordMins = {}; ARC.DIFF_IDS.forEach(d => { wordMins[d] = []; });
+const peaks = {}; ARC.DIFF_IDS.forEach(d => { peaks[d] = []; });
 
 let violations = 0, charts = 0, digest = 2166136261;
 const per = {}, types = {}, lengths = {};
@@ -65,6 +76,30 @@ function one(where, opts) {
     const s = song.sectionAt(bar);
     if (s.kind === 'build' && bar === s.bar + s.bars - 1 && song.backing(bar, 3).some(e => e.beat >= bar * 4 + 3 && e.part !== 'riser' && e.part !== 'pad')) fail(where, `the beat before the drop is not silent (bar ${bar})`);
   }
+  // Peak: the most presses in 16 beats from any press (gates included), at the top pitch
+  const P = chart.notes.map(n => n.beat).concat(song.gates.map(g => g.beat)).sort((a, b) => a - b);
+  let pk = 0;
+  for (let i = 0, j = 0; i < P.length; i++) { while (j < P.length && P[j] < P[i] + 16 - 1e-6) j++; pk = Math.max(pk, j - i); }
+  const pps = pk / (16 * 60 / (song.bpm * (song.diff === 'EASY' || song.mix ? 1 : TOP)));
+  peaks[chart.diff].push(pps);
+  if (pps > PEAK_MAX[song.diff] + 1e-9) fail(where, `peak ${pps.toFixed(2)} presses/s`);
+  // Reading time: the shortest slot between two words at the top pitch
+  const topSpb = 60 / (song.bpm * (song.diff === 'EASY' || song.mix ? 1 : TOP));
+  let wmin = Infinity;
+  for (let i = 1; i < song.gates.length; i++) wmin = Math.min(wmin, (song.gates[i].beat - song.gates[i - 1].beat) * topSpb);
+  if (Number.isFinite(wmin)) { wordMins[song.diff].push(wmin); if (wmin < WORD_MIN[song.diff] - 1e-9) fail(where, `a word ${wmin.toFixed(3)} s after the one before`); }
+  // Contacts: at every onset, presses there plus long notes held across it, never more than two
+  const body = chart.notes.filter(n => n.type !== 'end');
+  body.forEach(n => {
+    const at = body.filter(m => Math.abs(m.beat - n.beat) < 1e-6).length;
+    const held = body.filter(m => m.len > 0 && m.beat < n.beat - 1e-6 && m.beat + m.len > n.beat + 1e-6).length;
+    if (at + held > 2) fail(where, `${at + held} contacts at beat ${n.beat}`);
+  });
+  // A word's window and its neighbours' never meet, at the top pitch: 2 x GOOD fits in the smaller of FIRST and LAST
+  if (song.diff !== 'EASY') {
+    const beatS = 60 / (song.bpm * (song.mix ? 1 : TOP)), room = Math.min(ARC.chart.FIRST[song.diff], ARC.chart.LAST[song.diff]) * beatS;
+    if (2 * chart.win[2] / 1000 > room + 1e-9) fail(where, `windows meet: 2 x ${chart.win[2]} ms > ${(room * 1000).toFixed(0)} ms`);
+  }
   per[chart.diff].push(chart.stats.perSecond);
   lengths[chart.diff].push(song.duration());
   chart.notes.forEach(n => { types[chart.diff][n.type] = (types[chart.diff][n.type] || 0) + 1; });
@@ -95,6 +130,9 @@ for (const d of DIFFS) {
   const share = Object.entries(types[d]).map(([k, v]) => `${k} ${(100 * v / total).toFixed(1)}%`).join(', ');
   const ok = p.med >= lo && p.med <= hi;
   if (!ok) off++;
+  const pk = stat(peaks[d]), wm = stat(wordMins[d]);
+  console.log(`${d.padEnd(8)} shortest word slot (top pitch) min ${wm.min.toFixed(3)} s`);
+  console.log(`${d.padEnd(8)} peak 4 bars (top pitch) median ${pk.med.toFixed(2)} max ${pk.max.toFixed(2)}`);
   console.log(`${d.padEnd(8)} presses/s min ${p.min.toFixed(2)} median ${p.med.toFixed(2)} max ${p.max.toFixed(2)} (target ${lo}-${hi}${ok ? '' : ': OUTSIDE'}) | length ${mmss(l.min)}-${mmss(l.max)}, median ${mmss(l.med)} | ${share}`);
 }
 if (verbose) {

@@ -33,7 +33,8 @@
   // ---------- Grades ----------
   // Two grades, side by side (owner, 2026-11-15). The rank says how the hands did: S, A, B, C, D from the timing
   // accuracy (F: the crowd is gone; never stored). The mark says how the words did: "+" every word right, "-" fewer
-  // than MARK_MINUS % right, nothing in between; it is given on EASY only. Shown together like school grades (S+,
+  // than MARK_MINUS % right, nothing in between; it is given on every difficulty, each on its own record (owner,
+  // 2026-11-17; until then on EASY only), never to a mix. Shown together like school grades (S+,
   // A, B-). The mark outranks the rank: B+ is above a plain A, because knowing every word is the point.
   // These lines never move: stored ranks are worked out again from the stored accuracy (init)
   const RANKS = ['F', 'D', 'C', 'B', 'A', 'S'], MARKS = ['-', '', '+'], MARK_MINUS = 80;
@@ -168,7 +169,7 @@
     if (!counted) { const prev = k ? copy(recsOf(BEST_KEY)[k]) : null; return { counted: false, isNew: false, prev, rec: prev, grade: gradeOf(prev) }; }
     // (the home page's Today tile and its backup merge only know the ranks D to S on a record)
     const rank = rankIdx(run.rank) > 0 ? RANKS[rankIdx(run.rank)] : rankOf(run.acc);
-    const mark = !mix && run.diff === P.MARK_DIFF && (run.mark === '+' || run.mark === '-') ? run.mark : '';
+    const mark = !mix && (run.mark === '+' || run.mark === '-') ? run.mark : '';
     const res = put(k, { score: run.score, rank, mark, acc: run.acc, combo: Number(run.combo) || 0, fc: !!run.fc });
     return { counted: true, isNew: res.isNew, prev: res.prev, rec: res.rec, grade: gradeOf(res.rec) };
   }
@@ -370,8 +371,9 @@
     const out = viewOf(v);
     if (out && JSON.stringify(out) !== JSON.stringify(store.get(LAST_KEY))) store.set(LAST_KEY, out);
   }
-  // arcade-coach-v1: the steps of the first-run coach, 1 once passed or skipped
-  const COACH_STEPS = ['tap', 'word', 'lane', 'hold', 'double', 'fade'];
+  // arcade-coach-v1: the steps of the first-run coach, 1 once passed or skipped ('under', the taps under a long
+  // note, since 2026-11-17: a flag more in the same object, old data reads as before)
+  const COACH_STEPS = ['tap', 'word', 'lane', 'hold', 'double', 'fade', 'under'];
   function coach() {
     const v = store.get(COACH_KEY), out = {};
     COACH_STEPS.forEach(s => { out[s] = isObj(v) && v[s] ? 1 : 0; });
