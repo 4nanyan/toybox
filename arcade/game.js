@@ -20,8 +20,10 @@
   const VALUE = { PERFECT: 1, GREAT: 0.8, GOOD: 0.5, MISS: 0 };
   // A word weighs four notes: the letter cannot be had without the words at any difficulty
   const GATE_W = 4;
-  // Beats the answer stays up after a word: half a beat when right, longer when wrong (the right word is shown)
-  const HOLD_OK = 0.5, HOLD_MISS = { EASY: 2, NORMAL: 1, HARD: 1, EXTREME: 1 };
+  // Beats the answer stays up after a word: half a beat when right, longer when wrong (the right word is shown).
+  // chart.js keeps them with the other room around a word, so tools/check_charts.js measures the time a word is
+  // on screen from the same numbers
+  const HOLD_OK = ARC.chart.HOLD_OK, HOLD_MISS = ARC.chart.HOLD_MISS;
   // The crowd: 0..100. No drain over time, so a player who knows every word always reaches the end
   const CROWD_START = 50, CROWD_HIT = { PERFECT: 1, GREAT: 0.7, GOOD: 0.4 };
   const CROWD_MISS = { EASY: 2, NORMAL: 4, HARD: 5, EXTREME: 6 }, CROWD_WORD = { EASY: 6, NORMAL: 10, HARD: 12, EXTREME: 14 };
@@ -405,8 +407,8 @@
 
     // Lines of the coach, by the beat
     while (r.texts && r.textI < r.texts.length && beat >= r.texts[r.textI].beat) { const x = r.texts[r.textI++]; if (!r.gates.length) showText(T.gmCheck, T[x.key] || ''); }
-    // The next word, when the hold of the one before ends
-    if (beat >= r.showAt) showNext();
+    // The next word, when the hold of the one before ends (a run that is over asks nothing more: see below)
+    if (!r.over && beat >= r.showAt) showNext();
     // EASY: the answer zone opens and the four cells show it
     if (r.easy && !r.zoneOn && r.gi < G && r.shown >= r.gi && beat >= gates[r.gi].beat - ZONE) {
       r.zoneOn = true;
@@ -424,8 +426,10 @@
     if (r.bi < r.bounds.length && beat >= r.bounds[r.bi] - PITCH_LEAD) decidePitch(r.bounds[r.bi++]);
 
     // The word at the line. EASY: a choice standing as it lands is the answer. No answer by the end of the
-    // GOOD window: MISS
-    while (r.gi < G) {
+    // GOOD window: MISS. Once the run is over (its END bar judged, or its crowd gone with "End the run") nothing
+    // more is judged: presses are ignored then, so a word or a note in the ring-out is never counted, and a word
+    // nobody could answer never goes on the list of words to learn
+    while (!r.over && r.gi < G) {
       const gt = D.timeOf(gates[r.gi].beat);
       if (tj < gt) break;
       // (after a stalled stretch: a word nobody saw is still asked, and missed, so every word is asked once)
@@ -435,7 +439,7 @@
       gateDone(r.gi, -1, 'MISS', 0, NaN);
     }
     // Notes whose window has closed
-    for (let i = r.ni; i < notes.length; i++) {
+    for (let i = r.ni; !r.over && i < notes.length; i++) {
       if (tj <= D.timeOf(notes[i].beat) + r.winD) break;
       if (v.ns[i] === 0) missNote(i, beat);
     }
@@ -624,6 +628,7 @@
     const h = r.hold[r.hold[0].id < 0 ? 0 : 1];
     h.id = i; h.lane = lane; h.seg = 0; h.free = false;
   }
+  const inHand = h => h.id >= 0 && !h.free;
   // A note nobody played. A long note has two judgements (its head and its end) and both are lost, but it is one
   // mistake: the crowd and the sound answer once
   function missNote(i, beat) {
@@ -634,7 +639,8 @@
     crowd(-CROWD_MISS[r.diff]);
     log(n.type, i, 'MISS', NaN);
     if (n.type === 'end') { v.end = 2; ARC.deck.end(false); FXO.ok = false; FXO.fc = false; ARC.field.fx('end', FXO); return ended(); }
-    ARC.deck.miss(n, r.hold[0].id >= 0 || r.hold[1].id >= 0);
+    // (a long note in the hand sounds on, so the player's bus stays open; one a pause let go is silent since)
+    ARC.deck.miss(n, inHand(r.hold[0]) || inHand(r.hold[1]));
     FXO.lane = n.lane; FXO.deck = n.deck; FXO.wide = n.type === 'wide';
     ARC.field.fx('miss', FXO);
   }

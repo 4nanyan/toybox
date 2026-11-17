@@ -24,6 +24,10 @@
   const FIRST = { EASY: 2, NORMAL: 1.5, HARD: 1, EXTREME: 1 };
   const LAST = { EASY: 3, NORMAL: 1, HARD: 1, EXTREME: 1 };
   const ANSWER_ZONE = 2;
+  // Beats the answer stays up after a word before the next word comes on (game.js reads them): half a beat when
+  // right, longer when wrong, so the right word can be read (two beats on EASY, one above; the demo showed it for
+  // half a second). A word is on screen for its slot less these (tools/check_charts.js measures it)
+  const HOLD_OK = 0.5, HOLD_MISS = { EASY: 2, NORMAL: 1, HARD: 1, EXTREME: 1 };
   // Finest step a difficulty plays, in sixteenths: EASY whole beats, NORMAL and HARD eighths, EXTREME sixteenths
   // (only as pairs that alternate thumbs)
   const GRID = { EASY: 4, NORMAL: 2, HARD: 2, EXTREME: 1 };
@@ -37,7 +41,8 @@
     HARD:    { intro: 4,   verse: 4.5, build: 5,   drop: 6,   break: 3 },
     EXTREME: { intro: 4,   verse: 8,   build: 9,   drop: 10,  break: 4 }
   };
-  // Long notes and two-thumb notes, as chances per slot (per accent for DOUBLE: HARD in a DROP, EXTREME everywhere)
+  // Long notes and two-thumb notes, as chances per slot (DOUBLE: per tap on a whole beat, HARD in a DROP, EXTREME
+  // everywhere; PAIR: per HOLD). Tuned with tools/check_charts.js against TARGET, as DENSITY is (no standard exists)
   const LONG = {
     EASY:    { hold: 0,    fade: 0,    pair: 0,   double: 0 },
     NORMAL:  { hold: 0.3,  fade: 0,    pair: 0,   double: 0 },
@@ -45,16 +50,27 @@
     EXTREME: { hold: 0.1,  fade: 0.75, pair: 0.3, double: 0.6 }
   };
   const deckOf = lane => (lane < 2 ? 0 : 1);
-  // Lane of each chord tone. EXTREME deals the tones to the thumbs in turn (even tones left, odd right, the lower
-  // one inside): every step of the tune changes thumbs and jumps two lanes or more
+  // Lane of each chord tone. EXTREME deals the tones to the thumbs in turn (even tones left, odd right; tones 0 and
+  // 3 in the inner lanes, 2 and 1 in the outer): a step to the next chord tone up or down changes thumbs and jumps
+  // two lanes or more (91% of the tune's steps, measured over every stage)
   const LANE_OF = { NORMAL: [0, 1, 2, 3], HARD: [0, 1, 2, 3], EXTREME: [1, 3, 0, 2] };
-  // Under a long note the other thumb plays single taps no finer than this (beats)
+  // The chord tone a lane sounds (LANE_OF turned round; EASY and the coach: the lane itself). A note added in a lane
+  // (the twin of a DOUBLE, the other half of a HOLD pair, a tap of the fill) sounds it, and a FADE glides to it
+  // (deck.js bend): on EXTREME as on HARD, where a lane is its tone, a DOUBLE is two chord tones and a FADE's pitch
+  // follows its lanes
+  const TONE_OF = {};
+  Object.keys(LANE_OF).forEach(d => { TONE_OF[d] = [0, 1, 2, 3].map(l => LANE_OF[d].indexOf(l)); });
+  const toneOf = (diff, lane) => (TONE_OF[diff] ? TONE_OF[diff][lane] : lane);
+  // Under a long note the other thumb plays single taps no finer than this (beats): eighths, the finest step HARD
+  // plays (GRID); sixteenths come only as pairs that alternate thumbs (rule 3), and under a long note one thumb is free
   const UNDER = { HARD: 0.5, EXTREME: 0.5 };
-  // Beats the other thumb keeps clear either side of a long note's head and of its end (HARD, EXTREME)
+  // Beats the other thumb keeps clear either side of a long note's head and of its end (HARD, EXTREME): half a beat,
+  // the shortest gap one thumb ever gets (rule 3)
   const AIR = 0.5;
   // EXTREME: the free thumb fills every UNDER step under a long note with a chord tone
   const FILL = { EXTREME: true };
-  // The tune passed to the other thumb under a long note keeps its notes on whole beats only
+  // The tune passed to the other thumb under a long note keeps its notes on whole beats only (a choice, no standard:
+  // the tune keeps its strong beats when it moves to the other thumb)
   const PASS_STEP = 1;
   // The other thumb's lanes while L is held: its own deck, outside every lane L covers (no crossing)
   const reachOf = L => { const c = L.path || [L.lane], lo = Math.min.apply(null, c), hi = Math.max.apply(null, c);
@@ -104,7 +120,8 @@
     const seen = new Set();
     const plan = picked.filter(p => (seen.has(p.c.idx) ? false : (seen.add(p.c.idx), true)));
 
-    // From hook notes to notes: lane = chord tone; EASY: the deck alone (a WIDE note, either lane of that thumb)
+    // From hook notes to notes: lane = chord tone (EXTREME: LANE_OF, the thumbs in turn); EASY: the deck alone (a
+    // WIDE note, either lane of that thumb)
     let notes = plan.map(p => {
       const h = p.c.h;
       const ln = diff === 'EASY' ? deckOf(h.tone) * 2 : LANE_OF[diff][h.tone];
@@ -152,9 +169,9 @@
       notes.forEach(n => {
         const rate = n.sec === 'drop' || diff === 'EXTREME' ? long.double : 0;
         if (n.type !== 'tap' || !near(n.beat, Math.round(n.beat)) || rnd() >= rate) return;
-        const lane = diff === 'EXTREME' ? (n.lane + 2) % 4 : 3 - n.lane;
-        extra.push({ id: 0, beat: n.beat, type: 'tap', lane, deck: deckOf(lane), len: 0, path: null, pair: -2, midi: song.chordAt(Math.floor(n.beat / 4)).tones[lane],
-          tone: lane, hook: -1, hlen: 0, sec: n.sec, slot: n.slot, twin: n });
+        const lane = diff === 'EXTREME' ? (n.lane + 2) % 4 : 3 - n.lane, tone = toneOf(diff, lane);
+        extra.push({ id: 0, beat: n.beat, type: 'tap', lane, deck: deckOf(lane), len: 0, path: null, pair: -2, midi: song.chordAt(Math.floor(n.beat / 4)).tones[tone],
+          tone, hook: -1, hlen: 0, sec: n.sec, slot: n.slot, twin: n });
       });
       extra.forEach(e => { e.twin.pair = -2; e.twin.twin = e; notes.push(e); });
     }
@@ -163,9 +180,9 @@
       const extra = [];
       notes.forEach(n => {
         if (n.type !== 'hold' || rnd() >= long.pair) return;
-        const lane = 3 - n.lane;
-        extra.push({ id: 0, beat: n.beat, type: 'hold', lane, deck: deckOf(lane), len: n.len, path: null, pair: -2, midi: song.chordAt(Math.floor(n.beat / 4)).tones[lane],
-          tone: lane, hook: -1, hlen: n.len, sec: n.sec, slot: n.slot, twin: n });
+        const lane = 3 - n.lane, tone = toneOf(diff, lane);
+        extra.push({ id: 0, beat: n.beat, type: 'hold', lane, deck: deckOf(lane), len: n.len, path: null, pair: -2, midi: song.chordAt(Math.floor(n.beat / 4)).tones[tone],
+          tone, hook: -1, hlen: n.len, sec: n.sec, slot: n.slot, twin: n });
       });
       extra.forEach(e => { e.twin.pair = -2; e.twin.twin = e; notes.push(e); });
     }
@@ -221,8 +238,8 @@
         let k = 0;
         for (let t = L.beat + AIR; t <= endOf(L) - AIR + 1e-6; t += UNDER[diff]) {
           if (notes.some(n => !n.out && near(n.beat, t))) { k++; continue; }
-          const lane = free[k++ % free.length];
-          notes.push({ id: 0, beat: t, type: 'tap', lane, deck: deckOf(lane), len: 0, path: null, pair: -1, midi: song.chordAt(Math.floor(t / 4)).tones[lane], tone: lane, hook: -1, hlen: 0, sec: L.sec, slot: L.slot });
+          const lane = free[k++ % free.length], tone = toneOf(diff, lane);
+          notes.push({ id: 0, beat: t, type: 'tap', lane, deck: deckOf(lane), len: 0, path: null, pair: -1, midi: song.chordAt(Math.floor(t / 4)).tones[tone], tone, hook: -1, hlen: 0, sec: L.sec, slot: L.slot });
         }
       });
       notes.sort((a, b) => a.beat - b.beat || a.lane - b.lane);
@@ -319,7 +336,8 @@
           if (!(x.beat > a - 1 - 1e-6 && x.beat < b + 1 - 1e-6)) continue;
           if (isLong(x)) { say(3, x, 'two long notes in each other\'s air'); continue; }
           const cover = L.path || [L.lane];
-          if (!UNDER[diff]) say(3, x, 'inside the air of a long note');
+          // (the owner's rule, not the generator's tables: NORMAL keeps its long notes alone)
+          if (diff !== 'HARD' && diff !== 'EXTREME') say(3, x, 'inside the air of a long note');
           else if (x.deck === L.deck || cover.includes(x.lane)) say(3, x, 'the holding thumb has a beat of air');
           else if (Math.abs(x.beat - a) < AIR - 1e-6 || Math.abs(x.beat - b) < AIR - 1e-6) say(3, x, 'the head and the end are read alone');
           else if (x.beat > a && x.beat < b) {
@@ -373,5 +391,5 @@
     return { song, chart, script };
   }
 
-  ARC.chart = { V, LANE_OF, UNDER, AIR, FILL, TRAVEL, WINDOWS, FIRST, LAST, ANSWER_ZONE, GRID, DENSITY, LONG, build, check, coach };
+  ARC.chart = { V, LANE_OF, toneOf, UNDER, AIR, FILL, TRAVEL, WINDOWS, FIRST, LAST, ANSWER_ZONE, HOLD_OK, HOLD_MISS, GRID, DENSITY, LONG, build, check, coach };
 })();

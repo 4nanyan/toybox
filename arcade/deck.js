@@ -294,10 +294,12 @@
         if (!ok) { if (h) h.stop(env.at(t), 0.04); return; }
         if (allow('touch')) voice('glass', t, gF, { midi: note.midi + 12, len: 0.12, vel: 0.5 });
       },
+      // A FADE's next lane is caught: the pitch glides to the chord tone that lane sounds (chart.js toneOf: on
+      // EXTREME a lane is not its tone's number)
       bend(note, lane, t) {
         if (!sound() || !note) return;
         const h = longs.get(note.id), tones = song.chordAt(Math.floor(note.beat / 4)).tones;
-        const to = tones[ARC.clamp(lane, 0, 3)];
+        const to = tones[ARC.chart.toneOf(song.diff, ARC.clamp(lane, 0, 3))];
         if (h && to != null) h.bend(Math.pow(2, (to - note.midi) / 12), env.at(t), 0.03);
         if (allow('touch')) sample('scratch', t, gF, { gain: 1, rate: to >= note.midi ? 1 : 0.75 });
       },
