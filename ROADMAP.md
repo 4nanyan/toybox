@@ -505,8 +505,7 @@ still in the tree, a few lines long: a page kept by the service worker from befo
 sends that page to the new one (one reload per visit, and the tab bar if that fails). Remove it in 2027-01 or later.
 
 **The idea, unchanged.** A known word comes back fast, on the beat. Two grades: a rank for the hands (S to D) and,
-on every difficulty (owner, 2026-11-17; EASY only before), a mark for the words (+ / −); words missed on any
-difficulty go on the list of words to learn. The player is
+on EASY only, a mark for the words (+ / −); words missed on EASY go on the list of words to learn. The player is
 the DJ of a club track made in code. The arcade is the way in, and it is loud where the learning pages are calm.
 
 **The game now.** Every stage is its own composed track and every word of the stage is a GATE: a bar across the
@@ -518,37 +517,27 @@ Between gates the player plays notes of the track's own lead line.
 | | EASY | NORMAL | HARD | EXTREME |
 |---|---|---|---|---|
 | Beats from one word to the next | 8 | 8 | 6, 6, 4 (three words in four bars) | 4 |
-| Tempo, BPM (`song.tempoOf`, since 2026-11-17) | the club tempo, 112–124 | 112–130 (x1) | 129–150 (x1.15) | 146–169 (x1.3) |
-| Time per word, HSK 1 (slot 120) | 4.07 s at 118 | 4.00 s at 120 | 2.61 / 2.61 / 1.74 s at 138 | 1.54 s at 156 |
+| Time per word at 118 BPM | 4.07 s | 4.07 s | 3.05 / 3.05 / 2.03 s | 2.03 s |
 | Meaning and answers on screen (beats; after a wrong answer) | 7.5 (6) | 7.5 (7) | 5.5, 5.5, 3.5 (5, 5, 3) | 3.5 (3) |
 | Notes | WIDE (a bar two lanes wide: left or right thumb) | TAP, HOLD | + DOUBLE, FADE | + sixteenth pairs, HOLD pairs |
-| Presses per second, answers included (median over all stages): at the club tempo / as played | 0.58 / 0.58 | 1.38 / 1.38 | 1.77 / 2.05 | 2.33 / 3.04 |
-| Words in the 1-minute mix | 15 | 15 | 25 | 38 |
+| Presses per second, answers included (median over all stages) | 0.58 | 1.38 | 1.77 | 2.32 |
+| Words in the 1-minute mix | 15 | 15 | 22 | 30 |
 | Note travel at speed x1 (beats) | 8 | 6 | 5 | 4 |
 | Timing windows ± ms, PERFECT / GREAT / GOOD (the demo's, kept) | 110 / 180 / 260 | 90 / 150 / 230 | 75 / 125 / 200 | 60 / 105 / 170 |
 
-- Tempo per difficulty (owner, 2026-11-17: "all of them too easy"). Measured against the demo, the club charts were
-  denser but slower (HARD 125 against the demo's 138 BPM). EASY plays the club tempo of the pack's stored `bpm` slot
-  (`CLUB_BPM`: 100 → 112, 105 → 116, 110 → 120, 120 → 118, 125 → 124, 130 → 122), so EASY keeps the reading time the
-  owner played (3.6 s at the fastest pack). NORMAL, HARD and EXTREME play the higher of that and the slot, times the
-  demo's factor x1 / x1.15 / x1.3 (`tempoOf`): 112–130, 129–150 and 146–169 BPM; the 1-minute mix holds as many more
-  words. A pack's level never sets its tempo; the lobby shows the tempo of the chosen difficulty. The same day a
-  harder chart (tighter windows, closer words, more doubles and fades, taps under long notes) was built and played;
-  the owner kept the tempo and took the rest back, so charts, windows and the two-thumb rules are as before.
-  At the fastest packs the last note's GOOD window can now reach a few ms into a gate's: a tap before the gate's beat
-  that a waiting note of its lane can take is that note's (the earliest object takes the press), so a late hit is
-  never turned into an answer.
+- One tempo per pack for all four difficulties: the stored `bpm` slot maps to a club tempo (`CLUB_BPM` in song.js:
+  100 → 112, 105 → 116, 110 → 120, 120 → 118, 125 → 124, 130 → 122), so EASY keeps the reading time the owner played
+  (3.6 s for meaning and answers at the fastest pack) and a pack's level never sets its tempo. The demo's tempo
+  factor per difficulty (x0.8 to x1.3) is gone: harder means the word comes sooner and the hands do more.
 - EASY, the answer zone: in the last two beats before a gate nothing else falls and any tap chooses an answer
   (a ring on its cell; a later tap moves the choice; nothing is revealed before the beat). On the beat the choice is
   judged, so a known word is never lost to timing and mashing every lane still loses. Above EASY the answer is the
   first tap inside the GOOD window, as in the demo.
 - After a wrong answer the meaning stays with the right word lit in gold and its reading (pinyin, kana) for two
   beats on EASY, one above (the demo showed it for half a second). Every word once per run, as before.
-- EASY cannot fail: the meter stops at zero and the track stays thin, so the whole stage is always played. Above EASY
-  an empty floor is FAILED (no record, no mark; "keep playing" or "end the run"); the words it asked are still noted,
-  and with "end the run" nothing is judged after the fail. A run stopped with a word asked (✕, Escape, Leave, or the
-  page closed) notes those words on any difficulty (the demo noted nothing for a stopped run; EASY only until
-  2026-11-17).
+- EASY cannot fail: the meter stops at zero and the track stays thin, so the whole stage is always played and its
+  missed words reach the list. Above EASY an empty floor is FAILED (no record; "keep playing" or "end the run").
+  A stopped EASY run still notes the words it asked (a change: the demo noted nothing for a stopped run).
 - One meter, the crowd (0 to 100, starts at 50), replaces life, fever and the music's layers: right words and hits
   raise it, misses lower it, and its zone, read once per bar, sets how much of the track plays and how bright the
   room is. No drain over time.
@@ -602,8 +591,7 @@ content plumbing, carried over and checked equal against a dump of the demo for 
 shared parts), `lobby.css`, `round.css`, `result.css`; texts `i18n.js`. The track list is in `packs.js`
 (`ALL_COURSES`); `V_SENT`, `V_ZH` and the `PACK_SIZES` block stay in the page. Tools: `tools/build_packs.js`
 (as before, now reading packs.js), `tools/check_charts.js` (every stage at every difficulty and every mix: 1,700
-charts; the two-thumb rules, the form, the densities (held to their targets at the club tempo, the rate as played
-beside them), a digest; run it when song.js or chart.js changes),
+charts; the two-thumb rules, the form, the densities, a digest; run it when song.js or chart.js changes),
 `tools/listen.html` (renders any stage's track to a WAV: the page for ears).
 
 **Saved data.** Same keys and formats. Runs of this game are written under new modes in `arcade-best-v2` (stage n
@@ -627,11 +615,7 @@ and through the test hooks, and a model of the rules predicts every judgement of
 a round writes nothing to the DOM between words; the lobby and the result were looked at in five written languages at 320 and 390 px; an old page kept by the
 service worker, a missing file and a pack that never loads all leave a way out. Not tested: a real phone, Safari
 and iOS, Firefox, Bluetooth latency, a screen reader, a restore from the back-forward cache, and how any of it
-sounds: nobody has listened to the tracks yet (`tools/listen.html` writes them to WAV files for that). The tempo per
-difficulty and words on every difficulty (2026-11-17): every chart passes the checker; bots played every difficulty
-perfectly and sloppily (wrong lanes, skipped words, late and early taps); words went on and off the list on every
-difficulty, marks landed on their own records, stopped and failed runs noted their words. Not played by a person
-at the new tempos; the tracks at 146–169 BPM render in `tools/listen.html` but nobody has heard them.
+sounds: nobody has listened to the tracks yet (`tools/listen.html` writes them to WAV files for that).
 
 **Next.** The encore (missed words asked once more after the last drop, outside the count); a "words only" way to
 play for screen readers and switches; more than one kit; the list of words to learn on Today and in the backup;
@@ -1221,7 +1205,7 @@ reading and listening, work, everyday and screen, HSK 7-9); then Japanese and Ko
 
 ## Arcade as the centre: two grades, the word mark (2026-11-15, UTC; step 1 live)
 Carried into the rebuilt game of 2026-11-16 with these changes: a word weighs four notes in the accuracy at every
-difficulty; EASY cannot fail; a stopped run notes the words it asked (EASY only until 2026-11-17); records of the new game use the modes
+difficulty; EASY cannot fail; a stopped EASY run notes the words it asked; records of the new game use the modes
 `s<n>d` and `rushd`; "Next" below is partly built (words to learn offered from the lobby).
 Owner's direction: the arcade is what this app has that others do not, so it becomes the main way in. Words known
 there count; only words missed there go to the learning mode; a stage not beaten should make one want to learn its
@@ -1239,7 +1223,7 @@ words. Later, with many users, a community.
 - Tests (Chromium, bot): a perfect stage gives S+, 51/51, each word once, the record and the stage list show S+; a
   mixed run with 41/50 gives A with no mark and does not replace an earlier B+; a run whose life ran out is FAILED
   and keeps nothing; a record from the SSS days shows S. Not played by a person since the change.
-- **Step 2, live: words to learn** (superseded 2026-11-17, Step 4). After a run on EASY or NORMAL (owner: on HARD and EXTREME one misses words one
+- **Step 2, live: words to learn.** After a run on EASY or NORMAL (owner: on HARD and EXTREME one misses words one
   knows, so nothing is noted there) the arcade notes its words on a list kept on the device (`toybox-learn-v1`,
   `ToyboxApp.learn` in shared/app.js): a word missed goes on it, unless its part already holds it as mastered; a word
   answered right comes off it. Words answered right are not sent to the review (far too much to review). The
@@ -1256,7 +1240,7 @@ words. Later, with many users, a community.
   and the right progress, nothing saved on opening; practising the listed words to the end saves only them as
   mastered, clears them from the list, puts them in the review and shows the way back to the stage (both study
   apps); a HARD run notes nothing. Not tried by a person or on a real phone.
-- **Step 3, live: EASY is where the words are judged** (superseded 2026-11-17, Step 4) (owner, 2026-11-15: "record on EASY only, so everyone plays
+- **Step 3, live: EASY is where the words are judged** (owner, 2026-11-15: "record on EASY only, so everyone plays
   EASY; get the + there first, then stack the others if one wants"). The word mark (+ / −) is given on EASY only,
   and so are the words to learn (`MARK_DIFF`, `LEARN_DIFFS`): there the rhythm asks least, so a miss is a word not
   known. NORMAL, HARD and EXTREME give their rank alone. The stage list shows each stage's ladder: its best at
@@ -1266,12 +1250,6 @@ words. Later, with many users, a community.
   in their records. Checked in Chromium: ladder "S+ A H B" / "B− N H X" at 390 and 320 px without overflow; a mixed
   60-second run on EASY shows its mark live and lists its 2 missed words, the same on NORMAL shows a rank alone and
   notes nothing.
-- **Step 4, live: words judged on every difficulty** (owner, 2026-11-17: a strong player finds EASY dull). The mark
-  and the words to learn work on EASY, NORMAL, HARD and EXTREME, each mark on its own record, never on a mix;
-  `MARK_DIFF` is gone and `LEARN_DIFFS` is all four. Above EASY a word is right only inside the gate's GOOD window,
-  so a slip of rhythm is listed and × takes it off ("Missed in this run"). A stopped or failed run gets no mark and
-  still notes its words. A stage has its "+" once any difficulty has one (the stage a pack opens on, the deck hint,
-  the crate count). Tested in Chromium by bots on every difficulty (33 flows); not played by a person.
 - **Next (agreed, not built):** a stage without a "+" offers its words to learn from the stage list too; a stage's
   "+" marks its part as known in the learning mode; the list of words to learn shown on Today and Learn; the list
   in the backup file.

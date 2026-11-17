@@ -106,15 +106,12 @@ Every level of the mix is one line of <code>MIX</code> in <code>arcade/synth.js<
     fill($('diff'), ARC.DIFF_IDS.map(d => [d, d]));
     fill($('theme'), Object.keys(ARC.synth.TIMBRES).map(t => [t, t]));
     const packs = () => courses[$('course').value].tracks;
-    // (a pack's tempo follows the difficulty: EASY plays the club tempo, NORMAL and above song.tempoOf)
-    const packLabel = t => `${(t.name && t.name.en) || t.id} (${ARC.song.tempoOf(t.bpm, $('diff').value)} BPM, ${ARC.song.STYLE_OF[t.bpm] || 'progressive'})`;
-    const setPacks = () => { fill($('pack'), packs().map((t, i) => [i, packLabel(t)])); setStages(); };
-    const relabel = () => { packs().forEach((t, i) => { const o = $('pack').options[i]; if (o) o.textContent = packLabel(t); }); };
+    const setPacks = () => { fill($('pack'), packs().map((t, i) => [i, `${(t.name && t.name.en) || t.id} (${ARC.song.CLUB_BPM[t.bpm] || 120} BPM, ${ARC.song.STYLE_OF[t.bpm] || 'progressive'})`])); setStages(); };
     const setStages = () => {
       const x = courses[$('course').value], t = packs()[$('pack').value];
       fill($('stage'), P.stages(x.c, t).map(sg => [sg.n, `${sg.n} · ${sg.size} words`]).concat([['mix', '1-minute mix']]));
     };
-    $('course').onchange = setPacks; $('pack').onchange = setStages; $('diff').onchange = relabel;
+    $('course').onchange = setPacks; $('pack').onchange = setStages;
     // (opens on HSK 1: Chinese is the course done in full)
     const zh = courses.findIndex(x => x.c.id === 'chinese');
     if (zh >= 0) $('course').value = zh;

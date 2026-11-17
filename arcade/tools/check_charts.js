@@ -24,14 +24,12 @@ require(path.join(DIR, 'song.js'));
 require(path.join(DIR, 'chart.js'));
 const ARC = window.ARC;
 const DIFFS = ARC.DIFF_IDS;
-// Presses per second, answers included, at the pack's club tempo (the design's targets; EASY must not be busier than
-// the demo was). Since 2026-11-17 NORMAL and above play faster (song.tempoOf); the target is held to the density
-// alone, so each chart's rate is read back at its club tempo, and the rate actually played is printed beside it
+// Presses per second, answers included (the design's targets; EASY must not be busier than the demo was)
 const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.1, 1.5], HARD: [1.45, 1.95], EXTREME: [2.2, 3.0] };
 
 let violations = 0, charts = 0, digest = 2166136261;
-const per = {}, club = {}, types = {}, lengths = {};
-DIFFS.forEach(d => { per[d] = []; club[d] = []; types[d] = {}; lengths[d] = []; });
+const per = {}, types = {}, lengths = {};
+DIFFS.forEach(d => { per[d] = []; types[d] = {}; lengths[d] = []; });
 const fail = (where, msg) => { violations++; if (violations <= 40) console.error(`VIOLATION ${where}: ${msg}`); };
 const eat = s => { for (let i = 0; i < s.length; i++) { digest ^= s.charCodeAt(i); digest = Math.imul(digest, 16777619) >>> 0; } };
 
@@ -68,7 +66,6 @@ function one(where, opts) {
     if (s.kind === 'build' && bar === s.bar + s.bars - 1 && song.backing(bar, 3).some(e => e.beat >= bar * 4 + 3 && e.part !== 'riser' && e.part !== 'pad')) fail(where, `the beat before the drop is not silent (bar ${bar})`);
   }
   per[chart.diff].push(chart.stats.perSecond);
-  club[chart.diff].push(chart.stats.perSecond * (ARC.song.CLUB_BPM[opts.bpmSlot] || 120) / song.bpm);
   lengths[chart.diff].push(song.duration());
   chart.notes.forEach(n => { types[chart.diff][n.type] = (types[chart.diff][n.type] || 0) + 1; });
   eat(JSON.stringify(chart.notes) + JSON.stringify(song.gates) + JSON.stringify(song.form));
@@ -93,12 +90,12 @@ const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2
 console.log(`${charts} charts`);
 let off = 0;
 for (const d of DIFFS) {
-  const p = stat(club[d]), q = stat(per[d]), l = stat(lengths[d]), [lo, hi] = TARGET[d];
+  const p = stat(per[d]), l = stat(lengths[d]), [lo, hi] = TARGET[d];
   const total = Object.values(types[d]).reduce((a, b) => a + b, 0);
   const share = Object.entries(types[d]).map(([k, v]) => `${k} ${(100 * v / total).toFixed(1)}%`).join(', ');
   const ok = p.med >= lo && p.med <= hi;
   if (!ok) off++;
-  console.log(`${d.padEnd(8)} presses/s at the club tempo min ${p.min.toFixed(2)} median ${p.med.toFixed(2)} max ${p.max.toFixed(2)} (target ${lo}-${hi}${ok ? '' : ': OUTSIDE'}); as played median ${q.med.toFixed(2)} max ${q.max.toFixed(2)} | length ${mmss(l.min)}-${mmss(l.max)}, median ${mmss(l.med)} | ${share}`);
+  console.log(`${d.padEnd(8)} presses/s min ${p.min.toFixed(2)} median ${p.med.toFixed(2)} max ${p.max.toFixed(2)} (target ${lo}-${hi}${ok ? '' : ': OUTSIDE'}) | length ${mmss(l.min)}-${mmss(l.max)}, median ${mmss(l.med)} | ${share}`);
 }
 if (verbose) {
   const { song, chart } = one('hsk1/1/EASY (again, for show)', { trackId: 'hsk1', stage: 1, words: 51, diff: 'EASY', bpmSlot: 120 });
