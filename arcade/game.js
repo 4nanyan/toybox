@@ -482,12 +482,13 @@
     const r = R;
     r.crowd = ARC.clamp(r.crowd + d, 0, 100);
     r.v.crowd = r.crowd;
-    // EASY cannot fail: it is where the words are judged, so the whole stage is always played
+    // EASY cannot fail: the gentlest difficulty always plays the whole stage, so every word of it is asked
     if (r.crowd <= 0 && !r.easy && !r.failed && !r.coach) fail();
   }
   function fail() {
     const r = R;
-    r.failed = true; r.v.failed = 1; r.v.rank = 'F';
+    // (a failed run gets no mark: the corner shows F alone)
+    r.failed = true; r.v.failed = 1; r.v.rank = 'F'; r.v.mark = '';
     ARC.deck.fail();
     ARC.field.fx('fail', FXO);
     // "End the run" in the settings: the result comes once the record has stopped turning
@@ -579,7 +580,7 @@
     judge(GATE_W, grade, s);
     crowd(ok ? (g.drop ? CROWD_DROP : CROWD_RIGHT) + (grade === 'PERFECT' ? 1 : 0) : -CROWD_WORD[r.diff]);
     r.asked.push({ idx: card.idx, ok, right: card.right, mean: card.mean, read: card.read || '' });
-    if (r.easy && !r.coach) v.mark = ARC.save.markOf(r.wRight, r.asked.length);
+    if (!r.coach && !r.failed) v.mark = ARC.save.markOf(r.wRight, r.asked.length);
     // (an armed sound is already on its way)
     if (!r.armed) ARC.deck.gate(g, ok);
     FXO.lane = ok ? card.lane : lane; FXO.ok = ok; FXO.grade = grade; FXO.drop = !!g.drop;
@@ -633,7 +634,7 @@
     crowd(-CROWD_MISS[r.diff]);
     log(n.type, i, 'MISS', NaN);
     if (n.type === 'end') { v.end = 2; ARC.deck.end(false); FXO.ok = false; FXO.fc = false; ARC.field.fx('end', FXO); return ended(); }
-    ARC.deck.miss(n);
+    ARC.deck.miss(n, r.hold[0].id >= 0 || r.hold[1].id >= 0);
     FXO.lane = n.lane; FXO.deck = n.deck; FXO.wide = n.type === 'wide';
     ARC.field.fx('miss', FXO);
   }
@@ -817,10 +818,10 @@
       // (a context built again is told before it runs: that is the sound coming back, not going away)
       if (state === 'running') R.hadSound = true; else if (R.hadSound && !rebuilt) pause();
     });
-    // The phone's back (or the tab closed) in the middle of an EASY run: the words asked so far are still noted
+    // The phone's back (or the tab closed) in the middle of a run: the words asked so far are still noted
     window.addEventListener('pagehide', () => {
       const r = R, m = r && r.o.meta;
-      if (!m || !r.easy || r.done || !r.asked.length) return;
+      if (!m || r.done || !r.asked.length) return;
       try { ARC.packs.noteWords({ pack: m.pack, diff: r.diff, asked: r.asked }); } catch (e) { console.error(e); }
     });
     ARC.on('screen', name => { if (name !== 'round' && R) leave(); });
@@ -955,7 +956,7 @@
     clearTimeout(toastT);
     toastT = setTimeout(() => { toastEl.hidden = true; }, 6000);
   }
-  // ✕, Escape, "Leave": on EASY with a word asked, the run ends as STOPPED, so its words are still noted;
+  // ✕, Escape, "Leave": with a word asked (any difficulty), the run ends as STOPPED, so its words are still noted;
   // anything else goes back to the lobby
   function quit() {
     const r = R;
@@ -964,7 +965,7 @@
     // The END bar is judged and the last chord rings (or the crowd is gone and the run ends): the run is complete
     // and is handed over as it is, never thrown away or turned into a stopped one
     if (r.o.meta && r.over && !r.done) { finish(false); return; }
-    if (r.o.meta && r.easy && r.asked.length > 0 && !r.done) finish(true); else toLobby();
+    if (r.o.meta && r.asked.length > 0 && !r.done) finish(true); else toLobby();
   }
 
   // ---------- The end: the run ----------
@@ -976,8 +977,8 @@
     const run = {
       c: m.c, t: m.t, trackId: m.t.id, kind: m.t.kind, stage: m.stage, stageName: m.stageName, mode: m.mode, diff: r.diff, tonight: m.tonight,
       words: r.gates.length, score: r.score, acc: r.acc, rank: failed ? 'F' : ARC.save.rankOf(r.acc),
-      // The mark is for the words of a whole EASY run
-      mark: r.easy && !failed && !stopped ? ARC.save.markOf(r.wRight, n) : '',
+      // The mark is for the words of a whole run, on every difficulty: none for a stopped or failed one
+      mark: !failed && !stopped ? ARC.save.markOf(r.wRight, n) : '',
       combo: r.maxCombo, fc: r.counts.MISS === 0, counts: Object.assign({}, r.counts), judged: r.judged,
       wRight: r.wRight, wTotal: n, asked: r.asked, tape: Array.from(r.v.tape),
       stopped: !!stopped, failed, allBoxes: m.t.kind === 'mine' ? !!ARC.packs.mine.allOn(m.c.id) : false,
@@ -1084,13 +1085,19 @@
       next();
     };
   }
-  // A kind of note the player meets for the first time gets one line in the prompt through the first bars
+  // A kind of note the player meets for the first time gets one line in the prompt through the first bars. 'under':
+  // a tap that falls while a long note is held (HARD, EXTREME since 2026-11-17), played by the other thumb
   function hintFor(chart) {
-    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false };
+    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false, under: false };
+    const longs = chart.notes.filter(n => n.len > 0 && n.type !== 'end');
     for (const n of chart.notes) {
-      if (n.type === 'tap') { has.lane = true; if (n.pair >= 0) has.double = true; } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true;
+      if (n.type === 'tap') {
+        has.lane = true;
+        if (n.pair >= 0) has.double = true;
+        if (!has.under && longs.some(L => L.beat < n.beat && n.beat < L.beat + L.len)) has.under = true;
+      } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true;
     }
-    return ['lane', 'hold', 'double', 'fade'].find(k => has[k] && !seen[k]) || '';
+    return ['lane', 'hold', 'double', 'fade', 'under'].find(k => has[k] && !seen[k]) || '';
   }
 
   async function start(opts) {

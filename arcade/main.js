@@ -24,7 +24,8 @@
     const ladderBefore = staged ? save.ladder(run.trackId, run.stage) : null;
     const record = save.record(run);
     const award = save.award(run, run.words);
-    // Words are judged on EASY only: a word missed there is a word to learn, one answered right comes off the list
+    // Words are judged on every difficulty, stopped and failed runs included: a word missed is a word to learn,
+    // one answered right comes off the list (a coach step never reaches here)
     const noted = run.pack && run.asked && run.asked.length
       ? packs.noteWords({ pack: run.pack, diff: run.diff, asked: run.asked }) : null;
     if (record.counted && run.kind !== 'mine') {
