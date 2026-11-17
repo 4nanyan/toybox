@@ -14,7 +14,8 @@
   // Beats from one gate to the next, repeating. 6-6-4 (NORMAL, HARD) is the 3-3-2 of dance music at the size of four
   // bars: three words every four bars, each on beat 1 or 3 (about the demo's 5 beats a word, on the 16-beat form)
   const SLOTS = { EASY: [8], NORMAL: [6, 6, 4], HARD: [6, 6, 4], EXTREME: [4] };
-  // The demo's tempo factor per difficulty (arcade.js DIFFS.bpm: HARD x1.15, EXTREME x1.3); EASY and NORMAL x1
+  // The demo's tempo factor per difficulty (arcade.js DIFFS.bpm: NORMAL x1, HARD x1.15, EXTREME x1.3); EASY x1, not
+  // the demo's x0.8: EASY keeps the club tempo the owner played
   const TEMPO = { EASY: 1, NORMAL: 1, HARD: 1.15, EXTREME: 1.3 };
   // A stage's tempo: EASY the club tempo (the owner's pace); above, the higher of the club tempo and the demo's
   // pack tempo (the slot), times the demo's factor: never slower than before 2026-11-17 nor than the demo

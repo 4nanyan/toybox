@@ -3,7 +3,8 @@
 // the chart exactly as the page does, runs ARC.chart.check (the two-thumb rules, the room around every word),
 // verifies the form (a gate on every section's first downbeat, the drop gate, the END bar on a downbeat) and
 // checks what a chart cannot see by itself (never more than two contacts at any onset, held long notes counted; a
-// word's GOOD window never meets a note's at the top pitch; the busiest 4 bars; the shortest time between two words),
+// word's GOOD window never meets a note's at the top pitch; the busiest 4 bars; the shortest time between two words
+// and the time a word is on screen),
 // prints how busy each difficulty is against its target, the share of note kinds and a digest of all charts:
 // a change of the generator changes the digest, so it is never changed by accident. Exit code 1 on any violation.
 // No dependencies. Stage sizes come from the PACK_SIZES block of arcade/index.html, the packs from arcade/packs.js.
@@ -27,15 +28,26 @@ require(path.join(DIR, 'chart.js'));
 const ARC = window.ARC;
 const DIFFS = ARC.DIFF_IDS;
 // Presses per second, answers included (the design's targets; EASY must not be busier than the demo was)
-// Floors: the medians before 2026-11-17 (no difficulty gets less busy); ceilings: the reference ladder
+// Floors: the medians before 2026-11-17 (no difficulty gets less busy); ceilings: headroom chosen above the tuned
+// medians (no standard: they only catch a generator that runs away)
 const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.38, 1.6], HARD: [1.77, 2.6], EXTREME: [2.32, 4.0] };
-// Busiest 4 bars at the top pitch (+8 %), presses per second: at most Project Sekai Master's highest measured
-// taps/s (6.5); EASY at most the old EASY's (1.07, mean of the 5 measured stages)
+// Busiest 4 bars at the top pitch (+8 %), presses per second: at most Project Sekai Master's highest whole-song
+// average in our sample (6.47 taps/s, 7 Master charts: tap_count / music_time); EASY at most the old EASY's (1.07,
+// mean of the 5 measured stages)
 const PEAK_MAX = { EASY: 1.07, NORMAL: 6.5, HARD: 6.5, EXTREME: 6.5 }, TOP = 1.08;
-// Shortest time from one word to the next at the top pitch, s: the old EXTREME's shortest (4 beats at 183 BPM);
-// EASY: today's (8 beats at 124 BPM)
+// Word pace: the shortest time from one word's gate to the next at the top pitch, s: the old EXTREME's shortest
+// (4 beats at 183 BPM); EASY: today's (8 beats at 124 BPM). This is gate to gate, not reading time: the old arcade
+// showed the next question as soon as one was answered, the new one keeps the answer up for HOLD_OK or HOLD_MISS
+// beats (chart.js), so a word is on screen for less
 const WORD_MIN = { EASY: 3.87, NORMAL: 1.31, HARD: 1.31, EXTREME: 1.31 };
-const wordMins = {}; ARC.DIFF_IDS.forEach(d => { wordMins[d] = []; });
+// Time on screen after a right word (the slot less HOLD_OK), at the top pitch, s: at least the old arcade's own
+// figure for reading, choosing and tapping a known word ("about a second", its EXTREME PERFECT answer time of 1000 ms,
+// arcade.js DIFFS). After a miss (the slot less HOLD_MISS, the right word being shown) it is printed, not held to a
+// floor; next to it the old EXTREME's like-for-like times at its top tempo (169 BPM + 8 %): 1.315 s after a right
+// word, 1.145 s after a miss (its next question came once the 170 ms GOOD window had closed)
+const READ_MIN = 1.0, OLD_SCREEN = 'old EXTREME 1.315 / 1.145 s';
+const wordMins = {}, okMins = {}, missMins = {};
+ARC.DIFF_IDS.forEach(d => { wordMins[d] = []; okMins[d] = []; missMins[d] = []; });
 const peaks = {}; ARC.DIFF_IDS.forEach(d => { peaks[d] = []; });
 
 let violations = 0, charts = 0, digest = 2166136261;
@@ -83,11 +95,20 @@ function one(where, opts) {
   const pps = pk / (16 * 60 / (song.bpm * (song.diff === 'EASY' || song.mix ? 1 : TOP)));
   peaks[chart.diff].push(pps);
   if (pps > PEAK_MAX[song.diff] + 1e-9) fail(where, `peak ${pps.toFixed(2)} presses/s`);
-  // Reading time: the shortest slot between two words at the top pitch
+  // Word pace (gate to gate) and time on screen (after a right word, after a miss), shortest, at the top pitch
   const topSpb = 60 / (song.bpm * (song.diff === 'EASY' || song.mix ? 1 : TOP));
-  let wmin = Infinity;
-  for (let i = 1; i < song.gates.length; i++) wmin = Math.min(wmin, (song.gates[i].beat - song.gates[i - 1].beat) * topSpb);
-  if (Number.isFinite(wmin)) { wordMins[song.diff].push(wmin); if (wmin < WORD_MIN[song.diff] - 1e-9) fail(where, `a word ${wmin.toFixed(3)} s after the one before`); }
+  let wmin = Infinity, okMin = Infinity, missMin = Infinity;
+  for (let i = 1; i < song.gates.length; i++) {
+    const gap = song.gates[i].beat - song.gates[i - 1].beat;
+    wmin = Math.min(wmin, gap * topSpb);
+    okMin = Math.min(okMin, (gap - ARC.chart.HOLD_OK) * topSpb);
+    missMin = Math.min(missMin, (gap - ARC.chart.HOLD_MISS[song.diff]) * topSpb);
+  }
+  if (Number.isFinite(wmin)) {
+    wordMins[song.diff].push(wmin); okMins[song.diff].push(okMin); missMins[song.diff].push(missMin);
+    if (wmin < WORD_MIN[song.diff] - 1e-9) fail(where, `a word ${wmin.toFixed(3)} s after the one before`);
+    if (okMin < READ_MIN - 1e-9) fail(where, `a word on screen ${okMin.toFixed(3)} s after a right word`);
+  }
   // Contacts: at every onset, presses there plus long notes held across it, never more than two
   const body = chart.notes.filter(n => n.type !== 'end');
   body.forEach(n => {
@@ -130,8 +151,8 @@ for (const d of DIFFS) {
   const share = Object.entries(types[d]).map(([k, v]) => `${k} ${(100 * v / total).toFixed(1)}%`).join(', ');
   const ok = p.med >= lo && p.med <= hi;
   if (!ok) off++;
-  const pk = stat(peaks[d]), wm = stat(wordMins[d]);
-  console.log(`${d.padEnd(8)} shortest word slot (top pitch) min ${wm.min.toFixed(3)} s`);
+  const pk = stat(peaks[d]), wm = stat(wordMins[d]), om = stat(okMins[d]), mm = stat(missMins[d]);
+  console.log(`${d.padEnd(8)} shortest word slot (top pitch) min ${wm.min.toFixed(3)} s | on screen after a right word min ${om.min.toFixed(3)} s, after a miss min ${mm.min.toFixed(3)} s${d === 'EXTREME' ? ` (${OLD_SCREEN})` : ''}`);
   console.log(`${d.padEnd(8)} peak 4 bars (top pitch) median ${pk.med.toFixed(2)} max ${pk.max.toFixed(2)}`);
   console.log(`${d.padEnd(8)} presses/s min ${p.min.toFixed(2)} median ${p.med.toFixed(2)} max ${p.max.toFixed(2)} (target ${lo}-${hi}${ok ? '' : ': OUTSIDE'}) | length ${mmss(l.min)}-${mmss(l.max)}, median ${mmss(l.med)} | ${share}`);
 }
