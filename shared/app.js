@@ -26,7 +26,7 @@
   const T = {
     en: {
       wlTitle: n => (n === 1 ? '1 word to learn' : `${n} words to learn`), wlGo: n => (n === 1 ? 'Learn this word' : `Learn these ${n}`), wlDrop: 'I know this one (take it off)',
-      wlHint: 'Missed in this run. Tap × on words you already know.', wlFrom: n => (n === 1 ? '1 word you missed in the arcade' : `${n} words you missed in the arcade`), wlBack: 'Back to the stage',
+      wlHint: 'Missed on EASY. Tap × on words you already know.', wlFrom: n => (n === 1 ? '1 word you missed in the arcade' : `${n} words you missed in the arcade`), wlBack: 'Back to the stage',
       tabs: { today: 'Today', learn: 'Learn', review: 'Review', arcade: 'Arcade', me: 'Me' }, tabsLabel: 'Main',
       due: n => `${n} to review today`,
       streak: n => (n === 1 ? '1-day streak' : `${n}-day streak`),
@@ -51,7 +51,7 @@
     },
     de: {
       wlTitle: n => (n === 1 ? '1 Wort zu lernen' : `${n} Wörter zu lernen`), wlGo: n => (n === 1 ? 'Dieses Wort lernen' : `Diese ${n} lernen`), wlDrop: 'Kenne ich (entfernen)',
-      wlHint: 'In diesem Lauf verpasst. Tippe × bei Wörtern, die du schon kennst.', wlFrom: n => (n === 1 ? '1 Wort, das du in der Arcade verpasst hast' : `${n} Wörter, die du in der Arcade verpasst hast`), wlBack: 'Zurück zur Stage',
+      wlHint: 'Auf EASY verpasst. Tippe × bei Wörtern, die du schon kennst.', wlFrom: n => (n === 1 ? '1 Wort, das du in der Arcade verpasst hast' : `${n} Wörter, die du in der Arcade verpasst hast`), wlBack: 'Zurück zur Stage',
       tabs: { today: 'Heute', learn: 'Lernen', review: 'Wiederholen', arcade: 'Arcade', me: 'Ich' }, tabsLabel: 'Hauptmenü',
       due: n => `Heute ${n} zu wiederholen`,
       streak: n => (n === 1 ? '1 Tag in Folge' : `${n} Tage in Folge`),
@@ -76,7 +76,7 @@
     },
     'zh-Hans': {
       wlTitle: n => `要学的词：${n} 个`, wlGo: n => `学这 ${n} 个`, wlDrop: '我认识（移除）',
-      wlHint: '这一局答错的词。已经认识的，点 × 移除。', wlFrom: n => `街机里答错的 ${n} 个词`, wlBack: '回到关卡',
+      wlHint: '在 EASY 中答错的词。已经认识的，点 × 移除。', wlFrom: n => `街机里答错的 ${n} 个词`, wlBack: '回到关卡',
       tabs: { today: '今天', learn: '学习', review: '复习', arcade: '街机', me: '我的' }, tabsLabel: '主菜单',
       due: n => `今天要复习 ${n} 张`,
       streak: n => `连续 ${n} 天`,
@@ -101,7 +101,7 @@
     },
     ja: {
       wlTitle: n => `覚える単語：${n}語`, wlGo: n => `この${n}語を覚える`, wlDrop: '知っている（外す）',
-      wlHint: '今回間違えた単語です。知っている単語は × で外せます。', wlFrom: n => `アーケードで間違えた${n}語`, wlBack: 'ステージに戻る',
+      wlHint: 'EASYで間違えた単語です。知っている単語は × で外せます。', wlFrom: n => `アーケードで間違えた${n}語`, wlBack: 'ステージに戻る',
       tabs: { today: '今日', learn: '学ぶ', review: '復習', arcade: 'アーケード', me: 'マイページ' }, tabsLabel: 'メインメニュー',
       due: n => `今日の復習 ${n}枚`,
       streak: n => `${n}日連続`,
@@ -126,7 +126,7 @@
     },
     ko: {
       wlTitle: n => `배울 단어 ${n}개`, wlGo: n => `이 ${n}개만 배우기`, wlDrop: '아는 단어예요 (빼기)',
-      wlHint: '이번 판에서 틀린 단어예요. 이미 아는 단어는 ×로 빼세요.', wlFrom: n => `아케이드에서 틀린 단어 ${n}개`, wlBack: '스테이지로 돌아가기',
+      wlHint: 'EASY에서 틀린 단어예요. 이미 아는 단어는 ×로 빼세요.', wlFrom: n => `아케이드에서 틀린 단어 ${n}개`, wlBack: '스테이지로 돌아가기',
       tabs: { today: '오늘', learn: '배우기', review: '복습', arcade: '아케이드', me: '나' }, tabsLabel: '메인 메뉴',
       due: n => `오늘 복습 ${n}개`,
       streak: n => `${n}일 연속`,
@@ -580,8 +580,8 @@
   // Script and sound parts (kana, Hangul, pinyin and tones, sounds and spelling) are not in it: words cannot be
   // read without them
   const OFF_KINDS = ['grammar', 'talk', 'examples', 'reading', 'typing'];
-  // Words to learn (owner, 2026-11-15): the arcade is the way in. A word missed there, on any difficulty (owner,
-  // 2026-11-17; until then on EASY only), goes on this list, unless its part already holds it as mastered; a word
+  // Words to learn (owner, 2026-11-15): the arcade is the way in. A word missed there on EASY (at the faster
+  // difficulties one misses words one knows) goes on this list, unless its part already holds it as mastered; a word
   // answered right there comes off it, and so does a word the learner takes off by hand ("I know this one": the
   // miss was a slip of rhythm) or masters in a study app. Only words on this list are taught: the study apps open
   // a part with ?learn=1 to show just its listed words, and what is mastered there joins the spaced review as

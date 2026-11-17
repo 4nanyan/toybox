@@ -390,10 +390,9 @@
   // A word of a word pack is the same item as in its part of a study app: learnIdOf gives that part and the item's
   // key there (Chinese: the word itself; the sentences app: s<n>, counted through the kind, rows left out of the
   // arcade included). Only for packs a study app can open with ?learn=1 (Chinese words, idioms and expressions;
-  // the word packs of the other courses), on every difficulty (owner, 2026-11-17: a strong player finds EASY dull;
-  // until then EASY only). Above EASY a word is right only when its lane is pressed inside the gate's window; a
-  // miss that was a slip of rhythm is taken off by hand on the result ("I know this one")
-  const LEARN_DIFFS = ARC.DIFF_IDS.slice();
+  // the word packs of the other courses), and only on EASY (owner: at the faster difficulties one misses words
+  // one knows): the word mark of a run and the words to learn both belong to that difficulty
+  const MARK_DIFF = 'EASY', LEARN_DIFFS = [MARK_DIFF];
   function learnIdOf(t, data, row) {
     if (!data || !Array.isArray(row)) return null;
     const at = (kinds, rowsOf, name, keyOf) => {
@@ -512,12 +511,12 @@
   }
 
   ARC.packs = {
-    LEARN_DIFFS, COURSES, course, find, playable, firstTrack, trackName,
+    MARK_DIFF, LEARN_DIFFS, COURSES, course, find, playable, firstTrack, trackName,
     stages, stageName, count, load, loaded, deck,
     partOfStage, studyHref, noteWords, learnList, learnCount,
     mine: { list: mineList, boxes: mineBoxes, allOn: allBoxesOn, ALL_BOXES },
     // The old arcade's names, for the tests that compare the content with the dumps made from it
-    _old: { COURSES, ALL_COURSES, PAUSED, MINE_PART, ALL_BOXES, PAD_MAX, ZH_SETS, SENT_KINDS, MEAN_ORDER, LEARN_DIFFS, FILES, lang, pageLang, pick,
+    _old: { COURSES, ALL_COURSES, PAUSED, MINE_PART, ALL_BOXES, PAD_MAX, ZH_SETS, SENT_KINDS, MEAN_ORDER, MARK_DIFF, LEARN_DIFFS, FILES, lang, pageLang, pick,
       loadTrack: (c, t) => load(c, t).then(p => (t.kind === 'mine' ? { mine: p.pool } : p.data)),
       buildPool: (c, t, data) => (t.kind === 'mine' ? data.mine : buildPool(c, t, data)),
       songsOf: stages, previewOf, topicName, learnIdOf, studyHref, findTrack: find, courseOfFile, minePart, mineList, mineBoxes, allBoxesOn, firstTrack,

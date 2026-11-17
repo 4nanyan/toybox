@@ -405,8 +405,8 @@
 
     // Lines of the coach, by the beat
     while (r.texts && r.textI < r.texts.length && beat >= r.texts[r.textI].beat) { const x = r.texts[r.textI++]; if (!r.gates.length) showText(T.gmCheck, T[x.key] || ''); }
-    // The next word, when the hold of the one before ends (a run that is over asks nothing more: see below)
-    if (!r.over && beat >= r.showAt) showNext();
+    // The next word, when the hold of the one before ends
+    if (beat >= r.showAt) showNext();
     // EASY: the answer zone opens and the four cells show it
     if (r.easy && !r.zoneOn && r.gi < G && r.shown >= r.gi && beat >= gates[r.gi].beat - ZONE) {
       r.zoneOn = true;
@@ -424,10 +424,8 @@
     if (r.bi < r.bounds.length && beat >= r.bounds[r.bi] - PITCH_LEAD) decidePitch(r.bounds[r.bi++]);
 
     // The word at the line. EASY: a choice standing as it lands is the answer. No answer by the end of the
-    // GOOD window: MISS. Once the run is over (its END bar judged, or its crowd gone with "End the run") nothing
-    // more is judged: presses are ignored then, so a word or a note in the ring-out is never counted, and a word
-    // nobody could answer never goes on the list of words to learn
-    while (!r.over && r.gi < G) {
+    // GOOD window: MISS
+    while (r.gi < G) {
       const gt = D.timeOf(gates[r.gi].beat);
       if (tj < gt) break;
       // (after a stalled stretch: a word nobody saw is still asked, and missed, so every word is asked once)
@@ -437,7 +435,7 @@
       gateDone(r.gi, -1, 'MISS', 0, NaN);
     }
     // Notes whose window has closed
-    for (let i = r.ni; !r.over && i < notes.length; i++) {
+    for (let i = r.ni; i < notes.length; i++) {
       if (tj <= D.timeOf(notes[i].beat) + r.winD) break;
       if (v.ns[i] === 0) missNote(i, beat);
     }
@@ -484,13 +482,12 @@
     const r = R;
     r.crowd = ARC.clamp(r.crowd + d, 0, 100);
     r.v.crowd = r.crowd;
-    // EASY cannot fail: the gentlest difficulty always plays the whole stage, so every word of it is asked
+    // EASY cannot fail: it is where the words are judged, so the whole stage is always played
     if (r.crowd <= 0 && !r.easy && !r.failed && !r.coach) fail();
   }
   function fail() {
     const r = R;
-    // (a failed run gets no mark: the corner shows F alone)
-    r.failed = true; r.v.failed = 1; r.v.rank = 'F'; r.v.mark = '';
+    r.failed = true; r.v.failed = 1; r.v.rank = 'F';
     ARC.deck.fail();
     ARC.field.fx('fail', FXO);
     // "End the run" in the settings: the result comes once the record has stopped turning
@@ -508,24 +505,10 @@
   //      holds the tap                                 -> a HIT
   //   4. else an EMPTY tap (EASY: nothing at all; NORMAL+: the combo breaks and the crowd loses 1.5; a press in
   //      a lane a held FADE passes through is its next lane being caught, not an empty tap)
-  // chart.js keeps a beat of air before a gate (on EASY no note in the answer zone nor on the beat before it).
-  // Above EASY, at the fastest packs (NORMAL and up play faster since 2026-11-17, song.tempoOf) the last note's
-  // GOOD window can reach a few ms into the gate's: a tap before the gate's beat that a waiting note of its lane
-  // can take is that note's (the earliest object takes the press, as rhythm games judge), so a late hit is never
-  // turned into an answer.
+  // 2 and 3 never meet: chart.js keeps every note's window clear of the time a gate is answerable (on EASY no
+  // note in the answer zone nor on the beat before it).
   // Pure: it decides and changes nothing. t: the tap's time on the judging clock (seconds)
   const SORT = { kind: 'ignored', gate: -1, note: -1, off: 0 };
-  // The earliest unjudged note in that lane (WIDE: that deck; END: any lane) whose GOOD window holds t: into S
-  function noteFor(S, lane, deck, t, lim) {
-    const r = R, D = ARC.deck;
-    for (let i = r.ni; i < r.notes.length; i++) {
-      const n = r.notes[i], o = t - D.timeOf(n.beat);
-      if (o < -lim) break;
-      if (o > lim || r.v.ns[i] !== 0) continue;
-      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return true; }
-    }
-    return false;
-  }
   function sortTap(lane, t) {
     const S = SORT, r = R;
     S.kind = 'ignored'; S.gate = -1; S.note = -1; S.off = 0;
@@ -533,12 +516,14 @@
     const D = ARC.deck, lim = r.winD + EPS, deck = lane < 2 ? 0 : 1;
     if (r.gi < r.gates.length && r.shown >= r.gi) {                                     // 2
       const g = r.gates[r.gi], o = t - D.timeOf(g.beat);
-      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) {
-        if (!r.easy && o < 0 && noteFor(S, lane, deck, t, lim)) return S;
-        S.kind = 'answer'; S.gate = r.gi; S.off = o; return S;
-      }
+      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) { S.kind = 'answer'; S.gate = r.gi; S.off = o; return S; }
     }
-    if (noteFor(S, lane, deck, t, lim)) return S;                                       // 3
+    for (let i = r.ni; i < r.notes.length; i++) {                                       // 3
+      const n = r.notes[i], o = t - D.timeOf(n.beat);
+      if (o < -lim) break;
+      if (o > lim || r.v.ns[i] !== 0) continue;
+      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return S; }
+    }
     for (let k = 0; k < 2; k++) {                                                       // 4
       const h = r.hold[k], n = h.id >= 0 ? r.notes[h.id] : null;
       if (n && n.path && n.path.includes(lane)) return S;
@@ -594,7 +579,7 @@
     judge(GATE_W, grade, s);
     crowd(ok ? (g.drop ? CROWD_DROP : CROWD_RIGHT) + (grade === 'PERFECT' ? 1 : 0) : -CROWD_WORD[r.diff]);
     r.asked.push({ idx: card.idx, ok, right: card.right, mean: card.mean, read: card.read || '' });
-    if (!r.coach && !r.failed) v.mark = ARC.save.markOf(r.wRight, r.asked.length);
+    if (r.easy && !r.coach) v.mark = ARC.save.markOf(r.wRight, r.asked.length);
     // (an armed sound is already on its way)
     if (!r.armed) ARC.deck.gate(g, ok);
     FXO.lane = ok ? card.lane : lane; FXO.ok = ok; FXO.grade = grade; FXO.drop = !!g.drop;
@@ -832,10 +817,10 @@
       // (a context built again is told before it runs: that is the sound coming back, not going away)
       if (state === 'running') R.hadSound = true; else if (R.hadSound && !rebuilt) pause();
     });
-    // The phone's back (or the tab closed) in the middle of a run: the words asked so far are still noted
+    // The phone's back (or the tab closed) in the middle of an EASY run: the words asked so far are still noted
     window.addEventListener('pagehide', () => {
       const r = R, m = r && r.o.meta;
-      if (!m || r.done || !r.asked.length) return;
+      if (!m || !r.easy || r.done || !r.asked.length) return;
       try { ARC.packs.noteWords({ pack: m.pack, diff: r.diff, asked: r.asked }); } catch (e) { console.error(e); }
     });
     ARC.on('screen', name => { if (name !== 'round' && R) leave(); });
@@ -970,7 +955,7 @@
     clearTimeout(toastT);
     toastT = setTimeout(() => { toastEl.hidden = true; }, 6000);
   }
-  // ✕, Escape, "Leave": with a word asked (any difficulty), the run ends as STOPPED, so its words are still noted;
+  // ✕, Escape, "Leave": on EASY with a word asked, the run ends as STOPPED, so its words are still noted;
   // anything else goes back to the lobby
   function quit() {
     const r = R;
@@ -979,7 +964,7 @@
     // The END bar is judged and the last chord rings (or the crowd is gone and the run ends): the run is complete
     // and is handed over as it is, never thrown away or turned into a stopped one
     if (r.o.meta && r.over && !r.done) { finish(false); return; }
-    if (r.o.meta && r.asked.length > 0 && !r.done) finish(true); else toLobby();
+    if (r.o.meta && r.easy && r.asked.length > 0 && !r.done) finish(true); else toLobby();
   }
 
   // ---------- The end: the run ----------
@@ -991,8 +976,8 @@
     const run = {
       c: m.c, t: m.t, trackId: m.t.id, kind: m.t.kind, stage: m.stage, stageName: m.stageName, mode: m.mode, diff: r.diff, tonight: m.tonight,
       words: r.gates.length, score: r.score, acc: r.acc, rank: failed ? 'F' : ARC.save.rankOf(r.acc),
-      // The mark is for the words of a whole run, on every difficulty: none for a stopped or failed one
-      mark: !failed && !stopped ? ARC.save.markOf(r.wRight, n) : '',
+      // The mark is for the words of a whole EASY run
+      mark: r.easy && !failed && !stopped ? ARC.save.markOf(r.wRight, n) : '',
       combo: r.maxCombo, fc: r.counts.MISS === 0, counts: Object.assign({}, r.counts), judged: r.judged,
       wRight: r.wRight, wTotal: n, asked: r.asked, tape: Array.from(r.v.tape),
       stopped: !!stopped, failed, allBoxes: m.t.kind === 'mine' ? !!ARC.packs.mine.allOn(m.c.id) : false,

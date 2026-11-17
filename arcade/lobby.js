@@ -34,16 +34,11 @@
   const hms = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return `${two(Math.floor(s / 3600))}:${two(Math.floor(s / 60) % 60)}:${two(s % 60)}`; };
   const toMidnight = () => { const d = new Date(), m = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1); return m - d; };
   const stagesOf = (c, t) => (c && t && P.playable(t) && P.stages(c, t)) || [];
-  // The pack's tempo on a difficulty (ARC.song.tempoOf: EASY the club tempo of its stored slot, the faster
-  // difficulties times the demo's factor, since 2026-11-17); the chosen difficulty's unless one is named
-  const bpmOf = (t, diff) => {
-    const s = ARC.song;
-    try { if (s && typeof s.tempoOf === 'function') return s.tempoOf(t.bpm, diff || prefs.diff) || 120; } catch (e) {}
-    return (s && s.CLUB_BPM && s.CLUB_BPM[t.bpm]) || 120;
-  };
-  // How long a stage plays: from the first downbeat to the end of the END bar, at the pack's tempo on that difficulty
+  // The pack's tempo: its stored slot read as a club tempo (ARC.song); one tempo for all four difficulties
+  const bpmOf = t => { const m = ARC.song && ARC.song.CLUB_BPM; return (m && m[t.bpm]) || 120; };
+  // How long a stage plays: from the first downbeat to the end of the END bar, at the pack's tempo
   function lengthOf(t, words, diff) {
-    try { const g = ARC.song.gatesOf(words, diff, 4); return Number.isFinite(g.endBeat) ? (g.endBeat + 4) * 60 / bpmOf(t, diff) : 0; } catch (e) { return 0; }
+    try { const g = ARC.song.gatesOf(words, diff, 4); return Number.isFinite(g.endBeat) ? (g.endBeat + 4) * 60 / bpmOf(t) : 0; } catch (e) { return 0; }
   }
   // A grade comes out of storage, and a restored backup or a damaged record can put anything there: only a rank
   // letter and a mark are ever drawn or used as a class name (the old SS and SSS read as S); anything else is
@@ -52,9 +47,8 @@
     const rank = g && typeof g.rank === 'string' ? S.RANKS[S.rankIdx(g.rank)] : '';
     return rank ? { rank, mark: g.mark === '+' ? '+' : g.mark === '-' ? '-' : '' } : null;
   };
-  // A stage has its "+" once any difficulty of it has one (owner, 2026-11-17: words are judged on all four)
-  const plusOn = (t, n) => DIFF_IDS.some(d => { const g = grade(S.stageGrade(t.id, d, n)); return !!g && g.mark === '+'; });
-  // The stage a pack opens on: the first without a "+" on any difficulty (the words are the point), else the first
+  const plusOn = (t, n) => { const g = grade(S.stageGrade(t.id, P.MARK_DIFF, n)); return !!g && g.mark === '+'; };
+  // The stage a pack opens on: the first without a "+" on EASY (the words are the point), else the first
   const openStage = (c, t) => { const sg = stagesOf(c, t).find(x => !plusOn(t, x.n)); return sg ? sg.n : 1; };
   const mineWords = c => { const on = P.mine.boxes(); return P.mine.list(c.id).filter(([, b]) => on.has(b)).length; };
   // A stage's name and the language it is written in: the UI language, or English where a title has no such
@@ -520,9 +514,8 @@
   }
 
   // ---------- The lobby's sound: the cued stage's own drop, through the wall ----------
-  // Built from ids, the stage size and the difficulty (its tempo) alone (no pack data); a change of stage or
-  // difficulty waits 300 ms so stepping through the list does not start a track per step. All of it is optional:
-  // no deck, no sound, nothing breaks
+  // Built from ids and the stage size alone (no pack data); a change of stage waits 300 ms so stepping through
+  // the list does not start a track per step. All of it is optional: no deck, no sound, nothing breaks
   function cuePreview() {
     clearTimeout(pv.timer);
     const D = ARC.deck;
@@ -533,7 +526,7 @@
       const q = D.LOBBY_PREVIEW === false || prefs.music === false ? null : cue();
       try {
         if (!q || !ARC.song) { pv.key = ''; if (D.preview) D.preview(false); return; }
-        const theme = S.theme(), key = `${q.t.id}|${q.stage}|${q.diff}|${theme}`;
+        const theme = S.theme(), key = `${q.t.id}|${q.stage}|${theme}`;
         if (key === pv.key) return;
         const sg = stagesOf(q.c, q.t)[q.stage - 1];
         const words = q.t.kind === 'mine' ? Math.min(50, mineWords(q.c)) : sg ? sg.size : 0;
@@ -597,8 +590,6 @@
     ARC.savePrefs();
     ui('step', DIFF_IDS.indexOf(d));
     drawDeck();
-    // (the preview plays at the difficulty's tempo)
-    cuePreview();
   }
   // Review boxes: only the boxes turned off are saved, so a box that fills up later is played by default
   function toggleBox(v) {
