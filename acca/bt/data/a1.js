@@ -75,6 +75,7 @@
         "**Public sector organisations** are owned or controlled by government (central or local). They are funded mainly by taxation, their objectives are set through the political process and they are accountable to the public.",
         "**Non-governmental organisations (NGOs)** are independent of government and usually not for profit. They pursue social, humanitarian or environmental aims, funded by donations, grants and sometimes contracts.",
         "**Cooperatives** are owned and run democratically by their members (consumers, workers or producers): **one member, one vote**, however much capital each has put in. Surpluses are reinvested or shared among members, often in proportion to how much each trades with the cooperative.",
+        "**A plc and a cooperative compared**: in a plc, votes and dividends follow the number of shares held, shares may be offered to the general public and the aim is a return for shareholders. In a cooperative, each member has **one vote** whatever their stake, control comes with membership rather than with buying shares, and surpluses are reinvested or returned to members, often in proportion to their trade. Both are private sector bodies.",
         "Blau and Scott classify organisations by their **prime beneficiary**: **mutual benefit associations** (members, e.g. trade unions, clubs), **business concerns** (owners), **service organisations** (clients, e.g. hospitals, schools) and **commonweal organisations** (the public at large, e.g. police, fire service, armed forces). The test is who benefits first: a hospital serves its patients (clients), so it is a service organisation even when the state runs it."
       ],
       terms: [
@@ -96,7 +97,8 @@
       traps: [
         "Thinking a public limited company is in the public sector: a plc is privately owned; its shares may simply be offered to the public.",
         "Thinking not-for-profit bodies may not make a surplus: they may, but it is not distributed to owners.",
-        "Mixing up economy and efficiency: economy is about the cost of inputs; efficiency is about the ratio of output to input."
+        "Mixing up economy and efficiency: economy is about the cost of inputs; efficiency is about the ratio of output to input.",
+        "Thinking a member who puts more money into a cooperative gets more votes: control is one member, one vote, however much each has put in; only in a company do votes follow shareholdings."
       ]
     },
     a1d: {
@@ -173,21 +175,21 @@
     // a1a: what an organisation is and why organisations exist
     {
       id: "a1a-01", o: "a1a", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following is an essential feature of any organisation?",
-      options: ["A shared, collective goal", "A profit-making purpose", "A registered legal identity", "A workforce of paid staff"],
-      answer: 0,
-      wrong: { 1: "Charities and clubs are organisations but do not seek profit.", 2: "Informal groups such as clubs can be organisations without legal registration.", 3: "Many organisations rely on volunteers or members rather than paid staff." },
-      why: "An organisation is a social arrangement that pursues collective goals and controls its own performance. Profit, legal registration and paid staff are features of some organisations only.",
-      rev: ["solve", "fact"]
+      stem: "According to Buchanan and Huczynski, organisations are social arrangements for the controlled performance of ________ goals.\nWhich word correctly completes this sentence?",
+      options: ["commercial", "collective", "individual"],
+      answer: 1,
+      wrong: { 0: "Profit-seeking goals belong to business organisations only; charities, clubs and public bodies are organisations too.", 2: "Members of an organisation pursue shared goals together; separate individual goals are what organisations go beyond." },
+      why: "Buchanan and Huczynski define organisations as social arrangements for the controlled performance of collective goals. Profit, legal registration and paid staff are features of some organisations only.",
+      rev: []
     },
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 1, diff: 1,
-      stem: "Five people working together produce more than the same five people could produce working separately. What is this effect called?",
-      options: ["Specialisation", "Synergy", "Economies of scale", "Delegation"],
+      stem: "When five people working together produce more than the same five people could produce working separately, the effect is known as ________.\nWhich word correctly completes this sentence?",
+      options: ["specialisation", "synergy", "economies of scale"],
       answer: 1,
-      wrong: { 0: "Specialisation is one way of achieving the effect, not the name of the overall effect.", 2: "Economies of scale are falls in cost per unit as scale rises, not extra output from teamwork.", 3: "Delegation is passing authority to a subordinate." },
+      wrong: { 0: "Specialisation is one way of achieving the effect, not the name of the overall effect.", 2: "Economies of scale are falls in cost per unit as scale rises, not extra output from working together." },
       why: "Synergy is the effect of the whole being greater than the sum of its parts (2 + 2 = 5). It is a central reason why organisations exist.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1a-03", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -221,11 +223,11 @@
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 1, diff: 1,
       stem: "Adam Smith described a pin factory in which each worker carried out only one small step of production. Which benefit of organisations does this illustrate?",
-      options: ["Pooling of capital from investors", "Synergy through social contact", "Continuity beyond one owner's life", "Division of labour and specialisation"],
-      answer: 3,
-      wrong: { 0: "The example is about how work is divided, not where the money comes from.", 1: "The point is productivity from narrow tasks, not social contact.", 2: "Continuity is about preserving knowledge when people leave." },
+      options: ["Pooling of resources", "Preserving knowledge", "Division of labour"],
+      answer: 2,
+      wrong: { 0: "The example is about how work is divided, not about combining money or equipment.", 1: "Preserving knowledge is about records and procedures that outlast individual members." },
       why: "Smith's pin factory is the classic illustration of division of labour: when each worker specialises in one step, skill and speed rise and total output increases greatly.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -257,17 +259,12 @@
     },
     {
       id: "a1a-08", o: "a1a", type: "mc", marks: 1, diff: 2,
-      stem: "A local running club has no legal identity, no paid staff and makes no profit. Its members meet weekly to train for races and elect a committee that organises events and sets membership rules. Is the club an organisation?",
-      options: [
-        "Yes, because it has shared goals, control and a boundary",
-        "No, because it does not make a profit for its members",
-        "No, because it has no legal identity of its own",
-        "No, because it has no paid staff to run its activities"
-      ],
+      stem: "Hugo is secretary of a local running club. The club has no legal identity, no paid staff and makes no profit. Its members train together for races and elect a committee that organises events and sets membership rules.\nIs the running club an organisation?",
+      options: ["Yes", "No"],
       answer: 0,
-      wrong: { 1: "Profit is not part of the definition of an organisation.", 2: "Legal identity is not needed to be an organisation.", 3: "Paid staff are not needed; members and volunteers are enough." },
+      wrong: { 1: "Profit, legal identity and paid staff are not part of the definition of an organisation; shared goals, control and a boundary are, and the club has all three." },
       why: "The club has shared goals (training and racing), controls its activity through an elected committee and rules, and has a boundary (membership). These are the defining features of an organisation.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 3,
@@ -288,58 +285,83 @@
       stem: "Which TWO statements about synergy are correct?",
       options: [
         "It means the combined result exceeds the sum of individual results",
-        "It can arise only in profit-making organisations",
         "It is one of the main reasons organisations are formed",
-        "It means each worker carries out only one task",
-        "It removes the need for an organisation to have goals"
+        "It can arise only in profit-making organisations"
       ],
-      answer: [0, 2],
-      wrong: { 1: "Synergy arises in any organisation where people combine their efforts, including charities.", 3: "That describes specialisation.", 4: "Collective goals remain essential; synergy helps achieve them." },
+      answer: [0, 1],
+      wrong: { 2: "Synergy arises in any organisation where people combine their efforts, including charities and clubs." },
       why: "Synergy (2 + 2 = 5) is the extra result gained by working together. Because people achieve more jointly than separately, it is a basic reason organisations exist.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 1, diff: 2,
       stem: "An organisation keeps records, written procedures and training material so that work carries on smoothly when experienced staff leave. Which benefit of organisations does this show?",
-      options: ["Synergy from teamwork", "Pooling of finance", "Overcoming physical limits", "Preserving and sharing knowledge"],
-      answer: 3,
-      wrong: { 0: "Synergy is the whole being greater than the parts, not the storage of know-how.", 1: "Pooling finance is about combining money.", 2: "Physical limits concern strength and bodily capacity." },
+      options: ["Synergy from teamwork", "Pooling of finance", "Preserving knowledge"],
+      answer: 2,
+      wrong: { 0: "Synergy is the whole being greater than the parts, not the storage of know-how.", 1: "Pooling finance is about combining money." },
       why: "Organisations accumulate knowledge in records, procedures and systems, which gives them continuity beyond any single member. This is one reason organisations outlast and outperform individuals.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 3,
-      stem: "Which statement about why organisations exist is correct?",
-      options: [
-        "They exist mainly so that owners can gain limited liability",
-        "They let people reach goals they could not reach as well alone",
-        "They exist only where there is a market for their output",
-        "They exist to replace members' own goals with the state's goals"
-      ],
+      stem: "Which of the following statements about why organisations exist is/are correct?\n(1) Organisations exist mainly so that their owners can gain limited liability.\n(2) Organisations let people reach goals they could not reach as well working alone.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
-      wrong: { 0: "Limited liability is a feature of one legal form, not the reason organisations exist.", 2: "Public services and charities exist without selling into a market.", 3: "Most organisations are not run by the state, and members keep their own goals." },
-      why: "The basic reason for organisations is that collective effort achieves goals more effectively or efficiently than individuals working alone, through synergy, specialisation and shared resources.",
-      rev: ["solve", "fact"]
+      wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: limited liability is a feature of one legal form, and many organisations, such as clubs and public bodies, do not have it.", 3: "Statement 2 is correct: synergy, specialisation and shared resources let groups achieve more than individuals." },
+      why: "Organisations exist because collective effort achieves goals more effectively or efficiently than individuals alone. Limited liability belongs only to companies and similar forms, so it cannot be why organisations in general exist.",
+      rev: []
+    },
+    {
+      id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements about organisations is/are correct?\n(1) A group must be registered as a legal entity before it can be called an organisation.\n(2) Synergy is the effect of a group achieving more than its members could achieve separately.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false and statement 2 is true, so the answer is the reverse.", 2: "Statement 1 is false: an informal club with goals, control and a boundary is an organisation without registration.", 3: "Statement 2 is correct: synergy (2 + 2 = 5) is a central reason organisations exist." },
+      why: "Legal registration is not part of the definition of an organisation: collective goals, controlled performance and a boundary are. Synergy is the extra result gained when people work together rather than separately.",
+      rev: []
+    },
+    {
+      id: "a1a-14", o: "a1a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about why organisations exist true or false?",
+      rows: [
+        "Organisations let people overcome the limits of working alone",
+        "A body is an organisation only if it makes a profit",
+        "Specialisation is one way in which organisations achieve synergy",
+        "Economies of scale mean that total costs fall as an organisation grows"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Organisations overcome physical, intellectual, time and social limits, and specialisation is one route to synergy. Profit is not part of the definition. Economies of scale lower the cost per unit, not total costs, which normally rise with output.",
+      rev: []
+    },
+    {
+      id: "a1a-15", o: "a1a", type: "mc", marks: 1, diff: 2,
+      stem: "Ingrid bakes and sells cakes from home and cannot keep up with orders. She joins two other bakers in a shared kitchen: one bakes, one decorates and Ingrid handles orders and deliveries. Together they now fulfil far more orders than the three managed separately. The extra output gained from working together is called ________.\nWhich word correctly completes this sentence?",
+      options: ["delegation", "synergy", "pooling"],
+      answer: 1,
+      wrong: { 0: "Delegation is passing authority to a subordinate; the three bakers are equals.", 2: "Sharing the kitchen is pooling of resources, one cause of the gain, not the name of the overall effect." },
+      why: "Synergy is the combined result being greater than the sum of separate results. Ingrid and her partners get it through specialisation (each doing one task) and pooled resources (the shared kitchen).",
+      rev: []
     },
 
     // a1b: common features
     {
       id: "a1b-01", o: "a1b", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a feature shared by ALL organisations?",
-      options: ["Shareholders who own the business", "A boundary between members and non-members", "A profit target set by the owners", "Funding raised from taxation"],
+      options: ["Shareholders who own it", "A boundary with its environment", "A profit target set by owners"],
       answer: 1,
-      wrong: { 0: "Only companies have shareholders.", 2: "Not-for-profit and public bodies do not set profit targets as their main aim.", 3: "Only public sector bodies are funded mainly by taxation." },
-      why: "Every organisation has a boundary marking what belongs to it and what is part of its environment. Shareholders, profit targets and tax funding belong only to particular types.",
-      rev: ["solve", "fact"]
+      wrong: { 0: "Only companies have shareholders.", 2: "Not-for-profit and public bodies do not set profit targets as their main aim." },
+      why: "Every organisation has a boundary marking what belongs to it and what is part of its environment. Shareholders and profit targets belong only to particular types.",
+      rev: []
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 1, diff: 1,
       stem: "Viewing a hospital as an open system, which of the following is an OUTPUT?",
-      options: ["Nursing staff", "Medical equipment", "Government funding", "Treated patients"],
-      answer: 3,
-      wrong: { 0: "Staff are a resource taken in: an input.", 1: "Equipment is a resource taken in: an input.", 2: "Funding is a resource taken in: an input." },
+      options: ["Nursing staff", "Government funding", "Treated patients"],
+      answer: 2,
+      wrong: { 0: "Staff are a resource taken in: an input.", 1: "Funding is a resource taken in: an input." },
       why: "In the input-process-output model, resources such as staff, equipment and money are inputs; treatment is the process; patients who have been treated are the output returned to the environment.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1b-03", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -386,17 +408,12 @@
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 1, diff: 2,
-      stem: "Which of the following best describes 'controlled performance' in an organisation?",
-      options: [
-        "Letting every member choose his or her own targets",
-        "Paying staff according to the profit that is made",
-        "Setting targets, measuring results, correcting gaps",
-        "Limiting the number of people who are allowed to join"
-      ],
+      stem: "Setting targets, measuring actual results against them and correcting any shortfall is known as ________.\nWhich words correctly complete this sentence?",
+      options: ["collective goals", "feedback", "controlled performance"],
       answer: 2,
-      wrong: { 0: "Without shared targets there is no control towards collective goals.", 1: "Profit-related pay is one reward method, not the meaning of control.", 3: "Limiting membership concerns the boundary, not control." },
-      why: "Controlled performance means the organisation sets standards, compares actual results with them and takes corrective action. This control cycle is a feature of every organisation.",
-      rev: ["solve", "fact"]
+      wrong: { 0: "Collective goals are what the organisation aims at, not the cycle of checking and correcting.", 1: "Feedback is only the information about results that returns to the system; the whole cycle of setting, measuring and correcting is control." },
+      why: "Controlled performance means the organisation sets standards, compares actual results with them and takes corrective action. This control cycle is a feature of every organisation; feedback is one part of it.",
+      rev: []
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -408,28 +425,22 @@
       rev: ["solve", "fact"]
     },
     {
-      id: "a1b-08", o: "a1b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are common bases for distinguishing one type of organisation from another?",
-      options: [
-        "Who owns and controls them",
-        "Whether they have any goals",
-        "Whether they seek to make a profit",
-        "Whether they use any resources",
-        "Whether they have any members"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Every organisation has goals, so this does not separate types.", 3: "Every organisation uses resources.", 4: "Every organisation is made up of people." },
-      why: "Organisations differ in ownership and control, in whether they are profit-seeking, in legal form, finance, size and activity. Goals, resources and people are shared by all organisations.",
-      rev: ["solve", "fact"]
+      id: "a1b-08", o: "a1b", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a basis for telling one type of organisation apart from another?",
+      rows: ["Who owns and controls it", "Whether it has any goals", "Whether it seeks to make a profit", "Whether it uses any resources"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Organisations differ in ownership and control, in whether they seek profit, and in legal form, finance, size and activity. Every organisation has goals and uses resources, so these do not separate one type from another.",
+      rev: []
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 1, diff: 1,
-      stem: "Each person in an organisation has a defined role and knows whom he or she reports to. Which common feature of organisations does this describe?",
-      options: ["Its culture", "Its structure", "Its boundary", "Its environment"],
+      stem: "The pattern of roles, reporting lines and division of work in an organisation is its ________.\nWhich word correctly completes this sentence?",
+      options: ["culture", "structure", "boundary"],
       answer: 1,
-      wrong: { 0: "Culture is the shared values and ways of behaving.", 2: "The boundary separates the organisation from its environment.", 3: "The environment is everything outside the organisation." },
+      wrong: { 0: "Culture is the shared values and ways of behaving.", 2: "The boundary separates the organisation from its environment." },
       why: "Structure is the pattern of roles, reporting lines and division of work. Every organisation has some structure, however informal, to coordinate its members.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -443,11 +454,11 @@
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is NOT a feature that every organisation has?",
-      options: ["People who work within it", "Goals that it pursues", "A means of controlling performance", "Limited liability for its members"],
-      answer: 3,
-      wrong: { 0: "Every organisation is a social arrangement of people.", 1: "Collective goals are part of the definition.", 2: "Controlled performance is part of the definition." },
+      options: ["People who work within it", "A means of controlling performance", "Limited liability for its members"],
+      answer: 2,
+      wrong: { 0: "Every organisation is a social arrangement of people.", 1: "Controlled performance is part of the definition." },
       why: "Limited liability belongs only to certain legal forms, such as limited companies. People, goals and control are found in every organisation.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -463,6 +474,38 @@
       why: "Because members pursue shared goals, every organisation needs some coordination of their work, through structure, rules or direct supervision. The other statements describe only some organisations.",
       rev: ["solve", "fact"]
     },
+    {
+      id: "a1b-13", o: "a1b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about organisations as open systems true or false?",
+      rows: [
+        "Feedback is information about outputs that is used to adjust the process",
+        "Waste released into the environment is an output of the system",
+        "An open system has no boundary with its environment",
+        "Only profit-seeking organisations need to use their resources efficiently"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 1, 1],
+      why: "An open system takes inputs, processes them and releases outputs, including waste, and uses feedback to adjust. It still has a boundary; openness means exchange across it. Every organisation faces scarce resources, whatever its purpose.",
+      rev: []
+    },
+    {
+      id: "a1b-14", o: "a1b", type: "mc", marks: 1, diff: 2,
+      stem: "Marek manages a community radio station run by volunteers. Each month he reads the listener figures for every programme and moves the least popular shows to quieter times. In systems terms, the listener figures are ________.\nWhich word correctly completes this sentence?",
+      options: ["inputs", "outputs", "feedback"],
+      answer: 2,
+      wrong: { 0: "Inputs are resources taken in to be processed, such as volunteers, equipment and funding.", 1: "The outputs are the programmes broadcast; the figures are information about how those outputs were received." },
+      why: "Feedback is information about outputs or results that flows back into the system and is used to control and adjust it. Marek uses the figures to change the schedule, so they are feedback.",
+      rev: []
+    },
+    {
+      id: "a1b-15", o: "a1b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements about the common features of organisations is/are correct?\n(1) Every organisation has some structure of roles and reporting lines, however informal.\n(2) Every organisation must have a written constitution that sets out its goals.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 1 is correct and statement 2 is not: many small or informal organisations have no written constitution.", 2: "Statement 2 is false: 'must have a written constitution' is too strong; informal clubs and small firms often have none.", 3: "Statement 1 is correct: every organisation needs some structure to coordinate its members." },
+      why: "Structure and coordination are common to all organisations, even very informal ones. A written constitution is found in some organisations only, such as companies and registered charities.",
+      rev: []
+    },
 
     // a1c: types of organisation compared
     {
@@ -471,13 +514,12 @@
       options: [
         "To provide a community service at the lowest cost",
         "To increase the wealth of its owners",
-        "To meet the needs of all its members equally",
-        "To carry out the policies of government"
+        "To meet the needs of all its members equally"
       ],
       answer: 1,
-      wrong: { 0: "This describes a public sector or not-for-profit aim.", 2: "This is closer to a cooperative or mutual.", 3: "This describes a public sector body." },
+      wrong: { 0: "This describes a public sector or not-for-profit aim.", 2: "This is closer to a cooperative or mutual." },
       why: "Commercial (profit-seeking) organisations exist mainly to make profits and so increase the wealth of their owners, for example shareholders in a company.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1c-02", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -509,45 +551,38 @@
     {
       id: "a1c-05", o: "a1c", type: "mc", marks: 1, diff: 1,
       stem: "Which feature most clearly distinguishes a cooperative from a limited company?",
-      options: [
-        "Members control it on a one member, one vote basis",
-        "It is allowed to make a surplus",
-        "It sells goods to the public",
-        "It may employ paid staff"
-      ],
+      options: ["One member, one vote control", "Permission to make a surplus", "Selling goods to the public"],
       answer: 0,
-      wrong: { 1: "Companies also make surpluses (profits).", 2: "Companies also sell to the public.", 3: "Companies also employ staff." },
+      wrong: { 1: "Companies also make surpluses (profits).", 2: "Companies also sell to the public." },
       why: "In a cooperative, control is democratic: each member has one vote however much capital he or she has put in. In a company, votes normally follow the number of shares held.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1c-06", o: "a1c", type: "mc", marks: 1, diff: 2,
       stem: "Which description best fits a non-governmental organisation (NGO)?",
       options: [
-        "A state-owned body that charges its users fees for its services",
+        "A state-owned body that charges users fees for its services",
         "A body outside government pursuing social or environmental aims",
-        "A company whose shares are all held by a government ministry",
-        "A business that trades only with central government departments"
+        "A company whose shares are all held by a government ministry"
       ],
       answer: 1,
-      wrong: { 0: "A state-owned body is in the public sector.", 2: "Government ownership makes it a public sector body.", 3: "Trading with government does not make a body an NGO." },
+      wrong: { 0: "A state-owned body is in the public sector.", 2: "Government ownership makes it a public sector body." },
       why: "An NGO is independent of government, usually not for profit, and pursues social, humanitarian or environmental aims, funded by donations, grants and sometimes contracts.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
-      id: "a1c-07", o: "a1c", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO statements about not-for-profit organisations are correct?",
-      options: [
+      id: "a1c-07", o: "a1c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about not-for-profit organisations true or false?",
+      rows: [
         "Any surplus is used for their purpose, not paid out to owners",
         "They are not allowed to make a surplus in any year",
-        "They are judged mainly by the profit they earn",
         "They still need to manage costs and use resources well",
         "They are always owned and run by the government"
       ],
-      answer: [0, 3],
-      wrong: { 1: "They may make a surplus; they simply do not distribute it to owners.", 2: "They are judged on value for money and achieving their aims.", 4: "Many are independent charities or clubs, not government bodies." },
-      why: "Not-for-profit bodies may run a surplus but must reinvest it in their purpose. Like every organisation they face scarce resources and are judged on value for money (economy, efficiency, effectiveness).",
-      rev: ["solve", "fact"]
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Not-for-profit bodies may run a surplus but must use it for their purpose. Like every organisation they face scarce resources and are judged on value for money. Many are independent charities or clubs, not government bodies.",
+      rev: []
     },
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -560,30 +595,24 @@
     },
     {
       id: "a1c-09", o: "a1c", type: "mc", marks: 1, diff: 1,
-      stem: "Which form of business normally gives its owners limited liability for the business's debts?",
-      options: ["A sole trader", "An ordinary partnership", "A limited company", "An unincorporated club"],
+      stem: "Owners normally have limited liability for the business's debts in ________.\nWhich words correctly complete this sentence?",
+      options: ["a sole trader", "an ordinary partnership", "a limited company"],
       answer: 2,
-      wrong: { 0: "A sole trader is personally liable for all business debts.", 1: "Partners in an ordinary partnership are normally personally liable without limit.", 3: "Members or officers of an unincorporated club may be personally liable." },
+      wrong: { 0: "A sole trader is personally liable for all business debts.", 1: "Partners in an ordinary partnership are normally personally liable without limit." },
       why: "A limited company is a separate legal person, so its debts are its own; shareholders can lose no more than the amount they agreed to pay for their shares.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
-      id: "a1c-10", o: "a1c", type: "mr", marks: 2, diff: 3,
-      stem: "Which TWO of the following are typical ways in which a public sector organisation differs from a commercial one?",
-      options: [
-        "Its objectives are set through the political process",
-        "It never charges users for any of its services",
-        "It is funded mainly from taxation",
-        "It cannot employ staff on employment contracts",
-        "Its success is judged by its share price"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Many public bodies charge fees, for example for leisure centres or permits.", 3: "Public bodies employ staff on contracts like any employer.", 4: "Public bodies have no share price; they are judged on value for money and service targets." },
-      why: "Public sector bodies are controlled by government, so their objectives come from politics and policy, and they are funded mainly by taxation. Commercial bodies set profit objectives and are financed by owners and lenders.",
-      rev: ["solve", "fact"]
+      id: "a1c-10", o: "a1c", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following statements about public sector organisations is/are correct?\n(1) Their objectives are set through the political process.\n(2) They never charge users for any of their services.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is false: many public bodies charge fees, for example for leisure centres, parking or permits.", 2: "Statement 2 is false: public bodies are funded mainly by taxation but often charge for some services.", 3: "Statement 1 is correct: public bodies are controlled by government, so politics and policy set their aims." },
+      why: "Public sector bodies are controlled by central or local government, so their objectives come from the political process. They are funded mainly by taxation, but \"never\" is too strong: many charge fees for some services.",
+      rev: []
     },
     {
-      id: "a1c-11", o: "a1c", type: "match", marks: 1, diff: 2,
+      id: "a1c-11", o: "a1c", type: "match", marks: 2, diff: 2,
       stem: "Match each main objective to the type of organisation most likely to hold it.",
       rows: [
         "Deliver local services within a set budget",
@@ -594,7 +623,7 @@
       cols: ["Commercial company", "NGO or charity", "Public sector body", "Cooperative"],
       answer: [2, 3, 0, 1],
       why: "Public bodies aim to deliver services and value for money; cooperatives benefit their member-owners; commercial companies seek returns for shareholders; NGOs and charities pursue a cause such as poverty relief.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 1, diff: 2,
@@ -602,33 +631,78 @@
       options: [
         "Only a plc may offer its shares to the general public",
         "Only a plc gives its shareholders limited liability",
-        "Only a plc is owned by the government",
-        "Only a plc has a legal identity separate from its owners"
+        "Only a plc is owned by the government"
       ],
       answer: 0,
-      wrong: { 1: "Both types give shareholders limited liability.", 2: "A plc is privately owned; 'public' refers to who may buy its shares.", 3: "Both types are separate legal persons." },
+      wrong: { 1: "Both types give shareholders limited liability.", 2: "A plc is privately owned; 'public' refers to who may buy its shares." },
       why: "Both forms are limited companies with separate legal personality and limited liability. The difference is that a plc may offer its shares to the public, whereas a private company may not.",
-      rev: ["solve", "fact"]
+      rev: []
+    },
+    {
+      id: "a1c-13", o: "a1c", type: "match", marks: 2, diff: 2,
+      stem: "Which type of organisation does each feature describe?",
+      rows: [
+        "Voting rights follow the number of shares each owner holds",
+        "Each member has one vote, however much capital they have put in",
+        "Surpluses are shared out in proportion to each member's trade with it",
+        "Shares may be offered for sale to the general public"
+      ],
+      cols: ["Public limited company", "Cooperative"],
+      answer: [0, 1, 1, 0],
+      why: "In a plc votes and dividends follow shareholdings, and shares may be offered to the public. A cooperative is controlled democratically, one member one vote, and returns surpluses to members, often according to how much each trades with it.",
+      rev: []
+    },
+    {
+      id: "a1c-14", o: "a1c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements is/are correct?\n(1) A public limited company is in the public sector because the public may buy its shares.\n(2) A cooperative may make a surplus and return part of it to its members.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false: a plc is privately owned by its shareholders.", 2: "Statement 1 is false: 'public' in plc refers to who may buy its shares, not to state ownership.", 3: "Statement 2 is correct: cooperatives trade, make surpluses and share them with members." },
+      why: "A plc is a private sector company whose shares may be offered to the public. A cooperative trades like any business but returns its surplus to members or reinvests it, under one member, one vote control.",
+      rev: []
+    },
+    {
+      id: "a1c-15", o: "a1c", type: "mc", marks: 2, diff: 3,
+      stem: "Rhiannon owns 10,000 shares in Coastline Foods plc. She has also put $10,000 into Valley Growers, a cooperative, where her neighbour Sion has put in only $100. Which statement about Rhiannon's voting power is correct?",
+      options: [
+        "She has more votes than a small investor in both bodies",
+        "She has more votes at Coastline, but the same as Sion at Valley Growers",
+        "She has the same votes as a small investor in both bodies",
+        "She has more votes at Valley Growers than at Coastline"
+      ],
+      answer: 1,
+      wrong: { 0: "At Valley Growers each member has one vote, however much each has put in.", 2: "At Coastline votes follow the number of shares held, so a large holding gives more votes.", 3: "At Valley Growers she has one vote, while at Coastline her large holding gives many." },
+      why: "In a company votes normally follow shares, so her 10,000 shares outvote a small holding. A cooperative is controlled one member, one vote, so Rhiannon and Sion have equal say, whatever they put in.",
+      rev: []
+    },
+    {
+      id: "a1c-16", o: "a1c", type: "mc", marks: 1, diff: 1,
+      stem: "In the 3Es of value for money, ________ means achieving the objectives the organisation has set.\nWhich word correctly completes this sentence?",
+      options: ["economy", "efficiency", "effectiveness"],
+      answer: 2,
+      wrong: { 0: "Economy is getting inputs of the right quality at the lowest cost.", 1: "Efficiency is the amount of output gained from a given input." },
+      why: "Value for money combines economy (cost of inputs), efficiency (output per unit of input) and effectiveness (whether objectives are met). Not-for-profit and public bodies are judged on all three.",
+      rev: []
     },
 
     // a1d: public, private and voluntary sectors
     {
       id: "a1d-01", o: "a1d", type: "mc", marks: 1, diff: 1,
-      stem: "Which sector is made up of organisations owned or controlled by the state?",
-      options: ["The private sector", "The voluntary sector", "The public sector", "The third sector"],
-      answer: 2,
-      wrong: { 0: "The private sector is owned by individuals and groups, not the state.", 1: "The voluntary sector is independent of the state.", 3: "The third sector is another name for the voluntary sector." },
+      stem: "Organisations owned or controlled by the state make up the ________ sector.\nWhich word correctly completes this sentence?",
+      options: ["private", "public", "voluntary"],
+      answer: 1,
+      wrong: { 0: "The private sector is owned by individuals and groups, not the state.", 2: "The voluntary (third) sector is independent of the state." },
       why: "The public sector consists of central government, local authorities and state-owned enterprises, all owned or controlled by the state.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1d-02", o: "a1d", type: "mc", marks: 1, diff: 1,
-      stem: "Which term describes the transfer of a state-owned business into private ownership?",
-      options: ["Nationalisation", "Privatisation", "Deregulation", "Demutualisation"],
-      answer: 1,
-      wrong: { 0: "Nationalisation is the opposite: private to state ownership.", 2: "Deregulation removes rules restricting competition; ownership need not change.", 3: "Demutualisation turns a member-owned mutual into a company." },
+      stem: "The transfer of a state-owned business into private ownership is known as ________.\nWhich word correctly completes this sentence?",
+      options: ["nationalisation", "deregulation", "privatisation"],
+      answer: 2,
+      wrong: { 0: "Nationalisation is the opposite: private to state ownership.", 1: "Deregulation removes rules restricting competition; ownership need not change." },
       why: "Privatisation moves ownership or provision of an activity from the public sector to the private sector, for example by selling shares in a state-owned company.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1d-03", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -659,19 +733,18 @@
       rev: ["solve", "fact"]
     },
     {
-      id: "a1d-05", o: "a1d", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO statements about the voluntary sector are correct?",
-      options: [
+      id: "a1d-05", o: "a1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the voluntary sector true or false?",
+      rows: [
         "Its organisations are independent of government control",
         "Its organisations aim to maximise returns to their owners",
         "It often relies on donations, grants and unpaid helpers",
-        "It is funded entirely through general taxation",
-        "It consists only of religious bodies"
+        "It is funded entirely through general taxation"
       ],
-      answer: [0, 2],
-      wrong: { 1: "Voluntary bodies are not for profit and have no owners taking returns.", 3: "Voluntary bodies may receive some government grants, but they are not tax-funded bodies.", 4: "It includes charities, NGOs, community groups and many other bodies." },
-      why: "The voluntary (third) sector is made up of not-for-profit bodies independent of the state, which depend heavily on donations, grants and volunteers to pursue their causes.",
-      rev: ["solve", "fact"]
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "The voluntary (third) sector is made up of not-for-profit bodies independent of the state. They have no owners taking returns, and they depend heavily on donations, grants and volunteers, though some also receive government grants or contracts.",
+      rev: []
     },
     {
       id: "a1d-06", o: "a1d", type: "mc", marks: 2, diff: 3,
@@ -690,20 +763,20 @@
     {
       id: "a1d-07", o: "a1d", type: "mc", marks: 1, diff: 2,
       stem: "A government gives Corbel Build Ltd a 25-year contract to finance, build and maintain a new hospital, and pays it an annual fee. This is an example of:",
-      options: ["Nationalisation", "A producer cooperative", "A public-private partnership", "A voluntary sector project"],
+      options: ["Nationalisation", "A producer cooperative", "A public-private partnership"],
       answer: 2,
-      wrong: { 0: "Nationalisation moves private businesses into state ownership.", 1: "No member-owned cooperative is involved.", 3: "Corbel is a private company, not a charity." },
+      wrong: { 0: "Nationalisation moves private businesses into state ownership.", 1: "No member-owned cooperative is involved." },
       why: "A public-private partnership is a long-term arrangement in which a private firm finances, builds or runs an asset or service for the public sector in return for payment.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1d-08", o: "a1d", type: "mc", marks: 1, diff: 1,
-      stem: "An economy in which some resources are allocated through markets and others by the state is called:",
-      options: ["A command economy", "A free-market economy", "A closed economy", "A mixed economy"],
-      answer: 3,
-      wrong: { 0: "In a command economy the state allocates almost all resources.", 1: "In a free-market economy markets allocate almost all resources.", 2: "A closed economy is one that does not trade with other countries." },
+      stem: "An economy in which some resources are allocated through markets and others by the state is a ________ economy.\nWhich word correctly completes this sentence?",
+      options: ["command", "mixed", "free-market"],
+      answer: 1,
+      wrong: { 0: "In a command economy the state allocates almost all resources.", 2: "In a free-market economy markets allocate almost all resources." },
       why: "A mixed economy combines private sector markets with public sector provision. Most modern economies are mixed.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1d-09", o: "a1d", type: "mr", marks: 2, diff: 3,
@@ -737,42 +810,87 @@
     {
       id: "a1d-11", o: "a1d", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a private sector organisation?",
-      options: ["A partnership of dentists", "A state-run central bank", "A national army", "A school run by a local authority"],
+      options: ["A partnership of dentists", "A state-run central bank", "A school run by a local authority"],
       answer: 0,
-      wrong: { 1: "A state-run central bank is controlled by the state.", 2: "The armed forces are part of central government.", 3: "A local authority school is controlled by local government." },
+      wrong: { 1: "A state-run central bank is controlled by the state.", 2: "A local authority school is controlled by local government." },
       why: "The private sector is made up of organisations owned by private individuals or groups. A partnership is owned by its partners, even if it also treats patients under a public contract.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
-      id: "a1d-12", o: "a1d", type: "mc", marks: 2, diff: 3,
-      stem: "Which statement about the three sectors is correct?",
-      options: [
+      id: "a1d-12", o: "a1d", type: "match", marks: 2, diff: 3,
+      stem: "Are the following statements about the three sectors true or false?",
+      rows: [
         "A charity that wins a government contract joins the public sector",
         "A private company may deliver a public service under contract",
-        "Voluntary sector bodies are not allowed to sell goods or services",
-        "A public sector body is not allowed to charge fees for its services"
+        "Voluntary sector bodies may sell goods or services",
+        "A public sector body can never charge fees for its services"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 0, 0, 1],
+      why: "Sector is decided by who owns and controls the organisation, not by who pays it, so the charity stays in the voluntary sector and private firms can deliver public services. Many charities trade, and many public bodies charge fees, for example for parking or leisure.",
+      rev: []
+    },
+    {
+      id: "a1d-13", o: "a1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about public goods and merit goods true or false?",
+      rows: [
+        "Street lighting is a public good because non-payers cannot be shut out",
+        "Education is a public good because everyone in society benefits from it",
+        "Merit goods would be under-consumed if left to the market",
+        "A good must be provided by the state for it to be a merit good"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "A public good is non-excludable and non-rival, like street lighting. Education is excludable, so it is a merit good: worth more to society than individuals realise. Merit goods are often state-funded, but private schools and clinics supply them too.",
+      rev: []
+    },
+    {
+      id: "a1d-14", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements is/are correct?\n(1) In a mixed economy the state provides all merit goods.\n(2) After privatisation the main objective usually moves towards a return for shareholders.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false and statement 2 is true, so the answer is the reverse.", 2: "Statement 1 is false: in a mixed economy private firms also supply merit goods, for example private schools, so 'all' is wrong.", 3: "Statement 2 is correct: once shareholders own the business, profit and returns become its main aim." },
+      why: "A mixed economy allocates resources through both markets and the state, so merit goods come from both sectors. Privatisation moves an activity to private owners, whose main interest is a return, often under a regulator.",
+      rev: []
+    },
+    {
+      id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "Oskar is a trustee of Riverwatch, a voluntary sector charity that cleans up polluted rivers. He is choosing measures to report to donors. Which of the following is LEAST suitable as a measure of Riverwatch's success?",
+      options: [
+        "The share of its income spent directly on river clean-ups",
+        "The growth in dividends it pays out each year",
+        "The length of river restored to good condition",
+        "The cost of each clean-up compared with last year"
       ],
       answer: 1,
-      wrong: { 0: "Sector depends on ownership and control; the charity stays independent and in the voluntary sector.", 2: "Many charities run shops and sell services to fund their cause.", 3: "Many public bodies charge fees, for example for parking or leisure." },
-      why: "Sector is decided by who owns and controls the organisation, not by who pays it. Private firms often deliver public services under contract, for example through contracting out or public-private partnerships.",
-      rev: ["solve", "fact"]
+      wrong: { 0: "How much income reaches the cause is a common measure for a charity.", 2: "Progress on its cause shows effectiveness, a key measure.", 3: "Cost per clean-up measures economy and efficiency." },
+      why: "A voluntary sector body is judged on how well it achieves its cause and how much of its income reaches that cause, using value for money. A charity has no owners and pays no dividends.",
+      rev: []
     },
     // a1e: how business organisations differ
     {
       id: "a1e-01", o: "a1e", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a feature of a limited company but not of a sole trader?",
-      options: ["The owner may take on paid employees to help", "The business can borrow money from a bank", "The business is a legal person in its own right", "The business may trade under a name of its own choosing"],
-      answer: 2,
-      wrong: { 0: "Sole traders can employ staff; 'sole' refers to ownership, not to the size of the workforce.", 1: "Sole traders often borrow from banks, though they are personally liable for the loan.", 3: "A sole trader may trade under a business name other than their own." },
+      options: [
+        "The owner may take on paid employees",
+        "The business is a legal person in its own right",
+        "The business may trade under a name of its own"
+      ],
+      answer: 1,
+      wrong: { 0: "Sole traders can employ staff; 'sole' refers to ownership, not to the size of the workforce.", 2: "A sole trader may trade under a business name other than their own." },
       why: "Incorporation creates a separate legal person that owns assets, makes contracts and owes its own debts. A sole trader's business has no legal existence apart from its owner.",
       rev: []
     },
     {
       id: "a1e-02", o: "a1e", type: "mc", marks: 1, diff: 1,
       stem: "Hollis runs a bicycle repair shop as a sole trader. The shop cannot pay a supplier's bill of $8,000. What is the position?",
-      options: ["Hollis is personally liable and may have to use his own assets", "Hollis's liability is limited to the capital he put into the shop", "The supplier can claim only against the shop's stock and tools", "The debt lapses because the shop is a legal person in its own right"],
+      options: [
+        "Hollis is personally liable and may have to use his own assets",
+        "Hollis's liability is limited to the capital he put into the shop",
+        "The supplier can claim only against the shop's stock and tools"
+      ],
       answer: 0,
-      wrong: { 1: "Limited liability protects company shareholders, not sole traders.", 2: "The owner and the business are one legal person, so the claim is not limited to business assets.", 3: "A sole trader's business is not a separate legal person, and debts do not lapse." },
+      wrong: { 1: "Limited liability protects company shareholders, not sole traders.", 2: "The owner and the business are one legal person, so the claim is not limited to business assets." },
       why: "A sole trader has unlimited liability: the law does not separate owner and business, so business debts can be recovered from the owner's personal assets, such as savings or a home.",
       rev: []
     },
@@ -793,9 +911,13 @@
     {
       id: "a1e-04", o: "a1e", type: "mc", marks: 1, diff: 2,
       stem: "In which organisation are ownership and control most likely to be separated?",
-      options: ["A partnership of four local solicitors", "A listed company with thousands of shareholders", "A hairdresser run by its sole owner", "A family company whose two owners are its directors"],
+      options: [
+        "A partnership of four local solicitors",
+        "A listed company with thousands of shareholders",
+        "A family company whose two owners are its directors"
+      ],
       answer: 1,
-      wrong: { 0: "Partners usually both own and manage their firm.", 2: "A sole trader owns and runs the business personally.", 3: "The owners are also the directors, so they control the company themselves." },
+      wrong: { 0: "Partners usually both own and manage their firm.", 2: "The owners are also the directors, so they control the company themselves." },
       why: "In a large listed company ownership is spread among many shareholders, who appoint professional directors to run it. Ownership and control are separated, which creates an agency relationship.",
       rev: []
     },
@@ -810,10 +932,10 @@
     },
     {
       id: "a1e-06", o: "a1e", type: "mc", marks: 1, diff: 1,
-      stem: "A company grows wheat and sells it to flour mills. In which sector of economic activity does the company work?",
-      options: ["Secondary", "Tertiary", "Voluntary", "Primary"],
-      answer: 3,
-      wrong: { 0: "The secondary sector processes and manufactures, as the flour mills do.", 1: "The tertiary sector provides services.", 2: "The voluntary sector is a sector of ownership (charities and NGOs), not of economic activity." },
+      stem: "A company that grows wheat and sells it to flour mills works in the ________ sector of economic activity.\nWhich word correctly completes this sentence?",
+      options: ["secondary", "primary", "voluntary"],
+      answer: 1,
+      wrong: { 0: "The secondary sector processes and manufactures, as the flour mills do.", 2: "The voluntary sector is a sector of ownership (charities and NGOs), not of economic activity." },
       why: "The primary sector extracts or grows natural resources: farming, fishing, forestry and mining. Manufacturing is secondary and services are tertiary.",
       rev: []
     },
@@ -832,43 +954,40 @@
       rev: []
     },
     {
-      id: "a1e-08", o: "a1e", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are advantages of trading as a sole trader rather than as a limited company?",
-      options: [
+      id: "a1e-08", o: "a1e", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following an advantage of trading as a sole trader rather than as a limited company?",
+      rows: [
         "Few formalities and low cost to start trading",
         "Liability limited to the capital invested",
-        "Easier access to large sums from investors",
         "The owner keeps all profit and full control",
         "The business carries on after the owner dies"
       ],
-      answer: [0, 3],
-      wrong: { 1: "Sole traders have unlimited liability.", 2: "Companies find it easier to raise large sums, because they can issue shares.", 4: "A sole trader's business has no perpetual succession; a company continues when its owners change." },
-      why: "A sole trader can start with very few legal formalities and keeps every decision and all the profit. The price is unlimited liability and a narrow base for finance.",
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "A sole trader can start with very few legal formalities and keeps every decision and all the profit. The price is unlimited liability and no perpetual succession: the business has no existence apart from its owner.",
       rev: []
     },
     {
       id: "a1e-09", o: "a1e", type: "mr", marks: 1, diff: 2,
       stem: "Which TWO of the following are common measures of the size of an organisation?",
-      options: ["Number of employees", "Annual turnover", "Legal form", "Profit orientation", "Sector of ownership"],
+      options: ["Number of employees", "Annual turnover", "Legal form"],
       answer: [0, 1],
-      wrong: { 2: "Legal form describes how it is organised in law; a large firm can be a partnership and a small one a company.", 3: "Whether it seeks profit says nothing about how big it is.", 4: "Public, private or voluntary ownership is not a measure of size." },
+      wrong: { 2: "Legal form describes how it is organised in law; a large firm can be a partnership and a small one a company." },
       why: "Size is usually measured by headcount, turnover, assets or market share. The measures can give different pictures: a trading firm may have a high turnover and few staff.",
       rev: []
     },
     {
-      id: "a1e-10", o: "a1e", type: "mr", marks: 2, diff: 3,
-      stem: "Calder Community Energy is a cooperative owned by 900 local members, each with one vote. Riverside Wind plc is owned by shareholders whose votes follow the number of shares they hold. Which THREE statements correctly describe differences between them?",
-      options: [
+      id: "a1e-10", o: "a1e", type: "match", marks: 2, diff: 3,
+      stem: "Calder Community Energy is a cooperative owned by 900 local members, each with one vote. Riverside Wind plc is owned by shareholders whose votes follow the number of shares they hold.\nAre the following statements true or false?",
+      rows: [
         "Riverside is in the public sector because the public may buy its shares",
         "Control of Calder is shared equally among members, whatever their stake",
-        "Calder cannot trade, because it is not a profit-seeking body",
         "Riverside's largest shareholders can cast more votes than small ones",
-        "Calder's surplus is likely to go back to its members or community",
         "Only Riverside can be a legal person separate from its owners"
       ],
-      answer: [1, 3, 4],
-      wrong: { 0: "A plc is privately owned; 'public' refers to who may buy its shares.", 2: "Cooperatives trade; what differs is how they use any surplus.", 5: "Cooperatives can also be incorporated with limited liability in many countries." },
-      why: "A cooperative is controlled one member, one vote and uses its surplus for members or its purpose. In a company votes follow shareholdings and profit goes to shareholders. Both are private sector bodies and both trade.",
+      cols: ["True", "False"],
+      answer: [1, 0, 0, 1],
+      why: "A plc is privately owned: 'public' refers to who may buy its shares. A cooperative is controlled one member, one vote, while company votes follow shareholdings. Cooperatives can also be incorporated, with limited liability, in many countries.",
       rev: []
     },
     {
@@ -892,6 +1011,48 @@
       answer: [1, 2, 0],
       why: "Charities rely heavily on gifts, grants and legacies; companies raise equity by issuing shares; public sector bodies are funded mainly through taxation.",
       rev: []
+    },
+    {
+      id: "a1e-13", o: "a1e", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following statements is/are correct?\n(1) A sole trader may not employ staff, because the business has only one owner.\n(2) A limited company's own liability for its debts is limited to its share capital.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 3,
+      wrong: { 0: "Statement 1 is false: 'sole' refers to ownership, and a sole trader may employ many staff.", 1: "Statement 2 is false: the company owes its debts in full; it is the shareholders' liability that is limited.", 2: "Both statements are false." },
+      why: "A sole trader is one owner, who may employ any number of staff. Limited liability limits what shareholders can lose; the company itself, a separate legal person, is liable for all its debts.",
+      rev: []
+    },
+    {
+      id: "a1e-14", o: "a1e", type: "mc", marks: 1, diff: 2,
+      stem: "The rule that a company continues to exist whatever changes happen among its shareholders is called ________.\nWhich words correctly complete this sentence?",
+      options: ["limited liability", "perpetual succession", "separate legal personality"],
+      answer: 1,
+      wrong: { 0: "Limited liability caps what shareholders can lose, not how long the company lasts.", 2: "Separate legal personality is the company existing apart from its owners; perpetual succession is the narrower rule that it outlives changes among them." },
+      why: "Perpetual succession means a company carries on when shares are sold or shareholders die. It follows from incorporation, which also gives the company a separate legal personality.",
+      rev: []
+    },
+    {
+      id: "a1e-15", o: "a1e", type: "mc", marks: 2, diff: 2,
+      stem: "Jonas and Beatriz run a catering business as an ordinary partnership. A large contract has gone badly, and Beatriz is worried that she could lose her house if the business fails. Which change would protect her personal assets from the debts of future trading?",
+      options: [
+        "Taking on a third partner to share the debts",
+        "Registering a trading name for the business",
+        "Moving the business into a limited company",
+        "Employing a manager to run the business"
+      ],
+      answer: 2,
+      wrong: { 0: "A new partner shares the debts, but each partner remains liable without limit.", 1: "A trading name does not change the legal form or the partners' liability.", 3: "Hiring a manager changes who runs the business, not who is liable for its debts." },
+      why: "Partners in an ordinary partnership have unlimited liability. A limited company is a separate legal person that owes its own debts, so shareholders risk only what they paid, or owe, on their shares.",
+      rev: []
+    },
+    // retired: multi-task items dropped when their question was rebuilt as two 2-mark tasks (ids kept, never asked)
+    {
+      id: "mtq-a1-01-3", o: "a1d", off: true, type: "match", marks: 2, diff: 2,
+      stem: "Match each organisation to its sector.",
+      rows: ["Lunford Borough Council", "Pathway Trust", "Northpoint Retail plc"],
+      cols: ["Public sector", "Private sector", "Voluntary sector"],
+      answer: [0, 2, 1],
+      why: "The council is controlled by the state (local government). Pathway is an independent charity, so voluntary sector. Northpoint is owned by private shareholders; 'plc' refers to its shares being offered to the public, not to state ownership.",
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -900,34 +1061,32 @@
       scenario: "Lunford is a mid-sized town. Lunford Borough Council runs the town's leisure centres, funded by local taxes and entry fees. Sunrise Energy supplies electricity to 1,200 local households, which together own it; each household has one vote at the annual meeting, and any surplus is returned to members as a discount on their bills. Pathway Trust, a registered charity independent of the council, runs a food bank staffed mostly by volunteers. Northpoint Retail plc, whose shares are traded on the stock exchange, owns the town's shopping centre. This year the council cut the cost of the chlorine it buys for its swimming pools by 10% by joining a regional buying group, with no fall in quality.",
       items: [
         {
-          id: "mtq-a1-01-1", type: "mc", marks: 1, diff: 1,
-          stem: "What type of organisation is Sunrise Energy?",
-          options: ["A consumer cooperative", "A public corporation", "A charity", "A private limited company"],
-          answer: 0,
-          wrong: { 1: "Sunrise is owned by households, not the state.", 2: "Sunrise returns surpluses to its members, which a charity cannot do.", 3: "In a company votes follow shares held, not one per member." },
-          why: "Sunrise is owned and democratically controlled by its customer-members, one member one vote, with surpluses returned to members in proportion to their dealings: a consumer cooperative.",
-          rev: ["solve", "fact"]
-        },
-        {
-          id: "mtq-a1-01-2", type: "mc", marks: 1, diff: 2,
-          stem: "The council's lower chlorine cost is an improvement in which of the 3Es?",
-          options: ["Efficiency", "Economy", "Effectiveness"],
-          answer: 1,
-          wrong: { 0: "Efficiency is output per unit of input; the case is about the price paid for an input.", 2: "Effectiveness is about meeting objectives, such as more people swimming." },
-          why: "Economy means obtaining inputs of the required quality at the lowest cost. Buying the same chlorine for 10% less is an improvement in economy.",
-          rev: ["solve", "fact"]
-        },
-        {
-          id: "mtq-a1-01-3", type: "match", marks: 2, diff: 2,
+          id: "mtq-a1-01-1", type: "match", marks: 2, diff: 2,
           stem: "Match each organisation to its sector.",
-          rows: ["Lunford Borough Council", "Pathway Trust", "Northpoint Retail plc"],
+          rows: ["Lunford Borough Council", "Sunrise Energy", "Pathway Trust", "Northpoint Retail plc"],
           cols: ["Public sector", "Private sector", "Voluntary sector"],
-          answer: [0, 2, 1],
-          why: "The council is controlled by the state (local government). Pathway is an independent charity, so voluntary sector. Northpoint is owned by private shareholders; 'plc' refers to its shares being offered to the public, not to state ownership.",
-          rev: ["solve", "fact"]
+          answer: [0, 1, 2, 1],
+          why: "The council is controlled by local government. Sunrise is owned by its customer-members, so it is a private sector cooperative. Pathway is an independent charity: voluntary sector. Northpoint is owned by private shareholders; 'plc' means its shares may be offered to the public.",
+          rev: []
+        },
+        {
+          id: "mtq-a1-01-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following statements are correct?",
+          options: [
+            "The council's lower chlorine cost is an improvement in economy",
+            "The council's lower chlorine cost is an improvement in efficiency",
+            "Each Sunrise household has one vote, whatever its electricity use",
+            "Northpoint is in the public sector because the public may buy its shares",
+            "Pathway Trust is not allowed to make a surplus in any year",
+            "Sunrise must pay its surplus to the council"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "Efficiency is output per unit of input; buying the same input for less is economy.", 3: "A plc is privately owned; 'public' refers to who may buy its shares.", 4: "A charity may make a surplus; it must use it for its purpose.", 5: "A cooperative returns its surplus to its members, here as bill discounts." },
+          why: "Economy is obtaining inputs of the right quality at the lowest cost, as the council did with chlorine. Sunrise is a consumer cooperative: one member, one vote, with surpluses returned to members.",
+          rev: []
         }
       ],
-      rev: ["solve", "fact"]
+      rev: []
     }
   ]
 };
