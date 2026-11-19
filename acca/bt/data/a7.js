@@ -119,7 +119,7 @@
       answer: 1,
       wrong: { 0: "That is delayering.", 2: "That is reintermediation." },
       why: "Disintermediation cuts out the middlemen, for example a producer selling online direct to customers instead of through wholesalers or agents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-02", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -128,7 +128,7 @@
       answer: 3,
       wrong: { 0: "Delayering removes management levels, not sales channels.", 1: "Reintermediation adds new intermediaries; Quillmark is removing them.", 2: "Outsourcing hands an activity to an outside firm; Quillmark is taking selling in-house." },
       why: "By selling directly to readers Quillmark removes the bookshop from the supply chain: disintermediation, made possible by e-commerce.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-03", o: "a7a", type: "mc", marks: 1, diff: 1,
@@ -137,7 +137,7 @@
       answer: 0,
       wrong: { 1: "The smart watch is a new product.", 2: "App control changes what the customer buys: a product change." },
       why: "A process is how the work is done. Software-controlled ovens change how bread is made, while the bread sold stays the same.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-04", o: "a7a", type: "mc", marks: 1, diff: 2,
@@ -146,7 +146,7 @@
       answer: 1,
       wrong: { 0: "Trading round the clock is a benefit.", 2: "Customer data helps personalise offers, so it is a benefit." },
       why: "Online, buyers see rivals' prices at once, so price transparency increases competition and can squeeze the seller's margins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-05", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -164,7 +164,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: online buyers compare prices and switch easily.", 2: "Statement 2 is wrong: e-commerce increases price competition.", 3: "Statement 1 is correct: selling online lowers barriers to entry." },
       why: "E-commerce lowers barriers to entry: a new seller can reach customers online without the cost of shops. Online buyers compare prices and switch with one click, so price competition rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-07", o: "a7a", type: "mc", marks: 1, diff: 2,
@@ -173,7 +173,7 @@
       answer: 0,
       wrong: { 1: "The sellers are private individuals, not businesses.", 2: "Neither party to the sale is a business." },
       why: "When both buyer and seller are private individuals the trade is consumer to consumer, even though a platform business runs the website.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-08", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -182,7 +182,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "E-commerce widens the geographic market and handles orders more cheaply than staffed shops. It does not protect loyalty or prices: online buyers compare and switch easily.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-09", o: "a7a", type: "mr", marks: 2, diff: 3,
@@ -200,7 +200,7 @@
       answer: [0, 2],
       wrong: { 1: "A cash market stall uses no digital model." },
       why: "A streaming subscription and a freemium app are both ways of earning revenue built on digital technology.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-11", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Cloud systems give live shared data, and an ERP system shares one database across departments. Online, buyers compare prices at once. Adding new online agents is reintermediation, not disintermediation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-14", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       answer: 1,
       wrong: { 0: "Claim 2 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 1 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 2 is correct: that is the main way an ERP system changes the process." },
       why: "An integrated system holds one shared database, so data is entered once and every department sees the same figures. One error or misuse then reaches everyone, so access controls still matter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-15", o: "a7a", type: "mc", marks: 1, diff: 1,
@@ -245,7 +245,7 @@
       answer: 0,
       wrong: { 1: "A subscription charges a regular fee for access from the start.", 2: "Pay-per-use charges each time the service is used." },
       why: "Freemium gives the basic service away to attract many users and earns revenue from the minority who pay for extras.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-01", o: "a7b", type: "mc", marks: 1, diff: 1,
@@ -254,7 +254,7 @@
       answer: 1,
       wrong: { 0: "That is downsizing.", 2: "That is offshoring." },
       why: "Delayering removes levels from the hierarchy, giving a flatter structure with wider spans of control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-02", o: "a7b", type: "mc", marks: 1, diff: 1,
@@ -263,7 +263,7 @@
       answer: 0,
       wrong: { 1: "Downsizing cuts the total number of employees; no outside firm is needed.", 2: "Delayering removes levels of management." },
       why: "Outsourcing hands an activity, such as payroll or IT support, to an external provider under a contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-03", o: "a7b", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: 1,
       wrong: { 0: "Downsizing reduces staff costs.", 2: "Downsizing creates redundancy costs; it does not reduce them." },
       why: "Staff who survive job cuts often feel insecure and overloaded (survivor syndrome), which lowers morale and commitment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
@@ -299,7 +299,7 @@
       answer: 1,
       wrong: { 0: "Outsourcing usually turns fixed staff costs into contract fees.", 2: "Gaining specialist skills is a reason to outsource.", 3: "The provider supplies the helpdesk, so Delwyn's equipment need does not rise." },
       why: "When an activity is outsourced the firm no longer manages the people doing it, so it loses direct control of quality and becomes dependent on the supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-07", o: "a7b", type: "mc", marks: 1, diff: 2,
@@ -308,7 +308,7 @@
       answer: 2,
       wrong: { 0: "Supervision is harder when staff are not on site.", 1: "Informal sharing tends to weaken without a shared workplace." },
       why: "Remote working removes the need for staff to live near the office, so the employer can draw on a much wider talent pool and save office costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-08", o: "a7b", type: "match", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Without a shared workplace, team building and casual learning suffer, and home networks add security risk. Remote working usually cuts office costs and widens the recruitment pool.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-09", o: "a7b", type: "mr", marks: 2, diff: 3,
@@ -326,7 +326,7 @@
       answer: [0, 2],
       wrong: { 1: "The chatbot takes over routine queries, so advisers spend less time on them.", 3: "Nothing here adds managers, so spans of control would not narrow." },
       why: "AI takes over routine tasks, reducing staff needed for them, while the people who remain deal with harder cases that need judgement and new skills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-10", o: "a7b", type: "mr", marks: 1, diff: 1,
@@ -335,7 +335,7 @@
       answer: [0, 2],
       wrong: { 1: "Gig work is flexible and has no guaranteed hours." },
       why: "In the gig economy digital platforms match self-employed workers to single tasks, giving flexibility but little security or benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-11", o: "a7b", type: "match", marks: 1, diff: 1,
@@ -362,7 +362,7 @@
       cols: ["Downsizing", "Delayering", "Outsourcing"],
       answer: [0, 1, 2, 1],
       why: "Cutting staff numbers across the business is downsizing. Removing a level of the hierarchy (area managers, supervisors) is delayering. Handing an activity and its staff to another firm is outsourcing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-14", o: "a7b", type: "match", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "With a level gone, each remaining manager has more staff. Downsizing cuts total staff numbers, and an outsourced activity still needs its contract and supplier managed. Systems that report directly make delayering possible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-15", o: "a7b", type: "mc", marks: 2, diff: 2,
@@ -380,7 +380,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: outsourcing gives access to the specialist's skills.", 2: "Only statement 1 is a risk; gaining specialist skills is a benefit.", 3: "Statement 1 is a real risk: the garage, not Calloway, manages the work." },
       why: "Outsourcing brings in a specialist's skills, but the firm loses direct control over quality and timing and comes to depend on the supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-16", o: "a7b", type: "mc", marks: 1, diff: 1,
@@ -389,7 +389,7 @@
       answer: 2,
       wrong: { 0: "Specialist skills are a main reason to outsource.", 1: "Turning fixed costs into variable fees is a common benefit." },
       why: "Outsourcing hands the work to another firm, so the organisation loses direct control over it. Specialist skills and more flexible costs are benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-01", o: "a7c", type: "mc", marks: 1, diff: 1,
@@ -398,7 +398,7 @@
       answer: 0,
       wrong: { 1: "Advice on an acquisition needs judgement and business understanding.", 2: "Explaining results to a manager is communication, not routine processing." },
       why: "Matching documents is routine, high-volume and rule-based, so software or robotic process automation can do it faster and with fewer errors than people.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-02", o: "a7c", type: "mc", marks: 1, diff: 1,
@@ -407,7 +407,7 @@
       answer: 0,
       wrong: { 1: "Outsourcing hands finance work to an outside firm.", 2: "A shared service centre carries out routine processing for several parts of a group; it is not a way of advising managers." },
       why: "Business partnering means accountants work alongside operational managers, using financial insight to help them plan, decide and improve performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-03", o: "a7c", type: "mc", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
       answer: 1,
       wrong: { 0: "Nothing has moved abroad.", 2: "No management level has been removed.", 3: "No intermediary between producer and customer has been cut out." },
       why: "Integrated cloud systems keep the figures continuously up to date, so managers no longer wait for month-end reports: this is real-time reporting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-04", o: "a7c", type: "mc", marks: 2, diff: 2,
@@ -425,7 +425,7 @@
       answer: 3,
       wrong: { 0: "Keying transactions is exactly the work being automated.", 1: "Systems hold rates and deadlines; memorising them adds little.", 2: "Software does the arithmetic, so checking it by hand matters less." },
       why: "With processing automated, the accountant adds value by interpreting results and communicating them so non-finance managers can act on them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-05", o: "a7c", type: "mc", marks: 1, diff: 2,
@@ -434,7 +434,7 @@
       answer: 0,
       wrong: { 1: "Descriptive analytics reports what has already happened.", 2: "Prescriptive analytics recommends what action to take." },
       why: "Using past data to estimate what is likely to happen in future is predictive analytics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-06", o: "a7c", type: "mc", marks: 2, diff: 3,
@@ -443,7 +443,7 @@
       answer: 2,
       wrong: { 0: "The error came from inside, at set-up; risks arise inside as well as outside.", 1: "The case shows the opposite: outputs still need review.", 3: "Manual systems make errors too; the point is how automation repeats them." },
       why: "An automated system applies the same data and rules every time, so one set-up error spreads across many transactions. Controls such as checking changes to bank details and reviewing output are needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-07", o: "a7c", type: "mc", marks: 1, diff: 2,
@@ -452,7 +452,7 @@
       answer: 2,
       wrong: { 0: "CPD builds on qualification; it does not replace it.", 1: "CPD continues throughout a professional career." },
       why: "Technology changes the tools and the work quickly, so accountants must keep learning to stay competent. Professional bodies require CPD every year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-08", o: "a7c", type: "match", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Software takes over high-volume routine work, so processing teams shrink, the close speeds up and accountants spend more time on analysis. Automated systems need strong controls over access, changes and output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-09", o: "a7c", type: "mr", marks: 2, diff: 3,
@@ -470,7 +470,7 @@
       answer: [2, 4],
       wrong: { 0: "A shared login hides who did what and weakens access control.", 1: "The audit trail records changes and is a key control.", 3: "Approving one's own entries breaks segregation of duties." },
       why: "Access rights matched to each job limit what any user can change, and cyber awareness training helps staff avoid phishing, a common way into systems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-10", o: "a7c", type: "mr", marks: 1, diff: 1,
@@ -479,7 +479,7 @@
       answer: [1, 2],
       wrong: { 0: "Manual bookkeeping is the work automation replaces." },
       why: "Accountants now need data skills to use analytics, and communication skills to turn the results into advice managers can use.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-11", o: "a7c", type: "match", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       cols: ["Routine processing", "Analysis and partnering"],
       answer: [0, 1, 0, 1],
       why: "Posting and reconciling are rule-based routine processing, now largely automated. Pricing advice and investment forecasts are analysis and business partnering, where the accountant's role is growing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-12", o: "a7c", type: "match", marks: 2, diff: 3,
@@ -497,7 +497,7 @@
       cols: ["Descriptive", "Diagnostic", "Predictive", "Prescriptive"],
       answer: [2, 0, 3, 1],
       why: "Descriptive analytics reports what happened, diagnostic explains why, predictive estimates what will happen, and prescriptive recommends what to do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-13", o: "a7c", type: "match", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "AI automates rule-based work and supports decisions with patterns and forecasts, and it needs specialists to build, run and check it. Long-term strategy needs judgement and accountability, which stay with people.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-14", o: "a7c", type: "mc", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       answer: 1,
       wrong: { 0: "Statement 2 is correct: matching payments is rule-based work AI handles well.", 2: "Statement 1 is wrong: AI supports decisions but does not set strategy.", 3: "Statement 2 is correct: automating rule-based work is a main use of AI." },
       why: "AI automates rule-based processing and supports data-driven decisions. It does not set long-term strategy: the board decides, and finance advice built on AI output matters more, not less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-15", o: "a7c", type: "mc", marks: 1, diff: 2,
@@ -524,7 +524,7 @@
       answer: 2,
       wrong: { 0: "Spotting unusual patterns in large data sets is a strength of AI.", 1: "Forecasting from past data is a data-driven task AI supports well." },
       why: "Long-term strategic choices need judgement, values and accountability, so they stay with the board. AI is suited to rule-based and data-driven tasks such as flagging and forecasting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7c-16", o: "a7c", type: "mc", marks: 1, diff: 1,
@@ -533,7 +533,7 @@
       answer: 0,
       wrong: { 1: "Automation cuts routine processing roles, but someone must build, run and check the systems.", 2: "New systems create new technical roles, so demand changes." },
       why: "AI removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -582,7 +582,7 @@
           cols: ["Automation", "Delayering", "Outsourcing", "Disintermediation"],
           answer: [1, 3, 0, 2],
           why: "Machines doing manual work is automation; removing a management level is delayering; contracting payroll out is outsourcing; cutting out the freight agents is disintermediation.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a7-02-2", type: "mr", marks: 2, diff: 2,
@@ -591,10 +591,10 @@
           answer: [0, 1],
           wrong: { 2: "Team leaders now report to the director, so the director has more direct reports.", 3: "The specialist firm employs the payroll staff.", 4: "Shops now book directly, so the agents arrange less of its work." },
           why: "Removing the supervisor layer makes team leaders report straight to the director, widening the span of control. Outsourcing payroll brings dependence on the provider and less direct control.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

@@ -154,7 +154,7 @@
       answer: 2,
       wrong: { 0: "A director works within the company, so is internal.", 1: "Residents have no contract with the company, so are external." },
       why: "Connected stakeholders have a contractual or economic link with the organisation: shareholders, customers, suppliers and lenders. A bank that has lent money is connected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-02", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -163,7 +163,7 @@
       cols: ["Internal", "Connected", "External"],
       answer: [0, 1, 2, 1],
       why: "Employees are internal. Shareholders and suppliers have a contractual or economic link, so are connected. A pressure group has no direct contract but tries to influence the company, so it is external.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -172,7 +172,7 @@
       answer: 2,
       wrong: { 0: "This is what employees typically want.", 1: "This is what customers typically want." },
       why: "Shareholders invest to earn a return, received as dividends and as growth in the value of their shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-04", o: "a2a", type: "mc", marks: 1, diff: 2,
@@ -185,7 +185,7 @@
       answer: 0,
       wrong: { 1: "Market share matters to the bank only as far as it affects repayment.", 2: "Local employment is a concern of government and the community." },
       why: "Lenders are connected stakeholders whose main interest is that interest is paid on time and the loan is repaid, so they look at cash flow, security and solvency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-05", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Internal stakeholders work within the organisation: employees (full or part-time), managers and directors. Customers and suppliers trade with the chain, so they are connected, however loyal or regular.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 0,
       wrong: { 1: "Employees work inside the organisation, so they are internal.", 2: "Customers have a trading relationship, so they are connected." },
       why: "Government has no direct trading contract with most businesses but affects them through tax, law and policy, so it is an external stakeholder.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-08", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -263,7 +263,7 @@
       answer: [0, 2],
       wrong: { 1: "Pressure groups have no contract with the organisation, so they are external." },
       why: "Connected stakeholders have a contractual or economic link: customers buy from the organisation and holders of loan notes have lent it money.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -291,7 +291,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Connected stakeholders have a contractual or economic link: shareholders, customers, suppliers and lenders. Shareholders are outside day-to-day running, so they are connected, not internal. A regulator has power but no contract, so it is external.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-14", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -300,7 +300,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: employees work within the organisation, so they are internal, even though they have contracts.", 3: "Statement 1 is correct: it is the definition of a connected stakeholder." },
       why: "Connected stakeholders (shareholders, customers, suppliers, lenders) are linked to the organisation by contract or economic interest from outside it. Employees, managers and directors work inside it, so they are internal stakeholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -309,7 +309,7 @@
       answer: 1,
       wrong: { 0: "Kofi does not work within the restaurant.", 2: "Kofi has a direct contract with the restaurant, so he is not external." },
       why: "Suppliers have a contractual and economic link with the organisation, so they are connected stakeholders. Kofi typically wants regular orders and prompt payment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-16", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -323,7 +323,7 @@
       answer: 3,
       wrong: { 0: "Shareholders have an economic link through their investment, so they are connected.", 1: "Customers trade with the bank, so they are connected.", 2: "Suppliers have a contract with the bank, so they are connected." },
       why: "Connected stakeholders have a contractual or economic link: shareholders, customers, suppliers and lenders. A regulator has great power over a bank but no trading contract with it, so it is an external stakeholder.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a2b: Mendelow's matrix
@@ -334,7 +334,7 @@
       answer: 2,
       wrong: { 0: "Keep informed is for low power and high interest.", 1: "Keep satisfied is for high power and low interest." },
       why: "High power and high interest stakeholders are key players: they can and will act, so they must be closely involved in decisions and their support gained.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-02", o: "a2b", type: "match", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       answer: 0,
       wrong: { 1: "Urgency and legitimacy belong to a different stakeholder model, the salience model.", 2: "Market share and growth are the dimensions of the Boston Consulting Group matrix." },
       why: "Mendelow maps stakeholders by their power to influence the organisation and their interest in what it is doing, giving four quadrants and four approaches.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-04", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       answer: 0,
       wrong: { 1: "This group has high power, not low power.", 2: "Day-to-day decisions are taken by managers, not voted on by stakeholders." },
       why: "Keep satisfied stakeholders have high power but low interest. If they become dissatisfied their interest rises and they move into the key player quadrant, where they can stop the organisation's plans.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-08", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -425,7 +425,7 @@
       answer: [0, 1],
       wrong: { 2: "Caring about a decision is interest, the other dimension, not power." },
       why: "Power is the ability to influence the organisation. Controlling a needed resource and holding legal rights of approval or veto are both strong sources of such influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 1, diff: 1,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "Keep informed is for low power and high interest.", 2: "Keep satisfied is for high power and low interest." },
       why: "Stakeholders with little power and little interest need only minimal effort: the organisation monitors them in case their position changes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -466,12 +466,12 @@
     },
     {
       id: "a2b-13", o: "a2b", type: "mc", marks: 2, diff: 3,
-      stem: "Tomasz is purchasing director of Bellmont Hotels, which buys about a quarter of all the laundry services that Crispwash Ltd sells. Bellmont also uses five other laundries and moves work between them whenever one offers a better price. From Crispwash's point of view, where does Bellmont sit on Mendelow's matrix?",
-      options: ["High power, high interest", "High power, low interest", "Low power, high interest", "Low power, low interest"],
-      answer: 1,
-      wrong: { 0: "Bellmont has many other laundries to choose from, so it has little interest in keeping this one relationship.", 2: "Losing a quarter of its sales would hurt Crispwash badly, so Bellmont's power is high.", 3: "Bellmont buys a large share of Crispwash's output, so its power is high." },
-      why: "A large buyer has high power: losing it would badly damage the supplier. Because Bellmont can switch easily between many laundries, its interest in Crispwash is low. Crispwash should keep it satisfied.",
-      rev: []
+      stem: "Crispwash Ltd, a commercial laundry, earns about a quarter of its revenue from Bellmont Hotels. Tomasz, Bellmont's purchasing director, splits the group's laundry among six firms, moves work to whichever is cheapest each month and never asks about Crispwash's plans. Under Mendelow's matrix, how should Crispwash manage Bellmont?",
+      options: ["Minimal effort", "Keep informed", "Keep satisfied", "Treat as a key player"],
+      answer: 2,
+      wrong: { 0: "Losing a quarter of its revenue would hurt Crispwash badly, so Bellmont's power is high and it cannot be left to minimal effort.", 1: "Keep informed suits low power and high interest; Bellmont has high power and little interest in Crispwash.", 3: "With five other laundries to switch to, Bellmont has little interest in this one relationship, so it is not a key player." },
+      why: "A buyer of a large share of output has high power: losing it would badly damage the supplier. Because Bellmont spreads its work and switches easily on price, its interest in Crispwash is low. High power, low interest: keep satisfied.",
+      rev: ["fact"]
     },
     {
       id: "a2b-14", o: "a2b", type: "match", marks: 2, diff: 3,
@@ -485,7 +485,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Positions depend on the decision and change over time. A large buyer with many alternatives has high power but low interest. Low power, high interest means keep informed. Keep satisfied groups have high power, so neglecting them risks turning them into opposing key players.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-15", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: external stakeholders such as regulators and planning authorities can have great power.", 3: "Statement 2 is correct: coalitions, the media and powerful allies can raise a group's power." },
       why: "Power depends on the ability to influence the organisation, not on the stakeholder category, so external groups can be very powerful. Groups with little power alone can gain it by joining together or winning allies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-16", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 2,
       wrong: { 0: "Controlling a needed resource is a major source of power.", 1: "A right of veto is a direct source of power.", 3: "Being able to disrupt operations gives real power." },
       why: "Strong feelings show interest, Mendelow's other dimension. Power comes from what a stakeholder can do to the organisation: control resources, use legal rights or disrupt its operations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a2c: conflicting aims and how they are balanced
@@ -523,7 +523,7 @@
       answer: 1,
       wrong: { 0: "Quality tends to bring repeat sales, so these aims support each other.", 2: "A solvent firm is able to repay lenders, so both want the same." },
       why: "Pay and dividends both come out of the same limited earnings, so more for one group means less for the other. This is a classic conflict of stakeholder aims.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-02", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -532,7 +532,7 @@
       answer: 1,
       wrong: { 0: "Shareholders are the principals who own the company.", 2: "Auditors report to shareholders on the directors' accounts; they are not the agents in this relationship." },
       why: "Agency theory describes directors as agents running the company on behalf of the shareholders, the principals. The agency problem arises when agents pursue their own interests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -588,7 +588,7 @@
       answer: 0,
       wrong: { 1: "This is an extreme form of the stakeholder view, which Friedman opposed.", 2: "Friedman argued that giving away shareholders' money is not the company's role." },
       why: "Friedman held the shareholder view: managers act for the owners, so a company's responsibility is to increase profits within the law and accepted ethical rules. Wider social aims are for individuals and government.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-07", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
       answer: 1,
       wrong: { 0: "Lower selling prices squeeze the margin available to pay suppliers more.", 2: "A night shift brings noise when residents want quiet." },
       why: "Reliable products bring loyal customers and repeat sales, which support long-term profit. Not every stakeholder aim conflicts; spotting shared interests helps an organisation balance the others.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-10", o: "a2c", type: "match", marks: 2, diff: 3,
@@ -642,7 +642,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The stakeholder view says an organisation should take account of everyone it affects, partly because its long-term success depends on customers, staff, suppliers and the community as well as owners. Shareholders remain one of the groups weighed; voting rights are not the point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-11", o: "a2c", type: "mc", marks: 1, diff: 1,
@@ -651,7 +651,7 @@
       answer: 0,
       wrong: { 1: "This is about information in markets, not about owners and managers.", 2: "Union membership is about employee relations, not ownership and control." },
       why: "Shareholders own the company but directors control it. Because the two are separated, directors may act in their own interests rather than the owners': the agency problem.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-12", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -679,7 +679,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Cyert and March see the organisation as a coalition whose objectives come from bargaining, so it satisfices: it seeks results acceptable to each group, not the best for one. Some aims are compatible. Friedman held the shareholder view: maximise profit within the law and ethical custom.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-14", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -688,7 +688,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: public bodies and charities also face conflicts, for example between funders, users and staff, so 'only' is wrong.", 3: "Statement 1 is correct: wages and dividends come out of the same limited earnings." },
       why: "Pay and dividends compete for the same earnings, a classic conflict. Not-for-profit and public sector bodies face similar conflicts between funders, users, staff and government targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-15", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -697,7 +697,7 @@
       answer: 1,
       wrong: { 0: "Gideon explicitly rejects chasing the highest possible profit.", 2: "The shareholder view puts profit for owners first; Gideon balances several groups.", 3: "Minimal effort is a Mendelow approach for low-power, low-interest stakeholders, not a way of setting objectives." },
       why: "Satisficing (Simon; Cyert and March) means seeking a result good enough for each main group rather than the best possible result for one. Gideon sets acceptable levels for shareholders, staff and customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // a2d: stakeholders and the agency relationship
     {
@@ -711,7 +711,7 @@
       answer: 1,
       wrong: { 0: "Sharing costs is a joint venture between equals; neither acts for the other.", 2: "A credit sale is a contract between buyer and seller, not agency." },
       why: "In an agency relationship the principal authorises the agent to act and decide on its behalf, and the agent must act in the principal's interests. Shareholders and directors are the classic example.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 1, diff: 1,
@@ -724,7 +724,7 @@
       answer: 2,
       wrong: { 0: "Managers run the hospital on behalf of others, so they are agents.", 1: "Clinical staff are employees acting for the hospital, not the party it answers to." },
       why: "Public sector managers act for the public who fund the service through taxes. Government, elected by citizens, sets objectives and holds managers to account, so taxpayers (through government) are the principals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-03", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -738,7 +738,7 @@
       answer: 0,
       wrong: { 1: "Acting for several principals is possible and is not why control is hard.", 2: "Principals often set targets and incentives; these are ways to reduce the problem.", 3: "Principals keep rights, such as voting directors off the board." },
       why: "The agency problem rests on information asymmetry: agents see their own effort and the true position, while principals see only reports and results. Monitoring is therefore costly and never complete.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-04", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -751,7 +751,7 @@
       answer: 1,
       wrong: { 0: "The trustees appoint the chief executive, so they are the principal.", 2: "Agency needs one party acting for another, not ownership; the trustees delegate to the chief executive." },
       why: "The trustees are responsible for the charity and delegate running it to the chief executive, who must act in line with the charity's purpose. The trustees in turn answer for that purpose to its funders and, in many countries, a charity regulator.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
       answer: 1,
       wrong: { 0: "Monitoring costs are what principals spend on checking agents, such as the audit itself.", 2: "Bonding costs are taken on by agents to show they can be trusted.", 3: "A sunk cost is past spending that cannot be recovered; it is not one of the agency costs." },
       why: "Residual loss is the value principals still lose because agents' decisions differ from what principals would choose, even after monitoring and bonding (Jensen and Meckling).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -773,7 +773,7 @@
       answer: 2,
       wrong: { 0: "Many dispersed shareholders find it hard to watch the directors, so the problem is large.", 1: "Managers act for the public through government, a long chain in which the problem can be large." },
       why: "When the owner also manages, ownership and control are not separated, so there is no owner-manager agency problem. It grows as owners become more numerous, dispersed and remote from decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-07", o: "a2d", type: "mc", marks: 2, diff: 3,
@@ -782,7 +782,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: public managers owe duties to government and, through it, to the public.", 2: "Statement 2 is false: public managers are agents of the public, acting through elected government.", 3: "Statement 1 is correct: public bodies have no shares, so control rests on elections, audit and scrutiny instead." },
       why: "Public bodies pursue many political aims that are hard to measure, and no share price or takeover threat signals poor management, so the agency problem is harder to control. Managers still act for the public as its agents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-08", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -796,7 +796,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "The agency problem is agents serving their own interests at the principals' expense: rewarding themselves without results, or turning down risks that would benefit shareholders. Paying an agreed dividend serves the principals, and selling shares is a principal's own choice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-09", o: "a2d", type: "mr", marks: 1, diff: 2,
@@ -809,7 +809,7 @@
       answer: [0, 2],
       wrong: { 1: "A sale is a contract between buyer and seller; neither acts for the other." },
       why: "In both cases one group (members, shareholders) appoints another (committee, directors) to take decisions on its behalf: the principal-agent relationship.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-10", o: "a2d", type: "match", marks: 2, diff: 3,
@@ -823,7 +823,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Agency can form a chain: members appoint the board, which appoints the manager, who is the agent. Member-owned, not-for-profit bodies still face agency problems, because agents may have interests of their own and members find them hard to watch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-11", o: "a2d", type: "match", marks: 1, diff: 1,
@@ -832,7 +832,7 @@
       cols: ["Board of directors", "Elected management committee", "Elected council and its officers"],
       answer: [1, 0, 2],
       why: "Cooperative members elect a committee to run the cooperative; shareholders appoint directors; local residents elect a council, whose officers run services for them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-12", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -846,7 +846,7 @@
       cols: ["Monitoring cost", "Bonding cost", "Residual loss"],
       answer: [2, 0, 1, 0],
       why: "Audit and independent oversight are costs of principals watching agents (monitoring). Terms that agents accept to bind themselves are bonding costs. What is lost even so is residual loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-13", o: "a2d", type: "match", marks: 2, diff: 3,
@@ -855,7 +855,7 @@
       cols: ["Agency", "Stewardship", "Stakeholder"],
       answer: [2, 0, 1],
       why: "Agency theory expects directors to pursue their own interests, so it calls for incentives and monitoring (Dominic). Stewardship theory sees directors as trustworthy stewards of the company (Alina). Stakeholder theory says directors answer to many groups, not only owners (Freya).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-14", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -864,7 +864,7 @@
       answer: 2,
       wrong: { 0: "Agency theory assumes directors may serve themselves, so it calls for monitoring and incentives.", 1: "Stakeholder theory is about whose interests directors serve (many groups), not whether they can be trusted." },
       why: "Stewardship theory treats directors as stewards who want to do a good job and identify with the company's success, so it favours empowering them. Agency theory, by contrast, assumes their interests differ from the owners'.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-15", o: "a2d", type: "mc", marks: 2, diff: 3,
@@ -873,7 +873,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 describes agency theory, not stewardship theory, which trusts directors to act for the company.", 3: "Statement 2 is correct: stakeholder theory widens directors' duties to staff, customers, suppliers and the community." },
       why: "Close monitoring and incentives follow from agency theory, which expects directors to serve themselves. Stewardship theory assumes directors can be trusted. Stakeholder theory says directors owe duties to many groups, not owners alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-16", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -882,7 +882,7 @@
       answer: 1,
       wrong: { 0: "Monitoring costs are borne by principals to watch agents, such as audit fees.", 2: "Residual loss is the value principals still lose despite monitoring and bonding." },
       why: "Jensen and Meckling divide agency costs into monitoring costs (paid by principals), bonding costs (taken on by agents, such as binding contract terms or extra reporting) and residual loss.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -936,7 +936,7 @@
           cols: ["Key player", "Keep satisfied", "Keep informed", "Minimal effort"],
           answer: [0, 1, 2, 3],
           why: "The council can refuse consent and is studying the plan: key player. The bank could demand repayment but shows no interest: keep satisfied. The villagers care greatly but have little power: keep informed. The garage is unaffected and has no say: minimal effort.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-02-2", type: "mr", marks: 2, diff: 3,
@@ -952,10 +952,10 @@
           answer: [0, 2],
           wrong: { 1: "The council has power but no contract with Halvik, so it is external.", 3: "Groups with high interest should be kept informed; they may gain power through allies or the media.", 4: "The bank has high power but shows no interest in the project, so it is to be kept satisfied.", 5: "Living nearby gives no contractual link; the villagers are external (the local community)." },
           why: "Lenders have a contractual link, so the bank is connected. A campaign that delays the council shows the charity has gained power and interest, making it a key player. Power and interest, not category, decide the Mendelow approach.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

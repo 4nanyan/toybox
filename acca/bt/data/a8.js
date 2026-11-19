@@ -8,7 +8,7 @@
         "**Social**: attitudes, values, lifestyles, tastes, education, and demographic factors such as age structure and migration (see A6).",
         "**Technological**: new products and materials, automation, the internet and e-commerce, communications and the speed of technical change (see A7).",
         "**Environmental**: the natural environment: climate change and weather, floods and droughts, pollution, waste, and the scarcity of natural resources such as water and energy (see A8).",
-        "**Legal**: laws and regulations already made or coming in: employment law, health and safety, consumer protection, data protection, competition law.",
+        "**Legal**: laws and regulations in force, or passed and due to come in: employment law, health and safety, consumer protection, data protection, competition law.",
         "Tip for classifying: ask what the change is about. A new law is legal even if its topic is the environment; a policy promise not yet law is political; a change in prices, incomes or rates is economic.",
         "PESTEL covers the wide environment. The industry level (rivals, buyers, suppliers) is analysed with Porter's five forces, and internal resources with the value chain and SWOT."
       ],
@@ -217,16 +217,16 @@
       answer: 0,
       wrong: { 1: "Interest rates are an economic variable, even when policy sets them.", 2: "A change in a rate is not a new law." },
       why: "Interest rates affect the cost of borrowing and spending in the economy, so they are an economic factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-02", o: "a8a", type: "mc", marks: 1, diff: 1,
-      stem: "A new data protection law that limits how firms may use customer data is a(n) ________ factor in a PESTEL analysis.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "A data protection law that has just come into force, limiting how firms may use customer data, is a(n) ________ factor in a PESTEL analysis.\n\nWhich word(s) correctly complete this sentence?",
       options: ["legal", "technological", "economic"],
       answer: 0,
       wrong: { 1: "The topic is data, but the change itself is a law.", 2: "It is not about prices, incomes or rates." },
       why: "A law in force that sets rules for business is a legal factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-03", o: "a8a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 1,
       wrong: { 0: "Internal factors are the strengths and weaknesses in SWOT.", 2: "That is Porter's five forces." },
       why: "PESTEL scans the wide external environment, which affects all organisations and which no single firm controls, to find opportunities and threats.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-05", o: "a8a", type: "mc", marks: 2, diff: 2,
@@ -271,16 +271,16 @@
       answer: 2,
       wrong: { 0: "Foreign currency converts into fewer units of a stronger home currency.", 1: "Foreign buyers need more of their own currency to buy the same goods, so sales become harder to win." },
       why: "The exchange rate is an economic factor. A stronger home currency makes exports dearer for foreign buyers, which can reduce overseas sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-08", o: "a8a", type: "match", marks: 2, diff: 2,
       stem: "Is each of the following an environmental factor in a PESTEL analysis?",
-      rows: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A new law limiting factory emissions"],
+      rows: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A change in employment law on holiday pay"],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
-      why: "Flooding and water scarcity are features of the natural environment and its resources. A tax rate is economic, and a law in force is legal even when its topic is the environment.",
-      rev: []
+      why: "Flooding and water scarcity are features of the natural environment and its resources. A tax rate is economic, and a change in employment law is legal.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-09", o: "a8a", type: "mr", marks: 1, diff: 2,
@@ -289,7 +289,7 @@
       answer: [1, 2],
       wrong: { 0: "Inflation is an economic factor." },
       why: "Regulations and laws that set rules for how a business operates are legal factors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-10", o: "a8a", type: "mr", marks: 2, diff: 3,
@@ -298,7 +298,7 @@
       answer: [0, 2],
       wrong: { 1: "An election is a political factor.", 3: "A labelling law is a legal factor.", 4: "A policy promise that is not yet law is a political factor, even though tariffs affect prices." },
       why: "Incomes and inflation concern prices and spending power in the economy, so they are economic factors. Government intentions are political until they become law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-11", o: "a8a", type: "match", marks: 2, diff: 1,
@@ -321,11 +321,11 @@
     {
       id: "a8a-13", o: "a8a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about PESTEL analysis true or false?",
-      rows: ["PESTEL is used to identify opportunities and threats", "A firm's own skilled workforce is listed under social factors", "A new environmental law in force is a legal factor", "Exchange rates are political factors because governments influence them"],
+      rows: ["PESTEL is used to identify opportunities and threats", "A firm's own skilled workforce is listed under social factors", "A consumer protection law now in force is a legal factor", "Exchange rates are political factors because governments influence them"],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "PESTEL scans the external environment for opportunities and threats. A firm's own staff are internal (a strength in SWOT). A law in force is legal, whatever its topic, and exchange rates are economic.",
-      rev: []
+      why: "PESTEL scans the external environment for opportunities and threats. A firm's own staff are internal (a strength in SWOT). A law in force is legal, and exchange rates are economic.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-14", o: "a8a", type: "mc", marks: 2, diff: 3,
@@ -334,7 +334,7 @@
       answer: 0,
       wrong: { 1: "Classification 1 is correct: exchange rates are economic.", 2: "Classification 2 is wrong: a plan that is not yet law is political.", 3: "Classification 1 is correct: a change caused by the exchange rate is economic." },
       why: "Exchange rates are an economic factor. A government's stated plan is a political factor until it becomes law, when it would be legal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-01", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -343,7 +343,7 @@
       answer: 2,
       wrong: { 0: "Low set-up cost makes entry easier.", 1: "Easy access to channels makes entry easier." },
       why: "If existing firms produce at large scale with low unit costs, a newcomer must enter at large scale or accept higher costs, so economies of scale deter entry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-02", o: "a8b", type: "mc", marks: 1, diff: 2,
@@ -352,7 +352,7 @@
       answer: 0,
       wrong: { 1: "A new entrant joins the same industry; rail is a different industry.", 2: "The rail service supplies nothing to the airline." },
       why: "Rail meets the same need, travel between the cities, from a different industry, so it is a substitute.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-03", o: "a8b", type: "mc", marks: 1, diff: 2,
@@ -361,7 +361,7 @@
       answer: 0,
       wrong: { 1: "A unique product leaves buyers little choice, so their power is low.", 2: "High switching costs tie buyers to the seller." },
       why: "Buyers are powerful when each one matters to the seller and they can easily take their business elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-04", o: "a8b", type: "mc", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "The case describes an input, not a rival product meeting customers' needs.", 1: "The case is about Hartwell's inputs, not its customers.", 3: "Nothing is said about firms entering Hartwell's industry." },
       why: "Few suppliers and high switching costs give suppliers strong bargaining power over price and terms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-05", o: "a8b", type: "mc", marks: 2, diff: 3,
@@ -379,7 +379,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: low exit barriers let weak firms leave, which eases rivalry.", 1: "Statement 2 is wrong: fast growth lets firms grow without taking sales from each other.", 2: "Both statements are wrong: each condition eases rivalry rather than intensifying it." },
       why: "Low exit barriers let struggling firms leave, and rapid growth lets every firm grow without taking sales from rivals, so both ease rivalry. High exit barriers and slow growth intensify it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-06", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -388,7 +388,7 @@
       answer: 0,
       wrong: { 1: "The efficiency of internal activities is analysed with the value chain.", 2: "The five forces look at competitive pressure, not social responsibility." },
       why: "The five forces show how competitive pressures limit profits in an industry, and so how attractive it is.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-07", o: "a8b", type: "mc", marks: 2, diff: 3,
@@ -406,7 +406,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Concentrated supply and high switching costs leave the buyer little choice, which strengthens suppliers. Many suppliers of a standard input, or suppliers who depend on the industry, have weak power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-09", o: "a8b", type: "mr", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: [1, 2],
       wrong: { 0: "Low set-up costs make entry easier." },
       why: "Patents stop newcomers copying products, and brand loyalty makes customers hard to win, so both deter entry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-10", o: "a8b", type: "mr", marks: 2, diff: 3,
@@ -451,7 +451,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Free slots, leasing and zero switching costs all lower barriers to entry, raising the threat. Large economies of scale held by existing firms are a barrier, so they reduce it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-14", o: "a8b", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       answer: 1,
       wrong: { 0: "Statement 2 is correct: that is what a substitute is.", 2: "Statement 1 is wrong: many suppliers of a standard input compete, so their power is weak.", 3: "Statement 2 is correct: a substitute meets the same need from another industry." },
       why: "A substitute meets the same need from another industry. Supplier power is high when suppliers are few; many suppliers of a standard input have weak bargaining power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-15", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -469,7 +469,7 @@
       answer: 2,
       wrong: { 0: "The threat of substitutes is one of the five forces.", 1: "Buyer power is one of the five forces." },
       why: "The five forces are the threat of new entrants, the threat of substitutes, buyer power, supplier power and competitive rivalry. Regulation can act through them, for example as a barrier to entry, but is not a force itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-01", o: "a8c", type: "mc", marks: 1, diff: 1,
@@ -478,7 +478,7 @@
       answer: 2,
       wrong: { 0: "Procurement is a support activity.", 1: "HRM is a support activity." },
       why: "The primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-02", o: "a8c", type: "mc", marks: 1, diff: 1,
@@ -487,7 +487,7 @@
       answer: 0,
       wrong: { 1: "Operations turn the materials into products.", 2: "Procurement is buying; this team handles goods after they arrive." },
       why: "Receiving, checking and storing inputs is inbound logistics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-03", o: "a8c", type: "mc", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
       answer: 0,
       wrong: { 1: "Operations make the boilers, not repair sold ones.", 2: "The sale is complete; repairs are after-sales work." },
       why: "Activities that maintain the value of the product after the sale, such as repairs and warranty work, are service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-05", o: "a8c", type: "mc", marks: 2, diff: 3,
@@ -523,7 +523,7 @@
       answer: 2,
       wrong: { 0: "HRM covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and IT systems." },
       why: "General management, planning, finance, accounting and legal work make up firm infrastructure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-07", o: "a8c", type: "mc", marks: 1, diff: 2,
@@ -532,7 +532,7 @@
       answer: 0,
       wrong: { 1: "Margin covers the cost of all activities, not materials alone.", 2: "Market share is not the margin." },
       why: "Margin is the excess of the value customers place on what the firm offers over the total cost of the activities that produce it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-08", o: "a8c", type: "mr", marks: 1, diff: 1,
@@ -541,7 +541,7 @@
       answer: [0, 2],
       wrong: { 1: "Outbound logistics is a primary activity." },
       why: "The four support activities are procurement, technology development, human resource management and firm infrastructure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-09", o: "a8c", type: "mr", marks: 2, diff: 3,
@@ -586,7 +586,7 @@
       cols: ["Primary activity", "Support activity"],
       answer: [1, 0, 1, 0],
       why: "Buying is procurement and design research is technology development: both support activities. Handling incoming frames (inbound logistics) and warranty repairs (service) are primary.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-14", o: "a8c", type: "match", marks: 2, diff: 3,
@@ -595,7 +595,7 @@
       cols: ["Primary activity", "Support activity"],
       answer: [0, 1, 1, 0],
       why: "Advertising is marketing and sales, and preparing rooms is operations for a hotel: both primary. Budgeting is firm infrastructure and recruiting is HRM: both support.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-15", o: "a8c", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: buying is procurement; inbound logistics handles goods once they arrive.", 2: "Statement 1 is wrong: buying inputs is procurement, a support activity.", 3: "Statement 2 is correct: support activities enable every primary activity." },
       why: "Buying inputs is procurement, a support activity; receiving and storing them is inbound logistics. Support activities add value by enabling the primary ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-16", o: "a8c", type: "match", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Margin, service and firm infrastructure are described correctly. Receiving and storing raw materials is inbound logistics; outbound logistics handles finished goods.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-01", o: "a8d", type: "mc", marks: 1, diff: 1,
@@ -622,7 +622,7 @@
       answer: 0,
       wrong: { 1: "Opportunities are external.", 2: "Threats are external." },
       why: "Strengths and weaknesses describe the organisation's own resources and abilities; opportunities and threats come from outside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-02", o: "a8d", type: "mc", marks: 2, diff: 2,
@@ -631,16 +631,16 @@
       answer: 3,
       wrong: { 0: "Strengths are internal advantages; this comes from outside.", 1: "Weaknesses are internal; a rival's plan is external.", 2: "A new rival in Kestrel's towns is harmful, not helpful." },
       why: "A new competitor is an external development that could harm Kestrel, so it is a threat.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-03", o: "a8d", type: "mc", marks: 1, diff: 2,
-      stem: "Kestrel's own ovens are old and use far more energy than modern ones. In its SWOT analysis this is a ________.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "Kestrel Bakeries' own ovens are old and use far more energy than modern ones. In its SWOT analysis this is a ________.\n\nWhich word(s) correctly complete this sentence?",
       options: ["weakness", "threat", "opportunity"],
       answer: 0,
       wrong: { 1: "Threats are external; the ovens belong to Kestrel.", 2: "Opportunities are external and favourable." },
       why: "Old, costly equipment is an internal disadvantage that Kestrel could fix itself, so it is a weakness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-04", o: "a8d", type: "mc", marks: 1, diff: 1,
@@ -649,7 +649,7 @@
       answer: 1,
       wrong: { 0: "Cost leadership is about cost; the firm may still charge the market price.", 2: "A unique product is differentiation." },
       why: "Cost leadership means having the lowest costs in the industry across a broad market, which allows higher margins or lower prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-05", o: "a8d", type: "mc", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct: that is Porter's meaning of stuck in the middle.", 2: "Statement 2 is wrong: Porter argued that trying for both usually loses both advantages.", 3: "Statement 1 is correct: it describes a firm stuck in the middle." },
       why: "Porter called a firm without a clear cost or differentiation advantage stuck in the middle and expected it to earn lower profits. He argued that pursuing both at once rarely succeeds.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-07", o: "a8d", type: "mc", marks: 1, diff: 2,
@@ -676,7 +676,7 @@
       answer: 2,
       wrong: { 0: "Lowest cost is cost leadership.", 1: "Serving a niche is focus." },
       why: "If customers across the market see the product as different or better, they will pay more for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-08", o: "a8d", type: "match", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Opportunities are favourable external developments, such as new markets and growing demand. The firm's own workforce and brand are internal, so they are strengths.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-09", o: "a8d", type: "mr", marks: 2, diff: 3,
@@ -703,7 +703,7 @@
       answer: [0, 2],
       wrong: { 1: "A new competitor is external: a threat." },
       why: "Staff turnover and the firm's own patents are inside the organisation, so they are a weakness and a strength.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-11", o: "a8d", type: "match", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Cost leadership means the lowest cost, not necessarily the lowest price. Differentiation earns a premium; focus serves a niche. Porter expected a firm stuck in the middle to earn below-average profits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-14", o: "a8d", type: "mc", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: 1,
       wrong: { 0: "Entry 2 is correct: skilled staff are an internal advantage.", 2: "Entry 1 is wrong: a new rival is external, so it is a threat.", 3: "Entry 2 is correct: the mechanics are an internal strength." },
       why: "Strengths and weaknesses are internal; opportunities and threats are external. Skilled mechanics are a strength; a new competitor is a threat, not a weakness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-15", o: "a8d", type: "mc", marks: 1, diff: 1,
@@ -748,7 +748,7 @@
       answer: 2,
       wrong: { 0: "A skilled workforce is internal: a strength.", 1: "An outdated system is internal: a weakness." },
       why: "Strengths and weaknesses are internal. A change in interest rates is external, so it is an opportunity or a threat.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-01", o: "a8e", type: "mc", marks: 1, diff: 1,
@@ -757,7 +757,7 @@
       answer: 1,
       wrong: { 0: "That describes the firm's own value chain.", 2: "That is about values in the sense of ethics or culture, not Porter's model." },
       why: "Porter's value system links the value chains of an organisation's suppliers, the organisation, its distributors and its customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-02", o: "a8e", type: "mc", marks: 1, diff: 1,
@@ -766,7 +766,7 @@
       answer: 0,
       wrong: { 1: "Downstream means towards dealers and drivers, not suppliers.", 2: "Suppliers' value chains are part of the value system." },
       why: "Upstream means towards the suppliers of inputs, so steel and parts suppliers are upstream of the car maker.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-03", o: "a8e", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 0,
       wrong: { 1: "Sharing data aims to match supply to demand, not to raise shop prices.", 2: "Closer coordination does not in itself shift bargaining power to the supplier.", 3: "Bread still has to be delivered and received; only the planning improves." },
       why: "A linkage between two value chains lets the supplier bake what will sell, cutting waste and stock-outs for both: value is created by coordinating the network.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-04", o: "a8e", type: "mc", marks: 1, diff: 2,
@@ -784,7 +784,7 @@
       answer: 2,
       wrong: { 0: "Suppliers, distributors and others also add to the customer's value.", 1: "Every organisation's margin in the system is part of the final price." },
       why: "The end customer's value is built up by every organisation in the value system, so a firm gains by managing its links with partners as well as its own activities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-05", o: "a8e", type: "mc", marks: 2, diff: 2,
@@ -793,7 +793,7 @@
       answer: 2,
       wrong: { 0: "Outsourcing means Brennick no longer runs its own factories.", 1: "Outsourcing production does not hand over the brand.", 3: "The factory's workers remain employed by Lumo Works." },
       why: "Relying on a single partner creates dependence: if Lumo Works fails on quality or delivery, customers blame Brennick, whose name is on the toys.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-06", o: "a8e", type: "mc", marks: 1, diff: 1,
@@ -802,7 +802,7 @@
       answer: 0,
       wrong: { 1: "In a merger the two firms combine into one.", 2: "In a takeover one firm gains control of the other." },
       why: "A strategic alliance is cooperation between independent organisations that share resources for a common aim, without combining ownership.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-07", o: "a8e", type: "mc", marks: 2, diff: 3,
@@ -811,7 +811,7 @@
       answer: 3,
       wrong: { 0: "The apps make Tessaly's phones more useful, so the developers support rather than compete with it.", 1: "Much of the value comes from outside partners and users.", 2: "Procurement is buying inputs; the store is a channel shared with partners." },
       why: "A value network includes partners whose products add to yours and customers who add value themselves, such as through reviews.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-08", o: "a8e", type: "match", marks: 2, diff: 2,
@@ -820,7 +820,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Linkages with suppliers create value through coordinated planning and joint development. Close partnerships raise switching costs, and quality still needs managing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-09", o: "a8e", type: "mr", marks: 2, diff: 3,
@@ -829,7 +829,7 @@
       answer: [2, 3],
       wrong: { 0: "Growers supply Sorrel's input: upstream.", 1: "Bringing in raw beans is on the supply side: upstream.", 4: "An equipment supplier is upstream." },
       why: "Downstream means towards the customer: the wholesaler distributes Sorrel's product and the cafés are its customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-10", o: "a8e", type: "mr", marks: 1, diff: 2,
@@ -838,7 +838,7 @@
       answer: [1, 2],
       wrong: { 0: "Concentrating on core strengths is a benefit of partnering." },
       why: "Sharing information with partners can expose it, and customers tend to blame the brand for a partner's failings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-11", o: "a8e", type: "match", marks: 2, diff: 2,
@@ -847,7 +847,7 @@
       cols: ["Supplier (upstream)", "Distributor (downstream)", "End customer"],
       answer: [0, 1, 2, 0],
       why: "Timber and fittings are inputs from suppliers upstream; the home stores carry the kitchens to buyers downstream; the family is the end customer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-12", o: "a8e", type: "match", marks: 1, diff: 1,
@@ -856,7 +856,7 @@
       cols: ["Activities within one organisation", "Linked chains of firms from supplier to customer", "Cooperation between independent firms for a shared aim"],
       answer: [2, 0, 1],
       why: "The value chain covers one organisation; the value system links the chains of several; an alliance is cooperation between independent firms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-13", o: "a8e", type: "match", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Customers and partners add value in the network, and data sharing links chains. An outsourced activity stays in the network and still shapes the customer's value. Distributors are downstream.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-14", o: "a8e", type: "mc", marks: 2, diff: 2,
@@ -874,7 +874,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: that is Porter's value system.", 1: "Statement 1 is also correct: a value chain covers one organisation.", 3: "Both statements describe Porter's terms correctly." },
       why: "A value chain covers the activities of one organisation. The value system links the chains of its suppliers, the organisation, its distributors and its customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8e-15", o: "a8e", type: "mc", marks: 1, diff: 2,
@@ -883,7 +883,7 @@
       answer: 0,
       wrong: { 1: "A packaging supplier provides inputs, so this link is upstream.", 2: "A wheat grower supplies inputs, so this link is upstream." },
       why: "Downstream means towards distributors, retailers and customers. Sharing stock data with the supermarkets links the manufacturer's chain with its distributors' chains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-01", o: "a8f", type: "mc", marks: 1, diff: 1,
@@ -892,7 +892,7 @@
       answer: 1,
       wrong: { 0: "Costly materials do not make a product fit for its purpose.", 2: "Price is a separate decision from quality." },
       why: "Quality means fitness for purpose: consistently meeting customers' requirements, whatever the price level.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-02", o: "a8f", type: "mc", marks: 1, diff: 1,
@@ -901,7 +901,7 @@
       answer: 0,
       wrong: { 1: "Brand campaigns aim to raise demand and loyalty, and add cost.", 2: "A free warranty adds value for customers but adds cost too." },
       why: "Cost control and efficiency, such as removing waste from processes, lowers the cost per unit and allows lower prices or higher margins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-03", o: "a8f", type: "mc", marks: 2, diff: 2,
@@ -910,7 +910,7 @@
       answer: 3,
       wrong: { 0: "Advertising will not keep customers if the service still fails.", 1: "The problem is how the existing service is delivered, not a lack of new products.", 2: "Its prices already match rivals', so cost is not the weakness shown." },
       why: "The survey points to weak operations and customer service; fixing late deliveries and slow complaint handling addresses why customers are leaving.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-04", o: "a8f", type: "mc", marks: 1, diff: 2,
@@ -919,7 +919,7 @@
       answer: 1,
       wrong: { 0: "Staff skills are not normally recognised as assets in financial statements.", 2: "Patents protect inventions, not people's general skills." },
       why: "Skills, experience and culture build up over time inside an organisation, so rivals cannot simply buy or copy them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-05", o: "a8f", type: "mc", marks: 2, diff: 2,
@@ -928,7 +928,7 @@
       answer: 2,
       wrong: { 0: "The advantage is speed and convenience for customers, not lower cost.", 1: "The gain comes from a new way of serving customers, not from promoting the brand.", 3: "Opening accounts does not depend on suppliers of goods." },
       why: "Using new technology to change how a service is delivered is innovation, and here it gives Ardley a clear lead in speed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-06", o: "a8f", type: "mc", marks: 1, diff: 2,
@@ -937,7 +937,7 @@
       answer: 0,
       wrong: { 1: "The product has not changed.", 2: "Nothing about the packaging has changed; the change is in how the item is made." },
       why: "Process innovation is a new or better way of making or delivering an existing product, often cutting time or cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-07", o: "a8f", type: "mc", marks: 2, diff: 3,
@@ -946,7 +946,7 @@
       answer: 0,
       wrong: { 1: "Bulk buying lowers input cost: central to cost leadership.", 2: "Automation that cuts unit cost fits cost leadership.", 3: "Less waste and energy lowers unit cost, which a cost leader seeks." },
       why: "A cost leader concentrates on efficiency and cost control; spending heavily on distinctive design is a differentiation activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-08", o: "a8f", type: "match", marks: 2, diff: 2,
@@ -955,7 +955,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Defects create failure costs such as rework, returns and repairs, and dissatisfied customers harm the firm's reputation and weaken loyalty. Faulty stock adds to costs rather than cutting them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-09", o: "a8f", type: "mr", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
       answer: [0, 2],
       wrong: { 1: "Cheaper linen is procurement and cost control.", 3: "Cheaper lighting is cost control.", 4: "Cutting cleaning staff saves cost and may harm service." },
       why: "Settling complaints quickly and remembering guests' preferences are about how guests are treated, which builds retention. The other actions are about cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-10", o: "a8f", type: "mr", marks: 1, diff: 1,
@@ -973,7 +973,7 @@
       answer: [0, 2],
       wrong: { 1: "Recruitment is a people and human resource activity." },
       why: "Marketing covers pricing, promotion, the product offer and the choice of channels through which customers can buy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-11", o: "a8f", type: "match", marks: 2, diff: 3,
@@ -982,7 +982,7 @@
       cols: ["Product development", "Supply chain", "People and skills", "Cost control and efficiency"],
       answer: [2, 0, 3, 1],
       why: "Training builds staff skills; a new shoe is product development; machines that waste less cut cost; a second supplier makes the supply chain more secure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-12", o: "a8f", type: "match", marks: 1, diff: 1,
@@ -991,7 +991,7 @@
       cols: ["Lowers the cost of each unit", "Helps keep customers after a problem", "Lets the firm charge more than rivals"],
       answer: [2, 0, 1],
       why: "A trusted brand supports a premium price; efficient processes cut unit costs; quick complaint handling keeps customers who might otherwise leave.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-13", o: "a8f", type: "match", marks: 2, diff: 2,
@@ -1000,7 +1000,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Quality means consistently meeting customers' needs at any price. Process innovation counts as innovation, and retention is often cheaper than winning customers. Quality, service, brand and speed also win customers, so price is not the only factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8f-14", o: "a8f", type: "mc", marks: 2, diff: 2,
@@ -1009,7 +1009,7 @@
       answer: 2,
       wrong: { 0: "Activity 2 also fits: bulk buying lowers input cost.", 1: "Activity 1 also fits: efficient presses cut the cost of each page.", 3: "Both activities lower unit cost, which is what a cost leader seeks." },
       why: "A cost leader stresses efficiency and cost control. Efficient presses and cheaper bulk paper both lower the cost of each page.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1058,7 +1058,7 @@
           cols: ["Procurement", "Technology development", "Service", "Operations"],
           answer: [1, 2, 0, 3],
           why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement; turning meat into packed food is operations.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a8-02-2", type: "mr", marks: 2, diff: 2,
@@ -1067,10 +1067,10 @@
           answer: [0, 1],
           wrong: { 2: "An input's importance gives little power when many farms can supply it and switching is easy.", 3: "Penrose charges about twice rivals' price, so it does not compete on low cost.", 4: "Penrose serves a small segment, dogs with food allergies, not the broad market." },
           why: "Many farms with interchangeable meat have weak bargaining power. A premium, specialised product for one narrow group of customers is differentiation focus.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
