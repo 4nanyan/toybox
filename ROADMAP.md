@@ -579,8 +579,9 @@ parts in code order, the ones without content shown as "soon"; course-wide revie
 and swipes: the big idea (one sentence and an icon), the key points two to a card with headings, a picture drawn in
 the page (a 2x2 matrix, Porter's five forces, the value chain, a cycle, a cause-and-effect flow, a comparison table,
 a scale, or economics curves in SVG), the terms as flip cards, the worked example one step per tap, the traps as
-wrong -> right, and a quick check (the cards sit on a rail moved by transform and the deck's own swipe, since 2026-11-20:
-Safari's scroll snapping ignored or undid the Next button and let the dots fall behind); every area A lesson was rewritten for it (`tldr`, `icon`, points as `{ h, t }`,
+wrong -> right, and a quick check (the cards sit on a rail moved by transform, since 2026-11-20: Safari's scroll snapping
+ignored or undid the Next button and let the dots fall behind; no swipe, by the owner's choice the same day, because
+selecting a word to look it up moved the card: Next, Back, the dots and the arrow keys); every area A lesson was rewritten for it (`tldr`, `icon`, points as `{ h, t }`,
 `visual`, traps as `{ wrong, right }`, `check`; FORMAT.md, checked by `check_bt.js`).
 
 **A part's own page, and questions with care (owner, 2026-11-20).** A part (`study/?set=a1`) opens on its own

@@ -155,7 +155,8 @@
     const track = box.querySelector('.deck-track'), dots = Array.from(box.querySelectorAll('.deck-dots button')), back = box.querySelector('#deck-back'), next = box.querySelector('#deck-next');
     const say = box.querySelector('#deck-say');
     // The cards sit on a rail moved by transform, not scrolled: the same in every browser (Safari's scroll snapping
-    // ignored or undid the buttons' scrolling). A sideways swipe drags the rail and lets go to the next card or back
+    // ignored or undid the buttons' scrolling). No swipe (owner, 2026-11-20): selecting a word to look it up moved the
+    // card; cards change by Next, Back, the dots and the arrow keys
     const rail = box.querySelector('.deck-rail'), secs = Array.from(rail.children);
     let cur = -1;
     const still = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -179,27 +180,6 @@
       next.hidden = i === cards.length - 1;
       say.textContent = `Card ${i + 1} of ${cards.length}`;
     }
-    // Swipe: horizontal once the finger has moved more sideways than up or down (then the page does not scroll)
-    let sx = 0, sy = 0, dx = 0, mode = '', t0 = 0;
-    track.addEventListener('touchstart', e => { if (e.touches.length !== 1) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; dx = 0; mode = ''; t0 = Date.now(); }, { passive: true });
-    track.addEventListener('touchmove', e => {
-      if (e.touches.length !== 1) return;
-      const x = e.touches[0].clientX - sx, y = e.touches[0].clientY - sy;
-      if (!mode) { if (Math.abs(x) < 8 && Math.abs(y) < 8) return; mode = Math.abs(x) > Math.abs(y) ? 'x' : 'y'; }
-      if (mode !== 'x') return;
-      e.preventDefault();
-      // (resistance past the first and the last card)
-      dx = (cur === 0 && x > 0) || (cur === cards.length - 1 && x < 0) ? x / 3 : x;
-      place(cur, dx, false);
-    }, { passive: false });
-    track.addEventListener('touchend', () => {
-      if (mode !== 'x') return;
-      const w = track.clientWidth || 1, fast = Math.abs(dx) > 30 && Date.now() - t0 < 300;
-      const step = dx < -w * 0.22 || (fast && dx < 0) ? 1 : dx > w * 0.22 || (fast && dx > 0) ? -1 : 0;
-      go(cur + step);
-      mode = '';
-    }, { passive: true });
-    track.addEventListener('touchcancel', () => { if (mode === 'x') go(cur); mode = ''; }, { passive: true });
     window.addEventListener('resize', () => place(cur, 0, false));
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
