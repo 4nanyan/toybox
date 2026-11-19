@@ -1,0 +1,609 @@
+(window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a8 = {
+  lessons: {
+    a8a: {
+      points: [
+        "**PESTEL** is a checklist for scanning the general (macro) environment outside an organisation: Political, Economic, Social, Technological, Environmental and Legal factors. The firm cannot control these factors; it uses them to find opportunities and threats.",
+        "**Political**: government stability, elections, government policy and priorities, grants and state support, trade policy and relations with other countries.",
+        "**Economic**: economic growth and the business cycle, interest rates, inflation, exchange rates, unemployment, and levels of income and spending.",
+        "**Social**: attitudes, values, lifestyles, tastes, education, and demographic factors such as age structure and migration (see A6).",
+        "**Technological**: new products and materials, automation, the internet and e-commerce, communications and the speed of technical change (see A7).",
+        "**Environmental**: the natural environment: climate change and weather, floods and droughts, pollution, waste, and the scarcity of natural resources such as water and energy.",
+        "**Legal**: laws and regulations already made or coming in: employment law, health and safety, consumer protection, data protection, competition law.",
+        "Tip for classifying: ask what the change is about. A new law is legal even if its topic is the environment; a policy promise not yet law is political; a change in prices, incomes or rates is economic.",
+        "PESTEL covers the wide environment. The industry level (rivals, buyers, suppliers) is analysed with Porter's five forces, and internal resources with the value chain and SWOT."
+      ],
+      terms: [
+        { t: "PESTEL", d: "A framework for analysing the political, economic, social, technological, environmental and legal factors in an organisation's general environment." },
+        { t: "Macro environment", d: "The wide external environment that affects all organisations and that no single firm controls." },
+        { t: "Environmental factors", d: "Features of the natural world, such as climate, weather, pollution and resources, that affect a business." }
+      ],
+      example: {
+        scenario: "Orrin Foods exports jams to a neighbouring country. Its manager lists: an election there next spring; falling household incomes; a new food labelling law; more droughts damaging fruit harvests.",
+        steps: [
+          "An election is about government: political.",
+          "Falling incomes concern spending power: economic.",
+          "A new labelling law is a law: legal.",
+          "Droughts are part of the natural environment: environmental."
+        ],
+        answer: "Each item fits one PESTEL heading once you ask what the change is about."
+      },
+      traps: [
+        "Putting interest rates or exchange rates under political: they are economic, even when a central bank or government influences them.",
+        "Putting a new environmental law under environmental when the question asks about the law itself: a law in force is legal.",
+        "Using PESTEL to list a firm's own strengths: PESTEL is external only."
+      ]
+    },
+    a8b: {
+      points: [
+        "**Porter's five forces** explain how attractive (profitable) an industry is. The stronger the forces, the lower the profit potential for firms in it.",
+        "**Threat of new entrants** depends on **barriers to entry**: economies of scale of existing firms, high capital cost to set up, brand loyalty and product differentiation, access to distribution channels, customers' switching costs, patents and know-how, and government licences or regulation. High barriers mean a low threat.",
+        "**Threat of substitutes**: a substitute is a different product from another industry that meets the same need (rail travel for short flights, video calls for business travel). The threat is high when the substitute is good value and switching is easy.",
+        "**Bargaining power of buyers** is high when buyers are few or buy a large share of output, the product is standard so they can switch easily, switching costs are low, buyers could make the product themselves (backward integration), or they are well informed and price-sensitive.",
+        "**Bargaining power of suppliers** is high when suppliers are few, there is no substitute for their input, switching supplier is costly, suppliers could enter the industry themselves (forward integration), or the industry is a small customer for them.",
+        "**Competitive rivalry** is intense when there are many competitors of similar size, market growth is slow, fixed costs are high, products are hard to tell apart, switching costs are low and exit barriers are high.",
+        "Firms use the analysis to choose which industries to enter and how to weaken the forces, for example by building brand loyalty, securing several suppliers or raising customers' switching costs."
+      ],
+      terms: [
+        { t: "Barrier to entry", d: "Anything that makes it hard or costly for a new firm to enter an industry." },
+        { t: "Substitute", d: "A product from a different industry that satisfies the same customer need." },
+        { t: "Switching cost", d: "The cost, time or effort a customer or firm bears in changing from one supplier to another." },
+        { t: "Exit barrier", d: "Anything that makes it costly for a firm to leave an industry, such as specialised assets or redundancy costs." }
+      ],
+      example: {
+        scenario: "Pemberton Cement is one of three producers in its country. A new plant costs about $300m, needs an environmental permit that takes years to obtain, and the three producers supply most building firms under long contracts.",
+        steps: [
+          "High capital cost, a slow permit and tied-up customers are all barriers to entry.",
+          "So the threat of new entrants is low.",
+          "With only three similar firms selling a standard product with high fixed costs, rivalry on price can still be strong."
+        ],
+        answer: "The industry is protected from new entrants, but the existing firms may compete hard with each other."
+      },
+      traps: [
+        "Calling a rival in the same industry a substitute: a substitute comes from a different industry and meets the same need.",
+        "Reading high barriers to entry as a high threat of entry: high barriers mean a low threat.",
+        "Thinking many suppliers means strong supplier power: many suppliers of a standard input means weak supplier power."
+      ]
+    },
+    a8c: {
+      points: [
+        "**Porter's value chain** splits an organisation into the activities that create value for customers. **Margin** is the value customers place on the output minus the cost of the activities that produce it.",
+        "**Inbound logistics**: receiving, checking, storing and handling inputs, and controlling stocks of materials.",
+        "**Operations**: turning inputs into the final product: manufacturing, assembly, packing, testing (in a service firm, delivering the core service).",
+        "**Outbound logistics**: storing finished goods, processing orders and distributing products to customers.",
+        "**Marketing and sales**: informing customers and persuading them to buy: advertising, promotion, pricing, the sales force and choice of sales channels.",
+        "**Service**: keeping or adding value after the sale: installation, repairs, warranty work, spare parts, customer help and training.",
+        "Support activities help all the primary ones. **Procurement**: the process of buying inputs (choosing suppliers, negotiating prices) for the whole firm. **Technology development**: research, product and process design and IT systems. **Human resource management**: recruiting, training, appraising, rewarding and managing staff relations. **Firm infrastructure**: general management, planning, finance, accounting, legal work and quality management.",
+        "Watch the difference: buying materials is procurement (support); receiving and storing them once they arrive is inbound logistics (primary).",
+        "**Linkages** connect activities inside the chain (better design reduces service calls) and with the **value system**: the chains of suppliers, distributors and customers. Firms look for activities that add the most value or cost too much."
+      ],
+      terms: [
+        { t: "Value chain", d: "A model of the activities an organisation performs to create value for its customers." },
+        { t: "Margin", d: "The difference between the value customers place on a product and the cost of the activities that create it." },
+        { t: "Primary activities", d: "Activities directly involved in making, selling, delivering and supporting the product." },
+        { t: "Support activities", d: "Activities that make the primary activities possible across the whole organisation." },
+        { t: "Value system", d: "The linked value chains of an organisation, its suppliers, its distributors and its customers." }
+      ],
+      example: {
+        scenario: "Calder Furniture makes sofas. Its buyers negotiate fabric contracts, a goods-in team checks and stores the fabric, workers build the sofas, vans deliver them, and a team repairs faulty sofas under warranty.",
+        steps: [
+          "Negotiating fabric contracts: procurement (support).",
+          "Checking and storing fabric: inbound logistics.",
+          "Building sofas: operations.",
+          "Delivering sofas: outbound logistics.",
+          "Warranty repairs: service."
+        ],
+        answer: "Each activity has one place in the chain; buying is support, while handling, making, delivering and after-sales care are primary."
+      },
+      traps: [
+        "Putting purchasing under inbound logistics: buying is procurement; inbound logistics handles the goods once they arrive.",
+        "Putting after-sales repairs under marketing and sales: work after the sale is service.",
+        "Thinking support activities add no value: they add value by enabling every primary activity."
+      ]
+    },
+    a8d: {
+      points: [
+        "**SWOT** sums up an organisation's position. **Strengths** and **weaknesses** are internal: resources, skills, assets, reputation, costs. **Opportunities** and **threats** are external: changes in the market and the environment, often found with PESTEL and the five forces.",
+        "Test for internal or external: could the organisation change it by its own decisions? Its staff skills, systems and brand are internal; a new rival, a change in law or a new market are external.",
+        "Using SWOT: build on strengths that match opportunities, fix or avoid weaknesses, and defend against threats, especially where they hit a weakness.",
+        "**Porter's generic strategies**: a firm gains competitive advantage either through lower cost or through differentiation, and either across a broad market or in a narrow segment.",
+        "**Cost leadership**: be the lowest-cost producer in the industry across a broad market, through economies of scale, standard products, efficient processes and tight cost control. The leader can charge about the market price and earn a higher margin, or cut prices and still make a profit. It does not have to charge the lowest price.",
+        "**Differentiation**: offer a product that customers across a broad market see as different or better (design, quality, brand, service, innovation), so they pay a premium price.",
+        "**Focus**: serve a narrow segment (a niche) only, either with lower cost than rivals in that segment (**cost focus**) or with a product tailored to it (**differentiation focus**).",
+        "**Stuck in the middle**: Porter warned that a firm that fails to achieve any of these clearly is likely to earn below-average profits."
+      ],
+      terms: [
+        { t: "SWOT analysis", d: "A summary of an organisation's internal strengths and weaknesses and its external opportunities and threats." },
+        { t: "Cost leadership", d: "A strategy of becoming the lowest-cost producer in an industry across a broad market." },
+        { t: "Differentiation", d: "A strategy of offering a product seen as unique across a broad market so that a premium price can be charged." },
+        { t: "Focus", d: "A strategy of serving a narrow market segment with either lower costs or a tailored product." },
+        { t: "Stuck in the middle", d: "Porter's term for a firm without a clear cost or differentiation advantage." }
+      ],
+      example: {
+        scenario: "Orlo Watches hand-makes mechanical watches sold at high prices to a small group of collectors. Its craft skills are well known, but it relies on one workshop. A wealthy collector market is growing in Asia, while cheap smart watches are pulling younger buyers away.",
+        steps: [
+          "Craft skills and reputation: strength (internal).",
+          "Reliance on one workshop: weakness (internal).",
+          "Growing Asian collector market: opportunity (external).",
+          "Smart watches drawing buyers away: threat (external).",
+          "A tailored, premium product for a narrow segment: differentiation focus."
+        ],
+        answer: "Orlo follows differentiation focus and should use its craft strength to win the growing collector market abroad."
+      },
+      traps: [
+        "Listing a new competitor or a new law as a weakness: they are external, so they are threats.",
+        "Equating cost leadership with the lowest price: it means the lowest cost; price is a separate choice.",
+        "Calling a premium niche product plain differentiation: if it serves only a narrow segment, it is differentiation focus."
+      ]
+    }
+  },
+  questions: [
+    {
+      id: "a8a-01", o: "a8a", type: "mc", marks: 1, diff: 1,
+      stem: "In a PESTEL analysis, under which heading would a rise in interest rates be placed?",
+      options: ["Political", "Social", "Economic", "Legal"],
+      answer: 2,
+      wrong: { 0: "Interest rates are an economic variable, even when policy sets them.", 1: "Interest rates are not about attitudes or lifestyles.", 3: "A change in a rate is not a new law." },
+      why: "Interest rates affect the cost of borrowing and spending in the economy, so they are an economic factor.",
+      rev: []
+    },
+    {
+      id: "a8a-02", o: "a8a", type: "mc", marks: 1, diff: 1,
+      stem: "A new data protection law comes into force, limiting how firms may use customer data. Which PESTEL heading does it belong under?",
+      options: ["Legal", "Technological", "Economic", "Social"],
+      answer: 0,
+      wrong: { 1: "The topic is data, but the change itself is a law.", 2: "It is not about prices, incomes or rates.", 3: "It is not a change in attitudes or lifestyles." },
+      why: "A law in force that sets rules for business is a legal factor.",
+      rev: []
+    },
+    {
+      id: "a8a-03", o: "a8a", type: "mc", marks: 2, diff: 2,
+      stem: "Garnet Wines grows grapes in a region that now suffers droughts far more often, cutting its harvests. Under which PESTEL heading should Garnet record this?",
+      options: ["Economic", "Political", "Technological", "Environmental"],
+      answer: 3,
+      wrong: { 0: "Lower harvests have economic results, but the cause is the weather.", 1: "No government action is involved.", 2: "No new technology is involved." },
+      why: "Droughts are part of the natural environment and climate, so they are an environmental factor.",
+      rev: []
+    },
+    {
+      id: "a8a-04", o: "a8a", type: "mc", marks: 1, diff: 2,
+      stem: "What does a PESTEL analysis examine?",
+      options: ["The internal strengths and weaknesses of a firm", "The wide environment outside the firm's control", "The forces shaping profit in one industry", "The activities through which a firm adds value"],
+      answer: 1,
+      wrong: { 0: "Internal factors are the strengths and weaknesses in SWOT.", 2: "That is Porter's five forces.", 3: "That is Porter's value chain." },
+      why: "PESTEL scans the wide external environment, which affects all organisations and which no single firm controls, to find opportunities and threats.",
+      rev: []
+    },
+    {
+      id: "a8a-05", o: "a8a", type: "mc", marks: 2, diff: 2,
+      stem: "A newly elected government announces that it intends to stop grants to solar panel installers next year. For an installer, under which PESTEL heading does this belong?",
+      options: ["Political", "Environmental", "Social", "Technological"],
+      answer: 0,
+      wrong: { 1: "The topic is energy, but the change is a government decision about state support.", 2: "It is not a change in attitudes or lifestyles.", 3: "No change in technology is involved." },
+      why: "Government policy on grants and state support is a political factor; it is not yet a law.",
+      rev: []
+    },
+    {
+      id: "a8a-06", o: "a8a", type: "mc", marks: 2, diff: 3,
+      stem: "Lantern Mobile's planning team classified four factors. Which one is classified correctly?",
+      options: ["Rising unemployment in its main market: social", "A court ruling on customer refund rights: political", "A faster mobile network standard: technological", "Increasing floods that damage its phone masts: economic"],
+      answer: 2,
+      wrong: { 0: "Unemployment is an economic factor.", 1: "A court ruling on rights is a legal factor.", 3: "Floods are part of the natural environment: environmental." },
+      why: "A new network standard is a change in technology, so technological is the right heading.",
+      rev: []
+    },
+    {
+      id: "a8a-07", o: "a8a", type: "mc", marks: 1, diff: 2,
+      stem: "A firm sells most of its output abroad. What is the most likely effect of a strengthening of its home currency?",
+      options: ["Imported materials will cost it more", "Its foreign revenue will be worth more at home", "Its export prices will be unaffected", "Its exports will cost overseas buyers more"],
+      answer: 3,
+      wrong: { 0: "A stronger home currency makes imports cheaper.", 1: "Foreign currency converts into fewer units of a stronger home currency.", 2: "Foreign buyers need more of their currency to buy the same goods." },
+      why: "The exchange rate is an economic factor. A stronger home currency makes exports dearer for foreign buyers, which can reduce overseas sales.",
+      rev: []
+    },
+    {
+      id: "a8a-08", o: "a8a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are environmental factors in a PESTEL analysis?",
+      options: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A new minimum wage law", "Wider use of cloud software"],
+      answer: [0, 2],
+      wrong: { 1: "A tax rate is set by government and affects prices: not environmental.", 3: "A wage law is a legal factor.", 4: "Cloud software is a technological factor." },
+      why: "Flooding and water scarcity are features of the natural environment and its resources, so they are environmental factors.",
+      rev: []
+    },
+    {
+      id: "a8a-09", o: "a8a", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are legal factors in a PESTEL analysis?",
+      options: ["A rise in inflation", "A new health and safety regulation for warehouses", "Growing popularity of cycling", "A change in consumer protection law on refunds"],
+      answer: [1, 3],
+      wrong: { 0: "Inflation is an economic factor.", 2: "A change in lifestyle is a social factor." },
+      why: "Regulations and laws that set rules for how a business operates are legal factors.",
+      rev: []
+    },
+    {
+      id: "a8a-10", o: "a8a", type: "mr", marks: 2, diff: 3,
+      stem: "Orrin Foods exports jams to a neighbouring country. Which THREE of the following factors about that country belong under the economic heading?",
+      options: ["Falling household incomes", "An election due next spring", "Rising inflation", "A new food labelling law", "Swings in the exchange rate"],
+      answer: [0, 2, 4],
+      wrong: { 1: "An election is a political factor.", 3: "A labelling law is a legal factor." },
+      why: "Incomes, inflation and exchange rates all concern prices and spending power in the economy, so they are economic factors.",
+      rev: []
+    },
+    {
+      id: "a8a-11", o: "a8a", type: "match", marks: 1, diff: 1,
+      stem: "Match each factor to its PESTEL heading.",
+      rows: ["Average wages are rising faster than prices", "An election is expected next year", "Grocery orders by voice assistant are becoming common", "More people prefer to cook meals at home"],
+      cols: ["Political", "Economic", "Social", "Technological"],
+      answer: [1, 0, 3, 2],
+      why: "Wages and prices are economic; elections are political; voice ordering is technological; cooking habits are social.",
+      rev: []
+    },
+    {
+      id: "a8a-12", o: "a8a", type: "match", marks: 2, diff: 2,
+      stem: "A retailer lists four changes in its environment. Classify each under the correct PESTEL heading.",
+      rows: ["A new law requires large firms to report their gender pay gap", "Severe storms disrupt shipping routes more often", "Interest grows in buying from firms that treat staff fairly", "Unemployment falls to a twenty-year low"],
+      cols: ["Economic", "Social", "Environmental", "Legal"],
+      answer: [3, 2, 1, 0],
+      why: "A reporting law is legal; storms are environmental; ethical buying is social; unemployment is economic.",
+      rev: []
+    },
+    {
+      id: "a8b-01", o: "a8b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is a barrier to entry?",
+      options: ["Low capital needed to start trading", "Easy access to distribution channels", "Weak customer loyalty to the existing brands in the market", "Large economies of scale of existing firms"],
+      answer: 3,
+      wrong: { 0: "Low set-up cost makes entry easier.", 1: "Easy access to channels makes entry easier.", 2: "Weak loyalty lets newcomers win customers easily." },
+      why: "If existing firms produce at large scale with low unit costs, a newcomer must enter at large scale or accept higher costs, so economies of scale deter entry.",
+      rev: []
+    },
+    {
+      id: "a8b-02", o: "a8b", type: "mc", marks: 1, diff: 2,
+      stem: "For an airline that runs short domestic flights, how should a new high-speed rail service between the same cities be classified in the five forces model?",
+      options: ["A new entrant", "A substitute", "A supplier", "A buyer"],
+      answer: 1,
+      wrong: { 0: "A new entrant joins the same industry; rail is a different industry.", 2: "The rail service supplies nothing to the airline.", 3: "The rail service does not buy from the airline." },
+      why: "Rail meets the same need, travel between the cities, from a different industry, so it is a substitute.",
+      rev: []
+    },
+    {
+      id: "a8b-03", o: "a8b", type: "mc", marks: 1, diff: 2,
+      stem: "When is the bargaining power of buyers likely to be highest?",
+      options: ["When buyers take much of the output and can switch easily", "When the product is unique and has no substitutes", "When there are many small buyers spread widely across the market", "When switching to another seller is costly for buyers"],
+      answer: 0,
+      wrong: { 1: "A unique product leaves buyers little choice, so their power is low.", 2: "Many small buyers each have little influence.", 3: "High switching costs tie buyers to the seller." },
+      why: "Buyers are powerful when each one matters to the seller and they can easily take their business elsewhere.",
+      rev: []
+    },
+    {
+      id: "a8b-04", o: "a8b", type: "mc", marks: 2, diff: 2,
+      stem: "Hartwell Components makes a specialist chip. Only two firms in the world produce a rare material it needs, and changing to the other producer takes eighteen months of testing. Which force is strong for Hartwell?",
+      options: ["Threat of substitutes", "Bargaining power of buyers", "Bargaining power of suppliers", "Threat of new entrants"],
+      answer: 2,
+      wrong: { 0: "The case describes an input, not a rival product meeting customers' needs.", 1: "The case is about Hartwell's inputs, not its customers.", 3: "Nothing is said about firms entering Hartwell's industry." },
+      why: "Few suppliers and high switching costs give suppliers strong bargaining power over price and terms.",
+      rev: []
+    },
+    {
+      id: "a8b-05", o: "a8b", type: "mc", marks: 2, diff: 3,
+      stem: "Which combination of conditions tends to make competitive rivalry in an industry most intense?",
+      options: ["One dominant firm and rapid market growth", "High fixed costs and slow market growth", "Strong brand differentiation and high switching costs", "Low exit barriers and a few distinct firms"],
+      answer: 1,
+      wrong: { 0: "Fast growth lets firms grow without taking sales from each other.", 2: "Differentiation and switching costs protect firms from rivals.", 3: "Low exit barriers let weak firms leave, easing rivalry." },
+      why: "High fixed costs push firms to cut prices to fill capacity, and slow growth means one firm can only grow by taking sales from another.",
+      rev: []
+    },
+    {
+      id: "a8b-06", o: "a8b", type: "mc", marks: 1, diff: 1,
+      stem: "What is Porter's five forces model mainly used to assess?",
+      options: ["The profit potential of an industry", "The efficiency of a firm's internal activities", "The general political and economic environment", "The motivation of a firm's workforce"],
+      answer: 0,
+      wrong: { 1: "Internal activities are analysed with the value chain.", 2: "The general environment is analysed with PESTEL.", 3: "Motivation is not part of industry analysis." },
+      why: "The five forces show how competitive pressures limit profits in an industry, and so how attractive it is.",
+      rev: []
+    },
+    {
+      id: "a8b-07", o: "a8b", type: "mc", marks: 2, diff: 3,
+      stem: "To compete with Pemberton Cement, a new firm would need to build a plant costing about $300m and obtain an environmental permit that takes several years. What does this mean for the cement industry?",
+      options: ["The threat of new entrants is high", "The power of buyers is high", "The threat of substitutes is high", "The threat of new entrants is low"],
+      answer: 3,
+      wrong: { 0: "High barriers make entry less likely, not more.", 1: "The case says nothing about buyers.", 2: "The case says nothing about other products meeting the same need." },
+      why: "High capital requirements and slow licensing are barriers to entry. High barriers mean a low threat of new entrants.",
+      rev: []
+    },
+    {
+      id: "a8b-08", o: "a8b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following increase the bargaining power of suppliers?",
+      options: ["A few suppliers dominate the supply of the input", "Many suppliers offer the same standard input", "The industry is the suppliers' main customer", "Changing supplier is costly and slow"],
+      answer: [0, 3],
+      wrong: { 1: "Many suppliers of a standard input compete for orders, so their power is weak.", 2: "Suppliers who depend on the industry have less power over it." },
+      why: "Concentrated supply and high switching costs leave the buyer with little choice, which strengthens suppliers.",
+      rev: []
+    },
+    {
+      id: "a8b-09", o: "a8b", type: "mr", marks: 1, diff: 2,
+      stem: "A firm is thinking of entering a new industry. Which TWO features of that industry would act as barriers to its entry?",
+      options: ["Low set-up costs", "Patents held by existing firms", "Easy access to retail outlets", "Strong customer loyalty to established brands"],
+      answer: [1, 3],
+      wrong: { 0: "Low set-up costs make entry easier.", 2: "Easy access to outlets makes entry easier." },
+      why: "Patents stop newcomers copying products, and brand loyalty makes customers hard to win, so both deter entry.",
+      rev: []
+    },
+    {
+      id: "a8b-10", o: "a8b", type: "mr", marks: 2, diff: 3,
+      stem: "Sorrel Supermarkets, a large national chain, buys tinned vegetables from many small canning firms. The tins are standard and alike. Which TWO factors explain Sorrel's strong bargaining power over the canners?",
+      options: ["Sorrel buys a large share of each canner's output", "The canners hold patents on their recipes", "The products are standard, so Sorrel can switch easily", "Sorrel has no ability to sell own-brand goods"],
+      answer: [0, 2],
+      wrong: { 1: "Patents would protect the canners and reduce Sorrel's power.", 3: "Lacking an own-brand option would weaken Sorrel's position, not strengthen it." },
+      why: "A buyer that takes a large share of output and can switch between standard products easily has strong bargaining power.",
+      rev: []
+    },
+    {
+      id: "a8b-11", o: "a8b", type: "match", marks: 2, diff: 2,
+      stem: "Match each situation to the force it most clearly shows for the industry named.",
+      rows: ["Hotels: video calls replace many business trips", "Banking: a large technology firm plans to start a bank", "Car parts: a handful of car makers buy most of the output", "Office software: one firm licenses an essential component"],
+      cols: ["Threat of new entrants", "Threat of substitutes", "Buyer power", "Supplier power"],
+      answer: [1, 0, 2, 3],
+      why: "Video calls meet the same need in another way (substitute); a tech firm entering banking is a new entrant; few large customers have buyer power; a sole licensor has supplier power.",
+      rev: []
+    },
+    {
+      id: "a8b-12", o: "a8b", type: "match", marks: 1, diff: 2,
+      stem: "Match each condition to its effect on competitive rivalry.",
+      rows: ["Many competitors of similar size", "The market is growing rapidly", "High exit barriers", "Strong brand differentiation"],
+      cols: ["Increases rivalry", "Reduces rivalry"],
+      answer: [0, 1, 0, 1],
+      why: "Many equal rivals and firms unable to leave intensify competition; fast growth and distinct brands let firms prosper without fighting for the same customers.",
+      rev: []
+    },
+    {
+      id: "a8c-01", o: "a8c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is a primary activity in Porter's value chain?",
+      options: ["Procurement", "Human resource management", "Operations", "Firm infrastructure"],
+      answer: 2,
+      wrong: { 0: "Procurement is a support activity.", 1: "HRM is a support activity.", 3: "Firm infrastructure is a support activity." },
+      why: "The primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service.",
+      rev: []
+    },
+    {
+      id: "a8c-02", o: "a8c", type: "mc", marks: 1, diff: 1,
+      stem: "A factory's goods-in team checks deliveries of raw materials and stores them until needed. Which value chain activity is this?",
+      options: ["Inbound logistics", "Operations", "Outbound logistics", "Procurement"],
+      answer: 0,
+      wrong: { 1: "Operations turn the materials into products.", 2: "Outbound logistics handles finished goods.", 3: "Procurement is buying; this team handles goods after they arrive." },
+      why: "Receiving, checking and storing inputs is inbound logistics.",
+      rev: []
+    },
+    {
+      id: "a8c-03", o: "a8c", type: "mc", marks: 2, diff: 2,
+      stem: "Calder Furniture runs a fleet of vans that take finished sofas from its warehouse to customers' homes. Which value chain activity is this?",
+      options: ["Service", "Outbound logistics", "Operations", "Inbound logistics"],
+      answer: 1,
+      wrong: { 0: "Service is after-sales care such as repairs.", 2: "Operations make the sofas; delivery comes afterwards.", 3: "Inbound logistics handles inputs, not finished goods." },
+      why: "Storing finished goods and distributing them to customers is outbound logistics.",
+      rev: []
+    },
+    {
+      id: "a8c-04", o: "a8c", type: "mc", marks: 1, diff: 2,
+      stem: "A boiler maker sends engineers to repair boilers still under warranty. Which value chain activity is this?",
+      options: ["Marketing and sales", "Operations", "Technology development", "Service"],
+      answer: 3,
+      wrong: { 0: "The sale is complete; repairs are after-sales work.", 1: "Operations make the boilers, not repair sold ones.", 2: "Technology development is research and design." },
+      why: "Activities that maintain the value of the product after the sale, such as repairs and warranty work, are service.",
+      rev: []
+    },
+    {
+      id: "a8c-05", o: "a8c", type: "mc", marks: 2, diff: 3,
+      stem: "A food manufacturer's buying team chooses suppliers of flour and negotiates prices and contract terms with them. Which value chain activity is this?",
+      options: ["Inbound logistics", "Procurement", "Firm infrastructure", "Operations"],
+      answer: 1,
+      wrong: { 0: "Inbound logistics handles flour once it arrives; buying it is a different activity.", 2: "Firm infrastructure is general management, finance and planning.", 3: "Operations turn the flour into products." },
+      why: "Procurement is the support activity of buying inputs: finding suppliers and agreeing prices and terms.",
+      rev: []
+    },
+    {
+      id: "a8c-06", o: "a8c", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin Hotels has a head office team that prepares budgets, runs the accounts, handles legal matters and draws up the five-year plan. Which value chain activity does this team perform?",
+      options: ["Human resource management", "Marketing and sales", "Firm infrastructure", "Technology development"],
+      answer: 2,
+      wrong: { 0: "HRM covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and IT systems." },
+      why: "General management, planning, finance, accounting and legal work make up firm infrastructure.",
+      rev: []
+    },
+    {
+      id: "a8c-07", o: "a8c", type: "mc", marks: 1, diff: 2,
+      stem: "In Porter's value chain, what is the margin?",
+      options: ["What customers will pay for the output less its total cost", "The selling price less the cost of the raw materials used only", "The share of the market held by the firm", "The profit earned by the firm's suppliers"],
+      answer: 0,
+      wrong: { 1: "Margin covers the cost of all activities, not materials alone.", 2: "Market share is not the margin.", 3: "Suppliers' profit sits in their own value chains." },
+      why: "Margin is the excess of the value customers place on what the firm offers over the total cost of the activities that produce it.",
+      rev: []
+    },
+    {
+      id: "a8c-08", o: "a8c", type: "mr", marks: 1, diff: 1,
+      stem: "Which THREE of the following are support activities in Porter's value chain?",
+      options: ["Procurement", "Outbound logistics", "Technology development", "Service", "Human resource management"],
+      answer: [0, 2, 4],
+      wrong: { 1: "Outbound logistics is a primary activity.", 3: "Service is a primary activity." },
+      why: "The four support activities are procurement, technology development, human resource management and firm infrastructure.",
+      rev: []
+    },
+    {
+      id: "a8c-09", o: "a8c", type: "mr", marks: 2, diff: 3,
+      stem: "Brindle Coffee roasts and packs coffee beans. Which TWO of the following activities belong to operations?",
+      options: ["Storing green beans when they arrive", "Roasting and blending the beans", "Running an online advertising campaign", "Packing roasted coffee into sealed bags"],
+      answer: [1, 3],
+      wrong: { 0: "Storing inputs on arrival is inbound logistics.", 2: "Advertising is marketing and sales." },
+      why: "Operations turn inputs into the finished product; roasting, blending and packing all happen in that conversion.",
+      rev: []
+    },
+    {
+      id: "a8c-10", o: "a8c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following activities fall under human resource management in the value chain?",
+      options: ["Researching a new production process", "Recruiting new warehouse staff", "Preparing the annual budget", "Designing a staff training programme"],
+      answer: [1, 3],
+      wrong: { 0: "Research into processes is technology development.", 2: "Budgeting is part of firm infrastructure." },
+      why: "HRM covers recruiting, training, appraising and rewarding staff across the organisation.",
+      rev: []
+    },
+    {
+      id: "a8c-11", o: "a8c", type: "match", marks: 2, diff: 2,
+      stem: "A car manufacturer carries out the following activities. Match each to its primary activity.",
+      rows: ["Running a television advertising campaign", "Unloading and checking steel deliveries", "Servicing cars under warranty", "Assembling cars on the production line"],
+      cols: ["Inbound logistics", "Operations", "Marketing and sales", "Service"],
+      answer: [2, 0, 3, 1],
+      why: "Advertising is marketing and sales; handling incoming steel is inbound logistics; warranty servicing is service; assembly is operations.",
+      rev: []
+    },
+    {
+      id: "a8c-12", o: "a8c", type: "match", marks: 1, diff: 2,
+      stem: "Match each activity to its support activity.",
+      rows: ["Negotiating pay with a trade union", "Agreeing contracts with suppliers of parts", "General management and accounting", "Developing software for production planning"],
+      cols: ["Procurement", "Technology development", "Human resource management", "Firm infrastructure"],
+      answer: [2, 0, 3, 1],
+      why: "Pay negotiations are HRM; supplier contracts are procurement; management and accounting are firm infrastructure; new software is technology development.",
+      rev: []
+    },
+    {
+      id: "a8d-01", o: "a8d", type: "mc", marks: 1, diff: 1,
+      stem: "In a SWOT analysis, which two elements are internal to the organisation?",
+      options: ["Opportunities and threats", "Strengths and opportunities", "Strengths and weaknesses", "Weaknesses and threats"],
+      answer: 2,
+      wrong: { 0: "Opportunities and threats are external.", 1: "Opportunities are external.", 3: "Threats are external." },
+      why: "Strengths and weaknesses describe the organisation's own resources and abilities; opportunities and threats come from outside.",
+      rev: []
+    },
+    {
+      id: "a8d-02", o: "a8d", type: "mc", marks: 2, diff: 2,
+      stem: "Kestrel Bakeries runs high-street bakeries. A large supermarket chain announces it will open in-store bakeries in Kestrel's main towns. How should Kestrel record this in its SWOT analysis?",
+      options: ["As a strength", "As a weakness", "As an opportunity", "As a threat"],
+      answer: 3,
+      wrong: { 0: "Strengths are internal advantages; this comes from outside.", 1: "Weaknesses are internal; a rival's plan is external.", 2: "A new rival in Kestrel's towns is harmful, not helpful." },
+      why: "A new competitor is an external development that could harm Kestrel, so it is a threat.",
+      rev: []
+    },
+    {
+      id: "a8d-03", o: "a8d", type: "mc", marks: 1, diff: 2,
+      stem: "Kestrel's own ovens are old and use far more energy than modern ones. How should this be recorded in its SWOT analysis?",
+      options: ["As a weakness", "As a threat", "As an opportunity", "As a strength"],
+      answer: 0,
+      wrong: { 1: "Threats are external; the ovens belong to Kestrel.", 2: "Opportunities are external and favourable.", 3: "Costly old equipment is a disadvantage." },
+      why: "Old, costly equipment is an internal disadvantage that Kestrel could fix itself, so it is a weakness.",
+      rev: []
+    },
+    {
+      id: "a8d-04", o: "a8d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following best describes Porter's cost leadership strategy?",
+      options: ["Always charging the lowest price in the market", "Being the lowest-cost producer in the industry", "Serving only one small segment of the market", "Offering a product customers see as unique"],
+      answer: 1,
+      wrong: { 0: "Cost leadership is about cost; the firm may still charge the market price.", 2: "Serving one segment is focus.", 3: "A unique product is differentiation." },
+      why: "Cost leadership means having the lowest costs in the industry across a broad market, which allows higher margins or lower prices.",
+      rev: []
+    },
+    {
+      id: "a8d-05", o: "a8d", type: "mc", marks: 2, diff: 2,
+      stem: "Orlo Watches hand-makes mechanical watches and sells them at high prices only to a small group of serious collectors. Which of Porter's generic strategies is Orlo following?",
+      options: ["Cost leadership", "Differentiation focus", "Cost focus", "Differentiation"],
+      answer: 1,
+      wrong: { 0: "Hand-made, high-priced watches are not a low-cost approach.", 2: "Orlo competes on uniqueness, not low cost.", 3: "Orlo serves a narrow segment, not a broad market." },
+      why: "Orlo offers a distinctive product to one narrow segment, which is differentiation focus.",
+      rev: []
+    },
+    {
+      id: "a8d-06", o: "a8d", type: "mc", marks: 2, diff: 3,
+      stem: "According to Porter, what is the likely result for a firm that tries to compete on both low cost and uniqueness but achieves neither clearly?",
+      options: ["It gains the benefits of both strategies", "It becomes the cost leader by default", "It is stuck in the middle and earns lower profits", "It is protected because it appeals to every type of customer"],
+      answer: 2,
+      wrong: { 0: "Porter argued that mixing the two usually loses both advantages.", 1: "Cost leadership needs a clear cost advantage over rivals.", 3: "Trying to please everyone tends to leave the firm without a clear appeal." },
+      why: "Porter called a firm without a clear cost or differentiation advantage stuck in the middle, and expected it to earn lower profits than firms with a clear strategy.",
+      rev: []
+    },
+    {
+      id: "a8d-07", o: "a8d", type: "mc", marks: 1, diff: 2,
+      stem: "What does a successful differentiation strategy mainly allow a firm to do?",
+      options: ["Produce at the lowest unit cost of any firm in its industry", "Serve only a small specialist niche", "Avoid all competition from rivals", "Charge a premium price for a distinctive product"],
+      answer: 3,
+      wrong: { 0: "Lowest cost is cost leadership.", 1: "Serving a niche is focus.", 2: "Rivals still compete; differentiation softens price competition." },
+      why: "If customers across the market see the product as different or better, they will pay more for it.",
+      rev: []
+    },
+    {
+      id: "a8d-08", o: "a8d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following would be opportunities in a firm's SWOT analysis?",
+      options: ["A highly skilled workforce", "A new overseas market opening after trade barriers fall", "A well-known brand name", "Growing consumer demand for its type of product"],
+      answer: [1, 3],
+      wrong: { 0: "A skilled workforce is internal: a strength.", 2: "A strong brand is internal: a strength." },
+      why: "Opportunities are favourable external developments, such as new markets and growing demand; the firm's own assets are strengths.",
+      rev: []
+    },
+    {
+      id: "a8d-09", o: "a8d", type: "mr", marks: 2, diff: 3,
+      stem: "Halloway Tyres wants to follow a cost leadership strategy in the mass market for car tyres. Which TWO actions support this strategy?",
+      options: ["Producing at large scale to gain economies of scale", "Spending heavily on unique, patented tread designs", "Selling only to owners of classic cars", "Standardising products and keeping tight control of costs"],
+      answer: [0, 3],
+      wrong: { 1: "Heavy spending on unique features is differentiation.", 2: "Serving one narrow segment is focus." },
+      why: "Cost leadership relies on scale economies, standard products and strict cost control to achieve the lowest unit cost in the industry.",
+      rev: []
+    },
+    {
+      id: "a8d-10", o: "a8d", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO of the following are internal factors in a SWOT analysis?",
+      options: ["Rising inflation in the economy", "High staff turnover", "A new competitor entering the market", "A patented production process"],
+      answer: [1, 3],
+      wrong: { 0: "Inflation is external, so it is an opportunity or a threat.", 2: "A new competitor is external: a threat." },
+      why: "Staff turnover and the firm's own patents are inside the organisation, so they are a weakness and a strength.",
+      rev: []
+    },
+    {
+      id: "a8d-11", o: "a8d", type: "match", marks: 2, diff: 2,
+      stem: "Gravel Gym is preparing a SWOT analysis. Match each item to its SWOT category.",
+      rows: ["The council plans a large housing estate nearby", "Its coaches hold well-regarded qualifications", "A budget gym chain is opening in the same street", "Its main site has very little parking"],
+      cols: ["Strength", "Weakness", "Opportunity", "Threat"],
+      answer: [2, 0, 3, 1],
+      why: "New housing nearby brings potential members (opportunity); qualified coaches are an internal advantage (strength); a budget rival is an external danger (threat); poor parking is an internal drawback (weakness).",
+      rev: []
+    },
+    {
+      id: "a8d-12", o: "a8d", type: "match", marks: 1, diff: 2,
+      stem: "Match each firm to the generic strategy it follows.",
+      rows: ["A sportswear brand sells across the whole market at premium prices for its innovative designs", "A tailor makes suits only for very tall men", "An airline cuts every possible cost so it can offer low fares on busy routes"],
+      cols: ["Cost leadership", "Differentiation", "Focus"],
+      answer: [1, 2, 0],
+      why: "Premium prices across a broad market for distinctive products is differentiation; serving one narrow group is focus; competing on the lowest costs is cost leadership.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-a8-01", area: "a", o: ["a8b", "a8c", "a8d"],
+      scenario: "Penrose Pet Foods makes premium grain-free dog food and sells it only through independent pet shops in the country of Wellmark. It buys meat from many local farms, and any farm's meat can easily replace another's. Its recipes are created by an in-house team of vets, and every pack shows a helpline where nutrition advisers answer owners' questions after they have bought. Three large rivals sell standard dog food in supermarkets at low prices. Penrose charges about twice their price and targets owners of dogs with food allergies, a small but loyal group.",
+      items: [
+        {
+          id: "mtq-a8-01-1", type: "match", marks: 2, diff: 2,
+          stem: "Match each Penrose activity to its place in the value chain.",
+          rows: ["Vets creating new recipes", "The after-purchase helpline for owners", "Buying meat from local farms"],
+          cols: ["Procurement", "Technology development", "Service", "Operations"],
+          answer: [1, 2, 0],
+          why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement.",
+          rev: []
+        },
+        {
+          id: "mtq-a8-01-2", type: "mc", marks: 1, diff: 2,
+          stem: "How strong is the bargaining power of Penrose's meat suppliers?",
+          options: ["Strong, because meat is Penrose's main input", "Weak, because there are many farms with interchangeable meat", "Strong, because the farms could easily start making dog food themselves", "Weak, because Penrose sells only through pet shops"],
+          answer: 1,
+          wrong: { 0: "An input's importance gives little power when there are many suppliers to choose from.", 2: "The case gives no sign that farms could enter the industry.", 3: "How Penrose sells does not affect its suppliers' power." },
+          why: "Many suppliers of an input that is easy to switch between have weak bargaining power over the buyer.",
+          rev: []
+        },
+        {
+          id: "mtq-a8-01-3", type: "mc", marks: 1, diff: 2,
+          stem: "Which of Porter's generic strategies is Penrose following?",
+          options: ["Cost leadership", "Cost focus", "Differentiation", "Differentiation focus"],
+          answer: 3,
+          wrong: { 0: "Penrose charges twice the price of rivals and does not compete on cost.", 1: "Penrose targets a niche but with a premium product, not low cost.", 2: "Penrose serves a small segment, not the broad market." },
+          why: "A premium, specialised product aimed at one narrow group of customers is differentiation focus.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
+};

@@ -72,7 +72,7 @@
     {
       id: "a6a-01", o: "a6a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following would be classified as a social factor in a PESTEL analysis?",
-      options: ["A fall in the value of the currency", "Rising interest in plant-based diets", "Faster mobile broadband speeds", "A new law on product labelling"],
+      options: ["A fall in the value of the national currency", "Rising interest in plant-based diets", "Faster mobile broadband speeds", "A new law on product labelling"],
       answer: 1,
       wrong: { 0: "The exchange rate is an economic factor.", 2: "New communications technology is a technological factor.", 3: "A new law is a legal factor." },
       why: "A change in diet reflects people's tastes and lifestyles, which are social factors in PESTEL.",
@@ -81,7 +81,7 @@
     {
       id: "a6a-02", o: "a6a", type: "mc", marks: 2, diff: 2,
       stem: "Hollin Outdoor sells hiking and camping gear. A national survey finds that young adults now spend more of their leisure time on outdoor activity and less on nights out. What is the most likely effect of this trend on Hollin?",
-      options: ["A fall in the supply of labour it can recruit", "A new legal duty to change its products", "Higher demand for its products from young adults", "Lower demand because young adults spend less"],
+      options: ["A fall in the supply of labour it can recruit", "A new legal duty to redesign all of its products", "Higher demand for its products from young adults", "Lower demand because young adults spend less"],
       answer: 2,
       wrong: { 0: "The trend is about how people spend leisure time, not the number of workers available.", 1: "A lifestyle trend creates no legal duty.", 3: "The survey shows spending moving towards outdoor activity, which helps Hollin." },
       why: "A change in lifestyle is a social trend. Here it moves leisure spending towards outdoor activity, so demand for Hollin's products should rise: an opportunity.",
@@ -90,7 +90,7 @@
     {
       id: "a6a-03", o: "a6a", type: "mc", marks: 1, diff: 1,
       stem: "What is meant by ethical consumerism?",
-      options: ["Choosing products partly on how they are made and their effect on people and the planet", "Buying the cheapest product available after comparing prices online", "Refusing to buy any product sold by a large company", "Buying only products that carry a legal safety mark"],
+      options: ["Choosing products partly by their effect on workers, animals and nature", "Buying the cheapest product on offer after comparing all the prices online", "Refusing to buy any product sold by a large company", "Buying only products that carry a legal safety mark"],
       answer: 0,
       wrong: { 1: "Comparing on price alone is not an ethical choice.", 2: "Ethical consumers judge how products are made, not the size of the seller.", 3: "Safety marks are legal requirements, not ethical choices by the buyer." },
       why: "Ethical consumerism means buying decisions shaped by how a product affects workers, animals and the environment. It is a social trend that changes demand.",
@@ -99,7 +99,7 @@
     {
       id: "a6a-04", o: "a6a", type: "mc", marks: 2, diff: 2,
       stem: "Brackwater Foods makes ready meals. Market research shows that shoppers increasingly read labels and avoid products high in sugar and salt. Which response most directly addresses this trend?",
-      options: ["Cut prices across its whole range by ten per cent", "Move production to a country with lower wages", "Give more shelf space to its dessert range", "Reformulate meals to cut sugar and salt and label them clearly"],
+      options: ["Cut prices across its whole range of meals by ten per cent", "Move production to a country with lower wages", "Give more shelf space to its dessert range", "Cut sugar and salt in its meals and label them clearly"],
       answer: 3,
       wrong: { 0: "A price cut does not answer a concern about what is in the food.", 1: "Lower production costs do not address health concerns.", 2: "Promoting sweet products runs against the trend." },
       why: "Growing health awareness is a social trend. Changing the recipes and labelling clearly matches the product to what customers now value.",
@@ -108,7 +108,7 @@
     {
       id: "a6a-05", o: "a6a", type: "mc", marks: 1, diff: 2,
       stem: "Employees increasingly expect a good work-life balance. Which area of a business does this social trend affect most directly?",
-      options: ["Its exposure to exchange rate changes", "The design of jobs and working patterns", "The rate of tax it pays on profits", "The cost of the raw materials it buys"],
+      options: ["Its exposure to exchange rate changes", "The design of jobs and working patterns", "The rate of tax it pays on its yearly profits to the state", "The cost of the raw materials it buys"],
       answer: 1,
       wrong: { 0: "Exchange rate exposure is an economic matter.", 2: "Tax rates are set by government, not by employee values.", 3: "Input prices are not shaped by what staff expect." },
       why: "Social values shape what staff expect from employers. A wish for work-life balance leads firms to offer flexible hours, part-time roles and remote options.",
@@ -117,7 +117,7 @@
     {
       id: "a6a-06", o: "a6a", type: "mc", marks: 2, diff: 3,
       stem: "A manager asks how a social trend differs from a demographic change. Which answer is correct?",
-      options: ["A social trend affects demand, while demographic change affects only labour supply", "A social trend changes quickly, while demographic change never affects a business", "A social trend concerns one group, while demographic change concerns everyone", "A social trend concerns attitudes and lifestyles; demographic change concerns population size and structure"],
+      options: ["A social trend affects demand, while demographic change affects only the supply of labour", "A social trend changes quickly, while demographic change never affects a business", "A social trend concerns one group, while demographic change concerns everyone", "A social trend is about how people live; demographic change is about the population itself"],
       answer: 3,
       wrong: { 0: "Both can affect demand and labour supply.", 1: "Demographic change has large effects on demand and labour.", 2: "Either can affect one group or the whole society." },
       why: "Social trends are about how people think and live (values, tastes, lifestyles). Demographic change is about the population itself: age, births, deaths, migration and location.",
@@ -126,7 +126,7 @@
     {
       id: "a6a-07", o: "a6a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is the clearest example of a business responding to a cultural trend?",
-      options: ["A factory replacing manual welding with robots", "A retailer matching a rival's price cut", "A bank launching savings accounts that meet religious principles as demand grows", "An exporter fixing an exchange rate with its bank"],
+      options: ["A factory replacing its manual welding with a line of new robots", "A retailer matching a rival's price cut", "A bank offering savings accounts that follow religious rules", "An exporter fixing a future exchange rate with its own bank"],
       answer: 2,
       wrong: { 0: "Replacing workers with robots is a response to technology.", 1: "Matching a rival's price is a competitive response.", 3: "Managing currency risk is a response to an economic factor." },
       why: "Religion and beliefs are part of culture. Designing products to meet them as demand grows is a response to a social and cultural factor.",
@@ -180,7 +180,7 @@
     {
       id: "a6b-01", o: "a6b", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes an ageing population?",
-      options: ["A population whose total size is falling", "A population with a rising birth rate", "A population in which the share of older people is rising", "A population moving from villages into cities"],
+      options: ["A population whose total size is falling", "A population with a rising birth rate", "A population with a rising share of older people", "A population that is moving from villages into the cities"],
       answer: 2,
       wrong: { 0: "The total can grow while the share of older people rises.", 1: "A rising birth rate adds young people and slows ageing.", 3: "Moving into cities is urbanisation." },
       why: "An ageing population is one where older people make up a growing share, usually because life expectancy rises and the birth rate falls.",
@@ -189,7 +189,7 @@
     {
       id: "a6b-02", o: "a6b", type: "mc", marks: 2, diff: 2,
       stem: "What is the most likely effect of an ageing population on the supply of labour?",
-      options: ["A smaller share of people of working age and a risk of shortages", "A larger number of school leavers seeking first jobs", "Less pressure on wages because more people want work", "Higher youth unemployment because young workers increase"],
+      options: ["A smaller working-age share and a risk of shortages", "A larger number of school leavers seeking first jobs", "Less pressure on wages because more people want work", "Higher youth unemployment because young workers increase"],
       answer: 0,
       wrong: { 1: "Ageing usually comes with fewer young people, not more.", 2: "A shrinking labour supply tends to increase wage pressure.", 3: "Ageing means the young are a smaller share, not a larger one." },
       why: "As more people retire and fewer young people join the workforce, the share of working-age people falls, so firms find it harder to recruit and may face skills gaps.",
@@ -198,7 +198,7 @@
     {
       id: "a6b-03", o: "a6b", type: "mc", marks: 1, diff: 2,
       stem: "Corrant Leisure runs package holidays in a country where the number of people over 65 is growing fast. Which response best fits this demographic change?",
-      options: ["Shift its range towards cheap holidays for students", "Develop holidays with step-free access and slower itineraries", "Close its telephone booking line and sell only via an app", "Cut the length of all holidays to two nights"],
+      options: ["Shift its range towards cheap holidays for students", "Develop holidays with step-free access and a slower pace", "Close its telephone booking line and sell only via an app", "Cut the length of all holidays to two nights"],
       answer: 1,
       wrong: { 0: "Students are a shrinking share of an ageing population.", 2: "Many older customers prefer to book by phone, so this works against the trend.", 3: "Retired customers often have more time, so shorter breaks do not fit." },
       why: "An ageing population creates more demand for products designed for older customers. Accessible, slower-paced holidays meet that growing demand.",
@@ -216,7 +216,7 @@
     {
       id: "a6b-05", o: "a6b", type: "mc", marks: 1, diff: 2,
       stem: "What is the most likely effect of rapid urbanisation on businesses?",
-      options: ["Lower prices for land and property in cities", "Fewer workers available in the cities", "Falling demand for services in the cities", "More demand for city housing and public transport"],
+      options: ["Lower prices for land and property in the big cities", "Fewer workers available in the cities", "Falling demand for services in the cities", "More demand for city housing and transport"],
       answer: 3,
       wrong: { 0: "More people competing for city space push land prices up.", 1: "Urbanisation moves workers into cities.", 2: "A larger city population raises demand for services." },
       why: "Urbanisation brings more people into towns and cities, raising demand for housing, transport and convenience retail and concentrating the labour supply there.",
@@ -225,7 +225,7 @@
     {
       id: "a6b-06", o: "a6b", type: "mc", marks: 2, diff: 2,
       stem: "A government report says the country's dependency ratio is rising. What does this mean?",
-      options: ["Each worker produces more output than before", "Fewer people of working age support each dependant", "The number of workers per pensioner is increasing", "The country depends more on imported goods"],
+      options: ["Each worker produces more output than before", "Fewer people of working age support each dependant", "The number of workers for each pensioner is increasing", "The country depends more on imported goods"],
       answer: 1,
       wrong: { 0: "That describes higher productivity, not the dependency ratio.", 2: "A rising ratio means fewer workers per dependant, not more.", 3: "The dependency ratio concerns population, not trade." },
       why: "The dependency ratio compares people too young or too old to work with those of working age. When it rises, each worker supports more dependants, adding pressure on taxes and public services.",
@@ -234,7 +234,7 @@
     {
       id: "a6b-07", o: "a6b", type: "mc", marks: 2, diff: 3,
       stem: "Halberg Engineering is short of skilled technicians because many long-serving staff are reaching retirement age. Which action most directly protects its labour supply?",
-      options: ["Offer phased retirement and part-time roles to keep experienced staff", "Set a minimum age of 30 for all new technicians", "Move recruitment to regions with the most retired people", "Reduce the number of apprentices it takes on"],
+      options: ["Offer phased retirement and part-time roles to older staff", "Set a minimum age of 30 for all new technicians", "Move all its recruitment to regions with the most retired people", "Reduce the number of apprentices it takes on"],
       answer: 0,
       wrong: { 1: "A minimum age shuts out younger applicants and shrinks the pool.", 2: "Regions with many retired people have fewer people of working age.", 3: "Fewer apprentices means fewer future technicians." },
       why: "With an ageing workforce, keeping older staff for longer through flexible roles directly retains skills and labour that would otherwise leave.",
@@ -303,7 +303,7 @@
         {
           id: "mtq-a6-01-2", type: "mc", marks: 1, diff: 2,
           stem: "What is the most likely effect of these changes on Thornbury's supply of labour?",
-          options: ["It will ease, because an older population means more people seeking work", "It will tighten, as older workers retire and fewer young people join the trades", "It will not change, because the birth rate does not affect construction", "It will ease, because young adults moving to the capital stay in rural towns"],
+          options: ["It will ease, because an older population means more people seeking work", "It will tighten, as older staff retire and fewer young people join", "It will not change, because the birth rate does not affect construction", "It will ease, because young adults moving to the capital stay in rural towns"],
           answer: 1,
           wrong: { 0: "Older people are more likely to retire than to seek work.", 2: "A falling birth rate means fewer new workers in every industry, construction included.", 3: "Moving to the capital takes young workers away from rural towns." },
           why: "An ageing workforce and a falling birth rate both shrink the supply of new workers, so Thornbury's recruitment problem is likely to grow.",
@@ -312,7 +312,7 @@
         {
           id: "mtq-a6-01-3", type: "mc", marks: 1, diff: 2,
           stem: "Which type of new development best matches the demand trends in the report?",
-          options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a home office", "Student halls in rural towns for young adults"],
+          options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a study", "Student halls in rural towns for young adults"],
           answer: 2,
           wrong: { 0: "Young families are leaving rural towns, and buyers want energy efficiency.", 1: "Buyers say a room to work from home is essential.", 3: "Young adults are leaving rural towns for the capital." },
           why: "Older buyers need step-free access, and buyers of all ages want energy efficiency and space to work from home: the design meets both demographic and social trends.",
