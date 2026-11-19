@@ -123,12 +123,12 @@
     },
     {
       id: "a7a-02", o: "a7a", type: "mc", marks: 2, diff: 2,
-      stem: "Quillmark Books, a publisher, stops relying on bookshops and begins selling e-books to readers directly from its own website. Which term best describes this change?",
+      stem: "Quillmark Books is a publisher. Its digital director, Hana, decides to stop relying on bookshops for e-book sales and to sell e-books to readers directly from Quillmark's own website, keeping the share of the price that the shops used to take. Which term best describes this change?",
       options: ["Delayering", "Reintermediation", "Outsourcing", "Disintermediation"],
       answer: 3,
       wrong: { 0: "Delayering removes management levels, not sales channels.", 1: "Reintermediation adds new intermediaries; Quillmark is removing them.", 2: "Outsourcing hands an activity to an outside firm; Quillmark is taking selling in-house." },
       why: "By selling directly to readers Quillmark removes the bookshop from the supply chain: disintermediation, made possible by e-commerce.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7a-03", o: "a7a", type: "mc", marks: 1, diff: 1,
@@ -159,12 +159,12 @@
     },
     {
       id: "a7a-06", o: "a7a", type: "mc", marks: 2, diff: 3,
-      stem: "How does the growth of e-commerce usually affect the threat of new entrants in retailing?",
-      options: ["It raises the threat, but only for retailers that sell abroad", "It reduces the threat, because websites cost more than shops", "It has no effect, because customers stay loyal to existing shops", "It raises the threat, as a new seller needs no shops"],
-      answer: 3,
-      wrong: { 0: "Lower barriers apply in home markets as well as abroad.", 1: "A website usually costs far less than a chain of shops.", 2: "Online shoppers switch easily, so loyalty gives little protection." },
-      why: "E-commerce lowers barriers to entry: a new seller can reach customers online without the capital cost of shops, so more rivals can enter.",
-      rev: ["solve", "fact"]
+      stem: "Consider the following statements about e-commerce in retailing:\n1. It usually raises the threat of new entrants, because a new seller can reach customers without opening shops.\n2. It reduces price competition, because online customers stay loyal to the sellers they know.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: online buyers compare prices and switch easily.", 2: "Statement 2 is wrong: e-commerce increases price competition.", 3: "Statement 1 is correct: selling online lowers barriers to entry." },
+      why: "E-commerce lowers barriers to entry: a new seller can reach customers online without the cost of shops. Online buyers compare prices and switch with one click, so price competition rises.",
+      rev: []
     },
     {
       id: "a7a-07", o: "a7a", type: "mc", marks: 1, diff: 2,
@@ -176,13 +176,13 @@
       rev: []
     },
     {
-      id: "a7a-08", o: "a7a", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are benefits to a retailer of moving its sales online?",
-      options: ["Guaranteed loyalty from existing customers", "Access to customers over a wider area", "Less exposure to price comparison", "A lower cost for each transaction"],
-      answer: [1, 3],
-      wrong: { 0: "Online customers can switch to rivals with one click.", 2: "Online selling increases price comparison." },
-      why: "E-commerce widens the geographic market and handles orders more cheaply than staffed shops; it does not protect loyalty or prices.",
-      rev: ["solve", "fact"]
+      id: "a7a-08", o: "a7a", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a benefit to a retailer of moving its sales online?",
+      rows: ["Guaranteed loyalty from existing customers", "Access to customers over a wider area", "Less exposure to price comparison", "A lower cost for each transaction"],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 1, 0],
+      why: "E-commerce widens the geographic market and handles orders more cheaply than staffed shops. It does not protect loyalty or prices: online buyers compare and switch easily.",
+      rev: []
     },
     {
       id: "a7a-09", o: "a7a", type: "mr", marks: 2, diff: 3,
@@ -223,10 +223,10 @@
     {
       id: "a7a-13", o: "a7a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about e-commerce and information systems true or false?",
-      rows: ["E-commerce usually lowers barriers to entry in retailing", "Selling online makes it harder for buyers to compare prices", "An integrated (ERP) system lets data entered once be seen by every department", "Disintermediation adds new online agents between producer and customer"],
+      rows: ["Cloud systems let staff and suppliers work on live data from anywhere", "Selling online makes it harder for buyers to compare prices", "An integrated (ERP) system lets data entered once be seen by every department", "Disintermediation adds new online agents between producer and customer"],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Selling online needs no shops, so entry is easier, and buyers compare prices at once. An ERP system shares one database across departments. Adding new online agents is reintermediation, not disintermediation.",
+      why: "Cloud systems give live shared data, and an ERP system shares one database across departments. Online, buyers compare prices at once. Adding new online agents is reintermediation, not disintermediation.",
       rev: []
     },
     {
@@ -294,12 +294,12 @@
     },
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
-      stem: "Delwyn Clothing outsources its IT helpdesk to a specialist provider. Which of the following is the most significant risk for Delwyn?",
+      stem: "Delwyn Clothing outsources its IT helpdesk to a specialist provider under a three-year contract. Its IT manager, Sean, will no longer manage the helpdesk staff, who now work for the provider and serve several other clients too. Which of the following is the most significant risk for Delwyn?",
       options: ["Its fixed staff costs for IT support will rise sharply each year", "It loses direct control of quality and relies on the provider", "It can no longer use specialist IT skills", "It must buy more computer equipment of its own"],
       answer: 1,
       wrong: { 0: "Outsourcing usually turns fixed staff costs into contract fees.", 2: "Gaining specialist skills is a reason to outsource.", 3: "The provider supplies the helpdesk, so Delwyn's equipment need does not rise." },
       why: "When an activity is outsourced the firm no longer manages the people doing it, so it loses direct control of quality and becomes dependent on the supplier.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-07", o: "a7b", type: "mc", marks: 1, diff: 2,
@@ -311,22 +311,22 @@
       rev: []
     },
     {
-      id: "a7b-08", o: "a7b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are drawbacks of remote working for an organisation?",
-      options: ["Higher spending on office space", "Harder to build team culture and share knowledge informally", "A smaller pool of possible recruits", "Greater data security risk from home networks and devices"],
-      answer: [1, 3],
-      wrong: { 0: "Remote working usually reduces office space needs.", 2: "Remote working widens the recruitment pool." },
-      why: "Without a shared workplace, team building and casual learning suffer, and home networks and devices create extra security risk.",
-      rev: ["solve", "fact"]
+      id: "a7b-08", o: "a7b", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a drawback of remote working for an organisation?",
+      rows: ["Higher spending on office space", "Harder to build team culture and share knowledge informally", "Greater data security risk from home networks and devices", "A smaller pool of possible recruits"],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 0, 1],
+      why: "Without a shared workplace, team building and casual learning suffer, and home networks add security risk. Remote working usually cuts office costs and widens the recruitment pool.",
+      rev: []
     },
     {
       id: "a7b-09", o: "a7b", type: "mr", marks: 2, diff: 3,
-      stem: "Ferrisholm Bank introduces an AI chatbot that answers routine customer questions. Which TWO effects on work at the bank are most likely?",
+      stem: "Ferrisholm Bank introduces an AI chatbot that answers routine customer questions, such as balance checks and card replacements, at any hour. Leona, head of customer service, must now plan the future work of her team of advisers. Which TWO effects on work at the bank are most likely?",
       options: ["Fewer staff are needed to handle routine queries", "Advisers spend more of their time on routine queries", "Remaining advisers handle more complex cases and need new skills", "Spans of control for customer service managers narrow"],
       answer: [0, 2],
       wrong: { 1: "The chatbot takes over routine queries, so advisers spend less time on them.", 3: "Nothing here adds managers, so spans of control would not narrow." },
       why: "AI takes over routine tasks, reducing staff needed for them, while the people who remain deal with harder cases that need judgement and new skills.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-10", o: "a7b", type: "mr", marks: 1, diff: 1,
@@ -411,7 +411,7 @@
     },
     {
       id: "a7c-03", o: "a7c", type: "mc", marks: 2, diff: 2,
-      stem: "Orrin Textiles moves to cloud accounting with live bank feeds. Its managers can now see sales, costs and cash balances updated every hour on a dashboard. Which development does this best illustrate?",
+      stem: "Orrin Textiles moves to cloud accounting with live bank feeds. Its managing director, Femi, used to wait until the second week of each month for the previous month's figures. Now he can see sales, costs and cash balances, updated every hour, on a dashboard. Which development does this best illustrate?",
       options: ["Offshoring of the finance function", "Real-time reporting of results", "Delayering of the management levels", "Disintermediation of the supply chain"],
       answer: 1,
       wrong: { 0: "Nothing has moved abroad.", 2: "No management level has been removed.", 3: "No intermediary between producer and customer has been cut out." },
@@ -438,7 +438,7 @@
     },
     {
       id: "a7c-06", o: "a7c", type: "mc", marks: 2, diff: 3,
-      stem: "Pellow Housing pays suppliers through an automated system. A wrong bank account was entered for one supplier when the system was set up, and every payment to that supplier for three months went to the wrong account. What does this mainly show?",
+      stem: "Pellow Housing pays suppliers through an automated system. When the system was set up, a clerk keyed in the wrong bank account for one supplier, and for three months every payment to that supplier went to the wrong account before Carla, the financial controller, noticed. What does this mainly show?",
       options: ["Cyber risk comes only from people outside the firm", "Automation removes the need to review any output", "Automated systems can repeat one error many times", "Manual systems never make errors of this kind"],
       answer: 2,
       wrong: { 0: "The error came from inside, at set-up; risks arise inside as well as outside.", 1: "The case shows the opposite: outputs still need review.", 3: "Manual systems make errors too; the point is how automation repeats them." },
@@ -455,12 +455,12 @@
       rev: []
     },
     {
-      id: "a7c-08", o: "a7c", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO are likely effects of automating routine processing in a finance function?",
-      options: ["Month-end closing taking longer than before", "Fewer staff needed for transaction processing", "A return to paper records for better security", "Less need for any controls over systems", "More finance time spent on analysis and advice"],
-      answer: [1, 4],
-      wrong: { 0: "Automation usually speeds up the close.", 2: "Automation moves records further into digital systems.", 3: "Automated systems need strong controls over access, changes and output." },
-      why: "Software takes over high-volume routine work, so processing teams shrink and accountants spend more of their time analysing results and supporting decisions.",
+      id: "a7c-08", o: "a7c", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a likely effect of automating routine processing in a finance function?",
+      rows: ["Fewer staff needed for transaction processing", "Month-end closing taking longer than before", "Less need for any controls over systems", "More finance time spent on analysis and advice"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 1, 0],
+      why: "Software takes over high-volume routine work, so processing teams shrink, the close speeds up and accountants spend more time on analysis. Automated systems need strong controls over access, changes and output.",
       rev: []
     },
     {
@@ -534,20 +534,11 @@
       wrong: { 1: "Automation cuts routine processing roles, but someone must build, run and check the systems.", 2: "New systems create new technical roles, so demand changes." },
       why: "AI removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
       rev: []
-    },
-    {
-      id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2, off: true,
-      stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
-      options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "It has to buy and maintain new payroll software"],
-      answer: 2,
-      wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The specialist firm runs payroll on its own systems." },
-      why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",
-      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
-      id: "mtq-a7-01", area: "a", o: ["a7a", "a7b"],
+      id: "mtq-a7-01", area: "a", o: ["a7a", "a7b"], off: true,
       scenario: "Brightwell Logistics stores and delivers goods for online retailers. Last year it installed robots that pick and pack orders in its main warehouse. Its new tracking system reports each shift's output directly to the operations director, so the layer of shift supervisors between the director and the team leaders has been removed. Payroll is now run by a specialist firm under a three-year contract. Brightwell has also launched a website where small shops book deliveries directly, instead of going through freight agents who used to arrange its work for a fee.",
       items: [
         {
@@ -560,7 +551,41 @@
           rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a7-01-2", type: "mr", marks: 2, diff: 2,
+          id: "mtq-a7-01-2", type: "mc", marks: 1, diff: 2,
+          stem: "Now that the shift supervisors have gone, what is the most likely effect on the operations director?",
+          options: ["The director's span of control narrows", "The director's span of control widens", "The number of management levels rises", "Team leaders lose all their staff"],
+          answer: 1,
+          wrong: { 0: "Team leaders now report to the director, so the director has more direct reports.", 2: "A level has been removed, not added.", 3: "Team leaders still lead their teams." },
+          why: "With the supervisor layer removed, team leaders report straight to the operations director, whose span of control therefore widens.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2,
+          stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
+          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "It has to buy and maintain new payroll software"],
+          answer: 2,
+          wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The specialist firm runs payroll on its own systems." },
+          why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",
+          rev: ["solve", "fact"]
+        }
+      ],
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a7-02", area: "a", o: ["a7a", "a7b"],
+      scenario: "Brightwell Logistics stores and delivers goods for online retailers. Last year it installed robots that pick and pack orders in its main warehouse. Its new tracking system reports each shift's output directly to the operations director, so the layer of shift supervisors between the director and the team leaders has been removed. Payroll is now run by a specialist firm under a three-year contract. Brightwell has also launched a website where small shops book deliveries directly, instead of going through freight agents who used to arrange its work for a fee.",
+      items: [
+        {
+          id: "mtq-a7-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Match each change at Brightwell to the term that describes it.",
+          rows: ["Shift supervisors are removed", "Shops book directly instead of through freight agents", "Robots pick and pack orders", "A specialist firm runs payroll"],
+          cols: ["Automation", "Delayering", "Outsourcing", "Disintermediation"],
+          answer: [1, 3, 0, 2],
+          why: "Machines doing manual work is automation; removing a management level is delayering; contracting payroll out is outsourcing; cutting out the freight agents is disintermediation.",
+          rev: []
+        },
+        {
+          id: "mtq-a7-02-2", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following are the most likely effects of the changes at Brightwell?",
           options: ["The operations director's span of control widens", "Brightwell relies on the payroll firm and has less direct control", "The operations director's span of control narrows", "Brightwell must employ more payroll staff itself", "Freight agents arrange a larger share of its work"],
           answer: [0, 1],

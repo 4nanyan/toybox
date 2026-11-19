@@ -883,39 +883,63 @@
       wrong: { 0: "Monitoring costs are borne by principals to watch agents, such as audit fees.", 2: "Residual loss is the value principals still lose despite monitoring and bonding." },
       why: "Jensen and Meckling divide agency costs into monitoring costs (paid by principals), bonding costs (taken on by agents, such as binding contract terms or extra reporting) and residual loss.",
       rev: []
-    },
-    // retired: multi-task items dropped when their question was rebuilt as two 2-mark tasks (ids kept, never asked)
-    {
-      id: "mtq-a2-01-3", o: "a2b", off: true, type: "mc", marks: 1, diff: 2,
-      stem: "The bird charity later starts a national media campaign, and the council says it will now delay its decision. What has most likely happened to the charity in Mendelow's terms?",
-      options: [
-        "Its interest has fallen, so it now needs minimal effort",
-        "It has become internal, so it should be kept satisfied",
-        "Its power and interest have risen, so it is now a key player",
-        "Its power has fallen, so it should simply be kept informed"
-      ],
-      answer: 2,
-      wrong: { 0: "Starting a campaign shows its interest has risen.", 1: "Stakeholder category does not change through a campaign; it remains external.", 3: "Delaying the council's decision shows its power has risen." },
-      why: "The charity moved from little action (low interest) to a national campaign, and its influence on the council shows real power. With high power and high interest it is now a key player Halvik must engage closely.",
-      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
-      id: "mtq-a2-01", area: "a", o: ["a2a", "a2b"],
+      id: "mtq-a2-01", off: true, area: "a", o: ["a2a", "a2b"],
       scenario: "Halvik Minerals Ltd plans to extend its quarry. The extension needs planning consent from the county council, which is studying the application closely and will decide within six months. Halvik's bank has lent it $20m and could demand early repayment if the loan terms were broken, but it has shown no interest in the project. Villagers near the quarry have formed an action group to oppose the extension, but it has few members and no support from councillors. A national bird charity has written once to express concern but has taken no further action. The two founding families own all the shares and sit on the board.",
       items: [
         {
           id: "mtq-a2-01-1", type: "match", marks: 2, diff: 2,
           stem: "Using Mendelow's matrix, match each stakeholder to the approach Halvik should take for this decision.",
-          rows: ["The county council", "The bank", "The villagers' action group", "The bird charity"],
+          rows: ["The county council", "The bank", "The villagers' action group"],
+          cols: ["Key player", "Keep satisfied", "Keep informed", "Minimal effort"],
+          answer: [0, 1, 2],
+          why: "The council can refuse consent and is studying the plan: high power, high interest, key player. The bank could demand repayment but shows no interest: keep satisfied. The villagers care greatly but have little power: keep informed.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a2-01-2", type: "mc", marks: 1, diff: 1,
+          stem: "Into which category of stakeholder does the bank fall?",
+          options: ["Internal", "Connected", "External"],
+          answer: 1,
+          wrong: { 0: "The bank is not part of Halvik.", 2: "The bank has a direct contract (the loan) with Halvik." },
+          why: "Lenders have a contractual and economic link with the organisation, so they are connected stakeholders.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a2-01-3", type: "mc", marks: 1, diff: 2,
+          stem: "The bird charity later starts a national media campaign, and the council says it will now delay its decision. What has most likely happened to the charity in Mendelow's terms?",
+          options: [
+            "Its interest has fallen, so it now needs minimal effort",
+            "It has become internal, so it should be kept satisfied",
+            "Its power and interest have risen, so it is now a key player",
+            "Its power has fallen, so it should simply be kept informed"
+          ],
+          answer: 2,
+          wrong: { 0: "Starting a campaign shows its interest has risen.", 1: "Stakeholder category does not change through a campaign; it remains external.", 3: "Delaying the council's decision shows its power has risen." },
+          why: "The charity moved from little action (low interest) to a national campaign, and its influence on the council shows real power. With high power and high interest it is now a key player Halvik must engage closely.",
+          rev: ["solve", "fact"]
+        }
+      ],
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a2-02", area: "a", o: ["a2a", "a2b"],
+      scenario: "Halvik Minerals Ltd plans to extend its quarry. The extension needs planning consent from the county council, which is studying the application closely and will decide within six months. Halvik's bank has lent it $20m and could demand early repayment if the loan terms were broken, but it has shown no interest in the project. Villagers near the quarry have formed an action group to oppose the extension, but it has few members and no support from councillors. A national bird charity has written once to express concern but has taken no further action. The two founding families own all the shares and sit on the board. The local garage that services Halvik's lorries is not affected by the extension and has no say in it.",
+      items: [
+        {
+          id: "mtq-a2-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Using Mendelow's matrix, match each stakeholder to the approach Halvik should take for this decision.",
+          rows: ["The county council", "The bank", "The villagers' action group", "The garage"],
           cols: ["Key player", "Keep satisfied", "Keep informed", "Minimal effort"],
           answer: [0, 1, 2, 3],
-          why: "The council can refuse consent and is studying the plan: key player. The bank could demand repayment but shows no interest: keep satisfied. The villagers care greatly but have little power: keep informed. The charity has written once and taken no action: minimal effort, while it is monitored.",
+          why: "The council can refuse consent and is studying the plan: key player. The bank could demand repayment but shows no interest: keep satisfied. The villagers care greatly but have little power: keep informed. The garage is unaffected and has no say: minimal effort.",
           rev: []
         },
         {
-          id: "mtq-a2-01-2", type: "mr", marks: 2, diff: 3,
+          id: "mtq-a2-02-2", type: "mr", marks: 2, diff: 3,
           stem: "Which TWO of the following statements are correct?",
           options: [
             "The bank is a connected stakeholder of Halvik",
