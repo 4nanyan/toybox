@@ -50,8 +50,8 @@
       arcadeCourse: 'Play in the arcade',
       start: 'Start',
       allSteps: 'All steps',
-      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language' },
-      kinds: { talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', jamo: 'Letters and syllables', batchim: 'Batchim (final consonants)' },
+      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language', papers: 'Exam papers' },
+      kinds: { outcomes: 'Syllabus areas', talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', jamo: 'Letters and syllables', batchim: 'Batchim (final consonants)' },
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
       backupSub: 'Save or load on this device',
@@ -113,8 +113,8 @@
       arcadeCourse: 'Jouer dans l\'arcade',
       start: 'Commencer',
       allSteps: 'Toutes les étapes',
-      groups: { base: 'Les bases', level: 'Niveaux', real: 'La langue au quotidien' },
-      kinds: { talk: 'Conversation', words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses', examples: 'Phrases d’exemple', typing: 'Saisie au clavier', reading: 'Lecture et écoute', kanji: 'Kanji', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', meetings: 'Réunions', calls: 'Appels téléphoniques', fourchar: 'Expressions en quatre caractères', alphabet: 'L’alphabet', sounds: 'Les sons', spelling: 'L’orthographe', phrasal: 'Verbes à particule', idiomatic: 'Expressions idiomatiques', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', jamo: 'Lettres et syllabes', batchim: 'Batchim (consonnes finales)' },
+      groups: { base: 'Les bases', level: 'Niveaux', real: 'La langue au quotidien', papers: 'Épreuves' },
+      kinds: { outcomes: 'Domaines du programme', talk: 'Conversation', words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses', examples: 'Phrases d’exemple', typing: 'Saisie au clavier', reading: 'Lecture et écoute', kanji: 'Kanji', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', meetings: 'Réunions', calls: 'Appels téléphoniques', fourchar: 'Expressions en quatre caractères', alphabet: 'L’alphabet', sounds: 'Les sons', spelling: 'L’orthographe', phrasal: 'Verbes à particule', idiomatic: 'Expressions idiomatiques', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', jamo: 'Lettres et syllabes', batchim: 'Batchim (consonnes finales)' },
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
       backupSub: 'Enregistrer ou recharger ici',
@@ -176,8 +176,8 @@
       arcadeCourse: '去街机玩',
       start: '开始',
       allSteps: '全部阶段',
-      groups: { base: '基础', level: '等级', real: '实战表达' },
-      kinds: { talk: '情景会话', words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结', examples: '例句', typing: '打字练习', reading: '阅读与听力', kanji: '日语汉字', expressions: '口语表达', address: '称呼', screen: '影视剧词汇', meetings: '会议', calls: '电话', fourchar: '四字成语', alphabet: '字母', sounds: '发音', spelling: '拼写', phrasal: '短语动词', idiomatic: '惯用语', hiragana: '平假名', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', jamo: '字母和音节', batchim: '收音' },
+      groups: { base: '基础', level: '等级', real: '实战表达', papers: '考试科目' },
+      kinds: { outcomes: '考试大纲', talk: '情景会话', words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结', examples: '例句', typing: '打字练习', reading: '阅读与听力', kanji: '日语汉字', expressions: '口语表达', address: '称呼', screen: '影视剧词汇', meetings: '会议', calls: '电话', fourchar: '四字成语', alphabet: '字母', sounds: '发音', spelling: '拼写', phrasal: '短语动词', idiomatic: '惯用语', hiragana: '平假名', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', jamo: '字母和音节', batchim: '收音' },
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
       backupSub: '在本设备保存和读取',
@@ -239,8 +239,8 @@
       arcadeCourse: 'アーケードで遊ぶ',
       start: '始める',
       allSteps: 'すべてのステップ',
-      groups: { base: '基礎', level: 'レベル', real: '実践表現' },
-      kinds: { talk: '場面別会話', words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約', examples: '例文', typing: 'タイピング練習', reading: '読解と聴解', kanji: '漢字', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', meetings: '会議', calls: '電話', fourchar: '四字熟語', alphabet: 'アルファベット', sounds: '音', spelling: 'つづり', phrasal: '句動詞', idiomatic: '慣用句', hiragana: 'ひらがな', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', jamo: '字母と音節', batchim: 'パッチム' },
+      groups: { base: '基礎', level: 'レベル', real: '実践表現', papers: '試験科目' },
+      kinds: { outcomes: '出題範囲', talk: '場面別会話', words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約', examples: '例文', typing: 'タイピング練習', reading: '読解と聴解', kanji: '漢字', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', meetings: '会議', calls: '電話', fourchar: '四字熟語', alphabet: 'アルファベット', sounds: '音', spelling: 'つづり', phrasal: '句動詞', idiomatic: '慣用句', hiragana: 'ひらがな', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', jamo: '字母と音節', batchim: 'パッチム' },
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
       backupSub: '学習データの保存・読み込み',
@@ -302,8 +302,8 @@
       arcadeCourse: '아케이드에서 플레이',
       start: '시작하기',
       allSteps: '전체 단계',
-      groups: { base: '기초', level: '레벨', real: '실전 표현' },
-      kinds: { talk: '상황 회화', words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약', examples: '예문', typing: '타이핑 연습', reading: '읽기와 듣기', kanji: '한자', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', meetings: '회의', calls: '전화', fourchar: '사자성어', alphabet: '알파벳', sounds: '소리', spelling: '철자', phrasal: '구동사', idiomatic: '관용 표현', hiragana: '히라가나', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', jamo: '자모와 음절', batchim: '받침' },
+      groups: { base: '기초', level: '레벨', real: '실전 표현', papers: '시험 과목' },
+      kinds: { outcomes: '출제 범위', talk: '상황 회화', words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약', examples: '예문', typing: '타이핑 연습', reading: '읽기와 듣기', kanji: '한자', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', meetings: '회의', calls: '전화', fourchar: '사자성어', alphabet: '알파벳', sounds: '소리', spelling: '철자', phrasal: '구동사', idiomatic: '관용 표현', hiragana: '히라가나', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', jamo: '자모와 음절', batchim: '받침' },
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
       backupSub: '학습 기록 저장·불러오기',
@@ -365,8 +365,8 @@
       arcadeCourse: 'In der Arcade spielen',
       start: 'Los geht’s',
       allSteps: 'Alle Etappen',
-      groups: { base: 'Grundlagen', level: 'Niveaus', real: 'Sprache im Alltag' },
-      kinds: { talk: 'Gespräche', words: 'Wörter', chars: 'Schriftzeichen', grammar: 'Grammatik', tones: 'Töne', initials: 'Anlaute', finals: 'Auslaute', meet: 'Leute kennenlernen', daily: 'Alltag', out: 'Unterwegs', past: 'Die Vergangenheit', plans: 'Pläne und Einladungen', health: 'Gesundheit und Dienste', opinions: 'Meinungen und Gefühle', work: 'Arbeit und Studium', stories: 'Erzählen', debate: 'Argumentieren', society: 'Gesellschaft und Welt', tact: 'Takt und höfliche Bitten', idioms: 'Redewendungen (Chengyu)', phrases: 'Sprüche und Slang', feelings: 'Gefühle und Menschen', effort: 'Arbeit, Fleiß und Geld', chatter: 'Gespräche und Alltag', sayings: 'Sprichwörter und Redensarten', linking: 'Gedanken verbinden', essays: 'Aufsätze und Argumente', emails: 'E-Mails und Briefe', reports: 'Berichte und Zusammenfassungen', examples: 'Beispielsätze', typing: 'Tippen üben', reading: 'Lesen und Hören', kanji: 'Kanji', expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen', meetings: 'Besprechungen', calls: 'Telefonate', fourchar: 'Vier-Zeichen-Redewendungen', alphabet: 'Das Alphabet', sounds: 'Laute', spelling: 'Rechtschreibung', phrasal: 'Phrasal Verbs', idiomatic: 'Redewendungen', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: stimmhafte Laute und Kombinationen', katakana: 'Katakana', katakanaPlus: 'Katakana: stimmhafte Laute und Kombinationen', jamo: 'Buchstaben und Silben', batchim: 'Batchim (Endkonsonanten)' },
+      groups: { base: 'Grundlagen', level: 'Niveaus', real: 'Sprache im Alltag', papers: 'Prüfungsfächer' },
+      kinds: { outcomes: 'Prüfungsbereiche', talk: 'Gespräche', words: 'Wörter', chars: 'Schriftzeichen', grammar: 'Grammatik', tones: 'Töne', initials: 'Anlaute', finals: 'Auslaute', meet: 'Leute kennenlernen', daily: 'Alltag', out: 'Unterwegs', past: 'Die Vergangenheit', plans: 'Pläne und Einladungen', health: 'Gesundheit und Dienste', opinions: 'Meinungen und Gefühle', work: 'Arbeit und Studium', stories: 'Erzählen', debate: 'Argumentieren', society: 'Gesellschaft und Welt', tact: 'Takt und höfliche Bitten', idioms: 'Redewendungen (Chengyu)', phrases: 'Sprüche und Slang', feelings: 'Gefühle und Menschen', effort: 'Arbeit, Fleiß und Geld', chatter: 'Gespräche und Alltag', sayings: 'Sprichwörter und Redensarten', linking: 'Gedanken verbinden', essays: 'Aufsätze und Argumente', emails: 'E-Mails und Briefe', reports: 'Berichte und Zusammenfassungen', examples: 'Beispielsätze', typing: 'Tippen üben', reading: 'Lesen und Hören', kanji: 'Kanji', expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen', meetings: 'Besprechungen', calls: 'Telefonate', fourchar: 'Vier-Zeichen-Redewendungen', alphabet: 'Das Alphabet', sounds: 'Laute', spelling: 'Rechtschreibung', phrasal: 'Phrasal Verbs', idiomatic: 'Redewendungen', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: stimmhafte Laute und Kombinationen', katakana: 'Katakana', katakanaPlus: 'Katakana: stimmhafte Laute und Kombinationen', jamo: 'Buchstaben und Silben', batchim: 'Batchim (Endkonsonanten)' },
       part: n => `Teil ${n}`,
       backup: 'Fortschritt sichern oder wiederherstellen',
       backupSub: 'Auf diesem Gerät speichern oder laden',
@@ -492,6 +492,22 @@
   // Language of each course glyph, so serif fonts are matched per script
   const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr', spanish: 'es' };
 
+  // ACCA BT: [part id, syllabus code, live outcomes, title] in code order, and the parts that have content
+  const ACCA_BT_PARTS = [
+          ['a1', 'A1', 5, 'Purpose and types of organisation'], ['a2', 'A2', 4, 'Stakeholders'], ['a3', 'A3', 4, 'Political and legal factors'],
+          ['a4', 'A4', 7, 'Macroeconomic factors'], ['a5', 'A5', 5, 'Microeconomic factors'], ['a6', 'A6', 3, 'Social and demographic factors'],
+          ['a7', 'A7', 3, 'Technological factors'], ['a9', 'A8', 3, 'Environmental and sustainability factors'], ['a8', 'A9', 6, 'Competitive factors'],
+          ['b1', 'B1', 2, 'Formal and informal organisation'], ['b2', 'B2', 6, 'Organisational structure'], ['b3', 'B3', 3, 'Organisational culture'],
+          ['b4', 'B4', 4, 'Committees and corporate governance'], ['b5', 'B5', 2, 'Sustainable business practices'],
+          ['c1', 'C1', 3, 'Accounting and other business functions'], ['c2', 'C2', 5, 'Accounting and finance functions'], ['c3', 'C3', 5, 'Regulation and financial crime'],
+          ['c4', 'C4', 2, 'Financial information'], ['c5', 'C5', 3, 'Financial systems and technology'], ['c6', 'C6', 3, 'Internal controls'], ['c7', 'C7', 5, 'Advances in technology'],
+          ['d1', 'D1', 5, 'Leadership, management and supervision'], ['d2', 'D2', 1, 'Individual and group behaviour'], ['d3', 'D3', 3, 'Teams'],
+          ['d4', 'D4', 3, 'Motivation'], ['d5', 'D5', 3, 'Learning and training'], ['d6', 'D6', 1, 'Performance appraisal'],
+          ['e1', 'E1', 1, 'Personal effectiveness'], ['e2', 'E2', 1, 'Ineffectiveness at work'], ['e3', 'E3', 3, 'Competence and personal development'],
+          ['e4', 'E4', 1, 'Conflict'], ['e5', 'E5', 2, 'Communicating in business'],
+          ['f1', 'F1', 3, 'Fundamental principles'], ['f2', 'F2', 3, 'Regulators and professional bodies'], ['f3', 'F3', 1, 'Corporate codes of ethics'], ['f4', 'F4', 2, 'Ethical conflicts and dilemmas']
+        ];
+  const ACCA_BT_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9'];
   const COURSES = [
     {
       id: 'japanese',
@@ -834,6 +850,30 @@
           desc: { en: 'Proficient · law, literature, regional Spanish, idioms', fr: 'Maîtrise · droit, littérature, espagnol régional, expressions', 'zh-Hans': '精通 · 法律、文学、各地口语、习语', ja: '最上級 · 法律、文学、地域のことば、慣用句', ko: '최고급 · 법률, 문학, 지역 말투, 관용구', de: 'Sehr fortgeschritten · Recht, Literatur, regionales Spanisch, Redewendungen' }
         }
       ]
+    },
+    // ACCA exam prep (owner, 2026-11-19 and 11-20): the one course that is not a language. Its content is English
+    // only (the exams are in English); the labels here follow the UI languages. Parts are the syllabus' subject areas
+    // in code order, each with as many items as live outcomes (acca/bt/data/outcomes.js; acca/tools/check_bt.js
+    // fails if they differ); a part without content yet links to the paper's page. Its review runs in the app itself
+    // (reviewHref): its questions are of kinds review/ does not ask
+    {
+      id: 'acca',
+      glyph: 'ACCA',
+      glyphClass: 'glyph-latin glyph-acca',
+      color: '#2f5d9b',
+      noArcade: true,
+      reviewHref: 'acca/bt/study/?mode=review',
+      name: { en: 'ACCA', fr: 'ACCA', 'zh-Hans': 'ACCA', ja: 'ACCA', ko: 'ACCA', de: 'ACCA' },
+      goal: { en: 'Pass the ACCA exams, one paper at a time', fr: 'Réussir les examens ACCA, une épreuve après l’autre', 'zh-Hans': '一科一科，通过 ACCA 考试', ja: 'ACCA の試験に一科目ずつ合格する', ko: 'ACCA 시험을 한 과목씩 합격하기', de: 'Die ACCA-Prüfungen bestehen, Fach für Fach' },
+      steps: [
+        {
+          id: 'acca-bt', href: 'acca/bt/', group: 'papers',
+          parts: ACCA_BT_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-bt-${id}-v1`,
+            href: `acca/bt/study/?set=${id}`, soon: !ACCA_BT_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Business and Technology (BT)', fr: 'Business and Technology (BT)', 'zh-Hans': 'Business and Technology (BT)', ja: 'Business and Technology (BT)', ko: 'Business and Technology (BT)', de: 'Business and Technology (BT)' },
+          desc: { en: 'Applied Knowledge · organisations, economics, management, ethics', fr: 'Connaissances appliquées · organisations, économie, management, éthique', 'zh-Hans': '应用知识 · 组织、经济、管理、职业道德', ja: '応用知識 · 組織、経済、マネジメント、職業倫理', ko: '응용 지식 · 조직, 경제, 경영, 직업윤리', de: 'Angewandtes Wissen · Organisationen, Wirtschaft, Management, Ethik' }
+        }
+      ]
     }
   ];
 
@@ -977,13 +1017,9 @@
   const PLACED_KEY = 'toybox-placed-v1';
   const DECK_KEY = 'toybox-deck-v1';
   const readPlaced = () => { try { const v = JSON.parse(localStorage.getItem(PLACED_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } };
-  // ACCA exam prep (acca/, owner 2026-11-19) is not a course in COURSES; its parts (acca-bt-a1-v1 ...) travel in
-  // the backup all the same, found by the form of their keys, with their review schedules
-  const EXAM_KEY = /^acca-[a-z]+-[a-f]\d+-v1$/;
-  const examKeys = () => { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (EXAM_KEY.test(k)) out.push(k); } } catch (e) {} return out.sort(); };
   function savedData() {
     const data = {};
-    appKeys().concat(examKeys()).forEach(k => {
+    appKeys().forEach(k => {
       try {
         const v = JSON.parse(localStorage.getItem(k));
         if (v && Array.isArray(v.mastered) && v.mastered.length) data[k] = { mastered: v.mastered };
@@ -992,7 +1028,7 @@
     // Review schedules travel packed per part (older versions ignore the extra entry)
     if (window.ToyboxReview) {
       const packed = {};
-      Object.keys(data).forEach(k => { if (REVIEW_COURSE[k] || EXAM_KEY.test(k)) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
+      Object.keys(data).forEach(k => { if (REVIEW_COURSE[k]) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
       if (Object.keys(packed).length) data[ToyboxReview.KEY] = packed;
     }
     // Arcade best records travel in the same code (older versions ignore the extra entry)
@@ -1113,20 +1149,6 @@
       const packed = data['toybox-review-v1'];
       if (packed && typeof packed[k] === 'string') {
         // A link restore runs before review.js has loaded; those schedules are applied once it has
-        if (window.ToyboxReview) ToyboxReview.unpack(k, incoming.mastered, packed[k]);
-        else pendingReview.push([k, incoming.mastered, packed[k]]);
-      }
-    });
-    // ACCA exam prep: its progress and review merge the same way (not counted in the restored list: it is no course)
-    Object.keys(data).filter(k => EXAM_KEY.test(k)).forEach(k => {
-      const incoming = data[k];
-      if (!incoming || !Array.isArray(incoming.mastered) || !incoming.mastered.length) return;
-      let local = {};
-      try { local = JSON.parse(localStorage.getItem(k)) || {}; } catch (e) {}
-      const mastered = [...new Set([...(Array.isArray(local.mastered) ? local.mastered : []), ...incoming.mastered.filter(x => typeof x === 'string')])];
-      try { localStorage.setItem(k, JSON.stringify({ ...local, mastered })); } catch (e) {}
-      const packed = data['toybox-review-v1'];
-      if (packed && typeof packed[k] === 'string') {
         if (window.ToyboxReview) ToyboxReview.unpack(k, incoming.mastered, packed[k]);
         else pendingReview.push([k, incoming.mastered, packed[k]]);
       }
@@ -1339,7 +1361,7 @@
     const zh = c;
     const label = withCourse ? `${pick(c.name)} · ` : '';
     if (n) {
-      return `<a class="review-bar" href="${root}review/?course=${c.id}" style="${colorVars(zh)}">
+      return `<a class="review-bar" href="${reviewHref(c)}" style="${colorVars(zh)}">
         <span class="review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/><path d="M12 12v8.5"/></svg></span>
         <span class="review-text">${label}${T.reviewToday(n, Math.max(1, Math.round((n * 8) / 60)))}</span><span class="review-go" aria-hidden="true">→</span></a>`;
     }
@@ -1430,10 +1452,10 @@
     const minutes = n => Math.max(1, Math.round((n * 8) / 60));
     return `<section class="review-card" aria-label="${T.reviewTitle}">
       ${head}
-      ${due.length ? `<div class="review-pills">${due.map(([c, n]) => `<a class="review-pill" href="${root}review/?course=${c.id}" style="${colorVars(c)}" aria-label="${pick(c.name)}: ${T.reviewToday(n, minutes(n))}">${pick(c.name)} <b>${n}</b> <span aria-hidden="true">→</span></a>`).join('')}</div>` : ''}
+      ${due.length ? `<div class="review-pills">${due.map(([c, n]) => `<a class="review-pill" href="${reviewHref(c)}" style="${colorVars(c)}" aria-label="${pick(c.name)}: ${T.reviewToday(n, minutes(n))}">${pick(c.name)} <b>${n}</b> <span aria-hidden="true">→</span></a>`).join('')}</div>` : ''}
       ${done.length ? `<p class="review-state">${ICON_CHECK} ${T.done} · ${done.map(c => pick(c.name)).join(', ')}</p>` : ''}
       ${!due.length && !done.length ? `<p class="review-state">${T.reviewNone}</p>` : ''}
-      ${(extra => (extra.length ? `<p class="review-ahead">${due.length ? `${T.reviewEnough} ${T.reviewMax}` : T.reviewMax} · ${extra.map(([c, n]) => `<a href="${root}review/?course=${c.id}&amp;more=1" style="${colorVars(c)}">${pick(c.name)} ${n}</a>`).join(' · ')}</p>` : ''))(
+      ${(extra => (extra.length ? `<p class="review-ahead">${due.length ? `${T.reviewEnough} ${T.reviewMax}` : T.reviewMax} · ${extra.map(([c, n]) => `<a href="${reviewHref(c, true)}" style="${colorVars(c)}">${pick(c.name)} ${n}</a>`).join(' · ')}</p>` : ''))(
         // When more is due than today's set (after a break, say), all of it may be done, 20 at a time;
         // dates are never moved forward
         COURSES_ON.map(c => [c, R.moreCount(inCourse(c.id)), R.todayCount(inCourse(c.id), c.id)]).filter(([, max, n]) => max > n).map(([c, max]) => [c, max]))}
@@ -1598,7 +1620,7 @@
     const due = dueByCourse(), n = due.reduce((a, [, x]) => a + x, 0);
     const any = R && R.ids().some(id => shownCourses().some(c => inCourse(c.id)(id)));
     const done = R && shownCourses().some(c => R.doneToday(c.id));
-    const href = due.length === 1 ? `${root}review/?course=${due[0][0].id}` : `${root}review/`;
+    const href = due.length === 1 ? reviewHref(due[0][0]) : `${root}review/`;
     return `<a class="t-tile" href="${href}">
       <span class="t-num${n ? '' : ' zero'}">${n}</span>
       <span class="t-label">${L.reviewDue}</span>
@@ -1702,9 +1724,6 @@
             <span class="course-card-text"><span class="course-card-title">${L.levelTest}</span><span class="course-card-sub">${L.levelTestSub}</span></span>${ICON_CHEVRON}</summary>
           <div class="lt-body"><p>${L.levelTestPick}</p><div class="lt-chips">${withTest.map(c => `<a class="lt-chip" href="${root}placement/?c=${c.id}" style="${colorVars(c)}"><span class="${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>${pick(c.name)}</a>`).join('')}</div></div>
         </details>` : ''}
-        ${!coursesOpen ? `<a class="course-card exam-card" href="${root}acca/" lang="en">
-          <span class="tile" aria-hidden="true" style="font-size:13px;font-weight:800">ACCA</span>
-          <span class="course-card-text"><span class="course-card-title">ACCA</span><span class="course-card-sub">Business and Technology (BT)</span></span>${ICON_CHEVRON}</a>` : ''}
       </main>`;
   }
   // Me: streak and freezes, totals, the daily goal, language, installing, backup, and about
@@ -1789,9 +1808,11 @@
       </main>`;
   }
 
+  // Where a course's review runs: review/ for the languages, the course's own page where it asks kinds review/ does not
+  const reviewHref = (c, more) => (c.reviewHref ? `${root}${c.reviewHref}${more ? '&amp;more=1' : ''}` : `${root}review/?course=${c.id}${more ? '&amp;more=1' : ''}`);
   // The step standard, the same in every course: Foundations (one script and sounds step), Levels (each exam's
   // own levels, so only their number differs) and Real-life language (idioms and sayings, everyday and screen, at work)
-  const groupOf = (c, s) => (c.steps.indexOf(s) === 0 ? 'base' : /(idioms|chengyu|spoken|work)$/.test(s.id) ? 'real' : 'level');
+  const groupOf = (c, s) => (s.group ? s.group : c.steps.indexOf(s) === 0 ? 'base' : /(idioms|chengyu|spoken|work)$/.test(s.id) ? 'real' : 'level');
   function stepRow(step, i) {
     const T = TEXT[lang];
     const p = progressOf(step);
@@ -1875,7 +1896,7 @@
         ${placeLink(course)}
         </div>
         <div class="split-main">
-        ${['base', 'level', 'real'].map(g => `
+        ${['base', 'level', 'real', 'papers'].filter(g => course.steps.some(st2 => groupOf(course, st2) === g)).map(g => `
         <h2 class="section-title">${T.groups[g]}</h2>
         <ol class="steps">
           ${course.steps.filter(st2 => groupOf(course, st2) === g).map(st2 => stepRow(st2, course.steps.indexOf(st2))).join('')}
@@ -1887,7 +1908,7 @@
   // The part to do next on a level page: the first one started but not finished, else the first not finished
   function nextPartHtml(step, single) {
     const T = TEXT[lang];
-    const open = step.parts.filter(part => { const pp = progressOf(part); return pp.done < pp.total; });
+    const open = step.parts.filter(part => { const pp = progressOf(part); return !part.soon && pp.done < pp.total; });
     const next = open.find(part => progressOf(part).done > 0) || open[0];
     if (!next) return '';
     const n = step.parts.filter(part => part.kind === next.kind).indexOf(next) + 1;
@@ -1930,6 +1951,13 @@
     const row = part => {
       const pp = progressOf(part);
       const finished = pp.done === pp.total;
+      // (a part listed before its content exists: shown, not opened)
+      if (part.soon) return `
+        <li class="step soon">
+          <span class="step-num" aria-hidden="true">${part.n}</span>
+          <div class="step-row" aria-disabled="true"><span class="step-text"><span class="step-name">${part.title ? pick(part.title) : T.part(part.n)}</span>
+            <span class="step-desc">${T.items(pp.total)}</span></span><span class="pill">${T.soon}</span></div>
+        </li>`;
       return `
         <li class="step ${finished ? 'done' : 'live'}">
           <span class="step-num" aria-hidden="true">${finished ? ICON_CHECK : part.n}</span>
@@ -2011,6 +2039,8 @@
     if (page === 'me' || page === 'home') bindIntro(app);
     if (page === 'learn') bindChoose(app);
     if (page === 'level') bindJump(app);
+    // (a page that adds its own panels to a drawn page, e.g. acca/bt/, listens for this)
+    document.dispatchEvent(new CustomEvent('toybox:drawn', { detail: { page } }));
     app.querySelectorAll('.review-dist').forEach(dist => dist.addEventListener('toggle', () => { try { localStorage.setItem(DIST_OPEN, dist.open ? '1' : '0'); } catch (e) {} }));
     if (window.ToyboxApp && TAB_OF[page]) {
       const ofPart = k => REVIEW_COURSE[k] || null;

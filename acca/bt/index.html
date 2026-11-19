@@ -3,83 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>ACCA BT · Toybox</title>
+  <title>Business and Technology · ACCA · Toybox</title>
   <meta name="description" content="ACCA Business and Technology (BT): lessons, exam-style questions, spaced review and timed mock exams.">
   <meta name="theme-color" content="#f7f4ee">
   <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
   <link rel="manifest" href="/toybox/manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-13.1">
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../shared/acca.css?v=2026-11-19.3">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-20.1">
+  <link rel="stylesheet" href="../../shared/app.css?v=2026-11-14.2">
+  <link rel="stylesheet" href="../shared/panel.css?v=2026-11-20.1">
 </head>
-<body>
-  <header class="bar">
-    <a class="icon-btn" href="../" aria-label="ACCA exam prep"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
-    <div class="bar-title"><h1>Business and Technology</h1><span>ACCA BT</span></div>
-  </header>
-  <main class="page" id="page"><p class="muted">Loading…</p></main>
-
+<body data-page="level" data-course="acca" data-step="acca-bt" data-root="../../">
+  <div id="app"></div>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/engine.js?v=2026-11-19.3"></script>
-  <script src="../shared/acca.js?v=2026-11-19.3"></script>
+  <script src="../shared/engine.js?v=2026-11-20.1"></script>
+  <script src="../shared/acca.js?v=2026-11-20.1"></script>
   <script>
   (() => {
     'use strict';
-    const A = window.Acca, E = window.AccaEngine, R = window.ToyboxReview, page = document.getElementById('page');
-    const esc = E.esc;
-    A.bank('data/').then(draw, e => { console.error(e); page.innerHTML = '<p class="muted">The questions could not be loaded. Check the connection and reload.</p>'; });
-
-    function draw(b) {
+    // The paper's own panel on the level page drawn by shared/toybox.js: review, mixed practice, the mock exam,
+    // readiness for the exam and the mock results. English only, like the rest of the ACCA content
+    const A = window.Acca, E = window.AccaEngine, R = window.ToyboxReview, esc = E.esc;
+    let bank = null;
+    A.bank('data/').then(b => { bank = b; place(); }, e => console.error(e));
+    document.addEventListener('toybox:drawn', () => place());
+    function place() {
+      const side = document.querySelector('#app .split-side');
+      if (!side || !bank) return;
+      const old = side.querySelector('.acca-panel'); if (old) old.remove();
+      side.insertAdjacentHTML('beforeend', panel(bank));
+    }
+    function panel(b) {
       const BT = b.BT, X = BT.meta.exam;
       const due = R ? R.todayCount(A.isBt, A.GROUP) : 0, more = R ? R.moreCount(A.isBt) : 0;
-      let total = 0, done = 0;
-      const areas = BT.areas.map(a => {
-        if (!a.parts.length) return `<section class="area"><div class="area-head"><span class="area-letter">${a.letter}</span><h2 class="area-title" style="margin:0">${esc(a.title)}</h2></div><p class="soon">Coming next.</p></section>`;
-        const rows = a.parts.map(p => {
-          const n = p.outcomes.length, m = A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length;
-          total += n; done += m;
-          const has = b.part[p.id].has;
-          return has ? `<a class="part${m === n ? ' done' : ''}" href="study/?set=${p.id}"><span class="part-name">${esc(p.code || p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">${m}/${n}</span></a>`
-            : `<div class="part" aria-disabled="true"><span class="part-name">${esc(p.code || p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">soon</span></div>`;
-        }).join('');
-        return `<section class="area"><div class="area-head"><span class="area-letter">${a.letter}</span><h2 class="area-title" style="margin:0">${esc(a.title)}</h2></div><div class="parts">${rows}</div></section>`;
-      }).join('');
       const plan = A.mockPlan(b), mocks = A.mocks();
       const marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
-      // Ready to sit the exam: every outcome learnt, the last three full mocks at READY % or more (a margin chosen
-      // above the 50% pass mark; no standard exists), and no area under the pass mark in the last one
+      let done = 0, all = 0;
+      BT.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; }));
+      // Ready to sit the exam: the whole syllabus learnt, the last three full mocks at READY % or more (a margin
+      // chosen above the 50% pass mark; no standard exists), and no area under the pass mark in the last one
       const READY = 65;
       const full = mocks.filter(m => m.full), last3 = full.slice(-3), last = full[full.length - 1];
-      const allOutcomes = BT.areas.reduce((s, a) => s + a.parts.reduce((t, p) => t + p.outcomes.length, 0), 0);
       const syllabusIn = BT.areas.every(a => a.parts.length && a.parts.every(p => b.part[p.id].has));
       const checks = [
         [syllabusIn, 'The whole syllabus is in the app (areas A to F)'],
-        [syllabusIn && done === allOutcomes, `Every outcome learnt (${done}/${allOutcomes})`],
+        [syllabusIn && done === all, `Every outcome learnt (${done}/${all})`],
         [last3.length === 3 && last3.every(m => m.pct >= READY), `The last 3 full mock exams at ${READY}% or more`],
         [!!last && Object.values(last.area || {}).every(([g, mx]) => !mx || 100 * g / mx >= X.passMark), `No area under ${X.passMark}% in the last mock`]
       ];
-      page.innerHTML = `
-        <p class="muted">Learn each outcome (lesson, then exam-style questions until you get three different ones right in a row), keep it with the review, and test yourself with timed mock exams.</p>
-        <div class="meter" aria-hidden="true"><div class="meter-fill" style="width:${total ? Math.round(100 * done / total) : 0}%"></div></div>
-        <p class="muted">${done} of ${total} outcomes learnt</p>
-        <div class="btn-row">
-          ${due ? `<a class="btn-solid" href="study/?mode=review">Review ${due} due today</a>` : more ? `<a class="btn-soft" href="study/?mode=review&amp;more=1">Review ${more} more</a>` : ''}
-          <a class="btn-soft" href="study/?mode=mixed">Mixed practice</a>
-          <a class="btn-soft" href="mock/">${plan.full ? 'Mock exam' : 'Mini mock'} · ${marks} marks, ${plan.minutes} min</a>
+      const icon = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+      return `<section class="acca-panel" lang="en">
+        <div class="ap-actions">
+          <a class="ap-act${due ? ' hot' : ''}" href="study/?mode=review${due ? '' : '&amp;more=1'}">${icon('<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>')}<span><b>Review</b><em>${due ? `${due} due today` : more ? `${more} more to review` : 'Nothing due'}</em></span></a>
+          <a class="ap-act" href="study/?mode=mixed">${icon('<path d="M4 7h11l-3-3M20 17H9l3 3"/>')}<span><b>Mixed practice</b><em>What you have learnt, weak spots first</em></span></a>
+          <a class="ap-act" href="mock/">${icon('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>')}<span><b>${plan.full ? 'Mock exam' : 'Mini mock'}</b><em>${marks} marks · ${plan.minutes} minutes</em></span></a>
         </div>
-        ${areas}
-        <h2>Ready for the exam?</h2>
-        <div class="ready"><ul>${checks.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}">${ok ? '✓' : '○'} ${esc(t)}</li>`).join('')}</ul></div>
-        ${mocks.length ? `<h3>Mock exams so far</h3><table class="by"><tr><th>Date</th><th>Paper</th><th class="n">Score</th></tr>${mocks.slice(-8).reverse().map(m => `<tr><td>${esc(m.date)}</td><td>${m.full ? 'Full' : 'Mini'}</td><td class="n">${m.pct}%</td></tr>`).join('')}</table>` : ''}
-        <h2>About this paper</h2>
-        <p class="note-box">The exam: ${X.minutes} minutes, 100 marks, pass mark ${X.passMark}%. Section A has ${X.otq2 + X.otq1} objective test questions (${X.otq2} worth 2 marks, ${X.otq1} worth 1), Section B ${X.mtq} multi-task questions of ${X.mtqMarks} marks, one for each area.
-          ${BT.meta.verified ? '' : 'The outcome list follows the syllabus structure but has not yet been checked against the current ACCA study guide.'}
-          All questions are written for this app; ACCA's own specimen exam on its website is the best check of the real level.</p>`;
+        <div class="ap-card">
+          <h2>Ready for the exam?</h2>
+          <ul class="ap-ready">${checks.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : ''}</span>${esc(t)}</li>`).join('')}</ul>
+        </div>
+        ${mocks.length ? `<div class="ap-card"><h2>Mock exams</h2><ol class="ap-mocks">${mocks.slice(-6).reverse().map(m => `<li><span>${esc(m.date)} · ${m.full ? 'Full' : 'Mini'}</span><b class="${m.pct >= X.passMark ? 'pass' : 'fail'}">${m.pct}%</b></li>`).join('')}</ol></div>` : ''}
+        <p class="ap-note">The exam: ${X.minutes} minutes, 100 marks, pass mark ${X.passMark}%. Section A: ${X.otq2 + X.otq1} objective test questions (${X.otq2} of 2 marks, ${X.otq1} of 1); Section B: ${X.mtq} multi-task questions of ${X.mtqMarks} marks, one per area. The syllabus follows ACCA's study guide for ${esc(BT.meta.syllabus.replace('/', ' to '))}; every question is written for this app.</p>
+      </section>`;
     }
   })();
   </script>
+  <script src="../../shared/app.js?v=2026-11-20.1"></script>
+  <script src="../../shared/toybox.js?v=2026-11-20.1"></script>
 </body>
 </html>

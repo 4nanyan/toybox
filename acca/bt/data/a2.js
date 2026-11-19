@@ -2,17 +2,28 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a2 = {
   lessons: {
     a2d: {
+      tldr: "An agent acts for a principal; because the agent knows more and has aims of its own, principals bear agency costs to keep control.",
+      icon: "handshake",
       points: [
-        "A **stakeholder** is a person or group with an interest in an organisation because they affect what it does or are affected by it. Sorting stakeholders into internal, connected and external groups follows in A2(b) and A2(c).",
-        "An **agency relationship** exists when one party, the **principal**, gives another, the **agent**, authority to act and take decisions on its behalf. The agent is expected to act in the principal's interests, within the authority given, with reasonable care and without secret profit or conflicts of interest.",
-        "The relationship takes different forms by type of organisation. **Company**: shareholders (principals) appoint directors (agents). **Public sector**: citizens and taxpayers, acting through elected government, are principals; ministers, councillors and public-sector managers are agents. **Charity**: trustees are responsible for the charity's purpose and delegate running it to managers. **Cooperative or club**: members (principals) elect a committee or board (agents), which may appoint paid managers.",
-        "Agency often forms a **chain**: voters appoint politicians, who direct officials; members elect a board, which appoints a manager. Each link is a principal-agent relationship.",
-        "The **agency problem** arises because agents may have **interests of their own** (pay, status, job security, an easy life) and the principal cannot fully see what the agent does: the agent knows more (**information asymmetry**). Examples: directors raising their own pay, building empires, avoiding worthwhile risks or chasing short-term results.",
-        "**Agency costs** (Jensen and Meckling) are the costs of the problem and of controlling it: **monitoring costs** paid by principals to watch agents (audit, reports, non-executive directors, inspectors); **bonding costs** taken on by agents to show they can be trusted (contract terms that bind them, extra reporting); and the **residual loss** that remains when agents' decisions still differ from what principals want.",
-        "The problem is reduced by **aligning interests** (pay linked to performance, share ownership), by **monitoring** (audit, governance codes, independent directors) and by **accountability** (votes at general meetings, elections, scrutiny committees, audit offices).",
-        "How it varies: it is **smallest** where owners manage (a sole trader or family company) and **largest** where principals are many, dispersed and poorly informed (a listed company with thousands of shareholders). In the **public sector** aims are many, political and hard to measure, and there is no share price or takeover threat, so control relies on elections, audit and scrutiny. In **charities and cooperatives** principals are often volunteers with limited time and expertise, and success is not measured by profit.",
-        "Three theories describe how directors behave, and each is spotted by what a director says or does. **Agency theory**: directors are agents whose interests may differ from the owners', so they need **monitoring and incentives** (bonuses tied to the share price, audit, independent directors). **Stewardship theory**: directors are **trustworthy stewards** who want to do a good job and identify with the company's success, so they need **freedom and support** rather than close control. **Stakeholder theory**: directors owe duties to **many groups** (staff, customers, suppliers, the community, the environment), not only to the owners."
+        { h: "Stakeholders and agency", t: "A **stakeholder** affects, or is affected by, an organisation. Some stakeholders act for others: that link is an **agency relationship**. Sorting stakeholders into groups follows in A2(b) and A2(c)." },
+        { h: "Principal and agent", t: "A **principal** gives an **agent** authority to act and decide on its behalf. The agent must serve the principal's interests, within that authority, with reasonable care and without secret profit or conflicts of interest." },
+        { h: "It varies by organisation", t: "**Company**: shareholders appoint directors. **Public sector**: taxpayers, through elected government, are principals of ministers, councillors and managers. **Charity**: trustees appoint managers. **Cooperative or club**: members elect a committee. Links often form a **chain**." },
+        { h: "The agency problem", t: "Agents have **interests of their own** (pay, status, job security, an easy life) and know more than principals (**information asymmetry**). Even honest agents may raise their pay, build empires, avoid worthwhile risks or chase short-term results." },
+        { h: "Agency costs", t: "Jensen and Meckling: **monitoring costs** paid by principals (audit, reports, non-executive directors); **bonding costs** taken on by agents to show they can be trusted (binding contract terms, extra reporting); **residual loss** that remains despite both." },
+        { h: "Reducing the problem", t: "**Align interests** (performance pay, share ownership), **monitor** (audit, governance codes, independent directors) and enforce **accountability** (votes at general meetings, elections, scrutiny committees, audit offices)." },
+        { h: "Smallest and largest", t: "**Smallest** where owners manage (sole trader, family firm); **largest** where principals are many, dispersed and poorly informed (a listed company). The **public sector** has no share price or takeover threat; charities and cooperatives rely on volunteers." },
+        { h: "Three theories of directors", t: "**Agency**: directors may serve themselves, so **monitor and incentivise** them. **Stewardship**: directors are **trustworthy stewards**, so give them **freedom and support**. **Stakeholder**: directors owe duties to **many groups**, not only the owners." }
       ],
+      visual: {
+        kind: "flow", title: "How the agency problem arises",
+        steps: [
+          { h: "Principal delegates", t: "Owners, members or taxpayers give agents authority to act" },
+          { h: "Agent has own aims", t: "Pay, status, job security, an easy life" },
+          { h: "Information gap", t: "The agent knows more than the principal can see" },
+          { h: "Agency costs", t: "Monitoring by principals, bonding by agents, and the residual loss left over" },
+          { h: "Controls", t: "Align interests, monitor, and hold agents to account" }
+        ]
+      },
       terms: [
         { t: "Principal", d: "The party that gives an agent authority to act on its behalf." },
         { t: "Agent", d: "The party authorised to act and decide for a principal, and expected to serve the principal's interests." },
@@ -26,32 +37,50 @@
       example: {
         scenario: "Elmcroft Housing Cooperative is owned by 300 tenant-members, who elect a committee of seven. The committee appoints a paid manager, who gives a large repairs contract to a friend's firm without inviting other quotes.",
         steps: [
-          "Identify the chain: members (principals) elect the committee (agents); the committee (principal) appoints the manager (agent).",
-          "The agency problem: the manager has a personal interest the committee cannot easily see, so members may pay more for repairs than they should.",
-          "Controls: a tendering rule for large contracts and an annual audit are monitoring costs; a declaration of interests signed by the manager is a bonding cost.",
-          "Any overpayment that still happens despite these controls is residual loss."
+          "Chain: members (principals) elect the committee (agents), which (as principal) appoints the manager (agent).",
+          "Problem: the manager has a personal interest the committee cannot easily see.",
+          "Monitoring costs: a tendering rule for large contracts and an annual audit.",
+          "Bonding cost: a declaration of interests signed by the manager.",
+          "Residual loss: any overpayment that still happens despite these controls."
         ],
         answer: "Even in a member-owned, not-for-profit body, agents may serve themselves, so Elmcroft needs monitoring and clear accountability to its members."
       },
       traps: [
-        "Thinking agency exists only in companies: any body where one party acts for another, including public bodies, charities and cooperatives, has agency relationships.",
-        "Calling shareholders, members or taxpayers the agents: they are the principals; those appointed to act for them are the agents.",
-        "Thinking the agency problem needs dishonest agents: it arises from differing interests and an information gap, even when agents are honest.",
-        "Thinking agency costs are just managers' pay: they are monitoring costs, bonding costs and residual loss.",
-        "Confusing stewardship theory with stakeholder theory: stewardship is about whether directors can be **trusted** (yes, so empower them); stakeholder theory is about **whose interests** directors serve (many groups). A director who wants bonuses tied to results to stop managers serving themselves is thinking in agency terms."
-      ]
+        { wrong: "Agency exists only in companies.", right: "Public bodies, charities, cooperatives and clubs all have parties acting for others." },
+        { wrong: "Shareholders, members or taxpayers are the agents.", right: "They are the principals; those appointed to act for them are the agents." },
+        { wrong: "The agency problem needs dishonest agents.", right: "It comes from differing interests and an information gap, even when agents are honest." },
+        { wrong: "Agency costs are just managers' pay.", right: "They are monitoring costs, bonding costs and residual loss." },
+        { wrong: "Stewardship theory and stakeholder theory are the same.", right: "Stewardship asks whether directors can be **trusted** (yes, so empower them); stakeholder theory asks **whose interests** they serve (many groups)." }
+      ],
+      check: {
+        q: "A landlord hires a letting firm to find tenants and collect the rent. Who is the agent?",
+        options: ["The letting firm", "The landlord", "The tenants"],
+        answer: 0,
+        why: "The landlord (principal) gives the letting firm authority to act on its behalf, so the firm is the agent. The tenants are a third party."
+      }
     },
     a2a: {
+      tldr: "Stakeholders are internal, connected (linked by contract or investment) or external, and each group wants something different.",
+      icon: "stakeholders",
       points: [
-        "A **stakeholder** is any person or group that affects, or is affected by, what an organisation does, and so has an interest in it.",
-        "**Internal stakeholders** are inside the organisation: **employees**, **managers** and **directors**.",
-        "**Connected stakeholders** have a contractual or economic link with the organisation: **shareholders**, **customers**, **suppliers** and **lenders** (banks and other providers of loan finance).",
-        "**External stakeholders** have no direct contract with it but are affected by it or can influence it: **government**, **regulators**, the **local community**, **pressure groups**, the **media** and the general public.",
-        "What each group typically wants: employees, pay, job security and good conditions; managers, pay, status and career progress; shareholders, dividends and a rising share value; customers, value, quality and reliable service; suppliers, regular orders and prompt payment; lenders, interest paid and the loan repaid safely.",
-        "External groups want: government, taxes paid, jobs and obeying the law; regulators, compliance with their rules; the local community, jobs, safety and a clean environment; pressure groups, progress on their particular cause.",
-        "One person can belong to more than one group: an employee who owns shares is both an internal and a connected stakeholder.",
-        "Identifying stakeholders and their aims is the first step in managing them (A2(e)) and in handling conflict between them (A2(d))."
+        { h: "What a stakeholder is", t: "Any person or group that **affects, or is affected by**, what an organisation does, and so has an interest in it." },
+        { h: "Internal", t: "Inside the organisation: **employees**, **managers** and **directors**. Staff are internal even though they have contracts of employment." },
+        { h: "Connected", t: "Linked from outside by **contract or investment**: **shareholders**, **customers**, **suppliers** and **lenders** (banks, holders of loan notes). Shareholders own the company but are outside its daily running, so they are connected." },
+        { h: "External", t: "No direct contract, but affected or able to influence: **government**, **regulators**, the **local community**, **pressure groups**, the **media** and the public. Power is not a contract, so a regulator stays external." },
+        { h: "What insiders want", t: "Employees: **pay**, **job security** and good conditions. Managers: **pay**, **status** and **career progress**." },
+        { h: "What connected groups want", t: "Shareholders: **dividends** and a **rising share price**. Customers: **value, quality** and **reliable service**. Suppliers: **regular orders** and **prompt payment**. Lenders: **interest paid** and the **loan repaid** safely." },
+        { h: "What external groups want", t: "Government: **taxes paid**, jobs and **obeying the law**. Regulators: **compliance** with their rules. Local community: jobs, safety and a clean environment. Pressure groups: progress on their **cause**." },
+        { h: "Overlapping roles", t: "One person can sit in several groups: an employee who owns shares is **internal and connected**. Knowing the groups and their aims comes first, before mapping them (A2(e)) and handling conflict (A2(d))." }
       ],
+      visual: {
+        kind: "compare", title: "Three kinds of stakeholder",
+        cols: ["Internal", "Connected", "External"],
+        rows: [
+          { h: "Link", cells: ["Work inside the organisation", "Contract or investment, from outside", "No direct contract; affected or influential"] },
+          { h: "Who", cells: ["Employees, managers, directors", "Shareholders, customers, suppliers, lenders", "Government, regulators, community, pressure groups, media"] },
+          { h: "Typical wants", cells: ["Pay, security, career progress", "Returns, value, orders, repayment", "Taxes, compliance, safety, a cause"] }
+        ]
+      },
       terms: [
         { t: "Stakeholder", d: "A person or group that affects, or is affected by, the organisation's activities." },
         { t: "Internal stakeholder", d: "A stakeholder within the organisation, such as an employee, manager or director." },
@@ -61,32 +90,50 @@
       example: {
         scenario: "Quayside Brewery Ltd employs 80 staff, borrows from a bank, sells to pubs and supermarkets and stands next to a residential street.",
         steps: [
-          "Internal: the 80 staff and the directors, wanting secure, well-paid jobs and career progress.",
-          "Connected: the shareholders (returns), the bank (interest and repayment), the pubs and supermarkets (good beer at fair prices, reliable delivery) and suppliers of malt and hops (regular orders, prompt payment).",
-          "External: the residents (little noise and traffic), the council and tax authority (compliance, taxes, local jobs)."
+          "Internal: the 80 staff and the directors, who want secure, well-paid jobs and career progress.",
+          "Connected: shareholders (returns), the bank (interest and repayment), pubs and supermarkets (good beer, fair prices, reliable delivery), malt and hop suppliers (regular orders, prompt payment).",
+          "External: residents (little noise and traffic), the council and tax authority (compliance, taxes, local jobs)."
         ],
         answer: "Grouping the stakeholders this way shows Quayside what each wants before it decides how much attention each needs."
       },
       traps: [
-        "Treating customers as external: customers have a direct trading relationship, so they are connected stakeholders.",
-        "Thinking shareholders are internal: shareholders own the company but are usually outside its day-to-day running, so they are connected.",
-        "Assuming a person fits only one category: roles overlap, and the same person may be an employee, a customer and a shareholder.",
-        "Calling employees connected because they have contracts of employment: people who work inside the organisation are internal; connected stakeholders are linked to it from outside, by contract or investment.",
-        "Calling a regulator or government connected because it has power over the organisation: power is not a contract; with no trading or investment link they are external."
-      ]
+        { wrong: "Customers are external.", right: "Customers trade directly with the organisation, so they are connected." },
+        { wrong: "Shareholders are internal.", right: "They own the company but are usually outside its daily running, so they are connected." },
+        { wrong: "A person fits only one category.", right: "Roles overlap: one person may be an employee, a customer and a shareholder." },
+        { wrong: "Employees are connected because they have contracts.", right: "People who work inside the organisation are internal; connected groups are linked from outside." },
+        { wrong: "A regulator is connected because it has power.", right: "Power is not a contract; with no trading or investment link it is external." }
+      ],
+      check: {
+        q: "A wholesaler that buys a manufacturer's goods to resell them is which kind of stakeholder of the manufacturer?",
+        options: ["Connected", "Internal", "External"],
+        answer: 0,
+        why: "The wholesaler is a customer, linked to the manufacturer by trade from outside, so it is connected."
+      }
     },
     a2b: {
+      tldr: "Mendelow maps stakeholders by power and interest to decide how much attention each needs: key players get the most.",
+      icon: "target",
       points: [
-        "**Mendelow's matrix** (Aubrey Mendelow, 1991) maps stakeholders on two dimensions: **power** (the ability to influence the organisation's decisions) and **interest** (how far they care about a decision and are likely to act on it).",
-        "**Low power, low interest**: **minimal effort**. Monitor them, but do not spend much time on them.",
-        "**Low power, high interest**: **keep informed**. Explain decisions and listen to them; they can be useful allies and may raise concerns early.",
-        "**High power, low interest**: **keep satisfied**. Meet their needs so that they stay content; if their interest is aroused they may move into the key player group and block plans.",
-        "**High power, high interest**: **key players**. Manage closely: involve them in decisions, consult them and gain their support for any major change.",
-        "Positions are not fixed. They depend on the particular decision, and they change over time: low-power groups can gain power by joining together, by using the media or by winning the support of powerful people.",
-        "Sources of stakeholder power include control of a resource the organisation needs, legal rights (for example to vote, approve or veto), the ability to disrupt operations, expertise and access to people who decide.",
-        "The matrix is used to set priorities, plan communication, and predict who will support or resist a change. It tells you how much attention to give, not how to share out profit.",
-        "Judge each dimension from the stakeholder's side. **Power** asks how much harm it could do (a buyer taking a large share of sales, a lender who can call in a loan). **Interest** asks how much it cares about this relationship or decision: a buyer with many other suppliers to choose from has little interest in any one of them."
+        { h: "Two dimensions", t: "**Mendelow's matrix** maps stakeholders by **power** (ability to influence the organisation's decisions) and **interest** (how much they care about a decision and are likely to act). It sets **how much attention** each gets." },
+        { h: "Key players", t: "**High power, high interest**: manage closely. Involve and consult them, and gain their support for any major change." },
+        { h: "Keep satisfied", t: "**High power, low interest**: meet their needs so they stay content. Take care: if their interest is aroused they may become **key players** and block plans." },
+        { h: "Keep informed", t: "**Low power, high interest**: explain decisions and listen. They can be useful allies and may raise concerns early." },
+        { h: "Minimal effort", t: "**Low power, low interest**: monitor them, but spend little time on them." },
+        { h: "Positions move", t: "A position depends on the **particular decision** and changes over time. Low-power groups gain power by **joining together**, using the **media** or winning **powerful supporters**. External stakeholders such as regulators can have high power." },
+        { h: "Sources of power", t: "Control of a **needed resource**, **legal rights** (to vote, approve or veto), the ability to **disrupt** operations, **expertise** and **access** to decision-makers. Strong feelings alone give interest, not power." },
+        { h: "Judging each axis", t: "**Power**: how much harm could they do (a big buyer, a lender able to call in a loan)? **Interest**: how much do they care? A big buyer that can switch among many suppliers has **little interest** in any one." }
       ],
+      visual: {
+        kind: "matrix", title: "Mendelow's matrix",
+        x: { label: "Interest", low: "Low", high: "High" },
+        y: { label: "Power", low: "Low", high: "High" },
+        cells: {
+          tl: { h: "Keep satisfied", t: "High power, low interest: meet their needs" },
+          tr: { h: "Key players", t: "High power, high interest: involve and consult closely" },
+          bl: { h: "Minimal effort", t: "Low power, low interest: monitor only" },
+          br: { h: "Keep informed", t: "Low power, high interest: explain and listen" }
+        }
+      },
       terms: [
         { t: "Power (Mendelow)", d: "A stakeholder's ability to influence the organisation's objectives, decisions or actions." },
         { t: "Interest (Mendelow)", d: "How strongly a stakeholder cares about a decision and how likely it is to act on it." },
@@ -96,32 +143,50 @@
       example: {
         scenario: "Wexley Bus Company plans to cut evening services. The transport regulator must approve timetable changes. A large pension fund owns 40% of the shares but rarely comments on operations. Regular evening passengers are angry but have no formal say. The company's cleaning contractor is unaffected.",
         steps: [
-          "Regulator: must approve the change and is closely involved. High power, high interest: key player.",
-          "Pension fund: could act through its votes but shows little interest. High power, low interest: keep satisfied.",
-          "Evening passengers: strongly affected but little power. Low power, high interest: keep informed.",
-          "Cleaning contractor: unaffected and with little power. Minimal effort."
+          "Regulator: must approve and is closely involved, so key player.",
+          "Pension fund: could vote but shows little interest, so keep satisfied.",
+          "Evening passengers: strongly affected, little power, so keep informed.",
+          "Cleaning contractor: unaffected and powerless, so minimal effort."
         ],
         answer: "Wexley should work closely with the regulator, reassure the pension fund that the cut supports profitability, explain the change to passengers and simply monitor the contractor."
       },
       traps: [
-        "Thinking low-power stakeholders can always be ignored: they can join together or use the media to gain power.",
-        "Treating a stakeholder's position as permanent: it depends on the decision and can change.",
-        "Confusing 'keep informed' with 'keep satisfied': informed is for high interest and low power; satisfied is for high power and low interest.",
-        "Thinking a big customer must be a key player: a buyer that takes a large share of output has high power, but if it has many alternative suppliers and switches easily, its interest in this one supplier is low, so it is to be kept satisfied.",
-        "Thinking external stakeholders always have low power: a regulator or planning authority can stop a plan outright."
-      ]
+        { wrong: "Low-power stakeholders can always be ignored.", right: "They can join together or use the media to gain power." },
+        { wrong: "A stakeholder's position is permanent.", right: "It depends on the decision and can change over time." },
+        { wrong: "'Keep informed' and 'keep satisfied' are the same.", right: "Informed is for high interest, low power; satisfied is for high power, low interest." },
+        { wrong: "A big customer must be a key player.", right: "It has high power, but if it switches suppliers easily its interest is low: keep it satisfied." },
+        { wrong: "External stakeholders always have low power.", right: "A regulator or planning authority can stop a plan outright." },
+        { wrong: "The matrix shows how to share out profit.", right: "It shows how much attention each group should get." }
+      ],
+      check: {
+        q: "A bank has lent heavily to a firm, can call in the loan and is watching a risky expansion closely. How should the firm treat the bank?",
+        options: ["As a key player", "Keep it informed", "Minimal effort"],
+        answer: 0,
+        why: "Calling in the loan gives the bank high power, and watching closely shows high interest: high on both makes it a key player."
+      }
     },
     a2c: {
+      tldr: "Stakeholder aims often clash over limited resources, so organisations balance them and settle for results each group accepts.",
+      icon: "scale",
       points: [
-        "Because resources are limited, stakeholders' aims often **conflict**: employees want higher pay while shareholders want higher dividends; customers want lower prices while shareholders want higher margins; the local community wants less noise and pollution while the business wants to expand.",
-        "Some aims are **compatible**: satisfied customers and well-treated staff usually support long-term profit for shareholders.",
-        "The **agency problem**: in a company, ownership and control are separated. Directors act as **agents** for shareholders (the **principals**) but may pursue their own interests, such as high pay or empire building.",
-        "The agency problem is reduced by **corporate governance** (independent non-executive directors, audit, disclosure), by **monitoring**, and by **incentives** that link directors' rewards to shareholder value, such as share options.",
-        "The **shareholder view**, associated with Milton Friedman, holds that a company's social responsibility is to make as much profit as it can while keeping to the law and ordinary ethical custom. The **stakeholder view** holds that managers should weigh the interests of all groups affected by the organisation.",
-        "Cyert and March see the organisation as a **coalition** of interest groups whose objectives come from bargaining between them. Rather than maximising one goal, the organisation **satisfices** (Herbert Simon's term): it aims for a result that is acceptable to each group.",
-        "Ways to balance conflicting aims: **prioritise** using Mendelow's matrix; **consult and communicate**; **negotiate a compromise**; set a **primary objective subject to constraints** (for example, profit while meeting safety standards); and deal with demands **in turn** rather than all at once.",
-        "Not-for-profit and public sector bodies face the same conflicts, for example between funders, users, staff and government targets."
+        { h: "Aims that conflict", t: "With limited resources aims **conflict**: staff want **higher pay**, shareholders **higher dividends**; customers want **lower prices**, shareholders **higher margins**; the community wants **less noise and pollution**, the business wants to **expand**." },
+        { h: "Aims that fit", t: "Some aims are **compatible**: satisfied customers and well-treated staff usually support **long-term profit** for shareholders." },
+        { h: "The agency problem", t: "In a company **ownership is separated from control**: directors are **agents** for the shareholders (**principals**) and may pursue their own interests, such as high pay or empire building." },
+        { h: "Aligning directors", t: "Reduce it with **corporate governance** (independent non-executive directors, audit, disclosure), **monitoring**, and **incentives** linking directors' rewards to shareholder value, such as **share options**." },
+        { h: "Shareholder or stakeholder view", t: "**Friedman's shareholder view**: a company's social responsibility is to make as much profit as it can within the law and ethical custom. The **stakeholder view**: managers weigh every affected group, shareholders included." },
+        { h: "Coalition and satisficing", t: "Cyert and March: an organisation is a **coalition** of groups whose objectives come from **bargaining**. It **satisfices** (Simon's term): it seeks a result each group accepts, not the best for any one group." },
+        { h: "Ways to balance", t: "**Prioritise** with Mendelow's matrix; **consult and communicate**; **negotiate a compromise**; set a **primary objective subject to constraints** (profit while meeting safety standards); deal with demands **in turn**." },
+        { h: "Not only businesses", t: "Not-for-profit and public sector bodies face the same conflicts, between funders, users, staff and government targets." }
       ],
+      visual: {
+        kind: "compare", title: "Three views of whose aims count",
+        cols: ["Whose aims count", "Objective"],
+        rows: [
+          { h: "Shareholder view (Friedman)", cells: ["Shareholders, within law and ethical custom", "As much profit as possible"] },
+          { h: "Stakeholder view", cells: ["Every affected group, shareholders included", "Weigh and balance their interests"] },
+          { h: "Coalition (Cyert and March)", cells: ["Groups that bargain with one another", "Satisfice: a result each group accepts"] }
+        ]
+      },
       terms: [
         { t: "Agency problem", d: "The risk that agents (directors) act in their own interests rather than those of the principals (shareholders) they act for." },
         { t: "Satisficing", d: "Aiming for a result that is good enough to satisfy each group, instead of the best possible result for any one group." },
@@ -131,18 +196,25 @@
       example: {
         scenario: "Linden Motors' board proposes a 10% price rise and a pay freeze to restore profit. Dealers warn sales will fall; the workforce threatens action.",
         steps: [
-          "Identify the conflicts: shareholders (profit) against customers and dealers (price) and against employees (pay).",
-          "Map stakeholders on Mendelow's matrix: a strike could halt production, so the workforce is a key player for this decision.",
-          "Look for a compromise: a smaller price rise, a pay rise linked to productivity, and clear explanation to dealers.",
-          "Set the objective as an acceptable profit rather than the maximum, within agreed pay and price limits."
+          "Conflicts: shareholders (profit) against customers and dealers (price) and against employees (pay).",
+          "Mendelow: a strike could halt production, so the workforce is a key player here.",
+          "Compromise: a smaller price rise, pay linked to productivity, a clear explanation to dealers.",
+          "Objective: an acceptable profit, not the maximum, within agreed pay and price limits."
         ],
         answer: "Linden satisfices: it seeks a profit level shareholders will accept while keeping customers and staff on side, which is how most organisations balance stakeholder aims."
       },
       traps: [
-        "Thinking the stakeholder view means ignoring shareholders: shareholders remain a key group whose interests are weighed with the others.",
-        "Calling the shareholders the agents: the directors are the agents; the shareholders are the principals.",
-        "Thinking satisficing means doing poorly: it means reaching a level acceptable to each group, which may still be a good result."
-      ]
+        { wrong: "The stakeholder view ignores shareholders.", right: "Shareholders stay a key group, weighed with the others; no group gets equal votes by right." },
+        { wrong: "The shareholders are the agents.", right: "The directors are the agents; the shareholders are the principals." },
+        { wrong: "Satisficing means doing poorly.", right: "It means a level acceptable to each group, which may still be a good result." },
+        { wrong: "Friedman says serve all stakeholders equally.", right: "Friedman says make as much profit as possible within the law and ethical custom." }
+      ],
+      check: {
+        q: "A hospital's funders want lower costs while its patients want shorter waits. What does this show?",
+        options: ["Stakeholder conflict arises outside business too", "Only profit-seeking firms face conflict", "The patients are the funders' agents"],
+        answer: 0,
+        why: "Public and not-for-profit bodies face clashing stakeholder aims just as companies do; patients are users, not agents."
+      }
     }
   },
   questions: [

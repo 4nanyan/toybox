@@ -60,17 +60,22 @@ This repository is public. Never put personal or sensitive information in it:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
   read around every word); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
-- ACCA exam prep (`acca/`, owner 2026-11-19): the one part of Toybox that is not a language course. It prepares
-  for the ACCA exams (Business and Technology, BT, first), English only (the exams are in English, so no language
-  picker and no other UI language; the rules above about UI languages, words-first and the arcade do not apply to
-  it). It is not in `COURSES` (shared/toybox.js): it stays out of Today, Continue, the Learn grid, the daily goal and
-  the arcade, with one link at the foot of Learn; its parts (`acca-bt-<part>-v1`, `{ mastered }`) and their review
-  schedules travel in the backup by the form of their keys. Its spaced review uses shared/review.js with the group
-  `acca-bt` and runs inside the app. All content is original, written from the syllabus topics: ACCA forbids
-  reproducing its questions and materials, so none is copied or closely paraphrased. Format and rules:
-  acca/tools/FORMAT.md; run `node acca/tools/check_bt.js` and `node acca/tools/test_score.js` after any change to
-  acca/; an item is used only once two reviews have stamped it (`rev: ['solve', 'fact']`). acca/ files share one
-  `?v=` (and `DATA_V` in acca/shared/acca.js for the data files): bump them together.
+- ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a
+  language. It prepares for the ACCA exams (Business and Technology, BT, first). Its content (lessons, questions,
+  the study, review and mock pages) is English only, as the exams are; the words-first and arcade rules do not apply
+  to it (`noArcade`). It is a course in `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the
+  daily goal and streak through `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind
+  `outcomes`, the group `papers`) follow the UI-language rules. Its parts are the syllabus' subject areas in code
+  order (`ACCA_BT_PARTS`, `ACCA_BT_LIVE` in shared/toybox.js; `node acca/tools/check_bt.js` fails if they differ from
+  acca/bt/data/outcomes.js); acca/index.html is its course page and acca/bt/ its level page, both drawn by
+  toybox.js (acca/bt/ adds its own panel on the `toybox:drawn` event). Its review runs in its own study page
+  (`reviewHref`), group `acca`, because review/ cannot ask its kinds of question. Lessons are decks of cards
+  (acca/shared/lesson.js: big idea, points, a picture drawn in the page, flip-card terms, a stepped example, traps,
+  a quick check). All content is original, written from the syllabus topics: ACCA forbids reproducing its questions
+  and materials, so none is copied or closely paraphrased. Format and rules: acca/tools/FORMAT.md; run
+  `node acca/tools/check_bt.js` and `node acca/tools/test_score.js` after any change to acca/; an item is used only
+  once two reviews have stamped it (`rev: ['solve', 'fact']`). acca/ files share one `?v=` (and `DATA_V` in
+  acca/shared/acca.js for the data files): bump them together.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.

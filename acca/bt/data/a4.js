@@ -2,50 +2,79 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a4 = {
   lessons: {
     a4a: {
+      tldr: "Governments aim for growth, low stable inflation, full employment and a sustainable balance of payments, and these aims can clash.",
+      icon: "target",
       points: [
-        "Macroeconomics looks at the whole economy: total output, the general price level, total employment and trade with the rest of the world.",
-        "**Aggregate demand** is total planned spending on the economy's output: consumer spending + investment + government spending + (exports - imports). It is the exam's term; most policy questions turn on whether a measure raises or cuts it.",
-        "Governments usually pursue four main objectives: **economic growth**, **low and stable inflation**, **full employment** (low unemployment) and **a sustainable balance of payments** (no persistent large deficit on the current account).",
-        "**Economic growth** means a rise in real GDP over time: output measured at constant prices, so that price rises are stripped out. Growth raises living standards and tax revenue.",
-        "**Low and stable inflation** is usually defined by a target (often about 2% a year). A small positive rate is preferred to zero because it leaves a margin of safety against deflation.",
-        "**Full employment** does not mean zero unemployment: some people are always between jobs (frictional unemployment), so the aim is the lowest rate that does not push up inflation.",
-        "Objectives can **conflict**. Faster growth and lower unemployment raise demand, which can push up inflation (the short-run trade-off shown by the Phillips curve) and draw in imports, worsening the current account.",
-        "Cutting demand to reduce inflation or a current account deficit usually slows growth and raises unemployment in the short run.",
-        "The **instruments** used to pursue the objectives are fiscal policy (spending and tax), monetary policy (interest rates and money supply), exchange rate policy and supply-side policy (raising productive capacity, e.g. training, deregulation, lower taxes on enterprise).",
-        "Demand-side policies (fiscal and monetary) change aggregate demand (total spending) in the short run; supply-side policies change what the economy can produce in the long run.",
-        "**Judge a measure by its effect on aggregate demand, not by the mood of the scenario**: a measure that raises aggregate demand (tax cuts, more public spending, lower interest rates) tends to raise growth and inflation and cut unemployment; one that cuts it (tax rises, spending cuts, higher rates) does the opposite, even when unemployment is already high."
+        { h: "The whole economy", t: "Macroeconomics looks at **total output**, the **general price level**, **total employment** and **trade** with the rest of the world, not at single markets." },
+        { h: "Aggregate demand", t: "**Aggregate demand** = consumer spending + investment + government spending + (exports − imports). Most policy questions turn on whether a measure **raises or cuts** it." },
+        { h: "Four objectives", t: "Each with its figure: **economic growth** (change in real GDP), **low and stable inflation** (consumer price index), **full employment** (unemployment rate) and a **sustainable balance of payments** (current account balance)." },
+        { h: "Growth means real GDP", t: "Growth is a rise in **real GDP**: output at constant prices, so price rises are stripped out. It raises **living standards** and **tax revenue** without higher tax rates." },
+        { h: "Targets, not zero", t: "Inflation targets are a **small positive rate** (often about 2%), a margin of safety against **deflation**. **Full employment** is not zero unemployment: some people are always **between jobs**; the aim is the lowest rate that does not fuel inflation." },
+        { h: "Objectives conflict", t: "Raising demand to cut unemployment can push up **inflation** (the short-run **Phillips curve**) and draw in **imports**. Cutting demand to curb inflation or a current account deficit slows growth and **raises unemployment**." },
+        { h: "Instruments, not objectives", t: "Tools: **fiscal policy** (spending, tax), **monetary policy** (interest rates, money supply), **exchange rate policy** and **supply-side policy** (training, deregulation, lower taxes on enterprise). Demand-side tools act in the short run; supply-side raises long-run capacity." },
+        { h: "Judge by aggregate demand", t: "Tax cuts, more public spending and lower rates **raise** demand: more growth and inflation, less unemployment. Tax rises, spending cuts and higher rates do the opposite, **even if unemployment is already high**." }
       ],
+      visual: {
+        kind: "flow",
+        title: "A demand boost trades one aim for another",
+        steps: [
+          { h: "Tax cut or rate cut", t: "Households and firms have more to spend." },
+          { h: "Aggregate demand rises", t: "Total spending on the economy's output grows." },
+          { h: "Growth up, unemployment down", t: "Firms produce more and hire more workers." },
+          { h: "Inflation rises", t: "Near full capacity, prices are bid up faster." },
+          { h: "Current account worsens", t: "Part of the extra spending goes on imports." }
+        ]
+      },
       terms: [
         { t: "Aggregate demand", d: "Total planned spending on a country's output: consumption, investment, government spending and net exports." },
         { t: "Gross domestic product (GDP)", d: "The total value of goods and services produced within a country in a period." },
         { t: "Real GDP", d: "GDP measured at constant prices, so that changes show changes in output rather than in prices." },
+        { t: "Sustainable balance of payments", d: "No persistent large deficit on the current account." },
         { t: "Phillips curve", d: "The observed short-run relationship in which lower unemployment goes with higher inflation." },
         { t: "Supply-side policy", d: "Policy that raises the productive capacity of the economy, such as training, competition and incentives to work and invest." }
       ],
       example: {
         scenario: "The government of a made-up country cuts income tax to bring down unemployment of 8%. Two years later unemployment is 4%, inflation has risen from 2% to 5% and imports have grown faster than exports.",
-        steps: ["The tax cut raised disposable income and spending, so firms hired more workers.", "As spending approached the economy's capacity, prices rose faster.", "Part of the extra spending went on imported goods."],
+        steps: ["The tax cut raised spending, so firms hired more workers.", "Near full capacity, prices rose faster.", "Part of the extra spending went on imports."],
         answer: "Progress on employment and growth came at the cost of the inflation and balance of payments objectives: a typical policy conflict."
       },
       traps: [
-        "Thinking a growth figure in money terms proves output has grown: nominal GDP can rise purely because prices rose.",
-        "Treating interest rates or tax rates as objectives: they are instruments used to reach the objectives.",
-        "Assuming full employment means nobody is unemployed: frictional unemployment always remains.",
-        "Ruling out 'unemployment rises' because the scenario says unemployment is already high: a measure that cuts aggregate demand makes it higher still, whatever the government's reason for it."
-      ]
+        { wrong: "A rise in money GDP proves output grew.", right: "Nominal GDP can rise purely because prices rose; growth is measured in real GDP." },
+        { wrong: "Interest rates and tax rates are objectives.", right: "They are instruments used to reach the objectives." },
+        { wrong: "Full employment means nobody is unemployed.", right: "Frictional unemployment always remains." },
+        { wrong: "Faster growth always helps every objective.", right: "Growth that outruns capacity can push up inflation and imports." },
+        { wrong: "Unemployment is already high, so a demand cut cannot raise it.", right: "A measure that cuts aggregate demand raises unemployment further, whatever the government's reason for it." }
+      ],
+      check: {
+        q: "A government spends more on roads and schools, with taxes unchanged. What happens to aggregate demand?",
+        options: ["It rises", "It falls", "It does not change"],
+        answer: 0,
+        why: "Government spending is part of aggregate demand, so more of it raises total spending."
+      }
     },
     a4b: {
+      tldr: "Activity rises and falls around its trend in a cycle of recession, depression, recovery and boom, and each phase hits firms differently.",
+      icon: "cycle",
       points: [
-        "The **business cycle** (trade cycle) is the regular pattern of rises and falls in economic activity around the long-run growth trend.",
-        "A common order of phases is **recession**, **depression**, **recovery** and **boom**, after which the cycle turns down again.",
-        "**Recession**: output, spending and confidence fall. A common working definition is two consecutive quarters of falling real GDP. Firms see falling sales, spare capacity, stock build-ups, late payment by customers and more business failures.",
-        "**Depression**: a deep and prolonged trough with high unemployment, very low business confidence, low investment and many failures.",
-        "**Recovery**: output starts to rise, confidence returns, firms restock, bring idle capacity back into use and begin hiring again.",
-        "**Boom**: demand is high and capacity is stretched. Shortages of skilled labour and materials push up wages and prices, so inflation rises; profits are high but costs climb.",
-        "Businesses selling luxuries, durables and capital goods are hit hardest in a recession; sellers of basic necessities and discount ranges are hit least and may even gain.",
-        "Investment swings more than consumption because firms invest to meet the growth in demand, not its level (the **accelerator** principle): a slowdown in the growth of sales can cut investment sharply.",
-        "**Automatic stabilisers** soften the cycle without new decisions: in a recession tax receipts fall and benefit payments rise, supporting demand; in a boom the opposite happens."
+        { h: "What the cycle is", t: "The **business cycle** (trade cycle) is the recurring rise and fall of activity around the **long-run growth trend**. Usual order from a downturn: **recession**, **depression**, **recovery**, **boom**, then down again." },
+        { h: "Recession", t: "Output, spending and confidence fall; a working definition is **two consecutive quarters of falling real GDP**. Firms face falling sales, **spare capacity**, stock build-ups, **late-paying customers** and more failures." },
+        { h: "Depression", t: "A **deeper, longer trough** than a recession: high unemployment, very low confidence and investment, and many business failures." },
+        { h: "Recovery", t: "Output starts rising and **confidence returns**. Firms **restock**, bring **idle capacity** back into use and begin **hiring** again." },
+        { h: "Boom", t: "Demand is high and **capacity is stretched**. Shortages of **skilled labour** and materials push up wages and prices, so **inflation rises**; profits are high but costs climb." },
+        { h: "Who is hit hardest", t: "**Luxuries, durables and capital goods** fall most in a recession, because buyers can put them off. Sellers of **necessities** and **discount ranges** are hit least and may even gain." },
+        { h: "The accelerator", t: "Investment swings more than consumption because firms invest to meet the **growth** of demand, not its level. Slower sales growth can cut investment sharply, even while sales still rise." },
+        { h: "Automatic stabilisers", t: "With no new decisions, in a recession **tax receipts fall** and **benefit payments rise**, supporting demand; in a boom the opposite happens, cooling it." }
       ],
+      visual: {
+        kind: "cycle",
+        title: "The business cycle",
+        steps: [
+          { h: "Recession", t: "Output and confidence fall; spare capacity and bad debts grow." },
+          { h: "Depression", t: "Deep, long trough: high unemployment, very little investment." },
+          { h: "Recovery", t: "Confidence returns; firms restock, reuse idle capacity and hire." },
+          { h: "Boom", t: "Capacity stretched; labour shortages push up wages and prices." }
+        ]
+      },
       terms: [
         { t: "Business cycle", d: "The recurring pattern of expansion and contraction in economic activity over time." },
         { t: "Recession", d: "A phase of falling output, commonly taken as two consecutive quarters of falling real GDP." },
@@ -54,28 +83,47 @@
       ],
       example: {
         scenario: "A made-up kitchen maker sells high-end fitted kitchens. Real GDP has fallen for two quarters, unemployment is rising and customers are cancelling orders.",
-        steps: ["Two quarters of falling real GDP point to recession.", "Fitted kitchens are a costly, postponable purchase, so demand falls more than average.", "The firm faces spare capacity and a risk of bad debts from trade customers."],
+        steps: ["Two quarters of falling real GDP: recession.", "Fitted kitchens can be put off, so demand falls more than average.", "Spare capacity and bad debts from trade customers follow."],
         answer: "The firm should conserve cash, tighten credit control and avoid large new investment until signs of recovery appear."
       },
       traps: [
-        "Placing rising inflation and labour shortages in recovery: these are signs of a boom, when capacity is stretched.",
-        "Thinking every business suffers equally in a recession: sellers of necessities and low-price ranges are far less affected.",
-        "Confusing recession and depression: a depression is a deeper, longer trough."
-      ]
+        { wrong: "Rising inflation and labour shortages mean recovery.", right: "They are signs of a boom, when capacity is stretched." },
+        { wrong: "Every business suffers equally in a recession.", right: "Sellers of necessities and low-price ranges are far less affected." },
+        { wrong: "A recession and a depression are the same.", right: "A depression is a deeper, longer trough." },
+        { wrong: "Tax receipts rise in a recession as more people claim benefits.", right: "Tax receipts fall as incomes and profits drop, while benefit payments rise." },
+        { wrong: "Big swings in investment are the multiplier at work.", right: "Investment following the growth of demand is the accelerator." }
+      ],
+      check: {
+        q: "In the usual order of the business cycle, which phase follows a boom?",
+        options: ["Recession", "Recovery", "Depression"],
+        answer: 0,
+        why: "After a boom the cycle turns down: recession, then depression, recovery and boom again."
+      }
     },
     a4c: {
+      tldr: "Fiscal policy uses government spending, tax and borrowing to raise or cut aggregate demand, with knock-on effects for households and firms.",
+      icon: "coins",
       points: [
-        "**Fiscal policy** is the government's use of public spending, taxation and borrowing to influence the economy.",
-        "A **budget deficit** arises when government spending in a year exceeds its revenue; the gap is met by borrowing. A **budget surplus** is the reverse. The national debt is the total built up from past deficits.",
-        "**Expansionary** fiscal policy (higher spending or lower taxes) raises aggregate demand, output and employment. **Contractionary** policy (lower spending or higher taxes) cuts aggregate demand, which restrains inflation but slows growth and raises unemployment.",
-        "**Raising direct taxes** (income tax, corporation tax) cuts disposable income and profits, so aggregate demand falls: growth slows, inflation pressure eases and unemployment rises. This holds even when unemployment is already high, for example when a government raises taxes to cut its budget deficit.",
-        "**The multiplier**: an injection of spending raises national income by more than the injection, because each round of spending becomes someone else's income. Multiplier = 1 / (1 - MPC), or 1 / (total marginal propensity to withdraw: save + tax + import).",
-        "The larger the leakages (saving, tax, imports) from each round, the smaller the multiplier.",
-        "**Direct taxes** are levied on income and wealth and paid by the person taxed (income tax, corporation tax, capital gains tax, inheritance tax). **Indirect taxes** are levied on spending and collected through sellers (VAT, excise duties on fuel, alcohol and tobacco).",
-        "A **progressive** tax takes a rising proportion of income as income rises (income tax with higher-rate bands). A **proportional** tax takes the same proportion at every income. A **regressive** tax takes a falling proportion as income rises, so it bears hardest on low earners (a flat charge per person; indirect taxes on basics are regressive in effect).",
-        "Heavy government borrowing may push up interest rates and reduce private investment: this is called **crowding out**.",
-        "For business: tax changes alter disposable income and so demand, indirect tax rises can be passed on as higher prices (cutting sales volume) or absorbed (cutting margins), and government contracts are a major source of demand for some sectors."
+        { h: "What it is", t: "**Fiscal policy** is the government's use of **public spending, taxation and borrowing** to influence the economy." },
+        { h: "Deficit, surplus, debt", t: "**Budget deficit**: spending exceeds revenue in a year, met by borrowing. **Budget surplus**: the reverse. The **national debt** is the total built up from past deficits." },
+        { h: "Expansionary or contractionary", t: "**Expansionary** (more spending, lower taxes) raises aggregate demand, output and jobs. **Contractionary** (less spending, higher taxes) cuts aggregate demand: it restrains inflation but slows growth and **raises unemployment**, even when unemployment is already high." },
+        { h: "The multiplier", t: "Each round of spending becomes someone else's income, so national income rises by **more than the injection**. Multiplier = 1 ÷ (1 − MPC), or 1 ÷ (marginal propensities to save + tax + import)." },
+        { h: "Leakages shrink it", t: "The bigger the **leakages** from each round (saving, tax, imports), the **smaller** the multiplier. A fall in the propensity to save or import makes it **larger**." },
+        { h: "Direct and indirect taxes", t: "**Direct** taxes fall on income and wealth, paid by the person taxed (income, corporation, capital gains, inheritance tax). **Indirect** taxes fall on spending, collected through sellers (**VAT**, excise duties on fuel, alcohol, tobacco)." },
+        { h: "Progressive to regressive", t: "**Progressive**: a rising proportion of income as income rises (higher-rate bands). **Proportional**: the same proportion at every income. **Regressive**: a falling proportion, hardest on low earners (a flat charge per adult; indirect taxes on basics)." },
+        { h: "Borrowing and business", t: "Heavy borrowing may raise interest rates and **crowd out** private investment. Indirect tax rises are **passed on** (fewer sales) or **absorbed** (thinner margins). Government contracts are major demand for some sectors." }
       ],
+      visual: {
+        kind: "flow",
+        title: "A tax rise works through demand",
+        steps: [
+          { h: "Tax rise or spending cut", t: "For example, income tax goes up to cut the deficit." },
+          { h: "Spending power falls", t: "Disposable income and profits shrink." },
+          { h: "Aggregate demand falls", t: "Households and firms spend less." },
+          { h: "Growth slows, unemployment rises", t: "Firms sell less and need fewer workers." },
+          { h: "Inflation eases, deficit narrows", t: "Less pressure on prices; more revenue or less spending." }
+        ]
+      },
       terms: [
         { t: "Budget deficit", d: "The amount by which government spending exceeds government revenue in a year." },
         { t: "Marginal propensity to consume (MPC)", d: "The share of each extra unit of income that is spent." },
@@ -84,28 +132,46 @@
       ],
       example: {
         scenario: "A government spends an extra $10 billion on roads. Households spend 0.8 of each extra unit of income.",
-        steps: ["Multiplier = 1 / (1 - 0.8) = 1 / 0.2 = 5.", "Final rise in national income = $10 billion x 5 = $50 billion."],
+        steps: ["Multiplier = 1 ÷ (1 − 0.8) = 1 ÷ 0.2 = 5.", "Rise in national income = $10 billion × 5 = $50 billion."],
         answer: "National income rises by $50 billion, five times the injection."
       },
       traps: [
-        "Thinking a tax rise cannot raise unemployment because unemployment is already high: the tax rise cuts aggregate demand, so unemployment rises further; the government has simply put another objective (a smaller deficit, lower inflation) first.",
-        "Calling VAT a direct tax because the business pays it over: it is an indirect tax on spending, borne mostly by the customer.",
-        "Thinking a regressive tax means lower earners pay a larger amount: it means they pay a larger proportion of their income.",
-        "Confusing the deficit (one year's shortfall) with the national debt (the total stock of borrowing)."
-      ]
+        { wrong: "A tax rise cannot raise unemployment that is already high.", right: "It cuts aggregate demand, so unemployment rises further; the government has put another aim (a smaller deficit, lower inflation) first." },
+        { wrong: "VAT is a direct tax because the business pays it over.", right: "It is an indirect tax on spending, borne mostly by the customer." },
+        { wrong: "Regressive means low earners pay a larger amount.", right: "It means they pay a larger proportion of their income." },
+        { wrong: "The deficit and the national debt are the same.", right: "The deficit is one year's shortfall; the debt is the total stock of borrowing." }
+      ],
+      check: {
+        q: "Which best describes the national debt?",
+        options: ["One year's gap between spending and revenue", "The total of past government borrowing still owed", "Tax revenue minus public spending"],
+        answer: 1,
+        why: "The debt is the stock built up from past deficits; a deficit is one year's shortfall."
+      }
     },
     a4d: {
+      tldr: "Monetary policy, usually run by an independent central bank, steers inflation through interest rates and the supply of money.",
+      icon: "money",
       points: [
-        "**Monetary policy** controls the money supply and the price of money (interest rates). In most economies it is run by the **central bank**, often independent of government and given an inflation target.",
-        "The central bank sets a short-term official (base) interest rate, which feeds through to the rates banks charge and pay.",
-        "**Higher interest rates** make borrowing dearer and saving more rewarding, cut consumer spending (especially on credit-financed goods and housing), reduce business investment, tend to make the currency **appreciate** (foreign funds flow in) and so reduce inflation. Lower rates work the other way.",
-        "Firms with variable-rate debt face higher interest costs when rates rise; sellers of houses, cars and durables see demand fall.",
-        "**Open market operations**: buying government bonds puts money into the banking system (expansionary); selling bonds takes money out (contractionary).",
-        "**Quantitative easing (QE)**: the central bank creates new money electronically to buy financial assets, mainly government bonds. It is used when interest rates are already close to zero, to lower long-term interest rates and raise the money supply and spending.",
-        "Other central bank roles: issuing notes and coins, banker to the government, lender of last resort to commercial banks, managing foreign currency reserves and supervising the stability of the financial system.",
-        "Monetary policy works with time lags (often a year or more), so decisions are based on forecasts of inflation, not today's figure.",
-        "An independent central bank is thought more **credible**: it can raise rates when needed without short-term political pressure, so inflation expectations stay low."
+        { h: "Who runs it", t: "**Monetary policy** controls the **money supply** and **interest rates**. A **central bank** usually runs it, often **independent** of government and given an **inflation target**." },
+        { h: "The base rate", t: "The central bank sets a short-term official **base rate**, which feeds through to the rates banks charge borrowers and pay savers." },
+        { h: "Higher rates", t: "Borrowing costs more and saving pays more, so **consumer spending** (above all on credit and housing) and **investment** fall, and the currency tends to **appreciate**. Firms with **variable-rate debt** pay more. Lower rates work the other way." },
+        { h: "Money supply tools", t: "**Open market operations**: buying government bonds adds money (expansionary); selling them removes it (contractionary). Raising the **reserves banks must hold** is also contractionary." },
+        { h: "Quantitative easing", t: "When rates are **near zero**, the central bank **creates money** electronically to buy financial assets, mainly government bonds, lowering long-term rates and raising money supply and spending." },
+        { h: "Other central bank roles", t: "Issuing notes and coins, **banker to the government**, **lender of last resort** to commercial banks, managing foreign currency **reserves** and guarding the stability of the financial system." },
+        { h: "Lags and forecasts", t: "A rate change takes **a year or more** to work fully, so decisions follow the **forecast** of inflation, not today's figure." },
+        { h: "Why independence", t: "An independent central bank is more **credible**: it can raise rates without short-term political pressure, so **inflation expectations** stay low." }
       ],
+      visual: {
+        kind: "flow",
+        title: "A rate rise pulls inflation down",
+        steps: [
+          { h: "Base rate rises", t: "The central bank lifts its official rate." },
+          { h: "Borrowing dearer, saving rewarded", t: "Mortgage and loan repayments go up." },
+          { h: "Spending and investment fall", t: "Credit-bought goods, housing and projects suffer most." },
+          { h: "Currency appreciates", t: "Foreign funds flow in; import prices fall." },
+          { h: "Inflation eases", t: "Over a year or more, back towards the target." }
+        ]
+      },
       terms: [
         { t: "Central bank", d: "The institution that issues a country's currency and conducts its monetary policy." },
         { t: "Base rate", d: "The official short-term interest rate set by the central bank." },
@@ -114,30 +180,46 @@
       ],
       example: {
         scenario: "Inflation is forecast at 4% against a 2% target. The central bank raises its base rate from 3% to 4%.",
-        steps: ["Mortgage and loan repayments rise, leaving households less to spend.", "Firms delay investment financed by borrowing.", "Higher returns attract foreign funds, so the currency appreciates and import prices fall."],
+        steps: ["Households pay more on mortgages and loans, so spend less.", "Firms delay borrowed-for investment.", "Foreign funds flow in, the currency appreciates and import prices fall."],
         answer: "Demand and import prices both ease, pulling inflation back towards the target over the following year or two."
       },
       traps: [
-        "Thinking QE means the government prints money to pay its bills directly: the central bank buys existing financial assets from the markets.",
-        "Thinking higher interest rates weaken a currency: other things equal, they attract foreign funds and strengthen it.",
-        "Confusing monetary policy (central bank, interest rates) with fiscal policy (government, tax and spending)."
-      ]
+        { wrong: "QE means the government prints money to pay its bills.", right: "The central bank buys existing financial assets from the markets with new money." },
+        { wrong: "Higher interest rates weaken a currency.", right: "Other things equal, they attract foreign funds and strengthen it." },
+        { wrong: "Monetary and fiscal policy are the same thing.", right: "Monetary: central bank, interest rates and money. Fiscal: government, tax and spending." },
+        { wrong: "Inflation is on target today, so rates can stay put.", right: "Because of lags, the bank acts on the forecast: if inflation is forecast to rise, it raises rates now." }
+      ],
+      check: {
+        q: "Who usually sets a country's official base rate?",
+        options: ["The central bank", "The finance ministry", "The commercial banks"],
+        answer: 0,
+        why: "Setting the base rate is the central bank's main monetary policy tool."
+      }
     },
     a4e: {
+      tldr: "Inflation and unemployment each have several causes, and each creates costs, winners and losers for households and firms.",
+      icon: "chart",
       points: [
-        "**Inflation** is a sustained rise in the general price level, usually measured by the annual change in a consumer price index.",
-        "**Demand-pull inflation**: aggregate demand grows faster than the economy's capacity to produce, so prices are bid up (typical of a boom).",
-        "**Cost-push inflation**: rising costs of production, such as wages, energy, raw materials or dearer imports after a currency fall, push prices up even without excess demand.",
-        "**Expectations** keep inflation going: workers expecting higher prices demand higher wages, and firms raise prices to match (a wage-price spiral).",
-        "Costs of inflation: **menu costs** (changing prices and price lists), **shoe-leather costs** (time spent managing cash), uncertainty that discourages investment, loss of international competitiveness, and redistribution: savers, lenders and those on fixed incomes lose while borrowers gain.",
-        "**Who gains and who loses from unexpected inflation**: borrowers gain (the real value of their debt falls), and so does a government with large debts; lenders and savers on fixed returns lose; people on fixed incomes (pensions or salaries not linked to prices) lose; owners of assets whose prices rise with inflation, such as property, tend to keep their real wealth.",
-        "**Deflation** is a sustained fall in the general price level. Consumers may delay purchases expecting lower prices, the real burden of debt rises and firms cut output. **Disinflation** is only a fall in the rate of inflation.",
-        "**Stagflation** is high inflation together with stagnant output and high unemployment, often caused by a cost shock such as a sharp rise in oil prices.",
-        "Unemployment rate = unemployed people seeking work / labour force (employed + unemployed) x 100.",
-        "Kinds of unemployment: **frictional** (people between jobs, searching; short and always present), **structural** (an industry declines or technology changes for good, so skills or location no longer match the jobs; technological unemployment is one form), **cyclical** or demand-deficient (too little aggregate demand in a recession; the jobs return in the recovery) and **seasonal** (work that depends on the time of year, such as tourism, farming or retail at holidays).",
-        "To tell them apart, ask: will the job come back? Next season: seasonal. When the economy recovers: cyclical. Never, because the industry or skill is gone: structural. The person is simply between two jobs: frictional.",
-        "Remedies follow the cause: better job information for frictional; retraining and help to relocate for structural; raising demand (fiscal or monetary) for cyclical. Costs of unemployment: lost output, lower tax revenue, higher benefit spending, and social costs such as poverty and loss of skills."
+        { h: "Inflation and its cousins", t: "**Inflation** is a sustained rise in the **general price level**, measured by the annual change in a **consumer price index**. **Deflation** is a sustained fall; **disinflation** is only a slower rate of rise." },
+        { h: "Demand-pull and cost-push", t: "**Demand-pull**: aggregate demand outgrows capacity and bids prices up (a boom). **Cost-push**: dearer wages, energy, materials or imports (after a currency fall) push prices up without excess demand." },
+        { h: "Spirals and stagflation", t: "Expected price rises bring wage claims, then matching price rises: a **wage-price spiral**. **Stagflation** is high inflation with stagnant output and high unemployment, often after a cost shock such as dearer **oil**." },
+        { h: "Costs of inflation", t: "**Menu costs** (changing prices and price lists), **shoe-leather costs** (time spent managing cash), uncertainty that deters **investment**, and lost international **competitiveness**." },
+        { h: "Winners and losers", t: "Unexpected inflation helps **borrowers** and governments with large debts, as real debt falls. **Savers, lenders** and people on **fixed incomes** lose. Owners of assets such as **property** tend to keep their real wealth." },
+        { h: "Why deflation hurts", t: "Buyers **delay purchases** expecting lower prices, the **real burden of debt rises** and firms cut output." },
+        { h: "Unemployment rate and costs", t: "Rate = unemployed people seeking work ÷ **labour force** (employed + unemployed) × 100. Costs: lost **output**, lower **tax revenue**, higher **benefit spending**, poverty and lost skills." },
+        { h: "Name the kind", t: "Ask when the job comes back. Next season: **seasonal**. When the economy recovers: **cyclical** (demand-deficient). Never, the industry or skill is gone: **structural** (technological is one form). Simply between jobs: **frictional**." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Kinds of unemployment",
+        cols: ["Cause", "Job comes back?", "Remedy"],
+        rows: [
+          { h: "Frictional", cells: ["Between jobs, searching", "Yes, soon", "Better job information"] },
+          { h: "Structural", cells: ["Industry or skill gone for good", "Never", "Retraining and help to relocate"] },
+          { h: "Cyclical", cells: ["Too little demand in a recession", "When the economy recovers", "Raise demand: fiscal or monetary"] },
+          { h: "Seasonal", cells: ["Work depends on time of year", "Next season", "Other work off-season"] }
+        ]
+      },
       terms: [
         { t: "Demand-pull inflation", d: "Inflation caused by aggregate demand exceeding the economy's capacity to supply." },
         { t: "Cost-push inflation", d: "Inflation caused by rising costs of production passed on in prices." },
@@ -147,31 +229,48 @@
       ],
       example: {
         scenario: "A made-up town's shipyard closes after orders move overseas. Its welders cannot find work locally, while software firms in a distant city cannot fill vacancies.",
-        steps: ["The jobs lost are not coming back when the economy picks up.", "The workers' skills and location do not match the vacancies."],
+        steps: ["The lost jobs will not return when the economy picks up.", "The welders' skills and location do not match the vacancies."],
         answer: "This is structural unemployment; retraining and help with relocation fit it better than a general boost to demand."
       },
       traps: [
-        "Treating disinflation as deflation: prices still rise during disinflation, only more slowly.",
-        "Thinking borrowers lose from unexpected inflation: the real value of what they owe falls, so they gain.",
-        "Dividing the unemployed by the whole population: the rate uses the labour force only.",
-        "Calling job losses in a recession structural: if the jobs return when demand recovers, the unemployment is cyclical; it is structural only when the industry or skill is gone for good.",
-        "Thinking everyone loses from inflation: borrowers and debtor governments gain, while savers, lenders and people on fixed incomes lose."
-      ]
+        { wrong: "Disinflation is the same as deflation.", right: "Under disinflation prices still rise, only more slowly." },
+        { wrong: "Borrowers lose from unexpected inflation.", right: "The real value of what they owe falls, so they gain." },
+        { wrong: "Unemployment rate = unemployed ÷ whole population.", right: "The rate divides by the labour force only." },
+        { wrong: "Job losses in a recession are structural.", right: "If the jobs return when demand recovers, it is cyclical; structural means the industry or skill is gone for good." },
+        { wrong: "Everyone loses from inflation.", right: "Borrowers and debtor governments gain; savers, lenders and people on fixed incomes lose." }
+      ],
+      check: {
+        q: "A country's consumer price index falls steadily for two years. What is this called?",
+        options: ["Deflation", "Disinflation", "Stagflation"],
+        answer: 0,
+        why: "A sustained fall in the general price level is deflation; disinflation is prices rising more slowly."
+      }
     },
     a4f: {
+      tldr: "The balance of payments records a country's dealings with the world; exchange rate moves change what exporters earn and importers pay.",
+      icon: "globe",
       points: [
-        "The **balance of payments** records all transactions between residents of a country and the rest of the world over a period. Under the international (IMF) framework it has three parts: the current account, the capital account and the financial account. Some older texts call the investment flows the capital account; questions here use the three-part framework.",
-        "**Current account**: trade in goods (visible trade), trade in services (invisible trade, e.g. tourism, banking, insurance, shipping), primary income (wages, interest, profits and dividends from abroad) and secondary income (current transfers such as foreign aid and money sent home by workers).",
-        "**Capital account**: capital transfers (such as debt forgiveness) and the purchase or sale of non-produced, non-financial assets (such as land for an embassy). It is usually small.",
-        "**Financial account**: flows of investment, including foreign direct investment (buying or building factories and companies abroad), portfolio investment (shares and bonds), loans and deposits, and changes in official reserves.",
-        "Overall the accounts balance (apart from errors and omissions): a current account deficit must be matched by a net surplus on the capital and financial accounts, meaning the country borrows or sells assets to pay for it.",
-        "A **floating** exchange rate is set by supply of and demand for the currency in the foreign exchange market. A **fixed** rate is held by the central bank buying or selling the currency from its reserves and setting interest rates; a **managed float** mixes the two.",
-        "Fixed rates give certainty for trade and pricing but tie up reserves and interest rate policy; floating rates adjust by themselves to trade imbalances but create exchange risk for business.",
-        "**Appreciation** (home currency buys more foreign currency): exports become dearer to foreign buyers and imports cheaper at home. Exporters lose competitiveness; importers and firms buying foreign materials gain; inflation pressure eases.",
-        "**Depreciation**: exports become cheaper abroad and imports dearer at home. Exporters gain competitiveness; importers face higher costs; imported cost-push inflation may follow.",
-        "Under a fixed rate, a deliberate cut in the official value of the currency is a **devaluation** and a rise is a **revaluation**; depreciation and appreciation are the terms for market movements under a floating rate.",
-        "Conversion: amount in currency B = amount in currency A x (units of B per unit of A). If 1 euro = 1.25 dollars, a $50,000 invoice costs 50,000 / 1.25 = 40,000 euros."
+        { h: "Three accounts", t: "The **balance of payments** records all transactions between residents and the rest of the world. IMF framework: **current**, **capital** and **financial** accounts (older texts call investment flows the capital account)." },
+        { h: "Current account", t: "Trade in **goods** (visible) and **services** (invisible: tourism, banking, insurance, shipping), **primary income** (wages, interest, profits, dividends from abroad) and **secondary income** (transfers such as aid and money sent home)." },
+        { h: "Capital and financial", t: "**Capital account**, usually small: capital transfers (debt forgiveness) and non-produced assets (land for an embassy). **Financial account**: **direct investment** (factories, firms abroad), portfolio investment (shares, bonds), loans, deposits, reserves." },
+        { h: "It always balances", t: "Ignoring errors and omissions, a **current account deficit** is matched by a **net surplus** on the capital and financial accounts: the country borrows or sells assets to pay for it." },
+        { h: "Floating, fixed, managed", t: "**Floating**: set by supply and demand in the currency market. **Fixed**: the central bank **buys or sells its currency** from reserves and sets interest rates to hold it. **Managed float**: a mix." },
+        { h: "Fixed or floating?", t: "Fixed rates give **certainty** for prices and contracts and less spent on hedging, but tie up **reserves** and **interest rate policy**. Floating rates adjust to trade imbalances by themselves but create **exchange risk**." },
+        { h: "Naming the moves", t: "Market moves under a floating rate: **appreciation** (up) and **depreciation** (down). Deliberate official changes under a fixed rate: **revaluation** (up) and **devaluation** (down)." },
+        { h: "Converting", t: "Amount in B = amount in A × (units of B per unit of A). At 1 euro = 1.25 dollars, a $50,000 invoice costs 50,000 ÷ 1.25 = **40,000 euros**." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Strong or weak currency: who gains",
+        cols: ["Appreciation", "Depreciation"],
+        rows: [
+          { h: "Exports abroad", cells: ["Dearer for foreign buyers", "Cheaper for foreign buyers"] },
+          { h: "Imports at home", cells: ["Cheaper", "Dearer"] },
+          { h: "Exporters", cells: ["Lose competitiveness", "Gain competitiveness"] },
+          { h: "Importers, foreign materials", cells: ["Gain: lower costs", "Lose: higher costs"] },
+          { h: "Inflation", cells: ["Pressure eases", "Imported cost-push may follow"] }
+        ]
+      },
       terms: [
         { t: "Current account", d: "The part of the balance of payments recording trade in goods and services, income flows and current transfers." },
         { t: "Financial account", d: "The part of the balance of payments recording flows of direct, portfolio and other investment and of reserves." },
@@ -181,28 +280,46 @@
       ],
       example: {
         scenario: "A made-up exporter sells machines priced at 100,000 euros each to a buyer in the USA. The euro rises from $1.10 to $1.20.",
-        steps: ["Before: the buyer pays 100,000 x 1.10 = $110,000.", "After: the buyer pays 100,000 x 1.20 = $120,000.", "The same machine is now dearer to the American buyer."],
+        steps: ["Before: the buyer pays 100,000 × 1.10 = $110,000.", "After: the buyer pays 100,000 × 1.20 = $120,000.", "The same machine now costs the buyer more."],
         answer: "The euro's appreciation makes the exporter less competitive unless it cuts its euro price and accepts a lower margin."
       },
       traps: [
-        "Putting foreign direct investment in the current account: it is a financial account flow; only the dividends and profits it earns later are current account income.",
-        "Thinking a strong currency always helps business: it hurts exporters and firms competing with imports.",
-        "Thinking a current account deficit means the balance of payments does not balance: the financial account finances it."
-      ]
+        { wrong: "Foreign direct investment goes in the current account.", right: "It is a financial account flow; only the dividends and profits it later earns are current account income." },
+        { wrong: "A strong currency always helps business.", right: "It hurts exporters and firms competing with imports." },
+        { wrong: "A current account deficit means the accounts do not balance.", right: "The capital and financial accounts finance it." },
+        { wrong: "A market fall in a floating currency is a devaluation.", right: "That is depreciation; devaluation is a deliberate official cut under a fixed rate." }
+      ],
+      check: {
+        q: "Foreign tourists spend money in a country's hotels. Where is this recorded?",
+        options: ["Current account", "Capital account", "Financial account"],
+        answer: 0,
+        why: "Tourism is trade in services (invisible trade), part of the current account."
+      }
     },
     a4g: {
+      tldr: "Countries gain by specialising on comparative advantage and trading; governments may protect home firms or join trading blocs.",
+      icon: "handshake",
       points: [
-        "**Absolute advantage**: a country can produce a good using fewer resources than another. **Comparative advantage**: a country can produce a good at a lower **opportunity cost** (less of other goods given up) than another.",
-        "According to **David Ricardo's** theory of comparative advantage, if each country specialises in the goods where it has a comparative advantage and trades, total world output rises, even if one country has an absolute advantage in everything.",
-        "Benefits of free trade: higher total output, lower prices and wider choice for consumers, economies of scale from larger markets, and more competition that spurs efficiency.",
-        "**Protectionism** restricts imports to shield domestic producers. Arguments for it: protecting infant industries, protecting jobs in declining industries, preventing **dumping** (selling exports below cost or below the home price), national security, and correcting a trade deficit.",
-        "**Tariff**: a tax on imports that raises their price. **Quota**: a physical limit on the quantity imported. **Embargo**: a total ban on trade in a good or with a country. Other barriers: subsidies to home producers and non-tariff barriers such as complex standards, licensing and customs red tape.",
-        "Costs of protection: higher prices and less choice for consumers, dearer imported inputs for firms, less pressure to be efficient, and the risk of retaliation by other countries.",
-        "**Free trade area**: members remove barriers between themselves but each keeps its own tariffs on non-members (rules of origin stop goods being routed through the lowest-tariff member).",
-        "**Customs union**: a free trade area plus a **common external tariff** on goods from outside.",
-        "**Single (common) market**: a customs union plus free movement of labour and capital and common rules and standards. An **economic union** goes further with common economic policies and possibly a single currency.",
-        "The **World Trade Organization (WTO)** promotes freer trade through negotiated agreements and settles trade disputes between members."
+        { h: "Absolute vs comparative", t: "**Absolute advantage**: making a good with **fewer resources** than another country. **Comparative advantage**: making it at a lower **opportunity cost** (less of other goods given up)." },
+        { h: "Ricardo's insight", t: "According to **David Ricardo**, if each country specialises where it has a comparative advantage and trades, **total world output rises**, even when one country has an absolute advantage in everything." },
+        { h: "Gains from free trade", t: "Higher total output, **lower prices** and wider **choice** for consumers, **economies of scale** from larger markets, and more **competition** that spurs efficiency." },
+        { h: "Why protect", t: "**Protectionism** shields home producers. Arguments: **infant industries**, jobs in declining industries, countering **dumping** (exports sold below cost or below the home price), national security, correcting a trade deficit." },
+        { h: "The barriers", t: "**Tariff**: a tax on imports, raising their price. **Quota**: a limit on import quantity, which restricts supply and raises home prices. **Embargo**: a total ban. Also **subsidies** and **non-tariff barriers** (standards, licensing, red tape)." },
+        { h: "Costs of protection", t: "Higher prices and less **choice** for consumers, dearer imported **inputs** for firms, less pressure to be efficient, and the risk of **retaliation** by other countries." },
+        { h: "Trading blocs", t: "**Free trade area**: free trade inside, own tariffs outside (**rules of origin** stop rerouting). **Customs union**: plus a **common external tariff**. **Single market**: plus free movement of **labour and capital** and common rules. **Economic union**: common policies, perhaps one currency." },
+        { h: "World Trade Organization", t: "The **WTO** promotes freer trade through negotiated agreements and **settles trade disputes** between members." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Trading blocs: each adds a layer",
+        cols: ["Free trade inside", "Common external tariff", "Free movement of labour, capital"],
+        rows: [
+          { h: "Free trade area", cells: ["Yes", "No: own tariffs", "No"] },
+          { h: "Customs union", cells: ["Yes", "Yes", "No"] },
+          { h: "Single market", cells: ["Yes", "Yes", "Yes, with common rules"] },
+          { h: "Economic union", cells: ["Yes", "Yes", "Yes, plus common economic policies"] }
+        ]
+      },
       terms: [
         { t: "Comparative advantage", d: "The ability to produce a good at a lower opportunity cost than another producer." },
         { t: "Tariff", d: "A tax charged on imported goods." },
@@ -211,14 +328,20 @@
       ],
       example: {
         scenario: "In made-up Country North one worker-day makes 12 shirts or 4 tables. In Country South one worker-day makes 6 shirts or 3 tables.",
-        steps: ["North: 1 table costs 12 / 4 = 3 shirts. South: 1 table costs 6 / 3 = 2 shirts.", "South gives up fewer shirts per table, so it has the comparative advantage in tables.", "North: 1 shirt costs 4 / 12 = 0.33 tables; South: 3 / 6 = 0.5 tables, so North has the comparative advantage in shirts."],
+        steps: ["Table cost: North 12 ÷ 4 = 3 shirts; South 6 ÷ 3 = 2 shirts.", "South gives up less per table: comparative advantage in tables.", "Shirt cost: North 4 ÷ 12 = 0.33 tables; South 3 ÷ 6 = 0.5: North has it in shirts."],
         answer: "North should make shirts and South tables, even though North is better at both in absolute terms."
       },
       traps: [
-        "Deciding comparative advantage by who makes more of a good: that is absolute advantage; compare opportunity costs.",
-        "Thinking members of a free trade area share one tariff against outsiders: that is a customs union.",
-        "Confusing a quota (a limit on quantity) with a tariff (a tax on price)."
-      ]
+        { wrong: "Comparative advantage goes to whoever makes more.", right: "Making more is absolute advantage; compare opportunity costs." },
+        { wrong: "Members of a free trade area share one tariff on outsiders.", right: "That is a customs union; in a free trade area each sets its own." },
+        { wrong: "A quota is a tax on imports.", right: "A quota limits quantity; a tariff is the tax on price." }
+      ],
+      check: {
+        q: "Making a table costs Country X 2 shirts and Country Y 3 shirts. Who has the comparative advantage in tables?",
+        options: ["Country X", "Country Y", "Neither country"],
+        answer: 0,
+        why: "Country X gives up fewer shirts per table, so its opportunity cost is lower."
+      }
     }
   },
 

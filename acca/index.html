@@ -3,33 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>ACCA exam prep · Toybox</title>
-  <meta name="description" content="Practice for the ACCA exams: lessons, exam-style questions, spaced review and timed mock exams.">
+  <title>ACCA · Toybox</title>
+  <meta name="description" content="Prepare for the ACCA exams: lessons, exam-style questions, spaced review and timed mock exams.">
   <meta name="theme-color" content="#f7f4ee">
   <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
   <link rel="manifest" href="/toybox/manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-13.1">
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="shared/acca.css?v=2026-11-19.3">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-20.1">
+  <link rel="stylesheet" href="../shared/app.css?v=2026-11-14.2">
 </head>
-<body>
-  <header class="bar">
-    <a class="icon-btn" href="../" aria-label="Toybox home"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
-    <div class="bar-title"><h1>ACCA exam prep</h1><span>Practice for the ACCA exams</span></div>
-  </header>
-  <main class="page">
-    <h2>Applied Knowledge</h2>
-    <div class="parts" style="margin-left:0">
-      <a class="part" href="bt/"><span class="area-letter">BT</span><span class="part-name">Business and Technology</span><span class="part-count">Area A</span></a>
-    </div>
-    <p class="muted">Management Accounting (MA), Financial Accounting (FA) and the Applied Skills papers come later.</p>
-    <h2>About</h2>
-    <p class="note-box">Everything here is written for this app: no ACCA question or study text is copied. The exam's structure and the
-      syllabus areas follow what ACCA publishes; check the current syllabus and exam details on ACCA's own website before you sit
-      the exam. Your progress stays in this browser.</p>
-  </main>
+<body data-page="course" data-course="acca" data-root="../">
+  <div id="app"></div>
+  <script src="../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/app.js?v=2026-11-20.1"></script>
+  <script src="../shared/toybox.js?v=2026-11-20.1"></script>
 </body>
 </html>

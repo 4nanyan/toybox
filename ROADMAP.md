@@ -562,6 +562,19 @@ the review, mixed practice, a mini mock answered with the keys (100%), a reload 
 out (submitted), no request outside the site, no page errors; `test_score.js` 26/26, `check_bt.js` 0 errors and 0
 warnings. Not tested: a real phone, Safari/iOS, Firefox, the backup link carrying ACCA progress, a screen reader.
 
+**In the course list, and lessons as decks (owner, 2026-11-20).** ACCA is now a course in `COURSES` like the
+languages: a card in the Learn grid (tile "ACCA", its own blue, the edit toggle), Today "My courses", Continue, the
+daily goal and the streak (the study page calls `ToyboxApp.opened/named/answered`). acca/index.html is its course
+page and acca/bt/ its level page, both drawn by shared/toybox.js; the BT page adds its own panel (review, mixed
+practice, the mock, readiness, mock results) when toybox.js signals `toybox:drawn`. The 36 subject areas are its
+parts in code order, the ones without content shown as "soon"; course-wide review links go to the app's own review
+(`reviewHref`), and its review group is the course id `acca`. A lesson is now a deck of cards that fills the screen
+and swipes: the big idea (one sentence and an icon), the key points two to a card with headings, a picture drawn in
+the page (a 2x2 matrix, Porter's five forces, the value chain, a cycle, a cause-and-effect flow, a comparison table,
+a scale, or economics curves in SVG), the terms as flip cards, the worked example one step per tap, the traps as
+wrong -> right, and a quick check; every area A lesson was rewritten for it (`tldr`, `icon`, points as `{ h, t }`,
+`visual`, traps as `{ wrong, right }`, `check`; FORMAT.md, checked by `check_bt.js`).
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,

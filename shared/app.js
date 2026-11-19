@@ -254,7 +254,7 @@
   }
 
   // ---------- Continue: the part opened last ----------
-  const COURSE_OF = { zh: 'chinese', ja: 'japanese', hiragana: 'japanese', ko: 'korean', hangul: 'korean', en: 'english', fr: 'french', es: 'spanish' };
+  const COURSE_OF = { zh: 'chinese', ja: 'japanese', hiragana: 'japanese', ko: 'korean', hangul: 'korean', en: 'english', fr: 'french', es: 'spanish', acca: 'acca' };
   const courseOfKey = k => COURSE_OF[String(k).split('-')[0]] || null;
   const relUrl = () => (location.href.startsWith(ROOT) ? location.href.slice(ROOT.length).split('#')[0] : '');
   function opened(key, total) {

@@ -1145,6 +1145,11 @@ main.review-hub .review-card { margin-top: 4px; }
 .mini .tile.glyph-latin { font-size: 17px; }
 .banner-glyph.glyph-latin { font-size: 70px; top: -6px; }
 .cont-glyph.glyph-latin { font-size: 84px; bottom: -16px; }
+/* ACCA: four capitals in the room of two */
+.tile.glyph-acca { font-size: 14px; letter-spacing: 0.02em; }
+.mini .tile.glyph-acca { font-size: 10px; }
+.banner-glyph.glyph-acca { font-size: 48px; top: 4px; }
+.cont-glyph.glyph-acca { font-size: 56px; bottom: -8px; }
 /* The drawn glyph fills its whole square (a letter leaves room above itself), so the big faint one sits lower and
    a little smaller to stay inside the banner */
 .banner-glyph .glyph-svg { transform: translateY(16%) scale(0.84); }

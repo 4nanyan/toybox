@@ -1,17 +1,31 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a8 = {
   lessons: {
     a8a: {
+      tldr: "PESTEL sorts the outside world a firm cannot control into six headings, to find its opportunities and threats.",
+      icon: "globe",
       points: [
-        "**PESTEL** is a checklist for scanning the general (macro) environment outside an organisation: Political, Economic, Social, Technological, Environmental and Legal factors. The firm cannot control these factors; it uses them to find opportunities and threats.",
-        "**Political**: government stability, elections, government policy and priorities, grants and state support, trade policy and relations with other countries.",
-        "**Economic**: economic growth and the business cycle, interest rates, inflation, exchange rates, unemployment, and levels of income and spending.",
-        "**Social**: attitudes, values, lifestyles, tastes, education, and demographic factors such as age structure and migration (see A6).",
-        "**Technological**: new products and materials, automation, the internet and e-commerce, communications and the speed of technical change (see A7).",
-        "**Environmental**: the natural environment: climate change and weather, floods and droughts, pollution, waste, and the scarcity of natural resources such as water and energy (see A8).",
-        "**Legal**: laws and regulations in force, or passed and due to come in: employment law, health and safety, consumer protection, data protection, competition law.",
-        "Tip for classifying: ask what the change is about. A new law is legal even if its topic is the environment; a policy promise not yet law is political; a change in prices, incomes or rates is economic.",
-        "PESTEL covers the wide environment. The industry level (rivals, buyers, suppliers) is analysed with Porter's five forces, and internal resources with the value chain and SWOT."
+        { h: "What PESTEL is", t: "A checklist for the **general (macro) environment**: Political, Economic, Social, Technological, Environmental, Legal. The firm **cannot control** these factors; it scans them for **opportunities and threats**. It is **external only**." },
+        { h: "Political", t: "Government **stability** and **elections**, government **policy** and priorities, **grants** and state support, trade policy and relations with other countries. A policy **promise not yet law** is political." },
+        { h: "Economic", t: "**Growth** and the business cycle, **interest rates**, **inflation**, **exchange rates**, **unemployment**, incomes and spending. A **stronger home currency** makes exports **dearer** for overseas buyers." },
+        { h: "Social", t: "Attitudes, **values**, lifestyles, **tastes**, education, and **demographics** such as age structure and migration (see A6)." },
+        { h: "Technological", t: "New **products and materials**, **automation**, the **internet and e-commerce**, communications and the speed of technical change (see A7)." },
+        { h: "Environmental", t: "The **natural world**: climate change and **weather**, **floods and droughts**, **pollution**, waste, and **scarce resources** such as water and energy (see A8)." },
+        { h: "Legal", t: "Laws and regulations **in force** or passed and due: **employment** law, **health and safety**, **consumer protection**, **data protection**, competition law." },
+        { h: "How to classify", t: "Ask what the change is **about**. A law is **legal** even if its topic is the environment; prices, incomes or rates are **economic**. Industry forces go to **five forces**; internal resources to the **value chain** and **SWOT**." }
       ],
+      visual: {
+        kind: "compare",
+        title: "PESTEL: what each heading asks",
+        cols: ["It is about", "Example"],
+        rows: [
+          { h: "Political", cells: ["Government, policy, elections", "A promised cut in grants"] },
+          { h: "Economic", cells: ["Prices, incomes, rates", "Interest rates rise"] },
+          { h: "Social", cells: ["People, values, demographics", "More people cook at home"] },
+          { h: "Technological", cells: ["New tools and methods", "A faster mobile network"] },
+          { h: "Environmental", cells: ["The natural world", "More frequent droughts"] },
+          { h: "Legal", cells: ["Laws in force or due", "A new data protection law"] }
+        ]
+      },
       terms: [
         { t: "PESTEL", d: "A framework for analysing the political, economic, social, technological, environmental and legal factors in an organisation's general environment." },
         { t: "Macro environment", d: "The wide external environment that affects all organisations and that no single firm controls." },
@@ -28,21 +42,41 @@
         answer: "Each item fits one PESTEL heading once you ask what the change is about."
       },
       traps: [
-        "Putting interest rates or exchange rates under political: they are economic, even when a central bank or government influences them.",
-        "Putting a new environmental law under environmental when the question asks about the law itself: a law in force is legal.",
-        "Using PESTEL to list a firm's own strengths: PESTEL is external only."
-      ]
+        { wrong: "Interest or exchange rates are political", right: "They are economic, even when a central bank or government influences them." },
+        { wrong: "An environmental law is environmental", right: "A law in force is legal, whatever its topic." },
+        { wrong: "A planned law is already legal", right: "A government statement of intent, not yet law, is political." },
+        { wrong: "PESTEL lists the firm's own strengths", right: "PESTEL is external only; a skilled workforce belongs in SWOT as a strength." }
+      ],
+      check: {
+        q: "More young people choose to rent rather than buy their homes. Under which PESTEL heading does this belong?",
+        options: ["Social", "Legal", "Technological"],
+        answer: 0,
+        why: "A change in people's lifestyles and attitudes is a social factor."
+      }
     },
     a8b: {
+      tldr: "Five forces set how much profit an industry allows: the stronger they are, the lower the profit potential.",
+      icon: "arrows",
       points: [
-        "**Porter's five forces** explain how attractive (profitable) an industry is. The stronger the forces, the lower the profit potential for firms in it.",
-        "**Threat of new entrants** depends on **barriers to entry**: economies of scale of existing firms, high capital cost to set up, brand loyalty and product differentiation, access to distribution channels, customers' switching costs, patents and know-how, and government licences or regulation. High barriers mean a low threat.",
-        "**Threat of substitutes**: a substitute is a different product from another industry that meets the same need (rail travel for short flights, video calls for business travel). The threat is high when the substitute is good value and switching is easy.",
-        "**Bargaining power of buyers** is high when buyers are few or buy a large share of output, the product is standard so they can switch easily, switching costs are low, buyers could make the product themselves (backward integration), or they are well informed and price-sensitive.",
-        "**Bargaining power of suppliers** is high when suppliers are few, there is no substitute for their input, switching supplier is costly, suppliers could enter the industry themselves (forward integration), or the industry is a small customer for them.",
-        "**Competitive rivalry** is intense when there are many competitors of similar size, market growth is slow, fixed costs are high, products are hard to tell apart, switching costs are low and exit barriers are high.",
-        "Firms use the analysis to choose which industries to enter and how to weaken the forces, for example by building brand loyalty, securing several suppliers or raising customers' switching costs."
+        { h: "The model's purpose", t: "**Porter's five forces** assess the **profit potential** (attractiveness) of an industry. The **stronger** the forces, the **lower** the profits firms can earn. Government regulation is not a separate force." },
+        { h: "New entrants", t: "Set by **barriers to entry**: **economies of scale**, high **capital cost**, **brand loyalty**, access to **distribution**, **switching costs**, **patents** and know-how, **licences**. **High barriers mean a low threat**." },
+        { h: "Substitutes", t: "A **different product from another industry** meeting the **same need** (rail for short flights, video calls for business trips). The threat is high when the substitute is good value and switching is easy." },
+        { h: "Buyer power", t: "High when buyers are **few or take much of the output**, the product is **standard**, **switching is cheap**, buyers could make it themselves (**backward integration**), or they are well informed and price-sensitive." },
+        { h: "Supplier power", t: "High when suppliers are **few**, their input has **no substitute**, **switching is costly**, they could enter the industry (**forward integration**), or the industry is a **small customer** for them. **Many suppliers** of a standard input means **weak** power." },
+        { h: "Competitive rivalry", t: "Intense with **many rivals of similar size**, **slow market growth**, **high fixed costs**, products hard to tell apart, **low switching costs** and **high exit barriers**. Fast growth, low exit barriers and strong differentiation **reduce** rivalry." },
+        { h: "Using the analysis", t: "Choose which industries to **enter**, and **weaken the forces**: build brand loyalty, secure several suppliers, raise customers' switching costs." }
       ],
+      visual: {
+        kind: "forces",
+        title: "Porter's five forces",
+        centre: { h: "Competitive rivalry", t: "Many equal rivals, slow growth, high fixed costs and exit barriers" },
+        around: [
+          { h: "Threat of new entrants", t: "Low when barriers to entry are high" },
+          { h: "Supplier power", t: "High when suppliers are few and switching is costly" },
+          { h: "Buyer power", t: "High when buyers are big, few and can switch easily" },
+          { h: "Threat of substitutes", t: "Another industry meeting the same need" }
+        ]
+      },
       terms: [
         { t: "Barrier to entry", d: "Anything that makes it hard or costly for a new firm to enter an industry." },
         { t: "Substitute", d: "A product from a different industry that satisfies the same customer need." },
@@ -52,31 +86,56 @@
       example: {
         scenario: "Pemberton Cement is one of three producers in its country. A new plant costs about $300m, needs an environmental permit that takes years to obtain, and the three producers supply most building firms under long contracts.",
         steps: [
-          "High capital cost, a slow permit and tied-up customers are all barriers to entry.",
+          "High capital cost, a slow permit and tied-up customers are barriers to entry.",
           "So the threat of new entrants is low.",
-          "With only three similar firms selling a standard product with high fixed costs, rivalry on price can still be strong."
+          "Three similar firms, a standard product and high fixed costs can still mean strong price rivalry."
         ],
         answer: "The industry is protected from new entrants, but the existing firms may compete hard with each other."
       },
       traps: [
-        "Calling a rival in the same industry a substitute: a substitute comes from a different industry and meets the same need.",
-        "Reading high barriers to entry as a high threat of entry: high barriers mean a low threat.",
-        "Thinking many suppliers means strong supplier power: many suppliers of a standard input means weak supplier power."
-      ]
+        { wrong: "A rival in the same industry is a substitute", right: "A substitute comes from a different industry and meets the same need." },
+        { wrong: "High barriers mean a high threat of entry", right: "High barriers mean a low threat of entry." },
+        { wrong: "Many suppliers means strong supplier power", right: "Many suppliers of a standard input means weak supplier power." },
+        { wrong: "Fast market growth makes rivalry fiercer", right: "Fast growth lets every firm grow without taking rivals' sales, so rivalry eases." }
+      ],
+      check: {
+        q: "Only one firm can supply an engine part that no other part can replace. Which force is strong for the engine makers?",
+        options: ["Threat of substitutes", "Supplier power", "Buyer power"],
+        answer: 1,
+        why: "A single supplier of an input with no substitute holds strong bargaining power."
+      }
     },
     a8c: {
+      tldr: "The value chain splits a firm into five primary and four support activities whose value, less their cost, is the margin.",
+      icon: "factory",
       points: [
-        "**Porter's value chain** splits an organisation into the activities that create value for customers. **Margin** is the value customers place on the output minus the cost of the activities that produce it.",
-        "**Inbound logistics**: receiving, checking, storing and handling inputs, and controlling stocks of materials.",
-        "**Operations**: turning inputs into the final product: manufacturing, assembly, packing, testing (in a service firm, delivering the core service).",
-        "**Outbound logistics**: storing finished goods, processing orders and distributing products to customers.",
-        "**Marketing and sales**: informing customers and persuading them to buy: advertising, promotion, pricing, the sales force and choice of sales channels.",
-        "**Service**: keeping or adding value after the sale: installation, repairs, warranty work, spare parts, customer help and training.",
-        "Support activities help all the primary ones. **Procurement**: the process of buying inputs (choosing suppliers, negotiating prices) for the whole firm. **Technology development**: research, product and process design and IT systems. **Human resource management**: recruiting, training, appraising, rewarding and managing staff relations. **Firm infrastructure**: general management, planning, finance, accounting, legal work and quality management.",
-        "**Primary or support?** The five primary activities follow the product: inbound logistics, operations, outbound logistics, marketing and sales, service. The four support activities serve the whole chain: procurement, technology development, human resource management, firm infrastructure. Ask whether the activity handles, makes, delivers, sells or looks after the product (primary) or enables those activities (support).",
-        "Watch the difference: buying materials is procurement (support); receiving and storing them once they arrive is inbound logistics (primary).",
-        "**Linkages** connect activities inside the chain (better design reduces service calls) and with the **value system**: the chains of suppliers, distributors and customers. Firms look for activities that add the most value or cost too much."
+        { h: "Model and margin", t: "**Porter's value chain** splits an organisation into the activities that create value. **Margin** = the value customers place on the output (what they will pay) **minus the cost of all** the activities." },
+        { h: "Inbound logistics", t: "**Receiving, checking, storing** and handling inputs and controlling stocks of materials. **Buying** them is **procurement**, not inbound logistics." },
+        { h: "Operations and outbound", t: "**Operations** turn inputs into the product: making, assembling, **packing**, testing (or delivering the core service). **Outbound logistics** stores finished goods, processes orders and **delivers to customers**." },
+        { h: "Marketing, sales, service", t: "**Marketing and sales**: advertising, promotion, pricing, sales force, sales channels. **Service** keeps or adds value **after the sale**: installation, **repairs**, warranty work, spare parts, customer help." },
+        { h: "Procurement and technology", t: "Support activities serve the whole chain. **Procurement**: buying inputs (choosing suppliers, negotiating prices). **Technology development**: research, product and process **design**, and **IT systems**." },
+        { h: "HRM and infrastructure", t: "**Human resource management**: recruiting, **training**, appraising, rewarding, staff relations (pay talks). **Firm infrastructure**: general management, **planning**, **finance and accounting**, **legal** work, quality management." },
+        { h: "Primary or support?", t: "Does it **handle, make, deliver, sell or look after** the product? Primary. Does it **enable** those activities? Support. Support activities **add value** by making primary ones possible; importance never decides the category." },
+        { h: "Linkages", t: "**Linkages** connect activities inside the chain (better design cuts service calls) and with the **value system**: suppliers', distributors' and customers' chains. Look for activities adding most value or costing too much." }
       ],
+      visual: {
+        kind: "chain",
+        title: "Porter's value chain",
+        primary: [
+          { h: "Inbound logistics", t: "Receive, check and store inputs" },
+          { h: "Operations", t: "Make, assemble, pack" },
+          { h: "Outbound logistics", t: "Store, process orders, deliver" },
+          { h: "Marketing and sales", t: "Advertise, price, sell" },
+          { h: "Service", t: "Repairs and help after the sale" }
+        ],
+        support: [
+          { h: "Firm infrastructure", t: "Management, planning, finance, legal" },
+          { h: "Human resource management", t: "Recruit, train, reward" },
+          { h: "Technology development", t: "Research, design, IT" },
+          { h: "Procurement", t: "Buying inputs, choosing suppliers" }
+        ],
+        end: "Margin"
+      },
       terms: [
         { t: "Value chain", d: "A model of the activities an organisation performs to create value for its customers." },
         { t: "Margin", d: "The difference between the value customers place on a product and the cost of the activities that create it." },
@@ -96,23 +155,44 @@
         answer: "Each activity has one place in the chain; buying is support, while handling, making, delivering and after-sales care are primary."
       },
       traps: [
-        "Putting purchasing under inbound logistics: buying is procurement; inbound logistics handles the goods once they arrive.",
-        "Putting after-sales repairs under marketing and sales: work after the sale is service.",
-        "Thinking support activities add no value: they add value by enabling every primary activity.",
-        "Treating IT systems, training or the accounts as primary because they are vital: importance does not decide the category. Technology development, HRM and firm infrastructure are support activities however much value they add."
-      ]
+        { wrong: "Purchasing is inbound logistics", right: "Buying is procurement; inbound logistics handles the goods once they arrive." },
+        { wrong: "After-sales repairs are marketing and sales", right: "Work after the sale is service." },
+        { wrong: "Support activities add no value", right: "They add value by enabling every primary activity." },
+        { wrong: "Vital activities such as IT or accounts are primary", right: "Technology development, HRM and firm infrastructure are support, however much value they add." },
+        { wrong: "Margin is price less raw materials", right: "Margin is what customers will pay less the cost of all value activities." }
+      ],
+      check: {
+        q: "A clothing firm's design studio creates next season's fabrics in its lab. Which value chain activity is this?",
+        options: ["Operations", "Technology development", "Marketing and sales"],
+        answer: 1,
+        why: "Research and product design is technology development, a support activity."
+      }
     },
     a8d: {
+      tldr: "SWOT sums up internal strengths and weaknesses against external opportunities and threats; Porter's generic strategies show how to win.",
+      icon: "target",
       points: [
-        "**SWOT** sums up an organisation's position. **Strengths** and **weaknesses** are internal: resources, skills, assets, reputation, costs. **Opportunities** and **threats** are external: changes in the market and the environment, often found with PESTEL and the five forces.",
-        "Test for internal or external: could the organisation change it by its own decisions? Its staff skills, systems and brand are internal; a new rival, a change in law or a new market are external.",
-        "Using SWOT: build on strengths that match opportunities, fix or avoid weaknesses, and defend against threats, especially where they hit a weakness.",
-        "**Porter's generic strategies**: a firm gains competitive advantage either through lower cost or through differentiation, and either across a broad market or in a narrow segment.",
-        "**Cost leadership**: be the lowest-cost producer in the industry across a broad market, through economies of scale, standard products, efficient processes and tight cost control. The leader can charge about the market price and earn a higher margin, or cut prices and still make a profit. It does not have to charge the lowest price.",
-        "**Differentiation**: offer a product that customers across a broad market see as different or better (design, quality, brand, service, innovation), so they pay a premium price.",
-        "**Focus**: serve a narrow segment (a niche) only, either with lower cost than rivals in that segment (**cost focus**) or with a product tailored to it (**differentiation focus**).",
-        "**Stuck in the middle**: Porter warned that a firm that fails to achieve any of these clearly is likely to earn below-average profits."
+        { h: "SWOT in two halves", t: "**Strengths** and **weaknesses** are **internal**: resources, skills, assets, reputation, costs. **Opportunities** and **threats** are **external**: market and environment changes, often found with **PESTEL** and the **five forces**." },
+        { h: "Internal or external?", t: "Could the organisation **change it by its own decisions**? Staff skills, systems, brand, old equipment: **internal**. A new rival, a new law, interest rates, a new market: **external**." },
+        { h: "Using SWOT", t: "**Build on strengths** that match opportunities, **fix or avoid** weaknesses, and **defend against threats**, especially where they hit a weakness." },
+        { h: "Two choices", t: "**Porter's generic strategies**: advantage comes from **lower cost** or **differentiation**, pursued across a **broad market** or in a **narrow segment**." },
+        { h: "Cost leadership", t: "Be the **lowest-cost producer** across a broad market: **economies of scale**, **standard products**, efficient processes, **tight cost control**. Charge about the market price for a higher margin, or cut prices; **not necessarily the lowest price**." },
+        { h: "Differentiation", t: "Offer a product customers across a **broad market** see as **different or better** (design, quality, brand, service, innovation), so they pay a **premium price**." },
+        { h: "Focus", t: "Serve a **narrow segment (niche)** only: with lower cost than rivals there (**cost focus**) or with a product tailored to it (**differentiation focus**)." },
+        { h: "Stuck in the middle", t: "A firm that achieves **none** of these clearly, for example by trying for low cost and uniqueness at once, is likely to earn **below-average profits**." }
       ],
+      visual: {
+        kind: "matrix",
+        title: "Porter's generic strategies",
+        x: { label: "Source of advantage", low: "Lower cost", high: "Differentiation" },
+        y: { label: "Scope", low: "Narrow segment", high: "Broad market" },
+        cells: {
+          tl: { h: "Cost leadership", t: "Lowest cost in the industry, whole market" },
+          tr: { h: "Differentiation", t: "Seen as unique, premium price, whole market" },
+          bl: { h: "Cost focus", t: "Lowest cost within one niche" },
+          br: { h: "Differentiation focus", t: "Tailored, premium product for one niche" }
+        }
+      },
       terms: [
         { t: "SWOT analysis", d: "A summary of an organisation's internal strengths and weaknesses and its external opportunities and threats." },
         { t: "Cost leadership", d: "A strategy of becoming the lowest-cost producer in an industry across a broad market." },
@@ -127,28 +207,46 @@
           "Reliance on one workshop: weakness (internal).",
           "Growing Asian collector market: opportunity (external).",
           "Smart watches drawing buyers away: threat (external).",
-          "A tailored, premium product for a narrow segment: differentiation focus."
+          "Premium, tailored product for a narrow segment: differentiation focus."
         ],
         answer: "Orlo follows differentiation focus and should use its craft strength to win the growing collector market abroad."
       },
       traps: [
-        "Listing a new competitor or a new law as a weakness: they are external, so they are threats.",
-        "Equating cost leadership with the lowest price: it means the lowest cost; price is a separate choice.",
-        "Calling a premium niche product plain differentiation: if it serves only a narrow segment, it is differentiation focus."
-      ]
+        { wrong: "A new competitor or law is a weakness", right: "Both are external, so they are threats." },
+        { wrong: "Cost leadership means the lowest price", right: "It means the lowest cost; price is a separate choice." },
+        { wrong: "A premium niche product is differentiation", right: "Serving only a narrow segment makes it differentiation focus." },
+        { wrong: "Low cost and uniqueness together are best", right: "Porter warns that chasing both usually leaves a firm stuck in the middle." }
+      ],
+      check: {
+        q: "A café chain learns that a large office block will open next to one of its sites. In its SWOT analysis this is:",
+        options: ["A strength", "An opportunity", "A weakness"],
+        answer: 1,
+        why: "It is an external change the chain does not control that could bring more customers: an opportunity."
+      }
     },
     a8e: {
+      tldr: "The value a customer gets is built by a network of suppliers, partners, distributors and even customers, not by one firm alone.",
+      icon: "handshake",
       points: [
-        "A firm's own value chain is only part of the story. The value an end customer finally receives is built up by many organisations: suppliers of materials and parts, the firm itself, distributors and retailers, and the customer.",
-        "**Value system**: Porter's name for the chain of value chains: suppliers' chains feed the organisation's chain, which feeds the chains of its distributors and then its customers. Each organisation's margin forms part of the price the end customer pays.",
-        "**Upstream** links run towards suppliers (and their suppliers); **downstream** links run towards distributors, retailers and customers.",
-        "**Value network**: the same idea seen as a web rather than a single line. It includes every partner whose work adds to the customer's value: outsourced service providers, firms whose products work with yours (such as app makers for a phone brand), and even customers who add value through reviews or user communities.",
-        "Value is created across the network when each partner specialises in what it does best, flows of goods and information are coordinated, and waste and duplication are cut (for example, two firms no longer both holding the same buffer stock).",
-        "**Linkages between chains** are a source of advantage: sharing sales data so a supplier can deliver just in time, designing a product jointly with a supplier, or giving a distributor stock data so its shelves stay full. Shared IT systems and online platforms make this easier.",
-        "**Partnerships** range from long-term supply contracts and preferred supplier status to **strategic alliances** (independent firms cooperating for a shared aim) and **joint ventures**. Benefits: lower costs, shared risk, access to skills, technology and markets, faster innovation.",
-        "Risks of relying on partners: dependence on a few of them, loss of control over quality, confidential information leaking, and harm to reputation when a partner performs badly. Customers usually blame the brand they bought from, not the partner.",
-        "**Outsourcing** moves an activity to a partner that can do it better or more cheaply, so the firm can concentrate on its core strengths. The activity is still part of the network, so the firm must still manage it."
+        { h: "Beyond one firm", t: "The end customer's value is built by **many organisations**: suppliers, the firm, distributors and retailers, and the customer. The **value chain** covers activities inside **one** organisation only." },
+        { h: "Value system", t: "Porter's **chain of value chains**: suppliers' chains feed the firm's, which feeds distributors' and customers'. **Each margin** forms part of the **price the end customer pays**." },
+        { h: "Upstream and downstream", t: "**Upstream** runs towards **suppliers** (and their suppliers). **Downstream** runs towards **distributors, retailers and customers**." },
+        { h: "Value network", t: "The same idea as a **web**: every partner adding value, including **outsourced providers**, makers of products that work with yours (app developers for a phone) and **customers** adding reviews or user communities." },
+        { h: "How value is created", t: "Each partner **specialises** in what it does best, flows of goods and **information are coordinated**, and **waste and duplication** are cut (no longer both firms holding the same buffer stock)." },
+        { h: "Linkages between chains", t: "**Sharing sales or stock data** so a supplier delivers **just in time** or a distributor's shelves stay full, and **joint design** with suppliers. Shared IT systems and platforms make this easier." },
+        { h: "Partnerships", t: "From **long-term contracts** and preferred supplier status to **strategic alliances** (independent firms cooperating for a shared aim, no new company) and **joint ventures**. Gains: lower costs, shared risk, skills, markets, faster innovation." },
+        { h: "Risks of partners", t: "**Dependence** on few partners, **less control** over quality, **confidential data leaking**, **reputation harm**: customers blame the brand they bought. **Outsourcing** lets a firm focus on its core, but the activity **stays in the network** and needs managing." }
       ],
+      visual: {
+        kind: "flow",
+        title: "The value system: a chain of value chains",
+        steps: [
+          { h: "Suppliers", t: "Upstream: materials and parts, with their own margin" },
+          { h: "The organisation", t: "Its own value chain adds its margin" },
+          { h: "Distributors and retailers", t: "Downstream: get the product to buyers" },
+          { h: "End customers", t: "Pay a price that holds every margin" }
+        ]
+      },
       terms: [
         { t: "Value system", d: "The linked value chains of an organisation's suppliers, the organisation itself, its distributors and its customers." },
         { t: "Value network", d: "The web of organisations and relationships that together create the value an end customer receives." },
@@ -159,32 +257,50 @@
       example: {
         scenario: "Ferrow Bikes assembles electric bikes. Its battery supplier sees Ferrow's production plan online and delivers each week to match it. A courier firm delivers bikes to homes, local dealers service them, and owners share route maps in Ferrow's online community.",
         steps: [
-          "The battery supplier is upstream; sharing the plan is a linkage that cuts stock and shortages for both firms.",
-          "The courier and the dealers are downstream partners who add value after the bike leaves the factory.",
-          "Owners sharing maps add value for other owners: customers are part of the network too.",
-          "If the courier damages bikes, customers blame Ferrow: the network is only as good as its weakest partner."
+          "Battery supplier: upstream; the shared plan cuts stock and shortages for both.",
+          "Courier and dealers: downstream partners adding value after the factory.",
+          "Owners sharing maps: customers are part of the network too.",
+          "If the courier damages bikes, customers blame Ferrow."
         ],
         answer: "Ferrow's customers get value from a network of firms and users, so Ferrow gains by managing the links, not only its own factory."
       },
       traps: [
-        "Treating the value chain and the value system as the same: the value chain covers one organisation; the value system links the chains of several.",
-        "Thinking an outsourced activity is no longer the firm's concern: it still shapes the customer's value and the firm's reputation.",
-        "Mixing up the directions: suppliers are upstream, distributors and customers are downstream."
-      ]
+        { wrong: "Value chain and value system are the same", right: "The value chain covers one organisation; the value system links the chains of several." },
+        { wrong: "An outsourced activity is no longer the firm's concern", right: "It still shapes the customer's value and the firm's reputation." },
+        { wrong: "Distributors are upstream", right: "Suppliers are upstream; distributors and customers are downstream." },
+        { wrong: "Close partners need no quality checks", right: "Partnership lowers costs through shared planning, but the firm still checks what it receives." }
+      ],
+      check: {
+        q: "A furniture maker buys its timber from a sawmill. Where is the sawmill in the maker's value system?",
+        options: ["Downstream", "Upstream", "Inside its own value chain"],
+        answer: 1,
+        why: "Suppliers of inputs sit upstream of the organisation."
+      }
     },
     a8f: {
+      tldr: "A firm stays competitive through what it does well day after day: products, quality, cost, brand, service, people and supply.",
+      icon: "flag",
       points: [
-        "**Competitiveness** is an organisation's ability to win and keep customers against its rivals while earning an acceptable return. It rests on what the organisation does, day after day, better than or as well as its rivals.",
-        "**Product and service development**: bringing out new or improved products that meet changing needs, and doing it quickly. Where product life cycles are short, a firm that stops updating soon falls behind.",
-        "**Quality**: consistently meeting what customers require (fitness for purpose), not simply luxury. Poor quality brings costs of rework, returns, repairs and complaints and damages reputation. Quality management systems (such as ISO 9001) and total quality management aim to get things right first time.",
-        "**Cost control and efficiency**: producing each unit with fewer resources, through efficient processes, less waste, economies of scale and good buying. Lower costs allow lower prices or a higher margin.",
-        "**Marketing and brand**: understanding customers, setting prices, promoting, and choosing channels. A strong, trusted brand builds loyalty and can support a premium price.",
-        "**Customer service**: help before, during and after the sale: speed, accuracy, friendliness and quick handling of complaints. Good service keeps customers and earns recommendations; keeping a customer is often cheaper than winning a new one.",
-        "**Innovation and technology**: new products (**product innovation**) and better ways of making or delivering them (**process innovation**), such as automation, digital channels and the use of data.",
-        "**People and skills**: recruiting, training, motivating and keeping capable staff. Skills, know-how and a good culture are hard for rivals to copy quickly.",
-        "**Supply chain**: reliable suppliers, good stock control and fast, accurate delivery. A firm can only be as reliable as the suppliers it depends on.",
-        "The mix depends on strategy: a cost leader stresses efficiency and cost control; a differentiator stresses quality, brand, service and innovation. Every firm still needs an acceptable level in all of them. Each activity can be placed in the value chain."
+        { h: "Competitiveness", t: "The ability to **win and keep customers** against rivals while earning an **acceptable return**. It rests on what the firm does, day after day, as well as or better than rivals; **not only on price**." },
+        { h: "New products and processes", t: "**Product innovation**: new or improved products, brought out **quickly**. **Process innovation**: better ways of making or delivering (automation, **digital channels**, data). Short life cycles punish firms that stop updating." },
+        { h: "Quality", t: "**Consistently meeting customers' needs** (fitness for purpose), not luxury. Poor quality brings **rework, returns, repairs**, complaints and **reputation damage**. ISO 9001 and total quality management aim for **right first time**." },
+        { h: "Cost control and efficiency", t: "Producing each unit with **fewer resources**: efficient processes, **less waste**, economies of scale, **good buying**. Lower costs allow **lower prices or a higher margin**." },
+        { h: "Marketing and brand", t: "Understanding customers, **setting prices**, promoting and **choosing channels** (which shops sell it). A **trusted brand** builds loyalty and supports a **premium price**." },
+        { h: "Customer service", t: "Help before, during and after the sale: speed, accuracy, **quick complaint handling**. It keeps customers and earns recommendations; **keeping a customer is often cheaper** than winning a new one." },
+        { h: "People and skills", t: "Recruiting, **training**, motivating and keeping capable staff. Skills, know-how and culture are **hard for rivals to copy quickly**." },
+        { h: "Supply chain", t: "**Reliable suppliers** (a second source in case one fails), good stock control and **fast, accurate delivery**. A firm is only as reliable as its suppliers. Each activity also has a place in the value chain." }
       ],
+      visual: {
+        kind: "compare",
+        title: "The mix depends on strategy",
+        cols: ["Cost leader", "Differentiator"],
+        rows: [
+          { h: "Stresses most", cells: ["Efficiency and cost control", "Quality, brand, service, innovation"] },
+          { h: "Typical action", cells: ["Bulk buying, automated lines", "Distinctive design, strong after-sales care"] },
+          { h: "Earns its return by", cells: ["Lower cost at market price, or price cuts", "A premium price customers will pay"] },
+          { h: "Still needs", cells: ["Acceptable quality and service", "Acceptable cost control"] }
+        ]
+      },
       terms: [
         { t: "Competitiveness", d: "The ability of an organisation to attract and keep customers against rivals while earning an acceptable return." },
         { t: "Quality", d: "The degree to which a product or service consistently meets customers' requirements." },
@@ -195,18 +311,25 @@
       example: {
         scenario: "Marlow Print, an online printer, charges about the same as its rivals, but orders often arrive late and its website is slow. Its staff are skilled designers, and customers praise the print quality.",
         steps: [
-          "Price is level with rivals, so cost is not where Marlow loses.",
-          "Late orders point to weak operations and supply chain activities.",
-          "A slow website is a technology weakness that harms the customer experience.",
+          "Price matches rivals, so cost is not where Marlow loses.",
+          "Late orders point to weak operations and supply chain.",
+          "A slow website is a technology weakness hurting customers.",
           "Print quality and skilled staff are strengths to build on."
         ],
         answer: "Marlow should improve delivery reliability and its website while promoting its quality and design skills."
       },
       traps: [
-        "Thinking competitiveness only means the lowest price: quality, service, brand and speed can win customers at higher prices.",
-        "Equating quality with luxury: quality means consistently meeting customers' needs, so a cheap product can be high quality.",
-        "Thinking innovation means only new products: a better process that cuts cost or time is innovation too."
-      ]
+        { wrong: "Competitiveness means the lowest price", right: "Quality, service, brand and speed can win customers at higher prices." },
+        { wrong: "Quality means luxury", right: "Quality means consistently meeting customers' needs, so a cheap product can be high quality." },
+        { wrong: "Innovation means only new products", right: "A better process that cuts cost or time is innovation too." },
+        { wrong: "A cost leader invests in unique design", right: "It focuses on cutting cost per unit; costly unique design suits a differentiator." }
+      ],
+      check: {
+        q: "A restaurant trains its staff to fix any complaint at the table. Which activity is it improving?",
+        options: ["Cost control", "Customer service", "Product innovation"],
+        answer: 1,
+        why: "Handling complaints quickly is customer service, which keeps customers coming back."
+      }
     }
   },
   questions: [

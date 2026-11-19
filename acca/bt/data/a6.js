@@ -1,17 +1,29 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a6 = {
   lessons: {
     a6a: {
+      tldr: "Social and cultural trends change what customers buy, what staff expect and how a firm's conduct is judged.",
+      icon: "people",
       points: [
-        "**Social and cultural factors** are the S in PESTEL: the attitudes, values, beliefs, tastes and lifestyles of the people a business sells to and employs.",
-        "Common social trends: health and fitness awareness, concern for the environment, ethical consumerism, interest in local or second-hand goods, changing diets, attitudes to saving and debt, and the wish for work-life balance.",
-        "Wider social structure also counts: levels of education, family and household patterns, social class, religion and the cultural mix of a society.",
-        "**Effect on demand**: a trend can create demand (plant-based food, fitness apps) or shrink it (sugary drinks, tobacco). Firms change products, ranges and marketing to follow it.",
-        "**Effect on the workforce**: social values shape what staff expect from an employer, such as flexible hours, fair treatment, training and a sense of purpose. This changes job design, pay and benefits, and recruitment.",
-        "**Effect on reputation**: customers and staff judge how a firm behaves (animal testing, working conditions, waste). Falling short of social expectations is a reputational risk; social media spreads criticism fast.",
-        "Culture differs between countries and groups, so a product or advert that works in one market may need changing for another (language, religion, customs, tastes).",
-        "Social trends are outside the firm's control: the firm cannot stop a trend, only respond to it as an opportunity or a threat.",
-        "Keep social apart from **demographic** change (also in A6(a), with the government measures that respond to it in A6(b)): social trends are about how people think and live; demographic change is about the size and make-up of the population (age, births, deaths, migration, where people live). In a PESTEL analysis both sit under the S heading, so a question that separates them says so."
+        { h: "What social factors are", t: "The S in PESTEL: the **attitudes, values, beliefs, tastes and lifestyles** of the people a business sells to and employs, plus social structure: **education**, family and household patterns, class, religion and cultural mix." },
+        { h: "Common trends", t: "Health and fitness, concern for the environment, **ethical consumerism**, local or second-hand buying, changing diets, attitudes to **saving and debt**, and the wish for **work-life balance**." },
+        { h: "Effect on demand", t: "A trend can **create demand** (plant-based food, fitness apps, outdoor gear) or **shrink it** (sugary drinks, tobacco). Firms change products, ranges, labelling and marketing to follow it." },
+        { h: "Effect on the workforce", t: "Social values shape what **staff expect**: flexible hours, working from home, fair treatment, training, a sense of purpose. Firms respond through **job design**, working patterns, pay, benefits and recruitment." },
+        { h: "Effect on reputation", t: "Customers and staff judge how a firm behaves (animal testing, working conditions, waste). Falling short is a **reputational risk**; social media spreads criticism fast, so firms explain openly how products are made." },
+        { h: "Culture differs", t: "Language, religion, customs and tastes differ between countries and groups, so a product or advert may need adapting for each market, such as savings accounts that follow religious rules." },
+        { h: "Respond, not control", t: "A firm **cannot control** a social trend; it can only respond to it as an **opportunity** or a **threat**." },
+        { h: "Social or demographic?", t: "Social trends are about **how people think and live**. Demographic change is about the **size and make-up of the population**: age, births, deaths, migration, location. PESTEL puts both under S; a question that separates them says so." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Social trend or demographic change?",
+        cols: ["Social and cultural", "Demographic"],
+        rows: [
+          { h: "About", cells: ["How people think and live", "Size and make-up of the population"] },
+          { h: "Examples", cells: ["Vegan diets, plastic concern, second-hand buying", "Birth rate, life expectancy, migration"] },
+          { h: "Affects", cells: ["Demand, staff expectations, reputation", "Demand and the supply of labour"] },
+          { h: "Firm's control", cells: ["None: it can only respond", "None: it can only respond"] }
+        ]
+      },
       terms: [
         { t: "Social factors", d: "The attitudes, values, lifestyles and social structure of a society that affect what people buy and how they work." },
         { t: "Ethical consumerism", d: "Choosing what to buy partly by how a product is made, such as its effect on workers, animals or the environment." },
@@ -21,67 +33,109 @@
       example: {
         scenario: "Brackwater Foods makes ready meals. Its research shows that more shoppers check labels for sugar and salt, and that younger staff ask about flexible hours.",
         steps: [
-          "Label checking shows growing health awareness: a social trend affecting demand.",
-          "Brackwater can reduce sugar and salt, label clearly and add healthier lines (an opportunity), or lose sales if it does nothing (a threat).",
-          "Requests for flexible hours show a change in employee values: a social trend affecting the workforce, met through job design and working patterns."
+          "Label checking shows growing health awareness: a social trend in demand.",
+          "Brackwater cuts sugar and salt, labels clearly and adds healthier lines.",
+          "Doing nothing would turn the trend into a threat: lost sales.",
+          "Requests for flexible hours show changing staff values: Brackwater redesigns working patterns."
         ],
         answer: "Both trends are social factors: one changes what customers demand, the other what staff expect from the employer."
       },
       traps: [
-        "Treating an ageing population as a social trend in a question that separates the two: age structure is demographic.",
-        "Thinking a firm can control a social trend: it can only respond to it.",
-        "Assuming social trends affect only customers: they change employee expectations and reputational risk too."
-      ]
+        { wrong: "An ageing population is a social trend.", right: "Age structure is demographic; it counts as social only where a question puts both under S." },
+        { wrong: "A firm can control a social trend.", right: "It can only respond to it, as an opportunity or a threat." },
+        { wrong: "Social trends affect only customers.", right: "They also change what employees expect and the firm's reputational risk." },
+        { wrong: "A higher minimum wage is a social factor.", right: "It is a legal and economic change, not a change in attitudes or lifestyles." }
+      ],
+      check: {
+        q: "A firm entering a new country changes its adverts to suit local religious customs. Which kind of factor is it responding to?",
+        options: ["A cultural factor", "A demographic factor", "A technological factor"],
+        answer: 0,
+        why: "Religious customs are part of a society's culture, so adapting to them is a response to a social and cultural factor."
+      }
     },
     a6b: {
+      tldr: "Births, deaths, migration and urbanisation change a population's size, age and location, and so demand and the supply of labour.",
+      icon: "growth",
       points: [
-        "**Demography** is the study of population: its size, age structure, birth and death rates, life expectancy, migration, where people live (urbanisation) and household size.",
-        "**Ageing population**: the share of older people rises because life expectancy rises and the birth rate falls. Demand grows for healthcare, care homes, mobility aids, pensions, and leisure and travel for retired people.",
-        "**Birth and death rates set the age structure.** A falling birth rate (fewer young people) and a falling death rate or rising life expectancy (more people reaching old age) both raise the average age of the population. A rising death rate, which falls mostly on older people, and net immigration of young adults both lower it.",
-        "Ageing also affects **labour supply**: a smaller share of people of working age, more retirements and loss of experience, and harder recruitment. Firms respond by keeping older staff (part-time, phased retirement), training, recruiting abroad and automating.",
-        "**Dependency ratio**: the number of people too young or too old to work compared with those of working age. A rising ratio means fewer workers support each dependant, putting pressure on taxes and public spending.",
-        "**Falling birth rate**: over time fewer school leavers join the labour market, and demand falls for baby goods, toys and school places.",
-        "**Migration**: net migration is immigration minus emigration. Net immigration of working-age people increases the supply of labour, can fill skills gaps, can ease wage pressure, and adds demand, including for goods from migrants' home countries. Net emigration has the opposite effects and can cause a brain drain.",
-        "**Urbanisation**: people moving from rural areas to towns and cities. Demand rises for city housing, public transport and convenience retail; labour becomes concentrated in cities, while rural areas lose workers and customers.",
-        "Rising population in general means more demand and more labour; a shrinking one means the reverse. Firms read these changes as opportunities and threats in their PESTEL analysis.",
-        "A rise in the state pension age keeps people in work for longer and so increases labour supply; a rise in the school leaving age delays entry to work and reduces it for a time."
+        { h: "What demography covers", t: "Population **size**, **age structure**, birth and death rates, life expectancy, **migration**, where people live (**urbanisation**) and household size. A growing population means more demand and labour; a shrinking one, less." },
+        { h: "What ages a population", t: "The average age **rises** with a **falling birth rate** and a **falling death rate** (longer lives). It **falls** with a **rising death rate** (mostly among older people) and **net immigration of young adults**." },
+        { h: "Ageing and demand", t: "An **ageing population** has a **rising share** of older people; the total can still grow. Demand grows for healthcare, care homes, mobility aids, pensions, and leisure and travel for retired people." },
+        { h: "Ageing and labour", t: "A smaller working-age share, more retirements, lost experience, harder recruitment. Firms keep older staff (part-time, **phased retirement**), train, recruit abroad and automate. A later state pension age adds labour; a later school leaving age delays it." },
+        { h: "Dependency ratio", t: "People too young or too old to work compared with those of working age. A **rising ratio** means **fewer workers support each dependant**, putting pressure on taxes and public spending." },
+        { h: "Falling birth rate", t: "Over time **fewer school leavers** join the labour market, and demand falls for baby goods, toys, nursery and school places." },
+        { h: "Migration", t: "**Net migration** is immigration minus emigration. Working-age immigrants raise labour supply, fill skills gaps, **ease wage pressure** and add demand, including for goods from home. Net emigration does the opposite and can cause a **brain drain**." },
+        { h: "Urbanisation", t: "People moving from the countryside into towns and cities. Demand rises for city housing, public transport and convenience retail; labour gathers in cities while rural areas lose workers and customers." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Demographic change: demand and labour",
+        cols: ["Effect on demand", "Effect on labour supply"],
+        rows: [
+          { h: "Ageing population", cells: ["More healthcare, care, mobility aids, pensions", "Fewer workers, more retirements"] },
+          { h: "Falling birth rate", cells: ["Less for baby goods and school places", "Fewer school leavers in future"] },
+          { h: "Net immigration", cells: ["More, including goods from home", "More workers, less wage pressure"] },
+          { h: "Net emigration", cells: ["Less demand", "Fewer workers, possible brain drain"] },
+          { h: "Urbanisation", cells: ["City housing, transport, convenience shops", "Concentrated in cities; rural shortages"] }
+        ]
+      },
       terms: [
         { t: "Demography", d: "The study of the size, structure and movement of a human population." },
         { t: "Ageing population", d: "A population in which the share of older people is rising." },
         { t: "Dependency ratio", d: "The number of people not of working age compared with the number of working age." },
         { t: "Net migration", d: "The number of people arriving to live in a country minus the number leaving it." },
+        { t: "Natural change", d: "Births minus deaths: population change before migration." },
         { t: "Urbanisation", d: "The movement of people from the countryside into towns and cities." }
       ],
       example: {
         scenario: "Halberg Engineering's technicians have an average age of 57, and the national birth rate has fallen for twenty years.",
         steps: [
-          "Many technicians will retire soon: experience leaves and posts must be filled.",
-          "A falling birth rate means fewer school leavers will apply in future, so recruiting young people will get harder.",
-          "Halberg can keep older staff with phased retirement and part-time roles, train apprentices early, recruit from abroad and automate routine tasks."
+          "Many technicians retire soon: experience leaves and posts open.",
+          "Fewer school leavers will apply, so young recruits get scarcer.",
+          "Halberg offers phased retirement and part-time roles to keep older staff.",
+          "It starts apprenticeships early and recruits abroad.",
+          "It automates routine tasks."
         ],
         answer: "Demographic change is shrinking Halberg's labour supply, so it must retain, train and recruit more widely."
       },
       traps: [
-        "Thinking an ageing population always means a smaller total population: the total can still grow while the share of older people rises.",
-        "Mixing up net migration (immigration minus emigration) with natural change (births minus deaths).",
-        "Thinking more immigration of workers raises wage pressure: a bigger labour supply usually eases it.",
-        "Thinking a rising death rate makes a population older: more deaths, mostly among older people, leave a younger population. It is a falling death rate (longer lives) that adds to ageing."
-      ]
+        { wrong: "An ageing population always shrinks.", right: "The total can still grow while the share of older people rises." },
+        { wrong: "Net migration is births minus deaths.", right: "That is natural change; net migration is immigration minus emigration." },
+        { wrong: "More immigrant workers push wages up.", right: "A bigger labour supply usually eases wage pressure." },
+        { wrong: "A rising death rate makes a population older.", right: "More deaths, mostly among older people, leave it younger; a falling death rate adds to ageing." }
+      ],
+      check: {
+        q: "Life expectancy in a country keeps rising. Which change in demand is most likely?",
+        options: ["More demand for retirement travel", "More demand for nursery places", "Less demand for pensions"],
+        answer: 0,
+        why: "Longer lives raise the number of older people, so demand grows for what retired people buy, such as travel and pensions."
+      }
     },
     a6c: {
+      tldr: "Governments answer demographic change by changing the population (births, migration) or adapting to it (later retirement, saving, care).",
+      icon: "flag",
       points: [
-        "Demographic change (an ageing population, a low birth rate, migration, urbanisation) puts pressure on public finances, the labour market and public services. Governments respond in two ways: by trying to **change the population** itself (birth rate, migration), or by **adapting** to the change (later retirement, more care, new housing).",
-        "**Raising the state pension age** keeps people in work for longer: labour supply and tax revenue rise and state pension spending falls. Many governments link it to life expectancy and announce rises years ahead. Related measures: banning compulsory retirement ages, age discrimination law, and flexible or phased retirement.",
-        "**Incentives to save for retirement** cut future reliance on the state: tax relief on pension contributions, tax-free savings accounts, and **automatic enrolment**, where employees are put into a workplace pension unless they choose to opt out. Auto-enrolment uses inertia: most people stay in.",
-        "**Immigration policy** can add working-age people quickly. A skills-based or points-based visa system targets jobs that cannot be filled at home (nurses, engineers, care workers) and lowers the dependency ratio. Governments may instead tighten rules if they judge that housing and services are under strain.",
-        "**Family and childcare policy** (pro-natalist policy): child benefit, tax credits, subsidised childcare and paid parental leave. It aims to raise the birth rate, which takes 16 to 20 years to add workers, and to help parents, especially mothers, keep working now, which raises labour market participation at once.",
-        "**Retraining and lifelong learning**: grants, apprenticeships, adult education and tax relief on training help older workers and people from declining industries move into jobs in demand. A smaller workforce must be more productive, so skills matter more.",
-        "**Planning healthcare, social care and housing**: more spending on health and care for older people, care homes, housing adapted for older people, and more homes and school places where the population is growing.",
-        "**Urbanisation**: governments plan transport, housing and services in growing cities, and use **regional policy** (grants, tax breaks and infrastructure in less-developed regions) to spread jobs and ease pressure on the largest cities.",
-        "Effects on business: opportunities for care providers, builders, training firms and pension providers; costs and duties such as pension contributions under auto-enrolment, managing staff who work for longer, and sponsoring visas for overseas recruits.",
-        "Every measure has a trade-off: a later pension age is unpopular, immigration is politically sensitive, and family policy is costly and slow to work."
+        { h: "Two approaches", t: "Ageing, low birth rates, migration and urbanisation strain public finances, labour markets and services. Governments either **change the population** (birth rate, migration) or **adapt** to the change (later retirement, more care, new housing)." },
+        { h: "Later state pension age", t: "People work longer: **labour supply and tax revenue rise**, **pension spending falls**. Often linked to life expectancy and announced years ahead. Allied measures: banning compulsory retirement, **age discrimination law**, flexible or phased retirement." },
+        { h: "Saving for retirement", t: "Cuts future reliance on the state pension: **tax relief** on pension contributions, tax-free savings and **automatic enrolment** (staff join a workplace pension **unless they opt out**). Inertia keeps most in; nobody is forced." },
+        { h: "Immigration policy", t: "Adds working-age people **fast**. **Skills-based or points-based visas** target jobs that cannot be filled at home (nurses, engineers, carers) and lower the dependency ratio. Governments may tighten rules when housing and services are strained." },
+        { h: "Family policy", t: "**Pro-natalist** measures (child benefit, tax credits, subsidised childcare, paid parental leave) aim to **raise births**, which takes **16 to 20 years** to add workers, and to help parents keep working **now**." },
+        { h: "Retraining", t: "Grants, apprenticeships, adult education and **lifelong learning** help **older workers** and people from declining industries move into jobs in demand. A smaller workforce must be more productive." },
+        { h: "Care, housing, regions", t: "More health and **social care**, care homes and adapted housing for older people; homes and school places where population grows. **Regional policy** (grants, tax breaks, infrastructure) spreads jobs to ease crowded cities." },
+        { h: "Effects and trade-offs", t: "Business gains (care providers, builders, trainers, pension firms) and costs (auto-enrolment contributions, older staff, visa sponsorship). A later pension age is unpopular, immigration sensitive, family policy costly and slow." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Government measures at a glance",
+        cols: ["Approach", "Main aim", "Speed"],
+        rows: [
+          { h: "Skilled worker visas", cells: ["Changes the population", "Fill skills shortages", "Fast: months"] },
+          { h: "Child benefit, childcare", cells: ["Changes the population", "More births; parents stay working", "Slow: 16-20 years for births"] },
+          { h: "Later state pension age", cells: ["Adapts to the change", "Longer working lives, lower pension cost", "Phased in over years"] },
+          { h: "Auto-enrolment, tax relief", cells: ["Adapts to the change", "People save for their own retirement", "Builds up over careers"] },
+          { h: "Retraining grants", cells: ["Adapts to the change", "Older workers into jobs in demand", "Months to years"] },
+          { h: "Care homes, adapted housing", cells: ["Adapts to the change", "Care for more older people", "As fast as building allows"] }
+        ]
+      },
       terms: [
         { t: "State pension age", d: "The age from which people can claim the pension paid by the state." },
         { t: "Automatic enrolment", d: "Putting employees into a workplace pension scheme by default, with the right to opt out." },
@@ -93,18 +147,26 @@
       example: {
         scenario: "In the made-up country of Vesland the dependency ratio is rising, hospitals cannot fill nursing posts, and the birth rate has been low for twenty years. The government raises the state pension age from 66 to 68, opens a skilled worker visa for nurses and funds free childcare for young children.",
         steps: [
-          "The higher pension age adapts to ageing: older people stay in work, adding tax revenue and cutting pension costs.",
-          "The nurse visa changes the population by adding working-age migrants, and fills the skills gap within months.",
-          "Free childcare helps parents return to work now and may raise the birth rate, but new babies will not join the workforce for many years."
+          "Higher pension age: adapts to ageing, adds tax revenue, cuts pension costs.",
+          "Nurse visa: changes the population and fills the gap within months.",
+          "Free childcare: helps parents back to work now.",
+          "Free childcare may also raise births, but those babies join the workforce only in 16 to 20 years."
         ],
         answer: "Vesland mixes fast measures (visas, later retirement) with a slow one (family policy) to ease labour shortages and public spending pressure."
       },
       traps: [
-        "Thinking family policy is a quick fix for labour shortages: extra births take 16 to 20 years to become workers; migration and a later pension age act much faster.",
-        "Thinking a higher state pension age reduces labour supply: it keeps older people in work, so it increases it.",
-        "Thinking automatic enrolment forces people to save: employees can opt out; it works because most do not bother to.",
-        "Thinking regional policy tries to stop urbanisation: it aims to spread growth and ease pressure on crowded cities."
-      ]
+        { wrong: "Family policy quickly fixes labour shortages.", right: "Extra births take 16 to 20 years to become workers; migration and a later pension age act much faster." },
+        { wrong: "A higher state pension age reduces labour supply.", right: "It keeps older people in work, so it increases it." },
+        { wrong: "Automatic enrolment forces people to save.", right: "Employees can opt out; it works because most do not bother to." },
+        { wrong: "Regional policy tries to stop urbanisation.", right: "It aims to spread growth and ease pressure on crowded cities." },
+        { wrong: "Building care homes cuts state pension costs.", right: "It adapts care to ageing; pension costs fall through a later pension age or more private saving." }
+      ],
+      check: {
+        q: "What does lifelong learning mean?",
+        options: ["Education and training throughout working life", "Schooling that continues until age 18", "Training given only to new graduates"],
+        answer: 0,
+        why: "Lifelong learning continues through working life, helping older workers and people from declining industries move into new jobs."
+      }
     }
   },
   questions: [

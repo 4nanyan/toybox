@@ -1,0 +1,24 @@
+/* ACCA exam prep: the paper's panel on its level page (acca/bt/), beside the parts drawn by shared/toybox.js */
+.acca-panel { display: grid; gap: 12px; margin-top: 12px; }
+.ap-actions { display: grid; gap: 8px; }
+.ap-act { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1);
+  color: var(--text); text-decoration: none; }
+.ap-act svg { width: 26px; height: 26px; flex: none; color: var(--c); }
+.ap-act span { display: grid; gap: 2px; }
+.ap-act b { font-size: 15px; }
+.ap-act em { font-style: normal; font-size: 13px; color: var(--text-2); }
+.ap-act.hot { background: var(--c); }
+.ap-act.hot b, .ap-act.hot em, .ap-act.hot svg { color: #fff; }
+.ap-card { padding: 16px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-1); }
+.ap-card h2 { margin: 0 0 10px; font-size: 15px; }
+.ap-ready { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ap-ready li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; font-size: 14px; line-height: 1.4; color: var(--text-2); }
+.ap-ready li span { width: 20px; height: 20px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--surface-2); display: grid; place-items: center; font-size: 12px; font-weight: 900; }
+.ap-ready li.ok { color: var(--text); }
+.ap-ready li.ok span { background: var(--good); color: #fff; box-shadow: none; }
+.ap-mocks { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.ap-mocks li { display: flex; justify-content: space-between; }
+.ap-mocks b { font-variant-numeric: tabular-nums; }
+.ap-mocks b.pass { color: var(--good); }
+.ap-mocks b.fail { color: var(--bad); }
+.ap-note { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-2); }
