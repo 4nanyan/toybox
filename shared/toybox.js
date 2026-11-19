@@ -1726,16 +1726,6 @@
         </details>` : ''}
       </main>`;
   }
-  // The build this page runs: the newest ?v= (YYYY-MM-DD.N) of the files it loaded, so a phone can tell whether a new
-  // version has arrived (the service worker keeps old files until a page asks for a new version)
-  function buildOf() {
-    let best = '';
-    document.querySelectorAll('script[src], link[href]').forEach(el => {
-      const m = /[?&]v=(\d{4}-\d{2}-\d{2}\.\d+)/.exec(el.getAttribute('src') || el.getAttribute('href') || '');
-      if (m) { const a = m[1].split('.'), b = best.split('.'); if (!best || a[0] > b[0] || (a[0] === b[0] && Number(a[1]) > Number(b[1]))) best = m[1]; }
-    });
-    return best;
-  }
   // Me: streak and freezes, totals, the daily goal, language, installing, backup, and about
   function renderMe() {
     const T = TEXT[lang], L = A();
@@ -1802,7 +1792,7 @@
             <a class="me-link" href="${root}credits/">${L.credits}${ICON_CHEVRON}</a>
           </div>
           <p class="me-note">${L.deviceNote}</p>
-          <p class="legal" lang="en">© 2026 Toybox · All rights reserved${buildOf() ? ` · build ${buildOf()}` : ''}</p></section>
+          <p class="legal" lang="en">© 2026 Toybox · All rights reserved${window.ToyboxApp && ToyboxApp.BUILD ? ` · build ${ToyboxApp.BUILD}` : ''}</p></section>
       </main>`;
   }
   // Review: today's sets for every course shown (the card the home page had), then each course's boxes

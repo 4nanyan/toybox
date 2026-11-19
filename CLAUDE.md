@@ -91,6 +91,9 @@ This repository is public. Never put personal or sensitive information in it:
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
   the version in every page that loads it: the service worker (sw.js) never fetches a versioned file again once it is
   kept, so a change without a bump never reaches returning visitors.
+  Before each push that changes the site, run `node shared/tools/bump_build.js`: it raises the site's build (`BUILD` in
+  shared/app.js, shown on Me) and the `?v=` of shared/app.js in every page, so one number tells whether a phone has
+  the newest version.
 - No requests to other sites: fonts are self-hosted subsets (shared/fonts/, shared/fonts.css, built by
   shared/tools/build_fonts.py; run it with `--check` after adding text with new characters). The arcade lobby's pack
   counts are written by `node arcade/tools/build_packs.js` (run it when word parts change).

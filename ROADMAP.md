@@ -151,8 +151,9 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
 **Pull to refresh (owner, 2026-11-20).** On every page with the tab bar (Today, Learn, Review, Me, course and level
 pages, the arcade lobby), pulling down at the top shows a circle that turns, then the page is fetched afresh past
 the service worker's kept copy, kept, and reloaded, so a new version shows without closing the app (shared/app.js
-`bindPull`, touch only; never on practice screens, `body.fit`). Me shows the build under the copyright line: the
-newest `?v=` among the files the page loaded.
+`bindPull`, touch only; never on practice screens, `body.fit`). Me shows the build under the copyright line: `BUILD`
+in shared/app.js, raised with every push by `node shared/tools/bump_build.js` (with the `?v=` of shared/app.js in
+every page), so one number changes whatever part of the site changed.
 
 ## Fonts (2026-11-13): served by the site
 
