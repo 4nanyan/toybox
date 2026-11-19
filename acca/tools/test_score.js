@@ -56,5 +56,14 @@ const h = E.scoreMock(p1, half, 50);
 ok(h.section.B[0] === 4 && h.section.B[1] === 8 && h.got === full.max - 4, 'multi-task parts marked one by one');
 ok(Object.values(h.area).reduce((s, a) => s + a[1], 0) === h.max, 'areas add up to the paper');
 
+// Section B part marks
+const grid = { id: 'g', type: 'match', marks: 2, rows: ['a', 'b', 'c', 'd'], cols: ['True', 'False'], answer: [0, 1, 1, 0] };
+const two = { id: 't', type: 'mr', marks: 2, options: ['a', 'b', 'c', 'd', 'e', 'f'], answer: [1, 4] };
+ok(E.partial(grid, [0, 1, 0, 0]) === 1.5 && E.partial(grid, [0, 1, 1, 0]) === 2, 'grid: half a mark a row');
+ok(E.partial(two, [1, 2]) === 1 && E.partial(two, [1, 2, 4]) === 0 && E.partial(two, [1, 4]) === 2, 'pick TWO: a mark each, none if too many');
+ok(E.fixedOrder({ options: ['True', 'False'] }) && E.fixedOrder({ options: ['1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'] }) && !E.fixedOrder({ options: ['Tall', 'Flat', 'Matrix'] }), 'answers that need their order keep it');
+const pB = { items: [{ section: 'B', area: 'a', m: { o: ['a1a'], items: [grid, two] } }] };
+const sB = E.scoreMock(pB, [[[0, 1, 0, 0], [1, 2]]], 50);
+ok(sB.got === 2.5 && sB.max === 4 && sB.missed.includes('a1a'), 'a multi-task question with part marks');
 console.log(`${n - bad}/${n} passed`);
 process.exit(bad ? 1 : 0);
