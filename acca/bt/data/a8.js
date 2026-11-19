@@ -134,6 +134,77 @@
         "Equating cost leadership with the lowest price: it means the lowest cost; price is a separate choice.",
         "Calling a premium niche product plain differentiation: if it serves only a narrow segment, it is differentiation focus."
       ]
+    },
+    a8e: {
+      points: [
+        "A firm's own value chain is only part of the story. The value an end customer finally receives is built up by many organisations: suppliers of materials and parts, the firm itself, distributors and retailers, and the customer.",
+        "**Value system**: Porter's name for the chain of value chains: suppliers' chains feed the organisation's chain, which feeds the chains of its distributors and then its customers. Each organisation's margin forms part of the price the end customer pays.",
+        "**Upstream** links run towards suppliers (and their suppliers); **downstream** links run towards distributors, retailers and customers.",
+        "**Value network**: the same idea seen as a web rather than a single line. It includes every partner whose work adds to the customer's value: outsourced service providers, firms whose products work with yours (such as app makers for a phone brand), and even customers who add value through reviews or user communities.",
+        "Value is created across the network when each partner specialises in what it does best, flows of goods and information are coordinated, and waste and duplication are cut (for example, two firms no longer both holding the same buffer stock).",
+        "**Linkages between chains** are a source of advantage: sharing sales data so a supplier can deliver just in time, designing a product jointly with a supplier, or giving a distributor stock data so its shelves stay full. Shared IT systems and online platforms make this easier.",
+        "**Partnerships** range from long-term supply contracts and preferred supplier status to **strategic alliances** (independent firms cooperating for a shared aim) and **joint ventures**. Benefits: lower costs, shared risk, access to skills, technology and markets, faster innovation.",
+        "Risks of relying on partners: dependence on a few of them, loss of control over quality, confidential information leaking, and harm to reputation when a partner performs badly. Customers usually blame the brand they bought from, not the partner.",
+        "**Outsourcing** moves an activity to a partner that can do it better or more cheaply, so the firm can concentrate on its core strengths. The activity is still part of the network, so the firm must still manage it."
+      ],
+      terms: [
+        { t: "Value system", d: "The linked value chains of an organisation's suppliers, the organisation itself, its distributors and its customers." },
+        { t: "Value network", d: "The web of organisations and relationships that together create the value an end customer receives." },
+        { t: "Upstream", d: "Towards the suppliers of inputs in a value system." },
+        { t: "Downstream", d: "Towards the distributors, retailers and customers in a value system." },
+        { t: "Strategic alliance", d: "An agreement in which independent organisations cooperate and share resources for a common aim." }
+      ],
+      example: {
+        scenario: "Ferrow Bikes assembles electric bikes. Its battery supplier sees Ferrow's production plan online and delivers each week to match it. A courier firm delivers bikes to homes, local dealers service them, and owners share route maps in Ferrow's online community.",
+        steps: [
+          "The battery supplier is upstream; sharing the plan is a linkage that cuts stock and shortages for both firms.",
+          "The courier and the dealers are downstream partners who add value after the bike leaves the factory.",
+          "Owners sharing maps add value for other owners: customers are part of the network too.",
+          "If the courier damages bikes, customers blame Ferrow: the network is only as good as its weakest partner."
+        ],
+        answer: "Ferrow's customers get value from a network of firms and users, so Ferrow gains by managing the links, not only its own factory."
+      },
+      traps: [
+        "Treating the value chain and the value system as the same: the value chain covers one organisation; the value system links the chains of several.",
+        "Thinking an outsourced activity is no longer the firm's concern: it still shapes the customer's value and the firm's reputation.",
+        "Mixing up the directions: suppliers are upstream, distributors and customers are downstream."
+      ]
+    },
+    a8f: {
+      points: [
+        "**Competitiveness** is an organisation's ability to win and keep customers against its rivals while earning an acceptable return. It rests on what the organisation does, day after day, better than or as well as its rivals.",
+        "**Product and service development**: bringing out new or improved products that meet changing needs, and doing it quickly. Where product life cycles are short, a firm that stops updating soon falls behind.",
+        "**Quality**: consistently meeting what customers require (fitness for purpose), not simply luxury. Poor quality brings costs of rework, returns, repairs and complaints and damages reputation. Quality management systems (such as ISO 9001) and total quality management aim to get things right first time.",
+        "**Cost control and efficiency**: producing each unit with fewer resources, through efficient processes, less waste, economies of scale and good buying. Lower costs allow lower prices or a higher margin.",
+        "**Marketing and brand**: understanding customers, setting prices, promoting, and choosing channels. A strong, trusted brand builds loyalty and can support a premium price.",
+        "**Customer service**: help before, during and after the sale: speed, accuracy, friendliness and quick handling of complaints. Good service keeps customers and earns recommendations; keeping a customer is often cheaper than winning a new one.",
+        "**Innovation and technology**: new products (**product innovation**) and better ways of making or delivering them (**process innovation**), such as automation, digital channels and the use of data.",
+        "**People and skills**: recruiting, training, motivating and keeping capable staff. Skills, know-how and a good culture are hard for rivals to copy quickly.",
+        "**Supply chain**: reliable suppliers, good stock control and fast, accurate delivery. A firm can only be as reliable as the suppliers it depends on.",
+        "The mix depends on strategy: a cost leader stresses efficiency and cost control; a differentiator stresses quality, brand, service and innovation. Every firm still needs an acceptable level in all of them. Each activity can be placed in the value chain."
+      ],
+      terms: [
+        { t: "Competitiveness", d: "The ability of an organisation to attract and keep customers against rivals while earning an acceptable return." },
+        { t: "Quality", d: "The degree to which a product or service consistently meets customers' requirements." },
+        { t: "Efficiency", d: "Producing a given output with the least use of resources." },
+        { t: "Process innovation", d: "A new or improved way of producing or delivering an existing product." },
+        { t: "Customer retention", d: "Keeping existing customers buying from the organisation over time." }
+      ],
+      example: {
+        scenario: "Marlow Print, an online printer, charges about the same as its rivals, but orders often arrive late and its website is slow. Its staff are skilled designers, and customers praise the print quality.",
+        steps: [
+          "Price is level with rivals, so cost is not where Marlow loses.",
+          "Late orders point to weak operations and supply chain activities.",
+          "A slow website is a technology weakness that harms the customer experience.",
+          "Print quality and skilled staff are strengths to build on."
+        ],
+        answer: "Marlow should improve delivery reliability and its website while promoting its quality and design skills."
+      },
+      traps: [
+        "Thinking competitiveness only means the lowest price: quality, service, brand and speed can win customers at higher prices.",
+        "Equating quality with luxury: quality means consistently meeting customers' needs, so a cheap product can be high quality.",
+        "Thinking innovation means only new products: a better process that cuts cost or time is innovation too."
+      ]
     }
   },
   questions: [
