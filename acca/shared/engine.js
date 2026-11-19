@@ -187,12 +187,16 @@
       let h = 2166136261; for (const ch of String(q.id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
       let rowOrder = shuffle(q.rows.map((_, i) => i), rng(h));
       if (rowOrder.every((r, k) => q.answer[r] === k)) rowOrder = rowOrder.slice(1).concat(rowOrder[0]);
-      // Each row is a card with its answers as buttons to tap (the exam's grid; a phone's drop-down is slow)
+      // Each row is a card with its answers as buttons to tap (the exam's grid; a phone's drop-down is slow).
+      // The buttons sit side by side while their labels are short enough to read there (two lines at a phone's
+      // width: about 30 characters in two columns, 18 in three), and stack one under another when they are not
+      const longest = Math.max.apply(null, q.cols.map(c => String(c).length));
+      const seg = q.cols.length === 3 ? (longest <= 18 ? 'seg-3' : 'seg-1') : longest <= 30 ? 'seg-2' : 'seg-1';
       rowOrder.forEach(r => {
         const line = document.createElement('div'); line.className = 'ac-mrow'; line.setAttribute('role', 'group');
         const lid = `m-${q.id}-${r}`.replace(/[^a-zA-Z0-9-]/g, '');
         line.setAttribute('aria-labelledby', lid);
-        line.innerHTML = `<p class="ac-mlabel" id="${lid}">${esc(q.rows[r])}</p><div class="ac-seg${q.cols.length > 2 ? ' many' : ''}">${q.cols.map((c, k) =>
+        line.innerHTML = `<p class="ac-mlabel" id="${lid}">${esc(q.rows[r])}</p><div class="ac-seg ${seg}">${q.cols.map((c, k) =>
           `<button type="button" data-r="${r}" data-c="${k}" aria-pressed="false">${esc(c)}</button>`).join('')}</div>`;
         t.appendChild(line);
       });
@@ -247,11 +251,27 @@
     const steps = q.type === 'num' && q.steps ? `<ol class="ac-steps">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '';
     return `<p class="ac-why">${esc(q.why)}</p>${steps}`;
   }
+  // The stem of a question. A long one is a case and an ask: the case in its own box, the last sentence (the ask) in
+  // bold. A gap in a sentence (three or more underscores) is drawn as one
+  function stemHtml(q) {
+    const gap = t => esc(t).replace(/_{3,}/g, '<span class="aq-gap" aria-label="blank"></span>');
+    const m = q.stem.length > 140 && /^([\s\S]*[.!?])\s+([^.!?]*\?|Which[\s\S]*|What[\s\S]*|How[\s\S]*|Match[\s\S]*|Is[\s\S]*|Are[\s\S]*|For[\s\S]*)$/.exec(q.stem);
+    return `<div class="aq-stem">${m ? `<p class="aq-case">${gap(m[1])}</p><p class="aq-ask">${gap(m[2])}</p>` : `<p class="aq-ask">${gap(q.stem)}</p>`}</div>`;
+  }
+  // A score in a ring: pct (0 to 100) as an arc, text in the middle, and a tick where the pass mark sits (mark, in %)
+  function ringHtml(pct, text, mark) {
+    const R = 52, C = 2 * Math.PI * R, p = Math.max(0, Math.min(100, Number(pct) || 0));
+    let tick = '';
+    if (mark != null) { const a = 2 * Math.PI * mark / 100, x = Math.cos(a), y = Math.sin(a); tick = `<line class="mark" x1="${(60 + 44 * x).toFixed(1)}" y1="${(60 + 44 * y).toFixed(1)}" x2="${(60 + 60 * x).toFixed(1)}" y2="${(60 + 60 * y).toFixed(1)}" stroke-width="2.5" stroke-linecap="round"/>`; }
+    return `<div class="res-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="${R}" fill="none" stroke-width="10"/>
+      ${p > 0 ? `<circle class="arc" cx="60" cy="60" r="${R}" fill="none" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C * (1 - p / 100)).toFixed(1)}"/>` : ''}${tick}</svg>
+      <span class="res-num"><span>${text}</span></span></div>`;
+  }
   // Lesson points may use **bold**
   const rich = s => esc(s).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
   // Loads one data script (a part file); resolves when it has run
   function load(src) {
     return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('load ' + src)); document.head.appendChild(s); });
   }
-  window.AccaEngine = Object.assign(api, { render, whyHtml, rich, esc, load });
+  window.AccaEngine = Object.assign(api, { render, whyHtml, stemHtml, ringHtml, rich, esc, load });
 })();

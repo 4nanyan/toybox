@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.12">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.12">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.13">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.13">
 </head>
 <body>
   <header class="bar">
@@ -26,11 +26,11 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.12"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.12"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.13"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.13"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.12"></script>
-  <script src="../../../shared/app.js?v=2026-11-20.13"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.13"></script>
+  <script src="../../../shared/app.js?v=2026-11-20.14"></script>
   <script>
   (() => {
     'use strict';
@@ -51,9 +51,18 @@
     const mode = qs.get('mode') === 'mixed' ? 'mixed' : qs.get('mode') === 'review' ? 'review' : 'set';
     let b = null;
 
-    A.bank('../data/').then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = '<p class="muted">The questions could not be loaded. Check the connection and reload.</p>'; });
+    A.bank('../data/').then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = empty('warn', 'The questions could not be loaded', 'Check the connection and reload the page.', '<button type="button" class="btn-solid" onclick="location.reload()">Reload</button>'); });
 
     const fit = on => document.body.classList.toggle('fit', on);
+    // Small pictures (16 or 24 px, stroke)
+    const svg = (d, w) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+    const PIC = { tick: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', cross: '<path d="M7 7l10 10M17 7L7 17"/>', go: '<path d="M5 12h14M13 6l6 6-6 6"/>', chev: '<path d="m9 5 7 7-7 7"/>',
+      star: '<path d="M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.7l-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/>', calm: '<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8M9 10h.01M15 10h.01"/>',
+      book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>', warn: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>' };
+    // A closing or empty state: a picture, a line, a way on
+    function empty(pic, head, text, actions) {
+      return `<section class="empty"><span class="empty-ic">${svg(PIC[pic] || PIC.book)}</span><h2>${head}</h2><p>${text}</p>${actions ? `<div class="btn-row">${actions}</div>` : ''}</section>`;
+    }
     const poolOf = o => b.questions.filter(x => x.q.o === o).map(x => x.q);
     const keyOfOutcome = o => b.part[b.outcome[o].part].storageKey;
     // Counts per outcome (right, wrong at the first try), kept in the part's progress
@@ -79,8 +88,7 @@
     const back = document.querySelector('.bar .icon-btn');
     function startSet() {
       part = b.part[qs.get('set')];
-      if (!part || !part.has) { page.innerHTML = '<p class="muted">This part is not in the app yet.</p>'; return; }
-      title.textContent = `${part.code || part.id.toUpperCase()} · ${part.title}`;
+      if (!part || !part.has) { page.innerHTML = empty('book', 'This part is not in the app yet', 'It is on the way. The parts that are ready are on the paper\'s page.', '<a class="btn-solid" href="../">All parts</a>'); return; }
       if (window.ToyboxApp) { ToyboxApp.opened(part.storageKey, part.outcomes.length); ToyboxApp.named(part.storageKey, { en: `${part.code} · ${part.title}` }); }
       // (the arrow in the bar leads back to the part's page from a lesson or a question, and from there to the paper)
       back.addEventListener('click', e => { if (!onOverview) { e.preventDefault(); overview(); } });
@@ -92,16 +100,18 @@
     function overview() {
       onOverview = true; fit(false); lessonBtn.hidden = true;
       const p = A.progress(part.storageKey), done = learnt(), next = part.outcomes.find(x => !done.includes(x.id));
-      sub.textContent = `${done.length} of ${part.outcomes.length} outcomes learnt`;
+      // (the part's name and count are in the page itself here; the bar says where the page belongs)
+      title.textContent = b.BT.meta.name || 'ACCA BT'; sub.textContent = `ACCA ${b.BT.meta.paper || 'BT'}`;
       const box = id => { if (!R) return 0; const hit = R.boxes(x => x === `${part.storageKey}|${id}`)[0]; return hit ? hit[1] : 0; };
       const row = (o, i) => {
         const isDone = done.includes(o.id), st = p.st[o.id], tried = Array.isArray(st) && st[0] + st[1] > 0;
         const state = isDone ? `<span class="po-state done">Learnt${box(o.id) ? ` · review box ${Math.min(7, box(o.id))}` : ''}</span>`
           : tried ? `<span class="po-state on">In progress · ${st[0]} right, ${st[1]} wrong</span>` : '<span class="po-state">Not started</span>';
-        return `<li class="po-row${isDone ? ' done' : ''}${o.id === opened ? ' open' : ''}" data-o="${o.id}">
+        return `<li class="po-row${isDone ? ' done' : tried ? ' doing' : ''}${o.id === opened ? ' open' : ''}" data-o="${o.id}">
           <button type="button" class="po-head" aria-expanded="${o.id === opened}">
-            <span class="po-num" aria-hidden="true">${isDone ? '✓' : i + 1}</span>
+            <span class="po-num" aria-hidden="true">${isDone ? svg(PIC.tick, 3) : i + 1}</span>
             <span class="po-text"><span class="po-ref">${esc(o.ref)}</span><span class="po-name">${esc(o.text)}</span>${state}</span>
+            <span class="po-chev">${svg(PIC.chev, 2.4)}</span>
           </button>
           <div class="po-go"${o.id === opened ? '' : ' hidden'}>
             <button type="button" class="btn-soft" data-act="lesson">Lesson</button>
@@ -112,10 +122,10 @@
           <p class="po-code">${esc(part.code)}</p><h1 class="po-title">${esc(part.title)}</h1>
           <div class="po-meter" aria-hidden="true">${part.outcomes.map(o => `<i class="${done.includes(o.id) ? 'on' : ''}"></i>`).join('')}</div>
           <p class="po-count">${done.length} of ${part.outcomes.length} outcomes learnt</p>
-          ${next ? `<button type="button" class="btn-solid po-next" id="po-next"><span>${done.length ? 'Continue' : 'Start'}</span><small>${esc(next.ref)} · ${esc(next.text)}</small></button>`
+          ${next ? `<button type="button" class="btn-solid po-next" id="po-next"><span>${done.length ? 'Continue' : 'Start'}</span><small>${esc(next.ref)} · ${esc(next.text)}</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>`
             : `<p class="po-all">Every outcome learnt. They come back in the review.</p><div class="btn-row"><a class="btn-solid" href="./?mode=mixed&amp;areas=${part.area}">Mixed practice on area ${part.area.toUpperCase()}</a></div>`}
         </section>
-        <h2 class="po-h">Outcomes</h2>
+        <h2 class="sec-h">Outcomes</h2>
         <ol class="po-list">${part.outcomes.map(row).join('')}</ol>`;
       window.scrollTo(0, 0);
       const nb = document.getElementById('po-next');
@@ -132,10 +142,11 @@
         li.querySelector('[data-act="questions"]').onclick = () => { begin(o); ask(); };
       });
     }
-    function begin(o) { onOverview = false; opened = o.id; cur = o; streak = []; asked = new Set(); }
+    function begin(o) { onOverview = false; opened = o.id; cur = o; streak = []; asked = new Set(); title.textContent = `${part.code || part.id.toUpperCase()} · ${part.title}`; }
     // A lesson as a deck of cards (acca/shared/lesson.js); its last card leads to the questions
     function showLesson(o, first, start) {
       onOverview = false; fit(true); lessonBtn.hidden = true;
+      sub.textContent = `${o.ref} · Lesson`;
       const L = b.lessons[o.id] || { points: [] }, pool = poolOf(o.id);
       const ready = pool.length >= NEED && pool.some(q => q.marks === 2);
       page.innerHTML = '<div class="fit-fill" id="deck-box"></div>';
@@ -159,6 +170,7 @@
     // An outcome learnt before is practised the same way and stays learnt
     function ask() {
       onOverview = false;
+      sub.textContent = `${cur.ref} · Questions`;
       const q = pickFor(cur.id, new Set(streak)), was = learnt().includes(cur.id);
       asked.add(q.id);
       question(q, ok => {
@@ -186,7 +198,7 @@
       const learnt = new Set();
       Object.values(b.part).forEach(p => A.progress(p.storageKey).mastered.forEach(o => learnt.add(o)));
       let pool = b.questions.filter(x => (!areas.length || areas.includes(x.area)) && (areas.length || learnt.has(x.q.o)));
-      if (!pool.length) { page.innerHTML = '<p class="muted">Learn an outcome first: mixed practice asks about what you have learnt.</p><div class="btn-row"><a class="btn-solid" href="../">All parts</a></div>'; return; }
+      if (!pool.length) { page.innerHTML = empty('book', 'Nothing to mix yet', 'Mixed practice asks about the outcomes you have learnt. Learn one first.', '<a class="btn-solid" href="../">All parts</a>'); return; }
       // Weak outcomes more often: weight 1 + 2 x their share of wrong first answers
       const w = x => { const s = A.progress(keyOfOutcome(x.q.o)).st[x.q.o] || [0, 0]; return 1 + 2 * (s[1] / Math.max(1, s[0] + s[1])); };
       const list = [];
@@ -203,7 +215,7 @@
       title.textContent = 'Review';
       const ids = R ? R.session(A.isBt, qs.get('more') === '1', A.GROUP) : [];
       const items = ids.map(id => { const o = id.slice(id.indexOf('|') + 1); return b.outcome[o] ? { id, o } : null; }).filter(Boolean).filter(x => poolOf(x.o).length);
-      if (!items.length) { page.innerHTML = '<p class="muted">Nothing is due today.</p><div class="btn-row"><a class="btn-solid" href="../">Back</a></div>'; return; }
+      if (!items.length) { page.innerHTML = empty('calm', 'Nothing is due today', 'Each outcome you learn comes back on its day, at growing gaps. Until then, learn a new one.', '<a class="btn-solid" href="../">Back to BT</a>'); return; }
       run(items.map(x => pickFor(x.o, new Set())), 'Review done', (q, ok) => R.grade(`${keyOfOutcome(q.o)}|${q.o}`, ok, A.GROUP));
     }
 
@@ -212,8 +224,13 @@
       let i = 0, right = 0;
       const one = () => {
         if (i >= list.length) {
-          fit(false); A.sound.done(right / list.length >= 0.5);
-          page.innerHTML = `<h2>${esc(doneTitle)}</h2><p class="score-big ${right / list.length >= 0.5 ? 'pass' : 'fail'}">${right}/${list.length}</p><div class="btn-row"><a class="btn-solid" href="../">Back to BT</a></div>`;
+          // (green from the exam's pass mark up)
+          const pct = Math.round(100 * right / list.length), ok = pct >= b.BT.meta.exam.passMark;
+          fit(false); A.sound.done(ok); sub.textContent = '';
+          page.innerHTML = `<section class="res-card ${ok ? 'pass' : ''}">${E.ringHtml(pct, `${pct}<small>%</small>`)}
+            <p class="res-verdict">${esc(doneTitle)}</p><p class="res-line">${right} of ${list.length} right at the first try</p></section>
+            <div class="btn-row">${mode === 'mixed' ? `<a class="btn-soft" href="./${esc(location.search)}">Again</a>` : ''}<a class="btn-solid" href="../">Back to BT</a></div>`;
+          window.scrollTo(0, 0);
           return;
         }
         const q = list[i];
@@ -231,16 +248,8 @@
     }
 
     // ---------- One question ----------
-    // decide(ok) returns { next (label), go (what Next does), note (a line under the verdict), learnt }.
+    // decide(ok) returns { next (label), go (what Next does), note (a line beside the verdict), learnt, partDone }.
     // ctx: { run, need } in a part (the dots of the run of right answers), { n, of } in a list
-    const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-    const ICON_NO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>';
-    // A long stem is a case and an ask: the case in its own box, the last sentence (the ask) in bold. A gap shows as one
-    function stemHtml(q) {
-      const gap = t => esc(t).replace(/_{3,}/g, '<span class="aq-gap" aria-label="blank"></span>');
-      const m = q.stem.length > 140 && /^([\s\S]*[.!?])\s+([^.!?]*\?|Which[\s\S]*|What[\s\S]*|How[\s\S]*|Match[\s\S]*|Is[\s\S]*|Are[\s\S]*|For[\s\S]*)$/.exec(q.stem);
-      return m ? `<p class="aq-case">${gap(m[1])}</p><p class="aq-ask">${gap(m[2])}</p>` : `<p class="aq-ask">${gap(q.stem)}</p>`;
-    }
     const dotsHtml = (run, need) => `<span class="aq-run" aria-label="${run} of ${need} in a row">${Array.from({ length: need }, (_, k) => `<i class="${k < run ? 'on' : ''}"></i>`).join('')}</span>`;
     // Right answers in a row on this page, whatever the question (the climbing reward)
     let combo = 0;
@@ -249,9 +258,9 @@
       const c = ctx || {};
       page.innerHTML = `<div class="quiz aq">
         <div class="q-card ac-q">
-          <div class="aq-top"><span class="aq-chip ref">${esc(ref)}</span><span class="aq-chip">${q.marks} mark${q.marks > 1 ? 's' : ''}</span>
+          <div class="aq-top"><span class="chip ref">${esc(ref)}</span><span class="chip">${q.marks} mark${q.marks > 1 ? 's' : ''}</span>
             ${c.need ? dotsHtml(c.run, c.need) : c.of ? `<span class="aq-of">${c.n} / ${c.of}</span>` : ''}</div>
-          ${stemHtml(q)}
+          ${E.stemHtml(q)}
           <p class="aq-task">${esc(E.task(q))}${q.type === 'mr' ? ` <span class="aq-count" id="aq-count">0 of ${q.answer.length} chosen</span>` : ''}</p>
           <div id="ans"></div>
         </div>
@@ -281,8 +290,9 @@
         const run = page.querySelector('.aq-run');
         if (run && c.need) run.outerHTML = dotsHtml(d.full ? c.need : ok ? Math.min(c.need, c.run + 1) : 0, c.need);
         const key = q.type === 'match' ? '' : `<p class="aq-key"><span>Answer</span> ${esc(E.keyText(q))}</p>`;
-        sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt"><p class="cap"><span>${d.partDone ? `${esc(part.code)} complete!` : 'Outcome learnt!'}</span></p><em>${esc(cur ? `${cur.ref} · in your review from tomorrow` : '')}</em></div>` : ''}
-          <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${ok ? ICON_OK : ICON_NO}</span><b>${ok ? 'Right' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
+        sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt"><span class="aq-medal">${d.partDone ? svg(PIC.star, 2.2) : svg(PIC.tick, 3)}</span><div><b>${d.partDone ? `${esc(part.code)} complete` : 'Outcome learnt'}</b>
+            <em>${d.partDone ? 'Every outcome of this part is in your review' : esc(cur ? `${cur.ref} · in your review from tomorrow` : '')}</em></div></div>` : ''}
+          <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${svg(ok ? PIC.tick : PIC.cross, 3)}</span><b>${ok ? 'Right' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
           ${ok ? '' : key}${E.whyHtml(q)}
           <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
         sheet.classList.add('up'); sheet.parentNode.classList.add('answered');

@@ -16,13 +16,13 @@
   <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../shared/app.css?v=2026-11-14.2">
-  <link rel="stylesheet" href="../shared/panel.css?v=2026-11-20.12">
+  <link rel="stylesheet" href="../shared/panel.css?v=2026-11-20.13">
 </head>
 <body data-page="level" data-course="acca" data-step="acca-bt" data-root="../../">
   <div id="app"></div>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/engine.js?v=2026-11-20.12"></script>
-  <script src="../shared/acca.js?v=2026-11-20.12"></script>
+  <script src="../shared/engine.js?v=2026-11-20.13"></script>
+  <script src="../shared/acca.js?v=2026-11-20.13"></script>
   <script>
   (() => {
     'use strict';
@@ -32,17 +32,32 @@
     let bank = null;
     A.bank('data/').then(b => { bank = b; place(); }, e => console.error(e));
     document.addEventListener('toybox:drawn', () => place());
+    // On a phone the list of parts comes straight after the three buttons, and what is read once in a while (ready
+    // for the exam, the mock results, the exam's facts) goes under the list; on a wide screen all of it sits in the
+    // side column (shared/toybox.css splits the page from 1024 px)
+    const wide = window.matchMedia('(min-width: 1024px)');
+    if (wide.addEventListener) wide.addEventListener('change', () => place());
     function place() {
-      const side = document.querySelector('#app .split-side');
+      const side = document.querySelector('#app .split-side'), main = document.querySelector('#app .split-main');
       if (!side || !bank) return;
-      const old = side.querySelector('.acca-panel'); if (old) old.remove();
-      side.insertAdjacentHTML('beforeend', panel(bank));
+      document.querySelectorAll('#app .acca-panel, #app .acca-info').forEach(x => x.remove());
+      side.insertAdjacentHTML('beforeend', actions(bank));
+      (wide.matches || !main ? side : main).insertAdjacentHTML('beforeend', info(bank));
+      if (main) group(main, bank);
     }
-    function panel(b) {
-      const BT = b.BT, X = BT.meta.exam;
-      const due = R ? R.todayCount(A.isBt, A.GROUP) : 0, more = R ? R.moreCount(A.isBt) : 0;
-      const plan = A.mockPlan(b), mocks = A.mocks();
-      const marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
+    const icon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+    function actions(b) {
+      const X = b.BT.meta.exam, due = R ? R.todayCount(A.isBt, A.GROUP) : 0, more = R ? R.moreCount(A.isBt) : 0;
+      const plan = A.mockPlan(b), marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
+      const act = (href, pic, name, line, hot) => `<a class="ap-act${hot ? ' hot' : ''}" href="${href}"><i>${icon(pic)}</i><b>${name}</b><em>${line}</em></a>`;
+      return `<nav class="acca-panel ap-actions" lang="en" aria-label="Practice">
+        ${act(`study/?mode=review${due ? '' : '&amp;more=1'}`, '<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>', 'Review', due ? `${due} due today` : more ? `${more} more` : 'Nothing due', due > 0)}
+        ${act('study/?mode=mixed', '<path d="M4 7h11l-3-3M20 17H9l3 3"/>', 'Mixed practice', 'Weak spots first')}
+        ${act('mock/', '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', plan.full ? 'Mock exam' : 'Mini mock', `${marks} marks · ${plan.minutes} min`)}
+      </nav>`;
+    }
+    function info(b) {
+      const BT = b.BT, X = BT.meta.exam, mocks = A.mocks();
       let done = 0, all = 0;
       BT.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; }));
       // Ready to sit the exam: the whole syllabus learnt, the last three full mocks at READY % or more (a margin
@@ -56,24 +71,44 @@
         [last3.length === 3 && last3.every(m => m.pct >= READY), `The last 3 full mock exams at ${READY}% or more`],
         [!!last && Object.values(last.area || {}).every(([g, mx]) => !mx || 100 * g / mx >= X.passMark), `No area under ${X.passMark}% in the last mock`]
       ];
-      const icon = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-      return `<section class="acca-panel" lang="en">
-        <div class="ap-actions">
-          <a class="ap-act${due ? ' hot' : ''}" href="study/?mode=review${due ? '' : '&amp;more=1'}">${icon('<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>')}<span><b>Review</b><em>${due ? `${due} due today` : more ? `${more} more to review` : 'Nothing due'}</em></span></a>
-          <a class="ap-act" href="study/?mode=mixed">${icon('<path d="M4 7h11l-3-3M20 17H9l3 3"/>')}<span><b>Mixed practice</b><em>What you have learnt, weak spots first</em></span></a>
-          <a class="ap-act" href="mock/">${icon('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>')}<span><b>${plan.full ? 'Mock exam' : 'Mini mock'}</b><em>${marks} marks · ${plan.minutes} minutes</em></span></a>
-        </div>
+      const met = checks.filter(c => c[0]).length;
+      return `<section class="acca-info" lang="en">
         <div class="ap-card">
-          <h2>Ready for the exam?</h2>
+          <h2>Ready for the exam? <span class="ap-met${met === checks.length ? ' all' : ''}">${met} of ${checks.length}</span></h2>
           <ul class="ap-ready">${checks.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : ''}</span>${esc(t)}</li>`).join('')}</ul>
         </div>
-        ${mocks.length ? `<div class="ap-card"><h2>Mock exams</h2><ol class="ap-mocks">${mocks.slice(-6).reverse().map(m => `<li><span>${esc(m.date)} · ${m.full ? 'Full' : 'Mini'}</span><b class="${m.pct >= X.passMark ? 'pass' : 'fail'}">${m.pct}%</b></li>`).join('')}</ol></div>` : ''}
+        ${mocks.length ? `<div class="ap-card"><h2>Mock exams</h2><ol class="ap-mocks">${mocks.slice(-6).reverse().map(m => `<li><span>${esc(m.date)} · ${m.full ? 'Full' : 'Mini'}</span><i aria-hidden="true"><u class="${m.pct >= X.passMark ? 'pass' : ''}" style="width:${Math.max(0, Math.min(100, m.pct))}%"></u></i><b class="${m.pct >= X.passMark ? 'pass' : 'fail'}">${m.pct}%</b></li>`).join('')}</ol></div>` : ''}
         <p class="ap-note">The exam: ${X.minutes} minutes, 100 marks, pass mark ${X.passMark}%. Section A: ${X.otq2 + X.otq1} objective test questions (${X.otq2} of 2 marks, ${X.otq1} of 1); Section B: ${X.mtq} multi-task questions of ${X.mtqMarks} marks, one per area. The syllabus follows ACCA's study guide for ${esc(BT.meta.syllabus.replace('/', ' to '))}; every question is written for this app.</p>
       </section>`;
     }
+    // The list of parts drawn by shared/toybox.js is one long run of rows (its rows follow the syllabus' parts in
+    // code order, as ACCA_BT_PARTS does): here each syllabus area gets its heading, and an area with nothing in
+    // the app yet folds into its heading (a tap shows its parts)
+    function group(main, b) {
+      const list = main.querySelector('ol.steps'); if (!list) return;
+      list.querySelectorAll('.ap-area').forEach(x => x.remove());
+      const rows = Array.from(list.querySelectorAll(':scope > li.step'));
+      rows.forEach(r => { r.hidden = false; r.classList.remove('ap-last'); });
+      if (rows.length !== b.BT.areas.reduce((n, a) => n + a.parts.length, 0)) return;
+      let k = 0;
+      b.BT.areas.forEach(a => {
+        const mine = rows.slice(k, k + a.parts.length); k += a.parts.length;
+        if (!mine.length) return;
+        const soon = a.parts.every(p => !b.part[p.id].has), n = `${a.parts.length} part${a.parts.length > 1 ? 's' : ''}`;
+        const head = document.createElement('li'); head.className = 'ap-area' + (soon ? ' soon' : ''); head.lang = 'en';
+        const inner = `<span class="ap-letter" aria-hidden="true">${esc(a.id.toUpperCase())}</span><span class="ap-area-text"><b>${esc(a.title)}</b><em>${soon ? `${n} · coming soon` : n}</em></span>`;
+        head.innerHTML = soon ? `<button type="button" aria-expanded="false">${inner}${icon('<path d="m9 5 7 7-7 7"/>')}</button>` : `<div>${inner}</div>`;
+        list.insertBefore(head, mine[0]);
+        mine[mine.length - 1].classList.add('ap-last');
+        if (soon) {
+          mine.forEach(r => { r.hidden = true; });
+          head.firstChild.onclick = () => { const open = head.firstChild.getAttribute('aria-expanded') !== 'true'; head.firstChild.setAttribute('aria-expanded', String(open)); mine.forEach(r => { r.hidden = !open; }); };
+        }
+      });
+    }
   })();
   </script>
-  <script src="../../shared/app.js?v=2026-11-20.13"></script>
+  <script src="../../shared/app.js?v=2026-11-20.14"></script>
   <script src="../../shared/toybox.js?v=2026-11-20.3"></script>
 </body>
 </html>

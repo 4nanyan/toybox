@@ -77,7 +77,7 @@ The study app shows a lesson as a deck of cards: big idea, key points (two per c
 cards), the worked example (one step per tap), watch out, and a quick check. Fields of `lessons[<outcome>]`:
 
 - `tldr` (required): the whole outcome in one sentence of at most 140 characters.
-- `cap` (required): the caption on the first card, at most 4 words and 22 characters (the caption style fails on long text).
+- `cap` (required): the outcome in a few words, the headline of the first card: at most 4 words and 22 characters.
 - `icon` (required): one of `building people stakeholders scale law shield globe chart coins factory leaf cpu target
   layers arrows handshake search cycle flag lock book bulb warning money growth`.
 - `points` (3-8): each `{ h, t }`: a heading of 1-5 words and a text of at most 40 words (`**bold**` allowed); one
