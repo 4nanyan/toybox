@@ -575,6 +575,17 @@ a scale, or economics curves in SVG), the terms as flip cards, the worked exampl
 wrong -> right, and a quick check; every area A lesson was rewritten for it (`tldr`, `icon`, points as `{ h, t }`,
 `visual`, traps as `{ wrong, right }`, `check`; FORMAT.md, checked by `check_bt.js`).
 
+**A part's own page, and questions with care (owner, 2026-11-20).** A part (`study/?set=a1`) opens on its own
+page: a header with the part's meter and "Continue" to the next outcome not learnt, then every outcome with its
+state (learnt with its review box, in progress, not started); tapping one offers its lesson or its questions (or
+"Practise again" once learnt, which never undoes mastery), and `&o=<outcome>` opens one lesson directly. The bar's
+arrow leads back to the part's page. The question screen got the deck's look: chips for the outcome and the marks,
+three dots for the run of right answers that learns the outcome, a long stem split into the case (in a box) and the
+ask (in bold), gaps drawn as gaps, the task in words ("Choose TWO" with a count, "Answer each row", "Type the
+number"), grids as rows of tap buttons instead of drop-downs (the mock exam too), and a sheet with a coloured
+verdict, the right answer in words when missed, the explanation, and "Outcome learnt" with a check on the third
+right answer.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
