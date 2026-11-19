@@ -64,7 +64,7 @@
     function startSet() {
       part = b.part[qs.get('set')];
       if (!part || !part.has) { page.innerHTML = '<p class="muted">This part is not in the app yet.</p>'; return; }
-      title.textContent = `${part.id.toUpperCase()} · ${part.title}`;
+      title.textContent = `${part.code || part.id.toUpperCase()} · ${part.title}`;
       nextOutcome();
     }
     function nextOutcome() {
@@ -123,7 +123,7 @@
     }
     function partDone() {
       fit(false); lessonBtn.hidden = true;
-      page.innerHTML = `<h2>${esc(part.id.toUpperCase())} learnt</h2><p class="muted">Every outcome of this part is learnt and in the review.</p>
+      page.innerHTML = `<h2>${esc(part.code || part.id.toUpperCase())} learnt</h2><p class="muted">Every outcome of this part is learnt and in the review.</p>
         <div class="btn-row"><a class="btn-solid" href="./?mode=mixed&amp;areas=${part.area}">Mixed practice on area ${part.area.toUpperCase()}</a><a class="btn-soft" href="../">All parts</a></div>
         <p class="muted">To go over a lesson again:</p><div class="parts" style="margin-left:0">${part.outcomes.map(o => `<button type="button" class="part" data-o="${o.id}" style="text-align:left"><span class="part-name">${esc(o.ref)} · ${esc(o.text)}</span></button>`).join('')}</div>`;
       page.querySelectorAll('[data-o]').forEach(x => { x.onclick = () => { cur = part.outcomes.find(o => o.id === x.dataset.o); streak = []; asked = new Set(); showLesson(cur, false); }; });

@@ -528,12 +528,19 @@ every wrong option, coverage, near-duplicate stems, key positions and lengths, `
 Saved: `acca-bt-<part>-v1` (`{ mastered, st, last }`), `acca-bt-mock-v1` (the paper in progress), `acca-bt-mocks-v1`
 (results). The Learn page links to it; the backup carries the parts and their review schedules.
 
-**Content and checks.** All original. The outcome list follows the published structure (areas A-F and their
-subject areas) in this app's own words; its reference codes are not yet checked against the current study guide
-(`meta.verified: false`; a check of the codes against a study guide PDF the owner downloads for private use is
-planned as `acca/tools/check_outcomes.py`). Target per outcome: about 12 questions (about 60% multiple choice, 20%
-multiple response, 10% matching, number entry where numbers come up), and one multi-task question per part; an item
-is used only once a second session has solved it blind (`solve`) and a third has checked facts and wording (`fact`).
+**Content and checks.** All original. The syllabus (`outcomes.js`) follows ACCA's syllabus and study guide for exams
+from September 2026 to June 2027 (read on accaglobal.com 2026-11-19; ACCA lists no changes from 2025-26): its area,
+subject-area and outcome codes, with every outcome in this app's own words and a few close outcomes taught together.
+Checking it against the guide changed area A: nine subject areas (A8 Environmental and sustainability factors is
+new, Competitive factors is A9), 11 outcomes added (how organisations differ, the agency relationship, legal duties
+for data protection, cost behaviour, government responses to demographic change, the accountant's changing role,
+the value network, the activities that make an organisation competitive, and the three of A8), and three outcomes
+taught before are outside the syllabus (employment law, consumer protection, maximum and minimum prices): they keep
+their ids and content with `off: true` and are never asked. Part ids never change, so part `a8` is code A9 and part
+`a9` code A8; the pages show and sort by the code. Areas B to F are listed outcome by outcome, without content yet.
+Target per outcome: about 12 questions (about 60% multiple choice, 20% multiple response, 10% matching, number entry
+where numbers come up), and one multi-task question per part; an item is used only once a second session has solved
+it blind (`solve`) and a third has checked facts and wording (`fact`).
 
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.

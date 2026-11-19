@@ -25,7 +25,11 @@ const outcomes = new Map(), parts = new Map();
 BT.areas.forEach(a => a.parts.forEach(p => {
   parts.set(p.id, { area: a.id, p });
   if (p.storageKey !== `acca-bt-${p.id}-v1`) err(p.id, 'storage key');
-  p.outcomes.forEach(o => { if (outcomes.has(o.id)) err(o.id, 'outcome id twice'); outcomes.set(o.id, { area: a.id, part: p.id, o }); });
+  if (!/^[A-F]\d$/.test(p.code || '')) err(p.id, 'part code like A1');
+  p.outcomes.forEach(o => {
+    if (outcomes.has(o.id)) err(o.id, 'outcome id twice'); outcomes.set(o.id, { area: a.id, part: p.id, o });
+    if (!o.off && !/^[A-F]\d(\([a-k]\))?(, [A-F]\d\([a-k]\))*$|^[A-F]\d-[A-F]\d$/.test(o.ref || '')) err(o.id, `ref ${o.ref}`);
+  });
 }));
 
 const ids = new Set(), stems = [];
@@ -95,7 +99,7 @@ for (const f of partFiles) {
   if (!parts.has(id)) { err(f, 'no such part in outcomes.js'); continue; }
   if (!d) { err(f, `does not set ACCA_BT_DATA.${id}`); continue; }
   const P = parts.get(id).p;
-  P.outcomes.forEach(o => {
+  P.outcomes.filter(o => !o.off).forEach(o => {
     const L = d.lessons && d.lessons[o.id];
     if (!L) return err(o.id, 'no lesson');
     if (!Array.isArray(L.points) || L.points.length < 3 || !L.points.every(isStr)) err(o.id, 'lesson needs 3+ points');
@@ -143,7 +147,7 @@ locked.forEach(id => { if (!ids.has(id)) err(id, 'in ids.lock but gone (mark it 
 if (process.argv.includes('--lock')) fs.writeFileSync(LOCK, Array.from(new Set(locked.concat(Array.from(ids)))).sort().join('\n') + '\n');
 
 // Coverage: outcomes with content, questions per outcome
-const filled = Array.from(outcomes.values()).filter(x => fs.existsSync(path.join(DATA, x.part + '.js')));
+const filled = Array.from(outcomes.values()).filter(x => !x.o.off && fs.existsSync(path.join(DATA, x.part + '.js')));
 filled.forEach(({ o }) => {
   const b = stats.byOutcome[o.id];
   if (!b || b.all < 8) warn(o.id, `${b ? b.all : 0} questions (12 aimed)`);
