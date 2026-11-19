@@ -40,6 +40,10 @@ function checkQ(q, where, partId, inMtq) {
   if (!isStr(q.id)) return err(where, 'no id');
   where = q.id;
   if (ids.has(q.id)) err(where, 'id twice'); ids.add(q.id);
+  // (an outcome outside the syllabus is never asked: its items keep their ids and are not checked further)
+  if (!inMtq && outcomes.has(q.o) && outcomes.get(q.o).o.off) return false;
+  // (a question retired by hand: off: true keeps its id and is never asked)
+  if (q.off) { ids.add(q.id); return false; }
   if (!inMtq) {
     if (!outcomes.has(q.o)) err(where, `unknown outcome ${q.o}`);
     else if (outcomes.get(q.o).part !== partId) err(where, `outcome ${q.o} is not in part ${partId}`);
@@ -57,8 +61,14 @@ function checkQ(q, where, partId, inMtq) {
     opts.forEach((_, i) => { if (!keys.includes(i) && !isStr(q.wrong && q.wrong[i])) err(where, `no reason for wrong option ${i}`); });
     if (q.wrong) Object.keys(q.wrong).forEach(k => { if (keys.includes(Number(k))) err(where, `a reason given for key ${k}`); });
   };
+  // The exam's shapes (ACCA specimen, 2026-11-19): 1 mark: one of 3, True/False or Yes/No (2), or TWO of 3;
+  // 2 marks: one of 4, TWO of 4-5, a grid of 2-4 rows. A multi-task question's items: 2 marks each, a grid of up
+  // to 4 rows, a pick of up to FOUR of 8, or one of 3-4
+  const TF = o => Array.isArray(o) && o.length === 2 && /^(true|yes)$/i.test(o[0]) && /^(false|no)$/i.test(o[1]);
   if (q.type === 'mc') {
-    if (!Array.isArray(opts) || opts.length < 3 || opts.length > 4 || !opts.every(isStr)) return err(where, 'mc needs 3-4 options');
+    const want = inMtq ? [3, 4] : q.marks === 1 ? [2, 3] : [4, 4];
+    if (!Array.isArray(opts) || opts.length < want[0] || opts.length > want[1] || !opts.every(isStr)) return err(where, `mc at ${q.marks} mark${q.marks > 1 ? 's' : ''} needs ${want[0]}-${want[1]} options`);
+    if (opts.length === 2 && !TF(opts)) err(where, 'a 2-option item is True/False or Yes/No');
     if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= opts.length) return err(where, 'mc answer out of range');
     if (new Set(opts.map(s => s.trim().toLowerCase())).size !== opts.length) err(where, 'options repeat');
     wrongAll([q.answer]);
@@ -66,15 +76,18 @@ function checkQ(q, where, partId, inMtq) {
     const len = opts.map(s => s.length), max = Math.max(...len);
     if (len[q.answer] === max && len.filter(l => l === max).length === 1) stats.longestKey++;
   } else if (q.type === 'mr') {
-    if (!Array.isArray(opts) || opts.length < 4 || opts.length > 6 || !opts.every(isStr)) return err(where, 'mr needs 4-6 options');
+    const want = inMtq ? [4, 8] : q.marks === 1 ? [3, 3] : [4, 5];
+    if (!Array.isArray(opts) || opts.length < want[0] || opts.length > want[1] || !opts.every(isStr)) return err(where, `mr at ${q.marks} mark${q.marks > 1 ? 's' : ''} needs ${want[0]}-${want[1]} options`);
     const a = q.answer;
     if (!Array.isArray(a) || a.length < 2 || a.length >= opts.length || !a.every(i => Number.isInteger(i) && i >= 0 && i < opts.length)) return err(where, 'mr answer: 2 or more keys, not all, in range');
+    if (!inMtq && a.length !== 2) err(where, 'Section A asks for TWO only');
+    if (inMtq && a.length > 4) err(where, 'at most FOUR keys');
     if (a.some((v, i) => i && a[i - 1] >= v)) err(where, 'mr answer must be sorted, no repeats');
     const N = ['', '', 'TWO', 'THREE', 'FOUR', 'FIVE'][a.length];
     if (!new RegExp(`\\b${N}\\b`).test(q.stem)) err(where, `mr stem must say ${N}`);
     wrongAll(a);
   } else if (q.type === 'match') {
-    if (!Array.isArray(q.rows) || q.rows.length < 2 || q.rows.length > 5 || !q.rows.every(isStr)) return err(where, 'match needs 2-5 rows');
+    if (!Array.isArray(q.rows) || q.rows.length < 2 || q.rows.length > 4 || !q.rows.every(isStr)) return err(where, 'match needs 2-4 rows');
     if (!Array.isArray(q.cols) || q.cols.length < 2 || q.cols.length > 4 || !q.cols.every(isStr)) return err(where, 'match needs 2-4 cols');
     if (!Array.isArray(q.answer) || q.answer.length !== q.rows.length || !q.answer.every(i => Number.isInteger(i) && i >= 0 && i < q.cols.length)) err(where, 'match answer: a col per row');
   } else if (q.type === 'num') {
@@ -85,6 +98,7 @@ function checkQ(q, where, partId, inMtq) {
   } else err(where, `unknown type ${q.type}`);
   const live = Array.isArray(q.rev) && q.rev.includes('solve') && q.rev.includes('fact');
   if (!inMtq) {
+    if (q.type === 'num' && !/^a[45]/.test(q.o)) err(where, 'number entry only in economics (A4, A5): the exam has almost no calculations');
     stats.questions++; if (live) stats.live++;
     const bo = stats.byOutcome[q.o] = stats.byOutcome[q.o] || { all: 0, live: 0, m2: 0, types: {} };
     bo.all++; if (live) bo.live++; if (q.marks === 2) bo.m2++; bo.types[q.type] = 1;
@@ -117,15 +131,32 @@ for (const f of partFiles) {
     if (!Array.isArray(m.o) || !m.o.length || !m.o.every(x => outcomes.has(x))) err(where, 'outcomes');
     if (!isStr(m.scenario)) err(where, 'no scenario');
     if (!Array.isArray(m.items) || !m.items.length) return err(where, 'no items');
+    if (m.o.some(x => outcomes.has(x) && outcomes.get(x).o.off)) { m.items.forEach(q => ids.add(q.id)); return; }
     let sum = 0, allLive = true;
     m.items.forEach((q, k) => {
       if (q.id !== `${m.id}-${k + 1}`) err(where, `item ${k + 1} id must be ${m.id}-${k + 1}`);
       if (!checkQ(q, `${where}-${k + 1}`, id, true)) allLive = false; sum += q.marks || 0;
     });
     if (sum !== BT.meta.exam.mtqMarks) err(where, `items add up to ${sum}, not ${BT.meta.exam.mtqMarks}`);
+    if (!m.items.every(q => q.marks === 2)) warn(where, 'the exam builds a multi-task question from two 2-mark tasks');
     stats.mtq++;
     if (allLive && Array.isArray(m.rev) && m.rev.includes('solve') && m.rev.includes('fact')) stats.mtqLive++;
   });
+}
+
+// The exam's styles in each part: gap fill, True/False or Yes/No, statement pairs, a NOT/FALSE question; at most one
+// calculation per economics outcome
+for (const f of partFiles) {
+  const id = f.replace('.js', ''), d = DATA_[id]; if (!d) continue;
+  const qs = (d.questions || []).filter(q => outcomes.has(q.o) && !outcomes.get(q.o).o.off);
+  if (!qs.length) continue;
+  const has = re => qs.some(q => re(q));
+  if (!has(q => /_{3,}/.test(q.stem))) warn(id, 'no gap-fill question');
+  if (!has(q => q.type === 'match' && q.cols.length === 2 && /^(true|yes)$/i.test(q.cols[0]))) warn(id, 'no True/False or Yes/No grid');
+  if (!has(q => q.type === 'mc' && q.options.some(o => /^both\b/i.test(o)) && q.options.some(o => /^neither\b/i.test(o)))) warn(id, 'no statement-pair question (1 only / 2 only / both / neither)');
+  if (!has(q => /\b(NOT|FALSE|LEAST)\b/.test(q.stem))) warn(id, 'no NOT / FALSE / LEAST question');
+  const nums = {}; qs.filter(q => q.type === 'num').forEach(q => { nums[q.o] = (nums[q.o] || 0) + 1; });
+  Object.entries(nums).forEach(([o, n]) => { if (n > 1) warn(o, `${n} number-entry questions (1 at most)`); });
 }
 
 // The pages load exactly the parts listed in meta.content

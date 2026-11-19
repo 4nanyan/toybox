@@ -33,6 +33,19 @@
     return false;
   }
   const score = (q, r) => (right(q, r) ? q.marks : 0);
+  // Section B (multi-task questions) gives credit part by part, as the exam does: a grid row by row; a pick of
+  // several options a share for each right pick, nothing if more are picked than asked for. Section A and practice
+  // stay all or nothing
+  function partial(q, r) {
+    if (right(q, r)) return q.marks;
+    if (q.type === 'match' && Array.isArray(r)) return q.marks * q.answer.filter((c, i) => r[i] === c).length / q.answer.length;
+    if (q.type === 'mr' && Array.isArray(r) && r.length <= q.answer.length) return q.marks * r.filter(i => q.answer.includes(i)).length / q.answer.length;
+    return 0;
+  }
+  // Options shown in the order written: answers that only make sense in order (True / False, Yes / No, "1 only,
+  // 2 only, Both, Neither") or an item marked fixed: true
+  const ORDERED = /^(true|false|yes|no|neither|both|both 1 and 2|neither 1 nor 2|\d( and \d)?( only)?|\d, \d and \d only)$/i;
+  const fixedOrder = q => !!q.fixed || (Array.isArray(q.options) && q.options.every(o => ORDERED.test(String(o).trim())));
   const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : !r.length) : String(r).trim() === '');
 
   // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
@@ -82,15 +95,16 @@
     paper.items.forEach((it, i) => {
       const r = resps[i];
       if (it.section === 'A') { const g = score(it.q, r); add('A', it.area, g, it.q.marks); if (!g) missed.add(it.q.o); return; }
-      it.m.items.forEach((q, k) => { const g = score(q, Array.isArray(r) ? r[k] : null); add('B', it.area, g, q.marks); if (!g) (it.m.o || []).forEach(o => missed.add(o)); });
+      it.m.items.forEach((q, k) => { const g = partial(q, Array.isArray(r) ? r[k] : null); add('B', it.area, g, q.marks); if (g < q.marks) (it.m.o || []).forEach(o => missed.add(o)); });
     });
+    out.got = Math.round(out.got * 100) / 100;
     out.pct = out.max ? Math.round(1000 * out.got / out.max) / 10 : 0;
     out.pass = out.pct >= (passMark == null ? 50 : passMark);
     out.missed = Array.from(missed).sort();
     return out;
   }
 
-  const api = { rng, shuffle, live, parseNum, right, score, blank, share, buildMock, scoreMock };
+  const api = { rng, shuffle, live, parseNum, right, score, partial, fixedOrder, blank, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------
@@ -107,7 +121,7 @@
     const changed = () => { if (o.onChange) o.onChange(resp); };
     box.innerHTML = '';
     if (q.type === 'mc' || q.type === 'mr') {
-      const order = o.order ? shuffle(q.options.map((_, i) => i), rnd) : q.options.map((_, i) => i);
+      const order = o.order && !fixedOrder(q) ? shuffle(q.options.map((_, i) => i), rnd) : q.options.map((_, i) => i);
       const list = document.createElement('div');
       list.className = 'ac-opts' + (q.type === 'mr' ? ' multi' : '');
       list.setAttribute('role', q.type === 'mr' ? 'group' : 'radiogroup');

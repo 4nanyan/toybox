@@ -44,3 +44,29 @@ length (the key must not be the longest by habit); British English, as the exam.
 ```
 Items are questions as above (ids `mtq-a1-01-1` ...), with marks adding up to 4. The exam's drop-down and gap-fill
 items are `mc`; drag and drop is `match`; hot spot is `mr` or `mc`.
+
+## The exam's shapes and styles (from ACCA's BT specimen exam and examiner's reports, read 2026-11-19)
+
+`check_bt.js` enforces the shapes; the style mix is checked per part as warnings.
+
+| Section A | 1 mark | 2 marks |
+|---|---|---|
+| `mc` | 3 options, or 2 as True/False or Yes/No | 4 options |
+| `mr` | TWO of 3 | TWO of 4-5 (never THREE in Section A) |
+| `match` | a grid of 2-3 rows | a grid of 2-4 rows: True/False, Yes/No, or each row to a category |
+
+Multi-task questions: two tasks of 2 marks (a grid of 4 rows at half a mark each, TWO of 5-7, up to FOUR of 8, or a
+two-column table drawn as a grid); within one area; scenario from none (a short list of quotes or statements) to
+about 200 words; some built on a diagram described in words. Section B gives part marks (engine `partial`).
+
+Styles to use in every part: gap fill (a stem with `________` and "Which word(s) correctly complete this
+sentence?", about 30% of 1-mark items), True/False or Yes/No grids (about 20% of 2-mark items), numbered statement
+pairs ("1 only / 2 only / Both 1 and 2 / Neither 1 nor 2", about 10%; such options keep their order), NOT / FALSE /
+LEAST / MOST in capitals (about 5%; never a negative inside a statement), named-person scenarios of 40-90 words
+(about a quarter), "According to <author> ..." when a model is tested. Options are short and parallel (terms from
+one family). Every item has at least one distractor that differs from the key by a single qualifier (all, only,
+any, must) or names the neighbouring term of the same model. The exam needs no calculator: number entry only in
+economics, at most one per outcome, simple (a % change, a basic elasticity, an inflation rate).
+
+A question taken out keeps its id with `off: true` (never deleted: ids.lock). An item whose stem, options or key
+change loses its review stamps (`rev: []`) and is checked again.
