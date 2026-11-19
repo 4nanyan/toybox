@@ -545,17 +545,22 @@ it blind (`solve`) and a third has checked facts and wording (`fact`).
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.
 
-**Phase 1, live 2026-11-19.** Area A: 32 lessons, 384 questions (260 multiple choice, 79 multiple response, 54
-matching, 16 number entry) and 8 multi-task questions, written by five sessions; solved blind by two others (409 of
-409 items agreed with their keys); checked for facts, wording and giveaways by two more (about 40 items reworded,
-one key changed after a match could be read two ways; the 27 edited items solved blind again, all agreed). Every
-item is stamped and live; ids are in `acca/tools/ids.lock`. Matching rows are shown in an order of their own per
-question, so the order they were written in never gives the answer away. Tests (headless Chromium, Linux): the BT
-page, a lesson, a wrong and right answers, an outcome learnt and in the review, mixed practice, a mini mock answered
-with the keys (100%), a reload that resumes it, the time running out (submitted), no request outside the site, no
-page errors; `test_score.js` 22/22, `check_bt.js` 0 errors. Not tested: a real phone, Safari/iOS, Firefox, the
-backup link carrying ACCA progress, a screen reader; the level against the real exam is not known (ACCA's own
-specimen exam is the check).
+**Phase 1, live 2026-11-19.** Area A in the 2026-27 syllabus: 9 subject areas, 37 outcomes taught (3 more kept off),
+lessons for each, about 600 questions and 9 multi-task questions. Written by twelve sessions; then calibrated
+against ACCA's own BT specimen exam, its three latest examiner's reports and its technical articles (read privately,
+nothing copied): the exam's shapes are enforced by `check_bt.js` (1 mark: one of 3, True/False, or TWO of 3; 2 marks:
+one of 4, TWO of 4-5, grids of up to 4 rows; multi-task questions as two 2-mark tasks with part marks in Section B;
+almost no calculations) and its styles checked per part (gap fill, True/False grids, statement pairs, NOT/FALSE,
+named-person cases, distractors one qualifier from the key); topics the examiners stress were added (marginal
+revenue and MC = MR, aggregate demand, stewardship theory, who gains from inflation, applying data protection
+principles strictly to the facts, AI's part in accounting). Every item was solved blind by a separate session (all
+keys agreed, 529 of 529 in the last round) and checked for facts and wording by another, against ICO guidance and
+ACCA's material where it applies; an item whose key or stem changed was solved blind again. Answer options keep
+their order where it matters (True/False, "1 only / Both"); matching rows are shown in an order of their own per
+question. Tests (headless Chromium, Linux): the BT page, a lesson, wrong and right answers, an outcome learnt and in
+the review, mixed practice, a mini mock answered with the keys (100%), a reload that resumes it, the time running
+out (submitted), no request outside the site, no page errors; `test_score.js` 26/26, `check_bt.js` 0 errors and 0
+warnings. Not tested: a real phone, Safari/iOS, Firefox, the backup link carrying ACCA progress, a screen reader.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
