@@ -15,6 +15,9 @@
 (() => {
   'use strict';
   if (window.ToyboxApp) return;
+  // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
+  // number that tells whether a phone has the newest version
+  const BUILD = '2026-11-20.4';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -645,7 +648,7 @@
     remove(ids) { const v = learnRead(); let n = 0; [].concat(ids).forEach(id => { if (v.items[id]) { delete v.items[id]; n++; } }); if (n) store.set(LEARN_KEY, v); return n; }
   };
   window.ToyboxApp = {
-    offKinds: OFF_KINDS, learn,
+    BUILD, offKinds: OFF_KINDS, learn,
     ROOT, DAILY_KEY, LAST_KEY, GOALS, FREEZE_MAX, text, today, numOf, isoFromNum,
     goal: () => read().goal, chosen: () => read().chosen, setGoal, count, answered, opened, named, last, courseOfKey,
     todayInfo, streak: streakInfo, week, dueToday, visit, mountTabs, moment, exportData, importData
