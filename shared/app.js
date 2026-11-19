@@ -333,7 +333,50 @@
     }).join('');
   }
   // Puts the tab bar at the end of <body> (or updates it): active is today, learn, review, arcade or me
+  // ---------- Pull to refresh (browsing pages, owner 2026-11-20) ----------
+  // An app opened from the home screen has no browser to reload it, and the service worker serves a kept page first,
+  // so a new version used to need the app closed and opened again. Pulling down at the top of a page with the tab bar
+  // fetches the page afresh, keeps it, and reloads: the new version shows at once (its ?v= files come with it)
+  let pullBound = false;
+  function bindPull() {
+    if (pullBound || !('ontouchstart' in window)) return;
+    pullBound = true;
+    const PULL = 70;
+    let y0 = -1, dy = 0, busy = false;
+    const ind = document.createElement('div');
+    ind.setAttribute('aria-hidden', 'true');
+    ind.style.cssText = 'position:fixed;left:50%;top:0;z-index:60;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:#fffdf9;box-shadow:0 4px 14px rgba(0,0,0,.14);display:grid;place-items:center;transform:translateY(-60px);opacity:0;pointer-events:none';
+    ind.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d1b18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>';
+    document.body.appendChild(ind);
+    const set = (d, t) => { const p = Math.min(1, d / PULL); ind.style.transition = t ? 'transform .2s, opacity .2s' : 'none'; ind.style.opacity = String(p); ind.style.transform = `translateY(${Math.min(d, PULL + 20) - 50}px) rotate(${p * 270}deg)`; };
+    const blocked = () => document.body.classList.contains('fit') || window.scrollY > 0 || document.querySelector('dialog[open], .sheet.open');
+    document.addEventListener('touchstart', e => { if (busy || blocked() || e.touches.length !== 1) { y0 = -1; return; } y0 = e.touches[0].clientY; dy = 0; }, { passive: true });
+    document.addEventListener('touchmove', e => {
+      if (y0 < 0 || busy) return;
+      if (window.scrollY > 0) { y0 = -1; set(0, true); return; }
+      dy = Math.max(0, (e.touches[0].clientY - y0) * 0.5);
+      if (dy > 4) set(dy, false);
+    }, { passive: true });
+    document.addEventListener('touchend', () => {
+      if (y0 < 0 || busy) return;
+      y0 = -1;
+      if (dy < PULL) { set(0, true); return; }
+      busy = true; set(PULL, true);
+      ind.firstChild.style.animation = 'none';
+      let turn = 0; const spin = setInterval(() => { turn += 30; ind.style.transform = `translateY(${PULL - 30}px) rotate(${turn}deg)`; }, 40);
+      const go = () => { clearInterval(spin); location.reload(); };
+      // The page's own address afresh past the service worker's kept copy (a query it has never seen), then kept
+      // under the real address so the reload gets it
+      const url = location.href.split('#')[0];
+      const fresh = url + (url.includes('?') ? '&' : '?') + '_fresh=' + Date.now();
+      Promise.race([
+        fetch(fresh, { cache: 'no-store' }).then(res => (res.ok && window.caches ? caches.open('toybox-v1').then(c => c.put(url, res).then(() => c.delete(fresh))) : null)),
+        new Promise(r => setTimeout(r, 5000))
+      ]).catch(() => {}).then(go);
+    }, { passive: true });
+  }
   function mountTabs(active, opts) {
+    bindPull();
     opts = opts || {};
     let nav = document.getElementById('tabbar');
     if (!nav) {
