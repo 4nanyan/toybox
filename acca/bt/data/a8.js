@@ -7,7 +7,7 @@
         "**Economic**: economic growth and the business cycle, interest rates, inflation, exchange rates, unemployment, and levels of income and spending.",
         "**Social**: attitudes, values, lifestyles, tastes, education, and demographic factors such as age structure and migration (see A6).",
         "**Technological**: new products and materials, automation, the internet and e-commerce, communications and the speed of technical change (see A7).",
-        "**Environmental**: the natural environment: climate change and weather, floods and droughts, pollution, waste, and the scarcity of natural resources such as water and energy.",
+        "**Environmental**: the natural environment: climate change and weather, floods and droughts, pollution, waste, and the scarcity of natural resources such as water and energy (see A8).",
         "**Legal**: laws and regulations already made or coming in: employment law, health and safety, consumer protection, data protection, competition law.",
         "Tip for classifying: ask what the change is about. A new law is legal even if its topic is the environment; a policy promise not yet law is political; a change in prices, incomes or rates is economic.",
         "PESTEL covers the wide environment. The industry level (rivals, buyers, suppliers) is analysed with Porter's five forces, and internal resources with the value chain and SWOT."
@@ -639,6 +639,222 @@
       answer: [1, 2, 0],
       why: "Premium prices across a broad market for distinctive products is differentiation; serving one narrow group is focus; competing on the lowest costs is cost leadership.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a8e-01", o: "a8e", type: "mc", marks: 1, diff: 1,
+      stem: "What is meant by an organisation's value system?",
+      options: ["The activities inside one firm that create value", "The linked value chains from suppliers to customers", "The ethical beliefs that guide the firm's managers", "The method used to price each of its products"],
+      answer: 1,
+      wrong: { 0: "That describes the firm's own value chain.", 2: "That is about values in the sense of ethics or culture, not Porter's model.", 3: "Pricing is a marketing decision, not the value system." },
+      why: "Porter's value system links the value chains of an organisation's suppliers, the organisation, its distributors and its customers.",
+      rev: []
+    },
+    {
+      id: "a8e-02", o: "a8e", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is upstream of a car manufacturer in its value system?",
+      options: ["Car dealers that sell its vehicles", "Drivers who buy and use its cars", "Firms that supply its steel and parts", "Garages that repair its cars after sale"],
+      answer: 2,
+      wrong: { 0: "Dealers sit between the maker and the customer: downstream.", 1: "End users are at the downstream end.", 3: "After-sales repairers work after the product leaves the maker: downstream." },
+      why: "Upstream means towards the suppliers of inputs, so steel and parts suppliers are upstream of the car maker.",
+      rev: []
+    },
+    {
+      id: "a8e-03", o: "a8e", type: "mc", marks: 2, diff: 2,
+      stem: "Halvard Grocers shares its daily till data with its main bread supplier, Corran Bakeries, which plans each night's baking to match the next day's expected sales. What is the main way this link creates value across the network?",
+      options: ["Less waste and fewer empty shelves for both firms", "Higher prices for Halvard's shoppers", "More bargaining power for Corran over Halvard", "No further need for Halvard to receive deliveries"],
+      answer: 0,
+      wrong: { 1: "Sharing data aims to match supply to demand, not to raise shop prices.", 2: "Closer coordination does not in itself shift bargaining power to the supplier.", 3: "Bread still has to be delivered and received; only the planning improves." },
+      why: "A linkage between two value chains lets the supplier bake what will sell, cutting waste and stock-outs for both: value is created by coordinating the network.",
+      rev: []
+    },
+    {
+      id: "a8e-04", o: "a8e", type: "mc", marks: 1, diff: 2,
+      stem: "Why should a firm look at its value network and not only at its own value chain?",
+      options: ["Its own activities are the only source of the customer's value", "Its suppliers' margins form no part of the price customers pay", "Support activities matter less than primary activities", "The value the end customer gets depends on partners' work too"],
+      answer: 3,
+      wrong: { 0: "Suppliers, distributors and others also add to the customer's value.", 1: "Every organisation's margin in the system is part of the final price.", 2: "This is about the firm's internal chain and does not explain why the network matters." },
+      why: "The end customer's value is built up by every organisation in the value system, so a firm gains by managing its links with partners as well as its own activities.",
+      rev: []
+    },
+    {
+      id: "a8e-05", o: "a8e", type: "mc", marks: 2, diff: 2,
+      stem: "Brennick Toys outsources all its manufacturing to one overseas factory, Lumo Works, under a five-year contract. Which risk to Brennick comes mainly from this partnership?",
+      options: ["Higher fixed costs from running its own factories", "Losing the right to sell toys under its own brand", "Depending on one partner whose failings hurt its brand", "A legal duty to employ the factory's workers itself"],
+      answer: 2,
+      wrong: { 0: "Outsourcing means Brennick no longer runs its own factories.", 1: "Outsourcing production does not hand over the brand.", 3: "The factory's workers remain employed by Lumo Works." },
+      why: "Relying on a single partner creates dependence: if Lumo Works fails on quality or delivery, customers blame Brennick, whose name is on the toys.",
+      rev: []
+    },
+    {
+      id: "a8e-06", o: "a8e", type: "mc", marks: 1, diff: 1,
+      stem: "Two firms agree to share the cost and work of developing a new product. Each stays independent and no new company is formed. What is this arrangement usually called?",
+      options: ["A strategic alliance", "A merger", "A takeover", "A management buyout"],
+      answer: 0,
+      wrong: { 1: "In a merger the two firms combine into one.", 2: "In a takeover one firm gains control of the other.", 3: "A management buyout is managers buying the business they run." },
+      why: "A strategic alliance is cooperation between independent organisations that share resources for a common aim, without combining ownership.",
+      rev: []
+    },
+    {
+      id: "a8e-07", o: "a8e", type: "mc", marks: 2, diff: 3,
+      stem: "Tessaly Phones lets independent developers sell apps for its handsets through its online store, and users rate and review the apps. Which statement best describes this arrangement?",
+      options: ["The developers are rivals competing for the same buyers", "Value is created only in Tessaly's own operations", "The app store is part of Tessaly's procurement activity", "Developers and users add value as part of its network"],
+      answer: 3,
+      wrong: { 0: "The apps make Tessaly's phones more useful, so the developers support rather than compete with it.", 1: "Much of the value comes from outside partners and users.", 2: "Procurement is buying inputs; the store is a channel shared with partners." },
+      why: "A value network includes partners whose products add to yours and customers who add value themselves, such as through reviews.",
+      rev: []
+    },
+    {
+      id: "a8e-08", o: "a8e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are benefits a firm can gain from close, long-term partnerships with its suppliers?",
+      options: ["Shared planning that lowers stock and delivery costs", "Freedom to change supplier at no cost at any time", "Joint design work that improves the product", "No further need to check the quality of supplies", "A guarantee that input prices will never rise"],
+      answer: [0, 2],
+      wrong: { 1: "Close partnerships usually raise switching costs rather than remove them.", 3: "Quality still needs managing, even with a trusted partner.", 4: "A partnership can steady prices but cannot guarantee them." },
+      why: "Linkages with suppliers create value through coordinated planning and joint development, cutting cost and improving the product.",
+      rev: []
+    },
+    {
+      id: "a8e-09", o: "a8e", type: "mr", marks: 2, diff: 3,
+      stem: "Sorrel Coffee roasts beans and sells them to cafés and shops. Which TWO of the following are downstream of Sorrel in its value system?",
+      options: ["The farms that grow its coffee beans", "The shipping firm that brings beans from the farms", "The cafés that buy and serve its coffee", "The wholesaler that delivers its packs to shops", "The maker of the roasting machines it uses"],
+      answer: [2, 3],
+      wrong: { 0: "Growers supply Sorrel's input: upstream.", 1: "Bringing in raw beans is on the supply side: upstream.", 4: "An equipment supplier is upstream." },
+      why: "Downstream means towards the customer: the wholesaler distributes Sorrel's product and the cafés are its customers.",
+      rev: []
+    },
+    {
+      id: "a8e-10", o: "a8e", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO are risks of relying on partners in a value network?",
+      options: ["The firm can concentrate on its core strengths", "Confidential data may reach a partner's other clients", "A partner's poor service may damage the firm's name", "Costs may fall as each partner specialises"],
+      answer: [1, 2],
+      wrong: { 0: "Concentrating on core strengths is a benefit of partnering.", 3: "Lower costs from specialisation are a benefit, not a risk." },
+      why: "Sharing information with partners can expose it, and customers tend to blame the brand for a partner's failings.",
+      rev: []
+    },
+    {
+      id: "a8e-11", o: "a8e", type: "match", marks: 2, diff: 2,
+      stem: "Rowan Kitchens designs and builds fitted kitchens. Match each organisation or person to its position in Rowan's value system.",
+      rows: ["A sawmill that supplies its timber", "A chain of home stores that sells its kitchens", "A family who buys and uses a kitchen", "A maker of hinges and handles"],
+      cols: ["Supplier (upstream)", "Distributor (downstream)", "End customer"],
+      answer: [0, 1, 2, 0],
+      why: "Timber and fittings are inputs from suppliers upstream; the home stores carry the kitchens to buyers downstream; the family is the end customer.",
+      rev: []
+    },
+    {
+      id: "a8e-12", o: "a8e", type: "match", marks: 1, diff: 1,
+      stem: "Match each term to its meaning.",
+      rows: ["Strategic alliance", "Value chain", "Value system"],
+      cols: ["Activities within one organisation", "Linked chains of firms from supplier to customer", "Cooperation between independent firms for a shared aim"],
+      answer: [2, 0, 1],
+      why: "The value chain covers one organisation; the value system links the chains of several; an alliance is cooperation between independent firms.",
+      rev: []
+    },
+    {
+      id: "a8f-01", o: "a8f", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following best describes quality in a business sense?",
+      options: ["Using the most expensive materials", "Offering the widest choice of features", "Consistently meeting what customers require", "Charging a price above rivals' prices"],
+      answer: 2,
+      wrong: { 0: "Costly materials do not make a product fit for its purpose.", 1: "More features do not help if they are not what customers need.", 3: "Price is a separate decision from quality." },
+      why: "Quality means fitness for purpose: consistently meeting customers' requirements, whatever the price level.",
+      rev: []
+    },
+    {
+      id: "a8f-02", o: "a8f", type: "mc", marks: 1, diff: 1,
+      stem: "Which activity mainly improves competitiveness by lowering the cost of each unit produced?",
+      options: ["Cutting waste in production processes", "Running a brand awareness campaign", "Adding a free extended warranty", "Opening a customer helpline at weekends"],
+      answer: 0,
+      wrong: { 1: "Brand campaigns aim to raise demand and loyalty, and add cost.", 2: "A free warranty adds value for customers but adds cost too.", 3: "Longer helpline hours improve service but add cost." },
+      why: "Cost control and efficiency, such as removing waste from processes, lowers the cost per unit and allows lower prices or higher margins.",
+      rev: []
+    },
+    {
+      id: "a8f-03", o: "a8f", type: "mc", marks: 2, diff: 2,
+      stem: "Kestrel Couriers' customer survey shows that its prices match its rivals', but parcels often arrive late and complaints take weeks to answer. It is losing contracts. Which activities should Kestrel improve first?",
+      options: ["Brand advertising and sponsorship", "Product research and development", "Cost control and procurement", "Delivery reliability and complaint handling"],
+      answer: 3,
+      wrong: { 0: "Advertising will not keep customers if the service still fails.", 1: "The problem is how the existing service is delivered, not a lack of new products.", 2: "Its prices already match rivals', so cost is not the weakness shown." },
+      why: "The survey points to weak operations and customer service; fixing late deliveries and slow complaint handling addresses why customers are leaving.",
+      rev: []
+    },
+    {
+      id: "a8f-04", o: "a8f", type: "mc", marks: 1, diff: 2,
+      stem: "Why are staff skills and know-how often a lasting source of competitiveness?",
+      options: ["They are shown as assets in the financial statements", "They are hard for rivals to copy quickly", "They remove the need to spend on training", "They are protected by patent law"],
+      answer: 1,
+      wrong: { 0: "Staff skills are not normally recognised as assets in financial statements.", 2: "Skills must be kept up through continued training.", 3: "Patents protect inventions, not people's general skills." },
+      why: "Skills, experience and culture build up over time inside an organisation, so rivals cannot simply buy or copy them.",
+      rev: []
+    },
+    {
+      id: "a8f-05", o: "a8f", type: "mc", marks: 2, diff: 2,
+      stem: "Ardley Bank launches a mobile app that lets customers open an account in ten minutes, compared with about a week at its rivals' branches. Which activity is the main source of this advantage?",
+      options: ["Cost control", "Brand building", "Innovation and technology", "Supply chain management"],
+      answer: 2,
+      wrong: { 0: "The advantage is speed and convenience for customers, not lower cost.", 1: "The gain comes from a new way of serving customers, not from promoting the brand.", 3: "Opening accounts does not depend on suppliers of goods." },
+      why: "Using new technology to change how a service is delivered is innovation, and here it gives Ardley a clear lead in speed.",
+      rev: []
+    },
+    {
+      id: "a8f-06", o: "a8f", type: "mc", marks: 1, diff: 2,
+      stem: "A firm changes its production method so that each item takes 20% less time to make. The product itself stays the same. What kind of innovation is this?",
+      options: ["Product innovation", "Process innovation", "Brand extension", "Market development"],
+      answer: 1,
+      wrong: { 0: "The product has not changed.", 2: "A brand extension uses an existing brand on a new product.", 3: "Market development is selling existing products in new markets." },
+      why: "Process innovation is a new or better way of making or delivering an existing product, often cutting time or cost.",
+      rev: []
+    },
+    {
+      id: "a8f-07", o: "a8f", type: "mc", marks: 2, diff: 3,
+      stem: "Pellow Mills follows a cost leadership strategy for its flour. Which activity is LEAST likely to be a main focus for Pellow?",
+      options: ["Costly design work to make each bag look unique", "Buying wheat in large volumes at lower prices", "Automating its milling lines to cut labour cost", "Reducing waste and energy use in its mills"],
+      answer: 0,
+      wrong: { 1: "Bulk buying lowers input cost: central to cost leadership.", 2: "Automation that cuts unit cost fits cost leadership.", 3: "Less waste and energy lowers unit cost, which a cost leader seeks." },
+      why: "A cost leader concentrates on efficiency and cost control; spending heavily on distinctive design is a differentiation activity.",
+      rev: []
+    },
+    {
+      id: "a8f-08", o: "a8f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are likely results of poor quality in a manufacturing firm?",
+      options: ["Higher costs of rework, returns and repairs", "Lower costs of holding stock", "Damage to the firm's reputation", "Stronger loyalty among customers", "Less spending on inspection"],
+      answer: [0, 2],
+      wrong: { 1: "Poor quality does not reduce stock costs; faulty stock may add to them.", 3: "Faulty products weaken loyalty.", 4: "Poor quality usually leads to more checking, not less." },
+      why: "Defects create internal and external failure costs such as rework and returns, and dissatisfied customers harm the firm's reputation.",
+      rev: []
+    },
+    {
+      id: "a8f-09", o: "a8f", type: "mr", marks: 2, diff: 2,
+      stem: "Fenwick Hotels wants more of its guests to come back. Which THREE of the following actions focus on customer service?",
+      options: ["Training reception staff to settle complaints on the spot", "Negotiating lower prices for bed linen", "Noting returning guests' room preferences", "Replying to online reviews within a day", "Fitting cheaper lighting to save energy", "Reducing the number of cleaning staff"],
+      answer: [0, 2, 3],
+      wrong: { 1: "Cheaper linen is procurement and cost control.", 4: "Cheaper lighting is cost control.", 5: "Cutting cleaning staff saves cost and may harm service." },
+      why: "Settling complaints quickly, remembering preferences and responding to reviews are all about how guests are treated, which builds retention.",
+      rev: []
+    },
+    {
+      id: "a8f-10", o: "a8f", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO of the following are marketing activities?",
+      options: ["Setting prices for a new range", "Recruiting warehouse staff", "Choosing which shops will sell the product", "Repairing machinery in the factory"],
+      answer: [0, 2],
+      wrong: { 1: "Recruitment is a people and human resource activity.", 3: "Machine repairs support operations." },
+      why: "Marketing covers pricing, promotion, the product offer and the choice of channels through which customers can buy.",
+      rev: []
+    },
+    {
+      id: "a8f-11", o: "a8f", type: "match", marks: 2, diff: 3,
+      stem: "Holloway Shoes is reviewing what makes it competitive. Match each action to the activity it mainly belongs to.",
+      rows: ["A scheme that trains staff as certified shoe fitters", "Launching a running shoe for wide feet", "New cutting machines that waste less leather", "Adding a second leather supplier in case the first fails"],
+      cols: ["Product development", "Supply chain", "People and skills", "Cost control and efficiency"],
+      answer: [2, 0, 3, 1],
+      why: "Training builds staff skills; a new shoe is product development; machines that waste less cut cost; a second supplier makes the supply chain more secure.",
+      rev: []
+    },
+    {
+      id: "a8f-12", o: "a8f", type: "match", marks: 1, diff: 1,
+      stem: "Match each activity to the main way it helps a firm compete.",
+      rows: ["A trusted brand name", "Efficient processes", "Handling complaints quickly"],
+      cols: ["Lowers the cost of each unit", "Helps keep customers after a problem", "Lets the firm charge more than rivals"],
+      answer: [2, 0, 1],
+      why: "A trusted brand supports a premium price; efficient processes cut unit costs; quick complaint handling keeps customers who might otherwise leave.",
+      rev: []
     }
   ],
   mtq: [

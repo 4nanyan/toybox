@@ -139,6 +139,45 @@
         'Price rigidity in oligopoly comes from expected rival reactions, not from government price controls.'
       ]
     },
+    a5f: {
+      points: [
+        'The **short run** is a period in which at least one factor of production is fixed (usually capital: the size of the factory or the number of machines). Output can only be changed by using more or less of the variable factors, such as labour and materials.',
+        'The **long run** is a period long enough for every factor to be varied, so the firm can change its scale (build a second plant, close a site). It is not a set number of months: it is longer in heavy industry than in a small service business.',
+        '**Fixed costs** do not change with output in the short run and must be paid even at zero output (rent, insurance, managers\' salaries, loan interest). **Variable costs** rise with output (raw materials, packaging, energy used by machines, piece-rate pay). A **semi-variable** cost has a fixed part and a variable part (a phone or electricity bill with a standing charge plus a charge per unit used).',
+        '**Total cost** = total fixed cost + total variable cost. **Average cost** (cost per unit) = total cost ÷ output = average fixed cost + average variable cost. Average fixed cost falls steadily as output rises, because the same fixed cost is spread over more units.',
+        '**Marginal cost** is the extra cost of making one more unit: change in total cost ÷ change in output. Fixed costs do not change when output changes, so marginal cost comes only from variable costs.',
+        'The **law of diminishing returns**: in the short run, as more units of a variable factor are added to a fixed factor, the extra output from each added unit (marginal product) eventually falls. Each extra unit of output then needs more input, so marginal cost rises.',
+        'So the **short-run average cost curve is U-shaped**: average cost falls at first as fixed costs are spread and the fixed factor is used better, then rises once diminishing returns set in. Marginal cost cuts average cost at its lowest point: while marginal cost is below average cost, average cost falls; once it is above, average cost rises.',
+        '**Economies of scale** are falls in long-run average cost as the firm grows. **Internal** economies come from the firm\'s own size: **technical** (larger, more efficient machines and more specialisation), **managerial** (specialist managers), **purchasing** (bulk discounts), **financial** (cheaper and easier borrowing) and **marketing** (advertising and distribution costs spread over more sales).',
+        '**External economies of scale** come from the growth of the whole industry, often in one area, and help every firm in it: a pool of skilled workers, specialist suppliers and services nearby, shared research and training, and better transport links. **Diseconomies of scale** are rises in long-run average cost when a firm grows too large: poor communication and coordination, slow decisions, weaker control and low staff morale. External diseconomies include congestion and rising local wages and land prices.',
+        'The **long-run average cost curve** (at BT level) is also U-shaped: it falls while economies of scale outweigh diseconomies, levels out, then rises as diseconomies take over. The **minimum efficient scale (MES)** is the lowest output at which long-run average cost reaches its minimum. If MES is large compared with market demand, only a few firms can produce at lowest cost; if it is small, many firms can compete.'
+      ],
+      terms: [
+        { t: 'Fixed cost', d: 'A cost that stays the same in total whatever the output in the short run.' },
+        { t: 'Variable cost', d: 'A cost that rises and falls in total with the level of output.' },
+        { t: 'Semi-variable cost', d: 'A cost made up of a fixed element and an element that varies with output.' },
+        { t: 'Marginal cost', d: 'The change in total cost when output rises by one unit.' },
+        { t: 'Law of diminishing returns', d: 'Adding more of a variable factor to a fixed factor eventually gives smaller and smaller increases in output.' },
+        { t: 'Economies of scale', d: 'Falls in long-run average cost that come from producing on a larger scale.' },
+        { t: 'Minimum efficient scale', d: 'The smallest output at which long-run average cost is at its lowest.' }
+      ],
+      example: {
+        scenario: 'Tallow Print has fixed costs of $12,000 a month and a variable cost of $4 for each poster it prints. It is deciding whether to raise monthly output from 2,000 to 3,000 posters.',
+        steps: [
+          'At 2,000 posters: total cost = 12,000 + (2,000 × 4) = $20,000, so average cost = 20,000 ÷ 2,000 = $10.',
+          'At 3,000 posters: total cost = 12,000 + (3,000 × 4) = $24,000, so average cost = 24,000 ÷ 3,000 = $8.',
+          'Average fixed cost falls from $6 (12,000 ÷ 2,000) to $4 (12,000 ÷ 3,000); average variable cost stays at $4.',
+          'Marginal cost = (24,000 − 20,000) ÷ (3,000 − 2,000) = $4 a poster: only the variable cost.'
+        ],
+        answer: 'Average cost falls from $10 to $8 because the same fixed cost is spread over more posters, while each extra poster adds only $4.'
+      },
+      traps: [
+        'Fixed costs are fixed in total, not per unit: fixed cost per unit falls as output rises.',
+        'Diminishing returns is a short-run idea (one factor fixed); diseconomies of scale is a long-run idea (all factors variable). Rising costs in a firm that has grown are not explained by diminishing returns.',
+        'Marginal cost is not the same as average cost, and fixed costs play no part in marginal cost.',
+        'External economies of scale come from the industry\'s growth, not the firm\'s own: bulk discounts are internal, a local pool of skilled labour is external.'
+      ]
+    },
     a5e: {
       points: [
         'A **maximum price** (price ceiling) is a legal upper limit. It only has an effect if set **below** equilibrium; above equilibrium the market price is already lower, so nothing changes.',
@@ -377,6 +416,57 @@
       options: ['A firm that is the only seller in a market', 'An agreement between firms to fix prices or output', 'A group of buyers that bargain for lower prices', 'A government body that regulates a monopoly'],
       answer: 1, wrong: { 0: 'A sole seller is a monopoly.', 2: 'Cartels are formed by sellers, not buyers.', 3: 'A regulator is a public body, not an agreement between firms.' },
       why: 'A cartel is formal collusion, usually in oligopoly, where firms agree prices or output to act like a monopoly. It is illegal in most countries.', rev: ['solve', 'fact'] },
+
+    // a5f
+    { id: 'a5f-01', o: 'a5f', type: 'mc', marks: 1, diff: 1, stem: 'In economics, what is meant by the short run?',
+      options: ['A period in which every factor of production can be varied', 'A period in which at least one factor of production is fixed', 'Any period shorter than the firm\'s financial year', 'A period in which the firm earns no more than normal profit'],
+      answer: 1, wrong: { 0: 'That describes the long run, when the firm can change its scale.', 2: 'The short run is defined by fixed factors, not by calendar time.', 3: 'Normal profit is about market structure, not the time period for costs.' },
+      why: 'The short run is any period in which at least one factor, usually capital such as plant and machinery, cannot be changed. Its length depends on the industry.', rev: [] },
+    { id: 'a5f-02', o: 'a5f', type: 'mc', marks: 1, diff: 1, stem: 'Which of the following is a semi-variable cost?',
+      options: ['Factory rent paid monthly under a five-year lease', 'Raw materials bought for each unit that is made', 'Electricity: a standing charge plus a rate per unit', 'A yearly insurance premium paid on the premises'],
+      answer: 2, wrong: { 0: 'Rent stays the same whatever the output: a fixed cost.', 1: 'Materials rise in step with output: a variable cost.', 3: 'The premium does not change with output: a fixed cost.' },
+      why: 'A semi-variable cost has a fixed element (the standing charge) and a variable element (the charge for each unit of power used).', rev: [] },
+    { id: 'a5f-03', o: 'a5f', type: 'num', marks: 2, diff: 2, stem: 'Corlan Joinery has fixed costs of $18,000 a month and a variable cost of $15 for each chair it makes. In one month it makes 1,200 chairs. What is the average (total) cost per chair? Give your answer in dollars to two decimal places.',
+      answer: { value: 30, dp: 2, unit: '$' },
+      steps: ['Total variable cost = 1,200 × $15 = $18,000.', 'Total cost = $18,000 fixed + $18,000 variable = $36,000.', 'Average cost = $36,000 ÷ 1,200 = $30.00 a chair.'],
+      why: 'Average cost is total cost divided by output, and total cost includes both fixed and variable costs: $36,000 ÷ 1,200 = $30.00.', rev: [] },
+    { id: 'a5f-04', o: 'a5f', type: 'num', marks: 2, diff: 2, stem: 'Pemberly Ceramics raises its weekly output from 500 to 520 vases. Its total weekly cost rises from $14,000 to $14,500. What is the marginal cost of each extra vase? Give your answer in dollars to two decimal places.',
+      answer: { value: 25, dp: 2, unit: '$' },
+      steps: ['Change in total cost = $14,500 − $14,000 = $500.', 'Change in output = 520 − 500 = 20 vases.', 'Marginal cost = $500 ÷ 20 = $25.00 a vase.'],
+      why: 'Marginal cost is the change in total cost divided by the change in output. It is not total cost divided by total output, which would give average cost.', rev: [] },
+    { id: 'a5f-05', o: 'a5f', type: 'num', marks: 1, diff: 2, stem: 'A bottling plant has fixed costs of $40,000 a month. Monthly output rises from 5,000 to 8,000 crates. By how much does average fixed cost per crate fall? Give your answer in dollars to two decimal places.',
+      answer: { value: 3, dp: 2, unit: '$' },
+      steps: ['Average fixed cost at 5,000 crates = $40,000 ÷ 5,000 = $8.00.', 'Average fixed cost at 8,000 crates = $40,000 ÷ 8,000 = $5.00.', 'Fall = $8.00 − $5.00 = $3.00 a crate.'],
+      why: 'Total fixed cost does not change with output, so spreading it over more crates lowers the fixed cost carried by each one.', rev: [] },
+    { id: 'a5f-06', o: 'a5f', type: 'mc', marks: 2, diff: 2, stem: 'Fernley Farms adds workers, one at a time, to a field of fixed size. Total weekly output is: 1 worker, 10 tonnes; 2 workers, 24 tonnes; 3 workers, 36 tonnes; 4 workers, 44 tonnes; 5 workers, 48 tonnes. With which worker do diminishing returns begin?',
+      options: ['The second worker', 'The third worker', 'The fourth worker', 'The fifth worker'],
+      answer: 1, wrong: { 0: 'The second worker adds 14 tonnes, more than the first worker\'s 10: returns are still rising.', 2: 'Marginal output has already fallen before the fourth worker (from 14 to 12).', 3: 'Output still rises with the fifth worker, but the extra output began to fall earlier.' },
+      why: 'Marginal output is 10, 14, 12, 8 and 4 tonnes. It first falls with the third worker (12 after 14), so diminishing returns begin there, even though total output keeps rising.', rev: [] },
+    { id: 'a5f-07', o: 'a5f', type: 'mc', marks: 1, diff: 2, stem: 'Why is a firm\'s short-run average cost curve usually U-shaped?',
+      options: ['Economies of scale at first, then diseconomies of scale', 'Input prices fall at first and then rise with inflation', 'Demand rises at first and then falls as the market fills', 'Fixed costs spread at first, then diminishing returns'],
+      answer: 3, wrong: { 0: 'Economies and diseconomies of scale explain the long-run curve, when all factors can change.', 1: 'The curve assumes input prices are given; it is about how inputs turn into output.', 2: 'Cost curves describe production, not demand.' },
+      why: 'In the short run, average cost falls as fixed costs are spread and the fixed factor is used more fully, then rises as the law of diminishing returns pushes up marginal and average variable cost.', rev: [] },
+    { id: 'a5f-08', o: 'a5f', type: 'mr', marks: 2, diff: 2, stem: 'Which TWO of the following are internal economies of scale?',
+      options: ['Bulk discounts for buying materials in large orders', 'A local college training workers for the whole industry', 'Lower interest rates offered to a larger borrower', 'Slower decisions as more layers of approval are added', 'Specialist suppliers opening near a cluster of firms'],
+      answer: [0, 2], wrong: { 1: 'Training that serves the whole industry is an external economy.', 3: 'Slower decisions raise costs: a diseconomy of scale.', 4: 'Suppliers drawn to a cluster of firms are an external economy.' },
+      why: 'Internal economies come from the firm\'s own size. Bulk discounts are purchasing economies; cheaper borrowing is a financial economy.', rev: [] },
+    { id: 'a5f-09', o: 'a5f', type: 'match', marks: 1, diff: 2, stem: 'Match each cost saving to the type of internal economy of scale it shows.',
+      rows: ['Spreading the cost of a national TV campaign over more sales', 'Using one large container ship instead of three small ones', 'Hiring a specialist tax manager the firm can now afford', 'A discount for ordering materials by the full lorry load'],
+      cols: ['Technical', 'Managerial', 'Purchasing', 'Marketing'],
+      answer: [3, 0, 1, 2],
+      why: 'Advertising spread over more sales is a marketing economy; bigger, more efficient equipment is technical; specialist staff are managerial; bulk-order discounts are purchasing economies.', rev: [] },
+    { id: 'a5f-10', o: 'a5f', type: 'mc', marks: 2, diff: 3, stem: 'Grayle Logistics has grown from 3 depots to 40 in five years. Decisions now take weeks to agree, depots often misread instructions from head office and staff say they feel little connection to the company. Average cost per delivery has started to rise. What best explains the rise?',
+      options: ['Internal diseconomies of scale from poor coordination', 'The law of diminishing returns at a fixed depot', 'External diseconomies from congestion across the industry', 'A fall in the minimum efficient scale of the industry'],
+      answer: 0, wrong: { 1: 'The firm has changed all its factors by opening depots: this is the long run, where diminishing returns do not apply.', 2: 'The problems described are inside Grayle, not shared by the whole industry.', 3: 'A lower minimum efficient scale would not make a large firm\'s costs rise.' },
+      why: 'Slow decisions, poor communication and low morale in a firm that has grown large are classic internal diseconomies of scale, which raise long-run average cost.', rev: [] },
+    { id: 'a5f-11', o: 'a5f', type: 'mc', marks: 1, diff: 3, stem: 'In an industry, the minimum efficient scale is about 40% of total market demand. What market structure is most likely?',
+      options: ['Many small firms, as entry is cheap and easy', 'Many firms each selling an identical product', 'A few large firms, as MES is large for the market', 'One firm for each region, as transport is costly'],
+      answer: 2, wrong: { 0: 'With such a large MES, small firms would have much higher costs than large ones.', 1: 'Many firms cannot all reach the lowest cost when each needs 40% of the market.', 3: 'Nothing in the figure points to regional markets; it points to few firms overall.' },
+      why: 'Only two or three firms can each reach the minimum efficient scale if it is 40% of demand. A large MES is a barrier to entry and tends to give an oligopoly.', rev: [] },
+    { id: 'a5f-12', o: 'a5f', type: 'mr', marks: 2, diff: 3, stem: 'Which TWO statements about a firm\'s costs in the long run are correct?',
+      options: ['All factors of production can be varied', 'Diminishing returns explain why costs rise', 'Average cost falls while there are economies of scale', 'Fixed costs stay the same whatever the scale', 'Marginal cost always equals average cost'],
+      answer: [0, 2], wrong: { 1: 'Diminishing returns need a fixed factor, so they belong to the short run.', 3: 'In the long run nothing is fixed: the firm can change its premises and plant.', 4: 'Marginal cost equals average cost only at the lowest point of the average cost curve.' },
+      why: 'The long run is when every factor can change, so the firm can change its scale. Long-run average cost falls with economies of scale and rises with diseconomies.', rev: [] },
 
     // a5e
     { id: 'a5e-01', o: 'a5e', type: 'mc', marks: 1, diff: 1, stem: 'For a maximum price to change what happens in a market, where must it be set?',
