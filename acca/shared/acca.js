@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-19.2';
+  const DATA_V = '2026-11-19.3';
   const GROUP = 'acca-bt';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
   const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };

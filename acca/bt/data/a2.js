@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "Losing a quarter of its revenue would hurt Crispwash badly, so Bellmont's power is high and it cannot be left to minimal effort.", 1: "Keep informed suits low power and high interest; Bellmont has high power and little interest in Crispwash.", 3: "With five other laundries to switch to, Bellmont has little interest in this one relationship, so it is not a key player." },
       why: "A buyer of a large share of output has high power: losing it would badly damage the supplier. Because Bellmont spreads its work and switches easily on price, its interest in Crispwash is low. High power, low interest: keep satisfied.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "match", marks: 2, diff: 3,

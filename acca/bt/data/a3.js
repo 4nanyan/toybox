@@ -233,7 +233,7 @@
       answer: 1,
       wrong: { 0: "The executive governs and puts law into effect; it does not pass Acts.", 2: "The judiciary interprets and applies law in disputes." },
       why: "Under the separation of powers, the legislature (e.g. Parliament) makes law, the executive puts it into effect and the judiciary interprets it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 1, diff: 1,
@@ -242,7 +242,7 @@
       answer: 2,
       wrong: { 0: "Credit risk is the risk that a customer or borrower fails to pay.", 1: "Exchange rate risk comes from movements in currency values." },
       why: "Seizure of assets (expropriation) by a government is a classic political risk: loss caused by political events or government action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -260,7 +260,7 @@
       answer: 2,
       wrong: { 0: "Nationalisation is the opposite: taking a business into state ownership.", 1: "Deregulation removes rules that restrict competition; ownership need not change." },
       why: "Privatisation transfers ownership of a state-owned business to the private sector, for example by selling its shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 2,
       wrong: { 0: "Regional government covers part of one country.", 1: "National government covers one country only." },
       why: "Supranational bodies, such as the European Union, sit above national governments and make rules that bind their member states.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       answer: [0, 2],
       wrong: { 1: "Running departments is the executive's role." },
       why: "The courts interpret and apply law and, through judicial review, check that the executive acts within its legal powers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Deregulation removes rules that limit competition; ownership need not change (that is privatisation). Subsidies are price signals. Insider groups are consulted by government, while outsider groups campaign in public. Restrictions on moving funds are a political risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -350,7 +350,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: judicial review checks that the executive acted within its powers; UK courts cannot set aside an Act.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is correct: civil servants carry out the policy of ministers." },
       why: "The civil service carries policy out, so it belongs to the executive. Judicial review lets courts check executive action against the law, but in the UK Parliament is supreme and the courts cannot strike down its Acts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
       answer: 3,
       wrong: { 0: "A local partner shares the investment and has its own influence with the host government.", 1: "Local borrowing means less of Kestrel's own money is tied up in the country.", 2: "Political risk insurance can cover losses such as being unable to convert or transfer funds." },
       why: "Political risk is reduced by putting less of the parent's own capital at stake (local finance, a local partner) and by insurance. Funding everything from Kestrel's reserves increases the amount exposed to the host government's actions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-16", o: "a3a", type: "mc", marks: 1, diff: 2,
@@ -368,7 +368,7 @@
       answer: 0,
       wrong: { 1: "Privatisation transfers ownership of a state business to private owners, along with responsibility for running it.", 2: "Deregulation removes rules that limit competition." },
       why: "Contracting out (outsourcing) buys a service from a private provider while the state remains responsible for it; ownership of the service does not pass to the firm.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-17", o: "a3a", type: "mc", marks: 1, diff: 2,
@@ -377,16 +377,16 @@
       answer: 1,
       wrong: { 0: "A grant forbids nothing; it makes solar panels cheaper so that firms choose to fit them, which is a price signal." },
       why: "Direct rules ban, limit or license activities. Taxes, subsidies and grants are price signals: they change the cost of a choice without forbidding anything.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-18", o: "a3a", type: "match", marks: 2, diff: 1,
       stem: "Ottoline Gray manages exports for Fenwick Tools Ltd, which sells to several overseas markets. She lists four recent events.\nIs each event a political risk for Fenwick?",
-      rows: ["A host government freezes foreign firms' bank accounts", "Demand falls in one market during a recession", "Riots close the port Fenwick ships through", "A rival cuts its prices by a tenth"],
+      rows: ["A host government freezes foreign firms' bank accounts", "Demand falls in one market during a recession", "Anti-government riots close the port Fenwick ships through", "A rival cuts its prices by a tenth"],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Political risk comes from government action or political events: frozen accounts and civil unrest both qualify. A recession is an economic factor and a rival's price cut is a competitive factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3b: legal framework and sources of law
@@ -397,7 +397,7 @@
       answer: 1,
       wrong: { 0: "The balance of probabilities is the civil standard.", 2: "The law does not demand proof beyond all possible doubt." },
       why: "Because a conviction can lead to punishment, criminal guilt must be proved beyond reasonable doubt, a higher standard than in civil cases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 1, diff: 1,
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "The prosecution brings criminal cases on behalf of the state.", 2: "The defendant is the party the case is brought against." },
       why: "Civil law settles disputes between private parties: the claimant sues the defendant for a remedy such as damages.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -424,7 +424,7 @@
       answer: 1,
       wrong: { 0: "Obiter dicta are remarks in passing; they are only persuasive.", 2: "A dissent is a minority view and does not bind." },
       why: "Under judicial precedent the ratio decidendi, the legal reasoning needed for the decision, binds lower courts in the same hierarchy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -451,7 +451,7 @@
       answer: 2,
       wrong: { 0: "Any prosecution would be brought by the state; her claim for compensation is separate.", 1: "Constitutional law deals with the powers of the state." },
       why: "A claim by a private person for damages, here in the tort of negligence, is civil law, proved on the balance of probabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -478,7 +478,7 @@
       answer: [1, 2],
       wrong: { 0: "Imprisonment is a criminal punishment." },
       why: "Civil remedies aim to put right the harm: damages compensate for loss and an injunction orders a party to stop doing something.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "Its courts interpret the rules but do not create the body's power.", 2: "The EU was not created by the United Nations; its authority rests on its own treaties." },
       why: "Supra-national bodies are created by treaties between sovereign states. By ratifying them, states accept the body's rules within the areas the treaties cover; outside those areas the body has no power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-14", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       cols: ["Interprets EU law and rules on disputes about it", "Proposes new laws and checks they are applied", "Debate, amend and adopt the laws proposed"],
       answer: [1, 2, 0],
       why: "The Commission proposes legislation and enforces it; the Parliament (directly elected) and the Council (national ministers) adopt it together; the Court of Justice makes sure EU law is interpreted and applied the same way in every member state.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-15", o: "a3b", type: "mr", marks: 2, diff: 3,
@@ -530,7 +530,7 @@
       answer: [0, 2],
       wrong: { 1: "Which level prevails depends on how the constitution divides powers; national law is not generally void.", 3: "Regional, local and supra-national rules can apply as well.", 4: "Supra-national rules bind through treaties made by states, not through each firm's consent." },
       why: "In a federal system the constitution divides law-making power, so regions make law in their own areas. A treaty binds the states that ratify it; how far it reaches businesses depends on each country's own law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-16", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A directive must be put into effect by national law; a regulation applies directly. Treaties bind the states that ratify them. Federal constitutions share law-making power with regions. The European Court of Human Rights belongs to the Council of Europe, a body separate from the EU.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-17", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: obiter dicta are only persuasive; the ratio decidendi binds.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is correct: statutory instruments and byelaws are made under powers in an Act." },
       why: "Only the ratio decidendi binds lower courts; remarks made in passing (obiter dicta) may persuade. Delegated (secondary) legislation, such as statutory instruments and byelaws, is made under powers that primary legislation gives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-18", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -557,7 +557,7 @@
       answer: 3,
       wrong: { 0: "Claimant and defendant are the parties in a civil case.", 1: "This is the civil standard of proof.", 2: "Damages and injunctions are civil remedies." },
       why: "Civil law settles disputes between private parties and aims at a remedy. Prosecution by the state to punish a wrong against society is the mark of criminal law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-19", o: "a3b", type: "mc", marks: 1, diff: 2,
@@ -566,7 +566,7 @@
       answer: 1,
       wrong: { 0: "A regulation applies directly in every member state without national law.", 2: "A recommendation does not bind member states." },
       why: "A directive binds as to the result but leaves the form and method to national legislation; a regulation applies directly; recommendations and opinions do not bind.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-20", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -575,7 +575,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: a supra-national body may act only within the areas its treaties cover.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is correct: regional governments make law in their own areas, so rules can differ." },
       why: "A supra-national body's authority comes from treaties and reaches only as far as they allow. In a federal system regions make law in areas the constitution gives them, so rules such as licensing can vary from region to region.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3c: employment law
@@ -696,7 +696,7 @@
       answer: 2,
       wrong: { 0: "Purpose limitation is about using data only for the purposes stated.", 1: "Storage limitation is about how long data is kept." },
       why: "Data minimisation means holding no more personal data than the purpose needs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-02", o: "a3d", type: "mc", marks: 1, diff: 1,
@@ -705,7 +705,7 @@
       answer: 0,
       wrong: { 1: "A processor acts on the controller's instructions.", 2: "The data subject is the person the data is about." },
       why: "The controller decides why and how personal data is processed and is accountable for compliance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -723,7 +723,7 @@
       answer: 1,
       wrong: { 0: "Portability moves data in a machine-readable form to another provider.", 2: "Rectification corrects inaccurate data." },
       why: "The right of access (a subject access request) gives a person a copy of their data and information about how it is used.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "An address is personal data but not special category.", 1: "Bank details are sensitive in practice but not a special category." },
       why: "Special categories include trade union membership, health, racial or ethnic origin, religious beliefs, political opinions, genetic and biometric data and sexual orientation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-08", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       answer: [0, 2],
       wrong: { 1: "Erasure is a right of the data subject." },
       why: "Accuracy and purpose limitation are among the principles organisations must follow; erasure is a right that people can use.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-11", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -800,11 +800,11 @@
     {
       id: "a3d-13", o: "a3d", type: "match", marks: 2, diff: 3,
       stem: "Orwell Housing Trust holds tenants' names, addresses and rent records, which it uses only to manage their tenancies and updates every month. It sold its old office computers to a second-hand dealer without wiping them, and a buyer found the current tenant files on one of them.\nBy selling the computers without wiping them, has the trust breached each of the following data protection principles?",
-      rows: ["Purpose limitation", "Integrity and confidentiality (security)", "Storage limitation", "Accuracy"],
+      rows: ["Purpose limitation", "Integrity and confidentiality (security)", "Data minimisation", "Accuracy"],
       cols: ["Breached", "Not breached"],
       answer: [1, 0, 1, 1],
-      why: "Apply each principle only to the facts given. Not wiping the computers left the data open to unauthorised access, a breach of security. The data was used only for tenancies, was current and was updated monthly, so the facts show no breach of the other principles.",
-      rev: []
+      why: "Apply each principle only to the facts given. Not wiping the computers left the data open to unauthorised access, a breach of security. The trust held only what tenancies need, used it only for them and updated it monthly, so the facts show no breach of the other principles.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-14", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -813,7 +813,7 @@
       answer: 0,
       wrong: { 1: "Companies are legal persons, not data subjects; information about a company is not personal data.", 2: "All personal data is protected; special category data simply gets extra protection.", 3: "The GDPR applies to living individuals; it does not cover the data of people who have died." },
       why: "Data protection law protects natural persons: personal data is information relating to an identified or identifiable living individual. Companies are not covered, and special category data is a part of personal data that needs extra care, not the limit of the law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-15", o: "a3d", type: "mc", marks: 1, diff: 2,
@@ -822,7 +822,7 @@
       answer: 1,
       wrong: { 0: "A company is a legal person, not a living individual, so information about it is not personal data. A named employee's work contact details would be." },
       why: "Personal data relates to an identified or identifiable living individual. Information about a company as such falls outside the law, although data about the people who work for it does not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-16", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -831,7 +831,7 @@
       cols: ["Breached", "Not breached"],
       answer: [0, 1, 1, 0],
       why: "The data was collected for appointments and is now used for an unrelated purpose patients were not told about, breaching purpose limitation and transparency. The details are checked weekly and held securely, so the facts show no breach of accuracy or security.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-17", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: consent needs a clear positive act.", 1: "Statement 1 is also correct: a named work email identifies a living individual.", 3: "Both statements are correct." },
       why: "Personal data is any information relating to an identifiable living person, which includes a work email built from her name. Valid consent needs a clear positive act, so pre-ticked boxes do not count.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-18", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -849,7 +849,7 @@
       answer: 3,
       wrong: { 0: "Contract is a lawful basis, for example using an address to deliver goods ordered.", 1: "Legal obligation is a lawful basis, for example giving pay data to the tax authority.", 2: "Legitimate interests is a lawful basis, provided the person's rights do not override them." },
       why: "The lawful bases are consent, contract, legal obligation, vital interests, public task and legitimate interests. The data being valuable to the organisation is not a basis for processing it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-19", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -858,7 +858,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Personal data is any information relating to an identifiable living individual, including online identifiers, and covers employees and applicants as well as customers. Data about a company is not personal data. The law also covers personal data in structured paper filing systems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3e: consumer protection
@@ -976,9 +976,9 @@
       stem: "Under data protection legislation such as the GDPR, the accountability principle requires a controller to comply with the principles and to ________.\nWhich words correctly complete this sentence?",
       options: ["be able to show that it complies", "obtain consent before any processing", "register its processing with the regulator in advance"],
       answer: 0,
-      wrong: { 1: "Consent is only one of several lawful bases; much processing relies on others.", 2: "There is no general duty to register processing in advance; controllers keep their own records." },
+      wrong: { 1: "Consent is only one of several lawful bases; much processing relies on others.", 2: "Accountability does not depend on registering processing with the regulator; controllers keep their own records of processing." },
       why: "Accountability makes the controller responsible for complying with the principles and able to demonstrate it, for example through policies, records of processing, training and impact assessments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-02", o: "a3f", type: "mc", marks: 1, diff: 1,
@@ -987,7 +987,7 @@
       answer: 0,
       wrong: { 1: "Employees are data subjects with rights, but they do not instruct the processor.", 2: "The regulator enforces the law; it does not direct day-to-day processing." },
       why: "A processor acts only on the documented instructions of the controller, which decides why and how the data is processed. A processor that goes beyond those instructions is treated as a controller for that processing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-03", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1001,7 +1001,7 @@
       answer: 3,
       wrong: { 0: "Outsourcing does not transfer the controller's responsibility.", 1: "Price is irrelevant; the duty is to choose a processor that gives sufficient guarantees.", 2: "The duties follow the data, wherever it is stored." },
       why: "The controller remains accountable for processing done for it. It must use only processors that give sufficient guarantees of appropriate security, and bind them by a written contract setting out their duties.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-04", o: "a3f", type: "mc", marks: 1, diff: 2,
@@ -1010,7 +1010,7 @@
       answer: 1,
       wrong: { 0: "Encryption is a technical measure built into the system.", 2: "A firewall is a technical control on the network." },
       why: "Data protection law requires appropriate technical and organisational measures. Organisational measures concern people and procedures, such as training, policies and access rules; technical measures are built into systems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-05", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1024,7 +1024,7 @@
       answer: 2,
       wrong: { 0: "Notification is not required when a breach is unlikely to result in a risk to people's rights.", 1: "People must be told only when the risk to them is high, and then only those affected.", 3: "The law does not require dismissal; Halsey's own disciplinary rules decide this." },
       why: "Controllers must document every personal data breach, with its facts, effects and remedial action, so that the regulator can check compliance, even when the breach need not be notified.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-06", o: "a3f", type: "mc", marks: 1, diff: 2,
@@ -1033,7 +1033,7 @@
       answer: 1,
       wrong: { 0: "72 hours is the time limit for notifying the regulator of a breach.", 2: "Three months is the outer limit only when the one-month period is extended for complex or numerous requests." },
       why: "Requests from data subjects must be answered without undue delay and within one month, which can be extended by two further months for complex or numerous requests, with the person told of the delay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-07", o: "a3f", type: "mc", marks: 2, diff: 3,
@@ -1047,7 +1047,7 @@
       answer: 0,
       wrong: { 1: "Staff must follow their employer's rules, and some laws make individuals liable for misusing data.", 2: "System access is given for work purposes; access with no work reason is not authorised.", 3: "Obtaining the data without a work reason is itself misuse, whether or not she discloses it." },
       why: "Staff may use personal data only as their employer authorises, on a need-to-know basis. Misuse is a disciplinary matter, and some countries, such as the UK, make it an offence knowingly or recklessly to obtain personal data without the controller's consent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-08", o: "a3f", type: "mr", marks: 2, diff: 2,
@@ -1062,7 +1062,7 @@
       answer: [1, 2],
       wrong: { 0: "Deciding the purposes is what makes a party a controller.", 3: "Processors help the controller respond, but the duty to respond rests with the controller.", 4: "When the service ends the processor deletes or returns the data as the controller decides." },
       why: "A processor acts on the controller's instructions: it must keep data secure, report breaches to the controller without undue delay and engage sub-processors only with the controller's authorisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-09", o: "a3f", type: "mr", marks: 1, diff: 2,
@@ -1071,16 +1071,16 @@
       answer: [0, 2],
       wrong: { 1: "By design means building protection in from the start, not adding it later." },
       why: "By design means building data protection into systems and processes from the outset; by default means settings process and share the least data needed unless the person chooses otherwise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-10", o: "a3f", type: "mr", marks: 2, diff: 3,
       stem: "Under data protection legislation such as the GDPR, which TWO of the following can the supervisory authority itself impose when an organisation breaks the law?",
-      options: ["An administrative fine imposed by the supervisory authority", "An order from the regulator to stop or limit its processing", "Automatic removal of the company from the companies register", "A claim for compensation by a data subject, including for distress", "Imprisonment of the company itself as a separate legal person"],
+      options: ["An administrative fine on the organisation", "An order to stop or limit its processing", "Automatic removal of the company from the companies register", "A claim for compensation by a data subject, including for distress", "Imprisonment of the company itself as a separate legal person"],
       answer: [0, 1],
       wrong: { 2: "Removal from the companies register is not a data protection sanction.", 3: "Data subjects can claim compensation, but it is awarded through the courts, not imposed by the regulator.", 4: "A company cannot be imprisoned; organisations face fines and orders." },
       why: "Supervisory authorities can warn, reprimand, order compliance, limit or ban processing and impose administrative fines. Compensation for material or non-material damage is a separate remedy that data subjects claim from the controller or processor through the courts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-11", o: "a3f", type: "match", marks: 2, diff: 2,
@@ -1094,7 +1094,7 @@
       cols: ["Impact assessment", "Security of processing", "Recording breaches", "Handling data subject rights"],
       answer: [2, 3, 0, 1],
       why: "Every breach must be documented; access requests must be answered within a month; high-risk processing such as biometrics needs a prior impact assessment; locks and restricted entry are organisational security measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-12", o: "a3f", type: "match", marks: 1, diff: 1,
@@ -1107,7 +1107,7 @@
       cols: ["Controller", "Processor", "Individual employee"],
       answer: [2, 0, 1],
       why: "Employees must follow the organisation's policies and report breaches; the controller decides the purposes and means of processing; a processor acts only on the controller's documented instructions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-13", o: "a3f", type: "match", marks: 2, diff: 2,
@@ -1116,7 +1116,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The controller remains accountable after outsourcing. Every breach must be documented, notified or not. A processor tells the controller without undue delay, and the controller deals with the regulator. Some countries, such as the UK, make knowing or reckless misuse an offence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-14", o: "a3f", type: "mc", marks: 2, diff: 3,
@@ -1125,7 +1125,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: an impact assessment is needed only for processing likely to be high risk.", 1: "Statement 2 is false: a data protection officer is needed only in some cases, such as public authorities.", 2: "Both statements are false." },
       why: "Both duties are targeted, not universal: an impact assessment is required before processing likely to result in a high risk, and a data protection officer only where the law requires one, for example in public authorities or where core activities involve large-scale monitoring.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-15", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1134,7 +1134,7 @@
       answer: 3,
       wrong: { 0: "A breach that risks people's rights must be notified within 72 hours where feasible.", 1: "When the risk is high, the people affected must be told without undue delay.", 2: "Every breach must be recorded, whether or not it is notified." },
       why: "Health data on a stolen, unencrypted laptop is high risk, so Brindle must notify the regulator, tell the customers and record the breach. Investigating a breach is part of the controller's own duties and needs no consent from the people affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-16", o: "a3f", type: "mc", marks: 1, diff: 1,
@@ -1143,7 +1143,7 @@
       answer: 0,
       wrong: { 1: "By default means settings that process the least data unless the person chooses otherwise.", 2: "A written contract binds a processor to the controller's instructions; it is not about how systems are built." },
       why: "By design means building protection, such as pseudonymisation and access controls, into systems from the outset; by default means the most privacy-friendly settings apply unless the person chooses otherwise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-17", o: "a3f", type: "mc", marks: 1, diff: 2,
@@ -1152,7 +1152,7 @@
       answer: 0,
       wrong: { 1: "A sub-processor is engaged by a processor, with the controller's authorisation, to carry out part of the processing.", 2: "The data subject is the person the data is about." },
       why: "Deciding the purposes and means of processing is what makes a party a controller. A processor that goes beyond the controller's instructions takes on a controller's duties for that processing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3f-18", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1161,7 +1161,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the processor reports a breach to the controller.", 1: "Statement 1 is also correct: sub-processors need the controller's authorisation.", 3: "Both statements are correct." },
       why: "A processor acts on the controller's documented instructions: it may use sub-processors only with the controller's authorisation and must tell the controller of a breach without undue delay, so that the controller can meet its own duty to notify.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1210,7 +1210,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "In a federal state the constitution gives regions power to make law in certain areas, while national law still applies across the country. A tax bans nothing: it is a price signal that makes private care dearer so that more patients choose state clinics.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-02-2", type: "mr", marks: 2, diff: 2,
@@ -1219,10 +1219,10 @@
           answer: [0, 3],
           wrong: { 1: "A processor's duty is to tell the controller without undue delay; the controller deals with the regulator.", 2: "The controller remains accountable for processing done on its behalf.", 4: "Leaving records open to anyone is an unauthorised disclosure, a breach whether or not anyone read them.", 5: "Every breach must be recorded, whether or not it was notified." },
           why: "Merrow is the controller and Cloudline its processor. Exposed medical histories are special category data, so the risk is high: Merrow must notify the regulator within 72 hours of becoming aware and tell the patients affected.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

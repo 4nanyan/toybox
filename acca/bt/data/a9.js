@@ -46,7 +46,7 @@
         "**Circular economy**: instead of a linear 'take, make, dispose' model, keep products and materials in use as long as possible through design for repair, refurbishing, remanufacturing, take-back schemes, leasing and recycling.",
         "**Product design and life cycle**: a **life cycle assessment** measures a product's environmental impact at each stage, from raw materials through making, transport and use to disposal. Much of the impact is fixed at the design stage.",
         "**Environmental management system (EMS)**: a structured way to set an environmental policy and targets, run procedures, monitor results and improve continually. **ISO 14001** is the international standard for an EMS. **Environmental reporting** publishes data on emissions, energy, water and waste; in some countries it is required by law.",
-        "**Carbon footprint**: the total greenhouse gas emissions caused by an organisation, product or activity, usually given in tonnes of carbon dioxide equivalent. A common grouping: **scope 1** direct emissions from sources the firm owns (its boilers, vehicles); **scope 2** emissions from the electricity, heat or steam it buys; **scope 3** all other emissions in its value chain (suppliers, business travel, use of its products).",
+        "**Carbon footprint**: the total greenhouse gas emissions caused by an organisation, product or activity, usually given in tonnes of carbon dioxide equivalent. A common grouping: **scope 1** direct emissions from sources the firm owns or controls (its boilers, vehicles); **scope 2** emissions from the electricity, heat or steam it buys; **scope 3** all other emissions in its value chain (suppliers, business travel, use of its products).",
         "Most guidance puts cutting emissions first and paying to offset what remains last. Green claims must be backed by evidence: misleading claims (**greenwashing**) damage trust and can break consumer protection law."
       ],
       terms: [
@@ -118,7 +118,7 @@
       answer: 2,
       wrong: { 0: "A new law is regulation acting on the business.", 1: "Floods are the environment affecting the business, not the other way round." },
       why: "Releasing chemical waste into a river is pollution caused by the business: it affects the physical environment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-02", o: "a9a", type: "mc", marks: 1, diff: 1,
@@ -127,7 +127,7 @@
       answer: 1,
       wrong: { 0: "Biomass is plant and animal material, often burned as fuel; it is not the variety of species.", 2: "A carbon footprint measures greenhouse gas emissions." },
       why: "Biodiversity is the variety of plants, animals and their habitats; business can harm it by clearing land and polluting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-03", o: "a9a", type: "mc", marks: 2, diff: 2,
@@ -136,7 +136,7 @@
       answer: 0,
       wrong: { 1: "The case mentions no change in rules.", 2: "The case mentions no change in customer behaviour.", 3: "Landfill taxes have nothing to do with the lost harvests." },
       why: "Frost and hail are weather events; they damage the crop and raise insurance costs, a physical effect of the environment on the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-04", o: "a9a", type: "mc", marks: 1, diff: 2,
@@ -145,7 +145,7 @@
       answer: 1,
       wrong: { 0: "Higher prices may follow but are not the aim.", 2: "Some waste is unavoidable; the fee aims to reduce it, not end it." },
       why: "Under the polluter pays principle, a charge per tonne makes firms bear part of the external cost of landfill, giving them a reason to cut waste.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-05", o: "a9a", type: "mc", marks: 1, diff: 1,
@@ -154,7 +154,7 @@
       answer: 1,
       wrong: { 0: "A positive externality is a benefit to third parties, not harm.", 2: "A private cost is paid by the factory itself; the residents' ill health is a cost borne by others." },
       why: "A negative externality is a cost that falls on third parties, such as residents breathing polluted air, rather than on the firm that causes it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-06", o: "a9a", type: "mc", marks: 2, diff: 3,
@@ -163,7 +163,7 @@
       answer: 0,
       wrong: { 1: "Heatwaves are a direct effect of weather: a physical risk.", 2: "Storms are a direct effect of weather: a physical risk.", 3: "Sea-level rise is a direct effect of climate change: a physical risk." },
       why: "Transition risks come from changes in law, technology and markets as economies move to lower carbon; a fuel tax is such a change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-07", o: "a9a", type: "mc", marks: 2, diff: 2,
@@ -172,7 +172,7 @@
       answer: 1,
       wrong: { 0: "The case describes no change in customer demand.", 2: "The case mentions no ban on dyes.", 3: "The case is about water, not air emissions." },
       why: "Drought has made water scarce, so its price has risen and supply is limited: resource scarcity raising costs and limiting output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-08", o: "a9a", type: "mr", marks: 2, diff: 2,
@@ -181,7 +181,7 @@
       answer: [0, 1],
       wrong: { 2: "Paying a property tax does not harm the environment.", 3: "Renewable electricity lowers the firm's impact rather than causing harm.", 4: "Flexible hours are an employment practice, not environmental harm." },
       why: "Emissions and loss of habitat are both ways business activity damages the natural environment; the other options are tax, energy-buying and employment choices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-09", o: "a9a", type: "mr", marks: 2, diff: 2,
@@ -190,7 +190,7 @@
       answer: [0, 2],
       wrong: { 1: "Interest rates are an economic factor unrelated to its environmental impact.", 3: "A skills shortage is a labour market issue, not environmental." },
       why: "A packaging tax is regulation responding to plastic waste, and shoppers choosing refillable brands is consumer pressure: both arise from the impact of its bottles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-10", o: "a9a", type: "mr", marks: 1, diff: 1,
@@ -199,7 +199,7 @@
       answer: [1, 2],
       wrong: { 0: "A lower profit tax does nothing to target pollution." },
       why: "Governments use regulation (legal limits) and charges or taxes on pollution to cut environmental harm.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-11", o: "a9a", type: "match", marks: 2, diff: 2,
@@ -208,7 +208,7 @@
       cols: ["Business affects environment", "Environment affects business"],
       answer: [1, 0, 1, 0],
       why: "Flooding and water shortages are the environment acting on the business; poisoned fish and dirty air are harm caused by the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-12", o: "a9a", type: "match", marks: 1, diff: 3,
@@ -217,7 +217,7 @@
       cols: ["Physical risk", "Transition risk"],
       answer: [0, 1, 1],
       why: "Flooding is a direct effect of weather and climate (physical); a carbon tax and shifting customer tastes come from the move to lower carbon (transition).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-13", o: "a9a", type: "match", marks: 2, diff: 2,
@@ -226,7 +226,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Offices, data centres and transport also use energy and create emissions. Scarce resources cost more or are rationed. A carbon tax is a transition risk; physical risks come directly from weather and climate. Polluter pays makes firms bear the external cost they cause.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-14", o: "a9a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a shift in customer tastes during the move to lower carbon is a transition risk.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is correct: the drought acts on the farm through the weather." },
       why: "Drought is a direct effect of weather and climate on the business, a physical risk. Changing demand, law and technology as economies move to lower carbon are transition risks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-15", o: "a9a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 3,
       wrong: { 0: "Electricity use leads to emissions, an effect of Corbridge on the environment.", 1: "Taking river water uses a natural resource.", 2: "Noise affecting neighbours is one of the local effects of business activity." },
       why: "The heatwave and the higher premium show the environment affecting Corbridge, a physical risk. Energy use, water use and noise are effects Corbridge has on its surroundings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-16", o: "a9a", type: "mc", marks: 1, diff: 1,
@@ -253,7 +253,7 @@
       answer: 1,
       wrong: { 0: "Physical risks come from the direct effects of weather and climate, such as floods.", 2: "Credit risk is the risk that a customer or borrower fails to pay." },
       why: "Climate-related risks are commonly split into physical risks (weather and climate) and transition risks (new laws, technology and customer tastes during the move to a lower-carbon economy).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-17", o: "a9a", type: "mc", marks: 1, diff: 1,
@@ -262,7 +262,7 @@
       answer: 0,
       wrong: { 1: "Service firms use energy, water and materials and create waste and emissions, so they do affect the environment." },
       why: "Every business affects the physical environment. Service firms do so through offices, data centres, business travel and delivery fleets, all of which use energy and create emissions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9a-18", o: "a9a", type: "match", marks: 2, diff: 3,
@@ -271,7 +271,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Transition risks come from changes in law, technology and markets as economies move to lower carbon: a new levy and changing demand. Flooding and storm damage are direct effects of weather, so they are physical risks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-01", o: "a9b", type: "mc", marks: 1, diff: 1,
@@ -280,7 +280,7 @@
       answer: 0,
       wrong: { 1: "Reuse comes second, after preventing or reducing waste.", 2: "Recycling ranks below both reducing and reusing." },
       why: "The waste hierarchy puts prevention and reduction first, because waste that is never created needs no handling at all.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-02", o: "a9b", type: "mc", marks: 1, diff: 1,
@@ -289,7 +289,7 @@
       answer: 2,
       wrong: { 0: "Land area is not a measure of emissions.", 1: "The renewable share affects the footprint but is not the footprint." },
       why: "A carbon footprint is the total greenhouse gas emissions caused by an organisation, product or activity, usually in tonnes of carbon dioxide equivalent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-03", o: "a9b", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
       answer: 0,
       wrong: { 1: "The case is about keeping products in use, not about being the lowest-cost producer.", 2: "Offsetting means paying for emission cuts elsewhere.", 3: "Castra keeps products in use rather than letting them be thrown away." },
       why: "Leasing, take-back and refurbishment keep products and materials in use for longer, which is the aim of a circular economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-04", o: "a9b", type: "mc", marks: 1, diff: 2,
@@ -307,7 +307,7 @@
       answer: 1,
       wrong: { 0: "ISO 14001 sets no emission limits; those come from law.", 2: "It does not list products." },
       why: "ISO 14001 is the international standard for an environmental management system: policy, targets, procedures, monitoring and continual improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-05", o: "a9b", type: "mc", marks: 2, diff: 3,
@@ -315,8 +315,8 @@
       options: ["Gas: scope 2; electricity: scope 1", "Gas: scope 1; electricity: scope 2", "Gas and electricity: both scope 1", "Gas and electricity: both scope 3"],
       answer: 1,
       wrong: { 0: "The two scopes are the wrong way round.", 2: "Bought electricity is generated elsewhere, so it is not a direct emission.", 3: "Scope 3 covers other value chain emissions, not fuel burned on site or bought electricity." },
-      why: "Scope 1 is direct emissions from sources the firm owns, such as its ovens; scope 2 is emissions from electricity it buys.",
-      rev: []
+      why: "Scope 1 is direct emissions from sources the firm owns or controls, such as its ovens; scope 2 is emissions from electricity it buys.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-06", o: "a9b", type: "mc", marks: 1, diff: 2,
@@ -325,7 +325,7 @@
       answer: 1,
       wrong: { 0: "Green sourcing is choosing less harmful inputs.", 2: "Offsetting is paying for emission cuts elsewhere." },
       why: "Greenwashing is making environmental claims that are misleading or unsupported; it damages trust and may break consumer protection law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-07", o: "a9b", type: "mc", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: 2,
       wrong: { 0: "That is a sales or fashion forecast.", 1: "That is the marketing idea of the product life cycle, not an environmental assessment.", 3: "That is a safety test." },
       why: "A life cycle assessment measures environmental impact at every stage: raw materials, manufacture, transport, use and disposal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-08", o: "a9b", type: "mr", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: [0, 2],
       wrong: { 1: "Melting cans down turns them into new material: recycling.", 3: "Pulping paper reprocesses the material: recycling.", 4: "Shredding plastic into new products is recycling." },
       why: "Reuse keeps an item in use in its existing form; recycling breaks it down into material for new products.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-09", o: "a9b", type: "mr", marks: 2, diff: 3,
@@ -352,7 +352,7 @@
       answer: [0, 3],
       wrong: { 1: "Offsets pay for cuts elsewhere; Ellery's own emissions stay the same.", 2: "Measuring suppliers' emissions helps report scope 3 but does not cut Ellery's own emissions.", 4: "A policy alone does not change any emissions." },
       why: "Efficient lighting and efficient heating lower the energy-related emissions of Ellery's own operations. Offsets, supplier reporting and a published policy leave those emissions unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-10", o: "a9b", type: "mr", marks: 1, diff: 2,
@@ -361,16 +361,16 @@
       answer: [0, 2],
       wrong: { 1: "Price alone ignores the supplier's environmental record." },
       why: "Sustainable sourcing chooses inputs and suppliers that do less harm, checked through certification and supplier audits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-11", o: "a9b", type: "match", marks: 2, diff: 2,
       stem: "Match each action to the step of the waste hierarchy it represents.",
-      rows: ["A café gives a discount to customers who bring their own cup", "A printer redesigns its boxes to use 30% less card", "An office sends used paper to be made into new paper", "A sawmill burns its offcuts to heat its buildings"],
+      rows: ["A brewery collects, washes and refills its empty glass bottles", "A printer redesigns its boxes to use 30% less card", "An office sends used paper to be made into new paper", "A sawmill burns its offcuts to heat its buildings"],
       cols: ["Reduce", "Reuse", "Recycle", "Recover energy"],
       answer: [1, 0, 2, 3],
-      why: "A cup used again is reuse; less card at source is reduction; paper made into new paper is recycling; burning offcuts for heat is energy recovery.",
-      rev: []
+      why: "Refilling bottles is reuse; less card at source is reduction; paper made into new paper is recycling; burning offcuts for heat is energy recovery.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a9b-12", o: "a9b", type: "match", marks: 1, diff: 1,
@@ -379,7 +379,7 @@
       cols: ["Keeping products and materials in use for as long as possible", "The total greenhouse gases caused by an organisation or product", "A structured way to set, run and review environmental targets"],
       answer: [1, 2, 0],
       why: "A carbon footprint measures emissions; an EMS manages environmental performance; a circular economy keeps resources in use.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-13", o: "a9b", type: "match", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "ISO 14001 certifies an environmental management system, not a level of emissions. Bought electricity is scope 2. Reuse ranks above recycling. A circular economy keeps products and materials in use instead of discarding them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-14", o: "a9b", type: "mc", marks: 2, diff: 3,
@@ -397,7 +397,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: offsets pay for cuts elsewhere; the firm's own emissions are unchanged.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is correct: business travel is a value chain emission, scope 3." },
       why: "Offsetting funds emission cuts elsewhere and is usually the last step after a firm has cut its own emissions. Flights on commercial airlines come from sources the firm neither owns nor buys energy from, so they are scope 3.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-15", o: "a9b", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 3,
       wrong: { 0: "Take-back and refurbishment keep products in use.", 1: "Design for repair extends product life.", 2: "Leasing keeps ownership with Hilbury, which then has a reason to keep machines working and take them back at the end." },
       why: "A circular economy keeps products and materials in use through repair, refurbishment, take-back and leasing. Single-use packaging is used once and thrown away, which is the linear model Hilbury wants to leave.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-16", o: "a9b", type: "mc", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: 0,
       wrong: { 1: "Scope 2 covers electricity, heat or steam the firm buys.", 2: "Scope 3 covers other emissions in the value chain, such as suppliers and business travel." },
       why: "Scope 1 is direct emissions from sources the firm owns or controls, such as its boilers and vehicles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-17", o: "a9b", type: "mc", marks: 1, diff: 1,
@@ -424,7 +424,7 @@
       answer: 1,
       wrong: { 0: "Recycling turns waste into new material, not energy.", 2: "Disposal, such as landfill, gains nothing from the waste and is the last resort." },
       why: "Recovery, such as burning waste to make heat or power, ranks below recycling but above disposal, the last resort.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9b-18", o: "a9b", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: landfill comes last, after reduce, reuse, recycle and recover.", 1: "Statement 1 is also correct: misleading green claims can be unfair commercial practices.", 3: "Both statements are correct." },
       why: "Misleading or unsupported environmental claims can breach consumer protection rules on misleading practices. The waste hierarchy ranks reduce, reuse, recycle and recover above disposal, which is used only when nothing better is possible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-01", o: "a9c", type: "mc", marks: 1, diff: 1,
@@ -442,7 +442,7 @@
       answer: 1,
       wrong: { 0: "Productivity is output per unit of input, not one of the three lines.", 2: "Price is part of a product offer, not one of the three lines." },
       why: "Elkington's triple bottom line measures performance on profit (economic), people (social) and planet (environmental).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-02", o: "a9c", type: "mc", marks: 1, diff: 1,
@@ -451,7 +451,7 @@
       answer: 0,
       wrong: { 1: "Cheaper borrowing benefits the firm and its owners.", 2: "Dividends go to shareholders." },
       why: "A business that stays viable over the long term offers its staff more secure employment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-03", o: "a9c", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       answer: 3,
       wrong: { 0: "The case says nothing about raising finance.", 1: "The case gives no evidence about customers.", 2: "The case gives no evidence about staff." },
       why: "Using less energy cuts costs every year; here the saving would repay the spending in about four years and then add to profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-04", o: "a9c", type: "mc", marks: 1, diff: 2,
@@ -469,7 +469,7 @@
       answer: 1,
       wrong: { 0: "No business is protected by law from losses.", 2: "Sustainable firms must still obey environmental law." },
       why: "Lenders and investors weigh ESG factors because sound practices can mean fewer fines, steadier supplies and less exposure to tighter rules.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-05", o: "a9c", type: "mc", marks: 2, diff: 2,
@@ -478,7 +478,7 @@
       answer: 0,
       wrong: { 1: "Certified fish often costs more; the case says nothing about prices.", 2: "Quayside's suppliers are still regulated.", 3: "The case makes no link to this year's dividends." },
       why: "Sourcing from well-managed stocks protects Quayside from supply failures, so it can keep trading: resilience is a key benefit of economic sustainability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-06", o: "a9c", type: "mc", marks: 1, diff: 2,
@@ -487,7 +487,7 @@
       answer: 1,
       wrong: { 0: "Economic sustainability needs the business to stay profitable.", 2: "One year's profit says nothing about the long term." },
       why: "Economic sustainability is about a business that can keep creating value and earning profit over time, not short-term gains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-07", o: "a9c", type: "mc", marks: 2, diff: 3,
@@ -496,7 +496,7 @@
       answer: 3,
       wrong: { 0: "The upgrade is a cost this year, so it does not raise this year's profit.", 1: "Companies must report to shareholders whatever they spend.", 2: "No investment can guarantee new customers." },
       why: "Fixing the leak avoids future fines, clean-up costs and harm to reputation, protecting long-term profit even though it costs money now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-08", o: "a9c", type: "mr", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
       answer: [0, 2],
       wrong: { 1: "A good reputation does not exempt a firm from the law.", 3: "Nothing guarantees profit every year.", 4: "Costs still need controlling." },
       why: "A trusted sustainable reputation can build customer loyalty and make the firm a more attractive employer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-09", o: "a9c", type: "mr", marks: 2, diff: 3,
@@ -514,7 +514,7 @@
       answer: [0, 1],
       wrong: { 2: "None of the actions fixes prices, and no firm can promise that.", 3: "Lower costs support returns to owners but cannot guarantee dividends.", 4: "Breweries still need permits whatever they do." },
       why: "Recycling water cuts costs, supporting returns to owners, and apprenticeships give training and jobs to local young people. None of the actions fixes prices, guarantees dividends or removes legal duties.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-10", o: "a9c", type: "mr", marks: 1, diff: 2,
@@ -523,7 +523,7 @@
       answer: [0, 2],
       wrong: { 1: "It adds to financial reporting; it does not replace it." },
       why: "The triple bottom line measures performance on people, planet and profit, on the view that all three matter for lasting success.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-11", o: "a9c", type: "match", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       cols: ["Shareholders", "Employees", "Suppliers", "Local community"],
       answer: [3, 2, 1, 0],
       why: "Local people gain from cleaner air and jobs; suppliers from stable contracts; staff from secure work; shareholders from lower risk to their investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-12", o: "a9c", type: "match", marks: 1, diff: 1,
@@ -541,7 +541,7 @@
       cols: ["Paying staff fairly and keeping them safe", "Cutting the waste sent to landfill", "Earning a return that keeps the firm going"],
       answer: [2, 0, 1],
       why: "Profit is the economic line; treating staff well is the social (people) line; cutting waste is the environmental (planet) line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-13", o: "a9c", type: "match", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Efficiency savings recur every year. Economic sustainability needs lasting profit, not profit given up. Investors and lenders use ESG factors to judge risk. Many benefits take several years, so they are judged over the long term.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-14", o: "a9c", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the triple bottom line adds social and environmental results to profit; it does not replace financial reporting.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is correct: cheaper borrowing linked to sustainability targets is better access to finance." },
       why: "Sustainability-linked loans reward good performance with cheaper borrowing, one way sustainable firms gain access to finance. The triple bottom line widens what is measured; profit remains one of its three lines.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-15", o: "a9c", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
       answer: 3,
       wrong: { 0: "Cutting fumes gives local people cleaner air.", 1: "Local hiring gives residents jobs.", 2: "Buying from local firms keeps money in the town." },
       why: "The cheaper loan benefits Westfold and its owners through lower finance costs. Cleaner air, local jobs and local spending are the benefits that reach the community.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-16", o: "a9c", type: "mc", marks: 1, diff: 1,
@@ -577,7 +577,7 @@
       answer: 1,
       wrong: { 0: "PESTEL sorts the external environment into political, economic, social, technological, environmental and legal factors.", 2: "SWOT sets out an organisation's strengths, weaknesses, opportunities and threats." },
       why: "ESG stands for environmental, social and governance factors, which many investors and lenders now weigh when judging the risk of lending to or investing in a business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a9c-17", o: "a9c", type: "mc", marks: 1, diff: 1,
@@ -586,7 +586,7 @@
       answer: 1,
       wrong: { 0: "Employees, customers, suppliers, lenders and local communities also benefit, for example through secure jobs, stable contracts and a cleaner environment." },
       why: "Economic sustainability benefits many stakeholders: owners gain steadier returns, staff more secure jobs, suppliers stable relationships, lenders lower risk and communities jobs and a cleaner environment.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -601,7 +601,7 @@
           cols: ["Hartwell affects the environment", "The environment affects Hartwell", "Regulation of environmental harm"],
           answer: [1, 0, 2, 0],
           why: "The flood is the environment acting on Hartwell; the pit scar and landfill waste are Hartwell's own impacts; the carbon tax is government action on emissions.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a9-01-2", type: "mr", marks: 2, diff: 2,
@@ -610,10 +610,10 @@
           answer: [0, 3],
           wrong: { 1: "The tiles are broken down into raw material, not used again in their existing form.", 2: "Solar panels replace bought electricity, so they cut scope 2 emissions; the gas kilns are scope 1.", 4: "A bank's loan terms have no effect on the tax the law charges.", 5: "Restoring habitat helps biodiversity but does nothing about the emissions from the kilns." },
           why: "Breaking waste down into raw material for new products is recycling. A lower interest rate linked to emission targets is a benefit of economic sustainability: better access to finance.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
