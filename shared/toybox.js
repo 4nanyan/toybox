@@ -977,9 +977,13 @@
   const PLACED_KEY = 'toybox-placed-v1';
   const DECK_KEY = 'toybox-deck-v1';
   const readPlaced = () => { try { const v = JSON.parse(localStorage.getItem(PLACED_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } };
+  // ACCA exam prep (acca/, owner 2026-11-19) is not a course in COURSES; its parts (acca-bt-a1-v1 ...) travel in
+  // the backup all the same, found by the form of their keys, with their review schedules
+  const EXAM_KEY = /^acca-[a-z]+-[a-f]\d+-v1$/;
+  const examKeys = () => { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (EXAM_KEY.test(k)) out.push(k); } } catch (e) {} return out.sort(); };
   function savedData() {
     const data = {};
-    appKeys().forEach(k => {
+    appKeys().concat(examKeys()).forEach(k => {
       try {
         const v = JSON.parse(localStorage.getItem(k));
         if (v && Array.isArray(v.mastered) && v.mastered.length) data[k] = { mastered: v.mastered };
@@ -988,7 +992,7 @@
     // Review schedules travel packed per part (older versions ignore the extra entry)
     if (window.ToyboxReview) {
       const packed = {};
-      Object.keys(data).forEach(k => { if (REVIEW_COURSE[k]) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
+      Object.keys(data).forEach(k => { if (REVIEW_COURSE[k] || EXAM_KEY.test(k)) { const p = ToyboxReview.pack(k, data[k].mastered); if (p) packed[k] = p; } });
       if (Object.keys(packed).length) data[ToyboxReview.KEY] = packed;
     }
     // Arcade best records travel in the same code (older versions ignore the extra entry)
@@ -1109,6 +1113,20 @@
       const packed = data['toybox-review-v1'];
       if (packed && typeof packed[k] === 'string') {
         // A link restore runs before review.js has loaded; those schedules are applied once it has
+        if (window.ToyboxReview) ToyboxReview.unpack(k, incoming.mastered, packed[k]);
+        else pendingReview.push([k, incoming.mastered, packed[k]]);
+      }
+    });
+    // ACCA exam prep: its progress and review merge the same way (not counted in the restored list: it is no course)
+    Object.keys(data).filter(k => EXAM_KEY.test(k)).forEach(k => {
+      const incoming = data[k];
+      if (!incoming || !Array.isArray(incoming.mastered) || !incoming.mastered.length) return;
+      let local = {};
+      try { local = JSON.parse(localStorage.getItem(k)) || {}; } catch (e) {}
+      const mastered = [...new Set([...(Array.isArray(local.mastered) ? local.mastered : []), ...incoming.mastered.filter(x => typeof x === 'string')])];
+      try { localStorage.setItem(k, JSON.stringify({ ...local, mastered })); } catch (e) {}
+      const packed = data['toybox-review-v1'];
+      if (packed && typeof packed[k] === 'string') {
         if (window.ToyboxReview) ToyboxReview.unpack(k, incoming.mastered, packed[k]);
         else pendingReview.push([k, incoming.mastered, packed[k]]);
       }
@@ -1684,6 +1702,9 @@
             <span class="course-card-text"><span class="course-card-title">${L.levelTest}</span><span class="course-card-sub">${L.levelTestSub}</span></span>${ICON_CHEVRON}</summary>
           <div class="lt-body"><p>${L.levelTestPick}</p><div class="lt-chips">${withTest.map(c => `<a class="lt-chip" href="${root}placement/?c=${c.id}" style="${colorVars(c)}"><span class="${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>${pick(c.name)}</a>`).join('')}</div></div>
         </details>` : ''}
+        ${!coursesOpen ? `<a class="course-card exam-card" href="${root}acca/" lang="en">
+          <span class="tile" aria-hidden="true" style="font-size:13px;font-weight:800">ACCA</span>
+          <span class="course-card-text"><span class="course-card-title">ACCA</span><span class="course-card-sub">Business and Technology (BT)</span></span>${ICON_CHEVRON}</a>` : ''}
       </main>`;
   }
   // Me: streak and freezes, totals, the daily goal, language, installing, backup, and about

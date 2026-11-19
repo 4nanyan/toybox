@@ -1,0 +1,60 @@
+#!/usr/bin/env node
+// Tests of the pure parts of acca/shared/engine.js: marking every question type, a mock built from a seed and its
+// marks. Run: node acca/tools/test_score.js
+'use strict';
+const E = require('../shared/engine.js');
+let n = 0, bad = 0;
+const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL ' + m); } };
+
+const mc = { id: 'x-01', type: 'mc', marks: 2, options: ['a', 'b', 'c', 'd'], answer: 2 };
+const mr = { id: 'x-02', type: 'mr', marks: 2, options: ['a', 'b', 'c', 'd', 'e'], answer: [1, 3] };
+const ma = { id: 'x-03', type: 'match', marks: 2, rows: ['r1', 'r2', 'r3'], cols: ['A', 'B'], answer: [0, 1, 1] };
+const nu = { id: 'x-04', type: 'num', marks: 2, answer: { value: -1.25, dp: 2, unit: '' } };
+const nu0 = { id: 'x-05', type: 'num', marks: 1, answer: { value: 12500, dp: 0, unit: '$' } };
+
+ok(E.score(mc, 2) === 2 && E.score(mc, 1) === 0 && E.score(mc, null) === 0, 'mc');
+ok(E.score(mr, [1, 3]) === 2 && E.score(mr, [3, 1]) === 2, 'mr right in any order');
+ok(E.score(mr, [1]) === 0 && E.score(mr, [1, 3, 4]) === 0 && E.score(mr, []) === 0, 'mr all or nothing');
+ok(E.score(ma, [0, 1, 1]) === 2 && E.score(ma, [0, 1, 0]) === 0 && E.score(ma, [0, 1, null]) === 0, 'match');
+ok(E.score(nu, '-1.25') === 2 && E.score(nu, '-1.254') === 2 && E.score(nu, '-1.256') === 0, 'num rounds to dp');
+ok(E.score(nu, '-1.2') === 0 && E.score(nu, 'abc') === 0 && E.score(nu, '') === 0, 'num wrong and blank');
+ok(E.score(nu0, '12,500') === 1 && E.score(nu0, '$12500') === 1 && E.score(nu0, '12500.4') === 1 && E.score(nu0, '1,2500') === 0, 'num separators and signs');
+ok(E.parseNum('\u22120.5') === -0.5 && E.parseNum('-$20') === -20 && E.parseNum('15%') === 15 && Number.isNaN(E.parseNum('1e3')), 'parseNum');
+ok(E.blank(mr, []) && E.blank(ma, [null, null, null]) && !E.blank(ma, [0, null, null]) && E.blank(nu, '  '), 'blank');
+
+// share: largest remainder, adds up
+const s = E.share(30, { a: 33, b: 20, c: 40 });
+ok(s.a + s.b + s.c === 30, 'share adds up');
+ok(Math.abs(s.a - 30 * 33 / 93) < 1 && Math.abs(s.c - 30 * 40 / 93) < 1, 'share in proportion');
+
+// A bank of two areas, mocks from seeds
+const q = (area, o, k, marks) => ({ q: { id: `${o}-${k}`, o, type: 'mc', marks, options: ['a', 'b', 'c'], answer: k % 3, rev: ['solve', 'fact'] }, area });
+const questions = [];
+['a1a', 'a1b', 'a2a'].forEach(o => { for (let k = 0; k < 12; k++) questions.push(q('a', o, k, k % 2 ? 1 : 2)); });
+['b1a', 'b1b'].forEach(o => { for (let k = 0; k < 12; k++) questions.push(q('b', o, k, k % 2 ? 1 : 2)); });
+const m = (area, i) => ({ m: { id: `mtq-${area}1-0${i}`, o: [area + '1a'], items: [{ type: 'mc', marks: 2, options: ['x', 'y', 'z'], answer: 0 }, { type: 'mc', marks: 2, options: ['x', 'y', 'z'], answer: 1 }] }, area });
+const bank = { questions, mtq: [m('a', 1), m('a', 2), m('b', 1)], weight: { a: 3, b: 2 } };
+const plan = { otq2: 10, otq1: 6, mtq: 2 };
+const p1 = E.buildMock(bank, plan, 7), p2 = E.buildMock(bank, plan, 7), p3 = E.buildMock(bank, plan, 8);
+ok(p1 && JSON.stringify(p1) === JSON.stringify(p2), 'same seed, same paper');
+ok(p3 && JSON.stringify(p1) !== JSON.stringify(p3), 'another seed, another paper');
+const A = p1.items.filter(x => x.section === 'A'), B = p1.items.filter(x => x.section === 'B');
+ok(A.filter(x => x.q.marks === 2).length === 10 && A.filter(x => x.q.marks === 1).length === 6 && B.length === 2, 'paper matches the plan');
+ok(new Set(A.map(x => x.q.id)).size === A.length, 'no question twice');
+ok(A.filter(x => x.area === 'a').length === 6 + 4 && A.filter(x => x.area === 'b').length === 4 + 2, 'areas in proportion');
+ok(new Set(B.map(x => x.area)).size === 2, 'one multi-task question per area');
+ok(E.buildMock(bank, { otq2: 100, otq1: 6, mtq: 2 }, 1) === null, 'a plan the bank cannot fill gives null');
+
+// Marks of a paper
+const keys = p1.items.map(it => (it.section === 'A' ? it.q.answer : it.m.items.map(x => x.answer)));
+const full = E.scoreMock(p1, keys, 50);
+ok(full.got === full.max && full.max === 10 * 2 + 6 + 2 * 4 && full.pct === 100 && full.pass, 'all right gives 100%');
+const none = E.scoreMock(p1, p1.items.map(() => null), 50);
+ok(none.got === 0 && !none.pass && none.missed.length > 0, 'all blank gives 0');
+const half = keys.map((k, i) => (p1.items[i].section === 'B' ? [k[0], 9] : k));
+const h = E.scoreMock(p1, half, 50);
+ok(h.section.B[0] === 4 && h.section.B[1] === 8 && h.got === full.max - 4, 'multi-task parts marked one by one');
+ok(Object.values(h.area).reduce((s, a) => s + a[1], 0) === h.max, 'areas add up to the paper');
+
+console.log(`${n - bad}/${n} passed`);
+process.exit(bad ? 1 : 0);

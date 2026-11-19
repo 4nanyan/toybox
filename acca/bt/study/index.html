@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Study · ACCA BT · Toybox</title>
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="color-scheme" content="only light">
+  <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
+  <link rel="manifest" href="/toybox/manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
+  <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
+  <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-15.1">
+  <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-19.1">
+</head>
+<body>
+  <header class="bar">
+    <a class="icon-btn" href="../" aria-label="Back to BT"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
+    <div class="bar-title"><strong id="title">ACCA BT</strong><span id="subtitle"></span></div>
+    <button type="button" class="icon-btn" id="lesson-btn" aria-label="Lesson" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2.5h7.5L13 5v8.5H3z"/><path d="M5.5 7h5M5.5 9.5h5"/></svg></button>
+  </header>
+  <main class="page" id="page"><p class="muted">Loading…</p></main>
+
+  <script src="../../../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../../shared/engine.js?v=2026-11-19.1"></script>
+  <script src="../../shared/acca.js?v=2026-11-19.1"></script>
+  <script>
+  (() => {
+    'use strict';
+    // Three ways in: ?set=<part> learns a part outcome by outcome (lesson, then questions until three different
+    // ones are right at the first try in a row, one of them worth 2 marks); ?mode=mixed[&areas=a,b] mixes
+    // questions over everything learnt (or the areas named), weak outcomes more often; ?mode=review asks the
+    // outcomes the spaced review has due (shared/review.js), each with a question it did not ask last time
+    const NEED = 3, MIXED = 20;
+    const A = window.Acca, E = window.AccaEngine, R = window.ToyboxReview;
+    const page = document.getElementById('page'), title = document.getElementById('title'), sub = document.getElementById('subtitle'), lessonBtn = document.getElementById('lesson-btn');
+    const qs = new URLSearchParams(location.search), esc = E.esc;
+    const mode = qs.get('mode') === 'mixed' ? 'mixed' : qs.get('mode') === 'review' ? 'review' : 'set';
+    let b = null;
+
+    A.bank('../data/').then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = '<p class="muted">The questions could not be loaded. Check the connection and reload.</p>'; });
+
+    const fit = on => document.body.classList.toggle('fit', on);
+    const poolOf = o => b.questions.filter(x => x.q.o === o).map(x => x.q);
+    const keyOfOutcome = o => b.part[b.outcome[o].part].storageKey;
+    // Counts per outcome (right, wrong at the first try), kept in the part's progress
+    function note(o, ok, qid) {
+      const key = keyOfOutcome(o), p = A.progress(key);
+      const s = p.st[o] = Array.isArray(p.st[o]) ? p.st[o] : [0, 0];
+      s[ok ? 0 : 1]++; p.last[o] = qid;
+      A.saveProgress(key, p);
+    }
+
+    function start() {
+      if (mode === 'set') return startSet();
+      if (mode === 'mixed') return startMixed();
+      return startReview();
+    }
+
+    // ---------- Learning a part ----------
+    let part = null, cur = null, streak = [], asked = new Set();
+    function startSet() {
+      part = b.part[qs.get('set')];
+      if (!part || !part.has) { page.innerHTML = '<p class="muted">This part is not in the app yet.</p>'; return; }
+      title.textContent = `${part.id.toUpperCase()} · ${part.title}`;
+      nextOutcome();
+    }
+    function nextOutcome() {
+      const p = A.progress(part.storageKey);
+      const o = part.outcomes.find(x => !p.mastered.includes(x.id));
+      sub.textContent = `${p.mastered.filter(id => part.outcomes.some(x => x.id === id)).length} of ${part.outcomes.length} outcomes learnt`;
+      if (!o) return partDone();
+      cur = o; streak = []; asked = new Set();
+      showLesson(o, true);
+    }
+    function showLesson(o, first) {
+      fit(false); lessonBtn.hidden = true;
+      const L = b.lessons[o.id] || { points: [] }, pool = poolOf(o.id);
+      const ready = pool.length >= NEED && pool.some(q => q.marks === 2);
+      page.innerHTML = `<article class="lesson">
+        <p class="goal">${esc(o.ref)} · ${esc(o.text)}</p>
+        <ul class="points">${(L.points || []).map(s => `<li>${E.rich(s)}</li>`).join('')}</ul>
+        ${L.terms && L.terms.length ? `<h3>Terms</h3><dl>${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl>` : ''}
+        ${L.example ? `<h3>Worked example</h3><div class="example"><p>${esc(L.example.scenario)}</p><ol>${L.example.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol><p><b>${esc(L.example.answer)}</b></p></div>` : ''}
+        ${L.traps && L.traps.length ? `<h3>Watch out</h3><ul class="traps">${L.traps.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
+        <div class="btn-row">${ready ? `<button type="button" class="btn-solid" id="go">${first ? 'Start the questions' : 'Back to the questions'}</button>` : '<p class="muted">The questions for this outcome are still being checked.</p>'}</div>
+      </article>`;
+      window.scrollTo(0, 0);
+      const go = document.getElementById('go');
+      if (go) go.onclick = () => ask();
+    }
+    // The next question of the outcome: one not in the current run of right answers and not the last one asked;
+    // the last place of a run goes to a 2-mark question if the run has none
+    function pickFor(o, avoid) {
+      const pool = poolOf(o), last = A.progress(keyOfOutcome(o)).last[o];
+      let c = pool.filter(q => !avoid.has(q.id) && q.id !== last);
+      if (!c.length) c = pool.filter(q => q.id !== last);
+      if (!c.length) c = pool;
+      const fresh = c.filter(q => !asked.has(q.id));
+      if (fresh.length) c = fresh;
+      if (mode === 'set' && streak.length === NEED - 1 && !streak.some(id => pool.find(q => q.id === id).marks === 2)) { const two = c.filter(q => q.marks === 2); if (two.length) c = two; }
+      return c[Math.floor(Math.random() * c.length)];
+    }
+    function ask() {
+      const q = pickFor(cur.id, new Set(streak));
+      asked.add(q.id);
+      question(q, ok => {
+        note(cur.id, ok, q.id);
+        if (ok) streak.push(q.id); else streak = [];
+        const pool = poolOf(cur.id), done = streak.length >= NEED && streak.some(id => pool.find(x => x.id === id).marks === 2);
+        if (done) {
+          const p = A.progress(part.storageKey);
+          if (!p.mastered.includes(cur.id)) p.mastered.push(cur.id);
+          A.saveProgress(part.storageKey, p);
+          if (R) R.enroll(`${part.storageKey}|${cur.id}`);
+        }
+        return done ? { next: 'Outcome learnt · next', go: nextOutcome, note: 'Outcome learnt: it now comes back in the review.' } : { next: 'Next', go: ask, note: ok ? `${streak.length} of ${NEED} in a row` : 'The run starts again' };
+      }, `${cur.ref}`);
+      lessonBtn.hidden = false;
+      lessonBtn.onclick = () => showLesson(cur, false);
+    }
+    function partDone() {
+      fit(false); lessonBtn.hidden = true;
+      page.innerHTML = `<h2>${esc(part.id.toUpperCase())} learnt</h2><p class="muted">Every outcome of this part is learnt and in the review.</p>
+        <div class="btn-row"><a class="btn-solid" href="./?mode=mixed&amp;areas=${part.area}">Mixed practice on area ${part.area.toUpperCase()}</a><a class="btn-soft" href="../">All parts</a></div>
+        <p class="muted">To go over a lesson again:</p><div class="parts" style="margin-left:0">${part.outcomes.map(o => `<button type="button" class="part" data-o="${o.id}" style="text-align:left"><span class="part-name">${esc(o.ref)} · ${esc(o.text)}</span></button>`).join('')}</div>`;
+      page.querySelectorAll('[data-o]').forEach(x => { x.onclick = () => { cur = part.outcomes.find(o => o.id === x.dataset.o); streak = []; asked = new Set(); showLesson(cur, false); }; });
+    }
+
+    // ---------- Mixed practice ----------
+    function startMixed() {
+      const areas = (qs.get('areas') || '').split(',').filter(Boolean);
+      title.textContent = 'Mixed practice'; sub.textContent = areas.length ? `Area ${areas.map(x => x.toUpperCase()).join(', ')}` : 'Everything learnt';
+      const learnt = new Set();
+      Object.values(b.part).forEach(p => A.progress(p.storageKey).mastered.forEach(o => learnt.add(o)));
+      let pool = b.questions.filter(x => (!areas.length || areas.includes(x.area)) && (areas.length || learnt.has(x.q.o)));
+      if (!pool.length) { page.innerHTML = '<p class="muted">Learn an outcome first: mixed practice asks about what you have learnt.</p><div class="btn-row"><a class="btn-solid" href="../">All parts</a></div>'; return; }
+      // Weak outcomes more often: weight 1 + 2 x their share of wrong first answers
+      const w = x => { const s = A.progress(keyOfOutcome(x.q.o)).st[x.q.o] || [0, 0]; return 1 + 2 * (s[1] / Math.max(1, s[0] + s[1])); };
+      const list = [];
+      while (list.length < Math.min(MIXED, pool.length)) {
+        const sum = pool.reduce((s, x) => s + w(x), 0); let r = Math.random() * sum, k = 0;
+        while (k < pool.length - 1 && (r -= w(pool[k])) > 0) k++;
+        list.push(pool[k].q); pool = pool.filter((_, i) => i !== k);
+      }
+      run(list, 'Mixed practice done');
+    }
+
+    // ---------- Review ----------
+    function startReview() {
+      title.textContent = 'Review';
+      const ids = R ? R.session(A.isBt, qs.get('more') === '1', A.GROUP) : [];
+      const items = ids.map(id => { const o = id.slice(id.indexOf('|') + 1); return b.outcome[o] ? { id, o } : null; }).filter(Boolean).filter(x => poolOf(x.o).length);
+      if (!items.length) { page.innerHTML = '<p class="muted">Nothing is due today.</p><div class="btn-row"><a class="btn-solid" href="../">Back</a></div>'; return; }
+      run(items.map(x => pickFor(x.o, new Set())), 'Review done', (q, ok) => R.grade(`${keyOfOutcome(q.o)}|${q.o}`, ok, A.GROUP));
+    }
+
+    // A list of questions one after another, with a summary at the end
+    function run(list, doneTitle, after) {
+      let i = 0, right = 0;
+      const one = () => {
+        if (i >= list.length) {
+          fit(false);
+          page.innerHTML = `<h2>${esc(doneTitle)}</h2><p class="score-big ${right / list.length >= 0.5 ? 'pass' : 'fail'}">${right}/${list.length}</p><div class="btn-row"><a class="btn-solid" href="../">Back to BT</a></div>`;
+          return;
+        }
+        const q = list[i];
+        sub.textContent = `${i + 1} of ${list.length}`;
+        question(q, ok => { note(q.o, ok, q.id); if (ok) right++; if (after) after(q, ok); i++; return { next: i < list.length ? 'Next' : 'See the result', go: one }; }, b.outcome[q.o] ? b.outcome[q.o].ref : '');
+        lessonBtn.hidden = false;
+        lessonBtn.onclick = () => { const o = b.outcome[q.o]; if (o) showLessonOnly(o, one); };
+      };
+      one();
+    }
+    function showLessonOnly(o, back) {
+      fit(false);
+      const L = b.lessons[o.id] || { points: [] };
+      page.innerHTML = `<article class="lesson"><p class="goal">${esc(o.ref)} · ${esc(o.text)}</p><ul class="points">${(L.points || []).map(s => `<li>${E.rich(s)}</li>`).join('')}</ul>
+        <div class="btn-row"><button type="button" class="btn-solid" id="back-q">Back to the questions</button></div></article>`;
+      document.getElementById('back-q').onclick = back;
+    }
+
+    // ---------- One question ----------
+    // decide(ok) returns { next (label), go (what Next does), note (a line under the verdict) }
+    function question(q, decide, ref) {
+      fit(true);
+      page.innerHTML = `<div class="quiz">
+        <div class="q-card ac-q"><p class="ac-meta">${esc(ref)} · ${q.marks} mark${q.marks > 1 ? 's' : ''}</p><p class="ac-stem">${esc(q.stem)}</p><div id="ans"></div></div>
+        ${q.type === 'mc' ? '' : '<button type="button" class="btn-solid check-btn" id="check" disabled>Check</button>'}
+        <div class="answer-sheet" id="sheet" aria-live="polite"></div>
+      </div>`;
+      const box = document.getElementById('ans'), check = document.getElementById('check'), sheet = document.getElementById('sheet');
+      let answered = false;
+      const ctl = E.render(q, box, {
+        order: q.type === 'mc' || q.type === 'mr',
+        onChange: r => { if (check) check.disabled = E.blank(q, r); },
+        onPick: () => finish()
+      });
+      if (check) check.onclick = () => finish();
+      function finish() {
+        if (answered) return; answered = true;
+        const ok = E.right(q, ctl.value());
+        ctl.show();
+        if (check) check.hidden = true;
+        const d = decide(ok);
+        sheet.innerHTML = `<p class="feedback ${ok ? 'good' : 'bad'}">${ok ? 'Right' : 'Not quite'}${d.note ? ` · <span style="font-weight:600">${esc(d.note)}</span>` : ''}</p>${E.whyHtml(q)}
+          <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
+        sheet.classList.add('up'); sheet.parentNode.classList.add('answered');
+        const nx = document.getElementById('next');
+        nx.onclick = d.go; nx.focus({ preventScroll: true });
+      }
+    }
+  })();
+  </script>
+</body>
+</html>
