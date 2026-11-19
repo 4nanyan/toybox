@@ -601,6 +601,19 @@ wood note, an outcome learnt rings out (a marimba run, then a bell sparkle, `bel
 rings fuller, the end of a list and a mock exam sound by the result; a term card flips with a brush and a tick, each
 step of the worked example taps and its answer rings a bell. A sound switch sits in the bar of the study and mock
 pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
+Sound review (2026-11-20, by measurement: every sound rendered offline through shared/cafe.js and read by ITU-R
+BS.1770 momentary loudness, also behind a 300 Hz high-pass standing in for a phone's speaker; no listening test).
+Found and changed: (1) the miss (196 and 147 Hz) had 99% of its energy under 300 Hz, so a phone played it 17 dB
+under a right answer, next to nothing: it is now G4 to E4, a falling minor third a phone can play, as far under a
+right answer as the Chinese app's miss is under its right answer (about 4.5 dB); (2) a one-tap answer sounded its
+pick tap and its verdict at once, which blurred both and made a miss on a phone sound like a page turn: the tap is
+gone there (several picks before Check still tap, climbing); (3) moves that had no sound get the page tap (the next
+question, a lesson or the questions opened; not the step into a result, which has its own sound), and a pick in the
+mock taps as in practice; (4) the worked example's answer bell rang as loud as a right answer: lowered (shown, not
+earned); (5) the app's daily-goal chime is the same rising run as this page's rewards and could land on them: one
+celebration at a time (the end of a list stays silent while the chime is due or sounding; an answer that also
+learns an outcome keeps its own sound and the goal card comes without its chime). Levels now, phone figure: moves
+-33 to -28 LUFS, the example's answer -26, a miss -27, a right answer -23 to -21, rewards -19 to -16.
 Look (design pass, 2026-11-20; the short-video caption style tried that day was taken out again: the owner found it
 reads as news, not as this app). One language on every ACCA screen: white cards on the page's warm ground, the
 course blue as the only accent, green and red for right and wrong only. A lesson's first card is the outcome in a

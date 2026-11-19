@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.13">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.13">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.14">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.14">
 </head>
 <body>
   <header class="bar">
@@ -26,11 +26,11 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.13"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.13"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.14"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.14"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.13"></script>
-  <script src="../../../shared/app.js?v=2026-11-20.14"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.14"></script>
+  <script src="../../../shared/app.js?v=2026-11-20.15"></script>
   <script>
   (() => {
     'use strict';
@@ -65,14 +65,21 @@
     }
     const poolOf = o => b.questions.filter(x => x.q.o === o).map(x => x.q);
     const keyOfOutcome = o => b.part[b.outcome[o].part].storageKey;
+    // One celebration at a time. The app's daily-goal moment (shared/app.js) rings the same rising run as this
+    // page's own rewards: 650 ms after the answer that reaches the goal comes its card, 300 ms later its chime
+    // (four notes 110 ms apart, each ringing about 450 ms), so it is over about 1.9 s after that answer. Until
+    // then the end of a list stays silent (the chime is the celebration), and an answer that also learns an
+    // outcome keeps its own fuller sound while the goal card comes without its chime
+    const GOAL_MS = 650 + 300 + 4 * 110 + 450;
+    let goalUntil = 0;
     // Counts per outcome (right, wrong at the first try), kept in the part's progress
-    function note(o, ok, qid) {
+    function note(o, ok, qid, celebrating) {
       const key = keyOfOutcome(o), p = A.progress(key);
       const s = p.st[o] = Array.isArray(p.st[o]) ? p.st[o] : [0, 0];
       s[ok ? 0 : 1]++; p.last[o] = qid;
       A.saveProgress(key, p);
       // (the daily goal, the streak and Continue, as in every Toybox study app)
-      if (window.ToyboxApp) ToyboxApp.answered(key, { sound: A.sound.on() });
+      if (window.ToyboxApp) { const g = ToyboxApp.answered(key, { sound: A.sound.on() && !celebrating }); if (g && g.crossed && !celebrating) goalUntil = Date.now() + GOAL_MS; }
     }
 
     function start() {
@@ -129,7 +136,7 @@
         <ol class="po-list">${part.outcomes.map(row).join('')}</ol>`;
       window.scrollTo(0, 0);
       const nb = document.getElementById('po-next');
-      if (nb) nb.onclick = () => { begin(next); showLesson(next, true); };
+      if (nb) nb.onclick = () => { A.sound.page(); begin(next); showLesson(next, true); };
       page.querySelectorAll('.po-row').forEach(li => {
         const o = part.outcomes.find(x => x.id === li.dataset.o);
         li.querySelector('.po-head').onclick = () => {
@@ -138,8 +145,8 @@
           li.querySelector('.po-go').hidden = !open; li.querySelector('.po-head').setAttribute('aria-expanded', String(open)); li.classList.toggle('open', open);
           opened = open ? o.id : '';
         };
-        li.querySelector('[data-act="lesson"]').onclick = () => { begin(o); showLesson(o, !done.includes(o.id)); };
-        li.querySelector('[data-act="questions"]').onclick = () => { begin(o); ask(); };
+        li.querySelector('[data-act="lesson"]').onclick = () => { A.sound.page(); begin(o); showLesson(o, !done.includes(o.id)); };
+        li.querySelector('[data-act="questions"]').onclick = () => { A.sound.page(); begin(o); ask(); };
       });
     }
     function begin(o) { onOverview = false; opened = o.id; cur = o; streak = []; asked = new Set(); title.textContent = `${part.code || part.id.toUpperCase()} · ${part.title}`; }
@@ -152,7 +159,7 @@
       page.innerHTML = '<div class="fit-fill" id="deck-box"></div>';
       window.scrollTo(0, 0);
       AccaLesson.render(document.getElementById('deck-box'), { o, L, start,
-        action: ready ? { label: first ? 'Start the questions' : 'Back to the questions', go: () => ask() } : null });
+        action: ready ? { label: first ? 'Start the questions' : 'Back to the questions', go: () => { A.sound.page(); ask(); } } : null });
     }
     // The next question of the outcome: one not in the current run of right answers and not the last one asked;
     // the last place of a run goes to a 2-mark question if the run has none
@@ -174,7 +181,6 @@
       const q = pickFor(cur.id, new Set(streak)), was = learnt().includes(cur.id);
       asked.add(q.id);
       question(q, ok => {
-        note(cur.id, ok, q.id);
         if (ok) streak.push(q.id); else streak = [];
         const pool = poolOf(cur.id), done = streak.length >= NEED && streak.some(id => pool.find(x => x.id === id).marks === 2);
         if (done && !was) {
@@ -183,12 +189,13 @@
           A.saveProgress(part.storageKey, p);
           if (R) R.enroll(`${part.storageKey}|${cur.id}`);
         }
+        note(cur.id, ok, q.id, done && !was);
         const all = done && !was && part.outcomes.every(x => A.progress(part.storageKey).mastered.includes(x.id));
         return done ? { next: 'Back to the part', go: overview, learnt: !was, partDone: all, full: true, note: was ? 'Three in a row again.' : 'Outcome learnt: it now comes back in the review.' }
           : { next: 'Next question', go: ask, note: ok ? `${streak.length} of ${NEED} in a row` : 'The run starts again' };
       }, cur.ref, { run: streak.length, need: NEED });
       lessonBtn.hidden = false;
-      lessonBtn.onclick = () => showLesson(cur, false, 'visual');
+      lessonBtn.onclick = () => { A.sound.page(); showLesson(cur, false, 'visual'); };
     }
 
     // ---------- Mixed practice ----------
@@ -226,7 +233,7 @@
         if (i >= list.length) {
           // (green from the exam's pass mark up)
           const pct = Math.round(100 * right / list.length), ok = pct >= b.BT.meta.exam.passMark;
-          fit(false); A.sound.done(ok); sub.textContent = '';
+          fit(false); if (Date.now() >= goalUntil) A.sound.done(ok); sub.textContent = '';
           page.innerHTML = `<section class="res-card ${ok ? 'pass' : ''}">${E.ringHtml(pct, `${pct}<small>%</small>`)}
             <p class="res-verdict">${esc(doneTitle)}</p><p class="res-line">${right} of ${list.length} right at the first try</p></section>
             <div class="btn-row">${mode === 'mixed' ? `<a class="btn-soft" href="./${esc(location.search)}">Again</a>` : ''}<a class="btn-solid" href="../">Back to BT</a></div>`;
@@ -235,9 +242,9 @@
         }
         const q = list[i];
         sub.textContent = `${i + 1} of ${list.length}`;
-        question(q, ok => { note(q.o, ok, q.id); if (ok) right++; if (after) after(q, ok); i++; return { next: i < list.length ? 'Next question' : 'See the result', go: one }; }, b.outcome[q.o] ? b.outcome[q.o].ref : '', { n: i + 1, of: list.length });
+        question(q, ok => { note(q.o, ok, q.id); if (ok) right++; if (after) after(q, ok); i++; return { next: i < list.length ? 'Next question' : 'See the result', go: one, quiet: i >= list.length }; }, b.outcome[q.o] ? b.outcome[q.o].ref : '', { n: i + 1, of: list.length });
         lessonBtn.hidden = false;
-        lessonBtn.onclick = () => { const o = b.outcome[q.o]; if (o) showLessonOnly(o, one); };
+        lessonBtn.onclick = () => { const o = b.outcome[q.o]; if (o) { A.sound.page(); showLessonOnly(o, () => { A.sound.page(); one(); }); } };
       };
       one();
     }
@@ -272,7 +279,9 @@
       const ctl = E.render(q, box, {
         order: q.type === 'mc' || q.type === 'mr',
         onChange: r => {
-          if (q.type !== 'num') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
+          // (a tap for each pick, climbing with the picks; not where one tap is the whole answer: there the
+          // verdict's own sound follows at once, and the two together blurred it)
+          if (q.type === 'mr' || q.type === 'match') A.sound.pick(r.filter(x => x != null).length);
           if (check) check.disabled = !E.ready(q, r);
           if (count) { count.textContent = `${r.length} of ${q.answer.length} chosen`; count.classList.toggle('full', r.length === q.answer.length); }
         },
@@ -297,7 +306,8 @@
           <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
         sheet.classList.add('up'); sheet.parentNode.classList.add('answered');
         const nx = document.getElementById('next');
-        nx.onclick = d.go; nx.focus({ preventScroll: true });
+        // (moving on is a tap, like a lesson card turned; not into a result, which has its own sound)
+        nx.onclick = () => { if (!d.quiet) A.sound.page(); d.go(); }; nx.focus({ preventScroll: true });
       }
     }
   })();
