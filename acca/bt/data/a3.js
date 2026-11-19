@@ -3,6 +3,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a3 = {
   lessons: {
     a3a: {
+      cap: "Politics is risk",
       tldr: "Government shapes business through law, tax, spending and policy, and its decisions abroad create political risk.",
       icon: "building",
       points: [
@@ -60,6 +61,7 @@
       }
     },
     a3b: {
+      cap: "Where law comes from",
       tldr: "Legal authority flows from treaties, national and regional lawmakers and the courts; criminal and civil law differ in aim and proof.",
       icon: "law",
       points: [
@@ -158,6 +160,7 @@
       ]
     },
     a3d: {
+      cap: "Seven principles",
       tldr: "Data protection law guards living people's personal data through seven principles, a lawful basis and rights for each person.",
       icon: "lock",
       points: [
@@ -218,6 +221,7 @@
       }
     },
     a3f: {
+      cap: "Controller first",
       tldr: "The controller carries the main duty and must prove it complies; processors and individual staff have duties of their own.",
       icon: "shield",
       points: [

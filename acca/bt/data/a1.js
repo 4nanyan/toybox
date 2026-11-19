@@ -2,6 +2,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a1 = {
   lessons: {
     a1a: {
+      cap: "1 + 1 = 3",
       tldr: "Organisations exist because people working together achieve more than the same people could alone: synergy.",
       icon: "people",
       points: [
@@ -54,6 +55,7 @@
       }
     },
     a1b: {
+      cap: "Open systems",
       tldr: "Every organisation has goals, people, structure, control and a boundary, and works as an open system with its environment.",
       icon: "building",
       points: [
@@ -105,6 +107,7 @@
       }
     },
     a1c: {
+      cap: "Who owns it?",
       tldr: "Commercial, not-for-profit, public sector, NGO and cooperative bodies differ in who owns them, what they aim for and how success is judged.",
       icon: "handshake",
       points: [
@@ -159,6 +162,7 @@
       }
     },
     a1d: {
+      cap: "Three sectors",
       tldr: "Ownership and control put an organisation in the private, public or voluntary sector, and each sector has its own aims and measures.",
       icon: "globe",
       points: [
@@ -211,6 +215,7 @@
       }
     },
     a1e: {
+      cap: "Who carries the debt?",
       tldr: "Organisations differ in ownership, control, size, legal form, purpose and funding; the legal form decides who carries the debts.",
       icon: "law",
       points: [

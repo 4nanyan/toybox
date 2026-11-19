@@ -2,6 +2,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a4 = {
   lessons: {
     a4a: {
+      cap: "Four aims clash",
       tldr: "Governments aim for growth, low stable inflation, full employment and a sustainable balance of payments, and these aims can clash.",
       icon: "target",
       points: [
@@ -53,6 +54,7 @@
       }
     },
     a4b: {
+      cap: "Boom and bust",
       tldr: "Activity rises and falls around its trend in a cycle of recession, depression, recovery and boom, and each phase hits firms differently.",
       icon: "cycle",
       points: [
@@ -101,6 +103,7 @@
       }
     },
     a4c: {
+      cap: "Tax and spend",
       tldr: "Fiscal policy uses government spending, tax and borrowing to raise or cut aggregate demand, with knock-on effects for households and firms.",
       icon: "coins",
       points: [
@@ -149,6 +152,7 @@
       }
     },
     a4d: {
+      cap: "Rates steer prices",
       tldr: "Monetary policy, usually run by an independent central bank, steers inflation through interest rates and the supply of money.",
       icon: "money",
       points: [
@@ -197,6 +201,7 @@
       }
     },
     a4e: {
+      cap: "Winners and losers",
       tldr: "Inflation and unemployment each have several causes, and each creates costs, winners and losers for households and firms.",
       icon: "chart",
       points: [
@@ -247,6 +252,7 @@
       }
     },
     a4f: {
+      cap: "Money in, money out",
       tldr: "The balance of payments records a country's dealings with the world; exchange rate moves change what exporters earn and importers pay.",
       icon: "globe",
       points: [
@@ -297,6 +303,7 @@
       }
     },
     a4g: {
+      cap: "Trade on advantage",
       tldr: "Countries gain by specialising on comparative advantage and trading; governments may protect home firms or join trading blocs.",
       icon: "handshake",
       points: [

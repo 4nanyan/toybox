@@ -1,6 +1,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a9 = {
   lessons: {
     a9a: {
+      cap: "Nature pushes back",
       tldr: "Every business harms and depends on its natural surroundings, and weather, scarcity, rules and stakeholders push back on it.",
       icon: "leaf",
       points: [
@@ -55,6 +56,7 @@
       }
     },
     a9b: {
+      cap: "Waste less",
       tldr: "Climb the waste hierarchy, cut and clean up energy use, source and design responsibly, and manage it all with a system.",
       icon: "cycle",
       points: [
@@ -111,6 +113,7 @@
       }
     },
     a9c: {
+      cap: "Profit that lasts",
       tldr: "Sustainable practice makes profit last and brings gains to owners, lenders, customers, staff, suppliers and local communities.",
       icon: "growth",
       points: [

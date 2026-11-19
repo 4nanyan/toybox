@@ -1,6 +1,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a5 = {
   lessons: {
     a5a: {
+      cap: "Supply meets demand",
       tldr: "A market settles where quantity demanded equals quantity supplied; any other price makes a surplus or shortage that pushes it back.",
       icon: "scale",
       points: [
@@ -55,6 +56,7 @@
       }
     },
     a5b: {
+      cap: "How much it reacts",
       tldr: "Elasticity measures how strongly quantity demanded responds to a change in the good's price, buyers' incomes or another good's price.",
       icon: "chart",
       points: [
@@ -110,6 +112,7 @@
       }
     },
     a5c: {
+      cap: "Move or shift?",
       tldr: "A change in the good's own price moves along its curve; a change in anything else shifts the whole curve and moves the equilibrium.",
       icon: "arrows",
       points: [
@@ -163,6 +166,7 @@
       }
     },
     a5d: {
+      cap: "MC = MR",
       tldr: "Markets run from perfect competition to monopoly; in every one, profit is greatest where marginal cost equals marginal revenue.",
       icon: "layers",
       points: [
@@ -221,6 +225,7 @@
       }
     },
     a5f: {
+      cap: "Scale up, then down",
       tldr: "Short run: some costs are fixed and diminishing returns push costs up. Long run: growth brings economies, then diseconomies, of scale.",
       icon: "factory",
       points: [
