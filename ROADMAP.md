@@ -601,11 +601,23 @@ wood note, an outcome learnt rings out (a marimba run, then a bell sparkle, `bel
 rings fuller, the end of a list and a mock exam sound by the result; a term card flips with a brush and a tick, each
 step of the worked example taps and its answer rings a bell. A sound switch sits in the bar of the study and mock
 pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
-Captions (owner, 2026-11-20, from a short video's caption style): heavy capitals on white boxes with a red rule
-under each line (`.cap`), only for a short line on a light ground: "Outcome learnt!" / "<part> complete!" when an
-outcome is learnt, "Pass!" on a mock result, and each lesson's first card: a caption of at most 4 words (`cap`,
-checked by check_bt.js) on a dark neutral ground made to suit it (soft light, fine grain), the one-sentence idea under
-it in plain text. Never on long text and never on the blue course colour (owner: the contrast does not work there).
+Look (design pass, 2026-11-20; the short-video caption style tried that day was taken out again: the owner found it
+reads as news, not as this app). One language on every ACCA screen: white cards on the page's warm ground, the
+course blue as the only accent, green and red for right and wrong only. A lesson's first card is the outcome in a
+few words (`cap`: at most 4 words, checked by check_bt.js) as a large headline, the one-sentence idea under it, then
+the syllabus' own wording; traps are "Trap" / "In fact" pairs without strike-through (they have to be read). A
+question is a card for the stem (the case in a tinted box, the ask in bold), a label saying what to do, then the
+answers as cards (`E.stemHtml`, shared by practice and the mock); grid answers sit side by side while their labels
+are short and stack when they are long (`seg-1/2/3` in engine.js); options that play no part step back once the
+answer shows. An outcome learnt is a green banner with a medal that pops ("Outcome learnt", "<part> complete"). A
+result (a practice list, a mock) is a score ring with a tick at the pass mark (`E.ringHtml`), then a bar per section
+and area, then the outcomes to go over, each linking to its lesson. The mock opens on a card with its three numbers
+(questions, marks, minutes) and its rules as a list; its question numbers are one strip that scrolls, with
+Previous / Flag / Next fixed at the foot. Empty states are a card with a picture, a line and a way on. On the
+paper's page (acca/bt/) the three ways to practise are three tiles under Continue; on a phone the list of parts
+follows at once and "Ready for the exam?", the mock results and the exam's facts go under it (in the side column
+from 1024 px); the list gets a heading per syllabus area, and an area not in the app yet folds into its heading
+(27 "coming soon" rows became 5 lines; a tap opens one). On a wide screen practice keeps a 720 px column.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

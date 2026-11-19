@@ -12,7 +12,7 @@
   <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.12">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.13">
 </head>
 <body>
   <header class="bar">
@@ -23,8 +23,8 @@
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
-  <script src="../../shared/engine.js?v=2026-11-20.12"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.12"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.13"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.13"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
   <script>
   (() => {
@@ -43,7 +43,12 @@
     let b = null, run = null, paper = null, tick = 0;
 
     A.bank('../data/').then(x => { b = x; const saved = A.get(A.RUN); if (saved && rebuild(saved)) { run = saved; exam(); } else intro(); },
-      e => { console.error(e); page.innerHTML = '<p class="muted">The questions could not be loaded. Check the connection and reload.</p>'; });
+      e => { console.error(e); page.innerHTML = '<section class="empty"><h2>The questions could not be loaded</h2><p>Check the connection and reload the page.</p><div class="btn-row"><button type="button" class="btn-solid" onclick="location.reload()">Reload</button></div></section>'; });
+    // Small pictures (24 px, stroke)
+    const svg = (d, w) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+    const PIC = { go: '<path d="M5 12h14M13 6l6 6-6 6"/>', chev: '<path d="m9 5 7 7-7 7"/>', flag: '<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>', list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+      target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>', eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',
+      clock: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>' };
 
     const byId = {};
     function index() { if (Object.keys(byId).length) return; b.questions.forEach(x => { byId[x.q.id] = x; }); b.mtq.forEach(x => { byId[x.m.id] = x; }); }
@@ -58,15 +63,24 @@
     function intro() {
       const plan = A.mockPlan(b), X = b.BT.meta.exam, marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
       const areas = Object.keys(plan.weight).map(a => a.toUpperCase()).join(', ');
-      page.innerHTML = `<h2>${plan.full ? 'Mock exam' : 'Mini mock'}</h2>
-        <p>${plan.otq2 + plan.otq1} objective test questions (${plan.otq2} × 2 marks, ${plan.otq1} × 1 mark) and ${plan.mtq} multi-task question${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks: ${marks} marks in ${plan.minutes} minutes.</p>
-        ${plan.full ? '' : `<p class="note-box">The full exam needs all six areas. Until they are in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for 100 marks).</p>`}
-        <p class="muted">Pass mark ${X.passMark}%. No answers are shown until you submit; you can move between questions and flag them. Leaving the page keeps your answers and the clock runs on.</p>
-        <div class="btn-row"><button type="button" class="btn-solid" id="go">Start</button></div>`;
+      const rule = (pic, t) => `<li>${svg(PIC[pic])}<span>${t}</span></li>`;
+      page.innerHTML = `<section class="po-hero">
+          <p class="po-code">ACCA ${esc(b.BT.meta.paper || 'BT')}</p><h1 class="po-title">${plan.full ? 'Mock exam' : 'Mini mock'}</h1>
+          <div class="mk-stats"><div><b>${plan.otq2 + plan.otq1 + plan.mtq}</b><span>questions</span></div><div><b>${marks}</b><span>marks</span></div><div><b>${plan.minutes}</b><span>minutes</span></div></div>
+          <button type="button" class="btn-solid po-next" id="go"><span>Start</span><small>The clock starts at once</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>
+        </section>
+        <ul class="mk-rules">
+          ${rule('list', `Section A: ${plan.otq2 + plan.otq1} objective test questions (${plan.otq2} of 2 marks, ${plan.otq1} of 1 mark)`)}
+          ${rule('layers', `Section B: ${plan.mtq} multi-task question${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks`)}
+          ${rule('target', `Pass mark ${X.passMark}%`)}
+          ${rule('eye', 'No answers are shown until you submit. You can move between questions and flag them.')}
+          ${rule('clock', 'Leaving the page keeps your answers, and the clock runs on.')}
+        </ul>
+        ${plan.full ? '' : `<p class="note-box">The full exam needs all six areas. Until they are in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for 100 marks).</p>`}`;
       document.getElementById('go').onclick = () => {
         const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
         paper = E.buildMock({ questions: b.questions, mtq: b.mtq, weight: plan.weight }, plan, seed);
-        if (!paper) { page.innerHTML = '<p class="muted">Not enough checked questions yet for this paper.</p>'; return; }
+        if (!paper) { page.innerHTML = '<section class="empty"><h2>Not enough checked questions yet</h2><p>This paper needs more questions than the app has for now.</p><div class="btn-row"><a class="btn-solid" href="../">Back to BT</a></div></section>'; return; }
         run = { seed, plan, full: plan.full, start: Date.now(), minutes: plan.minutes, items: paper.items.map(it => ({ s: it.section, id: it.section === 'A' ? it.q.id : it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
         save(); exam();
       };
@@ -95,15 +109,19 @@
       sub.textContent = `Question ${i + 1} of ${n} · Section ${it.section}`;
       const nav = paper.items.map((_, k) => `<button type="button" data-k="${k}" class="${k === i ? 'cur' : ''} ${isDone(k) ? 'done' : ''} ${run.flags.includes(k) ? 'flag' : ''}" aria-label="Question ${k + 1}${isDone(k) ? ', answered' : ''}${run.flags.includes(k) ? ', flagged' : ''}">${k + 1}</button>`).join('');
       const marks = it.section === 'A' ? it.q.marks : it.m.items.reduce((s, q) => s + q.marks, 0);
+      const mk = m => `${m} mark${m > 1 ? 's' : ''}`, flagged = run.flags.includes(i);
+      const ask = (q, k) => `${E.stemHtml(q)}<p class="aq-task">${esc(E.task(q))}</p><div id="a${k}"></div>`;
       page.innerHTML = `<nav class="mock-nav" aria-label="Questions">${nav}</nav>
-        <section class="mock-q"><p class="ac-meta">${marks} mark${marks > 1 ? 's' : ''}</p>
-        ${it.section === 'A' ? `<p class="ac-stem">${esc(it.q.stem)}</p><div id="a0"></div>`
-          : `<p class="ac-scn">${esc(it.m.scenario)}</p>${it.m.items.map((q, k) => `<div class="mtq-part"><p class="ac-meta">Part ${k + 1} · ${q.marks} mark${q.marks > 1 ? 's' : ''}</p><p class="ac-stem">${esc(q.stem)}</p><div id="a${k}"></div></div>`).join('')}`}
+        <section class="mock-q"><div class="aq-top"><span class="chip ref">Section ${it.section}</span><span class="chip">${mk(marks)}</span><span class="aq-of">${i + 1} / ${n}</span></div>
+        ${it.section === 'A' ? ask(it.q, 0)
+          : `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p></div>${it.m.items.map((q, k) => `<div class="mtq-part"><div class="aq-top"><span class="chip">Part ${k + 1} of ${it.m.items.length}</span><span class="chip">${mk(q.marks)}</span></div>${ask(q, k)}</div>`).join('')}`}
         </section>
+        ${i < n - 1 ? '<div class="mock-end"><button type="button" class="btn-text" id="end">Submit the paper</button></div>' : ''}
         <div class="mock-foot"><button type="button" class="btn-soft" id="prev" ${i ? '' : 'disabled'}>Previous</button>
-          <button type="button" class="btn-soft" id="flag">${run.flags.includes(i) ? 'Unflag' : 'Flag'}</button>
-          ${i < n - 1 ? '<button type="button" class="btn-solid" id="nextq">Next</button>' : '<button type="button" class="btn-solid" id="end">Submit</button>'}</div>
-        ${i < n - 1 ? '<div class="btn-row"><button type="button" class="btn-soft" id="end">Submit the paper</button></div>' : ''}`;
+          <button type="button" class="btn-soft${flagged ? ' on' : ''}" id="flag" aria-pressed="${flagged}">${svg(PIC.flag)}${flagged ? 'Flagged' : 'Flag'}</button>
+          ${i < n - 1 ? '<button type="button" class="btn-solid" id="nextq">Next</button>' : '<button type="button" class="btn-solid" id="end">Submit</button>'}</div>`;
+      // (the strip keeps the current number in view)
+      const curBtn = page.querySelector('.mock-nav .cur'); if (curBtn) { const nv = curBtn.parentNode; nv.scrollLeft = curBtn.offsetLeft - nv.clientWidth / 2 + curBtn.offsetWidth / 2; }
       const qsOf = it.section === 'A' ? [it.q] : it.m.items;
       qsOf.forEach((q, k) => {
         const val = it.section === 'A' ? run.resps[i] : (run.resps[i] || [])[k];
@@ -137,30 +155,34 @@
       report(res, timeUp, done);
     }
     function report(res, timeUp, done) {
-      title.textContent = 'Result'; sub.textContent = 'ACCA BT';
+      title.textContent = 'Result'; sub.textContent = `ACCA ${b.BT.meta.paper || 'BT'}`;
       const X = b.BT.meta.exam, pc = (g, m) => (m ? Math.round(100 * g / m) : 0);
       const missed = res.missed.map(o => b.outcome[o]).filter(Boolean);
+      const areaName = {}; b.BT.areas.forEach(a => { areaName[a.id] = a.title; });
+      // A bar per section and per area: the share of its marks won, with a tick at the pass mark
+      const bar = (label, g, m) => `<div class="res-bar"><span>${esc(label)}</span><div class="res-meter" role="img" aria-label="${pc(g, m)}%"><i class="${pc(g, m) >= X.passMark ? 'ok' : ''}" style="width:${pc(g, m)}%"></i><em style="left:${X.passMark}%"></em></div><b>${g}/${m}</b></div>`;
       page.innerHTML = `${timeUp ? '<p class="note-box">Time is up: the paper was submitted.</p>' : ''}
-        <p class="score-big ${res.pass ? 'pass' : 'fail'}">${res.pct}%</p>
-        <p class="cap score-cap"><span>${res.pass ? 'Pass!' : 'Not yet a pass'}</span></p>
-        <p>${res.got} of ${res.max} marks (pass mark ${X.passMark}%)</p>
-        <table class="by"><tr><th>Section</th><th class="n">Marks</th><th class="n">%</th></tr>
-          ${['A', 'B'].map(s => `<tr><td>${s}</td><td class="n">${res.section[s][0]}/${res.section[s][1]}</td><td class="n">${pc(res.section[s][0], res.section[s][1])}</td></tr>`).join('')}</table>
-        <h3>By area</h3><table class="by"><tr><th>Area</th><th class="n">Marks</th><th class="n">%</th></tr>
-          ${Object.keys(res.area).sort().map(a => `<tr><td>${a.toUpperCase()}</td><td class="n">${res.area[a][0]}/${res.area[a][1]}</td><td class="n">${pc(res.area[a][0], res.area[a][1])}</td></tr>`).join('')}</table>
-        ${missed.length ? `<h3>Outcomes to go over</h3><div class="parts" style="margin-left:0">${missed.map(o => `<a class="part" href="../study/?set=${o.part}"><span class="part-name">${esc(o.ref)} · ${esc(o.text)}</span></a>`).join('')}</div>` : ''}
+        <section class="res-card ${res.pass ? 'pass' : ''}">${E.ringHtml(res.pct, `${res.pct}<small>%</small>`, X.passMark)}
+          <p class="res-verdict">${res.pass ? 'Pass' : 'Not yet a pass'}</p>
+          <p class="res-line">${res.got} of ${res.max} marks · pass mark ${X.passMark}%</p></section>
+        <h2 class="sec-h">By section</h2>
+        <div class="res-bars">${['A', 'B'].map(s => bar(`Section ${s}`, res.section[s][0], res.section[s][1])).join('')}</div>
+        <h2 class="sec-h">By area</h2>
+        <div class="res-bars">${Object.keys(res.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, res.area[a][0], res.area[a][1])).join('')}</div>
+        <p class="res-key">The tick on each bar is the pass mark (${X.passMark}%).</p>
+        ${missed.length ? `<h2 class="sec-h">Outcomes to go over</h2><div class="res-list">${missed.map(o => `<a class="res-o" href="../study/?set=${o.part}&amp;o=${o.id}"><span><b>${esc(o.ref)}</b>${esc(o.text)}</span>${svg(PIC.chev, 2.4)}</a>`).join('')}</div>` : ''}
         <div class="btn-row"><button type="button" class="btn-soft" id="answers">See the answers</button><a class="btn-solid" href="../">Back to BT</a></div>
         <div id="review"></div>`;
       document.getElementById('answers').onclick = () => {
         const box = document.getElementById('review'); box.innerHTML = '';
         done.paper.items.forEach((it, i) => {
           const qsOf = it.section === 'A' ? [it.q] : it.m.items;
-          const sec = document.createElement('section'); sec.className = 'mock-q';
-          sec.innerHTML = `<h3>Question ${i + 1}</h3>${it.section === 'B' ? `<p class="ac-scn">${esc(it.m.scenario)}</p>` : ''}`;
+          const sec = document.createElement('section'); sec.className = 'mock-q rev-q';
+          sec.innerHTML = `<h2 class="sec-h">Question ${i + 1}</h2>${it.section === 'B' ? `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p></div>` : ''}`;
           qsOf.forEach((q, k) => {
             const r = it.section === 'A' ? done.resps[i] : (done.resps[i] || [])[k];
-            const d = document.createElement('div'); d.className = 'mtq-part';
-            d.innerHTML = `<p class="ac-stem">${esc(q.stem)}</p><div></div>${E.whyHtml(q)}`;
+            const d = document.createElement('div'); d.className = k || it.section === 'B' ? 'mtq-part' : 'rev-a';
+            d.innerHTML = `${E.stemHtml(q)}<div></div><div class="note-box">${E.whyHtml(q)}</div>`;
             sec.appendChild(d);
             E.render(q, d.children[1], { value: r == null ? undefined : r }).show();
           });

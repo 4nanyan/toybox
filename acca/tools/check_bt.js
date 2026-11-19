@@ -113,7 +113,7 @@ const ht = (x, max) => x && isStr(x.h) && words(x.h).length <= 6 && (x.t == null
 function checkLesson(id, L) {
   const e = m => err(id, 'lesson ' + m);
   if (!isStr(L.tldr) || L.tldr.length > 140) e('tldr: one sentence of at most 140 characters');
-  // the caption on the first card: a short line only (owner, 2026-11-20: the caption style fails on long text)
+  // the headline of the first card: the outcome in a few words (it is set large, so it has to stay short)
   if (!isStr(L.cap) || L.cap.length > 22 || words(L.cap).length > 4) e('cap: at most 4 words and 22 characters');
   if (!ICONS.includes(L.icon)) e(`icon ${L.icon}`);
   if (!Array.isArray(L.points) || L.points.length < 3 || L.points.length > 8 || !L.points.every(p => ht(p, 40) && isStr(p.t))) e('points: 3-8 of { h, t }');

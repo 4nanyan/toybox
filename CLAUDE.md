@@ -68,7 +68,7 @@ This repository is public. Never put personal or sensitive information in it:
   `outcomes`, the group `papers`) follow the UI-language rules. Its parts are the syllabus' subject areas in code
   order (`ACCA_BT_PARTS`, `ACCA_BT_LIVE` in shared/toybox.js; `node acca/tools/check_bt.js` fails if they differ from
   acca/bt/data/outcomes.js); acca/index.html is its course page and acca/bt/ its level page, both drawn by
-  toybox.js (acca/bt/ adds its own panel on the `toybox:drawn` event). Its review runs in its own study page
+  toybox.js (acca/bt/ adds its own panel on the `toybox:drawn` event and groups the list of parts by syllabus area there). Its review runs in its own study page
   (`reviewHref`), group `acca`, because review/ cannot ask its kinds of question. Lessons are decks of cards
   (acca/shared/lesson.js: big idea, points, a picture drawn in the page, flip-card terms, a stepped example, traps,
   a quick check). All content is original, written from the syllabus topics: ACCA forbids reproducing its questions
