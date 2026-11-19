@@ -131,7 +131,7 @@ for (const f of partFiles) {
     if (!Array.isArray(m.o) || !m.o.length || !m.o.every(x => outcomes.has(x))) err(where, 'outcomes');
     if (!isStr(m.scenario)) err(where, 'no scenario');
     if (!Array.isArray(m.items) || !m.items.length) return err(where, 'no items');
-    if (m.o.some(x => outcomes.has(x) && outcomes.get(x).o.off)) { m.items.forEach(q => ids.add(q.id)); return; }
+    if (m.off || m.o.some(x => outcomes.has(x) && outcomes.get(x).o.off)) { m.items.forEach(q => ids.add(q.id)); return; }
     let sum = 0, allLive = true;
     m.items.forEach((q, k) => {
       if (q.id !== `${m.id}-${k + 1}`) err(where, `item ${k + 1} id must be ${m.id}-${k + 1}`);
@@ -148,7 +148,7 @@ for (const f of partFiles) {
 // calculation per economics outcome
 for (const f of partFiles) {
   const id = f.replace('.js', ''), d = DATA_[id]; if (!d) continue;
-  const qs = (d.questions || []).filter(q => outcomes.has(q.o) && !outcomes.get(q.o).o.off);
+  const qs = (d.questions || []).filter(q => !q.off && outcomes.has(q.o) && !outcomes.get(q.o).o.off);
   if (!qs.length) continue;
   const has = re => qs.some(q => re(q));
   if (!has(q => /_{3,}/.test(q.stem))) warn(id, 'no gap-fill question');

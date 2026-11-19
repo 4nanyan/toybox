@@ -786,14 +786,14 @@
       options: [
         "$30 million",
         "$53 million",
-        "$160 million",
-        "$120 million"
+        "$120 million",
+        "$160 million"
       ],
-      answer: 2,
+      answer: 3,
       wrong: {
         0: "This is only the first round of extra spending (40 x 0.75), not the final rise.",
         1: "This divides the injection by the MPC instead of by (1 - MPC).",
-        3: "This is the rise beyond the first $40 million; the total rise is $40 million x 4."
+        2: "This is the rise beyond the first $40 million; the total rise is $40 million x 4."
       },
       why: "Multiplier = 1 / (1 - MPC) = 1 / 0.25 = 4. Each round of spending becomes someone's income, so national income rises by $40 million x 4 = $160 million.",
       rev: [] },
