@@ -221,10 +221,10 @@
       id: "a1a-08", o: "a1a", type: "mc", marks: 1, diff: 2,
       stem: "A local running club has no legal identity, no paid staff and makes no profit. Its members meet weekly to train for races and elect a committee that organises events and sets membership rules. Is the club an organisation?",
       options: [
-        "Yes, as it has collective goals, control and a membership boundary",
+        "Yes: it has shared goals, control and a membership boundary",
         "No, because it does not make a profit for its members",
         "No, because it has no separate legal identity of its own",
-        "Only once it employs a paid coach to run its training"
+        "Only once it employs a paid coach to run its training sessions"
       ],
       answer: 0,
       wrong: { 1: "Profit is not part of the definition of an organisation.", 2: "Legal identity is not needed to be an organisation.", 3: "Paid staff are not needed; members and volunteers are enough." },
@@ -235,9 +235,9 @@
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 3,
       stem: "Which example best shows an economy of scale?",
       options: [
-        "A bakery's sales rise because a nearby rival closes down",
-        "A bakery's head baker passes her recipes on to new staff",
-        "A bakery's cost per loaf falls as output rises and flour is bought in bulk",
+        "A bakery's sales rise because a nearby rival bakery closes down",
+        "A bakery's head baker passes her own recipes on to the new staff",
+        "A bakery's cost per loaf falls as it grows and buys flour in bulk",
         "A bakery's owners feel more secure working together as a team"
       ],
       answer: 2,
@@ -336,7 +336,7 @@
       id: "a1b-05", o: "a1b", type: "mc", marks: 2, diff: 2,
       stem: "Which is the best description of an organisation as an open system?",
       options: [
-        "It interacts with its environment, taking in inputs and giving out outputs",
+        "It exchanges inputs and outputs with its environment",
         "It publishes its financial statements so that anyone may inspect them",
         "It allows any person who wishes to join it to do so without conditions",
         "It operates without a formal hierarchy of managers and supervisors"
@@ -352,7 +352,7 @@
       options: [
         "Letting every member choose his or her own targets",
         "Paying staff according to the profit that is made",
-        "Setting targets, measuring results and correcting shortfalls",
+        "Setting targets, measuring results, correcting gaps",
         "Limiting the number of people who are allowed to join"
       ],
       answer: 2,
@@ -363,7 +363,7 @@
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 3,
       stem: "Greystone Housing Trust, a charity, and Greystone Homes plc, a listed builder, both build houses in the same region. Which of the following are they most likely to have in common?",
-      options: ["Their primary objective", "The way any surplus is used", "A need to use scarce resources efficiently", "The main source of their finance"],
+      options: ["Their primary objective", "The way any surplus is used or shared", "A need to use resources efficiently", "The main source of their finance"],
       answer: 2,
       wrong: { 0: "The plc aims to increase shareholder wealth; the charity aims to meet housing need.", 1: "The plc can pay dividends; the charity must use any surplus for its purpose.", 3: "The plc raises money from shareholders and lenders; the charity relies more on grants, donations and rents." },
       why: "Every organisation faces scarce resources and must use them well, whatever its purpose. Objectives, use of surpluses and sources of finance are typical ways in which commercial and not-for-profit bodies differ.",
@@ -415,8 +415,8 @@
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 2,
       stem: "Which statement about features common to all organisations is correct?",
       options: [
-        "Every organisation must have a written constitution",
-        "Every organisation needs some way of coordinating its members' work",
+        "Every organisation must have a formal written constitution",
+        "Every organisation needs to coordinate its members' work",
         "Every organisation must employ salaried managers",
         "Every organisation must sell its output for a price"
       ],
@@ -486,10 +486,10 @@
       id: "a1c-06", o: "a1c", type: "mc", marks: 1, diff: 2,
       stem: "Which description best fits a non-governmental organisation (NGO)?",
       options: [
-        "A state-owned body that charges users for its services",
-        "A body independent of government pursuing social or environmental aims",
+        "A state-owned body that charges its users fees for its services",
+        "A body outside government pursuing social or environmental aims",
         "A company whose shares are all held by a government ministry",
-        "A business that trades only with government departments"
+        "A business that trades only with central government departments"
       ],
       answer: 1,
       wrong: { 0: "A state-owned body is in the public sector.", 2: "Government ownership makes it a public sector body.", 3: "Trading with government does not make a body an NGO." },
@@ -562,13 +562,13 @@
       id: "a1c-12", o: "a1c", type: "mc", marks: 1, diff: 2,
       stem: "Using UK terms, which statement correctly distinguishes a public limited company (plc) from a private limited company (Ltd)?",
       options: [
-        "Only a plc gives its shareholders limited liability",
         "Only a plc may offer its shares to the general public",
+        "Only a plc gives its shareholders limited liability",
         "Only a plc is owned by the government",
         "Only a plc has a legal identity separate from its owners"
       ],
-      answer: 1,
-      wrong: { 0: "Both types give shareholders limited liability.", 2: "A plc is privately owned; 'public' refers to who may buy its shares.", 3: "Both types are separate legal persons." },
+      answer: 0,
+      wrong: { 1: "Both types give shareholders limited liability.", 2: "A plc is privately owned; 'public' refers to who may buy its shares.", 3: "Both types are separate legal persons." },
       why: "Both forms are limited companies with separate legal personality and limited liability. The difference is that a plc may offer its shares to the public, whereas a private company may not.",
       rev: []
     },
@@ -639,10 +639,10 @@
       id: "a1d-06", o: "a1d", type: "mc", marks: 2, diff: 3,
       stem: "Many governments provide schooling free at the point of use, even though private schools also exist. Which reason best explains this?",
       options: [
-        "Education is a public good, so no one can ever be charged for it",
-        "Left to the market, people would take less education than is good for society",
+        "Education is a public good, so nobody can ever be charged a fee for it",
+        "Left to the market, people would take less education than society needs",
         "Private schools are not legally allowed to make any profit",
-        "Education has no real costs, so charging for it is unnecessary"
+        "Education has no real costs, so there is no need to charge anyone for it"
       ],
       answer: 1,
       wrong: { 0: "Education is excludable (private schools charge fees), so it is not a public good.", 2: "Private schools may be run for profit in many countries.", 3: "Education uses teachers, buildings and materials, all of which cost money." },
@@ -687,12 +687,12 @@
       stem: "Which measure of success is most appropriate for a public sector body such as a local library service?",
       options: [
         "Growth in its share price over the year",
-        "Value for money in meeting its service objectives",
+        "Its market share compared with local bookshops",
         "The dividend it pays out to local taxpayers",
-        "Its market share compared with local bookshops"
+        "Value for money in meeting its service objectives"
       ],
-      answer: 1,
-      wrong: { 0: "A public library service has no shares.", 2: "Public bodies do not pay dividends.", 3: "Its purpose is a public service, not winning sales from shops." },
+      answer: 3,
+      wrong: { 0: "A public library service has no shares.", 1: "Its purpose is a public service, not winning sales from shops.", 2: "Public bodies do not pay dividends." },
       why: "Public sector bodies are judged on value for money (economy, efficiency and effectiveness) in meeting the service objectives set for them, not on profit-based measures.",
       rev: []
     },
@@ -710,7 +710,7 @@
       stem: "Which statement about the three sectors is correct?",
       options: [
         "A charity that wins a government contract joins the public sector",
-        "A privately owned company may provide a public service under contract",
+        "A private company may deliver a public service under contract",
         "Voluntary sector bodies are not allowed to sell goods or services",
         "A public sector body is not allowed to charge fees for its services"
       ],

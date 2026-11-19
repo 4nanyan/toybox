@@ -74,7 +74,7 @@
     {
       id: "a7a-01", o: "a7a", type: "mc", marks: 1, diff: 1,
       stem: "What is meant by disintermediation?",
-      options: ["Removing levels of management from a hierarchy", "Removing intermediaries so producers sell directly to customers", "Contracting an outside firm to handle distribution", "Adding a new online agent between producer and customer"],
+      options: ["Removing levels of management from a hierarchy", "Cutting out intermediaries to sell direct to customers", "Contracting an outside firm to handle distribution", "Adding a new online agent between the producer and the customer"],
       answer: 1,
       wrong: { 0: "That is delayering.", 2: "That is outsourcing.", 3: "That is reintermediation." },
       why: "Disintermediation cuts out the middlemen, for example a producer selling online direct to customers instead of through wholesalers or agents.",
@@ -92,7 +92,7 @@
     {
       id: "a7a-03", o: "a7a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is an example of technology changing a process rather than a product?",
-      options: ["A bakery using software-controlled ovens to cut baking time", "A watchmaker launching a smart watch with health tracking", "A kettle maker adding app control to its kettles", "A magazine releasing a digital edition for tablets"],
+      options: ["A bakery using software-run ovens to cut baking time", "A watchmaker launching a smart watch with health tracking", "A kettle maker adding app control to its kettles", "A magazine releasing a digital edition for tablets"],
       answer: 0,
       wrong: { 1: "The smart watch is a new product.", 2: "App control changes what the customer buys: a product change.", 3: "A digital edition is a new form of the product." },
       why: "A process is how the work is done. Software-controlled ovens change how bread is made, while the bread sold stays the same.",
@@ -101,7 +101,7 @@
     {
       id: "a7a-04", o: "a7a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a disadvantage of e-commerce for a seller?",
-      options: ["It can take orders 24 hours a day", "It can reach customers in other countries", "Customers can compare prices instantly, raising price competition", "It collects data on how customers buy"],
+      options: ["It can take orders 24 hours a day", "It can reach new customers in other countries and regions", "Buyers can compare its prices with rivals' at once", "It collects data on how customers buy"],
       answer: 2,
       wrong: { 0: "Trading round the clock is a benefit.", 1: "A wider market is a benefit.", 3: "Customer data helps personalise offers, so it is a benefit." },
       why: "Online, buyers see rivals' prices at once, so price transparency increases competition and can squeeze the seller's margins.",
@@ -119,7 +119,7 @@
     {
       id: "a7a-06", o: "a7a", type: "mc", marks: 2, diff: 3,
       stem: "How does the growth of e-commerce usually affect the threat of new entrants in retailing?",
-      options: ["It raises the threat, but only for retailers that sell abroad", "It reduces the threat, because websites cost more than shops", "It has no effect, because customers stay loyal to existing shops", "It raises the threat, because a new seller needs no physical shops"],
+      options: ["It raises the threat, but only for retailers that sell abroad", "It reduces the threat, because websites cost more than shops", "It has no effect, because customers stay loyal to existing shops", "It raises the threat, as a new seller needs no shops"],
       answer: 3,
       wrong: { 0: "Lower barriers apply in home markets as well as abroad.", 1: "A website usually costs far less than a chain of shops.", 2: "Online shoppers switch easily, so loyalty gives little protection." },
       why: "E-commerce lowers barriers to entry: a new seller can reach customers online without the capital cost of shops, so more rivals can enter.",
@@ -191,7 +191,7 @@
     {
       id: "a7b-02", o: "a7b", type: "mc", marks: 1, diff: 1,
       stem: "What does outsourcing mean?",
-      options: ["Contracting an outside provider to do work once done in-house", "Allowing staff to work from home using the internet", "Removing a level of supervisors from the structure", "Selling direct to customers without intermediaries"],
+      options: ["Paying an outside firm to do work once done in-house", "Allowing staff to work from home using the internet and video calls", "Removing a level of supervisors from the structure", "Selling direct to customers without intermediaries"],
       answer: 0,
       wrong: { 1: "That is remote working.", 2: "That is delayering.", 3: "That is disintermediation." },
       why: "Outsourcing hands an activity, such as payroll or IT support, to an external provider under a contract.",
@@ -218,7 +218,7 @@
     {
       id: "a7b-05", o: "a7b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a common risk of downsizing?",
-      options: ["Higher fixed staff costs", "More levels in the hierarchy", "Lower morale among the staff who remain", "Guaranteed higher product quality"],
+      options: ["Higher fixed staff costs", "More levels in the hierarchy", "Lower morale among the staff who remain", "Guaranteed higher product quality and fewer customer complaints"],
       answer: 2,
       wrong: { 0: "Downsizing reduces staff costs.", 1: "Cutting staff does not add levels.", 3: "Quality can fall as skills and knowledge are lost." },
       why: "Staff who survive job cuts often feel insecure and overloaded (survivor syndrome), which lowers morale and commitment.",
@@ -227,7 +227,7 @@
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
       stem: "Delwyn Clothing outsources its IT helpdesk to a specialist provider. Which of the following is the most significant risk for Delwyn?",
-      options: ["Its fixed staff costs for IT support will rise", "It loses direct control of service quality and depends on the provider", "It can no longer use specialist IT skills", "It must buy more computer equipment of its own"],
+      options: ["Its fixed staff costs for IT support will rise sharply each year", "It loses direct control of quality and relies on the provider", "It can no longer use specialist IT skills", "It must buy more computer equipment of its own"],
       answer: 1,
       wrong: { 0: "Outsourcing usually turns fixed staff costs into contract fees.", 2: "Gaining specialist skills is a reason to outsource.", 3: "The provider supplies the helpdesk, so Delwyn's equipment need does not rise." },
       why: "When an activity is outsourced the firm no longer manages the people doing it, so it loses direct control of quality and becomes dependent on the supplier.",
@@ -236,7 +236,7 @@
     {
       id: "a7b-07", o: "a7b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is an advantage for an employer of allowing staff to work remotely?",
-      options: ["Staff are easier to supervise in person", "Informal knowledge sharing becomes stronger", "Data on home networks becomes more secure", "It can recruit from a wider area without relocation"],
+      options: ["Staff are easier to supervise in person", "Informal knowledge sharing between colleagues becomes stronger", "Data on home networks becomes more secure", "It can recruit staff from a much wider area"],
       answer: 3,
       wrong: { 0: "Supervision is harder when staff are not on site.", 1: "Informal sharing tends to weaken without a shared workplace.", 2: "Home networks usually add security risk." },
       why: "Remote working removes the need for staff to live near the office, so the employer can draw on a much wider talent pool and save office costs.",
@@ -314,7 +314,7 @@
         {
           id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2,
           stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
-          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It depends on the provider and controls quality less directly", "Its payroll costs become fully fixed for ever"],
+          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "Its payroll costs become fully fixed for the life of the business"],
           answer: 2,
           wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The contract runs for three years and fees can be renegotiated." },
           why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",

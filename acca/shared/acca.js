@@ -56,12 +56,12 @@
     return w;
   }
   // The plan of a mock: the exam itself once all six areas are in; before that a smaller paper over the areas that
-  // are, with as many marks and minutes as their share of the outcomes (the exam's 1 mark a 1.2 minutes)
+  // are, each area counting for a sixth (the exam gives every area one multi-task question; the outcomes of the
+  // areas not yet written are not known here), at the exam's pace (1 mark every 1.2 minutes)
   function mockPlan(b) {
     const X = b.BT.meta.exam, w = mockWeight(b), areas = Object.keys(w);
-    const all = b.BT.areas.reduce((s, a) => s + a.parts.reduce((t, p) => t + p.outcomes.length, 0), 0) || 1;
     if (areas.length === b.BT.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, minutes: X.minutes, weight: w };
-    const share = areas.reduce((s, a) => s + w[a], 0) / all;
+    const share = areas.length / b.BT.areas.length;
     const otq2 = Math.max(1, Math.round(X.otq2 * share)), otq1 = Math.max(1, Math.round(X.otq1 * share)), mtq = areas.length;
     const marks = otq2 * 2 + otq1 + mtq * X.mtqMarks;
     return { full: false, otq2, otq1, mtq, minutes: Math.round(X.minutes * marks / 100), weight: w };
