@@ -12,21 +12,29 @@
   <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.2">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.3">
 </head>
 <body>
   <header class="bar">
     <a class="icon-btn" href="../" aria-label="Back to BT" id="back"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
     <div class="bar-title"><strong id="title">Mock exam</strong><span id="subtitle">ACCA BT</span></div>
+    <button type="button" class="icon-btn" id="sound-btn" aria-pressed="true"></button>
     <span class="bar-time" id="time" role="timer" aria-label="Time left" hidden></span>
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
-  <script src="../../shared/engine.js?v=2026-11-20.2"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.2"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.3"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.3"></script>
+  <script src="../../../shared/cafe.js?v=2026-11-11.4"></script>
   <script>
   (() => {
     'use strict';
+    // The sound switch in the bar (acca/shared/acca.js sound)
+    const SND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>', SND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>';
+    const sndBtn = document.getElementById('sound-btn');
+    const sndSync = () => { const on = window.Acca.sound.on(); sndBtn.innerHTML = on ? SND_ON : SND_OFF; sndBtn.setAttribute('aria-pressed', String(on)); sndBtn.setAttribute('aria-label', on ? 'Sound on' : 'Sound off'); };
+    sndBtn.addEventListener('click', () => { window.Acca.sound.toggle(); sndSync(); });
+    sndSync();
     // A timed paper like the exam: no feedback until it is submitted; answers are saved as they are given, so a
     // reload goes on where it was; at the end of the time it is submitted by itself
     const A = window.Acca, E = window.AccaEngine;
@@ -119,6 +127,7 @@
       const X = b.BT.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
       const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
       A.addMock(rec);
+      A.sound.done();
       const done = { paper, resps: run.resps };
       run = null; A.put(A.RUN, null);
       report(res, timeUp, done);
