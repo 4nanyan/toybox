@@ -1,6 +1,42 @@
 // ACCA BT part A2: Stakeholders. Original content (see acca/tools/FORMAT.md).
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a2 = {
   lessons: {
+    a2d: {
+      points: [
+        "A **stakeholder** is a person or group with an interest in an organisation because they affect what it does or are affected by it. Sorting stakeholders into internal, connected and external groups follows in A2(b) and A2(c).",
+        "An **agency relationship** exists when one party, the **principal**, gives another, the **agent**, authority to act and take decisions on its behalf. The agent is expected to act in the principal's interests, within the authority given, with reasonable care and without secret profit or conflicts of interest.",
+        "The relationship takes different forms by type of organisation. **Company**: shareholders (principals) appoint directors (agents). **Public sector**: citizens and taxpayers, acting through elected government, are principals; ministers, councillors and public-sector managers are agents. **Charity**: trustees are responsible for the charity's purpose and delegate running it to managers. **Cooperative or club**: members (principals) elect a committee or board (agents), which may appoint paid managers.",
+        "Agency often forms a **chain**: voters appoint politicians, who direct officials; members elect a board, which appoints a manager. Each link is a principal-agent relationship.",
+        "The **agency problem** arises because agents may have **interests of their own** (pay, status, job security, an easy life) and the principal cannot fully see what the agent does: the agent knows more (**information asymmetry**). Examples: directors raising their own pay, building empires, avoiding worthwhile risks or chasing short-term results.",
+        "**Agency costs** (Jensen and Meckling) are the costs of the problem and of controlling it: **monitoring costs** paid by principals to watch agents (audit, reports, non-executive directors, inspectors); **bonding costs** taken on by agents to show they can be trusted (contract terms that bind them, extra reporting); and the **residual loss** that remains when agents' decisions still differ from what principals want.",
+        "The problem is reduced by **aligning interests** (pay linked to performance, share ownership), by **monitoring** (audit, governance codes, independent directors) and by **accountability** (votes at general meetings, elections, scrutiny committees, audit offices).",
+        "How it varies: it is **smallest** where owners manage (a sole trader or family company) and **largest** where principals are many, dispersed and poorly informed (a listed company with thousands of shareholders). In the **public sector** aims are many, political and hard to measure, and there is no share price or takeover threat, so control relies on elections, audit and scrutiny. In **charities and cooperatives** principals are often volunteers with limited time and expertise, and success is not measured by profit."
+      ],
+      terms: [
+        { t: "Principal", d: "The party that gives an agent authority to act on its behalf." },
+        { t: "Agent", d: "The party authorised to act and decide for a principal, and expected to serve the principal's interests." },
+        { t: "Information asymmetry", d: "A situation in which one party, typically the agent, knows more than the other." },
+        { t: "Monitoring costs", d: "Costs principals bear to check what agents do, such as audit fees." },
+        { t: "Bonding costs", d: "Costs agents take on to show principals they will act in their interests." },
+        { t: "Residual loss", d: "The value principals still lose because agents' decisions differ from theirs, despite monitoring and bonding." }
+      ],
+      example: {
+        scenario: "Elmcroft Housing Cooperative is owned by 300 tenant-members, who elect a committee of seven. The committee appoints a paid manager, who gives a large repairs contract to a friend's firm without inviting other quotes.",
+        steps: [
+          "Identify the chain: members (principals) elect the committee (agents); the committee (principal) appoints the manager (agent).",
+          "The agency problem: the manager has a personal interest the committee cannot easily see, so members may pay more for repairs than they should.",
+          "Controls: a tendering rule for large contracts and an annual audit are monitoring costs; a declaration of interests signed by the manager is a bonding cost.",
+          "Any overpayment that still happens despite these controls is residual loss."
+        ],
+        answer: "Even in a member-owned, not-for-profit body, agents may serve themselves, so Elmcroft needs monitoring and clear accountability to its members."
+      },
+      traps: [
+        "Thinking agency exists only in companies: any body where one party acts for another, including public bodies, charities and cooperatives, has agency relationships.",
+        "Calling shareholders, members or taxpayers the agents: they are the principals; those appointed to act for them are the agents.",
+        "Thinking the agency problem needs dishonest agents: it arises from differing interests and an information gap, even when agents are honest.",
+        "Thinking agency costs are just managers' pay: they are monitoring costs, bonding costs and residual loss."
+      ]
+    },
     a2a: {
       points: [
         "A **stakeholder** is any person or group that affects, or is affected by, what an organisation does, and so has an interest in it.",
@@ -10,7 +46,7 @@
         "What each group typically wants: employees, pay, job security and good conditions; managers, pay, status and career progress; shareholders, dividends and a rising share value; customers, value, quality and reliable service; suppliers, regular orders and prompt payment; lenders, interest paid and the loan repaid safely.",
         "External groups want: government, taxes paid, jobs and obeying the law; regulators, compliance with their rules; the local community, jobs, safety and a clean environment; pressure groups, progress on their particular cause.",
         "One person can belong to more than one group: an employee who owns shares is both an internal and a connected stakeholder.",
-        "Identifying stakeholders and their aims is the first step in managing them (A2(b)) and in handling conflict between them (A2(c))."
+        "Identifying stakeholders and their aims is the first step in managing them (A2(e)) and in handling conflict between them (A2(d))."
       ],
       terms: [
         { t: "Stakeholder", d: "A person or group that affects, or is affected by, the organisation's activities." },
@@ -548,6 +584,154 @@
       wrong: { 0: "Ignoring staff and patients risks resistance and poorer care.", 2: "Waiting for full agreement is unrealistic and the target would be missed.", 3: "This ignores the key player and patients." },
       why: "Mendelow helps set priorities, not exclude groups. The key player's target comes first, but staff and patients are consulted and kept informed so that the outcome is acceptable to each group.",
       rev: ["solve", "fact"]
+    },
+    // a2d: stakeholders and the agency relationship
+    {
+      id: "a2d-01", o: "a2d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following best describes an agency relationship?",
+      options: ["Two businesses agree to share the costs of a joint project", "One party gives another authority to act on its behalf", "An employer and a trade union bargain over a pay settlement", "A customer agrees to buy goods on credit from a supplier"],
+      answer: 1,
+      wrong: { 0: "Sharing costs is a joint venture between equals; neither acts for the other.", 2: "Bargaining between two sides is negotiation, not one party acting for the other.", 3: "A credit sale is a contract between buyer and seller, not agency." },
+      why: "In an agency relationship the principal authorises the agent to act and decide on its behalf, and the agent must act in the principal's interests. Shareholders and directors are the classic example.",
+      rev: []
+    },
+    {
+      id: "a2d-02", o: "a2d", type: "mc", marks: 1, diff: 1,
+      stem: "In a public sector body such as a state hospital, who is best seen as the principal in the agency relationship?",
+      options: ["The hospital's chief executive and directors", "The doctors and nurses who treat its patients", "The firms that supply its drugs and equipment", "Taxpayers, acting through elected government"],
+      answer: 3,
+      wrong: { 0: "Managers run the hospital on behalf of others, so they are agents.", 1: "Clinical staff are employees acting for the hospital, not the party it answers to.", 2: "Suppliers are connected stakeholders with a contract, not the principal." },
+      why: "Public sector managers act for the public who fund the service through taxes. Government, elected by citizens, sets objectives and holds managers to account, so taxpayers (through government) are the principals.",
+      rev: []
+    },
+    {
+      id: "a2d-03", o: "a2d", type: "mc", marks: 2, diff: 2,
+      stem: "Why are principals often unable to stop agents from acting in their own interests?",
+      options: [
+        "Agents know more than principals about what they do and how it went",
+        "Agents are not legally allowed to act for more than one principal",
+        "Principals are not allowed to set targets or pay incentives to agents",
+        "Principals lose all their rights once they have appointed an agent"
+      ],
+      answer: 0,
+      wrong: { 1: "Acting for several principals is possible and is not why control is hard.", 2: "Principals often set targets and incentives; these are ways to reduce the problem.", 3: "Principals keep rights, such as voting directors off the board." },
+      why: "The agency problem rests on information asymmetry: agents see their own effort and the true position, while principals see only reports and results. Monitoring is therefore costly and never complete.",
+      rev: []
+    },
+    {
+      id: "a2d-04", o: "a2d", type: "mc", marks: 1, diff: 2,
+      stem: "Brightwell Animal Rescue, a charity, is governed by unpaid trustees, who appoint a paid chief executive to run it. Which statement best describes the main agency relationship?",
+      options: [
+        "The chief executive is principal and the trustees are agents",
+        "Donors are agents who act for the animals in the charity's care",
+        "Trustees are principals and the chief executive is their agent",
+        "There is no agency, because nobody owns the charity's assets"
+      ],
+      answer: 2,
+      wrong: { 0: "The trustees appoint the chief executive, so they are the principal.", 1: "Donors fund the charity; they do not act on anyone's behalf.", 3: "Agency needs one party acting for another, not ownership; the trustees delegate to the chief executive." },
+      why: "The trustees are responsible for the charity and delegate running it to the chief executive, who must act in line with the charity's purpose. The trustees in turn answer for that purpose to its funders and, in many countries, a charity regulator.",
+      rev: []
+    },
+    {
+      id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
+      stem: "Despite an external audit and a bonus scheme, the directors of Penhale Foods plc buy a corporate jet that the business does not need, lowering its value. In agency theory, what is the value lost called?",
+      options: ["A monitoring cost", "A residual loss", "A bonding cost", "A sunk cost"],
+      answer: 1,
+      wrong: { 0: "Monitoring costs are what principals spend on checking agents, such as the audit itself.", 2: "Bonding costs are taken on by agents to show they can be trusted.", 3: "A sunk cost is past spending that cannot be recovered; it is not one of the agency costs." },
+      why: "Residual loss is the value principals still lose because agents' decisions differ from what principals would choose, even after monitoring and bonding (Jensen and Meckling).",
+      rev: []
+    },
+    {
+      id: "a2d-06", o: "a2d", type: "mc", marks: 1, diff: 2,
+      stem: "In which organisation is the agency problem between owners and managers likely to be smallest?",
+      options: ["A listed retail group with 40,000 shareholders", "A state-owned postal service run by appointed managers", "A national charity with thousands of members", "A bakery owned and run by a sole trader"],
+      answer: 3,
+      wrong: { 0: "Many dispersed shareholders find it hard to watch the directors, so the problem is large.", 1: "Managers act for the public through government, a long chain in which the problem can be large.", 2: "Members are many and depend on the trustees and managers who act for them." },
+      why: "When the owner also manages, ownership and control are not separated, so there is no owner-manager agency problem. It grows as owners become more numerous, dispersed and remote from decisions.",
+      rev: []
+    },
+    {
+      id: "a2d-07", o: "a2d", type: "mc", marks: 2, diff: 3,
+      stem: "Why is the agency problem often harder to control in public sector bodies than in listed companies?",
+      options: [
+        "Their aims are many and hard to measure, and they have no share price",
+        "Their managers have no legal duty to act for anyone but themselves",
+        "Their principals cannot vote and have no way of holding them to account",
+        "Their spending is fixed by law, so their managers have no choices to make"
+      ],
+      answer: 0,
+      wrong: { 1: "Public managers do owe duties to act for government and the public.", 2: "Citizens hold government to account through elections, audit bodies and scrutiny.", 3: "Public managers make many choices about how money is spent." },
+      why: "Public bodies pursue several political and social aims that are hard to measure, and no share price or takeover threat signals poor management. Principals rely instead on elections, audit offices and scrutiny committees.",
+      rev: []
+    },
+    {
+      id: "a2d-08", o: "a2d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are examples of the agency problem in a company?",
+      options: [
+        "Directors approve pay rises for themselves not linked to results",
+        "Directors pay the dividend agreed at the shareholders' meeting",
+        "Managers avoid a profitable but risky project to protect their jobs",
+        "Shareholders sell their shares after a fall in reported profits",
+        "The board appoints an independent auditor approved by shareholders"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Paying an agreed dividend serves the shareholders.", 3: "Selling shares is a principal's own choice, not an agent acting against principals.", 4: "An independent audit is a control that reduces the agency problem." },
+      why: "The agency problem is agents serving their own interests at the principals' expense: rewarding themselves without results, or turning down risks that would benefit shareholders because the managers' own jobs are at stake.",
+      rev: []
+    },
+    {
+      id: "a2d-09", o: "a2d", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are agency relationships?",
+      options: [
+        "Members of a sports club and the committee they elect to run it",
+        "Two rival firms that compete for the same customers",
+        "Shareholders of a company and the directors they appoint",
+        "A supermarket and a member of the public buying groceries",
+        "A borrower and the bank that charges interest on its loan"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Competitors do not act for one another.", 3: "A sale is a contract between buyer and seller; neither acts for the other.", 4: "A loan is a contract between lender and borrower; neither acts for the other." },
+      why: "In both cases one group (members, shareholders) appoints another (committee, directors) to take decisions on its behalf: the principal-agent relationship.",
+      rev: []
+    },
+    {
+      id: "a2d-10", o: "a2d", type: "mr", marks: 2, diff: 3,
+      stem: "Westmere Credit Union is owned by its 5,000 members, who elect a volunteer board. The board appoints a paid general manager. Which THREE statements are correct?",
+      options: [
+        "There is no agency problem, because the credit union does not seek profit",
+        "The members are principals of the board they elect",
+        "The general manager is the principal, because he runs it day to day",
+        "The board is in turn the principal of the manager it appoints",
+        "Members' limited time and expertise can make the board hard to monitor",
+        "Members can hold the board to account only by selling their shares"
+      ],
+      answer: [1, 3, 4],
+      wrong: { 0: "Not-for-profit status does not remove the gap between agents' and principals' interests.", 2: "Running the business day to day makes him the agent, acting for the board.", 5: "Members hold the board to account by voting at general meetings and in elections." },
+      why: "Agency can form a chain: members appoint the board, which appoints the manager. Member-owned bodies still face agency problems, as members with little time or knowledge find their agents hard to watch.",
+      rev: []
+    },
+    {
+      id: "a2d-11", o: "a2d", type: "match", marks: 1, diff: 1,
+      stem: "Match each principal to the agent who acts for it.",
+      rows: ["Members of a housing cooperative", "Shareholders of a listed company", "Residents and taxpayers of a town"],
+      cols: ["Board of directors", "Elected management committee", "Elected council and its officers"],
+      answer: [1, 0, 2],
+      why: "Cooperative members elect a committee to run the cooperative; shareholders appoint directors; local residents elect a council, whose officers run services for them.",
+      rev: []
+    },
+    {
+      id: "a2d-12", o: "a2d", type: "match", marks: 2, diff: 2,
+      stem: "Match each item to the type of agency cost it is.",
+      rows: [
+        "Value lost because managers still pursue their own aims despite controls",
+        "Fees paid to external auditors to check the directors' accounts",
+        "Directors accepting contract terms that bar them from running a rival firm",
+        "The cost of non-executive directors appointed to oversee the executives"
+      ],
+      cols: ["Monitoring cost", "Bonding cost", "Residual loss"],
+      answer: [2, 0, 1, 0],
+      why: "Audit and independent oversight are costs of principals watching agents (monitoring). Terms that agents accept to bind themselves are bonding costs. What is lost even so is residual loss.",
+      rev: []
     }
   ],
   mtq: [

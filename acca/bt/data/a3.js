@@ -45,9 +45,13 @@
         "**Case law (judicial precedent)**: courts follow earlier decisions (stare decisis). The **ratio decidendi**, the legal reason for a decision, **binds** lower courts in the same hierarchy; **obiter dicta**, remarks made in passing, are only **persuasive**.",
         "In a system like the UK's, **legislation overrides case law**: a later Act can reverse a court decision, but a court cannot set aside an Act.",
         "**Supranational law** (EU-style): a **regulation** applies directly in every member state without national law; a **directive** sets a result that each state must achieve through its own legislation; recommendations and opinions do not bind.",
-        "Legal systems are either **common law** (much law made by judges through precedent, e.g. England, USA) or **civil law / codified** (law set out mainly in written codes, e.g. France, Germany)."
+        "Legal systems are either **common law** (much law made by judges through precedent, e.g. England, USA) or **civil law / codified** (law set out mainly in written codes, e.g. France, Germany).",
+        "**Supra-national bodies** draw their legal authority from **treaties** that sovereign states sign and ratify: by joining, states accept the body's rules in the areas the treaties cover, and only there. In the **European Union**, the **European Commission** proposes laws and checks that member states apply them, the **European Parliament** (elected by citizens) and the **Council of the EU** (ministers of member states) debate and adopt them, and the **Court of Justice of the EU** interprets EU law so that it is applied the same way in every member state. Other treaties bind the states that join them, often with weaker enforcement: World Trade Organization rules on trade, or the European Convention on Human Rights, applied by the European Court of Human Rights (a Council of Europe court, separate from the EU). How far a treaty binds businesses directly depends on each country's own law.",
+        "**National governments** hold the main law-making power within a state: the national legislature makes law for the whole country, within any limits set by a written **constitution** (e.g. the USA, Germany); the UK has no single written constitution. **Regional governments** make law in the areas the constitution or national law gives them: states in the USA, Länder in Germany and provinces in Canada (federal systems), or the devolved parliaments of Scotland and Wales in the UK. A business working across regions may face different rules (for example on licensing or some taxes) in each, and local councils add byelaws under delegated powers."
       ],
       terms: [
+        { t: "Treaty", d: "A binding agreement between states, which is the source of a supra-national body's authority." },
+        { t: "Federal system", d: "A state in which the constitution divides law-making power between national and regional governments." },
         { t: "Claimant", d: "The person who brings a civil case to court." },
         { t: "Balance of probabilities", d: "The civil standard of proof: the claim is more likely true than not." },
         { t: "Delegated legislation", d: "Law made by a minister or other body under powers given by an Act." },
@@ -67,7 +71,9 @@
       traps: [
         "Thinking only criminal cases matter to business: most business law (contracts, employment, consumer claims) is civil.",
         "Treating everything a judge says as binding: only the ratio decidendi binds, and only courts below in the hierarchy.",
-        "Mixing up EU regulations and directives: regulations apply directly; directives need national law to put them into effect."
+        "Mixing up EU regulations and directives: regulations apply directly; directives need national law to put them into effect.",
+        "Thinking a supra-national body has power of its own: its authority comes from the treaties its members agreed to, and only within their scope.",
+        "Confusing the EU's Court of Justice with the European Court of Human Rights: the second belongs to the Council of Europe, a separate body."
       ]
     },
     a3c: {
@@ -140,6 +146,42 @@
         "Confusing access with portability: access gives a copy and information; portability moves data to another provider in a usable format.",
         "Thinking consent is the only lawful basis: contract, legal obligation and legitimate interests are often more suitable.",
         "Thinking a business can keep marketing because it has a legitimate interest: the right to object to direct marketing is absolute."
+      ]
+    },
+    a3f: {
+      points: [
+        "Under data protection legislation such as the GDPR, the main legal responsibility rests on the **controller**: the organisation must comply with the principles and **be able to show that it complies** (**accountability**). Responsibility stays with the controller even when another body does the processing for it.",
+        "**Accountability in practice**: written data protection policies, **records of processing** activities, staff training, **data protection by design and by default** (building protection into systems from the start, with settings that collect and share the least data unless the person chooses otherwise), a **data protection impact assessment (DPIA)** before processing likely to be high risk, and a **data protection officer (DPO)** where the law requires one (for example in public authorities, or where core activities involve large-scale monitoring or special category data).",
+        "**Security**: controllers and processors must take **appropriate technical and organisational measures**, matched to the risk. **Technical**: encryption, pseudonymisation, access controls and strong passwords, firewalls, updates, backups that let data be restored. **Organisational**: policies, training, access on a need-to-know basis, locked storage, vetting of staff, and regular testing of the measures.",
+        "**Processors** must act only on the controller's **documented instructions**, keep the data confidential and secure, use **sub-processors only with the controller's authorisation**, help the controller meet its duties, **tell the controller of a breach without undue delay**, and delete or return the data when the service ends. The controller must choose processors that give **sufficient guarantees** and bind them by a **written contract**. A processor that decides purposes for itself is treated as a controller for that processing.",
+        "**Breaches**: the controller must contain and assess every personal data breach, notify the supervisory authority within 72 hours of becoming aware of it unless it is unlikely to put people's rights at risk, tell the people affected without undue delay when the risk to them is high, and **record every breach** (facts, effects, action taken), whether or not it was notified.",
+        "**Data subject rights** are handled by the organisation: it needs procedures to recognise requests (for access, rectification, erasure, restriction or objection), check the requester's identity, answer **without undue delay and within one month** (extendable by two further months for complex or numerous requests), normally free of charge, and explain any refusal and the right to complain to the regulator.",
+        "**Individual staff** process data on the organisation's behalf: they must follow its policies and training, use only the data they need for their work, keep it secure and report suspected breaches at once. Misuse is a disciplinary matter, and some countries, such as the UK, make it a **criminal offence** for a person knowingly or recklessly to obtain or disclose personal data without the controller's consent; senior officers may also be personally liable where an organisation's offence was committed with their consent or connivance.",
+        "**Penalties and remedies**: supervisory authorities can investigate, warn, reprimand, order compliance, limit or ban processing and impose **administrative fines** (under the GDPR, up to EUR 10 million or 2% of worldwide annual turnover for breaches of duties such as security and record keeping, and up to EUR 20 million or 4% for breaches of the principles, rights or transfer rules, whichever is higher). Data subjects can complain to the regulator and claim **compensation** for material or non-material damage, such as distress, from the controller or, where it broke its own duties, the processor."
+      ],
+      terms: [
+        { t: "Accountability", d: "The controller's duty both to comply with data protection law and to be able to demonstrate that it complies." },
+        { t: "Technical and organisational measures", d: "The security safeguards, built into systems or set by people and procedures, that protect personal data in proportion to the risk." },
+        { t: "Data protection by design and by default", d: "Building data protection into systems from the outset, with default settings that process only the data needed." },
+        { t: "Data protection impact assessment", d: "A documented assessment of the risks of planned processing that is likely to be high risk, and of how they will be reduced." },
+        { t: "Data protection officer", d: "A person who advises on and monitors compliance, required for some organisations, such as public authorities." },
+        { t: "Processor contract", d: "The written agreement binding a processor to act only on the controller's instructions and to meet its legal duties." }
+      ],
+      example: {
+        scenario: "Corran Recruitment (the controller) uses Skylark Payroll Services (a processor) to pay its temporary staff. A Skylark employee emails a spreadsheet of 200 workers' names, bank details and pay to the wrong client.",
+        steps: [
+          "Skylark must tell Corran of the breach without undue delay; it is Corran's duty, as controller, to deal with the regulator.",
+          "Corran assesses the risk: bank details could be used for fraud, so it notifies the supervisory authority within 72 hours of becoming aware and tells the workers, as the risk to them is high.",
+          "Corran records the breach and asks the wrong client to confirm deletion; it reviews whether Skylark's measures (such as checks before sending files) were adequate under their contract.",
+          "The Skylark employee faces Skylark's disciplinary rules; Skylark may itself be liable if it failed in its own security duties."
+        ],
+        answer: "Corran stays responsible for the workers' data even though Skylark made the error; each party has its own duties, and both may face regulatory action or compensation claims."
+      },
+      traps: [
+        "Thinking outsourcing passes on responsibility: the controller remains accountable and must choose and contract with processors carefully.",
+        "Thinking only notified breaches need recording: every breach must be documented, including those not reported to the regulator.",
+        "Thinking security means only IT controls: organisational measures such as training and locked storage are required as well.",
+        "Thinking only the organisation can be liable: processors have duties of their own, and in some countries individuals can commit offences."
       ]
     },
     a3e: {
@@ -396,6 +438,40 @@
       answer: [1, 0, 1],
       why: "Disputes between private parties over contracts or property are civil; a prosecution by the state for fraud is criminal.",
       rev: ["solve", "fact"]
+    },
+
+    {
+      id: "a3b-13", o: "a3b", type: "mc", marks: 1, diff: 1,
+      stem: "Where does a supra-national body such as the European Union get its authority to make rules that bind its member states?",
+      options: ["From the decisions of its own courts", "From treaties its member states have agreed", "From votes of the world's largest companies", "From the United Nations General Assembly"],
+      answer: 1,
+      wrong: { 0: "Its courts interpret the rules but do not create the body's power.", 2: "Businesses may lobby, but they cannot give legal authority.", 3: "The EU was not created by the United Nations; its authority rests on its own treaties." },
+      why: "Supra-national bodies are created by treaties between sovereign states. By ratifying them, states accept the body's rules within the areas the treaties cover; outside those areas the body has no power.",
+      rev: []
+    },
+    {
+      id: "a3b-14", o: "a3b", type: "match", marks: 2, diff: 2,
+      stem: "Match each EU institution to its main role in making and applying EU law.",
+      rows: ["European Commission", "European Parliament and Council of the EU", "Court of Justice of the EU"],
+      cols: ["Interprets EU law and rules on disputes about it", "Proposes new laws and checks they are applied", "Debate, amend and adopt the laws proposed"],
+      answer: [1, 2, 0],
+      why: "The Commission proposes legislation and enforces it; the Parliament (directly elected) and the Council (national ministers) adopt it together; the Court of Justice makes sure EU law is interpreted and applied the same way in every member state.",
+      rev: []
+    },
+    {
+      id: "a3b-15", o: "a3b", type: "mr", marks: 2, diff: 3,
+      stem: "Vantor Freight Ltd runs trucks in several regions of a federal country that has signed an international trade treaty. Which TWO statements about the sources of law that bind Vantor are correct?",
+      options: [
+        "Regional governments may make rules in areas the constitution gives them",
+        "National law is void wherever a regional government has a different rule",
+        "The treaty binds the country, and its effect on firms depends on national law",
+        "Only rules made by the national legislature can ever apply to Vantor",
+        "Supra-national rules apply only to firms that accept them in writing"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Which level prevails depends on how the constitution divides powers; national law is not generally void.", 3: "Regional, local and supra-national rules can apply as well.", 4: "Supra-national rules bind through treaties made by states, not through each firm's consent." },
+      why: "In a federal system the constitution divides law-making power, so regions make law in their own areas. A treaty binds the states that ratify it; how far it reaches businesses depends on each country's own law.",
+      rev: []
     },
 
     // a3c: employment law
@@ -726,6 +802,162 @@
       answer: [2, 1, 0],
       why: "Poor workmanship breaches reasonable care and skill (services); goods unlike their listing are not as described; early failure in normal use is not satisfactory quality.",
       rev: ["solve", "fact"]
+    },
+    // a3f: legal responsibilities for data protection and security
+    {
+      id: "a3f-01", o: "a3f", type: "mc", marks: 1, diff: 1,
+      stem: "Under data protection legislation such as the GDPR, what does the accountability principle require of a controller?",
+      options: [
+        "It must have an outside auditor check its processing every year",
+        "It must obtain each data subject's consent before any processing",
+        "It must be able to show that it complies with the principles",
+        "It must report all of its processing to the regulator in advance"
+      ],
+      answer: 2,
+      wrong: { 0: "No yearly external audit is required; the controller chooses how to show compliance.", 1: "Consent is only one of several lawful bases; much processing relies on others.", 3: "There is no general duty to register processing in advance; controllers keep their own records." },
+      why: "Accountability makes the controller responsible for complying with the principles and able to demonstrate it, for example through policies, records of processing, training and impact assessments.",
+      rev: []
+    },
+    {
+      id: "a3f-02", o: "a3f", type: "mc", marks: 1, diff: 1,
+      stem: "A payroll bureau processes staff data for its client company. Under data protection legislation such as the GDPR, on whose instructions must the bureau process the data?",
+      options: ["The client company, as the controller", "The bureau's own directors, as owners", "Each employee whose data is processed", "The national data protection regulator"],
+      answer: 0,
+      wrong: { 1: "If the bureau decided the purposes itself, it would become a controller for that processing.", 2: "Employees are data subjects with rights, but they do not instruct the processor.", 3: "The regulator enforces the law; it does not direct day-to-day processing." },
+      why: "A processor acts only on the documented instructions of the controller, which decides why and how the data is processed. A processor that goes beyond those instructions is treated as a controller for that processing.",
+      rev: []
+    },
+    {
+      id: "a3f-03", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "Tavistock Clinics outsources its patient booking system to Orbit Cloud Ltd. Under data protection legislation such as the GDPR, which statement about Tavistock's responsibility is correct?",
+      options: [
+        "It passes all its legal duties to Orbit by signing the contract",
+        "It is responsible only if it chose the cheapest supplier offered",
+        "It has no duties once the data is stored outside its premises",
+        "It stays responsible and must use a processor giving guarantees"
+      ],
+      answer: 3,
+      wrong: { 0: "Outsourcing does not transfer the controller's responsibility.", 1: "Price is irrelevant; the duty is to choose a processor that gives sufficient guarantees.", 2: "The duties follow the data, wherever it is stored." },
+      why: "The controller remains accountable for processing done for it. It must use only processors that give sufficient guarantees of appropriate security, and bind them by a written contract setting out their duties.",
+      rev: []
+    },
+    {
+      id: "a3f-04", o: "a3f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is an organisational, rather than a technical, security measure for personal data?",
+      options: ["Encrypting laptops that hold customer data", "Training staff to spot phishing emails", "Installing a firewall on the office network", "Making daily backups to a remote server"],
+      answer: 1,
+      wrong: { 0: "Encryption is a technical measure built into the system.", 2: "A firewall is a technical control on the network.", 3: "Automated backups are a technical measure that lets data be restored." },
+      why: "Data protection law requires appropriate technical and organisational measures. Organisational measures concern people and procedures, such as training, policies and access rules; technical measures are built into systems.",
+      rev: []
+    },
+    {
+      id: "a3f-05", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "An employee of Halsey Insurance emails one customer's policy schedule to the wrong customer, who deletes it at once and confirms this. Halsey judges that the breach is unlikely to put anyone's rights at risk. Under data protection legislation such as the GDPR, what must Halsey still do?",
+      options: [
+        "Notify the supervisory authority within 72 hours",
+        "Tell every customer on its database about the error",
+        "Record the breach, its effects and the action taken",
+        "Dismiss the employee who sent the email in error"
+      ],
+      answer: 2,
+      wrong: { 0: "Notification is not required when a breach is unlikely to result in a risk to people's rights.", 1: "People must be told only when the risk to them is high, and then only those affected.", 3: "The law does not require dismissal; Halsey's own disciplinary rules decide this." },
+      why: "Controllers must document every personal data breach, with its facts, effects and remedial action, so that the regulator can check compliance, even when the breach need not be notified.",
+      rev: []
+    },
+    {
+      id: "a3f-06", o: "a3f", type: "mc", marks: 1, diff: 2,
+      stem: "Under data protection legislation such as the GDPR, within what time must an organisation normally act on a data subject's request to correct inaccurate data?",
+      options: ["Within 72 hours", "Within seven days", "Within six months", "Within one month"],
+      answer: 3,
+      wrong: { 0: "72 hours is the time limit for notifying the regulator of a breach.", 1: "Seven days is not the general time limit for requests.", 2: "Six months is too long; even with an extension the limit is three months." },
+      why: "Requests from data subjects must be answered without undue delay and within one month, which can be extended by two further months for complex or numerous requests, with the person told of the delay.",
+      rev: []
+    },
+    {
+      id: "a3f-07", o: "a3f", type: "mc", marks: 2, diff: 3,
+      stem: "Kerry, a clerk at Bellmont Council, looks up her neighbour's address and benefit records out of curiosity, with no work reason. Which statement is correct?",
+      options: [
+        "She breaches her employer's rules and, in some countries, may commit an offence",
+        "She is not responsible, because only the council as controller has legal duties",
+        "She does nothing wrong, because she is authorised to use the council's systems",
+        "She is responsible only if she goes on to publish the information she viewed"
+      ],
+      answer: 0,
+      wrong: { 1: "Staff must follow their employer's rules, and some laws make individuals liable for misusing data.", 2: "System access is given for work purposes; access with no work reason is not authorised.", 3: "Obtaining the data without a work reason is itself misuse, whether or not she discloses it." },
+      why: "Staff may use personal data only as their employer authorises, on a need-to-know basis. Misuse is a disciplinary matter, and some countries, such as the UK, make it an offence knowingly or recklessly to obtain personal data without the controller's consent.",
+      rev: []
+    },
+    {
+      id: "a3f-08", o: "a3f", type: "mr", marks: 2, diff: 2,
+      stem: "Under data protection legislation such as the GDPR, which TWO of the following are duties of a processor?",
+      options: [
+        "Deciding the purposes for which the data is used",
+        "Telling the controller of a breach without undue delay",
+        "Using sub-processors only with the controller's permission",
+        "Answering data subjects' requests in place of the controller",
+        "Choosing how long to keep the data after the contract ends"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "Deciding the purposes is what makes a party a controller.", 3: "Processors help the controller respond, but the duty to respond rests with the controller.", 4: "When the service ends the processor deletes or returns the data as the controller decides." },
+      why: "A processor acts on the controller's instructions: it must keep data secure, report breaches to the controller without undue delay and engage sub-processors only with the controller's authorisation.",
+      rev: []
+    },
+    {
+      id: "a3f-09", o: "a3f", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are examples of data protection by design and by default?",
+      options: [
+        "Setting new accounts to share the least data unless the user opts in",
+        "Collecting extra fields on a form in case they prove useful later",
+        "Building pseudonymisation into a new customer database from the start",
+        "Adding security controls only after a new system has gone live",
+        "Making customer profiles public until each customer hides them"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Collecting data just in case breaches data minimisation.", 3: "By design means building protection in from the start, not adding it later.", 4: "By default means the most privacy-friendly setting applies unless the person chooses otherwise." },
+      why: "By design means building data protection into systems and processes from the outset; by default means settings process and share the least data needed unless the person chooses otherwise.",
+      rev: []
+    },
+    {
+      id: "a3f-10", o: "a3f", type: "mr", marks: 2, diff: 3,
+      stem: "Under data protection legislation such as the GDPR, which THREE of the following can follow when an organisation breaks the law?",
+      options: [
+        "An administrative fine imposed by the supervisory authority",
+        "An order from the regulator to stop or limit its processing",
+        "Automatic removal of the company from the companies register",
+        "A claim for compensation by a data subject, including for distress",
+        "Imprisonment of the company itself as a separate legal person"
+      ],
+      answer: [0, 1, 3],
+      wrong: { 2: "Removal from the companies register is not a data protection sanction.", 4: "A company cannot be imprisoned; organisations face fines and orders." },
+      why: "Supervisory authorities can warn, reprimand, order compliance, limit or ban processing and impose fines. Data subjects can complain and claim compensation for material or non-material damage, such as distress, from the controller or processor.",
+      rev: []
+    },
+    {
+      id: "a3f-11", o: "a3f", type: "match", marks: 2, diff: 2,
+      stem: "Pelton Bank takes the following steps. Match each step to the legal duty it mainly meets under data protection legislation such as the GDPR.",
+      rows: [
+        "Keeping a written log of every breach, reported or not",
+        "Replying within a month to a customer's request for a copy of her data",
+        "Assessing the risks of a new fingerprint entry system before it is used",
+        "Locking archive rooms and limiting entry to named staff"
+      ],
+      cols: ["Impact assessment", "Security of processing", "Recording breaches", "Handling data subject rights"],
+      answer: [2, 3, 0, 1],
+      why: "Every breach must be documented; access requests must be answered within a month; high-risk processing such as biometrics needs a prior impact assessment; locks and restricted entry are organisational security measures.",
+      rev: []
+    },
+    {
+      id: "a3f-12", o: "a3f", type: "match", marks: 1, diff: 1,
+      stem: "Match each duty to the party that mainly holds it under data protection legislation such as the GDPR.",
+      rows: [
+        "Following the employer's data policy and reporting suspected breaches",
+        "Deciding why personal data is collected and how it is used",
+        "Processing data only on the documented instructions of a client"
+      ],
+      cols: ["Controller", "Processor", "Individual employee"],
+      answer: [2, 0, 1],
+      why: "Employees must follow the organisation's policies and report breaches; the controller decides the purposes and means of processing; a processor acts only on the controller's documented instructions.",
+      rev: []
     }
   ],
   mtq: [
@@ -762,6 +994,46 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a3-02", area: "a", o: ["a3a", "a3b", "a3d", "a3f"],
+      scenario: "Merrow Health Ltd runs private clinics in two regions of Varland, a federal country. Varland's national parliament has just raised the tax on private health services to push more patients towards state clinics, and one regional government has used powers given to it by the constitution to tighten clinic licensing rules in its region. Merrow stores its patients' records with Cloudline Ltd under a written contract. Last week Merrow learned from Cloudline that, because a Cloudline engineer had misconfigured a server, patients' medical histories had been readable by anyone with a web link for two days. Cloudline told Merrow as soon as it found the fault.",
+      items: [
+        {
+          id: "mtq-a3-02-1", type: "mc", marks: 1, diff: 1,
+          stem: "Which level of government made the new clinic licensing rules?",
+          options: ["A supra-national body", "The national legislature", "A regional government"],
+          answer: 2,
+          wrong: { 0: "No international body is involved; the rules apply in one region only.", 1: "The national parliament changed the tax, not the licensing rules." },
+          why: "In a federal country the constitution gives regional governments power to make law in certain areas, so rules such as licensing can differ from region to region.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-2", type: "mc", marks: 1, diff: 2,
+          stem: "The higher tax on private health services influences Merrow mainly through:",
+          options: ["A direct rule that bans an activity", "A price signal that changes costs", "Expropriation of private assets", "Deregulation of the health market"],
+          answer: 1,
+          wrong: { 0: "Private health care is not banned; it simply costs more.", 2: "No assets are taken into state ownership.", 3: "Deregulation removes rules; a new tax is not deregulation." },
+          why: "Taxes and subsidies are price signals: they change what is worth doing without forbidding anything, unlike direct rules such as bans, limits and licences.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-3", type: "mr", marks: 2, diff: 2,
+          stem: "Under data protection legislation such as the GDPR, which TWO statements about the exposed records are correct?",
+          options: [
+            "Merrow should notify the regulator within 72 hours of learning of it",
+            "Cloudline should have reported to the regulator instead of to Merrow",
+            "Merrow is not responsible, as Cloudline's engineer caused the fault",
+            "Patients should be told, as the exposure of health data is high risk",
+            "No breach occurred unless someone is proved to have read a record"
+          ],
+          answer: [0, 3],
+          wrong: { 1: "A processor's duty is to tell the controller without undue delay; the controller deals with the regulator.", 2: "The controller remains accountable for processing done on its behalf.", 4: "Leaving records open to anyone is an unauthorised disclosure, a breach whether or not anyone read them." },
+          why: "Merrow is the controller and Cloudline its processor. Exposed medical histories are special category data, so the risk is high: Merrow must notify the regulator within 72 hours of becoming aware and tell the patients affected.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };
