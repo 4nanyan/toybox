@@ -6,7 +6,7 @@
 .deck-dots button { width: 22px; height: 6px; border-radius: 3px; background: var(--surface-2); transition: background 0.2s, width 0.2s; }
 .deck-dots button.done { background: rgba(var(--c-rgb), 0.45); }
 .deck-dots button.on { background: var(--c); width: 34px; }
-.deck-track { flex: 1; min-height: 0; overflow: hidden; margin: 0 -16px; touch-action: pan-y; }
+.deck-track { flex: 1; min-height: 0; overflow: hidden; margin: 0 -16px; }
 .deck-rail { height: 100%; display: flex; will-change: transform; }
 .deck-track:focus-visible { outline: none; }
 .lc { flex: 0 0 100%; min-width: 0; height: 100%; padding: 0 16px; display: flex; }
