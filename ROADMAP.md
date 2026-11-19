@@ -148,6 +148,12 @@ targets, instant feedback). One shared file draws the shell: `shared/app.js` (`w
   difficulty picker, its words to learn, PLAY, the 1-minute mix); the set list of the pack's stages. The packs of a
   course are in a sheet ("the crate"), the settings in another. The lobby scrolls; the shared tab bar stays.
 
+**Pull to refresh (owner, 2026-11-20).** On every page with the tab bar (Today, Learn, Review, Me, course and level
+pages, the arcade lobby), pulling down at the top shows a circle that turns, then the page is fetched afresh past
+the service worker's kept copy, kept, and reloaded, so a new version shows without closing the app (shared/app.js
+`bindPull`, touch only; never on practice screens, `body.fit`). Me shows the build under the copyright line: the
+newest `?v=` among the files the page loaded.
+
 ## Fonts (2026-11-13): served by the site
 
 No page asks another site for a font (before, every page fetched a 12-240 kB stylesheet and font files from Google
