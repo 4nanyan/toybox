@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.3">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.3">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.4">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.4">
 </head>
 <body>
   <header class="bar">
@@ -26,10 +26,10 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.3"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.3"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.4"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.4"></script>
   <script src="../../../shared/cafe.js?v=2026-11-11.4"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.3"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.4"></script>
   <script src="../../../shared/app.js?v=2026-11-20.2"></script>
   <script>
   (() => {
@@ -127,6 +127,7 @@
           page.querySelectorAll('.po-row').forEach(x => { x.querySelector('.po-go').hidden = true; x.querySelector('.po-head').setAttribute('aria-expanded', 'false'); x.classList.remove('open'); });
           li.querySelector('.po-go').hidden = !open; li.querySelector('.po-head').setAttribute('aria-expanded', String(open)); li.classList.toggle('open', open);
           opened = open ? o.id : '';
+          A.sound.ui();
         };
         li.querySelector('[data-act="lesson"]').onclick = () => { begin(o); showLesson(o, !done.includes(o.id)); };
         li.querySelector('[data-act="questions"]').onclick = () => { begin(o); ask(); };
