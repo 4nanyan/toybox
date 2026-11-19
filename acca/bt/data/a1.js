@@ -761,7 +761,7 @@
     {
       id: "a1e-01", o: "a1e", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a feature of a limited company but not of a sole trader?",
-      options: ["The owner may take on paid employees to help", "The business can borrow money from a bank", "The business is a legal person in its own right", "The business may trade under a name it chooses"],
+      options: ["The owner may take on paid employees to help", "The business can borrow money from a bank", "The business is a legal person in its own right", "The business may trade under a name of its own choosing"],
       answer: 2,
       wrong: { 0: "Sole traders can employ staff; 'sole' refers to ownership, not to the size of the workforce.", 1: "Sole traders often borrow from banks, though they are personally liable for the loan.", 3: "A sole trader may trade under a business name other than their own." },
       why: "Incorporation creates a separate legal person that owns assets, makes contracts and owes its own debts. A sole trader's business has no legal existence apart from its owner.",
