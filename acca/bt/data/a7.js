@@ -44,6 +44,7 @@
         "**Delayering** removes one or more levels of management. Information systems make it possible because data that middle managers once collected and passed on is now available directly. Effects: wider spans of control, faster decisions and communication, lower costs, but heavier workloads and fewer promotion steps.",
         "**Downsizing** cuts the total number of employees to reduce costs. Risks: loss of skills and knowledge, lower morale and trust among those who remain (survivor syndrome), and redundancy costs.",
         "**Outsourcing** contracts an outside provider to do an activity once done in-house (payroll, IT support, cleaning). Benefits: specialist skills, lower or more flexible cost (fixed staff costs can become fees that vary with use), focus on core activities. Risks: loss of control over quality, dependence on the supplier, loss of in-house expertise, confidentiality risk. **Offshoring** moves the activity abroad.",
+        "Tell the three apart by what is cut: **downsizing** cuts the number of people across the organisation; **delayering** cuts levels of management, so the hierarchy gets flatter; **outsourcing** moves an activity to another firm, so the people doing it no longer work for the organisation. One change can involve more than one, but each question turns on which of these the scenario describes.",
         "Together these changes tend to produce flatter, leaner and more flexible organisations, with a smaller core of staff and more work bought in.",
         "These are responses to technology and cost pressure, not cures: each saves cost but can harm quality, morale or control if badly managed."
       ],
@@ -67,13 +68,14 @@
       traps: [
         "Thinking delayering narrows spans of control: removing a level means each remaining manager has more people reporting to them.",
         "Treating outsourcing as removing the need to manage the activity: the firm must still manage the contract and the supplier.",
-        "Assuming automation only destroys jobs: it also changes remaining jobs and creates new ones."
+        "Assuming automation only destroys jobs: it also changes remaining jobs and creates new ones.",
+        "Calling every job cut delayering: closing branches and cutting staff across the business is downsizing; delayering is only when a level of the hierarchy is removed."
       ]
     },
     a7c: {
       points: [
         "**Automation of routine processing**: accounting software, bank feeds, scanning of invoices, automatic matching and reconciliations, and **robotic process automation (RPA)** (software robots that follow rules to do repetitive tasks) now do much of the data entry and bookkeeping once done by hand, faster and with fewer errors.",
-        "**Artificial intelligence** goes further: it can flag unusual transactions, suggest how to code items and help forecast. It supports judgement rather than replacing it: the accountant still decides what the figures mean and what to do.",
+        "**Artificial intelligence** goes further: it automates rule-based work (coding invoices, matching items, answering routine queries) and supports data-driven decisions by flagging unusual transactions and producing forecasts. It supports judgement rather than replacing it: people still decide what the figures mean, set long-term strategy and answer for the ethics. AI also raises the need for specialist programmers, data scientists and staff who can check its output.",
         "The role moves **from record keeping to analysis**: less time recording what happened, more time explaining why and advising on what to do next. **Business partnering** means finance staff work alongside managers (sales, operations, the board) to support pricing, investment and performance decisions.",
         "**Real-time reporting**: cloud accounting and integrated systems keep figures up to date, so managers can see sales, costs and cash on a dashboard at any time. Month-end closing is faster, and reporting becomes continuous rather than once a month.",
         "**Data analytics** turns large amounts of data into insight. Four common types: **descriptive** (what happened), **diagnostic** (why it happened), **predictive** (what is likely to happen) and **prescriptive** (what we should do). Auditors can test whole populations of transactions instead of samples.",
@@ -104,7 +106,8 @@
         "Thinking technology makes accountants unnecessary: it removes routine work but increases the need for analysis, judgement and advice.",
         "Trusting automated output without checks: a wrong rule or bad input data produces the same error many times.",
         "Thinking IT skills are enough: accountants also need to communicate results and understand the business.",
-        "Treating CPD as a one-off course after qualifying: it continues every year of a professional career."
+        "Treating CPD as a one-off course after qualifying: it continues every year of a professional career.",
+        "Thinking AI sets long-term strategy or takes final decisions: it automates rule-based work and supports data-driven decisions, while strategy, judgement and ethics stay with people. It also creates demand for specialist programmers and data staff."
       ]
     }
   },
@@ -112,11 +115,11 @@
     {
       id: "a7a-01", o: "a7a", type: "mc", marks: 1, diff: 1,
       stem: "What is meant by disintermediation?",
-      options: ["Removing levels of management from a hierarchy", "Cutting out intermediaries to sell direct to customers", "Contracting an outside firm to handle distribution", "Adding a new online agent between the producer and the customer"],
+      options: ["Removing levels of management from a hierarchy", "Cutting out intermediaries to sell direct to customers", "Adding a new online agent between the producer and the customer"],
       answer: 1,
-      wrong: { 0: "That is delayering.", 2: "That is outsourcing.", 3: "That is reintermediation." },
+      wrong: { 0: "That is delayering.", 2: "That is reintermediation." },
       why: "Disintermediation cuts out the middlemen, for example a producer selling online direct to customers instead of through wholesalers or agents.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7a-02", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -130,20 +133,20 @@
     {
       id: "a7a-03", o: "a7a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is an example of technology changing a process rather than a product?",
-      options: ["A bakery using software-run ovens to cut baking time", "A watchmaker launching a smart watch with health tracking", "A kettle maker adding app control to its kettles", "A magazine releasing a digital edition for tablets"],
+      options: ["A bakery using software-run ovens to cut baking time", "A watchmaker launching a smart watch with health tracking", "A kettle maker adding app control to its kettles"],
       answer: 0,
-      wrong: { 1: "The smart watch is a new product.", 2: "App control changes what the customer buys: a product change.", 3: "A digital edition is a new form of the product." },
+      wrong: { 1: "The smart watch is a new product.", 2: "App control changes what the customer buys: a product change." },
       why: "A process is how the work is done. Software-controlled ovens change how bread is made, while the bread sold stays the same.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7a-04", o: "a7a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a disadvantage of e-commerce for a seller?",
-      options: ["It can take orders 24 hours a day", "It can reach new customers in other countries and regions", "Buyers can compare its prices with rivals' at once", "It collects data on how customers buy"],
-      answer: 2,
-      wrong: { 0: "Trading round the clock is a benefit.", 1: "A wider market is a benefit.", 3: "Customer data helps personalise offers, so it is a benefit." },
+      options: ["It can take orders 24 hours a day", "Buyers can compare its prices with rivals' at once", "It collects data on how customers buy"],
+      answer: 1,
+      wrong: { 0: "Trading round the clock is a benefit.", 2: "Customer data helps personalise offers, so it is a benefit." },
       why: "Online, buyers see rivals' prices at once, so price transparency increases competition and can squeeze the seller's margins.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7a-05", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -165,12 +168,12 @@
     },
     {
       id: "a7a-07", o: "a7a", type: "mc", marks: 1, diff: 2,
-      stem: "A website lets private individuals sell their used furniture to other private individuals. What type of e-commerce is this?",
-      options: ["Business to business (B2B)", "Business to consumer (B2C)", "Consumer to consumer (C2C)", "Business to government (B2G)"],
-      answer: 2,
-      wrong: { 0: "Neither party is a business.", 1: "The sellers are private individuals, not businesses.", 3: "No government body is buying." },
+      stem: "A website on which private individuals sell their used furniture to other private individuals is an example of ________ e-commerce.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["consumer to consumer (C2C)", "business to consumer (B2C)", "business to business (B2B)"],
+      answer: 0,
+      wrong: { 1: "The sellers are private individuals, not businesses.", 2: "Neither party to the sale is a business." },
       why: "When both buyer and seller are private individuals the trade is consumer to consumer, even though a platform business runs the website.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7a-08", o: "a7a", type: "mr", marks: 2, diff: 2,
@@ -192,12 +195,12 @@
     },
     {
       id: "a7a-10", o: "a7a", type: "mr", marks: 1, diff: 1,
-      stem: "Which THREE of the following are examples of digital business models?",
-      options: ["A streaming service charging a monthly fee for unlimited viewing", "A market stall selling fruit for cash", "A free app that charges for extra features", "A factory making furniture for department stores", "A website matching freelance designers with clients for a commission"],
-      answer: [0, 2, 4],
-      wrong: { 1: "A cash market stall uses no digital model.", 3: "Making goods for stores is a traditional manufacturing model." },
-      why: "Streaming subscriptions, freemium apps and online marketplaces that take a commission are all ways of earning revenue built on digital technology.",
-      rev: ["solve", "fact"]
+      stem: "Which TWO of the following are examples of digital business models?",
+      options: ["A streaming service charging a monthly fee for unlimited viewing", "A market stall selling fruit for cash", "A free app that charges for extra features"],
+      answer: [0, 2],
+      wrong: { 1: "A cash market stall uses no digital model." },
+      why: "A streaming subscription and a freemium app are both ways of earning revenue built on digital technology.",
+      rev: []
     },
     {
       id: "a7a-11", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -218,22 +221,49 @@
       rev: ["solve", "fact"]
     },
     {
+      id: "a7a-13", o: "a7a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about e-commerce and information systems true or false?",
+      rows: ["E-commerce usually lowers barriers to entry in retailing", "Selling online makes it harder for buyers to compare prices", "An integrated (ERP) system lets data entered once be seen by every department", "Disintermediation adds new online agents between producer and customer"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Selling online needs no shops, so entry is easier, and buyers compare prices at once. An ERP system shares one database across departments. Adding new online agents is reintermediation, not disintermediation.",
+      rev: []
+    },
+    {
+      id: "a7a-14", o: "a7a", type: "mc", marks: 2, diff: 2,
+      stem: "Olu manages purchasing at Denholm Engineering, which has just installed an integrated (ERP) system. He makes two claims:\n1. Each purchase order is now entered once and seen at the same time by stores, production and finance.\n2. Because every department shares one database, controls over who can change the data are no longer needed.\nWhich of his claims is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Claim 1 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 2 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 1 is correct: that is the main way an ERP system changes the process." },
+      why: "An integrated system holds one shared database, so data is entered once and every department sees the same figures. One error or misuse then reaches everyone, so access controls still matter.",
+      rev: []
+    },
+    {
+      id: "a7a-15", o: "a7a", type: "mc", marks: 1, diff: 1,
+      stem: "A business model in which a basic service is free and customers pay for extra features is known as ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["freemium", "subscription", "pay-per-use"],
+      answer: 0,
+      wrong: { 1: "A subscription charges a regular fee for access from the start.", 2: "Pay-per-use charges each time the service is used." },
+      why: "Freemium gives the basic service away to attract many users and earns revenue from the minority who pay for extras.",
+      rev: []
+    },
+    {
       id: "a7b-01", o: "a7b", type: "mc", marks: 1, diff: 1,
       stem: "What does delayering mean?",
-      options: ["Cutting the total number of staff in all departments", "Removing one or more levels of management", "Moving an activity to a supplier in another country", "Replacing staff with machines on a production line"],
+      options: ["Cutting the total number of staff in all departments", "Removing one or more levels of management", "Moving an activity to a supplier in another country"],
       answer: 1,
-      wrong: { 0: "That is downsizing.", 2: "That is offshoring.", 3: "That is automation." },
+      wrong: { 0: "That is downsizing.", 2: "That is offshoring." },
       why: "Delayering removes levels from the hierarchy, giving a flatter structure with wider spans of control.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-02", o: "a7b", type: "mc", marks: 1, diff: 1,
-      stem: "What does outsourcing mean?",
-      options: ["Paying an outside firm to do work once done in-house", "Allowing staff to work from home using the internet and video calls", "Removing a level of supervisors from the structure", "Selling direct to customers without intermediaries"],
+      stem: "Paying an outside firm to carry out an activity that was once done in-house is known as ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["outsourcing", "downsizing", "delayering"],
       answer: 0,
-      wrong: { 1: "That is remote working.", 2: "That is delayering.", 3: "That is disintermediation." },
+      wrong: { 1: "Downsizing cuts the total number of employees; no outside firm is needed.", 2: "Delayering removes levels of management." },
       why: "Outsourcing hands an activity, such as payroll or IT support, to an external provider under a contract.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-03", o: "a7b", type: "mc", marks: 2, diff: 2,
@@ -256,11 +286,11 @@
     {
       id: "a7b-05", o: "a7b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a common risk of downsizing?",
-      options: ["Higher fixed staff costs", "More levels in the hierarchy", "Lower morale among the staff who remain", "A fall in redundancy costs"],
-      answer: 2,
-      wrong: { 0: "Downsizing reduces staff costs.", 1: "Cutting staff does not add levels.", 3: "Downsizing creates redundancy costs; it does not reduce them." },
+      options: ["Higher fixed staff costs", "Lower morale among the staff who remain", "A fall in redundancy costs"],
+      answer: 1,
+      wrong: { 0: "Downsizing reduces staff costs.", 2: "Downsizing creates redundancy costs; it does not reduce them." },
       why: "Staff who survive job cuts often feel insecure and overloaded (survivor syndrome), which lowers morale and commitment.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
@@ -274,11 +304,11 @@
     {
       id: "a7b-07", o: "a7b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is an advantage for an employer of allowing staff to work remotely?",
-      options: ["Staff are easier to supervise in person", "Informal knowledge sharing between colleagues becomes stronger", "Data on home networks becomes more secure", "It can recruit staff from a much wider area"],
-      answer: 3,
-      wrong: { 0: "Supervision is harder when staff are not on site.", 1: "Informal sharing tends to weaken without a shared workplace.", 2: "Home networks usually add security risk." },
+      options: ["Staff are easier to supervise in person", "Informal knowledge sharing between colleagues becomes stronger", "It can recruit staff from a much wider area"],
+      answer: 2,
+      wrong: { 0: "Supervision is harder when staff are not on site.", 1: "Informal sharing tends to weaken without a shared workplace." },
       why: "Remote working removes the need for staff to live near the office, so the employer can draw on a much wider talent pool and save office costs.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-08", o: "a7b", type: "mr", marks: 2, diff: 2,
@@ -301,11 +331,11 @@
     {
       id: "a7b-10", o: "a7b", type: "mr", marks: 1, diff: 1,
       stem: "Which TWO of the following describe the gig economy?",
-      options: ["Work arranged task by task through online platforms", "Workers are guaranteed a fixed number of hours each week", "Workers are often self-employed rather than employees", "Workers usually receive a company pension and sick pay"],
+      options: ["Work arranged task by task through online platforms", "Workers are guaranteed a fixed number of hours each week", "Workers are often self-employed rather than employees"],
       answer: [0, 2],
-      wrong: { 1: "Gig work is flexible and has no guaranteed hours.", 3: "Self-employed gig workers usually lack employee benefits." },
+      wrong: { 1: "Gig work is flexible and has no guaranteed hours." },
       why: "In the gig economy digital platforms match self-employed workers to single tasks, giving flexibility but little security or benefits.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a7b-11", o: "a7b", type: "match", marks: 1, diff: 1,
@@ -326,20 +356,56 @@
       rev: ["solve", "fact"]
     },
     {
+      id: "a7b-13", o: "a7b", type: "match", marks: 2, diff: 3,
+      stem: "Match each change to the term that best describes it.",
+      rows: ["Larkfield Bank closes 40 branches and makes 600 staff redundant across the business", "Corvin Foods removes its area managers, so store managers report straight to regional directors", "Halden Council pays a specialist firm to run its refuse collection, and its own crews transfer to that firm", "Pryor Insurance's new claims system lets team leaders report to the head of claims, so the supervisor grade is removed"],
+      cols: ["Downsizing", "Delayering", "Outsourcing"],
+      answer: [0, 1, 2, 1],
+      why: "Cutting staff numbers across the business is downsizing. Removing a level of the hierarchy (area managers, supervisors) is delayering. Handing an activity and its staff to another firm is outsourcing.",
+      rev: []
+    },
+    {
+      id: "a7b-14", o: "a7b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about changes in organisation structure true or false?",
+      rows: ["Delayering widens the spans of control of the managers who remain", "Downsizing removes a level of management but keeps total staff numbers the same", "Once an activity is outsourced, the firm no longer needs to manage it", "Information systems can take over the reporting role of middle managers"],
+      cols: ["True", "False"],
+      answer: [0, 1, 1, 0],
+      why: "With a level gone, each remaining manager has more staff. Downsizing cuts total staff numbers, and an outsourced activity still needs its contract and supplier managed. Systems that report directly make delayering possible.",
+      rev: []
+    },
+    {
+      id: "a7b-15", o: "a7b", type: "mc", marks: 2, diff: 2,
+      stem: "Rhian, operations director of Calloway Couriers, plans to outsource the maintenance of its vans to a specialist garage. She lists two risks:\n1. Calloway may lose direct control over the quality and timing of repairs.\n2. Calloway will lose access to specialist maintenance skills.\nWhich of these is/are risks of outsourcing?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: outsourcing gives access to the specialist's skills.", 2: "Only statement 1 is a risk; gaining specialist skills is a benefit.", 3: "Statement 1 is a real risk: the garage, not Calloway, manages the work." },
+      why: "Outsourcing brings in a specialist's skills, but the firm loses direct control over quality and timing and comes to depend on the supplier.",
+      rev: []
+    },
+    {
+      id: "a7b-16", o: "a7b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT usually a benefit of outsourcing?",
+      options: ["Access to a provider's specialist skills", "Fixed staff costs turned into fees that vary with use", "Greater direct control over how the work is done"],
+      answer: 2,
+      wrong: { 0: "Specialist skills are a main reason to outsource.", 1: "Turning fixed costs into variable fees is a common benefit." },
+      why: "Outsourcing hands the work to another firm, so the organisation loses direct control over it. Specialist skills and more flexible costs are benefits.",
+      rev: []
+    },
+    {
       id: "a7c-01", o: "a7c", type: "mc", marks: 1, diff: 1,
       stem: "Which finance task is most suitable for automation?",
-      options: ["Matching supplier invoices to purchase orders", "Advising the board on a planned acquisition", "Judging the value of a disputed legal claim", "Explaining a budget overspend to a sales manager"],
+      options: ["Matching supplier invoices to purchase orders", "Advising the board on a planned acquisition", "Explaining a budget overspend to a sales manager"],
       answer: 0,
-      wrong: { 1: "Advice on an acquisition needs judgement and business understanding.", 2: "Valuing a disputed claim is an estimate needing professional judgement.", 3: "Explaining results to a manager is communication, not routine processing." },
+      wrong: { 1: "Advice on an acquisition needs judgement and business understanding.", 2: "Explaining results to a manager is communication, not routine processing." },
       why: "Matching documents is routine, high-volume and rule-based, so software or robotic process automation can do it faster and with fewer errors than people.",
       rev: []
     },
     {
       id: "a7c-02", o: "a7c", type: "mc", marks: 1, diff: 1,
-      stem: "What is meant by business partnering in a finance function?",
-      options: ["Two firms sharing the cost of one ledger system", "Handing the finance work to an outside partner firm", "Finance staff working with managers on decisions", "Accountants taking an ownership share in the firm"],
-      answer: 2,
-      wrong: { 0: "Sharing a system is a cost arrangement, not a change in the accountant's role.", 1: "Handing work to an outside firm is outsourcing.", 3: "Business partnering is about working relationships, not ownership." },
+      stem: "When finance staff work alongside operational managers to help them plan and make decisions, this is known as ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["business partnering", "outsourcing", "shared services"],
+      answer: 0,
+      wrong: { 1: "Outsourcing hands finance work to an outside firm.", 2: "A shared service centre carries out routine processing for several parts of a group; it is not a way of advising managers." },
       why: "Business partnering means accountants work alongside operational managers, using financial insight to help them plan, decide and improve performance.",
       rev: []
     },
@@ -363,10 +429,10 @@
     },
     {
       id: "a7c-05", o: "a7c", type: "mc", marks: 1, diff: 2,
-      stem: "A finance team uses past sales and weather data to estimate demand for next month. Which type of data analytics is this?",
-      options: ["Predictive analytics", "Descriptive analytics", "Diagnostic analytics", "Prescriptive analytics"],
+      stem: "Using past sales and weather data to estimate next month's demand is an example of ________ analytics.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["predictive", "descriptive", "prescriptive"],
       answer: 0,
-      wrong: { 1: "Descriptive analytics reports what has already happened.", 2: "Diagnostic analytics explains why something happened.", 3: "Prescriptive analytics recommends what action to take." },
+      wrong: { 1: "Descriptive analytics reports what has already happened.", 2: "Prescriptive analytics recommends what action to take." },
       why: "Using past data to estimate what is likely to happen in future is predictive analytics.",
       rev: []
     },
@@ -382,9 +448,9 @@
     {
       id: "a7c-07", o: "a7c", type: "mc", marks: 1, diff: 2,
       stem: "Why does continuing professional development (CPD) matter more as technology advances?",
-      options: ["It replaces the need for professional exams", "It is required only in the first year after qualifying", "It lets a firm avoid buying new systems", "It keeps skills current as tools and roles change"],
-      answer: 3,
-      wrong: { 0: "CPD builds on qualification; it does not replace it.", 1: "CPD continues throughout a professional career.", 2: "CPD is about people's skills, not a substitute for systems." },
+      options: ["It replaces the need for professional exams", "It is required only in the first year after qualifying", "It keeps skills current as tools and roles change"],
+      answer: 2,
+      wrong: { 0: "CPD builds on qualification; it does not replace it.", 1: "CPD continues throughout a professional career." },
       why: "Technology changes the tools and the work quickly, so accountants must keep learning to stay competent. Professional bodies require CPD every year.",
       rev: []
     },
@@ -408,15 +474,15 @@
     },
     {
       id: "a7c-10", o: "a7c", type: "mr", marks: 1, diff: 1,
-      stem: "Which THREE skill areas grow in importance for accountants as technology advances?",
-      options: ["Fast manual bookkeeping", "Data analysis and visualisation", "Copying figures between ledgers", "Communicating with non-finance staff", "Using IT systems and software"],
-      answer: [1, 3, 4],
-      wrong: { 0: "Manual bookkeeping is the work automation replaces.", 2: "Systems pass figures between ledgers automatically." },
-      why: "Accountants now need IT and data skills to use systems and analytics, and communication skills to turn the results into advice managers can use.",
+      stem: "Which TWO skill areas grow in importance for accountants as technology advances?",
+      options: ["Fast manual bookkeeping", "Data analysis and visualisation", "Communicating with non-finance staff"],
+      answer: [1, 2],
+      wrong: { 0: "Manual bookkeeping is the work automation replaces." },
+      why: "Accountants now need data skills to use analytics, and communication skills to turn the results into advice managers can use.",
       rev: []
     },
     {
-      id: "a7c-11", o: "a7c", type: "match", marks: 1, diff: 2,
+      id: "a7c-11", o: "a7c", type: "match", marks: 2, diff: 2,
       stem: "Match each finance activity to the kind of work it is.",
       rows: ["Posting bank transactions to the ledger", "Helping a sales director price a new product", "Reconciling the bank account each month", "Building a forecast to test a new investment"],
       cols: ["Routine processing", "Analysis and partnering"],
@@ -432,6 +498,51 @@
       answer: [2, 0, 3, 1],
       why: "Descriptive analytics reports what happened, diagnostic explains why, predictive estimates what will happen, and prescriptive recommends what to do.",
       rev: []
+    },
+    {
+      id: "a7c-13", o: "a7c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about artificial intelligence (AI) in the finance function true or false?",
+      rows: ["AI can automate high-volume, rule-based tasks such as coding invoices", "AI can support data-driven decisions by spotting patterns and making forecasts", "AI increases the need for specialist programmers and data staff", "AI can be left to set the organisation's long-term strategy"],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 1],
+      why: "AI automates rule-based work and supports decisions with patterns and forecasts, and it needs specialists to build, run and check it. Long-term strategy needs judgement and accountability, which stay with people.",
+      rev: []
+    },
+    {
+      id: "a7c-14", o: "a7c", type: "mc", marks: 2, diff: 2,
+      stem: "Marta, finance director of Kellbrook Retail, is introducing an AI tool. She tells the board:\n1. The tool will take over routine, rule-based work such as matching payments to invoices.\n2. Once it is running, the tool can decide the company's long-term strategy, so the board will need less advice from finance.\nWhich of her statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 1 is correct: matching payments is rule-based work AI handles well.", 2: "Statement 2 is wrong: AI supports decisions but does not set strategy.", 3: "Statement 1 is correct: automating rule-based work is a main use of AI." },
+      why: "AI automates rule-based processing and supports data-driven decisions. It does not set long-term strategy: the board decides, and finance advice built on AI output matters more, not less.",
+      rev: []
+    },
+    {
+      id: "a7c-15", o: "a7c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following tasks is LEAST suitable to hand over to an AI system?",
+      options: ["Flagging unusual transactions for review", "Forecasting next month's sales from past data", "Choosing which markets to enter over the next ten years"],
+      answer: 2,
+      wrong: { 0: "Spotting unusual patterns in large data sets is a strength of AI.", 1: "Forecasting from past data is a data-driven task AI supports well." },
+      why: "Long-term strategic choices need judgement, values and accountability, so they stay with the board. AI is suited to rule-based and data-driven tasks such as flagging and forecasting.",
+      rev: []
+    },
+    {
+      id: "a7c-16", o: "a7c", type: "mc", marks: 1, diff: 1,
+      stem: "As AI and automation spread through finance functions, the demand for staff with specialist programming and data skills is most likely to ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["rise", "fall", "stay the same"],
+      answer: 0,
+      wrong: { 1: "Automation cuts routine processing roles, but someone must build, run and check the systems.", 2: "New systems create new technical roles, so demand changes." },
+      why: "AI removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
+      rev: []
+    },
+    {
+      id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2, off: true,
+      stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
+      options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "It has to buy and maintain new payroll software"],
+      answer: 2,
+      wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The specialist firm runs payroll on its own systems." },
+      why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -449,25 +560,16 @@
           rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a7-01-2", type: "mc", marks: 1, diff: 2,
-          stem: "Now that the shift supervisors have gone, what is the most likely effect on the operations director?",
-          options: ["The director's span of control narrows", "The director's span of control widens", "The number of management levels rises", "Team leaders lose all their staff"],
-          answer: 1,
-          wrong: { 0: "Team leaders now report to the director, so the director has more direct reports.", 2: "A level has been removed, not added.", 3: "Team leaders still lead their teams." },
-          why: "With the supervisor layer removed, team leaders report straight to the operations director, whose span of control therefore widens.",
-          rev: ["solve", "fact"]
-        },
-        {
-          id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2,
-          stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
-          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "It has to buy and maintain new payroll software"],
-          answer: 2,
-          wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The specialist firm runs payroll on its own systems." },
-          why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",
-          rev: ["solve", "fact"]
+          id: "mtq-a7-01-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following are the most likely effects of the changes at Brightwell?",
+          options: ["The operations director's span of control widens", "Brightwell relies on the payroll firm and has less direct control", "The operations director's span of control narrows", "Brightwell must employ more payroll staff itself", "Freight agents arrange a larger share of its work"],
+          answer: [0, 1],
+          wrong: { 2: "Team leaders now report to the director, so the director has more direct reports.", 3: "The specialist firm employs the payroll staff.", 4: "Shops now book directly, so the agents arrange less of its work." },
+          why: "Removing the supervisor layer makes team leaders report straight to the director, widening the span of control. Outsourcing payroll brings dependence on the provider and less direct control.",
+          rev: []
         }
       ],
-      rev: ["solve", "fact"]
+      rev: []
     }
   ]
 };
