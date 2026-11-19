@@ -137,12 +137,12 @@
     },
     {
       id: "a6a-04", o: "a6a", type: "mc", marks: 2, diff: 2,
-      stem: "Brackwater Foods makes ready meals. Market research shows that shoppers increasingly read labels and avoid products high in sugar and salt. Which response most directly addresses this trend?",
+      stem: "Grace is marketing director of Brackwater Foods, which makes ready meals. Her research shows that shoppers increasingly read the labels on ready meals and avoid products high in sugar and salt, while sales of Brackwater's sweetest dishes have fallen for two years. Which response most directly addresses this trend?",
       options: ["Cut prices across its whole range of meals by ten per cent", "Move production to a country with lower wages", "Give more shelf space to its dessert range", "Cut sugar and salt in its meals and label them clearly"],
       answer: 3,
       wrong: { 0: "A price cut does not answer a concern about what is in the food.", 1: "Lower production costs do not address health concerns.", 2: "Promoting sweet products runs against the trend." },
       why: "Growing health awareness is a social trend. Changing the recipes and labelling clearly matches the product to what customers now value.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-05", o: "a6a", type: "mc", marks: 1, diff: 2,
@@ -155,12 +155,12 @@
     },
     {
       id: "a6a-06", o: "a6a", type: "mc", marks: 2, diff: 3,
-      stem: "A manager asks how a social trend differs from a demographic change. Which answer is correct?",
-      options: ["A social trend affects demand, while demographic change affects only the supply of labour", "A social trend changes quickly, while demographic change is too slow to matter to a business", "A social trend concerns one group, while demographic change concerns everyone", "A social trend is about how people live; demographic change is about the population itself"],
-      answer: 3,
-      wrong: { 0: "Both can affect demand and labour supply.", 1: "Demographic change is often slow but has large effects on demand and labour.", 2: "Either can affect one group or the whole society." },
-      why: "Social trends are about how people think and live (values, tastes, lifestyles). Demographic change is about the population itself: age, births, deaths, migration and location.",
-      rev: ["solve", "fact"]
+      stem: "Consider the following statements:\n1. A social trend concerns how people think and live, such as their values, tastes and lifestyles.\n2. Demographic change affects the supply of labour but has no effect on demand.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 1 is correct: social trends are about values, tastes and lifestyles.", 2: "Statement 2 is wrong: demographic change shifts demand too, for example for healthcare as a population ages.", 3: "Statement 1 is correct: it describes what a social trend is." },
+      why: "Social trends are about how people think and live. Demographic change is about the population itself, and it changes demand (healthcare, schools, housing) as well as the supply of labour.",
+      rev: []
     },
     {
       id: "a6a-07", o: "a6a", type: "mc", marks: 1, diff: 2,
@@ -172,22 +172,22 @@
       rev: []
     },
     {
-      id: "a6a-08", o: "a6a", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are social or cultural trends rather than demographic changes?",
-      options: ["Growing concern about plastic waste", "A fall in the birth rate", "A rise in average life expectancy", "A growing preference for buying second-hand clothes"],
-      answer: [0, 3],
-      wrong: { 1: "The birth rate is a measure of the population: a demographic change.", 2: "Life expectancy describes the population's age structure: a demographic change." },
-      why: "Concern about waste and a taste for second-hand goods are attitudes and lifestyles, so they are social trends. Birth rates and life expectancy are demographic measures.",
-      rev: ["solve", "fact"]
+      id: "a6a-08", o: "a6a", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a social or cultural trend rather than a demographic change?",
+      rows: ["Growing concern about plastic waste", "A fall in the birth rate", "A rise in average life expectancy", "A growing preference for buying second-hand clothes"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 1, 0],
+      why: "Concern about waste and a taste for second-hand goods are attitudes and lifestyles, so they are social trends. Birth rates and life expectancy are measures of the population: demographic change.",
+      rev: []
     },
     {
       id: "a6a-09", o: "a6a", type: "mr", marks: 2, diff: 3,
-      stem: "Pelliton Cosmetics finds that its customers now share product reviews widely on social media and expect brands to state clearly whether they test on animals. Which TWO effects on Pelliton are most likely?",
+      stem: "Pelliton Cosmetics sells skin creams online. Its brand manager, Daniel, finds that customers now share product reviews widely on social media and expect brands to state clearly whether they test on animals. A rival recently lost sales after a post about its testing spread online. Which TWO effects on Pelliton are most likely?",
       options: ["Greater reputational risk if its practices fall short of customer values", "A sharp fall in the number of people available to work for it", "A need to publish clear information on how its products are made", "A legal duty to stop selling in markets where reviews are poor"],
       answer: [0, 2],
       wrong: { 1: "Customer values do not change the size of the labour pool.", 3: "Poor reviews create no legal duty to leave a market." },
       why: "Ethical expectations and fast-spreading reviews raise reputational risk and push the firm to be open about how it makes its products. Both are effects of a social trend.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-10", o: "a6a", type: "mr", marks: 1, diff: 2,
@@ -299,21 +299,21 @@
     },
     {
       id: "a6b-07", o: "a6b", type: "mc", marks: 2, diff: 3,
-      stem: "Halberg Engineering is short of skilled technicians because many long-serving staff are reaching retirement age. Which action most directly protects its labour supply?",
+      stem: "Halberg Engineering is short of skilled technicians. Its HR director, Anika, reports that a third of the technicians will reach retirement age within five years and that few school leavers in the area now apply for apprenticeships. Which action most directly protects Halberg's labour supply?",
       options: ["Offer phased retirement and part-time roles to older staff", "Set a minimum age of 30 for all new technicians", "Move all its recruitment to regions with the most retired people", "Reduce the number of apprentices it takes on"],
       answer: 0,
       wrong: { 1: "A minimum age shuts out younger applicants and shrinks the pool.", 2: "Regions with many retired people have fewer people of working age.", 3: "Fewer apprentices means fewer future technicians." },
       why: "With an ageing workforce, keeping older staff for longer through flexible roles directly retains skills and labour that would otherwise leave.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
-      id: "a6b-08", o: "a6b", type: "mr", marks: 2, diff: 2,
-      stem: "A country's birth rate has fallen steadily for twenty years. Which TWO effects on businesses are most likely?",
-      options: ["Fewer young people entering the labour market", "Rising demand for nursery places", "Lower demand for baby products and school places", "A larger pool of school leavers to recruit from"],
-      answer: [0, 2],
-      wrong: { 1: "Fewer births mean fewer young children needing nursery places.", 3: "Fewer births lead to fewer school leavers later on." },
-      why: "Fewer births mean fewer children now, so less demand for baby goods and schools, and fewer young workers later, so a smaller supply of new recruits.",
-      rev: ["solve", "fact"]
+      id: "a6b-08", o: "a6b", type: "match", marks: 2, diff: 2,
+      stem: "A country's birth rate has fallen steadily for twenty years. Is each of the following a likely effect on businesses there?",
+      rows: ["Fewer young people entering the labour market", "Rising demand for nursery places", "Lower demand for baby products and school places", "A larger pool of school leavers to recruit from"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Fewer births mean fewer children now, so less demand for nursery places, baby goods and schools, and fewer young workers later, so a smaller pool of new recruits.",
+      rev: []
     },
     {
       id: "a6b-09", o: "a6b", type: "mr", marks: 1, diff: 2,
@@ -398,7 +398,7 @@
     },
     {
       id: "a6c-03", o: "a6c", type: "mc", marks: 2, diff: 2,
-      stem: "Brightwell Health runs hospitals in the made-up country of Kelvara and cannot fill hundreds of nursing posts this year. Which government measure would help Brightwell soonest?",
+      stem: "Brightwell Health runs hospitals in the made-up country of Kelvara. Its chief executive, Joseph, tells the health minister that hundreds of nursing posts are empty this year and that patients are waiting longer as a result. Which government measure would help Brightwell soonest?",
       options: ["A larger cash payment for each new baby", "A higher school leaving age for teenagers", "A skilled worker visa route for nurses", "More public funding for nursing homes"],
       answer: 2,
       wrong: { 0: "Extra births take around twenty years to add workers, far too late for this shortage.", 1: "This delays young people's entry to work and does nothing for nursing posts now.", 3: "Funding care places raises demand for nurses rather than adding to their supply." },
@@ -442,17 +442,17 @@
       rev: []
     },
     {
-      id: "a6c-08", o: "a6c", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO measures encourage people to save for their own retirement?",
-      options: ["Tax relief on pension contributions", "A higher state pension paid to all", "Automatic enrolment in workplace pensions", "Free childcare for working parents", "A lower state pension age"],
-      answer: [0, 2],
-      wrong: { 1: "A more generous state pension reduces the need for people to save themselves.", 3: "Childcare is family policy, not a saving incentive.", 4: "An earlier pension age raises reliance on the state." },
-      why: "Tax relief makes each dollar saved in a pension worth more, and auto-enrolment makes saving the default. Both shift some of the cost of old age from the state to individuals.",
+      id: "a6c-08", o: "a6c", type: "match", marks: 2, diff: 2,
+      stem: "Does each of the following measures encourage people to save for their own retirement?",
+      rows: ["A higher state pension paid to all", "Tax relief on pension contributions", "Automatic enrolment in workplace pensions", "A lower state pension age"],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 0, 1],
+      why: "Tax relief makes each amount saved in a pension worth more, and auto-enrolment makes saving the default. A more generous or earlier state pension raises reliance on the state instead.",
       rev: []
     },
     {
       id: "a6c-09", o: "a6c", type: "mr", marks: 2, diff: 3,
-      stem: "Dunmore Care Group runs care homes. The government announces more funding for social care and, at the same time, tighter visa rules for overseas care workers. Which TWO effects on Dunmore are most likely?",
+      stem: "Dunmore Care Group runs care homes. Its finance director, Ruth, reads two government announcements made on the same day: more public funding for social care, and tighter visa rules for overseas care workers. Which TWO effects on Dunmore are most likely?",
       options: ["Easier recruitment of care workers from abroad", "Higher demand for its care home places", "Lower demand because fewer people retire", "Harder recruitment, adding pressure on wages", "No effect, as the measures target households"],
       answer: [1, 3],
       wrong: { 0: "Tighter visa rules make overseas recruitment harder, not easier.", 2: "Care demand depends on the number of frail older people, which the measures do not reduce.", 4: "Both measures act directly on care providers and their workforce." },
@@ -512,20 +512,11 @@
       wrong: { 0: "A later pension age shortens the time state pensions are paid.", 1: "Auto-enrolment builds private savings, so people rely less on the state.", 2: "Tax relief encourages people to save for their own retirement." },
       why: "Care homes meet the needs of older people but add to public spending and do nothing to cut pension costs. The other three measures shift or shorten reliance on the state pension.",
       rev: []
-    },
-    {
-      id: "mtq-a6-01-3", type: "mc", marks: 1, diff: 2, off: true,
-      stem: "Which type of new development best matches the demand trends in the report?",
-      options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a study", "Student halls in rural towns for young adults"],
-      answer: 2,
-      wrong: { 0: "Young adults are leaving rural towns, and buyers want energy efficiency.", 1: "Buyers say a room to work from home is essential.", 3: "Young adults are leaving rural towns for the capital." },
-      why: "Older buyers need step-free access, and buyers of all ages want energy efficiency and space to work from home: the design meets both demographic and social trends.",
-      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
-      id: "mtq-a6-01", area: "a", o: ["a6a", "a6b"],
+      id: "mtq-a6-01", area: "a", o: ["a6a", "a6b"], off: true,
       scenario: "Thornbury Living builds and manages homes in the country of Marland. Its board is reviewing a planning report. Over the next fifteen years the share of Marland's population aged over 70 is expected to rise from 14% to 21%, while the birth rate keeps falling. Young adults continue to leave rural towns for the capital. Surveys show that buyers of all ages increasingly want energy-efficient homes, and many now say a quiet room to work from home is essential. Thornbury's own site workers have an average age of 52, and it already struggles to recruit bricklayers and electricians.",
       items: [
         {
@@ -538,7 +529,41 @@
           rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a6-01-2", type: "mr", marks: 2, diff: 2,
+          id: "mtq-a6-01-2", type: "mc", marks: 1, diff: 2,
+          stem: "What is the most likely effect of these changes on Thornbury's supply of labour?",
+          options: ["It will ease, because an older population means more people seeking work", "It will tighten, as older staff retire and fewer young people join", "It will not change, because the birth rate does not affect construction", "It will ease, because social trends increase the number of people of working age"],
+          answer: 1,
+          wrong: { 0: "Older people are more likely to retire than to seek work.", 2: "A falling birth rate means fewer new workers in every industry, construction included.", 3: "Social trends change how people live and what they want, not the size of the working-age population." },
+          why: "An ageing workforce and a falling birth rate both shrink the supply of new workers, so Thornbury's recruitment problem is likely to grow.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a6-01-3", type: "mc", marks: 1, diff: 2,
+          stem: "Which type of new development best matches the demand trends in the report?",
+          options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a study", "Student halls in rural towns for young adults"],
+          answer: 2,
+          wrong: { 0: "Young adults are leaving rural towns, and buyers want energy efficiency.", 1: "Buyers say a room to work from home is essential.", 3: "Young adults are leaving rural towns for the capital." },
+          why: "Older buyers need step-free access, and buyers of all ages want energy efficiency and space to work from home: the design meets both demographic and social trends.",
+          rev: ["solve", "fact"]
+        }
+      ],
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a6-02", area: "a", o: ["a6a", "a6b"],
+      scenario: "Thornbury Living builds and manages homes in the country of Marland. Its board is reviewing a planning report. Over the next fifteen years the share of Marland's population aged over 70 is expected to rise from 14% to 21%, while the birth rate keeps falling. Young adults continue to leave rural towns for the capital. Surveys show that buyers of all ages increasingly want energy-efficient homes, and many now say a quiet room to work from home is essential. Thornbury's own site workers have an average age of 52, and it already struggles to recruit bricklayers and electricians.",
+      items: [
+        {
+          id: "mtq-a6-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Classify each item from the report as a social or cultural trend or a demographic change.",
+          rows: ["The share of people aged over 70 is rising", "Buyers want energy-efficient homes", "Young adults are moving to the capital", "Buyers see a room to work from home as essential"],
+          cols: ["Social or cultural trend", "Demographic change"],
+          answer: [1, 0, 1, 0],
+          why: "Age structure and where people live are demographic. What buyers want and value in a home are attitudes and lifestyles, so they are social trends.",
+          rev: []
+        },
+        {
+          id: "mtq-a6-02-2", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following are the most likely effects on Thornbury of the changes in the report?",
           options: ["Recruiting skilled site workers will get harder", "More demand for energy-efficient homes with space to work", "More demand for large family homes in rural towns", "An easier supply of young apprentices in rural towns", "Less need to design homes for older buyers"],
           answer: [0, 1],

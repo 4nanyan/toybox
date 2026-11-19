@@ -221,8 +221,8 @@
     },
     {
       id: "a8a-02", o: "a8a", type: "mc", marks: 1, diff: 1,
-      stem: "A new data protection law comes into force, limiting how firms may use customer data. Which PESTEL heading does it belong under?",
-      options: ["Legal", "Technological", "Economic"],
+      stem: "A new data protection law that limits how firms may use customer data is a(n) ________ factor in a PESTEL analysis.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["legal", "technological", "economic"],
       answer: 0,
       wrong: { 1: "The topic is data, but the change itself is a law.", 2: "It is not about prices, incomes or rates." },
       why: "A law in force that sets rules for business is a legal factor.",
@@ -274,13 +274,13 @@
       rev: []
     },
     {
-      id: "a8a-08", o: "a8a", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are environmental factors in a PESTEL analysis?",
-      options: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A new minimum wage law", "Wider use of cloud software"],
-      answer: [0, 2],
-      wrong: { 1: "A tax rate is set by government and affects prices: not environmental.", 3: "A wage law is a legal factor.", 4: "Cloud software is a technological factor." },
-      why: "Flooding and water scarcity are features of the natural environment and its resources, so they are environmental factors.",
-      rev: ["solve", "fact"]
+      id: "a8a-08", o: "a8a", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following an environmental factor in a PESTEL analysis?",
+      rows: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A new law limiting factory emissions"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Flooding and water scarcity are features of the natural environment and its resources. A tax rate is economic, and a law in force is legal even when its topic is the environment.",
+      rev: []
     },
     {
       id: "a8a-09", o: "a8a", type: "mr", marks: 1, diff: 2,
@@ -347,10 +347,10 @@
     },
     {
       id: "a8b-02", o: "a8b", type: "mc", marks: 1, diff: 2,
-      stem: "For an airline that runs short domestic flights, how should a new high-speed rail service between the same cities be classified in the five forces model?",
-      options: ["A new entrant", "A substitute", "A supplier"],
-      answer: 1,
-      wrong: { 0: "A new entrant joins the same industry; rail is a different industry.", 2: "The rail service supplies nothing to the airline." },
+      stem: "For an airline that runs short domestic flights, a new high-speed rail service between the same cities is a ________ in Porter's five forces model.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["substitute", "new entrant", "supplier"],
+      answer: 0,
+      wrong: { 1: "A new entrant joins the same industry; rail is a different industry.", 2: "The rail service supplies nothing to the airline." },
       why: "Rail meets the same need, travel between the cities, from a different industry, so it is a substitute.",
       rev: []
     },
@@ -365,21 +365,21 @@
     },
     {
       id: "a8b-04", o: "a8b", type: "mc", marks: 2, diff: 2,
-      stem: "Hartwell Components makes a specialist chip. Only two firms in the world produce a rare material it needs, and changing to the other producer takes eighteen months of testing. Which force is strong for Hartwell?",
+      stem: "Hartwell Components makes a specialist chip. Its purchasing manager, Ines, reports that only two firms in the world produce a rare material the chip needs, and that changing from one producer to the other takes eighteen months of testing. Which force is strong for Hartwell?",
       options: ["Threat of substitutes", "Bargaining power of buyers", "Bargaining power of suppliers", "Threat of new entrants"],
       answer: 2,
       wrong: { 0: "The case describes an input, not a rival product meeting customers' needs.", 1: "The case is about Hartwell's inputs, not its customers.", 3: "Nothing is said about firms entering Hartwell's industry." },
       why: "Few suppliers and high switching costs give suppliers strong bargaining power over price and terms.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a8b-05", o: "a8b", type: "mc", marks: 2, diff: 3,
-      stem: "Which combination of conditions tends to make competitive rivalry in an industry most intense?",
-      options: ["One dominant firm and rapid market growth", "High fixed costs and slow market growth", "Strong brand differentiation and high switching costs", "Low exit barriers and a few distinct firms"],
-      answer: 1,
-      wrong: { 0: "Fast growth lets firms grow without taking sales from each other.", 2: "Differentiation and switching costs protect firms from rivals.", 3: "Low exit barriers let weak firms leave, easing rivalry." },
-      why: "High fixed costs push firms to cut prices to fill capacity, and slow growth means one firm can only grow by taking sales from another.",
-      rev: ["solve", "fact"]
+      stem: "Consider the following statements about competitive rivalry in an industry:\n1. High fixed costs tend to make rivalry more intense.\n2. Rapid market growth tends to make rivalry more intense.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: fast growth lets firms grow without taking sales from each other.", 2: "Statement 2 is wrong: rapid growth eases rivalry.", 3: "Statement 1 is correct: high fixed costs push firms to cut prices to fill capacity." },
+      why: "High fixed costs push firms to cut prices to fill capacity, so rivalry intensifies. Rapid growth lets every firm grow without taking sales from rivals, so it eases rivalry.",
+      rev: []
     },
     {
       id: "a8b-06", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -400,13 +400,13 @@
       rev: ["solve", "fact"]
     },
     {
-      id: "a8b-08", o: "a8b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following increase the bargaining power of suppliers?",
-      options: ["A few suppliers dominate the supply of the input", "Many suppliers offer the same standard input", "The industry is the suppliers' main customer", "Changing supplier is costly and slow"],
-      answer: [0, 3],
-      wrong: { 1: "Many suppliers of a standard input compete for orders, so their power is weak.", 2: "Suppliers who depend on the industry have less power over it." },
-      why: "Concentrated supply and high switching costs leave the buyer with little choice, which strengthens suppliers.",
-      rev: ["solve", "fact"]
+      id: "a8b-08", o: "a8b", type: "match", marks: 2, diff: 2,
+      stem: "Does each of the following increase the bargaining power of suppliers?",
+      rows: ["Many suppliers offer the same standard input", "A few suppliers dominate the supply of the input", "Changing supplier is costly and slow", "The industry is the suppliers' main customer"],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 0, 1],
+      why: "Concentrated supply and high switching costs leave the buyer little choice, which strengthens suppliers. Many suppliers of a standard input, or suppliers who depend on the industry, have weak power.",
+      rev: []
     },
     {
       id: "a8b-09", o: "a8b", type: "mr", marks: 1, diff: 2,
@@ -518,12 +518,12 @@
     },
     {
       id: "a8c-06", o: "a8c", type: "mc", marks: 2, diff: 2,
-      stem: "Tamsin Hotels has a head office team that prepares budgets, runs the accounts, handles legal matters and draws up the five-year plan. Which value chain activity does this team perform?",
+      stem: "Tamsin Hotels has a head office team led by Marcus. The team prepares budgets, runs the accounts, handles legal matters and draws up the five-year plan for all the group's hotels. Which value chain activity does this team perform?",
       options: ["Human resource management", "Marketing and sales", "Firm infrastructure", "Technology development"],
       answer: 2,
       wrong: { 0: "HRM covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and IT systems." },
       why: "General management, planning, finance, accounting and legal work make up firm infrastructure.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a8c-07", o: "a8c", type: "mc", marks: 1, diff: 2,
@@ -626,17 +626,17 @@
     },
     {
       id: "a8d-02", o: "a8d", type: "mc", marks: 2, diff: 2,
-      stem: "Kestrel Bakeries runs high-street bakeries. A large supermarket chain announces it will open in-store bakeries in Kestrel's main towns. How should Kestrel record this in its SWOT analysis?",
+      stem: "Kestrel Bakeries runs high-street bakeries. Its owner, Aidan, learns that a large supermarket chain will open in-store bakeries in Kestrel's three main towns next year, selling bread at lower prices. How should Aidan record this in Kestrel's SWOT analysis?",
       options: ["As a strength", "As a weakness", "As an opportunity", "As a threat"],
       answer: 3,
       wrong: { 0: "Strengths are internal advantages; this comes from outside.", 1: "Weaknesses are internal; a rival's plan is external.", 2: "A new rival in Kestrel's towns is harmful, not helpful." },
       why: "A new competitor is an external development that could harm Kestrel, so it is a threat.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a8d-03", o: "a8d", type: "mc", marks: 1, diff: 2,
-      stem: "Kestrel's own ovens are old and use far more energy than modern ones. How should this be recorded in its SWOT analysis?",
-      options: ["As a weakness", "As a threat", "As an opportunity"],
+      stem: "Kestrel's own ovens are old and use far more energy than modern ones. In its SWOT analysis this is a ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["weakness", "threat", "opportunity"],
       answer: 0,
       wrong: { 1: "Threats are external; the ovens belong to Kestrel.", 2: "Opportunities are external and favourable." },
       why: "Old, costly equipment is an internal disadvantage that Kestrel could fix itself, so it is a weakness.",
@@ -662,12 +662,12 @@
     },
     {
       id: "a8d-06", o: "a8d", type: "mc", marks: 2, diff: 3,
-      stem: "According to Porter, what is the likely result for a firm that tries to compete on both low cost and uniqueness but achieves neither clearly?",
-      options: ["It gains the benefits of both strategies", "It becomes the cost leader by default", "It is stuck in the middle and earns lower profits", "It is protected because it appeals to every type of customer"],
-      answer: 2,
-      wrong: { 0: "Porter argued that mixing the two usually loses both advantages.", 1: "Cost leadership needs a clear cost advantage over rivals.", 3: "Trying to please everyone tends to leave the firm without a clear appeal." },
-      why: "Porter called a firm without a clear cost or differentiation advantage stuck in the middle, and expected it to earn lower profits than firms with a clear strategy.",
-      rev: ["solve", "fact"]
+      stem: "According to Porter, which of the following statements is/are correct?\n1. A firm that tries to compete on both low cost and uniqueness but achieves neither clearly is stuck in the middle.\n2. A firm serving the whole market can usually achieve cost leadership and differentiation at the same time.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 1 is correct: that is Porter's meaning of stuck in the middle.", 2: "Statement 2 is wrong: Porter argued that trying for both usually loses both advantages.", 3: "Statement 1 is correct: it describes a firm stuck in the middle." },
+      why: "Porter called a firm without a clear cost or differentiation advantage stuck in the middle and expected it to earn lower profits. He argued that pursuing both at once rarely succeeds.",
+      rev: []
     },
     {
       id: "a8d-07", o: "a8d", type: "mc", marks: 1, diff: 2,
@@ -679,13 +679,13 @@
       rev: []
     },
     {
-      id: "a8d-08", o: "a8d", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following would be opportunities in a firm's SWOT analysis?",
-      options: ["A highly skilled workforce", "A new overseas market opening after trade barriers fall", "A well-known brand name", "Growing consumer demand for its type of product"],
-      answer: [1, 3],
-      wrong: { 0: "A skilled workforce is internal: a strength.", 2: "A strong brand is internal: a strength." },
-      why: "Opportunities are favourable external developments, such as new markets and growing demand; the firm's own assets are strengths.",
-      rev: ["solve", "fact"]
+      id: "a8d-08", o: "a8d", type: "match", marks: 2, diff: 2,
+      stem: "Would each of the following be an opportunity in a firm's SWOT analysis?",
+      rows: ["A new overseas market opening after trade barriers fall", "A highly skilled workforce", "A well-known brand name", "Growing consumer demand for its type of product"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 1, 0],
+      why: "Opportunities are favourable external developments, such as new markets and growing demand. The firm's own workforce and brand are internal, so they are strengths.",
+      rev: []
     },
     {
       id: "a8d-09", o: "a8d", type: "mr", marks: 2, diff: 3,
@@ -742,6 +742,15 @@
       rev: []
     },
     {
+      id: "a8d-15", o: "a8d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following would NOT appear as a strength or a weakness in a SWOT analysis?",
+      options: ["A loyal and skilled workforce", "An outdated IT system", "A fall in interest rates"],
+      answer: 2,
+      wrong: { 0: "A skilled workforce is internal: a strength.", 1: "An outdated system is internal: a weakness." },
+      why: "Strengths and weaknesses are internal. A change in interest rates is external, so it is an opportunity or a threat.",
+      rev: []
+    },
+    {
       id: "a8e-01", o: "a8e", type: "mc", marks: 1, diff: 1,
       stem: "According to Porter, what is meant by an organisation's value system?",
       options: ["The activities inside one firm that create value", "Linked value chains from suppliers to customers", "The ethical beliefs that guide the firm's managers"],
@@ -779,7 +788,7 @@
     },
     {
       id: "a8e-05", o: "a8e", type: "mc", marks: 2, diff: 2,
-      stem: "Brennick Toys outsources all its manufacturing to one overseas factory, Lumo Works, under a five-year contract. Which risk to Brennick comes mainly from this partnership?",
+      stem: "Brennick Toys outsources all its manufacturing to one overseas factory, Lumo Works, under a five-year contract. Brennick's chief executive, Sofia, explains that this lets the company concentrate on design and marketing. Which risk to Brennick comes mainly from this partnership?",
       options: ["Higher fixed costs from running its own factories", "Losing the right to sell toys under its own brand", "Relying on one partner whose failings harm it", "A legal duty to employ the factory's workers itself"],
       answer: 2,
       wrong: { 0: "Outsourcing means Brennick no longer runs its own factories.", 1: "Outsourcing production does not hand over the brand.", 3: "The factory's workers remain employed by Lumo Works." },
@@ -788,8 +797,8 @@
     },
     {
       id: "a8e-06", o: "a8e", type: "mc", marks: 1, diff: 1,
-      stem: "Two firms agree to share the cost and work of developing a new product. Each stays independent and no new company is formed. What is this arrangement usually called?",
-      options: ["A strategic alliance", "A merger", "A takeover"],
+      stem: "When two independent firms agree to share the cost and work of developing a new product without forming a new company, the arrangement is usually called a ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["strategic alliance", "merger", "takeover"],
       answer: 0,
       wrong: { 1: "In a merger the two firms combine into one.", 2: "In a takeover one firm gains control of the other." },
       why: "A strategic alliance is cooperation between independent organisations that share resources for a common aim, without combining ownership.",
@@ -805,12 +814,12 @@
       rev: []
     },
     {
-      id: "a8e-08", o: "a8e", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO are benefits a firm can gain from close, long-term partnerships with its suppliers?",
-      options: ["Shared planning that lowers stock and delivery costs", "Freedom to change supplier at no cost at any time", "Joint design work that improves the product", "No further need to check the quality of supplies", "A guarantee that input prices will never rise"],
-      answer: [0, 2],
-      wrong: { 1: "Close partnerships usually raise switching costs rather than remove them.", 3: "Quality still needs managing, even with a trusted partner.", 4: "A partnership can steady prices but cannot guarantee them." },
-      why: "Linkages with suppliers create value through coordinated planning and joint development, cutting cost and improving the product.",
+      id: "a8e-08", o: "a8e", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a benefit a firm can gain from close, long-term partnerships with its suppliers?",
+      rows: ["Freedom to change supplier at no cost at any time", "Shared planning that lowers stock and delivery costs", "Joint design work that improves the product", "No further need to check the quality of supplies"],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 0, 1],
+      why: "Linkages with suppliers create value through coordinated planning and joint development. Close partnerships raise switching costs, and quality still needs managing.",
       rev: []
     },
     {
@@ -868,6 +877,15 @@
       rev: []
     },
     {
+      id: "a8e-15", o: "a8e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is MOST clearly a downstream linkage for a food manufacturer?",
+      options: ["Sharing stock data with the supermarkets that sell its products", "Designing new packaging jointly with its packaging supplier", "Agreeing a long-term contract with a wheat grower"],
+      answer: 0,
+      wrong: { 1: "A packaging supplier provides inputs, so this link is upstream.", 2: "A wheat grower supplies inputs, so this link is upstream." },
+      why: "Downstream means towards distributors, retailers and customers. Sharing stock data with the supermarkets links the manufacturer's chain with its distributors' chains.",
+      rev: []
+    },
+    {
       id: "a8f-01", o: "a8f", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes quality in a business sense?",
       options: ["Using the most expensive materials", "Meeting customers' needs consistently", "Charging a price above rivals' prices"],
@@ -887,7 +905,7 @@
     },
     {
       id: "a8f-03", o: "a8f", type: "mc", marks: 2, diff: 2,
-      stem: "Kestrel Couriers' customer survey shows that its prices match its rivals', but parcels often arrive late and complaints take weeks to answer. It is losing contracts. Which activities should Kestrel improve first?",
+      stem: "Abel, sales director of Kestrel Couriers, reviews a customer survey. It shows that Kestrel's prices match its rivals', but parcels often arrive late and complaints take weeks to answer. Kestrel has lost three large contracts this year. Which activities should Kestrel improve first?",
       options: ["Brand advertising and sponsorship", "Product research and development", "Cost control and procurement", "On-time delivery and complaint handling"],
       answer: 3,
       wrong: { 0: "Advertising will not keep customers if the service still fails.", 1: "The problem is how the existing service is delivered, not a lack of new products.", 2: "Its prices already match rivals', so cost is not the weakness shown." },
@@ -931,12 +949,12 @@
       rev: []
     },
     {
-      id: "a8f-08", o: "a8f", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO are likely results of poor quality in a manufacturing firm?",
-      options: ["Higher costs of rework, returns and repairs", "Lower costs of holding stock", "Damage to the firm's reputation", "Stronger loyalty among customers", "Less spending on inspection"],
-      answer: [0, 2],
-      wrong: { 1: "Poor quality does not reduce stock costs; faulty stock may add to them.", 3: "Faulty products weaken loyalty.", 4: "Poor quality usually leads to more checking, not less." },
-      why: "Defects create internal and external failure costs such as rework and returns, and dissatisfied customers harm the firm's reputation.",
+      id: "a8f-08", o: "a8f", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a likely result of poor quality in a manufacturing firm?",
+      rows: ["Higher costs of rework, returns and repairs", "Lower costs of holding stock", "Stronger loyalty among customers", "Damage to the firm's reputation"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 1, 0],
+      why: "Defects create failure costs such as rework, returns and repairs, and dissatisfied customers harm the firm's reputation and weaken loyalty. Faulty stock adds to costs rather than cutting them.",
       rev: []
     },
     {
@@ -992,20 +1010,11 @@
       wrong: { 0: "Activity 2 also fits: bulk buying lowers input cost.", 1: "Activity 1 also fits: efficient presses cut the cost of each page.", 3: "Both activities lower unit cost, which is what a cost leader seeks." },
       why: "A cost leader stresses efficiency and cost control. Efficient presses and cheaper bulk paper both lower the cost of each page.",
       rev: []
-    },
-    {
-      id: "mtq-a8-01-3", type: "mc", marks: 1, diff: 2, off: true,
-      stem: "Which of Porter's generic strategies is Penrose following?",
-      options: ["Cost leadership", "Cost focus", "Differentiation", "Differentiation focus"],
-      answer: 3,
-      wrong: { 0: "Penrose charges twice the price of rivals and does not compete on cost.", 1: "Penrose targets a niche but with a premium product, not low cost.", 2: "Penrose serves a small segment, not the broad market." },
-      why: "A premium, specialised product aimed at one narrow group of customers is differentiation focus.",
-      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
-      id: "mtq-a8-01", area: "a", o: ["a8b", "a8c", "a8d"],
+      id: "mtq-a8-01", area: "a", o: ["a8b", "a8c", "a8d"], off: true,
       scenario: "Penrose Pet Foods makes premium grain-free dog food and sells it only through independent pet shops in the country of Wellmark. It buys meat from many local farms, and any farm's meat can easily replace another's. Its recipes are created by an in-house team of vets, and every pack shows a helpline where nutrition advisers answer owners' questions after they have bought. Three large rivals sell standard dog food in supermarkets at low prices. Penrose charges about twice their price and targets owners of dogs with food allergies, a small but loyal group.",
       items: [
         {
@@ -1018,7 +1027,41 @@
           rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a8-01-2", type: "mr", marks: 2, diff: 2,
+          id: "mtq-a8-01-2", type: "mc", marks: 1, diff: 2,
+          stem: "How strong is the bargaining power of Penrose's meat suppliers?",
+          options: ["Strong, because meat is Penrose's main input", "Weak, because there are many farms with interchangeable meat", "Strong, because the farms could easily start making dog food themselves", "Weak, because Penrose sells only through pet shops"],
+          answer: 1,
+          wrong: { 0: "An input's importance gives little power when there are many suppliers to choose from.", 2: "The case gives no sign that farms could enter the industry.", 3: "How Penrose sells does not affect its suppliers' power." },
+          why: "Many suppliers of an input that is easy to switch between have weak bargaining power over the buyer.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a8-01-3", type: "mc", marks: 1, diff: 2,
+          stem: "Which of Porter's generic strategies is Penrose following?",
+          options: ["Cost leadership", "Cost focus", "Differentiation", "Differentiation focus"],
+          answer: 3,
+          wrong: { 0: "Penrose charges twice the price of rivals and does not compete on cost.", 1: "Penrose targets a niche but with a premium product, not low cost.", 2: "Penrose serves a small segment, not the broad market." },
+          why: "A premium, specialised product aimed at one narrow group of customers is differentiation focus.",
+          rev: ["solve", "fact"]
+        }
+      ],
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a8-02", area: "a", o: ["a8b", "a8c", "a8d"],
+      scenario: "Penrose Pet Foods makes premium grain-free dog food and sells it only through independent pet shops in the country of Wellmark. It buys meat from many local farms, and any farm's meat can easily replace another's. Its recipes are created by an in-house team of vets, and every pack shows a helpline where nutrition advisers answer owners' questions after they have bought. Three large rivals sell standard dog food in supermarkets at low prices. Penrose charges about twice their price and targets owners of dogs with food allergies, a small but loyal group.",
+      items: [
+        {
+          id: "mtq-a8-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Match each Penrose activity to its place in the value chain.",
+          rows: ["Vets creating new recipes", "The after-purchase helpline for owners", "Buying meat from local farms"],
+          cols: ["Procurement", "Technology development", "Service", "Operations"],
+          answer: [1, 2, 0],
+          why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement.",
+          rev: []
+        },
+        {
+          id: "mtq-a8-02-2", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following statements about Penrose are correct?",
           options: ["Its meat suppliers have weak bargaining power", "It follows a differentiation focus strategy", "Its meat suppliers have strong bargaining power because meat is its main input", "It follows a cost focus strategy", "It follows a differentiation strategy across the broad market"],
           answer: [0, 1],

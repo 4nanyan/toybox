@@ -645,11 +645,11 @@
         "Voting rights follow the number of shares each owner holds",
         "Each member has one vote, however much capital they have put in",
         "Surpluses are shared out in proportion to each member's trade with it",
-        "Shares may be offered for sale to the general public"
+        "Its shares may be offered to the public and traded on a stock exchange"
       ],
       cols: ["Public limited company", "Cooperative"],
       answer: [0, 1, 1, 0],
-      why: "In a plc votes and dividends follow shareholdings, and shares may be offered to the public. A cooperative is controlled democratically, one member one vote, and returns surpluses to members, often according to how much each trades with it.",
+      why: "In a plc votes and dividends follow shareholdings, and its shares may be offered to the public and traded on a stock exchange. A cooperative is controlled democratically, one member one vote, and returns surpluses to members, often according to how much each trades with it.",
       rev: []
     },
     {
@@ -1043,25 +1043,49 @@
       wrong: { 0: "A new partner shares the debts, but each partner remains liable without limit.", 1: "A trading name does not change the legal form or the partners' liability.", 3: "Hiring a manager changes who runs the business, not who is liable for its debts." },
       why: "Partners in an ordinary partnership have unlimited liability. A limited company is a separate legal person that owes its own debts, so shareholders risk only what they paid, or owe, on their shares.",
       rev: []
-    },
-    // retired: multi-task items dropped when their question was rebuilt as two 2-mark tasks (ids kept, never asked)
-    {
-      id: "mtq-a1-01-3", o: "a1d", off: true, type: "match", marks: 2, diff: 2,
-      stem: "Match each organisation to its sector.",
-      rows: ["Lunford Borough Council", "Pathway Trust", "Northpoint Retail plc"],
-      cols: ["Public sector", "Private sector", "Voluntary sector"],
-      answer: [0, 2, 1],
-      why: "The council is controlled by the state (local government). Pathway is an independent charity, so voluntary sector. Northpoint is owned by private shareholders; 'plc' refers to its shares being offered to the public, not to state ownership.",
-      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
-      id: "mtq-a1-01", area: "a", o: ["a1c", "a1d"],
+      id: "mtq-a1-01", off: true, area: "a", o: ["a1c", "a1d"],
       scenario: "Lunford is a mid-sized town. Lunford Borough Council runs the town's leisure centres, funded by local taxes and entry fees. Sunrise Energy supplies electricity to 1,200 local households, which together own it; each household has one vote at the annual meeting, and any surplus is returned to members as a discount on their bills. Pathway Trust, a registered charity independent of the council, runs a food bank staffed mostly by volunteers. Northpoint Retail plc, whose shares are traded on the stock exchange, owns the town's shopping centre. This year the council cut the cost of the chlorine it buys for its swimming pools by 10% by joining a regional buying group, with no fall in quality.",
       items: [
         {
-          id: "mtq-a1-01-1", type: "match", marks: 2, diff: 2,
+          id: "mtq-a1-01-1", type: "mc", marks: 1, diff: 1,
+          stem: "What type of organisation is Sunrise Energy?",
+          options: ["A consumer cooperative", "A public corporation", "A charity", "A private limited company"],
+          answer: 0,
+          wrong: { 1: "Sunrise is owned by households, not the state.", 2: "Sunrise returns surpluses to its members, which a charity cannot do.", 3: "In a company votes follow shares held, not one per member." },
+          why: "Sunrise is owned and democratically controlled by its customer-members, one member one vote, with surpluses returned to members in proportion to their dealings: a consumer cooperative.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a1-01-2", type: "mc", marks: 1, diff: 2,
+          stem: "The council's lower chlorine cost is an improvement in which of the 3Es?",
+          options: ["Efficiency", "Economy", "Effectiveness"],
+          answer: 1,
+          wrong: { 0: "Efficiency is output per unit of input; the case is about the price paid for an input.", 2: "Effectiveness is about meeting objectives, such as more people swimming." },
+          why: "Economy means obtaining inputs of the required quality at the lowest cost. Buying the same chlorine for 10% less is an improvement in economy.",
+          rev: ["solve", "fact"]
+        },
+        {
+          id: "mtq-a1-01-3", type: "match", marks: 2, diff: 2,
+          stem: "Match each organisation to its sector.",
+          rows: ["Lunford Borough Council", "Pathway Trust", "Northpoint Retail plc"],
+          cols: ["Public sector", "Private sector", "Voluntary sector"],
+          answer: [0, 2, 1],
+          why: "The council is controlled by the state (local government). Pathway is an independent charity, so voluntary sector. Northpoint is owned by private shareholders; 'plc' refers to its shares being offered to the public, not to state ownership.",
+          rev: ["solve", "fact"]
+        }
+      ],
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-a1-02", area: "a", o: ["a1c", "a1d"],
+      scenario: "Lunford is a mid-sized town. Lunford Borough Council runs the town's leisure centres, funded by local taxes and entry fees. Sunrise Energy supplies electricity to 1,200 local households, which together own it; each household has one vote at the annual meeting, and any surplus is returned to members as a discount on their bills. Pathway Trust, a registered charity independent of the council, runs a food bank staffed mostly by volunteers. Northpoint Retail plc, whose shares are traded on the stock exchange, owns the town's shopping centre. This year the council cut the cost of the chlorine it buys for its swimming pools by 10% by joining a regional buying group, with no fall in quality.",
+      items: [
+        {
+          id: "mtq-a1-02-1", type: "match", marks: 2, diff: 2,
           stem: "Match each organisation to its sector.",
           rows: ["Lunford Borough Council", "Sunrise Energy", "Pathway Trust", "Northpoint Retail plc"],
           cols: ["Public sector", "Private sector", "Voluntary sector"],
@@ -1070,7 +1094,7 @@
           rev: []
         },
         {
-          id: "mtq-a1-01-2", type: "mr", marks: 2, diff: 2,
+          id: "mtq-a1-02-2", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following statements are correct?",
           options: [
             "The council's lower chlorine cost is an improvement in economy",
