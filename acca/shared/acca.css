@@ -1,0 +1,119 @@
+/* ACCA exam prep: the pages' own styles, on top of shared/toybox.css (tokens, fonts) and, while practising,
+   shared/study.css (body.fit: the screen fills and never scrolls; the answer sheet rises). Calm like the learning
+   pages: one accent colour, no motion beyond the sheet. */
+:root { --c: #0f6e6e; --c-rgb: 15, 110, 110; }
+body { --c-soft: rgba(var(--c-rgb), 0.12); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled { cursor: default; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px;
+  padding: 12px max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left)); background: var(--bg); }
+.icon-btn { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--text); background: var(--surface-2); }
+.icon-btn svg { width: 18px; height: 18px; }
+.bar-title { flex: 1; min-width: 0; }
+.bar-title h1, .bar-title strong { display: block; margin: 0; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-title span { font-size: 12px; color: var(--text-2); }
+.bar-time { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 15px; }
+.bar-time.low { color: var(--bad); }
+
+.page { width: min(720px, 100%); margin: 0 auto; padding: 8px 16px 40px; }
+.page h2 { font-size: 18px; margin: 22px 0 10px; }
+.page h3 { font-size: 15px; margin: 18px 0 8px; }
+.muted { color: var(--text-2); font-size: 14px; }
+.note-box { padding: 12px 14px; border-radius: 14px; background: var(--surface-2); color: var(--text-2); font-size: 13px; line-height: 1.45; }
+
+.btn-solid, .btn-soft { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.btn-solid { background: var(--c); color: #fff; }
+.btn-soft { background: var(--c-soft); color: var(--c); }
+.btn-solid:disabled, .btn-soft:disabled { opacity: 0.45; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+
+/* Lists of areas and parts */
+.area { margin: 18px 0; }
+.area-head { display: flex; gap: 10px; align-items: baseline; }
+.area-letter { flex: none; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--c-soft); color: var(--c); font-weight: 800; font-size: 14px; }
+.area-title { font-weight: 700; font-size: 15px; line-height: 1.3; }
+.parts { display: grid; gap: 8px; margin: 10px 0 0 38px; }
+a.part { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-1); color: inherit; text-decoration: none; }
+a.part:hover { box-shadow: var(--shadow-2); }
+.part-name { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; }
+.part-count { font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.part.done .part-count { color: var(--good); font-weight: 700; }
+.soon { margin: 8px 0 0 38px; font-size: 13px; color: var(--text-3); }
+.meter { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.meter-fill { height: 100%; background: var(--c); border-radius: 3px; }
+.ready { display: grid; gap: 6px; padding: 14px; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-1); }
+.ready li { font-size: 14px; }
+.ready li.ok { color: var(--good); }
+.ready ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+
+/* A lesson */
+.lesson { display: grid; gap: 12px; }
+.lesson .goal { font-size: 13px; color: var(--c); font-weight: 700; }
+.lesson ul.points { margin: 0; padding-left: 20px; display: grid; gap: 8px; line-height: 1.5; }
+.lesson dl { margin: 0; display: grid; gap: 8px; }
+.lesson dt { font-weight: 700; }
+.lesson dd { margin: 0 0 0 12px; color: var(--text-2); line-height: 1.45; }
+.lesson .example { padding: 14px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-1); line-height: 1.5; }
+.lesson .example ol { margin: 8px 0; padding-left: 20px; display: grid; gap: 4px; }
+.lesson .traps li { color: var(--text-2); line-height: 1.45; }
+
+/* A question */
+body.fit .quiz .q-card.ac-q { text-align: left; justify-items: stretch; align-content: start; }
+/* (once answered the sheet covers the foot of the screen: the card gets room to scroll every option above it) */
+body.fit .quiz.answered .q-card.ac-q { padding-bottom: 50dvh; }
+.ac-stem { font-size: 16px; line-height: 1.5; margin: 0; white-space: pre-line; }
+.ac-meta { font-size: 12px; color: var(--text-2); font-weight: 600; }
+.ac-scn { font-size: 14px; line-height: 1.5; color: var(--text-2); padding: 10px 12px; border-radius: 12px; background: var(--surface-2); margin: 0; }
+.ac-opts { display: grid; gap: 8px; }
+.ac-opt { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; text-align: left; padding: 12px 14px; border-radius: 14px;
+  background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--surface-2); line-height: 1.4; font-size: 15px; }
+.ac-opt .ac-key { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; background: var(--surface-2); color: var(--text-2); }
+.ac-opts.multi .ac-opt .ac-key { border-radius: 7px; }
+.ac-opt.on { box-shadow: inset 0 0 0 2px var(--c); }
+.ac-opt.on .ac-key { background: var(--c); color: #fff; }
+.ac-opt.right { box-shadow: inset 0 0 0 2px var(--good); background: rgba(31, 138, 91, 0.08); }
+.ac-opt.right .ac-key { background: var(--good); color: #fff; }
+.ac-opt.wrong { box-shadow: inset 0 0 0 2px var(--bad); background: rgba(201, 53, 43, 0.06); }
+.ac-opt.wrong .ac-key { background: var(--bad); color: #fff; }
+.ac-why-wrong { grid-column: 2; font-size: 13px; color: var(--bad); }
+.ac-match { display: grid; gap: 8px; }
+.ac-mrow { display: grid; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--surface-2); }
+.ac-mrow label { font-size: 15px; line-height: 1.4; }
+.ac-mrow select { min-height: 42px; border-radius: 10px; border: 1.5px solid var(--surface-2); background: var(--bg); color: var(--text); font: inherit; padding: 0 10px; }
+.ac-mrow.right { box-shadow: inset 0 0 0 2px var(--good); }
+.ac-mrow.wrong { box-shadow: inset 0 0 0 2px var(--bad); }
+.ac-key-note { font-size: 13px; font-weight: 700; color: var(--good); }
+.ac-num { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ac-num input { width: 11em; min-height: 46px; border-radius: 12px; border: 1.5px solid var(--surface-2); background: var(--surface); color: var(--text); font: inherit; font-size: 18px; padding: 0 12px; font-variant-numeric: tabular-nums; }
+.ac-num input:focus { outline: 2px solid var(--c); }
+.ac-num.right input { border-color: var(--good); }
+.ac-num.wrong input { border-color: var(--bad); }
+.ac-unit { font-weight: 700; }
+.ac-dp { flex-basis: 100%; font-size: 12px; color: var(--text-2); }
+.ac-why { margin: 0; line-height: 1.5; font-size: 14px; }
+.ac-steps { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
+.feedback { margin: 0; text-align: center; font-weight: 700; }
+.feedback.good { color: var(--good); }
+.feedback.bad { color: var(--bad); }
+.check-btn { align-self: stretch; }
+.sheet-actions { display: flex; gap: 10px; }
+.sheet-actions > * { flex: 1; }
+
+/* The mock exam */
+.mock-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.mock-nav button { width: 34px; height: 34px; border-radius: 9px; font-size: 12px; font-weight: 700; background: var(--surface-2); color: var(--text-2); font-variant-numeric: tabular-nums; }
+.mock-nav button.done { background: var(--c-soft); color: var(--c); }
+.mock-nav button.flag { box-shadow: inset 0 0 0 2px #c58a00; }
+.mock-nav button.cur { background: var(--c); color: #fff; }
+.mock-q { display: grid; gap: 12px; }
+.mock-foot { display: flex; gap: 10px; justify-content: space-between; margin-top: 16px; }
+.mtq-part { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--surface-2); }
+.score-big { font-size: 44px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.score-big.pass { color: var(--good); }
+.score-big.fail { color: var(--bad); }
+table.by { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+table.by th, table.by td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--surface-2); }
+table.by td.n { text-align: right; }

@@ -496,6 +496,48 @@ set the scope, but every new step should also pass this check: is it short, vari
 - Prefer new question types made from existing content (e.g. putting a grammar sentence's words in
   order) over more of the same.
 
+## ACCA exam prep (`acca/`, started 2026-11-19, UTC)
+
+Owner, 2026-11-19: the arcade's release waits; the language part is kept up; an ACCA exam-prep app is built in
+`acca/`, Business and Technology (BT) first, with the aim that studying only this is enough to pass. Rules in
+CLAUDE.md ("ACCA exam prep"); format of the content in `acca/tools/FORMAT.md`.
+
+**The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
+medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass
+50%. Section A: 46 objective test questions (30 x 2 marks, 16 x 1 mark); Section B: 6 multi-task questions of 4
+marks, one per area A-F. Question types: multiple choice, multiple response (no part marks), matching, number entry;
+in multi-task questions also drop-down, drag and drop, gap fill and hot spot (drawn here as the four kinds).
+Other sources say BT may be replaced in ACCA's new qualification from 2027 (low-medium certainty).
+
+**How it teaches.** Each outcome of the syllabus: a short lesson (points, terms, a worked example, common traps),
+then exam-style questions until three different ones are right at the first try in a row, one of them worth 2
+marks (the outcome is then learnt and enters the spaced review, shared/review.js, group `acca-bt`); every answer
+explains why the key is right and why the chosen wrong option is wrong. Mixed practice interleaves what is learnt,
+weak outcomes more often (practice testing, spaced and interleaved practice: Dunlosky et al. 2013, high certainty
+for the first two, medium-high for interleaving). Timed mock exams like the real one (no feedback until submit,
+saved as you go, submitted when time runs out), with marks by section and area and the outcomes to go over; until
+all six areas are in, a mini mock covers the areas that are, at the exam's pace. A readiness panel asks for the
+whole syllabus learnt and the last three full mocks at 65% or more (a margin chosen above the pass mark; no standard).
+
+**Files.** `acca/index.html` (papers), `acca/bt/index.html` (areas, parts, review, mock, readiness),
+`acca/bt/study/` (`?set=<part>`, `?mode=mixed`, `?mode=review`), `acca/bt/mock/`, `acca/shared/engine.js` (the
+four question kinds; marking, mock building and marking also run in Node), `acca/shared/acca.js` (bank, progress,
+mock history), `acca/shared/acca.css`, `acca/bt/data/outcomes.js` (areas, parts, outcomes; `meta.content` lists the
+parts with content) and one file per part (`a1.js` ...). Tools: `acca/tools/check_bt.js` (format, keys, a reason for
+every wrong option, coverage, near-duplicate stems, key positions and lengths, `ids.lock`), `acca/tools/test_score.js`.
+Saved: `acca-bt-<part>-v1` (`{ mastered, st, last }`), `acca-bt-mock-v1` (the paper in progress), `acca-bt-mocks-v1`
+(results). The Learn page links to it; the backup carries the parts and their review schedules.
+
+**Content and checks.** All original. The outcome list follows the published structure (areas A-F and their
+subject areas) in this app's own words; its reference codes are not yet checked against the current study guide
+(`meta.verified: false`; a check of the codes against a study guide PDF the owner downloads for private use is
+planned as `acca/tools/check_outcomes.py`). Target per outcome: about 12 questions (about 60% multiple choice, 20%
+multiple response, 10% matching, number entry where numbers come up), and one multi-task question per part; an item
+is used only once a second session has solved it blind (`solve`) and a third has checked facts and wording (`fact`).
+
+**Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
+readiness panel count.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,

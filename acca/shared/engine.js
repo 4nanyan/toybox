@@ -1,0 +1,211 @@
+// ACCA exam prep: the question engine shared by the study, review and mock pages. Four kinds of question, the
+// kinds a computer-based ACCA exam uses (acca/tools/FORMAT.md): mc (one answer), mr (several answers, all or
+// nothing), match (a column for each row) and num (a number typed in). The exam's drop-down and gap-fill items
+// are drawn as mc, drag and drop as match, hot spot as mr. Pure parts (score, scoreMock, buildMock, rng) also run
+// in Node for the tests (acca/tools/test_score.js); render() needs a page.
+(() => {
+  'use strict';
+
+  // ---------- Pure ----------
+  // A small seeded random source (mulberry32), so a mock built from a seed is the same every time
+  function rng(seed) {
+    let a = seed >>> 0;
+    return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  function shuffle(list, rnd) { const a = list.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  // An item is used once two reviews have stamped it (acca/tools/FORMAT.md)
+  const live = q => !!q && Array.isArray(q.rev) && q.rev.includes('solve') && q.rev.includes('fact');
+  const sameList = (a, b) => Array.isArray(a) && Array.isArray(b) && a.length === b.length && a.every((v, i) => v === b[i]);
+  // A typed number as the learner wrote it: commas as thousands separators, a leading currency sign or a trailing
+  // % are allowed; anything else is no answer
+  function parseNum(s) {
+    if (typeof s === 'number') return Number.isFinite(s) ? s : NaN;
+    const t = String(s == null ? '' : s).trim().replace(/^[\u2212\u2013]/, '-').replace(/^([-+]?)\s*[$£€]/, '$1').replace(/%$/, '').replace(/,(?=\d{3}(\D|$))/g, '').trim();
+    return /^[-+]?(\d+\.?\d*|\.\d+)$/.test(t) ? Number(t) : NaN;
+  }
+  // Is a response right? (mr: the same set, in any order; num: equal once rounded to the answer's places)
+  function right(q, r) {
+    if (!q || r == null) return false;
+    if (q.type === 'mc') return r === q.answer;
+    if (q.type === 'mr') return Array.isArray(r) && sameList(r.slice().sort((x, y) => x - y), q.answer);
+    if (q.type === 'match') return sameList(r, q.answer);
+    if (q.type === 'num') { const v = parseNum(r); return Number.isFinite(v) && Number(v.toFixed(q.answer.dp)) === q.answer.value; }
+    return false;
+  }
+  const score = (q, r) => (right(q, r) ? q.marks : 0);
+  const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : !r.length) : String(r).trim() === '');
+
+  // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
+  // plan: { otq2, otq1, mtq }. Section A is shared out over the areas in proportion to their outcomes (largest
+  // remainder; ACCA publishes no weights, so this is an approximation), Section B takes one multi-task question per
+  // area. Returns { seed, plan, items: [{ q, area, section: 'A' } | { m, area, section: 'B' }] } or null when the
+  // bank cannot fill the plan
+  function share(total, weight) {
+    const keys = Object.keys(weight).filter(k => weight[k] > 0), sum = keys.reduce((s, k) => s + weight[k], 0);
+    const raw = keys.map(k => ({ k, v: total * weight[k] / sum })), out = {};
+    raw.forEach(x => { out[x.k] = Math.floor(x.v); });
+    let left = total - raw.reduce((s, x) => s + out[x.k], 0);
+    raw.slice().sort((a, b) => (b.v - Math.floor(b.v)) - (a.v - Math.floor(a.v)) || (a.k < b.k ? -1 : 1)).forEach(x => { if (left > 0) { out[x.k]++; left--; } });
+    return out;
+  }
+  function buildMock(bank, plan, seed) {
+    const rnd = rng(seed), items = [];
+    for (const marks of [2, 1]) {
+      const n = marks === 2 ? plan.otq2 : plan.otq1, per = share(n, bank.weight);
+      for (const area of Object.keys(per).sort()) {
+        const pool = shuffle(bank.questions.filter(x => x.area === area && x.q.marks === marks), rnd);
+        // (spread over outcomes: one question per outcome before any outcome gets a second)
+        const byO = {}; pool.forEach(x => { (byO[x.q.o] = byO[x.q.o] || []).push(x); });
+        const lanes = shuffle(Object.values(byO), rnd), pick = [];
+        for (let round = 0; pick.length < per[area] && lanes.some(l => l.length > round); round++) lanes.forEach(l => { if (pick.length < per[area] && l[round]) pick.push(l[round]); });
+        if (pick.length < per[area]) return null;
+        pick.forEach(x => items.push({ q: x.q, area, section: 'A' }));
+      }
+    }
+    const areas = Object.keys(bank.weight).filter(a => bank.weight[a] > 0).sort();
+    const mt = [];
+    for (const area of shuffle(areas, rnd)) {
+      if (mt.length >= plan.mtq) break;
+      const pool = bank.mtq.filter(x => x.area === area);
+      if (pool.length) mt.push({ m: pool[Math.floor(rnd() * pool.length)].m, area, section: 'B' });
+    }
+    if (mt.length < plan.mtq) return null;
+    const a = shuffle(items, rnd);
+    return { seed, plan, items: a.concat(mt.sort((x, y) => (x.area < y.area ? -1 : 1))) };
+  }
+  // The marks of a paper. resps: one entry per item (an MTQ's entry is an array, one per part).
+  // Returns { got, max, pct, pass, section: { A: [got, max], B: [...] }, area: { a: [got, max] }, missed: [outcome ids] }
+  function scoreMock(paper, resps, passMark) {
+    const out = { got: 0, max: 0, section: { A: [0, 0], B: [0, 0] }, area: {}, missed: [] };
+    const add = (sec, area, got, max) => { out.got += got; out.max += max; out.section[sec][0] += got; out.section[sec][1] += max; const a = out.area[area] = out.area[area] || [0, 0]; a[0] += got; a[1] += max; };
+    const missed = new Set();
+    paper.items.forEach((it, i) => {
+      const r = resps[i];
+      if (it.section === 'A') { const g = score(it.q, r); add('A', it.area, g, it.q.marks); if (!g) missed.add(it.q.o); return; }
+      it.m.items.forEach((q, k) => { const g = score(q, Array.isArray(r) ? r[k] : null); add('B', it.area, g, q.marks); if (!g) (it.m.o || []).forEach(o => missed.add(o)); });
+    });
+    out.pct = out.max ? Math.round(1000 * out.got / out.max) / 10 : 0;
+    out.pass = out.pct >= (passMark == null ? 50 : passMark);
+    out.missed = Array.from(missed).sort();
+    return out;
+  }
+
+  const api = { rng, shuffle, live, parseNum, right, score, blank, share, buildMock, scoreMock };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
+
+  // ---------- Drawing (pages only) ----------
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const LETTER = 'ABCDEF';
+  // Draws a question into box. opts: { order (true: shuffle the options for display), rnd, value (a response to
+  // restore), onChange(resp), onPick (mc only: called at once with the choice, for instant answers) }.
+  // Returns { value(), show(feedback: true) marks right and wrong and locks, lock() }. Options keep their index
+  // in data-i whatever order they are shown in, so responses are always indexes into the data.
+  function render(q, box, opts) {
+    const o = opts || {}, rnd = o.rnd || Math.random;
+    let resp = o.value != null ? JSON.parse(JSON.stringify(o.value)) : q.type === 'mr' ? [] : q.type === 'match' ? q.rows.map(() => null) : q.type === 'num' ? '' : null;
+    let locked = false;
+    const changed = () => { if (o.onChange) o.onChange(resp); };
+    box.innerHTML = '';
+    if (q.type === 'mc' || q.type === 'mr') {
+      const order = o.order ? shuffle(q.options.map((_, i) => i), rnd) : q.options.map((_, i) => i);
+      const list = document.createElement('div');
+      list.className = 'ac-opts' + (q.type === 'mr' ? ' multi' : '');
+      list.setAttribute('role', q.type === 'mr' ? 'group' : 'radiogroup');
+      order.forEach((i, k) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'ac-opt'; b.dataset.i = i;
+        b.setAttribute(q.type === 'mr' ? 'aria-pressed' : 'aria-checked', 'false');
+        if (q.type === 'mc') b.setAttribute('role', 'radio');
+        b.innerHTML = `<span class="ac-key" aria-hidden="true">${LETTER[k]}</span><span class="ac-txt">${esc(q.options[i])}</span>`;
+        list.appendChild(b);
+      });
+      const sync = () => list.querySelectorAll('.ac-opt').forEach(b => {
+        const i = Number(b.dataset.i), on = q.type === 'mr' ? resp.includes(i) : resp === i;
+        b.classList.toggle('on', on); b.setAttribute(q.type === 'mr' ? 'aria-pressed' : 'aria-checked', String(on));
+      });
+      list.addEventListener('click', e => {
+        const b = e.target.closest('.ac-opt'); if (!b || locked) return;
+        const i = Number(b.dataset.i);
+        if (q.type === 'mc') { resp = i; sync(); changed(); if (o.onPick) o.onPick(i); return; }
+        resp = resp.includes(i) ? resp.filter(x => x !== i) : resp.concat(i).sort((x, y) => x - y);
+        sync(); changed();
+      });
+      box.appendChild(list); sync();
+      return {
+        value: () => resp,
+        lock: () => { locked = true; list.querySelectorAll('.ac-opt').forEach(b => { b.disabled = true; }); },
+        show() {
+          locked = true;
+          const keys = q.type === 'mr' ? q.answer : [q.answer];
+          list.querySelectorAll('.ac-opt').forEach(b => {
+            const i = Number(b.dataset.i), chosen = q.type === 'mr' ? resp.includes(i) : resp === i;
+            b.disabled = true;
+            if (keys.includes(i)) b.classList.add('right'); else if (chosen) b.classList.add('wrong');
+            if (!keys.includes(i) && q.wrong && q.wrong[i] && chosen) {
+              const why = document.createElement('span'); why.className = 'ac-why-wrong'; why.textContent = q.wrong[i]; b.appendChild(why);
+            }
+          });
+        }
+      };
+    }
+    if (q.type === 'match') {
+      const t = document.createElement('div');
+      t.className = 'ac-match';
+      q.rows.forEach((row, r) => {
+        const id = `m-${q.id}-${r}`.replace(/[^a-zA-Z0-9-]/g, '');
+        const line = document.createElement('div'); line.className = 'ac-mrow';
+        line.innerHTML = `<label for="${id}">${esc(row)}</label><select id="${id}" data-r="${r}"><option value="">Choose…</option>${q.cols.map((c, k) => `<option value="${k}">${esc(c)}</option>`).join('')}</select>`;
+        t.appendChild(line);
+      });
+      t.querySelectorAll('select').forEach(s => { if (resp[Number(s.dataset.r)] != null) s.value = String(resp[Number(s.dataset.r)]); });
+      t.addEventListener('change', e => { const s = e.target; if (locked || !s.dataset) return; resp[Number(s.dataset.r)] = s.value === '' ? null : Number(s.value); changed(); });
+      box.appendChild(t);
+      return {
+        value: () => resp,
+        lock: () => { locked = true; t.querySelectorAll('select').forEach(s => { s.disabled = true; }); },
+        show() {
+          locked = true;
+          t.querySelectorAll('.ac-mrow').forEach((line, r) => {
+            const s = line.querySelector('select'); s.disabled = true;
+            const ok = resp[r] === q.answer[r];
+            line.classList.add(ok ? 'right' : 'wrong');
+            if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + q.cols[q.answer[r]]; line.appendChild(k); }
+          });
+        }
+      };
+    }
+    if (q.type === 'num') {
+      const id = `n-${q.id}`.replace(/[^a-zA-Z0-9-]/g, '');
+      const w = document.createElement('div'); w.className = 'ac-num';
+      const unit = q.answer.unit || '', pre = unit === '$' || unit === '£' || unit === '€';
+      w.innerHTML = `<label class="sr" for="${id}">Your answer</label>${pre ? `<span class="ac-unit">${esc(unit)}</span>` : ''}<input id="${id}" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">${!pre && unit ? `<span class="ac-unit">${esc(unit)}</span>` : ''}<span class="ac-dp">${q.answer.dp ? `to ${q.answer.dp} decimal place${q.answer.dp > 1 ? 's' : ''}` : 'a whole number'}</span>`;
+      const input = w.querySelector('input'); input.value = resp || '';
+      input.addEventListener('input', () => { if (!locked) { resp = input.value; changed(); } });
+      box.appendChild(w);
+      return {
+        value: () => resp,
+        lock: () => { locked = true; input.disabled = true; },
+        show() {
+          locked = true; input.disabled = true;
+          const ok = right(q, resp);
+          w.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + q.answer.value.toFixed(q.answer.dp) + (unit && !pre ? unit : ''); w.appendChild(k); }
+        }
+      };
+    }
+    box.textContent = 'Unknown question type';
+    return { value: () => null, lock() {}, show() {} };
+  }
+  // The why-panel after an answer: why the key is right (and the working for a number)
+  function whyHtml(q) {
+    const steps = q.type === 'num' && q.steps ? `<ol class="ac-steps">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '';
+    return `<p class="ac-why">${esc(q.why)}</p>${steps}`;
+  }
+  // Lesson points may use **bold**
+  const rich = s => esc(s).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+  // Loads one data script (a part file); resolves when it has run
+  function load(src) {
+    return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('load ' + src)); document.head.appendChild(s); });
+  }
+  window.AccaEngine = Object.assign(api, { render, whyHtml, rich, esc, load });
+})();
