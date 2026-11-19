@@ -104,7 +104,24 @@
     return out;
   }
 
-  const api = { rng, shuffle, live, parseNum, right, score, partial, fixedOrder, blank, share, buildMock, scoreMock };
+  // What the learner has to do, in words, and how many picks a multiple-response question wants
+  const TFW = /^(true|false|yes|no)$/i;
+  function task(q) {
+    if (q.type === 'mc') return q.options.length === 2 && q.options.every(o => TFW.test(o)) ? (/^(yes|no)$/i.test(q.options[0]) ? 'Yes or no?' : 'True or false?') : 'Choose ONE';
+    if (q.type === 'mr') return `Choose ${['', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE'][q.answer.length] || q.answer.length}`;
+    if (q.type === 'match') return q.cols.length === 2 && q.cols.every(c => TFW.test(c)) ? 'Answer each row' : 'Match each row';
+    return 'Type the number';
+  }
+  // A response complete enough to check: every pick a multiple-response question asks for, every row of a grid
+  const ready = (q, r) => (q.type === 'mr' ? Array.isArray(r) && r.length === q.answer.length : q.type === 'match' ? Array.isArray(r) && r.every(x => x != null) : !blank(q, r));
+  // The right answer in words, for the feedback
+  function keyText(q) {
+    if (q.type === 'mc') return q.options[q.answer];
+    if (q.type === 'mr') return q.answer.map(i => q.options[i]).join(' · ');
+    if (q.type === 'match') return q.rows.map((r, i) => `${r} → ${q.cols[q.answer[i]]}`).join('\n');
+    return q.answer.value.toFixed(q.answer.dp) + (q.answer.unit && !/^[$£€]$/.test(q.answer.unit) ? q.answer.unit : '');
+  }
+  const api = { rng, shuffle, live, parseNum, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------
@@ -170,25 +187,35 @@
       let h = 2166136261; for (const ch of String(q.id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
       let rowOrder = shuffle(q.rows.map((_, i) => i), rng(h));
       if (rowOrder.every((r, k) => q.answer[r] === k)) rowOrder = rowOrder.slice(1).concat(rowOrder[0]);
-      rowOrder.map(r => [q.rows[r], r]).forEach(([row, r]) => {
-        const id = `m-${q.id}-${r}`.replace(/[^a-zA-Z0-9-]/g, '');
-        const line = document.createElement('div'); line.className = 'ac-mrow';
-        line.innerHTML = `<label for="${id}">${esc(row)}</label><select id="${id}" data-r="${r}"><option value="">Choose…</option>${q.cols.map((c, k) => `<option value="${k}">${esc(c)}</option>`).join('')}</select>`;
+      // Each row is a card with its answers as buttons to tap (the exam's grid; a phone's drop-down is slow)
+      rowOrder.forEach(r => {
+        const line = document.createElement('div'); line.className = 'ac-mrow'; line.setAttribute('role', 'group');
+        const lid = `m-${q.id}-${r}`.replace(/[^a-zA-Z0-9-]/g, '');
+        line.setAttribute('aria-labelledby', lid);
+        line.innerHTML = `<p class="ac-mlabel" id="${lid}">${esc(q.rows[r])}</p><div class="ac-seg${q.cols.length > 2 ? ' many' : ''}">${q.cols.map((c, k) =>
+          `<button type="button" data-r="${r}" data-c="${k}" aria-pressed="false">${esc(c)}</button>`).join('')}</div>`;
         t.appendChild(line);
       });
-      t.querySelectorAll('select').forEach(s => { if (resp[Number(s.dataset.r)] != null) s.value = String(resp[Number(s.dataset.r)]); });
-      t.addEventListener('change', e => { const s = e.target; if (locked || !s.dataset) return; resp[Number(s.dataset.r)] = s.value === '' ? null : Number(s.value); changed(); });
-      box.appendChild(t);
+      const sync = () => t.querySelectorAll('.ac-seg button').forEach(bt => {
+        const on = resp[Number(bt.dataset.r)] === Number(bt.dataset.c); bt.classList.toggle('on', on); bt.setAttribute('aria-pressed', String(on));
+      });
+      t.addEventListener('click', e => {
+        const bt = e.target.closest('.ac-seg button'); if (!bt || locked) return;
+        resp[Number(bt.dataset.r)] = Number(bt.dataset.c); sync(); changed();
+      });
+      box.appendChild(t); sync();
       return {
         value: () => resp,
-        lock: () => { locked = true; t.querySelectorAll('select').forEach(s => { s.disabled = true; }); },
+        lock: () => { locked = true; t.querySelectorAll('.ac-seg button').forEach(bt => { bt.disabled = true; }); },
         show() {
           locked = true;
           t.querySelectorAll('.ac-mrow').forEach(line => {
-            const s = line.querySelector('select'), r = Number(s.dataset.r); s.disabled = true;
-            const ok = resp[r] === q.answer[r];
+            const r = Number(line.querySelector('.ac-seg button').dataset.r), ok = resp[r] === q.answer[r];
             line.classList.add(ok ? 'right' : 'wrong');
-            if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + q.cols[q.answer[r]]; line.appendChild(k); }
+            line.querySelectorAll('.ac-seg button').forEach(bt => {
+              bt.disabled = true; const c = Number(bt.dataset.c);
+              if (c === q.answer[r]) bt.classList.add('key'); else if (c === resp[r]) bt.classList.add('miss');
+            });
           });
         }
       };
