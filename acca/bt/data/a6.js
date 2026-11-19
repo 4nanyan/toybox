@@ -155,10 +155,10 @@
     },
     {
       id: "a6a-06", o: "a6a", type: "mc", marks: 2, diff: 3,
-      stem: "Consider the following statements:\n1. A social trend concerns how people think and live, such as their values, tastes and lifestyles.\n2. Demographic change affects the supply of labour but has no effect on demand.\nWhich of the statements is/are correct?",
+      stem: "Consider the following statements:\n1. Demographic change affects the supply of labour but has no effect on demand.\n2. A social trend concerns how people think and live, such as their values, tastes and lifestyles.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 1 is correct: social trends are about values, tastes and lifestyles.", 2: "Statement 2 is wrong: demographic change shifts demand too, for example for healthcare as a population ages.", 3: "Statement 1 is correct: it describes what a social trend is." },
+      answer: 1,
+      wrong: { 0: "Statement 2 is correct: social trends are about values, tastes and lifestyles.", 2: "Statement 1 is wrong: demographic change shifts demand too, for example for healthcare as a population ages.", 3: "Statement 2 is correct: it describes what a social trend is." },
       why: "Social trends are about how people think and live. Demographic change is about the population itself, and it changes demand (healthcare, schools, housing) as well as the supply of labour.",
       rev: []
     },
@@ -497,10 +497,10 @@
     },
     {
       id: "a6c-14", o: "a6c", type: "mc", marks: 2, diff: 2,
-      stem: "Ingrid, a minister in the made-up country of Dorvia, wants to reduce the strain that an ageing population puts on public finances. She proposes:\n1. Raising the state pension age in steps, linked to life expectancy.\n2. Lowering the age at which the state pension is paid to 60.\nWhich of her proposals would help her aim?",
+      stem: "Ingrid, a minister in the made-up country of Dorvia, wants to reduce the strain that an ageing population puts on public finances. She proposes:\n1. Lowering the age at which the state pension is paid to 60.\n2. Raising the state pension age in steps, linked to life expectancy.\nWhich of her proposals would help her aim?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "An earlier pension age means paying pensions for longer and losing tax from people who stop work.", 2: "Proposal 2 adds to pension spending and cuts labour supply, so it works against her aim.", 3: "Proposal 1 helps: people work and pay tax for longer and pensions are paid for fewer years." },
+      answer: 1,
+      wrong: { 0: "An earlier pension age means paying pensions for longer and losing tax from people who stop work.", 2: "Proposal 1 adds to pension spending and cuts labour supply, so it works against her aim.", 3: "Proposal 2 helps: people work and pay tax for longer and pensions are paid for fewer years." },
       why: "A later state pension age cuts pension spending and keeps people in taxed work. Lowering it does the opposite, adding to the strain from more dependants per worker.",
       rev: []
     },
