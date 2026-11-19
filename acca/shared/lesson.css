@@ -26,15 +26,31 @@
 .lc-title { margin: 0; font-size: 19px; line-height: 1.3; }
 .lc-hint { margin: 0; font-size: 13px; color: var(--text-2); }
 
-/* The big idea */
-.lc-idea { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 12px 4px; text-align: center; }
-.lc-badge { background: rgba(255, 255, 255, 0.14); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25); }
-.lc-badge { width: 92px; height: 92px; border-radius: 28px; display: grid; place-items: center; color: var(--c);
-  background: radial-gradient(circle at 30% 25%, rgba(var(--c-rgb), 0.22), rgba(var(--c-rgb), 0.08)); box-shadow: inset 0 0 0 1px rgba(var(--c-rgb), 0.18); }
-.lc-ref { margin: 0; font-size: 13px; font-weight: 800; color: var(--c); background: rgba(var(--c-rgb), 0.1); padding: 4px 12px; border-radius: 999px; }
-.lc-tldr { margin: 0; font-size: 23px; line-height: 1.35; font-weight: 700; letter-spacing: -0.01em; }
-
-.lc-goal { margin: 0; font-size: 14px; line-height: 1.45; color: var(--text-2); }
+/* The big idea: a frame like a short video's, a dark neutral ground (not the blue course colour: the caption's
+   white and red do not sit on it, owner 2026-11-20) with a soft light behind the picture and a fine grain; the
+   short caption on top, the sentence under it in plain text */
+.card-idea .lc-in { color: #f2efe9; background:
+  radial-gradient(120% 70% at 50% 30%, rgba(255, 244, 222, 0.13), rgba(255, 244, 222, 0) 60%),
+  linear-gradient(180deg, #24252a 0%, #141518 100%); position: relative; isolation: isolate; }
+.card-idea .lc-in::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: 0.09; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.lc-idea { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 12px 4px; text-align: center; }
+.lc-badge { width: 84px; height: 84px; border-radius: 26px; display: grid; place-items: center; color: #fff;
+  background: rgba(255, 255, 255, 0.08); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16), 0 10px 30px rgba(0, 0, 0, 0.35); }
+.lc-ref { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.7); border: 1px solid rgba(255, 255, 255, 0.22); padding: 3px 11px; border-radius: 999px; }
+.lc-cap { font-size: 25px; margin: 4px 0 2px; }
+.lc-cap span { box-shadow: inset 0 -5px 0 #d7262e, 0 6px 18px rgba(0, 0, 0, 0.4); }
+.lc-tldr { margin: 0; font-size: 18px; line-height: 1.5; font-weight: 500; max-width: 30em; }
+.card-idea .lc-tldr b { color: #fff; font-weight: 800; }
+.lc-goal { margin: 0; font-size: 13px; line-height: 1.45; color: rgba(255, 255, 255, 0.5); }
+@media (max-height: 640px) {
+  .lc-idea { gap: 10px; padding: 4px 0; }
+  .lc-badge { width: 60px; height: 60px; border-radius: 20px; }
+  .lc-badge .ic.lg { width: 32px; height: 32px; }
+  .lc-cap { font-size: 20px; }
+  .lc-tldr { font-size: 16px; line-height: 1.42; }
+  .lc-goal { display: none; } /* (the outcome text is also on the part page) */
+}
 
 /* Key points */
 .lc-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
@@ -42,7 +58,7 @@
 .lc-num { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: var(--c); color: #fff; font-weight: 800; font-size: 16px; }
 .lc-points h3 { margin: 4px 0 6px; font-size: 17px; line-height: 1.3; }
 .lc-points p { margin: 0; font-size: 16px; line-height: 1.55; }
-.lc-points b, .vx b, .lc-tldr b { color: var(--c); }
+.lc-points b, .vx b { color: var(--c); }
 
 /* Pictures */
 .vx { display: grid; gap: 3px; }

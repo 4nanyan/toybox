@@ -1,6 +1,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a6 = {
   lessons: {
     a6a: {
+      cap: "Tastes change",
       tldr: "Social and cultural trends change what customers buy, what staff expect and how a firm's conduct is judged.",
       icon: "people",
       points: [
@@ -54,6 +55,7 @@
       }
     },
     a6b: {
+      cap: "Who, how many, where",
       tldr: "Births, deaths, migration and urbanisation change a population's size, age and location, and so demand and the supply of labour.",
       icon: "growth",
       points: [
@@ -111,6 +113,7 @@
       }
     },
     a6c: {
+      cap: "Change it or adapt",
       tldr: "Governments answer demographic change by changing the population (births, migration) or adapting to it (later retirement, saving, care).",
       icon: "flag",
       points: [

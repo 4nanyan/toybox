@@ -603,8 +603,9 @@ step of the worked example taps and its answer rings a bell. A sound switch sits
 pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
 Captions (owner, 2026-11-20, from a short video's caption style): heavy capitals on white boxes with a red rule
 under each line (`.cap`), only for a short line on a light ground: "Outcome learnt!" / "<part> complete!" when an
-outcome is learnt, and "Pass!" on a mock result. Not on long text and not on the blue course colour (owner: the
-contrast does not work there), so a lesson's big-idea card stays plain text on the white card.
+outcome is learnt, "Pass!" on a mock result, and each lesson's first card: a caption of at most 4 words (`cap`,
+checked by check_bt.js) on a dark neutral ground made to suit it (soft light, fine grain), the one-sentence idea under
+it in plain text. Never on long text and never on the blue course colour (owner: the contrast does not work there).
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

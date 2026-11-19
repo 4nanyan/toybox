@@ -2,6 +2,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a2 = {
   lessons: {
     a2d: {
+      cap: "Agency costs",
       tldr: "An agent acts for a principal; because the agent knows more and has aims of its own, principals bear agency costs to keep control.",
       icon: "handshake",
       points: [
@@ -60,6 +61,7 @@
       }
     },
     a2a: {
+      cap: "Who has a stake?",
       tldr: "Stakeholders are internal, connected (linked by contract or investment) or external, and each group wants something different.",
       icon: "stakeholders",
       points: [
@@ -111,6 +113,7 @@
       }
     },
     a2b: {
+      cap: "Power × interest",
       tldr: "Mendelow maps stakeholders by power and interest to decide how much attention each needs: key players get the most.",
       icon: "target",
       points: [
@@ -166,6 +169,7 @@
       }
     },
     a2c: {
+      cap: "Balance the aims",
       tldr: "Stakeholder aims often clash over limited resources, so organisations balance them and settle for results each group accepts.",
       icon: "scale",
       points: [

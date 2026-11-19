@@ -1,6 +1,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a7 = {
   lessons: {
     a7a: {
+      cap: "Tech rewrites business",
       tldr: "Technology changes what a firm sells, how it works and how it earns money, and e-commerce reshapes who sells to whom.",
       icon: "cpu",
       points: [
@@ -53,6 +54,7 @@
       }
     },
     a7b: {
+      cap: "Flatter and leaner",
       tldr: "Technology lets firms automate, cut levels and staff and buy work in, giving flatter, leaner and more flexible organisations.",
       icon: "layers",
       points: [
@@ -108,6 +110,7 @@
       }
     },
     a7c: {
+      cap: "Beyond bookkeeping",
       tldr: "As technology takes over routine bookkeeping, accountants move to analysis, advice, controls and constant learning.",
       icon: "chart",
       points: [

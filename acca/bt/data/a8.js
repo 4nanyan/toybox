@@ -1,6 +1,7 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a8 = {
   lessons: {
     a8a: {
+      cap: "Six outside forces",
       tldr: "PESTEL sorts the outside world a firm cannot control into six headings, to find its opportunities and threats.",
       icon: "globe",
       points: [
@@ -55,6 +56,7 @@
       }
     },
     a8b: {
+      cap: "Five forces",
       tldr: "Five forces set how much profit an industry allows: the stronger they are, the lower the profit potential.",
       icon: "arrows",
       points: [
@@ -106,6 +108,7 @@
       }
     },
     a8c: {
+      cap: "The value chain",
       tldr: "The value chain splits a firm into five primary and four support activities whose value, less their cost, is the margin.",
       icon: "factory",
       points: [
@@ -169,6 +172,7 @@
       }
     },
     a8d: {
+      cap: "SWOT and strategy",
       tldr: "SWOT sums up internal strengths and weaknesses against external opportunities and threats; Porter's generic strategies show how to win.",
       icon: "target",
       points: [
@@ -225,6 +229,7 @@
       }
     },
     a8e: {
+      cap: "Value networks",
       tldr: "The value a customer gets is built by a network of suppliers, partners, distributors and even customers, not by one firm alone.",
       icon: "handshake",
       points: [
@@ -278,6 +283,7 @@
       }
     },
     a8f: {
+      cap: "Win every day",
       tldr: "A firm stays competitive through what it does well day after day: products, quality, cost, brand, service, people and supply.",
       icon: "flag",
       points: [
