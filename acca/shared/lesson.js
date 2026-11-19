@@ -181,6 +181,8 @@
       say.textContent = `Card ${i + 1} of ${cards.length}`;
     }
     window.addEventListener('resize', () => place(cur, 0, false));
+    // (a browser that still scrolls the box sideways, e.g. to show a text selection, is put back at once)
+    track.addEventListener('scroll', () => { if (track.scrollLeft) track.scrollLeft = 0; }, { passive: true });
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
     track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
