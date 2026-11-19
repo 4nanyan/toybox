@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-20.5';
+  const DATA_V = '2026-11-20.6';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
@@ -97,12 +97,12 @@
     page(i, forward) {
       const now = Date.now(); if (now - lastPage < 70) return; lastPage = now;
       const k = Math.max(0, Math.min(PENTA.length - 1, i));
-      tone([PENTA[k] * (forward === false ? 0.9439 : 1)], 0.05, 0.07);
+      tone([PENTA[k] * (forward === false ? 0.9439 : 1)], 0.05, 0.13);
     },
-    flip(open) { tone(open ? [880, 1175] : [1175, 880], 0.045, 0.09); },
-    step(k) { tone([PENTA[Math.min(PENTA.length - 1, 2 + k)]], 0.05, 0.1); },
-    reveal() { tone([784, 988, 1175], 0.07, 0.14); },
-    ui() { tone([660], 0.05, 0.08); },
+    flip(open) { tone(open ? [880, 1175] : [1175, 880], 0.045, 0.15); },
+    step(k) { tone([PENTA[Math.min(PENTA.length - 1, 2 + k)]], 0.05, 0.15); },
+    reveal() { tone([784, 988, 1175], 0.07, 0.2); },
+    ui() { tone([660], 0.05, 0.13); },
     pressed() { tone([523], 0.05, 0.08); }
   };
   let lastPage = 0;
