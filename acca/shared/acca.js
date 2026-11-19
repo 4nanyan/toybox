@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-20.2';
+  const DATA_V = '2026-11-20.3';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
@@ -76,5 +76,20 @@
   const mocks = () => { const v = get(MOCKS); return Array.isArray(v) ? v : []; };
   function addMock(rec) { const a = mocks(); a.push(rec); put(MOCKS, a.slice(-50)); }
 
-  window.Acca = { DATA_V, GROUP, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
+  // Sound: the study apps' acoustic marimba voice (shared/cafe.js), the same notes as chinese/study; on unless the
+  // learner turns it off (saved per device). Haptics: a short tap on phones that have them, with the sound
+  const PREFS = 'acca-prefs';
+  const prefs = Object.assign({ sound: true }, get(PREFS) || {});
+  const tone = (freqs, gap, vol) => { if (!prefs.sound || !window.ToyboxCafe) return; try { ToyboxCafe.marimba(freqs, gap, vol); } catch (e) {} };
+  const buzz = ms => { if (prefs.sound && navigator.vibrate) { try { navigator.vibrate(ms); } catch (e) {} } };
+  const sound = {
+    on: () => prefs.sound,
+    toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); return prefs.sound; },
+    pick(n) { if (prefs.sound && window.ToyboxCafe) { try { ToyboxCafe.tap(n || 1); } catch (e) {} } },
+    correct() { tone([660, 880], 0.09, 0.245); },
+    wrong() { tone([220], 0.07, 0.21); buzz(12); },
+    learnt() { tone([660, 880, 1175], 0.09, 0.245); buzz(20); },
+    done() { tone([523, 659, 784, 1047], 0.12, 0.245); }
+  };
+  window.Acca = { sound, DATA_V, GROUP, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();

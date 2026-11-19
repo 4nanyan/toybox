@@ -13,25 +13,33 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.2">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.2">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.3">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.3">
 </head>
 <body>
   <header class="bar">
     <a class="icon-btn" href="../" aria-label="Back to BT"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
     <div class="bar-title"><strong id="title">ACCA BT</strong><span id="subtitle"></span></div>
+    <button type="button" class="icon-btn" id="sound-btn" aria-pressed="true"></button>
     <button type="button" class="icon-btn" id="lesson-btn" aria-label="Lesson" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2.5h7.5L13 5v8.5H3z"/><path d="M5.5 7h5M5.5 9.5h5"/></svg></button>
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.2"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.2"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.2"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.3"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.3"></script>
+  <script src="../../../shared/cafe.js?v=2026-11-11.4"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.3"></script>
   <script src="../../../shared/app.js?v=2026-11-20.1"></script>
   <script>
   (() => {
     'use strict';
+    // The sound switch in the bar (acca/shared/acca.js sound)
+    const SND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>', SND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>';
+    const sndBtn = document.getElementById('sound-btn');
+    const sndSync = () => { const on = window.Acca.sound.on(); sndBtn.innerHTML = on ? SND_ON : SND_OFF; sndBtn.setAttribute('aria-pressed', String(on)); sndBtn.setAttribute('aria-label', on ? 'Sound on' : 'Sound off'); };
+    sndBtn.addEventListener('click', () => { window.Acca.sound.toggle(); sndSync(); });
+    sndSync();
     // Three ways in: ?set=<part> learns a part outcome by outcome (lesson, then questions until three different
     // ones are right at the first try in a row, one of them worth 2 marks); ?mode=mixed[&areas=a,b] mixes
     // questions over everything learnt (or the areas named), weak outcomes more often; ?mode=review asks the
@@ -55,7 +63,7 @@
       s[ok ? 0 : 1]++; p.last[o] = qid;
       A.saveProgress(key, p);
       // (the daily goal, the streak and Continue, as in every Toybox study app)
-      if (window.ToyboxApp) ToyboxApp.answered(key);
+      if (window.ToyboxApp) ToyboxApp.answered(key, { sound: A.sound.on() });
     }
 
     function start() {
@@ -203,7 +211,7 @@
       let i = 0, right = 0;
       const one = () => {
         if (i >= list.length) {
-          fit(false);
+          fit(false); A.sound.done();
           page.innerHTML = `<h2>${esc(doneTitle)}</h2><p class="score-big ${right / list.length >= 0.5 ? 'pass' : 'fail'}">${right}/${list.length}</p><div class="btn-row"><a class="btn-solid" href="../">Back to BT</a></div>`;
           return;
         }
@@ -252,6 +260,7 @@
       const ctl = E.render(q, box, {
         order: q.type === 'mc' || q.type === 'mr',
         onChange: r => {
+          if (q.type !== 'num') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
           if (check) check.disabled = !E.ready(q, r);
           if (count) { count.textContent = `${r.length} of ${q.answer.length} chosen`; count.classList.toggle('full', r.length === q.answer.length); }
         },
@@ -264,6 +273,7 @@
         ctl.show();
         if (check) check.hidden = true;
         const d = decide(ok);
+        if (d.learnt) A.sound.learnt(); else if (ok) A.sound.correct(); else A.sound.wrong();
         const run = page.querySelector('.aq-run');
         if (run && c.need) run.outerHTML = dotsHtml(d.full ? c.need : ok ? Math.min(c.need, c.run + 1) : 0, c.need);
         const key = q.type === 'match' ? '' : `<p class="aq-key"><span>Answer</span> ${esc(E.keyText(q))}</p>`;

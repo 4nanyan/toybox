@@ -584,7 +584,11 @@ three dots for the run of right answers that learns the outcome, a long stem spl
 ask (in bold), gaps drawn as gaps, the task in words ("Choose TWO" with a count, "Answer each row", "Type the
 number"), grids as rows of tap buttons instead of drop-downs (the mock exam too), and a sheet with a coloured
 verdict, the right answer in words when missed, the explanation, and "Outcome learnt" with a check on the third
-right answer.
+right answer. Sound (2026-11-20): the study apps' marimba voice from shared/cafe.js, the same notes as
+chinese/study (a soft tap on each pick, a rising pair when right, a low note and a short vibration when wrong, a
+three-note rise when an outcome is learnt, a chime at the end of a list and when a mock is submitted, the quick
+check in a lesson too), with a sound switch in the bar of the study and mock pages (`acca-prefs`), and the daily-goal
+chime through `ToyboxApp.answered`.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

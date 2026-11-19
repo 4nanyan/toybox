@@ -184,6 +184,7 @@
         if (b.disabled) return;
         const i = Number(b.dataset.i), ok = i === c.answer;
         box.querySelectorAll('.lc-opts .ac-opt').forEach(x => { x.disabled = true; const k = Number(x.dataset.i); if (k === c.answer) x.classList.add('right'); else if (k === i) x.classList.add('wrong'); });
+        if (window.Acca && Acca.sound) { if (ok) Acca.sound.correct(); else Acca.sound.wrong(); }
         why.hidden = false; why.className = 'lc-why ' + (ok ? 'good' : 'bad');
         why.innerHTML = `<b>${ok ? 'Right.' : 'Not quite.'}</b> ${esc(c.why)}`;
         dots[dots.length - 1].classList.add('done');
