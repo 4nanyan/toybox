@@ -42,7 +42,7 @@
         "**Remote working** (teleworking): staff work from home or elsewhere using the internet. For the employer: lower office costs, a wider talent pool, flexibility. Drawbacks: harder supervision and team building, less informal knowledge sharing, data security risks, and isolation for staff.",
         "**Delayering** removes one or more levels of management. Information systems make it possible because data that middle managers once collected and passed on is now available directly. Effects: wider spans of control, faster decisions and communication, lower costs, but heavier workloads and fewer promotion steps.",
         "**Downsizing** cuts the total number of employees to reduce costs. Risks: loss of skills and knowledge, lower morale and trust among those who remain (survivor syndrome), and redundancy costs.",
-        "**Outsourcing** contracts an outside provider to do an activity once done in-house (payroll, IT support, cleaning). Benefits: specialist skills, lower or more flexible cost (fixed staff costs become fees), focus on core activities. Risks: loss of control over quality, dependence on the supplier, loss of in-house expertise, confidentiality risk. **Offshoring** moves the activity abroad.",
+        "**Outsourcing** contracts an outside provider to do an activity once done in-house (payroll, IT support, cleaning). Benefits: specialist skills, lower or more flexible cost (fixed staff costs can become fees that vary with use), focus on core activities. Risks: loss of control over quality, dependence on the supplier, loss of in-house expertise, confidentiality risk. **Offshoring** moves the activity abroad.",
         "Together these changes tend to produce flatter, leaner and more flexible organisations, with a smaller core of staff and more work bought in.",
         "These are responses to technology and cost pressure, not cures: each saves cost but can harm quality, morale or control if badly managed."
       ],
@@ -78,7 +78,7 @@
       answer: 1,
       wrong: { 0: "That is delayering.", 2: "That is outsourcing.", 3: "That is reintermediation." },
       why: "Disintermediation cuts out the middlemen, for example a producer selling online direct to customers instead of through wholesalers or agents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-02", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -87,7 +87,7 @@
       answer: 3,
       wrong: { 0: "Delayering removes management levels, not sales channels.", 1: "Reintermediation adds new intermediaries; Quillmark is removing them.", 2: "Outsourcing hands an activity to an outside firm; Quillmark is taking selling in-house." },
       why: "By selling directly to readers Quillmark removes the bookshop from the supply chain: disintermediation, made possible by e-commerce.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-03", o: "a7a", type: "mc", marks: 1, diff: 1,
@@ -96,7 +96,7 @@
       answer: 0,
       wrong: { 1: "The smart watch is a new product.", 2: "App control changes what the customer buys: a product change.", 3: "A digital edition is a new form of the product." },
       why: "A process is how the work is done. Software-controlled ovens change how bread is made, while the bread sold stays the same.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-04", o: "a7a", type: "mc", marks: 1, diff: 2,
@@ -105,7 +105,7 @@
       answer: 2,
       wrong: { 0: "Trading round the clock is a benefit.", 1: "A wider market is a benefit.", 3: "Customer data helps personalise offers, so it is a benefit." },
       why: "Online, buyers see rivals' prices at once, so price transparency increases competition and can squeeze the seller's margins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-05", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -114,7 +114,7 @@
       answer: 0,
       wrong: { 1: "A monthly fee is smaller than a one-off licence price at the point of sale.", 2: "Subscribers pay for access; they do not own the software.", 3: "Subscribers expect continuing updates in return for their fee." },
       why: "A subscription business model turns one-off sales into recurring revenue, which is steadier and easier to forecast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-06", o: "a7a", type: "mc", marks: 2, diff: 3,
@@ -123,7 +123,7 @@
       answer: 3,
       wrong: { 0: "Lower barriers apply in home markets as well as abroad.", 1: "A website usually costs far less than a chain of shops.", 2: "Online shoppers switch easily, so loyalty gives little protection." },
       why: "E-commerce lowers barriers to entry: a new seller can reach customers online without the capital cost of shops, so more rivals can enter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-07", o: "a7a", type: "mc", marks: 1, diff: 2,
@@ -132,7 +132,7 @@
       answer: 2,
       wrong: { 0: "Neither party is a business.", 1: "The sellers are private individuals, not businesses.", 3: "No government body is buying." },
       why: "When both buyer and seller are private individuals the trade is consumer to consumer, even though a platform business runs the website.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-08", o: "a7a", type: "mr", marks: 2, diff: 2,
@@ -141,7 +141,7 @@
       answer: [1, 3],
       wrong: { 0: "Online customers can switch to rivals with one click.", 2: "Online selling increases price comparison." },
       why: "E-commerce widens the geographic market and handles orders more cheaply than staffed shops; it does not protect loyalty or prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-09", o: "a7a", type: "mr", marks: 2, diff: 3,
@@ -150,7 +150,7 @@
       answer: [0, 2],
       wrong: { 1: "Nothing in the case changes the management structure.", 3: "Nothing in the case moves production to another firm." },
       why: "The sensors and app change the product, and the monthly fee changes the business model from one-off sales to recurring revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-10", o: "a7a", type: "mr", marks: 1, diff: 1,
@@ -159,7 +159,7 @@
       answer: [0, 2, 4],
       wrong: { 1: "A cash market stall uses no digital model.", 3: "Making goods for stores is a traditional manufacturing model." },
       why: "Streaming subscriptions, freemium apps and online marketplaces that take a commission are all ways of earning revenue built on digital technology.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-11", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -168,7 +168,7 @@
       cols: ["Product", "Process", "Business model"],
       answer: [0, 1, 2, 1],
       why: "Self-parking changes what the buyer gets (product); robots and automatic checks change how work is done (process); pay-per-class changes how the gym earns money (business model).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7a-12", o: "a7a", type: "match", marks: 1, diff: 1,
@@ -177,7 +177,7 @@
       cols: ["B2B", "B2C", "C2C"],
       answer: [1, 0, 2],
       why: "Retailer to shopper is B2C, manufacturer to supplier is B2B, and student to student is C2C.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-01", o: "a7b", type: "mc", marks: 1, diff: 1,
@@ -186,7 +186,7 @@
       answer: 1,
       wrong: { 0: "That is downsizing.", 2: "That is offshoring.", 3: "That is automation." },
       why: "Delayering removes levels from the hierarchy, giving a flatter structure with wider spans of control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-02", o: "a7b", type: "mc", marks: 1, diff: 1,
@@ -195,7 +195,7 @@
       answer: 0,
       wrong: { 1: "That is remote working.", 2: "That is delayering.", 3: "That is disintermediation." },
       why: "Outsourcing hands an activity, such as payroll or IT support, to an external provider under a contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-03", o: "a7b", type: "mc", marks: 2, diff: 2,
@@ -204,25 +204,25 @@
       answer: 2,
       wrong: { 0: "Removing a level spreads the same staff over fewer managers.", 1: "Delayering removes posts, so reporting lines change.", 3: "Managers still supervise staff after delayering." },
       why: "With a level removed, the same number of staff report to fewer managers, so each remaining manager's span of control widens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-04", o: "a7b", type: "mc", marks: 2, diff: 2,
       stem: "Marlow Insurance installs a system that shows each team's results on a live dashboard. Regional managers, who used to compile these reports, are removed. What is the most likely benefit of this change?",
-      options: ["Each manager now supervises fewer people", "Staff morale is certain to rise", "Total management costs increase", "Decisions and information move faster"],
+      options: ["Each manager now supervises fewer people", "Staff morale rises as workloads fall", "Total management costs increase", "Decisions and information move faster"],
       answer: 3,
-      wrong: { 0: "Removing a level widens spans of control.", 1: "Delayering often harms morale; a rise is not certain.", 2: "Fewer managers means lower management costs." },
+      wrong: { 0: "Removing a level widens spans of control.", 1: "Remaining managers usually carry heavier workloads, and delayering often harms morale.", 2: "Fewer managers means lower management costs." },
       why: "Information systems allowed Marlow to delayer. A flatter structure shortens the chain of command, so communication and decisions are faster.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-05", o: "a7b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a common risk of downsizing?",
-      options: ["Higher fixed staff costs", "More levels in the hierarchy", "Lower morale among the staff who remain", "Guaranteed higher product quality and fewer customer complaints"],
+      options: ["Higher fixed staff costs", "More levels in the hierarchy", "Lower morale among the staff who remain", "A fall in redundancy costs"],
       answer: 2,
-      wrong: { 0: "Downsizing reduces staff costs.", 1: "Cutting staff does not add levels.", 3: "Quality can fall as skills and knowledge are lost." },
+      wrong: { 0: "Downsizing reduces staff costs.", 1: "Cutting staff does not add levels.", 3: "Downsizing creates redundancy costs; it does not reduce them." },
       why: "Staff who survive job cuts often feel insecure and overloaded (survivor syndrome), which lowers morale and commitment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
@@ -231,7 +231,7 @@
       answer: 1,
       wrong: { 0: "Outsourcing usually turns fixed staff costs into contract fees.", 2: "Gaining specialist skills is a reason to outsource.", 3: "The provider supplies the helpdesk, so Delwyn's equipment need does not rise." },
       why: "When an activity is outsourced the firm no longer manages the people doing it, so it loses direct control of quality and becomes dependent on the supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-07", o: "a7b", type: "mc", marks: 1, diff: 2,
@@ -240,7 +240,7 @@
       answer: 3,
       wrong: { 0: "Supervision is harder when staff are not on site.", 1: "Informal sharing tends to weaken without a shared workplace.", 2: "Home networks usually add security risk." },
       why: "Remote working removes the need for staff to live near the office, so the employer can draw on a much wider talent pool and save office costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-08", o: "a7b", type: "mr", marks: 2, diff: 2,
@@ -249,16 +249,16 @@
       answer: [1, 3],
       wrong: { 0: "Remote working usually reduces office space needs.", 2: "Remote working widens the recruitment pool." },
       why: "Without a shared workplace, team building and casual learning suffer, and home networks and devices create extra security risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-09", o: "a7b", type: "mr", marks: 2, diff: 3,
       stem: "Ferrisholm Bank introduces an AI chatbot that answers routine customer questions. Which TWO effects on work at the bank are most likely?",
-      options: ["Fewer staff are needed to handle routine queries", "Every customer service job at the bank disappears", "Remaining advisers handle more complex cases and need new skills", "Spans of control for customer service managers narrow"],
+      options: ["Fewer staff are needed to handle routine queries", "Advisers spend more of their time on routine queries", "Remaining advisers handle more complex cases and need new skills", "Spans of control for customer service managers narrow"],
       answer: [0, 2],
-      wrong: { 1: "Complex and sensitive queries still need people.", 3: "Nothing here adds managers, so spans of control would not narrow." },
+      wrong: { 1: "The chatbot takes over routine queries, so advisers spend less time on them.", 3: "Nothing here adds managers, so spans of control would not narrow." },
       why: "AI takes over routine tasks, reducing staff needed for them, while the people who remain deal with harder cases that need judgement and new skills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-10", o: "a7b", type: "mr", marks: 1, diff: 1,
@@ -267,7 +267,7 @@
       answer: [0, 2],
       wrong: { 1: "Gig work is flexible and has no guaranteed hours.", 3: "Self-employed gig workers usually lack employee benefits." },
       why: "In the gig economy digital platforms match self-employed workers to single tasks, giving flexibility but little security or benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-11", o: "a7b", type: "match", marks: 1, diff: 1,
@@ -276,16 +276,16 @@
       cols: ["Downsizing", "Delayering", "Outsourcing"],
       answer: [1, 2, 0],
       why: "Removing a management level is delayering, buying in payroll is outsourcing, and cutting total staff numbers is downsizing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a7b-12", o: "a7b", type: "match", marks: 2, diff: 2,
       stem: "Match each effect to the change most likely to cause it.",
-      rows: ["Fixed staff costs become fees paid to a supplier", "Routine data entry is done by software with no staff", "Staff work from home and meet by video call", "Remaining managers each supervise more staff"],
+      rows: ["A service once run by own staff is bought from another firm", "Routine data entry is done by software with no staff", "Staff work from home and meet by video call", "Remaining managers each supervise more staff"],
       cols: ["Delayering", "Outsourcing", "Automation", "Remote working"],
       answer: [1, 2, 3, 0],
       why: "Outsourcing turns staff costs into supplier fees; automation replaces routine work with software; remote working moves work out of the office; delayering widens spans of control.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -300,7 +300,7 @@
           cols: ["Automation", "Delayering", "Outsourcing", "Disintermediation"],
           answer: [1, 3, 0, 2],
           why: "Machines doing manual work is automation; removing a management level is delayering; contracting payroll out is outsourcing; cutting out the freight agents is disintermediation.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a7-01-2", type: "mc", marks: 1, diff: 2,
@@ -309,19 +309,19 @@
           answer: 1,
           wrong: { 0: "Team leaders now report to the director, so the director has more direct reports.", 2: "A level has been removed, not added.", 3: "Team leaders still lead their teams." },
           why: "With the supervisor layer removed, team leaders report straight to the operations director, whose span of control therefore widens.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a7-01-3", type: "mc", marks: 1, diff: 2,
           stem: "Which is the main risk Brightwell takes on by outsourcing payroll?",
-          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "Its payroll costs become fully fixed for the life of the business"],
+          options: ["It must now employ more payroll staff itself", "It cannot use specialist payroll expertise", "It relies on the provider and has less direct control", "It has to buy and maintain new payroll software"],
           answer: 2,
-          wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The contract runs for three years and fees can be renegotiated." },
+          wrong: { 0: "The specialist firm employs the payroll staff.", 1: "Using specialist expertise is a benefit of outsourcing.", 3: "The specialist firm runs payroll on its own systems." },
           why: "Outsourcing gives specialist skills but makes the firm dependent on the provider and reduces its direct control over quality and timing.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

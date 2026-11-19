@@ -148,7 +148,7 @@
         "Terms implied into consumer contracts for **goods** (UK-style): goods must be of **satisfactory quality** (what a reasonable person would expect, including durability and freedom from minor defects), **fit for any particular purpose** the consumer made known, **as described**, and match any **sample or model** seen.",
         "For **services**, the trader must use **reasonable care and skill**, do the work in a reasonable time and charge a reasonable price where none was agreed. Digital content must also be of satisfactory quality, fit for purpose and as described.",
         "The consumer's claim is against the **trader who sold** the goods, not only the manufacturer. Remedies include **rejection and refund** (in the UK, a short-term right soon after purchase), **repair or replacement**, then **price reduction** or **final rejection**. A fault appearing soon after delivery is presumed to have been there at delivery.",
-        "**Unfair terms**: a term that causes a significant imbalance against the consumer, contrary to good faith, does not bind the consumer. A trader **cannot exclude** liability for **death or personal injury caused by negligence**, nor the statutory rights above.",
+        "**Unfair terms**: a term that causes a significant imbalance against the consumer, contrary to good faith, does not bind the consumer. Under UK law a trader **cannot exclude** liability for **death or personal injury caused by negligence**, nor the statutory rights above; other systems restrict such terms in similar ways.",
         "**Product liability** (EU-style strict liability): the **producer** (or importer) of a **defective** product is liable for death, injury or damage to private property it causes; the injured person must show the defect and that it caused the damage, but **need not prove negligence** and need not have bought the product.",
         "**Unfair commercial practices** are banned: **misleading actions** (false or deceptive information), **misleading omissions** (hiding or leaving out information the consumer needs), **aggressive practices** (harassment, coercion, undue influence) and a list of practices banned outright. Vague praise (\"the best coffee in town\") is lawful puffery.",
         "**Distance and off-premises contracts** (online, phone, doorstep): under EU and UK rules the consumer usually has a **14-day cooling-off period** to cancel without giving a reason, and must be given clear information before buying.",
@@ -186,7 +186,7 @@
       answer: 1,
       wrong: { 0: "The executive governs and puts law into effect; it does not pass Acts.", 2: "The judiciary interprets and applies law in disputes.", 3: "The civil service is part of the executive and carries out policy." },
       why: "Under the separation of powers, the legislature (e.g. Parliament) makes law, the executive puts it into effect and the judiciary interprets it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 1, diff: 1,
@@ -195,7 +195,7 @@
       answer: 2,
       wrong: { 0: "Credit risk is the risk that a customer or borrower fails to pay.", 1: "Exchange rate risk comes from movements in currency values.", 3: "Liquidity risk is the risk of being unable to meet payments as they fall due." },
       why: "Seizure of assets (expropriation) by a government is a classic political risk: loss caused by political events or government action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -204,7 +204,7 @@
       answer: 3,
       wrong: { 0: "This puts more of Orvane's own money at stake if the plant is seized.", 1: "A larger plant increases the amount that could be lost.", 2: "Home sales contracts do nothing about government action abroad." },
       why: "Local finance reduces the parent's capital at risk and gives local lenders an interest in the project, a standard way of managing political risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-04", o: "a3a", type: "mc", marks: 1, diff: 2,
@@ -213,7 +213,7 @@
       answer: 3,
       wrong: { 0: "Nationalisation is the opposite: taking a business into state ownership.", 1: "Deregulation removes rules that restrict competition; ownership need not change.", 2: "Contracting out buys a service from a private firm while the state keeps responsibility." },
       why: "Privatisation transfers ownership of a state-owned business to the private sector, for example by selling its shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       answer: 0,
       wrong: { 1: "Outsider groups are not consulted and rely on public campaigns.", 2: "A political party seeks to win elections and form a government.", 3: "A trading bloc is an agreement between countries on trade." },
       why: "Pressure groups that government regularly consults when forming policy are insider groups; they influence policy from within the process.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-06", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -231,7 +231,7 @@
       answer: 2,
       wrong: { 0: "This is a ban, which the government wants to avoid.", 1: "A legal cap is a direct rule, not a price signal.", 3: "A quota is a direct limit on numbers." },
       why: "A tax works through price signals: it makes fuel dearer so people choose to use less, without forbidding anything. Bans, caps and quotas are direct rules.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 1, diff: 1,
@@ -240,7 +240,7 @@
       answer: 3,
       wrong: { 0: "Local government covers a town or district within one country.", 1: "Regional government covers part of one country.", 2: "National government covers one country only." },
       why: "Supranational bodies, such as the European Union, sit above national governments and make rules that bind their member states.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: [1, 3],
       wrong: { 0: "A recession is an economic factor.", 2: "A rival's product is a competitive factor.", 4: "Commodity prices are an economic factor." },
       why: "Political risks come from government action or political events: expropriation and limits on moving funds out of a country are both examples.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-09", o: "a3a", type: "mr", marks: 1, diff: 2,
@@ -258,7 +258,7 @@
       answer: [1, 3],
       wrong: { 0: "Passing Acts is the legislature's role.", 2: "Tax rates are proposed by the executive and approved by the legislature.", 4: "Running departments is the executive's role." },
       why: "The courts interpret and apply law and, through judicial review, check that the executive acts within its legal powers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: [0, 2],
       wrong: { 1: "A price cut is a competitive response, not an attempt to influence policy.", 3: "Advertising targets consumers, not lawmakers.", 4: "A share issue is a financing decision." },
       why: "Lobbying means trying to influence legislators and officials, for example by meeting them or submitting evidence to a consultation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-11", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       cols: ["Legislature", "Executive", "Judiciary"],
       answer: [0, 1, 2, 1],
       why: "The legislature makes the law; the executive, including ministers and their agencies, puts it into effect; the judiciary interprets it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-12", o: "a3a", type: "match", marks: 1, diff: 2,
@@ -285,7 +285,7 @@
       cols: ["Expropriation", "Restrictions on moving funds", "Political instability"],
       answer: [0, 1, 2],
       why: "Seizure of assets is expropriation; blocking the transfer of profits restricts the movement of funds; conflict and unrest are political instability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3b: legal framework and sources of law
@@ -296,7 +296,7 @@
       answer: 1,
       wrong: { 0: "The balance of probabilities is the civil standard.", 2: "The law does not demand proof beyond all possible doubt.", 3: "A first-sight case is not enough to convict." },
       why: "Because a conviction can lead to punishment, criminal guilt must be proved beyond reasonable doubt, a higher standard than in civil cases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 1, diff: 1,
@@ -305,7 +305,7 @@
       answer: 3,
       wrong: { 0: "The state prosecutes criminal cases, not civil ones.", 1: "The police investigate crime; they do not bring civil claims.", 2: "The judge decides the case; the judge does not bring it." },
       why: "Civil law settles disputes between private parties: the claimant sues the defendant for a remedy such as damages.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -314,7 +314,7 @@
       answer: 0,
       wrong: { 1: "Law made by judges is case law (precedent).", 2: "Long-standing practice is custom, a minor source of law.", 3: "A bill is not yet law of any kind." },
       why: "Delegated legislation is made by ministers, councils or other bodies using powers that an Act of Parliament (primary legislation) gives them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 1, diff: 2,
@@ -323,7 +323,7 @@
       answer: 1,
       wrong: { 0: "Obiter dicta are remarks in passing; they are only persuasive.", 2: "Facts differ between cases; it is the legal reason that binds.", 3: "A dissent is a minority view and does not bind." },
       why: "Under judicial precedent the ratio decidendi, the legal reasoning needed for the decision, binds lower courts in the same hierarchy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
       answer: 2,
       wrong: { 0: "A directive sets a result that each state must achieve through its own law.", 1: "A recommendation does not bind.", 3: "An opinion does not bind." },
       why: "Regulations are directly applicable in all member states. Directives must be implemented by national legislation; recommendations and opinions are not binding.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -341,7 +341,7 @@
       answer: 2,
       wrong: { 0: "Precedent binds courts, but Parliament can change the law by statute.", 1: "Judges must apply the law, not choose between sources.", 3: "The Act is law from when it comes into force." },
       why: "Parliament is supreme in the UK system: legislation ranks above case law, so a later Act can reverse a court decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 1, diff: 2,
@@ -350,7 +350,7 @@
       answer: 2,
       wrong: { 0: "Any prosecution would be brought by the state; her claim for compensation is separate.", 1: "Constitutional law deals with the powers of the state.", 3: "Supranational rules do not govern her claim for damages." },
       why: "A claim by a private person for damages, here in the tort of negligence, is civil law, proved on the balance of probabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
       answer: [1, 3],
       wrong: { 0: "This is the civil standard of proof.", 2: "Compensation is the main aim of civil law.", 4: "The claimant is a civil law term." },
       why: "In criminal law the state prosecutes wrongs against society, and the aim is punishment such as fines or imprisonment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-09", o: "a3b", type: "mr", marks: 2, diff: 3,
@@ -368,7 +368,7 @@
       answer: [1, 3],
       wrong: { 0: "Precedent binds downwards, not upwards.", 2: "Legislation overrides case law, not the reverse.", 4: "It is the legal reasoning (ratio decidendi) that binds." },
       why: "Under stare decisis higher courts bind lower ones through the ratio decidendi; obiter dicta are only persuasive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-10", o: "a3b", type: "mr", marks: 1, diff: 2,
@@ -377,7 +377,7 @@
       answer: [1, 3],
       wrong: { 0: "Imprisonment is a criminal punishment.", 2: "Community sentences are criminal penalties.", 4: "Fines paid to the state are criminal penalties." },
       why: "Civil remedies aim to put right the harm: damages compensate for loss and an injunction orders a party to stop doing something.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       cols: ["Primary legislation", "Delegated legislation", "Case law"],
       answer: [0, 1, 2, 1],
       why: "Acts are primary legislation; ministerial regulations and council byelaws are delegated legislation made under an Act; court decisions form case law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-12", o: "a3b", type: "match", marks: 1, diff: 1,
@@ -395,7 +395,7 @@
       cols: ["Criminal law", "Civil law"],
       answer: [1, 0, 1],
       why: "Disputes between private parties over contracts or property are civil; a prosecution by the state for fraud is criminal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3c: employment law
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "She resigned; the claim rests on the employer's breach, not on missing notice.", 2: "Summary dismissal is the employer dismissing without notice.", 3: "Her job has not disappeared, so this is not redundancy." },
       why: "Constructive dismissal arises when the employer seriously breaches the contract, such as an unagreed pay cut, and the employee resigns because of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-02", o: "a3c", type: "mc", marks: 1, diff: 1,
@@ -415,7 +415,7 @@
       answer: 2,
       wrong: { 0: "This describes unfair dismissal, a statutory claim.", 1: "This describes redundancy.", 3: "This describes constructive dismissal." },
       why: "Wrongful dismissal is a common law claim for breach of contract, typically dismissal without proper notice; damages usually equal the pay for the notice period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-03", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -424,7 +424,7 @@
       answer: 1,
       wrong: { 0: "Direct discrimination treats someone less favourably because of sex itself; this rule is neutral on its face.", 2: "Victimisation is punishing someone for complaining about discrimination.", 3: "A rule applied to all can still discriminate indirectly." },
       why: "Indirect discrimination is a rule applied to everyone that puts a protected group at a particular disadvantage and cannot be justified as proportionate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-04", o: "a3c", type: "mc", marks: 1, diff: 2,
@@ -433,7 +433,7 @@
       answer: 2,
       wrong: { 0: "A safe system of work is the employer's duty.", 1: "Paying wages is the employer's duty.", 3: "The written statement is the employer's statutory duty." },
       why: "Implied duties of the employee include obeying lawful and reasonable instructions, reasonable care and skill, and faithful service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -442,7 +442,7 @@
       answer: 3,
       wrong: { 0: "Theft is a conduct reason for dismissal.", 1: "This is constructive dismissal.", 2: "A voluntary retirement is not a dismissal." },
       why: "Redundancy is dismissal because the employer stops business, or stops it at a particular place, or needs fewer people for a kind of work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-06", o: "a3c", type: "mc", marks: 1, diff: 2,
@@ -451,7 +451,7 @@
       answer: 1,
       wrong: { 0: "Re-engagement gives a comparable job, not necessarily the same one.", 2: "A basic award is money compensation.", 3: "Damages for notice are the remedy for wrongful dismissal." },
       why: "Reinstatement returns the employee to the same job on the same terms, treated as continuous; re-engagement gives a comparable job.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-07", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -460,7 +460,7 @@
       answer: 1,
       wrong: { 0: "Quill has little control, and Ravi need not do the work personally, so the tests point away from employment.", 2: "A fixed-term employee is still an employee under Quill's control.", 3: "Probation is a stage of employment; Ravi is not employed." },
       why: "The control, personal service and economic reality tests all point to self-employment: Ravi controls his work, may send a substitute and carries his own risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-08", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -469,7 +469,7 @@
       answer: [1, 3],
       wrong: { 0: "The duty is to do what is reasonably practicable, not to guarantee safety.", 2: "Private medical insurance is not a health and safety duty.", 4: "Lone working is allowed if its risks are assessed and controlled." },
       why: "Employers must, so far as reasonably practicable, assess risks and provide safe systems, equipment, training, information and supervision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-09", o: "a3c", type: "mr", marks: 1, diff: 2,
@@ -478,7 +478,7 @@
       answer: [0, 1, 3],
       wrong: { 2: "Dismissal for trade union membership is automatically unfair.", 4: "Dismissal for pregnancy is automatically unfair.", 5: "Dismissal for whistleblowing is automatically unfair." },
       why: "The potentially fair reasons are capability, conduct, redundancy, a legal restriction and some other substantial reason; a fair procedure is still needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-10", o: "a3c", type: "mr", marks: 2, diff: 3,
@@ -487,16 +487,16 @@
       answer: [1, 3],
       wrong: { 0: "The safety policy is the employer's responsibility.", 2: "Risk assessment is the employer's duty.", 4: "Required protective equipment is provided by the employer." },
       why: "Employees must take reasonable care for their own and others' safety, cooperate with the employer and not interfere with safety equipment such as guards.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-11", o: "a3c", type: "match", marks: 2, diff: 2,
       stem: "Match each situation to the term that best describes it.",
-      rows: ["Dismissed on the spot after being caught stealing stock", "Dismissed at once for no misconduct although the contract requires a month's notice", "Resigns after being demoted with no contractual right to do so", "Given full notice but dismissed for joining a trade union"],
-      cols: ["Summary dismissal", "Wrongful dismissal", "Constructive dismissal", "Unfair dismissal"],
+      rows: ["Given full notice because the depot where he worked has closed for good", "Dismissed on the spot for a minor error, and claims the month's notice pay his contract promised", "Resigns after being demoted with no contractual right to do so", "Given full notice, but the real reason for dismissal was joining a trade union"],
+      cols: ["Redundancy", "Wrongful dismissal", "Constructive dismissal", "Unfair dismissal"],
       answer: [0, 1, 2, 3],
-      why: "Gross misconduct justifies summary dismissal; missing contractual notice is wrongful; resignation after a serious breach is constructive; union membership makes a dismissal automatically unfair.",
-      rev: []
+      why: "Closing a workplace is redundancy; a claim for notice pay withheld without gross misconduct is wrongful dismissal (breach of contract); resigning after a serious breach is constructive; union membership makes a dismissal automatically unfair.",
+      rev: ["fact"]
     },
     {
       id: "a3c-12", o: "a3c", type: "match", marks: 1, diff: 3,
@@ -505,7 +505,7 @@
       cols: ["Direct discrimination", "Indirect discrimination", "Victimisation"],
       answer: [0, 1, 2],
       why: "Less favourable treatment because of a characteristic is direct; an unjustified neutral rule is indirect; punishing someone for backing a complaint is victimisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3d: data protection
@@ -516,7 +516,7 @@
       answer: 2,
       wrong: { 0: "Purpose limitation is about using data only for the purposes stated.", 1: "Storage limitation is about how long data is kept.", 3: "Accuracy is about keeping data correct and up to date." },
       why: "Data minimisation means holding no more personal data than the purpose needs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-02", o: "a3d", type: "mc", marks: 1, diff: 1,
@@ -525,7 +525,7 @@
       answer: 0,
       wrong: { 1: "A processor acts on the controller's instructions.", 2: "The data subject is the person the data is about.", 3: "The supervisory authority is the regulator that enforces the law." },
       why: "The controller decides why and how personal data is processed and is accountable for compliance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests the CVs are wrong.", 1: "Nothing suggests the CVs are insecure.", 2: "Data portability is a right of data subjects, not a principle." },
       why: "Storage limitation requires personal data to be kept no longer than needed for its purpose; keeping CVs forever 'just in case' fails this.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-04", o: "a3d", type: "mc", marks: 1, diff: 2,
@@ -543,7 +543,7 @@
       answer: 1,
       wrong: { 0: "Portability moves data in a machine-readable form to another provider.", 2: "Rectification corrects inaccurate data.", 3: "Objection stops certain processing." },
       why: "The right of access (a subject access request) gives a person a copy of their data and information about how it is used.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -552,7 +552,7 @@
       answer: 2,
       wrong: { 0: "24 hours is shorter than the GDPR requires.", 1: "One month is the normal time to answer a subject access request.", 3: "Seven days is longer than the GDPR allows." },
       why: "The GDPR sets a 72-hour limit, where feasible, for notifying the regulator of a reportable breach; individuals are told if the risk is high.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-06", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -561,7 +561,7 @@
       answer: 0,
       wrong: { 1: "Balancing interests applies to other objections, not to direct marketing.", 2: "The right to object takes effect when she objects.", 3: "Objection stops marketing; the gym may still keep data needed for her contract." },
       why: "The right to object to processing for direct marketing is absolute: once a person objects, the data must no longer be used for marketing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-07", o: "a3d", type: "mc", marks: 1, diff: 3,
@@ -570,7 +570,7 @@
       answer: 3,
       wrong: { 0: "An address is personal data but not special category.", 1: "Bank details are sensitive in practice but not a special category.", 2: "A date of birth is ordinary personal data." },
       why: "Special categories include trade union membership, health, racial or ethnic origin, religious beliefs, political opinions, genetic and biometric data and sexual orientation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-08", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
       answer: [1, 3],
       wrong: { 0: "Access covers only a person's own data.", 2: "There is no right to payment for data use.", 4: "The law limits storage; there is no right to indefinite keeping." },
       why: "Data subject rights include rectification of inaccurate data and erasure (the right to be forgotten) where, for example, the data is no longer needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-09", o: "a3d", type: "mr", marks: 2, diff: 3,
@@ -588,7 +588,7 @@
       answer: [1, 3],
       wrong: { 0: "Consent needs a clear positive act; pre-ticked boxes do not count.", 2: "Consent can be withdrawn at any time.", 4: "Silence or inactivity is not consent." },
       why: "Valid consent is freely given, specific, informed and unambiguous, given by a clear positive act, and as easy to withdraw as to give.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-10", o: "a3d", type: "mr", marks: 1, diff: 2,
@@ -597,7 +597,7 @@
       answer: [0, 2, 4],
       wrong: { 1: "Erasure is a right of the data subject.", 3: "Portability is a right of the data subject.", 5: "Objection is a right of the data subject." },
       why: "Accuracy, purpose limitation and accountability are among the principles organisations must follow; erasure, portability and objection are rights people can use.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-11", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
       cols: ["Access", "Rectification", "Erasure", "Data portability"],
       answer: [1, 3, 2, 0],
       why: "Correcting data is rectification; moving data to another provider is portability; deleting data no longer needed is erasure; asking what is held is access.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-12", o: "a3d", type: "match", marks: 1, diff: 2,
@@ -615,7 +615,7 @@
       cols: ["Data subject", "Data controller", "Data processor"],
       answer: [0, 1, 2],
       why: "The data subject is the person the data is about; the controller decides purposes and means; the processor acts on the controller's behalf.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3e: consumer protection
@@ -626,7 +626,7 @@
       answer: 1,
       wrong: { 0: "The law does not control which price a trader charges.", 2: "A guarantee is optional and extra to statutory rights.", 3: "Country of origin is not an implied term." },
       why: "Goods sold to consumers must be of satisfactory quality, fit for a purpose made known, as described and match any sample.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-02", o: "a3e", type: "mc", marks: 1, diff: 1,
@@ -635,7 +635,7 @@
       answer: 0,
       wrong: { 1: "The law requires a reasonable time, not a fixed one.", 2: "No particular qualification is implied.", 3: "A reasonable price is implied only where no price is agreed." },
       why: "Contracts for services carry an implied term that the trader uses reasonable care and skill, works within a reasonable time and charges a reasonable price if none was agreed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-03", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       answer: 1,
       wrong: { 0: "No sample was shown.", 2: "This term applies to services, not to the goods sold.", 3: "Nothing suggests the paint differed from its label." },
       why: "Corinne made her particular purpose known and relied on the seller's advice, so the paint had to be fit for that purpose.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 2,
       wrong: { 0: "Strict liability removes the need to prove negligence.", 1: "The injured person need not have bought it at all.", 3: "The producer's knowledge does not need to be shown." },
       why: "Under strict product liability the claimant proves the defect and that it caused the damage; fault and a contract with the producer are not needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 1, diff: 2,
@@ -662,16 +662,16 @@
       answer: 3,
       wrong: { 0: "Seven days is shorter than the rules give.", 1: "Thirty days is not the cooling-off period.", 2: "Ninety days is far longer than the rules give." },
       why: "Distance and off-premises contracts carry a 14-day cooling-off period in which the consumer may cancel without a reason.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-06", o: "a3e", type: "mc", marks: 2, diff: 3,
-      stem: "A consumer contract says the trader is not liable for any personal injury caused by its negligence. The consumer signed it. What is the effect of this term?",
+      stem: "Under UK consumer protection law, a consumer contract says the trader is not liable for any personal injury caused by its negligence. The consumer signed it. What is the effect of this term?",
       options: ["Binding, because the consumer signed it", "Binding, if printed in bold type", "Of no effect, whatever was agreed", "Binding, if the price was reduced"],
       answer: 2,
       wrong: { 0: "A signature cannot make this kind of exclusion valid against a consumer.", 1: "Prominence does not save a term the law forbids.", 3: "A discount does not make it valid." },
-      why: "Consumer law does not allow a trader to exclude or limit liability for death or personal injury caused by negligence; such a term has no effect.",
-      rev: []
+      why: "UK consumer law does not allow a trader to exclude or limit liability for death or personal injury caused by negligence; such a term does not bind the consumer, whatever was signed.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 1, diff: 3,
@@ -680,7 +680,7 @@
       answer: 0,
       wrong: { 1: "Aggressive practices use pressure, harassment or coercion.", 2: "An omission leaves information out; here a false claim is made.", 3: "Puffery is vague praise; a false specific claim of approval is not." },
       why: "Giving false or deceptive information that could change a consumer's decision is a misleading action, which unfair commercial practices rules ban.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-08", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: [1, 3],
       wrong: { 0: "Durability is part of satisfactory quality, judged reasonably; no fixed life is implied.", 2: "Delivery charges are a matter of agreement.", 4: "No term requires the newest model." },
       why: "The statutory terms for goods are satisfactory quality, fitness for a purpose made known, correspondence with description and with any sample.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-09", o: "a3e", type: "mr", marks: 2, diff: 3,
@@ -698,7 +698,7 @@
       answer: [1, 3],
       wrong: { 0: "His contract is with the seller, so his claim lies against Delmont.", 2: "Statutory rights apply whether or not a guarantee was bought.", 4: "Breach of an implied term needs no proof of negligence." },
       why: "The implied terms bind the seller; a fault soon after delivery points to goods not of satisfactory quality, and repair or replacement is a remedy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-10", o: "a3e", type: "mr", marks: 1, diff: 2,
@@ -707,7 +707,7 @@
       answer: [1, 3],
       wrong: { 0: "The bakery buys for its business.", 2: "The firm leases for its business.", 4: "Both parties act in business." },
       why: "A consumer is an individual acting mainly outside their trade or business, dealing with a trader; business-to-business deals are not consumer contracts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-11", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       cols: ["Misleading action", "Misleading omission", "Aggressive practice"],
       answer: [0, 1, 2],
       why: "A false statement is a misleading action; hiding information the consumer needs is a misleading omission; using pressure or coercion is an aggressive practice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-12", o: "a3e", type: "match", marks: 1, diff: 3,
@@ -725,7 +725,7 @@
       cols: ["Satisfactory quality", "As described", "Reasonable care and skill"],
       answer: [2, 1, 0],
       why: "Poor workmanship breaches reasonable care and skill (services); goods unlike their listing are not as described; early failure in normal use is not satisfactory quality.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -740,7 +740,7 @@
           answer: 1,
           wrong: { 0: "Full contractual notice was given, so there is no breach of contract.", 2: "The operators did not resign.", 3: "They were given notice, so the dismissals were not summary." },
           why: "The need for employees to do that work has ceased, which is the definition of redundancy.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-2", type: "mc", marks: 1, diff: 2,
@@ -749,7 +749,7 @@
           answer: 3,
           wrong: { 0: "Her job still exists, so this is not redundancy.", 1: "Summary dismissal is the employer dismissing without notice.", 2: "A resignation caused by the employer's serious breach is treated as a dismissal." },
           why: "An unagreed pay cut with no contractual right is a serious breach; resigning because of it is constructive dismissal.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-3", type: "mr", marks: 2, diff: 2,
@@ -758,10 +758,10 @@
           answer: [0, 3],
           wrong: { 1: "Employees and former employees are data subjects too.", 2: "Visitors use the corridor; unlocked storage breaches integrity and confidentiality.", 4: "The right of access belongs to any data subject, current employee or not." },
           why: "Health data is a special category, and the right of access applies to anyone whose data is held, including former staff.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
