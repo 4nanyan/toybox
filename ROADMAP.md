@@ -593,14 +593,14 @@ three dots for the run of right answers that learns the outcome, a long stem spl
 ask (in bold), gaps drawn as gaps, the task in words ("Choose TWO" with a count, "Answer each row", "Type the
 number"), grids as rows of tap buttons instead of drop-downs (the mock exam too), and a sheet with a coloured
 verdict, the right answer in words when missed, the explanation, and "Outcome learnt" with a check on the third
-right answer. Sound (2026-11-20): the study apps' marimba voice from shared/cafe.js, the same notes as
-chinese/study (a soft tap on each pick, a rising pair when right, a low note and a short vibration when wrong, a
-three-note rise when an outcome is learnt, a chime at the end of a list and when a mock is submitted, the quick
-check in a lesson too), with a sound switch in the bar of the study and mock pages (`acca-prefs`), and the daily-goal
-chime through `ToyboxApp.answered`. The small things sound too, all soft: turning a card of a lesson plays one note of a
-pentatonic scale that climbs through the deck (a step lower going back), a term card flips with two notes, each step
-of the worked example a rising note and its answer a three-note figure; tapping an outcome's row, flagging a mock
-question and turning to another mock question sound as well.
+right answer. Sound (redone 2026-11-20 after the owner's play: no sound on the browsing pages, sound once inside,
+addictive, and no tune per lesson card since reading takes long): turning a lesson card or a mock question is one
+soft brush, the same every time (shared/cafe.js `swish`); the reward is in the answers: each right answer in a run
+climbs a step (a marimba pair that rises like a combo, with a bell glint from the second on), a miss is a soft low
+wood note, an outcome learnt rings out (a marimba run, then a bell sparkle, `bell`), the last outcome of a part
+rings fuller, the end of a list and a mock exam sound by the result; a term card flips with a brush and a tick, each
+step of the worked example taps and its answer rings a bell. A sound switch sits in the bar of the study and mock
+pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

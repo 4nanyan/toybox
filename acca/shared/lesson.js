@@ -172,7 +172,7 @@
     function mark(i) {
       if (i === cur) return;
       // (a sound for each card turned, not for the first one shown)
-      if (cur >= 0 && window.Acca && Acca.sound) Acca.sound.page(i, i > cur);
+      if (cur >= 0 && window.Acca && Acca.sound) Acca.sound.page();
       cur = i;
       secs.forEach((sec, k) => { sec.setAttribute('aria-hidden', String(k !== i)); if (k === i) sec.removeAttribute('inert'); else sec.setAttribute('inert', ''); });
       dots.forEach((d, k) => { d.classList.toggle('on', k === i); d.classList.toggle('done', k < i); d.setAttribute('aria-selected', String(k === i)); });
@@ -186,11 +186,11 @@
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
     track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
-    box.querySelectorAll('.lc-term').forEach(b => { b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(on)); if ((window.Acca && Acca.sound)) Acca.sound.flip(on); }; });
+    box.querySelectorAll('.lc-term').forEach(b => { b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(on)); if ((window.Acca && Acca.sound)) Acca.sound.flip(); }; });
     const more = box.querySelector('.lc-more');
     if (more) more.onclick = () => {
       const hid = box.querySelector('.lc-steps li[hidden]');
-      if (hid) { hid.hidden = false; if ((window.Acca && Acca.sound)) Acca.sound.step(box.querySelectorAll('.lc-steps li:not([hidden])').length); if (!box.querySelector('.lc-steps li[hidden]')) more.textContent = 'Show the answer'; return; }
+      if (hid) { hid.hidden = false; if ((window.Acca && Acca.sound)) Acca.sound.step(); if (!box.querySelector('.lc-steps li[hidden]')) more.textContent = 'Show the answer'; return; }
       box.querySelector('.lc-answer').hidden = false; more.hidden = true; if ((window.Acca && Acca.sound)) Acca.sound.reveal();
     };
     if (c) {
