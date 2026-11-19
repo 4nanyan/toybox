@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-20.9';
+  const DATA_V = '2026-11-20.10';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
@@ -83,12 +83,11 @@
   const tone = (freqs, gap, vol) => { if (!prefs.sound || !window.ToyboxCafe) return; try { ToyboxCafe.marimba(freqs, gap, vol); } catch (e) {} };
   const buzz = ms => { if (prefs.sound && navigator.vibrate) { try { navigator.vibrate(ms); } catch (e) {} } };
   // The sounds (owner, 2026-11-20: addictive, with weight; nothing on the browsing pages). Turning a lesson card is
-  // one soft brush, the same every time (reading takes long, so each card needs no tune of its own). The reward is
+  // one soft woodblock tap (the Chinese app's tap), the same every time (reading takes long, so each card needs no tune of its own). The reward is
   // in the answers: each right answer in a run climbs a step (a combo), a miss is a soft low wood note, an outcome
   // learnt rings out (a marimba run, then a bell sparkle), a part finished rings fuller still
   const CLIMB = [[659.25, 880], [698.46, 932.33], [739.99, 987.77], [783.99, 1046.5], [830.61, 1108.73], [880, 1174.66]];
   const bell = (freqs, gap, vol, delay) => { if (!prefs.sound || !window.ToyboxCafe || !ToyboxCafe.bell) return; setTimeout(() => { try { ToyboxCafe.bell(freqs, gap, vol); } catch (e) {} }, delay || 0); };
-  const swish = vol => { if (!prefs.sound || !window.ToyboxCafe || !ToyboxCafe.swish) return; try { ToyboxCafe.swish(vol); } catch (e) {} };
   const sound = {
     on: () => prefs.sound,
     toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); if (prefs.sound) tone([660, 880], 0.06, 0.18); return prefs.sound; },
@@ -99,8 +98,8 @@
     learnt() { tone([523.25, 659.25, 783.99, 1046.5], 0.075, 0.27); bell([2093, 2637, 3136, 4186], 0.06, 0.08, 330); buzz(25); },
     partDone() { tone([392, 523.25, 659.25, 783.99, 1046.5], 0.08, 0.28); bell([1046.5, 1318.5, 1568, 2093], 0.05, 0.14, 420); bell([2637, 3136, 4186], 0.07, 0.07, 800); buzz(35); },
     done(pass) { if (pass === false) { tone([523.25, 659.25], 0.12, 0.2); return; } tone([523.25, 659.25, 783.99, 1046.5], 0.11, 0.26); bell([2093, 3136], 0.08, 0.08, 420); },
-    page() { const now = Date.now(); if (now - lastPage < 90) return; lastPage = now; swish(0.07); },
-    flip() { swish(0.05); tone([1046.5], 0, 0.07); },
+    page() { const now = Date.now(); if (now - lastPage < 90) return; lastPage = now; tone([620], 0, 0.12); },
+    flip() { tone([880, 1174.66], 0.05, 0.12); },
     step() { tone([783.99], 0, 0.14); },
     reveal() { bell([1046.5, 1568], 0.07, 0.13); },
     ui() { tone([659.25], 0, 0.12); }

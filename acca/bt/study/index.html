@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.9">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.9">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.10">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.10">
 </head>
 <body>
   <header class="bar">
@@ -26,11 +26,11 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.9"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.9"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.10"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.10"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.9"></script>
-  <script src="../../../shared/app.js?v=2026-11-20.9"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.10"></script>
+  <script src="../../../shared/app.js?v=2026-11-20.10"></script>
   <script>
   (() => {
     'use strict';
@@ -281,7 +281,7 @@
         const run = page.querySelector('.aq-run');
         if (run && c.need) run.outerHTML = dotsHtml(d.full ? c.need : ok ? Math.min(c.need, c.run + 1) : 0, c.need);
         const key = q.type === 'match' ? '' : `<p class="aq-key"><span>Answer</span> ${esc(E.keyText(q))}</p>`;
-        sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt">${ICON_OK}<b>Outcome learnt</b><span>${esc(cur ? cur.ref : '')}</span></div>` : ''}
+        sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt"><p class="cap"><span>${d.partDone ? `${esc(part.code)} complete!` : 'Outcome learnt!'}</span></p><em>${esc(cur ? `${cur.ref} · in your review from tomorrow` : '')}</em></div>` : ''}
           <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${ok ? ICON_OK : ICON_NO}</span><b>${ok ? 'Right' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
           ${ok ? '' : key}${E.whyHtml(q)}
           <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
