@@ -595,12 +595,15 @@ number"), grids as rows of tap buttons instead of drop-downs (the mock exam too)
 verdict, the right answer in words when missed, the explanation, and "Outcome learnt" with a check on the third
 right answer. Sound (redone 2026-11-20 after the owner's play: no sound on the browsing pages, sound once inside,
 addictive, and no tune per lesson card since reading takes long): turning a lesson card or a mock question is one
-soft brush, the same every time (shared/cafe.js `swish`); the reward is in the answers: each right answer in a run
+soft woodblock tap, the same every time (the Chinese app's tap; a noise brush tried first sounded wrong); the reward is in the answers: each right answer in a run
 climbs a step (a marimba pair that rises like a combo, with a bell glint from the second on), a miss is a soft low
 wood note, an outcome learnt rings out (a marimba run, then a bell sparkle, `bell`), the last outcome of a part
 rings fuller, the end of a list and a mock exam sound by the result; a term card flips with a brush and a tick, each
 step of the worked example taps and its answer rings a bell. A sound switch sits in the bar of the study and mock
 pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
+Captions (owner, 2026-11-20, from a short video's caption style): the line that matters most is set as a caption,
+heavy capitals on white boxes with a red rule under each line (`.cap`): a lesson's big idea on a dark blue card,
+"Outcome learnt!" / "<part> complete!" when an outcome is learnt, and "Pass!" on a mock result.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

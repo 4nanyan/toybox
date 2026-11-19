@@ -27,11 +27,20 @@
 .lc-hint { margin: 0; font-size: 13px; color: var(--text-2); }
 
 /* The big idea */
-.lc-idea { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 12px 4px; }
+/* The big idea: a dark stage with the line set as a caption (white boxes, heavy capitals, a red rule under each
+   line), the look of a short video's caption the owner liked (2026-11-20) */
+.card-idea .lc-in { background: radial-gradient(120% 80% at 80% 0%, rgba(255, 255, 255, 0.16), transparent 60%), linear-gradient(160deg, var(--c), #1b2f52); }
+.lc-idea { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 12px 0; text-align: center; }
+.card-idea .lc-badge { background: rgba(255, 255, 255, 0.14); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25); }
+.card-idea .lc-ref { background: rgba(255, 255, 255, 0.16); color: #fff; }
+.card-idea .lc-goal { color: rgba(255, 255, 255, 0.78); }
 .lc-badge { width: 92px; height: 92px; border-radius: 28px; display: grid; place-items: center; color: var(--c);
   background: radial-gradient(circle at 30% 25%, rgba(var(--c-rgb), 0.22), rgba(var(--c-rgb), 0.08)); box-shadow: inset 0 0 0 1px rgba(var(--c-rgb), 0.18); }
 .lc-ref { margin: 0; font-size: 13px; font-weight: 800; color: var(--c); background: rgba(var(--c-rgb), 0.1); padding: 4px 12px; border-radius: 999px; }
 .lc-tldr { margin: 0; font-size: 23px; line-height: 1.35; font-weight: 700; letter-spacing: -0.01em; }
+.cap { margin: 0; font-weight: 800; text-transform: uppercase; font-size: 21px; line-height: 1.62; letter-spacing: -0.005em; color: #111; }
+.cap span { background: #fff; padding: 3px 9px 2px; box-shadow: inset 0 -4px 0 #d7262e; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+@media (max-width: 340px) { .cap { font-size: 18px; } }
 .lc-goal { margin: 0; font-size: 14px; line-height: 1.45; color: var(--text-2); }
 
 /* Key points */
