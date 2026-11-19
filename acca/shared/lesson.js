@@ -126,7 +126,7 @@
     const points = (L.points || []).map(ht);
     const cards = [];
     cards.push({ k: 'idea', html: `<div class="lc-idea"><span class="lc-badge">${icon(L.icon || 'book', 'ic lg')}</span><p class="lc-ref">${esc(o.ref)}</p>
-      <p class="lc-tldr cap"><span>${esc((L.tldr || o.text).replace(/\*\*/g, ''))}</span></p><p class="lc-goal">${esc(o.text)}</p></div>` });
+      <p class="lc-tldr">${rich(L.tldr || o.text)}</p><p class="lc-goal">${esc(o.text)}</p></div>` });
     for (let i = 0; i < points.length; i += 2) {
       cards.push({ k: 'points', html: `<p class="lc-kicker">${icon('bulb', 'ic sm')} Key points</p><ol class="lc-points" start="${i + 1}">${points.slice(i, i + 2).map((p, k) =>
         `<li><span class="lc-num">${i + k + 1}</span><div>${p.h ? `<h3>${esc(p.h)}</h3>` : ''}<p>${rich(p.t)}</p></div></li>`).join('')}</ol>` });
