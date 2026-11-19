@@ -35,6 +35,11 @@
   }
   function make(BT) {
     const D = window.ACCA_BT_DATA || {}, outcome = {}, part = {};
+    // Outcomes outside the current syllabus (off) are left out everywhere; parts follow the order of their codes
+    BT.areas.forEach(a => {
+      a.parts.forEach(p => { p.outcomes = p.outcomes.filter(o => !o.off); });
+      a.parts.sort((x, y) => (x.code || x.id).localeCompare(y.code || y.id, 'en', { numeric: true }));
+    });
     BT.areas.forEach(a => a.parts.forEach(p => {
       part[p.id] = Object.assign({ area: a.id, has: !!D[p.id] }, p);
       p.outcomes.forEach(o => { outcome[o.id] = Object.assign({ area: a.id, part: p.id }, o); });
@@ -42,8 +47,8 @@
     const questions = [], mtq = [];
     Object.keys(D).forEach(pid => {
       if (!part[pid]) return;
-      (D[pid].questions || []).filter(q => !q.off && E.live(q)).forEach(q => questions.push({ q, area: part[pid].area, part: pid }));
-      (D[pid].mtq || []).filter(m => !m.off && E.live(m) && m.items.every(E.live)).forEach(m => mtq.push({ m, area: part[pid].area, part: pid }));
+      (D[pid].questions || []).filter(q => !q.off && outcome[q.o] && E.live(q)).forEach(q => questions.push({ q, area: part[pid].area, part: pid }));
+      (D[pid].mtq || []).filter(m => !m.off && (m.o || []).every(o => outcome[o]) && E.live(m) && m.items.every(E.live)).forEach(m => mtq.push({ m, area: part[pid].area, part: pid }));
     });
     const lessons = {};
     Object.keys(D).forEach(pid => Object.assign(lessons, (D[pid] && D[pid].lessons) || {}));

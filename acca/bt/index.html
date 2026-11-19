@@ -42,8 +42,8 @@
           const n = p.outcomes.length, m = A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length;
           total += n; done += m;
           const has = b.part[p.id].has;
-          return has ? `<a class="part${m === n ? ' done' : ''}" href="study/?set=${p.id}"><span class="part-name">${esc(p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">${m}/${n}</span></a>`
-            : `<div class="part" aria-disabled="true"><span class="part-name">${esc(p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">soon</span></div>`;
+          return has ? `<a class="part${m === n ? ' done' : ''}" href="study/?set=${p.id}"><span class="part-name">${esc(p.code || p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">${m}/${n}</span></a>`
+            : `<div class="part" aria-disabled="true"><span class="part-name">${esc(p.code || p.id.toUpperCase())} · ${esc(p.title)}</span><span class="part-count">soon</span></div>`;
         }).join('');
         return `<section class="area"><div class="area-head"><span class="area-letter">${a.letter}</span><h2 class="area-title" style="margin:0">${esc(a.title)}</h2></div><div class="parts">${rows}</div></section>`;
       }).join('');
