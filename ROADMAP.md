@@ -594,7 +594,10 @@ right answer. Sound (2026-11-20): the study apps' marimba voice from shared/cafe
 chinese/study (a soft tap on each pick, a rising pair when right, a low note and a short vibration when wrong, a
 three-note rise when an outcome is learnt, a chime at the end of a list and when a mock is submitted, the quick
 check in a lesson too), with a sound switch in the bar of the study and mock pages (`acca-prefs`), and the daily-goal
-chime through `ToyboxApp.answered`.
+chime through `ToyboxApp.answered`. The small things sound too, all soft: turning a card of a lesson plays one note of a
+pentatonic scale that climbs through the deck (a step lower going back), a term card flips with two notes, each step
+of the worked example a rising note and its answer a three-note figure; tapping an outcome's row, flagging a mock
+question and turning to another mock question sound as well.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

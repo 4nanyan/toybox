@@ -12,7 +12,7 @@
   <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.3">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.4">
 </head>
 <body>
   <header class="bar">
@@ -23,8 +23,8 @@
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
-  <script src="../../shared/engine.js?v=2026-11-20.3"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.3"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.4"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.4"></script>
   <script src="../../../shared/cafe.js?v=2026-11-11.4"></script>
   <script>
   (() => {
@@ -84,8 +84,12 @@
       if (run) show(run.cur || 0);
     }
     const isDone = i => { const it = paper.items[i], r = run.resps[i]; return it.section === 'A' ? !E.blank(it.q, r) : Array.isArray(r) && it.m.items.every((q, k) => !E.blank(q, r[k])); };
+    let shown = -1;
     function show(i) {
       if (!run) return;
+      // (a soft note for each question turned to, a click for a flag)
+      if (shown >= 0 && i !== shown) A.sound.page(Math.min(10, Math.round(10 * i / Math.max(1, paper.items.length - 1))), i > shown);
+      shown = i;
       run.cur = i; save();
       const it = paper.items[i], n = paper.items.length;
       sub.textContent = `Question ${i + 1} of ${n} · Section ${it.section}`;
@@ -112,7 +116,7 @@
       page.querySelector('.mock-nav').onclick = e => { const x = e.target.closest('[data-k]'); if (x) show(Number(x.dataset.k)); };
       document.getElementById('prev').onclick = () => show(i - 1);
       const nx = document.getElementById('nextq'); if (nx) nx.onclick = () => show(i + 1);
-      document.getElementById('flag').onclick = () => { run.flags = run.flags.includes(i) ? run.flags.filter(k => k !== i) : run.flags.concat(i); save(); show(i); };
+      document.getElementById('flag').onclick = () => { A.sound.ui(); run.flags = run.flags.includes(i) ? run.flags.filter(k => k !== i) : run.flags.concat(i); save(); show(i); };
       document.getElementById('end').onclick = () => {
         const open = paper.items.filter((_, k) => !isDone(k)).length;
         if (open && !confirm(`${open} question${open > 1 ? 's are' : ' is'} not answered. Submit anyway?`)) return;

@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-20.3';
+  const DATA_V = '2026-11-20.4';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
@@ -82,14 +82,29 @@
   const prefs = Object.assign({ sound: true }, get(PREFS) || {});
   const tone = (freqs, gap, vol) => { if (!prefs.sound || !window.ToyboxCafe) return; try { ToyboxCafe.marimba(freqs, gap, vol); } catch (e) {} };
   const buzz = ms => { if (prefs.sound && navigator.vibrate) { try { navigator.vibrate(ms); } catch (e) {} } };
+  // C major pentatonic from C5 upwards (Hz), the notes the page sounds climb through
+  const PENTA = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98, 1760, 2093];
   const sound = {
     on: () => prefs.sound,
-    toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); return prefs.sound; },
+    toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); if (prefs.sound) tone([660, 880], 0.06, 0.12); return prefs.sound; },
     pick(n) { if (prefs.sound && window.ToyboxCafe) { try { ToyboxCafe.tap(n || 1); } catch (e) {} } },
     correct() { tone([660, 880], 0.09, 0.245); },
     wrong() { tone([220], 0.07, 0.21); buzz(12); },
     learnt() { tone([660, 880, 1175], 0.09, 0.245); buzz(20); },
-    done() { tone([523, 659, 784, 1047], 0.12, 0.245); }
+    done() { tone([523, 659, 784, 1047], 0.12, 0.245); },
+    // The small things, all soft. A card of a lesson: one note of a major pentatonic scale that climbs as the deck
+    // goes on (the learner hears the way through), a step lower when going back
+    page(i, forward) {
+      const now = Date.now(); if (now - lastPage < 70) return; lastPage = now;
+      const k = Math.max(0, Math.min(PENTA.length - 1, i));
+      tone([PENTA[k] * (forward === false ? 0.9439 : 1)], 0.05, 0.07);
+    },
+    flip(open) { tone(open ? [880, 1175] : [1175, 880], 0.045, 0.09); },
+    step(k) { tone([PENTA[Math.min(PENTA.length - 1, 2 + k)]], 0.05, 0.1); },
+    reveal() { tone([784, 988, 1175], 0.07, 0.14); },
+    ui() { tone([660], 0.05, 0.08); },
+    pressed() { tone([523], 0.05, 0.08); }
   };
+  let lastPage = 0;
   window.Acca = { sound, DATA_V, GROUP, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();
