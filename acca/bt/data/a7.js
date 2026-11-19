@@ -5,6 +5,7 @@
         "Technology is the T in PESTEL. It changes three things: **products** (what is sold), **processes** (how work is done) and **business models** (how the firm creates value and earns money).",
         "**Products**: new and smart products (connected devices, apps), digital versions of physical goods (e-books, streaming), more customisation, and shorter product life cycles as new versions arrive faster.",
         "**Processes**: computer-aided design and manufacture (CAD/CAM), robots, online ordering, integrated systems linking departments and suppliers, and data analysis. These usually cut costs, raise speed and accuracy and improve quality.",
+        "**Information systems** reshape processes across the business: an integrated (ERP) system holds one shared database for sales, purchasing, production and finance, so data is entered once and every department sees the same figures; workflow software routes orders and approvals automatically; cloud systems let staff and suppliers work on live data from anywhere.",
         "**Business models**: subscriptions (recurring revenue instead of one-off sales), freemium (free basic service, paid extras), online marketplaces and platforms that match buyers and sellers for a commission, and pay-per-use.",
         "**E-commerce** is buying and selling over the internet. Types: B2B (business to business), B2C (business to consumer), C2C (consumer to consumer, such as an auction site) and B2G (business to government).",
         "Benefits of e-commerce for a seller: a wider, even global, market; trading 24 hours a day; lower cost per transaction; data on customer behaviour to personalise offers.",
@@ -67,6 +68,43 @@
         "Thinking delayering narrows spans of control: removing a level means each remaining manager has more people reporting to them.",
         "Treating outsourcing as removing the need to manage the activity: the firm must still manage the contract and the supplier.",
         "Assuming automation only destroys jobs: it also changes remaining jobs and creates new ones."
+      ]
+    },
+    a7c: {
+      points: [
+        "**Automation of routine processing**: accounting software, bank feeds, scanning of invoices, automatic matching and reconciliations, and **robotic process automation (RPA)** (software robots that follow rules to do repetitive tasks) now do much of the data entry and bookkeeping once done by hand, faster and with fewer errors.",
+        "**Artificial intelligence** goes further: it can flag unusual transactions, suggest how to code items and help forecast. It supports judgement rather than replacing it: the accountant still decides what the figures mean and what to do.",
+        "The role moves **from record keeping to analysis**: less time recording what happened, more time explaining why and advising on what to do next. **Business partnering** means finance staff work alongside managers (sales, operations, the board) to support pricing, investment and performance decisions.",
+        "**Real-time reporting**: cloud accounting and integrated systems keep figures up to date, so managers can see sales, costs and cash on a dashboard at any time. Month-end closing is faster, and reporting becomes continuous rather than once a month.",
+        "**Data analytics** turns large amounts of data into insight. Four common types: **descriptive** (what happened), **diagnostic** (why it happened), **predictive** (what is likely to happen) and **prescriptive** (what we should do). Auditors can test whole populations of transactions instead of samples.",
+        "**Skills needed**: IT and systems knowledge; data skills (cleaning, analysing and visualising data); **communication** (explaining numbers to non-finance managers and influencing decisions); commercial awareness; and professional judgement and scepticism.",
+        "**Controls and cyber awareness**: as more work is automated, accountants help design and check system controls (access rights matched to each job, segregation of duties, audit trails, review of exceptions), protect data in line with data protection law and spot threats such as phishing and payment fraud. An error in set-up or input data can repeat across thousands of transactions.",
+        "**Continuing professional development (CPD)**: tools and roles change fast, so professional accountants must keep their knowledge and skills current throughout their careers. Professional bodies, ACCA included, require members to complete CPD every year.",
+        "Effects on the finance function: smaller teams for routine processing (often in shared service centres or outsourced), and more roles in analysis, systems and data. Ethics and judgement stay with people."
+      ],
+      terms: [
+        { t: "Robotic process automation", d: "Software that copies the rule-based steps a person would follow to complete a repetitive task." },
+        { t: "Business partnering", d: "Finance staff working closely with managers to help them make and carry out decisions." },
+        { t: "Real-time reporting", d: "Financial information that is updated continuously and available whenever it is needed." },
+        { t: "Data analytics", d: "Examining data to find patterns, explain results, forecast and guide decisions." },
+        { t: "Cloud accounting", d: "Accounting software and data held on remote servers and reached over the internet." },
+        { t: "Continuing professional development", d: "Ongoing learning that keeps a professional's knowledge and skills up to date." }
+      ],
+      example: {
+        scenario: "Fenwick Supplies has a finance team of eight who spend most of their week keying in supplier invoices and matching bank payments. It moves to a cloud system that scans invoices and imports bank transactions automatically.",
+        steps: [
+          "Routine processing is now automated, so far fewer hours go on data entry and matching.",
+          "Two staff move into analysis: they work with the sales director on product margins and build cash forecasts.",
+          "The team needs training in the new system, in data analysis and in presenting results to managers.",
+          "New controls are needed: access rights for each user, review of items the system cannot match, and care over changes to supplier bank details."
+        ],
+        answer: "Technology moves Fenwick's accountants from recording transactions to analysing them and advising managers, and makes skills, controls and CPD more important."
+      },
+      traps: [
+        "Thinking technology makes accountants unnecessary: it removes routine work but increases the need for analysis, judgement and advice.",
+        "Trusting automated output without checks: a wrong rule or bad input data produces the same error many times.",
+        "Thinking IT skills are enough: accountants also need to communicate results and understand the business.",
+        "Treating CPD as a one-off course after qualifying: it continues every year of a professional career."
       ]
     }
   },
@@ -286,6 +324,114 @@
       answer: [1, 2, 3, 0],
       why: "Outsourcing turns staff costs into supplier fees; automation replaces routine work with software; remote working moves work out of the office; delayering widens spans of control.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a7c-01", o: "a7c", type: "mc", marks: 1, diff: 1,
+      stem: "Which finance task is most suitable for automation?",
+      options: ["Matching supplier invoices to purchase orders", "Advising the board on a planned acquisition", "Judging the value of a disputed legal claim", "Explaining a budget overspend to a sales manager"],
+      answer: 0,
+      wrong: { 1: "Advice on an acquisition needs judgement and business understanding.", 2: "Valuing a disputed claim is an estimate needing professional judgement.", 3: "Explaining results to a manager is communication, not routine processing." },
+      why: "Matching documents is routine, high-volume and rule-based, so software or robotic process automation can do it faster and with fewer errors than people.",
+      rev: []
+    },
+    {
+      id: "a7c-02", o: "a7c", type: "mc", marks: 1, diff: 1,
+      stem: "What is meant by business partnering in a finance function?",
+      options: ["Two firms sharing the cost of one ledger system", "Handing the finance work to an outside partner firm", "Finance staff working with managers on decisions", "Accountants taking an ownership share in the firm"],
+      answer: 2,
+      wrong: { 0: "Sharing a system is a cost arrangement, not a change in the accountant's role.", 1: "Handing work to an outside firm is outsourcing.", 3: "Business partnering is about working relationships, not ownership." },
+      why: "Business partnering means accountants work alongside operational managers, using financial insight to help them plan, decide and improve performance.",
+      rev: []
+    },
+    {
+      id: "a7c-03", o: "a7c", type: "mc", marks: 2, diff: 2,
+      stem: "Orrin Textiles moves to cloud accounting with live bank feeds. Its managers can now see sales, costs and cash balances updated every hour on a dashboard. Which development does this best illustrate?",
+      options: ["Offshoring of the finance function", "Real-time reporting of results", "Delayering of the management levels", "Disintermediation of the supply chain"],
+      answer: 1,
+      wrong: { 0: "Nothing has moved abroad.", 2: "No management level has been removed.", 3: "No intermediary between producer and customer has been cut out." },
+      why: "Integrated cloud systems keep the figures continuously up to date, so managers no longer wait for month-end reports: this is real-time reporting.",
+      rev: []
+    },
+    {
+      id: "a7c-04", o: "a7c", type: "mc", marks: 2, diff: 2,
+      stem: "As routine processing is automated, which skill becomes more important for accountants?",
+      options: ["Faster keying of transactions into ledgers", "Memorising tax rates and filing deadlines", "Checking the arithmetic in cash books", "Explaining what figures mean to managers"],
+      answer: 3,
+      wrong: { 0: "Keying transactions is exactly the work being automated.", 1: "Systems hold rates and deadlines; memorising them adds little.", 2: "Software does the arithmetic, so checking it by hand matters less." },
+      why: "With processing automated, the accountant adds value by interpreting results and communicating them so non-finance managers can act on them.",
+      rev: []
+    },
+    {
+      id: "a7c-05", o: "a7c", type: "mc", marks: 1, diff: 2,
+      stem: "A finance team uses past sales and weather data to estimate demand for next month. Which type of data analytics is this?",
+      options: ["Predictive analytics", "Descriptive analytics", "Diagnostic analytics", "Prescriptive analytics"],
+      answer: 0,
+      wrong: { 1: "Descriptive analytics reports what has already happened.", 2: "Diagnostic analytics explains why something happened.", 3: "Prescriptive analytics recommends what action to take." },
+      why: "Using past data to estimate what is likely to happen in future is predictive analytics.",
+      rev: []
+    },
+    {
+      id: "a7c-06", o: "a7c", type: "mc", marks: 2, diff: 3,
+      stem: "Pellow Housing pays suppliers through an automated system. A wrong bank account was entered for one supplier when the system was set up, and every payment to that supplier for three months went to the wrong account. What does this mainly show?",
+      options: ["Cyber risk comes only from people outside the firm", "Automation removes the need to review any output", "Automated systems can repeat one error many times", "Manual systems never make errors of this kind"],
+      answer: 2,
+      wrong: { 0: "The error came from inside, at set-up; risks arise inside as well as outside.", 1: "The case shows the opposite: outputs still need review.", 3: "Manual systems make errors too; the point is how automation repeats them." },
+      why: "An automated system applies the same data and rules every time, so one set-up error spreads across many transactions. Controls such as checking changes to bank details and reviewing output are needed.",
+      rev: []
+    },
+    {
+      id: "a7c-07", o: "a7c", type: "mc", marks: 1, diff: 2,
+      stem: "Why does continuing professional development (CPD) matter more as technology advances?",
+      options: ["It replaces the need for professional exams", "It is required only in the first year after qualifying", "It lets a firm avoid buying new systems", "It keeps skills current as tools and roles change"],
+      answer: 3,
+      wrong: { 0: "CPD builds on qualification; it does not replace it.", 1: "CPD continues throughout a professional career.", 2: "CPD is about people's skills, not a substitute for systems." },
+      why: "Technology changes the tools and the work quickly, so accountants must keep learning to stay competent. Professional bodies require CPD every year.",
+      rev: []
+    },
+    {
+      id: "a7c-08", o: "a7c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are likely effects of automating routine processing in a finance function?",
+      options: ["Month-end closing taking longer than before", "Fewer staff needed for transaction processing", "A return to paper records for better security", "Less need for any controls over systems", "More finance time spent on analysis and advice"],
+      answer: [1, 4],
+      wrong: { 0: "Automation usually speeds up the close.", 2: "Automation moves records further into digital systems.", 3: "Automated systems need strong controls over access, changes and output." },
+      why: "Software takes over high-volume routine work, so processing teams shrink and accountants spend more of their time analysing results and supporting decisions.",
+      rev: []
+    },
+    {
+      id: "a7c-09", o: "a7c", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO measures help protect an automated accounting system?",
+      options: ["Sharing one login across the finance team", "Turning off the audit trail to save storage", "Giving each user only the access their job needs", "Letting staff approve their own journal entries", "Training staff to recognise phishing emails"],
+      answer: [2, 4],
+      wrong: { 0: "A shared login hides who did what and weakens access control.", 1: "The audit trail records changes and is a key control.", 3: "Approving one's own entries breaks segregation of duties." },
+      why: "Access rights matched to each job limit what any user can change, and cyber awareness training helps staff avoid phishing, a common way into systems.",
+      rev: []
+    },
+    {
+      id: "a7c-10", o: "a7c", type: "mr", marks: 1, diff: 1,
+      stem: "Which THREE skill areas grow in importance for accountants as technology advances?",
+      options: ["Fast manual bookkeeping", "Data analysis and visualisation", "Copying figures between ledgers", "Communicating with non-finance staff", "Using IT systems and software"],
+      answer: [1, 3, 4],
+      wrong: { 0: "Manual bookkeeping is the work automation replaces.", 2: "Systems pass figures between ledgers automatically." },
+      why: "Accountants now need IT and data skills to use systems and analytics, and communication skills to turn the results into advice managers can use.",
+      rev: []
+    },
+    {
+      id: "a7c-11", o: "a7c", type: "match", marks: 1, diff: 2,
+      stem: "Match each finance activity to the kind of work it is.",
+      rows: ["Posting bank transactions to the ledger", "Helping a sales director price a new product", "Reconciling the bank account each month", "Building a forecast to test a new investment"],
+      cols: ["Routine processing", "Analysis and partnering"],
+      answer: [0, 1, 0, 1],
+      why: "Posting and reconciling are rule-based routine processing, now largely automated. Pricing advice and investment forecasts are analysis and business partnering, where the accountant's role is growing.",
+      rev: []
+    },
+    {
+      id: "a7c-12", o: "a7c", type: "match", marks: 2, diff: 3,
+      stem: "Kestrel Foods uses data analytics. Match each question its managers ask to the type of analytics that answers it.",
+      rows: ["What will sales be next quarter?", "What were sales in each region last quarter?", "Which price should we set to maximise profit?", "Why did sales fall in the northern region?"],
+      cols: ["Descriptive", "Diagnostic", "Predictive", "Prescriptive"],
+      answer: [2, 0, 3, 1],
+      why: "Descriptive analytics reports what happened, diagnostic explains why, predictive estimates what will happen, and prescriptive recommends what to do.",
+      rev: []
     }
   ],
   mtq: [

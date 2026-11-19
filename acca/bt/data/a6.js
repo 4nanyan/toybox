@@ -10,7 +10,7 @@
         "**Effect on reputation**: customers and staff judge how a firm behaves (animal testing, working conditions, waste). Falling short of social expectations is a reputational risk; social media spreads criticism fast.",
         "Culture differs between countries and groups, so a product or advert that works in one market may need changing for another (language, religion, customs, tastes).",
         "Social trends are outside the firm's control: the firm cannot stop a trend, only respond to it as an opportunity or a threat.",
-        "Keep social apart from **demographic** change (A6(b)): social trends are about how people think and live; demographic change is about the size and make-up of the population (age, births, deaths, migration, where people live)."
+        "Keep social apart from **demographic** change (also in A6(a), with the government measures that respond to it in A6(b)): social trends are about how people think and live; demographic change is about the size and make-up of the population (age, births, deaths, migration, where people live)."
       ],
       terms: [
         { t: "Social factors", d: "The attitudes, values, lifestyles and social structure of a society that affect what people buy and how they work." },
@@ -65,6 +65,43 @@
         "Thinking an ageing population always means a smaller total population: the total can still grow while the share of older people rises.",
         "Mixing up net migration (immigration minus emigration) with natural change (births minus deaths).",
         "Thinking more immigration of workers raises wage pressure: a bigger labour supply usually eases it."
+      ]
+    },
+    a6c: {
+      points: [
+        "Demographic change (an ageing population, a low birth rate, migration, urbanisation) puts pressure on public finances, the labour market and public services. Governments respond in two ways: by trying to **change the population** itself (birth rate, migration), or by **adapting** to the change (later retirement, more care, new housing).",
+        "**Raising the state pension age** keeps people in work for longer: labour supply and tax revenue rise and state pension spending falls. Many governments link it to life expectancy and announce rises years ahead. Related measures: banning compulsory retirement ages, age discrimination law, and flexible or phased retirement.",
+        "**Incentives to save for retirement** cut future reliance on the state: tax relief on pension contributions, tax-free savings accounts, and **automatic enrolment**, where employees are put into a workplace pension unless they choose to opt out. Auto-enrolment uses inertia: most people stay in.",
+        "**Immigration policy** can add working-age people quickly. A skills-based or points-based visa system targets jobs that cannot be filled at home (nurses, engineers, care workers) and lowers the dependency ratio. Governments may instead tighten rules if they judge that housing and services are under strain.",
+        "**Family and childcare policy** (pro-natalist policy): child benefit, tax credits, subsidised childcare and paid parental leave. It aims to raise the birth rate, which takes 16 to 20 years to add workers, and to help parents, especially mothers, keep working now, which raises labour market participation at once.",
+        "**Retraining and lifelong learning**: grants, apprenticeships, adult education and tax relief on training help older workers and people from declining industries move into jobs in demand. A smaller workforce must be more productive, so skills matter more.",
+        "**Planning healthcare, social care and housing**: more spending on health and care for older people, care homes, housing adapted for older people, and more homes and school places where the population is growing.",
+        "**Urbanisation**: governments plan transport, housing and services in growing cities, and use **regional policy** (grants, tax breaks and infrastructure in less-developed regions) to spread jobs and ease pressure on the largest cities.",
+        "Effects on business: opportunities for care providers, builders, training firms and pension providers; costs and duties such as pension contributions under auto-enrolment, managing staff who work for longer, and sponsoring visas for overseas recruits.",
+        "Every measure has a trade-off: a later pension age is unpopular, immigration is politically sensitive, and family policy is costly and slow to work."
+      ],
+      terms: [
+        { t: "State pension age", d: "The age from which people can claim the pension paid by the state." },
+        { t: "Automatic enrolment", d: "Putting employees into a workplace pension scheme by default, with the right to opt out." },
+        { t: "Pro-natalist policy", d: "Government measures that aim to raise the birth rate, such as child benefit and subsidised childcare." },
+        { t: "Points-based immigration", d: "A visa system that admits migrants who score enough points for skills, job offers, language and similar factors." },
+        { t: "Lifelong learning", d: "Continuing education and training throughout working life, not only before starting work." },
+        { t: "Regional policy", d: "Government measures to spread jobs and investment to less-developed parts of a country." }
+      ],
+      example: {
+        scenario: "In the made-up country of Vesland the dependency ratio is rising, hospitals cannot fill nursing posts, and the birth rate has been low for twenty years. The government raises the state pension age from 66 to 68, opens a skilled worker visa for nurses and funds free childcare for young children.",
+        steps: [
+          "The higher pension age adapts to ageing: older people stay in work, adding tax revenue and cutting pension costs.",
+          "The nurse visa changes the population by adding working-age migrants, and fills the skills gap within months.",
+          "Free childcare helps parents return to work now and may raise the birth rate, but new babies will not join the workforce for many years."
+        ],
+        answer: "Vesland mixes fast measures (visas, later retirement) with a slow one (family policy) to ease labour shortages and public spending pressure."
+      },
+      traps: [
+        "Thinking family policy is a quick fix for labour shortages: extra births take 16 to 20 years to become workers; migration and a later pension age act much faster.",
+        "Thinking a higher state pension age reduces labour supply: it keeps older people in work, so it increases it.",
+        "Thinking automatic enrolment forces people to save: employees can opt out; it works because most do not bother to.",
+        "Thinking regional policy tries to stop urbanisation: it aims to spread growth and ease pressure on crowded cities."
       ]
     }
   },
@@ -284,6 +321,114 @@
       answer: [2, 3, 0, 1],
       why: "Older people need more healthcare; city growth raises demand for urban housing and transport; young immigrants add workers; fewer births mean fewer school leavers later.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a6c-01", o: "a6c", type: "mc", marks: 1, diff: 1,
+      stem: "Which government measure most directly increases the supply of older workers?",
+      options: ["Raising the state pension age", "Raising the school leaving age", "Increasing child benefit", "Building more care homes"],
+      answer: 0,
+      wrong: { 1: "This keeps young people in education for longer, reducing labour supply for a time.", 2: "Child benefit is aimed at families and the birth rate, not older workers.", 3: "Care homes meet the needs of older people but do not keep them in work." },
+      why: "A later state pension age means people wait longer for the state pension, so many stay in work for longer, raising the supply of older workers.",
+      rev: []
+    },
+    {
+      id: "a6c-02", o: "a6c", type: "mc", marks: 1, diff: 1,
+      stem: "What is meant by automatic enrolment in a pension scheme?",
+      options: ["Employers pay the full cost of every staff pension", "Staff join a workplace pension unless they opt out", "Workers must join a state scheme with no way out", "The state pension is paid at once from age fifty"],
+      answer: 1,
+      wrong: { 0: "Under auto-enrolment employees usually contribute as well as employers.", 2: "Employees keep the right to opt out.", 3: "Auto-enrolment is about saving in a workplace scheme, not the age the state pension starts." },
+      why: "Automatic enrolment makes joining the default. Because few people take the step of opting out, it raises private saving for retirement and eases future pressure on the state.",
+      rev: []
+    },
+    {
+      id: "a6c-03", o: "a6c", type: "mc", marks: 2, diff: 2,
+      stem: "Brightwell Health runs hospitals in the made-up country of Kelvara and cannot fill hundreds of nursing posts this year. Which government measure would help Brightwell soonest?",
+      options: ["A larger cash payment for each new baby", "A higher school leaving age for teenagers", "A skilled worker visa route for nurses", "More public funding for nursing homes"],
+      answer: 2,
+      wrong: { 0: "Extra births take around twenty years to add workers, far too late for this shortage.", 1: "This delays young people's entry to work and does nothing for nursing posts now.", 3: "Funding care places raises demand for nurses rather than adding to their supply." },
+      why: "Immigration policy targeted at skills can add qualified working-age people within months, so it is the fastest way to fill a current skills shortage.",
+      rev: []
+    },
+    {
+      id: "a6c-04", o: "a6c", type: "mc", marks: 2, diff: 2,
+      stem: "A government faces an ageing population and a rising dependency ratio. What is the main reason it might raise the state pension age?",
+      options: ["To free jobs for school leavers by retiring staff", "To reduce the number of people who are of working age", "To encourage couples to have more children", "To cut pension spending and keep more in taxed work"],
+      answer: 3,
+      wrong: { 0: "Freeing jobs for the young would mean earlier retirement, the opposite measure.", 1: "A later pension age increases the working population, not the reverse.", 2: "The pension age has no direct link to the birth rate." },
+      why: "A higher pension age shortens the time pensions are paid and keeps people working and paying tax for longer, easing the pressure from more dependants per worker.",
+      rev: []
+    },
+    {
+      id: "a6c-05", o: "a6c", type: "mc", marks: 1, diff: 2,
+      stem: "A government offers subsidised childcare and longer paid parental leave. What is its main demographic aim?",
+      options: ["To raise births and help parents stay in work", "To reduce net migration into the country each year", "To raise the average age of the workforce", "To speed the move from rural areas into cities"],
+      answer: 0,
+      wrong: { 1: "Family policy is aimed at families already in the country, not at migration.", 2: "Raising births and helping young parents work would, if anything, lower the average age.", 3: "Childcare policy is not aimed at where people live." },
+      why: "This is pro-natalist family policy: it lowers the cost of having children, which may raise the birth rate, and lets parents stay in the workforce.",
+      rev: []
+    },
+    {
+      id: "a6c-06", o: "a6c", type: "mc", marks: 2, diff: 3,
+      stem: "Which measure would take longest to increase the number of people of working age in a country?",
+      options: ["Opening a new visa route for skilled workers", "Raising the state pension age from 66 to 67", "Paying cash incentives to have more children", "Ending forced retirement at a fixed age"],
+      answer: 2,
+      wrong: { 0: "Migrants of working age add to the workforce as soon as they arrive.", 1: "People who would have retired at 66 stay in work as soon as the change applies.", 3: "Older staff can keep working straight away." },
+      why: "Children born because of a pro-natalist policy do not reach working age for 16 to 20 years, so family policy is the slowest of these responses.",
+      rev: []
+    },
+    {
+      id: "a6c-07", o: "a6c", type: "mc", marks: 1, diff: 2,
+      stem: "In the made-up country of Tarnland, the capital is overcrowded while rural areas are losing young people. Which measure is an example of regional policy?",
+      options: ["A higher state pension age for workers in cities", "Tax relief on private pension savings", "Lower child benefit for families in cities", "Grants for firms that set up in poorer regions"],
+      answer: 3,
+      wrong: { 0: "The pension age is a response to ageing, not to where people live.", 1: "Pension tax relief encourages saving, not a move of jobs.", 2: "Cutting family support is not regional policy and would not create rural jobs." },
+      why: "Regional policy uses grants, tax breaks and infrastructure to bring jobs to less-developed areas, spreading growth and easing pressure on crowded cities.",
+      rev: []
+    },
+    {
+      id: "a6c-08", o: "a6c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO measures encourage people to save for their own retirement?",
+      options: ["Tax relief on pension contributions", "A higher state pension paid to all", "Automatic enrolment in workplace pensions", "Free childcare for working parents", "A lower state pension age"],
+      answer: [0, 2],
+      wrong: { 1: "A more generous state pension reduces the need for people to save themselves.", 3: "Childcare is family policy, not a saving incentive.", 4: "An earlier pension age raises reliance on the state." },
+      why: "Tax relief makes each dollar saved in a pension worth more, and auto-enrolment makes saving the default. Both shift some of the cost of old age from the state to individuals.",
+      rev: []
+    },
+    {
+      id: "a6c-09", o: "a6c", type: "mr", marks: 2, diff: 3,
+      stem: "Dunmore Care Group runs care homes. The government announces more funding for social care and, at the same time, tighter visa rules for overseas care workers. Which TWO effects on Dunmore are most likely?",
+      options: ["Easier recruitment of care workers from abroad", "Higher demand for its care home places", "Lower demand because fewer people retire", "Harder recruitment, adding pressure on wages", "No effect, as the measures target households"],
+      answer: [1, 3],
+      wrong: { 0: "Tighter visa rules make overseas recruitment harder, not easier.", 2: "Care demand depends on the number of frail older people, which the measures do not reduce.", 4: "Both measures act directly on care providers and their workforce." },
+      why: "More public funding raises paid demand for care places, while tighter visas shrink the pool of care workers, so Dunmore must compete harder for staff, raising wages.",
+      rev: []
+    },
+    {
+      id: "a6c-10", o: "a6c", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO measures are aimed mainly at helping older people stay in or return to work?",
+      options: ["Retraining grants for workers over fifty", "Laws banning age discrimination in hiring", "Higher child benefit for large families", "More places in nursery schools", "Higher taxes on pension savings"],
+      answer: [0, 1],
+      wrong: { 2: "Child benefit is family policy aimed at the birth rate.", 3: "Nursery places help parents of young children work.", 4: "Taxing pension savings discourages saving and does not help older people work." },
+      why: "Retraining (lifelong learning) gives older workers skills that are in demand, and age discrimination law stops employers turning them away because of age.",
+      rev: []
+    },
+    {
+      id: "a6c-11", o: "a6c", type: "match", marks: 1, diff: 2,
+      stem: "Match each government measure to the demographic problem it mainly addresses.",
+      rows: ["A skilled worker visa route", "Raising the state pension age", "Grants for firms moving to rural regions", "Paid parental leave and child benefit"],
+      cols: ["Ageing and pension costs", "Low birth rate", "Skills shortages", "Overcrowded cities"],
+      answer: [2, 0, 3, 1],
+      why: "Skills visas fill shortages; a later pension age eases the cost of ageing; regional grants spread jobs away from crowded cities; family support aims to raise the birth rate.",
+      rev: []
+    },
+    {
+      id: "a6c-12", o: "a6c", type: "match", marks: 2, diff: 3,
+      stem: "Governments may try to change the population itself or adapt to the change. Match each measure to its approach.",
+      rows: ["Cash payments for each new child", "Building more care homes", "Visas for young skilled migrants", "Raising the state pension age", "Planning more housing in growing cities"],
+      cols: ["Changes the population", "Adapts to the change"],
+      answer: [0, 1, 0, 1, 1],
+      why: "Birth incentives and migration change the size and age mix of the population. Care homes, a later pension age and new housing leave the population as it is and adjust services and work to it.",
+      rev: []
     }
   ],
   mtq: [
