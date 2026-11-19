@@ -70,3 +70,31 @@ economics, at most one per outcome, simple (a % change, a basic elasticity, an i
 
 A question taken out keeps its id with `off: true` (never deleted: ids.lock). An item whose stem, options or key
 change loses its review stamps (`rev: []`) and is checked again.
+
+## Lessons as a deck (2026-11-20)
+
+The study app shows a lesson as a deck of cards: big idea, key points (two per card), the picture, terms (flip
+cards), the worked example (one step per tap), watch out, and a quick check. Fields of `lessons[<outcome>]`:
+
+- `tldr` (required): the whole outcome in one sentence of at most 140 characters.
+- `icon` (required): one of `building people stakeholders scale law shield globe chart coins factory leaf cpu target
+  layers arrows handshake search cycle flag lock book bulb warning money growth`.
+- `points` (3-8): each `{ h, t }`: a heading of 1-5 words and a text of at most 40 words (`**bold**` allowed); one
+  idea per point.
+- `visual` (optional, give one whenever the topic has a model, a classification, a process or a curve):
+  - `matrix`: `{ kind, title, x: { label, low, high }, y: { label, low, high }, cells: { tl, tr, bl, br } }`, each cell
+    `{ h, t }` (t at most 12 words). tl is high y / low x, tr high y / high x, bl low y / low x, br low y / high x.
+  - `forces`: `{ kind, title, centre: { h, t }, around: [top, left, right, bottom] }`, each `{ h, t }`.
+  - `chain`: `{ kind, title, primary: [{ h, t }] (3-6), support: [{ h, t }] (2-5), end: 'Margin' }`.
+  - `cycle`: `{ kind, title, steps: [{ h, t }] (3-6) }` (drawn as a loop).
+  - `flow`: `{ kind, title, steps: [{ h, t }] (2-6) }` (drawn as arrows, cause to effect or stage to stage).
+  - `compare`: `{ kind, title, cols: [2-4 headers], rows: [{ h, cells: [one per col, at most 8 words] }] (2-7) }`.
+  - `scale`: `{ kind, title, left: { h, t }, right: { h, t }, marks: [{ at: 0-100, h }] (0-5) }`.
+  - `curve`: `{ kind, title, x, y, lines: [{ label, shape }] (1-4), note }`, shape one of `down` (demand), `up`
+    (supply), `flat` (perfect competition AR = MR), `steepdown` (inelastic demand), `flatdown` (elastic demand),
+    `u` (an average cost curve), `mc` (marginal cost: falls then rises steeply through the lowest point of `u`),
+    `mrdown` (marginal revenue below demand, monopoly).
+- `terms`, `example` as before.
+- `traps`: each `{ wrong, right }`: the wrong idea in a few words, then what is right.
+- `check` (required): `{ q, options: [3], answer, why }`: one easy question on the outcome, never one of its bank
+  questions.

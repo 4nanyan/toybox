@@ -1,7 +1,7 @@
 /* ACCA exam prep: the pages' own styles, on top of shared/toybox.css (tokens, fonts) and, while practising,
    shared/study.css (body.fit: the screen fills and never scrolls; the answer sheet rises). Calm like the learning
    pages: one accent colour, no motion beyond the sheet. */
-:root { --c: #0f6e6e; --c-rgb: 15, 110, 110; }
+:root { --c: #2f5d9b; --c-rgb: 47, 93, 155; }
 body { --c-soft: rgba(var(--c-rgb), 0.12); }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 button:disabled { cursor: default; }

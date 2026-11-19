@@ -1,17 +1,29 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a9 = {
   lessons: {
     a9a: {
+      tldr: "Every business harms and depends on its natural surroundings, and weather, scarcity, rules and stakeholders push back on it.",
+      icon: "leaf",
       points: [
-        "The **physical (natural) environment** is the air, water, land, climate, plants and animals and natural resources around us. Every business both affects it and depends on it.",
-        "**How business affects the environment**: emissions of greenhouse gases (such as carbon dioxide and methane) and other air pollutants; pollution of water and land (chemicals, run-off, spills); waste (packaging, unsold goods, hazardous waste sent to landfill); use of resources (energy, water, raw materials, land); and harm to **biodiversity** (the variety of living species) through clearing land and destroying habitats. Neighbours may also suffer noise, traffic and dust.",
-        "Service firms have impacts too: offices, data centres, delivery fleets and business travel all use energy and create emissions.",
-        "**How the environment affects business**: climate change and **extreme weather** (floods, storms, heatwaves, droughts) can damage sites, disrupt supply chains, raise insurance costs and change what customers buy. **Resource scarcity** (water, energy, some metals, fish stocks) raises input prices or limits supply.",
-        "**Regulation and taxes**: governments respond to environmental harm with laws (emission limits, permits, waste rules, bans on some substances), taxes and charges on pollution (carbon taxes, landfill taxes, packaging taxes), emissions trading schemes and reporting duties. Breaches can bring fines and orders to stop or clean up.",
-        "**Externalities**: a polluter often does not pay the full cost of the harm it causes; society bears it as an **external cost**. Taxes and charges based on the **polluter pays principle** try to make firms bear that cost, so they have a reason to cut pollution.",
-        "**Stakeholder pressure**: consumers may choose greener products or avoid firms seen as polluters; investors and lenders ask about environmental risk; employees, local communities and pressure groups campaign for change.",
-        "Risks are often split into **physical risks** (direct effects of weather and climate, such as flooding) and **transition risks** (changes in law, technology, markets and customer tastes as economies move to lower carbon).",
-        "The environment also brings opportunities: demand for low-carbon products, recycling and repair services, renewable energy and efficient technology."
+        { h: "The physical environment", t: "Air, water, land, climate, plants, animals and natural resources. Every business both **affects** it and **depends** on it, service firms included: offices, **data centres**, delivery fleets and business travel use energy and create emissions." },
+        { h: "How business harms it", t: "**Greenhouse gases** and air pollutants; **water and land pollution** (chemicals, run-off, spills); **waste** sent to landfill; heavy use of energy, water, materials and land; loss of **biodiversity** from clearing habitats; noise, traffic and dust." },
+        { h: "How it hits business", t: "**Extreme weather** (floods, storms, heatwaves, droughts) damages sites, disrupts supply chains, raises **insurance costs** and changes what customers buy. **Resource scarcity** (water, energy, metals, fish) raises input prices or limits supply." },
+        { h: "Rules and taxes", t: "Governments set **emission limits**, permits, waste rules and bans; charge **pollution taxes** (carbon, landfill, packaging); run emissions trading schemes; and require reporting. Breaches bring fines and orders to stop or clean up." },
+        { h: "Externalities", t: "A polluter often escapes the full cost of its harm: society bears an **external cost** (a **negative externality**). Charges based on the **polluter pays principle** make firms bear it, so cutting pollution pays." },
+        { h: "Stakeholder pressure", t: "Consumers choose greener products or avoid polluters; investors and lenders ask about environmental risk; employees, local communities and pressure groups campaign for change." },
+        { h: "Physical or transition risk", t: "**Physical risks** come straight from weather and climate (floods, drought, frost). **Transition risks** come from changes in **law, technology, markets and tastes** as economies move to lower carbon (carbon taxes, customers switching)." },
+        { h: "Opportunities too", t: "Demand grows for low-carbon products, recycling and repair services, renewable energy and efficient technology." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Two kinds of environmental risk",
+        cols: ["Physical risk", "Transition risk"],
+        rows: [
+          { h: "Comes from", cells: ["Weather and climate, directly", "The move to a low-carbon economy"] },
+          { h: "Examples", cells: ["Floods, storms, drought, late frost", "Carbon taxes, new rules, new technology"] },
+          { h: "Hits costs by", cells: ["Damaged sites, higher insurance premiums", "Levies on carbon-heavy fuels and materials"] },
+          { h: "Hits sales by", cells: ["Lost output and broken supply chains", "Customers switching to low-carbon rivals"] }
+        ]
+      },
       terms: [
         { t: "Physical environment", d: "The natural world of air, water, land, climate, living things and resources in which a business operates." },
         { t: "Biodiversity", d: "The variety of plant and animal species, and their habitats, in an area." },
@@ -23,70 +35,107 @@
       example: {
         scenario: "Brightwater Dairy runs a large herd near a river. Slurry from its fields has washed into the river twice. A dry summer cut the grass it grows for feed, a new tax on fertiliser use is planned, and a supermarket customer now asks all dairies for emission data.",
         steps: [
-          "Slurry entering the river is the business affecting the environment (water pollution).",
-          "The dry summer is the environment affecting the business (a physical risk).",
-          "The planned tax is regulation aimed at environmental harm (a transition risk).",
-          "The supermarket's request is customer pressure."
+          "Slurry in the river: the business affecting the environment (water pollution).",
+          "The dry summer: the environment affecting the business (a physical risk).",
+          "The planned tax: regulation aimed at environmental harm (a transition risk).",
+          "The supermarket's request: customer pressure."
         ],
         answer: "Brightwater both harms and depends on its environment, and faces pressure from weather, government and customers at once."
       },
       traps: [
-        "Thinking only factories and mines affect the environment: offices, transport and data use energy and create emissions too.",
-        "Treating every environmental issue as a cost: new demand for greener products and services is an opportunity.",
-        "Confusing the two kinds of risk: floods and droughts are physical risks; new carbon taxes and shifting customer tastes are transition risks."
-      ]
+        { wrong: "Only factories and mines affect the environment.", right: "Offices, transport and data centres use energy and create emissions too." },
+        { wrong: "Every environmental issue is a cost.", right: "New demand for greener products and services is an opportunity." },
+        { wrong: "A new carbon tax is a physical risk.", right: "Floods and droughts are physical risks; new carbon taxes and shifting customer tastes are transition risks." }
+      ],
+      check: {
+        q: "Which of these is an environmental opportunity for a business?",
+        options: ["Rising demand for repair services", "A flood at its main warehouse", "A new tax on landfill waste"],
+        answer: 0,
+        why: "Growing demand for repair, recycling and low-carbon products opens new markets; floods and new taxes are risks."
+      }
     },
     a9b: {
+      tldr: "Climb the waste hierarchy, cut and clean up energy use, source and design responsibly, and manage it all with a system.",
+      icon: "cycle",
       points: [
-        "**Sustainability** is commonly defined as meeting the needs of the present without harming the ability of future generations to meet their own needs. For a business it means limiting its harm to what the environment can absorb and renew, while staying viable.",
-        "**The waste hierarchy** ranks options from best to worst: **prevent or reduce** waste in the first place, then **reuse**, then **recycle**, then **recover** energy (for example by burning waste to make heat), and **dispose** (landfill) only as a last resort.",
-        "Reduce: less packaging, lighter products, ordering only what is needed. Reuse: refillable containers, returnable pallets, repairing equipment. Recycle: turning waste into new material, such as cans into cans.",
-        "**Energy**: improve efficiency (insulation, LED lighting, efficient machines, smart controls) and switch to renewable sources such as solar and wind. Both cut emissions, and efficiency also cuts bills.",
-        "**Sustainable sourcing**: choosing materials and suppliers that do less harm: certified timber, paper or fish, recycled content, nearer suppliers to cut transport, and supplier codes of conduct checked by audits.",
-        "**Circular economy**: instead of a linear 'take, make, dispose' model, keep products and materials in use as long as possible through design for repair, refurbishing, remanufacturing, take-back schemes, leasing and recycling.",
-        "**Product design and life cycle**: a **life cycle assessment** measures a product's environmental impact at each stage, from raw materials through making, transport and use to disposal. Much of the impact is fixed at the design stage.",
-        "**Environmental management system (EMS)**: a structured way to set an environmental policy and targets, run procedures, monitor results and improve continually. **ISO 14001** is the international standard for an EMS. **Environmental reporting** publishes data on emissions, energy, water and waste; in some countries it is required by law.",
-        "**Carbon footprint**: the total greenhouse gas emissions caused by an organisation, product or activity, usually given in tonnes of carbon dioxide equivalent. A common grouping: **scope 1** direct emissions from sources the firm owns or controls (its boilers, vehicles); **scope 2** emissions from the electricity, heat or steam it buys; **scope 3** all other emissions in its value chain (suppliers, business travel, use of its products).",
-        "Most guidance puts cutting emissions first and paying to offset what remains last. Green claims must be backed by evidence: misleading claims (**greenwashing**) damage trust and can break consumer protection law."
+        { h: "Sustainability", t: "Meeting present needs **without harming future generations'** ability to meet theirs. For a business: keep its harm within what nature can absorb and renew, while **staying viable**." },
+        { h: "The waste hierarchy", t: "Best to worst: **prevent or reduce**, **reuse**, **recycle**, **recover energy** (burn waste for heat or power), **dispose** to landfill as a last resort. Reduce: less packaging. Reuse: refillable bottles, returnable pallets. Recycle: cans into cans." },
+        { h: "Energy", t: "**Efficiency** (insulation, LED lighting, efficient machines and heat pumps, smart controls) and **renewables** (solar, wind). Both cut emissions; efficiency also cuts bills." },
+        { h: "Sustainable sourcing", t: "**Certified** timber, paper or fish, recycled content, nearer suppliers to cut transport, and supplier **codes of conduct checked by audits**." },
+        { h: "Circular economy", t: "Replace the linear 'take, make, dispose' model by keeping products and materials **in use as long as possible**: design for repair, refurbishing, remanufacturing, take-back schemes, **leasing** and recycling." },
+        { h: "Design and life cycle", t: "A **life cycle assessment** measures a product's impact at each stage: raw materials, making, transport, use, disposal. Much of the impact is **fixed at the design stage**." },
+        { h: "Systems, reports, claims", t: "An **EMS** sets policy and targets, runs procedures, monitors and improves. **ISO 14001** certifies the **system**, not low impact. Reporting publishes emissions, energy, water and waste data. Misleading green claims (**greenwashing**) can break consumer law." },
+        { h: "Carbon footprint", t: "Total greenhouse gases caused, in tonnes CO2e. **Scope 1**: direct, from sources owned (boilers, vehicles). **Scope 2**: bought electricity, heat, steam. **Scope 3**: the rest of the value chain (suppliers, travel, product use). Cut first, **offset** last." }
       ],
+      visual: {
+        kind: "flow",
+        title: "The waste hierarchy, best to worst",
+        steps: [
+          { h: "Reduce", t: "Prevent waste at source: less packaging, lighter products." },
+          { h: "Reuse", t: "Use again as it is: refill bottles, return pallets." },
+          { h: "Recycle", t: "Turn waste into new material: paper into paper." },
+          { h: "Recover energy", t: "Burn what is left for heat or power." },
+          { h: "Dispose", t: "Landfill, the last resort." }
+        ]
+      },
       terms: [
         { t: "Waste hierarchy", d: "A ranking of ways to deal with waste: reduce, reuse, recycle, recover, and dispose as a last resort." },
         { t: "Circular economy", d: "An economic model that keeps products and materials in use for as long as possible instead of throwing them away." },
         { t: "Life cycle assessment", d: "A study of a product's environmental impact from raw materials to disposal." },
-        { t: "Environmental management system", d: "A structured set of policies, procedures and checks for managing and improving environmental performance." },
+        { t: "Environmental management system", d: "A structured set of policies, procedures and checks for managing and improving environmental performance; ISO 14001 is its international standard." },
         { t: "Carbon footprint", d: "The total greenhouse gas emissions caused by an organisation, product or activity." },
         { t: "Greenwashing", d: "Making environmental claims that are misleading or cannot be supported." }
       ],
       example: {
         scenario: "Pinnacle Office Supplies wants to cut its impact. It plans to ship orders in fewer, right-sized boxes, collect empty toner cartridges for refilling, send old paper for recycling, fit solar panels on its warehouse and apply for ISO 14001.",
         steps: [
-          "Right-sized boxes use less material: reduce, the top of the waste hierarchy.",
-          "Refilling cartridges keeps them in use: reuse and a circular approach.",
-          "Sending paper to be made into new paper: recycle.",
-          "Solar panels replace bought electricity, cutting scope 2 emissions.",
+          "Right-sized boxes use less material: reduce, the top of the hierarchy.",
+          "Refilling cartridges keeps them in use: reuse, a circular approach.",
+          "Old paper made into new paper: recycle.",
+          "Solar panels replace bought electricity: scope 2 emissions fall.",
           "ISO 14001 gives a system to set targets and check progress."
         ],
         answer: "Pinnacle works down the waste hierarchy, cuts energy emissions and puts a management system around its efforts."
       },
       traps: [
-        "Putting recycling first: reducing and reusing come before recycling in the waste hierarchy.",
-        "Calling bought electricity a scope 1 emission: emissions from purchased electricity are scope 2.",
-        "Thinking ISO 14001 certifies that a firm's impact is low: it certifies that a management system is in place and working.",
-        "Thinking carbon offsets cut a firm's own emissions: they pay for cuts elsewhere; its scope 1 and 2 emissions stay the same."
-      ]
+        { wrong: "Recycling comes first.", right: "Reducing and then reusing come before recycling in the waste hierarchy." },
+        { wrong: "Bought electricity is a scope 1 emission.", right: "Emissions from purchased electricity, heat or steam are scope 2." },
+        { wrong: "ISO 14001 certifies that a firm's impact is low.", right: "It certifies that an environmental management system is in place and working." },
+        { wrong: "Carbon offsets cut a firm's own emissions.", right: "They pay for cuts elsewhere; its scope 1 and 2 emissions stay the same." }
+      ],
+      check: {
+        q: "Under the common scope grouping, which scope covers the fuel burned by delivery vans a firm owns?",
+        options: ["Scope 1", "Scope 2", "Scope 3"],
+        answer: 0,
+        why: "Fuel burned in vehicles the firm owns or controls is a direct emission, so it is scope 1."
+      }
     },
     a9c: {
+      tldr: "Sustainable practice makes profit last and brings gains to owners, lenders, customers, staff, suppliers and local communities.",
+      icon: "growth",
       points: [
-        "**Economic sustainability** means running a business so that it can keep creating value over the long term: staying profitable, solvent and resilient, without relying on practices that harm people or the environment and store up future costs.",
-        "**The triple bottom line** (a phrase introduced by John Elkington in the 1990s) judges performance on three lines: **profit** (economic), **people** (social) and **planet** (environmental). The idea is that lasting success needs all three.",
-        "**Lower costs**: using less energy, water and materials and producing less waste saves money year after year; spending on efficiency often pays for itself over time.",
-        "**Long-term profitability and resilience**: fewer fines and clean-up bills, less exposure to rising resource prices and to supply failures, and readiness for stricter rules. Owners benefit from steadier long-term returns.",
-        "**Access to finance and investors**: many investors and lenders now weigh environmental, social and governance (**ESG**) factors when judging risk. A business with sound practices may find it easier to raise funds, for example through green bonds or loans with terms linked to sustainability targets.",
-        "**Reputation and customer loyalty**: customers who care about how products are made may choose, stay with and recommend the business, and some will pay more.",
-        "**Employees**: a responsible employer can find it easier to recruit and keep good staff; staff gain more secure jobs, pride and motivation.",
-        "**Government and regulators**: compliance with current law and less disruption from enforcement. **Suppliers** gain stable, long-term relationships. **Local communities** gain jobs, local spending and a cleaner, safer environment.",
-        "Trade-offs: some sustainable choices cost more at first (new equipment, certified materials). Many benefits arrive over several years, so they are best judged with a long-term view."
+        { h: "Economic sustainability", t: "Running a business so it keeps creating value **over the long term**: profitable, solvent and resilient, without practices that harm people or the environment and **store up future costs**. It means lasting profit, not profit put second." },
+        { h: "Triple bottom line", t: "According to **John Elkington** (1990s), judge performance on three lines: **profit** (economic), **people** (social) and **planet** (environmental). Lasting success needs all three." },
+        { h: "Lower costs", t: "Using less energy, water and materials and producing less waste saves money **year after year**; spending on efficiency often pays for itself over time." },
+        { h: "Lower risk, more resilience", t: "Fewer **fines and clean-up bills**, less exposure to rising resource prices and **supply failures**, readiness for stricter rules. Owners get steadier long-term returns." },
+        { h: "Finance and investors", t: "Many investors and lenders weigh **ESG** (environmental, social, governance) factors when judging risk, so sound practice can ease fundraising: **green bonds** or loans whose terms improve when sustainability targets are met." },
+        { h: "Customers and staff", t: "Customers who share the firm's values **choose, stay and recommend**; some pay more. A responsible employer **recruits and keeps** good staff more easily; staff gain secure jobs, pride and motivation." },
+        { h: "Wider stakeholders", t: "**Government and regulators**: compliance and less disruption from enforcement. **Suppliers**: stable, long-term relationships. **Local communities**: jobs, local spending and a cleaner, safer environment." },
+        { h: "Take the long view", t: "Some choices cost more at first (new equipment, certified materials). Many benefits arrive **over several years**, not in the first, so judge them over the long term." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Who gains from sustainable practice",
+        cols: ["Main gain", "Example"],
+        rows: [
+          { h: "Owners", cells: ["Lower costs, steadier long-term returns", "Energy bill cut every year"] },
+          { h: "Lenders and investors", cells: ["Lower long-term risk", "Cheaper loan for meeting emission targets"] },
+          { h: "Customers", cells: ["Products that match their values", "Certified, low-waste goods"] },
+          { h: "Employees", cells: ["Secure jobs, pride, motivation", "Fair pay and safe work"] },
+          { h: "Suppliers", cells: ["Stable, long-term relationships", "Multi-year contracts on fair terms"] },
+          { h: "Local community", cells: ["Jobs and a cleaner environment", "Fewer fumes, local hiring"] }
+        ]
+      },
       terms: [
         { t: "Economic sustainability", d: "The ability of a business to keep creating value and earning profits over the long term." },
         { t: "Triple bottom line", d: "A way of measuring performance on profit, people and planet rather than profit alone." },
@@ -96,18 +145,26 @@
       example: {
         scenario: "Harwood Engineering replaces old compressors with efficient ones, starts an apprenticeship scheme with the local college and publishes yearly emission figures. Its bank then offers a loan with a lower rate if emission targets are met.",
         steps: [
-          "Efficient compressors cut energy bills: lower costs, which support returns to owners.",
-          "Apprenticeships train young people locally: a benefit to the community and a future source of skilled staff.",
-          "Published emission data helps investors and lenders judge risk.",
-          "The bank's offer shows better access to finance on good terms."
+          "Efficient compressors cut energy bills: lower costs for the owners.",
+          "Apprenticeships train local young people: a gain for the community.",
+          "The apprentices become Harwood's future skilled staff.",
+          "Published emission data helps lenders and investors judge risk.",
+          "The bank's offer shows better access to finance."
         ],
         answer: "One set of actions benefits owners, staff, the community and lenders at once: the case for economic sustainability."
       },
       traps: [
-        "Thinking sustainability always means lower profit: lower costs, lower risk and loyal customers can raise long-term profit.",
-        "Reading the triple bottom line as three kinds of profit: it is profit, people and planet.",
-        "Judging sustainability spending only on this year's results: many of its benefits come over several years."
-      ]
+        { wrong: "Sustainability always means lower profit.", right: "Lower costs, lower risk and loyal customers can raise long-term profit." },
+        { wrong: "The triple bottom line is three kinds of profit.", right: "It is profit, people and planet." },
+        { wrong: "Judge sustainability spending on this year's results.", right: "Many of its benefits arrive over several years." },
+        { wrong: "Only shareholders benefit.", right: "Employees, customers, lenders, suppliers and local communities gain too." }
+      ],
+      check: {
+        q: "Why can spending on energy efficiency raise a firm's profit over time?",
+        options: ["It lowers running costs year after year", "It raises this year's profit at once", "It removes the need to obey environmental law"],
+        answer: 0,
+        why: "Efficiency spending costs money up front, then cuts energy bills every year, so its payback comes over time."
+      }
     }
   },
   questions: [

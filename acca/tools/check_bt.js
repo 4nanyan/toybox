@@ -106,6 +106,36 @@ function checkQ(q, where, partId, inMtq) {
   }
   return live;
 }
+// A lesson (FORMAT.md, "Lessons as a deck")
+const ICONS = 'building people stakeholders scale law shield globe chart coins factory leaf cpu target layers arrows handshake search cycle flag lock book bulb warning money growth'.split(' ');
+const SHAPES = ['down', 'up', 'flat', 'steepdown', 'flatdown', 'u', 'mc', 'mrdown'];
+const ht = (x, max) => x && isStr(x.h) && words(x.h).length <= 6 && (x.t == null || (isStr(x.t) && words(x.t).length <= (max || 40)));
+function checkLesson(id, L) {
+  const e = m => err(id, 'lesson ' + m);
+  if (!isStr(L.tldr) || L.tldr.length > 140) e('tldr: one sentence of at most 140 characters');
+  if (!ICONS.includes(L.icon)) e(`icon ${L.icon}`);
+  if (!Array.isArray(L.points) || L.points.length < 3 || L.points.length > 8 || !L.points.every(p => ht(p, 40) && isStr(p.t))) e('points: 3-8 of { h, t }');
+  if (L.terms && !(Array.isArray(L.terms) && L.terms.every(t => isStr(t.t) && isStr(t.d)))) e('terms');
+  if (L.example && !(isStr(L.example.scenario) && Array.isArray(L.example.steps) && L.example.steps.every(isStr) && isStr(L.example.answer))) e('example');
+  if (L.traps && !(Array.isArray(L.traps) && L.traps.every(t => t && isStr(t.wrong) && isStr(t.right)))) e('traps: { wrong, right }');
+  const c = L.check;
+  if (!c || !isStr(c.q) || !Array.isArray(c.options) || c.options.length !== 3 || !c.options.every(isStr) || ![0, 1, 2].includes(c.answer) || !isStr(c.why)) e('check: { q, options (3), answer, why }');
+  const v = L.visual; if (!v) return;
+  const n = (a, lo, hi) => Array.isArray(a) && a.length >= lo && a.length <= hi;
+  const ok = {
+    matrix: () => v.x && v.y && isStr(v.x.label) && isStr(v.y.label) && v.cells && ['tl', 'tr', 'bl', 'br'].every(k => ht(v.cells[k], 12)),
+    forces: () => ht(v.centre, 14) && n(v.around, 4, 4) && v.around.every(x => ht(x, 14)),
+    chain: () => n(v.primary, 3, 6) && n(v.support, 2, 5) && v.primary.concat(v.support).every(x => ht(x, 14)),
+    cycle: () => n(v.steps, 3, 6) && v.steps.every(x => ht(x, 14)),
+    flow: () => n(v.steps, 2, 6) && v.steps.every(x => ht(x, 16)),
+    compare: () => n(v.cols, 2, 4) && n(v.rows, 2, 7) && v.rows.every(r => isStr(r.h) && Array.isArray(r.cells) && r.cells.length === v.cols.length && r.cells.every(c => isStr(c) && words(c).length <= 10)),
+    scale: () => ht(v.left, 14) && ht(v.right, 14) && (!v.marks || (n(v.marks, 0, 5) && v.marks.every(m => isStr(m.h) && m.at >= 0 && m.at <= 100))),
+    curve: () => isStr(v.x) && isStr(v.y) && n(v.lines, 1, 4) && v.lines.every(l => isStr(l.label) && SHAPES.includes(l.shape))
+  }[v.kind];
+  if (!ok) return e(`visual kind ${v.kind}`);
+  if (!isStr(v.title)) e('visual title');
+  if (!ok()) e(`visual ${v.kind}: shape or sizes`);
+}
 function trigrams(s) { const w = words(s), out = []; for (let i = 0; i + 2 < w.length; i++) out.push(w[i] + ' ' + w[i + 1] + ' ' + w[i + 2]); return out; }
 
 for (const f of partFiles) {
@@ -116,10 +146,7 @@ for (const f of partFiles) {
   P.outcomes.filter(o => !o.off).forEach(o => {
     const L = d.lessons && d.lessons[o.id];
     if (!L) return err(o.id, 'no lesson');
-    if (!Array.isArray(L.points) || L.points.length < 3 || !L.points.every(isStr)) err(o.id, 'lesson needs 3+ points');
-    if (L.terms && !(Array.isArray(L.terms) && L.terms.every(t => isStr(t.t) && isStr(t.d)))) err(o.id, 'lesson terms');
-    if (L.example && !(isStr(L.example.scenario) && Array.isArray(L.example.steps) && isStr(L.example.answer))) err(o.id, 'lesson example');
-    if (L.traps && !(Array.isArray(L.traps) && L.traps.every(isStr))) err(o.id, 'lesson traps');
+    checkLesson(o.id, L);
   });
   Object.keys(d.lessons || {}).forEach(k => { if (!P.outcomes.some(o => o.id === k)) err(f, `lesson for unknown outcome ${k}`); });
   (d.questions || []).forEach((q, i) => checkQ(q, `${f}#${i}`, id, false));
@@ -157,6 +184,23 @@ for (const f of partFiles) {
   if (!has(q => /\b(NOT|FALSE|LEAST)\b/.test(q.stem))) warn(id, 'no NOT / FALSE / LEAST question');
   const nums = {}; qs.filter(q => q.type === 'num').forEach(q => { nums[q.o] = (nums[q.o] || 0) + 1; });
   Object.entries(nums).forEach(([o, n]) => { if (n > 1) warn(o, `${n} number-entry questions (1 at most)`); });
+}
+
+// The course list (shared/toybox.js ACCA_BT_PARTS, ACCA_BT_LIVE) must match the syllabus: parts in code order,
+// live outcomes per part, the parts with content
+{
+  const src = fs.readFileSync(path.join(ROOT, '..', 'shared', 'toybox.js'), 'utf8');
+  const m = /const ACCA_BT_PARTS = (\[[\s\S]*?\n\s*\]);/.exec(src), l = /const ACCA_BT_LIVE = (\[[^\]]*\]);/.exec(src);
+  if (!m || !l) err('shared/toybox.js', 'ACCA_BT_PARTS / ACCA_BT_LIVE not found');
+  else {
+    const listed = vm.runInNewContext(m[1]), live = vm.runInNewContext(l[1]);
+    const want = [];
+    BT.areas.forEach(a => a.parts.slice().sort((x, y) => x.code.localeCompare(y.code, 'en', { numeric: true }))
+      .forEach(p => want.push([p.id, p.code, p.outcomes.filter(o => !o.off).length])));
+    const got = listed.map(([id, code, n]) => [id, code, n]);
+    if (JSON.stringify(got) !== JSON.stringify(want)) err('shared/toybox.js', `ACCA_BT_PARTS differs from outcomes.js: ${JSON.stringify(want.filter((w, i) => JSON.stringify(w) !== JSON.stringify(got[i])).slice(0, 3))}`);
+    if (JSON.stringify(live.slice().sort()) !== JSON.stringify((BT.meta.content || []).slice().sort())) err('shared/toybox.js', 'ACCA_BT_LIVE differs from meta.content');
+  }
 }
 
 // The pages load exactly the parts listed in meta.content

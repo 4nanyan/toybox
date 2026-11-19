@@ -1,193 +1,281 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a5 = {
   lessons: {
     a5a: {
+      tldr: "A market settles where quantity demanded equals quantity supplied; any other price makes a surplus or shortage that pushes it back.",
+      icon: "scale",
       points: [
-        '**Demand** is the quantity of a good buyers are willing and able to buy at each price over a period. Wanting it is not enough: the wish must be backed by the ability to pay (**effective demand**).',
-        'The **law of demand**: other things equal, a lower price means a larger quantity demanded, so the demand curve slopes down from left to right. A lower price makes the good cheaper than its substitutes (substitution effect) and stretches buyers\' incomes further (income effect). Every demand or supply curve is drawn **ceteris paribus** ("other things being equal"): if anything but the good\'s own price changes, the whole curve shifts.',
-        '**Supply** is the quantity sellers are willing and able to offer at each price over a period. The supply curve slopes up: a higher price makes production more profitable, so existing firms produce more and new firms are drawn in.',
-        '**Equilibrium** is the price at which quantity demanded equals quantity supplied. The market clears: there is no pressure for the price to change. On a diagram it is where the two curves cross.',
-        'If the price is **above** equilibrium, quantity supplied is greater than quantity demanded: a **surplus** (excess supply). Unsold stock builds up and sellers cut prices until the market clears.',
-        'If the price is **below** equilibrium, quantity demanded is greater than quantity supplied: a **shortage** (excess demand). Queues form, buyers bid prices up and the price rises until the market clears.',
-        'Size of a surplus or shortage = the gap between quantity demanded and quantity supplied **at that price**.',
-        'The **price mechanism** allocates resources without central planning. Prices **signal** where demand is, give an **incentive** to produce more of what buyers want, and **ration** scarce goods to those willing to pay most.',
-        'To find equilibrium from a schedule, look for the row where Qd = Qs. From simple equations (Qd = a − bP, Qs = c + dP), set them equal and solve for P, then put P back into either equation for Q.',
-        'Rare exceptions to the law of demand: a **Giffen good** is a strongly inferior staple (rice or bread for very poor households) that takes a large share of income; a price rise makes buyers so much poorer that they drop dearer foods and buy **more** of it, so its demand curve slopes upwards. A **Veblen** (status) good is bought more at a higher price because the high price itself signals prestige.'
+        { h: "Effective demand", t: "**Demand** is the quantity buyers are **willing and able** to buy at each price over a period. A wish counts only when backed by the ability to pay: **effective demand**." },
+        { h: "Demand slopes down", t: "**Law of demand**: a lower price means more is bought, as the good is cheaper than **substitutes** (substitution effect) and incomes go further (**income effect**). Curves are drawn **ceteris paribus**: other things equal." },
+        { h: "Supply slopes up", t: "**Supply** is the quantity sellers are willing and able to offer at each price. A higher price makes production more **profitable**, so firms make more and new firms join." },
+        { h: "Equilibrium", t: "Where **quantity demanded = quantity supplied**, the market **clears** and nothing pushes the price to change. On a diagram, where the curves cross. It is not 'fair' or 'best'." },
+        { h: "Surplus and shortage", t: "Price **above** equilibrium: a **surplus** (excess supply); stock builds and the price falls. Price **below**: a **shortage** (excess demand); queues form and buyers bid it up. Size: the Qd − Qs gap **at that price**." },
+        { h: "The price mechanism", t: "With no central planning, prices **signal** where demand is, give an **incentive** to produce what buyers want, and **ration** scarce goods to those willing to pay most." },
+        { h: "Finding equilibrium", t: "From a schedule, find the row where **Qd = Qs**. From equations (Qd = a − bP, Qs = c + dP), set them equal, solve for P, then put P back into either for Q." },
+        { h: "Giffen and Veblen goods", t: "Rare exceptions. **Giffen good**: an inferior staple of very poor households; a price rise leaves them so poor they buy **more** of it. **Veblen good**: bought more at a higher price because the price signals **prestige**." }
       ],
+      visual: {
+        kind: "curve",
+        title: "Demand meets supply",
+        x: "Quantity",
+        y: "Price",
+        lines: [
+          { label: "Demand (D)", shape: "down" },
+          { label: "Supply (S)", shape: "up" }
+        ],
+        note: "Equilibrium is where D and S cross. Above it there is a surplus and the price falls; below it a shortage and the price rises."
+      },
       terms: [
-        { t: 'Effective demand', d: 'The wish to buy a good backed by the money to pay for it.' },
-        { t: 'Equilibrium price', d: 'The price at which the quantity buyers want equals the quantity sellers offer.' },
-        { t: 'Surplus (excess supply)', d: 'Quantity supplied above quantity demanded at the ruling price.' },
-        { t: 'Shortage (excess demand)', d: 'Quantity demanded above quantity supplied at the ruling price.' },
-        { t: 'Price mechanism', d: 'The way changing prices signal, reward and ration so that a market moves to equilibrium.' }
+        { t: "Effective demand", d: "The wish to buy a good backed by the money to pay for it." },
+        { t: "Equilibrium price", d: "The price at which the quantity buyers want equals the quantity sellers offer." },
+        { t: "Surplus (excess supply)", d: "Quantity supplied above quantity demanded at the ruling price." },
+        { t: "Shortage (excess demand)", d: "Quantity demanded above quantity supplied at the ruling price." },
+        { t: "Price mechanism", d: "The way changing prices signal, reward and ration so that a market moves to equilibrium." }
       ],
       example: {
-        scenario: 'Weekly market for a garden fertiliser: Qd = 900 − 30P and Qs = 100 + 50P, with P in dollars. The current price is $8.',
+        scenario: "Weekly market for a garden fertiliser: Qd = 900 − 30P and Qs = 100 + 50P, with P in dollars. The current price is $8.",
         steps: [
-          'Set Qd = Qs: 900 − 30P = 100 + 50P, so 800 = 80P and P = $10.',
-          'Equilibrium quantity: 900 − 30 × 10 = 600 bags (check: 100 + 50 × 10 = 600).',
-          'At $8: Qd = 900 − 240 = 660 and Qs = 100 + 400 = 500.',
-          'Qd is 160 bags above Qs, so there is a shortage of 160 bags.'
+          "Set Qd = Qs: 900 − 30P = 100 + 50P, so P = $10.",
+          "Equilibrium quantity: 900 − 30 × 10 = 600 bags.",
+          "At $8: Qd = 660 and Qs = 500.",
+          "Qd − Qs = 160: a shortage of 160 bags."
         ],
-        answer: 'At $8 there is a shortage of 160 bags, so the price will rise towards the equilibrium of $10, where 600 bags are traded.'
+        answer: "At $8 there is a shortage of 160 bags, so the price will rise towards the equilibrium of $10, where 600 bags are traded."
       },
       traps: [
-        'A surplus does not mean the price is too low: it means the price is above equilibrium, and the price will tend to fall.',
-        'Equilibrium is not "fair" or "best"; it is simply the price at which there is no pressure to change.',
-        'The size of a shortage is measured at the ruling price, not as the difference between the ruling and equilibrium prices.',
-        'A Giffen good is not a luxury: it is an inferior staple bought by the poorest households. The status good whose demand rises with its price is a Veblen good.'
-      ]
+        { wrong: "A surplus means the price is too low.", right: "A surplus means the price is above equilibrium, and it will tend to fall." },
+        { wrong: "Equilibrium is the fair or best price.", right: "It is simply the price at which there is no pressure to change." },
+        { wrong: "A shortage is the gap between the ruling and equilibrium prices.", right: "It is the gap between Qd and Qs, measured at the ruling price." },
+        { wrong: "A Giffen good is a luxury.", right: "It is an inferior staple of the poorest households; the status good bought more as its price rises is a Veblen good." }
+      ],
+      check: {
+        q: "At a price of $5, buyers want 300 units and sellers offer 300 units. What is $5?",
+        options: ["The equilibrium price", "A price that causes a surplus", "A price that causes a shortage"],
+        answer: 0,
+        why: "Quantity demanded equals quantity supplied, so the market clears at $5."
+      }
     },
     a5b: {
+      tldr: "Elasticity measures how strongly quantity demanded responds to a change in the good's price, buyers' incomes or another good's price.",
+      icon: "chart",
       points: [
-        '**Price elasticity of demand (PED)** = % change in quantity demanded ÷ % change in price. It measures how strongly buyers respond to a price change.',
-        'In this app each % change is a **simple % change from the original value**: (new − original) ÷ original × 100. Questions say so when they ask for a calculation.',
-        'PED is normally negative (price and quantity move in opposite directions). It is usually quoted **without the minus sign**; questions here state which they want.',
-        'Ignoring the sign: PED **> 1 elastic** (quantity changes by a larger % than price), **< 1 inelastic**, **= 1 unitary**. PED = 0 is perfectly inelastic (vertical curve); PED = infinity is perfectly elastic (horizontal curve).',
-        '**Total revenue (TR = price × quantity)**: with elastic demand, a price cut raises TR and a price rise lowers it. With inelastic demand, a price rise raises TR and a cut lowers it. With unitary elasticity, TR does not change.',
-        'Demand is more **inelastic** when there are few close substitutes, the good is a necessity or habit-forming, it takes a small share of income, the time period is short, or the good is defined widely (food rather than one brand).',
-        '**Income elasticity of demand (YED)** = % change in quantity demanded ÷ % change in income. Positive: **normal** good. Above +1: **luxury** (income elastic). Between 0 and +1: **necessity**. Negative: **inferior** good (buyers switch away as incomes rise).',
-        '**Cross elasticity of demand (XED)** = % change in quantity demanded of good A ÷ % change in price of good B. Positive: **substitutes**. Negative: **complements**. Close to zero: unrelated goods. The larger the number, the closer the link.',
-        'To predict a quantity change: % change in quantity = elasticity × % change in price (or income). Then apply it to the original quantity.',
-        'On a diagram, when two demand curves pass through the same point, the **steeper** one is more **inelastic** there: typical of a **necessity** with few substitutes (basic food, fuel, medicine). The **flatter** one is more **elastic**: typical of a **discretionary** purchase that buyers can put off or replace (holidays, eating out).'
+        { h: "Price elasticity (PED)", t: "**PED** = % change in **quantity demanded** ÷ % change in **price**. Here each % change is simple: (new − original) ÷ original × 100; questions say so when they ask for a calculation." },
+        { h: "Sign and size", t: "PED is normally negative and usually quoted **without the sign**. Above 1: **elastic**. Below 1: **inelastic**. Exactly 1: **unitary**. 0: perfectly inelastic (vertical). Infinity: perfectly elastic (horizontal)." },
+        { h: "Total revenue", t: "TR = price × quantity. **Elastic**: a price cut raises TR, a rise lowers it. **Inelastic**: a price rise raises TR, a cut lowers it. **Unitary**: TR stays the same." },
+        { h: "What makes demand inelastic", t: "Few close **substitutes**, a **necessity** or habit, a **small share of income**, a **short time period**, or a widely defined good (food rather than one brand)." },
+        { h: "Steep or flat", t: "Through the same point, the **steeper** curve is more **inelastic**: a necessity such as basic food, fuel or medicine. The **flatter** one is more **elastic**: a discretionary buy such as holidays or eating out." },
+        { h: "Income elasticity (YED)", t: "% change in quantity ÷ % change in **income**. Positive: **normal**. Above +1: **luxury**. Between 0 and +1: **necessity**. Negative: **inferior** (buyers switch away as incomes rise)." },
+        { h: "Cross elasticity (XED)", t: "% change in quantity of A ÷ % change in **price of B**. Positive: **substitutes**. Negative: **complements**. Near zero: unrelated. The larger the number, the closer the link." },
+        { h: "Predicting quantity", t: "% change in quantity = elasticity × % change in price (or income); apply it to the original quantity. PED 0.4 and a 10% price rise: quantity falls 4%." }
       ],
+      visual: {
+        kind: "curve",
+        title: "Steep is inelastic, flat is elastic",
+        x: "Quantity",
+        y: "Price",
+        lines: [
+          { label: "Necessity: inelastic", shape: "steepdown" },
+          { label: "Discretionary buy: elastic", shape: "flatdown" }
+        ],
+        note: "Through the same point, a price change hardly moves quantity on the steep curve but moves it a lot on the flat one."
+      },
       terms: [
-        { t: 'Price elasticity of demand', d: 'The % change in quantity demanded divided by the % change in the good\'s own price.' },
-        { t: 'Income elasticity of demand', d: 'The % change in quantity demanded divided by the % change in buyers\' income.' },
-        { t: 'Cross elasticity of demand', d: 'The % change in quantity demanded of one good divided by the % change in price of another.' },
-        { t: 'Inferior good', d: 'A good whose demand falls as incomes rise, so its income elasticity is negative.' },
-        { t: 'Unitary elasticity', d: 'Price and quantity change by the same %, so total revenue is unchanged.' }
+        { t: "Price elasticity of demand", d: "The % change in quantity demanded divided by the % change in the good's own price." },
+        { t: "Income elasticity of demand", d: "The % change in quantity demanded divided by the % change in buyers' income." },
+        { t: "Cross elasticity of demand", d: "The % change in quantity demanded of one good divided by the % change in price of another." },
+        { t: "Inferior good", d: "A good whose demand falls as incomes rise, so its income elasticity is negative." },
+        { t: "Unitary elasticity", d: "Price and quantity change by the same %, so total revenue is unchanged." }
       ],
       example: {
-        scenario: 'Corvane Ltd sells 2,000 bike locks a month at $25. It raises the price to $30 and monthly sales fall to 1,800.',
+        scenario: "Corvane Ltd sells 2,000 bike locks a month at $25. It raises the price to $30 and monthly sales fall to 1,800.",
         steps: [
-          '% change in price = (30 − 25) ÷ 25 × 100 = +20%.',
-          '% change in quantity = (1,800 − 2,000) ÷ 2,000 × 100 = −10%.',
-          'PED = −10 ÷ 20 = −0.5, or 0.5 ignoring the sign.',
-          'TR before = 25 × 2,000 = $50,000; TR after = 30 × 1,800 = $54,000.'
+          "% change in price = (30 − 25) ÷ 25 × 100 = +20%.",
+          "% change in quantity = (1,800 − 2,000) ÷ 2,000 × 100 = −10%.",
+          "PED = −10 ÷ 20 = −0.5, or 0.5 ignoring the sign.",
+          "TR goes from 25 × 2,000 = $50,000 to 30 × 1,800 = $54,000."
         ],
-        answer: 'Demand is price inelastic (0.5 < 1), so the price rise increased total revenue by $4,000.'
+        answer: "Demand is price inelastic (0.5 < 1), so the price rise increased total revenue by $4,000."
       },
       traps: [
-        'Elasticity is not the slope of the curve: it uses % changes, so it can differ at different points on a straight-line curve.',
-        'Do not put the price change on top: PED has the quantity change as the numerator.',
-        'A positive income elasticity below 1 is still a normal good (a necessity), not an inferior good.',
-        'Inelastic does not mean buyers ignore price; it means quantity responds by a smaller % than price.',
-        'Steep means inelastic and flat means elastic, not the reverse: on a steep curve quantity hardly changes when price changes. Candidates often pair the steep curve with a luxury; it belongs to a necessity.'
-      ]
+        { wrong: "Elasticity is the slope of the curve.", right: "It uses % changes, so it can differ at different points on a straight-line curve." },
+        { wrong: "PED = % change in price ÷ % change in quantity.", right: "The quantity change goes on top." },
+        { wrong: "Income elasticity between 0 and 1 means an inferior good.", right: "It is still a normal good (a necessity); inferior goods have negative income elasticity." },
+        { wrong: "Inelastic means buyers ignore price.", right: "Quantity still responds, but by a smaller % than price." },
+        { wrong: "The steep curve belongs to a luxury.", right: "Steep means inelastic, which fits a necessity; flat means elastic." }
+      ],
+      check: {
+        q: "The price elasticity of demand for a product is 2 (ignoring the sign). How is its demand described?",
+        options: ["Price elastic", "Price inelastic", "Unitary elastic"],
+        answer: 0,
+        why: "A value above 1 means quantity changes by a larger % than price: elastic."
+      }
     },
     a5c: {
+      tldr: "A change in the good's own price moves along its curve; a change in anything else shifts the whole curve and moves the equilibrium.",
+      icon: "arrows",
       points: [
-        'A change in the good\'s **own price** causes a **movement along** the curve. Along a demand curve this is an **extension** (price falls, more bought) or a **contraction** (price rises, less bought).',
-        'A change in any other factor (a **condition of demand**) **shifts** the whole demand curve: right means more is demanded at every price, left means less.',
-        'Conditions of demand: buyers\' **income**; the **price of substitutes** (rise shifts demand right) and of **complements** (rise shifts demand left); **tastes and fashion**; **advertising**; **population** size and make-up; **expectations** of future prices; and the availability and cost of **credit**.',
-        'For a **normal** good, higher income shifts demand right; for an **inferior** good, higher income shifts demand left.',
-        'Conditions of supply shift the supply curve: **costs of production** (wages, materials, energy), **technology**, **indirect taxes** (shift left) and **subsidies** (shift right), the **number of firms**, the prices of other goods the firm could make instead, natural factors such as **weather**, and producers\' expectations.',
-        'Lower costs or better technology shift supply **right** (more offered at every price); higher costs shift it **left**.',
-        'Effects on equilibrium: demand right → price up, quantity up. Demand left → price down, quantity down. Supply right → price down, quantity up. Supply left → price up, quantity down.',
-        'When both curves shift at once, one of price or quantity is certain and the other depends on which shift is larger.'
+        { h: "Moving along", t: "A change in the good's **own price** moves **along** the curve: an **extension** of demand (price falls, more bought) or a **contraction** (price rises, less bought)." },
+        { h: "Shifting the curve", t: "A change in any other factor, a **condition of demand**, **shifts** the whole curve: **right** means more demanded at every price, **left** means less." },
+        { h: "Conditions of demand", t: "**Income**; prices of **substitutes** (a rise shifts demand right) and **complements** (a rise shifts it left); **tastes** and fashion; **advertising**; **population**; **expectations** of future prices; availability and cost of **credit**." },
+        { h: "Normal vs inferior", t: "Higher income shifts demand **right** for a **normal** good and **left** for an **inferior** good." },
+        { h: "Conditions of supply", t: "**Production costs** (wages, materials, energy), **technology**, **indirect taxes** (shift left), **subsidies** (shift right), the **number of firms**, prices of other goods the firm could make, **weather**, producers' expectations." },
+        { h: "Which way supply moves", t: "Lower costs or better technology shift supply **right**: more offered at every price. Higher costs, droughts or poor harvests shift it **left**." },
+        { h: "Two shifts at once", t: "When **both** curves shift at once, one of price or quantity is certain; the other depends on **which shift is larger**." }
       ],
+      visual: {
+        kind: "compare",
+        title: "What each shift does to equilibrium",
+        cols: ["Price", "Quantity"],
+        rows: [
+          { h: "Demand shifts right", cells: ["Rises", "Rises"] },
+          { h: "Demand shifts left", cells: ["Falls", "Falls"] },
+          { h: "Supply shifts right", cells: ["Falls", "Rises"] },
+          { h: "Supply shifts left", cells: ["Rises", "Falls"] }
+        ]
+      },
       terms: [
-        { t: 'Extension of demand', d: 'A rise in quantity demanded caused only by a fall in the good\'s own price.' },
-        { t: 'Contraction of demand', d: 'A fall in quantity demanded caused only by a rise in the good\'s own price.' },
-        { t: 'Condition of demand', d: 'Any factor other than the good\'s own price that changes how much is demanded at each price.' },
-        { t: 'Substitute', d: 'A good used instead of another, such as tea instead of coffee.' },
-        { t: 'Complement', d: 'A good used together with another, such as printers and ink.' }
+        { t: "Extension of demand", d: "A rise in quantity demanded caused only by a fall in the good's own price." },
+        { t: "Contraction of demand", d: "A fall in quantity demanded caused only by a rise in the good's own price." },
+        { t: "Condition of demand", d: "Any factor other than the good's own price that changes how much is demanded at each price." },
+        { t: "Substitute", d: "A good used instead of another, such as tea instead of coffee." },
+        { t: "Complement", d: "A good used together with another, such as printers and ink." }
       ],
       example: {
-        scenario: 'A heavy frost destroys much of a region\'s orange crop. At the same time, the price of oranges in shops rises.',
+        scenario: "A heavy frost destroys much of a region's orange crop. At the same time, the price of oranges in shops rises.",
         steps: [
-          'The frost is a natural factor affecting producers, so it is a condition of supply.',
-          'Less can be offered at every price: the supply curve shifts left.',
-          'With demand unchanged, the new equilibrium has a higher price and a lower quantity.',
-          'The higher price is the result, not the cause: buyers contract along their unchanged demand curve.'
+          "The frost hits producers: a condition of supply.",
+          "Less is offered at every price: supply shifts left.",
+          "Demand is unchanged: price rises, quantity falls.",
+          "Buyers contract along their unchanged demand curve."
         ],
-        answer: 'Supply shifts left, the price rises and fewer oranges are bought; demand itself has not shifted.'
+        answer: "Supply shifts left, the price rises and fewer oranges are bought; demand itself has not shifted."
       },
       traps: [
-        'A rise in the good\'s own price never shifts its own demand curve; it moves along it.',
-        '"Demand rose" (curve shifted) and "quantity demanded rose" (movement along) mean different things in exam questions.',
-        'An indirect tax shifts the supply curve left, not the demand curve.'
-      ]
+        { wrong: "A rise in the good's own price shifts its demand curve.", right: "It causes a movement along the curve." },
+        { wrong: "'Demand rose' and 'quantity demanded rose' mean the same.", right: "The first is a shift of the curve; the second is a movement along it." },
+        { wrong: "An indirect tax shifts the demand curve.", right: "It raises sellers' costs, so it shifts the supply curve left." },
+        { wrong: "A cheaper complement shifts demand left.", right: "A cheaper complement makes the pair cheaper to use, so demand shifts right." }
+      ],
+      check: {
+        q: "A food becomes fashionable after a popular TV show. What happens to its demand curve?",
+        options: ["It shifts to the right", "It shifts to the left", "It stays put: a movement along it"],
+        answer: 0,
+        why: "Tastes are a condition of demand, so more is demanded at every price."
+      }
     },
     a5d: {
+      tldr: "Markets run from perfect competition to monopoly; in every one, profit is greatest where marginal cost equals marginal revenue.",
+      icon: "layers",
       points: [
-        '**Perfect competition**: many buyers and sellers, an identical (homogeneous) product, perfect information and free entry and exit. Each firm is a **price taker**: it faces a horizontal (perfectly elastic) demand curve at the market price. In the long run firms earn only **normal profit**.',
-        '**Monopoly**: one seller, no close substitutes and high **barriers to entry**. The firm is a **price maker** and can keep **supernormal profit** in the long run because new firms cannot enter. In practice, competition authorities look at firms with a large share rather than a sole seller (UK merger rules, for example, use a 25% share of supply as a test).',
-        '**Barriers to entry**: large economies of scale, high start-up capital, patents and licences, control of key resources or outlets, strong brand loyalty, and network effects.',
-        '**Oligopoly**: a few large firms supply most of the market, with barriers to entry. Firms are **interdependent**: each must think about how rivals will react. They tend to compete through branding, advertising and quality (**non-price competition**) rather than price.',
-        '**Kinked demand curve** (basic level): an oligopolist expects rivals to **match a price cut** (so it gains few sales) but **not to follow a price rise** (so it loses many). Demand is elastic above the current price and inelastic below it, so prices tend to stay **stable** (sticky).',
-        'Oligopolists may **collude**, openly in a **cartel** or tacitly, to fix prices or share out the market. Cartels are illegal in most countries.',
-        '**Monopolistic competition**: many firms, **differentiated** products (brand, location, style) and low barriers. Each firm has a little price-setting power (a downward-sloping demand curve). Supernormal profit in the short run attracts entrants, so in the long run firms earn **normal profit**.',
-        'Normal profit is the minimum profit needed to keep a firm in the industry; supernormal (abnormal) profit is anything above it.',
-        '**Revenue terms**: average revenue (AR) = total revenue ÷ output = price, so the AR curve is the firm\'s demand curve. **Marginal revenue (MR)** is the extra revenue from selling one more unit. In **perfect competition** every unit sells at the market price, so **MR = AR = price**: one horizontal line. A firm with a **downward-sloping** demand curve (monopoly, monopolistic competition) must cut its price on every unit to sell one more, so its **MR curve lies below its AR curve**.',
-        '**Profit is maximised where MC = MR**, in every market structure: below that output an extra unit adds more to revenue than to cost; beyond it, more to cost than to revenue. A monopolist produces that output and charges the price read off its AR (demand) curve above it. In long-run perfect competition, entry and exit push the price to the lowest point of average cost: P = AR = MR = MC = minimum AC, and firms earn only normal profit.'
+        { h: "Perfect competition", t: "Many buyers and sellers, an **identical** product, **perfect information**, free entry and exit. Each firm is a **price taker** facing a **horizontal** demand curve and earns only **normal profit** in the long run." },
+        { h: "Monopoly", t: "**One seller**, no close substitutes, high **barriers to entry**: a **price maker** keeping **supernormal profit** in the long run. Regulators look at large shares (UK merger rules test a **25%** share of supply)." },
+        { h: "Barriers to entry", t: "Large **economies of scale**, high start-up capital, **patents** and licences, control of key resources or outlets, strong **brand loyalty** and network effects." },
+        { h: "Oligopoly", t: "A **few large firms**, behind barriers. They are **interdependent**, weighing rivals' reactions, and favour **non-price competition** (branding, advertising, quality). They may **collude**, tacitly or in a **cartel**, which is illegal in most countries." },
+        { h: "Kinked demand curve", t: "**Sweezy**: an oligopolist expects rivals to **match a price cut** but **not follow a rise**. Demand is elastic above the price and inelastic below it, so prices stay **sticky**." },
+        { h: "Monopolistic competition", t: "**Many firms**, **differentiated** products (brand, location, style), low barriers. A downward-sloping demand curve gives a little price power; short-run supernormal profit draws entrants, so in the long run: **normal profit**." },
+        { h: "Revenue curves", t: "**AR** = total revenue ÷ output = **price**, so AR is the demand curve. **MR** is the extra revenue from one more unit. Perfect competition: **MR = AR = price**, one flat line. Downward-sloping demand: MR lies **below** AR." },
+        { h: "Profit peaks at MC = MR", t: "Every structure maximises profit where **MC = MR**; a monopolist reads its price up on **AR**. **Normal profit** is the minimum to stay in the industry; **supernormal** is anything above. Long-run perfect competition: P = MR = MC = **minimum AC**." }
       ],
+      visual: {
+        kind: "curve",
+        title: "Monopoly: output where MC = MR",
+        x: "Output",
+        y: "Price, cost, revenue",
+        lines: [
+          { label: "AR = demand", shape: "down" },
+          { label: "MR", shape: "mrdown" },
+          { label: "MC", shape: "mc" }
+        ],
+        note: "Output is set where MC crosses MR; the price is read up on the AR curve above it. In perfect competition AR = MR is one flat line at the market price."
+      },
       terms: [
-        { t: 'Price taker', d: 'A firm too small to affect the market price, so it sells at the price the market sets.' },
-        { t: 'Price maker', d: 'A firm with enough market power to set its own price.' },
-        { t: 'Barrier to entry', d: 'Anything that makes it hard for a new firm to start selling in a market.' },
-        { t: 'Interdependence', d: 'In oligopoly, each firm\'s best choice depends on what its rivals do.' },
-        { t: 'Cartel', d: 'A formal agreement between firms to fix prices or limit output.' },
-        { t: 'Marginal revenue', d: 'The change in total revenue when one more unit is sold.' },
-        { t: 'Average revenue', d: 'Total revenue divided by the number of units sold: the price.' }
+        { t: "Price taker", d: "A firm too small to affect the market price, so it sells at the price the market sets." },
+        { t: "Price maker", d: "A firm with enough market power to set its own price." },
+        { t: "Barrier to entry", d: "Anything that makes it hard for a new firm to start selling in a market." },
+        { t: "Interdependence", d: "In oligopoly, each firm's best choice depends on what its rivals do." },
+        { t: "Cartel", d: "A formal agreement between firms to fix prices or limit output." },
+        { t: "Marginal revenue", d: "The change in total revenue when one more unit is sold." },
+        { t: "Average revenue", d: "Total revenue divided by the number of units sold: the price." }
       ],
       example: {
-        scenario: 'Three firms sell 90% of a country\'s cement. Prices have hardly moved for years, while the firms spend heavily on sponsorship.',
+        scenario: "Three firms sell 90% of a country's cement. Prices have hardly moved for years, while the firms spend heavily on sponsorship.",
         steps: [
-          'Few large firms with most of the market: oligopoly.',
-          'Building plants is costly and enjoys economies of scale: high barriers to entry.',
-          'Stable prices fit the kinked demand curve: a cut would be matched, a rise would not be followed.',
-          'Sponsorship is non-price competition.'
+          "Few large firms with most of the market: oligopoly.",
+          "Costly plants with economies of scale: high barriers to entry.",
+          "Stable prices fit the kinked demand curve.",
+          "Sponsorship is non-price competition."
         ],
-        answer: 'The market is an oligopoly: sticky prices and non-price competition are what the model predicts.'
+        answer: "The market is an oligopoly: sticky prices and non-price competition are what the model predicts."
       },
       traps: [
-        'Monopolistic competition is not a kind of monopoly: it has many firms and low barriers.',
-        'Firms in perfect competition do not advertise: the product is identical and buyers have perfect information.',
-        'Price rigidity in oligopoly comes from expected rival reactions, not from government price controls.',
-        'Profit is not greatest where average cost is lowest or where revenue is highest: it is greatest where MC = MR.',
-        'A monopolist\'s price is not where MC meets MR: that point fixes the output, and the price is read off the demand (AR) curve, above it.'
-      ]
+        { wrong: "Monopolistic competition is a kind of monopoly.", right: "It has many firms and low barriers." },
+        { wrong: "Firms in perfect competition advertise.", right: "The product is identical and buyers have perfect information, so there is nothing to gain." },
+        { wrong: "Sticky oligopoly prices come from government controls.", right: "They come from expected rival reactions." },
+        { wrong: "Profit is greatest where average cost is lowest or revenue highest.", right: "It is greatest where MC = MR: before that, an extra unit adds more to revenue than to cost; after it, more to cost." },
+        { wrong: "A monopolist charges the price where MC meets MR.", right: "That point fixes the output; the price is read off the AR (demand) curve above it." }
+      ],
+      check: {
+        q: "How many sellers does a pure monopoly have?",
+        options: ["One", "A few large ones", "Many small ones"],
+        answer: 0,
+        why: "A monopoly is a single seller of a good with no close substitutes."
+      }
     },
     a5f: {
+      tldr: "Short run: some costs are fixed and diminishing returns push costs up. Long run: growth brings economies, then diseconomies, of scale.",
+      icon: "factory",
       points: [
-        'The **short run** is a period in which at least one factor of production is fixed (usually capital: the size of the factory or the number of machines). Output can only be changed by using more or less of the variable factors, such as labour and materials.',
-        'The **long run** is a period long enough for every factor to be varied, so the firm can change its scale (build a second plant, close a site). It is not a set number of months: it is longer in heavy industry than in a small service business.',
-        '**Fixed costs** do not change with output in the short run and must be paid even at zero output (rent, insurance, managers\' salaries, loan interest). **Variable costs** rise with output (raw materials, packaging, energy used by machines, piece-rate pay). A **semi-variable** cost has a fixed part and a variable part (a phone or electricity bill with a standing charge plus a charge per unit used).',
-        '**Total cost** = total fixed cost + total variable cost. **Average cost** (cost per unit) = total cost ÷ output = average fixed cost + average variable cost. Average fixed cost falls steadily as output rises, because the same fixed cost is spread over more units.',
-        '**Marginal cost** is the extra cost of making one more unit: change in total cost ÷ change in output. Fixed costs do not change when output changes, so marginal cost comes only from variable costs.',
-        'The **law of diminishing returns**: in the short run, as more units of a variable factor are added to a fixed factor, the extra output from each added unit (marginal product) eventually falls. Each extra unit of output then needs more input, so marginal cost rises.',
-        'So the **short-run average cost curve is U-shaped**: average cost falls at first as fixed costs are spread and the fixed factor is used better, then rises once diminishing returns set in. Marginal cost cuts average cost at its lowest point: while marginal cost is below average cost, average cost falls; once it is above, average cost rises. Described in words: **AFC** falls steadily and never turns up; **AVC** and **AC** are U-shaped, with AC above AVC by the AFC gap, which narrows as output rises; **MC** may dip briefly, then rises and cuts AVC and AC at their lowest points, from below.',
-        '**Economies of scale** are falls in long-run average cost as the firm grows. **Internal** economies come from the firm\'s own size: **technical** (larger, more efficient machines and more specialisation), **managerial** (specialist managers), **purchasing** (bulk discounts), **financial** (cheaper and easier borrowing) and **marketing** (advertising and distribution costs spread over more sales).',
-        '**External economies of scale** come from the growth of the whole industry, often in one area, and help every firm in it: a pool of skilled workers, specialist suppliers and services nearby, shared research and training, and better transport links. **Diseconomies of scale** are rises in long-run average cost when a firm grows too large: poor communication and coordination, slow decisions, weaker control and low staff morale. External diseconomies include congestion and rising local wages and land prices.',
-        'The **long-run average cost curve** (at BT level) is also U-shaped: it falls while economies of scale outweigh diseconomies, levels out, then rises as diseconomies take over. The **minimum efficient scale (MES)** is the lowest output at which long-run average cost reaches its minimum. If MES is large compared with market demand, only a few firms can produce at lowest cost; if it is small, many firms can compete.'
+        { h: "Short run vs long run", t: "**Short run**: at least one factor is **fixed** (usually capital), so output changes through labour and materials. **Long run**: every factor can vary, so scale can change. Its length depends on the industry, not a set number of months." },
+        { h: "Fixed, variable, semi-variable", t: "**Fixed** costs stay the same in total, even at zero output (rent, insurance, managers' salaries, loan interest). **Variable** costs rise with output (materials, packaging, piece-rate pay). **Semi-variable**: a standing charge plus a rate per unit." },
+        { h: "Totals and averages", t: "**Total cost** = fixed + variable. **Average cost** = total cost ÷ output = AFC + AVC. **Average fixed cost** falls steadily, as the same fixed cost spreads over more units." },
+        { h: "Marginal cost", t: "**Marginal cost** = change in total cost ÷ change in output: the extra cost of one more unit. Fixed costs do not change, so MC comes only from **variable** costs." },
+        { h: "Diminishing returns", t: "Short run: adding more of a variable factor to a fixed one eventually gives a **smaller extra output** (marginal product) from each unit added. Each unit of output then needs more input, so **MC rises**." },
+        { h: "U-shaped curves", t: "**AC** falls as fixed costs spread, then rises once **diminishing returns** bite: a **U**. **AVC** is a U below AC, by an AFC gap that narrows. **MC** cuts AVC and AC at their lowest points, **from below**." },
+        { h: "Economies of scale", t: "Long-run AC falls as the firm grows. **Internal**: **technical** (bigger machines, specialisation), **managerial**, **purchasing** (bulk discounts), **financial** (cheaper borrowing), **marketing**. **External**, from industry growth: skilled labour pool, specialist suppliers, shared training, transport links." },
+        { h: "Diseconomies and MES", t: "Too big: poor **coordination**, slow decisions, weak control, low morale (external: congestion, dearer local labour and land). Long-run AC is a U. **Minimum efficient scale** large against demand: few firms; small: many." }
       ],
+      visual: {
+        kind: "curve",
+        title: "Short-run cost curves",
+        x: "Output",
+        y: "Cost per unit",
+        lines: [
+          { label: "AC (average cost)", shape: "u" },
+          { label: "MC (marginal cost)", shape: "mc" }
+        ],
+        note: "While MC is below AC, AC falls; once MC is above, AC rises, so MC cuts AC at its lowest point. AFC (not drawn) falls all the way."
+      },
       terms: [
-        { t: 'Fixed cost', d: 'A cost that stays the same in total whatever the output in the short run.' },
-        { t: 'Variable cost', d: 'A cost that rises and falls in total with the level of output.' },
-        { t: 'Semi-variable cost', d: 'A cost made up of a fixed element and an element that varies with output.' },
-        { t: 'Marginal cost', d: 'The change in total cost when output rises by one unit.' },
-        { t: 'Law of diminishing returns', d: 'Adding more of a variable factor to a fixed factor eventually gives smaller and smaller increases in output.' },
-        { t: 'Economies of scale', d: 'Falls in long-run average cost that come from producing on a larger scale.' },
-        { t: 'Minimum efficient scale', d: 'The smallest output at which long-run average cost is at its lowest.' }
+        { t: "Fixed cost", d: "A cost that stays the same in total whatever the output in the short run." },
+        { t: "Variable cost", d: "A cost that rises and falls in total with the level of output." },
+        { t: "Semi-variable cost", d: "A cost made up of a fixed element and an element that varies with output." },
+        { t: "Marginal cost", d: "The change in total cost when output rises by one unit." },
+        { t: "Law of diminishing returns", d: "Adding more of a variable factor to a fixed factor eventually gives smaller and smaller increases in output." },
+        { t: "Economies of scale", d: "Falls in long-run average cost that come from producing on a larger scale." },
+        { t: "Minimum efficient scale", d: "The smallest output at which long-run average cost is at its lowest." }
       ],
       example: {
-        scenario: 'Tallow Print has fixed costs of $12,000 a month and a variable cost of $4 for each poster it prints. It is deciding whether to raise monthly output from 2,000 to 3,000 posters.',
+        scenario: "Tallow Print has fixed costs of $12,000 a month and a variable cost of $4 for each poster it prints. It is deciding whether to raise monthly output from 2,000 to 3,000 posters.",
         steps: [
-          'At 2,000 posters: total cost = 12,000 + (2,000 × 4) = $20,000, so average cost = 20,000 ÷ 2,000 = $10.',
-          'At 3,000 posters: total cost = 12,000 + (3,000 × 4) = $24,000, so average cost = 24,000 ÷ 3,000 = $8.',
-          'Average fixed cost falls from $6 (12,000 ÷ 2,000) to $4 (12,000 ÷ 3,000); average variable cost stays at $4.',
-          'Marginal cost = (24,000 − 20,000) ÷ (3,000 − 2,000) = $4 a poster: only the variable cost.'
+          "At 2,000: total cost = 12,000 + 8,000 = $20,000; average cost $10.",
+          "At 3,000: total cost = 12,000 + 12,000 = $24,000; average cost $8.",
+          "AFC falls from $6 to $4; AVC stays at $4.",
+          "MC = (24,000 − 20,000) ÷ 1,000 = $4 a poster."
         ],
-        answer: 'Average cost falls from $10 to $8 because the same fixed cost is spread over more posters, while each extra poster adds only $4.'
+        answer: "Average cost falls from $10 to $8 because the same fixed cost is spread over more posters, while each extra poster adds only $4."
       },
       traps: [
-        'Fixed costs are fixed in total, not per unit: fixed cost per unit falls as output rises.',
-        'Diminishing returns is a short-run idea (one factor fixed); diseconomies of scale is a long-run idea (all factors variable). Rising costs in a firm that has grown are not explained by diminishing returns.',
-        'Marginal cost is not the same as average cost, and fixed costs play no part in marginal cost.',
-        'External economies of scale come from the industry\'s growth, not the firm\'s own: bulk discounts are internal, a local pool of skilled labour is external.',
-        'The curve that cuts AC at its lowest point is MC, not AFC or AVC; AFC never turns up, and AVC is itself cut by MC.'
-      ]
+        { wrong: "Fixed costs are fixed per unit.", right: "They are fixed in total; fixed cost per unit falls as output rises." },
+        { wrong: "Diminishing returns explain rising costs in a firm that has grown.", right: "Diminishing returns is short run (one factor fixed); a grown firm's rising costs are diseconomies of scale (long run)." },
+        { wrong: "Marginal cost includes a share of fixed costs.", right: "Fixed costs play no part in marginal cost, and MC differs from average cost." },
+        { wrong: "A local pool of skilled labour is an internal economy.", right: "It is external, from the industry's growth; bulk discounts are internal." },
+        { wrong: "AFC or AVC cuts AC at its lowest point.", right: "MC does; AFC never turns up, and AVC is itself cut by MC." }
+      ],
+      check: {
+        q: "A cost that must be paid even when output is zero is a:",
+        options: ["Fixed cost", "Variable cost", "Marginal cost"],
+        answer: 0,
+        why: "Fixed costs, such as rent, do not change with output in the short run."
+      }
     },
     a5e: {
       points: [

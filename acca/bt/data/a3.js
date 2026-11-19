@@ -3,52 +3,87 @@
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a3 = {
   lessons: {
     a3a: {
+      tldr: "Government shapes business through law, tax, spending and policy, and its decisions abroad create political risk.",
+      icon: "building",
       points: [
-        "Government shapes the business environment by passing **laws**, setting **regulation**, raising **taxes**, **spending** (on contracts, infrastructure, subsidies and grants) and setting **trade** and **competition** policy.",
-        "The state has three branches: the **legislature** makes law (e.g. Parliament), the **executive** runs the country and puts law into effect (ministers, government departments, the civil service and agencies), and the **judiciary** (the courts) interprets law, settles disputes and checks that government acts within its legal powers (judicial review). Keeping them apart is the **separation of powers**.",
-        "Government works at several levels: **supranational** (e.g. the European Union, whose rules bind member states), **national**, **regional** and **local** (e.g. councils that set planning rules and byelaws).",
-        "Policy tools work in two ways: **direct rules** (bans, limits, licences, standards) and **price signals** (taxes, subsidies, grants) that change what is worth doing without forbidding anything.",
-        "**Privatisation** sells state-owned businesses to private owners; **nationalisation** takes private businesses into state ownership; **deregulation** removes rules that limit competition; **contracting out** buys public services from private firms.",
-        "**Political risk** is the risk that political events or government decisions harm a business: changes in policy or tax, **expropriation** (seizure of assets), limits on moving money out of the country, civil unrest, war and unstable government.",
-        "Ways to reduce political risk abroad: research the country first, work with a **local partner** (joint venture), **finance from local sources** so less of the parent's money is at stake, insure against political risk where cover exists, and agree terms with the host government in advance.",
-        "Businesses try to influence policy by **lobbying** (meeting legislators and officials, responding to consultations) and through **pressure groups**. **Insider groups** are regularly consulted by government; **outsider groups** are not and use public campaigns instead."
+        { h: "Government's tools", t: "Government shapes business through **laws**, **regulation**, **taxes**, **spending** (contracts, infrastructure, subsidies, grants) and **trade** and **competition** policy. Law is only one channel: what it taxes, funds and buys matters as much." },
+        { h: "Three branches of the state", t: "The **legislature** makes law (e.g. Parliament). The **executive** runs the country and applies law: ministers, departments, the **civil service**, agencies. The **judiciary** (courts) interprets law, settles disputes and, by **judicial review**, checks ministers stay within their powers." },
+        { h: "Separation of powers", t: "Keeping the three branches apart is the **separation of powers**. In a UK-style system judicial review checks what ministers do, but a court **cannot set aside an Act** of Parliament." },
+        { h: "Levels of government", t: "**Supranational** (e.g. the EU, whose rules bind its member states), **national**, **regional** and **local** (councils that set planning rules and byelaws)." },
+        { h: "Rules or price signals", t: "**Direct rules** forbid or require: bans, limits, licences, standards. **Price signals** (taxes, subsidies, grants) change what is worth doing **without forbidding anything**." },
+        { h: "Who owns and who delivers", t: "**Privatisation** sells state businesses to private owners; **nationalisation** takes private ones into state ownership; **deregulation** removes rules limiting competition (ownership need not change); **contracting out** pays private firms to deliver services the state stays responsible for." },
+        { h: "Political risk", t: "The risk that political events or government decisions harm a business: policy or tax changes, **expropriation** (seizing assets), **limits on moving money out**, civil unrest, war, unstable government. Recessions and rivals' price cuts are economic or competitive, not political." },
+        { h: "Reducing it and lobbying", t: "Abroad: research first, take a **local partner**, **finance locally**, insure, agree terms with the host government. At home, firms **lobby** officials and legislators; **insider groups** are consulted by government, **outsider groups** campaign publicly." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Separation of powers",
+        cols: ["Legislature", "Executive", "Judiciary"],
+        rows: [
+          { h: "Main job", cells: ["Debates and makes law", "Runs the country and applies law", "Interprets law and settles disputes"] },
+          { h: "Who", cells: ["Parliament", "Ministers, departments, civil service, agencies", "Courts and judges"] },
+          { h: "In a new safety law", cells: ["Votes the bill through", "Decides enforcement and inspects factories", "Rules on what the Act means"] },
+          { h: "Can it undo an Act?", cells: ["Yes: it can amend or repeal it", "No: it acts under the Act", "No (UK-style): reviews ministers' actions only"] }
+        ]
+      },
       terms: [
         { t: "Legislature", d: "The branch of the state that debates and makes law." },
         { t: "Executive", d: "The branch that governs and puts law into effect: ministers, departments and the civil service." },
         { t: "Judiciary", d: "The courts, which interpret law, settle disputes and review whether government acted lawfully." },
         { t: "Political risk", d: "The chance that political events or government actions reduce the value or profits of a business." },
         { t: "Expropriation", d: "A government taking ownership of privately owned assets, with or without compensation." },
-        { t: "Lobbying", d: "Trying to influence legislators or officials so that law or policy goes a particular way." }
+        { t: "Lobbying", d: "Trying to influence legislators or officials so that law or policy goes a particular way." },
+        { t: "Insider group", d: "A pressure group that government regularly consults; an outsider group is not consulted and campaigns in public." }
       ],
       example: {
         scenario: "Tarnell Mining plc plans a mine in a country whose opposition party, leading in the polls, promises to bring foreign-owned mines under state control.",
         steps: [
-          "Identify the risk: possible expropriation after an election is a political risk, not an economic one.",
-          "Reduce what is at stake: borrow locally and take a local partner, so that local banks and owners also lose if the mine is seized.",
-          "Agree terms in advance with the current government and look for political risk insurance."
+          "Name the risk: possible expropriation after an election is political, not economic.",
+          "Borrow locally, so local banks also lose if the mine is seized.",
+          "Take a local partner, so local owners share the stake.",
+          "Agree terms with the current government and seek political risk insurance."
         ],
         answer: "Tarnell should treat the election as a political risk and structure the project so that less of its own capital is exposed."
       },
       traps: [
-        "Thinking the civil service is part of the legislature: it is part of the executive, which carries policy out.",
-        "Calling a recession or a rival's price cut a political risk: those are economic and competitive factors.",
-        "Assuming government affects business only through law: taxes, subsidies, spending and its own purchasing matter as much."
-      ]
+        { wrong: "The civil service is part of the legislature.", right: "It is part of the executive, which carries policy out." },
+        { wrong: "Courts can strike down an Act of Parliament.", right: "In a UK-style system judicial review checks ministers' actions; it cannot set aside an Act." },
+        { wrong: "A recession or a rival's price cut is a political risk.", right: "Those are economic and competitive factors; political risk comes from government and political events." },
+        { wrong: "Government affects business only through law.", right: "Taxes, subsidies, spending and its own purchasing matter as much." },
+        { wrong: "Deregulation means selling state firms.", right: "Deregulation removes rules; selling state firms is privatisation." }
+      ],
+      check: {
+        q: "A government passes a law that forbids the sale of a harmful chemical. Which kind of policy tool is this?",
+        options: ["A direct rule", "A price signal", "Contracting out"],
+        answer: 0,
+        why: "A ban forbids something outright, so it is a direct rule; a price signal such as a tax only makes it less worth doing."
+      }
     },
     a3b: {
+      tldr: "Legal authority flows from treaties, national and regional lawmakers and the courts; criminal and civil law differ in aim and proof.",
+      icon: "law",
       points: [
-        "**Criminal law** deals with wrongs against society: the **state prosecutes** the **defendant (accused)**, guilt must be proved **beyond reasonable doubt**, and the aim is **punishment** (fines, community sentences, imprisonment).",
-        "**Civil law** deals with disputes between private parties (contract, tort, employment, property): the **claimant** sues the **defendant**, the case is proved **on the balance of probabilities**, and the aim is a **remedy** such as **damages** (money compensation) or an **injunction** (an order to do or stop doing something).",
-        "One event can lead to both: a careless driver may be prosecuted for a driving offence (criminal) and sued by the injured person for compensation (civil, the tort of negligence).",
-        "**Legislation** is law made by the legislature. **Primary legislation** is an Act of Parliament. **Delegated (secondary) legislation** is made by ministers or other bodies under powers given by an Act, e.g. statutory instruments and the **byelaws** of local councils.",
-        "**Case law (judicial precedent)**: courts follow earlier decisions (stare decisis). The **ratio decidendi**, the legal reason for a decision, **binds** lower courts in the same hierarchy; **obiter dicta**, remarks made in passing, are only **persuasive**.",
-        "In a system like the UK's, **legislation overrides case law**: a later Act can reverse a court decision, but a court cannot set aside an Act.",
-        "**Supranational law** (EU-style): a **regulation** applies directly in every member state without national law; a **directive** sets a result that each state must achieve through its own legislation; recommendations and opinions do not bind.",
-        "Legal systems are either **common law** (much law made by judges through precedent, e.g. England, USA) or **civil law / codified** (law set out mainly in written codes, e.g. France, Germany).",
-        "**Supra-national bodies** draw their legal authority from **treaties** that sovereign states sign and ratify: by joining, states accept the body's rules in the areas the treaties cover, and only there. In the **European Union**, the **European Commission** proposes laws and checks that member states apply them, the **European Parliament** (elected by citizens) and the **Council of the EU** (ministers of member states) debate and adopt them, and the **Court of Justice of the EU** interprets EU law so that it is applied the same way in every member state. Other treaties bind the states that join them, often with weaker enforcement: World Trade Organization rules on trade, or the European Convention on Human Rights, applied by the European Court of Human Rights (a Council of Europe court, separate from the EU). How far a treaty binds businesses directly depends on each country's own law.",
-        "**National governments** hold the main law-making power within a state: the national legislature makes law for the whole country, within any limits set by a written **constitution** (e.g. the USA, Germany); the UK has no single written constitution. **Regional governments** make law in the areas the constitution or national law gives them: states in the USA, Länder in Germany and provinces in Canada (federal systems), or the devolved parliaments of Scotland and Wales in the UK. A business working across regions may face different rules (for example on licensing or some taxes) in each, and local councils add byelaws under delegated powers."
+        { h: "Criminal law", t: "Wrongs against society. The **state prosecutes** the **defendant (accused)**; guilt must be proved **beyond reasonable doubt**; the aim is **punishment**: fines, community sentences, imprisonment." },
+        { h: "Civil law", t: "Disputes between private parties (contract, tort, employment, property). The **claimant** sues the **defendant** and proves the case **on the balance of probabilities** to win a **remedy**: **damages** (money) or an **injunction** (an order to do or stop something)." },
+        { h: "One event, two cases", t: "A careless driver can be prosecuted for a driving offence (criminal) and sued by the injured person for compensation in negligence (civil). The two cases run separately." },
+        { h: "Legislation", t: "**Primary legislation** is an Act of Parliament. **Delegated (secondary) legislation** is made by ministers or other bodies under powers an Act gives them, e.g. statutory instruments and local council **byelaws**." },
+        { h: "Case law (precedent)", t: "Courts follow earlier decisions. The **ratio decidendi** (the legal reason) **binds** lower courts in the same hierarchy; **obiter dicta** (remarks in passing) only **persuade**. In a UK-style system **legislation overrides case law**, never the reverse." },
+        { h: "Supra-national bodies", t: "They get authority from **treaties** states sign and ratify, and **only in the areas covered**. EU: the **Commission** proposes laws and checks they are applied; **Parliament** and **Council** adopt them; the **Court of Justice** interprets them uniformly." },
+        { h: "Regulations, directives, treaties", t: "An EU **regulation** applies directly everywhere; a **directive** sets a result each state reaches through **its own law**. Other treaties (WTO, the **ECHR**, not an EU body) bind the states that sign; effect on firms rests on national law." },
+        { h: "National and regional law", t: "The **national legislature** makes law for the whole country, within any written **constitution** (the UK has none). In **federal** states **regional governments** legislate in areas the constitution gives them, so rules such as licensing can differ by region." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Where legal authority comes from",
+        cols: ["Authority comes from", "Example"],
+        rows: [
+          { h: "Supra-national body", cells: ["Treaties its member states ratified", "EU regulations and directives"] },
+          { h: "National legislature", cells: ["The state, within any constitution", "An Act of Parliament"] },
+          { h: "Regional government", cells: ["Powers the constitution or national law gives", "US states, German Länder, devolved parliaments"] },
+          { h: "Ministers and councils", cells: ["Powers delegated by an Act", "Statutory instruments, byelaws"] },
+          { h: "Courts", cells: ["Precedent within the court hierarchy", "The ratio decidendi of a case"] }
+        ]
+      },
       terms: [
         { t: "Treaty", d: "A binding agreement between states, which is the source of a supra-national body's authority." },
         { t: "Federal system", d: "A state in which the constitution divides law-making power between national and regional governments." },
@@ -57,24 +92,33 @@
         { t: "Delegated legislation", d: "Law made by a minister or other body under powers given by an Act." },
         { t: "Ratio decidendi", d: "The legal reasoning on which a decision rests, which binds later lower courts." },
         { t: "Obiter dicta", d: "Comments by a judge not needed for the decision; persuasive only." },
-        { t: "Injunction", d: "A court order telling a party to do, or stop doing, something." }
+        { t: "Injunction", d: "A court order telling a party to do, or stop doing, something." },
+        { t: "Common law system", d: "A legal system in which much law is made by judges through precedent, as in England and the USA." },
+        { t: "Codified (civil law) system", d: "A legal system in which law is set out mainly in written codes, as in France and Germany." }
       ],
       example: {
         scenario: "A delivery driver for Corlett Ltd runs a red light and injures a cyclist, who wants money for lost earnings.",
         steps: [
-          "The state may prosecute the driver for a road traffic offence: criminal law, proof beyond reasonable doubt, a fine or ban.",
-          "The cyclist may sue for damages in the tort of negligence: civil law, proof on the balance of probabilities.",
-          "The two cases are separate; the cyclist's compensation comes from the civil claim."
+          "The state may prosecute the driver: criminal law, proof beyond reasonable doubt.",
+          "If convicted, the driver faces a fine or a driving ban.",
+          "The cyclist sues for damages in negligence: civil law, balance of probabilities.",
+          "The cyclist's compensation comes from the civil claim, not the prosecution."
         ],
         answer: "The same facts give a criminal prosecution brought by the state and a civil claim brought by the cyclist."
       },
       traps: [
-        "Thinking only criminal cases matter to business: most business law (contracts, employment, consumer claims) is civil.",
-        "Treating everything a judge says as binding: only the ratio decidendi binds, and only courts below in the hierarchy.",
-        "Mixing up EU regulations and directives: regulations apply directly; directives need national law to put them into effect.",
-        "Thinking a supra-national body has power of its own: its authority comes from the treaties its members agreed to, and only within their scope.",
-        "Confusing the EU's Court of Justice with the European Court of Human Rights: the second belongs to the Council of Europe, a separate body."
-      ]
+        { wrong: "Only criminal law matters to business.", right: "Most business law (contracts, employment, consumer claims) is civil." },
+        { wrong: "Everything a judge says is binding.", right: "Only the ratio decidendi binds courts below in the same hierarchy; obiter dicta only persuade." },
+        { wrong: "Directives apply directly, like regulations.", right: "Regulations apply directly; directives need each state's own law to take effect." },
+        { wrong: "A supra-national body can rule on anything.", right: "Its authority comes from the treaties its members agreed, and only within their scope." },
+        { wrong: "The European Court of Human Rights is an EU court.", right: "It belongs to the Council of Europe; the EU's court is the Court of Justice of the EU." }
+      ],
+      check: {
+        q: "In which kind of legal system is much of the law made by judges through precedent?",
+        options: ["A common law system", "A codified system", "A supra-national system"],
+        answer: 0,
+        why: "Common law systems such as England's build law through judicial precedent; codified systems set law out mainly in written codes."
+      }
     },
     a3c: {
       points: [
@@ -114,18 +158,32 @@
       ]
     },
     a3d: {
+      tldr: "Data protection law guards living people's personal data through seven principles, a lawful basis and rights for each person.",
+      icon: "lock",
       points: [
-        "Data protection law (e.g. the EU and UK **GDPR**) protects **personal data**: any information relating to an identified or identifiable living person (name, address, ID number, location data, online identifiers).",
-        "**Who is protected**: data subjects are **living individuals** (natural persons): customers, employees, job applicants, suppliers' contacts. Information about a **company** as such, or about people who have **died**, is not personal data under the GDPR (some national laws add separate rules). The law covers all personal data, not only special category data, held on computers or in structured paper files.",
-        "**Apply the principles strictly to the facts**: decide principle by principle whether the facts given show a breach. A firm that sells an old computer without wiping it fails to keep data secure (integrity and confidentiality); unless the facts also say the data was used for another purpose, kept too long or out of date, those principles are **not breached**.",
-        "**Special category data** needs extra protection and a stronger reason to process it: racial or ethnic origin, political opinions, religious or philosophical beliefs, **trade union membership**, genetic and biometric data, **health**, sex life and sexual orientation.",
-        "Roles: the **data subject** is the person the data is about; the **controller** decides why and how data is processed; a **processor** processes data on the controller's behalf (e.g. a payroll bureau); a **supervisory authority** (a national regulator) enforces the law.",
-        "The seven **principles**: (1) **lawfulness, fairness and transparency**; (2) **purpose limitation** (collected for stated purposes and not used in incompatible ways); (3) **data minimisation** (adequate, relevant, no more than needed); (4) **accuracy** (kept up to date); (5) **storage limitation** (kept no longer than needed); (6) **integrity and confidentiality** (kept secure); (7) **accountability** (the controller must be able to show it complies).",
-        "Processing needs a **lawful basis**: consent, performance of a contract, legal obligation, vital interests, public task or legitimate interests. Valid **consent** must be freely given, specific, informed and unambiguous (a clear positive act, so no pre-ticked boxes or silence), and as easy to withdraw as to give.",
-        "**Rights of data subjects**: to be informed; of **access** (a subject access request: a copy of the data, normally free and within one month); to **rectification**; to **erasure** (the right to be forgotten, in certain cases); to restrict processing; to **data portability** (data in a machine-readable form to move to another provider); to **object** (absolute for direct marketing); and rights about automated decisions and profiling.",
-        "**Breaches**: a personal data breach that risks people's rights must be reported to the supervisory authority without undue delay and, where feasible, within **72 hours**; people affected must be told when the risk to them is high.",
-        "Penalties can be large (under the GDPR up to EUR 20 million or 4% of worldwide annual turnover, whichever is higher). Transfers of data to countries without adequate protection are restricted."
+        { h: "Personal data", t: "Any information relating to an identified or identifiable **living individual**: name, address, ID number, location data, **online identifiers**, even a work email made from a name. Covered on computers **and** in structured paper files." },
+        { h: "Who is protected", t: "**Data subjects** are living people: customers, **employees**, **job applicants**, suppliers' contacts. Data about a **company** itself, or about people who have **died**, is not personal data under the GDPR. All personal data counts, not only special category data." },
+        { h: "Special category data", t: "Needs extra protection and a stronger reason to process it: racial or ethnic origin, political opinions, religious or philosophical beliefs, **trade union membership**, genetic and biometric data, **health**, sex life and sexual orientation." },
+        { h: "Four roles", t: "The **data subject** is the person concerned; the **controller** decides why and how data is processed; a **processor** processes it for the controller (e.g. a payroll bureau); a **supervisory authority** (national regulator) enforces the law." },
+        { h: "Apply principles to the facts", t: "Judge each of the seven principles separately. Selling an unwiped computer breaches **security** only. Purpose, storage or accuracy are breached only when the facts show a new use, data kept too long or data out of date." },
+        { h: "Lawful basis and consent", t: "Processing needs a **lawful basis**: consent, contract, legal obligation, vital interests, public task or legitimate interests. **Consent** must be freely given, specific, informed and unambiguous (**no pre-ticked boxes** or silence) and as easy to withdraw as to give." },
+        { h: "Rights of data subjects", t: "To be informed; **access** (a copy, normally free, within one month); **rectification**; **erasure** (in certain cases); restriction; **portability** (machine-readable, to move provider); to **object** (absolute for direct marketing); safeguards on automated decisions and profiling." },
+        { h: "Breaches and penalties", t: "Report a risky breach to the regulator without undue delay, where feasible within **72 hours**; tell people when their risk is high. Fines reach EUR 20 million or 4% of worldwide turnover. Transfers to countries without adequate protection are restricted." }
       ],
+      visual: {
+        kind: "compare",
+        title: "The seven principles",
+        cols: ["Requires", "Breached when"],
+        rows: [
+          { h: "Lawfulness, fairness, transparency", cells: ["A lawful basis, used openly", "No basis, or use kept hidden"] },
+          { h: "Purpose limitation", cells: ["Use only for stated purposes", "Reused for an incompatible purpose"] },
+          { h: "Data minimisation", cells: ["Only what is needed", "Extra data gathered just in case"] },
+          { h: "Accuracy", cells: ["Correct and up to date", "Old details left uncorrected"] },
+          { h: "Storage limitation", cells: ["Kept no longer than needed", "Records kept for decades without reason"] },
+          { h: "Integrity and confidentiality", cells: ["Kept secure", "Unwiped computer sold or files left open"] },
+          { h: "Accountability", cells: ["Controller can show it complies", "No records, policies or evidence"] }
+        ]
+      },
       terms: [
         { t: "Personal data", d: "Information relating to an identified or identifiable living individual." },
         { t: "Data controller", d: "The body that decides the purposes and means of processing personal data." },
@@ -137,57 +195,86 @@
       example: {
         scenario: "Sefton Travel collects passport numbers for bookings, emails all past customers offers, and keeps booking records for twenty years.",
         steps: [
-          "Passport numbers are needed for travel bookings, so collecting them can be lawful (contract) and minimal.",
-          "Marketing emails need a lawful basis, and any customer who objects to direct marketing must be taken off the list.",
-          "Twenty years is likely longer than needed, breaching storage limitation; Sefton should set and justify retention periods."
+          "Passport numbers: needed to book travel, so lawful (contract) and minimal.",
+          "Marketing emails: need a lawful basis of their own.",
+          "Any customer who objects to marketing comes off the list at once.",
+          "Twenty years' storage is likely too long: set and justify retention periods."
         ],
         answer: "Sefton must stop marketing to anyone who objects and cut its retention period to what it can justify."
       },
       traps: [
-        "Thinking data protection covers only customers: employees, suppliers' contacts and job applicants are data subjects too.",
-        "Confusing access with portability: access gives a copy and information; portability moves data to another provider in a usable format.",
-        "Thinking consent is the only lawful basis: contract, legal obligation and legitimate interests are often more suitable.",
-        "Thinking a business can keep marketing because it has a legitimate interest: the right to object to direct marketing is absolute.",
-        "Ticking breaches the facts do not show: one failure (such as not wiping a computer before selling it) usually breaches one principle (security). Mark another principle as breached only when the facts show it, such as data used for a new purpose, kept too long or out of date.",
-        "Missing a one-word difference: the law protects **living individuals**; options that add companies, include the dead, or limit it to special category data are each wrong by one qualifier."
-      ]
+        { wrong: "Data protection covers only customers.", right: "Employees, suppliers' contacts and job applicants are data subjects too." },
+        { wrong: "Access and portability are the same right.", right: "Access gives a copy and information; portability moves data to another provider in a usable format." },
+        { wrong: "Consent is the only lawful basis.", right: "Contract, legal obligation and legitimate interests are often more suitable." },
+        { wrong: "A legitimate interest lets a firm keep marketing after an objection.", right: "The right to object to direct marketing is absolute." },
+        { wrong: "Every failure breaches several principles at once.", right: "Mark a principle breached only when the facts show it: selling an unwiped computer breaches security, not purpose, accuracy or minimisation." },
+        { wrong: "The law protects companies, the dead, or only special category data.", right: "It protects all personal data of living individuals, not data about companies or people who have died." }
+      ],
+      check: {
+        q: "Under data protection law such as the GDPR, which body enforces the law in a country?",
+        options: ["The data controller", "The supervisory authority", "The data processor"],
+        answer: 1,
+        why: "The supervisory authority is the national regulator; controllers and processors are the bodies it regulates."
+      }
     },
     a3f: {
+      tldr: "The controller carries the main duty and must prove it complies; processors and individual staff have duties of their own.",
+      icon: "shield",
       points: [
-        "Under data protection legislation such as the GDPR, the main legal responsibility rests on the **controller**: the organisation must comply with the principles and **be able to show that it complies** (**accountability**). Responsibility stays with the controller even when another body does the processing for it.",
-        "**Accountability in practice**: written data protection policies, **records of processing** activities, staff training, **data protection by design and by default** (building protection into systems from the start, with settings that collect and share the least data unless the person chooses otherwise), a **data protection impact assessment (DPIA)** before processing likely to be high risk, and a **data protection officer (DPO)** where the law requires one (for example in public authorities, or where core activities involve large-scale monitoring or special category data).",
-        "**Security**: controllers and processors must take **appropriate technical and organisational measures**, matched to the risk. **Technical**: encryption, pseudonymisation, access controls and strong passwords, firewalls, updates, backups that let data be restored. **Organisational**: policies, training, access on a need-to-know basis, locked storage, vetting of staff, and regular testing of the measures.",
-        "**Processors** must act only on the controller's **documented instructions**, keep the data confidential and secure, use **sub-processors only with the controller's authorisation**, help the controller meet its duties, **tell the controller of a breach without undue delay**, and delete or return the data when the service ends. The controller must choose processors that give **sufficient guarantees** and bind them by a **written contract**. A processor that decides purposes for itself is treated as a controller for that processing.",
-        "**Breaches**: the controller must contain and assess every personal data breach, notify the supervisory authority within 72 hours of becoming aware of it unless it is unlikely to put people's rights at risk, tell the people affected without undue delay when the risk to them is high, and **record every breach** (facts, effects, action taken), whether or not it was notified.",
-        "**Data subject rights** are handled by the organisation: it needs procedures to recognise requests (for access, rectification, erasure, restriction or objection), check the requester's identity, answer **without undue delay and within one month** (extendable by two further months for complex or numerous requests), normally free of charge, and explain any refusal and the right to complain to the regulator.",
-        "**Individual staff** process data on the organisation's behalf: they must follow its policies and training, use only the data they need for their work, keep it secure and report suspected breaches at once. Misuse is a disciplinary matter, and some countries, such as the UK, make it a **criminal offence** for a person knowingly or recklessly to obtain or disclose personal data without the controller's consent; senior officers may also be personally liable where an organisation's offence was committed with their consent or connivance.",
-        "**Penalties and remedies**: supervisory authorities can investigate, warn, reprimand, order compliance, limit or ban processing and impose **administrative fines** (under the GDPR, up to EUR 10 million or 2% of worldwide annual turnover for breaches of duties such as security and record keeping, and up to EUR 20 million or 4% for breaches of the principles, rights or transfer rules, whichever is higher). Data subjects can complain to the regulator and claim **compensation** for material or non-material damage, such as distress, from the controller or, where it broke its own duties, the processor."
+        { h: "Controller stays responsible", t: "The **controller** must comply with the principles and **be able to show that it complies** (**accountability**). Outsourcing does not pass this on: it must choose processors giving **sufficient guarantees** and bind them by a **written contract**." },
+        { h: "Accountability in practice", t: "Written policies, **records of processing**, staff training, **data protection by design and by default** (protection built in from the start, least-data settings), a **DPIA** before likely high-risk processing, and a **DPO** only where the law requires one." },
+        { h: "Security measures", t: "**Appropriate technical and organisational measures**, matched to risk. **Technical**: encryption, pseudonymisation, access controls, firewalls, updates, backups. **Organisational**: policies, **training**, need-to-know access, locked storage, staff vetting, regular testing." },
+        { h: "Processor duties", t: "Act only on the controller's **documented instructions**; keep data secure; use **sub-processors only with authorisation**; **tell the controller** of a breach without undue delay; delete or return data at the end. Deciding purposes itself makes it a **controller**." },
+        { h: "Handling a breach", t: "The controller contains and assesses it, **notifies the regulator within 72 hours** of becoming aware unless it is unlikely to risk people's rights, tells people when their risk is high, and **records every breach**, notified or not." },
+        { h: "Handling requests", t: "Recognise requests (access, rectification, erasure, restriction, objection), check identity, reply **within one month** (two months more for complex or numerous requests), normally free, and explain any refusal and the right to complain to the regulator." },
+        { h: "Individual staff", t: "Follow policy and training, use only data their work needs, keep it secure, **report suspected breaches at once**. Misuse is disciplinary; in some countries (the UK, for one) knowingly obtaining or disclosing data without the controller's consent is an **offence**." },
+        { h: "Penalties and remedies", t: "The **regulator** investigates, warns, orders compliance, **limits or bans processing** and imposes **fines** (up to EUR 10m or 2%, or EUR 20m or 4% of turnover). People claim **compensation**, including for distress, through the courts." }
       ],
+      visual: {
+        kind: "compare",
+        title: "Who carries which duty",
+        cols: ["Controller", "Processor", "Staff member"],
+        rows: [
+          { h: "Decides purposes", cells: ["Yes: why and how data is used", "No: follows documented instructions", "No: follows the employer's policy"] },
+          { h: "Security", cells: ["Technical and organisational measures", "The same, for its own processing", "Follows training, keeps data secure"] },
+          { h: "A breach", cells: ["Notifies regulator, tells people, records it", "Tells the controller without undue delay", "Reports it to the employer at once"] },
+          { h: "Can face", cells: ["Fines, orders, compensation claims", "Liability for its own failures", "Discipline; an offence in some countries"] }
+        ]
+      },
       terms: [
         { t: "Accountability", d: "The controller's duty both to comply with data protection law and to be able to demonstrate that it complies." },
         { t: "Technical and organisational measures", d: "The security safeguards, built into systems or set by people and procedures, that protect personal data in proportion to the risk." },
         { t: "Data protection by design and by default", d: "Building data protection into systems from the outset, with default settings that process only the data needed." },
         { t: "Data protection impact assessment", d: "A documented assessment of the risks of planned processing that is likely to be high risk, and of how they will be reduced." },
-        { t: "Data protection officer", d: "A person who advises on and monitors compliance, required for some organisations, such as public authorities." },
+        { t: "Data protection officer", d: "A person who advises on and monitors compliance, required for some organisations, such as public authorities or those whose core work is large-scale monitoring or special category data." },
         { t: "Processor contract", d: "The written agreement binding a processor to act only on the controller's instructions and to meet its legal duties." }
       ],
       example: {
         scenario: "Corran Recruitment (the controller) uses Skylark Payroll Services (a processor) to pay its temporary staff. A Skylark employee emails a spreadsheet of 200 workers' names, bank details and pay to the wrong client.",
         steps: [
-          "Skylark must tell Corran of the breach without undue delay; it is Corran's duty, as controller, to deal with the regulator.",
-          "Corran assesses the risk: bank details could be used for fraud, so it notifies the supervisory authority within 72 hours of becoming aware and tells the workers, as the risk to them is high.",
-          "Corran records the breach and asks the wrong client to confirm deletion; it reviews whether Skylark's measures (such as checks before sending files) were adequate under their contract.",
-          "The Skylark employee faces Skylark's disciplinary rules; Skylark may itself be liable if it failed in its own security duties."
+          "Skylark tells Corran of the breach without undue delay.",
+          "Corran judges the risk high: bank details could be used for fraud.",
+          "Corran notifies the regulator within 72 hours of becoming aware.",
+          "Corran tells the workers affected.",
+          "Corran records the breach and asks the wrong client to confirm deletion.",
+          "Corran checks whether Skylark's measures met their contract; the Skylark employee faces discipline."
         ],
         answer: "Corran stays responsible for the workers' data even though Skylark made the error; each party has its own duties, and both may face regulatory action or compensation claims."
       },
       traps: [
-        "Thinking outsourcing passes on responsibility: the controller remains accountable and must choose and contract with processors carefully.",
-        "Thinking only notified breaches need recording: every breach must be documented, including those not reported to the regulator.",
-        "Thinking security means only IT controls: organisational measures such as training and locked storage are required as well.",
-        "Thinking only the organisation can be liable: processors have duties of their own, and in some countries individuals can commit offences.",
-        "Thinking the regulator awards compensation: the supervisory authority fines and orders; data subjects claim compensation from the controller or processor through the courts."
-      ]
+        { wrong: "Outsourcing passes on responsibility.", right: "The controller remains accountable and must choose and contract with processors carefully." },
+        { wrong: "Only notified breaches need recording.", right: "Every breach is documented, including those not reported to the regulator." },
+        { wrong: "Security means only IT controls.", right: "Organisational measures such as training and locked storage are required as well." },
+        { wrong: "Only the organisation can be liable.", right: "Processors have duties of their own, and in some countries individuals can commit offences." },
+        { wrong: "The regulator awards compensation.", right: "The regulator fines and orders; data subjects claim compensation from the controller or processor through the courts." },
+        { wrong: "A processor reports breaches to the regulator.", right: "It tells the controller, which deals with the regulator." }
+      ],
+      check: {
+        q: "Under data protection legislation such as the GDPR, what should a controller carry out before starting processing that is likely to be high risk?",
+        options: ["A data protection impact assessment", "A subject access request", "A transfer to a new processor"],
+        answer: 0,
+        why: "A DPIA assesses the risks of planned high-risk processing and how to reduce them before it starts."
+      }
     },
     a3e: {
       points: [
