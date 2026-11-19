@@ -6,11 +6,13 @@
 .deck-dots button { width: 22px; height: 6px; border-radius: 3px; background: var(--surface-2); transition: background 0.2s, width 0.2s; }
 .deck-dots button.done { background: rgba(var(--c-rgb), 0.45); }
 .deck-dots button.on { background: var(--c); width: 34px; }
-.deck-track { flex: 1; min-height: 0; overflow: hidden; margin: 0 -16px; }
+/* (not a scroll box at all: Safari still scrolled an overflow: hidden box sideways under a finger or a text
+   selection, which moved the cards; clip cannot be scrolled, and only vertical panning is left to the browser) */
+.deck-track { flex: 1; min-height: 0; overflow: hidden; overflow: clip; margin: 0 -16px; touch-action: pan-y; overscroll-behavior: contain; }
 .deck-rail { height: 100%; display: flex; will-change: transform; }
 .deck-track:focus-visible { outline: none; }
 .lc { flex: 0 0 100%; min-width: 0; height: 100%; padding: 0 16px; display: flex; }
-.lc-in { flex: 1; min-height: 0; overflow-y: auto; background: var(--surface); border-radius: 24px; box-shadow: var(--shadow-1, 0 2px 10px rgba(0,0,0,.06));
+.lc-in { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; background: var(--surface); border-radius: 24px; box-shadow: var(--shadow-1, 0 2px 10px rgba(0,0,0,.06));
   padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 14px; }
 .deck-nav { flex: none; display: flex; gap: 10px; }
 .deck-nav > * { flex: 1; min-height: 50px; }
@@ -159,3 +161,6 @@
 .lc-why.bad { background: rgba(201, 53, 43, 0.08); }
 .lc-go { margin-top: auto; display: grid; }
 .lc-go .btn-solid { min-height: 52px; }
+
+/* (the page around the deck never pans sideways either) */
+body.fit .page:has(.deck) { overflow-x: clip; touch-action: pan-y; }
