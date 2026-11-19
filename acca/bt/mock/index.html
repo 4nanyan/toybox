@@ -12,7 +12,7 @@
   <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.8">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.9">
 </head>
 <body>
   <header class="bar">
@@ -23,9 +23,9 @@
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
-  <script src="../../shared/engine.js?v=2026-11-20.8"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.8"></script>
-  <script src="../../../shared/cafe.js?v=2026-11-11.4"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.9"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.9"></script>
+  <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
   <script>
   (() => {
     'use strict';
@@ -88,7 +88,7 @@
     function show(i) {
       if (!run) return;
       // (a soft note for each question turned to, a click for a flag)
-      if (shown >= 0 && i !== shown) A.sound.page(Math.min(10, Math.round(10 * i / Math.max(1, paper.items.length - 1))), i > shown);
+      if (shown >= 0 && i !== shown) A.sound.page();
       shown = i;
       run.cur = i; save();
       const it = paper.items[i], n = paper.items.length;
@@ -131,7 +131,7 @@
       const X = b.BT.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
       const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
       A.addMock(rec);
-      A.sound.done();
+      A.sound.done(res.pass);
       const done = { paper, resps: run.resps };
       run = null; A.put(A.RUN, null);
       report(res, timeUp, done);

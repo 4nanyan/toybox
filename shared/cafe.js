@@ -1,5 +1,6 @@
 // Acoustic sound effects for the study apps, made with the Web Audio API (no audio files, no network).
-// Effects in a marimba / woodblock voice: ToyboxCafe.marimba(freqs, gap, vol), ToyboxCafe.tap(n).
+// Effects in a marimba / woodblock voice: ToyboxCafe.marimba(freqs, gap, vol), ToyboxCafe.tap(n); a bell for rewards
+// (ToyboxCafe.bell(freqs, gap, vol)) and a soft page brush (ToyboxCafe.swish(vol)).
 // The study apps have no background music (taken out 2026-11-11: it did not help learning); the arcade keeps its own.
 (() => {
   'use strict';
@@ -123,6 +124,32 @@
       noise(t, 0.012, (vol || 0.25) * 0.5, 'bandpass', f * 2.5, out);
     });
   }
+  // Plays fn(t0) once the context runs (the first tap, or after Safari interrupted it: if that is quick)
+  function when(fn) {
+    if (!init()) return;
+    if (running()) { keepAwake(); fn(ctx.currentTime); return; }
+    const asked = Date.now();
+    ctx.resume().then(() => { if (running() && Date.now() - asked < 700) { keepAwake(); fn(ctx.currentTime); } }).catch(() => {});
+  }
+  // Bell (a glockenspiel-like bar): a sine with the bar's inharmonic partials, a long ring. For finishes and rewards
+  function bell(freqs, gap, vol) {
+    when(t0 => freqs.forEach((f, i) => {
+      const t = t0 + i * (gap == null ? 0.09 : gap), v = vol || 0.2;
+      [[1, 1, 1.4], [2.76, 0.32, 0.6], [5.4, 0.12, 0.25]].forEach(([m, a, d]) => {
+        const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = f * m;
+        env(o, out, t, v * a, 0.002, d); o.start(t); o.stop(t + d + 0.05);
+      });
+    }));
+  }
+  // A page turned: a short brush of noise that rises, the same every time (soft; it marks the move, not the page)
+  function swish(vol) {
+    when(t => {
+      const s = ctx.createBufferSource(); s.buffer = noiseBuf;
+      const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 0.9;
+      f.frequency.setValueAtTime(900, t); f.frequency.exponentialRampToValueAtTime(3200, t + 0.13);
+      s.connect(f); env(f, out, t, vol || 0.08, 0.02, 0.16); s.start(t, Math.random()); s.stop(t + 0.2);
+    });
+  }
   // Woodblock tap for placing a word chip; the pitch climbs a little with each chip
   // (the app decides whether its sound effects are on)
   function tap(n) {
@@ -134,5 +161,5 @@
   const dropButton = () => { const b = document.getElementById('cafe-btn'); if (b) b.remove(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dropButton); else dropButton();
 
-  window.ToyboxCafe = { init, marimba, tap, toggle() {}, sync: dropButton, isOn: () => false, state: () => (ctx ? ctx.state : 'none'), playing: () => false, level: () => 0 };
+  window.ToyboxCafe = { init, marimba, tap, bell, swish, toggle() {}, sync: dropButton, isOn: () => false, state: () => (ctx ? ctx.state : 'none'), playing: () => false, level: () => 0 };
 })();
