@@ -37,6 +37,7 @@
       points: [
         "**Demography** is the study of population: its size, age structure, birth and death rates, life expectancy, migration, where people live (urbanisation) and household size.",
         "**Ageing population**: the share of older people rises because life expectancy rises and the birth rate falls. Demand grows for healthcare, care homes, mobility aids, pensions, and leisure and travel for retired people.",
+        "**Birth and death rates set the age structure.** A falling birth rate (fewer young people) and a falling death rate or rising life expectancy (more people reaching old age) both raise the average age of the population. A rising death rate, which falls mostly on older people, and net immigration of young adults both lower it.",
         "Ageing also affects **labour supply**: a smaller share of people of working age, more retirements and loss of experience, and harder recruitment. Firms respond by keeping older staff (part-time, phased retirement), training, recruiting abroad and automating.",
         "**Dependency ratio**: the number of people too young or too old to work compared with those of working age. A rising ratio means fewer workers support each dependant, putting pressure on taxes and public spending.",
         "**Falling birth rate**: over time fewer school leavers join the labour market, and demand falls for baby goods, toys and school places.",
@@ -64,7 +65,8 @@
       traps: [
         "Thinking an ageing population always means a smaller total population: the total can still grow while the share of older people rises.",
         "Mixing up net migration (immigration minus emigration) with natural change (births minus deaths).",
-        "Thinking more immigration of workers raises wage pressure: a bigger labour supply usually eases it."
+        "Thinking more immigration of workers raises wage pressure: a bigger labour supply usually eases it.",
+        "Thinking a rising death rate makes a population older: more deaths, mostly among older people, leave a younger population. It is a falling death rate (longer lives) that adds to ageing."
       ]
     },
     a6c: {
@@ -108,12 +110,12 @@
   questions: [
     {
       id: "a6a-01", o: "a6a", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following would be classified as a social factor in a PESTEL analysis?",
-      options: ["A fall in the value of the national currency", "Rising interest in plant-based diets", "Faster mobile broadband speeds", "A new law on product labelling"],
-      answer: 1,
-      wrong: { 0: "The exchange rate is an economic factor.", 2: "New communications technology is a technological factor.", 3: "A new law is a legal factor." },
+      stem: "In a PESTEL analysis, rising interest in plant-based diets is classified as a ________ factor.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["social", "economic", "technological"],
+      answer: 0,
+      wrong: { 1: "Economic factors are about incomes, prices, rates and growth; a change in tastes is not one of them.", 2: "No new technology is involved: the change is in what people prefer to eat." },
       why: "A change in diet reflects people's tastes and lifestyles, which are social factors in PESTEL.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-02", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -126,12 +128,12 @@
     },
     {
       id: "a6a-03", o: "a6a", type: "mc", marks: 1, diff: 1,
-      stem: "What is meant by ethical consumerism?",
-      options: ["Choosing products partly by their effect on workers, animals and nature", "Buying the cheapest product on offer after comparing all the prices online", "Refusing to buy any product sold by a large company", "Buying only products that carry a legal safety mark"],
+      stem: "Choosing what to buy partly by how a product affects workers, animals and the environment is known as ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["ethical consumerism", "consumer protection", "price sensitivity"],
       answer: 0,
-      wrong: { 1: "Comparing on price alone is not an ethical choice.", 2: "Ethical consumers judge how products are made, not the size of the seller.", 3: "Safety marks are legal requirements, not ethical choices by the buyer." },
+      wrong: { 1: "Consumer protection is law that guards buyers against unfair trading: a legal factor.", 2: "Price sensitivity is how strongly buyers react to price, not to how goods are made." },
       why: "Ethical consumerism means buying decisions shaped by how a product affects workers, animals and the environment. It is a social trend that changes demand.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-04", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -144,12 +146,12 @@
     },
     {
       id: "a6a-05", o: "a6a", type: "mc", marks: 1, diff: 2,
-      stem: "Employees increasingly expect a good work-life balance. Which area of a business does this social trend affect most directly?",
-      options: ["Its exposure to exchange rate changes", "The design of jobs and working patterns", "The rate of tax it pays on its yearly profits to the state", "The cost of the raw materials it buys"],
+      stem: "Priya, the HR manager at Tolver Bank, notices that job applicants now ask more often about flexible hours and working from home. Which area of the bank does this social trend affect most directly?",
+      options: ["Its exposure to exchange rate changes", "The design of jobs and working patterns", "The cost of the inputs it buys"],
       answer: 1,
-      wrong: { 0: "Exchange rate exposure is an economic matter.", 2: "Tax rates are set by government, not by employee values.", 3: "Input prices are not shaped by what staff expect." },
+      wrong: { 0: "Exchange rate exposure is an economic matter.", 2: "Input prices are not shaped by what staff expect." },
       why: "Social values shape what staff expect from employers. A wish for work-life balance leads firms to offer flexible hours, part-time roles and remote options.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-06", o: "a6a", type: "mc", marks: 2, diff: 3,
@@ -163,11 +165,11 @@
     {
       id: "a6a-07", o: "a6a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is the clearest example of a business responding to a cultural trend?",
-      options: ["A factory replacing its manual welding with a line of new robots", "A retailer matching a rival's price cut", "A bank offering savings accounts that follow religious rules", "An exporter fixing a future exchange rate with its own bank"],
+      options: ["A factory replacing its manual welding with a line of new robots", "A retailer matching a rival's price cut", "A bank offering savings accounts that follow religious rules"],
       answer: 2,
-      wrong: { 0: "Replacing workers with robots is a response to technology.", 1: "Matching a rival's price is a competitive response.", 3: "Managing currency risk is a response to an economic factor." },
+      wrong: { 0: "Replacing workers with robots is a response to technology.", 1: "Matching a rival's price is a competitive response." },
       why: "Religion and beliefs are part of culture. Designing products to meet them as demand grows is a response to a social and cultural factor.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6a-08", o: "a6a", type: "mr", marks: 2, diff: 2,
@@ -189,12 +191,12 @@
     },
     {
       id: "a6a-10", o: "a6a", type: "mr", marks: 1, diff: 2,
-      stem: "Which THREE of the following are generally treated as social factors in a PESTEL analysis?",
-      options: ["Attitudes to saving and borrowing", "Employment protection legislation", "Levels of education in society", "Lifestyle choices such as diet and exercise", "The level of government spending"],
-      answer: [0, 2, 3],
-      wrong: { 1: "Employment law is a legal factor.", 4: "Government spending is a political and economic matter, not a social one." },
-      why: "Attitudes, education levels and lifestyles describe how people in a society think and live, so they are social factors.",
-      rev: ["solve", "fact"]
+      stem: "Which TWO of the following are social factors in a PESTEL analysis?",
+      options: ["Attitudes to saving and borrowing", "Employment protection legislation", "Levels of education in society"],
+      answer: [0, 2],
+      wrong: { 1: "Employment law is a legal factor." },
+      why: "Attitudes and education levels describe how people in a society think and live, so they are social factors. A law in force is a legal factor.",
+      rev: []
     },
     {
       id: "a6a-11", o: "a6a", type: "match", marks: 2, diff: 2,
@@ -206,7 +208,7 @@
       rev: ["solve", "fact"]
     },
     {
-      id: "a6a-12", o: "a6a", type: "match", marks: 1, diff: 1,
+      id: "a6a-12", o: "a6a", type: "match", marks: 2, diff: 1,
       stem: "Match each change to the PESTEL category it belongs to.",
       rows: ["Growing interest in locally sourced food", "A new law limiting weekly working hours", "Rising unemployment", "Wider use of contactless payment"],
       cols: ["Social", "Economic", "Technological", "Legal"],
@@ -215,13 +217,40 @@
       rev: ["solve", "fact"]
     },
     {
+      id: "a6a-13", o: "a6a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about social and cultural factors true or false?",
+      rows: ["A firm can respond to a social trend but cannot control it", "Social trends change what employees expect as well as what customers buy", "A rise in the share of people over 65 is a social trend", "A product that sells well in one country will always suit other cultures unchanged"],
+      cols: ["True", "False"],
+      answer: [0, 0, 1, 1],
+      why: "Social trends are outside the firm's control and shape both demand and staff expectations. Age structure is demographic, not social, and culture differs between markets, so products often need adapting.",
+      rev: []
+    },
+    {
+      id: "a6a-14", o: "a6a", type: "mc", marks: 2, diff: 2,
+      stem: "Tomasz runs a chain of cafés. A market report makes two statements:\n1. Growing concern about plastic waste is a social trend that could reduce demand for drinks in single-use cups.\n2. Social trends affect only customers, so this concern will have no effect on his staff or his reputation.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: social values also shape staff expectations and reputational risk.", 2: "Statement 2 is wrong: social trends reach staff and reputation as well as customers.", 3: "Statement 1 is correct: concern about waste is an attitude, so it is a social trend that changes demand." },
+      why: "Concern about waste is a social trend that changes demand. Social trends also change what staff expect and how a firm is judged, so statement 2 is wrong.",
+      rev: []
+    },
+    {
+      id: "a6a-15", o: "a6a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a social or cultural factor?",
+      options: ["Religious beliefs in a market", "A rise in the national minimum wage", "Attitudes to work-life balance"],
+      answer: 1,
+      wrong: { 0: "Religion is part of culture, so it is a social factor.", 2: "Attitudes to work are social values." },
+      why: "A minimum wage is set by law and changes labour costs, so it is a legal and economic factor. Beliefs and attitudes are social and cultural factors.",
+      rev: []
+    },
+    {
       id: "a6b-01", o: "a6b", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes an ageing population?",
-      options: ["A population whose total size is falling", "A population with a rising birth rate", "A population with a rising share of older people", "A population that is moving from villages into the cities"],
+      options: ["A population whose total size is falling", "A population with a rising birth rate", "A population with a rising share of older people"],
       answer: 2,
-      wrong: { 0: "The total can grow while the share of older people rises.", 1: "A rising birth rate adds young people and slows ageing.", 3: "Moving into cities is urbanisation." },
+      wrong: { 0: "The total can grow while the share of older people rises.", 1: "A rising birth rate adds young people and slows ageing." },
       why: "An ageing population is one where older people make up a growing share, usually because life expectancy rises and the birth rate falls.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6b-02", o: "a6b", type: "mc", marks: 2, diff: 2,
@@ -234,30 +263,30 @@
     },
     {
       id: "a6b-03", o: "a6b", type: "mc", marks: 1, diff: 2,
-      stem: "Corrant Leisure runs package holidays in a country where the number of people over 65 is growing fast. Which response best fits this demographic change?",
-      options: ["Shift its range towards cheap holidays for students", "Develop holidays with step-free access and a slower pace", "Close its telephone booking line and sell only via an app", "Cut the length of all holidays to two nights"],
+      stem: "Elena manages Corrant Leisure, which runs package holidays in a country where the number of people over 65 is growing fast. Which response best fits this demographic change?",
+      options: ["Shift its range towards cheap holidays for students", "Develop holidays with step-free access and a slower pace", "Close its telephone booking line and sell only via an app"],
       answer: 1,
-      wrong: { 0: "Students are a shrinking share of an ageing population.", 2: "Many older customers prefer to book by phone, so this works against the trend.", 3: "Retired customers often have more time, so shorter breaks do not fit." },
+      wrong: { 0: "Students are a shrinking share of an ageing population.", 2: "Many older customers prefer to book by phone, so this works against the trend." },
       why: "An ageing population creates more demand for products designed for older customers. Accessible, slower-paced holidays meet that growing demand.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6b-04", o: "a6b", type: "mc", marks: 1, diff: 1,
-      stem: "How is net migration measured?",
-      options: ["Births minus deaths in a year", "People moving between regions of one country", "Immigration minus emigration", "People moving from rural areas into towns"],
-      answer: 2,
-      wrong: { 0: "Births minus deaths is natural change.", 1: "That is internal migration, which does not change the national total.", 3: "That is urbanisation." },
+      stem: "Net migration is measured as immigration minus ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["emigration", "deaths", "internal migration"],
+      answer: 0,
+      wrong: { 1: "Births minus deaths is natural change; deaths are not part of migration.", 2: "Moves between regions of one country do not change the national total." },
       why: "Net migration is the number of people coming to live in a country minus the number leaving it. Positive net migration adds to the population and often to the labour supply.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6b-05", o: "a6b", type: "mc", marks: 1, diff: 2,
       stem: "What is the most likely effect of rapid urbanisation on businesses?",
-      options: ["Lower prices for land and property in the big cities", "Fewer workers available in the cities", "Falling demand for services in the cities", "More demand for city housing and transport"],
-      answer: 3,
-      wrong: { 0: "More people competing for city space push land prices up.", 1: "Urbanisation moves workers into cities.", 2: "A larger city population raises demand for services." },
+      options: ["Lower prices for land and property in the big cities", "Fewer workers available in the cities", "More demand for city housing and transport"],
+      answer: 2,
+      wrong: { 0: "More people competing for city space push land prices up.", 1: "Urbanisation moves workers into cities." },
       why: "Urbanisation brings more people into towns and cities, raising demand for housing, transport and convenience retail and concentrating the labour supply there.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6b-06", o: "a6b", type: "mc", marks: 2, diff: 2,
@@ -289,23 +318,23 @@
     {
       id: "a6b-09", o: "a6b", type: "mr", marks: 1, diff: 2,
       stem: "Which TWO of the following would increase the supply of labour in a country?",
-      options: ["A rise in the school leaving age", "A fall in the age at which the state pension is paid", "Net immigration of people of working age", "A rise in the state pension age"],
-      answer: [2, 3],
-      wrong: { 0: "Staying in school longer delays entry to work, reducing labour supply for a time.", 1: "An earlier pension encourages people to stop working sooner." },
+      options: ["A rise in the school leaving age", "Net immigration of people of working age", "A rise in the state pension age"],
+      answer: [1, 2],
+      wrong: { 0: "Staying in school longer delays entry to work, reducing labour supply for a time." },
       why: "Working-age immigrants add directly to the workforce, and a later pension age keeps people in work for longer. Both increase labour supply.",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a6b-10", o: "a6b", type: "mr", marks: 2, diff: 3,
-      stem: "Ostberg Retail operates in a country that has seen high net immigration of young adults for several years. Which THREE effects on Ostberg are most likely?",
-      options: ["A wider pool of applicants for its vacancies", "A shrinking number of customers in its market", "More demand for products familiar to new residents", "A need for a more diverse workforce and language support", "Strong upward pressure on the wages it must pay"],
-      answer: [0, 2, 3],
-      wrong: { 1: "Immigration adds to the population, so the customer base grows.", 4: "A larger supply of workers tends to ease wage pressure rather than raise it." },
-      why: "Net immigration increases labour supply, adds customers with their own tastes, and brings a more diverse workforce. A bigger labour pool usually eases, not raises, wage pressure.",
-      rev: ["solve", "fact"]
+      stem: "Ostberg Retail operates in a country that has seen high net immigration of young adults for several years. Which TWO effects on Ostberg are most likely?",
+      options: ["A wider pool of applicants for its vacancies", "A shrinking number of customers in its market", "More demand for products familiar to new residents", "A shrinking supply of working-age labour", "Strong upward pressure on the wages it must pay"],
+      answer: [0, 2],
+      wrong: { 1: "Immigration adds to the population, so the customer base grows.", 3: "Young immigrants add to the working-age population, so labour supply grows.", 4: "A larger supply of workers tends to ease wage pressure rather than raise it." },
+      why: "Net immigration of young adults increases labour supply and adds customers with their own tastes. A bigger labour pool usually eases, not raises, wage pressure.",
+      rev: []
     },
     {
-      id: "a6b-11", o: "a6b", type: "match", marks: 1, diff: 1,
+      id: "a6b-11", o: "a6b", type: "match", marks: 2, diff: 1,
       stem: "Match each change to the type of demographic change it shows.",
       rows: ["Women have fewer children on average", "The share of people aged 65 and over rises", "More people arrive to live in the country than leave it", "More people move from villages into cities"],
       cols: ["Ageing", "Urbanisation", "Migration", "Birth rate"],
@@ -323,20 +352,47 @@
       rev: ["solve", "fact"]
     },
     {
+      id: "a6b-13", o: "a6b", type: "match", marks: 2, diff: 3,
+      stem: "Assuming nothing else changes, would each of the following raise the average age of a country's population?",
+      rows: ["A fall in the birth rate", "A fall in the death rate among older people", "A rise in the death rate among older people", "Net immigration of young adults"],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 1, 1],
+      why: "Fewer births shrink the young share, and fewer deaths among older people enlarge the old share: both age the population. More deaths among older people and young immigrants make it younger.",
+      rev: []
+    },
+    {
+      id: "a6b-14", o: "a6b", type: "mc", marks: 2, diff: 2,
+      stem: "Sanjay, a planner at Wexford Homes, notes two facts about his country:\n1. Life expectancy has risen steadily for twenty years.\n2. The birth rate has fallen for the past decade.\nWhich of these facts contribute to an ageing population?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "A falling birth rate also ages the population, because the young become a smaller share.", 1: "Rising life expectancy also ages the population, because more people reach old age.", 3: "Both facts raise the share of older people." },
+      why: "An ageing population comes from more people living longer and fewer children being born. Rising life expectancy and a falling birth rate both raise the share of older people.",
+      rev: []
+    },
+    {
+      id: "a6b-15", o: "a6b", type: "mc", marks: 1, diff: 1,
+      stem: "The movement of people from rural areas into towns and cities is known as ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["urbanisation", "net migration", "natural change"],
+      answer: 0,
+      wrong: { 1: "Net migration is immigration minus emigration across the country's borders.", 2: "Natural change is births minus deaths." },
+      why: "Urbanisation is the shift of population into towns and cities. It raises demand for city housing and transport and concentrates labour in cities.",
+      rev: []
+    },
+    {
       id: "a6c-01", o: "a6c", type: "mc", marks: 1, diff: 1,
       stem: "Which government measure most directly increases the supply of older workers?",
-      options: ["Raising the state pension age", "Raising the school leaving age", "Increasing child benefit", "Building more care homes"],
+      options: ["Raising the state pension age", "Raising the school leaving age", "Increasing child benefit"],
       answer: 0,
-      wrong: { 1: "This keeps young people in education for longer, reducing labour supply for a time.", 2: "Child benefit is aimed at families and the birth rate, not older workers.", 3: "Care homes meet the needs of older people but do not keep them in work." },
+      wrong: { 1: "This keeps young people in education for longer, reducing labour supply for a time.", 2: "Child benefit is aimed at families and the birth rate, not older workers." },
       why: "A later state pension age means people wait longer for the state pension, so many stay in work for longer, raising the supply of older workers.",
       rev: []
     },
     {
       id: "a6c-02", o: "a6c", type: "mc", marks: 1, diff: 1,
-      stem: "What is meant by automatic enrolment in a pension scheme?",
-      options: ["Employers pay the full cost of every staff pension", "Staff join a workplace pension unless they opt out", "Workers must join a state scheme with no way out", "The state pension is paid at once from age fifty"],
-      answer: 1,
-      wrong: { 0: "Under auto-enrolment employees usually contribute as well as employers.", 2: "Employees keep the right to opt out.", 3: "Auto-enrolment is about saving in a workplace scheme, not the age the state pension starts." },
+      stem: "Under automatic enrolment, employees are put into a workplace pension scheme ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["unless they choose to opt out", "only if they choose to opt in", "with no right to leave it"],
+      answer: 0,
+      wrong: { 1: "Opting in is the old default; auto-enrolment makes joining the default instead.", 2: "Employees keep the right to opt out." },
       why: "Automatic enrolment makes joining the default. Because few people take the step of opting out, it raises private saving for retirement and eases future pressure on the state.",
       rev: []
     },
@@ -361,9 +417,9 @@
     {
       id: "a6c-05", o: "a6c", type: "mc", marks: 1, diff: 2,
       stem: "A government offers subsidised childcare and longer paid parental leave. What is its main demographic aim?",
-      options: ["To raise births and help parents stay in work", "To reduce net migration into the country each year", "To raise the average age of the workforce", "To speed the move from rural areas into cities"],
+      options: ["To raise births and help parents stay in work", "To reduce net migration into the country each year", "To raise the average age of the workforce"],
       answer: 0,
-      wrong: { 1: "Family policy is aimed at families already in the country, not at migration.", 2: "Raising births and helping young parents work would, if anything, lower the average age.", 3: "Childcare policy is not aimed at where people live." },
+      wrong: { 1: "Family policy is aimed at families already in the country, not at migration.", 2: "Raising births and helping young parents work would, if anything, lower the average age." },
       why: "This is pro-natalist family policy: it lowers the cost of having children, which may raise the birth rate, and lets parents stay in the workforce.",
       rev: []
     },
@@ -378,10 +434,10 @@
     },
     {
       id: "a6c-07", o: "a6c", type: "mc", marks: 1, diff: 2,
-      stem: "In the made-up country of Tarnland, the capital is overcrowded while rural areas are losing young people. Which measure is an example of regional policy?",
-      options: ["A higher state pension age for workers in cities", "Tax relief on private pension savings", "Lower child benefit for families in cities", "Grants for firms that set up in poorer regions"],
-      answer: 3,
-      wrong: { 0: "The pension age is a response to ageing, not to where people live.", 1: "Pension tax relief encourages saving, not a move of jobs.", 2: "Cutting family support is not regional policy and would not create rural jobs." },
+      stem: "Grants and tax breaks for firms that set up in less-developed parts of a country, to ease pressure on crowded cities, are an example of ________ policy.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["regional", "pro-natalist", "immigration"],
+      answer: 0,
+      wrong: { 1: "Pro-natalist policy aims to raise the birth rate.", 2: "Immigration policy controls who may come to live and work in the country." },
       why: "Regional policy uses grants, tax breaks and infrastructure to bring jobs to less-developed areas, spreading growth and easing pressure on crowded cities.",
       rev: []
     },
@@ -406,14 +462,14 @@
     {
       id: "a6c-10", o: "a6c", type: "mr", marks: 1, diff: 2,
       stem: "Which TWO measures are aimed mainly at helping older people stay in or return to work?",
-      options: ["Retraining grants for workers over fifty", "Laws banning age discrimination in hiring", "Higher child benefit for large families", "More places in nursery schools", "Higher taxes on pension savings"],
+      options: ["Retraining grants for workers over fifty", "Laws banning age discrimination in hiring", "Higher child benefit for large families"],
       answer: [0, 1],
-      wrong: { 2: "Child benefit is family policy aimed at the birth rate.", 3: "Nursery places help parents of young children work.", 4: "Taxing pension savings discourages saving and does not help older people work." },
+      wrong: { 2: "Child benefit is family policy aimed at the birth rate." },
       why: "Retraining (lifelong learning) gives older workers skills that are in demand, and age discrimination law stops employers turning them away because of age.",
       rev: []
     },
     {
-      id: "a6c-11", o: "a6c", type: "match", marks: 1, diff: 2,
+      id: "a6c-11", o: "a6c", type: "match", marks: 2, diff: 2,
       stem: "Match each government measure to the demographic problem it mainly addresses.",
       rows: ["A skilled worker visa route", "Raising the state pension age", "Grants for firms moving to rural regions", "Paid parental leave and child benefit"],
       cols: ["Ageing and pension costs", "Low birth rate", "Skills shortages", "Overcrowded cities"],
@@ -424,11 +480,47 @@
     {
       id: "a6c-12", o: "a6c", type: "match", marks: 2, diff: 3,
       stem: "Governments may try to change the population itself or adapt to the change. Match each measure to its approach.",
-      rows: ["Cash payments for each new child", "Building more care homes", "Visas for young skilled migrants", "Raising the state pension age", "Planning more housing in growing cities"],
+      rows: ["Cash payments for each new child", "Building more care homes", "Visas for young skilled migrants", "Raising the state pension age"],
       cols: ["Changes the population", "Adapts to the change"],
-      answer: [0, 1, 0, 1, 1],
-      why: "Birth incentives and migration change the size and age mix of the population. Care homes, a later pension age and new housing leave the population as it is and adjust services and work to it.",
+      answer: [0, 1, 0, 1],
+      why: "Birth incentives and migration change the size and age mix of the population. Care homes and a later pension age leave the population as it is and adjust services and work to it.",
       rev: []
+    },
+    {
+      id: "a6c-13", o: "a6c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about government responses to demographic change true or false?",
+      rows: ["Raising the state pension age increases the supply of labour", "Pro-natalist policy adds workers to the labour force within a year or two", "Automatic enrolment forces every employee to save in a pension", "A skills-based visa route can fill a shortage within months"],
+      cols: ["True", "False"],
+      answer: [0, 1, 1, 0],
+      why: "A later pension age keeps people in work, and skilled visas add workers quickly. Extra births take 16 to 20 years to become workers, and auto-enrolled employees can opt out.",
+      rev: []
+    },
+    {
+      id: "a6c-14", o: "a6c", type: "mc", marks: 2, diff: 2,
+      stem: "Ingrid, a minister in the made-up country of Dorvia, wants to reduce the strain that an ageing population puts on public finances. She proposes:\n1. Raising the state pension age in steps, linked to life expectancy.\n2. Lowering the age at which the state pension is paid to 60.\nWhich of her proposals would help her aim?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "An earlier pension age means paying pensions for longer and losing tax from people who stop work.", 2: "Proposal 2 adds to pension spending and cuts labour supply, so it works against her aim.", 3: "Proposal 1 helps: people work and pay tax for longer and pensions are paid for fewer years." },
+      why: "A later state pension age cuts pension spending and keeps people in taxed work. Lowering it does the opposite, adding to the strain from more dependants per worker.",
+      rev: []
+    },
+    {
+      id: "a6c-15", o: "a6c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following measures is LEAST likely to reduce the future cost of state pensions?",
+      options: ["Raising the state pension age", "Automatic enrolment in workplace pensions", "Tax relief on private pension contributions", "Building more state-funded care homes"],
+      answer: 3,
+      wrong: { 0: "A later pension age shortens the time state pensions are paid.", 1: "Auto-enrolment builds private savings, so people rely less on the state.", 2: "Tax relief encourages people to save for their own retirement." },
+      why: "Care homes meet the needs of older people but add to public spending and do nothing to cut pension costs. The other three measures shift or shorten reliance on the state pension.",
+      rev: []
+    },
+    {
+      id: "mtq-a6-01-3", type: "mc", marks: 1, diff: 2, off: true,
+      stem: "Which type of new development best matches the demand trends in the report?",
+      options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a study", "Student halls in rural towns for young adults"],
+      answer: 2,
+      wrong: { 0: "Young adults are leaving rural towns, and buyers want energy efficiency.", 1: "Buyers say a room to work from home is essential.", 3: "Young adults are leaving rural towns for the capital." },
+      why: "Older buyers need step-free access, and buyers of all ages want energy efficiency and space to work from home: the design meets both demographic and social trends.",
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -446,25 +538,16 @@
           rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a6-01-2", type: "mc", marks: 1, diff: 2,
-          stem: "What is the most likely effect of these changes on Thornbury's supply of labour?",
-          options: ["It will ease, because an older population means more people seeking work", "It will tighten, as older staff retire and fewer young people join", "It will not change, because the birth rate does not affect construction", "It will ease, because social trends increase the number of people of working age"],
-          answer: 1,
-          wrong: { 0: "Older people are more likely to retire than to seek work.", 2: "A falling birth rate means fewer new workers in every industry, construction included.", 3: "Social trends change how people live and what they want, not the size of the working-age population." },
-          why: "An ageing workforce and a falling birth rate both shrink the supply of new workers, so Thornbury's recruitment problem is likely to grow.",
-          rev: ["solve", "fact"]
-        },
-        {
-          id: "mtq-a6-01-3", type: "mc", marks: 1, diff: 2,
-          stem: "Which type of new development best matches the demand trends in the report?",
-          options: ["Large family homes in rural towns with basic insulation", "Low-cost homes with no study space, sold to first-time buyers", "Energy-efficient homes with step-free access and a study", "Student halls in rural towns for young adults"],
-          answer: 2,
-          wrong: { 0: "Young adults are leaving rural towns, and buyers want energy efficiency.", 1: "Buyers say a room to work from home is essential.", 3: "Young adults are leaving rural towns for the capital." },
-          why: "Older buyers need step-free access, and buyers of all ages want energy efficiency and space to work from home: the design meets both demographic and social trends.",
-          rev: ["solve", "fact"]
+          id: "mtq-a6-01-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following are the most likely effects on Thornbury of the changes in the report?",
+          options: ["Recruiting skilled site workers will get harder", "More demand for energy-efficient homes with space to work", "More demand for large family homes in rural towns", "An easier supply of young apprentices in rural towns", "Less need to design homes for older buyers"],
+          answer: [0, 1],
+          wrong: { 2: "Young adults are leaving rural towns, and the birth rate is falling.", 3: "Young adults are leaving rural towns, so fewer apprentices will be found there.", 4: "The share of people over 70 is rising, so homes for older buyers matter more." },
+          why: "An ageing workforce and a falling birth rate shrink Thornbury's labour supply, while buyers' wish for energy efficiency and a room to work from home shapes demand.",
+          rev: []
         }
       ],
-      rev: ["solve", "fact"]
+      rev: []
     }
   ]
 };
