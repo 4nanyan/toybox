@@ -601,9 +601,10 @@ wood note, an outcome learnt rings out (a marimba run, then a bell sparkle, `bel
 rings fuller, the end of a list and a mock exam sound by the result; a term card flips with a brush and a tick, each
 step of the worked example taps and its answer rings a bell. A sound switch sits in the bar of the study and mock
 pages (`acca-prefs`); the daily-goal chime comes through `ToyboxApp.answered`.
-Captions (owner, 2026-11-20, from a short video's caption style): the line that matters most is set as a caption,
-heavy capitals on white boxes with a red rule under each line (`.cap`): a lesson's big idea on a dark blue card,
-"Outcome learnt!" / "<part> complete!" when an outcome is learnt, and "Pass!" on a mock result.
+Captions (owner, 2026-11-20, from a short video's caption style): heavy capitals on white boxes with a red rule
+under each line (`.cap`), only for a short line on a light ground: "Outcome learnt!" / "<part> complete!" when an
+outcome is learnt, and "Pass!" on a mock result. Not on long text and not on the blue course colour (owner: the
+contrast does not work there), so a lesson's big-idea card stays plain text on the white card.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
