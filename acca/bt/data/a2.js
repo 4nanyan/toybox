@@ -742,7 +742,7 @@
     },
     {
       id: "a2d-04", o: "a2d", type: "mc", marks: 1, diff: 2,
-      stem: "Brightwell Animal Rescue, a charity, is governed by unpaid trustees, who appoint a paid chief executive to run it. Which statement best describes the main agency relationship?",
+      stem: "Brightwell Animal Rescue, a charity, is governed by unpaid trustees, who appoint Imogen as its paid chief executive to run it. Which statement best describes the main agency relationship?",
       options: [
         "The chief executive is principal and the trustees are agents",
         "Trustees are principals and the chief executive is their agent",
@@ -755,7 +755,7 @@
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
-      stem: "Despite an external audit and a bonus scheme, the directors of Penhale Foods plc buy a corporate jet that the business does not need, lowering its value. In agency theory, what is the value lost called?",
+      stem: "Rosa and Callum, executive directors of Penhale Foods plc, persuade the board to buy a corporate jet that the business does not need, despite an external audit and a bonus scheme linked to profit. The purchase lowers the value of the company. In agency theory, what is the value lost called?",
       options: ["A monitoring cost", "A residual loss", "A bonding cost", "A sunk cost"],
       answer: 1,
       wrong: { 0: "Monitoring costs are what principals spend on checking agents, such as the audit itself.", 2: "Bonding costs are taken on by agents to show they can be trusted.", 3: "A sunk cost is past spending that cannot be recovered; it is not one of the agency costs." },

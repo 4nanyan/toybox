@@ -523,12 +523,12 @@
     },
     {
       id: "a1c-02", o: "a1c", type: "match", marks: 2, diff: 2,
-      stem: "Blau and Scott classify organisations by their prime beneficiary. Match each organisation to its category.",
+      stem: "According to Blau and Scott, organisations can be classified by their prime beneficiary. Match each organisation to its category.",
       rows: ["A national fire and rescue service", "A trade union", "A hospital treating patients", "A listed retail company"],
       cols: ["Mutual benefit association", "Business concern", "Service organisation", "Commonweal organisation"],
       answer: [3, 0, 2, 1],
       why: "Mutual benefit associations serve their members (trade unions); business concerns serve owners (companies); service organisations serve clients (hospitals, schools); commonweal organisations serve the public at large (fire service, police).",
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -923,7 +923,7 @@
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 2, diff: 2,
-      stem: "Dovecote Ltd, a private limited company, wants to raise a large sum by selling new shares to the general public through a stock exchange. Under UK-style company law, what must it do first?",
+      stem: "Selin is finance director of Dovecote Ltd, a private limited company. She wants to raise a large sum by selling new shares to the general public through a stock exchange. Under UK-style company law, what must Dovecote do first?",
       options: ["Re-register as a public limited company", "Convert into a limited liability partnership", "Obtain the approval of its main bank lender", "Become a cooperative owned by its customers"],
       answer: 0,
       wrong: { 1: "An LLP has members, not shares, so conversion would not let it sell shares.", 2: "A lender's approval does not lift the legal bar on private companies offering shares to the public.", 3: "A cooperative is funded by its members, not by selling shares to the general public." },
