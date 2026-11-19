@@ -231,10 +231,10 @@
     },
     {
       id: "a7a-14", o: "a7a", type: "mc", marks: 2, diff: 2,
-      stem: "Olu manages purchasing at Denholm Engineering, which has just installed an integrated (ERP) system. He makes two claims:\n1. Each purchase order is now entered once and seen at the same time by stores, production and finance.\n2. Because every department shares one database, controls over who can change the data are no longer needed.\nWhich of his claims is/are correct?",
+      stem: "Olu manages purchasing at Denholm Engineering, which has just installed an integrated (ERP) system. He makes two claims:\n1. Because every department shares one database, controls over who can change the data are no longer needed.\n2. Each purchase order is now entered once and seen at the same time by stores, production and finance.\nWhich of his claims is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Claim 1 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 2 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 1 is correct: that is the main way an ERP system changes the process." },
+      answer: 1,
+      wrong: { 0: "Claim 2 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 1 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 2 is correct: that is the main way an ERP system changes the process." },
       why: "An integrated system holds one shared database, so data is entered once and every department sees the same figures. One error or misuse then reaches everyone, so access controls still matter.",
       rev: []
     },
@@ -510,10 +510,10 @@
     },
     {
       id: "a7c-14", o: "a7c", type: "mc", marks: 2, diff: 2,
-      stem: "Marta, finance director of Kellbrook Retail, is introducing an AI tool. She tells the board:\n1. The tool will take over routine, rule-based work such as matching payments to invoices.\n2. Once it is running, the tool can decide the company's long-term strategy, so the board will need less advice from finance.\nWhich of her statements is/are correct?",
+      stem: "Marta, finance director of Kellbrook Retail, is introducing an AI tool. She tells the board:\n1. Once it is running, the tool can decide the company's long-term strategy, so the board will need less advice from finance.\n2. The tool will take over routine, rule-based work such as matching payments to invoices.\nWhich of her statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 1 is correct: matching payments is rule-based work AI handles well.", 2: "Statement 2 is wrong: AI supports decisions but does not set strategy.", 3: "Statement 1 is correct: automating rule-based work is a main use of AI." },
+      answer: 1,
+      wrong: { 0: "Statement 2 is correct: matching payments is rule-based work AI handles well.", 2: "Statement 1 is wrong: AI supports decisions but does not set strategy.", 3: "Statement 2 is correct: automating rule-based work is a main use of AI." },
       why: "AI automates rule-based processing and supports data-driven decisions. It does not set long-term strategy: the board decides, and finance advice built on AI output matters more, not less.",
       rev: []
     },

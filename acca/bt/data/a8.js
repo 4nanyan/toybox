@@ -374,11 +374,11 @@
     },
     {
       id: "a8b-05", o: "a8b", type: "mc", marks: 2, diff: 3,
-      stem: "Consider the following statements about competitive rivalry in an industry:\n1. High fixed costs tend to make rivalry more intense.\n2. Rapid market growth tends to make rivalry more intense.\nWhich of the statements is/are correct?",
+      stem: "Consider the following statements about competitive rivalry in an industry:\n1. Low exit barriers tend to make rivalry more intense.\n2. Rapid market growth tends to make rivalry more intense.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 2 is wrong: fast growth lets firms grow without taking sales from each other.", 2: "Statement 2 is wrong: rapid growth eases rivalry.", 3: "Statement 1 is correct: high fixed costs push firms to cut prices to fill capacity." },
-      why: "High fixed costs push firms to cut prices to fill capacity, so rivalry intensifies. Rapid growth lets every firm grow without taking sales from rivals, so it eases rivalry.",
+      answer: 3,
+      wrong: { 0: "Statement 1 is wrong: low exit barriers let weak firms leave, which eases rivalry.", 1: "Statement 2 is wrong: fast growth lets firms grow without taking sales from each other.", 2: "Both statements are wrong: each condition eases rivalry rather than intensifying it." },
+      why: "Low exit barriers let struggling firms leave, and rapid growth lets every firm grow without taking sales from rivals, so both ease rivalry. High exit barriers and slow growth intensify it.",
       rev: []
     },
     {
@@ -455,10 +455,10 @@
     },
     {
       id: "a8b-14", o: "a8b", type: "mc", marks: 2, diff: 2,
-      stem: "Consider the following statements about Porter's five forces:\n1. A substitute is a product from a different industry that meets the same customer need.\n2. The more suppliers there are of a standard input, the stronger their bargaining power.\nWhich of the statements is/are correct?",
+      stem: "Consider the following statements about Porter's five forces:\n1. The more suppliers there are of a standard input, the stronger their bargaining power.\n2. A substitute is a product from a different industry that meets the same customer need.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 1 is correct: that is what a substitute is.", 2: "Statement 2 is wrong: many suppliers of a standard input compete, so their power is weak.", 3: "Statement 1 is correct: a substitute meets the same need from another industry." },
+      answer: 1,
+      wrong: { 0: "Statement 2 is correct: that is what a substitute is.", 2: "Statement 1 is wrong: many suppliers of a standard input compete, so their power is weak.", 3: "Statement 2 is correct: a substitute meets the same need from another industry." },
       why: "A substitute meets the same need from another industry. Supplier power is high when suppliers are few; many suppliers of a standard input have weak bargaining power.",
       rev: []
     },
@@ -734,10 +734,10 @@
     },
     {
       id: "a8d-14", o: "a8d", type: "mc", marks: 2, diff: 2,
-      stem: "Leah owns Brook Lane Cycles, a bike shop known for its expert mechanics. A large online retailer has begun selling bikes at low prices with free delivery in her area. In her SWOT analysis Leah records:\n1. The expert mechanics as a strength.\n2. The online retailer's arrival as a weakness.\nWhich of her entries is/are correct?",
+      stem: "Leah owns Brook Lane Cycles, a bike shop known for its expert mechanics. A large online retailer has begun selling bikes at low prices with free delivery in her area. In her SWOT analysis Leah records:\n1. The online retailer's arrival as a weakness.\n2. The expert mechanics as a strength.\nWhich of her entries is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Entry 1 is correct: skilled staff are an internal advantage.", 2: "Entry 2 is wrong: a new rival is external, so it is a threat.", 3: "Entry 1 is correct: the mechanics are an internal strength." },
+      answer: 1,
+      wrong: { 0: "Entry 2 is correct: skilled staff are an internal advantage.", 2: "Entry 1 is wrong: a new rival is external, so it is a threat.", 3: "Entry 2 is correct: the mechanics are an internal strength." },
       why: "Strengths and weaknesses are internal; opportunities and threats are external. Skilled mechanics are a strength; a new competitor is a threat, not a weakness.",
       rev: []
     },
@@ -1049,15 +1049,15 @@
     },
     {
       id: "mtq-a8-02", area: "a", o: ["a8b", "a8c", "a8d"],
-      scenario: "Penrose Pet Foods makes premium grain-free dog food and sells it only through independent pet shops in the country of Wellmark. It buys meat from many local farms, and any farm's meat can easily replace another's. Its recipes are created by an in-house team of vets, and every pack shows a helpline where nutrition advisers answer owners' questions after they have bought. Three large rivals sell standard dog food in supermarkets at low prices. Penrose charges about twice their price and targets owners of dogs with food allergies, a small but loyal group.",
+      scenario: "Penrose Pet Foods makes premium grain-free dog food and sells it only through independent pet shops in the country of Wellmark. It buys meat from many local farms, and any farm's meat can easily replace another's. Its recipes are created by an in-house team of vets, and a small team at its factory cooks, dries and bags the food. Every pack shows a helpline where nutrition advisers answer owners' questions after they have bought. Three large rivals sell standard dog food in supermarkets at low prices. Penrose charges about twice their price and targets owners of dogs with food allergies, a small but loyal group.",
       items: [
         {
           id: "mtq-a8-02-1", type: "match", marks: 2, diff: 2,
           stem: "Match each Penrose activity to its place in the value chain.",
-          rows: ["Vets creating new recipes", "The after-purchase helpline for owners", "Buying meat from local farms"],
+          rows: ["Vets creating new recipes", "The after-purchase helpline for owners", "Buying meat from local farms", "Cooking, drying and bagging the food"],
           cols: ["Procurement", "Technology development", "Service", "Operations"],
-          answer: [1, 2, 0],
-          why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement.",
+          answer: [1, 2, 0, 3],
+          why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement; turning meat into packed food is operations.",
           rev: []
         },
         {
