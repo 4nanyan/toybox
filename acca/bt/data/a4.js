@@ -90,7 +90,7 @@
     },
     a4d: {
       points: [
-        "**Monetary policy** controls the money supply and the price of money (interest rates). In most economies it is run by the **central bank**, often independent of government and set an inflation target.",
+        "**Monetary policy** controls the money supply and the price of money (interest rates). In most economies it is run by the **central bank**, often independent of government and given an inflation target.",
         "The central bank sets a short-term official (base) interest rate, which feeds through to the rates banks charge and pay.",
         "**Higher interest rates** make borrowing dearer and saving more rewarding, cut consumer spending (especially on credit-financed goods and housing), reduce business investment, tend to make the currency **appreciate** (foreign funds flow in) and so reduce inflation. Lower rates work the other way.",
         "Firms with variable-rate debt face higher interest costs when rates rise; sellers of houses, cars and durables see demand fall.",
@@ -149,7 +149,7 @@
     },
     a4f: {
       points: [
-        "The **balance of payments** records all transactions between residents of a country and the rest of the world over a period. It has three parts: the current account, the capital account and the financial account.",
+        "The **balance of payments** records all transactions between residents of a country and the rest of the world over a period. Under the international (IMF) framework it has three parts: the current account, the capital account and the financial account. Some older texts call the investment flows the capital account; questions here use the three-part framework.",
         "**Current account**: trade in goods (visible trade), trade in services (invisible trade, e.g. tourism, banking, insurance, shipping), primary income (wages, interest, profits and dividends from abroad) and secondary income (current transfers such as foreign aid and money sent home by workers).",
         "**Capital account**: capital transfers (such as debt forgiveness) and the purchase or sale of non-produced, non-financial assets (such as land for an embassy). It is usually small.",
         "**Financial account**: flows of investment, including foreign direct investment (buying or building factories and companies abroad), portfolio investment (shares and bonds), loans and deposits, and changes in official reserves.",
@@ -226,7 +226,7 @@
         3: "These may be side effects, but none is one of the four standard objectives."
       },
       why: "Governments aim for growth in real output, low and stable inflation, full employment and a balance of payments position that can be sustained.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-02", o: "a4a", type: "mc", marks: 2, diff: 2,
       stem: "A government cuts income tax to reduce unemployment quickly. As spending approaches the economy's full capacity, which objective is most likely to be put at risk?",
       options: [
@@ -240,7 +240,7 @@
         2: "Extra spending raises output in the short run, which helps growth."
       },
       why: "When demand rises close to capacity, firms cannot raise output fast enough and prices are bid up. This is the short-run conflict between employment and inflation.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-03", o: "a4a", type: "mc", marks: 1, diff: 1,
       stem: "Economic growth, as a policy objective, is best measured by which of the following?",
       options: [
@@ -256,7 +256,7 @@
         3: "Share prices reflect investor views and can move without any change in output."
       },
       why: "Growth means more output. Real GDP is measured at constant prices, so its rise shows a rise in the volume of goods and services produced.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-04", o: "a4a", type: "mc", marks: 2, diff: 2,
       stem: "Why do most governments and central banks aim for a low positive rate of inflation rather than zero?",
       options: [
@@ -272,7 +272,7 @@
         3: "Inflation creates menu costs; it does not reduce them."
       },
       why: "Aiming at zero risks slipping into deflation, which can lead people to delay spending and raises the real burden of debt. A low positive target, such as 2%, avoids this.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-05", o: "a4a", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following are generally regarded as benefits of sustained economic growth?",
       options: [
@@ -289,7 +289,7 @@
         4: "More output usually uses more resources, not fewer."
       },
       why: "More output per person means higher living standards, and higher incomes and spending raise tax receipts at unchanged rates.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-06", o: "a4a", type: "match", marks: 2, diff: 1,
       stem: "Match each policy objective to the figure a government would watch to judge progress.",
       rows: [
@@ -306,21 +306,21 @@
       ],
       answer: [2, 0, 3, 1],
       why: "Growth is judged by real GDP, price stability by the consumer price index, employment by the unemployment rate and external balance by the current account.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
       stem: "The made-up country of Varnland has a large and growing current account deficit. Its government raises taxes to cut household spending, including spending on imports. Which other objective is most likely to suffer in the short run?",
       options: [
         "Low and stable inflation",
-        "A sustainable balance of payments",
+        "A smaller budget deficit",
         "Full employment"
       ],
       answer: 2,
       wrong: {
         0: "Lower demand tends to ease inflation, so this objective is helped.",
-        1: "This is the objective the policy is meant to improve."
+        1: "Higher taxes raise revenue, which tends to shrink the deficit, not harm it."
       },
       why: "Cutting total demand reduces imports but also reduces spending on home output, so firms cut production and jobs: a conflict between external balance and employment.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-08", o: "a4a", type: "mc", marks: 1, diff: 2,
       stem: "Which statement about the objective of full employment is correct?",
       options: [
@@ -336,7 +336,7 @@
         3: "Employment does not depend on the exchange rate system."
       },
       why: "Full employment is the lowest unemployment that can be sustained. Frictional unemployment remains because people always take time to move between jobs.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-09", o: "a4a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is an example of supply-side policy?",
       options: [
@@ -352,7 +352,7 @@
         3: "This is quantitative easing, a monetary policy measure."
       },
       why: "Supply-side policy raises what the economy can produce, for example by improving the skills and productivity of the workforce.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-10", o: "a4a", type: "mr", marks: 1, diff: 1,
       stem: "Which TWO of the following are instruments of macroeconomic policy rather than objectives?",
       options: [
@@ -369,7 +369,7 @@
         4: "A sustainable external position is an objective."
       },
       why: "Tax rates (fiscal policy) and interest rates (monetary policy) are tools the authorities change to pursue the four objectives.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-11", o: "a4a", type: "num", marks: 2, diff: 2,
       stem: "A country's real GDP was $400 billion last year and $412 billion this year. What is its rate of economic growth, as a percentage to one decimal place?",
       answer: { value: 3.0, dp: 1, unit: "%" },
@@ -378,7 +378,7 @@
         "Growth rate = 12 / 400 x 100 = 3.0%."
       ],
       why: "Growth is the percentage change in real GDP. Because the figures are already real, no adjustment for inflation is needed.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4a-12", o: "a4a", type: "mc", marks: 2, diff: 3,
       stem: "The short-run Phillips curve suggests which relationship between two policy objectives?",
       options: [
@@ -394,7 +394,7 @@
         3: "Interest rates are not part of the Phillips curve, and higher rates usually slow growth."
       },
       why: "The Phillips curve shows an inverse short-run link between unemployment and inflation, so pushing unemployment down tends to raise inflation.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4b: the business cycle
     { id: "a4b-01", o: "a4b", type: "mc", marks: 1, diff: 1,
@@ -412,7 +412,7 @@
         2: "A boom cannot follow straight after a depression without a recovery."
       },
       why: "Activity falls in recession, reaches its lowest point in depression, picks up in recovery and peaks in a boom before turning down again.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-02", o: "a4b", type: "mc", marks: 1, diff: 1,
       stem: "Which is a common working definition of a recession?",
       options: [
@@ -428,7 +428,7 @@
         3: "Governments often run deficits in years of growth."
       },
       why: "Recession is about falling output. The widely used rule of thumb is two quarters in a row in which real GDP falls.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-03", o: "a4b", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is most typical of the boom phase of the business cycle?",
       options: [
@@ -444,7 +444,7 @@
         3: "Confidence is high in a boom and falls as recession arrives."
       },
       why: "In a boom demand is high and the economy is close to capacity, so labour and materials run short and wages and prices rise.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
       stem: "How does a depression differ from a recession?",
       options: [
@@ -460,7 +460,7 @@
         3: "Both recession and depression affect the whole economy, not one industry."
       },
       why: "A depression is the trough of the cycle at its worst: a severe, prolonged slump with high unemployment, low investment and many business failures.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-05", o: "a4b", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are most likely to be seen during the recovery phase?",
       options: [
@@ -477,7 +477,7 @@
         4: "Investment plans are cancelled when demand is falling, not recovering."
       },
       why: "In recovery output starts to rise from the trough: confidence returns, firms rebuild stocks, use idle capacity and start hiring again.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-06", o: "a4b", type: "match", marks: 1, diff: 1,
       stem: "Match each phase of the business cycle to the effect it most typically has on firms.",
       rows: [
@@ -492,7 +492,7 @@
       ],
       answer: [2, 0, 1],
       why: "Boom stretches capacity and raises costs; recession cuts sales and makes customers pay late or fail; recovery lets firms use capacity left idle in the downturn.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-07", o: "a4b", type: "mc", marks: 2, diff: 2,
       stem: "Ashgrove Yachts builds luxury sailing boats. Real GDP has fallen for two quarters and unemployment is rising. Which is the most likely effect on Ashgrove?",
       options: [
@@ -508,7 +508,7 @@
         3: "Labour shortages are a boom feature; in recession unemployment rises."
       },
       why: "In recession incomes and confidence fall, and luxuries and postponable purchases are cut first, so a luxury boat builder is among the hardest hit.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-08", o: "a4b", type: "mc", marks: 2, diff: 3,
       stem: "Which of the following is an example of an automatic stabiliser during a recession?",
       options: [
@@ -524,7 +524,7 @@
         3: "This is a business response, not a feature of the tax and benefit system."
       },
       why: "Automatic stabilisers are built into taxes and benefits: as incomes fall, less tax is paid and more benefits are claimed, which supports demand without any new policy.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-09", o: "a4b", type: "mc", marks: 1, diff: 2,
       stem: "During a recession, which of the following businesses is likely to be least affected?",
       options: [
@@ -540,7 +540,7 @@
         3: "Capital goods suffer most as firms cut investment (the accelerator)."
       },
       why: "Basic food is a necessity, and in a recession shoppers trade down to cheaper stores, so a discount supermarket may hold or gain sales.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-10", o: "a4b", type: "mr", marks: 1, diff: 1,
       stem: "Which TWO of the following are likely effects of a recession on a typical business?",
       options: [
@@ -555,7 +555,7 @@
         3: "With demand falling, firms find it harder to raise prices."
       },
       why: "Falling demand leaves firms with idle capacity, and customers short of cash pay late or fail, raising bad debts.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-11", o: "a4b", type: "num", marks: 1, diff: 1,
       stem: "Real GDP was $500 billion in the first quarter and $495 billion in the second quarter. What was the percentage change in real GDP? Give a negative figure for a fall, to one decimal place.",
       answer: { value: -1.0, dp: 1, unit: "%" },
@@ -564,7 +564,7 @@
         "Percentage change = -5 / 500 x 100 = -1.0%."
       ],
       why: "The percentage change is the change divided by the starting value. A fall in a second quarter in a row would meet the common definition of recession.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 3,
       stem: "Why does business investment usually rise and fall more sharply over the cycle than consumer spending?",
       options: [
@@ -580,7 +580,7 @@
         3: "Import content does not explain why investment swings more."
       },
       why: "Under the accelerator principle firms add capacity to meet growth in sales. When growth merely slows, the need for new capacity falls away, so investment can drop sharply.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4c: fiscal policy
     { id: "a4c-01", o: "a4c", type: "mc", marks: 1, diff: 1,
@@ -598,7 +598,7 @@
         3: "These are trade policy measures."
       },
       why: "Fiscal policy is the government's budget: what it spends, what it raises in taxes and how much it borrows to cover the gap.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-02", o: "a4c", type: "mc", marks: 1, diff: 1,
       stem: "A government has a budget deficit when which of the following is true?",
       options: [
@@ -614,7 +614,7 @@
         2: "A tax cut may cause a deficit but does not define one."
       },
       why: "The budget deficit is the shortfall of government revenue below government spending in a single year, financed by borrowing.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-03", o: "a4c", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is an example of expansionary fiscal policy?",
       options: [
@@ -630,7 +630,7 @@
         3: "This is monetary policy, and a rate rise is contractionary."
       },
       why: "A cut in income tax leaves households more disposable income to spend, which raises total demand.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-04", o: "a4c", type: "match", marks: 2, diff: 1,
       stem: "Classify each tax as direct or indirect.",
       rows: [
@@ -646,7 +646,7 @@
       ],
       answer: [0, 1, 1, 0, 0],
       why: "Direct taxes fall on income and wealth (corporation, income and inheritance tax). Indirect taxes fall on spending and are collected through sellers (VAT and excise duties).",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-05", o: "a4c", type: "mc", marks: 1, diff: 1,
       stem: "A tax is progressive when which of the following is true?",
       options: [
@@ -662,7 +662,7 @@
         3: "This describes an indirect tax, not how the burden varies with income."
       },
       why: "A progressive tax takes a higher proportion of income from those who earn more, as income tax with higher-rate bands does.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-06", o: "a4c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following taxes is regressive?",
       options: [
@@ -678,7 +678,7 @@
         2: "A single rate on profits is proportional to profit."
       },
       why: "A flat charge is the same amount for everyone, so it takes a larger proportion of a low income than of a high one: the definition of a regressive tax.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-07", o: "a4c", type: "num", marks: 2, diff: 2,
       stem: "Households spend 0.75 of every extra dollar of income they receive. The government spends an extra $40 million on new hospitals. Using the simple multiplier, by how much will national income rise, in $ million?",
       answer: { value: 160, dp: 0, unit: "$ million" },
@@ -687,7 +687,7 @@
         "Rise in national income = $40 million x 4 = $160 million."
       ],
       why: "Each round of spending becomes someone's income, of which 0.75 is spent again, so the injection is multiplied by 1 / (1 - MPC).",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-08", o: "a4c", type: "num", marks: 2, diff: 3,
       stem: "In an economy, out of each extra dollar of income, 0.10 is saved, 0.20 is paid in tax and 0.10 is spent on imports. Investment rises by $12 billion. By how much will national income rise, in $ billion?",
       answer: { value: 30, dp: 0, unit: "$ billion" },
@@ -697,7 +697,7 @@
         "Rise in national income = $12 billion x 2.5 = $30 billion."
       ],
       why: "Saving, tax and imports all leak out of each round of spending, so the multiplier is 1 divided by the sum of the three marginal propensities.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-09", o: "a4c", type: "mr", marks: 2, diff: 2,
       stem: "Other things being equal, which TWO of the following would reduce a government's budget deficit?",
       options: [
@@ -714,7 +714,7 @@
         4: "A higher pension adds to spending and widens the deficit."
       },
       why: "The deficit shrinks when revenue rises or spending falls: a VAT rise adds revenue, and less road building cuts spending.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-10", o: "a4c", type: "mr", marks: 2, diff: 2,
       stem: "Corrin Electricals is a retailer of household appliances. The government raises VAT from 20% to 22%. Which TWO of the following are likely effects on Corrin?",
       options: [
@@ -731,7 +731,7 @@
         4: "If Corrin absorbs any of the rise, its margin falls rather than rises."
       },
       why: "An indirect tax rise is either passed on as higher prices, which cuts demand, or absorbed by the seller, which cuts its margin.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-11", o: "a4c", type: "mc", marks: 1, diff: 2,
       stem: "What is meant by crowding out in fiscal policy?",
       options: [
@@ -747,7 +747,7 @@
         3: "This describes relocation in response to tax, not crowding out."
       },
       why: "When the government borrows heavily it competes for funds, which can push up interest rates and reduce borrowing and investment by private firms.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4c-12", o: "a4c", type: "mc", marks: 2, diff: 3,
       stem: "Other things being equal, if a country's marginal propensity to import rises, what happens to the size of its multiplier?",
       options: [
@@ -763,7 +763,7 @@
         3: "The multiplier depends on leakages, and more tax would also reduce it."
       },
       why: "The multiplier is 1 divided by the total leakages. A higher propensity to import is a larger leakage, so each round of spending adds less to home income.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4d: monetary policy
     { id: "a4d-01", o: "a4d", type: "mc", marks: 1, diff: 1,
@@ -781,7 +781,7 @@
         3: "Tariffs and quotas are trade policy."
       },
       why: "Monetary policy controls the price of money (interest rates) and its quantity (the money supply), usually through the central bank.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-02", o: "a4d", type: "mc", marks: 1, diff: 1,
       stem: "What is the most likely effect of a rise in interest rates on consumer spending?",
       options: [
@@ -797,7 +797,7 @@
         2: "Higher rates tend to strengthen the currency, not weaken it."
       },
       why: "Higher rates raise loan and mortgage repayments and reward saving, so households have less to spend and borrow less for purchases.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-03", o: "a4d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes quantitative easing?",
       options: [
@@ -813,7 +813,7 @@
         3: "Selling bonds takes money out of the system: the reverse of QE."
       },
       why: "In QE the central bank creates money electronically and uses it to buy assets such as government bonds, raising the money supply and lowering long-term interest rates.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-04", o: "a4d", type: "mr", marks: 2, diff: 2,
       stem: "Which THREE of the following are usually functions of a central bank?",
       options: [
@@ -831,7 +831,7 @@
         5: "Mortgage lending is done by commercial banks and building societies."
       },
       why: "A central bank runs monetary policy through the base rate, supports the banking system as lender of last resort and holds and manages the official reserves.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-05", o: "a4d", type: "mc", marks: 1, diff: 2,
       stem: "Other things being equal, what is the likely effect on a country's floating exchange rate if its central bank raises interest rates?",
       options: [
@@ -847,7 +847,7 @@
         3: "Higher home rates attract funds; savers have less reason to move abroad."
       },
       why: "Higher interest rates make deposits in the currency more rewarding, so foreign investors buy it, raising demand and its value.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-06", o: "a4d", type: "match", marks: 2, diff: 2,
       stem: "Classify each central bank action as expansionary or contractionary.",
       rows: [
@@ -862,7 +862,7 @@
       ],
       answer: [0, 1, 0, 1],
       why: "Cheaper borrowing and buying assets with new money add to spending. Selling bonds drains money from banks, and higher reserve requirements cut what banks can lend.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-07", o: "a4d", type: "mc", marks: 2, diff: 2,
       stem: "Mardale Homes builds houses for first-time buyers, most of whom need mortgages. The central bank raises its base rate by 1.5 percentage points. Which is the most likely effect on Mardale?",
       options: [
@@ -878,7 +878,7 @@
         3: "A stronger currency does not make mortgages cheaper."
       },
       why: "Higher rates raise mortgage repayments, so fewer first-time buyers can afford or qualify for a loan, and demand for new homes falls.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-08", o: "a4d", type: "mc", marks: 1, diff: 2,
       stem: "What is the main argument for giving a central bank independence over interest rates?",
       options: [
@@ -894,7 +894,7 @@
         2: "Independence is about credibility, not cheap government funding."
       },
       why: "An independent bank can raise rates when inflation requires it, even if unpopular, which makes its commitment to low inflation credible and keeps expectations low.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-09", o: "a4d", type: "mc", marks: 1, diff: 2,
       stem: "A central bank targets inflation of 2%. Its forecast shows inflation at 3.5% in eighteen months' time. What is it most likely to do?",
       options: [
@@ -908,7 +908,7 @@
         2: "QE adds to the money supply and is used when inflation is too low."
       },
       why: "Monetary policy works with a lag, so the bank acts on forecasts. Inflation forecast above target calls for higher rates to slow demand.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-10", o: "a4d", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are likely results of a cut in interest rates?",
       options: [
@@ -925,7 +925,7 @@
         4: "Cheaper mortgages raise demand for homes, pushing prices up."
       },
       why: "Cheaper borrowing makes more investment projects worthwhile and cuts the cost of existing variable-rate debt, raising spending.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-11", o: "a4d", type: "num", marks: 2, diff: 1,
       stem: "Brennick Ltd has a $2 million bank loan at a variable rate. The rate rises from 4% to 5.5% a year. By how much will its annual interest cost rise, in dollars?",
       answer: { value: 30000, dp: 0, unit: "$" },
@@ -935,7 +935,7 @@
         "Increase = $110,000 - $80,000 = $30,000."
       ],
       why: "On a variable-rate loan the whole balance reprices, so a rise of 1.5 percentage points costs 1.5% of $2 million each year.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4d-12", o: "a4d", type: "mc", marks: 2, diff: 3,
       stem: "In which situation is a central bank most likely to use quantitative easing?",
       options: [
@@ -951,7 +951,7 @@
         3: "A budget surplus is a fiscal position and is no reason for QE."
       },
       why: "When rates cannot be cut much further, QE is a way to keep easing policy: it adds money and lowers long-term rates to support weak demand.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4e: inflation and unemployment
     { id: "a4e-01", o: "a4e", type: "mc", marks: 1, diff: 1,
@@ -969,7 +969,7 @@
         3: "A weaker currency raises import costs, which is cost-push."
       },
       why: "Demand-pull inflation arises when spending grows faster than output can, so buyers bid up prices, typically in a boom.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-02", o: "a4e", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is most likely to cause cost-push inflation?",
       options: [
@@ -985,7 +985,7 @@
         2: "More government spending raises demand."
       },
       why: "Oil is an input to transport, energy and production, so a sharp price rise increases firms' costs, which they pass on as higher prices.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-03", o: "a4e", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following describes stagflation?",
       options: [
@@ -1001,7 +1001,7 @@
         3: "This describes disinflation."
       },
       why: "Stagflation combines stagnation (weak output, high unemployment) with inflation, often after a cost shock such as an oil price rise.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-04", o: "a4e", type: "mc", marks: 2, diff: 3,
       stem: "Why can a sustained fall in the general price level harm an economy?",
       options: [
@@ -1017,7 +1017,7 @@
         3: "Deflation makes debts larger in real terms, not smaller."
       },
       why: "In deflation people put off purchases in the hope of lower prices, so demand, output and jobs fall, and the real burden of debt rises.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-05", o: "a4e", type: "match", marks: 2, diff: 1,
       stem: "Match each case to the kind of unemployment it shows.",
       rows: [
@@ -1034,7 +1034,7 @@
       ],
       answer: [1, 3, 0, 2],
       why: "Searching between jobs is frictional; a lasting decline of an industry is structural; work tied to the time of year is seasonal; job losses from weak demand are cyclical.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-06", o: "a4e", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are most likely to lose from an unexpected rise in inflation?",
       options: [
@@ -1051,7 +1051,7 @@
         4: "Property usually keeps or gains value as prices rise."
       },
       why: "Inflation erodes the real value of fixed sums of money, so those receiving fixed interest or fixed incomes lose purchasing power.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-07", o: "a4e", type: "num", marks: 1, diff: 1,
       stem: "A consumer price index stood at 125 a year ago and stands at 130 today. What is the annual rate of inflation, as a percentage to one decimal place?",
       answer: { value: 4.0, dp: 1, unit: "%" },
@@ -1060,7 +1060,7 @@
         "Inflation = 5 / 125 x 100 = 4.0%."
       ],
       why: "The inflation rate is the percentage change in the price index over the year, measured from the starting value.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-08", o: "a4e", type: "num", marks: 2, diff: 2,
       stem: "A country has a working-age population of 50 million, of whom 32 million are in the labour force. Of the labour force, 1.6 million are unemployed and seeking work. What is the unemployment rate, as a percentage to one decimal place?",
       answer: { value: 5.0, dp: 1, unit: "%" },
@@ -1069,7 +1069,7 @@
         "= 1.6 / 32 x 100 = 5.0%."
       ],
       why: "The unemployment rate is measured against the labour force (those working or seeking work), not the whole working-age population.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-09", o: "a4e", type: "mc", marks: 1, diff: 2,
       stem: "Which policy is best suited to reducing structural unemployment?",
       options: [
@@ -1085,7 +1085,7 @@
         3: "A VAT cut raises demand, which suits cyclical unemployment."
       },
       why: "Structural unemployment comes from a mismatch of skills or location, so the remedy is to give workers new skills and help them move to where the jobs are.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-10", o: "a4e", type: "mc", marks: 1, diff: 2,
       stem: "In the study of inflation, what are menu costs?",
       options: [
@@ -1101,7 +1101,7 @@
         3: "This is imported inflation."
       },
       why: "Menu costs are the time and money firms spend reprinting price lists, updating systems and relabelling goods as prices keep changing.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-11", o: "a4e", type: "mc", marks: 2, diff: 2,
       stem: "Telford Bakeries faces a 9% rise in flour prices after poor harvests abroad and a 6% rise in staff wages. It raises its bread prices, although demand for bread has not grown. What kind of inflation does this show?",
       options: [
@@ -1117,7 +1117,7 @@
         3: "Disinflation is a fall in the rate of inflation, not a firm raising prices."
       },
       why: "Prices rise because input and labour costs rise, with no increase in demand: the defining feature of cost-push inflation.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4e-12", o: "a4e", type: "mr", marks: 1, diff: 1,
       stem: "Which TWO of the following are costs of high unemployment to the economy as a whole?",
       options: [
@@ -1132,7 +1132,7 @@
         3: "Vacancies are easier to fill when many people are out of work."
       },
       why: "Unused labour means output forgone, and the government collects less tax while paying more in benefits.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4f: balance of payments and exchange rates
     { id: "a4f-01", o: "a4f", type: "mc", marks: 1, diff: 1,
@@ -1150,9 +1150,9 @@
         3: "Domestic borrowing is not a transaction with the rest of the world."
       },
       why: "The current account covers trade in goods and services plus primary income (such as dividends and interest) and secondary income (current transfers).",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-02", o: "a4f", type: "match", marks: 2, diff: 3,
-      stem: "Match each transaction to the part of the balance of payments where it is recorded.",
+      stem: "Using the current, capital and financial accounts of the balance of payments (the IMF framework), match each transaction to the account where it is recorded.",
       rows: [
         "A home firm exports machinery to a foreign buyer",
         "A home firm builds a new factory abroad",
@@ -1167,7 +1167,7 @@
       ],
       answer: [0, 2, 0, 1, 2],
       why: "Exports and investment income are current account items; debt forgiveness is a capital transfer; building a factory abroad (direct investment) and buying foreign shares (portfolio investment) are financial account flows.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-03", o: "a4f", type: "mc", marks: 1, diff: 1,
       stem: "Under a floating exchange rate system, how is the exchange rate set?",
       options: [
@@ -1183,7 +1183,7 @@
         3: "Buying and selling reserves to hold a rate is how a fixed rate is kept."
       },
       why: "A floating rate is free to move with the market supply of and demand for the currency, without the central bank defending a set level.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-04", o: "a4f", type: "mc", marks: 1, diff: 1,
       stem: "A country's currency appreciates. What is the most likely effect on its exporters?",
       options: [
@@ -1199,7 +1199,7 @@
         2: "A stronger currency makes imports cheaper at home."
       },
       why: "Each unit of foreign currency now buys less of the home currency, so foreign buyers must pay more of their own currency for the same goods.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-05", o: "a4f", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are likely results of a depreciation of a country's currency?",
       options: [
@@ -1216,7 +1216,7 @@
         4: "Import prices rise in home currency after depreciation."
       },
       why: "After depreciation each unit of home currency buys less foreign currency: imports cost more, while exporters can charge less abroad and still receive the same in home currency.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-06", o: "a4f", type: "num", marks: 1, diff: 1,
       stem: "A company in the eurozone buys goods invoiced at $50,000. The exchange rate is 1 euro = 1.25 US dollars. What do the goods cost in euros?",
       answer: { value: 40000, dp: 0, unit: "euros" },
@@ -1225,7 +1225,7 @@
         "$50,000 / 1.25 = 40,000 euros."
       ],
       why: "To turn dollars into euros when the rate is quoted as dollars per euro, divide by the rate.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-07", o: "a4f", type: "num", marks: 2, diff: 3,
       stem: "Halberd Tools, based in the eurozone, is owed $100,000 by a US customer, payable in three months. When the sale was made, 1 euro = 1.15 dollars; when the cash arrives, 1 euro = 1.25 dollars. By how many euros has the value of the receipt fallen? Give your answer to the nearest euro.",
       answer: { value: 6957, dp: 0, unit: "euros" },
@@ -1235,7 +1235,7 @@
         "Fall = 86,956.52 - 80,000 = 6,956.52, which is 6,957 euros to the nearest euro."
       ],
       why: "The euro appreciated, so each dollar buys fewer euros. An exporter paid in foreign currency receives less in home currency: this is transaction exchange risk.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-08", o: "a4f", type: "mc", marks: 2, diff: 2,
       stem: "Lindqvist Motors assembles cars for its home market using engines bought from abroad and priced in a foreign currency. Its home currency appreciates by 10%. What is the most likely effect on Lindqvist?",
       options: [
@@ -1251,7 +1251,7 @@
         3: "Lindqvist sells at home; in any case, appreciation cuts export earnings in home currency."
       },
       why: "A stronger home currency buys more foreign currency, so the same foreign-priced engines cost less in home currency, cutting Lindqvist's costs.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-09", o: "a4f", type: "mc", marks: 1, diff: 2,
       stem: "How does a central bank keep a fixed exchange rate at its target level when the currency is under pressure to fall?",
       options: [
@@ -1267,7 +1267,7 @@
         3: "Tax policy is set by government and is not the usual tool."
       },
       why: "Buying the currency with foreign reserves raises demand for it, and higher interest rates attract foreign funds, both supporting the currency's value.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-10", o: "a4f", type: "mc", marks: 2, diff: 3,
       stem: "A country has a current account deficit. Ignoring errors and omissions, which of the following must be true?",
       options: [
@@ -1283,7 +1283,7 @@
         3: "The deficit could come from goods trade or income while services are in surplus."
       },
       why: "The balance of payments always balances: a current account deficit is paid for by a net inflow of funds on the capital and financial accounts, such as borrowing or selling assets.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-11", o: "a4f", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are advantages of a fixed exchange rate for businesses that trade abroad?",
       options: [
@@ -1291,7 +1291,7 @@
         "Trade imbalances are corrected automatically by rate changes",
         "Interest rates are free to target home conditions only",
         "Less needs to be spent on protecting against exchange risk",
-        "The central bank never needs to hold reserves"
+        "The central bank needs no foreign currency reserves"
       ],
       answer: [0, 3],
       wrong: {
@@ -1300,7 +1300,7 @@
         4: "A fixed rate needs reserves to defend it."
       },
       why: "A stable rate reduces exchange risk, so firms can price contracts with confidence and spend less on hedging.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4f-12", o: "a4f", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is invisible trade in the current account?",
       options: [
@@ -1316,7 +1316,7 @@
         3: "Imported cars are goods, so this is visible trade."
       },
       why: "Invisible trade is trade in services, such as insurance, banking, tourism and shipping; visible trade is trade in physical goods.",
-      rev: [] },
+      rev: ["solve", "fact"] },
 
     // a4g: international trade, protectionism and trading blocs
     { id: "a4g-01", o: "a4g", type: "mc", marks: 1, diff: 1,
@@ -1334,7 +1334,7 @@
         3: "Fewer resources per unit is absolute advantage."
       },
       why: "Comparative advantage compares opportunity costs: the amount of other goods given up to make one more unit of the good.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-02", o: "a4g", type: "mc", marks: 2, diff: 3,
       stem: "In Country A one worker-day makes 10 metres of cloth or 5 tonnes of wheat. In Country B one worker-day makes 6 metres of cloth or 4 tonnes of wheat. Which statement is correct?",
       options: [
@@ -1350,7 +1350,7 @@
         2: "Opportunity costs differ, so both gain from specialising and trading."
       },
       why: "A tonne of wheat costs A 10/5 = 2 metres of cloth but costs B 6/4 = 1.5 metres. B's lower opportunity cost gives it the comparative advantage in wheat.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-03", o: "a4g", type: "match", marks: 2, diff: 1,
       stem: "Match each trade measure to its name.",
       rows: [
@@ -1367,7 +1367,7 @@
       ],
       answer: [2, 0, 3, 1],
       why: "A tariff is a tax on imports, a quota limits the quantity, an embargo bans trade outright, and administrative hurdles such as testing rules are non-tariff barriers.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-04", o: "a4g", type: "match", marks: 1, diff: 2,
       stem: "Match each form of trading bloc to its description.",
       rows: [
@@ -1382,7 +1382,7 @@
       ],
       answer: [1, 0, 2],
       why: "Each step adds to the one before: a free trade area removes internal barriers; a customs union adds a common external tariff; a single market adds free movement of factors and common rules.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-05", o: "a4g", type: "mc", marks: 1, diff: 2,
       stem: "What distinguishes a customs union from a free trade area?",
       options: [
@@ -1398,7 +1398,7 @@
         3: "A single currency belongs to economic and monetary union."
       },
       why: "Both remove barriers between members, but only a customs union adds a common external tariff, so goods from outside face the same tariff wherever they enter.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-06", o: "a4g", type: "mc", marks: 2, diff: 2,
       stem: "Which feature does a single market add to those of a customs union?",
       options: [
@@ -1414,7 +1414,7 @@
         3: "WTO membership is separate from any regional bloc."
       },
       why: "A single market goes beyond a customs union by letting labour and capital move freely and by harmonising rules and standards among members.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-07", o: "a4g", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are arguments used in favour of protectionism?",
       options: [
@@ -1431,7 +1431,7 @@
         4: "Protection works against specialisation by comparative advantage."
       },
       why: "New industries may need time to reach efficient scale, and protection can stop foreign firms selling below cost to win the home market.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-08", o: "a4g", type: "mr", marks: 1, diff: 1,
       stem: "Which TWO of the following are benefits of free trade?",
       options: [
@@ -1446,7 +1446,7 @@
         2: "Free trade removes tariffs, so tariff revenue falls."
       },
       why: "Countries specialising by comparative advantage produce more in total, and access to wider markets lets firms grow and cut unit costs.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-09", o: "a4g", type: "mc", marks: 2, diff: 2,
       stem: "Okafor Textiles exports shirts to the made-up country of Pellara. Pellara imposes a 15% tariff on imported shirts. What is the most likely effect on Okafor?",
       options: [
@@ -1462,7 +1462,7 @@
         3: "A ban is an embargo, not a tariff."
       },
       why: "A tariff is a tax on imports. It raises the price of Okafor's shirts in Pellara, making them less competitive against local producers, unless Okafor cuts its own price.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-10", o: "a4g", type: "mc", marks: 1, diff: 2,
       stem: "What is the most likely effect of an import quota on the home market for a good?",
       options: [
@@ -1478,7 +1478,7 @@
         2: "Home producers face less competition when imports are capped."
       },
       why: "A quota caps the quantity of imports, so total supply is lower than under free trade and the home price tends to rise.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-11", o: "a4g", type: "mc", marks: 1, diff: 1,
       stem: "What is the main role of the World Trade Organization?",
       options: [
@@ -1494,7 +1494,7 @@
         3: "Development lending is the role of the World Bank."
       },
       why: "The WTO provides rules for international trade, hosts negotiations to reduce barriers and settles disputes between member countries.",
-      rev: [] },
+      rev: ["solve", "fact"] },
     { id: "a4g-12", o: "a4g", type: "num", marks: 2, diff: 3,
       stem: "In Country North one worker-day makes 12 shirts or 4 tables. In Country South one worker-day makes 9 shirts or 6 tables. What is the opportunity cost of one table in Country South, in shirts, to one decimal place?",
       answer: { value: 1.5, dp: 1, unit: "shirts" },
@@ -1503,7 +1503,7 @@
         "Opportunity cost of 1 table = 9 / 6 = 1.5 shirts."
       ],
       why: "Opportunity cost is what is given up. A table in South costs 1.5 shirts, against 3 shirts in North, so South has the comparative advantage in tables.",
-      rev: [] }
+      rev: ["solve", "fact"] }
   ],
 
   mtq: [
@@ -1520,7 +1520,7 @@
             3: "A depression has very high unemployment, the opposite of this case."
           },
           why: "Growth well above trend, record low unemployment, skill shortages and rising inflation are the signs of a boom.",
-          rev: [] },
+          rev: ["solve", "fact"] },
         { id: "mtq-a4-01-2", type: "mc", marks: 1, diff: 2,
           stem: "Which kind of inflation does the scenario mainly describe?",
           options: ["Cost-push inflation", "Demand-pull inflation", "Imported inflation"],
@@ -1530,7 +1530,7 @@
             2: "Import prices have been steady, so inflation is not coming from abroad."
           },
           why: "Spending is rising fast while the economy is short of labour and capacity, so demand is pulling prices up.",
-          rev: [] },
+          rev: ["solve", "fact"] },
         { id: "mtq-a4-01-3", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following are likely effects on Kestrel of the rise in the crown against the dollar?",
           options: [
@@ -1547,8 +1547,8 @@
             4: "Each dollar received now converts into fewer crowns, so receipts fall."
           },
           why: "Appreciation makes exports dearer abroad and imports cheaper at home: Kestrel loses price competitiveness on exports but pays less for its steel.",
-          rev: [] }
+          rev: ["solve", "fact"] }
       ],
-      rev: [] }
+      rev: ["solve", "fact"] }
   ]
 };

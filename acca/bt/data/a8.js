@@ -144,7 +144,7 @@
       answer: 2,
       wrong: { 0: "Interest rates are an economic variable, even when policy sets them.", 1: "Interest rates are not about attitudes or lifestyles.", 3: "A change in a rate is not a new law." },
       why: "Interest rates affect the cost of borrowing and spending in the economy, so they are an economic factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-02", o: "a8a", type: "mc", marks: 1, diff: 1,
@@ -153,7 +153,7 @@
       answer: 0,
       wrong: { 1: "The topic is data, but the change itself is a law.", 2: "It is not about prices, incomes or rates.", 3: "It is not a change in attitudes or lifestyles." },
       why: "A law in force that sets rules for business is a legal factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-03", o: "a8a", type: "mc", marks: 2, diff: 2,
@@ -162,7 +162,7 @@
       answer: 3,
       wrong: { 0: "Lower harvests have economic results, but the cause is the weather.", 1: "No government action is involved.", 2: "No new technology is involved." },
       why: "Droughts are part of the natural environment and climate, so they are an environmental factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-04", o: "a8a", type: "mc", marks: 1, diff: 2,
@@ -171,7 +171,7 @@
       answer: 1,
       wrong: { 0: "Internal factors are the strengths and weaknesses in SWOT.", 2: "That is Porter's five forces.", 3: "That is Porter's value chain." },
       why: "PESTEL scans the wide external environment, which affects all organisations and which no single firm controls, to find opportunities and threats.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-05", o: "a8a", type: "mc", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       answer: 0,
       wrong: { 1: "The topic is energy, but the change is a government decision about state support.", 2: "It is not a change in attitudes or lifestyles.", 3: "No change in technology is involved." },
       why: "Government policy on grants and state support is a political factor; it is not yet a law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-06", o: "a8a", type: "mc", marks: 2, diff: 3,
@@ -189,16 +189,16 @@
       answer: 2,
       wrong: { 0: "Unemployment is an economic factor.", 1: "A court ruling on rights is a legal factor.", 3: "Floods are part of the natural environment: environmental." },
       why: "A new network standard is a change in technology, so technological is the right heading.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-07", o: "a8a", type: "mc", marks: 1, diff: 2,
       stem: "A firm sells most of its output abroad. What is the most likely effect of a strengthening of its home currency?",
-      options: ["Imported materials will cost it more", "Its foreign revenue will be worth more at home", "Its export prices will be unaffected", "Its exports will cost overseas buyers more"],
+      options: ["Imported materials will cost it more", "Its foreign revenue will be worth more at home", "Its overseas sales will become easier to win", "Its exports will cost overseas buyers more"],
       answer: 3,
-      wrong: { 0: "A stronger home currency makes imports cheaper.", 1: "Foreign currency converts into fewer units of a stronger home currency.", 2: "Foreign buyers need more of their currency to buy the same goods." },
+      wrong: { 0: "A stronger home currency makes imports cheaper.", 1: "Foreign currency converts into fewer units of a stronger home currency.", 2: "Foreign buyers need more of their own currency to buy the same goods, so sales become harder to win." },
       why: "The exchange rate is an economic factor. A stronger home currency makes exports dearer for foreign buyers, which can reduce overseas sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-08", o: "a8a", type: "mr", marks: 2, diff: 2,
@@ -207,7 +207,7 @@
       answer: [0, 2],
       wrong: { 1: "A tax rate is set by government and affects prices: not environmental.", 3: "A wage law is a legal factor.", 4: "Cloud software is a technological factor." },
       why: "Flooding and water scarcity are features of the natural environment and its resources, so they are environmental factors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-09", o: "a8a", type: "mr", marks: 1, diff: 2,
@@ -216,7 +216,7 @@
       answer: [1, 3],
       wrong: { 0: "Inflation is an economic factor.", 2: "A change in lifestyle is a social factor." },
       why: "Regulations and laws that set rules for how a business operates are legal factors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-10", o: "a8a", type: "mr", marks: 2, diff: 3,
@@ -225,7 +225,7 @@
       answer: [0, 2, 4],
       wrong: { 1: "An election is a political factor.", 3: "A labelling law is a legal factor." },
       why: "Incomes, inflation and exchange rates all concern prices and spending power in the economy, so they are economic factors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-11", o: "a8a", type: "match", marks: 1, diff: 1,
@@ -234,7 +234,7 @@
       cols: ["Political", "Economic", "Social", "Technological"],
       answer: [1, 0, 3, 2],
       why: "Wages and prices are economic; elections are political; voice ordering is technological; cooking habits are social.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8a-12", o: "a8a", type: "match", marks: 2, diff: 2,
@@ -243,7 +243,7 @@
       cols: ["Economic", "Social", "Environmental", "Legal"],
       answer: [3, 2, 1, 0],
       why: "A reporting law is legal; storms are environmental; ethical buying is social; unemployment is economic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-01", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -252,7 +252,7 @@
       answer: 3,
       wrong: { 0: "Low set-up cost makes entry easier.", 1: "Easy access to channels makes entry easier.", 2: "Weak loyalty lets newcomers win customers easily." },
       why: "If existing firms produce at large scale with low unit costs, a newcomer must enter at large scale or accept higher costs, so economies of scale deter entry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-02", o: "a8b", type: "mc", marks: 1, diff: 2,
@@ -261,7 +261,7 @@
       answer: 1,
       wrong: { 0: "A new entrant joins the same industry; rail is a different industry.", 2: "The rail service supplies nothing to the airline.", 3: "The rail service does not buy from the airline." },
       why: "Rail meets the same need, travel between the cities, from a different industry, so it is a substitute.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-03", o: "a8b", type: "mc", marks: 1, diff: 2,
@@ -270,7 +270,7 @@
       answer: 0,
       wrong: { 1: "A unique product leaves buyers little choice, so their power is low.", 2: "Many small buyers each have little influence.", 3: "High switching costs tie buyers to the seller." },
       why: "Buyers are powerful when each one matters to the seller and they can easily take their business elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-04", o: "a8b", type: "mc", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
       answer: 2,
       wrong: { 0: "The case describes an input, not a rival product meeting customers' needs.", 1: "The case is about Hartwell's inputs, not its customers.", 3: "Nothing is said about firms entering Hartwell's industry." },
       why: "Few suppliers and high switching costs give suppliers strong bargaining power over price and terms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-05", o: "a8b", type: "mc", marks: 2, diff: 3,
@@ -288,7 +288,7 @@
       answer: 1,
       wrong: { 0: "Fast growth lets firms grow without taking sales from each other.", 2: "Differentiation and switching costs protect firms from rivals.", 3: "Low exit barriers let weak firms leave, easing rivalry." },
       why: "High fixed costs push firms to cut prices to fill capacity, and slow growth means one firm can only grow by taking sales from another.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-06", o: "a8b", type: "mc", marks: 1, diff: 1,
@@ -297,7 +297,7 @@
       answer: 0,
       wrong: { 1: "Internal activities are analysed with the value chain.", 2: "The general environment is analysed with PESTEL.", 3: "Motivation is not part of industry analysis." },
       why: "The five forces show how competitive pressures limit profits in an industry, and so how attractive it is.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-07", o: "a8b", type: "mc", marks: 2, diff: 3,
@@ -306,7 +306,7 @@
       answer: 3,
       wrong: { 0: "High barriers make entry less likely, not more.", 1: "The case says nothing about buyers.", 2: "The case says nothing about other products meeting the same need." },
       why: "High capital requirements and slow licensing are barriers to entry. High barriers mean a low threat of new entrants.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-08", o: "a8b", type: "mr", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: [0, 3],
       wrong: { 1: "Many suppliers of a standard input compete for orders, so their power is weak.", 2: "Suppliers who depend on the industry have less power over it." },
       why: "Concentrated supply and high switching costs leave the buyer with little choice, which strengthens suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-09", o: "a8b", type: "mr", marks: 1, diff: 2,
@@ -324,7 +324,7 @@
       answer: [1, 3],
       wrong: { 0: "Low set-up costs make entry easier.", 2: "Easy access to outlets makes entry easier." },
       why: "Patents stop newcomers copying products, and brand loyalty makes customers hard to win, so both deter entry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-10", o: "a8b", type: "mr", marks: 2, diff: 3,
@@ -333,7 +333,7 @@
       answer: [0, 2],
       wrong: { 1: "Patents would protect the canners and reduce Sorrel's power.", 3: "Lacking an own-brand option would weaken Sorrel's position, not strengthen it." },
       why: "A buyer that takes a large share of output and can switch between standard products easily has strong bargaining power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-11", o: "a8b", type: "match", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       cols: ["Threat of new entrants", "Threat of substitutes", "Buyer power", "Supplier power"],
       answer: [1, 0, 2, 3],
       why: "Video calls meet the same need in another way (substitute); a tech firm entering banking is a new entrant; few large customers have buyer power; a sole licensor has supplier power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8b-12", o: "a8b", type: "match", marks: 1, diff: 2,
@@ -351,7 +351,7 @@
       cols: ["Increases rivalry", "Reduces rivalry"],
       answer: [0, 1, 0, 1],
       why: "Many equal rivals and firms unable to leave intensify competition; fast growth and distinct brands let firms prosper without fighting for the same customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-01", o: "a8c", type: "mc", marks: 1, diff: 1,
@@ -360,7 +360,7 @@
       answer: 2,
       wrong: { 0: "Procurement is a support activity.", 1: "HRM is a support activity.", 3: "Firm infrastructure is a support activity." },
       why: "The primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-02", o: "a8c", type: "mc", marks: 1, diff: 1,
@@ -369,7 +369,7 @@
       answer: 0,
       wrong: { 1: "Operations turn the materials into products.", 2: "Outbound logistics handles finished goods.", 3: "Procurement is buying; this team handles goods after they arrive." },
       why: "Receiving, checking and storing inputs is inbound logistics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-03", o: "a8c", type: "mc", marks: 2, diff: 2,
@@ -378,7 +378,7 @@
       answer: 1,
       wrong: { 0: "Service is after-sales care such as repairs.", 2: "Operations make the sofas; delivery comes afterwards.", 3: "Inbound logistics handles inputs, not finished goods." },
       why: "Storing finished goods and distributing them to customers is outbound logistics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-04", o: "a8c", type: "mc", marks: 1, diff: 2,
@@ -387,7 +387,7 @@
       answer: 3,
       wrong: { 0: "The sale is complete; repairs are after-sales work.", 1: "Operations make the boilers, not repair sold ones.", 2: "Technology development is research and design." },
       why: "Activities that maintain the value of the product after the sale, such as repairs and warranty work, are service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-05", o: "a8c", type: "mc", marks: 2, diff: 3,
@@ -396,7 +396,7 @@
       answer: 1,
       wrong: { 0: "Inbound logistics handles flour once it arrives; buying it is a different activity.", 2: "Firm infrastructure is general management, finance and planning.", 3: "Operations turn the flour into products." },
       why: "Procurement is the support activity of buying inputs: finding suppliers and agreeing prices and terms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-06", o: "a8c", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "HRM covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and IT systems." },
       why: "General management, planning, finance, accounting and legal work make up firm infrastructure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-07", o: "a8c", type: "mc", marks: 1, diff: 2,
@@ -414,7 +414,7 @@
       answer: 0,
       wrong: { 1: "Margin covers the cost of all activities, not materials alone.", 2: "Market share is not the margin.", 3: "Suppliers' profit sits in their own value chains." },
       why: "Margin is the excess of the value customers place on what the firm offers over the total cost of the activities that produce it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-08", o: "a8c", type: "mr", marks: 1, diff: 1,
@@ -423,7 +423,7 @@
       answer: [0, 2, 4],
       wrong: { 1: "Outbound logistics is a primary activity.", 3: "Service is a primary activity." },
       why: "The four support activities are procurement, technology development, human resource management and firm infrastructure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-09", o: "a8c", type: "mr", marks: 2, diff: 3,
@@ -432,7 +432,7 @@
       answer: [1, 3],
       wrong: { 0: "Storing inputs on arrival is inbound logistics.", 2: "Advertising is marketing and sales." },
       why: "Operations turn inputs into the finished product; roasting, blending and packing all happen in that conversion.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-10", o: "a8c", type: "mr", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
       answer: [1, 3],
       wrong: { 0: "Research into processes is technology development.", 2: "Budgeting is part of firm infrastructure." },
       why: "HRM covers recruiting, training, appraising and rewarding staff across the organisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-11", o: "a8c", type: "match", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       cols: ["Inbound logistics", "Operations", "Marketing and sales", "Service"],
       answer: [2, 0, 3, 1],
       why: "Advertising is marketing and sales; handling incoming steel is inbound logistics; warranty servicing is service; assembly is operations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8c-12", o: "a8c", type: "match", marks: 1, diff: 2,
@@ -459,7 +459,7 @@
       cols: ["Procurement", "Technology development", "Human resource management", "Firm infrastructure"],
       answer: [2, 0, 3, 1],
       why: "Pay negotiations are HRM; supplier contracts are procurement; management and accounting are firm infrastructure; new software is technology development.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-01", o: "a8d", type: "mc", marks: 1, diff: 1,
@@ -468,7 +468,7 @@
       answer: 2,
       wrong: { 0: "Opportunities and threats are external.", 1: "Opportunities are external.", 3: "Threats are external." },
       why: "Strengths and weaknesses describe the organisation's own resources and abilities; opportunities and threats come from outside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-02", o: "a8d", type: "mc", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
       answer: 3,
       wrong: { 0: "Strengths are internal advantages; this comes from outside.", 1: "Weaknesses are internal; a rival's plan is external.", 2: "A new rival in Kestrel's towns is harmful, not helpful." },
       why: "A new competitor is an external development that could harm Kestrel, so it is a threat.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-03", o: "a8d", type: "mc", marks: 1, diff: 2,
@@ -486,7 +486,7 @@
       answer: 0,
       wrong: { 1: "Threats are external; the ovens belong to Kestrel.", 2: "Opportunities are external and favourable.", 3: "Costly old equipment is a disadvantage." },
       why: "Old, costly equipment is an internal disadvantage that Kestrel could fix itself, so it is a weakness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-04", o: "a8d", type: "mc", marks: 1, diff: 1,
@@ -495,7 +495,7 @@
       answer: 1,
       wrong: { 0: "Cost leadership is about cost; the firm may still charge the market price.", 2: "Serving one segment is focus.", 3: "A unique product is differentiation." },
       why: "Cost leadership means having the lowest costs in the industry across a broad market, which allows higher margins or lower prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-05", o: "a8d", type: "mc", marks: 2, diff: 2,
@@ -504,7 +504,7 @@
       answer: 1,
       wrong: { 0: "Hand-made, high-priced watches are not a low-cost approach.", 2: "Orlo competes on uniqueness, not low cost.", 3: "Orlo serves a narrow segment, not a broad market." },
       why: "Orlo offers a distinctive product to one narrow segment, which is differentiation focus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-06", o: "a8d", type: "mc", marks: 2, diff: 3,
@@ -513,16 +513,16 @@
       answer: 2,
       wrong: { 0: "Porter argued that mixing the two usually loses both advantages.", 1: "Cost leadership needs a clear cost advantage over rivals.", 3: "Trying to please everyone tends to leave the firm without a clear appeal." },
       why: "Porter called a firm without a clear cost or differentiation advantage stuck in the middle, and expected it to earn lower profits than firms with a clear strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-07", o: "a8d", type: "mc", marks: 1, diff: 2,
       stem: "What does a successful differentiation strategy mainly allow a firm to do?",
-      options: ["Produce at the lowest unit cost of any firm in its industry", "Serve only a small specialist niche", "Avoid all competition from rivals", "Charge a premium price for a distinctive product"],
+      options: ["Produce at the lowest unit cost of any firm in its industry", "Serve only a small specialist niche", "Avoid the need to spend on marketing", "Charge a premium price for a distinctive product"],
       answer: 3,
-      wrong: { 0: "Lowest cost is cost leadership.", 1: "Serving a niche is focus.", 2: "Rivals still compete; differentiation softens price competition." },
+      wrong: { 0: "Lowest cost is cost leadership.", 1: "Serving a niche is focus.", 2: "A distinctive product usually needs heavy spending on brand and promotion." },
       why: "If customers across the market see the product as different or better, they will pay more for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-08", o: "a8d", type: "mr", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       answer: [1, 3],
       wrong: { 0: "A skilled workforce is internal: a strength.", 2: "A strong brand is internal: a strength." },
       why: "Opportunities are favourable external developments, such as new markets and growing demand; the firm's own assets are strengths.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-09", o: "a8d", type: "mr", marks: 2, diff: 3,
@@ -540,7 +540,7 @@
       answer: [0, 3],
       wrong: { 1: "Heavy spending on unique features is differentiation.", 2: "Serving one narrow segment is focus." },
       why: "Cost leadership relies on scale economies, standard products and strict cost control to achieve the lowest unit cost in the industry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-10", o: "a8d", type: "mr", marks: 1, diff: 1,
@@ -549,7 +549,7 @@
       answer: [1, 3],
       wrong: { 0: "Inflation is external, so it is an opportunity or a threat.", 2: "A new competitor is external: a threat." },
       why: "Staff turnover and the firm's own patents are inside the organisation, so they are a weakness and a strength.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-11", o: "a8d", type: "match", marks: 2, diff: 2,
@@ -558,16 +558,16 @@
       cols: ["Strength", "Weakness", "Opportunity", "Threat"],
       answer: [2, 0, 3, 1],
       why: "New housing nearby brings potential members (opportunity); qualified coaches are an internal advantage (strength); a budget rival is an external danger (threat); poor parking is an internal drawback (weakness).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a8d-12", o: "a8d", type: "match", marks: 1, diff: 2,
       stem: "Match each firm to the generic strategy it follows.",
-      rows: ["A sportswear brand sells across the whole market at premium prices for its innovative designs", "A tailor makes suits only for very tall men", "An airline cuts every possible cost so it can offer low fares on busy routes"],
+      rows: ["A sportswear brand sells across the whole market at premium prices for its innovative designs", "A tailor makes suits only for very tall men", "An airline keeps its costs the lowest in the industry and flies to most major cities"],
       cols: ["Cost leadership", "Differentiation", "Focus"],
       answer: [1, 2, 0],
       why: "Premium prices across a broad market for distinctive products is differentiation; serving one narrow group is focus; competing on the lowest costs is cost leadership.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -582,7 +582,7 @@
           cols: ["Procurement", "Technology development", "Service", "Operations"],
           answer: [1, 2, 0],
           why: "Recipe research is technology development; help given after the sale is service; buying inputs from farms is procurement.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a8-01-2", type: "mc", marks: 1, diff: 2,
@@ -591,7 +591,7 @@
           answer: 1,
           wrong: { 0: "An input's importance gives little power when there are many suppliers to choose from.", 2: "The case gives no sign that farms could enter the industry.", 3: "How Penrose sells does not affect its suppliers' power." },
           why: "Many suppliers of an input that is easy to switch between have weak bargaining power over the buyer.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a8-01-3", type: "mc", marks: 1, diff: 2,
@@ -600,10 +600,10 @@
           answer: 3,
           wrong: { 0: "Penrose charges twice the price of rivals and does not compete on cost.", 1: "Penrose targets a niche but with a premium product, not low cost.", 2: "Penrose serves a small segment, not the broad market." },
           why: "A premium, specialised product aimed at one narrow group of customers is differentiation focus.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
