@@ -148,18 +148,24 @@
 
     box.innerHTML = `<div class="deck" aria-roledescription="carousel" aria-label="Lesson ${esc(o.ref)}">
       <div class="deck-dots" role="tablist">${cards.map((_, i) => `<button type="button" role="tab" aria-label="Card ${i + 1} of ${cards.length}" data-to="${i}"></button>`).join('')}</div>
-      <div class="deck-track" tabindex="0">${cards.map((x, i) => `<section class="lc card-${x.k}" aria-roledescription="slide" aria-label="${i + 1} of ${cards.length}"><div class="lc-in">${x.html}</div></section>`).join('')}</div>
+      <div class="deck-track" tabindex="0"><div class="deck-rail">${cards.map((x, i) => `<section class="lc card-${x.k}" aria-roledescription="slide" aria-label="${i + 1} of ${cards.length}"><div class="lc-in">${x.html}</div></section>`).join('')}</div></div>
       <div class="deck-nav"><button type="button" class="btn-soft" id="deck-back">Back</button><button type="button" class="btn-solid" id="deck-next">Next</button></div>
       <p class="sr" aria-live="polite" id="deck-say"></p>
     </div>`;
     const track = box.querySelector('.deck-track'), dots = Array.from(box.querySelectorAll('.deck-dots button')), back = box.querySelector('#deck-back'), next = box.querySelector('#deck-next');
     const say = box.querySelector('#deck-say');
-    let cur = -1, driving = 0;
+    // The cards sit on a rail moved by transform, not scrolled: the same in every browser (Safari's scroll snapping
+    // ignored or undid the buttons' scrolling). A sideways swipe drags the rail and lets go to the next card or back
+    const rail = box.querySelector('.deck-rail'), secs = Array.from(rail.children);
+    let cur = -1;
+    const still = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const place = (i, dx, anim) => {
+      rail.style.transition = anim && !still() ? 'transform .32s cubic-bezier(.2,.8,.2,1)' : 'none';
+      rail.style.transform = `translate3d(calc(${-i * 100}% + ${dx || 0}px), 0, 0)`;
+    };
     const go = (i, smooth) => {
       i = Math.max(0, Math.min(cards.length - 1, i));
-      // (while a button scrolls the deck, the scroll itself does not mark the cards it passes)
-      driving = Date.now() + 700;
-      track.scrollTo({ left: i * track.clientWidth, behavior: smooth === false || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      place(i, 0, smooth !== false);
       mark(i);
     };
     function mark(i) {
@@ -167,14 +173,34 @@
       // (a sound for each card turned, not for the first one shown)
       if (cur >= 0 && window.Acca && Acca.sound) Acca.sound.page(i, i > cur);
       cur = i;
+      secs.forEach((sec, k) => { sec.setAttribute('aria-hidden', String(k !== i)); if (k === i) sec.removeAttribute('inert'); else sec.setAttribute('inert', ''); });
       dots.forEach((d, k) => { d.classList.toggle('on', k === i); d.classList.toggle('done', k < i); d.setAttribute('aria-selected', String(k === i)); });
       back.disabled = i === 0;
       next.hidden = i === cards.length - 1;
       say.textContent = `Card ${i + 1} of ${cards.length}`;
     }
-    track.addEventListener('scroll', () => { if (Date.now() < driving) return; const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); if (i !== cur) mark(i); }, { passive: true });
-    track.addEventListener('scrollend', () => { const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); driving = 0; if (i !== cur) mark(i); });
-    ['touchstart', 'wheel'].forEach(ev => track.addEventListener(ev, () => { driving = 0; }, { passive: true }));
+    // Swipe: horizontal once the finger has moved more sideways than up or down (then the page does not scroll)
+    let sx = 0, sy = 0, dx = 0, mode = '', t0 = 0;
+    track.addEventListener('touchstart', e => { if (e.touches.length !== 1) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; dx = 0; mode = ''; t0 = Date.now(); }, { passive: true });
+    track.addEventListener('touchmove', e => {
+      if (e.touches.length !== 1) return;
+      const x = e.touches[0].clientX - sx, y = e.touches[0].clientY - sy;
+      if (!mode) { if (Math.abs(x) < 8 && Math.abs(y) < 8) return; mode = Math.abs(x) > Math.abs(y) ? 'x' : 'y'; }
+      if (mode !== 'x') return;
+      e.preventDefault();
+      // (resistance past the first and the last card)
+      dx = (cur === 0 && x > 0) || (cur === cards.length - 1 && x < 0) ? x / 3 : x;
+      place(cur, dx, false);
+    }, { passive: false });
+    track.addEventListener('touchend', () => {
+      if (mode !== 'x') return;
+      const w = track.clientWidth || 1, fast = Math.abs(dx) > 30 && Date.now() - t0 < 300;
+      const step = dx < -w * 0.22 || (fast && dx < 0) ? 1 : dx > w * 0.22 || (fast && dx > 0) ? -1 : 0;
+      go(cur + step);
+      mode = '';
+    }, { passive: true });
+    track.addEventListener('touchcancel', () => { if (mode === 'x') go(cur); mode = ''; }, { passive: true });
+    window.addEventListener('resize', () => place(cur, 0, false));
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
     track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
