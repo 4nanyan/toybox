@@ -643,7 +643,7 @@
     {
       id: "a8e-01", o: "a8e", type: "mc", marks: 1, diff: 1,
       stem: "What is meant by an organisation's value system?",
-      options: ["The activities inside one firm that create value", "The linked value chains from suppliers to customers", "The ethical beliefs that guide the firm's managers", "The method used to price each of its products"],
+      options: ["The activities inside one firm that create value", "Linked value chains from suppliers to customers", "The ethical beliefs that guide the firm's managers", "The method used to price each of its products"],
       answer: 1,
       wrong: { 0: "That describes the firm's own value chain.", 2: "That is about values in the sense of ethics or culture, not Porter's model.", 3: "Pricing is a marketing decision, not the value system." },
       why: "Porter's value system links the value chains of an organisation's suppliers, the organisation, its distributors and its customers.",
@@ -679,7 +679,7 @@
     {
       id: "a8e-05", o: "a8e", type: "mc", marks: 2, diff: 2,
       stem: "Brennick Toys outsources all its manufacturing to one overseas factory, Lumo Works, under a five-year contract. Which risk to Brennick comes mainly from this partnership?",
-      options: ["Higher fixed costs from running its own factories", "Losing the right to sell toys under its own brand", "Depending on one partner whose failings hurt its brand", "A legal duty to employ the factory's workers itself"],
+      options: ["Higher fixed costs from running its own factories", "Losing the right to sell toys under its own brand", "Relying on one partner whose failings harm it", "A legal duty to employ the factory's workers itself"],
       answer: 2,
       wrong: { 0: "Outsourcing means Brennick no longer runs its own factories.", 1: "Outsourcing production does not hand over the brand.", 3: "The factory's workers remain employed by Lumo Works." },
       why: "Relying on a single partner creates dependence: if Lumo Works fails on quality or delivery, customers blame Brennick, whose name is on the toys.",
@@ -741,7 +741,7 @@
     },
     {
       id: "a8e-12", o: "a8e", type: "match", marks: 1, diff: 1,
-      stem: "Match each term to its meaning.",
+      stem: "Match each term about value networks to what it describes.",
       rows: ["Strategic alliance", "Value chain", "Value system"],
       cols: ["Activities within one organisation", "Linked chains of firms from supplier to customer", "Cooperation between independent firms for a shared aim"],
       answer: [2, 0, 1],
@@ -751,7 +751,7 @@
     {
       id: "a8f-01", o: "a8f", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes quality in a business sense?",
-      options: ["Using the most expensive materials", "Offering the widest choice of features", "Consistently meeting what customers require", "Charging a price above rivals' prices"],
+      options: ["Using the most expensive materials", "Offering the widest choice of features", "Meeting customers' needs consistently", "Charging a price above rivals' prices"],
       answer: 2,
       wrong: { 0: "Costly materials do not make a product fit for its purpose.", 1: "More features do not help if they are not what customers need.", 3: "Price is a separate decision from quality." },
       why: "Quality means fitness for purpose: consistently meeting customers' requirements, whatever the price level.",
@@ -769,7 +769,7 @@
     {
       id: "a8f-03", o: "a8f", type: "mc", marks: 2, diff: 2,
       stem: "Kestrel Couriers' customer survey shows that its prices match its rivals', but parcels often arrive late and complaints take weeks to answer. It is losing contracts. Which activities should Kestrel improve first?",
-      options: ["Brand advertising and sponsorship", "Product research and development", "Cost control and procurement", "Delivery reliability and complaint handling"],
+      options: ["Brand advertising and sponsorship", "Product research and development", "Cost control and procurement", "On-time delivery and complaint handling"],
       answer: 3,
       wrong: { 0: "Advertising will not keep customers if the service still fails.", 1: "The problem is how the existing service is delivered, not a lack of new products.", 2: "Its prices already match rivals', so cost is not the weakness shown." },
       why: "The survey points to weak operations and customer service; fixing late deliveries and slow complaint handling addresses why customers are leaving.",

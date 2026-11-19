@@ -130,6 +130,43 @@
         "Calling education a public good: people can be excluded from it, so it is a merit good.",
         "Thinking voluntary bodies cannot trade: many run shops or sell services to fund their cause."
       ]
+    },
+    a1e: {
+      points: [
+        "Every organisation shares the common features (goals, people, control, a boundary), but organisations **differ** in their **ownership**, **control**, **size**, **legal form**, **profit orientation**, **sector**, **funding** and **activity**. Knowing these differences explains why two organisations doing similar work can behave very differently.",
+        "**Ownership**: an organisation may be owned privately (by one person, partners, shareholders or members) or publicly (by the state). The owners have the final claim on any surplus and, in a business, carry the main financial risk.",
+        "**Control**: owners may run the organisation themselves (most sole traders, small partnerships, family companies) or appoint others to run it for them (directors of a large company, a committee elected by members, managers answerable to ministers or councillors). When owners and managers are different people, **ownership and control are separated**.",
+        "**Legal form** (UK-style terms, as BT uses): a **sole trader** is one owner whose business is not a separate legal person, so the owner has **unlimited liability** for its debts; it is cheap and simple to set up, the owner keeps all profit and every decision, but finance is limited to what one person can raise.",
+        "A **partnership** is two or more people in business together with a view to profit. Partners share control and profit as their agreement says and, in an ordinary partnership, each is normally liable **without limit** for the firm's debts. Some countries also allow a **limited liability partnership (LLP)**, which is a separate legal person.",
+        "A **limited company** is **incorporated**: it is a **separate legal person** that owns property, makes contracts and is liable for its own debts, and it continues when its shareholders change (**perpetual succession**). Shareholders' liability is limited to what they paid, or still owe, on their shares. In return it must register, keep records, publish accounts and follow company law. A **private** company (Ltd) may not offer shares to the general public; a **public** company (plc) may.",
+        "**Size** is measured by number of employees, turnover, value of assets or market share, and the measures can disagree. Definitions vary by country; under the EU's definition, for example, a small or medium-sized enterprise (SME) has fewer than 250 staff. Larger organisations gain economies of scale but need more formal structure and procedures.",
+        "**Profit orientation and sector**: commercial bodies seek profit for their owners; not-for-profit bodies use any surplus for their purpose. By ownership, organisations sit in the private, public or voluntary sector. By **activity**, they work in the **primary** sector (extracting or growing natural resources), the **secondary** sector (manufacturing and construction) or the **tertiary** sector (services).",
+        "**Funding** follows legal form and sector: sole traders and partners use their own capital, bank loans and retained profit; companies add **share capital**, and a plc can raise it from the public through a stock exchange; public bodies rely on **taxation**, government borrowing and charges; charities on **donations, grants, legacies** and trading; cooperatives on members' shares and surpluses."
+      ],
+      terms: [
+        { t: "Sole trader", d: "A business owned by one person who is personally liable, without limit, for all its debts." },
+        { t: "Partnership", d: "Two or more people carrying on a business together with a view to profit, sharing its control, profits and (normally) its debts." },
+        { t: "Separate legal personality", d: "The status of an incorporated body, such as a company, which exists in law apart from its owners." },
+        { t: "Unlimited liability", d: "The owner's personal duty to pay all the debts of the business, from personal assets if needed." },
+        { t: "Perpetual succession", d: "The rule that a company continues to exist whatever changes happen among its shareholders." },
+        { t: "Primary, secondary, tertiary", d: "The sectors of economic activity: extracting or growing resources, making goods, and providing services." }
+      ],
+      example: {
+        scenario: "In one street there is a florist owned and run by Nell alone, an architects' practice run by three partners, and Brightwater Ltd, a drinks maker owned by 40 shareholders and run by a board of directors.",
+        steps: [
+          "Ownership and control: Nell and the partners own and run their businesses; Brightwater's shareholders appoint directors, so ownership and control begin to separate.",
+          "Liability: Nell and the partners risk their personal assets; Brightwater's shareholders can lose only what they invested in shares.",
+          "Funding: Nell relies on savings and a bank loan; the partners on their capital; Brightwater can issue shares, though as a private company not to the general public.",
+          "Activity: the florist and the architects are in the tertiary sector; Brightwater manufactures, so it is in the secondary sector."
+        ],
+        answer: "All three are private sector, profit-seeking organisations, yet they differ in legal form, liability, control and funding."
+      },
+      traps: [
+        "Thinking a sole trader works alone: 'sole' refers to ownership; a sole trader may employ many staff.",
+        "Thinking limited liability limits what the company owes: the company owes its debts in full; it is the shareholders' liability that is limited.",
+        "Thinking every partnership gives limited liability: partners in an ordinary partnership are normally liable without limit; only special forms such as an LLP differ.",
+        "Measuring size by staff numbers alone: a business with few staff may have a very large turnover or asset base."
+      ]
     }
   },
   questions: [
@@ -719,6 +756,142 @@
       wrong: { 0: "Sector depends on ownership and control; the charity stays independent and in the voluntary sector.", 2: "Many charities run shops and sell services to fund their cause.", 3: "Many public bodies charge fees, for example for parking or leisure." },
       why: "Sector is decided by who owns and controls the organisation, not by who pays it. Private firms often deliver public services under contract, for example through contracting out or public-private partnerships.",
       rev: ["solve", "fact"]
+    },
+    // a1e: how business organisations differ
+    {
+      id: "a1e-01", o: "a1e", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is a feature of a limited company but not of a sole trader?",
+      options: ["The owner may take on paid employees to help", "The business can borrow money from a bank", "The business is a legal person in its own right", "The business may trade under a name it chooses"],
+      answer: 2,
+      wrong: { 0: "Sole traders can employ staff; 'sole' refers to ownership, not to the size of the workforce.", 1: "Sole traders often borrow from banks, though they are personally liable for the loan.", 3: "A sole trader may trade under a business name other than their own." },
+      why: "Incorporation creates a separate legal person that owns assets, makes contracts and owes its own debts. A sole trader's business has no legal existence apart from its owner.",
+      rev: []
+    },
+    {
+      id: "a1e-02", o: "a1e", type: "mc", marks: 1, diff: 1,
+      stem: "Hollis runs a bicycle repair shop as a sole trader. The shop cannot pay a supplier's bill of $8,000. What is the position?",
+      options: ["Hollis is personally liable and may have to use his own assets", "Hollis's liability is limited to the capital he put into the shop", "The supplier can claim only against the shop's stock and tools", "The debt lapses because the shop is a legal person in its own right"],
+      answer: 0,
+      wrong: { 1: "Limited liability protects company shareholders, not sole traders.", 2: "The owner and the business are one legal person, so the claim is not limited to business assets.", 3: "A sole trader's business is not a separate legal person, and debts do not lapse." },
+      why: "A sole trader has unlimited liability: the law does not separate owner and business, so business debts can be recovered from the owner's personal assets, such as savings or a home.",
+      rev: []
+    },
+    {
+      id: "a1e-03", o: "a1e", type: "mc", marks: 2, diff: 2,
+      stem: "Which statement about the liability of shareholders in a limited company is correct?",
+      options: [
+        "The company's own liability for its debts is limited to its share capital",
+        "Shareholders are liable for company debts in proportion to their shares",
+        "Shareholders become liable for all debts if the company is wound up",
+        "Shareholders can lose at most what they paid or agreed to pay for shares"
+      ],
+      answer: 3,
+      wrong: { 0: "The company itself owes its debts in full; it is the members' liability that is limited.", 1: "Shareholders do not share the company's debts at all beyond their share capital.", 2: "Winding up does not remove limited liability; shareholders lose their investment and any amount unpaid on their shares." },
+      why: "The company, a separate legal person, is liable for its own debts without limit. A shareholder's risk is limited to the amount paid, or still owed, on their shares.",
+      rev: []
+    },
+    {
+      id: "a1e-04", o: "a1e", type: "mc", marks: 1, diff: 2,
+      stem: "In which organisation are ownership and control most likely to be separated?",
+      options: ["A partnership of four local solicitors", "A listed company with thousands of shareholders", "A hairdresser run by its sole owner", "A family company whose two owners are its directors"],
+      answer: 1,
+      wrong: { 0: "Partners usually both own and manage their firm.", 2: "A sole trader owns and runs the business personally.", 3: "The owners are also the directors, so they control the company themselves." },
+      why: "In a large listed company ownership is spread among many shareholders, who appoint professional directors to run it. Ownership and control are separated, which creates an agency relationship.",
+      rev: []
+    },
+    {
+      id: "a1e-05", o: "a1e", type: "mc", marks: 2, diff: 2,
+      stem: "Dovecote Ltd, a private limited company, wants to raise a large sum by selling new shares to the general public through a stock exchange. Under UK-style company law, what must it do first?",
+      options: ["Re-register as a public limited company", "Convert into a limited liability partnership", "Obtain the approval of its main bank lender", "Become a cooperative owned by its customers"],
+      answer: 0,
+      wrong: { 1: "An LLP has members, not shares, so conversion would not let it sell shares.", 2: "A lender's approval does not lift the legal bar on private companies offering shares to the public.", 3: "A cooperative is funded by its members, not by selling shares to the general public." },
+      why: "Under UK-style company law a private company may not offer its shares to the public. To raise equity from the public it must become a public limited company (plc) and meet the stricter rules that apply to it.",
+      rev: []
+    },
+    {
+      id: "a1e-06", o: "a1e", type: "mc", marks: 1, diff: 1,
+      stem: "A company grows wheat and sells it to flour mills. In which sector of economic activity does the company work?",
+      options: ["Secondary", "Tertiary", "Voluntary", "Primary"],
+      answer: 3,
+      wrong: { 0: "The secondary sector processes and manufactures, as the flour mills do.", 1: "The tertiary sector provides services.", 2: "The voluntary sector is a sector of ownership (charities and NGOs), not of economic activity." },
+      why: "The primary sector extracts or grows natural resources: farming, fishing, forestry and mining. Manufacturing is secondary and services are tertiary.",
+      rev: []
+    },
+    {
+      id: "a1e-07", o: "a1e", type: "mc", marks: 2, diff: 3,
+      stem: "Ferro and Adeyemi run a design studio as an ordinary partnership, not a limited liability partnership. Under UK-style law, which statement is correct?",
+      options: [
+        "The partners must share profits in proportion to the hours each works",
+        "Each partner's liability is limited to the capital they put in",
+        "Each partner can be liable for the firm's debts without limit",
+        "The studio must file audited accounts on a public register"
+      ],
+      answer: 2,
+      wrong: { 0: "The partnership agreement sets the profit share; with no agreement, profits are usually shared equally.", 1: "Limited liability is a feature of companies and LLPs, not of an ordinary partnership.", 3: "Public filing of accounts is a duty of companies and LLPs, not of ordinary partnerships." },
+      why: "Partners in an ordinary partnership normally have unlimited liability: each can be made to pay the firm's debts from personal assets. They share control and profits as agreed and face fewer formalities than a company.",
+      rev: []
+    },
+    {
+      id: "a1e-08", o: "a1e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are advantages of trading as a sole trader rather than as a limited company?",
+      options: [
+        "Few formalities and low cost to start trading",
+        "Liability limited to the capital invested",
+        "Easier access to large sums from investors",
+        "The owner keeps all profit and full control",
+        "The business carries on after the owner dies"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Sole traders have unlimited liability.", 2: "Companies find it easier to raise large sums, because they can issue shares.", 4: "A sole trader's business has no perpetual succession; a company continues when its owners change." },
+      why: "A sole trader can start with very few legal formalities and keeps every decision and all the profit. The price is unlimited liability and a narrow base for finance.",
+      rev: []
+    },
+    {
+      id: "a1e-09", o: "a1e", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are common measures of the size of an organisation?",
+      options: ["Number of employees", "Annual turnover", "Legal form", "Profit orientation", "Sector of ownership"],
+      answer: [0, 1],
+      wrong: { 2: "Legal form describes how it is organised in law; a large firm can be a partnership and a small one a company.", 3: "Whether it seeks profit says nothing about how big it is.", 4: "Public, private or voluntary ownership is not a measure of size." },
+      why: "Size is usually measured by headcount, turnover, assets or market share. The measures can give different pictures: a trading firm may have a high turnover and few staff.",
+      rev: []
+    },
+    {
+      id: "a1e-10", o: "a1e", type: "mr", marks: 2, diff: 3,
+      stem: "Calder Community Energy is a cooperative owned by 900 local members, each with one vote. Riverside Wind plc is owned by shareholders whose votes follow the number of shares they hold. Which THREE statements correctly describe differences between them?",
+      options: [
+        "Riverside is in the public sector because the public may buy its shares",
+        "Control of Calder is shared equally among members, whatever their stake",
+        "Calder cannot trade, because it is not a profit-seeking body",
+        "Riverside's largest shareholders can cast more votes than small ones",
+        "Calder's surplus is likely to go back to its members or community",
+        "Only Riverside can be a legal person separate from its owners"
+      ],
+      answer: [1, 3, 4],
+      wrong: { 0: "A plc is privately owned; 'public' refers to who may buy its shares.", 2: "Cooperatives trade; what differs is how they use any surplus.", 5: "Cooperatives can also be incorporated with limited liability in many countries." },
+      why: "A cooperative is controlled one member, one vote and uses its surplus for members or its purpose. In a company votes follow shareholdings and profit goes to shareholders. Both are private sector bodies and both trade.",
+      rev: []
+    },
+    {
+      id: "a1e-11", o: "a1e", type: "match", marks: 2, diff: 2,
+      stem: "Match each business to its legal form.",
+      rows: [
+        "Kestrel's owners can lose no more than the amount due on their shares",
+        "Ama owns a cleaning firm, employs six staff and is liable for all its debts",
+        "Three vets share the profits and debts of their practice under an agreement"
+      ],
+      cols: ["Sole trader", "Partnership", "Limited company"],
+      answer: [2, 0, 1],
+      why: "Limited liability for shareholders marks a limited company. One owner with unlimited liability is a sole trader, however many staff she employs. Two or more people sharing profits and debts in business together form a partnership.",
+      rev: []
+    },
+    {
+      id: "a1e-12", o: "a1e", type: "match", marks: 1, diff: 1,
+      stem: "Match each source of finance to the type of organisation that most typically relies on it.",
+      rows: ["Donations and legacies", "Issuing shares to investors", "Taxation"],
+      cols: ["Public sector body", "Charity", "Limited company"],
+      answer: [1, 2, 0],
+      why: "Charities rely heavily on gifts, grants and legacies; companies raise equity by issuing shares; public sector bodies are funded mainly through taxation.",
+      rev: []
     }
   ],
   mtq: [
