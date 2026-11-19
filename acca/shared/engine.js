@@ -151,7 +151,12 @@
     if (q.type === 'match') {
       const t = document.createElement('div');
       t.className = 'ac-match';
-      q.rows.forEach((row, r) => {
+      // Rows are shown in an order of their own, the same every time for a question (from its id), so the order
+      // they were written in (often the order of the columns) never gives the answer away
+      let h = 2166136261; for (const ch of String(q.id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+      let rowOrder = shuffle(q.rows.map((_, i) => i), rng(h));
+      if (rowOrder.every((r, k) => q.answer[r] === k)) rowOrder = rowOrder.slice(1).concat(rowOrder[0]);
+      rowOrder.map(r => [q.rows[r], r]).forEach(([row, r]) => {
         const id = `m-${q.id}-${r}`.replace(/[^a-zA-Z0-9-]/g, '');
         const line = document.createElement('div'); line.className = 'ac-mrow';
         line.innerHTML = `<label for="${id}">${esc(row)}</label><select id="${id}" data-r="${r}"><option value="">Choose…</option>${q.cols.map((c, k) => `<option value="${k}">${esc(c)}</option>`).join('')}</select>`;
@@ -165,8 +170,8 @@
         lock: () => { locked = true; t.querySelectorAll('select').forEach(s => { s.disabled = true; }); },
         show() {
           locked = true;
-          t.querySelectorAll('.ac-mrow').forEach((line, r) => {
-            const s = line.querySelector('select'); s.disabled = true;
+          t.querySelectorAll('.ac-mrow').forEach(line => {
+            const s = line.querySelector('select'), r = Number(s.dataset.r); s.disabled = true;
             const ok = resp[r] === q.answer[r];
             line.classList.add(ok ? 'right' : 'wrong');
             if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + q.cols[q.answer[r]]; line.appendChild(k); }

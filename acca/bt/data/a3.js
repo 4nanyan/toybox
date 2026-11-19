@@ -493,10 +493,10 @@
       id: "a3c-11", o: "a3c", type: "match", marks: 2, diff: 2,
       stem: "Match each situation to the term that best describes it.",
       rows: ["Given full notice because the depot where he worked has closed for good", "Dismissed on the spot for a minor error, and claims the month's notice pay his contract promised", "Resigns after being demoted with no contractual right to do so", "Given full notice, but the real reason for dismissal was joining a trade union"],
-      cols: ["Redundancy", "Wrongful dismissal", "Constructive dismissal", "Unfair dismissal"],
-      answer: [0, 1, 2, 3],
+      cols: ["Unfair dismissal", "Redundancy", "Constructive dismissal", "Wrongful dismissal"],
+      answer: [1, 3, 2, 0],
       why: "Closing a workplace is redundancy; a claim for notice pay withheld without gross misconduct is wrongful dismissal (breach of contract); resigning after a serious breach is constructive; union membership makes a dismissal automatically unfair.",
-      rev: ["fact"]
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-12", o: "a3c", type: "match", marks: 1, diff: 3,

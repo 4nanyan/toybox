@@ -538,6 +538,18 @@ is used only once a second session has solved it blind (`solve`) and a third has
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.
 
+**Phase 1, live 2026-11-19.** Area A: 32 lessons, 384 questions (260 multiple choice, 79 multiple response, 54
+matching, 16 number entry) and 8 multi-task questions, written by five sessions; solved blind by two others (409 of
+409 items agreed with their keys); checked for facts, wording and giveaways by two more (about 40 items reworded,
+one key changed after a match could be read two ways; the 27 edited items solved blind again, all agreed). Every
+item is stamped and live; ids are in `acca/tools/ids.lock`. Matching rows are shown in an order of their own per
+question, so the order they were written in never gives the answer away. Tests (headless Chromium, Linux): the BT
+page, a lesson, a wrong and right answers, an outcome learnt and in the review, mixed practice, a mini mock answered
+with the keys (100%), a reload that resumes it, the time running out (submitted), no request outside the site, no
+page errors; `test_score.js` 22/22, `check_bt.js` 0 errors. Not tested: a real phone, Safari/iOS, Firefox, the
+backup link carrying ACCA progress, a screen reader; the level against the real exam is not known (ACCA's own
+specimen exam is the check).
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
