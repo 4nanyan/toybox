@@ -291,7 +291,7 @@
       answer: 1,
       wrong: { 0: "The auditor reports on the financial statements; it does not prepare them.", 2: "Shareholders receive the financial statements and appoint the auditor, but do not prepare them." },
       why: "Company law places the duty to prepare financial statements giving a true and fair view on the directors, even when they use accountants to do the work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 1, diff: 1,
@@ -300,7 +300,7 @@
       answer: 0,
       wrong: { 1: "An audit gives reasonable, not absolute, assurance; small errors may remain.", 2: "An audit looks at the financial statements already prepared, not at forecasts." },
       why: "The auditor's report states whether, in the auditor's opinion, the financial statements give a true and fair view under the applicable framework.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-03", o: "c3a", type: "mr", marks: 1, diff: 1,
@@ -309,7 +309,7 @@
       answer: [0, 1],
       wrong: { 2: "Accounting records cover the company's transactions, not the directors' private affairs." },
       why: "Adequate records show and explain the company's transactions, disclose its financial position with reasonable accuracy at any time and allow the financial statements to be prepared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-04", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The auditor reports to the shareholders. Audit gives reasonable, not absolute, assurance. Responsibility for the accounts stays with the directors. Filed accounts and the report filed with them are a public record.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
       answer: 0,
       wrong: { 1: "Appointing auditors does not move the legal duty away from the company and its directors.", 2: "The auditors' qualifications do not change who carries the duty.", 3: "A bookkeeper may do the work, but the directors remain responsible." },
       why: "The duty to keep adequate accounting records falls on the company and its directors. Auditors examine the records to form an opinion; they do not take over the duty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-06", o: "c3a", type: "mc", marks: 1, diff: 1,
@@ -341,7 +341,7 @@
       answer: 2,
       wrong: { 0: "Filing makes accounts public, not only available to the tax authority.", 1: "Shareholders receive the accounts directly, but filing opens them to everyone." },
       why: "Filing puts the accounts on a public record, so suppliers, lenders, customers, competitors and the public can all inspect them. This is the price of limited liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-07", o: "c3a", type: "mc", marks: 1, diff: 2,
@@ -350,7 +350,7 @@
       answer: 0,
       wrong: { 1: "Publishing accounts has nothing to do with price setting.", 2: "Competitors may read the accounts, but that is a side effect, not the aim." },
       why: "Owners of a limited company are not liable for its debts, so creditors and others dealing with it depend on published information to judge the risk. Disclosure is the trade-off for limited liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-08", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: [1, 3],
       wrong: { 0: "Auditors never take over as directors because of late filing.", 2: "Late filing brings penalties, not tax relief.", 4: "Late filing is punished through the company and its officers; shareholders' limited liability is unaffected." },
       why: "Late filing commonly attracts penalties on the company, and persistent failure to meet filing duties can lead to the directors being fined or disqualified, and the company being struck off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: 0,
       wrong: { 1: "Statutory audit and public filing are duties of companies, not usually of sole traders.", 2: "Statement 2 is wrong: sole traders do not usually file audited accounts.", 3: "Statement 1 is right: the tax authority needs records to check the trader's tax." },
       why: "Unincorporated businesses still need records to work out and support their tax, but they do not usually face a statutory audit or public filing, which go with limited liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-10", o: "c3a", type: "match", marks: 1, diff: 1,
@@ -383,7 +383,7 @@
       cols: ["Shareholders", "Directors", "External auditor"],
       answer: [1, 2, 0],
       why: "Directors prepare the financial statements; the external auditor reports on them; shareholders normally appoint the auditor, usually by vote at a general meeting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-11", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -397,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Auditors do not prepare the accounts; that remains the directors' duty.", 1: "Changing filed accounts is a different matter from the auditor's opinion.", 2: "That is an unmodified, or clean, opinion." },
       why: "An opinion is modified when the auditor concludes there is a material misstatement or cannot obtain enough evidence, so cannot give a clean true and fair opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-12", o: "c3a", type: "mc", marks: 1, diff: 1,
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "An audit seeks reasonable assurance that the accounts are free of material misstatement; it cannot find every fraud." },
       why: "The audit's purpose is an opinion on the financial statements. Auditors consider the risk of material misstatement from fraud, but preventing and detecting fraud is management's responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-13", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 0,
       wrong: { 1: "Tax authorities rely on the records to check what is due.", 2: "Records must show the financial position with reasonable accuracy at any time.", 3: "Records are the basis for preparing the financial statements." },
       why: "Records exist to explain transactions, show the financial position, support the financial statements and allow checking by tax authorities and others. Dividends are decided by directors and shareholders, not fixed by the records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 1, diff: 2,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 2: "Records must be kept after the year ends so they can be checked later.", 1: "The period is set by law, not by the auditor." },
       why: "The law sets a minimum period for keeping records, which differs by country and type of company, so that tax authorities and others can check past years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-15", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Failing to keep records is commonly an offence by the officers in default, leaves the auditor without evidence and exposes the company to tax penalties. It does not remove the shareholders' limited liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3c: self-regulation through reporting standards and their monitoring
@@ -449,7 +449,7 @@
       answer: 0,
       wrong: { 2: "Tax authorities set tax rules, not reporting standards.", 1: "Stock exchanges may require IFRS but do not write them." },
       why: "The International Accounting Standards Board, overseen by the IFRS Foundation, develops and issues IFRS through a public due process.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 1, diff: 1,
@@ -458,7 +458,7 @@
       answer: 1,
       wrong: { 0: "Estimates and judgement remain under every set of standards.", 2: "Standards set the rules; audit still checks that they were followed." },
       why: "By narrowing the choice of methods, standards make accounts more consistent, comparable and reliable, and harder to manipulate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-03", o: "c3c", type: "mr", marks: 1, diff: 1,
@@ -467,7 +467,7 @@
       answer: [0, 2],
       wrong: { 1: "Tax rates are set by governments, not professional bodies." },
       why: "Self-regulation works through entry exams, an ethical code, CPD, licensing for public practice, monitoring and disciplinary action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-04", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "IFRS gain force through national adoption. The IASB is an independent private-sector body. Exposure drafts are part of due process. Standards still need estimates and judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-05", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: 2,
       wrong: { 0: "An auditor's report gives an opinion on one company's accounts.", 1: "A practising certificate licenses an individual to work in public practice.", 3: "Filed accounts are a company's published financial statements." },
       why: "Due process includes publishing an exposure draft, the proposed standard, so that users, preparers, auditors and regulators can comment before it is finalised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-06", o: "c3c", type: "mc", marks: 1, diff: 2,
@@ -494,7 +494,7 @@
       answer: 1,
       wrong: { 0: "Standards leave room for estimates and judgement, which can be stretched." },
       why: "Standards narrow the choices and make manipulation harder, but estimates (useful lives, provisions, allowances) still need judgement, so some room for bias remains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-07", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 3,
       wrong: { 0: "Enforcement bodies apply standards; they do not rewrite them for one company.", 1: "Preparing the accounts stays the directors' duty.", 2: "An enforcement body does not appoint a company's directors." },
       why: "Enforcement bodies review published accounts for compliance and can require a company to explain, correct and restate them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-08", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
       answer: 3,
       wrong: { 0: "Audit regulators inspect audit firms; the IASB writes IFRS.", 1: "IFRS have force only where a country, regulator or exchange adopts them.", 2: "Both statements are wrong." },
       why: "IFRS are written by the IASB, an independent standard setter, and apply only where national law, regulators or exchanges require them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-09", o: "c3c", type: "match", marks: 1, diff: 1,
@@ -526,7 +526,7 @@
       cols: ["Reviews published accounts for compliance", "Issues reporting standards", "Disciplines its members"],
       answer: [1, 0, 2],
       why: "The IASB issues IFRS; enforcement bodies review companies' published accounts; professional bodies set ethical rules for their members and discipline breaches.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-10", o: "c3c", type: "mc", marks: 1, diff: 2,
@@ -535,7 +535,7 @@
       answer: 0,
       wrong: { 1: "Accruals accounting is a basis that standards require, not a way of flattering results.", 2: "Prudence leans towards caution, so it does not flatter results." },
       why: "Creative accounting is choosing or stretching methods to flatter results. Standards narrow the permitted choices and so limit it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-11", o: "c3c", type: "mr", marks: 2, diff: 3,
@@ -550,7 +550,7 @@
       answer: [1, 3],
       wrong: { 0: "CPD is a strength of self-regulation.", 2: "Entry exams protect the public and are a strength.", 4: "A common ethical code is a strength." },
       why: "Critics argue that a profession judging itself may protect its members and reputation rather than the public, which is why independent oversight of professional bodies and auditors has grown.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
       answer: 2,
       wrong: { 0: "Entry exams are a core part of self-regulation.", 1: "Professional bodies monitor members who hold practising certificates.", 3: "Professional bodies discipline members who break their rules." },
       why: "A professional body regulates its members. Companies' accounts are approved by their directors, reported on by auditors and reviewed by enforcement bodies, not approved by the professional body.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-13", o: "c3c", type: "mc", marks: 1, diff: 2,
@@ -573,7 +573,7 @@
       answer: 2,
       wrong: { 0: "Consultation shapes the standard; it does not make it optional.", 1: "Consultation has nothing to do with the scope of audit work." },
       why: "Due process lets users, preparers, auditors and regulators test proposals, which makes standards more practical and gives them legitimacy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -587,7 +587,7 @@
       answer: 1,
       wrong: { 0: "IFRS are not law in themselves; the IASB is a private-sector body.", 2: "Having an audit does not make IFRS compulsory.", 3: "IFRS are written mainly for profit-making entities, especially listed ones." },
       why: "IFRS gain force only where national law, regulators or stock exchanges adopt them, often for listed groups; other companies may use national standards or IFRS for SMEs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-15", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -596,7 +596,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Enforcement reviews of accounts, audit inspections and professional discipline are all ways compliance is monitored and enforced. A marketing plan is not financial reporting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3d: when fraud is likely, its types and effects
@@ -607,7 +607,7 @@
       answer: 0,
       wrong: { 1: "Pressure is the need or motive, such as debts or targets.", 2: "Opportunity comes from weak controls that allow the fraud." },
       why: "Rationalisation is how the fraudster justifies the act to themselves, for example by believing they are owed the money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-02", o: "c3d", type: "mc", marks: 1, diff: 1,
@@ -616,7 +616,7 @@
       answer: 1,
       wrong: { 0: "Fraud may involve inventory, other assets or false records.", 2: "Staff at any level, or outsiders, can commit fraud." },
       why: "An error is an unintentional mistake; fraud is deliberate deception to gain or to cause a loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
       answer: 1,
       wrong: { 0: "Payroll fraud involves wages, such as ghost employees.", 2: "False invoicing uses invoices for goods or services never received.", 3: "Window dressing makes the year-end position look better, not stealing receipts." },
       why: "Teeming and lading steals customer receipts and hides the shortfall by applying later receipts to earlier accounts, so the gap keeps moving.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-04", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -634,7 +634,7 @@
       cols: ["Pressure", "Opportunity", "Rationalisation"],
       answer: [0, 1, 2, 0],
       why: "Debts and target-linked bonuses create pressure; unchecked cash is opportunity; telling oneself it is normal is rationalisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-05", o: "c3d", type: "mr", marks: 1, diff: 1,
@@ -643,7 +643,7 @@
       answer: [1, 2],
       wrong: { 0: "Wanting training is normal and gives no sign of fraud." },
       why: "Avoiding leave lets a fraudster keep covering a fraud; spending far beyond known income may be funded by fraud. Both are classic red flags.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-06", o: "c3d", type: "mc", marks: 1, diff: 1,
@@ -652,7 +652,7 @@
       answer: 0,
       wrong: { 1: "A fictitious supplier is set up to be paid for false purchase invoices.", 2: "A dormant account is one with no recent activity." },
       why: "A ghost employee is a person who does not exist, or has left, kept on the payroll so that the fraudster receives the pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-07", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: 3,
       wrong: { 0: "Combining ordering and payment lets one person create and pay false purchases.", 1: "Unreviewed exceptions let unusual items pass unseen.", 2: "Shared passwords mean actions cannot be traced to one person." },
       why: "An independent bank reconciliation is a control that cuts opportunity. The other options are weaknesses that create it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: fraud can involve collusion between staff or with outsiders.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is right: misstating results deliberately is false accounting." },
       why: "Fraud is often committed by several people in collusion. Deliberately overstating profit, for whatever reason, is false accounting even if no asset is taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-09", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: [1, 3],
       wrong: { 0: "Fraud losses do not change the tax rate.", 2: "Fraud usually lowers morale and trust.", 4: "A fraud makes the audit more, not less, important." },
       why: "Besides direct losses, fraud damages trust in the company and distorts the information managers use, leading to poor decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-10", o: "c3d", type: "mc", marks: 1, diff: 2,
@@ -699,7 +699,7 @@
       answer: 0,
       wrong: { 1: "Segregation relies on one person checking another; if they act together the check fails." },
       why: "Segregation of duties stops one person acting alone. When the people whose duties are split work together, the control can be bypassed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-11", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
       cols: ["Theft of inventory", "False accounting", "False invoicing"],
       answer: [2, 1, 0],
       why: "Paying invoices for goods never received is false invoicing; booking sales early misstates the accounts; taking stock is theft of an asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-12", o: "c3d", type: "mc", marks: 1, diff: 2,
@@ -717,7 +717,7 @@
       answer: 0,
       wrong: { 1: "Petty cash theft is small and usually by staff with access to cash.", 2: "Padding hours is a payroll fraud by those paid by the hour or their supervisors." },
       why: "Management fraud typically means misstating the financial statements, overstating profit or hiding liabilities, to meet targets, earn bonuses or satisfy lenders and investors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 3,
@@ -731,7 +731,7 @@
       answer: 2,
       wrong: { 0: "The hotel has little control over his personal debts.", 1: "Explaining pay may not change what he believes.", 3: "Motive is pressure; a promise of a bonus may not remove it and could add pressure." },
       why: "Of the three sides, opportunity is the one an organisation controls directly, through segregation of duties, authorisation and review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-14", o: "c3d", type: "mc", marks: 1, diff: 1,
@@ -740,7 +740,7 @@
       answer: 0,
       wrong: { 1: "Frauds on wages are payroll frauds.", 2: "Frauds on purchases involve false or inflated supplier invoices." },
       why: "Teeming and lading steals customer receipts and hides the theft by applying later receipts to earlier customers' accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-15", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Unexplained losses, unsupported journals and a manager guarding one relationship are red flags. Timely, reviewed reconciliations are a sign of good control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3g: managers' part in preventing and detecting fraud; clients' money
@@ -760,7 +760,7 @@
       answer: 1,
       wrong: { 0: "Auditors consider fraud only as far as it could materially misstate the accounts.", 2: "Shareholders appoint directors to run the company and protect its assets." },
       why: "Those who run the company are responsible for safeguarding its assets, so they must set up controls to prevent and detect fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-02", o: "c3g", type: "mr", marks: 1, diff: 1,
@@ -769,7 +769,7 @@
       answer: [0, 2],
       wrong: { 1: "Reviewing an exception report finds problems after they happen: it detects." },
       why: "Segregation and authorisation stop a fraud being carried out in the first place. Reviewing reports afterwards is a detective control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-03", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -778,7 +778,7 @@
       cols: ["Prevention", "Detection"],
       answer: [0, 1, 0, 1],
       why: "Physical security and recruitment checks stop fraud happening; surprise counts and independent reviews find fraud that has happened.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-04", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -792,7 +792,7 @@
       answer: 3,
       wrong: { 0: "Clients' money must never be used for the firm's own purposes, even briefly.", 1: "Mixing client money with the firm's own breaks the rule of separation.", 2: "The money may be used only as the client instructs." },
       why: "Clients' money is kept in a separate client account and used only for the client's purpose, so it is safe from misuse and from the firm's creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-05", o: "c3g", type: "mc", marks: 1, diff: 2,
@@ -801,7 +801,7 @@
       answer: 0,
       wrong: { 2: "Client money is held for the client's benefit, not the firm's.", 1: "Clients are entitled to know how their money is held." },
       why: "Kept separately, the money is clearly the clients' and is protected if the firm becomes insolvent; separation also makes misuse harder and keeps trust.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-06", o: "c3g", type: "mc", marks: 1, diff: 1,
@@ -810,7 +810,7 @@
       answer: 1,
       wrong: { 0: "Audit is an independent check on the accounts; it does not take over management's duties." },
       why: "Responsibility for preventing and detecting fraud stays with directors and managers whether or not the company is audited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-07", o: "c3g", type: "mr", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
       answer: [1, 3],
       wrong: { 0: "References screen people before they join: a preventive control.", 2: "Locks stop access: a preventive control.", 4: "A code of conduct sets expectations: it mainly deters." },
       why: "Whistleblowers often reveal frauds controls miss, and analytics can flag duplicate, unusual or round-sum payments for investigation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-08", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: closing the gap is part of the response.", 1: "Statement 1 is also correct: investigation is the core of the plan.", 3: "Both statements describe a response plan." },
       why: "A response plan covers who investigates, how evidence is kept, recovery of losses, disciplinary and legal steps, and improving the controls that failed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-09", o: "c3g", type: "mc", marks: 1, diff: 2,
@@ -843,7 +843,7 @@
       answer: 1,
       wrong: { 0: "Rotation usually means staff learn more tasks, not fewer.", 2: "Rotation supports segregation of duties; it does not replace it." },
       why: "A fraud that must be covered up continually is likely to come to light when someone else takes over the job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-10", o: "c3g", type: "mc", marks: 2, diff: 3,
@@ -857,7 +857,7 @@
       answer: 1,
       wrong: { 0: "Training staff does not stop a senior manager overriding controls.", 2: "Auditors do not prepare accounts, and it would not curb override.", 3: "Removing a control makes the risk worse." },
       why: "Management override is best met by splitting senior authority (dual approval) and by oversight from independent directors, for example an audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-11", o: "c3g", type: "match", marks: 1, diff: 1,
@@ -866,7 +866,7 @@
       cols: ["Prevent", "Detect", "Assess"],
       answer: [2, 0, 1],
       why: "Finding where fraud could occur is assessment; splitting duties prevents fraud; analytics detect fraud that has happened.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-12", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -880,7 +880,7 @@
       answer: 0,
       wrong: { 1: "Separation is the central rule for clients' money.", 2: "Regular reconciliation shows the money is all there.", 3: "Money held for a client should be returned promptly." },
       why: "Clients' money is never used for the firm's own purposes, even temporarily; it is kept separate, recorded, reconciled and returned promptly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-13", o: "c3g", type: "mc", marks: 1, diff: 1,
@@ -889,7 +889,7 @@
       answer: 0,
       wrong: { 1: "Targets are set through performance management.", 2: "Whistleblowing may expose managers' wrongdoing; it does not protect them." },
       why: "A whistleblowing channel lets staff raise suspicions without fear of reprisal, and is one of the most common ways fraud is detected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-14", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Controls give reasonable assurance only, as collusion and override can defeat them. Culture reduces rationalisation; internal audit supports detection; a response includes fixing failed controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-15", o: "c3g", type: "mc", marks: 1, diff: 2,
@@ -907,7 +907,7 @@
       answer: 2,
       wrong: { 0: "Authorisation is limited by controls such as approval limits, not by culture.", 1: "Recording is a system matter, not one of culture." },
       why: "When leaders show honesty and act on wrongdoing, staff cannot easily tell themselves that fraud is normal or acceptable: culture works on the rationalisation side of the triangle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3i: money laundering
@@ -918,7 +918,7 @@
       answer: 2,
       wrong: { 0: "Layering comes after the cash is in the system, moving it to hide the trail.", 1: "Integration is the final stage, when funds return looking legitimate." },
       why: "Placement is getting the criminal proceeds into the financial system, often in small deposits to avoid attention.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-02", o: "c3i", type: "match", marks: 2, diff: 2,
@@ -927,7 +927,7 @@
       cols: ["Placement", "Layering", "Integration"],
       answer: [2, 1, 0],
       why: "Mixing cash with genuine takings places it in the system; routing it through shell companies layers it; buying a hotel integrates it into the lawful economy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-03", o: "c3i", type: "mc", marks: 1, diff: 1,
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "Reporting internally is the correct action, not an offence.", 2: "Checking identity is customer due diligence." },
       why: "Tipping off is disclosing something likely to prejudice an investigation, such as telling a client that a suspicion has been reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-04", o: "c3i", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 1,
       wrong: { 0: "Warning the client risks tipping off.", 2: "Resigning without reporting leaves her duty to report unmet.", 3: "The duty arises on suspicion; proof is not needed." },
       why: "Staff who know or suspect money laundering must report promptly to the firm's nominated officer, who decides whether to report to the authorities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-05", o: "c3i", type: "mr", marks: 1, diff: 1,
@@ -959,7 +959,7 @@
       answer: [1, 2],
       wrong: { 0: "Agreeing fees is part of engagement terms, not due diligence." },
       why: "Customer due diligence means identifying and verifying the client, identifying any beneficial owner, understanding the purpose of the relationship and monitoring it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-06", o: "c3i", type: "mc", marks: 1, diff: 1,
@@ -968,7 +968,7 @@
       answer: 1,
       wrong: { 0: "Those who help handle criminal property, fail to report or tip off can also commit offences." },
       why: "Anyone who conceals, arranges for, acquires or uses criminal property may be guilty, and people in regulated businesses can commit the failure to report and tipping off offences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-07", o: "c3i", type: "mr", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
       answer: [2, 4],
       wrong: { 0: "Prompt payment by transfer is normal behaviour.", 1: "A long relationship is normal; frequent changes of adviser would be a concern.", 3: "Good records are a sign of a well-run business." },
       why: "Transactions that do not fit the known business and unwillingness to be identified are classic red flags that call for enhanced checks and possibly a report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-08", o: "c3i", type: "mc", marks: 2, diff: 2,
@@ -992,7 +992,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: telling the client could be tipping off.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is right: that is the nominated officer's role." },
       why: "The nominated officer weighs internal reports and decides whether to report externally. Telling the client about a report may prejudice an investigation, which is tipping off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-09", o: "c3i", type: "mc", marks: 1, diff: 2,
@@ -1001,7 +1001,7 @@
       answer: 1,
       wrong: { 0: "Placement is the first entry of criminal cash into the system.", 2: "Layering is the chain of transactions that hides the source." },
       why: "Integration is the final stage: the funds come back into the economy as apparently legitimate assets or income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-10", o: "c3i", type: "match", marks: 2, diff: 3,
@@ -1010,7 +1010,7 @@
       cols: ["Laundering", "Failure to report", "Tipping off", "No offence"],
       answer: [1, 3, 0, 2],
       why: "Saying nothing about a suspicion at work is failure to report; helping hide criminal funds is laundering; warning the suspect is tipping off. Reporting to the authorities is what the law requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-11", o: "c3i", type: "mc", marks: 2, diff: 2,
@@ -1019,7 +1019,7 @@
       answer: 2,
       wrong: { 0: "Simplified checks are for low-risk clients.", 1: "Due diligence continues throughout every relationship.", 3: "Every client needs due diligence." },
       why: "People in prominent public roles, and those close to them, carry a higher risk of corruption, so firms apply enhanced checks, including on the source of funds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-12", o: "c3i", type: "mc", marks: 1, diff: 1,
@@ -1028,7 +1028,7 @@
       answer: 0,
       wrong: { 1: "Fee setting is not the purpose of anti-money laundering records.", 2: "These records serve investigators, not the client's tax claims." },
       why: "Keeping due diligence and transaction records for the period set by law gives investigators an audit trail to follow the money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-13", o: "c3i", type: "mc", marks: 1, diff: 1,
@@ -1037,7 +1037,7 @@
       answer: 1,
       wrong: { 0: "Layering is the second stage.", 2: "Integration is the third stage." },
       why: "The stages are placement, layering and integration. Rationalisation is a side of the fraud triangle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-14", o: "c3i", type: "match", marks: 2, diff: 2,
@@ -1046,7 +1046,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Clients are monitored throughout the relationship. Terrorist funds may be clean money put to criminal use. Reporting internally discharges an employee's duty. Criminal property covers any asset, not just cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-15", o: "c3i", type: "mc", marks: 2, diff: 3,
@@ -1060,7 +1060,7 @@
       answer: 2,
       wrong: { 0: "Payment of fees does not remove the duty to know the client.", 1: "Cash payments would raise the laundering risk further.", 3: "Warning the client could be tipping off." },
       why: "Due diligence requires identifying the beneficial owner. If Sefton cannot, it should not continue and should consider an internal report to its nominated officer.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1075,7 +1075,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "A receipt credited weeks late fits teeming and lading. Long service often brings less checking, not less risk. Never taking leave stops anyone else seeing the work. No review is opportunity in the fraud triangle.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-2", type: "mr", marks: 2, diff: 2,
@@ -1090,10 +1090,10 @@
           answer: [0, 3],
           wrong: { 1: "A pay rise works, if at all, on pressure, not on opportunity.", 2: "Preventing and detecting fraud is management's responsibility, not the auditor's.", 4: "Training in customer service does not change the control weakness." },
           why: "Opportunity comes from one person controlling the whole receipts cycle unchecked. Segregating banking from ledger work, and having the reconciliation done independently, removes it.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c3-02", area: "c", o: ["c3i"],
@@ -1106,7 +1106,7 @@
           cols: ["Placement", "Layering", "Integration"],
           answer: [0, 1, 2, 1],
           why: "Cash deposits place criminal money in the system; transfers between overseas companies layer it to hide the trail; using the returned funds to buy property integrates them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-02-2", type: "mr", marks: 2, diff: 2,
@@ -1122,10 +1122,10 @@
           answer: [0, 4],
           wrong: { 1: "Telling the client about a report could be tipping off.", 2: "Hiding the transfers could make Tavish part of the laundering.", 3: "The duty to report arises on suspicion; certainty is not needed.", 5: "Due diligence needs identity verified and the beneficial owners identified." },
           why: "Suspicion must be reported promptly to the nominated officer, and due diligence and transaction records must be kept so investigators can follow the money.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

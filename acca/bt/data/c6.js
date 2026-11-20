@@ -169,26 +169,26 @@
     // c6a: internal control, internal checks and why they matter
     {
       id: "c6a-01", o: "c6a", type: "mc", marks: 1, diff: 1,
-      stem: "Internal ________ is the arrangement by which one person's routine work is independently proved by, or complements, another person's work.\nWhich word correctly completes this sentence?",
+      stem: "Internal ________ is the routine arrangement in which one person's work is checked by, or must agree with, another person's.\nWhich word correctly completes this sentence?",
       options: ["control", "check", "audit"],
       answer: 1,
       wrong: { 0: "Internal control is the whole system set up by management, of which internal check is one part.", 2: "Internal audit is a function that reviews controls, not routine cross-checking within daily work." },
-      why: "Internal check is built into day-to-day work: one person's work proves or complements another's, so errors and fraud are prevented or found early. It is one part of internal control.",
-      rev: []
+      why: "Internal check is built into everyday work: one person's work is checked by, or must agree with, another's, so errors and fraud are stopped or caught early. It is one part of internal control.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-02", o: "c6a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following best describes internal control?",
       options: [
-        "Management's whole system for running the business in order",
+        "Everything management puts in place so the business runs as planned",
         "The checks the external auditor makes on the year-end accounts",
         "A department that reviews controls and reports to the audit committee",
         "The checking of arithmetic in the sales ledger"
       ],
       answer: 0,
       wrong: { 1: "External audit is an independent check on the accounts, not management's own system.", 2: "This describes internal audit, which reviews the system rather than being it.", 3: "Arithmetic checks are only one control procedure within the system." },
-      why: "Internal control is the whole system, financial and other, that management sets up so the business runs in an orderly and efficient way, assets are safeguarded and records are complete and accurate.",
-      rev: []
+      why: "Internal control is everything management puts in place, in finance and beyond, so the business runs as planned, its assets are protected and its records can be trusted.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-03", o: "c6a", type: "mr", marks: 2, diff: 2,
@@ -202,8 +202,8 @@
       ],
       answer: [0, 3],
       wrong: { 1: "Controls give reasonable, not absolute, assurance: collusion and override can still defeat them.", 2: "An audit is still carried out; good controls may only reduce the detailed testing.", 4: "Profit is a business objective; controls support orderly running, not profit as such." },
-      why: "Internal control aims to run the business in an orderly and efficient way, follow management policies, safeguard assets, and keep records complete and accurate.",
-      rev: []
+      why: "Internal control is there so work runs smoothly, the rules are kept, assets are protected and the records can be trusted. No system can rule fraud out entirely, replace the external audit or set out to maximise profit.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-04", o: "c6a", type: "mc", marks: 1, diff: 1,
@@ -212,7 +212,7 @@
       answer: 1,
       wrong: { 0: "No system is perfect: human error, collusion and override mean assurance cannot be absolute.", 2: "Independent assurance comes from an outside check such as an audit; management's own controls are not independent of management." },
       why: "Controls can fail through mistakes, staff working together or managers overriding them, and their cost must be justified, so they give reasonable, not absolute, assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-05", o: "c6a", type: "match", marks: 2, diff: 2,
@@ -226,7 +226,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Internal check is built into staff's daily work, where one person's work proves another's. It sits within internal control and works continuously to prevent or quickly find errors and fraud; the external auditor is independent of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-06", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: it describes control procedures.", 1: "Statement 1 is also correct: it describes the control environment, the tone at the top.", 3: "Both statements describe the two parts of an internal control system correctly." },
       why: "An internal control system has two parts: the control environment (management's attitude and actions, the tone at the top) and control procedures (the specific steps that carry out control).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-07", o: "c6a", type: "mc", marks: 1, diff: 1,
@@ -244,7 +244,7 @@
       answer: 0,
       wrong: { 1: "External audit is an independent review of the accounts, not a routine check by staff.", 2: "Override means a manager bypassing controls, the opposite of what is happening." },
       why: "One person's work (taking cash) is independently proved by another (counting the till), as part of the daily routine. That is internal check, which finds errors and fraud quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-08", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -258,7 +258,7 @@
       answer: 0,
       wrong: { 1: "Good controls do not change whether an audit is required.", 2: "The audit opinion remains the auditor's own responsibility.", 3: "The auditor still forms an independent opinion and may challenge the accounts." },
       why: "If the auditor tests controls and finds them well designed and working, there is less risk of misstatement, so fewer detailed (substantive) tests are needed. The audit itself still takes place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-09", o: "c6a", type: "mr", marks: 1, diff: 1,
@@ -271,7 +271,7 @@
       answer: [0, 2],
       wrong: { 1: "Weak controls make the audit harder and may mean more testing, not less." },
       why: "Without checks, errors and fraud are not found quickly, so losses grow and the accounts may not show a true picture. Managers then decide on unreliable information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-10", o: "c6a", type: "match", marks: 2, diff: 2,
@@ -284,7 +284,7 @@
       cols: ["Safeguarding assets", "Complete and accurate records", "Following management policies"],
       answer: [0, 1, 2],
       why: "Locks protect physical assets. A sequence check on invoices shows that no sale is missing from the records. Making staff follow the expenses policy ensures adherence to management's policies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-11", o: "c6a", type: "mc", marks: 1, diff: 2,
@@ -293,7 +293,7 @@
       answer: 1,
       wrong: { 0: "Control procedures are specific steps such as reconciliations, not management's attitude.", 2: "Limits are the inherent weaknesses of controls, such as collusion." },
       why: "The control environment is the attitude, awareness and actions of those in charge towards control. If directors take controls seriously, staff are more likely to do so too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-12", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
       answer: 1,
       wrong: { 0: "Protecting assets is a central aim of financial control.", 2: "Preventing and detecting fraud and error is a central aim.", 3: "Reliable information for decisions and reports is a central aim." },
       why: "Internal financial controls aim to protect assets, prevent and detect fraud and error, and give reliable information. They give reasonable assurance only, so they cannot guarantee error-free accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-13", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       answer: 3,
       wrong: { 0: "Every organisation needs controls; small firms are often more exposed because duties are not split.", 1: "Controls give reasonable assurance, not a guarantee.", 2: "Running the accounts is management's job; an auditor must stay independent of it." },
       why: "With no segregation and no internal check, nobody proves Omar's work, so fraud can continue for a long time. This is why internal financial controls matter in every organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-14", o: "c6a", type: "mc", marks: 1, diff: 1,
@@ -329,8 +329,8 @@
       options: ["True", "False"],
       answer: 0,
       wrong: { 1: "Internal control is wider than accounting: it supports orderly operations and compliance too." },
-      why: "Internal control is the whole system of controls, financial and other. Internal financial controls are the part that protects assets and keeps the accounting records reliable.",
-      rev: []
+      why: "Internal control reaches beyond the accounts to operations and compliance. Internal financial controls are the part that protects assets and keeps the accounting records reliable.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-15", o: "c6a", type: "match", marks: 1, diff: 2,
@@ -342,7 +342,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1],
       why: "Internal check is routine cross-checking in daily work, where one person's work is proved by another's. Approving a strategy is a board decision, not a routine check of someone's work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c6c: management's responsibility and the features of effective controls
@@ -358,7 +358,7 @@
       answer: 3,
       wrong: { 0: "External auditors report on the accounts and may comment on controls, but do not own them.", 1: "Internal auditors review controls and advise, but management remains responsible.", 2: "Shareholders hold the board to account but do not run the controls." },
       why: "Management, led by the board, designs, runs and maintains internal control, including controls to prevent and detect fraud, and should review how well they work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-02", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       cols: ["Segregation of duties", "Physical", "Supervision", "Authorisation and approval"],
       answer: [1, 3, 0, 2],
       why: "Safes protect assets physically. Signing orders above a limit is authorisation. Splitting recording from receiving cash is segregation of duties. A senior person overseeing daily work is supervision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-03", o: "c6c", type: "mc", marks: 1, diff: 1,
@@ -381,7 +381,7 @@
       answer: 0,
       wrong: { 1: "Detective controls find errors or fraud after they have happened.", 2: "Corrective controls put things right once a problem has been found." },
       why: "Preventive controls, such as authorisation, passwords and segregation of duties, stop a problem occurring. Detective controls find it later; corrective controls fix it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-04", o: "c6c", type: "mc", marks: 1, diff: 1,
@@ -390,7 +390,7 @@
       answer: 0,
       wrong: { 1: "A password stops unauthorised people getting in, so it is preventive.", 2: "A lock stops theft happening, so it is preventive." },
       why: "A bank reconciliation compares the cash book with the bank statement after transactions have happened and reveals differences, so it detects errors or fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-05", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -404,7 +404,7 @@
       cols: ["Preventive", "Detective"],
       answer: [0, 1, 1, 0],
       why: "Dual signatures and restricted access stop a problem before it happens, so they are preventive. Exception reports and inventory counts reveal problems after the event, so they are detective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-06", o: "c6c", type: "mr", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: [0, 2],
       wrong: { 1: "Controls are usually designed for routine transactions, so unusual ones are a weakness, not a strength.", 3: "Controls give reasonable assurance only, however well documented.", 4: "People still make mistakes; segregation makes errors more likely to be found, not impossible." },
       why: "Collusion defeats segregation, because the people meant to check each other act together. Managers with authority can bypass controls. Both are inherent limits of any control system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-07", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
       answer: 3,
       wrong: { 0: "Physical controls protect assets with locks and restricted access; the problem here is who does what.", 1: "Checking calculations would not stop Ben ordering and paying for goods that never came.", 2: "Personnel controls concern hiring and training; Ben's skills are not the issue." },
       why: "Ben authorises, takes custody of the goods and approves payment. With nobody checking him, he could pay for goods never delivered. Splitting these duties between people is the missing control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-08", o: "c6c", type: "mc", marks: 1, diff: 2,
@@ -437,7 +437,7 @@
       answer: 2,
       wrong: { 0: "Organisation controls concern structure and lines of responsibility.", 1: "Personnel controls concern hiring, training and the quality of staff." },
       why: "Arithmetic and accounting controls check that transactions are correctly calculated and recorded: recalculation, control accounts, reconciliations and sequence checks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-09", o: "c6c", type: "mc", marks: 2, diff: 3,
@@ -446,7 +446,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: managers in organisations of any size can bypass controls.", 3: "Statement 1 is correct: collusion is a classic limit on segregation." },
       why: "Segregation relies on one person checking another, so collusion defeats it. Override is a risk wherever managers have authority over the people who run the controls, in large as well as small organisations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-10", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Management and the board own internal control, including fraud prevention and detection, and should review it as risks change. The external auditor reports independently and must not design or run the client's controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-11", o: "c6c", type: "mc", marks: 1, diff: 1,
@@ -469,7 +469,7 @@
       answer: 2,
       wrong: { 0: "Physical controls protect assets with locks, safes and restricted access.", 1: "Supervision is the oversight of day-to-day work once staff are in post." },
       why: "Personnel controls make sure staff have the skills and character for their roles: careful recruitment, references, training and, where needed, rotation and holidays.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-12", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: 1,
       wrong: { 0: "A control applied only now and then is unreliable; it must be applied consistently.", 2: "Staff who operate a control must know and understand it.", 3: "Controls should be reviewed and updated as the business and its risks change." },
       why: "Effective controls are matched to the risk and worth their cost, documented and understood, built into normal work, applied consistently and reviewed over time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-13", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       answer: 2,
       wrong: { 0: "Collusion is people secretly acting together to get round a control; here a manager simply orders it bypassed.", 1: "The control is bypassed on purpose, not by mistake.", 3: "The control is not too costly; it is being ignored." },
       why: "A senior manager using her authority to bypass a control that others must follow is management override, one of the inherent limits of any control system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-14", o: "c6c", type: "mr", marks: 1, diff: 1,
@@ -505,7 +505,7 @@
       answer: [0, 2],
       wrong: { 1: "Setting credit limits is an authorisation control over sales." },
       why: "Physical controls protect assets directly by limiting access to them: locks, safes, key cards and secure stores.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-15", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       answer: 2,
       wrong: { 0: "Authorisation is one of the three duties kept apart.", 1: "Recording is one of the three duties kept apart.", 3: "Custody of the asset is one of the three duties kept apart." },
       why: "Segregation keeps authorising, recording and custody in different hands, so no one person can both commit and hide an error or fraud. Reporting to shareholders is a board duty, not part of this split.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c6e: general and application controls in IT systems
@@ -530,7 +530,7 @@
       answer: 1,
       wrong: { 0: "Application controls are built into one system, such as payroll.", 2: "Output controls are one kind of application control, over reports and results." },
       why: "General controls cover the whole IT environment: physical and logical access, systems development, back-up and business continuity. Application controls apply within each system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-02", o: "c6e", type: "match", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
       cols: ["General", "Application"],
       answer: [0, 1, 0, 1],
       why: "Back-up and the testing of new software protect the IT environment as a whole, so they are general controls. Existence checks and batch totals check the transactions of one system, so they are application controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-03", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 3,
       wrong: { 0: "Amounts above a limit are caught by a range or limit check.", 1: "Blank fields are caught by a completeness check.", 2: "Duplicates are caught by sequence or duplicate checks." },
       why: "A check digit is calculated from the other digits of a code. If a digit is mistyped or two are swapped, the check digit no longer fits and the system rejects the code.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-04", o: "c6e", type: "mc", marks: 1, diff: 2,
@@ -567,7 +567,7 @@
       answer: 2,
       wrong: { 0: "A range check tests that a value lies within set limits.", 1: "A check digit tests that a single code has been keyed correctly." },
       why: "A hash total is a total with no meaning in itself. Agreeing it before and after input shows that no record in the batch has been lost, added or changed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-05", o: "c6e", type: "mr", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
       answer: [0, 4],
       wrong: { 1: "Off-site back-up is a general control over the whole IT environment.", 2: "A distribution list controls who receives output, so it is an output control.", 3: "Disaster recovery is a general control covering continuity." },
       why: "Input controls check data as it enters a system. A range check validates that values are reasonable, and double keying verifies that data matches its source.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-06", o: "c6e", type: "match", marks: 2, diff: 3,
@@ -596,7 +596,7 @@
       cols: ["Input", "Processing", "Output", "Master file"],
       answer: [2, 1, 3, 0],
       why: "Restricting who receives reports is an output control. Run-to-run totals check processing. Authorising and reviewing changes to standing data is a master file control. Format checks validate data at input.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-07", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 1,
       wrong: { 0: "A back-up protects data from loss; it does not check what is keyed in.", 2: "Asif is an authorised user, so a password would let him in.", 3: "A distribution list controls who receives output, after the wrong pay has been worked out." },
       why: "A limit (range or reasonableness) check rejects or flags values outside expected bounds. No one works 400 hours in a week, so the entry would have been stopped at input.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-08", o: "c6e", type: "mc", marks: 1, diff: 1,
@@ -619,7 +619,7 @@
       answer: 1,
       wrong: { 0: "Validation checks data against rules, such as ranges and formats, not against the source document.", 2: "Encryption scrambles data so that outsiders cannot read it." },
       why: "Verification compares entered data with its source, for example by double keying or by a second person checking it. Validation only tests that data is reasonable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-09", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -628,7 +628,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: valid data, such as a real but wrong customer code, can still be incorrect.", 1: "Statement 2 is false: back-up and disaster recovery cover the whole IT environment, so they are general controls.", 2: "Neither statement is correct." },
       why: "Validation shows only that data is reasonable and follows the rules, not that it is right. Back-up and disaster recovery protect all systems and data, so they are general, not application, controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-10", o: "c6e", type: "match", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "General, not application, controls cover the whole IT environment. User IDs and passwords are logical access controls. Continuity plans set out how to recover. Master file data is used in every transaction, so changes must be authorised and reviewed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-11", o: "c6e", type: "mc", marks: 1, diff: 1,
@@ -651,7 +651,7 @@
       answer: 1,
       wrong: { 0: "A range check validates input to one system, so it is an application control.", 2: "A sequence check tests the transactions of one system, so it is an application control." },
       why: "Firewalls and anti-virus software protect every system and all data from intruders and malware, so they are general controls over the IT environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-12", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -665,7 +665,7 @@
       answer: 0,
       wrong: { 1: "A check digit catches keying errors in a code, not a deliberate change to bank details.", 2: "A back-up protects against loss of data, not against unauthorised changes.", 3: "A format check tests that a date is valid, which does nothing about bank details." },
       why: "Supplier bank details are standing data on the master file. Requiring a second person to authorise each change, and reviewing a report of changes, stops one person redirecting payments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-13", o: "c6e", type: "mc", marks: 1, diff: 2,
@@ -674,7 +674,7 @@
       answer: 0,
       wrong: { 1: "Input controls check data as it enters the system, before processing.", 2: "General controls cover the whole IT environment, not the totals of one system's runs." },
       why: "Run-to-run totals check that nothing has been lost, added or changed between processing runs, so they are processing controls, a kind of application control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-14", o: "c6e", type: "mr", marks: 1, diff: 2,
@@ -687,7 +687,7 @@
       answer: [0, 2],
       wrong: { 1: "An existence check tests data as it is entered, so it is an input control." },
       why: "Output controls make sure output is complete, reasonable and goes only to the right people: reconciling it with input totals and using distribution lists are both output controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-15", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: 0,
       wrong: { 1: "Input validation checks data being keyed in; it does not recover lost data.", 2: "Output review checks results, not the recovery of systems.", 3: "Master file review checks changes to standing data, not recovery after a disaster." },
       why: "Regular back-ups held off site, with a recovery plan, are general controls: they protect the whole IT environment, so systems can be restored after a disaster.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -721,7 +721,7 @@
           cols: ["Personnel", "Segregation of duties", "Arithmetic and accounting", "Physical"],
           answer: [1, 3, 0, 2],
           why: "One person ordering, receiving and approving needs segregation of duties. Unlocked assets need physical controls. Hiring without references is a weak personnel control. Unchecked calculations need arithmetic and accounting controls.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-01-2", type: "mr", marks: 2, diff: 3,
@@ -736,10 +736,10 @@
           answer: [0, 3],
           wrong: { 1: "Jo, as owner-manager, remains responsible for internal control.", 2: "Controls give reasonable assurance only; collusion or override can still defeat them.", 4: "Small businesses need internal check too, perhaps with more owner supervision where duties cannot all be split." },
           why: "A bank reconciliation finds differences after the event, so it is detective. Segregation relies on people checking each other, so collusion between two staff can defeat it: a limit of any control system.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c6-02", area: "c", o: ["c6e"],
@@ -757,7 +757,7 @@
           cols: ["Input", "Processing", "Output", "Master file"],
           answer: [0, 3, 1, 2],
           why: "An existence check on customer codes validates input. The price list is standing data, so approving and reviewing changes is a master file control. Run-to-run totals check processing. Restricting who receives reports is an output control.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-02-2", type: "mr", marks: 2, diff: 2,
@@ -773,10 +773,10 @@
           answer: [1, 4],
           wrong: { 0: "An existence check validates input to the sales system, so it is an application control.", 2: "A limit check on quantities is an input control within the application.", 3: "Approving price list changes is a master file control within the application.", 5: "Restricting the distribution of reports is an output control within the application." },
           why: "Logical access controls (user IDs, passwords) and systems development controls (testing software before use) protect the IT environment as a whole, so they are general controls.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

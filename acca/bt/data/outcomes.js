@@ -14,7 +14,7 @@ window.ACCA_BT = {
     syllabus: '2026-09/2027-06',
     verified: true,
     // the parts that have a content file (acca/bt/data/<part>.js); the pages load exactly these
-    content: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9', 'b1', 'b2', 'b3', 'b4', 'b5'],
+    content: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7'],
     exam: { minutes: 120, passMark: 50, otq2: 30, otq1: 16, mtq: 6, mtqMarks: 4 }
   },
   areas: [

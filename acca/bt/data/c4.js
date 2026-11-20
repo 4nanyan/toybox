@@ -131,7 +131,7 @@
       answer: 0,
       wrong: { 1: "The statement of profit or loss reports revenue and expenses over a period.", 2: "The statement of cash flows reports cash received and paid over a period." },
       why: "The statement of financial position is a snapshot at the reporting date of what the entity owns (assets), owes (liabilities) and the owners' interest (equity).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-02", o: "c4a", type: "mc", marks: 1, diff: 1,
@@ -140,7 +140,7 @@
       answer: 2,
       wrong: { 0: "The statement of financial position lists assets, liabilities and equity at one date.", 1: "The statement of cash flows shows movements of cash, not revenue and expenses." },
       why: "The statement of profit or loss measures performance over a period: revenue less expenses gives the profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-03", o: "c4a", type: "mc", marks: 1, diff: 1,
@@ -149,7 +149,7 @@
       answer: 2,
       wrong: { 0: "Profit is not cash: it counts sales and costs when they arise, not when money is paid.", 1: "It shows the cash balance at one date, not the cash generated during the year." },
       why: "The statement of cash flows reports cash in and out over the period, and its operating section shows the cash the business's trading generated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-04", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -158,7 +158,7 @@
       answer: 0,
       wrong: { 1: "It shows assets and liabilities at one date, not the profit earned during the year.", 2: "It shows cash movements, which differ from profit earned after all costs.", 3: "It covers environmental and social performance, not profit for the year." },
       why: "Profit after all costs for a period is reported in the statement of profit or loss, and comparing it with the prior year shows growth in the earnings from which dividends are paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-05", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -172,7 +172,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The statement of financial position is a snapshot at one date; performance over a period is in the statement of profit or loss, which does not list assets and liabilities. Cash flows fall into three activities, and profit differs from cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-06", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -187,7 +187,7 @@
       answer: [1, 3],
       wrong: { 0: "Setting spending limits is the job of internal budgets, not published statements.", 2: "Statements summarise transactions; the detailed records are kept in the accounting system.", 4: "Statements report the past and give no guarantee about the future." },
       why: "Financial statements give investors, lenders and others information for decisions such as buying shares or lending, and they show management's stewardship of the resources entrusted to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 1, diff: 2,
@@ -200,7 +200,7 @@
       answer: 1,
       wrong: { 0: "An integrated report is not a merged financial statement; it covers far more than financial capital.", 2: "Environmental impact is one part (natural capital), but the report covers all six capitals." },
       why: "Integrated reporting explains how an organisation's strategy, governance, performance and prospects create value over the short, medium and long term, drawing on several capitals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "mr", marks: 1, diff: 2,
@@ -209,7 +209,7 @@
       answer: [0, 2],
       wrong: { 1: "Working capital (current assets less current liabilities) is an accounting measure, not one of the six capitals." },
       why: "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural. Human capital is people's skills and experience; natural capital is the environmental resources used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-09", o: "c4a", type: "match", marks: 2, diff: 1,
@@ -218,7 +218,7 @@
       cols: ["Ability to pay interest and repay", "Job security and pay prospects", "Taxable profit", "Pollution and emissions"],
       answer: [1, 0, 3, 2],
       why: "Employees look for stability and the ability to pay wages; a lender for the ability to service and repay debt; a pressure group for the environmental impact on its cause; the tax authority for the profit on which tax is assessed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: employees, customers, communities and pressure groups read sustainability reports too, and statement 1 is correct.", 2: "Statement 2 is wrong: the readers go well beyond shareholders.", 3: "Statement 1 is correct: sustainability reports cover environmental and social matters." },
       why: "Sustainability reports set out environmental, social and governance performance for a wide range of stakeholders, not only shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-11", o: "c4a", type: "mc", marks: 1, diff: 1,
@@ -236,7 +236,7 @@
       answer: 2,
       wrong: { 0: "Inventory is a current asset, listed in the statement of financial position.", 1: "Loans are liabilities, listed in the statement of financial position." },
       why: "Revenue is earned over a period and appears in the statement of profit or loss; the statement of financial position shows assets, liabilities and equity at one date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-12", o: "c4a", type: "mc", marks: 2, diff: 3,
@@ -244,13 +244,13 @@
       options: [
         "It charged depreciation, which took cash out of the bank",
         "Its customers paid their invoices sooner than last year",
-        "It paid cash for machinery that is expensed over years",
+        "It paid cash for machinery that is depreciated over years",
         "Its profit is measured after deducting the dividends it paid"
       ],
       answer: 2,
       wrong: { 0: "Depreciation reduces profit but uses no cash.", 1: "Faster payment by customers would raise the bank balance, not lower it.", 3: "Dividends are paid out of profit; they are not deducted as an expense in arriving at profit." },
       why: "Buying machinery is an investing cash outflow paid at once, while its cost reaches profit only gradually through depreciation. Profit and cash therefore differ, which the statement of cash flows reveals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-13", o: "c4a", type: "mc", marks: 1, diff: 1,
@@ -259,7 +259,7 @@
       answer: 1,
       wrong: { 0: "Forecasts look forward; published statements report past results.", 2: "Prospective information looks ahead; published statements look back." },
       why: "Financial statements report past transactions and the position at a past date, which limits their use for predicting the future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 1, diff: 2,
@@ -268,7 +268,7 @@
       answer: 2,
       wrong: { 0: "Internal auditors work inside the organisation and do not need a published report to learn how it works.", 1: "Tax is assessed on taxable profit; an integrated report is not written for the tax authority." },
       why: "Integrated reports are written mainly for providers of financial capital, such as investors and lenders, though they also help other stakeholders understand how value is created.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-15", o: "c4a", type: "mr", marks: 2, diff: 1,
@@ -277,7 +277,7 @@
       answer: [1, 3],
       wrong: { 0: "Dividends interest shareholders and appear with the financial information.", 2: "Directors' share options are governance and pay matters for shareholders, not environmental performance." },
       why: "Sustainability reports set out environmental measures such as emissions, waste and water use, which are what an environmental group looks for.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-16", o: "c4a", type: "match", marks: 1, diff: 1,
@@ -286,7 +286,7 @@
       cols: ["Position at one date", "Performance over a period", "Cash in and out over a period"],
       answer: [1, 0, 2],
       why: "Profit or loss measures performance over a period; financial position is a snapshot at the reporting date; cash flows show the money received and paid during the period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c4b: cost schedules, budgets and variance reports
@@ -297,7 +297,7 @@
       answer: 0,
       wrong: { 1: "Favourable means a cost below budget, which raises profit.", 2: "A flexed budget is a budget adjusted to actual activity, not a kind of variance." },
       why: "Spending more than budget reduces profit, so the variance is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-02", o: "c4b", type: "mc", marks: 1, diff: 1,
@@ -306,7 +306,7 @@
       answer: 2,
       wrong: { 0: "Adverse revenue means revenue below budget.", 1: "Controllability is about who can influence a variance, not its direction." },
       why: "Revenue above budget increases profit, so the variance is favourable. For costs the direction reverses: a cost above budget is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-03", o: "c4b", type: "mc", marks: 1, diff: 1,
@@ -315,7 +315,7 @@
       answer: 1,
       wrong: { 0: "Spending less than budget is favourable, not adverse.", 2: "The variance is the difference between budget and actual, not the actual cost." },
       why: "$12,000 budget less $10,500 actual is $1,500. Spending less than planned raises profit, so the variance is favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-04", o: "c4b", type: "mr", marks: 2, diff: 2,
@@ -330,7 +330,7 @@
       answer: [1, 3],
       wrong: { 0: "Reporting past results to shareholders is the job of the financial statements.", 2: "Inventory in published accounts is valued at cost or lower, using cost records, not the budget.", 4: "Budgets guide decisions; managers must still decide and act." },
       why: "A budget plans the future: it coordinates departments so their plans fit together, and it sets targets against which actual results are compared for control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-05", o: "c4b", type: "match", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Variance reports set actual against budget so managers can manage by exception, looking into significant variances only. A favourable variance can hide poorer quality or a linked adverse variance, and tiny variances are not worth the cost of investigating.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-06", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -358,7 +358,7 @@
       answer: 3,
       wrong: { 0: "A favourable variance can cause an adverse one elsewhere, so the buyer's choice needs looking at too.", 1: "Nothing in the report points to labour; the change of timber is a likelier cause.", 2: "The two need not be equal, and the cause should be understood before deciding." },
       why: "Variances can be interdependent: poorer, cheaper material may be harder to work and lead to more waste. The two variances should be investigated together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-07", o: "c4b", type: "mc", marks: 1, diff: 1,
@@ -371,7 +371,7 @@
       answer: 2,
       wrong: { 0: "Directors' duties come from law and governance codes, not from cost schedules.", 1: "Cash flows are reported in the statement of cash flows." },
       why: "A cost schedule lists the elements of cost of a product, job or service, giving a cost that helps with pricing, inventory valuation and cost control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-08", o: "c4b", type: "mc", marks: 1, diff: 1,
@@ -380,7 +380,7 @@
       answer: 1,
       wrong: { 0: "Overheads are indirect costs, added to prime cost to give full cost.", 2: "Period costs are charged against the period, not built from the direct costs of a unit." },
       why: "Prime cost is the total of all direct costs. Adding a share of overheads gives the full production cost in a cost schedule.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-09", o: "c4b", type: "mr", marks: 1, diff: 2,
@@ -393,7 +393,7 @@
       answer: [0, 1],
       wrong: { 2: "If investigation costs more than the possible saving, it is not worth doing." },
       why: "Significant size and a recurring trend both point to a real problem rather than chance, so they justify investigation, provided the expected benefit exceeds the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-10", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -402,7 +402,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a fixed budget at a different output distorts cost variances.", 1: "Statement 1 is also correct: that is what flexing means.", 3: "Both statements are correct." },
       why: "If output is higher than planned, variable costs should be higher too. Flexing the budget to actual output compares like with like, so the variances reflect control rather than volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-11", o: "c4b", type: "mc", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: 1,
       wrong: { 0: "This is the main thing a variance report shows.", 2: "Variance reports exist so managers can act on differences." },
       why: "A variance report is an internal control tool comparing actual with budget. Statutory financial statements are published accounts for outside users, prepared under accounting rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-12", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: 3,
       wrong: { 0: "Setting targets in advance is planning.", 1: "Fitting plans together is coordination, part of planning.", 2: "Communicating resources in advance is part of planning." },
       why: "Control means comparing actual results with the budget during or after the period and acting on significant differences. Setting, coordinating and communicating targets beforehand is planning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-13", o: "c4b", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["Planning", "Control"],
       answer: [1, 0, 1, 0],
       why: "Planning sets and coordinates targets before the period. Control compares actual with budget and takes action on the differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-14", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -452,7 +452,7 @@
       answer: 3,
       wrong: { 0: "This compares actual with the fixed budget for 1,000 cakes, which ignores the higher output.", 1: "Actual cost ($5,700) is below the flexed budget ($6,000), so the variance is favourable.", 2: "Actual cost is above the fixed budget, so this figure has the wrong direction and basis." },
       why: "Flexed budget: 1,200 × $5 = $6,000. Actual $5,700 is $300 less, so the variance is $300 favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-15", o: "c4b", type: "mc", marks: 1, diff: 2,
@@ -461,7 +461,7 @@
       answer: 0,
       wrong: { 1: "The master budget is the summary prepared last, from all the other budgets.", 2: "A variance report compares actual with budget after the event." },
       why: "The principal budget factor, often sales demand, limits what can be achieved, so its budget is prepared first and the others are built around it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-16", o: "c4b", type: "mr", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: [0, 3],
       wrong: { 1: "Variance reports are internal; shareholders receive the financial statements.", 2: "Fraud is one possible cause, but a favourable variance does not prove it." },
       why: "A favourable variance may be linked to an adverse one (cheaper, poorer inputs) or reveal a slack budget, which would weaken planning and control in future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-17", o: "c4b", type: "mc", marks: 1, diff: 1,
@@ -484,7 +484,7 @@
       answer: 0,
       wrong: { 1: "A budget is a plan, so it is set in advance; results during the period are then compared with it." },
       why: "A budget is a quantified plan for a future period, so it must be prepared before the period begins in order to guide and control it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
 
@@ -505,7 +505,7 @@
           cols: ["Statement of profit or loss", "Statement of financial position", "Statement of cash flows", "Sustainability report"],
           answer: [2, 0, 3, 1],
           why: "Cash flows show operating cash and how investment was financed; profit or loss shows revenue and profit for the year; the sustainability report covers environmental measures; financial position lists assets and liabilities at the year end.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-2", type: "mr", marks: 2, diff: 3,
@@ -520,10 +520,10 @@
           answer: [0, 3],
           wrong: { 1: "Taxable profit starts from the statement of profit or loss, not cash flows.", 2: "Integrated reports cover six capitals, including human and natural capital.", 4: "Sustainability reports add non-financial information; they do not replace the financial statements." },
           why: "Integrated reporting explains value creation over time from several capitals. The statement of financial position sets assets against liabilities, which a lender uses to judge liquidity and solvency.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c4-02", area: "c", o: ["c4b"],
@@ -536,7 +536,7 @@
           cols: ["Favourable", "Adverse", "Nil"],
           answer: [0, 1, 0, 2],
           why: "Revenue above budget is favourable. Materials cost above budget is adverse. Labour cost below budget is favourable. Overheads equal budget, so there is no variance.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-02-2", type: "mr", marks: 2, diff: 3,
@@ -552,10 +552,10 @@
           answer: [1, 3],
           wrong: { 0: "Cheaper, less experienced staff may have caused the extra materials cost, so the favourable variance needs a look.", 2: "Revenue was above budget, so the team beat its target.", 4: "Rewriting the budget to match actual removes its use as a yardstick for control.", 5: "Variance reports are the main tool of budgetary control." },
           why: "Less experienced printers may waste more paper and ink, so the favourable labour and adverse materials variances may share a cause. Comparing actual output with plan and acting on the difference is feedback control.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

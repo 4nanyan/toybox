@@ -293,7 +293,7 @@
       answer: 0,
       wrong: { 1: "Software installed on each machine is the traditional, on-premises approach.", 2: "Cloud resources are usually rented by subscription or use, not bought." },
       why: "In cloud computing a provider owns and runs the servers, storage and software, and users reach them over the internet, usually paying a subscription or by use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-02", o: "c7a", type: "mc", marks: 1, diff: 1,
@@ -302,7 +302,7 @@
       answer: 1,
       wrong: { 0: "IaaS rents servers and storage; the user installs its own systems.", 2: "PaaS provides tools to build and run the user's own applications." },
       why: "Software as a service (SaaS) delivers a complete application, such as cloud bookkeeping or payroll, which the provider runs and maintains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-03", o: "c7a", type: "mc", marks: 2, diff: 2,
@@ -316,7 +316,7 @@
       answer: 1,
       wrong: { 0: "The practice still pays a monthly fee.", 2: "A per-user fee rises as users are added.", 3: "The provider backs up its own system, but the practice should still make sure its data is protected and recoverable." },
       why: "Cloud computing replaces large upfront spending on servers and licences with a regular subscription, which can rise or fall with the number of users.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-04", o: "c7a", type: "mr", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: [0, 2],
       wrong: { 1: "Cloud systems depend on a working connection.", 3: "The provider owns and controls the servers.", 4: "Fees continue for as long as the service is used." },
       why: "Cloud accounting holds one live set of records online, so the accountant and the client can work on them together, from anywhere with an internet connection.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-05", o: "c7a", type: "match", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Public clouds share one provider's resources among many customers; private clouds serve one organisation. Cloud capacity scales quickly. The user stays responsible for protecting its data even when a provider holds it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-06", o: "c7a", type: "mc", marks: 1, diff: 1,
@@ -354,7 +354,7 @@
       answer: 0,
       wrong: { 1: "The cloud usually lowers upfront spending on servers and licences.", 2: "The provider installs updates centrally." },
       why: "Cloud systems are reached over the internet, so a lost connection, or an outage at the provider, can stop the business working.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-07", o: "c7a", type: "mc", marks: 2, diff: 3,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: where data is held can bring other rules into play.", 1: "Statement 1 is also correct: the duty of confidentiality is not passed to the provider.", 3: "Both statements are correct." },
       why: "Using a provider does not pass on the firm's duty of confidentiality to its clients, and the location of the provider's data centres can affect which laws govern the data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-08", o: "c7a", type: "mc", marks: 1, diff: 1,
@@ -372,7 +372,7 @@
       answer: 0,
       wrong: { 1: "Encryption scrambles data so only key holders can read it.", 2: "Data redundancy means keeping duplicate copies in case one fails." },
       why: "Scalability is the ability to increase or reduce computing capacity quickly, paying for what is used, which is a main benefit of the cloud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-09", o: "c7a", type: "mc", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: 1,
       wrong: { 0: "Providers maintain and update the software centrally, which is a benefit.", 2: "Access from anywhere with a connection is a benefit.", 3: "Shared live records are a benefit." },
       why: "With the cloud, data sits in the provider's data centres, so the firm has less control over where it is held. Loss of control is a risk, not a benefit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-10", o: "c7a", type: "match", marks: 2, diff: 2,
@@ -399,7 +399,7 @@
       cols: ["Software as a service", "Platform as a service", "Infrastructure as a service"],
       answer: [2, 0, 1],
       why: "IaaS supplies raw computing capacity; SaaS supplies a finished application; PaaS supplies the tools and environment for the user to build its own applications.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-11", o: "c7a", type: "mc", marks: 1, diff: 2,
@@ -408,7 +408,7 @@
       answer: 1,
       wrong: { 0: "A community cloud is shared by several organisations with common needs.", 2: "Only part of its computing is in the public cloud." },
       why: "A hybrid cloud combines private and public cloud, so an organisation can keep sensitive data private and use public services for the rest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-12", o: "c7a", type: "mr", marks: 1, diff: 2,
@@ -417,7 +417,7 @@
       answer: [0, 2],
       wrong: { 1: "The cloud usually reduces capital spending on hardware." },
       why: "The business depends on the provider staying available, and moving years of data and routines to another provider may be slow and costly (vendor lock-in).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-13", o: "c7a", type: "mc", marks: 2, diff: 2,
@@ -426,7 +426,7 @@
       answer: 2,
       wrong: { 0: "Scalability concerns changing capacity, not the cost of leaving.", 1: "No data has been disclosed.", 3: "A denial of service attack floods a system with traffic." },
       why: "Vendor lock-in is dependence on one provider because switching would be difficult or costly, which weakens the customer's position when prices rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-14", o: "c7a", type: "mc", marks: 1, diff: 1,
@@ -435,7 +435,7 @@
       answer: 0,
       wrong: { 1: "The provider runs the hardware and updates the software centrally for all users." },
       why: "In the cloud the provider owns and maintains the infrastructure and keeps the software up to date, so users always work on the latest version.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7a-15", o: "c7a", type: "mc", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: 1,
       wrong: { 0: "The provider is not responsible for Fenwick's flood damage.", 2: "Cloud data still faces cyber threats.", 3: "Record-keeping duties are unchanged." },
       why: "Data held off-site by a provider survives damage to the office and can be reached from any connected device, which supports recovery after a disaster.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c7b: automation and artificial intelligence
@@ -460,7 +460,7 @@
       answer: 0,
       wrong: { 1: "Machine learning learns patterns from data rather than copying fixed steps.", 2: "A distributed ledger is a shared record, not a way of automating tasks." },
       why: "Robotic process automation (RPA) uses software bots that repeat rule-based steps, such as copying data between systems, faster and without tiring.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-02", o: "c7b", type: "mc", marks: 1, diff: 2,
@@ -473,7 +473,7 @@
       answer: 2,
       wrong: { 0: "Following a fixed script describes RPA.", 1: "Needing data in a set format describes RPA; AI can handle unstructured data." },
       why: "RPA repeats rules it is given; machine learning finds patterns in training data and improves as it sees more, without every rule being programmed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-03", o: "c7b", type: "match", marks: 2, diff: 2,
@@ -487,7 +487,7 @@
       cols: ["Robotic process automation", "Artificial intelligence"],
       answer: [0, 1, 1, 0],
       why: "Repetitive tasks with structured data and fixed rules suit RPA. Reading varied text and recognising unusual patterns need AI, such as natural language processing and machine learning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-04", o: "c7b", type: "mc", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       answer: 3,
       wrong: { 0: "Learning from past data describes machine learning, not RPA.", 1: "A bot makes no choices beyond its rules.", 2: "RPA can work with installed or cloud systems." },
       why: "An RPA bot repeats the steps it was set up for. When an input changes in a way its rules do not cover, it fails until someone updates the rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-05", o: "c7b", type: "mr", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
       answer: [1, 3],
       wrong: { 0: "People remain accountable for the outputs of tools they use.", 2: "Judgement matters more, to check and interpret outputs.", 4: "Demand for data skills rises." },
       why: "Automation takes over routine processing, so accountants spend more of their time interpreting results and advising, while keeping responsibility and judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-06", o: "c7b", type: "mc", marks: 2, diff: 3,
@@ -525,7 +525,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: AI outputs can be wrong or biased and need review.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "Machine learning copies patterns in its training data, including any bias in it, so its outputs must be checked and challenged by people.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-07", o: "c7b", type: "mc", marks: 1, diff: 2,
@@ -534,7 +534,7 @@
       answer: 1,
       wrong: { 0: "A firewall filters network traffic.", 2: "A smart contract is code on a blockchain that carries out an agreement." },
       why: "A black box gives outputs without a clear account of how it reached them, which makes its results harder to check and to rely on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-08", o: "c7b", type: "match", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "RPA suits rule-based, repetitive work. Machine learning learns patterns from data rather than being given every rule, and AI can handle text and images. Automated processes still need controls, since one wrong rule repeats on every item.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-09", o: "c7b", type: "mc", marks: 1, diff: 2,
@@ -557,7 +557,7 @@
       answer: 0,
       wrong: { 1: "Copying data by fixed steps is a typical RPA task.", 2: "Standard reports follow set rules, so they suit RPA." },
       why: "Judging a provision needs professional judgement about uncertain future events; RPA can only repeat fixed rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-10", o: "c7b", type: "mc", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
       answer: 2,
       wrong: { 0: "Errors can be corrected once found.", 1: "Automated systems usually keep detailed logs.", 3: "Controls should cover automated processes too." },
       why: "An automated process applies the same rule to every transaction, so one wrong rule or set-up error is repeated many times before anyone notices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-11", o: "c7b", type: "mc", marks: 1, diff: 2,
@@ -580,7 +580,7 @@
       answer: 0,
       wrong: { 1: "Batch processing handles transactions in groups at set times.", 2: "Parallel processing runs tasks at the same time on several processors." },
       why: "Natural language processing lets AI read and interpret human language, so it can work with unstructured text such as emails and contracts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-12", o: "c7b", type: "mr", marks: 1, diff: 2,
@@ -589,7 +589,7 @@
       answer: [0, 2],
       wrong: { 1: "Handling large volumes of data is a strength of AI." },
       why: "AI learns from past data, so bias in that data carries into its results, and some models cannot easily show their reasoning (the black box problem).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-13", o: "c7b", type: "mc", marks: 2, diff: 3,
@@ -603,7 +603,7 @@
       answer: 2,
       wrong: { 0: "The supplier may share blame under its contract, but Deverell's managers remain accountable.", 1: "Automation does not remove accountability.", 3: "The fraudster is liable for the fraud, but managers answer for the control that failed." },
       why: "People stay accountable for the tools they choose, set up and oversee; an automated decision is still the organisation's decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-14", o: "c7b", type: "mc", marks: 1, diff: 2,
@@ -612,7 +612,7 @@
       answer: 2,
       wrong: { 0: "Master data is core reference data, such as the customer list.", 1: "Standing data is information that rarely changes, such as supplier bank details." },
       why: "Training data is the set of past examples from which a machine learning system learns, so its quality and balance shape the results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-15", o: "c7b", type: "match", marks: 2, diff: 1,
@@ -626,7 +626,7 @@
       cols: ["Likely to shrink", "Likely to grow"],
       answer: [0, 1, 1, 0],
       why: "Routine posting and keying are what bots and AI take over. Reviewing outputs, interpreting them and advising managers need judgement, so they grow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c7c: big data and data analytics
@@ -637,7 +637,7 @@
       answer: 1,
       wrong: { 0: "Volume is the quantity of data.", 2: "Variety is the range of forms data takes." },
       why: "Velocity is the speed at which data is generated and has to be processed, such as card payments or sensor readings arriving every second.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-02", o: "c7c", type: "match", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       cols: ["Volume", "Velocity", "Variety", "Veracity"],
       answer: [0, 2, 1, 3],
       why: "Volume is quantity, variety is the range of forms, velocity is speed of arrival, and veracity is how reliable the data is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-03", o: "c7c", type: "mc", marks: 1, diff: 1,
@@ -660,7 +660,7 @@
       answer: 0,
       wrong: { 1: "Predictive analytics estimates what will happen, without recommending an action.", 2: "Descriptive analytics reports what has happened." },
       why: "Prescriptive analytics goes beyond prediction to recommend what to do, for example the price or order quantity that best meets an objective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-04", o: "c7c", type: "mc", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
       answer: 1,
       wrong: { 0: "Descriptive analytics would only report the 12% fall.", 2: "She is not forecasting future memberships.", 3: "She is not recommending an action." },
       why: "Diagnostic analytics asks why something happened, drilling into the data to find the cause, here the closed pool at one site.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-05", o: "c7c", type: "mc", marks: 1, diff: 1,
@@ -678,7 +678,7 @@
       answer: 0,
       wrong: { 1: "The auditor must still judge what the results mean.", 2: "Fees depend on many factors; analytics has a cost too." },
       why: "Software can test every item rather than a sample, so no transaction escapes the test and unusual items are easier to find.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-06", o: "c7c", type: "mc", marks: 2, diff: 3,
@@ -687,7 +687,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: risk remains from incomplete data and from judgement on the results.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
       why: "Analytics can scan every transaction for unusual features, but audit risk remains: the data may be incomplete and the auditor must still judge what exceptions mean.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-07", o: "c7c", type: "mr", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: [1, 3],
       wrong: { 0: "Veracity is a concern: big data may be incomplete or unreliable.", 2: "Its volume and variety are too great for ordinary tools." },
       why: "Big data is marked by variety (structured and unstructured forms) and velocity (high speed), as well as volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-08", o: "c7c", type: "match", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Reporting the past is descriptive; predictive estimates the future. Unstructured data has no fixed format. Reliability depends on data quality, not quantity. Charts and dashboards make patterns and outliers easy to see.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-09", o: "c7c", type: "mc", marks: 1, diff: 1,
@@ -724,7 +724,7 @@
       answer: 0,
       wrong: { 1: "Unstructured data has no fixed format, such as emails or images.", 2: "Encryption concerns security, not how data is organised." },
       why: "Structured data is organised in defined fields and rows, so it is easy to sort, search and analyse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-10", o: "c7c", type: "mc", marks: 1, diff: 1,
@@ -733,7 +733,7 @@
       answer: 2,
       wrong: { 0: "Examining every transaction is a strength.", 1: "Finding hidden patterns is a strength." },
       why: "If the data is incomplete or inaccurate, the analysis will be too: veracity limits what analytics can show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-11", o: "c7c", type: "mc", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
       answer: 3,
       wrong: { 0: "Descriptive analytics only reports past breakdowns.", 1: "Prescriptive would go on to recommend the action, such as a servicing schedule.", 2: "Diagnostic explains why past breakdowns happened." },
       why: "Predictive analytics uses patterns in past data to estimate what is likely to happen, here which lorries may break down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-12", o: "c7c", type: "mr", marks: 1, diff: 2,
@@ -751,7 +751,7 @@
       answer: [0, 2],
       wrong: { 1: "The audit opinion is a matter of professional judgement for the engagement partner." },
       why: "Analytics software can recalculate and match whole populations of transactions quickly; forming and signing the opinion stays with the auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-13", o: "c7c", type: "mc", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
       answer: 1,
       wrong: { 0: "Spotting unusual items quickly is a benefit.", 2: "Better forecasting is a benefit.", 3: "Insight from large data sets is a benefit." },
       why: "Analytics relies on good data, so controls over data quality and access matter more, not less.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-14", o: "c7c", type: "match", marks: 2, diff: 1,
@@ -779,7 +779,7 @@
       cols: ["Structured", "Unstructured"],
       answer: [0, 1, 1, 0],
       why: "Ledgers and payroll tables hold data in fixed fields, so they are structured. Recordings and photos have no fixed format, so they are unstructured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-15", o: "c7c", type: "mc", marks: 1, diff: 2,
@@ -788,7 +788,7 @@
       answer: 1,
       wrong: { 0: "An interim audit is a visit part-way through the year, not testing as transactions happen.", 2: "A statutory audit is one required by law, however it is carried out." },
       why: "Continuous auditing uses analytics to test transactions as they occur, so problems are found quickly instead of months later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c7d: blockchain and distributed ledgers
@@ -799,7 +799,7 @@
       answer: 2,
       wrong: { 0: "A blockchain has no single central copy or owner.", 1: "The nominal ledger is a business's general ledger of accounts." },
       why: "A distributed ledger is shared and kept in step across many participants; a blockchain is the best-known form.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-02", o: "c7d", type: "mc", marks: 1, diff: 2,
@@ -812,7 +812,7 @@
       answer: 0,
       wrong: { 1: "No central authority controls a blockchain.", 2: "Copies are held by many participants, not on one server." },
       why: "Each block contains a cryptographic hash of the previous one, so altering an old block breaks every later link and the other copies show the change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-03", o: "c7d", type: "mc", marks: 2, diff: 2,
@@ -826,7 +826,7 @@
       answer: 3,
       wrong: { 0: "No single participant controls approval.", 1: "A blockchain has no central administrator.", 2: "Each block is validated before it is added." },
       why: "Blockchains use a consensus mechanism, such as proof of work or proof of stake, by which participants agree a block is valid before it joins the chain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-04", o: "c7d", type: "match", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A blockchain is decentralised and every participant holds the same record. It shows what was entered and when, not that the event really happened, and entries cannot practically be deleted: errors are reversed by new entries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-05", o: "c7d", type: "mc", marks: 1, diff: 1,
@@ -849,7 +849,7 @@
       answer: 1,
       wrong: { 0: "A standing order is a bank instruction to pay a fixed sum regularly, with no conditions checked.", 2: "A service level agreement sets the standard of service expected; it does not carry itself out." },
       why: "A smart contract is a program on a blockchain that runs by itself, for example releasing payment once a delivery is recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-06", o: "c7d", type: "mr", marks: 2, diff: 2,
@@ -863,7 +863,7 @@
       answer: [1, 3],
       wrong: { 0: "Past records are practically immutable.", 2: "A blockchain works without a central party." },
       why: "Proof-of-work blockchains use large amounts of energy, and a blockchain records whatever is entered: false or mistaken entries are kept just as firmly as true ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-07", o: "c7d", type: "mc", marks: 2, diff: 2,
@@ -877,7 +877,7 @@
       answer: 2,
       wrong: { 0: "Accountants are still needed for judgement and reporting.", 1: "The record shows what was entered, not the quality of the beans.", 3: "Blockchain does not remove the cost of shipping." },
       why: "A shared, tamper-evident record lets every party in the supply chain trace goods and see the same history.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-08", o: "c7d", type: "mc", marks: 2, diff: 3,
@@ -886,7 +886,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: records can be wrong at entry, and judgement is still needed.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "With one shared record there are no separate ledgers to disagree, but entries can still be false or mistaken, and valuation and classification need auditors' judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-09", o: "c7d", type: "mc", marks: 1, diff: 1,
@@ -895,7 +895,7 @@
       answer: 2,
       wrong: { 0: "Cloud computing rents computing resources over the internet.", 1: "RPA uses bots to repeat rule-based tasks." },
       why: "Cryptocurrencies record who owns what on public blockchains, which was the first widespread use of the technology.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-10", o: "c7d", type: "mc", marks: 1, diff: 2,
@@ -904,7 +904,7 @@
       answer: 1,
       wrong: { 0: "A public blockchain is open for anyone to join.", 2: "Permissionless is another name for a public blockchain." },
       why: "A permissioned (private) blockchain restricts who may join and validate, which suits a group of businesses that know one another.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-11", o: "c7d", type: "match", marks: 2, diff: 2,
@@ -918,7 +918,7 @@
       cols: ["Decentralised", "Immutable", "Consensus", "Smart contract"],
       answer: [2, 0, 3, 1],
       why: "Consensus is how participants agree new blocks; decentralised means no central controller; a smart contract carries out terms automatically; immutable means confirmed entries cannot practically be changed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-12", o: "c7d", type: "mc", marks: 2, diff: 3,
@@ -932,7 +932,7 @@
       answer: 1,
       wrong: { 0: "The links are checked by the system itself through the hashes.", 2: "Blocks are approved by consensus, not by an accountant.", 3: "Copying a shared record by hand adds nothing." },
       why: "Blockchain records transactions reliably, but applying accounting standards, such as when to recognise revenue, needs professional judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-13", o: "c7d", type: "mr", marks: 1, diff: 1,
@@ -941,7 +941,7 @@
       answer: [0, 2],
       wrong: { 1: "No one can practically edit confirmed entries, and there is no central administrator." },
       why: "A blockchain is distributed across many nodes, and its blocks are time-stamped and chained in order by hashes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-14", o: "c7d", type: "mc", marks: 1, diff: 2,
@@ -950,7 +950,7 @@
       answer: 1,
       wrong: { 0: "The chain proves what was recorded and when, not that the goods exist." },
       why: "Blockchain secures the record once it is made but cannot check the real world: if a false delivery is entered, it is recorded like any other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-15", o: "c7d", type: "mc", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
       answer: 3,
       wrong: { 0: "Participants generally share the same view of the ledger.", 1: "Blockchains are digital records; paper copies play no part.", 2: "Entries are kept permanently." },
       why: "Because each block is linked by hash to the one before and copies are held by many participants, confirmed entries cannot practically be altered or deleted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c7e: cyber security
@@ -975,7 +975,7 @@
       answer: 1,
       wrong: { 0: "Spyware secretly gathers information.", 2: "Adware displays unwanted advertising." },
       why: "Ransomware locks or encrypts data and demands a ransom for its release, attacking the availability of the organisation's information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-02", o: "c7e", type: "mc", marks: 1, diff: 1,
@@ -988,7 +988,7 @@
       answer: 2,
       wrong: { 0: "This describes phishing.", 1: "This describes spyware such as a keylogger." },
       why: "A denial of service attack overloads a website or system with traffic so that genuine users cannot reach it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-03", o: "c7e", type: "match", marks: 2, diff: 2,
@@ -1002,7 +1002,7 @@
       cols: ["Malware", "Phishing", "Denial of service", "Hacking"],
       answer: [1, 2, 3, 0],
       why: "A fake message seeking credentials is phishing; overwhelming a site with traffic is (distributed) denial of service; unauthorised entry through a weakness is hacking; harmful hidden software is malware.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-04", o: "c7e", type: "mc", marks: 2, diff: 2,
@@ -1011,7 +1011,7 @@
       answer: 2,
       wrong: { 0: "The firewall did not stop the attack and cannot restore files.", 1: "Training helps prevent attacks but cannot restore lost files.", 3: "Encryption protects confidentiality; it cannot undo the attacker's encryption." },
       why: "A back-up kept apart from the network cannot be reached by the ransomware, so the files can be restored without paying.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-05", o: "c7e", type: "mc", marks: 1, diff: 1,
@@ -1020,7 +1020,7 @@
       answer: 0,
       wrong: { 1: "A back-up is a copy of data kept for recovery.", 2: "A patch is a software update that fixes a weakness." },
       why: "A firewall filters network traffic against set rules, blocking unauthorised connections into or out of the organisation's network.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-06", o: "c7e", type: "mr", marks: 2, diff: 2,
@@ -1035,7 +1035,7 @@
       answer: [1, 3],
       wrong: { 0: "Back-ups help recovery but do not stop stolen logins being used.", 2: "Extra capacity helps against denial of service, not phishing.", 4: "Drive encryption protects lost or stolen devices." },
       why: "Trained staff are less likely to fall for the email, and multi-factor authentication means a stolen password alone is not enough to log in.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-07", o: "c7e", type: "mc", marks: 2, diff: 3,
@@ -1044,7 +1044,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: encrypted data can still be intercepted.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
       why: "Encryption does not stop data being captured or stolen; it scrambles it so that only someone with the key can read it, protecting confidentiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-08", o: "c7e", type: "match", marks: 2, diff: 2,
@@ -1058,7 +1058,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Viruses spread through infected files; updates fix known flaws; cyber security protects networks, devices, programs and data. A firewall filters traffic but cannot stop, for example, a member of staff being tricked by phishing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-09", o: "c7e", type: "mc", marks: 1, diff: 2,
@@ -1067,7 +1067,7 @@
       answer: 0,
       wrong: { 1: "Segregation of duties splits the stages of a task between different people.", 2: "Multi-factor authentication checks identity; it does not set what a user may reach." },
       why: "Least privilege limits each user to what their role needs, so a stolen login or a careless user can do less harm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-10", o: "c7e", type: "mc", marks: 2, diff: 1,
@@ -1081,7 +1081,7 @@
       answer: 0,
       wrong: { 1: "Reputational damage is a common consequence.", 2: "Regulators may fine a business that fails to protect personal data.", 3: "Attacks often halt systems and operations." },
       why: "Attacks bring disruption, loss of trust, possible fines and financial loss. A claim history tends to raise, not lower, insurance costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-11", o: "c7e", type: "mc", marks: 1, diff: 1,
@@ -1094,7 +1094,7 @@
       answer: 1,
       wrong: { 0: "Patches fix software; they do not encrypt data.", 2: "Back-ups are still needed for recovery." },
       why: "Attackers look for known flaws in out-of-date software; installing patches quickly closes those gaps.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-12", o: "c7e", type: "mr", marks: 1, diff: 1,
@@ -1103,7 +1103,7 @@
       answer: [0, 2],
       wrong: { 1: "A firewall is a protection, not malicious software." },
       why: "A trojan disguises itself as useful software, and a worm copies itself across networks on its own: both are malicious software.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-13", o: "c7e", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       answer: 3,
       wrong: { 0: "Denial of service floods a system with traffic.", 1: "A worm spreads by itself across networks; this is a deceptive message.", 2: "Firewalls filter traffic; this is a deception aimed at a person." },
       why: "A message that poses as a trusted person to trick a senior manager into paying money is targeted (spear) phishing, sometimes called whaling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-14", o: "c7e", type: "match", marks: 2, diff: 2,
@@ -1126,7 +1126,7 @@
       ],
       answer: [2, 0, 3, 1],
       why: "Back-ups allow recovery; firewalls filter traffic; training helps people spot and avoid attacks; encryption keeps data confidential without the key.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-15", o: "c7e", type: "mc", marks: 1, diff: 1,
@@ -1135,7 +1135,7 @@
       answer: 2,
       wrong: { 0: "Encryption scrambles data; it does not check who is logging in.", 1: "A firewall filters network traffic." },
       why: "Multi-factor authentication needs two or more proofs of identity, so a stolen password on its own is not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1155,7 +1155,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "The cloud replaces upfront hardware spending with fees, scales quickly and depends on a connection. The firm keeps its duty of confidentiality to clients; the provider does not take it over.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c7-01-2", type: "mr", marks: 2, diff: 2,
@@ -1171,10 +1171,10 @@
           answer: [0, 3],
           wrong: { 1: "Speed does nothing against phishing.", 2: "Back-ups aid recovery but do not stop a stolen password being used.", 4: "Where the data is hosted does not stop staff being tricked.", 5: "New hardware does not stop phishing." },
           why: "The incident was phishing. Training makes staff likelier to spot fake emails, and multi-factor authentication stops a stolen password alone giving access.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c7-02", area: "c", o: ["c7b", "c7c", "c7d"],
@@ -1192,7 +1192,7 @@
           cols: ["Robotic process automation", "Machine learning", "Data analytics", "Blockchain"],
           answer: [2, 0, 3, 1],
           why: "Testing a whole population is data analytics; a bot repeating fixed rules is RPA; a shared, tamper-evident ledger is blockchain; a tool that learns from past claims is machine learning.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c7-02-2", type: "mr", marks: 2, diff: 3,
@@ -1207,10 +1207,10 @@
           answer: [1, 3],
           wrong: { 0: "Auditors must still judge what the exceptions mean.", 2: "A blockchain records what is entered, not whether it is true.", 4: "RPA follows fixed rules and fails when inputs change." },
           why: "An automated rule repeats any error on every item it handles, and machine learning copies patterns, including bias, from its training data.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

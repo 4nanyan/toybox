@@ -182,7 +182,7 @@
       answer: 2,
       wrong: { 0: "Marketing deals with customers and demand, not buying materials.", 1: "Treasury manages cash, borrowing and financial risk." },
       why: "Procurement (purchasing) finds and selects suppliers and raises purchase orders; the accounting function then records and pays for what is bought.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "mc", marks: 1, diff: 1,
@@ -191,7 +191,7 @@
       answer: 0,
       wrong: { 1: "A sales invoice is what the business sends to its own customers.", 2: "A price list does not show that the goods ordered actually arrived." },
       why: "The three-way match compares what was ordered (purchase order), what arrived (goods received note) and what is charged (invoice) before payment is approved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 1, diff: 2,
@@ -200,7 +200,7 @@
       answer: 2,
       wrong: { 0: "Production is planned to meet forecast sales, so it follows the sales budget.", 1: "The cash budget draws on all the other budgets, so it comes late." },
       why: "Sales are usually the principal budget factor. Marketing's sales forecast sets the sales budget, from which production, purchasing and cash budgets follow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -214,7 +214,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "HR supplies payroll's employee data, and production is planned from forecast sales. Accounting records and reports production costs, and cares about inventory because it ties up cash and must be valued.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -228,7 +228,7 @@
       answer: 3,
       wrong: { 0: "A discount lowers the unit cost; that is why Priya wants it.", 1: "Buying in bulk does not stop the dye being used, unless it spoils.", 2: "A discount received on purchases reduces purchase cost; it is not a sales expense." },
       why: "Bulk buying saves on price but raises holding costs (storage, insurance, spoilage) and ties up cash in inventory. Finance weighs these against the discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "mr", marks: 1, diff: 1,
@@ -237,7 +237,7 @@
       answer: [0, 2],
       wrong: { 1: "Advertising designs come from marketing or an agency, not from accounting." },
       why: "Accounting supplies cost data that marketing needs to set prices, and reports which products, regions or customers earn the most margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 1, diff: 1,
@@ -246,7 +246,7 @@
       answer: 0,
       wrong: { 1: "Credit control usually sits in finance and accounting, apart from sales, so that credit decisions are not made only to win orders." },
       why: "Credit control sets credit limits, monitors receivables and collects debts. It normally reports within finance, which is why it can clash with sales staff keen to offer credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
       answer: 3,
       wrong: { 0: "Procurement deals with suppliers, not customers' credit.", 1: "HR deals with staff, not customer terms.", 2: "Production planning schedules output; it does not set credit terms." },
       why: "Credit control, in the finance function, decides how much credit each customer gets. Sales may want generous terms to win orders, while credit control protects cash flow and limits bad debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -264,7 +264,7 @@
       cols: ["Procurement", "Marketing", "Accounting", "Production"],
       answer: [1, 2, 0, 3],
       why: "Marketing forecasts sales; accounting (payroll) pays staff; procurement raises purchase orders to suppliers; production schedules what is made and when.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -273,7 +273,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: budgets are built with information from the departments that must meet them.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: orders, hours, output and sales come from other departments." },
       why: "Accounting relies on data from every function (purchase orders, timesheets, output, sales) and coordinates budgets with the departments, using their knowledge rather than imposing figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "mc", marks: 1, diff: 2,
@@ -286,7 +286,7 @@
       answer: 1,
       wrong: { 0: "Paying approved supplier invoices is an accounting task.", 2: "Monitoring spending against budget is an accounting task." },
       why: "Whether materials meet the technical specification is judged by procurement with production or engineering. Accounting pays suppliers and reports spending against budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 0,
       wrong: { 1: "Production answers for how much film is used, and usage matched the budget.", 2: "Marketing does not buy packaging materials.", 3: "HR deals with staff, not material prices." },
       why: "A material price variance is normally the responsibility of procurement, which negotiates with suppliers. A usage variance would be a question for production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "mr", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       answer: [0, 2],
       wrong: { 1: "The advertising budget concerns marketing.", 3: "Recruitment is a human resources task.", 4: "Delivery dates are agreed by sales with production planning." },
       why: "Accounting sets standard costs and reports variances against them, so production managers can see where costs differ from plan and act.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-14", o: "c1a", type: "mc", marks: 1, diff: 1,
@@ -319,7 +319,7 @@
       answer: 2,
       wrong: { 0: "Quality control checks products and processes, not staff records.", 1: "Procurement buys goods and services from suppliers." },
       why: "Human resources keeps staff records (contracts, pay rates, starters and leavers); payroll uses them to pay the right people the right amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-15", o: "c1a", type: "match", marks: 1, diff: 1,
@@ -328,7 +328,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1],
       why: "IT runs, supports and secures the accounting systems. Prices are set by marketing with cost information from accounting, not by IT.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1b: the financial side of production and production planning
@@ -339,7 +339,7 @@
       answer: 1,
       wrong: { 0: "Production overheads are the indirect costs, not the direct ones.", 2: "Total cost also includes overheads and non-production costs." },
       why: "Prime cost is the sum of all direct costs: those traced to each unit made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 1, diff: 1,
@@ -348,7 +348,7 @@
       answer: 0,
       wrong: { 1: "Materials used rise in total with output, so they are variable.", 2: "Packaging per unit rises in total with output, so it is variable." },
       why: "A fixed cost stays the same in total over a range of output. Factory rent is paid whether the factory makes many units or few.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       cols: ["Prevention", "Appraisal", "Internal failure", "External failure"],
       answer: [3, 0, 2, 1],
       why: "Warranty repairs arise after goods reach the customer (external failure). Training stops defects (prevention). Rework before dispatch is internal failure. Inspection checks quality (appraisal).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       answer: 0,
       wrong: { 1: "JIT keeps inventory low, so holding costs and storage fall.", 2: "JIT needs smaller, more frequent deliveries, so ordering activity rises.", 3: "Less inventory means less cash tied up." },
       why: "Just-in-time cuts inventory, so holding costs and tied-up cash fall. With little buffer stock, a late delivery can stop production, so it needs reliable suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "mr", marks: 1, diff: 1,
@@ -385,7 +385,7 @@
       answer: [0, 2],
       wrong: { 1: "Lost sales are a stockout cost: a cost of holding too little, not of holding inventory." },
       why: "Holding costs include storage, insurance, obsolescence, damage and the cost of cash tied up. Stockout costs arise when inventory runs out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 1, diff: 2,
@@ -394,7 +394,7 @@
       answer: 1,
       wrong: { 0: "More inventory cuts stockout and ordering costs, but raises holding costs, so the total does not always fall." },
       why: "Inventory costs pull in opposite directions: holding costs rise with stock levels, while ordering and stockout costs fall. Planning seeks the balance, not the most stock.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Prevention aims to stop defects, and testing incoming materials is appraisal. Scrap found before goods leave is internal failure, and better prevention usually reduces failure costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -417,7 +417,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the same fixed costs over fewer units raise cost per unit.", 1: "Statement 1 is also correct: with no spare capacity, extra output needs extra resources.", 3: "Both statements are correct." },
       why: "Full capacity leaves no room for extra output without extra cost. Idle capacity still carries its fixed costs, so the cost of each unit made rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 1, diff: 1,
@@ -426,7 +426,7 @@
       answer: 2,
       wrong: { 0: "A fixed cost stays the same in total over a range of output.", 1: "A semi-variable cost has a fixed part, so it does not change in direct proportion." },
       why: "A variable cost, such as materials, rises and falls in total with output, while the cost per unit stays the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -440,7 +440,7 @@
       answer: 3,
       wrong: { 0: "Fixed costs such as rent do not change with the hours worked.", 1: "Prices are set by the market and pricing policy, not automatically by a cost change.", 2: "The overtime premium makes those units dearer to make." },
       why: "An overtime premium raises the labour cost of the units made in those hours. It suits a short peak in demand; a lasting rise may justify more staff or capacity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -455,7 +455,7 @@
       answer: [0, 2],
       wrong: { 1: "A year's supply raises average inventory and its holding costs.", 3: "A larger warehouse adds storage cost and invites more stock.", 4: "More safety stock means more inventory held." },
       why: "Holding costs depend on how much inventory is kept. Smaller, more frequent orders and clearing slow-moving items both lower average inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "mc", marks: 1, diff: 2,
@@ -464,7 +464,7 @@
       answer: 0,
       wrong: { 1: "Rent is paid either way, so a share of it does not change with the decision.", 2: "Money already spent is a sunk cost and cannot be changed by the decision." },
       why: "Only costs that change because of the decision are relevant. The extra (incremental) cost of making is set against the price of buying.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 1, diff: 1,
@@ -473,7 +473,7 @@
       answer: 1,
       wrong: { 0: "Supervisors' pay is an indirect cost of the factory, so it is a production overhead.", 2: "Depreciation of factory machines is an indirect production cost." },
       why: "Production overheads are indirect costs of the factory. Sales commission is a selling cost, outside production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-14", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -487,7 +487,7 @@
       cols: ["Direct materials", "Direct labour", "Direct expenses", "Production overhead"],
       answer: [0, 1, 3, 2],
       why: "Wood and assembly wages are traced to each chair. A royalty per chair is a direct expense. The supervisor oversees all output, so the salary is an indirect production overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-15", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -501,7 +501,7 @@
       answer: 2,
       wrong: { 0: "Making more than demand builds unsold inventory and its costs.", 1: "Never running out means very high holding costs.", 3: "The product range is a marketing and strategy decision." },
       why: "Production planning schedules output to meet demand when it is needed, using capacity, labour and materials efficiently so that cost is kept down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1c: financial issues of marketing; costs and benefits of good service
@@ -512,7 +512,7 @@
       answer: 1,
       wrong: { 0: "Skimming starts with a high price.", 2: "Premium pricing keeps a high price to signal quality." },
       why: "Penetration pricing uses a low launch price to attract buyers fast and build share, accepting lower margins at first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-02", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -521,7 +521,7 @@
       answer: 0,
       wrong: { 1: "Competitive pricing follows rivals' prices, not the firm's own cost.", 2: "Penetration pricing sets a low launch price to win share." },
       why: "Cost-plus pricing starts from the cost of the product and adds a mark-up, so it needs reliable cost information from accounting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-03", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
       answer: 2,
       wrong: { 0: "Penetration starts with a low price to win share.", 1: "Cost-plus starts from cost, not from what early buyers will pay.", 3: "There are no rivals yet to match." },
       why: "Price skimming charges a high launch price while a product is new and unique, then lowers it in steps as rivals enter and demand from keen buyers is used up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Advertising returns are uncertain and spread over time, and the marketing budget plans promotion spending. Discounts cut margins, and customers differ in the cost of serving them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: [0, 2],
       wrong: { 1: "Prompt payment lowers the cost of credit, making the customer more profitable.", 3: "Standard stock items are cheap to supply.", 4: "Self-collection saves delivery cost." },
       why: "Customer profitability depends on the cost to serve. Many small orders raise handling and delivery costs, and returns add handling, checking and refund costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -568,7 +568,7 @@
       answer: 2,
       wrong: { 0: "Good service usually needs more training, not less.", 1: "Good service usually needs enough staff to respond quickly, not fewer." },
       why: "Satisfied customers tend to stay and buy again, and keeping customers usually costs less than winning new ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-07", o: "c1c", type: "mr", marks: 1, diff: 1,
@@ -577,7 +577,7 @@
       answer: [0, 2],
       wrong: { 1: "Repeat orders are a benefit of good service, not a cost." },
       why: "Good service costs money in staff, training and systems. The benefits, such as loyalty and repeat orders, come later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: benefits such as loyalty and recommendations are uncertain and hard to put a figure on.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: winning new customers needs promotion and selling effort." },
       why: "Retaining customers is usually cheaper than attracting new ones. The costs of service can be estimated, but its benefits come over time and are uncertain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       answer: 3,
       wrong: { 0: "Break-even analysis finds the sales needed to cover costs, not profit by customer.", 1: "Variance analysis compares actual results with budget.", 2: "Market research studies customers' needs and the market, not their profit." },
       why: "Customer profitability analysis sets each customer's revenue against the costs of serving it, showing that a large customer by sales can be unprofitable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-10", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -604,7 +604,7 @@
       answer: 2,
       wrong: { 0: "Capital expenditure is spending on long-term assets such as machines.", 1: "The production budget plans output, not promotion." },
       why: "The marketing budget plans spending on advertising, promotion, market research and selling for the period, agreed with finance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-11", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       cols: ["Competitive", "Skimming", "Penetration", "Cost-plus"],
       answer: [2, 3, 0, 1],
       why: "Penetration starts low to win share; cost-plus adds a mark-up to cost; competitive pricing follows rivals; skimming starts high and comes down as rivals arrive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-12", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -627,7 +627,7 @@
       answer: 0,
       wrong: { 1: "Unless cost falls too, a lower price leaves less profit on each unit; the extra volume must make up for it." },
       why: "Margin is price less cost. A discount cuts the price, so each discounted unit earns less, and finance checks whether the extra sales cover the loss of margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-13", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -636,7 +636,7 @@
       answer: 1,
       wrong: { 0: "Agency fees are a promotion cost.", 2: "Free samples cost money to make and give away, so they are a promotion cost." },
       why: "Interest received is income from investing cash, not a cost of promoting the business. Agency fees and free samples are both promotion spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-14", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       answer: 2,
       wrong: { 0: "More staff usually means more training, not less.", 1: "Faster check-in does not reduce the number of rooms.", 3: "Staffing levels do not change the rent." },
       why: "Better service makes guests more likely to return and recommend the hotel. These benefits are set against the cost of the extra staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-15", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -664,7 +664,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Helpline staff, complaint-handling training and complaint systems all cost money to provide. Repeat purchases are a benefit that good service brings, not a cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-16", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -678,7 +678,7 @@
       answer: 3,
       wrong: { 0: "Credit terms to customers do not change what suppliers charge.", 1: "Credit terms affect when customers pay, not how long inventory is held.", 2: "Credit terms do not change sales staff pay." },
       why: "Longer credit doubles the time customers take to pay, so receivables, their financing cost and the risk of bad debts rise. Finance weighs these against the profit on extra orders.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -698,7 +698,7 @@
           cols: ["Prevention", "Appraisal", "Internal failure", "External failure"],
           answer: [3, 0, 1, 2],
           why: "Warranty repairs arise after sale (external failure). Training stops defects (prevention). Checking incoming frames is appraisal. Scrap found inside the factory is internal failure.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-2", type: "mr", marks: 2, diff: 2,
@@ -713,10 +713,10 @@
           answer: [0, 2],
           wrong: { 1: "More frames in stock makes shortages less likely, so stockout costs fall.", 3: "Larger stock means fewer, bigger orders, so ordering costs fall.", 4: "Holding more frames does nothing to the quality of the welds." },
           why: "Holding more inventory raises holding costs (insurance, storage, cash tied up), while stockout and ordering costs fall. The finance director weighs these against each other.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c1-02", area: "c", o: ["c1a", "c1c"],
@@ -734,7 +734,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "A high launch price cut as rivals arrive is skimming. Longer credit raises receivables. Free delivery adds cost to small orders, lowering their profit. Accounting supplies product costs for pricing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-02-2", type: "mr", marks: 2, diff: 2,
@@ -750,10 +750,10 @@
           answer: [0, 1],
           wrong: { 2: "Sales revenue increases the customer's profit.", 3: "Dividends are paid out of profit to owners; they are not a cost of serving a customer.", 4: "Interest received is income and is not tied to any customer.", 5: "The share price is not a cost of serving any customer." },
           why: "Customer profitability analysis deducts the costs of serving each customer, such as deliveries and discounts, from the revenue it brings.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

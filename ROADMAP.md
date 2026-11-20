@@ -552,6 +552,16 @@ it blind (`solve`) and a third has checked facts and wording (`fact`).
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.
 
+**Phase 3, live 2026-11-20.** Area C: C1 Accounting and other business functions, C2 Accounting and finance
+functions, C3 Regulation and financial crime, C4 Financial information, C5 Financial systems and technology, C6 Internal
+controls, C7 Advances in technology; 26 outcomes, 26 lessons, 398 questions and 14 multi-task questions. Same pipeline
+as area B. Two blind solvers agreed with 425 of 426 keys (the one miss, c5a-15, was the solver's: paying suppliers
+sooner lengthens the cash cycle); one arguable row was replaced (c1c-15). Fact checks of every question and of all 26
+lessons found no wrong key; fixed: definitions of internal control and internal check that followed the textbook
+wording too closely (reworded throughout c6), a record-keeping point that echoed one country's law, "external audit is
+required for most companies" (now: above a size limit), "expensed" for depreciated machinery, and a four-part picture
+titled as the fraud triangle.
+
 **Phase 2, live 2026-11-20.** Area B: B1 Formal and informal organisation, B2 Organisational structure, B3
 Organisational culture, B4 Committees and corporate governance, B5 Sustainable business practices; 17 outcomes,
 17 lessons, 265 questions and 10 multi-task questions. Written one part per agent from FORMAT.md; then two blind
