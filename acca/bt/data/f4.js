@@ -1,0 +1,529 @@
+// ACCA BT part F4: Ethical conflicts and dilemmas. Original content (see acca/tools/FORMAT.md).
+(window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).f4 = {
+  lessons: {
+    f4a: {
+      cap: "Threats to ethics",
+      tldr: "Conflicts arise when duties pull apart; five threats name the pressures: self-interest, self-review, advocacy, familiarity, intimidation.",
+      icon: "warning",
+      points: [
+        { h: "Where conflicts arise", t: "When an accountant's **duty to act ethically** pulls against something else: the **employer's wishes**, a **client's demands**, their **own interests**, **loyalty to colleagues**, or the needs of **different stakeholders** at once." },
+        { h: "Typical pressures", t: "Pressure to meet **targets** or show better results, to **keep quiet** about a mistake, to cut corners on a **deadline**, or to favour a friend. Most conflicts come from such everyday pressure, not open fraud." },
+        { h: "Self-interest", t: "A **financial or other personal interest** could sway judgement: a bonus tied to reported profit, shares in a supplier, a loan from a client, or fear of losing one's job." },
+        { h: "Self-review", t: "Someone must **check or rely on their own earlier work** or judgement, so they are unlikely to spot or admit its faults, e.g. reviewing a forecast they prepared." },
+        { h: "Advocacy", t: "Someone **promotes a client's or employer's position** so strongly that their objectivity suffers, e.g. arguing for the employer in a dispute or promoting its shares to investors." },
+        { h: "Familiarity", t: "A **long or close relationship** makes someone too trusting or sympathetic: a close friend or relative in the business, or years of working with the same supplier or client." },
+        { h: "Intimidation", t: "**Actual or perceived pressure** stops someone acting objectively: a threat of dismissal or of losing a client, or a **dominant manager** who will not be challenged." },
+        { h: "Threats are not breaches", t: "A threat is a **risk** to ethical behaviour, not wrongdoing in itself. The accountant must **spot it**, judge how serious it is, and reduce it with **safeguards** (F4(c)) or step away." }
+      ],
+      visual: {
+        kind: "compare", title: "The five threats",
+        cols: ["What causes it", "Example"],
+        rows: [
+          { h: "Self-interest", cells: ["A personal gain at stake", "Bonus tied to reported profit"] },
+          { h: "Self-review", cells: ["Checking one's own earlier work", "Reviewing a forecast one prepared"] },
+          { h: "Advocacy", cells: ["Promoting a side too strongly", "Arguing for the employer in a dispute"] },
+          { h: "Familiarity", cells: ["A long or close relationship", "A close friend runs the supplier"] },
+          { h: "Intimidation", cells: ["Actual or perceived pressure", "Told to agree or be dismissed"] }
+        ]
+      },
+      terms: [
+        { t: "Ethical conflict", d: "A situation in which acting ethically clashes with another interest, such as the employer's wishes or the accountant's own gain." },
+        { t: "Self-interest threat", d: "The risk that a financial or other personal interest improperly influences judgement or behaviour." },
+        { t: "Self-review threat", d: "The risk that someone does not properly evaluate work or judgements they made earlier." },
+        { t: "Advocacy threat", d: "The risk that promoting a client's or employer's position compromises objectivity." },
+        { t: "Familiarity threat", d: "The risk that a long or close relationship makes someone too sympathetic or too trusting." },
+        { t: "Intimidation threat", d: "The risk that actual or perceived pressure, including attempts at undue influence, stops someone acting objectively." }
+      ],
+      example: {
+        scenario: "Leona is the management accountant at Pellow Garden Centres Ltd. Her bonus depends on annual profit. Her husband owns the firm that supplies the company's compost, and the finance director has told her that 'people who query my figures do not last long here'.",
+        steps: [
+          "Bonus linked to profit: a self-interest threat when she prepares the results.",
+          "Husband owns a supplier: a familiarity threat (and a personal interest) when she reviews supplier costs.",
+          "The finance director's warning: an intimidation threat, as she may be afraid to challenge his figures.",
+          "Each is a risk, not yet a breach: she should recognise them and look for safeguards."
+        ],
+        answer: "Naming each threat tells Leona where her judgement is at risk and which safeguards she needs."
+      },
+      traps: [
+        { wrong: "Advocacy means being bullied into agreeing.", right: "That is intimidation. Advocacy is promoting a position yourself so strongly that objectivity suffers." },
+        { wrong: "A close relationship is a self-interest threat.", right: "It is a familiarity threat; self-interest is about a personal gain at stake." },
+        { wrong: "Self-review means checking someone else's work.", right: "It means checking or relying on your own earlier work." },
+        { wrong: "Intimidation needs an open threat.", right: "Perceived pressure, such as a dominant manager, is enough." },
+        { wrong: "Spotting a threat means a breach has happened.", right: "A threat is a risk; it becomes a breach only if it sways what is done." }
+      ],
+      check: {
+        q: "An accountant who holds shares in a company she is asked to assess faces which threat?",
+        options: ["Advocacy", "Self-interest", "Self-review"],
+        answer: 1,
+        why: "Owning shares gives her a financial interest in the outcome, which could sway her judgement: a self-interest threat."
+      }
+    },
+    f4c: {
+      cap: "Dilemmas, safeguards",
+      tldr: "Safeguards from the profession, workplace and individual reduce threats; a dilemma is worked from the facts up to escalating or withdrawing.",
+      icon: "shield",
+      points: [
+        { h: "What a dilemma is", t: "An **ethical dilemma** is a choice in which **every option has an ethical cost**, or duties point different ways, e.g. loyalty to the employer against honesty to investors." },
+        { h: "Safeguards", t: "**Safeguards** are actions or measures that remove a threat or reduce it to an **acceptable level**. They come from three sources: the **profession** (and law and regulation), the **work environment** and the **individual**." },
+        { h: "From the profession", t: "Entry **education, training and experience**, **continuing professional development (CPD)**, professional **standards and codes**, **monitoring** of members, **disciplinary procedures**, and laws and corporate governance rules." },
+        { h: "From the workplace", t: "**Internal controls**, an **ethics policy** and a strong ethical culture, **leaders** who stress ethics, **review** of work by someone else, **rotation** of staff, careful **recruitment**, and a clear **whistleblowing** route." },
+        { h: "From the individual", t: "Keeping up with **CPD** and standards, keeping **records** of difficult issues and decisions, using a **mentor** or professional network, and getting advice from the **professional body** or a lawyer." },
+        { h: "Resolving a dilemma", t: "**Establish the facts**; identify the **ethical issues** and the **principles** at stake; follow **internal procedures**; weigh the **alternatives** and their consequences; then **consult**, **escalate** if unresolved, and **withdraw** as a last resort." },
+        { h: "Consult and escalate", t: "**Consult** a trusted colleague, the professional body's helpline or a lawyer (keeping confidentiality). **Escalate** up the chain: a senior manager, the **audit committee** or the board." },
+        { h: "Withdraw last", t: "If the threat cannot be reduced, the accountant should **refuse to be associated** with the matter, and may have to **resign**. Keep notes of each step taken throughout." }
+      ],
+      visual: {
+        kind: "flow", title: "Working through a dilemma",
+        steps: [
+          { h: "Facts", t: "Find out exactly what has happened and who is involved" },
+          { h: "Issues and principles", t: "Name the ethical issues and the principles at stake" },
+          { h: "Procedures", t: "Follow the organisation's own policies and routes" },
+          { h: "Alternatives", t: "Weigh each option and its consequences" },
+          { h: "Consult, escalate", t: "Seek advice, then raise it higher if unresolved" },
+          { h: "Withdraw", t: "As a last resort, step away or resign" }
+        ]
+      },
+      terms: [
+        { t: "Ethical dilemma", d: "A situation in which a choice must be made between options that each carry an ethical cost, or between conflicting duties." },
+        { t: "Safeguard", d: "An action or measure that removes a threat to ethical behaviour or reduces it to an acceptable level." },
+        { t: "Continuing professional development (CPD)", d: "Learning that professionals keep up throughout their careers to stay competent." },
+        { t: "Escalation", d: "Raising an unresolved concern with a higher level of authority, such as senior management or the audit committee." },
+        { t: "Withdrawal", d: "Refusing to remain associated with a matter, or resigning, when a threat cannot be reduced to an acceptable level." }
+      ],
+      example: {
+        scenario: "Oskar, a newly qualified accountant at Fenwold Builders Ltd, sees that his manager has recorded next year's sales in this year's accounts. The manager tells him it is normal practice and to leave it alone.",
+        steps: [
+          "Facts: check the invoices and dates to be sure the sales belong to next year.",
+          "Issues and principles: misstated accounts breach integrity; agreeing to stay silent would breach objectivity.",
+          "Internal procedures: read Fenwold's ethics policy and whistleblowing route.",
+          "Alternatives: say nothing, correct the entry, or raise it with someone senior.",
+          "Consult and escalate: ask the professional body's helpline, then raise it with the finance director or audit committee.",
+          "Withdraw: if the accounts are still wrong, refuse to be linked to them and consider resigning. Note every step."
+        ],
+        answer: "Working step by step lets Oskar act on facts, use the safeguards around him, and reach withdrawal only if all else fails."
+      },
+      traps: [
+        { wrong: "Resign as soon as a problem appears.", right: "Withdrawal is the last step, after the facts, internal procedures, consulting and escalating." },
+        { wrong: "CPD is a safeguard from the work environment.", right: "CPD is required by the profession; keeping it up is also the individual's own safeguard." },
+        { wrong: "Internal controls are a safeguard created by the profession.", right: "They are set by the employer, so they belong to the work environment." },
+        { wrong: "Safeguards must remove every threat.", right: "They remove a threat or reduce it to an acceptable level." },
+        { wrong: "Consulting outsiders lets you share every detail.", right: "Confidentiality still applies; seek advice without disclosing more than needed." }
+      ],
+      check: {
+        q: "What should an accountant do first when facing an ethical dilemma?",
+        options: ["Resign at once", "Establish the facts", "Tell the press"],
+        answer: 1,
+        why: "Resolving a dilemma starts with being clear about the facts; withdrawing comes only at the end, and going public is rarely appropriate."
+      }
+    }
+  },
+  questions: [
+    // f4a: where ethical conflicts arise and the five threats
+    {
+      id: "f4a-01", o: "f4a", type: "mc", marks: 1, diff: 1,
+      stem: "The risk that a financial or other personal interest will improperly influence an accountant's judgement is a ________ threat.\nWhich word(s) correctly complete this sentence?",
+      options: ["familiarity", "self-review", "self-interest"],
+      answer: 2,
+      wrong: { 0: "Familiarity comes from a long or close relationship.", 1: "Self-review comes from checking one's own earlier work." },
+      why: "A self-interest threat arises when the accountant stands to gain or lose personally, for example through a bonus, shares or job security.",
+      rev: []
+    },
+    {
+      id: "f4a-02", o: "f4a", type: "match", marks: 2, diff: 2,
+      stem: "Match each situation to the main threat it creates.",
+      rows: [
+        "An accountant reviews a costing system she designed last year.",
+        "An accountant's bonus rises if reported profit rises.",
+        "An accountant is told he will be dismissed unless he signs off the figures.",
+        "An accountant has dealt with the same supplier's owner for twenty years."
+      ],
+      cols: ["Self-interest", "Self-review", "Familiarity", "Intimidation"],
+      answer: [1, 0, 3, 2],
+      why: "Checking her own system is self-review; a profit-linked bonus is self-interest; a threat of dismissal is intimidation; a long relationship with the supplier is familiarity.",
+      rev: []
+    },
+    {
+      id: "f4a-03", o: "f4a", type: "mc", marks: 1, diff: 2,
+      stem: "An accountant who promotes his employer's position so strongly in a dispute that his objectivity suffers faces a(n) ________ threat.\nWhich word(s) correctly complete this sentence?",
+      options: ["advocacy", "intimidation", "self-interest"],
+      answer: 0,
+      wrong: { 1: "Intimidation is pressure put on the accountant, not his own promotion of a position.", 2: "Self-interest needs a personal gain at stake, which is not described." },
+      why: "Advocacy threats arise when an accountant takes the side of an employer or client and argues for it, so that objectivity is compromised.",
+      rev: []
+    },
+    {
+      id: "f4a-04", o: "f4a", type: "mc", marks: 2, diff: 2,
+      stem: "Mei is a management accountant at Crowfield Textiles. The managing director, a forceful man who dislikes being questioned, often reminds staff that 'my door is always open, on the way out'. Mei is reluctant to report that his favourite project is over budget. Which threat does Mei face?",
+      options: ["Advocacy", "Familiarity", "Self-review", "Intimidation"],
+      answer: 3,
+      wrong: { 0: "Mei is not promoting anyone's position.", 1: "There is no long or close relationship making her too sympathetic.", 2: "She is not checking her own earlier work." },
+      why: "The managing director's manner creates perceived pressure that discourages Mei from reporting honestly. Perceived pressure is enough for an intimidation threat.",
+      rev: []
+    },
+    {
+      id: "f4a-05", o: "f4a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following create a self-interest threat for an accountant?",
+      options: [
+        "Holding shares in a customer whose credit limit she sets",
+        "Reviewing a budget she prepared herself",
+        "Being worried about keeping her job",
+        "Working closely with the same auditor for many years",
+        "Speaking for her employer at a planning inquiry"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Reviewing her own budget is a self-review threat.", 3: "A long working relationship is a familiarity threat.", 4: "Speaking for the employer is an advocacy threat." },
+      why: "Self-interest threats come from what the accountant personally stands to gain or lose: a shareholding in the customer, or fear for her job.",
+      rev: []
+    },
+    {
+      id: "f4a-06", o: "f4a", type: "mc", marks: 1, diff: 1,
+      stem: "A long or close relationship that makes an accountant too trusting of someone's work creates a ________ threat.\nWhich word(s) correctly complete this sentence?",
+      options: ["familiarity", "advocacy", "intimidation"],
+      answer: 0,
+      wrong: { 1: "Advocacy is promoting a position.", 2: "Intimidation is pressure, actual or perceived." },
+      why: "Familiarity threats arise from long association or close personal ties, which can make someone too sympathetic to, or too accepting of, another person's work.",
+      rev: []
+    },
+    {
+      id: "f4a-07", o: "f4a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about threats to ethical behaviour true or false?",
+      rows: [
+        "A threat is a breach of ethics in itself.",
+        "Intimidation can come from perceived as well as actual pressure.",
+        "Self-review means checking another person's work.",
+        "Conflicts can arise between an employer's wishes and professional duties."
+      ],
+      cols: ["True", "False"],
+      answer: [1, 0, 1, 0],
+      why: "A threat is a risk, not yet a breach. Perceived pressure is enough for intimidation. Self-review is checking one's own work. Conflicts often arise between what an employer wants and professional duty.",
+      rev: []
+    },
+    {
+      id: "f4a-08", o: "f4a", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements.\n1. An accountant whose sister is the sales director of a supplier faces a familiarity threat when reviewing that supplier's prices.\n2. An accountant who prepares a profit forecast and later checks it faces a self-review threat.\nWhich is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: checking one's own forecast is self-review.", 1: "Statement 1 is also correct: a close family tie creates familiarity.", 3: "Both statements describe threats correctly." },
+      why: "A close relative in a supplier makes the accountant too sympathetic (familiarity), and checking work she prepared herself means she is unlikely to spot its faults (self-review).",
+      rev: []
+    },
+    {
+      id: "f4a-09", o: "f4a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT one of the five threats to ethical behaviour?",
+      options: ["Advocacy", "Confidentiality", "Familiarity"],
+      answer: 1,
+      wrong: { 0: "Advocacy is one of the five threats.", 2: "Familiarity is one of the five threats." },
+      why: "The five threats are self-interest, self-review, advocacy, familiarity and intimidation. Confidentiality is a fundamental principle, not a threat.",
+      rev: []
+    },
+    {
+      id: "f4a-10", o: "f4a", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are situations in which an ethical conflict commonly arises for an accountant in business?",
+      options: [
+        "The employer wants results shown better than they are",
+        "The accountant takes paid annual leave",
+        "A colleague asks the accountant to hide a mistake"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Taking annual leave sets no duty against another interest." },
+      why: "Ethical conflicts arise when duty pulls against something else: pressure from the employer to present results favourably, or loyalty to a colleague who wants an error hidden.",
+      rev: []
+    },
+    {
+      id: "f4a-11", o: "f4a", type: "mc", marks: 2, diff: 2,
+      stem: "Rhys, the financial controller of Tarnbrook Leisure, is asked to present the company's case to the bank for a larger loan. He finds himself playing down the company's falling sales. Which threat is Rhys facing?",
+      options: ["Self-review", "Intimidation", "Advocacy", "Familiarity"],
+      answer: 2,
+      wrong: { 0: "Rhys is not checking his own earlier work.", 1: "No pressure from others is described.", 3: "No long or close relationship is described." },
+      why: "Rhys is promoting his employer's position to the bank, and doing so is leading him to present information less objectively: an advocacy threat.",
+      rev: []
+    },
+    {
+      id: "f4a-12", o: "f4a", type: "match", marks: 2, diff: 3,
+      stem: "Does each situation create an intimidation threat?",
+      rows: [
+        "A director hints that a junior accountant's contract may not be renewed if she queries his expenses.",
+        "An accountant owns shares in the company's main customer.",
+        "A dominant chief executive makes staff afraid to challenge her figures.",
+        "An accountant represents his employer in a tax dispute."
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Hints about contracts and a dominant chief executive create actual or perceived pressure: intimidation. Owning shares is self-interest; representing the employer in a dispute is advocacy.",
+      rev: []
+    },
+    {
+      id: "f4a-13", o: "f4a", type: "mc", marks: 1, diff: 1,
+      stem: "Checking a set of accounts that you prepared yourself creates which threat?",
+      options: ["Self-review", "Self-interest", "Advocacy"],
+      answer: 0,
+      wrong: { 1: "No personal gain is described.", 2: "You are not promoting anyone's position." },
+      why: "A self-review threat arises when someone evaluates their own earlier work, as they are unlikely to spot or admit its faults.",
+      rev: []
+    },
+    {
+      id: "f4a-14", o: "f4a", type: "mc", marks: 1, diff: 2,
+      stem: "Which threat is MOST likely when an accountant has worked with the same client's managers for many years and has become friends with them?",
+      options: ["Intimidation", "Self-review", "Familiarity"],
+      answer: 2,
+      wrong: { 0: "Nothing suggests pressure on the accountant.", 1: "Nothing suggests he is checking his own work." },
+      why: "Long association and friendship can make an accountant too trusting of the managers' work and too sympathetic to their interests: a familiarity threat.",
+      rev: []
+    },
+    {
+      id: "f4a-15", o: "f4a", type: "mr", marks: 2, diff: 3,
+      stem: "Grace, an accountant at Merrow Dairies, will receive a bonus if a new product line is approved. She also prepared the cost estimates for the line, and is now asked to review them for the board. Which TWO threats does Grace face?",
+      options: ["Self-interest", "Advocacy", "Self-review", "Familiarity", "Intimidation"],
+      answer: [0, 2],
+      wrong: { 1: "She is reviewing, not promoting, the line to outsiders.", 3: "No long or close relationship is described.", 4: "No pressure from others is described." },
+      why: "The bonus tied to approval is a self-interest threat, and reviewing her own cost estimates is a self-review threat.",
+      rev: []
+    },
+
+    // f4c: ethical dilemmas and safeguards
+    {
+      id: "f4c-01", o: "f4c", type: "mc", marks: 1, diff: 1,
+      stem: "An action or measure that removes a threat to ethical behaviour, or reduces it to an acceptable level, is a ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["safeguard", "sanction", "fundamental principle"],
+      answer: 0,
+      wrong: { 1: "A sanction is a penalty applied after a breach.", 2: "A fundamental principle is a standard to keep, such as integrity, not a measure against a threat." },
+      why: "Safeguards are measures that eliminate threats or reduce them to an acceptable level, so that the accountant can comply with the fundamental principles.",
+      rev: []
+    },
+    {
+      id: "f4c-02", o: "f4c", type: "match", marks: 2, diff: 2,
+      stem: "Match each safeguard to the source it comes from.",
+      rows: [
+        "Disciplinary procedures of a professional body",
+        "Rotation of staff between duties",
+        "Keeping records of contentious decisions",
+        "A company's internal controls"
+      ],
+      cols: ["The profession", "The work environment", "The individual"],
+      answer: [0, 1, 2, 1],
+      why: "Disciplinary procedures are run by the profession. Staff rotation and internal controls are set by the employer. Recording one's own contentious decisions is a safeguard the individual creates.",
+      rev: []
+    },
+    {
+      id: "f4c-03", o: "f4c", type: "mc", marks: 1, diff: 2,
+      stem: "When resolving an ethical dilemma, which step should an accountant take first?",
+      options: ["Resign from the post", "Establish the relevant facts", "Escalate to the board"],
+      answer: 1,
+      wrong: { 0: "Withdrawal is the last resort, once other steps have failed.", 2: "Escalation comes after the facts, procedures and alternatives have been considered." },
+      why: "A dilemma is resolved step by step, beginning with the facts; consulting, escalating and finally withdrawing come only if earlier steps do not resolve it.",
+      rev: []
+    },
+    {
+      id: "f4c-04", o: "f4c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are safeguards created by the profession?",
+      options: [
+        "Continuing professional development requirements",
+        "A company's whistleblowing policy",
+        "Monitoring of members' compliance with standards",
+        "Review of work by another employee",
+        "Using a personal mentor"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "A whistleblowing policy is set by the employer: the work environment.", 3: "Review by a colleague is a work-environment safeguard.", 4: "Using a mentor is a safeguard the individual creates." },
+      why: "Professional bodies set CPD requirements and monitor members' compliance, backed by disciplinary procedures. Employer policies and personal steps belong to the other two sources.",
+      rev: []
+    },
+    {
+      id: "f4c-05", o: "f4c", type: "mc", marks: 1, diff: 1,
+      stem: "A situation in which every available choice carries an ethical cost, or duties point in different directions, is a(n) ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["internal control", "ethical dilemma", "disciplinary matter"],
+      answer: 1,
+      wrong: { 0: "An internal control is a measure an employer uses, not a situation of competing duties.", 2: "A disciplinary matter follows a breach; a dilemma is a hard choice before acting." },
+      why: "An ethical dilemma arises when an accountant must choose between conflicting duties or options that each have an ethical downside.",
+      rev: []
+    },
+    {
+      id: "f4c-06", o: "f4c", type: "mc", marks: 2, diff: 2,
+      stem: "Sunita, an accountant at Byford Motors, believes the sales director is inflating revenue. She has checked the facts and followed the company's internal procedures, but her line manager will not act. What should Sunita do next?",
+      options: [
+        "Resign immediately without telling anyone why",
+        "Tell a newspaper about the problem",
+        "Drop the matter as she has done her part",
+        "Seek advice and escalate to the audit committee"
+      ],
+      answer: 3,
+      wrong: { 0: "Resigning is a last resort, after consulting and escalating.", 1: "Going to the press would usually breach confidentiality and skip internal routes.", 2: "Dropping it leaves the problem unresolved and her own integrity at risk." },
+      why: "Once internal routes at line level have failed, the next steps are to consult (for example the professional body's helpline) and escalate to a higher authority such as the audit committee.",
+      rev: []
+    },
+    {
+      id: "f4c-07", o: "f4c", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a safeguard created by the work environment?",
+      rows: [
+        "Leaders who stress the importance of ethical behaviour",
+        "Education and experience requirements to qualify",
+        "Policies and procedures to monitor the quality of work",
+        "Consulting a lawyer for personal advice"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Ethical leadership and quality-monitoring policies are set within the employer's organisation. Entry requirements come from the profession, and getting personal legal advice is the individual's safeguard.",
+      rev: []
+    },
+    {
+      id: "f4c-08", o: "f4c", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements about safeguards.\n1. A safeguard must remove a threat completely.\n2. If no safeguard can reduce a threat to an acceptable level, the accountant should refuse to be associated with the matter.\nWhich is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: reducing a threat to an acceptable level is enough.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: withdrawal is the last resort." },
+      why: "Safeguards either eliminate a threat or reduce it to an acceptable level. Where neither is possible, the accountant should decline or withdraw from the work, possibly resigning.",
+      rev: []
+    },
+    {
+      id: "f4c-09", o: "f4c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is a safeguard created by the individual accountant?",
+      options: ["A company code of conduct", "A professional body's disciplinary panel", "Keeping notes of difficult decisions"],
+      answer: 2,
+      wrong: { 0: "A company code of conduct is set by the employer: the work environment.", 1: "A disciplinary panel is run by the profession." },
+      why: "Keeping a record of contentious issues and how they were decided is something the accountant does personally, so it is an individual safeguard.",
+      rev: []
+    },
+    {
+      id: "f4c-10", o: "f4c", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO of the following are sensible ways for an accountant to consult when facing a dilemma?",
+      options: [
+        "Call the professional body's ethics helpline",
+        "Post the details on social media for views",
+        "Speak to a trusted senior colleague"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Posting details publicly would breach confidentiality." },
+      why: "Consulting means getting advice in confidence, for example from the professional body or a trusted colleague, without disclosing more than necessary.",
+      rev: []
+    },
+    {
+      id: "f4c-11", o: "f4c", type: "mc", marks: 1, diff: 2,
+      stem: "Raising an unresolved ethical concern with the audit committee is an example of ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["withdrawal", "self-review", "escalation"],
+      answer: 2,
+      wrong: { 0: "Withdrawal means refusing to be associated with the matter, or resigning.", 1: "Self-review is a threat, not a step in resolving a dilemma." },
+      why: "Escalation means taking a concern that has not been resolved to a higher level of authority, such as senior management, the audit committee or the board.",
+      rev: []
+    },
+    {
+      id: "f4c-12", o: "f4c", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following is the LEAST appropriate first response for an accountant who suspects a colleague has made an error in the payroll figures?",
+      options: [
+        "Check the payroll records to confirm the facts",
+        "Report the colleague to the police",
+        "Read the company's procedures for raising concerns",
+        "Discuss the figures with the colleague"
+      ],
+      answer: 1,
+      wrong: { 0: "Confirming the facts is the right starting point.", 2: "Following internal procedures is an early step.", 3: "Talking it through may resolve a simple error quickly." },
+      why: "A suspected error calls first for facts and internal routes. Going to the police skips every step, breaches confidentiality and treats a possible mistake as a crime.",
+      rev: []
+    },
+    {
+      id: "f4c-13", o: "f4c", type: "match", marks: 2, diff: 2,
+      stem: "Match each action to the step in resolving an ethical dilemma that it represents.",
+      rows: [
+        "Checking the dates on invoices to see what happened",
+        "Reading the employer's whistleblowing policy",
+        "Asking the professional body's helpline for advice",
+        "Resigning when the matter cannot be resolved"
+      ],
+      cols: ["Establish facts", "Internal procedures", "Consult", "Withdraw"],
+      answer: [0, 1, 2, 3],
+      why: "Checking documents establishes the facts; the whistleblowing policy is an internal procedure; the helpline is consultation; resigning is withdrawal, the last resort.",
+      rev: []
+    },
+    {
+      id: "f4c-14", o: "f4c", type: "mc", marks: 2, diff: 2,
+      stem: "Jonas is the only accountant at Ellery Print Ltd and often reviews figures he prepared himself. Which safeguard would most directly reduce this threat?",
+      options: [
+        "Linking his bonus to reported profit",
+        "Having another qualified person review his work",
+        "Asking him to promote the company to lenders",
+        "Giving him the same duties for longer"
+      ],
+      answer: 1,
+      wrong: { 0: "A profit-linked bonus would add a self-interest threat.", 2: "Promoting the company to lenders would add an advocacy threat.", 3: "Longer in the same role would add a familiarity risk and do nothing about self-review." },
+      why: "Jonas faces a self-review threat. Review of his work by someone else is a work-environment safeguard that removes reliance on him checking his own figures.",
+      rev: []
+    },
+    {
+      id: "f4c-15", o: "f4c", type: "mc", marks: 1, diff: 1,
+      stem: "Continuing professional development (CPD) requirements are a safeguard created by which source?",
+      options: ["The profession", "The work environment", "Customers"],
+      answer: 0,
+      wrong: { 1: "Employers may support CPD, but the requirement comes from the profession.", 2: "Customers do not create safeguards for accountants." },
+      why: "Professional bodies require members to keep up CPD so that they stay competent; it is a safeguard created by the profession.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-f4-01", area: "f", o: ["f4a", "f4c"],
+      scenario: "Nadia Okafor is the finance manager of Harrowgate Kitchens Ltd. Four facts about her position:\n1. She will receive a large bonus if this year's profit exceeds $2m.\n2. She designed the stock-counting system and is now asked to report on how well it works.\n3. The managing director has said he will 'find a new finance manager' if profit falls below $2m.\n4. Her closest friend owns the firm that supplies most of the company's worktops, and Nadia approves its invoices.",
+      items: [
+        {
+          id: "mtq-f4-01-1", type: "match", marks: 2, diff: 2,
+          stem: "Match each fact to the main threat it creates.",
+          rows: ["Fact 1", "Fact 2", "Fact 3", "Fact 4"],
+          cols: ["Self-interest", "Self-review", "Intimidation", "Familiarity"],
+          answer: [0, 1, 2, 3],
+          why: "A profit-linked bonus is self-interest; reporting on a system she designed is self-review; the managing director's warning is intimidation; a close friend's firm is familiarity.",
+          rev: []
+        },
+        {
+          id: "mtq-f4-01-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following safeguards would most directly reduce the threats in facts 2 and 4?",
+          options: [
+            "Have someone independent review the stock-counting system",
+            "Raise her bonus if profit exceeds $2m",
+            "Have another manager approve the worktop supplier's invoices",
+            "Let Nadia report directly to the managing director only",
+            "Ask Nadia to present the profit figures to the bank",
+            "Keep the arrangement with the supplier confidential"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "A bigger bonus increases the self-interest threat.", 3: "Reporting only to the managing director leaves her more exposed to intimidation.", 4: "Presenting to the bank would add an advocacy threat.", 5: "Hiding the link makes the familiarity threat worse; it should be declared." },
+          why: "An independent review removes the self-review threat over the system she designed, and moving invoice approval to someone else removes her from decisions about her friend's firm.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-f4-02", area: "f", o: ["f4c"],
+      scenario: "Dominic Reyes, a part-qualified accountant at Shelby Freight plc, finds that fuel costs have been understated to improve the quarter's results. He checks the records and is sure. His manager tells him to forget it. Dominic is unsure what to do. Shelby has an ethics policy, an audit committee and a confidential whistleblowing line, and Dominic is a student member of a professional body that runs an ethics helpline.",
+      items: [
+        {
+          id: "mtq-f4-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Would each of the following be an appropriate next step for Dominic?",
+          rows: [
+            "Follow Shelby's ethics policy and use its whistleblowing line",
+            "Change the figures himself without telling anyone",
+            "Seek confidential advice from the professional body's helpline",
+            "Send the details to a competitor of Shelby"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "Using internal procedures and consulting the professional body in confidence are proper steps. Changing records secretly bypasses controls, and passing details to a competitor breaches confidentiality.",
+          rev: []
+        },
+        {
+          id: "mtq-f4-02-2", type: "match", marks: 2, diff: 2,
+          stem: "Match each safeguard available to Dominic to the source it comes from.",
+          rows: [
+            "Shelby's audit committee",
+            "The professional body's ethics helpline",
+            "Dominic's own notes of what he found and was told",
+            "Shelby's whistleblowing line"
+          ],
+          cols: ["The profession", "The work environment", "The individual"],
+          answer: [1, 0, 2, 1],
+          why: "The audit committee and whistleblowing line are set up by Shelby, so they belong to the work environment. The helpline is provided by the profession. Keeping his own notes is an individual safeguard.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
+};
