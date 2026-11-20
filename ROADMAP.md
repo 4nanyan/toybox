@@ -630,6 +630,10 @@ owner asks.
 The answer sheet folds (owner, 2026-11-20: it covered the answers and could not be put away): a tap on its grip or
 its verdict, or a swipe down on it, leaves the verdict and Next only, so the marked answers show; the same opens it
 again. In a home-screen app the sheet no longer keeps room under Next for a browser toolbar that is not there.
+Slow sounds (owner, 2026-11-20: slower than the Chinese app): shared/cafe.js keeps the audio output awake only a
+minute after the last tap; the Chinese app is tapped every few seconds, ACCA is read for minutes, so its output
+fell asleep and the next sound came late. ACCA pages now hold it awake while their sound is on (`ToyboxCafe.hold`;
+a hidden page still lets it go). Each answer's sound also plays before the screen is drawn.
 The tab bar in mid-screen (owner's iPhone, home-screen app, 2026-11-20): after scrolling and moving between pages
 the bar rode up with the page and the cover of the status bar was gone, so everything `position: fixed` had come
 loose from the screen. Nothing in the pages moves it (no transform on any ancestor); it fits a known iOS 26 fault

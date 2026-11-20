@@ -59,6 +59,9 @@
   // On iPhones and iPads a silent looping media element also plays (as in the arcade): it holds the audio route
   // for media playback, so Bluetooth earphones stay connected to the page
   const KEEP_MS = 60000;
+  // A page read for long between taps (ACCA: a case question, a lesson card) holds it awake for as long as it is
+  // shown (hold(true)), or every first sound after a minute of reading would come late; hidden pages still stop it
+  let held = false;
   const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && 'ontouchend' in document);
   let media = null;
   function silentWav() {
@@ -79,7 +82,7 @@
   function keepAwake() {
     if (!running() || document.hidden) return;
     clearTimeout(keepTimer);
-    keepTimer = setTimeout(stopKeep, KEEP_MS);
+    if (!held) keepTimer = setTimeout(stopKeep, KEEP_MS);
     if (keep) return;
     try {
       const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = 20;
@@ -161,5 +164,11 @@
   const dropButton = () => { const b = document.getElementById('cafe-btn'); if (b) b.remove(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dropButton); else dropButton();
 
-  window.ToyboxCafe = { init, marimba, tap, bell, swish, toggle() {}, sync: dropButton, isOn: () => false, state: () => (ctx ? ctx.state : 'none'), playing: () => false, level: () => 0 };
+  function hold(on) {
+    held = !!on;
+    clearTimeout(keepTimer);
+    if (held) keepAwake(); else if (keep) keepTimer = setTimeout(stopKeep, KEEP_MS);
+  }
+
+  window.ToyboxCafe = { init, marimba, tap, bell, swish, hold, awake: () => !!keep, toggle() {}, sync: dropButton, isOn: () => false, state: () => (ctx ? ctx.state : 'none'), playing: () => false, level: () => 0 };
 })();
