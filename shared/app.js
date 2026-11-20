@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-20.21';
+  const BUILD = '2026-11-20.22';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -370,8 +370,9 @@
       const go = () => { clearInterval(spin); location.reload(); };
       // The page's own address afresh past the service worker's kept copy (a query it has never seen), then kept
       // under the real address so the reload gets it
-      const url = location.href.split('#')[0];
-      const fresh = url + (url.includes('?') ? '&' : '?') + '_fresh=' + Date.now();
+      // (kept under the page's path, as sw.js keeps pages)
+      const url = location.origin + location.pathname;
+      const fresh = url + '?_fresh=' + Date.now();
       Promise.race([
         fetch(fresh, { cache: 'no-store' }).then(res => (res.ok && window.caches ? caches.open('toybox-v1').then(c => c.put(url, res).then(() => c.delete(fresh))) : null)),
         new Promise(r => setTimeout(r, 5000))
