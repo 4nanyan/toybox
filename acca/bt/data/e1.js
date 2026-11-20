@@ -3,7 +3,7 @@
   lessons: {
     e1a: {
       cap: "Manage your time",
-      tldr: "Rank tasks by urgency and importance, set SMART objectives, plan and delegate, beat the barriers and use technology without being ruled by it.",
+      tldr: "Rank tasks by urgency and importance, set SMART goals, plan, delegate, beat the barriers and use technology without letting it rule you.",
       icon: "target",
       points: [
         { h: "Why it matters", t: "Time is fixed and cannot be stored. Managing it well means **more of the important work gets done**, deadlines are met and stress falls, for the person and for those who depend on them." },
