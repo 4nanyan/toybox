@@ -61,7 +61,7 @@
     },
     f2c: {
       cap: "What is a profession?",
-      tldr: "A profession has expert knowledge, qualified entry, a code of ethics, self-regulation and a duty to the public; accountants model and defend ethics.",
+      tldr: "A profession has expert knowledge, qualified entry, a code, self-regulation and a public duty; accountants model and defend ethics.",
       icon: "book",
       points: [
         { h: "Body of knowledge", t: "A profession rests on a **systematic body of knowledge** and skill, learned through study and kept up to date throughout a career by **CPD**." },
@@ -118,7 +118,7 @@
     },
     f2e: {
       cap: "Raising concerns",
-      tldr: "Report suspected illegal or unethical conduct by checking facts, raising it internally first, taking advice, and going outside only when needed.",
+      tldr: "Report suspected illegal or unethical conduct: check facts, raise it internally first, take advice, and go outside only when needed.",
       icon: "warning",
       points: [
         { h: "When to act", t: "Suspected **fraud** or theft, **breaches of law** or of the code, **danger** to people or the environment, misleading information, or someone **covering up** any of these." },
@@ -227,7 +227,7 @@
     {
       id: "f2a-06", o: "f2a", type: "mc", marks: 1, diff: 1,
       stem: "A professional body requires members to keep their knowledge and skills up to date through ________.\nWhich words correctly complete this sentence?",
-      options: ["annual general meetings", "continuing professional development", "peer review of clients"],
+      options: ["attendance at annual general meetings", "continuing professional development", "reviewing the work of their clients"],
       answer: 1,
       wrong: { 0: "General meetings deal with the body's governance, not members' competence.", 2: "Reviewing clients is not how members maintain their own competence." },
       why: "Continuing professional development (CPD) is the ongoing learning a professional body requires so that members stay competent throughout their careers.",
@@ -245,7 +245,7 @@
     {
       id: "f2a-08", o: "f2a", type: "mc", marks: 1, diff: 2,
       stem: "Why are professional accountancy bodies often overseen by an independent regulator?",
-      options: ["To raise members' fees", "To protect the public interest", "To replace the code of ethics"],
+      options: ["To raise the fees that members pay", "To protect the public interest", "To replace the code of ethics"],
       answer: 1,
       wrong: { 0: "Oversight is not about fees.", 2: "Oversight checks how the code is enforced; it does not replace it." },
       why: "Independent oversight checks that self-regulation serves the public, not only the profession, for example by monitoring standards and discipline.",
@@ -255,13 +255,13 @@
       id: "f2a-09", o: "f2a", type: "mc", marks: 2, diff: 1,
       stem: "Which statement best describes a rules-based approach to ethics?",
       options: [
-        "Members follow a detailed list of required and forbidden actions",
         "Members apply broad principles to each situation using judgement",
         "Members decide for themselves what is ethical, with no guidance",
-        "Members follow whatever their employer's managers instruct"
+        "Members follow whatever their employer's managers instruct",
+        "Members follow a detailed list of required and forbidden acts"
       ],
-      answer: 0,
-      wrong: { 1: "This describes a principles-based approach.", 2: "Both approaches give members guidance; neither leaves ethics wholly to the individual.", 3: "Neither approach makes managers' instructions the test of what is ethical." },
+      answer: 3,
+      wrong: { 0: "This describes a principles-based approach.", 1: "Both approaches give members guidance; neither leaves ethics wholly to the individual.", 2: "Neither approach makes managers' instructions the test of what is ethical." },
       why: "A rules-based approach states specific actions that are required or forbidden, so compliance can be checked against the list.",
       rev: []
     },
@@ -310,7 +310,7 @@
         "Inspecting the quality of audit work",
         "Setting standards in the public interest",
         "Promoting the commercial interests of firms",
-        "Monitoring how bodies discipline members"
+        "Monitoring how professional bodies discipline members"
       ],
       answer: 2,
       wrong: { 0: "Inspecting audit quality is a common oversight role.", 1: "Regulators often set or approve standards for the public good.", 3: "Checking that bodies enforce their codes is a core oversight role." },
@@ -321,13 +321,13 @@
       id: "f2a-14", o: "f2a", type: "mc", marks: 2, diff: 3,
       stem: "Selma Varga, a member of a professional accountancy body, is offered a gift of digital tokens by a client. She says: \"Our code says nothing about digital tokens, so I can accept them.\" Her body's code is principles-based. Which response is correct?",
       options: [
-        "She may accept, because no rule forbids such gifts",
+        "She may accept, because the code has no rule on such gifts",
         "She must refuse every gift from a client, of any value",
-        "She must judge whether the gift threatens her objectivity",
-        "She may accept once the client confirms it in writing"
+        "She may accept once the client confirms it in writing",
+        "She must judge whether the gift threatens her objectivity"
       ],
-      answer: 2,
-      wrong: { 0: "Under a principles-based code a missing rule does not make an action acceptable.", 1: "Trivial gifts may be acceptable; the code asks for judgement, not a blanket ban.", 3: "The client's written confirmation does not remove a threat to her objectivity." },
+      answer: 3,
+      wrong: { 0: "Under a principles-based code a missing rule does not make an action acceptable.", 1: "Trivial gifts may be acceptable; the code asks for judgement, not a blanket ban.", 2: "The client's written confirmation does not remove a threat to her objectivity." },
       why: "A principles-based code applies to every situation. Selma must identify the threat (self-interest or familiarity), evaluate its significance and respond, for example by declining.",
       rev: []
     },
@@ -482,7 +482,7 @@
         "A recognised body of knowledge",
         "A commitment to the public interest",
         "A duty to maximise members' earnings",
-        "Entry restricted to the qualified"
+        "Entry restricted to those who qualify"
       ],
       answer: 2,
       wrong: { 0: "A systematic body of knowledge is a defining feature.", 1: "Serving the public interest is a defining feature.", 3: "Restricted entry through exams and experience is a defining feature." },
@@ -492,9 +492,9 @@
     {
       id: "f2c-14", o: "f2c", type: "mc", marks: 2, diff: 3,
       stem: "Ingrid Solberg, a management accountant at Pellow Bakeries, is asked by the sales director to prepare a cash forecast for a bank loan application that leaves out the known loss of the company's largest customer. Which fundamental principle is most directly threatened?",
-      options: ["Confidentiality", "Integrity", "Professional competence and due care", "Courtesy"],
-      answer: 1,
-      wrong: { 0: "No private information is being disclosed.", 2: "Ingrid has the skill to prepare the forecast; the issue is honesty, not skill.", 3: "Courtesy is not one of the fundamental principles." },
+      options: ["Confidentiality", "Courtesy", "Professional competence and due care", "Integrity"],
+      answer: 3,
+      wrong: { 0: "No private information is being disclosed.", 2: "Ingrid has the skill to prepare the forecast; the issue is honesty, not skill.", 1: "Courtesy is not one of the fundamental principles." },
       why: "Integrity requires accountants to be straightforward and honest and not to be associated with information they know is misleading, such as a forecast that leaves out a known loss.",
       rev: []
     },
@@ -526,7 +526,7 @@
     {
       id: "f2e-02", o: "f2e", type: "mc", marks: 1, diff: 1,
       stem: "Before reporting a suspected wrongdoing, what should an accountant normally do first?",
-      options: ["Tell the media", "Confront the suspect openly", "Check the facts and keep a record"],
+      options: ["Tell the local media about it", "Confront the suspect in front of others", "Check the facts and keep a record"],
       answer: 2,
       wrong: { 0: "The media is rarely an appropriate route, and never the first.", 1: "Confronting the suspect may tip them off." },
       why: "A concern should rest on evidence. Checking the facts as far as is proper, and keeping notes of what was found, comes before raising the matter.",
@@ -580,7 +580,7 @@
     {
       id: "f2e-08", o: "f2e", type: "mc", marks: 1, diff: 1,
       stem: "Why should an accountant keep notes when raising an ethical concern?",
-      options: ["To sell the story later", "To record what was found and done", "To avoid having to report it"],
+      options: ["To sell the story to the press later", "To record what was found and done", "To avoid having to report it"],
       answer: 1,
       wrong: { 0: "Selling information would breach confidentiality and good faith.", 2: "Notes support a report; they do not replace it." },
       why: "Notes of the facts, dates and whom was told support the concern, show the accountant acted properly and help anyone who investigates.",
@@ -591,12 +591,12 @@
       stem: "Aleksander Mbeki, an assistant accountant at Corran Logistics, finds that his manager has approved large payments to a supplier owned by the manager's partner. The manager is not a director. After checking the facts, what should Aleksander do first?",
       options: [
         "Report it straight to the police",
-        "Raise it with the manager's superior or the compliance officer",
         "Ask his manager to explain the payments",
-        "Leave it, as approving payments is his manager's job"
+        "Leave it, as approving payments is his manager's job",
+        "Raise it with a more senior manager"
       ],
-      answer: 1,
-      wrong: { 0: "Internal routes normally come first unless they are compromised or the law requires otherwise.", 2: "Asking the manager risks tipping off the person involved.", 3: "A possible conflict of interest must be raised, not ignored." },
+      answer: 3,
+      wrong: { 0: "Internal routes normally come first unless they are compromised or the law requires otherwise.", 1: "Asking the manager risks tipping off the person involved.", 2: "A possible conflict of interest must be raised, not ignored." },
       why: "Concerns go internally first. As the line manager is involved, Aleksander should go one level higher, to a senior manager or the compliance officer.",
       rev: []
     },
@@ -642,7 +642,7 @@
       id: "f2e-13", o: "f2e", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is LEAST appropriate when an accountant suspects that a director is committing fraud?",
       options: [
-        "Asking the director to explain before doing anything else",
+        "Asking the director to explain first",
         "Gathering the facts and keeping a record",
         "Raising it with the audit committee",
         "Seeking confidential advice from the professional body"
@@ -657,12 +657,12 @@
       stem: "Hana Kowalczyk, finance manager at Brightwater Care Homes, has told the board in writing that fire alarms in two homes were switched off to save maintenance costs. The board has refused to act, and residents remain at risk. What should Hana do now?",
       options: [
         "Nothing more, as telling the board ended her duty",
-        "Report it to the external authority responsible for safety",
         "Post the details on social media to warn families",
-        "Tell a rival care home operator about the risk"
+        "Tell a rival care home operator about the risk",
+        "Report it to the relevant safety authority"
       ],
-      answer: 1,
-      wrong: { 0: "When internal routes fail and people are at risk, the matter should be taken further.", 2: "Public posting is not a proper channel and discloses more than needed.", 3: "A competitor has no power to act and is not a proper recipient." },
+      answer: 3,
+      wrong: { 0: "When internal routes fail and people are at risk, the matter should be taken further.", 1: "Public posting is not a proper channel and discloses more than needed.", 2: "A competitor has no power to act and is not a proper recipient." },
       why: "Internal routes have failed and there is serious danger to people, so an external report to the appropriate authority is justified, disclosing only what it needs.",
       rev: []
     },
