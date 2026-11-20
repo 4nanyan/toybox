@@ -402,13 +402,13 @@
       id: "f1b-07", o: "f1b", type: "match", marks: 1, diff: 2,
       stem: "Match each action to the fundamental principle it mainly breaches.",
       rows: [
-        "Running an advert that mocks rival firms and overstates the firm's services",
+        "Running an advert that mocks and belittles rival firms",
         "Signing off a report known to contain false figures",
         "Telling a friend about a client's plan to close a branch"
       ],
       cols: ["Integrity", "Confidentiality", "Professional behaviour"],
       answer: [2, 0, 1],
-      why: "Marketing that runs down rivals and exaggerates discredits the profession. Knowingly being linked with false figures breaches integrity. Passing on a client's private plans breaches confidentiality.",
+      why: "Marketing that runs down rivals discredits the profession. Knowingly being linked with false figures breaches integrity. Passing on a client's private plans breaches confidentiality.",
       rev: []
     },
     {
