@@ -233,7 +233,7 @@
       options: ["Holding inventory for longer before sale", "Allowing customers longer to pay", "Taking longer to pay suppliers", "Paying suppliers sooner to build goodwill"],
       answer: 2,
       wrong: { 0: "More inventory days lengthen the cycle.", 1: "More receivables days lengthen the cycle.", 3: "Fewer payables days lengthen the cycle." },
-      why: "The cash operating cycle is inventory days plus receivables days less payables days. Taking longer to pay suppliers raises payables days and so shortens the cycle.",
+      why: "The cash operating cycle is inventory days plus receivables days less payables days. Taking longer to pay suppliers (within agreed terms) raises payables days and so shortens the cycle.",
       rev: []
     },
     {
@@ -267,9 +267,9 @@
     {
       id: "c5a-10", o: "c5a", type: "mc", marks: 1, diff: 1,
       stem: "A ________ forecasts cash receipts and payments period by period, showing when an overdraft may be needed.\nWhich words correctly complete this sentence?",
-      options: ["statement of profit or loss", "aged receivables analysis", "cash budget"],
-      answer: 2,
-      wrong: { 0: "This shows profit, which includes non-cash items and ignores timing of cash.", 1: "This lists what customers owe by age; it does not forecast payments." },
+      options: ["cash budget", "statement of profit or loss", "aged receivables analysis"],
+      answer: 0,
+      wrong: { 1: "This shows profit, which includes non-cash items and ignores timing of cash.", 2: "This lists what customers owe by age; it does not forecast payments." },
       why: "A cash budget sets out expected receipts and payments for each period, so a business can arrange finance before a deficit or invest a surplus.",
       rev: []
     },
@@ -463,13 +463,13 @@
       id: "c5c-13", o: "c5c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is LEAST likely to point to a weakness in an accounting system?",
       options: [
+        "Reports issued on the agreed day each month",
         "A suspense account balance growing month by month",
         "Frequent customer complaints about wrong invoices",
-        "Management reports issued on the agreed day each month",
         "Regular overtime needed to clear processing backlogs"
       ],
-      answer: 2,
-      wrong: { 0: "A growing suspense balance shows errors not being cleared.", 1: "Complaints point to errors in invoicing.", 3: "Backlogs and overtime point to an inefficient or overloaded system." },
+      answer: 0,
+      wrong: { 1: "A growing suspense balance shows errors not being cleared.", 2: "Complaints point to errors in invoicing.", 3: "Backlogs and overtime point to an inefficient or overloaded system." },
       why: "Timely reporting is what a working system delivers. Suspense balances, complaints and backlogs are typical signs of errors and inefficiency.",
       rev: []
     },
@@ -599,12 +599,12 @@
       stem: "Which is an advantage of off-the-shelf accounting software over bespoke software?",
       options: [
         "It is tailored exactly to the firm's own processes",
-        "It is usually cheaper and quicker to put in place",
         "The firm owns the code and can change it freely",
-        "It will never need to be updated"
+        "It will never need to be updated",
+        "It is usually cheaper and quicker to put in place"
       ],
-      answer: 1,
-      wrong: { 0: "A close fit is the advantage of bespoke software.", 2: "Bespoke software may give the firm control of the code; off-the-shelf does not.", 3: "Packages are updated regularly, for example for tax changes." },
+      answer: 3,
+      wrong: { 0: "A close fit is the advantage of bespoke software.", 1: "Bespoke software may give the firm control of the code; off-the-shelf does not.", 2: "Packages are updated regularly, for example for tax changes." },
       why: "Development costs are shared among many buyers, the product already exists and has been tested by many users, so it costs less and can be installed quickly.",
       rev: []
     },
@@ -629,9 +629,9 @@
     {
       id: "c5d-11", o: "c5d", type: "mc", marks: 1, diff: 2,
       stem: "Grace needs a list of every supplier in her firm's database owed more than $5,000 for over 60 days. Which feature does she use?",
-      options: ["A cell reference", "A backup", "A query"],
-      answer: 2,
-      wrong: { 0: "Cell references link formulas in a spreadsheet.", 1: "A backup is a copy kept in case data is lost." },
+      options: ["A query", "A cell reference", "A backup"],
+      answer: 0,
+      wrong: { 1: "Cell references link formulas in a spreadsheet.", 2: "A backup is a copy kept in case data is lost." },
       why: "A query picks out the records that meet stated conditions (amount and age) and can be saved and run again or turned into a report.",
       rev: []
     },
