@@ -113,7 +113,7 @@
     },
     d5c: {
       cap: "The training process",
-      tldr: "Systematic training identifies needs, sets objectives, plans and delivers, then evaluates; training, development and education differ in scope.",
+      tldr: "Systematic training finds needs, sets objectives, delivers and evaluates; training, development and education differ in scope.",
       icon: "target",
       points: [
         { h: "A systematic approach", t: "Training should be **planned**, not ad hoc: **identify needs**, **set objectives**, **plan and deliver** the training, then **evaluate** it, feeding what is found back into the next round." },
@@ -190,9 +190,9 @@
     {
       id: "d5a-03", o: "d5a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a benefit of training mainly to the individual employee?",
-      options: ["Lower costs of supervision", "A larger pool of internal candidates", "Wider skills that improve employability"],
-      answer: 2,
-      wrong: { 0: "Needing less supervision saves the organisation money.", 1: "A pool of internal candidates helps the organisation's succession planning." },
+      options: ["Wider skills and employability", "Lower costs of supervision", "A larger pool of internal candidates"],
+      answer: 0,
+      wrong: { 1: "Needing less supervision saves the organisation money.", 2: "A pool of internal candidates helps the organisation's succession planning." },
       why: "The individual gains skills and qualifications that make them more employable, both in the organisation and elsewhere.",
       rev: []
     },
@@ -236,9 +236,9 @@
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 1, diff: 1,
       stem: "Continuing professional ________ is the ongoing learning that professionals undertake to keep their knowledge and skills up to date.\nWhich word correctly completes this sentence?",
-      options: ["assessment", "appraisal", "development"],
+      options: ["accreditation", "appraisal", "development"],
       answer: 2,
-      wrong: { 0: "Assessment measures learning; it is not the ongoing learning itself.", 1: "Appraisal is a review of an employee's performance." },
+      wrong: { 0: "Accreditation is formal recognition of a course or qualification, not the ongoing learning itself.", 1: "Appraisal is a review of an employee's performance." },
       why: "CPD stands for continuing professional development: planned, ongoing learning that keeps a professional competent throughout their career.",
       rev: []
     },
@@ -246,7 +246,7 @@
       id: "d5a-08", o: "d5a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT usually a benefit of training to the organisation?",
       options: [
-        "Higher quality of work and service",
+        "Higher quality of work and customer service",
         "Lower pay expectations among trained staff",
         "Better ability to adapt to change",
         "Fewer mistakes and less waste"
@@ -288,9 +288,9 @@
     {
       id: "d5a-11", o: "d5a", type: "mc", marks: 1, diff: 1,
       stem: "Kestrel Insurance trains its call-centre staff to handle complaints. Within months, fewer customers cancel their policies. This is an example of training improving:",
-      options: ["succession planning", "customer service and retention", "health and safety"],
-      answer: 1,
-      wrong: { 0: "Succession planning is about filling future senior posts.", 2: "Complaint handling is not a safety matter." },
+      options: ["customer service and retention", "succession planning for senior posts", "health and safety at work"],
+      answer: 0,
+      wrong: { 1: "Succession planning is about filling future senior posts.", 2: "Complaint handling is not a safety matter." },
       why: "Better-trained staff resolve complaints well, so customers are more satisfied and more of them stay.",
       rev: []
     },
@@ -299,7 +299,7 @@
       stem: "Tomasz, a warehouse supervisor at Brindle Logistics, has been offered a place on a management development programme. His manager explains that Brindle wants to fill management posts from its own staff rather than hire from outside. Which benefit to Brindle does the programme mainly offer?",
       options: [
         "Lower wage costs this year",
-        "Fewer accidents in the warehouse",
+        "Fewer accidents on the warehouse floor",
         "Succession planning for future posts",
         "Compliance with employment law"
       ],
@@ -330,10 +330,10 @@
       id: "d5a-15", o: "d5a", type: "mc", marks: 2, diff: 2,
       stem: "Which statement about the benefits of training is correct?",
       options: [
-        "Its benefits go only to the organisation that pays",
+        "Its benefits go only to the organisation that pays for it",
         "Its benefits go only to the employee who is trained",
         "Its benefits arise only when staff are new",
-        "Its benefits can go to the organisation and the employee"
+        "Its benefits go to the organisation and the employee"
       ],
       answer: 3,
       wrong: { 0: "Employees also gain skills, confidence and career prospects.", 1: "The organisation also gains productivity, quality and flexibility.", 2: "Existing staff benefit too, for example when systems or roles change." },
@@ -399,9 +399,9 @@
     {
       id: "d5b-07", o: "d5b", type: "mc", marks: 1, diff: 1,
       stem: "Gareth learns best when a course shows him a technique he can use at his desk the next morning, and he grows impatient with discussion that has no clear practical use. Gareth's learning style is:",
-      options: ["activist", "pragmatist", "theorist"],
-      answer: 1,
-      wrong: { 0: "Activists seek new experiences for their own sake, not mainly useful techniques.", 2: "Theorists enjoy concepts and discussion of how ideas fit together." },
+      options: ["pragmatist", "activist", "theorist"],
+      answer: 0,
+      wrong: { 1: "Activists seek new experiences for their own sake, not mainly useful techniques.", 2: "Theorists enjoy concepts and discussion of how ideas fit together." },
       why: "Pragmatists want practical techniques with an obvious application and like to try them out at once.",
       rev: []
     },
@@ -592,9 +592,9 @@
     {
       id: "d5c-10", o: "d5c", type: "mc", marks: 1, diff: 2,
       stem: "A good training objective states ________.\nWhich words correctly complete this sentence?",
-      options: ["how much the training venue will cost", "which trainer will run each session", "what trainees will be able to do afterwards"],
-      answer: 2,
-      wrong: { 0: "Cost is a planning detail, not an objective.", 1: "Who delivers the training is a planning detail, not an objective." },
+      options: ["what trainees will be able to do afterwards", "which trainer will run each session", "how much the training venue and meals will cost"],
+      answer: 0,
+      wrong: { 1: "Who delivers the training is a planning detail, not an objective.", 2: "Cost is a planning detail, not an objective." },
       why: "Objectives describe the performance expected after training, to a standard and by a time, so delivery can be designed and later evaluated against them.",
       rev: []
     },
@@ -618,11 +618,11 @@
       options: [
         "Mystery guests see staff greeting guests by name",
         "Supervisors see staff follow the new check-in routine",
-        "Staff say on a feedback form that the course was useful",
-        "Managers see staff handle complaints calmly at the desk"
+        "Managers see staff handle complaints calmly at the desk",
+        "Staff rate the course as useful on a feedback form"
       ],
-      answer: 2,
-      wrong: { 0: "Staff using the skill with guests is behaviour at work.", 1: "Following the routine on the job is behaviour at work.", 3: "Handling complaints well at the desk is behaviour at work." },
+      answer: 3,
+      wrong: { 0: "Staff using the skill with guests is behaviour at work.", 1: "Following the routine on the job is behaviour at work.", 2: "Handling complaints well at the desk is behaviour at work." },
       why: "The behaviour level asks whether trainees apply what they learned in the job. A feedback form records opinions, which is the reaction level.",
       rev: []
     },
@@ -644,9 +644,9 @@
     {
       id: "d5c-14", o: "d5c", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following most clearly signals a training need?",
-      options: ["A fall in the price of raw materials", "A rival opening a new shop nearby", "A rise in errors after a new system goes live"],
-      answer: 2,
-      wrong: { 0: "Cheaper materials say nothing about staff skills.", 1: "A rival's new shop is a market change, not a skills gap." },
+      options: ["A rise in errors after a new system goes live", "A rival opening a new shop nearby", "A fall in the price of the raw materials it buys"],
+      answer: 0,
+      wrong: { 1: "A rival's new shop is a market change, not a skills gap.", 2: "Cheaper materials say nothing about staff skills." },
       why: "More errors after a system change suggest staff lack the skills the new system requires: a gap that training can close.",
       rev: []
     },
@@ -654,9 +654,9 @@
       id: "d5c-15", o: "d5c", type: "mc", marks: 2, diff: 2,
       stem: "Ifeoma, a newly qualified accountant at Larchfield plc, has a senior mentor, will move between the tax and audit teams over two years, and leads a small project. Larchfield sees her as a future finance director. Her programme is best described as:",
       options: [
-        "training, as it teaches her current job's skills",
+        "training, as it teaches the skills of her current job",
         "education, as it gives broad knowledge for life",
-        "development, as it builds her potential for future roles",
+        "development, as it builds potential for future roles",
         "evaluation, as it measures the results of past training"
       ],
       answer: 2,
