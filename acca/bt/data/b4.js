@@ -121,7 +121,7 @@
       tldr: "In listed companies shareholders own but directors control; governance seeks goal congruence so directors act for the owners.",
       icon: "handshake",
       points: [
-        { h: "Ownership and control split", t: "In a listed company, thousands of **shareholders** own the shares but the **directors** run the business. Ownership is **separated** from control: the shareholders are principals and the directors their agents (A2(d))." },
+        { h: "Ownership and control split", t: "In a listed company, thousands of **shareholders** own the shares but the **directors** run the business. Ownership is **separated** from control: the shareholders are principals and the directors their agents (A2(a))." },
         { h: "Why it causes problems", t: "Directors know far more than dispersed shareholders (**information asymmetry**) and have aims of their own: high pay, status, job security, growth for its own sake, or a quiet life." },
         { h: "Agency costs", t: "Shareholders bear **monitoring costs** (audit, non-executive directors, reports); directors take on **bonding costs** (contract terms, extra disclosure); and a **residual loss** remains despite both." },
         { h: "Goal congruence", t: "**Goal congruence** means the goals of directors and managers point the same way as those of the shareholders, so pursuing their own interests also serves the owners." },
@@ -242,7 +242,7 @@
       answer: 1,
       wrong: { 0: "A standing committee is permanent and deals with a continuing matter.", 2: "A joint committee has members from two or more groups; nothing suggests that here." },
       why: "An ad hoc (special) committee is formed for one particular task and disbanded when the task is complete, as here.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-02", o: "b4a", type: "mc", marks: 1, diff: 1,
@@ -255,7 +255,7 @@
       answer: 0,
       wrong: { 1: "This describes an ad hoc (special) committee.", 2: "This describes an advisory committee; a standing committee may be executive or advisory." },
       why: "A standing committee is permanent and meets regularly to deal with an ongoing area of work, such as audit or health and safety.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-03", o: "b4a", type: "mc", marks: 1, diff: 1,
@@ -264,7 +264,7 @@
       answer: 0,
       wrong: { 1: "An advisory committee only makes recommendations.", 2: "Ad hoc describes how long a committee lasts, not whether it can decide." },
       why: "An executive committee has been given power to decide and act. Its opposite is an advisory committee, which can only recommend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-04", o: "b4a", type: "mr", marks: 1, diff: 1,
@@ -277,7 +277,7 @@
       answer: [0, 2],
       wrong: { 1: "Committees are usually slower than one person deciding alone." },
       why: "Committees pool expertise from different areas and, by involving those affected, build commitment to the decision. Speed is a weakness of committees, not a reason for using them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-05", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
         2: "It only examines and reports; it has no power to decide."
       },
       why: "A sub-committee is appointed by a committee to handle part of its work in detail and reports back to that committee, which keeps responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-06", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Ad hoc committees end with their task. Advisory committees only recommend; the decision stays with the body that set them up. Joint committees draw members from two or more groups, such as managers and staff. A sub-committee reports to its parent committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-07", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       cols: ["Standing", "Ad hoc", "Joint"],
       answer: [2, 1, 0],
       why: "Members drawn from two groups (management and the union) make a joint committee. A committee for one task, wound up when it is done, is ad hoc. A permanent committee meeting regularly on a continuing matter is standing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-08", o: "b4a", type: "mc", marks: 1, diff: 1,
@@ -326,7 +326,7 @@
       answer: 2,
       wrong: { 0: "An executive committee can decide and act itself.", 1: "Standing describes a permanent committee; it says nothing about its power." },
       why: "An advisory committee gives advice and recommendations; the final decision rests with the body that appointed it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-09", o: "b4a", type: "mc", marks: 1, diff: 1,
@@ -335,7 +335,7 @@
       answer: 1,
       wrong: { 0: "A sub-committee reports to its parent committee, which keeps responsibility for the work." },
       why: "A sub-committee is created by a committee to deal with part of that committee's work, so it reports back to the committee that appointed it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-10", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
         3: "Statement 1 is correct: terms of reference define a committee's purpose, powers and reporting line."
       },
       why: "Terms of reference define what a committee is for, what it may do and to whom it answers. Any committee, standing ones included, may appoint sub-committees to handle parts of its work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-11", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
         3: "It only advises, but it is formed for a single decision, not as a permanent body."
       },
       why: "The group only gives advice (advisory) and exists for one decision before it ends (ad hoc).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-12", o: "b4a", type: "mr", marks: 2, diff: 1,
@@ -380,7 +380,7 @@
         4: "An office move is a single project, so the group is ad hoc."
       },
       why: "Standing committees are permanent and deal with continuing matters, such as audit and health and safety. Committees for a single task are ad hoc.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 1, diff: 2,
@@ -393,7 +393,7 @@
       answer: 2,
       wrong: { 0: "Coordination across departments is a main reason for using committees.", 1: "Committees take detailed work off the board, which is a common reason for them." },
       why: "Committees share decisions among several people, pooling skills and acting as a check on individual power. Placing a decision with one person is the opposite of using a committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-14", o: "b4a", type: "mc", marks: 2, diff: 3,
@@ -406,7 +406,7 @@
         3: "It is temporary, and nothing says it has power to decide on behalf of either body."
       },
       why: "Members represent two organisations (joint), and the group exists for one task and then disbands (ad hoc).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-15", o: "b4a", type: "match", marks: 2, diff: 1,
@@ -419,7 +419,7 @@
       cols: ["Terms of reference", "Executive committee", "Sub-committee", "Advisory committee"],
       answer: [2, 0, 1],
       why: "A sub-committee works for its parent committee. Terms of reference define a committee's purpose, powers and to whom it reports. An executive committee has delegated power to decide; an advisory committee only recommends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b4c: advantages and disadvantages of committees; the chair and the secretary
@@ -430,7 +430,7 @@
       answer: 1,
       wrong: { 0: "The agenda is the list of business to be discussed.", 2: "A casting vote settles a tied vote; it is not about attendance." },
       why: "A quorum is the minimum attendance, set in the committee's rules, needed for the meeting to do valid business. The chair checks that one is present.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-02", o: "b4c", type: "mc", marks: 1, diff: 1,
@@ -439,7 +439,7 @@
       answer: 2,
       wrong: { 0: "The chair runs the meeting and signs the approved minutes, but does not take them.", 1: "Length of service gives no administrative duty." },
       why: "The secretary handles the committee's administration, including recording attendance and taking and circulating the minutes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-03", o: "b4c", type: "mr", marks: 1, diff: 1,
@@ -452,7 +452,7 @@
       answer: [0, 1],
       wrong: { 2: "Bringing many views together is an advantage of committees." },
       why: "Committees take time to meet, discuss and agree, and the need to reach agreement can lead to compromises that please everyone a little and no one fully.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-04", o: "b4c", type: "mc", marks: 1, diff: 2,
@@ -461,7 +461,7 @@
       answer: 0,
       wrong: { 1: "A quorum is the minimum attendance for valid business.", 2: "A proxy is a person who votes on behalf of an absent member." },
       why: "A casting vote is an extra vote, usually held by the chair under the rules, used only to break a tie.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-05", o: "b4c", type: "match", marks: 2, diff: 1,
@@ -475,7 +475,7 @@
       cols: ["Chair", "Secretary"],
       answer: [1, 0, 1, 0],
       why: "The secretary handles administration: arrangements, notice, papers and minutes. The chair runs the meeting, keeps it to the agenda and signs the minutes once the committee has approved them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-06", o: "b4c", type: "match", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Committees bring departments together, which helps coordination. They are usually slower than individuals, responsibility is shared and so diluted, and compromise or groupthink can make their decisions worse, not always better.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-07", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -507,7 +507,7 @@
         2: "Delay does nothing to bring in the other members' views."
       },
       why: "A chair's duty is to run the meeting fairly, keeping order and making sure every member is heard, so that the committee gains the range of views it exists for.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-08", o: "b4c", type: "mc", marks: 1, diff: 1,
@@ -516,7 +516,7 @@
       answer: 0,
       wrong: { 1: "Signing the approved minutes is a normal duty of the chair." },
       why: "Minutes are usually approved at the next meeting and then signed by the chair as a correct record of the business done.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-09", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -529,7 +529,7 @@
         3: "Statement 2 is correct: advising the chair on procedure is part of the secretary's role."
       },
       why: "The chair controls the meeting, including order and the length of debate. The secretary supports the chair, including advice on the standing orders and procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-10", o: "b4c", type: "mr", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
         4: "The chair puts matters to the vote; the secretary records the result."
       },
       why: "The secretary does the administration: notice, agenda and papers before the meeting, and attendance and minutes during and after it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-11", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
         3: "This abandons the committee's purpose and does not ensure actions are done."
       },
       why: "Diluted responsibility is a known weakness of committees. Minutes that name an owner and a deadline for each action make individuals accountable, and the chair can then check progress.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-12", o: "b4c", type: "mc", marks: 1, diff: 1,
@@ -575,7 +575,7 @@
       answer: 2,
       wrong: { 0: "Minutes record a meeting afterwards.", 1: "Terms of reference set out a committee's purpose and powers, not one meeting's business." },
       why: "The agenda lists the business of a meeting in order. It is agreed with the chair and sent out by the secretary before the meeting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-13", o: "b4c", type: "mc", marks: 1, diff: 1,
@@ -588,7 +588,7 @@
       answer: 0,
       wrong: { 1: "Responsibility in a committee is shared and so tends to be diluted.", 2: "Committees take up the time of several people, so they are costly." },
       why: "Pooling the knowledge, skills and views of several people is the main advantage of a committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-14", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
         2: "This is true: the chair puts motions to the vote and declares the result."
       },
       why: "Taking and circulating the minutes is the secretary's job. The chair signs them once the committee has approved them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-15", o: "b4c", type: "match", marks: 2, diff: 1,
@@ -620,7 +620,7 @@
       ],
       answer: [2, 3, 1],
       why: "Standing orders are a committee's procedural rules. Minutes record what was done and decided. A quorum is the minimum attendance. The list of business is the agenda.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b4e: agency in corporate governance
@@ -631,7 +631,7 @@
       answer: 2,
       wrong: { 0: "Limited liability caps shareholders' losses at their investment; it is not about who runs the company.", 1: "Goal congruence is when directors' goals match the owners'; it is what governance aims for." },
       why: "When owners (shareholders) delegate the running of the company to others (directors), ownership is separated from control. This creates the agency relationship at the heart of corporate governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-02", o: "b4e", type: "mc", marks: 1, diff: 1,
@@ -640,7 +640,7 @@
       answer: 1,
       wrong: { 0: "The shareholders are the principals; the directors act for them.", 2: "Auditors report to the shareholders on the directors' accounts; they do not appoint or direct the directors." },
       why: "Shareholders (principals) delegate the running of the company to directors (agents), who should act in the shareholders' interests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-03", o: "b4e", type: "mc", marks: 1, diff: 1,
@@ -649,7 +649,7 @@
       answer: 0,
       wrong: { 1: "Information asymmetry is the knowledge gap between directors and shareholders.", 2: "Residual loss is the value lost because agents' decisions still differ from the principals' wishes." },
       why: "Goal congruence exists when people pursuing their own goals also serve the goals of the organisation and its owners. Governance tries to achieve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-04", o: "b4e", type: "mr", marks: 1, diff: 1,
@@ -662,7 +662,7 @@
       answer: [0, 2],
       wrong: { 1: "A fixed salary gives directors no reward for raising the value of the company." },
       why: "Share-based pay held over several years, and bonuses tied to long-term shareholder value, make directors gain when owners gain: goal congruence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-05", o: "b4e", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
         3: "Bonding costs are taken on by agents to show they can be trusted; avoiding risk for job security is not one."
       },
       why: "With ownership separated from control and no link between pay and results, the directors follow their own interest in job security rather than the shareholders' interest in returns: an agency problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-06", o: "b4e", type: "match", marks: 2, diff: 2,
@@ -694,7 +694,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Where owners manage, there is little separation and so little agency problem. Audit is a monitoring cost borne for shareholders. Some residual loss always remains. Options can reward short-term share price rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-07", o: "b4e", type: "mc", marks: 1, diff: 2,
@@ -703,7 +703,7 @@
       answer: 0,
       wrong: { 1: "When the owners run the company themselves, ownership and control are not separated, so the problem is small." },
       why: "The agency problem comes from the separation of ownership and control. Where the same people own and manage, their interests largely coincide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-08", o: "b4e", type: "mc", marks: 2, diff: 3,
@@ -716,7 +716,7 @@
         3: "Both are recognised weaknesses of incentive schemes."
       },
       why: "Incentives reduce the agency problem only if well designed. Short-term measures, whether a share price on one date or one year's profit, can reward actions that harm the owners in the long run.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-09", o: "b4e", type: "mr", marks: 2, diff: 2,
@@ -735,7 +735,7 @@
         4: "Shareholders do not negotiate for the company; managers do."
       },
       why: "Shareholders cannot run the company themselves, but they can vote directors on or off the board and rely on an independent auditor's report on the directors' accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-10", o: "b4e", type: "mc", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
         3: "A bonding cost is one agents take on to show they can be trusted."
       },
       why: "Information asymmetry means one party (here the directors) knows more than the other (the shareholder). It is one reason the agency problem arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-11", o: "b4e", type: "mc", marks: 1, diff: 1,
@@ -757,7 +757,7 @@
       answer: 1,
       wrong: { 0: "Bonus shares are free shares issued to existing shareholders.", 2: "Preference shares are a class of share with a fixed dividend paid before ordinary dividends." },
       why: "Share options give directors a gain only when the share price rises above the fixed price, so they aim to link directors' rewards to shareholders' gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-12", o: "b4e", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
         2: "A company still needs an audit after a takeover; this is unrelated to alignment."
       },
       why: "A weak share price makes a company cheap to buy, and new owners often replace the board. Fear of this pushes directors to keep the share price, and so shareholders' wealth, high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-13", o: "b4e", type: "mc", marks: 1, diff: 1,
@@ -784,7 +784,7 @@
       answer: 2,
       wrong: { 0: "His spending serves himself, not the owners, so goals are not aligned.", 1: "Monitoring costs are borne to check on agents, such as audit fees." },
       why: "An agent using the principal's resources for personal benefit is the agency problem: the director follows his own interests instead of the shareholders'.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-14", o: "b4e", type: "match", marks: 2, diff: 2,
@@ -798,7 +798,7 @@
       cols: ["Aligning incentives", "Monitoring"],
       answer: [0, 1, 0, 1],
       why: "Share awards and long-term bonuses make directors gain when owners gain, aligning incentives. Audit and independent NEDs check what the executives do, which is monitoring.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-15", o: "b4e", type: "mc", marks: 1, diff: 2,
@@ -811,7 +811,7 @@
       answer: 1,
       wrong: { 0: "Independent NEDs monitor the executives, which reduces the problem.", 2: "Holding shares makes directors owners too, which aligns their interests." },
       why: "A bonus paid regardless of results gives directors no reason to act for the shareholders, so it does nothing to align interests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b4f: good corporate governance
@@ -822,7 +822,7 @@
       answer: 2,
       wrong: { 0: "Executive directors are employees who run the business.", 1: "A managing director is an executive who leads day-to-day management." },
       why: "Non-executive directors are part-time board members, not employees, who scrutinise the executives and bring outside experience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-02", o: "b4f", type: "mc", marks: 1, diff: 1,
@@ -831,7 +831,7 @@
       answer: 0,
       wrong: { 1: "The audit committee oversees reporting, controls and the auditor.", 2: "The nomination committee leads appointments to the board." },
       why: "A remuneration committee of independent NEDs sets executive directors' pay, so that no director decides their own reward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-03", o: "b4f", type: "mr", marks: 1, diff: 2,
@@ -844,7 +844,7 @@
       answer: [0, 1],
       wrong: { 2: "Outside business experience is what NEDs are expected to bring; it is no threat to independence." },
       why: "Recent employment ties a NED to the executives she must judge, and share options link her reward to the results she should scrutinise. Both threaten independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-04", o: "b4f", type: "mc", marks: 1, diff: 1,
@@ -853,7 +853,7 @@
       answer: 1,
       wrong: { 0: "Fines for breach belong to rules-based systems set in law.", 2: "A departure from the code, if explained, does not affect the listing." },
       why: "Principles-based codes work on comply or explain: a company follows each provision or explains in its annual report why it does not, and shareholders judge the explanation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-05", o: "b4f", type: "mc", marks: 2, diff: 1,
@@ -871,7 +871,7 @@
         3: "A chief executive should not sit on the audit committee in any case."
       },
       why: "The chair leads and checks the board, while the chief executive runs the business. One person in both roles leaves no one to challenge them, so the roles should be split.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-06", o: "b4f", type: "match", marks: 2, diff: 2,
@@ -885,7 +885,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Audit committees are made up of independent NEDs. Executives stay off the remuneration committee so no one sets their own pay. The nomination committee leads board appointments. The external auditor does the audit; the audit committee oversees it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-07", o: "b4f", type: "match", marks: 2, diff: 2,
@@ -899,7 +899,7 @@
       cols: ["Audit", "Remuneration", "Nomination"],
       answer: [0, 2, 1, 0],
       why: "The audit committee oversees the external auditor and internal audit. The nomination committee plans board appointments and succession. The remuneration committee sets executive pay, including bonus schemes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-08", o: "b4f", type: "mc", marks: 1, diff: 2,
@@ -908,7 +908,7 @@
       answer: 1,
       wrong: { 0: "Explaining a departure is the principles-based approach; under rules, requirements are law and must be met." },
       why: "A rules-based system, such as the US Sarbanes-Oxley Act, makes requirements legally binding, with penalties for breach. Comply or explain belongs to principles-based codes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-09", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
         3: "Statement 1 is correct: NEDs are full members of the board."
       },
       why: "NEDs sit on the board and share responsibility for its decisions, but they are part-time and not employees, which helps them judge the executives independently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-10", o: "b4f", type: "mr", marks: 2, diff: 1,
@@ -940,7 +940,7 @@
         4: "Staff pay is a management matter, not a board role for NEDs."
       },
       why: "NEDs hold executives to account and contribute an independent, outside view to strategy. They do not manage the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-11", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
         2: "Rules-based systems usually require extensive disclosure of compliance."
       },
       why: "When governance is a matter of meeting legal rules, companies may focus on ticking each box rather than the spirit of good governance. Rules can also be costly and inflexible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-12", o: "b4f", type: "mc", marks: 1, diff: 2,
@@ -967,7 +967,7 @@
       answer: 0,
       wrong: { 1: "Internal control is the system a company runs itself to manage its risks.", 2: "Self-regulation means a profession policing itself, the opposite of independent oversight." },
       why: "Public oversight places supervision of governance and auditing with bodies independent of those they supervise, which builds trust in company reports.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-13", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
         3: "Where she lives gives her no business or personal tie to the company."
       },
       why: "A material business relationship gives her a financial interest in keeping Corvale's executives happy, which could cloud her judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-14", o: "b4f", type: "mc", marks: 1, diff: 1,
@@ -998,7 +998,7 @@
       answer: 2,
       wrong: { 0: "Reviewing internal control is a core audit committee role.", 1: "The audit committee recommends the appointment of the external auditor." },
       why: "Executive pay, including the chief executive's, is set by the remuneration committee. The audit committee covers reporting, controls and audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-15", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
         3: "Disclosure helps, but an executive still decides executives' pay."
       },
       why: "A remuneration committee of independent NEDs removes the conflict of interest in executives deciding each other's pay and can link rewards to the shareholders' interests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-16", o: "b4f", type: "match", marks: 2, diff: 2,
@@ -1030,7 +1030,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Principles-based codes rely on comply or explain, with shareholders judging any departure. Legal requirements with penalties, applied the same way to every company, describe a rules-based system.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
 
@@ -1051,7 +1051,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "The health and safety committee is permanent and meets regularly: standing. The fire group exists for one investigation (ad hoc) and cannot change procedures, so it is advisory, not executive, and can only recommend.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-2", type: "mr", marks: 2, diff: 2,
@@ -1070,10 +1070,10 @@
             4: "Circulating the minutes is the secretary's job, so the delay lies with Amira."
           },
           why: "With three members against a quorum of five, the meeting could not do valid business. Checking that a quorum is present before business starts is the chair's duty.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b4-02", area: "b", o: ["b4e", "b4f"],
@@ -1091,7 +1091,7 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "A recent employee is not independent. Directors boosting this year's bonus at the cost of long-term value shows their goals differ from the owners'. One person as chair and chief executive holds too much power. Comply or explain requires any departure to be explained.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-02-2", type: "mr", marks: 2, diff: 2,
@@ -1110,10 +1110,10 @@
             4: "More executives would weaken the board's independence and its check on the executives."
           },
           why: "The cut was driven by bonuses tied to one year's profit and set by an executive. Long-term measures remove the reward for short-termism, and an independent remuneration committee designs pay for the shareholders' interests.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

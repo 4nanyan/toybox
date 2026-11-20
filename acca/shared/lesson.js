@@ -95,7 +95,7 @@
     },
     scale(v) {
       return `<div class="vis-scale">
-        <div class="vs-bar">${(v.marks || []).map(m => `<span class="vs-mark" style="left:${Math.max(4, Math.min(96, m.at))}%"><i></i><em>${esc(m.h)}</em></span>`).join('')}</div>
+        <div class="vs-bar">${(v.marks || []).map(m => `<span class="vs-mark${m.at < 25 ? ' at-l' : m.at > 75 ? ' at-r' : ''}" style="left:${Math.max(4, Math.min(96, m.at))}%"><i></i><em>${esc(m.h)}</em></span>`).join('')}</div>
         <div class="vs-ends">${hBlock(v.left, 'vs-end left')}${hBlock(v.right, 'vs-end right')}</div>
       </div>`;
     },

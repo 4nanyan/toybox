@@ -124,7 +124,7 @@
       answer: 1,
       wrong: { 0: "Competitors are not the main concern of social responsibility.", 2: "Auditors check financial statements; CSR concerns society and stakeholders as a whole." },
       why: "CSR asks an organisation to consider how its activities affect society and its stakeholders as well as its shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-02", o: "b5a", type: "mc", marks: 1, diff: 1,
@@ -133,7 +133,7 @@
       answer: 0,
       wrong: { 1: "Legal responsibility is the second layer, resting on the economic base.", 2: "Philanthropic responsibility is at the top of the pyramid." },
       why: "Carroll's pyramid runs economic, legal, ethical, philanthropic from the base up. A business must first be profitable to survive and meet any other responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-03", o: "b5a", type: "mc", marks: 1, diff: 2,
@@ -142,7 +142,7 @@
       answer: 0,
       wrong: { 1: "Ethical responsibilities are expected by society.", 2: "Legal responsibilities are required by society." },
       why: "Carroll describes economic and legal responsibilities as required, ethical as expected and philanthropic as desired.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-04", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -156,7 +156,7 @@
       cols: ["Economic", "Legal", "Ethical", "Philanthropic"],
       answer: [2, 0, 3, 1],
       why: "Avoiding a misleading claim the law permits is ethical (expected beyond the law). Profit is economic. Voluntary community giving is philanthropic. Obeying hygiene rules is legal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-05", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -165,7 +165,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: it is the stakeholder view.", 1: "Statement 1 is also correct: it is Friedman's shareholder view.", 3: "Both statements describe the two views correctly." },
       why: "The shareholder view (Friedman) limits a company's social duty to lawful, ethical profit-making. The stakeholder view asks directors to balance every affected group, shareholders included.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-06", o: "b5a", type: "mc", marks: 1, diff: 1,
@@ -174,7 +174,7 @@
       answer: 0,
       wrong: { 1: "A warrant is not the term used for society's acceptance.", 2: "A quota is a limit on quantity, not society's acceptance." },
       why: "The social licence to operate is society's continuing acceptance of a firm. It is not a legal document, and it can be lost through irresponsible behaviour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-07", o: "b5a", type: "mr", marks: 2, diff: 2,
@@ -189,7 +189,7 @@
       answer: [0, 2],
       wrong: { 1: "Legal compliance is a base responsibility; CSR builds on it rather than replacing it.", 3: "Responsible practice often costs money now; its benefits mostly come over the long term.", 4: "Shareholders remain a key stakeholder group under every view of CSR." },
       why: "A good record of responsibility builds trust with customers and makes the firm a more attractive employer, both of which support long-term performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-08", o: "b5a", type: "mc", marks: 1, diff: 2,
@@ -198,7 +198,7 @@
       answer: 0,
       wrong: { 1: "Tarnby is profitable, so it meets its economic responsibility.", 2: "Tarnby follows every law, so it meets its legal responsibility." },
       why: "Carroll's top two layers go beyond profit and law: ethical responsibilities (expected) and philanthropic ones (desired). Tarnby meets only the economic and legal layers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-09", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -212,7 +212,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Economic responsibility is the base, not the top. Carroll treats legal duties as required. Every organisation, of any size or sector, affects stakeholders. Scandals cut trust and sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-10", o: "b5a", type: "mc", marks: 1, diff: 1,
@@ -221,7 +221,7 @@
       answer: 1,
       wrong: { 0: "Keeping society's acceptance is a central reason for acting responsibly.", 2: "A responsible record protects the firm's name and customer trust." },
       why: "Paying the tax owed is itself a responsibility to government and society. Avoiding it is irresponsible, while reputation and the licence to operate are reasons to act well.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-11", o: "b5a", type: "mc", marks: 1, diff: 2,
@@ -230,7 +230,7 @@
       answer: 1,
       wrong: { 0: "Carroll says economic and legal responsibilities are required.", 2: "Carroll says philanthropic responsibilities are desired." },
       why: "In Carroll's model ethical responsibilities are expected: fair conduct and avoiding harm even where the law does not demand it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-12", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 3,
       wrong: { 0: "Responsibility extends to the supply chain, including suppliers' workers.", 1: "Harrowgate was lawful, yet its reputation still suffered.", 2: "Customers blamed Harrowgate for its supplier's conduct, and sales fell." },
       why: "Customers hold a firm responsible for how its goods are made. Falling short of ethical expectations in the supply chain damaged Harrowgate's reputation and so its sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-13", o: "b5a", type: "mc", marks: 1, diff: 2,
@@ -253,7 +253,7 @@
       answer: 0,
       wrong: { 1: "Philanthropy is voluntary giving, not an argument about self-interest.", 2: "Satisficing is seeking a result acceptable to each group, not this argument." },
       why: "Enlightened self-interest holds that responsible behaviour pays the firm back through reputation, loyal staff and customers, and lower risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-14", o: "b5a", type: "mr", marks: 1, diff: 1,
@@ -262,7 +262,7 @@
       answer: [0, 2],
       wrong: { 1: "Philanthropic responsibilities are desired, not required." },
       why: "Carroll sees being profitable (economic) and obeying the law (legal) as required; ethical conduct is expected and philanthropy desired.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-15", o: "b5a", type: "mc", marks: 1, diff: 2,
@@ -271,7 +271,7 @@
       answer: 2,
       wrong: { 0: "The shareholder view would focus on owners' profit within the law.", 1: "Stewardship theory is about trusting directors, not whose interests count." },
       why: "Weighing the interests of staff, the community and customers alongside the owners is the stakeholder view.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-16", o: "b5a", type: "match", marks: 2, diff: 3,
@@ -285,7 +285,7 @@
       cols: ["Shareholder view", "Stakeholder view"],
       answer: [1, 0, 0, 1],
       why: "Friedman's shareholder view limits the duty to lawful, ethical profit and objects to spending owners' money on causes. The stakeholder view recognises claims from every affected group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b5c: responsibilities to internal, connected and external stakeholders
@@ -296,7 +296,7 @@
       answer: 2,
       wrong: { 0: "Connected stakeholders, such as customers and suppliers, are linked from outside.", 1: "External stakeholders, such as the community, have no direct contract." },
       why: "Safety and training are owed to employees, who work inside the organisation and so are internal stakeholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-02", o: "b5c", type: "mc", marks: 1, diff: 1,
@@ -305,7 +305,7 @@
       answer: 2,
       wrong: { 0: "Suppliers have a contract with the firm, so they are not external.", 1: "Suppliers are outside the organisation, so they are not internal." },
       why: "Suppliers are linked to the organisation by contract from outside, which makes them connected stakeholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-03", o: "b5c", type: "mc", marks: 1, diff: 1,
@@ -314,7 +314,7 @@
       answer: 1,
       wrong: { 0: "Fair pay is a responsibility to employees.", 2: "Sponsorship supports the local community." },
       why: "Customers are owed safe products and honest information, so clear, truthful labelling serves them directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-04", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       cols: ["Internal", "Connected", "External"],
       answer: [0, 1, 2, 1],
       why: "Staff are internal. Investors and buyers are connected by investment and contract. Walkers using a public path are the local community, an external group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-05", o: "b5c", type: "mr", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: [1, 4],
       wrong: { 0: "This serves suppliers, who are connected stakeholders.", 2: "This serves customers.", 3: "This serves the environment and wider society." },
       why: "Fair treatment in hiring and promotion, and a safe way to report wrongdoing, are responsibilities owed to staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-06", o: "b5c", type: "mc", marks: 1, diff: 2,
@@ -352,7 +352,7 @@
       answer: 0,
       wrong: { 1: "Suppliers are owed fair terms and prompt payment, not tax.", 2: "Lenders are owed interest and repayment, not tax." },
       why: "Tax pays for public services; paying a fair share is a responsibility to government and, through it, society.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: offices, transport and data centres also affect the environment, and statement 2 is correct.", 2: "Statement 1 is wrong: every organisation has some environmental impact.", 3: "Statement 2 is correct: responsibility reaches into the supply chain." },
       why: "Every organisation affects the environment to some degree. Responsibility also extends to how suppliers treat their workers, so firms check their supply chains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-08", o: "b5c", type: "mc", marks: 1, diff: 1,
@@ -370,7 +370,7 @@
       answer: 1,
       wrong: { 0: "Local jobs are a direct benefit to the community.", 2: "Supporting local groups is a common community responsibility." },
       why: "Directors' bonuses reward internal stakeholders and do nothing for the community; local jobs and support for local groups do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-09", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Responsible buyers pay on time, keep to agreed terms and help suppliers raise standards. Late payment and unilateral price cuts exploit weaker partners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-10", o: "b5c", type: "mc", marks: 1, diff: 2,
@@ -393,7 +393,7 @@
       answer: 0,
       wrong: { 1: "A statutory audit gives an opinion on the financial statements.", 2: "Value chain analysis looks at how activities create value and cost." },
       why: "A social audit checks the organisation's social and environmental performance against its policies and stakeholders' expectations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-11", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
       answer: 0,
       wrong: { 1: "A bonus would push drivers to work even longer, raising the risk.", 2: "The employer has a duty of care; it cannot pass safety onto staff alone.", 3: "This shifts risk onto drivers and weakens their protection." },
       why: "An employer owes staff a safe system of work. Fixing schedules removes the cause of fatigue, which protects drivers and the public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-12", o: "b5c", type: "mr", marks: 1, diff: 1,
@@ -416,7 +416,7 @@
       answer: [0, 1],
       wrong: { 2: "A council has no contract or investment link, so it is external." },
       why: "Lenders and customers are linked by contract from outside, so they are connected stakeholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-13", o: "b5c", type: "mc", marks: 1, diff: 1,
@@ -425,7 +425,7 @@
       answer: 0,
       wrong: { 1: "Flexible hours serve employees.", 2: "Charity sponsorship serves the community." },
       why: "Lenders rely on honest financial information to judge risk, and are owed interest and repayment as agreed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-14", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       cols: ["Internal", "Connected", "External"],
       answer: [0, 2, 1, 1],
       why: "Staff are internal. Water quality concerns the community and environment, which are external. Shareholders and consumers are connected through investment and trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-15", o: "b5c", type: "mc", marks: 2, diff: 3,
@@ -453,7 +453,7 @@
       answer: 3,
       wrong: { 0: "Concealment misleads shareholders and stores up larger losses.", 1: "Reckless payouts can endanger the company and long-term returns.", 2: "Directors, not shareholders, run the business day to day." },
       why: "Shareholders are owed honest information and directors who manage risk prudently under good governance, giving sustainable returns.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-16", o: "b5c", type: "mc", marks: 1, diff: 1,
@@ -462,7 +462,7 @@
       answer: 1,
       wrong: { 0: "Duties continue after sale: product safety, recalls, after-sales service and care of customer data." },
       why: "Responsibility to customers lasts beyond the sale, for example fixing faults, recalling unsafe goods and protecting personal data.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -482,7 +482,7 @@
           cols: ["Economic", "Legal", "Ethical", "Philanthropic"],
           answer: [1, 2, 3, 0],
           why: "Complying with regulation is legal. Acting on unsafe conditions that no law forbade is ethical. Voluntary community giving is philanthropic. Staying profitable is the economic base.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-2", type: "mr", marks: 2, diff: 2,
@@ -497,10 +497,10 @@
           answer: [0, 2],
           wrong: { 1: "Shareholders are connected stakeholders, linked by investment.", 3: "Law is only the second layer; ethical and philanthropic responsibilities sit above it.", 4: "Local schools and families are the community, an external group." },
           why: "Staff are internal stakeholders. Hollis links how the jackets are made to the firm's name: responsible conduct protects reputation and customer trust.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b5-02", area: "b", o: ["b5a", "b5c"],
@@ -508,7 +508,7 @@
       items: [
         {
           id: "mtq-b5-02-1", type: "match", marks: 2, diff: 2,
-          stem: "Match each group the managers mention to its type of stakeholder.",
+          stem: "Match each group in the scenario to its type of stakeholder.",
           rows: [
             "The villagers",
             "Quarry staff",
@@ -518,7 +518,7 @@
           cols: ["Internal", "Connected", "External"],
           answer: [2, 0, 1, 2],
           why: "The village is the local community and the planning authority is part of government: both external. Staff work inside Ormsby (internal). Builders' merchants buy its stone, so they are connected customers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-02-2", type: "mr", marks: 2, diff: 3,
@@ -533,10 +533,10 @@
           answer: [0, 2],
           wrong: { 1: "Friedman's view requires profit within the law, so legal duties still apply.", 3: "Customers trade with Ormsby, so they are connected stakeholders.", 4: "Good relations with the village can protect the planning renewal and so long-term profit." },
           why: "Planning consent depends on community acceptance, the social licence to operate. The stakeholder view asks the board to weigh every affected group, including the villagers.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
