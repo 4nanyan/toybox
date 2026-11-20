@@ -59,7 +59,7 @@
     },
     c3c: {
       cap: "Self-regulation",
-      tldr: "The profession sets and polices its own rules: standard setters issue reporting standards and regulators check accounts and audits follow them.",
+      tldr: "The profession polices itself: standard setters issue reporting standards, and regulators check that accounts and audits follow them.",
       icon: "scale",
       points: [
         { h: "Self-regulation", t: "Professional bodies such as ACCA set **entry exams**, an **ethical code** and **CPD**, license members for public practice and **discipline** those who break the rules, often under independent oversight." },
@@ -226,7 +226,7 @@
     },
     c3i: {
       cap: "Money laundering",
-      tldr: "Laundering makes criminal money look clean by placement, layering and integration; firms must check clients, keep records and report suspicions.",
+      tldr: "Laundering makes criminal money look clean (placement, layering, integration); firms check clients, keep records and report suspicions.",
       icon: "money",
       points: [
         { h: "What it is", t: "**Money laundering** turns the proceeds of crime into money or assets that seem to have a **legitimate** source. **Terrorist financing** is linked: the money may be clean, but its intended use is criminal." },
@@ -324,13 +324,13 @@
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 2,
       stem: "Priya, a director of Fennick Ltd, says: 'Our auditors check everything each year, so keeping the accounting records is really their job.' Which statement is correct?",
       options: [
-        "She is right, as the auditors take over the duty once appointed",
         "She is wrong, as the directors must make sure adequate records are kept",
+        "She is right, as the auditors take over the duty once they are appointed",
         "She is right, provided the auditors are professionally qualified",
-        "She is wrong, as the duty belongs only to the company's bookkeeper"
+        "She is wrong, as the duty belongs only to the company's paid bookkeeper"
       ],
-      answer: 1,
-      wrong: { 0: "Appointing auditors does not move the legal duty away from the company and its directors.", 2: "The auditors' qualifications do not change who carries the duty.", 3: "A bookkeeper may do the work, but the directors remain responsible." },
+      answer: 0,
+      wrong: { 1: "Appointing auditors does not move the legal duty away from the company and its directors.", 2: "The auditors' qualifications do not change who carries the duty.", 3: "A bookkeeper may do the work, but the directors remain responsible." },
       why: "The duty to keep adequate accounting records falls on the company and its directors. Auditors examine the records to form an opinion; they do not take over the duty.",
       rev: []
     },
@@ -346,9 +346,9 @@
     {
       id: "c3a-07", o: "c3a", type: "mc", marks: 1, diff: 2,
       stem: "Why does the law require limited companies to publish their accounts?",
-      options: ["To let the government set the company's prices", "Because owners' limited liability means outsiders need information", "To let competitors learn its strategy"],
-      answer: 1,
-      wrong: { 0: "Publishing accounts has nothing to do with price setting.", 2: "Competitors may read the accounts, but that is a side effect, not the aim." },
+      options: ["Because outsiders bear the risk of owners' limited liability", "To let the government control the prices the company charges", "To let competitors learn its strategy"],
+      answer: 0,
+      wrong: { 1: "Publishing accounts has nothing to do with price setting.", 2: "Competitors may read the accounts, but that is a side effect, not the aim." },
       why: "Owners of a limited company are not liable for its debts, so creditors and others dealing with it depend on published information to judge the risk. Disclosure is the trade-off for limited liability.",
       rev: []
     },
@@ -425,9 +425,9 @@
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 1, diff: 2,
       stem: "A company must keep its accounting records for ________.\nWhich words correctly complete this sentence?",
-      options: ["the current financial year only", "as long as the auditor decides", "at least a period set by law"],
-      answer: 2,
-      wrong: { 0: "Records must be kept after the year ends so they can be checked later.", 1: "The period is set by law, not by the auditor." },
+      options: ["at least a period set by law", "as long as the auditor decides", "the current financial year only"],
+      answer: 0,
+      wrong: { 2: "Records must be kept after the year ends so they can be checked later.", 1: "The period is set by law, not by the auditor." },
       why: "The law sets a minimum period for keeping records, which differs by country and type of company, so that tax authorities and others can check past years.",
       rev: []
     },
@@ -445,16 +445,16 @@
     {
       id: "c3c-01", o: "c3c", type: "mc", marks: 1, diff: 1,
       stem: "International Financial Reporting Standards are issued by ________.\nWhich words correctly complete this sentence?",
-      options: ["national tax authorities", "the stock exchanges", "the IASB"],
-      answer: 2,
-      wrong: { 0: "Tax authorities set tax rules, not reporting standards.", 1: "Stock exchanges may require IFRS but do not write them." },
+      options: ["the IASB", "the stock exchanges", "national tax authorities"],
+      answer: 0,
+      wrong: { 2: "Tax authorities set tax rules, not reporting standards.", 1: "Stock exchanges may require IFRS but do not write them." },
       why: "The International Accounting Standards Board, overseen by the IFRS Foundation, develops and issues IFRS through a public due process.",
       rev: []
     },
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 1, diff: 1,
       stem: "What is the main benefit of accounting standards to users of financial statements?",
-      options: ["Companies no longer need to make estimates", "Different companies' accounts can be compared more reliably", "Auditors no longer need to check the accounts"],
+      options: ["Companies no longer need to make any estimates or judgements", "Different companies' accounts can be compared more reliably", "Auditors no longer need to check the accounts"],
       answer: 1,
       wrong: { 0: "Estimates and judgement remain under every set of standards.", 2: "Standards set the rules; audit still checks that they were followed." },
       why: "By narrowing the choice of methods, standards make accounts more consistent, comparable and reliable, and harder to manipulate.",
@@ -531,9 +531,9 @@
     {
       id: "c3c-10", o: "c3c", type: "mc", marks: 1, diff: 2,
       stem: "Accounting standards make it harder for directors to use ________ to show results in a better light.\nWhich words correctly complete this sentence?",
-      options: ["accruals accounting", "creative accounting", "prudent accounting"],
-      answer: 1,
-      wrong: { 0: "Accruals accounting is a basis that standards require, not a way of flattering results.", 2: "Prudence leans towards caution, so it does not flatter results." },
+      options: ["creative accounting", "accruals accounting", "prudent accounting"],
+      answer: 0,
+      wrong: { 1: "Accruals accounting is a basis that standards require, not a way of flattering results.", 2: "Prudence leans towards caution, so it does not flatter results." },
       why: "Creative accounting is choosing or stretching methods to flatter results. Standards narrow the permitted choices and so limit it.",
       rev: []
     },
@@ -582,7 +582,7 @@
         "Correct, because IFRS are international law",
         "Incorrect, because each country decides whether to require them",
         "Correct, but only for companies that have an audit",
-        "Incorrect, because IFRS apply only to public sector bodies"
+        "Incorrect, because IFRS apply only to charities and public sector bodies"
       ],
       answer: 1,
       wrong: { 0: "IFRS are not law in themselves; the IASB is a private-sector body.", 2: "Having an audit does not make IFRS compulsory.", 3: "IFRS are written mainly for profit-making entities, especially listed ones." },
@@ -603,9 +603,9 @@
     {
       id: "c3d-01", o: "c3d", type: "mc", marks: 1, diff: 1,
       stem: "In the fraud triangle, an employee's thought that 'the company owes me this' is an example of ________.\nWhich word correctly completes this sentence?",
-      options: ["pressure", "opportunity", "rationalisation"],
-      answer: 2,
-      wrong: { 0: "Pressure is the need or motive, such as debts or targets.", 1: "Opportunity comes from weak controls that allow the fraud." },
+      options: ["rationalisation", "pressure", "opportunity"],
+      answer: 0,
+      wrong: { 1: "Pressure is the need or motive, such as debts or targets.", 2: "Opportunity comes from weak controls that allow the fraud." },
       why: "Rationalisation is how the fraudster justifies the act to themselves, for example by believing they are owed the money.",
       rev: []
     },
@@ -658,7 +658,7 @@
       id: "c3d-07", o: "c3d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is LEAST likely to give staff an opportunity to commit fraud?",
       options: [
-        "One person both orders goods and approves payment",
+        "One person both orders the goods and approves their payment",
         "Managers rarely review exception reports",
         "Passwords to the payments system are shared",
         "Bank reconciliations are prepared by someone independent"
@@ -713,9 +713,9 @@
     {
       id: "c3d-12", o: "c3d", type: "mc", marks: 1, diff: 2,
       stem: "Which kind of fraud is senior management most likely to commit to meet targets or support the share price?",
-      options: ["Petty cash theft", "False accounting", "Payroll padding"],
-      answer: 1,
-      wrong: { 0: "Petty cash theft is small and usually by staff with access to cash.", 2: "Padding hours is a payroll fraud by those paid by the hour or their supervisors." },
+      options: ["False accounting", "Petty cash theft", "Payroll padding"],
+      answer: 0,
+      wrong: { 1: "Petty cash theft is small and usually by staff with access to cash.", 2: "Padding hours is a payroll fraud by those paid by the hour or their supervisors." },
       why: "Management fraud typically means misstating the financial statements, overstating profit or hiding liabilities, to meet targets, earn bonuses or satisfy lenders and investors.",
       rev: []
     },
@@ -736,9 +736,9 @@
     {
       id: "c3d-14", o: "c3d", type: "mc", marks: 1, diff: 1,
       stem: "Teeming and lading is a fraud involving ________.\nWhich words correctly complete this sentence?",
-      options: ["payments to employees", "receipts from customers", "purchases of inventory"],
-      answer: 1,
-      wrong: { 0: "Frauds on wages are payroll frauds.", 2: "Frauds on purchases involve false or inflated supplier invoices." },
+      options: ["receipts from customers", "payments to employees", "purchases of inventory"],
+      answer: 0,
+      wrong: { 1: "Frauds on wages are payroll frauds.", 2: "Frauds on purchases involve false or inflated supplier invoices." },
       why: "Teeming and lading steals customer receipts and hides the theft by applying later receipts to earlier customers' accounts.",
       rev: []
     },
@@ -773,7 +773,7 @@
     },
     {
       id: "c3g-03", o: "c3g", type: "match", marks: 2, diff: 2,
-      stem: "Match each control to its main purpose.",
+      stem: "Is each of these anti-fraud controls mainly a way to prevent fraud or to detect it?",
       rows: ["Locking cash in a safe with restricted access", "A surprise count of inventory", "Checking references before hiring a cashier", "An independent review of the bank reconciliation"],
       cols: ["Prevention", "Detection"],
       answer: [0, 1, 0, 1],
@@ -797,9 +797,9 @@
     {
       id: "c3g-05", o: "c3g", type: "mc", marks: 1, diff: 2,
       stem: "Why should clients' money be held apart from the firm's own money?",
-      options: ["So the firm can earn more interest for itself", "So the client need not be told where it is", "So the firm's creditors cannot claim it if the firm fails"],
-      answer: 2,
-      wrong: { 0: "Client money is held for the client's benefit, not the firm's.", 1: "Clients are entitled to know how their money is held." },
+      options: ["So the firm's creditors cannot claim it if the firm fails", "So the client need not be told where it is", "So the firm can earn more interest on it for its own benefit"],
+      answer: 0,
+      wrong: { 2: "Client money is held for the client's benefit, not the firm's.", 1: "Clients are entitled to know how their money is held." },
       why: "Kept separately, the money is clearly the clients' and is protected if the firm becomes insolvent; separation also makes misuse harder and keeps trust.",
       rev: []
     },
@@ -875,7 +875,7 @@
         "Pay the firm's bills from it when short of cash",
         "Keep it in a separate client bank account",
         "Reconcile client accounts regularly",
-        "Return it promptly when it is no longer needed"
+        "Return it promptly once the client no longer needs it held"
       ],
       answer: 0,
       wrong: { 1: "Separation is the central rule for clients' money.", 2: "Regular reconciliation shows the money is all there.", 3: "Money held for a client should be returned promptly." },
@@ -885,9 +885,9 @@
     {
       id: "c3g-13", o: "c3g", type: "mc", marks: 1, diff: 1,
       stem: "What is the main purpose of a whistleblowing policy?",
-      options: ["To set staff performance targets", "To let staff report wrongdoing safely", "To protect managers from complaints"],
-      answer: 1,
-      wrong: { 0: "Targets are set through performance management.", 2: "Whistleblowing may expose managers' wrongdoing; it does not protect them." },
+      options: ["To let staff report wrongdoing safely", "To set staff performance targets", "To protect senior managers from staff complaints"],
+      answer: 0,
+      wrong: { 1: "Targets are set through performance management.", 2: "Whistleblowing may expose managers' wrongdoing; it does not protect them." },
       why: "A whistleblowing channel lets staff raise suspicions without fear of reprisal, and is one of the most common ways fraud is detected.",
       rev: []
     },
@@ -932,7 +932,7 @@
     {
       id: "c3i-03", o: "c3i", type: "mc", marks: 1, diff: 1,
       stem: "What is meant by tipping off?",
-      options: ["Reporting a suspicion to the nominated officer", "Alerting a suspect to a report or investigation", "Checking the identity of a new client"],
+      options: ["Reporting a suspicion to the firm's nominated officer", "Alerting a suspect to a report or investigation", "Checking the identity of a new client"],
       answer: 1,
       wrong: { 0: "Reporting internally is the correct action, not an offence.", 2: "Checking identity is customer due diligence." },
       why: "Tipping off is disclosing something likely to prejudice an investigation, such as telling a client that a suspicion has been reported.",
@@ -945,7 +945,7 @@
         "Tell the client of her suspicion and that she may report it",
         "Report her suspicion promptly to her firm's nominated officer",
         "Resign from the engagement and say nothing to anyone",
-        "Wait until she has proof that a crime has taken place"
+        "Wait until she has firm proof that a crime has taken place"
       ],
       answer: 1,
       wrong: { 0: "Warning the client risks tipping off.", 2: "Resigning without reporting leaves her duty to report unmet.", 3: "The duty arises on suspicion; proof is not needed." },
@@ -1024,7 +1024,7 @@
     {
       id: "c3i-12", o: "c3i", type: "mc", marks: 1, diff: 1,
       stem: "Why must firms keep records of client checks and transactions?",
-      options: ["So investigators can trace funds later", "So the firm can set its fees", "So the client can claim tax relief"],
+      options: ["So investigators can trace funds later", "So the firm can set its fees", "So the client can claim tax relief on its fees"],
       answer: 0,
       wrong: { 1: "Fee setting is not the purpose of anti-money laundering records.", 2: "These records serve investigators, not the client's tax claims." },
       why: "Keeping due diligence and transaction records for the period set by law gives investigators an audit trail to follow the money.",
@@ -1052,7 +1052,7 @@
       id: "c3i-15", o: "c3i", type: "mc", marks: 2, diff: 3,
       stem: "Okafor Trading, a new client of Sefton Accountants, pays its fees each month from a different overseas company and will not say who owns it. What should Sefton do?",
       options: [
-        "Carry on, since the fees are being paid",
+        "Carry on as normal, since the fees are being paid",
         "Ask for payment in cash instead of transfers",
         "Find out the beneficial owner before going on",
         "Warn Okafor that it is being reported"
