@@ -21,6 +21,10 @@
   display: flex; flex-direction: column; gap: 14px; --fade-t: 0px; --fade-b: 0px;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-t), #000 calc(100% - var(--fade-b)), transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-t), #000 calc(100% - var(--fade-b)), transparent 100%); }
+/* (Safari leaves out the bottom padding of a scrolling flex column: the room under the last box is an element of
+   its own, so a card scrolled to its end keeps the same margin below as above; owner 2026-11-20) */
+.lc-body { padding-bottom: 0; }
+.lc-body::after { content: ''; flex: none; height: 10px; }
 .lc-body.more-up { --fade-t: 28px; }
 .lc-body.more-down { --fade-b: 36px; }
 .deck-nav { flex: none; display: flex; gap: 10px; }
