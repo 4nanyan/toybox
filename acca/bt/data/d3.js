@@ -186,7 +186,7 @@
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is an informal group?",
-      options: ["A project board set up by the directors", "The accounts department", "Staff who play five-a-side football together"],
+      options: ["A project board set up by the directors", "The accounts department", "Staff who play football together"],
       answer: 2,
       wrong: { 0: "The board was set up by the organisation, so it is formal.", 1: "A department is part of the official structure, so it is formal." },
       why: "Informal groups form by themselves from friendship or shared interests, outside the official structure.",
@@ -232,7 +232,7 @@
       id: "d3a-07", o: "d3a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes a team, as distinct from a group?",
       options: [
-        "People who meet often and enjoy each other's company",
+        "People who meet often and enjoy one another's company at work",
         "People placed in one department by the organisation",
         "People who share a goal and answer jointly for the result",
         "People who are all supervised by the same manager"
@@ -271,8 +271,8 @@
       options: [
         "Generating and testing new ideas",
         "Coordinating work across functions",
-        "Removing the need for any leadership",
-        "Sharing out a heavy workload"
+        "Removing any need for leadership",
+        "Sharing out a large, heavy workload"
       ],
       answer: 2,
       wrong: { 0: "Teams are often used for problem solving and ideas.", 1: "Cross-functional coordination is a key purpose of teams.", 3: "Teams let a large workload be shared among members." },
@@ -532,10 +532,10 @@
       id: "d3c-16", o: "d3c", type: "mc", marks: 2, diff: 3,
       stem: "Which of the following is LEAST likely to be part of a manager's role in building a team?",
       options: [
-        "Selecting members for a balance of skills and roles",
+        "Selecting members for a good balance of skills and roles",
         "Setting clear goals for the team",
         "Helping the team to settle conflict in storming",
-        "Keeping each member's results secret from the others"
+        "Keeping each member's results secret from others"
       ],
       answer: 3,
       wrong: { 0: "Choosing a balanced mix, as Belbin suggests, is central to team building.", 1: "Clear goals give the team a common purpose.", 2: "Guiding the team through its stages, including conflict, is part of the manager's role." },
@@ -565,7 +565,7 @@
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a qualitative sign of an ineffective team?",
-      options: ["High absenteeism", "Missed output targets", "Low morale and mutual blame"],
+      options: ["High absenteeism", "Missed output targets for the month", "Low morale and blame"],
       answer: 2,
       wrong: { 0: "Absenteeism can be counted, so it is a quantitative sign.", 1: "Output against target is measured, so it is a quantitative sign." },
       why: "Qualitative signs are judged rather than counted: low morale, blame, rivalry and poor communication point to an ineffective team.",
@@ -583,7 +583,7 @@
     {
       id: "d3d-05", o: "d3d", type: "mc", marks: 1, diff: 2,
       stem: "Which action mainly builds a team's commitment to shared objectives?",
-      options: ["Giving the team its own logo", "Holding a team social evening", "Involving members in setting targets"],
+      options: ["Giving the team its own logo", "Holding a social evening for the team", "Involving staff in setting targets"],
       answer: 2,
       wrong: { 0: "A logo builds team identity.", 1: "Social events build team solidarity." },
       why: "Members commit to goals they help to set. Clear objectives, involvement in setting them and feedback on results build commitment to shared objectives.",
@@ -641,7 +641,7 @@
       options: [
         "A team using brainstorming to produce ideas",
         "The storming stage of Tuckman's model",
-        "A cohesive team avoiding doubt to keep agreement",
+        "A cohesive team hiding doubts to agree",
         "A team's habit of setting its own targets"
       ],
       answer: 2,
