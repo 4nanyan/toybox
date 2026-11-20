@@ -6,7 +6,7 @@
       tldr: "Ethical codes are principles-based or rules-based; professional bodies set them, train and guide members, and discipline wrongdoing.",
       icon: "shield",
       points: [
-        { h: "Codes of ethics and conduct", t: "A **code of ethics** states the values members must live by; a **code of conduct** turns them into expected behaviour. Accountancy bodies combine both into one code binding on every member and student." },
+        { h: "Codes of ethics and conduct", t: "A **code of ethics** states the values members must live by; a **code of conduct** turns them into expected behaviour. Many accountancy bodies combine both into one code binding on their members and students." },
         { h: "Principles-based codes", t: "Set **fundamental principles** (integrity, objectivity, professional competence and due care, confidentiality, professional behaviour) and a **conceptual framework**: identify threats, evaluate their significance, then apply safeguards or decline the work." },
         { h: "Rules-based codes", t: "List **what is allowed and forbidden**. Compliance is **easy to check**, but rules cannot foresee every case, invite **loopholes** and can turn ethics into ticking boxes: keeping to the letter while breaking the spirit." },
         { h: "Why principles are preferred", t: "Accountancy codes are **mainly principles-based**: they work in **new situations**, need **judgement** and are hard to dodge. A missing rule never makes an action acceptable. Specific requirements may still sit on top." },

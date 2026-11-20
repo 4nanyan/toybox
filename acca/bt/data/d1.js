@@ -693,11 +693,11 @@
         "Fear that the subordinate will do the job badly",
         "A wish to keep control of work they enjoy",
         "Lack of trust in the subordinate's ability",
-        "A heavy workload that leaves no time to plan"
+        "A wish to free time for planning and higher-level work"
       ],
       answer: 3,
       wrong: { 0: "Fear of poor work is a common reason for holding back.", 1: "Wanting to keep enjoyable work is a common reason for holding back.", 2: "Lack of trust is a common reason for holding back." },
-      why: "A heavy workload is a reason to delegate, since delegation frees time for planning. Fear of poor work, lack of trust and a wish for control all make managers reluctant.",
+      why: "Freeing time for planning is a reason to delegate, not to hold back. Fear of poor work, lack of trust and a wish for control all make managers reluctant.",
       rev: []
     },
     {
@@ -928,7 +928,7 @@
       stem: "The Ashridge studies found that staff most preferred which style of management?",
       options: ["Joins", "Tells", "Consults"],
       answer: 2,
-      wrong: { 0: "Joins was not the style staff most preferred.", 1: "Tells was not the style staff most preferred." },
+      wrong: { 0: "Joins hands the decision to the group; staff preferred the manager to decide after hearing them.", 1: "Tells involves staff least of all the styles." },
       why: "Staff in the Ashridge studies most preferred the consults style, in which the manager seeks their views but takes the decision.",
       rev: []
     },
