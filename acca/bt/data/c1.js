@@ -658,12 +658,12 @@
       rows: [
         "Wages of extra helpline staff",
         "Repeat purchases by satisfied customers",
-        "Replacing faulty goods free of charge",
+        "Training staff to handle complaints well",
         "Software to log and track complaints"
       ],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
-      why: "Helpline staff, free replacements and complaint systems all cost money to provide. Repeat purchases are a benefit that good service brings, not a cost.",
+      why: "Helpline staff, complaint-handling training and complaint systems all cost money to provide. Repeat purchases are a benefit that good service brings, not a cost.",
       rev: []
     },
     {
