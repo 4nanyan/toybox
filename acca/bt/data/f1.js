@@ -62,7 +62,7 @@
         { h: "Integrity", t: "Be **honest and open** in every professional and business dealing. Never knowingly be linked with information that is **false or misleading**, prepared carelessly, or that leaves out what users need. Have the courage to act rightly under pressure." },
         { h: "Objectivity", t: "Do not let **bias**, a **conflict of interest** or **undue influence** from others override professional or business judgement. Avoid work where a personal link would cloud that judgement." },
         { h: "Competence and due care", t: "Gain and **keep up to date** the knowledge and skill the work needs, and act **diligently**, to the relevant standards. Know your limits: get help, training or decline the work. It does not mean never making a mistake." },
-        { h: "Confidentiality", t: "Do not **disclose** information gained at work without proper authority, unless there is a **legal or professional right or duty** to do so, and never **use it for personal gain**. Guard against slips, including to family. The duty continues after the job ends." },
+        { h: "Confidentiality", t: "Do not **disclose** information gained at work without proper authority or a **legal or professional right or duty**, and never **use it for personal gain**. Guard against slips, even to family. The duty outlasts the job." },
         { h: "Professional behaviour", t: "**Obey the law** and avoid anything that could **discredit the profession**, at work or outside it. Marketing must be honest: no exaggerated claims and no running down of rival firms." },
         { h: "Not on the list", t: "**Independence** is required of auditors and other assurance providers and supports objectivity, but it is **not** one of the five fundamental principles." }
       ],
@@ -170,7 +170,7 @@
     {
       id: "f1a-01", o: "f1a", type: "mc", marks: 1, diff: 1,
       stem: "Ethics is a set of ________ that guide what a person or group sees as right or wrong conduct.\nWhich word(s) correctly complete this sentence?",
-      options: ["legal duties", "moral principles", "company policies"],
+      options: ["duties set by the law", "moral principles", "company policies"],
       answer: 1,
       wrong: { 0: "Legal duties are set by law; ethics is wider than the law.", 2: "Company policies are one way a firm puts ethics into practice, not ethics itself." },
       why: "Ethics concerns moral principles: views about what ought to be done. The law and company policies may reflect those principles, but neither defines them.",
@@ -181,7 +181,7 @@
       stem: "Which of the following best describes business ethics?",
       options: [
         "The rules on trading set out in company law",
-        "A firm's aim to maximise profit within the law",
+        "A firm's aim to maximise its profit while staying within the law",
         "Applying moral principles to business decisions"
       ],
       answer: 2,
@@ -249,9 +249,9 @@
     {
       id: "f1a-08", o: "f1a", type: "mc", marks: 1, diff: 1,
       stem: "Conduct that keeps within the law but that most people would see as wrong is described as ________.\nWhich word correctly completes this sentence?",
-      options: ["illegal", "negligent", "unethical"],
+      options: ["illegal", "commercially unwise", "unethical"],
       answer: 2,
-      wrong: { 0: "The conduct keeps within the law, so it is not illegal.", 1: "Negligence is a failure to take proper care, not conduct that is lawful but morally wrong." },
+      wrong: { 0: "The conduct keeps within the law, so it is not illegal.", 1: "Whether conduct is good for business is a different question from whether it is morally right." },
       why: "Ethics and law overlap but are not the same. Lawful conduct that breaks widely shared moral standards is unethical.",
       rev: []
     },
@@ -311,7 +311,7 @@
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a benefit to a business of strong ethics?",
       options: [
-        "Greater trust from customers",
+        "Greater trust from customers and lenders",
         "Better staff morale and retention",
         "Lower risk of damage to its reputation",
         "Freedom from having to obey regulations"
@@ -414,7 +414,7 @@
     {
       id: "f1b-08", o: "f1b", type: "mc", marks: 1, diff: 1,
       stem: "Under the principle of professional behaviour, an accountant must obey the law and avoid any action that could ________.\nWhich word(s) correctly complete this sentence?",
-      options: ["reduce the firm's fees", "bring the profession into disrepute", "break a client's contract"],
+      options: ["reduce the firm's fees", "bring the profession into disrepute", "break the terms of a client's contract"],
       answer: 1,
       wrong: { 0: "Fees are a business matter, not the test of professional behaviour.", 2: "A contract dispute is not the test this principle sets." },
       why: "Professional behaviour asks accountants to keep the law and to avoid conduct, at work or outside it, that would damage the good name of the profession.",
@@ -511,7 +511,7 @@
     {
       id: "f1c-02", o: "f1c", type: "mc", marks: 1, diff: 2,
       stem: "Independence ________ means avoiding situations that would lead a reasonable, informed third party to doubt an accountant's objectivity.\nWhich word(s) correctly complete this sentence?",
-      options: ["of mind", "of judgement", "in appearance"],
+      options: ["of mind", "of professional judgement", "in appearance"],
       answer: 2,
       wrong: { 0: "Independence of mind is the accountant's actual state of mind, not how things look to others.", 1: "This is not one of the two recognised forms of independence." },
       why: "Independence has two parts: of mind (actually free of influence) and in appearance (seen by an informed outsider to be free of it).",
@@ -565,8 +565,8 @@
       id: "f1c-07", o: "f1c", type: "mc", marks: 1, diff: 2,
       stem: "Professional scepticism means that an accountant should:",
       options: [
-        "assume that managers are dishonest",
-        "accept explanations from senior staff",
+        "start from the view that managers are probably dishonest",
+        "accept explanations from senior staff without asking for evidence",
         "neither assume dishonesty nor take honesty for granted"
       ],
       answer: 2,
@@ -593,7 +593,7 @@
       options: [
         "There is no issue, as her mind is unaffected",
         "Only her accountability is affected",
-        "She may accept as long as the client's staff are told",
+        "She may accept as long as she tells the client's staff about the gift",
         "Independence in appearance is at risk, even if her mind is not"
       ],
       answer: 3,
