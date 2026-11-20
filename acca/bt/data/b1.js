@@ -68,7 +68,7 @@
         { h: "Communication", t: "The **grapevine** is **fast** and crosses departments, and it shows managers how staff feel. But messages get **distorted**, and **rumours** and half-truths can cause anxiety." },
         { h: "Motivation and belonging", t: "Informal groups meet **social needs** (belonging, friendship, support), which can raise **morale** and lower absence and staff turnover. But **cliques** can leave newcomers and others out." },
         { h: "Getting work done", t: "Staff **share know-how**, help each other and solve problems across departments without waiting for formal procedures. But **short cuts** can bypass **controls**, authorisation and safety rules." },
-        { h: "Norms on output", t: "In Mayo's **bank wiring room** study, workers set their own 'fair' output and pressured anyone who produced more. Norms can **hold output down**, or **lift standards** where the group takes pride in its work." },
+        { h: "Norms on output", t: "In the Hawthorne studies' **bank wiring room** experiment, workers set their own 'fair' output and pressured anyone who produced more. Norms can **hold output down**, or **lift standards** where the group takes pride in its work." },
         { h: "Change and authority", t: "**Informal leaders** can win colleagues over to a change or lead **resistance** to it, and may **undermine** a supervisor's authority. A close group may also fall into **groupthink**." },
         { h: "Working with it", t: "Managers cannot abolish it, so they **recognise and use** it: communicate **openly and early** to starve rumours, **involve informal leaders**, listen to the grapevine and try to **align** group and business aims." }
       ],
@@ -124,7 +124,7 @@
       answer: 1,
       wrong: { 0: "The formal organisation is the structure management designs on purpose.", 2: "A functional structure is a way of grouping roles in the formal organisation." },
       why: "The informal organisation is the unplanned network of relationships, groups and norms that grows up as people work together, alongside the formal structure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -133,7 +133,7 @@
       answer: 2,
       wrong: { 0: "Friendship groups grow up unplanned, so they are informal.", 1: "Rumour travels on the grapevine, which is informal." },
       why: "Job descriptions are written and set by management as part of the designed structure of roles, so they belong to the formal organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -147,7 +147,7 @@
       cols: ["Formal", "Informal"],
       answer: [0, 1, 1, 0],
       why: "Written procedures and the organisation chart are designed and recorded by management, so they are formal. The grapevine and a person followed for her experience rather than her position (an informal leader) are informal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-04", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -156,7 +156,7 @@
       answer: 0,
       wrong: { 1: "A job title gives formal authority, which an informal leader need not have.", 2: "Delegated authority is part of the formal chain of command." },
       why: "Informal leaders are followed because of personal qualities such as experience, expertise or personality, which earn them respect. They may hold no supervisory post.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-05", o: "b1a", type: "mr", marks: 2, diff: 2,
@@ -171,7 +171,7 @@
       answer: [1, 3],
       wrong: { 0: "The chart records only the formal structure.", 2: "This describes the formal organisation; the informal one is not designed.", 4: "It exists alongside even the clearest formal structure and cannot be removed." },
       why: "The informal organisation grows up spontaneously as people interact, and its norms are unwritten rules that groups set and enforce themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-06", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is true, so the answer is the reverse.", 2: "Statement 1 is false: an informal organisation exists in every organisation, however well run.", 3: "Statement 2 is true: friendships and the grapevine often link people in different departments." },
       why: "Wherever people work together they form relationships, so an informal organisation always exists. Those relationships follow friendship, interests and proximity rather than the chart, so they often cross departments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -189,7 +189,7 @@
       answer: 0,
       wrong: { 1: "The news did not come down from her manager through official lines.", 2: "The briefing came a week later; she heard first through a friend." },
       why: "The grapevine is the informal, word-of-mouth channel of the informal organisation. It often carries news across departments before official channels do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-08", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -203,7 +203,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The informal organisation comes from people working together, so it cannot be abolished; it exists side by side with the formal one, and everyone belongs to both. Job descriptions are formal documents and do not record it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 3,
       wrong: { 0: "The formal structure remains; the two coexist at every size.", 1: "It exists everywhere, not only where the formal structure fails.", 2: "Management designs the formal organisation; the informal one is not built by anyone." },
       why: "The formal and informal organisations coexist and overlap. Whether the informal one supports or works against formal objectives depends on whether group aims fit the organisation's aims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -226,7 +226,7 @@
       answer: 2,
       wrong: { 0: "Unwritten norms are set by informal groups, so they are informal.", 1: "Friendship groups are a core part of the informal organisation." },
       why: "Official reporting lines are designed by management and form the chain of command, so they are part of the formal organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-11", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -235,7 +235,7 @@
       answer: 0,
       wrong: { 1: "Procedures are written steps set by management, so they are formal.", 2: "Policies are formal statements of how the organisation will act." },
       why: "Group norms are unwritten rules a group sets and enforces itself, such as how fast to work. They are part of the informal organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-12", o: "b1a", type: "mr", marks: 1, diff: 1,
@@ -248,7 +248,7 @@
       answer: [0, 2],
       wrong: { 1: "Membership based on friendship describes informal groups." },
       why: "In the formal organisation, authority attaches to positions in the hierarchy and management deliberately sets roles and reporting lines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-13", o: "b1a", type: "mc", marks: 1, diff: 2,
@@ -257,7 +257,7 @@
       answer: 1,
       wrong: { 0: "Hanna holds the formal supervisory role, not Dariusz.", 2: "A staff specialist is a formal advisory role; Dariusz has no such post." },
       why: "Dariusz has no formal authority, yet the team follows him because of his experience and the respect it earns. That makes him an informal leader.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-14", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       cols: ["Formal", "Informal"],
       answer: [1, 0, 0, 1],
       why: "Official communication lines and goals set from the top are designed by management, so they are formal. Groups based on interests and proximity, which change as people come and go, are informal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       answer: 2,
       wrong: { 0: "Output rose even when lighting was reduced, so lighting was not the main cause.", 1: "The studies found social factors mattered more than pay alone.", 3: "Output kept rising whichever way breaks were changed, so breaks were not the main cause." },
       why: "Mayo concluded that attention, social relationships and the norms of informal groups influenced output more than physical conditions. This drew attention to the informal organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-16", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -294,7 +294,7 @@
       answer: 0,
       wrong: { 1: "Wherever people work together they form relationships and groups, so the informal organisation always exists." },
       why: "The informal organisation arises from people working together, not from the design of the structure, so even a well-designed formal structure has one alongside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b1b: effects of the informal organisation on the business
@@ -305,7 +305,7 @@
       answer: 1,
       wrong: { 0: "The grapevine is quick, and its messages are easily distorted.", 2: "It is unreliable but not slow: news spreads quickly by word of mouth." },
       why: "The grapevine carries news quickly from person to person and across departments, but details are lost or changed on the way, so it is fast but unreliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-02", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
       answer: [0, 3],
       wrong: { 1: "Fast-spreading rumours are a drawback: they can be inaccurate and cause anxiety.", 2: "Restricting output works against the business's objectives.", 4: "The informal organisation supplements formal procedures; it never makes them unnecessary." },
       why: "Informal groups satisfy needs for friendship and belonging, which can improve motivation, and personal contacts let staff share knowledge and solve problems across departments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-03", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: [1, 3],
       wrong: { 0: "Sharing know-how is a benefit: it spreads skills quickly.", 2: "A pleasant workplace is a benefit: it can raise morale and lower staff turnover." },
       why: "The grapevine can distort messages into rumours that unsettle staff, and informal groups led by informal leaders may band together to oppose change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-04", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       cols: ["Benefit", "Drawback"],
       answer: [1, 0, 0, 1],
       why: "Informal coaching spreads skills and the grapevine gives managers a view of staff feeling, so both help. Cliques that exclude people and norms that restrict output work against the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-05", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -357,7 +357,7 @@
       answer: 2,
       wrong: { 0: "The group's own norm, not a formal target, set the level, and it held output down.", 1: "The supervisor stayed in post; the group simply set its own unwritten rule." },
       why: "In the bank wiring room study, the group set its own idea of a fair day's work and used social pressure to enforce it: an informal norm that restricted output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-06", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 3,
       wrong: { 0: "Ignoring the informal leader invites resistance led by her.", 1: "Removing a respected colleague is likely to anger the group and harden resistance.", 2: "Managers cannot abolish informal groups; a ban would damage morale and drive talk elsewhere." },
       why: "Informal leaders can lead resistance or win colleagues over. Involving Maggie early uses the informal organisation to support the formal change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-07", o: "b1b", type: "mc", marks: 1, diff: 1,
@@ -380,7 +380,7 @@
       answer: 2,
       wrong: { 0: "Conversations cannot be banned in practice, and trying harms morale.", 1: "Ignoring rumours lets them grow unchecked." },
       why: "Rumours fill a gap in information. Giving accurate news early through formal channels leaves less room for distortion on the grapevine.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-08", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Personal contacts let staff solve problems that procedures miss, and a proud group can set high standards. The effects can be good or bad, and they reach into the work itself, for example through norms on output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-09", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -403,7 +403,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: grapevine messages are often distorted or incomplete.", 3: "Statement 1 is true: speed across departments is the grapevine's main strength." },
       why: "The grapevine is fast and ignores departmental lines, but messages change as they pass between people, so it supplements formal communication and cannot replace it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-10", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -412,7 +412,7 @@
       answer: 1,
       wrong: { 0: "The grapevine spreads information quickly, so this is a likely result.", 2: "Informal groups give friendship and belonging, so this is a likely result." },
       why: "A strong informal organisation brings fast communication and social support, but the grapevine is itself where rumours spread, so it will not end them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-11", o: "b1b", type: "mc", marks: 1, diff: 1,
@@ -421,7 +421,7 @@
       answer: 0,
       wrong: { 1: "Friendship, acceptance and support at work meet social needs, and meeting them can raise motivation and morale." },
       why: "The human relations school, following Mayo, showed that belonging to a group matters to people at work; informal groups meet these social needs and can raise morale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-12", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -430,7 +430,7 @@
       answer: 2,
       wrong: { 0: "The short cut makes ordering faster, not slower.", 1: "Staff are helping each other, so morale is unlikely to fall." },
       why: "Informal short cuts can bypass authorisation, a key internal control, so errors or fraud may go undetected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 3,
@@ -444,7 +444,7 @@
       answer: 3,
       wrong: { 0: "The case is about whom the team follows, not how news travels.", 1: "The team may be close, but the effect shown is a challenge to Leila's authority.", 2: "Two rival sources of leadership make the chain of command less clear." },
       why: "Tomasz is an informal leader. When the group follows him rather than its formal supervisor, informal leadership can undermine formal authority and block management's aims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-14", o: "b1b", type: "mr", marks: 1, diff: 1,
@@ -457,7 +457,7 @@
       answer: [0, 2],
       wrong: { 1: "Managers cannot abolish informal groups, and trying would damage morale." },
       why: "Since the informal organisation cannot be removed, managers use it: the grapevine shows staff feeling, and informal leaders can carry colleagues with them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -466,7 +466,7 @@
       answer: 2,
       wrong: { 0: "Delegation is passing authority down to a subordinate.", 1: "Synergy is a group achieving more together than its members could apart." },
       why: "Groupthink (Janis) is a close group's pressure to agree, which stops members challenging poor ideas. It is one way a tight informal group can harm decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -486,7 +486,7 @@
           cols: ["Benefit", "Drawback"],
           answer: [1, 0, 1, 0],
           why: "The rumour causes anxiety and staff loss, and skipping a check weakens control: drawbacks. Shift swapping keeps the desk staffed and peer teaching spreads skills: benefits, as long as what is taught does not bypass controls.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-2", type: "mr", marks: 2, diff: 2,
@@ -501,10 +501,10 @@
           answer: [0, 2],
           wrong: { 1: "Threats cannot stop the grapevine and are likely to deepen distrust.", 3: "Breaking up friendships damages morale and the shift-swapping that keeps the desk staffed.", 4: "Unanswered rumours tend to grow; staff are already leaving." },
           why: "Carys is an informal leader whose support can carry the team, and prompt, open communication gives the grapevine accurate facts to replace the rumour.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b1-02", area: "b", o: ["b1a", "b1b"],
@@ -517,7 +517,7 @@
           cols: ["Formal", "Informal"],
           answer: [0, 1, 1, 0],
           why: "Reporting lines on the chart and written approval rules are designed by management, so (1) and (4) are formal. The post room as a source of news is the grapevine, and the pressure not to work faster is an unwritten group norm, so (2) and (3) are informal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-2", type: "mr", marks: 2, diff: 2,
@@ -532,11 +532,11 @@
           ],
           answer: [0, 2],
           wrong: { 1: "Staff relying on the post room for news suggests formal communication is not meeting their needs.", 3: "Pressure not to work faster than others holds output down.", 4: "Written approval is a formal control, not an informal short cut.", 5: "The informal organisation cannot be removed by redesigning the formal structure." },
-          why: "Social pressure not to outpace colleagues is an output-restricting norm, as in Mayo's bank wiring room. Grapevine news travels fast but can be distorted.",
-          rev: []
+          why: "Social pressure not to outpace colleagues is an output-restricting norm, as in the Hawthorne studies' bank wiring room. Grapevine news travels fast but can be distorted.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

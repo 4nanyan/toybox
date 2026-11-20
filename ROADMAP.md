@@ -552,6 +552,15 @@ it blind (`solve`) and a third has checked facts and wording (`fact`).
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.
 
+**Phase 2, live 2026-11-20.** Area B: B1 Formal and informal organisation, B2 Organisational structure, B3
+Organisational culture, B4 Committees and corporate governance, B5 Sustainable business practices; 17 outcomes,
+17 lessons, 265 questions and 10 multi-task questions. Written one part per agent from FORMAT.md; then two blind
+solvers (no keys) agreed with every key (285 of 285 items, multi-task parts included), one row they found arguable
+was reworded (b2d-08); a fact check of every item and a second one of all 17 lessons found one wrong syllabus
+reference (b4e: A2(a)), a study wrongly put to Mayo himself (the bank wiring room was run by his colleagues) and an
+unclear stem (mtq-b5-02-1), all fixed; nothing looked copied. The mini mock now covers areas A and B. Scale pictures
+let long labels wrap and lean inwards at the ends.
+
 **Phase 1, live 2026-11-19.** Area A in the 2026-27 syllabus: 9 subject areas, 37 outcomes taught (3 more kept off),
 lessons for each, about 600 questions and 9 multi-task questions. Written by twelve sessions; then calibrated
 against ACCA's own BT specimen exam, its three latest examiner's reports and its technical articles (read privately,

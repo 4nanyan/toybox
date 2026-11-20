@@ -339,7 +339,7 @@
       answer: 1,
       wrong: { 0: "A divisional structure groups staff by product, region or customer.", 2: "A matrix combines functional grouping with project or product lines, giving two bosses." },
       why: "A functional structure groups people by the specialism they share, which builds expertise and economies of scale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-02", o: "b2a", type: "mc", marks: 1, diff: 1,
@@ -348,7 +348,7 @@
       answer: 0,
       wrong: { 1: "In a divisional structure staff report through one division.", 2: "In an entrepreneurial structure staff report to the owner-manager." },
       why: "A matrix structure lays project or product lines across functional departments, so staff have two lines of authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-03", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       answer: 2,
       wrong: { 0: "There are no specialist departments; everything goes through Ravi.", 1: "Staff have one boss, Ravi, so there is no dual reporting.", 3: "There are no divisions in a business of seven people." },
       why: "An entrepreneurial structure centres on the owner-manager. It is fast and flexible, but the owner can be overloaded and the firm is exposed if he leaves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-04", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       cols: ["Entrepreneurial", "Functional", "Divisional", "Matrix"],
       answer: [2, 1, 3, 0],
       why: "Divisional structures split by product, region or customer; functional structures group by specialism; a matrix gives two lines of authority; an entrepreneurial structure centres on the owner-manager.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-05", o: "b2a", type: "mr", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       answer: [1, 3],
       wrong: { 0: "Coordination across functions is a weakness: functions can become silos.", 2: "Accountability by product line is a strength of a divisional structure.", 4: "Serving many different markets is better handled by divisions." },
       why: "Grouping specialists together builds expertise, avoids duplication and gives economies of scale, and staff can see a career ladder within their function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-06", o: "b2a", type: "mc", marks: 1, diff: 1,
@@ -400,7 +400,7 @@
       answer: 1,
       wrong: { 0: "The divisions are defined by area, not by product line.", 2: "The divisions are not defined by type of customer." },
       why: "Divisions can be formed by product, geography or customer type. Bellmoor's are defined by region, so the structure is geographical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       answer: 3,
       wrong: { 0: "Two bosses is a feature of a matrix structure.", 1: "Dependence on one person is a weakness of an entrepreneurial structure.", 2: "Divisions make each product's results clearer; poor visibility is a weakness of a functional structure." },
       why: "Each division has its own functions, so marketing, finance or production may be repeated in every division, adding cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-08", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A matrix lays project lines over functional departments, which remain. Coordination across functions improves, but each person has two bosses, breaking unity of command and risking conflict.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-09", o: "b2a", type: "mc", marks: 1, diff: 2,
@@ -437,7 +437,7 @@
       answer: 0,
       wrong: { 1: "A modular organisation has the parts of its product made by different suppliers.", 2: "A virtual organisation is a network of separate firms or people linked by IT." },
       why: "A hollow organisation concentrates on its core competences and buys in non-core activities such as cleaning, payroll or IT support.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -446,7 +446,7 @@
       answer: 3,
       wrong: { 0: "A virtual organisation is a network that appears to be one firm; Kestrel is a firm buying parts.", 1: "Hollow refers to outsourcing non-core activities, not the parts of the product.", 2: "A matrix is an internal structure with two lines of authority, not a boundaryless form." },
       why: "In a modular organisation different suppliers make separate parts (modules) of the product, which the firm then combines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-11", o: "b2a", type: "mc", marks: 1, diff: 2,
@@ -455,7 +455,7 @@
       answer: 2,
       wrong: { 0: "A hollow firm keeps a core of its own and outsources the rest; Tessaly is a network of separate parties.", 1: "A functional structure groups a firm's own staff by specialism." },
       why: "A virtual organisation is a network of independent people and firms linked by IT that presents itself to customers as one business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-12", o: "b2a", type: "mc", marks: 1, diff: 2,
@@ -464,7 +464,7 @@
       answer: 2,
       wrong: { 0: "The middle line is the managers linking the strategic apex to the operating core.", 1: "The technostructure is the analysts who standardise work, such as planners." },
       why: "Mintzberg's operating core is the people who do the work the organisation exists for: production workers in a factory, teachers in a school.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-13", o: "b2a", type: "match", marks: 2, diff: 3,
@@ -478,7 +478,7 @@
       cols: ["Strategic apex", "Middle line", "Technostructure", "Support staff"],
       answer: [0, 2, 3, 1],
       why: "Top managers form the strategic apex; analysts who design standards form the technostructure; services outside the main workflow are support staff; managers linking apex and operating core are the middle line.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-14", o: "b2a", type: "mr", marks: 1, diff: 1,
@@ -491,7 +491,7 @@
       answer: [0, 2],
       wrong: { 1: "Decisions are fast because one person takes them; committees are a feature of larger structures." },
       why: "With all decisions resting on the owner-manager, growth brings overload, and the firm depends on that one person staying.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-15", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -500,7 +500,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is true, so the answer is the reverse.", 2: "Statement 1 is false: many products and countries are hard to coordinate through functions alone.", 3: "Statement 2 is true: divisions are commonly judged on their own profit." },
       why: "Many products or markets suit a divisional structure, where each division has its own functions and its managers are usually held responsible for its profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-16", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -509,7 +509,7 @@
       answer: 2,
       wrong: { 0: "A virtual organisation is a network across firm boundaries, so it is boundaryless.", 1: "A hollow organisation outsources non-core work, so it is boundaryless.", 3: "A modular organisation buys parts of its product from others, so it is boundaryless." },
       why: "A functional structure groups the firm's own staff by specialism inside its own boundaries. Virtual, hollow and modular forms all rely on outside partners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b2b: ownership, direction, span of control, scalar chain, tall and flat, outsourcing, offshoring, shared services
@@ -520,7 +520,7 @@
       answer: 0,
       wrong: { 1: "The number of levels describes the scalar chain or the height of the structure.", 2: "Span of control counts people, not departments." },
       why: "Span of control is the number of people who report directly to a manager. Wide spans give flatter structures; narrow spans give taller ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-02", o: "b2b", type: "mc", marks: 1, diff: 1,
@@ -529,7 +529,7 @@
       answer: 1,
       wrong: { 0: "Flat structures have wide spans and few levels.", 2: "A virtual organisation is a network of separate parties; it is not caused by spans of control." },
       why: "If each manager supervises few people, more levels of management are needed to cover everyone, so the structure becomes tall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-03", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
       answer: [1, 3],
       wrong: { 0: "Distance makes supervision harder, so it narrows the span.", 2: "Complex, changing work needs more of the manager's time, so it narrows the span.", 4: "Other duties leave less time for each subordinate, so they narrow the span." },
       why: "A manager can supervise more people when their work is routine and similar and when they are skilled enough to need little guidance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-04", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Flat structures have few levels and wide spans. Tall structures have more levels, so more promotion steps, but messages pass through more people and slow down. Delayering removes levels, making a structure flatter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-05", o: "b2b", type: "mc", marks: 1, diff: 1,
@@ -567,7 +567,7 @@
       answer: 2,
       wrong: { 0: "Unity of command is Fayol's principle that each person has one boss.", 1: "Span of control is the number of people reporting to one manager." },
       why: "Fayol's scalar chain is the chain of superiors from the highest authority to the lowest rank. Its length equals the number of levels.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-06", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 2,
       wrong: { 0: "Shareholders own the company; the board directs and managers manage.", 1: "Direction covers the whole organisation, not only finance.", 3: "This is the wrong way round: direction looks further ahead." },
       why: "Direction is the board's job of setting overall objectives, strategy and policy. Management is organising people and resources to achieve them day to day.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-07", o: "b2b", type: "mc", marks: 1, diff: 1,
@@ -590,7 +590,7 @@
       answer: 2,
       wrong: { 0: "Employees rarely own a listed company, and they do not run it as a group.", 1: "Owners managing is typical of small firms, not large listed companies." },
       why: "In a listed company many shareholders own the shares while appointed directors and managers run it, so ownership is separated from management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-08", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: 2,
       wrong: { 0: "The work moves abroad and Carrow still does it itself, so it is not outsourcing.", 1: "No outside firm is involved, so it is not outsourcing.", 3: "Delayering removes levels of management; it is not about where work is done." },
       why: "Offshoring moves work to another country; outsourcing passes it to an outside firm. Carrow keeps the work in-house but moves it abroad.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-09", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       cols: ["Outsourcing only", "Offshoring only", "Offshore outsourcing"],
       answer: [1, 2, 0],
       why: "Outsourcing is about who does the work (an outside firm); offshoring is about where (another country). The Polish subsidiary is the firm's own unit abroad; the Indian company is both outside and abroad; the UK help desk firm is outside but local.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-10", o: "b2b", type: "mc", marks: 1, diff: 2,
@@ -621,7 +621,7 @@
       answer: 1,
       wrong: { 0: "The centre is staffed by the group itself, so nothing is outsourced.", 2: "A matrix gives staff two bosses; merging support teams does not." },
       why: "A shared service centre brings one support activity used by several units into a single internal unit, cutting duplication while keeping the work in-house.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-11", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -635,7 +635,7 @@
       answer: [0, 3],
       wrong: { 1: "Outsourcing usually reduces in-house staff and fixed costs.", 2: "Outsourcing usually gives more access to a specialist's expertise." },
       why: "Once an outside firm does the work, the organisation controls it only through the contract, and changing supplier can be hard and costly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-12", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -644,7 +644,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: a firm can offshore to its own unit abroad.", 3: "Statement 1 is true: shared services are run by the organisation itself." },
       why: "A shared service centre is an internal unit. Offshoring concerns location only: the work may go to the firm's own unit abroad or to a foreign supplier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-13", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -658,7 +658,7 @@
       answer: 3,
       wrong: { 0: "Working in one place makes supervision easier, which supports a wide span.", 1: "Complex work at scattered sites calls for a narrow span.", 2: "The right span depends on the work, the staff and the setting, so it varies." },
       why: "Routine, similar work in one place needs little supervision per person, so a wide span works. Complex, changing work at scattered sites needs a narrow span.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-14", o: "b2b", type: "mc", marks: 1, diff: 1,
@@ -667,7 +667,7 @@
       answer: 0,
       wrong: { 1: "Delegation is one manager passing authority for a task to a subordinate.", 2: "Decentralisation passes decision-making down; it need not remove levels." },
       why: "Delayering cuts out levels in the hierarchy, widening spans of control and shortening the scalar chain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-15", o: "b2b", type: "match", marks: 1, diff: 1,
@@ -676,7 +676,7 @@
       cols: ["True", "False"],
       answer: [0, 1],
       why: "Tall structures have many levels and narrow spans, which allows close supervision. Flat structures have wide spans, so each manager has less time for each employee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-16", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: 2,
       wrong: { 0: "Freeing managers to focus on the core is a main reason to outsource.", 1: "Paying a contractor for work done can make costs more variable.", 3: "Specialist contractors often work more cheaply through scale." },
       why: "Outsourcing reduces direct control, since the work is managed through a contract. It is chosen for focus, flexibility, cost and expertise, not for tighter control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b2c: Anthony's levels
@@ -701,7 +701,7 @@
       answer: 0,
       wrong: { 1: "Tactical decisions are about using resources efficiently to meet the strategy, over the medium term.", 2: "Operational decisions concern day-to-day tasks." },
       why: "Strategic decisions set long-term objectives for the whole organisation and are taken by senior management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-02", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2, 1],
       why: "Entering a new country shapes the whole firm long term: strategic. Departmental budgets and recruitment plans allocate resources for the year: tactical. This week's routes are a short-term task: operational.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-03", o: "b2c", type: "mc", marks: 1, diff: 1,
@@ -724,7 +724,7 @@
       answer: 2,
       wrong: { 0: "The board takes strategic decisions.", 1: "Middle managers take mainly tactical decisions." },
       why: "Operational decisions about day-to-day tasks are taken close to the work, by supervisors and junior managers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-04", o: "b2c", type: "mr", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: [0, 2],
       wrong: { 1: "Detailed, precise information suits operational decisions.", 3: "Frequent, real-time information suits operational control.", 4: "Detailed records of past internal transactions suit operational and tactical work." },
       why: "Strategic decisions look ahead and across the whole environment, so they use summarised information, much of it about markets, rivals and the economy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-05", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
       answer: 1,
       wrong: { 0: "She is not setting the firm's long-term direction.", 2: "She is not directing individual daily tasks; she is managing resources against budget.", 3: "Corporate is not one of Anthony's three levels." },
       why: "Anthony's tactical level, management control, is about making sure resources are used efficiently to meet strategic aims, for example by comparing results with budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-06", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -762,7 +762,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Tactical decisions allocate resources to deliver the strategy. Operational decisions are the most structured and frequent, using detailed internal data; strategic decisions are rare and unstructured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-07", o: "b2c", type: "mc", marks: 1, diff: 2,
@@ -771,7 +771,7 @@
       answer: 1,
       wrong: { 0: "Strategic planning is Anthony's name for the strategic level.", 2: "Operational control is Anthony's name for the operational level." },
       why: "Anthony named the levels strategic planning, management control and operational control. Management control is the tactical level.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-08", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: middle managers handle management control.", 1: "Statement 1 is also true: strategic decisions look outward and ahead.", 3: "Both statements describe Anthony's levels correctly." },
       why: "Strategic decisions look to the future and the wider environment, so their information is external and uncertain. Middle managers take tactical decisions on how resources are used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-09", o: "b2c", type: "mc", marks: 1, diff: 1,
@@ -789,7 +789,7 @@
       answer: 2,
       wrong: { 0: "Tactical decisions plan resources over the medium term, such as budgets.", 1: "Strategic decisions shape the whole organisation long term." },
       why: "Reordering at a set level is a routine, structured, short-term task that follows a rule, so it is operational.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-10", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: 3,
       wrong: { 0: "Operational decisions are short term, so this is a feature.", 1: "Operational decisions are structured, so this is a feature.", 2: "Operational decisions use detailed internal data, so this is a feature." },
       why: "Decisions with a long-term effect on the whole organisation are strategic. Operational decisions are short term, structured and based on detailed internal data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-11", o: "b2c", type: "mr", marks: 1, diff: 2,
@@ -816,7 +816,7 @@
       answer: [0, 2],
       wrong: { 1: "Selling the whole chain changes its long-term future, so it is strategic." },
       why: "Setting annual budgets and sharing resources among units is management control: using resources efficiently to meet the strategy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-12", o: "b2c", type: "mc", marks: 1, diff: 1,
@@ -825,7 +825,7 @@
       answer: 1,
       wrong: { 0: "Hourly reports suit operational control.", 2: "Transaction-level detail suits operational decisions." },
       why: "Senior managers need a broad view of the whole organisation and its environment, so strategic information is summarised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-13", o: "b2c", type: "mc", marks: 2, diff: 1,
@@ -839,7 +839,7 @@
       answer: 3,
       wrong: { 0: "Opening a depot is a long-term, strategic decision for senior managers.", 1: "Splitting the annual budget is a tactical decision for middle managers.", 2: "A merger is a strategic decision for the board." },
       why: "Supervisors take operational decisions: short-term choices about specific tasks, such as who covers tonight's routes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-14", o: "b2c", type: "match", marks: 1, diff: 1,
@@ -848,7 +848,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 2],
       why: "Closing a whole overseas business shapes the firm's long-term future: strategic. Today's overtime is a short-term task decision: operational.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-15", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
       answer: 1,
       wrong: { 0: "Tactical decisions cover the medium term, such as a year's budget.", 2: "Operational decisions are short term.", 3: "Strategic decisions look years ahead." },
       why: "Strategic decisions are long term, tactical decisions medium term and operational decisions short term or day to day.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b2d: centralisation and decentralisation
@@ -868,7 +868,7 @@
       answer: 2,
       wrong: { 0: "Decentralised organisations pass decisions down to lower levels or units.", 1: "Delayering removes levels; it does not say where decisions are taken." },
       why: "Centralisation keeps decision-making authority at the top of the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-02", o: "b2d", type: "mr", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: [1, 4],
       wrong: { 0: "Consistency is an advantage of centralisation.", 2: "Central buying is an advantage of centralisation.", 3: "Decentralisation loosens head office control." },
       why: "Decision-makers close to the situation can act quickly on local knowledge, and taking real decisions trains junior managers for senior roles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-03", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
       answer: 1,
       wrong: { 0: "Central price setting increases consistency.", 2: "Head office has full control here; that is the cause, not the problem.", 3: "Duplication is a risk of decentralisation, not centralisation." },
       why: "When decisions wait for one person far from the shops, the firm cannot react quickly to local competition. Senior managers may also be overloaded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-04", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -911,7 +911,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Central decisions keep the brand consistent, and authority motivates local managers. Decentralisation can add cost through duplication. Centralisation is about where authority sits, not where staff work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-05", o: "b2d", type: "mc", marks: 1, diff: 2,
@@ -924,7 +924,7 @@
       answer: 1,
       wrong: { 0: "Overload at the top is a disadvantage of centralisation.", 2: "Ignoring local knowledge is a risk of centralisation." },
       why: "Local managers with authority may favour their own unit over the group, so goal congruence suffers and head office has less control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-06", o: "b2d", type: "mc", marks: 2, diff: 3,
@@ -933,7 +933,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: decentralisation is about the level at which decisions are taken.", 1: "Statement 1 is also true: authority can be delegated, accountability cannot.", 3: "Both statements are correct." },
       why: "Delegation passes authority for a task to a subordinate, but the manager still answers for it. Decentralisation describes how far authority is spread down the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-07", o: "b2d", type: "mc", marks: 1, diff: 2,
@@ -942,7 +942,7 @@
       answer: 1,
       wrong: { 0: "Spreading decisions out makes a single, coordinated response harder.", 2: "Handing decisions to an outside firm would weaken control in a crisis." },
       why: "In a crisis a few senior people deciding for the whole organisation give a fast, consistent response, so decision-making tends to be centralised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-08", o: "b2d", type: "match", marks: 2, diff: 3,
@@ -950,13 +950,13 @@
       rows: [
         "Branches serve very different local markets",
         "Local managers lack experience and training",
-        "The business operates in a fast-changing environment",
+        "Local conditions change quickly and need fast local responses",
         "Strict consistency of product is essential to the brand"
       ],
       cols: ["Centralise", "Decentralise"],
       answer: [1, 0, 1, 0],
       why: "Different local markets and fast change call for quick decisions close to the action: decentralise. Weak local managers and a strict need for consistency favour keeping decisions at the centre.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-09", o: "b2d", type: "mr", marks: 1, diff: 1,
@@ -969,7 +969,7 @@
       answer: [1, 2],
       wrong: { 0: "Developing local managers is an advantage of decentralisation." },
       why: "With decisions taken at the centre, policies are applied the same way everywhere and buying can be combined for larger discounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-10", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
       answer: 3,
       wrong: { 0: "Overload at the top is a risk of centralisation; Haldane's top managers decide little.", 1: "Local managers can respond quickly, so slow response is unlikely.", 2: "Authority usually motivates managers." },
       why: "With high decentralisation and little monitoring, hotel managers may chase their own hotel's results at the group's expense, a loss of goal congruence and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-11", o: "b2d", type: "mc", marks: 1, diff: 1,
@@ -992,7 +992,7 @@
       answer: 0,
       wrong: { 1: "With so few staff there is little need to pass decisions down.", 2: "A five-person firm has no divisions." },
       why: "In a small firm the owner can take decisions personally, so authority stays at the top. Pressure to decentralise grows with size and spread.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-12", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1006,7 +1006,7 @@
       answer: 2,
       wrong: { 0: "Growth that overloads the top is a reason to decentralise.", 1: "Different local markets favour local decisions.", 3: "Passing routine decisions down frees senior managers for strategy." },
       why: "Strict, uniform control is achieved by keeping decisions at the centre. Size, varied markets and the need to free senior managers are reasons to decentralise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-13", o: "b2d", type: "match", marks: 1, diff: 1,
@@ -1015,7 +1015,7 @@
       cols: ["Centralised", "Decentralised"],
       answer: [0, 1],
       why: "Prices set by head office keep authority at the top. Regional managers choosing suppliers shows authority passed down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-14", o: "b2d", type: "mc", marks: 1, diff: 2,
@@ -1024,7 +1024,7 @@
       answer: 1,
       wrong: { 0: "Decentralisation is about authority, not location: a firm with many sites can still be centralised." },
       why: "Decentralisation means passing decision-making authority down the organisation. Where staff work is a separate matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-15", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1038,7 +1038,7 @@
       answer: 2,
       wrong: { 0: "Femi takes some decisions himself, so not all are centralised.", 1: "No outside firm makes the decisions.", 3: "Femi has one line of authority to head office, not two bosses." },
       why: "Most organisations mix the two: authority for smaller matters is passed down, while larger decisions stay at the centre.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b2e: departments
@@ -1049,7 +1049,7 @@
       answer: 1,
       wrong: { 0: "Production turns inputs into finished goods; it does not buy them.", 2: "Marketing deals with customers, not suppliers." },
       why: "Purchasing (procurement) obtains inputs at the right quality, quantity, price and time from suitable suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-02", o: "b2e", type: "match", marks: 2, diff: 1,
@@ -1063,7 +1063,7 @@
       cols: ["Research and development", "Production", "Service operations", "Finance"],
       answer: [1, 0, 3, 2],
       why: "Production converts inputs to outputs; R&D creates new products and methods; finance raises and manages money; service operations support customers after sale, including repairs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-03", o: "b2e", type: "mc", marks: 1, diff: 2,
@@ -1072,7 +1072,7 @@
       answer: 0,
       wrong: { 1: "Product research creates new or improved products.", 2: "Pure research seeks knowledge with no set commercial aim." },
       why: "Process research looks for better ways of making products or delivering services, cutting cost or time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-04", o: "b2e", type: "mr", marks: 2, diff: 2,
@@ -1087,7 +1087,7 @@
       answer: [2, 4],
       wrong: { 0: "Selling prices are a marketing decision.", 1: "Designing products is the role of R&D.", 3: "Financial statements are prepared by finance." },
       why: "Purchasing aims to obtain inputs of the right quality and quantity, at the right price, delivered at the right time by reliable suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-05", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1096,7 +1096,7 @@
       answer: 3,
       wrong: { 0: "Purchasing buys inputs; Ama manages how they are made into goods.", 1: "Administration provides office support, not factory scheduling.", 2: "R&D develops new products and processes; Ama runs current output." },
       why: "Production plans schedules and capacity, controls the quality of output and maintains plant and machinery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-06", o: "b2e", type: "mc", marks: 1, diff: 1,
@@ -1105,7 +1105,7 @@
       answer: 0,
       wrong: { 1: "Production makes the product before it is sold.", 2: "Purchasing buys inputs from suppliers." },
       why: "Service operations deliver after-sales service: installation, maintenance, repairs and customer support.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-07", o: "b2e", type: "match", marks: 2, diff: 2,
@@ -1119,7 +1119,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Pure research builds knowledge; applied research targets a practical problem; development turns findings into usable products or methods. R&D is risky: many projects never earn a return.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-08", o: "b2e", type: "match", marks: 2, diff: 2,
@@ -1132,7 +1132,7 @@
       cols: ["Financial accounting", "Management accounting", "Treasury"],
       answer: [2, 0, 1],
       why: "Treasury manages cash, funding and financial risk. Financial accounting records transactions and reports to outsiders. Management accounting gives managers information for planning, control and decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-09", o: "b2e", type: "mc", marks: 1, diff: 1,
@@ -1141,7 +1141,7 @@
       answer: 2,
       wrong: { 0: "Marketing faces customers and the market.", 1: "Production makes the goods." },
       why: "Administration supports the whole organisation with records, office services and communication, and often HR, IT and legal work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-10", o: "b2e", type: "mr", marks: 1, diff: 1,
@@ -1150,7 +1150,7 @@
       answer: [0, 2],
       wrong: { 1: "Paying suppliers is a finance task." },
       why: "Marketing identifies customer needs through research and communicates the firm's offer through promotion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-11", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1159,7 +1159,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: R&D needs marketing's knowledge of customer needs.", 3: "Statement 1 is true: late materials stop production." },
       why: "Departments depend on each other. Production needs inputs on time from purchasing, and R&D needs marketing's research so new products meet real customer needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-12", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1168,7 +1168,7 @@
       answer: 2,
       wrong: { 0: "Intangibility means a service cannot be touched or seen before purchase.", 1: "Inseparability means a service is produced and consumed at the same time.", 3: "Variability means quality differs from one occasion to the next." },
       why: "Services are perishable: capacity not used at the time is lost, so service operations must match capacity to demand.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-13", o: "b2e", type: "mc", marks: 1, diff: 1,
@@ -1177,7 +1177,7 @@
       answer: 0,
       wrong: { 1: "Purchasing buys inputs; it supplies data on spending but does not prepare forecasts.", 2: "Administration keeps records and runs office services." },
       why: "Finance plans and manages the organisation's money, including forecasting cash flows so that funds are available when needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-14", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1191,7 +1191,7 @@
       answer: 1,
       wrong: { 0: "Scheduling is a core production task.", 2: "Quality control of output is a production task.", 3: "Maintenance of plant is a production task." },
       why: "Choosing suppliers and agreeing terms is the role of purchasing. Production plans, schedules, controls quality and maintains equipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-15", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1200,7 +1200,7 @@
       answer: 1,
       wrong: { 0: "Perishability means unused capacity cannot be stored.", 2: "Intangibility means the service cannot be touched or examined in advance.", 3: "Variability means quality differs each time." },
       why: "Inseparability means the service cannot be separated from the person providing it: it is made and used at the same time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b2f: marketing
@@ -1211,7 +1211,7 @@
       answer: 1,
       wrong: { 0: "Production efficiency is the focus of a production orientation.", 2: "Sales volume is the focus of a sales orientation." },
       why: "The marketing concept starts from what customers want and builds the business around meeting those needs profitably.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-02", o: "b2f", type: "match", marks: 2, diff: 1,
@@ -1225,7 +1225,7 @@
       cols: ["Product", "Price", "Place", "Promotion"],
       answer: [3, 2, 1, 0],
       why: "Advertising is promotion; channels and outlets are place; launch pricing is price; features and warranty are part of the product.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-03", o: "b2f", type: "mc", marks: 1, diff: 1,
@@ -1234,7 +1234,7 @@
       answer: 2,
       wrong: { 0: "Packaging is part of the product.", 1: "Positioning is how the product is meant to be seen; it comes before the mix is set." },
       why: "Services add people, process and physical evidence to the four Ps, because services are intangible and delivered by staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-04", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1243,7 +1243,7 @@
       answer: 0,
       wrong: { 1: "Penetration pricing starts low to win market share.", 2: "Cost-plus adds a mark-up to cost, regardless of buyers' keenness.", 3: "Zephyr sets its own high price rather than following a rival." },
       why: "Skimming charges a high launch price to buyers willing to pay most, then lowers it to reach the wider market.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-05", o: "b2f", type: "mr", marks: 2, diff: 2,
@@ -1252,7 +1252,7 @@
       answer: [1, 3],
       wrong: { 0: "Distribution channels belong to place.", 2: "Credit terms belong to price.", 4: "Features belong to product." },
       why: "The promotion mix is how a firm communicates with its market: advertising, sales promotion, personal selling and public relations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-06", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1266,7 +1266,7 @@
       answer: 2,
       wrong: { 0: "The strategic plan remains the framework for all functional plans.", 1: "Corporate objectives come from the strategic plan; marketing research informs them but does not set them.", 3: "A marketing plan cut off from strategy could work against the firm's aims." },
       why: "Corporate objectives in the strategic plan set the marketing objectives; the marketing strategy and mix are then designed to meet them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-07", o: "b2f", type: "match", marks: 2, diff: 2,
@@ -1280,7 +1280,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Research informs strategy, so the link runs both ways. Selling is only one part of marketing. Segments are identified and targets chosen first; the mix is then built for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-08", o: "b2f", type: "mc", marks: 1, diff: 1,
@@ -1289,7 +1289,7 @@
       answer: 0,
       wrong: { 1: "Positioning sets how a product should be seen compared with rivals.", 2: "Targeting chooses which segments to serve, after segmentation." },
       why: "Segmentation splits a market into groups whose members share needs or features, so the firm can choose which to serve.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-09", o: "b2f", type: "mc", marks: 1, diff: 2,
@@ -1298,7 +1298,7 @@
       answer: 2,
       wrong: { 0: "A marketing orientation starts from customer needs.", 1: "A sales orientation relies on hard selling of what is made." },
       why: "A product orientation focuses on the product's quality and features and assumes customers will buy it, without checking what they actually want.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-10", o: "b2f", type: "mr", marks: 1, diff: 1,
@@ -1307,7 +1307,7 @@
       answer: [0, 2],
       wrong: { 1: "Profit is an aim, not an element of the marketing mix." },
       why: "The extended mix for services adds people, process and physical evidence to product, price, place and promotion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-11", o: "b2f", type: "mc", marks: 2, diff: 1,
@@ -1316,7 +1316,7 @@
       answer: 2,
       wrong: { 0: "The sauces themselves are unchanged.", 1: "The price is unchanged.", 3: "No change in advertising or other communication is described." },
       why: "Place covers the channels through which customers can buy. Adding supermarkets to the website is a change of distribution channel.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-12", o: "b2f", type: "mc", marks: 2, diff: 3,
@@ -1325,7 +1325,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: the mix is only what the firm controls.", 3: "Statement 1 is true: marketing objectives come from corporate objectives." },
       why: "The marketing plan serves the strategic plan, so its objectives follow corporate ones. The mix is the set of controllable tools; rivals' prices belong to the environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-13", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1339,7 +1339,7 @@
       answer: 3,
       wrong: { 0: "High margins from early buyers describe skimming.", 1: "Adding a mark-up to cost describes cost-plus pricing.", 2: "Matching a leader is following the market, not penetration." },
       why: "Penetration pricing sets a low price at launch to attract many buyers quickly and build market share, often before rivals respond.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-14", o: "b2f", type: "mc", marks: 1, diff: 1,
@@ -1348,7 +1348,7 @@
       answer: 1,
       wrong: { 0: "Charities, public bodies and clubs also market to donors, users and members." },
       why: "Any organisation with users to serve can apply marketing: it identifies their needs and meets them in line with its own aims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-15", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1357,7 +1357,7 @@
       answer: 1,
       wrong: { 0: "People concerns the staff who deliver the service and how they behave.", 2: "Process concerns how the service is delivered, such as booking steps.", 3: "Nothing about the price is described." },
       why: "Physical evidence is the tangible cues that help customers judge an intangible service: premises, displays and documents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-16", o: "b2f", type: "mc", marks: 2, diff: 1,
@@ -1366,7 +1366,7 @@
       answer: 2,
       wrong: { 0: "Product is one of the four Ps.", 1: "Promotion is one of the four Ps.", 3: "Place is one of the four Ps." },
       why: "The four Ps are product, price, place and promotion. People is one of the three extra Ps added for services.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1386,7 +1386,7 @@
           cols: ["Entrepreneurial structure", "Product divisional structure", "Shared services", "Offshore outsourcing"],
           answer: [0, 2, 3, 1],
           why: "The founder took every decision: entrepreneurial. The internal centre serving all divisions is shared services. An outside firm abroad runs the helpline: offshore outsourcing. Divisions by product line form a product divisional structure.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-2", type: "mr", marks: 2, diff: 3,
@@ -1402,10 +1402,10 @@
           answer: [0, 2],
           wrong: { 1: "The centre is run by Glenholm itself, so it is shared services, not outsourcing.", 3: "Staff report through their division; nothing suggests two bosses.", 4: "Lumen Ltd is an outside firm, so this is outsourcing as well as offshoring.", 5: "One person cannot run three divisions; the entrepreneurial structure suits small firms." },
           why: "Divisions decide most matters while head office keeps strategy and large spending: partial decentralisation. Each division having its own functions is the typical duplication cost of a divisional structure.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b2-02", area: "b", o: ["b2c", "b2e"],
@@ -1423,7 +1423,7 @@
           cols: ["Strategic", "Tactical", "Operational"],
           answer: [0, 1, 2, 1],
           why: "Entering a new country sets the firm's long-term direction: strategic. Budgets that allocate resources over months are management control: tactical. Next week's rota is a short-term task: operational.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-02-2", type: "match", marks: 2, diff: 1,
@@ -1437,10 +1437,10 @@
           cols: ["Marketing", "Finance", "Research and development", "Purchasing"],
           answer: [2, 3, 0, 1],
           why: "R&D tests new products; purchasing selects suppliers and agrees contracts; marketing researches customer needs; finance raises funds.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

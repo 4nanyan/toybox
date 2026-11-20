@@ -180,7 +180,7 @@
       answer: 1,
       wrong: { 0: "The chain of command is part of formal structure.", 2: "Written policies are formal rules; culture is largely unwritten." },
       why: "Culture is the set of values, beliefs, assumptions and norms that members of an organisation share and that shape how they behave.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-02", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -194,7 +194,7 @@
       answer: 2,
       wrong: { 0: "This describes organisation structure.", 1: "Handbook rules are formal; culture is mostly unwritten.", 3: "One person's values are not culture until the group shares them." },
       why: "Organisational culture is shared by the group: its values, beliefs, assumptions and norms, which guide how people actually think and act.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-03", o: "b3a", type: "match", marks: 2, diff: 1,
@@ -208,7 +208,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Culture is shared and learned, so newcomers pick it up over time. Departments and sites often have subcultures, so one organisation can hold several. Structure is the formal pattern of roles and reporting; culture is informal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-04", o: "b3a", type: "mc", marks: 1, diff: 1,
@@ -217,7 +217,7 @@
       answer: 2,
       wrong: { 0: "A procedure is a formal, usually written, set of steps.", 1: "A policy is a formal statement of how the organisation will act." },
       why: "Norms are unwritten rules of behaviour enforced by the group itself. They are part of culture and may differ from the formal rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-05", o: "b3a", type: "mc", marks: 1, diff: 1,
@@ -226,7 +226,7 @@
       answer: 0,
       wrong: { 1: "National culture belongs to a country, not to a group inside an organisation.", 2: "Corporate image is how outsiders see the organisation." },
       why: "Departments, sites and professions often develop subcultures: their own values and norms inside the wider organisational culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-06", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -240,7 +240,7 @@
       answer: 3,
       wrong: { 0: "The formal rule says the day ends at 5pm.", 1: "Her contract does not require the extra hour.", 2: "Nothing has been stated; the behaviour is unspoken." },
       why: "Staying late is an unwritten rule the group expects and Priya learns by watching others: a norm, part of the culture, and here at odds with the formal rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-07", o: "b3a", type: "mr", marks: 1, diff: 2,
@@ -253,7 +253,7 @@
       answer: [0, 2],
       wrong: { 1: "Widely differing values are a sign of a weak culture." },
       why: "In a strong culture values are widely shared and deeply held, so they guide what staff do even when no one is checking.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "mc", marks: 1, diff: 1,
@@ -262,7 +262,7 @@
       answer: 1,
       wrong: { 0: "The organisation chart shows formal structure.", 2: "Legal duties apply whatever the culture." },
       why: "\"The way we do things around here\" captures culture as the shared, often unwritten, habits and values that guide behaviour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: any organisation with distinct departments or professions can develop subcultures.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct: deeply held values can resist change." },
       why: "Deeply held shared values can make staff resist changes that challenge them. Subcultures arise wherever groups differ, for example sales and finance, not only in very large organisations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-10", o: "b3a", type: "mc", marks: 1, diff: 1,
@@ -280,7 +280,7 @@
       answer: 1,
       wrong: { 0: "A mission statement shows what is claimed; the culture may be quite different." },
       why: "Culture is what members actually share and do. A mission statement states intended values, which may or may not be lived.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-11", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       cols: ["Culture", "Structure"],
       answer: [1, 0, 1, 0],
       why: "Levels of management and reporting lines are the formal structure. Shared beliefs and informal habits are culture: how people think and behave.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-12", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 1,
       wrong: { 0: "Shared beliefs are at the heart of culture.", 2: "Stories pass on and reinforce culture.", 3: "Unwritten dress rules are norms, part of culture." },
       why: "Legal form (company, partnership) is a legal and ownership matter. Shared beliefs, stories and unwritten rules are all part of culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: [1, 3],
       wrong: { 0: "Culture is shared by staff at every level.", 2: "Culture keeps shaping behaviour alongside, and sometimes against, the formal rules." },
       why: "Culture shapes how people at all levels feel about their work and how readily they accept change; formal rules do not replace it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-14", o: "b3a", type: "mc", marks: 1, diff: 2,
@@ -331,7 +331,7 @@
       answer: 1,
       wrong: { 0: "A hierarchy is about levels of authority, not ways of dressing and speaking.", 2: "Both groups work in the same place, so national culture does not explain the difference." },
       why: "Different professional groups in one organisation have developed their own values and norms: subcultures within the wider culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b3b: what shapes culture
@@ -342,7 +342,7 @@
       answer: 0,
       wrong: { 1: "An auditor checks the accounts and does not set the culture.", 2: "A regulator sets outside rules, not the firm's own values." },
       why: "A founder's values and early decisions set patterns that are copied, rewarded and passed on long after the business has grown.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-02", o: "b3b", type: "mr", marks: 2, diff: 1,
@@ -357,7 +357,7 @@
       answer: [2, 4],
       wrong: { 0: "Filing accounts is a legal duty with no role in teaching values.", 1: "Registering trade marks protects the brand but teaches staff nothing.", 3: "Paying suppliers is a business practice, not a way of teaching newcomers." },
       why: "Newcomers are socialised through induction and training and learn what is admired from stories about the organisation's heroes and past.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-03", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 3,
       wrong: { 0: "Growth changes how people work together; cultures rarely survive it unchanged.", 1: "Several offices and departments tend to create subcultures, not remove them.", 2: "Large numbers of staff need more coordination, not less." },
       why: "Size shapes culture: as organisations grow they need more rules, procedures and levels of management, and subcultures appear in departments and sites.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-04", o: "b3b", type: "match", marks: 2, diff: 1,
@@ -385,7 +385,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Many factors shape culture: the industry and nature of the work, national culture and the reward system among them. Leaders matter, but they are not the only influence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-05", o: "b3b", type: "mc", marks: 1, diff: 1,
@@ -394,7 +394,7 @@
       answer: 2,
       wrong: { 0: "Delegation passes authority to a subordinate.", 1: "Centralisation keeps decisions at the top." },
       why: "Socialisation is how newcomers learn 'the way things are done', and it is one of the main ways a culture is kept alive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       answer: 1,
       wrong: { 0: "Skyward is an airline, not a fashion business, and fast change would favour flexibility.", 2: "A founder who disliked rules would push the other way.", 3: "Small, informal groups tend to have fewer rules, not more." },
       why: "The nature of the work and its technology shape culture: where mistakes can cost lives, rules, checks and caution become core values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 1, diff: 1,
@@ -417,7 +417,7 @@
       answer: 2,
       wrong: { 0: "Stories carry no legal force.", 1: "Stories sit alongside the structure; they do not replace it." },
       why: "Organisational stories teach and reinforce what is admired, here going to great lengths for customers, so they help keep a culture alive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-08", o: "b3b", type: "mr", marks: 1, diff: 2,
@@ -430,7 +430,7 @@
       answer: [0, 2],
       wrong: { 1: "The founder's values are an internal influence." },
       why: "The environment shapes culture: national culture brings shared assumptions, and a fast-changing market calls for a flexible culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-09", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both statements are correct." },
       why: "History shapes culture: what once worked becomes taken for granted. When organisations merge, their different values and norms often clash and cause conflict.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -453,7 +453,7 @@
       answer: 1,
       wrong: { 0: "Size shapes culture: growth brings formality.", 2: "History shapes culture: past success becomes taken for granted.", 3: "Technology shapes how work is organised and how people interact." },
       why: "Size, history and technology are standard influences on culture. The choice of a year end is an accounting matter with no real effect on shared values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-11", o: "b3b", type: "mc", marks: 1, diff: 2,
@@ -462,7 +462,7 @@
       answer: 0,
       wrong: { 1: "Staff take more notice of what is rewarded than of what is said.", 2: "Culture changes slowly and needs more than an announcement." },
       why: "Reward systems are a strong signal of what is really valued. While individual sales earn the bonus, staff will keep competing rather than sharing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-12", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["Founder", "Nature of the work", "Size", "National culture"],
       answer: [2, 0, 3, 1],
       why: "Growth to 2,000 staff brings formality (size). The shop keeps the values of its founder. Respect for seniority comes from the country's culture. Clinical risk makes protocols central (nature of the work).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 1, diff: 2,
@@ -485,7 +485,7 @@
       answer: 2,
       wrong: { 0: "Most public sector bodies do not aim for profit.", 1: "Being listed on a stock exchange applies to public limited companies, not public sector bodies." },
       why: "The sector and its goals shape culture: public bodies answer to taxpayers and their representatives, so they value due process, records and caution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -499,7 +499,7 @@
       answer: 3,
       wrong: { 0: "Nothing in the case mentions rules imposed from outside.", 1: "The firm has kept its old methods rather than adopting new technology.", 2: "Nothing suggests the firm has grown quickly." },
       why: "A long history and ways of working that have served the firm well become taken for granted and a source of pride: history shapes culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-15", o: "b3b", type: "mr", marks: 2, diff: 3,
@@ -513,7 +513,7 @@
       answer: [1, 3],
       wrong: { 0: "Who is hired shapes which values are shared.", 2: "Culture can shift as new people with different values join." },
       why: "Recruitment shapes culture: selecting people who share the values strengthens it, but hiring only for fit narrows the range of views and can stifle new ideas.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b3c: Schein, Handy and Hofstede
@@ -524,7 +524,7 @@
       answer: 2,
       wrong: { 0: "Artefacts are the visible surface level.", 1: "Espoused values are stated openly, so they are not unconscious." },
       why: "Schein's three levels run from artefacts (visible) through espoused values (stated) to basic underlying assumptions (unconscious, taken for granted), the core of culture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-02", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -538,7 +538,7 @@
       cols: ["Artefacts", "Espoused values", "Basic underlying assumptions"],
       answer: [0, 1, 2, 0],
       why: "Layout, dress and jargon are visible artefacts. Published values are espoused values. A belief held without being stated or questioned is a basic underlying assumption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-03", o: "b3c", type: "mc", marks: 1, diff: 1,
@@ -547,7 +547,7 @@
       answer: 1,
       wrong: { 0: "Zeus is Handy's power culture.", 2: "Athena is Handy's task culture." },
       why: "Handy links Apollo, the god of order and rules, with the role culture: a bureaucracy pictured as a Greek temple.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "match", marks: 2, diff: 1,
@@ -556,7 +556,7 @@
       cols: ["Zeus", "Apollo", "Athena", "Dionysus"],
       answer: [0, 2, 3, 1],
       why: "Handy's gods: power is Zeus, role is Apollo, task is Athena and person is Dionysus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       answer: 2,
       wrong: { 0: "A role culture runs on rules and job descriptions, which Ashby lacks.", 1: "A task culture gives power to expertise in project teams, not to one person.", 3: "In a person culture the organisation serves its members, not a central figure." },
       why: "Handy's power culture (Zeus) is a web with one person at the centre: few rules, quick personal decisions and influence that depends on closeness to the leader.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-06", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: 3,
       wrong: { 0: "Power is not held by one central figure.", 1: "The firm does not exist simply to serve its individual members.", 2: "Grade and position matter less than expertise here." },
       why: "Handy's task culture (Athena) is a net: teams form round tasks, power comes from expertise, and results matter most. Consultancies and project-based firms are typical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 1, diff: 2,
@@ -583,7 +583,7 @@
       answer: 0,
       wrong: { 1: "The power culture is pictured as a web.", 2: "The task culture is pictured as a net." },
       why: "The role culture's temple has pillars (functions such as finance and production) joined at the top by senior management, held up by rules and procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "mc", marks: 1, diff: 1,
@@ -592,7 +592,7 @@
       answer: 1,
       wrong: { 0: "Uncertainty avoidance is about comfort with ambiguity.", 2: "Individualism is about ties between the individual and the group." },
       why: "Power distance is about acceptance of inequality: high power distance means hierarchy and centralised decisions are accepted as normal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-09", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Hofstede compared national cultures using surveys of IBM staff worldwide. His original four were power distance, uncertainty avoidance, individualism and masculinity; long-term orientation came later. The person culture is Handy's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-10", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       answer: 3,
       wrong: { 0: "Indulgence is about freely enjoying life, not about rules and risk.", 2: "Individualism is about looking after oneself rather than the group.", 1: "Long-term orientation is about thrift and persistence for the future." },
       why: "High uncertainty avoidance means people feel threatened by ambiguity, so they seek formal rules, clear structure and low risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-11", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: [0, 2],
       wrong: { 1: "Long-term orientation was added later, not part of the original model.", 3: "Indulgence versus restraint was added much later, not part of the original model.", 4: "Role and task are two of Handy's cultures, not Hofstede's dimensions." },
       why: "Hofstede's original four dimensions were power distance, uncertainty avoidance, individualism versus collectivism and masculinity versus femininity. Long-term orientation and indulgence were added later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-12", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -639,7 +639,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: artefacts are easy to see but hard to interpret.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "Espoused values are the stated goals, values and philosophies. Artefacts are visible, but an outsider can easily misread what they mean without knowing the deeper assumptions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 1, diff: 2,
@@ -648,7 +648,7 @@
       answer: 2,
       wrong: { 0: "This describes a masculine society.", 1: "A wish for detailed rules marks high uncertainty avoidance." },
       why: "Hofstede's femininity stresses caring, modesty, relationships and quality of life; masculinity stresses assertiveness, competition and achievement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-14", o: "b3c", type: "mr", marks: 1, diff: 2,
@@ -661,7 +661,7 @@
       answer: [0, 2],
       wrong: { 1: "Looking after oneself and close family marks an individualist society." },
       why: "In collectivist societies people belong to close groups, such as the extended family or the work group, which protect them in exchange for loyalty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -675,7 +675,7 @@
       answer: 2,
       wrong: { 0: "True: power sits with the central figure.", 1: "True: rules and procedures work best when conditions are stable.", 3: "True: teams are formed for their expertise." },
       why: "In Handy's person culture (Dionysus) the organisation exists to serve the individuals in it, as in barristers' chambers, not the other way round.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-16", o: "b3c", type: "match", marks: 2, diff: 3,
@@ -689,7 +689,7 @@
       cols: ["Indulgence versus restraint", "Power distance", "Long-term orientation", "Uncertainty avoidance"],
       answer: [1, 3, 2, 0],
       why: "Power distance is acceptance of unequal power; uncertainty avoidance is discomfort with ambiguity; long-term orientation is thrift and persistence for the future; indulgence is the free enjoyment of life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-17", o: "b3c", type: "mc", marks: 1, diff: 1,
@@ -698,7 +698,7 @@
       answer: 1,
       wrong: { 0: "Hofstede set out dimensions of national culture.", 2: "Handy set out four cultures named after Greek gods." },
       why: "Schein's model has three levels of culture, from visible artefacts to the hidden assumptions at its core.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-18", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       answer: 0,
       wrong: { 1: "There are no layers of jobs defined by rules and position.", 2: "No single figure controls the others.", 3: "The barristers are not formed into project teams with a shared task." },
       why: "Handy's person culture (Dionysus) is a cluster of individuals: the organisation serves its members' own aims, as in barristers' chambers and some professional partnerships.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-19", o: "b3c", type: "mc", marks: 1, diff: 1,
@@ -716,7 +716,7 @@
       answer: 0,
       wrong: { 1: "Accepting unequal power is what high power distance means." },
       why: "High power distance means the less powerful accept inequality as normal, so steep hierarchies and centralised decisions are expected.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -736,7 +736,7 @@
           cols: ["Power culture (Zeus)", "Role culture (Apollo)"],
           answer: [0, 1, 1, 0],
           why: "Pellam is a power culture: a web with Owen at the centre and influence through his trust. Dravia is a role culture: written job descriptions, procedures, and position earned by grade and service.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-2", type: "mr", marks: 2, diff: 3,
@@ -757,10 +757,10 @@
             5: "Size and a merger are both strong influences on culture."
           },
           why: "Owen's personal control shows the founder's influence. When a rule-based role culture absorbs a personal power culture, the cultures clash and staff may resist, as some already feel stifled.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b3-02", area: "b", o: ["b3c"],
@@ -773,7 +773,7 @@
           cols: ["Power distance", "Uncertainty avoidance", "Individualism versus collectivism", "Long-term versus short-term orientation"],
           answer: [0, 1, 2, 3],
           why: "Accepting decisions from above is power distance; discomfort with open plans is uncertainty avoidance; group loyalty is collectivism; tradition and quick results mark short-term orientation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-2", type: "mr", marks: 2, diff: 3,
@@ -792,10 +792,10 @@
             4: "Hofstede's dimensions describe national cultures, not a single company's culture."
           },
           why: "Staff who accept decisions from above without question show high power distance; a wish for clear rules and unease with open plans show high uncertainty avoidance.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

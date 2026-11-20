@@ -507,7 +507,7 @@
           ['e4', 'E4', 1, 'Conflict'], ['e5', 'E5', 2, 'Communicating in business'],
           ['f1', 'F1', 3, 'Fundamental principles'], ['f2', 'F2', 3, 'Regulators and professional bodies'], ['f3', 'F3', 1, 'Corporate codes of ethics'], ['f4', 'F4', 2, 'Ethical conflicts and dilemmas']
         ];
-  const ACCA_BT_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9'];
+  const ACCA_BT_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9', 'b1', 'b2', 'b3', 'b4', 'b5'];
   const COURSES = [
     {
       id: 'japanese',
