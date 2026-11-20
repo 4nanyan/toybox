@@ -25,6 +25,9 @@
    its own, so a card scrolled to its end keeps the same margin below as above; owner 2026-11-20) */
 .lc-body { padding-bottom: 0; }
 .lc-body::after { content: ''; flex: none; height: 10px; }
+/* (nothing in a card may shrink to fit it: Safari shrinks a grid or list in a scrolling column to the card's height,
+   so the last box ran to the card's edge, was cut there, and the card did not scroll; owner's iPhone, 2026-11-20) */
+.lc-body > * { flex-shrink: 0; }
 .lc-body.more-up { --fade-t: 28px; }
 .lc-body.more-down { --fade-b: 36px; }
 .deck-nav { flex: none; display: flex; gap: 10px; }
