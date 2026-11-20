@@ -6,9 +6,9 @@
       tldr: "Internal control is management's whole system for orderly running; internal check is the routine cross-checking of staff work within it.",
       icon: "shield",
       points: [
-        { h: "Internal control", t: "The **whole system of controls**, financial and other, that management sets up so the business runs in an **orderly and efficient** way, policies are followed, assets are kept safe and records are **complete and accurate**." },
+        { h: "Internal control", t: "Everything management puts in place, in finance and beyond, so the business is **run as planned**: work goes smoothly, rules are kept, **assets are protected** and the **records can be trusted**." },
         { h: "Two parts", t: "The **control environment**: the attitude, awareness and actions of directors and managers towards control (the **tone at the top**). **Control procedures**: the specific policies and steps, such as reconciliations and authorisation limits." },
-        { h: "Internal check", t: "Arrangements in **day-to-day work** by which one person's work is **proved independently** by, or complements, another's. It aims to **prevent, or detect early**, errors and fraud. It is one part of internal control." },
+        { h: "Internal check", t: "Checks built into **everyday work** so that one person's work is **checked by someone else** or fits with theirs, catching errors and fraud **before they happen or soon after**. It is one part of internal control." },
         { h: "Why controls matter", t: "They **safeguard assets**, **prevent and detect fraud and error**, give **reliable financial information** for decisions and reports, help the business **comply with laws** and support **efficient operations** towards its objectives." },
         { h: "Weak controls", t: "Without them errors go uncorrected, fraud runs on for longer, the accounts may be **misstated** and managers decide on bad information. Losses and damage to **reputation** follow." },
         { h: "Effect on external audit", t: "An external auditor who finds controls well designed and working may **rely on them** and do **fewer detailed tests**. Good controls never remove the audit or the auditor's own judgement." },
@@ -26,10 +26,10 @@
         ]
       },
       terms: [
-        { t: "Internal control", d: "The whole system of controls management sets up to run the business in an orderly way, safeguard assets and keep reliable records." },
+        { t: "Internal control", d: "All the controls management puts in place so the business runs as planned, its assets are protected and its records can be trusted." },
         { t: "Control environment", d: "The attitude, awareness and actions of directors and managers towards internal control." },
         { t: "Control procedures", d: "The specific policies and steps, such as authorisation and reconciliation, that carry out control." },
-        { t: "Internal check", d: "Routine arrangements in which one person's work is independently proved by, or complements, another person's work." },
+        { t: "Internal check", d: "Routine checks in everyday work in which one person's work is checked by, or must agree with, another person's." },
         { t: "Reasonable assurance", d: "A high but not total level of confidence that controls will achieve their aims." }
       ],
       example: {

@@ -7,7 +7,7 @@
       icon: "book",
       points: [
         { h: "Why the law asks", t: "Limited liability protects owners, so the law asks for **disclosure** in return. Shareholders, lenders, suppliers, tax authorities and the public rely on reliable records and published accounts." },
-        { h: "Keep accounting records", t: "Records must show and explain each transaction, show the **financial position with reasonable accuracy at any time** and allow accounts to be prepared: cash received and paid, assets and liabilities, and inventory." },
+        { h: "Keep accounting records", t: "Records must show and explain each transaction, show the **financial position reasonably accurately** and allow accounts to be prepared. Laws differ in detail, but they typically cover cash received and paid, assets and liabilities, and inventory." },
         { h: "Keep them long enough", t: "Records are kept for a **minimum period set by law** (it differs by country and type of company), so that tax authorities and others can check them later." },
         { h: "Prepare the accounts", t: "The **directors** prepare annual financial statements that give a **true and fair view** under the applicable accounting framework. They stay responsible even when accountants or auditors help them." },
         { h: "Audit", t: "Many companies, above all larger ones, need an **external audit**: an independent auditor gives the shareholders an **opinion** on whether the accounts are true and fair. Small companies are often exempt." },
@@ -128,7 +128,7 @@
         { h: "Effects", t: "Direct **financial loss**; **misleading information** behind poor decisions; **damage to reputation** and to the confidence of investors, lenders and customers; investigation costs and fines; low morale; at worst the business fails." }
       ],
       visual: {
-        kind: "forces", title: "The fraud triangle",
+        kind: "forces", title: "The fraud triangle and its warning signs",
         centre: { h: "Fraud", t: "Most likely where all three sides meet" },
         around: [
           { h: "Pressure", t: "Debts, targets, bonuses, greed" },
