@@ -3,7 +3,7 @@
   lessons: {
     e4a: {
       cap: "Conflict at work",
-      tldr: "Conflict comes from scarce resources, clashing goals, unclear roles and people; it can help or harm, and is handled by style and negotiation.",
+      tldr: "Conflict comes from scarce resources, clashing goals, unclear roles and people; it can help or harm and is handled by style and negotiation.",
       icon: "handshake",
       points: [
         { h: "Where conflict comes from", t: "**Scarce resources** (budgets, staff, equipment), **different objectives** for different teams, **interdependent tasks**, **unclear roles or authority**, **personality and style clashes**, poor communication and **change** that threatens status or jobs." },

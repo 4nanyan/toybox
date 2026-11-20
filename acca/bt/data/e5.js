@@ -3,7 +3,7 @@
   lessons: {
     e5a: {
       cap: "Channels and networks",
-      tldr: "Messages travel by many methods and directions; Leavitt's networks suit different tasks, and each level of management needs its own information.",
+      tldr: "Messages travel by many methods and directions; Leavitt's networks suit different tasks; each management level needs its own information.",
       icon: "arrows",
       points: [
         { h: "Methods", t: "**Oral** (meetings, calls): fast, rich, instant feedback, but no record. **Written** (letters, reports, email): a **permanent record**, can be checked before sending, but slower feedback. **Visual** (charts, slides) makes figures easy to grasp." },
@@ -11,7 +11,7 @@
         { h: "The grapevine", t: "Fast, partly accurate and impossible to remove. It grows when **formal communication is poor**. Managers can listen to it and answer rumours with clear official information." },
         { h: "Directions", t: "**Downward**: from managers to staff (instructions, policies). **Upward**: from staff to managers (reports, suggestions, complaints). **Horizontal** or lateral: between people at the **same level**. **Diagonal**: across departments **and** levels." },
         { h: "Leavitt's networks", t: "Leavitt studied how the pattern of links in a small group affects speed, accuracy and satisfaction: the **wheel**, the **chain**, the **Y** and the **circle**; the **all-channel** network is usually taught alongside them." },
-        { h: "What the networks show", t: "**Centralised** networks (wheel, Y, chain) are **fastest and most accurate on simple tasks**; a leader emerges and the **centre is most satisfied**. **Decentralised** networks (circle, all-channel) are slower on simple tasks but **more satisfying**; **all-channel** is best for **complex problems**." },
+        { h: "What the networks show", t: "**Centralised** networks (wheel, Y, chain) are **fastest and most accurate on simple tasks**; a leader emerges and the **centre is most satisfied**. **Decentralised** ones (circle, all-channel) are slower but **more satisfying**; **all-channel** suits **complex problems**." },
         { h: "Information by level", t: "Using Anthony's levels: **strategic** information is summarised, forward-looking, much of it **external**, needed now and then. **Tactical** information is mostly **internal** summaries compared with budgets, produced **periodically**." },
         { h: "Operational information", t: "**Operational** information is **detailed**, precise, mostly **internal** and **current**, needed **often** (daily or in real time): today's orders, stock levels, calls waiting." }
       ],
@@ -61,7 +61,7 @@
     },
     e5c: {
       cap: "Clear communication",
-      tldr: "A message passes from sender to receiver through noise; barriers are overcome by clear coding, the right medium and feedback, with good information.",
+      tldr: "Messages pass from sender to receiver through noise; plain words, the right medium and feedback overcome barriers, with good information.",
       icon: "search",
       points: [
         { h: "The process", t: "The **sender** **encodes** an idea into words, numbers or pictures, sends it through a **medium** or channel, and the **receiver** **decodes** it. **Feedback** tells the sender whether it was understood. **Noise** can interfere at any stage." },
