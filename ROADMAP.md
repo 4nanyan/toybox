@@ -614,6 +614,19 @@ earned); (5) the app's daily-goal chime is the same rising run as this page's re
 celebration at a time (the end of a list stays silent while the chime is due or sounding; an answer that also
 learns an outcome keeps its own sound and the goal card comes without its chime). Levels now, phone figure: moves
 -33 to -28 LUFS, the example's answer -26, a miss -27, a right answer -23 to -21, rewards -19 to -16.
+Correction the same day (the owner: a wrong answer makes no sound on the phone). That reading overrated low notes:
+BS.1770 is made for programme loudness at normal level and is nearly flat down to 100 Hz, and the 300 Hz speaker
+was assumed. A marimba note here is a pure tone, so the G4 to E4 miss left almost nothing on the phone, and with
+the pick tap gone from one-tap answers nothing audible was left at all. The yardstick is now LAFmax (A-weighting
+and the Fast time weighting, IEC 61672) behind a speaker model set from the owner's phone (it plays a 620 Hz tap
+and not a 392 Hz note: a 4th-order high-pass at their geometric mean, 493 Hz; no standard exists). On it the old
+miss was the quietest sound of all, 14 dB under a right answer. The miss keeps G4 to E4 and now sounds the same
+two notes an octave up with it (784 to 659 Hz, where the right answer and the tap are heard); that layer's level
+(0.16) is the one, of every level from 0.02 to 0.32, that puts the miss 4.5 dB under a right answer on the phone
+figure. Phone figures now: moves -32 to -28 dB, a miss -25, a right answer about -20, rewards -19 to -16. Still not
+heard by anyone but the owner: the measure is a model. The language apps' wrong notes (220 Hz; 220 to 185 Hz in the
+kana and Hangul apps) are low pure tones too and read about -43 dB on the same figure; left as they are until the
+owner asks.
 The tab bar in mid-screen (owner's iPhone, home-screen app, 2026-11-20): after scrolling and moving between pages
 the bar rode up with the page and the cover of the status bar was gone, so everything `position: fixed` had come
 loose from the screen. Nothing in the pages moves it (no transform on any ancestor); it fits a known iOS 26 fault
