@@ -234,9 +234,11 @@
       box.appendChild(w);
       return {
         value: () => resp,
-        lock: () => { locked = true; input.disabled = true; },
+        // (the field gives its focus up before it is switched off: the keyboard then leaves in the ordinary way.
+        // Switching off a field that still has the keyboard is one of the ways iOS loses track of its viewport)
+        lock: () => { locked = true; input.blur(); input.disabled = true; },
         show() {
-          locked = true; input.disabled = true;
+          locked = true; input.blur(); input.disabled = true;
           const ok = right(q, resp);
           w.classList.add(ok ? 'right' : 'wrong');
           if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + q.answer.value.toFixed(q.answer.dp) + (unit && !pre ? unit : ''); w.appendChild(k); }

@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-20.15';
+  const BUILD = '2026-11-20.16';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -378,8 +378,54 @@
       ]).catch(() => {}).then(go);
     }, { passive: true });
   }
+  // ---------- What is fixed stays on the screen (owner's phone, 2026-11-20: the tab bar rode up in mid-screen) ----------
+  // position: fixed hangs on the layout viewport, and iOS can leave that behind the screen: on iOS 26 the visual
+  // viewport's offset is not always put back after the keyboard goes (Apple Developer Forums thread 800125, WebKit
+  // bug 297779), and then everything fixed rides up with the page (the tab bar in mid-screen, the cover of the
+  // status bar gone). visualViewport.offsetTop is that distance. With no zoom and nothing being typed it should be
+  // 0, so when it stays above 0 the bar and the cover are moved down by it (--tb-dy). It has to stay for HOLD first:
+  // a little longer than the keyboard's own slide (0.25 s in UIKit), so a keyboard on its way out is not taken for
+  // the fault. While all is well nothing is set at all. Not reproduced off the phone: the rule follows the geometry
+  let pinBound = false;
+  function bindPin() {
+    const vv = window.visualViewport;
+    if (pinBound || !vv) return;
+    pinBound = true;
+    const HOLD = 300;
+    const editing = () => { const a = document.activeElement; return !!a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)); };
+    const off = () => (Math.abs((vv.scale || 1) - 1) < 0.01 && !editing() ? Math.round(vv.offsetTop || 0) : 0);
+    let since = 0, on = false, styled = false, last = 0, raf = 0;
+    const put = dy => {
+      if (dy === last) return;
+      last = dy;
+      if (dy && !styled) {
+        styled = true;
+        const st = document.createElement('style');
+        st.textContent = '.tabbar, body:not(:has(.bar, .topbar))::before { translate: 0 var(--tb-dy, 0px); }';
+        document.head.appendChild(st);
+      }
+      if (dy) document.documentElement.style.setProperty('--tb-dy', dy + 'px'); else document.documentElement.style.removeProperty('--tb-dy');
+    };
+    const ask = () => { if (!raf) raf = requestAnimationFrame(check); };
+    function check() {
+      raf = 0;
+      const dy = off();
+      if (dy <= 1) { since = 0; on = false; put(0); return; }
+      if (!on) {
+        if (!since) since = Date.now();
+        if (Date.now() - since < HOLD) { setTimeout(ask, HOLD); return; }
+        on = true;
+      }
+      put(dy);
+    }
+    vv.addEventListener('scroll', ask); vv.addEventListener('resize', ask);
+    window.addEventListener('scroll', ask, { passive: true }); window.addEventListener('pageshow', ask);
+    document.addEventListener('focusout', () => setTimeout(ask, 0)); document.addEventListener('visibilitychange', ask);
+    ask();
+  }
   function mountTabs(active, opts) {
     bindPull();
+    bindPin();
     opts = opts || {};
     let nav = document.getElementById('tabbar');
     if (!nav) {
