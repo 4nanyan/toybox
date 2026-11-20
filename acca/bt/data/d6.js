@@ -270,7 +270,7 @@
       items: [
         {
           id: "mtq-d6-02-1", type: "match", marks: 2, diff: 2,
-          stem: "Match each of Nadine's aims to the appraisal method that best meets it.",
+          stem: "Match each feature, three of them Nadine's aims, to the appraisal method that provides it.",
           rows: [
             "Ratings that mean the same to every manager",
             "Team leaders learning how their own staff see them",
