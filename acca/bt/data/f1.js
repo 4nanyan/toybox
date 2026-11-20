@@ -174,7 +174,7 @@
       answer: 1,
       wrong: { 0: "Legal duties are set by law; ethics is wider than the law.", 2: "Company policies are one way a firm puts ethics into practice, not ethics itself." },
       why: "Ethics concerns moral principles: views about what ought to be done. The law and company policies may reflect those principles, but neither defines them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-02", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -187,7 +187,7 @@
       answer: 2,
       wrong: { 0: "Company law sets legal rules; business ethics goes beyond them.", 1: "Profit within the law is a business aim, not a description of ethics." },
       why: "Business ethics is the application of moral principles to how organisations and their people behave and decide, including dealings with every stakeholder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-03", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -196,7 +196,7 @@
       answer: 1,
       wrong: { 0: "Many acts are lawful but still break widely shared moral standards, such as a lawful but misleading label." },
       why: "The law sets only a minimum standard of conduct. Ethics asks what is right, so an act can be legal but unethical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-04", o: "f1a", type: "mr", marks: 1, diff: 1,
@@ -209,7 +209,7 @@
       answer: [0, 2],
       wrong: { 1: "Ethics can involve short-term costs; it supports long-term value but guarantees no particular profit." },
       why: "Staff prefer to work for a business they respect, and trust from customers and investors supports sales and finance. These benefits build over time but are not guaranteed each year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-05", o: "f1a", type: "match", marks: 1, diff: 2,
@@ -222,7 +222,7 @@
       cols: ["Society", "Corporate", "Individual"],
       answer: [1, 2, 0],
       why: "Society sets broad expectations of all businesses; the corporate level is the stance one organisation takes in its policies; the individual level is the personal choice of a manager or employee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-06", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -231,7 +231,7 @@
       answer: 0,
       wrong: { 1: "The law is a floor, not a ceiling: a business may do more than the law requires.", 2: "The law is binding, not voluntary." },
       why: "Legal rules are the least that society will accept. Ethical standards usually ask for more than the law requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-07", o: "f1a", type: "mc", marks: 1, diff: 2,
@@ -244,7 +244,7 @@
       answer: 1,
       wrong: { 0: "The law binds everyone, not only accountants.", 2: "Ethics and technical standards work together; neither replaces the other." },
       why: "Investors, lenders, managers and government rely on the information accountants prepare or check. Untrustworthy work harms all of them, so the profession needs high ethical standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-08", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -253,7 +253,7 @@
       answer: 2,
       wrong: { 0: "The conduct keeps within the law, so it is not illegal.", 1: "Whether conduct is good for business is a different question from whether it is morally right." },
       why: "Ethics and law overlap but are not the same. Lawful conduct that breaks widely shared moral standards is unethical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-09", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -262,7 +262,7 @@
       answer: 1,
       wrong: { 0: "Views on ethics vary between cultures and change over time.", 2: "Statement 1 is wrong: ethical views differ and shift.", 3: "Statement 2 is correct: ethics is about what ought to be done." },
       why: "Ethics asks what is right, which may go beyond what the law allows. Ethical views differ between cultures and change over time, which is why principles need judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-10", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: 2,
       wrong: { 0: "Lawful conduct can still be unethical; the law is only a minimum.", 1: "The scenario says the claim meets the legal test.", 3: "Business ethics covers dealings with every stakeholder, customers included." },
       why: "The label keeps within the law but could mislead customers. Business ethics asks whether conduct is honest and fair, not only whether it is allowed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-11", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Ethical conduct lowers legal and reputational risk, and lenders and investors avoid businesses they cannot trust. Every organisation faces ethical choices, whatever its size, and doing the right thing can cost money in the short term.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-12", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       answer: [1, 3],
       wrong: { 0: "Law and ethics overlap: theft, for example, is both illegal and unethical.", 2: "Much unethical conduct is lawful, such as misleading but legal marketing.", 4: "The law is a minimum; ethics may ask for more." },
       why: "Law and ethics overlap but differ. Laws often reflect moral views that society shares, yet much conduct is lawful and still wrong, so obeying the law does not settle the ethical question.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -319,7 +319,7 @@
       answer: 3,
       wrong: { 0: "Customers buy more readily from a business they trust.", 1: "Staff are more committed to a business they respect.", 2: "Ethical conduct makes scandals and bad publicity less likely." },
       why: "Ethics adds to the law; it never releases a business from legal or regulatory duties. Trust, morale and a protected reputation are the usual benefits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-14", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -333,7 +333,7 @@
       answer: 1,
       wrong: { 0: "Nothing in the case concerns the safety of what Haverlock sells.", 2: "No environmental harm is described.", 3: "The figures may be accurate; the issue is how suppliers are treated." },
       why: "Business ethics covers every stakeholder relationship. Using power over small suppliers to pay them late, against agreed terms, is unfair treatment of suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-15", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       answer: 2,
       wrong: { 0: "Individuals also make ethical choices at work.", 1: "Organisations also take an ethical stance through their policies and culture.", 3: "Both levels are part of business ethics." },
       why: "Ethics works at the corporate level (an organisation's policies and culture) and at the individual level (each person's decisions), as well as at the level of society.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-01", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -351,7 +351,7 @@
       answer: 2,
       wrong: { 0: "Objectivity is about judgement free of bias, conflict of interest or undue influence.", 1: "Professional behaviour is about obeying the law and not discrediting the profession." },
       why: "Integrity is honesty and straight dealing, including never knowingly being linked with false or misleading information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-02", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -360,7 +360,7 @@
       answer: 0,
       wrong: { 1: "Objectivity concerns freedom from bias and pressure, not skill.", 2: "Confidentiality concerns keeping information private." },
       why: "Professional competence and due care means having current knowledge and skill for the work and acting diligently in line with technical and professional standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-03", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -369,7 +369,7 @@
       answer: 1,
       wrong: { 0: "Integrity is about honesty; objectivity is the principle about bias and pressure.", 2: "Professional behaviour is about obeying the law and protecting the profession's name." },
       why: "Objectivity means professional and business judgements are not compromised by bias, conflicts of interest or the undue influence of others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-04", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -378,7 +378,7 @@
       answer: 2,
       wrong: { 0: "Her judgement has not been biased; she has passed on private information.", 1: "She has not been dishonest or linked to misleading information." },
       why: "Information gained at work must not be disclosed without authority or a legal or professional duty. Accountants must also guard against disclosure to family members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-05", o: "f1b", type: "mc", marks: 1, diff: 2,
@@ -387,7 +387,7 @@
       answer: 1,
       wrong: { 0: "Information remains confidential after the job ends; a former employer's or client's affairs must still be protected." },
       why: "Confidentiality continues after a professional or business relationship has ended. An accountant who changes job may use experience but not the former employer's confidential information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-06", o: "f1b", type: "mr", marks: 1, diff: 2,
@@ -396,7 +396,7 @@
       answer: [0, 2],
       wrong: { 1: "Independence is required of auditors and other assurance providers and supports objectivity, but it is not one of the five fundamental principles." },
       why: "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-07", o: "f1b", type: "match", marks: 1, diff: 2,
@@ -409,7 +409,7 @@
       cols: ["Integrity", "Confidentiality", "Professional behaviour"],
       answer: [2, 0, 1],
       why: "Marketing that runs down rivals discredits the profession. Knowingly being linked with false figures breaches integrity. Passing on a client's private plans breaches confidentiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-08", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -418,7 +418,7 @@
       answer: 1,
       wrong: { 0: "Fees are a business matter, not the test of professional behaviour.", 2: "A contract dispute is not the test this principle sets." },
       why: "Professional behaviour asks accountants to keep the law and to avoid conduct, at work or outside it, that would damage the good name of the profession.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       answer: 3,
       wrong: { 0: "He has not been dishonest or linked to misleading figures.", 1: "Nothing suggests bias, a conflict of interest or pressure on his judgement.", 2: "No information is disclosed." },
       why: "Competence and due care requires the knowledge and skill the work needs. Tomasz should seek help or training, or decline, rather than take on work beyond his ability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-10", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
       answer: 1,
       wrong: { 0: "No information is being disclosed.", 2: "Nothing in the case suggests unlawful or discreditable conduct.", 3: "Nothing suggests she lacks the skill for the work." },
       why: "A close family interest in the business creates a conflict of interest that could bias her judgement, so her objectivity is at risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-11", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 3,
       wrong: { 0: "No information is disclosed to outsiders.", 1: "This is not a lack of skill or care; he acts knowingly.", 2: "The main failure is honesty, which is the principle of integrity." },
       why: "Integrity forbids knowingly being associated with information that is false or misleading. Marcus deliberately reports figures he knows will mislead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-12", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The code is principles-based, using a conceptual framework and judgement. Disclosure is allowed where there is a legal duty. Competence means current skill and careful work, not perfection. Conflicts of interest are a classic risk to objectivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-13", o: "f1b", type: "mr", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: [0, 3],
       wrong: { 1: "Curiosity is no authority or duty to disclose.", 2: "Confidentiality continues after the relationship ends.", 4: "Information must never be used for the firm's own advantage." },
       why: "Disclosure is allowed with proper authority, such as the client's consent, or where there is a legal or professional right or duty, such as a court order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: accidental disclosure must be guarded against.", 1: "Statement 1 is also correct: information must not be exploited.", 3: "Both statements describe the principle." },
       why: "Confidentiality covers both disclosure and use: information gained at work must not be used for personal or third-party advantage, and accountants must stay alert to slips, including at home.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-15", o: "f1b", type: "match", marks: 2, diff: 3,
@@ -497,7 +497,7 @@
       cols: ["Objectivity", "Confidentiality", "Professional competence and due care", "Professional behaviour"],
       answer: [2, 1, 0, 3],
       why: "Work beyond one's skill risks competence and due care. Careless talk in public risks confidentiality. A personal financial stake risks objectivity. A criminal conviction discredits the profession, breaching professional behaviour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-01", o: "f1c", type: "mc", marks: 1, diff: 1,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "Accountability is being answerable for one's decisions.", 2: "Independence is freedom from influence, in mind and in appearance." },
       why: "Professional scepticism is a questioning mind, alert to signs of error or fraud, that weighs evidence critically instead of accepting it at face value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-02", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "Independence of mind is the accountant's actual state of mind, not how things look to others.", 1: "This is not one of the two recognised forms of independence." },
       why: "Independence has two parts: of mind (actually free of influence) and in appearance (seen by an informed outsider to be free of it).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-03", o: "f1c", type: "mc", marks: 1, diff: 1,
@@ -524,7 +524,7 @@
       answer: 0,
       wrong: { 1: "Social responsibility is concern for the effect of one's work on society and the environment.", 2: "Scepticism is a questioning attitude to evidence." },
       why: "Accountability means answering for what one decides and does, including owning up to mistakes, which supports trust in the accountant's work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-04", o: "f1c", type: "mc", marks: 1, diff: 1,
@@ -532,8 +532,8 @@
       options: ["True", "False"],
       answer: 1,
       wrong: { 0: "The public interest covers everyone who relies on the accountant's work, not only the paying client." },
-      why: "Accepting a responsibility to act in the public interest is a mark of the profession. An accountant's duty is not only to satisfy the client or employer.",
-      rev: []
+      why: "Accountants owe a duty to everyone who relies on their work, not only to the client or employer who pays them.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-05", o: "f1c", type: "mr", marks: 1, diff: 1,
@@ -546,7 +546,7 @@
       answer: [0, 2],
       wrong: { 1: "The public interest reaches well beyond the client's directors." },
       why: "The public interest is the wellbeing of all who rely on accountants' work, such as investors, lenders, employees, government and the wider public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-06", o: "f1c", type: "match", marks: 1, diff: 2,
@@ -559,7 +559,7 @@
       cols: ["Accountability", "Scepticism", "Social responsibility"],
       answer: [1, 0, 2],
       why: "Checking evidence rather than accepting explanations is scepticism. Owning up to one's own error is accountability. Considering wider effects on society and the environment is social responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-07", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -572,20 +572,20 @@
       answer: 2,
       wrong: { 0: "Scepticism is not distrust; assuming dishonesty is a biased starting point.", 1: "Accepting explanations without checking is the opposite of scepticism." },
       why: "Scepticism is a questioning mind and critical assessment of evidence. It avoids both assuming people are dishonest and accepting what they say without question.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-08", o: "f1c", type: "mc", marks: 1, diff: 2,
-      stem: "What marks out a profession, according to the IESBA code?",
+      stem: "According to the IESBA code, what sets the accountancy profession apart?",
       options: [
-        "Accepting a responsibility to act in the public interest",
+        "Taking on a duty to the public, not only to clients",
         "Charging fees that are set by a regulator",
         "Employing only staff who are fully qualified"
       ],
       answer: 0,
       wrong: { 1: "Fee levels do not define a profession.", 2: "Professions employ trainees and support staff; qualifications alone do not mark them out." },
-      why: "The code treats acceptance of a responsibility to act in the public interest as a distinguishing mark of the accountancy profession.",
-      rev: []
+      why: "The code says accountants are trusted because they take on a duty to the public, not only to whoever pays them.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-09", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: 3,
       wrong: { 0: "Independence must also be seen; an informed outsider could doubt the audit.", 1: "The main issue is independence, not accountability.", 2: "Telling the client's staff does not remove the doubt an outsider would have." },
       why: "Independence has two parts. Even if Ilse's mind is unaffected, a lavish gift from the client would lead a reasonable, informed third party to doubt her objectivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-10", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 describes independence in appearance, not of mind.", 2: "Statement 2 confuses the two forms of independence.", 3: "Statement 1 is correct." },
       why: "Independence helps accountants act with integrity and objectivity. Independence of mind is the actual state of mind; how things look to an informed outsider is independence in appearance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-11", o: "f1c", type: "match", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Scepticism means questioning unusual items and following up conflicting evidence. Accepting explanations on seniority alone is not sceptical, and assuming everyone is dishonest is bias, not scepticism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-12", o: "f1c", type: "mr", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
       answer: [0, 3],
       wrong: { 1: "Serving the public may mean not putting the employer's profit first.", 2: "Accountants in business share the responsibility.", 4: "The public interest does not require going to the press; disclosure must have a proper basis." },
       why: "The public interest is the wellbeing of all who rely on accountants' work, so the duty reaches beyond the paying client or employer and applies in business as well as in practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-13", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 3,
       wrong: { 0: "This is true: accountability is being answerable for decisions.", 1: "This is true: accepting the consequences includes admitting errors.", 2: "This is true: people trust those who answer for their work." },
       why: "Accountability applies to every decision and action, good or bad. It means answering for them and accepting their consequences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-14", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: 2,
       wrong: { 0: "No question of outsiders doubting her objectivity arises.", 1: "Scepticism concerns questioning evidence, not weighing harm to society.", 3: "Confidentiality concerns keeping information private, not what goes in her report." },
       why: "Social responsibility asks accountants to consider the effect of their work and advice on society and the environment, not only on cost to the employer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-15", o: "f1c", type: "mc", marks: 2, diff: 3,
@@ -669,7 +669,7 @@
       answer: 3,
       wrong: { 0: "The public-interest responsibility applies to accountants in business too.", 1: "Not being biased is independence of mind; appearance depends on how an informed outsider would see it.", 2: "Both statements are wrong." },
       why: "Every professional accountant shares the responsibility to act in the public interest. Independence in appearance depends on what a reasonable, informed third party would conclude, not only on the accountant's actual state of mind.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -684,7 +684,7 @@
           cols: ["Integrity", "Objectivity", "Confidentiality", "Professional competence and due care"],
           answer: [3, 1, 2, 0],
           why: "Asha took on work beyond her skill without support: competence and due care. Ben has a family interest that could bias him: objectivity. Chloe exposed client data carelessly: confidentiality. Dev knowingly made a false statement: integrity.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-01-2", type: "mr", marks: 2, diff: 2,
@@ -699,10 +699,10 @@
           answer: [0, 2],
           wrong: { 1: "Confidentiality gives way to a legal or professional duty or proper authority.", 3: "The duty of confidentiality continues after the relationship ends.", 4: "A bare claim of public interest is no proper basis for disclosure." },
           why: "Confidential information may be disclosed with proper authority, such as the client's consent, or where the law or a professional duty requires it, as with a lawful demand from a tax authority.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f1-02", area: "f", o: ["f1a", "f1c"],
@@ -720,7 +720,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 1, 0],
           why: "A close family link with the client's finance director damages independence in appearance, whatever Rhys believes. The public interest is served by evidence-based work, not by pleasing the paying client. Asking for records to check an unusual figure is scepticism.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-2", type: "mr", marks: 2, diff: 3,
@@ -735,10 +735,10 @@
           answer: [1, 3],
           wrong: { 0: "Keeping within the law is only a minimum; rushing to please the client risks the quality users rely on.", 2: "Ethics goes beyond the law and asks what is right.", 4: "Investors and lenders rely on the audited accounts, so they would be harmed too." },
           why: "Users such as investors and lenders rely on the audit, so Penhallow serves the public interest, not only the client. Accountability means Rhys must answer for his team's work and its results.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

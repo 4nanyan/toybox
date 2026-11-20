@@ -182,7 +182,7 @@
       answer: 1,
       wrong: { 0: "Knowledge alone is not competence: it must be applied, with skills and behaviours, to a standard.", 2: "Experience does not guarantee that work meets the required standard." },
       why: "Competence is the ability to perform a role to a defined standard, combining knowledge, skills and behaviours shown in real work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -191,7 +191,7 @@
       answer: 0,
       wrong: { 1: "A person specification describes the ideal candidate for a vacancy.", 2: "A job description sets out the duties and responsibilities of a job." },
       why: "Frameworks break each competence into behavioural indicators: observable actions that show whether, and at what level, a person displays it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-03", o: "e3a", type: "mc", marks: 1, diff: 1,
@@ -200,7 +200,7 @@
       answer: 2,
       wrong: { 0: "Forecasting is a job-specific, technical skill.", 1: "Payroll calculation is a job-specific, technical skill." },
       why: "Behavioural competences describe how a person acts and apply across many roles, such as teamwork and communication. Technical competences belong to a particular job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 1, diff: 1,
@@ -209,7 +209,7 @@
       answer: 2,
       wrong: { 0: "An employer may support and fund CPD, but the duty is not the employer's.", 1: "A professional body sets requirements and monitors them, but cannot do the learning for its members." },
       why: "Each professional is responsible for planning, doing, recording and reflecting on their own CPD, as part of the duty of professional competence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-05", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -218,7 +218,7 @@
       answer: 0,
       wrong: { 1: "Output-based CPD measures the competence achieved, not the hours spent.", 2: "Time spent doing a job is not the measure; CPD approaches are input-based, output-based or a mix." },
       why: "Input-based CPD measures the amount of learning done, such as hours or units. It is simple to count but does not show that learning took place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "mc", marks: 1, diff: 1,
@@ -227,7 +227,7 @@
       answer: 0,
       wrong: { 1: "CPD may lead to a qualification, but its purpose is to maintain and develop competence.", 2: "Spending a budget is not a purpose of CPD." },
       why: "Laws, standards and technology change, so CPD keeps professionals competent, protecting clients and the public and the reputation of the profession.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-07", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -236,7 +236,7 @@
       answer: 1,
       wrong: { 0: "Input-based CPD counts hours or units of learning, not the effect on her work.", 2: "Reflection on results and feedback is exactly what output-based CPD records." },
       why: "Output-based CPD looks at what learning achieved: the competence shown and its relevance to the role. Evidence of changed advice and feedback shows this.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-08", o: "e3a", type: "mr", marks: 1, diff: 2,
@@ -245,7 +245,7 @@
       answer: [0, 1],
       wrong: { 2: "Market pay rates come from the labour market and job evaluation, not from a competence framework." },
       why: "A competence framework gives one standard for recruitment (competency-based interviews) and appraisal (rating against indicators), as well as for development.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-09", o: "e3a", type: "mr", marks: 1, diff: 1,
@@ -254,7 +254,7 @@
       answer: [0, 1],
       wrong: { 2: "Routine work already mastered develops no new competence." },
       why: "CPD is any learning that maintains or develops competence: structured courses, but also reading, reflection and learning on the job such as secondments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-10", o: "e3a", type: "match", marks: 1, diff: 1,
@@ -263,7 +263,7 @@
       cols: ["Recruitment", "Appraisal", "Development"],
       answer: [0, 1, 2],
       why: "The framework sets the standard used to recruit (person specification), to appraise (rating against indicators) and to develop (planning training to close gaps).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-11", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: output-based CPD looks at the competence achieved.", 1: "Statement 1 is also correct: attending is not the same as learning.", 3: "Both statements describe the approaches correctly." },
       why: "Input-based CPD measures hours or units: simple to check, but it shows attendance rather than learning. Output-based CPD measures the competence the learning produced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-12", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 0,
       wrong: { 1: "The framework sets the standard the role needs; a gap in one person does not make it wrong.", 2: "A gap can arise for many reasons, such as a new role or new demands; it calls for development.", 3: "An indicator is an observable action showing a competence, not a gap between levels." },
       why: "A training or development need is the gap between the competence level a role requires and the level the person shows now. Development closes it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-13", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -296,7 +296,7 @@
       answer: [0, 2],
       wrong: { 1: "Managers still judge performance, but against clear indicators.", 3: "It sets standards; it cannot ensure everyone reaches the highest level.", 4: "CPD requirements are set by each professional body, not by an employer's framework." },
       why: "A framework gives a common language and consistent standards across recruitment, appraisal and development, and shows staff what is expected of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-14", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "CPD lasts a whole career and includes learning on the job. It protects the public and the profession's reputation. Requirements differ between professional bodies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-15", o: "e3a", type: "match", marks: 2, diff: 1,
@@ -319,7 +319,7 @@
       cols: ["Technical", "Behavioural"],
       answer: [0, 1, 0, 1],
       why: "Technical competences are specific to a job or profession (reconciliations, tax rules). Behavioural competences describe how a person acts (communication, integrity).",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e3c: coaching, mentoring and counselling
@@ -330,7 +330,7 @@
       answer: 1,
       wrong: { 0: "Mentoring is a long-term relationship supporting career and personal development.", 2: "Counselling helps a person deal with a problem affecting them." },
       why: "Coaching is short-term, goal-based help with a specific task or skill, using demonstration, practice and feedback.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-02", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -339,7 +339,7 @@
       answer: 0,
       wrong: { 1: "A directive approach tells the person what to do, which counselling avoids.", 2: "Counselling is supportive, not a form of correction or discipline." },
       why: "Counselling is non-directive: the counsellor listens, asks questions and helps the person explore the problem so that they find their own way forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 1, diff: 1,
@@ -348,7 +348,7 @@
       answer: 2,
       wrong: { 0: "The line manager appraises the mentee, which can stop open discussion; mentors are usually outside the line.", 1: "Counsellors deal with problems; mentors guide careers." },
       why: "A mentor is normally a more experienced person outside the mentee's line of authority, so the mentee can talk freely about their career and development.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 1, diff: 1,
@@ -357,7 +357,7 @@
       answer: 1,
       wrong: { 0: "Coaching targets a specific task or skill over a short period.", 2: "Dalia has no problem to work through; she wants career guidance." },
       why: "A long-term relationship with an experienced person outside her line, covering career, culture and networks, is mentoring.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-05", o: "e3c", type: "mc", marks: 1, diff: 1,
@@ -366,7 +366,7 @@
       answer: 2,
       wrong: { 0: "Mentoring is long-term career guidance, usually from outside the line.", 1: "Counselling helps with a problem affecting the person, not a work skill." },
       why: "Marcus is improving one specific skill through demonstration, practice and feedback, ending when she can do it alone: that is coaching.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -375,7 +375,7 @@
       answer: 0,
       wrong: { 1: "Kenji's missed deadlines come from a personal problem, not a missing skill.", 2: "Mentoring is long-term career guidance, not help through a personal crisis." },
       why: "Confidential, non-directive help for a person facing a personal problem that affects their work is counselling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-07", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -384,7 +384,7 @@
       answer: 1,
       wrong: { 0: "Listening without judgement is central to counselling.", 2: "Confidentiality is needed for trust in counselling." },
       why: "Counselling is non-directive: the counsellor helps the person find their own solution rather than telling them what to do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-08", o: "e3c", type: "mr", marks: 1, diff: 1,
@@ -393,7 +393,7 @@
       answer: [0, 2],
       wrong: { 1: "Short-term help with one task is coaching." },
       why: "Mentoring is a long-term relationship in which an experienced person guides another's career and acts as adviser, role model and sounding board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-09", o: "e3c", type: "mr", marks: 1, diff: 2,
@@ -402,7 +402,7 @@
       answer: [0, 1],
       wrong: { 2: "Teaching a technical skill is coaching or training, not counselling." },
       why: "Counselling helps people deal with personal or work problems such as stress, and is non-directive, so the person finds their own way forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-10", o: "e3c", type: "match", marks: 1, diff: 1,
@@ -411,7 +411,7 @@
       cols: ["Career and personal growth", "A problem affecting the person", "A specific task or skill"],
       answer: [2, 0, 1],
       why: "Coaching improves a specific skill; mentoring supports long-term career and personal growth; counselling helps a person work through a problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: mentors are usually outside the line, and statement 1 is correct.", 2: "Statement 2 is wrong: the appraisal link can stop a mentee speaking openly.", 3: "Statement 1 is correct: coaching is often done by the line manager." },
       why: "Coaching in a task is often done by the line manager, who knows the work. Mentors are usually outside the mentee's line, so the mentee can speak freely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-12", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "Counselling is non-directive, and Gwen lacks the skill to advise on serious debt.", 2: "Sharing personal details breaks confidentiality and trust.", 3: "A personal problem is not misconduct; discipline would damage trust." },
       why: "A manager should recognise the limits of their skill and refer serious problems on to trained, confidential help, such as a counsellor or an employee assistance programme.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-13", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: [0, 3],
       wrong: { 1: "Correcting performance in one task is coaching; mentoring is long-term career development.", 2: "Counselling is non-directive: the person finds their own solution.", 4: "Coaching is usually done by line managers or skilled colleagues." },
       why: "Coaching is short-term and ends when the skill is learnt. Mentors are experienced people who guide careers and open doors to networks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-14", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -463,7 +463,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Counselling helps with personal problems that affect work, in confidence. Mentors are more experienced than their mentees. Coaching uses goals, practice and feedback.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-15", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
       cols: ["Coaching", "Mentoring", "Counselling"],
       answer: [0, 1, 2, 0],
       why: "Learning one skill fast, or improving one skill by a date, is coaching. Long-term career guidance is mentoring. Distress over a conflict is a problem for counselling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e3d: personal development plans
@@ -488,7 +488,7 @@
       answer: 0,
       wrong: { 1: "A job description lists a job's duties; it does not assess the person.", 2: "An action plan sets out how gaps will be closed, after they are found." },
       why: "A skills audit is the first step of a PDP: it compares current skills with those needed and so shows the gaps to work on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-02", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -497,7 +497,7 @@
       answer: 1,
       wrong: { 0: "Strengths are internal qualities of the person, such as skills.", 2: "A vacancy the person could fill is favourable, not a danger." },
       why: "Opportunities and threats are external to the person. A vacancy is an external chance the person can use, so it is an opportunity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-03", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "A PDP is a personal plan; publishing it is not a stage of the cycle.", 2: "The individual owns the plan; reviewing it cannot be handed to others." },
       why: "Reviewing progress and updating the plan closes the cycle and leads into the next round of assessment and goal setting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "'Much better' cannot be measured and there is no deadline.", 1: "There is no measure and no deadline." },
       why: "SMART goals are specific, measurable, achievable, relevant and time-bound. Passing a named exam at a stated sitting is specific, measurable and has a deadline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-05", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -524,7 +524,7 @@
       answer: 0,
       wrong: { 1: "A manager often helps agree and support the plan but does not own it.", 2: "HR may provide forms and training, but the plan belongs to the person." },
       why: "A PDP is the individual's own plan: they take responsibility for their development, with support from their manager and organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-06", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -533,7 +533,7 @@
       answer: 2,
       wrong: { 0: "Deadlines make the plan time-bound and are part of it.", 1: "The plan lists the resources and support needed for each activity." },
       why: "An action plan sets out the activities, resources, support and deadlines for each goal. A manager's pay has no place in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-07", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -542,7 +542,7 @@
       answer: 1,
       wrong: { 0: "Threats are external dangers, not the person's own skills.", 2: "Opportunities are external chances, not the person's own skills." },
       why: "Strengths and weaknesses are internal to the person. Difficulty speaking in meetings is a skill she lacks, so it is a weakness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-08", o: "e3d", type: "mr", marks: 1, diff: 2,
@@ -551,7 +551,7 @@
       answer: [0, 2],
       wrong: { 1: "A skill the person has is internal: a strength." },
       why: "Opportunities and threats are external: a restructuring is a threat and a new team is an opportunity. Skills are internal strengths or weaknesses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-09", o: "e3d", type: "mr", marks: 1, diff: 2,
@@ -560,7 +560,7 @@
       answer: [0, 1],
       wrong: { 2: "Deadlines belong to a later stage, the action plan, not to assessing where the person is now." },
       why: "Assessing the current position draws on appraisal feedback and comparison with the competence framework. Deadlines are set later, in the action plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-10", o: "e3d", type: "match", marks: 1, diff: 2,
@@ -569,7 +569,7 @@
       cols: ["Strength", "Weakness", "Opportunity", "Threat"],
       answer: [0, 3],
       why: "A skill Bilal has is an internal strength. Automation is an external change that may harm his position, so it is a threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-11", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a PDP is reviewed and updated regularly; statement 2 is correct.", 2: "Statement 1 is wrong: a PDP is a cycle, not a fixed document.", 3: "Statement 2 is correct: projects, shadowing and secondments are valid activities." },
       why: "A PDP is reviewed and updated as goals are met or circumstances change. Its activities can include on-the-job learning, such as projects and shadowing, as well as courses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-12", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
       answer: 1,
       wrong: { 0: "Goals cannot be set well before the current position and gaps are known.", 2: "Actions come after the position is assessed and goals are set.", 3: "Goals must be set before actions are planned to reach them." },
       why: "First assess the current position (skills audit, SWOT), then set SMART goals, plan the actions to reach them, carry them out, and review progress.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-13", o: "e3d", type: "mr", marks: 2, diff: 2,
@@ -607,7 +607,7 @@
       answer: [0, 2],
       wrong: { 1: "A PDP helps anyone develop, including strong performers aiming higher.", 3: "The individual owns and writes the plan, often agreeing it with the manager.", 4: "Activities can be on-the-job tasks, shadowing or reading; a course is not required." },
       why: "PDP goals should be SMART, with a measure and a deadline. Choosing learning methods that suit the person's learning style makes the plan more likely to work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-14", o: "e3d", type: "match", marks: 2, diff: 1,
@@ -621,7 +621,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "In a personal SWOT, strengths and weaknesses are internal. A PDP is often agreed after appraisal, actions and learning are recorded, and the plan is reviewed: it is a cycle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-15", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -635,7 +635,7 @@
       cols: ["Assess position", "Set goals", "Plan actions", "Review"],
       answer: [2, 0, 3, 1],
       why: "Comparing current and required skills assesses the position. A specific, dated target is a goal. Shadowing is an action to reach it. Quarterly checks on progress are the review.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -650,7 +650,7 @@
           cols: ["Strength", "Weakness", "Opportunity", "Threat"],
           answer: [1, 0, 2, 3],
           why: "Ratings below and above the required level are internal weakness and strength. The new unit is an external opportunity; automation of her work is an external threat.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "mr", marks: 2, diff: 2,
@@ -666,10 +666,10 @@
           answer: [0, 3],
           wrong: { 1: "Each professional is responsible for their own CPD.", 2: "Relevant is only one letter: the goal has no measure and no deadline.", 4: "CPD continues throughout a career.", 5: "Here the framework is used for appraisal, and it also guides development." },
           why: "The gap between the required and current level is a development need. A PDP is a cycle, reviewed and updated as goals are met.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e3-02", area: "e", o: ["e3c"],
@@ -682,7 +682,7 @@
           cols: ["Coaching", "Mentoring", "Counselling"],
           answer: [1, 0, 2, 0],
           why: "Leo needs long-term career guidance: mentoring. Nina and Priti need a specific skill improved soon: coaching. Sam has a personal problem affecting his work: counselling.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-2", type: "mr", marks: 2, diff: 2,
@@ -698,10 +698,10 @@
           answer: [0, 3],
           wrong: { 1: "Mentors are usually outside the mentee's line, so he can speak freely.", 2: "Counselling is non-directive: Sam should find his own way forward.", 4: "Coaching is short-term and ends when the skill is learnt.", 5: "Mentoring supports career development, often for new joiners and future leaders." },
           why: "Line managers often coach their own staff in a task. Counselling depends on trust, so it is confidential, within legal limits.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

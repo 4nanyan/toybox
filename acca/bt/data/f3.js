@@ -68,7 +68,7 @@
       answer: 0,
       wrong: { 1: "A contract of employment sets out one employee's terms, such as pay and hours.", 2: "A mission statement describes the organisation's purpose, not detailed rules of conduct." },
       why: "A corporate code of ethics sets out the organisation's values and turns them into expected conduct for everyone who works for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-02", o: "f3a", type: "mr", marks: 2, diff: 1,
@@ -83,7 +83,7 @@
       answer: [0, 2],
       wrong: { 1: "Sales targets belong in plans and budgets, not a statement of values and conduct.", 3: "Capital spending is set in the budget.", 4: "Pay structures are set by reward policy, not the code." },
       why: "A code of ethics covers values and conduct: dealings with customers, suppliers and staff, gifts and hospitality, conflicts of interest and how to raise concerns.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-03", o: "f3a", type: "mc", marks: 1, diff: 2,
@@ -92,7 +92,7 @@
       answer: 1,
       wrong: { 0: "Having a conflict is not misconduct; resigning is far more than codes require.", 2: "Keeping it private is exactly what codes forbid: the conflict must be disclosed." },
       why: "Codes treat a conflict of interest as something to manage openly: the person declares it and takes no part in the decision it affects.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-04", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -106,7 +106,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Codes often go beyond the law and apply to everyone, directors included. No code can foresee every case, so judgement is still needed. A breach of the code can be a ground for discipline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-05", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -120,7 +120,7 @@
       answer: 2,
       wrong: { 0: "The pending renewal is exactly why the gift could sway her.", 1: "Secrecy makes the problem worse, not better.", 3: "Even if she judged fairly, accepting would still look like a bribe and breach the gifts rule." },
       why: "A valuable gift from a supplier awaiting a decision could influence, or appear to influence, Priya. Codes require such offers to be declined and recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -129,7 +129,7 @@
       answer: 1,
       wrong: { 0: "Window dressing is having a code for show only.", 2: "A speak-up line is a channel for reporting concerns." },
       why: "Tone at the top is the lead given by senior people. If they ignore the code, staff will too, however well it is written.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-07", o: "f3a", type: "mr", marks: 1, diff: 2,
@@ -142,7 +142,7 @@
       answer: [0, 2],
       wrong: { 1: "A code works alongside internal controls; it does not replace them." },
       why: "A code helps staff decide what to do when the right answer is unclear and shows customers, investors and others that the organisation takes ethics seriously.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-08", o: "f3a", type: "mc", marks: 2, diff: 3,
@@ -151,7 +151,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: no code covers every case, so judgement is still needed.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: an unenforced code is for show." },
       why: "Codes work only when they are communicated, followed by leaders and enforced; and since they cannot foresee every situation, staff must still exercise judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-09", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -165,7 +165,7 @@
       cols: ["Suppliers", "Customers", "Staff", "Gifts and hospitality"],
       answer: [0, 1, 2, 3],
       why: "Prompt payment is a duty to suppliers, complaint handling a duty to customers, freedom from harassment a duty to staff, and a hospitality register belongs to the gifts rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-10", o: "f3a", type: "mc", marks: 1, diff: 2,
@@ -174,7 +174,7 @@
       answer: 2,
       wrong: { 0: "Setting out expected conduct is the core purpose of a code.", 1: "Most codes explain how to report a breach." },
       why: "A code deals with values and behaviour. Performance targets are set through planning and appraisal, not the code of ethics.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-11", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -188,7 +188,7 @@
       answer: 0,
       wrong: { 1: "Limiting reports to managers would stop staff like Kwame raising concerns.", 2: "The gifts limit is unrelated to protecting someone who reports a breach.", 3: "Declaring conflicts is a separate rule and does not protect a reporter." },
       why: "A code's reporting section should give confidential channels and promise that anyone raising a concern honestly will not suffer for it, otherwise staff stay silent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-12", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -202,7 +202,7 @@
       cols: ["Benefit", "Limitation"],
       answer: [0, 1, 0, 1],
       why: "A code brings consistency and builds trust with investors. But people can keep to its letter while ignoring its spirit, and it loses force when leaders do not follow it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-13", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -211,7 +211,7 @@
       answer: 1,
       wrong: { 0: "Limiting it to junior staff would undermine it; leaders must follow it too.", 2: "Directors must follow it, but so must every other employee." },
       why: "A code applies to everyone who works for the organisation, from the board down; the example set by directors matters most.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-14", o: "f3a", type: "mr", marks: 2, diff: 3,
@@ -226,7 +226,7 @@
       answer: [0, 2],
       wrong: { 1: "More words do not make people follow a code; understanding and enforcement do.", 3: "Printing it more widely raises awareness only; it does not change behaviour.", 4: "Separate versions would make conduct inconsistent across the business." },
       why: "A code works when staff understand how to use it and see that breaches have consequences. Training and enforcement, with leaders' example, turn words into practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-15", o: "f3a", type: "mc", marks: 1, diff: 2,
@@ -235,7 +235,7 @@
       answer: 2,
       wrong: { 0: "Whistleblowing is reporting wrongdoing.", 1: "Tone at the top is the example set by senior people." },
       why: "Window dressing means the code exists to look good to outsiders but has no effect on how people actually behave.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -255,7 +255,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0],
           why: "Publishing the code is good practice. The lack of training and of a reporting route, and Helen's own conduct (poor tone at the top), all stop the code from working.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-2", type: "mr", marks: 2, diff: 2,
@@ -270,10 +270,10 @@
           answer: [0, 2],
           wrong: { 1: "Price alone does not deal with the hidden family link.", 3: "A ban on all contact goes far beyond what is needed.", 4: "Sales reporting has nothing to do with gifts or conflicts." },
           why: "Ian had an undeclared conflict of interest; a declare-and-step-back rule addresses it. The dinners call for a gifts and hospitality rule with a limit and a register.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f3-02", area: "f", o: ["f3a"],
@@ -286,7 +286,7 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 1, 0],
           why: "No code can guarantee good behaviour (Anil is wrong). Codes should set out a reporting route with no retaliation (Beth) and support reputation (Dana). Codes usually go beyond legal minimums (Carl is wrong).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-02-2", type: "mr", marks: 2, diff: 2,
@@ -301,10 +301,10 @@
           answer: [0, 2],
           wrong: { 1: "A basis for discipline is a benefit.", 3: "Consistency is a benefit.", 4: "Stating values is part of a code's purpose, not a limit." },
           why: "Codes cannot cover every case, so judgement is still needed, and without tone at the top they become window dressing.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -176,7 +176,7 @@
       answer: 1,
       wrong: { 0: "Centralisation is about where decisions are made, not about staff skills.", 2: "Specialisation narrows people to one task; multi-skilling widens what they can do." },
       why: "Multi-skilled staff can move between tasks and cover absences, so training gives the organisation flexibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-02", o: "d5a", type: "mr", marks: 1, diff: 2,
@@ -185,7 +185,7 @@
       answer: [0, 2],
       wrong: { 1: "Training usually helps retention, but nothing guarantees it: newly skilled staff are also attractive to other employers." },
       why: "Trained staff work more safely and accurately, and development builds a pool of people ready for promotion, so posts can be filled internally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-03", o: "d5a", type: "mc", marks: 1, diff: 1,
@@ -194,7 +194,7 @@
       answer: 0,
       wrong: { 1: "Needing less supervision saves the organisation money.", 2: "A pool of internal candidates helps the organisation's succession planning." },
       why: "The individual gains skills and qualifications that make them more employable, both in the organisation and elsewhere.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-04", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -208,7 +208,7 @@
       answer: 3,
       wrong: { 0: "Nothing in the case concerns filling senior posts.", 1: "Priya is not recruiting graduates; her problem is existing staff and the new tablet.", 2: "The problems are wrong orders and lost staff, not safety." },
       why: "Training helps staff adopt new technology with confidence, which should cut ordering errors and reduce the frustration that led experienced staff to leave.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-05", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Investment in people can raise motivation, and development supports succession. Existing staff need training too, for new systems, rules and roles. Training may reduce supervision, but it never removes the need for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-06", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: learning involves everyone, not one department.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 correctly describes a learning organisation." },
       why: "A learning organisation makes learning part of everyone's work and shares knowledge widely, using it to adapt continuously. It is not left to a training department alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 1, diff: 1,
@@ -240,7 +240,7 @@
       answer: 2,
       wrong: { 0: "Accreditation is formal recognition of a course or qualification, not the ongoing learning itself.", 1: "Appraisal is a review of an employee's performance." },
       why: "CPD stands for continuing professional development: planned, ongoing learning that keeps a professional competent throughout their career.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-08", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -254,7 +254,7 @@
       answer: 1,
       wrong: { 0: "Better skills raise quality, so this is a benefit.", 2: "Trained staff adopt new methods and technology more readily, so this is a benefit.", 3: "Skilled staff make fewer errors, so this is a benefit." },
       why: "Training raises quality, accuracy and adaptability. Trained staff are more skilled and marketable, so their pay expectations are more likely to rise than fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-09", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: [0, 3],
       wrong: { 1: "Lower unit costs benefit the organisation.", 2: "An employer's image benefits the organisation when it recruits.", 4: "Compliance mainly protects the organisation from penalties and claims." },
       why: "Individuals gain confidence, satisfaction and self-esteem from learning, and wider skills improve their chances of promotion and higher pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-10", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       cols: ["The individual", "The organisation"],
       answer: [0, 1, 1, 0],
       why: "Transferable skills and self-esteem belong to the person trained. Fewer errors cut the organisation's costs, and a pool of promotable staff supports its succession planning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-11", o: "d5a", type: "mc", marks: 1, diff: 1,
@@ -292,7 +292,7 @@
       answer: 0,
       wrong: { 1: "Succession planning is about filling future senior posts.", 2: "Complaint handling is not a safety matter." },
       why: "Better-trained staff resolve complaints well, so customers are more satisfied and more of them stay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-12", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: 2,
       wrong: { 0: "A development programme costs money now; it does not cut this year's wages.", 1: "The programme is about management, not safety on the warehouse floor.", 3: "No law requires Brindle to promote from within." },
       why: "Developing promising staff for management roles prepares successors inside the organisation, so future vacancies can be filled internally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-13", o: "d5a", type: "mc", marks: 1, diff: 1,
@@ -315,7 +315,7 @@
       answer: 0,
       wrong: { 1: "A strong training record makes an employer more attractive to job seekers." },
       why: "People value employers who invest in their skills and careers, so a good record of training helps recruitment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-14", o: "d5a", type: "mr", marks: 1, diff: 2,
@@ -324,7 +324,7 @@
       answer: [0, 2],
       wrong: { 1: "Training helps staff use new equipment; it does not remove the need for it." },
       why: "Training shortens the time staff take to master new systems, and people who feel competent are less likely to resist the change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-15", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 3,
       wrong: { 0: "Employees also gain skills, confidence and career prospects.", 1: "The organisation also gains productivity, quality and flexibility.", 2: "Existing staff benefit too, for example when systems or roles change." },
       why: "Training benefits both sides: the organisation gains performance, flexibility and succession; the individual gains skills, employability and motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d5b: Kolb's cycle and Honey and Mumford's learning styles
@@ -349,7 +349,7 @@
       answer: 0,
       wrong: { 1: "Abstract conceptualisation follows reflective observation.", 2: "Active experimentation comes last, before a new experience." },
       why: "Kolb's cycle runs concrete experience, reflective observation, abstract conceptualisation and active experimentation: after doing, the learner reviews what happened.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-02", o: "d5b", type: "mc", marks: 1, diff: 1,
@@ -358,7 +358,7 @@
       answer: 2,
       wrong: { 0: "Theorists want logical models and concepts, not mainly time to observe.", 1: "Pragmatists want to try practical techniques straight away." },
       why: "Reflectors like to watch, gather information and think things through before reaching a conclusion; they dislike being rushed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-03", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -367,7 +367,7 @@
       cols: ["Thinking back over what happened", "Trying out an idea in practice", "Doing a task or having an experience", "Drawing conclusions and forming rules"],
       answer: [2, 0, 3, 1],
       why: "Kolb: the learner does something (concrete experience), reviews it (reflective observation), draws general lessons (abstract conceptualisation) and tests them (active experimentation).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-04", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       cols: ["Concrete experience", "Reflective observation", "Abstract conceptualisation", "Active experimentation"],
       answer: [2, 3, 0, 1],
       why: "Activists prefer having experiences, reflectors reviewing them, theorists concluding from them, and pragmatists trying the conclusions out: the four stages of Kolb's cycle in order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-05", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 1,
       wrong: { 0: "Reflectors prefer to watch and think first, not to jump in.", 2: "Pragmatists want techniques with a clear practical use; Leon wants novelty and action.", 3: "Theorists want logical models and would value structured explanation." },
       why: "Activists seek new experiences and challenges, enjoy role play and active tasks, and get bored with routine and long explanations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-06", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -394,7 +394,7 @@
       answer: 3,
       wrong: { 0: "Activists want action and new experiences, not models.", 1: "Pragmatists want a technique they can use at once, not the model behind it.", 2: "Reflectors want time to observe and review, rather than a logical framework." },
       why: "Theorists like logic, models and concepts, want ideas to fit together, and dislike ambiguity. They link to Kolb's abstract conceptualisation stage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-07", o: "d5b", type: "mc", marks: 1, diff: 1,
@@ -403,7 +403,7 @@
       answer: 0,
       wrong: { 1: "Activists seek new experiences for their own sake, not mainly useful techniques.", 2: "Theorists enjoy concepts and discussion of how ideas fit together." },
       why: "Pragmatists want practical techniques with an obvious application and like to try them out at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-08", o: "d5b", type: "mr", marks: 1, diff: 2,
@@ -412,7 +412,7 @@
       answer: [0, 2],
       wrong: { 1: "Quiet, private reading suits reflectors, who like time to think." },
       why: "Activists like action, variety and involvement with others, so games and brainstorming suit them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-09", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -421,7 +421,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: styles are preferences that learners can develop.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 correctly describes Kolb's cycle." },
       why: "Kolb's cycle can be entered at any point but runs in order: experience, reflection, conceptualisation, experimentation. Honey and Mumford's styles are preferences, and people can strengthen styles they use less.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-10", o: "d5b", type: "mc", marks: 1, diff: 2,
@@ -430,7 +430,7 @@
       answer: 2,
       wrong: { 0: "Doing is active experimentation (and the experience itself).", 1: "Watching and reviewing is reflective observation." },
       why: "In abstract conceptualisation the learner thinks: drawing conclusions, forming theories and general rules from what was reviewed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-11", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Reflectors like time to think, and pragmatists like to try ideas out. A quick practical tip suits pragmatists, not theorists, who want the model behind it. Activists prefer action and company to solitary study.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-12", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -458,7 +458,7 @@
       answer: 2,
       wrong: { 0: "Observing and then reviewing suits reflectors well.", 1: "A learning log gives reflectors time to think back over what happened.", 3: "Reading before discussing gives reflectors time to prepare." },
       why: "Reflectors like to observe and think before acting and dislike being rushed into the spotlight, so an unprepared role play suits them least; it suits activists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-13", o: "d5b", type: "mc", marks: 1, diff: 1,
@@ -467,7 +467,7 @@
       answer: 1,
       wrong: { 0: "Learning styles say how people prefer to learn, not how well they perform.", 2: "Good learning completes the whole cycle; styles do not justify skipping stages." },
       why: "Honey and Mumford argued that matching or mixing methods to learners' preferred styles makes training more effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-14", o: "d5b", type: "mr", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       answer: [0, 2],
       wrong: { 1: "Reaction is a level of Kirkpatrick's evaluation model.", 3: "Behaviour is a level of Kirkpatrick's evaluation model.", 4: "Needs analysis is the first step of the training process." },
       why: "Kolb's four stages are concrete experience, reflective observation, abstract conceptualisation and active experimentation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-15", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -485,7 +485,7 @@
       answer: 1,
       wrong: { 0: "The concrete experience was the difficult meeting itself.", 2: "Thinking back over what was said was reflective observation, which came before.", 3: "Using the rule at next week's meeting will be active experimentation." },
       why: "Forming a general rule or theory from reflection is abstract conceptualisation, the thinking stage that comes between reviewing and trying out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d5c: the training process; training, development and education
@@ -496,7 +496,7 @@
       answer: 1,
       wrong: { 0: "An objective states what trainees will be able to do after the training.", 2: "A budget is the money set aside for training." },
       why: "The training gap is required competence minus current competence; finding it is the first step of systematic training.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-02", o: "d5c", type: "mc", marks: 1, diff: 1,
@@ -505,7 +505,7 @@
       answer: 2,
       wrong: { 0: "The learning level tests what knowledge or skill was gained.", 1: "The results level looks at effects on the organisation." },
       why: "Kirkpatrick's first level, reaction, measures trainees' opinions of the training, often through end-of-course feedback forms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-03", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       cols: ["Reaction", "Learning", "Behaviour", "Results"],
       answer: [1, 0, 2, 3],
       why: "Opinions are reaction; a test shows learning; using the skill on the job is behaviour; a change in the organisation's performance, such as complaints, is results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-04", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
       answer: 3,
       wrong: { 0: "Objectives can only be set once the needs are known.", 1: "Objectives must be set before delivery, so the training can be designed and judged against them.", 2: "Training should not be delivered before the needs are identified." },
       why: "Systematic training finds the gap first, sets objectives to close it, plans and delivers the training, then evaluates it against the objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-05", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       cols: ["Training", "Development", "Education"],
       answer: [0, 2, 1],
       why: "Software skills for the current job are training. A general degree builds broad knowledge not tied to the job, so it is education. Secondments building potential for a future senior role are development.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-06", o: "d5c", type: "mr", marks: 1, diff: 1,
@@ -555,7 +555,7 @@
       answer: [0, 2],
       wrong: { 1: "Day release takes the trainee away from work to a college, so it is off the job." },
       why: "On-the-job methods take place while working: job rotation moves people between tasks, and coaching guides them at their own workplace.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-07", o: "d5c", type: "mc", marks: 1, diff: 1,
@@ -564,7 +564,7 @@
       answer: 1,
       wrong: { 0: "Education is broad knowledge and understanding, not tied to one job.", 2: "Development looks ahead to future roles and a person's wider potential." },
       why: "Training is specific and job-focused: it gives people the skills and knowledge needed for the work they do now.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-08", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both statements are correct." },
       why: "Training is specific and focused on the present job; development is broader and longer term, preparing people for future roles through training, education and experience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-09", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -587,7 +587,7 @@
       answer: 0,
       wrong: { 1: "No training has taken place yet, so there is nothing to evaluate.", 2: "Objectives come next, once the gap is known.", 3: "Rosa has measured knowledge, not trained anyone." },
       why: "Comparing what the job requires (30 codes) with what staff know (fewer than ten) reveals the training gap, the first stage of systematic training.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-10", o: "d5c", type: "mc", marks: 1, diff: 2,
@@ -596,7 +596,7 @@
       answer: 0,
       wrong: { 1: "Who delivers the training is a planning detail, not an objective.", 2: "Cost is a planning detail, not an objective." },
       why: "Objectives describe the performance expected after training, to a standard and by a time, so delivery can be designed and later evaluated against them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-11", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Reaction and learning are separate levels: enjoying a course does not prove learning. Reaction measures opinions; results measures effects on the organisation. Evaluation comes last, after needs, objectives and delivery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-12", o: "d5c", type: "mc", marks: 2, diff: 3,
@@ -624,7 +624,7 @@
       answer: 3,
       wrong: { 0: "Staff using the skill with guests is behaviour at work.", 1: "Following the routine on the job is behaviour at work.", 2: "Handling complaints well at the desk is behaviour at work." },
       why: "The behaviour level asks whether trainees apply what they learned in the job. A feedback form records opinions, which is the reaction level.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-13", o: "d5c", type: "mr", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       answer: [1, 3],
       wrong: { 0: "Shadowing happens at work, alongside the colleague.", 2: "Mentoring takes place within the working relationship, so it is on the job.", 4: "Job rotation moves people between real jobs, so it is on the job." },
       why: "Off-the-job methods take the trainee away from the workplace, such as a residential course or day release to a college.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-14", o: "d5c", type: "mc", marks: 1, diff: 1,
@@ -648,7 +648,7 @@
       answer: 0,
       wrong: { 1: "A rival's new shop is a market change, not a skills gap.", 2: "Cheaper materials say nothing about staff skills." },
       why: "More errors after a system change suggest staff lack the skills the new system requires: a gap that training can close.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-15", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 2,
       wrong: { 0: "The programme looks beyond her current job to senior roles.", 1: "It is work-based and aimed at a career path, not general knowledge.", 3: "Evaluation judges training already given; this programme builds her abilities." },
       why: "Mentoring, rotation and project work aimed at a future senior post grow her wider potential, which is development rather than job-specific training.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -677,7 +677,7 @@
           cols: ["Activist", "Reflector", "Theorist", "Pragmatist"],
           answer: [1, 3, 0, 2],
           why: "Sita observes and thinks first (reflector). Carys wants useful techniques to try at once (pragmatist). Olu seeks new experiences and dislikes routine (activist). Ben wants logic and how ideas fit together (theorist).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-01-2", type: "mr", marks: 2, diff: 3,
@@ -693,10 +693,10 @@
           answer: [0, 3],
           wrong: { 1: "Reflectors dislike being rushed and want time to think first.", 2: "Theorists link to abstract conceptualisation.", 4: "Styles are preferences that can change and be developed.", 5: "Activists link to concrete experience." },
           why: "Activists like action and challenge, so a lightly briefed game suits Olu. Pragmatists like to test ideas in practice, which is Kolb's active experimentation stage.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d5-02", area: "d", o: ["d5c", "d5a"],
@@ -709,7 +709,7 @@
           cols: ["Reaction", "Learning", "Behaviour", "Results"],
           answer: [2, 0, 3, 1],
           why: "Feedback forms record opinions (reaction); the test shows skill gained (learning); site checks show the skill used at work (behaviour); less water lost is an effect on the organisation (results).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-02-2", type: "mr", marks: 2, diff: 3,
@@ -725,10 +725,10 @@
           answer: [0, 2],
           wrong: { 1: "Other factors, such as weather or pipe repairs, also affect leaks; results are hard to link to training alone.", 3: "Good ratings are reaction only; they do not prove results.", 4: "Skills for the engineers' current job are training, however new the system.", 5: "Needs come first; evaluation comes last." },
           why: "Comparing required and current skills is training needs analysis, which reveals the gap. Fewer leaks is an organisational gain from better-skilled engineers, a benefit of training.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

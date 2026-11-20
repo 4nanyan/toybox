@@ -66,7 +66,7 @@
       answer: 1,
       wrong: { 0: "Upward appraisal is subordinates assessing their manager.", 2: "Guided assessment is comment on set, explained criteria, not on agreed targets." },
       why: "Results-oriented appraisal measures performance against targets the manager and employee agreed beforehand.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-02", o: "d6a", type: "mc", marks: 1, diff: 1,
@@ -75,7 +75,7 @@
       answer: 0,
       wrong: { 1: "The interview comes before follow-up.", 2: "Setting criteria is the first stage." },
       why: "Appraisal runs from setting criteria, through review and report, to the interview, and ends with follow-up: carrying out and checking the agreed actions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-03", o: "d6a", type: "mc", marks: 1, diff: 2,
@@ -84,7 +84,7 @@
       answer: 2,
       wrong: { 0: "Guided assessment is written comment on explained criteria, not a rating scale.", 1: "Simple grading gives a scale without behavioural descriptions at each point." },
       why: "Behaviourally anchored rating scales tie each point on the scale to a description of behaviour, so different appraisers read ratings the same way.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-04", o: "d6a", type: "mc", marks: 1, diff: 2,
@@ -93,7 +93,7 @@
       answer: 1,
       wrong: { 0: "Appraisal as judgement is the manager acting as a judge handing down a verdict.", 2: "Confrontation is a clash of views, the opposite of a cosy talk." },
       why: "Lockett named appraisal as chat as a barrier: a pleasant conversation with no real judgement of performance and no agreed action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-05", o: "d6a", type: "mr", marks: 1, diff: 1,
@@ -102,7 +102,7 @@
       answer: [0, 2],
       wrong: { 1: "Statutory pay rates are set by law, not by an employer's appraisal." },
       why: "Appraisal finds training and development needs, assesses potential, sets objectives and informs reward and promotion decisions within the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-06", o: "d6a", type: "match", marks: 1, diff: 1,
@@ -111,7 +111,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1],
       why: "360-degree feedback gathers views from subordinates, peers, the manager and others. An overall assessment is written by the line manager alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-07", o: "d6a", type: "mc", marks: 1, diff: 2,
@@ -120,7 +120,7 @@
       answer: 2,
       wrong: { 0: "That is ordinary top-down appraisal.", 1: "Customers may contribute to 360-degree feedback, not to upward appraisal." },
       why: "Upward appraisal reverses the usual direction: the people who report to a manager assess how well they are managed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-08", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -134,7 +134,7 @@
       answer: 3,
       wrong: { 0: "That is a demand of results-oriented appraisal.", 1: "That is a demand of 360-degree feedback.", 2: "That is a demand of behaviourally anchored scales." },
       why: "An overall assessment is a free written account by the manager. It is simple, but different managers write in different ways, so results are vague and hard to compare.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-09", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -148,7 +148,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Appraisal reviews the past to plan the future. Follow-up after the interview completes it. Employees often appraise themselves first. Reward is one use among several, such as development and objective setting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-10", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -157,7 +157,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false and statement 1 is true.", 2: "Statement 2 is false: views only from subordinates describe upward appraisal.", 3: "Statement 1 is true: it defines guided assessment." },
       why: "Guided assessment gives the manager defined criteria to comment on. 360-degree feedback draws on the manager, peers, subordinates, customers and the employee, not subordinates alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-11", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -171,7 +171,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests a clash of views between manager and employee.", 2: "The issue is paperwork for its own sake, not a manager passing verdict.", 3: "The problem is form-filling, not a cosy talk that avoids assessment." },
       why: "Lockett's appraisal as bureaucracy is form-filling done to satisfy the system rather than to improve performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-12", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -186,7 +186,7 @@
       answer: [0, 2],
       wrong: { 1: "Continuous feedback is a cure for the annual-event barrier, not a barrier.", 3: "Joint problem-solving is a constructive approach to the interview.", 4: "Setting goals is a purpose of appraisal." },
       why: "Lockett's barriers are appraisal as confrontation, judgement, chat, bureaucracy, unfinished business and an annual event.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-13", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -200,7 +200,7 @@
       cols: ["Grading", "360-degree feedback", "Results-oriented", "Overall assessment"],
       answer: [0, 1, 2, 3],
       why: "A numbered scale per criterion is grading. Views from all around the employee make 360-degree feedback. Comparing results with agreed targets is results-oriented. A free written account is overall assessment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-14", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -214,7 +214,7 @@
       answer: 2,
       wrong: { 0: "Appraisal records show where training is needed.", 1: "Assessing potential helps plan who can step up.", 3: "Setting objectives in appraisal ties individual work to organisational goals." },
       why: "Appraisal adds to day-to-day feedback; relying on it alone creates Lockett's 'annual event' barrier, where problems wait a year to be raised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-15", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -228,7 +228,7 @@
       answer: 2,
       wrong: { 0: "Nothing here concerns how often appraisal happens.", 1: "The problem is the hostile meeting, not a lack of follow-up.", 3: "A chat avoids criticism; Owen does the reverse." },
       why: "Appraisal as confrontation is a meeting where criticism and disagreement turn into conflict, leaving the employee defensive rather than motivated to improve.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -243,7 +243,7 @@
           cols: ["Judgement", "Chat", "Unfinished business", "Annual event"],
           answer: [0, 1, 2, 3],
           why: "Passing sentence is appraisal as judgement. A friendly talk with no assessment is chat. Agreed actions never carried out are unfinished business. Problems saved for a yearly review show appraisal as an annual event.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-2", type: "mr", marks: 2, diff: 2,
@@ -259,10 +259,10 @@
           answer: [0, 2],
           wrong: { 1: "A longer form adds bureaucracy and does not make actions happen.", 3: "Changing the month keeps it an annual event.", 4: "Waiting a year makes unfinished business worse.", 5: "An interview needs the employee, and this does nothing for follow-up." },
           why: "Regular progress checks deal with unfinished business, and feedback given as problems arise stops appraisal being only an annual event.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d6-02", area: "d", o: ["d6a"],
@@ -280,7 +280,7 @@
           cols: ["Behaviourally anchored scales", "Upward appraisal", "Results-oriented", "Overall assessment"],
           answer: [0, 1, 2, 3],
           why: "Behavioural anchors make ratings consistent across appraisers. Upward appraisal gives managers their subordinates' views. Results-oriented appraisal measures agreed outcomes. A free written account is overall assessment.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-2", type: "mc", marks: 2, diff: 1,
@@ -294,10 +294,10 @@
           answer: 1,
           wrong: { 0: "Criteria must be set before anything is discussed.", 2: "Follow-up cannot come before the interview that agrees the actions.", 3: "Performance must be reviewed before the interview discusses it." },
           why: "Criteria are set first, performance is reviewed against them, the interview discusses the review, and follow-up carries out what was agreed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

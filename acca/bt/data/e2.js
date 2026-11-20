@@ -67,7 +67,7 @@
       answer: 1,
       wrong: { 0: "Absenteeism is staff being away from work, not leaving it.", 2: "Presenteeism is being at work while unwell or unproductive." },
       why: "Labour turnover measures staff leaving and being replaced. A high rate in a team is a common sign of ineffectiveness and adds recruitment and training costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -76,7 +76,7 @@
       answer: 0,
       wrong: { 1: "Errors show something is wrong but do not prove why.", 2: "Errors are a problem, not a remedy for one." },
       why: "Errors are a sign of ineffectiveness. They tell the manager that something is wrong, so the cause, such as a lack of training or overload, must be found before acting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -85,7 +85,7 @@
       answer: 1,
       wrong: { 0: "Lateness is a visible sign that something is wrong.", 2: "Complaints show that performance is poor, so they are a sign." },
       why: "A person who has not been trained cannot do the job well, so lack of training is a cause. Lateness and complaints are signs that show the problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -94,7 +94,7 @@
       answer: 1,
       wrong: { 0: "Blaming others is a typical sign of an ineffective team.", 2: "Missing targets shows the team is not achieving its results." },
       why: "Free sharing of information is a mark of an effective team. Blame and missed targets are signs of ineffectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 1, diff: 2,
@@ -103,7 +103,7 @@
       answer: 0,
       wrong: { 1: "Role conflict is facing demands that clash with each other.", 2: "Role overload is having more to do than can be managed." },
       why: "Role ambiguity is uncertainty about what a job requires. It is a common cause of ineffectiveness, because people cannot meet expectations they do not know.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mr", marks: 1, diff: 1,
@@ -112,7 +112,7 @@
       answer: [0, 2],
       wrong: { 1: "Poor work usually brings more complaints, not fewer." },
       why: "Ineffective teams produce late or poor work, which has to be redone or covered by overtime, and customers who receive it think less of the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "mr", marks: 1, diff: 1,
@@ -121,7 +121,7 @@
       answer: [0, 2],
       wrong: { 1: "Clear, agreed objectives help a person to perform." },
       why: "Overload causes stress, which lowers concentration and output, and poor equipment slows work or causes errors. Clear objectives support effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "match", marks: 1, diff: 1,
@@ -130,7 +130,7 @@
       cols: ["Sign", "Cause"],
       answer: [0, 1, 0],
       why: "Missed deadlines and errors show that performance is poor, so they are signs. Starting a job with no induction leaves staff unsure how to do it, so it is a cause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "mc", marks: 1, diff: 2,
@@ -139,7 +139,7 @@
       answer: 1,
       wrong: { 0: "Covering for others usually lowers morale rather than raising it.", 2: "Extra work and overtime usually raise costs." },
       why: "Picking up a colleague's work raises others' workload and stress, so their own effectiveness falls: a vicious circle that spreads through the team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -148,7 +148,7 @@
       answer: 1,
       wrong: { 0: "Nothing in the case mentions pay, and she is working late, not losing interest.", 2: "No clash with her manager is described.", 3: "No meetings are mentioned." },
       why: "Bea's errors began with untrained use of new software and she says she does not understand it, so a skills gap from lack of training is the cause. Training targets that cause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -157,7 +157,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a sign shows a problem but not its cause, and statement 2 is right.", 2: "Statement 1 is wrong: signs do not reveal their causes.", 3: "Statement 2 is right: others pick up the work and their performance suffers." },
       why: "Absence might come from stress, illness, poor management or low motivation, so its cause must be investigated. One person's ineffectiveness adds to colleagues' work and stress, so it can spread.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "mr", marks: 2, diff: 1,
@@ -166,7 +166,7 @@
       answer: [0, 2],
       wrong: { 1: "Sharing ideas openly is a sign of an effective team.", 3: "Meeting targets early shows the team is effective.", 4: "Clear roles support effectiveness." },
       why: "Staff leaving at a high rate and members splitting into rival groups both show a team that is not working well together. The other options describe effective teams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -175,7 +175,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Some disagreement can improve ideas, so not all conflict harms. Absence means others must cover, at a cost. Training fixes skills gaps but not unclear roles or poor resources. Poor leadership is a cause of ineffectiveness even in skilled teams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -184,7 +184,7 @@
       cols: ["Sign", "Cause", "Effect on performance"],
       answer: [1, 2, 0, 1],
       why: "Unclear job descriptions and excessive workloads lead to poor work, so they are causes. Frequent lateness shows a problem, so it is a sign. Losing a customer is the result for the organisation's performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
       answer: 1,
       wrong: { 0: "Discipline treats a sign without knowing its cause and may make morale worse.", 2: "Replacing staff without finding the cause risks the new staff leaving too.", 3: "A course chosen before the cause is known may not address it." },
       why: "Errors, resignations and tired staff are signs. The cause (overload, systems, training or management) must be found first, so that action fixes it rather than the signs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-16", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -202,7 +202,7 @@
       answer: 2,
       wrong: { 0: "Without clear objectives the team does not know what to achieve.", 1: "Poor communication leaves members uninformed and confused.", 3: "Without resources the team cannot do the work well." },
       why: "Clearly divided roles help a team work well, as each member knows what to do. Unclear objectives, poor communication and poor resources are all common causes of ineffectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -217,7 +217,7 @@
           cols: ["Sign", "Cause"],
           answer: [1, 0, 0, 1],
           why: "Unclear roles after the restructure and an unreliable system lead to poor work, so they are causes. Rising sickness and high labour turnover show that something is wrong, so they are signs.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-2", type: "mr", marks: 2, diff: 2,
@@ -226,10 +226,10 @@
           answer: [0, 2],
           wrong: { 1: "Nothing suggests the engineers lack skill; the problem is in booking.", 3: "Double bookings and missed jobs point to confusion, not too little work.", 4: "Pay is not mentioned, and high pay would not explain the problems.", 5: "Missed appointments are explained by the booking problems, so the complaints appear genuine." },
           why: "Gareth says nobody knows who books which jobs (role ambiguity after the restructure) and the booking system crashes daily (poor resources). These explain the double and missed bookings behind the complaints.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2a"],
@@ -242,7 +242,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "Late chasing cuts the cash coming in, a direct effect on performance. Exhaustion raises errors, a vicious circle. Confused customers think less of the firm. Lower cash and lost goodwill hit the whole company, so the last statement is false.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-2", type: "mr", marks: 2, diff: 2,
@@ -251,10 +251,10 @@
           answer: [0, 2],
           wrong: { 1: "Dismissal treats a sign; slowness may come from lack of training and leadership.", 3: "Longer hours would add to the exhaustion and the errors.", 4: "This would cut cash further and does not address any cause.", 5: "Nothing in the review links the problems to the office." },
           why: "The findings point to two causes: missing training and absent leadership with no targets. Training the staff and giving the department targets and an available head address those causes directly.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

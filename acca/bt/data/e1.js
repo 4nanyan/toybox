@@ -69,7 +69,7 @@
       answer: 0,
       wrong: { 1: "Important work adds to key objectives; this task adds little.", 2: "It is urgent, but adding little to objectives means it is not important." },
       why: "Urgency comes from the deadline and importance from the contribution to objectives. A close deadline with little contribution is urgent but not important, so it is a task to delegate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -78,7 +78,7 @@
       answer: 2,
       wrong: { 0: "Targeted is not one of the SMART letters; being aimed at a goal is covered by Specific.", 1: "Tested is not one of the SMART letters." },
       why: "SMART stands for Specific, Measurable, Achievable, Relevant and Time-bound. Time-bound means the objective states a deadline by which it must be met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "mc", marks: 1, diff: 2,
@@ -87,7 +87,7 @@
       answer: 0,
       wrong: { 1: "Final accountability stays with the manager who delegated.", 2: "Authority passes, but final accountability stays with the manager." },
       why: "Delegation gives the subordinate the task and the authority needed to do it. The manager who delegated remains accountable for the result, so should brief, support and check.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -96,7 +96,7 @@
       answer: 1,
       wrong: { 0: "Interruptions break concentration and take time, so they are a barrier.", 2: "Failing to say no fills the day with other people's work, so it is a barrier." },
       why: "A prioritised to-do list is a planning tool that helps time management. Interruptions and an inability to say no are common barriers to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -105,7 +105,7 @@
       answer: 1,
       wrong: { 0: "Information asymmetry is one party knowing more than another.", 2: "Role ambiguity is being unsure what one's job requires." },
       why: "Information overload is having more information than can be taken in and used. Email, messaging and alerts make it a common way technology harms personal effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mr", marks: 1, diff: 1,
@@ -114,7 +114,7 @@
       answer: [0, 2],
       wrong: { 1: "An alert for every email interrupts work and breaks concentration, so it harms time management." },
       why: "Shared calendars cut the time spent arranging meetings, and reminders help deadlines to be met. Constant alerts are a way technology can hinder effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mr", marks: 1, diff: 2,
@@ -123,7 +123,7 @@
       answer: [0, 2],
       wrong: { 1: "A SMART objective must be achievable; one set as high as possible may not be." },
       why: "SMART objectives are Specific, Measurable, Achievable, Relevant and Time-bound. A deadline makes it time-bound and a measure lets progress be checked. Stretch is fine only while the goal stays achievable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "match", marks: 1, diff: 1,
@@ -132,7 +132,7 @@
       cols: ["Do it now", "Plan and schedule it", "Delegate it", "Drop it"],
       answer: [0, 1, 3],
       why: "Urgent and important tasks are done first. Important tasks without a close deadline are planned into the diary. Tasks that are neither are dropped or left until last; urgent but minor tasks are delegated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 1, diff: 2,
@@ -141,7 +141,7 @@
       answer: 0,
       wrong: { 1: "A waiting caller makes it urgent, but a routine query adds little, so it is urgent but not important.", 2: "Staff pay tomorrow makes this both urgent and important." },
       why: "The training plan matters to objectives but its deadline is months away, so it is important but not urgent and should be planned and scheduled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -150,7 +150,7 @@
       answer: 3,
       wrong: { 0: "The proposal matters but is not due for a month, so it should be planned for later.", 1: "Tidying folders is neither urgent nor important today.", 2: "Reading the magazine is neither urgent nor important." },
       why: "The bank reconciliation is needed by noon for a meeting with the bank, so it is both urgent and important and comes first. The proposal is important but not urgent, so it is scheduled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -159,7 +159,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: many urgent tasks are not important, and statement 1 is right.", 2: "Statement 2 is wrong: urgency and importance are different.", 3: "Statement 1 is right: delegation frees time for important work." },
       why: "Delegation passes suitable tasks to others, freeing the manager for important work. Urgency depends on the deadline and importance on objectives, so an urgent task need not be important.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "mr", marks: 2, diff: 1,
@@ -168,7 +168,7 @@
       answer: [0, 2],
       wrong: { 1: "Clear priorities help time management.", 3: "Grouping similar tasks saves time switching between jobs.", 4: "Realistic deadlines support planning rather than block it." },
       why: "Procrastination delays work until it becomes urgent, and perfectionism spends time on detail that adds little. Clear priorities, grouping tasks and realistic deadlines are all good practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -177,7 +177,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Technology helps by cutting travel and admin, but it also harms: more tools mean more messages to handle, alerts break concentration and constant contact lets work spill into rest time. So more tools do not always save time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -186,7 +186,7 @@
       cols: ["Do now", "Plan and schedule", "Delegate", "Drop"],
       answer: [3, 1, 0, 2],
       why: "The unused brochures are neither urgent nor important: drop. The rota matters but is weeks away: plan it. A fire alarm fault matters for safety and is happening now: do it. The routine order is due today but minor: delegate it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -195,7 +195,7 @@
       answer: 1,
       wrong: { 0: "It has no measure or fixed deadline, so it is not specific, measurable or time-bound.", 2: "Replying to every email within a minute is not achievable for a support team.", 3: "With no deadline, it is not time-bound." },
       why: "The key states exactly what will change, gives a measure (48 to 24 hours), is a realistic step, relates to customer service and has a deadline, so it meets every SMART test.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-16", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -204,7 +204,7 @@
       answer: 2,
       wrong: { 0: "Discipline needs the manager's authority and is usually kept by the manager.", 1: "Setting objectives is a core management task that should not be delegated.", 3: "Confidential matters about staff are usually kept by the manager." },
       why: "Routine, well-defined tasks are the best to delegate: they free the manager's time and develop staff. Confidential, disciplinary and objective-setting work normally stays with the manager.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -219,7 +219,7 @@
           cols: ["Do now", "Plan and schedule", "Delegate", "Drop"],
           answer: [1, 3, 0, 2],
           why: "The office move matters but is months away: plan it. Unused brochures are neither urgent nor important: drop. Insurance lapsing today is urgent and important: do now. A room booking for this afternoon is urgent but minor: delegate.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mr", marks: 2, diff: 2,
@@ -228,10 +228,10 @@
           answer: [0, 2, 4],
           wrong: { 1: "Nothing suggests her objectives are unclear.", 3: "The case mentions no meetings.", 5: "No technology failure is described." },
           why: "Colleagues dropping in nine times are interruptions, agreeing to extra requests because she finds it hard to refuse is an inability to say no, and rewriting a short note until perfect is perfectionism.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e1-02", area: "e", o: ["e1a"],
@@ -244,7 +244,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Dev and Owen describe technology helping: faster booking and fewer missed deadlines. Carla's flood of messages is information overload and Jun's late-night replies show work spilling into rest, so the tools have caused harm as well as good.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-2", type: "mc", marks: 2, diff: 2,
@@ -253,10 +253,10 @@
           answer: 2,
           wrong: { 0: "It has no measure and no deadline.", 1: "With no deadline, it is not time-bound.", 3: "Feeling happier is vague and hard to measure." },
           why: "Cutting messages by a quarter by 30 June is specific, measurable, achievable, relevant to Carla's overload and time-bound. The version 'at some point' differs only by lacking a deadline.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

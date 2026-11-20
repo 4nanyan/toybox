@@ -178,7 +178,7 @@
       answer: 1,
       wrong: { 0: "Contract terms describe the employment relationship, not what drives a person to act.", 2: "Cost is an organisational measure, not part of the meaning of motivation." },
       why: "Motivation explains what a person chooses to do (direction), how hard they try (effort) and how long they keep going (persistence).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "mc", marks: 1, diff: 1,
@@ -187,7 +187,7 @@
       answer: 2,
       wrong: { 0: "Lateness, absence and leaving point the opposite way.", 1: "Nothing in the case suggests too much responsibility; these are general signs of low motivation." },
       why: "Lateness, rising absence and labour turnover are classic signs of low motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-03", o: "d4a", type: "mr", marks: 1, diff: 1,
@@ -196,7 +196,7 @@
       answer: [0, 2],
       wrong: { 1: "Motivation can help results, but nothing guarantees a share price rise." },
       why: "Motivated staff tend to stay longer and work harder, so turnover falls and output per person rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 1, diff: 1,
@@ -205,7 +205,7 @@
       answer: 2,
       wrong: { 0: "Process theories explain how people decide how much effort to make.", 1: "Contingency theories are about leadership and structure fitting the situation." },
       why: "Content theories, such as Maslow's and Herzberg's, ask what motivates people: the needs they seek to satisfy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-05", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -214,7 +214,7 @@
       answer: 0,
       wrong: { 1: "Content theories (Maslow, Herzberg) ask what needs motivate, not how effort is chosen.", 2: "Hygiene is Herzberg's term for factors that prevent dissatisfaction, not a type of theory." },
       why: "Vroom explains how people decide how much effort to make, based on how much they value an outcome and expect to achieve it: a process theory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -223,7 +223,7 @@
       answer: 1,
       wrong: { 0: "Vroom explains how effort is chosen, so it is a process theory.", 2: "Handy's calculus weighs needs against effort and results, so it is a process theory." },
       why: "Herzberg identifies what motivates (motivators) and what prevents dissatisfaction (hygiene factors), so it is a content theory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "match", marks: 1, diff: 2,
@@ -232,7 +232,7 @@
       cols: ["Content", "Process"],
       answer: [0, 1, 0],
       why: "Maslow and Herzberg describe what needs or factors motivate: content theories. Vroom describes how people choose their effort: a process theory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -241,7 +241,7 @@
       answer: 1,
       wrong: { 0: "Satisfaction means being content; it does not by itself create the drive to make extra effort." },
       why: "Satisfaction and motivation differ. Herzberg showed that removing dissatisfaction (hygiene) does not make people work harder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
       answer: 2,
       wrong: { 0: "Absence, turnover and errors all cost money and affect customers.", 1: "Many factors affect motivation; nothing shows pay is the cause, and Herzberg doubts pay alone would help.", 3: "Managers influence turnover through job design, leadership and rewards." },
       why: "Absence, turnover and errors are signs of low motivation and each has a cost: cover staff, recruitment and training, and rework.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-10", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Motivation sets effort, and turnover is a sign of low motivation. Performance also needs ability and opportunity. Explaining which needs motivate is the job of content theories; process theories explain how effort is chosen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-11", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: it describes process theories such as Vroom's.", 1: "Statement 1 is also correct: it describes content theories such as Maslow's.", 3: "Both statements are correct definitions." },
       why: "Content theories (Maslow, Herzberg) ask what motivates; process theories (Vroom) ask how people choose their level of effort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-12", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -293,7 +293,7 @@
       answer: [0, 2],
       wrong: { 1: "Better motivation tends to reduce errors, not raise them.", 3: "Motivation creates no legal duty to pay anything.", 4: "Motivated staff tend to give better service, so complaints should fall." },
       why: "Motivated staff are absent less and stay longer, so fewer leavers need to be replaced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-13", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -307,7 +307,7 @@
       answer: 3,
       wrong: { 0: "Absence is a typical sign of low motivation.", 1: "Lateness is a typical sign of low motivation.", 2: "More grievances often point to dissatisfied, poorly motivated staff." },
       why: "Offering ideas shows interest and commitment, which are signs of good motivation, not low motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -321,7 +321,7 @@
       answer: 2,
       wrong: { 0: "Owen is keen to do well; motivation is not the problem.", 1: "Owen is described as skilled.", 3: "Being satisfied does not stop a person being motivated; and his motivation is not the issue." },
       why: "Performance depends on ability, motivation and opportunity. Owen has the skill and the will, but a broken machine and slow spares deny him the opportunity to perform.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -335,7 +335,7 @@
       answer: 1,
       wrong: { 0: "This is Maslow's idea of moving up the hierarchy, not Vroom's.", 2: "This reflects Theory X management, not expectancy theory.", 3: "This is Herzberg's idea, and he said hygiene factors prevent dissatisfaction rather than motivate." },
       why: "Vroom: Force = Valence x Expectancy. Motivation is high only when the outcome is valued and the person believes effort will lead to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4b: Maslow, Herzberg, McGregor
@@ -346,7 +346,7 @@
       answer: 0,
       wrong: { 1: "Esteem needs are for status, recognition and respect.", 2: "Safety needs are for security and protection from harm." },
       why: "Maslow's social (love and belonging) needs are for friendship, acceptance and being part of a group. They sit between safety and esteem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-02", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "Esteem is the level just below the top.", 1: "Social needs are in the middle of the hierarchy." },
       why: "Self-actualisation, the need to grow and reach one's potential, is at the top of Maslow's hierarchy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -364,7 +364,7 @@
       answer: 1,
       wrong: { 0: "Motivators are the factors that do create satisfaction and effort.", 2: "Esteem is a level in Maslow's hierarchy, not Herzberg's term." },
       why: "Herzberg's hygiene (maintenance) factors, such as pay and working conditions, cause dissatisfaction when poor but do not motivate when good.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-04", o: "d4b", type: "mr", marks: 1, diff: 2,
@@ -373,7 +373,7 @@
       answer: [0, 2],
       wrong: { 1: "Working conditions are a hygiene factor: they prevent dissatisfaction but do not motivate." },
       why: "Herzberg's motivators lie in the content of the job: achievement, recognition, the work itself, responsibility, advancement and growth.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-05", o: "d4b", type: "mc", marks: 1, diff: 2,
@@ -382,7 +382,7 @@
       answer: 2,
       wrong: { 0: "Theory Y assumes people direct themselves and seek responsibility.", 1: "Self-actualisation is Maslow's top need, not one of McGregor's sets of assumptions." },
       why: "Theory X assumes people dislike work and must be directed and controlled, which leads to close supervision like Gareth's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-06", o: "d4b", type: "mc", marks: 1, diff: 2,
@@ -391,7 +391,7 @@
       answer: 1,
       wrong: { 0: "Theory X assumes staff must be directed and controlled.", 2: "Hygiene is Herzberg's term for factors preventing dissatisfaction, not a set of assumptions." },
       why: "McGregor's Theory Y assumes people exercise self-direction and self-control in pursuit of goals they share, and accept and seek responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-07", o: "d4b", type: "match", marks: 1, diff: 2,
@@ -400,7 +400,7 @@
       cols: ["Safety", "Social", "Esteem"],
       answer: [0, 1, 2],
       why: "A permanent contract gives security (safety). Being part of a friendly team meets the need to belong (social). Status and recognition meet esteem needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-08", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -409,7 +409,7 @@
       answer: 0,
       wrong: { 1: "Herzberg listed salary with working conditions, supervision and policy as hygiene factors." },
       why: "In Herzberg's two-factor theory, salary is a hygiene factor: poor pay causes dissatisfaction, but good pay does not in itself motivate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-09", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
       cols: ["Hygiene factor", "Motivator"],
       answer: [0, 1, 0, 1],
       why: "Hygiene factors concern the job's surroundings: policy and administration, supervision, pay and conditions. Motivators concern its content: achievement, recognition, the work itself, responsibility and advancement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-10", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 3,
       wrong: { 0: "Physiological needs come first, and social comes before esteem.", 1: "Safety comes before social needs.", 2: "Social needs come before esteem." },
       why: "Maslow's order, lowest first: physiological, safety, social (love and belonging), esteem, self-actualisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-11", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "Pay and the canteen are hygiene factors, not motivators.", 2: "Pay and a canteen do not meet self-actualisation needs; that is Maslow, not Herzberg.", 3: "Nothing in the case shows Theory X; and McGregor's ideas do not explain this result." },
       why: "Pay and working conditions are hygiene factors: putting them right ends dissatisfaction (so complaints stop) but does not motivate. Motivators such as responsibility and recognition are needed to raise effort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-12", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -455,7 +455,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: Theory X and Y are assumptions managers hold, not types of worker.", 3: "Statement 1 is correct: it is a key idea of Maslow's hierarchy." },
       why: "Maslow held that once a need is largely met, the next level becomes the motivator. McGregor's X and Y are sets of managers' assumptions about people, which can become self-fulfilling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-13", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -469,7 +469,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Theory Y assumes work is natural, creativity is widespread and people seek responsibility. Theory X assumes people dislike work and avoid responsibility, so must be closely controlled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-14", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: [0, 2],
       wrong: { 1: "Working conditions are a hygiene factor; they are already good.", 3: "Company policy and administration is a hygiene factor.", 4: "Salary is a hygiene factor and would not motivate." },
       why: "With hygiene factors in place, Herzberg says motivate through job enrichment: more responsibility and control over one's own work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-15", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "Status meets her esteem needs, the level she has now reached.", 1: "Recognition meets her esteem needs.", 3: "Being named the expert lead gives status and respect, meeting esteem needs." },
       why: "Kemi's safety and social needs are met, so she is driven by esteem. A satisfied need no longer motivates, so more job security will do little.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4c: reward systems
@@ -509,7 +509,7 @@
       answer: 1,
       wrong: { 0: "Extrinsic rewards are given by the organisation, such as pay or promotion.", 2: "A sense of achievement has no cash value." },
       why: "Intrinsic rewards arise from the work: achievement, interest, challenge and pride in a job well done.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-02", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -518,7 +518,7 @@
       answer: 2,
       wrong: { 0: "Achievement comes from the work itself, so it is intrinsic.", 1: "Interest in the task comes from the work itself, so it is intrinsic." },
       why: "A company car is given to the employee by the organisation, so it is an extrinsic reward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-03", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -527,7 +527,7 @@
       answer: 1,
       wrong: { 0: "Piecework pays a fixed amount per unit produced, not a share of sales value.", 2: "Profit sharing links pay to the profit of the whole organisation." },
       why: "Commission is pay calculated as a percentage of the value of sales a person makes, a form of performance-related pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-04", o: "d4c", type: "mr", marks: 1, diff: 2,
@@ -536,7 +536,7 @@
       answer: [0, 2],
       wrong: { 1: "A rise given to everyone regardless of results is not linked to performance." },
       why: "Performance-related pay varies with measured results: piecework pays per unit made, and a merit bonus rewards an individual's assessed performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-05", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -545,7 +545,7 @@
       answer: 1,
       wrong: { 0: "Team rewards usually encourage cooperation; that is their main strength.", 2: "Team rewards can be financial or non-financial." },
       why: "Because the reward is shared, free riders can benefit without contributing fairly, which strong performers may resent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-06", o: "d4c", type: "match", marks: 1, diff: 1,
@@ -554,7 +554,7 @@
       cols: ["Financial", "Non-financial"],
       answer: [0, 1, 0],
       why: "Share options and profit-sharing bonuses have cash value. Flexible working is valued by staff but is not a payment, so it is non-financial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-07", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -563,7 +563,7 @@
       answer: 0,
       wrong: { 1: "Linking pay to measured results is exactly what performance-related pay does." },
       why: "Performance-related pay, such as piecework, commission and merit bonuses, varies with measured individual, team or company performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-08", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -572,7 +572,7 @@
       answer: 2,
       wrong: { 0: "Piecework pays each worker per unit produced.", 1: "A merit bonus rewards one person's assessed performance." },
       why: "A team reward is earned and shared by a group, which encourages members to cooperate towards the common target.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-09", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       cols: ["Intrinsic", "Extrinsic"],
       answer: [0, 1, 1, 0],
       why: "Pride and enjoyment come from the work itself, so they are intrinsic. A bonus and a promotion are given by the organisation, so they are extrinsic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-10", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       answer: 1,
       wrong: { 0: "A higher individual rate would strengthen the competition between staff.", 2: "Piecework is still individual and suits production, not sales.", 3: "Dropping targets does nothing to reward helping colleagues." },
       why: "A team reward gives everyone a share in the branch's success, so helping colleagues pays. Linking it to the branch target keeps the focus on results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-11", o: "d4c", type: "mc", marks: 2, diff: 3,
@@ -604,7 +604,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: free riders are the classic risk of team rewards.", 3: "Statement 2 is correct: short-termism and target-chasing are known risks of PRP." },
       why: "Shared rewards create the free-rider problem rather than removing it. PRP can make staff chase what is measured and neglect quality, teamwork or longer-term work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-12", o: "d4c", type: "mr", marks: 2, diff: 2,
@@ -619,7 +619,7 @@
       answer: [1, 3],
       wrong: { 0: "Equal pay for all ignores differences in jobs and performance.", 2: "Rewards linked to performance usually rely on appraisal.", 4: "Rewarding service only would not motivate performance." },
       why: "A reward system should attract and retain staff, motivate the behaviour wanted, be seen as fair (equity) and be affordable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-13", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Intrinsic rewards come from the work itself, not from managers. Profit sharing uses company results. Team rewards encourage cooperation. Share options have cash value, so they are financial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -647,7 +647,7 @@
       answer: 3,
       wrong: { 0: "Pay is a hygiene factor and is already fair.", 1: "Facilities are a hygiene factor and are already good.", 2: "Closer control would reduce their say further and likely lower motivation." },
       why: "With hygiene factors in place, intrinsic rewards from enriched work, such as responsibility and control, are what motivate (Herzberg's job enrichment).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-15", o: "d4c", type: "mc", marks: 2, diff: 3,
@@ -661,7 +661,7 @@
       answer: 1,
       wrong: { 0: "Target-chasing at the expense of quality is a known risk of PRP.", 2: "Measuring individual output fairly is a real difficulty where work is shared.", 3: "Perceived unfairness in ratings can demotivate." },
       why: "Linking pay to wanted results is the purpose and main benefit of PRP, not a problem. The other options are its typical drawbacks.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -676,7 +676,7 @@
           cols: ["Hygiene factor", "Motivator"],
           answer: [0, 1, 0, 1],
           why: "A is about working conditions and C about supervision: hygiene factors. B is about recognition and D about responsibility: motivators.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-2", type: "mr", marks: 2, diff: 3,
@@ -692,10 +692,10 @@
           answer: [0, 4],
           wrong: { 1: "Theory Y assumes people direct themselves; Rhys assumes they must be watched.", 2: "Worry about losing a job is about security, a safety need.", 3: "Air conditioning is a working condition, a hygiene factor: fixing it removes dissatisfaction but does not motivate.", 5: "Maslow held that lower needs come first; esteem motivates once safety and social needs are largely met." },
           why: "Job security is a Maslow safety need. Believing staff will avoid work unless watched is McGregor's Theory X.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d4-02", area: "d", o: ["d4b", "d4c"],
@@ -713,7 +713,7 @@
           cols: ["Intrinsic", "Extrinsic"],
           answer: [1, 0, 1, 0],
           why: "Commission and the line bonus are paid by Ravelston, so they are extrinsic. Satisfaction and a sense of achievement come from the work itself, so they are intrinsic.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-2", type: "match", marks: 2, diff: 2,
@@ -727,10 +727,10 @@
           cols: ["Individual performance-related pay", "Team reward", "Non-financial reward"],
           answer: [1, 0, 2, 0],
           why: "The line bonus is earned and shared by a group: a team reward. Commission and pay per batch (piecework) depend on one person's results: individual PRP. Public thanks has no cash value: a non-financial reward.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

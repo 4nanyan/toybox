@@ -552,6 +552,18 @@ it blind (`solve`) and a third has checked facts and wording (`fact`).
 **Phases.** 1: the app, the tools and area A (8 parts, 32 outcomes). 2-6: areas B to F, then the full mock and the
 readiness panel count.
 
+**Phases 4-6, live 2026-11-20: BT complete.** Areas D Leadership and management (D1-D6), E Personal effectiveness and
+communication (E1-E5) and F Professional ethics (F1-F4): 34 outcomes, 34 lessons, 504 questions and 30 multi-task
+questions. Same pipeline. Blind solvers agreed with every key (564 of 564 items); four items they found arguable were
+reworded (mtq-d6-02-1, f1b-07, e4a-14, d1c-10). Fact checks found no wrong key; fixed: Belbin items and IESBA
+public-interest sentences that followed the published wording too closely (rewritten in scenarios and our own words),
+a whistleblowing item keyed on "good faith" (a test some countries have dropped; now "an honest belief that it is
+true"), integrity's "recklessly", self-review covering the work of others in the same firm, and a lesson that said
+every body merges its codes. With all six areas in, the whole syllabus is in the app: 116 outcomes, 116 lessons, 1805
+questions and 64 multi-task questions; the mock exam is now the real paper (46 objective test questions and 6
+multi-task questions, 100 marks, 120 minutes), and the readiness panel ticks "the whole syllabus is in the app".
+Not yet checked: difficulty against the real exam (next: the owner sits ACCA's own specimen exam and compares).
+
 **Phase 3, live 2026-11-20.** Area C: C1 Accounting and other business functions, C2 Accounting and finance
 functions, C3 Regulation and financial crime, C4 Financial information, C5 Financial systems and technology, C6 Internal
 controls, C7 Advances in technology; 26 outcomes, 26 lessons, 398 questions and 14 multi-task questions. Same pipeline

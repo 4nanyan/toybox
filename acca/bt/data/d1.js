@@ -295,7 +295,7 @@
       answer: 0,
       wrong: { 1: "Leadership is influencing people to work willingly towards goals; it is not a level of management.", 2: "Strategic management is done at the top, about long-term direction." },
       why: "Supervision is first-line management: supervisors oversee the daily work of operational staff and link them with middle management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -304,7 +304,7 @@
       answer: 1,
       wrong: { 0: "This describes management.", 2: "This describes supervision." },
       why: "Leadership is about influence: getting people to work willingly, with commitment, towards a goal. It rests on personal influence rather than on formal authority alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Informal leaders influence others without a post. Being a manager does not make someone a leader. Supervisors usually mix operational work with managing. Management rests on the formal authority of a post.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "Priya does not set long-term direction for the organisation.", 1: "Senior managers look at the whole organisation and the long term, not a team's rota.", 3: "Priya directs a team; a staff role only gives advice to other managers." },
       why: "Overseeing a team's daily work, doing some of it, organising rotas and linking staff with management are the marks of supervision, the first level of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-05", o: "d1a", type: "mr", marks: 1, diff: 1,
@@ -336,7 +336,7 @@
       answer: [0, 2],
       wrong: { 1: "Long-term direction is set by senior management." },
       why: "Supervisors manage the day-to-day work of operational staff: allocating tasks and checking output and quality. Long-term direction belongs to the top of the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -345,7 +345,7 @@
       answer: 1,
       wrong: { 0: "Managers achieve results mainly by directing the work of others.", 2: "Management rests on the formal authority of a post." },
       why: "Management is getting things done through others by planning, organising, directing and controlling resources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-07", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: planning and control bring order and consistency.", 1: "Statement 1 is also correct: leaders give direction and lead change.", 3: "Both statements describe the usual distinction correctly." },
       why: "A common distinction: management brings order and consistency through plans, budgets and control; leadership sets direction, builds commitment and leads change. Organisations need both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 1, diff: 2,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "Charisma is personal, so an informal leader can have it too.", 1: "Expertise is personal, so an informal leader can have it too." },
       why: "Formal authority comes from a position in the structure. An informal leader influences others only through personal qualities such as charisma or expertise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -376,7 +376,7 @@
       cols: ["Leadership", "Management", "Supervision"],
       answer: [1, 2, 0],
       why: "Budgeting and control of resources are management. Daily checks on operational work are supervision. Giving a vision that people follow willingly is leadership.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -390,7 +390,7 @@
       answer: 1,
       wrong: { 0: "Short-term planning of a team's work is a core supervisory task.", 2: "Supervisors commonly train new staff on the job.", 3: "Supervisors usually handle minor discipline first." },
       why: "Choosing markets is a strategic decision for senior management. Supervisors deal with the day-to-day running of a team: scheduling, training and discipline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -399,7 +399,7 @@
       answer: 0,
       wrong: { 1: "Supervisors sit between the workforce and middle management, passing instructions down and problems up." },
       why: "As the first level of management, supervisors are the bridge between the people doing the work and the managers above them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-12", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
       answer: 3,
       wrong: { 0: "It is the other way round: his planning and control are strong, his influence on staff weak.", 1: "He runs a department with budgets and schedules, which is management above first-line level.", 2: "As head of the department he has formal authority over his staff." },
       why: "Planning, budgeting and control are management skills. Giving direction and winning willing commitment are leadership. Tomasz shows the first without the second.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 1, diff: 2,
@@ -422,7 +422,7 @@
       answer: 0,
       wrong: { 1: "Informal leaders lead with no post at all.", 2: "Leadership can be found anywhere in a group, with or without a post." },
       why: "Leadership rests on influence, so anyone others choose to follow can lead. Management needs a formal post that carries authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-14", o: "d1a", type: "mr", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: [0, 2],
       wrong: { 1: "Supervisors deal mainly with day-to-day work; strategy belongs to senior management.", 3: "Supervisors are managers, so their post carries formal authority over the team.", 4: "Supervisors report to middle managers; the board answers to shareholders." },
       why: "Supervision is first-line management. Many supervisors rise from the workforce and still do part of the operational work alongside planning, checking and training.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-15", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "A supervisor holds a formal first-line management post, which Halima does not.", 2: "Functional managers hold formal posts with specialist authority.", 3: "Figurehead is one of Mintzberg's managerial roles, carried out by holders of formal posts." },
       why: "Halima influences colleagues through personal qualities, with no formal authority: she is an informal leader, showing that leadership does not need a management post.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1b: classical management and the manager's work
     {
@@ -456,7 +456,7 @@
       answer: 0,
       wrong: { 1: "Unity of direction means one head and one plan for each group of activities with the same objective.", 2: "The scalar chain is the line of authority from the top of the organisation to the bottom." },
       why: "Fayol's principle of unity of command holds that an employee should take orders from one boss only, to avoid confusion and conflicting instructions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-02", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: [0, 2],
       wrong: { 1: "Motivating appears in Drucker's operations of the manager, not in Fayol's five functions.", 3: "Negotiator is one of Mintzberg's decisional roles.", 4: "Disseminator is one of Mintzberg's informational roles." },
       why: "Fayol's five functions of management are planning (forecasting), organising, commanding, coordinating and controlling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-03", o: "d1b", type: "mc", marks: 1, diff: 1,
@@ -474,7 +474,7 @@
       answer: 1,
       wrong: { 0: "Social needs were stressed later by the human relations school.", 2: "Taylor gave planning and methods to managers, not workers." },
       why: "Taylor studied and timed each task to find the most efficient method, then selected and trained workers to use it, with pay incentives linked to output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-04", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       cols: ["Interpersonal", "Informational", "Decisional"],
       answer: [0, 1, 2, 1],
       why: "Interpersonal: figurehead, leader, liaison. Informational: monitor, disseminator, spokesperson. Decisional: entrepreneur, disturbance handler, resource allocator, negotiator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       answer: 2,
       wrong: { 0: "The entrepreneur role starts improvements and change; Okonkwo is reacting to a problem.", 1: "Resource allocation is deciding where money, time and people go, not resolving a conflict.", 3: "Liaison is building contacts outside the manager's own chain of command." },
       why: "In Mintzberg's disturbance handler role the manager responds to unexpected crises, breakdowns and conflicts between people, such as a stoppage between shift teams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-06", o: "d1b", type: "mc", marks: 1, diff: 1,
@@ -501,7 +501,7 @@
       answer: 2,
       wrong: { 0: "This is closer to Fayol's picture of management, which Mintzberg's observations challenged.", 1: "Mintzberg found managers prefer spoken, face-to-face communication." },
       why: "Watching managers at work, Mintzberg found many short, varied, interrupted activities, mostly oral, rather than calm, systematic planning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -510,7 +510,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not.", 2: "Statement 2 is wrong: Taylor relied on efficient methods and pay incentives, not social needs.", 3: "Statement 1 is correct: Taylor separated planning (managers) from doing (workers)." },
       why: "Scientific management splits planning from doing and motivates with output-based pay. The importance of social needs at work came from the later human relations school.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-08", o: "d1b", type: "mc", marks: 1, diff: 1,
@@ -519,7 +519,7 @@
       answer: 1,
       wrong: { 0: "Fayol is known for the five functions and 14 principles of management.", 2: "Taylor is known for scientific management." },
       why: "Drucker promoted management by objectives: agreeing clear objectives with each manager and measuring performance against them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 1, diff: 1,
@@ -528,7 +528,7 @@
       answer: 1,
       wrong: { 0: "Figurehead is an interpersonal role, alongside leader and liaison." },
       why: "Mintzberg's interpersonal roles are figurehead, leader and liaison. The decisional roles are entrepreneur, disturbance handler, resource allocator and negotiator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-10", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: [0, 2],
       wrong: { 1: "Commanding is one of Fayol's five functions.", 3: "Disturbance handler is one of Mintzberg's decisional roles.", 4: "Timing tasks is part of Taylor's scientific management." },
       why: "Drucker's five basic operations are setting objectives, organising, motivating and communicating, measuring performance and developing people, including the manager.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-11", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       answer: 3,
       wrong: { 0: "The scalar chain, the line of authority from top to bottom, is one of Fayol's principles.", 1: "Esprit de corps, team spirit, is one of Fayol's principles.", 2: "Stability of tenure of staff is one of Fayol's principles." },
       why: "Management by objectives is Drucker's idea. Fayol's 14 principles include division of work, unity of command, the scalar chain, stability of tenure and esprit de corps.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-12", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Scientific management broke jobs into simple repeated steps, deskilling them. Coordinating is one of Fayol's five functions. Mintzberg found work brief and fragmented. Drucker put economic performance first in business management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-13", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -569,7 +569,7 @@
       answer: 1,
       wrong: { 0: "The spokesperson passes information outwards, to people outside the unit.", 2: "The monitor gathers and scans information but does not pass it on." },
       why: "Mintzberg's informational roles: the monitor collects information, the disseminator shares it inside the unit, and the spokesperson speaks for the unit to outsiders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -578,7 +578,7 @@
       answer: 3,
       wrong: { 0: "Human relations stresses social needs and group relationships, not timed methods.", 1: "Contingency theory says the best approach depends on the situation.", 2: "Action-centred leadership is Adair's model of task, team and individual needs." },
       why: "Timing tasks to find one best way, selecting and training workers scientifically and paying output incentives are the core of Taylor's scientific management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-15", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -587,7 +587,7 @@
       answer: 1,
       wrong: { 0: "The figurehead role covers ceremonial duties, such as presenting awards or signing documents.", 2: "The monitor role gathers information rather than giving it out." },
       why: "In the spokesperson role, an informational role, the manager passes information about the unit to people outside it, such as the press, customers or the trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1c: authority, responsibility, power and delegation
     {
@@ -597,7 +597,7 @@
       answer: 0,
       wrong: { 1: "Power is the ability to influence others, which need not come from a position.", 2: "Accountability is having to answer to a superior for results." },
       why: "Authority is a right attached to a post in the structure. Power is an ability to influence that may come from many sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-02", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -606,7 +606,7 @@
       answer: 1,
       wrong: { 0: "This is responsibility.", 2: "This is accountability." },
       why: "Power is the ability to influence what others do. It can come from a post, from rewards or sanctions, from expertise or from personal appeal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-03", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -620,7 +620,7 @@
       cols: ["Reward", "Coercive", "Expert", "Referent"],
       answer: [0, 2, 3, 1],
       why: "Reward power comes from giving benefits, coercive from the ability to punish, expert from knowledge others need, and referent from personal appeal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -634,7 +634,7 @@
       answer: 2,
       wrong: { 0: "Dev answers to Ruth, but Ruth still answers upwards for the result.", 1: "Delegated authority can be withdrawn; it is not given away for good.", 3: "Keeping accountability is normal in delegation; it does not make it invalid." },
       why: "Delegation passes authority to do the work, but the manager who delegates stays accountable to their own superior for the outcome.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-05", o: "d1c", type: "mr", marks: 1, diff: 2,
@@ -643,7 +643,7 @@
       answer: [0, 1],
       wrong: { 2: "The manager stays accountable to their own superior for delegated work." },
       why: "Delegation hands over a task and the authority needed to do it. Accountability for the result stays with the manager who delegated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-06", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -652,7 +652,7 @@
       answer: 2,
       wrong: { 0: "This is line authority.", 1: "This is functional authority." },
       why: "Staff authority is advisory: a specialist may advise line managers, who are free to accept or reject the advice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-07", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -661,7 +661,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: authority should match responsibility.", 1: "Statement 1 is also correct: experts and informal leaders have power without a post.", 3: "Both statements are correct." },
       why: "Power can come from expertise or personal appeal with no formal authority. Fayol held that authority and responsibility should go together, so people can do what they are held responsible for.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-08", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -670,7 +670,7 @@
       answer: 1,
       wrong: { 0: "HR is not in the branch managers' chain of command.", 2: "Staff authority is only advisory, but here the procedure must be followed." },
       why: "Functional authority is a specialist department's right to impose rules and procedures in its own field on managers in other departments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-09", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Good delegation defines the task and results, gives matching authority and agrees checkpoints. Not checking at all leaves the manager unable to answer for the work; choosing tasks by dislike ignores the subordinate's ability and development.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-10", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       answer: 3,
       wrong: { 0: "Fear of poor work is a common reason for holding back.", 1: "Wanting to keep enjoyable work is a common reason for holding back.", 2: "Lack of trust is a common reason for holding back." },
       why: "Freeing time for planning is a reason to delegate, not to hold back. Fear of poor work, lack of trust and a wish for control all make managers reluctant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -707,7 +707,7 @@
       answer: 0,
       wrong: { 1: "This is the definition of line authority." },
       why: "Line authority runs down the chain of command from superior to subordinate. Staff authority advises, and functional authority imposes rules in a specialism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
       answer: 1,
       wrong: { 0: "It is the reverse: he has a duty but no rights to act.", 2: "Functional authority would let him impose rules on others, which he cannot do.", 3: "Nothing suggests staff follow him because they admire him." },
       why: "Kofi is held responsible for an outcome without the authority to act on it. Authority should match responsibility, or the person cannot do the job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -730,7 +730,7 @@
       answer: 0,
       wrong: { 1: "Referent power comes from personal appeal.", 2: "Expert power comes from knowledge or skill others need." },
       why: "Legitimate power is accepted because of the post a person holds; it is close to the idea of formal authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-14", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -745,7 +745,7 @@
       answer: [0, 1],
       wrong: { 2: "The manager stays accountable for delegated work.", 3: "Delegation pushes decisions down the hierarchy, not up.", 4: "Delegation often needs training so the subordinate can do the task." },
       why: "Delegation lightens the manager's load, freeing time for planning, and gives subordinates experience that develops them. Accountability stays with the manager.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-15", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       answer: 3,
       wrong: { 0: "Legitimate power comes from a formal post, which Greta does not hold.", 1: "Greta cannot give pay rises or other rewards.", 2: "Greta has no means of punishing anyone." },
       why: "Referent power comes from personal appeal: people follow someone they admire and want to please, whatever post that person holds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1d: Adair, Fiedler and Bennis
     {
@@ -764,7 +764,7 @@
       answer: 1,
       wrong: { 0: "The contingency approach to leadership is linked with Fiedler.", 2: "Transformational leadership is a different model, not Adair's." },
       why: "Adair's action-centred leadership treats leadership as meeting three overlapping needs: task, team and individual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-02", o: "d1d", type: "mr", marks: 2, diff: 1,
@@ -773,7 +773,7 @@
       answer: [0, 1],
       wrong: { 2: "Shareholders are not one of Adair's three circles.", 3: "Position power is one of Fiedler's situational variables.", 4: "Self-actualisation is the top of Maslow's hierarchy of needs." },
       why: "Adair's three overlapping circles are the task, the team and the individual; the leader must balance all three.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-03", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -782,7 +782,7 @@
       answer: 1,
       wrong: { 0: "Task-oriented leaders rate their least preferred co-worker harshly (low LPC).", 2: "Laissez-faire is not one of Fiedler's two types of leader." },
       why: "A high LPC score, rating even the least liked co-worker kindly, shows a relationship-oriented, psychologically close leader.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-04", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Fiedler's three situational variables are leader-member relations, task structure and position power. Concern for people is one axis of Blake and Mouton's grid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-05", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -805,7 +805,7 @@
       answer: 1,
       wrong: { 0: "Fiedler matched style to favourability, not to how much support a team seems to need.", 2: "Poor relations, low task structure and weak power make the situation very unfavourable, not moderate.", 3: "Fiedler's theory is a contingency theory: the situation is central." },
       why: "All three variables are unfavourable. Fiedler found task-oriented (low LPC) leaders do best in very favourable and very unfavourable situations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-06", o: "d1d", type: "mc", marks: 1, diff: 1,
@@ -814,7 +814,7 @@
       answer: 2,
       wrong: { 0: "Doing things efficiently is close to doing things right, which Bennis gave to managers.", 1: "Following the plan is administration, which Bennis linked with managers." },
       why: "Bennis contrasted the manager, who does things right (efficiently, by the rules), with the leader, who does the right thing (chooses the right direction).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-07", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -823,7 +823,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: Fiedler saw style as fairly fixed.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: Fiedler's advice follows from style being fixed." },
       why: "Fiedler saw a leader's style as a stable part of personality, measured by the LPC score. So organisations should place leaders where their style fits, or change the situation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-08", o: "d1d", type: "mc", marks: 1, diff: 1,
@@ -832,7 +832,7 @@
       answer: 1,
       wrong: { 0: "Bennis said managers ask how.", 2: "Bennis said managers ask when." },
       why: "Bennis: the manager asks how and when; the leader asks what and why, questioning the direction rather than the method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-09", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       cols: ["Manager", "Leader"],
       answer: [0, 1, 1, 0],
       why: "Bennis's manager relies on control, accepts the status quo and watches the bottom line. His leader inspires trust, challenges the status quo and watches the horizon.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-10", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       answer: 3,
       wrong: { 0: "This is true: Adair drew the needs as overlapping circles.", 1: "This is true: balancing the three is the core of the model.", 2: "This is true: Adair saw leadership as learnable functions such as planning and supporting." },
       why: "Adair held that the leader must meet individual needs as well as task and team needs; neglecting individuals weakens the team and so the task.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-11", o: "d1d", type: "mc", marks: 1, diff: 1,
@@ -864,7 +864,7 @@
       answer: 0,
       wrong: { 1: "Fiedler's model is the best-known contingency theory of leadership." },
       why: "Fiedler argued that no style is best everywhere: effectiveness depends on how favourable the situation is to the leader.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-12", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -873,7 +873,7 @@
       answer: 2,
       wrong: { 0: "The task was achieved: the deadline was met.", 1: "The team worked well together, so team needs were met.", 3: "Situational needs are not one of Adair's three circles." },
       why: "Adair's individual circle covers each member's development, recognition and personal needs. Lucas met the task and team needs but not these.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-13", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -882,7 +882,7 @@
       answer: 2,
       wrong: { 0: "Position power is one of the three variables, but Fiedler weighted it least.", 1: "Task structure is one of the three variables, but Fiedler weighted it below relations." },
       why: "Fiedler ranked leader-member relations first, then task structure, then position power.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-14", o: "d1d", type: "mr", marks: 2, diff: 3,
@@ -897,7 +897,7 @@
       answer: [0, 2],
       wrong: { 1: "Relationship-oriented leaders do best in moderately favourable situations.", 3: "Fiedler judged situations by favourability, not by a team's need for support.", 4: "Good relations are only one of three variables; liking alone does not fix the best style." },
       why: "Fiedler found task-oriented (low LPC) leaders most effective at both extremes, very favourable and very unfavourable, and relationship-oriented leaders in between.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-15", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -911,7 +911,7 @@
       answer: 3,
       wrong: { 0: "Lena innovates and inspires trust, which Bennis linked with leaders.", 1: "It is the other way round.", 2: "Ewan maintains, controls and watches the bottom line, which Bennis linked with managers." },
       why: "Bennis's leader innovates, inspires trust and challenges the status quo; his manager administers, maintains and relies on control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1e: Ashridge styles and Blake and Mouton's grid
     {
@@ -921,7 +921,7 @@
       answer: 1,
       wrong: { 0: "In tells the manager gives instructions without trying to persuade.", 2: "In consults the manager asks for views before deciding." },
       why: "In the sells style the manager still decides alone but explains the reasons, to win staff over.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-02", o: "d1e", type: "mc", marks: 1, diff: 2,
@@ -930,7 +930,7 @@
       answer: 2,
       wrong: { 0: "Joins hands the decision to the group; staff preferred the manager to decide after hearing them.", 1: "Tells involves staff least of all the styles." },
       why: "Staff in the Ashridge studies most preferred the consults style, in which the manager seeks their views but takes the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-03", o: "d1e", type: "match", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       cols: ["Tells", "Sells", "Consults", "Joins"],
       answer: [0, 2, 3, 1],
       why: "Tells: decide and instruct. Sells: decide and persuade. Consults: seek views, then decide. Joins: decide together, the group's view stands.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-04", o: "d1e", type: "mc", marks: 1, diff: 1,
@@ -953,7 +953,7 @@
       answer: 0,
       wrong: { 1: "Impoverished management is 1,1.", 2: "Task management is 9,1." },
       why: "The first number is concern for production and the second concern for people: 1,9 is low production, high people, called country club management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-05", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       answer: 2,
       wrong: { 0: "Rafael shows high concern for production, not low.", 1: "1,9 is high concern for people and low for production, the reverse of Rafael.", 3: "Rafael is at the extremes, not balanced at a moderate level." },
       why: "High concern for production (9) with low concern for people (1) is 9,1 task management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-06", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: they saw 9,9 team management as the ideal.", 1: "Statement 2 is wrong: the axes are concern for production and concern for people.", 2: "Both statements are wrong." },
       why: "The grid plots concern for production against concern for people, and Blake and Mouton saw 9,9 team management, not the 5,5 compromise, as most effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-07", o: "d1e", type: "mr", marks: 1, diff: 1,
@@ -980,7 +980,7 @@
       answer: [0, 2],
       wrong: { 1: "The situation is central to contingency theories such as Fiedler's, not to the grid." },
       why: "The managerial grid scores managers from 1 to 9 on concern for production and on concern for people.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-08", o: "d1e", type: "mc", marks: 1, diff: 2,
@@ -989,7 +989,7 @@
       answer: 0,
       wrong: { 1: "Ashridge found inconsistency mattered: staff disliked managers with no clear, consistent style." },
       why: "Besides a preference for consults, the Ashridge studies found staff were least happy with managers who did not show a consistent style.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-09", o: "d1e", type: "match", marks: 2, diff: 2,
@@ -1003,7 +1003,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Country club (1,9) puts people's comfort before output. 9,1 is task management, 1,1 impoverished, and 9,9 team management unites high output with commitment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-10", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1012,7 +1012,7 @@
       answer: 3,
       wrong: { 0: "In tells she would decide and instruct the team.", 1: "In sells she would decide and then persuade the team.", 2: "In consults she would hear views but make the final decision herself." },
       why: "In the joins style the manager and team decide together and the manager accepts the group's decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-11", o: "d1e", type: "mc", marks: 1, diff: 1,
@@ -1021,7 +1021,7 @@
       answer: 0,
       wrong: { 1: "In sells the manager at least explains the decision to staff.", 2: "Joins involves staff most: the group decides." },
       why: "The styles run from least to most staff involvement: tells, sells, consults, joins.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-12", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1035,7 +1035,7 @@
       answer: 0,
       wrong: { 1: "A rota affecting everyone can be agreed by the team.", 2: "A shared office suits a group decision that wins commitment.", 3: "Skilled staff have ideas to add, which suits joins." },
       why: "Joins takes time for discussion and agreement. An emergency needs an immediate decision and clear instructions, which suits a tells style.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-13", o: "d1e", type: "mc", marks: 1, diff: 1,
@@ -1044,7 +1044,7 @@
       answer: 1,
       wrong: { 0: "Team management is 9,9.", 2: "Impoverished management is 1,1." },
       why: "5,5 is middle of the road: moderate concern for both production and people, settling for adequate output and morale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-14", o: "d1e", type: "mr", marks: 2, diff: 2,
@@ -1059,7 +1059,7 @@
       answer: [0, 2],
       wrong: { 1: "In consults the manager hears views but takes the final decision.", 3: "Joins involves staff most; tells involves them least.", 4: "Staff most preferred the consults style." },
       why: "Tells and sells both leave the decision with the manager; sells adds persuasion. Consults seeks views first, and joins lets the group decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-15", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1068,7 +1068,7 @@
       answer: 1,
       wrong: { 0: "Team management combines high concern for people with high concern for output, which Owen lacks.", 2: "Owen's concern for production is low, not moderate.", 3: "Owen shows high concern for people, not low." },
       why: "Low concern for production (1) with high concern for people (9) is 1,9, country club management.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1083,7 +1083,7 @@
           cols: ["Interpersonal", "Informational", "Decisional"],
           answer: [0, 1, 2, 2],
           why: "Ceremonial duties are the figurehead role (interpersonal). Scanning information is the monitor role (informational). Dividing the budget is resource allocator and bargaining with the union is negotiator, both decisional.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-2", type: "mr", marks: 2, diff: 3,
@@ -1099,10 +1099,10 @@
           answer: [1, 4],
           wrong: { 0: "The manager who delegates stays accountable and should monitor the work, as the Monday reviews do.", 2: "Staff authority only advises; Ben can direct staff, which is line authority delegated to him.", 3: "Authority should match responsibility, or Ben could not do the task.", 5: "His right comes from delegated formal authority, not from personal appeal." },
           why: "Delegation gave Ben the authority he needs, within limits, while Nadine stays accountable upwards and keeps checkpoints through the weekly review.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d1-02", area: "d", o: ["d1d", "d1e"],
@@ -1115,7 +1115,7 @@
           cols: ["1,1 Impoverished", "1,9 Country club", "9,1 Task", "9,9 Team"],
           answer: [0, 2, 1, 3],
           why: "Ava shows little concern for output or people (1,1). Bilal puts output first and ignores people (9,1). Carys puts people's comfort first (1,9). Declan joins high targets with team commitment (9,9).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-02-2", type: "mr", marks: 2, diff: 3,
@@ -1131,10 +1131,10 @@
           answer: [2, 4],
           wrong: { 0: "Poor relations, an unclear task and weak position power make it very unfavourable, not moderate.", 1: "The work is poorly defined, so task structure is low.", 3: "Fiedler found relationship-oriented leaders do best in moderately favourable situations.", 5: "Fiedler saw style as fairly fixed: choose the leader to fit, or change the situation." },
           why: "All three of Fiedler's variables are unfavourable, so the situation is very unfavourable, where task-oriented (low LPC) leaders perform best.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

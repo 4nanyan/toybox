@@ -68,7 +68,7 @@
       answer: 1,
       wrong: { 0: "Formal groups are set up by the organisation for a task.", 2: "A project team is a formal group created for a task." },
       why: "Informal groups arise from social contact, friendships and shared interests rather than from the organisation's structure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -77,7 +77,7 @@
       answer: 2,
       wrong: { 0: "Projection is seeing one's own feelings or traits in others.", 1: "The risky shift is a group decision effect, not an error of perception." },
       why: "The halo effect is letting one positive feature, here appearance and confidence, colour judgement of every other quality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -86,7 +86,7 @@
       answer: 0,
       wrong: { 1: "The nomothetic approach sees personality as fixed traits that can be measured and compared.", 2: "Behavioural is one part of an attitude, not an approach to personality." },
       why: "Idiographic approaches treat each personality as unique and changing through experience; nomothetic approaches look for fixed, measurable traits common to everyone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-04", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -95,7 +95,7 @@
       answer: 1,
       wrong: { 0: "The cognitive part is his belief that the rota is unfair.", 2: "The affective part is his feeling of anger." },
       why: "Attitudes have three parts: cognitive (beliefs), affective (feelings) and behavioural (a tendency to act). Intending to complain is a tendency to act.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-05", o: "d2a", type: "mr", marks: 1, diff: 2,
@@ -104,7 +104,7 @@
       answer: [0, 2],
       wrong: { 1: "Larger groups are harder to hold together, so growth tends to reduce cohesion." },
       why: "Cohesion rises with an outside threat, shared goals, small size, similar members and success.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "match", marks: 1, diff: 1,
@@ -113,7 +113,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1],
       why: "The audit committee is set up by the organisation for a task, so it is formal. The football group forms from shared interests, so it is informal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-07", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -122,7 +122,7 @@
       answer: 1,
       wrong: { 0: "A new, loosely knit group has little pressure to agree.", 2: "Open conflict means dissent is voiced, the opposite of groupthink." },
       why: "Janis linked groupthink to strong cohesion, insulation from outside views and a strong leader, which together make members put agreement before judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -136,7 +136,7 @@
       answer: 2,
       wrong: { 0: "Groups are usually slower, as views must be heard and reconciled.", 1: "Clear personal accountability is an advantage of individual decisions.", 3: "Groups can take riskier decisions (the risky shift), so this is not always so." },
       why: "Taking part in a decision builds commitment to it. Groups also pool knowledge and check ideas, but they are slower and may shift towards risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -150,7 +150,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Norms are unwritten rules enforced by the group. Informal groups can support or undermine management. Cohesive groups may defend their ways against change. Informal groups also shape behaviour through norms and the grapevine.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -159,7 +159,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a devil's advocate brings challenge into the group.", 1: "Statement 1 is also correct: this is the risky shift.", 3: "Both statements are correct." },
       why: "The risky shift describes groups choosing riskier options than individuals would. Janis's remedies for groupthink include a devil's advocate, outside experts and a leader who holds back their own view.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-11", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -173,7 +173,7 @@
       answer: 3,
       wrong: { 0: "Ambiguity means expectations are unclear; here they are clear but clash.", 1: "Underload is having too little to do.", 2: "Overload is having too many demands to meet in the time, not opposing ones." },
       why: "Role conflict arises when members of a person's role set expect incompatible behaviour, as Sofia's manager and team do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-12", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -188,7 +188,7 @@
       answer: [0, 2],
       wrong: { 1: "Open challenge is what groupthink suppresses.", 3: "Outside advice is a remedy for groupthink, not a symptom.", 4: "Groupthink tends to bring quick, early agreement, not slow decisions." },
       why: "Janis listed self-censorship and an illusion of invulnerability among the symptoms of groupthink, along with pressure on dissenters and an illusion of unanimity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-13", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -201,7 +201,7 @@
       cols: ["Stereotyping", "Projection", "Selective perception"],
       answer: [0, 1, 2],
       why: "Stereotyping judges a person by a group they belong to. Projection sees one's own feelings in others. Selective perception takes in only the information that fits what one expects.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -215,7 +215,7 @@
       answer: 1,
       wrong: { 0: "Strong bonds usually raise morale.", 2: "A cohesive group can set and enforce its own norms, which may clash with management's.", 3: "Janis linked groupthink to high cohesion." },
       why: "Very cohesive groups tend to look inward and may dismiss outsiders' views; that insulation is one of the conditions for groupthink.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -229,7 +229,7 @@
       cols: ["Individual", "Group"],
       answer: [0, 1, 1, 0],
       why: "Individuals suit quick, routine or urgent decisions. Groups suit complex problems needing many skills and decisions that need commitment from those affected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-16", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -243,7 +243,7 @@
       answer: 2,
       wrong: { 0: "Uniqueness is the idiographic view.", 1: "Neither approach claims this; the idiographic view sees gradual development, not change with each job.", 3: "Norms influence behaviour, but neither approach says they alone decide personality." },
       why: "The nomothetic approach treats personality as fixed traits that can be measured and compared, as in personality tests used in selection.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -263,7 +263,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Success, small size and shared social life make the team cohesive. Keeping doubts quiet is self-censorship. Dismissing an outsider shows insulation, not openness. A leader who states a view first and bans 'negativity' raises the risk of groupthink.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-2", type: "mr", marks: 2, diff: 2,
@@ -278,10 +278,10 @@
           answer: [0, 2],
           wrong: { 1: "More bonding raises cohesion, a cause of groupthink.", 3: "Speed without challenge is part of the problem.", 4: "Insulation from outside views makes groupthink more likely." },
           why: "Janis's remedies include a devil's advocate to test proposals and a leader who holds back their view so that members speak freely.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d2-02", area: "d", o: ["d2a"],
@@ -294,7 +294,7 @@
           cols: ["Group norm", "Role ambiguity", "Attitude", "The grapevine"],
           answer: [0, 1, 2, 3],
           why: "An agreed, unwritten rule in housekeeping is a norm. Not knowing what is expected is role ambiguity. A belief, a feeling and a way of acting together form an attitude. News passing informally between staff is the grapevine.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-2", type: "mc", marks: 2, diff: 2,
@@ -303,10 +303,10 @@
           answer: 2,
           wrong: { 0: "The cognitive part is his belief that the system is poor.", 1: "The affective part is his dislike of it.", 3: "Perception is how information is interpreted; it is not one of the three parts of an attitude." },
           why: "An attitude has cognitive (belief), affective (feeling) and behavioural (action) parts. Avoiding the system is the behavioural part.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

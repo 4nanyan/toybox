@@ -126,7 +126,7 @@
       answer: 2,
       wrong: { 0: "Familiarity comes from a long or close relationship.", 1: "Self-review comes from checking one's own earlier work." },
       why: "A self-interest threat arises when the accountant stands to gain or lose personally, for example through a bonus, shares or job security.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-02", o: "f4a", type: "match", marks: 2, diff: 2,
@@ -140,7 +140,7 @@
       cols: ["Self-interest", "Self-review", "Familiarity", "Intimidation"],
       answer: [1, 0, 3, 2],
       why: "Checking her own system is self-review; a profit-linked bonus is self-interest; a threat of dismissal is intimidation; a long relationship with the supplier is familiarity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-03", o: "f4a", type: "mc", marks: 1, diff: 2,
@@ -149,7 +149,7 @@
       answer: 0,
       wrong: { 1: "Intimidation is pressure put on the accountant, not his own promotion of a position.", 2: "Self-interest needs a personal gain at stake, which is not described." },
       why: "Advocacy threats arise when an accountant takes the side of an employer or client and argues for it, so that objectivity is compromised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-04", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -158,7 +158,7 @@
       answer: 3,
       wrong: { 0: "Mei is not promoting anyone's position.", 1: "There is no long or close relationship making her too sympathetic.", 2: "She is not checking her own earlier work." },
       why: "The managing director's manner creates perceived pressure that discourages Mei from reporting honestly. Perceived pressure is enough for an intimidation threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-05", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -173,7 +173,7 @@
       answer: [0, 2],
       wrong: { 1: "Reviewing her own budget is a self-review threat.", 3: "A long working relationship is a familiarity threat.", 4: "Speaking for the employer is an advocacy threat." },
       why: "Self-interest threats come from what the accountant personally stands to gain or lose: a shareholding in the customer, or fear for her job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-06", o: "f4a", type: "mc", marks: 1, diff: 1,
@@ -182,7 +182,7 @@
       answer: 0,
       wrong: { 1: "Advocacy is promoting a position.", 2: "Intimidation is pressure, actual or perceived." },
       why: "Familiarity threats arise from long association or close personal ties, which can make someone too sympathetic to, or too accepting of, another person's work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-07", o: "f4a", type: "match", marks: 2, diff: 2,
@@ -196,7 +196,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A threat is a risk, not yet a breach. Perceived pressure is enough for intimidation. Self-review is checking one's own work. Conflicts often arise between what an employer wants and professional duty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-08", o: "f4a", type: "mc", marks: 2, diff: 3,
@@ -205,7 +205,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: checking one's own forecast is self-review.", 1: "Statement 1 is also correct: a close family tie creates familiarity.", 3: "Both statements describe threats correctly." },
       why: "A close relative in a supplier makes the accountant too sympathetic (familiarity), and checking work she prepared herself means she is unlikely to spot its faults (self-review).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-09", o: "f4a", type: "mc", marks: 1, diff: 2,
@@ -214,7 +214,7 @@
       answer: 1,
       wrong: { 0: "Advocacy is one of the five threats.", 2: "Familiarity is one of the five threats." },
       why: "The five threats are self-interest, self-review, advocacy, familiarity and intimidation. Confidentiality is a fundamental principle, not a threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-10", o: "f4a", type: "mr", marks: 1, diff: 2,
@@ -227,7 +227,7 @@
       answer: [0, 2],
       wrong: { 1: "Taking annual leave sets no duty against another interest." },
       why: "Ethical conflicts arise when duty pulls against something else: pressure from the employer to present results favourably, or loyalty to a colleague who wants an error hidden.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-11", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       answer: 2,
       wrong: { 0: "Rhys is not checking his own earlier work.", 1: "No pressure from others is described.", 3: "No long or close relationship is described." },
       why: "Rhys is promoting his employer's position to the bank, and doing so is leading him to present information less objectively: an advocacy threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-12", o: "f4a", type: "match", marks: 2, diff: 3,
@@ -250,7 +250,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Hints about contracts and a dominant chief executive create actual or perceived pressure: intimidation. Owning shares is self-interest; representing the employer in a dispute is advocacy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-13", o: "f4a", type: "mc", marks: 1, diff: 1,
@@ -259,7 +259,7 @@
       answer: 0,
       wrong: { 1: "No personal gain is described.", 2: "You are not promoting anyone's position." },
       why: "A self-review threat arises when someone evaluates their own earlier work, as they are unlikely to spot or admit its faults.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-14", o: "f4a", type: "mc", marks: 1, diff: 2,
@@ -268,7 +268,7 @@
       answer: 2,
       wrong: { 0: "Nothing suggests pressure on the accountant.", 1: "Nothing suggests he is checking his own work." },
       why: "Long association and friendship can make an accountant too trusting of the managers' work and too sympathetic to their interests: a familiarity threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-15", o: "f4a", type: "mr", marks: 2, diff: 3,
@@ -277,7 +277,7 @@
       answer: [0, 2],
       wrong: { 1: "She is reviewing, not promoting, the line to outsiders.", 3: "No long or close relationship is described.", 4: "No pressure from others is described." },
       why: "The bonus tied to approval is a self-interest threat, and reviewing her own cost estimates is a self-review threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f4c: ethical dilemmas and safeguards
@@ -288,7 +288,7 @@
       answer: 0,
       wrong: { 1: "A sanction is a penalty applied after a breach.", 2: "A fundamental principle is a standard to keep, such as integrity, not a measure against a threat." },
       why: "Safeguards are measures that eliminate threats or reduce them to an acceptable level, so that the accountant can comply with the fundamental principles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-02", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -302,7 +302,7 @@
       cols: ["The profession", "The work environment", "The individual"],
       answer: [0, 1, 2, 1],
       why: "Disciplinary procedures are run by the profession. Staff rotation and internal controls are set by the employer. Recording one's own contentious decisions is a safeguard the individual creates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-03", o: "f4c", type: "mc", marks: 1, diff: 2,
@@ -311,7 +311,7 @@
       answer: 1,
       wrong: { 0: "Withdrawal is the last resort, once other steps have failed.", 2: "Escalation comes after the facts, procedures and alternatives have been considered." },
       why: "A dilemma is resolved step by step, beginning with the facts; consulting, escalating and finally withdrawing come only if earlier steps do not resolve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-04", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -326,7 +326,7 @@
       answer: [0, 2],
       wrong: { 1: "A whistleblowing policy is set by the employer: the work environment.", 3: "Review by a colleague is a work-environment safeguard.", 4: "Using a mentor is a safeguard the individual creates." },
       why: "Professional bodies set CPD requirements and monitor members' compliance, backed by disciplinary procedures. Employer policies and personal steps belong to the other two sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-05", o: "f4c", type: "mc", marks: 1, diff: 1,
@@ -335,7 +335,7 @@
       answer: 1,
       wrong: { 0: "An internal control is a measure an employer uses, not a situation of competing duties.", 2: "A disciplinary matter follows a breach; a dilemma is a hard choice before acting." },
       why: "An ethical dilemma arises when an accountant must choose between conflicting duties or options that each have an ethical downside.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-06", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 3,
       wrong: { 0: "Resigning is a last resort, after consulting and escalating.", 1: "Going to the press would usually breach confidentiality and skip internal routes.", 2: "Dropping it leaves the problem unresolved and her own integrity at risk." },
       why: "Once internal routes at line level have failed, the next steps are to consult (for example the professional body's helpline) and escalate to a higher authority such as the audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-07", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Ethical leadership and quality-monitoring policies are set within the employer's organisation. Entry requirements come from the profession, and getting personal legal advice is the individual's safeguard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-08", o: "f4c", type: "mc", marks: 2, diff: 3,
@@ -372,7 +372,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: reducing a threat to an acceptable level is enough.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: withdrawal is the last resort." },
       why: "Safeguards either eliminate a threat or reduce it to an acceptable level. Where neither is possible, the accountant should decline or withdraw from the work, possibly resigning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-09", o: "f4c", type: "mc", marks: 1, diff: 2,
@@ -381,7 +381,7 @@
       answer: 2,
       wrong: { 0: "A company code of conduct is set by the employer: the work environment.", 1: "A disciplinary panel is run by the profession." },
       why: "Keeping a record of contentious issues and how they were decided is something the accountant does personally, so it is an individual safeguard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-10", o: "f4c", type: "mr", marks: 1, diff: 2,
@@ -394,7 +394,7 @@
       answer: [0, 2],
       wrong: { 1: "Posting details publicly would breach confidentiality." },
       why: "Consulting means getting advice in confidence, for example from the professional body or a trusted colleague, without disclosing more than necessary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-11", o: "f4c", type: "mc", marks: 1, diff: 2,
@@ -403,7 +403,7 @@
       answer: 2,
       wrong: { 0: "Withdrawal means refusing to be associated with the matter, or resigning.", 1: "Self-review is a threat, not a step in resolving a dilemma." },
       why: "Escalation means taking a concern that has not been resolved to a higher level of authority, such as senior management, the audit committee or the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-12", o: "f4c", type: "mc", marks: 2, diff: 3,
@@ -417,7 +417,7 @@
       answer: 1,
       wrong: { 0: "Confirming the facts is the right starting point.", 2: "Following internal procedures is an early step.", 3: "Talking it through may resolve a simple error quickly." },
       why: "A suspected error calls first for facts and internal routes. Going to the police skips every step, breaches confidentiality and treats a possible mistake as a crime.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-13", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
       cols: ["Establish facts", "Internal procedures", "Consult", "Withdraw"],
       answer: [0, 1, 2, 3],
       why: "Checking documents establishes the facts; the whistleblowing policy is an internal procedure; the helpline is consultation; resigning is withdrawal, the last resort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-14", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 1,
       wrong: { 0: "A profit-linked bonus would add a self-interest threat.", 2: "Promoting the company to lenders would add an advocacy threat.", 3: "Longer in the same role would add a familiarity risk and do nothing about self-review." },
       why: "Jonas faces a self-review threat. Review of his work by someone else is a work-environment safeguard that removes reliance on him checking his own figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-15", o: "f4c", type: "mc", marks: 1, diff: 1,
@@ -454,7 +454,7 @@
       answer: 0,
       wrong: { 1: "Employers may support CPD, but the requirement comes from the profession.", 2: "Customers do not create safeguards for accountants." },
       why: "Professional bodies require members to keep up CPD so that they stay competent; it is a safeguard created by the profession.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -469,7 +469,7 @@
           cols: ["Self-interest", "Self-review", "Intimidation", "Familiarity"],
           answer: [0, 1, 2, 3],
           why: "A profit-linked bonus is self-interest; reporting on a system she designed is self-review; the managing director's warning is intimidation; a close friend's firm is familiarity.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-2", type: "mr", marks: 2, diff: 2,
@@ -485,10 +485,10 @@
           answer: [0, 2],
           wrong: { 1: "A bigger bonus increases the self-interest threat.", 3: "Reporting only to the managing director leaves her more exposed to intimidation.", 4: "Presenting to the bank would add an advocacy threat.", 5: "Hiding the link makes the familiarity threat worse; it should be declared." },
           why: "An independent review removes the self-review threat over the system she designed, and moving invoice approval to someone else removes her from decisions about her friend's firm.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f4-02", area: "f", o: ["f4c"],
@@ -506,7 +506,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Using internal procedures and consulting the professional body in confidence are proper steps. Changing records secretly bypasses controls, and passing details to a competitor breaches confidentiality.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-02-2", type: "match", marks: 2, diff: 2,
@@ -520,10 +520,10 @@
           cols: ["The profession", "The work environment", "The individual"],
           answer: [1, 0, 2, 1],
           why: "The audit committee and whistleblowing line are set up by Shelby, so they belong to the work environment. The helpline is provided by the profession. Keeping his own notes is an individual safeguard.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

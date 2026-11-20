@@ -71,7 +71,7 @@
       answer: 1,
       wrong: { 0: "Competing is one of the five styles, not one of the two dimensions.", 2: "Creativity is not a dimension of the model." },
       why: "Thomas and Kilmann's model uses assertiveness (satisfying your own concerns) and cooperativeness (satisfying the other party's concerns) to place the five styles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-02", o: "e4a", type: "mc", marks: 1, diff: 1,
@@ -80,7 +80,7 @@
       answer: 2,
       wrong: { 0: "Compromising is moderate on both dimensions, not high.", 1: "Accommodating is high in cooperativeness but low in assertiveness." },
       why: "Collaborating seeks a solution that fully meets both parties' concerns, so it is high on both dimensions and aims for a win-win outcome.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-03", o: "e4a", type: "mc", marks: 1, diff: 1,
@@ -89,7 +89,7 @@
       answer: 2,
       wrong: { 0: "Horizontal conflict is between people or teams at the same level.", 1: "Both parties work inside the organisation, so the conflict is not external." },
       why: "Conflict between different levels of the hierarchy, such as a manager and her staff, is vertical conflict.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-04", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -103,7 +103,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Managed well, conflict surfaces problems and tests ideas, so not all of it harms performance. Destructive conflict leads to distrust and withheld information. Constructive conflict usually ends in a better solution, not a loser.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-05", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -117,7 +117,7 @@
       cols: ["Competing", "Accommodating", "Avoiding", "Compromising"],
       answer: [1, 0, 3, 2],
       why: "Giving way to the other side is accommodating; imposing a vital decision is competing; each side giving something up is compromising; postponing a trivial issue is avoiding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-06", o: "e4a", type: "mc", marks: 1, diff: 2,
@@ -126,7 +126,7 @@
       answer: 0,
       wrong: { 1: "Nothing suggests either manager is unsure who decides what.", 2: "The argument centres on the studio, not on the managers' personal styles." },
       why: "Both teams need the one studio, so the conflict comes from competing for a scarce resource. Providing more studio time or a fair booking rule would tackle the source.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-07", o: "e4a", type: "mr", marks: 1, diff: 1,
@@ -135,7 +135,7 @@
       answer: [0, 2],
       wrong: { 1: "New ideas from challenge are a constructive effect of conflict." },
       why: "Destructive conflict damages trust, so people keep information back, and it raises stress, absence and staff turnover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-08", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -144,7 +144,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: collaborating takes time, as both sides work through their concerns in full.", 2: "Statement 2 is wrong: collaborating is usually slow.", 3: "Statement 1 is correct: giving something up on each side is what compromise means." },
       why: "Compromise is moderate on both dimensions: each side gives up part of its aim. Collaborating seeks to meet both sides' concerns fully, which needs time and trust, so it is rarely the quickest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-09", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       answer: 2,
       wrong: { 0: "Interdependent tasks cause conflict when one team holds up another.", 1: "Unclear authority leads to disputes over who decides.", 3: "Scarce resources are a classic source of conflict." },
       why: "Shared, agreed objectives reduce conflict: managers often set a common goal to bring teams together. Interdependence, unclear authority and scarce resources all cause conflict.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-10", o: "e4a", type: "mc", marks: 1, diff: 1,
@@ -167,7 +167,7 @@
       answer: 1,
       wrong: { 0: "Accommodating is low in assertiveness but high in cooperativeness.", 2: "Compromising is moderate, not low, on both dimensions." },
       why: "Avoiding sidesteps or postpones the conflict, so neither the person's own concerns nor the other party's are addressed: low on both dimensions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-11", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -176,7 +176,7 @@
       answer: 2,
       wrong: { 0: "Postponing would leave an unsafe tank in use.", 1: "Giving way to the shift leader would put safety at risk.", 3: "Collaborating takes time, and safety is not open to trade-off here." },
       why: "Competing suits emergencies and vital but unpopular decisions, when quick, firm action is needed. Deanne should stop the line.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-12", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -190,7 +190,7 @@
       answer: 1,
       wrong: { 0: "Preparing comes before opening, and bargaining before agreement.", 2: "Each side opens with its position before bargaining starts.", 3: "Bargaining cannot start before preparation and opening positions." },
       why: "Parties first prepare (aims, limits, the other side's needs), then open by stating positions, bargain by exchanging concessions, and finally agree and carry out the deal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-13", o: "e4a", type: "mc", marks: 1, diff: 1,
@@ -199,7 +199,7 @@
       answer: 1,
       wrong: { 0: "Accommodating sets aside your own concerns, so it is low in assertiveness." },
       why: "Accommodating is high in cooperativeness and low in assertiveness: the person gives way so the other party's concerns are met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-14", o: "e4a", type: "mr", marks: 2, diff: 2,
@@ -214,7 +214,7 @@
       answer: [0, 2],
       wrong: { 1: "This is avoiding: the unclear boundary stays and the dispute returns.", 3: "This imposes a win-lose result and leaves the roles unclear.", 4: "Budgets are not the cause, and cuts could add a new source of conflict." },
       why: "The conflict comes from unclear responsibilities. Clarifying who owns what removes the cause, and a shared goal gives both teams a reason to cooperate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-15", o: "e4a", type: "mc", marks: 1, diff: 2,
@@ -223,7 +223,7 @@
       answer: 2,
       wrong: { 0: "Distributive bargaining splits a fixed amount, so one side's gain is the other's loss.", 1: "Positional bargaining means trading fixed positions, which tends towards win-lose." },
       why: "Integrative bargaining looks for a win-win result by exploring both sides' interests and adding options, rather than dividing a fixed amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-16", o: "e4a", type: "match", marks: 1, diff: 1,
@@ -232,7 +232,7 @@
       cols: ["Win-win", "Win-lose", "Lose-lose"],
       answer: [0, 1],
       why: "Collaborating seeks a solution that satisfies both parties (win-win). Competing pursues one side's concerns at the other's expense (win-lose).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -247,7 +247,7 @@
           cols: ["Collaborating", "Compromising", "Avoiding", "Accommodating"],
           answer: [1, 3, 2, 0],
           why: "Aisha splits the vans so each side gives something up: compromising. Ben gives way: accommodating. Carla postpones: avoiding. Dev seeks a solution meeting both teams' needs fully: collaborating.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-2", type: "mr", marks: 2, diff: 2,
@@ -262,10 +262,10 @@
           answer: [0, 3],
           wrong: { 1: "The managers get on well outside work.", 2: "Authority is clearly set out in job descriptions.", 4: "The structure has not changed for years." },
           why: "The teams compete for too few vans (scarce resources), and their bonuses reward opposite aims, cost against on-time delivery (differing objectives).",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e4-02", area: "e", o: ["e4a"],
@@ -283,7 +283,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Testing each other's forecasts brought a problem into the open: constructive. Withholding information and stress are destructive. The brand managers are at the same level, so the conflict is horizontal, not vertical.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-02-2", type: "mc", marks: 2, diff: 2,
@@ -292,10 +292,10 @@
           answer: 0,
           wrong: { 1: "Imposing a split would not gain both managers' commitment.", 2: "Avoiding leaves the budget undecided and the destructive effects growing.", 3: "Splitting the difference may leave each brand's needs only partly met, when both matter and there is time." },
           why: "Collaborating suits a case where both sides' concerns are too important to trade off, commitment is needed and there is time to work through the issues.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
