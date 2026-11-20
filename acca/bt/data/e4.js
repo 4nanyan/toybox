@@ -203,7 +203,7 @@
     },
     {
       id: "e4a-14", o: "e4a", type: "mr", marks: 2, diff: 2,
-      stem: "The customer service and returns teams at Hartwell Electrical keep arguing over which team should handle complaints about faulty goods. Which TWO actions most directly tackle the source of this conflict?",
+      stem: "The customer service and returns teams at Hartwell Electrical keep arguing over which team should handle complaints about faulty goods. Which TWO actions would best resolve this conflict?",
       options: [
         "Set out in writing which team owns each kind of complaint",
         "Tell both teams to stop discussing complaints",
