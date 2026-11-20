@@ -574,9 +574,9 @@
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 1, diff: 1,
       stem: "Ravi records every receipt and payment that passes through Kestrel Ltd's bank account. Which book of prime entry is he keeping?",
-      options: ["The journal", "The sales day book", "The cash book"],
-      answer: 2,
-      wrong: { 0: "The journal records items that fit no other book, such as corrections.", 1: "The sales day book lists credit sales invoices, not money received." },
+      options: ["The cash book", "The journal", "The sales day book"],
+      answer: 0,
+      wrong: { 1: "The journal records items that fit no other book, such as corrections.", 2: "The sales day book lists credit sales invoices, not money received." },
       why: "The cash book records all receipts into and payments out of the bank account, as well as cash.",
       rev: []
     },
@@ -661,7 +661,7 @@
     },
     {
       id: "c2c-05", o: "c2c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are purposes of a budget?",
+      stem: "Hedda prepares the annual budget for Ostley Ltd. Which TWO of the following does the budget help Ostley to do?",
       options: ["Coordinating the plans of different departments", "Communicating targets to managers", "Meeting a legal duty to publish forecasts"],
       answer: [0, 1],
       wrong: { 2: "There is no general legal duty to publish budgets; they are internal plans." },
@@ -755,9 +755,9 @@
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 1, diff: 2,
       stem: "Money already spent that no decision can change, such as last year's market research, is a ________ cost.\nWhich word correctly completes this sentence?",
-      options: ["relevant", "variable", "sunk"],
-      answer: 2,
-      wrong: { 0: "Relevant costs are future costs that change with the decision, the opposite of this.", 1: "A variable cost changes with activity; this cost has already been paid." },
+      options: ["relevant", "sunk", "variable"],
+      answer: 1,
+      wrong: { 0: "Relevant costs are future costs that change with the decision, the opposite of this.", 2: "A variable cost changes with activity; this cost has already been paid." },
       why: "Sunk costs are past costs. Because they will not change whatever is decided, they are ignored when making decisions.",
       rev: []
     },
@@ -1044,9 +1044,9 @@
     {
       id: "c2e-07", o: "c2e", type: "mc", marks: 1, diff: 2,
       stem: "An internal audit that checks whether the organisation follows laws, regulations and its own policies is a ________ audit.\nWhich words correctly complete this sentence?",
-      options: ["value for money", "financial statements", "compliance"],
-      answer: 2,
-      wrong: { 0: "A value for money audit looks at economy, efficiency and effectiveness, not at rule-keeping.", 1: "Auditing the financial statements is the external auditor's statutory work." },
+      options: ["value for money", "compliance", "financial statements"],
+      answer: 1,
+      wrong: { 0: "A value for money audit looks at economy, efficiency and effectiveness, not at rule-keeping.", 2: "Auditing the financial statements is the external auditor's statutory work." },
       why: "A compliance audit tests whether laws, regulations, contracts and internal policies and procedures are being followed.",
       rev: []
     },
