@@ -126,7 +126,7 @@
       answer: 1,
       wrong: { 0: "In the circle each member talks to the two people beside them, with no centre.", 2: "In the all-channel network everyone talks directly to everyone." },
       why: "The wheel is the most centralised network: the person at the hub receives and passes on every message.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-02", o: "e5a", type: "mc", marks: 1, diff: 2,
@@ -135,7 +135,7 @@
       answer: 2,
       wrong: { 0: "The wheel is the fastest and most accurate on simple tasks.", 1: "The Y is centralised, so it handles simple tasks quickly." },
       why: "With no centre or leader, messages in the circle take longest to bring together, so on simple tasks it is slowest and makes most errors, though members are fairly satisfied.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-03", o: "e5a", type: "mc", marks: 1, diff: 1,
@@ -144,7 +144,7 @@
       answer: 1,
       wrong: { 0: "Horizontal communication is between people at the same level.", 2: "Downward communication runs from managers to their own staff within the line." },
       why: "Diagonal communication crosses both departments and levels, as here.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-04", o: "e5a", type: "match", marks: 2, diff: 2,
@@ -158,7 +158,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2, 0],
       why: "Long-term forecasts and competitors' plans are summarised, external and forward-looking: strategic. Periodic budget comparisons are tactical. Today's detailed orders are operational.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-05", o: "e5a", type: "match", marks: 2, diff: 2,
@@ -172,7 +172,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The grapevine is fast and cannot be removed. Much of what it carries is partly accurate, not always wrong. It thrives when official channels leave people uninformed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-06", o: "e5a", type: "mr", marks: 1, diff: 1,
@@ -181,7 +181,7 @@
       answer: [0, 2],
       wrong: { 1: "Instant feedback is an advantage of face-to-face talk, not of writing." },
       why: "Writing leaves a record that can be referred to later, and the sender can check and edit it first. Feedback on writing is slower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-07", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -190,7 +190,7 @@
       answer: 3,
       wrong: { 0: "The wheel suits simple tasks; on a complex problem the hub becomes overloaded.", 1: "In a chain, ideas pass along a line and are slow to reach everyone.", 2: "The Y is centralised, which suits simple tasks rather than complex ones." },
       why: "The all-channel network lets every member talk to every other, which works best for complex problems and gives high satisfaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-08", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -199,7 +199,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: strategic information is summarised and much of it external.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: operational information is detailed, frequent and precise." },
       why: "Strategic information is summarised, forward-looking and drawn largely from outside. Operational information is detailed, internal, current and needed often.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-09", o: "e5a", type: "mc", marks: 1, diff: 1,
@@ -208,7 +208,7 @@
       answer: 0,
       wrong: { 1: "The hub controls the flow of information and takes the lead, so it is the most satisfied member." },
       why: "In centralised networks the central person has most control and is most satisfied; members on the edge have least satisfaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-10", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       answer: 2,
       wrong: { 0: "An email reaches everyone at once and leaves a record.", 1: "An intranet notice can be read at any time and referred back to.", 3: "A handbook update gives a lasting written record." },
       why: "Word of mouth leaves no record to refer to, and messages passed through several people get distorted. Written methods suit a policy staff must consult later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-11", o: "e5a", type: "mc", marks: 1, diff: 1,
@@ -231,7 +231,7 @@
       answer: 1,
       wrong: { 0: "Downward communication runs from managers to staff.", 2: "Lateral (horizontal) communication is between people at the same level." },
       why: "Messages travelling up the hierarchy from staff to managers are upward communication.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-12", o: "e5a", type: "mr", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: [0, 2],
       wrong: { 1: "Detail and precision mark operational information.", 3: "Strategic information is needed now and then, not daily.", 4: "Single transactions are operational detail." },
       why: "Strategic decisions set long-term direction, so they use summarised, forward-looking information, much of it external (markets, competitors, the economy).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-13", o: "e5a", type: "mc", marks: 1, diff: 1,
@@ -255,7 +255,7 @@
       answer: 2,
       wrong: { 0: "Strategic information is summarised and long-term, for senior managers.", 1: "Tactical information is periodic summaries, such as monthly results against budget." },
       why: "Live, detailed, internal information used to run today's work is operational information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-14", o: "e5a", type: "match", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       cols: ["Wheel", "Circle", "Chain", "All-channel"],
       answer: [0, 1, 3],
       why: "The centralised wheel is quickest on simple tasks and its hub becomes the leader. The circle has no leader and is slow but satisfying. The all-channel network links everyone and suits complex problems.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-15", o: "e5a", type: "mc", marks: 1, diff: 1,
@@ -277,7 +277,7 @@
       answer: 1,
       wrong: { 0: "A board report is sent through official channels, so it is formal.", 2: "A job description is an official document, so it is formal." },
       why: "Informal communication happens outside the official channels, such as chat between colleagues and the grapevine.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-16", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
       answer: 2,
       wrong: { 0: "Daily occupancy is detailed, internal operational information.", 1: "Budget comparisons are tactical information for middle managers.", 3: "A rota is operational detail for supervisors." },
       why: "Entering a new country is a strategic decision, so the board needs summarised, forward-looking, largely external information such as demand forecasts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e5c: process, barriers, effects and good information
     {
@@ -301,7 +301,7 @@
       answer: 1,
       wrong: { 0: "Decoding is the receiver working out what the message means.", 2: "Feedback is the receiver's response to the message." },
       why: "The sender encodes the idea into a form that can be sent; the receiver later decodes it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-02", o: "e5c", type: "mc", marks: 1, diff: 1,
@@ -310,7 +310,7 @@
       answer: 0,
       wrong: { 1: "Feedback is the receiver's reply, which helps rather than disrupts.", 2: "The medium is the channel the message travels through." },
       why: "Noise is any interference in the communication process, from a bad line to jargon or distraction, and it can occur at any stage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-03", o: "e5c", type: "mc", marks: 1, diff: 1,
@@ -319,7 +319,7 @@
       answer: 2,
       wrong: { 0: "Encoding is the sender putting the idea into a message.", 1: "The channel carries the message but tells the sender nothing about understanding." },
       why: "Feedback is the receiver's response; it shows the sender whether the message was decoded as intended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-04", o: "e5c", type: "match", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
       cols: ["Jargon", "Overload", "Distortion", "Distrust of the sender"],
       answer: [2, 0, 3, 1],
       why: "A message changing as it is passed on is distortion. Specialist terms the receiver does not know are jargon. Distrust makes receivers dismiss a message. Too many messages to handle is information overload.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-05", o: "e5c", type: "match", marks: 2, diff: 2,
@@ -347,7 +347,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Good information is fitted to the user, so too much detail is a fault. It should be cost-beneficial and timely. Accuracy alone is not enough: it must also be user-targeted and relevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-06", o: "e5c", type: "mr", marks: 1, diff: 1,
@@ -356,7 +356,7 @@
       answer: [0, 1],
       wrong: { 2: "Poor communication blurs, rather than clarifies, who reports to whom." },
       why: "When people are not told what others are doing, work is duplicated, and when official news is missing, rumours spread and morale falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-07", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 1,
       wrong: { 0: "The report is described as full, so it is complete.", 2: "Nothing suggests the source is unreliable.", 3: "Competitors' prices bear on a pricing decision, so the content is relevant." },
       why: "Information must be available in time for the decision it supports. Selin's report came after the prices were set, so it was not timely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-08", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: feedback is how the sender checks understanding.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: plain words remove the jargon barrier." },
       why: "Feedback completes the communication process by showing whether the message was understood. Plain language fitted to the receiver overcomes jargon.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-09", o: "e5c", type: "mc", marks: 1, diff: 1,
@@ -383,7 +383,7 @@
       answer: 0,
       wrong: { 1: "Cutting what is passed on to what the receiver needs is the usual cure for overload." },
       why: "Overload means more information than can be taken in; filtering out what is not needed and summarising the rest reduces it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-10", o: "e5c", type: "mc", marks: 2, diff: 1,
@@ -397,7 +397,7 @@
       answer: 2,
       wrong: { 0: "Feedback lets the sender correct misunderstandings.", 1: "The right medium makes the message easier to receive.", 3: "Active listening helps both sides understand each other." },
       why: "Technical terms the receiver does not know create the barrier of jargon. Feedback, a suitable medium and active listening all help overcome barriers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-11", o: "e5c", type: "mc", marks: 1, diff: 1,
@@ -406,7 +406,7 @@
       answer: 2,
       wrong: { 0: "Complete means nothing the user needs is missing.", 1: "Relevant means it bears on the decision in hand." },
       why: "In the ACCURATE list, authoritative information comes from a source users can rely on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-12", o: "e5c", type: "mr", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
       answer: [0, 2],
       wrong: { 1: "More instructions at once adds to overload.", 3: "An extra link in the chain risks distortion.", 4: "Questions are feedback, which helps catch misunderstandings." },
       why: "Asking staff to repeat back the points is feedback, which checks understanding, and plain wording removes jargon and confusion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-13", o: "e5c", type: "mc", marks: 1, diff: 2,
@@ -430,7 +430,7 @@
       answer: 0,
       wrong: { 1: "Nothing suggests the report is late.", 2: "Extra material does not make the report incomplete; the fault is what it includes." },
       why: "Relevant information bears on the user's needs; figures for products the shop does not sell are irrelevant and make the report harder to use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-14", o: "e5c", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["Decoding", "Noise", "Encoding", "Medium"],
       answer: [3, 0, 1],
       why: "The medium or channel carries the message. Decoding is the receiver interpreting it. A bad line is noise, which disrupts the message.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-15", o: "e5c", type: "mc", marks: 1, diff: 2,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "Specialist terms are the barrier of jargon.", 2: "A poor line is physical noise." },
       why: "Differences in status can make junior staff wary of telling senior managers bad news, so upward communication is filtered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-16", o: "e5c", type: "mc", marks: 2, diff: 1,
@@ -470,7 +470,7 @@
       answer: 3,
       wrong: { 0: "The sender encodes, not decodes, the message.", 1: "The message starts with the sender, not the receiver.", 2: "The idea must be encoded before it can be sent through a medium." },
       why: "The sender encodes the idea, sends it through a medium, and the receiver decodes it; feedback then flows back to the sender.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -485,7 +485,7 @@
           cols: ["Wheel", "Chain", "Circle", "All-channel"],
           answer: [0, 2, 1, 3],
           why: "A hub through which every message passes is a wheel. A ring with links only to neighbours is a circle. A line of links is a chain. Everyone linked to everyone is all-channel.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e5-01-2", type: "mr", marks: 2, diff: 2,
@@ -501,10 +501,10 @@
           answer: [0, 2],
           wrong: { 1: "The circle has no centre, so no clear leader emerges.", 3: "Members on the edge of a chain have least information and least satisfaction.", 4: "In a wheel, members on the edge are the least satisfied; the hub is the most.", 5: "The circle is slowest on simple tasks." },
           why: "Centralised networks such as the wheel are fastest on simple tasks, and the all-channel network is best for complex problems.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e5-02", area: "e", o: ["e5c"],
@@ -522,7 +522,7 @@
           cols: ["Jargon", "Distortion", "Overload", "Emotion"],
           answer: [1, 0, 2, 3],
           why: "Word-of-mouth relays changed the message: distortion. Unfamiliar technical terms: jargon. Too many notices to take in: overload. Fear of job cuts shaped how pickers read it: emotion.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e5-02-2", type: "mc", marks: 2, diff: 2,
@@ -531,10 +531,10 @@
           answer: 1,
           wrong: { 0: "Nothing suggests the report arrived too late.", 2: "Stock data bears directly on a picking system, so it is relevant.", 3: "Nothing suggests the source was unreliable." },
           why: "The report covered only two of the three warehouses, so information the decision needed was missing: it was not complete.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

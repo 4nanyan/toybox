@@ -181,7 +181,7 @@
       answer: 1,
       wrong: { 0: "A formal group is set up by the organisation for a task; shared purpose and joint accountability are what make it a team.", 2: "Informal groups form by themselves around friendship or interests, not joint accountability for results." },
       why: "A team is a group with a common purpose and performance goals, complementary skills and mutual accountability for a joint result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -190,7 +190,7 @@
       answer: 2,
       wrong: { 0: "The board was set up by the organisation, so it is formal.", 1: "A department is part of the official structure, so it is formal." },
       why: "Informal groups form by themselves from friendship or shared interests, outside the official structure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -199,7 +199,7 @@
       answer: 1,
       wrong: { 0: "Many groups lack a common purpose and joint accountability, so they are not teams." },
       why: "Every team is a group, but not every group is a team: a team also needs a shared purpose, complementary skills and mutual accountability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-04", o: "d3a", type: "mr", marks: 1, diff: 2,
@@ -208,7 +208,7 @@
       answer: [0, 2],
       wrong: { 1: "Sharing a workplace does not make people a team, or even necessarily a group." },
       why: "A team has a common purpose, complementary skills and mutual accountability for a joint result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-05", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -217,7 +217,7 @@
       answer: 2,
       wrong: { 0: "Multi-skilled means each member can do several tasks; here the point is that members come from different functions.", 1: "A virtual team works mainly through technology across locations; nothing suggests that here." },
       why: "A multi-disciplinary team brings together people from different functions or specialisms, giving breadth of view and coordination across departments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-06", o: "d3a", type: "mc", marks: 1, diff: 2,
@@ -226,7 +226,7 @@
       answer: 0,
       wrong: { 1: "That is the advantage of a multi-disciplinary team.", 2: "Multi-skilling is about flexible work, not decision-making without discussion." },
       why: "In a multi-skilled team each member has several skills, so work can be moved between members as demand changes or when someone is absent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-07", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -240,7 +240,7 @@
       answer: 2,
       wrong: { 0: "This describes an informal group, which may have no shared work goal.", 1: "A department is a formal group, but its members may work and be judged separately.", 3: "Sharing a manager does not create a common purpose or joint accountability." },
       why: "What sets a team apart is a common purpose and performance goals, complementary skills and mutual accountability for a joint result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-08", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: groups set up by management for a task are formal; informal groups form by themselves.", 3: "Statement 1 is correct: mutual accountability is a defining feature of a team." },
       why: "Mutual accountability for a joint result marks a team. Formal groups are created by the organisation; informal groups arise from friendship or shared interests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-09", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       answer: 3,
       wrong: { 0: "The team works across departments; it does not replace their managers.", 1: "Nothing suggests the aim is to reduce staff numbers.", 2: "The team draws on members' different specialisms rather than training each in a single skill." },
       why: "A multi-disciplinary team pools knowledge from several functions and coordinates work, such as a claims process, that crosses departmental lines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-10", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 2,
       wrong: { 0: "Teams are often used for problem solving and ideas.", 1: "Cross-functional coordination is a key purpose of teams.", 3: "Teams let a large workload be shared among members." },
       why: "Teams are used to pool skills, solve problems, coordinate and share work and to raise commitment. They still need goals set and work coordinated, so leadership remains necessary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-11", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
       answer: [1, 4],
       wrong: { 0: "Teams often combine specialist skills; nothing makes their loss certain.", 2: "Teams usually improve communication across functions.", 3: "Involvement in a team often raises motivation." },
       why: "Teams can be slow, because views must be heard and agreed, and a very cohesive team may fall into groupthink, suppressing doubts to keep agreement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-12", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
       answer: [1, 4],
       wrong: { 0: "That describes a multi-disciplinary team.", 2: "This is the opposite of multi-skilling.", 3: "Multi-skilled teams may be permanent; how long a team lasts is a separate question." },
       why: "In a multi-skilled team each member has a range of skills, so tasks can pass flexibly between members to cover absence and peaks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-13", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A team is a special kind of group. Its output is a joint result, not a sum of individual efforts. Informal groups can support or resist formal aims. Teams suit tasks needing joint effort; they can be slow and conflict-prone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-14", o: "d3a", type: "match", marks: 2, diff: 1,
@@ -335,7 +335,7 @@
       cols: ["Formal group", "Informal group"],
       answer: [0, 1, 0, 1],
       why: "Formal groups are created by the organisation to do a task (committees, sections). Informal groups form by themselves from friendship or shared interests (lift sharing, a chess circle).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-15", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       cols: ["Multi-disciplinary", "Multi-skilled"],
       answer: [0, 1, 0, 1],
       why: "Multi-disciplinary teams combine members from different specialisms. Multi-skilled teams are made of members who can each do several of the team's tasks, so work moves flexibly between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-16", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -363,7 +363,7 @@
       answer: 3,
       wrong: { 0: "Sharing a manager does not create a common purpose or joint accountability.", 1: "They were placed together by the organisation, so they are a formal group, not an informal one.", 2: "Being in one department makes them a formal group, not a team." },
       why: "With personal targets and individual commission, each rep is judged alone: there is no shared goal or mutual accountability, so they are a (formal) group rather than a team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3c: Belbin's roles and Tuckman's stages
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Forming is the polite, uncertain start, when members look to the leader.", 2: "Norming follows storming, once members agree how they will work." },
       why: "In storming, members test one another and challenge the task, the roles and the leadership before settling down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-02", o: "d3c", type: "mc", marks: 1, diff: 1,
@@ -382,8 +382,8 @@
       options: ["resource investigator", "shaper", "plant"],
       answer: 2,
       wrong: { 0: "The resource investigator explores outside contacts and opportunities rather than generating original ideas.", 1: "The shaper drives the team forward and challenges it." },
-      why: "Belbin's plant is creative and imaginative and solves difficult problems, though may ignore details and practicalities.",
-      rev: []
+      why: "Belbin's plant comes up with fresh, unusual ideas and cracks hard problems, but can overlook the practical details.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-03", o: "d3c", type: "mc", marks: 1, diff: 1,
@@ -391,8 +391,8 @@
       options: ["Completer finisher", "Implementer", "Monitor evaluator"],
       answer: 0,
       wrong: { 1: "The implementer turns ideas into practical plans and action.", 2: "The monitor evaluator weighs up options and judges them." },
-      why: "The completer finisher is painstaking and conscientious, polishing work and meeting deadlines, though may worry too much and dislike delegating.",
-      rev: []
+      why: "The completer finisher checks for mistakes and gets work over the line on time, but may fret and keep tasks to himself.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-04", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -401,7 +401,7 @@
       answer: 0,
       wrong: { 1: "Development is not one-way: new members or a new task can send a team back to forming or storming." },
       why: "Tuckman's stages describe a typical path, but a change of members, leader or task can unsettle a team and take it back to an earlier stage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-05", o: "d3c", type: "mc", marks: 1, diff: 1,
@@ -410,7 +410,7 @@
       answer: 1,
       wrong: { 0: "Performing follows norming.", 2: "Forming is the first stage, before storming." },
       why: "The order is forming, storming, norming, performing and adjourning. After conflict is settled, members agree norms: norming.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-06", o: "d3c", type: "mr", marks: 1, diff: 2,
@@ -419,7 +419,7 @@
       answer: [1, 2],
       wrong: { 0: "The implementer is an action role, turning ideas into practical work." },
       why: "Belbin's people roles are the coordinator, teamworker and resource investigator. The coordinator draws members in and delegates; the teamworker keeps relations smooth.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-07", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -427,8 +427,8 @@
       options: ["Coordinator", "Shaper", "Plant", "Completer finisher"],
       answer: 1,
       wrong: { 0: "The coordinator is calm, clarifies goals and delegates rather than driving and challenging.", 2: "The plant is the source of original ideas.", 3: "The completer finisher focuses on detail and deadlines, often anxiously, not on challenging others." },
-      why: "Belbin's shaper is dynamic, challenging and thrives on pressure; the allowable weakness is a tendency to provoke and offend people.",
-      rev: []
+      why: "Belbin's shaper drives the team towards its goal and pushes back against weak ideas; the cost is that he can upset people.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-08", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: 0,
       wrong: { 1: "There is no open conflict yet.", 2: "Members have not yet agreed how they will work together.", 3: "The team is not yet focused on and effective at the task." },
       why: "Forming is the first stage: members get to know one another, are unsure of the task and rely on the leader for direction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-09", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -446,16 +446,16 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: the order is forming, storming, norming, performing.", 3: "Statement 2 is correct: adjourning is the final stage." },
       why: "Tuckman's stages run forming, storming, norming, performing, then adjourning, added later with Jensen, when the task ends and the team disbands.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-10", o: "d3c", type: "mc", marks: 2, diff: 2,
-      stem: "According to Belbin, which role is sober and strategic, weighs every option and judges accurately, but may lack drive and fail to inspire others?",
+      stem: "Ravi rarely suggests ideas of his own, but he weighs every proposal coolly and his verdicts are usually right. Colleagues find him unexciting. According to Belbin, which role does Ravi show?",
       options: ["Specialist", "Coordinator", "Implementer", "Monitor evaluator"],
       answer: 3,
       wrong: { 0: "The specialist supplies rare expert knowledge on a narrow front.", 1: "The coordinator clarifies goals and delegates.", 2: "The implementer turns plans into practical action." },
-      why: "Belbin's monitor evaluator is the team's careful judge: objective and discerning, with the allowable weakness of lacking drive and the ability to inspire.",
-      rev: []
+      why: "Belbin's monitor evaluator is the team's cool-headed judge of ideas; the price is that he rarely fires others up.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-11", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -469,7 +469,7 @@
       answer: 1,
       wrong: { 0: "A team of one role leaves gaps and may cause clashes.", 2: "Too many plants produce ideas that nobody tests or completes.", 3: "Specialists alone leave the action and people roles uncovered." },
       why: "Belbin argues that the most effective teams are balanced, covering all nine roles. One person may fill more than one role, so a small team can still be balanced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-12", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: [1, 3],
       wrong: { 0: "Politeness and caution mark forming.", 2: "Agreeing norms marks norming.", 4: "Disbanding marks adjourning." },
       why: "In storming, members test the task, the roles and the leader: disagreement and challenge are normal and, handled well, lead on to norming.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-13", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       cols: ["Plant", "Resource investigator", "Coordinator", "Monitor evaluator"],
       answer: [2, 0, 3, 1],
       why: "The coordinator clarifies goals and delegates; the plant generates original ideas; the monitor evaluator judges options; the resource investigator explores contacts and opportunities outside the team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-14", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -511,8 +511,8 @@
       ],
       cols: ["Shaper", "Teamworker", "Implementer", "Specialist"],
       answer: [2, 3, 1, 0],
-      why: "The implementer puts ideas into action; the specialist brings expert knowledge; the teamworker is cooperative and averts friction; the shaper is the dynamic driver.",
-      rev: []
+      why: "The implementer puts ideas into action; the specialist brings expert knowledge; the teamworker keeps relations smooth; the shaper pushes the team on.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-15", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
       cols: ["Forming", "Storming", "Norming", "Performing"],
       answer: [2, 0, 3, 1],
       why: "Forming: uncertainty and reliance on the leader. Storming: conflict over roles and leadership. Norming: agreed norms and growing cohesion. Performing: energy focused on the task.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-16", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -540,7 +540,7 @@
       answer: 3,
       wrong: { 0: "Choosing a balanced mix, as Belbin suggests, is central to team building.", 1: "Clear goals give the team a common purpose.", 2: "Guiding the team through its stages, including conflict, is part of the manager's role." },
       why: "Managers build teams by choosing a balanced membership, setting goals and guiding the team through Tuckman's stages. Open feedback on results supports a team; hiding results works against shared accountability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3d: effective and ineffective teams, team building
@@ -551,7 +551,7 @@
       answer: 1,
       wrong: { 0: "Qualitative signs are judged rather than counted, such as morale or trust.", 2: "Informal is not a way of classifying signs of team effectiveness." },
       why: "Labour turnover and output against target can be measured, so they are quantitative indicators of team effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-02", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -560,7 +560,7 @@
       answer: 0,
       wrong: { 1: "Solidarity is loyalty and cohesion, built through relationships, social events and handling conflict.", 2: "Commitment to objectives comes from clear goals, involvement in setting them and feedback." },
       why: "Team identity is members' sense of belonging, built through a team name or logo, a shared space and the team's own rituals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 1, diff: 1,
@@ -569,7 +569,7 @@
       answer: 2,
       wrong: { 0: "Absenteeism can be counted, so it is a quantitative sign.", 1: "Output against target is measured, so it is a quantitative sign." },
       why: "Qualitative signs are judged rather than counted: low morale, blame, rivalry and poor communication point to an ineffective team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-04", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -578,7 +578,7 @@
       answer: 0,
       wrong: { 1: "Strong cohesion has a risk: groupthink, where the wish to agree stifles doubts." },
       why: "Cohesion usually helps a team, but too much can lead to groupthink, in which members avoid disagreement and weak decisions go unchallenged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-05", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -587,7 +587,7 @@
       answer: 2,
       wrong: { 0: "A logo builds team identity.", 1: "Social events build team solidarity." },
       why: "Members commit to goals they help to set. Clear objectives, involvement in setting them and feedback on results build commitment to shared objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-06", o: "d3d", type: "mr", marks: 1, diff: 2,
@@ -596,7 +596,7 @@
       answer: [1, 2],
       wrong: { 0: "Trust is judged rather than counted, so it is a qualitative sign." },
       why: "Quantitative indicators can be measured: absence rates and output against target are two examples.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-07", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 1,
       wrong: { 0: "Labour turnover is measured, so it is quantitative.", 2: "Targets missed can be counted, so this is quantitative.", 3: "Costs are measured in money, so this is quantitative." },
       why: "Blame between members is a matter of behaviour and attitude, judged rather than counted, so it is a qualitative sign of an ineffective team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-08", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -619,7 +619,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: such exercises are used to build trust and cooperation.", 1: "Statement 1 is also correct: good relationships and social events build loyalty and cohesion.", 3: "Both statements describe accepted ways of building a team." },
       why: "Solidarity is loyalty and cohesion, built through relationships, social contact and handling conflict well. Team-building activities aim to strengthen trust and cooperation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-09", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       answer: 1,
       wrong: { 0: "Conflict handled openly is a qualitative sign of an effective team.", 2: "Sharing ideas freely is a qualitative sign of an effective team.", 3: "Meeting deadlines within budget is a quantitative sign of an effective team." },
       why: "High absenteeism is a quantitative sign of an ineffective team, often pointing to low morale or poor working relationships.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-10", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -647,7 +647,7 @@
       answer: 2,
       wrong: { 0: "Brainstorming is a technique for producing ideas, not a failure of judgement.", 1: "Storming is open conflict, the opposite of the false agreement in groupthink.", 3: "Setting its own targets can build commitment; it is not groupthink." },
       why: "Groupthink is the loss of critical thinking in a very cohesive team: members suppress doubts and alternatives so as not to disturb agreement, and poor decisions go unchallenged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-11", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: [0, 3],
       wrong: { 1: "Social events build solidarity: loyalty and cohesion.", 2: "Agreeing targets builds commitment to shared objectives.", 4: "Feedback on results builds commitment to shared objectives." },
       why: "Team identity is a sense of belonging, built through symbols such as a name or logo and through a space the team can call its own.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-12", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: [1, 4],
       wrong: { 0: "Labour turnover is measured, so it is quantitative.", 2: "Costs against budget are measured, so this is quantitative.", 3: "Accidents can be counted, so this is quantitative." },
       why: "Qualitative signs are judged from behaviour and attitude: commitment to goals and open sharing of ideas show an effective team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-13", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Turnover is counted, so it is quantitative; morale is judged, so it is qualitative. Constructive conflict can test ideas. A logo builds identity; commitment to objectives comes from clear goals, involvement and feedback.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-14", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       cols: ["Team identity", "Team solidarity", "Shared objectives"],
       answer: [1, 0, 2, 2],
       why: "Dealing with conflict builds solidarity; badges and a team space build identity; clear, agreed objectives and feedback on results build commitment to shared objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-15", o: "d3d", type: "match", marks: 2, diff: 1,
@@ -719,7 +719,7 @@
       cols: ["Quantitative", "Qualitative"],
       answer: [0, 1, 0, 1],
       why: "Defect rates and days lost can be counted, so they are quantitative. Helpfulness and trust are judged from behaviour, so they are qualitative.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-16", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -733,7 +733,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests a lack of belonging; the team seems close-knit.", 1: "Forming teams are unsure and look to the leader; this team is settled.", 2: "The team has targets and meets them." },
       why: "Instant agreement, silence about concerns and a poor decision point to groupthink: a cohesive team so keen to agree that it stops testing ideas.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -747,8 +747,8 @@
           rows: ["Adaeze", "Bruno", "Chen", "Dilys"],
           cols: ["Coordinator", "Teamworker", "Plant", "Completer finisher"],
           answer: [2, 3, 0, 1],
-          why: "Adaeze generates original ideas but misses details: plant. Bruno is painstaking and meets deadlines: completer finisher. Chen clarifies goals and delegates: coordinator. Dilys is cooperative and averts friction: teamworker.",
-          rev: []
+          why: "Adaeze generates original ideas but misses details: plant. Bruno checks every detail and finishes on time: completer finisher. Chen clarifies goals and delegates: coordinator. Dilys keeps relations smooth: teamworker.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-2", type: "mc", marks: 2, diff: 2,
@@ -757,10 +757,10 @@
           answer: 1,
           wrong: { 0: "The team has moved past the polite, uncertain start.", 2: "Members have not yet agreed how they will work or who leads.", 3: "The team's energy is going into conflict, not the task." },
           why: "Open argument over leadership and aims is the mark of storming. The team must settle these issues before it can agree norms and perform.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d3-02", area: "d", o: ["d3a", "d3d"],
@@ -780,7 +780,7 @@
           answer: [0, 2],
           wrong: { 1: "Confusion over aims is judged from comments, so it is qualitative.", 3: "Blame is a matter of behaviour, so it is qualitative.", 4: "Drawing on several functions makes it multi-disciplinary; it is not a sign of ineffectiveness.", 5: "Withdrawal in meetings is judged, so it is qualitative." },
           why: "Quantitative signs can be counted or measured: labour turnover well above the company rate and missed milestones both show an ineffective team.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-2", type: "match", marks: 2, diff: 2,
@@ -794,10 +794,10 @@
           cols: ["Team identity", "Team solidarity", "Shared objectives"],
           answer: [2, 0, 1, 2],
           why: "Agreed targets and regular feedback on results build commitment to shared objectives. A name and room build identity. Handling conflict openly builds solidarity.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

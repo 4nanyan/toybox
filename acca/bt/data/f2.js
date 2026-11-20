@@ -127,7 +127,7 @@
         { h: "When the top is involved", t: "If directors or senior management may be implicated, go to the **audit committee** or **non-executive directors**, who are independent of management." },
         { h: "Take advice", t: "The **professional body's ethics helpline** gives confidential advice. Legal advice may also help before any outside report." },
         { h: "External reporting", t: "Report to an appropriate **regulator or authority** when internal routes fail or are compromised, when there is serious danger, or when the **law requires** it. Disclose only what is needed, to the right body." },
-        { h: "Whistleblowing", t: "**Whistleblowing** is disclosing wrongdoing to someone able to act. Many countries protect those who report in **good faith** through proper channels; details differ by country." },
+        { h: "Whistleblowing", t: "**Whistleblowing** is disclosing wrongdoing to someone able to act. Many countries protect those who report **honestly and reasonably** through proper channels; details differ by country." },
         { h: "Confidentiality and tipping off", t: "Confidential information may be disclosed with **consent**, when the **law requires** it, or under a **professional duty or right**. Never **tip off** a suspect, and never disclose for curiosity or gain." }
       ],
       visual: {
@@ -182,7 +182,7 @@
       answer: 1,
       wrong: { 0: "A rules-based code lists specific required and forbidden actions.", 2: "A code written into law is legislation, not the approach described." },
       why: "A principles-based code states broad principles and a framework for applying them, leaving members to judge each situation rather than follow a detailed list.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-02", o: "f2a", type: "mc", marks: 1, diff: 1,
@@ -191,7 +191,7 @@
       answer: 1,
       wrong: { 0: "No list of rules can foresee every case; new situations arise that no rule covers." },
       why: "A key weakness of a rules-based code is that it cannot cover every situation, which is why accountancy codes are mainly principles-based.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-03", o: "f2a", type: "mc", marks: 1, diff: 2,
@@ -200,7 +200,7 @@
       answer: 2,
       wrong: { 0: "Identifying a threat does not itself call for an external report.", 1: "Telling the client is not a step of the framework and may not deal with the threat." },
       why: "The conceptual framework runs: identify threats, evaluate their significance, then respond with safeguards or by declining or ending the work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-04", o: "f2a", type: "mr", marks: 1, diff: 2,
@@ -213,7 +213,7 @@
       answer: [0, 2],
       wrong: { 1: "Easy checking is an advantage of a rules-based code." },
       why: "Principles apply to any situation and focus on the spirit of the code, so there are fewer loopholes. A list of rules is easier to check, which is the rules-based strength.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-05", o: "f2a", type: "match", marks: 1, diff: 1,
@@ -222,7 +222,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "A rules-based approach sets out specific dos and don'ts, so compliance is easy to check. Reliance on judgement is the mark of a principles-based approach.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-06", o: "f2a", type: "mc", marks: 1, diff: 1,
@@ -231,7 +231,7 @@
       answer: 1,
       wrong: { 0: "General meetings deal with the body's governance, not members' competence.", 2: "Reviewing clients is not how members maintain their own competence." },
       why: "Continuing professional development (CPD) is the ongoing learning a professional body requires so that members stay competent throughout their careers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-07", o: "f2a", type: "mc", marks: 1, diff: 1,
@@ -240,7 +240,7 @@
       answer: 2,
       wrong: { 0: "A reprimand is the mildest formal sanction.", 1: "A fine is serious but less so than removal from the body." },
       why: "Sanctions range from a reprimand, through fines, conditions and suspension, to exclusion from membership, which ends the person's status as a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-08", o: "f2a", type: "mc", marks: 1, diff: 2,
@@ -249,7 +249,7 @@
       answer: 1,
       wrong: { 0: "Oversight is not about fees.", 2: "Oversight checks how the code is enforced; it does not replace it." },
       why: "Independent oversight checks that self-regulation serves the public, not only the profession, for example by monitoring standards and discipline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-09", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -263,7 +263,7 @@
       answer: 3,
       wrong: { 0: "This describes a principles-based approach.", 1: "Both approaches give members guidance; neither leaves ethics wholly to the individual.", 2: "Neither approach makes managers' instructions the test of what is ethical." },
       why: "A rules-based approach states specific actions that are required or forbidden, so compliance can be checked against the list.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-10", o: "f2a", type: "mr", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       answer: [1, 3],
       wrong: { 0: "Laws are passed by legislatures, not professional bodies.", 2: "Tax rates are set by government.", 4: "Criminal prosecution is for the state; a body runs its own disciplinary process." },
       why: "A professional body controls entry through exams and admission, sets the code and CPD requirements, and investigates and disciplines members who breach its code.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-11", o: "f2a", type: "match", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A principles-based code relies on judgement and on the spirit of the code. The lack of a specific rule never makes an action acceptable, and such codes include a framework and guidance for applying the principles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-12", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -301,7 +301,7 @@
       answer: 0,
       wrong: { 1: "Prison sentences are imposed only by criminal courts.", 2: "Statement 2 is wrong: a body has no power to imprison.", 3: "Statement 1 is right: withdrawing a practising certificate is a recognised sanction." },
       why: "Professional bodies discipline members with reprimands, fines, conditions, suspension, withdrawal of practising rights and exclusion. Imprisonment is a criminal penalty that only a court can impose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-13", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 2,
       wrong: { 0: "Inspecting audit quality is a common oversight role.", 1: "Regulators often set or approve standards for the public good.", 3: "Checking that bodies enforce their codes is a core oversight role." },
       why: "Independent oversight exists to protect the public interest. Promoting firms' commercial interests would conflict with that aim; it is closer to the role of a trade association.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-14", o: "f2a", type: "mc", marks: 2, diff: 3,
@@ -329,7 +329,7 @@
       answer: 3,
       wrong: { 0: "Under a principles-based code a missing rule does not make an action acceptable.", 1: "Trivial gifts may be acceptable; the code asks for judgement, not a blanket ban.", 2: "The client's written confirmation does not remove a threat to her objectivity." },
       why: "A principles-based code applies to every situation. Selma must identify the threat (self-interest or familiarity), evaluate its significance and respond, for example by declining.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-15", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: 2,
       wrong: { 0: "A hearing cannot come before the facts are investigated.", 1: "An appeal follows a decision, so it cannot come before the hearing.", 3: "The investigation must come before the hearing, and an appeal comes last." },
       why: "A complaint is first assessed, then investigated; if there is a case to answer it goes to a disciplinary hearing, and the member may appeal against the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f2c: what makes a profession and the accountant's part in ethical behaviour
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "Trading rules apply to any business, not only professions.", 1: "Clients do not define a profession." },
       why: "A profession is built on a recognised, systematic body of knowledge and skill, tested at entry and kept up to date through CPD.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-02", o: "f2c", type: "mc", marks: 1, diff: 1,
@@ -362,8 +362,8 @@
       options: ["client's interest", "public interest", "firm's interest"],
       answer: 1,
       wrong: { 0: "The client's interest is narrower than the definition given.", 2: "The firm's interest is narrower still." },
-      why: "The public interest is the collective well-being of the community of people and institutions that rely on professional accountants' work.",
-      rev: []
+      why: "The public interest means the good of everyone who depends on accountants' work, such as investors, lenders, staff, government and the wider public, not just the paying client.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-03", o: "f2c", type: "mc", marks: 1, diff: 1,
@@ -372,7 +372,7 @@
       answer: 1,
       wrong: { 0: "Entry to a profession is restricted to those who pass its exams and gain the required experience." },
       why: "A feature of a profession is restricted entry: members qualify through examinations and practical experience before they are admitted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-04", o: "f2c", type: "mc", marks: 1, diff: 1,
@@ -381,7 +381,7 @@
       answer: 0,
       wrong: { 1: "Nothing about a profession guarantees profits.", 2: "Standards are set by the profession's body, not by each member alone." },
       why: "Members of a profession are bound by a code of ethics that their professional body sets and enforces.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-05", o: "f2c", type: "mr", marks: 1, diff: 1,
@@ -394,7 +394,7 @@
       answer: [1, 2],
       wrong: { 0: "Professionals are subject to the law like everyone else, and their code adds duties on top." },
       why: "Professions restrict entry to the qualified and require members to keep up their competence through CPD. They do not stand above the law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-06", o: "f2c", type: "match", marks: 1, diff: 1,
@@ -403,7 +403,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1],
       why: "Accountants model good conduct and challenge what looks wrong. Following any instruction regardless of its ethics would breach integrity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-07", o: "f2c", type: "mc", marks: 1, diff: 2,
@@ -412,7 +412,7 @@
       answer: 2,
       wrong: { 0: "Competence is having and using the knowledge and skill needed.", 1: "Courtesy is politeness, not a way of weighing evidence." },
       why: "Professional scepticism is a questioning mind, alert to signs of error or fraud, and a critical assessment of evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-08", o: "f2c", type: "mc", marks: 1, diff: 2,
@@ -421,7 +421,7 @@
       answer: 1,
       wrong: { 0: "The law sets a minimum; some legal actions are still unethical.", 2: "Ethics often asks more than the law requires." },
       why: "Law sets minimum standards that society enforces. Ethics, and a professional code, can demand more, so acting legally does not prove acting ethically.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-09", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
       answer: 2,
       wrong: { 0: "Callum is responsible for his own integrity; an instruction does not excuse misstating accounts.", 1: "A private note does not stop him being associated with misleading figures.", 3: "Deliberately misstating figures breaches integrity whatever the amount." },
       why: "Integrity means not being associated with misleading information. Callum should decline and raise the matter through proper routes, giving reliable information and setting an example.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-10", o: "f2c", type: "mr", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       answer: [0, 3],
       wrong: { 1: "Fees are not the reason for the public-interest duty.", 2: "Clients may sometimes want the opposite; the duty exists regardless.", 4: "Law still applies; the public-interest duty adds to it." },
       why: "Many people beyond the client rely on accountants' work, and the profession's status rests on that trust. Hence the duty to act in the public interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-11", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Professions self-regulate through their bodies and require CPD. Duties extend to the public interest, and members who breach the code can be disciplined or excluded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-12", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -473,7 +473,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: scepticism does not assume dishonesty.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: scepticism is expected of professional accountants." },
       why: "Professional scepticism is a questioning mind and critical assessment of evidence. It means staying alert to error or fraud, not presuming that anyone is dishonest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-13", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -487,7 +487,7 @@
       answer: 2,
       wrong: { 0: "A systematic body of knowledge is a defining feature.", 1: "Serving the public interest is a defining feature.", 3: "Restricted entry through exams and experience is a defining feature." },
       why: "Professions are marked by expert knowledge, qualified entry, a code of ethics, self-regulation and a public-interest duty. Maximising members' earnings is not among them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-14", o: "f2c", type: "mc", marks: 2, diff: 3,
@@ -496,7 +496,7 @@
       answer: 3,
       wrong: { 0: "No private information is being disclosed.", 2: "Ingrid has the skill to prepare the forecast; the issue is honesty, not skill.", 1: "Courtesy is not one of the fundamental principles." },
       why: "Integrity requires accountants to be straightforward and honest and not to be associated with information they know is misleading, such as a forecast that leaves out a known loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-15", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -510,7 +510,7 @@
       answer: 3,
       wrong: { 0: "CPD is required whether or not she changes job.", 1: "Each member is personally responsible for keeping competent.", 2: "Professions use CPD, not repeated entry exams, to keep members competent." },
       why: "Lifelong learning is a feature of a profession: members must keep their knowledge and skills up to date through continuing professional development for as long as they remain members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f2e: when and to whom to report illegal or unethical conduct
@@ -521,7 +521,7 @@
       answer: 1,
       wrong: { 0: "Tipping off is warning a suspect, the opposite of reporting properly.", 2: "Insider dealing is trading on unpublished price-sensitive information." },
       why: "Whistleblowing is disclosing wrongdoing, such as fraud or danger to people, to a person or body that can act on it, internally or externally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-02", o: "f2e", type: "mc", marks: 1, diff: 1,
@@ -530,7 +530,7 @@
       answer: 2,
       wrong: { 0: "The media is rarely an appropriate route, and never the first.", 1: "Confronting the suspect may tip them off." },
       why: "A concern should rest on evidence. Checking the facts as far as is proper, and keeping notes of what was found, comes before raising the matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-03", o: "f2e", type: "mc", marks: 1, diff: 2,
@@ -539,7 +539,7 @@
       answer: 1,
       wrong: { 0: "Warning a suspect is tipping off: it may let them hide evidence, and in many countries it is an offence." },
       why: "Suspicions should be reported through the proper channel without telling the suspect. Tipping off can destroy an investigation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-04", o: "f2e", type: "mc", marks: 1, diff: 2,
@@ -548,7 +548,7 @@
       answer: 0,
       wrong: { 1: "Telling those involved may tip them off.", 2: "Competitors have no role in dealing with internal wrongdoing." },
       why: "The audit committee is made up of independent non-executive directors, so it is the right internal body when management may be involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-05", o: "f2e", type: "mr", marks: 1, diff: 1,
@@ -557,7 +557,7 @@
       answer: [0, 2],
       wrong: { 1: "A request from the media is not a reason to disclose." },
       why: "Confidential information may be disclosed with consent, when the law requires it, or under a professional duty or right. Curiosity or a media request is not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-06", o: "f2e", type: "match", marks: 1, diff: 2,
@@ -566,25 +566,25 @@
       cols: ["Professional body's ethics helpline", "External regulator or authority", "Line manager"],
       answer: [0, 1, 2],
       why: "Helplines give confidential advice; external authorities are for when internal routes fail; a first concern normally goes to the line manager, unless the manager is involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-07", o: "f2e", type: "mc", marks: 1, diff: 1,
       stem: "Many countries give legal protection to employees who report wrongdoing in ________.\nWhich words correctly complete this sentence?",
-      options: ["return for payment", "order to harm a rival", "good faith"],
+      options: ["order to harm a rival", "public, before any internal report", "the honest belief that it is true"],
       answer: 2,
-      wrong: { 0: "Reporting for payment suggests personal gain, not good faith.", 1: "Reporting out of spite is the opposite of good faith." },
-      why: "Whistleblowing protection generally covers honest disclosures made in good faith through proper channels. Details differ by country.",
-      rev: []
+      wrong: { 0: "Reporting out of spite is not what the protection is for.", 1: "Protection usually expects proper channels first, not going public straight away." },
+      why: "Whistleblowing protection generally covers honest, reasonable disclosures through proper channels. The details differ by country.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-08", o: "f2e", type: "mc", marks: 1, diff: 1,
       stem: "Why should an accountant keep notes when raising an ethical concern?",
       options: ["To sell the story to the press later", "To record what was found and done", "To avoid having to report it"],
       answer: 1,
-      wrong: { 0: "Selling information would breach confidentiality and good faith.", 2: "Notes support a report; they do not replace it." },
+      wrong: { 0: "Selling information would breach confidentiality.", 2: "Notes support a report; they do not replace it." },
       why: "Notes of the facts, dates and whom was told support the concern, show the accountant acted properly and help anyone who investigates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-09", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
       answer: 3,
       wrong: { 0: "Internal routes normally come first unless they are compromised or the law requires otherwise.", 1: "Asking the manager risks tipping off the person involved.", 2: "A possible conflict of interest must be raised, not ignored." },
       why: "Concerns go internally first. As the line manager is involved, Aleksander should go one level higher, to a senior manager or the compliance officer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-10", o: "f2e", type: "mr", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: [1, 3],
       wrong: { 0: "Telling the suspect may tip them off.", 2: "This breaches confidentiality.", 4: "Resigning silently leaves the wrongdoing unreported." },
       why: "Internal procedures are the proper first route, and the professional body's helpline gives confidential advice on what to do next.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-11", o: "f2e", type: "match", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Concerns go internally first, but an external report may be right when internal routes are compromised. Only what is needed should go to those able to act, and a legal duty to report can override confidentiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-12", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: confidential information must never be used for personal advantage.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: the duty continues after employment ends." },
       why: "The duty of confidentiality does not end with the job, and confidential information must never be used for personal gain, then or later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-13", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       answer: 0,
       wrong: { 1: "Checking and recording facts is the proper first step.", 2: "The audit committee is independent of management, so it is the right internal route.", 3: "The helpline gives confidential advice and is always appropriate." },
       why: "Asking the suspected director first risks tipping them off, allowing evidence to be hidden. The concern should go around anyone involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-14", o: "f2e", type: "mc", marks: 2, diff: 3,
@@ -664,7 +664,7 @@
       answer: 3,
       wrong: { 0: "When internal routes fail and people are at risk, the matter should be taken further.", 1: "Public posting is not a proper channel and discloses more than needed.", 2: "A competitor has no power to act and is not a proper recipient." },
       why: "Internal routes have failed and there is serious danger to people, so an external report to the appropriate authority is justified, disclosing only what it needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-15", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -678,7 +678,7 @@
       answer: 2,
       wrong: { 0: "The designer has an interest in the scheme and cannot give independent advice.", 1: "A formal external report is premature before she has advice and has tried internal routes.", 3: "The auditor is outside the company and not there to advise her on her own dilemma." },
       why: "Professional bodies run confidential ethics helplines to advise members on dilemmas before they act, so Delphine can decide on the right route.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -698,7 +698,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "A principles-based code covers conduct without a specific rule, and exclusion is the most severe sanction. CPD is a membership requirement the Institute enforces, and its disciplinary process does not depend on a criminal conviction.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-01-2", type: "mr", marks: 2, diff: 2,
@@ -714,10 +714,10 @@
           answer: [1, 3],
           wrong: { 0: "Professionals also owe a duty to the public interest, including lenders who rely on their work.", 2: "Professional bodies discipline members for misconduct without a criminal conviction.", 4: "No profession guarantees users against loss.", 5: "Ethics, especially under a principles-based code, go beyond explicit rules and the law." },
           why: "The case shows a binding code of ethics and self-regulation: the Institute investigates, holds hearings and disciplines members who breach its code.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f2-02", area: "f", o: ["f2c", "f2e"],
@@ -735,7 +735,7 @@
           cols: ["Appropriate", "Not appropriate"],
           answer: [0, 1, 0, 1],
           why: "Priya should keep a record and use the whistleblowing route to the independent audit committee. Asking Gareth risks tipping him off, and telling a journalist breaches confidentiality and skips proper channels.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-02-2", type: "mr", marks: 2, diff: 3,
@@ -750,10 +750,10 @@
           answer: [1, 3],
           wrong: { 0: "Students of a professional body are bound by its code, as members are.", 2: "Confidentiality does not stop her reporting wrongdoing through proper internal channels.", 4: "Customers are not a proper channel and cannot act on internal fraud." },
           why: "The professional body's helpline gives confidential advice. If internal routes, including the audit committee, fail, a report to an appropriate external authority may be justified.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
