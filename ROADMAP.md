@@ -614,6 +614,15 @@ earned); (5) the app's daily-goal chime is the same rising run as this page's re
 celebration at a time (the end of a list stays silent while the chime is due or sounding; an answer that also
 learns an outcome keeps its own sound and the goal card comes without its chime). Levels now, phone figure: moves
 -33 to -28 LUFS, the example's answer -26, a miss -27, a right answer -23 to -21, rewards -19 to -16.
+The tab bar in mid-screen (owner's iPhone, home-screen app, 2026-11-20): after scrolling and moving between pages
+the bar rode up with the page and the cover of the status bar was gone, so everything `position: fixed` had come
+loose from the screen. Nothing in the pages moves it (no transform on any ancestor); it fits a known iOS 26 fault
+(the visual viewport's offset is not put back after the keyboard goes: Apple Developer Forums thread 800125, WebKit
+bug 297779). Not reproduced here (Chromium only). Two measures: shared/app.js `bindPin` moves the bar and the cover
+by `visualViewport.offsetTop` whenever that stays above 0 with no zoom and nothing being typed (it sets nothing
+while all is well); and the ACCA number field gives up its focus before it is switched off or its page is drawn
+again, and a screen that does not scroll is put back at the top once its keyboard has gone. If it shows again: the
+iOS version and what was done just before (a number typed, a swipe back, a pull to refresh) are what is needed.
 Look (design pass, 2026-11-20; the short-video caption style tried that day was taken out again: the owner found it
 reads as news, not as this app). One language on every ACCA screen: white cards on the page's warm ground, the
 course blue as the only accent, green and red for right and wrong only. A lesson's first card is the outcome in a

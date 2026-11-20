@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.14">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.14">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.15">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.15">
 </head>
 <body>
   <header class="bar">
@@ -26,11 +26,11 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.14"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.14"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.15"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.15"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.14"></script>
-  <script src="../../../shared/app.js?v=2026-11-20.15"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.15"></script>
+  <script src="../../../shared/app.js?v=2026-11-20.16"></script>
   <script>
   (() => {
     'use strict';
@@ -54,6 +54,13 @@
     A.bank('../data/').then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = empty('warn', 'The questions could not be loaded', 'Check the connection and reload the page.', '<button type="button" class="btn-solid" onclick="location.reload()">Reload</button>'); });
 
     const fit = on => document.body.classList.toggle('fit', on);
+    // A screen that does not scroll (a question, a lesson) can be left shifted up by iOS after the keyboard has
+    // gone: once nothing is being typed any more, and the keyboard has had its slide (0.25 s in UIKit), it is put
+    // back at the top
+    document.addEventListener('focusout', () => setTimeout(() => {
+      const a = document.activeElement;
+      if (document.body.classList.contains('fit') && !(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) window.scrollTo(0, 0);
+    }, 350));
     // Small pictures (16 or 24 px, stroke)
     const svg = (d, w) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
     const PIC = { tick: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', cross: '<path d="M7 7l10 10M17 7L7 17"/>', go: '<path d="M5 12h14M13 6l6 6-6 6"/>', chev: '<path d="m9 5 7 7-7 7"/>',

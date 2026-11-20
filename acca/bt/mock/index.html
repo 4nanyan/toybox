@@ -12,7 +12,7 @@
   <link rel="preload" href="../../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.14">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.15">
 </head>
 <body>
   <header class="bar">
@@ -23,8 +23,8 @@
   </header>
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
-  <script src="../../shared/engine.js?v=2026-11-20.14"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.14"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.15"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.15"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
   <script>
   (() => {
@@ -99,8 +99,11 @@
     }
     const isDone = i => { const it = paper.items[i], r = run.resps[i]; return it.section === 'A' ? !E.blank(it.q, r) : Array.isArray(r) && it.m.items.every((q, k) => !E.blank(q, r[k])); };
     let shown = -1;
+    // (a field being typed in gives its focus up before the page under it is drawn again: see engine.js)
+    const blurNow = () => { const a = document.activeElement; if (a && a !== document.body && a.blur) a.blur(); };
     function show(i) {
       if (!run) return;
+      blurNow();
       // (a soft note for each question turned to, a click for a flag)
       if (shown >= 0 && i !== shown) A.sound.page();
       shown = i;
@@ -147,6 +150,7 @@
 
     function submit(timeUp) {
       if (!run) return;
+      blurNow();
       clearInterval(tick); timeEl.hidden = true;
       const X = b.BT.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
       const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
