@@ -295,7 +295,7 @@
       answer: 1,
       wrong: { 0: "A policy is the rule or principle (for example, pay suppliers within 30 days); the steps that carry it out are a procedure.", 2: "Standards, such as accounting standards, are set outside the organisation and govern reporting, not internal steps." },
       why: "A procedure sets out how a task is done, step by step, so that the organisation's policies are followed and controls are applied at each stage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 1, diff: 1,
@@ -304,7 +304,7 @@
       answer: 0,
       wrong: { 1: "The financial controller runs the accounts under the finance director and is not usually a board member.", 2: "Internal audit reviews the function independently; it does not lead it." },
       why: "The finance director (or chief financial officer) is the board member responsible for accounting, finance and treasury; the financial controller and treasurer report to that person.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "mr", marks: 1, diff: 1,
@@ -313,7 +313,7 @@
       answer: [0, 1],
       wrong: { 2: "Recruiting staff is the work of human resources, with the sales manager, not of accounting." },
       why: "Accounting supports sales by checking that new customers can pay, setting credit limits, invoicing and collecting what customers owe.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "mc", marks: 1, diff: 1,
@@ -322,7 +322,7 @@
       answer: 1,
       wrong: { 0: "Recording is only one part: accounting also sets policies and procedures, builds controls, plans, measures performance and informs decisions." },
       why: "Besides recording, the accounting function proposes financial policies, writes procedures with controls, produces budgets and performance reports and gives information for decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "match", marks: 1, diff: 1,
@@ -331,7 +331,7 @@
       cols: ["Human resources", "Production", "Marketing"],
       answer: [0, 1, 2],
       why: "Payroll uses HR's records of staff and pay; costing batches helps production control its costs; analysing campaign profit helps marketing judge its spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "mc", marks: 1, diff: 2,
@@ -340,7 +340,7 @@
       answer: 2,
       wrong: { 0: "Recruitment is the work of human resources.", 1: "Compliance means meeting legal and regulatory duties, such as keeping records and filing tax returns." },
       why: "Budgets, variance reports and key performance indicators measure performance against targets so that managers can see where to act.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 3,
       wrong: { 0: "A year-end check finds problems after the money has gone and is not a control inside the purchasing process.", 1: "Moving staff changes the structure but adds no approval or checking step.", 2: "Paying less often harms supplier relations and still does not stop an invoice being paid twice." },
       why: "Authorisation limits stop unapproved buying, and matching each invoice to an approved order before payment stops duplicates. Accounting contributes by setting policy and building controls into the procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Accounting keeps records, files returns and prepares compliant statements, informs decisions and protects assets with controls. It proposes and monitors financial policies, but the board approves them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "mr", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: [0, 1],
       wrong: { 2: "A sales target measures performance; it does not protect cash.", 3: "A marketing budget plans spending but does not protect the cash held.", 4: "Bonuses motivate staff; they are not a control over cash." },
       why: "Bank reconciliations detect missing or wrongly recorded cash, and segregation of duties means one person cannot both take cash and hide it in the records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: that is what a procedure is.", 1: "Statement 1 is also correct: that is what a policy is.", 3: "Both statements correctly describe policies and procedures." },
       why: "Policies state what the organisation intends and the rules it follows, such as credit terms. Procedures state how those rules are carried out in practice, with controls at each step.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 2,
       wrong: { 0: "Variance reports are a main way accounting measures performance.", 1: "Accountants help choose and report key performance indicators.", 3: "Product profitability analysis tells managers where performance is strong or weak." },
       why: "Accounting measures and reports performance through budgets, variances, KPIs and profitability analysis. Designing advertising is marketing's work, though accounting may report on what campaigns cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: 0,
       wrong: { 1: "Segregation of duties splits tasks between people as a control; it is not about advising managers.", 2: "Financial reporting produces statements for external users, not advice in planning meetings." },
       why: "Business partnering means accountants work alongside managers in other functions, bringing financial information into their plans and decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "mc", marks: 2, diff: 3,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 1: "Accurate recording is needed, but on its own it does nothing to improve the clinic's performance.", 2: "Cutting the budget without finding the cause may harm patient care and does not fix the problem.", 3: "Tax treatment does not explain or reduce the clinic's high costs." },
       why: "Performance improves when accounting turns figures into information managers can act on: finding the cause of the gap with the manager and agreeing actions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       cols: ["Sales", "Purchasing", "Payroll", "Inventory"],
       answer: [2, 0, 3, 1],
       why: "Overtime approval controls payroll costs; credit limits control sales on credit; count rules make inventory records reliable; order limits control what is bought and who may commit the business to spend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mr", marks: 1, diff: 2,
@@ -447,7 +447,7 @@
       answer: [0, 1],
       wrong: { 2: "A sales target is a performance aim set by management, not a legal duty." },
       why: "Law requires businesses to keep adequate records and to file tax returns on time. The accounting function keeps the records and prepares the returns.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2b: financial accounting: recording, coding, processing and financial statements
@@ -458,7 +458,7 @@
       answer: 0,
       wrong: { 1: "The trial balance lists ledger balances after posting, so it comes later.", 2: "Financial statements are prepared from the ledgers at the end of the process." },
       why: "Day books, the cash book, the petty cash book and the journal are the books of prime entry: the first record of each transaction, from which totals are posted to the ledgers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 1, diff: 1,
@@ -467,7 +467,7 @@
       answer: 2,
       wrong: { 0: "A purchase order is issued by a buyer to order goods.", 1: "A delivery note goes with goods sent and records what was delivered, not a reduction in the debt." },
       why: "A credit note cancels all or part of an invoice, for example for returned or faulty goods, so the customer owes less.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["Sales day book", "Purchase day book", "Cash book", "Journal"],
       answer: [2, 3, 0, 1],
       why: "Bank receipts and payments go in the cash book; credit sales in the sales day book; credit purchases in the purchase day book; anything else, such as corrections, in the journal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "mr", marks: 1, diff: 2,
@@ -485,7 +485,7 @@
       answer: [0, 1],
       wrong: { 2: "Coding does not correct a wrong document; a wrong code adds an error of its own." },
       why: "Codes from a chart of accounts make sure the same kind of item always goes to the same place and let totals be analysed quickly by account, department or product.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 1, diff: 2,
@@ -494,7 +494,7 @@
       answer: 1,
       wrong: { 0: "Some errors leave the totals equal, such as a transaction left out completely or posted to the wrong account of the same type." },
       why: "A trial balance only checks that debits equal credits. Errors of omission, commission, principle and compensating errors do not stop it balancing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 3,
       wrong: { 0: "If nothing is recorded, neither debit nor credit is posted, so the totals still agree.", 1: "The debit and credit are both posted, just to the wrong personal account, so the totals agree.", 2: "Debit and credit are equal, though wrong, so the totals still agree." },
       why: "The trial balance fails to balance only when debits and credits posted differ, as with a one-sided entry. Errors that affect both sides equally are not revealed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 1, diff: 1,
@@ -517,7 +517,7 @@
       answer: 2,
       wrong: { 0: "The statement of profit or loss shows income and expenses for the year, not assets and liabilities.", 1: "The statement of cash flows shows cash in and out over the year." },
       why: "The statement of financial position is a snapshot at one date of what the company owns (assets), owes (liabilities) and the owners' interest (equity).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Financial accounts are prepared for external users, are required by law for companies, follow formats set by law and accounting standards, and mainly report past results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
       answer: 0,
       wrong: { 1: "Codes are for Pargeter's own records; payment timing follows its terms with the supplier.", 2: "Delivery is proved by matching the invoice to a goods received note, not by coding.", 3: "Sales tax is shown on the invoice; codes classify the cost." },
       why: "The account code classifies the type of expense; the cost centre code records which department incurred it. Together they let costs be analysed by type and by department.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: [0, 2],
       wrong: { 1: "Variance reports are management accounting information for internal managers.", 3: "Unit costs are produced by management accounting for pricing and control.", 4: "A cash budget is an internal planning document." },
       why: "The statement of profit or loss and the statement of cash flows are part of the annual financial statements prepared for shareholders and other external users.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -569,7 +569,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: the payables ledger holds suppliers' accounts; customers are in the receivables ledger.", 3: "Statement 2 is correct: that is what a bank reconciliation does." },
       why: "Customers' balances are kept in the receivables ledger and suppliers' in the payables ledger. A bank reconciliation explains differences between the cash book and the bank statement, such as uncleared cheques.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 1, diff: 1,
@@ -578,7 +578,7 @@
       answer: 0,
       wrong: { 1: "The journal records items that fit no other book, such as corrections.", 2: "The sales day book lists credit sales invoices, not money received." },
       why: "The cash book records all receipts into and payments out of the bank account, as well as cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
       answer: 0,
       wrong: { 1: "The two entries go to different accounts, one debit and one credit.", 2: "Double entry is about accounts, not people; using two people is segregation of duties.", 3: "The bank statement is prepared by the bank, not part of the business's own double entry." },
       why: "Every transaction has two sides, so it is entered as a debit in one account and an equal credit in another. This keeps total debits equal to total credits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 1, diff: 2,
@@ -601,7 +601,7 @@
       answer: 2,
       wrong: { 0: "The cash balance appears in the statement of financial position; cash movements are in the statement of cash flows.", 1: "Financial position, at a date, is shown by the statement of financial position." },
       why: "The statement of profit or loss sets income against expenses for the period to show the profit or loss made: the company's financial performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "mr", marks: 1, diff: 1,
@@ -610,7 +610,7 @@
       answer: [0, 2],
       wrong: { 1: "A trial balance is drawn up from the ledgers; it is not evidence of a transaction." },
       why: "Source documents are the evidence of transactions from which they are recorded, such as invoices, credit notes and receipts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-16", o: "c2b", type: "match", marks: 1, diff: 2,
@@ -619,7 +619,7 @@
       cols: ["An account for each credit customer", "An account for each type of income, expense, asset and liability", "An account for each credit supplier"],
       answer: [0, 1],
       why: "The receivables ledger keeps each credit customer's balance; the general ledger holds the accounts from which the trial balance and financial statements are drawn. Suppliers are in the payables ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2c: management accounting: costing, information for decisions, budgets and budgetary control
@@ -630,7 +630,7 @@
       answer: 0,
       wrong: { 1: "Shareholders and lenders rely mainly on the published financial statements.", 2: "The tax authority receives tax returns based on the financial accounts." },
       why: "Management accounting serves internal users: it helps managers plan, control and make decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       cols: ["Direct cost", "Indirect cost"],
       answer: [0, 1, 0, 1],
       why: "Timber and joiners' wages can be traced to each table, so they are direct. Cleaning and rent benefit all production and cannot be traced to one table, so they are overheads.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 1, diff: 1,
@@ -648,7 +648,7 @@
       answer: 1,
       wrong: { 0: "No law requires management accounts; they are prepared by choice in whatever form suits managers." },
       why: "Management accounting is internal and optional, so its content, format and frequency are chosen to meet managers' needs, unlike the statutory financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -657,7 +657,7 @@
       answer: 3,
       wrong: { 0: "This compares actual cost with the original budget of $2,000, ignoring the extra loads.", 1: "$500 is the change in budgeted cost caused by the extra 500 loads, not a variance against actual.", 2: "The size is right but actual cost is below the flexed budget, so the variance is favourable." },
       why: "Flexed budget: 2,500 loads x $1 = $2,500. Actual cost $2,300 is $200 less, so the variance is $200 favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "mr", marks: 1, diff: 2,
@@ -666,7 +666,7 @@
       answer: [0, 1],
       wrong: { 2: "There is no general legal duty to publish budgets; they are internal plans." },
       why: "Budgets make managers plan ahead, coordinate departments, communicate targets, authorise spending and provide a yardstick for control and motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 1, diff: 1,
@@ -675,7 +675,7 @@
       answer: 0,
       wrong: { 1: "A favourable variance is one where the actual result is better than budget.", 2: "Flexing restates a budget at actual activity; it does not describe a variance." },
       why: "Adverse variances (costs above budget, or revenue below it) reduce profit compared with the plan; favourable ones increase it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       cols: ["Cost centre", "Profit centre", "Investment centre"],
       answer: [0, 1, 2, 1],
       why: "A cost centre manager controls costs only; a profit centre manager controls costs and revenues; an investment centre manager also controls the capital invested, so is judged on return on that capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -703,7 +703,7 @@
       answer: 2,
       wrong: { 0: "The machine has already been paid for: a sunk cost that the decision cannot change.", 1: "Depreciation spreads a past cost; it is not a future cash flow caused by the order.", 3: "The labour is paid whether or not the order is taken, so its cost does not change." },
       why: "Relevant costs are future cash flows that change because of the decision. Only the $3,000 of new materials will be spent because the order is accepted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: [0, 2],
       wrong: { 1: "Accounting standards govern financial statements; management accounts can use any basis.", 3: "Shareholders are the main users of financial accounts.", 4: "The statutory audit covers financial statements, not internal management reports." },
       why: "Management accounting looks ahead as well as back and is produced when managers need it (weekly, monthly or for one decision). Standards, audit and shareholders belong to financial accounting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: an adverse variance may come from causes outside the manager's control or from a poor budget.", 3: "Statement 1 is correct: it describes budgetary control." },
       why: "Budgetary control is a feedback loop: compare, investigate, act. A variance is a signal to investigate, not proof of poor performance; prices, volume or an unrealistic budget may explain it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "mc", marks: 1, diff: 1,
@@ -736,7 +736,7 @@
       answer: 1,
       wrong: { 0: "Insurance is paid for a period whatever the distance driven, so it is fixed.", 2: "Office rent stays the same however many journeys are made, so it is fixed." },
       why: "Fuel used rises and falls with the number of miles driven, so total fuel cost varies with activity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "Make-or-buy is a classic relevant cost decision.", 1: "Special orders are judged by comparing extra revenue with the extra costs.", 3: "Closing a product line needs the costs and revenues that would actually be lost or saved." },
       why: "Relevant costing compares the future cash flows of financial choices. Choosing between candidates turns on skills and fit, judged by the recruiting manager and HR.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 1, diff: 2,
@@ -759,7 +759,7 @@
       answer: 1,
       wrong: { 0: "Relevant costs are future costs that change with the decision, the opposite of this.", 2: "A variable cost changes with activity; this cost has already been paid." },
       why: "Sunk costs are past costs. Because they will not change whatever is decided, they are ignored when making decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Flexing adjusts a budget to actual activity; comparing results with plan and acting on the difference is feedback control; a budget is a money plan for a future period. Budgets can be revised when conditions change, for example as rolling budgets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 1, diff: 1,
@@ -782,7 +782,7 @@
       answer: 2,
       wrong: { 0: "Treasury manages cash, funding and financial risk.", 1: "Financial accounting records transactions and prepares statements for external users." },
       why: "Costing products and services is a core management accounting task: it supports pricing, control and decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-16", o: "c2c", type: "mr", marks: 1, diff: 2,
@@ -791,7 +791,7 @@
       answer: [0, 2],
       wrong: { 1: "Flour used rises with the number of loaves, so it is a variable cost." },
       why: "Rent and a manager's salary stay the same in total over a range of output, so they are fixed; materials such as flour vary with output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2d: finance and treasury: tax, finance, working capital, treasury and risk
@@ -802,7 +802,7 @@
       answer: 0,
       wrong: { 1: "Profitability is how much profit is earned; a profitable business can still lack cash.", 2: "Gearing is the mix of debt and equity in the organisation's finance." },
       why: "Liquidity is the ability to meet debts when due. Treasury manages it through cash budgets, borrowing facilities and control of working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-02", o: "c2d", type: "mr", marks: 1, diff: 1,
@@ -811,7 +811,7 @@
       answer: [0, 1],
       wrong: { 2: "Delaying payments gives only short-term cash and harms supplier relations; it is not long-term finance." },
       why: "Long-term finance funds growth and non-current assets: equity (new shares, retained profits) and long-term debt such as loans and bonds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "mc", marks: 1, diff: 2,
@@ -820,7 +820,7 @@
       answer: 1,
       wrong: { 0: "Reducing tax within the law is avoidance; evasion is illegal, such as hiding income." },
       why: "Tax avoidance uses the law to reduce tax and is legal. Tax evasion is paying less than is due by illegal means, such as concealing income or inventing expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-04", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
       cols: ["Currency risk", "Interest rate risk", "Credit risk", "Liquidity risk"],
       answer: [2, 0, 1, 3],
       why: "Non-payment by a customer is credit risk; a fall in the currency of an invoice is currency risk; a higher rate on floating-rate debt is interest rate risk; being unable to pay debts when due is liquidity risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -848,7 +848,7 @@
       answer: 3,
       wrong: { 0: "A variable-rate loan adds interest rate risk and does nothing about the euro receipt.", 1: "Longer credit leaves the euros exposed for even longer.", 2: "More inventory ties up cash and does not affect the value of the euro receipt." },
       why: "A forward contract fixes today the rate at which the euros will be exchanged in three months, so a fall in the euro no longer reduces what Selwyn receives. This is hedging.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-06", o: "c2d", type: "mc", marks: 1, diff: 2,
@@ -857,7 +857,7 @@
       answer: 2,
       wrong: { 0: "Overcapitalisation is the opposite: too much working capital, tied up and earning little.", 1: "Hedging reduces exposure to changes in rates or prices." },
       why: "Overtrading happens when growth needs more inventory and receivables than the business can finance, so cash runs out even though sales and profits are rising.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-07", o: "c2d", type: "mr", marks: 2, diff: 2,
@@ -872,7 +872,7 @@
       answer: [0, 1],
       wrong: { 2: "Faster local response is an advantage of decentralised treasuries.", 3: "Under a central treasury subsidiaries give up control of their cash.", 4: "Close knowledge of local banks is an advantage of local treasuries." },
       why: "A central treasury pools cash so that surpluses offset deficits, avoiding needless overdraft interest, and borrows in larger amounts at better rates. It also concentrates expertise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-08", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -881,7 +881,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: paying later keeps cash in the business longer.", 1: "Statement 1 is also correct: cash comes back from customers sooner.", 3: "Both actions reduce the time cash is tied up." },
       why: "The cycle is the time between paying for inputs and receiving cash from customers: inventory days plus receivable days less payable days. Faster collection and slower payment, within terms, both shorten it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -895,7 +895,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Treasury manages cash, borrowing and financial risk: investing surpluses, arranging facilities and hedging. Posting invoices is recording work done by financial accounting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 1, diff: 1,
@@ -904,7 +904,7 @@
       answer: 2,
       wrong: { 0: "Tax planning arranges affairs lawfully to reduce tax.", 1: "Avoidance reduces tax within the law; hiding income breaks it." },
       why: "Concealing income from the tax authority to pay less tax than is due is illegal: tax evasion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-11", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -918,7 +918,7 @@
       answer: 2,
       wrong: { 0: "Accounting standards say how inventory is valued; they do not forbid holding it.", 1: "Banks look for adequate working capital as a sign of liquidity.", 3: "Customers are not put off by a supplier's working capital; ample inventory may even help delivery." },
       why: "Working capital management balances liquidity against profitability. Too little risks running out of cash; too much ties up funds in idle cash, inventory and receivables that could earn a better return.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-12", o: "c2d", type: "mc", marks: 1, diff: 1,
@@ -927,7 +927,7 @@
       answer: 1,
       wrong: { 0: "Pricing is decided by marketing and management, using cost information.", 2: "Choosing suppliers is the purchasing function's work." },
       why: "The tax function computes tax due, prepares and files returns on time, pays tax by the due dates and plans lawfully to reduce the tax burden.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-13", o: "c2d", type: "mr", marks: 1, diff: 2,
@@ -936,7 +936,7 @@
       answer: [0, 1],
       wrong: { 2: "Longer credit leaves more money owed for longer, which increases credit risk." },
       why: "Credit risk is the risk that customers do not pay. Credit checks keep out risky customers and limits cap how much any one customer can owe.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 3,
       wrong: { 0: "Shareholders become part-owners with votes; a lender does not.", 1: "Share capital is not normally repaid; a loan must be.", 2: "Dividends on shares are at the directors' choice; loan interest is a contractual obligation." },
       why: "Debt is a contract: interest and repayments must be paid on the agreed dates whatever the company's results. Equity gives ownership and votes, and dividends are not compulsory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-15", o: "c2d", type: "mc", marks: 1, diff: 2,
@@ -959,7 +959,7 @@
       answer: 0,
       wrong: { 1: "Profit is not cash: if cash is tied up in inventory and receivables, a profitable company may be unable to pay its debts." },
       why: "Businesses fail when they cannot pay debts as they fall due. Profit can be high while cash is low, for example when overtrading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-16", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -973,7 +973,7 @@
       answer: 2,
       wrong: { 0: "An overdraft is also at a variable rate, so the exposure stays or grows.", 1: "Paying suppliers early uses cash and does nothing about the loan's rate.", 3: "Invoicing in foreign currencies adds currency risk and does not affect the loan." },
       why: "Fixing the rate means a rise in market rates no longer increases the group's interest cost, removing the uncertainty. This is a common way to hedge interest rate risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2e: internal and external audit
@@ -984,7 +984,7 @@
       answer: 0,
       wrong: { 1: "Auditors give reasonable assurance, not certainty, and do not claim the statements are complete in every detail.", 2: "Prudence is one consideration in preparing accounts, not the test the audit opinion applies." },
       why: "The external audit opinion says whether the financial statements give a true and fair view (present fairly), in all material respects, under the reporting framework.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-02", o: "c2e", type: "mc", marks: 1, diff: 1,
@@ -993,13 +993,13 @@
       answer: 2,
       wrong: { 0: "The directors, through the audit committee, may recommend auditors, but the appointment is made by the shareholders.", 1: "Internal audit is part of the organisation and has no role in appointing the external auditors." },
       why: "External auditors are appointed by the shareholders, usually at the general meeting on the board's recommendation, and report back to them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-03", o: "c2e", type: "match", marks: 2, diff: 2,
       stem: "Match each feature to the type of audit it describes.",
       rows: [
-        "Required by law for most companies",
+        "Required by law for companies above a size limit",
         "Reviews value for money in operations",
         "Reports its opinion to the shareholders",
         "Scope set by management and the audit committee"
@@ -1007,7 +1007,7 @@
       cols: ["External audit", "Internal audit"],
       answer: [0, 1, 0, 1],
       why: "External audit is statutory, reports to shareholders and has its scope fixed by law and standards. Internal audit is a management tool whose scope, including value for money work, is set by management and the audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-04", o: "c2e", type: "mr", marks: 1, diff: 2,
@@ -1016,7 +1016,7 @@
       answer: [0, 1],
       wrong: { 2: "Reporting to the managers being audited lets them influence or suppress findings, weakening independence." },
       why: "Independence comes from a reporting line that bypasses the managers reviewed (the audit committee) and from not auditing work the auditors themselves did or run.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-05", o: "c2e", type: "mc", marks: 1, diff: 2,
@@ -1025,7 +1025,7 @@
       answer: 1,
       wrong: { 0: "Auditors test samples and use judgement, so they give reasonable, not absolute, assurance." },
       why: "An audit gives reasonable assurance that the statements are free of material misstatement. Preventing and detecting fraud is the responsibility of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-06", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1039,7 +1039,7 @@
       answer: 0,
       wrong: { 1: "Payroll is a common area for internal audit to review, as it is open to error and fraud.", 2: "Internal audit may be in-house or outsourced; employees can be independent if reporting lines are right.", 3: "External auditors do not approve internal audit plans; the audit committee oversees them." },
       why: "Because the finance director runs payroll and receives Dominic's report, she could influence his findings. Internal audit should report to the audit committee to stay independent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-07", o: "c2e", type: "mc", marks: 1, diff: 2,
@@ -1048,7 +1048,7 @@
       answer: 1,
       wrong: { 0: "A value for money audit looks at economy, efficiency and effectiveness, not at rule-keeping.", 2: "Auditing the financial statements is the external auditor's statutory work." },
       why: "A compliance audit tests whether laws, regulations, contracts and internal policies and procedures are being followed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-08", o: "c2e", type: "mr", marks: 2, diff: 2,
@@ -1063,7 +1063,7 @@
       answer: [0, 3],
       wrong: { 1: "The directors are responsible for preparing the financial statements.", 2: "Management designs and runs internal controls; the auditor assesses them.", 4: "Preventing fraud is management's responsibility." },
       why: "The external auditor examines the financial statements prepared by the directors and reports an opinion on them to the shareholders who appointed it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-09", o: "c2e", type: "match", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Internal auditors may be employees or an outsourced firm. Their work covers operations, compliance, IT and value for money, not only the accounts. External auditors may rely on it if they judge it reliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-10", o: "c2e", type: "mc", marks: 2, diff: 3,
@@ -1086,7 +1086,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: preventing and detecting fraud is management's responsibility.", 1: "Statement 2 is false: law and auditing standards set the scope, and directors cannot limit it.", 2: "Both statements are false." },
       why: "Management must prevent and detect fraud; auditors plan to detect material misstatement but that is not their main aim. The scope of a statutory audit is fixed by law and auditing standards, not by the directors being audited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 1, diff: 1,
@@ -1095,7 +1095,7 @@
       answer: 2,
       wrong: { 0: "Equity, or fairness, is sometimes added in the public sector but is not one of the three Es.", 1: "Growth is not a test of value for money." },
       why: "The three Es: economy (spending less on inputs), efficiency (more output per input) and effectiveness (achieving the intended objectives).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-12", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1109,7 +1109,7 @@
       answer: 3,
       wrong: { 0: "Appointment by shareholders supports independence from the directors.", 1: "Using internal audit work, with care, is normal and does not create a personal tie.", 2: "Agreeing the fee in advance with an independent committee is normal practice." },
       why: "A close family tie to a director who prepares the statements creates a familiarity and self-interest threat, so the partner could not be seen to judge them objectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-13", o: "c2e", type: "mr", marks: 1, diff: 1,
@@ -1118,21 +1118,21 @@
       answer: [0, 1],
       wrong: { 2: "The statutory opinion on the financial statements can only be given by the independent external auditor." },
       why: "Internal audit covers financial, operational, compliance, IT and value for money work, as set by management and the audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 3,
       stem: "Which of the following statements about internal and external audit is FALSE?",
       options: [
         "Both should be independent of the areas they examine",
-        "External audit is required by law for most companies",
+        "External audit is required by law for companies above a size limit",
         "Internal audit is required by law for every company",
         "External auditors may make use of internal audit work"
       ],
       answer: 2,
-      wrong: { 0: "This is true: independence matters for both.", 1: "This is true: most companies above a small size need a statutory audit.", 3: "This is true: external auditors may use internal audit work they judge reliable." },
+      wrong: { 0: "This is true: independence matters for both.", 1: "This is true: companies above a size limit need a statutory audit; the smallest are often exempt.", 3: "This is true: external auditors may use internal audit work they judge reliable." },
       why: "Internal audit is usually set up by management by choice. Governance codes may expect large listed companies to consider one, but there is no general legal duty for every company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-15", o: "c2e", type: "mc", marks: 1, diff: 2,
@@ -1141,7 +1141,7 @@
       answer: 0,
       wrong: { 1: "The finance director runs areas internal audit reviews, so reporting to that person weakens independence.", 2: "The external auditors are outsiders reporting to the shareholders; internal audit serves the organisation." },
       why: "An audit committee of independent non-executive directors gives internal audit a reporting line that bypasses the managers whose work it reviews.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1156,7 +1156,7 @@
           cols: ["Financial accounting", "Management accounting"],
           answer: [0, 0, 1, 1],
           why: "Recording transactions and preparing statements for external users is financial accounting. Costing, budget reports and decision advice for the directors are management accounting.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "mr", marks: 2, diff: 3,
@@ -1172,10 +1172,10 @@
           answer: [1, 3],
           wrong: { 0: "Management reports are internal and need not follow accounting standards.", 2: "Output was 20% higher than planned, so more timber was expected; the variance must be flexed and investigated.", 4: "Financial statements are mainly for external users such as shareholders.", 5: "Information for a make-or-buy decision is management accounting, whatever it is about." },
           why: "With output 20% above plan, timber should be compared with a flexed budget before judging it. In a make-or-buy decision only relevant costs, those that differ between the options, matter.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c2-02", area: "c", o: ["c2d", "c2e"],
@@ -1194,7 +1194,7 @@
           answer: [0, 2],
           wrong: { 1: "A central treasury takes control of cash away from subsidiaries.", 3: "Central treasury can manage and net currency exposures, but the risk remains while the group trades in other currencies.", 4: "Local banking ties tend to weaken when treasury is centralised." },
           why: "Pooling cash lets surpluses offset deficits, cutting overdraft interest, and a group borrowing in bulk can obtain better rates. Both are standard advantages of centralised treasury.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-2", type: "match", marks: 2, diff: 2,
@@ -1208,10 +1208,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "Reporting to the audit committee protects internal audit's independence, and its scope should cover operations as well as records. External auditors are appointed by the shareholders, and the statutory audit must be done by an independent outside firm.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

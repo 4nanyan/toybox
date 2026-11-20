@@ -180,7 +180,7 @@
       answer: 1,
       wrong: { 0: "A purchase requisition is an internal request to buy, raised before any order.", 2: "A remittance advice goes with a payment to say what is being paid." },
       why: "The goods received note records what actually arrived and its condition. It is later matched with the purchase order and the supplier's invoice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-02", o: "c5a", type: "mc", marks: 1, diff: 1,
@@ -189,7 +189,7 @@
       answer: 0,
       wrong: { 1: "Sales orders and despatch notes belong to the sales system, not to buying.", 2: "These are sales documents sent to customers." },
       why: "The three-way match checks that the goods invoiced were ordered (purchase order) and received (goods received note) at the agreed price before payment is approved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-03", o: "c5a", type: "match", marks: 2, diff: 1,
@@ -198,7 +198,7 @@
       cols: ["Sales", "Purchases", "Payroll"],
       answer: [0, 1, 2, 0],
       why: "Despatch notes and customer statements are part of selling and invoicing. A purchase requisition starts the buying process. A payslip shows an employee's gross pay, deductions and net pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-04", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -207,7 +207,7 @@
       answer: 1,
       wrong: { 0: "Hours worked change every period, so they are transaction data.", 2: "Overtime claims are entered each period as transaction data.", 3: "A one-off bonus is a single transaction, not data held from period to period." },
       why: "Standing data is held on file and changes rarely, such as pay rates, tax codes and bank details. Transaction data, such as hours and overtime, is entered each period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-05", o: "c5a", type: "mr", marks: 1, diff: 2,
@@ -216,7 +216,7 @@
       answer: [0, 2],
       wrong: { 1: "Employer contributions are an extra cost to the employer, paid on top of gross pay, not taken from it." },
       why: "Net pay is gross pay less the employee's deductions: income tax, employee social security and the employee's own pension or other agreed deductions. Employer contributions add to the cost of employment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-06", o: "c5a", type: "mc", marks: 1, diff: 1,
@@ -225,7 +225,7 @@
       answer: 2,
       wrong: { 0: "This mixes long-term items; working capital is about short-term assets and liabilities.", 1: "This is gross profit." },
       why: "Working capital is inventory, receivables and cash less payables and other current liabilities: the funds tied up in day-to-day trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-07", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -234,7 +234,7 @@
       answer: 2,
       wrong: { 0: "More inventory days lengthen the cycle.", 1: "More receivables days lengthen the cycle.", 3: "Fewer payables days lengthen the cycle." },
       why: "The cash operating cycle is inventory days plus receivables days less payables days. Taking longer to pay suppliers (within agreed terms) raises payables days and so shortens the cycle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-08", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -248,7 +248,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Limits should be reviewed as customers' circumstances change. The aged analysis shows overdue amounts to chase. Trade and bank references and credit agencies help judge new customers. Tighter credit may lose some sales: it reduces bad debts, not always revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-09", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -262,7 +262,7 @@
       answer: 1,
       wrong: { 0: "Nothing shows the debt cannot be collected; writing it off gives up too early.", 2: "Raising the limit adds to the risk on a customer already paying late.", 3: "Legal action is a last resort after reminders and contact have failed." },
       why: "Good credit control stops further supply to a customer over its limit and chases the overdue amount. Collection agencies or legal action follow only if this fails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-10", o: "c5a", type: "mc", marks: 1, diff: 1,
@@ -271,7 +271,7 @@
       answer: 0,
       wrong: { 1: "This shows profit, which includes non-cash items and ignores timing of cash.", 2: "This lists what customers owe by age; it does not forecast payments." },
       why: "A cash budget sets out expected receipts and payments for each period, so a business can arrange finance before a deficit or invest a surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-11", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       answer: [0, 2],
       wrong: { 1: "Features must justify their cost; system needs are weighed against cost.", 3: "A rival's needs may differ from Larkspur's.", 4: "The seller's setup may not match how Larkspur works." },
       why: "System needs come from the users' information requirements (content, accuracy, timing) and from the work the system must do, such as the volume of transactions, balanced against cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-12", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -295,7 +295,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: idle cash can be placed in short-term, easily withdrawn investments.", 1: "Statement 1 is also correct: it defines overtrading.", 3: "Both statements are correct." },
       why: "A fast-growing business can run out of cash because inventory and receivables grow before cash comes in: overtrading. Cash management also puts surpluses to work in short-term, liquid investments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-13", o: "c5a", type: "mc", marks: 1, diff: 1,
@@ -304,7 +304,7 @@
       answer: 0,
       wrong: { 1: "A debit note is raised by a buyer to ask its supplier for a credit.", 2: "A statement lists what is owed; it does not change the amount." },
       why: "A credit note cancels all or part of a sales invoice, for returns, faults or overcharges, and reduces the customer's balance in the receivables ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-14", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       answer: 1,
       wrong: { 0: "Credit checks are an early step in accepting sales orders.", 2: "Statements remind customers of their balance and are part of selling on credit.", 3: "Sales invoices are recorded in the receivables ledger." },
       why: "A goods received note records goods coming in from suppliers, so it belongs to the purchases system. The sales system runs from order and credit check to invoice, statement and cash received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-15", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       cols: ["Shorter", "Longer"],
       answer: [0, 1, 1],
       why: "Cycle = inventory days + receivables days − payables days. Faster customer payment cuts receivables days (shorter). Longer inventory holding adds days (longer). Paying suppliers sooner cuts payables days, which are subtracted, so the cycle lengthens.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c5c: weaknesses, errors and inefficiencies
@@ -338,7 +338,7 @@
       answer: 1,
       wrong: { 0: "An omission is a transaction left out altogether.", 2: "An error of principle posts an item to the wrong type of account." },
       why: "Swapping the order of digits is a transposition error. It is a common keying mistake and a typical sign of manual data entry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-02", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -347,7 +347,7 @@
       answer: 0,
       wrong: { 1: "Nothing suggests computer controls are involved.", 2: "The problem is too few checks, not too many.", 3: "Credit control concerns customers; Siân's work is on the purchases side." },
       why: "One person controls ordering, recording and payment, so she could order or pay for goods that were never needed without anyone noticing. Splitting these duties is a basic control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-03", o: "c5c", type: "mr", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       answer: [0, 2],
       wrong: { 1: "The three-way match is a control, a sign of strength.", 3: "Paying within terms is what a sound system achieves.", 4: "An agreed reconciliation suggests the records are reliable." },
       why: "Suppliers chasing payment and lost discounts show invoices are being approved or paid late, which points to backlogs, lost documents or poor processing in purchases.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-04", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Re-keying wastes time and invites errors. Unexplained bank differences point to errors or missing cash. Errors may be hidden, so controls are still needed. Without matching, the same invoice can be paid twice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-05", o: "c5c", type: "mc", marks: 1, diff: 2,
@@ -385,7 +385,7 @@
       answer: 2,
       wrong: { 0: "Posting to the wrong account gives a wrong record, so it is an error.", 1: "Paying at the wrong rate gives a wrong figure, so it is an error." },
       why: "Typing the same data twice may give correct records but wastes staff time and raises the risk of mistakes: an inefficiency caused by systems that are not integrated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-06", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       answer: 3,
       wrong: { 0: "The format of payslips does not affect who is paid.", 1: "Approving overtime is a control, unrelated to leavers.", 2: "Rate reviews do not remove people from the payroll." },
       why: "Payroll relies on prompt, authorised notice of starters and leavers. Without it, pay continues to people who have gone, which can be an error or a 'ghost employee' fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-07", o: "c5c", type: "mc", marks: 1, diff: 1,
@@ -403,7 +403,7 @@
       answer: 0,
       wrong: { 1: "A credit limit caps what a customer may owe.", 2: "An imprest float is a fixed petty cash balance." },
       why: "An audit trail links each figure to its source records and documents. Without one, errors and fraud are hard to find and the accounts are hard to check.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-08", o: "c5c", type: "mr", marks: 1, diff: 1,
@@ -412,7 +412,7 @@
       answer: [0, 2],
       wrong: { 1: "Payment within terms is what good credit control aims for." },
       why: "Rising receivables days show customers are taking longer to pay, and growing irrecoverable debts show credit is given to the wrong customers or not chased in time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-09", o: "c5c", type: "mc", marks: 2, diff: 3,
@@ -421,7 +421,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: a weakness is a gap in control whether or not anything has gone wrong yet.", 3: "Statement 1 is correct: controls reduce errors but human mistakes, collusion and override remain." },
       why: "Controls give reasonable, not complete, assurance. A weakness is the gap that allows errors or fraud to happen; it exists before any loss, which is why reviews look for weaknesses, not only for losses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-10", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
       answer: 2,
       wrong: { 0: "This adds cost but keeps the slow, error-prone copying.", 1: "Extra checking adds time without removing the cause.", 3: "Less frequent reporting gives managers worse, later information." },
       why: "The cause is re-keying between systems that are not integrated. Linking them removes the manual step, which saves time and removes a source of errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-11", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       cols: ["Error", "Control weakness", "Inefficiency"],
       answer: [2, 1, 0],
       why: "Double entry of the same data wastes effort: inefficiency. One person paying and recording breaks segregation of duties: a control weakness. A swapped figure is a wrong record: an error (transposition).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-12", o: "c5c", type: "mc", marks: 1, diff: 2,
@@ -457,7 +457,7 @@
       answer: 1,
       wrong: { 0: "Prices are set by management; the reconciliation does not affect them.", 2: "Inventory levels are unrelated to this reconciliation." },
       why: "A reconciliation compares two records of the same balances. If it is not done, posting errors, omissions or misappropriated receipts can go unnoticed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-13", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 0,
       wrong: { 1: "A growing suspense balance shows errors not being cleared.", 2: "Complaints point to errors in invoicing.", 3: "Backlogs and overtime point to an inefficient or overloaded system." },
       why: "Timely reporting is what a working system delivers. Suspense balances, complaints and backlogs are typical signs of errors and inefficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-14", o: "c5c", type: "mr", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: [0, 2],
       wrong: { 1: "Poor control does not lower insurance costs; losses may raise them.", 3: "Poor inventory records usually slow the month end, as counts and adjustments are needed." },
       why: "Without reliable inventory records and reorder levels, items run out while others sit unused and become obsolete, tying up working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-15", o: "c5c", type: "mc", marks: 2, diff: 3,
@@ -494,7 +494,7 @@
       answer: 1,
       wrong: { 0: "No digits were swapped: nothing was recorded.", 2: "An error of principle records an item, but in the wrong type of account.", 3: "A compensating error is two errors that offset; here one item is missing." },
       why: "Leaving a transaction out entirely is an error of omission. Neither the debit nor the credit is posted, so the trial balance still agrees and the error must be found by other means, such as statements or reconciliations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-16", o: "c5c", type: "mc", marks: 1, diff: 1,
@@ -503,7 +503,7 @@
       answer: 0,
       wrong: { 1: "If that person is absent or leaves, the routine cannot be run, and nobody else can check their work." },
       why: "Key-person dependency is a weakness: it risks delays when the person is away and makes errors or fraud by that person harder to detect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c5d: spreadsheets, databases and accounting packages
@@ -514,7 +514,7 @@
       answer: 1,
       wrong: { 0: "A database stores and retrieves records; it is not built for modelling.", 2: "A payroll module calculates pay, not budgets." },
       why: "In a spreadsheet, changing an input such as sales volume recalculates every linked formula at once, so many scenarios can be tested quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-02", o: "c5d", type: "mc", marks: 1, diff: 2,
@@ -527,7 +527,7 @@
       answer: 0,
       wrong: { 1: "That describes a spreadsheet.", 2: "That describes an accounting package." },
       why: "The DBMS is the software layer between users and the data: it organises storage, lets users query and update records, and controls who may see or change what.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-03", o: "c5d", type: "match", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       cols: ["Spreadsheet", "Database", "Accounting package"],
       answer: [2, 0, 1],
       why: "Recording transactions with double entry and controls is an accounting package's job. Testing scenarios suits a spreadsheet. Picking out records that meet conditions is a database query.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-04", o: "c5d", type: "mr", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: [1, 3],
       wrong: { 0: "Spreadsheets draw charts easily.", 2: "Automatic recalculation is their main strength.", 4: "A simple model is cheap and quick to build." },
       why: "Spreadsheet formulas are easy to get wrong and errors are often hidden, and there is little audit trail or access control, so models used for decisions need careful checking.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-05", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
       answer: 3,
       wrong: { 0: "Re-keying is what integration avoids.", 1: "The package updates its own ledgers; no spreadsheet is involved.", 2: "Credit sales are recorded when invoiced, not when paid." },
       why: "In an integrated package the modules share data, so posting the invoice updates the receivables ledger, sales, sales tax and the receivables control account together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-06", o: "c5d", type: "match", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Central, shared data needs access controls more, not less. Holding data once cuts redundancy and keeps records consistent. Many users and applications share it, so a failure or breach affects all of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-07", o: "c5d", type: "mc", marks: 1, diff: 1,
@@ -592,7 +592,7 @@
       answer: 1,
       wrong: { 0: "Bespoke software is written for one organisation's needs.", 2: "In-house software is written by the organisation's own staff." },
       why: "Off-the-shelf packages are designed for many users with similar needs, which keeps their cost down and means they are widely tested.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-08", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
       answer: 3,
       wrong: { 0: "A close fit is the advantage of bespoke software.", 1: "Bespoke software may give the firm control of the code; off-the-shelf does not.", 2: "Packages are updated regularly, for example for tax changes." },
       why: "Development costs are shared among many buyers, the product already exists and has been tested by many users, so it costs less and can be installed quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-09", o: "c5d", type: "mc", marks: 2, diff: 3,
@@ -615,7 +615,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: spreadsheets lack the controls and capacity for high-volume, multi-user processing.", 3: "Statement 2 is correct: standard reports are a key feature of packages." },
       why: "Spreadsheets suit modelling and analysis, not heavy transaction processing. Accounting packages are built for it and produce standard reports, such as trial balances and aged receivables, from the ledgers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-10", o: "c5d", type: "mr", marks: 1, diff: 2,
@@ -624,7 +624,7 @@
       answer: [0, 2],
       wrong: { 1: "Freedom of layout is a strength of spreadsheets, not packages." },
       why: "Accounting packages complete the double entry for each posting and record who posted what and when, giving accuracy and an audit trail a spreadsheet lacks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-11", o: "c5d", type: "mc", marks: 1, diff: 2,
@@ -633,7 +633,7 @@
       answer: 0,
       wrong: { 1: "Cell references link formulas in a spreadsheet.", 2: "A backup is a copy kept in case data is lost." },
       why: "A query picks out the records that meet stated conditions (amount and age) and can be saved and run again or turned into a report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-12", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -647,7 +647,7 @@
       answer: 2,
       wrong: { 0: "This is true: testing scenarios is a main use.", 1: "This is true: automatic recalculation is a key feature.", 3: "This is true: charts are easy to produce." },
       why: "Spreadsheets are flexible but weak on control: anyone with the file can usually change formulas or data, and there is little record of who did so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-13", o: "c5d", type: "mc", marks: 1, diff: 1,
@@ -656,7 +656,7 @@
       answer: 2,
       wrong: { 0: "Worksheets are the pages of a spreadsheet.", 1: "Macros are recorded sets of instructions, not stores of data." },
       why: "A relational database holds data in tables (for example customers and orders) linked by common fields, so related records can be combined in queries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-14", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -670,7 +670,7 @@
       answer: 3,
       wrong: { 0: "Recalculation is a spreadsheet feature and does not link records.", 1: "Charts present data; they do not keep it consistent.", 2: "Invoice printing does not stop copies disagreeing." },
       why: "A database holds each fact once and shares it with every application, so one change of address updates the ledger, the marketing list and deliveries together: less redundancy, more consistency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5d-15", o: "c5d", type: "match", marks: 2, diff: 3,
@@ -683,7 +683,7 @@
       cols: ["Spreadsheet", "Database", "Accounting package"],
       answer: [1, 2, 0],
       why: "Databases are complex and need design and administration skills. A ready-made accounting package is built for typical needs, so unusual processes may not fit. Spreadsheets depend on formulas that users write and rarely check.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -698,7 +698,7 @@
           cols: ["Purchases", "Payroll", "Credit control"],
           answer: [0, 1, 2, 0],
           why: "Ordering and receiving goods are purchases steps. Adding starters and changing rates is payroll standing data. Reviewing customer balances is credit control.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-2", type: "mr", marks: 2, diff: 2,
@@ -714,10 +714,10 @@
           answer: [1, 4],
           wrong: { 0: "Credit limits concern customers and would worsen receivables days.", 2: "Monthly statements help credit control, not purchases.", 3: "Paying at once, without matching, risks paying for goods not ordered or received.", 5: "Delaying recording would make the records less reliable and payments later." },
           why: "Authorised orders and a three-way match make sure Harrowgate pays only for goods ordered and received. Separating ordering from approving payment restores segregation of duties.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c5-02", area: "c", o: ["c5d", "c5c"],
@@ -730,7 +730,7 @@
           cols: ["Spreadsheet", "Database", "Accounting package"],
           answer: [2, 1, 0, 2],
           why: "Transaction recording and standard reports such as aged receivables belong in an accounting package. Customer details held once and shared suit a database. 'What if' budgeting suits a spreadsheet.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-02-2", type: "match", marks: 2, diff: 2,
@@ -744,10 +744,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Separate copies drift apart, a version control weakness, and hidden formula errors are a classic spreadsheet limit. Holding data in three places invites copies that disagree. Spreadsheets lack the controls and capacity for growing transaction volumes.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
