@@ -182,7 +182,16 @@
       next.hidden = i === cards.length - 1;
       say.textContent = `Card ${i + 1} of ${cards.length}`;
     }
-    window.addEventListener('resize', () => { place(cur, 0, false); bodies.forEach(edges); });
+    // Each card's height in pixels, from the room the track has: Safari does not always carry a height in % down a
+    // chain of flex boxes, and then a card grows to its contents, is cut at the bottom and cannot scroll (owner's
+    // iPhone, 2026-11-20). A pixel height holds in every browser
+    const size = () => {
+      const h = track.clientHeight; if (!h) return;
+      rail.style.height = h + 'px';
+      secs.forEach(sec => { const inn = sec.firstElementChild, b = inn.firstElementChild; inn.style.height = h + 'px'; b.style.height = (h - 2) + 'px'; });
+    };
+    new ResizeObserver(size).observe(track);
+    window.addEventListener('resize', () => { size(); place(cur, 0, false); bodies.forEach(edges); });
     // (an edge fades only where more of the card is hidden behind it)
     const bodies = Array.from(box.querySelectorAll('.lc-body'));
     const edges = b => { const more = b.scrollHeight - b.clientHeight > 2; b.classList.toggle('more-up', more && b.scrollTop > 2); b.classList.toggle('more-down', more && b.scrollTop < b.scrollHeight - b.clientHeight - 2); };
@@ -216,6 +225,7 @@
     const act = box.querySelector('#lc-action');
     if (act) act.onclick = opts.action.go;
     const startAt = opts.start === 'visual' ? cards.findIndex(x => x.k === 'visual') : 0;
+    size();
     requestAnimationFrame(() => go(startAt > 0 ? startAt : 0, false));
     return { go };
   }
