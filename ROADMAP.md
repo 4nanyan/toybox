@@ -627,6 +627,9 @@ figure. Phone figures now: moves -32 to -28 dB, a miss -25, a right answer about
 heard by anyone but the owner: the measure is a model. The language apps' wrong notes (220 Hz; 220 to 185 Hz in the
 kana and Hangul apps) are low pure tones too and read about -43 dB on the same figure; left as they are until the
 owner asks.
+The answer sheet folds (owner, 2026-11-20: it covered the answers and could not be put away): a tap on its grip or
+its verdict, or a swipe down on it, leaves the verdict and Next only, so the marked answers show; the same opens it
+again. In a home-screen app the sheet no longer keeps room under Next for a browser toolbar that is not there.
 The tab bar in mid-screen (owner's iPhone, home-screen app, 2026-11-20): after scrolling and moving between pages
 the bar rode up with the page and the cover of the status bar was gone, so everything `position: fixed` had come
 loose from the screen. Nothing in the pages moves it (no transform on any ancestor); it fits a known iOS 26 fault

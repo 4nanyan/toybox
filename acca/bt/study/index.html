@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="../../../shared/fonts.css?v=2026-11-13.1">
   <link rel="stylesheet" href="../../../shared/toybox.css?v=2026-11-20.1">
   <link rel="stylesheet" href="../../../shared/study.css?v=2026-11-15.1">
-  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.16">
-  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.16">
+  <link rel="stylesheet" href="../../shared/acca.css?v=2026-11-20.17">
+  <link rel="stylesheet" href="../../shared/lesson.css?v=2026-11-20.17">
 </head>
 <body>
   <header class="bar">
@@ -26,11 +26,11 @@
   <main class="page" id="page"><p class="muted">Loading…</p></main>
 
   <script src="../../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/engine.js?v=2026-11-20.16"></script>
-  <script src="../../shared/acca.js?v=2026-11-20.16"></script>
+  <script src="../../shared/engine.js?v=2026-11-20.17"></script>
+  <script src="../../shared/acca.js?v=2026-11-20.17"></script>
   <script src="../../../shared/cafe.js?v=2026-11-20.1"></script>
-  <script src="../../shared/lesson.js?v=2026-11-20.16"></script>
-  <script src="../../../shared/app.js?v=2026-11-20.17"></script>
+  <script src="../../shared/lesson.js?v=2026-11-20.17"></script>
+  <script src="../../../shared/app.js?v=2026-11-20.18"></script>
   <script>
   (() => {
     'use strict';
@@ -308,10 +308,20 @@
         const key = q.type === 'match' ? '' : `<p class="aq-key"><span>Answer</span> ${esc(E.keyText(q))}</p>`;
         sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt"><span class="aq-medal">${d.partDone ? svg(PIC.star, 2.2) : svg(PIC.tick, 3)}</span><div><b>${d.partDone ? `${esc(part.code)} complete` : 'Outcome learnt'}</b>
             <em>${d.partDone ? 'Every outcome of this part is in your review' : esc(cur ? `${cur.ref} · in your review from tomorrow` : '')}</em></div></div>` : ''}
+          <button type="button" class="aq-grip" id="grip" aria-expanded="true" aria-label="Hide the explanation"><i></i></button>
           <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${svg(ok ? PIC.tick : PIC.cross, 3)}</span><b>${ok ? 'Right' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
           ${ok ? '' : key}${E.whyHtml(q)}
           <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
         sheet.classList.add('up'); sheet.parentNode.classList.add('answered');
+        // The sheet folds down to its verdict and Next, so the answers under it can be seen (a tap on its grip or
+        // verdict, or a swipe down on it), and opens again the same way
+        const grip = document.getElementById('grip');
+        const fold = low => { sheet.classList.toggle('low', low); sheet.parentNode.classList.toggle('sheet-low', low); grip.setAttribute('aria-expanded', String(!low)); grip.setAttribute('aria-label', low ? 'Show the explanation' : 'Hide the explanation'); if (low) sheet.scrollTop = 0; };
+        grip.onclick = () => fold(!sheet.classList.contains('low'));
+        sheet.querySelector('.aq-verdict').onclick = grip.onclick;
+        let ty = null;
+        sheet.ontouchstart = e => { ty = sheet.scrollTop <= 0 || sheet.classList.contains('low') ? e.touches[0].clientY : null; };
+        sheet.ontouchend = e => { if (ty == null) return; const dy = e.changedTouches[0].clientY - ty; ty = null; if (dy > 40) fold(true); else if (dy < -40) fold(false); };
         const nx = document.getElementById('next');
         // (moving on is a tap, like a lesson card turned; not into a result, which has its own sound)
         nx.onclick = () => { if (!d.quiet) A.sound.page(); d.go(); }; nx.focus({ preventScroll: true });
