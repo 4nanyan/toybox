@@ -3,7 +3,7 @@
   lessons: {
     d4a: {
       cap: "Why motivation matters",
-      tldr: "Motivation is what drives a person to act and sets the direction, effort and persistence of that act; it shapes output, quality and staff turnover.",
+      tldr: "Motivation drives the direction, effort and persistence of what people do, and so shapes output, quality, absence and turnover.",
       icon: "target",
       points: [
         { h: "What motivation is", t: "**Motivation** is the set of forces that lead a person to act. It sets the **direction** of effort (what they do), its **intensity** (how hard they try) and its **persistence** (how long they keep going)." },
@@ -259,7 +259,7 @@
     },
     {
       id: "d4a-10", o: "d4a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about motivation and performance true or false?",
       rows: [
         "Motivation affects how much effort a person puts into a task",
         "A person's performance depends on motivation alone",
@@ -623,7 +623,7 @@
     },
     {
       id: "d4c-13", o: "d4c", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about reward schemes true or false?",
       rows: [
         "Intrinsic rewards are handed to employees by their managers",
         "Profit sharing links reward to the results of the whole organisation",
