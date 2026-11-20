@@ -47,7 +47,7 @@
       traps: [
         { wrong: "Advocacy means being bullied into agreeing.", right: "That is intimidation. Advocacy is promoting a position yourself so strongly that objectivity suffers." },
         { wrong: "A close relationship is a self-interest threat.", right: "It is a familiarity threat; self-interest is about a personal gain at stake." },
-        { wrong: "Self-review means checking someone else's work.", right: "It means checking or relying on your own earlier work." },
+        { wrong: "Self-review means checking someone else's work.", right: "It means checking or relying on earlier work or judgements of your own, or of others in your own firm." },
         { wrong: "Intimidation needs an open threat.", right: "Perceived pressure, such as a dominant manager, is enough." },
         { wrong: "Spotting a threat means a breach has happened.", right: "A threat is a risk; it becomes a breach only if it sways what is done." }
       ],

@@ -59,7 +59,7 @@
       icon: "shield",
       points: [
         { h: "Principles, not rules", t: "The IESBA code is **principles-based**: it sets out five **fundamental principles** and a **conceptual framework** for applying them, rather than a rule for every situation. Accountants must use **judgement**." },
-        { h: "Integrity", t: "Be **honest and open** in every professional and business dealing. Never knowingly be linked with information that is **false or misleading**, prepared carelessly, or that leaves out what users need. Have the courage to act rightly under pressure." },
+        { h: "Integrity", t: "Be **honest and open** in every professional and business dealing. Never knowingly be linked with information that is **false or misleading**, given recklessly, or that leaves out what users need. Have the courage to act rightly under pressure." },
         { h: "Objectivity", t: "Do not let **bias**, a **conflict of interest** or **undue influence** from others override professional or business judgement. Avoid work where a personal link would cloud that judgement." },
         { h: "Competence and due care", t: "Gain and **keep up to date** the knowledge and skill the work needs, and act **diligently**, to the relevant standards. Know your limits: get help, training or decline the work. It does not mean never making a mistake." },
         { h: "Confidentiality", t: "Do not **disclose** information gained at work without proper authority or a **legal or professional right or duty**, and never **use it for personal gain**. Guard against slips, even to family. The duty outlasts the job." },
