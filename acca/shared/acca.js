@@ -6,7 +6,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-20.17';
+  const DATA_V = '2026-11-20.18';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
@@ -102,7 +102,7 @@
   const bell = (freqs, gap, vol, delay) => { if (!prefs.sound || !window.ToyboxCafe || !ToyboxCafe.bell) return; setTimeout(() => { try { ToyboxCafe.bell(freqs, gap, vol); } catch (e) {} }, delay || 0); };
   const sound = {
     on: () => prefs.sound,
-    toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); if (prefs.sound) tone([660, 880], 0.06, 0.18); return prefs.sound; },
+    toggle() { prefs.sound = !prefs.sound; put(PREFS, prefs); holdAwake(); if (prefs.sound) tone([660, 880], 0.06, 0.18); return prefs.sound; },
     pick(n) { if (prefs.sound && window.ToyboxCafe) { try { ToyboxCafe.tap(n || 1); } catch (e) {} } },
     // run: how many right in a row with this one (1, 2, ...): the pair climbs with it
     correct(run) { const k = Math.max(0, Math.min(CLIMB.length - 1, (run || 1) - 1)); tone(CLIMB[k], 0.08, 0.26); if (run >= 2) bell([CLIMB[k][1] * 2], 0, 0.06, 160); buzz(8); },
@@ -118,5 +118,9 @@
     ui() { tone([659.25], 0, 0.12); }
   };
   let lastPage = 0;
+  // Reading here takes long between taps: while the sound is on, the audio output is held awake (shared/cafe.js
+  // hold), else it falls asleep after a minute and the next sound comes late
+  const holdAwake = () => { if (window.ToyboxCafe && ToyboxCafe.hold) { try { ToyboxCafe.hold(prefs.sound); } catch (e) {} } };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', holdAwake); else holdAwake();
   window.Acca = { sound, DATA_V, GROUP, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();
