@@ -634,6 +634,8 @@ Slow sounds (owner, 2026-11-20: slower than the Chinese app): shared/cafe.js kee
 minute after the last tap; the Chinese app is tapped every few seconds, ACCA is read for minutes, so its output
 fell asleep and the next sound came late. ACCA pages now hold it awake while their sound is on (`ToyboxCafe.hold`;
 a hidden page still lets it go). Each answer's sound also plays before the screen is drawn.
+Lesson cards (owner, 2026-11-20: a scrolled card looked open at top and bottom, framed only at the sides): the card is
+a frame with one edge all round, its contents scroll inside (`.lc-body`), and an edge fades only where more is hidden.
 The tab bar in mid-screen (owner's iPhone, home-screen app, 2026-11-20): after scrolling and moving between pages
 the bar rode up with the page and the cover of the status bar was gone, so everything `position: fixed` had come
 loose from the screen. Nothing in the pages moves it (no transform on any ancestor); it fits a known iOS 26 fault

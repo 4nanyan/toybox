@@ -150,7 +150,7 @@
 
     box.innerHTML = `<div class="deck" aria-roledescription="carousel" aria-label="Lesson ${esc(o.ref)}">
       <div class="deck-dots" role="tablist">${cards.map((_, i) => `<button type="button" role="tab" aria-label="Card ${i + 1} of ${cards.length}" data-to="${i}"></button>`).join('')}</div>
-      <div class="deck-track" tabindex="0"><div class="deck-rail">${cards.map((x, i) => `<section class="lc card-${x.k}" aria-roledescription="slide" aria-label="${i + 1} of ${cards.length}"><div class="lc-in">${x.html}</div></section>`).join('')}</div></div>
+      <div class="deck-track" tabindex="0"><div class="deck-rail">${cards.map((x, i) => `<section class="lc card-${x.k}" aria-roledescription="slide" aria-label="${i + 1} of ${cards.length}"><div class="lc-in"><div class="lc-body">${x.html}</div></div></section>`).join('')}</div></div>
       <div class="deck-nav"><button type="button" class="btn-soft" id="deck-back">Back</button><button type="button" class="btn-solid" id="deck-next">Next</button></div>
       <p class="sr" aria-live="polite" id="deck-say"></p>
     </div>`;
@@ -182,7 +182,13 @@
       next.hidden = i === cards.length - 1;
       say.textContent = `Card ${i + 1} of ${cards.length}`;
     }
-    window.addEventListener('resize', () => place(cur, 0, false));
+    window.addEventListener('resize', () => { place(cur, 0, false); bodies.forEach(edges); });
+    // (an edge fades only where more of the card is hidden behind it)
+    const bodies = Array.from(box.querySelectorAll('.lc-body'));
+    const edges = b => { const more = b.scrollHeight - b.clientHeight > 2; b.classList.toggle('more-up', more && b.scrollTop > 2); b.classList.toggle('more-down', more && b.scrollTop < b.scrollHeight - b.clientHeight - 2); };
+    bodies.forEach(b => { b.addEventListener('scroll', () => edges(b), { passive: true }); new ResizeObserver(() => edges(b)).observe(b); });
+    // (a step shown, a term flipped or a check answered can make a card longer)
+    box.addEventListener('click', () => requestAnimationFrame(() => bodies.forEach(edges)));
     // (a browser that still scrolls the box sideways, e.g. to show a text selection, is put back at once)
     track.addEventListener('scroll', () => { if (track.scrollLeft) track.scrollLeft = 0; }, { passive: true });
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
