@@ -16,7 +16,7 @@
       ],
       visual: {
         kind: "compare", title: "Who does what in reporting",
-        cols: ["Party", "Role"],
+        cols: ["Who", "Role"],
         rows: [
           { h: "Directors", cells: ["Board, executives and non-executives", "Prepare and approve the statements"] },
           { h: "Audit committee", cells: ["Independent non-executive directors", "Monitor reporting, controls and the auditor"] },
@@ -57,7 +57,7 @@
     },
     a5b: {
       cap: "Directors' duties",
-      tldr: "Directors must keep proper records and prepare true and fair statements, choosing sound policies and estimates and keeping controls in place.",
+      tldr: "Directors keep proper records and prepare true and fair statements, with sound policies, estimates and controls.",
       icon: "people",
       points: [
         { h: "Keep proper records", t: "Directors must make sure the company keeps **adequate accounting records**, enough to show and explain its transactions and its financial position at any time." },
@@ -182,7 +182,7 @@
       stem: "Why is governance especially important for the financial statements of a large listed company?",
       options: [
         "Its shareholders run the business and prepare the statements themselves",
-        "Its shareholders are separate from management and rely on statements the directors prepare",
+        "Its shareholders rely on statements prepared by the directors",
         "Listed companies are not required to have an audit",
         "Its directors are not allowed to own any shares"
       ],
@@ -240,7 +240,7 @@
       id: "a5a-11", o: "a5a", type: "mc", marks: 2, diff: 2,
       stem: "Which statement best describes the role of an internal audit function?",
       options: [
-        "It reviews internal controls and reports to management and the audit committee",
+        "It tests internal controls and reports on them internally",
         "It gives the statutory opinion to shareholders on the statements",
         "It prepares the financial statements in place of the directors",
         "It sets the accounting standards the company follows"
@@ -294,7 +294,7 @@
       options: [
         "Small companies are exempt from all accounting rules",
         "Owner-managers never make errors in their records",
-        "The owners manage the company, so there is little gap between owners and managers",
+        "The owners are also the people who manage the company",
         "Their auditor takes responsibility for the statements"
       ],
       answer: 2,
@@ -326,7 +326,7 @@
         "Assume it always applies, as only auditors may question it",
         "Use it only if the company made a profit this year",
         "Leave the matter to the shareholders to decide",
-        "Assess whether it is appropriate and disclose material uncertainties"
+        "Assess it and disclose any material uncertainties"
       ],
       answer: 3,
       wrong: { 0: "Directors must make their own assessment; it is not left to auditors.", 1: "A loss-making company may still be a going concern; profit is not the test.", 2: "Preparing the statements, including this judgement, is the directors' duty." },
@@ -394,7 +394,7 @@
       options: [
         "The duty to avoid conflicts of interest",
         "The duty to act within his powers",
-        "The duty to declare an interest in a contract",
+        "The duty to declare an interest in a proposed contract",
         "The duty to use reasonable care, skill and diligence"
       ],
       answer: 3,
@@ -421,7 +421,7 @@
       stem: "Which of the following is NOT a responsibility of the directors?",
       options: [
         "Approving the financial statements",
-        "Expressing an independent opinion on the financial statements",
+        "Giving an independent opinion on the statements",
         "Keeping adequate accounting records",
         "Assessing whether the company is a going concern"
       ],

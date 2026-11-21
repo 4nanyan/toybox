@@ -16,7 +16,7 @@
       ],
       visual: {
         kind: "compare", title: "The five concepts at a glance",
-        cols: ["Concept", "In practice"],
+        cols: ["Idea", "In practice"],
         rows: [
           { h: "Going concern", cells: ["The business carries on", "Assets at cost, not break-up value"] },
           { h: "Accruals", cells: ["Record when it happens", "Accruals and prepayments at the year end"] },
@@ -59,7 +59,7 @@
     },
     b1b: {
       cap: "More key concepts",
-      tldr: "Prudence, duality, the business entity, historical cost and current value, and substance over form guide how items are recorded and measured.",
+      tldr: "Prudence, duality, the entity concept, cost or current value, and substance over form guide recording and measurement.",
       icon: "scale",
       points: [
         { h: "Prudence", t: "**Caution** when judging under uncertainty, so that assets and income are **not overstated** and liabilities and expenses are **not understated**. It supports **neutrality**: it never allows deliberate understatement to hide reserves." },
@@ -165,9 +165,9 @@
       stem: "Shortly after its year end, the bank withdraws all lending to Penmore Ltd and the directors decide to close the business. Its statements are not yet approved. What is the most likely effect on them?",
       options: [
         "None: the going concern basis applies until the company closes",
-        "Assets are still carried at cost less depreciation",
+        "Assets are still carried at cost less accumulated depreciation",
         "Only the notes change; the figures stay the same",
-        "The going concern basis is dropped and assets are measured at what they will realise"
+        "Assets are measured at what they will realise"
       ],
       answer: 3,
       wrong: { 0: "Once closure is decided before approval, the going concern basis is no longer appropriate.", 1: "Cost less depreciation assumes the assets will be used in a continuing business.", 2: "The basis itself changes, so the figures change too." },
@@ -202,7 +202,7 @@
       stem: "At its year end Reid Ltd has trade receivables of $40,000 and trade payables of $25,000, with different customers and suppliers. How should these appear in its statement of financial position?",
       options: [
         "A net receivable of $15,000 under current assets",
-        "Receivables of $40,000 under current assets and payables of $25,000 under current liabilities",
+        "Receivables of $40,000 and, separately, payables of $25,000",
         "A net payable of $15,000 under current liabilities",
         "Receivables of $65,000 under current assets"
       ],
@@ -215,10 +215,10 @@
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
       stem: "When may a company change one of its accounting policies?",
       options: [
-        "Only if a standard requires it or the change gives reliable and more relevant information",
+        "If a standard requires it or it gives more relevant information",
         "Whenever the change increases reported profit",
         "Whenever a new finance director is appointed",
-        "Only once every five years"
+        "Only once every five years, at a review of all policies"
       ],
       answer: 0,
       wrong: { 1: "Changing policy to raise profit breaks consistency and neutrality.", 2: "A new director is not a reason to change policy.", 3: "There is no fixed timetable for policy changes." },
@@ -273,8 +273,8 @@
       options: [
         "A $900 error in the stationery expense",
         "A $1,500 difference in the petty cash count",
-        "A $2,000 rounding difference in depreciation",
-        "A $3,000 loan to a director that the law requires to be disclosed"
+        "A $2,000 rounding difference in the depreciation charge for the year",
+        "A $3,000 loan to a director, which law requires to be disclosed"
       ],
       answer: 3,
       wrong: { 0: "A small error in an ordinary expense is immaterial in size and nature.", 1: "A small cash difference is immaterial unless it points to wider fraud.", 2: "A rounding difference is neither large nor sensitive." },
@@ -378,7 +378,7 @@
       stem: "Which of the following best describes prudence?",
       options: [
         "Reporting the lowest profit the rules allow",
-        "Caution under uncertainty, so assets and income are not overstated",
+        "Caution so that assets and income are not overstated",
         "Recording gains as soon as they are expected",
         "Valuing every asset at the amount paid for it"
       ],
@@ -416,7 +416,7 @@
       options: [
         "As a sale of $500,000, removing the inventory",
         "As a sale of $550,000, with a profit of $150,000",
-        "As a loan of $500,000, keeping the inventory, with $50,000 as a finance cost",
+        "As a $500,000 loan, with $50,000 of finance cost",
         "As a purchase of inventory for $550,000"
       ],
       answer: 2,
@@ -431,7 +431,7 @@
         "As an expense each time an instalment is paid",
         "Not at all until the final instalment is paid",
         "As inventory held for resale",
-        "As a non-current asset, with a liability for the instalments due"
+        "As a non-current asset, with a liability"
       ],
       answer: 3,
       wrong: { 0: "Expensing instalments ignores the asset Bracken controls.", 1: "Waiting for legal title follows form, not substance.", 2: "The van is used in the business, not held for sale." },

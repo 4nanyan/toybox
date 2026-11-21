@@ -16,7 +16,7 @@
       ],
       visual: {
         kind: "compare", title: "The IFRS bodies and their jobs",
-        cols: ["Body", "Main job"],
+        cols: ["What it is", "Main job"],
         rows: [
           { h: "IFRS Foundation", cells: ["Trustees, the parent body", "Appoints boards, funds and oversees them"] },
           { h: "IASB", cells: ["Accounting standard-setter", "Issues IFRS Accounting Standards"] },
@@ -209,7 +209,7 @@
       stem: "Why does the IASB publish an exposure draft before issuing a new standard?",
       options: [
         "To invite comments from the public before the standard is finalised",
-        "To tell auditors which companies will be inspected",
+        "To tell auditors which listed companies will be inspected next year",
         "To give the IFRS Advisory Council a vote on the final text",
         "To let each country decide the standard's effective date"
       ],
@@ -277,7 +277,7 @@
         "It was set up by national tax authorities to collect carbon levies",
         "It is part of the IASB and issues IFRS Accounting Standards",
         "It audits the sustainability reports of listed companies",
-        "It was created by the IFRS Foundation to set sustainability disclosure standards"
+        "The IFRS Foundation set it up to issue sustainability standards"
       ],
       answer: 3,
       wrong: { 0: "The ISSB is not a government or tax body.", 1: "It is a separate board, and IFRS Accounting Standards come from the IASB.", 2: "The ISSB sets standards; it does not audit anyone's reports." },
@@ -367,8 +367,8 @@
       options: [
         "Whenever the directors think a different treatment is more useful",
         "Whenever the auditor agrees to the departure in writing",
-        "Only if the item is material and the change raises profit",
-        "Only in extremely rare cases where complying would be so misleading it defeats the statements' purpose"
+        "Only if the item is material and the departure raises reported profit",
+        "Only where compliance would be so misleading it defeats their aim"
       ],
       answer: 3,
       wrong: { 0: "Directors' preference is not enough; departures are allowed only in extremely rare cases.", 1: "An auditor's agreement does not create a right to depart from a standard.", 2: "Raising profit is never a ground for departure." },
@@ -382,7 +382,7 @@
         "It no longer needs to prepare tax computations",
         "Its subsidiaries will all report the same profit",
         "It can raise capital more easily from foreign investors",
-        "It no longer has to follow any local company law"
+        "It no longer has to follow any of the local company laws"
       ],
       answer: 2,
       wrong: { 0: "Tax is computed under tax law, which IFRS does not replace.", 1: "Common standards make figures comparable, not equal.", 3: "Local company law still applies alongside accounting standards." },
@@ -394,7 +394,7 @@
       stem: "What is the main advantage of a principles-based approach to accounting standards over a rules-based one?",
       options: [
         "It removes the need for judgement by preparers",
-        "It is harder to avoid by designing transactions around detailed rules",
+        "It is harder to get round with cleverly structured deals",
         "It gives a single correct figure for every estimate",
         "It means companies need not disclose their accounting policies"
       ],
@@ -476,7 +476,7 @@
         "To replace individual standards with one set of principles",
         "To help the IASB develop standards based on consistent concepts",
         "To set the rules auditors follow when testing accounts",
-        "To decide how much tax a company owes"
+        "To decide how much tax each company owes on its profits"
       ],
       answer: 1,
       wrong: { 0: "The Framework sits behind the standards; it does not replace them.", 2: "Auditing has its own standards; the Framework is about reporting concepts.", 3: "Tax is set by tax law, not by the Framework." },

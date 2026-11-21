@@ -68,7 +68,7 @@
       answer: 3,
       wrong: { 0: "Managers can obtain any internal information they need, so they are not the main audience.", 1: "Employees use the statements but are not the primary users named by IFRS.", 2: "Tax authorities use the figures but can require specific returns." },
       why: "IFRS names existing and potential investors, lenders and other creditors as primary users: they provide resources and cannot demand tailored reports.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-02", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -77,7 +77,7 @@
       cols: ["Return and growth", "Short-term liquidity", "Long-term ability to repay", "Taxable profit"],
       answer: [1, 0, 3, 2],
       why: "Suppliers on short credit care about being paid soon (liquidity). Shareholders look for return and growth. Tax authorities assess tax on profit. A long-term lender asks whether interest and the loan will be paid over years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -86,7 +86,7 @@
       answer: 0,
       wrong: { 1: "Payables matter most to suppliers judging whether they will be paid.", 2: "Staff numbers interest employees and the public more than an investor.", 3: "The tax rate is set by law and tells him little about Penmore's prospects." },
       why: "A potential investor wants to judge the return he can expect: past profit and dividends help him assess future returns and risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-04", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -95,7 +95,7 @@
       answer: [0, 2],
       wrong: { 1: "Long-term investors care about return and growth over years more than next month's payments.", 3: "Statisticians collect figures on the economy, not on the business's ability to pay." },
       why: "Suppliers give short credit and an overdraft is repayable on demand, so both focus on liquidity: cash and assets soon turning into cash against debts soon due.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-05", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -104,7 +104,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Employees and unions use profit to support pay claims; tax is assessed starting from accounting profit; the public looks at jobs and community impact. Customers relying on long-term supply care whether the business will survive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -113,7 +113,7 @@
       answer: 1,
       wrong: { 0: "That is a supplier's concern, not a customer's.", 2: "Working out tax is the tax authority's role.", 3: "Dividends are decided by Orrin's directors and interest shareholders." },
       why: "A customer relying on long-term supply, servicing or warranties wants to know that the business will continue, so it looks at Orrin's stability and profitability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-07", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -122,7 +122,7 @@
       answer: 3,
       wrong: { 0: "Managers prepare and can read them; nothing prevents this.", 1: "Managers use many internal reports, not only the tax return.", 2: "The statements report the results of their management." },
       why: "Managers can ask for any report they want from inside the business, so general purpose statements are aimed at outsiders who cannot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-08", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -131,7 +131,7 @@
       answer: 0,
       wrong: { 1: "Share price is an investor's concern.", 2: "Staff numbers interest employees and the public.", 3: "Higher dividends interest shareholders; lenders may prefer cash kept in the business." },
       why: "Lenders want the interest paid when due and the loan repaid, so they look at cash flows, profit and the assets that secure the loan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-09", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -140,7 +140,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: suppliers care whether they will be paid.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: staff look at stability and the ability to pay wages." },
       why: "Employees want to know whether their jobs, pay and pensions are secure. Suppliers want to know whether they will be paid on time, a question of liquidity, not dividends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-10", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -149,7 +149,7 @@
       cols: ["Pay and job security", "Information on the economy", "Effect on the community", "Risk of non-payment"],
       answer: [0, 1, 2, 3],
       why: "Unions bargain over pay and jobs; statistics offices compile national figures; residents care about jobs and the environment nearby; a credit insurer judges whether the company will pay its suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-11", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -158,16 +158,16 @@
       answer: [0, 2],
       wrong: { 1: "Management can get internal information and is not a primary user.", 3: "The media may read the statements but is not named as a primary user." },
       why: "Primary users are existing and potential investors, lenders and other creditors. A bank considering a loan is a potential lender; a potential shareholder is a potential investor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 2,
-      stem: "Tova owns shares in Kestrel Ltd but takes no part in running it. She wants to judge whether the directors have used the company's resources well. Which purpose of the financial statements is she relying on?",
-      options: ["Stewardship", "Liquidity", "Taxation", "Economic statistics"],
+      stem: "Brannock Bank is deciding whether to make a secured loan to Ostry Ltd. Which information in Ostry's financial statements will help it MOST to judge what security Ostry can offer?",
+      options: ["The assets in the statement of financial position", "The revenue in the statement of profit or loss", "The dividends in the statement of changes in equity", "The accounting policies set out in the notes"],
       answer: 0,
-      wrong: { 1: "Liquidity is about paying debts as they fall due, a supplier's or lender's concern.", 2: "Taxation is the tax authority's use.", 3: "Statistics is the government's use." },
-      why: "Shareholders who do not manage the company rely on the statements to judge management's stewardship of the resources they provided.",
-      rev: []
+      wrong: { 1: "Revenue shows trading activity, not the assets a lender could take if the loan is not repaid.", 2: "Dividends show what was paid to shareholders, not what could secure a loan.", 3: "The policies explain how figures are measured but do not list the assets available." },
+      why: "A secured lender looks at the assets the borrower controls, shown in the statement of financial position, since these could be charged as security for repayment.",
+      rev: ["fact"]
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -176,7 +176,7 @@
       answer: 2,
       wrong: { 0: "A potential investor relies on published statements to judge return and risk.", 1: "A supplier relies on them to judge whether it will be paid.", 3: "A bank relies on them, among other information, to judge repayment." },
       why: "A production manager works inside the company and gets detailed internal reports, so has little need of the general purpose statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-14", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -185,7 +185,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Suppliers on short credit and an overdraft lender need the company to pay soon. A long-term shareholder looks at return and growth; statisticians collect economic data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -194,7 +194,7 @@
       answer: 1,
       wrong: { 0: "Users' needs differ: lenders focus on repayment, investors on return.", 2: "Most users cannot demand tailored reports, which is why general purpose statements exist.", 3: "A company's statements are public, and many users rely on them." },
       why: "Although users ask different questions, they share needs for information on financial position, performance and cash flows, which one general purpose set provides.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
