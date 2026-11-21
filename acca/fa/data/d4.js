@@ -466,8 +466,8 @@
       id: "d4a-10", o: "d4a", type: "mc", marks: 2, diff: 2,
       stem: "Under IAS 16, when should the cost of an item of property, plant and equipment be recognised as an asset?",
       options: [
-        "When legal title has passed and the item has been paid for",
-        "When future economic benefits are probable and its cost can be measured reliably",
+        "When legal title has passed and the full price has been paid",
+        "When benefits are probable and cost can be measured reliably",
         "When it costs more than $1,000 and will last at least five years",
         "When it has been insured and entered in the asset register"
       ],
@@ -505,7 +505,7 @@
       options: [
         "Because the machine could later be sold for more than it cost",
         "Because the machine was bought with cash rather than on credit",
-        "Because the machine brings benefits over several years, so its cost is spread over them",
+        "Its benefits come over several years, so its cost is spread over them",
         "Because only expenses below a set amount may be charged to profit or loss"
       ],
       answer: 2,
@@ -727,13 +727,13 @@
       id: "d4c-04", o: "d4c", type: "mc", marks: 2, diff: 1,
       stem: "Weald Printers sells an old guillotine and receives $1,800 by bank transfer. Which journal records the proceeds?",
       options: [
-        "Dr Bank $1,800, Cr Sales revenue $1,800",
         "Dr Bank $1,800, Cr Disposal $1,800",
+        "Dr Bank $1,800, Cr Sales revenue $1,800",
         "Dr Disposal $1,800, Cr Bank $1,800",
         "Dr Bank $1,800, Cr Machinery cost $1,800"
       ],
-      answer: 1,
-      wrong: { 0: "Proceeds from selling a non-current asset are not sales revenue.", 2: "Debit and credit are swapped: money has come in, so the bank is debited.", 3: "The cost account is cleared with the asset's cost, not with the proceeds." },
+      answer: 0,
+      wrong: { 1: "Proceeds from selling a non-current asset are not sales revenue.", 2: "Debit and credit are swapped: money has come in, so the bank is debited.", 3: "The cost account is cleared with the asset's cost, not with the proceeds." },
       why: "Cash in is a debit to the bank. The proceeds are credited to the disposal account, where they are compared with the asset's carrying amount.",
       rev: []
     },
@@ -909,9 +909,9 @@
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 2, diff: 2,
       stem: "Fenby Florists buys a new van with a list price of $32,000. The garage allows $6,500 for Fenby's old van, which has a carrying amount of $5,000, and Fenby pays $25,500. At what cost is the new van recorded?",
-      options: ["$25,500", "$32,000", "$38,500", "$30,500"],
-      answer: 1,
-      wrong: { 0: "Only the cash paid has been recorded; the allowance is also part of the price paid.", 2: "The allowance has been added on top of the full price, counting it twice.", 3: "The old van's carrying amount has been added to the cash; the allowance, not the carrying amount, is what was given." },
+      options: ["$32,000", "$25,500", "$38,500", "$30,500"],
+      answer: 0,
+      wrong: { 1: "Only the cash paid has been recorded; the allowance is also part of the price paid.", 2: "The allowance has been added on top of the full price, counting it twice.", 3: "The old van's carrying amount has been added to the cash; the allowance, not the carrying amount, is what was given." },
       why: "The new asset is recorded at its full price of $32,000: cash of $25,500 plus the old van given in part exchange at its allowance of $6,500.",
       rev: []
     },
@@ -971,13 +971,13 @@
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 1,
       stem: "When a non-current asset is sold, which amount is reported in profit or loss for the year?",
       options: [
-        "The sale proceeds",
-        "The asset's carrying amount",
-        "The asset's original cost",
-        "The difference between the proceeds and the carrying amount"
+        "The sale proceeds received for the asset",
+        "The asset's carrying amount at the date of sale",
+        "The asset's original cost less the proceeds",
+        "Proceeds less the asset's carrying amount"
       ],
       answer: 3,
-      wrong: { 0: "Proceeds go to the disposal account, not straight to profit or loss.", 1: "The carrying amount is removed from the statement of financial position, not expensed whole.", 2: "Cost is cleared through the disposal account; most of it was charged earlier as depreciation." },
+      wrong: { 0: "Proceeds go to the disposal account, not straight to profit or loss.", 1: "The carrying amount is removed from the statement of financial position, not expensed whole.", 2: "Comparing with cost ignores the depreciation already charged on the asset." },
       why: "Only the gain or loss on disposal, proceeds less carrying amount, reaches profit or loss.",
       rev: []
     },
@@ -1060,10 +1060,10 @@
       id: "d4e-04", o: "d4e", type: "mc", marks: 2, diff: 1,
       stem: "How is a gain on the upward revaluation of land shown in a company's financial statements?",
       options: [
-        "As other income within profit for the year",
-        "As other comprehensive income, and in the revaluation surplus within equity",
+        "As other income included within profit for the year",
+        "In other comprehensive income and the revaluation surplus",
         "As a direct addition to retained earnings",
-        "As a non-current liability until the land is sold"
+        "As a non-current liability until the land is eventually sold"
       ],
       answer: 1,
       wrong: { 0: "A revaluation gain is unrealised and is not part of profit for the year.", 2: "The gain is held in a separate reserve, the revaluation surplus, not in retained earnings.", 3: "A surplus is part of equity, not an amount owed to anyone." },
@@ -1255,9 +1255,9 @@
       id: "d4f-07", o: "d4f", type: "mc", marks: 2, diff: 3,
       stem: "Kilbride Ltd sold a revalued building. Its disposal account so far is shown below. What does the account show?",
       table: { caption: "Disposal account", head: ["Debit", "$", "Credit", "$"], rows: [["Buildings valuation", "420,000", "Accumulated depreciation", "21,000"], ["", "", "Bank", "380,000"]] },
-      options: ["A gain of $19,000", "A loss of $40,000", "A loss of $61,000", "A loss of $19,000"],
-      answer: 3,
-      wrong: { 0: "Debits ($420,000) exceed credits ($401,000): a loss, not a gain.", 1: "Accumulated depreciation since the revaluation has been left out.", 2: "Accumulated depreciation has been treated as a debit instead of a credit." },
+      options: ["A loss of $19,000", "A gain of $19,000", "A loss of $40,000", "A loss of $61,000"],
+      answer: 0,
+      wrong: { 1: "Debits ($420,000) exceed credits ($401,000): a loss, not a gain.", 2: "Accumulated depreciation since the revaluation has been left out.", 3: "Accumulated depreciation has been treated as a debit instead of a credit." },
       why: "Carrying amount: $420,000 - $21,000 = $399,000. Proceeds $380,000 fall short by $19,000: a loss on disposal of $19,000.",
       rev: []
     },
@@ -1411,10 +1411,10 @@
       id: "d4g-06", o: "d4g", type: "mc", marks: 2, diff: 2,
       stem: "Quarry Ltd carries its land and buildings at revalued amounts. Which of these must it disclose about the revaluation?",
       options: [
-        "The name of the valuer and the fee charged",
-        "The effective date of the revaluation and whether an independent valuer was involved",
+        "The name of the valuer who carried it out and the fee charged",
+        "The revaluation date and whether an independent valuer was involved",
         "The price at which the buildings are expected to be sold",
-        "The revalued amount of every other company in the same industry"
+        "The revalued amounts of other companies' buildings in the same industry"
       ],
       answer: 1,
       wrong: { 0: "IAS 16 asks whether an independent valuer was involved, not the valuer's name or fee.", 2: "A revaluation measures fair value; no expected selling price is disclosed.", 3: "Disclosures cover the company's own assets only." },
@@ -1427,7 +1427,7 @@
       options: [
         "A new asset was entered in the register but not in the ledger",
         "A disposal was recorded in the ledger but not in the register",
-        "An asset was scrapped and removed from the register but not from the ledger",
+        "A scrapped asset left the register but not the ledger",
         "Depreciation was charged in the ledger but not in the register"
       ],
       answer: 2,
