@@ -261,7 +261,8 @@
         <p class="aq-task">${esc(E.task(q))}${q.type === 'mr' ? ` <span class="aq-count" id="aq-count">0 of ${q.answer.length} chosen</span>` : ''}</p>
         <div id="ans"></div>
       </div>
-      ${q.type === 'mc' ? '' : '<button type="button" class="btn-solid check-btn" id="check" disabled>Check</button>'}
+      <div class="aq-acts">${q.type === 'mc' ? '' : '<button type="button" class="btn-solid check-btn" id="check" disabled>Check</button>'}
+        <button type="button" class="btn-text aq-idk" id="idk">I don't know</button></div>
       <div class="answer-sheet" id="sheet" aria-live="polite"></div>
     </div>`;
     const box = document.getElementById('ans'), check = document.getElementById('check'), sheet = document.getElementById('sheet'), count = document.getElementById('aq-count');
@@ -278,25 +279,32 @@
       onPick: () => finish()
     });
     if (check) check.onclick = () => finish();
-    function finish() {
+    // "I don't know": counts as wrong at once and shows the answer, so a lucky guess never passes for knowing it
+    // (practice only: the mock has no such button, as the exam takes no marks off a wrong answer)
+    const idk = document.getElementById('idk');
+    idk.onclick = () => finish(true);
+    function finish(gaveUp) {
       if (answered) return; answered = true;
-      const ok = E.right(q, ctl.value());
+      const ok = !gaveUp && E.right(q, ctl.value());
       // (the sound first, then the drawing)
       const d = decide(ok);
       combo = ok ? combo + 1 : 0;
       if (d.partDone) A.sound.partDone(); else if (d.learnt) A.sound.learnt(); else if (ok) A.sound.correct(combo); else A.sound.wrong();
       ctl.show();
       if (check) check.hidden = true;
+      idk.hidden = true;
       const run = page.querySelector('.aq-run');
       if (run && c.need) run.outerHTML = dotsHtml(d.full ? c.need : ok ? Math.min(c.need, c.run + 1) : 0, c.need);
       const key = q.type === 'match' ? '' : `<p class="aq-key"><span>Answer</span> ${esc(E.keyText(q))}</p>`;
       sheet.innerHTML = `${d.learnt ? `<div class="aq-learnt"><span class="aq-medal">${d.partDone ? svg(PIC.star, 2.2) : svg(PIC.tick, 3)}</span><div><b>${d.partDone ? `${esc(part.code)} complete` : 'Outcome learnt'}</b>
           <em>${d.partDone ? 'Every outcome of this part is in your review' : esc(cur ? `${cur.ref} · in your review from tomorrow` : '')}</em></div></div>` : ''}
         <button type="button" class="aq-grip" id="grip" aria-expanded="true" aria-label="Hide the explanation"><i></i></button>
-        <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${svg(ok ? PIC.tick : PIC.cross, 3)}</span><b>${ok ? 'Right' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
+        <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${svg(ok ? PIC.tick : PIC.cross, 3)}</span><b>${ok ? 'Right' : gaveUp ? 'Here is the answer' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
         ${ok ? '' : key}${E.whyHtml(q)}
         <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
       sheet.classList.add('up'); sheet.parentNode.classList.add('answered');
+      // Terms in the question are marked only now (before an answer, a definition could give the answer away)
+      if (G) G.mark(page.querySelector('.aq-stem'));
       // The sheet folds down to its verdict and Next, so the answers under it can be seen (a tap on its grip or
       // verdict, or a swipe down on it), and opens again the same way
       const grip = document.getElementById('grip');

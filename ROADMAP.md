@@ -822,6 +822,11 @@ the lesson's definition (43 definitions corrected: e.g. IAS 28's 20% for signifi
 check_paper.js checks the glossary; acca/tools/tests/gloss.js tests the feature (key terms, marking, the card,
 nothing in answer choices or the mock). Tested in headless Chromium for BT, MA and FA. Not tested: a real phone,
 Safari/iOS.
+- Same day, owner's asks: a question marks no terms until it has been answered (a definition could give the answer
+  away); the answer sheet and, after the answer, the question itself are marked. Practice questions (learning,
+  mixed, review) have an "I don't know" button: it counts as a wrong answer at once and shows the answer, so a lucky
+  guess never passes for knowing an outcome. The mock has no such button: the exam takes no marks off a wrong answer,
+  so there a guess is always worth making.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

@@ -34,6 +34,13 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero');
   await page.click('.po-row .po-head'); await page.click('.po-row [data-act="questions"]'); await page.waitForSelector('.aq'); await page.waitForTimeout(400);
   ok(await page.locator('.ac-opt .gl, .ac-seg .gl').count() === 0, 'answer choices carry no term buttons');
+  ok(await page.locator('.aq-stem .gl').count() === 0, 'a question marks no terms before it is answered');
+  // "I don't know": counts as wrong, shows the answer, and then the question's terms are marked
+  await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.waitForTimeout(300);
+  ok(/Here is the answer/.test(await page.locator('.aq-verdict').textContent()), '"I don\'t know" shows the answer as not known');
+  ok(await page.locator('#idk').isHidden(), 'the button goes once the question is answered');
+  const prog = await page.evaluate(k => JSON.parse(localStorage.getItem(k) || '{}'), `acca-${PAPER}-${PART}-v1`);
+  ok(Object.values(prog.st || {}).some(v => Array.isArray(v) && v[1] >= 1), 'it counts as a wrong answer');
   await page.goto(U0 + 'mock/'); await page.waitForSelector('#go'); await page.click('#go'); await page.waitForSelector('.mock-nav'); await page.waitForTimeout(400);
   ok(await page.locator('.gl').count() === 0, 'the mock marks nothing');
   ok(!errors.length, `no page errors ${JSON.stringify(errors)}`);
