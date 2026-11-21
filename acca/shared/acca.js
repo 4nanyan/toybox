@@ -139,5 +139,7 @@
   // hold), else it falls asleep after a minute and the next sound comes late
   const holdAwake = () => { if (window.ToyboxCafe && ToyboxCafe.hold) { try { ToyboxCafe.hold(prefs.sound); } catch (e) {} } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', holdAwake); else holdAwake();
-  window.Acca = { sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
+  // The paper's glossary (acca/<paper>/data/glossary.js) for the tap-to-define help; null when it cannot be had
+  const gloss = dataPath => E.load(`${dataPath}glossary.js?v=${DATA_V}`).then(() => window[`ACCA_${PAPER.toUpperCase()}_GLOSS`] || null, () => null);
+  window.Acca = { gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();

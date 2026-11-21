@@ -303,3 +303,24 @@ body.fx-open { overflow: hidden; }
 .fx-t tbody th { color: var(--text-2); background: var(--surface-2); position: sticky; left: 0; }
 .fx-t tbody tr:nth-child(5n) > * { border-bottom: 1px solid var(--line); }
 .aq-stem:has(.aq-table, .aq-chart) .aq-ask { font-size: 16px; }
+
+/* Tap-to-define (gloss.js): a term reads as text with a dotted line under it; its card sits at the foot of the screen */
+.gl { display: inline; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; line-height: inherit; cursor: help;
+  text-decoration: underline dotted; text-decoration-color: rgba(var(--c-rgb), 0.55); text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+  -webkit-tap-highlight-color: rgba(var(--c-rgb), 0.15); border-radius: 3px; }
+.gl[aria-expanded="true"] { background: rgba(var(--c-rgb), 0.12); text-decoration-color: var(--c); }
+.gl:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.gl-pop { position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); max-width: 560px; margin: 0 auto;
+  padding: 14px 44px 14px 16px; border-radius: 16px; background: var(--surface); color: var(--text); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18), inset 0 0 0 1px var(--line); }
+.gl-pop[hidden] { display: none; }
+.gl-t { margin: 0 0 4px; font-weight: 800; font-size: 15px; color: var(--c); }
+.gl-d { margin: 0; font-size: 15px; line-height: 1.5; }
+.gl-x { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border: 0; background: none; font-size: 22px; color: var(--text-2); cursor: pointer; }
+/* The terms a part teaches, on its page */
+.po-terms { margin: 0 0 18px; border-radius: 16px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.po-terms summary { display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; font-weight: 800; cursor: pointer; }
+.po-terms summary span { padding: 1px 8px; border-radius: 999px; background: rgba(var(--c-rgb), 0.12); color: var(--c); font-size: 13px; }
+.po-terms dl { margin: 0; padding: 0 16px 8px; }
+.po-terms dl > div { padding: 10px 0; border-top: 1px solid var(--line); }
+.po-terms dt { font-weight: 700; }
+.po-terms dd { margin: 2px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.45; }

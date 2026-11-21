@@ -23,6 +23,9 @@
   const mode = qs.get('mode') === 'mixed' ? 'mixed' : qs.get('mode') === 'review' ? 'review' : 'set';
   let b = null;
 
+  // Tap-to-define (acca/shared/gloss.js): the terms in whatever the page draws become buttons with a definition
+  const G = window.AccaGloss;
+  const glossReady = G ? A.gloss('../data/').then(list => G.init(list) && (G.watch(page), true)) : Promise.resolve(false);
   A.bank('../data/').then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = empty('warn', 'The questions could not be loaded', 'Check the connection and reload the page.', '<button type="button" class="btn-solid" onclick="location.reload()">Reload</button>'); });
 
   const fit = on => document.body.classList.toggle('fit', on);
@@ -111,8 +114,16 @@
         ${next ? `<button type="button" class="btn-solid po-next" id="po-next"><span>${done.length ? 'Continue' : 'Start'}</span><small>${esc(next.ref)} · ${esc(next.text)}</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>`
           : `<p class="po-all">Every outcome learnt. They come back in the review.</p><div class="btn-row"><a class="btn-solid" href="./?mode=mixed&amp;areas=${part.area}">Mixed practice on area ${part.area.toUpperCase()}</a></div>`}
       </section>
+      <div id="po-terms"></div>
       <h2 class="sec-h">Outcomes</h2>
       <ol class="po-list">${part.outcomes.map(row).join('')}</ol>`;
+    // The terms this part teaches, with their plain-English definitions: a warm-up before its lessons
+    glossReady.then(ok => {
+      const at = document.getElementById('po-terms'), list = ok ? G.partList(part.id) : [];
+      if (!at || !list.length) return;
+      at.innerHTML = `<details class="po-terms"><summary>Key terms <span>${list.length}</span></summary>
+        <dl>${list.map(e => `<div><dt>${esc(e.t)}</dt><dd>${esc(e.d)}</dd></div>`).join('')}</dl></details>`;
+    });
     window.scrollTo(0, 0);
     const nb = document.getElementById('po-next');
     if (nb) nb.onclick = () => { A.sound.page(); begin(next); showLesson(next, true); };
