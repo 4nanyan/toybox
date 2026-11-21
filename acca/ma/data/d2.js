@@ -338,7 +338,7 @@
       answer: 2,
       wrong: { 0: "The limit may be sales demand or a scarce resource, whatever its cost.", 1: "Its budget is drawn up first, but the factor itself is the limit on activity, not a budget.", 3: "Past variances do not decide what limits activity in the coming period." },
       why: "The principal budget factor is whatever caps activity in the budget period, most often sales demand. Every other budget is built to fit within it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       answer: 1,
       wrong: { 0: "Demand allows 12,000 units, but material allows only 10,000.", 2: "Labour allows 30,000 ÷ 2.5 = 12,000 units, more than material allows.", 3: "Machine time has the fewest hours, but it allows 9,000 ÷ 0.8 = 11,250 units, more than material allows." },
       why: "Convert each resource into units: material 50,000 ÷ 5 = 10,000; labour 12,000; machines 11,250; demand 12,000. Material gives the lowest output, so it limits activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-03", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
         "The lowest is 6,000 units, set by labour, the principal budget factor."
       ],
       why: "Output is capped by the factor that allows the fewest units. Labour allows 6,000 units, below every other factor and below demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-04", o: "d2a", type: "mr", marks: 2, diff: 1,
@@ -378,7 +378,7 @@
       answer: [1, 3],
       wrong: { 0: "An accounting policy changes reported cost, not how much can be made or sold.", 2: "The manual sets out procedures; it does not limit activity.", 4: "A fixed rent is a cost, but it does not limit how much can be made or sold." },
       why: "A principal budget factor limits activity. Sales demand is the usual one; a scarce resource such as skilled labour can also be.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-05", o: "d2a", type: "match", marks: 2, diff: 1,
@@ -392,7 +392,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Most firms can make more than they can sell, so demand is the usual limit, and its budget comes first. The factor can change over time, and it may be demand, cash or space rather than a production resource.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-06", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -401,16 +401,16 @@
       answer: 3,
       wrong: { 0: "The cash budget needs the sales and cost budgets first.", 1: "Production is worked out from sales, so it cannot come first.", 2: "The master budget sums up all the others, so it comes last." },
       why: "With spare capacity, sales demand is the principal budget factor, so the sales budget comes first and production and the rest follow from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-07", o: "d2a", type: "mc", marks: 2, diff: 2,
-      stem: "Ingleby Joinery has more orders than it can meet because it cannot recruit enough qualified joiners. Material and machine time are freely available. Which budget should it prepare first?",
+      stem: "Ingleby Joinery has more orders than it can meet because it cannot recruit enough qualified joiners. Material and machine time are freely available. Which budget sets the level of activity that all of Ingleby's other budgets, the sales budget included, must fit within?",
       options: ["The labour budget", "The sales budget", "The materials purchases budget", "The cash budget"],
       answer: 0,
-      wrong: { 1: "Demand exceeds what can be made, so sales are set by what the joiners can produce.", 2: "Material is freely available, so it does not limit activity.", 3: "The cash budget follows the operating budgets." },
-      why: "Skilled labour is the principal budget factor, so the labour budget comes first. Sales are then budgeted at what the available joiners can make.",
-      rev: []
+      wrong: { 1: "Demand exceeds what can be made, so the sales budget is set by what the joiners can produce, not the other way round.", 2: "Material is freely available, so it does not limit activity.", 3: "The cash budget follows the operating budgets and limits nothing here." },
+      why: "Skilled labour is the principal budget factor, so the labour budget sets the ceiling. Sales and every other budget are then built to what the available joiners can make.",
+      rev: ["fact"]
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the factor is most often sales demand, and may be labour, machine time, space or cash.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: budgets not built round the limit may plan output that cannot be made or sold." },
       why: "Starting from the limiting factor keeps the budget achievable, so statement 1 is right. The factor is not always a bought-in material, so statement 2 is wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-09", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
       answer: 1,
       wrong: { 0: "The factor may be outside management's control, such as demand.", 2: "This is an internal planning choice, not an audit rule.", 3: "Many budgets are in money; the factor's budget may be in units or hours." },
       why: "Whatever limits activity sets the ceiling for all other plans, so starting there keeps the functional budgets achievable and consistent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -442,7 +442,7 @@
       answer: 2,
       wrong: { 0: "Customers are turned away, so demand is higher than she can supply.", 1: "Flour is easy to find, so it does not limit output.", 3: "Staff are easy to find, so labour does not limit output." },
       why: "Output is capped by the one oven, which is already fully used. Machine (oven) capacity is the limiting factor, not demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-11", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 3,
       wrong: { 0: "Overtime adds skilled hours, so it eases the limit.", 1: "Subcontracting gets the work done without using scarce in-house hours.", 2: "Training adds to the supply of skilled labour." },
       why: "Demand is not the limit: Leyburn already cannot meet it. Raising demand further does nothing to increase the skilled hours available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-12", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -468,7 +468,7 @@
         "Unmet demand = 20,000 - 18,000 = 2,000 units."
       ],
       why: "Machine hours allow 18,000 units, below demand, so machine time limits activity and 2,000 units of demand cannot be met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-13", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -482,7 +482,7 @@
       cols: ["Sales demand", "Labour", "Machine capacity", "Cash"],
       answer: [3, 1, 0, 2],
       why: "The charity is limited by the funds it raises, the builder by its bricklayers, the hotel by guests (it has spare rooms) and the quarry by its one crusher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
       answer: 1,
       wrong: { 0: "The factor can change during the year; a budget built on the old limit is now unachievable.", 2: "Production, materials, labour and sales budgets all depend on the limit, not just cash.", 3: "Sales cannot be raised when material limits what can be made." },
       why: "Material has become the limiting factor, so the budgets drawn from sales demand no longer fit. They should be revised from the new limit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-15", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
       answer: [0, 3],
       wrong: { 1: "A charity is often limited by the funds it can raise, not by demand.", 2: "It is a limit on activity, not a product chosen for its profit.", 4: "A costly resource may be freely available; the limit is what is scarce." },
       why: "The principal budget factor goes by several names and must be found first, because every functional budget is built to fit within it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d2b: functional budgets
@@ -525,7 +525,7 @@
         "= 12,600 units."
       ],
       why: "Production must meet sales and raise finished goods inventory from 1,800 to 2,400 units, so it is 600 units above sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -535,7 +535,7 @@
       answer: 1,
       wrong: { 0: "This deducts closing inventory and adds opening inventory, the wrong way round.", 2: "This adds closing inventory of 600 units but leaves out the 500 units already held.", 3: "This is April's sales, ignoring the rise in inventory from 500 to 600 units." },
       why: "Opening inventory = 10% x 5,000 = 500; closing = 10% x 6,000 = 600. Production = 5,000 + 600 - 500 = 5,100 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-03", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -547,7 +547,7 @@
         "Usage = 4,000 x 3.125 kg = 12,500 kg."
       ],
       why: "A loss that is a share of input means grossing up: output content ÷ (1 - loss rate). Multiplying 3 kg by 1.04 would understate the input needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-04", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 3,
       wrong: { 0: "This deducts closing inventory and adds opening inventory, the wrong way round (19,000 kg).", 1: "This adds the closing inventory but leaves out the 3,000 kg already held (20,000 kg).", 2: "This prices usage, ignoring the planned fall in inventory." },
       why: "Purchases = usage + closing - opening inventory = 18,000 + 2,000 - 3,000 = 17,000 kg; 17,000 x $6 = $102,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-05", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
         "Labour cost = 12,500 x $18 = $225,000."
       ],
       why: "Idle time is a share of hours paid, so productive hours are grossed up by dividing by (1 - 0.04). Multiplying by 1.04 would give 12,480 hours and too low a cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-06", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -577,7 +577,7 @@
       answer: 2,
       wrong: { 0: "Adding 5% of good output understates the rejects, which are 5% of all units made.", 1: "This deducts the rejects instead of making extra units to replace them.", 3: "This ignores the units that will be scrapped." },
       why: "Good units are 95% of units made, so units made = 9,500 ÷ 0.95 = 10,000; 500 of them (5%) fail.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-07", o: "d2b", type: "match", marks: 2, diff: 1,
@@ -586,11 +586,11 @@
       cols: ["Production budget", "Materials purchases budget", "Labour budget", "Cash budget"],
       answer: [1, 3, 0, 2],
       why: "Units to make come from the production budget; kg to buy from materials purchases; hours to pay from the labour budget; receipts from customers from the cash budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-08", o: "d2b", type: "num", marks: 2, diff: 2,
-      stem: "Gorsey Ltd plans to make 8,000 units next year, each taking 0.5 machine hours. Variable production overhead is $3 a machine hour. Fixed production overhead is $40,000, which includes $6,000 of depreciation. What is the production overhead budget? Give your answer to the nearest $.",
+      stem: "Gorsey Ltd plans to make 8,000 units next year, each taking 0.5 machine hours. Variable production overhead is $3 a machine hour. Fixed production overhead is budgeted at $40,000; this total includes $6,000 of depreciation of factory machinery. What is the total production overhead cost budget for the year? Give your answer to the nearest $.",
       answer: { value: 52000, dp: 0, unit: "$" },
       steps: [
         "Machine hours = 8,000 x 0.5 = 4,000 hours.",
@@ -599,7 +599,7 @@
         "Production overhead budget = $12,000 + $40,000 = $52,000."
       ],
       why: "The overhead budget includes every overhead cost, depreciation too. Depreciation is left out only of the cash budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the price rise.", 1: "This applies the new price of $53 to the whole year.", 3: "This applies the higher price to the first half instead of the second." },
       why: "January to June: 10,000 x $50 = $500,000. July to December: 12,000 x $53 = $636,000. Total $1,136,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-10", o: "d2b", type: "mr", marks: 2, diff: 1,
@@ -623,7 +623,7 @@
       answer: [0, 2],
       wrong: { 1: "Raw material inventory affects the purchases budget, not production.", 3: "When demand limits activity the sales budget comes first.", 4: "Closing inventory is added and opening deducted, not the other way round." },
       why: "Production = sales + closing - opening finished goods, in units. Building inventory up means making more than is sold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-11", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -637,12 +637,12 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Usage = production x material per unit, and building raw material inventory means buying more. Idle time and rejects both increase what must be paid for or made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-12", o: "d2b", type: "num", marks: 2, diff: 3,
       stem: "Ilkley Ltd's budget for next month is shown below. Each unit uses 4 kg of material. What is the materials purchases budget in kg? Give your answer to the nearest kg.",
-      table: { caption: "Ilkley Ltd: next month", head: ["Item", "Opening", "Closing"], rows: [["Sales (units)", "6,000", "-"], ["Finished goods (units)", "800", "500"], ["Raw material (kg)", "5,000", "4,000"]] },
+      table: { caption: "Ilkley Ltd: next month", head: ["Item", "Budget"], rows: [["Sales for the month (units)", "6,000"], ["Opening finished goods (units)", "800"], ["Closing finished goods (units)", "500"], ["Opening raw material (kg)", "5,000"], ["Closing raw material (kg)", "4,000"]] },
       answer: { value: 21800, dp: 0, unit: "kg" },
       steps: [
         "Production = 6,000 + 500 - 800 = 5,700 units.",
@@ -650,7 +650,7 @@
         "Purchases = 22,800 + 4,000 - 5,000 = 21,800 kg."
       ],
       why: "Work in order: finished goods inventory gives production, production gives usage, and raw material inventory turns usage into purchases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-13", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -664,7 +664,7 @@
       answer: 0,
       wrong: { 1: "Overtime premium changes the cost per hour, not the number of hours.", 2: "Units sold from inventory need no labour this period, so they would reduce hours, not add to them.", 3: "Hours are worked out first and then priced, not the other way round." },
       why: "Idle time (waiting, breakdowns) is paid but unproductive, so hours paid = productive hours ÷ (1 - idle time %), more than the hours of actual work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-14", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -674,7 +674,7 @@
       answer: 3,
       wrong: { 0: "This swaps the hours per unit between the two products.", 1: "This uses the simple average of 2 hours a unit, ignoring the different volumes.", 2: "This includes Arc only and leaves out Bolt." },
       why: "Hours = 2,400 x 1.5 + 1,600 x 2.5 = 3,600 + 4,000 = 7,600. At $20 an hour, cost = $152,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -683,7 +683,7 @@
       answer: 1,
       wrong: { 0: "Production exceeds sales only when inventory is built up.", 2: "Production equals sales only when inventory is unchanged.", 3: "Production = sales + closing - opening inventory, so the two are directly linked." },
       why: "Part of the sales will be met from inventory already held, so fewer units need to be made than are sold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d2c: cash budgets
@@ -699,7 +699,7 @@
       answer: 1,
       wrong: { 0: "Wages are paid in cash, so they are a payment in the cash budget.", 2: "A loan brings cash in, so it is a receipt.", 3: "Capital spending is a payment when it is paid." },
       why: "Depreciation spreads an asset's cost over its life in the statement of profit or loss; no cash moves when it is charged, so it has no place in a cash budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-02", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
         "March receipts = $13,500 + $25,000 + $7,200 = $45,700. The 2% irrecoverable debts are never received."
       ],
       why: "Each month's receipts collect parts of several months' sales, following the collection pattern. Irrecoverable debts never become cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -722,7 +722,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the 2% discount taken by early payers.", 1: "This takes the discount off all receipts, including those paid a month later.", 3: "This applies the June share to May sales and the May share to June sales." },
       why: "June sales paid in June: 40% x $90,000 x 98% = $35,280. May sales paid in June: 60% x $80,000 = $48,000. Total $83,280.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-04", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
         "March payments = $5,760 + $15,000 = $20,760."
       ],
       why: "Payments follow the supplier terms; the discount reduces only the part paid early.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-05", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: 3,
       wrong: { 0: "This treats depreciation as a payment, but it moves no cash.", 1: "This treats the opening overdraft as money in the bank.", 2: "This leaves out the opening overdraft." },
       why: "Payments = $20,000 + $22,000 + $6,000 = $48,000, equal to receipts, so net cash flow is nil and the $3,000 overdraft is unchanged. Depreciation is left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-06", o: "d2c", type: "mr", marks: 2, diff: 1,
@@ -759,7 +759,7 @@
       answer: [0, 2],
       wrong: { 1: "Writing off a debt records cash that will never arrive; nothing is paid or received.", 3: "Depreciation is a non-cash expense.", 4: "A provision is a book entry; no cash moves." },
       why: "A cash budget includes every receipt and payment, capital items such as asset sales and loan repayments included. Book entries are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-07", o: "d2c", type: "match", marks: 2, diff: 1,
@@ -773,7 +773,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The cash budget is about timing: it shows shortfalls before they happen and carries each closing balance forward. Credit sales appear when received, and profit is a different measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-08", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -787,7 +787,7 @@
       answer: 2,
       wrong: { 0: "Long-term investments may not be sold in time, or may fall in value, when the cash is needed.", 1: "The cash is needed in three months, so it cannot be used to repay long-term debt.", 3: "Idle cash earns no return when it could earn interest safely." },
       why: "A temporary surplus should earn a return without being tied up: a short-term deposit matches the three months before the cash is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-09", o: "d2c", type: "num", marks: 2, diff: 1,
@@ -799,7 +799,7 @@
         "July payment = $33,000 + $10,000 = $43,000."
       ],
       why: "The cash budget follows the payment pattern, so July's payment includes the part of June's wages paid a month late.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
       answer: 3,
       wrong: { 0: "This spreads the cost by quarter; the premium is paid in one sum.", 1: "This is the monthly expense on the accruals basis, not the cash paid.", 2: "The premium is paid in January, so cash leaves then." },
       why: "A cash budget records cash when it is paid. The whole $12,000 leaves in January, even though the expense covers the year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-11", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -817,7 +817,7 @@
       answer: 3,
       wrong: { 0: "Depreciation moves no cash, so statement 1 is wrong.", 1: "Credit given, inventory and capital spending can drain cash while profit is earned, so statement 2 is wrong.", 2: "Both statements are wrong." },
       why: "Depreciation is a non-cash item, and profit is not cash: a profitable firm can still run short if customers pay slowly or it buys assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-12", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -830,7 +830,7 @@
         "April receipts = $16,800 + $21,600 = $38,400. April's own sales are received in May and June."
       ],
       why: "With no cash sales, a month's receipts come only from the two previous months' sales, by the collection pattern.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -844,7 +844,7 @@
       answer: 0,
       wrong: { 1: "Size is irrelevant; depreciation can be large, but it still moves no cash.", 2: "The capital expenditure budget shows the asset purchase, not depreciation.", 3: "Timing is not the reason; it would be left out whenever it is charged." },
       why: "Cash leaves when the asset is paid for. Depreciation then spreads that cost in profit or loss, but nothing is paid when it is charged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-14", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -858,7 +858,7 @@
       cols: ["Include", "Exclude"],
       answer: [1, 0, 0, 1],
       why: "Capital spending and dividends are cash paid, so they are included. Depreciation and changes in provisions are book entries with no cash flow.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-15", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -872,7 +872,7 @@
       answer: 2,
       wrong: { 0: "An overdraft covers a short-term gap in cash.", 1: "Faster collection brings cash in sooner.", 3: "Delaying capital spending keeps cash in the business for longer." },
       why: "Depreciation is a book entry, so changing it does not change the cash balance. The other actions bring cash in sooner or delay cash going out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d2d: master budget
@@ -888,7 +888,7 @@
       answer: 1,
       wrong: { 0: "These are some of the budgets it summarises, not the master budget.", 2: "These are budget procedures and records, not budgets.", 3: "The master budget summarises the functional budgets in money; it is not the list of them." },
       why: "The master budget sums up all the functional budgets in the budgeted statement of profit or loss and statement of financial position, together with the cash budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-02", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -901,7 +901,7 @@
         "Gross profit = $600,000 - $356,000 = $244,000."
       ],
       why: "Cost of sales = opening inventory + production cost - closing inventory. The opening units carry their own lower value of $16 each.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-03", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -910,7 +910,7 @@
       answer: 1,
       wrong: { 0: "This includes December's sales but leaves out the half of November's still unpaid.", 2: "This takes half of each month, but none of December's sales is paid by 31 December.", 3: "Half of November's sales is received in December." },
       why: "None of December's $60,000 is received by the year end, and half of November's ($25,000) is still owed: $85,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-04", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
         "Net profit = $160,000 - $90,000 - $12,000 = $58,000."
       ],
       why: "The budgeted statement of profit or loss charges depreciation, not the $60,000 paid for the machine, which goes in the cash budget and the statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-05", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -931,7 +931,7 @@
       answer: 3,
       wrong: { 0: "Receivables come from sales less receipts, using the collection pattern.", 1: "Retained earnings come from the budgeted profit and dividends.", 2: "Inventory comes from the production and materials budgets." },
       why: "The cash budget ends with the closing balance for the year, which is the cash (or overdraft) in the budgeted statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 2, diff: 1,
@@ -940,7 +940,7 @@
       cols: ["Statement of profit or loss", "Statement of financial position"],
       answer: [0, 1, 1, 0],
       why: "Expenses for the year (depreciation, cost of sales) go in profit or loss; balances at the year end (payables, cash) go in the statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-07", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -952,7 +952,7 @@
         "Trade payables = $36,000 + $18,000 = $54,000."
       ],
       why: "Payables are purchases not yet paid at the year end, worked out from the payment pattern.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-08", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -966,7 +966,7 @@
       answer: 2,
       wrong: { 0: "Depreciation reduces profit but not cash, so cash would rise by more than profit.", 1: "Paying suppliers later keeps cash in, so cash would rise by more than profit.", 3: "Selling from inventory releases cash, so cash would rise by more than profit." },
       why: "If receivables rise, $30,000 of sales counted in profit has not yet been received, so cash rises by $30,000 less than profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-09", o: "d2d", type: "num", marks: 2, diff: 1,
@@ -978,7 +978,7 @@
         "Inventory = $20,000 + $33,000 = $53,000."
       ],
       why: "Closing inventory includes both raw materials and finished goods, each at its budgeted cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-10", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -987,7 +987,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the dividend.", 2: "This adds the dividend instead of deducting it.", 3: "This deducts the dividend but leaves out the year's profit." },
       why: "Closing retained earnings = opening + profit - dividends = $120,000 + $45,000 - $20,000 = $145,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-11", o: "d2d", type: "mr", marks: 2, diff: 1,
@@ -1002,7 +1002,7 @@
       answer: [1, 3],
       wrong: { 0: "Sales revenue is in the statement of profit or loss.", 2: "Wages expense is in the statement of profit or loss.", 4: "Receipts are in the cash budget; only the closing cash balance reaches the statement of financial position." },
       why: "The statement of financial position shows balances at the year end: assets such as inventory, and non-current assets at cost less accumulated depreciation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-12", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -1011,7 +1011,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: depreciation is an expense on the accruals basis.", 1: "Statement 1 is also correct: the closing cash balance comes from the cash budget.", 3: "Both statements are correct." },
       why: "The statement of financial position needs the closing cash from the cash budget, and the statement of profit or loss charges depreciation as an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-13", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -1020,7 +1020,7 @@
       answer: 0,
       wrong: { 1: "The functional budgets remain in use by their managers.", 2: "It is the last budget prepared, not the first.", 3: "It is a plan, not a check of past records." },
       why: "The master budget brings all the other budgets together into budgeted financial statements, so it is prepared last.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-14", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -1033,7 +1033,7 @@
         "Carrying amount = $250,000 - $130,000 = $120,000."
       ],
       why: "Non-current assets are shown at cost less accumulated depreciation; the new machine adds to cost and to the year's charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-15", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -1047,7 +1047,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Cost of sales adjusts production cost for opening and closing inventory. Dividends come out of retained earnings. Profit and cash differ through receivables, payables, inventory and capital items.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d2e: what-if analysis and scenario planning
@@ -1063,7 +1063,7 @@
       answer: 1,
       wrong: { 0: "That is variance analysis, carried out after the event.", 2: "That describes participative budgeting.", 3: "That describes incremental budgeting." },
       why: "What-if analysis asks what would happen to profit or cash if an input (price, volume, a cost, a payment date) were different, before the period begins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       answer: 3,
       wrong: { 0: "Both can be done with or without a spreadsheet, though spreadsheets make both quicker.", 1: "Neither technique gives probabilities.", 2: "Both are planning tools used before the period." },
       why: "Sensitivity analysis isolates the effect of one input; scenario planning sets several inputs together to describe a possible future.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-03", o: "d2e", type: "num", marks: 2, diff: 2,
@@ -1090,7 +1090,7 @@
         "Profit = $140,000 - $100,000 = $40,000."
       ],
       why: "A price cut with volume unchanged comes straight off contribution: 10,000 x $2 = $20,000 less than the budgeted profit of $60,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-04", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1100,7 +1100,7 @@
       answer: 1,
       wrong: { 0: "Profit ÷ revenue is the margin for selling price, not volume.", 2: "Fixed costs ÷ contribution is the share of contribution used to cover fixed costs, not the safety margin.", 3: "Profit ÷ fixed costs is the margin for fixed costs." },
       why: "A fall in volume reduces contribution, so the margin is profit ÷ total contribution = $60,000 ÷ $160,000 = 37.5%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-05", o: "d2e", type: "mr", marks: 2, diff: 1,
@@ -1115,7 +1115,7 @@
       answer: [0, 2],
       wrong: { 1: "A spreadsheet will calculate a wrong formula without warning.", 3: "The model is only as good as the assumptions put into it.", 4: "A model shows the effect of a scenario, not its likelihood." },
       why: "Linked formulas mean every result updates when an input changes, so many what-if questions can be answered quickly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-06", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1129,7 +1129,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Sensitivity finds the key variables and scenario planning sets out a few possible futures. Sensitivity changes one variable at a time, so it ignores links, and neither gives probabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-07", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1138,7 +1138,7 @@
       answer: 2,
       wrong: { 0: "Sensitivity analysis changes one variable at a time; Leona changes several together.", 1: "A rolling budget is extended period by period; it does not set out alternative futures.", 3: "Variance analysis compares actual results with the budget afterwards." },
       why: "Each of Leona's budgets changes several variables together to describe a possible future: best, worst and most likely scenarios.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-08", o: "d2e", type: "num", marks: 2, diff: 3,
@@ -1152,7 +1152,7 @@
         "Profit = $186,576 - $150,000 = $36,576 (against $42,000 in the budget)."
       ],
       why: "Scenario planning changes several variables together; each is applied to the budget and profit is recalculated in full, not by adding separate effects.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-09", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1162,7 +1162,7 @@
       answer: 3,
       wrong: { 0: "Profit ÷ revenue is the margin for selling price.", 1: "Profit ÷ contribution is the margin for sales volume.", 2: "Profit ÷ fixed costs is the margin for fixed costs." },
       why: "A rise in variable cost comes off profit in full, so the margin is profit ÷ total variable cost = $42,000 ÷ $280,000 = 15.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-10", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1176,7 +1176,7 @@
       answer: 0,
       wrong: { 1: "It can be applied to price, volume or any cost.", 2: "It can be rerun whenever the inputs change.", 3: "It needs no probabilities, which is also why it gives none." },
       why: "In practice a fall in demand may come with price cuts and cost changes; changing one variable alone can miss that.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-11", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1185,7 +1185,7 @@
       answer: 2,
       wrong: { 0: "Scenario planning changes several inputs together.", 1: "Zero-based budgeting builds each budget from nothing, justifying every cost.", 3: "A flexible budget restates costs for the actual activity level." },
       why: "Sensitivity analysis isolates the effect of one variable by holding all the others at their budgeted values.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-12", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1194,7 +1194,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: scenarios show possible outcomes, but the future stays uncertain. Statement 2 is correct.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: seeing the cash effect of a bad outcome shows the finance needed." },
       why: "What-if analysis prepares management for outcomes it cannot control; it does not make the future certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-13", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1208,7 +1208,7 @@
       cols: ["Sensitivity analysis", "Scenario planning"],
       answer: [0, 1, 0, 1],
       why: "Testing one variable (price, or volume) is sensitivity analysis. Changing several variables together to describe a future is scenario planning.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-14", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1222,7 +1222,7 @@
       answer: 3,
       wrong: { 0: "Finding the variables profit is most sensitive to is a main use.", 1: "Testing poor outcomes shows the cash shortfall that might need financing.", 2: "Seeing the range of outcomes makes the risks visible." },
       why: "What-if analysis shows what could happen under different inputs; it cannot make any outcome certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-15", o: "d2e", type: "num", marks: 2, diff: 3,
@@ -1235,7 +1235,7 @@
         "Fall = $45,000 - $43,000 = $2,000."
       ],
       why: "Slower payment shifts receipts into later months; with rising sales, the older (smaller) month's sales replace part of the newer month's, so receipts fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d2f: the economy and sustainability
@@ -1251,7 +1251,7 @@
       answer: 0,
       wrong: { 1: "Different costs and prices rise at different rates; one general rate may mislead.", 2: "Costs such as wages, materials and energy also rise with inflation.", 3: "A budget in today's prices would understate costs and cash needs." },
       why: "A realistic budget reflects the expected rise in each cost and price, from the date each rise takes effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-02", o: "d2f", type: "num", marks: 2, diff: 1,
@@ -1262,7 +1262,7 @@
         "Budgeted cost = 20,000 x $8.40 = $168,000."
       ],
       why: "The budget uses the price expected in the budget period, so this year's price is raised by the expected inflation rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-03", o: "d2f", type: "mr", marks: 2, diff: 2,
@@ -1277,7 +1277,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation depends on the assets' cost and lives, not interest rates.", 3: "Dearer credit tends to reduce demand, not raise it.", 4: "Import prices depend on exchange rates and suppliers' prices; this effect is not direct." },
       why: "Dearer borrowing raises the retailer's own finance costs and makes buying on credit more expensive for its customers, cutting demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-04", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1286,7 +1286,7 @@
       answer: 1,
       wrong: { 0: "This divides by the rate; with €1 = $1.25, euros are converted to $ by multiplying.", 2: "This is the cost in euros, not converted to $.", 3: "This uses a rate of $1.10, not the budgeted rate." },
       why: "Cost in $ = 4,000 x €50 x 1.25 = $250,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-05", o: "d2f", type: "mr", marks: 2, diff: 1,
@@ -1301,7 +1301,7 @@
       answer: [0, 2],
       wrong: { 1: "In a recession customers tend to pay more slowly.", 3: "Demand for luxury items usually falls in a recession.", 4: "With rising unemployment, wage pressure usually eases." },
       why: "In a recession demand falls and more customers struggle to pay, so sales volumes fall and irrecoverable debts rise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-06", o: "d2f", type: "match", marks: 2, diff: 1,
@@ -1315,7 +1315,7 @@
       cols: ["Costs", "Revenue"],
       answer: [0, 1, 0, 1],
       why: "Carbon taxes and waste fees are costs of the firm's environmental impact. Premium prices and scrap sales bring in revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-07", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1326,7 +1326,7 @@
         "Levy = 72,000 x $0.25 = $18,000."
       ],
       why: "The levy is charged only on the non-recycled share, so the budget applies it to 60% of the packaging.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-08", o: "d2f", type: "match", marks: 2, diff: 2,
@@ -1340,7 +1340,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A weaker currency buys less foreign currency, raising import costs, and higher rates raise finance costs. High unemployment eases wage pressure, and inflation raises costs too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-09", o: "d2f", type: "mc", marks: 2, diff: 1,
@@ -1354,7 +1354,7 @@
       answer: 1,
       wrong: { 0: "Wages rise fastest when labour is scarce, not plentiful.", 2: "Unemployment does not freeze wages by law.", 3: "Wage rates are not tied to the firm's own sales." },
       why: "With many people looking for work, staff are easier to find and keep, so pressure for higher pay eases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-10", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1363,7 +1363,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: customers may pay more for sustainable products. Statement 1 is correct.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: lower energy use cuts future costs." },
       why: "Sustainability spending can save costs later and can support higher prices or new revenue, so it affects both sides of the budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-11", o: "d2f", type: "mc", marks: 2, diff: 1,
@@ -1377,7 +1377,7 @@
       answer: 2,
       wrong: { 0: "Inflation changes costs and prices.", 1: "Interest rates change finance costs and demand.", 3: "Exchange rates change the cost of imports and the value of export sales." },
       why: "The depreciation method is an internal accounting choice; the others come from the economy outside the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-12", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1391,7 +1391,7 @@
       answer: 2,
       wrong: { 0: "A stronger $ means each unit of foreign currency buys fewer $.", 1: "A stronger $ makes imports cheaper, not dearer.", 3: "Setting prices in the customers' currency is exactly what exposes the $ revenue to the rate." },
       why: "With prices fixed in foreign currency, a stronger $ means the same foreign revenue converts into fewer $.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-13", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1403,7 +1403,7 @@
         "To two decimal places: $16.22."
       ],
       why: "Rises compound: the second 4% applies to the already raised rate, so the total rise is 8.16%, not 8%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-14", o: "d2f", type: "mr", marks: 2, diff: 2,
@@ -1418,7 +1418,7 @@
       answer: [0, 2],
       wrong: { 1: "Ignoring a known tax makes the budget unrealistic; it does not improve it.", 3: "This may cut costs now but does nothing for sustainability and risks future costs.", 4: "Leaving out a known cost understates the budget." },
       why: "Less waste lowers material costs, and customers who value sustainability may pay more, so both improve the budget over time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-15", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1432,7 +1432,7 @@
       answer: 3,
       wrong: { 0: "This fits a recession, not a period of growth.", 1: "Rising incomes support higher, not lower, sales volumes.", 2: "Low unemployment makes staff scarcer, pushing wage rates up." },
       why: "Growth lifts demand, so sales volumes rise, while a tight labour market pushes up wage rates.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1450,7 +1450,7 @@
             "Production = 8,000 + 2,000 - 1,500 = 8,500 units."
           ],
           why: "Production = sales + closing - opening finished goods inventory, with closing inventory set by the next quarter's sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-2", type: "num", marks: 2, diff: 2,
@@ -1463,7 +1463,7 @@
             "Usage = 9,800 x 3 kg = 29,400 kg."
           ],
           why: "Usage follows production, not sales. Quarter 2 production is lower than its sales because finished goods inventory falls.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-3", type: "mc", marks: 2, diff: 3,
@@ -1472,7 +1472,7 @@
           answer: 2,
           wrong: { 0: "This prices quarter 1 usage (25,500 kg), ignoring the change in raw material inventory.", 1: "This deducts closing inventory and adds opening inventory, the wrong way round.", 3: "This bases usage on sales of 8,000 units instead of production of 8,500 units." },
           why: "Usage = 8,500 x 3 = 25,500 kg; closing inventory = 25% x 29,400 = 7,350 kg. Purchases = 25,500 + 7,350 - 6,000 = 26,850 kg x $4 = $107,400.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-4", type: "num", marks: 2, diff: 2,
@@ -1484,7 +1484,7 @@
             "Labour cost = 21,250 x $15 = $318,750."
           ],
           why: "Idle time is a share of hours paid, so productive hours are divided by 0.80. Multiplying by 1.20 would give $306,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-5", type: "match", marks: 2, diff: 2,
@@ -1498,10 +1498,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Thornbury can make more than it sells, so demand is the limit. Raw material inventory affects purchases only. Less idle time means fewer hours paid. Quarter 2 production (9,800) is below sales (10,000) as inventory falls.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d2-02", area: "d", o: ["d2c", "d2e"],
@@ -1519,7 +1519,7 @@
             "April receipts = $9,000 + $48,000 + $19,600 = $76,600."
           ],
           why: "Receipts combine cash sales of the month with credit sales of earlier months, by the collection pattern; irrecoverable debts are never received.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-2", type: "num", marks: 2, diff: 2,
@@ -1533,7 +1533,7 @@
             "Total payments = $34,000 + $12,000 + $12,000 + $25,000 = $83,000."
           ],
           why: "Payments include the capital purchase but leave out depreciation, and suppliers are paid for the previous month's purchases.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-3", type: "mc", marks: 2, diff: 2,
@@ -1542,7 +1542,7 @@
           answer: 1,
           wrong: { 0: "This treats the $3,000 of depreciation as a payment.", 2: "This is April's net cash flow, leaving out the opening balance.", 3: "This leaves out the payment for the new machine." },
           why: "Closing balance = $4,000 + $76,600 - $83,000 = -$2,400, an overdraft of $2,400.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-4", type: "mr", marks: 2, diff: 1,
@@ -1557,7 +1557,7 @@
           answer: [0, 2],
           wrong: { 1: "The machine is paid for in April, so it is a payment.", 3: "March purchases are paid in April, so they are a payment.", 4: "Cash sales are received in the month of sale." },
           why: "Depreciation moves no cash, and irrecoverable debts are never received, so neither is a cash flow.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-5", type: "match", marks: 2, diff: 2,
@@ -1571,10 +1571,10 @@
           cols: ["Increase", "Decrease", "No effect"],
           answer: [0, 1, 0, 2],
           why: "Delaying the machine or supplier payment keeps cash in the bank at the end of April. Slower collection of March sales moves receipts out of April. Depreciation is not a cash flow.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
