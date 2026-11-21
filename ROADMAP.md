@@ -809,6 +809,20 @@ options, ledger accounts as tables, a balance's size as a number and its side as
   Not tested: a real phone, Safari/iOS, and difficulty against ACCA's own specimen exam.
   FA totals: 117 outcomes, 117 lessons, 1,748 questions, 7 multi-task questions.
 
+**Tap-to-define on the study pages (all papers, 2026-11-21, UTC).** Asked by the owner: learners studying in a second
+language were stopped by terms and left the page for a dictionary. The study pages now mark the paper's terms the
+first time each appears in a lesson card, a question or an answer sheet (never inside an answer choice); a tap shows
+a plain-English definition in a card at the foot of the screen. Each part's page lists the terms it teaches ("Key
+terms") as a warm-up. The mock has no such help, like the exam. The owner chose English-only definitions (the exam is
+in English) over translations. The glossaries (acca/<paper>/data/glossary.js: BT 648, MA 517, FA 429 terms) are
+built from the lessons' terms by acca/tools/build_glossary.js; every definition was rewritten in plain English (the
+Longman Defining Vocabulary of about 2,000 words as the model, at most 30 words) and reviewed by a second agent against
+the lesson's definition (43 definitions corrected: e.g. IAS 28's 20% for significant influence as a presumption,
+"foreseeable future" kept for going concern); 39 everyday words are not marked (`tap: 0`) but stay in the lists.
+check_paper.js checks the glossary; acca/tools/tests/gloss.js tests the feature (key terms, marking, the card,
+nothing in answer choices or the mock). Tested in headless Chromium for BT, MA and FA. Not tested: a real phone,
+Safari/iOS.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
