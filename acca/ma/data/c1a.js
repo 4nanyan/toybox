@@ -13,7 +13,7 @@
         { h: "Issuing and returning", t: "Production takes materials only against an authorised **materials requisition note**. Unused materials go back with a **materials returned note**; a **materials transfer note** moves them between jobs without passing through stores." },
         { h: "Two records", t: "The storekeeper's **bin card** shows quantities only. The cost office's **stores ledger account** shows quantities and values. Both are updated for every receipt and issue." },
         { h: "Free inventory", t: "**Free inventory = physical inventory + on order from suppliers − requisitioned but not yet issued.** It shows what is really available when deciding whether to reorder." },
-        { h: "Keeping records true", t: "**Perpetual inventory** keeps a running balance. **Continuous stocktaking** counts a few lines every day; **periodic stocktaking** counts everything at once. Differences come from theft, damage, evaporation or recording errors, and are investigated." }
+        { h: "Keeping records true", t: "**Perpetual inventory** keeps a running balance. **Continuous stocktaking** counts a few lines every day; **periodic stocktaking** counts everything at once. Differences from theft, damage or recording errors are investigated; locked stores and authorised issues keep them small." }
       ],
       visual: {
         kind: "flow", title: "From request to issue",
@@ -231,8 +231,8 @@
         { h: "Making, not buying", t: "When a firm **makes** a component in batches, each run carries a **set-up cost** (resetting machines, testing, lost time). Fewer, larger runs cut set-up costs but raise holding costs: the **EBQ** balances the two." },
         { h: "Inventory builds gradually", t: "Units are made at rate **R** while they are used at rate **D**, so inventory grows at only **R − D** during the run. The peak is therefore **below the batch size**." },
         { h: "The formula", t: "From the formulae sheet: **EBQ = √(2CoD ÷ (Ch(1 − D/R)))**. Co is the set-up cost per run, D annual demand, Ch the cost of holding one unit for a year, R the annual production rate." },
-        { h: "Peak and average", t: "**Maximum inventory = Q(1 − D/R)**. **Average inventory = Q/2 × (1 − D/R)**, which is what the holding cost is charged on." },
-        { h: "Annual costs", t: "**Set-up cost = D/Q × Co**. **Holding cost = Ch × Q/2 × (1 − D/R)**. At the EBQ the two are **equal**, and their total is at its lowest." },
+        { h: "Peak and average", t: "**Maximum inventory = Q(1 − D/R)**. **Average inventory = Q ÷ 2 × (1 − D/R)**, which is what the holding cost is charged on." },
+        { h: "Annual costs", t: "**Set-up cost = (D ÷ Q) × Co**. **Holding cost = Ch × Q ÷ 2 × (1 − D/R)**. At the EBQ the two are **equal**, and their total is at its lowest." },
         { h: "EBQ and EOQ", t: "As (1 − D/R) is below 1, the EBQ is **larger** than the EOQ with the same costs. When R is huge compared with D, (1 − D/R) nears 1 and the EBQ nears the EOQ." },
         { h: "Keep units in step", t: "D/R is a ratio, so daily or weekly rates give the same answer. But D in the top line must be **annual** when Ch is a cost per **year**. The model needs R to exceed D." }
       ],
@@ -255,19 +255,19 @@
         scenario: "Corley Valves makes a seal it uses at 20,000 units a year. Its line can make 50,000 seals a year. Each set-up costs $180 and holding one seal for a year costs $3.",
         steps: [
           "1 − D/R = 1 − 20,000 ÷ 50,000 = 0.6.",
-          "2CoD = 2 x 180 x 20,000 = 7,200,000.",
-          "Ch(1 − D/R) = 3 x 0.6 = 1.8.",
+          "2CoD = 2 × 180 × 20,000 = 7,200,000.",
+          "Ch(1 − D/R) = 3 × 0.6 = 1.8.",
           "EBQ = √(7,200,000 ÷ 1.8) = √4,000,000 = 2,000 seals.",
-          "Runs a year = 20,000 ÷ 2,000 = 10, so set-up cost = 10 x $180 = $1,800.",
-          "Maximum inventory = 2,000 x 0.6 = 1,200; average = 600.",
-          "Holding cost = $3 x 600 = $1,800, equal to the set-up cost."
+          "Runs a year = 20,000 ÷ 2,000 = 10, so set-up cost = 10 × $180 = $1,800.",
+          "Maximum inventory = 2,000 × 0.6 = 1,200; average = 600.",
+          "Holding cost = $3 × 600 = $1,800, equal to the set-up cost."
         ],
         answer: "Corley should make seals in runs of 2,000. Total set-up and holding cost is $3,600 a year, the lowest possible."
       },
       traps: [
         { wrong: "Use D/R in the bracket.", right: "The bracket is 1 − D/R: the share of each unit made that is not used at once." },
         { wrong: "Peak inventory equals the batch size.", right: "Units are used during the run, so the peak is Q(1 − D/R)." },
-        { wrong: "Holding cost is Ch x Q/2.", right: "With gradual build-up it is Ch x Q/2 x (1 − D/R)." },
+        { wrong: "Holding cost is Ch × Q ÷ 2.", right: "With gradual build-up it is Ch × Q ÷ 2 × (1 − D/R)." },
         { wrong: "The EBQ is smaller than the EOQ.", right: "With the same costs it is larger, as less inventory is held per batch." },
         { wrong: "Ch is the cost of making a unit.", right: "Ch is the cost of holding one unit for a year." }
       ],
@@ -284,11 +284,11 @@
       icon: "target",
       points: [
         { h: "Lead time", t: "The **lead time** is the time from placing an order to the goods being ready for use. Inventory must last that long after an order is placed." },
-        { h: "Constant demand", t: "When usage and lead time are certain: **reorder level = usage per period x lead time**, plus any **buffer inventory** kept for safety. The order then arrives as inventory reaches the buffer." },
+        { h: "Constant demand", t: "When usage and lead time are certain: **reorder level = usage per period × lead time**, plus any **buffer inventory** kept for safety. The order then arrives as inventory reaches the buffer." },
         { h: "Buffer inventory", t: "**Buffer (safety) inventory** covers usage or lead times above the expected level. It is never planned to be used, so it is always held and adds to holding cost." },
-        { h: "Reorder level with ranges", t: "When usage and lead time vary within known limits: **reorder level = maximum usage x maximum lead time**. Then no stock-out happens unless a limit is broken." },
-        { h: "Minimum level", t: "**Minimum level = reorder level − (average usage x average lead time)**. Falling below it warns that usage or lead time is above average and a stock-out is near." },
-        { h: "Maximum level", t: "**Maximum level = reorder level + reorder quantity − (minimum usage x minimum lead time)**. Rising above it warns that too much is held, tying up cash and space." },
+        { h: "Reorder level with ranges", t: "When usage and lead time vary within known limits: **reorder level = maximum usage × maximum lead time**. Then no stockout happens unless a limit is broken." },
+        { h: "Minimum level", t: "**Minimum level = reorder level − (average usage × average lead time)**. Falling below it warns that usage or lead time is above average and a stockout is near." },
+        { h: "Maximum level", t: "**Maximum level = reorder level + reorder quantity − (minimum usage × minimum lead time)**. Rising above it warns that too much is held, tying up cash and space." },
         { h: "Average inventory", t: "A common estimate: **average inventory = minimum level + ½ reorder quantity** (the buffer is always there, plus half of each order)." },
         { h: "Same time units", t: "Usage and lead time must be in the **same units** (days with days, weeks with weeks) before they are multiplied." }
       ],
@@ -307,31 +307,31 @@
         { t: "Reorder level", d: "The inventory level at which a new order is placed." },
         { t: "Reorder quantity", d: "The number of units ordered each time, often the EOQ." },
         { t: "Buffer inventory", d: "Inventory kept to cover usage or lead time above the expected level; also called safety inventory." },
-        { t: "Minimum level", d: "A warning level: inventory below it means a stock-out may be near." },
+        { t: "Minimum level", d: "A warning level: inventory below it means a stockout may be near." },
         { t: "Maximum level", d: "A warning level: inventory above it means too much is being held." }
       ],
       example: {
         scenario: "Daventry Tiles uses glaze at 200 to 400 tubs a week (average 300). Lead time is 2 to 4 weeks (average 3). It orders 2,000 tubs at a time.",
         steps: [
-          "Reorder level = maximum usage x maximum lead time = 400 x 4 = 1,600 tubs.",
-          "Minimum level = 1,600 − (300 x 3) = 1,600 − 900 = 700 tubs.",
-          "Maximum level = 1,600 + 2,000 − (200 x 2) = 3,200 tubs.",
-          "Average inventory = 700 + ½ x 2,000 = 1,700 tubs."
+          "Reorder level = maximum usage × maximum lead time = 400 × 4 = 1,600 tubs.",
+          "Minimum level = 1,600 − (300 × 3) = 1,600 − 900 = 700 tubs.",
+          "Maximum level = 1,600 + 2,000 − (200 × 2) = 3,200 tubs.",
+          "Average inventory = 700 + ½ × 2,000 = 1,700 tubs."
         ],
         answer: "Daventry orders when glaze falls to 1,600 tubs and investigates if it falls below 700 or rises above 3,200."
       },
       traps: [
-        { wrong: "Reorder level = average usage x average lead time.", right: "With ranges, use maximum usage x maximum lead time, or stock-outs can happen." },
+        { wrong: "Reorder level = average usage × average lead time.", right: "With ranges, use maximum usage × maximum lead time, or stockouts can happen." },
         { wrong: "A bigger order raises the reorder level.", right: "The order size changes the maximum level, not the reorder level." },
-        { wrong: "The minimum level uses minimum usage.", right: "It deducts average usage x average lead time." },
-        { wrong: "The maximum level deducts maximum usage.", right: "It deducts minimum usage x minimum lead time." },
+        { wrong: "The minimum level uses minimum usage.", right: "It deducts average usage × average lead time." },
+        { wrong: "The maximum level deducts maximum usage.", right: "It deducts minimum usage × minimum lead time." },
         { wrong: "Days and weeks can be mixed.", right: "Put usage and lead time in the same time units first." }
       ],
       check: {
         q: "Usage is a steady 50 units a day and the lead time is 4 days. No buffer is held. What is the reorder level?",
         options: ["54 units", "200 units", "12.5 units"],
         answer: 1,
-        why: "Reorder level = usage x lead time = 50 x 4 = 200 units, so the new order arrives just as the last unit is used."
+        why: "Reorder level = usage × lead time = 50 × 4 = 200 units, so the new order arrives just as the last unit is used."
       }
     },
     c1a7: {
@@ -345,6 +345,7 @@
         { h: "Cumulative weighted average", t: "After **each receipt**, a new average = total cost in inventory ÷ units in inventory. Issues are charged at the average on the day." },
         { h: "Periodic weighted average", t: "One average for the period: (cost of opening inventory + purchases) ÷ (opening units + units bought), applied to all issues **after** the period ends." },
         { h: "Rising prices", t: "FIFO gives the **lowest** cost of issues, so the **highest** closing inventory and profit. LIFO gives the opposite. The average methods sit **between**. When prices fall, the order reverses." },
+        { h: "Pros and cons", t: "FIFO and LIFO charge prices actually paid. The average **smooths** price changes, so similar issues bear similar costs, but its price is rarely one actually paid, and the cumulative one is worked out again after each receipt." },
         { h: "The totals always agree", t: "Under every method: **opening inventory + purchases = cost of issues + closing inventory**. Only the split differs, so profit differs by the difference in closing inventory." }
       ],
       visual: {
@@ -367,10 +368,10 @@
       example: {
         scenario: "Hallam Cables starts April with 200 m of wire at $3 a metre. On 8 April it buys 300 m at $4. On 15 April it issues 400 m.",
         steps: [
-          "FIFO: 200 x $3 + 200 x $4 = $1,400 issued; closing 100 m x $4 = $400.",
-          "LIFO: 300 x $4 + 100 x $3 = $1,500 issued; closing 100 m x $3 = $300.",
+          "FIFO: 200 × $3 + 200 × $4 = $1,400 issued; closing 100 m × $4 = $400.",
+          "LIFO: 300 × $4 + 100 × $3 = $1,500 issued; closing 100 m × $3 = $300.",
           "Average after 8 April: ($600 + $1,200) ÷ 500 m = $3.60 a metre.",
-          "Average: 400 x $3.60 = $1,440 issued; closing 100 x $3.60 = $360.",
+          "Average: 400 × $3.60 = $1,440 issued; closing 100 × $3.60 = $360.",
           "Check each: issues + closing = $1,800 = $600 + $1,200."
         ],
         answer: "With rising prices FIFO charges least to production ($1,400) and leaves most in inventory ($400); LIFO does the reverse; the average lies between."
@@ -397,7 +398,7 @@
         { h: "What JIT is", t: "**Just-in-time (JIT)** gets materials and makes items **only when they are needed**, in the quantity needed, aiming to hold **little or no inventory**." },
         { h: "Pull, not push", t: "Demand **pulls** work through: a customer order, or a signal (**kanban**) from the next stage, triggers each step. Nothing is made to sit in a store." },
         { h: "Waste and the zeros", t: "JIT treats anything that adds cost but no value as **waste**: inventory, waiting, needless moves. It aims at **zero inventory, zero defects and zero breakdowns**." },
-        { h: "JIT purchasing", t: "**Small, frequent deliveries** from **few reliable suppliers**, often nearby, on **long-term** agreements, with quality assured so goods go straight to production." },
+        { h: "JIT purchasing", t: "**Small, frequent deliveries** from **few reliable suppliers**, often nearby, on **long-term** agreements, with quality assured so goods go straight to production. Standing contracts and electronic ordering keep each order cheap." },
         { h: "JIT production", t: "Needs **short set-up times** (small batches become economic), a **cell layout**, **multi-skilled** staff, **preventive maintenance** and **total quality management**." },
         { h: "Benefits", t: "Lower **holding costs**, less **space**, less **obsolete** or damaged inventory, faster response to customers, and problems **exposed** rather than hidden by inventory." },
         { h: "Risks and costs", t: "With no buffer, a **late delivery, strike or breakdown stops production**. It means **reliance on suppliers**, more deliveries, possible loss of **bulk discounts**, and it suits **steady demand** best." }
@@ -455,7 +456,7 @@
       answer: 1,
       wrong: { 0: "Purchasing sends the purchase order to the supplier after receiving the request.", 2: "A goods received note is raised when the goods arrive.", 3: "A materials requisition note asks stores to issue materials to production." },
       why: "A purchase requisition is the internal, authorised request from stores or a user department asking purchasing to buy materials.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-02", o: "c1a1", type: "mc", marks: 2, diff: 1,
@@ -464,7 +465,7 @@
       answer: 3,
       wrong: { 0: "The delivery note travels the other way: the supplier sends it with the goods.", 1: "A purchase requisition is internal and never goes to the supplier.", 2: "A goods received note is raised by the buyer's goods inwards when goods arrive." },
       why: "The purchase order, pre-numbered and authorised, is the buyer's formal order to the supplier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-03", o: "c1a1", type: "mc", marks: 2, diff: 1,
@@ -473,7 +474,7 @@
       answer: 0,
       wrong: { 1: "The delivery note is written by the supplier and shows what was dispatched, not what was found on arrival.", 2: "A materials returned note records unused materials sent back from production to stores.", 3: "The bin card is updated from the GRN, but it is a running record of one item, not the record of a delivery." },
       why: "The goods received note (GRN) is the buyer's own record of what actually arrived and its condition; a copy goes to accounts for matching with the invoice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-04", o: "c1a1", type: "mc", marks: 2, diff: 1,
@@ -482,7 +483,7 @@
       answer: 2,
       wrong: { 0: "A purchase requisition asks purchasing to buy from a supplier, not stores to issue.", 1: "A goods received note records goods arriving from a supplier.", 3: "A materials transfer note moves materials between jobs without going through stores." },
       why: "Stores issues materials only against an authorised materials requisition note, which also tells the cost office which job to charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-05", o: "c1a1", type: "match", marks: 2, diff: 2,
@@ -491,7 +492,7 @@
       cols: ["Purchasing department", "Goods inwards", "Supplier", "Production"],
       answer: [0, 1, 2, 3],
       why: "Purchasing places the order with the supplier. Goods inwards records what arrives. The supplier sends a delivery note with the goods. Production asks stores for materials with a requisition note.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-06", o: "c1a1", type: "mc", marks: 2, diff: 2,
@@ -500,7 +501,7 @@
       answer: 2,
       wrong: { 0: "The requisition is only an internal request and the bin card shows quantities in store, not what was ordered from this supplier.", 1: "The delivery note is the supplier's own document, and the materials requisition note concerns issues to production.", 3: "Neither proves that these goods were ordered and received." },
       why: "The three-way match: the purchase order shows the goods were ordered at that price, and the GRN shows they arrived, so the invoice is paid only for goods both ordered and received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-07", o: "c1a1", type: "num", marks: 2, diff: 2,
@@ -512,7 +513,7 @@
         "= 4,800 litres."
       ],
       why: "Free inventory shows what is truly available: add what is coming from the supplier and take off what is already promised to production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-08", o: "c1a1", type: "mc", marks: 2, diff: 2,
@@ -521,7 +522,7 @@
       answer: 2,
       wrong: { 0: "This adds the order but forgets to take off the 700 kg already requisitioned.", 1: "This takes off the requisitions but leaves out the 1,800 kg on order.", 3: "This adds the requisitioned resin instead of taking it off." },
       why: "Free inventory = 2,600 + 1,800 − 700 = 3,700 kg.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-09", o: "c1a1", type: "mc", marks: 2, diff: 1,
@@ -530,7 +531,7 @@
       answer: 1,
       wrong: { 0: "The stores ledger account is kept by the cost office and shows values as well as quantities.", 2: "The material inventory account is a ledger account in values for all materials together.", 3: "A GRN records one delivery, not a running balance." },
       why: "The bin card is the storekeeper's quantity-only record of each item; the cost office keeps the stores ledger account in quantities and values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-10", o: "c1a1", type: "match", marks: 2, diff: 2,
@@ -544,7 +545,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Continuous and periodic stocktaking are the two ways to count. Perpetual inventory keeps running balances, but counts are still needed because theft, damage and recording errors make the records drift from the shelves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-11", o: "c1a1", type: "mr", marks: 2, diff: 2,
@@ -553,7 +554,7 @@
       answer: [0, 2],
       wrong: { 1: "An unrecorded receipt makes the bin card lower than the shelves, not higher.", 3: "An unrecorded return to stores also makes the bin card lower than the shelves." },
       why: "The shelves hold less than the record when cable has gone without being recorded: theft, or an issue never entered on the bin card.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-12", o: "c1a1", type: "mc", marks: 2, diff: 2,
@@ -562,7 +563,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the requisition is internal; the purchase order goes to the supplier.", 2: "Statement 1 is false, so both cannot be true.", 3: "Statement 2 is true: accounts uses the GRN in the three-way match." },
       why: "The requisition stays inside the business and the purchase order goes to the supplier. The GRN is copied to accounts so the invoice is paid only for goods received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-13", o: "c1a1", type: "mc", marks: 2, diff: 2,
@@ -571,7 +572,7 @@
       answer: 3,
       wrong: { 0: "The order shows what was asked for, not what came.", 1: "The delivery note is the supplier's claim; the GRN checks it.", 2: "The GRN is raised when goods arrive, so that what was received is on record at once." },
       why: "The GRN records what actually arrived. The shortfall of 20 tins then shows up when accounts matches the invoice against the order and the GRN.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-14", o: "c1a1", type: "mc", marks: 2, diff: 1,
@@ -580,7 +581,7 @@
       answer: 2,
       wrong: { 0: "Restricted access cuts theft and unrecorded issues, so it does help.", 1: "Authorised requisitions mean every issue is recorded, so it does help.", 3: "Regular counts find differences so they can be corrected, so it does help." },
       why: "Unsupervised collection lets materials leave without a requisition, so issues go unrecorded and the records drift away from what is on the shelves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a1-15", o: "c1a1", type: "mc", marks: 2, diff: 2,
@@ -589,7 +590,7 @@
       answer: 1,
       wrong: { 0: "A materials returned note records materials going back into stores, which does not happen here.", 2: "A requisition draws new materials from stores.", 3: "A GRN records goods arriving from a supplier." },
       why: "A materials transfer note moves materials, and their cost, from one job or cost centre to another without passing through stores.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-01", o: "c1a2", type: "num", marks: 2, diff: 1,
@@ -602,7 +603,7 @@
         "Closing balance = 95,000 − 76,000 = $19,000."
       ],
       why: "Closing inventory is the balancing figure: what came into stores less what went out. Returns from production add to inventory; returns to suppliers reduce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-02", o: "c1a2", type: "mc", marks: 2, diff: 1,
@@ -611,7 +612,7 @@
       answer: 1,
       wrong: { 0: "Direct materials issued are credited with the label 'Work in progress'.", 2: "Purchases are debits, labelled 'Payables'.", 3: "Returns to suppliers are credits labelled 'Payables'." },
       why: "Indirect materials are part of production overhead: debit production overhead control, credit material inventory. The label names the other side of the entry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-03", o: "c1a2", type: "mc", marks: 2, diff: 1,
@@ -620,7 +621,7 @@
       answer: 3,
       wrong: { 0: "This is the entry for returning materials to a supplier.", 1: "This is the entry for issuing direct materials to production.", 2: "This is the entry for unused materials returned from production." },
       why: "Inventory increases, so material inventory is debited; the amount is owed to the supplier, so payables are credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-04", o: "c1a2", type: "mc", marks: 2, diff: 1,
@@ -629,7 +630,7 @@
       answer: 0,
       wrong: { 1: "This reverses the entry: it records materials coming back from production.", 2: "Production overhead control takes indirect materials, not direct.", 3: "Materials go to work in progress first; cost of sales is charged when finished goods are sold." },
       why: "Direct materials leave stores (credit material inventory) and become part of the cost of production (debit work in progress).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-05", o: "c1a2", type: "match", marks: 2, diff: 2,
@@ -638,7 +639,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 1, 1, 0],
       why: "Anything coming into stores is a debit (purchases, returns from production); anything going out is a credit (issues, returns to suppliers).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-06", o: "c1a2", type: "num", marks: 2, diff: 2,
@@ -651,7 +652,7 @@
         "Purchases = $52,300."
       ],
       why: "Purchases are the missing debit: the credits (direct and indirect issues plus the closing balance c/d) must equal the debits (opening balance plus purchases).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-07", o: "c1a2", type: "mc", marks: 2, diff: 2,
@@ -661,7 +662,7 @@
       answer: 1,
       wrong: { 0: "This forgets to take off the indirect materials issued.", 2: "This swaps the opening and closing inventory.", 3: "This forgets to take off the returns to suppliers." },
       why: "Direct issues = 9,000 + 40,000 − 11,000 − 2,500 − 1,500 = $34,000: what was available, less what is left, less the other credits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-08", o: "c1a2", type: "mc", marks: 2, diff: 1,
@@ -670,7 +671,7 @@
       answer: 2,
       wrong: { 0: "Materials used are the issues credited in the period, not the balance left.", 1: "Amounts owed to suppliers are in the payables account.", 3: "Work in progress has its own account." },
       why: "The balance c/d is what remains in stores at the period end: the closing raw materials inventory, brought down as next period's opening debit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-09", o: "c1a2", type: "num", marks: 2, diff: 2,
@@ -683,7 +684,7 @@
         "Closing balance = 41,800 − 32,200 = $9,600."
       ],
       why: "Returns from production come back into stores (debit); returns to suppliers and both kinds of issue go out (credit). The difference is closing inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-10", o: "c1a2", type: "mc", marks: 2, diff: 2,
@@ -692,7 +693,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: indirect materials leave stores, so the inventory account is credited.", 2: "Statement 2 is false, so both cannot be true.", 3: "Statement 1 is true: it is the entry for a direct issue." },
       why: "Every issue, direct or indirect, is a credit to material inventory. Direct issues are debited to work in progress; indirect issues to production overhead control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-11", o: "c1a2", type: "mr", marks: 2, diff: 2,
@@ -701,7 +702,7 @@
       answer: [0, 3],
       wrong: { 1: "Returns to suppliers take inventory out: a credit.", 2: "Any issue takes inventory out of stores: a credit.", 4: "A write-off removes inventory: a credit." },
       why: "Purchases and returns from production both bring materials into stores, so both are debits that raise the balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-12", o: "c1a2", type: "mc", marks: 2, diff: 2,
@@ -711,7 +712,7 @@
       answer: 3,
       wrong: { 0: "This is direct materials only; the indirect materials of $6,000 were also used.", 1: "This is purchases, not materials used.", 2: "This swaps the opening and closing balances (28,000 + 61,000 − 22,000)." },
       why: "Materials used = WIP 49,000 + production overhead 6,000 = $55,000, which equals opening 22,000 + purchases 61,000 − closing 28,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-13", o: "c1a2", type: "mc", marks: 2, diff: 2,
@@ -720,7 +721,7 @@
       answer: 2,
       wrong: { 0: "Purchases on credit are debits labelled 'Payables'.", 1: "Paying a supplier affects cash and payables only, not inventory.", 3: "Returns from production are debits labelled 'Work in progress'." },
       why: "A credit means inventory went out, and the label shows the other side is payables: materials sent back reduce what is owed to the supplier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-14", o: "c1a2", type: "mc", marks: 2, diff: 1,
@@ -729,7 +730,7 @@
       answer: 1,
       wrong: { 0: "The cost is debited to another account; in the inventory account the asset goes down.", 2: "A loss does not change what is owed to suppliers.", 3: "The records must be brought down to the inventory actually held." },
       why: "A loss reduces the asset, so material inventory is credited and the cost is debited elsewhere, so that the book balance matches the count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a2-15", o: "c1a2", type: "match", marks: 2, diff: 3,
@@ -738,7 +739,7 @@
       cols: ["Payables", "Work in progress", "Production overhead control"],
       answer: [0, 2, 1, 1],
       why: "Credit purchases are owed to payables. Lubricants for servicing are indirect, so they go to production overhead. Steel in products is direct, so it goes to work in progress, and steel coming back is taken out of work in progress.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-01", o: "c1a3", type: "mr", marks: 2, diff: 1,
@@ -747,7 +748,7 @@
       answer: [1, 3],
       wrong: { 0: "A charge for each delivery is an ordering cost.", 2: "Lost contribution is a stockout cost.", 4: "Processing each order's paperwork is an ordering cost." },
       why: "Holding costs arise from keeping inventory: insuring it and the cost of the capital tied up in it both rise with the amount held.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-02", o: "c1a3", type: "match", marks: 2, diff: 2,
@@ -756,7 +757,7 @@
       cols: ["Ordering cost", "Holding cost", "Stockout cost"],
       answer: [0, 1, 1, 2],
       why: "Placing orders is an ordering cost. Storage space and deterioration rise with inventory held, so they are holding costs. Paying extra for urgent supply is a cost of running out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-03", o: "c1a3", type: "num", marks: 2, diff: 1,
@@ -767,7 +768,7 @@
         "Annual ordering cost = 24 × $45 = $1,080."
       ],
       why: "Annual ordering cost = (D ÷ Q) × Co: the number of orders a year times the cost of each.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-04", o: "c1a3", type: "num", marks: 2, diff: 2,
@@ -778,7 +779,7 @@
         "Annual holding cost = 550 × $2.50 = $1,375."
       ],
       why: "Half of each order is held on average, and the buffer is always held, so average inventory is Q ÷ 2 + buffer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-05", o: "c1a3", type: "mc", marks: 2, diff: 2,
@@ -787,7 +788,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the buffer inventory: 1,000 × $1.20.", 1: "This halves the buffer as well as the order: (1,000 + 150) × $1.20.", 2: "This forgets to halve the order quantity: (2,000 + 300) × $1.20." },
       why: "Average inventory = 2,000 ÷ 2 + 300 = 1,300 units; 1,300 × $1.20 = $1,560.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-06", o: "c1a3", type: "num", marks: 2, diff: 2,
@@ -800,7 +801,7 @@
         "Total = 1,200 + 2,400 = $3,600."
       ],
       why: "Ordering cost is (D ÷ Q) × Co and holding cost is (Q ÷ 2 + buffer) × Ch; the buffer adds to holding cost but not to ordering cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-07", o: "c1a3", type: "mc", marks: 2, diff: 2,
@@ -809,7 +810,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the storage cost: 300 × $3.", 2: "This forgets to halve the order quantity: 600 × $3.50.", 3: "This takes the 12% as $12 a unit: 300 × $12." },
       why: "Holding cost per unit = 12% × $25 + $0.50 = $3.50. Average inventory = 600 ÷ 2 = 300, so 300 × $3.50 = $1,050.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-08", o: "c1a3", type: "mc", marks: 2, diff: 1,
@@ -818,7 +819,7 @@
       answer: 2,
       wrong: { 0: "This is the effect of smaller batches: more orders, less inventory.", 1: "Fewer orders cannot raise the annual ordering cost.", 3: "Larger batches raise average inventory, so holding cost cannot fall." },
       why: "Larger batches mean fewer orders a year (lower ordering cost) but a higher average inventory, Q ÷ 2 (higher holding cost).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-09", o: "c1a3", type: "mc", marks: 2, diff: 1,
@@ -827,7 +828,7 @@
       answer: 1,
       wrong: { 0: "Discounts depend on the size of each order, not on a safety reserve.", 2: "A buffer is always in store, so it raises holding cost.", 3: "The number of orders depends on the order quantity, which a buffer does not change." },
       why: "Buffer (safety) inventory protects against running out when demand in the lead time, or the lead time itself, turns out higher than expected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-10", o: "c1a3", type: "match", marks: 2, diff: 2,
@@ -836,7 +837,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The buffer sits in store all the time, adding buffer × Ch to holding cost. The number of orders depends only on demand and order size. A larger buffer lowers, not raises, the risk of running out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-11", o: "c1a3", type: "mc", marks: 2, diff: 1,
@@ -845,7 +846,7 @@
       answer: 1,
       wrong: { 0: "Paperwork for each order is an ordering cost.", 2: "A charge for each delivery is an ordering cost.", 3: "Each delivery must be inspected, so this cost is incurred once per order." },
       why: "Insurance depends on how much inventory is kept, so it is a holding cost; the others are incurred once for every order placed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-12", o: "c1a3", type: "num", marks: 2, diff: 2,
@@ -857,7 +858,7 @@
         "Extra holding cost = 150 × $2.40 = $360."
       ],
       why: "Average inventory is Q ÷ 2 + buffer. With Q unchanged, average inventory rises by the full increase in the buffer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-13", o: "c1a3", type: "mc", marks: 2, diff: 1,
@@ -866,7 +867,7 @@
       answer: 2,
       wrong: { 0: "Rent of storage space is a holding cost.", 1: "Capital tied up is a holding cost.", 3: "Placing orders is an ordering cost." },
       why: "Stockout costs arise from not having inventory when needed: lost goodwill and lost sales, idle production and emergency orders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-14", o: "c1a3", type: "mc", marks: 2, diff: 2,
@@ -875,7 +876,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: ordering cost is a cost per order, whatever its size.", 2: "Statement 2 is false, so both cannot be true.", 3: "Statement 1 is true: money in inventory could earn a return elsewhere, an opportunity cost." },
       why: "The cost of capital is an opportunity cost of holding inventory. Ordering costs, such as paperwork and delivery charges, are incurred per order and do not depend on its size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a3-15", o: "c1a3", type: "mc", marks: 2, diff: 3,
@@ -885,7 +886,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the buffer inventory's holding cost.", 2: "This is ordering and holding cost only; the purchase cost of $40,000 is left out.", 3: "This forgets to halve the order quantity: (500 + 100) × $1.60 = $960." },
       why: "Purchase 5,000 × $8 = $40,000; ordering 10 × $30 = $300; holding (250 + 100) × $1.60 = $560; total $40,860.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-01", o: "c1a4", type: "num", marks: 2, diff: 1,
@@ -897,7 +898,7 @@
         "= 948.68, so 949 bags."
       ],
       why: "The formulae sheet's EOQ, with Co the cost per order, D annual demand and Ch the annual holding cost per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-02", o: "c1a4", type: "mc", marks: 2, diff: 2,
@@ -906,7 +907,7 @@
       answer: 2,
       wrong: { 0: "This leaves the 2 out of the formula: √(64 × 12,500 ÷ 1.60).", 1: "This swaps Co and Ch: √(2 × 1.60 × 12,500 ÷ 64).", 3: "This forgets to take the square root." },
       why: "EOQ = √(2 × 64 × 12,500 ÷ 1.60) = √1,000,000 = 1,000 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-03", o: "c1a4", type: "num", marks: 2, diff: 2,
@@ -918,7 +919,7 @@
         "= 489.90, so 490 lenses."
       ],
       why: "When the holding cost is given as a percentage of price, turn it into $ per unit per year before using the EOQ formula.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-04", o: "c1a4", type: "mc", marks: 2, diff: 2,
@@ -927,7 +928,7 @@
       answer: 2,
       wrong: { 0: "This uses weekly demand with an annual holding cost: √(2 × 50 × 400 ÷ 2).", 1: "This leaves the 2 out of the formula: √(50 × 20,000 ÷ 2).", 3: "This uses 52 weeks instead of the 50 worked: √(2 × 50 × 20,800 ÷ 2)." },
       why: "Annual demand = 400 × 50 = 20,000 reams, to match the annual holding cost. EOQ = √(2 × 50 × 20,000 ÷ 2) = √1,000,000 = 1,000 reams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-05", o: "c1a4", type: "mc", marks: 2, diff: 2,
@@ -936,7 +937,7 @@
       answer: 2,
       wrong: { 0: "The model does assume steady, known demand.", 1: "The basic model assumes no quantity discounts.", 3: "The model does assume a constant Ch." },
       why: "The basic EOQ model takes the cost of placing an order (Co) as the same whatever the order's size; that is why ordering cost per year depends only on the number of orders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-06", o: "c1a4", type: "mc", marks: 2, diff: 1,
@@ -945,7 +946,7 @@
       answer: 1,
       wrong: { 0: "If ordering cost were twice holding cost, larger orders would lower the total.", 2: "If ordering cost were half holding cost, smaller orders would lower the total.", 3: "If ordering cost were higher, ordering more at a time would still save money." },
       why: "Total ordering and holding cost is lowest where the falling ordering cost and the rising holding cost are equal, which is at the EOQ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-07", o: "c1a4", type: "num", marks: 2, diff: 2,
@@ -958,7 +959,7 @@
         "Total = 1,800 + 1,800 = $3,600."
       ],
       why: "Find the EOQ first, then the two annual costs at it; at the EOQ they are equal, which checks the working.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-08", o: "c1a4", type: "mc", marks: 2, diff: 2,
@@ -967,7 +968,7 @@
       answer: 3,
       wrong: { 0: "This ignores the square root in the formula.", 1: "Demand is in the formula, so a change in it moves the EOQ.", 2: "A 50% rise would follow from a demand rise of 2.25 times, not 4 times." },
       why: "EOQ = √(2CoD ÷ Ch), so it moves with the square root of demand: √4 = 2, so the EOQ doubles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-09", o: "c1a4", type: "mc", marks: 2, diff: 3,
@@ -976,7 +977,7 @@
       answer: 3,
       wrong: { 0: "This is an EOQ worked without the 2 in the formula, and the discounts are ignored.", 1: "400 is the EOQ, but its total of $160,800 is beaten by both discounts; it wins only if purchase cost is left out.", 2: "1,000 units cost $157,940 a year, more than the $157,220 at 2,000." },
       why: "EOQ = √(2 × 20 × 8,000 ÷ 2) = 400: total $160,800. At 1,000: 156,800 + 160 + 980 = $157,940. At 2,000: 155,200 + 80 + 1,940 = $157,220, the lowest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-10", o: "c1a4", type: "num", marks: 2, diff: 3,
@@ -990,7 +991,7 @@
         "Total = 294,000 + 600 + 4,410 = $299,010."
       ],
       why: "With a discount, compare total annual cost (purchase + ordering + holding). As Ch is a percentage of price, it falls with the discounted price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-11", o: "c1a4", type: "match", marks: 2, diff: 2,
@@ -999,7 +1000,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Co is in the numerator, so a dearer order means fewer, larger orders. Ch is in the denominator, so dearer holding means smaller orders. Buffer inventory changes holding cost but plays no part in the EOQ formula.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-12", o: "c1a4", type: "mc", marks: 2, diff: 2,
@@ -1012,7 +1013,7 @@
       answer: 0,
       wrong: { 1: "$1,600 is the total of ordering and holding cost at 800 units, not the holding cost.", 2: "1,600 units is where holding cost reaches $1,600; at that point ordering cost is only $400.", 3: "400 units is the average inventory at the EOQ, not the EOQ." },
       why: "The EOQ is where the two lines cross: 800 units, with each cost at $800 and the total at its lowest, $1,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-13", o: "c1a4", type: "mc", marks: 2, diff: 1,
@@ -1021,7 +1022,7 @@
       answer: 2,
       wrong: { 0: "Demand is in the numerator, so a rise increases the EOQ.", 1: "Co is in the numerator, so a rise increases the EOQ.", 3: "Ch is in the denominator, so a fall increases the EOQ." },
       why: "EOQ = √(2CoD ÷ Ch). A higher Ch makes holding dearer, so it pays to hold less by ordering smaller amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-14", o: "c1a4", type: "num", marks: 2, diff: 2,
@@ -1033,7 +1034,7 @@
         "= 848.53, so 849 boxes."
       ],
       why: "D is annual, so Ch must also be annual before it goes into the EOQ formula.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a4-15", o: "c1a4", type: "mc", marks: 2, diff: 3,
@@ -1042,7 +1043,7 @@
       answer: 3,
       wrong: { 0: "This counts only the price saving of 1% × $15,000.", 1: "This leaves out the saving in ordering cost of $240.", 2: "This leaves out the rise in holding cost of $1,200." },
       why: "At 300: 15,000 + 300 + 300 = $15,600. At 1,500: 14,850 + 60 + 1,500 = $16,410. Cost rises by $810, so the discount should be refused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-01", o: "c1a5", type: "num", marks: 2, diff: 1,
@@ -1051,12 +1052,12 @@
       answer: { value: 4899, dp: 0, unit: "units" },
       steps: [
         "1 − D/R = 1 − 48,000 ÷ 120,000 = 0.6.",
-        "2CoD = 2 x 300 x 48,000 = 28,800,000.",
-        "Ch(1 − D/R) = 2 x 0.6 = 1.2.",
+        "2CoD = 2 × 300 × 48,000 = 28,800,000.",
+        "Ch(1 − D/R) = 2 × 0.6 = 1.2.",
         "EBQ = √(28,800,000 ÷ 1.2) = √24,000,000 = 4,898.98, so 4,899 units."
       ],
       why: "The EBQ formula from the formulae sheet divides 2CoD by Ch(1 − D/R), allowing for clips being used while the batch is made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-02", o: "c1a5", type: "mc", marks: 2, diff: 2,
@@ -1064,17 +1065,17 @@
       options: ["2,449", "3,873", "3,162", "2,236"],
       answer: 2,
       wrong: { 0: "This is the EOQ: it leaves out the (1 − D/R) bracket, as if the whole batch arrived at once.", 1: "This uses D/R (0.4) in the bracket instead of 1 − D/R (0.6).", 3: "This leaves the 2 out of the top line of the formula." },
-      why: "1 − D/R = 1 − 0.4 = 0.6. EBQ = √(2 x 250 x 36,000 ÷ (3 x 0.6)) = √10,000,000 = 3,162 brackets.",
-      rev: []
+      why: "1 − D/R = 1 − 0.4 = 0.6. EBQ = √(2 × 250 × 36,000 ÷ (3 × 0.6)) = √10,000,000 = 3,162 brackets.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-03", o: "c1a5", type: "mc", marks: 2, diff: 2,
       stem: "Cotter Foods makes a sauce base in batches of 6,000 litres. It can make 100,000 litres a year and uses 40,000 litres a year, steadily, including during each run. What is the average inventory of sauce base, in litres?",
       options: ["3,000", "1,800", "3,600", "1,200"],
       answer: 1,
-      wrong: { 0: "Q/2 ignores the sauce used while the batch is being made.", 2: "Q(1 − D/R) = 3,600 is the maximum inventory, not the average.", 3: "This multiplies Q/2 by D/R (0.4) instead of 1 − D/R (0.6)." },
-      why: "With gradual build-up, average inventory = Q/2 x (1 − D/R) = 3,000 x (1 − 0.4) = 1,800 litres: half of the peak of 3,600.",
-      rev: []
+      wrong: { 0: "Q ÷ 2 ignores the sauce used while the batch is being made.", 2: "Q(1 − D/R) = 3,600 is the maximum inventory, not the average.", 3: "This multiplies Q ÷ 2 by D/R (0.4) instead of 1 − D/R (0.6)." },
+      why: "With gradual build-up, average inventory = Q ÷ 2 × (1 − D/R) = 3,000 × (1 − 0.4) = 1,800 litres: half of the peak of 3,600.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-04", o: "c1a5", type: "num", marks: 2, diff: 2,
@@ -1082,14 +1083,14 @@
       table: { caption: "Dunmore Glass: panels", head: ["Item", "Value"], rows: [["Annual demand", "24,000 panels"], ["Annual production rate", "60,000 panels"], ["Set-up cost per run", "$400"], ["Holding cost per panel per year", "$5"]] },
       answer: { value: 7700, dp: 0, unit: "$" },
       steps: [
-        "Runs a year = 24,000 ÷ 3,000 = 8; set-up cost = 8 x $400 = $3,200.",
+        "Runs a year = 24,000 ÷ 3,000 = 8; set-up cost = 8 × $400 = $3,200.",
         "1 − D/R = 1 − 24,000 ÷ 60,000 = 0.6.",
-        "Average inventory = 3,000 ÷ 2 x 0.6 = 900 panels.",
-        "Holding cost = 900 x $5 = $4,500.",
+        "Average inventory = 3,000 ÷ 2 × 0.6 = 900 panels.",
+        "Holding cost = 900 × $5 = $4,500.",
         "Total = $3,200 + $4,500 = $7,700."
       ],
-      why: "Set-up cost is runs a year x Co; holding cost is Ch on the average inventory Q/2 x (1 − D/R), as panels are used during each run.",
-      rev: []
+      why: "Set-up cost is runs a year × Co; holding cost is Ch on the average inventory Q ÷ 2 × (1 − D/R), as panels are used during each run.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-05", o: "c1a5", type: "num", marks: 2, diff: 3,
@@ -1097,11 +1098,11 @@
       answer: { value: 12.2, dp: 1, unit: "runs" },
       steps: [
         "1 − D/R = 1 − 50,000 ÷ 200,000 = 0.75.",
-        "EBQ = √(2 x 500 x 50,000 ÷ (4 x 0.75)) = √(50,000,000 ÷ 3) = √16,666,667 = 4,082.5 litres.",
+        "EBQ = √(2 × 500 × 50,000 ÷ (4 × 0.75)) = √(50,000,000 ÷ 3) = √16,666,667 = 4,082.5 litres.",
         "Runs a year = 50,000 ÷ 4,082.5 = 12.247, so 12.2 runs."
       ],
       why: "First find the EBQ with the formula, then divide annual demand by it to find the number of production runs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-06", o: "c1a5", type: "num", marks: 2, diff: 2,
@@ -1109,12 +1110,12 @@
       answer: { value: 6750, dp: 0, unit: "cases" },
       steps: [
         "Length of run = 9,000 ÷ 600 = 15 days.",
-        "Used during the run = 15 x 150 = 2,250 cases.",
+        "Used during the run = 15 × 150 = 2,250 cases.",
         "Peak = 9,000 − 2,250 = 6,750 cases.",
-        "Check: Q(1 − D/R) = 9,000 x (1 − 150 ÷ 600) = 9,000 x 0.75 = 6,750."
+        "Check: Q(1 − D/R) = 9,000 × (1 − 150 ÷ 600) = 9,000 × 0.75 = 6,750."
       ],
       why: "Inventory peaks at the end of the run, when all 9,000 have been made but some have already been used: Q(1 − D/R).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-07", o: "c1a5", type: "mc", marks: 2, diff: 2,
@@ -1122,8 +1123,8 @@
       options: ["Inventory builds up gradually, so less is held on average per batch", "Set-up costs per run are always higher than the cost of placing an order", "Items made in-house cost less to hold than items bought", "The production rate is lower than the demand rate"],
       answer: 0,
       wrong: { 1: "The question holds the cost per run or order the same, so this cannot be the reason.", 2: "The question holds the holding cost the same; it is the quantity held that is lower.", 3: "The EBQ model needs the production rate to exceed demand, or inventory would never build up." },
-      why: "Because units are used as they are made, average inventory is Q/2 x (1 − D/R), less than Q/2. Holding a batch costs less, so a bigger batch is economic.",
-      rev: []
+      why: "Because units are used as they are made, average inventory is Q ÷ 2 × (1 − D/R), less than Q ÷ 2. Holding a batch costs less, so a bigger batch is economic.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-08", o: "c1a5", type: "mr", marks: 2, diff: 2,
@@ -1132,7 +1133,7 @@
       answer: [1, 3],
       wrong: { 0: "Production must be faster than demand, or inventory could not build up.", 2: "At the EBQ, annual holding cost equals annual set-up cost.", 4: "That is the EOQ assumption; in the EBQ model inventory builds up during the run." },
       why: "Units made are partly used at once, so the peak is Q(1 − D/R), below Q. In the EBQ the set-up cost per run takes the place of the ordering cost as Co.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-09", o: "c1a5", type: "match", marks: 2, diff: 3,
@@ -1141,7 +1142,7 @@
       cols: ["Increase", "Decrease"],
       answer: [0, 1, 1, 0],
       why: "Co and D are on top of the formula, so rises increase the EBQ (higher D also shrinks 1 − D/R below). Ch is underneath. A higher R makes 1 − D/R larger, raising the bottom line and lowering the EBQ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-10", o: "c1a5", type: "mc", marks: 2, diff: 2,
@@ -1150,16 +1151,16 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: in the EBQ model units enter inventory as they are made, through the run.", 2: "Statement 1 is false, so both cannot be true.", 3: "Statement 2 is true: as D/R nears 0, the bracket nears 1." },
       why: "When R is huge compared with D, 1 − D/R is close to 1, so the EBQ formula becomes the EOQ formula. Gradual build-up is the whole point of the EBQ model.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-11", o: "c1a5", type: "mc", marks: 2, diff: 3,
       stem: "Gorran Metals makes a part in its economic batch quantity of 4,000 units. Demand is 60,000 a year, the production rate 150,000 a year, the set-up cost $160 a run and the holding cost $2 a unit a year. What is the total annual set-up and holding cost?",
       options: ["$2,400", "$6,400", "$7,200", "$4,800"],
       answer: 3,
-      wrong: { 0: "This is the set-up cost alone (15 runs x $160); the holding cost, which is equal at the EBQ, is left out.", 1: "This charges holding cost on Q/2 = 2,000 units, ignoring the parts used during each run.", 2: "This charges holding cost on the maximum inventory of 2,400 instead of the average of 1,200." },
-      why: "Set-up: 60,000 ÷ 4,000 = 15 runs x $160 = $2,400. Holding: 4,000 ÷ 2 x (1 − 0.4) = 1,200 units x $2 = $2,400. Total $4,800; the two halves are equal at the EBQ.",
-      rev: []
+      wrong: { 0: "This is the set-up cost alone (15 runs × $160); the holding cost, which is equal at the EBQ, is left out.", 1: "This charges holding cost on Q ÷ 2 = 2,000 units, ignoring the parts used during each run.", 2: "This charges holding cost on the maximum inventory of 2,400 instead of the average of 1,200." },
+      why: "Set-up: 60,000 ÷ 4,000 = 15 runs × $160 = $2,400. Holding: 4,000 ÷ 2 × (1 − 0.4) = 1,200 units × $2 = $2,400. Total $4,800; the two halves are equal at the EBQ.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-12", o: "c1a5", type: "mc", marks: 2, diff: 1,
@@ -1168,21 +1169,21 @@
       answer: 1,
       wrong: { 0: "Material cost depends on how many units are made, not on how many runs; it is not part of the trade-off.", 2: "That is Ch, which sits under the line.", 3: "The cost of making a unit is the same whatever the batch size, so it does not affect the EBQ." },
       why: "In the EBQ model the set-up cost of each run plays the part the ordering cost plays in the EOQ: a cost per batch, whatever its size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-13", o: "c1a5", type: "num", marks: 2, diff: 3,
       stem: "Hesketh Toys works 250 days a year. It uses a plastic wheel at 30 a day and, during a run, makes 120 a day. A set-up costs $270 and holding one wheel for a year costs $1.20. What is the economic batch quantity, to the nearest unit?",
       answer: { value: 2121, dp: 0, unit: "wheels" },
       steps: [
-        "Annual demand D = 30 x 250 = 7,500 wheels.",
+        "Annual demand D = 30 × 250 = 7,500 wheels.",
         "D/R = 30 ÷ 120 = 0.25, so 1 − D/R = 0.75.",
-        "2CoD = 2 x 270 x 7,500 = 4,050,000.",
-        "Ch(1 − D/R) = 1.20 x 0.75 = 0.9.",
+        "2CoD = 2 × 270 × 7,500 = 4,050,000.",
+        "Ch(1 − D/R) = 1.20 × 0.75 = 0.9.",
         "EBQ = √(4,050,000 ÷ 0.9) = √4,500,000 = 2,121.3, so 2,121 wheels."
       ],
       why: "D must be annual because Ch is a cost per year; the ratio D/R can use the daily rates, as both are per day.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-14", o: "c1a5", type: "mc", marks: 2, diff: 3,
@@ -1192,7 +1193,7 @@
       answer: 0,
       wrong: { 1: "2,400 ÷ 16 is only the net build-up a day; the 100 used each day during the run is left out.", 2: "100 is the rate at which the part is used, not made.", 3: "2,400 ÷ 40 spreads the peak over the whole 40-day cycle, mixing run days with days when nothing is made." },
       why: "Inventory rises by 2,400 in 16 days, so it grows by 150 a day net. As 100 are used each day, the run makes 150 + 100 = 250 a day (a batch of 4,000).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a5-15", o: "c1a5", type: "mc", marks: 2, diff: 1,
@@ -1201,7 +1202,7 @@
       answer: 3,
       wrong: { 0: "Annual demand is D, in the formula twice.", 1: "The production rate is R, in the (1 − D/R) bracket.", 2: "The set-up cost per run is Co, on the top line." },
       why: "The EBQ balances set-up costs against holding costs. It uses D, R, Co and Ch; the selling price plays no part in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     {
@@ -1209,57 +1210,57 @@
       stem: "Halden Bakery uses flour at a steady 250 kg a day. Each order takes 6 days to arrive and the bakery keeps a buffer of 500 kg. At what level of inventory should it reorder flour?",
       answer: { value: 2000, dp: 0, unit: "kg" },
       steps: [
-        "Usage in the lead time = 250 x 6 = 1,500 kg.",
+        "Usage in the lead time = 250 × 6 = 1,500 kg.",
         "Reorder level = 1,500 + 500 buffer = 2,000 kg."
       ],
       why: "With constant usage and lead time, the reorder level is the usage during the lead time plus the buffer, so the order arrives just as inventory falls to the buffer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-02", o: "c1a6", type: "mc", marks: 2, diff: 1,
-      stem: "Jarrow Fittings has the following data for a valve. What reorder level ensures it never runs out, so long as usage and lead time stay within these limits?",
-      table: { caption: "Jarrow Fittings: valve", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (units)", 120, 150, 180], ["Lead time (days)", 8, 10, 12]] },
+      stem: "Yeadon Fittings has the following data for a valve. What reorder level ensures it never runs out, so long as usage and lead time stay within these limits?",
+      table: { caption: "Yeadon Fittings: valve", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (units)", 120, 150, 180], ["Lead time (days)", 8, 10, 12]] },
       options: ["1,500", "1,800", "2,160", "960"],
       answer: 2,
-      wrong: { 0: "Average usage x average lead time: a longer or busier lead time would cause a stock-out.", 1: "Maximum usage x average lead time ignores the longest lead time.", 3: "Minimum usage x minimum lead time is used in the maximum level, not the reorder level." },
-      why: "Reorder level = maximum usage x maximum lead time = 180 x 12 = 2,160, which covers the worst case within the limits.",
-      rev: []
+      wrong: { 0: "Average usage × average lead time: a longer or busier lead time would cause a stockout.", 1: "Maximum usage × average lead time ignores the longest lead time.", 3: "Minimum usage × minimum lead time is used in the maximum level, not the reorder level." },
+      why: "Reorder level = maximum usage × maximum lead time = 180 × 12 = 2,160, which covers the worst case within the limits.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-03", o: "c1a6", type: "num", marks: 2, diff: 2,
-      stem: "Kelso Paper orders 6,000 reels at a time and sets its reorder level as maximum usage x maximum lead time. What is its maximum inventory level, in reels?",
+      stem: "Kelso Paper orders 6,000 reels at a time and sets its reorder level as maximum usage × maximum lead time. What is its maximum inventory level, in reels?",
       table: { caption: "Kelso Paper: reels", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per week (reels)", 500, 650, 800], ["Lead time (weeks)", 3, 4, 5]] },
       answer: { value: 8500, dp: 0, unit: "reels" },
       steps: [
-        "Reorder level = 800 x 5 = 4,000 reels.",
-        "Minimum usage x minimum lead time = 500 x 3 = 1,500 reels.",
+        "Reorder level = 800 × 5 = 4,000 reels.",
+        "Minimum usage × minimum lead time = 500 × 3 = 1,500 reels.",
         "Maximum level = 4,000 + 6,000 − 1,500 = 8,500 reels."
       ],
-      why: "Maximum level = reorder level + reorder quantity − (minimum usage x minimum lead time): the most inventory there should be if the order arrives as fast as possible while usage is low.",
-      rev: []
+      why: "Maximum level = reorder level + reorder quantity − (minimum usage × minimum lead time): the most inventory there should be if the order arrives as fast as possible while usage is low.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-04", o: "c1a6", type: "mc", marks: 2, diff: 2,
-      stem: "Lomond Dairy sets its reorder level for cartons as maximum usage x maximum lead time. What is its minimum inventory level?",
+      stem: "Lomond Dairy sets its reorder level for cartons as maximum usage × maximum lead time. What is its minimum inventory level?",
       table: { caption: "Lomond Dairy: cartons", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (units)", 40, 55, 70], ["Lead time (days)", 10, 12, 15]] },
       options: ["650", "390", "1,050", "660"],
       answer: 1,
-      wrong: { 0: "This deducts minimum usage x minimum lead time (400) instead of the averages.", 2: "1,050 is the reorder level, from which the average lead-time usage still has to be deducted.", 3: "660 is the average usage in the average lead time, the figure to deduct, not the level itself." },
-      why: "Reorder level = 70 x 15 = 1,050. Minimum level = 1,050 − (55 x 12) = 1,050 − 660 = 390 cartons.",
-      rev: []
+      wrong: { 0: "This deducts minimum usage × minimum lead time (400) instead of the averages.", 2: "1,050 is the reorder level, from which the average lead-time usage still has to be deducted.", 3: "660 is the average usage in the average lead time, the figure to deduct, not the level itself." },
+      why: "Reorder level = 70 × 15 = 1,050. Minimum level = 1,050 − (55 × 12) = 1,050 − 660 = 390 cartons.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-05", o: "c1a6", type: "num", marks: 2, diff: 3,
-      stem: "Morven Chemicals orders 4,000 drums at a time and sets its reorder level as maximum usage x maximum lead time. Using average inventory = minimum level + half the reorder quantity, what is its average inventory, in drums?",
+      stem: "Morven Chemicals orders 4,000 drums at a time and sets its reorder level as maximum usage × maximum lead time. Using average inventory = minimum level + half the reorder quantity, what is its average inventory, in drums?",
       table: { caption: "Morven Chemicals: drums", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per week (drums)", 300, 400, 500], ["Lead time (weeks)", 2, 3, 4]] },
       answer: { value: 2800, dp: 0, unit: "drums" },
       steps: [
-        "Reorder level = 500 x 4 = 2,000 drums.",
-        "Minimum level = 2,000 − (400 x 3) = 800 drums.",
+        "Reorder level = 500 × 4 = 2,000 drums.",
+        "Minimum level = 2,000 − (400 × 3) = 800 drums.",
         "Average inventory = 800 + 4,000 ÷ 2 = 2,800 drums."
       ],
       why: "The minimum level is about what is left, on average, when an order arrives; on top of it, half of each order is held on average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-06", o: "c1a6", type: "mc", marks: 2, diff: 1,
@@ -1267,44 +1268,44 @@
       options: ["To qualify for bulk purchase discounts from its suppliers", "To keep the number of orders a year down", "To lower the cost of holding inventory", "To cover usage or lead times above the expected level"],
       answer: 3,
       wrong: { 0: "Discounts depend on the size of each order, not on a safety margin held all the time.", 1: "The number of orders depends on the order quantity, not the buffer.", 2: "A buffer is always held, so it raises holding costs." },
-      why: "Buffer (safety) inventory protects against a stock-out if usage is higher, or delivery slower, than expected. It costs money to hold, so it is a trade-off.",
-      rev: []
+      why: "Buffer (safety) inventory protects against a stockout if usage is higher, or delivery slower, than expected. It costs money to hold, so it is a trade-off.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-07", o: "c1a6", type: "mc", marks: 2, diff: 1,
       stem: "In inventory control, what is the lead time?",
-      options: ["The time from placing an order to the goods being ready for use", "The time between two orders for the same item", "The time inventory lasts after a delivery", "The time from a stock-out to the next delivery"],
+      options: ["The time from placing an order to the goods being ready for use", "The time between two orders for the same item", "The time inventory lasts after a delivery", "The time from a stockout to the next delivery"],
       answer: 0,
-      wrong: { 1: "That is the order cycle, which depends on the order quantity and usage.", 2: "That is roughly the order cycle, not the delay in supply.", 3: "That is only the period of a stock-out, if one happens." },
+      wrong: { 1: "That is the order cycle, which depends on the order quantity and usage.", 2: "That is roughly the order cycle, not the delay in supply.", 3: "That is only the period of a stockout, if one happens." },
       why: "The lead time is the delay between ordering and receiving goods ready for use. Inventory at the reorder level has to cover usage during it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-08", o: "c1a6", type: "match", marks: 2, diff: 2,
       stem: "Match each inventory control level to the way it is calculated.",
       rows: ["Reorder level", "Minimum level", "Maximum level"],
-      cols: ["Minimum level + ½ reorder quantity", "Reorder level + reorder quantity − (minimum usage x minimum lead time)", "Maximum usage x maximum lead time", "Reorder level − (average usage x average lead time)"],
+      cols: ["Minimum level + ½ reorder quantity", "Reorder level + reorder quantity − (minimum usage × minimum lead time)", "Maximum usage × maximum lead time", "Reorder level − (average usage × average lead time)"],
       answer: [2, 3, 1],
       why: "The reorder level covers the worst case. The minimum level deducts normal lead-time usage from it. The maximum level adds the order and deducts the least lead-time usage. The formula left over estimates average inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-09", o: "c1a6", type: "mr", marks: 2, diff: 2,
-      stem: "A firm sets its reorder level as maximum usage x maximum lead time. Which TWO of the following would raise its reorder level?",
+      stem: "A firm sets its reorder level as maximum usage × maximum lead time. Which TWO of the following would raise its reorder level?",
       options: ["A longer maximum lead time", "A larger reorder quantity", "A higher maximum usage per day", "A lower minimum usage per day", "A higher holding cost per unit"],
       answer: [0, 2],
       wrong: { 1: "The reorder quantity affects the maximum level, not when to reorder.", 3: "Minimum usage enters the maximum level only.", 4: "Holding cost affects how much to order (the EOQ), not the reorder level formula." },
       why: "The reorder level is the product of maximum usage and maximum lead time, so a rise in either raises it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-10", o: "c1a6", type: "mc", marks: 2, diff: 2,
-      stem: "Nadia, the stores manager at Oakley Engineering, sees that inventory of a bearing has fallen below its minimum level. What does this most likely show?",
-      options: ["Too much of the bearing is being held", "The reorder quantity has been set too high for the usage", "Usage or lead time is above average; a stock-out is near", "The order already placed should be cancelled"],
+      stem: "Priya, the stores manager at Oakley Engineering, sees that inventory of a bearing has fallen below its minimum level. What does this most likely show?",
+      options: ["Too much of the bearing is being held", "The reorder quantity has been set too high for the usage", "Usage or lead time is above average; a stockout is near", "The order already placed should be cancelled"],
       answer: 2,
       wrong: { 0: "Too much inventory is signalled by rising above the maximum level.", 1: "The reorder quantity affects the maximum level and the order cycle, not falling below the minimum.", 3: "Inventory is running low, so the order is needed, perhaps urgently." },
-      why: "The minimum level is the reorder level less normal lead-time usage. Falling below it means usage or delay is above average, so Nadia should chase the order.",
-      rev: []
+      why: "The minimum level is the reorder level less normal lead-time usage. Falling below it means usage or delay is above average, so Priya should chase the order.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-11", o: "c1a6", type: "num", marks: 2, diff: 2,
@@ -1312,51 +1313,51 @@
       answer: { value: 4500, dp: 0, unit: "bags" },
       steps: [
         "Weekly usage = 52,000 ÷ 52 = 1,000 bags.",
-        "Usage in the lead time = 1,000 x 3 = 3,000 bags.",
-        "Buffer = 1,000 x 1.5 = 1,500 bags.",
+        "Usage in the lead time = 1,000 × 3 = 3,000 bags.",
+        "Buffer = 1,000 × 1.5 = 1,500 bags.",
         "Reorder level = 3,000 + 1,500 = 4,500 bags."
       ],
       why: "With steady demand, the reorder level is the usage expected during the lead time plus the buffer, all in the same time unit (weeks).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-12", o: "c1a6", type: "mc", marks: 2, diff: 1,
       stem: "What is the main purpose of setting a maximum inventory level?",
-      options: ["To show when to place the next order", "To warn that too much inventory is being held", "To set the size of each order", "To warn that a stock-out is near"],
+      options: ["To show when to place the next order", "To warn that too much inventory is being held", "To set the size of each order", "To warn that a stockout is near"],
       answer: 1,
-      wrong: { 0: "The reorder level shows when to order.", 2: "The order size is the reorder quantity, often the EOQ.", 3: "The minimum level warns of a stock-out." },
+      wrong: { 0: "The reorder level shows when to order.", 2: "The order size is the reorder quantity, often the EOQ.", 3: "The minimum level warns of a stockout." },
       why: "Inventory above the maximum level ties up cash and space and risks obsolescence, so it signals that usage has fallen or orders are too large.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-13", o: "c1a6", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements. (1) If usage and lead time never go above their maximums, a reorder level of maximum usage x maximum lead time avoids stock-outs. (2) Increasing the reorder quantity increases the reorder level. Which statements are true?",
+      stem: "Consider these statements. (1) If usage and lead time never go above their maximums, a reorder level of maximum usage × maximum lead time avoids stockouts. (2) Increasing the reorder quantity increases the reorder level. Which statements are true?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is false and statement 1 is true.", 2: "Statement 2 is false: the reorder level does not use the reorder quantity.", 3: "Statement 1 is true: the reorder level covers the worst case within the limits." },
       why: "The reorder level is built to cover the worst usage over the longest lead time. The reorder quantity changes the maximum level, not the reorder level.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-14", o: "c1a6", type: "mc", marks: 2, diff: 2,
-      stem: "Quarry Lane Garden Centre orders 3,000 bags of compost at a time and sets its reorder level as maximum usage x maximum lead time. What is its maximum inventory level?",
-      table: { caption: "Quarry Lane: compost", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (bags)", 100, 150, 200], ["Lead time (days)", 6, 9, 12]] },
+      stem: "Thornbury Garden Centre orders 3,000 bags of compost at a time and sets its reorder level as maximum usage × maximum lead time. What is its maximum inventory level?",
+      table: { caption: "Thornbury Garden Centre: compost", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (bags)", 100, 150, 200], ["Lead time (days)", 6, 9, 12]] },
       options: ["4,050", "5,400", "3,000", "4,800"],
       answer: 3,
-      wrong: { 0: "This deducts average usage x average lead time (1,350) instead of the minimums.", 1: "This adds the order to the reorder level but deducts nothing for usage during the lead time.", 2: "This deducts maximum usage x maximum lead time (2,400), leaving only the order quantity." },
-      why: "Reorder level = 200 x 12 = 2,400. Maximum level = 2,400 + 3,000 − (100 x 6) = 4,800 bags.",
-      rev: []
+      wrong: { 0: "This deducts average usage × average lead time (1,350) instead of the minimums.", 1: "This adds the order to the reorder level but deducts nothing for usage during the lead time.", 2: "This deducts maximum usage × maximum lead time (2,400), leaving only the order quantity." },
+      why: "Reorder level = 200 × 12 = 2,400. Maximum level = 2,400 + 3,000 − (100 × 6) = 4,800 bags.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a6-15", o: "c1a6", type: "num", marks: 2, diff: 2,
       stem: "Rowan Textiles uses yarn at a steady 400 cones a day and orders take 5 days to arrive. It reorders when inventory falls to 2,600 cones. How many cones of buffer inventory does this give it?",
       answer: { value: 600, dp: 0, unit: "cones" },
       steps: [
-        "Usage in the lead time = 400 x 5 = 2,000 cones.",
+        "Usage in the lead time = 400 × 5 = 2,000 cones.",
         "Buffer = reorder level − lead-time usage = 2,600 − 2,000 = 600 cones."
       ],
       why: "With constant usage, reorder level = lead-time usage + buffer, so the buffer is what is left when the order arrives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     {
@@ -1368,10 +1369,10 @@
         "Units left = 400 + 600 − 700 + 500 − 450 = 350.",
         "12 May issue takes all 400 at $10 and 300 at $11, leaving 300 at $11.",
         "27 May issue takes those 300 at $11 and 150 at $12.50, leaving 350 at $12.50.",
-        "Closing inventory = 350 x $12.50 = $4,375."
+        "Closing inventory = 350 × $12.50 = $4,375."
       ],
       why: "FIFO issues the oldest units first, so the 350 units left are the latest bought, at $12.50.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-02", o: "c1a7", type: "num", marks: 2, diff: 2,
@@ -1379,13 +1380,13 @@
       table: { caption: "Morley Joinery: timber, June", head: ["Date", "Event", "Units", "Price per unit"], rows: [["1 Jun", "Opening inventory", 300, "$8"], ["3 Jun", "Received", 500, "$9"], ["10 Jun", "Issued", 600, ""], ["18 Jun", "Received", 400, "$10"], ["25 Jun", "Issued", 350, ""]] },
       answer: { value: 8800, dp: 0, unit: "$" },
       steps: [
-        "10 Jun: 500 x $9 = $4,500 plus 100 x $8 = $800, so $5,300; 200 at $8 remain.",
-        "25 Jun: the newest units are the 400 at $10, so 350 x $10 = $3,500.",
+        "10 Jun: 500 × $9 = $4,500 plus 100 × $8 = $800, so $5,300; 200 at $8 remain.",
+        "25 Jun: the newest units are the 400 at $10, so 350 × $10 = $3,500.",
         "Total issues = $5,300 + $3,500 = $8,800.",
-        "Check: closing 200 x $8 + 50 x $10 = $2,100; $8,800 + $2,100 = $10,900 = $2,400 + $4,500 + $4,000."
+        "Check: closing 200 × $8 + 50 × $10 = $2,100; $8,800 + $2,100 = $10,900 = $2,400 + $4,500 + $4,000."
       ],
       why: "LIFO charges each issue at the newest units held on the day of the issue, so later receipts are not used for earlier issues.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-03", o: "c1a7", type: "num", marks: 2, diff: 3,
@@ -1399,7 +1400,7 @@
         "28th: 200 units remain at $17.325 = $3,465."
       ],
       why: "A new average is worked out after each receipt; issues and the units left are valued at the average current at the time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-04", o: "c1a7", type: "mc", marks: 2, diff: 2,
@@ -1409,7 +1410,7 @@
       answer: 3,
       wrong: { 0: "This is LIFO: the newest 800 kg at $5.00, then 100 kg at $4.40 and 100 kg at $4.00.", 1: "This is the cumulative weighted average cost ($4.6857 a kg).", 2: "This charges the whole issue at the latest price of $5.00." },
       why: "The 8th takes 500 kg at $4.00 and 400 kg at $4.40, leaving 600 kg at $4.40. The 22nd takes those 600 kg ($2,640) and 400 kg at $5.00 ($2,000): $4,640.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-05", o: "c1a7", type: "mc", marks: 2, diff: 1,
@@ -1418,7 +1419,7 @@
       answer: 1,
       wrong: { 0: "LIFO charges the newest, highest prices to production, giving the lowest profit.", 2: "The running average mixes older and newer prices, so cost of sales is above FIFO's.", 3: "One average for the period includes the newer, higher prices, so cost of sales is above FIFO's." },
       why: "With rising prices, FIFO charges production with the oldest, cheapest costs, so cost of sales is lowest and profit highest, and closing inventory is at the latest prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-06", o: "c1a7", type: "match", marks: 2, diff: 1,
@@ -1427,7 +1428,7 @@
       cols: ["An average weighted by quantity", "The latest purchase prices", "The oldest purchase prices"],
       answer: [1, 2, 0],
       why: "FIFO issues the oldest units first, leaving the latest. LIFO issues the newest first, leaving the oldest. The weighted average values every unit held at the current average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-07", o: "c1a7", type: "mr", marks: 2, diff: 2,
@@ -1436,7 +1437,7 @@
       answer: [0, 2],
       wrong: { 1: "Under LIFO the newest units go out first, so closing inventory is at older prices.", 3: "With rising prices LIFO charges the highest costs to production, so profit is lower than under FIFO.", 4: "That describes the cumulative weighted average method." },
       why: "LIFO issues the last units received first. IAS 2 does not allow it for financial statements, though MA examines it as a costing method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-08", o: "c1a7", type: "mc", marks: 2, diff: 2,
@@ -1445,7 +1446,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: that describes the cumulative method; the periodic price is worked out once, at the end of the period.", 2: "Statement 1 is false.", 3: "Statement 2 is true: issues take the average current on the day." },
       why: "The periodic method uses one price for the whole period, found when it ends. The cumulative method updates the average after each receipt and issues at it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-09", o: "c1a7", type: "num", marks: 2, diff: 2,
@@ -1458,7 +1459,7 @@
         "Price = 13,300 ÷ 5,000 = $2.66 a kg."
       ],
       why: "The periodic weighted average divides the cost of opening inventory plus purchases by the units, weighting each price by its quantity, not a simple average of prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-10", o: "c1a7", type: "mc", marks: 2, diff: 3,
@@ -1467,7 +1468,7 @@
       answer: 2,
       wrong: { 0: "Cost of sales differs because closing inventory differs, so profit differs.", 1: "Higher closing inventory lowers cost of sales, so FIFO, not LIFO, has the higher profit.", 3: "The $750 difference is counted once, not twice." },
       why: "Cost of sales = opening + purchases − closing. Opening and purchases are the same, so FIFO's closing inventory, $750 higher, makes cost of sales $750 lower and profit $750 higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-11", o: "c1a7", type: "mc", marks: 2, diff: 3,
@@ -1476,7 +1477,7 @@
       answer: 2,
       wrong: { 0: "LIFO leaves the oldest, now dearest, units in inventory, so its value is highest.", 1: "An average mixes older, dearer prices with newer ones, so it lies between LIFO and FIFO.", 3: "The split between issues and inventory depends on the method whenever prices change." },
       why: "FIFO leaves the latest units in inventory. When prices fall, those are the cheapest, so closing inventory is lowest under FIFO.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-12", o: "c1a7", type: "mc", marks: 2, diff: 2,
@@ -1485,20 +1486,20 @@
       answer: 0,
       wrong: { 1: "That is a feature of FIFO and LIFO; an average price is usually not one actually paid.", 2: "An average must be worked out, after each receipt for the cumulative method.", 3: "That describes FIFO." },
       why: "By pooling the cost of all units held, the average method evens out the effect of price changes, so two jobs using the same material close in time bear similar costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-13", o: "c1a7", type: "num", marks: 2, diff: 2,
       stem: "Shiel Ceramics prices issues by the cumulative weighted average method. It opened the month with 600 kg of clay at $3.50 a kg, received 900 kg at $3.80 a kg, then issued 1,100 kg. What is the cost of the issue, to the nearest $?",
       answer: { value: 4048, dp: 0, unit: "$" },
       steps: [
-        "Cost held = 600 x 3.50 + 900 x 3.80 = 2,100 + 3,420 = $5,520.",
+        "Cost held = 600 × 3.50 + 900 × 3.80 = 2,100 + 3,420 = $5,520.",
         "Units held = 600 + 900 = 1,500 kg.",
         "Average = 5,520 ÷ 1,500 = $3.68 a kg.",
-        "Issue = 1,100 x 3.68 = $4,048."
+        "Issue = 1,100 × 3.68 = $4,048."
       ],
       why: "After the receipt the average is total cost ÷ total kg held; the issue is charged at that average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-14", o: "c1a7", type: "mc", marks: 2, diff: 2,
@@ -1507,7 +1508,7 @@
       answer: 1,
       wrong: { 0: "$9,600 is opening inventory plus purchases; closing inventory has not been deducted.", 2: "This deducts closing inventory from purchases but leaves out the opening inventory.", 3: "This adds closing inventory instead of deducting it." },
       why: "Under any method, opening inventory + purchases = issues + closing inventory, so issues = $1,200 + $8,400 − $2,100 = $7,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a7-15", o: "c1a7", type: "mc", marks: 2, diff: 2,
@@ -1516,7 +1517,7 @@
       answer: 3,
       wrong: { 0: "LIFO leaves older, cheaper units in inventory, so its value falls, not rises.", 1: "Lower closing inventory means higher cost of sales, so profit falls too.", 2: "This is the effect of moving from LIFO to FIFO." },
       why: "LIFO charges the newest, dearer units to production and leaves the older, cheaper ones in inventory. Cost of sales rises and closing inventory falls, so profit falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     {
@@ -1526,7 +1527,7 @@
       answer: 2,
       wrong: { 0: "That is the traditional approach JIT replaces; JIT aims at little or no inventory.", 1: "That is a reorder-level system, which still holds inventory between orders.", 3: "Bulk buying builds up inventory, the opposite of JIT." },
       why: "JIT gets materials and makes items only as demand needs them, in the quantities needed, so inventory is kept as close to zero as possible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-02", o: "c1a8", type: "mr", marks: 2, diff: 2,
@@ -1535,7 +1536,7 @@
       answer: [0, 3],
       wrong: { 1: "Buffers are the inventory JIT tries to remove.", 2: "Switching suppliers order by order undermines the reliability JIT depends on.", 4: "JIT uses short set-ups and small batches, not long runs." },
       why: "JIT purchasing relies on reliable suppliers making small, frequent deliveries of good quality, which comes from a few suppliers on long-term terms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-03", o: "c1a8", type: "mc", marks: 2, diff: 1,
@@ -1544,7 +1545,7 @@
       answer: 3,
       wrong: { 0: "This is a benefit: less inventory means lower holding costs.", 1: "This is a benefit: little inventory needs little space.", 2: "This is a benefit: items are used soon after arrival." },
       why: "JIT buys in small, frequent lots, so a firm may lose bulk discounts. Lower holding costs, less space and less obsolescence are its main gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-04", o: "c1a8", type: "match", marks: 2, diff: 2,
@@ -1553,7 +1554,7 @@
       cols: ["Avoids breakdowns that would halt the line", "Signals the previous stage to make or send more", "Prevents defects, as there is no spare inventory", "Lets staff move to wherever work is needed"],
       answer: [1, 3, 2, 0],
       why: "A kanban card or container triggers each lot. Flexible staff follow demand. With no inventory to replace faulty items, quality must be right first time, and with no buffers a breakdown stops everything.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-05", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1562,7 +1563,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false and statement 1 is true.", 2: "Statement 2 is false: with no buffers, sudden swings in demand cannot be met.", 3: "Statement 1 is true: low inventory is JIT's central aim." },
       why: "JIT aims at near-zero inventory. Without buffers it cannot absorb sudden changes in demand, so it suits steady, predictable demand best.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-06", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1571,7 +1572,7 @@
       answer: 1,
       wrong: { 0: "JIT lowers holding costs; the line stopped because there was no inventory.", 2: "The problem was a delivery stopping, not the quality of what came.", 3: "Ravel had a single supplier; JIT tends to reduce the number of suppliers." },
       why: "With no buffer inventory, any break in supply stops production at once, so JIT makes a firm dependent on its suppliers' reliability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-07", o: "c1a8", type: "match", marks: 2, diff: 2,
@@ -1580,7 +1581,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Small lots mean more deliveries. With no inventory to cover faults, problems show at once. Short set-ups make small batches economic. Holding costs fall as inventory falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-08", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1589,7 +1590,7 @@
       answer: 0,
       wrong: { 1: "JIT wants short runs matched to demand, not longer ones.", 2: "Quality still needs managing; set-up time does not affect it.", 3: "JIT aims to remove buffer inventory." },
       why: "When set-ups are quick and cheap, the cost of each run falls, so the economic batch size falls and items can be made in small lots as needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-09", o: "c1a8", type: "mc", marks: 2, diff: 1,
@@ -1598,16 +1599,16 @@
       answer: 3,
       wrong: { 0: "JIT values reliable delivery and quality over the lowest price per order.", 1: "That builds up large inventories, the opposite of JIT.", 2: "Materials are needed before goods can be made; JIT times arrival to production, not to sales already made." },
       why: "JIT purchasing times small, frequent deliveries to arrive just as production uses them, so materials are hardly stored at all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-10", o: "c1a8", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following costs are likely to fall when a business moves to JIT?",
-      options: ["Warehouse rent", "The number of deliveries", "Losses from inventory going out of date", "The purchase price per unit", "Costs of a stoppage when supply fails"],
+      options: ["Warehouse rent", "Total delivery charges for the year", "Losses from inventory going out of date", "The purchase price per unit", "Costs of a stoppage when supply fails"],
       answer: [0, 2],
-      wrong: { 1: "Deliveries become smaller and more frequent, so their number rises.", 3: "Small lots may lose bulk discounts, so the price per unit may rise.", 4: "With no buffer, a supply failure stops production, so these costs may rise." },
+      wrong: { 1: "Deliveries become smaller and more frequent, so a year's delivery charges tend to rise.", 3: "Small lots may lose bulk discounts, so the price per unit may rise.", 4: "With no buffer, a supply failure stops production, so these costs may rise." },
       why: "With little inventory held, less storage space is needed and fewer items sit long enough to become obsolete or damaged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-11", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1616,7 +1617,7 @@
       answer: 2,
       wrong: { 0: "Multi-skilled staff help JIT, as they can move to where work is needed.", 1: "Nearby, reliable suppliers are what JIT purchasing needs.", 3: "Steady demand suits JIT well." },
       why: "With no buffer inventory, every breakdown stops the flow of work, so JIT needs reliable machines and preventive maintenance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-12", o: "c1a8", type: "mc", marks: 2, diff: 1,
@@ -1625,7 +1626,7 @@
       answer: 1,
       wrong: { 0: "Contracts support JIT purchasing but are not kanbans.", 2: "JIT aims to remove buffer stores.", 3: "A kanban controls the flow of work, not quality reporting." },
       why: "A kanban, often a card or an empty container, pulls work through the system: the next lot is made or moved only when the signal arrives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-13", o: "c1a8", type: "mc", marks: 2, diff: 3,
@@ -1634,7 +1635,7 @@
       answer: 0,
       wrong: { 1: "That abandons JIT rather than controlling its costs.", 2: "Changing suppliers raises the cost of each order and the risk of poor delivery.", 3: "Holding a month of inventory is not JIT." },
       why: "JIT accepts more, smaller orders. It keeps their total cost down by making each order cheap: standing contracts with a few suppliers and automated ordering.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-14", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1643,7 +1644,7 @@
       answer: 3,
       wrong: { 0: "Nearby suppliers make small, frequent deliveries easy, which suits JIT.", 1: "Making to daily orders is a pull system, which suits JIT.", 2: "A daily delivery from a reliable source of perishable goods suits JIT." },
       why: "Long, uncertain lead times by sea and sharply seasonal demand both call for inventory, so JIT would leave the toy maker short of parts at the peak.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-15", o: "c1a8", type: "mc", marks: 2, diff: 2,
@@ -1652,7 +1653,7 @@
       answer: 2,
       wrong: { 0: "Storage adds cost but nothing the customer pays for, so JIT treats it as waste.", 1: "Moving parts adds cost but no value; JIT uses cell layouts to cut it.", 3: "JIT builds quality in at each step rather than inspecting faults out afterwards." },
       why: "JIT counts as value only what changes the product in a way the customer wants. Storage, moves and after-the-event inspection are waste to be cut.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
