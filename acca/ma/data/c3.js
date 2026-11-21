@@ -724,7 +724,7 @@
         "Rounded to two decimal places: $11.60."
       ],
       why: "Expected rejects with no value carry no cost, so the whole batch cost is spread over the good units. Dividing by 600 ($11.37) would understate their cost.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-13", o: "c3b", type: "mr", marks: 2, diff: 2,

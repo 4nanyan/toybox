@@ -237,7 +237,7 @@
       answer: 1,
       wrong: { 0: "12,000 x $6 treats the $12 of fixed cost as if it were incurred on every extra pump, but total fixed costs do not change.", 2: "12,000 x $18 is the total contribution, before the fixed costs are deducted.", 3: "2,000 x $18 is only the rise in profit from the extra pumps, not the total profit." },
       why: "Contribution per pump = $60 - $42 = $18; fixed costs = 10,000 x $12 = $120,000. Profit = 12,000 x $18 - $120,000 = $96,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "num", marks: 2, diff: 1,
