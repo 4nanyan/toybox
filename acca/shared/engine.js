@@ -29,7 +29,9 @@
     if (q.type === 'mc') return r === q.answer;
     if (q.type === 'mr') return Array.isArray(r) && sameList(r.slice().sort((x, y) => x - y), q.answer);
     if (q.type === 'match') return sameList(r, q.answer);
-    if (q.type === 'num') { const v = parseNum(r); return Number.isFinite(v) && Number(v.toFixed(q.answer.dp)) === q.answer.value; }
+    // (within half a unit of the last place asked for: a typed 15.75 is right for 15.8 at one place, whatever binary
+    // floating point makes of 15.75; the tiny margin absorbs that)
+    if (q.type === 'num') { const v = parseNum(r); return Number.isFinite(v) && Math.abs(v - q.answer.value) <= 0.5 * Math.pow(10, -q.answer.dp) + 1e-9; }
     return false;
   }
   const score = (q, r) => (right(q, r) ? q.marks : 0);
