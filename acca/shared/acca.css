@@ -122,6 +122,9 @@ body.fit .quiz .q-card.ac-q > * { flex: none; }
 /* (once answered the sheet covers the foot of the screen: the card gets room to scroll every option above it) */
 body.fit .quiz.answered .q-card.ac-q { padding-bottom: 50dvh; }
 .check-btn { align-self: stretch; min-height: 52px; font-size: 16px; }
+.aq-acts { display: flex; flex-direction: column; align-items: stretch; gap: 2px; }
+.aq-idk { align-self: center; min-height: 44px; font-size: 14px; }
+.aq-idk[hidden], .check-btn[hidden] { display: none; }
 /* (the sheet that rises after an answer) */
 .aq-verdict { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .aq-verdict b { font-size: 20px; letter-spacing: -0.01em; }

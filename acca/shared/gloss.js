@@ -1,13 +1,14 @@
 // ACCA exam prep: tap-to-define on the study pages. Once a page has drawn a lesson, a question or its answer, the
 // paper's terms in it (acca/<paper>/data/glossary.js, plain-English definitions) become small buttons; a tap shows
 // the term and its definition in a card at the foot of the screen, so a learner never leaves the page for a
-// dictionary. Only the first time a term appears in a card, a question or an answer sheet is it marked, and never
+// dictionary. Only the first time a term appears in a card, a question or an answer sheet is it marked (in a question
+// only once it has been answered: a definition could give the answer away), and never
 // inside a button, a link or a form control (an answer choice stays one tap target). The mock page does not load
 // this file: there the screen is the exam's, with no help.
 (() => {
   'use strict';
   let byKey = null, re = null, pop = null, openBtn = null;
-  const SKIP = 'button, a, input, label, select, textarea, svg, h1, h2, h3, .gl, .gl-pop, .lc-term, .lc-goal, .lc-ref, .ac-key, .po-terms';
+  const SKIP = 'button, a, input, label, select, textarea, svg, h1, h2, h3, .aq:not(.answered) .aq-stem, .lc-q, .gl, .gl-pop, .lc-term, .lc-goal, .lc-ref, .ac-key, .po-terms';
   const SCOPE = '.lc, .aq-stem, .answer-sheet';
   const seen = new WeakMap();
   const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
