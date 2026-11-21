@@ -272,7 +272,7 @@
       answer: 0,
       wrong: { 1: "Some NFPIs are costly to gather, such as customer surveys; cost is not their purpose.", 2: "Managers can and do influence NFPIs, sometimes by chasing the measure.", 3: "No accounting standard requires NFPIs in internal reports." },
       why: "NFPIs such as complaints or late deliveries often move before sales and profit do, so they act as leading indicators and point to the causes of future results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-02", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: [0, 2],
       wrong: { 1: "Many NFPIs can be measured daily, which is one of their strengths.", 3: "Relating to causes is a strength of NFPIs, not a problem.", 4: "Many NFPIs are percentages, such as the rate of late deliveries." },
       why: "Because NFPIs are easy to multiply, organisations may track too many, and some pull against each other: faster service may raise errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-03", o: "f4a", type: "match", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Deferring maintenance or training cuts this year's costs but harms future results. One annual figure rewards such cuts. Long-vesting share options tie rewards to long-term value, so they reduce short-termism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-04", o: "f4a", type: "mc", marks: 2, diff: 1,
@@ -299,7 +299,7 @@
       answer: 1,
       wrong: { 0: "Goal congruence is managers' aims matching the organisation's: the opposite of the problem.", 2: "Sub-optimisation is one unit gaining at the expense of the whole organisation, not of the future.", 3: "Budgetary slack is padding a budget to make it easier to meet." },
       why: "Short-termism is favouring the current period's results, for example by cutting research or maintenance, at the expense of long-term performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-05", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: [0, 2],
       wrong: { 1: "Investing for lower costs over ten years takes the long view.", 3: "Training for growth supports future performance.", 4: "Reviewing against a five-year plan looks to the long term." },
       why: "Cutting research to hit a target and rejecting a project that adds value because of its first-year effect on ROI both trade long-term value for this year's figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-06", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       answer: 1,
       wrong: { 0: "A range of measures, including NFPIs, shows harm to the future that profit hides.", 2: "Judging over three years makes it costly to borrow from the future.", 3: "Delayed share options link reward to long-term value." },
       why: "A bonus tied to one year's ROI rewards whatever raises that figure now, such as cutting training or rejecting new investment, so it encourages short-termism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-07", o: "f4a", type: "num", marks: 2, diff: 1,
@@ -329,7 +329,7 @@
         "The 500 new subscribers are left out: retention measures customers held at the start."
       ],
       why: "Retention compares the customers kept with those at the start of the period. New customers measure acquisition, a different indicator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-08", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 2,
       wrong: { 0: "96.0% deducts only the late deliveries and forgets the damaged ones.", 1: "99.0% deducts only the damaged deliveries and forgets the late ones.", 3: "5.0% is the failure rate, the deliveries that were late or damaged." },
       why: "Good deliveries = 25,000 - 1,000 - 250 = 23,750; 23,750 / 25,000 = 95.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-09", o: "f4a", type: "mc", marks: 2, diff: 1,
@@ -347,7 +347,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: counts of defects or late orders can be read daily.", 1: "Statement 1 is also true: profit reports what has already happened.", 3: "Both statements are true." },
       why: "Profit is a lagging measure of past decisions; NFPIs such as defects or waiting times can be measured quickly at the point of work, which helps prompt action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-10", o: "f4a", type: "match", marks: 2, diff: 1,
@@ -356,7 +356,7 @@
       cols: ["Financial", "Non-financial"],
       answer: [1, 0, 1, 0],
       why: "Complaints and answering time are counted in numbers and seconds. Gross margin and cost per unit are measured in money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-11", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 2,
       wrong: { 0: "Her choice harms the company, so her goals and the company's are not aligned.", 1: "The machine is within her control; the issue is that the measure rewards the wrong choice.", 3: "She is measured on profit, not on NFPIs; adding NFPIs such as breakdowns might help." },
       why: "A one-year profit measure makes her reject an investment that adds value. That is short-termism, and the measurement system causes it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-12", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: [0, 2],
       wrong: { 1: "Financial figures are among the most checked information there is.", 3: "They are often monthly; late, but not by a year.", 4: "Comparing with budget is the core of budgetary control." },
       why: "Profit can be flattered by cuts that harm the future, and it reports what happened without showing why. NFPIs fill both gaps.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-13", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 3,
       wrong: { 0: "Depreciation reflects past spending on assets and says nothing about demand.", 1: "This year's margin reports results already earned.", 2: "Last year's growth is even older news." },
       why: "Dissatisfied customers cancel later, so satisfaction is a leading indicator: it moves before the income does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-14", o: "f4a", type: "num", marks: 2, diff: 2,
@@ -395,7 +395,7 @@
         "Dividing by the opening 180 would give 16.7%, which is not based on average staff."
       ],
       why: "Staff turnover is leavers as a percentage of the average workforce, which allows for growth during the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-15", o: "f4a", type: "mc", marks: 2, diff: 1,
@@ -404,7 +404,7 @@
       answer: 0,
       wrong: { 1: "Profit can rise because of cuts that weaken the future.", 2: "Long-term performance needs results and measures over several periods.", 3: "Many investments cut profit at first and add value later; NPV, not first-year profit, decides." },
       why: "Spending on training, maintenance or research is discretionary: cutting it lifts current profit but erodes what earns future profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f4b: services, not-for-profit and public sector
@@ -415,7 +415,7 @@
       cols: ["Intangibility", "Perishability", "Heterogeneity", "Simultaneity"],
       answer: [0, 1, 2, 3],
       why: "Nothing physical to inspect is intangibility; unused capacity lost is perishability; quality varying between deliveries is heterogeneity; production and use at the same time is simultaneity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-02", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -424,7 +424,7 @@
       answer: 3,
       wrong: { 0: "Intangibility means there is nothing physical to see or touch.", 1: "Heterogeneity means quality varies from one delivery to the next.", 2: "Simultaneity means the service is produced and consumed at the same time." },
       why: "Perishability means service capacity cannot be stored: tonight's unsold room is lost for good, which is why occupancy is a key measure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-03", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
       answer: 1,
       wrong: { 0: "Dimensions are the areas measured, such as quality and flexibility.", 2: "Rewards are concerned with clarity, motivation and controllability.", 3: "Results is a group of dimensions, not a building block." },
       why: "Standards are the targets set. They work when managers own them, see them as achievable and find them fair (equity) across units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-04", o: "f4b", type: "match", marks: 2, diff: 2,
@@ -442,7 +442,7 @@
       cols: ["Competitiveness", "Innovation", "Quality of service", "Resource utilisation"],
       answer: [0, 1, 2, 3],
       why: "Market share measures competitiveness; new services measure innovation; complaints measure quality of service; chargeable hours show how fully staff time is used (resource utilisation).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-05", o: "f4b", type: "mr", marks: 2, diff: 2,
@@ -451,7 +451,7 @@
       answer: [0, 2],
       wrong: { 1: "Flexibility is a determinant that drives results.", 3: "Innovation is a determinant that drives results.", 4: "Quality of service is a determinant that drives results." },
       why: "Competitiveness and financial performance show the results achieved; quality, flexibility, resource utilisation and innovation determine them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-06", o: "f4b", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       answer: 2,
       wrong: { 0: "Clarity is a reward principle: managers must understand how rewards are earned.", 1: "Motivation is a reward principle: rewards must make managers want to reach the standards.", 3: "Controllability is a reward principle: managers are rewarded only on what they control." },
       why: "Achievability belongs to standards (with ownership and equity). Rewards need clarity, motivation and controllability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-07", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -469,16 +469,16 @@
       answer: 1,
       wrong: { 0: "Buying inputs cheaply at the right quality is economy.", 2: "Output per unit of input is efficiency.", 3: "Underspending is not a value for money measure; it may even mean objectives were missed." },
       why: "Effectiveness compares what was achieved with what was intended, such as patients recovered or pupils passing exams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-08", o: "f4b", type: "match", marks: 2, diff: 2,
       stem: "Carrowby Council runs a refuse collection service. Match each measure to the part of value for money it best measures.",
-      rows: ["Price paid per litre of fuel against budget", "Bins emptied per crew hour", "Percentage of household waste recycled against the council's target", "Cost per tonne of waste collected"],
+      rows: ["Price paid per litre of fuel against budget", "Bins emptied per crew hour", "Percentage of household waste recycled against the council's target", "Tonnes of waste collected per vehicle per day"],
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
-      why: "The fuel price is the cost of an input (economy). Bins per crew hour and cost per tonne relate output to inputs (efficiency). Meeting the recycling target shows an objective achieved (effectiveness).",
-      rev: []
+      why: "The fuel price is the cost of an input (economy). Bins per crew hour and tonnes per vehicle per day measure output per unit of input (efficiency). Meeting the recycling target shows an objective achieved (effectiveness).",
+      rev: ['fact']
     },
     {
       id: "f4b-09", o: "f4b", type: "mr", marks: 2, diff: 2,
@@ -487,7 +487,7 @@
       answer: [0, 2],
       wrong: { 1: "Hospital costs are measured in detail; it is the outputs that are hard to value.", 3: "Patients, staff, taxpayers and regulators are all stakeholders.", 4: "Activities such as operations and bed-days are counted; the difficulty is valuing outcomes." },
       why: "Hospitals pursue several aims (waiting times, quality of care, cost) that pull against each other, and outcomes such as health are hard to measure, so no single figure like profit sums them up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-10", o: "f4b", type: "num", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
         "$1,260,000 / 8,400 = $150."
       ],
       why: "Cost per unit of service is an efficiency measure in the value for money framework: it relates inputs (cost) to outputs (visits).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-11", o: "f4b", type: "mc", marks: 2, diff: 2,
@@ -507,7 +507,7 @@
       answer: 2,
       wrong: { 0: "$1.58 divides the actual spending by the budgeted 160,000 meals.", 1: "$1.33 divides the budgeted spending by the actual meals served.", 3: "$1.50 is the budgeted cost per meal, $240,000 / 160,000." },
       why: "Actual cost per meal = $252,000 / 180,000 = $1.40, lower than the budgeted $1.50, so efficiency improved even though total spending rose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-12", o: "f4b", type: "mc", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
       answer: 3,
       wrong: { 0: "Inputs are now bought more cheaply, so economy has improved.", 1: "Cost per meal has fallen, so efficiency on that measure has improved.", 2: "Equity is a standards principle in Fitzgerald and Moon, not one of the 3Es." },
       why: "The charity's objective is to feed homeless people. Fewer coming means the objective is less well achieved: effectiveness has fallen despite better economy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-13", o: "f4b", type: "num", marks: 2, diff: 1,
@@ -527,7 +527,7 @@
         "Occupancy = 2,790 / 3,600 = 0.775 = 77.5%."
       ],
       why: "Occupancy measures resource utilisation: capacity used as a percentage of capacity available. It matters in services because unsold capacity perishes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-14", o: "f4b", type: "mc", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: effectiveness compares results with objectives, so objectives must be known.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true." },
       why: "Without profit, public bodies are judged on economy, efficiency and effectiveness. Effectiveness is measured against objectives, so it cannot be judged without them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-15", o: "f4b", type: "mc", marks: 2, diff: 3,
@@ -545,7 +545,7 @@
       answer: 2,
       wrong: { 0: "Market share measures competitiveness.", 1: "Cost per call measures financial performance or resource use.", 3: "New services launched measures innovation." },
       why: "Flexibility covers how well a service copes with changes in demand, delivery speed and customer requests, so performance on surge days measures it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f4c: assessing managers
@@ -556,7 +556,7 @@
       answer: 1,
       wrong: { 0: "Materiality concerns whether an item is large enough to matter.", 2: "Responsibility accounting is the system; the principle it rests on is controllability.", 3: "The exception principle concerns reporting only significant differences." },
       why: "The controllability principle says managers should be judged only on what they can control, so that the assessment is fair and motivating.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-02", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Overtime and local marketing are the manager's decisions. Apportioned head office costs and rent on a lease head office signed are set by others, so they do not judge the manager.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-03", o: "f4c", type: "num", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
         "Traceable costs controlled by head office and apportioned costs are left out."
       ],
       why: "Controllable profit deducts only the costs the manager controls, so it measures the manager rather than the division as a whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-04", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -588,7 +588,7 @@
       answer: 3,
       wrong: { 0: "$320,000 is controllable profit, which judges the manager, not the division.", 1: "$120,000 also deducts apportioned head office costs, which the division does not cause.", 2: "$500,000 is contribution, before any fixed costs." },
       why: "Divisional profit = $1,200,000 - $700,000 - $180,000 - $120,000 = $200,000. It deducts all costs traceable to the division, whoever controls them, but not apportioned head office costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-05", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -597,7 +597,7 @@
       answer: [0, 1],
       wrong: { 2: "Managers do control some costs; the problem is separating those from the rest.", 3: "Divisional profit is regularly calculated.", 4: "Divisional budgets can and should be flexed to actual activity." },
       why: "Separating controllable from uncontrollable items is rarely clean, and when divisions depend on each other one division's result is affected by another's decisions or by transfer prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-06", o: "f4c", type: "mc", marks: 2, diff: 1,
@@ -606,7 +606,7 @@
       answer: 2,
       wrong: { 0: "Apportioned head office costs are left out of the manager's assessment.", 1: "Managers are judged on financial and non-financial measures they control.", 3: "Divisional results are reported to the board to guide investment." },
       why: "A weak market or old assets may make a division unprofitable while the manager does a good job, so the division and the manager answer different questions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-07", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       answer: 0,
       wrong: { 1: "The ranking reflects the division's starting point, which Olu did not choose.", 2: "The loss judges the division, not the manager who reduced it.", 3: "Group profit depends mostly on other managers." },
       why: "Under the controllability principle Olu is judged on what he can influence, against agreed targets. He has beaten his target, even though the division is still the weakest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-08", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -624,7 +624,7 @@
       answer: 3,
       wrong: { 0: "Accepting would cut the division's ROI below 24%, so a manager judged on ROI is unlikely to accept.", 1: "Rejecting is against the company's interest, as 18% beats the 12% cost of capital.", 2: "The manager is unlikely to accept, and accepting would benefit the company." },
       why: "The project would pull divisional ROI down from 24%, so the manager rejects it, but at 18% it earns more than the 12% cost of capital and would add value: a lack of goal congruence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-09", o: "f4c", type: "num", marks: 2, diff: 2,
@@ -635,7 +635,7 @@
         "Residual income = $240,000 - $165,000 = $75,000."
       ],
       why: "Residual income deducts a charge for the capital used from controllable profit. Using controllable figures makes it a measure of the manager.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-10", o: "f4c", type: "mc", marks: 2, diff: 1,
@@ -644,7 +644,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: comparing with a (flexed) budget is a normal way to judge managers, ideally one they helped set.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true." },
       why: "Apportioned costs are outside the manager's control, so they are excluded. Budgets, especially ones managers take part in setting, are the usual basis for judging them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-11", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Net book value falls as assets age, so ROI rises without any improvement. Flexing removes the effect of volume. Charged costs include items the manager cannot control. Several measures make it harder to hit one target at the expense of others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-12", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 1,
       wrong: { 0: "Extra training cuts this year's profit, so a profit bonus discourages it.", 2: "Positive NPV projects may lower this year's profit, so he may reject some.", 3: "The bonus gives no reason to report problems early." },
       why: "With one annual profit measure, delaying maintenance raises this year's profit and bonus while storing up costs and breakdowns for later: short-termism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-13", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -671,7 +671,7 @@
       answer: [0, 2],
       wrong: { 1: "Apportioned costs are outside the manager's control and make the assessment less fair.", 3: "Group profit depends on many other managers.", 4: "Last year's results may contain past inefficiencies and ignore changed conditions." },
       why: "A flexed budget removes the effect of volume changes, and separating controllable items applies the controllability principle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-14", o: "f4c", type: "mc", marks: 2, diff: 3,
@@ -680,7 +680,7 @@
       answer: 3,
       wrong: { 0: "Equal profit over unequal net book values gives unequal ROIs.", 1: "Q's newer assets have a higher net book value, which lowers its ROI.", 2: "Net book value depends directly on the age of assets." },
       why: "P's older assets have a lower net book value, so the same profit gives P a higher ROI, though its manager may be no better. This also discourages replacing old assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-15", o: "f4c", type: "mc", marks: 2, diff: 1,
@@ -689,7 +689,7 @@
       answer: 2,
       wrong: { 0: "Commission follows the sales the branch makes, which the manager influences.", 1: "Local advertising is the branch manager's own choice.", 3: "The branch manager approves overtime." },
       why: "The national campaign is decided centrally and shared out to branches, so the branch manager cannot control it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f4d: benchmarking
@@ -700,7 +700,7 @@
       answer: 1,
       wrong: { 0: "Engineering studies set standards from within; benchmarking looks to others.", 2: "Comparing with budget is budgetary control.", 3: "Ranking by ROI compares outcomes but does not seek better methods." },
       why: "Benchmarking compares an organisation's measures and processes with those of the best performers, inside or outside it, to learn how to close the gap.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-02", o: "f4d", type: "match", marks: 2, diff: 2,
@@ -709,7 +709,7 @@
       cols: ["Internal", "Competitive", "Functional", "Strategic"],
       answer: [0, 1, 2, 3],
       why: "Stores within one chain is internal; a direct rival is competitive; a process leader in another industry is functional; comparing long-term strategic choices is strategic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-03", o: "f4d", type: "mc", marks: 2, diff: 1,
@@ -718,7 +718,7 @@
       answer: 0,
       wrong: { 1: "Internal benchmarking compares units within the same organisation.", 2: "Competitive benchmarking compares with direct rivals; a bookseller is not one.", 3: "Strategic benchmarking compares long-term strategy, not one process." },
       why: "Comparing one process with a leader at that process in another industry is functional benchmarking.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-04", o: "f4d", type: "mr", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
       answer: [0, 2],
       wrong: { 1: "Matching the best closes a gap; it does not guarantee an advantage.", 3: "Benchmarks inform targets but do not replace budgeting.", 4: "Collecting and analysing data takes time and money." },
       why: "Benchmarks give realistic, evidence-based targets, and showing staff that others already do better makes the case for change hard to dismiss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-05", o: "f4d", type: "mr", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       answer: [0, 2],
       wrong: { 1: "Benchmarking is widely used in the public sector, for example across councils or hospitals.", 3: "Many benchmarks are non-financial, such as waiting times or error rates.", 4: "That is only internal benchmarking; other types look outside." },
       why: "Differences in definitions and circumstances can make comparisons misleading, and aiming to match others can crowd out new ideas.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-06", o: "f4d", type: "mc", marks: 2, diff: 1,
@@ -745,7 +745,7 @@
       answer: 2,
       wrong: { 0: "Data can only be collected once the area, measures and partners are chosen.", 1: "Gaps are analysed after data is collected.", 3: "Changes come after the gaps and their causes are understood." },
       why: "Benchmarking starts by choosing the area to improve and the purpose, which then decides the measures, the partners and the data needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-07", o: "f4d", type: "num", marks: 2, diff: 2,
@@ -757,7 +757,7 @@
         "Annual saving = 240,000 x $1.30 = $312,000."
       ],
       why: "Benchmarking turns a gap in a unit measure into a target: the gap per invoice times the volume shows what closing it is worth.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-08", o: "f4d", type: "mc", marks: 2, diff: 2,
@@ -766,7 +766,7 @@
       answer: 3,
       wrong: { 0: "13.0% divides the $2.40 gap by Kestrel's own $18.40 rather than by the benchmark.", 1: "87.0% is the benchmark as a percentage of Kestrel's cost, $16.00 / $18.40.", 2: "115.0% is Kestrel's cost as a percentage of the benchmark, not the excess." },
       why: "Gap = $18.40 - $16.00 = $2.40; as a percentage of the benchmark, $2.40 / $16.00 = 15.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-09", o: "f4d", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 2,
       wrong: { 0: "Internal data is held within the organisation, so it is the easiest to obtain.", 1: "A process leader in another industry has little to lose by sharing.", 3: "A non-competing firm has less reason to guard its information." },
       why: "Direct rivals guard information that could help a competitor, so competitive benchmarking often relies on published or third-party figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-10", o: "f4d", type: "mc", marks: 2, diff: 2,
@@ -784,7 +784,7 @@
       answer: 1,
       wrong: { 0: "Practices in one group usually record data the same way, which is a strength of internal benchmarking.", 2: "Waiting times are largely within each practice's control.", 3: "Waiting time is itself a non-financial measure." },
       why: "This is internal benchmarking. The best of five practices may still be well behind best practice elsewhere, so the target may be too modest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-11", o: "f4d", type: "match", marks: 2, diff: 2,
@@ -793,7 +793,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Functional partners lead at a process, often in other industries. Public bodies are routinely compared with one another. Matching others closes a gap but brings no edge. After measuring gaps, changes are planned, made and monitored.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-12", o: "f4d", type: "mc", marks: 2, diff: 1,
@@ -802,7 +802,7 @@
       answer: 1,
       wrong: { 0: "The hospitals are run by the same authority, not rivals.", 2: "Functional benchmarking compares a process with a leader in another field.", 3: "Strategic benchmarking compares long-term strategies, not waiting times." },
       why: "All five hospitals belong to the same organisation, so comparing them is internal benchmarking.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-13", o: "f4d", type: "mc", marks: 2, diff: 2,
@@ -811,7 +811,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: benchmarking helps close gaps but does not ensure superiority.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true." },
       why: "Evidence that others do better persuades staff that change is possible; but matching others only brings an organisation level with the best.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-14", o: "f4d", type: "mr", marks: 2, diff: 2,
@@ -820,7 +820,7 @@
       answer: [0, 2],
       wrong: { 1: "Staff need to see the results to accept and make the changes.", 3: "Comparing with weaker performers teaches little.", 4: "Trying to benchmark everything at once spreads effort too thinly; start with key areas." },
       why: "Like-for-like definitions make the comparison valid, and senior support ensures the changes indicated are actually made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4d-15", o: "f4d", type: "num", marks: 2, diff: 2,
@@ -831,7 +831,7 @@
         "As a percentage of Halberd's current time = 36 / 90 = 0.40 = 40%."
       ],
       why: "A required reduction is measured from where the organisation is now, so the gap is divided by its current 90 seconds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f4e: reporting
@@ -842,7 +842,7 @@
       answer: 3,
       wrong: { 0: "Conclusions state what the findings mean, near the end.", 1: "Appendices hold detailed workings at the back.", 2: "Recommendations set out the actions to take." },
       why: "The introduction states the terms of reference: who asked for the report, its purpose and its scope, so the reader knows what follows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-02", o: "f4e", type: "match", marks: 2, diff: 1,
@@ -851,7 +851,7 @@
       cols: ["Introduction", "Main body", "Recommendations", "Appendix"],
       answer: [3, 0, 1, 2],
       why: "Detailed workings go in an appendix; the agreed scope in the introduction; analysis of the findings in the main body; and the actions to take in the recommendations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-03", o: "f4e", type: "mc", marks: 2, diff: 1,
@@ -860,7 +860,7 @@
       answer: 1,
       wrong: { 0: "A variance report may list every variance; reporting only the significant ones is exception reporting.", 2: "Responsibility reporting arranges results by manager, whatever their size.", 3: "Segment reporting shows results by part of the business." },
       why: "Exception reporting draws managers' attention to the significant differences, so their time goes where action is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-04", o: "f4e", type: "mc", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       answer: 1,
       wrong: { 0: "Power is 7.5% below budget; favourable variances beyond the limit are also exceptions.", 2: "Maintenance is 4% over budget, within the 5% limit.", 3: "Labour (3%) and maintenance (4%) are within the limit." },
       why: "Materials 12,000 / 200,000 = 6% adverse; labour 3% adverse; power 3,000 / 40,000 = 7.5% favourable; maintenance 4% adverse. Materials and power exceed 5%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-05", o: "f4e", type: "num", marks: 2, diff: 1,
@@ -882,7 +882,7 @@
         "Dividing by the actual $92,400 would give 9.1%, which is not a percentage of budget."
       ],
       why: "A percentage variance is measured against the budget, the plan the result is compared with.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-06", o: "f4e", type: "mr", marks: 2, diff: 1,
@@ -891,7 +891,7 @@
       answer: [0, 2],
       wrong: { 1: "Too much detail hides what matters; detail belongs in appendices.", 3: "Information should be aimed at each user's needs and responsibilities.", 4: "Timely information often relies on reasonable estimates." },
       why: "Information is useful when it bears on the user's decisions and reaches them while action is still possible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-07", o: "f4e", type: "mc", marks: 2, diff: 2,
@@ -900,7 +900,7 @@
       answer: 1,
       wrong: { 0: "Workings belong in an appendix.", 2: "Terms are best explained where used; a long glossary first delays the message.", 3: "A full cost table is detail for an appendix." },
       why: "An executive summary gives busy readers the main points and actions at once; supporting detail follows or goes to appendices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-08", o: "f4e", type: "mc", marks: 2, diff: 1,
@@ -909,7 +909,7 @@
       answer: 1,
       wrong: { 0: "A pie chart shows parts of a whole at one time, not change over time.", 2: "A total hides the pattern month by month.", 3: "Picking the highest months loses the order and the trend." },
       why: "A line graph shows how a figure moves over time, so trends and seasonal peaks stand out at a glance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-09", o: "f4e", type: "mc", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       answer: 3,
       wrong: { 0: "April's actual sales were above budget, a favourable variance.", 1: "June is $9,000 below budget, less than March's $11,000.", 2: "May is $9,000 below budget, less than March's $11,000." },
       why: "Shortfalls: January $2,000, March $11,000, May $9,000, June $9,000; February and April were above budget. March is the largest, in $ and as a percentage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-10", o: "f4e", type: "mc", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
       answer: 2,
       wrong: { 0: "This is too vague to act on: whose costs, and how?", 1: "No one is made responsible and no action is named.", 3: "This states a concern, not an action." },
       why: "Good recommendations say who should do what by when, and follow from the findings, here the cause of the scrap.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-11", o: "f4e", type: "match", marks: 2, diff: 2,
@@ -940,7 +940,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Favourable variances may reveal an easy budget or lower quality. Readers must understand the report. Controllable items should be shown apart. Graphs show patterns, but exact figures are still needed where they matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-12", o: "f4e", type: "mc", marks: 2, diff: 2,
@@ -949,7 +949,7 @@
       answer: 0,
       wrong: { 1: "The manager cannot control the charge, so cannot be asked to explain or correct it.", 2: "The charge is still a real cost the business must see somewhere, such as in head office reports.", 3: "Treating it as controllable breaks the controllability principle." },
       why: "A report should point the manager to what they can act on. Uncontrollable items can be shown for information but kept apart.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-13", o: "f4e", type: "mr", marks: 2, diff: 1,
@@ -958,7 +958,7 @@
       answer: [0, 2],
       wrong: { 1: "Hiding bad news stops managers from acting on it.", 3: "Calculations in the main text bury the message; they belong in appendices.", 4: "Jargon makes reports harder to understand for non-specialists." },
       why: "A clear layout lets the reader find what matters, and recommendations tied to the findings show what to do about them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-14", o: "f4e", type: "mc", marks: 2, diff: 1,
@@ -967,7 +967,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: reports are aimed at their reader.", 1: "Statement 1 is also true: a large favourable variance may hide a problem.", 3: "Both statements are true." },
       why: "A large favourable variance can signal an easy budget or cut quality, and information is only useful if it suits the user's needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-15", o: "f4e", type: "num", marks: 2, diff: 1,
@@ -978,7 +978,7 @@
         "= 0.86 = 86%."
       ],
       why: "Performance against target is actual divided by target; a dashboard would compare this with its traffic-light limits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4e-16", o: "f4e", type: "match", marks: 2, diff: 2,
@@ -988,7 +988,7 @@
       cols: ["Green", "Amber", "Red"],
       answer: [0, 2, 1, 0],
       why: "New accounts 3,920 / 4,000 = 98% (green); loans 960 / 1,200 = 80% (red); service 1,780 / 2,000 = 89% (amber); calls 8,640 / 9,000 = 96% (green).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1006,7 +1006,7 @@
             "Occupancy = 22,630 / 29,200 = 0.775 = 77.5%."
           ],
           why: "Occupancy is room-nights sold as a percentage of room-nights available, a resource utilisation measure for a perishable service.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-2", type: "mc", marks: 2, diff: 2,
@@ -1015,7 +1015,7 @@
           answer: 1,
           wrong: { 0: "$120.00 divides revenue by room-nights sold, giving the average rate per room sold, not per room available.", 2: "$37,230.00 divides revenue by the 60 rooms and forgets the 365 nights.", 3: "$85.25 is Harbourside's figure, $2,489,300 / 29,200." },
           why: "Room-nights available = 60 x 365 = 21,900; $2,233,800 / 21,900 = $102.00. It combines price and occupancy in one measure.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-3", type: "match", marks: 2, diff: 2,
@@ -1024,7 +1024,7 @@
           cols: ["Quality of service", "Resource utilisation", "Competitiveness", "Innovation"],
           answer: [0, 1, 2, 3],
           why: "Complaints measure quality of service; occupancy shows how fully capacity is used; market share measures competitiveness; new services measure innovation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-4", type: "mr", marks: 2, diff: 2,
@@ -1033,7 +1033,7 @@
           answer: [0, 2],
           wrong: { 1: "Tired rooms tend to lower future occupancy and the rates that can be charged.", 3: "His actions help his bonus at the group's long-term expense: the opposite of goal congruence.", 4: "Harbourside has far more complaints than Parkview, which suggests quality is already suffering." },
           why: "A bonus on one year's profit rewards cutting discretionary spending such as training and redecoration, which harms future quality and revenue: short-termism.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-5", type: "mc", marks: 2, diff: 1,
@@ -1042,10 +1042,10 @@
           answer: 0,
           wrong: { 1: "Comparing two hotels in the same group is internal, not functional.", 2: "Larkspur is a direct rival in the same market, so that comparison is competitive.", 3: "Parkview belongs to Brightwater, so comparing with it is internal; Larkspur is compared on operations, not strategy." },
           why: "Units within one organisation give internal benchmarking; a direct rival in the same market gives competitive benchmarking.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f4-02", area: "f", o: ["f4b", "f4c", "f4e"],
@@ -1061,7 +1061,7 @@
             "= $4.80."
           ],
           why: "Cost per visit relates an input (cost) to an output (visits), an efficiency measure. Central costs are left out because the manager does not control them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-02-2", type: "mc", marks: 2, diff: 2,
@@ -1070,16 +1070,16 @@
           answer: 3,
           wrong: { 0: "Northfield's total cost is 6.2% over budget, but it had more visits; per visit it is only 1.1% over ($4.55 against $4.50).", 1: "Northfield is within the limit once cost is measured per visit.", 2: "Westbank's $4.80 against $5.00 is a 4% change, within the limit." },
           why: "Per visit: Northfield $4.55 against $4.50 (1.1%); Southmoor $4.80 against $4.20 (14.3%); Westbank $4.80 against $5.00 (4.0%). Only Southmoor exceeds 5%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-02-3", type: "match", marks: 2, diff: 2,
           stem: "The committee wants value for money measures for the centres. Match each measure to the part of value for money it best measures.",
-          rows: ["Price paid for pool chemicals against the council's contract rate", "Controllable cost per visit", "Percentage of residents using a centre at least once a month against the council's target", "Visits per staff hour worked"],
+          rows: ["Price paid for pool chemicals against the council's contract rate", "Visits per $1,000 of controllable cost", "Percentage of residents using a centre at least once a month against the council's target", "Visits per staff hour worked"],
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 2, 1],
-          why: "The price of chemicals is the cost of an input (economy). Cost per visit and visits per staff hour relate outputs to inputs (efficiency). Residents' use against the council's target shows an objective achieved (effectiveness).",
-          rev: []
+          why: "The price of chemicals is the cost of an input (economy). Visits per $1,000 of cost and visits per staff hour measure output per unit of input (efficiency). Residents' use against the council's target shows an objective achieved (effectiveness).",
+          rev: ['fact']
         },
         {
           id: "mtq-f4-02-4", type: "mr", marks: 2, diff: 3,
@@ -1088,7 +1088,7 @@
           answer: [0, 2],
           wrong: { 1: "Central costs are not in her controllable cost per visit, so they do not explain it.", 3: "Another centre's visits do not affect Southmoor's cost per visit.", 4: "Another centre's cost per visit does not affect Southmoor's." },
           why: "Visits fell 10% for a reason outside her control, and with largely fixed costs a fall in visits pushes up cost per visit. Her actual total cost was only 2.9% over budget.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-02-5", type: "mc", marks: 2, diff: 1,
@@ -1097,10 +1097,10 @@
           answer: 2,
           wrong: { 0: "The introduction sets out the report's purpose and scope.", 1: "Recommendations state the actions to take, not the workings.", 3: "The terms of reference describe what the report was asked to cover." },
           why: "Detailed workings go in an appendix so that the main text stays short and focused on the findings and the actions needed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
