@@ -3,7 +3,7 @@
   lessons: {
     a3a: {
       cap: "Production or not?",
-      tldr: "Production costs (materials, labour, overheads of making) go into inventory; administration, selling, distribution and finance are period costs.",
+      tldr: "Production costs go into inventory; administration, selling, distribution and finance costs are period costs.",
       icon: "factory",
       points: [
         { h: "Production costs", t: "Every cost of **making** the product: **direct materials**, **direct labour**, **direct expenses** and **production overheads** (factory rent, factory supervisors, machine depreciation, factory power)." },
@@ -343,7 +343,7 @@
     },
     {
       id: "a3a-08", o: "a3a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about cost classification true or false?",
+      stem: "Kendal Ltd's trainee wrote these notes on costs. Is each one true or false?",
       rows: ["Prime cost includes production overheads.", "Carriage inwards on raw materials is part of production cost.", "Selling costs of goods still unsold are added to their inventory value.", "Interest on a loan is a non-production cost."],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
@@ -491,9 +491,9 @@
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "At an output of 4,000 units, Tarrant Ltd's fixed costs are $6.00 a unit. What will its fixed cost per unit be at 6,000 units, within the same relevant range?",
-      options: ["$9.00", "$6.00", "$4.00", "$12.00"],
-      answer: 2,
-      wrong: { 0: "This makes the cost per unit rise with output; fixed cost per unit falls.", 1: "This treats fixed cost per unit as constant, as a variable cost would be.", 3: "This divides the total fixed cost by the 2,000 extra units only." },
+      options: ["$4.00", "$6.00", "$9.00", "$12.00"],
+      answer: 0,
+      wrong: { 2: "This makes the cost per unit rise with output; fixed cost per unit falls.", 1: "This treats fixed cost per unit as constant, as a variable cost would be.", 3: "This divides the total fixed cost by the 2,000 extra units only." },
       why: "Total fixed costs = 4,000 x 6 = $24,000 and do not change, so at 6,000 units the cost per unit is 24,000 / 6,000 = $4.00.",
       rev: []
     },
@@ -684,9 +684,9 @@
     {
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "On a graph of cost per unit against output, a horizontal straight line shows a ________ cost.\nWhich word correctly completes this sentence?",
-      options: ["fixed", "semi-variable", "stepped fixed", "variable"],
-      answer: 3,
-      wrong: { 0: "Fixed cost per unit falls as output rises, so its per-unit line slopes down.", 1: "Semi-variable cost per unit falls as its fixed part is spread more thinly.", 2: "Stepped fixed cost per unit falls within each step and jumps at each new one." },
+      options: ["variable", "fixed", "semi-variable", "stepped fixed"],
+      answer: 0,
+      wrong: { 1: "Fixed cost per unit falls as output rises, so its per-unit line slopes down.", 2: "Semi-variable cost per unit falls as its fixed part is spread more thinly.", 3: "Stepped fixed cost per unit falls within each step and jumps at each new one." },
       why: "Variable cost per unit is the same whatever the output, so on a per-unit graph it is a horizontal line.",
       rev: []
     },
@@ -894,9 +894,9 @@
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 1,
       stem: "A manager responsible for revenues and costs, but not for capital investment, runs a ________ centre.\nWhich word correctly completes this sentence?",
-      options: ["cost", "revenue", "profit", "investment"],
-      answer: 2,
-      wrong: { 0: "A cost centre manager has no responsibility for revenue.", 1: "A revenue centre manager has no responsibility for costs.", 3: "An investment centre manager is also responsible for capital." },
+      options: ["profit", "cost", "revenue", "investment"],
+      answer: 0,
+      wrong: { 1: "A cost centre manager has no responsibility for revenue.", 2: "A revenue centre manager has no responsibility for costs.", 3: "An investment centre manager is also responsible for capital." },
       why: "Responsibility for both revenues and costs, and so for profit, without control over capital, defines a profit centre.",
       rev: []
     },
