@@ -124,7 +124,7 @@
       answer: 1,
       wrong: { 0: "A critical success factor is an area where the organisation must do well to succeed, not a statement of purpose and values.", 2: "A strategic plan sets out how long-term objectives will be reached; it follows from the mission.", 3: "An operating budget is a short-term financial plan in figures." },
       why: "A mission statement states why the organisation exists, what it does and the values it holds. It is broad and long-lasting and guides the objectives set below it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-02", o: "f1a", type: "match", marks: 2, diff: 1,
@@ -137,7 +137,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2],
       why: "A group-wide return over several years is strategic. A one-year target for a single function is tactical. A daily target for front-line work is operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-03", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -151,7 +151,7 @@
       answer: 2,
       wrong: { 0: "Organisation-wide, long-term objectives set by the board are strategic.", 1: "Daily targets set by supervisors are operational.", 3: "Shareholders' expectations shape the strategy but they do not set tactical objectives." },
       why: "Tactical objectives sit between strategy and operations: middle managers set them for their division or function, usually over the budget year, to deliver the strategic objectives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-04", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -166,7 +166,7 @@
       answer: [0, 2],
       wrong: { 1: "Monthly regional targets are operational detail, far below the level of a mission.", 3: "Standard costs are detailed figures used for control, not part of a statement of purpose.", 4: "A cash balance belongs in the cash budget, not the mission." },
       why: "A mission statement is broad: it states the organisation's purpose and the values it holds, often with its scope and expected standards of behaviour. Detailed figures come later, in objectives and budgets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-05", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       answer: 1,
       wrong: { 0: "A mission is meant to last for many years; frequent change is not the reason.", 2: "Missions are usually published to staff and others so that they guide behaviour.", 3: "Missions usually cover purpose and values, not financial results alone." },
       why: "A mission states purpose and values in general words with no figures or deadlines. It has to be translated into SMART objectives before performance can be measured against it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-06", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Operational objectives are short term and detailed; strategic ones cover the whole organisation. Tactical objectives are medium term, usually about a year, so the third is false. Objectives should cascade, each level supporting the one above.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-07", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -203,7 +203,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: strategic objectives are set by the board and senior managers.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: day-to-day measures such as times, volumes and defects are often non-financial." },
       why: "Strategic objectives come from the top of the organisation. Operational measures track day-to-day activity and are often in non-financial units such as minutes, units or complaints.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-08", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 2,
       wrong: { 0: "ROCE is a strategic measure for the whole company, far beyond Imran's control.", 1: "Market share is a strategic measure of the company against its rivals.", 3: "Annual warehouse profit is a tactical measure and depends on much more than one team's shifts." },
       why: "An operational team needs a detailed, frequent measure of the work it controls. Orders packed per hour measures each shift directly and is something the team can influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-09", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
       answer: [1, 3],
       wrong: { 0: "'Best-loved' cannot be measured and there is no deadline.", 2: "'As far as possible' sets no measurable target and no deadline.", 4: "'More environmentally friendly' names no measure and no date." },
       why: "SMART objectives are specific, measurable, achievable, relevant and time-bound. Only the online sales and delivery time objectives state a figure to reach and a date to reach it by.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-10", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 2,
       wrong: { 0: "Objectives are derived from the mission, so this is a role it plays.", 1: "Measures should support the mission, so it is a test of whether they fit.", 3: "A mission communicates values, which guide how targets are pursued." },
       why: "A mission statement is broad and unquantified. Monthly targets and variances come from budgets and standards set much lower down, not from the mission itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-11", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -260,7 +260,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2, 0],
       why: "Market share against rivals and five-year earnings growth are long-term, organisation-wide measures: strategic. A department's costs against the annual budget are tactical. Faults per line per shift are detailed and frequent: operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-12", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -274,7 +274,7 @@
       answer: 3,
       wrong: { 0: "The problem lies with the call target, which is measurable; it simply pulls the wrong way.", 1: "The issue is the conflict between levels, not the number of tactical objectives.", 2: "A call-time target is far too narrow to replace a statement of purpose." },
       why: "Objectives should cascade so that each level supports the one above. A call-time target that leads staff to cut customers off works against the mission's promise of care: a lack of goal congruence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -288,7 +288,7 @@
       answer: 0,
       wrong: { 1: "Detailed, daily, internal information suits operational measures.", 2: "Task-level, shift-by-shift reporting serves operational control.", 3: "One department's costs are tactical, and strategic information also looks ahead." },
       why: "Strategic measures look at the whole organisation over years and against its environment, so their information is summarised, long term and often external (rivals, markets) as well as internal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-14", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -302,7 +302,7 @@
       answer: 1,
       wrong: { 0: "The mission comes first: strategic objectives are derived from it.", 2: "Tactical objectives deliver strategic ones, so they come after them.", 3: "This runs from the most detailed to the most general, the reverse of how they are derived." },
       why: "The mission states the purpose; strategic objectives turn it into long-term targets; tactical objectives set the medium-term steps for each function; operational objectives set the day-to-day tasks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-15", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       answer: [0, 2],
       wrong: { 1: "Missions are criticised for having too little detail, not too much.", 3: "Missions are meant to last for years; monthly revision is not expected.", 4: "Charities, public bodies and clubs also use mission statements." },
       why: "Missions are often written in general words that could fit any organisation, and some exist mainly for image, with no effect on how managers actually behave or are measured.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-16", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -331,7 +331,7 @@
       answer: 3,
       wrong: { 0: "This is a broad aim close to the mission, with no measure or deadline.", 1: "Emptying bins on the scheduled day is a day-to-day operational target.", 2: "A ten-year, district-wide target is strategic." },
       why: "Replacing part of the fleet within a year is a medium-term step for one service (waste collection) that helps deliver the strategic emissions target, so it is tactical.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // f1b: economic and market conditions, regulation, sustainability
@@ -346,7 +346,7 @@
         "As a percentage to one decimal place: 1.9%."
       ],
       why: "Real growth removes the effect of inflation: restate the later year's revenue at the earlier year's prices by multiplying by old index / new index, then compare. Money growth was 10%, but prices rose 8%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-02", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "3.0% subtracts inflation from the money rise (8% - 5%), which is only an approximation.", 1: "8.0% is the rise in money terms, with no adjustment for inflation.", 3: "13.4% inflates this year's cost by 5% instead of deflating it." },
       why: "This year's cost at last year's prices = $540,000 / 1.05 = $514,286. Real rise = $514,286 / $500,000 - 1 = 2.9%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-03", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 3,
       wrong: { 0: "15.0% is Selby's market share in Year 1.", 1: "16.4% divides Year 2 sales by the Year 1 market size.", 2: "9.5% is the growth in Selby's own sales, not its share of the market." },
       why: "Market share = own sales / market sales = $4.6m / $34.5m = 13.3%. Selby's sales grew by 9.5%, but the market grew by about 23%, so its share fell from 15.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-04", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "$43.20 adds the 3% to inflation instead of taking it away.", 2: "$38.80 cuts the charge by 3% and ignores inflation.", 3: "$42.00 allows the full 5% inflation and ignores the 3% deduction." },
       why: "Inflation minus 3% = 5% - 3% = 2%. The allowed charge = $40.00 x 1.02 = $40.80.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-05", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -386,13 +386,13 @@
         "Change: 262.5 / 300 - 1 = -0.125, a fall of 12.5%."
       ],
       why: "Total emissions rose by 5%, but revenue rose by 20%, so emissions per $1m of revenue fell. Relating emissions to output shows carbon efficiency, which a total alone hides.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-06", o: "f1b", type: "mc", marks: 2, diff: 2,
       stem: "During a national recession, sales in Ottilie's region fell by 8%, against a budget that assumed 3% growth. Sales of the three main rivals in the region fell by 15% on average. What is the fairest conclusion about Ottilie's performance?",
       options: [
-        "She performed poorly because sales were 11% short of what was planned",
+        "She performed poorly because sales growth was 11 percentage points below budget",
         "Her performance cannot be judged because the recession affected everyone",
         "She performed relatively well: her sales held up better than her rivals'",
         "She performed well because her budget was too easy to meet"
@@ -400,7 +400,7 @@
       answer: 2,
       wrong: { 0: "This judges her against a budget the recession made out of date, blaming her for conditions outside her control.", 1: "Comparison with rivals in the same conditions does allow a judgement.", 3: "She missed the budget, so it was not too easy; the point is that conditions changed." },
       why: "Economic conditions outside a manager's control should be separated from her own performance. Benchmarking against rivals facing the same recession shows she lost much less than they did.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-07", o: "f1b", type: "mr", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
       answer: [0, 2],
       wrong: { 1: "Money figures include inflation, so the comparison overstates growth in rising prices.", 3: "An out-of-date budget blames managers for changes they could not control.", 4: "Interest and tax are largely outside an operating manager's control, so this measure includes more outside effects, not fewer." },
       why: "Constant prices remove inflation, and comparison with rivals facing the same conditions separates outside effects from the manager's own performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-08", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -424,12 +424,12 @@
         "Interest rates rise, raising the cost of its loans",
         "A rival cuts its prices by 15%",
         "A new law limits the hours its drivers may work",
-        "Its board sets a target to halve water used per lorry wash"
+        "Its investors ask it to report its fleet's carbon emissions each year"
       ],
       cols: ["Economic conditions", "Market conditions", "Government regulation", "Sustainability"],
       answer: [0, 1, 2, 3],
-      why: "Interest rates are part of the economy. A rival's price cut is a change in the market. A legal limit on hours is regulation. A target to cut resource use is a sustainability measure.",
-      rev: []
+      why: "Interest rates are part of the economy. A rival's price cut is a change in the market. A legal limit on hours is regulation. Investors asking for emissions reports is outside pressure on sustainability (ESG).",
+      rev: ["fact"]
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 1,
@@ -438,7 +438,7 @@
       answer: 0,
       wrong: { 1: "Price, product and place are elements of the marketing mix.", 2: "Profit, liquidity and gearing are financial ratio groups; two of them are not about sustainability.", 3: "Prices replaces people: the social dimension is missing." },
       why: "The triple bottom line asks organisations to report social (people), environmental (planet) and economic (profit) performance, not profit alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-10", o: "f1b", type: "mc", marks: 2, diff: 3,
@@ -452,7 +452,7 @@
       answer: 1,
       wrong: { 0: "A regulated company prepares accounts and has a profit like any other.", 2: "Regulated companies may make profits; the cap limits prices, not profit as such.", 3: "The cap limits price rises; profit still depends on costs and volumes." },
       why: "With no competition and prices set by the regulator, profit says little about how well customers are served. Non-financial measures such as leakage and interruptions show whether the regulator's standards are met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-11", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -466,7 +466,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Emissions, water, waste, turnover and injuries are counted in non-financial units. The costs of sustainability usually fall now while the benefits arrive over many years, so the second statement is false.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-12", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: share compares own sales with the whole market's.", 1: "Statement 1 is also correct: money growth includes the effect of higher prices.", 3: "Both statements are correct." },
       why: "In inflation, part of any rise in money revenue comes from higher prices, so real growth is lower. Market share relates own sales to total market sales, so it shows performance against rivals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-13", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "Revenue in $ rises as selling prices rise with inflation.", 1: "Gross profit in $ is affected by inflation in both prices and costs.", 2: "Wage costs in $ rise as pay rises with inflation." },
       why: "Inflation changes money values. A count of complaints is a non-financial measure, so a rise in the general price level does not change it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 3,
@@ -503,7 +503,7 @@
       answer: 3,
       wrong: { 0: "This adds the exchange rate effect to the $ rise instead of removing it.", 1: "9% is the rise in $, which includes the effect of the weaker $.", 2: "The exchange rate rise (10%) is larger than the $ revenue rise (9%), so euro sales fell, not rose." },
       why: "Revenue in $ = euro revenue x exchange rate. Euro revenue changed by 1.09 / 1.10 - 1 = -0.9%. The whole $ rise came from the exchange rate, which managers do not control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-15", o: "f1b", type: "mr", marks: 2, diff: 2,
@@ -518,7 +518,7 @@
       answer: [0, 2],
       wrong: { 1: "Sustainability can affect revenue too, for example through customers' choices and reputation.", 3: "Profitable organisations still face expectations from investors, customers and regulators.", 4: "If it could always be shown exactly in $, it would be easy to measure; most effects cannot." },
       why: "Benefits such as reputation or lower future risk are long-term and hard to value, and social and environmental performance needs many separate measures with no single agreed total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-16", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       answer: 1,
       wrong: { 0: "The cost comes from regulation outside her control, so judging her on it is unfair.", 2: "Halving is arbitrary; the issue is controllability, not sharing blame.", 3: "Safety costs she can influence, such as the running of her own checks, should stay in her report." },
       why: "Regulation can impose costs that managers cannot avoid. Under the controllability principle, the budget should be revised for the new law, or the cost shown separately, so Ffion is judged on what she controls.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -557,7 +557,7 @@
           cols: ["Strategic", "Tactical", "Operational"],
           answer: [0, 1, 2, 0],
           why: "Long-term targets for the whole company (brand ranking, ROCE) are strategic. A one-year target for a single department is tactical. A target for each day's order handling is operational.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-2", type: "num", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
             "As a percentage to one decimal place: 3.8%."
           ],
           why: "Multiplying by old index / new index removes the 6% rise in prices. Real growth is 1.10 / 1.06 - 1 = 3.8%, not 10% - 6% = 4%.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-3", type: "mc", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
           answer: 1,
           wrong: { 0: "15.00% is the share in 20X4 ($18,000 / $120,000).", 2: "16.50% divides 20X5 revenue by the 20X4 market size.", 3: "12.97% divides real revenue by market sales in money terms, mixing two price bases." },
           why: "Market share = own sales / market sales = $19,800 / $144,000 = 13.75%. Both figures are in 20X5 money terms, so no adjustment for inflation is needed.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-4", type: "mr", marks: 2, diff: 3,
@@ -593,7 +593,7 @@
           answer: [1, 2],
           wrong: { 0: "The market grew by 20% and Hollin by 10%, so its share fell.", 3: "Real growth was about 3.8%, so revenue rose in real terms.", 4: "Revenue grew by 10% against market growth of 20%, so it did not match the market." },
           why: "Of the 10% money growth, about 6 points came from inflation, leaving 3.8% real growth. The market grew by 20%, so Hollin's share fell from 15% to 13.75%: it lost ground to rivals.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-5", type: "mc", marks: 2, diff: 2,
@@ -607,10 +607,10 @@
           answer: 2,
           wrong: { 0: "Sales density is a financial measure of store efficiency, not of environmental protection.", 1: "ROCE measures financial return, not the effect on the environment.", 3: "Opening stores measures growth, not care for the outdoors." },
           why: "Measures should reflect every part of the mission. Using recycled materials reduces the environmental harm of Hollin's products, a sustainability (planet) measure tied directly to protecting the places customers explore.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-f1-02", area: "f", o: ["f1a", "f1b"],
@@ -628,7 +628,7 @@
           answer: 2,
           wrong: { 0: "$2.52 adds the 1.5% to CPI (3.5% + 1.5% = 5%) instead of deducting it.", 1: "$2.48 allows the full CPI rise and ignores the 1.5% deduction.", 3: "$2.36 cuts the price by 1.5% and ignores CPI." },
           why: "Allowed rise = CPI - 1.5% = 3.5% - 1.5% = 2%. Price = $2.40 x 1.02 = $2.448, which is $2.45 to the nearest cent.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-02-2", type: "num", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
             "Change: 80 / 90 - 1 = -0.1111, a fall of 11.1%."
           ],
           why: "Total emissions rose by about 2.2%, but output rose by 15%, so emissions per unit of water fell. Relating emissions to output measures carbon efficiency.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-02-3", type: "match", marks: 2, diff: 2,
@@ -649,12 +649,12 @@
             "Carbon emissions per million cubic metres",
             "Days lost to injuries among field staff",
             "Operating profit margin",
-            "Percentage of water lost to leakage"
+            "Tonnes of treatment waste sent to landfill"
           ],
           cols: ["People", "Planet", "Profit"],
           answer: [1, 0, 2, 1],
-          why: "Emissions and leakage (water wasted from the environment) report on the planet. Injuries to staff report on people. The operating margin reports on profit.",
-          rev: []
+          why: "Emissions and waste sent to landfill report on the planet. Injuries to staff report on people. The operating margin reports on profit.",
+          rev: ["fact"]
         },
         {
           id: "mtq-f1-02-4", type: "mr", marks: 2, diff: 3,
@@ -669,7 +669,7 @@
           answer: [0, 2],
           wrong: { 1: "Bryndale has no competitors in its region, so market share tells us nothing.", 3: "The regulator's own targets are non-financial, so regulation makes such measures more important.", 4: "The price cap stops Bryndale raising prices freely." },
           why: "A regulated monopoly is judged against the regulator's service standards, and because its prices are capped, profit rises mainly through efficiency, so cost measures matter.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-02-5", type: "match", marks: 2, diff: 2,
@@ -683,10 +683,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "A mission is broad and must be turned into objectives before it can be measured. The leakage target names a figure and a date, so it is SMART. Repairing leaks quickly is day-to-day work. Strategic objectives are set by the board, not front-line teams.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
