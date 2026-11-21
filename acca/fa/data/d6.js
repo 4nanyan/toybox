@@ -168,7 +168,7 @@
     },
     d6d: {
       cap: "Amortisation",
-      tldr: "Amortisation spreads an intangible's cost over its useful life, from when it is ready for use: Dr Amortisation expense, Cr Accumulated amortisation.",
+      tldr: "Spread an intangible's cost over its useful life from when it is in use: Dr Amortisation expense, Cr Accumulated amortisation.",
       icon: "cycle",
       points: [
         { h: "Why amortise", t: "An intangible with a **finite useful life** gives benefits over several years. The **accruals** concept spreads its cost over those years, matching cost with the revenue it helps earn. It is not a valuation." },

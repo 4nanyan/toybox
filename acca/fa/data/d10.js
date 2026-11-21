@@ -162,7 +162,7 @@
       }
     },
     d10d: {
-      cap: "Bonus and rights issues",
+      cap: "Bonus and rights",
       tldr: "A bonus issue gives free shares paid for from reserves and raises no cash; a rights issue sells new shares to existing holders for cash.",
       icon: "growth",
       points: [
@@ -369,7 +369,7 @@
     },
     d10h: {
       cap: "Changes in equity",
-      tldr: "The statement of changes in equity takes each part of equity from its opening to its closing balance: income, share issues, dividends, transfers.",
+      tldr: "The statement of changes in equity takes each part of equity from opening to closing balance: income, share issues, dividends.",
       icon: "layers",
       points: [
         { h: "What it does", t: "The **statement of changes in equity** shows, column by column (share capital, share premium, revaluation surplus, retained earnings, total), how each part moved from **opening to closing balance**." },
