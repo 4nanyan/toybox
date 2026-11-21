@@ -398,7 +398,7 @@
         },
         {
           "h": "Then a",
-          "t": "**a = Σy ÷ n − b × Σx ÷ n**, so the line passes through the mean point (x̄, ȳ). Round b only at the end, or the exam's rounding."
+          "t": "**a = Σy ÷ n − b × Σx ÷ n**, so the line passes through the mean point (x̄, ȳ). Use the unrounded b when working out a."
         },
         {
           "h": "Forecasting",
@@ -656,7 +656,7 @@
         },
         {
           "h": "Two models",
-          "t": "**Additive**: Y = T + S + R, seasonal variation a fixed amount above or below trend. **Multiplicative**: Y = T x S x R, seasonal variation a proportion of trend, so the swings grow as the trend grows."
+          "t": "**Additive**: Y = T + S + R, seasonal variation a fixed amount above or below trend. **Multiplicative**: Y = T × S × R, seasonal variation a proportion of trend, so the swings grow as the trend grows."
         },
         {
           "h": "Strengths",
@@ -770,7 +770,7 @@
         },
         {
           "t": "Multiplicative model",
-          "d": "Actual value = trend x seasonal index x random factor."
+          "d": "Actual value = trend × seasonal index × random factor."
         }
       ],
       "example": {
@@ -778,7 +778,7 @@
         "steps": [
           "Additive model: Y = T + S + R.",
           "Trend plus seasonal variation = 80,000 + 14,000 = $94,000.",
-          "Random variation = 96,000 - 94,000 = +$2,000.",
+          "Random variation = 96,000 − 94,000 = +$2,000.",
           "Read: summer is normally $14,000 above trend; this year a further $2,000 came from something one-off."
         ],
         "answer": "Of the $16,000 above trend, $14,000 is the usual summer effect and $2,000 is random."
@@ -831,7 +831,7 @@
         },
         {
           "h": "Seasonal variation",
-          "t": "**Additive**: actual - trend. **Multiplicative**: actual / trend (an index such as 1.08). Average the figures for each season over the years to smooth out random effects."
+          "t": "**Additive**: actual − trend. **Multiplicative**: actual ÷ trend (an index such as 1.08). Average the figures for each season over the years to smooth out random effects."
         },
         {
           "h": "Adjust the seasonals",
@@ -839,15 +839,15 @@
         },
         {
           "h": "Forecast the trend",
-          "t": "Extend the trend: use the **average change per period** (last trend - first trend, divided by the number of gaps between them) or a regression line such as T = a + bt."
+          "t": "Extend the trend: use the **average change per period** (last trend − first trend, divided by the number of gaps between them) or a regression line such as T = a + bt."
         },
         {
           "h": "Then add the season",
-          "t": "**Additive**: forecast = trend + seasonal variation. **Multiplicative**: forecast = trend x seasonal index. Count the periods carefully to the one being forecast."
+          "t": "**Additive**: forecast = trend + seasonal variation. **Multiplicative**: forecast = trend × seasonal index. Count the periods carefully to the one being forecast."
         },
         {
           "h": "Deseasonalise",
-          "t": "To show the underlying level, remove the seasonal effect: **actual - variation** (additive) or **actual / index** (multiplicative)."
+          "t": "To show the underlying level, remove the seasonal effect: **actual − variation** (additive) or **actual ÷ index** (multiplicative)."
         }
       ],
       "visual": {
@@ -903,10 +903,10 @@
         "steps": [
           "First 4-quarter total: 300 + 380 + 420 + 340 = 1,440; average 360 (between Q2 and Q3).",
           "Next total: 380 + 420 + 340 + 316 = 1,456; average 364 (between Q3 and Q4).",
-          "Centred trend for Q3 = (360 + 364) / 2 = 362.",
-          "Additive seasonal variation for Q3 = 420 - 362 = +58; multiplicative = 420 / 362 = 1.16.",
-          "Suppose the trend rises 4 units a quarter: the trend for Q3 a year later = 362 + 4 x 4 = 378.",
-          "Additive forecast = 378 + 58 = 436 units; multiplicative forecast = 378 x 1.16 = 438 units."
+          "Centred trend for Q3 = (360 + 364) ÷ 2 = 362.",
+          "Additive seasonal variation for Q3 = 420 − 362 = +58; multiplicative = 420 ÷ 362 = 1.16.",
+          "Suppose the trend rises 4 units a quarter: the trend for Q3 a year later = 362 + 4 × 4 = 378.",
+          "Additive forecast = 378 + 58 = 436 units; multiplicative forecast = 378 × 1.16 = 438 units."
         ],
         "answer": "Trend 362 for Q3; next year's Q3 forecast about 436 units (additive) or 438 units (multiplicative)."
       },
@@ -929,14 +929,14 @@
         }
       ],
       "check": {
-        "q": "Trend for a quarter 500 units, additive seasonal variation -30. What is the forecast?",
+        "q": "Trend for a quarter 500 units, additive seasonal variation −30. What is the forecast?",
         "options": [
           "470 units",
           "500 units",
           "530 units"
         ],
         "answer": 0,
-        "why": "Additive model: forecast = trend + seasonal variation = 500 + (-30) = 470 units."
+        "why": "Additive model: forecast = trend + seasonal variation = 500 + (−30) = 470 units."
       }
     },
     "b2h": {
@@ -950,11 +950,11 @@
         },
         {
           "h": "Simple index",
-          "t": "One item: **price index = P1 / P0 x 100**; **quantity index = Q1 / Q0 x 100**, where 0 is the base period and 1 the current period."
+          "t": "One item: **price index = P1 ÷ P0 × 100**; **quantity index = Q1 ÷ Q0 × 100**, where 0 is the base period and 1 the current period."
         },
         {
           "h": "Points and percentages",
-          "t": "A rise from 150 to 165 is 15 **points** but a **10%** rise (15 / 150). Change between two years is measured against the earlier year's index."
+          "t": "A rise from 150 to 165 is 15 **points** but a **10%** rise (15 ÷ 150). Change between two years is measured against the earlier year's index."
         },
         {
           "h": "Chain base and rebasing",
@@ -966,11 +966,11 @@
         },
         {
           "h": "Laspeyre",
-          "t": "Uses **base-period quantities** as weights. Price index = **sum P1Q0 / sum P0Q0 x 100**. Quantity index = sum Q1P0 / sum Q0P0 x 100."
+          "t": "Uses **base-period quantities** as weights. Price index = **ΣP1Q0 ÷ ΣP0Q0 × 100**. Quantity index = ΣQ1P0 ÷ ΣQ0P0 × 100."
         },
         {
           "h": "Paasche",
-          "t": "Uses **current-period quantities** as weights. Price index = **sum P1Q1 / sum P0Q1 x 100**. Quantity index = sum Q1P1 / sum Q0P1 x 100."
+          "t": "Uses **current-period quantities** as weights. Price index = **ΣP1Q1 ÷ ΣP0Q1 × 100**. Quantity index = ΣQ1P1 ÷ ΣQ0P1 × 100."
         },
         {
           "h": "Weighing them up",
@@ -995,8 +995,8 @@
           {
             "h": "Formula",
             "cells": [
-              "sum P1Q0 / sum P0Q0 x 100",
-              "sum P1Q1 / sum P0Q1 x 100"
+              "ΣP1Q0 ÷ ΣP0Q0 × 100",
+              "ΣP1Q1 ÷ ΣP0Q1 × 100"
             ]
           },
           {
@@ -1017,7 +1017,7 @@
             "h": "Comparing years",
             "cells": [
               "Any year with any other",
-              "Each year only with the base"
+              "Only with the base: weights change"
             ]
           }
         ]
@@ -1051,18 +1051,18 @@
       "example": {
         "scenario": "A canteen buys two items. Base year: bread $2 for 500 loaves, cheese $10 for 100 kg. Current year: bread $2.20 for 450 loaves, cheese $12 for 120 kg.",
         "steps": [
-          "Sum P0Q0 = 2 x 500 + 10 x 100 = 1,000 + 1,000 = 2,000.",
-          "Sum P1Q0 = 2.20 x 500 + 12 x 100 = 1,100 + 1,200 = 2,300.",
-          "Laspeyre price index = 2,300 / 2,000 x 100 = 115.",
-          "Sum P1Q1 = 2.20 x 450 + 12 x 120 = 990 + 1,440 = 2,430; sum P0Q1 = 2 x 450 + 10 x 120 = 900 + 1,200 = 2,100.",
-          "Paasche price index = 2,430 / 2,100 x 100 = 115.71."
+          "ΣP0Q0 = 2 × 500 + 10 × 100 = 1,000 + 1,000 = 2,000.",
+          "ΣP1Q0 = 2.20 × 500 + 12 × 100 = 1,100 + 1,200 = 2,300.",
+          "Laspeyre price index = 2,300 ÷ 2,000 × 100 = 115.",
+          "ΣP1Q1 = 2.20 × 450 + 12 × 120 = 990 + 1,440 = 2,430; ΣP0Q1 = 2 × 450 + 10 × 120 = 900 + 1,200 = 2,100.",
+          "Paasche price index = 2,430 ÷ 2,100 × 100 = 115.71."
         ],
         "answer": "Prices rose about 15% (Laspeyre, 115) or 15.7% (Paasche, 115.71): the weights differ, so the answers differ."
       },
       "traps": [
         {
           "wrong": "An index going from 120 to 132 is a 12% rise.",
-          "right": "It is 12 points: 12 / 120 = a 10% rise."
+          "right": "It is 12 points: 12 ÷ 120 = a 10% rise."
         },
         {
           "wrong": "Laspeyre uses current quantities.",
@@ -1074,7 +1074,7 @@
         },
         {
           "wrong": "Paasche indices for 2024 and 2025 compare directly.",
-          "right": "Each Paasche index has its own weights, so it compares only with the base."
+          "right": "Each Paasche year has its own weights, so two such years cannot be compared directly; each compares only with the base."
         }
       ],
       "check": {
@@ -1085,7 +1085,7 @@
           "120"
         ],
         "answer": 2,
-        "why": "Simple price index = current price / base price x 100 = 30 / 25 x 100 = 120."
+        "why": "Simple price index = current price ÷ base price × 100 = 30 ÷ 25 × 100 = 120."
       }
     },
     "b2i": {
@@ -1313,7 +1313,10 @@
         "3": "The machine hours worked are x."
       },
       "why": "In y = a + bx, b is the gradient: the change in y for each extra unit of x. For a cost line that is the variable cost per machine hour.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-02",
@@ -1332,7 +1335,10 @@
         "Total = 4,500 + 8,800 = $13,300."
       ],
       "why": "Put x = 2,750 into the equation: the fixed part a ($4,500) plus b ($3.20) for every parcel.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-03",
@@ -1354,7 +1360,10 @@
         "3": "b of 5 is 15,000 ÷ 3,000, the average cost per unit, not the slope."
       },
       "why": "b = (15,000 − 9,000) ÷ (3,000 − 1,000) = 3. a = 9,000 − 3 × 1,000 = 6,000. So y = 6,000 + 3x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-04",
@@ -1380,7 +1389,10 @@
         0
       ],
       "why": "With b = 0, y stays at a, a flat line. A negative b means y falls as x rises. a is where the line crosses the y axis, not the x axis. A purely variable cost starts at the origin, so a = 0.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-05",
@@ -1402,7 +1414,10 @@
         "2": "This adds a fixed $25 that is earned even with no sales."
       },
       "why": "Revenue is price × units, with nothing earned at nil sales, so a = 0 and b = 25: y = 25x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-06",
@@ -1422,7 +1437,10 @@
         "Total = 2,400 + 2,170 = $4,570."
       ],
       "why": "A fixed fee plus a rate per km is a linear function: y = 2,400 + 0.35x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-07",
@@ -1469,7 +1487,10 @@
         "3": "This swaps a and b and mistakes the scale."
       },
       "why": "The line meets the cost axis at $5,000 (a) and rises $8,000 over 4,000 units, so b = 2: y = 5,000 + 2x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-08",
@@ -1495,7 +1516,10 @@
         "4": "y is nil when 20x = 800, that is when x is 40."
       },
       "why": "Written as y = a + bx, a = 800 and b = −20: the line starts at 800 on the y axis and slopes downwards.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-09",
@@ -1517,7 +1541,10 @@
         "3": "a and b are the constants; x varies."
       },
       "why": "x is the independent variable, whose value is chosen or known (such as output); y depends on it.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-10",
@@ -1536,7 +1563,10 @@
         "a = 7,250 − 6.50 × 500 = 7,250 − 3,250 = $4,000."
       ],
       "why": "The gradient is the change in cost over the change in drops; the fixed part is the total cost less b times the drops at either point.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-11",
@@ -1556,7 +1586,10 @@
         "Or: 12,000 ÷ 2,500 + 4 = 4.80 + 4.00 = $8.80."
       ],
       "why": "Average cost per unit is the fixed cost spread over the units (a ÷ x) plus the variable cost per unit (b).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-12",
@@ -1578,7 +1611,10 @@
         "3": "A fixed cost is y = a, a horizontal straight line."
       },
       "why": "A linear function has one constant gradient. A price that changes above 1,000 kg changes b, so one straight line cannot describe the cost.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-13",
@@ -1600,7 +1636,10 @@
         "3": "Statement 1 is true: the intercept of $3,000 is fixed."
       },
       "why": "The cost is y = 3,000 + 5x. The intercept is the fixed part. Only the variable part doubles with output, so the total rises by less than double.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-14",
@@ -1620,7 +1659,10 @@
         "18x = 18,000, so x = 1,000 units."
       ],
       "why": "Two linear functions meet where their y values are equal; solve the two equations together for x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2a-15",
@@ -1676,7 +1718,10 @@
         "2": "This describes B compared with A."
       },
       "why": "Fixed cost is the intercept: A $2,000, B $6,000. Variable cost is the slope: A (12,000 − 2,000) ÷ 5,000 = $2, B (11,000 − 6,000) ÷ 5,000 = $1.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-01",
@@ -1731,7 +1776,10 @@
         "Variable cost per unit = 10,500 ÷ 3,500 = $3.00."
       ],
       "why": "High-low takes the periods of highest and lowest activity, not cost (March has the highest cost but not the highest output).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-02",
@@ -1788,7 +1836,10 @@
         "3": "$20,000 is the whole cost at the lowest output; part of it is variable."
       },
       "why": "b = 10,500 ÷ 3,500 = $3. Fixed cost = 30,500 − 3 × 6,500 = $11,000 (check: 20,000 − 3 × 3,000 = $11,000).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-03",
@@ -1809,7 +1860,10 @@
         "Cost at 1,600 hours = 2,160 + 2.90 × 1,600 = 2,160 + 4,640 = $6,800."
       ],
       "why": "High-low gives the variable rate from the two extreme activity levels and the fixed cost from either; the forecast is fixed plus rate × hours.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-04",
@@ -1831,7 +1885,10 @@
         "2": "This ignores the step, so $8,000 of fixed cost is treated as variable."
       },
       "why": "Remove the step from the high level: 78,000 − 8,000 = $70,000. b = (70,000 − 50,000) ÷ (18,000 − 10,000) = $2.50.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-05",
@@ -1852,7 +1909,10 @@
         "At 4,500 hours: 25,000 + 6 × 4,500 = 25,000 + 27,000 = $52,000."
       ],
       "why": "Take the stepped fixed cost off before finding b, then add it back for activity above the step.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-06",
@@ -1873,7 +1933,10 @@
         "Subtract: 7,000v = 35,000, so v = $5.00."
       ],
       "why": "With a different rate at each level, write both levels as fixed cost plus the right rate × units, and solve the two equations together.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-07",
@@ -1895,7 +1958,10 @@
         "3": "This applies the lower $4.50 rate at the low level: 140,000 − 90,000."
       },
       "why": "v = $5 up to 25,000 units (7,000v = 35,000). Fixed = 140,000 − 5 × 20,000 = $40,000; check: 175,000 − 4.50 × 30,000 = $40,000.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-08",
@@ -1909,7 +1975,7 @@
         "It needs a computer to calculate.",
         "The highest and lowest levels may be untypical.",
         "It cannot give a fixed cost.",
-        "It cannot cope with a stepped fixed cost."
+        "It needs many observations to work."
       ],
       "answer": [
         0,
@@ -1918,10 +1984,13 @@
       "wrong": {
         "1": "It needs only a calculator; its simplicity is a strength.",
         "3": "It gives a fixed cost: total cost less the variable cost at either level.",
-        "4": "A known step can be removed from the high level before working."
+        "4": "It needs only two observations: those of the highest and lowest activity."
       },
       "why": "High-low ignores every observation but two, and those two extremes are the most likely to be affected by something unusual.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-09",
@@ -1943,7 +2012,10 @@
         "3": "Profit plays no part in splitting a cost."
       },
       "why": "Activity (units, hours) is the independent variable, so the method takes its highest and lowest values.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-10",
@@ -1995,7 +2067,10 @@
         "3": "These are the quarters of highest and lowest cost, not activity."
       },
       "why": "Activity here is the floor area cleaned. The highest is Q2 (9,600 m²) and the lowest Q4 (6,900 m²).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-11",
@@ -2021,7 +2096,10 @@
         1
       ],
       "why": "The method draws a straight line through two points: simple and quick, but it ignores the other data and gives no measure, such as r, of how good the fit is.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-12",
@@ -2043,7 +2121,10 @@
         "3": "Both statements are true."
       },
       "why": "High-low splits a semi-variable cost into fixed and variable parts, but it relies on the two extremes; an unusual event in either distorts the line.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-13",
@@ -2054,18 +2135,21 @@
       "stem": "Ifeoma uses the high-low method on cost data. An extra fixed rent of $5,000 is paid only at activity levels above 8,000 units, and her highest level is 9,500 units while her lowest is 4,000. What should she do?",
       "options": [
         "Ignore the rent, as the method already allows for fixed costs",
-        "Use the two highest observations instead",
+        "Use the highest and lowest costs instead",
         "Take $5,000 off the cost at 9,500 units before finding the variable cost",
         "Add $5,000 ÷ 9,500 to the variable cost per unit"
       ],
       "answer": 2,
       "wrong": {
         "0": "The rent is in the high cost only, so it would be counted as variable cost.",
-        "1": "Moving away from the extremes does not remove the step and ignores the method.",
+        "1": "The method chooses by activity, and the rent would still sit in one cost only.",
         "3": "The rent is a fixed step, not a cost per unit."
       },
       "why": "Both levels must carry the same fixed cost for the difference in cost to be wholly variable, so the step is removed from the high level first.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-14",
@@ -2086,7 +2170,10 @@
         "Cost of 28,000 units = 40,000 + 4.50 × 28,000 = 40,000 + 126,000 = $166,000."
       ],
       "why": "At 28,000 units the lower rate applies to every unit, so the forecast is the fixed cost plus $4.50 × 28,000.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2b-15",
@@ -2143,7 +2230,10 @@
         "3": "This takes April's whole cost of $20,000 as the fixed cost."
       },
       "why": "High-low on February and April: b = 10,500 ÷ 3,500 = $3; fixed = 30,500 − 19,500 = $11,000. Cost = 11,000 + 3 × 5,500 = $27,500.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-01",
@@ -2210,7 +2300,10 @@
         "3": "There is a clear upward pattern."
       },
       "why": "The points rise from left to right and sit close to a straight line: strong positive correlation, r near +1.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-02",
@@ -2277,7 +2370,10 @@
         "3": "The correlation is negative and strong."
       },
       "why": "Units sold fall steadily as price rises, with the points close to a straight line: strong negative correlation, r close to −1.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-03",
@@ -2299,7 +2395,10 @@
         "3": "The share explained is r² (about 85%), and correlation does not prove cause."
       },
       "why": "A negative r means one variable falls as the other rises; −0.92 is close to −1, so the link is strong.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-04",
@@ -2318,7 +2417,10 @@
         "As a percentage: 75.69%, or 76% to the nearest whole per cent."
       ],
       "why": "The coefficient of determination, r², is the proportion of the variation in y explained by the variation in x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-05",
@@ -2369,7 +2471,10 @@
         "r = 48 ÷ √(20 × 132) = 48 ÷ 51.38 = 0.934, so 0.93."
       ],
       "why": "r = (nΣxy − ΣxΣy) ÷ √[(nΣx² − (Σx)²)(nΣy² − (Σy)²)], from the formulae sheet.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-06",
@@ -2412,7 +2517,10 @@
         "3": "The numerator is +686, so r is positive; the sign has been reversed."
       },
       "why": "nΣxy − ΣxΣy = 7,110 − 6,424 = 686; nΣx² − (Σx)² = 2,268 − 1,936 = 332; nΣy² − (Σy)² = 23,136 − 21,316 = 1,820. r = 686 ÷ √(332 × 1,820) = 686 ÷ 777.3 = 0.88.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-07",
@@ -2434,7 +2542,10 @@
         "3": "r is the square root of 0.64, which is 0.8, not half of it."
       },
       "why": "r² is the proportion of the variation in the dependent variable that is explained by the variation in the independent variable; the other 36% comes from other factors.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-08",
@@ -2460,7 +2571,10 @@
         "4": "Squaring a negative number gives a positive one, so r² is never negative."
       },
       "why": "r ranges from −1 (perfect negative) to +1 (perfect positive); values near nil show little or no linear relationship.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-09",
@@ -2485,7 +2599,10 @@
         2
       ],
       "why": "+1 puts every point on a rising line; −0.94 is close to −1, strongly negative; +0.08 is close to nil, so there is almost no linear relationship.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-10",
@@ -2502,12 +2619,15 @@
       ],
       "answer": 1,
       "wrong": {
-        "0": "The line meets the y axis at the fixed cost, which is rarely nil.",
+        "0": "A line of best fit need not pass through the origin; it crosses the y axis wherever the data place it.",
         "2": "Joining the extremes is the high-low method, not a line of best fit.",
         "3": "The order in which the data were recorded is irrelevant to the fit."
       },
       "why": "A good fitting line passes through the mean point (x̄, ȳ), with about as many points above as below it.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-11",
@@ -2529,7 +2649,10 @@
         "3": "Statement 1 is true: 0.91 is close to +1."
       },
       "why": "r = 0.91 is a strong positive correlation, but both figures follow a third factor, sunny weather: a spurious link, not cause and effect.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-12",
@@ -2551,7 +2674,10 @@
         "2": "Cost rises with output, so the correlation is positive."
       },
       "why": "r = √0.49 = 0.70, and the sign is positive because cost rises as output rises.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-13",
@@ -2573,7 +2699,10 @@
         "3": "The independent variable goes across, on the x axis."
       },
       "why": "Output drives the cost, so it is the independent variable (x), plotted across; energy cost depends on it and goes up the y axis.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-14",
@@ -2595,7 +2724,10 @@
         "3": "This is a limitation: there is no measure of how good the fit is."
       },
       "why": "Seeing every point, including unusual ones, is a strength of a scatter diagram. Its weaknesses come from fitting the line by eye.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2c-15",
@@ -2616,7 +2748,10 @@
         "r² = 0.8825² = 0.7788, so 78%."
       ],
       "why": "The coefficient of determination is r²: here about 78% of the variation in sales is explained by advertising.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-01",
@@ -2659,7 +2794,10 @@
         "3": "21 is a, the intercept, not b."
       },
       "why": "b = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²) = (8,010 − 7,668) ÷ (1,410 − 1,296) = 342 ÷ 114 = 3.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-02",
@@ -2681,7 +2819,10 @@
         "3": "This leaves out the division by n: 213 − 108."
       },
       "why": "a = Σy ÷ n − b × Σx ÷ n = 213 ÷ 5 − 3 × 36 ÷ 5 = 42.6 − 21.6 = 21.0.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-03",
@@ -2702,7 +2843,10 @@
         "Forecast = $46,250."
       ],
       "why": "Find b, then a, from the formulae sheet; then put x (in thousands of units, as in the data) into y = a + bx and convert from $000.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-04",
@@ -2721,7 +2865,10 @@
         "y = 24.1 + 5.3 × 7 = 24.1 + 37.1 = 61.2 ($000)."
       ],
       "why": "With time as x, the period number of the forecast quarter goes into the trend line y = a + bt.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-05",
@@ -2771,7 +2918,10 @@
         "b = 265 ÷ 50 = 5.30."
       ],
       "why": "b = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²), with the quarter number t as x.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-06",
@@ -2793,7 +2943,10 @@
         "3": "Correlation is measured by r."
       },
       "why": "a is the value of y when x is nil: the cost incurred with no activity, an estimate of the fixed cost per period.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-07",
@@ -2819,7 +2972,10 @@
         0
       ],
       "why": "A forecast inside the range of the data (20,000 to 60,000 units) is interpolation; one outside it is extrapolation, and less reliable.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-08",
@@ -2845,7 +3001,10 @@
         "4": "Time is often used as x to find a trend in sales."
       },
       "why": "Regression fits a straight line to past data, so a curved relationship or a change in conditions makes its forecasts unreliable.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-09",
@@ -2867,7 +3026,10 @@
         "3": "The method squares the distances; cubes would let negative distances cancel."
       },
       "why": "The least squares line makes the total of the squared vertical deviations as small as possible; squaring stops positive and negative errors cancelling.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-10",
@@ -2889,7 +3051,10 @@
         "2": "This counts the monthly fixed cost once instead of three times."
       },
       "why": "One month: 7,400 + 2.65 × 3,200 = 7,400 + 8,480 = $15,880. Three months: 3 × 15,880 = $47,640.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-11",
@@ -2911,7 +3076,10 @@
         "3": "Both statements are true."
       },
       "why": "A strong correlation shows the line fits the data closely, and more observations reduce the effect of chance and of single untypical periods.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-12",
@@ -2933,7 +3101,10 @@
         "3": "Regression works on data for any period length."
       },
       "why": "2,000 units is far outside 300 to 700 units. Costs may behave differently there (new steps in fixed cost, overtime), so extrapolation is unreliable.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-13",
@@ -2955,7 +3126,10 @@
         "3": "This multiplies a and b together by x: (250 + 6) × 15 = 3,840."
       },
       "why": "Advertising of $15,000 is x = 15 (in $000). y = 250 + 6 × 15 = 340, so sales of $340,000.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-14",
@@ -2977,7 +3151,10 @@
         "3": "True: the same sums give r and r²."
       },
       "why": "Linear regression fits a straight line, so it assumes a linear relationship, just as high-low does.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2d-15",
@@ -2999,7 +3176,10 @@
         "3": "24 observations are ample for a regression."
       },
       "why": "Regression assumes the past pattern continues. New machinery changes the variable cost per unit (and perhaps the fixed cost), so the old line no longer describes costs.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-01",
@@ -3018,7 +3198,10 @@
         "= 48,000 × 1.15 = $55,200."
       ],
       "why": "To bring a past figure to a later price level, multiply by the later index and divide by the index of its own period.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-02",
@@ -3040,7 +3223,10 @@
         "2": "This subtracts inflation from money growth; the adjustment is by division, not subtraction."
       },
       "why": "2026 sales at 2024 prices = 580,000 × 125 ÷ 140 = $517,857. Real growth = 517,857 ÷ 500,000 − 1 = 3.6%.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-03",
@@ -3060,7 +3246,10 @@
         "b = 21,000 ÷ 4,000 = $5.25."
       ],
       "why": "Costs must be at one price level before high-low, or part of the inflation is wrongly treated as variable cost ($6.25 without adjusting).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-04",
@@ -3082,7 +3271,10 @@
         "3": "$73,500 is the variable cost of 14,000 units, not the fixed cost."
       },
       "why": "At 2025 prices b = $5.25 (21,000 ÷ 4,000). Fixed = 105,000 − 5.25 × 14,000 = $31,500; check: 84,000 − 52,500 = $31,500.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-05",
@@ -3102,7 +3294,10 @@
         "Total = 33,000 + 5.50 × 15,000 = 33,000 + 82,500 = $115,500."
       ],
       "why": "After splitting the cost at one price level, both parts are reflated to the forecast year's prices before the forecast is made.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-06",
@@ -3124,7 +3319,10 @@
         "3": "Restating past costs to today's prices raises them; prudence is not the reason."
       },
       "why": "The high year's costs include more inflation, so the difference in cost is not all due to activity; restating removes that distortion.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-07",
@@ -3146,7 +3344,10 @@
         "3": "This compounds for three years instead of two."
       },
       "why": "Inflation compounds: 12.00 × 1.04² = 12.00 × 1.0816 = $12.98.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-08",
@@ -3168,7 +3369,10 @@
         "3": "Cash terms are amounts as paid, including inflation."
       },
       "why": "Real terms remove the effect of price changes, so figures from different periods can be compared on one price level.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-09",
@@ -3187,7 +3391,10 @@
         "= $500."
       ],
       "why": "To take a figure back to an earlier price level, multiply by the earlier period's index and divide by its own period's index.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-10",
@@ -3206,7 +3413,10 @@
         "Rent = 40,000 × 1.03² = 40,000 × 1.0609 = $42,436."
       ],
       "why": "Each year's rise applies to the already higher rent, so the rate is compounded: × (1 + r)ⁿ.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-11",
@@ -3228,7 +3438,10 @@
         "2": "This treats the 27-point rise as 27%; points are not per cent."
       },
       "why": "36,000 × 117 ÷ 90 = 36,000 × 1.30 = $46,800.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-12",
@@ -3254,7 +3467,10 @@
         "4": "Comparison is the purpose of real terms figures."
       },
       "why": "One general rate may not suit every cost (wages, energy and materials move differently), and any forecast of inflation may turn out wrong.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-13",
@@ -3276,7 +3492,10 @@
         "3": "Statement 1 is true: 108 × 100 ÷ 110 = $98.18, below $100."
       },
       "why": "In first-year prices the cost is now $98.18, a real fall. Restating to today's prices multiplies by today's index over the earlier index.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-14",
@@ -3295,7 +3514,10 @@
         "= 2,400,000 × 1.134 = $2,721,600."
       ],
       "why": "Volume and price changes multiply together; adding 8% and 5% to get 13% would understate the revenue.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2e-15",
@@ -3317,7 +3539,10 @@
         "2": "Share prices measure company values, not input costs."
       },
       "why": "A specific price index for the item itself tracks its own price changes, which can differ widely from the general rate of inflation.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-01",
@@ -3339,7 +3564,10 @@
         "3": "The summer peak is regular and predictable, so it is not random."
       },
       "why": "A regular pattern that repeats within a year is seasonal variation.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-02",
@@ -3361,7 +3589,10 @@
         "3": "There is no such component; the trend is the long-term movement under the waves."
       },
       "why": "A wave over several years that follows the economy's boom and recession is cyclical variation.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-03",
@@ -3383,7 +3614,10 @@
         "2": "Cyclical variation is a wave over several years, not a one-off event."
       },
       "why": "A one-off, unpredictable event such as a fire is random (residual) variation.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-04",
@@ -3411,7 +3645,10 @@
         3
       ],
       "why": "Long-term growth is trend; a yearly winter rise is seasonal; a multi-year slump tied to the economy is cyclical; a one-off flood is random.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-05",
@@ -3421,10 +3658,10 @@
       "diff": 1,
       "stem": "Gilroy Ltd analyses its sales with the additive time series model. Which equation does it use (Y actual, T trend, S seasonal, R random)?",
       "options": [
-        "Y = T x S x R",
+        "Y = T × S × R",
         "Y = T + S + R",
-        "Y = T + S x R",
-        "Y = T - S - R"
+        "Y = T + S × R",
+        "Y = T − S − R"
       ],
       "answer": 1,
       "wrong": {
@@ -3433,7 +3670,10 @@
         "3": "Seasonal and random parts are added; a negative variation is itself a minus number."
       },
       "why": "The additive model treats actual values as trend plus a seasonal amount plus a random amount.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-06",
@@ -3455,7 +3695,10 @@
         "3": "The multiplicative model is designed for swings that change in proportion to trend."
       },
       "why": "When seasonal swings grow in proportion to the trend, the multiplicative model (seasonal variation as an index of trend) fits better than fixed additive amounts.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-07",
@@ -3481,7 +3724,10 @@
         "4": "Finding the trend is central to time series analysis."
       },
       "why": "Time series extrapolates the past: if conditions change the pattern breaks, and the error grows the further the trend is extended.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-08",
@@ -3503,7 +3749,10 @@
         "3": "The trend is a component: the long-term direction."
       },
       "why": "A time series is made up of trend, seasonal, cyclical and random parts. Correlation measures how two variables move together; it is not a part of a series.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-09",
@@ -3586,7 +3835,10 @@
         "3": "The second quarter is above the first, but the clear peak is the fourth (quarters 4, 8 and 12)."
       },
       "why": "Each quarter is 12 higher than the same quarter a year earlier (a rising trend), and quarters 4, 8 and 12 stand well above the rest (a seasonal peak).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-10",
@@ -3608,7 +3860,10 @@
         "3": "Both statements describe the components correctly."
       },
       "why": "Cyclical waves span several years; seasonal variation is any regular pattern within a fixed short period, so weekly or daily patterns qualify.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-11",
@@ -3634,7 +3889,10 @@
         0
       ],
       "why": "Time series describes a pattern but not its causes. Random events are by nature unpredictable. Extrapolating a short way is safer than a long way.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-12",
@@ -3656,7 +3914,10 @@
         "2": "Moving averages also find a trend."
       },
       "why": "Time series assumes conditions stay as they were. A new competitor changes conditions, so the past pattern is a poor guide.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-13",
@@ -3682,7 +3943,10 @@
         "4": "The coefficient of variation measures relative spread, not a trend."
       },
       "why": "Moving averages smooth out seasonal swings; regression fits a straight trend line through the data against time.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-14",
@@ -3704,7 +3968,10 @@
         "2": "Cyclical variation is a wave over several years, not the underlying direction."
       },
       "why": "The trend is the long-term direction of a series, with seasonal and random movements stripped out.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2f-15",
@@ -3723,10 +3990,13 @@
       "wrong": {
         "0": "Fixed amounts added to the trend belong to the additive model.",
         "2": "Additive variations add to zero; quarterly indices add to 4.",
-        "3": "Seasonal and random are separate factors: Y = T x S x R."
+        "3": "Seasonal and random are separate factors: Y = T × S × R."
       },
       "why": "In the multiplicative model each seasonal variation is an index, the season's value as a proportion of trend, so 1.15 means 15% above trend.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-01",
@@ -3772,10 +4042,13 @@
       "steps": [
         "A 3-year moving average sits against its middle year, so the trend for year 3 uses years 2, 3 and 4.",
         "Total = 135 + 141 + 150 = 426.",
-        "Trend for year 3 = 426 / 3 = 142 units."
+        "Trend for year 3 = 426 ÷ 3 = 142 units."
       ],
       "why": "An odd-period moving average is centred on the middle period of its run: years 2-4 give the trend for year 3.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-02",
@@ -3829,8 +4102,11 @@
         "2": "This is the second 4-quarter average (Q2 to Y2 Q1), which falls between Q3 and Q4.",
         "3": "This is a 3-quarter average of Q2-Q4; quarterly data needs a 4-quarter average."
       },
-      "why": "4-quarter averages: 1,000 / 4 = 250 and 1,016 / 4 = 254. They sit either side of Q3, so the centred trend is (250 + 254) / 2 = 252.",
-      "rev": []
+      "why": "4-quarter averages: 1,000 ÷ 4 = 250 and 1,016 ÷ 4 = 254. They sit either side of Q3, so the centred trend is (250 + 254) ÷ 2 = 252.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-03",
@@ -3845,11 +4121,14 @@
         "unit": ""
       },
       "steps": [
-        "Multiplicative model: seasonal variation = actual / trend.",
-        "4,935 / 4,700 = 1.05."
+        "Multiplicative model: seasonal variation = actual ÷ trend.",
+        "4,935 ÷ 4,700 = 1.05."
       ],
       "why": "In the multiplicative model the seasonal variation is the actual value as a proportion of trend: 1.05 means 5% above trend.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-04",
@@ -3857,7 +4136,7 @@
       "type": "mc",
       "marks": 2,
       "diff": 2,
-      "stem": "Hartwell Ltd's trend is T = 500 + 12t, where t is the quarter number and quarter 1 of year 1 is t = 1. Quarter 21 is a first quarter, whose additive seasonal variation is -40 units. What is the forecast for quarter 21?",
+      "stem": "Hartwell Ltd's trend is T = 500 + 12t, where t is the quarter number and quarter 1 of year 1 is t = 1. Quarter 21 is a first quarter, whose additive seasonal variation is −40 units. What is the forecast for quarter 21?",
       "options": [
         "700 units",
         "712 units",
@@ -3870,8 +4149,11 @@
         "2": "This is the trend alone: the seasonal variation has been left out.",
         "3": "This adds 40 instead of taking it off: the variation is negative."
       },
-      "why": "Trend = 500 + 12 x 21 = 752; additive forecast = 752 + (-40) = 712 units.",
-      "rev": []
+      "why": "Trend = 500 + 12 × 21 = 752; additive forecast = 752 + (−40) = 712 units.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-05",
@@ -3892,8 +4174,11 @@
         "1": "This is the trend alone, with no seasonal index applied.",
         "3": "This uses t = 25, the quarter after the one being forecast."
       },
-      "why": "Trend = 800 + 15 x 24 = 1,160; multiplicative forecast = 1,160 x 1.12 = 1,299.2, so 1,299 units.",
-      "rev": []
+      "why": "Trend = 800 + 15 × 24 = 1,160; multiplicative forecast = 1,160 × 1.12 = 1,299.2, so 1,299 units.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-06",
@@ -3933,12 +4218,15 @@
         "unit": "units"
       },
       "steps": [
-        "Additive variations must add up to zero: -52 + 18 + 61 - 15 = +12.",
-        "Share the excess equally: 12 / 4 = 3 to take off each quarter.",
-        "Adjusted quarter 3 = 61 - 3 = +58 units."
+        "Additive variations must add up to zero: −52 + 18 + 61 − 15 = +12.",
+        "Share the excess equally: 12 ÷ 4 = 3 to take off each quarter.",
+        "Adjusted quarter 3 = 61 − 3 = +58 units."
       ],
       "why": "Over a full cycle additive seasonal variations cancel out, so any total above zero is shared equally and taken off each season.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-07",
@@ -3946,7 +4234,7 @@
       "type": "num",
       "marks": 2,
       "diff": 2,
-      "stem": "Larch Ltd uses the multiplicative model. Its average seasonal indices before adjustment are in the table. What is the adjusted index for quarter 2, to two decimal places?",
+      "stem": "Larch Ltd uses the multiplicative model. Its average seasonal indices before adjustment are in the table. They are adjusted to total 4, with any difference shared equally between the quarters. What is the adjusted index for quarter 2, to two decimal places?",
       "table": {
         "caption": "Larch Ltd, average seasonal indices",
         "head": [
@@ -3960,30 +4248,32 @@
           ],
           [
             "Q2",
-            "1.06"
+            "1.10"
           ],
           [
             "Q3",
-            "1.15"
+            "1.12"
           ],
           [
             "Q4",
-            "0.91"
+            "0.90"
           ]
         ]
       },
       "answer": {
-        "value": 1.05,
+        "value": 1.09,
         "dp": 2,
         "unit": ""
       },
       "steps": [
-        "Quarterly indices should add up to 4.00: 0.92 + 1.06 + 1.15 + 0.91 = 4.04.",
-        "Excess = 0.04, shared equally: 0.04 / 4 = 0.01 off each quarter.",
-        "Adjusted quarter 2 = 1.06 - 0.01 = 1.05."
+        "Quarterly indices should add up to 4.00: 0.92 + 1.10 + 1.12 + 0.90 = 4.04.",
+        "Excess = 0.04, shared equally: 0.04 ÷ 4 = 0.01 off each quarter.",
+        "Adjusted quarter 2 = 1.10 − 0.01 = 1.09."
       ],
-      "why": "Multiplicative indices average 1, so four quarterly indices must total 4. Scaling each by 4 / 4.04 gives the same 1.05.",
-      "rev": []
+      "why": "Multiplicative indices average 1, so four quarterly indices must total 4. The excess of 0.04 is shared equally: 0.01 comes off each quarter.",
+      "rev": [
+        "fact"
+      ]
     },
     {
       "id": "b2g-08",
@@ -4004,8 +4294,11 @@
         "1": "This is the actual figure, with no adjustment.",
         "2": "This adds 10% to the actual, but removing a 0.90 index means dividing by 0.90."
       },
-      "why": "Deseasonalised value = actual / seasonal index = 3,060 / 0.90 = 3,400 units: the level sales would show with no seasonal effect.",
-      "rev": []
+      "why": "Deseasonalised value = actual ÷ seasonal index = 3,060 ÷ 0.90 = 3,400 units: the level sales would show with no seasonal effect.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-09",
@@ -4046,11 +4339,14 @@
       },
       "steps": [
         "The trend rises by 6 units a quarter.",
-        "Year 4 quarter 2 is two quarters after year 3 quarter 4: trend = 428 + 2 x 6 = 440.",
+        "Year 4 quarter 2 is two quarters after year 3 quarter 4: trend = 428 + 2 × 6 = 440.",
         "Forecast = 440 + 25 = 465 units."
       ],
       "why": "Extend the trend by its change per quarter to the quarter being forecast, then add that quarter's additive seasonal variation.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-10",
@@ -4066,11 +4362,14 @@
       },
       "steps": [
         "From Y1 Q3 to Y3 Q2 there are 7 quarterly steps (Y1 Q4, Y2 Q1-Q4, Y3 Q1, Y3 Q2).",
-        "Increase = 1,366 - 1,240 = 126 units.",
-        "Average per quarter = 126 / 7 = 18 units."
+        "Increase = 1,366 − 1,240 = 126 units.",
+        "Average per quarter = 126 ÷ 7 = 18 units."
       ],
       "why": "Divide the change by the number of gaps between the first and last trend values (7), not the number of values (8).",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-11",
@@ -4092,7 +4391,10 @@
         "3": "It removes the seasonal part, leaving trend and random parts."
       },
       "why": "Removing the normal seasonal swing shows whether a change, such as higher December sales, is real growth or just the usual season.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-12",
@@ -4114,7 +4416,10 @@
         "3": "12 does not match the length of the weekly cycle."
       },
       "why": "The moving average must span exactly one seasonal cycle so the seasonal ups and downs cancel out: here 7 days.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-13",
@@ -4140,7 +4445,10 @@
         "4": "A five-period pattern needs a 5-period average."
       },
       "why": "The mid-point of four quarters lies between the second and third, so two neighbouring averages are averaged to place the trend against a real quarter.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-14",
@@ -4155,11 +4463,14 @@
         "unit": "units"
       },
       "steps": [
-        "Additive model: Y = T + S + R, so R = Y - T - S.",
-        "R = 870 - 820 - 38 = 12 units."
+        "Additive model: Y = T + S + R, so R = Y − T − S.",
+        "R = 870 − 820 − 38 = 12 units."
       ],
       "why": "The residual is what is left of the actual once trend and seasonal variation are taken away.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2g-15",
@@ -4185,7 +4496,10 @@
         1
       ],
       "why": "Additive variations cancel out over a cycle; multiplicative indices average 1, so four total 4. An index scales with the trend. Quarterly data needs a 4-period average.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-01",
@@ -4200,11 +4514,14 @@
         "unit": ""
       },
       "steps": [
-        "Simple price index = current price / base price x 100.",
-        "46 / 40 x 100 = 115."
+        "Simple price index = current price ÷ base price × 100.",
+        "46 ÷ 40 × 100 = 115."
       ],
       "why": "A simple index compares one item's current value with its base value, the base being 100: prices are 15% above the base.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-02",
@@ -4219,11 +4536,14 @@
         "unit": ""
       },
       "steps": [
-        "Quantity index = current quantity / base quantity x 100.",
-        "2,200 / 2,500 x 100 = 88."
+        "Quantity index = current quantity ÷ base quantity × 100.",
+        "2,200 ÷ 2,500 × 100 = 88."
       ],
       "why": "An index below 100 shows a fall: quantity is 12% below the base year.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-03",
@@ -4244,8 +4564,11 @@
         "1": "This divides year 2 by year 3, the wrong way up.",
         "3": "This is a fixed base index with year 1 as base, not a chain base index."
       },
-      "why": "A chain base index compares each year with the one before: 60.50 / 55 x 100 = 110.",
-      "rev": []
+      "why": "A chain base index compares each year with the one before: 60.50 ÷ 55 × 100 = 110.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-04",
@@ -4261,10 +4584,13 @@
       },
       "steps": [
         "Rebase by dividing by the new base year's index and multiplying by 100.",
-        "140 / 125 x 100 = 112."
+        "140 ÷ 125 × 100 = 112."
       ],
       "why": "Rebasing scales the whole series so the new base year reads 100: costs in 2025 were 12% above 2023.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-05",
@@ -4305,13 +4631,16 @@
         "unit": ""
       },
       "steps": [
-        "Laspeyre price index = sum P1Q0 / sum P0Q0 x 100.",
-        "Sum P1Q0 = 5 x 100 + 11 x 50 = 500 + 550 = 1,050.",
-        "Sum P0Q0 = 4 x 100 + 10 x 50 = 400 + 500 = 900.",
-        "Index = 1,050 / 900 x 100 = 116.67."
+        "Laspeyre price index = ΣP1Q0 ÷ ΣP0Q0 × 100.",
+        "ΣP1Q0 = 5 × 100 + 11 × 50 = 500 + 550 = 1,050.",
+        "ΣP0Q0 = 4 × 100 + 10 × 50 = 400 + 500 = 900.",
+        "Index = 1,050 ÷ 900 × 100 = 116.67."
       ],
       "why": "Laspeyre weights prices by base-period quantities, so the current quantities are not used.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-06",
@@ -4354,12 +4683,15 @@
       ],
       "answer": 1,
       "wrong": {
-        "0": "This divides sum P0Q1 by sum P1Q1, the wrong way up.",
+        "0": "This divides ΣP0Q1 by ΣP1Q1, the wrong way up.",
         "2": "This is the Laspeyre index, weighted by base quantities.",
-        "3": "This divides current value (sum P1Q1) by base value (sum P0Q0), a value index in which quantities change too."
+        "3": "This divides current value (ΣP1Q1) by base value (ΣP0Q0), a value index in which quantities change too."
       },
-      "why": "Paasche = sum P1Q1 / sum P0Q1 x 100 = (700 + 1,080) / (560 + 960) x 100 = 1,780 / 1,520 x 100 = 117.11.",
-      "rev": []
+      "why": "Paasche = ΣP1Q1 ÷ ΣP0Q1 × 100 = (700 + 1,080) ÷ (560 + 960) × 100 = 1,780 ÷ 1,520 × 100 = 117.11.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-07",
@@ -4400,13 +4732,16 @@
         "unit": ""
       },
       "steps": [
-        "Laspeyre quantity index = sum Q1P0 / sum Q0P0 x 100.",
-        "Sum Q1P0 = 220 x 5 + 45 x 20 = 1,100 + 900 = 2,000.",
-        "Sum Q0P0 = 200 x 5 + 40 x 20 = 1,000 + 800 = 1,800.",
-        "Index = 2,000 / 1,800 x 100 = 111.11."
+        "Laspeyre quantity index = ΣQ1P0 ÷ ΣQ0P0 × 100.",
+        "ΣQ1P0 = 220 × 5 + 45 × 20 = 1,100 + 900 = 2,000.",
+        "ΣQ0P0 = 200 × 5 + 40 × 20 = 1,000 + 800 = 1,800.",
+        "Index = 2,000 ÷ 1,800 × 100 = 111.11."
       ],
       "why": "A Laspeyre quantity index weights the quantities by base-period prices, so the current prices are not used.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-08",
@@ -4428,7 +4763,10 @@
         "2": "Paasche is a weighted index, using current quantities."
       },
       "why": "Laspeyre fixes its weights at base-period quantities; Paasche updates them to current-period quantities.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-09",
@@ -4441,7 +4779,7 @@
         "New quantity data is needed every period",
         "It tends to overstate price rises",
         "Its weights go out of date",
-        "Each year's index compares only with the base, not with other years"
+        "Its indices for different years are not comparable"
       ],
       "answer": [
         0,
@@ -4451,8 +4789,11 @@
         "1": "Overstating is Laspeyre's bias, as buyers switch away from goods whose prices rise.",
         "2": "Laspeyre's base-period weights go out of date; Paasche's are current."
       },
-      "why": "Paasche weights change every period, so quantities must be collected each time and two Paasche years do not share the same basket.",
-      "rev": []
+      "why": "Paasche weights change every period: new quantities must be collected each time, and two Paasche years use different baskets, so each compares validly only with the base.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-10",
@@ -4478,7 +4819,10 @@
         1
       ],
       "why": "Laspeyre's base weights ignore buyers switching to cheaper goods, so it overstates; Paasche's current weights need fresh quantities each period.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-11",
@@ -4513,11 +4857,14 @@
         "unit": ""
       },
       "steps": [
-        "Weighted index = sum (relative x weight) / sum weights.",
-        "(110 x 3 + 125 x 2) / (3 + 2) = (330 + 250) / 5 = 580 / 5 = 116."
+        "Weighted index = Σ(relative × weight) ÷ Σweights.",
+        "(110 × 3 + 125 × 2) ÷ (3 + 2) = (330 + 250) ÷ 5 = 580 ÷ 5 = 116."
       ],
       "why": "A weighted average of price relatives gives each input's price change a share that matches its importance.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-12",
@@ -4539,7 +4886,10 @@
         "3": "Both statements are correct descriptions of index numbers."
       },
       "why": "A chain base index uses the previous period as its base each time; any index above 100 shows the percentage above its base.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-13",
@@ -4561,7 +4911,10 @@
         "3": "There is no chain period; a chain base index uses the previous period as base."
       },
       "why": "Every index compares a period with a base period, whose value is set at 100.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-14",
@@ -4578,12 +4931,15 @@
       ],
       "answer": 1,
       "wrong": {
-        "0": "This divides the rise by this year's index (15 / 165) instead of last year's.",
+        "0": "This divides the rise by this year's index (15 ÷ 165) instead of last year's.",
         "2": "15 is the rise in points, not a percentage.",
-        "3": "This is the rise since the base year (165 - 100), not over the last year."
+        "3": "This is the rise since the base year (165 − 100), not over the last year."
       },
-      "why": "Percentage change = (165 - 150) / 150 x 100 = 10%. A change in points must be divided by the earlier index.",
-      "rev": []
+      "why": "Percentage change = (165 − 150) ÷ 150 × 100 = 10%. A change in points must be divided by the earlier index.",
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2h-15",
@@ -4624,13 +4980,16 @@
         "unit": ""
       },
       "steps": [
-        "Paasche price index = sum P1Q1 / sum P0Q1 x 100.",
-        "Sum P1Q1 = 15 x 40 + 6.9 x 100 = 600 + 690 = 1,290.",
-        "Sum P0Q1 = 12 x 40 + 6 x 100 = 480 + 600 = 1,080.",
-        "Index = 1,290 / 1,080 x 100 = 119.44."
+        "Paasche price index = ΣP1Q1 ÷ ΣP0Q1 × 100.",
+        "ΣP1Q1 = 15 × 40 + 6.9 × 100 = 600 + 690 = 1,290.",
+        "ΣP0Q1 = 12 × 40 + 6 × 100 = 480 + 600 = 1,080.",
+        "Index = 1,290 ÷ 1,080 × 100 = 119.44."
       ],
       "why": "Paasche weights both current and base prices by current-period quantities, so the base quantities are not used.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-01",
@@ -4652,7 +5011,10 @@
         "3": "In decline sales fall."
       },
       "why": "Rapidly rising sales, new competitors arriving and the first profits are the signs of the growth stage.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-02",
@@ -4674,7 +5036,10 @@
         "3": "Decline has falling sales, not steady ones."
       },
       "why": "Level, peak sales in a saturated market with price competition mark the maturity stage.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-03",
@@ -4757,7 +5122,10 @@
         "2": "Maturity is around quarters 8-9, when sales level off at their peak."
       },
       "why": "Sales fall steadily from 85,000 to 45,000 units over quarters 10-12, which is the decline stage.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-04",
@@ -4779,7 +5147,10 @@
         "3": "Falling demand is the decline stage."
       },
       "why": "At launch few units are sold, so fixed costs are spread thinly, and heavy promotion is needed to make the product known.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-05",
@@ -4805,7 +5176,10 @@
         "4": "Seasonal patterns still need measuring within each stage."
       },
       "why": "Forecasts that extend past trends or costs ignore the turning points the life cycle predicts, so the stage must be judged first.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-06",
@@ -4827,7 +5201,10 @@
         "3": "A regression line only extends past data; it knows nothing of the life cycle."
       },
       "why": "A saturated market means maturity: sales level off, so extending the growth-stage trend overstates them.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-07",
@@ -4855,7 +5232,10 @@
         3
       ],
       "why": "Each stage has its own pattern of sales, competition and profit: launch, rapid growth, saturation, then falling demand.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-08",
@@ -4877,7 +5257,10 @@
         "3": "In decline sales fall from their peak."
       },
       "why": "Sales climb through growth, level off at their peak in maturity, then fall in decline.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-09",
@@ -4903,7 +5286,10 @@
         1
       ],
       "why": "Stage lengths vary widely; relaunches and new markets can extend a life; research and design come before launch; a declining product may still be worth keeping for a while.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-10",
@@ -4925,7 +5311,10 @@
         "3": "Low sales and high costs usually mean a loss: this is likely."
       },
       "why": "At launch the product is new, so few rivals offer anything similar; competitors arrive in the growth stage.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-11",
@@ -4947,7 +5336,10 @@
         "3": "Statement 2 is true: stage lengths differ widely."
       },
       "why": "A declining product's sales are falling, so growth-based forecasts mislead; stage lengths depend on the product and market.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-12",
@@ -4969,7 +5361,10 @@
         "3": "Twelve quarters of data do not exist yet."
       },
       "why": "A newly introduced product has almost no history, so forecasts must rest on research, test markets and judgement, not on past figures.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-13",
@@ -4991,7 +5386,10 @@
         "3": "Design and testing happen mostly before launch, not evenly."
       },
       "why": "A product must be researched, designed and tested before it can be sold, so these costs come before any revenue.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-14",
@@ -5017,7 +5415,10 @@
         "4": "Withdrawal happens at the end of decline."
       },
       "why": "In maturity the market is saturated: sales stop growing, and firms fight for share, often by cutting prices.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     },
     {
       "id": "b2i-15",
@@ -5039,7 +5440,10 @@
         "3": "With quick changes of stage, knowing the stage matters more, not less."
       },
       "why": "When products move through their stages quickly, a trend from a few quarters ago may already be out of date, so forecasts need frequent revision.",
-      "rev": []
+      "rev": [
+        "solve",
+        "fact"
+      ]
     }
   ]
 };
