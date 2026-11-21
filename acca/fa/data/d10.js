@@ -1504,3 +1504,366 @@
       why: "Dividend per share is the total dividend divided by the number of shares in issue, not by share capital in $.",
       rev: []
     },
+    // d10g: interest on borrowings
+    {
+      id: "d10g-01", o: "d10g", type: "num", marks: 2, diff: 1,
+      stem: "Lanivet Co issued $500,000 of 8% loan notes on 1 April 20X4. Its year end is 31 December 20X4. What is the finance cost for the year? Give your answer to the nearest $.",
+      answer: { value: 30000, dp: 0, unit: "$" },
+      steps: [
+        "Annual interest = $500,000 x 8% = $40,000.",
+        "Months outstanding: April to December = 9.",
+        "Finance cost = $40,000 x 9/12 = $30,000."
+      ],
+      why: "Interest is charged for the months the loan notes were outstanding in the year, whether or not it has been paid.",
+      rev: []
+    },
+    {
+      id: "d10g-02", o: "d10g", type: "mc", marks: 2, diff: 2,
+      stem: "Rillaton Co has had $300,000 of 6% loan notes outstanding for several years. Interest is paid half-yearly in arrears on 31 March and 30 September. What interest accrual is shown at its year end of 31 December?",
+      options: ["$9,000", "$1,500", "$4,500", "$13,500"],
+      answer: 2,
+      wrong: { 0: "This is a full half-year; the 30 September payment covered interest up to that date.", 1: "This is one month; October, November and December are all unpaid.", 3: "This counts from 31 March, ignoring the payment on 30 September." },
+      why: "Interest is unpaid for October to December: $300,000 x 6% x 3/12 = $4,500, a current liability.",
+      rev: []
+    },
+    {
+      id: "d10g-03", o: "d10g", type: "mc", marks: 2, diff: 1,
+      stem: "At its year end Tintagel Co owes $4,000 of loan note interest that it has not yet paid or recorded. Which journal records it?",
+      options: [
+        "Dr Accruals $4,000, Cr Finance costs $4,000",
+        "Dr Loan notes $4,000, Cr Finance costs $4,000",
+        "Dr Finance costs $4,000, Cr Loan notes $4,000",
+        "Dr Finance costs $4,000, Cr Accruals $4,000"
+      ],
+      answer: 3,
+      wrong: { 0: "Debit and credit are swapped: the expense rises (debit) and so does the liability (credit).", 1: "The loan notes balance is the capital borrowed; interest owing is recorded separately.", 2: "Interest owing is a current liability (accrual); it does not increase the capital borrowed." },
+      why: "Under the accruals basis the unpaid interest is an expense of the year (Dr Finance costs) and a current liability (Cr Accruals).",
+      rev: []
+    },
+    {
+      id: "d10g-04", o: "d10g", type: "num", marks: 2, diff: 2,
+      stem: "All of Marazion Co's finance below was in issue for the whole year, and every amount due was paid. What are its finance costs in the statement of profit or loss? Give your answer to the nearest $.",
+      table: { caption: "Marazion Co: finance in issue", head: ["Finance", "Nominal $"], rows: [["10% loan notes", "200,000"], ["5% redeemable preference shares", "100,000"], ["6% irredeemable preference shares", "80,000"], ["Ordinary shares of $1", "400,000"]] },
+      answer: { value: 25000, dp: 0, unit: "$" },
+      steps: [
+        "Loan note interest: $200,000 x 10% = $20,000.",
+        "Redeemable preference dividends are finance costs: $100,000 x 5% = $5,000.",
+        "Irredeemable preference dividends ($4,800) and any ordinary dividends go through equity.",
+        "Finance costs = $20,000 + $5,000 = $25,000."
+      ],
+      why: "Finance costs are the returns on liabilities: loan interest and dividends on redeemable preference shares. Returns on equity shares are distributions.",
+      rev: []
+    },
+    {
+      id: "d10g-05", o: "d10g", type: "match", marks: 2, diff: 2,
+      stem: "Where does each of these items appear in Lamorna Co's statement of financial position?",
+      rows: ["$400,000 7% loan notes repayable in five years", "Loan note interest owing at the year end", "Bank overdraft", "Preference shares redeemable in six years"],
+      cols: ["Non-current liabilities", "Current liabilities"],
+      answer: [0, 1, 1, 0],
+      why: "Amounts due more than 12 months after the year end are non-current; interest owing and an overdraft repayable on demand are current.",
+      rev: []
+    },
+    {
+      id: "d10g-06", o: "d10g", type: "num", marks: 2, diff: 3,
+      stem: "How much loan interest did Porthcurno Co pay in cash during the year? Give your answer to the nearest $.",
+      table: { caption: "Porthcurno Co: loan interest", head: ["Item", "$"], rows: [["Interest owing at the start of the year", "2,500"], ["Finance cost for the year", "12,000"], ["Interest owing at the end of the year", "4,000"]] },
+      answer: { value: 10500, dp: 0, unit: "$" },
+      steps: [
+        "Cash paid = opening accrual + charge for the year - closing accrual.",
+        "$2,500 + $12,000 - $4,000 = $10,500."
+      ],
+      why: "The company paid off what it owed at the start and part of this year's charge; what is still owed at the end was not paid.",
+      rev: []
+    },
+    {
+      id: "d10g-07", o: "d10g", type: "mc", marks: 2, diff: 1,
+      stem: "Interest on loan notes is charged on the ________ basis, so the expense is the interest for the months the loan was outstanding, whether paid or not. Which word correctly completes this sentence?",
+      options: ["accruals", "cash", "going concern", "consistency"],
+      answer: 0,
+      wrong: { 1: "On a cash basis only the interest paid would be charged; IFRS financial statements use accruals.", 2: "Going concern is the assumption that the business will continue; it does not set when expenses are recognised.", 3: "Consistency concerns using the same policies each year." },
+      why: "The accruals basis matches expenses to the period they relate to, so interest for the period is charged and any unpaid part accrued.",
+      rev: []
+    },
+    {
+      id: "d10g-08", o: "d10g", type: "mc", marks: 2, diff: 2,
+      stem: "Gunwalloe Co issued $360,000 of 5% loan notes on 1 August 20X8. Its year end is 31 March 20X9. What is the finance cost for the year?",
+      options: ["$18,000", "$7,500", "$10,500", "$12,000"],
+      answer: 3,
+      wrong: { 0: "This is a full year; the notes were outstanding for eight months.", 1: "This stops at 31 December; the year runs to 31 March.", 2: "This counts seven months; August to March is eight." },
+      why: "$360,000 x 5% = $18,000 a year, $1,500 a month. August to March = 8 months: $12,000.",
+      rev: []
+    },
+    {
+      id: "d10g-09", o: "d10g", type: "num", marks: 2, diff: 3,
+      stem: "Coverack Co had a $240,000 loan at 9% a year on 1 January 20X2. On 30 June 20X2 it repaid $90,000 of the loan. Its year end is 31 December 20X2. What is the finance cost for the year? Give your answer to the nearest $.",
+      answer: { value: 17550, dp: 0, unit: "$" },
+      steps: [
+        "January to June on $240,000: $240,000 x 9% x 6/12 = $10,800.",
+        "July to December on $150,000: $150,000 x 9% x 6/12 = $6,750.",
+        "Finance cost = $10,800 + $6,750 = $17,550."
+      ],
+      why: "Interest is charged on the balance outstanding in each part of the year; the repayment itself reduces the liability and is not an expense.",
+      rev: []
+    },
+    {
+      id: "d10g-10", o: "d10g", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about interest on loan notes are true?",
+      options: [
+        "It must be paid even in a year in which the company makes a loss",
+        "It is deducted in the statement of changes in equity",
+        "It is shown as a finance cost in the statement of profit or loss",
+        "It is calculated on the market value of the loan notes",
+        "It is paid only if the directors declare it"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Interest is an expense in profit or loss, not a distribution to owners.", 3: "The fixed rate is applied to the nominal amount borrowed.", 4: "Interest is a contractual obligation; it is dividends that the directors decide on." },
+      why: "Loan notes are a liability carrying contractual interest, charged as a finance cost whether or not there is a profit.",
+      rev: []
+    },
+    {
+      id: "d10g-11", o: "d10g", type: "mc", marks: 2, diff: 2,
+      stem: "Rosa Delgado prepares the accounts of Hilltop Co, which has had $250,000 of 8% loan notes all year. Interest of $15,000 was paid in the year and debited to finance costs; nothing else has been recorded. Which adjustment is needed at the year end?",
+      options: [
+        "Dr Finance costs $5,000, Cr Accruals $5,000",
+        "Dr Accruals $5,000, Cr Finance costs $5,000",
+        "Dr Finance costs $20,000, Cr Accruals $20,000",
+        "Dr Loan notes $5,000, Cr Finance costs $5,000"
+      ],
+      answer: 0,
+      wrong: { 1: "Debit and credit are swapped: this would reduce the charge below the interest for the year.", 2: "$15,000 has already been charged; only the unpaid $5,000 is added.", 3: "The loan notes balance is not affected by interest owing." },
+      why: "Interest for the year is $250,000 x 8% = $20,000. $15,000 is recorded, so $5,000 is accrued: Dr Finance costs, Cr Accruals.",
+      rev: []
+    },
+    {
+      id: "d10g-12", o: "d10g", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about borrowings true or false?",
+      rows: [
+        "Interest owing at the year end is shown as a current liability",
+        "Interest paid is debited to retained earnings",
+        "Dividends on irredeemable preference shares are included in finance costs",
+        "Loan notes repayable within 12 months of the year end are current liabilities"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 1, 0],
+      why: "Interest is a finance cost in profit or loss; any unpaid part is a current liability. Irredeemable preference shares are equity, so their dividends are not finance costs. Borrowings due within a year are current.",
+      rev: []
+    },
+    {
+      id: "d10g-13", o: "d10g", type: "num", marks: 2, diff: 2,
+      stem: "Mousehole Co has $500,000 of 6% redeemable preference shares. It paid a half-year dividend of $15,000 on 30 June; the dividend for the second half of the year was unpaid at its year end of 31 December. What finance cost is shown for these shares for the year? Give your answer to the nearest $.",
+      answer: { value: 30000, dp: 0, unit: "$" },
+      steps: [
+        "Redeemable preference shares are a liability, so their dividends are finance costs.",
+        "Charge for the year = $500,000 x 6% = $30,000.",
+        "$15,000 was paid; the other $15,000 is accrued as a current liability."
+      ],
+      why: "Like interest, the return on redeemable preference shares is charged for the whole period on the accruals basis.",
+      rev: []
+    },
+    {
+      id: "d10g-14", o: "d10g", type: "mc", marks: 2, diff: 3,
+      stem: "During the year Sennen Co paid $21,000 of loan interest, of which $5,000 was owing at the start of the year. At the year end $6,000 of interest is owing. What is the finance cost for the year?",
+      options: ["$21,000", "$20,000", "$22,000", "$32,000"],
+      answer: 2,
+      wrong: { 0: "This is the cash paid, which includes last year's interest and leaves out this year's unpaid interest.", 1: "This adds the opening accrual and deducts the closing one: the adjustments are the wrong way round.", 3: "This adds both accruals to the cash paid." },
+      why: "Charge = cash paid - opening accrual + closing accrual = $21,000 - $5,000 + $6,000 = $22,000.",
+      rev: []
+    },
+    {
+      id: "d10g-15", o: "d10g", type: "mc", marks: 2, diff: 1,
+      stem: "Polruan Co repays $100,000 of its loan notes in cash on the due date. Which journal records the repayment?",
+      options: [
+        "Dr Finance costs $100,000, Cr Bank $100,000",
+        "Dr Loan notes $100,000, Cr Bank $100,000",
+        "Dr Retained earnings $100,000, Cr Bank $100,000",
+        "Dr Bank $100,000, Cr Loan notes $100,000"
+      ],
+      answer: 1,
+      wrong: { 0: "Repaying capital is not an expense; only interest is a finance cost.", 2: "Repaying a loan is not a distribution to owners.", 3: "Debit and credit are swapped: this records borrowing, not repaying." },
+      why: "Repayment reduces the liability (debit) and cash (credit). Profit is not affected.",
+      rev: []
+    },
+    // d10h: the statement of changes in equity
+    {
+      id: "d10h-01", o: "d10h", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following appear in a company's statement of changes in equity?",
+      options: [
+        "Dividends paid on ordinary shares",
+        "Interest on loan notes",
+        "A dividend declared after the year end",
+        "An issue of shares for cash",
+        "Sales revenue"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Interest is a finance cost, already within profit for the year.", 2: "A dividend declared after the year end is disclosed in a note, not recognised.", 4: "Revenue is reported in the statement of profit or loss; only the resulting profit reaches equity." },
+      why: "The statement of changes in equity shows transactions with owners (share issues, dividends) and total comprehensive income.",
+      rev: []
+    },
+    {
+      id: "d10h-02", o: "d10h", type: "match", marks: 2, diff: 1,
+      stem: "In which column of the statement of changes in equity is each item shown?",
+      rows: ["Profit for the year", "Gain on revaluing land", "Ordinary dividends paid", "Shares issued at nominal value for cash"],
+      cols: ["Share capital", "Revaluation surplus", "Retained earnings"],
+      answer: [2, 1, 2, 0],
+      why: "Profit adds to retained earnings and dividends come out of it; revaluation gains go to the revaluation surplus; shares issued at nominal value add to share capital only.",
+      rev: []
+    },
+    {
+      id: "d10h-03", o: "d10h", type: "num", marks: 2, diff: 2,
+      stem: "What is Truro Glass Co's total equity at the end of the year? Give your answer to the nearest $.",
+      table: { caption: "Truro Glass Co: equity in the year", head: ["Item", "$"], rows: [["Total equity at the start", "640,000"], ["Profit for the year", "92,000"], ["Gain on revaluing property", "35,000"], ["Shares issued for cash", "120,000"], ["Bonus issue from share premium", "50,000"], ["Dividends paid", "38,000"], ["Dividend declared after the year end", "41,000"]] },
+      answer: { value: 849000, dp: 0, unit: "$" },
+      steps: [
+        "Add total comprehensive income: $640,000 + $92,000 + $35,000 = $767,000.",
+        "Add the share issue for cash: $767,000 + $120,000 = $887,000.",
+        "Deduct dividends paid: $887,000 - $38,000 = $849,000.",
+        "The bonus issue changes no total; the dividend declared after the year end is a note only."
+      ],
+      why: "Total equity moves with total comprehensive income, share issues for cash and dividends; a bonus issue only moves amounts between columns.",
+      rev: []
+    },
+    {
+      id: "d10h-04", o: "d10h", type: "mc", marks: 2, diff: 2,
+      stem: "How is a bonus issue made from share premium shown in the statement of changes in equity?",
+      options: [
+        "As an increase in share capital and in total equity",
+        "As a decrease in share premium and an equal increase in share capital",
+        "It is not shown, as no cash changes hands",
+        "As a decrease in retained earnings only"
+      ],
+      answer: 1,
+      wrong: { 0: "Share capital rises, but share premium falls by the same amount, so total equity does not change.", 2: "Two equity balances change, so the statement shows the movement even with no cash.", 3: "Share premium is the reserve used here, and share capital rises too." },
+      why: "The bonus issue debits share premium and credits share capital: two columns move by equal and opposite amounts, and the total column shows nil.",
+      rev: []
+    },
+    {
+      id: "d10h-05", o: "d10h", type: "mc", marks: 2, diff: 2,
+      stem: "St Agnes Co reports a profit for the year of $90,000, a gain of $25,000 on revaluing its land, and pays dividends of $20,000. What is its total comprehensive income for the year?",
+      options: ["$90,000", "$65,000", "$115,000", "$95,000"],
+      answer: 2,
+      wrong: { 0: "This leaves out other comprehensive income (the revaluation gain).", 1: "This deducts the revaluation gain instead of adding it.", 3: "This deducts dividends, which are transactions with owners, not part of comprehensive income." },
+      why: "Total comprehensive income = profit for the year + other comprehensive income = $90,000 + $25,000 = $115,000.",
+      rev: []
+    },
+    {
+      id: "d10h-06", o: "d10h", type: "match", marks: 2, diff: 2,
+      stem: "Is each of these shown in Redruth Co's statement of changes in equity?",
+      rows: ["A transfer to the general reserve", "Interest paid on a bank loan", "Last year's final dividend, paid this year", "Dividends on redeemable preference shares"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Transfers between reserves and dividends on equity shares change equity balances. Interest and redeemable preference dividends are finance costs, already inside profit.",
+      rev: []
+    },
+    {
+      id: "d10h-07", o: "d10h", type: "num", marks: 2, diff: 3,
+      stem: "What is the closing balance in the retained earnings column of Camborne Co's statement of changes in equity? Give your answer to the nearest $.",
+      table: { caption: "Camborne Co: retained earnings in the year", head: ["Item", "$"], rows: [["Balance at the start", "300,000"], ["Profit for the year", "72,000"], ["Dividends paid", "30,000"], ["Transfer from revaluation surplus (excess depreciation)", "5,000"], ["Bonus issue made from retained earnings", "40,000"]] },
+      answer: { value: 307000, dp: 0, unit: "$" },
+      steps: [
+        "Start: $300,000; add profit: $372,000.",
+        "Deduct dividends: $372,000 - $30,000 = $342,000.",
+        "Add the transfer from the revaluation surplus: $347,000.",
+        "Deduct the bonus issue: $347,000 - $40,000 = $307,000."
+      ],
+      why: "Retained earnings rise with profit and transfers in, and fall with dividends and any bonus issue paid up from them.",
+      rev: []
+    },
+    {
+      id: "d10h-08", o: "d10h", type: "mc", marks: 2, diff: 1,
+      stem: "For each part of equity, the statement of changes in equity shows the ________ balance, the changes during the year and the ________ balance. Which words correctly complete this sentence?",
+      options: ["nominal; market", "authorised; issued", "cash; accrued", "opening; closing"],
+      answer: 3,
+      wrong: { 0: "Nominal and market describe share values, not balances in the statement.", 1: "These describe share capital, not the reconciliation the statement makes.", 2: "The statement is not a cash or accruals reconciliation." },
+      why: "The statement reconciles each component of equity from its balance at the start of the year to its balance at the end.",
+      rev: []
+    },
+    {
+      id: "d10h-09", o: "d10h", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these two statements. 1: Profit for the year appears in the statement of changes in equity as part of total comprehensive income. 2: A rights issue at a price above nominal value increases both the share capital and the share premium columns. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also true: nominal value goes to share capital and the excess to share premium.", 1: "Statement 1 is also true: profit is carried into the retained earnings column.", 3: "Both statements are true." },
+      why: "Profit enters equity through total comprehensive income; a rights issue above nominal value credits both share capital and share premium.",
+      rev: []
+    },
+    {
+      id: "d10h-10", o: "d10h", type: "num", marks: 2, diff: 3,
+      stem: "Hayle Co has 2,000,000 ordinary shares of $0.25 and share premium of $120,000 at the start of the year. It makes a 1 for 4 rights issue at $0.60, fully taken up, and later a 1 for 10 bonus issue from share premium. What is the closing balance in the share premium column? Give your answer to the nearest $.",
+      answer: { value: 232500, dp: 0, unit: "$" },
+      steps: [
+        "Rights: 2,000,000 ÷ 4 = 500,000 shares; premium 500,000 x ($0.60 - $0.25) = $175,000.",
+        "Shares after the rights issue: 2,500,000.",
+        "Bonus: 2,500,000 ÷ 10 = 250,000 shares x $0.25 = $62,500 out of share premium.",
+        "Closing share premium = $120,000 + $175,000 - $62,500 = $232,500."
+      ],
+      why: "The share premium column rises with the premium on a rights issue and falls by the nominal value of bonus shares paid up from it.",
+      rev: []
+    },
+    {
+      id: "d10h-11", o: "d10h", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following will NOT change a company's total equity?",
+      options: ["A bonus issue", "A rights issue", "Dividends paid", "A revaluation gain on land"],
+      answer: 0,
+      wrong: { 1: "A rights issue brings in cash and increases equity.", 2: "Dividends paid reduce retained earnings and total equity.", 3: "A revaluation gain increases the revaluation surplus and total equity." },
+      why: "A bonus issue moves an amount from a reserve to share capital; the total stays the same.",
+      rev: []
+    },
+    {
+      id: "d10h-12", o: "d10h", type: "mc", marks: 2, diff: 2,
+      stem: "Tomasz Kowal prepares the statement of changes in equity of Newlyn Co. He shows $200,000 of loan notes issued in the year as an increase in share capital. What is the effect of the error?",
+      options: [
+        "There is no effect on the totals",
+        "Equity is overstated and non-current liabilities are understated by $200,000",
+        "Equity is understated by $200,000",
+        "Current liabilities are overstated by $200,000"
+      ],
+      answer: 1,
+      wrong: { 0: "Total assets are right, but $200,000 sits in equity instead of liabilities.", 2: "Equity includes an extra $200,000 that does not belong there, so it is overstated.", 3: "Current liabilities are not affected; the loan notes belong in non-current liabilities." },
+      why: "Loan notes are a liability, not share capital. Showing them in equity overstates equity and leaves non-current liabilities $200,000 too low.",
+      rev: []
+    },
+    {
+      id: "d10h-13", o: "d10h", type: "mc", marks: 2, diff: 2,
+      stem: "The extract below is one line from Penryn Co's statement of changes in equity. Which transaction does it show?",
+      table: { caption: "Penryn Co: one line of the statement of changes in equity", head: ["Column", "$"], rows: [["Share capital", "100,000"], ["Share premium", "200,000"], ["Retained earnings", "0"], ["Total", "300,000"]] },
+      options: [
+        "A bonus issue of $300,000",
+        "A revaluation gain of $300,000",
+        "Profit for the year of $300,000",
+        "An issue of shares for $300,000 cash"
+      ],
+      answer: 3,
+      wrong: { 0: "A bonus issue would show a fall in a reserve and a total of nil.", 1: "A revaluation gain appears in the revaluation surplus column.", 2: "Profit is added in the retained earnings column." },
+      why: "Share capital (nominal value) and share premium (the excess) both rise and total equity rises by $300,000: shares issued for cash.",
+      rev: []
+    },
+    {
+      id: "d10h-14", o: "d10h", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following make up total comprehensive income for the year in the statement of changes in equity?",
+      options: [
+        "Profit for the year",
+        "Dividends paid",
+        "Shares issued for cash",
+        "Transfer to the general reserve",
+        "Gain on revaluing land"
+      ],
+      answer: [0, 4],
+      wrong: { 1: "Dividends are transactions with owners, shown separately.", 2: "A share issue is a transaction with owners, not income.", 3: "A transfer between reserves is not income: the total stays the same." },
+      why: "Total comprehensive income is profit for the year plus other comprehensive income, such as revaluation gains.",
+      rev: []
+    },
+    {
+      id: "d10h-15", o: "d10h", type: "num", marks: 2, diff: 2,
+      stem: "Bugle Co's retained earnings rose from $150,000 to $182,000 in the year. Profit for the year was $58,000 and the only other movement was dividends paid. What dividends were paid? Give your answer to the nearest $.",
+      answer: { value: 26000, dp: 0, unit: "$" },
+      steps: [
+        "Opening + profit - dividends = closing.",
+        "$150,000 + $58,000 - dividends = $182,000.",
+        "Dividends = $208,000 - $182,000 = $26,000."
+      ],
+      why: "The retained earnings column reconciles opening and closing balances, so the one missing movement can be found from the others.",
+      rev: []
+    }
+  ],
+  mtq: []
+};

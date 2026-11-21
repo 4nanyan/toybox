@@ -275,7 +275,7 @@
         { h: "Why reconcile", t: "It is **outside evidence** of the payable. Comparing it with the supplier's account in the payables ledger finds **errors** before payment and supports the year-end payables figure." },
         { h: "Timing differences", t: "Items recorded by one side but not yet by the other at the statement date: a **payment in transit** or **goods and invoice in transit**. They clear by themselves and need **no correction**." },
         { h: "Errors to correct", t: "Mistakes in the **business's own ledger** (an invoice posted twice, a wrong amount, a supplier credit note held but not recorded) are corrected there first." },
-        { h: "Which way", t: "Payment in transit: the **statement is higher**. Supplier's invoice not yet received: **statement higher**. Credit note the supplier has not yet issued for returned goods: **statement higher**." },
+        { h: "Which way", t: "Payment in transit: the **statement is higher**. Supplier's invoice not yet received: **statement higher**. Goods returned and recorded by the business, not yet credited by the supplier: **statement higher**." },
         { h: "Supplier's errors", t: "If the statement is wrong (an invoice for goods never delivered), the business **does not change its ledger**: it asks the supplier for a **credit note** or correction." },
         { h: "Statements you send", t: "A business sends its own customers statements too; to each customer that is a supplier statement to reconcile with its payables ledger." }
       ],
@@ -326,7 +326,7 @@
       cols: ["Receivable", "Payable", "Neither"],
       answer: [0, 1, 2, 1],
       why: "What customers owe is a receivable; what the business owes a supplier or the tax authority is a payable. Cloth held is inventory, an asset but not a receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-02", o: "d8a", type: "mc", marks: 2, diff: 2,
@@ -335,7 +335,7 @@
       answer: 1,
       wrong: { 0: "Trade receivables arise from the dairy's normal sales of goods; selling a van is not its trade.", 2: "The dealer owes Fairholm, so this is an asset, not an amount Fairholm owes.", 3: "Disposal proceeds are not revenue from the business's trade; the amount owed is an asset." },
       why: "An amount owed to the business from outside its normal sales, such as proceeds of a non-current asset sold on credit, is an other receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-03", o: "d8a", type: "mr", marks: 2, diff: 1,
@@ -344,7 +344,7 @@
       answer: [0, 2],
       wrong: { 1: "Cash is an asset held by the business, not an amount it owes.", 3: "A customer's debt is owed to Marlow: a receivable.", 4: "Rent paid in advance is a prepayment, an asset." },
       why: "Payables are amounts the business owes: the unpaid stationery supplier and the sales tax due to the authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-04", o: "d8a", type: "mc", marks: 2, diff: 1,
@@ -353,7 +353,7 @@
       answer: 2,
       wrong: { 0: "Non-current assets are held for use over more than a year; trade debts are collected within months.", 1: "Receivables are owed to the business: an asset, not a liability.", 3: "Equity is the owners' interest, not an amount owed by customers." },
       why: "Trade receivables are assets expected to be collected within twelve months, so they are current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-05", o: "d8a", type: "mc", marks: 2, diff: 1,
@@ -362,7 +362,7 @@
       answer: 1,
       wrong: { 0: "Selling on credit creates a receivable, not a payable.", 2: "Paying in advance creates an asset (a prepayment), not an amount owed.", 3: "A bank loan is a liability, but it is a loan, not a trade payable." },
       why: "A trade payable is an amount owed to a supplier for goods or services bought on credit for the business's trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-06", o: "d8a", type: "num", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
         "Castle Nurseries is a supplier (a trade payable) and the employee loan is an other receivable, so both are left out."
       ],
       why: "Only customers' balances from the trade are trade receivables. Amounts owed to suppliers are payables, and an employee loan is an other receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-07", o: "d8a", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       answer: 2,
       wrong: { 0: "Sales tax has been deducted from the price instead of added to it.", 1: "Sales tax has been left out: the customer owes the whole invoice, tax included.", 3: "This is only the sales tax, which Orrin owes the tax authority." },
       why: "The receivable is the gross invoice: $2,000 + 20% sales tax of $400 = $2,400. Sales are $2,000 and $400 is a payable to the tax authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-08", o: "d8a", type: "match", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Receivables are amounts owed to the business, assets. Payables are amounts it owes, including sales tax due. Once an invoice is paid in full nothing is owed, so it is no longer a payable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-09", o: "d8a", type: "mc", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       answer: 2,
       wrong: { 0: "The insurer owes Penrose the agreed claim, so it is an other receivable.", 1: "The employee owes Penrose the loan: an other receivable.", 3: "The patient owes Penrose for goods supplied: a trade receivable." },
       why: "Rent owed to the landlord is an amount Penrose must pay, a payable. The other three are amounts owed to Penrose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-10", o: "d8a", type: "mc", marks: 2, diff: 1,
@@ -411,7 +411,7 @@
       answer: 1,
       wrong: { 0: "This reverses the two: the buyer owes the money, the seller is owed it.", 2: "Lark is owed the money, so for Lark it is an asset, not a liability.", 3: "Kestrel owes the money, so for Kestrel it is a liability." },
       why: "One credit sale gives the buyer a payable and the seller a receivable: Kestrel owes Lark.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-11", o: "d8a", type: "mc", marks: 2, diff: 2,
@@ -420,16 +420,16 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: amounts owed to suppliers are payables.", 2: "Statement 2 is false: receivables are amounts owed to the business, not by it.", 3: "Statement 1 is true: trade payables are normally settled within a year." },
       why: "Trade payables are normally due within a year, so they are current liabilities. Amounts owed to suppliers are payables, never receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-12", o: "d8a", type: "match", marks: 2, diff: 2,
       stem: "Selby Hardware is a retailer. How should each of these year-end balances be classified?",
-      rows: ["Invoice sent to a builder for tools sold on credit", "Shop shelving bought on credit for the store", "Paint for resale bought on credit", "Proceeds due from selling an old forklift"],
+      rows: ["Invoice sent to a builder for tools sold on credit", "Sales tax charged to customers and due to the tax authority", "Paint for resale bought on credit", "Proceeds due from selling an old forklift"],
       cols: ["Trade receivable", "Other receivable", "Trade payable", "Other payable"],
       answer: [0, 3, 2, 1],
-      why: "Selling tools is Selby's trade (trade receivable) and buying paint for resale its trade purchases (trade payable). Shelving for use is a non-current asset bought on credit (other payable); the forklift's proceeds are an other receivable.",
-      rev: []
+      why: "Selling tools is Selby's trade (trade receivable) and buying paint for resale its trade purchases (trade payable). Sales tax due to the tax authority is owed outside Selby's trade purchases (other payable); the forklift's proceeds are an other receivable.",
+      rev: ['fact']
     },
     {
       id: "d8a-13", o: "d8a", type: "mc", marks: 2, diff: 1,
@@ -438,7 +438,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: cash rises (debit) and the debt falls (credit).", 1: "The sale was recorded when the goods were sold on credit; crediting sales again counts it twice.", 3: "This records a payment to a supplier, not a receipt from a customer." },
       why: "The receipt increases the bank balance (debit) and clears what the customer owed (credit receivables).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-14", o: "d8a", type: "mc", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
       answer: 2,
       wrong: { 0: "A credit purchase increases trade payables.", 1: "A receipt from a customer reduces receivables, not payables.", 3: "A credit sale increases receivables." },
       why: "Paying a supplier settles an amount owed, so trade payables fall (Dr Payables, Cr Bank).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-15", o: "d8a", type: "mr", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: [0, 2],
       wrong: { 1: "An overdraft is owed to the bank, a liability.", 3: "Quarry Lane owes the cleaning firm: a payable.", 4: "Capital is the owner's interest in the business, not an amount owed to it." },
       why: "The client owes billed fees (a trade receivable) and the tax authority owes the refund (an other receivable); both are amounts owed to the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d8b: credit, credit limits and aged receivables
@@ -467,7 +467,7 @@
       answer: [0, 3],
       wrong: { 1: "Credit delays cash: it arrives after the credit period, not sooner.", 2: "Non-payment is a cost of credit, not a benefit.", 4: "Credit adds work: invoicing, monitoring and chasing debts." },
       why: "Credit attracts customers who would otherwise buy elsewhere and keeps the business in line with competitors that offer it, so sales can rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-02", o: "d8b", type: "mr", marks: 2, diff: 1,
@@ -476,7 +476,7 @@
       answer: [1, 2],
       wrong: { 0: "Higher sales are a benefit of credit, not a cost.", 3: "Paying at the time of sale is a cash sale, which carries no credit risk." },
       why: "Credit delays cash, which may have to be financed by borrowing, and some customers may never pay, giving irrecoverable debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-03", o: "d8b", type: "mc", marks: 2, diff: 1,
@@ -485,7 +485,7 @@
       answer: 3,
       wrong: { 0: "That is the credit period, not the limit.", 1: "The limit applies to the whole balance owed, not to one invoice.", 2: "That is a settlement discount, an incentive to pay early." },
       why: "A credit limit caps the total a customer may owe at any one time; orders that would take the balance above it are held.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-04", o: "d8b", type: "num", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
         "Excess over the limit: $13,250 - $12,000 = $1,250."
       ],
       why: "The credit limit applies to the whole balance owed, so the new order is added to the existing balance and compared with the limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-05", o: "d8b", type: "mc", marks: 2, diff: 1,
@@ -505,7 +505,7 @@
       answer: 0,
       wrong: { 1: "Limits and sales may be shown alongside, but the analysis is about the age of balances.", 2: "Amounts owed to suppliers are payables; the analysis covers receivables.", 3: "Ranking by size ignores age, which is the point of the analysis." },
       why: "An aged receivables analysis splits each balance into age bands, such as 0-30 or over 90 days, to show which debts are overdue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-06", o: "d8b", type: "mc", marks: 2, diff: 1,
@@ -514,7 +514,7 @@
       answer: 1,
       wrong: { 0: "The credit limit is a maximum balance in $, not a time.", 2: "An aged analysis is a report of balances by age.", 3: "A settlement discount is a price reduction for paying early." },
       why: "The credit period, such as 30 days, is the time allowed before payment falls due.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-07", o: "d8b", type: "num", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
         "Total: $1,300 + $1,450 = $2,750."
       ],
       why: "An aged analysis is read by its bands: balances older than 60 days are the 61-90 and over 90 day columns added together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-08", o: "d8b", type: "mc", marks: 2, diff: 2,
@@ -537,8 +537,8 @@
       options: ["Arden Ltd", "Birk & Co", "Cairn plc", "Dee Studio"],
       answer: 1,
       wrong: { 0: "Arden has the largest balance, but all of it is within the 30-day credit period.", 2: "Part of Cairn's balance is a little late, but none is over 60 days.", 3: "Dee's balance is a little overdue and small, with nothing over 60 days." },
-      why: "The older a debt, the less likely it is to be paid. Birk owes $2,500 that is more than 60 days old, twice the credit period, the oldest debt in the list.",
-      rev: []
+      why: "The older a debt, the less likely it is to be paid. Birk owes $2,500 that is more than 60 days old, over twice the credit period, the oldest debt in the list.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-09", o: "d8b", type: "match", marks: 2, diff: 1,
@@ -547,7 +547,7 @@
       cols: ["Before credit is first given", "Once a debt is overdue"],
       answer: [0, 1, 0, 1],
       why: "References and agency reports test creditworthiness before credit is granted. Reminders and stopping supplies are used to collect debts that are already late.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-10", o: "d8b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 2,
       wrong: { 0: "The size of an order says nothing about the customer's ability to pay.", 1: "Refusing outright may lose a good customer; creditworthiness should be checked first.", 3: "A year of unchecked credit risks a large irrecoverable debt." },
       why: "Creditworthiness is checked before credit is given, through trade and bank references and a credit agency report, and the limit is set from the results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-11", o: "d8b", type: "match", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Old balances in an aged analysis signal doubtful debts, and trade references come from other suppliers. The limit is a maximum balance, not a period, and longer credit increases receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-12", o: "d8b", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: a cash sale leaves no balance owed.", 1: "Statement 1 is also true: cash arrives only after the credit period.", 3: "Both statements are true." },
       why: "Credit delays cash until the customer pays. With cash sales no customer owes anything, so no customer debt can become irrecoverable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-13", o: "d8b", type: "mc", marks: 2, diff: 2,
@@ -584,7 +584,7 @@
       answer: 3,
       wrong: { 0: "This adds the overdue bands (31-60 and over 60 days) instead of the current one.", 1: "This is the whole balance, overdue amounts included.", 2: "This also counts the 31-60 day band, which is past the 30-day credit period." },
       why: "With 30 days' credit, only the 0-30 day band is within the credit period: $3,600 + $2,250 + $0 = $5,850.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-14", o: "d8b", type: "mc", marks: 2, diff: 1,
@@ -593,7 +593,7 @@
       answer: 3,
       wrong: { 0: "Checking customers first keeps credit away from poor payers.", 1: "Limits cap how much any one customer can fail to pay.", 2: "Prompt chasing collects debts before customers get into difficulty." },
       why: "Longer credit leaves debts outstanding for longer and raises the balance at risk, so it does nothing to reduce irrecoverable debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8b-15", o: "d8b", type: "mc", marks: 2, diff: 2,
@@ -602,7 +602,7 @@
       answer: 1,
       wrong: { 0: "Accepting would take Mercer to $7,600, over its limit, while part of its debt is overdue.", 2: "An overdue debt is chased; it is written off only when it is not expected to be recovered.", 3: "A limit is changed only by a formal review, not raised to fit an order." },
       why: "The order would take the balance to $7,600, above the $7,000 limit, so it is held until Mercer pays the overdue amount or the limit is formally reviewed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d8c: irrecoverable debts written off and recovered
@@ -613,7 +613,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this increases receivables and reduces the expense.", 2: "The sale did happen; the loss is an expense, not a reduction of sales revenue.", 3: "No cash is paid when a debt is written off; it is the receivable that is removed." },
       why: "Writing off charges the loss to profit or loss (Dr Irrecoverable debts expense) and removes the asset (Cr Receivables).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-02", o: "d8c", type: "match", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "The debt is reinstated (Dr Receivables, Cr Irrecoverable debts expense) and the cash recorded (Dr Bank, Cr Receivables). Receivables net to nil, leaving Dr Bank, Cr Irrecoverable debts expense; sales are untouched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-03", o: "d8c", type: "num", marks: 2, diff: 1,
@@ -633,7 +633,7 @@
         "Receivables: $48,300 - $1,900 = $46,400."
       ],
       why: "Writing off credits receivables, so the debts are removed from the asset before it is reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-04", o: "d8c", type: "mc", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       answer: 3,
       wrong: { 0: "The recovery has been added to the expense instead of deducted from it.", 1: "The $300 recovery has been ignored; it reduces the expense.", 2: "This is only the recovery, without the write-offs." },
       why: "Write-offs are charged and the recovery credited to the same expense account: $1,900 - $300 = $1,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-05", o: "d8c", type: "mc", marks: 2, diff: 1,
@@ -651,7 +651,7 @@
       answer: 0,
       wrong: { 1: "Receivables, an asset, fall, so net assets fall too.", 2: "The write-off is an expense, so profit falls.", 3: "No cash moves when a debt is written off." },
       why: "Dr Irrecoverable debts expense cuts profit by $500 and Cr Receivables cuts assets, and so net assets, by $500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-06", o: "d8c", type: "mc", marks: 2, diff: 1,
@@ -660,7 +660,7 @@
       answer: 3,
       wrong: { 0: "A late debt is chased; being overdue alone does not make it irrecoverable.", 1: "A request for time suggests delay, not that the debt will never be paid.", 2: "Doubtful debts covered by the allowance are still expected to be pursued; they are not written off." },
       why: "A debt is written off when the business no longer reasonably expects to collect it, for example because the customer is bankrupt or cannot be traced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-07", o: "d8c", type: "match", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A write-off removes a receivable (a current asset) but moves no cash. A later recovery is credited to the irrecoverable debts expense in the year the cash arrives, not to sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-08", o: "d8c", type: "num", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
         "The $410 recovery was reinstated and paid within the year, so it has no effect on the closing receivables."
       ],
       why: "Only the new write-off reduces receivables. A recovered debt is reinstated and cleared by the cash received, so it leaves receivables unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-09", o: "d8c", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: 1,
       wrong: { 0: "The sale was recorded when it was made; this is the recovery of a loss, not a new sale.", 2: "The cash arrives this year, so it is recorded this year; earlier statements are not reopened.", 3: "The allowance covers doubtful debts still owed; this debt was already written off." },
       why: "The debt is reinstated with a credit to the irrecoverable debts expense and then cleared by the cash, so the recovery reduces this year's expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-10", o: "d8c", type: "mc", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       answer: 2,
       wrong: { 0: "This is the amount received, which is recorded as a receipt, not written off.", 1: "The $600 received reduces the debt; only the rest is lost.", 3: "The payment has been added to the debt instead of deducted." },
       why: "The cash received clears $600 of the debt (Dr Bank, Cr Receivables); the unpaid $2,000 - $600 = $1,400 is written off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-11", o: "d8c", type: "num", marks: 2, diff: 2,
@@ -710,7 +710,7 @@
         "Less the recovery credited to the expense: $2,220 - $240 = $1,980."
       ],
       why: "Write-offs are debited to the irrecoverable debts expense, and a recovery of a debt written off earlier is credited to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-12", o: "d8c", type: "mc", marks: 2, diff: 1,
@@ -719,7 +719,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 false: no cash moves.", 2: "Statement 2 is false: the write-off is a book entry with no payment.", 3: "Statement 1 is true: receivables, a current asset, fall." },
       why: "Dr Irrecoverable debts expense, Cr Receivables reduces receivables, a current asset; the bank account is not touched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-13", o: "d8c", type: "mc", marks: 2, diff: 3,
@@ -728,7 +728,7 @@
       answer: 2,
       wrong: { 0: "Reversing the sides doubles the error: the $300 expense is missing and $300 has been credited instead.", 1: "The expense has been reduced, not increased, so profit is too high, not too low.", 3: "The expense account was used, so profit is affected." },
       why: "The expense should be debited $300 but was credited $300, a $600 swing, so the expense is $600 too low and profit $600 too high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-14", o: "d8c", type: "mr", marks: 2, diff: 2,
@@ -737,7 +737,7 @@
       answer: [0, 2],
       wrong: { 1: "The recovery is recorded in the year the cash is received; earlier statements are not changed.", 3: "No new sale has been made; the credit goes to the irrecoverable debts expense." },
       why: "Reinstating (Dr Receivables, Cr Irrecoverable debts expense) then recording the receipt (Dr Bank, Cr Receivables) nets to Dr Bank, Cr Irrecoverable debts expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8c-15", o: "d8c", type: "mc", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       answer: 3,
       wrong: { 0: "The size is right but the side is wrong: debits exceed credits, so it is a debit balance (an expense).", 1: "The recovery has been added to the write-offs instead of deducted.", 2: "The recovery on the credit side has been left out." },
       why: "Debits $1,560 + $420 = $1,980 less the credit of $350 leaves a debit balance of $1,630, the expense charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d8d: allowance for receivables
@@ -760,7 +760,7 @@
         "Increase: $3,000 - $2,200 = $800, charged to the irrecoverable debts expense."
       ],
       why: "Only the movement in the allowance, closing less opening, goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-02", o: "d8d", type: "mc", marks: 2, diff: 2,
@@ -769,7 +769,7 @@
       answer: 1,
       wrong: { 0: "The $2,500 debt has not been written off: $84,500 less 4% of $84,500.", 2: "The allowance has not been deducted from receivables.", 3: "The allowance has been worked out on the balance before the write-off ($3,380)." },
       why: "Write off first: $84,500 - $2,500 = $82,000. Allowance $82,000 x 4% = $3,280. Net receivables $82,000 - $3,280 = $78,720.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-03", o: "d8d", type: "mc", marks: 2, diff: 1,
@@ -778,7 +778,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: this records a decrease in the allowance.", 1: "This writes off a debt; an allowance is kept in its own account and receivables are untouched.", 3: "Receivables are not increased; the allowance is set against them." },
       why: "An increase in the allowance is an extra expense (debit) and a larger credit balance on the allowance account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-04", o: "d8d", type: "match", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "A decrease reduces the allowance's credit balance (debit it) and is credited to the irrecoverable debts expense, raising profit. Receivables and cash do not change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-05", o: "d8d", type: "num", marks: 2, diff: 3,
@@ -799,7 +799,7 @@
         "Total expense: $1,800 write-offs - $900 = $900."
       ],
       why: "The expense account takes the write-offs and the movement in the allowance; a fall in the allowance is credited, reducing the expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-06", o: "d8d", type: "mc", marks: 2, diff: 1,
@@ -808,7 +808,7 @@
       answer: 0,
       wrong: { 1: "The allowance is not owed to anyone; it reduces the value of an asset.", 2: "It is not a liability of any kind.", 3: "Adding it would overstate what customers are expected to pay." },
       why: "The allowance reduces receivables to the amount expected to be collected, so receivables are shown net of it in current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-07", o: "d8d", type: "mc", marks: 2, diff: 1,
@@ -817,7 +817,7 @@
       answer: 2,
       wrong: { 0: "Charging the whole closing balance would count again the part charged in earlier years.", 1: "The opening balance was charged in earlier years.", 3: "Adding the balances has no meaning; only the change belongs to this year." },
       why: "The opening allowance was charged in earlier years, so only this year's increase or decrease goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-08", o: "d8d", type: "num", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
         "Closing allowance: $37,000 x 3% = $1,110."
       ],
       why: "The allowance is worked out on receivables after irrecoverable debts are written off, as the written-off debt is no longer owed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-09", o: "d8d", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 2,
       wrong: { 0: "The direction is wrong: the allowance falls, so the expense falls.", 1: "The closing balance has been charged instead of the movement.", 3: "The opening balance has been reversed without setting up the closing one." },
       why: "The allowance falls by $4,000 - $3,250 = $750: Dr Allowance, Cr Irrecoverable debts expense, so the expense falls by $750.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-10", o: "d8d", type: "match", marks: 2, diff: 2,
@@ -846,7 +846,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The allowance is a credit set against receivables, and a decrease is credited to the expense, raising profit. It is worked out after write-offs, and it is only an estimate: customers still owe the full amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-11", o: "d8d", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the allowance carries a credit balance; statement 1 is true.", 2: "Statement 2 is false: the allowance reduces an asset, so it has a credit balance.", 3: "Statement 1 is true: debts written off are no longer in receivables." },
       why: "Debts are written off first and the allowance taken on what remains. The allowance is credited when set up, so it has a credit balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-12", o: "d8d", type: "num", marks: 2, diff: 2,
@@ -868,7 +868,7 @@
         "Increase charged in year 2: $2,300 - $2,000 = $300."
       ],
       why: "Each year profit or loss takes only the change in the allowance; the year 1 allowance was charged in year 1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-13", o: "d8d", type: "mc", marks: 2, diff: 3,
@@ -877,7 +877,7 @@
       answer: 3,
       wrong: { 0: "The allowance has been taken on $25,600, before the $600 was written off.", 1: "The whole closing allowance ($625) has been charged instead of the movement.", 2: "The $600 write-off has been left out of the expense." },
       why: "Write off $600, leaving $25,000. Closing allowance $25,000 x 2.5% = $625, an increase of $105. Expense $600 + $105 = $705.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-14", o: "d8d", type: "mr", marks: 2, diff: 1,
@@ -886,7 +886,7 @@
       answer: [0, 1],
       wrong: { 2: "A decrease in the allowance is credited to the expense, reducing it.", 3: "A recovery is credited to the expense, reducing it.", 4: "A customer paying reduces receivables and does not touch the expense." },
       why: "Write-offs and increases in the allowance are both debited to the irrecoverable debts expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8d-15", o: "d8d", type: "mc", marks: 2, diff: 1,
@@ -895,7 +895,7 @@
       answer: 3,
       wrong: { 0: "A fall in the allowance is credited to the expense; it is an increase that reduces profit.", 1: "The movement in the allowance goes through the irrecoverable debts expense, so profit changes.", 2: "The allowance is not a liability, and its movement is taken to profit or loss." },
       why: "A decrease in the allowance is debited to the allowance and credited to the irrecoverable debts expense, so the expense falls and profit rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d8e: contras
@@ -906,7 +906,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: this would increase both balances.", 1: "No cash is paid for the set-off part; that is what the contra avoids.", 2: "The sales and purchases were recorded when they happened; the contra settles balances." },
       why: "A contra reduces both what Wold owes Vernon (Cr Receivables) and what Vernon owes Wold (Dr Payables).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-02", o: "d8e", type: "num", marks: 2, diff: 1,
@@ -917,7 +917,7 @@
         "Smaller balance: $1,850 (what Quill owes Yarrow)."
       ],
       why: "Setting off more than the smaller balance would turn that balance the other way, so the contra is the smaller of the two.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-03", o: "d8e", type: "mc", marks: 2, diff: 2,
@@ -926,7 +926,7 @@
       answer: 1,
       wrong: { 0: "The size is right but the side is wrong: Yarrow owed the larger amount, so Yarrow still owes Quill.", 2: "The two balances have been added instead of set off.", 3: "This ignores the contra altogether." },
       why: "$1,850 is set off, clearing Quill's debt and leaving Yarrow owing $2,300 - $1,850 = $450, a payable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-04", o: "d8e", type: "match", marks: 2, diff: 1,
@@ -935,7 +935,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2, 2],
       why: "A contra is Dr Payables control, Cr Receivables control. No money moves and no income is earned, so bank and sales are untouched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-05", o: "d8e", type: "mc", marks: 2, diff: 1,
@@ -944,7 +944,7 @@
       answer: 1,
       wrong: { 0: "That is an irrecoverable debt write-off.", 2: "A credit note for returns is a purchase return, recorded through the purchase returns day book.", 3: "An overpayment leaves a credit on the customer's account; nothing is set off." },
       why: "A contra sets a receivable off against a payable of the same party, by agreement, so only the difference is paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-06", o: "d8e", type: "mc", marks: 2, diff: 2,
@@ -953,7 +953,7 @@
       answer: 0,
       wrong: { 1: "Payables fall by the same amount, so net assets do not change.", 2: "Receivables fall by the same amount, so net assets do not change.", 3: "A contra reduces both balances; it never increases them." },
       why: "Dr Payables, Cr Receivables reduces a liability and an asset by the same amount, leaving net assets and profit unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-07", o: "d8e", type: "match", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A contra cancels an asset against a liability, so profit is unchanged and both balances fall. It needs the other party's agreement and cannot exceed the smaller balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-08", o: "d8e", type: "num", marks: 2, diff: 2,
@@ -973,7 +973,7 @@
         "Each contra is credited to receivables control: $41,200 - $1,860 = $39,340."
       ],
       why: "A contra is credited to the receivables control account, reducing what customers owe.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-09", o: "d8e", type: "mc", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: no day book covers a contra, so the journal is used.", 1: "Statement 1 is also true: both personal accounts of the party change.", 3: "Both statements are true." },
       why: "The contra changes both personal accounts of the party (credit its receivables account, debit its payables account), and its book of prime entry is the journal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-10", o: "d8e", type: "mc", marks: 2, diff: 3,
@@ -991,7 +991,7 @@
       answer: 3,
       wrong: { 0: "Each balance was increased by $500 instead of reduced by $500: a $1,000 difference.", 1: "The balances were increased, so they are too high, not too low.", 2: "Both control accounts were posted on the wrong side, so both are wrong." },
       why: "Each control account should have fallen by $500 but rose by $500, so receivables and payables are each overstated by $1,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-11", o: "d8e", type: "mc", marks: 2, diff: 1,
@@ -1000,7 +1000,7 @@
       answer: 1,
       wrong: { 0: "This ignores the contra: $640 of the payable is settled by set-off.", 2: "This is the amount set off, not what is left to pay.", 3: "The balances have been added instead of set off." },
       why: "The contra is the smaller balance, $640, so Hamid pays the difference: $1,020 - $640 = $380.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-12", o: "d8e", type: "mc", marks: 2, diff: 2,
@@ -1010,7 +1010,7 @@
       answer: 1,
       wrong: { 0: "Purchases and payments are on the wrong sides: purchases increase payables and payments reduce them.", 2: "The contra has been added to payables instead of deducted.", 3: "The contra has been left out." },
       why: "Payables rise with purchases and fall with payments and contras: $18,750 + $6,400 - $7,100 - $920 = $17,130, a credit balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-13", o: "d8e", type: "mc", marks: 2, diff: 1,
@@ -1019,7 +1019,7 @@
       answer: 2,
       wrong: { 0: "A contra settles balances; it does not change profit.", 1: "A debt that will not be paid is written off, not set off.", 3: "Credit limits are set by credit control, not by a contra." },
       why: "Setting off the balances means only the difference is paid, saving two payments for the same amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-14", o: "d8e", type: "mr", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: [0, 1],
       wrong: { 2: "Debiting the receivables account would increase what Garth owes.", 3: "Crediting the payables account would increase what Fulton owes." },
       why: "Both balances fall: Garth's receivables account (a debit balance) is credited and its payables account (a credit balance) is debited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8e-15", o: "d8e", type: "mc", marks: 2, diff: 2,
@@ -1037,7 +1037,7 @@
       answer: 2,
       wrong: { 0: "This is the larger balance; setting it off would leave a debit on Hexham's payable to Vane.", 1: "This is the difference left after the contra, not the contra itself.", 3: "The two balances have been added." },
       why: "A contra can be no more than the smaller balance, here $2,180, which clears the payable and leaves Vane owing $770.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d8f: supplier statements and their reconciliation
@@ -1048,7 +1048,7 @@
       answer: 0,
       wrong: { 1: "That is the business's own record; the statement comes from the supplier.", 2: "An invoice covers one sale; the statement summarises the account.", 3: "A list of all balances is drawn from the payables ledger, not sent by a supplier." },
       why: "A supplier statement is the supplier's own summary of the account, sent to the customer, showing the balance it believes is owed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-02", o: "d8f", type: "mc", marks: 2, diff: 1,
@@ -1057,7 +1057,7 @@
       answer: 3,
       wrong: { 0: "The reconciliation checks balances; choosing suppliers is a buying decision.", 1: "There is no allowance for payables; an allowance applies to receivables.", 2: "Credit limits are set by the supplier for its customers, not by the customer." },
       why: "The statement is outside evidence of the payable; reconciling it finds errors on either side and confirms what is owed before payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-03", o: "d8f", type: "num", marks: 2, diff: 2,
@@ -1069,7 +1069,7 @@
         "Ledger balance: $8,420 - $1,500 - $640 = $6,280."
       ],
       why: "Each timing difference is an item one side has recorded and the other not yet; both items here make the supplier's statement higher than the ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-04", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1078,7 +1078,7 @@
       answer: 2,
       wrong: { 0: "A credit note only the supplier has recorded makes the statement lower, not higher.", 1: "A double posting makes Dowling's ledger higher, not the statement.", 3: "An invoice only Dowling still records makes the ledger higher." },
       why: "Dowling has deducted the payment in its ledger, but the supplier has not yet received it, so the statement still shows the higher balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-05", o: "d8f", type: "match", marks: 2, diff: 2,
@@ -1087,7 +1087,7 @@
       cols: ["Statement higher", "Ledger higher"],
       answer: [0, 1, 1, 0],
       why: "Whichever side has recorded a reduction the other has not shows the lower balance; whichever has recorded an extra charge shows the higher one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-06", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1096,7 +1096,7 @@
       answer: 0,
       wrong: { 1: "The payment has been added, but the invoice has been deducted instead of added.", 2: "The payment has been deducted instead of added.", 3: "Both items have been deducted instead of added." },
       why: "Esk has not yet recorded the payment and has recorded the invoice, so its statement is higher: $3,960 + $1,200 + $410 = $5,570.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-07", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1105,7 +1105,7 @@
       answer: 1,
       wrong: { 0: "A payment in transit is a timing difference; it clears when the supplier receives it.", 2: "Goods in transit are a timing difference; the invoice is recorded when it arrives.", 3: "This is the supplier's error: the business asks for a credit note and does not change its ledger." },
       why: "Only the business's own errors are corrected in its ledger. Posting $830 instead of $380 overstates the payable by $450.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-08", o: "d8f", type: "mc", marks: 2, diff: 1,
@@ -1114,7 +1114,7 @@
       answer: 0,
       wrong: { 1: "Posting errors are mistakes in the ledger and must be corrected.", 2: "Casting errors are adding mistakes and must be corrected.", 3: "Transposition errors swap digits and must be corrected." },
       why: "Items recorded by one party before the other are timing differences: they clear when the other side records them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-09", o: "d8f", type: "match", marks: 2, diff: 2,
@@ -1123,7 +1123,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The supplier sends the statement, and as outside evidence it supports the payables figure. Timing differences and supplier errors are not corrected in the ledger, and a payment in transit makes the statement higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-10", o: "d8f", type: "num", marks: 2, diff: 3,
@@ -1136,7 +1136,7 @@
         "Corrected balance: $7,350 + $180 - $240 = $7,290."
       ],
       why: "Only the business's own errors and omissions change its ledger; a payment in transit is a timing difference shown in the reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-11", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1145,7 +1145,7 @@
       answer: 2,
       wrong: { 0: "Both items have been added instead of deducted.", 1: "The invoice has been added instead of deducted.", 3: "The invoice in transit has been left out." },
       why: "Lister has recorded the payment and not the invoice, so its ledger is lower than the statement by both: $12,640 - $1,500 - $325 = $10,815.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-12", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1154,7 +1154,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 false.", 2: "Statement 2 is false: timing differences and supplier errors are not entered in the ledger.", 3: "Statement 1 is true: the statement comes from a third party." },
       why: "The statement is third-party evidence, but only the business's own errors are corrected; timing differences and supplier errors are not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-13", o: "d8f", type: "mc", marks: 2, diff: 2,
@@ -1163,7 +1163,7 @@
       answer: 1,
       wrong: { 0: "Recording a charge for goods never received would put a supplier's error into Ravel's books.", 2: "It is not timing: no goods are on their way, so it will never clear by itself.", 3: "Paying for goods not received is wrong; the error is corrected by the supplier first." },
       why: "The error is the supplier's, so Ravel's ledger is left unchanged and the supplier is asked to cancel the invoice with a credit note.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-14", o: "d8f", type: "mr", marks: 2, diff: 2,
@@ -1172,7 +1172,7 @@
       answer: [0, 1],
       wrong: { 2: "A payment in transit is a timing difference that clears when the supplier receives it.", 3: "Goods and an invoice in transit are a timing difference: the invoice is recorded when it arrives." },
       why: "A double posting and an unrecorded credit note the business holds are its own errors, so its ledger is corrected; items in transit are timing differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d8f-15", o: "d8f", type: "mc", marks: 2, diff: 1,
@@ -1181,7 +1181,7 @@
       answer: 2,
       wrong: { 0: "Ferncliffe is the customer's supplier, so it is in the payables ledger, not the receivables ledger.", 1: "The statement concerns purchases from Ferncliffe, not the customer's own sales.", 3: "The bank account shows payments, not the full balance owed to Ferncliffe." },
       why: "To the customer, Ferncliffe's statement is a supplier statement, so it is reconciled with Ferncliffe's account in the customer's payables ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
