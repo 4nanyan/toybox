@@ -9,9 +9,9 @@ rules in `CLAUDE.md` (section "ACCA exam prep"); what exists and what is next in
 As of 2026-11-21 (UTC):
 
 - **BT**: complete and live (116 outcomes, 1,805 questions, 64 multi-task questions; full mock).
-- **MA** live: areas A, B and C (A1-A4, B1-B4, C1(a)-C4: 63 outcomes, 957 questions), every item stamped.
-- **Next**: MA areas D, E and F. D, E and F also need multi-task
-  questions (10 marks each, see FORMAT.md's MA section); with D, E and F live the mock becomes the real exam
+- **MA** live: areas A to D (A1-D6: 87 outcomes, 1,320 questions, 12 multi-task questions), every item stamped.
+- **Next**: MA areas E and F. E and F also need multi-task
+  questions (10 marks each, see FORMAT.md's MA section); with E and F live the mock becomes the real exam
   (35 objective test questions + 3 multi-task questions) by itself.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).

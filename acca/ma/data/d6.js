@@ -660,7 +660,7 @@
       cols: ["Participative", "Imposed"],
       answer: [1, 0, 1],
       why: "A new business with managers who lack budgeting skill, and a crisis that needs quick decisions, both suit budgets set from the top. A large group with experienced managers in varied markets benefits from their local knowledge.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

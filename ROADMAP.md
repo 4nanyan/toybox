@@ -741,7 +741,16 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   figure worked again; 7 items changed (a replaced near-duplicate, flags of ambiguity or a giveaway) and solved blind
   again, all in agreement; then stamped. Under- or over-absorption asked as a number asks for its size only, as
   variances do. Tested: smoke and mock tests for MA and BT, 63 MA lessons at 390 and 320 px, MA screens at 320 and
-  390 px without sideways scroll. Not tested: a real phone, Safari/iOS. Next: area D (PIPELINE.md).
+  390 px without sideways scroll. Not tested: a real phone, Safari/iOS.
+- Area D live (2026-11-21: D1-D6, 24 outcomes, 24 lessons, 363 questions: 195 mc, 49 grids, 39 TWO-of, 80 numbers;
+  and the paper's first 12 multi-task questions, two per part, 10 marks each in five tasks). D4 was written by two
+  writers and merged. Solved blind 393 of 393 items (questions and tasks) in agreement with the keys; fact-checked
+  with every figure worked again (factors as the exam's 3-place tables); 7 items changed (two options too close, two
+  equal options, an answer on a rounding edge, wording that allowed a second answer) and solved blind again, all in
+  agreement; then stamped. With area D the mock's Section B has budgeting multi-task questions (a mini mock of 56
+  marks, one multi-task question, scored 100% with the keys). Tested: smoke and mock tests for MA and BT, 87 MA
+  lessons at 390 and 320 px, MA screens at 320 and 390 px without sideways scroll. Not tested: a real phone,
+  Safari/iOS. Next: area E (PIPELINE.md).
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
