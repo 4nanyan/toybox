@@ -953,7 +953,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: revenue is income from ordinary trading, and a gain on disposal is shown separately.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: a loss arises when net proceeds fall short of the carrying amount." },
       why: "A gain or loss on disposal is net proceeds less carrying amount, and it is shown in profit or loss apart from revenue. Proceeds below the carrying amount give a loss.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-09", o: "d4d", type: "num", marks: 2, diff: 3,

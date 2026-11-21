@@ -399,7 +399,7 @@
       answer: 3,
       wrong: { 0: "This nets closing against opening inventory; opening inventory has already been cleared to cost of sales.", 1: "Inventory is an asset: debits ($13,300) exceed credits ($6,200), so the balance is a debit.", 2: "This ignores the credit that removed opening inventory." },
       why: "Debits $13,300 less credits $6,200 leave $7,100: the closing inventory, a debit balance and current asset that opens next year.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-13", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -952,7 +952,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The method only moves cost between periods, so once all goods are sold the totals agree. Consistency forbids switching to raise profit. Cash paid is unaffected. Closing inventory is deducted in cost of sales, so a higher figure raises profit.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-09", o: "d3e", type: "mc", marks: 2, diff: 2,

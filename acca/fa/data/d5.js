@@ -324,7 +324,7 @@
       cols: ["Straight-line", "Reducing balance", "Not depreciated"],
       answer: [0, 1, 2, 1],
       why: "Straight-line fits benefits used up evenly; reducing balance fits assets that give most of their benefit early, such as vans and fast-ageing computers. Freehold land normally has an unlimited life and is not depreciated.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-05", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -835,7 +835,7 @@
         "Charge = revalued amount ÷ remaining life = $700,000 ÷ 35 = $20,000."
       ],
       why: "After a revaluation, depreciation is based on the revalued amount spread over the remaining useful life.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-02", o: "d5d", type: "num", marks: 2, diff: 2,
@@ -847,7 +847,7 @@
         "Excess depreciation = $17,500 - $12,000 = $5,500."
       ],
       why: "Excess depreciation is the charge on the revalued amount less the charge that historical cost would have given.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-03", o: "d5d", type: "match", marks: 2, diff: 1,
@@ -928,7 +928,7 @@
       answer: 3,
       wrong: { 0: "This keeps the $30,000 accumulated depreciation from before the revaluation instead of eliminating it.", 1: "This deducts only two years' charges since the revaluation instead of three.", 2: "This ignores the revaluation and uses historical cost: $240,000 - 8 x $6,000." },
       why: "Charge after revaluation = $315,000 ÷ 35 = $9,000 a year. Three years to 31 December 20X8: $315,000 - $27,000 = $288,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-10", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -942,7 +942,7 @@
       answer: 3,
       wrong: { 0: "This keeps the cost-based charge and ignores the revaluation.", 1: "The whole charge goes to profit or loss; the surplus is used only in the separate reserve transfer.", 2: "Depreciation is an expense in profit or loss, never charged straight to the surplus." },
       why: "The charge is $384,000 ÷ 32 = $12,000, all of it an expense in profit or loss: Dr Depreciation expense, Cr Accumulated depreciation.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-11", o: "d5d", type: "mr", marks: 2, diff: 2,
@@ -1001,7 +1001,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the excess depreciation transfer into retained earnings.", 2: "This deducts the transfer, but retained earnings are credited with it.", 3: "This transfers the whole $12,500 charge instead of only the $3,500 excess." },
       why: "Excess depreciation = $12,500 - $9,000 = $3,500, credited to retained earnings. $150,000 + $48,000 + $3,500 = $201,500.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // d5e: changes in useful life or residual value
@@ -1188,7 +1188,7 @@
       answer: 2,
       wrong: { 0: "This keeps the old charge and ignores the revised residual value.", 1: "Debit and credit are swapped.", 3: "This restates earlier years with the new residual value, but a change in estimate is applied prospectively only." },
       why: "Old charge = ($44,000 - $8,000) ÷ 6 = $6,000. Carrying amount at 1 January 20X7 = $44,000 - $18,000 = $26,000. Charge = ($26,000 - $2,000) ÷ 3 = $8,000: Dr Depreciation expense, Cr Accumulated depreciation.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

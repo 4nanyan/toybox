@@ -616,7 +616,7 @@
     },
     {
       id: "d6c-10", o: "d6c", type: "num", marks: 2, diff: 2,
-      stem: "Cresswell Power's year ended 31 March 20X6. Its battery project's costs are below. Every IAS 38 condition was met on 1 October 20X5. What is the total charged to profit or loss for the year for these costs? Give your answer to the nearest $.",
+      stem: "Cresswell Power's year ended 31 March 20X6. Its battery project's costs are below. Every IAS 38 condition was met on 1 October 20X5, and the battery was not yet ready for use at the year end. What is the total charged to profit or loss for the year for these costs? Give your answer to the nearest $.",
       table: { caption: "Cresswell Power: battery project, year to 31 March 20X6", head: ["Cost", "$"], rows: [["Research into battery chemistry, April to June", "33,000"], ["Development, July to September", "27,000"], ["Development, October to March", "66,000"], ["Advertising campaign for the product's launch", "8,000"]] },
       answer: { value: 68000, dp: 0, unit: "$" },
       steps: [
@@ -627,7 +627,7 @@
         "Total expense = $33,000 + $27,000 + $8,000 = $68,000."
       ],
       why: "Research, development before the conditions are met and selling costs are expensed; only qualifying development costs from 1 October are capitalised.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-11", o: "d6c", type: "mc", marks: 2, diff: 2,
