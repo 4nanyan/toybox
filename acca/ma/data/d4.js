@@ -59,7 +59,7 @@
     },
     d4b: {
       cap: "Interest and rates",
-      tldr: "Simple interest is paid on the original sum only; compound interest also earns interest on interest, and an effective rate shows the true yearly cost.",
+      tldr: "Simple interest is on the original sum only; compound interest earns interest on interest; the effective rate is the true yearly rate.",
       icon: "growth",
       points: [
         { h: "Simple interest", t: "Interest each period on the **original principal** only. Value after n periods: **V = P(1 + nr)**. $1,000 at 10% simple grows by $100 every year." },
@@ -170,7 +170,7 @@
     },
     d4d: {
       cap: "Relevant cash flows",
-      tldr: "Appraise a project on the future, extra cash it causes: leave out sunk and committed costs, depreciation, apportioned overheads and interest.",
+      tldr: "Appraise a project on the future extra cash it causes: leave out sunk costs, depreciation, unchanged overheads and interest.",
       icon: "coins",
       points: [
         { h: "Cash, not profit", t: "Profit includes **non-cash items** (depreciation) and depends on **accounting policies** and accruals. Cash flows show **when** money moves, which discounting needs, and cash is what adds to owners' wealth." },
@@ -223,6 +223,159 @@
         options: ["Include it at year 0", "Leave it out", "Spread it over the project's life"],
         answer: 1,
         why: "The study has been paid for whatever is decided, so it is a sunk cost and not a relevant cash flow."
+      }
+    },
+    d4e: {
+      cap: "Net present value",
+      tldr: "NPV discounts every cash flow of a project to today at the cost of capital and adds them up; accept if it is positive.",
+      icon: "money",
+      points: [
+        { h: "What NPV is", t: "**Net present value** = present value of all the project's cash inflows less the present value of its outflows, each discounted at the **cost of capital**." },
+        { h: "Timing conventions", t: "**Year 0** is now and is not discounted. A cash flow during a year is treated as arising at the **end** of that year, so year 1 uses the 1-year factor." },
+        { h: "Discount factors", t: "Factor = 1 ÷ (1 + r)^n, read from the **present value table** to 3 places. Equal yearly flows from year 1 use the **annuity table** factor once." },
+        { h: "Cash, not profit", t: "Use **cash flows**. Depreciation is not cash, so add it back to profit. Interest is left out: the discount rate already charges for the money tied up." },
+        { h: "Do not forget", t: "Scrap or **residual value** is an inflow in the final year. **Working capital** is an outflow when it is put in and an inflow when it is released." },
+        { h: "The decision", t: "**Positive NPV**: the project earns more than the cost of capital and adds to shareholders' wealth, so accept. **Negative NPV**: reject. Between mutually exclusive projects, pick the **higher NPV**." },
+        { h: "Rate and NPV", t: "For a normal project (outlay first, inflows after), a **higher discount rate** gives a **lower NPV**, because later inflows are worth less today." }
+      ],
+      visual: {
+        kind: "flow", title: "Working out NPV",
+        steps: [
+          { h: "List cash flows", t: "Outlay at year 0, inflows, scrap, working capital" },
+          { h: "Find factors", t: "Present value or annuity table at the cost of capital" },
+          { h: "Discount", t: "Each cash flow times its factor" },
+          { h: "Add up", t: "Sum of the present values is the NPV" },
+          { h: "Decide", t: "Positive: accept; negative: reject" }
+        ]
+      },
+      terms: [
+        { t: "Net present value (NPV)", d: "The sum of a project's cash flows, each discounted to today at the cost of capital." },
+        { t: "Cost of capital", d: "The return investors require, used as the discount rate in investment appraisal." },
+        { t: "Discount factor", d: "The present value of $1 received after n years at a rate r: 1 ÷ (1 + r)^n." },
+        { t: "Annuity factor", d: "The present value of $1 received at the end of each year for n years, the sum of the n discount factors." },
+        { t: "Residual value", d: "The cash an asset raises when it is sold or scrapped at the end of the project." }
+      ],
+      example: {
+        scenario: "Fernleigh Bakery can buy an oven for $45,000. It will save $14,000 of cash a year for 4 years and then be sold for $5,000. The cost of capital is 10%.",
+        steps: [
+          "Year 0: outlay of $45,000, factor 1.000, present value $(45,000).",
+          "Years 1-4: savings of $14,000 a year, 10% annuity factor for 4 years 3.170, present value $44,380.",
+          "Year 4: sale for $5,000, 10% factor for year 4 0.683, present value $3,415.",
+          "NPV = $44,380 + $3,415 - $45,000 = $2,795."
+        ],
+        answer: "The NPV is $2,795. It is positive, so the oven earns more than 10% and should be bought."
+      },
+      traps: [
+        { wrong: "Add up the cash flows, then take off the outlay.", right: "Each cash flow must first be discounted to today; undiscounted totals ignore the time value of money." },
+        { wrong: "Discount the year 0 outlay too.", right: "Year 0 is today: its factor is 1.000." },
+        { wrong: "Use profit after depreciation.", right: "Use cash flows: add depreciation back, as it is not a payment." },
+        { wrong: "Deduct the interest on the loan.", right: "Financing costs are left out; the discount rate already allows for them." },
+        { wrong: "A negative NPV means an accounting loss.", right: "It means the project earns less than the cost of capital; it may still show a profit." }
+      ],
+      check: {
+        q: "A project has an NPV of $6,000 at the company's cost of capital. What should the company do, judged on NPV alone?",
+        options: ["Reject it, as the NPV is too small", "Accept it, as it adds to shareholders' wealth", "Reject it until the payback is known"],
+        answer: 1,
+        why: "A positive NPV at the cost of capital means the project earns more than investors require, so it adds to their wealth and should be accepted."
+      }
+    },
+    d4f: {
+      cap: "Rate of return (IRR)",
+      tldr: "IRR is the discount rate that makes a project's NPV zero; accept a project whose IRR is above the cost of capital.",
+      icon: "growth",
+      points: [
+        { h: "What IRR is", t: "The **internal rate of return** is the discount rate at which the project's **NPV is zero**: the present value of the inflows exactly equals the present value of the outflows." },
+        { h: "The decision rule", t: "Accept if the IRR is **above the cost of capital**; reject if it is below. For a normal project this gives the same accept or reject answer as NPV." },
+        { h: "Interpolation", t: "Find the NPV at two rates, ideally one **positive** and one **negative**. Then IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a), where a is the lower rate." },
+        { h: "Mind the signs", t: "NPVa - NPVb with a negative NPVb **adds** the two sizes: $3,000 - $(1,000) = $4,000. The formula also works with two positive NPVs, but the estimate is less accurate." },
+        { h: "Only an estimate", t: "The **NPV profile** is a curve, but interpolation draws a straight line between two points, so the answer is approximate. Rates close to the IRR give a closer estimate." },
+        { h: "Equal annual flows", t: "If the inflows are equal each year, outlay ÷ annual inflow gives the **annuity factor** at the IRR; find it in the annuity table on the row for the project's life." },
+        { h: "Weak spots", t: "IRR ignores the **size** of a project, so it can rank mutually exclusive projects wrongly; then follow **NPV**. Cash flows that change sign more than once can give **several IRRs**." }
+      ],
+      visual: {
+        kind: "chart", type: "line", title: "Fernleigh oven: NPV profile", x: "Discount rate (%)", y: "NPV ($)",
+        series: [{ label: "NPV", points: [[0, 16000], [5, 8757], [10, 2793], [15, -2172], [20, -6346]] }],
+        note: "The curve crosses zero at the IRR, just under 13%."
+      },
+      terms: [
+        { t: "Internal rate of return (IRR)", d: "The discount rate at which a project's net present value is zero." },
+        { t: "Linear interpolation", d: "Estimating the IRR by drawing a straight line between the NPVs found at two discount rates." },
+        { t: "NPV profile", d: "A graph of a project's NPV against the discount rate; it cuts the rate axis at the IRR." },
+        { t: "Conventional cash flows", d: "An outflow first, followed only by inflows, so the cash flows change sign once." },
+        { t: "Mutually exclusive projects", d: "Alternatives of which only one can be chosen, such as two machines for the same job." }
+      ],
+      example: {
+        scenario: "The Fernleigh Bakery oven costs $45,000, saves $14,000 a year for 4 years and is sold for $5,000 at the end of year 4. Its NPV at 10% is $2,795. Estimate its IRR using 15% as the second rate.",
+        steps: [
+          "At 15%: savings $14,000 x 2.855 = $39,970; sale $5,000 x 0.572 = $2,860.",
+          "NPV at 15% = $39,970 + $2,860 - $45,000 = $(2,170).",
+          "NPVa - NPVb = $2,795 - $(2,170) = $4,965.",
+          "IRR = 10% + ($2,795 ÷ $4,965) x (15% - 10%) = 10% + 2.81% = 12.81%."
+        ],
+        answer: "The IRR is about 12.8%. It is above the 10% cost of capital, so the oven is worth buying, as the NPV also showed."
+      },
+      traps: [
+        { wrong: "IRR = a + NPVa ÷ (NPVa + NPVb) x (b - a), adding signed NPVs.", right: "Subtract: NPVa - NPVb. With a negative NPVb this adds the two sizes." },
+        { wrong: "Interpolation gives the exact IRR.", right: "It is an estimate, because the NPV profile is a curve, not a straight line." },
+        { wrong: "Choose the project with the highest IRR.", right: "Between mutually exclusive projects, choose the one with the higher NPV." },
+        { wrong: "IRR is the return the company requires.", right: "That is the cost of capital; the IRR is the return the project itself earns." }
+      ],
+      check: {
+        q: "A project's IRR is 14% and the company's cost of capital is 11%. What does this show?",
+        options: ["Its NPV at 11% is negative", "Its NPV at 14% is positive", "Its NPV at 11% is positive"],
+        answer: 2,
+        why: "The NPV is zero at 14%. At a lower rate, 11%, the inflows are worth more today, so the NPV is positive and the project should be accepted."
+      }
+    },
+    d4g: {
+      cap: "Payback period",
+      tldr: "Payback is how long a project's cash inflows take to repay its outlay; discounted payback uses their present values.",
+      icon: "target",
+      points: [
+        { h: "What payback is", t: "The **payback period** is the time a project takes for its cumulative cash inflows to equal the initial outlay. Shorter is better; a firm sets a **target** (maximum) period." },
+        { h: "Equal yearly flows", t: "Payback = outlay ÷ annual cash inflow. $50,000 ÷ $20,000 a year = 2.5 years." },
+        { h: "Uneven flows", t: "Keep a **cumulative** total year by year. In the year it turns positive, fraction = amount still to recover at the start of that year ÷ that year's cash flow (assuming even flows within the year)." },
+        { h: "Cash, not profit", t: "Use cash flows: add **depreciation** back to profit. To turn a fraction into months, multiply by 12." },
+        { h: "Discounted payback", t: "The same method using the **present values** of the cash flows at the cost of capital. It is always longer than simple payback for a normal project." },
+        { h: "Strengths", t: "Simple to work out and explain; favours early cash, which helps **liquidity** and limits **risk** from distant forecasts; a quick first screen." },
+        { h: "Weaknesses", t: "It ignores every cash flow **after** the payback period, so it does not measure total return. Simple payback also ignores the **time value of money**. It is not a measure of wealth: use NPV for that." }
+      ],
+      visual: {
+        kind: "chart", type: "line", title: "Owen's van: cumulative cash", x: "Year", y: "Cumulative cash ($)",
+        series: [
+          { label: "Simple", points: [[0, -60000], [1, -40000], [2, -15000], [3, 7000], [4, 25000]] },
+          { label: "Discounted at 10%", points: [[0, -60000], [1, -41820], [2, -21170], [3, -4648], [4, 7646]] }
+        ],
+        note: "Each line crosses zero at its payback period; the discounted one crosses later."
+      },
+      terms: [
+        { t: "Payback period", d: "The time a project takes to recover its initial outlay from its cash inflows." },
+        { t: "Discounted payback period", d: "The time a project takes to recover its outlay from the present values of its cash inflows." },
+        { t: "Cumulative cash flow", d: "The running total of a project's cash flows from year 0 to the end of each year." },
+        { t: "Target payback", d: "The longest payback period a business will accept for a new project." }
+      ],
+      example: {
+        scenario: "Owen's Deliveries can buy a van for $60,000. It will bring in cash of $20,000, $25,000, $22,000 and $18,000 in years 1 to 4, evenly over each year. The cost of capital is 10%.",
+        steps: [
+          "Cumulative cash: year 1 $(40,000), year 2 $(15,000), year 3 $7,000.",
+          "Payback = 2 years + $15,000 ÷ $22,000 = 2.68 years, about 2 years 8 months.",
+          "Present values at 10%: $18,180, $20,650, $16,522 and $12,294.",
+          "Cumulative present value: year 1 $(41,820), year 2 $(21,170), year 3 $(4,648), year 4 $7,646.",
+          "Discounted payback = 3 years + $4,648 ÷ $12,294 = 3.38 years."
+        ],
+        answer: "Simple payback is about 2.7 years and discounted payback about 3.4 years."
+      },
+      traps: [
+        { wrong: "Divide the outlay by the average yearly inflow when flows are uneven.", right: "With uneven flows, build a cumulative total year by year." },
+        { wrong: "Use the surplus at the end of the year for the fraction.", right: "Use the amount still to recover at the start of the year, divided by that year's flow." },
+        { wrong: "Payback shows which project is most profitable.", right: "It ignores cash flows after payback, so it says nothing about total return." },
+        { wrong: "Discounted payback can be shorter than simple payback.", right: "Discounting shrinks every inflow, so for a normal project it is always longer." }
+      ],
+      check: {
+        q: "A project costs $30,000 and brings in $12,000 of cash a year, evenly over each year. What is its payback period?",
+        options: ["2.5 years", "3.6 years", "0.4 years"],
+        answer: 0,
+        why: "With equal yearly inflows, payback = outlay ÷ annual inflow = $30,000 ÷ $12,000 = 2.5 years."
       }
     }
   },
@@ -309,7 +462,7 @@
     },
     {
       id: "d4a-07", o: "d4a", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about capital and revenue expenditure true or false?",
       rows: [
         "Capital expenditure is charged in full to profit in the year it is paid.",
         "Repairs that restore an asset to its original condition are revenue expenditure.",
@@ -982,6 +1135,581 @@
       ],
       why: "Material regularly used and replaced is valued at its replacement cost, whether it comes from inventory or is bought.",
       rev: []
+    },
+    // d4e: net present value
+    {
+      id: "d4e-01", o: "d4e", type: "num", marks: 2, diff: 1,
+      stem: "Ashgrove Ltd is considering a machine with the cash flows below. Its cost of capital is 10%. What is the net present value of the machine? Give your answer to the nearest $.",
+      table: { caption: "Ashgrove Ltd: machine cash flows", head: ["Year", "Cash flow ($)", "10% factor"], rows: [["0", -50000, "1.000"], ["1", 20000, "0.909"], ["2", 25000, "0.826"], ["3", 18000, "0.751"]] },
+      answer: { value: 2348, dp: 0, unit: "$" },
+      steps: [
+        "Year 1: $20,000 x 0.909 = $18,180.",
+        "Year 2: $25,000 x 0.826 = $20,650.",
+        "Year 3: $18,000 x 0.751 = $13,518.",
+        "Present value of inflows = $18,180 + $20,650 + $13,518 = $52,348.",
+        "NPV = $52,348 - $50,000 = $2,348."
+      ],
+      why: "NPV is the sum of every cash flow discounted at the cost of capital. The year 0 outlay is already in today's terms (factor 1.000).",
+      rev: []
+    },
+    {
+      id: "d4e-02", o: "d4e", type: "mc", marks: 2, diff: 1,
+      stem: "Barnfield Dairies can spend $80,000 now on a bottling line that will bring in net cash of $22,000 at the end of each of the next 5 years. The cost of capital is 12% and the 5-year annuity factor at 12% is 3.605. What is the NPV of the bottling line?",
+      options: ["$(690)", "$30,000", "$79,310", "$(17,630)"],
+      answer: 0,
+      wrong: { 1: "This is 5 x $22,000 - $80,000: the inflows have not been discounted.", 2: "This is the present value of the inflows only; the $80,000 outlay has not been deducted.", 3: "This discounts every inflow at the year 5 factor (0.567), as if all came at the end of year 5." },
+      why: "Present value of inflows = $22,000 x 3.605 = $79,310. NPV = $79,310 - $80,000 = $(690), a negative NPV, so the line earns less than 12%.",
+      rev: []
+    },
+    {
+      id: "d4e-03", o: "d4e", type: "num", marks: 2, diff: 2,
+      stem: "Cobham Print can buy a press for $120,000. It will produce net cash inflows of $40,000 a year for 4 years, at the end of each year, and will then be sold for $10,000. The cost of capital is 8% (4-year annuity factor 3.312; year 4 discount factor 0.735). What is the NPV of the press? Give your answer to the nearest $.",
+      answer: { value: 19830, dp: 0, unit: "$" },
+      steps: [
+        "Inflows: $40,000 x 3.312 = $132,480.",
+        "Sale proceeds in year 4: $10,000 x 0.735 = $7,350.",
+        "Present value of inflows = $132,480 + $7,350 = $139,830.",
+        "NPV = $139,830 - $120,000 = $19,830."
+      ],
+      why: "The resale value is a cash inflow at the end of the press's life, so it is discounted at the year 4 factor and added to the present value of the yearly inflows.",
+      rev: []
+    },
+    {
+      id: "d4e-04", o: "d4e", type: "mc", marks: 2, diff: 1,
+      stem: "Dunmere Hotels discounts a refurbishment project at its cost of capital of 9% and finds an NPV of $(3,000). Which conclusion is correct?",
+      options: [
+        "Accept: the shortfall is small compared with the outlay",
+        "Reject: the project will make an accounting loss",
+        "Accept: the project still earns a positive return",
+        "Reject: the project earns a return below 9%"
+      ],
+      answer: 3,
+      wrong: { 0: "Any negative NPV, however small, means the project reduces shareholders' wealth.", 1: "NPV measures cash return against the cost of capital, not accounting profit; the project may still show a profit.", 2: "It may earn a positive return, but less than the 9% investors require, so it should be rejected." },
+      why: "A negative NPV at the cost of capital means the project's return (its IRR) is below 9%, so it would reduce shareholders' wealth and should be rejected.",
+      rev: []
+    },
+    {
+      id: "d4e-05", o: "d4e", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are advantages of the net present value method of investment appraisal?",
+      options: [
+        "It allows for the time value of money",
+        "It gives its result as a percentage return",
+        "It takes account of all the project's cash flows",
+        "It needs no choice of discount rate",
+        "It ignores cash flows after the payback period"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "NPV is a money amount; IRR gives a percentage.", 3: "NPV needs a discount rate, the cost of capital, which can be hard to estimate.", 4: "NPV uses every cash flow over the project's life; ignoring later flows is a weakness of payback." },
+      why: "NPV discounts each cash flow, so it allows for the time value of money, and it includes every cash flow over the whole life of the project.",
+      rev: []
+    },
+    {
+      id: "d4e-06", o: "d4e", type: "mc", marks: 2, diff: 2,
+      stem: "Elstow Ltd can buy a machine for $60,000 with a 3-year life and no scrap value, depreciated on a straight-line basis. It is expected to add $8,000 a year to profit after depreciation. All other cash flows equal the profit figures and arise at the end of each year. The cost of capital is 10% (3-year annuity factor 2.487). What is the NPV of the machine?",
+      options: ["$(40,104)", "$24,000", "$9,636", "$69,636"],
+      answer: 2,
+      wrong: { 0: "This discounts the profit of $8,000; depreciation is not a cash flow and must be added back.", 1: "This is 3 x $28,000 - $60,000: the cash flows have not been discounted.", 3: "This is the present value of the inflows; the $60,000 outlay has not been deducted." },
+      why: "Depreciation = $60,000 ÷ 3 = $20,000 a year, so cash flow = $8,000 + $20,000 = $28,000. NPV = $28,000 x 2.487 - $60,000 = $69,636 - $60,000 = $9,636.",
+      rev: []
+    },
+    {
+      id: "d4e-07", o: "d4e", type: "num", marks: 2, diff: 3,
+      stem: "Fairlop Foods can open a market stall for $70,000, which will bring in net cash of $35,000 at the end of each of 3 years. It must also put $15,000 of working capital into stock at the start, all released at the end of year 3. The cost of capital is 12% (3-year annuity factor 2.402; year 3 factor 0.712). What is the NPV of the stall? Give your answer to the nearest $.",
+      answer: { value: 9750, dp: 0, unit: "$" },
+      steps: [
+        "Year 0 outflow = $70,000 + $15,000 working capital = $85,000.",
+        "Inflows: $35,000 x 2.402 = $84,070.",
+        "Working capital released in year 3: $15,000 x 0.712 = $10,680.",
+        "NPV = $84,070 + $10,680 - $85,000 = $9,750."
+      ],
+      why: "Working capital is a cash outflow when it is put in and an inflow when it is released. Because the release is later, its present value is less than the outlay, which lowers the NPV.",
+      rev: []
+    },
+    {
+      id: "d4e-08", o: "d4e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about net present value true or false? Assume an outlay now followed by inflows.",
+      rows: [
+        "A positive NPV means the project earns more than the cost of capital",
+        "NPV is the total of the cash flows less the initial outlay",
+        "A rise in the cost of capital lowers the project's NPV",
+        "Interest paid on a loan for the project is deducted as a cash flow"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Positive NPV means a return above the cost of capital. Each cash flow must be discounted, not simply added. A higher rate makes later inflows worth less. Financing costs are left out because the discount rate already allows for them.",
+      rev: []
+    },
+    {
+      id: "d4e-09", o: "d4e", type: "mc", marks: 2, diff: 3,
+      stem: "Glenholm Ltd can lease a machine for 4 years at a rent of $10,000 a year, paid at the start of each year. The machine will bring in net cash of $16,000 at the end of each year. The cost of capital is 10% (annuity factors: 3 years 2.487, 4 years 3.170). What is the NPV of leasing the machine?",
+      options: ["$19,020", "$15,850", "$24,000", "$9,020"],
+      answer: 1,
+      wrong: { 0: "This treats the rent as paid at the end of each year ($10,000 x 3.170), but it is paid in advance.", 2: "This is $64,000 - $40,000: no cash flow has been discounted.", 3: "This counts five rent payments ($10,000 x (1 + 3.170)); there are only four." },
+      why: "Inflows: $16,000 x 3.170 = $50,720. Rent at years 0-3: $10,000 x (1.000 + 2.487) = $34,870. NPV = $50,720 - $34,870 = $15,850.",
+      rev: []
+    },
+    {
+      id: "d4e-10", o: "d4e", type: "mc", marks: 2, diff: 1,
+      stem: "Hartwell Ltd has appraised a project with an outlay now and inflows over the next 6 years, using a cost of capital of 10%. If its cost of capital rises to 12%, what will happen to the project's NPV?",
+      options: ["It will fall", "It will rise", "It will stay the same", "It must become negative"],
+      answer: 0,
+      wrong: { 1: "A higher rate gives smaller discount factors, so later inflows are worth less, not more.", 2: "Every inflow after year 0 is discounted more heavily, so the NPV changes.", 3: "The NPV falls, but it turns negative only if the IRR is below 12%; that cannot be told from the facts given." },
+      why: "The outlay at year 0 is not discounted, while every later inflow has a smaller present value at 12% than at 10%, so the NPV of a normal project falls.",
+      rev: []
+    },
+    {
+      id: "d4e-11", o: "d4e", type: "mc", marks: 2, diff: 2,
+      stem: "Islay Bottlers is appraising a project with the cash flows below at its cost of capital of 14%. What is the project's NPV?",
+      table: { caption: "Islay Bottlers: project cash flows", head: ["Year", "Cash flow ($)", "14% factor"], rows: [["0", -200000, "1.000"], ["1", 60000, "0.877"], ["2", 80000, "0.769"], ["3", 90000, "0.675"], ["4", 40000, "0.592"]] },
+      options: ["$70,000", "$198,570", "$(1,430)", "$26,370"],
+      answer: 2,
+      wrong: { 0: "This adds the undiscounted inflows of $270,000 and deducts the outlay.", 1: "This is the present value of the inflows; the $200,000 outlay has not been deducted.", 3: "This treats each inflow as arising at the start of its year, using the factor of the year before." },
+      why: "Present value of inflows = $52,620 + $61,520 + $60,750 + $23,680 = $198,570. NPV = $198,570 - $200,000 = $(1,430), so the project earns slightly less than 14%.",
+      rev: []
+    },
+    {
+      id: "d4e-12", o: "d4e", type: "mc", marks: 2, diff: 2,
+      stem: "Kelso Ltd found that a project has an NPV of $12,000 at its cost of capital of 10%. It now learns that the project's year 3 cash inflow will be $10,000 lower than forecast; every other cash flow is unchanged. The 10% discount factors are 0.826 for year 2 and 0.751 for year 3. What is the revised NPV?",
+      options: ["$2,000", "$3,740", "$7,510", "$4,490"],
+      answer: 3,
+      wrong: { 0: "This deducts the full $10,000, ignoring that it arises in year 3 and must be discounted.", 1: "This discounts the fall at the year 2 factor (0.826) instead of the year 3 factor.", 2: "This is the present value of the fall itself, not the revised NPV." },
+      why: "The fall in NPV is the present value of the lost inflow: $10,000 x 0.751 = $7,510. Revised NPV = $12,000 - $7,510 = $4,490.",
+      rev: []
+    },
+    {
+      id: "d4e-13", o: "d4e", type: "mc", marks: 2, diff: 2,
+      stem: "Lorna, finance manager of Marbury Ltd, reports that a new warehouse has an NPV of $45,000 at the company's cost of capital. Which statement best explains what this figure means?",
+      options: [
+        "The warehouse will add $45,000 to profit each year",
+        "The warehouse will add $45,000 in today's terms to shareholders' wealth",
+        "The warehouse will repay its cost $45,000 sooner than required",
+        "The warehouse will return $45,000 more cash than it costs"
+      ],
+      answer: 1,
+      wrong: { 0: "NPV is a single figure for the whole project in present value terms, not a yearly profit.", 2: "Payback is a period of time, not a money amount; NPV does not measure it.", 3: "That describes undiscounted cash; NPV is after discounting every flow to today." },
+      why: "NPV is the surplus of discounted inflows over discounted outflows: the increase in shareholders' wealth, measured in today's money, after paying the cost of capital.",
+      rev: []
+    },
+    {
+      id: "d4e-14", o: "d4e", type: "num", marks: 2, diff: 2,
+      stem: "Norbury Laundry can buy new washers for $70,000. They will save $18,000 of cash at the end of each year for 6 years and then be sold for $5,000. The cost of capital is 11% (6-year annuity factor 4.231; year 6 discount factor 0.535). What is the NPV of the washers? Give your answer to the nearest $.",
+      answer: { value: 8833, dp: 0, unit: "$" },
+      steps: [
+        "Savings: $18,000 x 4.231 = $76,158.",
+        "Sale proceeds: $5,000 x 0.535 = $2,675.",
+        "NPV = $76,158 + $2,675 - $70,000 = $8,833."
+      ],
+      why: "Equal yearly savings are discounted with one annuity factor; the resale value is a single sum in year 6 and uses that year's discount factor.",
+      rev: []
+    },
+    {
+      id: "d4e-15", o: "d4e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are assumptions normally made when calculating a project's NPV?",
+      options: [
+        "Cash flows during a year arise at the end of that year",
+        "Depreciation is a cash outflow of each year",
+        "The initial outlay arises now, at year 0",
+        "The cost of capital is lowered when interest rates are uncertain",
+        "Cash flows after the payback period are left out"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Depreciation is not a cash flow and is left out.", 3: "The cost of capital is the rate investors require; uncertainty is not handled by lowering it.", 4: "NPV includes every cash flow over the project's life." },
+      why: "By convention the outlay is at year 0 (factor 1.000) and a cash flow arising during a year is treated as arising at its end, so year n uses the n-year factor.",
+      rev: []
+    },
+    // d4f: internal rate of return
+    {
+      id: "d4f-01", o: "d4f", type: "num", marks: 2, diff: 1,
+      stem: "Oakhurst Ltd finds that a project has an NPV of $5,240 at a discount rate of 8% and an NPV of $(1,960) at 14%. Using linear interpolation, what is the project's IRR? Give your answer as a percentage to one decimal place.",
+      answer: { value: 12.4, dp: 1, unit: "%" },
+      steps: [
+        "IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a).",
+        "NPVa - NPVb = $5,240 - $(1,960) = $7,200.",
+        "$5,240 ÷ $7,200 = 0.7278.",
+        "0.7278 x (14% - 8%) = 4.37%.",
+        "IRR = 8% + 4.37% = 12.37%, or 12.4% to one decimal place."
+      ],
+      why: "The IRR lies where NPV is zero, between the rate giving a positive NPV and the rate giving a negative one. Interpolation assumes NPV falls in a straight line between them.",
+      rev: []
+    },
+    {
+      id: "d4f-02", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "A project of Penrith Tiles has an NPV of $3,300 at 10% and an NPV of $(2,200) at 20%. Using linear interpolation, what is its IRR?",
+      options: ["14%", "15%", "16%", "40%"],
+      answer: 2,
+      wrong: { 0: "This puts the size of the negative NPV ($2,200) on top of the fraction instead of the NPV at the lower rate.", 1: "This is the midpoint of the two rates, ignoring the sizes of the NPVs.", 3: "This divides by $3,300 - $2,200 = $1,100, ignoring the minus sign; NPVa - NPVb = $5,500." },
+      why: "IRR = 10% + [$3,300 ÷ ($3,300 + $2,200)] x (20% - 10%) = 10% + 0.6 x 10% = 16%.",
+      rev: []
+    },
+    {
+      id: "d4f-03", o: "d4f", type: "num", marks: 2, diff: 2,
+      stem: "Quarrington Ltd can spend $40,000 now on equipment that will bring in net cash of $15,000 at the end of each year for 4 years. Annuity factors for 4 years are 3.170 at 10% and 2.589 at 20%. Calculate the NPV at each of these rates and use linear interpolation to estimate the IRR. Give your answer as a percentage to one decimal place.",
+      answer: { value: 18.7, dp: 1, unit: "%" },
+      steps: [
+        "NPV at 10% = $15,000 x 3.170 - $40,000 = $47,550 - $40,000 = $7,550.",
+        "NPV at 20% = $15,000 x 2.589 - $40,000 = $38,835 - $40,000 = $(1,165).",
+        "NPVa - NPVb = $7,550 + $1,165 = $8,715.",
+        "IRR = 10% + ($7,550 ÷ $8,715) x 10% = 10% + 8.66% = 18.66%, or 18.7%."
+      ],
+      why: "One rate gives a positive NPV and the other a negative one, so the IRR lies between them; interpolation estimates where the NPV crosses zero.",
+      rev: []
+    },
+    {
+      id: "d4f-04", o: "d4f", type: "mc", marks: 2, diff: 1,
+      stem: "Rosedale Ltd has a cost of capital of 11%. A proposed project with an outlay now followed by inflows has an IRR of 14%. Which conclusion is correct?",
+      options: [
+        "Reject it: its NPV at 11% is negative",
+        "Accept it: its NPV at 14% is positive",
+        "Accept it: its NPV at 11% is positive",
+        "Reject it: its IRR is above the cost of capital"
+      ],
+      answer: 2,
+      wrong: { 0: "At a rate below the IRR the NPV of a normal project is positive, not negative.", 1: "At the IRR itself, 14%, the NPV is zero by definition.", 3: "An IRR above the cost of capital is the reason to accept, not to reject." },
+      why: "The NPV is zero at the IRR of 14%. At the lower rate of 11% the inflows are worth more, so the NPV is positive and the project should be accepted.",
+      rev: []
+    },
+    {
+      id: "d4f-05", o: "d4f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the internal rate of return true or false?",
+      rows: [
+        "The IRR is the discount rate at which a project's NPV is zero",
+        "Linear interpolation gives the exact IRR",
+        "For a normal project, an IRR above the cost of capital means a positive NPV",
+        "IRR always ranks mutually exclusive projects in the same order as NPV"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "IRR is the rate giving zero NPV. Interpolation draws a straight line across a curve, so it only estimates. Above the cost of capital, NPV is positive. IRR ignores project size, so it can rank alternatives differently from NPV.",
+      rev: []
+    },
+    {
+      id: "d4f-06", o: "d4f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are disadvantages of the internal rate of return method?",
+      options: [
+        "It ignores the time value of money",
+        "It ignores the size of the project",
+        "It ignores cash flows after the payback period",
+        "It may give more than one answer for some cash flow patterns",
+        "It cannot be compared with the cost of capital"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "IRR is a discounting method, so it does allow for the time value of money.", 2: "IRR uses every cash flow of the project; this is a weakness of payback.", 4: "The IRR decision rule is precisely to compare it with the cost of capital." },
+      why: "As a percentage, IRR says nothing about how much wealth a project adds, so a small project can beat a larger, better one. Cash flows that change sign more than once can give several IRRs.",
+      rev: []
+    },
+    {
+      id: "d4f-07", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "The chart shows the NPV of Project Kestrel at different discount rates. The company's cost of capital is 12%. Which statement is correct?",
+      chart: { kind: "line", title: "Project Kestrel: NPV profile", x: "Discount rate (%)", y: "NPV ($)", series: [{ label: "NPV", points: [[0, 50000], [5, 29884], [10, 13724], [15, 565], [20, -10282]] }] },
+      options: [
+        "The IRR is about 15%, so the project should be rejected",
+        "The IRR is about 20%, so the project should be accepted",
+        "The IRR is about 15%, so the project should be accepted",
+        "The IRR is about 10%, so the project should be rejected"
+      ],
+      answer: 2,
+      wrong: { 0: "The IRR of about 15% is above the 12% cost of capital, which is the reason to accept.", 1: "At 20% the NPV is negative; the line crosses zero just above 15%, not at 20%.", 3: "At 10% the NPV is still well above zero, so the IRR is higher than 10%." },
+      why: "The IRR is where the NPV profile crosses zero, just above 15%. It is above the 12% cost of capital, so the NPV at 12% is positive and the project should be accepted.",
+      rev: []
+    },
+    {
+      id: "d4f-08", o: "d4f", type: "num", marks: 2, diff: 3,
+      stem: "Sefton Ltd has worked out that a project has an NPV of $9,000 at 10% and $2,000 at 15%. Using the interpolation formula with these two rates, estimate the project's IRR. Give your answer as a percentage to one decimal place.",
+      answer: { value: 16.4, dp: 1, unit: "%" },
+      steps: [
+        "IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a).",
+        "NPVa - NPVb = $9,000 - $2,000 = $7,000.",
+        "$9,000 ÷ $7,000 = 1.2857.",
+        "1.2857 x (15% - 10%) = 6.43%.",
+        "IRR = 10% + 6.43% = 16.43%, or 16.4%."
+      ],
+      why: "Both NPVs are positive, so the IRR lies above 15%; the formula extends the straight line beyond the higher rate. Here the two NPVs are subtracted, as both have the same sign.",
+      rev: []
+    },
+    {
+      id: "d4f-09", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin is estimating the IRR of a project by linear interpolation. Which choice of discount rates will give her the most accurate estimate?",
+      options: [
+        "Two rates far apart, one giving a positive NPV and one a negative NPV",
+        "Two rates close together, both giving a positive NPV",
+        "Two rates close together, one giving a positive NPV and one a negative NPV",
+        "Any two rates, as interpolation gives the same answer"
+      ],
+      answer: 2,
+      wrong: { 0: "The further apart the rates, the more the straight line strays from the curved NPV profile.", 1: "With both NPVs positive the IRR is found by extending the line beyond the points, which is less accurate.", 3: "The estimate depends on the rates, because the NPV profile is a curve, not a straight line." },
+      why: "Interpolation replaces the curved NPV profile with a straight line. The line is closest to the curve over a short stretch that brackets the point where NPV is zero.",
+      rev: []
+    },
+    {
+      id: "d4f-10", o: "d4f", type: "num", marks: 2, diff: 3,
+      stem: "Upwey Ltd is appraising a project with the cash flows below. Calculate its NPV at 10% and at 15% and use linear interpolation to estimate its IRR. Give your answer as a percentage to one decimal place.",
+      table: { caption: "Upwey Ltd: project cash flows", head: ["Year", "Cash flow ($)", "10% factor", "15% factor"], rows: [["0", -60000, "1.000", "1.000"], ["1", 30000, "0.909", "0.870"], ["2", 25000, "0.826", "0.756"], ["3", 20000, "0.751", "0.658"]] },
+      answer: { value: 13.1, dp: 1, unit: "%" },
+      steps: [
+        "At 10%: $27,270 + $20,650 + $15,020 = $62,940; NPV = $62,940 - $60,000 = $2,940.",
+        "At 15%: $26,100 + $18,900 + $13,160 = $58,160; NPV = $58,160 - $60,000 = $(1,840).",
+        "NPVa - NPVb = $2,940 + $1,840 = $4,780.",
+        "IRR = 10% + ($2,940 ÷ $4,780) x 5% = 10% + 3.08% = 13.08%, or 13.1%."
+      ],
+      why: "The NPV is positive at 10% and negative at 15%, so the IRR lies between them, a little nearer 15% than the midpoint because the positive NPV is the larger.",
+      rev: []
+    },
+    {
+      id: "d4f-11", o: "d4f", type: "mc", marks: 2, diff: 3,
+      stem: "Vale Engineering must choose one of two machines for the same job. Its cost of capital is 10%. Machine M has an NPV at 10% of $18,000 and an IRR of 24%. Machine N has an NPV at 10% of $26,000 and an IRR of 17%. Which machine should it choose to maximise shareholders' wealth?",
+      options: [
+        "Machine N, because it has the higher NPV",
+        "Machine M, because it has the higher IRR",
+        "Machine M, because its IRR is furthest above 10%",
+        "Neither, until the two IRRs are equal"
+      ],
+      answer: 0,
+      wrong: { 1: "IRR ignores project size; a higher percentage on a smaller sum can add less wealth.", 2: "How far the IRR exceeds the cost of capital still ignores the amount of wealth created.", 3: "Both machines are acceptable; the choice between them follows the higher NPV." },
+      why: "For mutually exclusive projects NPV gives the right ranking, because it measures the wealth each adds in today's money. Machine N adds $8,000 more.",
+      rev: []
+    },
+    {
+      id: "d4f-12", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "Why does an IRR found by linear interpolation give only an approximate answer?",
+      options: [
+        "Because discount factors are rounded to two decimal places",
+        "Because the cost of capital is only an estimate",
+        "Because the NPV falls in a straight line as the rate rises",
+        "Because the NPV does not fall in a straight line as the rate rises"
+      ],
+      answer: 3,
+      wrong: { 0: "Table factors are given to three places; rounding is not the main reason.", 1: "The cost of capital plays no part in calculating the IRR.", 2: "If NPV did fall in a straight line, interpolation would be exact." },
+      why: "The NPV profile is a curve. Interpolation joins two points on it with a straight line, so the point where the line crosses zero differs slightly from the true IRR.",
+      rev: []
+    },
+    {
+      id: "d4f-13", o: "d4f", type: "num", marks: 2, diff: 2,
+      stem: "Wexcombe Ltd can buy a machine for $37,910 that will bring in $10,000 at the end of each year for 5 years, with no scrap value. Using the annuity table, what is the machine's IRR? Give your answer as a percentage to the nearest whole number.",
+      answer: { value: 10, dp: 0, unit: "%" },
+      steps: [
+        "At the IRR, present value of inflows = outlay, so annuity factor = $37,910 ÷ $10,000 = 3.791.",
+        "On the 5-year row of the annuity table, 3.791 is the factor at 10%.",
+        "So the IRR is 10%."
+      ],
+      why: "With equal yearly inflows the IRR is the rate whose annuity factor for the project's life equals outlay ÷ yearly inflow; no interpolation is needed when the factor appears in the table.",
+      rev: []
+    },
+    {
+      id: "d4f-14", o: "d4f", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following describes a project's internal rate of return?",
+      options: [
+        "The discount rate at which the project's profit is zero",
+        "The rate at which the present value of inflows equals that of outflows",
+        "The yearly profit as a percentage of the initial investment",
+        "The return investors require from the company"
+      ],
+      answer: 1,
+      wrong: { 0: "IRR is based on discounted cash flows, not profit.", 2: "This describes an accounting rate of return, which ignores the time value of money.", 3: "This is the cost of capital, the rate the IRR is compared with." },
+      why: "At the IRR the discounted inflows exactly match the discounted outflows, so the NPV is zero.",
+      rev: []
+    },
+    {
+      id: "d4f-15", o: "d4f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are advantages of the internal rate of return method?",
+      options: [
+        "It allows for the time value of money",
+        "It always gives a single answer",
+        "It shows the amount of wealth a project adds",
+        "It gives a percentage that managers can compare with the cost of capital",
+        "It needs no forecast of cash flows"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Cash flows that change sign more than once can give several IRRs.", 2: "IRR is a percentage; NPV shows the amount of wealth added.", 4: "IRR needs the same cash flow forecasts as NPV." },
+      why: "IRR discounts the cash flows, so it allows for the time value of money, and its percentage form is easy to understand and compare with the cost of capital.",
+      rev: []
+    },
+    // d4g: payback, simple and discounted
+    {
+      id: "d4g-01", o: "d4g", type: "num", marks: 2, diff: 1,
+      stem: "Yardley Ltd can spend $90,000 on a machine that will bring in cash of $25,000 a year, evenly over each year. What is its payback period? Give your answer in years to one decimal place.",
+      answer: { value: 3.6, dp: 1, unit: "years" },
+      steps: [
+        "With equal yearly inflows, payback = outlay ÷ yearly inflow.",
+        "$90,000 ÷ $25,000 = 3.6 years."
+      ],
+      why: "When every year brings the same cash, dividing the outlay by the yearly inflow gives how many years it takes to recover it.",
+      rev: []
+    },
+    {
+      id: "d4g-02", o: "d4g", type: "num", marks: 2, diff: 2,
+      stem: "Zennor Ltd is considering a project with the cash flows below, arising evenly over each year. What is its payback period? Give your answer in years to one decimal place.",
+      table: { caption: "Zennor Ltd: project cash flows", head: ["Year", "Cash flow ($)"], rows: [["0", -100000], ["1", 30000], ["2", 40000], ["3", 50000], ["4", 20000]] },
+      answer: { value: 2.6, dp: 1, unit: "years" },
+      steps: [
+        "Cumulative cash: year 1 $(70,000); year 2 $(30,000); year 3 $20,000.",
+        "Payback falls in year 3, with $30,000 still to recover at its start.",
+        "Fraction = $30,000 ÷ $50,000 = 0.6.",
+        "Payback = 2 + 0.6 = 2.6 years."
+      ],
+      why: "With uneven flows a cumulative total shows the year in which the outlay is recovered; the fraction of that year is the amount still to recover divided by that year's cash flow.",
+      rev: []
+    },
+    {
+      id: "d4g-03", o: "d4g", type: "mc", marks: 2, diff: 2,
+      stem: "Alnmouth Ltd can buy equipment for $80,000. It will bring in cash of $20,000 in year 1, $30,000 in year 2 and $40,000 in each of years 3 and 4, evenly over each year. What is the payback period, to the nearest month?",
+      options: ["2 years 3 months", "2 years 6 months", "3 years", "2 years 9 months"],
+      answer: 3,
+      wrong: { 0: "This uses the $10,000 surplus at the end of year 3 as the fraction (2 + 10/40), instead of the $30,000 still to recover at the start of year 3.", 1: "This divides the outlay by the average yearly inflow ($80,000 ÷ $32,500 = 2.46 years); flows are uneven, so a cumulative total is needed.", 2: "This counts only whole years; the outlay is recovered part-way through year 3." },
+      why: "Cumulative cash is $(60,000) after year 1 and $(30,000) after year 2. Year 3 recovers the rest: $30,000 ÷ $40,000 = 0.75 of a year, 9 months. Payback = 2 years 9 months.",
+      rev: []
+    },
+    {
+      id: "d4g-04", o: "d4g", type: "num", marks: 2, diff: 3,
+      stem: "Bampton Ltd can spend $50,000 on a project that brings in $20,000 a year for 4 years. Its cost of capital is 12% (discount factors 0.893, 0.797, 0.712, 0.636 for years 1 to 4). What is the discounted payback period? Assume the present value of each year's flow is recovered evenly within that year. Give your answer in years to one decimal place.",
+      answer: { value: 3.2, dp: 1, unit: "years" },
+      steps: [
+        "Present values: $17,860, $15,940, $14,240, $12,720.",
+        "Cumulative present value: year 1 $(32,140); year 2 $(16,200); year 3 $(1,960); year 4 $10,760.",
+        "Discounted payback falls in year 4, with $1,960 still to recover at its start.",
+        "Fraction = $1,960 ÷ $12,720 = 0.15.",
+        "Discounted payback = 3 + 0.15 = 3.15 years, or 3.2 years."
+      ],
+      why: "Discounted payback uses the present values of the cash flows at the cost of capital; simple payback here would be 2.5 years, and discounting makes it longer.",
+      rev: []
+    },
+    {
+      id: "d4g-05", o: "d4g", type: "mc", marks: 2, diff: 1,
+      stem: "What is the main weakness of the payback period as a way of choosing projects?",
+      options: [
+        "It is hard for non-financial managers to understand",
+        "It ignores cash flows arising after the payback period",
+        "It needs a cost of capital to be estimated",
+        "It favours projects that recover their cost slowly"
+      ],
+      answer: 1,
+      wrong: { 0: "Payback is one of the simplest methods to explain.", 2: "Simple payback uses undiscounted cash flows and needs no cost of capital.", 3: "Payback favours projects that recover their cost quickly." },
+      why: "Payback stops counting once the outlay is recovered, so a project with large later cash flows can be rejected in favour of a quicker but less valuable one.",
+      rev: []
+    },
+    {
+      id: "d4g-06", o: "d4g", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are advantages of the simple payback method?",
+      options: [
+        "It is simple to calculate and understand",
+        "It allows for the time value of money",
+        "It measures the total return of a project",
+        "It favours projects that bring cash back early, helping liquidity",
+        "It uses every cash flow over the project's life"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Simple payback uses undiscounted cash flows; discounted payback allows for the time value of money.", 2: "It ignores cash flows after payback, so it cannot measure total return.", 4: "Cash flows after the payback period are left out." },
+      why: "Payback is easy to work out and explain, and by favouring early cash it helps a business short of cash and reduces exposure to distant, uncertain forecasts.",
+      rev: []
+    },
+    {
+      id: "d4g-07", o: "d4g", type: "mc", marks: 2, diff: 2,
+      stem: "A project has an outlay now followed by cash inflows in later years, and the cost of capital is above zero. How does its discounted payback period compare with its simple payback period?",
+      options: [
+        "It is always longer",
+        "It is always shorter",
+        "It is the same whenever the NPV is positive",
+        "It is longer only when the NPV is negative"
+      ],
+      answer: 0,
+      wrong: { 1: "Discounting reduces each inflow, so it takes longer, not shorter, to recover the outlay.", 2: "A positive NPV does not stop the discounted inflows being smaller than the cash inflows.", 3: "It is longer for every such project, whatever the sign of the NPV." },
+      why: "Each inflow's present value is smaller than the inflow itself, while the year 0 outlay is unchanged, so recovering the outlay always takes longer on a discounted basis.",
+      rev: []
+    },
+    {
+      id: "d4g-08", o: "d4g", type: "mc", marks: 2, diff: 2,
+      stem: "Cara, a director of Dovecote Ltd, must choose one of two projects. Project J has a payback period of 2.2 years and an NPV of $14,000. Project K has a payback period of 3.1 years and an NPV of $31,000. Both meet the company's target payback of 4 years. Which project should be chosen to maximise shareholders' wealth?",
+      options: [
+        "Project K, because it has the higher NPV",
+        "Project J, because both meet the target",
+        "Project J, because it pays back sooner",
+        "Project K, because it pays back nearer the target"
+      ],
+      answer: 0,
+      wrong: { 2: "A shorter payback does not mean more wealth: payback ignores cash flows after the payback period.", 1: "Meeting the target only makes both acceptable; it does not choose between them.", 3: "Paying back nearer the target is no merit in itself; the choice rests on the NPV." },
+      why: "Payback is a screen of liquidity and risk; the choice that maximises wealth is the project with the higher NPV, which counts every cash flow in today's money.",
+      rev: []
+    },
+    {
+      id: "d4g-09", o: "d4g", type: "match", marks: 2, diff: 2,
+      stem: "Edgmond Ltd accepts only projects that pay back within 3 years. Cash flows arise evenly over each year. Does each project meet the target?",
+      table: { caption: "Edgmond Ltd: project cash flows ($)", head: ["Project", "Year 0", "Year 1", "Year 2", "Year 3", "Year 4"], rows: [["P", -40000, 15000, 15000, 15000, 15000], ["Q", -60000, 10000, 20000, 25000, 30000], ["R", -70000, 35000, 20000, 10000, 50000], ["S", -50000, 30000, 15000, 10000, 10000]] },
+      rows: ["Project P", "Project Q", "Project R", "Project S"],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 1, 0],
+      why: "P: $40,000 ÷ $15,000 = 2.7 years. Q: $55,000 by year 3, so 3 + 5/30 = 3.2 years. R: $65,000 by year 3, so 3 + 5/50 = 3.1 years. S: $45,000 by year 2, so 2 + 5/10 = 2.5 years.",
+      rev: []
+    },
+    {
+      id: "d4g-10", o: "d4g", type: "num", marks: 2, diff: 1,
+      stem: "Fenwick Ltd can install solar panels for $46,000, saving $12,000 of cash a year, evenly over each year. What is the payback period in months? Give your answer to the nearest month.",
+      answer: { value: 46, dp: 0, unit: "months" },
+      steps: [
+        "Payback = $46,000 ÷ $12,000 = 3.833 years.",
+        "In months: 3.833 x 12 = 46 months (3 years 10 months)."
+      ],
+      why: "With equal yearly savings, payback is outlay ÷ yearly saving; multiplying the years by 12 gives months.",
+      rev: []
+    },
+    {
+      id: "d4g-11", o: "d4g", type: "num", marks: 2, diff: 2,
+      stem: "Gorran Ltd is considering the project below at a cost of capital of 10%. What is its discounted payback period? Assume the present value of each year's flow is recovered evenly within that year. Give your answer in years to one decimal place.",
+      table: { caption: "Gorran Ltd: project cash flows", head: ["Year", "Cash flow ($)", "10% factor"], rows: [["0", -70000, "1.000"], ["1", 30000, "0.909"], ["2", 30000, "0.826"], ["3", 30000, "0.751"], ["4", 20000, "0.683"]] },
+      answer: { value: 2.8, dp: 1, unit: "years" },
+      steps: [
+        "Present values: $27,270, $24,780, $22,530, $13,660.",
+        "Cumulative present value: year 1 $(42,730); year 2 $(17,950); year 3 $4,580.",
+        "Fraction of year 3 = $17,950 ÷ $22,530 = 0.80.",
+        "Discounted payback = 2 + 0.80 = 2.8 years."
+      ],
+      why: "Discounted payback is found as simple payback is, but on the present values; the fraction uses the present value of the year in which recovery happens.",
+      rev: []
+    },
+    {
+      id: "d4g-12", o: "d4g", type: "mc", marks: 2, diff: 3,
+      stem: "Hexham Signs can buy a cutter for $48,000 with a 4-year life and no scrap value, depreciated on a straight-line basis. Expected profits after depreciation are $4,000, $6,000, $10,000 and $12,000 in years 1 to 4; all other cash flows equal profits and arise evenly over each year. What is the payback period?",
+      options: ["2.4 years", "2.6 years", "2.8 years", "More than 4 years"],
+      answer: 1,
+      wrong: { 0: "This divides the outlay by the average yearly cash flow ($80,000 ÷ 4 = $20,000); with uneven flows a cumulative total is needed.", 2: "This divides the $14,000 still to recover by the year 2 cash flow ($18,000) instead of the year 3 flow.", 3: "This uses profit; depreciation of $12,000 a year must be added back to find cash flow." },
+      why: "Cash flows = profit + $12,000: $16,000, $18,000, $22,000, $24,000. Cumulative: $(32,000), $(14,000), then recovered in year 3: 2 + $14,000 ÷ $22,000 = 2.6 years.",
+      rev: []
+    },
+    {
+      id: "d4g-13", o: "d4g", type: "mc", marks: 2, diff: 2,
+      stem: "Imogen says that using discounted payback instead of simple payback removes the main weaknesses of the payback method. Which response is correct?",
+      options: [
+        "She is right: discounted payback uses every cash flow of the project",
+        "She is partly right: it allows for the time value of money but still ignores later cash flows",
+        "She is partly right: it includes later cash flows but still ignores the time value of money",
+        "She is wrong: discounted payback gives the same period as simple payback"
+      ],
+      answer: 1,
+      wrong: { 0: "Discounted payback still stops counting once the outlay is recovered.", 2: "It is the other way round: discounting deals with the time value of money, not with later cash flows.", 3: "Discounting shrinks the inflows, so the discounted period is longer." },
+      why: "Discounting each flow at the cost of capital deals with the time value of money, but like simple payback the method ignores all cash flows after the outlay is recovered.",
+      rev: []
+    },
+    {
+      id: "d4g-14", o: "d4g", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO of the following statements about discounted payback are correct for a project with an outlay now followed by inflows?",
+      options: [
+        "It uses the present values of the cash flows",
+        "It takes account of every cash flow over the project's life",
+        "If the outlay is not recovered within the project's life, the NPV is negative",
+        "It is shorter than the simple payback period",
+        "It is the same as the IRR expressed in years"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Cash flows after the discounted payback period are ignored.", 3: "Discounting shrinks the inflows, so it is longer than simple payback.", 4: "IRR is a rate of return, not a period; the two measures are unrelated in this way." },
+      why: "Discounted payback works on present values. The cumulative present value at the end of the project's life is its NPV, so if the outlay is never recovered, the NPV is below zero.",
+      rev: []
+    },
+    {
+      id: "d4g-15", o: "d4g", type: "mc", marks: 2, diff: 1,
+      stem: "Consider these two statements about the simple payback method. 1: It ignores the time value of money. 2: It ignores cash flows that arise after the payback period. Which statements are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: cash flows after payback play no part.", 1: "Statement 1 is also correct: simple payback adds undiscounted cash flows.", 3: "Both are well-known weaknesses of simple payback." },
+      why: "Simple payback adds cash flows without discounting them and stops once the outlay is recovered, so both statements describe its weaknesses.",
+      rev: []
     }
   ],
   mtq: [
@@ -1042,6 +1770,73 @@
           answer: [1, 3],
           wrong: { 0: "Depreciation moves no cash; it goes to budgeted profit.", 2: "The survey has already been paid and buys no asset.", 4: "Cleaning keeps the line in its present condition, so it is revenue expenditure." },
           why: "Buying the line is capital expenditure, and its payment appears in the cash budget when made; it reaches profit over time as depreciation.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d4-02", area: "d", o: ["d4e", "d4f", "d4g"],
+      scenario: "Kirkby Moulding Ltd is considering a new injection-moulding machine costing $250,000, payable now. The machine will last 5 years and is expected to bring in the net cash flows below, arising evenly over each year but treated as arising at the end of each year for discounting. At the end of year 5 it will be sold for $20,000, which is included in the year 5 figure. The company's cost of capital is 10%. It accepts only projects with a positive NPV and a simple payback period of no more than 3 years.",
+      table: { caption: "Kirkby Moulding Ltd: machine cash flows", head: ["Year", "Cash flow ($)", "10% factor", "20% factor"], rows: [["0", -250000, "1.000", "1.000"], ["1", 80000, "0.909", "0.833"], ["2", 90000, "0.826", "0.694"], ["3", 70000, "0.751", "0.579"], ["4", 80000, "0.683", "0.482"], ["5", 60000, "0.621", "0.402"]] },
+      items: [
+        {
+          id: "mtq-d4-02-1", type: "num", marks: 2, diff: 2,
+          stem: "What is the NPV of the machine at the cost of capital of 10%? Give your answer to the nearest $.",
+          answer: { value: 41530, dp: 0, unit: "$" },
+          steps: [
+            "Year 1: $80,000 x 0.909 = $72,720.",
+            "Year 2: $90,000 x 0.826 = $74,340.",
+            "Year 3: $70,000 x 0.751 = $52,570.",
+            "Year 4: $80,000 x 0.683 = $54,640.",
+            "Year 5: $60,000 x 0.621 = $37,260.",
+            "NPV = $291,530 - $250,000 = $41,530."
+          ],
+          why: "Each year's cash flow, including the sale proceeds in year 5, is discounted at 10%; the year 0 outlay is deducted undiscounted.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-2", type: "num", marks: 2, diff: 2,
+          stem: "At a discount rate of 20% the machine's NPV is $(17,690). Using your NPV at 10% and linear interpolation, what is the machine's IRR? Give your answer as a percentage to one decimal place.",
+          answer: { value: 17.0, dp: 1, unit: "%" },
+          steps: [
+            "IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a).",
+            "NPVa - NPVb = $41,530 + $17,690 = $59,220.",
+            "$41,530 ÷ $59,220 = 0.7013.",
+            "IRR = 10% + 0.7013 x 10% = 17.01%, or 17.0%."
+          ],
+          why: "The NPV is positive at 10% and negative at 20%, so the IRR lies between them; interpolation estimates the rate at which it is zero.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-3", type: "num", marks: 2, diff: 2,
+          stem: "What is the machine's simple payback period? Give your answer in years to one decimal place.",
+          answer: { value: 3.1, dp: 1, unit: "years" },
+          steps: [
+            "Cumulative cash: year 1 $(170,000); year 2 $(80,000); year 3 $(10,000); year 4 $70,000.",
+            "Payback falls in year 4, with $10,000 to recover at its start.",
+            "Fraction = $10,000 ÷ $80,000 = 0.125.",
+            "Payback = 3.125 years, or 3.1 years."
+          ],
+          why: "A cumulative total of the undiscounted cash flows shows the outlay is recovered early in year 4; the fraction is the amount still to recover over that year's cash flow.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-4", type: "mc", marks: 2, diff: 3,
+          stem: "What is the machine's discounted payback period at 10%, assuming the present value of each year's flow is recovered evenly within that year?",
+          options: ["3.1 years", "3.6 years", "3.9 years", "4.3 years"],
+          answer: 2,
+          wrong: { 0: "This is the simple payback period, using undiscounted cash flows.", 1: "This divides the $50,370 still to recover by the undiscounted year 4 cash flow ($80,000) instead of its present value ($54,640).", 3: "This divides the outlay by the average present value of the yearly flows ($291,530 ÷ 5); with uneven flows a cumulative total is needed." },
+          why: "Cumulative present value is $(50,370) after year 3 ($72,720 + $74,340 + $52,570 = $199,630). Year 4 brings $54,640: 3 + $50,370 ÷ $54,640 = 3.92, about 3.9 years.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Using the company's rules and your results, does each measure point to accepting or rejecting the machine?",
+          rows: ["NPV at 10%", "IRR compared with the cost of capital", "Simple payback against the 3-year target", "Overall decision under the company's rules"],
+          cols: ["Accept", "Reject"],
+          answer: [0, 0, 1, 1],
+          why: "NPV of $41,530 is positive and the IRR of about 17% is above 10%, so both point to accepting. Payback of 3.1 years exceeds the 3-year target, and the company requires both tests, so the machine is rejected despite adding wealth.",
           rev: []
         }
       ],
