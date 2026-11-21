@@ -295,14 +295,14 @@
         { t: "Net effect", d: "The sum of all the variances one decision caused, favourable and adverse together." }
       ],
       example: {
-        scenario: "Corran Ltd switched to a cheaper resin. Its variances were: material price $2,600 (F), material usage $3,900 (A), labour efficiency $1,500 (A) and variable overhead efficiency $500 (A), all caused by the resin.",
+        scenario: "Helmsdale Ltd switched to a cheaper resin. Its variances were: material price $2,600 (F), material usage $3,900 (A), labour efficiency $1,500 (A) and variable overhead efficiency $500 (A), all caused by the resin.",
         steps: [
           "Favourable: material price $2,600.",
           "Adverse: $3,900 + $1,500 + $500 = $5,900.",
           "Net effect = $2,600 - $5,900 = $3,300 (A).",
           "The buyer's favourable variance hid a larger cost in production."
         ],
-        answer: "The cheaper resin cost Corran $3,300 overall, so the buying decision should be reviewed rather than praised."
+        answer: "The cheaper resin cost Helmsdale $3,300 overall, so the buying decision should be reviewed rather than praised."
       },
       traps: [
         { wrong: "A favourable variance needs no explanation.", right: "It may hide a cost elsewhere, or an easy standard." },
@@ -377,7 +377,7 @@
         { h: "Start from the formula", t: "Every variance is a difference between two figures. Write the formula out, fill in the known figures, then solve for the missing one." },
         { h: "Mind the sign", t: "Treat an adverse variance as negative and a favourable one as positive, with the standard figure first, e.g. price variance = AQ x SP - actual cost." },
         { h: "Price and rate", t: "Actual cost = AQ x SP + adverse (or - favourable) variance. Divide actual cost by actual quantity or hours for the actual price or rate." },
-        { h: "Usage and efficiency", t: "Standard quantity or hours = actual + adverse ÷ standard price, or actual - favourable ÷ standard price. Divide by the standard per unit to find output." },
+        { h: "Usage and efficiency", t: "Standard quantity or hours = actual - adverse variance ÷ standard price or rate, or actual + favourable ÷ standard price or rate. Divide by the standard per unit to find output." },
         { h: "Fixed overhead", t: "Actual overhead = budget + adverse expenditure variance. Budgeted output = actual output + adverse volume variance ÷ standard rate per unit (minus if favourable)." },
         { h: "Totals", t: "Total = price + usage (or rate + efficiency). Given two, the third follows; net favourable against adverse." },
         { h: "Check it", t: "Put the answer back into the original formula and see that it gives the stated variance and its direction." }
@@ -387,8 +387,8 @@
         cols: ["To find", "Use"],
         rows: [
           { h: "Material price", cells: ["Actual cost", "AQ x SP plus (A) or minus (F)"] },
-          { h: "Material usage", cells: ["Standard quantity", "AQ plus (A) or minus (F) ÷ SP"] },
-          { h: "Labour efficiency", cells: ["Actual hours", "SH minus (A) or plus (F) ÷ SR"] },
+          { h: "Material usage", cells: ["Standard quantity", "AQ minus (A) or plus (F) ÷ SP"] },
+          { h: "Labour efficiency", cells: ["Actual hours", "SH plus (A) or minus (F) ÷ SR"] },
           { h: "Fixed overhead expenditure", cells: ["Actual overhead", "Budget plus (A) or minus (F)"] },
           { h: "Fixed overhead volume", cells: ["Budgeted output", "Actual plus (A) or minus (F) ÷ rate"] }
         ]
@@ -435,7 +435,7 @@
         "Revenue was higher than standard for the units sold, so it is favourable; the size is $12,000."
       ],
       why: "The sales price variance compares actual revenue with the actual units sold valued at the standard price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 3,
       wrong: { 0: "800 x $27 values the units at standard contribution, which is the marginal costing basis.", 1: "Selling fewer units than budgeted lowers profit, so the variance is adverse.", 2: "800 x $60 values the units at standard selling price, which shows only the lost revenue." },
       why: "Under absorption costing the volume variance is valued at standard profit: $60 - $45 = $15. (9,200 - 10,000) x $15 = $12,000, adverse as fewer units were sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "num", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
         "Sales volume variance = 500 x $30 = $15,000 (favourable)."
       ],
       why: "Under marginal costing the sales volume variance is valued at standard contribution per unit, since fixed costs do not change with volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -466,7 +466,7 @@
       answer: 0,
       wrong: { 1: "Standard profit per unit is the absorption costing basis, as it deducts fixed overhead.", 2: "Standard selling price would show the change in revenue, not the effect on profit.", 3: "Actual figures would bring price and cost changes into the volume variance." },
       why: "Marginal costing treats fixed overhead as a period cost, so a change in units sold changes profit by the standard contribution per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -480,7 +480,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The price variance prices the actual units sold. More units than budget raise profit. Marginal costing values volume at contribution, absorption at profit, so they differ. A price below standard lowers revenue: adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "(48 - 50) x 3,000 uses the budgeted units, but the price variance uses the units actually sold.", 2: "$158,400 - $150,000 compares actual revenue with budgeted revenue, mixing in the volume change.", 3: "The actual price of $48 is below standard, so the variance is adverse." },
       why: "Actual units at standard price = 3,300 x $50 = $165,000. $158,400 - $165,000 = $6,600, adverse because the actual price ($48) was below standard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -504,7 +504,7 @@
       answer: [0, 2],
       wrong: { 1: "Cutting prices to win orders tends to raise units sold: a favourable volume variance with an adverse price variance.", 3: "Higher demand raises units sold, giving a favourable volume variance.", 4: "A higher material cost gives a materials price variance, not a sales volume variance." },
       why: "An adverse sales volume variance means fewer units were sold than budgeted. Losing customers to a cheaper rival or being unable to deliver both cut units sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -518,7 +518,7 @@
       cols: ["Favourable", "Adverse", "No price variance"],
       answer: [0, 1, 2, 1],
       why: "Price variances arise only when the actual price differs from standard. A higher price is favourable; discounts and promotions lower the price: adverse. Extra units at standard price affect volume, not price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "num", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
         "Sales volume variance = 600 x $25 = $15,000 (adverse)."
       ],
       why: "Under absorption costing the units difference is valued at standard profit per unit, which deducts the fixed overhead absorbed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: absorption costing values volume at standard profit per unit, not selling price.", 2: "Only statement 1 is correct; selling price would show revenue, not profit.", 3: "Statement 1 is correct: the price difference applies to the units actually sold." },
       why: "The price variance applies the price difference to actual units sold. Under absorption costing, the volume variance uses standard profit per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -550,7 +550,7 @@
       answer: 3,
       wrong: { 0: "A higher list price raises the actual price above standard: favourable.", 1: "Fewer discounts mean a higher average price received: favourable.", 2: "Firmer prices mean a higher actual price than standard: favourable." },
       why: "A favourable sales price variance needs an actual price above standard. Heavy discounts push the price below standard, which is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -559,7 +559,7 @@
       answer: 2,
       wrong: { 0: "The price variance here uses budgeted units (2,000 x $3) instead of the 2,200 actually sold.", 1: "The volume variance here is valued at the selling price ($120) instead of standard contribution.", 3: "The price received ($117) was below standard and more units were sold, so the directions are reversed." },
       why: "Price: $257,400 - 2,200 x $120 = $6,600 (A). Volume: (2,200 - 2,000) x $45 = $9,000 (F), at standard contribution under marginal costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "num", marks: 2, diff: 2,
@@ -571,16 +571,16 @@
         "Sales volume variance = 500 x $6 = $3,000 (favourable)."
       ],
       why: "Under absorption costing each extra unit sold is valued at standard profit per unit, here a fifth of the standard price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "match", marks: 2, diff: 1,
-      stem: "Match each variance to the figure per unit that the difference is multiplied by.",
+      stem: "Each variance is a difference (in units or in price) multiplied by another figure. Match each variance to that figure.",
       rows: ["Sales volume variance under absorption costing", "Sales volume variance under marginal costing", "Sales price variance"],
       cols: ["Standard profit per unit", "Standard contribution per unit", "Actual units sold"],
       answer: [0, 1, 2],
       why: "Volume variances multiply the units difference by standard profit (absorption) or standard contribution (marginal). The price variance multiplies the price difference by the actual units sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -589,7 +589,7 @@
       answer: 1,
       wrong: { 0: "The price was exactly standard, so there is no price variance.", 2: "The volume variance is valued at standard profit or contribution, never at selling price.", 3: "Selling more units than budgeted does give a volume variance." },
       why: "With the actual price equal to standard there is no price variance. Selling 500 more units than budgeted gives a favourable sales volume variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2b: materials total, price and usage variances
@@ -603,7 +603,7 @@
         "More was paid than standard, so it is adverse; the size is $1,860."
       ],
       why: "The price variance compares the actual quantity at standard price with the actual cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       answer: 2,
       wrong: { 0: "300 x $5.80 values the excess at the actual price; usage is valued at standard price.", 1: "This compares with the standard quantity for budgeted output (7,800 kg); usage is based on actual output.", 3: "$300 adverse is the total materials variance, not the usage variance." },
       why: "Standard quantity for actual output = 2,400 x 3 = 7,200 kg. (7,200 - 7,500) x $6 = $1,800, adverse as more was used than standard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-03", o: "e2b", type: "num", marks: 2, diff: 1,
@@ -624,7 +624,7 @@
         "Total variance = $27,000 - $28,290 = -$1,290: $1,290 (adverse)."
       ],
       why: "The materials total variance compares the standard cost of the actual output with the actual material cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -633,7 +633,7 @@
       answer: 2,
       wrong: { 0: "Valuing at actual price would bring the price difference into the usage variance.", 1: "A budgeted average is not the standard price set on the cost card.", 3: "Variances compare with standards, not with current market prices." },
       why: "The usage variance is valued at standard price, so the price difference is kept wholly in the price variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-05", o: "e2b", type: "match", marks: 2, diff: 1,
@@ -647,7 +647,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Usage is measured against the standard for actual output, and the two parts sum to the total. The total uses actual, not budgeted, output. Paying more than standard is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -656,7 +656,7 @@
       answer: 3,
       wrong: { 0: "9,200 x $0.20 uses the quantity used; with inventory at standard cost the price variance is taken on purchases.", 1: "The actual price ($4.60) was below standard, so the variance is favourable.", 2: "$160 is the price difference on only the 800 kg left in inventory." },
       why: "With inventory at standard cost, the price variance is calculated when material is bought: 10,000 x $4.80 = $48,000 less $46,000 = $2,000 (F).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-07", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
         "Usage variance = 150 x $12 = $1,800 (favourable)."
       ],
       why: "The usage variance values the quantity difference against the standard for actual output at the standard price. The actual cost is not needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-08", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: [0, 1],
       wrong: { 2: "Cheaper material lowers the price paid: a favourable price variance (though usage may suffer).", 3: "Wastage means more material used: an adverse usage variance, not a price one.", 4: "Better terms lower the price paid, giving a favourable price variance." },
       why: "An adverse price variance means paying more per unit than standard, as with emergency buying from a dearer supplier or losing a planned bulk discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: usage is compared with the standard quantity for actual output.", 2: "Statement 1 is wrong, as usage uses actual, not budgeted, output.", 3: "Statement 2 is correct: it is the per-unit form of the price variance." },
       why: "The standard quantity is always flexed to actual output. The price variance is the price difference per unit multiplied by the actual quantity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-10", o: "e2b", type: "match", marks: 2, diff: 3,
@@ -703,7 +703,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [0, 1, 0],
       why: "Price: 3,100 x $3 = $9,300 less $8,990 = $310 (F). Usage: (3,000 - 3,100) x $3 = $300 (A). Total: $9,000 - $8,990 = $10 (F).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -712,7 +712,7 @@
       answer: 1,
       wrong: { 0: "1,800 x 2.5 is the standard for budgeted output; usage is judged against actual output.", 2: "1,640 ÷ 2.5 divides by the standard instead of multiplying.", 3: "4,250 kg is the actual quantity, which is compared with the standard, not used as it." },
       why: "The standard quantity for actual output = 1,640 units x 2.5 kg = 4,100 kg.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-12", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -721,7 +721,7 @@
       answer: 2,
       wrong: { 0: "The quantity difference is valued at the standard price, so it is needed.", 1: "The actual quantity used is compared with the standard quantity.", 3: "The standard quantity for actual output is the benchmark for usage." },
       why: "Usage variance = (standard quantity for actual output - actual quantity used) x standard price. The actual price belongs only in the price variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       answer: 3,
       wrong: { 0: "$21,000 - $19,600 uses the standard cost of budgeted output; the total variance flexes to actual output.", 1: "$350 adverse is only the price variance (or only the usage variance), not the total.", 2: "The actual cost exceeds the standard cost of actual output, so the variance is adverse." },
       why: "Standard cost of actual output = 900 x $21 = $18,900. $18,900 - $19,600 = $700 (A). It is made up of price $350 (A) and usage $350 (A).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-14", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: 0,
       wrong: { 1: "With inventory at actual cost, the price difference stays in inventory until the material is used.", 2: "The direction of the usage variance has no bearing on when price is measured.", 3: "The output level affects the standard quantity, not when the price variance is taken." },
       why: "Holding inventory at standard cost means every kg bought is recorded at standard price at once, so the whole price difference arises on purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-15", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
         "Check: actual cost 3,060 x $9.80 = $29,988; 3,060 x $10 = $30,600; difference $612."
       ],
       why: "The price variance multiplies the price difference by the actual quantity bought. The output and standard usage are not needed for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2c: labour total, rate, idle time and efficiency variances
@@ -765,7 +765,7 @@
         "More was paid than standard, so it is adverse; the size is $2,080."
       ],
       why: "The labour rate variance compares the hours paid at the standard rate with the actual labour cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 3,
       wrong: { 0: "250 x $14 uses the hours paid; efficiency uses hours worked, as idle hours have their own variance.", 1: "130 x $14.40 values the hours at the actual rate; efficiency is valued at the standard rate.", 2: "120 x $14 is the idle time variance." },
       why: "Hours worked = 3,250 - 120 = 3,130; standard hours = 1,000 x 3 = 3,000. (3,000 - 3,130) x $14 = $1,820, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-03", o: "e2c", type: "num", marks: 2, diff: 1,
@@ -787,7 +787,7 @@
         "Idle time variance = 240 x $11.50 = $2,760 (adverse)."
       ],
       why: "Idle time variance = idle hours x standard rate. Idle hours are the hours paid but not worked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-04", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -796,7 +796,7 @@
       answer: 1,
       wrong: { 0: "Idle time is paid with nothing made, so it can only reduce profit.", 2: "With no idle time in the standard, any idle hours are worse than standard: only adverse.", 3: "The rate variance covers the price paid per hour; idle time is a separate variance." },
       why: "Idle time is time paid for in which no output is produced. If the standard allows none, any idle time is worse than standard, so the variance is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-05", o: "e2c", type: "match", marks: 2, diff: 1,
@@ -810,7 +810,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Every paid hour was paid at the actual rate, so rate uses hours paid; the three parts sum to the total. Efficiency is valued at the standard rate and uses hours worked, which exclude idle time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-06", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
         "Total variance = $48,000 - $48,980 = -$980: $980 (adverse)."
       ],
       why: "The labour total variance compares the standard labour cost of the actual output with the actual labour cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -831,22 +831,22 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: efficiency uses hours worked, excluding idle hours.", 2: "Statement 2 is wrong, as idle hours have their own variance.", 3: "Statement 1 is correct: each hour paid was paid at the actual rate." },
       why: "The rate variance applies to every hour paid. The efficiency variance compares standard hours with hours worked, so idle time is not counted twice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-08", o: "e2c", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are likely causes of an adverse labour efficiency variance?",
+      stem: "Ystrad Ltd records idle time as a separate variance, apart from labour efficiency. Which TWO of the following would be shown in its idle time variance?",
       options: [
-        "Less skilled workers used than the standard assumes",
-        "Poor quality material that is slow to work with",
+        "Workers waiting while a broken machine was repaired",
+        "Paid hours lost when a material delivery was late",
+        "Less skilled workers taking longer than standard",
         "Overtime worked at a premium rate",
-        "Workers waiting while a machine was repaired",
-        "A pay rise above the standard rate"
+        "Poor quality material that is slow to work with"
       ],
       answer: [0, 1],
-      wrong: { 2: "An overtime premium raises the rate paid: an adverse rate variance, not an efficiency one.", 3: "Paid time spent waiting is idle time, with its own variance.", 4: "A pay rise affects the rate variance." },
-      why: "An adverse efficiency variance means more hours worked than standard for the output. Less skilled staff and awkward material both slow the work.",
-      rev: []
+      wrong: { 2: "Slower working raises the hours worked: an adverse efficiency variance.", 3: "An overtime premium raises the rate paid: an adverse rate variance.", 4: "Hard-to-work material slows the hours worked, so it shows in efficiency." },
+      why: "Idle time is paid time in which no work can be done, such as waiting for a repair or for material. Slow working during productive hours belongs in efficiency.",
+      rev: ['fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "match", marks: 2, diff: 3,
@@ -856,7 +856,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [0, 1, 1, 0],
       why: "Rate: 2,050 x $10 = $20,500 less $19,475 = $1,025 (F). Idle: 30 x $10 = $300 (A). Efficiency: (2,000 - 2,020) x $10 = $200 (A). Total: $20,000 - $19,475 = $525 (F).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -865,7 +865,7 @@
       answer: 2,
       wrong: { 0: "A higher overtime premium raises the average rate paid: adverse.", 1: "An unplanned pay rise means paying above the standard rate: adverse.", 3: "Higher-graded staff cost more per hour than standard: adverse." },
       why: "An adverse rate variance needs a rate paid above standard. Trainees on lower pay lower the rate, giving a favourable rate variance (though efficiency may suffer).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -877,7 +877,7 @@
         "Efficiency variance = 120 x $18 = $2,160 (favourable)."
       ],
       why: "The efficiency variance values the gap between standard hours for actual output and hours worked at the standard rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -886,7 +886,7 @@
       answer: 2,
       wrong: { 0: "The actual cost is above the hours paid at standard rate, so the variance is adverse.", 1: "4,200 x $13 uses hours worked; the rate variance uses every hour paid, idle ones included.", 3: "200 x $13 is the idle time variance." },
       why: "Hours paid at standard rate = 4,400 x $13 = $57,200. $57,200 - $57,860 = $660, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-13", o: "e2c", type: "match", marks: 2, diff: 1,
@@ -895,7 +895,7 @@
       cols: ["Hours paid", "Idle hours", "Hours worked"],
       answer: [0, 1, 2],
       why: "Rate applies to every hour paid; idle time to the idle hours; efficiency compares the hours worked with the standard hours for actual output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
       answer: 1,
       wrong: { 0: "This compares with the standard hours for budgeted output (2,400); efficiency uses actual output.", 2: "60 x $20.50 values the hours at the actual rate; efficiency is at the standard rate.", 3: "More hours were worked than the standard allows, so the variance is adverse." },
       why: "Standard hours for actual output = 6,250 x 0.4 = 2,500. (2,500 - 2,560) x $20 = $1,200, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -913,7 +913,7 @@
       answer: 2,
       wrong: { 0: "Efficiency uses hours worked; idle hours are taken out of it and shown separately.", 1: "The rate variance concerns the price paid per hour, not hours lost.", 3: "Paid hours with no output are a cost against standard, so a variance arises." },
       why: "Paid hours in which no work is done give an idle time variance: 80 hours x the standard rate, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2d: variable overhead total, expenditure and efficiency variances
@@ -927,7 +927,7 @@
         "Less was spent than the standard rate allows, so it is favourable; the size is $960."
       ],
       why: "The variable overhead expenditure variance compares the hours worked at the standard overhead rate with the actual overhead cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -937,7 +937,7 @@
       answer: 0,
       wrong: { 1: "260 x $6 uses hours paid; variable overhead efficiency uses hours worked.", 2: "More hours were worked than standard, so the variance is adverse.", 3: "180 x $15 is the labour efficiency variance, valued at the labour rate." },
       why: "Standard hours = 2,000 x 1.5 = 3,000. (3,000 - 3,180) x $6 = $1,080, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-03", o: "e2d", type: "num", marks: 2, diff: 1,
@@ -949,7 +949,7 @@
         "Total variance = $36,000 - $37,350 = -$1,350: $1,350 (adverse)."
       ],
       why: "The total variance compares the standard variable overhead of the actual output with the actual variable overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-04", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -958,7 +958,7 @@
       answer: 3,
       wrong: { 0: "Hours paid include idle time, in which no variable overhead is assumed to arise.", 1: "Budgeted hours are not flexed to what actually happened.", 2: "Standard hours for actual output belong in the efficiency variance and the total." },
       why: "Expenditure compares what the hours actually worked should have cost at the standard rate with what was spent. Idle hours incur no variable overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-05", o: "e2d", type: "match", marks: 2, diff: 1,
@@ -972,7 +972,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The two parts make up the total, and efficiency is valued at the standard overhead rate. Variable overhead is assumed not to arise in idle time. Expenditure uses actual hours worked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-06", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -981,7 +981,7 @@
       answer: 2,
       wrong: { 0: "5,000 x $3.50 uses hours paid; expenditure uses hours worked.", 1: "The actual cost is above the allowance for hours worked, so it is adverse.", 3: "This values the 200 idle hours at the overhead rate as if they were a variance; idle time incurs no variable overhead." },
       why: "Hours worked = 5,000 - 200 = 4,800. 4,800 x $3.50 = $16,800. $16,800 - $17,100 = $300, adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-07", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -996,7 +996,7 @@
       answer: [0, 1],
       wrong: { 2: "Expenditure uses hours worked, as no overhead arises in idle time.", 3: "Idle time gives no variable overhead variance under the usual assumption.", 4: "The hours are the same but are valued at a different rate, so the $ amounts differ." },
       why: "With labour hours as the base, both efficiency variances compare standard hours for actual output with hours worked; overhead values the gap at its own standard rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-08", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -1008,7 +1008,7 @@
         "Efficiency variance = 150 x $12 = $1,800 (favourable)."
       ],
       why: "The efficiency variance values the hours saved or lost against standard at the standard variable overhead rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-09", o: "e2d", type: "match", marks: 2, diff: 3,
@@ -1018,7 +1018,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [1, 0, 1],
       why: "Expenditure: 2,350 x $4.50 = $10,575 less $11,045 = $470 (A). Efficiency: (2,400 - 2,350) x $4.50 = $225 (F). Total: $10,800 - $11,045 = $245 (A).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1027,7 +1027,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: variable overhead is assumed not to arise in idle time.", 2: "Statement 2 is wrong, so only statement 1 is correct.", 3: "Statement 1 is correct: extra hours worked cause both variances." },
       why: "If overhead follows labour hours, working more or fewer hours than standard drives both efficiency variances. No variable overhead is assumed in idle time, so it gives no overhead variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -1036,7 +1036,7 @@
       answer: 2,
       wrong: { 0: "Dearer power raises overhead per hour worked: adverse expenditure.", 1: "More spending per hour worked than standard is an adverse expenditure variance.", 3: "Dearer indirect labour raises the overhead cost per hour: adverse expenditure." },
       why: "Expenditure measures spending per hour worked against the standard rate. Working slowly adds hours, which shows in the efficiency variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-12", o: "e2d", type: "num", marks: 2, diff: 1,
@@ -1048,7 +1048,7 @@
         "More was spent than standard, so it is adverse; the size is $1,080."
       ],
       why: "Expenditure variance = actual hours worked x standard rate, less actual variable overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -1057,7 +1057,7 @@
       answer: 1,
       wrong: { 0: "This repeats the labour figure; the same hours are valued at the overhead rate.", 2: "190 x $5 adds the idle hours; efficiency uses hours worked, and idle time has no overhead variance.", 3: "Labour efficiency was adverse, so the same extra hours make overhead efficiency adverse too." },
       why: "Extra hours worked = $2,400 ÷ $16 = 150. The overhead efficiency variance = 150 x $5 = $750, adverse like the labour one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-14", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: 2,
       wrong: { 0: "Labour hours drive the overhead only when it is absorbed on labour hours.", 1: "Budgeted hours are not flexed to actual output.", 3: "That difference is idle time, a labour matter." },
       why: "The efficiency variance uses the absorption base. With machine hours, it values the gap between standard machine hours for actual output and actual machine hours at the standard rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-15", o: "e2d", type: "match", marks: 2, diff: 1,
@@ -1075,19 +1075,19 @@
       cols: ["Hours worked x standard rate, less actual cost", "(Standard hours - hours worked) x standard rate", "Standard cost of actual output, less actual cost"],
       answer: [0, 1, 2],
       why: "Expenditure measures spending on the hours worked, efficiency the hours gap at standard rate, and the total compares the flexed standard cost with actual cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2e: fixed overhead variances
     {
       id: "e2e-01", o: "e2e", type: "num", marks: 2, diff: 1,
-      stem: "Fernhill Ltd budgeted fixed production overhead of $84,000 for the month and spent $87,350. What is the size of the fixed overhead expenditure variance? Give your answer to the nearest $.",
+      stem: "Ardgay Ltd budgeted fixed production overhead of $84,000 for the month and spent $87,350. What is the size of the fixed overhead expenditure variance? Give your answer to the nearest $.",
       answer: { value: 3350, dp: 0, unit: "$" },
       steps: [
         "Expenditure variance = budgeted fixed overhead - actual fixed overhead.",
         "$84,000 - $87,350 = -$3,350, so the size is $3,350 (adverse, as spending exceeded budget)."
       ],
       why: "The fixed overhead expenditure variance compares the original budget with actual spending; fixed overhead is not flexed for output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-02", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -1096,7 +1096,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [1, 0, 0],
       why: "Expenditure: $50,000 - $52,000 = $2,000 (A). Volume: (5,400 - 5,000) x $10 = $4,000 (F). Total: absorbed $54,000 - $52,000 = $2,000 (F), which is $4,000 (F) less $2,000 (A).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-03", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1109,11 +1109,11 @@
         2: "This is the expenditure variance: $180,000 - $176,000."
       },
       why: "Rate = $180,000 ÷ 12,000 = $15 a unit. Volume variance = (11,200 - 12,000) x $15 = $12,000 adverse, as output was below budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-04", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "Hartwell Ltd budgets fixed overhead of $144,000 for 6,000 units, each taking 3 standard hours, and absorbs it on labour hours. It made 5,800 units and spent $141,500 on fixed overhead. What is the size of the fixed overhead total variance? Give your answer to the nearest $.",
+      stem: "Glenluce Ltd budgets fixed overhead of $144,000 for 6,000 units, each taking 3 standard hours, and absorbs it on labour hours. It made 5,800 units and spent $141,500 on fixed overhead. What is the size of the fixed overhead total variance? Give your answer to the nearest $.",
       answer: { value: 2300, dp: 0, unit: "$" },
       steps: [
         "Budgeted hours = 6,000 x 3 = 18,000; rate = $144,000 ÷ 18,000 = $8 an hour, or $24 a unit.",
@@ -1121,11 +1121,11 @@
         "Total variance = $139,200 - $141,500 = -$2,300, so the size is $2,300 (adverse: under-absorbed)."
       ],
       why: "The total variance is overhead absorbed by actual output at the standard rate less actual overhead, the under- or over-absorption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-05", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "Islay Products budgets fixed overhead of $100,000 for 5,000 units at 4 standard hours each, absorbed on labour hours. It made 5,200 units in 21,300 hours. What is the size of the fixed overhead capacity variance? Give your answer to the nearest $.",
+      stem: "Lairg Products budgets fixed overhead of $100,000 for 5,000 units at 4 standard hours each, absorbed on labour hours. It made 5,200 units in 21,300 hours. What is the size of the fixed overhead capacity variance? Give your answer to the nearest $.",
       answer: { value: 6500, dp: 0, unit: "$" },
       steps: [
         "Budgeted hours = 5,000 x 4 = 20,000; rate = $100,000 ÷ 20,000 = $5 an hour.",
@@ -1133,11 +1133,11 @@
         "= $6,500 (favourable, as more hours were worked than budgeted)."
       ],
       why: "The capacity variance values the difference between actual hours worked and budgeted hours at the standard fixed overhead rate per hour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-06", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "Jarrow Castings absorbs fixed overhead at $12 a standard labour hour; each unit should take 2.5 hours. It made 3,000 units in 7,800 hours. What is the size of the fixed overhead efficiency variance? Give your answer to the nearest $.",
+      stem: "Durness Castings absorbs fixed overhead at $12 a standard labour hour; each unit should take 2.5 hours. It made 3,000 units in 7,800 hours. What is the size of the fixed overhead efficiency variance? Give your answer to the nearest $.",
       answer: { value: 3600, dp: 0, unit: "$" },
       steps: [
         "Standard hours for actual output = 3,000 x 2.5 = 7,500.",
@@ -1145,7 +1145,7 @@
         "= -$3,600, so the size is $3,600 (adverse, as the work took longer than standard)."
       ],
       why: "The efficiency variance compares the standard hours for the output made with the hours actually worked, valued at the fixed overhead rate per hour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-07", o: "e2e", type: "mc", marks: 2, diff: 1,
@@ -1158,7 +1158,7 @@
         3: "Capacity and efficiency split the volume variance, which does not arise in marginal costing."
       },
       why: "Under marginal costing fixed overhead is a period cost, not absorbed into units, so the only fixed overhead variance is budgeted less actual spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-08", o: "e2e", type: "mr", marks: 2, diff: 2,
@@ -1177,7 +1177,7 @@
         4: "Output below budget absorbs less overhead, so the volume variance is adverse."
       },
       why: "The volume variance values the difference between actual and budgeted output at the standard absorption rate, and splits into capacity and efficiency variances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-09", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -1186,7 +1186,7 @@
       cols: ["Expenditure", "Volume", "Capacity", "Efficiency"],
       answer: [0, 2, 3, 1],
       why: "Expenditure compares budget with spending; capacity compares hours worked with budget; efficiency compares standard with actual hours; volume compares actual with budgeted output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 2, diff: 1,
@@ -1204,7 +1204,7 @@
         3: "Volume less efficiency is the capacity variance."
       },
       why: "The total variance is overhead absorbed less overhead incurred, which is exactly the under- or over-absorption for the period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-11", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1217,7 +1217,7 @@
         2: "This adds the sizes and treats both as adverse."
       },
       why: "Total = expenditure + volume, netting directions: $4,000 (F) - $2,500 (A) = $1,500 favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-12", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1235,7 +1235,7 @@
         3: "Higher output than budget gives a favourable volume variance."
       },
       why: "The capacity variance compares actual hours worked with budgeted hours. Working fewer hours uses less capacity and absorbs less overhead: adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-13", o: "e2e", type: "num", marks: 2, diff: 2,
@@ -1247,7 +1247,7 @@
         "= $5,400 (favourable, as output was above budget)."
       ],
       why: "The volume variance values the difference between actual and budgeted output at the standard fixed overhead per unit; the hours per unit are not needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-14", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -1261,7 +1261,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Expenditure compares budgeted and actual spending and ignores output. Efficiency is about hours against standard, not spending. Capacity plus efficiency equals volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-15", o: "e2e", type: "mc", marks: 2, diff: 3,
@@ -1274,7 +1274,7 @@
         3: "Fewer hours were worked than budgeted, so the variance is adverse."
       },
       why: "Rate = $160,000 ÷ 20,000 hours = $8 an hour. Capacity = (19,400 - 20,000) x $8 = $4,800 adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2f: interpreting variances and their interrelationships
@@ -1289,7 +1289,7 @@
         2: "Paying less per metre cannot make the price variance adverse."
       },
       why: "Buying cheaper gives a favourable price variance, but lower quality tends to cause more waste and rejects, making the usage variance adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1307,7 +1307,7 @@
         3: "Efficiency is measured against the standard hours for actual output, so lower output alone does not cause it."
       },
       why: "Skilled staff cost more per hour (rate adverse) but work faster than standard (efficiency favourable): one cause moving two variances in opposite directions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-03", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1320,7 +1320,7 @@
         4: "Material price depends on what was paid per kilogram, not on labour hours."
       },
       why: "Each efficiency variance compares standard hours with the same actual hours. If labour took longer than standard, both overhead efficiency variances are adverse too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-04", o: "e2f", type: "mc", marks: 2, diff: 1,
@@ -1333,7 +1333,7 @@
         3: "Selling below standard price cannot give a favourable price variance."
       },
       why: "Selling below the standard price is adverse on price, but the lower price should attract more customers, so the sales volume variance is likely favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-05", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1342,7 +1342,7 @@
       cols: ["Material price", "Material usage", "Labour rate", "Labour efficiency"],
       answer: [2, 0, 3, 1],
       why: "Pay rates drive the labour rate variance, supplier prices the material price variance, speed of work the labour efficiency variance, and waste the material usage variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-06", o: "e2f", type: "mc", marks: 2, diff: 1,
@@ -1360,11 +1360,11 @@
         3: "It may come from real improvement, not only from a badly set standard."
       },
       why: "Variances are interdependent: a favourable variance, such as a cheap purchase, can cause adverse variances elsewhere, so it is not good news by itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-07", o: "e2f", type: "mc", marks: 2, diff: 2,
-      stem: "At Quarry Bank Ltd the buyer has been praised for a large favourable material price variance, while the production manager is blamed for an adverse usage variance caused by the poor material bought. What does this show?",
+      stem: "At Scourie Ltd the buyer has been praised for a large favourable material price variance, while the production manager is blamed for an adverse usage variance caused by the poor material bought. What does this show?",
       options: [
         "Usage variances are always the production manager's responsibility",
         "One decision can cause both variances, so the buyer shares the usage cost",
@@ -1378,7 +1378,7 @@
         3: "Nothing suggests the standard is out of date; the cause was a buying decision."
       },
       why: "Interdependence: the buyer's choice produced both the favourable price variance and the adverse usage variance, so performance should be judged on the net effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-08", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1392,7 +1392,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A higher price can lose sales. A price variance may come from a general market fall or a lower grade. An old standard misstates the target. Variances are often interdependent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1405,7 +1405,7 @@
         3: "The total is affected, but through the capacity variance, which is part of it."
       },
       why: "The strike cut the hours worked below budget, so less overhead was absorbed: an adverse capacity variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-10", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1424,7 +1424,7 @@
         4: "A market price rise affects the price variance, not the quantity used."
       },
       why: "Usage variances come from the quantity used for the output: poor material and untrained staff both raise waste.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-11", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1437,11 +1437,11 @@
         3: "Both describe common links between variances."
       },
       why: "Cheaper labour may be less skilled and slower, and a lower price may raise sales. Both are examples of interdependent variances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-12", o: "e2f", type: "mc", marks: 2, diff: 2,
-      stem: "Selby Ltd reports an adverse fixed overhead volume variance of $9,000. What does it mean?",
+      stem: "Tobermory Ltd reports an adverse fixed overhead volume variance of $9,000. What does it mean?",
       options: [
         "Output was below budget, so $9,000 less overhead was absorbed",
         "Fixed overhead cost $9,000 more than budgeted",
@@ -1455,7 +1455,7 @@
         3: "A fall in contribution from lower sales is the sales volume variance."
       },
       why: "The volume variance shows that producing less than budget absorbed less fixed overhead. It does not measure any change in what was spent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-13", o: "e2f", type: "mc", marks: 2, diff: 3,
@@ -1468,16 +1468,16 @@
         3: "This adds the two adverse variances and ignores the price saving."
       },
       why: "Net effect = $4,000 (F) - $6,500 (A) - $1,800 (A) = $4,300 adverse. The saving on price was outweighed by the extra cost it caused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-14", o: "e2f", type: "match", marks: 2, diff: 1,
-      stem: "Which manager is usually responsible for each variance?",
+      stem: "At Lymm Ltd the human resources manager agrees all pay rates, the sales manager sets selling prices, the purchasing manager chooses suppliers and the production manager runs the shop floor. Which manager is responsible for each variance?",
       rows: ["Labour rate", "Sales price", "Material price", "Labour efficiency"],
       cols: ["Purchasing manager", "Production manager", "Sales manager", "Human resources manager"],
       answer: [3, 2, 0, 1],
-      why: "Pay rates are set through human resources, selling prices by sales, purchase prices by purchasing, and the speed of work is controlled in production.",
-      rev: []
+      why: "Responsibility follows control: at Lymm, pay rates are agreed by human resources, selling prices by sales, purchase prices by purchasing, and the speed of work is controlled in production.",
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-15", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1495,7 +1495,7 @@
         3: "The price variance says nothing about production's performance."
       },
       why: "When a standard no longer reflects market prices, the variance shows the standard is out of date rather than a change in performance; the standard should be revised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2g: when to investigate, causes and action
@@ -1511,7 +1511,7 @@
         3: "$1,100 ÷ $25,000 = 4.4%, within the limit."
       },
       why: "Only material usage exceeds the limit: $2,100 ÷ $40,000 = 5.25%. Significant favourable variances are investigated as well as adverse ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-02", o: "e2g", type: "mr", marks: 2, diff: 1,
@@ -1530,7 +1530,7 @@
         4: "Individual variances can be significant even if the total nets to zero."
       },
       why: "An investigation is worthwhile when its benefit exceeds its cost and when the cause is controllable, so that action can follow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-03", o: "e2g", type: "mc", marks: 2, diff: 2,
@@ -1548,7 +1548,7 @@
         3: "Ideal standards are often missed in practice; that is why variances are expected."
       },
       why: "An ideal standard assumes perfect conditions, so small adverse variances are expected and carry less weight than under an attainable standard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-04", o: "e2g", type: "match", marks: 2, diff: 2,
@@ -1562,7 +1562,7 @@
       cols: ["Measurement error", "Out-of-date standard", "Inefficiency", "Random fluctuation"],
       answer: [3, 0, 2, 1],
       why: "Patternless swings are random; miscoding is a recording error; carelessness is operational inefficiency; a standard overtaken by events is out of date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-05", o: "e2g", type: "mc", marks: 2, diff: 1,
@@ -1580,7 +1580,7 @@
         3: "A steady market price rise is a lasting cause, not a random fluctuation."
       },
       why: "An out-of-date standard should be revised so that future variances measure real performance against a realistic target.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-06", o: "e2g", type: "mc", marks: 2, diff: 2,
@@ -1598,7 +1598,7 @@
         3: "A market rise means paying more than the standard price."
       },
       why: "Waste changes the quantity used, which affects the usage variance. The price variance depends only on the price paid per unit of material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-07", o: "e2g", type: "mr", marks: 2, diff: 2,
@@ -1617,7 +1617,7 @@
         4: "Better training should make work faster: a favourable efficiency variance."
       },
       why: "An adverse efficiency variance means more hours than standard for the output: inexperienced staff and awkward material both slow work down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-08", o: "e2g", type: "match", marks: 2, diff: 2,
@@ -1626,11 +1626,11 @@
       cols: ["Expenditure", "Capacity", "Efficiency"],
       answer: [0, 1, 2, 0],
       why: "Rent and insurance change what is spent: expenditure. Fewer hours worked than budgeted affects capacity. Working faster than standard affects efficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-09", o: "e2g", type: "mc", marks: 2, diff: 1,
-      stem: "Zennor Ltd's investigation finds that a small usage variance is a random fluctuation around the standard. What action should it take?",
+      stem: "Applecross Ltd's investigation finds that a small usage variance is a random fluctuation around the standard. What action should it take?",
       options: [
         "Retrain the operators to remove the waste",
         "Raise the standard usage for future periods",
@@ -1644,7 +1644,7 @@
         3: "Random fluctuation is not a recording error."
       },
       why: "Random fluctuations have no single controllable cause and even out over time, so no action is worthwhile.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-10", o: "e2g", type: "mc", marks: 2, diff: 1,
@@ -1662,7 +1662,7 @@
         3: "The variance did not come from how staff worked."
       },
       why: "A measurement or recording error is fixed by correcting the records; once corrected, the variance disappears.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-11", o: "e2g", type: "match", marks: 2, diff: 2,
@@ -1676,7 +1676,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Trends reveal lasting causes. Investigating every small variance costs more than it saves. Uncontrollable causes are not the manager's fault. Large favourable variances may reveal loose standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-12", o: "e2g", type: "num", marks: 2, diff: 1,
@@ -1688,7 +1688,7 @@
         "To one decimal place: 8.1% (above 7.5%, so it is investigated)."
       ],
       why: "Expressing a variance as a percentage of the standard cost it relates to shows its significance, which a firm compares with its investigation limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-13", o: "e2g", type: "mc", marks: 2, diff: 3,
@@ -1707,7 +1707,7 @@
         2: "Changing the standard before finding the cause would hide a real problem."
       },
       why: "Each month is below the limit, but a steady adverse trend suggests a lasting cause, such as wear on a machine, which should be found early.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-14", o: "e2g", type: "mc", marks: 2, diff: 2,
@@ -1725,11 +1725,11 @@
         3: "The cause is controllable by the business, so action is needed even if not by production."
       },
       why: "The variance is interdependent with a favourable price variance. The firm should compare the net effect and change the buying policy if the saving does not cover the extra usage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2g-15", o: "e2g", type: "mc", marks: 2, diff: 2,
-      stem: "An investigation at Eskdale Ltd would cost $3,000. If the cause of a variance were found and corrected, the saving would be about $1,200 in total. What should Eskdale do?",
+      stem: "An investigation at Lochinver Ltd would cost $3,000. If the cause of a variance were found and corrected, the saving would be about $1,200 in total. What should Lochinver do?",
       options: [
         "Investigate, as all adverse variances must be explained",
         "Not investigate, as the cost exceeds the expected benefit",
@@ -1743,7 +1743,7 @@
         3: "Nothing shows the variance is random; the decision rests on cost and benefit."
       },
       why: "A variance is worth investigating only when the expected benefit of correcting its cause exceeds the cost of the investigation: here $1,200 is less than $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2h: working back from variances
@@ -1757,7 +1757,7 @@
         "Actual price = $31,500 ÷ 5,000 = $6.30 a litre."
       ],
       why: "Price variance = AQ x SP - actual cost. An adverse variance means actual cost exceeded AQ x SP, so add it, then divide by the quantity bought.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-02", o: "e2h", type: "num", marks: 2, diff: 2,
@@ -1769,7 +1769,7 @@
         "Actual hours = 3,600 - 180 = 3,420."
       ],
       why: "Efficiency variance = (standard hours - actual hours) x standard rate. Favourable means fewer hours than standard, so subtract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-03", o: "e2h", type: "mc", marks: 2, diff: 2,
@@ -1782,18 +1782,18 @@
         3: "This is the actual output; with a volume variance, budget differs from actual."
       },
       why: "Volume variance = (actual - budgeted output) x $9 = -$5,400, so the shortfall is 600 units and budgeted output = 7,400 + 600 = 8,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-04", o: "e2h", type: "num", marks: 2, diff: 1,
-      stem: "Kelso Ltd budgeted fixed overhead of $72,000. Its fixed overhead expenditure variance was $3,800 favourable. What was the actual fixed overhead? Give your answer to the nearest $.",
+      stem: "Kirriemuir Ltd budgeted fixed overhead of $72,000. Its fixed overhead expenditure variance was $3,800 favourable. What was the actual fixed overhead? Give your answer to the nearest $.",
       answer: { value: 68200, dp: 0, unit: "$" },
       steps: [
         "Expenditure variance = budget - actual.",
         "Favourable means actual was below budget: $72,000 - $3,800 = $68,200."
       ],
       why: "A favourable expenditure variance means less was spent than budgeted, so actual overhead is the budget less the variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-05", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -1805,7 +1805,7 @@
         "Standard per unit = 4,500 ÷ 900 = 5 kg."
       ],
       why: "Usage variance = (SQ - AQ) x SP. Adverse means more was used than standard, so the standard quantity is actual less the variance in kg.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-06", o: "e2h", type: "mc", marks: 2, diff: 2,
@@ -1818,7 +1818,7 @@
         3: "This is only the difference per hour, $1,040 ÷ 2,600."
       },
       why: "Actual cost = 2,600 x $12 - $1,040 = $30,160, so the actual rate = $30,160 ÷ 2,600 = $11.60 an hour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-07", o: "e2h", type: "num", marks: 2, diff: 2,
@@ -1829,7 +1829,7 @@
         "Favourable means sales above budget: 4,000 + 300 = 4,300 units."
       ],
       why: "Under marginal costing the sales volume variance is (actual - budgeted units) x standard contribution per unit; favourable means more units were sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-08", o: "e2h", type: "num", marks: 2, diff: 2,
@@ -1841,7 +1841,7 @@
         "Actual price = $96,250 ÷ 2,500 = $38.50."
       ],
       why: "Sales price variance = actual revenue - actual units x standard price. Adverse means revenue was below standard, so subtract the variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-09", o: "e2h", type: "mc", marks: 2, diff: 2,
@@ -1854,7 +1854,7 @@
         3: "This is the standard cost of actual output, before the variance."
       },
       why: "Standard cost of actual output = 1,500 x 3 x $4 = $18,000. Adverse total variance: actual = $18,000 + $2,200 = $20,200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-10", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -1866,7 +1866,7 @@
         "Budgeted fixed overhead = 4,600 x $20 = $92,000."
       ],
       why: "The absorption rate is budgeted overhead ÷ budgeted output, so once budgeted output is found from the volume variance, budgeted overhead is output x rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-11", o: "e2h", type: "num", marks: 2, diff: 2,
@@ -1877,7 +1877,7 @@
         "Adverse means fewer hours than budgeted: 15,000 - 550 = 14,450."
       ],
       why: "Capacity variance = (actual - budgeted hours) x rate per hour. An adverse capacity variance means fewer hours were worked than budgeted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-12", o: "e2h", type: "num", marks: 2, diff: 2,
@@ -1888,11 +1888,11 @@
         "Quantity bought = $1,700 ÷ $0.20 = 8,500."
       ],
       why: "Price variance = actual quantity x (standard price - actual price), so the quantity is the variance divided by the difference per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-13", o: "e2h", type: "mc", marks: 2, diff: 2,
-      stem: "Tummel Ltd's labour total variance was $1,200 adverse and its labour rate variance was $800 favourable. What was its labour efficiency variance?",
+      stem: "Tummel Ltd's labour total variance was $1,200 adverse and its labour rate variance was $800 favourable. There was no idle time. What was its labour efficiency variance?",
       options: ["$400 adverse", "$2,000 favourable", "$2,000 adverse", "$400 favourable"],
       answer: 2,
       wrong: {
@@ -1901,7 +1901,7 @@
         3: "This subtracts the sizes and gets the direction wrong too."
       },
       why: "Total = rate + efficiency. -$1,200 = +$800 + efficiency, so efficiency = -$2,000: $2,000 adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-14", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -1913,7 +1913,7 @@
         "Standard rate = $15,600 ÷ 5,200 = $3.00 an hour."
       ],
       why: "An adverse expenditure variance means actual cost exceeded the standard cost of the hours worked, so take it off the actual cost and divide by the hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-15", o: "e2h", type: "mc", marks: 2, diff: 3,
@@ -1926,7 +1926,7 @@
         2: "This is the standard hours for the output, not the number of units."
       },
       why: "Adverse: 100 hours ($1,500 ÷ $15) more than standard, so standard hours = 8,300 - 100 = 8,200 and output = 8,200 ÷ 2 = 4,100 units.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1955,7 +1955,7 @@
           answer: 1,
           wrong: { 0: "The price variance here uses the budgeted 1,200 benches instead of the 1,150 sold.", 2: "This values the volume variance at standard contribution ($115), the marginal costing basis.", 3: "The actual price ($245) was below standard, so the price variance is adverse." },
           why: "Price: $281,750 - 1,150 x $250 = $5,750 (A). Volume: (1,150 - 1,200) x $85 standard profit = $4,250 (A), as Kestrel uses absorption costing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-2", type: "num", marks: 2, diff: 1,
@@ -1967,7 +1967,7 @@
             "Usage variance = 200 x $9 = $1,800 (adverse)."
           ],
           why: "The usage variance values the gap between the standard quantity for actual output and the quantity used at the standard price.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-3", type: "match", marks: 2, diff: 2,
@@ -1976,7 +1976,7 @@
           cols: ["Favourable", "Adverse"],
           answer: [0, 0, 1, 1],
           why: "Materials price: $84,600 - $82,720 = $1,880 (F); total: $82,800 - $82,720 = $80 (F). Labour efficiency: (3,450 - 3,480) x $16 = $480 (A). Overhead expenditure: $17,400 - $18,270 = $870 (A).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-4", type: "num", marks: 2, diff: 2,
@@ -1988,7 +1988,7 @@
             "Efficiency variance = (3,450 - 3,480) x $16 = $480 (adverse)."
           ],
           why: "Efficiency compares the standard hours for actual output with the hours worked, not paid, at the standard rate; the idle hours have their own variance.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-5", type: "mc", marks: 2, diff: 3,
@@ -1997,16 +1997,16 @@
           answer: 3,
           wrong: { 0: "This uses the 3,600 hours paid; variable overhead variances use the 3,480 hours worked.", 1: "$1,020 (A) is the total variable overhead variance, not the expenditure part alone.", 2: "Spending was above the allowance and hours above standard, so both are adverse." },
           why: "Expenditure: 3,480 x $5 = $17,400 less $18,270 = $870 (A). Efficiency: (3,450 - 3,480) x $5 = $150 (A). Together they make the $1,020 (A) total.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2e", "e2f", "e2h"],
-      scenario: "Kestrel Moulding Ltd makes one product, a plastic housing, and uses standard absorption costing. Fixed overhead is absorbed on labour hours. Last month the buyer switched to a cheaper grade of plastic; the production manager says it is harder to mould and more of it is rejected. The standard cost card, the budget and the actual results for the month are below.",
+      scenario: "Plover Moulding Ltd makes one product, a plastic housing, and uses standard absorption costing. Fixed overhead is absorbed on labour hours. Last month the buyer switched to a cheaper grade of plastic; the production manager says it is harder to mould and more of it is rejected. The standard cost card, the budget and the actual results for the month are below.",
       table: {
-        caption: "Kestrel Moulding Ltd: last month",
+        caption: "Plover Moulding Ltd: last month",
         head: ["Item", "Standard or budget", "Actual"],
         rows: [
           ["Output (units)", "6,000", "5,700"],
@@ -2026,16 +2026,16 @@
             "$108,000 - $111,400 = -$3,400, so the size is $3,400 (adverse)."
           ],
           why: "The expenditure variance compares the original fixed overhead budget with actual spending, without flexing for output.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-2", type: "match", marks: 2, diff: 2,
-          stem: "Is each of Kestrel's fixed overhead variances favourable or adverse?",
+          stem: "Is each of Plover's fixed overhead variances favourable or adverse?",
           rows: ["Expenditure variance", "Volume variance", "Capacity variance", "Efficiency variance"],
           cols: ["Favourable", "Adverse"],
           answer: [1, 1, 0, 1],
           why: "Spending exceeded budget (A). Output 5,700 was below 6,000 (A). Hours worked, 12,300, exceeded the budgeted 12,000 (F). Hours worked exceeded the 11,400 standard for the output (A).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
@@ -2048,17 +2048,17 @@
             2: "This is the volume variance: (5,700 - 6,000) x $18."
           },
           why: "Standard hours = 5,700 x 2 = 11,400. Efficiency = (11,400 - 12,300) x $9 = $8,100 (adverse).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-4", type: "mr", marks: 2, diff: 3,
-          stem: "Which TWO conclusions do Kestrel's results support?",
+          stem: "Which TWO conclusions do Plover's results support?",
           options: [
             "The cheaper plastic may explain both a favourable material price variance and an adverse usage variance",
             "The favourable capacity variance shows that fixed overhead spending was below budget",
             "Slower moulding of the harder plastic may explain the adverse fixed overhead efficiency variance",
             "The adverse volume variance means $5,400 more cash was spent on fixed overhead",
-            "The favourable material price variance shows the buyer's decision clearly benefited Kestrel"
+            "The favourable material price variance shows the buyer's decision clearly benefited Plover"
           ],
           answer: [0, 2],
           wrong: {
@@ -2067,11 +2067,11 @@
             4: "The price saving ($3,520) must be set against the adverse usage and efficiency variances it caused."
           },
           why: "Material price: 17,600 x $5 - $84,480 = $3,520 (F); usage: (17,100 - 17,600) x $5 = $2,500 (A). Harder plastic also slows work, raising hours above standard.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-5", type: "num", marks: 2, diff: 2,
-          stem: "Kestrel's labour rate variance was $3,690 adverse. What was the actual rate paid per hour? Give your answer to two decimal places.",
+          stem: "Plover's labour rate variance was $3,690 adverse. What was the actual rate paid per hour? Give your answer to two decimal places.",
           answer: { value: 12.3, dp: 2, unit: "$" },
           steps: [
             "Standard cost of hours paid = 12,300 x $12 = $147,600.",
@@ -2079,10 +2079,10 @@
             "Actual rate = $151,290 ÷ 12,300 = $12.30 an hour."
           ],
           why: "Rate variance = actual hours x standard rate - actual cost; an adverse variance is added to find the actual cost, then divided by the hours paid.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
