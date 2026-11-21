@@ -232,7 +232,7 @@
       points: [
         { h: "What NPV is", t: "**Net present value** = present value of all the project's cash inflows less the present value of its outflows, each discounted at the **cost of capital**." },
         { h: "Timing conventions", t: "**Year 0** is now and is not discounted. A cash flow during a year is treated as arising at the **end** of that year, so year 1 uses the 1-year factor." },
-        { h: "Discount factors", t: "Factor = 1 ÷ (1 + r)^n, read from the **present value table** to 3 places. Equal yearly flows from year 1 use the **annuity table** factor once." },
+        { h: "Discount factors", t: "Factor = 1 ÷ (1 + r)ⁿ, read from the **present value table** to 3 places. Equal yearly flows from year 1 use the **annuity table** factor once." },
         { h: "Cash, not profit", t: "Use **cash flows**. Depreciation is not cash, so add it back to profit. Interest is left out: the discount rate already charges for the money tied up." },
         { h: "Do not forget", t: "Scrap or **residual value** is an inflow in the final year. **Working capital** is an outflow when it is put in and an inflow when it is released." },
         { h: "The decision", t: "**Positive NPV**: the project earns more than the cost of capital and adds to shareholders' wealth, so accept. **Negative NPV**: reject. Between mutually exclusive projects, pick the **higher NPV**." },
@@ -251,7 +251,7 @@
       terms: [
         { t: "Net present value (NPV)", d: "The sum of a project's cash flows, each discounted to today at the cost of capital." },
         { t: "Cost of capital", d: "The return investors require, used as the discount rate in investment appraisal." },
-        { t: "Discount factor", d: "The present value of $1 received after n years at a rate r: 1 ÷ (1 + r)^n." },
+        { t: "Discount factor", d: "The present value of $1 received after n years at a rate r: 1 ÷ (1 + r)ⁿ." },
         { t: "Annuity factor", d: "The present value of $1 received at the end of each year for n years, the sum of the n discount factors." },
         { t: "Residual value", d: "The cash an asset raises when it is sold or scrapped at the end of the project." }
       ],
@@ -287,14 +287,14 @@
         { h: "What IRR is", t: "The **internal rate of return** is the discount rate at which the project's **NPV is zero**: the present value of the inflows exactly equals the present value of the outflows." },
         { h: "The decision rule", t: "Accept if the IRR is **above the cost of capital**; reject if it is below. For a normal project this gives the same accept or reject answer as NPV." },
         { h: "Interpolation", t: "Find the NPV at two rates, ideally one **positive** and one **negative**. Then IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a), where a is the lower rate." },
-        { h: "Mind the signs", t: "NPVa - NPVb with a negative NPVb **adds** the two sizes: $3,000 - $(1,000) = $4,000. The formula also works with two positive NPVs, but the estimate is less accurate." },
+        { h: "Mind the signs", t: "NPVa - NPVb with a negative NPVb **adds** the two sizes: $3,000 - $(1,000) = $4,000. With two positive NPVs the same formula **extrapolates** beyond the higher rate, a less accurate estimate." },
         { h: "Only an estimate", t: "The **NPV profile** is a curve, but interpolation draws a straight line between two points, so the answer is approximate. Rates close to the IRR give a closer estimate." },
         { h: "Equal annual flows", t: "If the inflows are equal each year, outlay ÷ annual inflow gives the **annuity factor** at the IRR; find it in the annuity table on the row for the project's life." },
         { h: "Weak spots", t: "IRR ignores the **size** of a project, so it can rank mutually exclusive projects wrongly; then follow **NPV**. Cash flows that change sign more than once can give **several IRRs**." }
       ],
       visual: {
         kind: "chart", type: "line", title: "Fernleigh oven: NPV profile", x: "Discount rate (%)", y: "NPV ($)",
-        series: [{ label: "NPV", points: [[0, 16000], [5, 8757], [10, 2793], [15, -2172], [20, -6346]] }],
+        series: [{ label: "NPV", points: [[0, 16000], [5, 8759], [10, 2795], [15, -2170], [20, -6344]] }],
         note: "The curve crosses zero at the IRR, just under 13%."
       },
       terms: [
@@ -336,7 +336,7 @@
         { h: "Equal yearly flows", t: "Payback = outlay ÷ annual cash inflow. $50,000 ÷ $20,000 a year = 2.5 years." },
         { h: "Uneven flows", t: "Keep a **cumulative** total year by year. In the year it turns positive, fraction = amount still to recover at the start of that year ÷ that year's cash flow (assuming even flows within the year)." },
         { h: "Cash, not profit", t: "Use cash flows: add **depreciation** back to profit. To turn a fraction into months, multiply by 12." },
-        { h: "Discounted payback", t: "The same method using the **present values** of the cash flows at the cost of capital. It is always longer than simple payback for a normal project." },
+        { h: "Discounted payback", t: "The same method using the **present values** of the cash flows at the cost of capital. For a normal project it is always longer than simple payback, if it is reached at all within the project's life." },
         { h: "Strengths", t: "Simple to work out and explain; favours early cash, which helps **liquidity** and limits **risk** from distant forecasts; a quick first screen." },
         { h: "Weaknesses", t: "It ignores every cash flow **after** the payback period, so it does not measure total return. Simple payback also ignores the **time value of money**. It is not a measure of wealth: use NPV for that." }
       ],
@@ -369,7 +369,7 @@
         { wrong: "Divide the outlay by the average yearly inflow when flows are uneven.", right: "With uneven flows, build a cumulative total year by year." },
         { wrong: "Use the surplus at the end of the year for the fraction.", right: "Use the amount still to recover at the start of the year, divided by that year's flow." },
         { wrong: "Payback shows which project is most profitable.", right: "It ignores cash flows after payback, so it says nothing about total return." },
-        { wrong: "Discounted payback can be shorter than simple payback.", right: "Discounting shrinks every inflow, so for a normal project it is always longer." }
+        { wrong: "Discounted payback can be shorter than simple payback.", right: "Discounting shrinks every inflow, so for a normal project it is always longer, if it is reached at all." }
       ],
       check: {
         q: "A project costs $30,000 and brings in $12,000 of cash a year, evenly over each year. What is its payback period?",
@@ -388,7 +388,7 @@
       cols: ["Capital expenditure", "Revenue expenditure"],
       answer: [0, 1, 0, 1],
       why: "Buying an asset or adding to one (the machine, the loading bay) is capital expenditure. Servicing and repairs keep existing assets in their present condition, so they are revenue expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "num", marks: 2, diff: 2,
@@ -401,7 +401,7 @@
         "Capital expenditure = $28,000 + $400 + $1,200 = $29,600."
       ],
       why: "Capital expenditure is the cost of acquiring an asset and getting it ready to use. Costs of running it, such as tax, insurance and fuel, are revenue expenditure charged to profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-03", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -415,7 +415,7 @@
       answer: 1,
       wrong: { 0: "Screening comes before detailed evaluation, and a project is authorised before it is implemented.", 2: "A proposal must be identified before it can be screened, and evaluated before it is authorised.", 3: "Detailed evaluation comes before authorisation; approving a project before appraising it defeats the purpose." },
       why: "Proposals are identified, screened, appraised in detail, authorised, put into effect and finally reviewed with a post-completion audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 2,
       wrong: { 0: "The go-ahead is given at authorisation, before the project starts.", 1: "Depreciation follows accounting policy, not an audit of the project.", 3: "Buying controls check prices; the audit looks at whether the project delivered what was forecast." },
       why: "A post-completion audit compares actual costs and benefits with the appraisal. It improves future forecasting and discourages over-optimistic proposals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-05", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       answer: [1, 3],
       wrong: { 0: "Repairs are revenue expenditure and belong in the operating budgets.", 2: "Depreciation is not a payment; it goes in the budgeted statement of profit or loss.", 4: "Wages are running costs in the labour and overhead budgets, not capital expenditure." },
       why: "The capital expenditure budget sets out committed and newly approved asset projects, with their costs and when they are to be paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -458,7 +458,7 @@
       answer: 0,
       wrong: { 1: "Depreciation spreads the charge to profit, but the budget plans the spending and its timing, not the charge.", 2: "Operating budgets do reflect assets, for example through depreciation; this does not explain the budget's length.", 3: "Projects are authorised once; there is no rule that they are approved again each year." },
       why: "Large asset projects follow the long-term plan and their payments are spread over more than one year, so the capital budget looks several years ahead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "match", marks: 2, diff: 1,
@@ -472,7 +472,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Capital expenditure is held as an asset and depreciated. What the spending is for, not its size, decides whether it is capital or revenue; repairs are revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -481,7 +481,7 @@
       answer: 1,
       wrong: { 0: "Revenue expenditure keeps assets as they are; this adds to the asset.", 2: "A sunk cost is money already spent; the term does not classify the type of spending.", 3: "A period cost is charged in full to the period, which is how revenue expenditure is treated." },
       why: "Improving or enlarging a non-current asset gives benefits for more than one period, so the spending is capital expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "num", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
         "Total Q3 payments = $36,000 + $40,000 = $76,000."
       ],
       why: "The capital expenditure budget sets out when each project is paid for, which feeds the cash budget quarter by quarter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-10", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 3,
       wrong: { 0: "Capital payments are not charged to profit when paid; only depreciation reaches profit.", 1: "The payments also reach the cash budget and the depreciation reaches budgeted profit.", 2: "The capital budget feeds the cash budget, budgeted profit and the budgeted statement of financial position." },
       why: "Asset payments appear in the cash budget when made, the assets in the budgeted statement of financial position, and their depreciation in the budgeted statement of profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-11", o: "d4a", type: "mr", marks: 2, diff: 1,
@@ -523,7 +523,7 @@
       answer: [1, 3],
       wrong: { 0: "Net present value is a financial measure from the appraisal.", 2: "Payback is a financial measure of how fast cash is recovered.", 4: "Depreciation is a financial, accounting figure." },
       why: "Detailed evaluation looks beyond the numbers: effects on people, fit with strategy, quality and risk can all change whether a project should go ahead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-12", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       answer: 2,
       wrong: { 0: "Detailed evaluation works out costs and benefits; the proposal was stopped before that.", 1: "Authorisation approves projects that have been appraised; this one was not appraised.", 3: "A post-completion audit reviews a project after it has run." },
       why: "Screening is the early check that a proposal fits the organisation's strategy and limits, so that time is not spent appraising unsuitable projects.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-13", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       cols: ["Screening", "Detailed evaluation", "Authorisation", "Post-completion audit"],
       answer: [3, 1, 2, 0],
       why: "Screening checks fit early, detailed evaluation appraises the shortlist, authorisation approves spending at a suitable level, and the post-completion audit looks back at results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 1,
       wrong: { 0: "Legal fees on buying an asset are part of its cost, so capital expenditure.", 2: "Installation gets the asset ready to use and is part of its cost.", 3: "An extension adds to the asset, so it is capital expenditure." },
       why: "Replacing worn tyres keeps the van in its present working condition; it does not improve it, so it is revenue expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -569,7 +569,7 @@
       answer: 0,
       wrong: { 1: "Depreciation moves no cash, so it is not a payment in the capital budget.", 2: "Statement 2 is wrong: depreciation is not a cash payment.", 3: "Statement 1 is right: payments on committed projects still need cash and must be planned." },
       why: "The budget covers every project needing payment in the period, committed and new. Depreciation goes to budgeted profit, not to the payments in the capital budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4b: simple and compound interest, nominal and effective rates
@@ -583,7 +583,7 @@
         "Value = $8,000 + $1,920 = $9,920, or $8,000 x (1 + 4 x 0.06)."
       ],
       why: "Simple interest is paid on the original principal only, so the same $480 is added each year: V = P(1 + nr).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-02", o: "d4b", type: "mc", marks: 2, diff: 1,
@@ -592,7 +592,7 @@
       answer: 1,
       wrong: { 0: "This compounds for 3 years instead of 4: $8,000 x 1.06³.", 2: "This is simple interest, with no interest earned on interest.", 3: "This is only the interest earned, not the value of the deposit." },
       why: "Compound value = P(1 + r)ⁿ = $8,000 x 1.06⁴ = $8,000 x 1.26248 = $10,099.82, or $10,100.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-03", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
         "1.02⁴ = 1.082432, so the rate is 0.082432, or 8.24%."
       ],
       why: "The effective annual rate counts interest earned on interest within the year: (1 + rate per period)ⁿ - 1, with n periods in a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-04", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: 2,
       wrong: { 0: "This is the nominal rate, which ignores compounding within the year.", 1: "This compounds quarterly (3% a quarter), not monthly.", 3: "This is the monthly rate, not a yearly rate." },
       why: "The monthly rate is 12% ÷ 12 = 1%. Effective annual rate = 1.01¹² - 1 = 0.126825, or 12.68%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-05", o: "d4b", type: "num", marks: 2, diff: 3,
@@ -625,7 +625,7 @@
         "As a percentage: 0.72% (dividing 9% by 12 would give 0.75%, which is too high)."
       ],
       why: "To turn an effective annual rate into a rate for a shorter period, take the root: (1 + R)^(1/n) - 1. Dividing by 12 ignores compounding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-06", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
         "r = 0.06779, or 6.78%."
       ],
       why: "With compound interest the yearly rate is (V ÷ P)^(1/n) - 1. Dividing the 30% total growth by 4 (7.5%) would treat it as simple interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-07", o: "d4b", type: "num", marks: 2, diff: 1,
@@ -649,7 +649,7 @@
         "As a percentage: 4.8%."
       ],
       why: "Simple interest = P x r x n, so r = interest ÷ (P x n) = $2,400 ÷ ($12,500 x 4) = 4.8%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-08", o: "d4b", type: "mr", marks: 2, diff: 1,
@@ -664,7 +664,7 @@
       answer: [1, 3],
       wrong: { 0: "Over more than one period compound interest gives the higher value, as interest earns interest.", 2: "That describes simple interest; compound interest adds more each year.", 4: "Compound interest is added to the balance, not paid out; that is how it earns interest." },
       why: "Simple interest is always worked on the original principal; compound interest is worked on the growing balance, so interest earns interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-09", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -678,21 +678,21 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Compounding within the year raises the effective rate, and more often raises it more. The nominal rate is divided by the periods; an effective rate is converted with a root, not by division.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-10", o: "d4b", type: "mc", marks: 2, diff: 3,
       stem: "Which of the following savings accounts gives the highest effective annual rate of interest?",
       options: [
         "12.0% a year, compounded annually",
-        "11.8% a year, compounded half-yearly",
+        "11.8% a year, compounded quarterly",
         "11.5% a year, compounded monthly",
-        "11.6% a year, compounded quarterly"
+        "11.6% a year, compounded half-yearly"
       ],
       answer: 1,
-      wrong: { 0: "Compounded once a year its effective rate is 12.00%.", 2: "1.0095833¹² - 1 gives 12.13%.", 3: "1.029⁴ - 1 gives 12.11%." },
-      why: "Effective rates: 1.059² - 1 = 12.15%, above 12.13%, 12.11% and 12.00%. Nominal rates cannot be compared until compounding is counted.",
-      rev: []
+      wrong: { 0: "Compounded once a year, its effective rate is the nominal 12.00%; the highest nominal rate is not the highest effective rate.", 2: "(1 + 0.115 ÷ 12)¹² - 1 gives 12.13%: monthly compounding does not make up for the lower nominal rate.", 3: "1.058² - 1 gives 11.94%." },
+      why: "Effective rates: 1.0295⁴ - 1 = 12.33%, above 12.13%, 12.00% and 11.94%. Nominal rates cannot be compared until compounding is counted.",
+      rev: ['fact']
     },
     {
       id: "d4b-11", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
         "Value = $20,000 x 1.126493 = $22,529.85, or $22,530."
       ],
       why: "Rate and number of periods must match: a quarterly rate is compounded over the number of quarters, V = P(1 + r)ⁿ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-12", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
       answer: 2,
       wrong: { 0: "This is simple interest on the original $10,000.", 1: "This is year 2's interest, on the balance of $10,500.", 3: "This is the total interest for all 3 years." },
       why: "At the start of year 3 the balance is $10,000 x 1.05² = $11,025. Interest for year 3 = $11,025 x 5% = $551.25.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-13", o: "d4b", type: "mc", marks: 2, diff: 1,
@@ -722,7 +722,7 @@
       answer: 3,
       wrong: { 0: "This is compound interest: $4,000 x (1.08⁵ - 1).", 1: "This is one year's interest only.", 2: "This is the total repaid, principal plus interest." },
       why: "Simple interest = P x r x n = $4,000 x 0.08 x 5 = $1,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-14", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       answer: 1,
       wrong: { 0: "This compares a nominal rate with an effective one; Bank A's effective rate is higher.", 2: "Half-yearly compounding lifts Bank A's effective rate above 6%.", 3: "This compounds the full 6% twice (1.06² - 1) instead of 3% twice." },
       why: "Bank A: 1.03² - 1 = 6.09% effective, above Bank B's 6.05% (yearly compounding, so nominal equals effective).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-15", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
         "Effective annual rate = 1.195618 - 1 = 0.195618, or 19.56% (the nominal rate is 18%)."
       ],
       why: "The effective annual rate is (1 + monthly rate)¹² - 1. It is above the nominal 18% because interest is charged on interest each month.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4c: compounding and discounting, annuities and perpetuities
@@ -761,7 +761,7 @@
         "Present value = $50,000 x 0.735 = $36,750."
       ],
       why: "Discounting brings a future sum back to today: PV = sum x (1 + r)⁻ⁿ, the factor read from the present value table.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-02", o: "d4c", type: "mc", marks: 2, diff: 1,
@@ -770,7 +770,7 @@
       answer: 3,
       wrong: { 0: "This is simple interest: $15,000 x (1 + 5 x 0.07).", 1: "This compounds for 4 years instead of 5.", 2: "This discounts the sum (x 0.713) instead of compounding it." },
       why: "Compounding: $15,000 x 1.07⁵ = $15,000 x 1.40255 = $21,038.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-03", o: "d4c", type: "num", marks: 2, diff: 1,
@@ -781,7 +781,7 @@
         "Present value = $12,000 x 3.791 = $45,492."
       ],
       why: "Equal sums at each year end from year 1 form an annuity: PV = yearly sum x annuity factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
       answer: 3,
       wrong: { 0: "This uses the 4-year annuity factor (3.170), as if the four sums started in year 1.", 1: "This subtracts the 3-year factor (4.355 - 2.487), losing the year 3 sum.", 2: "This uses the 6-year factor (4.355) and counts years 1 and 2, which have no sum." },
       why: "Years 3 to 6 = annuity factor for 6 years less that for 2 years: 4.355 - 1.736 = 2.619. PV = $8,000 x 2.619 = $20,952.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-05", o: "d4c", type: "num", marks: 2, diff: 1,
@@ -801,7 +801,7 @@
         "$6,000 ÷ 0.08 = $75,000."
       ],
       why: "The present value of a perpetuity starting at the end of year 1 is the yearly sum divided by the discount rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-06", o: "d4c", type: "mc", marks: 2, diff: 3,
@@ -810,7 +810,7 @@
       answer: 0,
       wrong: { 1: "This discounts the $75,000 by one year (x 0.893) instead of two.", 2: "This is the value of a perpetuity starting in year 1, with no delay.", 3: "This discounts by three years (x 0.712); sum ÷ r already gives the value a year before the first sum." },
       why: "$9,000 ÷ 0.12 = $75,000 is the value at the end of year 2, one year before the first sum. Discount 2 years: $75,000 x 0.797 = $59,775.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-07", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
         "Present value = $80,000 + $4,000 = $84,000."
       ],
       why: "A perpetuity in advance is one sum now plus an ordinary perpetuity from year 1: sum + sum ÷ r.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-08", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
         "PV = $10,000 x (1 + 3.170) = $10,000 x 4.170 = $41,700."
       ],
       why: "An annuity in advance is valued as sum x (1 + annuity factor for one year fewer), since the first sum is already at today's value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-09", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: 2,
       wrong: { 0: "This repays the loan with no interest at all.", 1: "This adds 8% simple interest for 5 years and divides by 5.", 3: "This uses the 4-year annuity factor (3.312) instead of the 5-year factor." },
       why: "The instalments are an annuity whose present value is the loan: instalment = $100,000 ÷ 3.993 = $25,044.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-10", o: "d4c", type: "num", marks: 2, diff: 1,
@@ -855,7 +855,7 @@
         "$30,000 x 0.705 = $21,150."
       ],
       why: "The sum to invest now is found by discounting the target amount: PV = future sum x discount factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-11", o: "d4c", type: "mr", marks: 2, diff: 1,
@@ -870,7 +870,7 @@
       answer: [2, 4],
       wrong: { 0: "That is compounding; discounting finds today's value of a future sum.", 1: "A later sum is discounted more, so its present value is lower.", 3: "An annuity factor is the sum of each year's own discount factor, not one factor x 5." },
       why: "PV = sum ÷ (1 + r)ⁿ, so a higher rate or a later date gives a lower present value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-12", o: "d4c", type: "match", marks: 2, diff: 1,
@@ -884,7 +884,7 @@
       cols: ["Discount factor", "Annuity factor", "Sum ÷ r"],
       answer: [1, 0, 2, 0],
       why: "A single sum uses the discount factor for its year; equal sums for a set number of years use the annuity factor; equal sums forever are a perpetuity, sum ÷ r.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-13", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
         "Total = $8,930 + $11,955 + $14,240 = $35,125."
       ],
       why: "Unequal sums cannot use an annuity factor: each is discounted with the factor for its own year, then the results are added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-14", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -910,21 +910,21 @@
         "Yearly sum = $10,000."
       ],
       why: "Rearranging PV = sum x annuity factor gives sum = PV ÷ annuity factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-15", o: "d4c", type: "mc", marks: 2, diff: 3,
       stem: "Ines can choose one of these offers. Using the tables at 12%, which has the highest present value?",
       options: [
-        "$25,000 received now",
-        "$7,000 a year at the end of years 1 to 5",
+        "$24,000 received now",
+        "$6,800 a year at the end of years 1 to 5",
         "$40,000 received at the end of year 4",
-        "$3,000 a year at the end of every year forever"
+        "$3,200 a year forever, the first at the end of year 2"
       ],
       answer: 2,
-      wrong: { 0: "A sum now is worth its face value, $25,000.", 1: "$7,000 x 3.605 = $25,235.", 3: "$3,000 ÷ 0.12 = $25,000." },
-      why: "$40,000 x 0.636 = $25,440, the highest of $25,000, $25,235, $25,440 and $25,000.",
-      rev: []
+      wrong: { 0: "A sum received now is already at today's value: $24,000.", 1: "$6,800 x 3.605 = $24,514; only the undiscounted total of $34,000 makes it look the largest.", 3: "$3,200 ÷ 0.12 = $26,667 is its value at the end of year 1; discounted one year (x 0.893) it is $23,813. Forgetting the delay makes it look the best." },
+      why: "$40,000 x 0.636 = $25,440, above $24,514 (the annuity), $24,000 (now) and $23,813 (the delayed perpetuity).",
+      rev: ['fact']
     },
 
     // d4d: cash flows not profit, relevant cash flows
@@ -940,7 +940,7 @@
       answer: 0,
       wrong: { 1: "The money has already been spent; no decision now can change it.", 2: "Spreading a past cost over the life is an accounting idea, not a future cash flow.", 3: "It has been paid whether or not the product goes ahead, so it is not incremental." },
       why: "Only future, incremental cash flows are relevant. Money already spent is a sunk cost and is ignored.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-02", o: "d4d", type: "num", marks: 2, diff: 3,
@@ -954,7 +954,7 @@
         "Relevant cost = $720 + $1,600 = $2,320."
       ],
       why: "Material held with no other use is valued at what is given up (scrap value); material to be bought at its purchase price. The original cost is sunk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-03", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -963,7 +963,7 @@
       answer: 1,
       wrong: { 0: "This counts the wage but not the contribution lost on the other work.", 2: "This counts the lost contribution but not the wage, which is still paid.", 3: "The staff are not idle: using them costs their wage and the contribution lost." },
       why: "Scarce labour moved from other work costs its wage plus the contribution given up: 200 x ($15 + $10) = $5,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-04", o: "d4d", type: "mr", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: [0, 3],
       wrong: { 1: "Depreciation is not a cash flow; the machine's cost is counted when paid.", 2: "Total head office costs are unchanged, so the share is not incremental.", 4: "The cost of finance is allowed for in the discount rate; counting interest as well would count it twice." },
       why: "Lost rent is an opportunity cost and the new salary is an incremental cash flow; both arise only because of the project.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-05", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -992,7 +992,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [1, 0, 1, 0],
       why: "The study is sunk and book value is an accounting figure, not cash. Lost contribution and the sale proceeds are future cash flows caused by the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-06", o: "d4d", type: "mc", marks: 2, diff: 1,
@@ -1006,7 +1006,7 @@
       answer: 1,
       wrong: { 0: "Profit can be higher or lower than cash flow in any year.", 2: "Cash flows exclude depreciation, as it moves no cash.", 3: "Profit can be forecast for several years; that is not the reason." },
       why: "Profit contains items such as depreciation and accruals and varies with accounting policy. Cash flows show when money actually moves, which discounting needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-07", o: "d4d", type: "num", marks: 2, diff: 2,
@@ -1020,7 +1020,7 @@
         "Relevant cash flow = $60,000 (or $75,000 - $15,000)."
       ],
       why: "Only incremental cash counts: contribution less the project's own cash fixed costs. Depreciation and unchanged apportioned overheads are left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-08", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1034,16 +1034,16 @@
       answer: 3,
       wrong: { 0: "Discounting already charges for the use of money; deducting interest too counts it twice.", 1: "The investment is the asset's cost; interest is not part of it.", 2: "The source of finance does not change the treatment; the discount rate covers it." },
       why: "The discount rate reflects the cost of finance, so interest and loan repayments are left out of the cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-09", o: "d4d", type: "mc", marks: 2, diff: 2,
       stem: "Corran Ltd owns a machine with a book value of $20,000. It could sell the machine today for $12,000, or use it in a new project. What is the relevant cost at year 0 of using the machine in the project?",
-      options: ["$9,000", "$0", "$20,000", "$12,000"],
+      options: ["$8,000", "$0", "$20,000", "$12,000"],
       answer: 3,
-      wrong: { 0: "This deducts a later resale value from today's proceeds, mixing up two different years.", 1: "Owning the machine does not make it free: the $12,000 sale is given up.", 2: "Book value is an accounting figure, not a cash flow." },
+      wrong: { 0: "This is the loss on sale (book value less sale proceeds), an accounting figure, not the cash given up.", 1: "Owning the machine does not make it free: the $12,000 sale is given up.", 2: "Book value is an accounting figure, not a cash flow." },
       why: "Using the machine gives up the $12,000 it could be sold for today, an opportunity cost. Its book value is not relevant.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1057,7 +1057,7 @@
       answer: 2,
       wrong: { 0: "The working capital is released when the project ends, giving the cash back.", 1: "Tying up cash in inventory is a cash flow even though it is not an expense in profit.", 3: "Spreading the sum over the years is a profit idea; the cash is paid at the start." },
       why: "Working capital is a cash outflow when it is put in and a cash inflow when it is released at the end of the project.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-11", o: "d4d", type: "num", marks: 2, diff: 3,
@@ -1070,7 +1070,7 @@
         "Relevant cash flow = $80,000 - $14,000 - $20,000 = $46,000."
       ],
       why: "Relevant cash flows are the changes in cash the product causes, including contribution lost elsewhere. Depreciation and unchanged overheads are left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-12", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1079,7 +1079,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: a cost incurred either way is not incremental.", 1: "Statement 1 is also right: a committed cost is paid whatever is decided.", 3: "Both describe costs the decision cannot change, which are not relevant." },
       why: "Relevant cash flows change with the decision. Committed costs and costs incurred either way do not, so both are left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-13", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -1093,7 +1093,7 @@
       cols: ["Sunk cost", "Opportunity cost", "Committed cost", "Incremental cost"],
       answer: [0, 1, 2, 3],
       why: "Past spending is sunk; a benefit given up is an opportunity cost; a contractual cost paid anyway is committed; a cost that arises only with the project is incremental.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-14", o: "d4d", type: "mr", marks: 2, diff: 2,
@@ -1108,7 +1108,7 @@
       answer: [2, 4],
       wrong: { 0: "Profit does not allow for the time value of money; discounting cash flows does.", 1: "Cash flows leave out non-cash items such as depreciation.", 3: "Cash flows record exactly when money moves; that is their strength." },
       why: "Discounting needs the timing of each sum, which cash flows give. Cash is also free of policy choices such as depreciation methods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-15", o: "d4d", type: "mc", marks: 2, diff: 1,
@@ -1122,7 +1122,7 @@
       answer: 2,
       wrong: { 0: "Scrap proceeds arise only because of the project, so they are relevant.", 1: "Extra working capital is a cash outflow caused by the project.", 3: "Temporary staff are hired only for the project, so their wages are incremental." },
       why: "The factory rent is paid whether or not the project goes ahead; apportioning a share to it does not create a new cash flow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-16", o: "d4d", type: "num", marks: 2, diff: 2,
@@ -1134,7 +1134,7 @@
         "The $6.00 paid for the inventory is sunk."
       ],
       why: "Material regularly used and replaced is valued at its replacement cost, whether it comes from inventory or is bought.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d4e: net present value
     {
@@ -1150,7 +1150,7 @@
         "NPV = $52,348 - $50,000 = $2,348."
       ],
       why: "NPV is the sum of every cash flow discounted at the cost of capital. The year 0 outlay is already in today's terms (factor 1.000).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-02", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1159,7 +1159,7 @@
       answer: 0,
       wrong: { 1: "This is 5 x $22,000 - $80,000: the inflows have not been discounted.", 2: "This is the present value of the inflows only; the $80,000 outlay has not been deducted.", 3: "This discounts every inflow at the year 5 factor (0.567), as if all came at the end of year 5." },
       why: "Present value of inflows = $22,000 x 3.605 = $79,310. NPV = $79,310 - $80,000 = $(690), a negative NPV, so the line earns less than 12%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-03", o: "d4e", type: "num", marks: 2, diff: 2,
@@ -1172,7 +1172,7 @@
         "NPV = $139,830 - $120,000 = $19,830."
       ],
       why: "The resale value is a cash inflow at the end of the press's life, so it is discounted at the year 4 factor and added to the present value of the yearly inflows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1186,7 +1186,7 @@
       answer: 3,
       wrong: { 0: "Any negative NPV, however small, means the project reduces shareholders' wealth.", 1: "NPV measures cash return against the cost of capital, not accounting profit; the project may still show a profit.", 2: "It may earn a positive return, but less than the 9% investors require, so it should be rejected." },
       why: "A negative NPV at the cost of capital means the project's return (its IRR) is below 9%, so it would reduce shareholders' wealth and should be rejected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-05", o: "d4e", type: "mr", marks: 2, diff: 1,
@@ -1201,7 +1201,7 @@
       answer: [0, 2],
       wrong: { 1: "NPV is a money amount; IRR gives a percentage.", 3: "NPV needs a discount rate, the cost of capital, which can be hard to estimate.", 4: "NPV uses every cash flow over the project's life; ignoring later flows is a weakness of payback." },
       why: "NPV discounts each cash flow, so it allows for the time value of money, and it includes every cash flow over the whole life of the project.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-06", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1210,7 +1210,7 @@
       answer: 2,
       wrong: { 0: "This discounts the profit of $8,000; depreciation is not a cash flow and must be added back.", 1: "This is 3 x $28,000 - $60,000: the cash flows have not been discounted.", 3: "This is the present value of the inflows; the $60,000 outlay has not been deducted." },
       why: "Depreciation = $60,000 ÷ 3 = $20,000 a year, so cash flow = $8,000 + $20,000 = $28,000. NPV = $28,000 x 2.487 - $60,000 = $69,636 - $60,000 = $9,636.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-07", o: "d4e", type: "num", marks: 2, diff: 3,
@@ -1223,7 +1223,7 @@
         "NPV = $84,070 + $10,680 - $85,000 = $9,750."
       ],
       why: "Working capital is a cash outflow when it is put in and an inflow when it is released. Because the release is later, its present value is less than the outlay, which lowers the NPV.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-08", o: "d4e", type: "match", marks: 2, diff: 2,
@@ -1237,7 +1237,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Positive NPV means a return above the cost of capital. Each cash flow must be discounted, not simply added. A higher rate makes later inflows worth less. Financing costs are left out because the discount rate already allows for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-09", o: "d4e", type: "mc", marks: 2, diff: 3,
@@ -1246,7 +1246,7 @@
       answer: 1,
       wrong: { 0: "This treats the rent as paid at the end of each year ($10,000 x 3.170), but it is paid in advance.", 2: "This is $64,000 - $40,000: no cash flow has been discounted.", 3: "This counts five rent payments ($10,000 x (1 + 3.170)); there are only four." },
       why: "Inflows: $16,000 x 3.170 = $50,720. Rent at years 0-3: $10,000 x (1.000 + 2.487) = $34,870. NPV = $50,720 - $34,870 = $15,850.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-10", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1255,7 +1255,7 @@
       answer: 0,
       wrong: { 1: "A higher rate gives smaller discount factors, so later inflows are worth less, not more.", 2: "Every inflow after year 0 is discounted more heavily, so the NPV changes.", 3: "The NPV falls, but it turns negative only if the IRR is below 12%; that cannot be told from the facts given." },
       why: "The outlay at year 0 is not discounted, while every later inflow has a smaller present value at 12% than at 10%, so the NPV of a normal project falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-11", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1265,7 +1265,7 @@
       answer: 2,
       wrong: { 0: "This adds the undiscounted inflows of $270,000 and deducts the outlay.", 1: "This is the present value of the inflows; the $200,000 outlay has not been deducted.", 3: "This treats each inflow as arising at the start of its year, using the factor of the year before." },
       why: "Present value of inflows = $52,620 + $61,520 + $60,750 + $23,680 = $198,570. NPV = $198,570 - $200,000 = $(1,430), so the project earns slightly less than 14%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-12", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1274,7 +1274,7 @@
       answer: 3,
       wrong: { 0: "This deducts the full $10,000, ignoring that it arises in year 3 and must be discounted.", 1: "This discounts the fall at the year 2 factor (0.826) instead of the year 3 factor.", 2: "This is the present value of the fall itself, not the revised NPV." },
       why: "The fall in NPV is the present value of the lost inflow: $10,000 x 0.751 = $7,510. Revised NPV = $12,000 - $7,510 = $4,490.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-13", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1288,7 +1288,7 @@
       answer: 1,
       wrong: { 0: "NPV is a single figure for the whole project in present value terms, not a yearly profit.", 2: "Payback is a period of time, not a money amount; NPV does not measure it.", 3: "That describes undiscounted cash; NPV is after discounting every flow to today." },
       why: "NPV is the surplus of discounted inflows over discounted outflows: the increase in shareholders' wealth, measured in today's money, after paying the cost of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-14", o: "d4e", type: "num", marks: 2, diff: 2,
@@ -1300,7 +1300,7 @@
         "NPV = $76,158 + $2,675 - $70,000 = $8,833."
       ],
       why: "Equal yearly savings are discounted with one annuity factor; the resale value is a single sum in year 6 and uses that year's discount factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-15", o: "d4e", type: "mr", marks: 2, diff: 2,
@@ -1315,7 +1315,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation is not a cash flow and is left out.", 3: "The cost of capital is the rate investors require; uncertainty is not handled by lowering it.", 4: "NPV includes every cash flow over the project's life." },
       why: "By convention the outlay is at year 0 (factor 1.000) and a cash flow arising during a year is treated as arising at its end, so year n uses the n-year factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d4f: internal rate of return
     {
@@ -1330,7 +1330,7 @@
         "IRR = 8% + 4.37% = 12.37%, or 12.4% to one decimal place."
       ],
       why: "The IRR lies where NPV is zero, between the rate giving a positive NPV and the rate giving a negative one. Interpolation assumes NPV falls in a straight line between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-02", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1339,7 +1339,7 @@
       answer: 2,
       wrong: { 0: "This puts the size of the negative NPV ($2,200) on top of the fraction instead of the NPV at the lower rate.", 1: "This is the midpoint of the two rates, ignoring the sizes of the NPVs.", 3: "This divides by $3,300 - $2,200 = $1,100, ignoring the minus sign; NPVa - NPVb = $5,500." },
       why: "IRR = 10% + [$3,300 ÷ ($3,300 + $2,200)] x (20% - 10%) = 10% + 0.6 x 10% = 16%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-03", o: "d4f", type: "num", marks: 2, diff: 2,
@@ -1352,7 +1352,7 @@
         "IRR = 10% + ($7,550 ÷ $8,715) x 10% = 10% + 8.66% = 18.66%, or 18.7%."
       ],
       why: "One rate gives a positive NPV and the other a negative one, so the IRR lies between them; interpolation estimates where the NPV crosses zero.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-04", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1366,7 +1366,7 @@
       answer: 2,
       wrong: { 0: "At a rate below the IRR the NPV of a normal project is positive, not negative.", 1: "At the IRR itself, 14%, the NPV is zero by definition.", 3: "An IRR above the cost of capital is the reason to accept, not to reject." },
       why: "The NPV is zero at the IRR of 14%. At the lower rate of 11% the inflows are worth more, so the NPV is positive and the project should be accepted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-05", o: "d4f", type: "match", marks: 2, diff: 2,
@@ -1380,7 +1380,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "IRR is the rate giving zero NPV. Interpolation draws a straight line across a curve, so it only estimates. Above the cost of capital, NPV is positive. IRR ignores project size, so it can rank alternatives differently from NPV.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-06", o: "d4f", type: "mr", marks: 2, diff: 2,
@@ -1395,7 +1395,7 @@
       answer: [1, 3],
       wrong: { 0: "IRR is a discounting method, so it does allow for the time value of money.", 2: "IRR uses every cash flow of the project; this is a weakness of payback.", 4: "The IRR decision rule is precisely to compare it with the cost of capital." },
       why: "As a percentage, IRR says nothing about how much wealth a project adds, so a small project can beat a larger, better one. Cash flows that change sign more than once can give several IRRs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-07", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1410,11 +1410,11 @@
       answer: 2,
       wrong: { 0: "The IRR of about 15% is above the 12% cost of capital, which is the reason to accept.", 1: "At 20% the NPV is negative; the line crosses zero just above 15%, not at 20%.", 3: "At 10% the NPV is still well above zero, so the IRR is higher than 10%." },
       why: "The IRR is where the NPV profile crosses zero, just above 15%. It is above the 12% cost of capital, so the NPV at 12% is positive and the project should be accepted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-08", o: "d4f", type: "num", marks: 2, diff: 3,
-      stem: "Sefton Ltd has worked out that a project has an NPV of $9,000 at 10% and $2,000 at 15%. Using the interpolation formula with these two rates, estimate the project's IRR. Give your answer as a percentage to one decimal place.",
+      stem: "Sefton Ltd has worked out that a project has an NPV of $9,000 at 10% and $2,000 at 15%. Using the IRR formula with these two rates, which here extends the straight line beyond 15% (extrapolation), estimate the project's IRR. Give your answer as a percentage to one decimal place.",
       answer: { value: 16.4, dp: 1, unit: "%" },
       steps: [
         "IRR = a + [NPVa ÷ (NPVa - NPVb)] x (b - a).",
@@ -1423,8 +1423,8 @@
         "1.2857 x (15% - 10%) = 6.43%.",
         "IRR = 10% + 6.43% = 16.43%, or 16.4%."
       ],
-      why: "Both NPVs are positive, so the IRR lies above 15%; the formula extends the straight line beyond the higher rate. Here the two NPVs are subtracted, as both have the same sign.",
-      rev: []
+      why: "Both NPVs are positive, so the IRR lies above 15%: the formula is used to extrapolate, extending the straight line beyond the higher rate. NPVa - NPVb is $9,000 - $2,000, as both have the same sign.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-09", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1438,7 +1438,7 @@
       answer: 2,
       wrong: { 0: "The further apart the rates, the more the straight line strays from the curved NPV profile.", 1: "With both NPVs positive the IRR is found by extending the line beyond the points, which is less accurate.", 3: "The estimate depends on the rates, because the NPV profile is a curve, not a straight line." },
       why: "Interpolation replaces the curved NPV profile with a straight line. The line is closest to the curve over a short stretch that brackets the point where NPV is zero.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-10", o: "d4f", type: "num", marks: 2, diff: 3,
@@ -1451,8 +1451,8 @@
         "NPVa - NPVb = $2,940 + $1,840 = $4,780.",
         "IRR = 10% + ($2,940 ÷ $4,780) x 5% = 10% + 3.08% = 13.08%, or 13.1%."
       ],
-      why: "The NPV is positive at 10% and negative at 15%, so the IRR lies between them, a little nearer 15% than the midpoint because the positive NPV is the larger.",
-      rev: []
+      why: "The NPV is positive at 10% and negative at 15%, so the IRR lies between them, above the midpoint of 12.5% because the positive NPV is the larger.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-11", o: "d4f", type: "mc", marks: 2, diff: 3,
@@ -1466,7 +1466,7 @@
       answer: 0,
       wrong: { 1: "IRR ignores project size; a higher percentage on a smaller sum can add less wealth.", 2: "How far the IRR exceeds the cost of capital still ignores the amount of wealth created.", 3: "Both machines are acceptable; the choice between them follows the higher NPV." },
       why: "For mutually exclusive projects NPV gives the right ranking, because it measures the wealth each adds in today's money. Machine N adds $8,000 more.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-12", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1480,7 +1480,7 @@
       answer: 3,
       wrong: { 0: "Table factors are given to three places; rounding is not the main reason.", 1: "The cost of capital plays no part in calculating the IRR.", 2: "If NPV did fall in a straight line, interpolation would be exact." },
       why: "The NPV profile is a curve. Interpolation joins two points on it with a straight line, so the point where the line crosses zero differs slightly from the true IRR.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-13", o: "d4f", type: "num", marks: 2, diff: 2,
@@ -1492,7 +1492,7 @@
         "So the IRR is 10%."
       ],
       why: "With equal yearly inflows the IRR is the rate whose annuity factor for the project's life equals outlay ÷ yearly inflow; no interpolation is needed when the factor appears in the table.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-14", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1506,7 +1506,7 @@
       answer: 1,
       wrong: { 0: "IRR is based on discounted cash flows, not profit.", 2: "This describes an accounting rate of return, which ignores the time value of money.", 3: "This is the cost of capital, the rate the IRR is compared with." },
       why: "At the IRR the discounted inflows exactly match the discounted outflows, so the NPV is zero.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-15", o: "d4f", type: "mr", marks: 2, diff: 2,
@@ -1521,7 +1521,7 @@
       answer: [0, 3],
       wrong: { 1: "Cash flows that change sign more than once can give several IRRs.", 2: "IRR is a percentage; NPV shows the amount of wealth added.", 4: "IRR needs the same cash flow forecasts as NPV." },
       why: "IRR discounts the cash flows, so it allows for the time value of money, and its percentage form is easy to understand and compare with the cost of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d4g: payback, simple and discounted
     {
@@ -1533,7 +1533,7 @@
         "$90,000 ÷ $25,000 = 3.6 years."
       ],
       why: "When every year brings the same cash, dividing the outlay by the yearly inflow gives how many years it takes to recover it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-02", o: "d4g", type: "num", marks: 2, diff: 2,
@@ -1547,7 +1547,7 @@
         "Payback = 2 + 0.6 = 2.6 years."
       ],
       why: "With uneven flows a cumulative total shows the year in which the outlay is recovered; the fraction of that year is the amount still to recover divided by that year's cash flow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-03", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1556,21 +1556,21 @@
       answer: 3,
       wrong: { 0: "This uses the $10,000 surplus at the end of year 3 as the fraction (2 + 10/40), instead of the $30,000 still to recover at the start of year 3.", 1: "This divides the outlay by the average yearly inflow ($80,000 ÷ $32,500 = 2.46 years); flows are uneven, so a cumulative total is needed.", 2: "This counts only whole years; the outlay is recovered part-way through year 3." },
       why: "Cumulative cash is $(60,000) after year 1 and $(30,000) after year 2. Year 3 recovers the rest: $30,000 ÷ $40,000 = 0.75 of a year, 9 months. Payback = 2 years 9 months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-04", o: "d4g", type: "num", marks: 2, diff: 3,
-      stem: "Bampton Ltd can spend $50,000 on a project that brings in $20,000 a year for 4 years. Its cost of capital is 12% (discount factors 0.893, 0.797, 0.712, 0.636 for years 1 to 4). What is the discounted payback period? Assume the present value of each year's flow is recovered evenly within that year. Give your answer in years to one decimal place.",
+      stem: "Bampton Ltd can spend $51,000 on a project that brings in $20,000 a year for 4 years. Its cost of capital is 12% (discount factors 0.893, 0.797, 0.712, 0.636 for years 1 to 4). What is the discounted payback period? Assume the present value of each year's flow is recovered evenly within that year. Give your answer in years to one decimal place.",
       answer: { value: 3.2, dp: 1, unit: "years" },
       steps: [
         "Present values: $17,860, $15,940, $14,240, $12,720.",
-        "Cumulative present value: year 1 $(32,140); year 2 $(16,200); year 3 $(1,960); year 4 $10,760.",
-        "Discounted payback falls in year 4, with $1,960 still to recover at its start.",
-        "Fraction = $1,960 ÷ $12,720 = 0.15.",
-        "Discounted payback = 3 + 0.15 = 3.15 years, or 3.2 years."
+        "Cumulative present value: year 1 $(33,140); year 2 $(17,200); year 3 $(2,960); year 4 $9,760.",
+        "Discounted payback falls in year 4, with $2,960 still to recover at its start.",
+        "Fraction = $2,960 ÷ $12,720 = 0.23.",
+        "Discounted payback = 3 + 0.23 = 3.23 years, or 3.2 years."
       ],
-      why: "Discounted payback uses the present values of the cash flows at the cost of capital; simple payback here would be 2.5 years, and discounting makes it longer.",
-      rev: []
+      why: "Discounted payback uses the present values of the cash flows at the cost of capital; simple payback here would be 2.55 years, and discounting makes it longer.",
+      rev: ['fact']
     },
     {
       id: "d4g-05", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1584,7 +1584,7 @@
       answer: 1,
       wrong: { 0: "Payback is one of the simplest methods to explain.", 2: "Simple payback uses undiscounted cash flows and needs no cost of capital.", 3: "Payback favours projects that recover their cost quickly." },
       why: "Payback stops counting once the outlay is recovered, so a project with large later cash flows can be rejected in favour of a quicker but less valuable one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-06", o: "d4g", type: "mr", marks: 2, diff: 1,
@@ -1599,11 +1599,11 @@
       answer: [0, 3],
       wrong: { 1: "Simple payback uses undiscounted cash flows; discounted payback allows for the time value of money.", 2: "It ignores cash flows after payback, so it cannot measure total return.", 4: "Cash flows after the payback period are left out." },
       why: "Payback is easy to work out and explain, and by favouring early cash it helps a business short of cash and reduces exposure to distant, uncertain forecasts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-07", o: "d4g", type: "mc", marks: 2, diff: 2,
-      stem: "A project has an outlay now followed by cash inflows in later years, and the cost of capital is above zero. How does its discounted payback period compare with its simple payback period?",
+      stem: "A project has an outlay now followed only by cash inflows, the cost of capital is above zero, and the outlay is recovered within the project's life even on a discounted basis. How does its discounted payback period compare with its simple payback period?",
       options: [
         "It is always longer",
         "It is always shorter",
@@ -1611,9 +1611,9 @@
         "It is longer only when the NPV is negative"
       ],
       answer: 0,
-      wrong: { 1: "Discounting reduces each inflow, so it takes longer, not shorter, to recover the outlay.", 2: "A positive NPV does not stop the discounted inflows being smaller than the cash inflows.", 3: "It is longer for every such project, whatever the sign of the NPV." },
+      wrong: { 1: "Discounting reduces each inflow, so it takes longer, not shorter, to recover the outlay.", 2: "A positive NPV does not stop the discounted inflows being smaller than the cash inflows.", 3: "It is longer for every such project; the size of the NPV does not change that." },
       why: "Each inflow's present value is smaller than the inflow itself, while the year 0 outlay is unchanged, so recovering the outlay always takes longer on a discounted basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-08", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1627,7 +1627,7 @@
       answer: 0,
       wrong: { 2: "A shorter payback does not mean more wealth: payback ignores cash flows after the payback period.", 1: "Meeting the target only makes both acceptable; it does not choose between them.", 3: "Paying back nearer the target is no merit in itself; the choice rests on the NPV." },
       why: "Payback is a screen of liquidity and risk; the choice that maximises wealth is the project with the higher NPV, which counts every cash flow in today's money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-09", o: "d4g", type: "match", marks: 2, diff: 2,
@@ -1637,7 +1637,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "P: $40,000 ÷ $15,000 = 2.7 years. Q: $55,000 by year 3, so 3 + 5/30 = 3.2 years. R: $65,000 by year 3, so 3 + 5/50 = 3.1 years. S: $45,000 by year 2, so 2 + 5/10 = 2.5 years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-10", o: "d4g", type: "num", marks: 2, diff: 1,
@@ -1648,7 +1648,7 @@
         "In months: 3.833 x 12 = 46 months (3 years 10 months)."
       ],
       why: "With equal yearly savings, payback is outlay ÷ yearly saving; multiplying the years by 12 gives months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-11", o: "d4g", type: "num", marks: 2, diff: 2,
@@ -1662,7 +1662,7 @@
         "Discounted payback = 2 + 0.80 = 2.8 years."
       ],
       why: "Discounted payback is found as simple payback is, but on the present values; the fraction uses the present value of the year in which recovery happens.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-12", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1671,7 +1671,7 @@
       answer: 1,
       wrong: { 0: "This divides the outlay by the average yearly cash flow ($80,000 ÷ 4 = $20,000); with uneven flows a cumulative total is needed.", 2: "This divides the $14,000 still to recover by the year 2 cash flow ($18,000) instead of the year 3 flow.", 3: "This uses profit; depreciation of $12,000 a year must be added back to find cash flow." },
       why: "Cash flows = profit + $12,000: $16,000, $18,000, $22,000, $24,000. Cumulative: $(32,000), $(14,000), then recovered in year 3: 2 + $14,000 ÷ $22,000 = 2.6 years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-13", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1685,7 +1685,7 @@
       answer: 1,
       wrong: { 0: "Discounted payback still stops counting once the outlay is recovered.", 2: "It is the other way round: discounting deals with the time value of money, not with later cash flows.", 3: "Discounting shrinks the inflows, so the discounted period is longer." },
       why: "Discounting each flow at the cost of capital deals with the time value of money, but like simple payback the method ignores all cash flows after the outlay is recovered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-14", o: "d4g", type: "mr", marks: 2, diff: 3,
@@ -1700,7 +1700,7 @@
       answer: [0, 2],
       wrong: { 1: "Cash flows after the discounted payback period are ignored.", 3: "Discounting shrinks the inflows, so it is longer than simple payback.", 4: "IRR is a rate of return, not a period; the two measures are unrelated in this way." },
       why: "Discounted payback works on present values. The cumulative present value at the end of the project's life is its NPV, so if the outlay is never recovered, the NPV is below zero.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-15", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1709,7 +1709,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: cash flows after payback play no part.", 1: "Statement 1 is also correct: simple payback adds undiscounted cash flows.", 3: "Both are well-known weaknesses of simple payback." },
       why: "Simple payback adds cash flows without discounting them and stops once the outlay is recovered, so both statements describe its weaknesses.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1725,7 +1725,7 @@
           cols: ["Relevant", "Not relevant"],
           answer: [1, 1, 1, 0],
           why: "The survey is sunk, depreciation is not cash, and total overheads do not change. The lost rent is an opportunity cost caused by the project.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-2", type: "num", marks: 2, diff: 2,
@@ -1737,7 +1737,7 @@
             "Present value = $39,000 x 3.791 = $147,849."
           ],
           why: "The yearly flow is the same in years 1 to 5, so it is an annuity: net relevant flow x annuity factor.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-3", type: "mc", marks: 2, diff: 2,
@@ -1746,7 +1746,7 @@
           answer: 2,
           wrong: { 0: "This multiplies the quarterly rate by 4, ignoring compounding.", 1: "This compounds for 3 quarters instead of 4.", 3: "This is the quarterly rate, not a yearly rate." },
           why: "Effective annual rate = 1.02⁴ - 1 = 0.0824, or 8.24%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-4", type: "mc", marks: 2, diff: 3,
@@ -1755,7 +1755,7 @@
           answer: 0,
           wrong: { 1: "This uses the 3-year factor (2.487) as if the savings started in year 1.", 2: "This subtracts the 3-year factor (3.791 - 2.487), losing the year 3 saving.", 3: "This uses the full 5-year factor, counting years 1 and 2, which have no savings." },
           why: "Years 3 to 5 = annuity factor for 5 years less that for 2 years: 3.791 - 1.736 = 2.055. PV = $45,000 x 2.055 = $92,475.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-5", type: "mr", marks: 2, diff: 2,
@@ -1770,10 +1770,10 @@
           answer: [1, 3],
           wrong: { 0: "Depreciation moves no cash; it goes to budgeted profit.", 2: "The survey has already been paid and buys no asset.", 4: "Cleaning keeps the line in its present condition, so it is revenue expenditure." },
           why: "Buying the line is capital expenditure, and its payment appears in the cash budget when made; it reaches profit over time as depreciation.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d4-02", area: "d", o: ["d4e", "d4f", "d4g"],
@@ -1793,7 +1793,7 @@
             "NPV = $291,530 - $250,000 = $41,530."
           ],
           why: "Each year's cash flow, including the sale proceeds in year 5, is discounted at 10%; the year 0 outlay is deducted undiscounted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-2", type: "num", marks: 2, diff: 2,
@@ -1806,7 +1806,7 @@
             "IRR = 10% + 0.7013 x 10% = 17.01%, or 17.0%."
           ],
           why: "The NPV is positive at 10% and negative at 20%, so the IRR lies between them; interpolation estimates the rate at which it is zero.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-3", type: "num", marks: 2, diff: 2,
@@ -1819,7 +1819,7 @@
             "Payback = 3.125 years, or 3.1 years."
           ],
           why: "A cumulative total of the undiscounted cash flows shows the outlay is recovered early in year 4; the fraction is the amount still to recover over that year's cash flow.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-4", type: "mc", marks: 2, diff: 3,
@@ -1828,7 +1828,7 @@
           answer: 2,
           wrong: { 0: "This is the simple payback period, using undiscounted cash flows.", 1: "This divides the $50,370 still to recover by the undiscounted year 4 cash flow ($80,000) instead of its present value ($54,640).", 3: "This divides the outlay by the average present value of the yearly flows ($291,530 ÷ 5); with uneven flows a cumulative total is needed." },
           why: "Cumulative present value is $(50,370) after year 3 ($72,720 + $74,340 + $52,570 = $199,630). Year 4 brings $54,640: 3 + $50,370 ÷ $54,640 = 3.92, about 3.9 years.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-5", type: "match", marks: 2, diff: 2,
@@ -1837,10 +1837,10 @@
           cols: ["Accept", "Reject"],
           answer: [0, 0, 1, 1],
           why: "NPV of $41,530 is positive and the IRR of about 17% is above 10%, so both point to accepting. Payback of 3.1 years exceeds the 3-year target, and the company requires both tests, so the machine is rejected despite adding wealth.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
