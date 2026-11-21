@@ -19,6 +19,11 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   const n = await page.locator('.gl').count();
   ok(n > 0, `the lesson marks terms (${n})`);
   ok(await page.locator('button .gl, a .gl').count() === 0, 'no term marked inside a button or a link');
+  // a marked step, point or trap stays one piece of text (in a grid or flex parent, loose pieces break the layout)
+  await page.evaluate(() => document.querySelectorAll('.lc-steps li[hidden], .lc-answer[hidden]').forEach(e => { e.hidden = false; }));
+  await page.waitForTimeout(300);
+  const split = await page.evaluate(() => [...document.querySelectorAll('.lc-steps li, .ac-steps li')].filter(li => li.querySelector('.gl') && [...li.childNodes].filter(n => n.nodeType === 1 || n.nodeValue.trim()).length > 1).length);
+  ok(split === 0, `marked steps stay one piece of text (${split} split)`);
   const first = page.locator('.lc .gl:visible').first();
   if (await first.count()) {
     await first.click(); await page.waitForTimeout(150);
