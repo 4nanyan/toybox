@@ -130,7 +130,7 @@
       answer: 1,
       wrong: { 0: "A fixed budget includes variable costs too; 'fixed' refers to the single activity level, not the type of cost.", 2: "A budget updated regularly for the latest outlook is a rolling budget.", 3: "Approval does not define it; a fixed budget is about being set at one activity level." },
       why: "A fixed budget is drawn up for one planned level of activity and stays at that level, whatever activity is actually achieved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -144,7 +144,7 @@
       answer: 2,
       wrong: { 0: "A budget changed whenever spending runs over would remove any control; flexing changes only for activity.", 1: "Building from zero with each cost justified is zero-based budgeting.", 3: "Adding a period as each one ends describes a rolling budget." },
       why: "A flexible budget separates fixed, variable and semi-variable costs, so the budgeted cost can be recalculated for any level of activity within the relevant range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       answer: 3,
       wrong: { 0: "The fixed budget was set for lower output, so variable costs would look overspent purely because of volume.", 1: "Last year's costs reflect a different period and output, not this period's plan.", 2: "The master budget is a fixed budget at the planned output, with the same volume problem." },
       why: "Comparing actual costs with the budget flexed to actual output removes the effect of the higher volume, leaving differences caused by spending and efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-04", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -171,7 +171,7 @@
         "The remaining $8,000 ($238,000 - $230,000) is overspending at the actual output."
       ],
       why: "The extra 1,500 units should cost $20 each in variable cost; fixed costs do not change. That $30,000 is volume, not overspending, which is why a flexed budget is used for control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-05", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -185,7 +185,7 @@
       answer: 1,
       wrong: { 0: "Ingredient costs rise and fall with output, so they should be judged against a flexed budget.", 2: "Pay per call is a variable cost that moves with calls handled, so it needs flexing.", 3: "Fuel varies with deliveries, so a fixed budget would mix volume with spending." },
       why: "Salaried legal staff are a fixed cost and the workload is predictable, so the budget would not change with activity anyway; a fixed budget gives a fair spending limit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-06", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -200,7 +200,7 @@
       answer: [0, 3],
       wrong: { 1: "Costs that vary with output need flexing; a fixed budget would mix volume with spending.", 2: "Uncertain volume means actual activity is likely to differ, which calls for a flexible budget.", 4: "Wide swings in output make a fixed budget misleading for cost control." },
       why: "If activity is predictable, actual activity will be close to plan; if costs are fixed or discretionary, they do not change with activity. Either way flexing would change little, so a fixed budget works.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-07", o: "d3a", type: "match", marks: 2, diff: 1,
@@ -214,7 +214,7 @@
       cols: ["Fixed budget", "Flexible budget"],
       answer: [0, 1, 0, 1],
       why: "A fixed budget is set at one planned level and suits fixed or discretionary spending limits. A flexible budget is recalculated for actual activity, so the comparison isolates spending from volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-08", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -223,7 +223,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: if output is above plan, variable costs exceed the fixed budget even with good control.", 1: "Statement 1 is also correct: flexible budgets are used in planning at several levels, not only after the period.", 3: "Both statements describe standard features of fixed and flexible budgets." },
       why: "Flexible budgets help planning (several levels prepared in advance) and control (flexed afterwards). A fixed-budget report mixes volume with spending, so higher output alone can show an adverse variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-09", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -237,7 +237,7 @@
       answer: 2,
       wrong: { 0: "This is a reason: lower output reduces variable costs whether or not spending was controlled.", 1: "This is a reason: volume and spending effects are combined in one figure.", 3: "This is a reason: savings from low volume can hide a higher cost per unit." },
       why: "A flexed budget also uses budgeted prices, so using budgeted prices is not what makes the fixed budget misleading. The problem is the activity level: it was set for more output than was achieved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-10", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 0,
       wrong: { 1: "This compares actual costs with the fixed budget for 10,000 units, so the lower volume hides the overspend.", 2: "The size is right but actual costs are above the flexed budget, so the variance is adverse.", 3: "$30,000 is the difference between the fixed and flexed budgets, the effect of volume, not a spending variance." },
       why: "Variable cost per unit = $150,000 ÷ 10,000 = $15. Flexed budget = 8,000 x $15 = $120,000. Actual $130,000 is $10,000 more, so the variance is $10,000 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-11", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -260,7 +260,7 @@
       answer: 1,
       wrong: { 0: "Flexing changes the budget for activity only; matching it to actual spending would remove all control.", 2: "Fixed costs stay in a flexed budget at their budgeted amount; they are not removed.", 3: "A flexed budget keeps budgeted prices, so price differences remain as variances." },
       why: "Output usually follows sales, which a production manager does not control. Flexing removes the volume effect, so the remaining variances reflect spending and efficiency the manager can influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-12", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -274,7 +274,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Flexing depends on knowing each cost's behaviour, so costs must be split. A fixed budget still sets targets and spending limits. Actual sales are still compared with the original plan to see the effect of selling more or fewer units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-13", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -288,7 +288,7 @@
       answer: 3,
       wrong: { 0: "Control is the main use of a flexed budget: actual is compared with the budget at actual output.", 1: "Fixed costs are included at their budgeted amount; they are just not flexed.", 2: "Flexible budgets can be prepared in advance at several activity levels for planning." },
       why: "A flexible budget relies on each cost being split into fixed and variable parts. For semi-variable and stepped costs the split is an estimate, often from the high-low method, and may be wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-14", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -297,7 +297,7 @@
       answer: 2,
       wrong: { 0: "A fixed budget is prepared for one level of activity only.", 1: "A rolling budget is extended by a period as each period ends; it is not about several activity levels.", 3: "A zero-based budget justifies each cost from nothing; it does not show several activity levels." },
       why: "A flexible budget can be prepared in advance at several activity levels to help planning, and later flexed to actual activity for control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-15", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
         "Check: 1,000 fewer units x $20 contribution = $20,000."
       ],
       why: "Fixed costs do not change when the budget is flexed, so the whole difference is the contribution lost on the 1,000 units not sold. This is the effect of volume, shown separately from spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d3b: flexing a budget
@@ -324,7 +324,7 @@
         "Budget cost allowance = $24,000 + $32,200 = $56,200."
       ],
       why: "The budget cost allowance is the fixed cost plus the variable rate times the actual activity. Only the variable part changes with output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: 2,
       wrong: { 0: "This leaves the cost at the 8,000-unit level and does not flex it.", 1: "This treats the whole $52,000 as variable ($52,000 x 10,500 ÷ 8,000), flexing the fixed part too.", 3: "This is only the variable part (10,500 x $4) and leaves out the fixed costs." },
       why: "Variable rate = ($68,000 - $52,000) ÷ 4,000 = $4; fixed = $52,000 - 8,000 x $4 = $20,000. Flexed cost = $20,000 + 10,500 x $4 = $62,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-03", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
         "Flexed budget profit = $238,000 - $150,000 = $88,000."
       ],
       why: "Revenue and variable costs are flexed in proportion to the 17,000 units; fixed overhead stays at $150,000. Flexing the whole profit pro rata ($110,500) would wrongly flex the fixed overhead too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-04", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
       answer: 3,
       wrong: { 0: "This compares actual cost with the fixed budget for 20,000 units, so the lower volume hides the overspend.", 1: "This flexes the fixed overhead too ($470,000 x 0.85 = $399,500), which understates the allowance.", 2: "The size is right, but actual costs exceed the flexed budget, so the variance is adverse." },
       why: "Variable cost per unit = $320,000 ÷ 20,000 = $16. Flexed cost = 17,000 x $16 + $150,000 = $422,000. Actual $455,000 is $33,000 more: adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-05", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
         "Flexed cost = $49,200 + $36,000 + $20,000 = $105,200."
       ],
       why: "A stepped fixed cost is flexed by counting the steps the actual output needs. Any part of a step needs a whole supervisor, so 3.28 rounds up to 4.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-06", o: "d3b", type: "mc", marks: 2, diff: 1,
@@ -381,7 +381,7 @@
       answer: 0,
       wrong: { 1: "This flexes all $18,000 in proportion to hours, including the fixed contract fee.", 2: "This is only the variable part (7,500 x $2) and leaves out the fixed fee.", 3: "This is the original budget at 6,000 hours, not flexed to 7,500 hours." },
       why: "Variable rate = ($18,000 - $6,000) ÷ 6,000 = $2 an hour. Flexed maintenance = $6,000 + 7,500 x $2 = $21,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-07", o: "d3b", type: "num", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
         "Difference = $900,000 - $882,000 = $18,000."
       ],
       why: "Revenue is flexed to actual units at the budgeted price. What remains, $18,000, is due to selling at a lower price than budgeted, not to the lower volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-08", o: "d3b", type: "match", marks: 2, diff: 1,
@@ -407,7 +407,7 @@
       cols: ["In proportion to output", "Left unchanged", "Changed in steps", "Variable part only"],
       answer: [3, 1, 0, 2],
       why: "Electricity is semi-variable, so only its rate per unit moves. Rent is fixed. Materials are variable and move in proportion. Supervision is a stepped fixed cost, changing when output crosses a step.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-09", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -416,7 +416,7 @@
       answer: 3,
       wrong: { 0: "This applies high-low without removing the $8,000 step, giving a variable rate of $10 and fixed costs of minus $10,000.", 1: "This uses the fixed costs below the step ($10,000), but 13,000 units is above 12,000.", 2: "This flexes the whole $90,000 in proportion ($9 a unit), treating the fixed costs as variable." },
       why: "Remove the step: variable rate = ($130,000 - $8,000 - $90,000) ÷ 4,000 = $8. Fixed below the step = $90,000 - $80,000 = $10,000, so $18,000 above it. At 13,000: $18,000 + 13,000 x $8 = $122,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-10", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -430,7 +430,7 @@
         "Flexed total cost = $156,800 + $60,000 = $216,800."
       ],
       why: "Fixed overhead per unit is a total spread over budgeted output; it is fixed in total. Using $40 x 5,600 = $224,000 would wrongly flex the fixed overhead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-11", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -440,7 +440,7 @@
       answer: 1,
       wrong: { 0: "This flexes the budgeted profit of $63,000 by 3,500 ÷ 4,000, treating fixed costs as variable.", 2: "This leaves out the $3,000 fixed part of laundry.", 3: "This is the original budget profit at 4,000 nights, not flexed." },
       why: "Contribution per night = $80 - $22 - $4 = $54. Flexed profit = 3,500 x $54 - $3,000 - $150,000 = $189,000 - $153,000 = $36,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-12", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -455,7 +455,7 @@
       answer: [1, 4],
       wrong: { 0: "It is flexed to the actual level of activity, not the planned one.", 2: "It keeps budgeted prices, so price differences appear as variances.", 3: "Fixed costs do not change with activity within the relevant range, so they are not flexed." },
       why: "Flexing recalculates variable costs (and revenue) for actual activity at budgeted rates, while fixed costs stay at their budgeted amounts unless a stepped cost moves to a new step.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-13", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       answer: 3,
       wrong: { 0: "This is the flexed budget profit, after deducting the $120,000 of fixed costs.", 1: "This is the original budgeted contribution at 10,000 units, not flexed.", 2: "This flexes the budgeted profit of $80,000 by 1.15, which is neither contribution nor a correct flexed profit." },
       why: "Contribution per unit = ($500,000 - $300,000) ÷ 10,000 = $20. Flexed contribution = 11,500 x $20 = $230,000. Fixed costs are deducted only after contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-14", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -478,7 +478,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The flexed budget needs actual output, so for control it is prepared after the period. Prices stay as budgeted and fixed costs do not move with output; a semi-variable cost moves only in its variable part.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-15", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
         "Units = $45,600 ÷ $3.80 = 12,000."
       ],
       why: "The budget cost allowance is the fixed part plus the variable rate times actual units, so removing the fixed part and dividing by the rate gives the activity level.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-16", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -499,7 +499,7 @@
       answer: 1,
       wrong: { 0: "This takes 95% of the $230,000 total, flexing the overhead's fixed part and administration too.", 2: "This treats production overhead as wholly variable ($60,000 x 0.95 = $57,000).", 3: "This flexes the whole 80% total in proportion ($194,000 x 19 ÷ 16), treating every cost as variable." },
       why: "Materials $4 and labour $3 a unit: 19,000 x $7 = $133,000. Overhead: rate = $8,000 ÷ 4,000 = $2, fixed $20,000, so $58,000. Administration $30,000. Total = $221,000.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -518,7 +518,7 @@
             "Flexed maintenance = $14,000 + 11,000 x $2 = $36,000."
           ],
           why: "The high-low method splits the semi-variable cost into a $2 variable rate and a $14,000 fixed part; only the variable part is flexed to 11,000 units.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-2", type: "mc", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
           answer: 3,
           wrong: { 0: "This flexes $40,000 by 11,000 ÷ 10,000, treating supervision as a variable cost.", 1: "This takes the midpoint between the two budget levels, as if the cost rose smoothly.", 2: "This keeps the cost at the 10,000-unit level, but 11,000 units needs a third supervisor." },
           why: "11,000 ÷ 5,000 = 2.2, and part of a step needs a whole supervisor, so 3 are needed: 3 x $20,000 = $60,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-3", type: "num", marks: 2, diff: 3,
@@ -541,7 +541,7 @@
             "Flexed profit = $550,000 - $402,000 = $148,000."
           ],
           why: "Each line is flexed by its own behaviour at budgeted prices: revenue, materials and labour in proportion, maintenance in its variable part, supervision by steps, rent unchanged.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-4", type: "match", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
           cols: ["Favourable", "Adverse"],
           answer: [0, 1, 0, 1],
           why: "Flexed figures: revenue $550,000 (actual $561,000, F), materials $132,000 (actual $136,400, A), labour $99,000 (actual $97,900, F), maintenance $36,000 (actual $37,500, A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-5", type: "mc", marks: 2, diff: 3,
@@ -564,10 +564,10 @@
           answer: 3,
           wrong: { 0: "Materials, maintenance and rent were all above their flexed budgets, so not every cost was well controlled.", 1: "Actual profit ($151,200) is $3,200 above the flexed budget profit ($148,000), not below it.", 2: "Flexed profit at 11,000 units is $7,000 above the fixed budget profit, so volume explains part of the gain." },
           why: "Flexed profit $148,000 less fixed budget profit $141,000 = $7,000 from volume (1,000 x $27 contribution less a $20,000 extra supervisor). Actual $151,200 less flexed $148,000 = $3,200 from price and cost performance.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d3-02", area: "d", o: ["d3a", "d3b"],
@@ -586,7 +586,7 @@
             "Check: $22,600 - 52,000 x $0.30 = $7,000."
           ],
           why: "High-low uses the highest and lowest activity levels only; the change in cost divided by the change in activity gives the variable rate, and the fixed element is what remains.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-02-2", type: "mc", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
           answer: 2,
           wrong: { 0: "This flexes the whole $22,000 by 38,500 ÷ 50,000, treating the fixed element as variable.", 1: "This is the original budget for 50,000 kg, not flexed to 38,500 kg.", 3: "This is only the variable part (38,500 x $0.30) and leaves out the $7,000 fixed element." },
           why: "Flexed energy = $7,000 + 38,500 x $0.30 = $7,000 + $11,550 = $18,550.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-02-3", type: "num", marks: 2, diff: 1,
@@ -607,7 +607,7 @@
             "Flexed staff costs = $30,000 + $7,700 = $37,700."
           ],
           why: "Staff costs are semi-variable: the salaried core team is fixed and only the agency part is flexed to 38,500 kg.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-02-4", type: "mc", marks: 2, diff: 3,
@@ -616,7 +616,7 @@
           answer: 3,
           wrong: { 0: "This flexes the budgeted profit of $13,500 by 38,500 ÷ 50,000, treating fixed costs as variable.", 1: "This keeps three vans, but 38,500 kg needs only two, so the van cost is $3,000.", 2: "This is the original budget profit for 50,000 kg, not flexed." },
           why: "Revenue 38,500 x $2.40 = $92,400. Costs: detergent $11,550, energy $18,550, staff $37,700, vans 2 x $1,500 = $3,000, premises $25,000, total $95,800. Flexed result = $92,400 - $95,800 = a loss of $3,400.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-02-5", type: "match", marks: 2, diff: 3,
@@ -630,10 +630,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Staff: $39,500 - $37,700 = $1,800 adverse. Detergent: $12,100 is below $15,000 but above the flexed $11,550. Energy: $18,200 is $350 below the flexed $18,550. Vans are a stepped cost, flexed by the two vans needed.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
