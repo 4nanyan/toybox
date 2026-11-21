@@ -627,7 +627,7 @@
         "Total expense = $33,000 + $27,000 + $8,000 = $68,000."
       ],
       why: "Research, development before the conditions are met and selling costs are expensed; only qualifying development costs from 1 October are capitalised.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d6c-11", o: "d6c", type: "mc", marks: 2, diff: 2,
