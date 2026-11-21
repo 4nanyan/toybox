@@ -123,13 +123,13 @@
         { h: "Not in the reconciliation", t: "**Under- or over-absorption** is already inside absorption costing profit, and both methods charge the same total of actual overhead over time, so it is not a separate reconciling item." }
       ],
       visual: {
-        kind: "chart", type: "bar", title: "Same sales, two profits ($000)",
+        kind: "chart", type: "bar", title: "Same sales each quarter ($000)",
         x: "Quarter", y: "Profit ($000)",
         series: [
-          { label: "Marginal costing", points: [["Q1: inventory up", 35], ["Q2: no change", 45], ["Q3: inventory down", 55]] },
-          { label: "Absorption costing", points: [["Q1: inventory up", 40], ["Q2: no change", 45], ["Q3: inventory down", 50]] }
+          { label: "Marginal costing", points: [["Q1: inventory up", 45], ["Q2: no change", 45], ["Q3: inventory down", 45]] },
+          { label: "Absorption costing", points: [["Q1: inventory up", 50], ["Q2: no change", 45], ["Q3: inventory down", 40]] }
         ],
-        note: "Rate $5 a unit; inventory up 1,000 units in Q1 and down 1,000 in Q3, so the gap is $5,000 each time."
+        note: "Marginal profit follows sales. Rate $5 a unit; inventory up 1,000 units in Q1 and down 1,000 in Q3, so the gap is $5,000."
       },
       terms: [
         { t: "Profit reconciliation", d: "A statement that explains the difference between absorption and marginal costing profit for a period." },
@@ -227,17 +227,17 @@
         "Contribution per unit = $40 - $26 = $14."
       ],
       why: "Contribution is selling price less all variable costs, production and selling alike. Fixed production overhead is never deducted in arriving at contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Bexley Pumps sells its product for $60. What is the contribution per unit?",
-      table: { caption: "Bexley Pumps: cost per unit", head: ["Item", "$"], rows: [["Direct materials", 18], ["Direct labour", 10], ["Variable production overhead", 6], ["Variable selling cost", 4], ["Fixed production overhead absorbed", 8]] },
-      options: ["$18", "$26", "$22", "$14"],
-      answer: 2,
-      wrong: { 0: "This deducts the fixed overhead absorbed and leaves out the selling cost: it is the gross profit per unit under absorption costing.", 1: "This leaves out the variable selling cost, which is a variable cost and must be deducted.", 3: "This also deducts the fixed production overhead, which is not part of contribution." },
-      why: "Contribution per unit = $60 - ($18 + $10 + $6 + $4) = $22. All variable costs, including selling, are deducted; fixed overhead is not.",
-      rev: []
+      stem: "Bexley Pumps budgeted to sell 10,000 pumps, and its costs per pump at that volume are shown below. It now expects to sell 12,000 pumps, with total fixed costs unchanged. What profit should it expect?",
+      table: { caption: "Bexley Pumps: per pump at 10,000 pumps", head: ["Item", "$"], rows: [["Selling price", 60], ["Variable cost", 42], ["Fixed cost", 12], ["Profit", 6]] },
+      options: ["$72,000", "$96,000", "$216,000", "$36,000"],
+      answer: 1,
+      wrong: { 0: "12,000 x $6 treats the $12 of fixed cost as if it were incurred on every extra pump, but total fixed costs do not change.", 2: "12,000 x $18 is the total contribution, before the fixed costs are deducted.", 3: "2,000 x $18 is only the rise in profit from the extra pumps, not the total profit." },
+      why: "Contribution per pump = $60 - $42 = $18; fixed costs = 10,000 x $12 = $120,000. Profit = 12,000 x $18 - $120,000 = $96,000.",
+      rev: ['fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -249,7 +249,7 @@
         "As a percentage: 36%. Fixed costs play no part."
       ],
       why: "The C/S ratio is contribution divided by sales revenue. Fixed costs are deducted only after contribution, so they do not enter the ratio.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -261,7 +261,7 @@
         "$108,000 - $80,000 = $28,000."
       ],
       why: "Under marginal costing profit is total contribution on units sold less the period's fixed costs. Units made but not sold earn no contribution yet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
       answer: 1,
       wrong: { 0: "200 x $9 uses a profit per unit that includes $6 of fixed cost, but fixed costs do not rise with the extra units.", 2: "200 x $50 is the extra revenue, before any costs.", 3: "200 x $35 is the extra variable cost, not the gain in profit." },
       why: "With fixed costs unchanged, each extra unit adds its contribution: $50 - $35 = $15. 200 x $15 = $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -285,7 +285,7 @@
       answer: [1, 3],
       wrong: { 0: "Variable selling costs, such as commission, are also deducted.", 2: "Total contribution rises and falls with volume; it is contribution per unit that stays constant.", 4: "Fixed production costs are not deducted in arriving at contribution." },
       why: "Contribution is sales less every variable cost, and it goes first to cover fixed costs; what remains after fixed costs is profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "match", marks: 2, diff: 1,
@@ -299,7 +299,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Contribution per unit is price less variable cost per unit, so it is constant if both are. Commission is a variable cost. Fixed costs do not affect contribution per unit, and contribution arises only on sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 3,
       wrong: { 0: "This compares the price with the full cost of $34, but the fixed overhead is incurred whether or not the order is taken.", 1: "The order does more than cover its own costs: each unit adds $4 of contribution.", 2: "$30,000 is the revenue, before deducting the variable costs of $26,000." },
       why: "As fixed costs do not change, profit rises by the contribution: 1,000 x ($30 - $26) = $4,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
         "$100,000 - $70,000 = $30,000."
       ],
       why: "With a constant C/S ratio, contribution is sales revenue times the ratio; deducting the fixed costs gives profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: 2,
       wrong: { 0: "$48,000 ÷ 8,000 also deducts the fixed costs: this is profit per unit.", 1: "$152,000 ÷ 8,000 is the variable cost per unit.", 3: "$240,000 ÷ 8,000 is the selling price per unit." },
       why: "Contribution = $240,000 - $152,000 = $88,000; $88,000 ÷ 8,000 units = $11 a unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
         "Profit = $54,000 - $50,000 = $4,000."
       ],
       why: "Each product's contribution is units sold times contribution per unit; together they pay the shared fixed costs, and the rest is profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       answer: 2,
       wrong: { 0: "Variable selling and distribution costs are also deducted.", 1: "Fixed production costs are not deducted in arriving at contribution.", 3: "Deducting fixed costs from contribution gives profit; contribution itself deducts only variable costs." },
       why: "Contribution deducts every variable cost, from production and from selling, and leaves the fixed costs to be covered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -361,7 +361,7 @@
       answer: 0,
       wrong: { 1: "Direct labour paid per unit varies with output, so it is a variable cost deducted in contribution.", 2: "Commission per unit sold is a variable selling cost, deducted in contribution.", 3: "Variable production overhead is a variable cost, deducted in contribution." },
       why: "Factory rent is a fixed cost: it does not change with volume, so it is deducted after contribution to reach profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "mc", marks: 2, diff: 3,
@@ -370,7 +370,7 @@
       answer: 1,
       wrong: { 0: "This assumes the reported loss disappears, but the $30,000 of fixed costs would remain and fall on other products.", 2: "The fixed costs are not saved: they continue whether or not Z is made.", 3: "Only the revenue is counted; the $60,000 of variable costs would be saved too." },
       why: "Dropping Z loses its contribution of $80,000 - $60,000 = $20,000 while the fixed costs stay, so profit falls by $20,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: price and variable cost per unit fix the ratio, whatever the volume.", 1: "Statement 1 is also true: that is how the ratio is defined.", 3: "Both statements are true." },
       why: "The C/S ratio is contribution ÷ sales. With constant price and unit variable cost, contribution per unit ÷ price is constant, so the ratio does not change with volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2b: profit under absorption and marginal costing, inventory valuation
@@ -394,7 +394,7 @@
         "Value = 1,500 x $19 = $28,500."
       ],
       why: "Marginal costing values inventory at variable production cost. Fixed production overhead is a period cost and selling costs are never inventoried.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -404,7 +404,7 @@
       answer: 0,
       wrong: { 1: "2,000 x $30 values inventory at variable production cost: that is marginal costing.", 2: "2,000 x $41 adds the variable selling cost, which is never part of inventory.", 3: "2,000 x $36 works the overhead rate on actual output ($96,000 ÷ 16,000) instead of budgeted output." },
       why: "Rate = $96,000 ÷ 12,000 = $8, so full production cost = $30 + $8 = $38. 2,000 x $38 = $76,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
         "Profit = $154,000 - $100,000 = $54,000."
       ],
       why: "Marginal costing deducts all fixed costs, production included, in the period incurred, from contribution earned on units sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -433,7 +433,7 @@
         "Less fixed selling and administration $25,000: profit = $135,500."
       ],
       why: "Absorption costing charges units sold at full production cost, then adjusts for under-absorbed overhead and deducts non-production costs as period costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -442,7 +442,7 @@
       answer: 3,
       wrong: { 0: "$24 is the variable production cost: it leaves out fixed production overhead.", 1: "$34 adds the variable selling cost, which is not a production cost.", 2: "$37 adds selling cost and $3 of administration cost per unit; neither is a production cost." },
       why: "Full production cost = variable production cost $24 + fixed production overhead ($120,000 ÷ 15,000 = $8) = $32.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -451,7 +451,7 @@
       answer: 0,
       wrong: { 1: "The size is right but the direction is reversed: more was absorbed than was spent.", 2: "This compares actual with budgeted spending; absorption depends on overhead absorbed on actual output.", 3: "500 extra units x $9 ignores the $2,000 overspend." },
       why: "Rate = $72,000 ÷ 8,000 = $9. Absorbed = 8,500 x $9 = $76,500, more than the $74,000 spent, so $2,500 is over-absorbed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "match", marks: 2, diff: 1,
@@ -460,7 +460,7 @@
       cols: ["Both methods", "Absorption costing only", "Neither method"],
       answer: [0, 1, 2, 0],
       why: "Both methods inventory variable production costs. Only absorption costing adds fixed production overhead. Selling costs are never part of inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -469,7 +469,7 @@
       answer: 1,
       wrong: { 0: "Absorbing overhead into units is absorption costing.", 2: "Charging it on units sold would defer part of it in inventory, as absorption costing does.", 3: "Under marginal costing, inventory holds no fixed overhead." },
       why: "Marginal costing treats fixed production overhead as a period cost: the whole amount incurred is charged against that period's contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: [1, 3],
       wrong: { 0: "Contribution is the subtotal of a marginal costing statement; absorption costing shows gross profit.", 2: "Only production overhead is absorbed; selling costs are period costs.", 4: "Charging all fixed production overhead to the period is marginal costing." },
       why: "Absorption costing values units at full production cost, so inventory carries fixed overhead, and the gap between overhead absorbed and incurred must be adjusted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -499,7 +499,7 @@
         "Less fixed selling and administration $20,000: profit = $120,500."
       ],
       why: "With stable unit costs, cost of sales is units sold at full production cost; over-absorbed overhead is added back, then non-production costs are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -509,7 +509,7 @@
       answer: 3,
       wrong: { 0: "This carries 1,000 x $4 of fixed overhead forward in inventory: it is the absorption costing profit.", 1: "This leaves out the variable selling cost of $2 a unit sold.", 2: "This earns contribution on the 10,000 units made instead of the 9,000 sold." },
       why: "Contribution = 9,000 x ($25 - $11 - $2) = $108,000. Profit = $108,000 - $40,000 - $15,000 = $53,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -518,7 +518,7 @@
       answer: 2,
       wrong: { 0: "Prime cost leaves out variable production overhead, which is part of variable production cost.", 1: "Selling costs are never included in inventory.", 3: "Full production cost includes fixed overhead: that is absorption costing." },
       why: "Marginal costing values inventory at variable production cost: direct materials, direct labour, direct expenses and variable production overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Only production overhead is absorbed. Marginal costing values inventory at variable production cost and absorbs nothing, so no under-absorption arises. Fixed overhead in closing inventory is charged when those units are sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
         "Total contribution = 6,000 units sold x $15.50 = $93,000."
       ],
       why: "Contribution in a marginal costing statement is sales less the variable cost of units sold, including variable selling costs such as commission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -558,7 +558,7 @@
         "Profit = $162,000 - $21,600 - $50,000 = $90,400."
       ],
       why: "Units sold come from opening inventory plus production less closing inventory; under absorption costing each is charged at full production cost before non-production costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2c: reconciling the two profits
@@ -572,7 +572,7 @@
         "Inventory rose, so absorption costing profit is higher: $84,000 + $9,000 = $93,000."
       ],
       why: "When inventory rises, absorption costing defers fixed overhead in closing inventory, so its profit exceeds marginal costing profit by the change in units times the rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 0,
       wrong: { 1: "The direction is reversed: when inventory falls, marginal costing profit is the higher one.", 2: "This uses the variable production cost of $15, which is the same under both methods and causes no difference.", 3: "This uses the full production cost of $23; only the $8 of fixed overhead differs." },
       why: "Inventory fell by 1,500 units, releasing 1,500 x $8 = $12,000 of earlier overhead under absorption costing, so marginal costing profit is $120,000 + $12,000 = $132,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -595,7 +595,7 @@
       answer: 2,
       wrong: { 0: "Variable production cost is inventoried under both methods, so only the fixed overhead per unit makes a difference.", 1: "When inventory rises, it is absorption costing that defers overhead and shows the higher profit.", 3: "The overhead incurred is the same, but absorption costing carries part of it forward in inventory." },
       why: "Absorption costing carries fixed overhead in the extra inventory into the next period, so its profit is higher by the units added times the absorption rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "match", marks: 2, diff: 1,
@@ -609,7 +609,7 @@
       cols: ["Absorption costing", "Marginal costing", "Neither: the same"],
       answer: [0, 1, 2, 1],
       why: "Inventory rising favours absorption costing; inventory falling favours marginal costing; no change in inventory gives equal profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -621,7 +621,7 @@
         "Change in inventory = $9,000 ÷ $3 = 3,000 units (an increase, as absorption profit is higher)."
       ],
       why: "The whole difference between the two profits is fixed overhead carried in the change in inventory, so dividing it by the rate gives the change in units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: 2,
       wrong: { 0: "The size is right, but marginal costing profit is higher, which means inventory fell.", 1: "$8,000 ÷ $16 divides by the full production cost; only the $5 of fixed overhead explains the gap.", 3: "This divides by the full production cost and reverses the direction." },
       why: "Marginal costing profit is $8,000 higher, so inventory fell and released overhead: $8,000 ÷ $5 = 1,600 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
         "Inventory fell, so marginal costing profit is higher: $210,000 + $22,500 = $232,500."
       ],
       why: "When inventory falls, absorption costing charges overhead brought forward from earlier periods, so marginal costing profit is higher by the fall times the rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -651,7 +651,7 @@
       answer: 3,
       wrong: { 0: "Units did not change, but the overhead per unit did, so the fixed overhead in inventory changed by $2,000.", 1: "The direction is reversed: closing inventory holds more overhead than opening, which raises absorption profit.", 2: "This adds the overhead in closing inventory but forgets to deduct the $5,000 in opening inventory." },
       why: "Absorption profit = marginal profit + overhead in closing inventory - overhead in opening inventory = $50,000 + $7,000 - $5,000 = $52,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: when sales exceed production inventory falls, and marginal costing profit is higher.", 2: "Statement 2 is false: falling inventory favours marginal costing.", 3: "Statement 1 is true: with no change in inventory, no fixed overhead moves between periods." },
       why: "Profits differ only by fixed overhead moved through inventory. No change means equal profits; a fall releases overhead, lowering absorption profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: [1, 3],
       wrong: { 0: "If sales exceeded production, inventory would fall and marginal costing profit would be higher.", 2: "Selling overheads are period costs under both methods.", 4: "Variable production cost per unit is the same under both methods." },
       why: "Inventory built up, so absorption costing deferred part of this period's fixed production overhead in closing inventory, raising its profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
         "Absorption costing profit = $145,000 + $7,500 = $152,500."
       ],
       why: "Inventory rose by 1,500 units, so absorption costing profit is higher by 1,500 times the $5 absorption rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       answer: 0,
       wrong: { 1: "This is reversed: it turns absorption costing profit into marginal costing profit.", 2: "Under- or over-absorption is already part of absorption costing profit; it is not a reconciling item.", 3: "Variable production cost is inventoried under both methods, so it causes no difference." },
       why: "Absorption costing defers overhead in closing inventory (raising profit) and charges overhead brought forward in opening inventory (lowering it); marginal costing does neither.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -712,7 +712,7 @@
       answer: 3,
       wrong: { 0: "The direction is reversed: when inventory falls, absorption costing profit is the lower one.", 2: "This uses the variable production cost of $13 instead of the fixed overhead rate.", 1: "This uses the full production cost of $22; only the $9 of fixed overhead differs." },
       why: "The fall in inventory releases 2,000 x $9 = $18,000 of earlier overhead under absorption costing, so its profit is $40,000 - $18,000 = $22,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -721,7 +721,7 @@
       answer: 2,
       wrong: { 0: "This deducts the under-absorption, but it is already within absorption costing profit and is not a reconciling item.", 1: "The direction is reversed: inventory rose, so absorption costing profit is higher.", 3: "This adds the under-absorption, which is not a reconciling item." },
       why: "The only reconciling item is fixed overhead in the change in inventory: 2,500 x $4 = $10,000. Absorption profit = $70,000 + $10,000 = $80,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-15", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -735,7 +735,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Only the fixed overhead per unit differs. A fall in inventory favours marginal costing; no change gives equal profits. Under- or over-absorption sits inside absorption profit, not in the reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2d: weighing up the two methods
@@ -751,7 +751,7 @@
       answer: 2,
       wrong: { 0: "This is an advantage of marginal costing, which absorbs no overhead.", 1: "This is an advantage of marginal costing; absorption profit also moves with production.", 3: "This is an advantage of marginal costing; absorption costing shows gross profit." },
       why: "IAS 2 requires inventory cost to include fixed production overhead, so absorption costing is the method needed for published financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-02", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -765,7 +765,7 @@
       answer: 0,
       wrong: { 1: "IAS 2 requires fixed production overhead in inventory, so this favours absorption costing.", 2: "Charging fixed overhead to products is the point of absorption costing.", 3: "With steady production and seasonal sales, absorption costing gives the smoother profits." },
       why: "Under marginal costing all fixed overhead is charged in the period, so profit depends on sales; producing for inventory cannot inflate it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "match", marks: 2, diff: 1,
@@ -779,7 +779,7 @@
       cols: ["Marginal costing", "Absorption costing"],
       answer: [0, 1, 0, 1],
       why: "Marginal costing shows contribution and absorbs no overhead. Absorption costing is required by IAS 2 and defers overhead in inventory, so extra output can lift profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-04", o: "c2d", type: "mr", marks: 2, diff: 2,
@@ -794,7 +794,7 @@
       answer: [0, 2],
       wrong: { 1: "Producing for inventory lifts profit only under absorption costing.", 3: "Under- and over-absorption arise only under absorption costing.", 4: "Arbitrary apportionment is needed only in absorption costing." },
       why: "IAS 2 requires fixed production overhead in published inventory, and a price set from variable cost alone may not recover the fixed costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
       answer: 3,
       wrong: { 0: "Fixed overhead does not rise with output; the same total is spread over more units.", 1: "That would be true under marginal costing, not absorption costing.", 2: "Higher output absorbs more overhead, so under-absorption falls or becomes over-absorption." },
       why: "Extra units in closing inventory carry this year's fixed overhead into next year, so absorption profit rises without extra sales: a known weakness of the method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-06", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
       answer: 1,
       wrong: { 0: "Selling and distribution costs are excluded from inventory cost.", 2: "Valuing at variable production cost only is marginal costing, which IAS 2 does not allow.", 3: "General administration costs not linked to production are excluded." },
       why: "IAS 2 includes production overheads in cost, with fixed overhead allocated on the normal capacity of the facilities: this is absorption costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-07", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -836,7 +836,7 @@
       answer: 1,
       wrong: { 0: "Charging fixed overhead as incurred makes profit follow sales, so it swings with the seasons.", 2: "Valuing inventory lower does not smooth profit; profit still follows seasonal sales.", 3: "The profits differ whenever inventory changes, which happens every month here." },
       why: "With steady production, absorption costing holds fixed overhead in inventory in the quiet months and charges it when the chairs are sold, so profit swings less.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-08", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -845,7 +845,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: marginal costing leaves out fixed overhead, so its inventory value is lower.", 2: "Statement 1 is false: absorption costing gives the higher inventory value.", 3: "Statement 2 is true: it is the main argument for absorbing fixed production overhead." },
       why: "Absorption costing adds fixed overhead to each unit, giving a higher inventory value, because it treats fixed production costs as part of the cost of making a product.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -859,7 +859,7 @@
       answer: 3,
       wrong: { 0: "Avoiding apportionment and absorption is a real benefit of marginal costing.", 1: "Showing contribution is a real benefit of marginal costing.", 2: "Many argue fixed overhead is time-based, so treating it as a period cost is an argument for marginal costing." },
       why: "IAS 2 requires inventory to include fixed production overhead, so marginal costing does not meet it: that is an argument for absorption costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -868,7 +868,7 @@
       answer: 1,
       wrong: { 0: "Production volume affects absorption costing profit, not marginal costing profit.", 2: "The change in inventory explains the gap between the two methods; it does not affect marginal costing profit.", 3: "Marginal costing absorbs no overhead." },
       why: "Marginal costing profit is contribution on units sold less the period's fixed costs, so with stable prices and costs it moves only with sales volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-11", o: "c2d", type: "mr", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: [1, 3],
       wrong: { 0: "Showing the effect of sales volume through contribution is a strength of marginal costing.", 2: "Absorption costing depends on estimated, budgeted absorption rates.", 4: "Absorption costing is the method that allows profit to be raised by building inventory." },
       why: "Absorption costing treats fixed production costs as product costs and is what IAS 2 requires for published inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-12", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Over a whole life all costs are charged, so only timing differs. IAS 2 requires fixed overhead in published inventory. Under- and over-absorption arise only in absorption costing, and marginal profit follows sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -911,7 +911,7 @@
       answer: 3,
       wrong: { 0: "IAS 2 does not allow inventory to exclude fixed production overhead.", 1: "Selling and administration costs are never included in inventory cost.", 2: "Inventory is valued at the lower of cost and net realisable value, not at a price less margin." },
       why: "IAS 2 requires inventory cost to include fixed production overhead, so marginal costing values must be adjusted up to full production cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
       answer: 0,
       wrong: { 1: "Marginal costing gives the lower inventory value, not a higher one.", 2: "Variable cost plus 10% leaves fixed overhead out entirely; nothing is counted twice.", 3: "Profit rising with inventory is a feature of absorption costing." },
       why: "A small mark-up on variable cost may not generate enough contribution to pay the fixed costs. In the long run prices must cover full cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-15", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -939,7 +939,7 @@
       answer: 2,
       wrong: { 0: "Absorption costing is the method IAS 2 requires for published inventory.", 1: "Absorption costing charges fixed production costs to products; it is marginal-cost pricing that risks ignoring them.", 3: "Absorption costing treats production costs as product costs and non-production costs as period costs." },
       why: "Absorption rates depend on budgeted overhead and output and on bases chosen to share overhead, so unit costs rest on estimates and judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

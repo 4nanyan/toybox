@@ -222,6 +222,229 @@
         answer: 1,
         why: "The total of the two costs is lowest where they are equal, which is at the EOQ."
       }
+    },
+    c1a5: {
+      cap: "Batch size (EBQ)",
+      tldr: "When a firm makes its own items and uses them during the run, the EBQ balances set-up costs against a lower holding cost.",
+      icon: "factory",
+      points: [
+        { h: "Making, not buying", t: "When a firm **makes** a component in batches, each run carries a **set-up cost** (resetting machines, testing, lost time). Fewer, larger runs cut set-up costs but raise holding costs: the **EBQ** balances the two." },
+        { h: "Inventory builds gradually", t: "Units are made at rate **R** while they are used at rate **D**, so inventory grows at only **R − D** during the run. The peak is therefore **below the batch size**." },
+        { h: "The formula", t: "From the formulae sheet: **EBQ = √(2CoD ÷ (Ch(1 − D/R)))**. Co is the set-up cost per run, D annual demand, Ch the cost of holding one unit for a year, R the annual production rate." },
+        { h: "Peak and average", t: "**Maximum inventory = Q(1 − D/R)**. **Average inventory = Q/2 × (1 − D/R)**, which is what the holding cost is charged on." },
+        { h: "Annual costs", t: "**Set-up cost = D/Q × Co**. **Holding cost = Ch × Q/2 × (1 − D/R)**. At the EBQ the two are **equal**, and their total is at its lowest." },
+        { h: "EBQ and EOQ", t: "As (1 − D/R) is below 1, the EBQ is **larger** than the EOQ with the same costs. When R is huge compared with D, (1 − D/R) nears 1 and the EBQ nears the EOQ." },
+        { h: "Keep units in step", t: "D/R is a ratio, so daily or weekly rates give the same answer. But D in the top line must be **annual** when Ch is a cost per **year**. The model needs R to exceed D." }
+      ],
+      visual: {
+        kind: "chart", type: "line", title: "Inventory over two production cycles",
+        x: "Working day", y: "Units in inventory",
+        series: [
+          { label: "Inventory", points: [[0, 0], [10, 1200], [25, 0], [35, 1200], [50, 0]] }
+        ],
+        note: "During each 10-day run inventory rises by the 200 made less the 80 used a day; then it falls by 80 a day until the next run."
+      },
+      terms: [
+        { t: "Economic batch quantity (EBQ)", d: "The number of units to make in each production run that minimises total annual set-up and holding costs." },
+        { t: "Set-up cost (Co)", d: "The cost of preparing to make one batch, such as resetting and testing machines, incurred once per run whatever its size." },
+        { t: "Production rate (R)", d: "The number of units the firm can make in a year (or other period) while a run is going on." },
+        { t: "Demand rate (D)", d: "The number of units used or sold in a year (or other period)." },
+        { t: "Gradual replenishment", d: "Inventory that is added to bit by bit during a run, rather than arriving all at once as with a purchase order." }
+      ],
+      example: {
+        scenario: "Corley Valves makes a seal it uses at 20,000 units a year. Its line can make 50,000 seals a year. Each set-up costs $180 and holding one seal for a year costs $3.",
+        steps: [
+          "1 − D/R = 1 − 20,000 ÷ 50,000 = 0.6.",
+          "2CoD = 2 x 180 x 20,000 = 7,200,000.",
+          "Ch(1 − D/R) = 3 x 0.6 = 1.8.",
+          "EBQ = √(7,200,000 ÷ 1.8) = √4,000,000 = 2,000 seals.",
+          "Runs a year = 20,000 ÷ 2,000 = 10, so set-up cost = 10 x $180 = $1,800.",
+          "Maximum inventory = 2,000 x 0.6 = 1,200; average = 600.",
+          "Holding cost = $3 x 600 = $1,800, equal to the set-up cost."
+        ],
+        answer: "Corley should make seals in runs of 2,000. Total set-up and holding cost is $3,600 a year, the lowest possible."
+      },
+      traps: [
+        { wrong: "Use D/R in the bracket.", right: "The bracket is 1 − D/R: the share of each unit made that is not used at once." },
+        { wrong: "Peak inventory equals the batch size.", right: "Units are used during the run, so the peak is Q(1 − D/R)." },
+        { wrong: "Holding cost is Ch x Q/2.", right: "With gradual build-up it is Ch x Q/2 x (1 − D/R)." },
+        { wrong: "The EBQ is smaller than the EOQ.", right: "With the same costs it is larger, as less inventory is held per batch." },
+        { wrong: "Ch is the cost of making a unit.", right: "Ch is the cost of holding one unit for a year." }
+      ],
+      check: {
+        q: "In the EBQ formula, what does R stand for?",
+        options: ["The reorder level", "The annual production rate", "The set-up cost per run"],
+        answer: 1,
+        why: "R is the rate at which the firm can make the item, here a year's production. The bracket (1 − D/R) uses it to allow for units being used as they are made."
+      }
+    },
+    c1a6: {
+      cap: "Reorder and levels",
+      tldr: "Reorder when inventory falls to the usage expected in the lead time plus a buffer; minimum and maximum levels warn when it strays.",
+      icon: "target",
+      points: [
+        { h: "Lead time", t: "The **lead time** is the time from placing an order to the goods being ready for use. Inventory must last that long after an order is placed." },
+        { h: "Constant demand", t: "When usage and lead time are certain: **reorder level = usage per period x lead time**, plus any **buffer inventory** kept for safety. The order then arrives as inventory reaches the buffer." },
+        { h: "Buffer inventory", t: "**Buffer (safety) inventory** covers usage or lead times above the expected level. It is never planned to be used, so it is always held and adds to holding cost." },
+        { h: "Reorder level with ranges", t: "When usage and lead time vary within known limits: **reorder level = maximum usage x maximum lead time**. Then no stock-out happens unless a limit is broken." },
+        { h: "Minimum level", t: "**Minimum level = reorder level − (average usage x average lead time)**. Falling below it warns that usage or lead time is above average and a stock-out is near." },
+        { h: "Maximum level", t: "**Maximum level = reorder level + reorder quantity − (minimum usage x minimum lead time)**. Rising above it warns that too much is held, tying up cash and space." },
+        { h: "Average inventory", t: "A common estimate: **average inventory = minimum level + ½ reorder quantity** (the buffer is always there, plus half of each order)." },
+        { h: "Same time units", t: "Usage and lead time must be in the **same units** (days with days, weeks with weeks) before they are multiplied." }
+      ],
+      visual: {
+        kind: "chart", type: "line", title: "Inventory, reorder level and buffer",
+        x: "Week", y: "Units",
+        series: [
+          { label: "Inventory", points: [[0, 2400], [5, 400], [5, 2400], [10, 400], [10, 2400], [15, 400]] },
+          { label: "Reorder level", points: [[0, 800], [15, 800]] },
+          { label: "Buffer", points: [[0, 400], [15, 400]] }
+        ],
+        note: "Usage is 400 a week and the lead time one week: an order of 2,000 is placed at 800 and arrives as inventory reaches the buffer of 400."
+      },
+      terms: [
+        { t: "Lead time", d: "The time between placing an order and the goods being received and ready for use." },
+        { t: "Reorder level", d: "The inventory level at which a new order is placed." },
+        { t: "Reorder quantity", d: "The number of units ordered each time, often the EOQ." },
+        { t: "Buffer inventory", d: "Inventory kept to cover usage or lead time above the expected level; also called safety inventory." },
+        { t: "Minimum level", d: "A warning level: inventory below it means a stock-out may be near." },
+        { t: "Maximum level", d: "A warning level: inventory above it means too much is being held." }
+      ],
+      example: {
+        scenario: "Daventry Tiles uses glaze at 200 to 400 tubs a week (average 300). Lead time is 2 to 4 weeks (average 3). It orders 2,000 tubs at a time.",
+        steps: [
+          "Reorder level = maximum usage x maximum lead time = 400 x 4 = 1,600 tubs.",
+          "Minimum level = 1,600 − (300 x 3) = 1,600 − 900 = 700 tubs.",
+          "Maximum level = 1,600 + 2,000 − (200 x 2) = 3,200 tubs.",
+          "Average inventory = 700 + ½ x 2,000 = 1,700 tubs."
+        ],
+        answer: "Daventry orders when glaze falls to 1,600 tubs and investigates if it falls below 700 or rises above 3,200."
+      },
+      traps: [
+        { wrong: "Reorder level = average usage x average lead time.", right: "With ranges, use maximum usage x maximum lead time, or stock-outs can happen." },
+        { wrong: "A bigger order raises the reorder level.", right: "The order size changes the maximum level, not the reorder level." },
+        { wrong: "The minimum level uses minimum usage.", right: "It deducts average usage x average lead time." },
+        { wrong: "The maximum level deducts maximum usage.", right: "It deducts minimum usage x minimum lead time." },
+        { wrong: "Days and weeks can be mixed.", right: "Put usage and lead time in the same time units first." }
+      ],
+      check: {
+        q: "Usage is a steady 50 units a day and the lead time is 4 days. No buffer is held. What is the reorder level?",
+        options: ["54 units", "200 units", "12.5 units"],
+        answer: 1,
+        why: "Reorder level = usage x lead time = 50 x 4 = 200 units, so the new order arrives just as the last unit is used."
+      }
+    },
+    c1a7: {
+      cap: "FIFO, LIFO, average",
+      tldr: "FIFO issues the oldest costs first, LIFO the newest first, and the average methods pool costs; the choice moves cost of sales and inventory.",
+      icon: "layers",
+      points: [
+        { h: "Why a method is needed", t: "Identical units bought at different prices sit together in the store. A **pricing method** decides which cost goes to each **issue** and which stays in **closing inventory**." },
+        { h: "FIFO", t: "**First in, first out**: issues are charged at the **oldest** prices in inventory, so closing inventory is at the **latest** prices. Issue costs may be out of date." },
+        { h: "LIFO", t: "**Last in, first out**: each issue is charged at the **newest** prices in inventory at that moment, so closing inventory is left at **older** prices. ACCA MA examines it, but **IAS 2** does not allow it." },
+        { h: "Cumulative weighted average", t: "After **each receipt**, a new average = total cost in inventory ÷ units in inventory. Issues are charged at the average on the day." },
+        { h: "Periodic weighted average", t: "One average for the period: (cost of opening inventory + purchases) ÷ (opening units + units bought), applied to all issues **after** the period ends." },
+        { h: "Rising prices", t: "FIFO gives the **lowest** cost of issues, so the **highest** closing inventory and profit. LIFO gives the opposite. The average methods sit **between**. When prices fall, the order reverses." },
+        { h: "The totals always agree", t: "Under every method: **opening inventory + purchases = cost of issues + closing inventory**. Only the split differs, so profit differs by the difference in closing inventory." }
+      ],
+      visual: {
+        kind: "compare", title: "Three ways to price issues",
+        cols: ["Issues charged at", "Closing inventory at", "Rising prices: profit"],
+        rows: [
+          { h: "FIFO", cells: ["Oldest prices first", "Latest prices", "Highest"] },
+          { h: "LIFO", cells: ["Newest prices first", "Oldest prices", "Lowest"] },
+          { h: "Weighted average", cells: ["Average of units held", "Average of units held", "In between"] }
+        ]
+      },
+      terms: [
+        { t: "Issue", d: "Material sent from the store to production, charged to the job or process at a cost." },
+        { t: "FIFO", d: "A pricing method that charges issues at the cost of the earliest units still held." },
+        { t: "LIFO", d: "A pricing method that charges issues at the cost of the most recent units still held." },
+        { t: "Cumulative weighted average", d: "A pricing method that works out a new average cost per unit after every receipt and charges issues at it." },
+        { t: "Periodic weighted average", d: "A pricing method that works out one average cost for the whole period at its end." },
+        { t: "IAS 2", d: "The accounting standard on inventories; it permits FIFO and weighted average, but not LIFO." }
+      ],
+      example: {
+        scenario: "Hallam Cables starts April with 200 m of wire at $3 a metre. On 8 April it buys 300 m at $4. On 15 April it issues 400 m.",
+        steps: [
+          "FIFO: 200 x $3 + 200 x $4 = $1,400 issued; closing 100 m x $4 = $400.",
+          "LIFO: 300 x $4 + 100 x $3 = $1,500 issued; closing 100 m x $3 = $300.",
+          "Average after 8 April: ($600 + $1,200) ÷ 500 m = $3.60 a metre.",
+          "Average: 400 x $3.60 = $1,440 issued; closing 100 x $3.60 = $360.",
+          "Check each: issues + closing = $1,800 = $600 + $1,200."
+        ],
+        answer: "With rising prices FIFO charges least to production ($1,400) and leaves most in inventory ($400); LIFO does the reverse; the average lies between."
+      },
+      traps: [
+        { wrong: "FIFO leaves the oldest costs in inventory.", right: "FIFO issues the oldest first, so closing inventory is at the latest prices." },
+        { wrong: "The cumulative average changes at each issue.", right: "It changes at each receipt; an issue leaves the unit average unchanged." },
+        { wrong: "LIFO is allowed in published accounts.", right: "IAS 2 does not allow LIFO, though MA still examines it." },
+        { wrong: "The method changes total costs.", right: "Issues + closing inventory always equal opening inventory + purchases." },
+        { wrong: "A simple average of the prices will do.", right: "Weight each price by the units bought at it." }
+      ],
+      check: {
+        q: "Prices are rising. Which method leaves closing inventory at the most recent prices?",
+        options: ["LIFO", "FIFO", "Periodic weighted average"],
+        answer: 1,
+        why: "FIFO issues the oldest units first, so the units left at the end are the latest ones bought, at the latest prices."
+      }
+    },
+    c1a8: {
+      cap: "Just-in-time",
+      tldr: "JIT buys and makes only what is needed, when it is needed, so inventory nears zero; it needs reliable suppliers, quality and steady demand.",
+      icon: "cycle",
+      points: [
+        { h: "What JIT is", t: "**Just-in-time (JIT)** gets materials and makes items **only when they are needed**, in the quantity needed, aiming to hold **little or no inventory**." },
+        { h: "Pull, not push", t: "Demand **pulls** work through: a customer order, or a signal (**kanban**) from the next stage, triggers each step. Nothing is made to sit in a store." },
+        { h: "Waste and the zeros", t: "JIT treats anything that adds cost but no value as **waste**: inventory, waiting, needless moves. It aims at **zero inventory, zero defects and zero breakdowns**." },
+        { h: "JIT purchasing", t: "**Small, frequent deliveries** from **few reliable suppliers**, often nearby, on **long-term** agreements, with quality assured so goods go straight to production." },
+        { h: "JIT production", t: "Needs **short set-up times** (small batches become economic), a **cell layout**, **multi-skilled** staff, **preventive maintenance** and **total quality management**." },
+        { h: "Benefits", t: "Lower **holding costs**, less **space**, less **obsolete** or damaged inventory, faster response to customers, and problems **exposed** rather than hidden by inventory." },
+        { h: "Risks and costs", t: "With no buffer, a **late delivery, strike or breakdown stops production**. It means **reliance on suppliers**, more deliveries, possible loss of **bulk discounts**, and it suits **steady demand** best." }
+      ],
+      visual: {
+        kind: "compare", title: "Traditional inventory and JIT",
+        cols: ["Traditional", "Just-in-time"],
+        rows: [
+          { h: "Trigger", cells: ["Forecast pushes work through", "Demand pulls work through"] },
+          { h: "Inventory", cells: ["Buffers at every stage", "As close to zero as possible"] },
+          { h: "Batches", cells: ["Large, long runs", "Small, with quick set-ups"] },
+          { h: "Suppliers", cells: ["Many, chosen on price", "Few, reliable, long-term"] },
+          { h: "Quality", cells: ["Inspect and rework later", "Built in, zero defects"] },
+          { h: "Main risk", cells: ["High holding cost", "A stoppage halts production"] }
+        ]
+      },
+      terms: [
+        { t: "Just-in-time (JIT)", d: "A system that obtains materials and makes goods only when they are needed, so that little or no inventory is held." },
+        { t: "Pull system", d: "A system in which demand from the customer or the next stage triggers production." },
+        { t: "Kanban", d: "A signal, often a card or an empty container, that tells the previous stage to make or send the next lot." },
+        { t: "JIT purchasing", d: "Buying materials in small, frequent deliveries timed to arrive as production needs them." },
+        { t: "Total quality management", d: "An approach in which everyone in the firm works to prevent defects and keep improving quality." }
+      ],
+      example: {
+        scenario: "Brannock Bikes holds three months of frames and wheels. It plans to move to JIT for its assembly line.",
+        steps: [
+          "Suppliers: pick two reliable local makers and sign long-term contracts for daily deliveries.",
+          "Production: cut wheel-fitting set-up from two hours to ten minutes so small batches pay.",
+          "Quality: train staff to stop the line and fix any fault at once.",
+          "Maintenance: service machines on a timetable, as a breakdown now halts output.",
+          "Gain: the store empties, freeing cash and floor space."
+        ],
+        answer: "JIT cuts Brannock's inventory costs, but only works if suppliers, quality and machines are all reliable."
+      },
+      traps: [
+        { wrong: "JIT just means holding less inventory.", right: "It is a whole system: suppliers, quality, layout, maintenance and staff must change too." },
+        { wrong: "JIT hides problems.", right: "With no inventory to fall back on, problems show at once and must be fixed." },
+        { wrong: "JIT cuts the number of deliveries.", right: "It needs more, smaller deliveries." },
+        { wrong: "JIT suits erratic demand.", right: "It works best with steady, predictable demand." },
+        { wrong: "JIT uses many suppliers for low prices.", right: "It uses few, reliable suppliers on long-term terms." }
+      ],
+      check: {
+        q: "In a JIT system, what starts production of a batch?",
+        options: ["A sales forecast", "Demand from a customer or the next stage", "Spare capacity on the machines"],
+        answer: 1,
+        why: "JIT is a pull system: actual demand, from a customer or a kanban from the next stage, triggers work, so nothing is made to wait in a store."
+      }
     }
   },
   questions: [
@@ -819,6 +1042,616 @@
       answer: 3,
       wrong: { 0: "This counts only the price saving of 1% × $15,000.", 1: "This leaves out the saving in ordering cost of $240.", 2: "This leaves out the rise in holding cost of $1,200." },
       why: "At 300: 15,000 + 300 + 300 = $15,600. At 1,500: 14,850 + 60 + 1,500 = $16,410. Cost rises by $810, so the discount should be refused.",
+      rev: []
+    },
+    {
+      id: "c1a5-01", o: "c1a5", type: "num", marks: 2, diff: 1,
+      stem: "Alder Plastics makes a moulded clip in batches. What is its economic batch quantity, to the nearest unit?",
+      table: { caption: "Alder Plastics: the moulded clip", head: ["Item", "Value"], rows: [["Annual demand", "48,000 units"], ["Annual production rate", "120,000 units"], ["Set-up cost per batch", "$300"], ["Holding cost per unit per year", "$2"]] },
+      answer: { value: 4899, dp: 0, unit: "units" },
+      steps: [
+        "1 − D/R = 1 − 48,000 ÷ 120,000 = 0.6.",
+        "2CoD = 2 x 300 x 48,000 = 28,800,000.",
+        "Ch(1 − D/R) = 2 x 0.6 = 1.2.",
+        "EBQ = √(28,800,000 ÷ 1.2) = √24,000,000 = 4,898.98, so 4,899 units."
+      ],
+      why: "The EBQ formula from the formulae sheet divides 2CoD by Ch(1 − D/R), allowing for clips being used while the batch is made.",
+      rev: []
+    },
+    {
+      id: "c1a5-02", o: "c1a5", type: "mc", marks: 2, diff: 2,
+      stem: "Bryn Castings makes a bracket it uses at 36,000 a year; it can make 90,000 a year. A set-up costs $250 and holding one bracket for a year costs $3. What is the economic batch quantity, to the nearest unit?",
+      options: ["2,449", "3,873", "3,162", "2,236"],
+      answer: 2,
+      wrong: { 0: "This is the EOQ: it leaves out the (1 − D/R) bracket, as if the whole batch arrived at once.", 1: "This uses D/R (0.4) in the bracket instead of 1 − D/R (0.6).", 3: "This leaves the 2 out of the top line of the formula." },
+      why: "1 − D/R = 1 − 0.4 = 0.6. EBQ = √(2 x 250 x 36,000 ÷ (3 x 0.6)) = √10,000,000 = 3,162 brackets.",
+      rev: []
+    },
+    {
+      id: "c1a5-03", o: "c1a5", type: "mc", marks: 2, diff: 2,
+      stem: "Cotter Foods makes a sauce base in batches of 6,000 litres. It can make 100,000 litres a year and uses 40,000 litres a year, steadily, including during each run. What is the average inventory of sauce base, in litres?",
+      options: ["3,000", "1,800", "3,600", "1,200"],
+      answer: 1,
+      wrong: { 0: "Q/2 ignores the sauce used while the batch is being made.", 2: "Q(1 − D/R) = 3,600 is the maximum inventory, not the average.", 3: "This multiplies Q/2 by D/R (0.4) instead of 1 − D/R (0.6)." },
+      why: "With gradual build-up, average inventory = Q/2 x (1 − D/R) = 3,000 x (1 − 0.4) = 1,800 litres: half of the peak of 3,600.",
+      rev: []
+    },
+    {
+      id: "c1a5-04", o: "c1a5", type: "num", marks: 2, diff: 2,
+      stem: "Dunmore Glass makes 3,000 panels in each production run. What is its total annual set-up and holding cost, to the nearest $?",
+      table: { caption: "Dunmore Glass: panels", head: ["Item", "Value"], rows: [["Annual demand", "24,000 panels"], ["Annual production rate", "60,000 panels"], ["Set-up cost per run", "$400"], ["Holding cost per panel per year", "$5"]] },
+      answer: { value: 7700, dp: 0, unit: "$" },
+      steps: [
+        "Runs a year = 24,000 ÷ 3,000 = 8; set-up cost = 8 x $400 = $3,200.",
+        "1 − D/R = 1 − 24,000 ÷ 60,000 = 0.6.",
+        "Average inventory = 3,000 ÷ 2 x 0.6 = 900 panels.",
+        "Holding cost = 900 x $5 = $4,500.",
+        "Total = $3,200 + $4,500 = $7,700."
+      ],
+      why: "Set-up cost is runs a year x Co; holding cost is Ch on the average inventory Q/2 x (1 − D/R), as panels are used during each run.",
+      rev: []
+    },
+    {
+      id: "c1a5-05", o: "c1a5", type: "num", marks: 2, diff: 3,
+      stem: "Elstow Paints makes a tint it uses at 50,000 litres a year; its plant can make 200,000 litres a year. A set-up costs $500 and holding one litre for a year costs $4. If it makes the tint in economic batch quantities, how many production runs will it make a year, to one decimal place?",
+      answer: { value: 12.2, dp: 1, unit: "runs" },
+      steps: [
+        "1 − D/R = 1 − 50,000 ÷ 200,000 = 0.75.",
+        "EBQ = √(2 x 500 x 50,000 ÷ (4 x 0.75)) = √(50,000,000 ÷ 3) = √16,666,667 = 4,082.5 litres.",
+        "Runs a year = 50,000 ÷ 4,082.5 = 12.247, so 12.2 runs."
+      ],
+      why: "First find the EBQ with the formula, then divide annual demand by it to find the number of production runs.",
+      rev: []
+    },
+    {
+      id: "c1a5-06", o: "c1a5", type: "num", marks: 2, diff: 2,
+      stem: "Fernhill Bakery makes 9,000 pastry cases in each run, at 600 a day. It uses 150 a day, every day, including while the run is going on. What is the highest number of cases in inventory during a cycle?",
+      answer: { value: 6750, dp: 0, unit: "cases" },
+      steps: [
+        "Length of run = 9,000 ÷ 600 = 15 days.",
+        "Used during the run = 15 x 150 = 2,250 cases.",
+        "Peak = 9,000 − 2,250 = 6,750 cases.",
+        "Check: Q(1 − D/R) = 9,000 x (1 − 150 ÷ 600) = 9,000 x 0.75 = 6,750."
+      ],
+      why: "Inventory peaks at the end of the run, when all 9,000 have been made but some have already been used: Q(1 − D/R).",
+      rev: []
+    },
+    {
+      id: "c1a5-07", o: "c1a5", type: "mc", marks: 2, diff: 2,
+      stem: "With the same set-up or ordering cost, holding cost and annual demand, why is the economic batch quantity larger than the economic order quantity?",
+      options: ["Inventory builds up gradually, so less is held on average per batch", "Set-up costs per run are always higher than the cost of placing an order", "Items made in-house cost less to hold than items bought", "The production rate is lower than the demand rate"],
+      answer: 0,
+      wrong: { 1: "The question holds the cost per run or order the same, so this cannot be the reason.", 2: "The question holds the holding cost the same; it is the quantity held that is lower.", 3: "The EBQ model needs the production rate to exceed demand, or inventory would never build up." },
+      why: "Because units are used as they are made, average inventory is Q/2 x (1 − D/R), less than Q/2. Holding a batch costs less, so a bigger batch is economic.",
+      rev: []
+    },
+    {
+      id: "c1a5-08", o: "c1a5", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about the economic batch quantity model are correct?",
+      options: ["The model assumes production is slower than demand", "Peak inventory is below the batch size, as units are used during the run", "At the EBQ, annual holding cost is twice the annual set-up cost", "Co in the formula is the cost of setting up one production run", "Each batch enters inventory all at once"],
+      answer: [1, 3],
+      wrong: { 0: "Production must be faster than demand, or inventory could not build up.", 2: "At the EBQ, annual holding cost equals annual set-up cost.", 4: "That is the EOQ assumption; in the EBQ model inventory builds up during the run." },
+      why: "Units made are partly used at once, so the peak is Q(1 − D/R), below Q. In the EBQ the set-up cost per run takes the place of the ordering cost as Co.",
+      rev: []
+    },
+    {
+      id: "c1a5-09", o: "c1a5", type: "match", marks: 2, diff: 3,
+      stem: "Each change below happens on its own, with everything else unchanged. Will it increase or decrease the economic batch quantity?",
+      rows: ["A rise in the set-up cost per run", "A rise in the holding cost per unit per year", "A rise in the annual production rate, with demand unchanged", "A rise in annual demand, with the production rate unchanged"],
+      cols: ["Increase", "Decrease"],
+      answer: [0, 1, 1, 0],
+      why: "Co and D are on top of the formula, so rises increase the EBQ (higher D also shrinks 1 − D/R below). Ch is underneath. A higher R makes 1 − D/R larger, raising the bottom line and lowering the EBQ.",
+      rev: []
+    },
+    {
+      id: "c1a5-10", o: "c1a5", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) The EBQ model assumes the whole batch enters inventory when the run ends. (2) If the production rate is very large compared with demand, the EBQ is close to the EOQ. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false: in the EBQ model units enter inventory as they are made, through the run.", 2: "Statement 1 is false, so both cannot be true.", 3: "Statement 2 is true: as D/R nears 0, the bracket nears 1." },
+      why: "When R is huge compared with D, 1 − D/R is close to 1, so the EBQ formula becomes the EOQ formula. Gradual build-up is the whole point of the EBQ model.",
+      rev: []
+    },
+    {
+      id: "c1a5-11", o: "c1a5", type: "mc", marks: 2, diff: 3,
+      stem: "Gorran Metals makes a part in its economic batch quantity of 4,000 units. Demand is 60,000 a year, the production rate 150,000 a year, the set-up cost $160 a run and the holding cost $2 a unit a year. What is the total annual set-up and holding cost?",
+      options: ["$2,400", "$6,400", "$7,200", "$4,800"],
+      answer: 3,
+      wrong: { 0: "This is the set-up cost alone (15 runs x $160); the holding cost, which is equal at the EBQ, is left out.", 1: "This charges holding cost on Q/2 = 2,000 units, ignoring the parts used during each run.", 2: "This charges holding cost on the maximum inventory of 2,400 instead of the average of 1,200." },
+      why: "Set-up: 60,000 ÷ 4,000 = 15 runs x $160 = $2,400. Holding: 4,000 ÷ 2 x (1 − 0.4) = 1,200 units x $2 = $2,400. Total $4,800; the two halves are equal at the EBQ.",
+      rev: []
+    },
+    {
+      id: "c1a5-12", o: "c1a5", type: "mc", marks: 2, diff: 1,
+      stem: "In the economic batch quantity formula, what does Co stand for?",
+      options: ["The cost of the materials in one batch", "The cost of setting up for one production run", "The cost of holding one unit for a year", "The variable cost of making one unit"],
+      answer: 1,
+      wrong: { 0: "Material cost depends on how many units are made, not on how many runs; it is not part of the trade-off.", 2: "That is Ch, which sits under the line.", 3: "The cost of making a unit is the same whatever the batch size, so it does not affect the EBQ." },
+      why: "In the EBQ model the set-up cost of each run plays the part the ordering cost plays in the EOQ: a cost per batch, whatever its size.",
+      rev: []
+    },
+    {
+      id: "c1a5-13", o: "c1a5", type: "num", marks: 2, diff: 3,
+      stem: "Hesketh Toys works 250 days a year. It uses a plastic wheel at 30 a day and, during a run, makes 120 a day. A set-up costs $270 and holding one wheel for a year costs $1.20. What is the economic batch quantity, to the nearest unit?",
+      answer: { value: 2121, dp: 0, unit: "wheels" },
+      steps: [
+        "Annual demand D = 30 x 250 = 7,500 wheels.",
+        "D/R = 30 ÷ 120 = 0.25, so 1 − D/R = 0.75.",
+        "2CoD = 2 x 270 x 7,500 = 4,050,000.",
+        "Ch(1 − D/R) = 1.20 x 0.75 = 0.9.",
+        "EBQ = √(4,050,000 ÷ 0.9) = √4,500,000 = 2,121.3, so 2,121 wheels."
+      ],
+      why: "D must be annual because Ch is a cost per year; the ratio D/R can use the daily rates, as both are per day.",
+      rev: []
+    },
+    {
+      id: "c1a5-14", o: "c1a5", type: "mc", marks: 2, diff: 3,
+      stem: "The chart shows Ivel Printing's inventory of a part it makes itself. Each run lasts 16 working days and the part is used at a steady 100 a day all the time. How many parts are made each day during a run?",
+      chart: { kind: "line", title: "Ivel Printing: inventory of the part", x: "Working day", y: "Units", series: [{ label: "Inventory", points: [[0, 0], [16, 2400], [40, 0], [56, 2400], [80, 0]] }] },
+      options: ["250", "150", "100", "60"],
+      answer: 0,
+      wrong: { 1: "2,400 ÷ 16 is only the net build-up a day; the 100 used each day during the run is left out.", 2: "100 is the rate at which the part is used, not made.", 3: "2,400 ÷ 40 spreads the peak over the whole 40-day cycle, mixing run days with days when nothing is made." },
+      why: "Inventory rises by 2,400 in 16 days, so it grows by 150 a day net. As 100 are used each day, the run makes 150 + 100 = 250 a day (a batch of 4,000).",
+      rev: []
+    },
+    {
+      id: "c1a5-15", o: "c1a5", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is NOT needed to calculate an economic batch quantity?",
+      options: ["Annual demand", "Annual production rate", "Set-up cost per run", "Selling price per unit"],
+      answer: 3,
+      wrong: { 0: "Annual demand is D, in the formula twice.", 1: "The production rate is R, in the (1 − D/R) bracket.", 2: "The set-up cost per run is Co, on the top line." },
+      why: "The EBQ balances set-up costs against holding costs. It uses D, R, Co and Ch; the selling price plays no part in it.",
+      rev: []
+    },
+
+    {
+      id: "c1a6-01", o: "c1a6", type: "num", marks: 2, diff: 1,
+      stem: "Halden Bakery uses flour at a steady 250 kg a day. Each order takes 6 days to arrive and the bakery keeps a buffer of 500 kg. At what level of inventory should it reorder flour?",
+      answer: { value: 2000, dp: 0, unit: "kg" },
+      steps: [
+        "Usage in the lead time = 250 x 6 = 1,500 kg.",
+        "Reorder level = 1,500 + 500 buffer = 2,000 kg."
+      ],
+      why: "With constant usage and lead time, the reorder level is the usage during the lead time plus the buffer, so the order arrives just as inventory falls to the buffer.",
+      rev: []
+    },
+    {
+      id: "c1a6-02", o: "c1a6", type: "mc", marks: 2, diff: 1,
+      stem: "Jarrow Fittings has the following data for a valve. What reorder level ensures it never runs out, so long as usage and lead time stay within these limits?",
+      table: { caption: "Jarrow Fittings: valve", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (units)", 120, 150, 180], ["Lead time (days)", 8, 10, 12]] },
+      options: ["1,500", "1,800", "2,160", "960"],
+      answer: 2,
+      wrong: { 0: "Average usage x average lead time: a longer or busier lead time would cause a stock-out.", 1: "Maximum usage x average lead time ignores the longest lead time.", 3: "Minimum usage x minimum lead time is used in the maximum level, not the reorder level." },
+      why: "Reorder level = maximum usage x maximum lead time = 180 x 12 = 2,160, which covers the worst case within the limits.",
+      rev: []
+    },
+    {
+      id: "c1a6-03", o: "c1a6", type: "num", marks: 2, diff: 2,
+      stem: "Kelso Paper orders 6,000 reels at a time and sets its reorder level as maximum usage x maximum lead time. What is its maximum inventory level, in reels?",
+      table: { caption: "Kelso Paper: reels", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per week (reels)", 500, 650, 800], ["Lead time (weeks)", 3, 4, 5]] },
+      answer: { value: 8500, dp: 0, unit: "reels" },
+      steps: [
+        "Reorder level = 800 x 5 = 4,000 reels.",
+        "Minimum usage x minimum lead time = 500 x 3 = 1,500 reels.",
+        "Maximum level = 4,000 + 6,000 − 1,500 = 8,500 reels."
+      ],
+      why: "Maximum level = reorder level + reorder quantity − (minimum usage x minimum lead time): the most inventory there should be if the order arrives as fast as possible while usage is low.",
+      rev: []
+    },
+    {
+      id: "c1a6-04", o: "c1a6", type: "mc", marks: 2, diff: 2,
+      stem: "Lomond Dairy sets its reorder level for cartons as maximum usage x maximum lead time. What is its minimum inventory level?",
+      table: { caption: "Lomond Dairy: cartons", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (units)", 40, 55, 70], ["Lead time (days)", 10, 12, 15]] },
+      options: ["650", "390", "1,050", "660"],
+      answer: 1,
+      wrong: { 0: "This deducts minimum usage x minimum lead time (400) instead of the averages.", 2: "1,050 is the reorder level, from which the average lead-time usage still has to be deducted.", 3: "660 is the average usage in the average lead time, the figure to deduct, not the level itself." },
+      why: "Reorder level = 70 x 15 = 1,050. Minimum level = 1,050 − (55 x 12) = 1,050 − 660 = 390 cartons.",
+      rev: []
+    },
+    {
+      id: "c1a6-05", o: "c1a6", type: "num", marks: 2, diff: 3,
+      stem: "Morven Chemicals orders 4,000 drums at a time and sets its reorder level as maximum usage x maximum lead time. Using average inventory = minimum level + half the reorder quantity, what is its average inventory, in drums?",
+      table: { caption: "Morven Chemicals: drums", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per week (drums)", 300, 400, 500], ["Lead time (weeks)", 2, 3, 4]] },
+      answer: { value: 2800, dp: 0, unit: "drums" },
+      steps: [
+        "Reorder level = 500 x 4 = 2,000 drums.",
+        "Minimum level = 2,000 − (400 x 3) = 800 drums.",
+        "Average inventory = 800 + 4,000 ÷ 2 = 2,800 drums."
+      ],
+      why: "The minimum level is about what is left, on average, when an order arrives; on top of it, half of each order is held on average.",
+      rev: []
+    },
+    {
+      id: "c1a6-06", o: "c1a6", type: "mc", marks: 2, diff: 1,
+      stem: "Why does a business hold buffer inventory?",
+      options: ["To qualify for bulk purchase discounts from its suppliers", "To keep the number of orders a year down", "To lower the cost of holding inventory", "To cover usage or lead times above the expected level"],
+      answer: 3,
+      wrong: { 0: "Discounts depend on the size of each order, not on a safety margin held all the time.", 1: "The number of orders depends on the order quantity, not the buffer.", 2: "A buffer is always held, so it raises holding costs." },
+      why: "Buffer (safety) inventory protects against a stock-out if usage is higher, or delivery slower, than expected. It costs money to hold, so it is a trade-off.",
+      rev: []
+    },
+    {
+      id: "c1a6-07", o: "c1a6", type: "mc", marks: 2, diff: 1,
+      stem: "In inventory control, what is the lead time?",
+      options: ["The time from placing an order to the goods being ready for use", "The time between two orders for the same item", "The time inventory lasts after a delivery", "The time from a stock-out to the next delivery"],
+      answer: 0,
+      wrong: { 1: "That is the order cycle, which depends on the order quantity and usage.", 2: "That is roughly the order cycle, not the delay in supply.", 3: "That is only the period of a stock-out, if one happens." },
+      why: "The lead time is the delay between ordering and receiving goods ready for use. Inventory at the reorder level has to cover usage during it.",
+      rev: []
+    },
+    {
+      id: "c1a6-08", o: "c1a6", type: "match", marks: 2, diff: 2,
+      stem: "Match each inventory control level to the way it is calculated.",
+      rows: ["Reorder level", "Minimum level", "Maximum level"],
+      cols: ["Minimum level + ½ reorder quantity", "Reorder level + reorder quantity − (minimum usage x minimum lead time)", "Maximum usage x maximum lead time", "Reorder level − (average usage x average lead time)"],
+      answer: [2, 3, 1],
+      why: "The reorder level covers the worst case. The minimum level deducts normal lead-time usage from it. The maximum level adds the order and deducts the least lead-time usage. The formula left over estimates average inventory.",
+      rev: []
+    },
+    {
+      id: "c1a6-09", o: "c1a6", type: "mr", marks: 2, diff: 2,
+      stem: "A firm sets its reorder level as maximum usage x maximum lead time. Which TWO of the following would raise its reorder level?",
+      options: ["A longer maximum lead time", "A larger reorder quantity", "A higher maximum usage per day", "A lower minimum usage per day", "A higher holding cost per unit"],
+      answer: [0, 2],
+      wrong: { 1: "The reorder quantity affects the maximum level, not when to reorder.", 3: "Minimum usage enters the maximum level only.", 4: "Holding cost affects how much to order (the EOQ), not the reorder level formula." },
+      why: "The reorder level is the product of maximum usage and maximum lead time, so a rise in either raises it.",
+      rev: []
+    },
+    {
+      id: "c1a6-10", o: "c1a6", type: "mc", marks: 2, diff: 2,
+      stem: "Nadia, the stores manager at Oakley Engineering, sees that inventory of a bearing has fallen below its minimum level. What does this most likely show?",
+      options: ["Too much of the bearing is being held", "The reorder quantity has been set too high for the usage", "Usage or lead time is above average; a stock-out is near", "The order already placed should be cancelled"],
+      answer: 2,
+      wrong: { 0: "Too much inventory is signalled by rising above the maximum level.", 1: "The reorder quantity affects the maximum level and the order cycle, not falling below the minimum.", 3: "Inventory is running low, so the order is needed, perhaps urgently." },
+      why: "The minimum level is the reorder level less normal lead-time usage. Falling below it means usage or delay is above average, so Nadia should chase the order.",
+      rev: []
+    },
+    {
+      id: "c1a6-11", o: "c1a6", type: "num", marks: 2, diff: 2,
+      stem: "Pentland Feeds uses 52,000 bags a year, evenly over 52 weeks. Each order takes 3 weeks to arrive, and the firm keeps a buffer equal to 1.5 weeks' usage. What is its reorder level, in bags?",
+      answer: { value: 4500, dp: 0, unit: "bags" },
+      steps: [
+        "Weekly usage = 52,000 ÷ 52 = 1,000 bags.",
+        "Usage in the lead time = 1,000 x 3 = 3,000 bags.",
+        "Buffer = 1,000 x 1.5 = 1,500 bags.",
+        "Reorder level = 3,000 + 1,500 = 4,500 bags."
+      ],
+      why: "With steady demand, the reorder level is the usage expected during the lead time plus the buffer, all in the same time unit (weeks).",
+      rev: []
+    },
+    {
+      id: "c1a6-12", o: "c1a6", type: "mc", marks: 2, diff: 1,
+      stem: "What is the main purpose of setting a maximum inventory level?",
+      options: ["To show when to place the next order", "To warn that too much inventory is being held", "To set the size of each order", "To warn that a stock-out is near"],
+      answer: 1,
+      wrong: { 0: "The reorder level shows when to order.", 2: "The order size is the reorder quantity, often the EOQ.", 3: "The minimum level warns of a stock-out." },
+      why: "Inventory above the maximum level ties up cash and space and risks obsolescence, so it signals that usage has fallen or orders are too large.",
+      rev: []
+    },
+    {
+      id: "c1a6-13", o: "c1a6", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) If usage and lead time never go above their maximums, a reorder level of maximum usage x maximum lead time avoids stock-outs. (2) Increasing the reorder quantity increases the reorder level. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is false and statement 1 is true.", 2: "Statement 2 is false: the reorder level does not use the reorder quantity.", 3: "Statement 1 is true: the reorder level covers the worst case within the limits." },
+      why: "The reorder level is built to cover the worst usage over the longest lead time. The reorder quantity changes the maximum level, not the reorder level.",
+      rev: []
+    },
+    {
+      id: "c1a6-14", o: "c1a6", type: "mc", marks: 2, diff: 2,
+      stem: "Quarry Lane Garden Centre orders 3,000 bags of compost at a time and sets its reorder level as maximum usage x maximum lead time. What is its maximum inventory level?",
+      table: { caption: "Quarry Lane: compost", head: ["", "Minimum", "Average", "Maximum"], rows: [["Usage per day (bags)", 100, 150, 200], ["Lead time (days)", 6, 9, 12]] },
+      options: ["4,050", "5,400", "3,000", "4,800"],
+      answer: 3,
+      wrong: { 0: "This deducts average usage x average lead time (1,350) instead of the minimums.", 1: "This adds the order to the reorder level but deducts nothing for usage during the lead time.", 2: "This deducts maximum usage x maximum lead time (2,400), leaving only the order quantity." },
+      why: "Reorder level = 200 x 12 = 2,400. Maximum level = 2,400 + 3,000 − (100 x 6) = 4,800 bags.",
+      rev: []
+    },
+    {
+      id: "c1a6-15", o: "c1a6", type: "num", marks: 2, diff: 2,
+      stem: "Rowan Textiles uses yarn at a steady 400 cones a day and orders take 5 days to arrive. It reorders when inventory falls to 2,600 cones. How many cones of buffer inventory does this give it?",
+      answer: { value: 600, dp: 0, unit: "cones" },
+      steps: [
+        "Usage in the lead time = 400 x 5 = 2,000 cones.",
+        "Buffer = reorder level − lead-time usage = 2,600 − 2,000 = 600 cones."
+      ],
+      why: "With constant usage, reorder level = lead-time usage + buffer, so the buffer is what is left when the order arrives.",
+      rev: []
+    },
+
+    {
+      id: "c1a7-01", o: "c1a7", type: "num", marks: 2, diff: 2,
+      stem: "Lyle Components prices issues of material X by FIFO. What is the value of its closing inventory at 31 May, to the nearest $?",
+      table: { caption: "Lyle Components: material X, May", head: ["Date", "Event", "Units", "Price per unit"], rows: [["1 May", "Opening inventory", 400, "$10.00"], ["6 May", "Received", 600, "$11.00"], ["12 May", "Issued", 700, ""], ["19 May", "Received", 500, "$12.50"], ["27 May", "Issued", 450, ""]] },
+      answer: { value: 4375, dp: 0, unit: "$" },
+      steps: [
+        "Units left = 400 + 600 − 700 + 500 − 450 = 350.",
+        "12 May issue takes all 400 at $10 and 300 at $11, leaving 300 at $11.",
+        "27 May issue takes those 300 at $11 and 150 at $12.50, leaving 350 at $12.50.",
+        "Closing inventory = 350 x $12.50 = $4,375."
+      ],
+      why: "FIFO issues the oldest units first, so the 350 units left are the latest bought, at $12.50.",
+      rev: []
+    },
+    {
+      id: "c1a7-02", o: "c1a7", type: "num", marks: 2, diff: 2,
+      stem: "Morley Joinery prices issues by LIFO, applied at each issue. What is the total cost of material issued in June, to the nearest $?",
+      table: { caption: "Morley Joinery: timber, June", head: ["Date", "Event", "Units", "Price per unit"], rows: [["1 Jun", "Opening inventory", 300, "$8"], ["3 Jun", "Received", 500, "$9"], ["10 Jun", "Issued", 600, ""], ["18 Jun", "Received", 400, "$10"], ["25 Jun", "Issued", 350, ""]] },
+      answer: { value: 8800, dp: 0, unit: "$" },
+      steps: [
+        "10 Jun: 500 x $9 = $4,500 plus 100 x $8 = $800, so $5,300; 200 at $8 remain.",
+        "25 Jun: the newest units are the 400 at $10, so 350 x $10 = $3,500.",
+        "Total issues = $5,300 + $3,500 = $8,800.",
+        "Check: closing 200 x $8 + 50 x $10 = $2,100; $8,800 + $2,100 = $10,900 = $2,400 + $4,500 + $4,000."
+      ],
+      why: "LIFO charges each issue at the newest units held on the day of the issue, so later receipts are not used for earlier issues.",
+      rev: []
+    },
+    {
+      id: "c1a7-03", o: "c1a7", type: "num", marks: 2, diff: 3,
+      stem: "Nairn Supplies prices issues by the cumulative weighted average method. What is the value of its closing inventory at the end of the month, to the nearest $?",
+      table: { caption: "Nairn Supplies: material Y", head: ["Date", "Event", "Units", "Price per unit"], rows: [["1st", "Opening inventory", 200, "$15"], ["5th", "Received", 300, "$17"], ["11th", "Issued", 350, ""], ["20th", "Received", 250, "$18"], ["28th", "Issued", 200, ""]] },
+      answer: { value: 3465, dp: 0, unit: "$" },
+      steps: [
+        "After the 5th: (3,000 + 5,100) ÷ 500 = $16.20 a unit.",
+        "11th: 150 units remain at $16.20 = $2,430.",
+        "After the 20th: (2,430 + 4,500) ÷ 400 = $17.325 a unit.",
+        "28th: 200 units remain at $17.325 = $3,465."
+      ],
+      why: "A new average is worked out after each receipt; issues and the units left are valued at the average current at the time.",
+      rev: []
+    },
+    {
+      id: "c1a7-04", o: "c1a7", type: "mc", marks: 2, diff: 2,
+      stem: "Orrin Foods prices issues of flour by FIFO. What is the cost of the issue on the 22nd?",
+      table: { caption: "Orrin Foods: flour (kg)", head: ["Date", "Event", "Kg", "Price per kg"], rows: [["1st", "Opening inventory", 500, "$4.00"], ["2nd", "Received", 1000, "$4.40"], ["8th", "Issued", 900, ""], ["15th", "Received", 800, "$5.00"], ["22nd", "Issued", 1000, ""]] },
+      options: ["$4,840", "$4,686", "$5,000", "$4,640"],
+      answer: 3,
+      wrong: { 0: "This is LIFO: the newest 800 kg at $5.00, then 100 kg at $4.40 and 100 kg at $4.00.", 1: "This is the cumulative weighted average cost ($4.6857 a kg).", 2: "This charges the whole issue at the latest price of $5.00." },
+      why: "The 8th takes 500 kg at $4.00 and 400 kg at $4.40, leaving 600 kg at $4.40. The 22nd takes those 600 kg ($2,640) and 400 kg at $5.00 ($2,000): $4,640.",
+      rev: []
+    },
+    {
+      id: "c1a7-05", o: "c1a7", type: "mc", marks: 2, diff: 1,
+      stem: "Material prices have risen steadily all year. Which pricing method gives Pell Ltd the highest reported profit?",
+      options: ["LIFO", "FIFO", "Cumulative weighted average", "Periodic weighted average"],
+      answer: 1,
+      wrong: { 0: "LIFO charges the newest, highest prices to production, giving the lowest profit.", 2: "The running average mixes older and newer prices, so cost of sales is above FIFO's.", 3: "One average for the period includes the newer, higher prices, so cost of sales is above FIFO's." },
+      why: "With rising prices, FIFO charges production with the oldest, cheapest costs, so cost of sales is lowest and profit highest, and closing inventory is at the latest prices.",
+      rev: []
+    },
+    {
+      id: "c1a7-06", o: "c1a7", type: "match", marks: 2, diff: 1,
+      stem: "Under each pricing method, at what prices is closing inventory mainly valued?",
+      rows: ["FIFO", "LIFO", "Cumulative weighted average"],
+      cols: ["An average weighted by quantity", "The latest purchase prices", "The oldest purchase prices"],
+      answer: [1, 2, 0],
+      why: "FIFO issues the oldest units first, leaving the latest. LIFO issues the newest first, leaving the oldest. The weighted average values every unit held at the current average.",
+      rev: []
+    },
+    {
+      id: "c1a7-07", o: "c1a7", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about LIFO are correct?",
+      options: ["Issues are charged at the most recent prices of the units held", "Closing inventory is valued at the most recent prices", "IAS 2 Inventories does not allow it in published financial statements", "When prices rise it gives a higher profit than FIFO", "A new average price is needed after each receipt"],
+      answer: [0, 2],
+      wrong: { 1: "Under LIFO the newest units go out first, so closing inventory is at older prices.", 3: "With rising prices LIFO charges the highest costs to production, so profit is lower than under FIFO.", 4: "That describes the cumulative weighted average method." },
+      why: "LIFO issues the last units received first. IAS 2 does not allow it for financial statements, though MA examines it as a costing method.",
+      rev: []
+    },
+    {
+      id: "c1a7-08", o: "c1a7", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) Under the periodic weighted average method, a new price is worked out after each receipt. (2) Under the cumulative weighted average method, an issue is priced at the average cost of all units held at the time. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false: that describes the cumulative method; the periodic price is worked out once, at the end of the period.", 2: "Statement 1 is false.", 3: "Statement 2 is true: issues take the average current on the day." },
+      why: "The periodic method uses one price for the whole period, found when it ends. The cumulative method updates the average after each receipt and issues at it.",
+      rev: []
+    },
+    {
+      id: "c1a7-09", o: "c1a7", type: "num", marks: 2, diff: 2,
+      stem: "Quinton Labs uses the periodic weighted average method. What is the price per kg at which it charges this month's issues, to two decimal places?",
+      table: { caption: "Quinton Labs: reagent, this month", head: ["Item", "Kg", "Price per kg"], rows: [["Opening inventory", 1000, "$2.40"], ["Purchase 1", 1500, "$2.60"], ["Purchase 2", 2000, "$2.75"], ["Purchase 3", 500, "$3.00"]] },
+      answer: { value: 2.66, dp: 2, unit: "$" },
+      steps: [
+        "Total cost = 2,400 + 3,900 + 5,500 + 1,500 = $13,300.",
+        "Total kg = 1,000 + 1,500 + 2,000 + 500 = 5,000.",
+        "Price = 13,300 ÷ 5,000 = $2.66 a kg."
+      ],
+      why: "The periodic weighted average divides the cost of opening inventory plus purchases by the units, weighting each price by its quantity, not a simple average of prices.",
+      rev: []
+    },
+    {
+      id: "c1a7-10", o: "c1a7", type: "mc", marks: 2, diff: 3,
+      stem: "Rossett Ltd started the year with inventory of $3,000 under both FIFO and LIFO. Sales and purchases are the same under both. At the year end, closing inventory is $6,200 by FIFO and $5,450 by LIFO. How do the two profits compare?",
+      options: ["Profit is the same under both methods", "Profit is $750 higher under LIFO", "Profit is $750 higher under FIFO", "Profit is $1,500 higher under FIFO"],
+      answer: 2,
+      wrong: { 0: "Cost of sales differs because closing inventory differs, so profit differs.", 1: "Higher closing inventory lowers cost of sales, so FIFO, not LIFO, has the higher profit.", 3: "The $750 difference is counted once, not twice." },
+      why: "Cost of sales = opening + purchases − closing. Opening and purchases are the same, so FIFO's closing inventory, $750 higher, makes cost of sales $750 lower and profit $750 higher.",
+      rev: []
+    },
+    {
+      id: "c1a7-11", o: "c1a7", type: "mc", marks: 2, diff: 3,
+      stem: "The price of a material has fallen steadily all year. Which pricing method gives the lowest value of closing inventory?",
+      options: ["LIFO", "Cumulative weighted average", "FIFO", "The method makes no difference"],
+      answer: 2,
+      wrong: { 0: "LIFO leaves the oldest, now dearest, units in inventory, so its value is highest.", 1: "An average mixes older, dearer prices with newer ones, so it lies between LIFO and FIFO.", 3: "The split between issues and inventory depends on the method whenever prices change." },
+      why: "FIFO leaves the latest units in inventory. When prices fall, those are the cheapest, so closing inventory is lowest under FIFO.",
+      rev: []
+    },
+    {
+      id: "c1a7-12", o: "c1a7", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is an advantage of the weighted average method of pricing issues?",
+      options: ["It smooths out price changes, so similar issues bear similar costs", "Each issue is charged at a price actually paid to a supplier for a delivery", "It needs no calculations once the inventory is counted", "Closing inventory is always at the latest price paid"],
+      answer: 0,
+      wrong: { 1: "That is a feature of FIFO and LIFO; an average price is usually not one actually paid.", 2: "An average must be worked out, after each receipt for the cumulative method.", 3: "That describes FIFO." },
+      why: "By pooling the cost of all units held, the average method evens out the effect of price changes, so two jobs using the same material close in time bear similar costs.",
+      rev: []
+    },
+    {
+      id: "c1a7-13", o: "c1a7", type: "num", marks: 2, diff: 2,
+      stem: "Shiel Ceramics prices issues by the cumulative weighted average method. It opened the month with 600 kg of clay at $3.50 a kg, received 900 kg at $3.80 a kg, then issued 1,100 kg. What is the cost of the issue, to the nearest $?",
+      answer: { value: 4048, dp: 0, unit: "$" },
+      steps: [
+        "Cost held = 600 x 3.50 + 900 x 3.80 = 2,100 + 3,420 = $5,520.",
+        "Units held = 600 + 900 = 1,500 kg.",
+        "Average = 5,520 ÷ 1,500 = $3.68 a kg.",
+        "Issue = 1,100 x 3.68 = $4,048."
+      ],
+      why: "After the receipt the average is total cost ÷ total kg held; the issue is charged at that average.",
+      rev: []
+    },
+    {
+      id: "c1a7-14", o: "c1a7", type: "mc", marks: 2, diff: 2,
+      stem: "Tilsley Ltd's opening inventory of a material was $1,200 and it bought $8,400 of it in the period. Using FIFO, its closing inventory was $2,100. What was the cost of material issued in the period?",
+      options: ["$9,600", "$7,500", "$6,300", "$11,700"],
+      answer: 1,
+      wrong: { 0: "$9,600 is opening inventory plus purchases; closing inventory has not been deducted.", 2: "This deducts closing inventory from purchases but leaves out the opening inventory.", 3: "This adds closing inventory instead of deducting it." },
+      why: "Under any method, opening inventory + purchases = issues + closing inventory, so issues = $1,200 + $8,400 − $2,100 = $7,500.",
+      rev: []
+    },
+    {
+      id: "c1a7-15", o: "c1a7", type: "mc", marks: 2, diff: 2,
+      stem: "Prices of a material are rising. Uma, the cost accountant at Varne Ltd, changes from FIFO to LIFO. What is the effect on the period's closing inventory value and profit?",
+      options: ["Closing inventory higher; profit lower", "Closing inventory lower; profit higher", "Closing inventory higher; profit higher", "Closing inventory lower; profit lower"],
+      answer: 3,
+      wrong: { 0: "LIFO leaves older, cheaper units in inventory, so its value falls, not rises.", 1: "Lower closing inventory means higher cost of sales, so profit falls too.", 2: "This is the effect of moving from LIFO to FIFO." },
+      why: "LIFO charges the newest, dearer units to production and leaves the older, cheaper ones in inventory. Cost of sales rises and closing inventory falls, so profit falls.",
+      rev: []
+    },
+
+    {
+      id: "c1a8-01", o: "c1a8", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following best describes just-in-time (JIT) inventory management?",
+      options: ["Holding large stocks so that production is never interrupted", "Ordering the economic order quantity whenever inventory reaches the reorder level", "Obtaining materials and making goods only when they are needed", "Buying in bulk whenever a supplier offers a discount"],
+      answer: 2,
+      wrong: { 0: "That is the traditional approach JIT replaces; JIT aims at little or no inventory.", 1: "That is a reorder-level system, which still holds inventory between orders.", 3: "Bulk buying builds up inventory, the opposite of JIT." },
+      why: "JIT gets materials and makes items only as demand needs them, in the quantities needed, so inventory is kept as close to zero as possible.",
+      rev: []
+    },
+    {
+      id: "c1a8-02", o: "c1a8", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are needed for JIT purchasing to work well?",
+      options: ["Suppliers that deliver small quantities often and on time", "Large buffer inventories of each material", "Many suppliers competing on price for each order", "Close, long-term relationships with a few suppliers", "Long production runs to spread set-up costs"],
+      answer: [0, 3],
+      wrong: { 1: "Buffers are the inventory JIT tries to remove.", 2: "Switching suppliers order by order undermines the reliability JIT depends on.", 4: "JIT uses short set-ups and small batches, not long runs." },
+      why: "JIT purchasing relies on reliable suppliers making small, frequent deliveries of good quality, which comes from a few suppliers on long-term terms.",
+      rev: []
+    },
+    {
+      id: "c1a8-03", o: "c1a8", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is NOT a likely benefit of moving to JIT?",
+      options: ["Lower inventory holding costs", "Less storage space needed", "Less inventory going out of date", "Larger bulk purchase discounts"],
+      answer: 3,
+      wrong: { 0: "This is a benefit: less inventory means lower holding costs.", 1: "This is a benefit: little inventory needs little space.", 2: "This is a benefit: items are used soon after arrival." },
+      why: "JIT buys in small, frequent lots, so a firm may lose bulk discounts. Lower holding costs, less space and less obsolescence are its main gains.",
+      rev: []
+    },
+    {
+      id: "c1a8-04", o: "c1a8", type: "match", marks: 2, diff: 2,
+      stem: "Match each feature of a JIT system to its role.",
+      rows: ["Kanban", "Multi-skilled workforce", "Total quality management", "Preventive maintenance"],
+      cols: ["Avoids breakdowns that would halt the line", "Signals the previous stage to make or send more", "Prevents defects, as there is no spare inventory", "Lets staff move to wherever work is needed"],
+      answer: [1, 3, 2, 0],
+      why: "A kanban card or container triggers each lot. Flexible staff follow demand. With no inventory to replace faulty items, quality must be right first time, and with no buffers a breakdown stops everything.",
+      rev: []
+    },
+    {
+      id: "c1a8-05", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) JIT aims to hold as little inventory as possible at every stage. (2) JIT works best when demand is erratic and hard to predict. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is false and statement 1 is true.", 2: "Statement 2 is false: with no buffers, sudden swings in demand cannot be met.", 3: "Statement 1 is true: low inventory is JIT's central aim." },
+      why: "JIT aims at near-zero inventory. Without buffers it cannot absorb sudden changes in demand, so it suits steady, predictable demand best.",
+      rev: []
+    },
+    {
+      id: "c1a8-06", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Ravel Ltd adopted JIT last year. This month a strike at its only supplier of casings stopped Ravel's assembly line within a day. Which drawback of JIT does this show?",
+      options: ["Higher holding costs for materials kept in the store at all times", "Dependence on suppliers, with no inventory to fall back on", "Poor quality of the goods delivered", "Too many suppliers to manage"],
+      answer: 1,
+      wrong: { 0: "JIT lowers holding costs; the line stopped because there was no inventory.", 2: "The problem was a delivery stopping, not the quality of what came.", 3: "Ravel had a single supplier; JIT tends to reduce the number of suppliers." },
+      why: "With no buffer inventory, any break in supply stops production at once, so JIT makes a firm dependent on its suppliers' reliability.",
+      rev: []
+    },
+    {
+      id: "c1a8-07", o: "c1a8", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about JIT true or false?",
+      rows: ["JIT usually increases the number of deliveries", "JIT makes quality problems harder to see", "JIT needs short machine set-up times", "JIT raises the cost of holding inventory"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Small lots mean more deliveries. With no inventory to cover faults, problems show at once. Short set-ups make small batches economic. Holding costs fall as inventory falls.",
+      rev: []
+    },
+    {
+      id: "c1a8-08", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Why are short set-up times essential to JIT production?",
+      options: ["They make small batches economic to produce", "They allow longer production runs", "They remove the need for quality checks", "They let the firm hold more buffer inventory"],
+      answer: 0,
+      wrong: { 1: "JIT wants short runs matched to demand, not longer ones.", 2: "Quality still needs managing; set-up time does not affect it.", 3: "JIT aims to remove buffer inventory." },
+      why: "When set-ups are quick and cheap, the cost of each run falls, so the economic batch size falls and items can be made in small lots as needed.",
+      rev: []
+    },
+    {
+      id: "c1a8-09", o: "c1a8", type: "mc", marks: 2, diff: 1,
+      stem: "What does JIT purchasing mean?",
+      options: ["Buying at the lowest price on offer for each order", "Buying a year's materials at the start of the year", "Buying only after goods have been sold", "Buying materials so that they arrive as production needs them"],
+      answer: 3,
+      wrong: { 0: "JIT values reliable delivery and quality over the lowest price per order.", 1: "That builds up large inventories, the opposite of JIT.", 2: "Materials are needed before goods can be made; JIT times arrival to production, not to sales already made." },
+      why: "JIT purchasing times small, frequent deliveries to arrive just as production uses them, so materials are hardly stored at all.",
+      rev: []
+    },
+    {
+      id: "c1a8-10", o: "c1a8", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following costs are likely to fall when a business moves to JIT?",
+      options: ["Warehouse rent", "The number of deliveries", "Losses from inventory going out of date", "The purchase price per unit", "Costs of a stoppage when supply fails"],
+      answer: [0, 2],
+      wrong: { 1: "Deliveries become smaller and more frequent, so their number rises.", 3: "Small lots may lose bulk discounts, so the price per unit may rise.", 4: "With no buffer, a supply failure stops production, so these costs may rise." },
+      why: "With little inventory held, less storage space is needed and fewer items sit long enough to become obsolete or damaged.",
+      rev: []
+    },
+    {
+      id: "c1a8-11", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Kenji, the production manager at Selwyn Pumps, wants to introduce JIT. Which feature of the factory is most likely to stop JIT working?",
+      options: ["Staff trained to work on several machines", "Two reliable suppliers within ten miles", "Frequent, unplanned machine breakdowns", "Demand that is steady through the year"],
+      answer: 2,
+      wrong: { 0: "Multi-skilled staff help JIT, as they can move to where work is needed.", 1: "Nearby, reliable suppliers are what JIT purchasing needs.", 3: "Steady demand suits JIT well." },
+      why: "With no buffer inventory, every breakdown stops the flow of work, so JIT needs reliable machines and preventive maintenance.",
+      rev: []
+    },
+    {
+      id: "c1a8-12", o: "c1a8", type: "mc", marks: 2, diff: 1,
+      stem: "In a JIT system, what is a kanban?",
+      options: ["A long-term contract with a supplier", "A signal that tells the previous stage to make or send more", "A store of buffer inventory", "A report of defects found at inspection"],
+      answer: 1,
+      wrong: { 0: "Contracts support JIT purchasing but are not kanbans.", 2: "JIT aims to remove buffer stores.", 3: "A kanban controls the flow of work, not quality reporting." },
+      why: "A kanban, often a card or an empty container, pulls work through the system: the next lot is made or moved only when the signal arrives.",
+      rev: []
+    },
+    {
+      id: "c1a8-13", o: "c1a8", type: "mc", marks: 2, diff: 3,
+      stem: "Tamsin, who runs purchasing at Wendle Ltd, finds that the number of orders placed has tripled since the firm adopted JIT. What should Wendle do to keep total ordering costs under control?",
+      options: ["Cut the cost of each order through long-term contracts and electronic ordering", "Return to ordering the EOQ with a buffer inventory", "Order from a different supplier each time to get the best price", "Hold a month of inventory so that far fewer orders need to be placed each year"],
+      answer: 0,
+      wrong: { 1: "That abandons JIT rather than controlling its costs.", 2: "Changing suppliers raises the cost of each order and the risk of poor delivery.", 3: "Holding a month of inventory is not JIT." },
+      why: "JIT accepts more, smaller orders. It keeps their total cost down by making each order cheap: standing contracts with a few suppliers and automated ordering.",
+      rev: []
+    },
+    {
+      id: "c1a8-14", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following businesses is LEAST suited to JIT?",
+      options: ["A car maker whose suppliers sit in a nearby industrial park and deliver hourly", "A bakery making bread to daily orders from shops", "A sandwich chain with a daily delivery from its own kitchen", "A toy maker importing parts by sea, with sales peaking at one season"],
+      answer: 3,
+      wrong: { 0: "Nearby suppliers make small, frequent deliveries easy, which suits JIT.", 1: "Making to daily orders is a pull system, which suits JIT.", 2: "A daily delivery from a reliable source of perishable goods suits JIT." },
+      why: "Long, uncertain lead times by sea and sharply seasonal demand both call for inventory, so JIT would leave the toy maker short of parts at the peak.",
+      rev: []
+    },
+    {
+      id: "c1a8-15", o: "c1a8", type: "mc", marks: 2, diff: 2,
+      stem: "Under a JIT philosophy, which of the following activities adds value?",
+      options: ["Storing finished goods until they are sold", "Moving parts between two distant buildings", "Machining a part to the customer's design", "Inspecting goods for faults after they are made"],
+      answer: 2,
+      wrong: { 0: "Storage adds cost but nothing the customer pays for, so JIT treats it as waste.", 1: "Moving parts adds cost but no value; JIT uses cell layouts to cut it.", 3: "JIT builds quality in at each step rather than inspecting faults out afterwards." },
+      why: "JIT counts as value only what changes the product in a way the customer wants. Storage, moves and after-the-event inspection are waste to be cut.",
       rev: []
     }
   ],
