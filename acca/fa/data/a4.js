@@ -202,7 +202,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The ISSB is a board of the IFRS Foundation, alongside (not under) the IASB. Its sustainability disclosure standards add to IFRS Accounting Standards rather than replacing them, and are written mainly for investors.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-10", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -350,7 +350,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Standards allow some options, and a policy they set out need not be applied where its effect is immaterial. A statement of compliance needs every requirement to be met. IFRS is used in many countries, by listed and some unlisted entities.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-06", o: "a4b", type: "mc", marks: 2, diff: 2,
