@@ -285,7 +285,7 @@
     {
       id: "c1a-01", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is a credit transaction for the business named?",
-      options: ["Delford Ltd buys stationery and pays by debit card at the till", "Arlo Shoes sells boots to a trade customer who will pay in 30 days", "A market stall sells vegetables to a passer-by for cash", "Rennick Ltd's owner pays $3,000 of savings into its bank account"],
+      options: ["Delford Ltd buys stationery and pays for it by debit card at the till", "Arlo Shoes sells boots to a trade customer who will pay in 30 days", "A market stall sells vegetables to a passer-by for cash", "Rennick Ltd's owner pays $3,000 of savings into its bank account"],
       answer: 1,
       wrong: { 0: "Paying by debit card at the time of purchase settles it at once, so it is a cash purchase.", 2: "The customer pays at the time of sale: a cash sale.", 3: "This is capital introduced by the owner, paid at once; no receivable or payable arises." },
       why: "A credit transaction is paid for later. Arlo's customer pays in 30 days, so Arlo has made a credit sale and holds a receivable until then.",
@@ -303,7 +303,7 @@
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "Brannock Ltd receives $2,000 from a customer, settling an invoice it sent last month for goods delivered then. How is this transaction best described for Brannock?",
-      options: ["A credit sale", "A cash sale", "A receipt from a receivable", "A payment to a payable"],
+      options: ["A credit sale", "A cash sale", "A receipt from a receivable", "A payment made to a payable"],
       answer: 2,
       wrong: { 0: "The credit sale was made last month, when the goods were delivered and invoiced; this is its settlement.", 1: "No goods are sold now; the money settles an earlier sale.", 3: "Money comes in to Brannock, so it is a receipt, not a payment." },
       why: "The sale was recorded when the goods were supplied. Money now coming in from that customer is a receipt that clears the receivable.",
@@ -321,9 +321,9 @@
     {
       id: "c1a-05", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following transactions creates a payable for the business?",
-      options: ["Selling goods to a customer on credit", "Paying a supplier by bank transfer", "Receiving cash from a credit customer", "Buying goods from a supplier on credit"],
-      answer: 3,
-      wrong: { 0: "A credit sale creates a receivable: the customer owes the business.", 1: "Paying a supplier reduces a payable; it does not create one.", 2: "This clears a receivable; it creates nothing owed by the business." },
+      options: ["Buying goods from a supplier on credit", "Paying a supplier by bank transfer", "Receiving money from a credit customer", "Selling goods to a customer on credit"],
+      answer: 0,
+      wrong: { 1: "Paying a supplier reduces a payable; it does not create one.", 2: "This clears a receivable; it creates nothing owed by the business.", 3: "A credit sale creates a receivable: the customer owes the business." },
       why: "A payable is an amount the business owes. Buying on credit means the supplier is paid later, so a payable arises until then.",
       rev: []
     },
@@ -339,16 +339,16 @@
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "Elena runs a bakery with six staff paid by the hour. Which source of data should she use to work out the gross wages for the week?",
-      options: ["The bank statement", "The suppliers' invoices", "Staff clock cards or timesheets", "Customers' remittance advices"],
-      answer: 2,
-      wrong: { 0: "The bank statement shows wages only after they are paid, not the hours that make them up.", 1: "Supplier invoices record purchases, not hours worked.", 3: "Remittance advices come with customers' payments and have nothing to do with wages." },
+      options: ["Clock cards or timesheets", "The bank statement", "The suppliers' invoices", "Customers' remittance advices"],
+      answer: 0,
+      wrong: { 1: "The bank statement shows wages only after they are paid, not the hours that make them up.", 2: "Supplier invoices record purchases, not hours worked.", 3: "Remittance advices come with customers' payments and have nothing to do with wages." },
       why: "Hours worked are recorded internally on clock cards or timesheets; multiplied by the hourly rates, they give gross pay.",
       rev: []
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "What decides whether a sale is a cash sale or a credit sale?",
-      options: ["Whether notes and coins change hands", "Whether payment is made at the time of the sale or later", "Whether sales tax is charged on the sale", "Whether the goods were made or bought for resale"],
+      options: ["Whether notes and coins change hands", "Whether payment is made at once or later", "Whether sales tax is charged on the sale", "Whether the goods were made or bought for resale"],
       answer: 1,
       wrong: { 0: "A sale paid at once by card or bank transfer is still a cash sale.", 2: "Sales tax may be charged on cash and credit sales alike.", 3: "Either kind of goods can be sold for cash or on credit." },
       why: "The difference is timing: paid at the time of sale is a cash sale; paid later is a credit sale, creating a receivable.",
@@ -393,7 +393,7 @@
     {
       id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "For Halston Tiles, which of the following is a sales return (return inwards)?",
-      options: ["Halston sends cracked tiles back to its supplier", "A customer pays Halston early and takes a discount", "Halston's owner takes tiles home for her own kitchen", "A customer sends cracked tiles back to Halston and is given credit"],
+      options: ["Halston sends cracked tiles back to its supplier", "A customer pays Halston early and takes a discount", "Halston's owner takes tiles home for her own kitchen", "A customer returns cracked tiles to Halston"],
       answer: 3,
       wrong: { 0: "Goods sent back to a supplier are a purchase return (return outwards).", 1: "An early-payment discount is not a return of goods.", 2: "Goods taken by the owner are drawings." },
       why: "Sales returns are goods customers send back to the business; they reduce sales and what the customer owes.",
@@ -431,7 +431,7 @@
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 1,
       stem: "Which document does a seller send a customer to summarise the period's invoices, credit notes and payments and show the balance owed?",
-      options: ["An invoice", "A statement of account", "A remittance advice", "A debit note"],
+      options: ["A copy of the latest invoice", "A statement of account", "A remittance advice", "A debit note"],
       answer: 1,
       wrong: { 0: "An invoice covers one sale, not the whole period's dealings.", 2: "The buyer sends a remittance advice with a payment.", 3: "A buyer sends a debit note to ask for a reduction." },
       why: "A statement of account lists the period's transactions with a customer and the closing balance, so both sides can check their records.",
@@ -449,7 +449,7 @@
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 1,
       stem: "What is a goods received note for?",
-      options: ["To record internally the goods that actually arrived", "To ask the customer to pay for the goods", "To list the goods packed by the seller", "To ask the seller to reduce the amount owed"],
+      options: ["To record the goods that actually arrived", "To ask the customer to pay for the goods", "To list the goods the seller packed and sent", "To ask the seller to reduce the amount owed"],
       answer: 0,
       wrong: { 1: "That is an invoice.", 2: "That is the seller's delivery (despatch) note.", 3: "That is a debit note." },
       why: "The buyer completes a goods received note when goods arrive, recording what was received so it can be checked against the order and the invoice.",
@@ -622,7 +622,7 @@
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following transactions leaves total assets unchanged?",
-      options: ["Paying a supplier $500", "The owner paying $500 into the business", "Taking out a $500 bank loan", "Receiving $500 from a customer who owed it"],
+      options: ["Paying a supplier $500", "The owner paying $500 into the business", "Taking out a $500 bank loan", "Collecting $500 owed by a customer"],
       answer: 3,
       wrong: { 0: "Bank falls with no asset gained: assets and liabilities both fall.", 1: "Bank rises and capital rises: assets increase.", 2: "Bank rises and a liability rises: assets increase." },
       why: "Collecting a receivable swaps one asset (receivables) for another (bank) of the same amount, so total assets stay the same.",
@@ -748,7 +748,7 @@
     {
       id: "c1d-05", o: "c1d", type: "mc", marks: 2, diff: 1,
       stem: "What is the purpose of an audit trail in a computerised accounting system?",
-      options: ["To keep a copy of the data off site", "To record each entry and change, and who made it, so it can be traced", "To list the customers who owe money", "To check that total debits equal total credits"],
+      options: ["To keep a copy of the data off site", "To trace each entry and change to who made it", "To list the customers who owe money", "To check that total debits equal total credits"],
       answer: 1,
       wrong: { 0: "That is a backup.", 2: "That is the receivables ledger or an aged receivables listing.", 3: "The software ensures this automatically; it is not the audit trail's job." },
       why: "An audit trail lets any figure be traced back to the entries behind it and shows who entered or changed them and when.",
@@ -757,7 +757,7 @@
     {
       id: "c1d-06", o: "c1d", type: "mc", marks: 2, diff: 1,
       stem: "A clerk keys in an invoice dated 31 February and the software refuses it. Which control has worked?",
-      options: ["Input validation check", "Backup", "Audit trail", "Password"],
+      options: ["Input validation check", "Backup", "Audit trail of changes", "Password"],
       answer: 0,
       wrong: { 1: "A backup protects data against loss; it does not check input.", 2: "An audit trail records entries after they are made; it does not reject them.", 3: "A password controls who can use the system, not what they enter." },
       why: "Input validation checks data as it is entered and rejects impossible items, such as a date that does not exist.",
@@ -766,7 +766,7 @@
     {
       id: "c1d-07", o: "c1d", type: "mc", marks: 2, diff: 2,
       stem: "Priya runs an online shop. She wants her bookkeeper, who lives in another city, to work on the same up-to-date records as she does. Which feature of cloud accounting meets this need most directly?",
-      options: ["Double entry is completed from one input", "Input is checked by validation rules", "Reports are produced in a standard layout", "Several authorised users can reach the same data online"],
+      options: ["Double entry is completed from one input", "Input is checked by validation rules", "Reports are produced in a standard layout", "Shared online access for authorised users"],
       answer: 3,
       wrong: { 0: "Automatic double entry is a feature of any computerised system and says nothing about remote access.", 1: "Validation improves accuracy but does not let anyone work remotely.", 2: "Standard reports do not give a distant user access to live records." },
       why: "Because the data sit on the provider's servers, any authorised user with an internet connection works on the same live records.",
@@ -793,7 +793,7 @@
     {
       id: "c1d-10", o: "c1d", type: "mc", marks: 2, diff: 1,
       stem: "Why does a business keep backup copies of its accounting data away from its main system?",
-      options: ["To stop unauthorised staff seeing the data", "To record who changed each entry", "So the data can be restored if the main copy is lost or damaged", "To check data as it is entered"],
+      options: ["To stop unauthorised staff seeing the data", "To record who changed each entry", "So lost or damaged data can be restored", "To check data as it is entered"],
       answer: 2,
       wrong: { 0: "That is the job of passwords and user rights.", 1: "That is the job of the audit trail.", 3: "That is input validation." },
       why: "A backup kept apart from the main system survives a fire, theft, hardware failure or corruption, so the records can be restored.",
@@ -802,9 +802,9 @@
     {
       id: "c1d-11", o: "c1d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following statements about a computerised accounting system is TRUE?",
-      options: ["It cannot produce a wrong trial balance", "Its output is only as reliable as the data put in", "It removes the need for source documents", "It cannot be used to commit fraud"],
-      answer: 1,
-      wrong: { 0: "The trial balance will balance but can still be wrong if entries were wrong.", 2: "Entries still need documents as evidence.", 3: "A user with access can still enter false transactions; controls reduce, not remove, the risk." },
+      options: ["Wrong input still gives wrong output", "It cannot produce a wrong trial balance", "It removes the need for source documents", "It cannot be used by staff to commit fraud"],
+      answer: 0,
+      wrong: { 1: "The trial balance will balance but can still be wrong if entries were wrong.", 2: "Entries still need documents as evidence.", 3: "A user with access can still enter false transactions; controls reduce, not remove, the risk." },
       why: "The software processes whatever is entered: wrong input gives wrong output, however accurate the processing.",
       rev: []
     },
@@ -829,7 +829,7 @@
     {
       id: "c1d-14", o: "c1d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT an advantage of a computerised accounting system over a manual one?",
-      options: ["Faster processing of large volumes", "Fewer arithmetic errors", "Errors of principle become impossible", "Up-to-date reports on request"],
+      options: ["Much faster processing of large volumes", "Fewer arithmetic errors", "Errors of principle become impossible", "Up-to-date reports on request"],
       answer: 2,
       wrong: { 0: "Speed with large volumes is a real advantage.", 1: "The software does the arithmetic, so it is a real advantage.", 3: "Reports can be produced whenever needed, a real advantage." },
       why: "An error of principle (for example, a non-current asset posted as an expense) is a wrong choice of account, which the software accepts.",
@@ -838,9 +838,9 @@
     {
       id: "c1d-15", o: "c1d", type: "mc", marks: 2, diff: 3,
       stem: "Kestrel Ltd is moving its accounting to the cloud. Its finance director is concerned about data protection law, because customer details will be held by the provider. Which action best addresses her concern?",
-      options: ["Stop keeping any copies of the data, as the provider holds them", "Check how and where the provider stores and protects data, and set it in the contract", "Let all finance staff share one login to keep access simple", "Keep a full paper copy of every ledger instead"],
-      answer: 1,
-      wrong: { 0: "This adds risk if the provider fails and does nothing for data protection.", 2: "A shared login weakens security and destroys the audit trail of who did what.", 3: "Paper copies duplicate the data; they do not make the provider's handling lawful." },
+      options: ["Stop keeping any copies of the data, as the provider holds them", "Let all finance staff share one login to keep access simple", "Keep a full paper copy of every ledger instead", "Check the provider's data security and agree it in the contract"],
+      answer: 3,
+      wrong: { 0: "This adds risk if the provider fails and does nothing for data protection.", 1: "A shared login weakens security and destroys the audit trail of who did what.", 2: "Paper copies duplicate the data; they do not make the provider's handling lawful." },
       why: "The business remains responsible for personal data it holds, so it must check the provider's security and data location and agree them contractually.",
       rev: []
     },
@@ -885,7 +885,7 @@
     {
       id: "c1e-05", o: "c1e", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following arrangements breaches segregation of duties?",
-      options: ["The clerk who posts supplier invoices also approves and makes the payments", "A manager approves purchase orders raised by the buyer", "The cashier banks receipts and a separate clerk posts them", "A supervisor reviews the bank reconciliation prepared by a clerk"],
+      options: ["One clerk posts supplier invoices, approves and pays them", "A manager approves purchase orders raised by the buyer", "The cashier banks receipts and a separate clerk posts them", "A supervisor reviews the bank reconciliation prepared by a clerk"],
       answer: 0,
       wrong: { 1: "Ordering and approving are split between two people.", 2: "Handling cash and recording it are split.", 3: "Preparation and review are split." },
       why: "One clerk recording, approving and paying invoices could pay a false invoice and hide it; those duties should be held by different people.",
@@ -921,7 +921,7 @@
     {
       id: "c1e-09", o: "c1e", type: "mc", marks: 2, diff: 1,
       stem: "Why does a business reconcile its cash book with its bank statement each month?",
-      options: ["To find differences and errors so the records can be corrected", "To work out the sales tax owed for the month", "To decide which customers to give credit", "To calculate the depreciation charge"],
+      options: ["To find and correct differences and errors", "To work out the sales tax owed for the month", "To decide which customers to give credit", "To calculate the depreciation charge"],
       answer: 0,
       wrong: { 1: "Sales tax is worked out from the sales and purchase records.", 2: "Credit decisions use customer histories and credit limits.", 3: "Depreciation comes from the non-current asset records." },
       why: "A bank reconciliation explains each difference between the two records, revealing errors and omissions so the information reported is accurate.",
@@ -948,9 +948,9 @@
     {
       id: "c1e-12", o: "c1e", type: "mc", marks: 2, diff: 2,
       stem: "Mirela, a sales director, says her monthly report lists every invoice and takes hours to read. She only needs to act on customers who are over their credit limit. Which report would serve her best?",
-      options: ["A full listing of every invoice, sorted by date", "The trial balance", "An exception report of customers over their credit limit", "The sales day book for the month"],
-      answer: 2,
-      wrong: { 0: "Sorting the same detail does not remove what she does not need.", 1: "The trial balance shows totals by account, not which customers are over their limits.", 3: "The day book lists every invoice, the detail she wants to avoid." },
+      options: ["A full listing of every invoice, sorted by date", "The trial balance", "The sales day book for the month", "An exception report on credit limits"],
+      answer: 3,
+      wrong: { 0: "Sorting the same detail does not remove what she does not need.", 1: "The trial balance shows totals by account, not which customers are over their limits.", 2: "The day book lists every invoice, the detail she wants to avoid." },
       why: "An exception report shows only the items outside a set limit, giving relevant information without burying it in detail.",
       rev: []
     },
@@ -966,9 +966,9 @@
     {
       id: "c1e-14", o: "c1e", type: "mc", marks: 2, diff: 2,
       stem: "Dunlin Ltd's year ends on 30 June. Goods were received from a supplier on 29 June; the supplier's invoice is dated 3 July and was paid in August. Under a proper cut-off policy, when should the purchase be recorded?",
-      options: ["Next year, the period of the invoice date", "In the year ended 30 June, when the goods were received", "In August, when the invoice was paid", "Half in each year"],
-      answer: 1,
-      wrong: { 0: "The invoice date does not decide the period; the goods were received before the year end.", 2: "Recording on payment ignores accruals: the purchase and payable arose in June.", 3: "There is no basis for splitting one purchase between periods." },
+      options: ["In the year to 30 June, on receipt of goods", "In the next year, the period of the invoice date", "In August, when the invoice was paid", "Half in each of the two years"],
+      answer: 0,
+      wrong: { 1: "The invoice date does not decide the period; the goods were received before the year end.", 2: "Recording on payment ignores accruals: the purchase and payable arose in June.", 3: "There is no basis for splitting one purchase between periods." },
       why: "Cut-off records each transaction in the period in which it happened. The goods arrived on 29 June, so the purchase and payable belong to the year ended 30 June.",
       rev: []
     },
