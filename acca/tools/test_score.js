@@ -19,6 +19,8 @@ ok(E.score(ma, [0, 1, 1]) === 2 && E.score(ma, [0, 1, 0]) === 0 && E.score(ma, [
 ok(E.score(nu, '-1.25') === 2 && E.score(nu, '-1.254') === 2 && E.score(nu, '-1.256') === 0, 'num rounds to dp');
 ok(E.score(nu, '-1.2') === 0 && E.score(nu, 'abc') === 0 && E.score(nu, '') === 0, 'num wrong and blank');
 ok(E.score(nu0, '12,500') === 1 && E.score(nu0, '$12500') === 1 && E.score(nu0, '12500.4') === 1 && E.score(nu0, '1,2500') === 0, 'num separators and signs');
+const edge = { id: 'x-06', type: 'num', marks: 2, answer: { value: 1.01, dp: 2, unit: '' } };
+ok(E.score(edge, '1.005') === 2 && E.score(edge, '1.0149') === 2 && E.score(edge, '1.016') === 0, 'num: a value on the rounding boundary counts');
 ok(E.parseNum('\u22120.5') === -0.5 && E.parseNum('-$20') === -20 && E.parseNum('15%') === 15 && Number.isNaN(E.parseNum('1e3')), 'parseNum');
 ok(E.blank(mr, []) && E.blank(ma, [null, null, null]) && !E.blank(ma, [0, null, null]) && E.blank(nu, '  '), 'blank');
 
