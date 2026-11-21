@@ -315,7 +315,7 @@
       answer: 3,
       wrong: { 0: "Prior period errors are corrected under IAS 8; they are not choices made in applying policies.", 1: "Budgets are internal plans and are not disclosed in the statements.", 2: "Dividends are distributions to owners, not choices made in applying policies." },
       why: "IAS 1 requires disclosure of the significant judgements made in applying accounting policies and of the main sources of estimation uncertainty, so users can see how far the figures depend on them.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     // g3b: drafting the notes on non-current assets, provisions, events after the reporting period and inventories
     {

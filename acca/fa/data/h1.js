@@ -886,7 +886,7 @@
       answer: 1,
       wrong: { 0: "Yateley's profit for January to June was earned before acquisition and is not part of the group's profit.", 2: "Retained earnings include past years' profits; this is a share of one year's profit.", 3: "The NCI shares in profit, not in revenue." },
       why: "The NCI's share of profit is its percentage of the subsidiary's profit from the date of acquisition, here the six months from 1 July, adjusted for unrealised profit when the subsidiary sold the goods.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-10", o: "h1e", type: "num", marks: 2, diff: 3,

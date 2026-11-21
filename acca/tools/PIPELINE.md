@@ -11,9 +11,9 @@ As of 2026-11-21 (UTC):
 - **BT**: complete and live (116 outcomes, 1,805 questions, 64 multi-task questions; full mock).
 - **MA**: complete and live (117 outcomes, 1,771 questions, 26 multi-task questions; the mock is the real exam:
   35 objective test questions + 3 multi-task questions, 100 marks).
-- **FA** live: areas A-F (A1-F3: 85 outcomes, 1,297 questions), every item stamped. Areas G-I being written
-  (parts in acca/fa/data/, not in meta.content); G and H need the two 15-mark multi-task questions
-  (FORMAT.md's FA section). Writer brief for FA: the MA one with FA's files and rules (FORMAT.md, FA section).
+- **FA**: complete and live (117 outcomes, 1,748 questions, 7 multi-task questions; the mock is the real exam:
+  35 objective test questions + 2 multi-task questions, 100 marks).
+- **Next**: no paper chosen; ask the owner (the next Applied Skills papers need their own question shapes).
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

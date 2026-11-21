@@ -794,7 +794,20 @@ options, ledger accounts as tables, a balance's size as a number and its side as
   checked: the key stands); fact-checked; one item whose options were rewritten solved blind again, in agreement; then
   stamped. check_paper.js and the smoke test read part files only for areas A-F: both now read A-I (FA has G, H, I).
   Tested: FA smoke and mock tests, every FA lesson at 390 and 320 px, every FA screen at 320 and 390 px without
-  sideways scroll, BT and MA smoke tests. Not tested: a real phone, Safari/iOS. Next: areas G-I (being written).
+  sideways scroll, BT and MA smoke tests. Not tested: a real phone, Safari/iOS.
+- Areas G-I live (2026-11-21): FA is complete. G1-G6 preparing financial statements (statements of financial
+  position, profit or loss and changes in equity, notes, events after the reporting period, cash flows, incomplete
+  records), H1-H2 consolidation (subsidiaries, associates), I1-I3 interpretation: 32 outcomes, 32 lessons, 481
+  questions and the paper's 7 multi-task questions of 15 marks (four on accounts preparation for a limited company or
+  a sole trader, three on consolidation, one with a gross-margin interpretation task). Solved blind 565 of 565 items in
+  agreement with the keys; fact-checked, each multi-task question rebuilt in full from its trial balance or group data
+  (every statement balances); 4 items changed and solved blind again, all in agreement; then stamped. Where IAS 7
+  allows a choice, each cash-flow question names the classification it uses. With G and H live the mock is the real
+  exam by itself: 37 questions (35 objective test questions of 2 marks and 2 multi-task questions of 15, one on
+  accounts preparation and one on consolidation), 100 marks, scored 100% with the keys. Tested: smoke and mock tests
+  for FA, MA and BT, 117 FA lessons at 390 and 320 px, every FA screen at 320 and 390 px without sideways scroll.
+  Not tested: a real phone, Safari/iOS, and difficulty against ACCA's own specimen exam.
+  FA totals: 117 outcomes, 117 lessons, 1,748 questions, 7 multi-task questions.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
