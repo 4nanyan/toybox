@@ -8,10 +8,10 @@
       points: [
         { h: "What a standard cost is", t: "A **predetermined** cost for one unit, built from how much material, labour time and overhead a unit should use and what each should cost. It is set **before** production, not worked out afterwards." },
         { h: "Purposes", t: "Standards give targets for **budgets**, a yardstick for **control** through variances, a simple way to **value inventory**, a basis for **pricing**, and a measure of managers' **performance**." },
-        { h: "Management by exception", t: "Actual results are compared with standard and the differences (**variances**) are reported. Managers spend their time on the **significant** variances instead of checking every cost." },
+        { h: "Management by exception", t: "Actual results are compared with standard and the differences (**variances**) are reported. Managers spend their time on the **significant** variances, favourable or adverse, instead of checking every cost." },
         { h: "Ideal and attainable", t: "An **ideal** standard assumes perfect conditions: no wastage, idle time or breakdowns. An **attainable** standard allows for normal losses and is hard but possible to meet." },
         { h: "Current and basic", t: "A **current** standard reflects conditions now, inefficiencies included. A **basic** standard is left unchanged for years, so it shows **trends**, but soon stops being a fair target." },
-        { h: "Where it fits", t: "Standard costing works best for **repetitive** output of **standard units** with stable methods and prices. It fits poorly with one-off jobs, constant change or a drive for continuous improvement." },
+        { h: "Where it fits", t: "Standard costing works best for **repetitive** output of **standard units** with stable methods and prices. It fits poorly with one-off jobs, constant change, **short product lives** or a drive for continuous improvement." },
         { h: "Standard versus marginal and absorption", t: "Marginal and absorption costing say **which costs** go into a unit; standard costing says **when and how** the unit cost is set: in advance, as a target. A standard can be on **either** basis." },
         { h: "The two cards", t: "An **absorption** standard cost includes fixed production overhead absorbed at a standard rate. A **marginal** standard cost has variable production costs only, so it is lower by the fixed overhead per unit." }
       ],
@@ -37,7 +37,8 @@
         { wrong: "Standard costing replaces absorption and marginal costing.", right: "A standard cost can be set on an absorption or a marginal basis." },
         { wrong: "With standards, actual costs need not be recorded.", right: "Actual costs are still recorded; variances need them." },
         { wrong: "The tougher the standard, the better the effort.", right: "Ideal standards are always missed and can demotivate; attainable ones usually motivate best." },
-        { wrong: "A basic standard is a good current target.", right: "It is rarely revised, so it is useful for trends but not as a fair target." }
+        { wrong: "A basic standard is a good current target.", right: "It is rarely revised, so it is useful for trends but not as a fair target." },
+        { wrong: "Managers should have no say in their own standards.", right: "Involving them helps them accept the targets, though they may build in slack." }
       ],
       check: {
         q: "When is a standard cost set?",
@@ -121,7 +122,7 @@
         2: "Standard costs per unit are the building blocks of many budgets."
       },
       why: "Standard costing still needs actual costs: variances are the difference between actual and standard, so without actual records there is nothing to compare.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -135,7 +136,7 @@
       cols: ["Ideal", "Attainable", "Current", "Basic"],
       answer: [0, 3, 1, 2],
       why: "An ideal standard assumes perfect conditions. A basic standard is left unchanged to show trends. An attainable standard allows for normal losses. A current standard reflects conditions as they are now.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -148,7 +149,7 @@
         3: "Current standards build in today's inefficiencies, giving little push to improve."
       },
       why: "An attainable standard is a challenge that efficient work can meet. Targets seen as achievable but demanding tend to motivate most.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -162,7 +163,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Ideal standards assume perfection; attainable ones allow for normal losses. Basic standards are left unchanged for long periods, and current standards reflect present conditions, inefficiencies included.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -181,7 +182,7 @@
         4: "Constant change would make any standard out of date almost at once."
       },
       why: "Standard costing suits repetitive production of identical units with stable methods and prices, where a unit's expected inputs can be measured and reused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -194,7 +195,7 @@
         3: "Statement 1 is right: a standard cost is predetermined."
       },
       why: "A standard cost is predetermined, so statement 1 is true. It can be set on an absorption basis or a marginal basis, so it need not include fixed overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -207,7 +208,7 @@
         3: "Replacement cost is what it would cost to replace an item now, not a unit target."
       },
       why: "A standard cost is set in advance, from expected quantities and prices, as the cost a unit should incur.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -216,7 +217,7 @@
       cols: ["Purchasing department", "Engineers' specification", "Work study", "HR department"],
       answer: [1, 0, 2, 3],
       why: "The product specification sets material usage, buyers know expected prices, work study measures how long a task should take, and HR knows pay rates and agreed rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -234,7 +235,7 @@
         2: "Who sets the standard does not in itself make the cost lower; it may even be higher if slack is built in."
       },
       why: "Standards set with the people who must meet them are more likely to be seen as fair and achievable, which helps motivation, although slack may creep in.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -252,7 +253,7 @@
         3: "Marginal or absorption costing affects overhead, not how hard the labour time standard is."
       },
       why: "Standards that assume perfect conditions are ideal standards. They are almost never met, so variances are always adverse and staff may lose motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -270,7 +271,7 @@
         3: "Selling costs are not production costs, so they are not part of the standard production cost."
       },
       why: "Marginal costing charges units with variable production costs: direct materials, direct labour and variable production overhead. Fixed overhead is a period cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "mr", marks: 2, diff: 3,
@@ -289,7 +290,7 @@
         4: "Standard costing lets inventory be valued at standard cost."
       },
       why: "Where processes keep improving and products change fast, standards lose relevance quickly, and the effort of setting them is spread over few units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -303,7 +304,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Managers focus on significant variances, favourable or adverse: a large favourable one may show a loose standard or poor quality. Inventory may be held at standard. A standard is a target, not last period's actual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -316,7 +317,7 @@
         2: "Ideal standards are revised as technology changes and are not meant for trend analysis."
       },
       why: "A basic standard is left unchanged over long periods, so comparing actual results with it shows the trend in costs and efficiency over time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -334,7 +335,7 @@
         3: "A profit margin is not part of either standard cost."
       },
       why: "The only difference between the two cards is fixed production overhead, absorbed at a standard rate under absorption costing and left out under marginal costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-01", o: "e1b", type: "num", marks: 2, diff: 1,
@@ -349,7 +350,7 @@
         "Standard full production cost = $12 + $20 + $5 + $6 = $43."
       ],
       why: "An absorption standard cost adds each input at standard quantity times standard price, plus fixed overhead at the budgeted rate times the unit's standard hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -363,7 +364,7 @@
         3: "This adds fixed overhead, which gives the absorption cost, not the marginal cost."
       },
       why: "Marginal standard cost = materials 5 x $4 = $20, labour 1.5 x $12 = $18, variable overhead 1.5 x $4 = $6: $44. Fixed overhead is left off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -374,7 +375,7 @@
         "Standard material cost = 10 x $2.40 = $24.00."
       ],
       why: "The standard quantity allows for normal loss: input is the output needed divided by the proportion that survives, not the output plus 10% of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -387,7 +388,7 @@
         3: "This takes 20% off the hours instead of grossing them up."
       },
       why: "Productive hours are 80% of hours paid, so hours paid = 3 ÷ 0.8 = 3.75; 3.75 x $16 = $60.00.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "num", marks: 2, diff: 1,
@@ -398,7 +399,7 @@
         "Fixed overhead per unit = 2.5 x $6 = $15."
       ],
       why: "The standard fixed overhead rate is budgeted overhead divided by budgeted activity, charged to a unit by its standard hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -411,7 +412,7 @@
         2: "This uses actual output (9,000 units) for the rate; the standard uses budgeted output."
       },
       why: "Fixed overhead per unit = $90,000 ÷ 7,500 = $12. Marginal standard cost = $58 - $12 = $46.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -425,7 +426,7 @@
         "Standard profit = $80 - $52 = $28."
       ],
       why: "Under absorption costing the standard profit per unit is the standard selling price less the standard full production cost, which includes fixed overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -439,7 +440,7 @@
         3: "This deducts fixed overhead instead of the variable selling cost."
       },
       why: "Standard contribution = price less all variable costs: $60 - $12 - $15 - $5 - $3 = $25. Fixed overhead is not deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "match", marks: 2, diff: 1,
@@ -448,7 +449,7 @@
       cols: ["Both cards", "Absorption card only", "Neither card"],
       answer: [0, 0, 1, 2],
       why: "Both cards hold the variable production costs. Fixed production overhead is absorbed only under absorption costing. Administration costs are not production costs and are on neither card.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "num", marks: 2, diff: 3,
@@ -461,7 +462,7 @@
         "Standard material cost = $12.50 + $7.00 = $19.50."
       ],
       why: "Each material is costed at standard input quantity times standard price; clay input is grossed up for the normal loss, glaze has none.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -474,7 +475,7 @@
         3: "This includes grade X only and leaves out grade Y."
       },
       why: "Each grade is costed at its own hours and rate: 1.5 x $14 = $21 and 0.75 x $20 = $15, a total of $36.00.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 3,
@@ -487,7 +488,7 @@
         "Fixed overhead per unit of B = 1.2 x $17 = $20.40."
       ],
       why: "With two products, budgeted activity is measured in standard hours; the rate per hour is then charged to each product by its own standard hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -501,7 +502,7 @@
         3: "This absorbs per labour hour, but Leyburn absorbs per machine hour."
       },
       why: "Rate = $96,000 ÷ 12,000 budgeted machine hours = $8; one unit takes 0.8 machine hours, so 0.8 x $8 = $6.40.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mr", marks: 2, diff: 1,
@@ -520,7 +521,7 @@
         4: "Administration is a period cost on neither card."
       },
       why: "A marginal standard cost card holds variable production costs: direct materials, direct labour and variable production overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-15", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -534,7 +535,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Attainable standards allow for normal loss. The absorption card adds fixed overhead, so it is higher. The rate uses budgeted, not actual, activity, and selling costs are not production costs.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -552,7 +553,7 @@
             "Standard material cost = 8 x $3.50 = $28."
           ],
           why: "The standard input allows for the 25% normal loss: divide the output needed by 0.75, then cost it at the standard price.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 2,
@@ -565,7 +566,7 @@
             3: "This grosses up the hours correctly and then adds a further 10%."
           },
           why: "Productive time is 90% of hours paid, so hours paid = 1.8 ÷ 0.9 = 2; 2 x $15 = $30.00.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-3", type: "num", marks: 2, diff: 2,
@@ -578,7 +579,7 @@
             "Standard full production cost = $28 + $30 + $10 + $12 = $80."
           ],
           why: "The absorption card adds materials, labour, variable overhead and fixed overhead, the last at the budgeted rate per hour paid times the 2 hours paid.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-4", type: "mc", marks: 2, diff: 1,
@@ -591,7 +592,7 @@
             3: "This adds the fixed overhead a second time instead of removing it."
           },
           why: "Marginal standard cost = materials $28 + labour $30 + variable overhead $10 = $68, the absorption cost less $12 of fixed overhead.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-5", type: "match", marks: 2, diff: 2,
@@ -605,10 +606,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Normal loss and idle time allowances make a standard attainable. Without idle time fewer hours are paid, so cost falls. Marginal costing treats fixed overhead as a period cost, and the rate uses budgeted hours.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e1-02", area: "e", o: ["e1a", "e1b"],
@@ -617,12 +618,17 @@
       items: [
         {
           id: "mtq-e1-02-1", type: "match", marks: 2, diff: 1,
-          stem: "Which department would usually supply each figure Mateo needs?",
-          rows: ["Metres of timber per chair", "Price per metre of timber", "Labour hours per table", "Labour rate per hour"],
-          cols: ["Purchasing", "Design engineers", "Work study", "HR"],
-          answer: [1, 0, 2, 3],
-          why: "The design specification sets timber usage, buyers set expected prices, work study measures standard times, and HR sets pay rates.",
-          rev: []
+          stem: "Are the following statements about how Penrose absorbs its fixed production overhead true or false?",
+          rows: [
+            "Absorbing per labour hour charges a table two and a half times the fixed overhead of a chair.",
+            "Absorbing per unit made would better reflect the extra time a table takes.",
+            "If budgeted table output rose and the $180,000 stayed the same, the rate per labour hour would fall.",
+            "Under marginal costing, neither standard cost card carries any of the $180,000."
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 0],
+          why: "A table takes 5 hours to a chair's 2, so it absorbs 2.5 times as much. A rate per unit ignores time taken. More budgeted hours spread the same overhead thinner. Marginal costing treats fixed overhead as a period cost.",
+          rev: ['fact']
         },
         {
           id: "mtq-e1-02-2", type: "num", marks: 2, diff: 2,
@@ -633,7 +639,7 @@
             "Absorption rate = $180,000 ÷ 18,000 = $10 per labour hour."
           ],
           why: "The rate is budgeted fixed overhead divided by budgeted activity, here the labour hours needed for the budgeted output of both products.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-3", type: "num", marks: 2, diff: 2,
@@ -646,7 +652,7 @@
             "Standard full production cost = $56 + $70 + $20 + $50 = $196."
           ],
           why: "Each cost is standard quantity times standard price; fixed overhead is the $10 rate times the table's 5 labour hours.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-4", type: "mc", marks: 2, diff: 1,
@@ -659,29 +665,29 @@
             3: "This adds fixed overhead (2 x $10), giving the absorption cost."
           },
           why: "Marginal standard cost of a chair = timber 3 x $8 = $24, labour 2 x $14 = $28, variable overhead 2 x $4 = $8: $60.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-5", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following are benefits Penrose can expect from its standard cost cards?",
           options: [
             "Inventory of chairs and tables can be valued at a predetermined cost",
-            "Actual costs no longer need to be recorded",
+            "The cards will stay accurate for years without revision",
             "Variances will show where actual costs differ from plan",
             "Every adverse variance will be eliminated",
             "Fixed overhead will no longer need to be budgeted"
           ],
           answer: [0, 2],
           wrong: {
-            1: "Actual costs are still needed to work out the variances.",
+            1: "Prices and methods change, so standards must be reviewed regularly to stay fair targets.",
             3: "Standards show variances; they do not stop them arising.",
             4: "The fixed overhead rate itself is built from budgeted fixed overhead."
           },
           why: "Standard costs give a ready value for inventory and a yardstick against which actual costs are compared, so managers can act on significant variances.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
