@@ -25,7 +25,7 @@
         ]
       },
       terms: [
-        { t: "Financial reporting", d: "Recording, analysing and summarising financial data and presenting it to users outside the business." },
+        { t: "Financial reporting", d: "Turning a business's transactions into financial statements for users outside it: record, classify, summarise." },
         { t: "Bookkeeping", d: "The day-to-day recording of transactions in the books, the first stage of financial reporting." },
         { t: "Financial position", d: "What the business controls and owes at a date, shown in the statement of financial position." },
         { t: "Financial performance", d: "What the business earned and spent over a period, shown in the statement of profit or loss." },
@@ -94,7 +94,7 @@
         scenario: "Three businesses each owe a supplier $50,000 they cannot pay: Owen Brask, a sole trader; Brask & Ilves, a partnership of two; and Brask Tiles Ltd, whose shares are fully paid.",
         steps: [
           "Owen Brask: he and the business are one person in law, so the supplier can claim his personal assets.",
-          "Brask & Ilves: the partners have unlimited liability, so the supplier can claim from either partner personally.",
+          "Brask & Ilves: the partners have unlimited liability for the firm's debts, so their personal assets are at risk too.",
           "Brask Tiles Ltd: the debt is the company's own; the shares are fully paid, so the shareholders owe nothing more.",
           "In all three, the accounts were kept separate from the owners under the business entity concept."
         ],
@@ -157,7 +157,7 @@
       },
       traps: [
         { wrong: "A company is always the best choice.", right: "For a small, low-risk business the costs, regulation and loss of privacy may outweigh the benefits." },
-        { wrong: "Partners are liable only for their share of the firm's debts.", right: "In an ordinary partnership each partner can be pursued for all the firm's debts." },
+        { wrong: "Partners are liable only up to what they put in.", right: "In an ordinary partnership the partners' liability for the firm's debts is unlimited." },
         { wrong: "Limited liability makes a company free of regulation.", right: "Limited liability is paid for with more regulation and public disclosure." },
         { wrong: "A sole trader cannot borrow.", right: "A sole trader can borrow, but lenders rely on the owner personally, so finance is harder to obtain." }
       ],
@@ -173,12 +173,12 @@
     // a1a: what financial reporting is
     {
       id: "a1a-01", o: "a1a", type: "mc", marks: 2, diff: 1,
-      stem: "Financial reporting is the process of ________ financial data. Which words correctly complete this sentence?",
-      options: ["recording, analysing and summarising", "recording and auditing", "forecasting, budgeting and controlling", "collecting and taxing"],
+      stem: "Financial reporting turns a business's transactions into information for outside users by ________. Which words correctly complete this sentence?",
+      options: ["entering them in the books, sorting them into accounts and drawing them into statements", "entering them in the books and having an independent auditor check them", "forecasting results, setting budgets and controlling costs for managers", "collecting the data the tax authority needs to work out tax due"],
       answer: 0,
-      wrong: { 1: "Recording is part of it, but auditing is an independent check carried out afterwards, not part of reporting.", 2: "Forecasting, budgeting and control are management accounting tasks.", 3: "Taxing is done by the tax authority, which is one user of the information." },
-      why: "Financial reporting takes transactions, records them, analyses them into accounts and summarises them into financial statements for users.",
-      rev: []
+      wrong: { 1: "Entering transactions is part of it, but an audit is an independent check carried out afterwards, not part of reporting.", 2: "Forecasting, budgeting and cost control are management accounting tasks.", 3: "The tax authority is one user of the figures; working out tax is not what reporting does." },
+      why: "Financial reporting records transactions, analyses (classifies) them into accounts and summarises them into financial statements for users outside the business.",
+      rev: ["fact"]
     },
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -187,7 +187,7 @@
       answer: 3,
       wrong: { 0: "Budgets are internal plans prepared through management accounting.", 1: "That is the job of the books and ledgers; the statements summarise them.", 2: "Tax is worked out from them but under tax rules; it is not their purpose." },
       why: "Financial statements give information about position, performance and cash flows that helps investors, lenders and others decide whether to provide resources to the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-03", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -196,7 +196,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "A complete set is the statement of financial position, the statement of profit or loss and other comprehensive income, the statement of changes in equity, the statement of cash flows and the notes. Budgets are internal plans.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-04", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -205,7 +205,7 @@
       cols: ["Financial accounting", "Management accounting"],
       answer: [0, 0, 1, 1],
       why: "Financial accounting serves outsiders, follows legal and IFRS formats and reports the past. Management accounting serves managers, can look forward and uses whatever format helps them decide.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -214,7 +214,7 @@
       answer: 3,
       wrong: { 0: "Budgetary control is an internal management task comparing actual results with plans.", 1: "Tax assessment is the tax authority's use of the figures, not the owner's.", 2: "Bookkeeping is the recording stage, not a use made of the statements." },
       why: "Stewardship: financial statements show how managers have used the resources the owners entrusted to them, so owners can hold them to account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-06", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -223,7 +223,7 @@
       answer: [0, 3],
       wrong: { 1: "Inventory is an asset the company controls, so it is recognised.", 2: "The loan is an obligation from a past event, a liability.", 4: "Wages owed are an obligation for work already done, a liability." },
       why: "Financial statements report past transactions measured in money. Staff skill is not controlled by the company and cannot be measured reliably; a plan is a future intention with no past event.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -232,7 +232,7 @@
       answer: 3,
       wrong: { 0: "This shows position at a single date, not performance over a period.", 1: "A day book is a book of prime entry used for recording.", 2: "A trial balance is an internal list of ledger balances used to prepare the statements." },
       why: "The statement of profit or loss sets income against expenses for the period to give profit or loss, the measure of performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-08", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: only items measured in money that meet an element's definition are included.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: reporting records past transactions." },
       why: "Financial reporting records and summarises past transactions in money terms. Items that cannot be measured in money, such as a good reputation built up over time, are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -250,7 +250,7 @@
       answer: 1,
       wrong: { 0: "Issuing an invoice creates the source document for a transaction; it is not analysis.", 2: "Publishing presents the summarised statements to users.", 3: "Counting cash is a control check, not classifying a transaction." },
       why: "Analysing means classifying each transaction into the right account, such as an expense, an asset or a liability, so that it can later be summarised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-10", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Financial statements are general purpose reports for outsiders, follow legal and IFRS formats and report the past. Managers can ask for other information, and no single set can meet every need of every user.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -268,7 +268,7 @@
       answer: 0,
       wrong: { 1: "The trial balance is drawn up after transactions have been recorded and posted.", 2: "The statements are the end of the process.", 3: "Classifying is analysis, which comes after recording." },
       why: "Transactions are first recorded from source documents in books of prime entry, then posted and analysed in the ledger, and finally summarised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-12", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: [0, 2],
       wrong: { 1: "Profit is shown in the statement of profit or loss; it is not the same as cash.", 3: "No financial statement aims to show the market value of the whole business." },
       why: "The statement of cash flows shows cash from operating activities, cash spent or received on investing activities such as buying non-current assets, and cash from financing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 3,
@@ -286,7 +286,7 @@
       answer: 1,
       wrong: { 0: "They are not designed for internal planning such as budgets.", 2: "They follow formats set by law and accounting standards.", 3: "The public is one user, but investors and lenders are the main ones." },
       why: "One set of statements serves a wide range of users with similar needs, mainly investors, lenders and other creditors, who cannot demand reports tailored to them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 2,
       wrong: { 0: "It shows the profit but not where the cash went.", 1: "It shows changes in the owners' interest, not cash movements.", 3: "It shows the bank balance at the year end, not why it changed." },
       why: "The statement of cash flows reconciles the movement in cash, showing cash from operations, investment spending and financing, so it explains why profit and cash differ.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-15", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -304,7 +304,7 @@
       cols: ["Recording", "Analysing", "Summarising"],
       answer: [0, 2, 1],
       why: "Entering a source document in a book of prime entry is recording; classifying a payment into its account is analysing; drawing balances together into a statement is summarising.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a1b: sole traders, partnerships and companies
@@ -315,7 +315,7 @@
       answer: 3,
       wrong: { 0: "In law a sole trader and the business are the same person.", 1: "An ordinary partnership is not separate from its partners in law.", 2: "The business entity concept is an accounting rule; it does not create a legal person." },
       why: "A limited liability company is incorporated as a legal person in its own right: it owns its assets, owes its debts and can sue and be sued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 2,
       wrong: { 0: "She has already paid the $2,000 for her shares; that is what she loses, but creditors cannot claim it again.", 1: "That is unlimited liability, which shareholders do not have.", 3: "Shareholders do not share the company's debts at all." },
       why: "A shareholder's liability is limited to any amount unpaid on the shares. Ulla's shares are fully paid, so she owes nothing more; she loses only her $2,000 investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-03", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -333,7 +333,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A sole trader has unlimited liability and is not legally separate from the business, but the business entity concept keeps the accounts separate. A sole trader takes drawings, not dividends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -342,7 +342,7 @@
       answer: 3,
       wrong: { 0: "Partners in an ordinary partnership have unlimited liability.", 1: "A partnership is not a company and need not trade under one.", 2: "An ordinary partnership is not a separate legal person." },
       why: "A partnership exists when two or more people carry on a business together with a view to making a profit. No registration as a company is involved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-05", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
       cols: ["Sole trader", "Partnership", "Limited company"],
       answer: [2, 0, 1, 2],
       why: "Shareholders receive dividends, and a company continues whatever happens to its shareholders (perpetual succession). A sole trader takes drawings. Partners' equity is usually kept in capital and current accounts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 0,
       wrong: { 1: "Directors can be removed or retire; the term is about the company, not directors.", 2: "A sole trader's business has no existence apart from the owner.", 3: "That is a point about partnership agreements, not succession." },
       why: "As a separate legal person, a company carries on regardless of shareholders selling their shares or dying. Its existence ends only when it is wound up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-07", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -369,7 +369,7 @@
       answer: [0, 2],
       wrong: { 1: "Drawings are taken by sole traders and partners, not by a company.", 3: "Shareholders vote at general meetings; the company itself does not." },
       why: "A company is a legal person: it can own property, make contracts, and sue or be sued in its own name.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-08", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -378,16 +378,16 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the concept separates the accounts, not the legal position.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: in many small companies the owners are also the directors." },
       why: "The business entity concept is an accounting rule; in law a sole trader is the business. Shareholders own a company and directors run it, and one person can hold both roles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 2,
-      stem: "Femi and Joss trade as an ordinary partnership. Joss orders $18,000 of equipment for the firm, which the firm cannot pay for. Femi had not agreed to the order. Who can the supplier pursue for the debt?",
-      options: ["Joss only, as he placed the order", "Femi only, as the senior partner", "Either partner, for the whole amount", "Neither partner: only the firm itself"],
+      stem: "Femi and Joss trade as an ordinary partnership. In the firm's normal course of business Joss orders $18,000 of equipment for the firm, without asking Femi. The firm's assets are not enough to pay for it. Which statement best describes the partners' liability for this debt?",
+      options: ["Only Joss is liable, as he placed the order", "Only Femi is liable, as the senior partner", "Both partners are liable, without limit", "Neither partner is liable: only the firm is"],
       answer: 2,
-      wrong: { 0: "A partner acting in the firm's normal business binds all the partners.", 1: "Seniority does not change partners' liability.", 3: "An ordinary partnership is not a separate legal person shielding the partners." },
-      why: "Each partner can bind the firm in its normal business, and partners in an ordinary partnership have unlimited liability for the firm's debts, so the supplier may claim the whole amount from either.",
-      rev: []
+      wrong: { 0: "A partner acting in the firm's normal business binds the firm, so the debt is the firm's and every partner's.", 1: "Seniority does not change partners' liability.", 3: "An ordinary partnership is not a separate legal person shielding the partners." },
+      why: "Each partner can bind the firm in its normal business, and partners in an ordinary partnership have unlimited liability for the firm's debts, so both Femi and Joss can lose their personal assets to pay it.",
+      rev: ["fact"]
     },
     {
       id: "a1b-10", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -396,7 +396,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Companies must comply with companies legislation, including filing financial statements publicly. Dividends are paid only if declared, and there is no rule that an owner runs the company.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -405,7 +405,7 @@
       answer: 0,
       wrong: { 1: "Shareholders own the company and appoint directors but do not run it as owners.", 2: "Auditors check the financial statements independently.", 3: "Creditors are owed money and have no right to manage." },
       why: "Shareholders appoint directors to run the company on their behalf; this separates ownership from control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -414,7 +414,7 @@
       answer: 3,
       wrong: { 0: "Correct: a sole trader's equity is capital, reduced by drawings.", 1: "Correct: partners often have fixed capital accounts and current accounts for profit shares and drawings.", 2: "Correct: a company's equity consists of share capital and reserves such as retained earnings." },
       why: "Directors do not take drawings: they are paid salaries, which are expenses. A company's equity is reduced by dividends to shareholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-13", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: [0, 2],
       wrong: { 1: "Neither is a separate legal person.", 3: "There is no general legal audit requirement for either; audit applies to companies above a size." },
       why: "Sole traders and partners are personally liable for all the business's debts and take drawings out of the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 1,
       wrong: { 0: "$3,000 is what she has already paid (5,000 x $0.60).", 2: "$5,000 is the full nominal value, part of which is already paid.", 3: "The unpaid part of her shares can still be called." },
       why: "Liability is limited to the amount unpaid on the shares: 5,000 x ($1.00 - $0.60) = $2,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-15", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Every business keeps its accounts separate from its owners, whatever its legal form, so private assets stay out. The concept says nothing about legal liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a1c: advantages and disadvantages
@@ -452,7 +452,7 @@
       answer: 1,
       wrong: { 0: "A sole trader keeps all the profit.", 2: "A sole trader's accounts are private.", 3: "Audit is a requirement for companies above a size, not for sole traders." },
       why: "A sole trader is personally liable for all the business's debts, so personal assets are at risk if the business fails.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-02", o: "a1c", type: "mr", marks: 2, diff: 1,
@@ -461,7 +461,7 @@
       answer: [0, 2],
       wrong: { 1: "Companies must make their financial statements public.", 3: "Companies face more regulation, not less." },
       why: "Shareholders can lose only what they paid or owe on their shares, and a company can raise money by issuing shares to new investors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-03", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -470,7 +470,7 @@
       cols: ["Advantage", "Disadvantage"],
       answer: [0, 1, 0, 1],
       why: "Partners bring more money and skills and share the work, but each is bound by the others' acts and the profit is split between them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-04", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 2,
       wrong: { 0: "With little risk and no need for outside finance, the costs and public disclosure of a company outweigh its benefits.", 1: "She works alone, so there is no partner.", 3: "A listing brings heavy regulation and is for raising large sums from the public." },
       why: "With low risk, no need for outside finance and a wish for privacy, the simplicity, low cost and private accounts of a sole trader outweigh the lack of limited liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-05", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       answer: 2,
       wrong: { 0: "Registering and running a company costs more, a disadvantage.", 1: "Competitors and others can read its accounts, a disadvantage.", 3: "An audit adds cost and work, a disadvantage." },
       why: "Being able to pass ownership on simply by selling shares, while the company carries on, is an advantage of incorporation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-06", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -497,7 +497,7 @@
       cols: ["Sole trader", "Partnership", "Limited company"],
       answer: [2, 0, 1],
       why: "Limited liability protects shareholders' personal assets. A sole trader keeps all the profit. A partnership brings several owners together without public accounts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-07", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a company must make its financial statements public.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: companies can offer security, including floating charges, which helps them borrow." },
       why: "A company can borrow against its own assets, which makes finance easier to obtain, but it must make its financial statements available to the public.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "A sole trader relies on one person's savings and borrowing.", 1: "A partnership adds partners' money but cannot issue shares.", 3: "Limited liability and share issues make a real difference for companies." },
       why: "A company can issue shares to many investors, who are attracted by limited liability, and can give lenders security over its assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-09", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -524,7 +524,7 @@
       answer: [0, 2],
       wrong: { 1: "As shareholders they would still share the profits through dividends.", 3: "A company pays tax on its profits too." },
       why: "A company gives limited liability and perpetual succession, so the owners' homes are protected and the business continues if one owner leaves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-10", o: "a1c", type: "match", marks: 2, diff: 1,
@@ -533,7 +533,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Sole traders start simply; companies cost more to run. Ordinary partners have unlimited liability, and in a company the directors make daily decisions, so owners may lose some control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-11", o: "a1c", type: "mc", marks: 2, diff: 3,
@@ -542,7 +542,7 @@
       answer: 1,
       wrong: { 0: "She already keeps all the profit as a sole trader.", 2: "A company's financial statements are public, so privacy is lost.", 3: "A company must keep more records, not fewer." },
       why: "In a high-risk trade the main reason to incorporate is limited liability: claims against the company cannot reach the owner's personal assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 3,
       wrong: { 0: "Issuing shares to investors is a common reason to incorporate.", 1: "Limited liability is a main reason to incorporate.", 2: "Shares can be transferred, a reason to incorporate." },
       why: "Becoming a company increases public disclosure: its financial statements must be made available. A partnership's accounts are private, so disclosure cannot be a reason to switch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-13", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 0],
       why: "Only companies must file their financial statements for public inspection. Sole traders and partnerships share theirs with the tax authority and anyone they choose, such as a bank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-14", o: "a1c", type: "mc", marks: 2, diff: 3,
@@ -569,7 +569,7 @@
       answer: 0,
       wrong: { 1: "That is limited liability, an advantage to shareholders.", 2: "Registration fees are a formation cost, not a result of separating ownership from control.", 3: "That is perpetual succession, an advantage." },
       why: "When shareholders own the company but directors run it, directors may pursue their own aims. Shareholders rely on the financial statements, and an audit, to hold them to account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-15", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -578,7 +578,7 @@
       answer: 3,
       wrong: { 0: "Limited liability is not available to a sole trader.", 1: "Perpetual succession belongs to companies; a sole trader's business ends with the owner.", 2: "Public disclosure is a feature of companies, not sole traders." },
       why: "The price of a sole trader's simplicity, control and privacy is unlimited liability for the business's debts.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

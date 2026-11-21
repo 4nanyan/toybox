@@ -108,10 +108,10 @@
         { wrong: "A credit note leaves out sales tax.", right: "It reverses the sales tax charged on the goods credited, as well as their price." }
       ],
       check: {
-        q: "Which document does the buyer send with its payment to show which invoices are being paid?",
-        options: ["A statement of account", "A remittance advice", "A credit note"],
-        answer: 1,
-        why: "A remittance advice goes from the buyer with the payment and names the invoices settled; a statement and a credit note come from the seller."
+        q: "Which document would a buyer usually check first before agreeing to place an order?",
+        options: ["A quotation", "A credit note", "A remittance advice"],
+        answer: 0,
+        why: "A quotation is the seller's offer of a price before any order; a credit note and a remittance advice come only after goods have been invoiced."
       }
     },
     c1c: {
@@ -219,10 +219,10 @@
         { wrong: "The cloud means no internet risk.", right: "Without a connection, or if the provider fails, the records cannot be reached." }
       ],
       check: {
-        q: "In cloud accounting, where are the accounting data normally held?",
-        options: ["On each user's own laptop", "On servers run by an outside provider", "In paper ledgers at the office"],
+        q: "In an integrated accounting system, what happens when a credit sale is entered once?",
+        options: ["Only the sales ledger is updated", "Every ledger it affects is updated", "The general ledger must be posted by hand"],
         answer: 1,
-        why: "Cloud accounting hosts the software and data on the provider's servers, which users reach over the internet."
+        why: "Integrated modules share data, so one input updates the receivables ledger, the general ledger and the reports at once."
       }
     },
     c1e: {
@@ -273,10 +273,10 @@
         { wrong: "A purchase belongs to the period of its invoice date.", right: "Under cut-off it belongs to the period in which the goods were received." }
       ],
       check: {
-        q: "Which report would a credit controller use to decide which customers to chase first?",
-        options: ["The trial balance", "The aged receivables listing", "The purchase day book"],
+        q: "What is it called when ordering, recording and paying are given to different people?",
+        options: ["Cut-off", "Segregation of duties", "An authorisation limit"],
         answer: 1,
-        why: "The aged receivables listing shows each customer's balance by how long it has been owed, so the oldest debts can be chased first."
+        why: "Segregation of duties splits these tasks so that no one person can both make and hide an error or fraud."
       }
     }
   },
@@ -285,11 +285,11 @@
     {
       id: "c1a-01", o: "c1a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is a credit transaction for the business named?",
-      options: ["Delford Ltd buys stationery and pays for it by debit card at the till", "Arlo Shoes sells boots to a trade customer who will pay in 30 days", "A market stall sells vegetables to a passer-by for cash", "Rennick Ltd's owner pays $3,000 of savings into its bank account"],
+      options: ["Delford Ltd buys stationery and pays for it by debit card at the till", "Arlo Shoes sells boots to a trade customer who will pay in 30 days", "A market stall sells vegetables to a passer-by for cash", "Rennick, a sole trader, pays $3,000 of his savings into the business bank account"],
       answer: 1,
-      wrong: { 0: "Paying by debit card at the time of purchase settles it at once, so it is a cash purchase.", 2: "The customer pays at the time of sale: a cash sale.", 3: "This is capital introduced by the owner, paid at once; no receivable or payable arises." },
+      wrong: { 0: "Paying by debit card at the time of purchase settles it at once, so it is a cash purchase.", 2: "The customer pays at the time of sale: a cash sale.", 3: "Money a sole trader pays in is capital introduced, received at once; no receivable or payable arises." },
       why: "A credit transaction is paid for later. Arlo's customer pays in 30 days, so Arlo has made a credit sale and holds a receivable until then.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "match", marks: 2, diff: 1,
@@ -298,7 +298,7 @@
       cols: ["Cash sale", "Credit sale", "Cash purchase", "Credit purchase"],
       answer: [1, 2, 3, 0],
       why: "Cash means paid at the time, whatever the method (notes, card or transfer); credit means paid later, creating a receivable for the seller or a payable for the buyer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -307,7 +307,7 @@
       answer: 2,
       wrong: { 0: "The credit sale was made last month, when the goods were delivered and invoiced; this is its settlement.", 1: "No goods are sold now; the money settles an earlier sale.", 3: "Money comes in to Brannock, so it is a receipt, not a payment." },
       why: "The sale was recorded when the goods were supplied. Money now coming in from that customer is a receipt that clears the receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mr", marks: 2, diff: 1,
@@ -316,7 +316,7 @@
       answer: [0, 2],
       wrong: { 1: "Timesheets are completed inside the business, so they are internal.", 3: "A requisition is raised by the business's own production staff: internal.", 4: "The business prepares its own sales invoices, so its copy is an internal record." },
       why: "External data comes from outside the business: a supplier prepares its invoice and the bank prepares the statement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -325,7 +325,7 @@
       answer: 0,
       wrong: { 1: "Paying a supplier reduces a payable; it does not create one.", 2: "This clears a receivable; it creates nothing owed by the business.", 3: "A credit sale creates a receivable: the customer owes the business." },
       why: "A payable is an amount the business owes. Buying on credit means the supplier is paid later, so a payable arises until then.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A cash sale is settled at once, so no receivable arises. Settling an earlier purchase is a payment. Goods sent back to suppliers are purchase returns (returns outwards). Money from the owner is capital introduced, not income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -343,7 +343,7 @@
       answer: 0,
       wrong: { 1: "The bank statement shows wages only after they are paid, not the hours that make them up.", 2: "Supplier invoices record purchases, not hours worked.", 3: "Remittance advices come with customers' payments and have nothing to do with wages." },
       why: "Hours worked are recorded internally on clock cards or timesheets; multiplied by the hourly rates, they give gross pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       answer: 1,
       wrong: { 0: "A sale paid at once by card or bank transfer is still a cash sale.", 2: "Sales tax may be charged on cash and credit sales alike.", 3: "Either kind of goods can be sold for cash or on credit." },
       why: "The difference is timing: paid at the time of sale is a cash sale; paid later is a credit sale, creating a receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a credit purchase is recorded when the goods are received and invoiced, creating a payable.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: paying at once by card makes it a cash sale." },
       why: "Cash means paid at the time, by any method. A credit purchase is recorded when it is made (from the supplier's invoice); the later payment then clears the payable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mr", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: [1, 3],
       wrong: { 0: "No money moves until the customer pays.", 2: "A loan received increases the bank balance.", 4: "No money moves until the supplier is paid." },
       why: "Paying a supplier and drawings both take money out of the bank. Credit sales and credit purchases move no money until they are settled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 1,
       wrong: { 0: "A sales return reduces sales and receivables, so it is recorded.", 2: "Goods taken by the owner are drawings and are recorded.", 3: "Money is received, so the refund is recorded." },
       why: "A transaction is an exchange that changes the business's assets, liabilities or capital. An enquiry changes none of them, so nothing is recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["Cash sales", "Credit purchases", "Receipts from customers", "Payments"],
       answer: [3, 0, 1, 2],
       why: "A direct debit is money paid out; till takings are cash sales; a supplier's invoice records a credit purchase; a customer's payment with a remittance advice is a receipt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -397,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Goods sent back to a supplier are a purchase return (return outwards).", 1: "An early-payment discount is not a return of goods.", 2: "Goods taken by the owner are drawings." },
       why: "Sales returns are goods customers send back to the business; they reduce sales and what the customer owes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-14", o: "c1a", type: "mr", marks: 2, diff: 1,
@@ -406,7 +406,7 @@
       answer: [1, 3],
       wrong: { 0: "The supplier prepares its statement, so it comes from outside.", 2: "The customer prepares its purchase order: external.", 4: "The bank prepares the statement: external." },
       why: "Internal sources are created within the business: the stores' goods received note and the payroll records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-15", o: "c1a", type: "mc", marks: 2, diff: 3,
@@ -415,7 +415,7 @@
       answer: 2,
       wrong: { 0: "Both the invoice to the client (a receivable) and the paint bought on account (a payable) count.", 1: "The $300 received clears an existing receivable; it does not create one.", 3: "Rent paid at once and the receipt create nothing owed." },
       why: "The $800 invoice is a credit sale (new receivable) and paint on account is a credit purchase (new payable). The rent was paid at once and the $300 settles an old receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1b: business documents
@@ -426,7 +426,7 @@
       cols: ["The buyer (customer)", "The seller (supplier)"],
       answer: [0, 1, 0, 1],
       why: "The buyer orders and pays, so it issues the purchase order and the remittance advice. The seller reduces debts and reports balances, so it issues credit notes and statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -435,7 +435,7 @@
       answer: 1,
       wrong: { 0: "An invoice covers one sale, not the whole period's dealings.", 2: "The buyer sends a remittance advice with a payment.", 3: "A buyer sends a debit note to ask for a reduction." },
       why: "A statement of account lists the period's transactions with a customer and the closing balance, so both sides can check their records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -444,7 +444,7 @@
       answer: 3,
       wrong: { 0: "A goods received note is the buyer's internal record of what arrived.", 1: "Hannah, the buyer, might send a debit note to ask for credit; it is not issued by Cobbe.", 2: "A quotation offers a price before an order; it does not reduce a debt." },
       why: "The seller issues a credit note for returned goods. It reduces the customer's balance in the seller's records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -453,7 +453,7 @@
       answer: 0,
       wrong: { 1: "That is an invoice.", 2: "That is the seller's delivery (despatch) note.", 3: "That is a debit note." },
       why: "The buyer completes a goods received note when goods arrive, recording what was received so it can be checked against the order and the invoice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "mr", marks: 2, diff: 1,
@@ -462,7 +462,7 @@
       answer: [1, 3],
       wrong: { 0: "The seller issues the invoice.", 2: "The seller gives the quotation.", 4: "The party receiving money, the seller, issues the receipt." },
       why: "The buyer orders the goods with a purchase order and asks for a reduction with a debit note.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "A buyer orders after receiving a price, so the quotation comes before the order.", 1: "The seller does not invoice before the goods have been ordered.", 3: "The buyer pays (with a remittance advice) after delivery and invoicing, not before." },
       why: "Price offered (quotation), goods ordered (purchase order), goods sent (delivery note), payment asked for (invoice), payment made (remittance advice).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Invoices state amount and terms. The buyer sends a remittance advice with its payment. A quotation is only an offer, so nothing is recorded. A credit note reduces what the customer owes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "An order is a request; the sale is not recorded until it is invoiced.", 1: "A delivery note lists goods sent but carries no prices to record.", 2: "A statement summarises transactions already recorded." },
       why: "The seller records each credit sale from its copy of the sales invoice, which gives the customer, net amount, sales tax and total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the statement lets the customer compare balances.", 1: "Statement 1 is also correct: that is the purpose of a remittance advice.", 3: "Both statements describe the documents correctly." },
       why: "The remittance advice links a payment to the invoices it settles; the statement shows the supplier's view of the balance so the customer can reconcile it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "mr", marks: 2, diff: 1,
@@ -507,7 +507,7 @@
       answer: [0, 3],
       wrong: { 1: "The seller's bank balance is private and has nothing to do with the sale.", 2: "A credit rating is the seller's internal information, not shown to the customer.", 4: "The buyer's own coding is added by the buyer, not the seller." },
       why: "An invoice identifies both parties and sets out the items, prices, sales tax and total due, with the payment terms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -516,7 +516,7 @@
       answer: 1,
       wrong: { 0: "A credit note is issued by a seller to reduce a debt.", 2: "A statement is sent by the seller to its customer.", 3: "A purchase order places an order; it does not accompany a payment." },
       why: "A remittance advice goes with a payment and lists the invoices (and any credit notes) it covers, so the supplier can match the money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "match", marks: 2, diff: 1,
@@ -525,7 +525,7 @@
       cols: ["Confirms money was received", "Offers a price before any order", "Asks the seller for a reduction", "Goes with the goods to the customer"],
       answer: [1, 3, 2, 0],
       why: "A quotation offers a price; a delivery note travels with the goods; a debit note from the buyer asks for credit; a receipt confirms payment received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 2,
       wrong: { 0: "A sales invoice records a sale and a receivable.", 1: "A credit note received reduces purchases and the payable.", 3: "Bank charges shown on the statement are an expense to record." },
       why: "A purchase order is only a request for goods. No asset, liability or expense arises until the goods are received and invoiced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-14", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -543,7 +543,7 @@
       answer: 2,
       wrong: { 0: "$240 is 2 x $120 with the sales tax left out; the tax charged on the returned lamps is credited too.", 1: "$1,152 is what the customer still owes after the credit note, not the credit note itself.", 3: "$48 is only the sales tax on the returned lamps." },
       why: "Credit note = 2 x $120 = $240 plus sales tax at 20% of $48 = $288. A credit note reverses both the price and the sales tax charged on the goods returned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-15", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -552,7 +552,7 @@
       answer: [1, 3],
       wrong: { 0: "A statement summarises invoices; it does not show that the goods were ordered or received.", 2: "A remittance advice is sent after approval, with the payment.", 4: "Another customer's price says nothing about this order." },
       why: "Matching the invoice to the purchase order shows the goods and prices were agreed; matching it to the goods received note shows the goods actually arrived.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1c: the accounting equation
@@ -565,7 +565,7 @@
         "Capital = $85,000 - $32,000 = $53,000."
       ],
       why: "Capital equals net assets: total assets less total liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-02", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: 2,
       wrong: { 0: "$50,500 leaves out the $5,000 of capital introduced.", 1: "$70,500 adds the drawings instead of deducting them.", 3: "$19,500 deducts the profit as if it were a loss." },
       why: "Closing capital = opening capital + capital introduced + profit - drawings = $40,000 + $5,000 + $18,000 - $7,500 = $55,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-03", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
         "Take off capital introduced, which raised capital without being profit: $23,000 - $3,000 = $20,000."
       ],
       why: "Closing capital = opening capital + capital introduced + profit - drawings, so profit = increase in net assets + drawings - capital introduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       cols: ["Assets down, liabilities down", "Assets up, liabilities up", "Assets down, capital down", "One asset up, another down"],
       answer: [1, 3, 0, 2],
       why: "Credit purchases raise assets and liabilities; buying a van swaps bank for a van; paying a supplier lowers bank and payables; drawings lower bank and capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 1,
       wrong: { 0: "This ignores the $600 of inventory that leaves the business.", 2: "The customer owes Kaya; nothing is owed by Kaya, so liabilities do not change.", 3: "Receivables rise by $900 and inventory falls by $600, so assets rise by $300." },
       why: "Receivables +$900 and inventory -$600 give assets +$300; the $300 profit raises capital by the same amount, so the equation balances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -617,7 +617,7 @@
         "Check: capital $20,000 + liabilities ($10,000 loan + $4,000 payable) = $34,000."
       ],
       why: "The equipment purchase only swaps bank for equipment; the loan and the credit purchase add assets matched by liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -626,7 +626,7 @@
       answer: 3,
       wrong: { 0: "Bank falls with no asset gained: assets and liabilities both fall.", 1: "Bank rises and capital rises: assets increase.", 2: "Bank rises and a liability rises: assets increase." },
       why: "Collecting a receivable swaps one asset (receivables) for another (bank) of the same amount, so total assets stay the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-08", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
         "Capital = $66,000 - $21,800 = $44,200."
       ],
       why: "Capital equals net assets: all the assets less all the liabilities, including the bank loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       answer: 3,
       wrong: { 0: "$6,500 is the increase in capital, not the drawings.", 1: "$45,000 is opening capital plus profit, the capital before drawings.", 2: "$21,500 is closing capital less profit, which ignores the opening capital." },
       why: "Closing capital = opening capital + profit - drawings, so drawings = $30,000 + $15,000 - $36,500 = $8,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-10", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -657,7 +657,7 @@
       answer: [1, 4],
       wrong: { 0: "Bank and payables both fall; capital is untouched.", 2: "Assets and liabilities both rise; capital is untouched.", 3: "One asset replaces another; capital is untouched." },
       why: "Drawings reduce capital directly. An expense such as electricity reduces profit, and so capital. The others only change assets and liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: profit may be held as receivables, inventory or other assets, or spent on drawings or loan repayments.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it is the accounting equation rearranged." },
       why: "Capital = assets - liabilities is always true. Profit raises net assets in some form, not necessarily the bank balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-12", o: "c1c", type: "num", marks: 2, diff: 3,
@@ -678,7 +678,7 @@
         "Deduct capital introduced (the van): $17,500 - $6,000 = $11,500."
       ],
       why: "Profit = increase in net assets + drawings - capital introduced. A van brought in by the owner is capital introduced, just as cash would be.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-13", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -687,16 +687,16 @@
       answer: 0,
       wrong: { 1: "The business owes the owner capital, not a liability to an outsider.", 2: "The business gains a new asset, the car.", 3: "Capital introduced is not income, so it does not increase profit." },
       why: "The car is a new asset of the business, and the owner's claim (capital introduced) rises by the same $7,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-14", o: "c1c", type: "mc", marks: 2, diff: 2,
-      stem: "Pellow Ltd has total assets of $95,000 and capital of $61,000. It then repays $8,000 of its bank loan from its bank account. What are its total liabilities after the repayment?",
+      stem: "Pellow Ltd has total assets of $95,000 and equity of $61,000. It then repays $8,000 of its bank loan from its bank account. What are its total liabilities after the repayment?",
       options: ["$34,000", "$26,000", "$42,000", "$87,000"],
       answer: 1,
       wrong: { 0: "$34,000 is the liabilities before the repayment.", 2: "$42,000 adds the repayment to liabilities instead of deducting it.", 3: "$87,000 is total assets after the repayment, not liabilities." },
-      why: "Liabilities before = $95,000 - $61,000 = $34,000. The repayment reduces bank and the loan by $8,000, leaving liabilities of $26,000; capital is unchanged.",
-      rev: []
+      why: "Liabilities before = $95,000 - $61,000 = $34,000. The repayment reduces bank and the loan by $8,000, leaving liabilities of $26,000; equity is unchanged.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-15", o: "c1c", type: "match", marks: 2, diff: 1,
@@ -705,7 +705,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Capital = assets - liabilities. Buying inventory for cash swaps bank for inventory. A loss reduces capital. A loan raises assets and liabilities, not capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1d: computerised and cloud systems
@@ -716,7 +716,7 @@
       answer: 2,
       wrong: { 0: "The software posts both sides from one input, so debits always equal credits.", 1: "The software does the arithmetic, so totals are added correctly.", 3: "An integrated system updates every ledger from the one entry." },
       why: "The system processes whatever is entered. If the clerk chooses the wrong customer, the error passes through every ledger and report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-02", o: "c1d", type: "mr", marks: 2, diff: 1,
@@ -725,7 +725,7 @@
       answer: [0, 3],
       wrong: { 1: "Cloud systems are reached over the internet, so a connection is essential.", 2: "The data sit on the provider's servers, outside the business.", 4: "Access still needs passwords and user rights; arguably more so." },
       why: "Cloud software and data sit on the provider's servers, so authorised users can work anywhere online, and the provider runs updates and backups.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-03", o: "c1d", type: "mr", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
       answer: [1, 3],
       wrong: { 0: "The provider hosts and updates the software, so this burden falls away.", 2: "Cloud systems replace upfront server costs with a subscription.", 4: "Cloud access usually makes working from home easier." },
       why: "Cloud records depend on a working connection and on the provider's security, since the data are held on the provider's servers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-04", o: "c1d", type: "match", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Integration updates every ledger from one input. Wrong accounts, errors of principle and omissions still balance, so staff must still review the output. Access controls restrict posting and changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-05", o: "c1d", type: "mc", marks: 2, diff: 1,
@@ -752,7 +752,7 @@
       answer: 1,
       wrong: { 0: "That is a backup.", 2: "That is the receivables ledger or an aged receivables listing.", 3: "The software ensures this automatically; it is not the audit trail's job." },
       why: "An audit trail lets any figure be traced back to the entries behind it and shows who entered or changed them and when.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-06", o: "c1d", type: "mc", marks: 2, diff: 1,
@@ -761,7 +761,7 @@
       answer: 0,
       wrong: { 1: "A backup protects data against loss; it does not check input.", 2: "An audit trail records entries after they are made; it does not reject them.", 3: "A password controls who can use the system, not what they enter." },
       why: "Input validation checks data as it is entered and rejects impossible items, such as a date that does not exist.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-07", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -770,7 +770,7 @@
       answer: 3,
       wrong: { 0: "Automatic double entry is a feature of any computerised system and says nothing about remote access.", 1: "Validation improves accuracy but does not let anyone work remotely.", 2: "Standard reports do not give a distant user access to live records." },
       why: "Because the data sit on the provider's servers, any authorised user with an internet connection works on the same live records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-08", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the business stays responsible for its data and must check the provider's security.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: subscriptions are the usual way of paying." },
       why: "Cloud software is normally rented by subscription, but responsibility for keeping data secure and lawful stays with the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-09", o: "c1d", type: "mr", marks: 2, diff: 2,
@@ -788,7 +788,7 @@
       answer: [2, 4],
       wrong: { 0: "Many input errors, such as a wrong account or amount, are not detected.", 1: "Source documents are still needed as evidence for entries.", 3: "Staff must be trained to use the software correctly." },
       why: "The software posts both sides of each entry and can produce up-to-date reports quickly whenever they are wanted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-10", o: "c1d", type: "mc", marks: 2, diff: 1,
@@ -797,7 +797,7 @@
       answer: 2,
       wrong: { 0: "That is the job of passwords and user rights.", 1: "That is the job of the audit trail.", 3: "That is input validation." },
       why: "A backup kept apart from the main system survives a fire, theft, hardware failure or corruption, so the records can be restored.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-11", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -806,7 +806,7 @@
       answer: 0,
       wrong: { 1: "The trial balance will balance but can still be wrong if entries were wrong.", 2: "Entries still need documents as evidence.", 3: "A user with access can still enter false transactions; controls reduce, not remove, the risk." },
       why: "The software processes whatever is entered: wrong input gives wrong output, however accurate the processing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-12", o: "c1d", type: "match", marks: 2, diff: 2,
@@ -815,7 +815,7 @@
       cols: ["Data lost after a hardware failure", "Unauthorised access to records", "Impossible or invalid data entered", "Changes that cannot be traced"],
       answer: [1, 0, 2, 3],
       why: "Passwords limit access; backups allow recovery; validation rejects bad input; the audit trail shows who did what and when.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-13", o: "c1d", type: "mc", marks: 2, diff: 1,
@@ -824,7 +824,7 @@
       answer: 2,
       wrong: { 0: "Data on each user's own computer is a local system, not the cloud.", 1: "A server in the business's own office is an in-house network, not the cloud.", 3: "Cloud accounting is digital; there are no paper ledgers." },
       why: "Cloud accounting means the software and data are hosted on an outside provider's servers and used over the internet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-14", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -833,7 +833,7 @@
       answer: 2,
       wrong: { 0: "Speed with large volumes is a real advantage.", 1: "The software does the arithmetic, so it is a real advantage.", 3: "Reports can be produced whenever needed, a real advantage." },
       why: "An error of principle (for example, a non-current asset posted as an expense) is a wrong choice of account, which the software accepts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-15", o: "c1d", type: "mc", marks: 2, diff: 3,
@@ -842,7 +842,7 @@
       answer: 3,
       wrong: { 0: "This adds risk if the provider fails and does nothing for data protection.", 1: "A shared login weakens security and destroys the audit trail of who did what.", 2: "Paper copies duplicate the data; they do not make the provider's handling lawful." },
       why: "The business remains responsible for personal data it holds, so it must check the provider's security and data location and agree them contractually.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1e: useful information within policies and deadlines
@@ -853,7 +853,7 @@
       answer: 2,
       wrong: { 0: "The trial balance shows total receivables, not each customer's overdue amounts.", 1: "The purchase day book lists purchases from suppliers.", 3: "The asset register lists non-current assets." },
       why: "An aged receivables listing analyses each customer's balance by how long it has been owed, showing the oldest debts to chase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-02", o: "c1e", type: "mr", marks: 2, diff: 2,
@@ -862,7 +862,7 @@
       answer: [1, 3],
       wrong: { 0: "This controls payments out, not the completeness of sales.", 2: "This protects payroll data, not sales records.", 4: "Rounding affects accuracy, not whether sales are recorded at all." },
       why: "A numbering sequence shows if any invoice is missing, and matching every despatch to an invoice shows that every delivery has been billed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-03", o: "c1e", type: "mc", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
       answer: 3,
       wrong: { 0: "Waiting for statements delays the close; invoices should be posted as they arrive.", 1: "Year-end posting means no monthly accounts at all.", 2: "Reconciliations are needed every month for reliable figures." },
       why: "A closing timetable spreads the period-end work, makes each person responsible for a task and date, and shows early if the deadline is at risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-04", o: "c1e", type: "match", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Timeliness matters for usefulness. Segregation means splitting those tasks between different people. System checks enforce credit limits. Consistent coding puts like items in like accounts each period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-05", o: "c1e", type: "mc", marks: 2, diff: 1,
@@ -889,7 +889,7 @@
       answer: 0,
       wrong: { 1: "Ordering and approving are split between two people.", 2: "Handling cash and recording it are split.", 3: "Preparation and review are split." },
       why: "One clerk recording, approving and paying invoices could pay a false invoice and hide it; those duties should be held by different people.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-06", o: "c1e", type: "mc", marks: 2, diff: 1,
@@ -898,7 +898,7 @@
       answer: 1,
       wrong: { 0: "Relevant information bears on the decision, whenever it arrives.", 2: "Complete information leaves nothing material out.", 3: "Verifiable information can be checked by others." },
       why: "Timeliness means information is available while it can still influence the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-07", o: "c1e", type: "mr", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
       answer: [1, 3],
       wrong: { 0: "The organisation sets its own closing timetable.", 2: "This is an internal request.", 4: "This is an internal request." },
       why: "The tax authority sets sales tax return dates and company law sets filing dates; the others are set within the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-08", o: "c1e", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 1,
       wrong: { 0: "An annual review finds breaches long after they happen; it does not prevent them.", 2: "A notice relies on staff following it and enforces nothing.", 3: "Noting a name after payment does not show approval was given first." },
       why: "Building the authorisation limit into the system stops large orders going ahead until approved, so the policy is applied to every transaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-09", o: "c1e", type: "mc", marks: 2, diff: 1,
@@ -925,7 +925,7 @@
       answer: 0,
       wrong: { 1: "Sales tax is worked out from the sales and purchase records.", 2: "Credit decisions use customer histories and credit limits.", 3: "Depreciation comes from the non-current asset records." },
       why: "A bank reconciliation explains each difference between the two records, revealing errors and omissions so the information reported is accurate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-10", o: "c1e", type: "mc", marks: 2, diff: 2,
@@ -934,7 +934,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: codes tell the system which account to post to.", 1: "Statement 1 is also correct: that is what cut-off is for.", 3: "Both statements describe the procedures correctly." },
       why: "Cut-off places each transaction in the right period; a chart of account codes places it in the right account. Both make reports accurate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-11", o: "c1e", type: "match", marks: 2, diff: 2,
@@ -943,7 +943,7 @@
       cols: ["How long records are kept", "Who can approve spending", "How much a customer may owe", "Which costs are treated as non-current assets"],
       answer: [2, 1, 0, 3],
       why: "Credit limits cap customer balances; authorisation limits set who approves spending; retention sets how long records are kept; a capitalisation threshold decides which purchases are recorded as non-current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-12", o: "c1e", type: "mc", marks: 2, diff: 2,
@@ -952,7 +952,7 @@
       answer: 3,
       wrong: { 0: "Sorting the same detail does not remove what she does not need.", 1: "The trial balance shows totals by account, not which customers are over their limits.", 2: "The day book lists every invoice, the detail she wants to avoid." },
       why: "An exception report shows only the items outside a set limit, giving relevant information without burying it in detail.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-13", o: "c1e", type: "mr", marks: 2, diff: 2,
@@ -961,7 +961,7 @@
       answer: [1, 3],
       wrong: { 0: "Unrestricted editing makes errors and fraud more likely.", 2: "Unsupported journals may be wrong or false.", 4: "More copies change nothing about accuracy." },
       why: "Reconciliations compare two independent records of the same figures, so differences reveal errors to correct.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-14", o: "c1e", type: "mc", marks: 2, diff: 2,
@@ -970,7 +970,7 @@
       answer: 0,
       wrong: { 1: "The invoice date does not decide the period; the goods were received before the year end.", 2: "Recording on payment ignores accruals: the purchase and payable arose in June.", 3: "There is no basis for splitting one purchase between periods." },
       why: "Cut-off records each transaction in the period in which it happened. The goods arrived on 29 June, so the purchase and payable belong to the year ended 30 June.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-15", o: "c1e", type: "mc", marks: 2, diff: 1,
@@ -979,7 +979,7 @@
       answer: 3,
       wrong: { 0: "Daily posting keeps the records up to date.", 1: "A timetable plans the work so reports are ready on time.", 2: "Bank feeds bring in transactions quickly." },
       why: "Leaving postings until the year end means the records are out of date for most of the year and reports cannot be produced when needed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

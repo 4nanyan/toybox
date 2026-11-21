@@ -118,12 +118,12 @@
     // a3a: the four statements
     {
       id: "a3a-01", o: "a3a", type: "match", marks: 2, diff: 1,
-      stem: "Match each item to the statement in which it first appears.",
-      rows: ["Wages for the year", "Dividends paid to shareholders", "Trade payables at the year end", "Cash paid to buy a new machine"],
+      stem: "Match each item to the statement that reports it.",
+      rows: ["Wages expense for the year", "Movement from opening to closing retained earnings", "Trade payables at the year end", "Cash paid to buy a new machine"],
       cols: ["Profit or loss", "Changes in equity", "Financial position", "Cash flows"],
       answer: [0, 1, 2, 3],
-      why: "Wages are an expense in profit or loss. Dividends are distributions shown in changes in equity. Payables at a date are liabilities in the statement of financial position. Cash spent on a machine is an investing cash flow.",
-      rev: []
+      why: "Wages are an expense in profit or loss. The reconciliation of opening and closing equity, including retained earnings, is the statement of changes in equity. Payables at a date are liabilities in the statement of financial position. Cash spent on a machine is an investing cash flow.",
+      rev: ["fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -132,7 +132,7 @@
       answer: 3,
       wrong: { 0: "Statements covering a period are profit or loss, changes in equity and cash flows.", 1: "It shows balances at one date, not a history.", 2: "Financial statements report the past, not forecasts." },
       why: "The statement of financial position is a snapshot of assets, liabilities and equity at one date, the end of the reporting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "num", marks: 2, diff: 2,
@@ -144,7 +144,7 @@
         "Deduct dividends: $179,000 - $8,000 = $171,000."
       ],
       why: "The statement of changes in equity adds total comprehensive income and share issues to opening equity and deducts dividends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-04", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -153,7 +153,7 @@
       answer: 3,
       wrong: { 0: "Dividends have been deducted; they are distributions shown in changes in equity, not part of comprehensive income.", 1: "This is profit only; the revaluation gain is other comprehensive income and must be added.", 2: "The share issue has been added; it is a contribution from owners, not income." },
       why: "Total comprehensive income = profit $34,000 + other comprehensive income (revaluation gain) $10,000 = $44,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -162,7 +162,7 @@
       answer: [0, 2],
       wrong: { 1: "Cost of sales is an expense in profit or loss.", 3: "Loan interest is a finance cost in profit or loss.", 4: "Depreciation is an expense in profit or loss." },
       why: "Dividends and share issues are transactions with owners: they change equity directly and never pass through profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-06", o: "a3a", type: "num", marks: 2, diff: 2,
@@ -179,7 +179,7 @@
         "Equity = $110,000 - $38,000 = $72,000."
       ],
       why: "In the statement of financial position equity equals total assets less total liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -188,7 +188,7 @@
       answer: 1,
       wrong: { 0: "A revaluation gain is not revenue and is kept out of profit.", 2: "No cash moves when an asset is revalued.", 3: "It has nothing to do with the cost of goods sold." },
       why: "An upward revaluation is shown as other comprehensive income and accumulated in a revaluation surplus within equity, shown in the statement of changes in equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -197,7 +197,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The statement of cash flows groups cash under operating, investing and financing and explains how cash moved, which differs from profit. Profit is in profit or loss; a revaluation involves no cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -206,7 +206,7 @@
       answer: 1,
       wrong: { 0: "Dividends have been added rather than deducted.", 2: "The year's profit has been left out: $48,000 - $6,000.", 3: "This is the profit alone; the opening balance has been left out." },
       why: "Closing retained earnings = opening $48,000 + profit $22,500 - dividends $6,000 = $64,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -215,7 +215,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the statement of cash flows covers all cash movements and is still required.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: profit or loss measures performance for the period." },
       why: "Profit or loss reports performance for the period. The statement of changes in equity reconciles equity; it does not show operating or investing cash, so a statement of cash flows is still required.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-11", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -224,7 +224,7 @@
       answer: 0,
       wrong: { 1: "It shows the carrying amount of assets at the year end, not the cash spent.", 2: "It shows depreciation, not the cash paid for assets.", 3: "It shows changes in the owners' interest only." },
       why: "Cash paid for non-current assets is an investing cash outflow in the statement of cash flows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-12", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: [1, 2],
       wrong: { 0: "It shows assets, liabilities and equity at the reporting date.", 3: "A list of balances is taken at one date." },
       why: "The statement of profit or loss and the statement of cash flows report what happened during the period; the statement of financial position is a snapshot at its end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-13", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -242,7 +242,7 @@
       answer: 1,
       wrong: { 0: "Dividends are not expenses: they are distributions to owners.", 2: "The dividend has been paid, so nothing is owed at the year end.", 3: "Other comprehensive income is for gains such as revaluations, not payments to owners." },
       why: "A paid dividend reduces retained earnings in the statement of changes in equity, and the cash paid appears in the statement of cash flows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-14", o: "a3a", type: "match", marks: 2, diff: 3,
@@ -251,7 +251,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 1],
       why: "A revaluation gain is other comprehensive income. Trading profit and interest received are in profit or loss; a share issue is a transaction with owners, not income at all.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -260,7 +260,7 @@
       answer: 0,
       wrong: { 1: "It reconciles equity, not policies.", 2: "It gives the figures for assets, liabilities and equity, not policies.", 3: "It reports cash movements, not policies." },
       why: "The notes explain the accounting policies and give detail behind the figures in the main statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a3b: the elements
@@ -271,7 +271,7 @@
       cols: ["Asset", "Liability", "Income", "Expense"],
       answer: [0, 1, 3, 2],
       why: "Inventory is a resource the shop controls (asset). An overdraft must be repaid (liability). Rent used up in the year reduces equity (expense). Commission earned increases equity (income).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -280,7 +280,7 @@
       answer: 0,
       wrong: { 1: "Equity is not a market value; it is measured from the recognised assets and liabilities.", 2: "Cash is one asset, not what is left after liabilities.", 3: "Income is one way equity grows, not equity itself." },
       why: "Equity is what is left of the assets once all liabilities are deducted: assets - liabilities = equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       answer: 2,
       wrong: { 0: "The overdraft has been treated as an asset; it is money owed to the bank.", 1: "Liabilities have been added to assets instead of deducted.", 3: "The bank loan has been left out of liabilities." },
       why: "Assets = $60,000 + $14,000 + $7,500 + $3,500 = $85,000. Liabilities = $25,000 + $6,800 + $1,200 = $33,000. Capital = $85,000 - $33,000 = $52,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-04", o: "a3b", type: "num", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
         "$63,500 - $12,000 = $51,500."
       ],
       why: "Capital increases with capital introduced and profit and decreases with drawings, which are distributions to the owner, not expenses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -316,7 +316,7 @@
       answer: 3,
       wrong: { 0: "This is only the increase in net assets; drawings and capital introduced have been ignored.", 1: "Drawings have been deducted and capital introduced added: the signs are reversed.", 2: "Capital introduced has been added instead of deducted." },
       why: "Profit = increase in net assets + drawings - capital introduced = $8,400 + $9,600 - $3,000 = $15,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-06", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -325,7 +325,7 @@
       cols: ["Increase", "Decrease", "No change"],
       answer: [0, 0, 2],
       why: "Inventory (an asset) rises by $2,000 and trade payables (a liability) rise by $2,000. No income or expense arises, so equity does not change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: 2,
       wrong: { 0: "The $600 of inventory given up has been left out.", 1: "The profit belongs to the owners; nothing is owed to anyone else.", 3: "Cash rises by $900 and inventory falls by $600, so assets rise by $300." },
       why: "Cash +$900 and inventory -$600 give a net rise in assets of $300. The $300 profit (income $900 less expense $600) increases equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: [0, 2],
       wrong: { 1: "Vesna does not control its employees' knowledge: the engineer can leave.", 3: "A planned order is a future event; nothing has been received." },
       why: "Receivables and a machine are resources Vesna controls as a result of past events (a sale, a purchase).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -352,7 +352,7 @@
       answer: 3,
       wrong: { 0: "Drawings are a distribution to the owner, not an expense of the business.", 1: "Capital introduced is money paid in by the owner, the opposite of this.", 2: "Hugo owes the business nothing in return; it is not a liability either way." },
       why: "Money the owner takes for private use is drawings: cash falls and capital falls by $500. Profit is unaffected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-10", o: "a3b", type: "match", marks: 2, diff: 3,
@@ -361,7 +361,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "Income increases equity other than by owners' contributions. Interest earned and a credit sale are income. Capital paid in is a contribution from the owner; a loan creates an equal liability, so equity does not rise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "Liabilities and equity are both claims on the assets, so they are added, not subtracted.", 1: "This would make equity larger than assets; liabilities are deducted from assets to give equity.", 3: "Equity is assets less liabilities, not the other way round." },
       why: "Assets are funded by liabilities (outsiders' claims) and equity (the owners' claim), so assets = liabilities + equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 0,
       wrong: { 1: "No past event has created an obligation; the decision can be changed.", 2: "Cash is an asset.", 3: "Share capital is part of equity, not a liability." },
       why: "Electricity already used is a past event that gives Ferris a present obligation to pay, so it is a liability (an accrual) at 31 December.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-13", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["Increase", "Decrease", "No change"],
       answer: [1, 1, 2],
       why: "Cash (an asset) and the loan (a liability) both fall by $2,000. Repaying capital is not an expense, so equity does not change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -397,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: a dividend is a distribution to owners.", 1: "Statement 2 is wrong: a share issue is a contribution from owners.", 2: "Both statements are wrong." },
       why: "Expenses exclude distributions to owners, and income excludes contributions from owners. Dividends and share issues change equity directly without passing through profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "Buying an asset or repaying a loan uses cash but is not an expense.", 2: "Drawings reduce equity but are distributions to the owner, not expenses.", 3: "Borrowing raises assets and liabilities equally and does not reduce equity." },
       why: "An expense reduces equity through a fall in assets or a rise in liabilities, excluding amounts paid to owners such as drawings or dividends.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
