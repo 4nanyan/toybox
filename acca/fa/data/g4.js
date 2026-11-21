@@ -113,13 +113,13 @@
       id: "g4a-01", o: "g4a", type: "mc", marks: 2, diff: 1,
       stem: "Under IAS 10, events after the reporting period are events that occur between the end of the reporting period and ________.\nWhich words correctly complete this sentence?",
       options: [
-        "the date of the annual general meeting",
-        "the date the statements are filed",
         "the date the statements are authorised for issue",
+        "the date the statements are filed",
+        "the date of the annual general meeting",
         "the date the auditors start their work"
       ],
-      answer: 2,
-      wrong: { 0: "Shareholders may approve the statements later, but the window closes when they are authorised for issue.", 1: "Filing with a registrar comes after authorisation and is not the IAS 10 cut-off.", 3: "When the audit starts has no bearing on the IAS 10 window." },
+      answer: 0,
+      wrong: { 1: "Filing with a registrar comes after authorisation and is not the IAS 10 cut-off.", 2: "Shareholders may approve the statements later, but the window closes when they are authorised for issue.", 3: "When the audit starts has no bearing on the IAS 10 window." },
       why: "IAS 10 defines events after the reporting period as those between the end of the reporting period and the date the financial statements are authorised for issue.",
       rev: []
     },
@@ -164,9 +164,9 @@
     {
       id: "g4a-05", o: "g4a", type: "mc", marks: 2, diff: 1,
       stem: "An event after the reporting period that gives evidence of conditions that existed at the end of the reporting period is called ________.\nWhich words correctly complete this sentence?",
-      options: ["a non-adjusting event", "an adjusting event", "a contingent liability", "a prior period error"],
-      answer: 1,
-      wrong: { 0: "A non-adjusting event shows conditions that arose after the reporting date.", 2: "A contingent liability is a possible obligation, a term from IAS 37, not a kind of event.", 3: "A prior period error relates to statements already issued for earlier periods." },
+      options: ["an adjusting event", "a non-adjusting event", "a contingent liability", "a prior period error"],
+      answer: 0,
+      wrong: { 1: "A non-adjusting event shows conditions that arose after the reporting date.", 2: "A contingent liability is a possible obligation, a term from IAS 37, not a kind of event.", 3: "A prior period error relates to statements already issued for earlier periods." },
       why: "IAS 10 calls events that give evidence of conditions at the reporting date adjusting events, because the figures are adjusted for them.",
       rev: []
     },
@@ -449,13 +449,13 @@
       id: "g4b-12", o: "g4b", type: "mc", marks: 2, diff: 2,
       stem: "Tomasz Nowak, accountant at Redwing Ceramics Ltd (year end 31 October), learns that the company's kiln, carrying amount $60,000, was destroyed in a fire on 2 December. The loss is material and uninsured, and the statements are not yet authorised. What should Redwing do?",
       options: [
-        "Write the kiln down to nil at 31 October",
-        "Provide for the loss as a liability at 31 October",
         "Disclose the fire and its estimated effect in a note",
+        "Provide for the loss as a liability at 31 October",
+        "Write the kiln down to nil at 31 October",
         "Take no action, as the fire was after the year end"
       ],
-      answer: 2,
-      wrong: { 0: "The kiln was in working order at 31 October, so its year-end amount stands.", 1: "There was no obligation at the year end; a loss of an asset is not a liability.", 3: "The event is material and inside the window, so it must be disclosed." },
+      answer: 0,
+      wrong: { 1: "There was no obligation at the year end; a loss of an asset is not a liability.", 2: "The kiln was in working order at 31 October, so its year-end amount stands.", 3: "The event is material and inside the window, so it must be disclosed." },
       why: "The fire created a new condition after the year end, so it is non-adjusting. Being material, its nature and estimated effect of $60,000 are disclosed.",
       rev: []
     },

@@ -119,13 +119,13 @@
       id: "g3a-01", o: "g3a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is a purpose of the notes to the financial statements?",
       options: [
-        "To replace the statement of cash flows for small entities",
         "To show the detail behind totals on the face of the statements",
+        "To replace the statement of cash flows for small entities",
         "To correct accounting treatments that do not follow IFRS",
         "To record transactions that were left out of the ledger"
       ],
-      answer: 1,
-      wrong: { 0: "The notes are added to the primary statements; they replace none of them.", 2: "A wrong treatment is not put right by disclosing it; the figures must be corrected.", 3: "Omitted transactions are recorded in the ledger and the figures, not added in a note." },
+      answer: 0,
+      wrong: { 1: "The notes are added to the primary statements; they replace none of them.", 2: "A wrong treatment is not put right by disclosing it; the figures must be corrected.", 3: "Omitted transactions are recorded in the ledger and the figures, not added in a note." },
       why: "Notes give information behind the line items on the face, such as the classes and movements of property, plant and equipment, so users can understand the totals.",
       rev: []
     },
@@ -186,12 +186,12 @@
       stem: "Which of the following would Dunmore Ltd disclose in its accounting policies note?",
       options: [
         "The names of its five largest customers",
-        "The cost formula used to measure inventory",
+        "The directors' price plans for next year",
         "The total wages paid in each month",
-        "The directors' price plans for next year"
+        "The cost formula used to measure inventory"
       ],
-      answer: 1,
-      wrong: { 0: "Customer names are commercial details, not accounting policies.", 2: "Monthly wages are a breakdown of a cost, not a policy, and are not required.", 3: "Future plans are not accounting policies and do not belong in the statements." },
+      answer: 3,
+      wrong: { 0: "Customer names are commercial details, not accounting policies.", 1: "Future plans are not accounting policies and do not belong in the statements.", 2: "Monthly wages are a breakdown of a cost, not a policy, and are not required." },
       why: "Accounting policies are the bases used in preparing the statements, such as the inventory cost formula (FIFO or weighted average) and depreciation methods.",
       rev: []
     },
@@ -213,13 +213,13 @@
       id: "g3a-08", o: "g3a", type: "mc", marks: 2, diff: 2,
       stem: "In what order are the notes normally presented under IAS 1?",
       options: [
-        "Accounting policies, compliance statement, other disclosures, detail for line items",
         "Compliance statement, accounting policies, detail for line items, other disclosures",
+        "Accounting policies, compliance statement, other disclosures, detail for line items",
         "Detail for line items, accounting policies, other disclosures, compliance statement",
         "Other disclosures, detail for line items, compliance statement, accounting policies"
       ],
-      answer: 1,
-      wrong: { 0: "The statement of compliance comes first, and line-item detail before other disclosures.", 2: "Users need the compliance statement and policies before the detail they explain.", 3: "Other disclosures, such as contingent liabilities, come last." },
+      answer: 0,
+      wrong: { 1: "The statement of compliance comes first, and line-item detail before other disclosures.", 2: "Users need the compliance statement and policies before the detail they explain.", 3: "Other disclosures, such as contingent liabilities, come last." },
       why: "IAS 1's usual order: the statement of compliance, the significant accounting policies, supporting detail for line items in the order they appear, then other disclosures.",
       rev: []
     },
@@ -311,9 +311,9 @@
     {
       id: "g3a-15", o: "g3a", type: "mc", marks: 2, diff: 2,
       stem: "The notes explain the ________ made in applying accounting policies, such as how the useful lives of assets were set.\nWhich words correctly complete this sentence?",
-      options: ["errors and omissions", "judgements and estimates", "dividends and drawings", "budgets and forecasts"],
-      answer: 1,
-      wrong: { 0: "Errors are corrected, not explained as part of applying policies.", 2: "Dividends are owners' items, not judgements in applying policies.", 3: "Budgets are internal plans and are not disclosed." },
+      options: ["errors and omissions", "budgets and forecasts", "dividends and drawings", "judgements and estimates"],
+      answer: 3,
+      wrong: { 0: "Errors are corrected, not explained as part of applying policies.", 1: "Budgets are internal plans and are not disclosed.", 2: "Dividends are owners' items, not judgements in applying policies." },
       why: "IAS 1 requires disclosure of significant judgements and of the main sources of estimation uncertainty, so users can see how far figures depend on them.",
       rev: []
     },
@@ -367,9 +367,9 @@
     {
       id: "g3b-05", o: "g3b", type: "mc", marks: 2, diff: 3,
       stem: "Kenmore Retail Ltd's restructuring provision was $25,000 at the start of the year and $31,000 at the end. In the year $20,000 was provided and $9,500 was used. What amount of unused provision was reversed?",
-      options: ["$14,000", "$23,500", "$4,500", "$6,000"],
-      answer: 2,
-      wrong: { 0: "This leaves out the $9,500 used in the year.", 1: "This adds the amount used instead of deducting it.", 3: "This is only the change in the balance, ignoring the movements." },
+      options: ["$4,500", "$23,500", "$14,000", "$6,000"],
+      answer: 0,
+      wrong: { 1: "This adds the amount used instead of deducting it.", 2: "This leaves out the $9,500 used in the year.", 3: "This is only the change in the balance, ignoring the movements." },
       why: "$25,000 + $20,000 - $9,500 - reversal = $31,000, so the reversal is $35,500 - $31,000 = $4,500.",
       rev: []
     },
@@ -392,13 +392,13 @@
       id: "g3b-07", o: "g3b", type: "mc", marks: 2, diff: 2,
       stem: "Marchmont Ltd carries its buildings at revalued amounts. Which of the following must it disclose about them?",
       options: [
-        "The name and fee of the valuer used",
         "Whether an independent valuer was involved",
+        "The name and fee of the valuer used",
         "The amount for which they are insured",
         "The value the directors expect next year"
       ],
-      answer: 1,
-      wrong: { 0: "The valuer's name and fee are not required.", 2: "Insured values are not required.", 3: "Future values are not part of the statements." },
+      answer: 0,
+      wrong: { 1: "The valuer's name and fee are not required.", 2: "Insured values are not required.", 3: "Future values are not part of the statements." },
       why: "IAS 16 requires, for revalued assets, the date of the revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
       rev: []
     },
@@ -464,11 +464,11 @@
       options: [
         "is left out until an estimate exists",
         "shows a financial effect of nil",
-        "says that no estimate can be made",
-        "is replaced by a provision"
+        "is replaced by a provision",
+        "says that no estimate can be made"
       ],
-      answer: 2,
-      wrong: { 0: "Material events must be disclosed; the lack of an estimate does not remove the note.", 1: "A nil figure would mislead users into thinking there is no effect.", 3: "A non-adjusting event never creates a provision at the year end." },
+      answer: 3,
+      wrong: { 0: "Material events must be disclosed; the lack of an estimate does not remove the note.", 1: "A nil figure would mislead users into thinking there is no effect.", 2: "A non-adjusting event never creates a provision at the year end." },
       why: "IAS 10 requires the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made.",
       rev: []
     },
