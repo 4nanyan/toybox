@@ -1,0 +1,124 @@
+// Smoke test of an ACCA paper (node acca/tools/tests/smoke.js [paper] [part]; paper bt or ma, default bt): the data
+// stamped live in copies (so drafts can be tried before review), the level page, learning one outcome, the review
+// enrolment, mixed practice, a mock answered with the keys (100%), a mock left to run out of time, a reload that
+// resumes. Screenshots go to the system's temp folder. Needs Playwright (require('playwright')).
+const fs = require('fs'), os = require('os'), path = require('path');
+const { open, ORIGIN } = require('./site.js');
+const PAPER = process.argv[2] || 'bt', U = PAPER.toUpperCase();
+const REPO = path.join(__dirname, '..', '..', '..'), D = path.join(REPO, 'acca', PAPER, 'data');
+const OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'acca-smoke-')), SHOTS = OUT;
+const parts = fs.readdirSync(D).filter(f => /^[a-f]\d+[a-z]?\.js$/.test(f)).map(f => f.replace('.js', ''));
+const STAMP = `\n;Object.values(window.ACCA_${U}_DATA).forEach(d=>{(d.questions||[]).forEach(q=>q.rev=['solve','fact']);(d.mtq||[]).forEach(m=>{m.rev=['solve','fact'];m.items.forEach(q=>q.rev=['solve','fact'])})});\n`;
+const overrides = {};
+parts.forEach(p => { fs.writeFileSync(`${OUT}/${p}.js`, fs.readFileSync(`${D}/${p}.js`, 'utf8') + STAMP); overrides[`acca/${PAPER}/data/${p}.js`] = `${OUT}/${p}.js`; });
+fs.writeFileSync(`${OUT}/outcomes.js`, fs.readFileSync(`${D}/outcomes.js`, 'utf8').replace(/content: \[[^\]]*\]/, `content: ${JSON.stringify(parts)}`));
+overrides[`acca/${PAPER}/data/outcomes.js`] = `${OUT}/outcomes.js`;
+// (the course list in shared/toybox.js counts the same parts as live)
+fs.writeFileSync(`${OUT}/toybox.js`, fs.readFileSync(path.join(REPO, 'shared', 'toybox.js'), 'utf8').replace(new RegExp(`const ACCA_${U}_LIVE = \\[[^\\]]*\\];`), `const ACCA_${U}_LIVE = ${JSON.stringify(parts)};`));
+overrides['shared/toybox.js'] = `${OUT}/toybox.js`;
+const PART = process.argv[3] || parts[0];
+let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
+
+// Answers whatever question is on screen with its key (or wrong if bad=true); returns the question id
+async function answer(page, bad) {
+  return page.evaluate(async bad => {
+    const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], nz = t => t.replace(/_+/g, '').replace(/\s+/g, ''), stem = nz(document.querySelector('.aq-stem').textContent);
+    let q = null; Object.values(D).forEach(d => (d.questions || []).forEach(x => { if (nz(x.stem) === stem) q = x; }));
+    if (!q) return 'none';
+    const click = el => el.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+    if (q.type === 'mc') { const want = bad ? (q.answer + 1) % q.options.length : q.answer; click(document.querySelector(`.ac-opt[data-i="${want}"]`)); }
+    else if (q.type === 'mr') { (bad ? [q.answer[0]] : q.answer).forEach(i => click(document.querySelector(`.ac-opt[data-i="${i}"]`))); click(document.getElementById('check')); }
+    else if (q.type === 'match') { q.rows.forEach((_, r) => click(document.querySelector(`.ac-seg button[data-r="${r}"][data-c="${bad ? (q.answer[r] + 1) % q.cols.length : q.answer[r]}"]`))); click(document.getElementById('check')); }
+    else if (q.type === 'num') { const i = document.querySelector('.ac-num input'); i.value = String(bad ? q.answer.value + 1 : q.answer.value); i.dispatchEvent(new Event('input', { bubbles: true })); click(document.getElementById('check')); }
+    return q.id;
+  }, bad);
+}
+
+(async () => {
+  const { browser, page, errors, external, context } = await open({ overrides });
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`);
+  await page.waitForSelector('.acca-panel');
+  ok((await page.locator('.step.live, .step.done').count()) === parts.length, `${U} page lists ${parts.length} parts with content`);
+  await page.screenshot({ path: SHOTS + '/level.png', fullPage: true });
+
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=${PART}`);
+  await page.waitForSelector('.po-hero');
+  await page.screenshot({ path: SHOTS + '/overview.png' });
+  await page.click('#po-next');
+  await page.waitForSelector('.deck');
+  await page.screenshot({ path: SHOTS + '/lesson.png' });
+  await page.evaluate(() => { const d = document.querySelectorAll('.deck-dots button'); d[d.length - 1].click(); });
+  await page.waitForTimeout(400);
+  await page.click('#lc-action');
+  // One wrong answer, then right ones until the outcome is learnt
+  await page.waitForSelector('.aq-ask');
+  await answer(page, true);
+  await page.waitForSelector('#sheet.up');
+  ok((await page.textContent('.aq-verdict')).includes('Not quite'), 'a wrong answer says so');
+  await page.screenshot({ path: SHOTS + '/wrong.png' });
+  const noScroll = await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1);
+  ok(noScroll, 'the practice screen does not scroll');
+  await page.click('#next');
+  let learnt = false;
+  for (let k = 0; k < 8 && !learnt; k++) {
+    await page.waitForSelector('.aq-ask');
+    const id = await answer(page, false);
+    await page.waitForSelector('#sheet.up');
+    const t = await page.textContent('#next');
+    if (k === 0) await page.screenshot({ path: SHOTS + '/right.png' });
+    learnt = /Back to the part/.test(t);
+    await page.click('#next');
+  }
+  ok(learnt, 'the outcome is learnt after a run of right answers');
+  const st = await page.evaluate(([p, paper]) => ({ prog: JSON.parse(localStorage.getItem(`acca-${paper}-${p}-v1`)), rev: JSON.parse(localStorage.getItem('toybox-review-v1')) }), [PART, PAPER]);
+  ok(st.prog && st.prog.mastered.length === 1, 'progress saved: 1 outcome mastered');
+  ok(st.rev && Object.keys(st.rev.items).some(id => id.startsWith(`acca-${PAPER}-${PART}-v1|`)), 'the outcome is in the spaced review');
+
+  // Mixed practice
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=mixed`);
+  await page.waitForSelector('.aq-ask');
+  await answer(page, false); await page.waitForSelector('#sheet.up');
+  ok((await page.textContent('.aq-verdict')).includes('Right'), 'mixed practice asks and marks');
+
+  // Mock with the keys
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/mock/`);
+  await page.waitForSelector('#go'); await page.click('#go');
+  await page.waitForSelector('.mock-nav');
+  const n = await page.locator('.mock-nav button').count();
+  await page.screenshot({ path: SHOTS + '/mock.png', fullPage: true });
+  await page.evaluate(() => {
+    const run = JSON.parse(localStorage.getItem('acca-' + document.body.dataset.paper + '-mock-v1')), D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], find = {};
+    Object.values(D).forEach(d => { (d.questions || []).forEach(q => { find[q.id] = q; }); (d.mtq || []).forEach(m => { find[m.id] = m; }); });
+    const key = q => (q.type === 'num' ? String(q.answer.value) : q.answer);
+    run.resps = run.items.map(it => (it.s === 'A' ? key(find[it.id]) : find[it.id].items.map(key)));
+    localStorage.setItem('acca-' + document.body.dataset.paper + '-mock-v1', JSON.stringify(run));
+  });
+  await page.reload(); await page.waitForSelector('.mock-nav');
+  ok((await page.locator('.mock-nav button.done').count()) === n, 'a reload resumes the paper with its answers');
+  page.on('dialog', d => d.accept());
+  await page.click('#end');
+  await page.waitForSelector('.res-num');
+  const sc = (await page.textContent('.res-num')).trim(); ok(sc === '100%', 'the keys score 100% (' + sc + ') ' + (await page.textContent('.res-bars')).replace(/\s+/g,' '));
+  await page.screenshot({ path: SHOTS + '/result.png', fullPage: true });
+  await page.click('#answers');
+  ok((await page.locator('#review .mock-q').count()) === n, 'the answers can be seen after the paper');
+
+  // A mock left to run out: the clock jumps past its time
+  await page.clock.install();
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/mock/`);
+  await page.waitForSelector('#go'); await page.click('#go'); await page.waitForSelector('.mock-nav');
+  await page.clock.runFor(3 * 3600 * 1000);
+  await page.waitForSelector('.res-num', { timeout: 5000 });
+  ok((await page.textContent('.page')).includes('Time is up'), 'the paper is submitted when time is up');
+  const mocks = await page.evaluate(() => JSON.parse(localStorage.getItem('acca-' + document.body.dataset.paper + '-mocks-v1')));
+  ok(mocks.length === 2 && mocks[0].pct === 100, 'mock history kept');
+
+  // The language pages see nothing of it
+  await page.goto(ORIGIN + '/toybox/');
+  await page.waitForTimeout(800);
+  ok(errors.length === 0, 'no page errors ' + JSON.stringify(errors.slice(0, 3)));
+  ok(external.length === 0, 'no request outside the site');
+  await browser.close();
+  console.log(fails ? `${fails} FAILED` : 'all passed');
+  process.exit(fails ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

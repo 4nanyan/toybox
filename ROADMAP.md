@@ -727,6 +727,8 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   sideways scroll (a table's headings and text cells wrap), the formulae sheet, the review page. Not tested: a real
   phone, Safari/iOS. Next: area B (statistics and forecasting), then C to F; the mock becomes the real exam (35 + 3
   multi-task questions) once D, E and F are in.
+- Area B (2026-11-21): written; B1 and B4 reviewed, B3 and B2 part-way. The exact state, the next steps and the
+  method are in acca/tools/PIPELINE.md ("Current state and next step"), so another session can continue from it.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
