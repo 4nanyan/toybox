@@ -227,6 +227,229 @@
         answer: 0,
         why: "Expected output is 2,000 − 200 = 1,800 units. Actual output is 50 fewer, so there is an abnormal loss of 50 units; 250 is the total loss."
       }
+    },
+    c3e: {
+      cap: "Joint and by-products",
+      tldr: "One process can yield joint products (all worth a lot) and by-products (worth little); joint costs are shared out at the split-off point.",
+      icon: "layers",
+      points: [
+        { h: "Joint products", t: "Two or more products made by the **same process** from the **same inputs**, each with a **significant sales value**. They cannot be told apart until the **split-off point**." },
+        { h: "By-products", t: "A product that comes out of the process **incidentally**, with a **small sales value** compared with the main products, such as sawdust from a sawmill." },
+        { h: "Which is which", t: "The test is **relative sales value**, a matter of management judgement. Quantity does not decide it, and a by-product whose value grows can become a joint product." },
+        { h: "Joint costs", t: "All costs up to the split-off point. They are shared among joint products only to **value inventory** and **report profit**; any basis is arbitrary, so the shares are no guide to decisions." },
+        { h: "Physical units", t: "Share joint costs by **output quantity** (kg, litres) at split-off. Every product gets the **same cost per unit**, so a low-value product can show a loss." },
+        { h: "Sales value at split-off", t: "Share joint costs by **units × selling price at the split-off point**. Every product earns the **same profit margin %** if sold at split-off. Use the split-off price, not the final price." },
+        { h: "Net realisable value", t: "Where a product has no price at split-off, use **final sales value less further processing costs** as its weight instead." },
+        { h: "By-product income", t: "Usual MA treatment: **deduct** the by-product's income (net of any costs after split-off) from the **cost of the process** before sharing joint costs, like scrap. It may instead be shown as other income or added to sales." }
+      ],
+      visual: {
+        kind: "flow", title: "From one process to several products",
+        steps: [
+          { h: "Common inputs", t: "Materials, labour and overheads go into one process" },
+          { h: "Joint process", t: "All costs to here are joint costs" },
+          { h: "Split-off point", t: "The products first become separately identifiable" },
+          { h: "Main and by-products", t: "Joint products share the joint costs; by-product income reduces them" },
+          { h: "Sell or process", t: "Each product is sold as it is or processed further" }
+        ]
+      },
+      terms: [
+        { t: "Joint products", d: "Two or more products from the same process and inputs, each with a significant sales value." },
+        { t: "By-product", d: "An incidental output of a process whose sales value is small next to that of the main products." },
+        { t: "Split-off point", d: "The point in a process where the products become separately identifiable." },
+        { t: "Joint costs", d: "The costs of a process incurred before the split-off point, shared by all its products." },
+        { t: "Further processing costs", d: "Costs incurred on one product after the split-off point, which belong to that product alone." },
+        { t: "Net realisable value", d: "The final sales value of a product less the costs still needed to finish and sell it." }
+      ],
+      example: {
+        scenario: "Kestrel Chemicals spends $55,000 on a process in May. Output: 6,000 litres of P (price at split-off $5) and 4,000 litres of Q ($15), plus 500 litres of by-product R sold for $2 a litre, deducted from process costs.",
+        steps: [
+          "By-product income: 500 × $2 = $1,000. Net joint costs: 55,000 − 1,000 = $54,000.",
+          "Physical units: P gets 6,000 ÷ 10,000 × 54,000 = $32,400; Q gets $21,600.",
+          "Sales values at split-off: P 6,000 × $5 = $30,000; Q 4,000 × $15 = $60,000; total $90,000.",
+          "Sales value method: P gets 30 ÷ 90 × 54,000 = $18,000; Q gets $36,000.",
+          "Profit on physical units: P 30,000 − 32,400 = $2,400 loss. On sales value: P $12,000 and Q $24,000, a 40% margin each."
+        ],
+        answer: "Total profit is $36,000 either way; only its split between P and Q changes with the method."
+      },
+      traps: [
+        { wrong: "Physical units gives every product the same margin.", right: "It gives the same cost per unit; the sales value method gives the same margin." },
+        { wrong: "Use the final selling price for the sales value method.", right: "Use the price at the split-off point; final value less further costs is the NRV method." },
+        { wrong: "A by-product takes a share of joint costs.", right: "In MA its income is usually deducted from the process cost, and it takes no share." },
+        { wrong: "The output with the smallest quantity is the by-product.", right: "Sales value decides it, not quantity: a small amount of a costly product is a joint product." },
+        { wrong: "Apportioned joint costs show which product to drop.", right: "The shares are arbitrary; use them for inventory and profit reporting only." }
+      ],
+      check: {
+        q: "A process gives two outputs that each earn about half of its revenue. What are they?",
+        options: ["By-products", "Joint products", "Normal loss"],
+        answer: 1,
+        why: "Each output has a significant sales value, so both are joint products. A by-product earns little compared with the main products."
+      }
+    },
+    c3f: {
+      cap: "Process further?",
+      tldr: "Process a joint product further only if the extra revenue beats the extra costs; the joint costs stay the same either way.",
+      icon: "scale",
+      points: [
+        { h: "The choice", t: "At the split-off point a joint product can often be **sold as it is** or **processed further** into a product that sells for more. The question is which leaves the business with more profit." },
+        { h: "Incremental revenue", t: "Final sales value **less** the sales value at split-off. The split-off revenue is the **opportunity cost** of processing further: it is given up." },
+        { h: "Incremental costs", t: "Only costs that **arise because of** further processing: extra materials, labour, variable overheads and any **specific fixed costs**, such as a supervisor hired only for it." },
+        { h: "The rule", t: "**Process further** if incremental revenue exceeds incremental costs; **sell at split-off** if it does not." },
+        { h: "Joint costs are irrelevant", t: "Joint costs are incurred whatever is decided about any one product, so they and the way they are apportioned never change the decision." },
+        { h: "Absorbed overheads", t: "General overheads absorbed into further processing that would be paid anyway are **not relevant**. Count only the cash costs that change." },
+        { h: "Losses in processing", t: "If some input is lost in further processing, the final revenue is on the **output after the loss**, while the costs are usually on the **input**." },
+        { h: "Beyond the numbers", t: "Check capacity, demand for the finished product, the risk of a lower final price, and any effect on customers who buy at split-off." }
+      ],
+      visual: {
+        kind: "compare", title: "Sell at split-off or process further",
+        cols: ["Sell at split-off", "Process further"],
+        rows: [
+          { h: "Revenue", cells: ["Split-off price × units", "Final price × units after any loss"] },
+          { h: "Extra costs", cells: ["None", "Costs that arise only if processed"] },
+          { h: "Joint costs", cells: ["Incurred in full", "Incurred in full: no difference"] },
+          { h: "Choose it if", cells: ["Extra costs exceed extra revenue", "Extra revenue exceeds extra costs"] }
+        ]
+      },
+      terms: [
+        { t: "Incremental revenue", d: "The extra revenue from processing further: final sales value less the sales value at split-off." },
+        { t: "Incremental cost", d: "A cost that arises only because the product is processed further." },
+        { t: "Opportunity cost", d: "The benefit given up by choosing one option over another, here the revenue from selling at split-off." },
+        { t: "Specific fixed cost", d: "A fixed cost incurred only if an option is chosen, and so relevant to it." },
+        { t: "Relevant cost", d: "A future cash cost that changes as a result of the decision." }
+      ],
+      example: {
+        scenario: "Kestrel Chemicals can sell 4,000 litres of Q at $15 a litre at split-off, or refine it into Q-plus at $22 a litre. Refining costs $5 a litre plus $10,000 for a specialist hired only for it. Q's share of joint costs is $36,000.",
+        steps: [
+          "Incremental revenue: 4,000 × (22 − 15) = $28,000.",
+          "Incremental costs: 4,000 × 5 = $20,000, plus $10,000 specific fixed = $30,000.",
+          "Net effect of refining: 28,000 − 30,000 = $2,000 less profit.",
+          "The $36,000 of joint costs is paid either way, so it is left out."
+        ],
+        answer: "Sell Q at the split-off point: refining would cut profit by $2,000."
+      },
+      traps: [
+        { wrong: "Deduct the product's share of joint costs.", right: "Joint costs are the same whichever option is chosen, so they are irrelevant." },
+        { wrong: "Compare the final price with the further cost alone.", right: "Selling at split-off is given up, so its revenue counts against processing." },
+        { wrong: "Leave out fixed costs.", right: "A fixed cost incurred only if the product is processed further is relevant." },
+        { wrong: "Count absorbed general overheads.", right: "Overheads paid anyway do not change with the decision; leave them out." }
+      ],
+      check: {
+        q: "In deciding whether to process a joint product further, the joint costs of the common process are:",
+        options: ["Relevant, at the share apportioned", "Irrelevant, as they do not change", "Relevant only if apportioned on sales value"],
+        answer: 1,
+        why: "The joint process runs whatever is decided about one product, so its costs do not change and are irrelevant to the decision."
+      }
+    },
+    c3g: {
+      cap: "Service costing",
+      tldr: "Services are intangible, used as they are made, perishable and varied, so they are costed per unit of service, not per item made.",
+      icon: "people",
+      points: [
+        { h: "What it is", t: "**Service costing** works out the cost of providing a **service** rather than making goods. It is a form of **continuous** costing: the same service is repeated many times." },
+        { h: "Intangibility", t: "A service has **no physical form**: a client cannot touch or store advice, a journey or a lesson." },
+        { h: "Simultaneity", t: "A service is usually **produced and consumed at the same time** (also called inseparability), so it cannot be checked before the customer receives it." },
+        { h: "Perishability", t: "A service **cannot be stored**. An empty seat on today's train or an unsold hotel room tonight is lost for good, so there is no inventory of output." },
+        { h: "Heterogeneity", t: "Each delivery **varies**, depending on who provides it, when and for whom, so it is hard to set a standard." },
+        { h: "No ownership passes", t: "The customer gets the **use** of a service, not ownership of anything." },
+        { h: "Where it fits", t: "**External services** sold to customers: transport, hotels, hospitals, schools, banks, accountancy firms. **Internal services** inside any organisation: canteen, IT help desk, maintenance, payroll, a vehicle fleet." },
+        { h: "Cost structure", t: "Mostly **staff** and **fixed, indirect** costs, little material. Costing internal services lets an organisation charge users, control cost and compare with buying the service outside." }
+      ],
+      visual: {
+        kind: "compare", title: "Four features of services",
+        cols: ["What it means", "Effect on costing"],
+        rows: [
+          { h: "Intangible", cells: ["Nothing physical to hold", "Output is hard to measure"] },
+          { h: "Simultaneous", cells: ["Made and used at once", "No inspection before delivery"] },
+          { h: "Perishable", cells: ["Cannot be stored", "Idle capacity is lost; no inventory"] },
+          { h: "Heterogeneous", cells: ["Each delivery differs", "Standards are hard to set"] }
+        ]
+      },
+      terms: [
+        { t: "Service costing", d: "Costing applied to the provision of services, internal or external, rather than to making goods." },
+        { t: "Intangibility", d: "The feature of a service of having no physical form." },
+        { t: "Simultaneity", d: "The feature of a service of being produced and consumed at the same time; also called inseparability." },
+        { t: "Perishability", d: "The feature of a service that it cannot be stored for later use." },
+        { t: "Heterogeneity", d: "The feature of a service that it varies each time it is provided." },
+        { t: "Internal service", d: "A service one part of an organisation provides to other parts, such as a staff canteen." }
+      ],
+      example: {
+        scenario: "Marlow Coaches runs day trips. Each trip is driven by one of several drivers, and seats not sold by departure stay empty. The firm also runs its own workshop that repairs its coaches.",
+        steps: [
+          "Intangible: a passenger buys a journey, not a thing.",
+          "Simultaneous: the trip is made and used at the same time.",
+          "Perishable: an empty seat on today's trip cannot be sold tomorrow.",
+          "Heterogeneous: each driver and day gives a slightly different trip.",
+          "The workshop is an internal service whose cost can be charged to the coaches it repairs."
+        ],
+        answer: "Marlow suits service costing, both for its trips and for its own workshop."
+      },
+      traps: [
+        { wrong: "Service costing is only for service companies.", right: "Manufacturers use it too, for internal services such as canteens and maintenance." },
+        { wrong: "Unused capacity can be stored for busy days.", right: "Services are perishable: unused capacity is lost." },
+        { wrong: "Materials are usually a service's largest cost.", right: "Staff and fixed overheads usually dominate." },
+        { wrong: "Simultaneity and perishability mean the same.", right: "Simultaneity is made and used together; perishability is that it cannot be stored." }
+      ],
+      check: {
+        q: "Which of these would use service costing for its main output?",
+        options: ["A brick maker", "A parcel courier", "A paint refinery"],
+        answer: 1,
+        why: "A courier sells a delivery service, which is intangible and perishable. The brick maker and refinery make goods."
+      }
+    },
+    c3h: {
+      cap: "Service cost units",
+      tldr: "Pick a unit that reflects what drives the service's cost, often a composite like tonne-km, then divide total cost by units provided.",
+      icon: "target",
+      points: [
+        { h: "Cost unit", t: "A **cost unit** is the unit of service that costs are expressed against. It should reflect **what drives cost** and be easy to count." },
+        { h: "Simple units", t: "Where one factor drives cost: **per meal** served, **per hour** of a help desk, **per student**, **per call** handled." },
+        { h: "Composite units", t: "Where two factors drive cost, multiply them: **tonne-km** (haulage), **passenger-km** (buses, airlines), **patient-day** (hospitals), **occupied room-night** (hotels), **kilowatt-hour** (electricity)." },
+        { h: "Counting composite units", t: "Work out each journey or job **separately**, then add: tonnes × km for each trip. Never multiply total tonnes by total km." },
+        { h: "Occupancy", t: "Occupied room-nights = rooms × nights open × occupancy %. With mostly fixed costs, **higher occupancy lowers** the cost per occupied unit." },
+        { h: "Cost per unit", t: "**Total cost for the period ÷ number of cost units provided in the period.** Collect the costs on a cost sheet: staff, fuel, depreciation, a share of overheads." },
+        { h: "Using the figures", t: "Compare periods, branches or outside quotes, set prices and charge internal users. Check like with like: units such as patient-day hide differences in the work each needs." }
+      ],
+      visual: {
+        kind: "flow", title: "Costing a service",
+        steps: [
+          { h: "Collect costs", t: "Staff, fuel, depreciation and overheads for the period" },
+          { h: "Choose the unit", t: "What drives cost: one factor, or two multiplied" },
+          { h: "Count units", t: "Each job or trip separately, then add them up" },
+          { h: "Divide", t: "Total cost ÷ total units = cost per unit" },
+          { h: "Compare and use", t: "Periods, branches, prices and internal charges" }
+        ]
+      },
+      terms: [
+        { t: "Cost unit", d: "A unit of product or service to which costs are related." },
+        { t: "Composite cost unit", d: "A cost unit made of two measures multiplied, such as tonne-km or passenger-km." },
+        { t: "Tonne-km", d: "One tonne carried one kilometre." },
+        { t: "Passenger-km", d: "One passenger carried one kilometre." },
+        { t: "Occupied room-night", d: "One hotel room occupied for one night." },
+        { t: "Patient-day", d: "One patient cared for in hospital for one day." }
+      ],
+      example: {
+        scenario: "Ardley Haulage's lorry made three journeys last week costing $3,840 in total: 8 tonnes over 120 km, 5 tonnes over 200 km and 10 tonnes over 60 km.",
+        steps: [
+          "Journey 1: 8 × 120 = 960 tonne-km.",
+          "Journey 2: 5 × 200 = 1,000 tonne-km.",
+          "Journey 3: 10 × 60 = 600 tonne-km.",
+          "Total: 960 + 1,000 + 600 = 2,560 tonne-km.",
+          "Cost per tonne-km: 3,840 ÷ 2,560 = $1.50.",
+          "Not 23 tonnes × 380 km = 8,740: the lorry never carried 23 tonnes over 380 km."
+        ],
+        answer: "The lorry cost $1.50 per tonne-km last week."
+      },
+      traps: [
+        { wrong: "Total tonnes × total km gives tonne-km.", right: "Multiply for each journey, then add the results." },
+        { wrong: "Use rooms available for a hotel's cost per room.", right: "Use rooms occupied; empty rooms earn nothing and their cost falls on the rooms sold." },
+        { wrong: "A lower cost per unit always means better control.", right: "Higher volume spreads fixed costs; compare like with like." },
+        { wrong: "Every service has one right cost unit.", right: "Choose the one that best fits what drives the cost and what managers need." }
+      ],
+      check: {
+        q: "A staff canteen served 5,000 meals in a month at a total cost of $15,000. What was the cost per meal?",
+        options: ["$3.00", "$0.33", "$30.00"],
+        answer: 0,
+        why: "Cost per unit is total cost ÷ units provided: 15,000 ÷ 5,000 = $3.00 per meal."
+      }
     }
   },
   questions: [
@@ -315,7 +538,7 @@
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 2,
       stem: "Why do firms that use job costing usually estimate a job's cost before work starts?",
-      options: ["Because overhead cannot be absorbed once a job ends", "So that actual costs need not be recorded", "To find the period's average cost per unit", "To quote a price, as each job differs and has no list price"],
+      options: ["Because overhead cannot be absorbed once a job ends", "So that actual costs need not be recorded", "To find the period's average cost per unit", "To quote a price for work that has no list price"],
       answer: 3,
       wrong: { 0: "Overhead is absorbed as work is done; the estimate is not needed for that.", 1: "Actual costs are still recorded and compared with the estimate.", 2: "An average cost per unit for the period belongs to process costing." },
       why: "Jobs are made to each customer's needs, so there is no standard price. The firm estimates the cost, adds profit and quotes, then checks actual costs against the estimate.",
@@ -342,7 +565,7 @@
     {
       id: "c3a-13", o: "c3a", type: "mc", marks: 2, diff: 1,
       stem: "Job costing is used where work is done ________.\nWhich words correctly complete this sentence?",
-      options: ["in a continuous flow of identical units", "to meet a customer's special requirements", "in runs of identical items for stock", "by several processes in a fixed order"],
+      options: ["as a continuous flow of identical units for stock", "to meet a customer's special requirements", "in runs of identical items for stock", "by several processes in a fixed order"],
       answer: 1,
       wrong: { 0: "A continuous flow of identical units calls for process costing.", 2: "Runs of identical items are batches.", 3: "Output passing through processes in turn suits process costing." },
       why: "Job costing applies to separate pieces of work carried out to each customer's own requirements, each costed as its own unit.",
@@ -638,7 +861,7 @@
     {
       id: "c3c-11", o: "c3c", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is LEAST suited to process costing?",
-      options: ["A brewery", "An oil refinery", "A detergent maker", "A boatyard building yachts to order"],
+      options: ["A brewery making standard lager beers", "An oil refinery", "A detergent maker", "A yacht builder working to order"],
       answer: 3,
       wrong: { 0: "Beer is brewed in large volumes of identical output through set stages.", 1: "Refining is a continuous flow of identical output.", 2: "Detergent is mixed continuously in identical units." },
       why: "Yachts built to order are unique and separately identifiable, so job costing fits. The others make identical output continuously.",
@@ -647,7 +870,7 @@
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
       stem: "Why does process costing average costs over output rather than trace them to each unit?",
-      options: ["Law requires manufacturers to use average costs", "The units are identical and made in a continuous flow", "Averaging always gives a lower cost per unit", "Each customer fixes the unit price in advance"],
+      options: ["Law requires manufacturers to use average costs", "Identical units flow through it continuously", "Averaging always gives a lower cost per unit than tracing", "Each customer fixes the unit price in advance"],
       answer: 1,
       wrong: { 0: "No law requires average costing; it is chosen because it fits the production.", 2: "Averaging shares the same total cost; it does not lower it.", 3: "Prices are not the reason, and output is often made for stock." },
       why: "When identical units flow continuously through a process, tracing costs to each unit is impractical and pointless, so the period's costs are averaged.",
@@ -686,7 +909,7 @@
     {
       id: "c3d-01", o: "c3d", type: "mc", marks: 2, diff: 1,
       stem: "What is a normal loss in process costing?",
-      options: ["Any loss that is sold as scrap", "A loss above the level the process is expected to have", "The loss a process is expected to have, set as a share of input", "A loss caused by staff mistakes or machine breakdowns"],
+      options: ["Any loss that is sold as scrap", "A loss above the level the process is expected to have", "The loss expected under efficient working", "A loss caused by staff mistakes or machine breakdowns"],
       answer: 2,
       wrong: { 0: "Abnormal loss can be sold as scrap too; selling for scrap does not make a loss normal.", 1: "Loss above the expected level is abnormal loss.", 3: "Losses from mistakes or breakdowns are unexpected, so they are abnormal." },
       why: "Normal loss is the loss expected under efficient working, such as evaporation, usually stated as a percentage of input. Its cost is borne by good output.",
@@ -764,7 +987,7 @@
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 2,
       stem: "How is the cost of an abnormal loss finally dealt with in the accounts?",
-      options: ["Its cost is added to the cost of good output", "It is valued at scrap value and left in the process account", "Its full cost goes to profit or loss; scrap value is ignored", "Its full cost, less its scrap value, is charged to profit or loss"],
+      options: ["Its cost is added to the cost of good output", "It is valued at scrap value and left in the process account", "It goes to profit or loss at full cost, ignoring scrap value", "It goes to profit or loss, net of its scrap value"],
       answer: 3,
       wrong: { 0: "Good output carries only the cost of normal loss; abnormal loss is kept out of it.", 1: "In the process account it is valued at the cost per expected unit, not scrap value.", 2: "The scrap value of the abnormal loss is credited to the abnormal loss account, reducing the charge." },
       why: "Abnormal loss is transferred out of the process at the cost per expected unit to an abnormal loss account, where its scrap value is set off and the net is charged to profit or loss.",
@@ -813,7 +1036,7 @@
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 3,
       stem: "Why is an abnormal loss valued at the same cost per unit as good output and taken out of the process account?",
-      options: ["So that the cost of good output rises to cover the loss", "So that the scrap account balances with cash received", "So good output bears only expected costs and the loss shows in profit", "So that normal loss can be valued at full cost"],
+      options: ["So that the cost of good output rises to cover the loss", "So that the scrap account balances with cash received", "To show the loss on its own, not in good output's cost", "So that normal loss can be valued at full cost"],
       answer: 2,
       wrong: { 0: "This is the opposite: the treatment stops abnormal loss raising the cost of good output.", 1: "The scrap account deals with scrap values, not the cost of the loss.", 3: "Normal loss is valued at scrap value, never full cost." },
       why: "Abnormal loss is unexpected and controllable. Valuing it like good output keeps the unit cost at what an efficient process costs and shows the loss separately for managers to act on.",
@@ -841,6 +1064,548 @@
       answer: 1,
       wrong: { 0: "Output below expected output means an abnormal loss.", 2: "A better scrap price changes scrap income; it is not an abnormal gain.", 3: "Setting normal loss at nil does not by itself create a gain." },
       why: "An abnormal gain is the amount by which actual loss falls short of normal loss, so actual output is higher than expected output.",
+      rev: []
+    },
+    // c3e: joint products and by-products
+    {
+      id: "c3e-01", o: "c3e", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following best describes a by-product?",
+      options: ["An output of the same process with a sales value as large as the main products", "An output made from the same materials but in a separate process", "An output of the same process with a small sales value next to the main products", "An expected loss of input in the process that has no sales value"],
+      answer: 2,
+      wrong: { 0: "An output with a significant sales value is a joint product.", 1: "A by-product comes from the same process as the main products, not a separate one.", 3: "Lost input with no value is normal loss, not a by-product." },
+      why: "A by-product arises from the same process as the main products but has a small sales value relative to them.",
+      rev: []
+    },
+    {
+      id: "c3e-02", o: "c3e", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are features of joint products?",
+      options: ["They come from the same process and the same inputs", "Each has a small sales value next to the main product", "They cannot be told apart until the split-off point", "Their joint costs can be traced exactly to each product", "They are always sold without further processing"],
+      answer: [0, 2],
+      wrong: { 1: "A small relative sales value describes a by-product.", 3: "Joint costs are shared, so they can only be apportioned on a chosen basis, never traced exactly.", 4: "Joint products may be sold at split-off or processed further." },
+      why: "Joint products come out of one process from the same inputs and become separately identifiable only at the split-off point; each has a significant sales value.",
+      rev: []
+    },
+    {
+      id: "c3e-03", o: "c3e", type: "num", marks: 2, diff: 1,
+      stem: "Brindle Oils' joint process cost $84,000 last month and produced 12,000 litres of Alpha, 9,000 litres of Beta and 3,000 litres of Gamma, all joint products. Using the physical units method, how much of the joint cost is apportioned to Beta, to the nearest $?",
+      answer: { value: 31500, dp: 0, unit: "$" },
+      steps: ["Total output: 12,000 + 9,000 + 3,000 = 24,000 litres.", "Beta's share: 9,000 ÷ 24,000 = 0.375.", "Joint cost to Beta: 0.375 × 84,000 = $31,500."],
+      why: "The physical units method shares joint costs in proportion to the quantity of each product at the split-off point.",
+      rev: []
+    },
+    {
+      id: "c3e-04", o: "c3e", type: "mc", marks: 2, diff: 2,
+      stem: "A joint process at Orvel Ltd cost $81,000 in a period. Using the sales value at split-off method, how much joint cost is apportioned to product Y?",
+      table: { caption: "Output of the joint process", head: ["Product", "Output (kg)", "Price at split-off ($ per kg)"], rows: [["X", "4,000", "5"], ["Y", "2,000", "10"], ["Z", "1,000", "14"]] },
+      options: ["$23,143", "$27,000", "$30,000", "$27,931"],
+      answer: 2,
+      wrong: { 0: "This uses physical units: 2,000 ÷ 7,000 × 81,000.", 1: "This splits the joint cost equally among the three products.", 3: "This weights by price per kg alone (10 ÷ 29), ignoring the quantity of each product." },
+      why: "Sales values at split-off: X $20,000, Y $20,000, Z $14,000, total $54,000. Y's share: 20,000 ÷ 54,000 × 81,000 = $30,000.",
+      rev: []
+    },
+    {
+      id: "c3e-05", o: "c3e", type: "num", marks: 2, diff: 2,
+      stem: "Tarn Products spent $96,000 on a process that made 5,000 kg of M and 3,000 kg of N, both joint products, and 400 kg of a by-product sold for $5 per kg. By-product income is deducted from the process cost, and joint costs are apportioned on physical units. What joint cost is apportioned to M, to the nearest $?",
+      answer: { value: 58750, dp: 0, unit: "$" },
+      steps: ["By-product income: 400 × 5 = $2,000.", "Net joint cost: 96,000 − 2,000 = $94,000.", "Main product output: 5,000 + 3,000 = 8,000 kg (the by-product is left out).", "M's share: 5,000 ÷ 8,000 × 94,000 = $58,750."],
+      why: "By-product income reduces the cost of the process before it is shared, and the by-product takes no share of joint costs itself.",
+      rev: []
+    },
+    {
+      id: "c3e-06", o: "c3e", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is an acceptable way to account for the income from selling a by-product?",
+      options: ["Add it to the cost of the process before joint costs are apportioned", "Credit it to the abnormal loss account", "Ignore it, as a by-product has no value", "Deduct it from the cost of the process before joint costs are apportioned"],
+      answer: 3,
+      wrong: { 0: "Adding income to a cost has the wrong sign: it would overstate the joint costs.", 1: "Abnormal loss records losses above the normal level, not sales of a by-product.", 2: "A by-product has a small sales value, not none, and that income must be accounted for." },
+      why: "In MA, income from a by-product is usually deducted from the cost of the process, like scrap value, so the main products carry a lower net joint cost.",
+      rev: []
+    },
+    {
+      id: "c3e-07", o: "c3e", type: "match", marks: 2, diff: 2,
+      stem: "Rowan Sawmill cuts logs into planks, which earn 60% of its revenue, and fence posts, which earn 38%. Sawdust is sold to a pellet maker for 2% of revenue. Water that dries out of the logs is an expected loss of weight with no value. How should each output be classified?",
+      rows: ["Planks", "Fence posts", "Sawdust", "Water lost in drying"],
+      cols: ["Joint product", "By-product", "Normal loss"],
+      answer: [0, 0, 1, 2],
+      why: "Planks and posts both earn a significant share of revenue, so they are joint products. Sawdust earns little, so it is a by-product. An expected loss with no value is normal loss.",
+      rev: []
+    },
+    {
+      id: "c3e-08", o: "c3e", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about apportioning joint costs. (1) Under the physical units method, every joint product earns the same profit margin. (2) Under the sales value at split-off method, every joint product sold at split-off earns the same profit margin. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false: physical units give every product the same cost per unit, so margins differ unless prices are equal.", 2: "Statement 1 is false: physical units give the same cost per unit, not the same margin.", 3: "Statement 2 is true: costs shared in proportion to sales value leave every product the same margin %." },
+      why: "When costs are shared in proportion to sales value, cost ÷ sales is the same for every product, so the margin % is equal. Physical units equalise cost per unit instead.",
+      rev: []
+    },
+    {
+      id: "c3e-09", o: "c3e", type: "num", marks: 2, diff: 2,
+      stem: "Ferncliff Foods' joint process cost $45,000. It produced 3,000 units of S, which sell at split-off for $12 each, and 6,000 units of T, which sell at split-off for $4 each. Using the sales value at split-off method, what is the joint cost per unit of T, in $ to two decimal places?",
+      answer: { value: 3, dp: 2, unit: "$" },
+      steps: ["Sales values: S 3,000 × 12 = $36,000; T 6,000 × 4 = $24,000; total $60,000.", "T's share: 24,000 ÷ 60,000 × 45,000 = $18,000.", "Per unit: 18,000 ÷ 6,000 = $3.00."],
+      why: "The sales value method weights each product by units × price at split-off, then the product's share is divided by its own output.",
+      rev: []
+    },
+    {
+      id: "c3e-10", o: "c3e", type: "mc", marks: 2, diff: 2,
+      stem: "Corran Ltd's joint process cost $50,000 and produced 8,000 kg of P, sold for $4 per kg, and 2,000 kg of Q, sold for $15 per kg, both at the split-off point. If joint costs are apportioned on physical units, what profit or loss does P show?",
+      options: ["Profit of $6,194", "Loss of $8,000", "Profit of $7,000", "Profit of $32,000"],
+      answer: 1,
+      wrong: { 0: "This uses the sales value method: P's cost would be 32 ÷ 62 × 50,000 = $25,806.", 2: "This splits the joint cost equally, $25,000 to each product.", 3: "This is P's revenue with no joint cost charged at all." },
+      why: "Physical units: P gets 8,000 ÷ 10,000 × 50,000 = $40,000. P's revenue is 8,000 × $4 = $32,000, so P shows a loss of $8,000.",
+      rev: []
+    },
+    {
+      id: "c3e-11", o: "c3e", type: "mc", marks: 2, diff: 1,
+      stem: "Why do businesses apportion joint costs to joint products?",
+      options: ["To value inventory and report the profit of each product", "To decide whether to sell at split-off or process further", "To find the true cost of making each product", "To control the spending of the joint process"],
+      answer: 0,
+      wrong: { 1: "Joint costs are the same whatever is decided after split-off, so they are irrelevant to that decision.", 2: "Any basis of sharing is arbitrary, so no share is the true cost of a product.", 3: "Joint costs are controlled for the process as a whole, not through the shares." },
+      why: "Joint costs must be shared out so that inventory of each product can be valued and its profit reported. The shares are arbitrary and no guide to decisions.",
+      rev: []
+    },
+    {
+      id: "c3e-12", o: "c3e", type: "num", marks: 2, diff: 3,
+      stem: "Halden Ltd's joint process cost $40,000 and produced two joint products with no market at the split-off point. Joint costs are apportioned on net realisable value (final sales value less further processing costs). How much joint cost is apportioned to K, to the nearest $?",
+      table: { caption: "After the split-off point", head: ["Product", "Units", "Final price ($ per unit)", "Further processing costs ($)"], rows: [["J", "2,000", "30", "20,000"], ["K", "4,000", "10", "4,000"]] },
+      answer: { value: 18947, dp: 0, unit: "$" },
+      steps: ["NRV of J: 2,000 × 30 − 20,000 = $40,000.", "NRV of K: 4,000 × 10 − 4,000 = $36,000.", "Total NRV: $76,000.", "K's share: 36,000 ÷ 76,000 × 40,000 = $18,947.37, so $18,947."],
+      why: "With no split-off price, each product is weighted by its net realisable value: what it will sell for less the costs still to be spent on it.",
+      rev: []
+    },
+    {
+      id: "c3e-13", o: "c3e", type: "mc", marks: 2, diff: 1,
+      stem: "What mainly decides whether an output of a process is treated as a joint product or a by-product?",
+      options: ["Whether it needs further processing", "Its sales value compared with the other outputs", "Its quantity compared with the other outputs", "Whether it is sold to outside customers"],
+      answer: 1,
+      wrong: { 0: "Joint products and by-products may each be processed further or not.", 2: "A small quantity of a valuable output is still a joint product: value decides, not quantity.", 3: "Both joint products and by-products are usually sold outside." },
+      why: "An output with a significant sales value is a joint product; one with a small value relative to the others is a by-product. The judgement rests on relative sales value.",
+      rev: []
+    },
+    {
+      id: "c3e-14", o: "c3e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about joint and by-products true or false?",
+      rows: ["Joint costs are incurred before the split-off point", "Further processing costs are shared among all the joint products", "A by-product usually receives no share of the joint costs", "When all output is sold, the apportionment method changes the total profit of the process"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Joint costs arise up to split-off. Costs after split-off belong to the product processed. By-product income reduces joint costs instead of taking a share. The method only moves profit between products; the total is unchanged.",
+      rev: []
+    },
+    {
+      id: "c3e-15", o: "c3e", type: "num", marks: 2, diff: 3,
+      stem: "Penrose Ltd's process cost $120,000 and produced 10,000 units of D and 5,000 units of E, both joint products, and a by-product sold for $4,000, which is deducted from the process cost. D sells at split-off for $9 and E for $12. Using the sales value at split-off method, what is the joint cost per unit of E, in $ to two decimal places?",
+      answer: { value: 9.28, dp: 2, unit: "$" },
+      steps: ["Net joint cost: 120,000 − 4,000 = $116,000.", "Sales values: D 10,000 × 9 = $90,000; E 5,000 × 12 = $60,000; total $150,000.", "E's share: 60,000 ÷ 150,000 × 116,000 = $46,400.", "Per unit: 46,400 ÷ 5,000 = $9.28."],
+      why: "Deduct the by-product income first, then share the net joint cost in proportion to sales value at split-off and divide by E's output.",
+      rev: []
+    },
+
+    // c3f: further processing
+    {
+      id: "c3f-01", o: "c3f", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is relevant when deciding whether to process a joint product further?",
+      options: ["The product's share of joint costs", "Depreciation of the plant used in the joint process", "Factory rent recharged to the area, payable whatever is decided", "Extra materials used only in further processing"],
+      answer: 3,
+      wrong: { 0: "Joint costs are incurred whatever is decided, so the share is irrelevant.", 1: "The joint process plant is used either way, so its depreciation does not change.", 2: "Rent payable whatever is decided does not change with the decision." },
+      why: "Only costs that arise because of further processing are relevant. Extra materials are bought only if the product is processed further.",
+      rev: []
+    },
+    {
+      id: "c3f-02", o: "c3f", type: "num", marks: 2, diff: 1,
+      stem: "Lomax Ltd can sell 5,000 kg of joint product L at the split-off point for $6.00 per kg, or process it further at a cost of $2.50 per kg and sell it for $9.20 per kg. By how much would processing further increase profit, to the nearest $?",
+      answer: { value: 3500, dp: 0, unit: "$" },
+      steps: ["Incremental revenue: 5,000 × (9.20 − 6.00) = $16,000.", "Incremental cost: 5,000 × 2.50 = $12,500.", "Increase in profit: 16,000 − 12,500 = $3,500."],
+      why: "Process further when the extra revenue over the split-off price exceeds the extra cost of processing.",
+      rev: []
+    },
+    {
+      id: "c3f-03", o: "c3f", type: "mc", marks: 2, diff: 2,
+      stem: "Sela Ltd makes 8,000 units of joint product V, apportioned joint costs of $20,000. V sells at split-off for $4 per unit, or can be processed further to sell at $7 per unit. Further processing costs $1.75 per unit plus $6,000 of fixed costs incurred only if V is processed. What is the effect on profit of processing V further?",
+      options: ["$10,000 increase", "$4,000 increase", "$16,000 decrease", "$24,000 increase"],
+      answer: 1,
+      wrong: { 0: "This leaves out the $6,000 of fixed costs, which arise only if V is processed.", 2: "This also deducts the $20,000 of joint costs, which are paid either way.", 3: "This counts only the extra revenue and leaves out all further processing costs." },
+      why: "Incremental revenue 8,000 × 3 = $24,000, less variable costs 8,000 × 1.75 = $14,000 and specific fixed costs $6,000: a $4,000 increase.",
+      rev: []
+    },
+    {
+      id: "c3f-04", o: "c3f", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are relevant to the decision whether to process a joint product further?",
+      options: ["The joint costs apportioned on physical units", "The selling price at the split-off point", "The method chosen to apportion joint costs", "Further processing costs that arise only if processed", "The product's profit per unit after its joint cost share"],
+      answer: [1, 3],
+      wrong: { 0: "Joint costs are the same whatever is decided, so their share is irrelevant.", 2: "The method only moves joint costs between products; it never changes the decision.", 4: "This profit includes an arbitrary share of joint costs, which is irrelevant." },
+      why: "The decision compares incremental revenue (final value less split-off value) with incremental costs, so the split-off price and the extra processing costs are what matter.",
+      rev: []
+    },
+    {
+      id: "c3f-05", o: "c3f", type: "match", marks: 2, diff: 2,
+      stem: "Halberd Ltd makes four joint products. For each, should it process further or sell at the split-off point?",
+      table: { caption: "Totals for the period ($)", head: ["Product", "Sales value at split-off", "Sales value after further processing", "Further processing costs", "Joint costs apportioned"], rows: [["A", "15,000", "22,000", "9,000", "8,000"], ["B", "20,000", "34,000", "12,000", "25,000"], ["C", "30,000", "41,000", "10,500", "36,000"], ["D", "12,000", "17,000", "6,000", "5,000"]] },
+      rows: ["A", "B", "C", "D"],
+      cols: ["Process further", "Sell at split-off"],
+      answer: [1, 0, 0, 1],
+      why: "Compare extra revenue with further costs, ignoring joint costs. A: 7,000 vs 9,000, sell. B: 14,000 vs 12,000, process. C: 11,000 vs 10,500, process. D: 5,000 vs 6,000, sell.",
+      rev: []
+    },
+    {
+      id: "c3f-06", o: "c3f", type: "num", marks: 2, diff: 3,
+      stem: "Wenlow Ltd can sell 10,000 litres of joint product W at split-off for $3.00 per litre, or process it further and sell it for $4.95 per litre. Further processing is costed at $2.40 per litre, of which $0.60 is general factory overhead absorbed that would be incurred anyway. By how much would processing further increase profit, to the nearest $?",
+      answer: { value: 1500, dp: 0, unit: "$" },
+      steps: ["Relevant further cost per litre: 2.40 − 0.60 = $1.80.", "Incremental revenue: 10,000 × (4.95 − 3.00) = $19,500.", "Incremental cost: 10,000 × 1.80 = $18,000.", "Increase in profit: 19,500 − 18,000 = $1,500."],
+      why: "Absorbed general overhead does not change with the decision, so only the $1.80 that is spent because of processing is relevant. Using $2.40 would wrongly show a fall.",
+      rev: []
+    },
+    {
+      id: "c3f-07", o: "c3f", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about further processing decisions. (1) Changing from physical units to sales value apportionment of joint costs can change whether a product should be processed further. (2) If the incremental revenue from processing further exceeds the incremental costs, processing further raises total profit. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false: joint costs are irrelevant, so how they are shared cannot change the decision; statement 2 is true.", 2: "Statement 1 is false: the apportionment method has no effect on incremental revenue or costs.", 3: "Statement 2 is true: it is the decision rule for further processing." },
+      why: "The decision rests only on incremental revenue and incremental costs. Joint costs and their apportionment are the same whatever is decided.",
+      rev: []
+    },
+    {
+      id: "c3f-08", o: "c3f", type: "mc", marks: 2, diff: 2,
+      stem: "Zennor Ltd can sell 6,000 units of joint product Z at split-off for $5 each. Processing Z further would cost $18,000 in total. Z's share of joint costs is $24,000. What is the lowest price per unit for the processed product at which processing further would not reduce profit?",
+      options: ["$3.00", "$5.00", "$8.00", "$12.00"],
+      answer: 2,
+      wrong: { 0: "This covers the further cost only and ignores the $5 split-off revenue given up.", 1: "This is the split-off price and ignores the further processing costs.", 3: "This also adds the joint cost share of $4 per unit, which is paid either way." },
+      why: "The processed product must recover the split-off price given up ($5) plus the further cost per unit (18,000 ÷ 6,000 = $3): $8.00.",
+      rev: []
+    },
+    {
+      id: "c3f-09", o: "c3f", type: "mc", marks: 2, diff: 1,
+      stem: "When a joint product is processed further, what is the opportunity cost of doing so?",
+      options: ["The revenue given up by not selling it at split-off", "The product's share of the joint costs", "The final selling price after further processing", "The fixed overheads absorbed into further processing"],
+      answer: 0,
+      wrong: { 1: "Joint costs are paid either way, so they are not given up or caused by the choice.", 2: "The final price is the benefit of processing further, not its cost.", 3: "Absorbed overheads that are paid anyway are not a cost of the choice." },
+      why: "An opportunity cost is the benefit given up by choosing one option. By processing further the firm gives up the revenue from selling at split-off.",
+      rev: []
+    },
+    {
+      id: "c3f-10", o: "c3f", type: "num", marks: 2, diff: 3,
+      stem: "Dalton Ltd can sell 2,000 kg of joint product H at split-off for $14 per kg, or process it further and sell it for $24.50 per kg. Further processing needs materials of $3 per kg and labour of $5 per kg, and a supervisor costing $4,000 who would be hired only for this work. Factory overhead is absorbed at $2 per kg, but its total would not change. By how much would processing further increase profit, to the nearest $?",
+      answer: { value: 1000, dp: 0, unit: "$" },
+      steps: ["Incremental revenue: 2,000 × (24.50 − 14.00) = $21,000.", "Variable further costs: 2,000 × (3 + 5) = $16,000.", "Specific fixed cost: supervisor $4,000.", "Absorbed overhead is left out, as its total does not change.", "Increase in profit: 21,000 − 16,000 − 4,000 = $1,000."],
+      why: "Relevant costs are those caused by processing further: materials, labour and the supervisor hired for it. Absorbed overhead with an unchanged total is not relevant.",
+      rev: []
+    },
+    {
+      id: "c3f-11", o: "c3f", type: "mc", marks: 2, diff: 3,
+      stem: "Grenby Ltd's joint process costs $50,000 a month, and runs whatever happens to its outputs. Joint product G is sold at split-off for $8,000 and has no further costs, but shows a loss once its share of joint costs is charged. If G were thrown away instead of sold, what would happen to Grenby's total profit?",
+      options: ["Rise, as G's loss would be removed", "Stay the same, as joint costs do not change", "Fall by the joint costs apportioned to G", "Fall by $8,000"],
+      answer: 3,
+      wrong: { 0: "G's loss comes from an arbitrary share of joint costs that would still be paid by the other products.", 1: "Joint costs do not change, but G's $8,000 of revenue would be lost.", 2: "G's share of joint costs would not be saved; it would simply move to the other products." },
+      why: "Joint costs are unchanged whatever is done with G, so throwing G away loses only its $8,000 of revenue. Apportioned losses are no guide to decisions.",
+      rev: []
+    },
+    {
+      id: "c3f-12", o: "c3f", type: "num", marks: 2, diff: 3,
+      stem: "Morvah Ltd's joint process costs $50,000 a period and makes joint products P and Q. Each can be sold at split-off or processed further. If each product is dealt with in the way that earns the most, what is the total profit for the period, to the nearest $?",
+      table: { caption: "Totals for the period ($)", head: ["Product", "Sales value at split-off", "Sales value after further processing", "Further processing costs"], rows: [["P", "25,000", "40,000", "12,000"], ["Q", "30,000", "38,000", "10,000"]] },
+      answer: { value: 8000, dp: 0, unit: "$" },
+      steps: ["P: extra revenue 40,000 − 25,000 = 15,000 > further cost 12,000, so process: net $28,000.", "Q: extra revenue 38,000 − 30,000 = 8,000 < further cost 10,000, so sell at split-off: $30,000.", "Total net revenue: 28,000 + 30,000 = $58,000.", "Profit: 58,000 − 50,000 = $8,000."],
+      why: "Decide each product on its incremental revenue and costs, then deduct the joint costs once from the total.",
+      rev: []
+    },
+    {
+      id: "c3f-13", o: "c3f", type: "match", marks: 2, diff: 2,
+      stem: "Bryn is deciding whether to refine a joint product further. Is each item relevant to the decision?",
+      rows: ["Joint costs apportioned on sales value", "Extra packaging needed only for the refined product", "Head office costs recharged at a fixed amount whatever is decided", "Revenue lost by not selling at split-off"],
+      cols: ["Relevant", "Not relevant"],
+      answer: [1, 0, 1, 0],
+      why: "Relevant items change with the decision: extra packaging is bought only if refined, and the split-off revenue is given up. Joint costs and a fixed recharge are the same either way.",
+      rev: []
+    },
+    {
+      id: "c3f-14", o: "c3f", type: "mc", marks: 2, diff: 3,
+      stem: "Hartley Ltd has 5,000 kg of joint product H, worth $10 per kg at split-off. Further processing costs $3 per kg input and loses 20% of the input; the output sells for $18 per kg. What is the effect on profit of processing H further?",
+      options: ["$25,000 increase", "$10,000 increase", "$7,000 increase", "$57,000 increase"],
+      answer: 2,
+      wrong: { 0: "This ignores the 20% loss, as if all 5,000 kg were sold at $18.", 1: "This charges the $3 cost only on the 4,000 kg of output instead of the 5,000 kg input.", 3: "This leaves out the $50,000 revenue given up by not selling at split-off." },
+      why: "Output 5,000 × 80% = 4,000 kg × $18 = $72,000. Less split-off revenue $50,000 and further costs 5,000 × $3 = $15,000: a $7,000 increase.",
+      rev: []
+    },
+    {
+      id: "c3f-15", o: "c3f", type: "mc", marks: 2, diff: 2,
+      stem: "Why are joint costs left out when deciding whether to process a joint product further?",
+      options: ["They are incurred whichever option is chosen", "They are fixed costs", "They cannot be apportioned accurately", "They are smaller than further processing costs"],
+      answer: 0,
+      wrong: { 1: "Being fixed is not the reason: a fixed cost incurred only if processed is relevant.", 2: "Even a precise share would still be paid either way, so accuracy is not the point.", 3: "Their size does not matter; they are ignored because they do not change." },
+      why: "Relevant costs are future costs that change with the decision. The joint process costs the same whether the product is sold at split-off or processed further.",
+      rev: []
+    },
+
+    // c3g: service organisations and service costing
+    {
+      id: "c3g-01", o: "c3g", type: "match", marks: 2, diff: 1,
+      stem: "Match each example to the characteristic of services it shows.",
+      rows: ["A hotel room left empty tonight cannot be sold tomorrow", "A haircut is given and received at the same time", "No two consultations with a doctor are quite the same", "A client cannot hold or inspect the advice of a lawyer"],
+      cols: ["Intangibility", "Simultaneity", "Perishability", "Heterogeneity"],
+      answer: [2, 1, 3, 0],
+      why: "An empty room is lost capacity (perishability). Made and used together is simultaneity. Varying each time is heterogeneity. Having no physical form is intangibility.",
+      rev: []
+    },
+    {
+      id: "c3g-02", o: "c3g", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following organisations is LEAST likely to use service costing for its main output?",
+      options: ["A hospital", "A bus operator", "A car manufacturer", "A hotel chain"],
+      answer: 2,
+      wrong: { 0: "A hospital provides care, a service, and may cost it per patient-day.", 1: "A bus operator provides transport, a service, and may cost it per passenger-km.", 3: "A hotel chain provides accommodation, a service, and may cost it per room-night." },
+      why: "A car manufacturer makes physical goods, so its main output is costed with job, batch or process methods. It might still use service costing for internal services.",
+      rev: []
+    },
+    {
+      id: "c3g-03", o: "c3g", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are internal services that a manufacturer could cost using service costing?",
+      options: ["Its staff canteen", "Its car assembly line", "A printing job for an outside customer", "Its IT help desk for other departments", "A batch of 500 chairs"],
+      answer: [0, 3],
+      wrong: { 1: "An assembly line makes goods, not an internal service.", 2: "A job done to an outside customer's order is costed by job costing.", 4: "A batch of identical goods is costed by batch costing." },
+      why: "A canteen and an IT help desk serve other parts of the organisation, so service costing can find their cost per unit and charge it to users.",
+      rev: []
+    },
+    {
+      id: "c3g-04", o: "c3g", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following describes the perishability of services?",
+      options: ["A service varies each time it is provided", "Unused capacity cannot be stored for later use", "A service has no physical form", "A service is made and used at the same time"],
+      answer: 1,
+      wrong: { 0: "Varying each time is heterogeneity.", 2: "Having no physical form is intangibility.", 3: "Being made and used together is simultaneity." },
+      why: "Perishability means a service cannot be stored: capacity not used when it is available, such as an empty seat, is lost.",
+      rev: []
+    },
+    {
+      id: "c3g-05", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is typical of the costs of a service organisation?",
+      options: ["Direct materials are usually the largest cost", "Costs are easily traced to physical units of output", "Closing inventory of finished output is usually large", "Staff costs and fixed overheads make up most of the cost"],
+      answer: 3,
+      wrong: { 0: "Services use little material; staff are usually the largest cost.", 1: "Output is intangible, so costs are mostly indirect and hard to trace.", 2: "Services cannot be stored, so there is little or no inventory of output." },
+      why: "Services depend on people and facilities, so staff costs and fixed, largely indirect overheads dominate, while materials are small.",
+      rev: []
+    },
+    {
+      id: "c3g-06", o: "c3g", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about service costing true or false?",
+      rows: ["Services can usually be stored to meet peaks in demand", "Service costing can be used inside a manufacturing company", "A service organisation has no need for a cost unit", "Heterogeneity makes it harder to set standard costs for a service"],
+      cols: ["True", "False"],
+      answer: [1, 0, 1, 0],
+      why: "Services are perishable, so they cannot be stored. Manufacturers use service costing for internal services. Every service needs a cost unit to measure cost per unit. Varying delivery makes standards harder to set.",
+      rev: []
+    },
+    {
+      id: "c3g-07", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) Because of simultaneity, a service usually cannot be checked for quality before the customer receives it. (2) Because of intangibility, a service cannot be given a price. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is false: services are priced all the time; intangibility only means they have no physical form. Statement 1 is true.", 2: "Statement 2 is false: intangible services such as advice and transport are priced.", 3: "Statement 1 is true: a service made as it is used cannot be inspected first." },
+      why: "Simultaneity means the service is produced as it is consumed, so there is no chance to inspect it first. Intangibility does not stop a service being priced.",
+      rev: []
+    },
+    {
+      id: "c3g-08", o: "c3g", type: "mc", marks: 2, diff: 1,
+      stem: "Priya runs a firm of accountants. She notices that the same kind of tax return takes one junior four hours and another seven, and clients' returns differ in how complex they are. Which characteristic of services does this show?",
+      options: ["Perishability", "Intangibility", "Heterogeneity", "Simultaneity"],
+      answer: 2,
+      wrong: { 0: "Perishability is about services that cannot be stored, not about variation.", 1: "Intangibility is about having no physical form.", 3: "Simultaneity is about being made and used at the same time." },
+      why: "Heterogeneity means a service varies each time it is delivered, depending on who provides it and for whom, which makes standard times hard to set.",
+      rev: []
+    },
+    {
+      id: "c3g-09", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Why might a company work out the cost of its internal maintenance department?",
+      options: ["To charge user departments and compare with buying the service outside", "To value its closing inventory of maintenance services", "To set the price of maintenance sold to outside customers", "To value the machines it maintains in its statement of financial position"],
+      answer: 0,
+      wrong: { 1: "Services cannot be stored, so there is no inventory of maintenance.", 2: "An internal department serves the company itself, not outside customers.", 3: "Machines are valued at cost less depreciation, not by the maintenance department's cost." },
+      why: "Costing internal services lets an organisation charge users for what they use, control cost and compare with the price of buying the service from outside.",
+      rev: []
+    },
+    {
+      id: "c3g-10", o: "c3g", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are characteristics of services?",
+      options: ["Homogeneity", "Intangibility", "Storability", "Perishability", "Uniform quality"],
+      answer: [1, 3],
+      wrong: { 0: "Services are heterogeneous: each delivery varies.", 2: "Services cannot be stored; that is perishability.", 4: "Services vary from one delivery to the next, so quality is not uniform." },
+      why: "Services have no physical form (intangibility) and cannot be stored (perishability); they are also simultaneous and heterogeneous.",
+      rev: []
+    },
+    {
+      id: "c3g-11", o: "c3g", type: "match", marks: 2, diff: 2,
+      stem: "Match each organisation's main activity to the costing method that fits it best.",
+      rows: ["Decorators painting a client's house to the client's order", "A refinery producing petrol continuously", "A railway company carrying passengers", "A bakery producing 2,000 loaves of one kind in a run"],
+      cols: ["Job", "Batch", "Process", "Service"],
+      answer: [0, 2, 3, 1],
+      why: "Work to one customer's order is a job. Continuous output through stages is process costing. Carrying passengers is a service. A run of identical items is a batch.",
+      rev: []
+    },
+    {
+      id: "c3g-12", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "The Lyric Theatre has 400 seats. At Tuesday's show 150 were empty. What does this mean for its costing?",
+      options: ["The empty seats are carried forward as inventory at cost", "The cost of the empty seats is charged to next week's shows", "Empty seats have no effect on the cost per seat sold", "Cost per seat sold is higher than cost per seat available"],
+      answer: 3,
+      wrong: { 0: "Services are perishable: an empty seat cannot be kept as inventory.", 1: "Capacity not used tonight is lost; its cost belongs to tonight's show.", 2: "The show's mostly fixed costs fall on fewer seats sold, so cost per seat sold rises." },
+      why: "Because services are perishable, the cost of unused capacity cannot be stored and falls on the seats actually sold, so cost per seat sold exceeds cost per seat available.",
+      rev: []
+    },
+    {
+      id: "c3g-13", o: "c3g", type: "mc", marks: 2, diff: 1,
+      stem: "Which term describes a service being produced and consumed at the same moment?",
+      options: ["Heterogeneity", "Simultaneity", "Perishability", "Intangibility"],
+      answer: 1,
+      wrong: { 0: "Heterogeneity means each delivery varies.", 2: "Perishability means the service cannot be stored.", 3: "Intangibility means it has no physical form." },
+      why: "Simultaneity, also called inseparability, means a service is produced and consumed at the same time, so the customer is usually present as it is made.",
+      rev: []
+    },
+    {
+      id: "c3g-14", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Why do service organisations usually hold little or no inventory of their output?",
+      options: ["Services are consumed as they are produced", "Services cost less to make than goods", "Accounting standards forbid valuing services", "Services are always paid for in advance"],
+      answer: 0,
+      wrong: { 1: "Cost has nothing to do with whether output can be stored.", 2: "No rule forbids it; there is simply nothing to store.", 3: "Many services are paid for after delivery, and payment timing does not decide inventory." },
+      why: "A service is produced as it is consumed and cannot be stored, so there is no finished output to hold in inventory.",
+      rev: []
+    },
+    {
+      id: "c3g-15", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Leona manages a hospital's laundry, which washes bed linen for every ward. Which statement about costing the laundry is correct?",
+      options: ["Service costing does not apply, as the laundry has no outside customers", "Laundry costs are direct materials of the wards", "It is an internal service whose cost per kg washed can be charged to wards", "Its costs cannot be measured, as its output is intangible"],
+      answer: 2,
+      wrong: { 0: "Service costing applies to internal services as well as to those sold outside.", 1: "Washing linen is a service to the wards, not material used in them.", 3: "Intangible output can still be measured by a suitable cost unit, such as kg washed." },
+      why: "The laundry provides a service to other departments. Its total cost divided by a measure such as kg washed gives a rate to charge each ward for what it uses.",
+      rev: []
+    },
+
+    // c3h: unit cost measures and service cost analysis
+    {
+      id: "c3h-01", o: "c3h", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are composite cost units?",
+      options: ["Cost per meal served", "Cost per tonne-km", "Cost per student enrolled", "Cost per patient-day", "Cost per call handled"],
+      answer: [1, 3],
+      wrong: { 0: "A meal is a single measure, not two multiplied.", 2: "A student is a single measure.", 4: "A call is a single measure." },
+      why: "A composite cost unit combines two measures: tonnes and kilometres, or patients and days. The others count one thing only.",
+      rev: []
+    },
+    {
+      id: "c3h-02", o: "c3h", type: "match", marks: 2, diff: 1,
+      stem: "Match each organisation to the cost unit that suits it best.",
+      rows: ["A haulage firm", "A hotel", "A hospital ward", "A bus company"],
+      cols: ["Occupied room-night", "Passenger-km", "Tonne-km", "Patient-day"],
+      answer: [2, 0, 3, 1],
+      why: "Haulage cost depends on weight and distance (tonne-km), hotel cost on rooms filled each night, ward cost on patients and days of care, and bus cost on passengers and distance.",
+      rev: []
+    },
+    {
+      id: "c3h-03", o: "c3h", type: "num", marks: 2, diff: 1,
+      stem: "Corby Haulage's van made four journeys last week. How many tonne-km did it carry in the week?",
+      table: { caption: "Journeys last week", head: ["Journey", "Load (tonnes)", "Distance (km)"], rows: [["1", "4", "150"], ["2", "6", "80"], ["3", "2.5", "240"], ["4", "5", "90"]] },
+      answer: { value: 2130, dp: 0, unit: "tonne-km" },
+      steps: ["Journey 1: 4 × 150 = 600.", "Journey 2: 6 × 80 = 480.", "Journey 3: 2.5 × 240 = 600.", "Journey 4: 5 × 90 = 450.", "Total: 600 + 480 + 600 + 450 = 2,130 tonne-km."],
+      why: "Tonne-km are worked out journey by journey, load × distance, then added.",
+      rev: []
+    },
+    {
+      id: "c3h-04", o: "c3h", type: "mc", marks: 2, diff: 2,
+      stem: "Laxey Freight's lorry cost $4,040 to run in a week in which it made the journeys below. What was its cost per tonne-km?",
+      table: { caption: "Journeys in the week", head: ["Journey", "Load (tonnes)", "Distance (km)"], rows: [["1", "10", "50"], ["2", "4", "200"], ["3", "6", "120"]] },
+      options: ["$0.55", "$2.00", "$10.92", "$202.00"],
+      answer: 1,
+      wrong: { 0: "This multiplies total tonnes (20) by total km (370), giving 7,400 tonne-km.", 2: "This is cost per km (4,040 ÷ 370), ignoring the loads.", 3: "This is cost per tonne (4,040 ÷ 20), ignoring the distances." },
+      why: "Tonne-km: 500 + 800 + 720 = 2,020. Cost per tonne-km: 4,040 ÷ 2,020 = $2.00.",
+      rev: []
+    },
+    {
+      id: "c3h-05", o: "c3h", type: "num", marks: 2, diff: 2,
+      stem: "The Quay Hotel has 80 rooms and was open for all 30 nights of June, with an occupancy rate of 75%. Its costs for June were $54,000. What was the cost per occupied room-night, in $ to two decimal places?",
+      answer: { value: 30, dp: 2, unit: "$" },
+      steps: ["Room-nights available: 80 × 30 = 2,400.", "Occupied room-nights: 2,400 × 75% = 1,800.", "Cost per occupied room-night: 54,000 ÷ 1,800 = $30.00."],
+      why: "The cost unit counts rooms actually occupied, so available room-nights are reduced by the occupancy rate before dividing total cost.",
+      rev: []
+    },
+    {
+      id: "c3h-06", o: "c3h", type: "mc", marks: 2, diff: 2,
+      stem: "A bus seating 50 runs a 30 km route 8 times a day, 6 days a week, with an average of 40 passengers a trip. Its weekly cost is $8,640. What is the cost per passenger-km?",
+      options: ["$0.12", "$4.50", "$6.00", "$0.15"],
+      answer: 3,
+      wrong: { 0: "This uses the 50 seats instead of the 40 passengers carried.", 1: "This is cost per passenger journey (8,640 ÷ 1,920), ignoring distance.", 2: "This is cost per bus-km (8,640 ÷ 1,440), ignoring passengers." },
+      why: "Passenger-km: 8 × 6 = 48 trips × 40 passengers × 30 km = 57,600. Cost per passenger-km: 8,640 ÷ 57,600 = $0.15.",
+      rev: []
+    },
+    {
+      id: "c3h-07", o: "c3h", type: "mc", marks: 2, diff: 1,
+      stem: "Why might cost per tonne-km be more useful to a haulier than cost per tonne carried?",
+      options: ["It is easier to count than tonnes", "It ignores the fuel used", "It leaves out fixed costs", "Its cost depends on both weight and distance"],
+      answer: 3,
+      wrong: { 0: "Tonne-km need both loads and distances, so they take more work to count.", 1: "Fuel is part of the total cost divided by tonne-km.", 2: "Cost per tonne-km uses total cost, fixed costs included." },
+      why: "A cost unit should reflect what drives cost. A haulier's costs rise with both the weight carried and the distance travelled, so a composite unit captures both.",
+      rev: []
+    },
+    {
+      id: "c3h-08", o: "c3h", type: "num", marks: 2, diff: 2,
+      stem: "Ward 4 at Elmbank Hospital has 30 beds, which were 90% occupied over a 30-day month. What was the ward's cost per patient-day for the month, in $ to two decimal places?",
+      table: { caption: "Ward 4 costs for the month", head: ["Cost", "$"], rows: [["Nursing staff", "62,000"], ["Drugs and dressings", "11,500"], ["Catering", "8,900"], ["Share of hospital overheads", "14,800"]] },
+      answer: { value: 120, dp: 2, unit: "$" },
+      steps: ["Total cost: 62,000 + 11,500 + 8,900 + 14,800 = $97,200.", "Patient-days: 30 beds × 30 days × 90% = 810.", "Cost per patient-day: 97,200 ÷ 810 = $120.00."],
+      why: "Add every cost for the period, then divide by the patient-days actually provided: beds × days × occupancy.",
+      rev: []
+    },
+    {
+      id: "c3h-09", o: "c3h", type: "mc", marks: 2, diff: 3,
+      stem: "Last month a staff canteen served 12,000 meals. Its costs were food $18,000 (which varies with meals), staff $12,000 and other costs $6,000, both fixed. What will the cost per meal be next month if 15,000 meals are served and cost behaviour is unchanged?",
+      options: ["$2.70", "$3.00", "$2.40", "$1.50"],
+      answer: 0,
+      wrong: { 1: "This treats all costs as variable, so the cost per meal stays at 36,000 ÷ 12,000.", 2: "This treats all costs as fixed: 36,000 ÷ 15,000.", 3: "This is the food cost per meal only, leaving out the fixed costs." },
+      why: "Food is $1.50 a meal: 15,000 × 1.50 = $22,500. Fixed costs stay $18,000. Total $40,500 ÷ 15,000 = $2.70 per meal.",
+      rev: []
+    },
+    {
+      id: "c3h-10", o: "c3h", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about service cost units true or false?",
+      rows: ["Total tonne-km equal total tonnes carried × total km travelled", "A composite cost unit combines two measures of activity", "If most costs are fixed, cost per occupied bed-night falls as occupancy rises", "A service can only ever have one suitable cost unit"],
+      cols: ["True", "False"],
+      answer: [1, 0, 0, 1],
+      why: "Tonne-km are found journey by journey, not from totals. Composite units multiply two measures. Fixed costs spread over more occupied nights lower the unit cost. Several units may suit a service; choose the one that fits what drives cost.",
+      rev: []
+    },
+    {
+      id: "c3h-11", o: "c3h", type: "num", marks: 2, diff: 2,
+      stem: "Speedwell Deliveries runs one van that travels 60,000 km a year. What is its cost per km, in $ to two decimal places?",
+      table: { caption: "Annual costs of the van", head: ["Cost", "Amount"], rows: [["Driver's wages", "$36,000 a year"], ["Depreciation", "$9,000 a year"], ["Insurance", "$3,000 a year"], ["Fuel", "$0.25 per km"], ["Maintenance", "$0.10 per km"]] },
+      answer: { value: 1.15, dp: 2, unit: "$" },
+      steps: ["Fixed costs: 36,000 + 9,000 + 3,000 = $48,000.", "Variable costs: 60,000 × (0.25 + 0.10) = $21,000.", "Total cost: 48,000 + 21,000 = $69,000.", "Cost per km: 69,000 ÷ 60,000 = $1.15."],
+      why: "Cost per unit is total cost for the period, fixed and variable together, divided by the units provided in it.",
+      rev: []
+    },
+    {
+      id: "c3h-12", o: "c3h", type: "mc", marks: 2, diff: 1,
+      stem: "Which cost unit best suits a staff canteen?",
+      options: ["Cost per kg of food bought", "Cost per canteen employee", "Cost per meal served", "Cost per square metre of floor space"],
+      answer: 2,
+      wrong: { 0: "Food bought is an input, not the service provided, and ignores staff costs.", 1: "The number of canteen staff measures an input, not the output.", 3: "Floor space measures the size of the canteen, not what it provides." },
+      why: "A cost unit should measure the service provided and what drives its cost. A canteen provides meals, so cost per meal served fits best.",
+      rev: []
+    },
+    {
+      id: "c3h-13", o: "c3h", type: "num", marks: 2, diff: 2,
+      stem: "Ostler Coaches made three journeys on Saturday at a total cost of $3,712. What was the cost per passenger-km, in $ to two decimal places?",
+      table: { caption: "Saturday's journeys", head: ["Journey", "Passengers", "Distance (km)"], rows: [["1", "45", "120"], ["2", "30", "300"], ["3", "52", "80"]] },
+      answer: { value: 0.2, dp: 2, unit: "$" },
+      steps: ["Journey 1: 45 × 120 = 5,400.", "Journey 2: 30 × 300 = 9,000.", "Journey 3: 52 × 80 = 4,160.", "Total: 18,560 passenger-km.", "Cost per passenger-km: 3,712 ÷ 18,560 = $0.20."],
+      why: "Passenger-km are found journey by journey, passengers × distance, then added, and total cost is divided by the total.",
+      rev: []
+    },
+    {
+      id: "c3h-14", o: "c3h", type: "mc", marks: 2, diff: 3,
+      stem: "The Larch Inn has 50 rooms, is open 30 nights a month and has fixed costs of $45,000 a month; it has no variable costs. If occupancy rises from 60% to 75%, by how much does the cost per occupied room-night fall?",
+      options: ["$40.00", "$7.50", "$0.00", "$10.00"],
+      answer: 3,
+      wrong: { 0: "$40.00 is the new cost per occupied room-night, not the fall.", 1: "This takes 15% of the old cost of $50, as if cost fell in proportion to the rise in occupancy.", 2: "This divides by rooms available (1,500), which does not change with occupancy." },
+      why: "At 60%: 1,500 × 60% = 900 room-nights, 45,000 ÷ 900 = $50. At 75%: 1,125, 45,000 ÷ 1,125 = $40. The fall is $10.00.",
+      rev: []
+    },
+    {
+      id: "c3h-15", o: "c3h", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements. (1) Cost per patient-day ignores how much care each patient needs, so comparing wards on it needs care. (2) A service's cost per unit is its total cost for the period divided by the cost units provided in the period. Which statements are true?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also true: it is the basic calculation of service cost per unit.", 1: "Statement 1 is also true: a patient-day in intensive care uses far more than one on a general ward.", 3: "Both statements are true." },
+      why: "Cost per unit is total cost ÷ units provided, but units such as patient-days hide differences in the work each needs, so comparisons must be of like with like.",
       rev: []
     }
   ],
