@@ -104,9 +104,12 @@
       const SH = {
         down: 'M60 40 C 120 90, 190 140, 280 165', up: 'M60 165 C 140 140, 210 90, 280 40', flat: 'M50 100 L 285 100',
         steepdown: 'M140 25 C 150 80, 160 130, 175 175', flatdown: 'M55 95 C 120 110, 200 125, 285 135',
-        u: 'M60 50 C 110 160, 210 160, 280 50', mc: 'M60 120 C 100 175, 140 150, 170 132 S 240 40, 262 22', mrdown: 'M60 40 C 100 90, 140 140, 190 178'
+        u: 'M60 50 C 110 160, 210 160, 280 50', mc: 'M60 120 C 100 175, 140 150, 170 132 S 240 40, 262 22', mrdown: 'M60 40 C 100 90, 140 140, 190 178',
+        // (how a cost behaves as activity rises: fixed, variable from nothing, semi-variable from a fixed part, stepped)
+        fixed: 'M40 112 L 285 112', variable: 'M40 180 L 280 40', semi: 'M40 132 L 280 52', stepped: 'M40 152 L 102 152 L 102 120 L 164 120 L 164 88 L 226 88 L 226 56 L 285 56'
       };
-      const END = { down: [280, 165], up: [280, 40], flat: [285, 100], steepdown: [175, 175], flatdown: [285, 135], u: [280, 50], mc: [262, 22], mrdown: [190, 178] };
+      const END = { down: [280, 165], up: [280, 40], flat: [285, 100], steepdown: [175, 175], flatdown: [285, 135], u: [280, 50], mc: [262, 22], mrdown: [190, 178],
+        fixed: [285, 112], variable: [280, 40], semi: [280, 52], stepped: [285, 56] };
       const COL = ['var(--c)', '#c2410c', '#7c3aed', '#1f8a5b'];
       return `<figure class="vis-curve"><svg viewBox="0 0 300 210" role="img" aria-label="${esc(v.title)}">
         <path d="M40 15 L40 180 L292 180" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -115,6 +118,12 @@
           return `<path d="${SH[l.shape]}" fill="none" stroke="${COL[i % 4]}" stroke-width="3" stroke-linecap="round"/>
           <text x="${lx}" y="${ly}" text-anchor="end" fill="${COL[i % 4]}" class="vv-label">${esc(l.label)}</text>`; }).join('')}
       </svg>${v.note ? `<figcaption>${rich(v.note)}</figcaption>` : ''}</figure>`;
+    },
+    // A chart drawn from data (acca/shared/engine.js chartSvg), e.g. a scatter graph or a time series: its own kind
+    // (line, scatter, bar) is in type
+    chart(v) {
+      const E = window.AccaEngine;
+      return `<div class="vis-curve">${E && E.chartSvg ? E.chartSvg(Object.assign({}, v, { kind: v.type, title: '' })) : ''}${v.note ? `<p class="vis-note">${rich(v.note)}</p>` : ''}</div>`;
     }
   };
   const visualHtml = v => (v && VIS[v.kind] ? `<p class="lc-kicker">${icon('search', 'ic sm')} Picture it</p><h2 class="lc-title">${esc(v.title)}</h2>${VIS[v.kind](v)}` : '');

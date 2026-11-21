@@ -1,10 +1,16 @@
-# ACCA BT content format
+# ACCA content format
 
-One file per part: `acca/bt/data/<part>.js` (e.g. `a1.js`), one statement:
+Every paper has a folder `acca/<paper>/` (`bt`, `ma`) with the same pages (level page, `study/`, `mock/`, shells that
+load acca/shared/) and `data/`. One file per part: `acca/<paper>/data/<part>.js` (e.g. `acca/bt/data/a1.js`), one
+statement:
 
 ```js
 (window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).a1 = { lessons: { ... }, questions: [ ... ], mtq: [ ... ] };
+(window.ACCA_MA_DATA = window.ACCA_MA_DATA || {}).a1 = { ... };
 ```
+
+`node acca/tools/check_paper.js` checks every paper (`--paper ma` one; `--lock` writes the paper's lock file). The rules
+below are BT's unless a paper's own section (MA: at the end) says otherwise.
 
 The structure (areas, parts, outcome ids and texts) is in `outcomes.js`; a part file holds only what teaches and
 tests its outcomes. All text is original: never copy or closely paraphrase ACCA questions, study texts or study
@@ -34,6 +40,12 @@ start `[]`; reviewers add `'solve'` and `'fact'`; the app only uses items with b
 | `match` | `rows` (2-5 strings), `cols` (2-4 strings), `answer` (a col index per row), `wrong` optional | every row has one key |
 | `num` | `answer` `{ value, dp, unit }` (dp: decimal places to round to; unit shown after the box, e.g. '%', '$') , `steps` (the working, in order) | value is the exact rounded answer |
 
+Any question (and a multi-task question's scenario) may carry `table: { caption, head: [labels], rows: [[cells]] }`
+(1-6 columns, 1-14 rows; the first cell of a row is its label; numbers as numbers or as strings such as '$12,500' or
+'(3,000)') and `chart: { kind: 'line' | 'scatter' | 'bar', title, x, y, series: [{ label, points: [[x, y], ...] }] }`
+(1-4 series of 2-24 points; a bar chart's x is a label). The page draws them between the case and the ask of a long
+stem, under a short one.
+
 Writing: company and people names are made up; no "all of the above" / "none of the above"; options about the same
 length (the key must not be the longest by habit); British English, as the exam.
 
@@ -47,7 +59,7 @@ items are `mc`; drag and drop is `match`; hot spot is `mr` or `mc`.
 
 ## The exam's shapes and styles (from ACCA's BT specimen exam and examiner's reports, read 2026-11-19)
 
-`check_bt.js` enforces the shapes; the style mix is checked per part as warnings.
+`check_paper.js` enforces the shapes; the style mix is checked per part as warnings.
 
 | Section A | 1 mark | 2 marks |
 |---|---|---|
@@ -94,8 +106,37 @@ cards), the worked example (one step per tap), watch out, and a quick check. Fie
   - `curve`: `{ kind, title, x, y, lines: [{ label, shape }] (1-4), note }`, shape one of `down` (demand), `up`
     (supply), `flat` (perfect competition AR = MR), `steepdown` (inelastic demand), `flatdown` (elastic demand),
     `u` (an average cost curve), `mc` (marginal cost: falls then rises steeply through the lowest point of `u`),
-    `mrdown` (marginal revenue below demand, monopoly).
+    `mrdown` (marginal revenue below demand, monopoly), and for cost behaviour `fixed`, `variable` (from nothing),
+    `semi` (semi-variable: from a fixed part) and `stepped` (stepped fixed).
+  - `chart`: a chart drawn from data, as with questions, its kind in `type`: `{ kind: 'chart', type: 'line' | 'scatter' |
+    'bar', title, x, y, series, note }`.
 - `terms`, `example` as before.
 - `traps`: each `{ wrong, right }`: the wrong idea in a few words, then what is right.
 - `check` (required): `{ q, options: [3], answer, why }`: one easy question on the outcome, never one of its bank
   questions.
+
+## MA (Management Accounting)
+
+The exam (ACCA's MA study guide, 2025-26, unchanged for 2026-27; read 2026-11-21, UTC): 120 minutes, pass mark 50%.
+Section A: 35 objective test questions of 2 marks. Section B: 3 multi-task questions of 10 marks, one each on budgeting
+(D), standard costing (E) and performance measurement (F); a budgeting one may use forecasting (B2), and any may use
+spreadsheets (B4). The exam gives a formulae sheet and present value, annuity and normal distribution tables (the
+app's own copy: acca/shared/formulae.js, the button in the bar of the MA pages); candidates bring a calculator.
+
+What differs from BT (`check_paper.js` enforces the first three):
+
+- Every question in `questions[]` is worth 2 marks. Shapes: `mc` with 4 options, `mr` TWO of
+  4-5, `match` a grid of 2-4 rows, `num` a number typed in. The shapes are the same in multi-task tasks, whose marks
+  are 1-4 and add up to 10 (most often five tasks of 2 marks).
+- Multi-task questions only in parts of areas D, E and F; the scenario usually gives a table.
+- Numbers may be asked anywhere (no limit per outcome): about half the questions of a calculation outcome are `num`
+  or an `mc` whose options are numbers. The key of a number `mc` is worked out exactly; each wrong option is the
+  answer a common mistake gives (wrong formula, a step left out, fixed and variable mixed up, the wrong period),
+  and `wrong` names that mistake. A `num` gives every step of the working in `steps` and says in its stem what to
+  round to ("to the nearest $", "to two decimal places") and its `dp` matches.
+- Use the exam's terms and layouts: cost card, variance names with (F) and (A) for favourable and adverse (a
+  variance asked as a number is its size; its direction is asked in an `mc` or a grid), statement of profit or loss.
+  Money in $ (the exam's currency); figures round enough to work with a calculator in under 2.4 minutes a question.
+- Data a question needs goes in `table` (not a long list in the stem); a graph to read goes in `chart`.
+- Lessons: an `example` (a worked calculation, one step per line) for every calculation outcome; `visual` a `chart`
+  or a cost-behaviour `curve` where a graph helps.

@@ -198,3 +198,4 @@
 
 /* (the page around the deck never pans sideways either) */
 body.fit .page:has(.deck) { overflow-x: clip; touch-action: pan-y; }
+.vis-note { margin: 0; font-size: 13px; line-height: 1.45; color: var(--text-2); }

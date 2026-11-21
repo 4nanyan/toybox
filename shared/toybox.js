@@ -508,6 +508,18 @@
           ['f1', 'F1', 3, 'Fundamental principles'], ['f2', 'F2', 3, 'Regulators and professional bodies'], ['f3', 'F3', 1, 'Corporate codes of ethics'], ['f4', 'F4', 2, 'Ethical conflicts and dilemmas']
         ];
   const ACCA_BT_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'a7', 'a8', 'a9', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'e1', 'e2', 'e3', 'e4', 'e5', 'f1', 'f2', 'f3', 'f4'];
+  // ACCA MA, the same way (acca/ma/data/outcomes.js)
+  const ACCA_MA_PARTS = [
+          ['a1', 'A1', 4, 'Accounting for management'], ['a2', 'A2', 3, 'Sources of data'], ['a3', 'A3', 5, 'Cost classification'], ['a4', 'A4', 2, 'Presenting information'],
+          ['b1', 'B1', 1, 'Sampling methods'], ['b2', 'B2', 9, 'Analytical techniques in budgeting and forecasting'], ['b3', 'B3', 6, 'Summarising and analysing data'], ['b4', 'B4', 1, 'Spreadsheets'],
+          ['c1a', 'C1(a)', 8, 'Accounting for materials'], ['c1b', 'C1(b)', 5, 'Accounting for labour'], ['c1c', 'C1(c)', 6, 'Accounting for overheads'], ['c2', 'C2', 4, 'Absorption and marginal costing'],
+          ['c3', 'C3', 8, 'Cost accounting methods'], ['c4', 'C4', 1, 'Alternative cost accounting principles'],
+          ['d1', 'D1', 2, 'Nature and purpose of budgeting'], ['d2', 'D2', 6, 'Budget preparation'], ['d3', 'D3', 2, 'Flexible budgets'], ['d4', 'D4', 7, 'Asset budgeting and investment appraisal'],
+          ['d5', 'D5', 4, 'Budgetary control and reporting'], ['d6', 'D6', 3, 'Behavioural aspects of budgeting'],
+          ['e1', 'E1', 2, 'Standard costing system'], ['e2', 'E2', 8, 'Variance calculations and analysis'], ['e3', 'E3', 2, 'Reconciling budgeted and actual profit'],
+          ['f1', 'F1', 2, 'Performance measurement: overview'], ['f2', 'F2', 9, 'Performance measurement: application'], ['f3', 'F3', 2, 'Cost reduction and value enhancement'], ['f4', 'F4', 5, 'Monitoring performance and reporting']
+        ];
+  const ACCA_MA_LIVE = [];
   const COURSES = [
     {
       id: 'japanese',
@@ -853,7 +865,7 @@
     },
     // ACCA exam prep (owner, 2026-11-19 and 11-20): the one course that is not a language. Its content is English
     // only (the exams are in English); the labels here follow the UI languages. Parts are the syllabus' subject areas
-    // in code order, each with as many items as live outcomes (acca/bt/data/outcomes.js; acca/tools/check_bt.js
+    // in code order, each with as many items as live outcomes (acca/<paper>/data/outcomes.js; acca/tools/check_paper.js
     // fails if they differ); a part without content yet links to the paper's page. Its review runs in the app itself
     // (reviewHref): its questions are of kinds review/ does not ask
     {
@@ -862,7 +874,7 @@
       glyphClass: 'glyph-latin glyph-acca',
       color: '#2f5d9b',
       noArcade: true,
-      reviewHref: 'acca/bt/study/?mode=review',
+      reviewHref: 'acca/review/?all=1',
       name: { en: 'ACCA', fr: 'ACCA', 'zh-Hans': 'ACCA', ja: 'ACCA', ko: 'ACCA', de: 'ACCA' },
       goal: { en: 'Pass the ACCA exams, one paper at a time', fr: 'Réussir les examens ACCA, une épreuve après l’autre', 'zh-Hans': '一科一科，通过 ACCA 考试', ja: 'ACCA の試験に一科目ずつ合格する', ko: 'ACCA 시험을 한 과목씩 합격하기', de: 'Die ACCA-Prüfungen bestehen, Fach für Fach' },
       steps: [
@@ -872,6 +884,13 @@
             href: `acca/bt/study/?set=${id}`, soon: !ACCA_BT_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Business and Technology (BT)', fr: 'Business and Technology (BT)', 'zh-Hans': 'Business and Technology (BT)', ja: 'Business and Technology (BT)', ko: 'Business and Technology (BT)', de: 'Business and Technology (BT)' },
           desc: { en: 'Applied Knowledge · organisations, economics, management, ethics', fr: 'Connaissances appliquées · organisations, économie, management, éthique', 'zh-Hans': '应用知识 · 组织、经济、管理、职业道德', ja: '応用知識 · 組織、経済、マネジメント、職業倫理', ko: '응용 지식 · 조직, 경제, 경영, 직업윤리', de: 'Angewandtes Wissen · Organisationen, Wirtschaft, Management, Ethik' }
+        },
+        {
+          id: 'acca-ma', href: 'acca/ma/', group: 'papers',
+          parts: ACCA_MA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-ma-${id}-v1`,
+            href: `acca/ma/study/?set=${id}`, soon: !ACCA_MA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Management Accounting (MA)', fr: 'Management Accounting (MA)', 'zh-Hans': 'Management Accounting (MA)', ja: 'Management Accounting (MA)', ko: 'Management Accounting (MA)', de: 'Management Accounting (MA)' },
+          desc: { en: 'Applied Knowledge · costing, budgets, variances, performance', fr: 'Connaissances appliquées · coûts, budgets, écarts, performance', 'zh-Hans': '应用知识 · 成本、预算、差异、业绩', ja: '応用知識 · 原価計算、予算、差異、業績', ko: '응용 지식 · 원가, 예산, 차이, 성과', de: 'Angewandtes Wissen · Kosten, Budgets, Abweichungen, Leistung' }
         }
       ]
     }

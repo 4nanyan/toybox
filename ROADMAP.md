@@ -696,6 +696,29 @@ follows at once and "Ready for the exam?", the mock results and the exam's facts
 from 1024 px); the list gets a heading per syllabus area, and an area not in the app yet folds into its heading
 (27 "coming soon" rows became 5 lines; a tap opens one). On a wide screen practice keeps a 720 px column.
 
+**Management Accounting (MA), the second paper (owner, 2026-11-21, UTC).** After BT the owner chose to go on with MA
+(FA after it: its double entry needs new kinds of question). The data comes from ACCA's site: the MA syllabus and
+study guide for September 2025 to August 2026, which ACCA's table of syllabus changes for 2025/26 to 2026/27 keeps
+unchanged (Applied Knowledge exams are on demand, syllabus year September to August); the exam's format from the
+study guide (120 minutes; 35 objective test questions of 2 marks; 3 multi-task questions of 10 marks, one each on
+budgeting, standard costing and performance measurement; pass mark 50%); the formulae sheet and tables the exam
+gives. ACCA publishes no weights per area (as for BT, the mock weights areas by their outcomes). The syllabus is
+taught as 117 outcomes in 27 parts (C1 split along its own headings into materials, labour and overheads).
+- The platform now takes any paper: each paper is a folder (`acca/bt/`, `acca/ma/`) of thin pages naming the paper in
+  `<body data-paper>`; the logic that was written into BT's pages is in acca/shared/panel.js, study.js and mock.js;
+  acca.js loads `ACCA_<PAPER>` and keeps progress and mock history per paper (BT's keys unchanged); the mock takes
+  Section B only from the areas the exam names (`exam.mtqAreas`) and allows a paper with no 1-mark questions;
+  check_bt.js became check_paper.js (every paper; BT's ids.lock, ids-ma.lock). The course's review button goes to
+  acca/review/, which opens the paper with items due (or lists them when more than one has).
+- For calculation papers: questions and multi-task scenarios may carry a table and a chart drawn from data (line,
+  scatter, bar; engine.js `tableHtml`, `chartSvg`); lessons get the same chart and cost-behaviour curves (fixed,
+  variable, semi-variable, stepped). The MA pages have a button for the exam's formulae and tables
+  (acca/shared/formulae.js): the formulae in the app's own notation, every table value worked out in code (present
+  value and annuity 1-20% over 1-15 periods to 3 places, the normal distribution to 4; checked against standard
+  values: 0.621 and 3.791 at 10% over 5 periods, 0.3413 at z = 1).
+- Tested: BT unchanged after the move (smoke test, full mock 100 of 100 with 52 questions, readiness); the MA pages
+  with test data at 390 and 320 px (tables, charts, the formulae sheet, no sideways scroll); the review page.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,

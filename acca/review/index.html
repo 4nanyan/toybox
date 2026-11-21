@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Review · ACCA · Toybox</title>
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="color-scheme" content="only light">
+  <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
+  <link rel="manifest" href="/toybox/manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
+  <link rel="preload" href="../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-21.1">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-20.1">
+  <link rel="stylesheet" href="../shared/acca.css?v=2026-11-21.1">
+</head>
+<body>
+  <header class="bar">
+    <a class="icon-btn" href="../" aria-label="Back to ACCA"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></a>
+    <div class="bar-title"><strong>Review</strong><span>ACCA</span></div>
+  </header>
+  <main class="page" id="page"><p class="muted">Loading…</p></main>
+  <script src="../../shared/review.js?v=2026-11-11.21"></script>
+  <script src="../shared/engine.js?v=2026-11-21.1"></script>
+  <script src="../shared/acca.js?v=2026-11-21.1"></script>
+  <script>
+  (() => {
+    'use strict';
+    // The course's review (shared/toybox.js reviewHref): each paper reviews in its own study page, which knows its
+    // kinds of question. With one paper due it goes straight there; with several it lists them; with none it says so
+    const A = window.Acca, R = window.ToyboxReview, page = document.getElementById('page');
+    const more = new URLSearchParams(location.search).get('more') === '1';
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const rows = A.PAPERS.map(p => ({ p, due: R ? R.todayCount(A.isPaper(p.id), A.GROUP) : 0, all: R ? R.moreCount(A.isPaper(p.id)) : 0 }));
+    const href = (p, m) => `../${p.path}study/?mode=review${m ? '&more=1' : ''}`;
+    const due = rows.filter(r => (more ? r.all : r.due) > 0);
+    if (due.length === 1) { location.replace(href(due[0].p, more)); return; }
+    const chev = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+    const link = (r, m) => `<a class="res-o" href="${esc(href(r.p, m))}"><span><b>${esc(r.p.code)}</b>${esc(r.p.name)} · ${m ? r.all : r.due} due</span>${chev}</a>`;
+    if (due.length) { page.innerHTML = `<h2 class="sec-h">Due today</h2><div class="res-list">${due.map(r => link(r, more)).join('')}</div>`; return; }
+    const ahead = rows.filter(r => r.all > 0);
+    page.innerHTML = `<section class="empty"><span class="empty-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8M9 10h.01M15 10h.01"/></svg></span>
+      <h2>Nothing is due today</h2><p>Each outcome you learn comes back on its day, at growing gaps.</p><div class="btn-row"><a class="btn-solid" href="../">Back to ACCA</a></div></section>
+      ${ahead.length ? `<h2 class="sec-h">Review ahead</h2><div class="res-list">${ahead.map(r => link(r, true)).join('')}</div>` : ''}`;
+  })();
+  </script>
+</body>
+</html>
