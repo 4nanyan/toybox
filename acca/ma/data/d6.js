@@ -96,7 +96,7 @@
           "Bonus before cap = 6% x $550,000 = $33,000.",
           "$33,000 is below the $45,000 cap, so she is paid $33,000.",
           "Cap reached when 6% x excess = $45,000: excess = $750,000, sales = $2,750,000.",
-          "Next year, at $2,900,000 by November she is past $2,750,000, so further sales this year earn nothing: she may push orders into January."
+          "Next year, at $2,900,000 by November she is past $2,750,000, so further sales that year earn nothing: she may push orders into January."
         ],
         answer: "This year's bonus is $33,000; next year the cap gives her a reason to delay sales, a dysfunctional effect the scheme should be designed to avoid."
       },
@@ -160,10 +160,10 @@
         { wrong: "Asking for views is enough to be participative.", right: "If input is then ignored, it is pseudo-participation and breeds resentment." }
       ],
       check: {
-        q: "Bottom-up budgeting is another name for which approach?",
-        options: ["Imposed budgeting", "Participative budgeting", "Incremental budgeting"],
-        answer: 1,
-        why: "In bottom-up (participative) budgeting the managers who will be responsible for a budget draft it themselves."
+        q: "Which approach usually takes less time to prepare?",
+        options: ["Imposed budgeting", "Participative budgeting", "Negotiated budgeting"],
+        answer: 0,
+        why: "Imposed budgets are set by a few senior managers; participative and negotiated ones need many drafts to be combined and discussed."
       }
     }
   },
@@ -176,7 +176,7 @@
       answer: 1,
       wrong: { 0: "A contingency is an openly stated provision for uncertain events, approved by senior managers; slack is hidden padding.", 2: "An adverse variance is actual cost above budget; padding makes favourable variances more likely.", 3: "A flexed allowance is the budget adjusted to the actual level of activity." },
       why: "Budgetary slack is the deliberate padding of a budget, overstating costs or understating revenue, so that the targets are easier to achieve.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-02", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -185,7 +185,7 @@
       answer: 3,
       wrong: { 0: "A target reached anyway gives no stretch, so effort is not raised.", 1: "A certain target is too easy and invites slack.", 2: "An ideal target is usually seen as unreachable, so managers give up." },
       why: "Performance rises as targets get harder only while the manager still accepts them as achievable. A demanding but accepted target gives the most effort; one seen as out of reach is abandoned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-03", o: "d6a", type: "match", marks: 2, diff: 1,
@@ -199,7 +199,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Unreachable targets are abandoned, while easy ones give no stretch. The controllability principle judges managers on what they can influence. Feedback motivates when it is prompt; annual reports come too late to act on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-04", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -214,7 +214,7 @@
       answer: [1, 3],
       wrong: { 0: "Participation is a way to improve motivation, not a harmful behaviour.", 2: "Flexing makes the comparison fairer; it is good practice.", 4: "Prompt reporting is good practice that supports control." },
       why: "Dysfunctional behaviour helps a manager meet a target while harming the organisation. Spending to protect next year's budget wastes money, and cutting maintenance stores up larger costs for later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-05", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -223,7 +223,7 @@
       answer: 1,
       wrong: { 0: "Harder targets raise effort only while they are still seen as achievable.", 2: "An impossible target makes her less likely to act in line with the organisation's aims.", 3: "Targets do affect behaviour; that is why budgets are used to motivate." },
       why: "Once a target is seen as out of reach, managers tend to give up on it, so effort and cost control both fall. The pay rise is also outside her control, so judging her on it is unfair.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-06", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -232,7 +232,7 @@
       answer: 3,
       wrong: { 0: "Slack is padding in a budget, which works against the organisation's interests.", 1: "Responsibility accounting charges costs and revenues to the managers responsible for them.", 2: "Management by exception focuses attention on significant variances." },
       why: "Goal congruence means personal goals and organisational goals point the same way. A budget and reward system should be designed so that a manager who chases the target also helps the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-07", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the expectations budget is the planning figure.", 1: "Statement 1 is also correct: the aspirations budget is the motivating target.", 3: "Both statements describe the two budgets correctly." },
       why: "A budget used to motivate is often set higher than the figure used for planning. Some organisations keep two budgets: an expectations budget for planning and an aspirations budget as a stretch target.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-08", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -250,7 +250,7 @@
       answer: 2,
       wrong: { 0: "His department's use of materials, and so wastage, is within his influence.", 1: "He decides whether to authorise overtime, so it is controllable by him.", 3: "He schedules the repairs, so he influences this cost." },
       why: "The controllability principle holds managers responsible only for what they can control or significantly influence. Head office rent is set elsewhere and merely shared out to his department.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       answer: 0,
       wrong: { 1: "Flexing adjusts for activity and does not reward spending.", 2: "Participation does not by itself link next year's budget to this year's spending.", 3: "Monthly reporting does not penalise an underspend." },
       why: "When next year's budget is set by adding to this year's spending (incremental budgeting), an underspend leads to a cut, so managers spend it or lose it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-10", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -268,7 +268,7 @@
       answer: 2,
       wrong: { 0: "Budgets are still needed to plan, coordinate and control.", 1: "Variances are still needed to show where results differ from plan.", 3: "There is no such rule; budgets should motivate those who must meet them." },
       why: "A budget is only figures until managers and staff act on it. Performance management depends on people wanting to reach the targets, so the system must be designed with motivation in mind.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-11", o: "d6a", type: "match", marks: 2, diff: 1,
@@ -282,7 +282,7 @@
       cols: ["Likely to raise", "Likely to lower"],
       answer: [0, 1, 1, 0],
       why: "Accepted targets and regular feedback motivate. Blame for uncontrollable costs feels unfair, and late reports cannot be acted on, so both lower motivation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-12", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -297,7 +297,7 @@
       answer: [1, 3],
       wrong: { 0: "Slack makes the budget less accurate as a plan.", 2: "Slack hides the true level of efficiency rather than showing it.", 4: "Zero-based budgeting challenges each cost, which makes slack harder to hide." },
       why: "Managers pad budgets when rewards depend on meeting them and to protect themselves against uncertain events. Both make the targets easier to meet at the organisation's expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-13", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: 0,
       wrong: { 1: "Padded cost budgets make favourable variances more likely, not adverse ones.", 2: "Slack makes targets easier, not harder.", 3: "A padded budget can still be flexed; it is just too generous." },
       why: "Slack overstates the resources needed, so money and capacity are allocated to areas that do not need them, inefficiency is hidden and favourable variances mean little.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-14", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 1,
       wrong: { 0: "Cutting servicing helps his figure but harms the organisation, the opposite of goal congruence.", 2: "Participation concerns who sets the budget, not this behaviour.", 3: "Management by exception is a way of reporting variances, not a behaviour by the manager." },
       why: "Short-termism is improving results now at the expense of the future. Skipping servicing lowers this month's cost but risks breakdowns and higher repair costs later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-15", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       cols: ["Too easy", "About right", "Too hard"],
       answer: [2, 0, 1],
       why: "Ideal standards are seen as unreachable and demotivate. Adding a cushion to last year's spending builds in slack. A stretching target the manager accepts gives the most effort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d6b: incentive schemes for managers
@@ -345,7 +345,7 @@
       answer: [0, 2],
       wrong: { 1: "Rewards motivate best when they follow the effort soon; long delays weaken the link.", 3: "Managers must understand a scheme for it to steer their behaviour.", 4: "A target few can reach is seen as out of reach and demotivates." },
       why: "A good scheme rewards what the manager can influence, points towards the organisation's goals, is clear, is paid soon enough to feel linked to effort and is large enough to matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-02", o: "d6b", type: "num", marks: 2, diff: 1,
@@ -357,7 +357,7 @@
         "(8% of the whole profit, $27,200, would ignore the target.)"
       ],
       why: "The bonus rate applies only to profit above the target, so the target is deducted first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-03", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 2,
       wrong: { 0: "5% x $800,000 = $40,000 ignores the $30,000 cap.", 1: "5% x $2,000,000 applies the rate to all sales, not the excess over the target.", 3: "5% x $1,200,000 applies the rate to the target instead of the excess." },
       why: "Excess = $2,000,000 - $1,200,000 = $800,000; 5% x $800,000 = $40,000, which is above the cap, so she is paid $30,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-04", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       answer: 0,
       wrong: { 1: "Sales brought into this year earn nothing extra, as the cap is reached.", 2: "Extra sales this year add nothing to the bonus, so the scheme gives no reason for more effort.", 3: "More sales now add no bonus; the scheme gives no reason to chase them." },
       why: "Once the cap is reached, further sales this year earn no bonus, but the same sales booked next year would count towards next year's bonus. The manager has a reason to delay them, which harms the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-05", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -384,7 +384,7 @@
       answer: 1,
       wrong: { 0: "Getting closer earns nothing if the threshold is still missed.", 2: "Extra sales this year earn no bonus while the threshold is out of reach.", 3: "This is a request about the scheme, not the behaviour the current scheme rewards." },
       why: "With no bonus possible this year, extra costs now cost him nothing, while moving them out of next year makes next year's threshold easier to beat. Delaying income into next year has the same effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-06", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
       answer: 1,
       wrong: { 0: "Share options pay off only later, if the share price has risen.", 2: "The share price also moves with markets and the economy, which the manager cannot control.", 3: "Budgets and targets are still needed for planning and control." },
       why: "Share options become valuable when the share price rises, which is what shareholders want. They encourage managers to take a longer-term view of the company's value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-07", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: individual bonuses can set colleagues against each other.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct." },
       why: "Group schemes reward shared results, which encourages cooperation but lets some ride on others' effort. Individual schemes link reward to personal effort but may discourage helping colleagues.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-08", o: "d6b", type: "match", marks: 2, diff: 1,
@@ -416,7 +416,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Profit bonuses can cause short-termism, and non-financial rewards do motivate. A scheme must be understood to steer behaviour, and company profit depends on many people, so it links weakly to one manager's effort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-09", o: "d6b", type: "num", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
         "Each manager = $10,800 ÷ 4 = $2,700."
       ],
       why: "Work out the pool on the excess over the target first, then share it equally. A group scheme like this pays every manager the same whatever each one contributed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-10", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: 3,
       wrong: { 0: "Labour productivity in the department is within the manager's influence.", 1: "Wastage depends largely on how production is run, which the manager controls.", 2: "Cost per unit against standard reflects the manager's control of production costs." },
       why: "Incentives should be based on what the manager can control. The share price depends on the whole company and on market conditions, so it barely reflects a production manager's own performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-11", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "4% x $180,000 applies the higher rate to the whole excess.", 2: "2% x $180,000 applies the lower rate to the whole excess.", 3: "4% x $480,000 applies the higher rate to the whole profit." },
       why: "Excess = $480,000 - $300,000 = $180,000. First $100,000 at 2% = $2,000; remaining $80,000 at 4% = $3,200. Bonus = $5,200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-12", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
       answer: [2, 4],
       wrong: { 0: "Profit targets do influence behaviour; that is the point of the scheme.", 1: "Profit can still be measured; the risk is that it is manipulated.", 3: "Divisional profit can be linked with the divisional manager, though not perfectly." },
       why: "A one-year profit bonus invites short-termism, such as cutting research or training, and manipulation, such as moving sales or costs between years to suit the bonus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-13", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -470,7 +470,7 @@
       answer: 3,
       wrong: { 0: "An individual scheme rewards each person's own results.", 1: "Piecework pays per unit each worker makes.", 2: "A share option is a right to buy shares, not a departmental bonus." },
       why: "A group (team) scheme rewards shared results, encouraging cooperation, although individuals' contributions are not measured separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-14", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -479,7 +479,7 @@
       answer: 2,
       wrong: { 0: "Her decision suits her bonus but not the company, so her goals and the company's diverge.", 1: "Slack is padding a budget, not rejecting a project.", 3: "Top-down budgeting concerns who sets the budget." },
       why: "The project earns more than the cost of capital, so it would benefit the company, but it would lower her division's ROI and so her bonus. The incentive steers her away from the company's interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-15", o: "d6b", type: "match", marks: 2, diff: 1,
@@ -492,7 +492,7 @@
       cols: ["Short-term financial", "Long-term financial", "Non-financial"],
       answer: [0, 1, 2],
       why: "A cash bonus for this year's budget rewards the short term. Share options pay off later if the share price rises. Recognition and more say in decisions are rewards without money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d6c: participative and imposed budgeting
@@ -503,7 +503,7 @@
       answer: 1,
       wrong: { 0: "A participative budget is drafted by the managers responsible for it.", 2: "A rolling budget is updated period by period; that says nothing about who sets it.", 3: "A flexible budget is adjusted to the level of activity." },
       why: "An imposed (top-down) budget is set at the top and passed down to budget holders, who have little say in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-02", o: "d6c", type: "mr", marks: 2, diff: 1,
@@ -518,7 +518,7 @@
       answer: [1, 3],
       wrong: { 0: "Participation takes longer because many managers draft and negotiate.", 2: "Participation raises the risk of slack, as managers set their own targets.", 4: "Drafts from below need review to make sure they fit the overall strategy." },
       why: "Managers who draft their own budgets use what they know of their areas, so budgets are more realistic, and they are more committed to targets they helped set.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-03", o: "d6c", type: "mr", marks: 2, diff: 1,
@@ -532,7 +532,7 @@
       answer: [0, 3],
       wrong: { 1: "Participation makes use of local knowledge; imposition ignores it.", 2: "Participation usually raises motivation; 'always lowers' is wrong." },
       why: "Drafting, combining and negotiating many budgets takes time, and managers who set their own targets may pad them to make them easier to meet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-04", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 0,
       wrong: { 1: "Where local knowledge matters most, participation makes better use of it.", 2: "Experienced managers who want a say are well suited to participation.", 3: "Commitment is a strength of participation, not imposition." },
       why: "Imposed budgets are quick and keep plans consistent with strategy. They suit new businesses, crises, small firms and managers without the skill to budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-05", o: "d6c", type: "match", marks: 2, diff: 1,
@@ -555,7 +555,7 @@
       cols: ["Participative", "Imposed"],
       answer: [1, 0, 0, 1],
       why: "Imposed budgets come from the top and can cause resentment as managers have no say. Participative budgets are drafted by budget holders, which gives them the chance to build in slack.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-06", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
       answer: 1,
       wrong: { 0: "Input that is ignored is not real participation.", 2: "Nothing is negotiated: the board changes the drafts on its own.", 3: "Zero-based budgeting concerns how costs are justified, not who sets them." },
       why: "Pseudo-participation asks for managers' views and then ignores them. Managers feel misled, and this often demotivates more than an openly imposed budget would.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-07", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: top-down budgets lack local knowledge, so they are not always more accurate.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
       why: "Senior managers see the whole picture but lack detailed local knowledge, so imposed budgets can be unrealistic. Bottom-up budgets begin with the budget holders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-08", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
       answer: 2,
       wrong: { 0: "Local knowledge is what participation draws on.", 1: "Time for discussion is a condition participation needs.", 3: "Explaining changes avoids pseudo-participation and keeps commitment." },
       why: "Participation relies on budget holders who can prepare realistic budgets. Without that skill drafts are poor and need heavy changes from the top.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-09", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "Ownership comes from taking part; imposed budgets give little.", 2: "Imposed budgets make little use of local knowledge.", 3: "Imposition tends to lower morale, not raise it." },
       why: "Senior managers who set the budget can make sure it matches the organisation's strategy and resources, and it is quicker to prepare.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-10", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Participation raises the risk of slack rather than removing it, and senior managers still review and coordinate the drafts. Imposition is quicker, and participation brings levels of management into discussion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-11", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -614,7 +614,7 @@
       answer: 3,
       wrong: { 0: "Speed is not Kestrel's priority; imposition would lose commitment.", 1: "Participation takes more time, not less.", 2: "Imposition may reduce slack but loses the commitment the board wants." },
       why: "Experienced managers in different markets have local knowledge the board lacks, and taking part in setting targets builds the commitment the board is seeking. Senior review can control slack.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-12", o: "d6c", type: "mr", marks: 2, diff: 3,
@@ -629,7 +629,7 @@
       answer: [0, 2],
       wrong: { 1: "Rewarding managers for beating their own budgets gives them a reason to pad them.", 3: "Accepting drafts unreviewed leaves slack unchallenged.", 4: "Blanket cuts teach managers to pad more next time and remove the benefits of participation." },
       why: "Slack is reduced when drafts are tested: senior review against evidence, and justifying each cost from zero, both expose padding while keeping managers involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-13", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -638,7 +638,7 @@
       answer: 2,
       wrong: { 0: "Incremental budgeting adds to last year's figures; it says nothing about who sets the budget.", 1: "Imposed budgeting is top-down.", 3: "A flexible budget adjusts to the actual level of activity." },
       why: "In bottom-up (participative) budgeting, budget holders draft their own budgets, which are then combined and reviewed at the top.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-14", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -647,20 +647,20 @@
       answer: 3,
       wrong: { 0: "Better morale is an advantage of participation.", 1: "Using local knowledge is an advantage of participation.", 2: "Better communication is an advantage of participation." },
       why: "Participation is slower than imposition, because many managers draft budgets that must then be combined, discussed and agreed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-15", o: "d6c", type: "match", marks: 2, diff: 2,
       stem: "Which approach to budgeting suits each organisation best?",
       rows: [
-        "A small firm run by its owner, with two junior staff",
+        "A newly formed business whose managers have never prepared a budget",
         "A large group with experienced managers in different markets",
         "A business facing a sudden cash crisis"
       ],
       cols: ["Participative", "Imposed"],
       answer: [1, 0, 1],
-      why: "An owner who runs a small firm knows it best, and a crisis needs quick decisions from the top: both suit imposition. A large group with experienced managers in varied markets benefits from their local knowledge.",
-      rev: []
+      why: "A new business with managers who lack budgeting skill, and a crisis that needs quick decisions, both suit budgets set from the top. A large group with experienced managers in varied markets benefits from their local knowledge.",
+      rev: ['fact']
     }
   ],
   mtq: [
@@ -680,7 +680,7 @@
           answer: 3,
           wrong: { 0: "$28,000 pays Riverside $16,000, ignoring the $12,000 cap.", 1: "$21,600 deducts $2,400 for Westfield's shortfall, but a missed budget gives no bonus, not a negative one.", 2: "$90,600 is 10% of the total actual profit, not of the excess over budget." },
           why: "Northgate 10% x $72,000 = $7,200; Riverside 10% x $160,000 = $16,000, capped at $12,000; Westfield nil; Harbour 10% x $48,000 = $4,800. Total $24,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-2", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
           answer: 0,
           wrong: { 1: "Extra members now add no bonus once the cap is reached.", 2: "Higher profit this year adds nothing once the cap is reached.", 3: "Renewals brought into this year earn nothing and reduce next year's bonus." },
           why: "With the cap reached, further profit this year earns nothing, but the same income in next year counts towards next year's bonus, so delaying it pays her, at a cost to the business.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-3", type: "mr", marks: 2, diff: 3,
@@ -704,7 +704,7 @@
           answer: [1, 3],
           wrong: { 0: "Extra sales this year earn no bonus, so the scheme gives no reason for them.", 2: "Lower costs this year earn no bonus while the budget is out of reach.", 4: "A higher budget would make next year's bonus harder to earn." },
           why: "With no bonus possible this year, moving costs into this year and income into next year costs her nothing now and makes next year's budget easier to beat.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-4", type: "match", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
           cols: ["Include", "Exclude"],
           answer: [0, 1, 0, 1],
           why: "The manager decides on overtime and local advertising, so they belong in her report. The IT charge and the lease rent are decided by head office and only charged to the gym, so they should not be used to judge her.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-5", type: "mc", marks: 2, diff: 2,
@@ -727,10 +727,10 @@
           answer: 1,
           wrong: { 0: "A uniform rise ignores local conditions such as the new rival.", 2: "Removing the cap deals with delayed income, not with unrealistic imposed targets.", 3: "Last year's profit also ignores the new rival and invites slack." },
           why: "Gym managers know local conditions, such as a new competitor. Participation uses that knowledge and builds commitment, while review by head office keeps budgets in line with strategy and limits slack.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d6-02", area: "d", o: ["d6a", "d6c"],
@@ -753,7 +753,7 @@
           cols: ["Participative", "Imposed"],
           answer: [1, 0, 0, 1],
           why: "Imposed budgets are set at the top and are quick to prepare. In participative budgeting managers draft their own budgets and so feel more committed to them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-2", type: "mr", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
           answer: [0, 3],
           wrong: { 1: "Participation draws on local knowledge rather than losing it.", 2: "Lack of ownership is a risk of imposed budgets, which the change replaces.", 4: "That describes imposed budgeting, not the participative system she proposes." },
           why: "Drafts written by departments may not add up to the company's strategy, so they need review from the top, and managers who set their own targets may build in slack.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-3", type: "num", marks: 2, diff: 1,
@@ -779,7 +779,7 @@
             "As a percentage of budget = $62,000 ÷ $400,000 x 100 = 15.5%."
           ],
           why: "The variance is the difference between budgeted and actual cost, divided by the budget. A large underspend year after year is a sign that the budget may contain slack.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-4", type: "match", marks: 2, diff: 1,
@@ -788,7 +788,7 @@
           cols: ["Favourable", "Adverse"],
           answer: [0, 0, 1, 0],
           why: "Actual cost below budget is favourable: Prepress, Printing and Dispatch. Binding spent $262,500 against $250,000, so its variance of $12,500 is adverse.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-5", type: "mc", marks: 2, diff: 2,
@@ -797,10 +797,10 @@
           answer: 2,
           wrong: { 0: "A bonus for beating one's own budget rewards padding it.", 1: "Unreviewed drafts leave any slack in place.", 3: "Blanket cuts ignore real needs, breed resentment and teach managers to pad more." },
           why: "Senior review using evidence such as past underspends and outside prices challenges padding while keeping the commitment that participation brings.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
