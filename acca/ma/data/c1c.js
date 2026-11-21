@@ -340,7 +340,7 @@
       answer: 1,
       wrong: { 0: "The sanding machines are used for all benches, so their depreciation is a production overhead.", 2: "Factory electricity is shared by all output and cannot be traced to one bench.", 3: "The supervisor oversees all production, so the salary is indirect labour, an overhead." },
       why: "A fee paid per bench made can be traced to each bench, so it is a direct expense and part of prime cost. The other costs are shared by all output, so they are overheads.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-02", o: "c1c1", type: "match", marks: 2, diff: 1,
@@ -349,7 +349,7 @@
       cols: ["Direct expense", "Production overhead", "Non-production overhead"],
       answer: [0, 1, 2, 1],
       why: "The crane hire is traced to one contract, so it is a direct expense. Workshop insurance and cleaning materials support production generally, so they are production overheads. The sales director's salary is a selling overhead, outside production.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-03", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -358,7 +358,7 @@
       answer: 2,
       wrong: { 0: "This is the wrong way round: administration overheads are period costs and production overheads are absorbed into units.", 1: "Selling overheads are period costs and are never held in inventory.", 3: "Production overheads are not charged in full against profit; they are absorbed into units and held in inventory." },
       why: "Absorption costing values units at full production cost: prime cost plus absorbed production overhead. Administration, selling and distribution overheads are period costs, written off in the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-04", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -367,7 +367,7 @@
       answer: 0,
       wrong: { 1: "Costs belonging to one centre are allocated first, and absorption can only happen after service costs are reapportioned.", 2: "Service centres can only be reapportioned once they hold their full share of shared costs, so apportionment comes first.", 3: "Absorption is the last step: the rate divides the production centre's final total by its activity." },
       why: "Overheads are first allocated to the centres that incur them, then shared costs are apportioned, then service centre totals are reapportioned to production centres, and finally each production centre's total is absorbed into units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-05", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -376,7 +376,7 @@
       answer: 3,
       wrong: { 0: "Apportionment splits a shared cost between centres; this cost belongs to one centre only.", 1: "Reapportionment moves a service centre's total to other centres; here a cost is being charged to the stores.", 2: "Absorption charges overhead to cost units, not to a cost centre." },
       why: "A cost incurred wholly by one cost centre is allocated to it in full, with no basis needed. The stores manager works only in the stores, so the salary is allocated there.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-06", o: "c1c1", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 0,
       wrong: { 1: "Apportionment shares an individual overhead, such as rent, between centres before any service centre is cleared.", 2: "Allocation charges a cost belonging to one centre to that centre; here a total is being moved out of a centre.", 3: "Absorption charges overhead from production centres to units, not between departments." },
       why: "Maintenance is a service cost centre and makes no units, so its total is reapportioned to the production centres it serves, here on maintenance hours, before absorption rates are set.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-07", o: "c1c1", type: "mr", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       answer: [0, 2],
       wrong: { 1: "Using budgets is what causes under- or over-absorption, since actual figures rarely match the budget.", 3: "Actual overheads must still be recorded, both for the accounts and to find under- or over-absorption.", 4: "Budgets can be higher or lower than actual; there is no rule either way." },
       why: "A predetermined rate lets costs be charged to units, and prices set, as work is done, without waiting for actual figures at the period end. Seasonal swings in costs and activity are also smoothed out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-08", o: "c1c1", type: "num", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
         "Prime cost = 4,200 + 3,100 + 900 = $8,200."
       ],
       why: "Prime cost is the total of direct costs. Subcontract work for one job is a direct expense; the rent share and absorbed overhead are added only to reach full production cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-09", o: "c1c1", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 3,
       wrong: { 0: "This adds the $3 of administration overhead, which is a period cost and not part of production cost.", 1: "This leaves out the $2 royalty, a direct expense that is part of prime cost.", 2: "This absorbs $10 per unit instead of $10 per hour; the unit takes only 0.5 hours, so it absorbs $5." },
       why: "Prime cost = 12 + (0.5 x 16) + 2 = $22. Production overhead = 0.5 x $10 = $5. Full production cost = $27. Administration overhead is left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-10", o: "c1c1", type: "match", marks: 2, diff: 1,
@@ -432,7 +432,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Service centres support production without making units. Their costs are reapportioned to production centres, which absorb them into units, so units do carry them. A canteen serves staff and is a service centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-11", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -441,7 +441,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: being traceable to one unit is what makes an expense direct.", 1: "Statement 1 is also true: prime cost is direct materials, direct labour and direct expenses.", 3: "Both statements describe direct expenses correctly." },
       why: "A direct expense can be identified with a specific cost unit, such as a royalty per unit, and so joins direct materials and direct labour in prime cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-12", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -450,7 +450,7 @@
       answer: 3,
       wrong: { 0: "Saws are used in making the furniture, so their depreciation is a production overhead.", 1: "Cleaners in the factory are indirect production labour, a production overhead.", 2: "Small items used across many products cannot be traced to one unit, so they are indirect production materials." },
       why: "Delivery to customers happens after production is finished, so van costs are distribution overheads, a period cost. The other three are indirect costs of making the furniture.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-13", o: "c1c1", type: "mr", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: [1, 3],
       wrong: { 0: "Paper for one order is traced to that order, so it is a direct material.", 2: "Outside binding for one order is traced to that order, so it is a direct expense.", 4: "Time spent wholly on one order is direct labour." },
       why: "Rent and press depreciation are shared by every order and cannot be traced to any one, so they are production overheads. The other costs can each be traced to a single order.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-14", o: "c1c1", type: "num", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
         "Production overheads = 40,000 + 62,000 + 26,000 = $128,000."
       ],
       why: "Only factory rent, indirect production wages and machinery depreciation are indirect costs of production. Royalties per unit are direct; sales salaries and stationery belong to selling and administration.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c1-15", o: "c1c1", type: "mc", marks: 2, diff: 1,
@@ -488,7 +488,7 @@
       answer: 3,
       wrong: { 0: "Absorption does not change actual spending; the gap between the two is under- or over-absorption.", 1: "Absorption charges overhead to units using a rate; it says nothing about cash paid.", 2: "Administration overheads are period costs and are not absorbed into inventory." },
       why: "Absorption charges each unit with a share of production overhead in line with the resources it uses, giving a full production cost for valuing inventory and setting prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-01", o: "c1c2", type: "num", marks: 2, diff: 1,
@@ -501,7 +501,7 @@
         "Rent to Assembly = 0.3 x $85,000 = $25,500."
       ],
       why: "Rent is shared in proportion to the floor area each cost centre occupies, including the service centres, so Assembly takes 30% of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-02", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
       answer: 1,
       wrong: { 0: "This uses floor area (60%), but depreciation of machinery follows the value of the machinery in each centre.", 2: "This uses the number of employees (30%), which has no link to machinery depreciation.", 3: "This splits the cost equally between the two production centres, ignoring the service centres' machinery and the different values." },
       why: "Machinery depreciation is apportioned on the cost of machinery: 400,000 ÷ 600,000 x $72,000 = $48,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-03", o: "c1c2", type: "num", marks: 2, diff: 2,
@@ -524,7 +524,7 @@
         "Canteen cost to Stores = 0.08 x $36,000 = $2,880."
       ],
       why: "The canteen serves every member of staff, so its cost is shared on employee numbers. Stores is a service centre but still uses the canteen, so it takes a share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-04", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 2,
       wrong: { 0: "This shares the power on floor area (60%) instead of machine hours.", 1: "This shares the power on employees (30%) instead of machine hours.", 3: "This splits the cost equally between the two production centres." },
       why: "Machining runs 18,000 of the 20,000 machine hours, so it takes 90% of the power cost: 0.9 x $50,000 = $45,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-05", o: "c1c2", type: "match", marks: 2, diff: 1,
@@ -543,7 +543,7 @@
       cols: ["Floor area", "Value of machinery", "Number of employees", "Machine hours"],
       answer: [2, 0, 3, 1],
       why: "Each basis should follow what causes the cost: the canteen serves people, rent pays for space, machine power rises with running time, and insurance covers the value of the machines.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-06", o: "c1c2", type: "match", marks: 2, diff: 1,
@@ -552,7 +552,7 @@
       cols: ["Allocate", "Apportion"],
       answer: [0, 1, 0, 1],
       why: "Costs incurred by one cost centre alone, such as the clerk's wages and the lathe, are allocated in full. Costs shared by all centres, such as rent and lighting, are apportioned on a fair basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-07", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
       answer: 3,
       wrong: { 0: "Floor area ignores height, so it would undercharge the tall casting hall, which needs far more air heated.", 1: "Heating warms space, not people, so staff numbers do not reflect the cost.", 2: "Machine running time has no link to the space that must be heated." },
       why: "The cost of heating depends on the amount of air to be warmed. Where ceiling heights differ a lot, volume (cubic metres) reflects use better than floor area.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-08", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
       answer: 0,
       wrong: { 1: "This splits the rent equally between the four centres ($12,000 each) instead of on floor area.", 2: "This leaves out the $22,000 of overheads allocated to Baking.", 3: "This shares the insurance on floor area ($3,600) instead of equipment value." },
       why: "Rent: 600 ÷ 2,000 x $48,000 = $14,400. Insurance: 120,000 ÷ 200,000 x $12,000 = $7,200. Baking total = 22,000 + 14,400 + 7,200 = $43,600.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-09", o: "c1c2", type: "num", marks: 2, diff: 2,
@@ -584,7 +584,7 @@
         "Canteen total = allocated 11,000 + 9,600 + 300 = $20,900."
       ],
       why: "A service centre takes its own allocated costs plus its share of every apportioned cost. Only then is its total reapportioned to the production departments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-10", o: "c1c2", type: "mr", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: [0, 2],
       wrong: { 1: "Service centres also use shared resources such as space, so they take a share; their totals move on later.", 3: "A basis is a fair approximation of use, chosen with judgement; exact measurement is rarely possible.", 4: "A cost incurred by one centre alone is allocated to it, not apportioned." },
       why: "Apportionment shares a cost between every centre that benefits, on a basis that fairly reflects that benefit, such as floor area for rent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-11", o: "c1c2", type: "match", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Apportionment only shares out a cost, so the shares total the cost. Building insurance follows floor area. Allocation charges a whole cost to one centre, so no basis is needed. Bases are approximations, so different fair bases give different shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-12", o: "c1c2", type: "mc", marks: 2, diff: 1,
@@ -617,7 +617,7 @@
       answer: 1,
       wrong: { 0: "Rates are charged on property, so they follow the space each centre uses.", 2: "Rent pays for space, so floor area is the usual basis.", 3: "Cleaning a building rises with the space to be cleaned, so floor area suits it." },
       why: "Machinery depreciation depends on the machines in each centre, so it is shared on the cost or carrying value of machinery. The other three relate to the building and follow floor area.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-13", o: "c1c2", type: "num", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
         "Heating to Dyeing = 0.3 x $27,000 = $8,100."
       ],
       why: "Heating warms the air in each area, so where ceiling heights differ the volume of space is the fair basis. Floor area would give Dyeing $10,125.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-14", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the total still has to be divided by the budgeted activity to give a rate, after service costs are reapportioned.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: every centre using the space takes its share." },
       why: "Service centres take a share of shared costs like rent. A production centre's total, after reapportionment, is divided by its budgeted hours or units to give the absorption rate; the total alone is not a rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c2-15", o: "c1c2", type: "mc", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       answer: 3,
       wrong: { 0: "This shares the cost between the production centres only (45 ÷ 80), leaving out the staff in Stores and Maintenance.", 1: "This splits the cost equally between all four centres, ignoring their different numbers of staff.", 2: "This splits the cost equally between the two production centres." },
       why: "Total employees = 35 + 45 + 12 + 8 = 100. Assembly's share = 45 ÷ 100 x $42,000 = $18,900. Service centre staff use personnel services too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-01", o: "c1c3", type: "num", marks: 2, diff: 3,
@@ -663,7 +663,7 @@
         "0.95M = 66,500, so M = $70,000 (and S = 26,000 + 14,000 = $40,000)."
       ],
       why: "Each service centre's total is its own cost plus its share of the other's total. Solving the two equations together gives Maintenance $70,000, which is then shared 60:20:20.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-02", o: "c1c3", type: "mc", marks: 2, diff: 3,
@@ -671,9 +671,9 @@
       table: { caption: "Holbeck Foundry: overheads and work done", head: ["", "Casting", "Finishing", "Maintenance", "Stores"], rows: [["Overheads after apportionment ($)", "210,000", "145,000", "60,000", "26,000"], ["Work done by Maintenance", "60%", "20%", "–", "20%"], ["Work done by Stores", "30%", "45%", "25%", "–"]] },
       options: ["$55,400", "$43,800", "$54,000", "$51,200"],
       answer: 2,
-      wrong: { 0: "This is the direct method: it ignores the work the service centres do for each other.", 1: "This applies the percentages to the service centres' own costs, not to their totals from the equations.", 3: "This is the step-down method with Maintenance cleared first, which ignores Maintenance's work for Stores coming back." },
+      wrong: { 0: "This is the direct method: it ignores the work the service centres do for each other.", 1: "This applies the percentages to the service centres' own costs, not to their totals from the equations.", 3: "This is the step-down method with Maintenance cleared first, which ignores the work Stores does for Maintenance." },
       why: "Totals: Maintenance $70,000 and Stores $40,000 (M = 60,000 + 0.25S, S = 26,000 + 0.2M). Casting receives 60% x 70,000 + 30% x 40,000 = 42,000 + 12,000 = $54,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-03", o: "c1c3", type: "num", marks: 2, diff: 2,
@@ -687,7 +687,7 @@
         "Total to Spinning = 43,500 + 4,000 = $47,500."
       ],
       why: "Under the direct method each service centre's cost goes only to production centres, with the production percentages scaled up to add to 100%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-04", o: "c1c3", type: "mc", marks: 2, diff: 3,
@@ -697,7 +697,7 @@
       answer: 0,
       wrong: { 1: "This is the direct method, which ignores the Boiler house's work for the Canteen.", 2: "This shares the Canteen's new total at its full 60% instead of scaling the production shares to 30:60, so part of its cost is lost.", 3: "This is the reciprocal method, which also counts the Canteen's work for the Boiler house." },
       why: "Boiler house $87,000: 40% ($34,800) each to Spinning and Weaving, 20% ($17,400) to Canteen. Canteen now $29,400, shared 30:60, so Weaving gets $19,600. Weaving total = 34,800 + 19,600 = $54,400.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-05", o: "c1c3", type: "mc", marks: 2, diff: 1,
@@ -706,7 +706,7 @@
       answer: 0,
       wrong: { 1: "Step-down counts the work done by the first service centre for the second, so it recognises some inter-service work.", 2: "The algebraic reciprocal method counts inter-service work in full.", 3: "Repeated distribution is a form of the reciprocal method and counts inter-service work in full." },
       why: "The direct method shares each service centre's cost between production centres only, as if service centres did no work for each other.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-06", o: "c1c3", type: "mc", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: 1,
       wrong: { 0: "The shares are swapped: Maintenance receives 25% of Stores' work, and Stores receives 20% of Maintenance's.", 2: "These are the shares going to Casting, not the work each service centre does for the other.", 3: "A service centre's total is its own cost plus the share it receives, so the share is added, not taken away." },
       why: "Each total is its own cost plus its share of the other's total: Stores does 25% of its work for Maintenance, and Maintenance does 20% of its work for Stores.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-07", o: "c1c3", type: "match", marks: 2, diff: 2,
@@ -725,7 +725,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Reapportionment only moves cost, so production receives the service centres' own costs in total. The direct method ignores inter-service work. Repeated distribution and algebra are two routes to the same reciprocal answer. In step-down the order does change the split.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-08", o: "c1c3", type: "mr", marks: 2, diff: 1,
@@ -740,7 +740,7 @@
       answer: [1, 3],
       wrong: { 0: "The workshop's own floor area says nothing about which centres it serves; it bears on the workshop's share of rent.", 2: "Sales value reflects prices, not the service each department receives.", 4: "Units sold are a business-wide figure and do not show which centres use the service." },
       why: "A reapportionment basis should measure the service each centre receives: maintenance hours for maintenance, and requisitions for the stores.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-09", o: "c1c3", type: "mc", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: counting inter-service work changes how much each production centre receives.", 1: "Statement 1 is also true: overhead is absorbed only from production centres, so service costs must reach them.", 3: "Both statements are true." },
       why: "Only production centres absorb overhead, so service costs must be moved there. The total moved is the same under every method, but the split between production centres differs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-10", o: "c1c3", type: "num", marks: 2, diff: 3,
@@ -764,7 +764,7 @@
         "Spinning total = 120,000 + 45,000 = $165,000."
       ],
       why: "The reciprocal method finds each service centre's total including the other's work, then shares the totals by the percentages. Spinning's own $120,000 is added to give its final overhead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-11", o: "c1c3", type: "mc", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
       answer: 2,
       wrong: { 0: "Size of overhead is not the usual test; the aim is to capture as much inter-service work as possible.", 1: "Work for production centres is shared out under every method; the order matters because of work for other service centres.", 3: "The order in which costs were apportioned has no bearing on the step-down order." },
       why: "Clearing first the service centre that does most work for the other captures the larger part of inter-service work, since work flowing back to a centre already cleared is ignored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-12", o: "c1c3", type: "match", marks: 2, diff: 2,
@@ -782,16 +782,16 @@
       cols: ["Direct method", "Step-down method", "Reciprocal method"],
       answer: [0, 1, 2, 2],
       why: "The direct method ignores inter-service work; step-down counts it one way only; repeated distribution and simultaneous equations are both ways of applying the reciprocal method, which counts it in full.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-13", o: "c1c3", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following statements about the reciprocal method is NOT true?",
-      options: ["It fully recognises work between service centres", "It shares each service centre's own cost, not its total", "It can be carried out by repeated distribution", "It moves the same total to production as the direct method"],
+      options: ["It fully recognises work between service centres", "It shares each service centre's own cost, not its total", "It can be carried out by repeated distribution", "Production centres together receive the service centres' own costs"],
       answer: 1,
-      wrong: { 0: "This is true: that is the point of the reciprocal method.", 2: "This is true: repeated distribution reaches the same answer as the equations.", 3: "This is true: every method moves exactly the service centres' own costs to production in total." },
+      wrong: { 0: "This is true: that is the point of the reciprocal method.", 2: "This is true: repeated distribution reaches the same answer as the equations.", 3: "This is true: in total the production centres receive exactly the service centres' own costs, as under every method." },
       why: "Under the reciprocal method the percentages are applied to each service centre's total, its own cost plus its share of the other centre, found from the equations or by repeated distribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-14", o: "c1c3", type: "num", marks: 2, diff: 3,
@@ -805,7 +805,7 @@
         "Check: Q = 52,000 + 0.2 x 40,000 = $60,000, and S = 28,000 + 0.2 x 60,000 = $40,000."
       ],
       why: "Stores' total is its own $28,000 plus 20% of Quality control's total, which in turn includes 20% of Stores. Solving the two equations together gives $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c3-15", o: "c1c3", type: "mc", marks: 2, diff: 3,
@@ -815,7 +815,7 @@
       answer: 0,
       wrong: { 1: "This is the direct method, which ignores the work the service centres do for each other.", 2: "This applies the percentages to the service centres' own costs instead of their totals.", 3: "This is the step-down method with Quality control cleared first." },
       why: "Totals: Quality control $60,000 and Stores $40,000. Painting receives 20% x 60,000 + 50% x 40,000 = 12,000 + 20,000 = $32,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-01", o: "c1c4", type: "num", marks: 2, diff: 1,
@@ -827,7 +827,7 @@
         "312,000 ÷ 24,000 = $13.00 per machine hour."
       ],
       why: "An absorption rate is set in advance from budgeted figures, here on machine hours because machines do most of the work. Actual figures are used later to find under- or over-absorption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-02", o: "c1c4", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 3,
       wrong: { 0: "This uses actual overheads and actual hours; the rate is set in advance from the budget.", 1: "Machine hours suit a machine-intensive department; Finishing relies on labour.", 2: "This divides budgeted overheads by actual hours, mixing budget and actual." },
       why: "In a labour-intensive department overheads are absorbed on budgeted direct labour hours: $145,600 ÷ 18,200 = $8.00 per hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-03", o: "c1c4", type: "mc", marks: 2, diff: 1,
@@ -846,7 +846,7 @@
       answer: 1,
       wrong: { 0: "A rate per unit suits a single identical product; several products taking different times pass through Packing.", 2: "The two small machines do little of the work, so machine hours would not reflect the overheads.", 3: "Material cost depends on the tea and boxes, not on the time spent packing." },
       why: "Where people do most of the work, time spent by labour drives the overheads, so a direct labour hour rate charges them most fairly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-04", o: "c1c4", type: "num", marks: 2, diff: 2,
@@ -858,7 +858,7 @@
         "Total overhead absorbed = 132 + 133 = $265."
       ],
       why: "A job absorbs overhead in each production cost centre it passes through, at that centre's rate times the job's use of the centre's basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-05", o: "c1c4", type: "mc", marks: 2, diff: 2,
@@ -868,7 +868,7 @@
       answer: 3,
       wrong: { 0: "This applies the 60% rate to the job's materials instead of its labour cost.", 1: "This inverts the rate (labour cost ÷ overheads = 166.7%).", 2: "This uses a percentage of materials cost (50%) instead of labour cost." },
       why: "Rate = 210,000 ÷ 350,000 = 60% of direct labour cost. Job 88 absorbs 60% x $1,200 = $720.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-06", o: "c1c4", type: "mr", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: [1, 3],
       wrong: { 0: "Where products use departments differently, departmental rates are fairer; a blanket rate averages the differences away.", 2: "A percentage of labour cost charges more overhead to higher-paid work even when it takes the same time.", 4: "Where work is done by hand, labour hours reflect the overheads better." },
       why: "Most overheads, such as rent and supervision, build up with time, so hour-based rates suit them. With one identical product every unit uses the same resources, so a rate per unit is fair.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-07", o: "c1c4", type: "num", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
         "Product Z takes 1 + 3 = 4 labour hours, so it absorbs 4 x 7.50 = $30.00."
       ],
       why: "A blanket rate divides the factory's total budgeted overhead by its total budgeted activity and ignores which department the time is spent in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-08", o: "c1c4", type: "mc", marks: 2, diff: 3,
@@ -907,7 +907,7 @@
       answer: 0,
       wrong: { 1: "This charges Department A on labour hours ($30 x 1 hour) instead of machine hours.", 2: "This charges Department B on machine hours ($30 x 0.5 hours) instead of labour hours.", 3: "This is the blanket rate, which ignores how heavily Z uses the costly machines in A." },
       why: "A: 300,000 ÷ 20,000 = $15 per machine hour x 3 = $45. B: 150,000 ÷ 50,000 = $3 per labour hour x 3 = $9. Total = $54.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-09", o: "c1c4", type: "match", marks: 2, diff: 1,
@@ -916,7 +916,7 @@
       cols: ["Machine hours", "Direct labour hours", "Rate per unit"],
       answer: [0, 1, 2],
       why: "Machine time drives overheads in an automated centre and labour time in a manual one. With one identical product every unit uses the same resources, so a rate per unit is fair.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-10", o: "c1c4", type: "mc", marks: 2, diff: 1,
@@ -925,7 +925,7 @@
       answer: 3,
       wrong: { 0: "Dividing one overhead figure by another gives a ratio, not a rate per hour or unit.", 1: "Actual activity is not known in advance; it is used to work out the overhead absorbed.", 2: "Sales revenue is not a measure of production activity." },
       why: "The rate is predetermined: budgeted overheads ÷ budgeted activity, such as hours or units, so it can be used during the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-11", o: "c1c4", type: "num", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
         "Full production cost = 1,500 + 600 = $2,100."
       ],
       why: "With a prime cost basis the rate is budgeted overheads as a percentage of budgeted prime cost, applied to each job's prime cost and added to it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-12", o: "c1c4", type: "mc", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
       answer: 1,
       wrong: { 0: "This absorbs overhead on the 2 labour hours instead of the 1.5 machine hours.", 2: "This is prime cost only; production overhead is left out.", 3: "This absorbs a single $14 per unit instead of $14 for each of the 1.5 machine hours." },
       why: "Prime cost = 18 + (2 x 11) = $40. Overhead = 1.5 x $14 = $21. Full production cost = $61.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-13", o: "c1c4", type: "match", marks: 2, diff: 2,
@@ -956,7 +956,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A machine hour rate follows machine time. The rate is set in advance and kept; differences become under- or over-absorption. Departmental rates reflect each product's path. A rate per unit ignores how long different products take.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-14", o: "c1c4", type: "mc", marks: 2, diff: 2,
@@ -965,7 +965,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: in a labour-intensive centre a labour hour rate is better.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: the overhead follows the pay rate, not the time taken." },
       why: "A labour cost basis links overhead to pay rates rather than time, a known weakness. The best basis depends on what drives each centre's overheads, so no one basis suits every centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c4-15", o: "c1c4", type: "num", marks: 2, diff: 2,
@@ -976,7 +976,7 @@
         "243,000 ÷ 18 = 13,500 machine hours."
       ],
       why: "Rearranging the rate formula gives the budgeted level of activity: budgeted overheads divided by the rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-01", o: "c1c5", type: "mc", marks: 2, diff: 1,
@@ -985,7 +985,7 @@
       answer: 1,
       wrong: { 0: "This is the wrong way round: absorbed overhead is added to the cost of work, so work in progress is debited.", 2: "Absorption is an internal transfer of cost; no cash is paid.", 3: "Overhead is absorbed into work as it is done; it reaches finished goods later, when units are completed." },
       why: "Absorbed overhead becomes part of the cost of production, so work in progress control is debited and production overhead control credited with OAR x actual activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-02", o: "c1c5", type: "mc", marks: 2, diff: 1,
@@ -994,7 +994,7 @@
       answer: 3,
       wrong: { 0: "This is the entry for direct labour; indirect labour cannot be traced to work and goes to overheads.", 1: "This is the wrong way round: the overhead account is debited with the cost incurred.", 2: "Indirect production labour is a production overhead, absorbed into units, not written off as a period cost." },
       why: "Gross pay is collected in the wages control account and then analysed: direct labour to work in progress and indirect labour to production overhead control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-03", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1003,11 +1003,11 @@
       answer: 0,
       wrong: { 1: "This is the entry for over-absorbed overhead, which increases profit.", 2: "The shortfall is not added back to the cost of units; it is written off in the period.", 3: "This would take cost out of work in progress, the opposite of what under-absorption needs." },
       why: "Under-absorption leaves a debit balance: actual overheads exceeded those absorbed. Crediting the account clears it, and the debit to profit or loss (through an under-/over-absorbed account) charges the extra cost against profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-04", o: "c1c5", type: "num", marks: 2, diff: 2,
-      stem: "Kirkby Castings absorbs production overhead at $11.50 per machine hour, and 7,200 machine hours were worked in the period. Its production overheads incurred are below. By how much were overheads under- or over-absorbed, to the nearest $?",
+      stem: "Kirkby Castings absorbs production overhead at $11.50 per machine hour, and 7,200 machine hours were worked in the period. Its production overheads incurred are below. What is the amount of the under- or over-absorption, to the nearest $? Give its size only, not its direction.",
       table: { caption: "Kirkby Castings: production overheads incurred", head: ["Item", "$"], rows: [["Indirect materials", "14,500"], ["Indirect labour", "38,200"], ["Factory rent", "22,000"], ["Depreciation of machinery", "9,300"]] },
       answer: { value: 1200, dp: 0, unit: "$" },
       steps: [
@@ -1017,7 +1017,7 @@
         "Incurred exceeds absorbed, so $1,200 is under-absorbed."
       ],
       why: "The control account is debited with overheads incurred and credited with OAR x actual hours. The $1,200 debit balance left is under-absorbed overhead, charged to profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-05", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1027,7 +1027,7 @@
       answer: 1,
       wrong: { 0: "The size is right but the direction is wrong: absorbed overhead exceeds overhead incurred.", 2: "This leaves the indirect materials out of the overheads incurred.", 3: "This absorbs overhead on the 5,000 budgeted hours instead of the 5,400 hours worked." },
       why: "Incurred = 6,800 + 19,400 + 31,600 = $57,800. Absorbed = 5,400 x $11 = $59,400. Absorbed exceeds incurred, leaving a credit balance of $1,600: over-absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-06", o: "c1c5", type: "match", marks: 2, diff: 1,
@@ -1036,7 +1036,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 1, 0, 0],
       why: "Overheads incurred, such as indirect materials and rent, are debits. Absorbed overhead is credited. Over-absorption leaves a credit balance, which is cleared by a debit, with the credit going to profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-07", o: "c1c5", type: "mr", marks: 2, diff: 2,
@@ -1051,7 +1051,7 @@
       answer: [0, 3],
       wrong: { 1: "Administration overheads are period costs, written off to profit or loss, not part of work in progress.", 2: "Indirect labour is debited to production overhead control and reaches work only through the absorption rate.", 4: "Under-absorbed overhead is charged to profit or loss in the period, not to work in progress." },
       why: "Work in progress holds the cost of production: direct materials, direct labour, direct expenses and production overhead absorbed at the predetermined rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-08", o: "c1c5", type: "num", marks: 2, diff: 1,
@@ -1062,7 +1062,7 @@
         "6,350 x $14 = $88,900."
       ],
       why: "Work in progress is charged with overhead absorbed, the predetermined rate times the hours actually worked, not the budgeted hours or the overheads actually incurred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-09", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1071,7 +1071,7 @@
       answer: 2,
       wrong: { 0: "This adds the over-absorption; over-absorbed means less was incurred than absorbed.", 1: "This is the overhead absorbed, which exceeded the amount incurred.", 3: "This is the budget, which does not affect the ledger balance." },
       why: "Over-absorption means absorbed exceeded incurred, so incurred = absorbed − over-absorption = 120,000 − 4,500 = $115,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-10", o: "c1c5", type: "match", marks: 2, diff: 2,
@@ -1080,7 +1080,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Administration overheads are period costs. A debit balance means incurred exceeded absorbed: under-absorbed. Over-absorbed overhead reduces costs, so it adds to profit. Absorbed overhead is OAR x actual activity, not actual spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-11", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1089,7 +1089,7 @@
       answer: 2,
       wrong: { 0: "This is the entry for under-absorbed overhead, which reduces profit.", 1: "This is the entry for absorbing overhead into work, made during the period.", 3: "The excess is not taken back out of work in progress; it is credited to profit or loss for the period." },
       why: "Over-absorption leaves a credit balance on the control account, so it is cleared with a debit there. The credit to profit or loss reduces costs, since too much overhead was charged to units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-12", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1098,7 +1098,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: absorbed overhead is credited to production overhead control and debited to work in progress.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: factory depreciation is an overhead incurred, debited to the control account." },
       why: "The control account is debited with overheads incurred, such as factory depreciation, and credited with overheads absorbed into work in progress.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-13", o: "c1c5", type: "mc", marks: 2, diff: 1,
@@ -1107,7 +1107,7 @@
       answer: 2,
       wrong: { 0: "Supervisors' pay cannot be traced to units, so it is indirect labour, a production overhead.", 1: "Factory power is shared by all output, so it is a production overhead.", 3: "Repair materials are indirect materials, a production overhead." },
       why: "Operators working directly on products earn direct wages, debited to work in progress control. The other items are indirect production costs, debited to production overhead control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-14", o: "c1c5", type: "num", marks: 2, diff: 3,
@@ -1120,7 +1120,7 @@
         "Absorbed = 96,400 − 2,950 = $93,450."
       ],
       why: "Under-absorption is the part of overheads incurred that was not absorbed, so absorbed overhead is the overheads incurred less the under-absorbed amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c5-15", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1129,11 +1129,11 @@
       answer: 0,
       wrong: { 1: "This deducts the under-absorption; it should be added, since too little overhead was charged.", 2: "This leaves out the adjustment; the under-absorbed amount must be charged in the period.", 3: "This adds the under-absorption twice." },
       why: "Under-absorbed overhead is extra cost not yet charged to units, so it is added to cost of sales: 412,000 + 6,500 = $418,500. This reduces profit by $6,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-01", o: "c1c6", type: "num", marks: 2, diff: 1,
-      stem: "Alnwick Fabrics budgeted production overheads of $360,000 and 24,000 direct labour hours. It actually worked 25,500 hours and spent $370,000 on production overheads. By how much were overheads under- or over-absorbed, to the nearest $?",
+      stem: "Alnwick Fabrics budgeted production overheads of $360,000 and 24,000 direct labour hours. It actually worked 25,500 hours and spent $370,000 on production overheads. What is the amount of the under- or over-absorption, to the nearest $? Give its size only, not its direction.",
       answer: { value: 12500, dp: 0, unit: "$" },
       steps: [
         "OAR = 360,000 ÷ 24,000 = $15 per labour hour.",
@@ -1142,7 +1142,7 @@
         "Absorbed exceeds actual, so $12,500 is over-absorbed."
       ],
       why: "Absorbed overhead is the predetermined rate times actual hours. Comparing it with actual overheads gives the under- or over-absorption; here more was absorbed than spent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-02", o: "c1c6", type: "mc", marks: 2, diff: 2,
@@ -1151,7 +1151,7 @@
       answer: 1,
       wrong: { 0: "The size is right, but actual overheads exceed the amount absorbed, so it is under-absorbed.", 2: "This compares budgeted with actual overheads, ignoring the fall in hours worked.", 3: "This counts only the 600 fewer hours at $18 and ignores the lower spending." },
       why: "OAR = 198,000 ÷ 11,000 = $18. Absorbed = 10,400 x 18 = $187,200. Actual $191,500 exceeds absorbed by $4,300: under-absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-03", o: "c1c6", type: "match", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
       cols: ["Under-absorbed", "Over-absorbed"],
       answer: [1, 0, 1, 0],
       why: "More hours than budgeted absorb more than the budget, and spending below budget leaves less to cover: both over-absorb. Overspending, or fewer hours than budgeted, leaves overhead under-absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-04", o: "c1c6", type: "num", marks: 2, diff: 2,
@@ -1172,7 +1172,7 @@
         "Actual = 117,600 + 3,400 = $121,000."
       ],
       why: "Under-absorbed overhead is the amount by which actual overheads exceed overhead absorbed, so actual is absorbed plus the under-absorption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-05", o: "c1c6", type: "mc", marks: 2, diff: 3,
@@ -1181,7 +1181,7 @@
       answer: 2,
       wrong: { 0: "These are the actual hours, not the budgeted hours.", 1: "This divides actual overheads, instead of budgeted overheads, by the rate.", 3: "This treats the $1,800 as under-absorbed, taking it off actual overheads to find absorbed." },
       why: "Absorbed = 162,000 + 1,800 = $163,800. OAR = 163,800 ÷ 12,600 = $13. Budgeted hours = 156,000 ÷ 13 = 12,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-06", o: "c1c6", type: "mr", marks: 2, diff: 1,
@@ -1196,7 +1196,7 @@
       answer: [0, 2],
       wrong: { 1: "More hours than budgeted absorb more overhead, which tends to over-absorb.", 3: "Spending below budget leaves less to cover, which tends to over-absorb.", 4: "Selling prices do not affect either overheads incurred or overhead absorbed." },
       why: "Under-absorption arises when actual overheads exceed the overhead absorbed: either spending is higher than budgeted, or fewer hours are worked, so less is absorbed at the set rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-07", o: "c1c6", type: "match", marks: 2, diff: 2,
@@ -1205,11 +1205,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Under-absorption is an extra charge against profit. Over-absorption comes from spending below budget, activity above budget, or both, so neither overspending nor extra hours is certain. Budgeted rates rarely match actual results exactly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-08", o: "c1c6", type: "num", marks: 2, diff: 2,
-      stem: "Tilbury Presswork budgeted production overheads of $420,000 and 30,000 machine hours. It actually worked 31,200 machine hours and spent $431,000. By how much were overheads under- or over-absorbed, to the nearest $?",
+      stem: "Tilbury Presswork budgeted production overheads of $420,000 and 30,000 machine hours. It actually worked 31,200 machine hours and spent $431,000. What is the amount of the under- or over-absorption, to the nearest $? Give its size only, not its direction.",
       answer: { value: 5800, dp: 0, unit: "$" },
       steps: [
         "OAR = 420,000 ÷ 30,000 = $14 per machine hour.",
@@ -1218,16 +1218,16 @@
         "Absorbed exceeds actual, so $5,800 is over-absorbed."
       ],
       why: "Overhead absorbed at the set rate on actual hours is compared with actual overheads. Extra hours absorbed more than the overspending, leaving $5,800 over-absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-09", o: "c1c6", type: "mc", marks: 2, diff: 3,
-      stem: "Halton Ltd budgeted production overheads of $420,000 and 30,000 machine hours. It actually worked 31,200 hours and spent $431,000, and overhead was over-absorbed. Which statement explains the result?",
+      stem: "Halton Ltd budgeted production overheads of $250,000 and 20,000 machine hours. It actually worked 21,000 hours and spent $258,000, and overhead was over-absorbed. Which statement explains the result?",
       options: ["Extra hours absorbed more than the overspending cost", "Spending was below budget and hours above budget", "Spending was above budget and hours below budget", "Fewer hours than budgeted outweighed lower spending"],
       answer: 0,
-      wrong: { 1: "Spending was $11,000 above the $420,000 budget, not below it.", 2: "Hours were 1,200 above budget, not below it.", 3: "Hours were above budget and spending was higher, not lower." },
-      why: "Overspending of $11,000 tended to under-absorb, but 1,200 extra hours at $14 absorbed $16,800 more than budgeted. Net: $5,800 over-absorbed.",
-      rev: []
+      wrong: { 1: "Spending was $8,000 above the $250,000 budget, not below it.", 2: "Hours were 1,000 above budget, not below it.", 3: "Hours were above budget and spending was higher, not lower." },
+      why: "OAR = 250,000 ÷ 20,000 = $12.50. Overspending of $8,000 tended to under-absorb, but 1,000 extra hours at $12.50 absorbed $12,500 more than budgeted. Net: $4,500 over-absorbed.",
+      rev: ["fact"]
     },
     {
       id: "c1c6-10", o: "c1c6", type: "mc", marks: 2, diff: 1,
@@ -1236,7 +1236,7 @@
       answer: 2,
       wrong: { 0: "The budgeted level is used to set the rate, not to work out the overhead absorbed.", 1: "Normal activity may be used to set a rate, but absorption follows the work actually done.", 3: "Maximum capacity is not the activity achieved in the period." },
       why: "Overhead is charged to units as work is done, so absorbed overhead is the set rate times the hours or units actually worked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-11", o: "c1c6", type: "mc", marks: 2, diff: 2,
@@ -1245,7 +1245,7 @@
       answer: 3,
       wrong: { 0: "This adds the under-absorption to profit; it is an extra cost, so it reduces profit.", 1: "This leaves out the adjustment, but under-absorbed overhead must be charged in the period.", 2: "This deducts the under-absorption twice." },
       why: "Too little overhead was charged during the month, so the $7,500 shortfall is charged against profit: 84,000 − 7,500 = $76,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-12", o: "c1c6", type: "mc", marks: 2, diff: 2,
@@ -1254,7 +1254,7 @@
       answer: 3,
       wrong: { 0: "Spending below budget leaves absorbed overhead above actual, so it over-absorbs.", 1: "Extra hours absorb more than the budgeted overhead, so they over-absorb.", 2: "A low budgeted activity means actual activity is higher, so more is absorbed: over-absorption." },
       why: "Overspending makes actual overheads larger than those absorbed, which causes under-absorption, not over-absorption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-13", o: "c1c6", type: "mc", marks: 2, diff: 2,
@@ -1263,7 +1263,7 @@
       answer: 1,
       wrong: { 0: "Over-absorption means too much overhead is charged to units, so products are costed above their true cost.", 2: "Over-absorbed overhead is credited to profit or loss, so it increases profit.", 3: "That describes under-absorption." },
       why: "With spending on budget, repeated over-absorption means more hours are worked than budgeted, so the rate based on the lower budget is too high and overstates product costs. The rate should be revised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-14", o: "c1c6", type: "num", marks: 2, diff: 3,
@@ -1275,7 +1275,7 @@
         "OAR = 93,500 ÷ 8,500 = $11.00 per machine hour."
       ],
       why: "Absorbed overhead equals the rate times actual hours, so the rate is the absorbed overhead divided by actual hours. Absorbed is actual overhead less the under-absorption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c6-15", o: "c1c6", type: "mc", marks: 2, diff: 3,
@@ -1285,7 +1285,7 @@
       answer: 2,
       wrong: { 0: "This adds the two amounts as if both were over-absorbed; Machining is under-absorbed.", 1: "The size is right but the direction is wrong: the factory absorbed more than it spent.", 3: "This adds the two amounts as if both were under-absorbed; Assembly is over-absorbed." },
       why: "Machining: 3,100 x 20 = $62,000 absorbed against $64,000 spent, $2,000 under. Assembly: 5,500 x 8 = $44,000 against $41,000, $3,000 over. Net: $1,000 over-absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
