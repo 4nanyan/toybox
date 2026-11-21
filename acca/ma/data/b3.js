@@ -150,7 +150,7 @@
       icon: "growth",
       points: [
         { h: "Why spread matters", t: "Two sets of data can share a mean but differ widely in how far values stray from it. Spread shows **how consistent** or **how risky** something is." },
-        { h: "Standard deviation", t: "**σ = √(Σ(x − x̄)² / n)**: find each value's deviation from the mean, square it, take the mean of the squares, then the **square root**. Same units as the data." },
+        { h: "Standard deviation", t: "**σ = √(Σ(x − x̄)² / n)**: square each deviation from the mean, take the mean of the squares, then the **square root**. Same units as the data. The formulae sheet's **population** formula divides by **n**, not n − 1." },
         { h: "Variance", t: "**Variance = σ²**, the mean of the squared deviations, before the square root. Its units are squared, so it is harder to read than σ." },
         { h: "Grouped data", t: "**σ = √(Σfx² / Σf − (Σfx / Σf)²)**, using class midpoints as x. Remember to **subtract the mean squared** before taking the root." },
         { h: "Coefficient of variation", t: "**CV = σ / x̄**, often shown as a %. It measures spread **relative to the mean**, so it compares data sets with different means or units." },
@@ -312,7 +312,7 @@
       cols: ["Volume", "Velocity", "Variety", "Veracity"],
       answer: [1, 2, 0, 3],
       why: "Velocity is the speed data arrives, variety the range of forms, volume the sheer amount, and veracity how far the data can be trusted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-02", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -325,7 +325,7 @@
       cols: ["Structured", "Semi-structured", "Unstructured"],
       answer: [0, 2, 1],
       why: "Fixed fields in a database are structured; audio has no set format, so it is unstructured; emails have tagged header fields around free text, so they are semi-structured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-03", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -334,7 +334,7 @@
       answer: 0,
       wrong: { 1: "Volume is the amount of data, not the benefit from it.", 2: "Veracity is how far the data can be trusted.", 3: "Variety is the range of forms the data takes." },
       why: "Value is the usefulness of the data to the organisation: data that supports no decision has no value, however much of it there is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-04", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: [0, 2],
       wrong: { 1: "A table with fixed columns is structured data.", 3: "A database with fixed fields is structured data.", 4: "Labelled fields with no fixed table make a JSON file semi-structured." },
       why: "Video and free text have no set format or fields, so they are unstructured; they need special tools to analyse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-05", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
       answer: 3,
       wrong: { 0: "Descriptive analytics reports what has already happened.", 1: "Diagnostic analytics explains why something happened.", 2: "Prescriptive analytics recommends an action; Priya is estimating what is likely to happen." },
       why: "Predictive analytics uses past and current data to estimate what is likely to happen, here which customers will buy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-06", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       cols: ["Descriptive", "Diagnostic", "Predictive", "Prescriptive"],
       answer: [0, 1, 2, 3],
       why: "Descriptive says what happened, diagnostic why it happened, predictive what is likely to happen, and prescriptive what action to take.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-07", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -387,7 +387,7 @@
       answer: [0, 2],
       wrong: { 1: "Big data needs more skilled analysts, not fewer: a cost and a challenge.", 3: "Organisations of many kinds and sizes use big data.", 4: "Forecasts still carry uncertainty, especially when veracity is poor." },
       why: "Security and privacy are major risks of holding large amounts of personal data, and data of poor veracity can lead managers to wrong conclusions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: volume is only one characteristic; velocity, variety, veracity and value also matter.", 2: "Statement 1 is false: size alone does not define big data.", 3: "Statement 2 is true: machine sensors (the internet of things) produce large, fast streams of data." },
       why: "Big data is described by five characteristics, not size alone; sensors streaming readings are a classic source of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "Velocity is the speed at which data arrives.", 1: "Volume is the amount of data.", 3: "Value is the benefit gained from the data." },
       why: "Veracity is the truthfulness or reliability of the data: data from social media, for example, may be inaccurate or biased.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-10", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "Velocity, the speed data arrives, is one of the five Vs.", 2: "Volume, the amount of data, is one of the five Vs.", 3: "Value, the benefit the data brings, is one of the five Vs." },
       why: "The five Vs are volume, velocity, variety, veracity and value. Visibility is not one of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-11", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -423,7 +423,7 @@
       answer: 0,
       wrong: { 1: "Inventory valuation uses cost records, not live demand data.", 2: "Financial statements report past results; they do not set prices.", 3: "Depreciation spreads an asset's cost; it does not use demand data." },
       why: "Live data on demand and competitors lets the airline adjust prices quickly (dynamic pricing), one of the main uses of big data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-12", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0],
       why: "Analytics is the examination of data for patterns and conclusions. Big data is too large and varied for ordinary tools, and much of it, such as social media, comes from outside.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -445,7 +445,7 @@
       answer: 2,
       wrong: { 0: "Storing sensor readings adds to storage costs.", 1: "Engineers are still needed; the data tells them when to act.", 3: "The data is for running the machines, not for financial reporting." },
       why: "Using sensor data to predict failures lets maintenance be planned, cutting the cost of breakdowns and lost production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-14", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: 1,
       wrong: { 0: "Fixed rows and columns describe structured data.", 2: "Data with no set format is unstructured.", 3: "Accuracy is a matter of veracity, not of the type of data." },
       why: "Semi-structured data, such as emails, XML or JSON files, has tags or markers that organise it but does not fit a fixed table.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-15", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: [0, 2],
       wrong: { 1: "Big data improves the information for budgets; it does not replace planning.", 3: "Forecasts become better informed but are never guaranteed.", 4: "Large data sets need stronger controls, not none." },
       why: "Big data lets forecasts draw on many more variables, and detailed operational data helps identify cost drivers more precisely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3b: types of data, descriptive and inferential analysis
     {
@@ -489,7 +489,7 @@
       cols: ["Nominal", "Ordinal", "Discrete", "Continuous"],
       answer: [2, 3, 0, 1],
       why: "Complaints are counted (discrete); time is measured (continuous); regions are categories with no order (nominal); ratings are categories in a natural order (ordinal).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-02", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 3,
       wrong: { 0: "Weight is an amount, not a category label.", 1: "Weight is an amount, not an ordered category.", 2: "Weight is measured and can take any value in a range, so it is not discrete." },
       why: "Weight is found by measuring and can take any value within a range, so it is continuous numerical data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-03", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -507,7 +507,7 @@
       answer: 1,
       wrong: { 0: "The grades have a natural order from lowest to highest risk, so they are not nominal.", 2: "The grades are categories, not counts.", 3: "The grades are categories, not measurements." },
       why: "The grades are categories with a natural order, but the gaps between them cannot be measured: ordinal data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-04", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -516,7 +516,7 @@
       answer: 2,
       wrong: { 0: "Payment methods have no natural order.", 1: "The methods are labels, not counts.", 3: "The methods are labels, not measurements." },
       why: "Payment method is a category with no natural order, so it is nominal (categorical) data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-05", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       answer: [1, 3],
       wrong: { 0: "Time is measured and can take any value: continuous.", 2: "Temperature is measured on a continuous scale.", 4: "Length is measured and can take any value: continuous." },
       why: "Units sold and staff absent are counted in whole numbers, so they can take only separate values: discrete data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       answer: 3,
       wrong: { 0: "Descriptive analysis would only summarise the 200 replies, not estimate for all members.", 1: "Prescriptive analytics recommends an action; Kofi is estimating a proportion.", 2: "Diagnostic analytics explains why something happened." },
       why: "Kofi draws a conclusion about the whole population of members from a sample: inferential analysis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -549,7 +549,7 @@
       answer: 0,
       wrong: { 1: "Sana draws no conclusion beyond the data she has: all branches, last year.", 2: "Nothing is forecast; the figures are past results.", 3: "Sana uses every branch, not a sample." },
       why: "Summarising the data collected with averages and charts, without generalising beyond it, is descriptive analysis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-08", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       cols: ["Descriptive", "Inferential"],
       answer: [0, 1, 0, 1],
       why: "Charts and averages of the data held describe it; estimating for all output from a sample is inferential.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-09", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
       answer: 3,
       wrong: { 0: "Nominal categories have no natural order.", 1: "Discrete data is numerical counts, not categories.", 2: "Continuous data is numerical measurement, not categories." },
       why: "Ordinal data is categorical with a natural order, such as ratings from poor to excellent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: codes are labels, so they are categorical; statement 1 is true.", 2: "Statement 2 is false: adding or averaging product codes means nothing.", 3: "Statement 1 is true: measurements such as time can take any value in a range." },
       why: "Continuous data comes from measuring and can take any value in a range. Numbers used only as labels are categorical data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-11", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -590,7 +590,7 @@
       answer: 2,
       wrong: { 0: "Region is a category with no order: nominal.", 1: "Colour is a category with no order: nominal.", 3: "Ratings are ordered categories: ordinal." },
       why: "The number of faults is a count, so it is numerical (discrete) data, not categorical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-12", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Ordinal categories have an order; nominal data has no amounts to average, so only the mode suits it; discrete data takes separate values; a biased sample gives misleading inferences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: 1,
       wrong: { 0: "Colours cannot be added, so they have no mean.", 2: "Colours have no natural order, so they have no middle value.", 3: "Standard deviation measures spread, not an average, and needs numbers." },
       why: "Colour is nominal data: the only meaningful average is the mode, the most common colour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -628,16 +628,16 @@
       answer: [1, 3],
       wrong: { 0: "Describing only the data collected is descriptive analysis.", 2: "Inferential analysis works from a sample; a full census is not needed.", 4: "Inferential methods are widely used with numerical data." },
       why: "Inferential analysis generalises from a sample to the population, so there is always some risk that the sample does not reflect the whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-15", o: "b3b", type: "mc", marks: 2, diff: 3,
-      stem: "Mei records the time taken to serve each customer at Larch Bank, rounded to the nearest whole minute. What kind of data is she recording?",
+      stem: "Mei uses a stopwatch to time how long it takes to serve each customer at Larch Bank. What kind of data is she recording?",
       options: ["Discrete", "Ordinal", "Nominal", "Continuous"],
       answer: 3,
-      wrong: { 0: "Rounding to whole minutes does not turn a measurement into a count.", 1: "Serving times are amounts, not ordered categories.", 2: "Serving times are amounts, not labels." },
-      why: "Time is measured and can take any value in a range; recording it to the nearest minute does not change that, so it is continuous.",
-      rev: []
+      wrong: { 0: "Discrete data is counted; serving time is measured and can take any value in a range.", 1: "Serving times are amounts, not ordered categories.", 2: "Serving times are amounts, not labels." },
+      why: "Time is found by measuring and can take any value within a range, so serving times are continuous numerical data.",
+      rev: ['fact']
     },
     // b3c: mean, median and mode
     {
@@ -647,7 +647,7 @@
       answer: { value: 15, dp: 0, unit: "deliveries" },
       steps: ["Σx = 14 + 9 + 17 + 12 + 20 + 11 + 15 + 22 = 120.", "n = 8.", "Mean = 120 / 8 = 15."],
       why: "The arithmetic mean is the sum of the values divided by the number of values: x̄ = Σx / n.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -656,7 +656,7 @@
       answer: 1,
       wrong: { 0: "12 is the lower of the two middle values; with an even number of values take the mean of both.", 2: "13.83 is the mean (83 / 6), not the median.", 3: "14.5 averages the two middle values of the unsorted list (17 and 12); sort first." },
       why: "In order: 9, 11, 12, 14, 17, 20. With six values the median is the mean of the 3rd and 4th: (12 + 14) / 2 = 13.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-03", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: 2,
       wrong: { 0: "6.95 is the mean size (695 / 100), not the mode.", 1: "7 is the median size (the 50th and 51st pairs), not the mode.", 3: "30 is the highest frequency; the mode is the size that has it." },
       why: "The mode is the value that occurs most often. Size 8 sold the most pairs (30), so the modal size is 8.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: { value: 47, dp: 0, unit: "$" },
       steps: ["Midpoints x: 10, 30, 50, 70, 90.", "Σfx = 10 x 10 + 25 x 30 + 40 x 50 + 20 x 70 + 5 x 90 = 100 + 750 + 2,000 + 1,400 + 450 = 4,700.", "Σf = 10 + 25 + 40 + 20 + 5 = 100.", "Mean = 4,700 / 100 = $47."],
       why: "For grouped data x̄ = Σfx / Σf, with each class midpoint standing for the values in that class, so the result is an estimate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
       answer: 1,
       wrong: { 0: "19.5 uses the lower limit of each class instead of its midpoint (390 / 20).", 2: "30.0 is a simple average of the four midpoints, ignoring the frequencies.", 3: "122.5 divides Σfx by the number of classes (4) instead of by Σf (20)." },
       why: "Midpoints 15, 25, 35, 45. Σfx = 90 + 250 + 105 + 45 = 490; Σf = 20; mean = 490 / 20 = 24.5 minutes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-06", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -694,7 +694,7 @@
       answer: { value: 1.32, dp: 2, unit: "faults" },
       steps: ["Σfx = 0 x 12 + 1 x 20 + 2 x 10 + 3 x 6 + 4 x 2 = 0 + 20 + 20 + 18 + 8 = 66.", "Σf = 12 + 20 + 10 + 6 + 2 = 50.", "Mean = 66 / 50 = 1.32."],
       why: "For a frequency table x̄ = Σfx / Σf: weight each value by how often it occurs and divide by the total number of kettles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-07", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       cols: ["Mean", "Median", "Mode"],
       answer: [2, 1, 0],
       why: "The mode gives the most popular size; the median is not pulled up by a few extreme prices; only the mean times the number of items gives the total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -722,11 +722,11 @@
       answer: [0, 3],
       wrong: { 1: "The mean uses every value's size; the median depends only on the middle position.", 2: "The value that occurs most often is the mode.", 4: "Only the mean times n gives the total." },
       why: "The median is the middle value in order, so half the data lies at or below it, and a very large or small value at either end does not move it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-09", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Tamsin adds one more week's sales to a list of weekly sales figures. The new figure is far larger than any other week's. What happens to the averages?",
+      stem: "Tamsin adds one more week's sales to a list of 30 weekly sales figures that lie close together. The new figure is far larger than any other week's. What happens to the averages?",
       options: [
         "The mean rises by more than the median",
         "The median rises by more than the mean",
@@ -736,7 +736,7 @@
       answer: 0,
       wrong: { 1: "The median moves by at most half a position in the list; the mean takes in the full size of the new value.", 2: "A single new value cannot become the mode unless it repeats an existing value.", 3: "Each average reacts differently: only the mean uses the value's size." },
       why: "The mean includes the size of every value, so one extreme value pulls it up sharply; the median depends only on the middle position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-10", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: { value: 3700, dp: 0, unit: "$" },
       steps: ["Total of five weeks = mean x n = 4,200 x 5 = $21,000.", "Four known weeks = 3,900 + 4,500 + 4,100 + 4,800 = $17,300.", "Fifth week = 21,000 − 17,300 = $3,700."],
       why: "Since x̄ = Σx / n, the total is the mean multiplied by n; the missing value is the total less the known values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-11", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -753,16 +753,16 @@
       answer: 3,
       wrong: { 0: "47.5 uses position n / 2 = 3.5; the median is at (n + 1) / 2 = 4th.", 1: "61 is the middle (4th) figure of the unsorted list; sort first.", 2: "49.57 is the mean (347 / 7), not the median." },
       why: "In order: 38, 44, 46, 49, 52, 57, 61. The median is at position (7 + 1) / 2 = 4th, which is 49.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-12", o: "b3c", type: "num", marks: 2, diff: 3,
-      stem: "The ages of Kerrow Ltd's 40 staff are shown below. Note the class widths differ. Using class midpoints, what is the estimated mean age, to one decimal place?",
-      table: { caption: "Staff by age", head: ["Age (years)", "Staff"], rows: [["20 to under 30", 8], ["30 to under 40", 12], ["40 to under 60", 15], ["60 to under 70", 5]] },
-      answer: { value: 42.4, dp: 1, unit: "years" },
-      steps: ["Midpoints: 25, 35, 50, 65 (the 40 to under 60 class has midpoint 50).", "Σfx = 8 x 25 + 12 x 35 + 15 x 50 + 5 x 65 = 200 + 420 + 750 + 325 = 1,695.", "Σf = 40.", "Mean = 1,695 / 40 = 42.375, or 42.4 years."],
+      stem: "The ages of Kerrow Ltd's 48 staff are shown below. Note the class widths differ. Using class midpoints, what is the estimated mean age, to one decimal place?",
+      table: { caption: "Staff by age", head: ["Age (years)", "Staff"], rows: [["20 to under 30", 8], ["30 to under 40", 12], ["40 to under 60", 20], ["60 to under 70", 8]] },
+      answer: { value: 44.6, dp: 1, unit: "years" },
+      steps: ["Midpoints: 25, 35, 50, 65 (the 40 to under 60 class has midpoint 50).", "Σfx = 8 x 25 + 12 x 35 + 20 x 50 + 8 x 65 = 200 + 420 + 1,000 + 520 = 2,140.", "Σf = 8 + 12 + 20 + 8 = 48.", "Mean = 2,140 / 48 = 44.58, or 44.6 years."],
       why: "Each class midpoint is halfway between its limits, whatever the class width; then x̄ = Σfx / Σf.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -771,7 +771,7 @@
       answer: 2,
       wrong: { 0: "The mean is the total divided by the number of values.", 1: "The mode is the value that occurs most often.", 3: "The range is the highest value less the lowest, a measure of spread." },
       why: "The median is the value in the middle position, (n + 1) / 2, once the data is in order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: data can have two or more modes, or none; statement 1 is true.", 2: "Statement 2 is false: two values can tie as most frequent.", 3: "Statement 1 is true: the exact values within each class are not known." },
       why: "Midpoints stand in for the unknown values in each class, so a grouped mean is an estimate. A data set may have more than one mode, or none.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -794,33 +794,33 @@
       answer: 3,
       wrong: { 0: "This is a disadvantage: a mean of 2.4 children describes no actual family.", 1: "This is a disadvantage: one very large value pulls the mean up.", 2: "This is a disadvantage: in skewed data the mean may not be typical." },
       why: "Using every value is an advantage of the mean: it reflects all the data and can be used in further calculations such as the standard deviation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3d: variance, standard deviation and coefficient of variation
     {
       id: "b3d-01", o: "b3d", type: "num", marks: 2, diff: 2,
-      stem: "Bramble Tours received 2, 4, 4, 6 and 9 bookings on five days. What is the standard deviation of daily bookings, to two decimal places?",
+      stem: "Bramble Tours received 2, 4, 4, 6 and 9 bookings on five days. Taking these five days as the whole population, what is the standard deviation of daily bookings, to two decimal places?",
       answer: { value: 2.37, dp: 2, unit: "bookings" },
       steps: ["Mean = (2 + 4 + 4 + 6 + 9) / 5 = 25 / 5 = 5.", "Deviations: −3, −1, −1, 1, 4.", "Squared: 9, 1, 1, 1, 16; total = 28.", "Variance = 28 / 5 = 5.6.", "σ = √5.6 = 2.366, or 2.37."],
       why: "σ = √(Σ(x − x̄)² / n): square each deviation from the mean, take the mean of the squares, then the square root.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-02", o: "b3d", type: "mc", marks: 2, diff: 2,
-      stem: "Weekly output at Ferro Castings over five weeks was 10, 14, 12, 16 and 8 hundred units. What is the variance of weekly output (in hundreds of units squared)?",
+      stem: "Weekly output at Ferro Castings over five weeks was 10, 14, 12, 16 and 8 hundred units. Taking these five weeks as the whole population, what is the variance of weekly output (in hundreds of units squared)?",
       options: ["2.83", "8", "10", "40"],
       answer: 1,
       wrong: { 0: "2.83 is the standard deviation (√8), not the variance.", 2: "10 divides the squared deviations by n − 1 (4); the formula sheet divides by n.", 3: "40 is the total of the squared deviations, not yet divided by n." },
       why: "Mean = 60 / 5 = 12. Squared deviations: 4, 4, 0, 16, 16 = 40. Variance = 40 / 5 = 8.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-03", o: "b3d", type: "num", marks: 2, diff: 3,
-      stem: "A machine at Glenholm Packaging filled 30, 36, 33, 27 and 39 boxes in five hours. What is the coefficient of variation of hourly output, as a percentage to one decimal place?",
+      stem: "A machine at Glenholm Packaging filled 30, 36, 33, 27 and 39 boxes in five hours. Taking these five hours as the whole population, what is the coefficient of variation of hourly output, as a percentage to one decimal place?",
       answer: { value: 12.9, dp: 1, unit: "%" },
       steps: ["Mean = (30 + 36 + 33 + 27 + 39) / 5 = 165 / 5 = 33.", "Deviations: −3, 3, 0, −6, 6; squared: 9, 9, 0, 36, 36; total = 90.", "Variance = 90 / 5 = 18; σ = √18 = 4.243.", "CV = 4.243 / 33 = 0.1286, or 12.9%."],
       why: "CV = σ / x̄: find the standard deviation first, then divide it by the mean and express the result as a percentage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-04", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -830,26 +830,26 @@
       answer: 2,
       wrong: { 0: "A's CV is 60 / 500 = 12%, higher than C's.", 1: "B's CV is 30 / 200 = 15%, the highest relative spread.", 3: "D has the smallest standard deviation, but its CV is 10 / 80 = 12.5%." },
       why: "Relative variability is measured by CV = σ / x̄. C's is 100 / 1,000 = 10%, the lowest of the four.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-05", o: "b3d", type: "num", marks: 2, diff: 3,
-      stem: "Over 20 days Linnet Vans recorded the number of vans off the road each day. What is the standard deviation of vans off the road a day, to two decimal places?",
+      stem: "Over 20 days Linnet Vans recorded the number of vans off the road each day. Taking these 20 days as the whole population, what is the standard deviation of vans off the road a day, to two decimal places?",
       table: { caption: "Vans off the road", head: ["Vans (x)", "Days (f)"], rows: [[1, 4], [2, 6], [3, 8], [4, 2]] },
       answer: { value: 0.92, dp: 2, unit: "vans" },
       steps: ["Σf = 20; Σfx = 4 + 12 + 24 + 8 = 48; mean = 48 / 20 = 2.4.", "Σfx² = 4 x 1 + 6 x 4 + 8 x 9 + 2 x 16 = 4 + 24 + 72 + 32 = 132.", "Σfx² / Σf = 132 / 20 = 6.6.", "Variance = 6.6 − 2.4² = 6.6 − 5.76 = 0.84.", "σ = √0.84 = 0.917, or 0.92."],
       why: "For a frequency distribution σ = √(Σfx² / Σf − (Σfx / Σf)²): the mean of the squares less the square of the mean, then the root.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-06", o: "b3d", type: "mc", marks: 2, diff: 3,
-      stem: "The table shows the daily output of 20 workers at Merrow Textiles. Using class midpoints, what is the standard deviation of daily output?",
+      stem: "The table shows the daily output of 20 workers at Merrow Textiles. Taking the 20 workers as the whole population and using class midpoints, what is the standard deviation of daily output?",
       table: { caption: "Daily output", head: ["Units", "Workers"], rows: [["0 to under 10", 5], ["10 to under 20", 10], ["20 to under 30", 5]] },
       options: ["16.58 units", "7.07 units", "16.12 units", "50.00 units"],
       answer: 1,
       wrong: { 0: "16.58 is √275: the mean squared (225) was left out.", 2: "16.12 is √(275 − 15): the mean was subtracted without being squared.", 3: "50 is the variance; take its square root." },
       why: "Midpoints 5, 15, 25. Σfx = 300, mean 15. Σfx² = 125 + 2,250 + 3,125 = 5,500; 5,500 / 20 = 275. Variance = 275 − 225 = 50; σ = √50 = 7.07.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-07", o: "b3d", type: "mr", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: [0, 1],
       wrong: { 2: "Squared deviations are never negative, so σ is zero or positive.", 3: "When means differ, relative risk is judged by the CV, not σ alone.", 4: "Extreme values have large deviations, which squaring makes larger still." },
       why: "σ is the square root of the variance, so it is in the data's own units, and variance = σ².",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-08", o: "b3d", type: "match", marks: 2, diff: 3,
@@ -878,7 +878,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A constant moves the mean and every value equally, so deviations do not change. Doubling doubles σ but quadruples the variance. No deviations means σ = 0. CV is $ divided by $, so it has no units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-09", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -886,7 +886,7 @@
       answer: { value: 32, dp: 0, unit: "%" },
       steps: ["CV = σ / x̄ = 4 / 12.5 = 0.32.", "As a percentage: 0.32 x 100 = 32%."],
       why: "The coefficient of variation is the standard deviation divided by the mean, often shown as a percentage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-10", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -895,7 +895,7 @@
       answer: 2,
       wrong: { 0: "σ is an absolute measure: a larger project will tend to have a larger σ whatever its relative risk.", 1: "Variance, like σ, is absolute and grows with the size of the figures.", 3: "The range is absolute and depends on only the two extreme values." },
       why: "CV = σ / x̄ scales spread by the mean, so it compares relative risk between data sets of different size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-11", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -904,7 +904,7 @@
       answer: 0,
       wrong: { 1: "The CV is the standard deviation divided by the mean.", 2: "The mean is an average, not a measure of spread.", 3: "The range is the highest value less the lowest." },
       why: "Variance = σ²: the mean of the squared deviations from the mean, before the square root is taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-12", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -919,15 +919,15 @@
       answer: 1,
       wrong: { 0: "Adams' CV is 1,200 / 8,000 = 15%, below Baker's 18%.", 2: "Baker's σ of $900 is lower than Adams' $1,200.", 3: "Baker's CV is 900 / 5,000 = 18%, the higher of the two." },
       why: "Adams' σ ($1,200) is higher, but relative to the mean his CV is 15% against Baker's 18%, so Adams' sales are relatively more consistent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-13", o: "b3d", type: "num", marks: 2, diff: 2,
-      stem: "Six branches of Holt Opticians made 5, 8, 10, 12, 15 and 10 sales yesterday. What is the standard deviation of sales per branch, to two decimal places?",
+      stem: "Six branches of Holt Opticians made 5, 8, 10, 12, 15 and 10 sales yesterday. Taking the six branches as the whole population, what is the standard deviation of sales per branch, to two decimal places?",
       answer: { value: 3.11, dp: 2, unit: "sales" },
       steps: ["Mean = (5 + 8 + 10 + 12 + 15 + 10) / 6 = 60 / 6 = 10.", "Deviations: −5, −2, 0, 2, 5, 0.", "Squared: 25, 4, 0, 4, 25, 0; total = 58.", "Variance = 58 / 6 = 9.667.", "σ = √9.667 = 3.109, or 3.11."],
       why: "σ = √(Σ(x − x̄)² / n), dividing by n, the number of values, as the formula sheet does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-14", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: CV scales σ by the mean.", 1: "Statement 1 is also true: σ is based on deviations from the mean.", 3: "Both statements describe these measures correctly." },
       why: "σ is built from each value's deviation from the mean; CV = σ / x̄ removes the effect of size, so data sets with different means can be compared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-15", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -945,7 +945,7 @@
       answer: 3,
       wrong: { 0: "The range, highest less lowest, measures spread.", 1: "The standard deviation measures spread around the mean.", 2: "The variance, σ², measures spread around the mean." },
       why: "The median is an average (a measure of central tendency), not a measure of how spread out the data is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3e: expected values
     {
@@ -955,7 +955,7 @@
       answer: { value: 20000, dp: 0, unit: "$" },
       steps: ["0.25 x 40,000 = 10,000.", "0.5 x 25,000 = 12,500.", "0.25 x (10,000) = (2,500).", "EV = 10,000 + 12,500 − 2,500 = $20,000."],
       why: "EV = Σpx: each outcome multiplied by its probability, then added; a loss enters as a negative value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-02", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -964,7 +964,7 @@
       answer: 2,
       wrong: { 0: "1,400 is the most likely outcome, not the expected value.", 1: "1,467 is a simple average of the three outcomes, ignoring the probabilities.", 3: "2,000 is the best outcome, not the weighted average." },
       why: "EV = 0.2 x 1,000 + 0.5 x 1,400 + 0.3 x 2,000 = 200 + 700 + 600 = 1,500 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-03", o: "b3e", type: "num", marks: 2, diff: 2,
@@ -973,7 +973,7 @@
       answer: { value: 33, dp: 0, unit: "$000" },
       steps: ["EV small = 0.3 x 20 + 0.5 x 30 + 0.2 x 35 = 6 + 15 + 7 = 28.", "EV large = 0.3 x (10) + 0.5 x 40 + 0.2 x 80 = −3 + 20 + 16 = 33.", "The large café has the higher EV: $33,000."],
       why: "A risk-neutral decision maker works out EV = Σpx for each option and picks the highest EV of profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-04", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
       answer: 1,
       wrong: { 0: "A has the best worst outcome ($50,000), the choice of a cautious (maximin) approach; its EV is only $50,000.", 2: "C has the best possible outcome ($120,000), but its EV is $54,000.", 3: "The EVs differ: A $50,000, B $58,000, C $54,000." },
       why: "EV A = 50; EV B = 4 + 30 + 24 = 58; EV C = −12 + 30 + 36 = 54 ($000). Plan B has the highest EV.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-05", o: "b3e", type: "mr", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
       answer: [0, 2],
       wrong: { 1: "EV works with any number of outcomes.", 3: "EV weights outcomes by their own probabilities, which can differ.", 4: "The EV is a weighted average, often not the most likely outcome." },
       why: "EV is a long-run average, best for repeated decisions, and it looks only at the average, not at the spread of outcomes or the risk a decision maker will accept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-06", o: "b3e", type: "match", marks: 2, diff: 3,
@@ -1011,7 +1011,7 @@
       cols: ["Risk-averse", "Risk-neutral", "Risk-seeking"],
       answer: [1, 2, 0],
       why: "Choosing on EV alone ignores spread (risk-neutral); chasing the best outcome (maximax) is risk-seeking; protecting against the worst (maximin) is risk-averse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-07", o: "b3e", type: "num", marks: 2, diff: 2,
@@ -1019,7 +1019,7 @@
       answer: { value: 4550, dp: 0, unit: "$" },
       steps: ["Probability of the loss = 1 − 0.4 − 0.35 = 0.25.", "0.4 x 12,000 = 4,800.", "0.35 x 5,000 = 1,750.", "0.25 x (8,000) = (2,000).", "EV = 4,800 + 1,750 − 2,000 = $4,550."],
       why: "Probabilities of all outcomes total 1, so the missing one is found first; then EV = Σpx, with the loss as a negative value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-08", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: 1,
       wrong: { 0: "285 is the expected demand in sandwiches, not yet multiplied by $4.", 2: "$1,200 uses the simple average demand of 300, ignoring the probabilities.", 3: "$1,600 uses the highest demand, 400." },
       why: "Expected demand = 0.35 x 200 + 0.45 x 300 + 0.2 x 400 = 70 + 135 + 80 = 285; x $4 = $1,140.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-09", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -1037,7 +1037,7 @@
       answer: 1,
       wrong: { 0: "In a one-off decision the actual outcome may be far from the EV, which may not even be possible.", 2: "With no risk there is one outcome, so no probabilities are needed.", 3: "EV is needed precisely because outcomes are uncertain." },
       why: "EV is the average result over many repetitions, so it is most reliable for decisions that recur many times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-10", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1046,7 +1046,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: EV is a weighted average and is often not a possible outcome; statement 1 is true.", 2: "Statement 2 is false: an EV of 1,550 units can arise when only 1,000 or 2,000 is possible.", 3: "Statement 1 is true: the outcomes listed must cover every possibility." },
       why: "The listed outcomes cover all possibilities, so their probabilities total 1. The EV is a weighted average, which often falls between the possible outcomes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-11", o: "b3e", type: "mc", marks: 2, diff: 3,
@@ -1060,7 +1060,7 @@
       answer: 2,
       wrong: { 0: "Q's expected cost ($8,800) is lower than P's $9,000, so P is not the cheaper choice.", 1: "$2,000 compares P with Q's most likely charge ($7,000), not its expected cost.", 3: "$667 uses a simple average of Q's charges ($9,667), ignoring the probabilities." },
       why: "EV of Q = 0.5 x 7,000 + 0.3 x 9,000 + 0.2 x 13,000 = 3,500 + 2,700 + 2,600 = $8,800, which is $200 less than P's fixed $9,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-12", o: "b3e", type: "num", marks: 2, diff: 3,
@@ -1068,7 +1068,7 @@
       answer: { value: 840, dp: 0, unit: "$" },
       steps: ["Cost = 300 x $5 = $1,500 whatever the demand.", "Demand 200: profit = 200 x 9 − 1,500 = 1,800 − 1,500 = $300.", "Demand 300: profit = 300 x 9 − 1,500 = 2,700 − 1,500 = $1,200.", "EV = 0.4 x 300 + 0.6 x 1,200 = 120 + 720 = $840."],
       why: "Work out the profit for each possible demand first (the purchase cost is fixed), then weight each profit by its probability: EV = Σpx.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-13", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -1077,7 +1077,7 @@
       answer: 2,
       wrong: { 0: "0.3 is the probability of a sale on one call, not the expected number.", 1: "30 is 0.3 x 100, not 0.3 x 200.", 3: "140 is the expected number of calls that do not lead to a sale." },
       why: "Expected sales = probability x number of calls = 0.3 x 200 = 60.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-14", o: "b3e", type: "match", marks: 2, diff: 2,
@@ -1090,7 +1090,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1],
       why: "If losses are large or likely the EV is negative. Probabilities often come from records or judgement. A risk-averse manager may give up some EV to avoid a bad outcome.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-15", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -1104,7 +1104,7 @@
       answer: 2,
       wrong: { 0: "Each outcome's value is the x in Σpx.", 1: "Each outcome's probability is the p in Σpx.", 3: "The probabilities must cover every outcome and total 1." },
       why: "EV = Σpx needs only the outcomes and their probabilities. Attitude to risk matters when deciding whether to rely on the EV, not in calculating it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3f: the normal distribution
     {
@@ -1113,7 +1113,7 @@
       answer: { value: 39.44, dp: 2, unit: "%" },
       steps: ["z = (90 − 80) / 8 = 1.25.", "Table at z = 1.25: 0.3944, the area between the mean and 90 seconds.", "0.3944 = 39.44%."],
       why: "The table gives the area between the mean and z directly, so with one value at the mean no adding or subtracting is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-02", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1122,7 +1122,7 @@
       answer: 2,
       wrong: { 0: "0.0456 counts both tails (above $1,300 and below $700).", 1: "0.4772 is the table value: the area between $1,000 and $1,300, not above $1,300.", 3: "0.9772 is the probability of sales below $1,300." },
       why: "z = (1,300 − 1,000) / 150 = 2.00; table 0.4772. Area above = 0.5 − 0.4772 = 0.0228.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-03", o: "b3f", type: "num", marks: 2, diff: 2,
@@ -1130,7 +1130,7 @@
       answer: { value: 88.49, dp: 2, unit: "%" },
       steps: ["z = (66 − 60) / 5 = 1.20.", "Table at z = 1.20: 0.3849 (between 60 and 66 minutes).", "Below 60 minutes: 0.5.", "Below 66 minutes = 0.5 + 0.3849 = 0.8849, or 88.49%."],
       why: "Everything below the mean is 0.5 of the area; add the table area between the mean and the value above it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-04", o: "b3f", type: "mc", marks: 2, diff: 3,
@@ -1139,7 +1139,7 @@
       answer: 3,
       wrong: { 0: "0.0919 subtracts the two areas, which is right only when both values lie on the same side of the mean.", 1: "0.2255 is the probability of output outside the range.", 2: "0.4332 covers only 100 to 115 units, leaving out 90 to 100." },
       why: "z for 90 = −1.00, area 0.3413; z for 115 = 1.50, area 0.4332. The values are on opposite sides of the mean, so add: 0.7745.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-05", o: "b3f", type: "mc", marks: 2, diff: 3,
@@ -1148,7 +1148,7 @@
       answer: 0,
       wrong: { 1: "0.1151 is everything above 430 kg; the part above 450 kg must be taken out.", 2: "0.4772 is the area from 400 kg to 450 kg.", 3: "0.8621 adds the two areas; both values are above the mean, so subtract." },
       why: "z for 430 = 1.20, area 0.3849; z for 450 = 2.00, area 0.4772. Same side of the mean, so subtract: 0.4772 − 0.3849 = 0.0923.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-06", o: "b3f", type: "mr", marks: 2, diff: 2,
@@ -1163,7 +1163,7 @@
       answer: [0, 2],
       wrong: { 1: "About 68% lie within one standard deviation; about 95% lie within two.", 3: "The tails come ever closer to the axis but never touch it.", 4: "The normal curve is symmetrical, not skewed." },
       why: "The bell curve is symmetrical about its mean, so the mean, the median (the middle) and the mode (the peak) all coincide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-07", o: "b3f", type: "match", marks: 2, diff: 2,
@@ -1177,7 +1177,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The curve is symmetrical, so half lies above the mean. About 68% (not half) lies within 1σ, and about 99.7% within 3σ. The total area is 1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-08", o: "b3f", type: "num", marks: 2, diff: 1,
@@ -1185,7 +1185,7 @@
       answer: { value: 2.1, dp: 2 },
       steps: ["z = (x − μ) / σ.", "z = (834 − 750) / 40 = 84 / 40 = 2.10."],
       why: "The z-score is the number of standard deviations a value lies from the mean: z = (x − μ) / σ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-09", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1206,7 +1206,7 @@
       answer: 1,
       wrong: { 0: "A's tall, narrow curve shows values packed closely around the mean: a smaller σ.", 2: "Both curves peak at 100 g, so the means are equal.", 3: "Both curves peak at 100 g, so the means are equal." },
       why: "Both curves are centred on 100 g. B's lower, wider curve shows its weights spread further from the mean, so B has the larger standard deviation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-10", o: "b3f", type: "num", marks: 2, diff: 3,
@@ -1214,7 +1214,7 @@
       answer: { value: 1670, dp: 0, unit: "rods" },
       steps: ["z = (530 − 500) / 20 = 1.50.", "Table at z = 1.50: 0.4332.", "Area above 530 mm = 0.5 − 0.4332 = 0.0668.", "Expected rejects = 0.0668 x 25,000 = 1,670 rods."],
       why: "The table gives the area from the mean to z; the tail above is 0.5 less that area, and the expected number is that proportion of the batch.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-11", o: "b3f", type: "num", marks: 2, diff: 3,
@@ -1222,7 +1222,7 @@
       answer: { value: 1029.4, dp: 1, unit: "g" },
       steps: ["Area between the mean and the point = 0.5 − 0.025 = 0.4750.", "In the table, 0.4750 is at z = 1.96.", "x = μ + zσ = 1,000 + 1.96 x 15 = 1,000 + 29.4 = 1,029.4 g."],
       why: "Work backwards: find the area between the mean and the point, read z from the body of the table, then x = μ + zσ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-12", o: "b3f", type: "mc", marks: 2, diff: 1,
@@ -1231,7 +1231,7 @@
       answer: 0,
       wrong: { 1: "z divides by σ, not by the variance σ².", 2: "z is a number of standard deviations, not a percentage.", 3: "The median equals the mean in a normal distribution; it is not the unit of z." },
       why: "z = (x − μ) / σ, so it counts the standard deviations between the value and the mean.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-13", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1240,7 +1240,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: the curve is symmetrical, so the area for −z equals the area for z.", 1: "Statement 1 is also true: that is exactly what the table shows.", 3: "Both statements describe how the table is used." },
       why: "The table gives the area between the mean and z; as the curve is symmetrical, the same area applies below the mean for a negative z.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-14", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1254,7 +1254,7 @@
       answer: 3,
       wrong: { 0: "True: the tails stretch out indefinitely, ever closer to the axis.", 1: "True: the mean sets where it sits and σ how wide it is.", 2: "True: the area between two points is the probability of a value between them." },
       why: "The curve is symmetrical with its peak at the mean, so the mode equals the mean and does not lie above it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-15", o: "b3f", type: "num", marks: 2, diff: 2,
@@ -1262,7 +1262,7 @@
       answer: { value: 4.01, dp: 2, unit: "%" },
       steps: ["z = (19.5 − 30) / 6 = −1.75.", "Table at z = 1.75: 0.4599 (between 19.5 and 30 days).", "Area below 19.5 days = 0.5 − 0.4599 = 0.0401, or 4.01%."],
       why: "A negative z is read from the table as positive because the curve is symmetrical; the tail below is 0.5 less the table area.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
