@@ -176,7 +176,7 @@
       answer: 1,
       wrong: { 0: "Costs are paid during production, but the design has already fixed most of them.", 2: "The cost gap compares the estimated cost with the target cost, so it is measured before production, from estimates.", 3: "The target price comes from market research before design; by launch the design, and most of the cost, is fixed." },
       why: "Most of a product's cost is locked in by design choices (parts, materials, processes). Target costing works before production begins, while those choices can still change.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -225,7 +225,7 @@
     },
     {
       id: "c4a-19", o: "c4a", type: "mc", marks: 2, diff: 2,
-      stem: "Tomasz, finance director at Orwell Medical, notes that most of the cash its new scanner will cost over its life will be spent after launch, on production, servicing and support. A life-cycle costing review also finds that most of that cost is committed much earlier. Where should Orwell put most of its cost-control effort?",
+      stem: "Tomasz, finance director at Orwell Medical, notes that most of the cash its new scanner will cost over its life will be spent after launch, on production, servicing and support. Applying life-cycle costing, where should Orwell put most of its cost-control effort?",
       options: ["At the design and development stage", "In maturity, when most cash is spent", "In production, through tighter standards", "In decline, by cutting support costs"],
       answer: 0,
       wrong: { 1: "Cash spent in maturity was largely committed by earlier choices, so cutting it then saves little.", 2: "Standards and variances control production costs that design choices have already largely fixed.", 3: "By the decline stage almost all of the costs have been committed and spent." },

@@ -540,7 +540,7 @@
       answer: [1, 3],
       wrong: { 0: "Wages paid are debited to wages control, with the credit to bank.", 2: "Production overhead control is debited with indirect production labour; the credit is in wages control.", 4: "When all wages are charged out the account has no balance; any balance is an accrual or prepayment of wages." },
       why: "The account collects gross wages on the debit side and charges them out on the credit side: direct labour to work in progress, indirect labour to overhead.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b2-12", o: "c1b2", type: "mc", marks: 2, diff: 1,
