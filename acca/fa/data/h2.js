@@ -60,7 +60,7 @@
       points: [
         { h: "The idea", t: "The investor reports its **share of what the associate earns**, not just the dividends it is paid, because its influence lets it affect those earnings. It is accounted for on one line, not line by line." },
         { h: "Start at cost", t: "The investment is first recorded at **cost**: what was paid for the shares. Any goodwill stays **inside** this figure and is never shown separately." },
-        { h: "Add the share of profit", t: "Each year the investment rises by the investor's **% of the associate's post-acquisition profit**. Pre-acquisition profits were paid for in the cost, so they are never added. The entry: **Dr Investment in associate, Cr Share of profit of associate**." },
+        { h: "Add the share of profit", t: "The investment rises by the investor's **% of the associate's post-acquisition profit**; pre-acquisition profits were paid for in the cost. The entry: **Dr Investment in associate, Cr Share of profit of associate**." },
         { h: "Bought during the year", t: "Only profit earned **after** the shares were bought is shared: time-apportion the year's profit after tax to the months held." },
         { h: "Statement of financial position", t: "**Investment in associate = cost + share of post-acquisition retained earnings - impairment to date**, shown as one figure in **non-current assets**." },
         { h: "Statement of profit or loss", t: "One line, **share of profit of associate**: the investor's % of the associate's **profit after tax**, less any impairment of the year. Its revenue and costs are not added." },
