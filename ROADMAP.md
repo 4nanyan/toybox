@@ -734,7 +734,14 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   the Latin-extended Inter subset (fonts rebuilt). Tested: smoke and mock tests for MA and BT, 31 MA lessons at 390
   and 320 px, every MA and BT screen at 320 and 390 px without sideways scroll (B4's spreadsheet tables scroll
   inside their own box at 320 px; ovf.js now reports this apart from failures, and skips outcomes outside the
-  syllabus). Not tested: a real phone, Safari/iOS. Next: area C (PIPELINE.md, "Current state and next step").
+  syllabus). Not tested: a real phone, Safari/iOS.
+- Area C live (2026-11-21: C1(a), C1(b), C1(c), C2, C3, C4: 32 outcomes, 32 lessons, 486 questions: 278 mc, 58
+  grids, 40 TWO-of, 110 numbers). C1(a) and C3 were each written by two writers and merged. Solved blind 485 of 486 in
+  agreement with the keys (the other, a TWO-of item with three true options, was fixed); fact-checked with every
+  figure worked again; 7 items changed (a replaced near-duplicate, flags of ambiguity or a giveaway) and solved blind
+  again, all in agreement; then stamped. Under- or over-absorption asked as a number asks for its size only, as
+  variances do. Tested: smoke and mock tests for MA and BT, 63 MA lessons at 390 and 320 px, MA screens at 320 and
+  390 px without sideways scroll. Not tested: a real phone, Safari/iOS. Next: area D (PIPELINE.md).
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

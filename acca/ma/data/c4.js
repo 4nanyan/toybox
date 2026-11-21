@@ -230,7 +230,7 @@
       answer: 0,
       wrong: { 1: "Cash spent in maturity was largely committed by earlier choices, so cutting it then saves little.", 2: "Standards and variances control production costs that design choices have already largely fixed.", 3: "By the decline stage almost all of the costs have been committed and spent." },
       why: "If design commits most life-cycle costs, cutting cost is easiest before production. This is why life-cycle costing and target costing both focus on the design stage.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-20", o: "c4a", type: "match", marks: 2, diff: 1,
