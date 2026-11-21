@@ -302,9 +302,9 @@
     {
       id: "d6a-13", o: "d6a", type: "mc", marks: 2, diff: 2,
       stem: "What is the main harm that budgetary slack causes an organisation?",
-      options: ["Most variances become adverse", "Targets become too hard to motivate", "Resources are tied up where not needed", "Budgets can no longer be flexed"],
-      answer: 2,
-      wrong: { 0: "Padded cost budgets make favourable variances more likely, not adverse ones.", 1: "Slack makes targets easier, not harder.", 3: "A padded budget can still be flexed; it is just too generous." },
+      options: ["Resources are tied up where not needed", "Most variances become adverse", "Targets become too hard to motivate", "Budgets can no longer be flexed"],
+      answer: 0,
+      wrong: { 1: "Padded cost budgets make favourable variances more likely, not adverse ones.", 2: "Slack makes targets easier, not harder.", 3: "A padded budget can still be flexed; it is just too generous." },
       why: "Slack overstates the resources needed, so money and capacity are allocated to areas that do not need them, inefficiency is hidden and favourable variances mean little.",
       rev: []
     },
@@ -537,9 +537,9 @@
     {
       id: "d6c-04", o: "d6c", type: "mc", marks: 2, diff: 2,
       stem: "In which situation is an imposed budget most suitable?",
-      options: ["Operational managers know the costs best", "Managers are experienced and want involvement", "The aim is to raise managers' commitment", "A new business must decide quickly"],
-      answer: 3,
-      wrong: { 0: "Where local knowledge matters most, participation makes better use of it.", 1: "Experienced managers who want a say are well suited to participation.", 2: "Commitment is a strength of participation, not imposition." },
+      options: ["A new business must decide quickly", "Operational managers know the costs best", "Managers are experienced and want involvement", "The aim is to raise managers' commitment"],
+      answer: 0,
+      wrong: { 1: "Where local knowledge matters most, participation makes better use of it.", 2: "Experienced managers who want a say are well suited to participation.", 3: "Commitment is a strength of participation, not imposition." },
       why: "Imposed budgets are quick and keep plans consistent with strategy. They suit new businesses, crises, small firms and managers without the skill to budget.",
       rev: []
     },
