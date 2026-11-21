@@ -739,7 +739,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Automatic capture still has running costs: subscriptions, maintenance, storage and security. A software licence is money spent on capturing data, so it is direct. Time wasted on unneeded reports follows from having the data (information overload), so it is indirect.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-13", o: "a2c", type: "mc", marks: 2, diff: 3,
