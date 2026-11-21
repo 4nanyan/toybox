@@ -4271,9 +4271,7 @@
         "Adjusted quarter 2 = 1.10 − 0.01 = 1.09."
       ],
       "why": "Multiplicative indices average 1, so four quarterly indices must total 4. The excess of 0.04 is shared equally: 0.01 comes off each quarter.",
-      "rev": [
-        "fact"
-      ]
+      "rev": ['solve', 'fact']
     },
     {
       "id": "b2g-08",
