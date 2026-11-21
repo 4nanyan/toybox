@@ -498,7 +498,7 @@
         "Distribution, administration and finance costs come below gross profit, so they are ignored."
       ],
       why: "Gross profit margin is gross profit divided by revenue. Only cost of sales is deducted to reach gross profit; overheads and finance costs come later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-02", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
         3: "This is the gross profit margin, before administration and distribution costs."
       },
       why: "Operating profit = $960,000 − $576,000 − $182,400 = $201,600. Margin = $201,600 ÷ $960,000 = 21.0%. Interest is a finance cost below operating profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-03", o: "f2a", type: "num", marks: 2, diff: 2,
@@ -524,7 +524,7 @@
         "ROCE = $336,000 ÷ $2,100,000 x 100% = 16.0%."
       ],
       why: "ROCE compares operating profit with the long-term capital that earns it: equity plus non-current liabilities, or total assets less current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-04", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
         3: "This divides by equity alone, leaving out the non-current liabilities."
       },
       why: "Capital employed = $1,200,000 + $600,000 = $1,800,000 (also $2,000,000 − $200,000). ROCE = $270,000 ÷ $1,800,000 = 15.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-05", o: "f2a", type: "num", marks: 2, diff: 1,
@@ -550,7 +550,7 @@
         "Current ratio = $228,000 ÷ $120,000 = 1.90."
       ],
       why: "The current ratio divides all current assets, inventory included, by all current liabilities, the overdraft included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-06", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
         3: "This is the current ratio, with inventory still included."
       },
       why: "Quick ratio = (current assets − inventory) ÷ current liabilities = ($90,000 + $30,000) ÷ $160,000 = 0.75.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-07", o: "f2a", type: "match", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Administration costs sit below gross profit, so they affect only the operating margin. Operating profit ÷ revenue x revenue ÷ capital employed gives ROCE, which uses profit before interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-08", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -585,7 +585,7 @@
         3: "Trade payables are a current liability, not a current asset."
       },
       why: "Inventory must first be sold and then the money collected, so the quick (acid test) ratio excludes it from current assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-09", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
         3: "Statement 1 is right: a very high current ratio can mean resources are not being used well."
       },
       why: "Liquidity ratios must be read against the norm for the business. Too much in current assets wastes resources; a low quick ratio is a warning, not proof of failure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-10", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -611,20 +611,20 @@
         3: "Interest comes after operating profit, so it cannot change the operating margin."
       },
       why: "With the gross margin unchanged, the fall must lie in costs between gross profit and operating profit: distribution and administration costs taking a larger share of revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-11", o: "f2a", type: "mr", marks: 2, diff: 3,
-      stem: "Which TWO of the following would increase a company's ROCE, if operating profit and everything else stay the same?",
-      options: ["Issuing new shares and keeping the cash in the bank", "Raising the operating profit margin while asset turnover stays the same", "Revaluing land upwards in the statement of financial position", "Selling unused machinery at its carrying amount and returning the cash to shareholders", "Taking out a new long-term loan and holding the cash"],
+      stem: "A company's operating profit will be the same whichever of the following it does. Which TWO of them would increase its ROCE?",
+      options: ["Issuing new shares and keeping the cash in the bank", "Repaying part of a long-term loan out of surplus cash", "Revaluing land upwards in the statement of financial position", "Selling unused machinery at its carrying amount and returning the cash to shareholders", "Taking out a new long-term loan and holding the cash"],
       answer: [1, 3],
       wrong: {
         0: "New equity raises capital employed with no rise in profit, so ROCE falls.",
         2: "A revaluation raises equity and so capital employed, which lowers ROCE.",
         4: "A long-term loan adds to capital employed, so ROCE falls."
       },
-      why: "ROCE = operating margin x asset turnover. A higher margin at the same turnover raises it, and removing idle assets cuts capital employed while profit is unchanged.",
-      rev: []
+      why: "With operating profit fixed, ROCE rises only if capital employed falls. Repaying a long-term loan cuts non-current liabilities (and cash), and returning the proceeds of idle machinery cuts equity (and assets). The interest saved on the loan does not count, as ROCE uses profit before interest.",
+      rev: ["fact"]
     },
     {
       id: "f2a-12", o: "f2a", type: "num", marks: 2, diff: 3,
@@ -636,7 +636,7 @@
         "Check: asset turnover = $5,000,000 ÷ $3,200,000 = 1.5625; 8% x 1.5625 = 12.5%."
       ],
       why: "ROCE gives operating profit from capital employed, and the operating margin links that profit to revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-13", o: "f2a", type: "mc", marks: 2, diff: 3,
@@ -644,12 +644,12 @@
       options: ["Customers are paying more quickly", "Cash balances have risen", "Trade payables have increased", "Inventory has built up"],
       answer: 3,
       wrong: {
-        0: "Faster payment lowers receivables, which pushes both ratios down or leaves them steady, not apart.",
+        0: "Faster payment turns receivables into cash, which leaves both ratios unchanged rather than moving them apart.",
         1: "More cash raises the quick ratio as well as the current ratio.",
         2: "Higher current liabilities would lower both ratios."
       },
       why: "The only difference between the ratios is inventory. A current ratio rising while the quick ratio falls points to more inventory relative to current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-14", o: "f2a", type: "num", marks: 2, diff: 2,
@@ -661,7 +661,7 @@
         "Operating profit margin = $93,000 ÷ $750,000 x 100% = 12.4%."
       ],
       why: "Operating profit is gross profit less distribution and administration costs; its margin divides it by revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-15", o: "f2a", type: "match", marks: 2, diff: 1,
@@ -670,7 +670,7 @@
       cols: ["Profitability", "Liquidity"],
       answer: [1, 0, 1, 0],
       why: "The current and quick ratios compare short-term assets with short-term debts, so they measure liquidity. ROCE and the gross margin measure how well capital and sales earn profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-16", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
         3: "Assets bought long ago at lower prices make capital employed look small, distorting ROCE: a limitation."
       },
       why: "Expressing figures as ratios is what allows firms of different sizes to be compared; it is a strength, not a limitation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // f2b: efficiency, gearing and non-financial measures
@@ -696,7 +696,7 @@
         "= $147,000 ÷ $1,095,000 x 365 = 49 days."
       ],
       why: "The receivables collection period shows on average how many days credit customers take to pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-02", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -709,7 +709,7 @@
         3: "This divides by gross profit instead of cost of sales."
       },
       why: "Inventory holding period = inventory ÷ cost of sales x 365 = $96,000 ÷ $876,000 x 365 = 40 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-03", o: "f2b", type: "num", marks: 2, diff: 1,
@@ -720,7 +720,7 @@
         "= $68,000 ÷ $620,500 x 365 = 40 days."
       ],
       why: "The payables payment period shows on average how many days the business takes to pay its suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-04", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
         "Asset turnover = $4,620,000 ÷ $2,100,000 = 2.2 times."
       ],
       why: "Asset turnover is revenue divided by capital employed: how many $ of sales each $ of long-term capital generates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-05", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
         3: "This is equity ÷ (debt + equity), the share of finance from equity."
       },
       why: "Gearing = $600,000 ÷ ($600,000 + $1,800,000) = 25.0%. Only long-term debt counts as debt here.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-06", o: "f2b", type: "num", marks: 2, diff: 1,
@@ -758,7 +758,7 @@
         "= $540,000 ÷ $72,000 = 7.5 times."
       ],
       why: "Interest cover uses profit before interest and tax, because that is the profit available to pay the interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-07", o: "f2b", type: "match", marks: 2, diff: 2,
@@ -767,7 +767,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Debt carries interest that must be paid first, so profit left for shareholders swings more. More debt means more interest, so cover falls. Gearing concerns long-term finance, not short-term liquidity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-08", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
         3: "Tighter credit would tend to shorten the period, not lengthen it."
       },
       why: "The collection period measures how long customers take to pay. Giving longer credit terms lets them pay later, so the period rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-09", o: "f2b", type: "mr", marks: 2, diff: 1,
@@ -793,7 +793,7 @@
         4: "The payables period is worked out from payables and purchases in $."
       },
       why: "Non-financial measures are expressed in counts, times or ratings rather than money, such as on-time deliveries and complaints.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-10", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -806,7 +806,7 @@
         2: "Statutory means required by law; these measures are voluntary."
       },
       why: "Unhappy customers or late deliveries hurt sales later, so such measures lead the financial results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-11", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -818,7 +818,7 @@
         "Using total revenue would give 36 days, understating how long credit customers take."
       ],
       why: "Cash sales create no receivables, so the collection period is based on credit sales only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-12", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -831,7 +831,7 @@
         3: "Both statements hold."
       },
       why: "Holding less inventory releases cash, but holding too little risks running out, so a balance is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-13", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -844,7 +844,7 @@
         3: "That shows in a shorter receivables collection period."
       },
       why: "Asset turnover = revenue ÷ capital employed, so a rise means the capital is generating more sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-14", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
         2: "Prompt chasing brings in cash sooner, shortening the period."
       },
       why: "Allowing customers twice as long to pay lengthens the collection period; the other actions speed up collection.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-15", o: "f2b", type: "match", marks: 2, diff: 1,
@@ -866,7 +866,7 @@
       cols: ["Efficiency", "Gearing", "Liquidity"],
       answer: [0, 1, 2, 0],
       why: "Holding periods and asset turnover show how well assets are used (efficiency). Interest cover shows the burden of debt (gearing). The quick ratio tests short-term debt-paying ability (liquidity).",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // f2c: the balanced scorecard
@@ -877,7 +877,7 @@
       cols: ["Financial", "Customer", "Internal business", "Innovation and learning"],
       answer: [1, 3, 0, 2],
       why: "Retention shows how customers see the business; training builds future skills (innovation and learning); ROCE is a shareholder measure; cycle time measures a process the business must excel at.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-02", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -890,7 +890,7 @@
         3: "Drucker wrote on management by objectives."
       },
       why: "Robert Kaplan and David Norton set out the balanced scorecard with its financial, customer, internal business, and innovation and learning perspectives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-03", o: "f2c", type: "match", marks: 2, diff: 1,
@@ -899,7 +899,7 @@
       cols: ["Financial", "Customer", "Internal business", "Innovation and learning"],
       answer: [2, 0, 3, 1],
       why: "Each perspective answers one question: financial for shareholders, customer for how customers see the business, internal business for processes to excel at, innovation and learning for future improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-04", o: "f2c", type: "mr", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
         4: "Measures can still conflict; weighing them is one of its difficulties."
       },
       why: "The scorecard balances short-term financial results with the customer, process and learning measures that drive them, and ties all of them to strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-05", o: "f2c", type: "mr", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
         4: "It adds non-financial measures to the financial ones."
       },
       why: "Cutting training to boost profit helps one perspective and harms another, so measures need weighing; and with four perspectives the list of measures can grow too long.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-06", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
         3: "Staff training builds future capability: innovation and learning."
       },
       why: "The internal business perspective asks what processes the business must excel at; preparing rooms quickly is a core hotel process.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-07", o: "f2c", type: "match", marks: 2, diff: 1,
@@ -947,7 +947,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The scorecard keeps the financial perspective beside three others and links goals in each to strategy. Public and not-for-profit bodies use it too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-08", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -960,7 +960,7 @@
         2: "It does not measure how well an existing process is run."
       },
       why: "The innovation and learning perspective asks whether the business can keep improving and creating value; revenue from new products is a classic measure of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-09", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -973,7 +973,7 @@
         3: "Statement 1 is right: the non-financial perspectives drive future financial results."
       },
       why: "The perspectives are linked: skills improve processes, processes please customers and customers bring profit. Measures are chosen to fit each organisation's strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-10", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -986,7 +986,7 @@
         3: "Financial is one of the four perspectives."
       },
       why: "The four perspectives are financial, customer, internal business, and innovation and learning. Competitors are compared within measures but are not a perspective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-11", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -999,7 +999,7 @@
         2: "On-time projects measure a process, not whether skills are kept."
       },
       why: "Keeping skilled people is about the organisation's capability to improve, so staff turnover sits in the innovation and learning perspective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-12", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -1012,7 +1012,7 @@
         3: "Balancing the accounts is a bookkeeping matter, not what the name refers to."
       },
       why: "It balances financial with non-financial measures, internal with external views, and short-term results with long-term capability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-13", o: "f2c", type: "mc", marks: 2, diff: 3,
@@ -1025,7 +1025,7 @@
         3: "Financial results improved this year; customers notice only later."
       },
       why: "Less training lowers innovation and learning measures, and poor maintenance shows in process measures such as breakdowns, well before customers and profit suffer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-14", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -1034,7 +1034,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Return visits and ratings show how customers see the garage. Mechanic hours per job measure an internal process, and the parts margin is financial.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // f2d: critical success factors and KPIs
@@ -1049,7 +1049,7 @@
         3: "That is the mission statement, from which CSFs are later drawn."
       },
       why: "A CSF is an area of performance that must go right for the organisation to succeed; KPIs then measure it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-02", o: "f2d", type: "match", marks: 2, diff: 1,
@@ -1058,7 +1058,7 @@
       cols: ["CSF", "KPI"],
       answer: [0, 1, 0, 1],
       why: "Fresh food and fast service are areas that must go right (CSFs). Waste percentage and queue minutes are measurable indicators of them (KPIs).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-03", o: "f2d", type: "mc", marks: 2, diff: 1,
@@ -1071,7 +1071,7 @@
         3: "Many KPIs are non-financial, such as delivery times or complaints."
       },
       why: "A KPI turns a CSF into something that can be counted or timed, so progress against a target can be checked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-04", o: "f2d", type: "mc", marks: 2, diff: 2,
@@ -1084,7 +1084,7 @@
         3: "The margin is a financial result, not a measure of delivery speed."
       },
       why: "A KPI should measure its CSF directly: the share of orders arriving within two days shows how fast delivery is.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-05", o: "f2d", type: "mr", marks: 2, diff: 2,
@@ -1097,7 +1097,7 @@
         4: "A KPI needs measuring often enough for managers to act."
       },
       why: "Good KPIs are SMART (specific, measurable, achievable, relevant, time-bound) and each tracks a critical success factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-06", o: "f2d", type: "mc", marks: 2, diff: 2,
@@ -1110,7 +1110,7 @@
         3: "Statement 1 is right: one CSF, such as quality, can need several KPIs."
       },
       why: "A CSF such as service quality can be measured several ways. CSFs depend on the industry but also on the firm's own competitive strategy and situation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-07", o: "f2d", type: "mc", marks: 2, diff: 1,
@@ -1123,7 +1123,7 @@
         3: "Defects per 1,000 units is a measurable rate, so it is a KPI."
       },
       why: "An excellent customer experience is an area that must go right, a CSF; it is not itself measurable until KPIs are attached.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-08", o: "f2d", type: "mc", marks: 2, diff: 2,
@@ -1136,7 +1136,7 @@
         2: "A count of patients shows volume, not how quickly each was seen."
       },
       why: "The KPI must show how well the CSF is achieved: the share of patients seen within a set time measures speed directly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-09", o: "f2d", type: "match", marks: 2, diff: 2,
@@ -1145,7 +1145,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A short list of KPIs focuses attention, and they can be financial or not. A KPI needs a target to judge performance; the CSF is the area in words, the KPI the number.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-10", o: "f2d", type: "mc", marks: 2, diff: 1,
@@ -1158,11 +1158,11 @@
         3: "Fleet size is a resource, not a measure of timeliness."
       },
       why: "A KPI must measure its CSF: the share of flights leaving close to schedule shows how punctual the airline is.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-11", o: "f2d", type: "mc", marks: 2, diff: 2,
-      stem: "In which order should an organisation set these?",
+      stem: "In which order should an organisation set its mission, objectives, critical success factors (CSFs) and key performance indicators (KPIs)?",
       options: ["KPIs, CSFs, objectives, mission", "Objectives, mission, KPIs, CSFs", "CSFs, mission, objectives, KPIs", "Mission, objectives, CSFs, KPIs"],
       answer: 3,
       wrong: {
@@ -1171,7 +1171,7 @@
         2: "CSFs follow from the mission and objectives, not before them."
       },
       why: "The mission gives purpose, objectives say what to achieve, CSFs say what must go right to achieve it, and KPIs measure each CSF.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-12", o: "f2d", type: "mr", marks: 2, diff: 2,
@@ -1184,7 +1184,7 @@
         4: "Staff numbers are an input, not a measure of member loyalty."
       },
       why: "Renewal rates and visit frequency both show directly whether members keep coming back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-13", o: "f2d", type: "mc", marks: 2, diff: 3,
@@ -1197,7 +1197,7 @@
         3: "Call length is measured in minutes, not money."
       },
       why: "A KPI that does not fully reflect its CSF (helping customers) can distort behaviour: staff chase the number at the expense of the result it stands for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2d-14", o: "f2d", type: "match", marks: 2, diff: 1,
@@ -1206,7 +1206,7 @@
       cols: ["Speed of service", "Food quality", "Customer loyalty"],
       answer: [0, 1, 2],
       why: "Time from order to table measures speed, dishes sent back measure quality, and repeat bookings measure loyalty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // f2e: economy, efficiency and effectiveness
@@ -1217,7 +1217,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 0],
       why: "Prices paid for inputs measure economy, repairs per crew-day relate outputs to inputs (efficiency), and road condition shows whether the objective is met (effectiveness).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-02", o: "f2e", type: "mc", marks: 2, diff: 1,
@@ -1230,7 +1230,7 @@
         2: "Economy is about the cost of inputs of the right quality, not cutting spending regardless of need."
       },
       why: "Economy concerns inputs: buying the resources needed, at the right quality, for the lowest cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-03", o: "f2e", type: "mc", marks: 2, diff: 1,
@@ -1243,7 +1243,7 @@
         3: "Productivity is output per input, close to efficiency, not achieving objectives."
       },
       why: "Effectiveness compares what was achieved with what the organisation set out to achieve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-04", o: "f2e", type: "num", marks: 2, diff: 1,
@@ -1254,7 +1254,7 @@
         "= $1,872,000 ÷ 2,400,000 = $0.78."
       ],
       why: "Cost per unit of output relates inputs to outputs, so it is a measure of efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-05", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1267,7 +1267,7 @@
         3: "This divides the target by the actual number, the wrong way round."
       },
       why: "Target = 9,000 x 90% = 8,100 children. Achieved ÷ target = 7,650 ÷ 8,100 = 94.4%, a measure of effectiveness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-06", o: "f2e", type: "mc", marks: 2, diff: 1,
@@ -1280,7 +1280,7 @@
         3: "Equity, or fairness, is not one of the three Es of value for money."
       },
       why: "Buying inputs of the same quality for less is economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-07", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1293,7 +1293,7 @@
         3: "Public bodies are expected to measure their performance and report on it."
       },
       why: "Since the objective is a service, success is judged by value for money: inputs bought economically, used efficiently and producing effective results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-08", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1306,7 +1306,7 @@
         3: "Statement 2 is right: low costs and high output do not guarantee objectives are met."
       },
       why: "The three Es can pull apart. A cheap, fast service that misses its aims is economical and efficient but not effective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-09", o: "f2e", type: "match", marks: 2, diff: 1,
@@ -1315,7 +1315,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Efficiency is output per input and effectiveness is meeting objectives. Economy is about the cost of inputs, and value for money balances all three Es rather than minimum spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-10", o: "f2e", type: "mr", marks: 2, diff: 2,
@@ -1328,7 +1328,7 @@
         4: "Many set targets, for example waiting times or pass rates."
       },
       why: "With several aims and outputs that are hard to value in money, there is no single measure, such as profit, to sum up success.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-11", o: "f2e", type: "num", marks: 2, diff: 1,
@@ -1339,7 +1339,7 @@
         "= 14,040 ÷ 1,800 = 7.8."
       ],
       why: "Output (patients seen) per unit of input (doctor hours) measures efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-12", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1352,7 +1352,7 @@
         2: "A count of output does not show whether the aim was met."
       },
       why: "Effectiveness asks whether the objective, fewer accidents, has been achieved, so the fall in injuries measures it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-13", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1365,7 +1365,7 @@
         3: "This is the new price as a percentage of the old one, not the fall."
       },
       why: "Fall = ($4.20 − $3.78) ÷ $4.20 = $0.42 ÷ $4.20 = 10.0%. Paying less for inputs of the same quality improves economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2e-14", o: "f2e", type: "match", marks: 2, diff: 2,
@@ -1374,7 +1374,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [2, 0, 1],
       why: "Graduate jobs show whether the aim of preparing students for work is met (effectiveness); salary rates are the cost of inputs (economy); students per lecturer is output per input (efficiency).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2f: efficiency, capacity and activity ratios
     {
@@ -1388,7 +1388,7 @@
         "4,800 ÷ 5,000 = 0.960, or 96.0%."
       ],
       why: "The efficiency ratio compares the standard hours the output should have taken with the hours actually worked. Converting each product to standard hours lets chairs and tables be added together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-02", o: "f2f", type: "mc", marks: 2, diff: 1,
@@ -1397,7 +1397,7 @@
       answer: 0,
       wrong: { 1: "5,940 ÷ 6,000 is the activity ratio, which compares output with budget.", 2: "5,940 ÷ 5,400 is the efficiency ratio, which compares output with hours worked.", 3: "6,000 ÷ 5,400 turns the capacity ratio upside down." },
       why: "Capacity ratio = actual hours worked ÷ budgeted hours = 5,400 ÷ 6,000 = 90.0%. Fewer hours were worked than planned.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-03", o: "f2f", type: "num", marks: 2, diff: 2,
@@ -1410,7 +1410,7 @@
         "The 11,700 actual hours are not needed for the activity ratio."
       ],
       why: "The activity ratio compares actual output with budgeted output, both in standard hours. Actual hours worked enter the efficiency and capacity ratios, not this one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-04", o: "f2f", type: "mc", marks: 2, diff: 2,
@@ -1419,7 +1419,7 @@
       answer: 1,
       wrong: { 0: "104 ÷ 95 divides efficiency by capacity instead of multiplying them.", 2: "95 ÷ 104 divides capacity by efficiency instead of multiplying them.", 3: "Adding the two ratios has no meaning; they are multiplied." },
       why: "Activity = efficiency x capacity, each as a decimal: 1.04 x 0.95 = 0.988, or 98.8%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-05", o: "f2f", type: "match", marks: 2, diff: 1,
@@ -1428,7 +1428,7 @@
       cols: ["Actual hours worked ÷ budgeted hours", "Standard hours of output ÷ budgeted hours", "Standard hours of output ÷ actual hours worked"],
       answer: [2, 0, 1],
       why: "Efficiency compares output (in standard hours) with hours worked; capacity compares hours worked with budget; activity compares output with budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-06", o: "f2f", type: "mr", marks: 2, diff: 2,
@@ -1443,7 +1443,7 @@
       answer: [0, 2],
       wrong: { 1: "That comparison is the capacity ratio; efficiency compares standard hours of output with actual hours.", 3: "An activity ratio above 100% means output was above budget; it says nothing on its own about hours worked.", 4: "Capacity only shows how many hours were worked, not how productively they were used." },
       why: "Efficiency above 100% means the output's standard hours exceed the hours taken. Capacity below 100% means hours worked fell short of the budgeted hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-07", o: "f2f", type: "match", marks: 2, diff: 2,
@@ -1457,7 +1457,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Activity = efficiency x capacity, and standard hours are a common measure of output. Capacity at 100% means hours matched budget, not output. Efficiency and capacity move independently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-08", o: "f2f", type: "mc", marks: 2, diff: 2,
@@ -1471,11 +1471,11 @@
       answer: 2,
       wrong: { 0: "Capacity of 108% means more hours were worked than budgeted, and efficiency of 92% means work was slower than standard.", 1: "Efficiency of 92% means each unit took longer than standard, not less.", 3: "Capacity of 108% means hours worked were above budget, not equal to it." },
       why: "Capacity above 100% shows extra hours; efficiency below 100% shows slower work. The two nearly cancel, so activity is just under budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-09", o: "f2f", type: "num", marks: 2, diff: 3,
-      stem: "Calder Print budgeted 8,800 labour hours for the month. Its staff worked 8,000 hours at an efficiency ratio of 105%. What was its activity ratio? Give your answer as a percentage to one decimal place.",
+      stem: "Carnoch Print budgeted 8,800 labour hours for the month. Its staff worked 8,000 hours at an efficiency ratio of 105%. What was its activity ratio? Give your answer as a percentage to one decimal place.",
       answer: { value: 95.5, dp: 1, unit: "%" },
       steps: [
         "Efficiency = standard hours of output ÷ actual hours, so standard hours of output = 8,000 x 1.05 = 8,400.",
@@ -1484,7 +1484,7 @@
         "Check: capacity = 8,000 ÷ 8,800 = 90.9%, and 1.05 x 0.90909 = 0.9545."
       ],
       why: "Working back from the efficiency ratio gives the standard hours of output; dividing by budgeted hours gives the activity ratio, which equals efficiency x capacity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-10", o: "f2f", type: "mc", marks: 2, diff: 1,
@@ -1498,7 +1498,7 @@
       answer: 1,
       wrong: { 0: "Standard hours are the time output should take, not the time it did take.", 2: "Standard hours measure work done, not the money paid for it.", 3: "Budgeted hours are still needed for the capacity and activity ratios." },
       why: "A standard hour is the work that should be done in one hour, so units of different products can be turned into one measure and added together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-11", o: "f2f", type: "mc", marks: 2, diff: 2,
@@ -1508,11 +1508,11 @@
       answer: 3,
       wrong: { 0: "3,360 ÷ 3,500 is the activity ratio, which uses budgeted hours.", 1: "3,200 ÷ 3,500 is the capacity ratio: hours worked against budget.", 2: "3,200 ÷ 3,360 divides actual hours by standard hours, the efficiency ratio upside down." },
       why: "Standard hours of output = 520 x 3 + 360 x 5 = 3,360. Efficiency = 3,360 ÷ 3,200 = 105.0%: the output should have taken more hours than were worked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-12", o: "f2f", type: "num", marks: 2, diff: 2,
-      stem: "Fenwick Engineering had an activity ratio of 90% and an efficiency ratio of 112.5% last quarter. What was its capacity ratio? Give your answer as a percentage to the nearest whole number.",
+      stem: "Fenby Engineering had an activity ratio of 90% and an efficiency ratio of 112.5% last quarter. What was its capacity ratio? Give your answer as a percentage to the nearest whole number.",
       answer: { value: 80, dp: 0, unit: "%" },
       steps: [
         "Activity = efficiency x capacity, so capacity = activity ÷ efficiency.",
@@ -1520,7 +1520,7 @@
         "Capacity ratio = 80%."
       ],
       why: "Because activity is the product of efficiency and capacity, any two of the ratios give the third. Fenwick worked only 80% of its budgeted hours but worked fast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-13", o: "f2f", type: "mc", marks: 2, diff: 3,
@@ -1529,7 +1529,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: working fewer hours than budgeted absorbs less fixed overhead, an adverse capacity variance.", 1: "Statement 1 is also correct: output worth more standard hours than were worked is a favourable efficiency variance.", 3: "Both statements follow from the variance formulae." },
       why: "Both ratios use the same hours as the variances: standard hours of output against actual hours (efficiency), and actual against budgeted hours (capacity).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-14", o: "f2f", type: "mc", marks: 2, diff: 1,
@@ -1543,16 +1543,16 @@
       answer: 0,
       wrong: { 1: "Fewer hours worked than budgeted pushes the capacity ratio below 100%.", 2: "Working faster raises the efficiency ratio, not the hours worked.", 3: "Lower output reduces the activity ratio; it does not add hours." },
       why: "The capacity ratio is actual hours worked ÷ budgeted hours. Overtime beyond the budget adds hours, lifting it above 100%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2f-15", o: "f2f", type: "match", marks: 2, diff: 2,
-      stem: "Kestrel Ltd budgeted 2,000 labour hours. Its staff worked 2,200 hours and produced output worth 2,000 standard hours. Is each ratio below, exactly at or above 100%?",
+      stem: "Kittow Ltd budgeted 2,000 labour hours. Its staff worked 2,200 hours and produced output worth 2,000 standard hours. Is each ratio below, exactly at or above 100%?",
       rows: ["Efficiency ratio", "Capacity ratio", "Activity ratio"],
       cols: ["Below 100%", "Exactly 100%", "Above 100%"],
       answer: [0, 2, 1],
       why: "Efficiency = 2,000 ÷ 2,200 = 90.9%; capacity = 2,200 ÷ 2,000 = 110%; activity = 2,000 ÷ 2,000 = 100%. Extra hours made up exactly for slower work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2g: resource utilisation in service and manufacturing businesses
     {
@@ -1565,7 +1565,7 @@
         "= 0.775, or 77.5%."
       ],
       why: "Occupancy measures how much of the hotel's capacity was used: rooms sold as a share of rooms available over the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-02", o: "f2g", type: "num", marks: 2, diff: 1,
@@ -1577,7 +1577,7 @@
         "= 82%."
       ],
       why: "In a professional firm staff time is the key resource. Chargeable hours as a share of paid hours show how much of that time earned fees.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-03", o: "f2g", type: "mc", marks: 2, diff: 2,
@@ -1586,7 +1586,7 @@
       answer: 2,
       wrong: { 0: "5,940 ÷ 7,200 counts seats on the 2 cancelled flights, which were never offered.", 1: "This is the share of seats left empty, not the share filled.", 3: "6,840 ÷ 5,940 divides seats by passengers, the ratio upside down." },
       why: "Seats offered = 38 x 180 = 6,840. Load factor = 5,940 ÷ 6,840 = 86.8% of the capacity actually flown.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-04", o: "f2g", type: "num", marks: 2, diff: 2,
@@ -1600,7 +1600,7 @@
         "Cost per tonne-km = $81,900 ÷ 234,000 = $0.35."
       ],
       why: "A haulier's output varies by both weight and distance, so a composite unit, the tonne-kilometre, is worked out journey by journey and added up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-05", o: "f2g", type: "mc", marks: 2, diff: 2,
@@ -1609,7 +1609,7 @@
       answer: 0,
       wrong: { 1: "$1,512,000 ÷ 2,400 is the cost per patient, not per patient-day.", 2: "$1,512,000 ÷ 60 is the cost per bed for the year.", 3: "$1,512,000 ÷ 21,600 divides by bed-days available, including empty beds." },
       why: "Patient-days = 2,400 x 7.5 = 18,000. Cost per patient-day = $1,512,000 ÷ 18,000 = $84.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-06", o: "f2g", type: "mr", marks: 2, diff: 1,
@@ -1624,7 +1624,7 @@
       answer: [0, 2],
       wrong: { 1: "The number of rooms is the capacity itself, not how much of it was used.", 3: "Gearing measures how the business is financed, not how rooms are used.", 4: "The building's cost says nothing about how often its rooms are filled." },
       why: "Occupancy shows the share of rooms filled; revenue per available room combines how many rooms are filled with the price they earn.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-07", o: "f2g", type: "match", marks: 2, diff: 1,
@@ -1633,7 +1633,7 @@
       cols: ["Share of seats sold", "Share of staff hours billed", "Share of machine hours run", "Share of kilometres with a fare"],
       answer: [3, 1, 0, 2],
       why: "Each measure compares the use of the key resource with what was available: a taxi's distance, a lawyer's time, a theatre's seats and a machine shop's machines.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-08", o: "f2g", type: "num", marks: 2, diff: 1,
@@ -1645,7 +1645,7 @@
         "= 0.85, or 85%."
       ],
       why: "Machine utilisation is the share of available machine time that was actually used.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-09", o: "f2g", type: "mc", marks: 2, diff: 3,
@@ -1654,7 +1654,7 @@
       answer: 3,
       wrong: { 0: "This is the rise in hours worked, an input, not productivity.", 1: "This is the rise in loaves made, ignoring that more hours were worked.", 2: "This is the fall in hours per loaf, measured on a different base from loaves per hour." },
       why: "Loaves per hour rose from 4,000 ÷ 1,750 = 2.2857 to 4,500 ÷ 1,800 = 2.5. 2.5 ÷ 2.2857 = 1.094, a rise of 9.4%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-10", o: "f2g", type: "mc", marks: 2, diff: 1,
@@ -1668,7 +1668,7 @@
       answer: 2,
       wrong: { 0: "Services tend to vary, and sameness would not explain why empty seats matter.", 1: "No ownership passes: the customer only uses the seat for the showing.", 3: "Services are perishable; unused capacity cannot be held as inventory." },
       why: "Services are perishable: capacity not used when the service is given is lost for ever, so filling it is central to performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-11", o: "f2g", type: "match", marks: 2, diff: 2,
@@ -1682,7 +1682,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Running flat out can build unwanted inventory, so 100% is not always good. Idle hours are paid but unproductive. Passenger-km reflects both passengers and distance. Service capacity is perishable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-12", o: "f2g", type: "mc", marks: 2, diff: 2,
@@ -1696,7 +1696,7 @@
       answer: 1,
       wrong: { 0: "Input cost alone says nothing about how much good output it gave.", 2: "Staff numbers measure an input, not how well material is used.", 3: "Price is a market measure, not a measure of the process's use of material." },
       why: "Yield is good output as a share of input. Comparing it with the expected yield (allowing for normal loss) shows whether material was used well.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-13", o: "f2g", type: "num", marks: 2, diff: 1,
@@ -1708,7 +1708,7 @@
         "= 6.5%."
       ],
       why: "Idle time is paid time with no productive work. As a share of paid hours it shows how much of the staff resource was wasted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-14", o: "f2g", type: "mc", marks: 2, diff: 1,
@@ -1717,7 +1717,7 @@
       answer: 3,
       wrong: { 0: "Fuel is an input, not the service delivered.", 1: "Journeys differ in length and passengers, so they are not a like-for-like unit.", 2: "Driver hours are an input, not the output." },
       why: "A composite unit reflects both dimensions of output: one passenger carried one kilometre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2g-15", o: "f2g", type: "mr", marks: 2, diff: 2,
@@ -1732,7 +1732,7 @@
       answer: [1, 3],
       wrong: { 0: "Utilisation can rise through unwanted output or price cuts that lower profit.", 2: "Utilisation shows how much capacity is used, not how good the service is.", 4: "Services use occupancy, load factors and chargeable hours." },
       why: "Utilisation should be read with profit and demand: output beyond orders builds inventory, and deep discounts can fill rooms while revenue falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2h: return on investment and residual income
     {
@@ -1745,7 +1745,7 @@
         "= 14.6% to one decimal place."
       ],
       why: "ROI expresses the division's controllable profit as a percentage of the capital it uses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-02", o: "f2h", type: "num", marks: 2, diff: 1,
@@ -1753,10 +1753,10 @@
       answer: { value: 88000, dp: 0, unit: "$" },
       steps: [
         "Imputed interest = 12% x $3,600,000 = $432,000.",
-        "Residual income = $520,000 - $432,000 = $88,000."
+        "Residual income = $520,000 − $432,000 = $88,000."
       ],
       why: "Residual income is controllable profit less a charge for the capital the division uses, at the cost of capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-03", o: "f2h", type: "mc", marks: 2, diff: 1,
@@ -1764,8 +1764,8 @@
       options: ["$45,000", "$165,000", "$23,100", "$186,900"],
       answer: 0,
       wrong: { 1: "$165,000 is the imputed interest charge, before it is deducted from profit.", 2: "11% of profit is not a meaningful figure; the charge is on capital employed.", 3: "This deducts 11% of profit instead of 11% of capital employed." },
-      why: "Imputed interest = 11% x $1,500,000 = $165,000. RI = $210,000 - $165,000 = $45,000.",
-      rev: []
+      why: "Imputed interest = 11% x $1,500,000 = $165,000. RI = $210,000 − $165,000 = $45,000.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-04", o: "f2h", type: "match", marks: 2, diff: 2,
@@ -1773,8 +1773,8 @@
       rows: ["A manager judged on ROI", "A manager judged on RI", "The group, wanting returns above its cost of capital"],
       cols: ["Accept", "Reject"],
       answer: [1, 0, 0],
-      why: "The project's ROI is 16%: below the division's 20%, so ROI would fall, but above 12%, so RI rises by $80,000 - $60,000 = $20,000 and the group gains.",
-      rev: []
+      why: "The project's ROI is 16%: below the division's 20%, so ROI would fall, but above 12%, so RI rises by $80,000 − $60,000 = $20,000 and the group gains.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-05", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -1787,7 +1787,7 @@
         "It falls from 20%, as the investment earns only 15%."
       ],
       why: "A new investment changes both profit and capital employed. Its own 15% return is below the division's 20%, so the combined ROI falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-06", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -1797,10 +1797,10 @@
         "New profit = $450,000 + $84,000 = $534,000.",
         "New capital employed = $2,500,000 + $600,000 = $3,100,000.",
         "Imputed interest = 13% x $3,100,000 = $403,000.",
-        "RI = $534,000 - $403,000 = $131,000, up $6,000 from $125,000."
+        "RI = $534,000 − $403,000 = $131,000, up $6,000 from $125,000."
       ],
-      why: "The investment earns 14%, above the 13% cost of capital, so it adds $84,000 - $78,000 = $6,000 to residual income.",
-      rev: []
+      why: "The investment earns 14%, above the 13% cost of capital, so it adds $84,000 − $78,000 = $6,000 to residual income.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-07", o: "f2h", type: "mr", marks: 2, diff: 2,
@@ -1815,7 +1815,7 @@
       answer: [1, 3],
       wrong: { 0: "RI is an absolute figure, so larger divisions tend to show larger RI; ROI is easier to compare.", 2: "That describes ROI; RI is an amount in $.", 4: "Both measures depend on the value placed on capital employed." },
       why: "RI rises with any project returning more than the cost of capital, matching the group's interest, and the imputed interest rate can be set to suit each division's risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-08", o: "f2h", type: "match", marks: 2, diff: 2,
@@ -1829,7 +1829,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Falling net book value lifts ROI with no real change. RI is an absolute amount, so size distorts comparisons. ROI is a percentage like the cost of capital. RI deducts imputed interest on capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-09", o: "f2h", type: "mc", marks: 2, diff: 1,
@@ -1843,7 +1843,7 @@
       answer: 2,
       wrong: { 0: "Head office costs are outside the manager's control, so deducting them is unfair.", 1: "Financing is decided centrally; interest is not the manager's responsibility, and the return is measured before it.", 3: "This leaves out many costs the manager does control." },
       why: "A manager should be judged on what they can influence, so ROI for appraising managers uses controllable profit, before interest and uncontrollable charges.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-10", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -1851,8 +1851,8 @@
       options: ["36.0%", "18.0%", "12.0%", "38.0%"],
       answer: 1,
       wrong: { 0: "$90,000 ÷ $250,000 divides by the accumulated depreciation, not the assets' value.", 2: "$90,000 ÷ $750,000 uses the assets' original cost, not net book value.", 3: "This adds back the depreciation, but ROI uses profit after depreciation." },
-      why: "Net book value = $750,000 - $250,000 = $500,000. ROI = $90,000 ÷ $500,000 = 18.0%.",
-      rev: []
+      why: "Net book value = $750,000 − $250,000 = $500,000. ROI = $90,000 ÷ $500,000 = 18.0%.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-11", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -1861,19 +1861,19 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct, and statement 2 is wrong: RI is a one-year measure, so it can still encourage short-term choices.", 2: "Statement 2 is wrong: RI is measured over one period and can reward cutting long-term spending.", 3: "Statement 1 is correct: the project would pull the division's ROI down." },
       why: "ROI can lead to rejecting worthwhile projects. Both ROI and RI measure one period's results, so both can encourage short-termism.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-12", o: "f2h", type: "num", marks: 2, diff: 2,
       stem: "Felton division made a controllable profit of $234,000 on capital employed of $1,800,000. At what cost of capital would its residual income be exactly zero? Give your answer as a percentage to the nearest whole number.",
       answer: { value: 13, dp: 0, unit: "%" },
       steps: [
-        "RI = profit - cost of capital x capital employed = 0.",
+        "RI = profit − cost of capital x capital employed = 0.",
         "Cost of capital = $234,000 ÷ $1,800,000 = 0.13.",
         "= 13%, which is also the division's ROI."
       ],
       why: "RI is zero when the imputed interest equals the profit, which happens when the cost of capital equals the division's ROI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-13", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -1887,8 +1887,8 @@
       ],
       answer: 3,
       wrong: { 0: "North's ROI is 20%, below South's 25%.", 1: "South's RI is $60,000, below North's $100,000.", 2: "This reverses both: South's ROI and North's RI are the higher." },
-      why: "ROI: North 20%, South 25%. RI: North $400,000 - $300,000 = $100,000; South $150,000 - $90,000 = $60,000. RI favours the larger division.",
-      rev: []
+      why: "ROI: North 20%, South 25%. RI: North $400,000 − $300,000 = $100,000; South $150,000 − $90,000 = $60,000. RI favours the larger division.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-14", o: "f2h", type: "match", marks: 2, diff: 1,
@@ -1897,7 +1897,7 @@
       cols: ["ROI", "RI", "Both"],
       answer: [0, 1, 2, 1],
       why: "ROI is a percentage; RI deducts imputed interest and, being an amount, grows with division size. Both use capital employed, so both move as assets are depreciated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-15", o: "f2h", type: "mc", marks: 2, diff: 3,
@@ -1909,9 +1909,9 @@
         "Rejected under ROI and under RI"
       ],
       answer: 1,
-      wrong: { 0: "The project's RI is $18,000 - $20,000 = -$2,000, so RI would fall.", 2: "This is the reverse: the 9% return beats the 8% ROI but not the 10% cost of capital.", 3: "The project's 9% return is above the division's 8%, so ROI would rise." },
+      wrong: { 0: "The project's RI is $18,000 − $20,000 = −$2,000, so RI would fall.", 2: "This is the reverse: the 9% return beats the 8% ROI but not the 10% cost of capital.", 3: "The project's 9% return is above the division's 8%, so ROI would rise." },
       why: "Project ROI = $18,000 ÷ $200,000 = 9%: above 8%, so ROI rises, but below 10%, so RI falls. Here ROI encourages a project that loses the group value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2i: performance and quality in service and manufacturing businesses, and TQM
     {
@@ -1927,7 +1927,7 @@
       answer: [1, 3],
       wrong: { 0: "Services are heterogeneous: they vary each time, which is part of the difficulty.", 2: "Services are perishable: unused capacity cannot be stored.", 4: "No ownership passes in a service; this describes goods." },
       why: "With nothing to touch and no chance to inspect before use, service quality cannot be checked like a product; customer-based measures are needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-02", o: "f2i", type: "match", marks: 2, diff: 1,
@@ -1941,11 +1941,11 @@
       cols: ["Intangibility", "Perishability", "Heterogeneity", "Simultaneity"],
       answer: [1, 2, 0, 3],
       why: "Unsold capacity is lost (perishability); quality varies with the person (heterogeneity); there is nothing physical to inspect (intangibility); production and use happen together (simultaneity).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-03", o: "f2i", type: "match", marks: 2, diff: 1,
-      stem: "Match each of Dalby Electronics' costs to its category of quality cost.",
+      stem: "Match each of Dunmore Electronics' costs to its category of quality cost.",
       rows: [
         "Repairing goods under warranty",
         "Training staff in a new assembly method",
@@ -1955,7 +1955,7 @@
       cols: ["Prevention", "Appraisal", "Internal failure", "External failure"],
       answer: [3, 0, 2, 1],
       why: "Training stops defects arising (prevention); inspection checks standards (appraisal); rework fixes faults before the customer (internal failure); warranty repairs fix faults found by customers (external failure).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-04", o: "f2i", type: "mc", marks: 2, diff: 1,
@@ -1964,7 +1964,7 @@
       answer: 1,
       wrong: { 0: "Continuous improvement is the constant search for better ways, not the target of no faults.", 2: "Quality control checks output for faults; it can accept a tolerated defect rate.", 3: "Value analysis reviews a product's features against their cost." },
       why: "TQM rejects the idea of an acceptable defect rate: the target is zero defects, getting it right first time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-05", o: "f2i", type: "match", marks: 2, diff: 2,
@@ -1978,7 +1978,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "In TQM quality is everyone's job, internal customers matter as much as external ones, improvement never stops, and the aim is zero defects.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-06", o: "f2i", type: "mc", marks: 2, diff: 1,
@@ -1992,7 +1992,7 @@
       answer: 0,
       wrong: { 1: "Fuel cost measures economy in using an input, not what the customer gets.", 2: "Fleet size is capacity, not quality.", 3: "Revenue per driver measures productivity, not service quality." },
       why: "Quality in a service is judged from the customer's side. For a delivery firm, delivering on the day promised is what customers value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-07", o: "f2i", type: "mc", marks: 2, diff: 2,
@@ -2002,7 +2002,7 @@
       answer: 3,
       wrong: { 0: "This is prevention cost only; appraisal (inspection) is also a cost of conformance.", 1: "This is the cost of non-conformance: internal and external failure.", 2: "This is external failure cost only: warranty claims and returns." },
       why: "Conformance = prevention ($18,000 + $9,000) + appraisal ($24,000) = $51,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-08", o: "f2i", type: "num", marks: 2, diff: 2,
@@ -2015,11 +2015,11 @@
         "Inspection and test equipment are appraisal, quality circles prevention, and refunds external failure."
       ],
       why: "Internal failure covers faults found inside the business, such as rework and scrap; refunds arise after the customer finds the fault.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-09", o: "f2i", type: "mc", marks: 2, diff: 2,
-      stem: "Rowan Bistro is choosing performance measures. Which of the following measures the quality of its service rather than how well it uses its resources?",
+      stem: "Rosslyn Bistro is choosing performance measures. Which of the following measures the quality of its service rather than how well it uses its resources?",
       options: [
         "Share of tables filled each evening",
         "Meals served per waiter hour",
@@ -2029,7 +2029,7 @@
       answer: 2,
       wrong: { 0: "Tables filled is capacity utilisation.", 1: "Meals per waiter hour is staff productivity.", 3: "Food cost per meal measures cost, not the customer's experience." },
       why: "Waiting time is part of what the customer experiences, so it measures service quality; the others measure the use of tables, staff and food.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-10", o: "f2i", type: "mc", marks: 2, diff: 1,
@@ -2043,7 +2043,7 @@
       answer: 0,
       wrong: { 1: "Chairs measure capacity, not quality.", 2: "Paid hours measure an input.", 3: "Shampoo cost measures spending, not the customer's view." },
       why: "A haircut cannot be inspected before it is given and varies by stylist, so quality is judged from customers: whether they return and what they say.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-11", o: "f2i", type: "mr", marks: 2, diff: 1,
@@ -2058,7 +2058,7 @@
       answer: [1, 3],
       wrong: { 0: "Occupancy is a utilisation measure for hotels.", 2: "Chargeable hours measure staff utilisation in a professional firm.", 4: "ROI measures profitability, not quality." },
       why: "Rejects at inspection show faults found inside the business, and warranty claims show faults found by customers: both measure product quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-12", o: "f2i", type: "mc", marks: 2, diff: 2,
@@ -2067,7 +2067,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: as quality is built in, less inspection is needed, so appraisal costs fall.", 2: "Statement 1 is wrong: appraisal costs should fall, not rise.", 3: "Statement 2 is correct: prevention is meant to cut failure costs." },
       why: "TQM spends on prevention so that fewer defects arise; failure costs fall, and with quality built in, the need for appraisal falls too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-13", o: "f2i", type: "match", marks: 2, diff: 2,
@@ -2081,7 +2081,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "External failure costs arise after a fault reaches the customer: recalls and lost sales. Inspecting materials is appraisal, and rework before dispatch is internal failure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-14", o: "f2i", type: "mc", marks: 2, diff: 1,
@@ -2090,7 +2090,7 @@
       answer: 1,
       wrong: { 0: "Kanban is a card signal used to pull production in just-in-time systems.", 2: "Just-in-time makes or buys only when needed, to cut inventory.", 3: "Benchmarking compares performance with others; it is not the idea of small continuous steps." },
       why: "Kaizen is the continuous improvement at the heart of TQM: many small gains suggested by everyone, never treating today's standard as final.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2i-15", o: "f2i", type: "mc", marks: 2, diff: 2,
@@ -2104,7 +2104,7 @@
       answer: 3,
       wrong: { 0: "Services are made and used at once, so there is no chance to inspect first.", 1: "Services are perishable: unused capacity is lost.", 2: "Services are heterogeneous: they vary with staff and circumstances." },
       why: "Services lack a physical product, so output is measured with composite units such as patient-days, and quality through customer measures such as complaints and surveys.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -2123,7 +2123,7 @@
             "For comparison, Year 1 = $450,000 ÷ $2,500,000 = 18.0%."
           ],
           why: "ROCE divides operating profit by capital employed, which includes the long-term loan but not current liabilities.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-2", type: "mc", marks: 2, diff: 2,
@@ -2136,7 +2136,7 @@
             3: "This is the current ratio, with inventory still included."
           },
           why: "Quick ratio = (current assets − inventory) ÷ current liabilities = ($592,000 + $20,000) ÷ $450,000 = 1.36.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-3", type: "num", marks: 2, diff: 2,
@@ -2148,7 +2148,7 @@
             "For comparison, Year 1 = $410,000 ÷ $3,000,000 x 365 = 49.9 days."
           ],
           why: "The collection period divides year-end receivables by credit sales and multiplies by 365; customers took about ten days longer to pay in Year 2.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-4", type: "match", marks: 2, diff: 2,
@@ -2157,7 +2157,7 @@
           cols: ["Rose", "Fell", "Unchanged"],
           answer: [1, 2, 0, 1],
           why: "Gross margin fell from 40% to 37%. Asset turnover stayed at 1.2 times ($3.0m ÷ $2.5m and $3.6m ÷ $3.0m). Gearing rose from 20% to 33.3%. The quick ratio fell from 1.43 to 1.36.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-5", type: "mr", marks: 2, diff: 2,
@@ -2170,10 +2170,10 @@
             4: "Output per machine hour measures a process: the internal business perspective."
           },
           why: "The customer perspective asks how customers see the business; repeat orders and satisfaction scores answer that directly.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-f2-02", area: "f", o: ["f2f", "f2h"],
@@ -2189,7 +2189,7 @@
             "$640,000 ÷ $4,000,000 = 0.16, or 16.0%."
           ],
           why: "ROI expresses the controllable profit as a percentage of the capital employed in the division.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-02-2", type: "num", marks: 2, diff: 1,
@@ -2197,10 +2197,10 @@
           answer: { value: 160000, dp: 0, unit: "$" },
           steps: [
             "Imputed interest = 12% x $4,000,000 = $480,000.",
-            "Residual income = $640,000 - $480,000 = $160,000."
+            "Residual income = $640,000 − $480,000 = $160,000."
           ],
           why: "Residual income is controllable profit less imputed interest at the cost of capital on the capital employed.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-02-3", type: "match", marks: 2, diff: 2,
@@ -2213,8 +2213,8 @@
           ],
           cols: ["Yes", "No"],
           answer: [1, 0, 1, 0],
-          why: "The machine returns $70,000 ÷ $500,000 = 14%, below 16%, so ROI would fall to $710,000 ÷ $4,500,000 = 15.8%. Its RI is $70,000 - $60,000 = $10,000, so RI rises.",
-          rev: []
+          why: "The machine returns $70,000 ÷ $500,000 = 14%, below 16%, so ROI would fall to $710,000 ÷ $4,500,000 = 15.8%. Its RI is $70,000 − $60,000 = $10,000, so RI rises.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-02-4", type: "mc", marks: 2, diff: 2,
@@ -2223,7 +2223,7 @@
           answer: 1,
           wrong: { 0: "21,000 ÷ 20,000 is the capacity ratio: hours worked against budget.", 2: "19,950 ÷ 20,000 is the activity ratio: output against budget.", 3: "21,000 ÷ 19,950 divides actual hours by standard hours, the ratio upside down." },
           why: "Efficiency = standard hours of actual output ÷ actual hours worked = 19,950 ÷ 21,000 = 95.0%.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-02-5", type: "mc", marks: 2, diff: 2,
@@ -2237,10 +2237,10 @@
           answer: 3,
           wrong: { 0: "Capacity was 105%, so more hours were worked than budgeted, and efficiency of 95% means slower work.", 1: "Efficiency of 95% means the work took longer than standard, not less.", 2: "Hours were 1,000 above budget, and the activity ratio of 99.75% shows output just below budget." },
           why: "Capacity 105% shows extra hours; efficiency 95% shows slower work. Together they give activity of 1.05 x 0.95 = 99.75%: output just short of budget despite the extra hours.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
