@@ -764,6 +764,26 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   scroll. Not tested: a real phone, Safari/iOS, and difficulty against ACCA's own specimen exam.
   MA totals: 117 outcomes, 117 lessons, 1,771 questions, 26 multi-task questions.
 
+**Financial Accounting (FA), the third paper (2026-11-21, UTC).** The data comes from ACCA's site: the FA/FFA
+syllabus and study guide for September 2026 to June 2027 (it states no changes from the year before); the exam's format
+from its section 8 (120 minutes; 35 objective test questions of 2 marks; 2 multi-task questions of 15 marks, one on
+consolidation, which may include a little interpretation, and one on preparing financial statements for a sole trader
+or a limited company; pass mark 50%; no formulae sheet). The syllabus is taught as 117 outcomes in 35 parts over areas
+A-I (every one of the guide's 154 learning outcomes in some outcome, checked by script). Double entry uses the exam's
+own computer-based shapes, no new kind of question: journals as Debit / Credit / No entry grids or as whole-journal
+options, ledger accounts as tables, a balance's size as a number and its side asked apart (FORMAT.md, FA section).
+- The platform takes FA as it took MA: pages acca/fa/ (level, study, mock; no formulae button), the paper in
+  acca/shared/acca.js, the step in shared/toybox.js (catalogue text in every UI language), check_paper.js accepting
+  areas up to I and two-digit parts (D10).
+- Areas A-C live (A1-A5, B1-B2, C1-C2: 21 outcomes, 21 lessons, 316 questions: 197 mc, 61 grids, 40 TWO-of, 18
+  numbers). Solved blind 316 of 316 in agreement with the keys; fact-checked; 9 items changed (loose wording, a point
+  of partnership law that differs by country, overlaps, a syllabus phrase reworded) and solved blind again, all in
+  agreement; then stamped. The zh-Hant conversion turned the course level "应用知识" (Applied Knowledge) into "app
+  knowledge" for every ACCA paper; build_hant.py now keeps it, and writes 記帳 for bookkeeping. Tested: FA smoke and
+  mock tests, 21 lessons at 390 and 320 px, every FA screen at 320 and 390 px without sideways scroll, BT and MA
+  smoke and mock tests, the Learn, ACCA and arcade pages in zh-Hant. Not tested: a real phone, Safari/iOS. Next: areas
+  D-I (D written, under review).
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
