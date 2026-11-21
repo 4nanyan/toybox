@@ -128,9 +128,9 @@
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "The statement of financial position shows a business's assets, liabilities and equity ________. Which words correctly complete this sentence?",
-      options: ["over the reporting period", "at the reporting date", "for the next twelve months", "since the business began"],
-      answer: 1,
-      wrong: { 0: "Statements covering a period are profit or loss, changes in equity and cash flows.", 2: "Financial statements report the past, not forecasts.", 3: "It shows balances at one date, not a history." },
+      options: ["over the reporting period", "since the business began", "for the next twelve months", "at the reporting date"],
+      answer: 3,
+      wrong: { 0: "Statements covering a period are profit or loss, changes in equity and cash flows.", 1: "It shows balances at one date, not a history.", 2: "Financial statements report the past, not forecasts." },
       why: "The statement of financial position is a snapshot of assets, liabilities and equity at one date, the end of the reporting period.",
       rev: []
     },
@@ -184,7 +184,7 @@
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "Thornby Ltd revalued its head office from $400,000 to $520,000. Where is the $120,000 gain reported?",
-      options: ["As revenue in profit or loss", "As other comprehensive income, and in a revaluation surplus in equity", "Only in the statement of cash flows", "As a reduction in the cost of sales"],
+      options: ["As revenue in profit or loss, increasing profit for the year by $120,000", "As other comprehensive income, and in a revaluation surplus in equity", "Only in the statement of cash flows", "As a reduction in the cost of sales"],
       answer: 1,
       wrong: { 0: "A revaluation gain is not revenue and is kept out of profit.", 2: "No cash moves when an asset is revalued.", 3: "It has nothing to do with the cost of goods sold." },
       why: "An upward revaluation is shown as other comprehensive income and accumulated in a revaluation surplus within equity, shown in the statement of changes in equity.",
@@ -238,7 +238,7 @@
     {
       id: "a3a-13", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "Dunmore Ltd paid a dividend of $12,000 during the year. Which of the following shows how it is presented?",
-      options: ["An expense in profit or loss and an operating cash outflow", "A deduction in the statement of changes in equity and a cash outflow", "A liability in the statement of financial position at the year end", "Other comprehensive income"],
+      options: ["An expense in profit or loss and an operating cash outflow", "A deduction in the statement of changes in equity and a cash outflow", "A liability in the statement of financial position at the end of the year", "Other comprehensive income"],
       answer: 1,
       wrong: { 0: "Dividends are not expenses: they are distributions to owners.", 2: "The dividend has been paid, so nothing is owed at the year end.", 3: "Other comprehensive income is for gains such as revaluations, not payments to owners." },
       why: "A paid dividend reduces retained earnings in the statement of changes in equity, and the cash paid appears in the statement of cash flows.",
@@ -256,9 +256,9 @@
     {
       id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "Which part of a complete set of financial statements sets out the accounting policies the business has used?",
-      options: ["Statement of financial position", "Statement of changes in equity", "Notes", "Statement of cash flows"],
-      answer: 2,
-      wrong: { 0: "It gives the figures for assets, liabilities and equity, not policies.", 1: "It reconciles equity, not policies.", 3: "It reports cash movements, not policies." },
+      options: ["Notes", "Statement of changes in equity", "Statement of financial position", "Statement of cash flows"],
+      answer: 0,
+      wrong: { 1: "It reconciles equity, not policies.", 2: "It gives the figures for assets, liabilities and equity, not policies.", 3: "It reports cash movements, not policies." },
       why: "The notes explain the accounting policies and give detail behind the figures in the main statements.",
       rev: []
     },
@@ -276,7 +276,7 @@
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
       stem: "Equity is the ________ in the assets of a business after deducting all its liabilities. Which words correctly complete this sentence?",
-      options: ["residual interest", "market value", "cash balance", "total income"],
+      options: ["residual interest", "current market value", "cash balance", "total income"],
       answer: 0,
       wrong: { 1: "Equity is not a market value; it is measured from the recognised assets and liabilities.", 2: "Cash is one asset, not what is left after liabilities.", 3: "Income is one way equity grows, not equity itself." },
       why: "Equity is what is left of the assets once all liabilities are deducted: assets - liabilities = equity.",
@@ -312,9 +312,9 @@
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 3,
       stem: "Bram Kessel's net assets were $62,000 at the start of the year and $70,400 at the end. He took drawings of $9,600 and paid in capital of $3,000. What was his profit for the year?",
-      options: ["$8,400", "$15,000", "$21,000", "$1,800"],
-      answer: 1,
-      wrong: { 0: "This is only the increase in net assets; drawings and capital introduced have been ignored.", 2: "Capital introduced has been added instead of deducted.", 3: "Drawings have been deducted and capital introduced added: the signs are reversed." },
+      options: ["$8,400", "$1,800", "$21,000", "$15,000"],
+      answer: 3,
+      wrong: { 0: "This is only the increase in net assets; drawings and capital introduced have been ignored.", 1: "Drawings have been deducted and capital introduced added: the signs are reversed.", 2: "Capital introduced has been added instead of deducted." },
       why: "Profit = increase in net assets + drawings - capital introduced = $8,400 + $9,600 - $3,000 = $15,000.",
       rev: []
     },
@@ -348,9 +348,9 @@
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Hugo Brand, a sole trader, takes $500 from the business bank account to pay for a family holiday. How is this treated?",
-      options: ["As an expense, reducing profit", "As drawings, reducing capital", "As a liability owed by the business to Hugo", "As capital introduced"],
-      answer: 1,
-      wrong: { 0: "Drawings are a distribution to the owner, not an expense of the business.", 2: "Hugo owes the business nothing in return; it is not a liability either way.", 3: "Capital introduced is money paid in by the owner, the opposite of this." },
+      options: ["As an expense, reducing profit", "As capital introduced", "As a liability owed by the business to Hugo", "As drawings, reducing capital"],
+      answer: 3,
+      wrong: { 0: "Drawings are a distribution to the owner, not an expense of the business.", 1: "Capital introduced is money paid in by the owner, the opposite of this.", 2: "Hugo owes the business nothing in return; it is not a liability either way." },
       why: "Money the owner takes for private use is drawings: cash falls and capital falls by $500. Profit is unaffected.",
       rev: []
     },
@@ -375,9 +375,9 @@
     {
       id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is a liability of Ferris Ltd at 31 December?",
-      options: ["A board decision on 15 December to buy a new van in March", "Electricity used in December, billed in January", "Cash held in the company's bank account", "Share capital issued during the year"],
-      answer: 1,
-      wrong: { 0: "No past event has created an obligation; the decision can be changed.", 2: "Cash is an asset.", 3: "Share capital is part of equity, not a liability." },
+      options: ["Electricity used in December, billed in January", "A board decision on 15 December to buy a new van in March", "Cash held in the company's bank account", "Share capital issued during the year"],
+      answer: 0,
+      wrong: { 1: "No past event has created an obligation; the decision can be changed.", 2: "Cash is an asset.", 3: "Share capital is part of equity, not a liability." },
       why: "Electricity already used is a past event that gives Ferris a present obligation to pay, so it is a liability (an accrual) at 31 December.",
       rev: []
     },
@@ -402,7 +402,7 @@
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes an expense?",
-      options: ["Any payment of cash by the business", "A decrease in assets or increase in liabilities that reduces equity, other than distributions to owners", "Any decrease in equity, including drawings", "An increase in liabilities from borrowing money"],
+      options: ["Any payment of cash made by the business during the accounting period", "A fall in assets or rise in liabilities that lowers equity, other than distributions to owners", "Any decrease in equity in the period, including the owner's drawings", "An increase in liabilities arising when the business borrows money from a bank"],
       answer: 1,
       wrong: { 0: "Buying an asset or repaying a loan uses cash but is not an expense.", 2: "Drawings reduce equity but are distributions to the owner, not expenses.", 3: "Borrowing raises assets and liabilities equally and does not reduce equity." },
       why: "An expense reduces equity through a fall in assets or a rise in liabilities, excluding amounts paid to owners such as drawings or dividends.",

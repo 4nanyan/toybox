@@ -58,7 +58,7 @@
     },
     a1b: {
       cap: "Three business types",
-      tldr: "A sole trader and a partnership are not separate from their owners in law; a limited liability company is, and its owners' liability is limited.",
+      tldr: "In law sole traders and partners are their business; a company is a separate person whose owners have limited liability.",
       icon: "building",
       points: [
         { h: "Sole trader", t: "One person owns the business and usually runs it. In law the owner **and the business are the same person**, so the owner is personally liable for all its debts: **unlimited liability**." },
@@ -115,7 +115,7 @@
     },
     a1c: {
       cap: "Choosing a form",
-      tldr: "Sole traders and partnerships are simple and private but carry unlimited liability; companies protect owners and raise money more easily at a cost.",
+      tldr: "Sole traders and partners stay simple and private but risk everything; a company protects owners and raises money, at a cost.",
       icon: "scale",
       points: [
         { h: "Sole trader: for", t: "**Cheap and quick** to start, **full control**, the owner keeps **all the profit**, and accounts stay **private** (shared only with the tax authority)." },
@@ -183,9 +183,9 @@
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 2, diff: 1,
       stem: "What is the main purpose of general purpose financial statements?",
-      options: ["To set the business's budget for next year", "To give users information that helps them make economic decisions", "To calculate the tax the business must pay", "To record every transaction of the business in detail"],
-      answer: 1,
-      wrong: { 0: "Budgets are internal plans prepared through management accounting.", 2: "Tax is worked out from them but under tax rules; it is not their purpose.", 3: "That is the job of the books and ledgers; the statements summarise them." },
+      options: ["To set the business's budget for next year", "To record every transaction of the business in detail", "To calculate the tax the business must pay on its profits for the year", "To give users information that helps them make economic decisions"],
+      answer: 3,
+      wrong: { 0: "Budgets are internal plans prepared through management accounting.", 1: "That is the job of the books and ledgers; the statements summarise them.", 2: "Tax is worked out from them but under tax rules; it is not their purpose." },
       why: "Financial statements give information about position, performance and cash flows that helps investors, lenders and others decide whether to provide resources to the business.",
       rev: []
     },
@@ -210,9 +210,9 @@
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 2, diff: 2,
       stem: "Rhea Solberg owns all the shares in Tamsin Ltd but lives abroad and leaves the company to its directors. She reads its financial statements each year to see how well the directors have looked after the company's assets. Which purpose of financial reporting does this illustrate?",
-      options: ["Budgetary control", "Tax assessment", "Stewardship", "Bookkeeping"],
-      answer: 2,
-      wrong: { 0: "Budgetary control is an internal management task comparing actual results with plans.", 1: "Tax assessment is the tax authority's use of the figures, not the owner's.", 3: "Bookkeeping is the recording stage, not a use made of the statements." },
+      options: ["Budgetary control", "Tax assessment", "Bookkeeping", "Stewardship"],
+      answer: 3,
+      wrong: { 0: "Budgetary control is an internal management task comparing actual results with plans.", 1: "Tax assessment is the tax authority's use of the figures, not the owner's.", 2: "Bookkeeping is the recording stage, not a use made of the statements." },
       why: "Stewardship: financial statements show how managers have used the resources the owners entrusted to them, so owners can hold them to account.",
       rev: []
     },
@@ -228,9 +228,9 @@
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 1,
       stem: "Which statement reports a business's financial performance over a period?",
-      options: ["Statement of financial position", "Statement of profit or loss", "Trial balance", "Sales day book"],
-      answer: 1,
-      wrong: { 0: "This shows position at a single date, not performance over a period.", 2: "A trial balance is an internal list of ledger balances used to prepare the statements.", 3: "A day book is a book of prime entry used for recording." },
+      options: ["Statement of financial position", "Sales day book", "Trial balance", "Statement of profit or loss"],
+      answer: 3,
+      wrong: { 0: "This shows position at a single date, not performance over a period.", 1: "A day book is a book of prime entry used for recording.", 2: "A trial balance is an internal list of ledger balances used to prepare the statements." },
       why: "The statement of profit or loss sets income against expenses for the period to give profit or loss, the measure of performance.",
       rev: []
     },
@@ -246,7 +246,7 @@
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the best example of the 'analysing' stage of financial reporting?",
-      options: ["Writing a sales invoice to a customer", "Posting a payment for electricity to the electricity expense account", "Publishing the annual report on the company's website", "Counting the cash in the till at the end of the day"],
+      options: ["Writing a sales invoice to a customer", "Posting a payment for electricity to the electricity expense account", "Publishing the annual report and financial statements on the company's website", "Counting the cash in the till at the end of the day"],
       answer: 1,
       wrong: { 0: "Issuing an invoice creates the source document for a transaction; it is not analysis.", 2: "Publishing presents the summarised statements to users.", 3: "Counting cash is a control check, not classifying a transaction." },
       why: "Analysing means classifying each transaction into the right account, such as an expense, an asset or a liability, so that it can later be summarised.",
@@ -264,9 +264,9 @@
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is the first stage in producing financial statements?",
-      options: ["Summarising balances in a trial balance", "Recording transactions in books of prime entry", "Preparing the statement of financial position", "Classifying ledger balances as assets or expenses"],
-      answer: 1,
-      wrong: { 0: "The trial balance is drawn up after transactions have been recorded and posted.", 2: "The statements are the end of the process.", 3: "Classifying is analysis, which comes after recording." },
+      options: ["Recording transactions in books of prime entry", "Summarising balances in a trial balance", "Preparing the statement of financial position", "Classifying ledger balances as assets or expenses"],
+      answer: 0,
+      wrong: { 1: "The trial balance is drawn up after transactions have been recorded and posted.", 2: "The statements are the end of the process.", 3: "Classifying is analysis, which comes after recording." },
       why: "Transactions are first recorded from source documents in books of prime entry, then posted and analysed in the ledger, and finally summarised.",
       rev: []
     },
@@ -311,9 +311,9 @@
     {
       id: "a1b-01", o: "a1b", type: "mc", marks: 2, diff: 1,
       stem: "Which type of business is a separate legal person from its owners?",
-      options: ["A sole trader", "An ordinary partnership", "A limited liability company", "All three, under the business entity concept"],
-      answer: 2,
-      wrong: { 0: "In law a sole trader and the business are the same person.", 1: "An ordinary partnership is not separate from its partners in law.", 3: "The business entity concept is an accounting rule; it does not create a legal person." },
+      options: ["A sole trader", "An ordinary partnership", "All three, under the business entity concept", "A limited liability company"],
+      answer: 3,
+      wrong: { 0: "In law a sole trader and the business are the same person.", 1: "An ordinary partnership is not separate from its partners in law.", 2: "The business entity concept is an accounting rule; it does not create a legal person." },
       why: "A limited liability company is incorporated as a legal person in its own right: it owns its assets, owes its debts and can sue and be sued.",
       rev: []
     },
@@ -338,9 +338,9 @@
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 1,
       stem: "A partnership is two or more people carrying on a business in common ________. Which words correctly complete this sentence?",
-      options: ["with limited liability", "with a view to profit", "as a separate legal person", "under a company's name"],
-      answer: 1,
-      wrong: { 0: "Partners in an ordinary partnership have unlimited liability.", 2: "An ordinary partnership is not a separate legal person.", 3: "A partnership is not a company and need not trade under one." },
+      options: ["with limited liability", "under a company's name", "as a separate legal person", "with a view to profit"],
+      answer: 3,
+      wrong: { 0: "Partners in an ordinary partnership have unlimited liability.", 1: "A partnership is not a company and need not trade under one.", 2: "An ordinary partnership is not a separate legal person." },
       why: "A partnership exists when two or more people carry on a business together with a view to making a profit. No registration as a company is involved.",
       rev: []
     },
@@ -356,7 +356,7 @@
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the best description of 'perpetual succession'?",
-      options: ["The company continues to exist when its shareholders change", "The directors hold office until they die", "A sole trader's business passes to the owner's family", "Partners may join a firm without the others' consent"],
+      options: ["The company carries on whatever happens to its shareholders", "The directors hold office until they die", "A sole trader's business passes automatically to the owner's family on death", "Partners may join a firm without the others' consent"],
       answer: 0,
       wrong: { 1: "Directors can be removed or retire; the term is about the company, not directors.", 2: "A sole trader's business has no existence apart from the owner.", 3: "That is a point about partnership agreements, not succession." },
       why: "As a separate legal person, a company carries on regardless of shareholders selling their shares or dying. Its existence ends only when it is wound up.",
@@ -401,9 +401,9 @@
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 2, diff: 1,
       stem: "In a limited liability company, who is responsible for managing the business day to day?",
-      options: ["The shareholders", "The directors", "The auditors", "The creditors"],
-      answer: 1,
-      wrong: { 0: "Shareholders own the company and appoint directors but do not run it as owners.", 2: "Auditors check the financial statements independently.", 3: "Creditors are owed money and have no right to manage." },
+      options: ["The directors", "The shareholders", "The auditors", "The creditors"],
+      answer: 0,
+      wrong: { 1: "Shareholders own the company and appoint directors but do not run it as owners.", 2: "Auditors check the financial statements independently.", 3: "Creditors are owed money and have no right to manage." },
       why: "Shareholders appoint directors to run the company on their behalf; this separates ownership from control.",
       rev: []
     },
@@ -448,7 +448,7 @@
     {
       id: "a1c-01", o: "a1c", type: "mc", marks: 2, diff: 1,
       stem: "What is the main disadvantage of trading as a sole trader?",
-      options: ["The owner must share the profits", "The owner has unlimited liability", "The accounts must be published", "The business must have an audit"],
+      options: ["The owner must share the profits with others", "The owner has unlimited liability", "The accounts must be published", "The business must have an audit"],
       answer: 1,
       wrong: { 0: "A sole trader keeps all the profit.", 2: "A sole trader's accounts are private.", 3: "Audit is a requirement for companies above a size, not for sole traders." },
       why: "A sole trader is personally liable for all the business's debts, so personal assets are at risk if the business fails.",
@@ -484,7 +484,7 @@
     {
       id: "a1c-05", o: "a1c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a disadvantage of trading as a limited liability company?",
-      options: ["Formation and annual filing costs", "Public disclosure of financial statements", "Ownership can be transferred by selling shares", "An audit is required above a size limit"],
+      options: ["Formation and annual filing costs", "Public disclosure of its financial statements to competitors", "Ownership can be transferred by selling shares", "An audit is required above a size limit"],
       answer: 2,
       wrong: { 0: "Registering and running a company costs more, a disadvantage.", 1: "Competitors and others can read its accounts, a disadvantage.", 3: "An audit adds cost and work, a disadvantage." },
       why: "Being able to pass ownership on simply by selling shares, while the company carries on, is an advantage of incorporation.",
@@ -511,7 +511,7 @@
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 1,
       stem: "Which form of business usually finds it easiest to raise large amounts of finance?",
-      options: ["A sole trader", "A partnership", "A limited liability company", "All find it equally easy"],
+      options: ["A sole trader", "A partnership", "A limited liability company", "Each finds it equally easy whatever its form"],
       answer: 2,
       wrong: { 0: "A sole trader relies on one person's savings and borrowing.", 1: "A partnership adds partners' money but cannot issue shares.", 3: "Limited liability and share issues make a real difference for companies." },
       why: "A company can issue shares to many investors, who are attracted by limited liability, and can give lenders security over its assets.",
@@ -538,7 +538,7 @@
     {
       id: "a1c-11", o: "a1c", type: "mc", marks: 2, diff: 3,
       stem: "Dalia Ortiz runs a profitable building firm as a sole trader. A large customer has just sued a rival builder for $2 million over faulty work. Which factor most strongly suggests Dalia should form a company?",
-      options: ["She would keep all the profit", "Her personal assets would be protected from business claims", "Her financial statements would stay private", "She would need fewer records"],
+      options: ["She would keep all the profit", "Her personal assets would be safe from claims", "Her financial statements would stay private", "She would need to keep fewer accounting records"],
       answer: 1,
       wrong: { 0: "She already keeps all the profit as a sole trader.", 2: "A company's financial statements are public, so privacy is lost.", 3: "A company must keep more records, not fewer." },
       why: "In a high-risk trade the main reason to incorporate is limited liability: claims against the company cannot reach the owner's personal assets.",
@@ -547,7 +547,7 @@
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the LEAST likely reason for a growing business to change from a partnership into a limited liability company?",
-      options: ["To raise finance from outside investors", "To protect the owners from the firm's debts", "To let ownership pass easily between people", "To reduce the information it must disclose publicly"],
+      options: ["To raise finance from outside investors", "To protect the owners from the firm's debts", "To let ownership pass easily between people", "To disclose less information publicly"],
       answer: 3,
       wrong: { 0: "Issuing shares to investors is a common reason to incorporate.", 1: "Limited liability is a main reason to incorporate.", 2: "Shares can be transferred, a reason to incorporate." },
       why: "Becoming a company increases public disclosure: its financial statements must be made available. A partnership's accounts are private, so disclosure cannot be a reason to switch.",
@@ -565,7 +565,7 @@
     {
       id: "a1c-14", o: "a1c", type: "mc", marks: 2, diff: 3,
       stem: "Which disadvantage of a limited liability company arises from the separation of ownership and control?",
-      options: ["Directors may act in their own interests rather than the shareholders'", "Creditors cannot claim from shareholders' personal assets", "The company must pay registration fees", "The company continues when shareholders die"],
+      options: ["Directors may act in their own interests rather than the shareholders'", "Creditors cannot claim from the shareholders' own personal assets if it fails", "The company must pay registration fees", "The company continues when shareholders die"],
       answer: 0,
       wrong: { 1: "That is limited liability, an advantage to shareholders.", 2: "Registration fees are a formation cost, not a result of separating ownership from control.", 3: "That is perpetual succession, an advantage." },
       why: "When shareholders own the company but directors run it, directors may pursue their own aims. Shareholders rely on the financial statements, and an audit, to hold them to account.",
@@ -574,9 +574,9 @@
     {
       id: "a1c-15", o: "a1c", type: "mc", marks: 2, diff: 1,
       stem: "A business owner who wants full control, low running costs and private accounts, and who accepts ________, is likely to choose to trade as a sole trader. Which words correctly complete this sentence?",
-      options: ["limited liability", "unlimited liability", "public disclosure", "perpetual succession"],
-      answer: 1,
-      wrong: { 0: "Limited liability is not available to a sole trader.", 2: "Public disclosure is a feature of companies, not sole traders.", 3: "Perpetual succession belongs to companies; a sole trader's business ends with the owner." },
+      options: ["limited liability", "perpetual succession", "public disclosure", "unlimited liability"],
+      answer: 3,
+      wrong: { 0: "Limited liability is not available to a sole trader.", 1: "Perpetual succession belongs to companies; a sole trader's business ends with the owner.", 2: "Public disclosure is a feature of companies, not sole traders." },
       why: "The price of a sole trader's simplicity, control and privacy is unlimited liability for the business's debts.",
       rev: []
     }
