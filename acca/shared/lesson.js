@@ -150,7 +150,7 @@
       <p class="lc-answer" hidden>${icon('flag', 'ic sm')} ${esc(L.example.answer)}</p>
       <button type="button" class="btn-soft lc-more">Next step</button>` });
     if (L.traps && L.traps.length) cards.push({ k: 'traps', html: `<p class="lc-kicker">${icon('warning', 'ic sm')} Watch out</p><ul class="lc-traps">${L.traps.map(t => typeof t === 'string'
-      ? `<li><p class="lc-right">${esc(t)}</p></li>` : `<li><p class="lc-wrong"><span>Trap</span>${esc(t.wrong)}</p><p class="lc-right"><span>In fact</span>${esc(t.right)}</p></li>`).join('')}</ul>` });
+      ? `<li><p class="lc-right">${rich(t)}</p></li>` : `<li><p class="lc-wrong"><span>Trap</span>${rich(t.wrong)}</p><p class="lc-right"><span>In fact</span>${rich(t.right)}</p></li>`).join('')}</ul>` });
     const c = L.check;
     cards.push({ k: 'check', html: `${c ? `<p class="lc-kicker">${icon('target', 'ic sm')} Quick check</p><p class="lc-q">${esc(c.q)}</p>
       <div class="lc-opts">${c.options.map((x, i) => `<button type="button" class="ac-opt" data-i="${i}"><span class="ac-key" aria-hidden="true">${'ABC'[i]}</span><span class="ac-txt">${esc(x)}</span></button>`).join('')}</div>

@@ -24,6 +24,13 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   await page.waitForTimeout(300);
   const split = await page.evaluate(() => [...document.querySelectorAll('.lc-steps li, .ac-steps li')].filter(li => li.querySelector('.gl') && [...li.childNodes].filter(n => n.nodeType === 1 || n.nodeValue.trim()).length > 1).length);
   ok(split === 0, `marked steps stay one piece of text (${split} split)`);
+  // a marked term reads like the text around it: no page rule for a label (capitals, a line of its own) reaches it
+  const odd = await page.evaluate(() => [...document.querySelectorAll('.gl')].filter(g => {
+    const run = g.closest('acca-run') || g, host = run.parentElement, a = getComputedStyle(g), h = getComputedStyle(host);
+    // (the wrapper itself may be blockified as the one item of a grid step; the term inside stays inline)
+    return a.textTransform !== h.textTransform || a.display !== 'inline' || a.fontSize !== h.fontSize;
+  }).map(g => g.textContent));
+  ok(odd.length === 0, `marked terms look like the text around them ${JSON.stringify(odd.slice(0, 5))}`);
   const first = page.locator('.lc .gl:visible').first();
   if (await first.count()) {
     await first.click(); await page.waitForTimeout(150);

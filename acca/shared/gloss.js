@@ -72,8 +72,9 @@
         got.add(i);
         frag = frag || document.createDocumentFragment();
         frag.appendChild(document.createTextNode(text.slice(last, m.index)));
-        // (a span with the button role, not a button: a phrase can wrap from one line to the next like the text around)
-        const b = document.createElement('span');
+        // (an inline element of its own with the button role, not a button: a phrase wraps from one line to the next like
+        // the text around it; and not a span, so no rule of the page's own for spans (a label's capitals) reaches it)
+        const b = document.createElement('acca-term');
         b.setAttribute('role', 'button'); b.tabIndex = 0; b.className = 'gl'; b.dataset.gi = String(i); b.textContent = m[1];
         b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', 'false');
         frag.appendChild(b);
@@ -81,8 +82,9 @@
       }
       if (!frag) return;
       frag.appendChild(document.createTextNode(text.slice(last)));
-      // One inline wrapper in place of the text: in a grid or flex parent (a numbered step) the text stays one item
-      const run = document.createElement('span');
+      // One inline wrapper in place of the text: in a grid or flex parent (a numbered step) the text stays one item;
+      // not a span either (see the term above)
+      const run = document.createElement('acca-run');
       run.className = 'gl-run'; run.appendChild(frag);
       n.parentNode.replaceChild(run, n);
     });
