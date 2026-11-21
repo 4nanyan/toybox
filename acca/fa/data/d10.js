@@ -1147,3 +1147,360 @@
       why: "Bonus shares go to every shareholder in proportion to their holding, so each one's percentage of the company is unchanged.",
       rev: []
     },
+    // d10e: bonus and rights issue calculations
+    {
+      id: "d10e-01", o: "d10e", type: "num", marks: 2, diff: 1,
+      stem: "Morvah Co has share capital of $300,000 in ordinary shares of $0.50 each. It makes a 1 for 4 bonus issue. What is its share capital after the issue? Give your answer to the nearest $.",
+      answer: { value: 375000, dp: 0, unit: "$" },
+      steps: [
+        "Shares in issue = $300,000 ÷ $0.50 = 600,000.",
+        "New shares = 600,000 ÷ 4 = 150,000; nominal value 150,000 x $0.50 = $75,000.",
+        "Share capital after the issue = $300,000 + $75,000 = $375,000."
+      ],
+      why: "A bonus issue credits share capital with the nominal value of the new shares, taken from reserves.",
+      rev: []
+    },
+    {
+      id: "d10e-02", o: "d10e", type: "mc", marks: 2, diff: 2,
+      stem: "Halsetown Co has 1,000,000 ordinary shares of $0.25 in issue. It makes a 1 for 5 rights issue at $1.20 a share, fully taken up. By how much does its share premium increase?",
+      options: ["$190,000", "$240,000", "$50,000", "$40,000"],
+      answer: 0,
+      wrong: { 1: "This is the whole cash received; $50,000 of it is nominal value, credited to share capital.", 2: "This is the nominal value of the new shares, credited to share capital.", 3: "This treats the nominal value as $1 instead of $0.25." },
+      why: "New shares = 1,000,000 ÷ 5 = 200,000. Premium = 200,000 x ($1.20 - $0.25) = $190,000.",
+      rev: []
+    },
+    {
+      id: "d10e-03", o: "d10e", type: "num", marks: 2, diff: 2,
+      stem: "Lelant Co has share capital of $200,000 in ordinary shares of $0.50 and share premium of $90,000. It makes a 2 for 5 bonus issue, using share premium. What is its share premium after the issue? Give your answer to the nearest $.",
+      answer: { value: 10000, dp: 0, unit: "$" },
+      steps: [
+        "Shares in issue = $200,000 ÷ $0.50 = 400,000.",
+        "New shares = 400,000 x 2/5 = 160,000; nominal value 160,000 x $0.50 = $80,000.",
+        "Dr Share premium $80,000, Cr Share capital $80,000.",
+        "Share premium after = $90,000 - $80,000 = $10,000."
+      ],
+      why: "A bonus issue debits the reserve used with the nominal value of the new shares.",
+      rev: []
+    },
+    {
+      id: "d10e-04", o: "d10e", type: "mc", marks: 2, diff: 1,
+      stem: "Zennor Co has 1,200,000 ordinary shares of $1 in issue and share premium of $500,000. It makes a 1 for 3 bonus issue from share premium. Which journal records it?",
+      options: [
+        "Dr Share capital $400,000, Cr Share premium $400,000",
+        "Dr Bank $400,000, Cr Share capital $400,000",
+        "Dr Retained earnings $400,000, Cr Share premium $400,000",
+        "Dr Share premium $400,000, Cr Share capital $400,000"
+      ],
+      answer: 3,
+      wrong: { 0: "Debit and credit are swapped: share capital rises and the reserve falls.", 1: "No cash is received in a bonus issue.", 2: "This moves profits into share premium; no shares are issued." },
+      why: "New shares = 1,200,000 ÷ 3 = 400,000, nominal value $400,000. The reserve used is debited and share capital credited.",
+      rev: []
+    },
+    {
+      id: "d10e-05", o: "d10e", type: "num", marks: 2, diff: 2,
+      stem: "Porthleven Co has share capital of $375,000 in ordinary shares of $0.50. It makes a 1 for 3 rights issue at $0.90 a share, fully taken up. How much cash does it raise? Give your answer to the nearest $.",
+      answer: { value: 225000, dp: 0, unit: "$" },
+      steps: [
+        "Shares in issue = $375,000 ÷ $0.50 = 750,000.",
+        "New shares = 750,000 ÷ 3 = 250,000.",
+        "Cash raised = 250,000 x $0.90 = $225,000."
+      ],
+      why: "Cash raised is the number of new shares x the rights price; share capital takes $125,000 of it and share premium $100,000.",
+      rev: []
+    },
+    {
+      id: "d10e-06", o: "d10e", type: "num", marks: 2, diff: 3,
+      stem: "During the year Mullion Co makes the two issues below, in this order. What is its share premium at the end of the year? Give your answer to the nearest $.",
+      table: { caption: "Mullion Co: equity and share issues", head: ["Item", "Detail"], rows: [["Share capital at the start", "$400,000 in shares of $0.50"], ["Share premium at the start", "$150,000"], ["1 March", "1 for 4 bonus issue from share premium"], ["1 October", "1 for 5 rights issue at $1.10, fully taken up"]] },
+      answer: { value: 170000, dp: 0, unit: "$" },
+      steps: [
+        "Shares at the start = $400,000 ÷ $0.50 = 800,000.",
+        "Bonus: 800,000 ÷ 4 = 200,000 shares x $0.50 = $100,000 out of share premium; share premium $50,000; shares 1,000,000.",
+        "Rights: 1,000,000 ÷ 5 = 200,000 shares; premium 200,000 x ($1.10 - $0.50) = $120,000.",
+        "Share premium at the end = $50,000 + $120,000 = $170,000."
+      ],
+      why: "Issues are worked in date order: the rights issue is based on the shares in issue after the bonus issue.",
+      rev: []
+    },
+    {
+      id: "d10e-07", o: "d10e", type: "mc", marks: 2, diff: 3,
+      stem: "Cadgwith Co has 600,000 ordinary shares of $1 in issue. On 1 February it makes a 1 for 2 rights issue at $1.60, fully taken up. On 1 August it makes a 1 for 3 bonus issue from share premium. What is its share capital after both issues?",
+      options: ["$900,000", "$1,100,000", "$1,200,000", "$1,380,000"],
+      answer: 2,
+      wrong: { 0: "This leaves out the bonus issue.", 1: "This bases the bonus issue on the 600,000 shares before the rights issue.", 3: "This credits all the rights cash to share capital instead of nominal value only." },
+      why: "Rights: 300,000 shares, share capital $900,000. Bonus: 900,000 ÷ 3 = 300,000 shares, share capital $1,200,000.",
+      rev: []
+    },
+    {
+      id: "d10e-08", o: "d10e", type: "match", marks: 2, diff: 2,
+      stem: "Gorran Co has 2,000,000 ordinary shares of $0.10 in issue. It makes a 1 for 4 rights issue at $0.30 a share, fully taken up. What is the amount of each entry?",
+      rows: ["Debit to bank", "Credit to share capital", "Credit to share premium"],
+      cols: ["$50,000", "$100,000", "$150,000"],
+      answer: [2, 0, 1],
+      why: "New shares = 2,000,000 ÷ 4 = 500,000. Cash 500,000 x $0.30 = $150,000; share capital 500,000 x $0.10 = $50,000; share premium 500,000 x $0.20 = $100,000.",
+      rev: []
+    },
+    {
+      id: "d10e-09", o: "d10e", type: "num", marks: 2, diff: 3,
+      stem: "Kynance Co has 3,000,000 ordinary shares of $0.25 in issue and total equity of $1,800,000. It makes a 1 for 5 bonus issue and then a 1 for 2 rights issue at $0.80, fully taken up. What is its total equity after both issues? Give your answer to the nearest $.",
+      answer: { value: 3240000, dp: 0, unit: "$" },
+      steps: [
+        "Bonus: 3,000,000 ÷ 5 = 600,000 new shares; total equity unchanged; shares 3,600,000.",
+        "Rights: 3,600,000 ÷ 2 = 1,800,000 new shares x $0.80 = $1,440,000 cash.",
+        "Total equity = $1,800,000 + $1,440,000 = $3,240,000."
+      ],
+      why: "A bonus issue leaves total equity unchanged; a rights issue increases it by the cash received, worked on the shares in issue after the bonus.",
+      rev: []
+    },
+    {
+      id: "d10e-10", o: "d10e", type: "mc", marks: 2, diff: 2,
+      stem: "Treen Co has share capital of $250,000 in ordinary shares of $0.25. It makes a 2 for 5 bonus issue. How many shares are in issue afterwards?",
+      options: ["350,000", "1,400,000", "1,250,000", "3,500,000"],
+      answer: 1,
+      wrong: { 0: "This is share capital in $ after the issue ($250,000 + $100,000), not the number of shares.", 2: "This applies 1 for 4 instead of 2 for 5.", 3: "This reads 2 for 5 as five new shares for every two held." },
+      why: "Shares = $250,000 ÷ $0.25 = 1,000,000. New shares = 1,000,000 x 2/5 = 400,000. Total = 1,400,000.",
+      rev: []
+    },
+    {
+      id: "d10e-11", o: "d10e", type: "num", marks: 2, diff: 3,
+      stem: "Pendeen Co has 500,000 ordinary shares of $0.20 in issue, share premium of $30,000 and retained earnings of $260,000. It makes a 1 for 2 bonus issue, using share premium as far as possible and retained earnings for the rest. What are its retained earnings after the issue? Give your answer to the nearest $.",
+      answer: { value: 240000, dp: 0, unit: "$" },
+      steps: [
+        "New shares = 500,000 ÷ 2 = 250,000; nominal value 250,000 x $0.20 = $50,000.",
+        "Share premium covers $30,000 of it, leaving $20,000 from retained earnings.",
+        "Retained earnings after = $260,000 - $20,000 = $240,000."
+      ],
+      why: "When the share premium is too small, it is used in full and the balance of the bonus is taken from retained earnings.",
+      rev: []
+    },
+    {
+      id: "d10e-12", o: "d10e", type: "mc", marks: 2, diff: 2,
+      stem: "Trebarwith Co has 900,000 ordinary shares of $0.50 in issue and share premium of $40,000. It makes a 1 for 6 rights issue at $1.40 a share, fully taken up. What is its share premium after the issue?",
+      options: ["$175,000", "$250,000", "$135,000", "$100,000"],
+      answer: 0,
+      wrong: { 1: "This adds the whole $210,000 cash to share premium; $75,000 of it is nominal value.", 2: "This is the premium on the issue alone; the opening $40,000 must be added.", 3: "This treats the nominal value as $1 instead of $0.50." },
+      why: "New shares = 900,000 ÷ 6 = 150,000. Premium = 150,000 x ($1.40 - $0.50) = $135,000. Share premium = $40,000 + $135,000 = $175,000.",
+      rev: []
+    },
+    {
+      id: "d10e-13", o: "d10e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are true immediately after a company makes a 1 for 4 bonus issue?",
+      options: [
+        "Cash has risen by the nominal value of the new shares",
+        "Total equity is unchanged",
+        "Retained earnings have risen",
+        "Share capital has risen by a quarter",
+        "Each shareholder's percentage of the company has risen"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Bonus shares are free: no cash is received.", 2: "Reserves fall (or stay the same if another reserve is used); they never rise.", 4: "Every holder gets new shares pro rata, so percentages are unchanged." },
+      why: "One new share for every four held raises the shares in issue, and so share capital, by a quarter, paid for by an equal fall in reserves.",
+      rev: []
+    },
+    {
+      id: "d10e-14", o: "d10e", type: "num", marks: 2, diff: 2,
+      stem: "Below is the share premium account of Constantine Co for the year. What is the balance carried down at the year end? Give your answer to the nearest $.",
+      table: { caption: "Share premium account", head: ["Entry", "Debit $", "Credit $"], rows: [["Balance brought down", "", "70,000"], ["Bank: rights issue", "", "48,000"], ["Share capital: bonus issue", "60,000", ""]] },
+      answer: { value: 58000, dp: 0, unit: "$" },
+      steps: [
+        "Credits: $70,000 + $48,000 = $118,000.",
+        "Debits: $60,000.",
+        "Balance = $118,000 - $60,000 = $58,000 (a credit balance, as reserves normally are)."
+      ],
+      why: "The rights issue premium is credited to share premium; the bonus issue debits it. The excess of credits is the balance carried down.",
+      rev: []
+    },
+    {
+      id: "d10e-15", o: "d10e", type: "mc", marks: 2, diff: 3,
+      stem: "Westcliff Co has 800,000 ordinary shares of $1 and makes a 1 for 4 bonus issue from share premium. Ola Bakare, its accountant, records it as Dr Bank $200,000, Cr Share capital $200,000. What is the effect of the error on the statement of financial position?",
+      options: [
+        "Cash and share premium are both overstated by $200,000",
+        "Share capital is overstated by $200,000",
+        "Cash is overstated by $200,000 and equity is correct",
+        "There is no effect, as the entry balances"
+      ],
+      answer: 0,
+      wrong: { 1: "Share capital correctly rises by 200,000 x $1 = $200,000.", 2: "Share premium should have fallen by $200,000, so equity is overstated too.", 3: "A balanced entry can still be wrong: the debit went to the wrong account." },
+      why: "The correct entry is Dr Share premium $200,000, Cr Share capital $200,000. Debiting bank instead leaves cash $200,000 too high and share premium not reduced.",
+      rev: []
+    },
+    // d10f: dividends
+    {
+      id: "d10f-01", o: "d10f", type: "num", marks: 2, diff: 1,
+      stem: "Bodmin Co has 2,000,000 ordinary shares of $0.25 in issue. It pays a dividend of 6c a share. What is the total dividend? Give your answer to the nearest $.",
+      answer: { value: 120000, dp: 0, unit: "$" },
+      steps: [
+        "Dividend = shares in issue x dividend per share.",
+        "2,000,000 x $0.06 = $120,000."
+      ],
+      why: "An ordinary dividend stated in cents per share is applied to the number of shares in issue, not to share capital in $.",
+      rev: []
+    },
+    {
+      id: "d10f-02", o: "d10f", type: "mc", marks: 2, diff: 2,
+      stem: "Lostwithiel Co has 400,000 6% irredeemable preference shares of $0.50 each in issue. They trade at $1.25 a share. What is the annual preference dividend?",
+      options: ["$24,000", "$12,000", "$30,000", "$6,000"],
+      answer: 1,
+      wrong: { 0: "This applies 6% to the number of shares as if each were $1, not $0.50.", 2: "This applies 6% to market value; the rate is applied to nominal value.", 3: "This is half a year's dividend; the question asks for the year." },
+      why: "Nominal value = 400,000 x $0.50 = $200,000. Dividend = 6% x $200,000 = $12,000.",
+      rev: []
+    },
+    {
+      id: "d10f-03", o: "d10f", type: "mc", marks: 2, diff: 1,
+      stem: "Fowey Co pays an interim ordinary dividend of $45,000 from its bank account. Which journal records the payment?",
+      options: [
+        "Dr Finance costs $45,000, Cr Bank $45,000",
+        "Dr Bank $45,000, Cr Retained earnings $45,000",
+        "Dr Retained earnings $45,000, Cr Bank $45,000",
+        "Dr Share premium $45,000, Cr Bank $45,000"
+      ],
+      answer: 2,
+      wrong: { 0: "Ordinary dividends are distributions to owners, not finance costs.", 1: "Debit and credit are swapped: cash goes out and retained earnings fall.", 3: "Share premium cannot be used to pay dividends." },
+      why: "An ordinary dividend is paid out of accumulated profits: retained earnings fall (debit) and cash falls (credit).",
+      rev: []
+    },
+    {
+      id: "d10f-04", o: "d10f", type: "num", marks: 2, diff: 2,
+      stem: "What amount of ordinary dividends is deducted in Perranporth Co's statement of changes in equity for the year to 31 December 20X7? Give your answer to the nearest $.",
+      table: { caption: "Perranporth Co: ordinary dividends", head: ["Dividend", "Date", "$"], rows: [["Final for 20X6", "Paid 15 April 20X7", "30,000"], ["Interim for 20X7", "Paid 20 September 20X7", "18,000"], ["Final for 20X7", "Declared 25 February 20X8", "35,000"]] },
+      answer: { value: 48000, dp: 0, unit: "$" },
+      steps: [
+        "Count dividends paid or declared in the year: the 20X6 final ($30,000) and the 20X7 interim ($18,000).",
+        "Total = $30,000 + $18,000 = $48,000.",
+        "The 20X7 final was declared after the year end: no liability at 31 December 20X7, so it is a note only."
+      ],
+      why: "Under IAS 10 a dividend declared after the reporting date is not a liability at that date; it reduces equity in the year it is declared.",
+      rev: []
+    },
+    {
+      id: "d10f-05", o: "d10f", type: "mc", marks: 2, diff: 2,
+      stem: "After its year end, but before its financial statements are approved, a company declares a final ordinary dividend for the year. How is it treated in those financial statements?",
+      options: [
+        "Accrued as a current liability",
+        "Deducted from retained earnings for the year",
+        "Charged as a finance cost",
+        "Disclosed in a note only"
+      ],
+      answer: 3,
+      wrong: { 0: "There was no obligation at the year end, so no liability is recognised.", 1: "Equity is reduced only when the dividend is declared, which is in the next year.", 2: "Ordinary dividends are never finance costs." },
+      why: "IAS 10: dividends declared after the reporting period are not liabilities at the reporting date. They are disclosed in the notes.",
+      rev: []
+    },
+    {
+      id: "d10f-06", o: "d10f", type: "num", marks: 2, diff: 3,
+      stem: "Probus Co's year runs from 1 January to 31 December 20X3. What total ordinary dividends does it deduct from retained earnings for 20X3? Give your answer to the nearest $.",
+      table: { caption: "Probus Co: shares and dividends in 20X3", head: ["Date", "Event"], rows: [["1 January", "800,000 ordinary shares of $0.50 in issue"], ["1 March", "Final dividend for 20X2 paid: 4c a share"], ["1 June", "200,000 new shares issued for cash"], ["1 September", "Interim dividend for 20X3 paid: 5c a share"]] },
+      answer: { value: 82000, dp: 0, unit: "$" },
+      steps: [
+        "Final for 20X2 on the shares in issue on 1 March: 800,000 x $0.04 = $32,000.",
+        "Interim on the shares in issue on 1 September: 1,000,000 x $0.05 = $50,000.",
+        "Total = $32,000 + $50,000 = $82,000."
+      ],
+      why: "Each dividend is paid on the shares in issue at its date, so the new shares receive the interim but not the earlier final.",
+      rev: []
+    },
+    {
+      id: "d10f-07", o: "d10f", type: "match", marks: 2, diff: 2,
+      stem: "Is each of these deducted as an ordinary or irredeemable preference dividend in Mevagissey Co's statement of changes in equity for the year to 31 December 20X4?",
+      rows: ["Final dividend for 20X3, paid in May 20X4", "Interim dividend for 20X4, paid in October 20X4", "Final dividend for 20X4, declared in March 20X5", "Dividend on redeemable preference shares, paid in December 20X4"],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 1, 1],
+      why: "Dividends paid during 20X4 reduce equity in 20X4. A dividend declared after the year end is a note only, and redeemable preference dividends are finance costs in profit or loss.",
+      rev: []
+    },
+    {
+      id: "d10f-08", o: "d10f", type: "mc", marks: 2, diff: 2,
+      stem: "Dividends on irredeemable preference shares are ________, while dividends on redeemable preference shares are ________. Which words correctly complete this sentence?",
+      options: [
+        "deducted in the statement of changes in equity; charged as finance costs",
+        "charged as finance costs; deducted in the statement of changes in equity",
+        "charged as finance costs; charged as finance costs",
+        "deducted in the statement of changes in equity; deducted in the statement of changes in equity"
+      ],
+      answer: 0,
+      wrong: { 1: "This swaps the two: irredeemable shares are equity, redeemable shares a liability.", 2: "Irredeemable preference shares are equity, so their dividends are distributions.", 3: "Redeemable preference shares are a liability, so their dividends are finance costs." },
+      why: "The treatment of a dividend follows the classification of the share: equity distributions go through equity; returns on liabilities are finance costs.",
+      rev: []
+    },
+    {
+      id: "d10f-09", o: "d10f", type: "num", marks: 2, diff: 2,
+      stem: "Saltash Co has 300,000 7% irredeemable preference shares of $0.50 each. What is the annual preference dividend? Give your answer to the nearest $.",
+      answer: { value: 10500, dp: 0, unit: "$" },
+      steps: [
+        "Nominal value = 300,000 x $0.50 = $150,000.",
+        "Dividend = 7% x $150,000 = $10,500."
+      ],
+      why: "A preference dividend is a fixed rate on the nominal value of the shares, whatever their market price.",
+      rev: []
+    },
+    {
+      id: "d10f-10", o: "d10f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about ordinary dividends are true?",
+      options: [
+        "They reduce profit for the year",
+        "They are a distribution of profit to owners, not an expense",
+        "They are calculated on the market value of the shares",
+        "A company has no obligation to declare one, even in a profitable year",
+        "They are shown as finance costs"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Dividends are deducted from retained earnings after profit is measured.", 2: "They are an amount per share decided by the directors, not a rate on market value.", 4: "Only dividends on redeemable preference shares are finance costs." },
+      why: "Ordinary dividends are distributions to owners at the directors' discretion, shown in the statement of changes in equity.",
+      rev: []
+    },
+    {
+      id: "d10f-11", o: "d10f", type: "num", marks: 2, diff: 2,
+      stem: "What are Liskeard Co's retained earnings at the end of the year? Give your answer to the nearest $.",
+      table: { caption: "Liskeard Co: year's information", head: ["Item", "$"], rows: [["Retained earnings at the start", "210,000"], ["Profit for the year", "64,000"], ["Ordinary dividends paid in the year", "28,000"], ["Irredeemable preference dividends paid in the year", "6,000"], ["Final ordinary dividend declared after the year end", "20,000"]] },
+      answer: { value: 240000, dp: 0, unit: "$" },
+      steps: [
+        "Start: $210,000; add profit: $210,000 + $64,000 = $274,000.",
+        "Deduct dividends paid on equity shares: $274,000 - $28,000 - $6,000 = $240,000.",
+        "The final dividend declared after the year end is not deducted."
+      ],
+      why: "Ordinary and irredeemable preference dividends paid in the year reduce retained earnings; a dividend declared after the year end is a note only.",
+      rev: []
+    },
+    {
+      id: "d10f-12", o: "d10f", type: "mc", marks: 2, diff: 3,
+      stem: "Bude Co has share capital of $500,000 in ordinary shares of $0.25; no shares were issued in the year. It paid last year's final dividend of 2.5c a share and this year's interim of 3c a share. After the year end it declared a final of 3c a share. What dividends are deducted in this year's statement of changes in equity?",
+      options: ["$110,000", "$170,000", "$27,500", "$60,000"],
+      answer: 0,
+      wrong: { 1: "This adds the final declared after the year end, which is a note only.", 2: "This applies the rates to share capital in $ instead of the 2,000,000 shares.", 3: "This counts the interim only; last year's final was paid this year too." },
+      why: "Shares = $500,000 ÷ $0.25 = 2,000,000. Final paid 2,000,000 x $0.025 = $50,000; interim 2,000,000 x $0.03 = $60,000; total $110,000.",
+      rev: []
+    },
+    {
+      id: "d10f-13", o: "d10f", type: "match", marks: 2, diff: 2,
+      stem: "On 20 December, before its year end, the directors of Polzeath Co declare an ordinary dividend that will be paid on 15 January. Which entry, if any, is made in each account on 20 December?",
+      rows: ["Retained earnings", "Dividends payable", "Bank", "Share capital"],
+      cols: ["Debit", "Credit", "No entry"],
+      answer: [0, 1, 2, 2],
+      why: "Once declared, the dividend is an obligation: Dr Retained earnings, Cr Dividends payable. Bank is credited only when it is paid in January; share capital is untouched.",
+      rev: []
+    },
+    {
+      id: "d10f-14", o: "d10f", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following statements about ordinary dividends paid in the year is NOT correct?",
+      options: [
+        "They are shown as an expense in the statement of profit or loss",
+        "They are deducted from retained earnings",
+        "They appear in the statement of changes in equity",
+        "They reduce the company's cash when paid"
+      ],
+      answer: 0,
+      wrong: { 1: "This is correct: dividends come out of retained earnings.", 2: "This is correct: they are a transaction with owners.", 3: "This is correct: Cr Bank when the dividend is paid." },
+      why: "Ordinary dividends are distributions of profit to owners, not expenses, so they never appear in the statement of profit or loss.",
+      rev: []
+    },
+    {
+      id: "d10f-15", o: "d10f", type: "num", marks: 2, diff: 2,
+      stem: "Padstow Co paid a total ordinary dividend of $72,000. Its share capital is $360,000 in ordinary shares of $0.50, and no shares were issued in the year. What was the dividend per share, in cents? Give your answer to the nearest cent.",
+      answer: { value: 10, dp: 0, unit: "cents" },
+      steps: [
+        "Shares in issue = $360,000 ÷ $0.50 = 720,000.",
+        "Dividend per share = $72,000 ÷ 720,000 = $0.10 = 10 cents."
+      ],
+      why: "Dividend per share is the total dividend divided by the number of shares in issue, not by share capital in $.",
+      rev: []
+    },
