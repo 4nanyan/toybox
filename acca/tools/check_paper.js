@@ -24,7 +24,7 @@ vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
 run(path.join(DATA, 'outcomes.js'));
 const BT = ctx.window[`ACCA_${U}`];
-const partFiles = fs.readdirSync(DATA).filter(f => /^[a-f]\d+[a-z]?\.js$/.test(f)).sort();
+const partFiles = fs.readdirSync(DATA).filter(f => /^[a-i]\d+[a-z]?\.js$/.test(f)).sort();
 partFiles.forEach(f => run(path.join(DATA, f)));
 const DATA_ = ctx.window[`ACCA_${U}_DATA`] || {};
 console.log(`== ${U}`);
@@ -186,7 +186,7 @@ for (const f of partFiles) {
   (d.questions || []).forEach((q, i) => checkQ(q, `${f}#${i}`, id, false));
   (d.mtq || []).forEach((m, i) => {
     const where = m && m.id || `${f} mtq#${i}`;
-    if (!m || !/^mtq-[a-f]\d+[a-z]?-\d{2}$/.test(m.id)) return err(where, 'mtq id mtq-<part>-NN');
+    if (!m || !/^mtq-[a-i]\d+[a-z]?-\d{2}$/.test(m.id)) return err(where, 'mtq id mtq-<part>-NN');
     if (m.table != null) checkTable(m.table, where);
     if (m.chart != null) checkChart(m.chart, where);
     if (BT.meta.exam.mtqAreas && !BT.meta.exam.mtqAreas.includes(parts.get(id).area)) err(where, `the exam has multi-task questions only in area ${BT.meta.exam.mtqAreas.join(', ')}`);

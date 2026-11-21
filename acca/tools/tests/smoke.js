@@ -7,7 +7,7 @@ const { open, ORIGIN } = require('./site.js');
 const PAPER = process.argv[2] || 'bt', U = PAPER.toUpperCase();
 const REPO = path.join(__dirname, '..', '..', '..'), D = path.join(REPO, 'acca', PAPER, 'data');
 const OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'acca-smoke-')), SHOTS = OUT;
-const parts = fs.readdirSync(D).filter(f => /^[a-f]\d+[a-z]?\.js$/.test(f)).map(f => f.replace('.js', ''));
+const parts = fs.readdirSync(D).filter(f => /^[a-i]\d+[a-z]?\.js$/.test(f)).map(f => f.replace('.js', ''));
 const STAMP = `\n;Object.values(window.ACCA_${U}_DATA).forEach(d=>{(d.questions||[]).forEach(q=>q.rev=['solve','fact']);(d.mtq||[]).forEach(m=>{m.rev=['solve','fact'];m.items.forEach(q=>q.rev=['solve','fact'])})});\n`;
 const overrides = {};
 parts.forEach(p => { fs.writeFileSync(`${OUT}/${p}.js`, fs.readFileSync(`${D}/${p}.js`, 'utf8') + STAMP); overrides[`acca/${PAPER}/data/${p}.js`] = `${OUT}/${p}.js`; });

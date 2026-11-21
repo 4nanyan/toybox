@@ -322,7 +322,7 @@
       answer: [1, 3],
       wrong: { 0: "The reconciliation is a working outside the ledger; only cash book corrections are posted.", 2: "The business cannot change the bank's records; it can only point out bank errors.", 4: "It is useful whatever the balance." },
       why: "Comparing the two records shows statement items missing from the cash book and old cheques still listed as unpresented, which should be investigated.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "match", marks: 2, diff: 2,
