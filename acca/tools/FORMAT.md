@@ -165,3 +165,20 @@ The MA rules above apply (2-mark questions in its shapes, numbers anywhere, ever
   stated rate; money in $.
 - Lessons: a `visual` a `table`-like `compare` or `flow` where a layout helps (a T account, a statement); a worked
   `example` for every calculation outcome, one step per line.
+
+## Glossary (tap-to-define)
+
+Each paper has `data/glossary.js` (`window.ACCA_<PAPER>_GLOSS = [ { t, d, p, tap?, plain } ]`), written by
+`node acca/tools/build_glossary.js [paper]` from the `terms` of the live lessons: one entry per term, `p` the part that
+first teaches it. The study pages (not the mock, which stays like the exam) mark the first time a term appears in a
+lesson card, a question or an answer sheet; a tap shows `d` in a card at the foot of the screen. A part's page lists
+the terms it teaches ("Key terms") as a warm-up before its lessons.
+
+- `d`: plain English for learners who study in a second language: only very common words (the Longman Defining
+  Vocabulary of about 2,000 words is the model), no word harder than the term, at most 30 words; exactly right as
+  ACCA teaches it for that paper, keeping any condition that matters. Original wording.
+- `tap: 0`: an everyday word whose ordinary meaning is all a reader needs (not marked in the text, still listed).
+- `plain: 1` once `d` has been rewritten and reviewed; `check_paper.js` warns while any is 0 and fails on a missing
+  entry, a definition over 30 words or a bad `tap`.
+- After lessons gain or lose terms, run `build_glossary.js`: it keeps the definitions already written and adds new
+  terms with their lesson definition and `plain: 0`.

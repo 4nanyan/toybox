@@ -1,0 +1,37 @@
+// Tap-to-define on a paper's study page (node acca/tools/tests/gloss.js [paper]; default fa): a part's page lists its
+// key terms; a lesson and a question mark terms (never inside a button, so an answer choice stays one target); a tap
+// opens the definition card and a tap elsewhere closes it; the mock page marks nothing. Prints ok/FAIL lines.
+'use strict';
+const path = require('path'), fs = require('fs'), vm = require('vm');
+const { open, ORIGIN } = require('./site.js');
+const PAPER = process.argv[2] || 'fa', U = PAPER.toUpperCase();
+const ctx = vm.createContext({ window: {} });
+vm.runInContext(fs.readFileSync(path.join(__dirname, '..', '..', PAPER, 'data', 'outcomes.js'), 'utf8'), ctx);
+const PART = ctx.window[`ACCA_${U}`].meta.content[0];
+let bad = 0;
+const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++; };
+(async () => {
+  const { browser, page, errors } = await open({ context: { viewport: { width: 390, height: 844 } } });
+  const U0 = ORIGIN + `/toybox/acca/${PAPER}/`;
+  await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero'); await page.waitForSelector('.po-terms', { timeout: 5000 }).catch(() => {});
+  ok(await page.locator('.po-terms summary').count() === 1, `part ${PART} lists its key terms`);
+  await page.click('#po-next'); await page.waitForTimeout(800);
+  const n = await page.locator('.gl').count();
+  ok(n > 0, `the lesson marks terms (${n})`);
+  ok(await page.locator('button .gl, a .gl').count() === 0, 'no term marked inside a button or a link');
+  const first = page.locator('.lc .gl:visible').first();
+  if (await first.count()) {
+    await first.click(); await page.waitForTimeout(150);
+    ok(await page.locator('.gl-pop').isVisible(), 'a tap on a term opens its definition');
+    await page.mouse.click(195, 140); await page.waitForTimeout(150);
+    ok(!(await page.locator('.gl-pop').isVisible()), 'a tap elsewhere closes it');
+  } else ok(false, 'a visible term on the first lesson card');
+  await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero');
+  await page.click('.po-row .po-head'); await page.click('.po-row [data-act="questions"]'); await page.waitForSelector('.aq'); await page.waitForTimeout(400);
+  ok(await page.locator('.ac-opt .gl, .ac-seg .gl').count() === 0, 'answer choices carry no term buttons');
+  await page.goto(U0 + 'mock/'); await page.waitForSelector('#go'); await page.click('#go'); await page.waitForSelector('.mock-nav'); await page.waitForTimeout(400);
+  ok(await page.locator('.gl').count() === 0, 'the mock marks nothing');
+  ok(!errors.length, `no page errors ${JSON.stringify(errors)}`);
+  await browser.close();
+  console.log(bad ? `${bad} failed` : 'all passed'); process.exit(bad ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

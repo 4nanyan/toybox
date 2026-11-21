@@ -245,6 +245,26 @@ const listed = (BT.meta.content || []).slice().sort(), have = partFiles.map(f =>
 have.filter(x => !listed.includes(x)).forEach(x => err('outcomes.js', `part file ${x}.js is not in meta.content`));
 listed.filter(x => !have.includes(x)).forEach(x => warn('outcomes.js', `meta.content lists ${x} but ${x}.js is missing`));
 
+// The glossary (acca/<paper>/data/glossary.js, built by build_glossary.js): every term of a live lesson has an entry,
+// each definition is plain and short (FORMAT.md, "Glossary"); a definition not yet rewritten in plain English is a
+// warning (the tap-to-define card still works with the lesson's definition)
+{
+  const gf = path.join(DATA, 'glossary.js');
+  if (fs.existsSync(gf)) {
+    const g = vm.createContext({ window: {} }); vm.runInContext(fs.readFileSync(gf, 'utf8'), g);
+    const G = g.window[`ACCA_${U}_GLOSS`] || [], keys = new Set(G.map(e => String(e.t).toLowerCase()));
+    (BT.meta.content || []).forEach(pid => { const d = ctx.window[`ACCA_${U}_DATA`][pid]; if (!d) return;
+      Object.values(d.lessons || {}).forEach(L => (L.terms || []).forEach(t => { if (!keys.has(t.t.trim().toLowerCase())) err('glossary.js', `no entry for "${t.t}" (run node acca/tools/build_glossary.js ${PAPER})`); })); });
+    G.forEach(e => {
+      if (!e.t || !e.d || !e.p) err('glossary.js', `entry ${JSON.stringify(e).slice(0, 60)}: t, d and p needed`);
+      else if (e.d.split(/\s+/).length > 30) err('glossary.js', `"${e.t}": definition over 30 words`);
+      if (e.tap != null && e.tap !== 0) err('glossary.js', `"${e.t}": tap is 0 or left out`);
+    });
+    const todo = G.filter(e => !e.plain).length;
+    if (todo) warn('glossary.js', `${todo} definitions not yet in plain English`);
+  } else if ((BT.meta.content || []).length) warn('glossary.js', 'missing (run node acca/tools/build_glossary.js)');
+}
+
 // Near-duplicate stems: word-trigram Jaccard above 0.8 (a stem written twice with a word changed)
 for (let i = 0; i < stems.length; i++) for (let j = i + 1; j < stems.length; j++) {
   const a = stems[i].w, b = stems[j].w; if (!a.size || !b.size) continue;
