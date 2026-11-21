@@ -243,7 +243,7 @@
       answer: 1,
       wrong: { 0: "Over 20% with a board seat usually signals significant influence, which makes an associate, not control.", 2: "Control is over the investee itself, through power and returns, not ownership of its assets.", 3: "Non-voting shares give no power over the investee's decisions." },
       why: "IFRS 10 sets three elements of control: power over the investee, exposure or rights to variable returns from it, and the ability to use that power to affect the returns. All three must be present.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-02", o: "h1a", type: "match", marks: 2, diff: 1,
@@ -252,7 +252,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Consolidation treats the group as one entity and adds 100% of each subsidiary's assets and liabilities. The outside owners' share is equity, the non-controlling interest, not a liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-03", o: "h1a", type: "mc", marks: 2, diff: 1,
@@ -261,7 +261,7 @@
       answer: 2,
       wrong: { 0: "Goodwill is the excess of consideration and NCI over net assets at acquisition, an asset.", 1: "A trade investment is a shareholding without control or significant influence.", 3: "Pre-acquisition reserves are the subsidiary's reserves at acquisition, part of the goodwill working." },
       why: "The non-controlling interest is the equity in a subsidiary owned by shareholders other than the parent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-04", o: "h1a", type: "mc", marks: 2, diff: 1,
@@ -270,7 +270,7 @@
       answer: 0,
       wrong: { 1: "A subsidiary is controlled by the holder.", 2: "An associate is one over which the holder has significant influence.", 3: "The non-controlling interest is the outside owners' share of a subsidiary, seen from the group." },
       why: "A trade investment is a simple investment in shares, held for its return, without control or significant influence. It is shown as an investment, not consolidated or equity accounted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-05", o: "h1a", type: "mr", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
       answer: [1, 3],
       wrong: { 0: "The investment is replaced by goodwill and the subsidiary's net assets.", 2: "Only the parent's share capital appears; the subsidiary's is used in the net assets working.", 4: "Revenue is added in full from acquisition; the NCI's share is shown only in the split of profit." },
       why: "Consolidation adds 100% of the subsidiary line by line and removes transactions and balances within the group, which cannot owe itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-06", o: "h1a", type: "mc", marks: 2, diff: 1,
@@ -288,7 +288,7 @@
       answer: 2,
       wrong: { 0: "Each subsidiary still keeps its own records and prepares its own statements.", 1: "The parent's own statements show its investments and dividends; the group statements look through them.", 3: "Each company is usually taxed separately; consolidation is about reporting, not tax." },
       why: "The parent's shareholders invest in a business that includes the subsidiaries it controls. Consolidated statements show that whole economic entity as if it were one business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-07", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -297,7 +297,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: there is no group ledger; the consolidated statements are built with workings.", 2: "Statement 2 is wrong: the group is not a separate company with its own books.", 3: "Statement 1 is correct: each subsidiary is a separate legal entity with its own records." },
       why: "Each company in the group is a separate legal entity with its own books. The consolidated statements are prepared by combining their statements with consolidation workings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-08", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: 1,
       wrong: { 0: "The NCI is an ownership interest, not an expense of the group.", 2: "Revenue is included in full; nothing is deducted from it for the NCI.", 3: "The statement shows how the profit for the year is split, including the NCI's share." },
       why: "Profit for the year is shown in full, then split between the owners of the parent and the non-controlling interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-09", o: "h1a", type: "match", marks: 2, diff: 1,
@@ -315,7 +315,7 @@
       cols: ["Controls one or more entities", "Holding with neither control nor influence", "Owners of the rest of a subsidiary", "An entity that is controlled"],
       answer: [3, 0, 1, 2],
       why: "A parent controls its subsidiaries; the NCI owns the part of a subsidiary the parent does not; a trade investment gives neither control nor significant influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-10", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 1,
       wrong: { 0: "Power over the investee is one of the three elements.", 2: "Exposure or rights to variable returns is one of the three elements.", 3: "Linking power to returns is the third element." },
       why: "IFRS 10 does not set a percentage. Control comes from power, variable returns and the link between them; more than half of the votes usually gives power.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-11", o: "h1a", type: "mc", marks: 2, diff: 1,
@@ -333,7 +333,7 @@
       answer: 0,
       wrong: { 1: "The group has no obligation to pay out the NCI; it is an ownership interest.", 2: "Goodwill is an asset; the NCI is part of the funding side.", 3: "The NCI is not owed to anyone within a year; it is equity." },
       why: "The NCI owns part of the group's net assets through the subsidiary, so it is equity, shown separately from the equity attributable to the owners of the parent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-12", o: "h1a", type: "match", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A majority of votes normally gives control, but rights such as appointing most of the board can give it with fewer. A subsidiary need not be wholly owned. Significant influence is less than control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-13", o: "h1a", type: "mc", marks: 2, diff: 1,
@@ -351,7 +351,7 @@
       answer: 1,
       wrong: { 0: "Associates are equity accounted in group statements but are not group members.", 2: "Trade investments are only investments held by the group.", 3: "Shareholders own the parent; they are not part of the group." },
       why: "A group consists of a parent and the subsidiaries it controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-14", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 3,
       wrong: { 0: "Sallow's share capital is all owned by Rennick and goes into the net assets working.", 1: "Sallow's retained earnings belong to Rennick's owners: pre-acquisition ones in the goodwill working, the rest in group retained earnings.", 2: "Goodwill is an asset, not an ownership interest." },
       why: "The NCI is the equity in a subsidiary owned by others. A wholly owned subsidiary has none.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-15", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -369,7 +369,7 @@
       answer: 2,
       wrong: { 0: "Line by line consolidation is for subsidiaries, which Lindqvist must control.", 1: "The equity method is for associates, where the investor has significant influence.", 3: "The shares are an asset of the group and must be shown." },
       why: "With neither control nor significant influence, Ferrand is a trade investment, shown as an investment in the consolidated statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-01", o: "h1b", type: "mc", marks: 2, diff: 1,
@@ -378,7 +378,7 @@
       answer: 2,
       wrong: { 0: "45% of the votes with no other rights does not give control; it suggests significant influence.", 1: "Non-voting shares give no power over Brinley.", 3: "30% with board seats gives significant influence: an associate." },
       why: "More than half of the voting shares normally gives control, so Cardew is a subsidiary.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-02", o: "h1b", type: "match", marks: 2, diff: 2,
@@ -387,7 +387,7 @@
       cols: ["Subsidiary", "Associate", "Trade investment"],
       answer: [0, 1, 2, 0],
       why: "Over half the votes or the right to appoint most of the board gives control: a subsidiary. 25% with a director gives significant influence: an associate. A small holding with no influence is a trade investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-03", o: "h1b", type: "mr", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       answer: [2, 4],
       wrong: { 0: "35% with one director suggests significant influence, not control.", 1: "Preference shares without votes give no power.", 3: "A normal trading contract does not give power over Juno's decisions." },
       why: "Control comes from power over the investee: a majority of the votes, or the right to appoint or remove most of the board, gives it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-04", o: "h1b", type: "match", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Larch: 75% of the votes. Nettle: 58% of the votes through the agreement. Mabry is controlled by the 60% holder, not Kirkby. Non-voting shares give Kirkby no power over Orwin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-05", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "The other investor has the majority of votes and the board, so Ansell cannot control Bexley.", 2: "40% with two directors is more than a trade investment: Ansell takes part in policy decisions.", 3: "Bexley holds no shares in Ansell." },
       why: "Ansell has significant influence (a large holding and board seats) but not control, so Bexley is its associate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-06", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: results before acquisition belong to the previous owners.", 1: "Statement 1 is also correct: there is no exclusion for dissimilar activities.", 3: "Both statements describe IFRS 10 correctly." },
       why: "Every subsidiary is consolidated, whatever its business, and it enters the group on the date the parent obtains control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-07", o: "h1b", type: "mc", marks: 2, diff: 1,
@@ -432,7 +432,7 @@
       answer: 2,
       wrong: { 0: "This is Quarry's own holding, 90,000 ÷ 120,000.", 1: "This divides the NCI's 30,000 shares by Quarry's 90,000 instead of by all 120,000 shares.", 3: "This reads the NCI's 30,000 shares as 30%, ignoring that Ruthin has 120,000 shares in all." },
       why: "The NCI holds 120,000 − 90,000 = 30,000 shares; 30,000 ÷ 120,000 = 25%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-08", o: "h1b", type: "num", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
         "NCI = 100% − 62.5% = 37.5%."
       ],
       why: "Holdings are worked out in numbers of shares, so share capital in dollars is first turned into shares at the $0.50 nominal value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-09", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
       answer: 0,
       wrong: { 1: "With 55% of the votes under its direction, Ellery has more than significant influence.", 2: "Ellery directs a majority of the votes, far more than a passive holding.", 3: "Fosse is controlled by Ellery and so must be consolidated." },
       why: "Control is judged on the voting power the investor can direct: 45% plus 10% by agreement gives Ellery 55%, a majority, so Fosse is a subsidiary.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-10", o: "h1b", type: "match", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Only votes give power, so non-voting shares are ignored. 20% or more of the votes is presumed to give significant influence; over 50% normally gives control, which is more than significant influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-11", o: "h1b", type: "mc", marks: 2, diff: 1,
@@ -471,7 +471,7 @@
       answer: 3,
       wrong: { 0: "Varley is controlled, so it must be consolidated with its parent.", 1: "Wardle is not controlled: 15% with no board seat is a trade investment.", 2: "This swaps the two: Varley is the subsidiary, Wardle the trade investment." },
       why: "The parent and its subsidiary Varley are consolidated; Wardle is a trade investment, shown as an investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-12", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 2,
       wrong: { 0: "A majority of the votes normally gives control.", 1: "Control of the board gives power over Lume's decisions.", 3: "Directing most of the votes by agreement gives power." },
       why: "Being a large customer may make Lume depend on Hartigan, but a normal trading contract gives no power to direct Lume's activities, so it does not create control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-13", o: "h1b", type: "mc", marks: 2, diff: 1,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "Corby did not control Dane at the start of the year.", 2: "Dane is part of the group from the moment of acquisition, not only at the year end.", 3: "Dane's results from October to December 20X5 are already the group's." },
       why: "A subsidiary is consolidated from the date its parent obtains control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-14", o: "h1b", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 1,
       wrong: { 0: "Two of seven directors and 25% of the votes are not enough to direct Orme.", 2: "Board seats and 25% of the votes let Nyland take part in policy decisions.", 3: "Joint ownership is not a category of investment used here." },
       why: "Significant influence is the power to take part in policy decisions without controlling them, shown here by 25% of the votes and board seats.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1b-15", o: "h1b", type: "mc", marks: 2, diff: 3,
@@ -507,7 +507,7 @@
       answer: 1,
       wrong: { 0: "This counts the non-voting preference shares; control is judged on votes only.", 2: "Holding every preference share gives no votes and so no power.", 3: "Prior's 40% of the ordinary votes gives significant influence, whatever the preference shares are." },
       why: "Only the 500,000 voting shares count: 200,000 ÷ 500,000 = 40% of the votes, which normally gives significant influence but not control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-01", o: "h1c", type: "num", marks: 2, diff: 1,
@@ -519,7 +519,7 @@
         "Goodwill = $620,000 − $480,000 = $140,000."
       ],
       why: "Goodwill = consideration + NCI at fair value − the subsidiary's net assets at fair value at acquisition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-02", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: 1,
       wrong: { 0: "This values the shares at their $1 nominal value instead of their market value.", 2: "This is the shares' market value alone, leaving out the cash.", 3: "This values the shares at the premium over nominal only ($1.40 each)." },
       why: "Shares issued as consideration are measured at market value at acquisition: 200,000 x $2.40 = $480,000, plus $150,000 cash = $630,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-03", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: 1,
       wrong: { 0: "This values the NCI's 100,000 shares at their $1 nominal value instead of fair value.", 2: "This values the NCI as all 400,000 shares at $1.80 ($720,000).", 3: "This values the NCI using Drayton's 300,000 shares at $1.80 ($540,000)." },
       why: "NCI at fair value = 100,000 x $1.80 = $180,000. Goodwill = $700,000 + $180,000 − $720,000 = $160,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-04", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       answer: 3,
       wrong: { 0: "This ignores the fair value adjustment on the land.", 1: "This adds only 80% of the land uplift; net assets are taken in full at fair value.", 2: "This adds the $60,000 uplift twice." },
       why: "Net assets at fair value = $500,000 + ($260,000 − $200,000) = $560,000. Goodwill = $520,000 + $130,000 − $560,000 = $90,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-05", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: 3,
       wrong: { 0: "Share capital is part of the subsidiary's equity, and so of its net assets, at acquisition.", 1: "Retained earnings at acquisition are pre-acquisition reserves, part of net assets acquired.", 2: "Net assets are measured at fair value, so the uplift is included." },
       why: "Goodwill is measured once, at acquisition. Profits earned later are post-acquisition: they go to group retained earnings and the NCI, not into goodwill.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-06", o: "h1c", type: "match", marks: 2, diff: 1,
@@ -564,7 +564,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Goodwill arises only on consolidation, as an intangible asset. Shares issued are at market value, and the full goodwill method adds the NCI at fair value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-07", o: "h1c", type: "mc", marks: 2, diff: 1,
@@ -573,7 +573,7 @@
       answer: 2,
       wrong: { 0: "Goodwill is fixed at acquisition; later changes in net assets do not affect it.", 1: "Net assets are taken at fair value, with fair value adjustments added.", 3: "It is the subsidiary's net assets that are bought, not the parent's." },
       why: "Goodwill compares what was given for the subsidiary, with the NCI, against the fair value of the subsidiary's net assets on the acquisition date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-08", o: "h1c", type: "num", marks: 2, diff: 3,
@@ -586,7 +586,7 @@
         "Goodwill = $450,000 + $140,000 − $480,000 = $110,000."
       ],
       why: "For a mid-year acquisition, retained earnings at acquisition include the profit earned in the months before acquisition, here January to June.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-09", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       answer: 2,
       wrong: { 0: "This adds the profit for the three months after acquisition instead of the nine before.", 1: "This leaves out the profit for January to September, earned before acquisition.", 3: "This is the year-end figure, which includes post-acquisition profit." },
       why: "Retained earnings at acquisition = $300,000 + $120,000 x 9/12 = $390,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-10", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 3,
       wrong: { 0: "This values Keswick's 400,000 shares, not the NCI's.", 1: "This is the NCI's 100,000 shares at a nominal value of $1, not fair value.", 2: "This values all 500,000 shares." },
       why: "The NCI holds 20% x 500,000 = 100,000 shares, worth 100,000 x $2.10 = $210,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-11", o: "h1c", type: "num", marks: 2, diff: 3,
@@ -617,7 +617,7 @@
         "Goodwill = $780,000 + $230,000 − $890,000 = $120,000."
       ],
       why: "Share consideration is the number of parent shares issued, at their market value at acquisition, added to the cash paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-12", o: "h1c", type: "mr", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: [1, 3],
       wrong: { 0: "Higher net assets at fair value are deducted, so goodwill falls.", 2: "Higher pre-acquisition reserves raise the net assets deducted, so goodwill falls.", 4: "Post-acquisition profits do not enter the goodwill working." },
       why: "Goodwill = consideration + NCI − net assets. Raising the consideration (higher share value) or the NCI raises goodwill.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-13", o: "h1c", type: "mc", marks: 2, diff: 1,
@@ -635,7 +635,7 @@
       answer: 3,
       wrong: { 0: "The uplift raises the net assets deducted, so goodwill goes down, not up.", 1: "Net assets are measured at fair value, so the uplift changes goodwill.", 2: "Net assets are taken in full, so the whole uplift reduces goodwill." },
       why: "The fair value uplift increases the subsidiary's net assets at acquisition by $50,000, which are deducted in full, so goodwill is $50,000 lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-14", o: "h1c", type: "match", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       cols: ["Added", "Deducted", "Not used"],
       answer: [0, 0, 1, 2],
       why: "Consideration and NCI are added; the subsidiary's net assets at acquisition, including its retained earnings then, are deducted. Later profits are post-acquisition and not used.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1c-15", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 2,
       wrong: { 0: "This is the increase in share capital: 120,000 shares at $1 nominal.", 1: "This is the total value of the shares, split between share capital and share premium.", 3: "Shares issued above nominal value create a premium." },
       why: "The shares are recorded at $480,000: share capital at nominal value, $120,000, and the excess, 120,000 x $3.00 = $360,000, in share premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-01", o: "h1d", type: "num", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
         "Consolidated retained earnings = $900,000 + $105,000 − $4,000 = $1,001,000."
       ],
       why: "Group retained earnings are the parent's own plus its share of the subsidiary's post-acquisition retained earnings, less unrealised profit on the parent's sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-02", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 0,
       wrong: { 1: "This is the NCI at acquisition, without its share of post-acquisition retained earnings.", 2: "This adds 30% of all Stroud's retained earnings, including pre-acquisition ones.", 3: "This is 30% of Stroud's retained earnings alone, leaving out the NCI at acquisition." },
       why: "NCI = $150,000 + 30% x ($350,000 − $200,000) = $150,000 + $45,000 = $195,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-03", o: "h1d", type: "mc", marks: 2, diff: 1,
@@ -684,7 +684,7 @@
       answer: 3,
       wrong: { 0: "This leaves in the intra-group balance.", 1: "This removes the $25,000 twice.", 2: "This adds the $25,000 again instead of removing it." },
       why: "The intra-group receivable is cancelled against the matching payable: $140,000 + $60,000 − $25,000 = $175,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-04", o: "h1d", type: "match", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2],
       why: "Dr Payables $12,000, Cr Receivables $12,000 cancels the amount the group owes itself. Profit is not affected, so retained earnings need no entry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-05", o: "h1d", type: "num", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
         "Profit at a 30% margin = $20,000 x 30% = $6,000."
       ],
       why: "A margin is a percentage of the selling price, so the unrealised profit is the transfer price of goods still held times the margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-06", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
       answer: 1,
       wrong: { 0: "This takes one third of the transfer price, treating the mark-up as a margin.", 2: "This is the whole transfer price, not the profit in it.", 3: "This is the cost of the goods, not the profit." },
       why: "A mark-up of 1/3 on cost means the price is 4/3 of cost, so profit is 1/4 of price: $24,000 x 1/4 = $6,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-07", o: "h1d", type: "match", marks: 2, diff: 2,
@@ -722,7 +722,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2],
       why: "Dr Group retained earnings $5,000, Cr Inventory $5,000. The parent made the profit, so the NCI is not affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-08", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -731,7 +731,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the fair value uplift.", 1: "This adds only 80% of the uplift; the subsidiary's assets are added in full at fair value.", 3: "This adds the land's whole fair value ($380,000) on top of its carrying amount." },
       why: "The subsidiary's land is consolidated in full at fair value: $500,000 + $300,000 + $80,000 = $880,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-09", o: "h1d", type: "mr", marks: 2, diff: 1,
@@ -740,7 +740,7 @@
       answer: [0, 3],
       wrong: { 1: "The subsidiary's share capital is used in the net assets working and cancelled.", 2: "Pre-acquisition reserves are part of the net assets bought, used in the goodwill working.", 4: "The investment is an asset of the parent, replaced by goodwill on consolidation." },
       why: "Group equity is the parent's share capital and reserves, including group retained earnings, plus the non-controlling interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-10", o: "h1d", type: "mc", marks: 2, diff: 1,
@@ -749,7 +749,7 @@
       answer: 2,
       wrong: { 0: "The investment is an asset, cancelled in the goodwill working, not added to equity.", 1: "Showing it as well as the subsidiary's net assets would count them twice.", 3: "The investment is cancelled through goodwill, not against retained earnings." },
       why: "The consolidated statement shows what the investment bought: the subsidiary's individual assets and liabilities, and goodwill.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-11", o: "h1d", type: "num", marks: 2, diff: 3,
@@ -762,7 +762,7 @@
         "Group retained earnings = $640,000 + 80% x $60,000 = $688,000."
       ],
       why: "Only profit earned after 1 May (eight months, $60,000) is post-acquisition; the group takes its 80% share of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-12", o: "h1d", type: "match", marks: 2, diff: 2,
@@ -771,16 +771,16 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Only the parent's share capital is shown. Goodwill is fixed at acquisition. When the parent is the seller, the parent's owners bear all the unrealised profit. Share premium is part of the subsidiary's equity bought.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-13", o: "h1d", type: "mc", marks: 2, diff: 3,
-      stem: "Colby Co owns 80% of Dunster Co. The NCI's fair value at acquisition was $100,000, and Dunster's post-acquisition retained earnings are $60,000. Dunster sold goods to Colby, and Colby still holds some; the unrealised profit is $5,000. What is the NCI in the consolidated statement of financial position?",
+      stem: "Colby Co owns 80% of Dunster Co. The NCI's fair value at acquisition was $100,000, and Dunster's post-acquisition retained earnings, before any adjustment for unrealised profit, are $60,000. Dunster sold goods to Colby, and Colby still holds some; the unrealised profit in them is $5,000. What is the NCI in the consolidated statement of financial position?",
       options: ["$112,000", "$107,000", "$111,000", "$100,000"],
       answer: 2,
       wrong: { 0: "This ignores the unrealised profit, which arose in Dunster and so is shared with the NCI.", 1: "This charges the whole $5,000 to the NCI instead of its 20% share.", 3: "This leaves out the NCI's share of post-acquisition retained earnings." },
       why: "Dunster was the seller, so its post-acquisition profit is cut by the unrealised profit: NCI = $100,000 + 20% x ($60,000 − $5,000) = $111,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-14", o: "h1d", type: "num", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
         "Inventory = $80,000 + $45,000 − $3,000 = $122,000."
       ],
       why: "Group inventory is held at cost to the group, so the profit Eskham made on goods still held by the subsidiary is removed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-15", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is wrong: the NCI's share goes to the NCI.", 2: "Statement 2 is wrong: the group takes only the parent's share of post-acquisition retained earnings.", 3: "Statement 1 is correct: pre-acquisition reserves go into the goodwill working." },
       why: "Pre-acquisition reserves are bought with the shares and go into goodwill. Post-acquisition retained earnings are split: the parent's share to group retained earnings, the rest to the NCI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-01", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -809,7 +809,7 @@
       answer: 1,
       wrong: { 0: "This includes Gedney's revenue for the whole year, not just the three months after acquisition.", 2: "This leaves in the $30,000 of intra-group sales.", 3: "This removes the intra-group sales twice." },
       why: "Gedney's revenue from acquisition = $600,000 x 3/12 = $150,000. Revenue = $1,200,000 + $150,000 − $30,000 = $1,320,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-02", o: "h1e", type: "num", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
         "Add unrealised profit: $1,040,000 + $4,000 = $1,044,000."
       ],
       why: "Intra-group sales are removed from cost of sales as well as revenue, and unrealised profit is added because it reduces closing inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-03", o: "h1e", type: "match", marks: 2, diff: 2,
@@ -830,7 +830,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "Dr Revenue $50,000, Cr Cost of sales $50,000. All the goods have left the group, so no unrealised profit remains in inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-04", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -839,7 +839,7 @@
       answer: 3,
       wrong: { 0: "The adjustment lowers inventory; it does not touch revenue.", 1: "That describes removing the intra-group sale, a separate step.", 2: "The adjustment is made in cost of sales and does change gross profit." },
       why: "Unrealised profit lowers closing inventory to cost to the group; lower closing inventory means higher cost of sales and lower gross profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-05", o: "h1e", type: "num", marks: 2, diff: 2,
@@ -850,7 +850,7 @@
         "NCI share = 30% x $120,000 = $36,000."
       ],
       why: "The NCI shares only in the subsidiary's profit for the months it was part of the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-06", o: "h1e", type: "mc", marks: 2, diff: 3,
@@ -859,7 +859,7 @@
       answer: 0,
       wrong: { 1: "This ignores the unrealised profit, which arose in Mosley and so is shared with the NCI.", 2: "This charges the whole $8,000 to the NCI.", 3: "This is the parent's 75% share of Mosley's adjusted profit." },
       why: "Mosley made the sale, so its profit is reduced by the unrealised profit first: 25% x ($200,000 − $8,000) = $48,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-07", o: "h1e", type: "mc", marks: 2, diff: 3,
@@ -868,7 +868,7 @@
       answer: 1,
       wrong: { 0: "This leaves in the intra-group dividend.", 2: "This deducts Oxted's whole dividend, but Nayland received only 80% of it.", 3: "This deducts only the NCI's $8,000 share, which Nayland never received." },
       why: "Nayland's dividend from Oxted, 80% x $40,000 = $32,000, is intra-group and removed: $45,000 − $32,000 = $13,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-08", o: "h1e", type: "match", marks: 2, diff: 2,
@@ -877,16 +877,16 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Every line is added in full from acquisition. All intra-group sales are removed from revenue and cost of sales; unrealised profit arises only on goods still held in the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-09", o: "h1e", type: "mc", marks: 2, diff: 1,
-      stem: "The profit for the year attributable to the non-controlling interest is its share of the subsidiary's ________. Which words correctly complete this sentence?",
-      options: ["profit for the whole year", "post-acquisition profit for the year", "retained earnings at the year end", "revenue for the year"],
+      stem: "Wenlow Co bought 60% of Yateley Co on 1 July 20X5; both have a 31 December year end. In the consolidated statement of profit or loss for 20X5, the profit attributable to the non-controlling interest is 40% of Yateley's ________. Which words correctly complete this sentence?",
+      options: ["profit for the whole of 20X5", "profit for July to December 20X5", "retained earnings at 31 December 20X5", "revenue for July to December 20X5"],
       answer: 1,
-      wrong: { 0: "Profit before acquisition is not part of the group's profit.", 2: "Retained earnings include past years' profits; this is a share of one year's profit.", 3: "The NCI shares in profit, not in revenue." },
-      why: "The NCI's share of profit is its percentage of the subsidiary's profit for the year from acquisition, adjusted for unrealised profit when the subsidiary sold the goods.",
-      rev: []
+      wrong: { 0: "Yateley's profit for January to June was earned before acquisition and is not part of the group's profit.", 2: "Retained earnings include past years' profits; this is a share of one year's profit.", 3: "The NCI shares in profit, not in revenue." },
+      why: "The NCI's share of profit is its percentage of the subsidiary's profit from the date of acquisition, here the six months from 1 July, adjusted for unrealised profit when the subsidiary sold the goods.",
+      rev: ["fact"]
     },
     {
       id: "h1e-10", o: "h1e", type: "num", marks: 2, diff: 3,
@@ -899,7 +899,7 @@
         "Gross profit = $1,060,000 − $642,000 = $418,000."
       ],
       why: "Removing intra-group sales leaves gross profit as it was; the unrealised profit on goods still held then reduces it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-11", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -908,7 +908,7 @@
       answer: 0,
       wrong: { 1: "This includes Tilbury's expenses for the whole year.", 2: "This takes eight months, the months before acquisition, instead of the four after.", 3: "This takes only 75% of Tilbury's post-acquisition expenses; lines are added in full." },
       why: "Tilbury is included for four months: $120,000 x 4/12 = $40,000. Expenses = $200,000 + $40,000 = $240,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-12", o: "h1e", type: "mr", marks: 2, diff: 2,
@@ -917,7 +917,7 @@
       answer: [0, 3],
       wrong: { 1: "The parent made the profit, so the NCI is not affected.", 2: "Unrealised profit is adjusted through cost of sales, not revenue.", 4: "Intra-group sales are removed, not added." },
       why: "The intra-group sale comes out of revenue (and cost of sales), and unrealised profit in closing inventory is added to cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-13", o: "h1e", type: "mc", marks: 2, diff: 3,
@@ -926,7 +926,7 @@
       answer: 2,
       wrong: { 0: "This ignores the unrealised profit.", 1: "This is the whole group profit, before the NCI's share is taken out.", 3: "This shares the unrealised profit with the NCI, but Upton made the sale, so its owners bear all of it." },
       why: "Group profit = $180,000 + $80,000 − $3,000 = $257,000. NCI = 30% x $80,000 = $24,000. Owners of Upton = $257,000 − $24,000 = $233,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-14", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -935,7 +935,7 @@
       answer: 0,
       wrong: { 1: "Intra-group sales are removed from revenue and cost of sales.", 2: "Dividends within the group are removed from investment income.", 3: "Intra-group interest is income of one company and a cost of the other, so both are removed." },
       why: "Only transactions within the group are removed. Sales to outside customers are the group's real revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-15", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: unrealised profit increases cost of sales.", 1: "Statement 1 is also correct: equal amounts come off revenue and cost of sales.", 3: "Both statements are correct." },
       why: "The same amount leaves revenue and cost of sales, so gross profit is unchanged by that step; the unrealised profit then raises cost of sales and lowers gross profit.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -960,7 +960,7 @@
           cols: ["Subsidiary", "Associate", "Trade investment"],
           answer: [0, 2, 1, 0],
           why: "Control (power over the investee, here through most of the votes or the right to appoint most of the board) makes a subsidiary. Significant influence, such as 30% with board seats, makes an associate. A small holding with no influence is a trade investment.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-2", type: "num", marks: 3, diff: 2,
@@ -973,7 +973,7 @@
             "Goodwill = $550,000 - $400,000 = $150,000."
           ],
           why: "Goodwill is the consideration plus the non-controlling interest at fair value, less the subsidiary's net assets at fair value at the acquisition date, so the land uplift is part of the net assets acquired.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-3", type: "mc", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
           answer: 2,
           wrong: { 0: "This is the non-controlling interest at acquisition, without its 20% share of the post-acquisition profits.", 1: "This adds 20% of all Ostrey's retained earnings ($230,000), including the pre-acquisition $150,000.", 3: "This is 20% of Ostrey's net assets at the reporting date ($480,000), the share-of-net-assets method, but the scenario uses fair value." },
           why: "Non-controlling interest = fair value at acquisition $110,000 + 20% of post-acquisition retained earnings ($230,000 - $150,000 = $80,000) = $110,000 + $16,000 = $126,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-4", type: "num", marks: 3, diff: 3,
@@ -996,7 +996,7 @@
             "Consolidated retained earnings = $610,000 + $64,000 - $6,000 = $668,000."
           ],
           why: "Group retained earnings are the parent's own, plus its share of the subsidiary's post-acquisition retained earnings, less the unrealised profit on goods the parent sold within the group.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-5", type: "mc", marks: 2, diff: 2,
@@ -1005,7 +1005,7 @@
           answer: 1,
           wrong: { 0: "This takes 25% of the $30,000 as the profit, treating the mark-up on cost as a margin on selling price.", 2: "This adds the two inventories without removing the unrealised profit.", 3: "This removes the profit on all $60,000 of intra-group sales, though half of the goods have been sold outside the group." },
           why: "Only the goods still in the group carry unrealised profit: $30,000 x 25/125 = $6,000. Inventory = $90,000 + $70,000 - $6,000 = $154,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-6", type: "mc", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
           answer: 3,
           wrong: { 0: "This leaves out the $50,000 fair value uplift on Ostrey's land, which the group still holds.", 1: "This adds only 80% of the land uplift; the subsidiary's assets, uplift included, are consolidated in full.", 2: "This adds only 80% of Ostrey's assets and uplift; consolidation adds 100% and shows the other 20% as the non-controlling interest." },
           why: "Consolidation adds all of the subsidiary's assets at their fair value: $720,000 + $390,000 + $50,000 land uplift = $1,160,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-01-7", type: "num", marks: 1, diff: 1,
@@ -1026,10 +1026,10 @@
             "Consolidated trade receivables = $132,000 - $18,000 = $114,000."
           ],
           why: "The group cannot owe itself money, so the intra-group receivable and the matching payable are both removed.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-h1-02", area: "h", o: ["h1e", "i2a"],
@@ -1043,7 +1043,7 @@
           answer: 1,
           wrong: { 0: "This includes nine months of Selbourne's revenue but leaves in the $48,000 of intra-group sales.", 2: "This includes all twelve months of Selbourne's revenue, though it was a subsidiary for only nine.", 3: "This adds only 75% of Selbourne's post-acquisition revenue; consolidation adds 100% of each line." },
           why: "Selbourne is included from 1 April: $480,000 x 9/12 = $360,000. Revenue = $900,000 + $360,000 - $48,000 intra-group sales = $1,212,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-2", type: "mc", marks: 2, diff: 2,
@@ -1052,7 +1052,7 @@
           answer: 3,
           wrong: { 0: "This treats the 20% as a mark-up on cost ($15,000 x 20/120), but it is a margin on the selling price.", 1: "This takes 20% of all $48,000 of intra-group sales, though most of the goods have been sold outside the group.", 2: "This is the whole transfer price of the goods still held, not the profit in it." },
           why: "Unrealised profit is the profit in goods still held within the group: $15,000 x 20% margin = $3,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-3", type: "num", marks: 3, diff: 3,
@@ -1065,7 +1065,7 @@
             "Add the unrealised profit, which reduces closing inventory: $708,000 + $3,000 = $711,000."
           ],
           why: "Intra-group sales come out of cost of sales as well as revenue, and the unrealised profit is added to cost of sales because it lowers the group's closing inventory.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-4", type: "match", marks: 2, diff: 2,
@@ -1074,7 +1074,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "A subsidiary's results are consolidated from the date control passes, so profit before 1 April is pre-acquisition. The unrealised profit arose in Brackwell, the seller, so it falls wholly on the parent's owners, not on the non-controlling interest.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-5", type: "mc", marks: 2, diff: 2,
@@ -1083,7 +1083,7 @@
           answer: 3,
           wrong: { 0: "This takes 25% of Selbourne's profit for all twelve months, including the pre-acquisition three.", 1: "This deducts the unrealised profit from Selbourne's profit, but Brackwell made the sale, so it falls on the parent.", 2: "This is the parent's 75% share of Selbourne's post-acquisition profit, not the non-controlling 25%." },
           why: "Selbourne's post-acquisition profit = $96,000 x 9/12 = $72,000; the non-controlling interest's share = 25% x $72,000 = $18,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-6", type: "num", marks: 2, diff: 3,
@@ -1097,7 +1097,7 @@
             "Check: $160,000 - $3,000 unrealised profit + 75% x $72,000 = $211,000."
           ],
           why: "The consolidated profit for the year is split between the non-controlling interest (its share of the subsidiary's post-acquisition profit) and the owners of the parent, who bear the whole unrealised profit on the parent's sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-02-7", type: "num", marks: 2, diff: 2,
@@ -1109,10 +1109,10 @@
             "To one decimal place: 41.3%."
           ],
           why: "Gross profit margin is gross profit as a percentage of revenue. Removing the same $48,000 from revenue and cost of sales leaves gross profit unchanged but shrinks revenue, so the group margin is a little above the companies' own 40%.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
