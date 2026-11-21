@@ -9,25 +9,8 @@ rules in `CLAUDE.md` (section "ACCA exam prep"); what exists and what is next in
 As of 2026-11-21 (UTC):
 
 - **BT**: complete and live (116 outcomes, 1,805 questions, 64 multi-task questions; full mock).
-- **MA** live: area A (A1-A4, 213 questions).
-- **MA area B**: all four parts written (in `acca/ma/data/`, NOT yet in `meta.content` or `ACCA_MA_LIVE`):
-  - **B1, B4**: solved blind (33/33), fact-checked, every item stamped. Ready to release.
-  - **B3** (90 questions): solved blind 90/90, fact-checked. Two items changed by the fact check still need a
-    second blind solve: `b3b-15`, `b3c-12` (they have `rev: ['fact']`).
-  - **B2** (135 questions, b2a-b2i): solved blind 135/135; the fact check was stopped before it changed anything,
-    so every B2 item still has `rev: []`. Next: fact check B2 with these solver flags to resolve:
-    - `b2b-08`: option 4 ("cannot cope with a stepped fixed cost") could be read as a weakness of high-low too
-      (the method can be adjusted): make it unambiguously wrong.
-    - `b2g-07`: the stem does not say how the seasonal indices are adjusted (pro rata x4/4.04 or subtract 0.01
-      each); state the method.
-    - `b2h-09`: option 3 ("each year's index compares only with the base, not with other years") is loosely
-      worded; reword to the standard point (Paasche years are not comparable with each other because the weights
-      change) or make the item unambiguous.
-
-    Because the blind solve agreed with every key, items the fact check does not change get `['solve', 'fact']`
-    at once; changed ones get `['fact']` and are solved blind again.
-  - Then: release area B (steps under "Release").
-- **After B**: MA area C (C1(a), C1(b), C1(c), C2, C3, C4), then D, E and F. D, E and F also need multi-task
+- **MA** live: areas A and B (A1-A4, B1-B4: 31 outcomes, 471 questions), every item stamped.
+- **Next**: MA area C (C1(a), C1(b), C1(c), C2, C3, C4), then D, E and F. D, E and F also need multi-task
   questions (10 marks each, see FORMAT.md's MA section); with D, E and F live the mock becomes the real exam
   (35 objective test questions + 3 multi-task questions) by itself.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits

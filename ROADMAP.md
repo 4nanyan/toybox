@@ -727,8 +727,14 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   sideways scroll (a table's headings and text cells wrap), the formulae sheet, the review page. Not tested: a real
   phone, Safari/iOS. Next: area B (statistics and forecasting), then C to F; the mock becomes the real exam (35 + 3
   multi-task questions) once D, E and F are in.
-- Area B (2026-11-21): written; B1 and B4 reviewed, B3 and B2 part-way. The exact state, the next steps and the
-  method are in acca/tools/PIPELINE.md ("Current state and next step"), so another session can continue from it.
+- Area B live (2026-11-21: B1-B4, 17 outcomes, 17 lessons, 258 questions: 148 mc, 27 grids, 23 TWO-of, 60
+  numbers). Solved blind 258 of 258 in agreement with the keys; fact-checked with every figure worked again; the
+  items the fact check changed (B3: 2, B2: 1, a seasonal-index item whose adjustment method is now stated) solved
+  blind again, all in agreement; then stamped. The lessons' maths symbols (×, −, ÷, Σ) needed new characters in
+  the Latin-extended Inter subset (fonts rebuilt). Tested: smoke and mock tests for MA and BT, 31 MA lessons at 390
+  and 320 px, every MA and BT screen at 320 and 390 px without sideways scroll (B4's spreadsheet tables scroll
+  inside their own box at 320 px; ovf.js now reports this apart from failures, and skips outcomes outside the
+  syllabus). Not tested: a real phone, Safari/iOS. Next: area C (PIPELINE.md, "Current state and next step").
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

@@ -15,7 +15,7 @@ window.ACCA_MA = {
     syllabus: '2026-09/2027-08',
     verified: true,
     // the parts that have a content file (acca/ma/data/<part>.js); the pages load exactly these
-    content: ['a1', 'a2', 'a3', 'a4'],
+    content: ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4'],
     // The exam (ACCA's study guide, "Approach to examining the syllabus"): 120 minutes, 35 objective test questions
     // of 2 marks, 3 multi-task questions of 10 marks, one each on budgeting (D), standard costing (E) and performance
     // measurement (F); pass mark 50%. The exam gives a formulae sheet and present value, annuity and normal
