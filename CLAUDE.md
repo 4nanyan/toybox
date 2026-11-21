@@ -76,7 +76,9 @@ This repository is public. Never put personal or sensitive information in it:
   points, a picture drawn in the page, flip-card terms, a stepped example, traps, a quick check); questions may carry a
   table or a chart drawn from data; MA's pages offer the exam's formulae and tables (acca/shared/formulae.js). All
   content is original, written from the syllabus topics: ACCA forbids reproducing its questions and materials, so
-  none is copied or closely paraphrased. Format and rules: acca/tools/FORMAT.md; run `node acca/tools/check_paper.js`
+  none is copied or closely paraphrased. Format and rules: acca/tools/FORMAT.md; how content is written, reviewed and released, the
+  agents' briefs, the review tools (acca/tools/review/), the browser tests (acca/tools/tests/) and the current state
+  and next step: acca/tools/PIPELINE.md (read it first when continuing ACCA work). Run `node acca/tools/check_paper.js`
   and `node acca/tools/test_score.js` after any change to acca/; an item is used only once two reviews have stamped
   it (`rev: ['solve', 'fact']`). acca/ files share one `?v=` (and `DATA_V` in acca/shared/acca.js for the data
   files): bump them together.
