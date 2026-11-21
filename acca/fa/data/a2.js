@@ -64,9 +64,9 @@
     {
       id: "a2a-01", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "Under IFRS, general purpose financial statements are aimed mainly at which group of users?",
-      options: ["Managers and directors", "Investors, lenders and other creditors", "Tax authorities", "Employees and trade unions"],
-      answer: 1,
-      wrong: { 0: "Managers can obtain any internal information they need, so they are not the main audience.", 2: "Tax authorities use the figures but can require specific returns.", 3: "Employees use the statements but are not the primary users named by IFRS." },
+      options: ["Managers, directors and internal auditors", "Employees and trade unions", "Tax authorities", "Investors, lenders and other creditors"],
+      answer: 3,
+      wrong: { 0: "Managers can obtain any internal information they need, so they are not the main audience.", 1: "Employees use the statements but are not the primary users named by IFRS.", 2: "Tax authorities use the figures but can require specific returns." },
       why: "IFRS names existing and potential investors, lenders and other creditors as primary users: they provide resources and cannot demand tailored reports.",
       rev: []
     },
@@ -82,9 +82,9 @@
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Laszlo is deciding whether to buy shares in Penmore Ltd. Which information in its financial statements is likely to be MOST useful to him?",
-      options: ["The amount owed to trade suppliers", "Profit and dividends over recent years", "The number of staff employed", "The tax rate applied to its profits"],
-      answer: 1,
-      wrong: { 0: "Payables matter most to suppliers judging whether they will be paid.", 2: "Staff numbers interest employees and the public more than an investor.", 3: "The tax rate is set by law and tells him little about Penmore's prospects." },
+      options: ["Profit and dividends over recent years", "The amount owed to trade suppliers", "The number of staff employed", "The tax rate applied to its taxable profits"],
+      answer: 0,
+      wrong: { 1: "Payables matter most to suppliers judging whether they will be paid.", 2: "Staff numbers interest employees and the public more than an investor.", 3: "The tax rate is set by law and tells him little about Penmore's prospects." },
       why: "A potential investor wants to judge the return he can expect: past profit and dividends help him assess future returns and risk.",
       rev: []
     },
@@ -109,7 +109,7 @@
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Westbeck Ltd buys a specialised machine from Orrin Ltd, which promises to supply spare parts and servicing for ten years. Why would Westbeck look at Orrin's financial statements?",
-      options: ["To judge whether Orrin will pay its suppliers", "To judge whether Orrin is likely to stay in business", "To work out the tax Orrin owes", "To decide what dividend Orrin should pay"],
+      options: ["To judge whether Orrin will pay its own suppliers on time", "To judge whether Orrin is likely to stay in business", "To work out the tax Orrin owes", "To decide what dividend Orrin should pay"],
       answer: 1,
       wrong: { 0: "That is a supplier's concern, not a customer's.", 2: "Working out tax is the tax authority's role.", 3: "Dividends are decided by Orrin's directors and interest shareholders." },
       why: "A customer relying on long-term supply, servicing or warranties wants to know that the business will continue, so it looks at Orrin's stability and profitability.",
@@ -118,9 +118,9 @@
     {
       id: "a2a-07", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Why are a company's managers NOT regarded as the primary users of its general purpose financial statements?",
-      options: ["They are not allowed to read them", "They can obtain whatever internal information they need", "The statements contain no information about them", "They are users only of the tax return"],
-      answer: 1,
-      wrong: { 0: "Managers prepare and can read them; nothing prevents this.", 2: "The statements report the results of their management.", 3: "Managers use many internal reports, not only the tax return." },
+      options: ["They are not allowed to read them", "They are users only of the tax return", "The statements contain no information about their own work", "They can obtain whatever internal information they need"],
+      answer: 3,
+      wrong: { 0: "Managers prepare and can read them; nothing prevents this.", 1: "Managers use many internal reports, not only the tax return.", 2: "The statements report the results of their management." },
       why: "Managers can ask for any report they want from inside the business, so general purpose statements are aimed at outsiders who cannot.",
       rev: []
     },
@@ -163,16 +163,16 @@
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Tova owns shares in Kestrel Ltd but takes no part in running it. She wants to judge whether the directors have used the company's resources well. Which purpose of the financial statements is she relying on?",
-      options: ["Liquidity", "Stewardship", "Taxation", "Statistics"],
-      answer: 1,
-      wrong: { 0: "Liquidity is about paying debts as they fall due, a supplier's or lender's concern.", 2: "Taxation is the tax authority's use.", 3: "Statistics is the government's use." },
+      options: ["Stewardship", "Liquidity", "Taxation", "Economic statistics"],
+      answer: 0,
+      wrong: { 1: "Liquidity is about paying debts as they fall due, a supplier's or lender's concern.", 2: "Taxation is the tax authority's use.", 3: "Statistics is the government's use." },
       why: "Shareholders who do not manage the company rely on the statements to judge management's stewardship of the resources they provided.",
       rev: []
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 3,
       stem: "Which of the following users is LEAST likely to rely on a company's published financial statements to make its decisions?",
-      options: ["A potential investor", "A supplier offering credit", "The company's production manager", "A bank reviewing an overdraft"],
+      options: ["A potential investor", "A supplier offering credit", "The company's production manager", "A bank reviewing an overdraft facility"],
       answer: 2,
       wrong: { 0: "A potential investor relies on published statements to judge return and risk.", 1: "A supplier relies on them to judge whether it will be paid.", 3: "A bank relies on them, among other information, to judge repayment." },
       why: "A production manager works inside the company and gets detailed internal reports, so has little need of the general purpose statements.",
@@ -190,7 +190,7 @@
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 3,
       stem: "Which statement best explains why one set of financial statements can serve many different users?",
-      options: ["Every user needs exactly the same information", "Users share common needs, such as information on position, performance and cash flows", "Each user can demand its own version of the statements", "Users other than shareholders are not allowed to rely on them"],
+      options: ["Every user needs exactly the same information", "Users share common needs for information on position and performance", "Each user can demand its own version of the statements from the company", "Users other than shareholders are not allowed to rely on them"],
       answer: 1,
       wrong: { 0: "Users' needs differ: lenders focus on repayment, investors on return.", 2: "Most users cannot demand tailored reports, which is why general purpose statements exist.", 3: "A company's statements are public, and many users rely on them." },
       why: "Although users ask different questions, they share needs for information on financial position, performance and cash flows, which one general purpose set provides.",
