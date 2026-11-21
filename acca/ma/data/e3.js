@@ -124,7 +124,7 @@
         "Actual profit = $64,000 + $8,300 - $10,800 = $61,500."
       ],
       why: "An operating statement starts from budgeted profit, adds favourable variances and deducts adverse ones; what is left is actual profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -133,7 +133,7 @@
       answer: 2,
       wrong: { 0: "Standard contribution is used under marginal costing, where fixed overhead is not absorbed.", 1: "Valuing at selling price would count the costs of the extra units as if they were free.", 3: "Variances isolate volume by valuing it at standard; actual profit would mix in price and cost effects." },
       why: "Under absorption costing each unit carries absorbed fixed overhead, so a change in units sold changes profit by the standard profit per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-03", o: "e3a", type: "match", marks: 2, diff: 1,
@@ -142,7 +142,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Absorption costing shows both fixed overhead variances, expenditure and volume, and all variable cost variances. Its sales volume variance is valued at standard profit, so the contribution version belongs to marginal costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "num", marks: 2, diff: 1,
@@ -154,7 +154,7 @@
         "Sales volume profit variance = 500 x $7 = $3,500 (favourable)."
       ],
       why: "The sales volume profit variance values the difference between actual and budgeted units sold at standard profit per unit; the actual price belongs to the selling price variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-05", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -163,7 +163,7 @@
       answer: 1,
       wrong: { 0: "This adds the selling price variance, which comes after the standard profit on actual sales.", 2: "This is the budgeted profit, before the sales volume variance.", 3: "This adds the $3,600 sales volume variance, which is adverse as fewer units were sold." },
       why: "Standard profit on actual sales = actual units sold x standard profit = 3,700 x $12 = $44,400, which is budgeted profit $48,000 less the $3,600 (A) sales volume variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -172,7 +172,7 @@
       answer: 3,
       wrong: { 0: "Actual profit is where the statement ends, not where the volume variance is applied.", 1: "Actual contribution is a subtotal in a marginal costing statement.", 2: "Budgeted fixed overhead is deducted in a marginal costing statement, after actual contribution." },
       why: "The statement opens with budgeted profit; adjusting it for the sales volume variance restates it at actual volume, the standard profit on actual sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-07", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -181,7 +181,7 @@
       answer: 2,
       wrong: { 0: "This adds the adverse variances and deducts the favourable ones, the wrong way round.", 1: "This adds every variance, but adverse variances lower profit.", 3: "This deducts every variance, but favourable variances raise profit." },
       why: "Actual profit = budgeted profit + favourable - adverse = $90,000 + $12,400 - $17,900 = $84,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-08", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
         "Budgeted profit = $71,300 + $4,900 = $76,200."
       ],
       why: "Actual profit equals budgeted profit plus the net variance. Here the variances are $4,900 adverse net, so budget was $4,900 above actual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-09", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -208,7 +208,7 @@
       answer: [1, 3],
       wrong: { 0: "Under absorption costing it is valued at standard profit per unit.", 2: "The price variance uses actual units sold.", 4: "Spending more or less than the fixed overhead budget gives an expenditure variance, which is shown." },
       why: "The fixed overhead volume variance arises from absorbing overhead into units and sits with the cost variances. The statement adds favourable and deducts adverse variances to move from budgeted to actual profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-10", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: it uses units sold, not units produced; statement 1 is right.", 2: "Statement 2 is wrong because profit is earned on units sold.", 3: "Statement 1 is right: more output absorbs more overhead than budgeted." },
       why: "Extra output absorbs more fixed overhead than budgeted, a favourable volume variance. Standard profit on actual sales uses units sold, since profit is earned on sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-11", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -226,7 +226,7 @@
       answer: 1,
       wrong: { 0: "Capacity is part of the fixed overhead volume variance, shown under absorption costing.", 2: "Idle time is a labour variance and appears under either method.", 3: "Material usage is a cost variance and appears under either method." },
       why: "Absorption costing values the sales volume variance at standard profit per unit; the contribution version belongs to a marginal costing statement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-12", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -239,7 +239,7 @@
         "Sales volume profit variance = (3,000 - 2,600) x $9 = $3,600 (adverse)."
       ],
       why: "Under absorption costing the unit difference is valued at standard profit, which deducts fixed as well as variable overhead from the price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-13", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -248,7 +248,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [0, 1, 1, 1],
       why: "Selling more than budget is a favourable volume variance. Making less than budget under-absorbs fixed overhead: adverse volume. Overspending the fixed overhead budget is adverse expenditure, and a lower price is an adverse price variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-14", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -257,7 +257,7 @@
       answer: 3,
       wrong: { 0: "Both directions are reversed: it overspent, and it made more than budget.", 1: "Making more than budget absorbs extra overhead, so volume is favourable.", 2: "$5,000 over-absorbed is the total, but the statement shows its parts." },
       why: "Rate = $120,000 ÷ 12,000 = $10. Expenditure: $120,000 - $123,000 = $3,000 (A). Volume: (12,800 - 12,000) x $10 = $8,000 (F). Together $5,000 (F), the over-absorption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-15", o: "e3a", type: "num", marks: 2, diff: 3,
@@ -270,7 +270,7 @@
         "Actual profit = $55,000 + $8,500 - $8,100 = $55,400."
       ],
       why: "Capacity and efficiency together make up the fixed overhead volume variance, so both are listed. Favourable variances are added to budgeted profit and adverse ones deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-01", o: "e3b", type: "num", marks: 2, diff: 1,
@@ -282,7 +282,7 @@
         "Sales volume contribution variance = 400 x $12 = $4,800 (favourable)."
       ],
       why: "Under marginal costing the difference in units sold is valued at standard contribution per unit, as fixed costs do not change with volume.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-02", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -291,7 +291,7 @@
       answer: 3,
       wrong: { 0: "Standard profit per unit includes absorbed fixed overhead and is used under absorption costing.", 1: "Variable cost alone ignores the revenue the extra units bring in.", 2: "Actual contribution would mix price and cost effects into the volume variance." },
       why: "Marginal costing does not absorb fixed overhead, so each unit more or less changes profit by its standard contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-03", o: "e3b", type: "match", marks: 2, diff: 1,
@@ -300,7 +300,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Marginal costing charges fixed overhead in full as a period cost, so only the expenditure variance arises. Volume, and its parts capacity and efficiency, come from absorbing overhead into units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "num", marks: 2, diff: 1,
@@ -313,7 +313,7 @@
         "Actual profit = $38,000 + $3,800 - $10,200 = $31,600."
       ],
       why: "As under absorption costing, the statement adds favourable and deducts adverse variances from budgeted profit; the marginal version simply has no fixed overhead volume variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-05", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: 0,
       wrong: { 1: "This is the absorption costing profit variance, at standard profit of $14 - $5 = $9.", 2: "This values the shortfall at the fixed overhead rate only.", 3: "Selling fewer units than budget is adverse." },
       why: "600 units x standard contribution $14 = $8,400, adverse because sales were below budget. It exceeds the profit variance by 600 x $5 of fixed overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-06", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -331,7 +331,7 @@
       answer: 1,
       wrong: { 0: "The volume variance comes from absorbing overhead into units, which marginal costing does not do.", 2: "Capacity is part of the volume variance, so it does not arise either.", 3: "The fixed overhead efficiency variance is part of the volume variance, so it does not arise." },
       why: "Marginal costing charges actual fixed overhead to the period, so the only difference from budget is spending: the expenditure variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-07", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -340,7 +340,7 @@
       answer: 3,
       wrong: { 0: "This also deducts the fixed overhead variance, which comes after actual contribution.", 1: "This reverses both directions: adds the adverse price variance and deducts the favourable cost variances.", 2: "This treats the favourable variable cost variances as adverse." },
       why: "Actual contribution = $84,000 - $3,200 + $1,900 = $82,700. Fixed overhead, and its expenditure variance, are dealt with only after actual contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-08", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: [2, 4],
       wrong: { 0: "Contribution per unit exceeds profit per unit, so the contribution variance is larger.", 1: "No fixed overhead is absorbed, so no volume variance arises.", 3: "Variable cost variances are calculated the same way under both methods." },
       why: "The statement reaches actual contribution and then deducts actual fixed overhead. The methods differ only in the fixed overhead held in inventory, so with no inventory change they give the same profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -364,7 +364,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: contribution and profit per unit differ by the fixed overhead rate.", 2: "Statement 1 is wrong, as the volume variance is valued differently.", 3: "Statement 2 is right: variable cost standards are the same under both." },
       why: "The sales volume variance uses standard contribution under marginal costing and standard profit under absorption. Variable cost variances use the same standards and actuals, so they match.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-10", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -373,7 +373,7 @@
       answer: 3,
       wrong: { 0: "A marginal statement may start from budgeted profit or budgeted contribution.", 1: "Actual contribution is reached before fixed overhead is deducted.", 2: "The expenditure variance is the one fixed overhead variance it shows." },
       why: "Valuing sales volume at standard profit belongs to absorption costing; marginal costing uses standard contribution per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-11", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
         "Actual profit = $55,000 + $1,700 = $56,700."
       ],
       why: "Budgeted profit is budgeted contribution less budgeted fixed overhead; adding the net favourable variance gives actual profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-12", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -394,7 +394,7 @@
       answer: 1,
       wrong: { 0: "Inventory rose, so absorption costing carries overhead forward and shows the higher profit.", 2: "Profits match only when inventory does not change; here it rose by 200 units.", 3: "This adds the overhead absorbed by all 5,200 units, not just the 200 added to inventory." },
       why: "Absorption costing carries 200 x $6 = $1,200 of fixed overhead forward in closing inventory, so its profit is $30,000 + $1,200 = $31,200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-13", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -403,7 +403,7 @@
       cols: ["Absorption costing only", "Marginal costing only", "Both"],
       answer: [0, 1, 2, 2],
       why: "Only absorption costing absorbs fixed overhead, giving a volume variance; only marginal costing values sales volume at contribution. Variable cost and fixed overhead expenditure variances appear in both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-14", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
         "Standard contribution on actual sales = 4,300 x $18 = $77,400."
       ],
       why: "Adding fixed overhead back to budgeted profit gives budgeted contribution, and so the standard contribution per unit, which is applied to actual units sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-15", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -424,7 +424,7 @@
       answer: 2,
       wrong: { 0: "This is budgeted contribution, before fixed overhead of $40,000.", 1: "This deducts the $40,000 fixed overhead a second time.", 3: "This is the budgeted fixed overhead, not profit." },
       why: "With budgeted output equal to sales no overhead goes into inventory, so both methods give the same budget: 10,000 x $15 - $40,000 = $110,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -442,7 +442,7 @@
             "Sales volume profit variance = (9,500 - 10,000) x $18 = $9,000 (adverse)."
           ],
           why: "Under absorption costing the shortfall of 500 kettles is valued at the standard profit of $18 each.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "mc", marks: 2, diff: 1,
@@ -451,7 +451,7 @@
           answer: 2,
           wrong: { 0: "A price above standard is favourable.", 1: "This uses budgeted sales of 10,000 instead of actual sales.", 3: "This nets the price variance against the sales volume variance." },
           why: "($61 - $60) x 9,500 actual kettles sold = $9,500, favourable because the price was above standard.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-3", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
           answer: 0,
           wrong: { 1: "Output was below budget, so too little overhead was absorbed: adverse.", 2: "This values 500 kettles at $6, the overhead rate per hour, not per kettle.", 3: "This is the total fixed overhead variance, with expenditure included." },
           why: "(9,500 - 10,000) x $9 a kettle = $4,500, adverse because output fell short of budget and overhead was under-absorbed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-4", type: "match", marks: 2, diff: 2,
@@ -469,7 +469,7 @@
           cols: ["Added", "Deducted"],
           answer: [0, 1, 0, 1],
           why: "The price above standard and material bought below $4 a kg are favourable, so added. Lower sales than budget and overspending on fixed overhead ($92,500 against $90,000) are adverse, so deducted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-5", type: "num", marks: 2, diff: 3,
@@ -484,10 +484,10 @@
             "Actual profit = $180,000 + $13,860 - $27,280 = $166,580."
           ],
           why: "The operating statement runs from budgeted profit through the sales variances and every cost variance, the two fixed overhead variances included, to actual profit.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e3-02", area: "e", o: ["e3b"],
@@ -503,7 +503,7 @@
             "Sales volume contribution variance = (8,400 - 8,000) x $25 = $10,000 (favourable)."
           ],
           why: "Under marginal costing the 400 extra planters are valued at the standard contribution of $25 each.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-2", type: "mc", marks: 2, diff: 1,
@@ -512,7 +512,7 @@
           answer: 3,
           wrong: { 0: "A price below standard is adverse.", 1: "This uses budgeted sales of 8,000 instead of actual sales.", 2: "This nets the price variance against the sales volume variance." },
           why: "($44 - $45) x 8,400 actual planters sold = $8,400, adverse because the price was below standard.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-3", type: "num", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
             "Actual contribution = $210,000 - $8,400 - $3,570 = $198,030."
           ],
           why: "Actual contribution is the standard contribution on actual sales adjusted for the selling price and variable cost variances; fixed overhead comes after it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-4", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
           answer: 0,
           wrong: { 1: "Marginal costing absorbs no overhead into units, so no volume variance arises.", 2: "Spending $58,500 against a $60,000 budget is favourable, not adverse.", 3: "Absorbed overhead and over-absorption belong to absorption costing." },
           why: "Budgeted fixed overhead is deducted and the $1,500 favourable expenditure variance ($60,000 - $58,500) brings it to the actual $58,500. Actual profit is then $198,030 - $58,500 = $139,530.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-5", type: "mc", marks: 2, diff: 3,
@@ -549,10 +549,10 @@
           answer: 2,
           wrong: { 0: "This is the marginal costing variance, at standard contribution.", 1: "This values the 400 planters at the fixed overhead rate alone, which is the volume variance for overhead.", 3: "This adds the fixed overhead rate to contribution instead of deducting it." },
           why: "Rate = $60,000 ÷ 8,000 = $7.50, so standard profit = $25 - $7.50 = $17.50; 400 x $17.50 = $7,000 (F).",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
