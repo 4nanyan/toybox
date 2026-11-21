@@ -17,7 +17,7 @@
       ],
       visual: {
         kind: "compare", title: "Profitability and liquidity ratios",
-        cols: ["Ratio", "Formula"],
+        cols: ["Type", "Formula"],
         rows: [
           { h: "Gross profit margin", cells: ["Profitability", "Gross profit ÷ revenue x 100%"] },
           { h: "Operating profit margin", cells: ["Profitability", "Operating profit ÷ revenue x 100%"] },
@@ -115,7 +115,7 @@
     },
     f2c: {
       cap: "Balanced scorecard",
-      tldr: "The balanced scorecard links strategy to measures from four perspectives: financial, customer, internal business, and innovation and learning.",
+      tldr: "The balanced scorecard links strategy to measures in four perspectives: financial, customer, internal business, innovation and learning.",
       icon: "target",
       points: [
         { h: "The idea", t: "Kaplan and Norton's **balanced scorecard** sets goals and measures from four perspectives, so managers do not chase short-term profit while service, processes and skills decline." },
@@ -1143,10 +1143,10 @@
     {
       id: "f2e-13", o: "f2e", type: "mc", marks: 2, diff: 2,
       stem: "A care home switched to a caterer charging $3.78 a meal instead of $4.20 for meals of the same quality. By what percentage has the cost per meal fallen?",
-      options: ["$0.42", "11.1%", "10.0%", "90.0%"],
+      options: ["42.0%", "11.1%", "10.0%", "90.0%"],
       answer: 2,
       wrong: {
-        0: "This is the fall in $, not as a percentage.",
+        0: "This treats the $0.42 saving per meal as if it were a percentage.",
         1: "This divides the saving by the new price instead of the old one.",
         3: "This is the new price as a percentage of the old one, not the fall."
       },
