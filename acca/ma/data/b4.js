@@ -70,7 +70,7 @@
       answer: 3,
       wrong: { 0: "SUM adds units and price together; revenue is units multiplied by price.", 1: "Without the = sign the entry is treated as text, not a formula.", 2: "This adds units and price; revenue needs them multiplied." },
       why: "Revenue = units x price, and a formula must start with =, so D2 holds =B2*C2, giving 200 x $15 = $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-02", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -79,7 +79,7 @@
       answer: 2,
       wrong: { 0: "The relative reference C3 shifts down a row when copied down, so it becomes C4.", 1: "$B$1 is absolute, so it does not change to $B$2.", 3: "Copying down the same column moves the row, not the column, so C stays C." },
       why: "Copied one row down, the relative reference C3 becomes C4, while the absolute reference $B$1 stays fixed, giving =C4*$B$1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-03", o: "b4a", type: "num", marks: 2, diff: 1,
@@ -92,11 +92,11 @@
         "Mean = 5,000 ÷ 4 = $1,250."
       ],
       why: "AVERAGE adds the values in the range and divides by how many there are: $5,000 ÷ 4 = $1,250.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-04", o: "b4a", type: "match", marks: 2, diff: 3,
-      stem: "Westcombe Ltd's variance report holds each cost's budget in column B and actual in column C. Column D contains =IF(C2>B2,\"Adverse\",\"Favourable\"), copied down. What does column D show for each of these costs?",
+      stem: "Westcombe Ltd's variance report holds each cost's budget in column B and actual in column C. Column D contains =IF(C2>B2,\"Adverse\",\"Favourable\"), copied down. For each of these costs, which word does the formula display in column D (whatever the true direction of the variance)?",
       rows: [
         "Budget $5,000, actual $5,400",
         "Budget $3,000, actual $2,800",
@@ -104,8 +104,8 @@
       ],
       cols: ["Adverse", "Favourable"],
       answer: [0, 1, 1],
-      why: "IF returns the first result when the test is true. Actual above budget gives Adverse. Actual below budget fails the test, giving Favourable, and so does actual equal to budget, because 1,000 > 1,000 is false.",
-      rev: []
+      why: "IF returns the first result when the test is true. Actual above budget gives Adverse. Actual below budget fails the test, giving Favourable. Actual equal to budget also fails the test (1,000 > 1,000 is false), so the formula displays Favourable even though the variance is nil: a weakness of a two-way IF.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-05", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -119,7 +119,7 @@
       cols: ["Goal seek", "Filter", "Chart", "Sort"],
       answer: [3, 0, 2, 1],
       why: "Goal seek finds the input that gives a target result. A filter hides rows that do not meet a condition. A line chart shows a trend. Sorting puts a list in order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-06", o: "b4a", type: "mr", marks: 2, diff: 2,
@@ -134,7 +134,7 @@
       answer: [1, 3],
       wrong: { 0: "A spreadsheet calculates what it is told; it does not check whether a formula's logic is right.", 2: "Input errors are a common spreadsheet risk; the software cannot know a figure is wrong.", 4: "Spreadsheets keep little or no audit trail, which is one of their weaknesses." },
       why: "Because figures are linked by formulas, changing an input recalculates the whole budget at once, so managers can try many what-if scenarios quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-07", o: "b4a", type: "mr", marks: 2, diff: 2,
@@ -149,7 +149,7 @@
       answer: [2, 4],
       wrong: { 0: "Hard-coded figures are hidden inside formulas and easily missed when they need to change.", 1: "Overwriting the same file name makes versions impossible to tell apart and loses earlier copies.", 3: "Open access raises the risk of unauthorised or accidental changes." },
       why: "Locked formula cells cannot be overwritten by mistake, and a separate input area means each assumption is entered once, in a visible place, and used everywhere by reference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-08", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       answer: 1,
       wrong: { 0: "This is a real risk: a wrong formula still gives a plausible-looking number.", 2: "This is a real risk where files are not protected by passwords or locked cells.", 3: "This is a real risk: a damaged or deleted file without a back-up loses the work." },
       why: "Spreadsheets recalculate automatically when an input changes, so recalculating by hand is not needed. Hidden formula errors, unauthorised changes and data loss are the real risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-09", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -167,7 +167,7 @@
       answer: 0,
       wrong: { 1: "Multiplying by 1.03 works; the problem is where the rate is kept.", 2: "The problem is the hard-coded rate, not the type of reference; the fix is an absolute reference to one input cell.", 3: "Formulas with numbers in them can be copied; that is how the 20 copies arose." },
       why: "Hard-coding the rate means 20 separate edits, with a real risk of missing one. Putting the rate in one input cell, referred to absolutely, needs one change only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-10", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -181,7 +181,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Pivot tables and charts are standard spreadsheet tools for summarising and showing data. $ signs make $A$1 absolute, so it does not change when copied. A spreadsheet calculates what it is told and cannot judge whether the logic is right.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-11", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -190,7 +190,7 @@
       answer: 1,
       wrong: { 0: "Budgets are a classic spreadsheet use: linked figures and quick changes.", 2: "Variance reports compare budget with actual figures, which spreadsheets do well.", 3: "Scenario forecasting is what-if analysis, a key strength of spreadsheets." },
       why: "Very large data sets that many users update at once need a database, with controls over access and changes. Budgets, variance reports and scenario forecasts suit spreadsheets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-12", o: "b4a", type: "num", marks: 2, diff: 2,
@@ -204,7 +204,7 @@
         "April (E3) = 24,200 x 1.10 = $26,620."
       ],
       why: "Each month applies 10% growth to the month before, because the relative reference moves along the row while the absolute growth rate stays in B1: 20,000 x 1.1³ = $26,620.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 2, diff: 3,
@@ -213,7 +213,7 @@
       answer: 3,
       wrong: { 0: "The row of $B5 is not fixed, so moving down one row makes it $B6.", 1: "The $ before B fixes the column, so it stays B.", 2: "The column of C$2 is not fixed, so moving one column right makes it D$2." },
       why: "The move is one column right and one row down. $B5 fixes the column, so only its row moves (to $B6); C$2 fixes the row, so only its column moves (to D$2).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-14", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false, and statement 1 is true.", 2: "Statement 2 is false: correct arithmetic on wrong inputs or wrong formulas still gives wrong output.", 3: "Statement 1 is true: spreadsheets have functions and tools for regression and correlation." },
       why: "Spreadsheets offer statistical functions for regression and correlation. But output is only as good as the inputs and the logic of the formulas: garbage in, garbage out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-15", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -231,7 +231,7 @@
       answer: 1,
       wrong: { 0: "Time series analysis studies a figure's pattern over time, such as trend and seasonal variation.", 2: "Variance analysis compares actual results with a budget or standard.", 3: "Cluster is a sampling method, not a use of a spreadsheet model." },
       why: "Changing an input to see the effect on the results is what-if (sensitivity) analysis, one of the main uses of spreadsheet models in planning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-16", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
       answer: 2,
       wrong: { 0: "Goal seek finds the input that reaches a target result; it does not format cells.", 1: "A pivot table summarises data by category; it does not highlight single values.", 3: "Absolute referencing fixes a cell reference when a formula is copied." },
       why: "Conditional formatting applies a format, such as red text, to any cell that meets a set condition, so exceptions stand out without manual checking.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
