@@ -188,7 +188,7 @@
       cols: ["Omission", "Commission", "Principle", "Reversal of entries"],
       answer: [1, 3, 0, 2],
       why: "Two expenses mixed up is commission; debit and credit swapped is a reversal; nothing recorded is omission; a non-current asset posted to an expense is the wrong kind of account, an error of principle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-02", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -202,7 +202,7 @@
       answer: 2,
       wrong: { 0: "Neither side was recorded (omission), so the totals still agree.", 1: "One expense posted to another (commission) keeps debits and credits equal.", 3: "The two errors cancel out (compensating errors), so the totals still agree." },
       why: "The debit ($856) and credit ($865) differ, so the totals differ by $9: a transposition in one posting. The other errors keep debits equal to credits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-03", o: "f2a", type: "mr", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: [0, 3],
       wrong: { 1: "A single-sided entry: credits exceed debits by the receipt.", 2: "A casting error in one account makes debits lower than credits by $100.", 4: "Two credits and no debit make credits exceed debits by twice the discount." },
       why: "The van is an error of principle and the day book error is an error of original entry: in both, the debit and credit are equal, so the trial balance still agrees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-04", o: "f2a", type: "match", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Omissions and other errors can hide in an agreed trial balance. An error of principle posts equal debits and credits. A balance on the wrong side is taken from one total and added to the other, a difference of twice its size. Original entry errors carry the same wrong figure to both sides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-05", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
       answer: 3,
       wrong: { 0: "Omission means nothing was recorded at all.", 1: "Principle means the wrong kind of account, such as an asset treated as an expense.", 2: "Original entry means the wrong amount was written in the book of prime entry." },
       why: "Rent and rates are both expenses: the entry went to the right kind of account but the wrong one, an error of commission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-06", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -254,7 +254,7 @@
       answer: 1,
       wrong: { 0: "The digits are transposed, but in the day book, so both accounts take the same wrong figure and the totals agree.", 2: "The invoice went to the right accounts; only its amount is wrong.", 3: "Both purchases and payables carry $2,730, so debits still equal credits." },
       why: "The wrong amount was written in the book of prime entry, so both sides of the double entry carry it: an error of original entry, which a trial balance cannot reveal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-07", o: "f2a", type: "mc", marks: 2, diff: 3,
@@ -268,7 +268,7 @@
       answer: 0,
       wrong: { 1: "This makes debits, not credits, exceed by $180.", 2: "An error of original entry posts $1,420 to both sides, so the totals agree.", 3: "An error of commission between two expenses keeps the totals equal." },
       why: "The credit to sales is $180 more than the debit to receivables ($1,420 - $1,240), so credits exceed debits by $180, a transposition in one posting (180 / 9 = 20).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-08", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -277,7 +277,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: omission, commission, principle, original entry, reversal and compensating errors all leave the totals equal.", 2: "Statement 1 is false, as several kinds of error hide in an agreed trial balance.", 3: "Statement 2 is true: commission posts an equal debit and credit, just to the wrong account." },
       why: "A trial balance only tests that debits equal credits, so statement 1 is false. An error of commission posts the right amounts on both sides to the wrong account, so statement 2 is true.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-09", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
       answer: 2,
       wrong: { 0: "Two debits and no credit make debits exceed credits.", 1: "A casting error in one account makes debits exceed credits by $1,000.", 3: "A single-sided entry leaves credits greater than debits." },
       why: "The control account took the right total and sales were credited correctly; only the personal account is wrong. This error of commission keeps the trial balance in agreement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-10", o: "f2a", type: "match", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       cols: ["Trial balance agrees", "Trial balance disagrees"],
       answer: [0, 1, 0, 1],
       why: "The cash book error is original entry ($250 both sides) and the printer is an error of principle: both keep totals equal. Two debits, or a credit balance listed as a debit, make the totals differ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-11", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -319,7 +319,7 @@
       answer: 0,
       wrong: { 1: "This is how a reversal of entries is corrected.", 2: "This is an error of original entry.", 3: "Posting to the wrong kind of account is an error of principle." },
       why: "Compensating errors are two or more mistakes that happen to offset each other, for example a debit overstated by $50 and a credit elsewhere overstated by $50, so the totals still agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-12", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -328,11 +328,11 @@
       answer: 3,
       wrong: { 0: "The payment was recorded; it was just posted to the wrong account.", 1: "Commission means the wrong account of the same kind. Drawings reduce capital; they are not an expense.", 2: "The amount, $2,300, is right." },
       why: "Private spending is drawings, which reduce capital. Posting it to an expense account puts it in the wrong kind of account, an error of principle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-13", o: "f2a", type: "mr", marks: 2, diff: 3,
-      stem: "Which TWO of these errors would be revealed by the trial balance?",
+      stem: "Bracken Tools keeps receivables and payables control accounts in its general ledger. Which TWO of these errors would be revealed by its trial balance?",
       options: [
         "Discount allowed of $60 debited to discount allowed but not posted to receivables",
         "The sales day book total undercast by $100 and posted from there",
@@ -343,7 +343,7 @@
       answer: [0, 2],
       wrong: { 1: "Sales and receivables are both posted from the wrong total, so the totals still agree.", 3: "Neither side was recorded: an error of omission.", 4: "A reversal posts an equal debit and credit, so the totals agree." },
       why: "A debit with no matching credit, and a balance left out of the list, both make the debit and credit totals differ. The other errors keep them equal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-14", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -357,11 +357,11 @@
       answer: 1,
       wrong: { 0: "One debit and one credit of the same amount were still posted.", 2: "The profit or balances are wrong by twice the amount, but the totals still match.", 3: "The debit and credit totals both include the amount once." },
       why: "A reversal of entries posts an equal debit and credit, only on the wrong sides, so the totals still agree and the error must be found another way.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-15", o: "f2a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about errors true or false?",
+      stem: "A business keeps receivables and payables control accounts in its general ledger. Are the following statements about errors in its records true or false?",
       rows: [
         "When one posting has two digits swapped, the trial balance difference is exactly divisible by 9.",
         "If a day book total is added up wrongly and posted, the trial balance will not agree.",
@@ -371,7 +371,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Swapping two digits always changes a figure by a multiple of 9. A wrong day book total goes to both sides. Two debits upset the totals. An omission records nothing, so the totals agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f2b: correcting journals
@@ -387,7 +387,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: this adds a further $430 to rates.", 1: "The trial balance still agrees after an error of commission, so no suspense account is involved.", 2: "Twice the amount corrects a reversal; here the debit was only made to the wrong account." },
       why: "An error of commission: the $430 sits as a debit in rates. Debit electricity, where it belongs, and credit rates to remove it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-02", o: "f2b", type: "match", marks: 2, diff: 1,
@@ -396,7 +396,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "An error of principle: the machine is a non-current asset. Debit plant and machinery and credit repairs. The bank was credited correctly, and purchases are only for goods for resale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-03", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -409,7 +409,7 @@
         "One journal: Dr Bank $1,500, Cr Sales $1,500."
       ],
       why: "A reversal of entries is corrected with twice the amount on the correct sides: half cancels the wrong entry, half records the sale properly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-04", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: this makes sales and receivables $720 too high.", 2: "Only the excess was wrongly recorded; removing $3,150 would leave the sale at $360.", 3: "Both sides carry $3,510, so the trial balance agrees and no suspense account arises." },
       why: "An error of original entry: sales and receivables are both $360 too high ($3,510 - $3,150). Debit sales and credit receivables with the difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-05", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: drawings rise with a debit.", 2: "The bank was already credited when the payment was made; this would take $640 off it twice.", 3: "The bank was already credited, and private spending is recorded in drawings, not directly in capital." },
       why: "An error of principle: a private payment is drawings, not an expense. Debit drawings and credit insurance to move the $640.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-06", o: "f2b", type: "match", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "An error of omission is corrected by posting the whole transaction: goods taken by the owner are drawings at cost (Dr Drawings, Cr Purchases). No sale took place, and the inventory account only changes at the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-07", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       answer: 2,
       wrong: { 0: "This only cancels the wrong entry; the payment itself is still not recorded.", 1: "Debit and credit are swapped: this doubles the error.", 3: "A reversal posts equal debits and credits, so the trial balance agrees and no suspense account is needed." },
       why: "A reversal of entries: the payment should reduce payables (Dr) and the bank (Cr). Twice the amount on the correct sides cancels the wrong entry and posts the right one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-08", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -474,7 +474,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: Harding's account was wrongly credited, so it must be debited.", 1: "The control account already holds the right total; changing it would make it disagree with the ledger.", 2: "Purchases were already recorded; this would record the invoice a second time." },
       why: "An error of commission between personal accounts: remove the credit from Harding Ltd (debit) and put it in Harlow Ltd (credit). The control account was right all along.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-09", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       answer: 1,
       wrong: { 0: "The bank was debited correctly when the money came in; this would remove it.", 2: "Debit and credit are swapped: sales would rise further.", 3: "The bank was already debited; this would record the receipt twice." },
       why: "An error of principle: proceeds from selling a non-current asset are not revenue. Debit sales to remove them and credit the disposal account, where the gain or loss is worked out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-10", o: "f2b", type: "mr", marks: 2, diff: 3,
@@ -503,7 +503,7 @@
       answer: [1, 3],
       wrong: { 0: "Receivables were wrongly debited; the correction is Dr Bank $600, Cr Receivables $600.", 2: "Receivables were debited instead of credited; the correction credits receivables $400.", 4: "Writing off a debt credits receivables (Dr Irrecoverable debts)." },
       why: "Both sales are missing from receivables, in full or in part: Dr Receivables $500, Cr Sales $500, and Dr Receivables $405, Cr Sales $405.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-11", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -517,7 +517,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: sales would rise further.", 1: "Twice the amount corrects a reversal, but the credit was on the right side, only in the wrong income account.", 3: "The bank was already debited when the rent came in." },
       why: "An error of commission between two income accounts: remove the credit from sales (debit) and put it in rent received (credit).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-12", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: twice the amount cancels the wrong entry and posts the right one.", 1: "Statement 1 is also true: the amount simply moves from the wrong account to the right one.", 3: "Both statements describe correct methods." },
       why: "Commission is corrected by moving the amount from the wrong account to the right one, two accounts only. A reversal needs the amount once to cancel the error and once to post it correctly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-13", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
         "Correction: Dr Payables $1,800, Cr Purchases $1,800."
       ],
       why: "An error of original entry puts the same wrong figure on both sides, so only the difference is reversed: payables and purchases each come down by $1,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-14", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -553,7 +553,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: wages would rise further.", 2: "Under IAS 16, costs needed to bring an asset into working condition, such as installation, are part of its cost.", 3: "The bank was already credited when the wages were paid." },
       why: "Installation costs are directly attributable to the machine (IAS 16), so they are capital expenditure. Debiting wages was an error of principle: move the $5,600 to machinery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-15", o: "f2b", type: "match", marks: 2, diff: 3,
@@ -562,7 +562,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 1, 2],
       why: "Recorded: Dr Purchases, Cr Payables $380. Should be: Dr Payables, Cr Purchase returns $380. Correction: Dr Payables $760, Cr Purchases $380, Cr Purchase returns $380. No money moved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f2c: the effect of errors on profit and the statement of financial position
@@ -579,7 +579,7 @@
         "Corrected profit = $48,200 + $6,000 + $1,350 = $55,550."
       ],
       why: "Errors that wrongly raise expenses or leave out income understate profit, so correcting them adds to it. Moving an amount between two expenses leaves profit unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-02", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -588,7 +588,7 @@
       answer: 1,
       wrong: { 0: "This adds back the cost but leaves out the $1,800 depreciation the machine should carry.", 2: "The direction is wrong: an extra $9,000 expense makes profit too low.", 3: "Depreciation of $1,800 must be deducted from the $9,000 added back, not added to it." },
       why: "Repairs are $9,000 too high, but depreciation of 20% x $9,000 = $1,800 should have been charged. Profit is understated by $9,000 - $1,800 = $7,200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-03", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -602,7 +602,7 @@
       cols: ["Overstated", "Understated", "No effect"],
       answer: [2, 1, 0, 1],
       why: "Two expenses mixed up leave profit unchanged. A missing sale understates profit, a missing expense overstates it, and drawings charged as an expense understate it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-04", o: "f2c", type: "num", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
         "Corrected profit = $30,000 + $2,400 = $32,400."
       ],
       why: "A reversal misstates income by twice the amount: $1,200 to cancel the wrong debit and $1,200 to record the rent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-05", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -629,7 +629,7 @@
       answer: 3,
       wrong: { 0: "The machine is missing from non-current assets, so they are too low, not too high.", 1: "An extra $6,000 of repairs makes profit too low, not too high.", 2: "The machine should appear as a non-current asset, so the statement of financial position is wrong too." },
       why: "An error of principle: repairs are $6,000 too high, so profit is understated, and the machine is missing from non-current assets, which are understated by $6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-06", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -643,7 +643,7 @@
       answer: 0,
       wrong: { 1: "Receivables are posted from the same day book total, so they carry the extra $2,500 too.", 2: "The direction is wrong: sales were recorded twice, so they are too high.", 3: "Only the second entry is wrong; the first records the real sale." },
       why: "The duplicate adds $2,500 to sales and to receivables, so profit and receivables are both overstated by $2,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-07", o: "f2c", type: "num", marks: 2, diff: 3,
@@ -658,7 +658,7 @@
         "Corrected receivables = $18,600 + $940 - $620 = $18,920."
       ],
       why: "Total receivables change only for errors in the control total. A reversal is out by twice the amount; a posting to the wrong customer leaves the total unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-08", o: "f2c", type: "mc", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: one expense is too high and the other too low by the same amount.", 2: "Statement 1 is false, as total expenses are unchanged.", 3: "Statement 2 is true: an asset treated as an expense misstates both statements." },
       why: "Moving an amount between two expenses leaves total expenses, and so profit, unchanged. Treating an asset as an expense lowers profit and leaves the asset out of the statement of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-09", o: "f2c", type: "mc", marks: 2, diff: 3,
@@ -681,7 +681,7 @@
       answer: 2,
       wrong: { 0: "Drawings also rise by $2,000 and are deducted from capital, cancelling the higher profit.", 1: "Removing $2,000 from wages raises profit, not lowers it.", 3: "Wages fall by $2,000, so profit does change." },
       why: "Correction: Dr Drawings, Cr Wages $2,000. Profit rises by $2,000, but drawings, deducted in the capital account, rise by the same amount, so closing capital is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-10", o: "f2c", type: "num", marks: 2, diff: 3,
@@ -696,7 +696,7 @@
         "Corrected profit = $72,400 + $3,200 + $350 - $2,100 = $73,850."
       ],
       why: "A reversal is out by twice the amount; delivery costs of a non-current asset are capitalised (IAS 16); an omitted purchase of goods already sold overstates profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-11", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -710,7 +710,7 @@
       answer: 3,
       wrong: { 0: "The direction is wrong: purchases and payables were recorded $180 too low.", 1: "Payables were posted from the same low figure, so they are too low, not too high.", 2: "An agreed trial balance does not mean profit is right: purchases are $180 too low." },
       why: "Both purchases and payables carry $4,680 instead of $4,860. Purchases $180 too low make profit $180 too high, and payables are $180 too low.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-12", o: "f2c", type: "mr", marks: 2, diff: 2,
@@ -725,7 +725,7 @@
       answer: [1, 4],
       wrong: { 0: "The repair must be moved from the asset to an expense, which lowers profit.", 2: "Both are expenses, so total expenses and profit do not change.", 3: "Recording the missing expense lowers profit." },
       why: "Recording the missing sale adds income, and moving drawings out of wages cuts expenses: both raise profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-13", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: 2,
       wrong: { 0: "Higher closing inventory lowers cost of sales, so profit is too high, not too low.", 1: "Closing inventory is deducted in cost of sales, so it changes profit whether or not cash moves.", 3: "Only the second count is wrong: the excess is $1,500." },
       why: "Closing inventory $1,500 too high makes cost of sales $1,500 too low, so profit is overstated by $1,500, and inventory in current assets is overstated by the same amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-14", o: "f2c", type: "num", marks: 2, diff: 3,
@@ -751,7 +751,7 @@
         "Corrected profit = $41,000 + $15,000 - $3,750 = $52,250."
       ],
       why: "Capital expenditure wrongly expensed is added back, then the depreciation the asset should carry is charged. In the first year the reducing balance is the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-15", o: "f2c", type: "match", marks: 2, diff: 3,
@@ -765,7 +765,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Purchases show a $800 credit instead of an $800 debit, $1,600 too low, so profit is $1,600 too high. Payables show a $800 debit instead of an $800 credit, $1,600 too low. A reversal keeps the totals equal.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

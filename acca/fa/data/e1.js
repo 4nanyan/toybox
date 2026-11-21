@@ -214,7 +214,7 @@
       answer: 1,
       wrong: { 0: "The business cannot change the bank's record; the reconciliation explains the difference.", 2: "A trial balance proves debits equal credits; it says nothing about the bank's record.", 3: "That is a cash count, not a check of the bank account." },
       why: "A bank reconciliation compares the business's own bank account with an independent record, the bank statement, and explains every difference, showing up errors and missing entries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "match", marks: 2, diff: 1,
@@ -223,7 +223,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Money in the bank is a debit (asset) to the business and a credit on the bank's statement. Most differences are timing, not errors. Comparing with an independent record helps detect fraud and errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
       cols: ["Timing difference", "Not yet in the cash book", "Bank error"],
       answer: [0, 1, 2, 0],
       why: "Unpresented cheques and outstanding lodgements are timing differences. Charges first appear on the statement, so the cash book must be updated. Another customer's item on the account is the bank's error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -241,7 +241,7 @@
       answer: 2,
       wrong: { 0: "A lodgement is money paid in, not a cheque paid out.", 1: "A dishonoured cheque is one received from a customer that the customer's bank refuses to pay.", 3: "A standing order is a regular payment made by the bank on instruction, not a cheque." },
       why: "The cheque has been recorded by the business but not yet presented to and paid by the bank: an unpresented cheque, a timing difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -250,7 +250,7 @@
       answer: 0,
       wrong: { 1: "An unpresented cheque is a payment out that the bank has not yet made.", 2: "A direct credit is paid straight into the account and appears on the statement first.", 3: "Nothing is wrong: the bank simply has not yet processed the deposit." },
       why: "A deposit recorded by the business but not yet credited by the bank is an outstanding lodgement (a deposit in transit), a timing difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -259,7 +259,7 @@
       answer: 1,
       wrong: { 0: "That would be a debit balance on the statement: an overdraft.", 2: "Unpresented cheques do not appear on the statement at all.", 3: "Fees are single entries on the statement, not its closing balance." },
       why: "The statement is prepared from the bank's side: money it holds for a customer is a liability of the bank, a credit. So a credit balance means money in the account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: to the bank an overdraft is money owed to it, a debit.", 2: "Only statement 2 is correct; the two records show a balance on opposite sides.", 3: "Statement 2 is correct: an overdraft is a liability, a credit, in the business's books." },
       why: "The two records mirror each other. In the cash book an overdraft is a liability (credit); on the bank statement it is an amount the customer owes the bank (debit).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: [0, 2],
       wrong: { 1: "Charges need an entry in the cash book; they are an omission to correct, not timing.", 3: "A dishonoured cheque must be entered in the cash book; it will not clear by itself.", 4: "This is the business's error and must be corrected in the cash book." },
       why: "Unpresented cheques and outstanding lodgements are already correct in the cash book and will clear by themselves. The other items need an entry in the cash book.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       answer: 2,
       wrong: { 0: "Unpresented cheques are a common timing difference.", 1: "Interest appears on the statement before the cash book is updated.", 3: "A dishonoured cheque is on the statement before it is entered in the cash book." },
       why: "Unpaid credit sales sit in receivables; no money has passed through the bank, so neither the cash book nor the statement records them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 3,
       wrong: { 0: "The bank sends statements whatever the customer does.", 1: "The reconciliation is built from the cash book; it does not replace it.", 2: "The statement is the bank's record; reconciling explains it, it does not correct it." },
       why: "Reconciling often means each difference is traced while the documents and memories are fresh, and errors or fraud are caught quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
       cols: ["Cash book first", "Bank statement first"],
       answer: [0, 1, 0, 1],
       why: "Cheques written and money paid in are recorded by the business when they happen. Standing orders and interest are made by the bank, so the business learns of them from the statement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -313,16 +313,16 @@
       answer: 2,
       wrong: { 0: "The statement is the bank's record, not the customer's.", 1: "Money the bank holds for a customer is owed by the bank: a credit, not a debit.", 3: "From the customer's side money in the bank is a debit, but the statement is the bank's record." },
       why: "The statement copies the bank's own records. A customer's deposit is a liability of the bank, so it is a credit balance on the statement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO statements about a bank reconciliation are correct?",
-      options: ["It is part of the double entry system", "It shows items the business must still enter in its cash book", "It changes the bank's own records", "It can reveal cheques recorded months ago that never cleared", "It is needed only when the account is overdrawn"],
+      stem: "Which TWO statements about reconciling the cash book with the bank statement are correct?",
+      options: ["The reconciliation statement is posted as part of the double entry", "Comparing the two records shows statement items still to be entered in the cash book", "Reconciling changes the bank's own records", "Reconciling can reveal cheques recorded months ago that have never cleared", "Reconciling is needed only when the account is overdrawn"],
       answer: [1, 3],
       wrong: { 0: "The reconciliation is a working outside the ledger; only cash book corrections are posted.", 2: "The business cannot change the bank's records; it can only point out bank errors.", 4: "It is useful whatever the balance." },
       why: "Comparing the two records shows statement items missing from the cash book and old cheques still listed as unpresented, which should be investigated.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The reconciliation is a working, not a ledger entry. Bank charges must be entered in the cash book. An unpresented cheque is a timing difference that clears by itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -340,7 +340,7 @@
       answer: 1,
       wrong: { 0: "Money in the bank is a debit balance in the cash book.", 2: "Interest is a single entry, not the account's balance.", 3: "Unpresented cheques are part of the credit side, not the balance itself." },
       why: "In the business's own books the bank account is an asset when in funds (debit) and a liability when overdrawn (credit).",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1b: correcting the cash book
@@ -356,7 +356,7 @@
         "Corrected balance = $5,640 - $635 + $1,150 = $6,155 debit."
       ],
       why: "Money out (charges, direct debits, dishonoured cheques) is credited to the cash book; money in (direct credits) is debited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 2,
       wrong: { 0: "This adds the $450 error instead of deducting it.", 1: "This leaves out the standing order.", 3: "This adds the standing order instead of deducting it." },
       why: "The standing order reduces the balance by $180. The receipt was over-recorded by $450, so the cash book is credited with $450: $2,400 - $180 - $450 = $1,770.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "match", marks: 2, diff: 1,
@@ -374,7 +374,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2, 1],
       why: "Charges and dishonoured cheques take money out (credit). Interest received brings money in (debit). An unpresented cheque is already in the cash book and only goes in the reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: this records the receipt a second time.", 1: "The debt is not written off just because a cheque bounced; Pell still owes the money.", 2: "The sale did happen; it is the payment that failed." },
       why: "The receipt never arrived, so the bank entry is reversed (credit bank) and Pell owes the money again (debit receivables).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "num", marks: 2, diff: 3,
@@ -396,7 +396,7 @@
         "The corrected cash book shows an overdraft of $1,625."
       ],
       why: "Charges and interest deepen the overdraft (credit the cash book); the dividend received reduces it (debit the cash book).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "The rent has been paid, so the cash book must be credited.", 1: "Interest has been taken from the account, so the cash book must be credited.", 3: "The receipt failed, so the cash book must be credited and the receivable reinstated." },
       why: "A bank error is the bank's to correct. The cash book is already right, so the error is shown only in the reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
       answer: 3,
       wrong: { 0: "A direct debit takes money out, so the cash book is credited, not debited.", 1: "The payment has happened and the cash book must show it now.", 2: "Nothing has been recorded yet, so a single entry is enough." },
       why: "A direct debit is a payment from the account: credit the cash book and debit the expense or payable it settles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -426,7 +426,7 @@
         "Corrected balance: $4,205 debit."
       ],
       why: "An undercast receipts (debit) column understates the balance by the error; charges reduce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
       answer: 0,
       wrong: { 1: "Crediting would take a further $180 off a balance that is already too low.", 2: "Only the excess is wrong; reversing the whole payment would remove a real payment.", 3: "The error is in Hesketh's own books, so the cash book is corrected." },
       why: "The payment was over-recorded by $180, so the balance is $180 too low. A debit of $180 to the cash book puts it right.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       answer: [1, 3],
       wrong: { 0: "An outstanding lodgement is already in the cash book; it goes in the reconciliation.", 2: "An unpresented cheque is already in the cash book; it goes in the reconciliation.", 4: "A bank error is corrected by the bank and shown in the reconciliation." },
       why: "Items made by the bank that Ingram has not yet recorded (interest, direct credits) belong in the cash book. Timing items and bank errors do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Cash book corrections are double entries; the reconciliation is a working. Bank errors stay out of the cash book. Charges are an expense. Interest received is a debit in the cash book.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 3,
@@ -468,7 +468,7 @@
         "Corrected balance = $7,320 - $1,545 + $1,140 + $2,300 = $9,215 debit."
       ],
       why: "A payment entered twice understates the balance by one payment, so it is debited back. Money out is credited; money in is debited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
       answer: 1,
       wrong: { 0: "This also deducts the unpresented cheque, which is already in the cash book.", 2: "Debit and credit are swapped: interest is deducted and charges added.", 3: "This adds the bank charges instead of deducting them." },
       why: "$4,100 + $75 interest - $40 charges = $4,135. The unpresented cheque was deducted when written and is only a reconciling item.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -486,7 +486,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this would increase the bank balance.", 2: "The bank has already taken the money, so nothing is owed.", 3: "The account is known; charges are an expense, not a suspense item." },
       why: "The charges are an expense (debit) and have already left the bank account (credit bank).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-15", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the cheque was entered when written; entering it again would count it twice.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: the standing order has paid money out." },
       why: "Standing orders are paid by the bank and must be added to the cash book. Unpresented cheques are already there; they clear by themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1c: the reconciliation
@@ -510,7 +510,7 @@
         "Balance per cash book: $5,480 debit."
       ],
       why: "Lodgements are in the cash book but not yet on the statement, so they are added; unpresented cheques are already deducted in the cash book, so they are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       answer: 3,
       wrong: { 0: "This uses the signs for starting at the bank statement; from the cash book they are reversed.", 1: "This adds the lodgement too; the bank has not yet credited it, so it is deducted.", 2: "This deducts both items; unpresented cheques are added back from the cash book side." },
       why: "From the cash book: add back cheques the bank has not paid, deduct the lodgement it has not credited: $3,200 + $1,150 - $640 = $3,710.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-03", o: "e1c", type: "match", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       cols: ["Add", "Deduct", "Leave out"],
       answer: [1, 0, 2, 0],
       why: "Unpresented cheques are deducted and lodgements added. Charges entered in the cash book no longer differ. A wrong debit by the bank is added back to its balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-04", o: "e1c", type: "num", marks: 2, diff: 3,
@@ -541,7 +541,7 @@
         "The cash book shows an overdraft (credit balance) of $1,530."
       ],
       why: "With an overdraft, use negative numbers and keep the usual signs: add lodgements, deduct unpresented cheques.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-05", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -550,7 +550,7 @@
       answer: 0,
       wrong: { 1: "The size is right but the side is wrong: a positive result is money in the bank, a debit.", 2: "This treats the overdraft as money in the bank.", 3: "This reverses the signs: lodgements are added and unpresented cheques deducted." },
       why: "-$900 + $1,400 - $300 = $200. A positive balance means money in the bank: a debit in the cash book.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-06", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: 0,
       wrong: { 2: "This adds the bank's error instead of deducting it.", 1: "This ignores the bank's error.", 3: "This adds the unpresented cheques instead of deducting them." },
       why: "Remove the wrong credit and deduct unpresented cheques: $4,000 - $500 - $700 = $2,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-07", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -568,7 +568,7 @@
       answer: 1,
       wrong: { 0: "Adding would move the bank's figure further from the cash book.", 2: "They are a real difference and must be listed.", 3: "Each cheque is a single amount." },
       why: "The cash book has already paid them out but the bank has not, so they are deducted from the statement balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-08", o: "e1c", type: "num", marks: 2, diff: 3,
@@ -582,7 +582,7 @@
         "The bank statement shows $4,915 in credit."
       ],
       why: "First correct the cash book; then work back to the bank's figure, reversing the usual signs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-09", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "Lodgements not yet credited make the statement lower, not higher.", 2: "Charges taken by the bank make the statement lower than the cash book.", 3: "A dishonoured cheque makes the statement lower than the cash book." },
       why: "The statement is $1,350 higher. Unpresented cheques have been deducted in the cash book but not yet by the bank, so they leave the statement higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-10", o: "e1c", type: "mr", marks: 2, diff: 3,
@@ -600,7 +600,7 @@
       answer: [2, 4],
       wrong: { 0: "The cash book has the money but the bank does not yet, so the statement is lower.", 1: "The bank has taken the charges, so the statement is lower.", 3: "The bank has paid it, so the statement is lower." },
       why: "Unpresented cheques are deducted only in the cash book; a direct credit is added only by the bank. Both leave the statement higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-11", o: "e1c", type: "num", marks: 2, diff: 3,
@@ -613,7 +613,7 @@
         "Deduct the bank's wrong debit, which lowers its balance: $8,825 - $160 = $8,665."
       ],
       why: "Working from the cash book reverses each sign. The bank's mistaken debit has reduced the statement balance, so it is deducted too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-12", o: "e1c", type: "match", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Either starting point works if the signs are reversed. From the statement, lodgements are added and unpresented cheques deducted. The accounts use the corrected cash book balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-13", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -631,7 +631,7 @@
       answer: 1,
       wrong: { 0: "The size is right but the result is negative: an overdraft, a credit balance.", 2: "This reverses the signs of both items.", 3: "This adds both items." },
       why: "$1,950 + $820 - $3,100 = -$330. A negative result means the cash book shows an overdraft: a credit balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: 2,
       wrong: { 0: "The April statement already includes it, so adding it would count it twice.", 1: "It was entered in March; entering it again would double the receipt.", 3: "Nothing needs reversing; the timing difference has simply ended." },
       why: "A timing difference ends once the bank records the item. It is then on both records and is no longer a reconciling item.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-15", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: charges are entered in the cash book, so they no longer differ.", 1: "Statement 2 is wrong: the bank's error goes in the reconciliation only.", 2: "Both statements are wrong." },
       why: "Bank charges are entered in the cash book, so they are not reconciling items; bank errors go in the reconciliation, not the cash book.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1d: the bank balance in the financial statements
@@ -660,7 +660,7 @@
       answer: 1,
       wrong: { 0: "The statement leaves out items the business has already recorded, such as cheques sent.", 2: "Items such as bank charges must be entered first.", 3: "Unpresented cheques are deducted from the statement balance, not added." },
       why: "The business's own record, once corrected for items it had missed, is the complete record at the reporting date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-02", o: "e1d", type: "num", marks: 2, diff: 2,
@@ -673,7 +673,7 @@
         "The two agree, so cash at bank is $7,640."
       ],
       why: "The statement of financial position uses the corrected cash book balance, here proved by the reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -682,7 +682,7 @@
       answer: 2,
       wrong: { 0: "A credit balance in the cash book is an overdraft, not money in the bank.", 1: "An overdraft is repayable on demand, so it is current.", 3: "An overdraft is owed to the bank; it is not part of equity." },
       why: "A credit balance in the cash book is a bank overdraft, an amount owed to the bank and repayable on demand: a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -692,7 +692,7 @@
       answer: 3,
       wrong: { 0: "This is the cash book before the direct debit is entered.", 1: "This is the bank statement balance, which leaves out timing items.", 2: "This reverses the reconciling items: cheques added and lodgements deducted." },
       why: "Corrected cash book: $4,700 - $300 = $4,400. Check: $5,600 + $700 - $1,900 = $4,400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-05", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Only items that need an entry in the cash book change the figure. Unpresented cheques and bank errors go in the reconciliation only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-06", o: "e1d", type: "num", marks: 2, diff: 3,
@@ -714,7 +714,7 @@
         "The corrected cash book shows an overdraft of $2,600, a current liability."
       ],
       why: "The reconciliation gives the corrected cash book balance; a negative result is an overdraft shown as a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-07", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -723,7 +723,7 @@
       answer: 1,
       wrong: { 0: "Cash is available now; it is not held for use over several years.", 2: "Only an overdrawn account is a liability.", 3: "Equity is the owners' interest, not an asset." },
       why: "Cash at bank is available for immediate use, so it is a current asset, part of cash and cash equivalents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-08", o: "e1d", type: "mr", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       answer: [1, 3],
       wrong: { 0: "The statement leaves out timing items already in the cash book.", 2: "The money has been paid in and belongs in cash at bank.", 4: "The cheques have been sent; the money is no longer the business's." },
       why: "The corrected cash book balance is used; when it is a credit balance (an overdraft) it is a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-09", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       answer: 0,
       wrong: { 2: "This is the bank statement balance, ignoring cheques already sent.", 1: "This adds the unpresented cheques instead of deducting them.", 3: "This deducts the unpresented cheques twice." },
       why: "The corrected cash book equals the statement balance less unpresented cheques: $14,200 - $3,300 = $10,900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-10", o: "e1d", type: "num", marks: 2, diff: 3,
@@ -756,7 +756,7 @@
         "Unpresented cheques and the bank error are reconciling items only."
       ],
       why: "Only items that belong in Cotgrave's own records change the cash book; timing items and bank errors do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-11", o: "e1d", type: "match", marks: 2, diff: 3,
@@ -765,7 +765,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The corrected cash book already deducts cheques sent and includes lodgements. A bank error does not change it. Charges reduce both cash and profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-12", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -774,7 +774,7 @@
       answer: 2,
       wrong: { 0: "True: lodgements are in the corrected cash book.", 1: "True: unpresented cheques were deducted in the cash book when written.", 3: "True: charges are part of the corrected cash book balance." },
       why: "The figure is the corrected cash book balance, which usually differs from the bank statement because of timing items and bank errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-13", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -783,7 +783,7 @@
       answer: 1,
       wrong: { 0: "This deducts the bank's wrong debit instead of adding it back.", 2: "This reverses the timing items: cheques added and the lodgement deducted.", 3: "This is the bank statement balance." },
       why: "$2,880 + $340 bank error + $590 lodgement - $1,460 cheques = $2,350, the corrected cash book balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -792,7 +792,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: unrecorded charges must be entered first.", 1: "Statement 1 is also correct: bank errors do not change the cash book.", 3: "Both statements are correct." },
       why: "The bank figure is the corrected cash book: it includes items such as charges once entered, and is unaffected by the bank's own errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-15", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -801,7 +801,7 @@
       answer: 3,
       wrong: { 0: "Netting is not allowed without a legal right of set-off.", 1: "The overdraft is owed to a bank, so it cannot be added to the asset.", 2: "The money in account A is an asset and must be shown too." },
       why: "Without a legal right of set-off, the balance in funds is a current asset and the overdraft a current liability, shown separately.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
