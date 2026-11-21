@@ -282,7 +282,7 @@
       answer: 2,
       wrong: { 0: "Depreciation is an allocation of cost, not a valuation; the carrying amount is not a market value.", 1: "Charging depreciation moves no cash, so nothing is set aside.", 3: "Tax rules set their own allowances; accounting depreciation follows the accruals concept, not tax planning." },
       why: "Depreciation allocates cost less residual value over the useful life, matching the cost of using the asset against the income of each period it helps to earn (accruals).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-02", o: "d5a", type: "match", marks: 2, diff: 1,
@@ -296,7 +296,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Depreciation is a book entry that moves no cash and gives no market value. Land usually has an unlimited life, so it is not depreciated, and depreciation applies the accruals concept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-03", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -310,7 +310,7 @@
       answer: 1,
       wrong: { 0: "Depreciation allocates cost less residual value, not a fair value at each date.", 2: "Residual value is recovered at the end of the life, so it is deducted from cost, not added.", 3: "Tax lives are irrelevant, and the amount allocated is cost less residual value." },
       why: "The depreciable amount is cost (or revalued amount) less residual value, and it is spread over the period the business expects to use the asset: its useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-04", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -319,12 +319,12 @@
         "Shop fittings whose benefit will be used up evenly over eight years",
         "Delivery vans that give most of their service in their first few years",
         "A freehold plot of land",
-        "Laptops that lose most of their usefulness within two years"
+        "Laptops kept for four years that give most of their benefit in the first two"
       ],
       cols: ["Straight-line", "Reducing balance", "Not depreciated"],
       answer: [0, 1, 2, 1],
       why: "Straight-line fits benefits used up evenly; reducing balance fits assets that give most of their benefit early, such as vans and fast-ageing computers. Freehold land normally has an unlimited life and is not depreciated.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d5a-05", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -338,7 +338,7 @@
       answer: 2,
       wrong: { 0: "Cost less accumulated depreciation is the carrying amount.", 1: "Residual value is recovered at the end, so it is deducted from cost, not added.", 3: "Market value is not used to measure depreciation under the cost model." },
       why: "The depreciable amount is the part of the cost that will be used up: cost (or revalued amount) less the residual value expected at the end of the useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-06", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -353,7 +353,7 @@
       answer: [0, 2],
       wrong: { 1: "That describes straight-line; reducing balance charges less each year.", 3: "IAS 16 requires the method to reflect the pattern of use; it names no method for vehicles.", 4: "The reducing balance rate is set from the expected useful life and residual value, so estimates are still needed." },
       why: "Reducing balance gives a higher charge early and a lower charge later. It suits an asset whose benefit is mostly used early, and evens out the total yearly cost of use as repairs rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -362,7 +362,7 @@
       answer: 1,
       wrong: { 0: "Buildings wear out and have a limited useful life, so they are depreciated.", 2: "Computers have a short useful life and are depreciated.", 3: "Vehicles wear out with use and age, so they are depreciated." },
       why: "Freehold land normally has an unlimited useful life, so there is nothing to allocate over a life; the building on it is depreciated separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-08", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: IAS 16 requires the method to be reviewed at least at each year end.", 1: "Statement 1 is also true: the asset is still being used up even if its market value rises.", 3: "Both statements follow IAS 16." },
       why: "Depreciation reflects the using up of the asset, not market prices, so a rise in value does not stop it. IAS 16 requires the method, useful life and residual value to be reviewed at least at each year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-09", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 3,
       wrong: { 0: "Placing an order does not give the business an asset to use.", 1: "When it is paid for does not matter; depreciation follows use, not cash.", 2: "Waiting for the next year would leave out the months in which it was available and used." },
       why: "Depreciation begins when the asset is available for use, that is, in the location and condition needed to work as intended, even if it is not yet running.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-10", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -399,7 +399,7 @@
       answer: 0,
       wrong: { 1: "Reducing balance charges more in early years, which fits benefits used up early, not evenly.", 2: "Steady use still uses the asset up over a limited life, so it is depreciated.", 3: "Straight-line gives an equal charge each year; reducing balance gives the higher early charge." },
       why: "The method should reflect the pattern in which benefits are consumed. Even use over six years points to an equal charge each year: straight-line.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-11", o: "d5a", type: "match", marks: 2, diff: 1,
@@ -413,16 +413,16 @@
       cols: ["Residual value", "Useful life", "Depreciable amount", "Carrying amount"],
       answer: [3, 2, 1, 0],
       why: "Carrying amount is cost less accumulated depreciation; depreciable amount is cost less residual value; useful life is the period of expected use; residual value is the net amount expected at the end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-12", o: "d5a", type: "mc", marks: 2, diff: 2,
-      stem: "Pemberton Analytics buys servers that will be most useful in their first two years and then become slow and outdated. Which depreciation method best reflects how the servers' benefits are used up?",
+      stem: "Pemberton Analytics buys servers that will be most useful in their first two years and then, slower and outdated, stay in use for three more years. Which depreciation method best reflects how the servers' benefits are used up?",
       options: ["Straight-line", "No depreciation until sold", "Reducing balance", "Straight-line over two years"],
       answer: 2,
       wrong: { 0: "Straight-line charges equal amounts, which does not match benefits used mostly early.", 1: "The servers are used up from the start, so depreciation is charged from when they are available for use.", 3: "The servers are still used after two years, so their useful life is longer than two years." },
       why: "Reducing balance charges most depreciation in the early years, when the servers give most of their benefit, and less later as they age.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-13", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -436,7 +436,7 @@
       answer: 3,
       wrong: { 0: "Depreciation is not a valuation, so the carrying amount is not a selling price.", 1: "Replacement cost is not recorded under the cost model.", 2: "Depreciation sets no cash aside." },
       why: "Carrying amount = cost less accumulated depreciation: the part of the cost still to be charged against future periods, not a market or replacement value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-14", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       answer: 0,
       wrong: { 1: "Depreciation does not depend on market value: even a building rising in value is depreciated.", 2: "Land held for use in the business is a non-current asset.", 3: "How an asset was paid for has no effect on whether it is depreciated." },
       why: "Depreciation spreads cost over a limited useful life. Buildings wear out; land normally does not, so it has no useful life to spread its cost over.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-15", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "The truck and the building are non-current assets with limited lives, so they are depreciated. Cars held for sale are inventory, valued at the lower of cost and net realisable value, and land normally has an unlimited life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d5b: straight-line and reducing balance
@@ -477,7 +477,7 @@
         "Yearly charge = $42,000 ÷ 7 = $6,000."
       ],
       why: "Straight-line spreads cost less residual value equally over the useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-02", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
       answer: 1,
       wrong: { 0: "This applies 25% to cost every year, which is straight-line, not reducing balance.", 2: "This is the carrying amount at the end of year 3, not the charge.", 3: "This is the charge for year 2: one year too early." },
       why: "Year 1: 25% x $32,000 = $8,000, leaving $24,000. Year 2: $6,000, leaving $18,000. Year 3: 25% x $18,000 = $4,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-03", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
         "Year 3: 20% x $32,000 = $6,400; carrying amount $25,600."
       ],
       why: "Under reducing balance each year's charge is the rate times the carrying amount at the start of that year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-04", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -507,7 +507,7 @@
       answer: 3,
       wrong: { 0: "This divides the whole cost by 8 and leaves out the residual value.", 1: "This adds the residual value to cost instead of deducting it: $100,000 ÷ 8.", 2: "This is the total depreciable amount over the whole life, not one year's charge." },
       why: "($90,000 - $10,000) ÷ 8 = $10,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-05", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
         "Charge = $7,200 x 9 ÷ 12 = $5,400."
       ],
       why: "With a monthly policy the first year's charge is time-apportioned to the months the asset was owned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-06", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: 0,
       wrong: { 1: "This time-apportions 20X4 to 3 months, but the policy charges a full year in the year of purchase.", 2: "This leaves out the residual value: $6,000 a year for three years.", 3: "This counts only two years, leaving out the year of purchase." },
       why: "Yearly charge = ($24,000 - $4,000) ÷ 4 = $5,000. A full year is charged in 20X4, 20X5 and 20X6: 3 x $5,000 = $15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-07", o: "d5b", type: "num", marks: 2, diff: 1,
@@ -539,7 +539,7 @@
         "Year 2: 30% x $14,000 = $4,200."
       ],
       why: "The reducing balance rate is applied to the carrying amount at the start of each year, so the charge falls each year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-08", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -549,7 +549,7 @@
       answer: 2,
       wrong: { 0: "This charges a full year on the plant bought on 1 April.", 1: "This leaves out the plant bought during the year.", 3: "This charges the new plant for 3 months (January to March, before it was bought) instead of 9." },
       why: "Plant held all year: 10% x $120,000 = $12,000. New plant, 9 months: 10% x $30,000 x 9/12 = $2,250. Total $14,250.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-09", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: 3,
       wrong: { 0: "This applies the rate to cost, which is the straight-line approach.", 1: "This applies the rate to the accumulated depreciation instead of the carrying amount.", 2: "This is the carrying amount at the end of the year, not the charge." },
       why: "Carrying amount at the start = $80,000 - $30,000 = $50,000. Charge = 25% x $50,000 = $12,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-10", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -570,7 +570,7 @@
         "Useful life = $56,000 ÷ $7,000 = 8 years."
       ],
       why: "Straight-line charge = depreciable amount ÷ useful life, so useful life = depreciable amount ÷ yearly charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-11", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
         "Difference = $12,000 - $8,000 = $4,000."
       ],
       why: "In the first year reducing balance applies the rate to the full cost, so it charges more than straight-line; in later years its charge falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-12", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "This charges a full year in 20X3 instead of 6 months.", 2: "This is the accumulated depreciation, not the carrying amount.", 3: "This counts only three years of depreciation and leaves out 20X3." },
       why: "Yearly charge = 12.5% x $64,000 = $8,000. Months owned to 31 December 20X6 = 6 + 36 = 42. Accumulated depreciation = $8,000 x 42/12 = $28,000. Carrying amount = $64,000 - $28,000 = $36,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-13", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Reducing balance applies a fixed rate to a falling carrying amount, so the charge falls and the carrying amount never reaches nil; residual value is not deducted. Straight-line charges equal amounts each full year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -619,7 +619,7 @@
       answer: 3,
       wrong: { 0: "Applying the rate to cost every year gives straight-line depreciation.", 1: "Cost less residual value is the base for straight-line, not reducing balance.", 2: "Accumulated depreciation is what has been charged; the rate applies to what remains." },
       why: "Reducing balance takes a fixed percentage of cost less accumulated depreciation brought forward, so each year's charge is smaller than the last.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-15", o: "d5b", type: "num", marks: 2, diff: 3,
@@ -631,7 +631,7 @@
         "20X6 (full year): 40% x $12,000 = $4,800."
       ],
       why: "The first year is time-apportioned; after that the rate applies for a full year to the carrying amount at the start of the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d5c: recording and presenting depreciation
@@ -642,7 +642,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Dr Depreciation expense, Cr Accumulated depreciation. The cost account keeps the original cost, and no cash moves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-02", o: "d5c", type: "mc", marks: 2, diff: 1,
@@ -656,7 +656,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this would record income and reduce accumulated depreciation.", 2: "No cash is paid when depreciation is charged.", 3: "Depreciation is an expense, not an addition to the asset's cost." },
       why: "The expense rises (debit) and accumulated depreciation, which is deducted from cost, rises (credit).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-03", o: "d5c", type: "num", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
         "Balance c/d = $57,500 - $12,000 = $45,500 (a credit balance)."
       ],
       why: "Accumulated depreciation grows by each year's charge and falls when the depreciation on an asset sold is moved to the disposal account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-04", o: "d5c", type: "mc", marks: 2, diff: 1,
@@ -683,7 +683,7 @@
       answer: 1,
       wrong: { 0: "Accumulated depreciation is not owed to anyone, so it is not a liability.", 2: "It reduces the asset; adding it would overstate non-current assets.", 3: "It is not a reserve: it is the cost already charged as an expense." },
       why: "Non-current assets are shown at cost less accumulated depreciation, giving the carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-05", o: "d5c", type: "num", marks: 2, diff: 1,
@@ -694,7 +694,7 @@
         "Carrying amount = $250,000 - $122,000 = $128,000."
       ],
       why: "Carrying amount is cost less accumulated depreciation at the reporting date, including this year's charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-06", o: "d5c", type: "mc", marks: 2, diff: 3,
@@ -703,7 +703,7 @@
       answer: 3,
       wrong: { 0: "This is the net movement, leaving out the $8,000 removed on the machine sold.", 1: "This deducts the $8,000 instead of adding it back.", 2: "This is the closing balance: the total to date, not the year's charge." },
       why: "Opening $60,000 + charge - $8,000 removed = $74,000, so the charge = $74,000 - $60,000 + $8,000 = $22,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-07", o: "d5c", type: "match", marks: 2, diff: 1,
@@ -717,7 +717,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The charge is an expense in profit or loss, and carrying amount is cost less accumulated depreciation. Accumulated depreciation is deducted from assets, not a liability, and no cash moves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-08", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -731,7 +731,7 @@
       answer: 0,
       wrong: { 1: "This swaps them: the expense belongs to one year, while accumulated depreciation is a running total.", 2: "The expense account measures one year's charge, so it is cleared each year.", 3: "Accumulated depreciation is kept against cost until the asset is sold, so it is carried down." },
       why: "Accumulated depreciation is a balance in the statement of financial position, carried forward; the expense is closed to profit or loss and starts the next year at nil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-09", o: "d5c", type: "mr", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation is a book entry; no cash moves.", 3: "Accumulated depreciation reduces assets; it is not a liability.", 4: "Lower profit means lower capital (equity) by $7,000." },
       why: "The expense lowers profit, and the credit to accumulated depreciation lowers the carrying amount of assets, so net assets and capital fall by $7,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-10", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
       answer: 3,
       wrong: { 0: "The missing credit to accumulated depreciation also leaves the carrying amount too high.", 1: "A missing expense makes profit too high, not too low.", 2: "The missing expense also leaves profit too high." },
       why: "The missing debit means expenses are too low (profit overstated), and the missing credit means accumulated depreciation is too low (carrying amount overstated), both by $5,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-11", o: "d5c", type: "num", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
         "Accumulated depreciation c/d = $35,000 + $11,250 = $46,250."
       ],
       why: "The year's charge is credited to accumulated depreciation, so the closing balance is the opening balance plus the charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-12", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -785,7 +785,7 @@
       cols: ["Statement of profit or loss", "Statement of financial position"],
       answer: [0, 1, 1],
       why: "The year's charge is an expense in profit or loss. Accumulated depreciation is deducted from cost in the statement of financial position to give the carrying amount shown there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-13", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -794,7 +794,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: on disposal the asset's accumulated depreciation is moved to the disposal account.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: with no disposals the only entry in the year is the charge." },
       why: "With no disposals, accumulated depreciation changes only by the year's charge. When an asset is sold, its accumulated depreciation is removed to the disposal account at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-14", o: "d5c", type: "mc", marks: 2, diff: 3,
@@ -808,7 +808,7 @@
       answer: 2,
       wrong: { 0: "This counts only the missing expense; the reversed entry also records $4,000 as a credit to an expense, lowering expenses further.", 1: "The error lowers expenses, so profit is too high, not too low.", 3: "Expenses are recorded at minus $4,000 instead of plus $4,000, so profit is affected." },
       why: "Expenses should rise by $4,000; instead they fell by $4,000. The $8,000 difference makes profit overstated by $8,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-15", o: "d5c", type: "num", marks: 2, diff: 3,
@@ -822,32 +822,32 @@
         "Profit = $64,000 - $7,800 = $56,200."
       ],
       why: "Each class is depreciated by its own method; the total charge is an expense deducted from profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d5d: depreciation of a revalued asset
     {
       id: "d5d-01", o: "d5d", type: "num", marks: 2, diff: 2,
-      stem: "Ambrose Hotels bought a building on 1 January 20X1 for $400,000, depreciated straight-line over 50 years with nil residual value. On 1 January 20X6 it was revalued to $450,000, with its remaining useful life unchanged. What is the depreciation charge for 20X6? Give your answer to the nearest $.",
-      answer: { value: 10000, dp: 0, unit: "$" },
+      stem: "Ambrose Hotels bought a building on 1 January 20X2 for $600,000, depreciated straight-line over 40 years with nil residual value. On 1 January 20X7 it was revalued to $700,000, with its remaining useful life unchanged. What is the depreciation charge for 20X7? Give your answer to the nearest $.",
+      answer: { value: 20000, dp: 0, unit: "$" },
       steps: [
-        "Years used by 1 January 20X6 = 5, so remaining useful life = 50 - 5 = 45 years.",
-        "Charge = revalued amount ÷ remaining life = $450,000 ÷ 45 = $10,000."
+        "Years used by 1 January 20X7 = 5, so remaining useful life = 40 - 5 = 35 years.",
+        "Charge = revalued amount ÷ remaining life = $700,000 ÷ 35 = $20,000."
       ],
       why: "After a revaluation, depreciation is based on the revalued amount spread over the remaining useful life.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d5d-02", o: "d5d", type: "num", marks: 2, diff: 2,
-      stem: "Bramwell Lodge bought a building on 1 January 20X1 for $400,000, depreciated straight-line over 50 years with nil residual value. On 1 January 20X6 it was revalued to $450,000, with 45 years of life remaining. The company transfers excess depreciation to retained earnings each year. How much is transferred for 20X6? Give your answer to the nearest $.",
-      answer: { value: 2000, dp: 0, unit: "$" },
+      stem: "Bramwell Lodge bought a building on 1 January 20X3 for $360,000, depreciated straight-line over 30 years with nil residual value. On 1 January 20X7 it was revalued to $455,000, with 26 years of life remaining. The company transfers excess depreciation to retained earnings each year. How much is transferred for 20X7? Give your answer to the nearest $.",
+      answer: { value: 5500, dp: 0, unit: "$" },
       steps: [
-        "Depreciation on the revalued amount = $450,000 ÷ 45 = $10,000.",
-        "Depreciation on historical cost = $400,000 ÷ 50 = $8,000.",
-        "Excess depreciation = $10,000 - $8,000 = $2,000."
+        "Depreciation on the revalued amount = $455,000 ÷ 26 = $17,500.",
+        "Depreciation on historical cost = $360,000 ÷ 30 = $12,000.",
+        "Excess depreciation = $17,500 - $12,000 = $5,500."
       ],
       why: "Excess depreciation is the charge on the revalued amount less the charge that historical cost would have given.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d5d-03", o: "d5d", type: "match", marks: 2, diff: 1,
@@ -856,7 +856,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "The transfer moves the realised part of the surplus to retained earnings: Dr Revaluation surplus, Cr Retained earnings. The depreciation charge itself was recorded separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-04", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       answer: 2,
       wrong: { 0: "The transfer is not income: profit already bears the full depreciation charge.", 1: "It is not a revaluation loss; it moves an amount between reserves.", 3: "Both reserves are equity, and the movement between them is shown in changes in equity." },
       why: "The transfer moves an amount from one reserve to another within equity, so it is shown in the statement of changes in equity and does not pass through profit or loss or other comprehensive income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-05", o: "d5d", type: "mc", marks: 2, diff: 3,
@@ -879,7 +879,7 @@
       answer: 3,
       wrong: { 0: "This is the surplus at the revaluation date, before the year's transfer.", 1: "This adds the transfer to the surplus instead of deducting it.", 2: "This is the year's transfer, not the balance left." },
       why: "Carrying amount at 1 January 20X5 = $120,000 - $48,000 = $72,000, so the surplus is $18,000. New charge $90,000 ÷ 6 = $15,000; cost-based $12,000; excess $3,000. Surplus at year end = $18,000 - $3,000 = $15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-06", o: "d5d", type: "match", marks: 2, diff: 2,
@@ -893,7 +893,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Profit or loss bears one charge, on the revalued amount. The transfer is Dr Revaluation surplus, Cr Retained earnings: both are equity, so total equity is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-07", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
       answer: 0,
       wrong: { 1: "The full charge on the revalued amount stays in profit or loss; the transfer does not reduce it.", 2: "No dividend is involved; the transfer moves an amount between reserves.", 3: "The transfer is measured from depreciation figures, not from changes in fair value." },
       why: "As the revalued asset is used, the part of the surplus matching the extra depreciation is realised, so it is moved to retained earnings, where realised gains belong.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-08", o: "d5d", type: "num", marks: 2, diff: 3,
@@ -919,30 +919,30 @@
         "Accumulated depreciation at 31 December 20X9 = 2 x $15,000 = $30,000."
       ],
       why: "Once revalued, the asset starts again from its revalued amount, so accumulated depreciation counts only the charges made since the revaluation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-09", o: "d5d", type: "mc", marks: 2, diff: 3,
-      stem: "Farleigh Estates bought a building on 1 January 20X0 for $500,000, depreciated straight-line over 50 years with nil residual value. On 1 January 20X8 it was revalued to $600,000, with 40 years of life remaining. What is the building's carrying amount at 31 December 20X9?",
-      options: ["$490,000", "$580,000", "$400,000", "$570,000"],
+      stem: "Farleigh Estates bought a building on 1 January 20X1 for $240,000, depreciated straight-line over 40 years with nil residual value. On 1 January 20X6 it was revalued to $315,000, with 35 years of life remaining. What is the building's carrying amount at 31 December 20X8?",
+      options: ["$258,000", "$297,000", "$192,000", "$288,000"],
       answer: 3,
-      wrong: { 0: "This keeps the $80,000 accumulated depreciation from before the revaluation instead of eliminating it.", 1: "This deducts only one year's charge since the revaluation instead of two.", 2: "This ignores the revaluation and uses historical cost: $500,000 - 10 x $10,000." },
-      why: "Charge after revaluation = $600,000 ÷ 40 = $15,000 a year. Two years to 31 December 20X9: $600,000 - $30,000 = $570,000.",
-      rev: []
+      wrong: { 0: "This keeps the $30,000 accumulated depreciation from before the revaluation instead of eliminating it.", 1: "This deducts only two years' charges since the revaluation instead of three.", 2: "This ignores the revaluation and uses historical cost: $240,000 - 8 x $6,000." },
+      why: "Charge after revaluation = $315,000 ÷ 35 = $9,000 a year. Three years to 31 December 20X8: $315,000 - $27,000 = $288,000.",
+      rev: ['fact']
     },
     {
       id: "d5d-10", o: "d5d", type: "mc", marks: 2, diff: 2,
-      stem: "Gilmore Ltd's building, which cost $500,000 and was depreciated at $10,000 a year, was revalued to $600,000 with 40 years of life remaining. Which journal records the depreciation charge for the first year after the revaluation?",
+      stem: "Gilmore Ltd's building, which cost $300,000 and was depreciated at $7,500 a year, was revalued to $384,000 with 32 years of life remaining and nil residual value. Which journal records the depreciation charge for the first year after the revaluation?",
       options: [
-        "Dr Depreciation expense $10,000, Cr Accumulated depreciation $10,000",
-        "Dr Depreciation expense $10,000, Dr Revaluation surplus $5,000, Cr Accumulated depreciation $15,000",
-        "Dr Revaluation surplus $15,000, Cr Accumulated depreciation $15,000",
-        "Dr Depreciation expense $15,000, Cr Accumulated depreciation $15,000"
+        "Dr Depreciation expense $7,500, Cr Accumulated depreciation $7,500",
+        "Dr Depreciation expense $7,500, Dr Revaluation surplus $4,500, Cr Accumulated depreciation $12,000",
+        "Dr Revaluation surplus $12,000, Cr Accumulated depreciation $12,000",
+        "Dr Depreciation expense $12,000, Cr Accumulated depreciation $12,000"
       ],
       answer: 3,
       wrong: { 0: "This keeps the cost-based charge and ignores the revaluation.", 1: "The whole charge goes to profit or loss; the surplus is used only in the separate reserve transfer.", 2: "Depreciation is an expense in profit or loss, never charged straight to the surplus." },
-      why: "The charge is $600,000 ÷ 40 = $15,000, all of it an expense in profit or loss: Dr Depreciation expense, Cr Accumulated depreciation.",
-      rev: []
+      why: "The charge is $384,000 ÷ 32 = $12,000, all of it an expense in profit or loss: Dr Depreciation expense, Cr Accumulated depreciation.",
+      rev: ['fact']
     },
     {
       id: "d5d-11", o: "d5d", type: "mr", marks: 2, diff: 2,
@@ -957,7 +957,7 @@
       answer: [0, 2],
       wrong: { 1: "The transfer is between reserves; it never passes through profit or loss.", 3: "Both reserves are part of equity, so total equity does not change.", 4: "The surplus is debited, because part of it is being realised." },
       why: "The excess is the extra depreciation caused by the revaluation. It is moved, Dr Revaluation surplus, Cr Retained earnings, within equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-12", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -966,7 +966,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: each transfer debits the surplus.", 1: "Statement 1 is also true: the revalued amount is the new base for depreciation.", 3: "Both statements are true." },
       why: "The revalued amount is spread over the remaining life, and each year's transfer debits the surplus, so it falls until the building is fully depreciated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-13", o: "d5d", type: "num", marks: 2, diff: 3,
@@ -978,7 +978,7 @@
         "Excess depreciation = $13,000 - $9,000 = $4,000."
       ],
       why: "Residual value is deducted from the revalued amount before spreading it over the remaining life; the excess is the new charge less the cost-based one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-14", o: "d5d", type: "mc", marks: 2, diff: 1,
@@ -992,16 +992,16 @@
       answer: 1,
       wrong: { 0: "This swaps the entries: the surplus is being used up, so it is debited.", 2: "Crediting the expense would cut the charge in profit or loss, which must bear the full depreciation.", 3: "This charges extra depreciation and raises the surplus, the reverse of a transfer." },
       why: "Each year the realised part of the surplus moves to retained earnings: Dr Revaluation surplus, Cr Retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5d-15", o: "d5d", type: "mc", marks: 2, diff: 3,
-      stem: "Inchcape Ltd had retained earnings of $200,000 at 1 January 20X6. Its profit for 20X6, after a depreciation charge of $10,000 on a revalued building, was $70,000. Depreciation on the building's historical cost would have been $8,000. The company transfers excess depreciation and paid no dividends. What are its retained earnings at 31 December 20X6?",
-      options: ["$270,000", "$272,000", "$268,000", "$280,000"],
+      stem: "Inchcape Ltd had retained earnings of $150,000 at 1 January 20X6. Its profit for 20X6, after a depreciation charge of $12,500 on a revalued building, was $48,000. Depreciation on the building's historical cost would have been $9,000. The company transfers excess depreciation and paid no dividends. What are its retained earnings at 31 December 20X6?",
+      options: ["$198,000", "$201,500", "$194,500", "$210,500"],
       answer: 1,
-      wrong: { 0: "This leaves out the excess depreciation transfer into retained earnings.", 2: "This deducts the transfer, but retained earnings are credited with it.", 3: "This transfers the whole $10,000 charge instead of only the $2,000 excess." },
-      why: "Excess depreciation = $10,000 - $8,000 = $2,000, credited to retained earnings. $200,000 + $70,000 + $2,000 = $272,000.",
-      rev: []
+      wrong: { 0: "This leaves out the excess depreciation transfer into retained earnings.", 2: "This deducts the transfer, but retained earnings are credited with it.", 3: "This transfers the whole $12,500 charge instead of only the $3,500 excess." },
+      why: "Excess depreciation = $12,500 - $9,000 = $3,500, credited to retained earnings. $150,000 + $48,000 + $3,500 = $201,500.",
+      rev: ['fact']
     },
 
     // d5e: changes in useful life or residual value
@@ -1015,7 +1015,7 @@
         "New charge = $42,000 ÷ 5 = $8,400."
       ],
       why: "A revised useful life is applied prospectively: the carrying amount at the date of change is spread over the remaining life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-02", o: "d5e", type: "mc", marks: 2, diff: 3,
@@ -1024,7 +1024,7 @@
       answer: 0,
       wrong: { 1: "This recalculates from cost over the whole life, ($90,000 - $4,000) ÷ 6, instead of from the carrying amount.", 2: "This leaves out the new residual value: $64,000 ÷ 4.", 3: "This keeps the old charge and ignores the change in estimate." },
       why: "Old charge = $78,000 ÷ 6 = $13,000. Carrying amount at 1 January 20X4 = $90,000 - $26,000 = $64,000. New charge = ($64,000 - $4,000) ÷ 4 = $15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-03", o: "d5e", type: "mc", marks: 2, diff: 1,
@@ -1038,7 +1038,7 @@
       answer: 2,
       wrong: { 0: "Restating prior years is for errors and changes in policy, not changes in estimate.", 1: "There is no catch-up: past charges used the best estimate at the time.", 3: "Adjusting opening retained earnings is a retrospective treatment, not used for estimates." },
       why: "A change in useful life is a change in accounting estimate, applied prospectively: the carrying amount is spread over the remaining life from now on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-04", o: "d5e", type: "match", marks: 2, diff: 2,
@@ -1047,12 +1047,12 @@
         "A change in an asset's useful life is a change in accounting estimate.",
         "Prior year figures are restated when a residual value is revised.",
         "A change in depreciation method is treated as a change in accounting estimate.",
-        "The carrying amount at the date of change is spread over the remaining useful life."
+        "The carrying amount at the date of change, less the residual value, is spread over the remaining useful life."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Changes to useful life, residual value and method are all changes in estimate, applied prospectively from the carrying amount at the date of change; earlier years are not restated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-05", o: "d5e", type: "num", marks: 2, diff: 3,
@@ -1065,7 +1065,7 @@
         "New charge = $100,000 ÷ 7 = $14,285.71, or $14,286 to the nearest $."
       ],
       why: "When a revised total life is given, take off the years already used; then spread the carrying amount over the remaining life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-06", o: "d5e", type: "mc", marks: 2, diff: 2,
@@ -1074,7 +1074,7 @@
       answer: 3,
       wrong: { 0: "This keeps the old charge of $6,000 for 20X6.", 1: "This is the charge for 20X6 only, not the total to date.", 2: "This is the carrying amount at the date of change, not accumulated depreciation." },
       why: "Three years at $6,000 = $18,000, leaving $30,000. New charge = $30,000 ÷ 10 = $3,000. Accumulated depreciation = $18,000 + $3,000 = $21,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-07", o: "d5e", type: "mc", marks: 2, diff: 2,
@@ -1088,7 +1088,7 @@
       answer: 0,
       wrong: { 1: "Earlier figures are restated for errors and changes in policy, so this is too absolute.", 2: "A change in estimate does not change the asset's cost.", 3: "Depreciation is also an expense in profit or loss." },
       why: "A revised estimate reflects new information, not a mistake. The earlier charges were right on what was known then, so the change is applied prospectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-08", o: "d5e", type: "num", marks: 2, diff: 2,
@@ -1101,7 +1101,7 @@
         "New charge = ($20,000 - $8,000) ÷ 3 = $4,000."
       ],
       why: "A higher residual value leaves less to depreciate, so the charge falls from the date of change; past years are not restated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-09", o: "d5e", type: "mc", marks: 2, diff: 2,
@@ -1110,7 +1110,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a higher residual value leaves less to depreciate, so the charge falls.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: the same amount over fewer years gives a larger charge." },
       why: "Fewer remaining years means a bigger charge each year; a higher residual value means a smaller depreciable amount and a smaller charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-10", o: "d5e", type: "mr", marks: 2, diff: 2,
@@ -1124,7 +1124,7 @@
       answer: [0, 2],
       wrong: { 1: "Using the wrong figure is a prior period error, corrected retrospectively.", 3: "Moving from the cost model to the revaluation model is a change in accounting policy." },
       why: "Useful life and residual value are estimates that are revised as new information arrives; such revisions are changes in estimate, applied prospectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-11", o: "d5e", type: "mc", marks: 2, diff: 3,
@@ -1133,7 +1133,7 @@
       answer: 2,
       wrong: { 0: "This applies 25% to cost instead of the carrying amount.", 1: "This keeps the old straight-line charge.", 3: "This applies 25% to the accumulated depreciation of $16,000." },
       why: "Carrying amount at 1 January 20X5 = $40,000 - 2 x $8,000 = $24,000. The new method applies from then: 25% x $24,000 = $6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-12", o: "d5e", type: "num", marks: 2, diff: 3,
@@ -1146,7 +1146,7 @@
         "New charge = $120,000 ÷ 4 = $30,000."
       ],
       why: "Both revised estimates are applied from the date of change: carrying amount less the new residual value, over the new remaining life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-13", o: "d5e", type: "match", marks: 2, diff: 1,
@@ -1160,7 +1160,7 @@
       cols: ["Charge rises", "Charge falls", "No change"],
       answer: [1, 0, 0, 1],
       why: "More years or a higher residual value spread less over each year, so the charge falls; fewer years or a lower residual value raise it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-14", o: "d5e", type: "mc", marks: 2, diff: 2,
@@ -1174,21 +1174,21 @@
       answer: 3,
       wrong: { 0: "Changes in estimate are not applied to earlier years.", 1: "The carrying amount is for the years still to come, so the years already used are left out.", 2: "Both parts are wrong: no restatement, and the remaining life, not the total, is used." },
       why: "A change in estimate is applied from now on, spreading what is left of the asset (its carrying amount) over the years it has left.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5e-15", o: "d5e", type: "mc", marks: 2, diff: 2,
-      stem: "Quarles Florists bought a van on 1 January 20X5 for $30,000, depreciated straight-line over 5 years to a residual value of $5,000. On 1 January 20X7 it raised the expected residual value to $8,000, with 3 years of life remaining. Which journal records depreciation for 20X7?",
+      stem: "Quarles Florists bought a refrigerated trailer on 1 January 20X4 for $44,000, depreciated straight-line over 6 years to a residual value of $8,000. On 1 January 20X7 it lowered the expected residual value to $2,000, with 3 years of life remaining. Which journal records depreciation for 20X7?",
       options: [
-        "Dr Depreciation expense $5,000, Cr Accumulated depreciation $5,000",
-        "Dr Accumulated depreciation $4,000, Cr Depreciation expense $4,000",
-        "Dr Depreciation expense $4,000, Cr Accumulated depreciation $4,000",
-        "Dr Accumulated depreciation $2,000, Cr Retained earnings $2,000; Dr Depreciation expense $4,000, Cr Accumulated depreciation $4,000"
+        "Dr Depreciation expense $6,000, Cr Accumulated depreciation $6,000",
+        "Dr Accumulated depreciation $8,000, Cr Depreciation expense $8,000",
+        "Dr Depreciation expense $8,000, Cr Accumulated depreciation $8,000",
+        "Dr Retained earnings $3,000, Cr Accumulated depreciation $3,000; Dr Depreciation expense $7,000, Cr Accumulated depreciation $7,000"
       ],
       answer: 2,
-      wrong: { 0: "This keeps the old charge and ignores the revised residual value.", 1: "Debit and credit are swapped.", 3: "This restates earlier years, but a change in estimate is applied prospectively only." },
-      why: "Carrying amount at 1 January 20X7 = $30,000 - $10,000 = $20,000. Charge = ($20,000 - $8,000) ÷ 3 = $4,000: Dr Depreciation expense, Cr Accumulated depreciation.",
-      rev: []
+      wrong: { 0: "This keeps the old charge and ignores the revised residual value.", 1: "Debit and credit are swapped.", 3: "This restates earlier years with the new residual value, but a change in estimate is applied prospectively only." },
+      why: "Old charge = ($44,000 - $8,000) ÷ 6 = $6,000. Carrying amount at 1 January 20X7 = $44,000 - $18,000 = $26,000. Charge = ($26,000 - $2,000) ÷ 3 = $8,000: Dr Depreciation expense, Cr Accumulated depreciation.",
+      rev: ['fact']
     }
   ],
   mtq: []
