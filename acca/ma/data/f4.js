@@ -478,7 +478,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
       why: "The fuel price is the cost of an input (economy). Bins per crew hour and tonnes per vehicle per day measure output per unit of input (efficiency). Meeting the recycling target shows an objective achieved (effectiveness).",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-09", o: "f4b", type: "mr", marks: 2, diff: 2,
@@ -1079,7 +1079,7 @@
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 2, 1],
           why: "The price of chemicals is the cost of an input (economy). Visits per $1,000 of cost and visits per staff hour measure output per unit of input (efficiency). Residents' use against the council's target shows an objective achieved (effectiveness).",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-02-4", type: "mr", marks: 2, diff: 3,
@@ -1100,7 +1100,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

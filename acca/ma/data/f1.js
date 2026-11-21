@@ -429,7 +429,7 @@
       cols: ["Economic conditions", "Market conditions", "Government regulation", "Sustainability"],
       answer: [0, 1, 2, 3],
       why: "Interest rates are part of the economy. A rival's price cut is a change in the market. A legal limit on hours is regulation. Investors asking for emissions reports is outside pressure on sustainability (ESG).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 1,
@@ -654,7 +654,7 @@
           cols: ["People", "Planet", "Profit"],
           answer: [1, 0, 2, 1],
           why: "Emissions and waste sent to landfill report on the planet. Injuries to staff report on people. The operating margin reports on profit.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-4", type: "mr", marks: 2, diff: 3,
@@ -686,7 +686,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

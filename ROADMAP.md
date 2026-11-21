@@ -750,7 +750,19 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   agreement; then stamped. With area D the mock's Section B has budgeting multi-task questions (a mini mock of 56
   marks, one multi-task question, scored 100% with the keys). Tested: smoke and mock tests for MA and BT, 87 MA
   lessons at 390 and 320 px, MA screens at 320 and 390 px without sideways scroll. Not tested: a real phone,
-  Safari/iOS. Next: area E (PIPELINE.md).
+  Safari/iOS.
+- Areas E and F live (2026-11-21): MA is complete. E1-E3 (standard costing, variances, operating statements) and
+  F1-F4 (performance measurement): 30 outcomes, 30 lessons, 451 questions (233 mc, 79 grids, 48 TWO-of, 91 numbers)
+  and 14 multi-task questions. E2 and F2 were each written by two writers and merged. Solved blind 466 of 466 items
+  in agreement with the keys; fact-checked with every figure worked again (one lesson on working back from variances
+  had two signs reversed, fixed; ambiguous grid rows, a premise that an option contradicted, near-duplicate items and
+  repeated company names fixed); 9 items changed and solved blind again, all in agreement; then stamped. With D, E
+  and F live the mock is the real exam by itself: 38 questions (35 objective test questions of 2 marks and 3
+  multi-task questions of 10, one each on budgeting, standard costing and performance measurement), 100 marks,
+  scored 100% with the keys. ovf.js now answers questions in every part (it took the first eight). Tested: smoke and
+  mock tests for MA and BT, 117 MA lessons at 390 and 320 px, every MA screen at 320 and 390 px without sideways
+  scroll. Not tested: a real phone, Safari/iOS, and difficulty against ACCA's own specimen exam.
+  MA totals: 117 outcomes, 117 lessons, 1,771 questions, 26 multi-task questions.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

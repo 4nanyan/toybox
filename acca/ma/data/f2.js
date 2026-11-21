@@ -624,7 +624,7 @@
         4: "A long-term loan adds to capital employed, so ROCE falls."
       },
       why: "With operating profit fixed, ROCE rises only if capital employed falls. Repaying a long-term loan cuts non-current liabilities (and cash), and returning the proceeds of idle machinery cuts equity (and assets). The interest saved on the loan does not count, as ROCE uses profit before interest.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-12", o: "f2a", type: "num", marks: 2, diff: 3,

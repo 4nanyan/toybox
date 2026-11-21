@@ -296,7 +296,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "ZBB questions each activity's spending. Work study is mainly used on the shop floor; its office form is O&M. Machines replace labour but add depreciation and maintenance. Variety reduction cuts the range of parts held.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-13", o: "f3a", type: "mc", marks: 2, diff: 1,
