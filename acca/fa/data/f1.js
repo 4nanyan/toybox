@@ -129,7 +129,7 @@
       answer: 1,
       wrong: { 0: "Many errors, such as omissions or postings to the wrong account, leave the totals equal, so agreement proves nothing more than arithmetic.", 2: "Profit is worked out in the statement of profit or loss; the trial balance only lists balances.", 3: "That is the job of the statement of financial position, a published statement; the trial balance is an internal list." },
       why: "Each entry has equal debits and credits, so a list of all balances should show equal totals. The trial balance checks this arithmetic and gathers the balances for the financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-02", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -144,7 +144,7 @@
       answer: [0, 2],
       wrong: { 1: "Only one side was posted, so credits exceed debits by the amount of the rent.", 3: "Leaving a credit balance out makes the credit column short.", 4: "The debit and credit amounts differ by $270, so the totals differ." },
       why: "An error of omission records nothing on either side, and an error of principle posts equal debits and credits to the wrong kind of account. Both leave the trial balance agreeing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-03", o: "f1a", type: "match", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A trial balance is a list drawn from the ledger at a date, outside the double entry. It is used to prepare the financial statements, but agreeing totals prove only that debits equal credits, not that the books are free of errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-04", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -172,7 +172,7 @@
       answer: 2,
       wrong: { 0: "This is the wrong way round: agreement shows the arithmetic, not that nothing was left out.", 1: "Profit is never shown by a trial balance, agreeing or not; the point is what agreement fails to prove about the entries.", 3: "Agreement cannot show that entries are correct: a posting to the wrong account still agrees." },
       why: "Agreement confirms only that total debit balances equal total credit balances. Errors of omission, commission, principle, original entry, reversal and compensating errors all leave the totals equal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-05", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -181,11 +181,11 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the trial balance is an internal working list, not a published statement.", 2: "Statement 2 is false: shareholders receive the financial statements, not the trial balance.", 3: "Statement 1 is true: that is exactly what a trial balance is." },
       why: "A trial balance is drawn up inside the business from the general ledger at a date, and the financial statements are prepared from it. It is not itself published.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-06", o: "f1a", type: "mc", marks: 2, diff: 2,
-      stem: "Priya Nair, a bookkeeper, recorded an invoice for printer repairs of $540 in the purchases day book as $450. It was then posted as Dr Repairs $450, Cr Payables $450. No other errors exist. What will the trial balance show?",
+      stem: "Priya Nair, a bookkeeper, recorded a supplier's invoice for printer repairs of $540 in the book of prime entry as $450. It was then posted as Dr Repairs $450, Cr Payables $450. No other errors exist. What will the trial balance show?",
       options: [
         "Debits exceed credits by $90",
         "Credits exceed debits by $90",
@@ -195,7 +195,7 @@
       answer: 3,
       wrong: { 0: "Both sides were posted at $450, so neither column gains more than the other.", 1: "The $90 understatement hits the debit and the credit equally.", 2: "Doubling the $90 assumes one side was posted at $540; both used $450." },
       why: "This is an error of original entry: the wrong amount went into the book of prime entry, so the debit and credit carry the same wrong figure and the trial balance agrees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-07", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -209,7 +209,7 @@
       answer: 2,
       wrong: { 0: "This is an error of commission: an equal debit and credit were made, one to the wrong expense account.", 1: "An error of omission: neither side was posted, so the totals stay equal.", 3: "The same wrong figure went to both sides, so the totals still agree." },
       why: "The debit of $200 and the credit of $20 are unequal, so debits exceed credits by $180 and the trial balance does not agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-08", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -223,7 +223,7 @@
       answer: 2,
       wrong: { 0: "This is its main purpose: an arithmetic check on the double entry.", 1: "The financial statements are drawn up from the balances it lists.", 3: "Accruals, depreciation and other adjustments are made to the trial balance figures." },
       why: "A transaction left out of the books entirely touches neither column, so the trial balance cannot reveal it. It cannot prove completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-09", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -237,7 +237,7 @@
       cols: ["Still agrees", "Does not agree"],
       answer: [0, 1, 0, 1],
       why: "An omission and an error of principle each leave equal debits and credits. Unequal amounts ($700 and $70) and a balance left off the list make the columns differ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-10", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -251,7 +251,7 @@
       answer: 1,
       wrong: { 0: "The wages error adds $100 to debits, but the sales error adds $100 to credits as well.", 2: "The two errors are on opposite sides, so they cancel rather than add.", 3: "The sales error adds $100 to credits, but the wages error adds $100 to debits too." },
       why: "Sales has a credit balance and wages a debit balance, so each column is overstated by $100. These are compensating errors: the totals agree although both balances are wrong.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-11", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -265,7 +265,7 @@
       answer: 3,
       wrong: { 0: "A debit and a credit of $900 were both made, so the totals still agree.", 1: "Equal debit and credit amounts were posted, so there is no difference.", 2: "Receivables were debited $900 when they should have been credited $900, a swing of $1,800, not $900." },
       why: "This is a reversal of entries: equal amounts on the wrong sides. The totals agree, but receivables are $1,800 too high and the bank $1,800 too low.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-12", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -279,7 +279,7 @@
       answer: 1,
       wrong: { 0: "Day book totals are posted to the ledger first; the trial balance lists the resulting ledger balances.", 2: "Personal accounts are memorandum records; the receivables control account balance is listed instead.", 3: "The bank statement is the bank's record; the trial balance uses the bank account in the ledger." },
       why: "A trial balance lists the balance on every general ledger account, debits in one column and credits in the other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -288,7 +288,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: a suspense account holds the difference temporarily.", 1: "Statement 1 is also true: correct double entry always gives equal totals.", 3: "Both statements describe how a disagreeing trial balance is treated." },
       why: "Correct double entry always gives equal totals, so any difference proves an error, in the ledger or in the list itself. The difference is put to a suspense account while the errors are traced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-14", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
       answer: [1, 4],
       wrong: { 0: "A one-sided entry makes the totals differ, so the trial balance does reveal it.", 2: "A balance in the wrong column overstates one total and understates the other, so it shows.", 3: "An addition error changes one balance without a matching change elsewhere, so the totals differ." },
       why: "An error of omission and an error of commission each leave debits equal to credits, so the trial balance agrees and hides them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-15", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       answer: 2,
       wrong: { 0: "Equal totals prove only the arithmetic: errors such as omissions or reversals leave them equal.", 1: "Even with no suspense account, errors of omission, commission and principle can be hidden.", 3: "Nothing suggests a missing balance: leaving one out would make the totals differ, not agree." },
       why: "A trial balance that agrees confirms only that debits equal credits. Errors of omission, commission, principle, original entry, reversal and compensating errors can all still be present.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f1b: listing ledger balances; the opening trial balance
@@ -328,7 +328,7 @@
       cols: ["Debit", "Credit"],
       answer: [1, 0, 0, 1],
       why: "Accumulated depreciation reduces an asset and an overdraft is a liability: both are credits. Sales returns reduce income and drawings reduce capital: both are debits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-02", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -337,7 +337,7 @@
       cols: ["Debit", "Credit"],
       answer: [1, 0, 1, 0],
       why: "The allowance for receivables reduces an asset and purchase returns reduce an expense, so both are credits. Carriage inwards is an expense and inventory an asset, so both are debits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-03", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
         "Check: credits = capital $13,600 + sales $96,400 + payables $5,920 + loan $15,000 = $130,920."
       ],
       why: "Assets, expenses and drawings have debit balances; capital, income and liabilities have credit balances. Both columns total $130,920.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-04", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 2,
       wrong: { 0: "This is total assets only: the liabilities have not been deducted.", 1: "This adds the liabilities to the assets instead of deducting them.", 3: "This treats the bank loan as an asset: $28,000 + $8,000 - $1,900." },
       why: "In an opening trial balance capital is the balancing figure: assets $28,000 ($18,000 + $4,500 + $2,300 + $3,200) less liabilities $9,900 ($1,900 + $8,000) = $18,100, a credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-05", o: "f1b", type: "mr", marks: 2, diff: 2,
@@ -369,7 +369,7 @@
       answer: [1, 3],
       wrong: { 0: "Sales were closed to profit or loss at the end of last year and start the new year at nil.", 2: "Expenses were closed to profit or loss, so the account starts the new year at nil.", 4: "Last year's drawings were closed to capital, and none have been taken yet in the new year." },
       why: "An opening trial balance holds only balances carried forward: assets (such as receivables), liabilities and capital. Income, expenses and drawings were closed off at the last year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-06", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
         "Balance = $37,600 - $29,650 = $7,950, a debit balance (an asset)."
       ],
       why: "The trial balance takes the balance on the account, the difference between its two sides: $7,950 on the debit side, listed in the debit column.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-07", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       answer: 2,
       wrong: { 0: "The side is wrong: more was paid out than paid in, so the account is overdrawn.", 1: "This adds the two sides together instead of taking the difference.", 3: "This lists the credit total, not the balance." },
       why: "Credits exceed debits by $16,050 - $14,300 = $1,750. The account is overdrawn, a liability, so the balance goes in the credit column.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-08", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -409,7 +409,7 @@
         "The columns agree, so rent = $111,950 - $100,650 = $11,300."
       ],
       why: "A trial balance that agrees has equal totals, so a missing debit balance is the credit total less the other debits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 1,
@@ -423,7 +423,7 @@
       answer: 1,
       wrong: { 0: "This lists the carrying amount; the ledger keeps cost and accumulated depreciation in separate accounts.", 2: "Accumulated depreciation reduces an asset, so it is a credit balance.", 3: "This adds the depreciation to cost instead of keeping it as a separate credit." },
       why: "Cost and accumulated depreciation are separate ledger accounts. Cost is a debit balance; accumulated depreciation, which reduces the asset, is a credit balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-10", o: "f1b", type: "num", marks: 2, diff: 3,
@@ -436,7 +436,7 @@
         "Check: debits = $81,500 + $22,300 + $14,800 + $90,000 + $11,200 + $15,600 = $235,400."
       ],
       why: "Equity, income, liabilities (including the overdraft) and the contra balances against assets (accumulated depreciation, allowance for receivables) are credits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-11", o: "f1b", type: "mc", marks: 2, diff: 3,
@@ -450,7 +450,7 @@
       answer: 0,
       wrong: { 1: "The $600 is taken out of the debit column but never added to the credit column.", 2: "The $600 is added to credits but left in the debit column too.", 3: "This adds the $600 to debits again instead of moving it to credits." },
       why: "An overdraft is a liability. Moving $600 from the debit column to the credit column gives $62,400 - $600 = $61,800 debit and $61,200 + $600 = $61,800 credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-12", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Income, expenses and drawings were closed off at the year end, so they are not in the opening trial balance. Closing inventory became the new year's opening asset, and profit less drawings was added to capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-13", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
         "Capital, the balancing credit = $148,700 - $69,300 = $79,400."
       ],
       why: "An opening trial balance holds assets, liabilities and capital only, so capital is whatever credit makes the columns agree: assets less liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -489,9 +489,9 @@
         "Only the customers' balances that are debit balances"
       ],
       answer: 2,
-      wrong: { 0: "Personal accounts are memorandum records outside the double entry; listing them replaces the control account figure without reason.", 1: "Listing both would count the same debts twice.", 3: "Personal accounts are not listed at all; the control account total is used." },
+      wrong: { 0: "Personal accounts are memorandum records outside the double entry; the control account balance is listed instead.", 1: "Listing both would count the same debts twice.", 3: "Personal accounts are not listed at all; the control account total is used." },
       why: "Where a control account is kept, it forms part of the double entry and its balance goes into the trial balance. The personal accounts are memorandum records that support it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-15", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
       answer: 1,
       wrong: { 0: "Closing inventory is counted after the ledger is balanced and entered as a year-end adjustment.", 2: "This mixes purchases with inventory; the two are separate balances in the trial balance.", 3: "No averaging is done; the ledger simply holds last year's closing figure." },
       why: "The inventory account is not updated during the year: purchases go to the purchases account. Before adjustments it still holds the opening inventory, a debit.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

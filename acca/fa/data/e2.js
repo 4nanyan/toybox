@@ -169,7 +169,7 @@
       tldr: "Trade payables in the statement of financial position are the corrected control account credit balances; supplier debit balances are assets.",
       icon: "money",
       points: [
-        { h: "The figure", t: "Trade payables reported are the **control account balance after the reconciliation's journals**, which agrees with the corrected list of supplier balances." },
+        { h: "The figure", t: "Trade payables start from the **control account balance after the reconciliation's journals**, which agrees with the corrected list of supplier balances." },
         { h: "Where", t: "Trade payables due within twelve months are **current liabilities** in the statement of financial position." },
         { h: "Debit balances", t: "Suppliers with **debit balances** owe the business money. They are not netted off: total credit balances are shown as payables and debit balances as **receivables** (current assets)." },
         { h: "Not changed by", t: "**Timing differences** on supplier statements, a **supplier's own error**, and errors only in the list or between supplier accounts do not change the control account figure." },
@@ -226,7 +226,7 @@
       answer: 1,
       wrong: { 0: "That is the job of the individual supplier accounts in the payables ledger.", 2: "Cash purchases create no payable and never pass through the control account.", 3: "Customer balances are in the receivables ledger and its control account." },
       why: "A control account summarises in one general ledger account the totals of all transactions with credit suppliers, so its balance can be checked against the total of the supplier accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -235,7 +235,7 @@
       cols: ["Debit", "Credit", "Not entered"],
       answer: [0, 1, 2, 0],
       why: "Payments and discounts received reduce the amount owed, so they are debits. Credit purchases increase it, a credit. A cash purchase never creates a payable, so it is not in the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "num", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
         "Closing credit balance: $108,900 - $83,030 = $25,870."
       ],
       why: "The control account is credited with what increases the amount owed to suppliers and debited with payments, returns, discounts received and contras; cash purchases do not enter it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       answer: 2,
       wrong: { 0: "This deducts the irrecoverable debts, which are customer balances and belong to the receivables control account.", 1: "This adds the purchase returns instead of deducting them; returns reduce what is owed.", 3: "This leaves out the discounts received, which reduce the amount owed." },
       why: "$9,850 + $41,200 - $37,600 - $1,450 - $480 = $11,520 credit. Irrecoverable debts relate to customers, not suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       answer: 2,
       wrong: { 0: "The control account sits in the general ledger, the source of the trial balance, so it is the one in the double entry.", 1: "Crediting both would count every purchase twice and the trial balance would not balance.", 3: "Day books are books of prime entry; their totals are posted to ledger accounts, which form the double entry." },
       why: "With the control account in the general ledger, it carries the double entry and the supplier accounts are a memorandum record of the detail, used to check the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: [0, 2],
       wrong: { 1: "Credit purchases increase the amount owed, a credit.", 3: "Discounts allowed are given to customers and go to the receivables control account.", 4: "A refund restores a supplier balance that had gone into debit: Dr Bank, Cr Payables control." },
       why: "Returns and contras both reduce the amount owed to suppliers, so they are debited to the payables control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -286,7 +286,7 @@
       answer: 2,
       wrong: { 0: "The receivables control account records sales on credit to customers.", 1: "The purchase day book records credit purchases, so no cash moves yet.", 3: "Returns are recorded from the purchase returns day book, on the other side." },
       why: "The purchase day book lists credit purchase invoices; its total increases what is owed to suppliers, so it is credited to the payables control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -295,7 +295,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The control account totals the supplier accounts and, as a liability, normally has a credit balance. Cash purchases create no payable, and trade discounts are deducted on the invoice, so neither is entered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an item posted to the wrong supplier's account leaves both totals right, so it is not revealed.", 2: "Statement 2 is wrong: some errors, such as posting to the wrong supplier, cause no difference.", 3: "Statement 1 is right: the control account gives the payables total directly." },
       why: "The control account gives the total for the trial balance at once, but the reconciliation only reveals errors that make the two totals differ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 3,
       wrong: { 0: "This is a reason: the control account balance is the payables total.", 1: "This is a reason: comparing the two records brings errors to light.", 2: "This is a reason: splitting the records between staff makes fraud harder to hide." },
       why: "The business still needs an account for each supplier to know whom to pay and how much; the control account is a total that checks those accounts, not a substitute for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: 1,
       wrong: { 0: "Credit sales increase what customers owe, a debit.", 2: "A refund paid to a customer restores the receivable: Dr Receivables control, Cr Bank.", 3: "A dishonoured cheque reverses the receipt, so the receivable is debited again." },
       why: "Writing off an irrecoverable debt removes a receivable: Dr Irrecoverable debts expense, Cr Receivables control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "num", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
         "Closing debit balance: $113,700 - $93,100 = $20,600."
       ],
       why: "The receivables control account holds credit sales less receipts, returns, irrecoverable debts and contras. The allowance for receivables is kept in its own account, not in the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -345,16 +345,16 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this would increase the amount owed.", 2: "Discounts allowed are given to customers, an expense; this is a discount received.", 3: "$4,850 is the payment, debited to payables and credited to the bank; the discount is $150." },
       why: "The discount clears the last $150 owed and is income: Dr Payables control $150, Cr Discounts received $150.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following would leave a supplier's account in the payables ledger with a debit balance?",
-      options: ["Receiving an invoice that has not yet been paid", "Taking a settlement discount when paying an invoice in full", "Buying goods from the supplier for cash", "Paying the supplier more than the amount owed"],
+      options: ["Receiving an invoice that has not yet been paid", "Taking a settlement discount when settling an invoice", "Buying goods from the supplier for cash", "Paying the supplier more than the amount owed"],
       answer: 3,
       wrong: { 0: "An unpaid invoice is a credit balance: the business owes the supplier.", 1: "The payment and the discount together clear the invoice to nil.", 2: "A cash purchase is not entered in the supplier's account at all." },
       why: "An overpayment debits the supplier's account by more than the credits on it, so the supplier owes the business the difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -364,7 +364,7 @@
       answer: 0,
       wrong: { 1: "This debits the refund. A refund is Dr Bank, Cr Payables control, so it adds to the credit side.", 2: "This leaves the refund out of the control account.", 3: "This credits the discounts received; they reduce the amount owed, a debit." },
       why: "$12,300 + $58,000 + $350 - $54,200 - $900 = $15,550 credit. The refund cancels part of an earlier overpayment, so it is credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2b: reconciling the control account with the supplier balances
@@ -375,7 +375,7 @@
       answer: 3,
       wrong: { 0: "The day book lists invoices; it is not the payables ledger balance.", 1: "That is a bank reconciliation.", 2: "The two control accounts record different parties and are not expected to agree." },
       why: "The reconciliation agrees the general ledger total with the total of the individual supplier accounts, correcting each for its own errors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-02", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
         "Corrected list: $27,640 + $1,380 - $90 = $28,930."
       ],
       why: "Only errors in the supplier accounts or in the listing change the list; a day book casting error is corrected in the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-03", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -403,7 +403,7 @@
         "Corrected balance: $44,180 - $1,260 - $2,700 = $40,220."
       ],
       why: "Both control account errors left too little on the debit side, so the credit balance is reduced; an error of commission between supplier accounts leaves the control account unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -412,7 +412,7 @@
       answer: 1,
       wrong: { 0: "This deducts the undercast; a total cast too low must be increased.", 2: "This is the list with the $130 added; a debit balance listed as a credit makes the list too high, so it is deducted.", 3: "The control account itself was wrong: the day book undercast must be corrected." },
       why: "Control account: $19,750 + $600 = $20,350. List: $19,020 - (2 x $65) + $1,460 = $20,350. The two agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-05", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -421,7 +421,7 @@
       answer: 0,
       wrong: { 1: "The list is changed only for errors in the supplier accounts or in the listing.", 2: "A credit note is for errors the supplier made, not errors in the business's own ledger.", 3: "Opening balances are not rewritten; the error is corrected by an entry now." },
       why: "The control account is part of the double entry, so its errors are corrected by journal entries, each with a matching entry in another account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -430,7 +430,7 @@
       answer: 2,
       wrong: { 0: "Purchases was posted from the day book total, which is not wrong here.", 1: "The trial balance takes the control account, which these errors do not affect.", 3: "The cash book records payments; these errors are in the payables ledger." },
       why: "Supplier accounts are memorandum records outside the double entry, so their errors are put right by correcting the accounts and the list, with no journal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-07", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Both records should show the same corrected total, which the control account carries to the trial balance. An error made equally in both causes no difference, and a difference may come from either record.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-08", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -453,7 +453,7 @@
         "Corrected list: $15,300 - $360 = $14,940."
       ],
       why: "Only the Clarke posting error changes the list total. A misposting between suppliers is corrected in both accounts with no change in total, and a timing difference needs no correction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       answer: 1,
       wrong: { 0: "A payment in transit is a timing difference; Rowan's records are already right.", 2: "This is corrected between two supplier accounts; the control account total is right.", 3: "This is the supplier's error; Rowan asks for a credit note and changes nothing." },
       why: "An invoice never entered in the day book is missing from both the control account (through the day book total) and the supplier's account, so both must be corrected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-10", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "This corrects the discounts by $310 only; an item on the wrong side is out by twice its amount.", 1: "This reverses the direction: both errors left the credit balance too high, not too low.", 3: "This corrects the contra but leaves out the discounts." },
       why: "Corrected balance = original - $560 (contra debited) - $620 (2 x $310 for the wrong-side discounts). So original = $26,940 + $560 + $620 = $28,120.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a timing difference is not an error, so neither record is adjusted.", 2: "Statement 2 is wrong: items in transit need no adjustment in the business's own records.", 3: "Statement 1 is right: supplier statements are outside evidence for each balance." },
       why: "Supplier statements give outside evidence for each supplier balance, but timing differences are items the supplier has not yet recorded, so they do not change the business's records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-12", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -490,7 +490,7 @@
       answer: 2,
       wrong: { 0: "This adds the debit balance as though it were owed to Cedar; it is owed by Cedar.", 1: "This leaves the debit balance out; the control account nets it off, so the list must too.", 3: "This deducts the debit balance twice." },
       why: "Credit balances $15,405 less the debit balance $310 = $15,095 net, the figure the control account balance should equal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 2,
       wrong: { 0: "The overcast is $1,200; correcting it removes $1,200 of the difference, not $2,400.", 1: "An overcast total is too high, so the control account is reduced, not increased.", 3: "A day book casting error affects the control account, not the supplier accounts." },
       why: "Overcasting the day book credited $1,200 too much to the control account. Reducing it by $1,200 halves the difference; the other $1,200 must still be found.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-14", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -513,7 +513,7 @@
         "Corrected balance: $52,840 - $1,500 - $720 - $860 = $49,760."
       ],
       why: "Each error left the credit balance too high; the wrong-side posting is corrected by twice its amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-15", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -522,7 +522,7 @@
       answer: 1,
       wrong: { 0: "Statements come from outside and check balances; the business still keeps its own records.", 2: "Supplier statements show what the business owes suppliers, not what customers owe.", 3: "Sales tax due is worked out from the sales tax account, not supplier statements." },
       why: "An error made in both records, such as an invoice left out of the day book, causes no difference; only outside evidence such as a supplier statement brings it to light.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2c: identifying and correcting the errors
@@ -530,10 +530,10 @@
       id: "e2c-01", o: "e2c", type: "match", marks: 2, diff: 2,
       stem: "Which record does each of these errors at Penrose Optics affect?",
       rows: ["The purchase day book total was undercast", "A supplier's balance was copied to the list as $1,250 instead of $1,520", "An invoice was left out of the purchase day book altogether", "A credit note was posted to the credit side of the supplier's account"],
-      cols: ["Control account only", "Supplier accounts or list only", "Both"],
+      cols: ["Control account only", "Supplier accounts or list only", "Both, by the same amount"],
       answer: [0, 1, 2, 1],
-      why: "A day book total goes to the control account; supplier accounts are posted item by item. A listing or posting error affects the supplier side only. An invoice never entered reaches neither, so both are understated.",
-      rev: []
+      why: "A day book total goes to the control account; supplier accounts are posted item by item. A listing or posting error affects the supplier side only. An invoice never entered reaches neither, so both are understated by the same amount and no difference arises.",
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this would make both accounts $4,000 wrong.", 2: "The same wrong total went to purchases and the control account, so the trial balance agreed and no suspense account arose.", 3: "The supplier accounts are right; the error is in the control account." },
       why: "Both purchases (debit) and the payables control account (credit) received $2,000 too little, so both are increased: Dr Purchases, Cr Payables control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 2,
       wrong: { 0: "The overcast total goes to the control account only, so the two differ.", 1: "The list total is too low, so the two differ.", 3: "The supplier account is debited twice, so the list is too low." },
       why: "Posting to the wrong supplier's account makes one balance too high and another too low by the same amount, so the list total still agrees with the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-04", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
         "The balance is too low by $725 + $725 = $1,450."
       ],
       why: "An item on the wrong side of an account is out by twice its amount: the wrong debit is cancelled and the right credit added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-05", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Neither side of the discount was recorded, so the trial balance still agreed: Dr Payables control $380, Cr Discounts received $380. Purchases and suspense are untouched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-06", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -581,7 +581,7 @@
       answer: 1,
       wrong: { 0: "An error of omission leaves a transaction out of the books entirely.", 2: "An error of principle posts to the wrong kind of account, such as an asset to an expense.", 3: "An error of original entry is a wrong amount in the book of prime entry." },
       why: "An error of commission posts the right amount to the wrong account of the same kind, here another supplier's account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -590,7 +590,7 @@
       answer: 3,
       wrong: { 0: "This only cancels the wrong entry; the right entry must also be made.", 1: "This repeats the wrong entry instead of reversing it.", 2: "Both sides were posted, so the trial balance agreed and no suspense account is involved." },
       why: "The entry was made the wrong way round, so each account is out by twice $260: Dr Payables control $520, Cr Discounts received $520.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-08", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Day book totals go to the control account; supplier accounts are posted item by item. List errors are outside the double entry, so no journal. An invoice missing from both records causes no difference; only outside evidence, such as a statement, finds it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -608,7 +608,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is right: the control account was debited $270 too little, so its credit balance is $270 too high.", 2: "Statement 2 is wrong: purchase returns is already right; the debits and credits differed, so the other side is suspense.", 3: "Statement 1 is right: too small a debit leaves the credit balance too high." },
       why: "Only the control account is wrong, so the trial balance did not agree: the correction is Dr Payables control $270, Cr Suspense $270.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       answer: 1,
       wrong: { 0: "This adds both corrections; an overcast and a short debit both leave the credit balance too high.", 2: "This also adds the $270 invoice error, which is in the supplier account only.", 3: "This corrects the overcast but leaves out the $180 still to be debited for the payment." },
       why: "$33,900 - $900 (overcast) - $180 ($1,750 - $1,570 not yet debited) = $32,820. The invoice error is corrected in the list.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       answer: 3,
       wrong: { 0: "The credit note never reached the returns day book, so the control account is wrong too.", 1: "A credit note reduces what is owed; this moves both the wrong way.", 2: "Gareth has the credit note; leaving it out is his own error, not a timing difference." },
       why: "An unrecorded credit note is missing from both records. Entering it in the returns day book debits the control account (through the total) and Lowther's account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-12", o: "e2c", type: "mr", marks: 2, diff: 3,
@@ -636,7 +636,7 @@
       answer: [0, 1],
       wrong: { 2: "Posting an invoice twice makes the supplier's balance, and the list, too high.", 3: "The control account is lowered by the discounts while the supplier accounts are not, so the list is higher.", 4: "Crediting a payment raises the supplier's balance, so the list is too high." },
       why: "A credit balance left off makes the list too low; an overcast day book makes the control account too high. Either leaves the list below the control account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -645,7 +645,7 @@
       answer: 1,
       wrong: { 0: "The undercast total went to both purchases and the control account, so the trial balance agreed.", 2: "Nothing was posted on either side, so the trial balance agreed.", 3: "Supplier accounts are memorandum records; this does not touch the general ledger." },
       why: "Only one side of the discount was posted, so the trial balance did not agree and a suspense balance arose. The correction is Dr Payables control $200, Cr Suspense $200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -659,7 +659,7 @@
         "Corrected list: $21,460 - $1,090 - $500 = $19,870."
       ],
       why: "Listing errors are corrected in the list only; the missing payment is a control account error corrected by journal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -668,7 +668,7 @@
       answer: 0,
       wrong: { 1: "The supplier's account was posted from the same wrong figure, so it is also $900 too low.", 2: "$4,500 was recorded; only the $900 shortfall is missing.", 3: "The two records agree only because both carry the same error; the payable is still understated." },
       why: "An error of original entry flows to every record. Purchases, the control account (Dr Purchases, Cr Payables control $900) and the supplier's account are all raised by $900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2d: the payables figure in the financial statements
@@ -679,7 +679,7 @@
       answer: 2,
       wrong: { 0: "Statements can include timing items and suppliers' errors; they check the figure but are not it.", 1: "Errors the reconciliation finds must be corrected first.", 3: "The list may contain listing and posting errors." },
       why: "The reconciliation's journals correct the control account, whose balance then agrees with the corrected list and is the payables figure reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-02", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
         "Trade payables: $36,250 + $1,100 - $480 = $36,870."
       ],
       why: "Payables are the corrected control account balance. The payment has been made and recorded, so the supplier's later recording of it changes nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
       answer: 3,
       wrong: { 0: "This nets the debit balances off payables; they are amounts owed to the business.", 1: "This deducts the debit balances a second time; the net figure already has them deducted.", 2: "This grosses up payables but leaves out the asset owed by the suppliers." },
       why: "The net $28,400 is credit balances less debit balances, so credit balances are $28,400 + $1,150 = $29,550. The $1,150 owed back by suppliers is a current asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-04", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -711,16 +711,16 @@
       answer: 1,
       wrong: { 0: "A debit balance is owed to the business, not by it.", 2: "It will be refunded or used against the next invoices soon, so it is current.", 3: "Purchases is an expense in profit or loss; the balance is an amount due at the year end." },
       why: "A supplier with a debit balance owes the business money, usually settled soon, so it is a current asset (an other receivable).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-05", o: "e2d", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about the payables figure in the financial statements true or false?",
-      rows: ["Trade payables are the payables control account balance after the reconciliation's corrections.", "A supplier's own error found on its statement changes the payables figure.", "Trade payables due within twelve months are current liabilities.", "Payments in transit shown by supplier statements are added back to payables."],
+      rows: ["Where no supplier has a debit balance, trade payables are the payables control account balance after the reconciliation's corrections.", "A supplier's own error found on its statement changes the payables figure.", "Trade payables due within twelve months are current liabilities.", "Payments in transit shown by supplier statements are added back to payables."],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The corrected control account gives the payables figure, a current liability. A supplier's error is corrected by the supplier, and a payment already made has reduced the payable, so neither changes the figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-06", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -729,7 +729,7 @@
       answer: 3,
       wrong: { 0: "Trade credit is usually paid within weeks, not after more than twelve months.", 1: "Equity is the owners' interest, not amounts owed to suppliers.", 2: "Payables are owed by the business, so they are liabilities." },
       why: "Trade payables are due within twelve months of the reporting date, so they are current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-07", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -738,7 +738,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is right: the supplier is owed the full invoice, sales tax included.", 2: "Statement 2 is wrong: a discount received is recorded only when it is taken.", 3: "Statement 1 is right: payables are recorded at the gross invoice amount." },
       why: "The amount owed to a supplier is the full invoice, sales tax included. A settlement discount is recognised only when the business pays early and takes it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-08", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
         "Trade payables: the credit balances of $47,300."
       ],
       why: "The statement of financial position shows amounts owed to suppliers and amounts owed by suppliers separately, so payables are the total credit balances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-09", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -759,7 +759,7 @@
       answer: 2,
       wrong: { 0: "This adds back the payment in transit; the payment was made, so the payable is already reduced.", 1: "This leaves out the unrecorded invoice for goods received before the year end.", 3: "This adds the overcast instead of deducting it." },
       why: "$18,950 - $350 + $1,200 = $19,800. The unrecorded invoice is a liability at the year end; the payment in transit needs no adjustment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 1,
       wrong: { 0: "The total of the supplier accounts, and the control account, are unchanged.", 2: "This is a listing error; the control account, the source of the figure, is right.", 3: "A timing difference: the business's records already show the payment." },
       why: "An unrecorded invoice for goods already received is a liability missing from both records, so recording it raises the control account and the payables reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       answer: [0, 2],
       wrong: { 1: "Statements check the figure but include timing items and suppliers' errors.", 3: "Debit balances are shown separately as a current asset, not netted off.", 4: "The amount owed includes the sales tax charged on the invoices." },
       why: "Trade payables are the corrected control account (general ledger) figure, which agrees with the corrected supplier credit balances; debit balances are reported separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-12", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -786,7 +786,7 @@
       answer: 0,
       wrong: { 1: "True: trade payables are normally due within twelve months.", 2: "True: the control account is corrected before its balance is used.", 3: "True: amounts owed by suppliers are not netted off payables." },
       why: "The figure must be the corrected one, so the reconciliation is finished and its journals made before the payables figure is taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-13", o: "e2d", type: "num", marks: 2, diff: 3,
@@ -799,7 +799,7 @@
         "Trade payables (credit balances): $24,030 + $700 = $24,730."
       ],
       why: "Correct the control account first, then gross up for supplier debit balances, which are shown as a current asset rather than netted off payables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-14", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
       answer: 1,
       wrong: { 0: "The other side of the journal is purchases, an expense, so profit falls.", 2: "An undercast total was too low, so both payables and purchases rise.", 3: "The control account, which gives payables, is credited $800." },
       why: "Dr Purchases $800 raises cost of sales and lowers profit; Cr Payables control $800 raises the liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-15", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -817,7 +817,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the sales tax; the supplier is owed the full invoice.", 1: "This deducts the sales tax instead of adding it.", 2: "This is only the sales tax, which is recoverable from the tax authority but still owed to the supplier." },
       why: "Pell owes the supplier the gross amount, $2,400. The $400 is debited to the sales tax account and $2,000 to purchases.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
 

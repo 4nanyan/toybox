@@ -61,8 +61,8 @@
       points: [
         { h: "Ask three questions", t: "For each error ask: what **was** posted, what **should** have been posted, and what entry turns one into the other. If the error made the totals unequal, one side of that entry is **suspense**." },
         { h: "Missing side", t: "A debit never made (an expense credited to bank only): **Dr** the account, **Cr Suspense**. A credit never made (income debited to bank only): **Dr Suspense**, **Cr** the account." },
-        { h: "Wrong amount on one side", t: "Correct only the **difference**. Purchases debited $2,790 instead of $2,970: Dr Purchases $180, Cr Suspense $180." },
-        { h: "Same side twice", t: "A credit posted as a debit must be reversed and posted properly, so the correction is **twice** the amount: a $260 sale debited to sales needs Cr Sales $520, Dr Suspense $520." },
+        { h: "Wrong amount on one side", t: "Correct only the **difference**. Payables credited correctly with $3,840 but purchases debited $3,480: Dr Purchases $360, Cr Suspense $360." },
+        { h: "Same side twice", t: "A credit posted as a debit must be reversed and posted properly, so the correction is **twice** the amount: a $240 credit sale debited to receivables and also debited to sales needs Cr Sales $480, Dr Suspense $480." },
         { h: "Extraction errors", t: "A balance left out of, or miscopied into, the trial balance is fixed by correcting the list. Only **suspense** changes; no other ledger account does, as the ledger was right." },
         { h: "Suspense ledger account", t: "Post the opening difference as **Balance b/d**, then each correction on its side. When every error has been corrected, the account **balances to nil**." },
         { h: "Effect on profit", t: "A correction changes profit only if it touches **income or expenses**: more expense or less income lowers profit. Corrections between assets, liabilities, capital or drawings leave profit unchanged." },
@@ -124,7 +124,7 @@
       answer: 3,
       wrong: { 0: "Disputed amounts stay in the receivables or payables accounts; suspense is about errors in the double entry.", 1: "Suspense is cleared before the financial statements are prepared; it is not a real asset or liability.", 2: "Errors that keep debits equal to credits are corrected between ledger accounts, without suspense." },
       why: "A suspense account temporarily holds a trial balance difference, or an entry whose other side is not yet known, until the cause is found and corrected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-02", o: "f3a", type: "mc", marks: 2, diff: 1,
@@ -133,7 +133,7 @@
       answer: 1,
       wrong: { 0: "The side is wrong: the credit column is the short one, so suspense goes there.", 2: "This doubles the difference; only $570 is needed to make the columns agree.", 3: "Suspense holds only the difference, not a column total." },
       why: "Debits exceed credits by $58,240 - $57,670 = $570. The credit column is short, so suspense opens with a credit balance of $570.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-03", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -148,7 +148,7 @@
       answer: [0, 3],
       wrong: { 1: "An omission records nothing on either side, so the totals still agree.", 2: "An error of principle: equal debit and credit, to the wrong kind of account.", 4: "An error of commission: equal debit and credit, to the wrong expense account." },
       why: "A one-sided entry and a balance miscopied into the trial balance both leave debits and credits unequal, so the difference goes to suspense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-04", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -162,7 +162,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "An error of original entry and a reversal both post equal debits and credits, so suspense is not needed. Unequal amounts and two debits make the totals differ, so suspense is used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-05", o: "f3a", type: "mc", marks: 2, diff: 1,
@@ -171,7 +171,7 @@
       answer: 2,
       wrong: { 0: "Adding to the credit column would widen the gap; suspense goes on the short side.", 1: "A debit balance is always listed in the debit column.", 3: "A credit balance is listed in the credit column, and here the debit side is short." },
       why: "Suspense makes up the short side. If debits are smaller, suspense has a debit balance and is listed in the debit column, bringing it up to the credit total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -180,21 +180,21 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: suspense is temporary and is cleared before the financial statements.", 2: "Statement 1 is false: a suspense balance is not a real asset or liability.", 3: "Statement 2 is true: an unidentified receipt can be credited to suspense until it is traced." },
       why: "Suspense is a temporary holding account, cleared before the accounts are prepared. Besides trial balance differences, it can hold one side of an entry whose correct account is not yet known.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-07", o: "f3a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following errors would NOT lead to an entry in a suspense account?",
       options: [
         "A cash sale debited to the bank but not credited to sales",
-        "A wages payment debited to wages as $1,650 instead of $1,560",
+        "Wages of $1,560 credited to the bank correctly but debited to wages as $1,650",
         "Rates debited to the rent account and credited to the bank",
         "The trade payables balance left out of the trial balance"
       ],
       answer: 2,
       wrong: { 0: "A one-sided entry: debits exceed credits, so suspense is used.", 1: "Only one side carries the wrong figure, so debits exceed credits by $90.", 3: "Leaving a credit balance off the list makes the credit column short." },
       why: "Posting rates to the rent account is an error of commission: an equal debit and credit were made, so the trial balance agrees and suspense is not involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-08", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -208,7 +208,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: money received increases the bank, a debit.", 1: "Crediting sales assumes a new sale, which may double count a sale already recorded.", 3: "This reduces the bank and raises receivables, the opposite of a receipt." },
       why: "The bank side is known, so the bank is debited. The credit is held in suspense until the customer is found, then moved to receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-09", o: "f3a", type: "num", marks: 2, diff: 1,
@@ -219,7 +219,7 @@
         "The debit column is short, so suspense opens with a debit balance of $2,550."
       ],
       why: "Suspense holds exactly the difference between the two columns, on the short side, so that the trial balance agrees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-10", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -228,7 +228,7 @@
       answer: 3,
       wrong: { 0: "The side is wrong: a missing debit balance leaves the debit column short.", 1: "Only one balance is missing, so the difference is $3,200, not double.", 2: "Leaving a balance out makes the columns differ, so a suspense balance is needed." },
       why: "Rent is a debit balance. Without it the debit column is $3,200 short, so suspense opens with a $3,200 debit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-11", o: "f3a", type: "mc", marks: 2, diff: 3,
@@ -237,7 +237,7 @@
       answer: 0,
       wrong: { 1: "This counts only one effect: the debit column gains $5,400 and the credit column also loses $5,400.", 2: "The side is wrong: the debit column is overstated, so the credit column is short.", 3: "Both the size and the side are wrong." },
       why: "The debit column is $5,400 too high and the credit column $5,400 too low, so debits exceed credits by $10,800. Suspense opens with a credit of $10,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-12", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 2,
       wrong: { 0: "The side is wrong: the debit is too large, so the credit column is the short one.", 1: "Only one side is wrong, so the difference is $1,650 - $1,560 = $90, not double.", 3: "The two sides carry different amounts, so the totals differ." },
       why: "Debits exceed credits by $1,650 - $1,560 = $90, a transposition on one side only. Suspense opens with a credit of $90.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-13", o: "f3a", type: "match", marks: 2, diff: 1,
@@ -260,7 +260,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Suspense holds a trial balance difference and is cleared to nil. Errors that leave debits equal to credits, such as errors of original entry, never pass through it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-14", o: "f3a", type: "mr", marks: 2, diff: 3,
@@ -275,7 +275,7 @@
       answer: [0, 3],
       wrong: { 1: "Only a credit was posted, so credits exceed debits.", 2: "The same wrong total went to both sides, so the columns agree.", 4: "The credit is $4,500 larger than the debit, so credits exceed debits." },
       why: "A debit with no matching credit, and a credit balance moved into the debit column, both leave the debit total higher than the credit total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-15", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -289,7 +289,7 @@
       answer: 2,
       wrong: { 0: "True: suspense only holds the difference while errors are traced.", 1: "True: it is opened with exactly the amount needed to make the columns agree.", 3: "True: suspense is not a real asset or liability, so it should not remain in the accounts." },
       why: "An error of principle posts an equal debit and credit to the wrong kind of account. The trial balance agrees, so the correction is between ledger accounts alone, without suspense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // f3b: entries in the suspense account, clearing journals and their effect
@@ -300,7 +300,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "The missing entry is the debit to rent. Suspense has held that debit, so it is credited to clear it: Dr Rent $1,200, Cr Suspense $1,200. The bank was right.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-02", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -314,7 +314,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: sales returns need the missing debit.", 1: "Receivables were already credited correctly; crediting them again would double the reduction.", 2: "Only one side is missing, so the correction is $340, not double." },
       why: "Only the credit to receivables was posted, so suspense holds a $340 debit. The missing debit belongs to sales returns: Dr Sales returns, Cr Suspense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-03", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: purchases are understated, so they need a further debit.", 2: "Only the $180 difference is wrong; $2,790 is already in purchases.", 3: "Payables were already credited with the right $2,970, so they need no change." },
       why: "Purchases are $2,970 - $2,790 = $180 too low, and the debit column is $180 short, held in suspense. Dr Purchases $180, Cr Suspense $180 corrects both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-04", o: "f3b", type: "num", marks: 2, diff: 3,
@@ -343,7 +343,7 @@
         "Suspense opened as a debit balance of $2,240."
       ],
       why: "Each error made one column short. Netting them gives the difference that suspense was opened with: the debit column was $2,240 short.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-05", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -352,7 +352,7 @@
       answer: 1,
       wrong: { 0: "The loan repayment is treated as an expense; a loan is a liability, so profit is not affected.", 2: "The direction is reversed: more income and more purchase returns raise profit.", 3: "Purchase returns are treated as an expense; they reduce purchases and so raise profit." },
       why: "Interest received (income) rises by $700 and purchase returns, which reduce cost of sales, rise by $250: $48,200 + $700 + $250 = $49,150. The loan correction touches only the statement of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-06", o: "f3b", type: "num", marks: 2, diff: 3,
@@ -366,7 +366,7 @@
         "Corrected profit = $36,500 - $900 - $2,400 + $600 = $33,800."
       ],
       why: "Corrections that reduce income or add expenses lower profit; moving drawings out of wages removes an expense and raises it. Drawings do not affect profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-07", o: "f3b", type: "match", marks: 2, diff: 2,
@@ -380,7 +380,7 @@
       cols: ["Increase", "Decrease", "No effect"],
       answer: [0, 1, 2, 2],
       why: "Crediting sales adds income and debiting electricity adds an expense. Payables are a liability and drawings reduce capital, so neither touches profit; suspense never does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-08", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -394,7 +394,7 @@
       answer: 2,
       wrong: { 0: "The ledger balance of $4,710 is already right; debiting receivables would overstate it.", 1: "This would reduce a ledger balance that was right, and it is on the wrong side of suspense.", 3: "The debit column was $540 short, so suspense holds a $540 debit, cleared by a credit, not a further debit." },
       why: "This is an extraction error: the ledger is right, only the list is wrong. The debit column was $540 short, so suspense holds a $540 debit; correcting the list and crediting suspense $540 clears it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-09", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -408,7 +408,7 @@
       answer: 3,
       wrong: { 0: "This only cancels the wrong debit; receivables still need the $350 credit that was never made.", 1: "Debit and credit are swapped: receivables are too high and need a credit.", 2: "The bank was debited correctly already; debiting it again would overstate it." },
       why: "Receivables were debited $350 when they should have been credited $350, a swing of $700. Debits exceeded credits by $700, held as a credit in suspense, so Dr Suspense $700, Cr Receivables $700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-10", o: "f3b", type: "num", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
         "The account balances to nil, so the opening debit = $1,390 - $700 = $690."
       ],
       why: "Once every error is corrected suspense is nil, so the opening balance is whatever makes the two sides equal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-11", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: payables are too high, so they need a further debit.", 1: "The bank was credited with the right $1,520 and needs no change.", 2: "$1,250 is already debited; only the $270 difference is missing." },
       why: "Payables were debited $270 too little ($1,520 - $1,250), so the debit column was $270 short and suspense holds a $270 debit. Dr Payables, Cr Suspense $270 fixes both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-12", o: "f3b", type: "match", marks: 2, diff: 3,
@@ -449,7 +449,7 @@
       cols: ["Debit suspense", "Credit suspense", "No suspense entry"],
       answer: [2, 0, 1, 0],
       why: "Rates in rent is an error of commission, corrected between the two accounts. The missing purchase returns credit needs Dr Suspense, Cr Purchase returns; the missing telephone debit needs Dr Telephone, Cr Suspense; the sale needs Dr Suspense, Cr Sales $520.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-13", o: "f3b", type: "num", marks: 2, diff: 3,
@@ -462,7 +462,7 @@
         "Corrected receivables = $18,600 + $450 - $620 = $18,430."
       ],
       why: "Both corrections change receivables: one through suspense (a one-sided difference) and one between ledger accounts (an error of principle that kept the totals equal).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-14", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: corrections to assets, liabilities, capital or drawings leave profit unchanged.", 2: "Statement 1 is false: only corrections touching income or expenses change profit.", 3: "Statement 2 is true: suspense held only the difference those errors caused." },
       why: "Profit changes only when a correction touches an income or expense account. Suspense held exactly the effect of the errors, so correcting all of them leaves it at nil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-15", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 3,
       wrong: { 0: "The correction credits an income account, so profit does change.", 1: "The direction is reversed: crediting income raises profit.", 2: "This adds the $1,200 twice; only the missing credit is posted." },
       why: "The missing entry is the credit to sundry income: Dr Suspense $1,200, Cr Sundry income $1,200. Income rises, so profit becomes $27,350 + $1,200 = $28,550.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
