@@ -16,12 +16,12 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
+# Two jobs, as GitHub's own Pages workflow has them: the deploy job starts only once the build job has finished and
+# its artifact is registered (in one job, deploy-pages could look for the artifact before it was listed and fail
+# with "No artifacts named github-pages were found", about half of the pushes of 2026-11-21)
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4.2.2
       - name: Copy the site files only
@@ -38,5 +38,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3.0.1
         with:
           path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4.0.5
