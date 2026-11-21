@@ -39,12 +39,12 @@ const outcomes = new Map(), parts = new Map();
 BT.areas.forEach(a => a.parts.forEach(p => {
   parts.set(p.id, { area: a.id, p });
   if (p.storageKey !== `acca-${PAPER}-${p.id}-v1`) err(p.id, 'storage key');
-  if (!/^[A-F]\d(\([a-c]\))?$/.test(p.code || '')) err(p.id, 'part code like A1 (or C1(a) for a part of one)');
+  if (!/^[A-I]\d{1,2}(\([a-c]\))?$/.test(p.code || '')) err(p.id, 'part code like A1 (or C1(a) for a part of one)');
   p.outcomes.forEach(o => {
     if (outcomes.has(o.id)) err(o.id, 'outcome id twice'); outcomes.set(o.id, { area: a.id, part: p.id, o });
     // (a ref names the study guide's codes: A1(a), C1(a)(iv), C1(a)(iv)-(vi), several joined by commas, or a span A1-A2)
-    const REF = /^[A-F]\d(\([a-p]\)(\([ivx]+\)(-\([ivx]+\))?)?)?$/;
-    if (!o.off && !(String(o.ref || '').split(', ').every(t => REF.test(t)) || /^[A-F]\d-[A-F]\d$/.test(o.ref || ''))) err(o.id, `ref ${o.ref}`);
+    const REF = /^[A-I]\d{1,2}(\([a-p]\)(\([ivx]+\)(-\([ivx]+\))?)?)?$/;
+    if (!o.off && !(String(o.ref || '').split(', ').every(t => REF.test(t)) || /^[A-I]\d{1,2}-[A-I]\d{1,2}$/.test(o.ref || ''))) err(o.id, `ref ${o.ref}`);
   });
 }));
 
