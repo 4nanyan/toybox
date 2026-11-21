@@ -170,7 +170,8 @@
         { h: "Movement note", t: "For each class of provision the notes show the **opening and closing** carrying amounts, **new provisions** made, amounts **used** and unused amounts **reversed**." },
         { h: "Describing provisions", t: "Each class is also described: the **nature** of the obligation, the expected **timing** of the outflows and the main **uncertainties** about amount or timing." },
         { h: "Contingent liabilities", t: "Unless remote, the notes give a brief **description** of the nature and, where practicable, an **estimate** of the financial effect and the uncertainties." },
-        { h: "Contingent assets", t: "When an inflow is probable, the notes give a brief description and, where practicable, an estimate, worded so as not to suggest the gain is certain." }
+        { h: "Contingent assets", t: "When an inflow is probable, the notes give a brief description and, where practicable, an estimate, worded so as not to suggest the gain is certain." },
+        { h: "News after the year end", t: "A court ruling after the year end, before the statements are authorised, that settles the amount of an obligation existing at the year end is an **adjusting event**: the provision is updated." }
       ],
       visual: {
         kind: "compare", title: "Where each item is reported",
@@ -225,7 +226,7 @@
       answer: 0,
       wrong: { 1: "That describes a contingent liability, which is not recognised.", 2: "A reserve is part of equity; a provision is a liability owed to another party.", 3: "Write-downs of assets, such as depreciation or an allowance for receivables, are not IAS 37 provisions." },
       why: "IAS 37 defines a provision as a liability whose timing or amount is uncertain. It is a present obligation recognised in liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-02", o: "d9a", type: "match", marks: 2, diff: 2,
@@ -239,7 +240,7 @@
       cols: ["Provision", "Contingent liability", "Contingent asset", "None of these"],
       answer: [0, 2, 1, 3],
       why: "A probable outflow from a past event is a provision. A claim the entity is pursuing awaits the court: a contingent asset. A guarantee depends on a future default: a contingent liability. A refurbishment plan creates no obligation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-03", o: "d9a", type: "mc", marks: 2, diff: 1,
@@ -248,7 +249,7 @@
       answer: 2,
       wrong: { 0: "A provision is a present obligation, not one whose existence is still in doubt.", 1: "A contingent asset is a possible asset, not a possible obligation.", 3: "An accrual is a present obligation whose amount is fairly certain." },
       why: "A possible obligation from past events, awaiting uncertain future events outside the entity's full control, is a contingent liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-04", o: "d9a", type: "mr", marks: 2, diff: 2,
@@ -263,7 +264,7 @@
       answer: [1, 4],
       wrong: { 0: "An unannounced decision can still be reversed; no one has been led to expect it.", 2: "The company can avoid the cost by changing its plan, so there is no obligation.", 3: "A contract creates a legal obligation, not a constructive one." },
       why: "A constructive obligation arises when an entity's established practice or published statement leads others to expect, validly, that it will act, as with a known refund practice or a published clean-up promise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-05", o: "d9a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +278,7 @@
       answer: 3,
       wrong: { 0: "A receivable is an ordinary asset; its existence is not in doubt.", 1: "No past event has created any asset: the orders have not been placed.", 2: "Inventory exists and is an ordinary asset." },
       why: "A contingent asset is a possible asset arising from a past event (the fire) whose existence awaits an uncertain future event (the insurer's decision).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-06", o: "d9a", type: "match", marks: 2, diff: 1,
@@ -291,7 +292,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A provision is a liability, and an established practice can create a constructive obligation. A contingent liability is never recognised, and a contingent asset is one whose very existence is still uncertain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-07", o: "d9a", type: "mc", marks: 2, diff: 2,
@@ -300,7 +301,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: an intention can be changed, so no obligation exists.", 2: "Statement 2 is false: planned repairs create no present obligation.", 3: "Statement 1 is true: IAS 37 calls that past event the obligating event." },
       why: "An obligating event is the past event that leaves no realistic alternative to settling. Repairs the company merely intends to carry out can be avoided, so there is no present obligation and no provision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-08", o: "d9a", type: "mc", marks: 2, diff: 2,
@@ -314,7 +315,7 @@
       answer: 2,
       wrong: { 0: "Warranty claims are uncertain in timing and amount: a provision.", 1: "A probable loss in a court case, from a past event, is a provision.", 3: "Damage already done under a restoration duty creates a provision of uncertain amount." },
       why: "Electricity used but unbilled is an accrual: a liability whose amount is far more certain than a provision's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-09", o: "d9a", type: "mc", marks: 2, diff: 2,
@@ -323,7 +324,7 @@
       answer: 1,
       wrong: { 0: "A provision needs an outflow that is probable; here it is only possible.", 2: "The claim may lead to a payment by Tallis, not a receipt.", 3: "It arises from a past event (the injury) and may lead to a payment, so IAS 37 covers it; it would be left out only if remote." },
       why: "A claim whose outflow is possible but not probable is a contingent liability under IAS 37: disclosed in a note but not recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-10", o: "d9a", type: "mc", marks: 2, diff: 3,
@@ -337,7 +338,7 @@
       answer: 2,
       wrong: { 0: "The work to come is the settlement of the obligation, not its cause.", 1: "A budget is an internal decision and creates no obligation.", 3: "Land not yet dug creates no obligation: Ostwick could stop mining." },
       why: "The obligating event is the damage already done: the dug land must be restored whatever Ostwick does next, so it has no realistic alternative.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-11", o: "d9a", type: "mc", marks: 2, diff: 1,
@@ -346,7 +347,7 @@
       answer: 1,
       wrong: { 0: "The two are swapped: contracts and law give legal obligations.", 2: "Both kinds can be present obligations; possible obligations are contingent liabilities.", 3: "An obligation from contract or law is legal, and policy or practice gives a constructive one." },
       why: "IAS 37 recognises two sources of obligation: legal (contract or law) and constructive (the entity's own policy or practice relied on by others).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-12", o: "d9a", type: "match", marks: 2, diff: 2,
@@ -360,7 +361,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Selling goods under warranty and spilling oil under a clean-up law are past events that oblige the company. Future losses and planned training arise from no past event and can be avoided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-13", o: "d9a", type: "mr", marks: 2, diff: 2,
@@ -375,7 +376,7 @@
       answer: [1, 3],
       wrong: { 0: "With a probable, measurable outflow the obligation is a provision.", 2: "A possible inflow is a contingent asset.", 4: "A liability fixed in amount and date is an ordinary liability, such as a payable." },
       why: "IAS 37 covers two kinds of contingent liability: a possible obligation awaiting future events, and a present obligation whose outflow is not probable or cannot be measured reliably.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9a-14", o: "d9a", type: "mc", marks: 2, diff: 3,
@@ -389,7 +390,7 @@
       answer: 0,
       wrong: { 1: "Once the inflow is virtually certain the asset is no longer contingent.", 2: "A receipt is not a liability.", 3: "A provision is a liability, not a sum to be received." },
       why: "When the inflow is virtually certain, the related asset is not a contingent asset: it is recognised in the statement of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d9b: recognition criteria and treatment
@@ -405,7 +406,7 @@
       cols: ["Recognise", "Disclose in a note only", "Neither"],
       answer: [0, 1, 2, 1],
       why: "A probable, measurable loss is a provision and is recognised. A possible loss (contingent liability) and a probable gain (contingent asset) are disclosed only. A remote loss is not even disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-02", o: "d9b", type: "match", marks: 2, diff: 2,
@@ -414,7 +415,7 @@
       cols: ["Recognise an asset", "Disclose in a note only", "Neither"],
       answer: [0, 1, 2],
       why: "A virtually certain inflow is an asset and is recognised. A probable inflow is a contingent asset, disclosed only. A merely possible inflow is neither recognised nor disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-03", o: "d9b", type: "mr", marks: 2, diff: 1,
@@ -429,7 +430,7 @@
       answer: [1, 3],
       wrong: { 0: "Virtually certain is too strict: probable is enough for a liability.", 2: "An estimate is enough; uncertainty of amount is what makes it a provision.", 4: "A constructive obligation qualifies as well as a legal one." },
       why: "IAS 37 recognises a provision when there is a present obligation from a past event, an outflow is probable and a reliable estimate can be made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-04", o: "d9b", type: "mc", marks: 2, diff: 1,
@@ -438,7 +439,7 @@
       answer: 2,
       wrong: { 0: "Virtually certain is the test for recognising an asset, a much higher bar.", 1: "A one-in-four chance is less likely than not, so it is not probable.", 3: "Probability is about whether the outflow happens, not when." },
       why: "Probable means more likely than not, that is more than a 50% chance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-05", o: "d9b", type: "mc", marks: 2, diff: 1,
@@ -452,7 +453,7 @@
       answer: 3,
       wrong: { 0: "Disclosure alone is for an outflow that is possible, not probable.", 1: "IAS 37 requires recognition once the three tests are met; the court ruling need not be awaited.", 2: "The claim is against Corliss, so it may pay money, not receive it." },
       why: "There is a present obligation from a past event, the outflow is probable and the amount can be estimated, so a provision of $40,000 is recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-06", o: "d9b", type: "mc", marks: 2, diff: 2,
@@ -466,7 +467,7 @@
       answer: 0,
       wrong: { 1: "A gain is recognised only when virtually certain; probable is not enough.", 2: "A probable inflow must be disclosed; only a possible or remote one is left out.", 3: "IAS 37 has no rule for recognising part of a probable gain." },
       why: "A probable but not virtually certain inflow is a contingent asset: it is described in the notes but not recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-07", o: "d9b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +481,7 @@
       answer: 2,
       wrong: { 0: "This is correct: remote contingent liabilities need no disclosure.", 1: "This is correct: probable contingent assets are disclosed.", 3: "This is correct: possible contingent liabilities are disclosed." },
       why: "A contingent asset is never recognised; only when an inflow becomes virtually certain is the asset recognised, as it is then no longer contingent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-08", o: "d9b", type: "match", marks: 2, diff: 2,
@@ -494,7 +495,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Future losses create no obligation, and a contingent liability turns into a provision once the tests are met. Contingent items are reviewed at every year end, and planned training can be avoided, so it gets no provision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-09", o: "d9b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +504,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: possible contingent assets are not disclosed.", 1: "Statement 1 is also true: only remote contingent liabilities are left out.", 3: "Both statements match IAS 37's treatment table." },
       why: "Contingent liabilities are disclosed unless remote; contingent assets are disclosed only when probable. The rules differ so that gains are not overstated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-10", o: "d9b", type: "mc", marks: 2, diff: 2,
@@ -517,7 +518,7 @@
       answer: 0,
       wrong: { 1: "An unannounced decision can still be reversed, so there is no obligating event.", 2: "Future operating losses are never provided for.", 3: "There is no basis for providing part of the costs; there is no obligation at all." },
       why: "Without an announcement or steps taken, no one has a valid expectation that Ashbury will close the division, so there is no present obligation and no provision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-11", o: "d9b", type: "mc", marks: 2, diff: 2,
@@ -531,7 +532,7 @@
       answer: 2,
       wrong: { 0: "A provision needs a probable outflow; here it is only possible.", 1: "Only a remote outflow is left undisclosed.", 3: "No provision is made for an outflow that is not probable, whatever the amount." },
       why: "An outflow that is possible but not probable makes the guarantee a contingent liability: described in a note with an estimate of its effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-12", o: "d9b", type: "mc", marks: 2, diff: 3,
@@ -545,7 +546,7 @@
       answer: 0,
       wrong: { 1: "Last year's treatment was right on the facts then; a change in judgement is dealt with now, not by restating.", 2: "Once the outflow is probable and measurable, disclosure alone is no longer enough.", 3: "A provision's charge goes through profit or loss, not straight to equity." },
       why: "Contingent liabilities are reassessed each year end. Once the outflow is probable and can be estimated, a provision is recognised and charged to profit or loss in the year the judgement changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-13", o: "d9b", type: "mr", marks: 2, diff: 2,
@@ -560,7 +561,7 @@
       answer: [0, 2],
       wrong: { 1: "A probable, measurable loss is recognised as a provision.", 3: "A remote loss is neither recognised nor disclosed.", 4: "A virtually certain receipt is recognised as an asset." },
       why: "A possible loss is a contingent liability and a probable gain a contingent asset: both are disclosed only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-14", o: "d9b", type: "mc", marks: 2, diff: 1,
@@ -569,7 +570,7 @@
       answer: 1,
       wrong: { 0: "A probable inflow is only disclosed, as a contingent asset.", 2: "A possible inflow is neither recognised nor disclosed.", 3: "This is what probable means: enough to disclose, not to recognise." },
       why: "IAS 37 recognises an asset from a claim only when the inflow is virtually certain; until then it is at most a contingent asset in the notes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9b-15", o: "d9b", type: "mc", marks: 2, diff: 3,
@@ -583,7 +584,7 @@
       answer: 2,
       wrong: { 0: "There is a present obligation and the outflow is probable, so disclosure alone is not enough.", 1: "A constructive obligation is enough; no legal duty is needed.", 3: "The published policy already creates the obligation." },
       why: "Kestrel's published policy and practice create a constructive obligation from a past event (the contamination). The outflow is probable and estimable, so a provision is recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d9c: measuring a provision and its movement
@@ -599,7 +600,7 @@
         "Provision: $12,000 + $18,000 = $30,000."
       ],
       why: "For many similar obligations IAS 37's best estimate is the expected value: each outcome's cost weighted by its probability, then added up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-02", o: "d9c", type: "mc", marks: 2, diff: 1,
@@ -608,7 +609,7 @@
       answer: 1,
       wrong: { 0: "This charges the whole closing balance, though $18,000 was charged in earlier years.", 2: "This adds the opening and closing balances instead of taking the difference.", 3: "This is the opening balance, already charged in an earlier year." },
       why: "Only the movement is charged: $25,500 − $18,000 = $7,500 increase, debited to the expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-03", o: "d9c", type: "mc", marks: 2, diff: 1,
@@ -622,7 +623,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: this would reduce the provision.", 1: "This records a payment covered by the provision, not an increase in it.", 3: "No cash is paid when a provision is increased; the liability rises instead." },
       why: "An increase in a provision is an expense (debit, profit or loss) and an increase in a liability (credit, provision).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-04", o: "d9c", type: "num", marks: 2, diff: 2,
@@ -635,7 +636,7 @@
         "Journal: Dr Warranty expense $7,000, Cr Warranty provision $7,000."
       ],
       why: "Repairs covered by the provision reduce it. The year's charge is what is needed to bring the remaining balance up to the required closing provision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-05", o: "d9c", type: "mc", marks: 2, diff: 2,
@@ -649,17 +650,17 @@
       answer: 3,
       wrong: { 0: "This increases the provision; it needs to fall by $14,000.", 1: "This releases the closing balance instead of the $14,000 no longer needed.", 2: "No cash moves when an estimate falls; the release goes to profit or loss." },
       why: "The provision falls by $50,000 − $36,000 = $14,000. A decrease reduces the liability (debit) and is credited to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-06", o: "d9c", type: "mc", marks: 2, diff: 3,
       stem: "Bexley Ltd is defending one court case. Its lawyers give the outcomes below. At what amount should Bexley measure the provision?",
-      table: { caption: "Bexley Ltd: possible damages", head: ["Damages", "Probability"], rows: [["$100,000", "20%"], ["$150,000", "60%"], ["$200,000", "20%"]] },
-      options: ["$200,000", "$450,000", "$150,000", "$90,000"],
+      table: { caption: "Bexley Ltd: possible damages", head: ["Damages", "Probability"], rows: [["$100,000", "20%"], ["$150,000", "60%"], ["$250,000", "20%"]] },
+      options: ["$160,000", "$250,000", "$150,000", "$90,000"],
       answer: 2,
-      wrong: { 0: "This is the worst case, not the best estimate.", 1: "This adds the outcomes, though only one of them can happen.", 3: "This is only the most likely outcome multiplied by its probability, not a full estimate." },
-      why: "A single obligation is usually measured at its most likely outcome, $150,000. The outcomes either side are equally likely, so the expected value is also $150,000.",
-      rev: []
+      wrong: { 0: "This is the expected value, the measure for a large population of similar items, not for one case.", 1: "This is the worst case, not the best estimate.", 3: "This is only the most likely outcome multiplied by its probability, not a full estimate." },
+      why: "A single obligation is usually measured at its most likely outcome, $150,000. The other outcomes are equally likely to be lower or higher, so no adjustment is needed. Expected value ($160,000) is for large populations.",
+      rev: ['fact']
     },
     {
       id: "d9c-07", o: "d9c", type: "mc", marks: 2, diff: 2,
@@ -668,7 +669,7 @@
       answer: 3,
       wrong: { 0: "This applies the simple average repair cost of $225 to the 30% with faults instead of weighting each cost.", 1: "This leaves out the minor repairs: 1,200 × 10% × $400.", 2: "This ignores the probabilities, as if every machine needed both repairs." },
       why: "Expected value: 1,200 × 20% × $50 = $12,000, plus 1,200 × 10% × $400 = $48,000, gives $60,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-08", o: "d9c", type: "mc", marks: 2, diff: 3,
@@ -677,7 +678,7 @@
       answer: 2,
       wrong: { 0: "This compares opening and closing balances but forgets the $9,000 already used.", 1: "This charges the whole closing balance instead of the movement.", 3: "This adds the repairs paid to the closing balance; the repairs were charged to the provision, not profit or loss." },
       why: "After repairs the provision stands at $22,000 − $9,000 = $13,000. Raising it to $16,000 needs a charge of $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-09", o: "d9c", type: "match", marks: 2, diff: 2,
@@ -686,7 +687,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "The repair settles part of the obligation already provided for: Dr Warranty provision, Cr Bank. The expense was charged when the provision was made, so it is not charged again.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-10", o: "d9c", type: "num", marks: 2, diff: 2,
@@ -699,7 +700,7 @@
         "Balance: $19,800 − $5,000 = $14,800 (a credit balance, a liability)."
       ],
       why: "The provision is a liability: credits increase it and amounts used are debited. The balance is the difference between the two sides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-11", o: "d9c", type: "mc", marks: 2, diff: 1,
@@ -708,7 +709,7 @@
       answer: 1,
       wrong: { 0: "The most likely outcome is used for a single obligation, such as one court case.", 2: "The highest cost would overstate the provision; IAS 37 wants a best estimate.", 3: "The lowest cost would understate the obligation." },
       why: "For a large population of items, weighting each outcome by its probability gives the best estimate: the expected value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-12", o: "d9c", type: "num", marks: 2, diff: 3,
@@ -720,7 +721,7 @@
         "The $7,000 is credited to profit or loss: Cr Profit or loss $7,000."
       ],
       why: "The whole provision is removed on settlement. The cash paid is less than the provision, so the unused $7,000 is reversed to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-13", o: "d9c", type: "mc", marks: 2, diff: 3,
@@ -734,7 +735,7 @@
       answer: 1,
       wrong: { 0: "This charges $40,000 a second time and leaves the provision in the books.", 2: "This takes more out of the provision than it holds, leaving a $6,000 debit balance.", 3: "This records only $40,000 of a $46,000 payment." },
       why: "The provision is used in full ($40,000) and the extra $6,000 paid is an expense of this year; the bank pays $46,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-14", o: "d9c", type: "match", marks: 2, diff: 2,
@@ -748,7 +749,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Increases are expenses and decreases are credits to profit or loss. Costs covered by a provision are debited to it, and the opening balance was charged in the year it arose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d9d: reporting provisions
@@ -759,7 +760,7 @@
       answer: 0,
       wrong: { 1: "Non-current is for amounts settled more than 12 months after the year end.", 2: "A provision is owed to someone else, so it is a liability, not equity.", 3: "A liability is shown in its own right, not netted against an asset." },
       why: "A liability expected to be settled within 12 months of the year end is current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-02", o: "d9d", type: "mr", marks: 2, diff: 2,
@@ -773,7 +774,7 @@
       answer: [0, 2],
       wrong: { 1: "The entity discloses its own estimate and uncertainties, not the other party's figure.", 3: "IAS 37 asks for the year's movements, not forecasts of future balances." },
       why: "The movement note for each class shows the opening and closing carrying amounts, new provisions, amounts used and unused amounts reversed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-03", o: "d9d", type: "match", marks: 2, diff: 2,
@@ -787,7 +788,7 @@
       cols: ["Statement of profit or loss", "Statement of financial position", "Notes only"],
       answer: [0, 1, 2, 2],
       why: "The increase is an expense and the provision a liability. A possible loss (contingent liability) and a probable gain (contingent asset) are described in the notes only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-04", o: "d9d", type: "num", marks: 2, diff: 2,
@@ -801,7 +802,7 @@
         "Add new provisions: $12,000 + $14,500 = $26,500."
       ],
       why: "The closing provision is the opening balance less amounts used and reversed, plus new provisions: the reconciliation IAS 37 requires in the notes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-05", o: "d9d", type: "mc", marks: 2, diff: 3,
@@ -811,7 +812,7 @@
       answer: 1,
       wrong: { 0: "This ignores the $4,000 reversed, which is credited to profit or loss.", 2: "This adds the $12,000 used, which was charged against the provision, then deducts the reversal.", 3: "This adds the reversal instead of deducting it." },
       why: "New provisions are charged ($9,000) and unused amounts reversed are credited ($4,000): net charge $5,000. Amounts used do not affect profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-06", o: "d9d", type: "mc", marks: 2, diff: 2,
@@ -825,7 +826,7 @@
       answer: 1,
       wrong: { 0: "A contingent liability is not recognised, so it is not in liabilities.", 2: "Only a remote contingent liability is left out.", 3: "Nothing is charged to profit or loss for a contingent liability." },
       why: "Unless remote, a contingent liability is disclosed: its nature and, where practicable, an estimate of its financial effect and the uncertainties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-07", o: "d9d", type: "mc", marks: 2, diff: 2,
@@ -834,7 +835,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: contingent liabilities are never recognised.", 2: "Statement 2 is false: a contingent liability appears in the notes only.", 3: "Statement 1 is true: settlement after 12 months makes a liability non-current." },
       why: "Provisions are split between current and non-current liabilities by when they will be settled. Contingent liabilities are not recognised; they are described in the notes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-08", o: "d9d", type: "match", marks: 2, diff: 2,
@@ -848,7 +849,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Provisions are a separate liability line and new provisions are charged to profit or loss. A provision is not netted against an asset, and remote contingent liabilities are not disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-09", o: "d9d", type: "mc", marks: 2, diff: 2,
@@ -862,7 +863,7 @@
       answer: 3,
       wrong: { 0: "Only the part due within 12 months is current.", 1: "The two parts are swapped: $30,000 falls due within 12 months.", 2: "Part of the provision falls due within 12 months and is current." },
       why: "The $30,000 to be paid within 12 months is current; the remaining $48,000 − $30,000 = $18,000 is non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-10", o: "d9d", type: "mc", marks: 2, diff: 1,
@@ -876,7 +877,7 @@
       answer: 1,
       wrong: { 0: "Provisions are liabilities, not equity, so their movements are not shown there.", 2: "Only the cash paid shows in cash flows, not the whole movement.", 3: "Profit or loss shows only the net charge, not the full reconciliation." },
       why: "IAS 37 requires the movement on each class of provision to be disclosed in the notes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-11", o: "d9d", type: "mr", marks: 2, diff: 2,
@@ -890,7 +891,7 @@
       answer: [0, 2],
       wrong: { 1: "A provision is recognised, so its balance is on the face of the statement of financial position.", 3: "A remote contingent liability is not even disclosed." },
       why: "A probable contingent asset and a possible contingent liability are disclosed in the notes but never recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-12", o: "d9d", type: "mc", marks: 2, diff: 2,
@@ -904,7 +905,7 @@
       answer: 2,
       wrong: { 0: "The nature of each class must be described.", 1: "The expected timing of outflows must be given.", 3: "The uncertainties about amount or timing must be described." },
       why: "IAS 37 asks for the nature, expected timing and uncertainties of each class, with the year's movements; it does not ask for a five-year history.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-13", o: "d9d", type: "num", marks: 2, diff: 2,
@@ -917,7 +918,7 @@
         "Total: $14,000 + $22,000 + $31,000 = $67,000."
       ],
       why: "Only provisions are recognised as liabilities. The possible claim is a contingent liability, so it is left out of the statement of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d9d-14", o: "d9d", type: "mc", marks: 2, diff: 3,
@@ -931,7 +932,7 @@
       answer: 1,
       wrong: { 0: "The ruling gives better evidence of a condition at the year end, so the figure is adjusted, not just noted.", 2: "The extra $15,000 relates to the obligation at the year end and belongs in 20X6.", 3: "The outflow is certain and measured, so it must be recognised." },
       why: "The court ruling is an adjusting event after the reporting period: it confirms the amount of an obligation that existed at the year end, so the provision is updated to $65,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
