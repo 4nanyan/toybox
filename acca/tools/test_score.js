@@ -44,6 +44,12 @@ ok(new Set(A.map(x => x.q.id)).size === A.length, 'no question twice');
 ok(A.filter(x => x.area === 'a').length === 6 + 4 && A.filter(x => x.area === 'b').length === 4 + 2, 'areas in proportion');
 ok(new Set(B.map(x => x.area)).size === 2, 'one multi-task question per area');
 ok(E.buildMock(bank, { otq2: 100, otq1: 6, mtq: 2 }, 1) === null, 'a plan the bank cannot fill gives null');
+// MA: every Section A question of 2 marks, multi-task questions only from the areas the exam names
+const pMa = E.buildMock(bank, { otq2: 12, otq1: 0, mtq: 1, mtqAreas: ['b'] }, 3);
+ok(pMa && pMa.items.filter(x => x.section === 'A').every(x => x.q.marks === 2) && pMa.items.filter(x => x.section === 'B').every(x => x.area === 'b'), 'multi-task questions only from the named areas');
+ok(E.buildMock(bank, { otq2: 12, otq1: 0, mtq: 2, mtqAreas: ['b'] }, 3) === null, 'no more multi-task questions than the named areas give');
+const pNone = E.buildMock(bank, { otq2: 6, otq1: 0, mtq: 0, mtqAreas: ['c'] }, 4);
+ok(pNone && pNone.items.length === 6, 'a mini mock with no multi-task question');
 
 // Marks of a paper
 const keys = p1.items.map(it => (it.section === 'A' ? it.q.answer : it.m.items.map(x => x.answer)));

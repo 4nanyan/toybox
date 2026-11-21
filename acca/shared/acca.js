@@ -1,15 +1,25 @@
-// ACCA exam prep: what every ACCA page shares. The bank (the syllabus in acca/bt/data/outcomes.js and every part
-// file listed in its meta.content), progress per part, the review filter and the mock history. Everything stays in
-// this browser (localStorage), like the rest of Toybox.
+// ACCA exam prep: what every ACCA page shares. The papers, the bank of a paper (its syllabus in
+// acca/<paper>/data/outcomes.js and every part file listed in its meta.content), progress per part, the review
+// filter and the mock history. Everything stays in this browser (localStorage), like the rest of Toybox.
+// A page names its paper in <body data-paper="bt">; the data of paper xx sets window.ACCA_XX (the syllabus) and
+// window.ACCA_XX_DATA (the parts).
 (() => {
   'use strict';
   const E = window.AccaEngine;
-  // The version of the ACCA data files: bump it with every change to acca/bt/data/ (the service worker keeps a
+  // The version of the ACCA data files: bump it with every change to acca/<paper>/data/ (the service worker keeps a
   // versioned file for good)
   const DATA_V = '2026-11-20.25';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
-  const isBt = id => typeof id === 'string' && id.startsWith('acca-bt-');
+  // The papers in the app, in ACCA's order (path: the paper's folder under acca/)
+  const PAPERS = [
+    { id: 'bt', code: 'BT', name: 'Business and Technology', path: 'bt/' },
+    { id: 'ma', code: 'MA', name: 'Management Accounting', path: 'ma/' }
+  ];
+  const PAPER = (document.body && document.body.dataset.paper) || 'bt';
+  // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1
+  const isPaper = p => id => typeof id === 'string' && id.startsWith(`acca-${p}-`);
+  const isBt = isPaper('bt'), isMine = isPaper(PAPER);
   const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
@@ -23,19 +33,21 @@
   }
   const saveProgress = (key, p) => put(key, p);
 
-  // The bank: the syllabus plus every part file with content. dataPath: the path to acca/bt/data/ from the page
-  let bankP = null;
-  function bank(dataPath, only) {
-    if (bankP && !only) return bankP;
+  // The bank: the syllabus plus every part file with content. dataPath: the path to acca/<paper>/data/ from the
+  // page; paper: the page's own unless named
+  const bankP = {};
+  function bank(dataPath, only, paper) {
+    const pp = paper || PAPER, U = pp.toUpperCase();
+    if (bankP[pp] && !only) return bankP[pp];
     const p = E.load(`${dataPath}outcomes.js?v=${DATA_V}`).then(() => {
-      const BT = window.ACCA_BT, files = (BT.meta.content || []).filter(id => !only || only.includes(id));
-      return Promise.all(files.map(id => E.load(`${dataPath}${id}.js?v=${DATA_V}`))).then(() => make(BT));
+      const P = window[`ACCA_${U}`], files = (P.meta.content || []).filter(id => !only || only.includes(id));
+      return Promise.all(files.map(id => E.load(`${dataPath}${id}.js?v=${DATA_V}`))).then(() => make(P, window[`ACCA_${U}_DATA`] || {}, pp));
     });
-    if (!only) bankP = p;
+    if (!only) bankP[pp] = p;
     return p;
   }
-  function make(BT) {
-    const D = window.ACCA_BT_DATA || {}, outcome = {}, part = {};
+  function make(BT, D, paper) {
+    const outcome = {}, part = {};
     // Outcomes outside the current syllabus (off) are left out everywhere; parts follow the order of their codes
     BT.areas.forEach(a => {
       a.parts.forEach(p => { p.outcomes = p.outcomes.filter(o => !o.off); });
@@ -53,26 +65,30 @@
     });
     const lessons = {};
     Object.keys(D).forEach(pid => Object.assign(lessons, (D[pid] && D[pid].lessons) || {}));
-    return { BT, outcome, part, questions, mtq, lessons };
+    // (P: the paper's syllabus; BT is its older name, kept for the pages written before there was a second paper)
+    return { P: BT, BT, paper, outcome, part, questions, mtq, lessons };
   }
   // Areas whose parts all have content count for a mock; the weight of an area is its number of outcomes
   function mockWeight(b) {
     const w = {};
-    b.BT.areas.forEach(a => { if (a.parts.length && a.parts.every(p => b.part[p.id].has)) w[a.id] = a.parts.reduce((s, p) => s + p.outcomes.length, 0); });
+    b.P.areas.forEach(a => { if (a.parts.length && a.parts.every(p => b.part[p.id].has)) w[a.id] = a.parts.reduce((s, p) => s + p.outcomes.length, 0); });
     return w;
   }
-  // The plan of a mock: the exam itself once all six areas are in; before that a smaller paper over the areas that
-  // are, each area counting for a sixth (the exam gives every area one multi-task question; the outcomes of the
-  // areas not yet written are not known here), at the exam's pace (1 mark every 1.2 minutes)
+  // The plan of a mock: the exam itself once every area is in; before that a smaller paper over the areas that
+  // are, each area counting for an equal share (the outcomes of the areas not yet written are not known here), at
+  // the exam's pace (minutes per mark). Section B: one multi-task question per area that has them in the exam
+  // (exam.mtqAreas; every area when not named: BT)
   function mockPlan(b) {
-    const X = b.BT.meta.exam, w = mockWeight(b), areas = Object.keys(w);
-    if (areas.length === b.BT.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, minutes: X.minutes, weight: w };
-    const share = areas.length / b.BT.areas.length;
-    const otq2 = Math.max(1, Math.round(X.otq2 * share)), otq1 = Math.max(1, Math.round(X.otq1 * share)), mtq = areas.length;
-    const marks = otq2 * 2 + otq1 + mtq * X.mtqMarks;
-    return { full: false, otq2, otq1, mtq, minutes: Math.round(X.minutes * marks / 100), weight: w };
+    const P = b.P, X = P.meta.exam, w = mockWeight(b), areas = Object.keys(w), mtqAreas = X.mtqAreas || P.areas.map(a => a.id);
+    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks;
+    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, minutes: X.minutes, weight: w, mtqAreas };
+    const share = areas.length / P.areas.length;
+    const otq2 = X.otq2 ? Math.max(1, Math.round(X.otq2 * share)) : 0, otq1 = X.otq1 ? Math.max(1, Math.round(X.otq1 * share)) : 0;
+    const mtq = areas.filter(a => mtqAreas.includes(a)).length, marks = otq2 * 2 + otq1 + mtq * X.mtqMarks;
+    return { full: false, otq2, otq1, mtq, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas };
   }
-  const MOCKS = 'acca-bt-mocks-v1', RUN = 'acca-bt-mock-v1';
+  // (the keys of BT keep the names they had before there was a second paper)
+  const MOCKS = `acca-${PAPER}-mocks-v1`, RUN = `acca-${PAPER}-mock-v1`;
   const mocks = () => { const v = get(MOCKS); return Array.isArray(v) ? v : []; };
   function addMock(rec) { const a = mocks(); a.push(rec); put(MOCKS, a.slice(-50)); }
 
@@ -122,5 +138,5 @@
   // hold), else it falls asleep after a minute and the next sound comes late
   const holdAwake = () => { if (window.ToyboxCafe && ToyboxCafe.hold) { try { ToyboxCafe.hold(prefs.sound); } catch (e) {} } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', holdAwake); else holdAwake();
-  window.Acca = { sound, DATA_V, GROUP, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
+  window.Acca = { sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();

@@ -49,9 +49,9 @@
   const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : !r.length) : String(r).trim() === '');
 
   // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
-  // plan: { otq2, otq1, mtq }. Section A is shared out over the areas in proportion to their outcomes (largest
+  // plan: { otq2, otq1, mtq, mtqAreas }. Section A is shared out over the areas in proportion to their outcomes (largest
   // remainder; ACCA publishes no weights, so this is an approximation), Section B takes one multi-task question per
-  // area. Returns { seed, plan, items: [{ q, area, section: 'A' } | { m, area, section: 'B' }] } or null when the
+  // area (of plan.mtqAreas when named). Returns { seed, plan, items: [{ q, area, section: 'A' } | { m, area, section: 'B' }] } or null when the
   // bank cannot fill the plan
   function share(total, weight) {
     const keys = Object.keys(weight).filter(k => weight[k] > 0), sum = keys.reduce((s, k) => s + weight[k], 0);
@@ -75,7 +75,8 @@
         pick.forEach(x => items.push({ q: x.q, area, section: 'A' }));
       }
     }
-    const areas = Object.keys(bank.weight).filter(a => bank.weight[a] > 0).sort();
+    // (plan.mtqAreas: the areas the exam draws its multi-task questions from; every area when not named)
+    const areas = Object.keys(bank.weight).filter(a => bank.weight[a] > 0 && (!plan.mtqAreas || plan.mtqAreas.includes(a))).sort();
     const mt = [];
     for (const area of shuffle(areas, rnd)) {
       if (mt.length >= plan.mtq) break;
@@ -258,8 +259,57 @@
   function stemHtml(q) {
     const gap = t => esc(t).replace(/_{3,}/g, '<span class="aq-gap" aria-label="blank"></span>');
     const m = q.stem.length > 140 && /^([\s\S]*[.!?])\s+([^.!?]*\?|Which[\s\S]*|What[\s\S]*|How[\s\S]*|Match[\s\S]*|Is[\s\S]*|Are[\s\S]*|For[\s\S]*)$/.exec(q.stem);
-    return `<div class="aq-stem">${m ? `<p class="aq-case">${gap(m[1])}</p><p class="aq-ask">${gap(m[2])}</p>` : `<p class="aq-ask">${gap(q.stem)}</p>`}</div>`;
+    // (a table or a chart sits between the case and the ask, as on the exam's screen; under a short stem)
+    const fig = figHtml(q);
+    return `<div class="aq-stem">${m ? `<p class="aq-case">${gap(m[1])}</p>${fig}<p class="aq-ask">${gap(m[2])}</p>` : `<p class="aq-ask">${gap(q.stem)}</p>${fig}`}</div>`;
   }
+  // A table or a chart given with a question (or a multi-task question's scenario): x.table { caption, head, rows }
+  // and x.chart (chartSvg). Numbers are set right-aligned with thousands separators as written; a wide table scrolls
+  // inside its own box, never the page
+  const isNumCell = c => typeof c === 'number' || /^[-−(]?[$£€]?\s?[\d,]+(\.\d+)?%?\)?$/.test(String(c).trim());
+  function tableHtml(t) {
+    if (!t || !Array.isArray(t.head)) return '';
+    const cell = (c, tag) => `<${tag}${isNumCell(c) ? ' class="n"' : ''}>${esc(typeof c === 'number' ? c.toLocaleString('en-GB', { maximumFractionDigits: 6 }) : c)}</${tag}>`;
+    return `<div class="aq-table"><table>${t.caption ? `<caption>${esc(t.caption)}</caption>` : ''}<thead><tr>${t.head.map(h => cell(h, 'th')).join('')}</tr></thead>
+      <tbody>${t.rows.map(r => `<tr>${r.map((c, k) => cell(c, k ? 'td' : 'th')).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  // A chart drawn from its data: { kind: line | scatter | bar, title, x, y (axis labels), series: [{ label,
+  // points: [[x, y], ...] }] }. Axes start at zero unless the data goes below it; ticks fall on round steps (1, 2 or
+  // 5 times a power of ten). Up to four series, each in its own colour and, for lines, its own dash
+  const SERIES = ['var(--c)', '#c2410c', '#7c3aed', '#1f8a5b'], DASH = ['', '6 4', '2 4', '10 4 2 4'];
+  function niceStep(range, n) { const raw = range / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
+  function axis(lo, hi, n) { if (hi === lo) hi = lo + 1; const st = niceStep(hi - lo, n), a = Math.floor(lo / st) * st, b = Math.ceil(hi / st) * st, t = []; for (let v = a; v <= b + st / 2; v += st) t.push(Number(v.toPrecision(12))); return t; }
+  const fmtTick = v => (Math.abs(v) >= 10000 ? (v / 1000).toLocaleString('en-GB', { maximumFractionDigits: 1 }) + 'k' : v.toLocaleString('en-GB', { maximumFractionDigits: 3 }));
+  function chartSvg(c) {
+    if (!c || !Array.isArray(c.series)) return '';
+    const W = 320, H = 210, L = 46, R = 12, T = 14, B = 40, pw = W - L - R, ph = H - T - B;
+    const pts = c.series.reduce((a, s) => a.concat(s.points), []), ys = pts.map(p => p[1]);
+    const cats = c.kind === 'bar' ? Array.from(new Set(pts.map(p => String(p[0])))) : null;
+    const xs = cats ? [] : pts.map(p => p[0]);
+    const yt = axis(Math.min(0, ...ys), Math.max(...ys), 4), xt = cats ? null : axis(Math.min(0, ...xs), Math.max(...xs), 5);
+    const Y = v => T + ph - ph * (v - yt[0]) / (yt[yt.length - 1] - yt[0]);
+    const X = cats ? (k => L + pw * (k + 0.5) / cats.length) : (v => L + pw * (v - xt[0]) / (xt[xt.length - 1] - xt[0]));
+    let g = yt.map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" class="ch-grid"/><text x="${L - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end" class="ch-tick">${esc(fmtTick(v))}</text>`).join('');
+    g += cats ? cats.map((k, i) => `<text x="${X(i).toFixed(1)}" y="${T + ph + 15}" text-anchor="middle" class="ch-tick">${esc(k)}</text>`).join('')
+      : xt.map(v => `<text x="${X(v).toFixed(1)}" y="${T + ph + 15}" text-anchor="middle" class="ch-tick">${esc(fmtTick(v))}</text>`).join('');
+    g += `<path d="M${L} ${T} L${L} ${T + ph} L${W - R} ${T + ph}" class="ch-axis"/>`;
+    const n = c.series.length;
+    c.series.forEach((s, i) => {
+      const col = SERIES[i % 4];
+      if (c.kind === 'bar') {
+        const bw = pw / cats.length * 0.7 / n;
+        s.points.forEach(p => { const k = cats.indexOf(String(p[0])), x = X(k) - pw / cats.length * 0.35 + i * bw, y0 = Y(Math.max(0, yt[0])), y1 = Y(p[1]); g += `<rect x="${x.toFixed(1)}" y="${Math.min(y0, y1).toFixed(1)}" width="${(bw - 2).toFixed(1)}" height="${Math.abs(y0 - y1).toFixed(1)}" rx="2" fill="${col}"/>`; });
+      } else if (c.kind === 'line') {
+        g += `<polyline points="${s.points.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' ')}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"${DASH[i % 4] ? ` stroke-dasharray="${DASH[i % 4]}"` : ''}/>`;
+        s.points.forEach(p => { g += `<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2.6" fill="${col}"/>`; });
+      } else s.points.forEach(p => { g += `<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="3.6" fill="${col}" fill-opacity="0.85"/>`; });
+    });
+    g += `<text x="${L + pw / 2}" y="${H - 6}" text-anchor="middle" class="ch-label">${esc(c.x)}</text><text transform="translate(11 ${T + ph / 2}) rotate(-90)" text-anchor="middle" class="ch-label">${esc(c.y)}</text>`;
+    const legend = n > 1 || c.kind === 'bar' ? `<p class="ch-legend">${c.series.map((s, i) => `<span><i style="background:${SERIES[i % 4]}"></i>${esc(s.label)}</span>`).join('')}</p>` : '';
+    const sum = c.series.map(s => `${s.label}: ${s.points.map(p => `${p[0]} → ${p[1]}`).join(', ')}`).join('; ');
+    return `<figure class="aq-chart">${c.title ? `<figcaption>${esc(c.title)}</figcaption>` : ''}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${c.title || 'Chart'}. ${c.y} against ${c.x}. ${sum}`)}">${g}</svg>${legend}</figure>`;
+  }
+  const figHtml = x => (x ? tableHtml(x.table) + chartSvg(x.chart) : '');
   // A score in a ring: pct (0 to 100) as an arc, text in the middle, and a tick where the pass mark sits (mark, in %)
   function ringHtml(pct, text, mark) {
     const R = 52, C = 2 * Math.PI * R, p = Math.max(0, Math.min(100, Number(pct) || 0));
@@ -275,5 +325,5 @@
   function load(src) {
     return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('load ' + src)); document.head.appendChild(s); });
   }
-  window.AccaEngine = Object.assign(api, { render, whyHtml, stemHtml, ringHtml, rich, esc, load });
+  window.AccaEngine = Object.assign(api, { render, whyHtml, stemHtml, ringHtml, tableHtml, chartSvg, figHtml, rich, esc, load });
 })();

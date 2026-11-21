@@ -251,3 +251,54 @@ a.res-o svg { width: 16px; height: 16px; color: var(--text-3); }
 .mock-foot #flag.on { background: rgba(208, 138, 0, 0.16); color: #8a5a00; }
 .rev-q { margin-top: 22px; padding-top: 6px; }
 .rev-q > h3 { margin: 0 0 4px; }
+
+/* A table or a chart with a question (acca/shared/engine.js tableHtml, chartSvg): numbers right-aligned in tabular
+   figures; a wide table scrolls inside its own box, never the page */
+.aq-table { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 0 4px; }
+.aq-table table { border-collapse: collapse; min-width: 100%; font-size: 14px; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.aq-table caption { caption-side: top; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); padding: 0 0 6px; }
+.aq-table th, .aq-table td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.aq-table thead th { font-size: 12px; font-weight: 700; color: var(--text-2); border-bottom: 1.5px solid var(--line-strong); }
+.aq-table tbody th { font-weight: 600; white-space: normal; min-width: 7em; }
+.aq-table .n { text-align: right; }
+.aq-table tbody tr:last-child > * { border-bottom: 0; }
+.aq-chart { margin: 0; display: grid; gap: 6px; color: var(--text-2); }
+.aq-chart figcaption { font-size: 12px; font-weight: 700; }
+.aq-chart svg { width: 100%; max-width: 480px; height: auto; display: block; }
+.ch-grid { stroke: var(--line); stroke-width: 1; }
+.ch-axis { fill: none; stroke: var(--text-2); stroke-width: 1.5; }
+.ch-tick { font-size: 10px; fill: var(--text-2); font-variant-numeric: tabular-nums; }
+.ch-label { font-size: 11px; font-weight: 600; fill: var(--text-2); }
+.ch-legend { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; }
+.ch-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.ch-legend i { width: 10px; height: 10px; border-radius: 3px; }
+
+/* The formulae and tables the exam gives (acca/shared/formulae.js): a sheet over the page */
+.fx-sheet { position: fixed; inset: 0; z-index: 60; background: rgba(29, 27, 24, 0.38); display: flex; align-items: flex-end; justify-content: center; }
+.fx-sheet[hidden] { display: none; }
+body.fx-open { overflow: hidden; }
+.fx-in { width: min(720px, 100%); height: min(92dvh, 100%); display: flex; flex-direction: column; background: var(--bg); border-radius: 22px 22px 0 0; box-shadow: var(--shadow-2); padding-bottom: env(safe-area-inset-bottom); }
+.fx-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 12px 6px 18px; flex-shrink: 0; }
+.fx-head h2 { margin: 0; font-size: 18px; }
+.fx-tabs { display: flex; gap: 6px; padding: 4px 16px 10px; overflow-x: auto; flex-shrink: 0; }
+.fx-tabs a { flex-shrink: 0; padding: 7px 12px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); font-size: 13px; font-weight: 600; text-decoration: none; }
+.fx-body { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 0 16px 24px; position: relative; }
+.fx-sec { display: grid; gap: 10px; padding: 14px 0 6px; }
+.fx-sec h3 { margin: 0; font-size: 15px; }
+.fx-note { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-2); }
+.fx-f { padding: 12px 14px; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-1); display: grid; gap: 6px; }
+.fx-f h4 { margin: 0; font-size: 12px; color: var(--text-2); }
+.fx-f p { margin: 0; font-size: 15px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; font-variant-numeric: tabular-nums; }
+.fx-f em { font-style: normal; font-size: 12px; color: var(--text-2); }
+.fx-frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 2px; }
+.fx-frac > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 4px 1px; }
+.fx-frac > span:last-child { padding: 1px 4px 0; }
+.fx-root { display: inline-flex; align-items: center; }
+.fx-root > span { border-top: 1.5px solid currentColor; padding: 2px 2px 0; }
+.fx-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-1); }
+.fx-t { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; width: 100%; }
+.fx-t th, .fx-t td { padding: 5px 7px; text-align: right; white-space: nowrap; }
+.fx-t thead th { position: sticky; top: 0; background: var(--surface-2); color: var(--text-2); }
+.fx-t tbody th { color: var(--text-2); background: var(--surface-2); position: sticky; left: 0; }
+.fx-t tbody tr:nth-child(5n) > * { border-bottom: 1px solid var(--line); }
+.aq-stem:has(.aq-table, .aq-chart) .aq-ask { font-size: 16px; }
