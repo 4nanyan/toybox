@@ -59,7 +59,7 @@
     },
     f1b: {
       cap: "The world outside",
-      tldr: "Results reflect the economy, the market, regulation and sustainability, so fair measures adjust for inflation, compare with rivals and go beyond profit.",
+      tldr: "The economy, markets, regulation and sustainability shape results: fair measures remove inflation, use rivals and go beyond profit.",
       icon: "globe",
       points: [
         { h: "Economic conditions", t: "**Recession, inflation, interest rates and exchange rates** move results whatever managers do. A sales fall in a recession may hide good management; a rise in a boom may hide poor management." },
@@ -614,16 +614,16 @@
     },
     {
       id: "mtq-f1-02", area: "f", o: ["f1a", "f1b"],
-      scenario: "Bryndale Water supplies water to a region where it has no competitors. A regulator limits its yearly price rise to inflation (CPI) minus 1.5% and publishes targets for leakage and supply interruptions. Bryndale's mission is 'to supply clean, reliable water at a fair price while caring for the environment'. Its board also reports carbon emissions to investors. Data for the last two years are below; CPI for 20X8 is forecast at 3.5%.",
+      scenario: "Bryndale Water supplies water to a region where it has no competitors. A regulator limits its yearly price rise to inflation (CPI) minus 1.5% and publishes targets for leakage and supply interruptions. Bryndale's mission is 'to supply clean, reliable water at a fair price while caring for the environment'. Its board also reports carbon emissions to investors. Its price for 20X7 is $2.40 per cubic metre, and CPI for 20X8 is forecast at 3.5%. Data for the last two years are below.",
       table: {
         caption: "Bryndale Water",
         head: ["", "20X6", "20X7"],
-        rows: [["Price per cubic metre", "$2.40", "To be set"], ["Water supplied (million cubic metres)", 600, 690], ["Carbon emissions (tonnes)", "54,000", "55,200"], ["Water lost to leakage", "21%", "18%"]]
+        rows: [["Water supplied (million cubic metres)", 600, 690], ["Carbon emissions (tonnes)", "54,000", "55,200"], ["Water lost to leakage", "21%", "18%"]]
       },
       items: [
         {
           id: "mtq-f1-02-1", type: "mc", marks: 2, diff: 2,
-          stem: "Assume the $2.40 price of 20X6 is the base for the next price rise, using the forecast CPI of 3.5%. What is the highest price per cubic metre the regulator allows, to the nearest cent?",
+          stem: "What is the highest price per cubic metre the regulator allows for 20X8, to the nearest cent?",
           options: ["$2.52", "$2.48", "$2.45", "$2.36"],
           answer: 2,
           wrong: { 0: "$2.52 adds the 1.5% to CPI (3.5% + 1.5% = 5%) instead of deducting it.", 1: "$2.48 allows the full CPI rise and ignores the 1.5% deduction.", 3: "$2.36 cuts the price by 1.5% and ignores CPI." },
@@ -678,11 +678,11 @@
             "Its mission can be measured directly without setting objectives",
             "'Cut leakage to 15% of water supplied by 20X9' is a SMART objective",
             "Repairing reported leaks within 48 hours is an operational objective",
-            "The fall in leakage from 21% to 18% is a regulatory target being worked towards"
+            "Bryndale's strategic objectives should be set by its repair teams"
           ],
           cols: ["True", "False"],
-          answer: [1, 0, 0, 0],
-          why: "A mission is broad and must be turned into objectives before it can be measured. The leakage target names a figure and a date, so it is SMART. Repairing leaks quickly is day-to-day work. Leakage is one of the regulator's targets.",
+          answer: [1, 0, 0, 1],
+          why: "A mission is broad and must be turned into objectives before it can be measured. The leakage target names a figure and a date, so it is SMART. Repairing leaks quickly is day-to-day work. Strategic objectives are set by the board, not front-line teams.",
           rev: []
         }
       ],
