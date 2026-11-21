@@ -120,7 +120,7 @@
         "Balance = $16,700 - $15,650 = $1,050, a debit balance: cash at bank."
       ],
       why: "Opening cash plus receipts less payments gives the closing balance. Debits exceed credits, so the business has money in the bank.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -129,7 +129,7 @@
       answer: 2,
       wrong: { 0: "The size is right but the account is still overdrawn, a credit balance.", 1: "This treats the opening overdraft as cash at bank.", 3: "This puts the receipts on the credit side and the payments on the debit side." },
       why: "An overdraft is a credit balance: $3,000 + $4,100 payments = $7,100 credit, less $5,400 receipts = $1,700 credit. Bruton is still overdrawn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "match", marks: 2, diff: 1,
@@ -138,7 +138,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 1, 0, 1],
       why: "Money coming in (cash sales, a loan) is debited to bank; money going out (rent, drawings) is credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-04", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -147,7 +147,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped.", 2: "No money would leave the bank, and purchases would be wrongly reduced.", 3: "The purchase was recorded when the goods arrived; debiting purchases again would count it twice." },
       why: "Paying settles the debt, so payables are debited, and money leaves the bank, so bank is credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-05", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -156,7 +156,7 @@
       answer: 1,
       wrong: { 0: "A debit balance would be cash at bank, an asset; a credit balance is not.", 2: "A balance on the bank account is not income.", 3: "Bank balances are current items, and this one is owed, not owned." },
       why: "A credit balance on the bank account means the business has paid out more than it had: an overdraft, owed to the bank and repayable on demand, so a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -165,7 +165,7 @@
       answer: [0, 3],
       wrong: { 1: "Interest received is money in, a debit.", 2: "A customer's payment is money in, a debit.", 4: "A refund is money in, a debit." },
       why: "Bank charges and paying for a machine both take money out of the bank, so the bank is credited; the other side is the expense or the asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-07", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -178,7 +178,7 @@
         "Paid to suppliers is a payment, a credit."
       ],
       why: "Only money actually received is debited to the bank. Credit sales enter receivables, not the bank, until the customer pays.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -187,7 +187,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The cash book often doubles as the ledger account. A credit sale reaches the bank only when paid. A debit balance is cash at bank. Depreciation moves no money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -196,7 +196,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: money left the business.", 2: "A sole trader's withdrawals are drawings, not wages.", 3: "Money left the bank, so the bank must be credited; closing drawings to capital happens at the year end." },
       why: "Money taken by the owner is drawings, debited, and it leaves the bank, which is credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -205,7 +205,7 @@
       answer: 3,
       wrong: { 0: "The receipt was left out and a payment recorded instead, so the effect is doubled.", 1: "Crediting bank lowers the balance; it is too low, not too high.", 2: "The balance is too low, and by twice the receipt." },
       why: "The bank should have been debited $750 but was credited $750, so the balance is $1,500 too low. (The entry also fails to balance, so the trial balance will not agree.)",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-11", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -216,7 +216,7 @@
         "Opening = $2,300 - $15,600 + $17,100 = $3,800."
       ],
       why: "Working back from the closing balance: payments exceeded receipts by $1,500, so the opening balance was $1,500 higher than the closing one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-12", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -225,7 +225,7 @@
       answer: 1,
       wrong: { 0: "The sales were recorded when they were made; a receipt does not change sales.", 2: "Crediting sales again would count the sales twice.", 3: "Customers now owe less, so receivables fall: a credit, not a debit." },
       why: "A receipt from a customer is Dr Bank, Cr Receivables: the asset moves from receivables to cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-13", o: "d2a", type: "match", marks: 2, diff: 1,
@@ -234,7 +234,7 @@
       cols: ["Receivables", "Payables", "Capital", "Loan"],
       answer: [2, 3, 0, 1],
       why: "Owner's money is capital; a loan is a liability; a customer's payment reduces receivables; a supplier's refund of an overpayment restores the payables balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 3,
       wrong: { 0: "The size is right but the side is wrong: receipts and the opening balance exceed payments.", 1: "This puts the opening balance on the credit side.", 2: "This leaves out the computer; buying an asset still takes money from the bank." },
       why: "Debits $1,200 + $4,600 + $3,900 = $9,700; credits $6,300 + $1,100 + $2,000 = $9,400; balance $300 debit, cash at bank.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -253,7 +253,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped, and the interest has already been paid.", 2: "The interest was taken from the bank account, not added to a loan.", 3: "Morland pays this interest; it does not receive it." },
       why: "Interest on an overdraft is an expense of the business, debited, and the bank takes it from the account, so the bank is credited (the overdraft grows).",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2b: petty cash
@@ -264,7 +264,7 @@
       answer: 2,
       wrong: { 0: "They are business expenses, posted to expense accounts.", 1: "Petty cash spending and the float are both in the statements.", 3: "Each payment needs a voucher, ideally with a receipt." },
       why: "Small notes-and-coins payments are frequent. Keeping them in their own book, under one petty cashier, keeps the main cash book clear and makes the float easy to control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-02", o: "d2b", type: "num", marks: 2, diff: 1,
@@ -275,7 +275,7 @@
         "Top-up = imprest - cash remaining = $250 - $67 = $183."
       ],
       why: "Under an imprest system the float is restored by the amount spent, so it begins each period at $250.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -284,7 +284,7 @@
       answer: 0,
       wrong: { 1: "This restores only what the vouchers show; $7 is missing, so the float would stay $7 short.", 2: "This is the imprest less the vouchers, the cash that should be in the tin.", 3: "This is the cash missing, not the top-up." },
       why: "The top-up is the imprest less the cash actually there: $300 - $79 = $221. It covers the $214 of vouchers and the $7 that cannot be explained.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-04", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
         "Missing = $53.60 - $51.10 = $2.50."
       ],
       why: "Under an imprest system vouchers plus cash should equal the float. A shortfall shows cash spent without a voucher, or lost, and should be investigated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-05", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -304,7 +304,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: money moves from the bank into petty cash.", 1: "The expenses are posted from the petty cash book; this would count them twice.", 3: "The bank must be credited, as the money comes from it." },
       why: "The top-up moves cash from one asset to another: petty cash rises (debit) and the bank falls (credit).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-06", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 0, 1, 2],
       why: "The expenses are debited and petty cash, which paid them, is credited. The bank is touched only when the float is topped up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-07", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "An imprest is a fixed float restored by the amount spent, each payment on a voucher. Cash held is an asset, and the top-up is what was spent, not what is left.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-08", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: [0, 1],
       wrong: { 2: "Petty cash expenses and the float are included in the statements.", 3: "Receipts are still kept with each voucher.", 4: "Each voucher should be authorised." },
       why: "A separate petty cash book handles many small payments in one place and, under an imprest, gives one petty cashier responsibility for a known sum that can be checked at any time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-09", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -343,7 +343,7 @@
         "Expenses are debited with the net $120, sales tax with $24, and petty cash credited with $144."
       ],
       why: "A registered business reclaims input tax on petty cash purchases too. The tax is one sixth of the gross amount at 20%, not 20% of it ($28.80).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-10", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       answer: 3,
       wrong: { 0: "The expenses paid are in profit or loss; the cash still held is not.", 1: "Cash held belongs to the business; it is not owed.", 2: "Petty cash is an asset, not a reduction in the owner's interest." },
       why: "The float still held is cash owned by the business, so it is part of cash, a current asset, in the statement of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-11", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped.", 2: "The travel was paid from petty cash, not from the bank.", 3: "This is a top-up of the float, not the posting of an expense." },
       why: "The analysis column total is an expense paid out of petty cash: debit the expense, credit petty cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-12", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "This restores the old $200 float but does not raise it.", 1: "This is only the increase, leaving the float at $140.", 3: "This ignores the $40 already in the tin." },
       why: "The float must reach $300 and $40 is already held, so $260 is transferred: $160 to replace what was spent plus $100 to raise the imprest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-13", o: "d2b", type: "match", marks: 2, diff: 1,
@@ -379,7 +379,7 @@
       cols: ["Lists payments, analysed by type", "A fixed float restored each period", "Records one payment, signed for"],
       answer: [2, 0, 1],
       why: "The voucher evidences each payment; the petty cash book lists and analyses them; the imprest is the float the cashier starts each period with.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-14", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       answer: 1,
       wrong: { 0: "A larger float puts more cash at risk and checks nothing.", 2: "More frequent top-ups do not check the cashier's work.", 3: "Vouchers are the record of each authorised payment; dropping them weakens control." },
       why: "An independent count, matching cash plus vouchers to the imprest, checks the one person who now controls everything and reveals any missing cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-15", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
         "Cash = imprest - vouchers = $120.00 - $88.00 = $32.00."
       ],
       why: "Under an imprest system cash plus vouchers equals the float at all times, so the cash left is the float less what the vouchers show was spent.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

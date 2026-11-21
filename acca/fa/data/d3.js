@@ -235,7 +235,7 @@
         { h: "One link", t: "Closing inventory is **deducted** in cost of sales and **shown** as a current asset. A higher closing value means **lower cost of sales, higher gross profit and higher assets**, by the same amount." },
         { h: "Rising prices", t: "FIFO leaves the newest, dearer costs in inventory: **higher closing inventory and profit** than AVCO. Cost of sales under FIFO uses older, cheaper costs." },
         { h: "Falling prices", t: "The effect reverses: FIFO leaves the newest, **cheaper** costs in inventory, so FIFO gives **lower** closing inventory and profit than AVCO." },
-        { h: "Only timing", t: "Over the life of the business total profit is the same: cost is only moved between periods. This year's closing inventory is next year's opening inventory." },
+        { h: "Only timing", t: "Once all the inventory has been sold, total profit over the years is the same: cost is only moved between periods. This year's closing inventory is next year's opening inventory." },
         { h: "Cash is unchanged", t: "The method changes how cost is split between profit or loss and the asset. It does not change what was paid to suppliers, so **cash is the same**." },
         { h: "Consistency", t: "A method is applied **consistently** from year to year. It is changed only if the change gives more reliable and relevant information, never to raise profit." },
         { h: "Errors", t: "Closing inventory overstated: profit, current assets and equity overstated. Opening inventory overstated: cost of sales overstated, profit **understated**." }
@@ -294,7 +294,7 @@
         "$61,000 - $9,900 = $51,100."
       ],
       why: "Goods available for sale are opening inventory plus purchases. Those still held at the year end have not been sold, so their cost is deducted to leave the cost of goods sold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -303,7 +303,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: this is the entry that clears opening inventory into cost of sales.", 1: "Closing inventory is an asset to be recognised, so inventory is debited, and the purchases account is left as it is.", 2: "Purchases record what was bought in the year; closing inventory is taken out of cost of sales, not out of purchases." },
       why: "Closing inventory is an asset (debit inventory in the statement of financial position) and reduces the cost of goods sold (credit cost of sales in the statement of profit or loss).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-03", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -312,7 +312,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2, 2],
       why: "Opening inventory was sold or used during the year, so its cost moves into cost of sales: Dr Cost of sales, Cr Inventory. Purchases and payables are not touched.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-04", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: 0,
       wrong: { 1: "This includes carriage outwards, which is a distribution expense, not part of cost of sales.", 2: "This leaves out carriage inwards, which is a cost of buying the goods and belongs in cost of sales.", 3: "Opening and closing inventory are swapped: opening is added and closing deducted." },
       why: "$6,000 + $40,000 - $1,500 + $800 - $7,300 = $38,000. Carriage inwards is part of the cost of goods; carriage outwards is a selling and distribution expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-05", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -331,7 +331,7 @@
       answer: 1,
       wrong: { 0: "Inventory is held at cost (or NRV if lower), never at selling price.", 2: "The adjustment moves cost to the period of sale; it raises profit compared with expensing all purchases, rather than reducing it.", 3: "Cash paid is irrelevant: cost of sales follows the accruals concept, not cash flows." },
       why: "Under the accruals (matching) concept, the cost of goods is charged in the period they are sold. Unsold goods will earn revenue later, so their cost is carried forward as an asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-06", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
         "Gross profit = sales - cost of sales = $90,000 - $58,500 = $31,500."
       ],
       why: "Gross profit is revenue less cost of sales, and cost of sales is opening inventory plus purchases less closing inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-07", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
       answer: 2,
       wrong: { 0: "The overstated closing figure becomes next year's opening inventory, so next year is affected too.", 1: "The directions are reversed: too high a closing inventory lowers cost of sales and raises profit.", 3: "Next year the opening inventory is too high, which raises cost of sales and lowers profit." },
       why: "Overstated closing inventory cuts cost of sales, overstating profit by $2,000. It becomes next year's opening inventory, raising next year's cost of sales and understating that profit by $2,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-08", o: "d3a", type: "mr", marks: 2, diff: 1,
@@ -360,7 +360,7 @@
       answer: [1, 3],
       wrong: { 0: "Closing inventory is deducted: those goods have not been sold.", 2: "Carriage outwards is a distribution expense, outside cost of sales.", 4: "Goods returned to suppliers reduce purchases, so they are deducted." },
       why: "Cost of sales starts with opening inventory, adds purchases and carriage inwards (a cost of getting the goods), deducts purchase returns and finally deducts closing inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-09", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
         "Closing inventory = goods available - cost of sales = $82,000 - $74,800 = $7,200."
       ],
       why: "Goods available for sale are either sold (cost of sales) or still held (closing inventory), so closing inventory is the difference.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-10", o: "d3a", type: "match", marks: 2, diff: 1,
@@ -380,7 +380,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Closing inventory is a current asset and carries forward as next year's opening inventory. It is deducted in cost of sales. Before adjustments the trial balance shows opening inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-11", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -389,17 +389,17 @@
       answer: 1,
       wrong: { 0: "Purchases are not adjusted for closing inventory, and inventory is debited, not credited.", 2: "This is reversed: it is the entry that clears opening inventory.", 3: "No new liability arises: the goods were already bought and recorded." },
       why: "The unsold goods become an asset (debit inventory) and their cost is taken out of this year's expense (credit cost of sales).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-12", o: "d3a", type: "mc", marks: 2, diff: 2,
-      stem: "Felbrigg Toys uses a period-end system. Its inventory account for the year is shown below. Which describes the balance carried down at 31 December?",
+      stem: "Felbrigg Toys uses a period-end system. Its inventory account for the year is shown below. What is the balance on the account at 31 December, before it is carried down?",
       table: { caption: "Inventory account", head: ["Debit", "$", "Credit", "$"], rows: [["1 Jan: Balance b/d", "6,200", "31 Dec: Cost of sales", "6,200"], ["31 Dec: Cost of sales", "7,100", "", ""]] },
       options: ["$900 debit", "$7,100 credit", "$13,300 debit", "$7,100 debit"],
       answer: 3,
       wrong: { 0: "This nets closing against opening inventory; opening inventory has already been cleared to cost of sales.", 1: "Inventory is an asset: debits ($13,300) exceed credits ($6,200), so the balance is a debit.", 2: "This ignores the credit that removed opening inventory." },
       why: "Debits $13,300 less credits $6,200 leave $7,100: the closing inventory, a debit balance and current asset that opens next year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-13", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -408,7 +408,7 @@
       answer: 3,
       wrong: { 0: "This ignores the goods taken; they were not sold, so they must come out of purchases.", 1: "The goods taken have been added instead of deducted.", 2: "Opening and closing inventory are swapped." },
       why: "Goods taken by the owner are drawings (Dr Drawings, Cr Purchases at cost). Cost of sales = $3,000 + ($25,000 - $600) - $4,200 = $23,200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-14", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: closing inventory is deducted within cost of sales and shown as an asset, never as income.", 2: "Statement 2 is false: inventory is not income.", 3: "Statement 1 is true: closing inventory is deducted in cost of sales." },
       why: "Closing inventory is credited to cost of sales, reducing it, and debited to inventory as a current asset. It is not revenue or other income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-15", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -426,7 +426,7 @@
       answer: 2,
       wrong: { 0: "Carriage inwards is a cost of getting purchases to the business and belongs in cost of sales.", 1: "Opening inventory is added in cost of sales.", 3: "Purchases of goods for resale are the main element of cost of sales." },
       why: "Carriage outwards is the cost of delivering goods to customers, a distribution expense shown below gross profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d3b: lower of cost and NRV; costs included
     {
@@ -439,7 +439,7 @@
         "100 x $35 = $3,500."
       ],
       why: "IAS 2 values inventory at the lower of cost and NRV. NRV is the selling price less costs to complete (the repair) and costs to sell (the commission).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: 0,
       wrong: { 1: "This compares cost and NRV in total ($4,100 against $4,200) instead of item by item, hiding the loss on mirrors.", 2: "This uses NRV for every line, valuing rugs and lamps above cost.", 3: "This takes the higher of cost and NRV for each line." },
       why: "Item by item: rugs $1,200 (cost), mirrors $1,600 (NRV), lamps $900 (cost); total $3,700.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-03", o: "d3b", type: "mr", marks: 2, diff: 1,
@@ -458,7 +458,7 @@
       answer: [1, 3],
       wrong: { 0: "Storage after production is complete does not bring goods to their present condition; it is expensed.", 2: "Selling costs are deducted in arriving at NRV, never added to cost.", 4: "Administration overheads not related to production are expensed." },
       why: "Cost of purchase includes the price, import duties and transport and handling to bring goods to their present location and condition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-04", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       cols: ["Include", "Exclude"],
       answer: [0, 0, 1, 1],
       why: "Costs of conversion (direct labour and production overheads at normal capacity) are included. Abnormal wastage and selling or delivery costs are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-05", o: "d3b", type: "num", marks: 2, diff: 3,
@@ -480,7 +480,7 @@
         "Recoverable sales tax ($1,080) is reclaimed, and storage of goods ready for sale ($180) is expensed."
       ],
       why: "Cost of purchase is the price less trade discount plus duties and transport to bring goods to their present location. Recoverable taxes and later storage are excluded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-06", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "This ignores the repair cost: NRV is $1,900 - $300 = $1,600, not $1,900.", 1: "This writes the line off completely, but it still has an NRV of $1,600.", 2: "This deducts the line's NRV ($1,600) instead of its write-down ($900)." },
       why: "NRV = $1,900 - $300 = $1,600, below cost of $2,500, so the line is written down by $900. Inventory = $18,000 - $900 = $17,100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-07", o: "d3b", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 1,
       wrong: { 0: "Going concern explains using cost rather than break-up values, not the cap at NRV.", 2: "Consistency requires the same method each year; it does not set the cap.", 3: "Materiality decides what is significant enough to report, not how inventory is measured." },
       why: "Prudence: assets are not overstated, so an expected loss on inventory is recognised as soon as NRV falls below cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-08", o: "d3b", type: "mc", marks: 2, diff: 1,
@@ -507,7 +507,7 @@
       answer: 1,
       wrong: { 0: "Deducting cost would give the profit on the item, not its NRV.", 2: "Replacement cost is a different measure, not used by IAS 2 for NRV.", 3: "No profit margin is deducted: NRV is what the business will receive net of costs still to be paid." },
       why: "NRV is what the item will bring in: the expected selling price less any costs to finish it and the costs of selling it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-09", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Selling costs reduce NRV and are never part of cost. Inventory is never carried above cost. Non-production administration is expensed, and recoverable sales tax is reclaimed, so it is not a cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-10", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -525,7 +525,7 @@
       answer: 0,
       wrong: { 1: "This includes selling costs, which are never part of cost.", 2: "This leaves out production overheads, which are costs of conversion.", 3: "This includes the administration share, which is not a production cost." },
       why: "Cost = $12 + $8 + $5 = $25 a vase, below NRV of $37 ($40 - $3). 200 x $25 = $5,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-11", o: "d3b", type: "num", marks: 2, diff: 3,
@@ -539,7 +539,7 @@
         "Total: $2,000 + $1,850 + $1,040 = $4,890."
       ],
       why: "Each line is measured at the lower of its cost and its NRV (selling price less selling costs), and the results are added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-12", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: inventory is never carried above cost.", 1: "Statement 2 is false: IAS 2 compares item by item, or by groups of similar items.", 2: "Both statements are false." },
       why: "IAS 2 measures each item (or group of similar items) at the lower of cost and NRV, so inventory is never written up above cost and losses are not netted against gains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-13", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
       answer: 1,
       wrong: { 0: "This is NRV; it is above cost, and inventory is held at the lower of the two.", 2: "This is NRV without the agent's commission, and it is still above cost.", 3: "This is the selling price; inventory is never valued at selling price." },
       why: "NRV = $4,200 - $500 - $420 = $3,280, which is more than cost of $3,000, so the batch stays at cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-14", o: "d3b", type: "mc", marks: 2, diff: 1,
@@ -566,7 +566,7 @@
       answer: 3,
       wrong: { 0: "Import duties are a cost of purchase and are included.", 1: "Fixed production overheads absorbed at normal capacity are a cost of conversion.", 2: "Transport to bring materials to the factory is a cost of purchase." },
       why: "Costs incurred after goods are finished and before sale, such as storage, do not bring the goods to their present location and condition, so they are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-15", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -575,7 +575,7 @@
       answer: 0,
       wrong: { 1: "The write-down reduces the inventory asset as well as profit.", 2: "The write-down is an expense, so profit falls too.", 3: "A lower closing inventory raises cost of sales, so profit falls." },
       why: "The write-down lowers closing inventory, so cost of sales rises by $700 and profit falls by $700; the inventory asset falls by the same amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d3c: continuous records and period-end counts
     {
@@ -585,7 +585,7 @@
       cols: ["Continuous records", "Period-end count"],
       answer: [0, 1, 0, 1],
       why: "Continuous records update inventory and cost of sales for every movement. A period-end system counts goods once and finds cost of sales by difference, so losses disappear into it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-02", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -594,7 +594,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: the inventory asset falls when goods leave.", 1: "Continuous records do not use a purchases account; the goods leave the inventory account.", 3: "Inventory is held at cost, so the goods leave at $500, not at their selling price." },
       why: "Under continuous records each sale also moves the goods' cost out of inventory into cost of sales: Dr Cost of sales, Cr Inventory, at cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-03", o: "d3c", type: "num", marks: 2, diff: 3,
@@ -606,7 +606,7 @@
         "Goods received after the year end were not held at 31 December: $52,000 - $1,500 = $50,500."
       ],
       why: "A count after the year end is rolled back: goods sold since then are added back at cost, and goods received since then are taken out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-04", o: "d3c", type: "mc", marks: 2, diff: 1,
@@ -615,7 +615,7 @@
       answer: 1,
       wrong: { 0: "Continuous records already build up cost of sales sale by sale.", 2: "Under continuous records every receipt is recorded when it happens.", 3: "IAS 2 sets measurement rules; it does not ban any record-keeping system." },
       why: "Records show what should be held; only a physical count shows what is held. Differences reveal theft, damage and errors, and the records are corrected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-05", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -624,7 +624,7 @@
       answer: 0,
       wrong: { 1: "This deducts the sales at selling price ($3,000) instead of at cost.", 2: "This treats 25% as a mark-up on cost ($3,000 / 1.25 = $2,400) instead of a margin on selling price.", 3: "The adjustments run the wrong way: for a count before the year end, receipts are added and sales deducted." },
       why: "Cost of sales = $3,000 x 75% = $2,250. Rolling forward to the year end: $30,000 + $2,400 - $2,250 = $30,150.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-06", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       answer: [1, 3],
       wrong: { 0: "Counts are still needed to check the records against what is held.", 2: "Recording every movement costs more, not less.", 4: "That is a feature of the period-end system; continuous records build cost of sales up sale by sale." },
       why: "Continuous records give the balance on hand at any time, useful for ordering and control, and comparing them with counts exposes theft, damage and errors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-07", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A periodic system debits purchases; it is the periodic inventory account that changes only at the year end. A later count adds back goods sold since. Without records to compare, losses stay hidden in cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-08", o: "d3c", type: "mc", marks: 2, diff: 1,
@@ -651,7 +651,7 @@
       answer: 2,
       wrong: { 0: "Debiting inventory is the continuous-records entry; in a periodic system the inventory account is adjusted only at the year end.", 1: "Cost of sales is built from opening inventory, purchases and closing inventory at the year end.", 3: "Trade payables are credited, as the business owes the supplier." },
       why: "In a period-end system the entry is Dr Purchases, Cr Trade payables; inventory is adjusted only once the count is valued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-09", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: the inventory asset must fall.", 1: "Inventory is held at cost, so the 35 missing tubes are written off at $8, not at the $11 selling price.", 2: "A continuous system does not use a purchases account for goods held." },
       why: "35 tubes x $8 = $280 are missing. The inventory asset is reduced (credit) and the loss is charged to cost of sales (debit).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-10", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: records must be checked against what is actually held.", 1: "Statement 1 is also true: continuous records debit inventory, not purchases.", 3: "Both statements are true." },
       why: "Continuous records post receipts to inventory and issues to cost of sales; counts (at the year end or rolling through the year) confirm the records.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-11", o: "d3c", type: "mc", marks: 2, diff: 1,
@@ -678,7 +678,7 @@
       answer: 0,
       wrong: { 1: "The cost formula sets values, not how often quantities are known.", 2: "Moving the count date still gives a figure only once a year.", 3: "A purchases day book lists credit invoices received; it does not track goods sold." },
       why: "Continuous (perpetual) records update quantities with every receipt and sale, so balances on hand can be read at any time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-12", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -687,7 +687,7 @@
       answer: 1,
       wrong: { 0: "The directions are reversed: goods received after the year end were not held then, and goods sold after it were.", 2: "Inventory is valued at cost, so sales must be reduced to cost first.", 3: "Goods received after the year end were not held at the year end and must be taken out." },
       why: "At the year end the business held the goods it later sold, but not the goods it later received. Sales are converted to cost before adding them back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-13", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
       answer: 2,
       wrong: { 0: "Closing inventory is only recorded once the count is valued, after the trial balance is drawn up.", 1: "Purchases have their own account in a period-end system.", 3: "Cost of sales is calculated later from opening inventory, purchases and closing inventory." },
       why: "In a periodic system the inventory account is not touched during the year, so before adjustments it still holds last year's closing (this year's opening) inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-14", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: 2,
       wrong: { 0: "Continuous records do give the balance on hand at any time.", 1: "Each issue is costed and recorded as it happens.", 3: "Receipts go straight to the inventory account." },
       why: "Finding cost of sales by difference after a count is the period-end method; continuous records build cost of sales up with every issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-15", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Under continuous records goods received go straight into the inventory asset (debit), and the amount owed to the supplier is a payable (credit). Cost of sales changes only when goods are sold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d3d: FIFO, periodic and continuous weighted average
     {
@@ -729,7 +729,7 @@
         "Closing inventory = 150 x $13 = $1,950."
       ],
       why: "Under FIFO the earliest units are issued first, so closing inventory consists of the most recent purchases at their cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-02", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: 3,
       wrong: { 0: "This is the FIFO value: the 200 units left at the latest costs.", 1: "This is the continuous weighted average, recalculated after each purchase.", 2: "This averages the purchases only, leaving out opening inventory." },
       why: "Total cost $1,800 + $3,060 + $1,800 = $6,660 for 400 units: $16.65 a unit. 200 units left x $16.65 = $3,330.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-03", o: "d3d", type: "num", marks: 2, diff: 3,
@@ -753,7 +753,7 @@
         "28 Jul: 100 x $34.50 = $3,450 issued, leaving 200 units worth $6,900."
       ],
       why: "Continuous AVCO works out a new average after each receipt and costs each issue at the average on that date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-04", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -763,7 +763,7 @@
       answer: 0,
       wrong: { 1: "This uses the periodic weighted average ($8.00 a unit) for the 600 units sold.", 2: "This is the continuous weighted average cost of sales.", 3: "This is the FIFO value of closing inventory, not cost of sales." },
       why: "15 Apr: 200 at $9 + 200 at $8 = $3,400. 29 Apr: 100 at $8 + 100 at $7.50 = $1,550. Cost of sales = $4,950 (total cost $7,200 less closing $2,250).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-05", o: "d3d", type: "mc", marks: 2, diff: 1,
@@ -772,7 +772,7 @@
       answer: 1,
       wrong: { 0: "That is LIFO, which IAS 2 does not permit.", 2: "That describes the periodic weighted average method.", 3: "That is specific identification, for items not ordinarily interchangeable." },
       why: "First in, first out: issues come from the oldest batches, so closing inventory is valued at the most recent costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-06", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -781,7 +781,7 @@
       answer: [0, 2],
       wrong: { 1: "Issues leave at the current average and do not change it; only receipts do.", 3: "One average per period is the periodic method.", 4: "Valuing at the latest prices is closer to FIFO." },
       why: "Continuous AVCO keeps a running average: each receipt changes it, and each issue is taken out at the average then in force.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-07", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
       cols: ["FIFO", "Periodic weighted average", "Continuous weighted average", "Specific identification"],
       answer: [0, 1, 2, 3],
       why: "FIFO leaves the newest costs in inventory; periodic AVCO uses one period average; continuous AVCO updates after each receipt; items that are not interchangeable use their own cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-08", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
       answer: 1,
       wrong: { 0: "Recalculating after each purchase is the continuous method.", 2: "Opening inventory must be included in the average.", 3: "Sales never change the average cost." },
       why: "Periodic AVCO divides the total cost of opening inventory and all the period's purchases by the total units, giving one average for every unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-09", o: "d3d", type: "num", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
         "Average: $9,740 / 300 = $32.4667, or $32.47 to two decimal places."
       ],
       why: "The periodic average weights each cost by its units and includes opening inventory. Sales are ignored in the calculation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-10", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
       answer: 2,
       wrong: { 0: "This is the FIFO cost: 500 at $2.00 and 100 at $2.40.", 1: "This uses the period average including the 18 October purchase, which had not happened yet.", 3: "This uses the latest purchase price of $2.40." },
       why: "After 3 October: ($1,000 + $1,200) / 1,000 = $2.20 a bag. The 600 bags sold are costed at $2.20: $1,320.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-11", o: "d3d", type: "mc", marks: 2, diff: 1,
@@ -830,7 +830,7 @@
       answer: 2,
       wrong: { 0: "FIFO is allowed by IAS 2.", 1: "Weighted average cost is allowed by IAS 2.", 3: "A continuous weighted average is one way of applying the allowed weighted average formula." },
       why: "IAS 2 permits FIFO and weighted average cost for interchangeable items; LIFO is not allowed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-12", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -839,7 +839,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: LIFO is not allowed, and statement 2 is true.", 2: "Statement 1 is false: IAS 2 does not permit LIFO.", 3: "Statement 2 is true: FIFO issues the oldest goods first." },
       why: "IAS 2 permits FIFO and weighted average only. Under FIFO the oldest goods are issued first, so those left are valued at the latest costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-13", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -848,7 +848,7 @@
       answer: 2,
       wrong: { 0: "This is the periodic weighted average: 500 x $6.9333.", 1: "This values the 500 sacks at the opening cost of $8, as if the newest goods were sold first.", 3: "This values the 500 sacks at $7, the price of the first purchase, not the latest cost of $6." },
       why: "The 1,000 sacks sold come from the oldest batches (400 at $8, 600 at $7), so the 500 left are the last batch at $6: $3,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-14", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -858,7 +858,7 @@
       answer: 3,
       wrong: { 0: "This is the periodic weighted average: 350 x $3.50.", 1: "This is FIFO: 350 units from the last batch at $3.60.", 2: "This values the 350 units at $3.40, the average before the 24 November purchase, which should have updated it." },
       why: "9 Nov: $1,700 / 500 = $3.40; the 17 Nov issue leaves 100 units worth $340. 24 Nov: $2,140 / 600 = $3.5667; the 30 Nov issue leaves 350 units worth $1,248.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-15", o: "d3d", type: "num", marks: 2, diff: 3,
@@ -871,7 +871,7 @@
         "Check: total cost $1,000 + $3,600 + $2,500 = $7,100, less closing 100 at $25 = $2,500, gives $4,600."
       ],
       why: "FIFO issues the oldest rolls first. Cost of sales is also goods available for sale less closing inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d3e: effect of the method on profit and assets
     {
@@ -881,7 +881,7 @@
       answer: 3,
       wrong: { 0: "This is the result when prices are falling.", 1: "Higher closing inventory lowers cost of sales, so profit rises, not falls.", 2: "With rising prices FIFO leaves the newer, dearer goods in inventory." },
       why: "FIFO values closing inventory at the latest, higher costs and charges older, cheaper costs to cost of sales, so inventory and profit are both higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-02", o: "d3e", type: "num", marks: 2, diff: 3,
@@ -895,7 +895,7 @@
         "Sales and goods available are the same, so the profit gap equals the closing inventory gap: $4,640 - $4,400 = $240."
       ],
       why: "Revenue and total cost are identical under both methods; only the split between cost of sales and closing inventory differs, so profit differs by the difference in closing inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-03", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -904,25 +904,25 @@
       answer: 0,
       wrong: { 1: "Higher closing inventory reduces cost of sales, so profit is overstated, not understated.", 2: "Inventory is a current asset, so overstating it overstates current assets.", 3: "Closing inventory is deducted in cost of sales, so profit is affected." },
       why: "Too high a closing inventory lowers cost of sales by $3,000, overstating profit by $3,000, and the inventory asset is overstated by the same amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-04", o: "d3e", type: "match", marks: 2, diff: 2,
-      stem: "Prices rose during Moreton Paper's year. Which is higher under FIFO than under weighted average cost, or the same under both?",
+      stem: "Prices rose during Moreton Paper's year. For each item, which method gives the higher figure, or is it the same under both?",
       rows: ["Gross profit for the year", "Inventory in the statement of financial position", "Cash at bank", "Cost of sales for the year"],
       cols: ["Higher under FIFO", "Higher under AVCO", "Same under both"],
       answer: [0, 0, 2, 1],
       why: "With rising prices FIFO leaves newer, dearer costs in inventory, so cost of sales is lower (AVCO's is higher) and profit higher. The cash paid to suppliers is the same either way.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-05", o: "d3e", type: "mc", marks: 2, diff: 2,
       stem: "The cost of the components Northam Robotics buys fell throughout the year. Which method gives the higher gross profit?",
       options: ["FIFO, because it charges the newest, cheapest costs to cost of sales", "AVCO, because FIFO leaves the cheapest goods in inventory", "FIFO, because it always values inventory at the highest prices", "Neither: profit is the same under every method"],
       answer: 1,
-      wrong: { 0: "FIFO charges the oldest costs to cost of sales, not the newest.", 2: "FIFO values inventory at the latest prices, which are the lowest when prices fall.", 3: "Profit for a period differs; only the total over the business's life is the same." },
+      wrong: { 0: "FIFO charges the oldest costs to cost of sales, not the newest.", 2: "FIFO values inventory at the latest prices, which are the lowest when prices fall.", 3: "Profit for a period differs; only the total once all inventory is sold is the same." },
       why: "With falling prices FIFO leaves the latest, cheaper costs in closing inventory and charges older, dearer costs to cost of sales, so AVCO gives the higher profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-06", o: "d3e", type: "num", marks: 2, diff: 3,
@@ -934,7 +934,7 @@
         "Corrected profit = $42,000 - $700 + $900 = $42,200."
       ],
       why: "Each change in closing inventory changes profit by the same amount: a write-down lowers it and omitted goods raise it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-07", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -943,16 +943,16 @@
       answer: 0,
       wrong: { 1: "Opening inventory is added in cost of sales; too low a figure lowers cost of sales and raises profit.", 2: "Opening inventory feeds cost of sales, so this year's profit is affected.", 3: "Only opening inventory is wrong, so the error counts once." },
       why: "Understated opening inventory understates cost of sales by $1,200, so this year's profit is overstated by $1,200 (last year's was understated by the same amount).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-08", o: "d3e", type: "match", marks: 2, diff: 2,
       stem: "Are these statements about the choice of inventory valuation method true or false?",
-      rows: ["Over the whole life of a business, total profit is the same under FIFO and AVCO", "A business may switch method each year to report the higher profit", "The method chosen changes the cash the business pays to suppliers", "A higher closing inventory gives a higher gross profit"],
+      rows: ["Once all inventory has been sold, total profit over the years is the same under FIFO and AVCO", "A business may switch method each year to report the higher profit", "The method chosen changes the cash the business pays to suppliers", "With all other figures unchanged, a higher closing inventory gives a higher gross profit"],
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
-      why: "The method only moves cost between periods. Consistency forbids switching to raise profit. Cash paid is unaffected. Closing inventory is deducted in cost of sales, so a higher figure raises profit.",
-      rev: []
+      why: "The method only moves cost between periods, so once all goods are sold the totals agree. Consistency forbids switching to raise profit. Cash paid is unaffected. Closing inventory is deducted in cost of sales, so a higher figure raises profit.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-09", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -961,7 +961,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: higher inventory means higher net assets.", 1: "Statement 1 is also true: FIFO charges older, cheaper costs to cost of sales.", 3: "Both statements are true while prices rise." },
       why: "With rising prices FIFO charges older, cheaper costs to cost of sales and leaves newer, dearer costs in inventory, raising both profit and net assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-10", o: "d3e", type: "mc", marks: 2, diff: 1,
@@ -970,7 +970,7 @@
       answer: 2,
       wrong: { 0: "FIFO leaves the newest, dearer goods in inventory, so inventory is higher.", 1: "A higher closing inventory lowers cost of sales, so profit is higher, not lower.", 3: "This is the result when prices are falling." },
       why: "FIFO values closing inventory at the latest (higher) prices, so cost of sales is lower and gross profit higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-11", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -979,7 +979,7 @@
       answer: 1,
       wrong: { 0: "Going concern assumes the business will continue; it says nothing about changing methods.", 2: "Accruals matches income and costs to periods; it does not stop a change of method.", 3: "Business entity separates the owner from the business; it is not the issue here." },
       why: "Consistency requires the same methods from year to year so results are comparable. A change is made only to give more reliable and relevant information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-12", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -989,7 +989,7 @@
       answer: 0,
       wrong: { 1: "This uses FIFO cost of sales ($8,600).", 2: "This uses the periodic weighted average cost of sales ($9,067).", 3: "This deducts purchases ($11,600) from sales and ignores inventory." },
       why: "5th: $8,600 / 400 = $21.50; 250 sold cost $5,375. 21st: ($3,225 + $5,000) / 350 = $23.50; 150 sold cost $3,525. Cost of sales $8,900; gross profit $16,000 - $8,900 = $7,100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-13", o: "d3e", type: "mr", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
       answer: [1, 3],
       wrong: { 0: "Closing inventory is deducted in cost of sales, so cost of sales is understated.", 2: "Next year's opening inventory is too high, so next year's profit is understated.", 4: "Inventory valuation does not affect cash." },
       why: "An overstated closing inventory understates cost of sales, overstating gross profit, and overstates the inventory included in current assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-14", o: "d3e", type: "mc", marks: 2, diff: 1,
@@ -1007,7 +1007,7 @@
       answer: 3,
       wrong: { 0: "Cost of sales depends on which costs are treated as sold.", 1: "Closing inventory depends on which costs are treated as left.", 2: "Gross profit changes with cost of sales." },
       why: "The method decides how the cost of goods is split between cost of sales and inventory. The amount actually paid to suppliers is the same.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-15", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
       answer: 0,
       wrong: { 1: "Higher profit flows into retained earnings, so equity rises too.", 2: "Higher inventory is a higher asset, so net assets rise.", 3: "Higher inventory raises net assets; it cannot lower them." },
       why: "Higher closing inventory raises current assets (net assets) by $1,500 and lowers cost of sales, raising profit and so retained earnings by $1,500; the statement still balances.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
