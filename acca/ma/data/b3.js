@@ -637,7 +637,7 @@
       answer: 3,
       wrong: { 0: "Discrete data is counted; serving time is measured and can take any value in a range.", 1: "Serving times are amounts, not ordered categories.", 2: "Serving times are amounts, not labels." },
       why: "Time is found by measuring and can take any value within a range, so serving times are continuous numerical data.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // b3c: mean, median and mode
     {
@@ -762,7 +762,7 @@
       answer: { value: 44.6, dp: 1, unit: "years" },
       steps: ["Midpoints: 25, 35, 50, 65 (the 40 to under 60 class has midpoint 50).", "Σfx = 8 x 25 + 12 x 35 + 20 x 50 + 8 x 65 = 200 + 420 + 1,000 + 520 = 2,140.", "Σf = 8 + 12 + 20 + 8 = 48.", "Mean = 2,140 / 48 = 44.58, or 44.6 years."],
       why: "Each class midpoint is halfway between its limits, whatever the class width; then x̄ = Σfx / Σf.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 2, diff: 1,
