@@ -19,7 +19,7 @@
         kind: "compare", title: "The face and the notes",
         cols: ["Face of the statements", "Notes"],
         rows: [
-          { h: "Shows", cols: null, cells: ["Totals, one per line item", "Detail, policies and explanations"] },
+          { h: "Shows", cells: ["Totals, one per line item", "Detail, policies and explanations"] },
           { h: "Property, plant and equipment", cells: ["One carrying amount", "Classes, movements, depreciation methods"] },
           { h: "Inventory", cells: ["One figure", "Classes, cost formula, write-downs"] },
           { h: "Contingent liability", cells: ["Not shown", "Described, with its estimated effect"] },
