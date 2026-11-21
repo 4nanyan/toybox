@@ -17,7 +17,7 @@ const PAPER = process.argv[2] || 'bt', W = Number(process.argv[3] || 320), H = N
   const picks = await page.evaluate(() => { const P = window.Acca && document.body.dataset.paper; return P; });
   await page.goto(U + 'study/?mode=mixed&areas=a'); await page.waitForTimeout(300);
   const outs = await page.evaluate(() => { const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'] || {}; const out = [];
-    Object.keys(D).forEach(p => { const os = Object.keys(D[p].lessons || {}); if (os.length) out.push([p, os[os.length - 1]]); }); return out.slice(0, 8); });
+    Object.keys(D).forEach(p => { const os = Object.keys(D[p].lessons || {}); if (os.length) out.push([p, os[os.length - 1]]); }); return out; });
   for (const [p, last] of outs) {
     await page.goto(U + `study/?set=${p}`); await page.waitForSelector('.po-hero'); await check('overview ' + p);
     // an outcome outside the syllabus (off) keeps its lesson but has no row: take the part's last shown outcome

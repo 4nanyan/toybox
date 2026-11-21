@@ -846,7 +846,7 @@
       answer: [0, 1],
       wrong: { 2: "Slower working raises the hours worked: an adverse efficiency variance.", 3: "An overtime premium raises the rate paid: an adverse rate variance.", 4: "Hard-to-work material slows the hours worked, so it shows in efficiency." },
       why: "Idle time is paid time in which no work can be done, such as waiting for a repair or for material. Slow working during productive hours belongs in efficiency.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "match", marks: 2, diff: 3,

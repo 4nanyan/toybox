@@ -628,7 +628,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "A table takes 5 hours to a chair's 2, so it absorbs 2.5 times as much. A rate per unit ignores time taken. More budgeted hours spread the same overhead thinner. Marginal costing treats fixed overhead as a period cost.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-2", type: "num", marks: 2, diff: 2,
@@ -684,10 +684,10 @@
             4: "The fixed overhead rate itself is built from budgeted fixed overhead."
           },
           why: "Standard costs give a ready value for inventory and a yardstick against which actual costs are compared, so managers can act on significant variances.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
