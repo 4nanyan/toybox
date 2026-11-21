@@ -121,7 +121,7 @@
       answer: 0,
       wrong: { 1: "Filing with a registrar comes after authorisation and is not the IAS 10 cut-off.", 2: "Shareholders may approve the statements later, but the window closes when they are authorised for issue.", 3: "When the audit starts has no bearing on the IAS 10 window." },
       why: "IAS 10 defines events after the reporting period as those between the end of the reporting period and the date the financial statements are authorised for issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-02", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -130,7 +130,7 @@
       answer: 1,
       wrong: { 0: "This is the reporting date, where the window opens, not where it closes.", 2: "Shareholders' approval comes after authorisation; IAS 10 uses the board's date.", 3: "Filing comes after authorisation and does not extend the window." },
       why: "The window closes on the date the statements are authorised for issue: 18 March 20X7, even though shareholders approve them later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-03", o: "g4a", type: "mr", marks: 2, diff: 1,
@@ -145,7 +145,7 @@
       answer: [1, 3],
       wrong: { 0: "Favourable events, such as a debt recovered, count as well.", 2: "The window closes at authorisation, which usually comes before the meeting.", 4: "Non-adjusting events do not change the amounts; material ones are disclosed." },
       why: "IAS 10 covers favourable and unfavourable events between the reporting date and the date the statements are authorised for issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-04", o: "g4a", type: "match", marks: 2, diff: 2,
@@ -159,7 +159,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The window covers good and bad events up to authorisation, even after a profit announcement. Events after authorisation fall outside it. The date of authorisation is disclosed so users know where the window ended.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-05", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -168,7 +168,7 @@
       answer: 0,
       wrong: { 1: "A non-adjusting event shows conditions that arose after the reporting date.", 2: "A contingent liability is a possible obligation, a term from IAS 37, not a kind of event.", 3: "A prior period error relates to statements already issued for earlier periods." },
       why: "IAS 10 calls events that give evidence of conditions at the reporting date adjusting events, because the figures are adjusted for them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-06", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -182,7 +182,7 @@
       answer: 3,
       wrong: { 0: "Evidence of a condition at the year end makes an event adjusting.", 1: "A condition already present in the year, found later, is adjusting.", 2: "Events after authorisation fall outside IAS 10 altogether." },
       why: "A non-adjusting event is one that indicates conditions that arose after the reporting period, so the year-end figures are not changed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-07", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the window ends when the board authorises the statements, even if shareholders approve them later.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: IAS 10 requires the date and who gave the authorisation." },
       why: "IAS 10 requires disclosure of the date of authorisation and who gave it. The window ends at the board's authorisation, not at a later approval by shareholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-08", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -205,7 +205,7 @@
       answer: 2,
       wrong: { 0: "The warehouse was intact at the year end, and the fire is after authorisation anyway.", 1: "A note is needed only for events up to authorisation; this fire came after it.", 3: "A fire loss is not a possible obligation, and the event is outside the window." },
       why: "The window closed when the board authorised the statements on 12 June. A fire on 20 June falls outside IAS 10, so the authorised statements are not changed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-09", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -219,7 +219,7 @@
       answer: 2,
       wrong: { 0: "14 January falls between the year end and authorisation, so it is in the window.", 1: "2 March is before authorisation on 10 March, so it is in the window.", 3: "8 February is inside the window, even though it does not change the figures." },
       why: "Only events between 31 December 20X5 and 10 March 20X6 are events after the reporting period. The flood on 20 March came after authorisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-10", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: 1,
       wrong: { 0: "Dividend payment dates are set when dividends are declared, not by authorisation.", 2: "Year-end balances are translated at the reporting date rate, not the authorisation date.", 3: "Tax due dates are set by tax law, not by authorisation of the statements." },
       why: "The statements reflect nothing after authorisation, so users need that date to know how far the information on later events goes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-11", o: "g4a", type: "match", marks: 2, diff: 2,
@@ -242,7 +242,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "Only events from 1 October to 5 December 20X8 are in the window. 28 September is in the year itself, recorded in the normal way; 10 December is after authorisation, so outside IAS 10 even though it is before the meeting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-12", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -256,7 +256,7 @@
       answer: 3,
       wrong: { 0: "The two are swapped: adjusting events relate to conditions already present at the year end.", 1: "The test looks at the reporting date, not the start of the year.", 2: "The test is the reporting date; authorisation only closes the window." },
       why: "IAS 10 sorts events by when the condition existed: at the reporting date (adjusting) or only after it (non-adjusting).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-13", o: "g4a", type: "mr", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: [1, 3],
       wrong: { 0: "15 December is within the year, so it is recorded in the normal way.", 2: "10 April is after authorisation, so it falls outside IAS 10.", 4: "30 December is within the year, so it is an ordinary transaction." },
       why: "Events after the reporting period fall between 31 December 20X4 and 3 April 20X5. The order and the settlement both fall in that window.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-14", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -285,7 +285,7 @@
       answer: 0,
       wrong: { 1: "Non-adjusting events do not change the figures.", 2: "Adjusting events change the figures, and material non-adjusting events are disclosed.", 3: "Only material non-adjusting events need a note." },
       why: "IAS 10 splits events into adjusting events, which change the amounts recognised, and non-adjusting events, which are disclosed in a note if material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-15", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -299,7 +299,7 @@
       answer: 2,
       wrong: { 0: "This is true: the note gives the nature and estimated effect.", 1: "This is true: adjusting events change the figures.", 3: "This is true: an adjusting event can be favourable, such as a debt later paid in full." },
       why: "The IAS 10 window ends when the statements are authorised for issue, usually by the board, not at the shareholders' meeting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g4b: adjusting and non-adjusting events and how each is reported
     {
@@ -314,7 +314,7 @@
       cols: ["Adjusting", "Non-adjusting"],
       answer: [0, 1, 0, 1],
       why: "The insolvency and the sale below cost give evidence of year-end conditions (a bad debt, a lower net realisable value), so they adjust. The fire and the share issue arose after the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-02", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       answer: 1,
       wrong: { 0: "The fall reflects market conditions after the year end, so it is non-adjusting.", 2: "The closure plan was made after the year end, so it is non-adjusting.", 3: "A dividend declared after the year end is not a year-end liability; it is disclosed." },
       why: "The accident happened before the year end, so the obligation existed then. The court ruling gives evidence of its amount, so the provision is adjusted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-03", o: "g4b", type: "mr", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: [0, 2],
       wrong: { 1: "The fraud shows the year-end figures were wrong, so it is adjusting.", 3: "Settling the cost of an asset bought before the year end is adjusting.", 4: "The sale gives evidence of net realisable value at the year end, so it is adjusting." },
       why: "A business acquisition and an exchange rate movement after the year end reflect conditions that arose later, so they are non-adjusting and disclosed if material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-04", o: "g4b", type: "num", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
         "Revised profit: $214,600 - $3,100 - $4,250 = $207,250."
       ],
       why: "The inventory sale and the customer's failure give evidence of year-end conditions, so they adjust profit. The flood arose after the year end and is non-adjusting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-05", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the commission: net realisable value is $6,800 - $340 = $6,460, not $6,800.", 1: "This also deducts the dividend, which is not a year-end liability and is never an expense.", 2: "This ignores the sale, which gives evidence of a lower net realisable value at the year end." },
       why: "Commission is 5% x $6,800 = $340, so net realisable value is $6,460 and the write-down $7,500 - $6,460 = $1,040. Profit: $96,000 - $1,040 = $94,960. The dividend is only disclosed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-06", o: "g4b", type: "mc", marks: 2, diff: 1,
@@ -380,7 +380,7 @@
       answer: 1,
       wrong: { 0: "There was no obligation to pay at the year end, so no liability exists then.", 2: "Dividends are distributions of profit, never an expense.", 3: "IAS 10 requires a dividend declared after the reporting period to be disclosed." },
       why: "Under IAS 10 a dividend declared after the reporting period is not a liability at the reporting date. It is disclosed in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-07", o: "g4b", type: "mc", marks: 2, diff: 3,
@@ -394,7 +394,7 @@
       answer: 3,
       wrong: { 0: "IAS 10 does not allow the going concern basis once management has no realistic alternative to ceasing to trade.", 1: "The whole basis of preparation changes, not just a few assets.", 2: "IAS 10 makes this an exception: the decision affects the statements even though it came later." },
       why: "IAS 10 says statements are not prepared on a going concern basis if, after the reporting period, management decides to liquidate or cease trading, or has no realistic alternative.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-08", o: "g4b", type: "mc", marks: 2, diff: 1,
@@ -408,7 +408,7 @@
       answer: 2,
       wrong: { 0: "Names and dates alone do not tell users what the event means for the entity.", 1: "Non-adjusting events never change the figures.", 3: "An estimate of the effect is required, or a statement that one cannot be made." },
       why: "IAS 10 requires the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-09", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: market values after the year end reflect later conditions.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: an error shows the year-end figures were wrong." },
       why: "A later fall in market value is non-adjusting, as the value at the year end was different. An error found after the year end shows the statements are wrong, so it is adjusting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-10", o: "g4b", type: "match", marks: 2, diff: 3,
@@ -431,7 +431,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Fixing a bonus owed at the year end and agreeing the proceeds of an asset sold before the year end both give evidence about year-end conditions. The restructuring and the claim arise from events after the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-11", o: "g4b", type: "num", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
         "Reduction: $9,600 - $2,400 = $7,200."
       ],
       why: "The customer's failure confirms the year-end debt was not fully recoverable, so receivables are reduced to the $2,400 expected and $7,200 is written off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-12", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       answer: 0,
       wrong: { 1: "There was no obligation at the year end; a loss of an asset is not a liability.", 2: "The kiln was in working order at 31 October, so its year-end amount stands.", 3: "The event is material and inside the window, so it must be disclosed." },
       why: "The fire created a new condition after the year end, so it is non-adjusting. Being material, its nature and estimated effect of $60,000 are disclosed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-13", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "The damage existed at the year end, so the inventory is written down.", 1: "The breach before the year end created the obligation; the settlement fixes its amount.", 3: "The insolvency existed at the year end, so the receivable is written off." },
       why: "Investment prices after the year end reflect market conditions that arose later, so the fall is non-adjusting, disclosed if material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-14", o: "g4b", type: "mc", marks: 2, diff: 1,
@@ -480,7 +480,7 @@
       answer: 3,
       wrong: { 0: "This deducts the commission from cost; inventory is at the lower of cost and net realisable value.", 1: "Cost is higher than net realisable value, so cost cannot be used.", 2: "This leaves out the commission, a cost of selling." },
       why: "The sale is an adjusting event giving evidence of net realisable value: $11,200 - $500 = $10,700. This is below cost, so inventory is shown at $10,700.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-15", o: "g4b", type: "match", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       cols: ["Adjust the figures", "Note only", "Neither"],
       answer: [1, 0, 2, 1],
       why: "The insolvency confirms a year-end bad debt, so the figures change. The fire and the closure plan arose later and are material, so a note is given. An immaterial non-adjusting event needs neither.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

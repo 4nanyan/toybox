@@ -123,7 +123,7 @@
         "Deduct capital introduced (the legacy): $34,150 - $8,000 = $26,150."
       ],
       why: "Closing net assets = opening net assets + capital introduced + profit - drawings. Goods taken for own use are drawings too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-02", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -132,7 +132,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the capital introduced of $3,000.", 2: "This adds the increase in net assets to profit, the wrong way round.", 3: "This deducts the capital introduced as if it were taken out." },
       why: "$40,000 + $3,000 + $22,500 - drawings = $45,700, so drawings = $65,500 - $45,700 = $19,800.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-03", o: "g6a", type: "num", marks: 2, diff: 2,
@@ -145,7 +145,7 @@
         "Credit sales = $145,600 - $14,800 = $130,800."
       ],
       why: "Credit sales are the balancing figure in the receivables control account; receipts, write-offs, contras and the closing balance all go on the credit side.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-04", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -154,7 +154,7 @@
       answer: 3,
       wrong: { 0: "These are credit sales only; the cash sales are left out.", 1: "The opening and closing receivables are swapped.", 2: "This takes receipts from customers as credit sales, ignoring the change in receivables." },
       why: "Credit sales: $9,950 + $71,300 - $8,200 = $73,050. Total sales: $73,050 + $15,600 = $88,650.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-05", o: "g6a", type: "num", marks: 2, diff: 2,
@@ -167,7 +167,7 @@
         "Credit purchases = $100,500 - $11,400 = $89,100."
       ],
       why: "Credit purchases are the balancing figure in the payables control account; payments, returns, discounts received and the closing balance are on the debit side.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-06", o: "g6a", type: "mc", marks: 2, diff: 3,
@@ -177,7 +177,7 @@
       answer: 0,
       wrong: { 1: "The opening and closing inventories are swapped.", 2: "This uses the cash paid as purchases, ignoring the rise in payables.", 3: "The opening and closing payables are swapped, giving purchases of $50,900." },
       why: "Purchases: $5,600 + $52,400 - $4,100 = $53,900. Cost of sales: $6,300 + $53,900 - $7,850 = $52,350.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-07", o: "g6a", type: "num", marks: 2, diff: 1,
@@ -189,7 +189,7 @@
         "Add the closing accrual, used this year but not yet paid: $3,940 + $560 = $4,500."
       ],
       why: "Expense = cash paid - opening accrual + closing accrual: the charge matches the electricity used in the year, not the cash paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-08", o: "g6a", type: "match", marks: 2, diff: 2,
@@ -203,7 +203,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Net assets equal capital, and change by capital introduced, profit and drawings. Drawings reduce net assets, so they are added back; capital introduced raises them without profit, so it is deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-09", o: "g6a", type: "mr", marks: 2, diff: 1,
@@ -218,7 +218,7 @@
       answer: [1, 3],
       wrong: { 0: "Cash sales create no receivable, so they never enter the account.", 2: "The opening balance is a debit balance brought down.", 4: "Credit sales increase receivables, a debit entry." },
       why: "Receipts and irrecoverable debts reduce the amount customers owe, so they are credits; the opening balance and credit sales are debits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-10", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: cash sales create no receivable.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: goods taken are drawings, at cost." },
       why: "The receivables control account holds credit sales only. Goods taken by the owner reduce the business's assets for personal use, so they are drawings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-11", o: "g6a", type: "num", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
         "Capital = net assets = $20,600 - $8,100 = $12,500."
       ],
       why: "By the accounting equation, assets = capital + liabilities, so capital equals net assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-12", o: "g6a", type: "mc", marks: 2, diff: 1,
@@ -254,7 +254,7 @@
       answer: 3,
       wrong: { 0: "The two are swapped: capital introduced raises net assets and drawings lower them.", 1: "Net assets are already assets less liabilities; they are not added again.", 2: "Drawings lower net assets, and liabilities are already in net assets." },
       why: "Closing net assets = opening net assets + capital introduced + profit - drawings, so the increase is profit + capital introduced - drawings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-13", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       answer: 2,
       wrong: { 0: "The opening and closing prepayments are swapped.", 1: "This is the cash paid, ignoring both prepayments.", 3: "This adds both prepayments instead of adding the opening and deducting the closing." },
       why: "Expense = cash paid + opening prepayment - closing prepayment = $5,280 + $1,320 - $1,440 = $5,160.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-14", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 3,
       wrong: { 0: "This is true: purchases on credit increase payables, a credit.", 1: "This is true: payments reduce payables, a debit.", 2: "This is true: returns are debited, reducing the balance." },
       why: "Cash purchases are paid at once and create no payable, so they never enter the payables control account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6a-15", o: "g6a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "The side is wrong: credits exceed debits, so the account owes suppliers.", 2: "This treats the purchase returns as a credit instead of a debit.", 3: "This leaves out the purchase returns." },
       why: "Credits: $6,200 + $38,750 = $44,950. Debits: $41,300 + $900 = $42,200. The balance is $44,950 - $42,200 = $2,750 credit, the amount owed to suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g6b: cash and bank summaries, margins and mark-ups
     {
@@ -299,7 +299,7 @@
         "Cost of sales: $145,600 x 0.65 = $94,640."
       ],
       why: "A gross profit margin is profit as a percentage of sales, so cost of sales is sales x (1 - margin).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-02", o: "g6b", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 2,
       wrong: { 0: "This assumes a mark-up and a margin are the same; they use different bases.", 1: "This is cost as a percentage of sales (100 / 160), not profit.", 3: "This takes 100% less the mark-up, which has no meaning here." },
       why: "With cost of 100, profit is 60 and sales 160. Margin = 60 / 160 = 37.5%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-03", o: "g6b", type: "num", marks: 2, diff: 3,
@@ -321,7 +321,7 @@
         "Destroyed: $22,700 - $3,450 = $19,250."
       ],
       why: "A mark-up is on cost, so cost of sales = sales / (1 + mark-up). Expected closing inventory less what survived is the loss, at cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-04", o: "g6b", type: "mc", marks: 2, diff: 3,
@@ -331,7 +331,7 @@
       answer: 3,
       wrong: { 0: "This treats 30% as a mark-up on cost ($60,000 / 1.3).", 1: "This is the expected inventory, before deducting what was left.", 2: "This takes cost of sales as 30% of sales instead of 70%." },
       why: "Cost of sales: $60,000 x 0.70 = $42,000. Expected inventory: $9,000 + $40,500 - $42,000 = $7,500. Stolen: $7,500 - $2,100 = $5,400.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-05", o: "g6b", type: "num", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
         "Drawings = $96,750 - $83,050 - closing float $400 = $13,300."
       ],
       why: "Opening float + takings = payments from the till + bankings + drawings + closing float; drawings are the balancing figure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-06", o: "g6b", type: "mc", marks: 2, diff: 2,
@@ -353,7 +353,7 @@
       answer: 0,
       wrong: { 1: "This ignores the fall in the float.", 2: "The opening and closing floats are swapped.", 3: "This leaves out the drawings taken from the till." },
       why: "Takings = bankings + wages + drawings + closing float - opening float = $54,200 + $6,300 + $7,800 + $200 - $300 = $68,200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-07", o: "g6b", type: "num", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
         "Bankings = $78,390."
       ],
       why: "A bank summary balances: opening balance plus receipts less payments equals the closing balance, so the missing receipts are the balancing figure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-08", o: "g6b", type: "match", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       cols: ["20%", "25%", "33.3%", "50%"],
       answer: [0, 2, 3, 1],
       why: "Margin = mark-up / (100 + mark-up): 25 / 125 = 20%; 50 / 150 = 33.3%; 100 / 200 = 50%; 33.3 / 133.3 = 25%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-09", o: "g6b", type: "mc", marks: 2, diff: 1,
@@ -384,7 +384,7 @@
       answer: 1,
       wrong: { 0: "This adds the margin to the selling price; cost is less than the price.", 2: "This treats 20% as a mark-up on cost (100 / 120).", 3: "20% of the selling price is the gross profit, not the cost." },
       why: "A margin is profit over sales: with sales of 100, profit is 20 and cost 80, so cost is 80% of the selling price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-10", o: "g6b", type: "match", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The same profit over the larger sales base gives a lower margin. Selling price = cost x (1 + mark-up), not margin. Cash kept in a bigger float is not banked or drawn. A 20% mark-up is profit of 20% of cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-11", o: "g6b", type: "num", marks: 2, diff: 2,
@@ -409,7 +409,7 @@
         "Sales: $73,200 x 1.25 = $91,500."
       ],
       why: "A mark-up is on cost, so sales = cost of sales x (1 + mark-up).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-12", o: "g6b", type: "mc", marks: 2, diff: 3,
@@ -418,7 +418,7 @@
       answer: 3,
       wrong: { 0: "This ignores the opening and closing floats.", 1: "The opening and closing floats are swapped.", 2: "This leaves out the wages paid from the till." },
       why: "Cash to account for: $400 + $42,800 = $43,200. Explained: $3,900 + $37,450 + $350 = $41,700. Missing: $43,200 - $41,700 = $1,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-13", o: "g6b", type: "mc", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: cost of sales = sales x (1 - 0.40).", 1: "Statement 1 is also true: 50 / 150 = one third.", 3: "Both statements are true." },
       why: "With cost of 100 and a 50% mark-up, profit is 50 on sales of 150, a margin of one third. With a 40% margin, cost is the other 60% of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-14", o: "g6b", type: "mc", marks: 2, diff: 1,
@@ -441,7 +441,7 @@
       answer: 0,
       wrong: { 1: "Wages paid from the till are cash going out.", 2: "Takings are the main cash coming into the till.", 3: "Cash drawings from the till are cash going out." },
       why: "A till summary records only notes and coins. Bank transfers pass through the bank account, so they belong in the bank summary.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g6b-15", o: "g6b", type: "mr", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: [1, 3],
       wrong: { 0: "25% is profit over sales, the margin; the mark-up is over cost.", 2: "Cost of sales is $50,000 - $12,500 = $37,500.", 4: "33.3% is profit over cost, the mark-up." },
       why: "Margin = $12,500 / $50,000 = 25%. Cost of sales = $37,500, so mark-up = $12,500 / $37,500 = 33.3%.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

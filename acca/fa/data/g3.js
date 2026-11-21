@@ -10,10 +10,10 @@
         { h: "Basis and policies", t: "Notes state that the statements **comply with IFRS Accounting Standards**, the **basis of preparation** and the **significant accounting policies**, such as cost or revaluation, depreciation methods and the inventory cost formula." },
         { h: "Totals broken down", t: "The face shows **one figure per line**. Notes show what lies behind it: property, plant and equipment by class and movement, inventory by type, provisions by class." },
         { h: "Items not on the face", t: "Some matters are **not recognised** but users need them: **contingent liabilities**, material **non-adjusting events** after the reporting period, commitments. Notes are their only place." },
-        { h: "Judgements explained", t: "Notes explain the **judgements** and **estimates** made in applying policies, such as useful lives or the outcome of a claim, so users can see the uncertainty." },
+        { h: "Judgements explained", t: "Notes disclose the significant **judgements** made in applying accounting policies and the main **sources of estimation uncertainty**, such as assumptions about useful lives or the outcome of a claim." },
         { h: "Helping users", t: "Notes make the statements **understandable** and **comparable** between years and entities, and help them **represent faithfully** what happened." },
         { h: "Material items only", t: "A disclosure a standard lists need not be given if the information is **not material**; too much detail can hide what matters." },
-        { h: "No cure for wrong figures", t: "An **inappropriate accounting treatment is not put right by disclosing it**. Notes are presented in a set order and **cross-referenced** from the face." }
+        { h: "No cure for wrong figures", t: "An **inappropriate accounting treatment is not put right by disclosing it**. Notes run in order: **compliance statement, policies, line-item detail, other disclosures**, each **cross-referenced** from the face." }
       ],
       visual: {
         kind: "compare", title: "The face and the notes",
@@ -127,7 +127,7 @@
       answer: 0,
       wrong: { 1: "The notes are added to the primary statements; they replace none of them.", 2: "A wrong treatment is not put right by disclosing it; the figures must be corrected.", 3: "Omitted transactions are recorded in the ledger and the figures, not added in a note." },
       why: "Notes give information behind the line items on the face, such as the classes and movements of property, plant and equipment, so users can understand the totals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-02", o: "g3a", type: "mr", marks: 2, diff: 1,
@@ -142,7 +142,7 @@
       answer: [1, 3],
       wrong: { 0: "The chair's statement is published alongside, but is not part of the statements.", 2: "The auditor's report gives an opinion on the statements; it is not part of them.", 4: "A five-year summary is extra information, not required by IAS 1." },
       why: "IAS 1 lists the primary statements (including the statement of changes in equity) and the notes, with the accounting policies, as the complete set.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-03", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -156,7 +156,7 @@
       answer: 2,
       wrong: { 0: "A contingent liability is not recognised, so it has no line on the face.", 1: "Nothing is charged to profit or loss for an item that is not recognised.", 3: "Changes in equity show owners' items, not possible obligations." },
       why: "Contingent liabilities are not recognised, so the notes are the only place users can learn of them, unless the outflow is remote.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-04", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -165,7 +165,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: IAS 1 says an inappropriate policy is not rectified by disclosure.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: an explicit statement of compliance is required." },
       why: "IAS 1 requires an explicit statement of compliance with IFRS Accounting Standards, and says inappropriate policies are not rectified by disclosure or explanatory notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-05", o: "g3a", type: "match", marks: 2, diff: 2,
@@ -179,7 +179,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Notes are part of a complete set and aid comparability. IAS 1 allows a listed disclosure to be left out if the information is not material, and notes are needed every year, not only after errors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-06", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -193,7 +193,7 @@
       answer: 3,
       wrong: { 0: "Customer names are commercial details, not accounting policies.", 1: "Future plans are not accounting policies and do not belong in the statements.", 2: "Monthly wages are a breakdown of a cost, not a policy, and are not required." },
       why: "Accounting policies are the bases used in preparing the statements, such as the inventory cost formula (FIFO or weighted average) and depreciation methods.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-07", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -207,7 +207,7 @@
       answer: 3,
       wrong: { 0: "Changes in equity show owners' items; depreciation by class is not there.", 1: "The auditor's report gives an opinion, not figures by asset class.", 2: "The face shows one carrying amount for all classes together." },
       why: "The property, plant and equipment note gives each class's cost, accumulated depreciation and movements, including the charge for the year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-08", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -221,7 +221,7 @@
       answer: 0,
       wrong: { 1: "The statement of compliance comes first, and line-item detail before other disclosures.", 2: "Users need the compliance statement and policies before the detail they explain.", 3: "Other disclosures, such as contingent liabilities, come last." },
       why: "IAS 1's usual order: the statement of compliance, the significant accounting policies, supporting detail for line items in the order they appear, then other disclosures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-09", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
       answer: 2,
       wrong: { 0: "Explaining policies is a main purpose of the notes.", 1: "Items that are not recognised can only be disclosed in the notes.", 3: "Breaking down totals is a main purpose of the notes." },
       why: "Notes add to the face; they do not replace it. IAS 1 requires material line items to be presented on the face, and a note does not excuse leaving them off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-10", o: "g3a", type: "match", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       cols: ["Face of the statements", "Notes only"],
       answer: [0, 1, 1, 0],
       why: "Inventory and revenue are line items on the face. The cost formula is an accounting policy, and a possible claim is a contingent liability: both appear only in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-11", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       answer: 1,
       wrong: { 0: "IAS 1 says a specific disclosure need not be given if the information is not material.", 2: "Materiality is the entity's judgement under IAS 1; no written agreement is needed.", 3: "Immaterial items do not need to be shown anywhere." },
       why: "Under IAS 1 an entity need not give a specific disclosure required by a standard if the information is not material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-12", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -277,7 +277,7 @@
       answer: 3,
       wrong: { 0: "No total is analysed here; the note says how items are measured.", 1: "Buildings and land are recognised assets.", 2: "Nothing here happened after the year end." },
       why: "Measurement bases (revaluation or cost) and depreciation policies are accounting policies, which the notes must state so users understand the figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-13", o: "g3a", type: "mr", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
       answer: [1, 4],
       wrong: { 0: "Total current liabilities is shown on the face.", 2: "Total equity is shown on the face.", 3: "Total non-current assets is shown on the face." },
       why: "The face shows totals and carrying amounts. Cost and accumulated depreciation by class, and the methods used, are given in the property, plant and equipment note.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-14", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -306,16 +306,16 @@
       answer: 2,
       wrong: { 0: "Notes explain the face; they must agree with it.", 1: "Notes are part of the same set of statements and are issued with them.", 3: "Any entity preparing statements under IFRS Accounting Standards gives notes." },
       why: "IAS 1 requires each item on the face of the statements to be cross-referenced to any related information in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-15", o: "g3a", type: "mc", marks: 2, diff: 2,
-      stem: "The notes explain the ________ made in applying accounting policies, such as how the useful lives of assets were set.\nWhich words correctly complete this sentence?",
-      options: ["errors and omissions", "budgets and forecasts", "dividends and drawings", "judgements and estimates"],
+      stem: "IAS 1 requires the notes to disclose the significant ________ management has made in applying accounting policies, and the main sources of estimation uncertainty, such as the assumptions behind useful lives.\nWhich word correctly completes this sentence?",
+      options: ["errors", "budgets", "dividends", "judgements"],
       answer: 3,
-      wrong: { 0: "Errors are corrected, not explained as part of applying policies.", 1: "Budgets are internal plans and are not disclosed.", 2: "Dividends are owners' items, not judgements in applying policies." },
-      why: "IAS 1 requires disclosure of significant judgements and of the main sources of estimation uncertainty, so users can see how far figures depend on them.",
-      rev: []
+      wrong: { 0: "Prior period errors are corrected under IAS 8; they are not choices made in applying policies.", 1: "Budgets are internal plans and are not disclosed in the statements.", 2: "Dividends are distributions to owners, not choices made in applying policies." },
+      why: "IAS 1 requires disclosure of the significant judgements made in applying accounting policies and of the main sources of estimation uncertainty, so users can see how far the figures depend on them.",
+      rev: ["fact"]
     },
     // g3b: drafting the notes on non-current assets, provisions, events after the reporting period and inventories
     {
@@ -329,7 +329,7 @@
         "Carrying amount c/f: $198,000 - $74,800 = $123,200."
       ],
       why: "The note reconciles cost and accumulated depreciation separately; a disposal removes both its cost and its accumulated depreciation. The carrying amount is cost less accumulated depreciation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-02", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 1,
       wrong: { 0: "This adds the disposal's depreciation instead of removing it.", 2: "This leaves out the disposal: its depreciation leaves the account with the vehicle.", 3: "This deducts the charge for the year instead of adding it." },
       why: "Accumulated depreciation c/f = b/f + charge - disposals: $54,000 + $12,600 - $8,100 = $58,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-03", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
         "Additions = $81,500."
       ],
       why: "The cost column of the note reconciles from start to end; additions are the missing figure once the disposal at cost is added back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-04", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
         "Less unused amounts reversed $4,200 = $39,000."
       ],
       why: "IAS 37's reconciliation runs from the opening balance, adds new provisions, and deducts amounts used and unused amounts reversed, each on its own line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-05", o: "g3b", type: "mc", marks: 2, diff: 3,
@@ -371,7 +371,7 @@
       answer: 0,
       wrong: { 1: "This adds the amount used instead of deducting it.", 2: "This leaves out the $9,500 used in the year.", 3: "This is only the change in the balance, ignoring the movements." },
       why: "$25,000 + $20,000 - $9,500 - reversal = $31,000, so the reversal is $35,500 - $31,000 = $4,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-06", o: "g3b", type: "mr", marks: 2, diff: 1,
@@ -386,7 +386,7 @@
       answer: [2, 4],
       wrong: { 0: "Values of individual assets are not required; the cost model needs no market values at all.", 1: "Suppliers' names are not required.", 3: "Insured values are not required by IAS 16." },
       why: "IAS 16 requires, for each class, the measurement basis, the depreciation methods, useful lives or rates, and a reconciliation of the carrying amount from the start to the end of the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-07", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       answer: 0,
       wrong: { 1: "The valuer's name and fee are not required.", 2: "Insured values are not required.", 3: "Future values are not part of the statements." },
       why: "IAS 16 requires, for revalued assets, the date of the revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-08", o: "g3b", type: "match", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
       cols: ["Property, plant and equipment", "Provisions", "Events after the reporting period", "Inventories"],
       answer: [1, 2, 3, 0],
       why: "Amounts used are part of the provisions reconciliation (IAS 37); the authorisation date is an IAS 10 disclosure; the cost formula is an IAS 2 policy; useful lives or rates are an IAS 16 disclosure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-09", o: "g3b", type: "match", marks: 2, diff: 3,
@@ -428,7 +428,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "IAS 37 needs no disclosure of remote contingent liabilities and shows used and reversed amounts separately. Contingent assets are disclosed only when an inflow is probable, and comparatives are not required for the reconciliation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-10", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
         "Carrying amount: $122,450 - $1,300 = $121,150."
       ],
       why: "Inventory is measured at the lower of cost and net realisable value, item by item. The note shows the total carrying amount and the amount for each class, here finished goods at $60,100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-11", o: "g3b", type: "mr", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: [1, 3],
       wrong: { 0: "Adjusting events are dealt with by changing the figures, not by a list.", 2: "The auditors' names belong to their report, not to the IAS 10 note.", 4: "Events after authorisation are outside IAS 10." },
       why: "IAS 10 requires the date of authorisation (and who gave it) and, for each material non-adjusting event, its nature and an estimate of its financial effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-12", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -470,7 +470,7 @@
       answer: 3,
       wrong: { 0: "Material events must be disclosed; the lack of an estimate does not remove the note.", 1: "A nil figure would mislead users into thinking there is no effect.", 2: "A non-adjusting event never creates a provision at the year end." },
       why: "IAS 10 requires the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-13", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a probable, reliably measurable outflow is recognised as a provision.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: IAS 37 requires a description and, where practicable, an estimate." },
       why: "IAS 37: contingent liabilities are disclosed with a description and estimated effect unless remote. A probable outflow that can be reliably estimated is a provision, recognised in the figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-14", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
       answer: 2,
       wrong: { 0: "IAS 2 requires the amount recognised as an expense.", 1: "IAS 2 requires the carrying amount pledged as security.", 3: "IAS 2 requires write-downs to be disclosed." },
       why: "IAS 2 requires policies and cost formula, carrying amounts by class, the amount expensed, write-downs and reversals, and inventory pledged as security; selling prices are not required.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-15", o: "g3b", type: "num", marks: 2, diff: 3,
@@ -505,7 +505,7 @@
         "Depreciation = $355,500 - $309,700 = $45,800."
       ],
       why: "The carrying amount moves only by additions, disposals at carrying amount and the depreciation charge here, so the charge is the missing figure.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
