@@ -10,7 +10,7 @@
         { h: "Accruals", t: "Income and expenses are recorded in the period the **transaction or event happens**, not when cash moves. Unpaid costs used are **accrued**; amounts paid in advance are **prepaid**." },
         { h: "Accruals in numbers", t: "Expense for the year = cash paid **less** the opening accrual (last year's cost) **plus** the closing accrual. A prepayment works the other way: only the part used this year is an expense." },
         { h: "Materiality", t: "Information is **material** if leaving it out, misstating it or obscuring it could reasonably be expected to influence users' decisions. It depends on **size and nature**, so there is no single fixed percentage." },
-        { h: "Using materiality", t: "Standards need not be applied to **immaterial** items: a $15 stapler is expensed, not depreciated. Small items may be **aggregated**; a material item is shown separately. Material errors must be corrected." },
+        { h: "Using materiality", t: "A policy a standard sets out need not be applied where its effect is **immaterial**: a $15 stapler is expensed, not depreciated. Small items may be **aggregated**; a material item is shown separately. Material errors must be corrected." },
         { h: "Offsetting", t: "Assets and liabilities, and income and expenses, are **not netted** against each other unless a standard requires or permits it. Showing receivables **net of an allowance** is not offsetting." },
         { h: "Consistency", t: "Use the **same policies** and presentation from one period to the next. Change a policy only if a standard requires it or the change gives **reliable and more relevant** information." }
       ],
@@ -68,7 +68,7 @@
         { h: "Business entity", t: "For accounting, the **business is separate from its owner**, even a sole trader's business that is not separate in law. The owner's private spending paid by the business is **drawings**." },
         { h: "Historical cost", t: "Items are recorded at the **amount paid** when acquired; non-current assets then at cost less depreciation. Objective and **verifiable**, but can be **out of date** when prices change." },
         { h: "Current value", t: "Measures that reflect conditions at the reporting date: **fair value** (the price in an orderly sale between market participants), **value in use** and **current cost**. An example is revaluing property." },
-        { h: "Substance over form", t: "Record the **economic reality** of a transaction, not just its legal form. A 'sale' that must be bought back at a higher price is really a **loan**; goods bought on hire purchase are an asset before legal title passes." }
+        { h: "Substance over form", t: "Record **economic reality**, not legal form. A 'sale' bought back at a higher price is a **loan**. Hire purchase goods are an asset before title passes; goods are sold on delivery though the seller keeps title until paid." }
       ],
       visual: {
         kind: "compare", title: "Measuring an asset",
@@ -89,15 +89,15 @@
         { t: "Substance over form", d: "Accounting for a transaction according to its economic reality rather than its legal form." }
       ],
       example: {
-        scenario: "Lorne Ltd has a year ended 30 June 20X7. On 1 July 20X4 it bought a machine for $60,000, depreciated straight line over ten years with no residual value. At 30 June 20X7 a valuer says the machine could be sold for $45,000.",
+        scenario: "Lorne Ltd has a year ended 30 June 20X7. On 1 July 20X3 it bought a machine for $80,000, depreciated straight line over eight years with no residual value. At 30 June 20X7 a valuer says the machine could be sold for $47,000.",
         steps: [
-          "Annual depreciation = $60,000 ÷ 10 = $6,000.",
-          "Three years have passed (20X5, 20X6, 20X7): accumulated depreciation = 3 x $6,000 = $18,000.",
-          "Historical cost carrying amount = $60,000 - $18,000 = $42,000.",
-          "The $45,000 is a current value (fair value), used only if the company revalues the asset.",
-          "Under the cost model the machine stays at $42,000."
+          "Annual depreciation = $80,000 ÷ 8 = $10,000.",
+          "Four years have passed (20X4, 20X5, 20X6, 20X7): accumulated depreciation = 4 x $10,000 = $40,000.",
+          "Historical cost carrying amount = $80,000 - $40,000 = $40,000.",
+          "The $47,000 is a current value (fair value), used only if the company revalues the asset.",
+          "Under the cost model the machine stays at $40,000."
         ],
-        answer: "At historical cost the machine is carried at $42,000; $45,000 is its fair value, which the cost model ignores."
+        answer: "At historical cost the machine is carried at $40,000; $47,000 is its fair value, which the cost model ignores."
       },
       traps: [
         { wrong: "Prudence means keeping profits as low as possible.", right: "Prudence is caution, not bias; deliberate understatement breaks neutrality." },
@@ -135,7 +135,7 @@
         "Electricity expense for 20X5: $3,750."
       ],
       why: "Under the accruals concept the expense is the electricity used in the year: cash paid, less the amount that related to last year, plus the amount used but not yet paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -144,7 +144,7 @@
       answer: 2,
       wrong: { 0: "This is the cash paid; nine months of it relate to 20X6.", 1: "This is the prepayment for 20X6, not the expense for 20X5.", 3: "This is one month's rent; October to December is three months." },
       why: "Three months (October to December) fall in 20X5: $9,000 x 3/12 = $2,250. The remaining $6,750 is a prepayment, a current asset at 31 December 20X5.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-03", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       answer: 1,
       wrong: { 0: "A loss-making business can still be a going concern.", 2: "Going concern is about continuing to trade, not paying all debts at once.", 3: "A change of owners does not end a going concern." },
       why: "Going concern assumes the entity will carry on trading for the foreseeable future, with no intention or need to liquidate or cut back its operations sharply.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-04", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -172,7 +172,7 @@
       answer: 3,
       wrong: { 0: "Once closure is decided before approval, the going concern basis is no longer appropriate.", 1: "Cost less depreciation assumes the assets will be used in a continuing business.", 2: "The basis itself changes, so the figures change too." },
       why: "If the business is not a going concern, it cannot use its assets over their useful lives, so they are measured at the amounts they are expected to realise and the basis used is disclosed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-05", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -181,7 +181,7 @@
       answer: 2,
       wrong: { 0: "An item can be material whether it raises or lowers profit.", 1: "Materiality is judged by its effect on users, not on what the auditor notices.", 3: "No fixed percentage defines materiality." },
       why: "Materiality is about decisions: information is material if omitting, misstating or obscuring it could reasonably be expected to influence the decisions of the primary users.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-06", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -189,13 +189,13 @@
       rows: [
         "An item can be material because of its nature even if small",
         "Materiality is the same fixed percentage for every company",
-        "Standards need not be applied to immaterial items",
+        "Immaterial items of a similar nature may be shown together as one line",
         "A material error may be left uncorrected if the directors prefer"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Materiality depends on size and nature in each entity's circumstances. Standards apply to material items only, and material errors must be corrected.",
-      rev: []
+      why: "Materiality depends on size and nature in each entity's circumstances. Immaterial items may be aggregated with others, but material errors must be corrected.",
+      rev: ["fact"]
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -209,13 +209,13 @@
       answer: 1,
       wrong: { 0: "Netting the two is offsetting, which is not allowed here.", 2: "The net figure is wrong in both amount and side, and offsetting is not allowed.", 3: "Payables are a liability; adding them to receivables makes no sense." },
       why: "Assets and liabilities are not offset unless a standard requires or permits it. Showing both gross amounts lets users see what is owed to and by the company.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
       stem: "When may a company change one of its accounting policies?",
       options: [
-        "If a standard requires it or it gives more relevant information",
+        "If a standard requires it or it gives reliable, more relevant information",
         "Whenever the change increases reported profit",
         "Whenever a new finance director is appointed",
         "Only once every five years, at a review of all policies"
@@ -223,7 +223,7 @@
       answer: 0,
       wrong: { 1: "Changing policy to raise profit breaks consistency and neutrality.", 2: "A new director is not a reason to change policy.", 3: "There is no fixed timetable for policy changes." },
       why: "Consistency requires policies to stay the same from period to period; a change is allowed only if a standard requires it or it results in reliable and more relevant information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests doubt over the company continuing.", 1: "The issue is changing methods, not the size of items.", 2: "No items are being netted against each other." },
       why: "Consistency requires the same policies from period to period so results can be compared; switching methods to suit the profit destroys comparability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -241,7 +241,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 describes cash accounting; statement 2 is the accruals concept.", 2: "Statement 1 is wrong: under accruals revenue is recognised when earned, not when cash arrives.", 3: "Statement 2 is right." },
       why: "Under the accruals concept income and expenses are recorded in the period the transactions occur, whatever the timing of cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-11", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -250,7 +250,7 @@
       answer: 3,
       wrong: { 0: "This is the cash received, ignoring both timing adjustments.", 1: "This swaps the adjustments: adding last year's $1,200 and deducting this year's $2,100.", 2: "This adds last year's $1,200 instead of deducting it." },
       why: "Income earned in the year = $11,500 received - $1,200 earned last year + $2,100 earned but not received = $12,400. The $2,100 is accrued income, a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-12", o: "b1a", type: "mr", marks: 2, diff: 2,
@@ -265,7 +265,7 @@
       answer: [1, 3],
       wrong: { 0: "Waiting for cash is cash accounting, not accruals.", 2: "Cover for a later period should be a prepayment.", 4: "A credit purchase is recorded when the goods are received, not when paid." },
       why: "Accruals matches costs with the periods they relate to: electricity used is an accrued expense, and depreciation spreads a machine's cost over the periods that benefit from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-13", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -279,7 +279,7 @@
       answer: 3,
       wrong: { 0: "A small error in an ordinary expense is immaterial in size and nature.", 1: "A small cash difference is immaterial unless it points to wider fraud.", 2: "A rounding difference is neither large nor sensitive." },
       why: "Materiality depends on nature as well as size. A disclosure required by law about a transaction with a director matters to users even though the amount is small.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-14", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -293,7 +293,7 @@
       cols: ["Accruals", "Materiality", "Consistency", "Going concern"],
       answer: [1, 3, 0, 2],
       why: "The stapler is too small to matter (materiality); cost-based carrying amounts assume the business continues (going concern); prepayments match costs to periods (accruals); using the same method each year is consistency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -307,7 +307,7 @@
       answer: 1,
       wrong: { 0: "This is true: offsetting is allowed only where a standard requires or permits it.", 2: "This is true: that is why offsetting is generally not allowed.", 3: "This is true: measuring an asset net of a valuation allowance is not offsetting." },
       why: "A loan and unrelated receivables are a separate liability and asset; netting them would hide the company's borrowing and its claims on customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b1b: prudence, duality, business entity, historical cost and current value, substance over form
@@ -323,7 +323,7 @@
       answer: 0,
       wrong: { 1: "The holiday is private, so it is not a business expense.", 2: "A holiday is not a resource the business controls.", 3: "The business bank balance fell, so the payment must be recorded." },
       why: "Under the business entity concept the business is separate from its owner, so business money spent on private items is drawings, which reduce the owner's capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-02", o: "b1b", type: "num", marks: 2, diff: 2,
@@ -347,7 +347,7 @@
         "Total drawings = $6,000 + $1,200 + $300 = $7,500."
       ],
       why: "The business entity concept separates the owner's private spending from the business's. Cash, goods and private bills taken from the business are drawings; the shop's own phone bill is an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -356,7 +356,7 @@
       answer: 3,
       wrong: { 0: "This is the fair value, a current value the cost model does not use.", 1: "This is the original cost, before depreciation.", 2: "This is the accumulated depreciation, not the carrying amount." },
       why: "Carrying amount = cost less accumulated depreciation: $60,000 - (3 x $6,000) = $42,000. The fair value would be used only if the asset were revalued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-04", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: [1, 3],
       wrong: { 0: "Historical cost reflects the price when the item was acquired.", 2: "The original invoice price is the historical cost.", 4: "Cost less depreciation is still based on the historical price." },
       why: "Current value measures reflect conditions at the reporting date: fair value, value in use (for assets), fulfilment value (for liabilities) and current cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-05", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -385,7 +385,7 @@
       answer: 1,
       wrong: { 0: "Deliberately low profit is bias, which prudence does not allow.", 2: "Prudence warns against anticipating gains before they are earned.", 3: "That is historical cost, not prudence." },
       why: "Prudence is caution when making judgements under uncertainty, so that assets and income are not overstated and liabilities and expenses are not understated, without deliberate bias.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-06", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       answer: 1,
       wrong: { 0: "Cost is higher than net realisable value, so it would overstate the asset.", 2: "This ignores the $300 selling costs.", 3: "This is the write-down, not the value of the inventory." },
       why: "Inventory is valued at the lower of cost and net realisable value. NRV = $6,800 - $300 = $6,500, below cost of $8,000, so the batch is carried at $6,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-07", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Prudence is caution, and the Conceptual Framework says it supports neutrality. It does not permit deliberate understatement, nor writing assets down below a fair measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-08", o: "b1b", type: "mc", marks: 2, diff: 3,
@@ -422,7 +422,7 @@
       answer: 2,
       wrong: { 0: "Gallo keeps the risks and rewards of the goods, so in substance nothing was sold.", 1: "$550,000 is the repurchase price; there is no sale.", 3: "The inventory never left Gallo in substance, so it is not bought again." },
       why: "Gallo must buy the goods back at a fixed higher price, so the bank has in effect lent $500,000 secured on the inventory; the extra $50,000 is the cost of borrowing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-09", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
       answer: 3,
       wrong: { 0: "Expensing instalments ignores the asset Bracken controls.", 1: "Waiting for legal title follows form, not substance.", 2: "The van is used in the business, not held for sale." },
       why: "In substance Bracken controls the van and enjoys its benefits, so it records it as a non-current asset with a liability for the amounts still owed, even before legal title passes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-10", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       cols: ["Assets up, capital up", "Assets down, liabilities down", "Assets up, liabilities up", "One asset up, another down"],
       answer: [1, 2, 0, 3],
       why: "Every transaction has two equal effects. Repaying a loan cuts cash and the loan; a credit purchase adds inventory and payables; capital introduced adds cash and capital; buying a machine for cash swaps one asset for another.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-11", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a sole trader and the business are one person in law; statement 2 is right.", 2: "Statement 1 is wrong: only a company is a separate legal person.", 3: "Statement 2 is right: the business entity concept applies to every business." },
       why: "A sole trader has no separate legal personality, but the business entity concept still separates the business's records from the owner's private affairs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-12", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -468,7 +468,7 @@
       answer: 2,
       wrong: { 0: "Prudence is about caution in judgements, not two-sided recording.", 1: "Consistency is about using the same methods each period.", 3: "The entity concept separates the business from its owner." },
       why: "Duality recognises that every transaction has two equal effects, which is the basis of double-entry bookkeeping.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -482,13 +482,13 @@
       answer: 2,
       wrong: { 0: "Historical cost needs no valuation; that is a cost of current value.", 1: "Historical cost is easy to verify from invoices.", 3: "Reliance on market estimates is a weakness of current value." },
       why: "Historical cost records the price at acquisition, so after years of rising prices older assets may be shown at amounts far below what they are worth today, and profits may look overstated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-14", o: "b1b", type: "mr", marks: 2, diff: 3,
       stem: "Which TWO of the following treatments apply substance over form?",
       options: [
-        "Recording a van on hire purchase as an asset before legal title passes",
+        "Recording a sale on delivery though the seller keeps title until paid",
         "Recording land at the price paid for it",
         "Recording a 'sale' that must be repurchased at a higher price as a loan",
         "Showing receivables and payables separately",
@@ -496,8 +496,8 @@
       ],
       answer: [0, 2],
       wrong: { 1: "Recording land at its purchase price applies historical cost.", 3: "Showing gross amounts applies the no-offsetting rule.", 4: "Using the same method applies consistency." },
-      why: "Both treatments follow economic reality: the business controls the van before owning it, and a sale with a fixed higher buyback is in effect secured borrowing.",
-      rev: []
+      why: "Both follow economic reality: control of the goods passes to the buyer on delivery, so the sale is made even though title is kept until payment, and a sale with a fixed higher buyback is in effect secured borrowing.",
+      rev: ["fact"]
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
       answer: 0,
       wrong: { 1: "No cash has been paid yet; the purchase was on credit.", 2: "Equipment used for years is an asset, not an expense.", 3: "The supplier, not the owner, provided the finance." },
       why: "Every transaction has two equal effects. Buying equipment on credit adds a non-current asset and a liability to the supplier of the same amount.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

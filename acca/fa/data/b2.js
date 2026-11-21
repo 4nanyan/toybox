@@ -72,7 +72,7 @@
       answer: 2,
       wrong: { 0: "Both are enhancing characteristics.", 1: "Both are enhancing characteristics.", 3: "These are accounting concepts, not the fundamental characteristics." },
       why: "Information must be relevant and faithfully represented to be useful; comparability, verifiability, timeliness and understandability enhance it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-02", o: "b2a", type: "mr", marks: 2, diff: 1,
@@ -81,7 +81,7 @@
       answer: [1, 3],
       wrong: { 0: "Relevance is a fundamental characteristic.", 2: "Faithful representation is a fundamental characteristic.", 4: "Materiality is an entity-specific aspect of relevance." },
       why: "The four enhancing characteristics are comparability, verifiability, timeliness and understandability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-03", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -95,7 +95,7 @@
       cols: ["Comparability", "Verifiability", "Timeliness", "Understandability"],
       answer: [1, 0, 2, 3],
       why: "Verifiability is agreement among independent observers; comparability is seeing similarities and differences; timeliness is availability in time; understandability is clear, concise presentation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-04", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -104,7 +104,7 @@
       answer: 1,
       wrong: { 0: "Predictive value helps users forecast future outcomes.", 2: "Neutrality is part of faithful representation, not a kind of value.", 3: "Verifiability is an enhancing characteristic, not a kind of value." },
       why: "Relevant information has predictive value, confirmatory value or both. Confirmatory value is feedback on earlier expectations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-05", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -118,7 +118,7 @@
       answer: 3,
       wrong: { 0: "These are enhancing characteristics.", 1: "These are accounting concepts, not the parts of faithful representation.", 2: "These mix a fundamental characteristic with enhancing ones." },
       why: "A faithful representation is complete (all needed information), neutral (without bias) and free from error (no errors or omissions in the description or process).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-06", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -132,7 +132,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Free from error does not mean perfect accuracy, since estimates are allowed if described faithfully. Neutral means unbiased; complete includes descriptions and explanations. Complex items stay in, as leaving them out would make information incomplete.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -141,7 +141,7 @@
       answer: 1,
       wrong: { 0: "Late figures can still be checked.", 2: "Lateness does not stop comparison with other years.", 3: "Lateness does not make the figures unclear." },
       why: "Timeliness means information is available to users in time to influence their decisions; publishing after decisions are made reduces its usefulness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-08", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -150,7 +150,7 @@
       answer: 2,
       wrong: { 0: "Nothing has been left out; the problem is bias in the choice.", 1: "Timeliness is an enhancing characteristic and not the issue.", 3: "Comparability is an enhancing characteristic, not part of faithful representation." },
       why: "Neutral information is free from bias in its selection and presentation; choosing estimates to flatter results is bias.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-09", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -164,7 +164,7 @@
       answer: 0,
       wrong: { 1: "There are only four enhancing characteristics; materiality is not one.", 2: "No fixed percentage is set; it depends on each entity.", 3: "Materiality is about influencing decisions, not about agreement among observers." },
       why: "Materiality depends on the nature or size of items in the context of each entity's report, so the Framework treats it as an entity-specific aspect of relevance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -178,7 +178,7 @@
       answer: 2,
       wrong: { 0: "Users are assumed to have reasonable business knowledge.", 1: "Users need not be accountants; they may seek advice on complex matters.", 3: "Users are expected to review the information diligently." },
       why: "Statements are prepared for users with reasonable knowledge of business and economic activities who review and analyse the information diligently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-11", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -187,7 +187,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: enhancing characteristics cannot rescue irrelevant information; statement 2 is right.", 2: "Statement 1 is wrong.", 3: "Statement 2 is right: consistent methods help comparison over time." },
       why: "Enhancing characteristics add to information that is already relevant and faithfully represented; they cannot make irrelevant information useful. Consistency supports comparability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-12", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -201,7 +201,7 @@
       answer: 3,
       wrong: { 0: "Reporting must be neutral; its effect on profit is irrelevant.", 1: "Unaudited information may also be reported.", 2: "Forward-looking information may be useful too, as long as it is faithful." },
       why: "Reporting information has costs for preparers and users, so the Framework treats cost as a pervasive constraint: the benefits should justify the costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-13", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
       answer: 3,
       wrong: { 0: "Completeness is a component of faithful representation.", 1: "Neutrality is a component of faithful representation.", 2: "Being free from error is a component of faithful representation." },
       why: "Faithful representation is complete, neutral and free from error. Timeliness is a separate, enhancing characteristic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -224,7 +224,7 @@
       answer: 0,
       wrong: { 1: "Waiting reduces timeliness, and with it relevance.", 2: "A reasonable estimate, clearly described, can be a faithful representation.", 3: "Using an estimate does not stop comparison with other years." },
       why: "A later, settled figure can be checked more easily, but information that arrives later is less timely and less able to influence decisions; the Framework accepts estimates if described faithfully.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-15", o: "b2a", type: "match", marks: 2, diff: 3,
@@ -237,7 +237,7 @@
       cols: ["Direct", "Indirect"],
       answer: [0, 1, 0],
       why: "Direct verification checks an amount by observing it, such as counting cash or inventory. Indirect verification checks the inputs and recalculates the output using the same method.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
