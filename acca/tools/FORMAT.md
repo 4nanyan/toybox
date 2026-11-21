@@ -140,3 +140,28 @@ What differs from BT (`check_paper.js` enforces the first three):
 - Data a question needs goes in `table` (not a long list in the stem); a graph to read goes in `chart`.
 - Lessons: an `example` (a worked calculation, one step per line) for every calculation outcome; `visual` a `chart`
   or a cost-behaviour `curve` where a graph helps.
+
+## FA (Financial Accounting)
+
+The exam (ACCA's FA/FFA syllabus and study guide, September 2026 to June 2027, unchanged from the year before; read
+2026-11-21, UTC): 120 minutes, pass mark 50%. Section A: 35 objective test questions of 2 marks. Section B: two
+multi-task questions of 15 marks, one on consolidation (area H; it may include a little interpretation, area I) and
+one on preparing financial statements (area G; for a sole trader or a limited company). No formulae sheet.
+
+The MA rules above apply (2-mark questions in its shapes, numbers anywhere, every number mistake named, a worked
+`example` for every calculation outcome, data in `table`), with these differences:
+
+- Multi-task questions only in parts of areas G and H; their tasks are worth 1-4 marks and add up to 15 (for example
+  five tasks of 3 marks, or a mix of 2-, 3- and 4-mark tasks). The scenario gives a trial balance, extracts of
+  statements or group data in a `table`.
+- Double entry uses the shapes the exam's computer-based questions use, no new kinds: a journal is asked as a `match`
+  grid (each row an account, columns Debit / Credit / No entry), as an `mc` whose options are whole journals ("Dr
+  Receivables $1,200, Cr Sales $1,200"), or as a `num` for one amount; a ledger account is a `table` with Debit and
+  Credit columns and its balance asked as a `num` or an `mc` ("$4,300 debit"). A balance asked as a number is its
+  size, and its side (debit or credit) is asked in an `mc` or a grid, as variances are in MA.
+- IFRS terms as the exam uses them: statement of financial position, statement of profit or loss (and other
+  comprehensive income), receivables, payables, inventory, non-current assets, retained earnings, allowance for
+  receivables (irrecoverable debts), revaluation surplus; sole traders have capital and drawings. Sales tax at a
+  stated rate; money in $.
+- Lessons: a `visual` a `table`-like `compare` or `flow` where a layout helps (a T account, a statement); a worked
+  `example` for every calculation outcome, one step per line.

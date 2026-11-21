@@ -520,6 +520,19 @@
           ['f1', 'F1', 2, 'Performance measurement: overview'], ['f2', 'F2', 9, 'Performance measurement: application'], ['f3', 'F3', 2, 'Cost reduction and value enhancement'], ['f4', 'F4', 5, 'Monitoring performance and reporting']
         ];
   const ACCA_MA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'c1a', 'c1b', 'c1c', 'c2', 'c3', 'c4', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'f4'];
+  // ACCA FA, the same way (acca/fa/data/outcomes.js)
+  const ACCA_FA_PARTS = [
+          ['a1', 'A1', 3, 'The purpose of financial statements'], ['a2', 'A2', 1, 'Stakeholders’ needs'], ['a3', 'A3', 2, 'The main elements of financial statements'], ['a4', 'A4', 2, 'The regulatory framework'],
+          ['a5', 'A5', 2, 'Governance and directors’ duties'], ['b1', 'B1', 2, 'Key principles and concepts'], ['b2', 'B2', 1, 'Qualities of useful financial information'], ['c1', 'C1', 5, 'Double entry and accounting records'],
+          ['c2', 'C2', 3, 'Ledger accounts and journal entries'], ['d1', 'D1', 4, 'Sales and purchases'], ['d2', 'D2', 2, 'Cash'], ['d3', 'D3', 5, 'Inventories'],
+          ['d4', 'D4', 7, 'Tangible non-current assets'], ['d5', 'D5', 5, 'Depreciation'], ['d6', 'D6', 4, 'Intangible assets and amortisation'], ['d7', 'D7', 4, 'Accruals, prepayments, accrued and deferred income'],
+          ['d8', 'D8', 6, 'Receivables and payables'], ['d9', 'D9', 4, 'Provisions and contingencies'], ['d10', 'D10', 8, 'Capital structure and finance costs'], ['e1', 'E1', 4, 'Bank reconciliations'],
+          ['e2', 'E2', 4, 'Payables account reconciliations'], ['f1', 'F1', 2, 'Trial balance'], ['f2', 'F2', 3, 'Correction of errors'], ['f3', 'F3', 2, 'Suspense accounts'],
+          ['g1', 'G1', 2, 'Statement of financial position'], ['g2', 'G2', 4, 'Statement of profit or loss and other comprehensive income'], ['g3', 'G3', 2, 'Disclosure notes'], ['g4', 'G4', 2, 'Events after the reporting period'],
+          ['g5', 'G5', 7, 'Statement of cash flows'], ['g6', 'G6', 2, 'Incomplete records'], ['h1', 'H1', 5, 'Subsidiaries'], ['h2', 'H2', 2, 'Associates'],
+          ['i1', 'I1', 1, 'Why financial statements are analysed'], ['i2', 'I2', 3, 'Ratios'], ['i3', 'I3', 2, 'Analysis of financial statements']
+        ];
+  const ACCA_FA_LIVE = [];
   const COURSES = [
     {
       id: 'japanese',
@@ -891,6 +904,13 @@
             href: `acca/ma/study/?set=${id}`, soon: !ACCA_MA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Management Accounting (MA)', fr: 'Management Accounting (MA)', 'zh-Hans': 'Management Accounting (MA)', ja: 'Management Accounting (MA)', ko: 'Management Accounting (MA)', de: 'Management Accounting (MA)' },
           desc: { en: 'Applied Knowledge · costing, budgets, variances, performance', fr: 'Connaissances appliquées · coûts, budgets, écarts, performance', 'zh-Hans': '应用知识 · 成本、预算、差异、业绩', ja: '応用知識 · 原価計算、予算、差異、業績', ko: '응용 지식 · 원가, 예산, 차이, 성과', de: 'Angewandtes Wissen · Kosten, Budgets, Abweichungen, Leistung' }
+        },
+        {
+          id: 'acca-fa', href: 'acca/fa/', group: 'papers',
+          parts: ACCA_FA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fa-${id}-v1`,
+            href: `acca/fa/study/?set=${id}`, soon: !ACCA_FA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Financial Accounting (FA)', fr: 'Financial Accounting (FA)', 'zh-Hans': 'Financial Accounting (FA)', ja: 'Financial Accounting (FA)', ko: 'Financial Accounting (FA)', de: 'Financial Accounting (FA)' },
+          desc: { en: 'Applied Knowledge · double entry, financial statements, groups', fr: 'Connaissances appliquées · partie double, états financiers, groupes', 'zh-Hans': '应用知识 · 复式记账、财务报表、集团', ja: '応用知識 · 複式簿記、財務諸表、グループ', ko: '응용 지식 · 복식부기, 재무제표, 그룹', de: 'Angewandtes Wissen · doppelte Buchführung, Abschlüsse, Konzerne' }
         }
       ]
     }
