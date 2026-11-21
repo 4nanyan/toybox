@@ -1051,7 +1051,7 @@
     },
     {
       id: "mtq-d5-02", area: "d", o: ["d5a", "d5b", "d5c", "d5d"],
-      scenario: "Lindqvist Components' assembly department is a cost centre. Its manager, Selma, buys her own materials and hires her own staff; the factory rent is apportioned by head office. The budget was for 6,000 units but 5,400 were made. Materials, labour and variable overhead vary with output. Maintenance is semi-variable: $8,000 fixed plus $1 a unit. Supervision is fixed. The company investigates any variance above 5% of its flexed budget figure.",
+      scenario: "Lindqvist Components' assembly department is a cost centre. Its manager, Selma, buys her own materials, hires her own staff and arranges the department's maintenance; the factory rent is apportioned by head office. The budget was for 6,000 units but 5,400 were made. Materials, labour and variable overhead vary with output. Maintenance is semi-variable: $8,000 fixed plus $1 a unit. Supervision is fixed. The company investigates any variance above 5% of its flexed budget figure.",
       table: { caption: "Lindqvist Components: assembly, this month", head: ["Cost", "Fixed budget $", "Actual $"], rows: [["Units made", "6,000", "5,400"], ["Direct materials", "90,000", "83,700"], ["Direct labour", "72,000", "63,180"], ["Variable overhead", "18,000", "16,740"], ["Maintenance", "14,000", "11,900"], ["Supervision", "20,000", "20,000"], ["Factory rent", "25,000", "26,500"], ["Total", "239,000", "222,020"]] },
       items: [
         {
