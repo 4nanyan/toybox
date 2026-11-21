@@ -410,7 +410,7 @@
       answer: 0,
       wrong: { 1: "Demand exceeds what can be made, so the sales budget is set by what the joiners can produce, not the other way round.", 2: "Material is freely available, so it does not limit activity.", 3: "The cash budget follows the operating budgets and limits nothing here." },
       why: "Skilled labour is the principal budget factor, so the labour budget sets the ceiling. Sales and every other budget are then built to what the available joiners can make.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,

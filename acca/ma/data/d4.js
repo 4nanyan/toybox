@@ -692,7 +692,7 @@
       answer: 1,
       wrong: { 0: "Compounded once a year, its effective rate is the nominal 12.00%; the highest nominal rate is not the highest effective rate.", 2: "(1 + 0.115 ÷ 12)¹² - 1 gives 12.13%: monthly compounding does not make up for the lower nominal rate.", 3: "1.058² - 1 gives 11.94%." },
       why: "Effective rates: 1.0295⁴ - 1 = 12.33%, above 12.13%, 12.00% and 11.94%. Nominal rates cannot be compared until compounding is counted.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-11", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -924,7 +924,7 @@
       answer: 2,
       wrong: { 0: "A sum received now is already at today's value: $24,000.", 1: "$6,800 x 3.605 = $24,514; only the undiscounted total of $34,000 makes it look the largest.", 3: "$3,200 ÷ 0.12 = $26,667 is its value at the end of year 1; discounted one year (x 0.893) it is $23,813. Forgetting the delay makes it look the best." },
       why: "$40,000 x 0.636 = $25,440, above $24,514 (the annuity), $24,000 (now) and $23,813 (the delayed perpetuity).",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // d4d: cash flows not profit, relevant cash flows
@@ -1043,7 +1043,7 @@
       answer: 3,
       wrong: { 0: "This is the loss on sale (book value less sale proceeds), an accounting figure, not the cash given up.", 1: "Owning the machine does not make it free: the $12,000 sale is given up.", 2: "Book value is an accounting figure, not a cash flow." },
       why: "Using the machine gives up the $12,000 it could be sold for today, an opportunity cost. Its book value is not relevant.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1570,7 +1570,7 @@
         "Discounted payback = 3 + 0.23 = 3.23 years, or 3.2 years."
       ],
       why: "Discounted payback uses the present values of the cash flows at the cost of capital; simple payback here would be 2.55 years, and discounting makes it longer.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-05", o: "d4g", type: "mc", marks: 2, diff: 1,

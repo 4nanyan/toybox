@@ -208,7 +208,7 @@
         3: "Positive feedback reinforces a difference already seen in actual results; Halima acts on a forecast."
       },
       why: "Feedforward control compares forecast results with the plan and acts in advance, so the difference never arises. Halima uses a forecast, not actual results.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-07", o: "d1a", type: "match", marks: 2, diff: 1,
