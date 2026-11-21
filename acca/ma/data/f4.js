@@ -361,7 +361,7 @@
     {
       id: "f4a-11", o: "f4a", type: "mc", marks: 2, diff: 2,
       stem: "Petra manages a division and is paid a bonus on its profit for the year. A machine that keeps breaking down could be replaced with one that has a positive NPV, but the first-year depreciation would cut this year's profit. Petra keeps the old machine. What does this best illustrate?",
-      options: ["Goal congruence achieved by a profit bonus", "Sound use of the controllability principle", "Short-termism caused by the way she is measured", "A failure of non-financial measures"],
+      options: ["Goal congruence achieved by a profit bonus", "Sound use of the controllability principle", "Short-termism caused by her measure", "A failure of the non-financial measures in use"],
       answer: 2,
       wrong: { 0: "Her choice harms the company, so her goals and the company's are not aligned.", 1: "The machine is within her control; the issue is that the measure rewards the wrong choice.", 3: "She is measured on profit, not on NFPIs; adding NFPIs such as breakdowns might help." },
       why: "A one-year profit measure makes her reject an investment that adds value. That is short-termism, and the measurement system causes it.",
@@ -379,7 +379,7 @@
     {
       id: "f4a-13", o: "f4a", type: "mc", marks: 2, diff: 2,
       stem: "Which measure gives a software company the earliest warning that its subscription income may fall next year?",
-      options: ["Depreciation charged on its servers", "This year's gross profit margin", "Last year's revenue growth", "A falling customer satisfaction score"],
+      options: ["Depreciation charged on its servers", "This year's gross profit margin", "Revenue growth reported for last year", "Falling customer satisfaction"],
       answer: 3,
       wrong: { 0: "Depreciation reflects past spending on assets and says nothing about demand.", 1: "This year's margin reports results already earned.", 2: "Last year's growth is even older news." },
       why: "Dissatisfied customers cancel later, so satisfaction is a leading indicator: it moves before the income does.",
@@ -400,7 +400,7 @@
     {
       id: "f4a-15", o: "f4a", type: "mc", marks: 2, diff: 1,
       stem: "Which statement about short-term and long-term performance is correct?",
-      options: ["Cutting discretionary spending raises this year's profit but may lower future profit", "A rise in this year's profit always means the long-term position has improved", "Long-term performance can be judged from one year's results", "Investment that lowers this year's profit should always be rejected"],
+      options: ["Cutting discretionary spending can raise profit now but lower it later", "A rise in this year's profit always means the long-term position has improved", "Long-term performance can be judged from one year's results", "Investment that lowers this year's profit should always be rejected"],
       answer: 0,
       wrong: { 1: "Profit can rise because of cuts that weaken the future.", 2: "Long-term performance needs results and measures over several periods.", 3: "Many investments cut profit at first and add value later; NPV, not first-year profit, decides." },
       why: "Spending on training, maintenance or research is discretionary: cutting it lifts current profit but erodes what earns future profit.",
@@ -465,7 +465,7 @@
     {
       id: "f4b-07", o: "f4b", type: "mc", marks: 2, diff: 1,
       stem: "In the value for money framework, what does effectiveness measure?",
-      options: ["How cheaply inputs are bought", "How far an organisation achieves its objectives", "How much output is produced from the inputs", "How much of the budget is left unspent"],
+      options: ["How cheaply inputs are bought", "How far objectives are achieved", "How much output is produced from the inputs", "How much of the year's budget is left unspent at the end"],
       answer: 1,
       wrong: { 0: "Buying inputs cheaply at the right quality is economy.", 2: "Output per unit of input is efficiency.", 3: "Underspending is not a value for money measure; it may even mean objectives were missed." },
       why: "Effectiveness compares what was achieved with what was intended, such as patients recovered or pupils passing exams.",
@@ -541,7 +541,7 @@
     {
       id: "f4b-15", o: "f4b", type: "mc", marks: 2, diff: 3,
       stem: "Kenwick Call Centre wants a measure for the flexibility dimension in Fitzgerald and Moon's framework. Which measure is most suitable?",
-      options: ["Market share of outsourced call handling", "Cost per call handled", "Percentage of calls answered on days of unexpectedly high demand", "Number of new services launched in the year"],
+      options: ["Market share of outsourced call handling", "Cost per call handled", "Share of calls answered on surge days", "Number of new services launched in the year"],
       answer: 2,
       wrong: { 0: "Market share measures competitiveness.", 1: "Cost per call measures financial performance or resource use.", 3: "New services launched measures innovation." },
       why: "Flexibility covers how well a service copes with changes in demand, delivery speed and customer requests, so performance on surge days measures it.",
@@ -602,7 +602,7 @@
     {
       id: "f4c-06", o: "f4c", type: "mc", marks: 2, diff: 1,
       stem: "Why should the performance of a division be assessed separately from the performance of its manager?",
-      options: ["Head office costs must be included in the manager's assessment", "Managers should be judged only on non-financial measures", "A division may do badly because of factors its manager cannot control", "Divisional results are not reported to the board"],
+      options: ["Head office costs must be included in the manager's assessment", "Managers should be judged only on non-financial measures", "A division may suffer from factors its manager cannot control", "Divisional results are never reported to the board of directors"],
       answer: 2,
       wrong: { 0: "Apportioned head office costs are left out of the manager's assessment.", 1: "Managers are judged on financial and non-financial measures they control.", 3: "Divisional results are reported to the board to guide investment." },
       why: "A weak market or old assets may make a division unprofitable while the manager does a good job, so the division and the manager answer different questions.",
@@ -685,7 +685,7 @@
     {
       id: "f4c-15", o: "f4c", type: "mc", marks: 2, diff: 1,
       stem: "Which cost is LEAST controllable by the manager of a sales branch?",
-      options: ["Commission paid to the branch's sales staff", "The branch's local advertising", "A share of the national brand campaign charged to the branch", "Overtime worked by the branch's staff"],
+      options: ["Commission paid to the branch's sales staff", "The branch's local advertising", "A share of the national brand campaign", "Overtime worked by the branch's staff"],
       answer: 2,
       wrong: { 0: "Commission follows the sales the branch makes, which the manager influences.", 1: "Local advertising is the branch manager's own choice.", 3: "The branch manager approves overtime." },
       why: "The national campaign is decided centrally and shared out to branches, so the branch manager cannot control it.",
@@ -696,7 +696,7 @@
     {
       id: "f4d-01", o: "f4d", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following best describes benchmarking?",
-      options: ["Setting standard costs from engineering studies", "Comparing performance and methods with others to find better practice", "Comparing actual results with the budget each month", "Ranking divisions by their return on investment"],
+      options: ["Setting standard costs from engineering studies", "Learning better methods by comparing with others", "Comparing actual results with the budget each month", "Ranking divisions by their return on investment"],
       answer: 1,
       wrong: { 0: "Engineering studies set standards from within; benchmarking looks to others.", 2: "Comparing with budget is budgetary control.", 3: "Ranking by ROI compares outcomes but does not seek better methods." },
       why: "Benchmarking compares an organisation's measures and processes with those of the best performers, inside or outside it, to learn how to close the gap.",
@@ -780,7 +780,7 @@
     {
       id: "f4d-10", o: "f4d", type: "mc", marks: 2, diff: 2,
       stem: "Felix is finance manager of a group of five dental practices. He compares appointment waiting times across the five practices and sets every practice the best practice's time as its target. What is the main limitation of this approach?",
-      options: ["The data will not be comparable between practices", "Better ways of working outside the group may be missed", "It breaches the controllability principle", "It cannot be used for non-financial measures"],
+      options: ["The data will not be comparable between practices", "Better practice elsewhere may be missed", "It breaches the controllability principle", "It cannot be used for non-financial measures"],
       answer: 1,
       wrong: { 0: "Practices in one group usually record data the same way, which is a strength of internal benchmarking.", 2: "Waiting times are largely within each practice's control.", 3: "Waiting time is itself a non-financial measure." },
       why: "This is internal benchmarking. The best of five practices may still be well behind best practice elsewhere, so the target may be too modest.",
@@ -838,7 +838,7 @@
     {
       id: "f4e-01", o: "f4e", type: "mc", marks: 2, diff: 1,
       stem: "In a formal management report, which section sets out what the report was asked to cover and for whom?",
-      options: ["The conclusions", "The appendices", "The recommendations", "The introduction, or terms of reference"],
+      options: ["The conclusions", "The appendices", "The recommendations", "The introduction"],
       answer: 3,
       wrong: { 0: "Conclusions state what the findings mean, near the end.", 1: "Appendices hold detailed workings at the back.", 2: "Recommendations set out the actions to take." },
       why: "The introduction states the terms of reference: who asked for the report, its purpose and its scope, so the reader knows what follows.",
@@ -896,7 +896,7 @@
     {
       id: "f4e-07", o: "f4e", type: "mc", marks: 2, diff: 2,
       stem: "A finance manager is writing a long report for a board with little time and little accounting training. What should come near the front of the report?",
-      options: ["Full variance workings", "A summary of the key findings and recommendations", "A glossary of every accounting term used", "A month-by-month table of all costs"],
+      options: ["Full variance workings", "A summary of the main points", "A glossary of every accounting term used", "A month-by-month table of all costs"],
       answer: 1,
       wrong: { 0: "Workings belong in an appendix.", 2: "Terms are best explained where used; a long glossary first delays the message.", 3: "A full cost table is detail for an appendix." },
       why: "An executive summary gives busy readers the main points and actions at once; supporting detail follows or goes to appendices.",
@@ -927,7 +927,7 @@
     {
       id: "f4e-10", o: "f4e", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the most useful recommendation in a report on rising scrap in a factory?",
-      options: ["Costs should be controlled more carefully", "Everyone should try harder to reduce waste", "The production manager should retrain machine setters on the new mould by the end of March", "Scrap is a concern that the board may wish to consider"],
+      options: ["Costs should be controlled more carefully", "Everyone should try harder to reduce waste", "The production manager should retrain setters on the new mould by March", "Scrap is a concern that the board may wish to consider at a later meeting"],
       answer: 2,
       wrong: { 0: "This is too vague to act on: whose costs, and how?", 1: "No one is made responsible and no action is named.", 3: "This states a concern, not an action." },
       why: "Good recommendations say who should do what by when, and follow from the findings, here the cause of the scrap.",
@@ -945,7 +945,7 @@
     {
       id: "f4e-12", o: "f4e", type: "mc", marks: 2, diff: 2,
       stem: "The monthly report to a branch manager includes a large adverse variance on head office IT charges, which are shared out by floor area. How should the report treat it?",
-      options: ["Show it separately as an item outside the manager's control", "Make it the first item the manager must explain", "Leave the charge out of all reports", "Add it to the manager's controllable costs"],
+      options: ["Show it apart, as uncontrollable", "Make it the first item the manager must explain", "Leave the charge out of all reports", "Add it to the manager's controllable costs"],
       answer: 0,
       wrong: { 1: "The manager cannot control the charge, so cannot be asked to explain or correct it.", 2: "The charge is still a real cost the business must see somewhere, such as in head office reports.", 3: "Treating it as controllable breaks the controllability principle." },
       why: "A report should point the manager to what they can act on. Uncontrollable items can be shown for information but kept apart.",
