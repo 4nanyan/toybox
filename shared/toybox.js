@@ -532,7 +532,7 @@
           ['g5', 'G5', 7, 'Statement of cash flows'], ['g6', 'G6', 2, 'Incomplete records'], ['h1', 'H1', 5, 'Subsidiaries'], ['h2', 'H2', 2, 'Associates'],
           ['i1', 'I1', 1, 'Why financial statements are analysed'], ['i2', 'I2', 3, 'Ratios'], ['i3', 'I3', 2, 'Analysis of financial statements']
         ];
-  const ACCA_FA_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'b1', 'b2', 'c1', 'c2', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'd8', 'd9', 'd10'];
+  const ACCA_FA_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'b1', 'b2', 'c1', 'c2', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'd8', 'd9', 'd10', 'e1', 'e2', 'f1', 'f2', 'f3'];
   const COURSES = [
     {
       id: 'japanese',

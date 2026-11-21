@@ -788,7 +788,13 @@ options, ledger accounts as tables, a balance's size as a number and its side as
   another question or a lesson, an IAS 37 item where two measures gave the same figure, rows that could be argued) and
   solved blind again, all in agreement; then stamped. Tested: FA smoke and mock tests, 70 lessons at 390 and 320 px,
   every FA screen at 320 and 390 px without sideways scroll, BT and MA smoke tests. Not tested: a real phone,
-  Safari/iOS. Next: areas E-I (E and F written).
+  Safari/iOS.
+- Areas E and F live (E1-E2 reconciliations, F1-F3 trial balance, errors and suspense accounts: 15 outcomes, 15
+  lessons, 255 questions). Solved blind 255 of 255 in agreement with the keys (one answer the solver got wrong was
+  checked: the key stands); fact-checked; one item whose options were rewritten solved blind again, in agreement; then
+  stamped. check_paper.js and the smoke test read part files only for areas A-F: both now read A-I (FA has G, H, I).
+  Tested: FA smoke and mock tests, every FA lesson at 390 and 320 px, every FA screen at 320 and 390 px without
+  sideways scroll, BT and MA smoke tests. Not tested: a real phone, Safari/iOS. Next: areas G-I (being written).
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
