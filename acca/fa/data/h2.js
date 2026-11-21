@@ -385,7 +385,7 @@
       answer: 2,
       wrong: { 0: "A dividend is not a loss of value of the investment; impairment is a separate review.", 1: "The group's income from the associate is its share of profit; the dividend is not counted again.", 3: "A dividend paid is a final distribution of profit; the investor never has to pay it back." },
       why: "The investment tracks the investor's share of the associate's net assets. Paying a dividend reduces the associate's net assets, and the investor now holds that value as cash instead.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-08", o: "h2b", type: "num", marks: 2, diff: 2,
