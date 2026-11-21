@@ -10,7 +10,7 @@
         { h: "Which side increases", t: "**Debit** increases assets, expenses and drawings. **Credit** increases liabilities, capital and income. A decrease goes on the opposite side." },
         { h: "Normal balances", t: "Assets, expenses and drawings normally show a **debit balance**; liabilities, capital and income a **credit balance**. A bank account that is overdrawn shows a credit balance: it has become a liability." },
         { h: "Two statements, two fates", t: "Asset, liability and capital accounts feed the **statement of financial position** and carry their balances forward. Income and expense accounts feed the **statement of profit or loss** and start each year at nil." },
-        { h: "Books of prime entry", t: "Transactions are **first recorded** in a book of prime entry, from the documents, and only then posted to the ledger. This keeps similar items together and gives a trail back to the source." },
+        { h: "Books of prime entry", t: "Transactions are **first recorded** in a book of prime entry, then posted to the ledger. Day books are **memorandum lists**, not ledger accounts; only the cash book (sometimes petty cash too) may also serve as a ledger account." },
         { h: "The day books", t: "**Sales day book**: invoices sent for credit sales. **Purchases day book**: invoices received for credit purchases. **Sales returns** and **purchase returns day books**: credit notes sent and received." },
         { h: "Cash book, petty cash, journal", t: "The **cash book** lists receipts and payments through the bank; the **petty cash book** small payments in notes and coins. The **journal** takes everything else: corrections, year-end adjustments, non-current assets bought on credit." },
         { h: "Totals and individual lines", t: "A day book's **period total** is posted to the general ledger (credit sales: Dr Receivables, Cr Sales). Each **individual line** is posted to the customer's or supplier's personal account in the receivables or payables ledger." }
@@ -82,7 +82,7 @@
           { h: "Read the narrative", t: "What happened, for how much, paid now or later?" },
           { h: "Name the accounts", t: "At least two; more for a part-paid purchase" },
           { h: "Type and direction", t: "Asset, liability, capital, income or expense; rising or falling" },
-          { h: "Debit and credit", t: "Debits rise assets, expenses, drawings; credits the rest" },
+          { h: "Debit and credit", t: "Debit raises assets, expenses, drawings; credit raises the rest" },
           { h: "Post both sides", t: "Each entry labelled with the other account's name" }
         ]
       },
@@ -130,7 +130,7 @@
         { h: "Reading the balance", t: "A **debit balance b/d** means debits exceeded credits: an asset, an expense or drawings. A **credit balance b/d** means credits exceeded debits: a liability, capital or income." },
         { h: "Position accounts", t: "Assets, liabilities and capital are **balanced off**; the balance b/d is the opening balance of the next period and goes into the opening trial balance." },
         { h: "Profit or loss accounts", t: "Income and expense accounts are **closed**: each balance moves to the **profit or loss account** (expense: Dr Profit or loss, Cr Expense; income: Dr Income, Cr Profit or loss), leaving nil." },
-        { h: "Profit to capital", t: "The profit or loss account's balance is the **profit** (credit) or **loss** (debit). A sole trader moves it to **capital** (profit: Dr Profit or loss, Cr Capital); a company to **retained earnings**." },
+        { h: "Profit to capital", t: "The profit or loss account's balance is the **profit** (credit) or **loss** (debit). A sole trader moves it to **capital** (profit: Dr Profit or loss, Cr Capital; loss: Dr Capital, Cr Profit or loss); a company to **retained earnings**." },
         { h: "Drawings", t: "Drawings are not an expense: a sole trader closes them to **capital** (Dr Capital, Cr Drawings). Closing capital = opening capital + capital introduced + profit - drawings." }
       ],
       visual: {
@@ -188,7 +188,7 @@
       cols: ["Debit balance", "Credit balance"],
       answer: [0, 1, 0, 1],
       why: "Expenses and drawings are increased by debits and normally show debit balances. A loan is a liability and sales are income: both are increased by credits and normally show credit balances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -197,7 +197,7 @@
       answer: 2,
       wrong: { 0: "The sales day book lists invoices sent for credit sales, not credit notes sent for returns.", 1: "This book records credit notes received from suppliers, when the business returns goods it bought.", 3: "No money moves: the customer's debt is reduced, so the cash book is not used." },
       why: "Credit notes sent to customers for goods they return are first listed in the sales returns day book, then posted to sales returns and to the customer's account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-03", o: "c2a", type: "mr", marks: 2, diff: 2,
@@ -212,7 +212,7 @@
       answer: [0, 2],
       wrong: { 1: "Invoices for credit sales are first recorded in the sales day book.", 3: "Payments through the bank are first recorded in the cash book.", 4: "Small payments in notes and coins go in the petty cash book." },
       why: "The journal records transactions no other book of prime entry covers, such as non-current assets bought on credit and corrections of errors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-04", o: "c2a", type: "match", marks: 2, diff: 1,
@@ -221,7 +221,7 @@
       cols: ["Statement of financial position", "Statement of profit or loss"],
       answer: [0, 1, 0, 1],
       why: "Liabilities and assets (payables, machinery) belong in the statement of financial position. Expenses and income (electricity, commission received) belong in the statement of profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -235,7 +235,7 @@
       answer: 1,
       wrong: { 0: "This swaps the two: income and expenses belong to one year, while assets and liabilities continue.", 2: "Income and expense accounts measure one year's profit, so they start each year at nil.", 3: "Income and expenses go to the profit or loss account, and assets and liabilities are never closed to profit or loss." },
       why: "Income and expenses are closed to the profit or loss account so each year's profit is measured afresh; assets and liabilities still exist, so their balances are carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-06", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: credit sales increase receivables (an asset, debit) and sales (income, credit).", 1: "The sales day book lists credit sales, so no cash has been received yet.", 2: "Sales are credited to the sales account; the inventory account is not used for each sale." },
       why: "The sales day book lists invoices for credit sales. Its total increases what customers owe (Dr Receivables) and income (Cr Sales).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -257,8 +257,8 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
       wrong: { 0: "Day books are lists from which the double entry is made; they are not themselves ledger accounts.", 2: "Statement 1 is false: only the cash book (and sometimes petty cash) may be kept as part of the double entry.", 3: "Statement 2 is true: individual lines go to personal accounts, the period total to the general ledger." },
-      why: "Day books are memorandum lists; the general ledger takes their totals, and each line is posted to a personal account. Only the cash book may double as a ledger account.",
-      rev: []
+      why: "Day books are memorandum lists, not ledger accounts, so statement 1 is false; only the cash book, and sometimes the petty cash book, may also serve as ledger accounts. Statement 2 is true: the general ledger takes each period total, and each line goes to a personal account.",
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-08", o: "c2a", type: "match", marks: 2, diff: 1,
@@ -272,7 +272,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Personal accounts for customers form the receivables ledger, and credit purchase invoices start in the purchases day book. Petty cash records small payments in notes and coins, and cash sales go through the cash book, not the sales day book.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 3,
       wrong: { 0: "Small cash payments are first recorded in the petty cash book, so it is a book of prime entry.", 1: "The journal is the book of prime entry for transactions no other book records.", 2: "Credit notes received from suppliers are first recorded here." },
       why: "The receivables ledger holds customers' personal accounts. It is written up from books of prime entry (sales day book, sales returns day book, cash book); nothing is recorded in it first.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-10", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -290,7 +290,7 @@
       answer: 1,
       wrong: { 0: "Inventory is an asset: an increase is a debit.", 2: "Drawings reduce capital, so an increase in drawings is a debit.", 3: "Wages are an expense: an increase is a debit." },
       why: "Capital is what the business owes its owner, so like liabilities and income it is increased by a credit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-11", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
         "The cash sale ($380) goes in the cash book, the credit note ($310) in the sales returns day book, and the supplier's invoice ($1,700) in the purchases day book."
       ],
       why: "Each book of prime entry holds one kind of document. The sales day book takes invoices sent to credit customers only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -317,7 +317,7 @@
       answer: 0,
       wrong: { 1: "The sales account takes only the day book's total for the period, not each invoice.", 2: "The payables ledger holds suppliers' accounts; a sales invoice concerns a customer.", 3: "A credit sale brings no money in yet, so nothing is posted to the bank." },
       why: "Each invoice is posted to the customer's personal account, so the business knows what each customer owes; the general ledger takes the total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-13", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       cols: ["Sales day book", "Purchases day book", "Cash book", "Journal"],
       answer: [1, 2, 3, 0],
       why: "Credit purchase invoices start in the purchases day book and credit sales invoices in the sales day book. Money through the bank goes in the cash book. Corrections have no other book, so they go in the journal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-14", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -340,7 +340,7 @@
       answer: 1,
       wrong: { 0: "Receivables are an asset, so they normally show a debit balance.", 2: "Drawings reduce capital and normally show a debit balance.", 3: "Expenses normally show a debit balance." },
       why: "When a bank account is overdrawn, more has been paid out than paid in: the business owes the bank, a liability, so the account shows a credit balance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: purchases (an expense) rise with a debit and payables (a liability) with a credit.", 1: "The purchases day book lists credit purchases, so nothing has been paid yet.", 3: "Goods for resale are debited to purchases, and nothing has been paid yet." },
       why: "The purchases day book lists invoices for goods bought on credit. Its total increases purchases (Dr) and what is owed to suppliers (Cr Payables).",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c2b: journal entries from narrative, posting to the ledger
@@ -370,7 +370,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: the receivable (an asset) rises with a debit and sales (income) with a credit.", 2: "This records a cash sale, but the customer has not paid yet.", 3: "The sale is income, credited to sales, not to inventory." },
       why: "A credit sale creates an asset, the amount the customer owes (Dr Receivables), and income (Cr Sales).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-02", o: "c2b", type: "match", marks: 2, diff: 1,
@@ -379,7 +379,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "The oven is a non-current asset, so its account is debited; paying by bank transfer reduces the bank asset, a credit. It is not goods for resale, so purchases is not used, and nothing is owed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
         "Total debits = $4,200 + $3,100 + $5,000 + $6,000 = $18,300."
       ],
       why: "Every receipt into the bank, whether income, a customer's payment, capital or a loan, is a debit to the bank asset. Payments are credits, and credit sales are posted to receivables.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 3,
       wrong: { 0: "No sale took place, so sales are not credited, and the goods are taken at cost, not selling price.", 1: "Debit and credit are swapped: drawings rise with a debit.", 2: "No money left the bank; the shop gave up goods, not cash." },
       why: "Goods taken by the owner increase drawings (Dr) and reduce the cost of goods bought for resale (Cr Purchases), at cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 0,
       wrong: { 1: "The van will be used for years, so it is a non-current asset, not an expense of this period.", 2: "Purchases and trade payables are for goods bought for resale; Kestrel will use the van, not sell it.", 3: "Debit and credit are swapped: the asset rises with a debit and the liability with a credit." },
       why: "A van for use in the business is a non-current asset (Dr Motor vehicles); bought on credit, it creates a liability that is not a trade payable (Cr Other payables).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-06", o: "c2b", type: "match", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Cash at bank (an asset) rises: debit. The loan is a liability that rises: credit. A loan is not capital from the owner, and no interest has yet been charged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-07", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
         "Total drawings = $2,600 + $650 = $3,250."
       ],
       why: "Both cash and goods taken for personal use are drawings. Goods are recorded at cost (Dr Drawings, Cr Purchases), as no sale took place.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-08", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -455,7 +455,7 @@
       answer: 2,
       wrong: { 0: "Day book totals are posted from the day books themselves, without a narrative.", 1: "Balances are found by balancing off the ledger accounts, not from the journal.", 3: "The narrative explains the entry; balances and their sides come from the ledger." },
       why: "Journal entries are often unusual (corrections, adjustments), so a narrative explains the transaction and its authority, leaving a trail anyone checking can follow.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-09", o: "c2b", type: "mr", marks: 2, diff: 1,
@@ -470,7 +470,7 @@
       answer: [0, 1],
       wrong: { 2: "Paying rent reduces the bank asset: a credit to the bank.", 3: "Paying for goods reduces the bank asset: a credit to the bank.", 4: "A credit sale is Dr Receivables, Cr Sales; no money comes in yet." },
       why: "Money received into the bank increases an asset, so it is debited to the bank account, whatever the source.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-10", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -482,9 +482,9 @@
         "Credit side: Rent $1,500"
       ],
       answer: 2,
-      wrong: { 0: "Each ledger entry is labelled with the other account's name, so the rent account shows 'Bank'.", 1: "Rent is debited in the journal, so the entry goes on the debit side.", 3: "This is the wrong side and the wrong label: it describes neither account's entry." },
+      wrong: { 0: "Each ledger entry is labelled with the other account's name, so the rent account shows 'Bank'.", 1: "Rent is debited in the journal, so the entry goes on the debit side.", 3: "This is the entry in the bank account (credit side, labelled 'Rent'), not the one in the rent account." },
       why: "Rent is debited, so the entry goes on the debit side of the rent account, labelled with the account that takes the other half of the entry: Bank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: the payment reduces both the liability and the bank asset.", 1: "The purchase was recorded last month; debiting purchases again would count it twice.", 2: "Purchases do not fall when a supplier is paid; the bank does." },
       why: "Paying a supplier reduces the liability (Dr Payables) and the bank asset (Cr Bank). The purchase itself was recorded when the invoice arrived.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-12", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
         "Purchases ($6,100) and goods taken by the owner ($250, Cr Purchases) do not touch sales."
       ],
       why: "Income is recorded when goods are sold, so cash and credit sales are both credited to sales. A later receipt only clears the receivable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-13", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "A personal bill paid with business money is drawings (Dr Drawings, Cr Bank). It is not a business expense, and drawings are kept in their own account until closed to capital at the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -529,7 +529,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: a compound journal has several lines.", 1: "Statement 1 is also true: it is the rule that keeps the accounting equation in balance.", 3: "Both describe double entry correctly." },
       why: "Double entry always records equal debits and credits; a compound journal spreads them over several accounts, as long as the totals agree.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-15", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -543,7 +543,7 @@
       answer: 3,
       wrong: { 0: "Only $2,000 has been paid; the other $7,000 is still owed.", 1: "The amounts are swapped: $2,000 left the bank and $7,000 is owed.", 2: "The machine costs $9,000 whether or not it is fully paid for, and the amount owed is left out." },
       why: "The asset is recorded at its full cost. The credits split between what was paid (Cr Bank $2,000) and what is owed (Cr Other payables $7,000); debits and credits both total $9,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c2c: balancing off and closing accounts
@@ -559,7 +559,7 @@
         "It is brought down on 1 April as a debit balance of $4,800."
       ],
       why: "The balance c/d is the difference between the two sides, entered on the smaller side so both total $16,000. Customers owe $4,800, a debit balance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-02", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
       answer: 2,
       wrong: { 0: "Credits exceed debits, so the balance is a credit: the loan is a liability.", 1: "This leaves out the new loan of $5,000 received in the year.", 3: "This adds the repayments instead of deducting them." },
       why: "Credits $15,000 + $5,000 = $20,000; debits $4,800. The balance c/d of $15,200 is entered on the debit side and brought down as a credit balance: $15,200 is still owed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -578,7 +578,7 @@
       answer: 3,
       wrong: { 0: "Adding the difference to the larger side would widen the gap rather than close it, and b/d goes opposite c/d.", 1: "The side is right, but the balance b/d is brought down on the opposite side.", 2: "The balance c/d makes the smaller side equal to the larger, so it goes on the smaller side." },
       why: "The difference is added to the smaller side so both sides total the same; it is then brought down on the opposite side, the side where the balance really lies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-04", o: "c2c", type: "match", marks: 2, diff: 1,
@@ -587,7 +587,7 @@
       cols: ["Balance carried down", "Closed to profit or loss"],
       answer: [1, 1, 0, 0],
       why: "Income and expense accounts measure one year's profit, so they are closed to the profit or loss account. Assets and liabilities still exist at the year end, so their balances are carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-05", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -601,7 +601,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: this would double the expense instead of clearing it.", 2: "Expenses are closed to the profit or loss account, not directly to capital.", 3: "The bills have already been paid; this records another payment." },
       why: "A credit of $2,300 clears the debit balance, and the expense is debited to the profit or loss account, where it reduces profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       answer: 2,
       wrong: { 0: "Drawings are not an expense of the business, so they do not reduce profit.", 1: "Debit and credit are swapped: this would increase capital.", 3: "The cash was taken when the drawings were made; this records a second payment." },
       why: "Drawings reduce what the business owes its owner, so they are closed to capital: Dr Capital, Cr Drawings, leaving drawings at nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-07", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
         "Closing capital = $63,500 - $12,000 = $51,500 (a credit balance)."
       ],
       why: "Profit (Dr Profit or loss, Cr Capital) and new capital increase capital; drawings are closed to it (Dr Capital, Cr Drawings) and reduce it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-08", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 1,
       wrong: { 0: "Credits exceed debits, so the balance is a credit: the account is overdrawn.", 2: "This treats the opening debit balance of $1,200 as a payment instead of money already held.", 3: "This adds both sides together instead of finding the difference." },
       why: "Debits $1,200 + $5,100 + $3,300 = $9,600; credits $6,350 + $2,800 + $800 = $9,950. Credits exceed debits by $350, so the account is overdrawn: a credit balance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-09", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: [0, 2],
       wrong: { 1: "It goes on whichever side has the smaller total, which may be either.", 3: "Income accounts are closed to the profit or loss account and restart at nil.", 4: "Receivables are an asset and normally show a debit balance; a credit balance means customers have overpaid." },
       why: "The balance c/d makes both sides equal; brought down on the opposite side, it is the opening balance: a debit for an asset held.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-10", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
         "Drawings are closed to capital and receivables are carried down, so neither affects profit."
       ],
       why: "Only income and expense accounts are closed to the profit or loss account; its balance is the profit. Drawings go to capital and assets are carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-11", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Closing moves an expense's whole balance to profit or loss, and the balance c/d is brought down unchanged. Drawings are closed to capital, not profit or loss, and asset balances are carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: this would treat the profit as a loss.", 2: "Share capital changes only when shares are issued; profit is not share capital.", 3: "A capital account is a sole trader's; a company keeps its profits in retained earnings." },
       why: "A credit balance on the profit or loss account is a profit. A company adds it to equity as retained earnings, leaving the profit or loss account at nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: income accounts are closed to profit or loss and start next year at nil.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: income, expense and drawings accounts are all at nil after closing." },
       why: "Closing empties the income, expense and drawings accounts, so only assets, liabilities and capital (or equity) keep balances, which are brought down into the next year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-14", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -713,7 +713,7 @@
       answer: 0,
       wrong: { 1: "Wages are an expense, so they are closed to profit or loss.", 2: "Interest received is income, so it is closed to profit or loss.", 3: "Telephone is an expense, so it is closed to profit or loss." },
       why: "Drawings are withdrawals by the owner, not an expense of the business, so they are closed to capital (Dr Capital, Cr Drawings).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-15", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
         "It is brought down as a credit balance: $7,000 is owed to suppliers."
       ],
       why: "Credits exceed debits, so the difference of $7,000 is carried down on the debit side and brought down as a credit balance, the liability to suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-16", o: "c2c", type: "match", marks: 2, diff: 3,
@@ -736,7 +736,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "A debit balance on the profit or loss account is a loss, which reduces the owner's capital: Dr Capital, Cr Profit or loss $3,400. Drawings are closed separately, and a sole trader has no retained earnings account.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
