@@ -422,7 +422,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2, 1],
       why: "Long-term direction for the whole airline is strategic. Next year's budget and the allocation of aircraft between existing routes, using resources to meet strategic aims over the medium term, are tactical. Tomorrow's rota is operational.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -539,7 +539,7 @@
       answer: [1, 3],
       wrong: { 0: "A region's staffing budget does not set company objectives.", 2: "Feedback control compares actual with plan; a budget is a plan.", 4: "Strategic planning concerns the long-term direction of the whole company." },
       why: "A middle manager budgeting resources for the coming year to meet company aims is tactical planning, and it relies mainly on internal information such as staff costs and hours.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-12", o: "a1b", type: "match", marks: 2, diff: 2,

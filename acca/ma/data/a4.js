@@ -301,7 +301,7 @@
         "To one decimal place: 16.4%."
       ],
       why: "A percentage change is measured against the starting figure: (new - old) / old x 100. Dividing by this year's cost would give 14.1%, which is wrong.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-15", o: "a4a", type: "mc", marks: 2, diff: 2,

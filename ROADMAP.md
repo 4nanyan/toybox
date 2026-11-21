@@ -716,8 +716,17 @@ taught as 117 outcomes in 27 parts (C1 split along its own headings into materia
   (acca/shared/formulae.js): the formulae in the app's own notation, every table value worked out in code (present
   value and annuity 1-20% over 1-15 periods to 3 places, the normal distribution to 4; checked against standard
   values: 0.621 and 3.791 at 10% over 5 periods, 0.3413 at z = 1).
-- Tested: BT unchanged after the move (smoke test, full mock 100 of 100 with 52 questions, readiness); the MA pages
-  with test data at 390 and 320 px (tables, charts, the formulae sheet, no sideways scroll); the review page.
+- Area A live (A1-A4: 14 outcomes, 14 lessons, 213 questions, all of 2 marks: 128 mc, 37 grids, 26 TWO-of, 22
+  numbers). Same pipeline as BT: written per part, solved blind by separate agents (213 of 213 agreed with the keys;
+  7 flags of wording or one item giving another away), fact-checked with every figure worked again (5 items changed,
+  solved blind again: 5 of 5), then stamped. A typed number is now right within half a unit of the last place asked
+  for (a value on a rounding boundary such as 15.75 failed through binary floating point before).
+- Tested: BT unchanged after the move (smoke test, full mock 100 of 100 with 52 questions, readiness, integration,
+  pages, 320 px, 116 lessons); MA: the smoke test (learning an outcome, the review, mixed practice, a mini mock of 6
+  questions marked 100% with the keys), 14 lessons at 390 and 320 px, every MA screen at 320 and 390 px without
+  sideways scroll (a table's headings and text cells wrap), the formulae sheet, the review page. Not tested: a real
+  phone, Safari/iOS. Next: area B (statistics and forecasting), then C to F; the mock becomes the real exam (35 + 3
+  multi-task questions) once D, E and F are in.
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

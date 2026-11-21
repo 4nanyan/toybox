@@ -279,7 +279,7 @@
       answer: 2,
       wrong: { 0: "The accountant works in administration, a non-production cost.", 1: "Delivering finished units to customers is a distribution cost.", 3: "Interest is a finance cost, outside production." },
       why: "Supervising the factory is part of making the units, so the supervisors' wages are a production overhead and part of production cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "num", marks: 2, diff: 1,
@@ -288,7 +288,7 @@
       answer: { value: 45000, dp: 0, unit: "$" },
       steps: ["Prime cost = direct materials + direct labour + direct expenses.", "Prime cost = 24,000 + 18,000 + 3,000 = $45,000."],
       why: "Prime cost is the total of direct costs only. Production overheads, administration and selling costs are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
       answer: 1,
       wrong: { 0: "This is prime cost: production overheads have been left out.", 2: "This adds administration, a non-production cost.", 3: "This is total cost, with every non-production cost added." },
       why: "Production cost = prime cost (30,000 + 22,000 + 2,000 = 54,000) plus production overheads of 16,000 = $70,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-04", o: "a3a", type: "num", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
       answer: { value: 21000, dp: 0, unit: "$" },
       steps: ["Production cost = 36,000 + 28,000 + 20,000 = $84,000.", "Production cost per unit = 84,000 / 4,000 = $21.", "Closing inventory = (4,000 - 3,000) x 21 = $21,000."],
       why: "Inventory is valued at production cost. Selling and administration costs are period costs, charged against profit and never carried in inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       answer: 2,
       wrong: { 0: "Size is not the reason; such costs are often large.", 1: "Some are variable, such as sales commission or delivery; behaviour is not the test.", 3: "No such rule exists: they are charged in full in the period they arise." },
       why: "Inventory holds the cost of making goods not yet sold. Non-production costs belong to the period, so they are charged against that period's profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 1,
@@ -330,7 +330,7 @@
       cols: ["Production", "Non-production"],
       answer: [0, 1, 1, 0],
       why: "Machines and power used to make the paint are production costs. Sales commission is a selling cost and head office rent is administration, both non-production.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-07", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: [1, 3],
       wrong: { 0: "Advertising is a selling cost, a period cost.", 2: "Delivery to customers is a distribution cost, a period cost.", 4: "The finance director's salary is an administration cost, a period cost." },
       why: "Finished goods are valued at production cost: direct costs such as direct labour plus production overheads such as factory rent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Prime cost is direct costs only. Carriage inwards is part of the cost of materials. Selling costs are period costs and never go into inventory. Interest is a finance cost, which is non-production.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -357,7 +357,7 @@
       answer: 3,
       wrong: { 0: "Moving a cost into inventory reduces the cost charged, which raises profit.", 1: "The cost is recorded, but carried forward to the next period rather than charged now.", 2: "The cost moves once: profit rises by the $10,000 carried forward, not twice that." },
       why: "Higher closing inventory means a lower cost of sales, so $10,000 less is charged against this period and profit is overstated by $10,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: administration is a period cost.", 1: "Statement 1 is also true: production cost reaches profit when the goods are sold.", 3: "Both statements describe how production and period costs reach profit." },
       why: "Production costs are matched with sales through inventory and cost of sales; non-production costs such as administration are charged in the period incurred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-11", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -375,7 +375,7 @@
       answer: 1,
       wrong: { 0: "The driver plays no part in making the bread.", 2: "Direct labour works on making the product itself.", 3: "Administration covers office and management functions, not delivery." },
       why: "Getting finished goods to customers is distribution, a non-production cost, so the driver's wages are a distribution cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       answer: 0,
       wrong: { 1: "A royalty per unit made is a direct expense, part of prime cost.", 2: "Factory machinery is used to make the units, so this is a production overhead.", 3: "Inspecting output in the factory is part of production, so this is a production overhead." },
       why: "Once goods are finished, the cost of storing them before sale is a distribution cost, outside production cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-13", o: "a3a", type: "num", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
       answer: { value: 20, dp: 0, unit: "$" },
       steps: ["Production overheads per unit = 15,000 / 2,500 = $6.", "Production cost per unit = 8 + 6 + 6 = $20.", "Selling overheads are left out: they are non-production."],
       why: "Production cost per unit is prime cost per unit plus production overheads per unit; selling overheads are a period cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -401,7 +401,7 @@
       answer: 3,
       wrong: { 0: "This deducts administration and selling costs, which come below gross profit.", 1: "This charges the whole production cost of 10,000 units and ignores closing inventory.", 2: "This charges all fixed production overheads in the period instead of $4 a unit sold." },
       why: "Production cost per unit = 12 + 40,000 / 10,000 = $16. Cost of sales = 8,000 x 16 = $128,000. Gross profit = 240,000 - 128,000 = $112,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-15", o: "a3a", type: "mr", marks: 2, diff: 3,
@@ -410,7 +410,7 @@
       answer: [0, 3],
       wrong: { 1: "Managing the factory is part of production: a production overhead.", 2: "Insuring the factory is a production overhead.", 4: "Factory machines make the goods, so their depreciation is a production overhead." },
       why: "Interest is a finance cost whatever the loan paid for, and credit control is part of administration; both are non-production.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // a3b: classifying by function, direct or indirect, behaviour
     {
@@ -420,7 +420,7 @@
       cols: ["Direct material", "Direct labour", "Indirect cost"],
       answer: [0, 1, 2, 2],
       why: "Timber and carpenters' hours can be traced to each table, so they are direct. Cleaning and rent serve all the tables and cannot be traced to one, so they are indirect costs (overheads).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       cols: ["Fixed", "Variable", "Stepped fixed", "Semi-variable"],
       answer: [0, 1, 3, 2],
       why: "Lease rent does not change with output: fixed. Materials rise in proportion: variable. Line rental plus calls has a fixed and a variable part: semi-variable. Supervisors rise in steps as the workforce grows: stepped fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "num", marks: 2, diff: 1,
@@ -437,7 +437,7 @@
       answer: { value: 2600, dp: 0, unit: "$" },
       steps: ["Variable part = 12,000 x 0.15 = $1,800.", "Total = 800 + 1,800 = $2,600."],
       why: "Electricity here is semi-variable: total cost = fixed part + variable rate x activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 3,
       wrong: { 0: "This treats the cost as wholly fixed, ignoring that more agents need more leaders.", 1: "This rounds 40 / 15 down to 2, leaving 10 agents with no leader.", 2: "This treats the cost as variable: 40 / 15 x 30,000. Team leaders come whole." },
       why: "Team leaders are a stepped fixed cost: 40 / 15 = 2.67, so 3 are needed, costing 3 x 30,000 = $90,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -460,16 +460,16 @@
       answer: 1,
       wrong: { 0: "This describes a variable cost.", 2: "The same total is spread over more units, so the cost per unit cannot stay the same.", 3: "The total of a fixed cost does not fall as output rises." },
       why: "A fixed cost's total does not change with output in the relevant range, so spreading it over more units lowers the cost per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Fenwick & Co, a firm of accountants, treats each client assignment as a cost unit. Which of its costs is a direct cost of an assignment?",
-      options: ["Rent of the firm's offices", "Hours a junior spends on that client's audit", "Salary of the firm's IT support staff", "Training courses for all staff"],
+      options: ["Rent of the firm's offices", "Pay for a junior's hours on that client's audit", "Salary of the firm's IT support staff", "Training courses for all staff"],
       answer: 1,
       wrong: { 0: "Office rent serves every assignment and cannot be traced to one.", 2: "IT support serves the whole firm, so it is an overhead.", 3: "Training benefits all assignments, so it is an overhead." },
-      why: "Time recorded against a specific client can be traced in full to that assignment, so it is a direct cost.",
-      rev: []
+      why: "The cost of time recorded against a specific client can be traced in full to that assignment, so it is a direct cost.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-07", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -478,7 +478,7 @@
       answer: [2, 4],
       wrong: { 0: "Insurance does not change with the number of cars made: fixed.", 1: "A salary does not change with output: fixed.", 3: "Straight-line depreciation is the same each year whatever is made: fixed." },
       why: "Tyres and a royalty per car rise in total in proportion to the number of cars made, so both are variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "num", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
       answer: { value: 11.8, dp: 2, unit: "$" },
       steps: ["Variable cost = 5,000 x 7 = $35,000.", "Total cost = 24,000 + 35,000 = $59,000.", "Cost per unit = 59,000 / 5,000 = $11.80."],
       why: "Total cost is fixed cost plus variable cost per unit times output; dividing by output gives the cost per unit, which falls as output rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: 0,
       wrong: { 2: "This makes the cost per unit rise with output; fixed cost per unit falls.", 1: "This treats fixed cost per unit as constant, as a variable cost would be.", 3: "This divides the total fixed cost by the 2,000 extra units only." },
       why: "Total fixed costs = 4,000 x 6 = $24,000 and do not change, so at 6,000 units the cost per unit is 24,000 / 6,000 = $4.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
       answer: 1,
       wrong: { 0: "Fixed describes behaviour with activity, not whether a cost can be traced.", 2: "An indirect cost is one that cannot be traced to a single unit.", 3: "Variable describes behaviour; some variable costs, such as machine power, cannot be traced to one unit." },
       why: "Direct or indirect is about tracing: a direct cost is identified in full with one cost unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -513,7 +513,7 @@
       answer: 3,
       wrong: { 0: "Marketing plays no part in making the goods.", 1: "Administration covers running the business generally, not winning sales.", 2: "Finance covers the cost of funding, such as interest." },
       why: "Marketing, advertising and the sales team exist to win sales, so their costs belong to the selling function.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-12", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -522,7 +522,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Direct means traceable, and a direct cost can be fixed. Overheads are indirect costs. A stepped cost is fixed until the range is passed. Variable cost per unit stays constant; only the total rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       answer: 3,
       wrong: { 0: "The charge per page makes the total rise with pages printed.", 1: "The monthly lease is paid even if nothing is printed.", 2: "There is no jump to a new level; the total rises smoothly with each page." },
       why: "The cost has a fixed part ($1,200 a month) and a variable part ($0.01 a page), so it is semi-variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: raw materials are both direct and variable.", 2: "Statement 2 is false: the two classifications answer different questions.", 3: "Statement 1 is true: prime cost is the total of direct costs." },
       why: "Prime cost is the total of direct costs. Direct or indirect is about tracing and fixed or variable about behaviour, so one cost can be both direct and variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-15", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -549,7 +549,7 @@
       answer: [1, 3],
       wrong: { 0: "Ingredients can be traced to each meal: direct materials.", 2: "Packaging used for a particular takeaway meal can be traced to it: direct." },
       why: "Rent and the dishwasher's wages serve every meal and cannot be traced to any one, so they are indirect costs (overheads).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // a3c: reading cost behaviour graphs
     {
@@ -560,7 +560,7 @@
       answer: 1,
       wrong: { 0: "A fixed cost would be a horizontal line.", 2: "A semi-variable cost would meet the cost axis above zero.", 3: "A stepped fixed cost would be a staircase of flat lines." },
       why: "The line starts at the origin and rises by $3 for each unit, so the total is in proportion to output: a variable cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-02", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -570,7 +570,7 @@
       answer: 2,
       wrong: { 0: "A variable cost would start at the origin; this one is $3,000 at nil output.", 1: "The line rises smoothly, without flat steps.", 3: "A fixed cost would not rise with output." },
       why: "The line meets the cost axis at $3,000 (the fixed part) and rises $2 a unit (the variable part), so the cost is semi-variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-03", o: "a3c", type: "num", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
       answer: { value: 19000, dp: 0, unit: "$" },
       steps: ["Fixed part = where the line meets the cost axis = $4,000.", "Variable cost per unit = (14,000 - 4,000) / 5,000 = $2.", "Cost at 7,500 units = 4,000 + 2 x 7,500 = $19,000."],
       why: "The intercept is the fixed part and the slope the variable cost per unit; total cost = fixed + slope x activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-04", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -588,7 +588,7 @@
       answer: 3,
       wrong: { 0: "A horizontal line on a per-unit graph shows a variable cost.", 1: "This is total variable cost on a total cost graph.", 2: "Steps show total stepped fixed cost on a total cost graph." },
       why: "The same total fixed cost is spread over more units, so the cost per unit falls quickly at first and then more slowly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -603,7 +603,7 @@
       answer: 3,
       wrong: { 0: "This would rise from $40 straight away, with no flat part.", 1: "This would start at the origin and rise from the first minute.", 2: "This would stay flat at $40 however many minutes are used." },
       why: "The cost is flat at $40 up to 500 minutes, then rises $50 per 500 minutes ($0.10 a minute): a fixed fee covering an allowance, then a rate beyond it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-06", o: "a3c", type: "match", marks: 2, diff: 1,
@@ -612,7 +612,7 @@
       cols: ["Fixed", "Variable", "Semi-variable", "Stepped fixed"],
       answer: [0, 1, 2, 3],
       why: "Total fixed cost does not move with activity; total variable cost starts at nil; semi-variable starts at its fixed part; stepped fixed jumps between flat levels.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-07", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       answer: 1,
       wrong: { 0: "This would be a straight line from the origin: variable.", 2: "This would be a straight line from above zero: semi-variable.", 3: "This would be a single flat line: fixed." },
       why: "The cost is flat for each 1,000 pallets, then jumps by $10,000: a stepped fixed cost, as when another warehouse must be rented.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       answer: 2,
       wrong: { 0: "A fixed charge would show as a jump in the line, not a change of slope.", 1: "A higher price would make the line steeper, not flatter.", 3: "A cap would make the line flat beyond 5,000 kg." },
       why: "The slope falls from $4 a kg (20,000 / 5,000) to $3 a kg (15,000 / 5,000): a bulk discount on purchases above 5,000 kg.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-09", o: "a3c", type: "num", marks: 2, diff: 3,
@@ -651,7 +651,7 @@
       answer: { value: 29000, dp: 0, unit: "$" },
       steps: ["Price up to 5,000 kg = 20,000 / 5,000 = $4 a kg, so the first 5,000 kg cost $20,000.", "Price above 5,000 kg = (35,000 - 20,000) / 5,000 = $3 a kg.", "Cost of 8,000 kg = 20,000 + 3,000 x 3 = $29,000."],
       why: "Read each part of the line separately: the slope after the kink is the lower price paid on the extra kilograms only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-10", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: [1, 4],
       wrong: { 0: "Only a purely variable cost starts at the origin.", 2: "A horizontal total cost line shows a fixed cost.", 3: "The fixed part is spread over more units, so cost per unit falls." },
       why: "A semi-variable cost has a fixed part, shown where the line meets the cost axis, and a variable part, shown by the slope.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-11", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -670,16 +670,16 @@
       answer: 1,
       wrong: { 0: "A fixed cost per unit halves when output doubles; here $12 falls only to $7.", 2: "A variable cost per unit would be a horizontal line.", 3: "A stepped cost per unit would jump up where a new step starts." },
       why: "Cost per unit falls but levels off towards $2, not nil: a fixed part of $10,000 spread over more units plus $2 a unit variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-12", o: "a3c", type: "num", marks: 2, diff: 3,
       stem: "The graph shows the cost per unit of one of Jarrow Ltd's costs at four levels of output. The total cost is semi-variable. What is its fixed part, to the nearest $?",
-      chart: { kind: "line", title: "Cost per unit against output", x: "Units", y: "Cost per unit ($)", series: [{ label: "Cost per unit", points: [[1000, 12], [2000, 7], [4000, 4.5], [8000, 3.25]] }] },
-      answer: { value: 10000, dp: 0, unit: "$" },
-      steps: ["Total cost at 1,000 units = 1,000 x 12 = $12,000.", "Total cost at 2,000 units = 2,000 x 7 = $14,000.", "Variable cost per unit = (14,000 - 12,000) / 1,000 = $2.", "Fixed part = 12,000 - 1,000 x 2 = $10,000."],
+      chart: { kind: "line", title: "Cost per unit against output", x: "Units", y: "Cost per unit ($)", series: [{ label: "Cost per unit", points: [[500, 12], [1000, 7.5], [2000, 5.25], [3000, 4.5]] }] },
+      answer: { value: 4500, dp: 0, unit: "$" },
+      steps: ["Total cost at 500 units = 500 x 12 = $6,000.", "Total cost at 1,000 units = 1,000 x 7.50 = $7,500.", "Variable cost per unit = (7,500 - 6,000) / 500 = $3.", "Fixed part = 6,000 - 500 x 3 = $4,500."],
       why: "Turn per-unit costs into totals first; the rise in total cost per extra unit is the variable rate, and what is left is fixed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -688,7 +688,7 @@
       answer: 0,
       wrong: { 1: "Fixed cost per unit falls as output rises, so its per-unit line slopes down.", 2: "Semi-variable cost per unit falls as its fixed part is spread more thinly.", 3: "Stepped fixed cost per unit falls within each step and jumps at each new one." },
       why: "Variable cost per unit is the same whatever the output, so on a per-unit graph it is a horizontal line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
       answer: 1,
       wrong: { 0: "This is correct: total fixed cost does not change with activity.", 2: "This is correct: total variable cost is nil at nil activity and rises in proportion.", 3: "This is correct: the cost is flat within each range, then jumps." },
       why: "Fixed cost per unit falls as output rises, so its graph is a downward curve, not a horizontal line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -711,7 +711,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: total variable cost is nil at nil activity, so it starts at the origin.", 2: "Statement 1 is false, as a variable cost line starts at the origin.", 3: "Statement 2 is true: the fixed part is spread over more units." },
       why: "A variable cost line starts at the origin. A semi-variable cost per unit falls as its fixed part is spread over more units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // a3d: codes, cost objects, cost units and cost centres
     {
@@ -721,7 +721,7 @@
       answer: 0,
       wrong: { 1: "The housekeeping department is a cost centre where costs are collected.", 2: "A manager is responsible for a centre but is not a unit of output.", 3: "The electricity bill is a cost, not a unit of output." },
       why: "A cost unit is a unit of the product or service provided; for a hotel, one room occupied for one night is the natural measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-02", o: "a3d", type: "match", marks: 2, diff: 1,
@@ -730,7 +730,7 @@
       cols: ["Cost centre", "Cost unit"],
       answer: [0, 1, 0, 1],
       why: "Cost centres are places or functions where costs are collected (canteen, maintenance). Cost units are units of output that costs are charged to (a batch, a patient-day).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-03", o: "a3d", type: "num", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: { value: 2.5, dp: 2, unit: "$" },
       steps: ["A = 12 x 250 = 3,000 tonne-km.", "B = 8 x 100 = 800 tonne-km.", "C = 5 x 160 = 800 tonne-km.", "Total = 3,000 + 800 + 800 = 4,600 tonne-km.", "Cost per tonne-km = 11,500 / 4,600 = $2.50."],
       why: "A tonne-km is a composite cost unit: multiply load by distance for each journey, add them, then divide the cost by the total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-04", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -748,7 +748,7 @@
       answer: 2,
       wrong: { 0: "A bus is an asset, and a single measure at most.", 1: "Diesel is a cost the company pays, not its output.", 3: "The depot is a cost centre." },
       why: "A composite cost unit joins two measures of output; passengers carried times kilometres travelled measures a bus company's service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -758,7 +758,7 @@
       answer: 0,
       wrong: { 1: "This puts the cost type first; the cost centre comes first.", 2: "10 is Machining, not Assembly.", 3: "41 is direct materials; cleaners' wages are indirect labour." },
       why: "Assembly is 20 and cleaners' wages are indirect labour, 52, so the composite code is 2052.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-06", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -767,7 +767,7 @@
       answer: [1, 3],
       wrong: { 0: "Good codes are brief; long codes slow entry and invite errors.", 2: "Codes must be uniform across the organisation, or analysis breaks down.", 4: "Codes are short labels; full descriptions defeat their purpose." },
       why: "A good code is unique (one meaning each) and flexible (new items can be added without recoding), as well as brief and consistent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-07", o: "a3d", type: "match", marks: 2, diff: 3,
@@ -776,7 +776,7 @@
       cols: ["Mnemonic", "Block", "Sequential", "Significant digit"],
       answer: [0, 1, 2, 3],
       why: "Mnemonic codes use letters that remind the reader; block codes give ranges to groups; sequential codes follow on in order; significant digit codes have digits that describe the item.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -785,7 +785,7 @@
       answer: 1,
       wrong: { 0: "This is a cost unit, one kind of cost object.", 2: "This is a cost centre.", 3: "This is a direct cost." },
       why: "A cost object is the widest idea: a product, service, customer, project or department, whatever a separate cost is wanted for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-09", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -794,7 +794,7 @@
       answer: [1, 3],
       wrong: { 0: "A patient-day is a unit of service: a cost unit.", 2: "An operation is a unit of service that costs are charged to, not a centre.", 4: "A nurse-hour measures service delivered, not a place or function." },
       why: "Cost centres are departments or functions where costs are gathered, such as radiology and the laundry, before being charged to units of service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-10", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: 3,
       wrong: { 0: "The pool is where costs are collected, not a unit of output.", 1: "This reverses them: the pool collects costs and the visit is the output.", 2: "A visit is the service provided, so it is a cost unit." },
       why: "Costs are gathered in a cost centre (the pool) and then charged to cost units (swimmer visits) to find a cost per visit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-11", o: "a3d", type: "num", marks: 2, diff: 2,
@@ -811,7 +811,7 @@
       answer: { value: 150, dp: 0, unit: "$" },
       steps: ["Patient-days = 20 x 30 x 90% = 540.", "Cost per patient-day = 81,000 / 540 = $150."],
       why: "A patient-day is the ward's cost unit, so only occupied bed-days count: total beds x days x occupancy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
       answer: 3,
       wrong: { 0: "4110 is direct materials; the code shows 4120.", 1: "210 is Mixing; the code shows 230.", 2: "This reads neither part of the code correctly." },
       why: "230 is the Packing cost centre and 4120 is indirect materials, so the code records indirect materials used in Packing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-13", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -835,7 +835,7 @@
       answer: 1,
       wrong: { 0: "Codes label the centres that exist; they do not change how many there are.", 2: "Inventory valuation depends on which costs are included, not on codes.", 3: "Coding makes information easier to report to managers, not harder." },
       why: "Codes give each transaction a short, exact label, so a computer can record, sort and analyse costs quickly and without ambiguity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-14", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -844,7 +844,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Batches are common cost units. A cost centre can be a function, a person or a machine. Cost units are cost objects. Cost centres collect costs; many earn no revenue at all.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: the unit of output is a cost unit.", 1: "Statement 2 is false: mnemonic codes use letters that remind, such as LDN.", 2: "Neither statement is true." },
       why: "A cost centre collects costs; the output costed is a cost unit. Mnemonic codes are letters chosen to remind the reader what they stand for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // a3e: responsibility centres
     {
@@ -863,7 +863,7 @@
       cols: ["Cost centre", "Revenue centre", "Profit centre", "Investment centre"],
       answer: [0, 1, 2, 3],
       why: "Maintenance controls costs only. The sales office is judged on orders: revenue. The shop controls revenue and costs: profit. Control over capital makes the division an investment centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-02", o: "a3e", type: "num", marks: 2, diff: 1,
@@ -871,7 +871,7 @@
       answer: { value: 15, dp: 1, unit: "%" },
       steps: ["ROI = profit / capital employed x 100.", "ROI = 180,000 / 1,200,000 x 100 = 15.0%."],
       why: "ROI sets an investment centre's profit against the capital it uses, so divisions of different sizes can be compared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-03", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       answer: 1,
       wrong: { 0: "This is 12% of profit; the charge is on capital employed.", 2: "This is the notional interest charge itself, not what is left after it.", 3: "This deducts 12% of profit from profit, instead of 12% of capital." },
       why: "Residual income = profit - notional interest on capital = 180,000 - (12% x 1,200,000) = 180,000 - 144,000 = $36,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -889,7 +889,7 @@
       answer: 2,
       wrong: { 0: "Return on capital is for investment centre managers.", 1: "Cost variances are for cost centre managers.", 3: "Asset values matter where the manager controls capital: an investment centre." },
       why: "A revenue centre's manager is accountable for revenue only, so needs actual sales compared with targets, analysed so they can act on it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -898,16 +898,16 @@
       answer: 0,
       wrong: { 1: "A cost centre manager has no responsibility for revenue.", 2: "A revenue centre manager has no responsibility for costs.", 3: "An investment centre manager is also responsible for capital." },
       why: "Responsibility for both revenues and costs, and so for profit, without control over capital, defines a profit centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-06", o: "a3e", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following is an investment centre manager responsible for that a profit centre manager is NOT?",
+      stem: "Which TWO of the following are the responsibility of an investment centre manager but NOT of a profit centre manager?",
       options: ["Selling prices", "Decisions to buy new non-current assets", "Operating costs", "The level of working capital", "Sales revenue"],
       answer: [1, 3],
       wrong: { 0: "Profit centre managers commonly set prices, as they control revenue.", 2: "Profit centre managers control costs too.", 4: "Profit centre managers are responsible for revenue too." },
       why: "Both control revenues and costs; only the investment centre manager also controls capital invested, in non-current assets and in working capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 2,
       wrong: { 0: "Head office charges are set elsewhere; holding her to them breaks the controllability principle.", 1: "A cost centre manager cannot control company profit.", 3: "A cost centre manager is not responsible for revenue." },
       why: "The controllability principle: managers are judged only on what they can control or significantly influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-08", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
       answer: 3,
       wrong: { 0: "Oskar also controls revenue through local prices.", 1: "Oskar also controls costs: staff and stock.", 2: "Head office decides on capital, so the branch is not an investment centre." },
       why: "Oskar controls revenues and costs but not capital investment, so his branch is a profit centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-09", o: "a3e", type: "num", marks: 2, diff: 2,
@@ -934,7 +934,7 @@
       answer: { value: 12, dp: 1, unit: "%" },
       steps: ["Profit = 2,400,000 - 2,064,000 = $336,000.", "ROI = 336,000 / 2,800,000 x 100 = 12.0%."],
       why: "ROI is profit divided by capital employed; profit is revenue less operating costs, not revenue itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-10", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       answer: 2,
       wrong: { 0: "North earns 15% (90,000 / 600,000), less than East.", 1: "South earns 12%, the lowest of the four.", 3: "West has the highest profit, but earns only 14% on its capital." },
       why: "ROI = profit / capital: North 15%, South 12%, East 16%, West 14%. East is highest, though its profit is the smallest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-11", o: "a3e", type: "match", marks: 2, diff: 1,
@@ -953,7 +953,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Cost centres are judged on costs. Branches and divisions are often profit centres within a group. ROI suits investment centres. Revenue centre managers answer for revenue only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-12", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: it is the basis of responsibility accounting.", 1: "Statement 1 is also true: an investment centre is a profit centre with control of capital.", 3: "Both statements are true." },
       why: "An investment centre adds control of capital to the revenues and costs of a profit centre, and responsibility accounting reports on what each manager controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
       answer: 1,
       wrong: { 0: "Payroll incurs costs but earns no revenue: a typical cost centre.", 2: "A single machine can be a cost centre.", 3: "Maintenance incurs costs only: a cost centre." },
       why: "An online shop that controls its prices and its costs is responsible for profit, so it is a profit centre rather than a cost centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-14", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -981,7 +981,7 @@
       answer: 3,
       wrong: { 0: "This is contribution: the shop's own fixed costs are left out.", 1: "This deducts the head office charge, which the manager cannot control.", 2: "This deducts the head office charge instead of the shop's own fixed costs." },
       why: "Controllable profit = revenue - variable costs - controllable fixed costs = 500,000 - 300,000 - 80,000 = $120,000. The head office charge is shown apart.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-15", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -990,7 +990,7 @@
       answer: [1, 3],
       wrong: { 0: "Cost per unit suits a cost centre and ignores revenue and capital.", 2: "Sales volume suits a revenue centre and ignores costs and capital.", 4: "Headcount says nothing about returns on the capital controlled." },
       why: "An investment centre manager controls profit and capital, so measures setting profit against capital, ROI and residual income, fit best.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

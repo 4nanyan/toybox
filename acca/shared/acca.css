@@ -257,9 +257,10 @@ a.res-o svg { width: 16px; height: 16px; color: var(--text-3); }
 .aq-table { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 0 4px; }
 .aq-table table { border-collapse: collapse; min-width: 100%; font-size: 14px; line-height: 1.35; font-variant-numeric: tabular-nums; }
 .aq-table caption { caption-side: top; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); padding: 0 0 6px; }
-.aq-table th, .aq-table td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
-.aq-table thead th { font-size: 12px; font-weight: 700; color: var(--text-2); border-bottom: 1.5px solid var(--line-strong); }
-.aq-table tbody th { font-weight: 600; white-space: normal; min-width: 7em; }
+.aq-table th, .aq-table td { padding: 7px 8px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.aq-table thead th { font-size: 12px; font-weight: 700; color: var(--text-2); border-bottom: 1.5px solid var(--line-strong); white-space: normal; vertical-align: bottom; }
+.aq-table tbody th { font-weight: 600; white-space: normal; min-width: 5.5em; }
+.aq-table td:not(.n) { white-space: normal; min-width: 4.5em; }
 .aq-table .n { text-align: right; }
 .aq-table tbody tr:last-child > * { border-bottom: 0; }
 .aq-chart { margin: 0; display: grid; gap: 6px; color: var(--text-2); }
