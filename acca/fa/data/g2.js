@@ -65,7 +65,7 @@
         { h: "On the face", t: "IAS 1 requires certain lines on the face of the statement, among them **revenue**, **finance costs**, **income tax expense**, **profit or loss**, each item of **other comprehensive income** and **total comprehensive income**." },
         { h: "Placing costs", t: "Factory costs and carriage inwards to **cost of sales**; delivery, sales staff and carriage outwards to **distribution**; office costs, audit fees and irrecoverable debts to **administrative expenses**; interest to **finance costs**." },
         { h: "Other comprehensive income", t: "Gains not yet realised, such as a **revaluation gain** on property, go below profit for the year. In the statement of financial position they build the **revaluation surplus**." },
-        { h: "Changes in equity", t: "The **statement of changes in equity** starts from each opening balance and adds total comprehensive income, **share issues** and takes off **dividends** to reach each closing balance." },
+        { h: "Changes in equity", t: "The **statement of changes in equity** starts from each opening balance and adds total comprehensive income and **share issues** and takes off **dividends** to reach each closing balance." },
         { h: "Sole traders", t: "A sole trader's statement stops at **net profit**: there is no income tax expense, since the owner is taxed personally. Profit is added to **capital**; **drawings** are taken off capital, never charged as an expense." }
       ],
       visual: {
@@ -227,7 +227,7 @@
         "Gross profit = $420,000 - $267,700 = $152,300."
       ],
       why: "Gross profit is revenue less cost of sales. Carriage inwards is part of the cost of buying the goods, so it belongs in cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-02", o: "g2a", type: "mc", marks: 2, diff: 1,
@@ -236,7 +236,7 @@
       answer: 2,
       wrong: { 0: "This also takes off finance costs, which come after profit from operations.", 1: "This takes off only distribution costs and leaves out administrative expenses.", 3: "This takes off finance costs and tax as well: it is profit for the year." },
       why: "Profit from operations = gross profit less distribution costs and administrative expenses: $210,000 - $48,000 - $61,500 = $100,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-03", o: "g2a", type: "mc", marks: 2, diff: 1,
@@ -245,7 +245,7 @@
       answer: 3,
       wrong: { 0: "Profit before tax comes before tax is deducted; finance costs are taken off to reach it.", 1: "Profit from operations is before finance costs and tax.", 2: "Total comprehensive income adds other comprehensive income to profit for the year." },
       why: "Profit before tax less the income tax expense gives profit for the year, which then goes to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-04", o: "g2a", type: "num", marks: 2, diff: 2,
@@ -257,7 +257,7 @@
         "Profit for the year = $118,000 - $24,600 = $93,400."
       ],
       why: "Finance costs are the interest for the whole period the loan notes were in issue, whether paid or not; the unpaid part is accrued.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-05", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -266,7 +266,7 @@
       answer: 1,
       wrong: { 0: "This deducts the dividend, which goes to the statement of changes in equity, not comprehensive income.", 2: "This leaves out the revaluation gain, which is other comprehensive income.", 3: "This deducts the dividend and leaves out the revaluation gain." },
       why: "Total comprehensive income = profit for the year + other comprehensive income = $72,000 + $30,000 = $102,000. Dividends are distributions to owners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-06", o: "g2a", type: "match", marks: 2, diff: 1,
@@ -275,7 +275,7 @@
       cols: ["Cost of sales", "Distribution costs", "Administrative expenses", "Finance costs"],
       answer: [1, 3, 0, 2],
       why: "Delivery vans serve selling and distribution; overdraft interest is a finance cost; carriage inwards is part of the cost of goods bought; the audit fee is a cost of running the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-07", o: "g2a", type: "num", marks: 2, diff: 2,
@@ -288,7 +288,7 @@
         "Add factory depreciation: $135,600 + $9,500 = $145,100."
       ],
       why: "Purchase returns reduce purchases, closing inventory is taken off, and production costs the company charges to cost of sales are added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-08", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -297,7 +297,7 @@
       answer: 3,
       wrong: { 0: "This leaves sales tax in revenue; the business only collects it for the tax authority.", 1: "This takes 20% of the gross figure as tax; the tax is 20/120 of a tax-inclusive amount.", 2: "This removes sales tax but does not deduct the sales returns." },
       why: "Sales excluding tax = $540,000 x 100/120 = $450,000. Revenue net of returns = $450,000 - $12,000 = $438,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-09", o: "g2a", type: "mr", marks: 2, diff: 1,
@@ -306,7 +306,7 @@
       answer: [0, 2],
       wrong: { 1: "Finance costs are deducted after profit from operations, to reach profit before tax.", 3: "Tax is deducted from profit before tax.", 4: "Dividends are not an expense; they go to the statement of changes in equity." },
       why: "Profit from operations is gross profit less the operating costs: distribution costs and administrative expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-10", o: "g2a", type: "num", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
         "Gross profit = $74,000 + $40,000 + $26,000 = $140,000."
       ],
       why: "Working back up the statement, each line is the line below plus the costs deducted between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-11", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: 0,
       wrong: { 1: "A higher closing inventory lowers cost of sales, which raises gross profit, and the effect carries down.", 2: "Closing inventory is part of cost of sales, so gross profit is affected first.", 3: "Overstating closing inventory understates cost of sales, so profits are too high, not too low." },
       why: "Closing inventory is deducted in cost of sales. Too high a figure makes cost of sales $4,000 too low, so gross profit and every profit line below it are $4,000 too high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-12", o: "g2a", type: "num", marks: 2, diff: 3,
@@ -340,7 +340,7 @@
         "Add the electricity accrual: $56,600 + $1,150 = $57,750."
       ],
       why: "Under the accruals concept the expense is the cost of the year: the prepaid rent is taken out, and the unpaid electricity and the increase in the allowance are added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-13", o: "g2a", type: "mc", marks: 2, diff: 1,
@@ -349,7 +349,7 @@
       answer: 1,
       wrong: { 0: "Revenue less all expenses is close to profit for the year, not gross profit.", 2: "That is profit from operations, after distribution and administrative costs.", 3: "That is profit for the year." },
       why: "Gross profit is the profit on trading: revenue less the cost of the goods sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-14", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
       answer: 1,
       wrong: { 0: "This charges the office's 60% share to distribution costs instead of the 40%.", 2: "This charges all the building's depreciation to distribution costs.", 3: "This leaves out the building's depreciation altogether." },
       why: "Depreciation = $500,000 ÷ 50 = $10,000. The sales and delivery share is 40% x $10,000 = $4,000, so distribution costs = $37,000 + $4,000 = $41,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2a-15", o: "g2a", type: "num", marks: 2, diff: 3,
@@ -371,7 +371,7 @@
         "Total comprehensive income = $112,000 + $60,000 = $172,000."
       ],
       why: "An under-provision adds to this year's tax expense; the revaluation gain is other comprehensive income, added to profit for the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // g2b: preparing the statement, the lines on its face, and the changes in equity
@@ -382,7 +382,7 @@
       answer: [1, 3],
       wrong: { 0: "Depreciation is spread over the functional lines and disclosed in the notes; it need not be a line on the face.", 2: "Staff costs are grouped by function in the FA layout and disclosed in the notes.", 4: "The audit fee is part of administrative expenses." },
       why: "IAS 1 requires lines including revenue, finance costs, the tax expense and total comprehensive income on the face; other costs may be grouped by function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-02", o: "g2b", type: "mc", marks: 2, diff: 1,
@@ -391,7 +391,7 @@
       answer: 2,
       wrong: { 0: "Dividends are paid to owners out of profit, not a cost of borrowing.", 1: "Dividends are not an expense of earning profit.", 3: "Other comprehensive income holds gains such as revaluations, not payments to owners." },
       why: "A dividend is a distribution to shareholders, so it is taken off retained earnings in the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-03", o: "g2b", type: "mc", marks: 2, diff: 1,
@@ -400,7 +400,7 @@
       answer: 3,
       wrong: { 0: "Gross profit comes first, before operating costs are taken off.", 1: "Finance costs come after profit from operations, so profit before tax follows it.", 2: "Tax is deducted from profit before tax to reach profit for the year, so profit before tax comes first." },
       why: "Revenue less cost of sales gives gross profit; less operating costs, profit from operations; less finance costs, profit before tax; less tax, profit for the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-04", o: "g2b", type: "match", marks: 2, diff: 2,
@@ -409,7 +409,7 @@
       cols: ["Profit or loss", "Other comprehensive income", "Statement of changes in equity only"],
       answer: [1, 0, 2, 2],
       why: "The revaluation gain is other comprehensive income; loan note interest is a finance cost in profit or loss; dividends and share issues are transactions with owners, shown only in the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-05", o: "g2b", type: "mc", marks: 2, diff: 1,
@@ -418,7 +418,7 @@
       answer: 1,
       wrong: { 0: "Showing expenses by their own type is the nature of expense method.", 2: "Splitting fixed and variable costs is a management accounting layout.", 3: "Under the accruals concept, paid and unpaid amounts are both in the same expense line." },
       why: "Grouping by function puts each cost under the activity it serves: cost of sales, distribution costs or administrative expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-06", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
         "Take off the prepaid insurance: $82,700 - $800 = $81,900."
       ],
       why: "Reducing balance applies the rate to carrying amount. Accruals are added and prepayments taken off, so the line shows the year's cost of distribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-07", o: "g2b", type: "num", marks: 2, diff: 3,
@@ -444,7 +444,7 @@
         "Take off the prepaid rates: $103,700 - $1,500 = $102,200."
       ],
       why: "A fall in the allowance reduces the irrecoverable debts expense; only the change in the allowance goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-08", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
       answer: 3,
       wrong: { 0: "This charges a full year, but the loan notes were in issue for six months.", 1: "This is only the interest paid; the rest owed at the year-end is accrued.", 2: "This takes the full year's interest less the amount paid, which is neither the charge nor the accrual." },
       why: "Interest for six months = $120,000 x 7% x 6/12 = $4,200: $2,100 paid and $2,100 accrued.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-09", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
         "The $10,000 declared after the year-end is not a liability at the year-end, so it is not deducted."
       ],
       why: "A dividend is deducted when it becomes a liability; one declared after the reporting date is disclosed, not recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-10", o: "g2b", type: "mc", marks: 2, diff: 1,
@@ -474,7 +474,7 @@
       answer: 0,
       wrong: { 1: "This is only this year's gain; the surplus also holds earlier gains.", 2: "This leaves out this year's gain, which is added through other comprehensive income.", 3: "This treats the gain as a loss and takes it off the surplus." },
       why: "The gain is other comprehensive income and is added to the surplus: $40,000 + $25,000 = $65,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-11", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: 2,
       wrong: { 0: "Share capital is recorded at nominal value only; the extra $0.80 a share is premium.", 1: "The $1 nominal value of each share goes to share capital.", 3: "Amounts received above nominal value go to share premium, not retained earnings." },
       why: "Share capital = 50,000 x $1 = $50,000; share premium = 50,000 x $0.80 = $40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-12", o: "g2b", type: "mr", marks: 2, diff: 3,
@@ -492,7 +492,7 @@
       answer: [1, 3],
       wrong: { 0: "A dividend is a distribution, shown only in the statement of changes in equity.", 2: "A profit on disposal is realised and goes to profit or loss.", 4: "Interest received is income in profit or loss." },
       why: "Revaluation gains go to other comprehensive income; a later fall is set against the same asset's surplus through other comprehensive income, as far as the surplus covers it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-13", o: "g2b", type: "num", marks: 2, diff: 3,
@@ -505,7 +505,7 @@
         "Carriage outwards of $3,100 is a distribution cost and is left out."
       ],
       why: "Inventory is valued at the lower of cost and net realisable value; carriage inwards is in cost of sales, carriage outwards in distribution costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-14", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -514,7 +514,7 @@
       answer: 2,
       wrong: { 0: "Drawings are in neither: a sole trader takes them off capital.", 1: "Both depreciate their non-current assets.", 3: "A sole trader also pays interest on loans and overdrafts." },
       why: "A company is taxed on its own profit, so it shows an income tax expense. A sole trader is taxed personally; the business shows no tax expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-15", o: "g2b", type: "match", marks: 2, diff: 1,
@@ -523,7 +523,7 @@
       cols: ["Drawings", "Dividends", "Capital", "Retained earnings"],
       answer: [3, 0, 2, 1],
       why: "A company keeps profit as retained earnings and pays dividends; a sole trader's interest is capital, reduced by drawings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // g2c: the income tax expense, under- and over-provisions
@@ -536,7 +536,7 @@
         "Income tax expense = $45,000 + $3,500 = $48,500."
       ],
       why: "Paying more than was provided leaves an under-provision, which adds to this year's tax expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-02", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
       answer: 1,
       wrong: { 0: "This is the tax expense; last year's under-provision has already been paid, so it is not owed.", 2: "This is last year's payment, already made.", 3: "This is the under-provision, which is part of the expense, not a liability." },
       why: "The year-end liability is the tax still to be paid on this year's profit: the estimate of $45,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-03", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -554,7 +554,7 @@
       answer: 3,
       wrong: { 0: "This treats the debit balance as an over-provision and takes it off.", 1: "This leaves out last year's under-provision.", 2: "This is only last year's difference, leaving out this year's estimate." },
       why: "A debit balance shows last year's tax was under-provided, so it is added: $27,000 + $1,800 = $28,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-04", o: "g2c", type: "match", marks: 2, diff: 1,
@@ -563,7 +563,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [2, 0, 1, 2],
       why: "Dr Income tax expense, Cr Current tax payable. No cash moves until the tax is paid, and the expense reaches retained earnings only through profit for the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-05", o: "g2c", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
       answer: 2,
       wrong: { 0: "An under-provision leaves a debit balance: more was paid than provided.", 1: "This year's tax is estimated at the year-end and paid later.", 3: "A credit balance left over is the usual result of paying less than the estimate." },
       why: "Less tax was paid than was provided, so part of last year's credit is left; it reduces this year's tax expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-06", o: "g2c", type: "num", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
         "Income tax expense = $26,300 - $1,500 = $24,800."
       ],
       why: "Paying less than was provided leaves an over-provision, which reduces this year's tax expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-07", o: "g2c", type: "mc", marks: 2, diff: 1,
@@ -592,7 +592,7 @@
       answer: 0,
       wrong: { 1: "Tax is not an operating cost; it is taken off after finance costs.", 2: "Tax on profit is part of profit or loss, not other comprehensive income.", 3: "Tax is an expense, not a transaction with owners." },
       why: "Profit before tax less the income tax expense gives profit for the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-08", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -601,7 +601,7 @@
       answer: 2,
       wrong: { 0: "This is the tax expense; the over-provision reduces the charge, not the amount owed.", 1: "This adds the over-provision to the estimate.", 3: "This is only last year's over-provision, which is cleared to the expense." },
       why: "The over-provision is cleared to the tax expense, so the liability is this year's estimate of $26,300.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-09", o: "g2c", type: "mr", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: [0, 1],
       wrong: { 2: "An over-provision is cleared by reducing this year's tax expense.", 3: "A difference in an estimate goes through this year's expense; nothing is restated.", 4: "Last year's tax has been paid; only this year's estimate is owed." },
       why: "The expense is the estimate adjusted for last year's difference; the liability is the estimate alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-10", o: "g2c", type: "num", marks: 2, diff: 2,
@@ -621,7 +621,7 @@
         "Profit for the year = $186,000 - $38,700 = $147,300."
       ],
       why: "A credit balance left on the tax account reduces this year's tax expense, so profit for the year is higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-11", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: 2,
       wrong: { 0: "A sole trader's business has no income tax expense; the owner is taxed personally.", 1: "It is not a cost of running the business.", 3: "The tax has been paid, so nothing is owed; and it is the owner's tax." },
       why: "The business paid the owner's personal tax, so it is a withdrawal by the owner: Dr Drawings, Cr Bank.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-12", o: "g2c", type: "num", marks: 2, diff: 3,
@@ -642,7 +642,7 @@
         "Tax paid = $66,500 - $34,000 = $32,500."
       ],
       why: "The expense credits the tax liability, payments debit it; the payment is the figure that makes the opening and closing balances agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-13", o: "g2c", type: "mc", marks: 2, diff: 3,
@@ -651,7 +651,7 @@
       answer: 1,
       wrong: { 0: "This doubles the debit balance and lowers the expense, the treatment reversed.", 2: "The difference is a change in an estimate, charged to this year's expense, not straight to retained earnings.", 3: "The tax has already been paid; no further cash moves." },
       why: "The debit balance is moved to the expense: Dr Income tax expense, Cr Income tax account, leaving the account clear for this year's estimate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-14", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: 3,
       wrong: { 0: "Leaving out a reduction in the expense makes the expense too high and profit too low.", 1: "The error is the $3,000 left out, counted once.", 2: "The over-provision belongs in this year's tax expense, so profit is changed." },
       why: "The over-provision should reduce the tax expense by $3,000; leaving it out overstates the expense and understates profit by $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2c-15", o: "g2c", type: "num", marks: 2, diff: 3,
@@ -672,7 +672,7 @@
         "The liability is this year's estimate: $50,700."
       ],
       why: "The under-provision is part of the expense but was settled when last year's tax was paid, so only the estimate is owed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // g2d: how the statements link up
@@ -683,7 +683,7 @@
       answer: 1,
       wrong: { 0: "Share capital changes only when shares are issued or bought back.", 2: "The revaluation surplus holds revaluation gains from other comprehensive income.", 3: "Profit raises net assets, which need not be cash." },
       why: "Profit for the year is added to retained earnings in the statement of changes in equity, and the closing figure appears in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-02", o: "g2d", type: "match", marks: 2, diff: 1,
@@ -692,7 +692,7 @@
       cols: ["Current asset", "Current liability", "Equity"],
       answer: [0, 1, 1, 2],
       why: "A prepayment is a current asset; an accrual and the year's tax estimate are current liabilities; a revaluation gain builds the revaluation surplus in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-03", o: "g2d", type: "num", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
         "The $20,000 revaluation gain goes to the revaluation surplus, not retained earnings."
       ],
       why: "Retained earnings take profit for the year less dividends; other comprehensive income goes to the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-04", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -712,7 +712,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the $40,000 share issue, which adds to equity.", 1: "This adds the dividend instead of taking it off.", 3: "This leaves out the dividend paid." },
       why: "Closing equity = $500,000 + $80,000 + $40,000 - $15,000 = $605,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-05", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
       answer: 0,
       wrong: { 1: "Leaving out an expense makes profit too high, not too low.", 2: "An accrual is a liability; no asset is involved.", 3: "The expense belongs to this year, so profit is affected." },
       why: "The missing entry is Dr Repairs, Cr Accruals: without it the expense and the liability are both understated, so profit, and retained earnings, are $3,000 too high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-06", o: "g2d", type: "mr", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       answer: [0, 1],
       wrong: { 2: "Payables are not affected by a change in the value of inventory held.", 3: "The surplus holds revaluation gains on non-current assets.", 4: "No cash moves when inventory is revalued." },
       why: "Higher closing inventory lowers cost of sales and raises profit, so inventory and retained earnings both rise by $5,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-07", o: "g2d", type: "num", marks: 2, diff: 3,
@@ -742,7 +742,7 @@
         "Take off capital introduced, which is not profit: $79,000 - $15,000 = $64,000."
       ],
       why: "Closing net assets = opening net assets + capital introduced + profit - drawings, so profit is the change in net assets adjusted for the owner's own moves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-08", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
       answer: 1,
       wrong: { 0: "A revaluation gain is unrealised and goes to other comprehensive income, not profit.", 2: "Once revalued, land is carried at its revalued amount.", 3: "Other comprehensive income from a revaluation builds the revaluation surplus, not retained earnings." },
       why: "Dr Land $60,000, Cr Revaluation surplus $60,000; the gain is reported in other comprehensive income and carried to the surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-09", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
       answer: 2,
       wrong: { 0: "This takes only this year's charge off cost, leaving out earlier depreciation.", 1: "This is the carrying amount at the start of the year, before this year's charge.", 3: "This applies 20% to cost once, ignoring the accumulated depreciation." },
       why: "Charge = ($50,000 - $18,000) x 20% = $6,400, an expense in profit or loss. Carrying amount = $50,000 - ($18,000 + $6,400) = $25,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-10", o: "g2d", type: "mc", marks: 2, diff: 1,
@@ -769,7 +769,7 @@
       answer: 3,
       wrong: { 0: "Profit is measured on the accruals basis and need not be cash.", 1: "Profit goes to retained earnings, not share capital.", 2: "Income received in advance is a liability and is not yet profit." },
       why: "Under the accounting equation, assets less liabilities equal equity; profit adds to net assets and so to equity through retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-11", o: "g2d", type: "num", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
         "Profit = $95,000 - $72,000 + $9,000 = $32,000."
       ],
       why: "Retained earnings rise by profit for the year and fall by dividends, so the dividend is added back to the increase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-12", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -789,7 +789,7 @@
       answer: 1,
       wrong: { 0: "This is the expense for the nine months to 31 December, which goes to profit or loss.", 2: "This treats the whole payment as prepaid, with no expense this year.", 3: "This counts six months as prepaid; only January to March 20X7 is." },
       why: "Three months (January to March 20X7) are paid in advance: $9,600 x 3/12 = $2,400, a current asset; the other $7,200 is this year's expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-13", o: "g2d", type: "mc", marks: 2, diff: 2,
@@ -798,7 +798,7 @@
       answer: 0,
       wrong: { 1: "This adds the loss instead of taking it off.", 2: "This adds the drawings instead of taking them off.", 3: "This leaves out the drawings." },
       why: "Closing capital = $45,000 - $6,000 loss - $18,000 drawings = $21,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-14", o: "g2d", type: "mr", marks: 2, diff: 1,
@@ -807,7 +807,7 @@
       answer: [1, 3],
       wrong: { 0: "Dividends are transactions with owners, not part of comprehensive income.", 2: "A share issue is a transaction with owners.", 4: "The opening balance comes from last year's statement of financial position." },
       why: "Total comprehensive income, made up of profit for the year and other comprehensive income such as a revaluation gain, is carried into the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2d-15", o: "g2d", type: "num", marks: 2, diff: 2,
@@ -819,13 +819,13 @@
         "Revaluation surplus = $60,000 + $50,000 = $110,000."
       ],
       why: "Each gain is the revalued amount less carrying amount; both go through other comprehensive income into the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-g2-01", area: "g", o: ["g2a", "g2b", "g2c"],
-      scenario: "Thornacre Ltd prepares its financial statements to 31 December 20X6. Extracts from its trial balance are shown below. Still to be dealt with: (1) closing inventory was counted at $48,600; (2) plant is depreciated at 25% a year on the reducing balance, charged to cost of sales; (3) the 8% loan notes were issued on 1 April 20X6 and only the payment shown has been made; (4) a delivery invoice of $2,800 for December has not been recorded; (5) administrative expenses include $12,000 of insurance for the year to 31 March 20X7; (6) a receivable of $1,900 is irrecoverable and is written off to administrative expenses; (7) income tax for the year is estimated at $31,500, and the trial balance shows what is left on the tax account from last year; (8) the land was revalued to $300,000 at 31 December 20X6.",
+      scenario: "Thornacre Ltd prepares its financial statements to 31 December 20X6. Extracts from its trial balance are shown below. Still to be dealt with: (1) closing inventory was counted at $48,600; (2) plant is depreciated at 25% a year on the reducing balance, charged to cost of sales; (3) the 8% loan notes were issued on 1 April 20X6 and only the payment shown has been made; (4) an invoice of $2,800 from a courier for deliveries to customers in December has not been recorded; (5) administrative expenses include $12,000 of insurance for the year to 31 March 20X7; (6) a receivable of $1,900 is irrecoverable and is written off to administrative expenses; (7) income tax for the year is estimated at $31,500, and the trial balance shows what is left on the tax account from last year; (8) the land was revalued to $300,000 at 31 December 20X6.",
       table: { caption: "Thornacre Ltd: trial balance extracts at 31 December 20X6", head: ["Account", "Debit $", "Credit $"], rows: [
         ["Revenue", "", 864000],
         ["Purchases", 471000, ""],
@@ -853,16 +853,16 @@
             "Add plant depreciation: $474,400 + $27,000 = $501,400."
           ],
           why: "Cost of sales is opening inventory plus purchases less closing inventory, plus the costs the company charges to it, here plant depreciation. Reducing balance applies the rate to carrying amount, not cost.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-2", type: "match", marks: 2, diff: 1,
           stem: "Where does each of these items go in Thornacre Ltd's statement of profit or loss and other comprehensive income?",
-          rows: ["The gain on revaluing the land", "Interest owed on the loan notes", "Depreciation of plant", "The unrecorded delivery invoice"],
+          rows: ["The gain on revaluing the land", "Interest owed on the loan notes", "Depreciation of plant", "The unrecorded courier invoice"],
           cols: ["Cost of sales", "Distribution costs", "Finance costs", "Other comprehensive income"],
           answer: [3, 2, 0, 1],
           why: "A revaluation gain is unrealised, so it goes to other comprehensive income, not profit; loan note interest is a finance cost; plant depreciation is charged to cost of sales as stated; delivering goods to customers is a distribution cost.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-3", type: "mc", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
           answer: 2,
           wrong: { 0: "This charges a full year's interest, but the loan notes were only in issue from 1 April, nine months.", 1: "This is only the cash paid; the interest owed but unpaid at the year-end must be accrued.", 3: "This is only the accrual for the unpaid interest, leaving out the $6,000 already paid." },
           why: "Interest is charged for the time the loan notes were in issue: $150,000 x 8% x 9/12 = $9,000, of which $6,000 is paid and $3,000 accrued.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-4", type: "mc", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
           answer: 0,
           wrong: { 1: "This adds the $2,400 credit, treating last year's over-provision as an under-provision.", 2: "This is only this year's estimate; the balance left from last year must be cleared through this year's charge.", 3: "This is only last year's over-provision, leaving out this year's estimate." },
           why: "A credit balance left on the tax account means last year's tax was over-provided. This year's charge is the estimate less the over-provision: $31,500 - $2,400 = $29,100.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-5", type: "num", marks: 3, diff: 3,
@@ -895,7 +895,7 @@
             "Profit for the year = $194,200 - $29,100 income tax = $165,100."
           ],
           why: "Each profit line takes the next costs: operating costs give profit from operations, finance costs give profit before tax, tax gives profit for the year. The revaluation gain is not part of profit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-6", type: "mc", marks: 3, diff: 3,
@@ -904,10 +904,10 @@
           answer: 3,
           wrong: { 0: "This takes the dividend off twice, once from profit and once again in equity.", 1: "This leaves out the $20,000 dividend paid, which is taken from retained earnings.", 2: "This adds the $60,000 revaluation gain, which goes to the revaluation surplus, not retained earnings." },
           why: "Retained earnings = $185,000 opening + $165,100 profit for the year - $20,000 dividend = $330,100. The $60,000 gain is in total comprehensive income but builds the revaluation surplus.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-g2-02", area: "g", o: ["g2a", "g2b"],
@@ -939,7 +939,7 @@
             "Less closing inventory: $207,400 - $19,800 = $187,600."
           ],
           why: "Goods the owner takes are drawings, not a cost of the business, so they come out of purchases. Carriage inwards is part of the cost of buying goods, so it belongs in cost of sales.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-02-2", type: "mc", marks: 2, diff: 2,
@@ -948,7 +948,7 @@
           answer: 2,
           wrong: { 0: "This uses sales of $312,000 without taking off sales returns of $4,200.", 1: "This leaves the $1,500 of goods taken for own use in cost of sales.", 3: "This leaves carriage inwards out of cost of sales, as if it were an expense below gross profit." },
           why: "Revenue is sales less sales returns: $312,000 - $4,200 = $307,800. Gross profit = $307,800 - $187,600 = $120,200.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-02-3", type: "match", marks: 2, diff: 1,
@@ -957,7 +957,7 @@
           cols: ["Debit", "Credit", "No entry"],
           answer: [0, 1, 2, 2],
           why: "Dr Drawings, Cr Purchases $1,500: the goods leave the business for the owner. They were taken before the count, so closing inventory already excludes them. Drawings reduce capital only when closed off at the year-end, not in this journal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-02-4", type: "num", marks: 2, diff: 2,
@@ -970,7 +970,7 @@
             "Expense = $2,000 written off + $100 increase = $2,100."
           ],
           why: "The debt is written off first, then the allowance is set on what remains; only the change in the allowance, not its whole balance, goes to the statement of profit or loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-02-5", type: "num", marks: 3, diff: 3,
@@ -984,7 +984,7 @@
             "Net profit = $120,200 gross profit - $76,050 = $44,150."
           ],
           why: "Under the accruals concept each expense is the cost of the year: the prepaid rent is taken out, the unpaid electricity added. Depreciation on cost is the same each year; drawings are never an expense.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-02-6", type: "mc", marks: 3, diff: 2,
@@ -993,10 +993,10 @@
           answer: 1,
           wrong: { 0: "This takes off only the cash drawings of $22,000, leaving out the $1,500 of goods taken.", 2: "This leaves drawings out; they reduce what the business owes the owner.", 3: "This adds drawings to capital, when they are taken away from it." },
           why: "Closing capital = opening capital + net profit - drawings = $58,000 + $44,150 - ($22,000 + $1,500) = $78,650.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

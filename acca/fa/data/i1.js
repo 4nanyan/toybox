@@ -70,7 +70,7 @@
       answer: 3,
       wrong: { 0: "Checking for errors is the job of controls and audit; a ratio cannot prove figures are right.", 1: "Tax is computed under tax rules, not by ratio analysis.", 2: "Ratios add to the statements; they do not replace the figures." },
       why: "Ratios relate figures to each other so they can be compared across periods and businesses of different sizes, pointing users to strengths, weaknesses and matters to look into.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-02", o: "i1a", type: "match", marks: 2, diff: 1,
@@ -79,7 +79,7 @@
       cols: ["Profitability", "Liquidity", "Efficiency", "Financial position"],
       answer: [0, 1, 2, 3],
       why: "Gross margin measures profit earned on sales; the current ratio short-term ability to pay; the collection period how well credit is managed; gearing how far the business is financed by debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-03", o: "i1a", type: "mr", marks: 2, diff: 2,
@@ -94,7 +94,7 @@
       answer: [0, 2],
       wrong: { 1: "Ratios remove the effect of size, which is one of their main uses.", 3: "One-off transactions do distort ratios; that is a limitation, but the statement says the opposite.", 4: "Ratios show that something changed, rarely why; the statement overstates what they do." },
       why: "Published statements describe the past, and differences in policies (depreciation, inventory valuation, revaluation) make comparisons between businesses less reliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-04", o: "i1a", type: "match", marks: 2, diff: 1,
@@ -108,7 +108,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A ratio gains meaning from comparison, for example with an industry average. Ratios show where change happened, not why. Because they relate figures to each other, they allow businesses of different sizes to be compared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-05", o: "i1a", type: "mc", marks: 2, diff: 1,
@@ -117,7 +117,7 @@
       answer: 0,
       wrong: { 1: "Auditing is an independent examination of the records, not something ratios do.", 2: "The tax return follows tax rules; ratios play no part in it.", 3: "Ratios use the profit figure; they cannot prove it is right." },
       why: "Ratios highlight changes and differences; explaining them needs further information, so their value is in pointing to the right questions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-06", o: "i1a", type: "mc", marks: 2, diff: 2,
@@ -131,7 +131,7 @@
       answer: 2,
       wrong: { 0: "These measure working capital management, of more interest to managers and suppliers than to a long-term lender.", 1: "Margins show trading profitability but not whether interest and the loan can be covered.", 3: "Dividends go to shareholders; a lender wants to know the business can pay interest and is not over-borrowed." },
       why: "A long-term lender wants to know the business can meet interest from profit (interest cover) and how much debt it already carries (gearing).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-07", o: "i1a", type: "mc", marks: 2, diff: 2,
@@ -140,7 +140,7 @@
       answer: 3,
       wrong: { 0: "Return on capital employed measures overall profitability, not the ability to pay debts due soon.", 1: "A business can have a good margin and still be short of cash to pay suppliers.", 2: "This shows how well non-current assets generate sales, not short-term solvency." },
       why: "A supplier giving short credit cares about the customer's ability to pay debts as they fall due, which liquidity ratios such as the current ratio and quick ratio measure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-08", o: "i1a", type: "mc", marks: 2, diff: 2,
@@ -149,7 +149,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a seasonal business may have unusual inventory and receivables at the year end.", 1: "Statement 1 is also correct: for example, paying suppliers just before the year end can change the current ratio.", 3: "Both are recognised limitations of ratios based on year-end figures." },
       why: "Ratios use figures at one date. Transactions timed around that date, or a year end at a busy or quiet season, can give a picture that is not typical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-09", o: "i1a", type: "mc", marks: 2, diff: 3,
@@ -163,7 +163,7 @@
       answer: 1,
       wrong: { 0: "Revaluation raises assets and depreciation, changing return and gearing ratios, so it does limit comparison.", 2: "Year ends in different seasons give different levels of inventory and receivables, so it limits comparison.", 3: "Ratios worked out on different bases cannot be compared like for like." },
       why: "Ratios relate figures to each other, which removes the effect of size. Differences in policies, timing and definitions remain and do limit comparison.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-10", o: "i1a", type: "mc", marks: 2, diff: 1,
@@ -177,7 +177,7 @@
       answer: 2,
       wrong: { 0: "Legal form is a decision about ownership and liability, not a use of ratio analysis.", 1: "An audit is an independent check required by law for many companies; analysis cannot replace it.", 3: "Sales tax rates are set by the tax authority, not by the business." },
       why: "Managers compare actual ratios with budgets, targets and earlier periods to find areas that need action, such as falling margins or slow-paying customers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-11", o: "i1a", type: "mc", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
       answer: 0,
       wrong: { 1: "Longer credit terms would raise the collection period, not lower it.", 2: "Inventory holding is measured by a different ratio and does not change the collection period.", 3: "Paying suppliers later changes the payables payment period, not the receivables collection period." },
       why: "The collection period shows on average how long credit customers take to pay. A fall means cash is collected sooner, which often follows better credit control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-12", o: "i1a", type: "mc", marks: 2, diff: 1,
@@ -200,7 +200,7 @@
       answer: 1,
       wrong: { 0: "Inter-firm comparison sets a business against others, not against its own past.", 2: "Variance analysis compares actual results with a budget or standard for one period.", 3: "Sensitivity analysis tests how a result changes when one input changes." },
       why: "Trend analysis follows the same ratios over time to show whether performance and position are improving or getting worse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-13", o: "i1a", type: "mr", marks: 2, diff: 1,
@@ -215,7 +215,7 @@
       answer: [0, 2],
       wrong: { 1: "More decimal places add precision but no context.", 3: "Two unrelated ratios measure different things, so setting one against the other says little.", 4: "Including sales tax distorts the figures, as it is collected for the tax authority and is not the business's income." },
       why: "A ratio gains meaning from comparison with a benchmark: the business's own past (trend) or similar businesses (industry average).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-14", o: "i1a", type: "match", marks: 2, diff: 2,
@@ -229,7 +229,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Different policies for valuation, inventory and depreciation change profit and asset figures, so ratios are not like for like. Size alone does not limit the comparison, because ratios remove its effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i1a-15", o: "i1a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 3,
       wrong: { 0: "This compares gross profit in money, which reflects size, not profit on each $1 of sales.", 1: "A margin removes the effect of size, so the two can be compared.", 2: "Higher revenue says nothing about the profit earned on each $1 of it." },
       why: "Gross profit margin = gross profit / revenue: Abbot $40,000 / $200,000 = 20%; Beckford $90,000 / $600,000 = 15%. Abbot earns 20 cents per $1 of sales, Beckford 15 cents.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

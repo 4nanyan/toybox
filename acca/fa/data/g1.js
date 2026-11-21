@@ -65,7 +65,7 @@
         { h: "Current assets", t: "**Closing inventory** (lower of cost and net realisable value), **receivables less the closing allowance**, **prepayments** and **cash at bank**. An overdraft is not an asset." },
         { h: "Liabilities", t: "**Current:** payables, accruals, income tax owed, overdraft, the part of a loan due within 12 months. **Non-current:** loans and loan notes due after 12 months." },
         { h: "Equity: company", t: "Share capital and share premium, revaluation surplus, and **retained earnings = opening + profit for the year - dividends paid**. Dividends paid are not an expense." },
-        { h: "Equity: sole trader", t: "**Closing capital = opening capital + capital introduced + profit - drawings** (cash and goods taken). It must equal net assets." },
+        { h: "Equity: sole trader", t: "**Closing capital = opening capital + capital introduced + profit - drawings**. Drawings include goods taken, recorded at cost: debit drawings, credit purchases. Closing capital must equal net assets." },
         { h: "Check it balances", t: "Total assets must equal equity plus liabilities. If not, an adjustment has been made on one side only." }
       ],
       visual: {
@@ -84,7 +84,8 @@
         { t: "Prepayment", d: "An expense paid before the period it relates to: a current asset." },
         { t: "Accrual", d: "An expense of the period not yet paid or recorded: a current liability." },
         { t: "Retained earnings", d: "A company's accumulated profits less dividends paid, part of equity." },
-        { t: "Net current assets", d: "Current assets less current liabilities." }
+        { t: "Net current assets", d: "Current assets less current liabilities." },
+        { t: "Share premium", d: "The amount received for shares above their nominal value; share capital takes only the nominal value." }
       ],
       example: {
         scenario: "Brindle Ltd's adjusted balances: plant at cost $90,000, accumulated depreciation $30,000, inventory $12,000, receivables $15,000 with an allowance of $600, cash $4,000, payables $9,500, accrued expenses $700, income tax owed $5,200, loan notes repayable in six years $20,000, share capital $40,000.",
@@ -104,7 +105,8 @@
         { wrong: "Deduct the increase in the allowance from receivables.", right: "Deduct the whole closing allowance; the increase goes to profit or loss." },
         { wrong: "All of a loan is non-current.", right: "The part due within 12 months is a current liability." },
         { wrong: "Dividends paid are a company expense.", right: "They come out of retained earnings, not profit." },
-        { wrong: "An overdraft is shown as negative cash in current assets.", right: "It is a current liability." }
+        { wrong: "An overdraft is shown as negative cash in current assets.", right: "It is a current liability." },
+        { wrong: "Add last year's tax under-provision to the liability.", right: "Once last year's tax is paid, the liability is this year's estimate; the under-provision goes in this year's charge." }
       ],
       check: {
         q: "Where does a prepayment of insurance appear in the statement of financial position?",
@@ -123,7 +125,7 @@
       answer: 2,
       wrong: { 0: "This adds liabilities to assets; equity is what is left after liabilities are taken away.", 1: "Liabilities are not the sum of assets and the owners' stake.", 3: "This reverses the equation: liabilities are part of what funds the assets." },
       why: "Every asset is funded by the owners (equity) or by others (liabilities), so assets = equity + liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-02", o: "g1a", type: "num", marks: 2, diff: 1,
@@ -131,7 +133,7 @@
       answer: { value: 54500, dp: 0, unit: "$" },
       steps: ["Capital = assets - liabilities.", "$84,000 - $29,500 = $54,500."],
       why: "Rearranging the accounting equation, equity (capital) equals net assets: total assets less total liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-03", o: "g1a", type: "match", marks: 2, diff: 2,
@@ -140,7 +142,7 @@
       cols: ["Assets and liabilities rise", "Assets and equity rise", "Assets and equity fall", "Total assets unchanged"],
       answer: [0, 1, 2, 3],
       why: "Credit purchases add inventory and a payable. Capital introduced adds cash and equity. Rent is an expense, cutting cash and profit. Buying a printer swaps cash for equipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-04", o: "g1a", type: "num", marks: 2, diff: 2,
@@ -152,7 +154,7 @@
         "Profit = $12,300 + drawings $9,000 - capital introduced $5,000 = $16,300."
       ],
       why: "Capital rises with profit and money paid in and falls with drawings, so profit is the change in net assets plus drawings less capital introduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-05", o: "g1a", type: "mc", marks: 2, diff: 1,
@@ -161,7 +163,7 @@
       answer: 1,
       wrong: { 0: "The holiday is not a business expense, so it must not reduce profit.", 2: "Money left the business, so the bank is credited, not debited.", 3: "Business money was used, so the bank account must be credited." },
       why: "The business entity concept keeps the owner's spending out of the business's expenses. Business money taken for personal use is drawings, which reduce capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-06", o: "g1a", type: "mc", marks: 2, diff: 1,
@@ -170,7 +172,7 @@
       answer: 3,
       wrong: { 0: "IAS 2 covers how inventory is measured, not the layout of the whole statement.", 1: "IAS 16 covers the recognition and depreciation of non-current assets.", 2: "IAS 37 covers provisions and contingencies." },
       why: "IAS 1 sets the content and structure of financial statements, including the minimum line items and the current and non-current classification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-07", o: "g1a", type: "match", marks: 2, diff: 2,
@@ -179,7 +181,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "IAS 1 requires comparatives, a current and non-current split (unless a liquidity order is more useful) and minimum line items including inventories. Offsetting is allowed only when a standard requires or permits it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-08", o: "g1a", type: "mr", marks: 2, diff: 2,
@@ -188,7 +190,7 @@
       answer: [0, 2],
       wrong: { 1: "This is the inventory rule in IAS 2, applying prudence, not the entity concept.", 3: "This is the accruals concept.", 4: "This is historical cost accounting." },
       why: "The business entity concept separates the business from its owner: only business assets are recorded, and anything the owner takes is drawings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-09", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -197,7 +199,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the shareholders' private property is not the company's.", 1: "Statement 1 is also correct: the company owes the loan back to the shareholder.", 3: "Both follow from the company being a separate entity." },
       why: "A company is an entity apart from its owners: money it borrows from a shareholder is owed back, a liability, and the owners' private assets are not its assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-10", o: "g1a", type: "num", marks: 2, diff: 2,
@@ -208,7 +210,7 @@
         "Reserves = $416,000 - share capital $200,000 = $216,000."
       ],
       why: "Equity is net assets: total assets less all liabilities, current and non-current. Reserves are equity other than share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-11", o: "g1a", type: "mc", marks: 2, diff: 1,
@@ -217,7 +219,7 @@
       answer: 1,
       wrong: { 0: "Share premium is the amount shareholders paid above nominal value, part of equity.", 2: "A revaluation surplus is a reserve within equity.", 3: "Retained earnings are accumulated profits, part of equity." },
       why: "Loan notes are borrowings that must be repaid with interest: a liability, current or non-current, not the owners' stake.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-12", o: "g1a", type: "match", marks: 2, diff: 2,
@@ -226,7 +228,7 @@
       cols: ["Current", "Non-current"],
       answer: [0, 0, 1, 1],
       why: "Items realised or settled within 12 months or the normal operating cycle are current. Long-term borrowings and assets used over several years are non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-13", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +237,7 @@
       answer: 3,
       wrong: { 0: "The profit was recognised when the sale was made; collecting the debt adds no profit.", 1: "No liability is involved: Ashby is owed the money, it does not owe it.", 2: "Ashby takes on no debt by being paid." },
       why: "Cash rises by $3,000 and receivables fall by $3,000: one asset replaces another, so total assets and the equation are unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-14", o: "g1a", type: "mc", marks: 2, diff: 3,
@@ -244,7 +246,7 @@
       answer: 0,
       wrong: { 1: "This adds the $5,000 rise in net assets to profit instead of taking it away.", 2: "This is the rise in net assets, not the drawings.", 3: "This adds profit to closing net assets without subtracting opening capital." },
       why: "Closing capital = opening capital + profit - drawings, so drawings = $36,000 + $22,000 - $41,000 = $17,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-15", o: "g1a", type: "mr", marks: 2, diff: 2,
@@ -253,7 +255,7 @@
       answer: [1, 3],
       wrong: { 0: "Cash and payables both fall; equity is untouched.", 2: "Cash and liabilities both rise; equity is untouched.", 4: "Non-current assets and payables both rise; equity is untouched." },
       why: "Goods taken by the owner are drawings, and an irrecoverable debt is an expense that lowers profit; both reduce capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g1b: preparing the statement of financial position
     {
@@ -267,7 +269,7 @@
         "Net current assets = $41,600 - $26,900 = $14,700."
       ],
       why: "Net current assets are current assets less current liabilities. The overdraft is a current liability, not negative cash within current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-02", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -276,7 +278,7 @@
       answer: 3,
       wrong: { 0: "Only the instalment due within 12 months is current.", 1: "The instalment due on 31 December 20X7 falls within 12 months, so it is current.", 2: "The split is reversed: one instalment falls due within a year, four after it." },
       why: "The $10,000 due on 31 December 20X7 is within 12 months of the year end: a current liability. The remaining $40,000 is due later: non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-03", o: "g1b", type: "num", marks: 2, diff: 2,
@@ -288,7 +290,7 @@
         "Carrying amount at the year end = $126,000 - $18,900 = $107,100."
       ],
       why: "Reducing balance depreciation is charged on the opening carrying amount, and the statement shows cost less all depreciation to the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-04", o: "g1b", type: "match", marks: 2, diff: 1,
@@ -297,7 +299,7 @@
       cols: ["Non-current assets", "Current assets", "Equity", "Current liabilities"],
       answer: [2, 3, 1, 0],
       why: "A revaluation surplus is a reserve within equity. Tax owed is a current liability. Rent paid in advance is a prepayment, a current asset. A van used for years is a non-current asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-05", o: "g1b", type: "num", marks: 2, diff: 2,
@@ -309,7 +311,7 @@
         "Net receivables = $38,000 - $1,140 = $36,860."
       ],
       why: "The irrecoverable debt is removed first; the allowance is then worked on what remains and the whole closing allowance is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-06", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -318,7 +320,7 @@
       answer: 2,
       wrong: { 0: "Thorne paid less than the year's rent, so it owes money: an accrual, not a prepayment.", 1: "Two months are unpaid ($18,000 - $15,000 = $3,000), not one.", 3: "This is the amount paid, which is an expense, not an amount paid in advance." },
       why: "The year's rent is 12 x $1,500 = $18,000. Only $15,000 was paid, so $3,000 is owed at the year end: an accrual in current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-07", o: "g1b", type: "num", marks: 2, diff: 1,
@@ -326,7 +328,7 @@
       answer: { value: 80500, dp: 0, unit: "$" },
       steps: ["Retained earnings = $64,000 + $28,500 - $12,000 = $80,500."],
       why: "Profit for the year is added to retained earnings and dividends paid are taken from them; dividends are not an expense in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-08", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -335,7 +337,7 @@
       answer: 2,
       wrong: { 0: "Only the nominal value goes to share capital; the rest is share premium.", 1: "The amounts are swapped: nominal value is $0.50 a share, the premium $0.70.", 3: "The amount above nominal value goes to share premium, not retained earnings." },
       why: "Share capital = 100,000 x $0.50 = $50,000. Share premium = 100,000 x ($1.20 - $0.50) = $70,000. Cash rises by $120,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-09", o: "g1b", type: "num", marks: 2, diff: 2,
@@ -346,7 +348,7 @@
         "Closing capital = $31,000 + $5,000 + $18,400 - $15,000 = $39,400."
       ],
       why: "Closing capital = opening capital + capital introduced + profit - drawings, and drawings include goods taken as well as cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-10", o: "g1b", type: "mc", marks: 2, diff: 3,
@@ -355,7 +357,7 @@
       answer: 1,
       wrong: { 0: "This is this year's tax charge in profit or loss, including last year's under-provision.", 2: "This takes the under-provision off the estimate; last year's tax has already been paid.", 3: "This is only the under-provision, which was settled when the $16,200 was paid." },
       why: "Last year's tax is fully paid, so only this year's estimate of $18,000 is owed. The $1,200 under-provision is added to the charge in profit or loss, not to the liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-11", o: "g1b", type: "mr", marks: 2, diff: 1,
@@ -364,7 +366,7 @@
       answer: [0, 3],
       wrong: { 1: "Insurance paid in advance is a prepayment, a current asset.", 2: "Loan notes due in five years are a non-current liability.", 4: "Share premium is part of equity." },
       why: "Unbilled electricity is an accrual owed within a year, and an overdraft is repayable on demand: both current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-12", o: "g1b", type: "num", marks: 2, diff: 1,
@@ -375,7 +377,7 @@
         "(Loan notes are a liability and are left out.)"
       ],
       why: "A company's equity is its share capital and reserves (share premium, revaluation surplus, retained earnings). Loan notes are borrowings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-13", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -385,7 +387,7 @@
       answer: 3,
       wrong: { 0: "This uses cost for every line, ignoring that seed trays are worth less than they cost.", 1: "This uses net realisable value for every line, which overstates ornaments and compost.", 2: "This takes the higher of the two figures for each line." },
       why: "IAS 2 values each line at the lower of cost and net realisable value: $4,000 + $2,900 + $2,700 = $9,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-14", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -394,7 +396,7 @@
       answer: 0,
       wrong: { 1: "Leaving out a prepayment makes assets too low, not too high.", 2: "This is correct double entry and creates no difference.", 3: "Counting a payable twice makes liabilities too high, so the assets side would be short." },
       why: "Charging the accrual lowers profit and equity by $1,800; leaving it out of liabilities means nothing on that side replaces it, so equity plus liabilities is $1,800 short.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-15", o: "g1b", type: "num", marks: 2, diff: 3,
@@ -408,7 +410,7 @@
         "Equity = $223,300 - $93,700 = $129,600."
       ],
       why: "Equity equals net assets: total assets (carrying amount of non-current assets plus current assets) less all liabilities, current and non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -446,7 +448,7 @@
             'Carrying amount = $460,000 - $154,000 = $306,000.'
           ],
           why: 'Straight-line depreciation is charged on cost, whatever has already been charged. The statement of financial position shows cost less all accumulated depreciation to date.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-01-2', type: 'num', marks: 3, diff: 2,
@@ -459,7 +461,7 @@
             '(The allowance rises by $3,710 - $2,600 = $1,110, an expense in profit or loss; it does not change the closing figure.)'
           ],
           why: 'The irrecoverable debt is removed from receivables first, and the allowance is worked on what is left. The closing allowance, not the year\'s increase, is deducted in the statement of financial position.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-01-3', type: 'mc', marks: 2, diff: 2,
@@ -472,7 +474,7 @@
             3: 'This works the 5% allowance on $76,000 and never writes off the $1,800 debt.'
           },
           why: 'Closing inventory $47,500 + net receivables $70,490 + insurance prepaid $3,600 (9/12 x $4,800) + cash $14,300 = $135,890.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-01-4', type: 'num', marks: 2, diff: 2,
@@ -485,7 +487,7 @@
             '(The loan notes are repayable in 20Y4, so they are a non-current liability.)'
           ],
           why: 'Expenses owed at the year end (accruals) and the tax due on the year\'s profit are current liabilities. Loan notes repayable more than a year ahead are non-current.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-01-5', type: 'num', marks: 4, diff: 3,
@@ -500,7 +502,7 @@
             'Profit for the year = $114,240 - tax $26,500 = $87,740.'
           ],
           why: 'Every year-end adjustment changes profit: closing inventory lowers cost of sales, the prepayment lowers expenses, and the accrual, depreciation, irrecoverable debts, interest and tax are charged. The dividend is not an expense.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-01-6', type: 'mc', marks: 2, diff: 2,
@@ -513,10 +515,10 @@
             3: 'This adds profit before tax; the $26,500 tax charge must come off first.'
           },
           why: 'Closing retained earnings = opening $72,800 + profit for the year $87,740 - dividend paid $20,000 = $140,540. Dividends go through the statement of changes in equity, not profit or loss.',
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: 'mtq-g1-02', area: 'g', o: ['g1a', 'g1b'],
@@ -549,7 +551,7 @@
           cols: ['Debit', 'Credit', 'No entry'],
           answer: [0, 1, 2, 2],
           why: 'The business entity concept keeps the business apart from its owner, so goods she takes are drawings: debit drawings and credit purchases at cost, $600. No sale has been made, and the closing count already excludes them.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-02-2', type: 'mc', marks: 2, diff: 2,
@@ -562,7 +564,7 @@
             2: 'This deducts only the opening accumulated depreciation, with no charge for the year.'
           },
           why: 'Van: ($36,000 - $12,600) x 25% = $5,850, leaving $17,550. Fixtures: 10% x $22,000 = $2,200, leaving $22,000 - $8,600 = $13,400. Total $17,550 + $13,400 = $30,950.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-02-3', type: 'num', marks: 3, diff: 2,
@@ -576,7 +578,7 @@
             '(The bank account is overdrawn, so it is a current liability, not an asset.)'
           ],
           why: 'Current assets are closing inventory, receivables net of the closing allowance and amounts paid in advance. An overdraft is money owed to the bank and sits in current liabilities.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-02-4', type: 'num', marks: 2, diff: 2,
@@ -587,7 +589,7 @@
             'Current liabilities = bank overdraft $3,180 + trade payables $8,940 + accrual $580 = $12,700.'
           ],
           why: 'Only the two months of the bill that fall in the year are accrued. The overdraft, payables and the accrual are all owed within a year.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-02-5', type: 'num', marks: 4, diff: 3,
@@ -602,7 +604,7 @@
             'Profit = $95,650 - $49,480 - $8,050 - $350 = $37,770.'
           ],
           why: 'Goods taken by the owner are removed from purchases, which raises profit. The allowance falls from $520 to $420, and that $100 decrease is credited against the irrecoverable debts expense.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-02-6', type: 'mc', marks: 2, diff: 2,
@@ -615,10 +617,10 @@
             3: 'This adds drawings to capital; drawings reduce what the business owes the owner.'
           },
           why: 'Closing capital = opening capital $24,710 + profit $37,770 - drawings ($24,000 + $600) = $37,880, which equals net assets: $30,950 + $19,630 - $12,700.',
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

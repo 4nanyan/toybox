@@ -124,7 +124,7 @@
       answer: [0, 2],
       wrong: { 1: "Delivery costs are distribution costs, deducted after gross profit.", 3: "Irrecoverable debts are an operating expense below gross profit.", 4: "Overstated closing inventory lowers cost of sales and so raises the gross margin." },
       why: "Gross margin falls when selling prices fall relative to the cost of goods sold, or when that cost rises without a matching price rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-02", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -139,7 +139,7 @@
       answer: 3,
       wrong: { 0: "This swaps the two years: 20X8 is the later, longer period.", 1: "Receivables rose by 50% but sales by only 20%, so the period lengthened.", 2: "The figures are right, but a longer period means customers take longer to pay." },
       why: "20X7: $40,000 ÷ $365,000 x 365 = 40 days. 20X8: $60,000 ÷ $438,000 x 365 = 50 days. Customers now take 10 days longer to pay on average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-03", o: "i3a", type: "num", marks: 2, diff: 3,
@@ -152,7 +152,7 @@
         "Fall = 16.0 - 14.0 = 2.0 percentage points."
       ],
       why: "Profit rose 13.75%, but capital employed rose 30%, so the return on each $1 of capital fell, perhaps because new finance has not yet earned a full year's profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-04", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -166,7 +166,7 @@
       answer: 2,
       wrong: { 0: "Operating profit is about the same; the change comes from finance costs, not operations.", 1: "Interest cover says nothing about liquidity, and the loan cash may already be spent.", 3: "Interest cover uses profit before interest; nothing shows a change in gross margin." },
       why: "With PBIT unchanged, a fall in cover means finance costs have risen sharply: a fall in profit would now put interest payments at risk, so lenders and shareholders face more risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-05", o: "i3a", type: "match", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       cols: ["Improvement", "Concern"],
       answer: [1, 1, 0, 0],
       why: "Perishable goods held longer risk spoiling. Paying well beyond terms risks losing supply and suggests a cash shortage. Higher cover means interest is safer. Cheaper purchases widen the gross margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-06", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       answer: 1,
       wrong: { 0: "A steady ratio over years, in a business paid in cash daily, does not point to failure.", 2: "Fast-selling inventory gives a low current ratio, not a sign of slow stock.", 3: "Gearing concerns long-term debt, which the current ratio does not measure." },
       why: "A supermarket is paid in cash at once, sells inventory quickly and buys on credit, so its current liabilities can exceed its current assets safely. Ratios must be judged against the industry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-07", o: "i3a", type: "num", marks: 2, diff: 2,
@@ -207,7 +207,7 @@
         "Gearing = $240,000 ÷ ($240,000 + $375,000) x 100 = 39.0%."
       ],
       why: "Under the definition given, only long-term debt is counted, compared with total long-term finance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-08", o: "i3a", type: "mc", marks: 2, diff: 3,
@@ -221,7 +221,7 @@
       answer: 0,
       wrong: { 1: "The surplus raises equity, the denominator of gearing, so gearing falls.", 2: "Profit is unchanged while capital employed rises, so ROCE falls.", 3: "The revaluation surplus is part of equity and so of capital employed, so ROCE changes." },
       why: "The revaluation surplus adds to equity. Capital employed rises with profit unchanged, so ROCE falls; debt is now a smaller share of equity, so gearing falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-09", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
       answer: 2,
       wrong: { 0: "Debt has been replaced by equity, so gearing falls and interest cover rises.", 1: "With less debt there is less interest next year, so cover rises.", 3: "Debt fell and equity rose, so gearing changes." },
       why: "Replacing debt with equity lowers gearing. Next year there is less interest to pay from the same profit, so interest cover rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-10", o: "i3a", type: "match", marks: 2, diff: 3,
@@ -244,7 +244,7 @@
       cols: ["Increase", "Decrease", "No change"],
       answer: [1, 0, 2, 1],
       why: "Profit and revenue are unchanged but capital employed rises by the new loan, so ROCE and asset turnover fall. More long-term debt raises gearing. No cash or current item moved, so the current ratio is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-11", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -258,7 +258,7 @@
       answer: 3,
       wrong: { 0: "Longer credit terms would lengthen the period, not shorten it.", 1: "Heavy sales just before the year end raise year-end receivables and lengthen the period.", 2: "A lower allowance raises net receivables, which lengthens the period." },
       why: "An early settlement discount encourages customers to pay sooner, so less is owed at the year end relative to credit sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-12", o: "i3a", type: "mc", marks: 2, diff: 3,
@@ -272,7 +272,7 @@
       answer: 0,
       wrong: { 1: "Buying less would lower inventory and shorten the holding period.", 2: "Customer payment is shown by receivables days, not by inventory or margin.", 3: "Debt repayment affects gearing, not inventory days or gross margin." },
       why: "Inventory piling up while margins shrink points to goods that do not sell at full price; such items may be worth less than cost and need writing down to net realisable value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-13", o: "i3a", type: "num", marks: 2, diff: 1,
@@ -283,7 +283,7 @@
         "$58,000 ÷ $412,000 x 365 = 51.4 days, which is 51 days."
       ],
       why: "Inventory is compared with cost of sales, both at cost, to give the average number of days goods are held before sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-14", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
       answer: 1,
       wrong: { 0: "The current ratio fell, from 1.80:1 to 1.50:1.", 2: "The quick ratio fell from 1.00:1 to 0.57:1.", 3: "Current liabilities grew faster than current assets, so both ratios fell." },
       why: "Current ratio: 180 ÷ 100 = 1.80 to 210 ÷ 140 = 1.50. Quick ratio: 100 ÷ 100 = 1.00 to 80 ÷ 140 = 0.57. The growth in current assets was nearly all inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3a-15", o: "i3a", type: "mc", marks: 2, diff: 3,
@@ -313,7 +313,7 @@
       answer: 2,
       wrong: { 0: "Zeal's margin is higher (20% against 5%), but its ROCE is lower: 12% against 15%.", 1: "ROCE differs: 15% for Yarrow and 12% for Zeal.", 3: "Yarrow's margin is lower, but its ROCE is higher thanks to asset turnover." },
       why: "Yarrow: margin 5%, asset turnover 3.0, ROCE 15%. Zeal: margin 20%, asset turnover 0.6, ROCE 12%. Yarrow works its capital much harder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // i3b: drawing and presenting conclusions
@@ -330,7 +330,7 @@
       answer: [0, 2],
       wrong: { 1: "Ratios can be worked out for sole traders and partnerships from their own statements.", 3: "Ratios can be calculated from any statements, audited or not.", 4: "Comparing businesses of different sizes is a main benefit of ratios." },
       why: "Different accounting policies and old historical costs both change the figures without any change in performance, so the companies are not compared like for like.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-02", o: "i3b", type: "mc", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
       answer: 3,
       wrong: { 0: "Inventory is at its lowest just after the selling season, so inventory days look short.", 1: "Gearing compares long-term debt and equity, which seasonal trade does not change at the year end.", 2: "The margin covers the whole year's trade, so the choice of year end does not overstate it." },
       why: "Just after its peak season, inventory is low and cash from Christmas sales is high, so the one-day position flatters liquidity compared with the rest of the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-03", o: "i3b", type: "match", marks: 2, diff: 1,
@@ -353,7 +353,7 @@
       cols: ["Gearing and interest cover", "Liquidity ratios", "Profitability ratios"],
       answer: [0, 1, 2],
       why: "A long-term lender asks whether more debt can be carried and its interest paid; a supplier asks whether the bill will be paid soon; an investor asks what return the business earns.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-04", o: "i3b", type: "mc", marks: 2, diff: 1,
@@ -367,7 +367,7 @@
       answer: 1,
       wrong: { 0: "A supermarket is a different business with different normal margins.", 2: "Inflation is not a benchmark for a margin, which is already a percentage of sales.", 3: "ROCE is a different ratio; comparing it with a margin says nothing about whether the margin is good." },
       why: "A ratio is judged against a benchmark prepared on a similar basis: businesses in the same industry in the same period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-05", o: "i3b", type: "mc", marks: 2, diff: 1,
@@ -381,7 +381,7 @@
       answer: 2,
       wrong: { 0: "Numbers without explanation leave a non-accountant unable to act.", 1: "Leaving out the bad news gives a misleading picture.", 3: "Formulas do not tell her what the results mean for her shop." },
       why: "A useful report is aimed at the user: it picks the changes that matter, explains them in plain words with likely causes, and says what to do or check next.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-06", o: "i3b", type: "match", marks: 2, diff: 2,
@@ -395,7 +395,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A statement of financial position shows one date. Ratios show what changed, not why. Policy choices change profit and carrying amounts. Inflation changes figures between years, so it distorts year-on-year comparison.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-07", o: "i3b", type: "mc", marks: 2, diff: 3,
@@ -404,7 +404,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: old assets at low historical cost make capital employed small and ROCE high.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: the revaluation surplus raises capital employed and extra depreciation lowers profit." },
       why: "Revaluation raises capital employed and usually depreciation, lowering ROCE. Old, largely depreciated assets at historical cost make capital employed small, so ROCE tends to look higher, not lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-08", o: "i3b", type: "mc", marks: 2, diff: 1,
@@ -418,7 +418,7 @@
       answer: 0,
       wrong: { 1: "There is no single right figure; normal ratios differ by industry.", 2: "The current ratio is the main liquidity ratio.", 3: "The share price says nothing about whether short-term debts can be paid." },
       why: "A ratio becomes meaningful when compared with a benchmark: the trend over past years, competitors or an industry average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-09", o: "i3b", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 2,
       wrong: { 0: "Different policies make figures not like for like: a limitation.", 1: "A seasonal year end can give untypical figures: a limitation.", 3: "Old historical costs distort capital employed and ROCE: a limitation." },
       why: "Expressing results as ratios removes the effect of size, which is a main benefit of ratio analysis, not a limitation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-10", o: "i3b", type: "mc", marks: 2, diff: 2,
@@ -446,11 +446,11 @@
       answer: 3,
       wrong: { 0: "The high current ratio is mostly inventory that takes about five months to sell.", 1: "A 150-day holding period means a lot of inventory, not too little.", 2: "Gearing is not given; none of these ratios measures it." },
       why: "With a quick ratio of 0.4:1, most current assets are inventory. Held for 150 days, it turns into cash slowly, so payment to Ravi depends on those sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-11", o: "i3b", type: "mc", marks: 2, diff: 2,
-      stem: "Fernhill Cafes sells only for cash and has a receivables collection period of 2 days. Its rival, Glaisdale Catering, sells to businesses on credit and has 45 days. What is the soundest conclusion?",
+      stem: "Fernhill Cafes sells almost all its meals for cash over the counter and has a receivables collection period of 2 days. Its rival, Glaisdale Catering, sells to businesses on credit and has 45 days. What is the soundest conclusion?",
       options: [
         "Fernhill's credit control is far better than Glaisdale's",
         "Glaisdale should be lending to its customers less",
@@ -458,9 +458,9 @@
         "Glaisdale's receivables need a large allowance"
       ],
       answer: 2,
-      wrong: { 0: "Fernhill gives no credit, so its low figure says nothing about credit control.", 1: "Nothing shows Glaisdale's 45 days is poor for a business selling on credit.", 3: "Nothing points to customers who will not pay; 45 days may be within its terms." },
-      why: "Ratios must be compared like with like. A cash-only trader has almost no receivables by nature, so the difference comes from the business model, not from management skill.",
-      rev: []
+      wrong: { 0: "Fernhill gives almost no credit, so its low figure says little about credit control.", 1: "Nothing shows Glaisdale's 45 days is poor for a business selling on credit.", 3: "Nothing points to customers who will not pay; 45 days may be within its terms." },
+      why: "Ratios must be compared like with like. A trader selling almost entirely for cash has very few receivables by nature, so the difference comes from the business model, not from management skill.",
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-12", o: "i3b", type: "mr", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: [0, 2],
       wrong: { 1: "A wider margin is a sign of stronger trading, not of cash strain.", 3: "Higher interest cover means interest is easier to pay.", 4: "Inventory turning into sales faster frees up cash." },
       why: "Few liquid assets against a growing overdraft, and paying suppliers almost three times later than agreed, both point to a business short of cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-13", o: "i3b", type: "mc", marks: 2, diff: 3,
@@ -489,7 +489,7 @@
       answer: 0,
       wrong: { 1: "Profit does not pay the bills if cash is tied up in inventory and receivables.", 2: "Revenue does not affect gearing, and a growing overdraft adds borrowing.", 3: "Inventory doubled while sales grew by 60%, so it rose faster than sales." },
       why: "Fast growth financed by an overdraft, with working capital growing faster than sales and liquidity falling, is the typical pattern of overtrading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-14", o: "i3b", type: "mc", marks: 2, diff: 3,
@@ -503,7 +503,7 @@
       answer: 1,
       wrong: { 0: "Paying suppliers changes no trading result; profit is unchanged.", 2: "Cash fell, as it was used to pay the suppliers.", 3: "With a ratio above 1, taking the same amount off both sides raises it." },
       why: "Paying payables just before the year end lowers current assets and liabilities by the same amount, raising a ratio above 1. Year-end timing can flatter ratios without changing the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i3b-15", o: "i3b", type: "mc", marks: 2, diff: 1,
@@ -512,7 +512,7 @@
       answer: 3,
       wrong: { 0: "The statement shows balances at the reporting date, not averages.", 1: "Most assets are at historical cost or carrying amount, not market value.", 2: "It shows the position at the reporting date, the end of the year." },
       why: "The statement of financial position is a snapshot at the reporting date, so seasonal swings or year-end timing can make its ratios untypical.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
