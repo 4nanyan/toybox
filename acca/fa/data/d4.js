@@ -98,7 +98,7 @@
       }
     },
     d4c: {
-      cap: "Buying and selling assets",
+      cap: "Buying and disposing",
       tldr: "Debit the asset's cost account when buying; on a sale, gather cost, depreciation and proceeds in a disposal account.",
       icon: "arrows",
       points: [
@@ -259,7 +259,7 @@
       }
     },
     d4f: {
-      cap: "Selling revalued assets",
+      cap: "Revalued disposals",
       tldr: "On selling a revalued asset, the gain is proceeds less its revalued carrying amount; its surplus moves straight to retained earnings.",
       icon: "cycle",
       points: [
@@ -309,7 +309,7 @@
       }
     },
     d4g: {
-      cap: "Disclosure and register",
+      cap: "Notes and register",
       tldr: "The asset note reconciles opening to closing cost, depreciation and carrying amount; the asset register controls each asset.",
       icon: "book",
       points: [
