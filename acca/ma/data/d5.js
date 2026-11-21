@@ -88,10 +88,10 @@
         { t: "Interdependence", d: "A single cause producing variances in more than one cost or revenue line." }
       ],
       example: {
-        scenario: "Moorfield Ltd investigates variances over 5% of the flexed budget. This month: materials flexed $80,000, actual $83,600; labour flexed $30,000, actual $28,200.",
+        scenario: "Moorfield Ltd investigates variances over 5% of the flexed budget. This month: materials flexed $60,000, actual $62,400; labour flexed $25,000, actual $23,500.",
         steps: [
-          "Materials variance = $83,600 - $80,000 = $3,600 (A), which is $3,600 ÷ $80,000 = 4.5%.",
-          "Labour variance = $30,000 - $28,200 = $1,800 (F), which is $1,800 ÷ $30,000 = 6.0%.",
+          "Materials variance = $62,400 - $60,000 = $2,400 (A), which is $2,400 ÷ $60,000 = 4.0%.",
+          "Labour variance = $25,000 - $23,500 = $1,500 (F), which is $1,500 ÷ $25,000 = 6.0%.",
           "Only labour passes the 5% rule, even though it is the smaller variance in $ and favourable.",
           "Moorfield should also check whether the materials variance has been growing over recent months."
         ],
@@ -228,7 +228,7 @@
         "Flexed budget = $30,000 + 9,000 x $5 = $30,000 + $45,000 = $75,000."
       ],
       why: "Only the variable part of a semi-variable cost is flexed to actual output; the fixed part stays at its budgeted amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-02", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -238,7 +238,7 @@
       answer: 3,
       wrong: { 0: "This compares actual with the fixed budget, so it mixes the extra output with the spending.", 1: "Actual cost is higher than the flexed budget of $60,000, so the variance is adverse.", 2: "$60,000 - $50,000 is the change caused by volume alone, not a spending variance." },
       why: "Flexed budget = 12,000 x ($50,000 ÷ 10,000) = $60,000. Actual $63,000 is $3,000 more, so the variance is $3,000 (A).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-03", o: "d5a", type: "num", marks: 2, diff: 2,
@@ -250,7 +250,7 @@
         "Sales volume variance = 400 x $15 = $6,000 (adverse, as fewer units were sold)."
       ],
       why: "The sales volume variance values the change in units sold at budgeted contribution per unit; fixed costs do not change with volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-04", o: "d5a", type: "match", marks: 2, diff: 1,
@@ -259,7 +259,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [1, 0, 1, 0],
       why: "Spending more than the flexed budget is adverse; earning more revenue is favourable; selling fewer units than budget is adverse; spending less on fixed overhead is favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-05", o: "d5a", type: "num", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
         "Flexed budget profit = $216,000 - $150,000 = $66,000 (fixed costs are not flexed)."
       ],
       why: "A flexed budget restates revenue and variable costs at actual volume using budgeted rates, and keeps fixed costs at their budgeted total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-06", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 0,
       wrong: { 1: "$90,000 - $71,000 is the total variance against the fixed budget, which includes volume.", 2: "$90,000 - $66,000 is the sales volume variance, not the flexed budget variances.", 3: "Actual profit is above the flexed budget profit, so the net variance is favourable." },
       why: "Flexed budget variances explain the gap between flexed budget profit and actual profit: $71,000 - $66,000 = $5,000 (F).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -295,7 +295,7 @@
       answer: 1,
       wrong: { 0: "The flexed budget is for control of the period just ended, not a plan for the next.", 2: "Flexed revenue uses budgeted prices; the price difference is shown as a variance.", 3: "Flexing keeps fixed costs at their budgeted total; it does not spread them over units." },
       why: "Flexing restates the budget at the activity actually achieved, so the variances show spending and price differences rather than the effect of volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-08", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -309,7 +309,7 @@
       answer: [1, 3],
       wrong: { 0: "Flexed revenue uses the budgeted selling price; using the actual price would hide the sales price variance.", 2: "Fixed costs do not change with output within the relevant range, so they are not flexed." },
       why: "A flexed budget changes variable items to the actual activity at budgeted rates and leaves fixed costs at the budgeted total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-09", o: "d5a", type: "num", marks: 2, diff: 1,
@@ -321,7 +321,7 @@
         "It is favourable, as the actual price ($42) was above budget."
       ],
       why: "The sales price variance compares actual revenue with actual units sold at the budgeted price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-10", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -330,7 +330,7 @@
       answer: 2,
       wrong: { 0: "This flexes the whole $22,000 in proportion (90% = $19,800), treating the fixed part as variable.", 1: "This compares actual with the $22,000 budget for 10,000 units, without flexing.", 3: "Actual cost is above the flexed budget, so the variance is adverse." },
       why: "High-low: variable cost = $6,000 ÷ 4,000 = $1.50 a unit; fixed = $16,000 - $9,000 = $7,000. Flexed = $7,000 + 9,000 x $1.50 = $20,500, so $21,200 is $700 (A).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-11", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "A fixed budget comparison blends volume and spending, and fixed costs are not flexed. Flexed revenue uses the budgeted price, and the sales volume variance is fixed budget profit less flexed budget profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-12", o: "d5a", type: "num", marks: 2, diff: 1,
@@ -356,7 +356,7 @@
         "It is favourable, as actual cost is below the flexed budget."
       ],
       why: "Labour is a variable cost, so the budget is flexed to the 8,200 units made before it is compared with the actual cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-13", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "This gap is caused by prices and spending at the actual volume, not by volume.", 1: "This is the total variance, which mixes volume, price and spending.", 3: "Last year's result is not the budget, so it shows no budget variance." },
       why: "Both fixed and flexed budgets use budgeted prices and costs; the only difference is the number of units, so their profit gap is the sales volume variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-14", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 3,
       wrong: { 0: "This values the extra 1,000 units at selling price, ignoring their variable cost.", 1: "This uses profit per unit of $12, which wrongly charges fixed cost to the extra units.", 2: "Selling more units than budget raises profit, so the variance is favourable." },
       why: "Extra units 1,000 x budgeted contribution ($50 - $30 = $20) = $20,000 (F). Fixed costs do not change with the extra sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-15", o: "d5a", type: "num", marks: 2, diff: 3,
@@ -393,7 +393,7 @@
         "Variance = $84,450 - $83,000 = $1,450 (adverse)."
       ],
       why: "Variable costs are flexed to 4,500 units and fixed overhead kept at budget; actual total cost is then compared with the flexed total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d5b: which variances matter, and the action to take
@@ -407,7 +407,7 @@
         "= 4.5%."
       ],
       why: "Expressing a variance as a percentage of its flexed budget shows its relative size, which is one test of whether it is significant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-02", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 1,
       wrong: { 0: "Materials has the largest variance in $ ($3,600) but it is only 4.5% of budget.", 2: "Power is $500, about 4.2% of budget.", 3: "Rent is $1,800, which is 4.5% of budget." },
       why: "Labour is $1,800 (F) on a budget of $30,000, or 6%, the only variance above the 5% limit. The rule applies to favourable variances too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-03", o: "d5b", type: "mr", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: [1, 3],
       wrong: { 0: "Being favourable does not in itself make a variance worth looking into; size and trend matter more.", 2: "Random swings of the usual size have no cause to correct.", 4: "If investigating costs more than it could save, it is not worth doing." },
       why: "A variance is worth investigating when the expected benefit exceeds the cost and when a trend suggests a process is drifting out of control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-04", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 2,
       wrong: { 0: "The variances follow from a clear decision, so they are not random.", 1: "Nothing suggests the costs were recorded wrongly.", 3: "The budget was not wrong; a different grade of material was bought." },
       why: "One cause, the cheaper fabric, gives a favourable price variance but more waste and slower working, so the variances are interdependent and should be judged together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-05", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       answer: 0,
       wrong: { 1: "The variance comes from price, not usage, so cutting use treats the wrong cause.", 2: "A market-wide 12% rise is a lasting change, not a random swing.", 3: "The invoices reflect the real higher price, so there is nothing to recode." },
       why: "The budget used an out-of-date assumption: a planning error. The budget should be revised and the variance not used to judge the manager.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-06", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       cols: ["Measurement error", "Out-of-date budget", "Inefficient operations", "Random fluctuation"],
       answer: [0, 1, 2, 3],
       why: "Miscoding is a recording error; an old wage rate is a planning error; a breakdown with idle time is an operational inefficiency; swings that cancel out are random.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-07", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       answer: 3,
       wrong: { 0: "A percentage limit judged month by month misses a steady upward trend.", 1: "A variance that rises every month in one direction is not random.", 2: "Raising the budget without finding the cause would hide a real problem." },
       why: "A trend is a test of significance in its own right: a variance growing month after month points to a cause that should be found before it grows further.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-08", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: 1,
       wrong: { 0: "A loose budget is one possible cause, but not always the cause.", 2: "Managers can control the spending that creates a favourable variance.", 3: "The cost of investigating does not depend on the direction of the variance." },
       why: "A large saving on maintenance may come from skipping work, which can cause costly breakdowns later; a big favourable variance can matter as much as an adverse one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-09", o: "d5b", type: "num", marks: 2, diff: 3,
@@ -514,7 +514,7 @@
         "Expected net benefit = $2,700 - $2,000 = $700, so the investigation is worth making."
       ],
       why: "An investigation is worthwhile when the expected saving from finding and fixing a cause is greater than the cost of looking.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-10", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -523,7 +523,7 @@
       answer: 1,
       wrong: { 0: "Large favourable variances can also signal problems, so statement 1 is wrong.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: relative size is a usual test of significance." },
       why: "Significance is judged by size, including size relative to the budget, and favourable variances can need investigating as well as adverse ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-11", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -537,7 +537,7 @@
       answer: 1,
       wrong: { 0: "They are still reported, so that the full cost is visible and someone else can act.", 2: "Charging them to the manager breaks the controllability principle.", 3: "The manager cannot influence them, so cannot correct them." },
       why: "Uncontrollable variances are shown for information and referred to whoever can act on them; they are not used to assess the manager.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-12", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Planning errors come from the budget, not the work. Random swings have no cause to fix. Interdependence links variances. A coding error needs the records corrected, not the operation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-13", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -565,7 +565,7 @@
       answer: 0,
       wrong: { 1: "Looking at both directions is a strength, as favourable variances can matter too.", 2: "Being easy to understand is an advantage, not a weakness.", 3: "Flexing first is needed for any fair comparison, so it is not a weakness of the rule." },
       why: "A percentage limit ignores absolute size: 4% of a $2m cost is $80,000 and would not be looked at, so firms often add a $ limit and watch trends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
       answer: 2,
       wrong: { 0: "Overtime premium raises labour cost per hour.", 1: "A pay rise raises the rate paid, giving an adverse labour variance.", 3: "Harder-to-work materials take longer, raising labour cost." },
       why: "A bulk discount lowers the price paid for materials; it affects the materials variance, not labour cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-15", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -593,7 +593,7 @@
       answer: 2,
       wrong: { 0: "The budget was not wrong; the cost was recorded in the wrong place.", 1: "Stationery use did not rise, so cutting it treats a problem that does not exist.", 3: "The cause is known and easily fixed, so it is not random." },
       why: "A measurement error is put right by correcting the records; once recoded, the stationery variance disappears and furniture shows the true cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d5c: responsibility accounting, controllable and uncontrollable costs
@@ -609,7 +609,7 @@
       cols: ["Controllable", "Uncontrollable"],
       answer: [0, 0, 1, 1],
       why: "The manager decides on overtime and the care taken with materials. Rent fixed by a central lease and apportioned head office costs are set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-02", o: "d5c", type: "mc", marks: 2, diff: 1,
@@ -623,7 +623,7 @@
       answer: 1,
       wrong: { 0: "Some variable costs, such as a centrally set price, are not controllable by the user.", 2: "In the long run all costs are controllable by someone; controllability is judged for a given manager and period.", 3: "A direct cost such as a lease set centrally may still be outside the manager's control." },
       why: "Controllability is always for a particular manager over a particular period: the cost must be one that manager can significantly influence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-03", o: "d5c", type: "mc", marks: 2, diff: 1,
@@ -632,7 +632,7 @@
       answer: 3,
       wrong: { 0: "She has no say over capital invested, so it is not an investment centre.", 1: "She controls costs as well as revenues.", 2: "She controls revenues as well as costs." },
       why: "A manager responsible for both revenues and costs, but not for capital investment, runs a profit centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-04", o: "d5c", type: "mc", marks: 2, diff: 1,
@@ -641,7 +641,7 @@
       answer: 1,
       wrong: { 0: "Fixed costs too can be changed by someone given enough time.", 2: "Indirect costs are also decided by someone, such as head office.", 3: "Every cost results from somebody's decision at some level." },
       why: "Given enough time and a high enough level, every cost is the result of someone's decision, so all costs are controllable by someone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-05", o: "d5c", type: "mr", marks: 2, diff: 2,
@@ -656,7 +656,7 @@
       answer: [1, 3],
       wrong: { 0: "A price set by central buying is variable but not controllable by the user department.", 2: "A cost outside a junior manager's control is often controllable by a more senior manager.", 4: "Discretionary fixed costs, such as training, can be controlled." },
       why: "Controllability does not follow cost behaviour. Discretionary fixed costs can be controlled, while central costs apportioned to a division are set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-06", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -665,7 +665,7 @@
       answer: 1,
       wrong: { 0: "Production controls the quantity used, not the price paid.", 2: "The finance director reports the variance but does not buy the materials.", 3: "Sales has no part in buying materials." },
       why: "Responsibility is split: purchasing controls the price paid and so answers for the price variance; production answers for usage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-07", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
       answer: 2,
       wrong: { 0: "Effort cannot change a cost the manager has no influence over.", 1: "Costs set elsewhere will not fall because the wrong person is blamed.", 3: "Charging extra costs has no link to the length or timing of reports." },
       why: "Holding managers to account for what they cannot influence is seen as unfair and demotivates them, which is why the controllability principle is followed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-08", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       cols: ["Cost centre", "Revenue centre", "Profit centre", "Investment centre"],
       answer: [0, 1, 2, 3],
       why: "Costs only: cost centre. Revenues only: revenue centre. Costs and revenues: profit centre. Profit plus capital investment decisions: investment centre.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-09", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: uncontrollable costs are usually shown separately, for information.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 describes responsibility accounting correctly." },
       why: "Responsibility accounting reports by responsibility centre; uncontrollable items are kept apart from the manager's controllable results but are still shown.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-10", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: 1,
       wrong: { 0: "The board decided on the building, so its depreciation is outside the manager's control.", 2: "Rates are set by the council, not the manager.", 3: "Finance salaries are set centrally and apportioned to departments." },
       why: "Discretionary fixed costs such as training are decided by the manager, so they are controllable even though they do not vary with output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-11", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Investment centres add capital decisions; controllability varies with level and time. A variable cost with a central price is not fully controllable, and a cost centre has no revenue, so no profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-12", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: 2,
       wrong: { 0: "Each centre has a manager answerable for it, a core feature.", 1: "Reporting by area of responsibility is the point of the system.", 3: "Separating controllable items is how the system stays fair." },
       why: "Responsibility accounting holds managers to account for what they control in their own area, not for every cost of the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-13", o: "d5c", type: "mc", marks: 2, diff: 3,
@@ -758,7 +758,7 @@
       answer: 3,
       wrong: { 0: "Profit includes prices, staffing and rent that Wilf does not control.", 1: "Sales depend on prices set by head office.", 2: "Wilf makes no decisions on capital invested." },
       why: "Under the controllability principle Wilf should be judged on the costs he can influence, compared with a budget flexed to the activity achieved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-14", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
       answer: 1,
       wrong: { 0: "Head office agreed the tariff, so the price effect is outside the manager's control.", 2: "The price effect comes from a head office decision.", 3: "The manager can influence how much electricity the factory uses." },
       why: "A cost can have split responsibility: the factory manager controls usage, while the price comes from a contract agreed by head office.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5c-15", o: "d5c", type: "mr", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
       answer: [1, 3],
       wrong: { 0: "Commission depends on the division's own sales and staff, which the manager runs.", 2: "The division decides how much material it uses.", 4: "The manager authorises the overtime, so it is controllable." },
       why: "Costs set centrally and apportioned, such as the audit fee and head office costs, are outside the division manager's control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d5d: control reports for managers
@@ -803,7 +803,7 @@
         "The head office charge variance of $3,000 (A) is uncontrollable and left out."
       ],
       why: "Only the costs the manager controls go into the controllable total; the head office charge is shown separately for information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-02", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -813,7 +813,7 @@
       answer: 1,
       wrong: { 0: "This is contribution, before the division's own fixed costs, which the manager controls.", 2: "This also deducts head office costs the manager cannot control.", 3: "This deducts the head office costs instead of the division's own fixed costs." },
       why: "Controllable profit = revenue less all costs the manager controls: $500,000 - $280,000 - $90,000 = $130,000. Head office costs come after.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-03", o: "d5d", type: "mc", marks: 2, diff: 1,
@@ -827,7 +827,7 @@
       answer: 2,
       wrong: { 0: "Exception reporting is about which items are highlighted, not which managers get reports.", 1: "Uncontrollable costs are shown separately, not removed; that is a separate rule.", 3: "Exceptions are found by comparing actual with the budget." },
       why: "Exception reporting draws a manager's attention to the variances that are significant, so time is spent where action is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-04", o: "d5d", type: "mr", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       answer: [0, 2],
       wrong: { 1: "A late report is of little use, as the chance to act has passed.", 3: "Detail should suit the reader: summaries for senior managers, detail for junior ones.", 4: "A fixed budget comparison mixes volume with spending." },
       why: "A useful control report flexes the budget to actual activity and separates what the manager controls, so variances show performance fairly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-05", o: "d5d", type: "match", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       cols: ["Correct the operation", "Show as uncontrollable", "No action needed"],
       answer: [0, 1, 2],
       why: "A significant controllable variance with a known operational cause is corrected; a central charge is reported as uncontrollable; small random swings need no action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-06", o: "d5d", type: "num", marks: 2, diff: 2,
@@ -867,7 +867,7 @@
         "Add favourable variances: $33,000 + $2,500 = $35,500."
       ],
       why: "An operating statement reconciles budgeted to actual profit: adverse variances are deducted and favourable ones added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-07", o: "d5d", type: "mc", marks: 2, diff: 1,
@@ -881,7 +881,7 @@
       answer: 0,
       wrong: { 1: "Too much detail hides the items each manager can act on.", 2: "This reverses the usual pattern; senior managers need the overall picture.", 3: "Junior managers need reports to control their own areas." },
       why: "Reports are designed for their reader: junior managers need detail on what they control, senior managers need summarised results across many areas.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-08", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -890,7 +890,7 @@
       answer: 1,
       wrong: { 0: "Feedforward compares forecast results with the plan before the period ends.", 2: "This is not a recognised form of control based on comparing results.", 3: "Exception reporting is a way of presenting a report, not the type of control." },
       why: "Feedback control uses the comparison of actual results with the plan to take action that improves future results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-09", o: "d5d", type: "mc", marks: 2, diff: 1,
@@ -899,7 +899,7 @@
       answer: 2,
       wrong: { 0: "A fixed budget is for the planned activity, so volume distorts the comparison.", 1: "A rolling budget is a planning method, not the basis for comparison at actual activity.", 3: "Zero-based budgeting is a way of setting a budget, not of comparing results." },
       why: "Only a budget flexed to the actual activity shows what costs should have been, so the variances reflect spending rather than volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-10", o: "d5d", type: "match", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Separating uncontrollable items and showing year-to-date figures help managers judge performance. Significant variances should be highlighted, and notes on causes guide the action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-11", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -927,7 +927,7 @@
       answer: 3,
       wrong: { 0: "A fixed budget comparison would make the report less useful, not more.", 1: "Dmitri needs the report to control his own department.", 2: "Other departments' costs are outside his control and add more lines." },
       why: "A control report must be timely and focus attention on exceptions; a late, unhighlighted list of 120 lines gives little chance to act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-12", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       answer: 3,
       wrong: { 0: "This compares actual revenue with the fixed budget revenue of $150,000.", 1: "Actual revenue is below the flexed revenue, so the variance is adverse.", 2: "This is the extra 300 units at $75, a volume effect on revenue, not a price variance." },
       why: "Flexed revenue = 2,300 x $75 = $172,500. Actual $170,200 is $2,300 lower, so the price variance is $2,300 (A).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-13", o: "d5d", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 0,
       wrong: { 1: "The variance comes from the rate, not the hours worked, and cutting hours may harm output.", 2: "A lasting national pay award is not a random swing.", 3: "The wages are correctly coded; recoding would hide the cost." },
       why: "A lasting change outside the manager's control makes the budget out of date, so it should be revised for future control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-14", o: "d5d", type: "mc", marks: 2, diff: 3,
@@ -965,7 +965,7 @@
       answer: 1,
       wrong: { 0: "This adds in the $1,000 (A) insurance variance, which head office controls.", 2: "This adds the $900 (F) labour variance as if it were adverse.", 3: "Materials $1,200 (A) outweighs labour $900 (F), so the net is adverse." },
       why: "Materials $1,200 (A) and labour $900 (F) net to $300 (A). Insurance is uncontrollable and shown separately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5d-15", o: "d5d", type: "mc", marks: 2, diff: 1,
@@ -979,7 +979,7 @@
       answer: 1,
       wrong: { 0: "The manager cannot control them, so they should not reduce controllable profit.", 2: "Showing them lets the manager see the full cost the division must cover.", 3: "They are costs, not revenue." },
       why: "Uncontrollable central costs are reported after controllable profit, so the manager is judged on controllable profit but still sees the full picture.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -998,7 +998,7 @@
             "Flexed budget = $2,000 + $4,400 = $6,400."
           ],
           why: "Only the variable part of a semi-variable cost is flexed to actual activity; the $2,000 fixed part stays at budget.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-2", type: "num", marks: 2, diff: 2,
@@ -1011,7 +1011,7 @@
             "Profit = $88,000 - $26,400 - $4,400 - $17,600 - $6,400 - $8,000 - $5,000 = $20,200."
           ],
           why: "Revenue and variable costs are restated at 44,000 loaves using budgeted rates; fixed costs, and the fixed part of fuel, stay at budget.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-3", type: "match", marks: 2, diff: 2,
@@ -1020,7 +1020,7 @@
           cols: ["Favourable", "Adverse"],
           answer: [1, 0, 0, 1],
           why: "Flexed: ingredients $26,400 (actual $27,280, $880 A); packaging $4,400 ($4,180, $220 F); labour $17,600 ($17,160, $440 F); fuel $6,400 ($6,700, $300 A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-4", type: "mc", marks: 2, diff: 2,
@@ -1029,7 +1029,7 @@
           answer: 2,
           wrong: { 0: "This compares actual revenue with fixed budget revenue, mixing in the extra volume.", 1: "Actual revenue is below the flexed revenue, so the variance is adverse.", 3: "This is the revenue from the extra 4,000 loaves at $2, a volume effect." },
           why: "Flexed revenue = 44,000 x $2.00 = $88,000. Actual $86,240 is $1,760 lower, so the price variance is $1,760 (A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-5", type: "mr", marks: 2, diff: 3,
@@ -1044,14 +1044,14 @@
           answer: [1, 3],
           wrong: { 0: "Supervision is a fixed cost, so it stays at $8,000.", 2: "The small gap against the fixed budget hides $3,280 of adverse variances at the actual volume.", 4: "Ingredients vary with output, so they are judged against the flexed $26,400." },
           why: "Ruth cannot control the apportioned head office charge. Flexed profit $20,200 less actual $16,920 is $3,280 lower, which the fixed budget comparison ($80) hides.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d5-02", area: "d", o: ["d5a", "d5b", "d5c", "d5d"],
-      scenario: "Lindqvist Components' assembly department is a cost centre. Its manager, Selma, buys her own materials, hires her own staff and arranges the department's maintenance; the factory rent is apportioned by head office. The budget was for 6,000 units but 5,400 were made. Materials, labour and variable overhead vary with output. Maintenance is semi-variable: $8,000 fixed plus $1 a unit. Supervision is fixed. The company investigates any variance above 5% of its flexed budget figure.",
+      scenario: "Lindqvist Components' assembly department is a cost centre. Its manager, Selma, buys her own materials, hires her own staff, supervisors included, and arranges the department's maintenance; the factory rent is apportioned by head office. The budget was for 6,000 units but 5,400 were made. Materials, labour and variable overhead vary with output. Maintenance is semi-variable: $8,000 fixed plus $1 a unit. Supervision is fixed. The company investigates any variance above 5% of its flexed budget figure.",
       table: { caption: "Lindqvist Components: assembly, this month", head: ["Cost", "Fixed budget $", "Actual $"], rows: [["Units made", "6,000", "5,400"], ["Direct materials", "90,000", "83,700"], ["Direct labour", "72,000", "63,180"], ["Variable overhead", "18,000", "16,740"], ["Maintenance", "14,000", "11,900"], ["Supervision", "20,000", "20,000"], ["Factory rent", "25,000", "26,500"], ["Total", "239,000", "222,020"]] },
       items: [
         {
@@ -1064,7 +1064,7 @@
             "Flexed budget = $8,000 + $5,400 = $13,400."
           ],
           why: "The fixed part of a semi-variable cost stays at budget; only the variable part is flexed to the 5,400 units made.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-02-2", type: "mc", marks: 2, diff: 2,
@@ -1073,7 +1073,7 @@
           answer: 1,
           wrong: { 0: "This compares actual with the fixed budget for 6,000 units, so lower output looks like a saving.", 2: "This flexes all of maintenance in proportion ($12,600), treating its fixed part as variable.", 3: "Actual total cost is above the flexed total, so the variance is adverse." },
           why: "Flexed: materials $81,000, labour $64,800, variable overhead $16,200, maintenance $13,400, supervision $20,000, rent $25,000: $220,400. Actual $222,020 is $1,620 (A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-02-3", type: "match", marks: 2, diff: 1,
@@ -1082,7 +1082,7 @@
           cols: ["Controllable by Selma", "Not controllable by Selma"],
           answer: [0, 0, 0, 1],
           why: "Selma buys her materials, hires her staff and runs her department's maintenance; the rent is apportioned by head office.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-02-4", type: "num", marks: 2, diff: 3,
@@ -1095,7 +1095,7 @@
             "Net = $3,240 - $3,120 = $120 (adverse). Rent $1,500 (A) is left out as uncontrollable."
           ],
           why: "Only the costs Selma controls are netted; the factory rent variance is uncontrollable and reported separately.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-02-5", type: "mr", marks: 2, diff: 3,
@@ -1110,10 +1110,10 @@
           answer: [0, 2],
           wrong: { 1: "Materials is $2,700 on $81,000, about 3.3%, below the 5% limit.", 3: "The $16,980 comes from making fewer units; against the flexed budget costs are $1,620 (A).", 4: "Labour is $1,620 on $64,800, which is 2.5%." },
           why: "Maintenance is $1,500 on $13,400, about 11.2%, above the limit; a favourable variance can hide skipped work. Rent (6%) is set by head office, so it is referred there.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
