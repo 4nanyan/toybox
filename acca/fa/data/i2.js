@@ -178,7 +178,7 @@
         "Gross profit margin = $148,800 ÷ $480,000 x 100 = 31.0%."
       ],
       why: "Gross profit margin is gross profit as a percentage of revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-02", o: "i2a", type: "mc", marks: 2, diff: 2,
@@ -188,7 +188,7 @@
       answer: 2,
       wrong: { 0: "This deducts finance costs: $174,000 ÷ $900,000. Operating profit is before interest.", 1: "This is the gross profit margin: $360,000 ÷ $900,000.", 3: "This uses profit after interest and tax: $144,000 ÷ $900,000." },
       why: "PBIT = $900,000 - $540,000 - $72,000 - $96,000 = $192,000. Operating margin = $192,000 ÷ $900,000 x 100 = 21.3%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-03", o: "i2a", type: "num", marks: 2, diff: 2,
@@ -201,7 +201,7 @@
         "ROCE = $84,000 ÷ $600,000 x 100 = 14.0%."
       ],
       why: "ROCE compares profit before interest and tax with the long-term capital that earned it: equity plus non-current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-04", o: "i2a", type: "mc", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
       answer: 1,
       wrong: { 0: "This adds current liabilities to capital employed: $66,000 ÷ $500,000.", 2: "This uses equity alone as capital employed: $66,000 ÷ $300,000.", 3: "This deducts the finance costs first: $55,000 ÷ $440,000." },
       why: "Capital employed = $300,000 + $140,000 = $440,000. ROCE = $66,000 ÷ $440,000 x 100 = 15.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-05", o: "i2a", type: "mc", marks: 2, diff: 1,
@@ -219,7 +219,7 @@
       answer: 3,
       wrong: { 0: "This treats the mark-up on cost as if it were the margin on sales.", 1: "This converts the wrong way: 33.3% is the mark-up that gives a 25% margin.", 2: "This is cost of sales as a percentage of revenue: $100 ÷ $125." },
       why: "Goods costing $100 sell for $125, giving gross profit of $25. Margin = $25 ÷ $125 x 100 = 20%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-06", o: "i2a", type: "num", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
         "Mark-up = $120,000 ÷ $180,000 x 100 = 66.7%."
       ],
       why: "Mark-up divides gross profit by cost of sales, not by revenue, so it is higher than the margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-07", o: "i2a", type: "match", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
       cols: ["Gross profit margin", "Mark-up", "Operating profit margin", "ROCE"],
       answer: [0, 3, 1, 2],
       why: "Margins divide a profit by revenue; mark-up divides gross profit by cost of sales; ROCE divides profit before interest and tax by capital employed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-08", o: "i2a", type: "mc", marks: 2, diff: 1,
@@ -249,7 +249,7 @@
       answer: 1,
       wrong: { 0: "Equity alone leaves out long-term debt, which also finances the assets earning the profit.", 2: "Total assets include assets financed by current liabilities, which are not long-term capital.", 3: "That is net current assets (working capital), only part of the capital used." },
       why: "Capital employed is the long-term finance of the business: equity plus non-current liabilities, which equals total assets less current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-09", o: "i2a", type: "match", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Finance costs come after operating profit, so they do not affect it. A price rise widens gross profit per $1 of sales. A revaluation surplus is a reserve within equity. Mark-up divides the same gross profit by a smaller figure, cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-10", o: "i2a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 0,
       wrong: { 1: "Interest is a real cost, usually paid in cash, and it does reduce profit.", 2: "Finance costs are shown before profit before tax, and tax comes after them.", 3: "Profit before tax, which is after interest, is shown in the statement." },
       why: "Capital employed is the finance provided by both shareholders and long-term lenders, so the profit compared with it must be the profit available to both: before interest and tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-11", o: "i2a", type: "num", marks: 2, diff: 1,
@@ -289,7 +289,7 @@
         "Operating profit margin = $144,000 ÷ $750,000 x 100 = 19.2%."
       ],
       why: "Operating profit margin uses profit after all operating expenses but before finance costs and tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-12", o: "i2a", type: "mc", marks: 2, diff: 3,
@@ -299,7 +299,7 @@
       answer: 3,
       wrong: { 0: "This includes current liabilities in capital employed: 12.5% x $800,000.", 1: "This uses equity alone as capital employed: 12.5% x $480,000.", 2: "This divides capital employed by 12.5 instead of multiplying by 12.5%." },
       why: "Capital employed = $480,000 + $240,000 = $720,000. PBIT = 12.5% x $720,000 = $90,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-13", o: "i2a", type: "mr", marks: 2, diff: 2,
@@ -314,7 +314,7 @@
       answer: [0, 3],
       wrong: { 1: "Rent is an operating expense below gross profit; it affects operating margin, not gross margin.", 2: "With the same price and cost per unit, gross profit and revenue rise in proportion, so the margin is unchanged.", 4: "Interest is a finance cost, far below gross profit." },
       why: "Gross profit margin changes only when selling price or cost of sales per $1 of revenue changes: a price rise or a cheaper purchase price does that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-14", o: "i2a", type: "mc", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       answer: 2,
       wrong: { 0: "Administrative expenses are deducted before PBIT, so a rise lowers the margin.", 1: "Lower prices reduce revenue and gross profit, changing the margin.", 3: "An irrecoverable debt is an operating expense, deducted before PBIT." },
       why: "Interest on loan notes is a finance cost, deducted after profit before interest and tax, so it leaves the operating margin unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2a-15", o: "i2a", type: "mc", marks: 2, diff: 2,
@@ -337,7 +337,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: margin divides gross profit by revenue, which is larger than cost of sales, so margin is the lower figure.", 2: "Only statement 1 is true; margin cannot exceed mark-up for a profitable trader.", 3: "Statement 1 is true: $50 ÷ $150 = 33.3%." },
       why: "Goods costing $100 sell for $150 at a 50% mark-up: margin = $50 ÷ $150 = 33.3%. Margin always divides by the larger figure, so it is below the mark-up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // i2b: liquidity, efficiency and financial position ratios
@@ -352,7 +352,7 @@
         "Current ratio = $92,000 ÷ $60,000 = 1.53:1."
       ],
       why: "The current ratio divides all current assets by all current liabilities, including the overdraft and tax payable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-02", o: "i2b", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 1,
       wrong: { 0: "This is the current ratio: inventory has not been taken out.", 2: "This divides current liabilities by the quick assets: the ratio upside down.", 3: "This leaves out receivables as well as inventory: $11,000 ÷ $75,000." },
       why: "Quick assets = $54,000 + $11,000 = $65,000. Quick ratio = $65,000 ÷ $75,000 = 0.87:1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-03", o: "i2b", type: "num", marks: 2, diff: 1,
@@ -372,7 +372,7 @@
         "$61,000 ÷ $445,000 x 365 = 50.03 days, which is 50 days to the nearest day."
       ],
       why: "The collection period compares what customers owe with a year's credit sales, giving the average number of days they take to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-04", o: "i2b", type: "mc", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       answer: 3,
       wrong: { 0: "This uses cost of sales instead of credit purchases: $39,000 ÷ $330,000 x 365.", 1: "This uses revenue: payables are measured at cost, against purchases.", 2: "This is credit purchases ÷ payables, a turnover in times, not days." },
       why: "Payables payment period = $39,000 ÷ $312,000 x 365 = 45.6, which is 46 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-05", o: "i2b", type: "num", marks: 2, diff: 2,
@@ -393,7 +393,7 @@
         "Inventory holding period = $38,000 ÷ $287,000 x 365 = 48.3 days, which is 48 days."
       ],
       why: "Inventory is held at cost, so it is compared with cost of sales; the question asks for average inventory, not the closing figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-06", o: "i2b", type: "mc", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       answer: 1,
       wrong: { 0: "This uses closing inventory: $360,000 ÷ $45,000.", 2: "This uses revenue: $480,000 ÷ $40,000. Inventory is at cost, so use cost of sales.", 3: "This uses opening inventory: $360,000 ÷ $35,000." },
       why: "Average inventory = ($35,000 + $45,000) ÷ 2 = $40,000. Inventory turnover = $360,000 ÷ $40,000 = 9.0 times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-07", o: "i2b", type: "num", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
         "Gearing = $160,000 ÷ ($160,000 + $400,000) x 100 = 28.6%."
       ],
       why: "Gearing compares interest-bearing long-term debt with total long-term finance; all reserves belong in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-08", o: "i2b", type: "mc", marks: 2, diff: 3,
@@ -425,7 +425,7 @@
       answer: 2,
       wrong: { 0: "This uses debt ÷ (debt + equity), not the definition given: $120,000 ÷ $420,000.", 1: "This leaves the revaluation surplus out of equity: $120,000 ÷ $250,000.", 3: "This counts trade payables as debt: $165,000 ÷ $300,000." },
       why: "Equity = $250,000 + $50,000 = $300,000. Gearing = $120,000 ÷ $300,000 x 100 = 40.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-09", o: "i2b", type: "num", marks: 2, diff: 1,
@@ -436,7 +436,7 @@
         "$96,000 ÷ $15,000 = 6.4 times."
       ],
       why: "Interest cover shows how many times the year's interest could be paid from operating profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-10", o: "i2b", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 3,
       wrong: { 0: "This uses profit before tax, which is already after interest: $54,000 ÷ $9,000.", 1: "This uses profit after tax: $42,000 ÷ $9,000.", 2: "This is the ratio upside down: $9,000 ÷ $63,000." },
       why: "Profit before interest and tax = $54,000 + $9,000 = $63,000. Interest cover = $63,000 ÷ $9,000 = 7.0 times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-11", o: "i2b", type: "num", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
         "Asset turnover = $1,260,000 ÷ $700,000 = 1.8 times."
       ],
       why: "Asset turnover divides revenue by capital employed; current liabilities are not part of capital employed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-12", o: "i2b", type: "match", marks: 2, diff: 1,
@@ -465,7 +465,7 @@
       cols: ["Liquidity", "Efficiency", "Financial position"],
       answer: [0, 2, 1, 1],
       why: "The quick ratio tests short-term liquidity; working capital periods measure how efficiently inventory and receivables are managed; interest cover, like gearing, describes long-term financial position and risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-13", o: "i2b", type: "mc", marks: 2, diff: 1,
@@ -474,7 +474,7 @@
       answer: 3,
       wrong: { 0: "Receivables are included: they become cash when customers pay.", 1: "Cash is the most liquid asset of all and is always included.", 2: "An overdraft is a current liability, and it stays in the denominator." },
       why: "Inventory must first be sold and then the cash collected, so the quick (acid test) ratio leaves it out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-14", o: "i2b", type: "mr", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: [0, 3],
       wrong: { 1: "An early settlement discount encourages faster payment, shortening the period.", 2: "Writing off a debt lowers receivables, shortening the period.", 4: "The period uses credit sales, so more cash sales do not change it." },
       why: "The collection period lengthens when receivables grow relative to credit sales: longer credit terms or slower payers both do that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2b-15", o: "i2b", type: "match", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "An overdraft is repayable on demand, so it is current. Inventory is at cost, so it is compared with cost of sales. Interest cover uses profit before interest and tax. Gearing compares debt with total long-term finance or equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // i2c: how ratios relate to one another
@@ -516,16 +516,16 @@
         "12% x 1.5 = 18.0%."
       ],
       why: "PBIT/revenue x revenue/capital employed = PBIT/capital employed, so the margin times the asset turnover gives ROCE.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-02", o: "i2c", type: "mc", marks: 2, diff: 2,
       stem: "Varley Homeware has a ROCE of 15% and an operating profit margin of 6%. What is its asset turnover?",
       options: ["0.4 times", "2.5 times", "9.0 times", "0.9 times"],
       answer: 1,
-      wrong: { 0: "This divides the margin by ROCE: the relationship upside down.", 2: "This subtracts the margin from ROCE; the two are multiplied, not added.", 3: "This multiplies ROCE by the margin instead of dividing." },
+      wrong: { 0: "This divides the margin by ROCE: the relationship upside down.", 2: "This subtracts the margin from ROCE; the two are multiplied, not added.", 3: "This multiplies the two figures together instead of dividing ROCE by the margin." },
       why: "ROCE = margin x asset turnover, so asset turnover = 15% ÷ 6% = 2.5 times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-03", o: "i2c", type: "num", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
         "48 + 41 - 37 = 52 days."
       ],
       why: "Cash is tied up while goods are held and while customers owe money, less the time suppliers wait to be paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-04", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 0,
       wrong: { 1: "Receivables are in both ratios, so they cannot explain the gap.", 2: "Current liabilities are the denominator of both ratios, so their make-up does not create the gap.", 3: "Long-term debt is in neither ratio." },
       why: "The only difference between the two ratios is inventory, which the quick ratio leaves out; a wide gap means liquidity depends on selling inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-05", o: "i2c", type: "match", marks: 2, diff: 3,
@@ -559,7 +559,7 @@
       cols: ["Increase", "Decrease", "No change"],
       answer: [0, 1, 2, 2],
       why: "With a ratio above 1, taking the same amount off both sides raises it, and adding to both lowers it. Collecting a receivable or buying inventory for cash swaps one current asset for another.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-06", o: "i2c", type: "match", marks: 2, diff: 3,
@@ -568,7 +568,7 @@
       cols: ["Increase", "Decrease", "No change"],
       answer: [1, 0, 2, 1],
       why: "Cash spent on inventory leaves the quick assets. A sale at a profit adds receivables worth more than the inventory given up. A collection swaps one quick asset for another. With a ratio below 1, taking the same amount off both sides lowers it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-07", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
       answer: 2,
       wrong: { 0: "This treats the margin as if it were the mark-up.", 1: "This applies the margin formula to the margin: 37.5 ÷ 137.5, the wrong direction.", 3: "This is cost of sales as a percentage of revenue: 100% - 37.5%." },
       why: "Mark-up = margin ÷ (100 - margin) = 37.5 ÷ 62.5 = 60%. Revenue of $100 has cost of $62.50 and profit of $37.50.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-08", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -591,13 +591,13 @@
       answer: 0,
       wrong: { 1: "More debt brings more interest, so with operating profit unchanged, cover falls.", 2: "More long-term debt raises gearing, not lowers it.", 3: "Both effects are the wrong way round." },
       why: "Extra debt raises the debt share of long-term finance. The interest on it raises finance costs, so the same PBIT covers them fewer times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-09", o: "i2c", type: "mr", marks: 2, diff: 3,
       stem: "Denby Pottery's ROCE fell this year, but its operating profit margin did not change. Which TWO of the following could explain this?",
       options: [
-        "A new kiln bought just before the year end, not yet in use",
+        "A new kiln bought just before the year end with a new long-term loan, not yet in use",
         "A higher interest rate on its bank loan",
         "A 5% cut in selling prices with costs unchanged",
         "A revaluation of its freehold premises at the year end",
@@ -605,8 +605,8 @@
       ],
       answer: [0, 3],
       wrong: { 1: "ROCE uses profit before interest, and interest alone does not change capital employed.", 2: "A price cut with unchanged costs would lower the margin, which did not change.", 4: "More revenue from the same assets raises asset turnover and so ROCE." },
-      why: "With the margin unchanged, ROCE falls only if asset turnover falls: capital employed grew without more revenue, as with an idle new asset or a revaluation that raises equity.",
-      rev: []
+      why: "With the margin unchanged, ROCE falls only if asset turnover falls: capital employed grew without more revenue, as with an idle new asset financed by new long-term debt or a revaluation that raises equity.",
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-10", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the same ROCE can come from a high margin with low turnover or the reverse.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: higher asset turnover at the same margin raises ROCE." },
       why: "ROCE = margin x asset turnover. Many mixes give the same ROCE, and raising turnover while the margin holds raises ROCE.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-11", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 1,
       wrong: { 0: "The higher ratio comes from money stuck with customers while cash fell, which is not better liquidity.", 2: "Nothing in the facts points to lower payables; the rise is explained by higher receivables.", 3: "Faster inventory sales would lower inventory; the facts point to receivables." },
       why: "Slower collection builds up receivables, which raises current assets and the current ratio even as cash falls. A higher current ratio is not always good news.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-12", o: "i2c", type: "match", marks: 2, diff: 2,
@@ -643,7 +643,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "PBIT/revenue x revenue/capital employed = ROCE. Inventory, not receivables, separates the two liquidity ratios. Payables days are deducted in the cycle. More debt means more interest, so cover usually falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-13", o: "i2c", type: "num", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
         "21% ÷ 1.4 = 15.0%."
       ],
       why: "Rearranging ROCE = margin x asset turnover gives margin = ROCE ÷ asset turnover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-14", o: "i2c", type: "mc", marks: 2, diff: 1,
@@ -663,7 +663,7 @@
       answer: 2,
       wrong: { 0: "Payables days are deducted, so more of them shortens the cycle.", 1: "One of the three periods has changed, so the cycle changes.", 3: "The cycle falls by the extra payables days; nothing doubles it." },
       why: "Working capital cycle = inventory days + receivables days - payables days, so longer supplier credit shortens it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "i2c-15", o: "i2c", type: "mc", marks: 2, diff: 3,
@@ -672,7 +672,7 @@
       answer: 1,
       wrong: { 0: "This multiplies ROCE by the asset turnover instead of dividing.", 2: "This takes ROCE as the margin, as if asset turnover were 1.", 3: "This is capital employed ÷ revenue, the inverse of asset turnover, not a margin." },
       why: "Asset turnover = $1,200,000 ÷ $600,000 = 2 times. Margin = ROCE ÷ asset turnover = 16% ÷ 2 = 8.0%. Check: PBIT = 16% x $600,000 = $96,000, and $96,000 ÷ $1,200,000 = 8%.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

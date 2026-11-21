@@ -60,10 +60,11 @@
       points: [
         { h: "The idea", t: "The investor reports its **share of what the associate earns**, not just the dividends it is paid, because its influence lets it affect those earnings. It is accounted for on one line, not line by line." },
         { h: "Start at cost", t: "The investment is first recorded at **cost**: what was paid for the shares. Any goodwill stays **inside** this figure and is never shown separately." },
-        { h: "Add the share of profit", t: "Each year the investment rises by the investor's **% of the associate's post-acquisition profit**. Pre-acquisition profits were paid for in the cost, so they are never added." },
+        { h: "Add the share of profit", t: "Each year the investment rises by the investor's **% of the associate's post-acquisition profit**. Pre-acquisition profits were paid for in the cost, so they are never added. The entry: **Dr Investment in associate, Cr Share of profit of associate**." },
+        { h: "Bought during the year", t: "Only profit earned **after** the shares were bought is shared: time-apportion the year's profit after tax to the months held." },
         { h: "Statement of financial position", t: "**Investment in associate = cost + share of post-acquisition retained earnings - impairment to date**, shown as one figure in **non-current assets**." },
         { h: "Statement of profit or loss", t: "One line, **share of profit of associate**: the investor's % of the associate's **profit after tax**, less any impairment of the year. Its revenue and costs are not added." },
-        { h: "Dividends", t: "A dividend from the associate is cash it already counted as its share of profit, so in the group statements it **reduces** the investment. The parent's dividend income is replaced by the share of profit." },
+        { h: "Dividends", t: "A dividend from the associate pays out profit the investor has already counted in its share of profit, so in the group statements it **reduces** the investment. The parent's dividend income is replaced by the share of profit." },
         { h: "Retained earnings", t: "Group retained earnings include the investor's share of the associate's **post-acquisition** retained earnings, less impairment. There is **no non-controlling interest** for an associate." }
       ],
       visual: {
@@ -81,7 +82,7 @@
         { t: "Investment in associate", d: "The one figure for an associate in the consolidated statement of financial position, in non-current assets." },
         { t: "Share of profit of associate", d: "The investor's % of the associate's profit after tax, shown as one line in consolidated profit or loss." },
         { t: "Post-acquisition retained earnings", d: "The associate's retained earnings now less its retained earnings when the investor bought its shares." },
-        { t: "Impairment", d: "A fall in the value of the investment below its carrying amount, written off against group retained earnings." }
+        { t: "Impairment", d: "A fall in the investment's recoverable amount below its carrying amount, written off against group retained earnings." }
       ],
       example: {
         scenario: "Dunmore Co paid $80,000 for 30% of Ellery Co when Ellery's retained earnings were $50,000. A year later they are $90,000; Ellery's profit after tax for that year was $52,000 and it paid a dividend of $12,000. No impairment.",
@@ -124,7 +125,7 @@
       answer: 0,
       wrong: { 1: "This is control, which makes the investee a subsidiary, not an associate.", 2: "This is joint control by contract, not significant influence.", 3: "20% only creates a presumption of significant influence; it is not the definition and can be rebutted." },
       why: "Significant influence is the power to participate in the financial and operating policy decisions of an investee, short of control or joint control over those policies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-02", o: "h2a", type: "match", marks: 2, diff: 1,
@@ -138,7 +139,7 @@
       cols: ["Subsidiary", "Associate", "Trade investment"],
       answer: [0, 1, 2, 1],
       why: "Over 50% gives control (subsidiary). 30% with a board seat gives significant influence (associate). 6% with no say is a trade investment. Two board seats show influence even below 20%, so the last is an associate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-03", o: "h2a", type: "mc", marks: 2, diff: 1,
@@ -147,7 +148,7 @@
       answer: 2,
       wrong: { 0: "Control is presumed only above 50% of the voting power; 20% is the threshold for significant influence.", 1: "Joint control comes from a contractual agreement, not from a percentage holding.", 3: "No influence is presumed below 20%, not at 20% or more." },
       why: "IAS 28 presumes significant influence at 20% or more of the voting power. The presumption can be rebutted if it is clearly shown that the investor cannot take part in policy decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-04", o: "h2a", type: "mr", marks: 2, diff: 2,
@@ -162,7 +163,7 @@
       answer: [0, 3],
       wrong: { 1: "Any shareholder receives dividends; this shows ownership, not influence over policy.", 2: "Appointing most of the directors gives control, making the investee a subsidiary.", 4: "A listing says nothing about the investor's power over the investee's policies." },
       why: "Board representation and taking part in policy-making, including decisions about dividends, are signs of significant influence: a voice in decisions without control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-05", o: "h2a", type: "mc", marks: 2, diff: 3,
@@ -176,7 +177,7 @@
       answer: 3,
       wrong: { 0: "20% only creates a presumption, and here it is clearly shown that Kestle has no part in decisions.", 1: "26% gives no control; the other investor's 70% holding controls Dorrow.", 2: "A majority holder does not always prevent influence, but here the facts show Kestle has none." },
       why: "The 20% presumption gives way when it is clearly shown that the investor cannot take part in policy decisions. With no board seat and no special information, Kestle has no significant influence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-06", o: "h2a", type: "mc", marks: 2, diff: 2,
@@ -185,7 +186,7 @@
       answer: 3,
       wrong: { 0: "Under 20% is only a presumption of no influence; board seats and essential know-how clearly show influence.", 1: "Depending on know-how does not give Marlowe the power to direct Penrith's policies, so there is no control.", 2: "A joint venture needs control shared by contract; nothing here says control is shared." },
       why: "Board representation and providing essential technical information are signs of significant influence, which outweigh the presumption that under 20% gives none.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-07", o: "h2a", type: "match", marks: 2, diff: 2,
@@ -199,7 +200,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The group is the parent and its subsidiaries, so an associate is outside it. Influence can exist below 20% when shown by the facts, and a 40% holding may be rebutted or may give control through other rights. Influence is a voice, not control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-08", o: "h2a", type: "mc", marks: 2, diff: 2,
@@ -208,7 +209,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the associate is outside the group, so trading with it is not cancelled.", 2: "Statement 1 is wrong: only trading between group members (parent and subsidiaries) is cancelled.", 3: "Statement 2 is correct: a balance owed by an associate is a real receivable of the group." },
       why: "Intra-group items are cancelled because the group cannot trade with or owe itself. An associate is not part of the group, so sales to it stay in revenue and amounts it owes stay in receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-09", o: "h2a", type: "mc", marks: 2, diff: 1,
@@ -222,7 +223,7 @@
       answer: 2,
       wrong: { 0: "An exchange of managerial staff is a sign of significant influence.", 1: "Providing essential technical information is a sign of significant influence.", 3: "Representation on the board is the most common sign of significant influence." },
       why: "A small holding held only for gain, with no board seat, staff exchange or other link, gives no part in policy decisions, so it is a trade investment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-10", o: "h2a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +237,7 @@
       answer: 0,
       wrong: { 1: "Year ends can differ for subsidiaries too; it is not the reason for the method.", 2: "Whether shares are listed has no bearing on the accounting method.", 3: "Associates can be large; the method depends on influence, not size." },
       why: "Line-by-line consolidation shows the assets and liabilities the group controls. The investor cannot control the associate's assets, so it shows only its share of the associate's net assets and profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-11", o: "h2a", type: "match", marks: 2, diff: 2,
@@ -250,7 +251,7 @@
       cols: ["Subsidiary", "Associate"],
       answer: [0, 0, 1, 1],
       why: "A subsidiary is controlled, so it is consolidated in full with a non-controlling interest for outside owners. An associate is equity accounted: one investment figure and one share-of-profit line.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-12", o: "h2a", type: "mc", marks: 2, diff: 1,
@@ -264,7 +265,7 @@
       answer: 0,
       wrong: { 1: "Ladd is only influenced, not controlled, so it is not consolidated line by line.", 2: "A subsidiary need not be wholly owned: 52% gives control, so Coombe is consolidated.", 3: "This swaps the treatments: Coombe is controlled and Ladd is influenced." },
       why: "Over 50% of the votes gives control, so Coombe is a subsidiary and is consolidated. 25% with a board seat gives significant influence, so Ladd is an associate and is equity accounted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-13", o: "h2a", type: "mc", marks: 2, diff: 1,
@@ -273,7 +274,7 @@
       answer: 3,
       wrong: { 0: "Significant influence is presumed at 20% or more, not below it.", 1: "Control is presumed only with more than half of the voting power.", 2: "Joint control comes from a contract between investors, not from a percentage." },
       why: "Below 20% the investor is presumed not to have significant influence. Clear evidence, such as a board seat, can override that presumption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-14", o: "h2a", type: "mr", marks: 2, diff: 1,
@@ -288,7 +289,7 @@
       answer: [0, 2],
       wrong: { 1: "Any entity, listed or not, can be an associate.", 3: "That is how a subsidiary is treated; an associate is shown as one figure.", 4: "More than half the shares would normally give control, making it a subsidiary." },
       why: "An associate is an entity over which the investor has significant influence and which is neither a subsidiary nor a joint venture of the investor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2a-15", o: "h2a", type: "match", marks: 2, diff: 3,
@@ -302,7 +303,7 @@
       cols: ["Cancelled", "Kept"],
       answer: [0, 1, 0, 1],
       why: "Pell is a subsidiary, so trading and balances with it are inside the group and cancelled. Quarry is an associate outside the group, so sales to it stay in revenue and its debt stays in receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // h2b: the equity method
@@ -316,7 +317,7 @@
         "Investment in associate: $120,000 + $30,000 = $150,000."
       ],
       why: "Under the equity method the investment is cost plus the investor's share of post-acquisition retained earnings, less any impairment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-02", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -326,7 +327,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the $6,000 impairment, which reduces the investment.", 1: "This takes 40% of all Hadlow's retained earnings ($34,000), including the pre-acquisition earnings paid for in the cost.", 3: "This deducts the share of post-acquisition earnings ($14,000) instead of adding it." },
       why: "Cost $90,000 + 40% x ($85,000 - $50,000) $14,000 - impairment $6,000 = $98,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-03", o: "h2b", type: "num", marks: 2, diff: 1,
@@ -338,7 +339,7 @@
         "The dividend does not change this figure: it is part of the profit already counted."
       ],
       why: "The consolidated statement of profit or loss shows the investor's share of the associate's profit after tax, whether or not that profit is paid out as a dividend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-04", o: "h2b", type: "mc", marks: 2, diff: 3,
@@ -347,7 +348,7 @@
       answer: 3,
       wrong: { 0: "This takes 30% of the whole year's profit, including the three months before the shares were bought.", 1: "This takes 30% of the three months before acquisition (January to March) instead of the nine months after.", 2: "This uses six months instead of the nine months from 1 April to 31 December." },
       why: "Only profit earned after acquisition is shared: 30% x $48,000 x 9/12 = $10,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-05", o: "h2b", type: "mc", marks: 2, diff: 1,
@@ -361,7 +362,7 @@
       answer: 3,
       wrong: { 0: "Full line-by-line addition is used for a subsidiary, which the group controls.", 1: "Adding a share of each line is not the equity method; the associate is shown on one line.", 2: "Dividends received are replaced by the share of profit, which reflects all the profit earned." },
       why: "The equity method brings in only the investor's share of the associate's profit after tax, on one line, usually after operating profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-06", o: "h2b", type: "match", marks: 2, diff: 2,
@@ -370,7 +371,7 @@
       cols: ["Increase", "Decrease", "No effect"],
       answer: [1, 0, 2],
       why: "The share of profit already includes the profit paid out, so the dividend changes nothing there. Cash comes into the group and the investment falls by the same amount, as value has moved from Moss to Larch.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-07", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -379,12 +380,12 @@
         "Because it is treated as an impairment of the investment",
         "Because it is income of the group in that year",
         "Because it takes net assets out of the associate",
-        "Because it repays part of the cost paid for the shares"
+        "Because the associate can claim the cash back in a later year"
       ],
       answer: 2,
-      wrong: { 0: "A dividend is not a loss of value of the investment; impairment is a separate review.", 1: "The group's income from the associate is its share of profit; the dividend is not counted again.", 3: "A dividend is a distribution of profit, not a return of the cost of the shares." },
+      wrong: { 0: "A dividend is not a loss of value of the investment; impairment is a separate review.", 1: "The group's income from the associate is its share of profit; the dividend is not counted again.", 3: "A dividend paid is a final distribution of profit; the investor never has to pay it back." },
       why: "The investment tracks the investor's share of the associate's net assets. Paying a dividend reduces the associate's net assets, and the investor now holds that value as cash instead.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h2b-08", o: "h2b", type: "num", marks: 2, diff: 2,
@@ -396,7 +397,7 @@
         "Group retained earnings: $300,000 + $15,000 - $3,000 = $312,000."
       ],
       why: "Group retained earnings are the investor's own retained earnings plus its share of the associate's post-acquisition retained earnings, less impairment of the investment to date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-09", o: "h2b", type: "match", marks: 2, diff: 2,
@@ -410,7 +411,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Goodwill on an associate stays inside the investment figure. The investment starts at cost and grows with the investor's share of post-acquisition profit. Nothing of the associate is consolidated, so there is no non-controlling interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-10", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -419,7 +420,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: pre-acquisition earnings were paid for in the cost, so adding them would count them twice.", 2: "Statement 1 is wrong: only post-acquisition earnings are added.", 3: "Statement 2 is correct: the impairment is a loss of the group and reduces retained earnings." },
       why: "The investment is cost plus the share of post-acquisition retained earnings less impairment. The impairment is written off against group retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-11", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -433,7 +434,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: this would reduce the investment and record a loss.", 2: "The associate's profit is not revenue of the group, and nothing is owed by a customer.", 3: "No cash is paid: the investment grows by the share of profit earned, not by a payment." },
       why: "The investment (an asset) rises by the share of profit, so it is debited; the share of profit of associate is income in consolidated profit or loss, so it is credited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-12", o: "h2b", type: "mc", marks: 2, diff: 3,
@@ -442,7 +443,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the impairment loss of the year, which reduces the figure.", 2: "This deducts the dividend before taking 40%: 40% x $35,000 = $14,000, less $2,500. The share is of all the profit.", 3: "This adds the impairment loss instead of deducting it." },
       why: "Share of profit = 40% x $55,000 = $22,000, less the impairment of the year of $2,500 = $19,500. The dividend does not change the share of profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-13", o: "h2b", type: "mr", marks: 2, diff: 2,
@@ -457,7 +458,7 @@
       answer: [0, 3],
       wrong: { 1: "The associate's assets are not consolidated line by line; only one investment figure is shown.", 2: "There is no non-controlling interest for an associate, as nothing of it is consolidated.", 4: "Adding a share of each asset is not the equity method; the associate is shown on one line." },
       why: "The equity method shows the associate as one investment figure, and Kilner's share of its post-acquisition earnings is included in group retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-14", o: "h2b", type: "num", marks: 2, diff: 3,
@@ -469,7 +470,7 @@
         "Cost = $86,000 - $21,000 - $0 = $65,000."
       ],
       why: "Working the equity-method formula backwards: the carrying amount less the investor's share of post-acquisition growth leaves the cost of the investment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-15", o: "h2b", type: "mc", marks: 2, diff: 1,
@@ -478,7 +479,7 @@
       answer: 2,
       wrong: { 0: "Nominal value is the face value printed on a share, not what the investor paid.", 1: "The associate's whole net assets belong mostly to other owners; the investment starts at what was paid.", 3: "Expected dividends are not a measure of the investment; dividends received later reduce it." },
       why: "The equity method starts from cost, the price paid for the shares, including any goodwill, and then adds the investor's share of post-acquisition results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h2b-16", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -492,7 +493,7 @@
       answer: 3,
       wrong: { 0: "Cost is the starting point of the investment.", 1: "The share of post-acquisition retained earnings is added to cost.", 2: "Impairment to date is deducted." },
       why: "Investment in associate = cost + share of post-acquisition retained earnings - impairment to date. Revenue is not used: only the profit that remains after all costs and tax adds to net assets.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -519,7 +520,7 @@
           cols: ["Subsidiary", "Associate", "Trade investment"],
           answer: [0, 1, 2],
           why: "80% gives control, so Tavistock is a subsidiary. 30% with board seats gives significant influence, so Rennick is an associate. 8% with no say gives neither, so Linworth is a trade investment.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-01-2", type: "num", marks: 3, diff: 2,
@@ -531,7 +532,7 @@
             "Investment in associate: cost $54,000 + $18,000 - impairment $4,000 = $68,000."
           ],
           why: "Under the equity method the investment is cost plus the investor's share of post-acquisition retained earnings, less impairment to date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-01-3", type: "mc", marks: 3, diff: 2,
@@ -540,7 +541,7 @@
           answer: 2,
           wrong: { 0: "This is 30% of Rennick's profit after tax but leaves out the $4,000 impairment loss of the year.", 1: "This deducts the $10,000 dividend from the profit before taking 30%; the share is of the whole profit.", 3: "This is the dividend Pelmore received, which is replaced by the share of profit on consolidation." },
           why: "30% x $36,000 = $10,800, less the impairment loss of the year of $4,000 = $6,800.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-01-4", type: "num", marks: 3, diff: 3,
@@ -554,7 +555,7 @@
             "Consolidated retained earnings: $250,000 + $40,000 + $18,000 - $4,000 = $304,000."
           ],
           why: "Group retained earnings are the parent's own plus its share of each subsidiary's and associate's post-acquisition retained earnings, less impairment to date. Linworth, a trade investment, adds no share of its earnings.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-01-5", type: "mc", marks: 2, diff: 2,
@@ -563,7 +564,7 @@
           answer: 1,
           wrong: { 0: "This also cancels the $25,000 of sales to Rennick, but the associate is outside the group, so those sales stay.", 2: "This does not cancel the $40,000 of sales to Tavistock, which are inside the group.", 3: "This adds 30% of Rennick's revenue ($60,000); an associate's revenue is never added line by line." },
           why: "$600,000 + $300,000 - $40,000 intra-group sales = $860,000. Sales to the associate are real sales to a party outside the group.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-01-6", type: "match", marks: 2, diff: 2,
@@ -577,10 +578,10 @@
           cols: ["Included", "Left out"],
           answer: [1, 0, 1, 1],
           why: "The amount Tavistock owes is intra-group and cancelled. Rennick is outside the group, so its debt stays in receivables. The dividend is replaced by the share of profit, and Rennick's revenue is never consolidated.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
