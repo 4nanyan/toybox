@@ -532,7 +532,7 @@
           ['g5', 'G5', 7, 'Statement of cash flows'], ['g6', 'G6', 2, 'Incomplete records'], ['h1', 'H1', 5, 'Subsidiaries'], ['h2', 'H2', 2, 'Associates'],
           ['i1', 'I1', 1, 'Why financial statements are analysed'], ['i2', 'I2', 3, 'Ratios'], ['i3', 'I3', 2, 'Analysis of financial statements']
         ];
-  const ACCA_FA_LIVE = [];
+  const ACCA_FA_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'b1', 'b2', 'c1', 'c2'];
   const COURSES = [
     {
       id: 'japanese',
@@ -969,7 +969,7 @@
     de.style.visibility = 'hidden';
     const s = document.createElement('script');
     s.id = 'hant-js';
-    s.src = `${document.body.dataset.root || ''}shared/hant.js?v=2026-11-12.63`;
+    s.src = `${document.body.dataset.root || ''}shared/hant.js?v=2026-11-21.1`;
     s.onload = s.onerror = show;
     setTimeout(show, 4000);
     document.head.appendChild(s);

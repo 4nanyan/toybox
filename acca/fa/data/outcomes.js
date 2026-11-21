@@ -16,7 +16,7 @@ window.ACCA_FA = {
     syllabus: '2026-09/2027-06',
     verified: true,
     // the parts that have a content file (acca/fa/data/<part>.js); the pages load exactly these
-    content: [],
+    content: ['a1', 'a2', 'a3', 'a4', 'a5', 'b1', 'b2', 'c1', 'c2'],
     // The exam (ACCA's study guide, section 8 "Approach to examining the syllabus"): 120 minutes; Section A has 35
     // objective test questions of 2 marks; Section B has 2 multi-task questions of 15 marks, one on consolidations
     // (H, which may include a little interpretation) and one on accounts preparation (G, for a sole trader or a
