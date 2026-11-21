@@ -181,7 +181,7 @@
       cols: ["Machines and sensors", "Transactions", "People and social media"],
       answer: [0, 1, 2, 1],
       why: "The probe records readings automatically (machine). Sales and supplier invoices are records of buying and selling (transactions). Comments are created by people on social media.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-02", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -195,7 +195,7 @@
       answer: 2,
       wrong: { 0: "A review is written by a person, so it is people data.", 1: "An invoice records a sale, so it is transaction data.", 3: "Survey answers come from people." },
       why: "A GPS tracker records and sends positions automatically, with no one keying them in, so the data comes from machines and sensors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -209,7 +209,7 @@
       answer: 1,
       wrong: { 0: "This describes machine and sensor data.", 2: "This describes transaction data.", 3: "Posts and reviews are usually not checked at all, which is one of their limits." },
       why: "Posts, reviews and comments are mainly free text, images and video, with no fixed format. They need text analysis or careful reading before they can guide a decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-04", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -224,7 +224,7 @@
       answer: [0, 3],
       wrong: { 1: "Free text and opinions are typical of people and social media data.", 2: "Buying and selling creates transaction data.", 4: "Sensors measure physical conditions; customers' feelings come from people data." },
       why: "Sensors and machines send structured readings automatically and often every few seconds, so data is continuous and free of keying errors, though a faulty sensor can still give wrong readings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -238,7 +238,7 @@
       answer: 3,
       wrong: { 0: "Opinions about products come from people data, and transactions are historic, not predictions.", 1: "Running conditions come from sensors.", 2: "Transaction data is only as accurate as what is keyed in; wrong codes or quantities give wrong costs." },
       why: "Invoices, payroll, till and inventory records give structured, actual figures for what was bought, sold and paid, which is the base of cost and revenue reporting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -252,7 +252,7 @@
       answer: 0,
       wrong: { 1: "Past invoices show what repairs cost, not the machine's condition now.", 2: "Social media shows opinions of the product, not the machine's condition.", 3: "Sales records show output sold, not how the machine is running." },
       why: "Sensors give continuous, real-time readings of the machine's condition, so rising vibration or heat can warn of a failure before it happens.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-07", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -266,7 +266,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "An order is a sale, so it is a transaction. Posts are unstructured. A smart meter records readings automatically. People data helps forecast demand and judge quality, so it is useful.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-08", o: "a2a", type: "num", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
         "All sensors: 4,320 x 15 = 64,800 readings."
       ],
       why: "Machine data arrives continuously and in large volumes: even a small factory produces tens of thousands of readings a day, which must be stored and analysed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-09", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "Machine-generated data is recorded by equipment and sensors, such as meter readings.", 2: "Human-sourced data is created by people, such as reviews and survey answers.", 3: "Social media data is posts and comments by people." },
       why: "Buying, selling, paying and receiving money create records such as invoices, receipts and ledger entries: transaction data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-10", o: "a2a", type: "mr", marks: 2, diff: 1,
@@ -302,7 +302,7 @@
       answer: [0, 3],
       wrong: { 1: "Key card systems record door openings automatically, so this is machine data.", 2: "Invoices record sales, so they are transaction data.", 4: "Thermostats send readings automatically, so this is machine data." },
       why: "Reviews and questionnaire replies are created by people and express their views, so they are people data, mostly unstructured text.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-11", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -316,7 +316,7 @@
       answer: 1,
       wrong: { 0: "Social media is posted all the time, so it is very current.", 2: "It can be stored and analysed, though being unstructured makes analysis harder.", 3: "Ledgers hold transaction data, not online comments." },
       why: "People data is subjective. Those who post are not a fair sample of all customers, and posts can be exaggerated, fake or paid for, so forecasts based on them need care.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -325,7 +325,7 @@
       answer: 0,
       wrong: { 1: "A computer stores it, but the data is created by a sale, not by a sensor measuring something.", 2: "No opinion or content is created by the customer; it is a record of a purchase.", 3: "The data is the chain's own record, not published by anyone." },
       why: "Each ticket sold is a sale, so its record is transaction data, even though it is captured by a computer system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-13", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       cols: ["Machines and sensors", "Transactions", "People and social media"],
       answer: [0, 1, 2],
       why: "Meters on the freezers measure electricity use automatically. Purchase invoices and ledgers give actual costs. Shoppers' feelings show in reviews, posts and comments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-14", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -352,7 +352,7 @@
       answer: 3,
       wrong: { 0: "The engine computer records fuel use automatically, so it is machine data.", 1: "The camera counts people automatically, so it is sensor data.", 2: "The counter records output automatically, so it is machine data." },
       why: "A credit note is a document arising from a purchase and its adjustment, so it is transaction data. The other three are recorded automatically by equipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: transactions are recorded as they take place, so they are historic.", 1: "Statement 1 is also correct: sensor readings are numbers in a fixed format, often sent every few seconds.", 3: "Both statements describe the sources correctly." },
       why: "Machine data is structured readings sent continuously, so volumes are large. Transaction data records sales, purchases and payments that have occurred, so it shows the past, not the future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a2b: internal and external, primary and secondary, published and online data
@@ -377,7 +377,7 @@
       cols: ["Internal", "External"],
       answer: [0, 1, 1, 0],
       why: "Internal data comes from the organisation's own records, such as payroll and inventory. Data produced by government or trade bodies comes from outside, so it is external.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-02", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -391,7 +391,7 @@
       answer: 0,
       wrong: { 1: "This describes internal data, which may be primary or secondary.", 2: "Published data was collected for the publisher's purposes, so it is secondary to the user.", 3: "This is the definition of secondary data." },
       why: "Primary data is gathered for the specific purpose of the current investigation, for example by a survey, an interview or an observation designed for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "Who collects the data does not matter; what matters is why it was collected.", 1: "Coming from outside makes data external, not secondary.", 3: "Bought data, such as a published market report, is secondary if it was not collected for this purpose." },
       why: "Primary data is collected specifically for the investigation in hand. The survey was designed and run for Trellis's pricing decision, so the data is primary, even though an outside firm collected it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-04", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 1,
       wrong: { 0: "The time study was done for this costing, so it is primary.", 2: "The questionnaire was designed for this investigation, so it is primary.", 3: "The interviews were held for this test, so they are primary." },
       why: "The rival prepared its annual report for its own shareholders, not for this comparison, so using it is using secondary (and external) data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-05", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: [1, 4],
       wrong: { 0: "It was collected for someone else's purpose, so its definitions and categories may not fit.", 2: "Only with primary data does the user control the method.", 3: "Published data can be months or years old by the time it is used." },
       why: "Others have already paid to collect secondary data, so it is cheap and fast to use, and official series often run for many years, which shows trends and allows comparison.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-06", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: [0, 2],
       wrong: { 1: "Published data is usually far cheaper than a survey; that is its main advantage.", 3: "Published industry figures are often used for exactly that comparison.", 4: "Published data was collected for the publisher's purpose; that is why it may not fit." },
       why: "Published data was collected by others for their own purposes, so it may be dated and may use definitions or groupings that do not match the user's decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-07", o: "a2b", type: "match", marks: 2, diff: 1,
@@ -463,7 +463,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Online data is quick and cheap to find, but anyone can publish it, so its source, date and method must be checked. Whether data is primary depends on why it was collected, not on its format.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-08", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -472,7 +472,7 @@
       answer: 3,
       wrong: { 0: "The statistics come from outside the company and were not collected for its decision.", 1: "The statistics come from government, outside the company, so they are not internal.", 2: "They come from outside, but they were compiled for government's purposes, not for this decision, so they are not primary." },
       why: "The data comes from outside the company (external) and was collected by government for its own purposes, then reused by the company (secondary).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-09", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
       answer: 0,
       wrong: { 1: "They were compiled for national purposes, which is why they may not fit Stellan.", 2: "Official statistics are generally reliable; the issue is fit, not bias.", 3: "Government statistics are usually published free of charge." },
       why: "Published statistics are often aggregated: an average across a country and many products can hide the prices in one region or for one type of bread.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -495,7 +495,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: collecting data yourself is usually slower and dearer than using what others have collected.", 3: "Statement 2 is correct: the user designed or commissioned the collection." },
       why: "Primary data fits the need and its method is known, but it costs more and takes longer to obtain. Secondary data is cheaper because someone else has already collected it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -509,7 +509,7 @@
       answer: 3,
       wrong: { 0: "A supplier's price list comes from outside Fenwick.", 1: "The council produces the register, so it is external.", 2: "A national index is published by an outside body." },
       why: "Internal data comes from the organisation's own records. Fenwick's job cost records are its own, so they are internal (and secondary, if reused for a new estimate).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-12", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -523,7 +523,7 @@
       cols: ["Primary", "Secondary"],
       answer: [0, 1, 0, 1],
       why: "The car count and the questionnaire were collected specifically for this decision, so they are primary. The magazine figures and the census were collected for other purposes and are reused, so they are secondary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-13", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: 2,
       wrong: { 0: "Time sheets record labour hours, not material prices.", 1: "Reviews show customers' views of products, not timber prices.", 3: "The sales ledger records what customers owe, not input prices." },
       why: "Published price indices track how the prices of inputs change over time, so they are a cheap external secondary source for forecasting material costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 2,
       wrong: { 0: "This is true: the user did not design the collection, so may not know how it was done.", 1: "This is true: it already exists, so it is quick to obtain.", 3: "This is true: its categories, period or area may differ from what the user needs." },
       why: "Secondary data was collected earlier for some other purpose; data collected for the current investigation is primary. So the statement that it is collected for the user's purpose is false.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-15", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       answer: 1,
       wrong: { 0: "An anonymous source cannot be checked, however recent it is.", 2: "Reliability depends on who published the data and how it was collected.", 3: "No published data is always correct; even good sources can be dated or use unsuitable definitions." },
       why: "With published and online data the user must judge the source: a named body with a stated method can be checked, while an anonymous blog may be inaccurate or biased.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a2c: the costs of capturing data
@@ -581,7 +581,7 @@
       cols: ["Direct cost", "Indirect cost"],
       answer: [0, 0, 1, 1],
       why: "Equipment and the staff time to capture data are direct costs. Wasted management time and poor decisions are consequences of having the data, so they are indirect costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-02", o: "a2c", type: "num", marks: 2, diff: 1,
@@ -603,7 +603,7 @@
         "Total: 6,000 + 1,200 + 2,400 = $9,600."
       ],
       why: "The cost of capturing data includes the equipment, putting it in and the running cost for the whole period, here 12 months of subscription.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-03", o: "a2c", type: "num", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
         "Cost: 600 x $18 = $10,800."
       ],
       why: "Staff time spent collecting and entering data is a direct cost of capturing it: time taken x rate per hour, after turning minutes into hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-04", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -624,7 +624,7 @@
       answer: 3,
       wrong: { 0: "$5 uses only printing and postage ($1,000 / 200) and leaves out the design cost.", 1: "$8 divides the total cost by questionnaires sent ($4,000 / 500), not by usable responses.", 2: "$15 uses only the design cost ($3,000 / 200) and leaves out printing and postage." },
       why: "Total cost = 3,000 + (500 x 2) = $4,000. Usable responses = 500 x 40% = 200. Cost per usable response = 4,000 / 200 = $20.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -638,7 +638,7 @@
       answer: 0,
       wrong: { 1: "A software licence is spent on capturing data, so it is a direct cost.", 2: "A research fee is paid to collect data, so it is a direct cost.", 3: "Data entry wages are spent capturing data, so they are a direct cost." },
       why: "Information overload is a consequence of having too much data: the wasted time is an indirect cost, not money spent on capturing the data itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-06", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: [1, 3],
       wrong: { 0: "Lost sales from delay are a consequence, so an indirect cost.", 2: "A poor decision caused by the data is an indirect cost.", 4: "Time wasted on unneeded data is an indirect cost (information overload)." },
       why: "Direct costs are spent on capturing the data itself: agency fees, printing and postage. Delays, wasted time and poor decisions follow from the data, so they are indirect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-07", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
       answer: 1,
       wrong: { 0: "Little data is truly free, and data worth more than it costs should be captured even when it is not.", 2: "Management information is not governed by financial reporting standards; it is captured for decisions.", 3: "More detail adds cost and overload; it is worth having only if decisions use it." },
       why: "Data is worth capturing when the better decisions it allows are worth more than the direct and indirect costs of capturing it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-08", o: "a2c", type: "num", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
         "Total: 3,000 + 7,200 = $10,200."
       ],
       why: "The cost of capturing data includes staff time as well as money paid out; both must be put on the same annual basis before adding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-09", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -698,7 +698,7 @@
       answer: 1,
       wrong: { 0: "$3,700 leaves out the analyst cost of Option B (9,000 - 5,300).", 2: "$4,500 compares only the prices paid and ignores analyst time.", 3: "$4,900 leaves out the analyst cost of Option A (9,400 - 4,500)." },
       why: "Option A = 4,500 + (20 x 40) = $5,300. Option B = 9,000 + (10 x 40) = $9,400. Difference = 9,400 - 5,300 = $4,100. Staff time is part of each option's cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-10", o: "a2c", type: "num", marks: 2, diff: 2,
@@ -711,7 +711,7 @@
         "Net benefit: 24,000 - 18,000 = $6,000."
       ],
       why: "Data is worth capturing when its benefit exceeds its cost. Here the fuel saving is $6,000 a year more than the cost of the trackers and service.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-11", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -725,21 +725,21 @@
       answer: 2,
       wrong: { 0: "The purchase price is a separate, direct cost; the time lost is not part of it.", 1: "Data no one uses brings no benefit; it only costs time.", 3: "Storage is a separate direct cost; this is time wasted sorting data." },
       why: "Time wasted dealing with unnecessary information is an indirect cost of data: it follows from having too much of it, not from the money spent capturing it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-12", o: "a2c", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about the costs of capturing data true or false?",
       rows: [
         "Once installed, automatic data capture has no further cost.",
-        "Training staff to use a new data system is a direct cost.",
-        "Primary data usually costs more to capture than secondary data.",
+        "The licence fee for data capture software is a direct cost.",
+        "Managers' time wasted on reports they do not need is a direct cost.",
         "Keeping captured data stored and secure adds to its cost."
       ],
       cols: ["True", "False"],
-      answer: [1, 0, 0, 0],
-      why: "Automatic capture still has running costs: subscriptions, maintenance, storage and security. Training is spent on capturing data, so it is direct. Primary data must be collected from scratch, so it usually costs more.",
-      rev: []
+      answer: [1, 0, 1, 0],
+      why: "Automatic capture still has running costs: subscriptions, maintenance, storage and security. A software licence is money spent on capturing data, so it is direct. Time wasted on unneeded reports follows from having the data (information overload), so it is indirect.",
+      rev: ['fact']
     },
     {
       id: "a2c-13", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -748,7 +748,7 @@
       answer: 0,
       wrong: { 1: "$996 uses 52 weeks instead of the 50 weeks the factory works.", 2: "$2,400 is the cost of manual reading; it leaves out the smart meter rental.", 3: "$3,900 adds the rental to the manual cost instead of subtracting it." },
       why: "Manual: 60 x 2 = 120 minutes = 2 hours a week; 2 x 50 = 100 hours x $24 = $2,400 a year. Saving = 2,400 - 1,500 = $900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-14", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -757,7 +757,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: data beyond what decisions need adds cost and can cause information overload.", 3: "Statement 1 is correct: staff time to collect and enter data is a direct cost." },
       why: "Capturing data costs both money and staff time. Extra data helps only if a decision uses it; otherwise it adds cost and can hide what matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-15", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
       answer: [1, 4],
       wrong: { 0: "Keying twice doubles the staff cost of capture.", 2: "Readings more frequent than decisions need add storage and analysis cost with no benefit.", 3: "New surveys are primary data, the dearest kind; suitable secondary data is cheaper." },
       why: "Capture costs fall when only useful data is collected and when data others have already collected can be reused, provided it fits the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
