@@ -68,7 +68,7 @@
       answer: 2,
       wrong: { 0: "The cost does not change with the number of units in a run, so units do not cause it.", 1: "Machine hours measure running time, not how often machines are prepared.", 3: "Labour hours are a volume measure, the traditional basis ABC moves away from." },
       why: "A cost driver is the factor that causes an activity's cost. Each run needs one preparation, whatever its size, so the number of runs (set-ups) drives the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-02", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -77,7 +77,7 @@
       answer: 1,
       wrong: { 0: "ABC shares out the same total overhead; it does not add to it, so both cannot rise.", 2: "This is the wrong way round: the Studio vase causes more set-ups and inspections per unit.", 3: "Equal labour time is why labour-hour absorption charges them the same; ABC looks at the activities each causes." },
       why: "Under ABC, batch and inspection costs follow the products that cause them. The low-volume Studio vase uses far more of these per unit, so its cost rises and the high-volume Plain vase's cost falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-03", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -86,7 +86,7 @@
       answer: 3,
       wrong: { 0: "A cost pool is where an activity's costs are collected, not what causes them.", 1: "A cost centre is a place or function for which costs are gathered.", 2: "A cost unit is a unit of output that is costed, such as one product." },
       why: "In ABC each activity's costs are collected in a cost pool and charged to products through a cost driver: the factor whose level causes the activity's cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-04", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -95,7 +95,7 @@
       answer: [1, 2],
       wrong: { 0: "If overheads are small, how they are shared hardly changes product costs.", 3: "Equal batch sizes mean batch costs follow volume, so a volume-based rate already shares them fairly.", 4: "If labour hours drive overheads, a labour-hour rate is already accurate." },
       why: "ABC helps most where products differ and much overhead is caused by activities that do not vary with volume. A single volume-based rate then misallocates those costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-05", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -104,7 +104,7 @@
       answer: 3,
       wrong: { 0: "This is a criticism: ABC needs detailed analysis of activities and costs.", 1: "This is a criticism: facility costs still have to be apportioned on some chosen basis.", 2: "This is a criticism: more than one driver may explain a cost, and the choice is subjective." },
       why: "Assuming overheads vary with volume is the weakness of traditional absorption costing that ABC was designed to fix, so it is not a criticism of ABC.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-06", o: "c4a", type: "match", marks: 2, diff: 1,
@@ -113,7 +113,7 @@
       cols: ["Number of set-ups", "Number of purchase orders", "Number of inspections", "Number of deliveries"],
       answer: [1, 3, 0, 2],
       why: "A cost driver is whatever causes the activity's cost: each purchase order, delivery, set-up or inspection uses the resources of that activity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -122,7 +122,7 @@
       answer: 0,
       wrong: { 1: "Labour hours are the traditional volume basis that ABC replaces.", 2: "A single plant-wide rate is traditional absorption, the opposite of ABC.", 3: "ABC charges production overheads to products; it does not write them off." },
       why: "Each pool's cost is divided by its total cost drivers to give a cost driver rate. Products are then charged at that rate for each driver they use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "mc", marks: 2, diff: 3,
@@ -131,7 +131,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: costs such as rent have no activity driver and are still apportioned, and statement 1 is true.", 2: "Statement 2 is false: facility-level costs are still shared out on a chosen basis.", 3: "Statement 1 is true: ABC can trace selling and delivery costs to products or customers through drivers such as orders." },
       why: "ABC is not limited to production: any overhead caused by an activity can be traced. But costs that sustain the whole site have no driver and must still be apportioned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-09", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -140,7 +140,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "ABC shares the same total overhead differently, by activities used. Each product draws on as many pools as the activities it uses, and seeing what each activity costs helps managers reduce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -149,7 +149,7 @@
       answer: 1,
       wrong: { 0: "Adding a mark-up to cost is cost-plus pricing, which target costing reverses.", 2: "Standard costs and variances are for control once production runs, not for setting a target.", 3: "A rival's cost is rarely known and is not the basis of the target." },
       why: "Target costing is market-led: it starts with the price customers will pay and takes off the profit the business requires. What remains is the most the product may cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-11", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -158,7 +158,7 @@
       answer: 2,
       wrong: { 0: "The margin of safety is how far sales can fall before break-even.", 1: "Contribution is sales revenue less variable costs.", 3: "An adverse variance compares actual results with a standard once production runs." },
       why: "The cost gap is estimated cost less target cost. The design team must close it before the product can earn the required profit at the market price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-12", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -167,16 +167,16 @@
       answer: [1, 2],
       wrong: { 0: "The price is set by the market; charging more would lose the sales the target assumes.", 3: "A different absorption basis only moves overhead between products; it does not cut cost.", 4: "Cutting the required profit gives up the aim; the business first tries to cut cost." },
       why: "A cost gap is closed by reducing the product's real cost, mainly at the design stage: standard components bring cheaper buying, and value analysis removes features customers will not pay for.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-13", o: "c4a", type: "mc", marks: 2, diff: 2,
       stem: "Priya, management accountant at Dunlow Cycles, says target costing for a new bicycle should start once it is in full production, because that is when most of its costs arise. Is she right?",
-      options: ["Yes, most costs arise during production", "No, most costs are committed at the design stage", "Yes, target costing replaces standard costing then", "No, target costing applies only to services"],
+      options: ["Yes, most costs arise during production", "No, most costs are committed at the design stage", "Yes, a cost gap needs actual costs to measure", "No, it should start at launch, once the price is known"],
       answer: 1,
-      wrong: { 0: "Costs are paid during production, but the design has already fixed most of them.", 2: "Target costing is a planning tool for new products, not a replacement for standard costing in production.", 3: "Target costing began in manufacturing and is used for products and services alike." },
+      wrong: { 0: "Costs are paid during production, but the design has already fixed most of them.", 2: "The cost gap compares the estimated cost with the target cost, so it is measured before production, from estimates.", 3: "The target price comes from market research before design; by launch the design, and most of the cost, is fixed." },
       why: "Most of a product's cost is locked in by design choices (parts, materials, processes). Target costing works before production begins, while those choices can still change.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -185,7 +185,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: value analysis cuts cost without cutting the value customers see.", 1: "Statement 1 is also true: target costing is market-led.", 3: "Both statements describe target costing correctly." },
       why: "Target costing begins with the market price and works back to a cost, and value analysis is a main tool for bringing the estimated cost down to that target.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-15", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The target is set while the product is designed. It starts from the market price, draws on design, purchasing, production and marketing staff, and can be used for services as well as goods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-16", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -203,7 +203,7 @@
       answer: 3,
       wrong: { 0: "Using activity cost drivers is activity-based costing.", 1: "Working back from the market price is target costing.", 2: "Reporting year by year is what traditional reporting already does." },
       why: "Life-cycle costing collects all the costs and revenues of a product from development to withdrawal, so its profit over its whole life can be judged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-17", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -212,7 +212,7 @@
       answer: [0, 2],
       wrong: { 1: "Direct materials are already charged to the product under traditional costing.", 3: "Direct labour is already part of the product's cost under traditional costing.", 4: "Absorbed production overheads are already in the product's cost under traditional costing." },
       why: "Traditional costing charges production costs to products but writes off costs before launch and after production, such as research and disposal, in the period they arise. Life-cycle costing links them to the product.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-18", o: "c4a", type: "match", marks: 2, diff: 1,
@@ -221,16 +221,16 @@
       cols: ["Introduction", "Growth", "Maturity", "Decline"],
       answer: [1, 2, 0, 3],
       why: "A product is launched with high promotion and low sales, grows quickly as rivals arrive, levels off in maturity with fierce price competition, and finally declines until it is withdrawn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-19", o: "c4a", type: "mc", marks: 2, diff: 2,
-      stem: "Tomasz, finance director at Orwell Medical, tells the board: 'Most of what our new scanner will cost over its life is decided before we make the first one.' What does this imply for cost control?",
-      options: ["Effort should focus on the design stage", "Effort should start in the decline stage", "Design costs should be written off at once", "Only production costs need controlling"],
+      stem: "Tomasz, finance director at Orwell Medical, notes that most of the cash its new scanner will cost over its life will be spent after launch, on production, servicing and support. A life-cycle costing review also finds that most of that cost is committed much earlier. Where should Orwell put most of its cost-control effort?",
+      options: ["At the design and development stage", "In maturity, when most cash is spent", "In production, through tighter standards", "In decline, by cutting support costs"],
       answer: 0,
-      wrong: { 1: "By the decline stage almost all of the costs have been committed and spent.", 2: "Writing design costs off is an accounting treatment; it does not control what they lock in.", 3: "Production costs largely follow from design choices, so controlling only them comes too late." },
+      wrong: { 1: "Cash spent in maturity was largely committed by earlier choices, so cutting it then saves little.", 2: "Standards and variances control production costs that design choices have already largely fixed.", 3: "By the decline stage almost all of the costs have been committed and spent." },
       why: "If design commits most life-cycle costs, cutting cost is easiest before production. This is why life-cycle costing and target costing both focus on the design stage.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c4a-20", o: "c4a", type: "match", marks: 2, diff: 1,
@@ -239,7 +239,7 @@
       cols: ["Activity-based costing", "Target costing", "Life-cycle costing", "Traditional absorption costing"],
       answer: [1, 0, 2, 3],
       why: "Target costing works back from the market price, ABC traces overheads through activities and cost drivers, life-cycle costing covers a product's whole life, and traditional absorption uses a single volume-based rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-21", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -248,7 +248,7 @@
       answer: 2,
       wrong: { 0: "This is true: research, design and development costs are part of the life-cycle cost.", 1: "This is true: a product profitable in its best years may still lose money once all its life costs are counted.", 3: "This is true: the idea fits any project or service with costs spread over several years." },
       why: "Life-cycle costing looks at the whole life of a product rather than separate accounting periods, so reporting profit one year at a time describes traditional reporting, not life-cycle costing.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
