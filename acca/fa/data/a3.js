@@ -123,7 +123,7 @@
       cols: ["Profit or loss", "Changes in equity", "Financial position", "Cash flows"],
       answer: [0, 1, 2, 3],
       why: "Wages are an expense in profit or loss. The reconciliation of opening and closing equity, including retained earnings, is the statement of changes in equity. Payables at a date are liabilities in the statement of financial position. Cash spent on a machine is an investing cash flow.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,

@@ -178,7 +178,7 @@
       answer: 0,
       wrong: { 1: "Entering transactions is part of it, but an audit is an independent check carried out afterwards, not part of reporting.", 2: "Forecasting, budgeting and cost control are management accounting tasks.", 3: "The tax authority is one user of the figures; working out tax is not what reporting does." },
       why: "Financial reporting records transactions, analyses (classifies) them into accounts and summarises them into financial statements for users outside the business.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -387,7 +387,7 @@
       answer: 2,
       wrong: { 0: "A partner acting in the firm's normal business binds the firm, so the debt is the firm's and every partner's.", 1: "Seniority does not change partners' liability.", 3: "An ordinary partnership is not a separate legal person shielding the partners." },
       why: "Each partner can bind the firm in its normal business, and partners in an ordinary partnership have unlimited liability for the firm's debts, so both Femi and Joss can lose their personal assets to pay it.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-10", o: "a1b", type: "match", marks: 2, diff: 1,

@@ -167,7 +167,7 @@
       answer: 0,
       wrong: { 1: "Revenue shows trading activity, not the assets a lender could take if the loan is not repaid.", 2: "Dividends show what was paid to shareholders, not what could secure a loan.", 3: "The policies explain how figures are measured but do not list the assets available." },
       why: "A secured lender looks at the assets the borrower controls, shown in the statement of financial position, since these could be charged as security for repayment.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 3,

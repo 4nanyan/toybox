@@ -195,7 +195,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Materiality depends on size and nature in each entity's circumstances. Immaterial items may be aggregated with others, but material errors must be corrected.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -497,7 +497,7 @@
       answer: [0, 2],
       wrong: { 1: "Recording land at its purchase price applies historical cost.", 3: "Showing gross amounts applies the no-offsetting rule.", 4: "Using the same method applies consistency." },
       why: "Both follow economic reality: control of the goods passes to the buyer on delivery, so the sale is made even though title is kept until payment, and a sale with a fixed higher buyback is in effect secured borrowing.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 2, diff: 2,

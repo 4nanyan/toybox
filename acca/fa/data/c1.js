@@ -289,7 +289,7 @@
       answer: 1,
       wrong: { 0: "Paying by debit card at the time of purchase settles it at once, so it is a cash purchase.", 2: "The customer pays at the time of sale: a cash sale.", 3: "Money a sole trader pays in is capital introduced, received at once; no receivable or payable arises." },
       why: "A credit transaction is paid for later. Arlo's customer pays in 30 days, so Arlo has made a credit sale and holds a receivable until then.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "match", marks: 2, diff: 1,
