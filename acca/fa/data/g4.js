@@ -58,9 +58,9 @@
       icon: "scale",
       points: [
         { h: "Adjusting events", t: "They give evidence of a condition **at the reporting date**, so the amounts in the statements are **changed** to reflect it." },
-        { h: "Typical adjusting events", t: "A court case confirming a **year-end obligation**; a customer's **insolvency** showing a year-end debt was bad; year-end inventory **sold below cost**; the final cost or proceeds of assets bought or sold **before** the year end; **fraud or errors** found." },
+        { h: "Typical adjusting events", t: "A court case confirming a **year-end obligation**; a customer's **insolvency** showing a debt was already bad; inventory **sold below cost**; the final cost or proceeds of assets bought or sold **before** the year end; **fraud or errors** found." },
         { h: "Non-adjusting events", t: "They show conditions that **arose after** the reporting date, so the figures are **not changed**. A note is given if the event is **material**." },
-        { h: "Typical non-adjusting", t: "A **fire or flood** after the year end; a fall in **investment values**; a major **acquisition or disposal**; a **share issue**; a **restructuring** or closure announced; large **exchange rate** changes; new litigation arising from later events." },
+        { h: "Typical non-adjusting", t: "A **fire or flood**; a fall in **investment values**; a major **acquisition or disposal**; a **share issue**; a **restructuring** or closure announced; large **exchange rate** changes; new claims arising from later events." },
         { h: "What the note says", t: "For each material non-adjusting event: its **nature** and an **estimate of its financial effect**, or a statement that **no estimate can be made**." },
         { h: "Dividends", t: "Equity dividends **declared after** the reporting date are **not a liability** at that date. They are disclosed in a note." },
         { h: "Going concern", t: "If after the year end management decides to **liquidate or stop trading**, or has no realistic alternative, the statements are **not prepared on a going concern basis**, even though the cause arose later." },
