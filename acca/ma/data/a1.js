@@ -238,7 +238,7 @@
       answer: 1,
       wrong: { 0: "Accounting standards govern published financial statements, not internal reports.", 2: "Internal management reports have no legal audit requirement.", 3: "Management reports are for managers; shareholders receive the financial statements." },
       why: "Management accounting is not required by law, so its content and layout are whatever helps managers plan, control and decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-02", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -247,7 +247,7 @@
       cols: ["Financial accounting", "Management accounting"],
       answer: [0, 1, 0, 1],
       why: "Financial accounting is a legal duty for companies and reports to external users. Management accounting looks forward as well as back and breaks results down as often and as finely as managers need.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-03", o: "a1a", type: "mr", marks: 2, diff: 1,
@@ -262,7 +262,7 @@
       answer: [0, 2],
       wrong: { 1: "Filing accounts under company law is a financial accounting duty.", 3: "Reporting to shareholders is the role of the financial statements.", 4: "Tax computations are based on the financial accounts, for an external user." },
       why: "Management accounting provides information for planning, control and decision-making by managers inside the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: 1,
       wrong: { 0: "No law requires a company to prepare management accounts.", 2: "Annual financial statements remain a legal duty whatever happens to internal reports.", 3: "Auditors report on the financial statements; they do not approve internal reporting choices." },
       why: "Management accounting is prepared because managers find it useful, not because the law requires it. A company may change or stop it, though managers then lose information for control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-05", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -285,7 +285,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Management accounting includes any useful measure, financial or not, for any part of the organisation and as often as needed. Accounting standards apply to published financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -299,7 +299,7 @@
       answer: 2,
       wrong: { 0: "The report goes to the managing director, an internal user.", 1: "No law requires a weekly report of this kind.", 3: "It is prepared to help run the business, not for the audit." },
       why: "A weekly, detailed report for a manager, mixing financial and non-financial measures by location, is management accounting information used for control and decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: management accounts compare past results with plans as well as forecasting.", 2: "Statement 2 is wrong because of the word only.", 3: "Statement 1 is correct: financial statements report past periods." },
       why: "Financial accounting reports what has happened. Management accounting looks both back (actual results, variances) and forward (budgets, forecasts).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-08", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -322,7 +322,7 @@
       answer: 3,
       wrong: { 0: "Management accounts can be weekly, monthly or on request.", 1: "Breaking results down by product or department is typical.", 2: "Budgets and forecasts are a large part of management accounting." },
       why: "Company law and accounting standards fix the layout of published financial statements. Management accounts have no required format.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-09", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       cols: ["Financial accounting", "Management accounting"],
       answer: [1, 0, 0, 1],
       why: "Managers inside the business (factory manager, sales director) use management accounting. External users such as the tax authority and shareholders rely on the published financial accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-10", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -345,7 +345,7 @@
       answer: 0,
       wrong: { 1: "The published statement of financial position is financial accounting.", 2: "Raising finance is a treasury or financial management task.", 3: "Giving an opinion on the published accounts is the external auditor's job." },
       why: "Cost accounting establishes what products, services, departments and activities cost, for inventory valuation, pricing, budgets and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-11", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: [0, 2],
       wrong: { 1: "Management reports go to managers inside the company.", 3: "Published accounts are normally annual, sometimes half-yearly.", 4: "There is no legal requirement to audit management reports." },
       why: "Published financial statements must follow law and accounting standards. Management reports are internal and may cover the future as well as the past.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -374,7 +374,7 @@
       answer: 0,
       wrong: { 1: "The published statement of profit or loss shows the hotel's result as a whole.", 2: "The statement of financial position shows assets and liabilities, not departmental profit.", 3: "The tax computation works out tax for the whole company." },
       why: "Management accounting can break results down by department, product or location, which published financial statements do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-13", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -383,7 +383,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0],
       why: "Financial accounting reports past results and financial position to external users, and companies must prepare it by law. Plans for coming years belong to management accounting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -397,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Gross profit is measured in money.", 1: "Material cost per unit is measured in money.", 2: "Overtime pay is measured in money." },
       why: "Non-financial information is not stated in money. A count of late deliveries measures service quality, which management accounting may report beside financial figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-15", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -411,18 +411,18 @@
       answer: 2,
       wrong: { 0: "No law requires this comparison.", 1: "Recording transactions is bookkeeping; this looks ahead at options.", 3: "The analysis serves the board, not the auditors." },
       why: "Comparing the costs of alternatives so managers can choose between them is decision-making support, one of the three purposes of management accounting with planning and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1b: planning, decision-making and control; strategic, tactical and operational
     {
       id: "a1b-01", o: "a1b", type: "match", marks: 2, diff: 2,
       stem: "Classify each decision at Kestrel Airways by level of planning.",
-      rows: ["Whether to start flights to Asia within five years", "Next year's budget for cabin crew training", "Swapping two pilots' shifts for tomorrow", "Ticket prices on its routes for the coming season"],
+      rows: ["Whether to start flights to Asia within five years", "Next year's budget for cabin crew training", "Swapping two pilots' shifts for tomorrow", "Allocating its aircraft between existing routes for next year"],
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2, 1],
-      why: "Long-term direction for the whole airline is strategic. Budgets and pricing for the coming year or season, using resources to meet strategic aims, are tactical. Tomorrow's rota is operational.",
-      rev: []
+      why: "Long-term direction for the whole airline is strategic. Next year's budget and the allocation of aircraft between existing routes, using resources to meet strategic aims over the medium term, are tactical. Tomorrow's rota is operational.",
+      rev: ['fact']
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -436,7 +436,7 @@
       answer: 1,
       wrong: { 0: "Setting long-term aims is strategic planning.", 2: "Recording transactions is bookkeeping, not control.", 3: "Choosing between projects is decision-making." },
       why: "Control compares actual performance with the plan, finds the differences and takes action: correcting operations or revising the plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 2,
       wrong: { 0: "Retraining one line is not about the organisation's long-term direction.", 1: "Feedforward control acts on a forecast before results arrive; Marcus acts on June's actual results.", 3: "He is correcting a variance, not planning resource use for the coming period." },
       why: "Feedback control compares actual results with the plan after the event and acts to correct the difference, as Marcus does with June's material variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -454,7 +454,7 @@
       answer: 1,
       wrong: { 0: "Feedback control reacts to actual results; here no overspend has yet happened.", 2: "The action concerns the year's budget, not day-to-day tasks.", 3: "Trimming one cost budget does not change the organisation's long-term direction." },
       why: "Feedforward control compares the plan with a forecast of the outcome and acts before the problem arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-05", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -469,7 +469,7 @@
       answer: [0, 2],
       wrong: { 1: "Day-to-day tasks are operational.", 3: "Strategic planning is done by senior management.", 4: "Strategic information is summarised and uncertain; precise detail suits operational planning." },
       why: "Strategic planning sets long-term direction for the whole organisation and depends heavily on information about markets, rivals and the economy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -478,7 +478,7 @@
       answer: 2,
       wrong: { 0: "Strategic planning uses summarised, often external and uncertain information.", 1: "Tactical planning uses mainly internal but summarised information, less often.", 3: "Corporate planning is another name for planning at the strategic level." },
       why: "Operational planning concerns day-to-day tasks, so it needs frequent, detailed and precise information, mostly from inside the organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -487,7 +487,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Operational plans are short term. Middle managers do tactical planning. Strategic plans look further ahead, so face more uncertainty. Every level of management plans, over different horizons.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-08", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -501,7 +501,7 @@
       answer: 0,
       wrong: { 1: "Investigating a variance is part of control.", 2: "Comparing actual with budget is the heart of control.", 3: "Correcting a problem shown by results is control action." },
       why: "Planning sets objectives and targets for the future. Control compares what happened with those targets and acts on the differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -510,7 +510,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: an unrealistic plan should be revised.", 1: "Statement 1 is also correct: it describes tactical planning.", 3: "Both statements describe standard planning and control." },
       why: "Tactical planning decides how resources will be used to meet strategic aims. Control acts on variances, either by correcting operations or, where the plan was unrealistic, by revising it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -524,11 +524,11 @@
       answer: 3,
       wrong: { 0: "Operational decisions concern day-to-day tasks, not which markets to serve.", 1: "Dropping a range that is 30% of sales reshapes the whole business, beyond tactical resource use.", 2: "Who makes a decision does not make it routine; this one is rare and far-reaching." },
       why: "Choosing which products and markets the business will be in, for the long term, is a strategic decision taken by senior management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-11", o: "a1b", type: "mr", marks: 2, diff: 2,
-      stem: "The store manager of a Kirkby Retail shop is preparing next year's staffing budget for the shop. Which TWO statements about this task are correct?",
+      stem: "Kirkby Retail's regional manager for the North is preparing next year's staffing budget for the 20 shops in her region. Which TWO statements about this task are correct?",
       options: [
         "It sets the objectives of the whole company",
         "It is tactical planning",
@@ -537,9 +537,9 @@
         "It is strategic planning"
       ],
       answer: [1, 3],
-      wrong: { 0: "One shop's staffing budget does not set company objectives.", 2: "Feedback control compares actual with plan; a budget is a plan.", 4: "Strategic planning concerns the long-term direction of the whole company." },
-      why: "Budgeting resources for the coming year to meet company aims is tactical planning, and it relies mainly on internal information such as staff costs and hours.",
-      rev: []
+      wrong: { 0: "A region's staffing budget does not set company objectives.", 2: "Feedback control compares actual with plan; a budget is a plan.", 4: "Strategic planning concerns the long-term direction of the whole company." },
+      why: "A middle manager budgeting resources for the coming year to meet company aims is tactical planning, and it relies mainly on internal information such as staff costs and hours.",
+      rev: ['fact']
     },
     {
       id: "a1b-12", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       cols: ["Planning", "Decision-making", "Control"],
       answer: [0, 2, 1],
       why: "Setting targets is planning. Comparing actual results with the target is control. Comparing alternatives and choosing one is decision-making.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-13", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -562,7 +562,7 @@
       answer: 1,
       wrong: { 0: "Operational planning covers days and weeks.", 2: "Day-to-day tasks need detailed and precise information.", 3: "Supervisors and front-line managers do operational planning." },
       why: "Operational planning deals with specific tasks in one area. Plans for the whole organisation are strategic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -576,7 +576,7 @@
       answer: 0,
       wrong: { 1: "Strategic information is usually prepared for, and by, senior people.", 2: "Strategic planning relies heavily on external and forward-looking information.", 3: "Strategic plans include financial targets and forecasts." },
       why: "Strategic planning covers years ahead and depends on markets, competitors and the economy, which are hard to predict. Operational planning deals with the near future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-15", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -590,7 +590,7 @@
       answer: 1,
       wrong: { 0: "A move into a new market changes the firm's direction: strategic.", 2: "Today's allocation of labour is operational.", 3: "Ordering tomorrow's materials is operational." },
       why: "Tactical planning sets how resources will be used over the medium term, such as a region's budget for the coming year, by middle managers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1c: data and information; qualities of good information
@@ -606,7 +606,7 @@
       answer: 1,
       wrong: { 0: "Raw, unprocessed facts are data.", 2: "Stored figures may still be unprocessed data.", 3: "Checking by an auditor does not turn data into information." },
       why: "Information is data that has been processed (sorted, summarised, analysed) so that it means something to the person who uses it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-02", o: "a1c", type: "match", marks: 2, diff: 1,
@@ -615,7 +615,7 @@
       cols: ["Data", "Information"],
       answer: [1, 0, 0, 1],
       why: "Averages compared with a target and ranked summaries have been processed so they mean something to the manager. Lists of swipe times and raw sensor readings are unprocessed data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -624,7 +624,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests the invoice records come from an unreliable source.", 1: "It arrives the day after month end, in good time.", 2: "Nothing suggests the invoices contain errors." },
       why: "Good information is targeted at its user. A director needs a summary relevant to his decisions, not every transaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-04", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -633,7 +633,7 @@
       answer: 2,
       wrong: { 0: "Cost reports are relevant to controlling costs; the problem is when they arrive.", 1: "Nothing suggests costs are missing from the reports.", 3: "Nothing suggests the figures come from an unreliable source." },
       why: "Information must be available in time for managers to act on it. Reports that arrive six weeks late cannot support prompt control action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-05", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       answer: [0, 2],
       wrong: { 1: "Cost and value differ: value is the benefit of better decisions.", 3: "Accurate information can still cost more than it is worth.", 4: "Extra detail adds cost and can hide the point, so value may fall." },
       why: "Information has value through the improved decisions and actions it makes possible, and it is worth producing only while that benefit exceeds its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-06", o: "a1c", type: "match", marks: 2, diff: 1,
@@ -657,7 +657,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0],
       why: "Information needs to be accurate enough for its purpose, not exact for every user. It should be authoritative (from a reliable source) and timely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-07", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -666,7 +666,7 @@
       answer: 1,
       wrong: { 0: "Source documents, such as invoices, are where data comes from.", 2: "Raw data are the facts before processing.", 3: "Records hold data; they are not themselves processed for a user." },
       why: "Processing turns data into information: something with meaning and use for the person who receives it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an accurate report can be late, irrelevant or too detailed.", 2: "Statement 2 is wrong because accuracy alone does not make a report useful.", 3: "Statement 1 is correct: one user's output can be another's input." },
       why: "Whether something is data or information depends on the user. Accuracy is one quality among several; a report also needs to be relevant, timely and clear to be useful.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-09", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -689,7 +689,7 @@
       answer: 1,
       wrong: { 0: "Relevance is a quality of good information.", 2: "Information should be easy to use and understand.", 3: "Timeliness is a quality of good information." },
       why: "Good information is targeted at the user: a director needs a summary, a supervisor more detail. Maximum detail for everyone causes overload and adds cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-10", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       answer: 1,
       wrong: { 0: "Five-year forecasts are uncertain, so exact figures give false precision.", 2: "Rounding suits the level of certainty; it does not make forecasts less reliable.", 3: "Forecasts prepared for a decision are information." },
       why: "Information should be accurate enough for its purpose. Strategic forecasts are uncertain, so rounded figures serve the decision and cost less to produce.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-11", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: [1, 3],
       wrong: { 0: "Arriving before the meeting makes the report timely.", 2: "Comparing with a target makes the figures relevant for control.", 4: "A short summary suits a director." },
       why: "Listing every order is not targeted at a director and hides the key points. Figures from an unchecked source are not authoritative, so they may not be relied on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-12", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
       cols: ["Timely", "Complete", "Easy to use"],
       answer: [2, 0, 1],
       why: "Jargon makes a report hard to use. Arriving after the decision fails timeliness. Missing one factory's costs makes the report incomplete.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-13", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       answer: 1,
       wrong: { 0: "Accuracy does not make information worth more than its cost.", 2: "Value is the benefit ($12,000), not the cost of the system.", 3: "This adds cost and benefit together; the cost reduces net value." },
       why: "Information should be cost-beneficial. Here the benefit of $12,000 is below the cost of $30,000, so the system costs $18,000 a year more than it gives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-14", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -755,7 +755,7 @@
       answer: 3,
       wrong: { 0: "Cost per unit against budget has been calculated and compared: information.", 1: "Profit by product line is a processed summary: information.", 2: "Growth compared with last year is analysed: information." },
       why: "Clock times are raw facts that have not been processed; they become information once summarised, for example as hours worked against plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-15", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -769,7 +769,7 @@
       answer: 0,
       wrong: { 1: "One report for both is not targeted at either user.", 2: "This reverses the usual needs of the two levels.", 3: "Production information comes mainly from inside the company." },
       why: "Good information is user-targeted. Senior managers need summaries for wider decisions; supervisors need detail to run day-to-day operations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1d: limits of management information
@@ -786,11 +786,11 @@
       answer: [1, 4],
       wrong: { 0: "A flexible layout is a strength of management information.", 2: "Including non-financial measures is a strength.", 3: "Being able to report as often as needed is a strength." },
       why: "Management information often misses factors that are hard to measure, and much of it is historic, while decisions concern the future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-02", o: "a1d", type: "mc", marks: 2, diff: 2,
-      stem: "Hollis Engineering's figures show that buying a part from an overseas supplier, instead of making it, would save $50,000 a year. Which of the following are the figures most likely to leave out?",
+      stem: "Hollis Engineering's figures show that buying a part from an overseas supplier, instead of making it, would save $50,000 a year. Which of the following is most likely to be left out of the figures?",
       options: [
         "The purchase price per part",
         "The supplier's record of on-time delivery",
@@ -800,7 +800,7 @@
       answer: 1,
       wrong: { 0: "The purchase price is the main figure in the comparison.", 2: "Material cost saved is part of the $50,000 calculation.", 3: "Labour cost saved is part of the $50,000 calculation." },
       why: "Cost comparisons usually leave out qualitative factors such as a supplier's reliability, quality and the risk of depending on it, which managers must weigh beside the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-03", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: 0,
       wrong: { 1: "The problem is what is measured, not how much detail is shown.", 2: "Branch profit comes from internal data.", 3: "Profit is a financial measure; the problem is relying on it alone." },
       why: "Measuring short-term profit can push managers to cut spending, such as repairs, that protects long-term performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-04", o: "a1d", type: "match", marks: 2, diff: 1,
@@ -823,7 +823,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Information supports judgement but cannot replace it. Forecasts rest on assumptions, internal reports often miss the outside world, and figures prepared for one use may mislead in another.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-05", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -832,7 +832,7 @@
       answer: 0,
       wrong: { 1: "Data processing turns data into information; it is not a problem in itself.", 2: "Goal congruence means managers' aims match the organisation's.", 3: "Feedforward control acts on forecasts; it is not about too many reports." },
       why: "Information overload happens when the volume of information hides what is important, so decisions get worse rather than better.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-06", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: bias is a known limit.", 1: "Statement 1 is also correct: budgets are estimates.", 3: "Both statements describe real limits of management information." },
       why: "Budgets and forecasts depend on assumptions about the future, and figures can be biased when those who prepare them are judged on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-07", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -855,7 +855,7 @@
       answer: 2,
       wrong: { 0: "Nothing suggests the report arrives too late.", 1: "Cost per passenger has been calculated, so it is processed.", 3: "The cost figures may be right; the problem is what is missing." },
       why: "The value of the service to residents is hard to measure in money, so a cost report leaves it out. Managers must weigh such qualitative factors beside the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-08", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -869,7 +869,7 @@
       answer: 3,
       wrong: { 0: "More frequent internal reports are still internal.", 1: "More cost detail is still internal data.", 2: "Rounding changes the precision, not the source." },
       why: "Internal focus means the information says little about the outside world. Adding external data, such as competitors' prices, fills that gap.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-09", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -883,7 +883,7 @@
       answer: 1,
       wrong: { 0: "Reliance on estimates is a limit.", 2: "Late information is a limit.", 3: "Bias is a limit." },
       why: "Being tailored to each user is a strength of management information, since it has no fixed format. Uncertain estimates, lateness and bias all limit its use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-10", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
       answer: [2, 4],
       wrong: { 0: "Rent saved is a financial figure.", 1: "Redundancy pay is a financial figure.", 3: "Lost sales can be estimated in money." },
       why: "Qualitative factors are hard to measure in money, such as morale and reputation. Rent, redundancy pay and lost sales can all be put into the financial figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-11", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
       cols: ["Based on past data", "Based on uncertain estimates", "Leaves out qualitative factors"],
       answer: [1, 2, 0],
       why: "A new product's sales can only be estimated. Environmental harm is hard to measure in money. Last year's prices are historic and no longer hold after the fuel rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-12", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
       answer: 0,
       wrong: { 1: "Accounting standards do not govern internal management reports.", 2: "Internal figures are often checked, for example by internal audit.", 3: "Non-financial data such as units or hours can be measured." },
       why: "When managers prepare figures used to judge them, they have a reason to present results favourably, so management information can be biased.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-13", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -935,7 +935,7 @@
       answer: 2,
       wrong: { 0: "Unread reports inform no one and can hide key facts.", 1: "Completeness does not help if the reports are not used.", 3: "Nothing suggests the age of the data is the problem; the volume is." },
       why: "Information overload hides what matters, and reports that are not used cost money without benefit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-14", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -949,7 +949,7 @@
       answer: 3,
       wrong: { 0: "Forecasts are uncertain whoever prepares them.", 1: "Forecasts are an essential input to decisions, despite their limits.", 2: "Decisions concern the future, so forecasts are needed." },
       why: "Forecasts depend on estimates and assumptions that may prove wrong, so managers use them as a guide, test them, and add their own judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-15", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "Weighing qualitative factors and testing how forecasts change both allow for limits of the figures. Relying only on last year's results ignores that the past may not repeat.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
