@@ -100,7 +100,12 @@ This repository is public. Never put personal or sensitive information in it:
   Before each push that changes the site, run `node shared/tools/bump_build.js`: it raises the site's build (`BUILD` in
   shared/app.js, shown on Me) and the `?v=` of shared/app.js in every page, so one number tells whether a phone has
   the newest version.
-- No requests to other sites: fonts are self-hosted subsets (shared/fonts/, shared/fonts.css, built by
+- Requests to other sites (owner, 2026-11-21): allowed for AI features the learner turns on, such as AI marking of
+  written answers. The learner enters their own API key on the page (kept in this browser only, never in code or the
+  repository); an answer is sent only when the learner asks for it to be marked, and the page says where it goes.
+  Nothing a page needs to open or work loads from another site, and every page keeps working without the network:
+  when the AI is off, blocked or fails, marking falls back to the marking guide (a checklist of points). Fonts stay
+  self-hosted subsets (shared/fonts/, shared/fonts.css, built by
   shared/tools/build_fonts.py; run it with `--check` after adding text with new characters). The arcade lobby's pack
   counts are written by `node arcade/tools/build_packs.js` (run it when word parts change).
 - Every learning app takes part in the spaced review (shared/review.js, review/): it saves
