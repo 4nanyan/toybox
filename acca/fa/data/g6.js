@@ -248,11 +248,11 @@
       options: [
         "drawings; capital introduced",
         "liabilities; assets",
-        "capital introduced; drawings",
-        "drawings; liabilities"
+        "drawings; liabilities",
+        "capital introduced; drawings"
       ],
-      answer: 2,
-      wrong: { 0: "The two are swapped: capital introduced raises net assets and drawings lower them.", 1: "Net assets are already assets less liabilities; they are not added again.", 3: "Drawings lower net assets, and liabilities are already in net assets." },
+      answer: 3,
+      wrong: { 0: "The two are swapped: capital introduced raises net assets and drawings lower them.", 1: "Net assets are already assets less liabilities; they are not added again.", 2: "Drawings lower net assets, and liabilities are already in net assets." },
       why: "Closing net assets = opening net assets + capital introduced + profit - drawings, so the increase is profit + capital introduced - drawings.",
       rev: []
     },
@@ -327,9 +327,9 @@
       id: "g6b-04", o: "g6b", type: "mc", marks: 2, diff: 3,
       stem: "Inventory was stolen from Priti Shah's warehouse at the year end. From the table, and given a gross profit margin of 30%, what was the cost of the inventory stolen?",
       table: { caption: "Priti Shah: year to 31 December", head: ["Item", "$"], rows: [["Inventory at 1 January", "9,000"], ["Purchases", "40,500"], ["Sales", "60,000"], ["Inventory left after the theft, at cost", "2,100"]] },
-      options: ["$1,246", "$7,500", "$5,400", "$29,400"],
-      answer: 2,
-      wrong: { 0: "This treats 30% as a mark-up on cost ($60,000 / 1.3).", 1: "This is the expected inventory, before deducting what was left.", 3: "This takes cost of sales as 30% of sales instead of 70%." },
+      options: ["$1,246", "$7,500", "$29,400", "$5,400"],
+      answer: 3,
+      wrong: { 0: "This treats 30% as a mark-up on cost ($60,000 / 1.3).", 1: "This is the expected inventory, before deducting what was left.", 2: "This takes cost of sales as 30% of sales instead of 70%." },
       why: "Cost of sales: $60,000 x 0.70 = $42,000. Expected inventory: $9,000 + $40,500 - $42,000 = $7,500. Stolen: $7,500 - $2,100 = $5,400.",
       rev: []
     },
@@ -349,9 +349,9 @@
     {
       id: "g6b-06", o: "g6b", type: "mc", marks: 2, diff: 2,
       stem: "Sofia Romano banked $54,200 of shop takings in the year. She paid wages of $6,300 and took drawings of $7,800 from the till. The till float was $300 at the start of the year and $200 at the end. What were her cash takings?",
-      options: ["$68,400", "$68,300", "$68,200", "$60,400"],
-      answer: 2,
-      wrong: { 0: "The opening and closing floats are swapped.", 1: "This ignores the fall in the float.", 3: "This leaves out the drawings taken from the till." },
+      options: ["$68,200", "$68,300", "$68,400", "$60,400"],
+      answer: 0,
+      wrong: { 1: "This ignores the fall in the float.", 2: "The opening and closing floats are swapped.", 3: "This leaves out the drawings taken from the till." },
       why: "Takings = bankings + wages + drawings + closing float - opening float = $54,200 + $6,300 + $7,800 + $200 - $300 = $68,200.",
       rev: []
     },
@@ -433,13 +433,13 @@
       id: "g6b-14", o: "g6b", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following would NOT appear in the till (cash) summary of a shop that banks its takings?",
       options: [
-        "Cash takings from sales",
-        "Wages paid in cash from the till",
         "Bank transfers to suppliers",
+        "Wages paid in cash from the till",
+        "Cash takings from sales",
         "Cash taken by the owner for own use"
       ],
-      answer: 2,
-      wrong: { 0: "Takings are the main cash coming into the till.", 1: "Wages paid from the till are cash going out.", 3: "Cash drawings from the till are cash going out." },
+      answer: 0,
+      wrong: { 1: "Wages paid from the till are cash going out.", 2: "Takings are the main cash coming into the till.", 3: "Cash drawings from the till are cash going out." },
       why: "A till summary records only notes and coins. Bank transfers pass through the bank account, so they belong in the bank summary.",
       rev: []
     },
