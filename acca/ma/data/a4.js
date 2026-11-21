@@ -129,7 +129,7 @@
       answer: 2,
       wrong: { 0: "The introduction sets out who asked for the report, why and its scope.", 1: "The executive summary gives the main points in brief, not detail.", 3: "Recommendations set out actions, not workings." },
       why: "Detailed workings would clutter the main body, so they go in an appendix, with the text referring to them. The body keeps only the figures the reader needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-02", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -143,7 +143,7 @@
       cols: ["Introduction", "Findings", "Recommendations", "Appendix"],
       answer: [2, 0, 3, 1],
       why: "Who asked, for what and by when is the terms of reference, in the introduction. A key fact from the investigation is a finding. A proposed action is a recommendation. Full weekly data is detail for an appendix.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-03", o: "a4a", type: "mr", marks: 2, diff: 2,
@@ -158,7 +158,7 @@
       answer: [1, 3],
       wrong: { 0: "Full listings clutter the main body; they belong in an appendix.", 2: "Unexplained jargon makes the report harder for its readers to use.", 4: "One point per paragraph, under headings, is easier to follow." },
       why: "Directors are busy and need the key points quickly: an executive summary gives them, and appendices keep detail out of the main body while leaving it available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-04", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -172,7 +172,7 @@
       answer: 2,
       wrong: { 0: "Monthly is too late for a daily decision, and lists machines that need no action.", 1: "A quarterly, summarised board paper suits strategic, not daily operational, decisions.", 3: "An annual total is far too late and too summarised for daily action." },
       why: "Operational decisions need timely, detailed, relevant information. A daily exception report showing only machines over the limit lets Priya act at once where it matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-05", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -186,7 +186,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "A report is written for its readers: explain terms they may not know, round figures to the detail they need, and use headings and short paragraphs. Figures to the cent add clutter without helping a decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-06", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -200,7 +200,7 @@
       answer: 1,
       wrong: { 0: "Actions are the recommendations.", 2: "Detailed calculations go in appendices.", 3: "That is the executive summary." },
       why: "Terms of reference set the scope of the work: who asked for it, its purpose, what it covers and by when, so the reader knows what is and is not included.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -209,7 +209,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: conclusions are drawn only from facts already in the findings.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: recommendations should be supported by the conclusions." },
       why: "A report builds a chain: findings give the facts, conclusions are drawn only from those findings, and each recommendation follows from a conclusion. New facts in the conclusions would be unsupported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-08", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -218,7 +218,7 @@
       answer: 0,
       wrong: { 1: "The figures were correct, so accuracy was not the problem.", 2: "The report was complete.", 3: "It was clearly set out, so it was easy to use." },
       why: "Information must reach its user in time for the decision it supports. A correct report that arrives after the orders are placed has lost its value: it was not timely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-09", o: "a4a", type: "mr", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: [0, 3],
       wrong: { 1: "Full workings are detail for appendices.", 2: "A list of sources belongs in an appendix or the introduction, not the summary.", 4: "A summary only summarises: it adds nothing the body does not cover." },
       why: "An executive summary lets a busy reader grasp the report quickly, so it gives the main findings and recommendations briefly and adds nothing new.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-10", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -247,7 +247,7 @@
       answer: 3,
       wrong: { 0: "A formal report is for an investigation; it is far too heavy for one simple message.", 1: "A board paper is for directors and decisions, not a staff notice.", 2: "Inventory values do not tell the supervisors when the count starts." },
       why: "The format should fit the purpose: a short internal message to a few colleagues needs only a brief email or memo, not a formal report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-11", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -261,7 +261,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A report is useful when it gives its reader what they need clearly and briefly. One point per paragraph and clear headings help; extra length and unnecessary detail hide the key points and belong, if anywhere, in appendices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-12", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -270,7 +270,7 @@
       answer: 2,
       wrong: { 0: "Terms of reference open the report, in the introduction.", 1: "Appendices hold detailed workings at the end.", 3: "Recommendations set out the proposed actions." },
       why: "A management report is an internal document. An external auditor's opinion belongs to published financial statements, not to a report prepared for managers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-13", o: "a4a", type: "mc", marks: 2, diff: 3,
@@ -289,19 +289,19 @@
       answer: 1,
       wrong: { 0: "North rose by $24,000 but East rose by $36,000.", 2: "South fell by $15,000, which is 15 / 300 = 5%: the $000 figure was read as a percentage.", 3: "Total sales rose from $940,000 to $996,000, which is about 6%; 10% is North's growth only." },
       why: "East: (216 - 180) / 180 = 20%, the highest growth (North 10%, West 5%, South -5%). A finding must state the figures accurately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-14", o: "a4a", type: "num", marks: 2, diff: 2,
-      stem: "Ellis is writing a report on Corran Ltd's cleaning costs, which were $80,000 last year and $92,600 this year. His finding states the rise as a percentage of last year's cost. What is that percentage, to one decimal place?",
-      answer: { value: 15.8, dp: 1, unit: "%" },
+      stem: "Ellis is writing a report on Corran Ltd's cleaning costs, which were $80,000 last year and $93,100 this year. His finding states the rise as a percentage of last year's cost. What is that percentage, to one decimal place?",
+      answer: { value: 16.4, dp: 1, unit: "%" },
       steps: [
-        "Increase = $92,600 - $80,000 = $12,600.",
-        "Percentage = $12,600 / $80,000 x 100 = 15.75%.",
-        "To one decimal place: 15.8%."
+        "Increase = $93,100 - $80,000 = $13,100.",
+        "Percentage = $13,100 / $80,000 x 100 = 16.375%.",
+        "To one decimal place: 16.4%."
       ],
-      why: "A percentage change is measured against the starting figure: (new - old) / old x 100. Dividing by this year's cost would give 13.6%, which is wrong.",
-      rev: []
+      why: "A percentage change is measured against the starting figure: (new - old) / old x 100. Dividing by this year's cost would give 14.1%, which is wrong.",
+      rev: ['fact']
     },
     {
       id: "a4a-15", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       answer: 1,
       wrong: { 0: "Responsibility accounting reports costs by the manager responsible, not only items outside limits.", 2: "Zero-based budgeting builds each budget from nothing; it is not a way of reporting.", 3: "A flexible budget adjusts for activity; it does not select which items to report." },
       why: "Exception reporting shows only items outside set limits, so managers spend their time on what needs attention.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-16", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 2,
       wrong: { 0: "It is vague: it gives no figure and no cause for the reader to act on.", 1: "It is accurate but uses variance terms these readers may not understand.", 3: "It relies on costing terms and gives no amount or cause." },
       why: "Good report writing gives the key figure, its size relative to plan and its main cause, in plain words the reader understands.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-17", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -338,7 +338,7 @@
       answer: 3,
       wrong: { 0: "The introduction comes first, to set the scope.", 1: "Conclusions are drawn from the findings, so findings come first.", 2: "Recommendations follow from the conclusions, so conclusions come before them." },
       why: "The introduction sets the scope, the findings give the facts, the conclusions draw meaning from them, and the recommendations follow from the conclusions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a4b: tables, charts and graphs
@@ -351,7 +351,7 @@
         "Angle = 0.375 x 360° = 135°."
       ],
       why: "In a pie chart each slice's angle is its share of the total multiplied by 360°.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-02", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 1,
       wrong: { 0: "A simple bar of totals shows nothing about the split between products.", 2: "A scatter graph tests a relationship between two variables, not shares of a total.", 3: "A line of total sales shows the trend in the total, not the mix." },
       why: "A percentage component bar chart makes every bar 100%, so the shares can be compared across years even though the totals differ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-03", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       cols: ["Line graph", "Pie chart", "Scatter graph", "Multiple bar chart"],
       answer: [2, 0, 3, 1],
       why: "A scatter graph shows whether two variables are related; a line graph shows a trend over time; a multiple bar chart compares items side by side in each period; a pie chart shows shares of one total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
       answer: 0,
       wrong: { 1: "February rose by only $3,000.", 2: "June fell by $2,000.", 3: "May had the highest sales, but rose by only $4,000." },
       why: "Changes from the month before: February +3, March -1, April +7, May +4, June -2 ($000). The largest rise is April's. The highest point is not the same as the largest rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-05", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
         "Percentage = $23,000 / $460,000 x 100 = 5.0%."
       ],
       why: "A percentage change is measured against the earlier year: (460 - 437) / 460 = 5.0%. Dividing by 437 would give 5.3%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-06", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -416,7 +416,7 @@
       answer: 1,
       wrong: { 0: "A multiple bar chart puts the parts side by side, so the total is not shown as one bar.", 2: "A simple bar chart shows one figure per bar, with no split.", 3: "A scatter graph shows the relationship between two variables." },
       why: "A component (stacked) bar chart splits each bar into its parts, so it shows both the total and its make-up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-07", o: "a4b", type: "mr", marks: 2, diff: 1,
@@ -431,7 +431,7 @@
       answer: [1, 3],
       wrong: { 0: "Figures should be rounded to the detail the reader needs.", 2: "A sensible order (by size, time or category) helps the reader.", 4: "Totals are usually useful and should be shown where they help." },
       why: "A good table has a clear title, headings with units, a sensible order, totals where useful and figures rounded to the detail the reader needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-08", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: 1,
       wrong: { 0: "The size of the figures does not decide the axis; cost is the dependent variable.", 2: "By convention the independent variable goes on the x-axis; swapping them changes the picture.", 3: "That would be a graph of cost against trip, not a test of the link with distance." },
       why: "On a scatter graph the independent variable (here distance, which may explain cost) goes on the horizontal x-axis, and the dependent variable (cost) on the vertical y-axis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-09", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
         "Difference = 70 - 55 = 15 ($000)."
       ],
       why: "Read each bar for the quarter, add the two products to get the combined figure, then compare: 70 - 55 = $15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-10", o: "a4b", type: "mc", marks: 2, diff: 3,
@@ -478,7 +478,7 @@
       answer: 3,
       wrong: { 0: "This divides by the 2024 total ($51) instead of the 2025 total.", 1: "This reads the $18 labour cost as a percentage.", 2: "This divides labour by materials ($18 / $24) instead of by the total." },
       why: "2025 total = 24 + 18 + 13 = $55. Labour share = 18 / 55 = 32.7%, so 33% of the bar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-11", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A pie shows how one total divides into parts, each angle being its share x 360°. Many small slices are hard to compare, and a trend over time is shown with a line graph, not a pie.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 0,
       wrong: { 1: "Cutting off the bottom of the axis stretches the changes, so they look larger, not smaller.", 2: "A rise still shows as a rise; only its size is exaggerated.", 3: "A line graph shows values over time, not shares of a total." },
       why: "A truncated vertical axis spreads a small range across the whole graph, so modest movements look dramatic. Readers should always check where the axis starts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-13", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
         "Western sales = 0.2 x $250,000 = $50,000."
       ],
       why: "A slice's angle divided by 360° gives its share of the total; multiply the share by the total to find its value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-14", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 describes a component bar chart, not a simple one; statement 1 is true.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: that is what a multiple bar chart does." },
       why: "A multiple bar chart places bars side by side for comparison. A simple bar chart shows one figure per bar; splitting a bar into parts is a component bar chart.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-15", o: "a4b", type: "mc", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       answer: 2,
       wrong: { 0: "The points rise from left to right, so cost rises with output.", 1: "The points follow a clear upward pattern, so there is a link.", 3: "Doubling output from 10,000 to 20,000 units does not double cost (52 to about 75), so cost has a fixed part." },
       why: "The points rise steadily from left to right, a positive relationship. At 20,000 units the cost ($90,000) sits well above the pattern of its neighbours (about $75,000), so that month is unusual and worth investigating.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-16", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 3,
       wrong: { 0: "Month 2 is $3,000 over budget, less than month 4's gap.", 1: "Month 5 has the highest actual cost, but is only $3,000 over budget.", 2: "Month 6 is only $1,000 under budget." },
       why: "Gaps (actual - budget, $000): -2, +3, +1, -4, +3, -1. Month 4 is $4,000 under budget, the largest gap either way. The highest point on a line is not the largest gap.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
