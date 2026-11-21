@@ -660,7 +660,7 @@
       answer: 2,
       wrong: { 0: "This is the expected value, the measure for a large population of similar items, not for one case.", 1: "This is the worst case, not the best estimate.", 3: "This is only the most likely outcome multiplied by its probability, not a full estimate." },
       why: "A single obligation is usually measured at its most likely outcome, $150,000. The other outcomes are equally likely to be lower or higher, so no adjustment is needed. Expected value ($160,000) is for large populations.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d9c-07", o: "d9c", type: "mc", marks: 2, diff: 2,

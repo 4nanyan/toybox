@@ -781,8 +781,14 @@ options, ledger accounts as tables, a balance's size as a number and its side as
   agreement; then stamped. The zh-Hant conversion turned the course level "应用知识" (Applied Knowledge) into "app
   knowledge" for every ACCA paper; build_hant.py now keeps it, and writes 記帳 for bookkeeping. Tested: FA smoke and
   mock tests, 21 lessons at 390 and 320 px, every FA screen at 320 and 390 px without sideways scroll, BT and MA
-  smoke and mock tests, the Learn, ACCA and arcade pages in zh-Hant. Not tested: a real phone, Safari/iOS. Next: areas
-  D-I (D written, under review).
+  smoke and mock tests, the Learn, ACCA and arcade pages in zh-Hant. Not tested: a real phone, Safari/iOS.
+- Area D live (D1-D10, recording transactions and events: 49 outcomes, 49 lessons, 726 questions: 402 mc, 118
+  grids, 59 TWO-of, 147 numbers). Solved blind 726 of 726 in agreement with the keys (two answers the solver got wrong
+  were checked: the keys stand); fact-checked with every figure worked again; 13 items changed (data reused from
+  another question or a lesson, an IAS 37 item where two measures gave the same figure, rows that could be argued) and
+  solved blind again, all in agreement; then stamped. Tested: FA smoke and mock tests, 70 lessons at 390 and 320 px,
+  every FA screen at 320 and 390 px without sideways scroll, BT and MA smoke tests. Not tested: a real phone,
+  Safari/iOS. Next: areas E-I (E and F written).
 
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 

@@ -429,7 +429,7 @@
       cols: ["Trade receivable", "Other receivable", "Trade payable", "Other payable"],
       answer: [0, 3, 2, 1],
       why: "Selling tools is Selby's trade (trade receivable) and buying paint for resale its trade purchases (trade payable). Sales tax due to the tax authority is owed outside Selby's trade purchases (other payable); the forklift's proceeds are an other receivable.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d8a-13", o: "d8a", type: "mc", marks: 2, diff: 1,
