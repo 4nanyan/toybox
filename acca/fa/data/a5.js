@@ -123,7 +123,7 @@
       answer: 1,
       wrong: { 0: "Measurement rules come from accounting standards.", 2: "Audit is one part of governance, not the whole of it.", 3: "Budgeting is a management task, not governance itself." },
       why: "Corporate governance covers the structures and processes by which a company is directed and controlled and by which its directors are held to account to the owners and other stakeholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-02", o: "a5a", type: "mc", marks: 2, diff: 1,
@@ -132,7 +132,7 @@
       answer: 3,
       wrong: { 0: "Auditors report on the statements; they do not prepare them or answer for them.", 1: "Shareholders receive the statements and rely on them.", 2: "The tax authority uses the figures but has no responsibility for them." },
       why: "The board of directors is responsible for preparing financial statements that give a true and fair view, and for approving them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-03", o: "a5a", type: "match", marks: 2, diff: 2,
@@ -146,7 +146,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Directors prepare the statements; the auditor reports on them. Audit committees should be independent non-executives. Sound governance supports reliable reporting. Shareholders do not approve individual entries.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-04", o: "a5a", type: "mr", marks: 2, diff: 2,
@@ -161,7 +161,7 @@
       answer: [1, 3],
       wrong: { 0: "Payroll is an operational task for management.", 2: "Sales targets are set by executive management.", 4: "Pricing is a management decision, not oversight." },
       why: "The audit committee oversees financial reporting, internal control and internal audit, and the appointment, independence and work of the external auditor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-05", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -175,7 +175,7 @@
       answer: 2,
       wrong: { 0: "Running the business day to day is the executive directors' job.", 1: "The audit is carried out by an independent external firm.", 3: "Non-executives serve the company as a whole, not one stakeholder group." },
       why: "Non-executive directors are not part of management, so they can challenge and monitor the executives, including through the audit committee.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-06", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -189,7 +189,7 @@
       answer: 1,
       wrong: { 0: "In a large listed company the shareholders do not run the business.", 2: "Listed companies must be audited.", 3: "Directors may own shares in their company." },
       why: "Ownership and control are separated: shareholders judge the directors' stewardship through statements those same directors prepare, so independent checks and controls are needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-07", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -198,7 +198,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: governance and audit work together, and statement 2 is right.", 2: "Statement 1 is wrong: an audit is still needed where law requires it.", 3: "Statement 2 is right: preventing and detecting fraud and error is a purpose of internal controls." },
       why: "Internal controls are a key part of governance, but they do not replace the independent external audit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-08", o: "a5a", type: "mc", marks: 2, diff: 3,
@@ -212,7 +212,7 @@
       answer: 1,
       wrong: { 0: "The case shows too few independent directors, not too many.", 2: "Nothing suggests shareholders are involved in daily operations.", 3: "Executives on the audit committee mean too little independence." },
       why: "Combining the chair and chief executive roles concentrates power, and an audit committee of executives checks its own work, so management faces little independent scrutiny.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-09", o: "a5a", type: "mc", marks: 2, diff: 1,
@@ -221,7 +221,7 @@
       answer: 2,
       wrong: { 0: "Preparing and approving the statements is the directors' job.", 1: "An audit gives reasonable assurance, not a guarantee.", 3: "Accounting policies are chosen by the directors." },
       why: "The external auditor gives an independent opinion on whether the statements give a true and fair view; responsibility for them stays with the directors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-10", o: "a5a", type: "match", marks: 2, diff: 2,
@@ -234,7 +234,7 @@
       cols: ["Directors", "External auditor", "Shareholders"],
       answer: [1, 0, 2],
       why: "The directors prepare and approve the statements, the external auditor reports on them, and the shareholders appoint the directors (and usually the auditor) at the general meeting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-11", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -248,7 +248,7 @@
       answer: 0,
       wrong: { 1: "The statutory opinion is given by the independent external auditor.", 2: "Directors remain responsible for preparing the statements.", 3: "Accounting standards come from the standard-setter, such as the IASB." },
       why: "Internal audit works inside the company, testing whether controls and records work, and reports its findings to management and the audit committee.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-12", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -262,7 +262,7 @@
       answer: 2,
       wrong: { 0: "An independent audit committee is good practice.", 1: "Separating duties makes fraud and error harder.", 3: "Regular reconciliations help detect errors early." },
       why: "Combining the roles of chair and chief executive gives one person too much power and weakens the board's ability to scrutinise management.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-13", o: "a5a", type: "mc", marks: 2, diff: 1,
@@ -271,7 +271,7 @@
       answer: 0,
       wrong: { 1: "Liquidity is the ability to meet short-term debts.", 2: "Materiality is about whether information would affect decisions.", 3: "Solvency is the ability to meet debts as they fall due over time." },
       why: "Stewardship is the directors' care of the owners' resources; the financial statements are the main way the directors account for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-14", o: "a5a", type: "mr", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       answer: [1, 2],
       wrong: { 0: "Unauthorised journals make errors and fraud more likely.", 3: "Without invoices, sales cannot be checked.", 4: "Cash payments are harder to control and trace." },
       why: "Splitting duties means no one person controls a whole transaction, and regular bank reconciliations detect errors and omissions, so both support reliable figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-15", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -300,7 +300,7 @@
       answer: 2,
       wrong: { 0: "Small companies still follow company law and accounting rules, sometimes simplified.", 1: "Owner-managers can make errors like anyone else.", 3: "Responsibility stays with the directors, not the auditor." },
       why: "Governance mainly protects owners who do not run the business. When the owners are the directors, the separation of ownership and control is small.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // a5b: directors' duties in preparing the financial statements
@@ -317,7 +317,7 @@
       answer: [0, 4],
       wrong: { 1: "The audit is done by an independent auditor, not the directors.", 2: "No one can guarantee profit; directors report results faithfully.", 3: "Budgets are internal plans and need not be published." },
       why: "Directors must make sure the company keeps adequate accounting records and must prepare financial statements that give a true and fair view.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-02", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 3,
       wrong: { 0: "Directors must make their own assessment; it is not left to auditors.", 1: "A loss-making company may still be a going concern; profit is not the test.", 2: "Preparing the statements, including this judgement, is the directors' duty." },
       why: "Directors must assess whether the company can continue for the foreseeable future and disclose any material uncertainties that cast significant doubt on that.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-03", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Choosing policies, making estimates and safeguarding assets are all directors' responsibilities. The independent opinion is the external auditor's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-04", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
       answer: 2,
       wrong: { 0: "Drafting help does not move the legal duty from the directors.", 1: "The law places responsibility for the statements on the directors alone.", 3: "Someone is always responsible: the directors." },
       why: "Directors may get help in preparing the statements, but the duty to prepare, approve and sign them stays with them; the auditor's role is to report on them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-05", o: "a5b", type: "mc", marks: 2, diff: 1,
@@ -368,7 +368,7 @@
       answer: 1,
       wrong: { 0: "Statements contain estimates, so they cannot be certain.", 2: "Statements must be neutral, not favourable.", 3: "Deliberately low figures would be biased, not fair." },
       why: "The legal requirement is a true and fair view: statements free from material misstatement that faithfully show the company's affairs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-06", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -377,7 +377,7 @@
       answer: 0,
       wrong: { 1: "The auditor considers controls in its work but does not set them up.", 2: "Shareholders do not run the company's systems.", 3: "The tax authority has no role in a company's internal controls." },
       why: "Directors are responsible for the systems and controls of the company, including those that help prevent and detect fraud and error and safeguard assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-07", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: material going concern uncertainties must be disclosed.", 1: "Statement 1 is also right: compliance with standards and departures must be explained.", 3: "Both are duties of directors." },
       why: "Users need to know whether standards were followed and whether there is doubt about the company continuing, so directors must disclose both.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-08", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests his own interests conflict with the company's.", 1: "Signing for the board is within his authority.", 2: "No contract in which he has an interest is involved." },
       why: "A director must act with the care, skill and diligence reasonably expected of someone in the role; approving statements without reading them falls short.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-09", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       cols: ["Directors", "External auditor"],
       answer: [0, 1, 0, 0],
       why: "Records, controls and policies are the directors' responsibility. The auditor's job is to report independently on whether the statements give a true and fair view.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-10", o: "a5b", type: "mc", marks: 2, diff: 1,
@@ -428,7 +428,7 @@
       answer: 1,
       wrong: { 0: "The board approves the statements.", 2: "Keeping adequate records is a legal duty of directors.", 3: "Directors must assess going concern." },
       why: "The independent opinion is given by the external auditor; directors cannot give an independent opinion on their own statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-11", o: "a5b", type: "mc", marks: 2, diff: 3,
@@ -442,7 +442,7 @@
       answer: 3,
       wrong: { 0: "Once directors intend to liquidate, the going concern basis is inappropriate.", 1: "The legal duty to prepare statements continues.", 2: "Omitting the decision would mislead users and the basis would still be wrong." },
       why: "If, before the statements are approved, directors decide to liquidate or cease trading, the going concern basis must not be used; they use another basis and disclose it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-12", o: "a5b", type: "mr", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       answer: [0, 2],
       wrong: { 1: "Seeking advice is sensible; responsibility still stays with the directors.", 3: "Consistent use of an allowed model is proper.", 4: "Keeping records as the law requires is a duty met, not breached." },
       why: "Estimates must be reasonable and unbiased, not set to reach a target, and leaving out a material item stops the statements giving a true and fair view.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-13", o: "a5b", type: "mc", marks: 2, diff: 1,
@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "The auditor gives a separate report; the signature is the board's.", 1: "Shareholders' reading is not confirmed by a director's signature.", 3: "The whole board remains responsible." },
       why: "The signature records that the board has approved the financial statements and accepts responsibility for them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-14", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: 1,
       wrong: { 0: "Record keeping is not the issue raised by her ownership.", 2: "Timing of the statements is not affected by her ownership.", 3: "Accounting policies are not the issue here." },
       why: "Directors must avoid situations where their own interests conflict with the company's, and must declare such interests to the board.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-15", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       answer: 3,
       wrong: { 0: "Deliberately low figures would be biased.", 1: "Estimates should be revised when circumstances change.", 2: "Estimates are the directors' responsibility." },
       why: "Estimates need care under uncertainty: reasonable, prudent and unbiased, and revised when new information shows the old estimate no longer holds.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
