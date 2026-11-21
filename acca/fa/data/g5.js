@@ -129,7 +129,7 @@
         rows: [
           { h: "Inflows", cells: ["Receipts from customers", "Proceeds from selling assets", "Shares issued, loans raised"] },
           { h: "Outflows", cells: ["Suppliers, employees, tax", "Non-current assets bought", "Loans repaid, dividends paid"] },
-          { h: "Allowed choice", cells: ["Interest paid or received", "Interest or dividends received", "Interest paid, dividends paid"] }
+          { h: "Allowed choice", cells: ["Interest and dividends, paid or received", "Interest or dividends received", "Interest paid, dividends paid"] }
         ]
       },
       terms: [
@@ -165,15 +165,15 @@
     },
     g5d: {
       cap: "Indirect method",
-      tldr: "Start from profit before tax, add back non-cash items and finance costs, adjust for working capital, then deduct interest and tax paid.",
+      tldr: "Start from profit before tax, add back non-cash items and finance cost, adjust working capital, then deduct tax and operating interest paid.",
       icon: "arrows",
       points: [
         { h: "Start from profit", t: "The indirect method starts with **profit before tax** and adjusts it to the cash that operations generated." },
         { h: "Non-cash items", t: "**Add back** depreciation, amortisation and losses on disposal; **deduct** gains on disposal. The disposal proceeds go in investing activities." },
-        { h: "Finance cost", t: "Add back the finance cost (interest expense) included in profit, so that the **interest paid** can be shown as its own line below." },
+        { h: "Finance cost", t: "Add back the finance cost (interest expense) included in profit, so that the **interest paid** can be shown as its own line: in operating activities in the layout used here (IAS 7 also allows financing)." },
         { h: "Inventory and receivables", t: "An **increase** ties up cash: deduct it. A **decrease** releases cash: add it." },
         { h: "Payables", t: "An **increase** in trade payables means costs not yet paid: add it. A **decrease** means more was paid than charged: deduct it." },
-        { h: "Cash generated from operations", t: "The subtotal after these adjustments. Then deduct **interest paid** and **income tax paid** to reach net cash from operating activities." },
+        { h: "Cash generated from operations", t: "The subtotal after these adjustments. Then deduct **income tax paid** and, when it is classified as operating (as in this layout), **interest paid** to reach net cash from operating activities." },
         { h: "Tax and interest paid", t: "Paid = opening liability + charge in profit or loss - closing liability. The same working finds interest paid from interest payable." }
       ],
       visual: {
@@ -183,18 +183,18 @@
           { h: "Non-cash items", t: "+ depreciation, + loss, - gain, + finance cost" },
           { h: "Working capital", t: "- rise in inventory and receivables, + rise in payables" },
           { h: "Cash from operations", t: "Cash generated from operations" },
-          { h: "Interest and tax", t: "- interest paid, - tax paid" },
+          { h: "Interest and tax", t: "- interest paid (if operating), - tax paid" },
           { h: "Net operating cash", t: "Net cash from operating activities" }
         ]
       },
       terms: [
         { t: "Indirect method", d: "Finding operating cash flow by adjusting profit for non-cash items and working capital changes." },
         { t: "Cash generated from operations", d: "Operating cash flow before interest paid and income tax paid." },
-        { t: "Net cash from operating activities", d: "Cash generated from operations less interest paid and income tax paid." },
+        { t: "Net cash from operating activities", d: "Cash generated from operations less income tax paid and, when classified as operating, interest paid." },
         { t: "Gain on disposal", d: "Proceeds above the carrying amount of an asset sold; a non-cash part of profit deducted under the indirect method." }
       ],
       example: {
-        scenario: "Pellow Ltd: profit before tax $50,000 after depreciation of $8,000, a loss on disposal of $1,000 and a finance cost of $2,000 (all paid). Inventory rose by $3,000, receivables fell by $1,500 and payables rose by $2,500. Tax paid was $7,000.",
+        scenario: "Pellow Ltd: profit before tax $50,000 after depreciation of $8,000, a loss on disposal of $1,000 and a finance cost of $2,000 (all paid; interest paid is classified as operating). Inventory rose by $3,000, receivables fell by $1,500 and payables rose by $2,500. Tax paid was $7,000.",
         steps: [
           "Profit before tax: $50,000.",
           "Add depreciation $8,000, loss on disposal $1,000 and finance cost $2,000: $61,000.",
@@ -228,7 +228,7 @@
         { h: "Purchases first", t: "Purchases = cost of sales + **closing** inventory - **opening** inventory, when cost of sales holds only goods." },
         { h: "To suppliers", t: "Cash paid = opening payables + **purchases** - closing payables." },
         { h: "Employees and other costs", t: "Expense in profit or loss, adjusted for accruals (opening + expense - closing) and prepayments (expense + closing - opening). Leave out depreciation." },
-        { h: "Same subtotal", t: "Receipts less payments gives **cash generated from operations**; interest paid and tax paid are deducted as under the indirect method." }
+        { h: "Same subtotal", t: "Receipts less payments gives **cash generated from operations**; tax paid and, when classified as operating, interest paid are deducted as under the indirect method." }
       ],
       visual: {
         kind: "compare", title: "The direct method workings",
@@ -390,7 +390,7 @@
       answer: 2,
       wrong: { 0: "Depreciation reduces profit but uses no cash, so it cannot explain a fall in cash.", 1: "Falling receivables mean customers paid more than they bought: cash rises.", 3: "Rising payables mean costs were not yet paid: cash is kept, not lost." },
       why: "Machinery bought for cash is a large outflow that is not an expense; only its depreciation reaches profit. So profit can be high while cash falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-02", o: "g5a", type: "mr", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: [1, 3],
       wrong: { 0: "Depreciation reduces profit without reducing cash, so cash rises by more than profit.", 2: "Unpaid costs reduce profit but keep cash in the business.", 4: "A share issue brings in cash with no effect on profit." },
       why: "Higher receivables mean sales in profit not yet collected, and a loan repayment is a cash outflow that is not an expense. Both leave cash behind profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-03", o: "g5a", type: "match", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       cols: ["Profit only", "Cash only", "Both"],
       answer: [0, 1, 2, 0],
       why: "Depreciation and a credit sale change profit before any cash moves. A loan repayment moves cash but is not an expense. A cash sale earns profit and brings in cash at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-04", o: "g5a", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
       answer: 1,
       wrong: { 0: "Overtrading is about funding growth, not pricing at a loss.", 2: "Surplus cash is the opposite problem.", 3: "This describes oversupply in a market, not a cash problem in one business." },
       why: "An overtrading business grows faster than its working capital and long-term finance allow; inventory and receivables absorb cash until it cannot pay its debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-05", o: "g5a", type: "mc", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
       answer: 0,
       wrong: { 1: "The company reports a record profit, so profitability is not the problem.", 2: "The overdraft is at its limit; the company has too little cash, not too much.", 3: "Depreciation moves no cash, so it cannot cause a cash shortage." },
       why: "Fast growth tied cash up in inventory and receivables faster than it came in: the classic signs of overtrading in a profitable company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-06", o: "g5a", type: "mc", marks: 2, diff: 1,
@@ -461,7 +461,7 @@
       answer: 2,
       wrong: { 0: "A profitable business that cannot pay its debts on time can be forced to close.", 1: "Profit and cash differ; capital spending or rising receivables can leave a profitable business overdrawn.", 3: "Overtrading shows that growing, profitable businesses also run short of cash." },
       why: "Debts are paid in cash, not profit. If cash runs out, creditors can force a business to close whatever its profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-07", o: "g5a", type: "mc", marks: 2, diff: 2,
@@ -470,7 +470,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: depreciation is a non-cash charge.", 2: "Statement 2 is false: depreciation uses no cash in the year.", 3: "Statement 1 is true: income is recognised when earned, not when paid." },
       why: "Profit recognises income when it is earned, so credit sales count before cash arrives. Depreciation spreads an asset's cost and moves no cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-08", o: "g5a", type: "mc", marks: 2, diff: 1,
@@ -479,7 +479,7 @@
       answer: 3,
       wrong: { 0: "The cash basis records income only when money is received.", 1: "Prudence is about caution in estimates, not the timing of income.", 2: "Going concern assumes the business will continue; it does not set when income is recognised." },
       why: "The accruals basis matches income and expenses to the period in which they are earned or incurred, which is why profit and cash differ.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-09", o: "g5a", type: "mr", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       answer: [1, 3],
       wrong: { 0: "A change in depreciation method changes profit, not cash.", 2: "A revaluation raises the asset's carrying amount; no cash is received.", 4: "A bonus issue moves reserves into share capital; no cash is raised." },
       why: "Collecting receivables sooner brings cash in earlier, and delaying capital spending keeps cash in the business. The other actions are non-cash entries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-10", o: "g5a", type: "match", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Paying for a machine and paying a dividend are cash outflows. Depreciation and a higher allowance for receivables are book entries that reduce profit but move no cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-11", o: "g5a", type: "mc", marks: 2, diff: 1,
@@ -522,7 +522,7 @@
       answer: 1,
       wrong: { 0: "A credit sale raises profit, but no cash arrives until the customer pays.", 2: "Depreciation reduces profit and moves no cash.", 3: "An accrual reduces profit before any cash is paid." },
       why: "Borrowing brings cash in and creates a liability; it is not income, so profit is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-12", o: "g5a", type: "mc", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
       answer: 2,
       wrong: { 0: "Rent paid in advance reduces cash now, but it is a prepayment: an expense of next year, not this one.", 1: "A loan repayment reduces cash but is not an expense.", 3: "Unsold inventory is an asset, not yet cost of sales; cash has gone but profit is unchanged." },
       why: "The unpaid electricity is accrued: it is an expense of the year, so profit falls, but no cash is paid until next year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-13", o: "g5a", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 1,
       wrong: { 0: "True: cash held idle could repay debt or be invested more usefully.", 2: "True: income is recognised when earned, before the customer pays.", 3: "True: the repayment of a loan's principal is not an expense." },
       why: "Profit and cash differ: asset purchases, loan repayments, dividends and working capital growth can make cash fall in a profitable year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-14", o: "g5a", type: "match", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Inventory becomes an expense only when sold. A share issue raises cash with no income. A loss on disposal is a book difference between proceeds and carrying amount. Liquidity means paying debts on time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5a-15", o: "g5a", type: "mc", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       answer: 3,
       wrong: { 0: "A dividend is a distribution of profit to owners, not an expense; it does not reduce profit.", 1: "Higher profit does not always mean lower cash; the two simply differ.", 2: "Dividends are paid out of retained earnings, not share capital." },
       why: "Profit is an accruals measure. If it has gone into receivables, inventory or assets, the cash to pay a dividend may not be there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g5b: what a statement of cash flows does and does not tell users
     {
@@ -593,7 +593,7 @@
       answer: 2,
       wrong: { 0: "Margins come from the statement of profit or loss.", 1: "Asset values are in the statement of financial position.", 3: "The statement reports past cash flows, not forecasts." },
       why: "Cash received and paid is a matter of fact, with no depreciation methods or estimates, so it is harder to manipulate than profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-02", o: "g5b", type: "mr", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation moves no cash, so the method does not affect cash flows.", 3: "Dividends paid are a cash flow and are shown.", 4: "An overdraft repayable on demand is included in cash and cash equivalents." },
       why: "The statement is historic and measures cash, not profit: it cannot tell users whether the business earns more than it spends on an accruals basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-03", o: "g5b", type: "match", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Comparing operating cash with profit shows the quality of profit, and cash flows ignore policy choices. Carrying amounts are in the statement of financial position; non-cash transactions are left out and disclosed in notes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-04", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: 3,
       wrong: { 0: "The statement shows cash flows, not a profit measure.", 1: "No restatement is made; cash is simply unaffected by the method.", 2: "The statement says nothing about which method is fairer." },
       why: "Depreciation is a non-cash charge, so different methods change profit but leave cash flows unchanged, making cash flows easier to compare.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-05", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       answer: 0,
       wrong: { 1: "Depreciation is added back under the indirect method; it does not make operating cash negative.", 2: "Loan repayments are financing, not operating, cash flows.", 3: "Investing cash flows are a separate section and do not affect operating cash." },
       why: "Persistent profit with negative operating cash means profit is tied up in receivables or inventory: a sign of poor quality profit and a cash risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-06", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -664,7 +664,7 @@
       answer: 2,
       wrong: { 0: "The supplier payments are cash transactions, simply delayed.", 1: "True of the statement, but not what delaying payments shows.", 3: "Delaying payment is a timing choice, not an accounting policy." },
       why: "Delaying payments raises year-end cash and operating cash flow for the period: window dressing that makes the position look better than normal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-07", o: "g5b", type: "mc", marks: 2, diff: 1,
@@ -678,7 +678,7 @@
       answer: 1,
       wrong: { 0: "Margins come from the statement of profit or loss.", 2: "Equity at a date is in the statement of financial position.", 3: "Year-end payables are in the statement of financial position." },
       why: "The statement shows net cash from operating activities beside dividends paid, so users can see whether operations covered them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-08", o: "g5b", type: "mc", marks: 2, diff: 1,
@@ -687,7 +687,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: profit is shown in the statement of profit or loss.", 2: "Statement 2 is false: cash flows do not measure profit.", 3: "Statement 1 is true: that is the statement's purpose." },
       why: "The statement explains the sources and uses of cash. Profit is an accruals measure and is not shown by it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-09", o: "g5b", type: "mr", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
       answer: [1, 3],
       wrong: { 0: "Asset values are not cash flows.", 2: "Margins are worked out from the statement of profit or loss.", 4: "Year-end balances owed are in the statement of financial position." },
       why: "The statement sets investing outflows beside operating and financing inflows, and shows dividends paid as a cash flow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-10", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: 3,
       wrong: { 0: "Grossing up would show cash flows that never happened.", 1: "No cash was received from the share issue.", 2: "No cash was paid for the building." },
       why: "IAS 7 excludes investing and financing transactions that use no cash; they are disclosed elsewhere so users still learn of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-11", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       answer: 2,
       wrong: { 0: "Cash is not profit; the rise could come from borrowing or selling assets.", 1: "Operating cash could be negative if the rise came from investing or financing.", 3: "Repaying borrowings would reduce cash, not explain a rise." },
       why: "A rise in cash can come from operations, asset sales or new finance. Only the three sections show which, and so what the rise means.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-12", o: "g5b", type: "match", marks: 2, diff: 1,
@@ -743,7 +743,7 @@
       cols: ["Statement of profit or loss", "Statement of financial position", "Statement of cash flows"],
       answer: [2, 1, 0],
       why: "Cash movements are in the statement of cash flows, balances at a date in the statement of financial position, and profit in the statement of profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-13", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -757,7 +757,7 @@
       answer: 0,
       wrong: { 1: "Tax is not worked out from the statement of cash flows.", 2: "The statement shows cash, not profit, for each activity.", 3: "Valuation is not the purpose of the statement of cash flows." },
       why: "The split shows whether cash comes from trading, from selling assets or from owners and lenders, which helps users judge the company's cash health.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-14", o: "g5b", type: "mc", marks: 2, diff: 2,
@@ -771,7 +771,7 @@
       answer: 3,
       wrong: { 0: "Their profits are equal.", 1: "Borrowing is a financing flow and is not part of operating cash.", 2: "One year's figures cannot show that Brindle will fail; its operating cash is still positive." },
       why: "With equal profits, the higher operating cash flow shows Ashby's profit is better backed by cash: its quality of profit is higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5b-15", o: "g5b", type: "mc", marks: 2, diff: 1,
@@ -785,7 +785,7 @@
       answer: 0,
       wrong: { 1: "Reversed: cash flows are measured over a period; financial position at a date.", 2: "Cash flows are measured over a period, not at a date.", 3: "The statement of financial position is a snapshot at one date." },
       why: "Like the statement of profit or loss, the statement of cash flows reports a period; the statement of financial position is at the reporting date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g5c: how transactions affect cash flow and where they go
     {
@@ -800,7 +800,7 @@
       cols: ["Operating", "Investing", "Financing"],
       answer: [0, 1, 2, 0],
       why: "Trading receipts and payments are operating; buying investments in other entities is investing; repaying the company's own borrowing is financing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-02", o: "g5c", type: "mc", marks: 2, diff: 1,
@@ -814,7 +814,7 @@
       answer: 1,
       wrong: { 0: "No cash is received for bonus shares.", 2: "A bonus issue is not a trading transaction and moves no cash.", 3: "Nothing is paid to shareholders; reserves move into share capital." },
       why: "A bonus issue transfers reserves into share capital. No cash changes hands, so it is not in the statement of cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-03", o: "g5c", type: "mc", marks: 2, diff: 1,
@@ -828,7 +828,7 @@
       answer: 3,
       wrong: { 0: "The land was not sold; no cash was received.", 1: "No shares were issued and no loans raised.", 2: "A revaluation is not a trading receipt." },
       why: "A revaluation increases the land and the revaluation surplus; no cash moves, so it is left out (and removed in the purchases working).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-04", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       answer: 0,
       wrong: { 1: "No cash was received in the year.", 2: "The sale is already in profit; adding it again would double count.", 3: "Receipts from customers are operating, not investing." },
       why: "The sale raises profit by $4,500 and receivables by $4,500. Deducting the increase in receivables removes it, as no cash was received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-05", o: "g5c", type: "mc", marks: 2, diff: 1,
@@ -856,7 +856,7 @@
       answer: 2,
       wrong: { 0: "Share prices can change significantly, so the risk is not insignificant.", 1: "One year is too long; cash equivalents usually mature within three months of acquisition.", 3: "Inventory is not an investment readily convertible into a known amount of cash." },
       why: "Cash equivalents are short-term, highly liquid and subject to an insignificant risk of change in value; a short deposit maturing within three months qualifies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-06", o: "g5c", type: "mr", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
       answer: [2, 4],
       wrong: { 0: "An overdraft repayable on demand and used in cash management is included, as a negative.", 1: "Cash on hand is cash.", 3: "A one-month deposit is a cash equivalent." },
       why: "A long-term loan is financing, and receivables are amounts owed by customers, not investments held for cash management; neither is cash or a cash equivalent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-07", o: "g5c", type: "match", marks: 2, diff: 2,
@@ -885,7 +885,7 @@
       cols: ["Increase", "Decrease", "No effect"],
       answer: [0, 2, 1, 0],
       why: "Shares issued and customer receipts bring cash in; a loan repayment sends it out. Depreciation is a book charge that moves no cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-08", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -899,7 +899,7 @@
       answer: 1,
       wrong: { 0: "The cash received was $4,500, not the carrying amount, and a loss is added back.", 2: "The loss was charged in profit but used no cash, so it is added back, not deducted.", 3: "Proceeds from selling a non-current asset are investing, and the loss in profit still needs adjusting." },
       why: "The $4,500 received is an investing inflow. The $1,500 loss reduced profit without using cash, so it is added back in operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-09", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: 3,
       wrong: { 0: "No cash was paid in the year; the outflow will appear when the supplier is paid.", 1: "Equipment is a non-current asset, and nothing was paid.", 2: "The supplier's credit is not a loan raised in cash." },
       why: "Buying an asset on credit uses no cash in the year. The working for purchases of non-current assets must exclude the unpaid amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-10", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       answer: 2,
       wrong: { 0: "$5,000 is the carrying amount, not the cash received.", 1: "$1,200 is the loss on disposal, adjusted in operating activities.", 3: "$15,000 is the original cost." },
       why: "Investing activities show the cash actually received, $3,800. The loss of $5,000 - $3,800 = $1,200 is added back in operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-11", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "IAS 7 also allows financing, as interest is a cost of obtaining finance.", 2: "IAS 7 also allows operating, as interest enters profit.", 3: "Interest paid is never an investing flow." },
       why: "IAS 7 allows interest paid in operating activities (it is in profit) or in financing (it is a cost of finance), applied consistently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-12", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 0,
       wrong: { 1: "Dividends received are a return on investments, not on the company's own financing.", 2: "IAS 7 also allows operating, as the dividend is part of profit.", 3: "The financing choice applies to dividends paid, not received." },
       why: "IAS 7 allows dividends received in operating activities (they are in profit) or in investing (a return on investments).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-13", o: "g5c", type: "mc", marks: 2, diff: 1,
@@ -964,7 +964,7 @@
       answer: 2,
       wrong: { 0: "Tax is not linked to buying or selling long-term assets, unless specifically identified with them.", 1: "Tax is not a flow with owners or lenders.", 3: "Tax paid is a real cash outflow and must be shown." },
       why: "IAS 7 classifies taxes paid as operating cash flows unless they can be specifically identified with investing or financing activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-14", o: "g5c", type: "mc", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: 1,
       wrong: { 0: "An overdraft used in day-to-day cash management is not treated as borrowing under IAS 7.", 2: "Changes in the overdraft are not trading cash flows.", 3: "An overdraft is not an investment." },
       why: "An overdraft repayable on demand that forms part of cash management is included, as a negative, in cash and cash equivalents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5c-15", o: "g5c", type: "match", marks: 2, diff: 3,
@@ -992,7 +992,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "A share issue and wages move cash. Moving money into a cash equivalent changes nothing in total cash and cash equivalents, and converting loan notes into shares uses no cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g5d: operating cash flows by the indirect method
     {
@@ -1007,7 +1007,7 @@
         "Payables rose by $22,650 - $18,900 = $3,750: add, giving $114,450."
       ],
       why: "The indirect method adds back non-cash charges and the finance cost to profit before tax, deducts increases in inventory and receivables and adds the increase in payables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-02", o: "g5d", type: "mc", marks: 2, diff: 2,
@@ -1017,7 +1017,7 @@
       answer: 2,
       wrong: { 0: "This adds the gain on disposal instead of deducting it.", 1: "This reverses every working capital adjustment: increases in inventory and receivables are deducted, and a fall in payables is deducted.", 3: "This leaves out the depreciation add-back." },
       why: "$52,000 + $9,800 - $1,500 - $4,200 (inventory up) - $2,700 (receivables up) - $1,900 (payables down) = $51,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-03", o: "g5d", type: "mc", marks: 2, diff: 1,
@@ -1031,7 +1031,7 @@
       answer: 0,
       wrong: { 1: "The adjustment is about cash paid, not the level of purchases or profit.", 2: "Payables are a liability, not an expense.", 3: "Trade payables relate to operating activities, not financing." },
       why: "If payables fell, the company paid off more than it charged as costs, so cash paid exceeds the costs in profit: the decrease is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-04", o: "g5d", type: "match", marks: 2, diff: 1,
@@ -1045,11 +1045,11 @@
       cols: ["Added", "Deducted"],
       answer: [0, 1, 1, 0],
       why: "Depreciation is a non-cash charge (add); a gain is non-cash income (deduct). More inventory ties up cash (deduct); fewer receivables means cash collected (add).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-05", o: "g5d", type: "num", marks: 2, diff: 3,
-      stem: "The table gives extracts from Strathmore Ltd's financial statements. Interest paid in the year equalled the finance cost; there is no interest payable at either date. What is its net cash from operating activities? Give your answer to the nearest $.",
+      stem: "The table gives extracts from Strathmore Ltd's financial statements. Interest paid in the year equalled the finance cost and is classified as an operating cash flow; there is no interest payable at either date. What is its net cash from operating activities? Give your answer to the nearest $.",
       table: { caption: "Strathmore Ltd", head: ["Item", "Start of year $", "End of year $"], rows: [["Profit before tax for the year", "", "61,000"], ["Finance cost for the year", "", "3,500"], ["Depreciation charge for the year", "", "14,200"], ["Income tax charge for the year", "", "13,400"], ["Inventory", "24,600", "22,000"], ["Trade receivables", "19,800", "25,100"], ["Trade payables", "13,400", "15,100"], ["Income tax liability", "11,800", "12,900"]] },
       answer: { value: 61900, dp: 0, unit: "$" },
       steps: [
@@ -1060,7 +1060,7 @@
         "Net cash from operating activities: $77,700 - $3,500 - $12,300 = $61,900."
       ],
       why: "Cash generated from operations less interest paid and income tax paid gives net cash from operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-06", o: "g5d", type: "mc", marks: 2, diff: 2,
@@ -1070,7 +1070,7 @@
       answer: 1,
       wrong: { 0: "This takes the charge as paid, ignoring the change in the liability.", 2: "This reverses the liability movement: the liability rose, so less than the charge was paid.", 3: "This assumes only last year's liability was paid, ignoring this year's charge and closing liability." },
       why: "Tax paid = opening liability + charge - closing liability = $8,400 + $10,600 - $9,100 = $9,900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-07", o: "g5d", type: "num", marks: 2, diff: 2,
@@ -1083,7 +1083,7 @@
         "$5,850 - $900 = $4,950."
       ],
       why: "The interest payable fell, so more was paid than the charge for the year: the opening amount owed was cleared as well.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-08", o: "g5d", type: "mr", marks: 2, diff: 1,
@@ -1098,7 +1098,7 @@
       answer: [1, 3],
       wrong: { 0: "An increase in receivables is cash not yet collected: deduct it.", 2: "A gain is non-cash income in profit: deduct it.", 4: "A fall in payables means extra cash was paid out: deduct it." },
       why: "Depreciation and a loss on disposal reduced profit without using cash in the year, so both are added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-09", o: "g5d", type: "mc", marks: 2, diff: 1,
@@ -1112,7 +1112,7 @@
       answer: 3,
       wrong: { 0: "Rising payables mean less, not more, was paid, so the increase is added.", 1: "The direction is right but the reason is wrong: less cash was paid than charged.", 2: "The reason is right, but costs not yet paid kept cash in the business, so the increase is added." },
       why: "More payables means some costs in profit were not yet paid in cash. Adding the increase removes them from the cash figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-10", o: "g5d", type: "mc", marks: 2, diff: 1,
@@ -1126,7 +1126,7 @@
       answer: 1,
       wrong: { 0: "Depreciation brings in no cash.", 2: "Depreciation is not a flow with owners or lenders.", 3: "Depreciation does not set any cash aside." },
       why: "Depreciation spreads an asset's cost as an expense; the cash left when the asset was bought, shown in investing activities then.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-11", o: "g5d", type: "num", marks: 2, diff: 3,
@@ -1139,7 +1139,7 @@
         "Profit before tax = $46,800 - $7,500 = $39,300."
       ],
       why: "Working the indirect method backwards: remove each adjustment from cash generated from operations to find the profit it started from.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-12", o: "g5d", type: "mc", marks: 2, diff: 2,
@@ -1153,7 +1153,7 @@
       answer: 2,
       wrong: { 0: "Listing receipts and payments is the direct method.", 1: "Both methods give the same net cash from operating activities.", 3: "Disposal proceeds go in investing activities; only the gain or loss is adjusted in operating." },
       why: "The indirect method reconciles profit before tax to operating cash by removing non-cash items and adjusting for inventory, receivables and payables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-13", o: "g5d", type: "mc", marks: 2, diff: 2,
@@ -1163,7 +1163,7 @@
       answer: 0,
       wrong: { 1: "The total has the right size but the wrong direction: the net effect uses cash.", 2: "This deducts every movement; the fall in inventory released cash and is added.", 3: "This adds the fall in payables; paying suppliers down uses cash, so it is deducted." },
       why: "Inventory fell $2,500 (add); receivables rose $4,700 (deduct); payables fell $1,300 (deduct). Net: $2,500 - $4,700 - $1,300 = -$3,500, a deduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-14", o: "g5d", type: "num", marks: 2, diff: 3,
@@ -1177,7 +1177,7 @@
         "Payables fell by $3,400: deduct, $113,200."
       ],
       why: "Add back depreciation, the loss and the finance cost; deduct the rise in inventory and the fall in payables; add the fall in receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-15", o: "g5d", type: "match", marks: 2, diff: 2,
@@ -1185,13 +1185,13 @@
       rows: [
         "An increase in inventory is deducted from profit.",
         "A gain on disposal of a non-current asset is added to profit.",
-        "Interest paid is deducted after cash generated from operations.",
+        "When interest paid is classified as an operating cash flow, it is deducted after cash generated from operations.",
         "The income tax charge in profit or loss is always the tax paid."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "More inventory ties up cash, and interest and tax paid come after cash generated from operations. A gain is deducted, and tax paid is the charge adjusted for the opening and closing liabilities.",
-      rev: []
+      why: "More inventory ties up cash, and tax paid and interest paid classified as operating come after cash generated from operations (IAS 7 also allows interest paid in financing). A gain is deducted, and tax paid is the charge adjusted for the opening and closing liabilities.",
+      rev: ['solve', 'fact']
     },
     // g5e: operating cash flows by the direct method
     {
@@ -1205,7 +1205,7 @@
         "$271,500 - $28,700 = $242,800."
       ],
       why: "Receivables fell, so customers paid more than this year's sales: they also cleared part of the opening balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-02", o: "g5e", type: "mc", marks: 2, diff: 3,
@@ -1215,7 +1215,7 @@
       answer: 3,
       wrong: { 0: "This reverses the payables movement: payables rose, so less than purchases was paid.", 1: "This uses cost of sales as purchases, leaving out the rise in inventory.", 2: "This reverses the inventory movement: more inventory means more was bought." },
       why: "Purchases = $154,000 + $16,000 - $12,000 = $158,000. Paid = $19,400 + $158,000 - $22,100 = $155,300.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-03", o: "g5e", type: "num", marks: 2, diff: 1,
@@ -1228,7 +1228,7 @@
         "$66,300 - $1,800 = $64,500."
       ],
       why: "The accrual fell, so the company paid this year's wages and part of the amount owed at the start.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-04", o: "g5e", type: "mr", marks: 2, diff: 1,
@@ -1243,7 +1243,7 @@
       answer: [1, 3],
       wrong: { 0: "Depreciation is an adjustment in the indirect method; it is not a cash flow.", 2: "Working capital movements are adjustments in the indirect method.", 4: "A gain is a non-cash item adjusted only under the indirect method." },
       why: "The direct method shows gross cash receipts and payments, such as cash from customers and cash paid to suppliers and employees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-05", o: "g5e", type: "num", marks: 2, diff: 2,
@@ -1256,7 +1256,7 @@
         "Total: $176,200 + $25,000 = $201,200."
       ],
       why: "Only credit sales pass through receivables; cash sales are added in full.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-06", o: "g5e", type: "mc", marks: 2, diff: 1,
@@ -1270,7 +1270,7 @@
       answer: 2,
       wrong: { 0: "Depreciation is not a cash flow under either method, so it does not change the total.", 1: "Adding back depreciation only undoes its deduction in profit.", 3: "The indirect method adjusts for working capital; the direct method already uses actual cash." },
       why: "The two methods present operating cash flows differently but measure the same cash, so net cash from operating activities is the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-07", o: "g5e", type: "num", marks: 2, diff: 3,
@@ -1283,7 +1283,7 @@
         "Cash paid: $38,500 + $700 + $500 = $39,700."
       ],
       why: "Cash paid = expense + closing prepayments - opening prepayments + opening accruals - closing accruals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-08", o: "g5e", type: "mc", marks: 2, diff: 3,
@@ -1293,7 +1293,7 @@
       answer: 1,
       wrong: { 0: "This treats the debts written off as if they were collected.", 2: "This reverses the receivables movement: receivables rose, so less than sales was collected.", 3: "This takes sales as cash, ignoring the receivables and the write-off." },
       why: "Received = $14,000 + $96,000 - $1,100 - $15,500 = $93,400. Debts written off leave receivables without any cash coming in.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-09", o: "g5e", type: "match", marks: 2, diff: 1,
@@ -1307,7 +1307,7 @@
       cols: ["Direct method", "Indirect method"],
       answer: [0, 1, 1, 0],
       why: "The direct method lists gross receipts and payments. The indirect method starts from profit and adjusts for non-cash items and working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-10", o: "g5e", type: "num", marks: 2, diff: 1,
@@ -1320,7 +1320,7 @@
         "Cash generated from operations: $412,000 - $366,400 = $45,600."
       ],
       why: "Under the direct method, cash generated from operations is receipts from customers less cash paid to suppliers, employees and for other expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-11", o: "g5e", type: "mc", marks: 2, diff: 2,
@@ -1334,7 +1334,7 @@
       answer: 1,
       wrong: { 0: "The receipts and payments workings need the opening and closing receivables and payables.", 2: "Reconciling profit to operating cash is what the indirect method does.", 3: "Both methods give the same figure." },
       why: "Showing gross receipts and payments gives users information the indirect method does not, which is why IAS 7 encourages the direct method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-12", o: "g5e", type: "num", marks: 2, diff: 3,
@@ -1347,7 +1347,7 @@
         "$30,800 + $205,500 - $34,300 = $202,000."
       ],
       why: "Inventory fell, so less was bought than sold; payables rose, so less was paid than bought. Both make cash paid lower than cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-13", o: "g5e", type: "mc", marks: 2, diff: 1,
@@ -1356,7 +1356,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the direct method lists cash flows only.", 2: "Statement 1 is false: depreciation is not a cash flow.", 3: "Statement 2 is true: both methods are allowed, the direct one encouraged." },
       why: "IAS 7 permits both methods. The direct method shows gross receipts and payments, so depreciation never appears in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-14", o: "g5e", type: "mc", marks: 2, diff: 2,
@@ -1370,7 +1370,7 @@
       answer: 3,
       wrong: { 0: "No cash was received this year; the $3,000 sits in closing receivables.", 1: "Receipts are cash collected, not profit.", 2: "The direct method shows gross receipts, never a profit figure." },
       why: "Cash receipts count money collected in the year. The sale raises closing receivables, which the working deducts, so it adds nothing to receipts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-15", o: "g5e", type: "num", marks: 2, diff: 2,
@@ -1383,7 +1383,7 @@
         "$1,900 + $69,500 - $2,600 = $68,800."
       ],
       why: "All wages paid are cash paid to employees, wherever they are charged. The accrual rose, so less than the expense was paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g5f: investing and financing cash flows
     {
@@ -1397,7 +1397,7 @@
         "Purchases = $89,500."
       ],
       why: "The carrying amount fell by depreciation and disposals and rose by purchases; the missing figure is the cash spent (all purchases being paid in cash).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-02", o: "g5f", type: "mc", marks: 2, diff: 1,
@@ -1406,7 +1406,7 @@
       answer: 3,
       wrong: { 0: "This adds the loss; a loss means proceeds were below the carrying amount.", 1: "This is the carrying amount, not the cash received.", 2: "This is the loss, which is added back in operating activities." },
       why: "Proceeds = carrying amount - loss = $8,600 - $1,900 = $6,700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-03", o: "g5f", type: "num", marks: 2, diff: 3,
@@ -1419,7 +1419,7 @@
         "Purchases = $73,500."
       ],
       why: "The revaluation raised the carrying amount without any cash, so it is removed; depreciation reduced it, so it is added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-04", o: "g5f", type: "mc", marks: 2, diff: 1,
@@ -1429,7 +1429,7 @@
       answer: 1,
       wrong: { 0: "This counts only the share capital and leaves out the premium.", 2: "This counts only the premium.", 3: "This is the closing total, not the increase." },
       why: "Cash raised = increase in share capital $50,000 + increase in share premium $25,000 = $75,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-05", o: "g5f", type: "mc", marks: 2, diff: 3,
@@ -1439,7 +1439,7 @@
       answer: 2,
       wrong: { 0: "The bonus issue moved $20,000 within equity; it nets out of the total, so deducting it again understates the cash.", 1: "This counts only the share capital increase, and ignores the bonus element and the premium.", 3: "This adds the bonus issue, which raised no cash." },
       why: "Share capital rose $60,000, of which $20,000 was bonus: $40,000 from cash. Premium: $50,000 - $20,000 + X = $58,000, so X = $28,000. Cash = $68,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-06", o: "g5f", type: "num", marks: 2, diff: 2,
@@ -1452,7 +1452,7 @@
         "Dividends paid = $27,500."
       ],
       why: "Retained earnings rise by profit and fall by dividends, so dividends are the part of opening plus profit not left at the end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-07", o: "g5f", type: "match", marks: 2, diff: 1,
@@ -1466,7 +1466,7 @@
       cols: ["Investing", "Financing"],
       answer: [1, 0, 0, 1],
       why: "Buying and selling long-term assets is investing. Raising and repaying the company's own capital and borrowings is financing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-08", o: "g5f", type: "num", marks: 2, diff: 2,
@@ -1479,7 +1479,7 @@
         "Repaid = $35,000."
       ],
       why: "Both the new loan ($20,000 inflow) and the repayment ($35,000 outflow) are shown in financing activities; the net movement alone would hide them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-09", o: "g5f", type: "mc", marks: 2, diff: 2,
@@ -1489,7 +1489,7 @@
       answer: 0,
       wrong: { 1: "This treats the sale proceeds as an outflow.", 2: "This includes the issue of the company's own shares, a financing flow.", 3: "The amounts are right but the direction is wrong: more was spent than received." },
       why: "-$52,000 + $7,300 - $4,500 = -$49,200. The issue of the company's own shares is financing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-10", o: "g5f", type: "num", marks: 2, diff: 3,
@@ -1502,7 +1502,7 @@
         "Proceeds = carrying amount + gain = $9,000 + $1,600 = $10,600."
       ],
       why: "The missing carrying amount comes from the movement in property, plant and equipment; a gain means the cash received exceeded it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-11", o: "g5f", type: "mc", marks: 2, diff: 1,
@@ -1516,7 +1516,7 @@
       answer: 2,
       wrong: { 0: "Issuing loan notes raises borrowing: financing.", 1: "Repaying borrowing is financing.", 3: "Issuing shares raises equity: financing." },
       why: "Selling a non-current asset such as a warehouse is an investing activity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-12", o: "g5f", type: "mc", marks: 2, diff: 2,
@@ -1526,7 +1526,7 @@
       answer: 3,
       wrong: { 0: "This is the increase in retained earnings, not the dividend.", 1: "This is the profit for the year, not the part paid out.", 2: "This adds the increase in retained earnings to profit instead of deducting it." },
       why: "Dividends = opening + profit - closing = $120,000 + $52,000 - $138,000 = $34,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-13", o: "g5f", type: "num", marks: 2, diff: 2,
@@ -1539,7 +1539,7 @@
         "Additions = $93,000. Accumulated depreciation is not needed at cost."
       ],
       why: "Working at cost, additions are the closing cost less opening cost, plus the cost of assets disposed of.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-14", o: "g5f", type: "mr", marks: 2, diff: 2,
@@ -1554,11 +1554,11 @@
       answer: [0, 2],
       wrong: { 1: "Issuing the company's own shares is financing.", 3: "Repaying the company's borrowing is financing.", 4: "Paying suppliers of inventory is operating." },
       why: "Investing activities buy and sell long-term assets and investments in other entities, such as a van or shares in another company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-15", o: "g5f", type: "num", marks: 2, diff: 3,
-      stem: "The table gives extracts for Corrie Ltd. There was no bonus issue and no new loan in the year, and dividends paid were $12,500. What is its net cash inflow from financing activities? Give your answer to the nearest $.",
+      stem: "The table gives extracts for Corrie Ltd. There was no bonus issue and no new loan in the year, and dividends paid were $12,500, classified as a financing cash flow. What is its net cash inflow from financing activities? Give your answer to the nearest $.",
       table: { caption: "Corrie Ltd", head: ["Item", "Start of year $", "End of year $"], rows: [["Share capital", "100,000", "120,000"], ["Share premium", "10,000", "30,000"], ["Loans", "50,000", "35,000"]] },
       answer: { value: 12500, dp: 0, unit: "$" },
       steps: [
@@ -1568,7 +1568,7 @@
         "Net: $40,000 - $15,000 - $12,500 = $12,500 inflow."
       ],
       why: "Financing activities net the cash raised from shares against loan repayments and dividends paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // g5g: preparing the statement of cash flows
     {
@@ -1581,7 +1581,7 @@
         "Closing: $3,200 + $6,500 = $9,700."
       ],
       why: "The three sections add up to the net change in cash and cash equivalents, which is added to the opening balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-02", o: "g5g", type: "mc", marks: 2, diff: 1,
@@ -1595,7 +1595,7 @@
       answer: 3,
       wrong: { 0: "Operating activities come first.", 1: "This is the reverse of IAS 7's order.", 2: "Investing comes before financing." },
       why: "IAS 7 presents operating, then investing, then financing activities, followed by the net change in cash and cash equivalents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-03", o: "g5g", type: "mc", marks: 2, diff: 2,
@@ -1604,11 +1604,11 @@
       answer: 1,
       wrong: { 0: "This treats the opening overdraft as positive cash.", 2: "The position improved, from overdrawn to in credit, so this is an increase.", 3: "This is the closing balance, not the change." },
       why: "Cash and cash equivalents moved from -$4,100 to +$2,600: an increase of $2,600 + $4,100 = $6,700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-04", o: "g5g", type: "num", marks: 2, diff: 3,
-      stem: "The table gives extracts from Lowfield Ltd's financial statements. Interest paid equalled the finance cost. What is its net cash from operating activities? Give your answer to the nearest $.",
+      stem: "The table gives extracts from Lowfield Ltd's financial statements. Interest paid equalled the finance cost and is classified as an operating cash flow. What is its net cash from operating activities? Give your answer to the nearest $.",
       table: { caption: "Lowfield Ltd", head: ["Item", "Start of year $", "End of year $"], rows: [["Profit before tax for the year", "", "72,000"], ["Finance cost for the year", "", "2,500"], ["Depreciation charge for the year", "", "16,400"], ["Loss on disposal of a vehicle", "", "1,100"], ["Income tax charge for the year", "", "12,600"], ["Inventory", "18,000", "21,400"], ["Trade receivables", "24,500", "22,900"], ["Trade payables", "15,200", "16,800"], ["Income tax liability", "9,800", "11,200"]] },
       answer: { value: 78100, dp: 0, unit: "$" },
       steps: [
@@ -1619,7 +1619,7 @@
         "Net cash from operating activities: $91,800 - $2,500 - $11,200 = $78,100."
       ],
       why: "Cash generated from operations by the indirect method, less interest paid and income tax paid, gives net cash from operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-05", o: "g5g", type: "mc", marks: 2, diff: 2,
@@ -1629,7 +1629,7 @@
       answer: 1,
       wrong: { 0: "The size is right but the net decrease exceeds the opening cash, so the company is overdrawn.", 2: "This adds the decrease to the opening cash as if both were negative.", 3: "This is the net decrease for the year, not the closing balance." },
       why: "Net change: $31,000 - $47,800 + $6,000 = -$10,800. Closing: $5,400 - $10,800 = -$5,400, an overdraft of $5,400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-06", o: "g5g", type: "match", marks: 2, diff: 1,
@@ -1643,7 +1643,7 @@
       cols: ["Operating", "Investing", "Financing"],
       answer: [0, 1, 2, 1],
       why: "Tax paid is normally operating; buying and selling non-current assets is investing; repaying the company's borrowing is financing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-07", o: "g5g", type: "mr", marks: 2, diff: 2,
@@ -1658,7 +1658,7 @@
       answer: [0, 2],
       wrong: { 1: "Dividends paid are a cash outflow, usually in financing.", 3: "Shares issued for cash are a financing inflow.", 4: "Machinery bought for cash is an investing outflow." },
       why: "A bonus issue and a revaluation are entries within the statement of financial position; no cash moves, so neither is a cash flow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-08", o: "g5g", type: "num", marks: 2, diff: 3,
@@ -1671,7 +1671,7 @@
         "Net outflow: $65,000 - $6,200 = $58,800."
       ],
       why: "Investing activities show the cash paid for new assets less the cash received for those sold; the $1,200 gain is adjusted in operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-09", o: "g5g", type: "mc", marks: 2, diff: 1,
@@ -1685,7 +1685,7 @@
       answer: 2,
       wrong: { 0: "Operating cash and profit normally differ; that is why the indirect method adjusts profit.", 1: "Retained earnings change through profit and dividends, not through cash.", 3: "There is no reason for investing and financing flows to be equal." },
       why: "The net change in cash and cash equivalents must reconcile the opening and closing balances in the two statements of financial position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-10", o: "g5g", type: "num", marks: 2, diff: 2,
@@ -1698,7 +1698,7 @@
         "Operating = -$4,200 + $37,000 - $12,000 = $20,800."
       ],
       why: "The three sections must add up to the change in cash and cash equivalents, so the missing section is the balancing figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-11", o: "g5g", type: "mc", marks: 2, diff: 2,
@@ -1712,11 +1712,11 @@
       answer: 1,
       wrong: { 0: "The loss reduced profit without using cash, so it is added back, not deducted.", 2: "Proceeds from selling a non-current asset are investing, not financing.", 3: "The loss is a non-cash item in profit, and the proceeds are an investing inflow." },
       why: "The loss is a non-cash expense, added back to profit; the cash received is an investing inflow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-12", o: "g5g", type: "num", marks: 2, diff: 3,
-      stem: "The table gives extracts for Garvald Ltd. Shares were issued for cash, no new loans were raised, the profit for the year was $29,000, and retained earnings changed only through profit and dividends paid. What is its net cash inflow from financing activities? Give your answer to the nearest $.",
+      stem: "The table gives extracts for Garvald Ltd. Shares were issued for cash, no new loans were raised, the profit for the year was $29,000, and retained earnings changed only through profit and dividends paid, which are classified as a financing cash flow. What is its net cash inflow from financing activities? Give your answer to the nearest $.",
       table: { caption: "Garvald Ltd", head: ["Item", "Start of year $", "End of year $"], rows: [["Share capital", "150,000", "175,000"], ["Share premium", "30,000", "42,000"], ["Loans", "80,000", "65,000"], ["Retained earnings", "60,000", "71,000"]] },
       answer: { value: 4000, dp: 0, unit: "$" },
       steps: [
@@ -1726,7 +1726,7 @@
         "Net: $37,000 - $15,000 - $18,000 = $4,000 inflow."
       ],
       why: "Each financing line comes from its own equity or loan balance; dividends come from the retained earnings working.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-13", o: "g5g", type: "match", marks: 2, diff: 2,
@@ -1740,7 +1740,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The indirect method starts from profit before tax, and an overdraft repayable on demand is part of cash. A bonus issue moves no cash, and depreciation is only an add-back in operating activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-14", o: "g5g", type: "mc", marks: 2, diff: 1,
@@ -1754,7 +1754,7 @@
       answer: 3,
       wrong: { 0: "Profit is an accruals measure, not a cash movement.", 1: "This is only part of operating activities; investing and financing are left out.", 2: "Investing and financing cash flows also change cash." },
       why: "The total of the operating, investing and financing sections is the net change, which links the opening and closing balances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-15", o: "g5g", type: "mc", marks: 2, diff: 2,
@@ -1764,7 +1764,7 @@
       answer: 1,
       wrong: { 0: "This treats the sale proceeds as an outflow.", 2: "This adds the dividends paid instead of deducting them.", 3: "This leaves out interest paid and income tax paid." },
       why: "$64,300 - $2,800 - $9,600 - $41,000 + $3,500 + $10,000 - $15,000 = $9,400 increase.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
