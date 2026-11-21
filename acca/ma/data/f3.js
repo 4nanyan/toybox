@@ -133,7 +133,7 @@
         3: "Variance analysis is a tool of cost control, not of cost reduction."
       },
       why: "Cost reduction is a planned, lasting fall in the unit cost of a product or service without lowering its suitability for the use intended. It lowers the target rather than keeping to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-02", o: "f3a", type: "match", marks: 2, diff: 1,
@@ -147,7 +147,7 @@
       cols: ["Cost control", "Cost reduction"],
       answer: [0, 1, 0, 1],
       why: "Investigating variances and setting authorisation limits keep spending within the targets: cost control. A better packing method and a cheaper adhesive of equal quality lower unit cost for good: cost reduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-03", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -166,7 +166,7 @@
         4: "Cost reduction must not lower the product's suitability for its intended use."
       },
       why: "Cost control keeps costs within targets taken as given, such as budgets and standards. Cost reduction challenges those targets and lowers them for good, without loss of quality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-04", o: "f3a", type: "num", marks: 2, diff: 1,
@@ -178,7 +178,7 @@
         "Annual saving = 20,000 x $1.60 = $32,000."
       ],
       why: "Buying material of the same quality more cheaply lowers unit cost without lowering suitability for use, a classic cost reduction. The saving is the price difference times the quantity used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-05", o: "f3a", type: "mc", marks: 2, diff: 3,
@@ -191,7 +191,7 @@
         3: "This is the new material cost per unit, not the saving."
       },
       why: "Input now = 3 ÷ 0.75 = 4 kg. New input = 3 ÷ 0.90 = 3.333 kg. Saving = 0.667 kg x $6 = $4.00 a unit. Waste is a share of the input, so each input is found from the output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 2, diff: 1,
@@ -204,7 +204,7 @@
         2: "Reviewing a product's functions to cut its cost without losing value is cost reduction."
       },
       why: "A flexible budget adjusts the budget to the actual level of activity so that costs can be compared fairly. It is a tool of cost control, keeping costs within a target, not a way of lowering the target.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-07", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -218,7 +218,7 @@
       cols: ["Work study", "Variety reduction", "Organisation and methods", "Outsourcing"],
       answer: [0, 1, 2, 3],
       why: "Work study looks at methods and times on the shop floor; O&M applies the same ideas to office work. Fewer bolt sizes is variety reduction. Handing a service to an outside firm is outsourcing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-08", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
         3: "No review of functions and their value to customers took place."
       },
       why: "Cost reduction must lower unit cost for good without lowering suitability for use. Cuts to maintenance and training save money at first but raise breakdowns and faults later, so they fail that test.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-09", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
         4: "A well-run programme keeps quality; only badly planned cuts lower it."
       },
       why: "Fear for jobs makes staff resist new methods, and crash programmes are often followed by costs creeping back. Programmes work best with senior support and continuous effort across the whole organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-10", o: "f3a", type: "num", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
         "Percentage fall = $3.10 ÷ $50.00 x 100 = 6.2%."
       ],
       why: "Cost reduction is measured on the cost per unit, and a percentage change is the change divided by the starting figure, here the cost before the programme.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-11", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -282,21 +282,21 @@
         3: "Statement 1 is true: keeping costs within limits is what cost control does."
       },
       why: "Cost control keeps costs within limits set by budgets and standards. Cost reduction questions those standards and aims to lower them, so statement 2 describes control, not reduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-12", o: "f3a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about methods of reducing costs true or false?",
       rows: [
         "Zero-based budgeting can cut overheads by making every activity justify its spending.",
-        "Buying materials in bulk always reduces total materials cost.",
+        "Work study is applied mainly to office and administrative work.",
         "Automation may lower labour cost per unit but raise fixed costs.",
         "Variety reduction usually increases the number of parts held in inventory."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "ZBB questions each activity's spending. Bulk discounts can be outweighed by higher holding costs and obsolescence. Machines replace labour but add depreciation and maintenance. Variety reduction cuts the range of parts held.",
-      rev: []
+      why: "ZBB questions each activity's spending. Work study is mainly used on the shop floor; its office form is O&M. Machines replace labour but add depreciation and maintenance. Variety reduction cuts the range of parts held.",
+      rev: ['fact']
     },
     {
       id: "f3a-13", o: "f3a", type: "mc", marks: 2, diff: 1,
@@ -309,7 +309,7 @@
         3: "Cost behaviour is how costs change with activity, not a way of managing them."
       },
       why: "Cost control keeps costs within budgets and standards. Cost reduction challenges those budgets and standards and lowers them for good without loss of quality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-14", o: "f3a", type: "num", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
         "First-year net saving = $42,000 - $18,000 = $24,000."
       ],
       why: "A cost reduction method is judged by setting its saving against what it costs. The method study is paid once, so the first year's net saving is the year's labour saving less the study cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-15", o: "f3a", type: "mc", marks: 2, diff: 3,
@@ -339,7 +339,7 @@
         3: "This reverses the two years' unit costs."
       },
       why: "Last year $200,000 ÷ 10,000 = $20.00 a unit; this year $180,000 ÷ 8,000 = $22.50 a unit. Cost reduction means a lower cost per unit, so labour costs have not been reduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-01", o: "f3b", type: "mc", marks: 2, diff: 1,
@@ -357,7 +357,7 @@
         2: "This is variance analysis, a tool of cost control."
       },
       why: "Value analysis reviews a product's design, materials and methods, starting from the functions it must perform, to lower its cost while keeping, or improving, its value to the customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-02", o: "f3b", type: "match", marks: 2, diff: 1,
@@ -371,7 +371,7 @@
       cols: ["Cost value", "Exchange value", "Use value", "Esteem value"],
       answer: [0, 2, 3, 1],
       why: "Cost value is the cost of production; use value is the item's functions; esteem value is its prestige or appeal; exchange value is its market price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-03", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
         3: "Residual value is not one of the aspects of value that value analysis weighs."
       },
       why: "Buyers of a luxury pen value its prestige, and a plain plastic case weakens it. Value analysis should reject cost savings that damage esteem value for a product sold partly on its image.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-04", o: "f3b", type: "mr", marks: 2, diff: 2,
@@ -403,7 +403,7 @@
         3: "Services and office processes can be reviewed in the same way."
       },
       why: "Value engineering builds value thinking into a new design before production starts; value analysis reviews existing products. Both cut cost while keeping the value to the customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-05", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
         3: "The product must be chosen first, and ideas evaluated before they are implemented."
       },
       why: "A study chooses a product, gathers facts about its functions and costs, brainstorms alternatives, evaluates them against cost and value, then implements the best and reviews the result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-06", o: "f3b", type: "num", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
         "Annual saving = 40,000 x $1.75 = $70,000."
       ],
       why: "Combining parts that serve one function cuts both material and assembly cost. The saving per unit is the parts removed less the new part, plus the labour saved, times annual output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-07", o: "f3b", type: "match", marks: 2, diff: 1,
@@ -449,7 +449,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Value analysis asks whether each part and material is needed and whether its function can be given more cheaply. Finding who caused an overspend belongs to cost control, not to a review of the product.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-08", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
         3: "The multi-function team often improves cooperation between departments."
       },
       why: "Value analysis lowers costs, standardises parts and brings departments together, but it cannot ensure a rise in market share, which depends on customers, competitors and pricing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-09", o: "f3b", type: "mr", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
         4: "It is done by a team drawn from several functions."
       },
       why: "Value analysis looks at what each part does for the customer and cuts only cost that adds no value, so use value and esteem value are kept or improved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-10", o: "f3b", type: "mc", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
         3: "Production staff alone lack knowledge of design, buying and what customers value."
       },
       why: "Value analysis needs a mix of knowledge: what the product must do (design, marketing), how it is made and bought (production, purchasing) and what it costs (finance).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-11", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
         3: "Statement 1 is true: services and office processes can be reviewed by function too."
       },
       why: "Value analysis reviews design, materials and methods, asking whether parts can be removed, combined or standardised. Any activity that performs functions, including a service, can be reviewed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-12", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
         3: "Statement 2 is true: use value is the functions the item performs."
       },
       why: "Exchange value is the price at which an item can be sold or traded; cost value is what it costs to make. Use value is what the item does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-13", o: "f3b", type: "num", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
         "Percentage fall = $7.20 ÷ $75.00 x 100 = 9.6%."
       ],
       why: "Value analysis lowers cost value per unit. The percentage fall is the change in total cost per unit divided by the cost before the study.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-14", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -557,7 +557,7 @@
         3: "This adds the price cut instead of deducting it."
       },
       why: "Profit per unit changes by the cost saving less the lost revenue: $3.50 - $1.00 = $2.50 increase. Value analysis weighs any loss of esteem or exchange value against the cost saved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-15", o: "f3b", type: "match", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
       cols: ["Fits value analysis", "Does not fit"],
       answer: [0, 1, 0, 1],
       why: "A hidden bracket of equal strength and a combined cover keep use and esteem value while cutting cost. Glass that cracks and an outdoor light without a seal lose use value, so they fail the test.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -592,7 +592,7 @@
           cols: ["Cost control", "Cost reduction"],
           answer: [0, 1, 0, 1],
           why: "Variance investigation and spending limits keep costs within targets: control. The two value analysis proposals lower the unit cost itself: reduction.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-2", type: "num", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
             "Total saving per mixer = $2.10 + $4.00 = $6.10."
           ],
           why: "Each proposal lowers a direct cost: the cheaper cover cuts materials and the combined housing cuts labour time. Overheads that do not depend on labour hours are unchanged.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-3", type: "num", marks: 2, diff: 2,
@@ -616,7 +616,7 @@
             "Annual saving = 30,000 x $6.10 = $183,000."
           ],
           why: "The annual saving is the saving per mixer times the mixers made in a year.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-4", type: "mr", marks: 2, diff: 2,
@@ -635,14 +635,14 @@
             4: "It lowers the unit cost itself, so it is cost reduction."
           },
           why: "The cheaper cover lowers what the mixer costs to make, and with equal strength it does the same job. Being hidden, it leaves esteem value alone: a sound value analysis change.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-5", type: "mc", marks: 2, diff: 3,
           stem: "Which statement best judges the finance director's suggestion to halve the quality inspection team?",
           options: [
             "It is sound cost reduction, as it saves $90,000 with no effect on the product",
-            "It may raise faulty output, returns and damage to reputation, so it may not be true cost reduction",
+            "It may raise faults and returns, so the saving may not be true cost reduction",
             "It is value analysis, as inspection adds nothing the customer can see",
             "It is cost control, as inspection costs are kept within their budget"
           ],
@@ -653,10 +653,10 @@
             3: "Cutting the budget in half is not keeping spending within a target."
           },
           why: "Cost reduction must not lower suitability for use. Fewer inspectors save money now but may let faults through, raising returns and harming the brand, so the saving may be false.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f3-02", area: "f", o: ["f3a"],
@@ -670,7 +670,7 @@
           cols: ["Work study", "Variety reduction", "Outsourcing", "Cost control"],
           answer: [1, 3, 0, 2],
           why: "Fewer cleaning products is variety reduction; a monthly report against budget is cost control; studying how long a room takes is work study; using an outside laundry is outsourcing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-02-2", type: "num", marks: 2, diff: 2,
@@ -682,11 +682,11 @@
             "Annual saving = 7,800 x $13 = $101,400."
           ],
           why: "Work study cuts the labour time of each room; the saving is the hours saved over the year times the hourly rate.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-02-3", type: "mc", marks: 2, diff: 2,
-          stem: "What saving would cutting the range of cleaning products (item B) give each year?",
+          stem: "Assume the hotels buy the same materials as now, $84,000 a year before any discount, whether they use 14 products or 5. What saving would cutting the range of cleaning products (item B) give each year?",
           options: ["$3,600", "$9,000", "$73,920", "$10,080"],
           answer: 3,
           wrong: {
@@ -695,7 +695,7 @@
             2: "This is the materials cost after the discount, not the saving."
           },
           why: "The 12% discount applies to all cleaning materials: $84,000 x 12% = $10,080 a year.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-02-4", type: "mc", marks: 2, diff: 3,
@@ -708,7 +708,7 @@
             3: "This adds the supervisor's pay to the saving instead of treating it as a cost that stays."
           },
           why: "Costs avoided = $150,000 - $30,000 = $120,000. The outside firm charges $132,000, so costs rise by $12,000 a year. Only costs that would actually go count as savings.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-02-5", type: "mr", marks: 2, diff: 2,
@@ -727,10 +727,10 @@
             3: "Costs can still be compared with a budget reset at the new standard."
           },
           why: "Cost reduction must keep quality, so faster cleaning that leaves rooms worse is false economy. Staff who fear for their jobs may resist, a common problem with cost reduction.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
