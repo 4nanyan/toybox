@@ -16,9 +16,15 @@
   // abbreviation (Net realisable value (NRV)), and the plural of each
   function forms(t) {
     const out = [], m = /^(.*?)\s*\(([^)]+)\)\s*$/.exec(t);
-    const base = (m ? m[1] : t).trim();
-    if (base) out.push(base);
-    if (m && /^[A-Z0-9&-]{2,8}$/.test(m[2].trim())) out.push(m[2].trim());
+    const base = (m ? m[1] : t).trim(), inner = m ? m[2].trim() : '';
+    const abbr = /^[A-Z0-9&-]{2,8}$/.test(inner), symbol = inner && inner.length <= 3;
+    // A one-word term with a qualifier (Surplus (excess supply), Power (Mendelow)) names one sense of an everyday
+    // word: the word alone is not marked (a co-operative's surplus is not excess supply), only the qualifier when it
+    // is the sense in words (excess supply)
+    const narrowed = m && !abbr && !symbol && !/\s/.test(base);
+    if (base && !narrowed) out.push(base);
+    if (abbr) out.push(inner);
+    if (narrowed && /^[a-z][a-z -]+$/.test(inner) && /\s/.test(inner)) out.push(inner);
     const more = [];
     out.forEach(f => {
       if (/^[A-Z0-9&-]+$/.test(f)) { more.push(f + 's'); return; }
@@ -65,15 +71,19 @@
         got.add(i);
         frag = frag || document.createDocumentFragment();
         frag.appendChild(document.createTextNode(text.slice(last, m.index)));
-        const b = document.createElement('button');
-        b.type = 'button'; b.className = 'gl'; b.dataset.gi = String(i); b.textContent = m[1];
+        // (a span with the button role, not a button: a phrase can wrap from one line to the next like the text around)
+        const b = document.createElement('span');
+        b.setAttribute('role', 'button'); b.tabIndex = 0; b.className = 'gl'; b.dataset.gi = String(i); b.textContent = m[1];
         b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', 'false');
         frag.appendChild(b);
         last = m.index + m[1].length;
       }
       if (!frag) return;
       frag.appendChild(document.createTextNode(text.slice(last)));
-      n.parentNode.replaceChild(frag, n);
+      // One inline wrapper in place of the text: in a grid or flex parent (a numbered step) the text stays one item
+      const run = document.createElement('span');
+      run.className = 'gl-run'; run.appendChild(frag);
+      n.parentNode.replaceChild(run, n);
     });
   }
 
@@ -105,7 +115,10 @@
     if (b) { ev.preventDefault(); ev.stopPropagation(); show(b); return; }
     if (pop && !pop.hidden && !ev.target.closest('.gl-pop')) close();
   }, true);
-  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') close(); });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') close();
+    else if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList && ev.target.classList.contains('gl')) { ev.preventDefault(); show(ev.target); }
+  });
 
   // Watches a container: whatever the page draws in it is marked once drawn
   function watch(root) {
@@ -115,7 +128,7 @@
     const flush = () => { raf = 0; const q = queued; queued = []; q.forEach(x => x && x.isConnected && mark(x)); };
     const mo = new MutationObserver(list => {
       list.forEach(r => r.addedNodes.forEach(n => {
-        if (n.nodeType === 1 && !n.classList.contains('gl')) queued.push(n);
+        if (n.nodeType === 1 && !n.classList.contains('gl') && !n.classList.contains('gl-run')) queued.push(n);
         else if (n.nodeType === 3 && n.parentElement && !n.parentElement.closest('.gl')) queued.push(n.parentElement);
       }));
       if (queued.length && !raf) raf = requestAnimationFrame(flush);
