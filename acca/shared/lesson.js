@@ -138,8 +138,12 @@
     cards.push({ k: 'idea', html: `<div class="lc-idea"><span class="lc-badge">${icon(L.icon || 'book', 'ic lg')}</span><p class="lc-ref">${esc(o.ref)}</p>
       ${L.cap ? `<h2 class="lc-head">${esc(L.cap)}</h2>` : ''}<p class="lc-tldr">${rich(L.tldr || o.text)}</p>
       <p class="lc-goal"><span>Syllabus</span>${esc(o.text)}</p></div>` });
-    for (let i = 0; i < points.length; i += 2) {
-      cards.push({ k: 'points', html: `<p class="lc-kicker">${icon('bulb', 'ic sm')} Key points</p><ol class="lc-points" start="${i + 1}">${points.slice(i, i + 2).map((p, k) =>
+    // Two points to a card on a phone; a tablet's card has room for more, by its height (4 upright, 3 lying down), so
+    // it is not left half empty (a card that still runs over scrolls inside itself)
+    const W = window.innerWidth, H = window.innerHeight;
+    const per = W >= 600 && H >= 1000 ? 4 : W >= 600 && H >= 760 ? 3 : 2;
+    for (let i = 0; i < points.length; i += per) {
+      cards.push({ k: 'points', html: `<p class="lc-kicker">${icon('bulb', 'ic sm')} Key points</p><ol class="lc-points" start="${i + 1}">${points.slice(i, i + per).map((p, k) =>
         `<li><span class="lc-num">${i + k + 1}</span><div>${p.h ? `<h3>${esc(p.h)}</h3>` : ''}<p>${rich(p.t)}</p></div></li>`).join('')}</ol>` });
     }
     if (L.visual && VIS[L.visual.kind]) cards.push({ k: 'visual', html: visualHtml(L.visual) });
