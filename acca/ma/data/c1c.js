@@ -1227,7 +1227,7 @@
       answer: 0,
       wrong: { 1: "Spending was $8,000 above the $250,000 budget, not below it.", 2: "Hours were 1,000 above budget, not below it.", 3: "Hours were above budget and spending was higher, not lower." },
       why: "OAR = 250,000 ÷ 20,000 = $12.50. Overspending of $8,000 tended to under-absorb, but 1,000 extra hours at $12.50 absorbed $12,500 more than budgeted. Net: $4,500 over-absorbed.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c6-10", o: "c1c6", type: "mc", marks: 2, diff: 1,

@@ -519,7 +519,7 @@
           ['e1', 'E1', 2, 'Standard costing system'], ['e2', 'E2', 8, 'Variance calculations and analysis'], ['e3', 'E3', 2, 'Reconciling budgeted and actual profit'],
           ['f1', 'F1', 2, 'Performance measurement: overview'], ['f2', 'F2', 9, 'Performance measurement: application'], ['f3', 'F3', 2, 'Cost reduction and value enhancement'], ['f4', 'F4', 5, 'Monitoring performance and reporting']
         ];
-  const ACCA_MA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4'];
+  const ACCA_MA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'c1a', 'c1b', 'c1c', 'c2', 'c3', 'c4'];
   const COURSES = [
     {
       id: 'japanese',
