@@ -7,11 +7,11 @@
       icon: "target",
       points: [
         { h: "What a budget is", t: "A **budget** is a quantified plan of action for a future period, usually a year, in money and quantities. It sets out what the organisation **intends** to achieve, not just what it expects." },
-        { h: "Planning", t: "Budgeting makes managers **think ahead**: about demand, resources and problems before they arise. The annual budget puts the next year of the long-term plan into detailed, quantified form." },
+        { h: "Planning", t: "Budgeting makes managers **think ahead**: about demand, problems and how to **allocate** scarce resources, before the year starts. The annual budget puts the next year of the long-term plan into detailed, quantified form." },
         { h: "Coordination", t: "Each department's plan must fit the others: production must match sales, purchases must match production, and cash must cover all of it. Budgeting brings these **mismatches to light** early." },
         { h: "Communication", t: "The approved budget tells each manager what is expected of them and what resources they have. It passes the organisation's **targets down** and managers' knowledge **up**." },
         { h: "Authorisation", t: "An approved budget gives a manager **authority to spend** up to the amounts in it, so routine decisions need not go back to senior management each time." },
-        { h: "Motivation and evaluation", t: "A target that managers accept as **reachable** can spur them on. Comparing results with the budget is also one basis for **judging** a manager's performance." },
+        { h: "Motivation and evaluation", t: "A target that managers accept as **reachable** can spur them on. Results compared with the budget also help **judge** managers, but only on the costs and revenues they can **control**." },
         { h: "Control", t: "During the year **actual results are compared with the budget**. Differences (variances) are investigated and acted on, so the organisation stays on course or the plan is revised." },
         { h: "Purposes can clash", t: "A stretching target that motivates may be a poor basis for **planning**; a budget used to judge managers may tempt them to build in **slack** (costs set too high, sales too low)." }
       ],
@@ -136,7 +136,7 @@
         4: "Recording transactions is the job of the accounting system, not the budget."
       },
       why: "Budgets help coordinate departments (production with sales, purchases with production) and communicate to each manager what is expected and what resources are available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -149,7 +149,7 @@
         3: "Communication is telling managers what is expected of them."
       },
       why: "Control means measuring actual performance against the plan, finding the differences and taking action to correct them or to revise the plan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-03", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -163,7 +163,7 @@
       cols: ["Coordination", "Authorisation", "Control", "Motivation"],
       answer: [0, 1, 2, 3],
       why: "Matching production to sales is coordination. Spending within an approved limit is authorisation. Acting on a reported overspend is control. A reachable, accepted target spurs effort: motivation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -181,7 +181,7 @@
         2: "Responding to differences is the last step, after results are compared."
       },
       why: "The cycle runs: set objectives, identify strategies, evaluate and choose one, implement it through short-term plans (budgets), measure and compare results, then respond to differences.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-05", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -195,20 +195,20 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Control compares actual with plan, and differences may show the plan was unrealistic, so it is revised. The cycle continues after approval, and objectives come before strategies, which are ways of meeting them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 2,
       stem: "Halima, the transport manager at Quarrybank Ltd, sees from the latest forecast that fuel costs for the rest of the year will exceed the budget. She renegotiates the fuel contract now, before the overspend happens. What kind of control is this?",
-      options: ["Feedback control", "Feedforward control", "Negative feedback", "Open-loop control"],
+      options: ["Feedback control", "Feedforward control", "Negative feedback", "Positive feedback"],
       answer: 1,
       wrong: {
         0: "Feedback control compares actual results already achieved with the plan.",
         2: "Negative feedback is action taken after actual results have strayed from plan.",
-        3: "Open-loop control has no comparison at all, while Halima compares a forecast with the budget."
+        3: "Positive feedback reinforces a difference already seen in actual results; Halima acts on a forecast."
       },
       why: "Feedforward control compares forecast results with the plan and acts in advance, so the difference never arises. Halima uses a forecast, not actual results.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d1a-07", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -221,7 +221,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2],
       why: "Strategic planning sets the long-term direction. Tactical planning, by middle managers, organises resources for the medium term. Operational planning covers specific short-term tasks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -239,7 +239,7 @@
         3: "A mission statement is not quantified and covers no set period."
       },
       why: "A budget is a plan, expressed in money and quantities, for a set future period such as a year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -252,7 +252,7 @@
         3: "Statement 1 is right: accepted, achievable targets can motivate."
       },
       why: "Targets that managers accept as reachable motivate. Responsibility accounting holds managers answerable only for what they can control, so statement 2 is wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -270,7 +270,7 @@
         3: "A basis for control is a central purpose of budgeting."
       },
       why: "Budgets plan, authorise, allocate and give a basis for control. Recording actual transactions belongs to bookkeeping and financial accounting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-11", o: "d1a", type: "mr", marks: 2, diff: 3,
@@ -289,7 +289,7 @@
         4: "One budget serves several purposes at once; that is why they can clash."
       },
       why: "A stretching motivational target is unlikely to be met, so plans built on it (cash, staffing) may be wrong. Managers judged against a budget may pad it to make it easier to beat.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-12", o: "d1a", type: "num", marks: 2, diff: 1,
@@ -301,7 +301,7 @@
         "Size of the difference = 20%."
       ],
       why: "Control compares actual with budget. The difference is measured against the budget, the planned figure, not against the actual.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -314,7 +314,7 @@
         3: "This divides by the actual cost and gets the direction wrong: spending less than budget is favourable."
       },
       why: "The difference is $50,000 - $46,000 = $4,000. A cost below budget raises profit, so it is favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-14", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
         2: "Motivation concerns targets spurring effort, not fitting plans together."
       },
       why: "Coordination makes each department's plan fit the others. Drafting the sales and production budgets together shows that planned sales exceed what can be made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-15", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
         3: "A budget that ignores the long-term plan would not move the organisation towards its objectives."
       },
       why: "In the planning and control cycle, the chosen strategy is put into action through short-term plans: the annual budget turns the coming year of the long-term plan into detailed figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-01", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -363,7 +363,7 @@
         3: "The committee recommends the master budget; final approval is usually given by the board."
       },
       why: "The budget committee, made up of senior managers from each function, coordinates the process, sets the timetable and reviews draft budgets so that they fit together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-02", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -377,7 +377,7 @@
       cols: ["Board of directors", "Budget committee", "Budget officer", "Budget holder"],
       answer: [0, 1, 2, 3],
       why: "The board approves the master budget. The committee reviews and coordinates drafts. The budget officer administers the process as the committee's secretary. Each budget holder drafts their own budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-03", o: "d1b", type: "mr", marks: 2, diff: 1,
@@ -394,7 +394,7 @@
         2: "Market information is an input to forecasts, not part of the instructions."
       },
       why: "A budget manual holds the instructions for preparing budgets: aims, timetable, responsibilities, forms, account codes and procedures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-04", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -407,7 +407,7 @@
         2: "Purchases depend on materials usage, which depends on production."
       },
       why: "The budget for the principal budget factor comes first. When demand is the limit, that is the sales budget, and the other budgets are built from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
         3: "Cash is plentiful, so it does not limit activity."
       },
       why: "The principal budget factor is whatever limits activity. Here output is held back only by the scarce microchip, so the budget starts from how many chips can be bought.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-06", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       cols: ["First", "Second", "Third", "Fourth"],
       answer: [2, 0, 3, 1],
       why: "First find what limits activity (here demand), then prepare its budget (sales), then the functional budgets built from it, and finally combine them for the board to approve as the master budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -452,7 +452,7 @@
         3: "Budgets usually cover a year; forecasts can cover any period."
       },
       why: "A forecast is a prediction of what is likely to happen. Management uses it to decide the budget, which is the plan of what the organisation aims to achieve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-08", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
         4: "The materials budget is built from the sales budget, not the other way round."
       },
       why: "Sales forecasts come from techniques such as time series (trend and seasonal variation) and regression (linking sales to a driver such as advertising), as well as market research.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-09", o: "d1b", type: "num", marks: 2, diff: 1,
@@ -482,7 +482,7 @@
         "Budgeted sales revenue = 12,000 x $250 = $3,000,000."
       ],
       why: "The forecast of market size and share gives the expected volume; the sales budget multiplies that volume by the planned selling price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-10", o: "d1b", type: "num", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
         "Budgeted revenue = 25,440 x $14 = $356,160."
       ],
       why: "The sales budget applies the forecast change in volume to last year's units and then uses the price planned for the budget year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-11", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -507,7 +507,7 @@
         3: "This nets the two changes to +5% instead of applying each to its own figure."
       },
       why: "Budgeted units = 40,000 x 0.95 = 38,000. Budgeted price = $20 x 1.10 = $22. Revenue = 38,000 x $22 = $836,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-12", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -521,7 +521,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "A year split into months is usual, and functional budgets feed the master budget. The cash budget depends on the others, so it comes late, and the manual holds instructions, not figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-13", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -534,7 +534,7 @@
         3: "Slack is a margin built into a budget to make it easier to meet."
       },
       why: "The principal budget factor (key or limiting factor) restricts activity, so its budget is prepared first and the others follow from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
         3: "Both describe normal stages of the budget process."
       },
       why: "Budgeting includes negotiation and revision of drafts until they fit, then approval, then review during the year as actual results come in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-15", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -565,7 +565,7 @@
         3: "The cash budget is part of the master budget."
       },
       why: "The master budget summarises the functional budgets as a budgeted statement of profit or loss, a budgeted statement of financial position and a cash budget. Last year's results are actuals, not a budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-16", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
         2: "This uses the average of past years (23,000 units) instead of the trend."
       },
       why: "Sales rise by 2,000 units a year, so the 2026 forecast is 26,000 + 2,000 = 28,000 units. Revenue = 28,000 x $15 = $420,000.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -595,7 +595,7 @@
           cols: ["Coordination", "Communication", "Authorisation", "Control"],
           answer: [0, 1, 2, 3],
           why: "Fitting production to sales is coordination. Telling managers their targets is communication. A spending limit gives authority to spend: authorisation. Comparing actual with budget and acting is control.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-2", type: "match", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
           cols: ["Board of directors", "Budget committee", "Budget officer", "Budget holder"],
           answer: [2, 3, 1, 0],
           why: "Hamid administers the process as budget officer. Each manager drafts their own budget as budget holder. The committee reviews and coordinates the drafts, and the board gives final approval.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-3", type: "mc", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
             3: "This starts from materials, but materials are not the limiting factor."
           },
           why: "Demand limits activity, so the sales budget comes first. Production is set to meet sales, materials usage follows from production, and purchases follow from usage.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-4", type: "num", marks: 2, diff: 1,
@@ -633,7 +633,7 @@
             "Budgeted revenue = 720 x $8,500 = $6,120,000."
           ],
           why: "The forecast market size and share give the expected volume, and the sales budget multiplies it by the planned price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-5", type: "mc", marks: 2, diff: 2,
@@ -646,10 +646,10 @@
             3: "This divides by the actual revenue and gets the direction wrong."
           },
           why: "Quarterly budget = $6,120,000 ÷ 4 = $1,530,000. Actual $1,450,000 is $80,000 below it; lower revenue than planned is adverse.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d1-02", area: "d", o: ["d1a", "d1b"],
@@ -663,7 +663,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "A budget manual gives instructions: timetable, responsibilities, forms and codes. Actual results come later, and the master budget is the summary budget the process produces, not the instructions for it.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-2", type: "mr", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
             4: "A meeting timetable says nothing about likely demand."
           },
           why: "Forecasts of demand draw on market research and on past data analysed with techniques such as time series.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-3", type: "num", marks: 2, diff: 2,
@@ -688,7 +688,7 @@
             "Budgeted revenue = 5,040 x $420 = $2,116,800."
           ],
           why: "The budget is set 5% above the forecast volume, then multiplied by the fee for every month of the budget period.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-4", type: "mc", marks: 2, diff: 3,
@@ -706,7 +706,7 @@
             3: "Control still needs actual results compared with the budget."
           },
           why: "A stretching target can motivate if managers accept it, but planning and motivation can clash: cash and staffing plans built on revenue above the forecast may prove too optimistic.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-5", type: "match", marks: 2, diff: 2,
@@ -715,10 +715,10 @@
           cols: ["Feedback control", "Feedforward control"],
           answer: [0, 1],
           why: "Acting on a comparison of actual results with the budget is feedback control. Acting now on a forecast that results will miss the budget is feedforward control.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
