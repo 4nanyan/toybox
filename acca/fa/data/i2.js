@@ -606,7 +606,7 @@
       answer: [0, 3],
       wrong: { 1: "ROCE uses profit before interest, and interest alone does not change capital employed.", 2: "A price cut with unchanged costs would lower the margin, which did not change.", 4: "More revenue from the same assets raises asset turnover and so ROCE." },
       why: "With the margin unchanged, ROCE falls only if asset turnover falls: capital employed grew without more revenue, as with an idle new asset financed by new long-term debt or a revaluation that raises equity.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "i2c-10", o: "i2c", type: "mc", marks: 2, diff: 2,
