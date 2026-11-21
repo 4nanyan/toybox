@@ -60,9 +60,9 @@
       icon: "coins",
       points: [
         { h: "Count the months", t: "Find the period a bill or receipt covers, then split it by months: the part **inside** the year is this year's expense or income, the part **outside** is the year-end adjustment." },
-        { h: "Accrual", t: "Accrual = the cost of the months **already used** but not yet billed or paid. A quarterly bill for November to January received in February gives an accrual of 2/3 of it at 31 December." },
-        { h: "Prepayment", t: "Prepayment = the part of a payment covering months **after** the year end. $18,000 of rent paid on 1 October for a year gives a prepayment of 9/12 x $18,000 = $13,500 at 31 December." },
-        { h: "Interest and rent receivable", t: "Accrued income = the months earned and not received: interest on $60,000 at 5% a year, paid each 31 March, gives $60,000 x 5% x 9/12 = $2,250 at 31 December." },
+        { h: "Accrual", t: "Accrual = the cost of the months **already used** but not yet billed or paid. A quarterly bill for December to February received in March gives an accrual of 1/3 of it at 31 December." },
+        { h: "Prepayment", t: "Prepayment = the part of a payment covering months **after** the year end. $12,000 of rent paid on 1 March for a year gives a prepayment of 2/12 x $12,000 = $2,000 at 31 December." },
+        { h: "Interest and rent receivable", t: "Accrued income = the months earned and not received: interest on $40,000 at 6% a year, paid each 30 June, gives $40,000 x 6% x 6/12 = $1,200 at 31 December." },
         { h: "Expense for the year", t: "Charge = cash paid + **closing accrual** - **opening accrual** + **opening prepayment** - **closing prepayment**." },
         { h: "Income for the year", t: "Income = cash received + **closing accrued income** - **opening accrued income** + **opening deferred income** - **closing deferred income**." },
         { h: "Price changes", t: "If a rate changes during the year, split the year at the change and price each part at its own rate." }
@@ -85,15 +85,15 @@
         { t: "Opening balance", d: "An accrual, prepayment or deferral brought forward from the end of the previous year." }
       ],
       example: {
-        scenario: "Alloway Print's year ends 31 December 20X5. It pays rent once a year in advance on 1 April: $9,600 on 1 April 20X4 and $10,800 on 1 April 20X5.",
+        scenario: "Alloway Print's year ends 31 December 20X5. It pays rent once a year in advance on 1 July: $8,400 on 1 July 20X4 and $9,600 on 1 July 20X5.",
         steps: [
-          "January to March 20X5 is covered by the 20X4 payment: 3/12 x $9,600 = $2,400 (the opening prepayment).",
-          "April to December 20X5 is covered by the 20X5 payment: 9/12 x $10,800 = $8,100.",
-          "Rent expense for 20X5 = $2,400 + $8,100 = $10,500.",
-          "Closing prepayment: January to March 20X6 = 3/12 x $10,800 = $2,700.",
-          "Check: cash paid $10,800 + opening prepayment $2,400 - closing prepayment $2,700 = $10,500."
+          "January to June 20X5 is covered by the 20X4 payment: 6/12 x $8,400 = $4,200 (the opening prepayment).",
+          "July to December 20X5 is covered by the 20X5 payment: 6/12 x $9,600 = $4,800.",
+          "Rent expense for 20X5 = $4,200 + $4,800 = $9,000.",
+          "Closing prepayment: January to June 20X6 = 6/12 x $9,600 = $4,800.",
+          "Check: cash paid $9,600 + opening prepayment $4,200 - closing prepayment $4,800 = $9,000."
         ],
-        answer: "The rent expense for 20X5 is $10,500, with a prepayment of $2,700 at 31 December 20X5."
+        answer: "The rent expense for 20X5 is $9,000, with a prepayment of $4,800 at 31 December 20X5."
       },
       traps: [
         { wrong: "The year's expense is what was paid.", right: "Add and deduct the opening and closing accruals and prepayments." },
@@ -138,15 +138,15 @@
         { t: "Transfer to profit or loss", d: "The year's expense or income moved from its ledger account to the profit or loss account." }
       ],
       example: {
-        scenario: "Insurance account of Brora Ltd, year ended 31 December 20X5: prepayment brought down at 1 January $600; paid on 1 April $3,600 for the year to 31 March 20X6.",
+        scenario: "Insurance account of Dalmore Ltd, year ended 31 December 20X5: prepayment brought down at 1 January $450; paid on 1 May $3,000 for the year to 30 April 20X6.",
         steps: [
-          "Debit side: Balance b/d $600 (the opening prepayment) and Bank $3,600.",
-          "Closing prepayment: January to March 20X6 = 3/12 x $3,600 = $900, entered as Balance c/d on the credit side.",
-          "Transfer to profit or loss = $600 + $3,600 - $900 = $3,300, also on the credit side.",
-          "Both sides now total $4,200.",
-          "On 1 January 20X6, the $900 is brought down on the debit side: an asset, the prepayment."
+          "Debit side: Balance b/d $450 (the opening prepayment) and Bank $3,000.",
+          "Closing prepayment: January to April 20X6 = 4/12 x $3,000 = $1,000, entered as Balance c/d on the credit side.",
+          "Transfer to profit or loss = $450 + $3,000 - $1,000 = $2,450, also on the credit side.",
+          "Both sides now total $3,450.",
+          "On 1 January 20X6, the $1,000 is brought down on the debit side: an asset, the prepayment."
         ],
-        answer: "Insurance expense for 20X5 is $3,300, and a $900 debit balance (prepayment) is carried into 20X6."
+        answer: "Insurance expense for 20X5 is $2,450, and a $1,000 debit balance (prepayment) is carried into 20X6."
       },
       traps: [
         { wrong: "An accrual is Dr Accruals, Cr Expense.", right: "That is its reversal; the year-end accrual is Dr Expense, Cr Accruals." },
@@ -191,16 +191,16 @@
         { t: "Draft profit", d: "Profit before the year-end adjustments and corrections are made." }
       ],
       example: {
-        scenario: "Glenrose Ltd's draft profit is $48,000 and its draft net assets $95,000. Left out: an accrual for wages of $1,500, a prepayment of rent of $900 and deferred subscription income of $600.",
+        scenario: "Glenrose Ltd's draft profit is $52,000 and its draft net assets $110,000. Left out: an accrual for wages of $2,200, a prepayment of rent of $700 and deferred subscription income of $500.",
         steps: [
-          "Accrual: profit and net assets down $1,500 (a liability).",
-          "Prepayment: profit and net assets up $900 (an asset).",
-          "Deferred income: profit and net assets down $600 (a liability).",
-          "Net effect: -$1,500 + $900 - $600 = -$1,200.",
-          "Corrected profit = $48,000 - $1,200 = $46,800.",
-          "Corrected net assets = $95,000 - $1,200 = $93,800."
+          "Accrual: profit and net assets down $2,200 (a liability).",
+          "Prepayment: profit and net assets up $700 (an asset).",
+          "Deferred income: profit and net assets down $500 (a liability).",
+          "Net effect: -$2,200 + $700 - $500 = -$2,000.",
+          "Corrected profit = $52,000 - $2,000 = $50,000.",
+          "Corrected net assets = $110,000 - $2,000 = $108,000."
         ],
-        answer: "Profit falls to $46,800 and net assets to $93,800: both by the same $1,200."
+        answer: "Profit falls to $50,000 and net assets to $108,000: both by the same $2,000."
       },
       traps: [
         { wrong: "An accrual reduces current assets.", right: "It increases current liabilities; the effect on net assets is the same." },
@@ -225,7 +225,7 @@
       cols: ["Accrued expense", "Prepaid expense", "Accrued income", "Deferred income"],
       answer: [1, 2, 0, 3],
       why: "Insurance paid early is a prepayment; interest earned and not received is accrued income; calls used and not billed are an accrued expense; cash received for work not yet done is deferred income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-02", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -234,7 +234,7 @@
       answer: 2,
       wrong: { 0: "Invoices may arrive in a later period; the date of the invoice does not decide the period.", 1: "A budget is a plan; it does not decide when a cost is recognised.", 3: "Authorising a cost does not mean it has been used up." },
       why: "The accruals concept recognises expenses when they are incurred, matching them with the income of the same period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-03", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -243,7 +243,7 @@
       answer: 1,
       wrong: { 0: "A prepayment is owed to the business (a service still to be received), so it is not a liability.", 2: "Prepayments cover the next few months, so they are current.", 3: "A prepayment does not reduce capital; it is an asset." },
       why: "A prepayment is a service paid for but not yet received: the business will benefit from it within the next year, so it is a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-04", o: "d7a", type: "match", marks: 2, diff: 1,
@@ -252,7 +252,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Deferred income and accruals are current liabilities. Accrued income is income earned but not yet received, and a prepayment reduces the year's expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-05", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -261,7 +261,7 @@
       answer: 0,
       wrong: { 1: "The cash basis puts the cost in the wrong year; the rent was incurred in October to December.", 2: "Nothing has been paid in advance; the rent is paid late, not early.", 3: "Deferred income is income received early; this is an expense paid late." },
       why: "The rent for October to December is incurred this year, so it is this year's expense; the unpaid amount is an accrual, a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-06", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
       answer: [0, 3],
       wrong: { 1: "Rent received in advance is deferred income: the business owes the tenant the use of the property.", 2: "Electricity used and unpaid is an accrual, a liability.", 4: "Unpaid wages are an accrual, a liability." },
       why: "A prepayment (insurance paid in advance) and accrued income (interest earned and not received) are amounts the business will benefit from: current assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-07", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: cash received in advance is deferred income until earned; statement 2 is true.", 2: "Statement 1 describes the cash basis, not the accruals basis.", 3: "Statement 2 is true: that is what accrued income means." },
       why: "Under the accruals basis income is recognised when earned, so cash received early is deferred (statement 1 false). Income earned and not yet received is accrued income (statement 2 true).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-08", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -288,7 +288,7 @@
       answer: 1,
       wrong: { 0: "Going concern assumes the business will carry on; it does not split costs between periods.", 2: "Consistency is about using the same methods each year.", 3: "The business entity concept separates the business from its owners." },
       why: "The accruals concept charges each period with the expenses it incurs, so the part of the premium for next year is carried forward as a prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-09", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -297,7 +297,7 @@
       answer: 2,
       wrong: { 0: "Rent received before the period it covers is deferred income.", 1: "Fees received for a service next year are deferred income.", 3: "Subscriptions for issues still to come are received in advance: deferred income." },
       why: "Commission earned but not yet received is accrued income, an asset. The others are cash received before the income is earned: deferred income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-10", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -306,7 +306,7 @@
       answer: 1,
       wrong: { 0: "Accruals are an accounting requirement, not something suppliers ask for.", 2: "An accrual involves no cash; the bank balance is unchanged.", 3: "Prudence does not allow expenses to be deliberately overstated." },
       why: "Under the accruals concept, the electricity used in the year is that year's expense, whether or not it has been billed or paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-11", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 3,
       wrong: { 0: "The work was done this year; the invoice date does not move the income.", 1: "The cash basis would wait for payment; the accruals basis does not.", 2: "Deferred income is cash received before the work; here the work came first." },
       why: "The income was earned in December, so it is this year's income; the amount not yet received or invoiced is accrued income, a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-12", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: [0, 2],
       wrong: { 1: "Rent paid before the period it covers is a prepayment.", 3: "Income received in the period it relates to needs no adjustment.", 4: "Insurance paid in advance is a prepayment." },
       why: "December's interest and the last week's wages are costs incurred in the year but paid after it: accrued expenses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-13", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
       answer: 1,
       wrong: { 0: "How payment is made does not decide the period under either basis.", 2: "That describes the cash basis.", 3: "The accruals basis records cash and credit transactions alike." },
       why: "The accruals basis recognises income and expenses in the period they are earned or incurred; the cash basis waits until cash moves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-14", o: "d7a", type: "match", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Unbilled electricity needs an accrual and April's rent a prepayment. March's wages and interest were paid or received in the period they relate to, so no adjustment is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-15", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -351,7 +351,7 @@
       answer: 1,
       wrong: { 0: "That describes accrued income.", 2: "The cash is an asset, but the deferred income is a liability: the service is still owed.", 3: "Income earned and not received is accrued income, an asset." },
       why: "Deferred income is cash received for goods or services still to be supplied: the business owes them, so it is a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d7b: calculating the adjustments
@@ -365,7 +365,7 @@
         "Prepayment = 9 x $1,500 = $13,500."
       ],
       why: "The part of the payment covering months after the year end is a prepayment, a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-02", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -374,11 +374,11 @@
       answer: 3,
       wrong: { 0: "$900 is one month, January 20X6, which falls after the year end.", 1: "$2,700 accrues the whole bill, including January 20X6.", 2: "The bill arriving after the year end does not matter; November and December were used in 20X5." },
       why: "The bill covers November, December and January. Two of the three months fall in 20X5: 2/3 x $2,700 = $1,800.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-03", o: "d7b", type: "num", marks: 2, diff: 2,
-      stem: "Selwyn Traders holds $60,000 on deposit at 5% a year. Interest is paid once a year, on 31 March. Its year ends 31 December 20X5. How much accrued income for interest should be recognised at 31 December 20X5? Give your answer to the nearest $.",
+      stem: "Selwyn Traders has held $60,000 on deposit at 5% a year since 1 April 20X5. Interest is paid once a year, on 31 March, for the year to that date. Its year ends 31 December 20X5. How much accrued income for interest should be recognised at 31 December 20X5? Give your answer to the nearest $.",
       answer: { value: 2250, dp: 0, unit: "$" },
       steps: [
         "Annual interest = $60,000 x 5% = $3,000.",
@@ -386,7 +386,7 @@
         "Accrued income = $3,000 x 9/12 = $2,250."
       ],
       why: "Interest earned in the year but not yet received is accrued income, a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-04", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
         "Deferred income = 8 x $3,000 = $24,000."
       ],
       why: "Fees received for months after the year end are not yet earned: deferred income, a current liability. Only 4 months ($12,000) is income for 20X5.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-05", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       answer: 0,
       wrong: { 1: "$8,700 swaps the prepayments: it deducts the opening one and adds the closing one.", 2: "$11,100 adds both prepayments.", 3: "$5,700 deducts both prepayments." },
       why: "Expense = opening prepayment + paid - closing prepayment = $1,200 + $8,400 - $1,500 = $8,100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-06", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
         "Expense = $64,000 - $2,300 + $2,900 = $64,600."
       ],
       why: "Expense = cash paid - opening accrual + closing accrual, so only wages earned in this year are charged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-07", o: "d7b", type: "num", marks: 2, diff: 3,
@@ -434,7 +434,7 @@
         "Income = $25,000 + $2,000 + $1,500 = $28,500."
       ],
       why: "Income = cash received + opening deferred income + closing accrued income (no opening accrued income or closing deferred income here).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-08", o: "d7b", type: "mc", marks: 2, diff: 3,
@@ -443,7 +443,7 @@
       answer: 3,
       wrong: { 0: "$10,800 is the cash paid in 20X5, ignoring the opening and closing prepayments.", 1: "$9,900 swaps the months: 9 months at the old rate and 3 at the new.", 2: "$13,200 adds the opening prepayment but forgets to deduct the closing one." },
       why: "January to March at the old rate: 3/12 x $9,600 = $2,400. April to December at the new rate: 9/12 x $10,800 = $8,100. Total $10,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-09", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -455,7 +455,7 @@
         "Prepayment = 4 x $450 = $1,800."
       ],
       why: "The part of the premium covering months after the year end is carried forward as a prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-10", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       answer: 2,
       wrong: { 0: "More was paid than the year's cost, so the balance is an asset, not a liability.", 1: "$39,000 is the whole payment; only the part above the year's cost is prepaid.", 3: "Under the accruals basis only 12 months of rent is the year's expense." },
       why: "The year's rent is 12 x $3,000 = $36,000. $39,000 was paid, so $3,000 relates to next year: a prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-11", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
         "Income = $48,000 + $6,000 - $7,500 = $46,500."
       ],
       why: "Income = cash received + opening deferred income - closing deferred income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-12", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
         "Accrual = $4,800 x 9/12 = $3,600."
       ],
       why: "Interest incurred in the year but not paid until after it is an accrued expense, a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-13", o: "d7b", type: "mc", marks: 2, diff: 3,
@@ -499,7 +499,7 @@
       answer: 1,
       wrong: { 0: "$6,700 adds the opening accrual instead of deducting it.", 2: "$5,700 adds the closing prepayment instead of deducting it.", 3: "$7,300 adds both instead of deducting both." },
       why: "Expense = paid - opening accrual - closing prepayment = $6,200 - $800 - $300 = $5,100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-14", o: "d7b", type: "num", marks: 2, diff: 3,
@@ -511,7 +511,7 @@
         "Cash paid = $14,400 - $3,000 + $3,300 = $14,700."
       ],
       why: "Working the expense formula backwards gives the cash paid: the closing prepayment was paid but not charged, and the opening one was charged but paid last year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-15", o: "d7b", type: "mc", marks: 2, diff: 3,
@@ -521,7 +521,7 @@
       answer: 3,
       wrong: { 0: "$11,700 adds the opening amount owed instead of deducting it.", 1: "$12,900 adds both amounts instead of deducting both.", 2: "$10,500 deducts the opening amount owed but leaves out the rent received in advance." },
       why: "Income = received - opening accrued income - closing deferred income = $11,400 - $900 - $600 = $9,900.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d7c: journals, reversals and ledger accounts
@@ -532,7 +532,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: this is the reversing entry made at the start of the next year.", 1: "Nothing has been paid yet, so the bank is not credited.", 3: "This records a prepayment, which reduces the expense." },
       why: "The expense rises (debit Electricity expense) and a current liability for the unpaid cost is recorded (credit Accruals).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-02", o: "d7c", type: "match", marks: 2, diff: 1,
@@ -541,7 +541,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [1, 0, 2],
       why: "Dr Prepayments $2,400 (a current asset), Cr Insurance expense $2,400 (reducing the year's expense). No cash moves at the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-03", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: income rises (credit) and an asset is recorded (debit).", 2: "This records deferred income, which reduces income received in advance.", 3: "No cash has been received yet, so the bank is not debited." },
       why: "Income earned is credited to income; the amount still to be received is a current asset, debited to accrued income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-04", o: "d7c", type: "match", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "Dr Rent income $5,000 takes out the part not yet earned; Cr Deferred income $5,000 records a current liability. The bank was debited when the cash came in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-05", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
       answer: 1,
       wrong: { 0: "This repeats the year-end accrual instead of reversing it.", 2: "The reversal moves no cash; the wages are paid separately.", 3: "There is no prepayment; the reversal clears the accrual." },
       why: "Reversing swaps the year-end entry: Dr Accruals clears the liability and Cr Wages expense puts a credit in the new year's expense account, so paying the wages later nets to nil for last year's share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-06", o: "d7c", type: "num", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
         "Transfer to profit or loss = $9,500 - $2,000 = $7,500."
       ],
       why: "The figure that balances the account is the year's expense: opening prepayment + cash paid - closing prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-07", o: "d7c", type: "mc", marks: 2, diff: 3,
@@ -591,7 +591,7 @@
       answer: 0,
       wrong: { 1: "The side is wrong: debits are short, so the c/d goes on the debit side and the b/d on the credit side.", 2: "$300 leaves out the opening accrual of $600.", 3: "$300 debit treats the opening accrual as a debit balance." },
       why: "Credits total $5,700 and debits $4,800, so $900 is carried down on the debit side and brought down as a credit balance: an accrual.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-08", o: "d7c", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Each reversal swaps the year-end entry on the first day of the new year: accruals credit the expense, prepayments debit it, deferred income credits income. Reversing before the statements are drawn up would undo the adjustments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-09", o: "d7c", type: "num", marks: 2, diff: 3,
@@ -618,7 +618,7 @@
         "Transfer to profit or loss = $9,300 - $1,150 = $8,150."
       ],
       why: "Income = received - opening accrued income - closing deferred income = $9,300 - $700 - $450 = $8,150.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-10", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       answer: 0,
       wrong: { 1: "This repeats the year-end deferral instead of reversing it.", 2: "The cash was received last year; the reversal moves no cash.", 3: "There is no accrued income; the reversal clears the liability." },
       why: "The reversal clears the liability (debit Deferred income) and puts the income into the new year, when it is earned (credit Subscription income).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-11", o: "d7c", type: "mr", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: [0, 2],
       wrong: { 1: "Crediting rent expense was part of the year-end entry, not its reversal.", 3: "Debiting prepayments was the year-end entry; the reversal clears it.", 4: "No cash moves when a prepayment is reversed." },
       why: "The year-end entry was Dr Prepayments, Cr Rent expense; the reversal is the opposite: Dr Rent expense, Cr Prepayments, putting the cost into the year it covers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-12", o: "d7c", type: "match", marks: 2, diff: 2,
@@ -645,7 +645,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 1, 1, 0],
       why: "The accrual is Dr Telephone expense, Cr Accruals; the prepayment is Dr Prepayments, Cr Insurance expense. Debits and credits both total $1,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-13", o: "d7c", type: "num", marks: 2, diff: 3,
@@ -657,7 +657,7 @@
         "Credit side: balance c/d $900, so the transfer = $4,200 - $900 = $3,300."
       ],
       why: "The account balances when the year's expense is the opening prepayment plus cash paid less the closing prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-14", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: 1,
       wrong: { 0: "This is the layout of an accrual, which is brought down as a credit balance (a liability).", 2: "A balance carried down on one side is always brought down on the opposite side.", 3: "The transfer is the year's expense; the prepayment is a separate balance carried forward." },
       why: "A prepayment reduces the expense, so it is carried down on the credit side and brought down on the debit side, opening the new year as an asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-15", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 2,
       wrong: { 0: "Paying an expense increases it: the payment is a debit.", 1: "Once the accrual is reversed, the payment is not split; the reversal's credit cancels last year's share.", 3: "The payment must be posted, or the bank and expense accounts would be wrong." },
       why: "The reversal credits the expense with last year's share; the whole bill is then debited when paid, leaving only the new year's share as an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d7d: effect on profit and net assets, and presentation
@@ -686,7 +686,7 @@
       answer: 1,
       wrong: { 0: "$48,600 reverses both effects: it adds the accrual and deducts the prepayment.", 2: "$45,600 deducts the prepayment as well as the accrual.", 3: "$50,400 adds the accrual as well as the prepayment." },
       why: "An accrual increases expenses and a prepayment reduces them: $48,000 - $1,500 + $900 = $47,400.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-02", o: "d7d", type: "match", marks: 2, diff: 1,
@@ -695,7 +695,7 @@
       cols: ["Profit increases", "Profit decreases"],
       answer: [1, 0, 0, 1],
       why: "Accruals add to expenses and deferred income takes from income, so both lower profit. Prepayments cut expenses and accrued income adds to income, so both raise it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-03", o: "d7d", type: "num", marks: 2, diff: 3,
@@ -709,7 +709,7 @@
         "Corrected profit = $72,300 + $2,100 - $3,600 - $1,200 = $69,600."
       ],
       why: "Accrued income adds to income; deferred income and accruals reduce profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-04", o: "d7d", type: "mc", marks: 2, diff: 1,
@@ -718,7 +718,7 @@
       answer: 2,
       wrong: { 0: "Deferred income is not something the business is owed; it owes a service.", 1: "It has not yet been earned, so it is not yet part of retained profit or capital.", 3: "Deferred income is an obligation, not an asset." },
       why: "Deferred income is cash received for a service still owed, usually within the next year: a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-05", o: "d7d", type: "match", marks: 2, diff: 1,
@@ -727,7 +727,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Prepayments and accrued income are current assets; accruals and deferred income are current liabilities, shown as liabilities, not netted against receivables.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-06", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       answer: 2,
       wrong: { 0: "The direction is wrong: leaving out an expense makes profit too high.", 1: "An accrual is a liability; leaving it out understates liabilities, not overstates assets.", 3: "The missing $2,000 is also an expense, so profit is affected." },
       why: "Without the accrual, expenses are $2,000 too low (profit too high) and the liability for the unpaid fees is missing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-07", o: "d7d", type: "mr", marks: 2, diff: 2,
@@ -745,7 +745,7 @@
       answer: [0, 3],
       wrong: { 1: "An accrual adds a liability, so net assets fall.", 2: "Rent received in advance is deferred income, a liability: net assets fall.", 4: "An accrual adds a liability, so net assets fall." },
       why: "A prepayment and accrued income each add a current asset (and raise profit), so net assets increase.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-08", o: "d7d", type: "num", marks: 2, diff: 2,
@@ -759,7 +759,7 @@
         "Corrected net assets = $125,000 - $3,400 + $1,800 - $2,500 = $120,900."
       ],
       why: "Each adjustment changes net assets by the same amount as it changes profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-09", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: an accrual increases current liabilities; statement 1 is true.", 2: "Statement 2 is false: current assets are not touched by an accrual.", 3: "Statement 1 is true: a prepayment adds an asset and cuts an expense by the same amount." },
       why: "A prepayment raises an asset and profit equally, so statement 1 is true. An accrual adds a current liability; current assets are unchanged, so statement 2 is false.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-10", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       answer: 0,
       wrong: { 1: "The direction is wrong: removing income lowers profit.", 2: "The cash stays in the bank; the correction adds a liability instead.", 3: "The $6,000 comes out of this year's income, so profit changes." },
       why: "The correction is Dr Rental income, Cr Deferred income: income and profit fall by $6,000, and a current liability of $6,000 appears.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-11", o: "d7d", type: "mc", marks: 2, diff: 3,
@@ -786,7 +786,7 @@
       answer: 2,
       wrong: { 0: "The directions are swapped: leaving out a year 1 expense makes year 1 profit too high.", 1: "Year 2 was charged with year 1's cost, so its profit is too low.", 3: "Year 1's expense was missing, so its profit is too high." },
       why: "Year 1's expenses were $1,000 too low (profit overstated); year 2 carried year 1's cost as well as its own (profit understated). The error reverses over the two years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-12", o: "d7d", type: "num", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
         "Total = $18,400 + $1,350 + $650 + $9,000 + $2,000 = $31,400."
       ],
       why: "Prepayments and accrued income are current assets; deferred income is a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-13", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
       answer: 3,
       wrong: { 0: "$17,900 includes the prepayments, which are a current asset.", 1: "$14,400 leaves out deferred income, which is a current liability.", 2: "$15,200 leaves out the accruals." },
       why: "Current liabilities = trade payables $12,500 + accruals $1,900 + deferred income $2,700 = $17,100. Prepayments are a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-14", o: "d7d", type: "mc", marks: 2, diff: 1,
@@ -817,7 +817,7 @@
       answer: 1,
       wrong: { 0: "An accrual adds to the rent expense, reducing profit.", 2: "Deferring fees takes them out of income, reducing profit.", 3: "An accrual adds to the interest expense, reducing profit." },
       why: "A prepayment takes part of the payment out of this year's expense, so it increases profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-15", o: "d7d", type: "mc", marks: 2, diff: 3,
@@ -826,7 +826,7 @@
       answer: 1,
       wrong: { 0: "$30,600 only removes the wrong entry and does not record the prepayment.", 2: "$28,800 moves profit the wrong way.", 3: "The entry was wrong, so profit does change." },
       why: "Reversing the wrong entry adds back $600, and recording the prepayment (Dr Prepayments, Cr Insurance expense) adds another $600: $30,000 + $1,200 = $31,200.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

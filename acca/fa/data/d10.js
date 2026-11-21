@@ -428,7 +428,7 @@
       answer: 1,
       wrong: { 0: "Irredeemable preference shares are never repaid, so there is no obligation to transfer cash: they are equity.", 2: "Ordinary shares carry the residual interest in the company: equity.", 3: "Share premium is a reserve within equity." },
       why: "Redeemable preference shares must be bought back on a set date, so the company has an obligation to pay cash: a liability, with their dividends treated as finance costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-02", o: "d10a", type: "match", marks: 2, diff: 1,
@@ -437,7 +437,7 @@
       cols: ["Equity", "Liability"],
       answer: [0, 1, 0, 1],
       why: "Shares that are never repaid (ordinary and irredeemable preference) are equity. Loan notes and redeemable preference shares carry an obligation to repay cash, so both are liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-03", o: "d10a", type: "mc", marks: 2, diff: 1,
@@ -451,7 +451,7 @@
       answer: 2,
       wrong: { 0: "Market value is not the limit: a shareholder's liability is fixed by what they paid or owe for the shares.", 1: "This is exactly what limited liability prevents: the company's debts are its own.", 3: "A shareholder is answerable only for their own shares, not for every share in issue." },
       why: "The company is a separate legal person, so its debts are its own. A shareholder risks only what they have paid, or still owe, for their own shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-04", o: "d10a", type: "mr", marks: 2, diff: 1,
@@ -466,7 +466,7 @@
       answer: [1, 3],
       wrong: { 0: "A fixed-rate dividend is the mark of a preference share.", 2: "Ordinary dividends are paid only if the directors decide to pay them.", 4: "Ordinary shares are never repaid on a set date: they are equity." },
       why: "Ordinary shareholders own the company: they vote and take whatever is left after every other claim, so they rank last. Their dividends depend on the directors' decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-05", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: directors decide whether to pay an ordinary dividend, even in a profitable year.", 2: "Only statement 1 is true; ordinary dividends are never compulsory.", 3: "Statement 1 is true: interest is a contractual obligation whatever the profit." },
       why: "Interest is owed under the loan contract whether or not there is a profit. Ordinary dividends are distributions the directors may choose not to make.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-06", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 0,
       wrong: { 1: "That is the treatment of ordinary and irredeemable preference dividends, which are paid on equity.", 2: "Other comprehensive income holds items such as revaluation gains, not costs of finance.", 3: "Share premium is never used to pay dividends." },
       why: "Redeemable preference shares are a liability, so the return on them is a cost of borrowing: a finance cost in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-07", o: "d10a", type: "match", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Nominal value is fixed when the shares are created and is what share capital records; market price changes daily and is not recorded in the ledger. Lenders often take security over assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-08", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
       answer: 2,
       wrong: { 0: "This treats the number of shares as dollars; each share is recorded at its $0.50 nominal value.", 1: "This is the market value of the shares, which is not recorded in the accounts.", 3: "This is market value less nominal value, which is not shown anywhere." },
       why: "Share capital is always shares in issue x nominal value: 1,000,000 x $0.50 = $500,000. Any amount received above nominal value is in share premium; market price is not recorded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-09", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
       answer: 1,
       wrong: { 0: "This describes loan notes: preference shares pay dividends, and irredeemable ones are never repaid.", 2: "This describes ordinary shareholders, who take the residual profit and vote.", 3: "Preference dividends rank before ordinary dividends, and irredeemable shares have no repayment date." },
       why: "Preference shares carry a fixed-rate dividend that ranks ahead of ordinary dividends, usually without votes. Being irredeemable, his shares will never be bought back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-10", o: "d10a", type: "mc", marks: 2, diff: 1,
@@ -535,7 +535,7 @@
       answer: 2,
       wrong: { 0: "Ordinary share capital is the core of equity.", 1: "Share premium is a reserve, part of equity.", 3: "Irredeemable preference shares are never repaid, so they are equity." },
       why: "Loan notes are borrowings the company must repay with interest: a liability. Shares that are never repaid and the reserves belong to equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-11", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
       answer: 3,
       wrong: { 0: "Only borrowings due more than 12 months after the year end are non-current; these fall due in eight months.", 1: "Loan notes are an obligation to repay cash, never equity.", 2: "An existing obligation is recognised in the statement of financial position, not only disclosed." },
       why: "The loan notes are repayable within 12 months of the year end, so they are a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-12", o: "d10a", type: "mr", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: [0, 2],
       wrong: { 1: "Loan notes are a liability; they do not increase equity.", 3: "Interest is a contractual obligation, payable whether there is a profit or a loss.", 4: "Loan notes are borrowings with a repayment date." },
       why: "Loan notes carry a fixed rate, so the cost is predictable, and lenders get no votes, so control is unchanged. The price is an obligation to pay interest and repay the capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-13", o: "d10a", type: "match", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
       cols: ["Statement of profit or loss", "Statement of changes in equity"],
       answer: [0, 1, 1, 0],
       why: "Returns on liabilities (the bank loan and redeemable preference shares) are finance costs in profit or loss. Returns on equity (ordinary and irredeemable preference shares) are distributions in the statement of changes in equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-14", o: "d10a", type: "mc", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
       answer: 3,
       wrong: { 0: "Being called shares does not decide the classification; the obligation to repay does.", 1: "Preference shares usually carry no votes, and votes do not decide the classification.", 2: "A fixed dividend rate does not make them equity; the obligation to redeem makes them a liability." },
       why: "Classification follows substance: a contractual obligation to deliver cash makes redeemable preference shares a liability, whatever they are called.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10a-15", o: "d10a", type: "num", marks: 2, diff: 1,
@@ -594,7 +594,7 @@
         "The $1.40 market price plays no part: it is not recorded in the accounts."
       ],
       why: "The share capital account holds nominal value only, so dividing it by the nominal value per share gives the number of shares in issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10b: reserves and other parts of equity
     {
@@ -604,7 +604,7 @@
       answer: 1,
       wrong: { 0: "Share premium is a capital reserve and cannot be distributed as a dividend.", 2: "A revaluation gain is unrealised while the asset is held, so it cannot fund dividends.", 3: "Share capital is the shareholders' permanent investment, not a source of dividends." },
       why: "Dividends are paid from accumulated realised profits, which are held in retained earnings (and other revenue reserves set aside from them).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-02", o: "d10b", type: "match", marks: 2, diff: 1,
@@ -613,7 +613,7 @@
       cols: ["Issuing shares above nominal value", "Revaluing assets upward", "Keeping profits not paid out", "Transfer from retained earnings"],
       answer: [1, 3, 0, 2],
       why: "Revaluation gains build the revaluation surplus; directors set profits aside in a general reserve; the excess over nominal value on issue is share premium; undistributed profits stay in retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-03", o: "d10b", type: "num", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
         "The revaluation gain goes to the revaluation surplus, not retained earnings."
       ],
       why: "Retained earnings grow by profit and fall by dividends and transfers to other reserves. Revaluation gains are other comprehensive income held in the revaluation surplus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-04", o: "d10b", type: "mc", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
       answer: 2,
       wrong: { 0: "This adds the loan notes, which are a liability, not equity.", 1: "This leaves out the revaluation surplus, which is part of equity even though it cannot be distributed.", 3: "This is share capital only; equity includes all the reserves." },
       why: "Equity is share capital plus all reserves: $200,000 + $50,000 + $30,000 + $120,000 = $400,000. Loan notes are a liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-05", o: "d10b", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 0,
       wrong: { 1: "A revaluation gain is other comprehensive income, held in the revaluation surplus, not profit taken to retained earnings.", 2: "Debit and credit are swapped: the asset rises (debit) and so does the surplus (credit).", 3: "Only the increase of $150,000 is recorded; the land's $350,000 cost is already in the ledger." },
       why: "The land rises by $500,000 - $350,000 = $150,000 (Dr Land) and the gain is credited to the revaluation surplus through other comprehensive income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-06", o: "d10b", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: reserves are part of the owners' claim on all net assets, not cash.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: it is the accounting equation." },
       why: "Equity, share capital plus reserves, is the owners' interest in net assets. Reserves are not a fund of cash; the matching assets may be buildings, inventory or anything else.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-07", o: "d10b", type: "mc", marks: 2, diff: 1,
@@ -669,7 +669,7 @@
       answer: 2,
       wrong: { 0: "Nothing comes into the company; one reserve rises as another falls.", 1: "The amount stays within equity; it is not paid out.", 3: "This counts the credit to the general reserve twice and ignores the debit to retained earnings." },
       why: "Dr Retained earnings, Cr General reserve moves an amount between two parts of equity. Assets, liabilities and total equity are unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-08", o: "d10b", type: "match", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Share premium is a capital reserve: it can fund a bonus issue but not dividends. Revaluation gains go through other comprehensive income to a separate revaluation surplus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-09", o: "d10b", type: "mr", marks: 2, diff: 3,
@@ -698,7 +698,7 @@
       answer: [1, 3],
       wrong: { 0: "A revaluation gain goes to the revaluation surplus, not retained earnings.", 2: "The premium is credited to share premium.", 4: "A transfer to the general reserve reduces retained earnings." },
       why: "Profit is added to retained earnings. As a revalued asset is used up, the part of the surplus realised may be transferred to retained earnings (Dr Revaluation surplus, Cr Retained earnings).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-10", o: "d10b", type: "num", marks: 2, diff: 3,
@@ -710,7 +710,7 @@
         "Retained earnings = $560,000 - $220,000 - $60,000 = $280,000."
       ],
       why: "Equity always equals net assets, so the one unknown reserve is what remains after the known parts of equity are deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-11", o: "d10b", type: "mc", marks: 2, diff: 1,
@@ -724,7 +724,7 @@
       answer: 1,
       wrong: { 0: "An unrealised revaluation gain is not part of profit for the year.", 2: "Share premium arises only from issuing shares above nominal value.", 3: "The surplus is right, but the gain is reported outside profit, in other comprehensive income." },
       why: "Under IAS 16 an upward revaluation is recognised in other comprehensive income and accumulated in equity as a revaluation surplus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-12", o: "d10b", type: "mc", marks: 2, diff: 2,
@@ -738,7 +738,7 @@
       answer: 3,
       wrong: { 0: "No reserve is a cash balance; the profits kept may have been spent on assets.", 1: "Adding the revaluation surplus would make things worse: it cannot fund dividends.", 2: "Share premium is no more cash than any other reserve." },
       why: "Retained earnings show how much of the net assets was built from kept profits. Whether cash is available to pay a dividend is a separate question.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-13", o: "d10b", type: "mc", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       answer: 0,
       wrong: { 1: "The revaluation surplus is a reserve, part of equity.", 2: "Share premium is a reserve, part of equity.", 3: "A general reserve is profit set aside within equity." },
       why: "A dividend declared after the year end was not an obligation at the year end and does not change equity until it is declared; it is disclosed in a note.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-14", o: "d10b", type: "match", marks: 2, diff: 2,
@@ -756,7 +756,7 @@
       cols: ["Equity", "Non-current liabilities", "Current liabilities"],
       answer: [0, 1, 2, 0],
       why: "Share premium and the revaluation surplus are reserves in equity. Loan notes due after more than a year are non-current liabilities; interest owing is payable soon, a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10b-15", o: "d10b", type: "num", marks: 2, diff: 2,
@@ -769,7 +769,7 @@
         "Deduct the transfer to retained earnings: $75,000 - $4,000 = $71,000."
       ],
       why: "Revaluation gains are credited to the surplus; the transfer of excess depreciation moves part of it to retained earnings (Dr Revaluation surplus, Cr Retained earnings).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10c: changes in share capital and share premium
     {
@@ -784,7 +784,7 @@
       answer: 1,
       wrong: { 0: "Share capital takes nominal value only; the $0.80 a share above nominal is share premium.", 2: "Debit and credit are swapped: cash comes in (debit) and equity rises (credit).", 3: "This records only the nominal value; the company received $90,000." },
       why: "Cash received 50,000 x $1.80 = $90,000. Share capital 50,000 x $1 = $50,000; share premium 50,000 x $0.80 = $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-02", o: "d10c", type: "num", marks: 2, diff: 1,
@@ -796,7 +796,7 @@
         "Check: cash $330,000 = share capital $75,000 + share premium $255,000."
       ],
       why: "Share premium is the excess of the issue price over nominal value, for every share issued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-03", o: "d10c", type: "num", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
         "The other 120,000 x $1.50 = $180,000 received goes to share premium."
       ],
       why: "Share capital always holds shares in issue x nominal value; the issue price above nominal value is share premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-04", o: "d10c", type: "match", marks: 2, diff: 1,
@@ -817,7 +817,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 1, 2],
       why: "Cash in: Dr Bank $60,000. Nominal value: Cr Share capital $40,000. Excess: Cr Share premium $20,000. A share issue is not profit, so retained earnings are untouched.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-05", o: "d10c", type: "mc", marks: 2, diff: 3,
@@ -831,7 +831,7 @@
       answer: 3,
       wrong: { 0: "This assumes the shares were issued at nominal value, but a premium arose.", 1: "$0.60 is the premium per share; the price also includes the $0.20 nominal value.", 2: "This treats the $30,000 rise in share capital as the number of shares." },
       why: "Shares issued = $30,000 ÷ $0.20 = 150,000. Cash received = $30,000 + $90,000 = $120,000, so the price = $120,000 ÷ 150,000 = $0.80.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-06", o: "d10c", type: "mc", marks: 2, diff: 1,
@@ -845,7 +845,7 @@
       answer: 2,
       wrong: { 0: "Shares are equity, not a liability.", 1: "No liability is paid off; cash comes in.", 3: "Cash, an asset, rises by the amount received." },
       why: "Dr Bank raises assets; Cr Share capital and Cr Share premium raise equity, both by the cash received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-07", o: "d10c", type: "num", marks: 2, diff: 2,
@@ -856,7 +856,7 @@
         "Closing share premium = $75,000 + $80,000 = $155,000."
       ],
       why: "The share premium account grows by the excess over nominal value on each share issued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-08", o: "d10c", type: "mc", marks: 2, diff: 1,
@@ -870,7 +870,7 @@
       answer: 1,
       wrong: { 0: "There is no premium: the issue price equals nominal value.", 2: "No premium arises when shares are issued at exactly nominal value.", 3: "Debit and credit are swapped: cash comes in and share capital rises." },
       why: "Shares issued at nominal value create no premium: the whole $40,000 is credited to share capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-09", o: "d10c", type: "mc", marks: 2, diff: 1,
@@ -884,7 +884,7 @@
       answer: 3,
       wrong: { 0: "This is the wrong way round: the issue price affects share premium, not share capital.", 1: "Cash received includes the premium; share capital is set by the shares issued.", 2: "Market prices after the issue are never recorded in share capital." },
       why: "Share capital = shares issued x nominal value. However much the company charges, the excess is credited to share premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-10", o: "d10c", type: "num", marks: 2, diff: 3,
@@ -898,7 +898,7 @@
         "The rise in retained earnings comes from profit less dividends, not the share issue."
       ],
       why: "An issue for cash credits share capital (nominal) and share premium (excess); together they equal the cash received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-11", o: "d10c", type: "mr", marks: 2, diff: 1,
@@ -913,7 +913,7 @@
       answer: [1, 3],
       wrong: { 0: "Only the excess over nominal value goes to share premium; nominal value goes to share capital.", 2: "Share premium is a capital reserve and cannot fund dividends.", 4: "Share premium belongs to the owners: it is equity, not an obligation." },
       why: "Share premium records the amount paid above nominal value. It is a capital reserve in equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-12", o: "d10c", type: "mc", marks: 2, diff: 2,
@@ -927,7 +927,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: this would make share capital even larger.", 1: "The cash was recorded correctly; only the split within equity is wrong.", 3: "Share capital should keep the $140,000 nominal value; only the $70,000 excess moves." },
       why: "Share capital should be 140,000 x $1 = $140,000, but $210,000 was credited. The $70,000 excess is moved out of share capital into share premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-13", o: "d10c", type: "match", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The whole cash received is added to equity, split between share capital and share premium. Nominal value never changes, so share capital stays a count of shares x nominal value; nothing goes to retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-14", o: "d10c", type: "num", marks: 2, diff: 2,
@@ -953,7 +953,7 @@
         "The $0.70 issue price affects share premium, not the number of shares."
       ],
       why: "Shares in issue = share capital ÷ nominal value, plus any shares issued since.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10c-15", o: "d10c", type: "mc", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       answer: 2,
       wrong: { 0: "This is the rise in share capital only; the premium is equity too.", 1: "This is the premium only; share capital rises as well.", 3: "This would be true of a bonus issue; here new cash comes in." },
       why: "Equity rises by the whole cash received: 100,000 x $1.30 = $130,000 ($50,000 share capital and $80,000 share premium).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10d: bonus issues and rights issues explained
     {
@@ -972,7 +972,7 @@
       cols: ["Bonus issue", "Rights issue", "Both"],
       answer: [1, 2, 0, 2],
       why: "Both issues give new shares to existing holders pro rata and increase the shares in issue. Only a rights issue brings in cash; a bonus issue is paid up from reserves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-02", o: "d10d", type: "mc", marks: 2, diff: 1,
@@ -981,7 +981,7 @@
       answer: 1,
       wrong: { 0: "Share capital rises by this amount, but reserves fall by the same amount.", 2: "Nothing leaves the company; amounts move within equity.", 3: "No cash is received, so market value is irrelevant to the entries." },
       why: "Dr Reserve, Cr Share capital moves an amount between two parts of equity. No cash is received, so total equity and net assets are unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-03", o: "d10d", type: "mr", marks: 2, diff: 2,
@@ -996,7 +996,7 @@
       answer: [1, 4],
       wrong: { 0: "Rights are usually priced at a discount, so they raise less per share than a full-price issue.", 2: "Shareholders who take up their rights pay the rights price.", 3: "A share issue credits share capital and share premium, never retained earnings." },
       why: "Offering shares to existing holders avoids the cost of a public offer, and holders who take up keep their percentage, so control does not pass to newcomers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-04", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1005,7 +1005,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: bonus shares are free, so no cash is received.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: the same company is divided into more shares." },
       why: "A bonus issue is paid up from reserves and raises nothing. The company's value is spread over more shares, so the price per share usually falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-05", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1019,7 +1019,7 @@
       answer: 2,
       wrong: { 0: "This is taking up her rights: 2,000 ÷ 4 = 500 shares at $1.50.", 1: "Rights can be sold to another investor, who then buys the shares.", 3: "She may simply do nothing and let the rights lapse." },
       why: "Free shares come only from a bonus issue. In a rights issue she must pay the rights price to receive the new shares; otherwise she sells or ignores her rights.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-06", o: "d10d", type: "mc", marks: 2, diff: 1,
@@ -1028,7 +1028,7 @@
       answer: 1,
       wrong: { 0: "A rights issue sells shares for cash; a bonus issue gives them free.", 2: "Preference shares are a class of share, not a kind of issue.", 3: "An issue on the open market sells shares to new investors for cash." },
       why: "A bonus issue turns reserves into share capital, so it is also called a capitalisation (or scrip) issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-07", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1042,7 +1042,7 @@
       answer: 3,
       wrong: { 0: "A bonus issue raises no cash.", 1: "No liability is affected; only equity accounts change.", 2: "Total equity is unchanged: reserves fall as share capital rises." },
       why: "More shares for the same company bring the price per share down, which can make the shares more marketable. A bonus issue raises nothing and leaves equity unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-08", o: "d10d", type: "match", marks: 2, diff: 2,
@@ -1056,7 +1056,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Rights are priced at a discount so they are taken up, and the cash raised increases equity. Bonus shares are free; using retained earnings for them turns distributable profit into share capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-09", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1070,7 +1070,7 @@
       answer: 0,
       wrong: { 1: "Retained earnings may be used, but not 'always': using them reduces distributable profit, so share premium is usually used first.", 2: "No cash moves in a bonus issue.", 3: "Loan notes are a liability; a bonus issue moves amounts within equity only." },
       why: "Share premium cannot be distributed, so using it for bonus shares keeps retained earnings available for dividends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-10", o: "d10d", type: "mr", marks: 2, diff: 3,
@@ -1085,7 +1085,7 @@
       answer: [0, 4],
       wrong: { 1: "A rights issue brings cash in.", 2: "Cash pays up the new shares; no reserve is used.", 3: "Shares go to existing holders, so control normally stays with them." },
       why: "The discount needed for success means less cash per share, and holders who cannot or will not pay are diluted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-11", o: "d10d", type: "mc", marks: 2, diff: 1,
@@ -1099,7 +1099,7 @@
       answer: 3,
       wrong: { 0: "This describes a bonus issue, which raises no cash.", 1: "No liability is repaid by the issue itself.", 2: "Shares are equity, not a liability." },
       why: "Shareholders pay for the new shares: Dr Bank, Cr Share capital and Share premium. Assets and equity rise by the cash received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-12", o: "d10d", type: "match", marks: 2, diff: 2,
@@ -1108,7 +1108,7 @@
       cols: ["Increase", "No change", "Decrease"],
       answer: [1, 0, 1, 0],
       why: "Bonus issues only move amounts from a reserve to share capital. Issues for cash, whether by rights or at full market price, increase equity by the cash received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-13", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1122,7 +1122,7 @@
       answer: 1,
       wrong: { 0: "A bonus issue raises no cash.", 2: "An outside investor would take a share of the company, diluting present holders.", 3: "A capitalisation is a bonus issue: no cash is raised." },
       why: "A rights issue raises cash from existing shareholders in proportion to their holdings, so each can keep the same percentage by taking up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-14", o: "d10d", type: "mc", marks: 2, diff: 1,
@@ -1136,7 +1136,7 @@
       answer: 0,
       wrong: { 1: "The company pays nothing to shareholders in a rights issue.", 2: "A rights issue does not offer free shares as an alternative.", 3: "No such exchange is part of a rights issue." },
       why: "Rights have a value because the new shares are offered below market price, so a holder can sell them rather than let them lapse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10d-15", o: "d10d", type: "mc", marks: 2, diff: 2,
@@ -1145,7 +1145,7 @@
       answer: 2,
       wrong: { 0: "Every holder's shares double, so no one is diluted.", 1: "His shares double, but so does every other holder's.", 3: "The issue is in proportion to holdings, whatever the price." },
       why: "Bonus shares go to every shareholder in proportion to their holding, so each one's percentage of the company is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10e: bonus and rights issue calculations
     {
@@ -1158,7 +1158,7 @@
         "Share capital after the issue = $300,000 + $75,000 = $375,000."
       ],
       why: "A bonus issue credits share capital with the nominal value of the new shares, taken from reserves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-02", o: "d10e", type: "mc", marks: 2, diff: 2,
@@ -1167,7 +1167,7 @@
       answer: 0,
       wrong: { 1: "This is the whole cash received; $50,000 of it is nominal value, credited to share capital.", 2: "This is the nominal value of the new shares, credited to share capital.", 3: "This treats the nominal value as $1 instead of $0.25." },
       why: "New shares = 1,000,000 ÷ 5 = 200,000. Premium = 200,000 x ($1.20 - $0.25) = $190,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-03", o: "d10e", type: "num", marks: 2, diff: 2,
@@ -1180,7 +1180,7 @@
         "Share premium after = $90,000 - $80,000 = $10,000."
       ],
       why: "A bonus issue debits the reserve used with the nominal value of the new shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-04", o: "d10e", type: "mc", marks: 2, diff: 1,
@@ -1194,7 +1194,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: share capital rises and the reserve falls.", 1: "No cash is received in a bonus issue.", 2: "This moves profits into share premium; no shares are issued." },
       why: "New shares = 1,200,000 ÷ 3 = 400,000, nominal value $400,000. The reserve used is debited and share capital credited.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-05", o: "d10e", type: "num", marks: 2, diff: 2,
@@ -1206,7 +1206,7 @@
         "Cash raised = 250,000 x $0.90 = $225,000."
       ],
       why: "Cash raised is the number of new shares x the rights price; share capital takes $125,000 of it and share premium $100,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-06", o: "d10e", type: "num", marks: 2, diff: 3,
@@ -1220,7 +1220,7 @@
         "Share premium at the end = $50,000 + $120,000 = $170,000."
       ],
       why: "Issues are worked in date order: the rights issue is based on the shares in issue after the bonus issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-07", o: "d10e", type: "mc", marks: 2, diff: 3,
@@ -1229,7 +1229,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the bonus issue.", 1: "This bases the bonus issue on the 600,000 shares before the rights issue.", 3: "This credits all the rights cash to share capital instead of nominal value only." },
       why: "Rights: 300,000 shares, share capital $900,000. Bonus: 900,000 ÷ 3 = 300,000 shares, share capital $1,200,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-08", o: "d10e", type: "match", marks: 2, diff: 2,
@@ -1238,7 +1238,7 @@
       cols: ["$50,000", "$100,000", "$150,000"],
       answer: [2, 0, 1],
       why: "New shares = 2,000,000 ÷ 4 = 500,000. Cash 500,000 x $0.30 = $150,000; share capital 500,000 x $0.10 = $50,000; share premium 500,000 x $0.20 = $100,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-09", o: "d10e", type: "num", marks: 2, diff: 3,
@@ -1250,7 +1250,7 @@
         "Total equity = $1,800,000 + $1,440,000 = $3,240,000."
       ],
       why: "A bonus issue leaves total equity unchanged; a rights issue increases it by the cash received, worked on the shares in issue after the bonus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-10", o: "d10e", type: "mc", marks: 2, diff: 2,
@@ -1259,7 +1259,7 @@
       answer: 1,
       wrong: { 0: "This is share capital in $ after the issue ($250,000 + $100,000), not the number of shares.", 2: "This applies 1 for 4 instead of 2 for 5.", 3: "This reads 2 for 5 as five new shares for every two held." },
       why: "Shares = $250,000 ÷ $0.25 = 1,000,000. New shares = 1,000,000 x 2/5 = 400,000. Total = 1,400,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-11", o: "d10e", type: "num", marks: 2, diff: 3,
@@ -1271,7 +1271,7 @@
         "Retained earnings after = $260,000 - $20,000 = $240,000."
       ],
       why: "When the share premium is too small, it is used in full and the balance of the bonus is taken from retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-12", o: "d10e", type: "mc", marks: 2, diff: 2,
@@ -1280,7 +1280,7 @@
       answer: 0,
       wrong: { 1: "This adds the whole $210,000 cash to share premium; $75,000 of it is nominal value.", 2: "This is the premium on the issue alone; the opening $40,000 must be added.", 3: "This treats the nominal value as $1 instead of $0.50." },
       why: "New shares = 900,000 ÷ 6 = 150,000. Premium = 150,000 x ($1.40 - $0.50) = $135,000. Share premium = $40,000 + $135,000 = $175,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-13", o: "d10e", type: "mr", marks: 2, diff: 2,
@@ -1295,7 +1295,7 @@
       answer: [1, 3],
       wrong: { 0: "Bonus shares are free: no cash is received.", 2: "Reserves fall (or stay the same if another reserve is used); they never rise.", 4: "Every holder gets new shares pro rata, so percentages are unchanged." },
       why: "One new share for every four held raises the shares in issue, and so share capital, by a quarter, paid for by an equal fall in reserves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-14", o: "d10e", type: "num", marks: 2, diff: 2,
@@ -1308,7 +1308,7 @@
         "Balance = $118,000 - $60,000 = $58,000 (a credit balance, as reserves normally are)."
       ],
       why: "The rights issue premium is credited to share premium; the bonus issue debits it. The excess of credits is the balance carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10e-15", o: "d10e", type: "mc", marks: 2, diff: 3,
@@ -1322,7 +1322,7 @@
       answer: 0,
       wrong: { 1: "Share capital correctly rises by 200,000 x $1 = $200,000.", 2: "Share premium should have fallen by $200,000, so equity is overstated too.", 3: "A balanced entry can still be wrong: the debit went to the wrong account." },
       why: "The correct entry is Dr Share premium $200,000, Cr Share capital $200,000. Debiting bank instead leaves cash $200,000 too high and share premium not reduced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10f: dividends
     {
@@ -1334,7 +1334,7 @@
         "2,000,000 x $0.06 = $120,000."
       ],
       why: "An ordinary dividend stated in cents per share is applied to the number of shares in issue, not to share capital in $.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-02", o: "d10f", type: "mc", marks: 2, diff: 2,
@@ -1343,7 +1343,7 @@
       answer: 1,
       wrong: { 0: "This applies 6% to the number of shares as if each were $1, not $0.50.", 2: "This applies 6% to market value; the rate is applied to nominal value.", 3: "This is half a year's dividend; the question asks for the year." },
       why: "Nominal value = 400,000 x $0.50 = $200,000. Dividend = 6% x $200,000 = $12,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-03", o: "d10f", type: "mc", marks: 2, diff: 1,
@@ -1357,7 +1357,7 @@
       answer: 2,
       wrong: { 0: "Ordinary dividends are distributions to owners, not finance costs.", 1: "Debit and credit are swapped: cash goes out and retained earnings fall.", 3: "Share premium cannot be used to pay dividends." },
       why: "An ordinary dividend is paid out of accumulated profits: retained earnings fall (debit) and cash falls (credit).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-04", o: "d10f", type: "num", marks: 2, diff: 2,
@@ -1370,7 +1370,7 @@
         "The 20X7 final was declared after the year end: no liability at 31 December 20X7, so it is a note only."
       ],
       why: "Under IAS 10 a dividend declared after the reporting date is not a liability at that date; it reduces equity in the year it is declared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-05", o: "d10f", type: "mc", marks: 2, diff: 2,
@@ -1384,7 +1384,7 @@
       answer: 3,
       wrong: { 0: "There was no obligation at the year end, so no liability is recognised.", 1: "Equity is reduced only when the dividend is declared, which is in the next year.", 2: "Ordinary dividends are never finance costs." },
       why: "IAS 10: dividends declared after the reporting period are not liabilities at the reporting date. They are disclosed in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-06", o: "d10f", type: "num", marks: 2, diff: 3,
@@ -1397,16 +1397,16 @@
         "Total = $32,000 + $50,000 = $82,000."
       ],
       why: "Each dividend is paid on the shares in issue at its date, so the new shares receive the interim but not the earlier final.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-07", o: "d10f", type: "match", marks: 2, diff: 2,
-      stem: "Is each of these deducted as an ordinary or irredeemable preference dividend in Mevagissey Co's statement of changes in equity for the year to 31 December 20X4?",
+      stem: "Is each of these dividends deducted in Mevagissey Co's statement of changes in equity for the year to 31 December 20X4?",
       rows: ["Final dividend for 20X3, paid in May 20X4", "Interim dividend for 20X4, paid in October 20X4", "Final dividend for 20X4, declared in March 20X5", "Dividend on redeemable preference shares, paid in December 20X4"],
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Dividends paid during 20X4 reduce equity in 20X4. A dividend declared after the year end is a note only, and redeemable preference dividends are finance costs in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-08", o: "d10f", type: "mc", marks: 2, diff: 2,
@@ -1420,7 +1420,7 @@
       answer: 0,
       wrong: { 1: "This swaps the two: irredeemable shares are equity, redeemable shares a liability.", 2: "Irredeemable preference shares are equity, so their dividends are distributions.", 3: "Redeemable preference shares are a liability, so their dividends are finance costs." },
       why: "The treatment of a dividend follows the classification of the share: equity distributions go through equity; returns on liabilities are finance costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-09", o: "d10f", type: "num", marks: 2, diff: 2,
@@ -1431,7 +1431,7 @@
         "Dividend = 7% x $150,000 = $10,500."
       ],
       why: "A preference dividend is a fixed rate on the nominal value of the shares, whatever their market price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-10", o: "d10f", type: "mr", marks: 2, diff: 2,
@@ -1446,7 +1446,7 @@
       answer: [1, 3],
       wrong: { 0: "Dividends are deducted from retained earnings after profit is measured.", 2: "They are an amount per share decided by the directors, not a rate on market value.", 4: "Only dividends on redeemable preference shares are finance costs." },
       why: "Ordinary dividends are distributions to owners at the directors' discretion, shown in the statement of changes in equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-11", o: "d10f", type: "num", marks: 2, diff: 2,
@@ -1459,7 +1459,7 @@
         "The final dividend declared after the year end is not deducted."
       ],
       why: "Ordinary and irredeemable preference dividends paid in the year reduce retained earnings; a dividend declared after the year end is a note only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-12", o: "d10f", type: "mc", marks: 2, diff: 3,
@@ -1468,7 +1468,7 @@
       answer: 0,
       wrong: { 1: "This adds the final declared after the year end, which is a note only.", 2: "This applies the rates to share capital in $ instead of the 2,000,000 shares.", 3: "This counts the interim only; last year's final was paid this year too." },
       why: "Shares = $500,000 ÷ $0.25 = 2,000,000. Final paid 2,000,000 x $0.025 = $50,000; interim 2,000,000 x $0.03 = $60,000; total $110,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-13", o: "d10f", type: "match", marks: 2, diff: 2,
@@ -1477,7 +1477,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Once declared, the dividend is an obligation: Dr Retained earnings, Cr Dividends payable. Bank is credited only when it is paid in January; share capital is untouched.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-14", o: "d10f", type: "mc", marks: 2, diff: 1,
@@ -1491,7 +1491,7 @@
       answer: 0,
       wrong: { 1: "This is correct: dividends come out of retained earnings.", 2: "This is correct: they are a transaction with owners.", 3: "This is correct: Cr Bank when the dividend is paid." },
       why: "Ordinary dividends are distributions of profit to owners, not expenses, so they never appear in the statement of profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10f-15", o: "d10f", type: "num", marks: 2, diff: 2,
@@ -1502,7 +1502,7 @@
         "Dividend per share = $72,000 ÷ 720,000 = $0.10 = 10 cents."
       ],
       why: "Dividend per share is the total dividend divided by the number of shares in issue, not by share capital in $.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10g: interest on borrowings
     {
@@ -1515,7 +1515,7 @@
         "Finance cost = $40,000 x 9/12 = $30,000."
       ],
       why: "Interest is charged for the months the loan notes were outstanding in the year, whether or not it has been paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-02", o: "d10g", type: "mc", marks: 2, diff: 2,
@@ -1524,7 +1524,7 @@
       answer: 2,
       wrong: { 0: "This is a full half-year; the 30 September payment covered interest up to that date.", 1: "This is one month; October, November and December are all unpaid.", 3: "This counts from 31 March, ignoring the payment on 30 September." },
       why: "Interest is unpaid for October to December: $300,000 x 6% x 3/12 = $4,500, a current liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-03", o: "d10g", type: "mc", marks: 2, diff: 1,
@@ -1538,7 +1538,7 @@
       answer: 3,
       wrong: { 0: "Debit and credit are swapped: the expense rises (debit) and so does the liability (credit).", 1: "The loan notes balance is the capital borrowed; interest owing is recorded separately.", 2: "Interest owing is a current liability (accrual); it does not increase the capital borrowed." },
       why: "Under the accruals basis the unpaid interest is an expense of the year (Dr Finance costs) and a current liability (Cr Accruals).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-04", o: "d10g", type: "num", marks: 2, diff: 2,
@@ -1552,7 +1552,7 @@
         "Finance costs = $20,000 + $5,000 = $25,000."
       ],
       why: "Finance costs are the returns on liabilities: loan interest and dividends on redeemable preference shares. Returns on equity shares are distributions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-05", o: "d10g", type: "match", marks: 2, diff: 2,
@@ -1561,7 +1561,7 @@
       cols: ["Non-current liabilities", "Current liabilities"],
       answer: [0, 1, 1, 0],
       why: "Amounts due more than 12 months after the year end are non-current; interest owing and an overdraft repayable on demand are current.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-06", o: "d10g", type: "num", marks: 2, diff: 3,
@@ -1573,7 +1573,7 @@
         "$2,500 + $12,000 - $4,000 = $10,500."
       ],
       why: "The company paid off what it owed at the start and part of this year's charge; what is still owed at the end was not paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-07", o: "d10g", type: "mc", marks: 2, diff: 1,
@@ -1582,7 +1582,7 @@
       answer: 0,
       wrong: { 1: "On a cash basis only the interest paid would be charged; IFRS financial statements use accruals.", 2: "Going concern is the assumption that the business will continue; it does not set when expenses are recognised.", 3: "Consistency concerns using the same policies each year." },
       why: "The accruals basis matches expenses to the period they relate to, so interest for the period is charged and any unpaid part accrued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-08", o: "d10g", type: "mc", marks: 2, diff: 2,
@@ -1591,7 +1591,7 @@
       answer: 3,
       wrong: { 0: "This is a full year; the notes were outstanding for eight months.", 1: "This stops at 31 December; the year runs to 31 March.", 2: "This counts seven months; August to March is eight." },
       why: "$360,000 x 5% = $18,000 a year, $1,500 a month. August to March = 8 months: $12,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-09", o: "d10g", type: "num", marks: 2, diff: 3,
@@ -1603,7 +1603,7 @@
         "Finance cost = $10,800 + $6,750 = $17,550."
       ],
       why: "Interest is charged on the balance outstanding in each part of the year; the repayment itself reduces the liability and is not an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-10", o: "d10g", type: "mr", marks: 2, diff: 2,
@@ -1618,7 +1618,7 @@
       answer: [0, 2],
       wrong: { 1: "Interest is an expense in profit or loss, not a distribution to owners.", 3: "The fixed rate is applied to the nominal amount borrowed.", 4: "Interest is a contractual obligation; it is dividends that the directors decide on." },
       why: "Loan notes are a liability carrying contractual interest, charged as a finance cost whether or not there is a profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-11", o: "d10g", type: "mc", marks: 2, diff: 2,
@@ -1632,7 +1632,7 @@
       answer: 0,
       wrong: { 1: "Debit and credit are swapped: this would reduce the charge below the interest for the year.", 2: "$15,000 has already been charged; only the unpaid $5,000 is added.", 3: "The loan notes balance is not affected by interest owing." },
       why: "Interest for the year is $250,000 x 8% = $20,000. $15,000 is recorded, so $5,000 is accrued: Dr Finance costs, Cr Accruals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-12", o: "d10g", type: "match", marks: 2, diff: 2,
@@ -1646,7 +1646,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Interest is a finance cost in profit or loss; any unpaid part is a current liability. Irredeemable preference shares are equity, so their dividends are not finance costs. Borrowings due within a year are current.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-13", o: "d10g", type: "num", marks: 2, diff: 2,
@@ -1658,7 +1658,7 @@
         "$15,000 was paid; the other $15,000 is accrued as a current liability."
       ],
       why: "Like interest, the return on redeemable preference shares is charged for the whole period on the accruals basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-14", o: "d10g", type: "mc", marks: 2, diff: 3,
@@ -1667,7 +1667,7 @@
       answer: 2,
       wrong: { 0: "This is the cash paid, which includes last year's interest and leaves out this year's unpaid interest.", 1: "This adds the opening accrual and deducts the closing one: the adjustments are the wrong way round.", 3: "This adds both accruals to the cash paid." },
       why: "Charge = cash paid - opening accrual + closing accrual = $21,000 - $5,000 + $6,000 = $22,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10g-15", o: "d10g", type: "mc", marks: 2, diff: 1,
@@ -1681,7 +1681,7 @@
       answer: 1,
       wrong: { 0: "Repaying capital is not an expense; only interest is a finance cost.", 2: "Repaying a loan is not a distribution to owners.", 3: "Debit and credit are swapped: this records borrowing, not repaying." },
       why: "Repayment reduces the liability (debit) and cash (credit). Profit is not affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d10h: the statement of changes in equity
     {
@@ -1697,7 +1697,7 @@
       answer: [0, 3],
       wrong: { 1: "Interest is a finance cost, already within profit for the year.", 2: "A dividend declared after the year end is disclosed in a note, not recognised.", 4: "Revenue is reported in the statement of profit or loss; only the resulting profit reaches equity." },
       why: "The statement of changes in equity shows transactions with owners (share issues, dividends) and total comprehensive income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-02", o: "d10h", type: "match", marks: 2, diff: 1,
@@ -1706,7 +1706,7 @@
       cols: ["Share capital", "Revaluation surplus", "Retained earnings"],
       answer: [2, 1, 2, 0],
       why: "Profit adds to retained earnings and dividends come out of it; revaluation gains go to the revaluation surplus; shares issued at nominal value add to share capital only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-03", o: "d10h", type: "num", marks: 2, diff: 2,
@@ -1720,7 +1720,7 @@
         "The bonus issue changes no total; the dividend declared after the year end is a note only."
       ],
       why: "Total equity moves with total comprehensive income, share issues for cash and dividends; a bonus issue only moves amounts between columns.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-04", o: "d10h", type: "mc", marks: 2, diff: 2,
@@ -1734,7 +1734,7 @@
       answer: 1,
       wrong: { 0: "Share capital rises, but share premium falls by the same amount, so total equity does not change.", 2: "Two equity balances change, so the statement shows the movement even with no cash.", 3: "Share premium is the reserve used here, and share capital rises too." },
       why: "The bonus issue debits share premium and credits share capital: two columns move by equal and opposite amounts, and the total column shows nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-05", o: "d10h", type: "mc", marks: 2, diff: 2,
@@ -1743,7 +1743,7 @@
       answer: 2,
       wrong: { 0: "This leaves out other comprehensive income (the revaluation gain).", 1: "This deducts the revaluation gain instead of adding it.", 3: "This deducts dividends, which are transactions with owners, not part of comprehensive income." },
       why: "Total comprehensive income = profit for the year + other comprehensive income = $90,000 + $25,000 = $115,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-06", o: "d10h", type: "match", marks: 2, diff: 2,
@@ -1752,7 +1752,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Transfers between reserves and dividends on equity shares change equity balances. Interest and redeemable preference dividends are finance costs, already inside profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-07", o: "d10h", type: "num", marks: 2, diff: 3,
@@ -1766,7 +1766,7 @@
         "Deduct the bonus issue: $347,000 - $40,000 = $307,000."
       ],
       why: "Retained earnings rise with profit and transfers in, and fall with dividends and any bonus issue paid up from them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-08", o: "d10h", type: "mc", marks: 2, diff: 1,
@@ -1775,7 +1775,7 @@
       answer: 3,
       wrong: { 0: "Nominal and market describe share values, not balances in the statement.", 1: "These describe share capital, not the reconciliation the statement makes.", 2: "The statement is not a cash or accruals reconciliation." },
       why: "The statement reconciles each component of equity from its balance at the start of the year to its balance at the end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-09", o: "d10h", type: "mc", marks: 2, diff: 2,
@@ -1784,7 +1784,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: nominal value goes to share capital and the excess to share premium.", 1: "Statement 1 is also true: profit is carried into the retained earnings column.", 3: "Both statements are true." },
       why: "Profit enters equity through total comprehensive income; a rights issue above nominal value credits both share capital and share premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-10", o: "d10h", type: "num", marks: 2, diff: 3,
@@ -1797,7 +1797,7 @@
         "Closing share premium = $120,000 + $175,000 - $62,500 = $232,500."
       ],
       why: "The share premium column rises with the premium on a rights issue and falls by the nominal value of bonus shares paid up from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-11", o: "d10h", type: "mc", marks: 2, diff: 1,
@@ -1806,7 +1806,7 @@
       answer: 0,
       wrong: { 1: "A rights issue brings in cash and increases equity.", 2: "Dividends paid reduce retained earnings and total equity.", 3: "A revaluation gain increases the revaluation surplus and total equity." },
       why: "A bonus issue moves an amount from a reserve to share capital; the total stays the same.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-12", o: "d10h", type: "mc", marks: 2, diff: 2,
@@ -1820,7 +1820,7 @@
       answer: 1,
       wrong: { 0: "Total assets are right, but $200,000 sits in equity instead of liabilities.", 2: "Equity includes an extra $200,000 that does not belong there, so it is overstated.", 3: "Current liabilities are not affected; the loan notes belong in non-current liabilities." },
       why: "Loan notes are a liability, not share capital. Showing them in equity overstates equity and leaves non-current liabilities $200,000 too low.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-13", o: "d10h", type: "mc", marks: 2, diff: 2,
@@ -1835,7 +1835,7 @@
       answer: 3,
       wrong: { 0: "A bonus issue would show a fall in a reserve and a total of nil.", 1: "A revaluation gain appears in the revaluation surplus column.", 2: "Profit is added in the retained earnings column." },
       why: "Share capital (nominal value) and share premium (the excess) both rise and total equity rises by $300,000: shares issued for cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-14", o: "d10h", type: "mr", marks: 2, diff: 2,
@@ -1850,7 +1850,7 @@
       answer: [0, 4],
       wrong: { 1: "Dividends are transactions with owners, shown separately.", 2: "A share issue is a transaction with owners, not income.", 3: "A transfer between reserves is not income: the total stays the same." },
       why: "Total comprehensive income is profit for the year plus other comprehensive income, such as revaluation gains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d10h-15", o: "d10h", type: "num", marks: 2, diff: 2,
@@ -1862,7 +1862,7 @@
         "Dividends = $208,000 - $182,000 = $26,000."
       ],
       why: "The retained earnings column reconciles opening and closing balances, so the one missing movement can be found from the others.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

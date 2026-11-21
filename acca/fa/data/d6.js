@@ -118,7 +118,7 @@
       icon: "coins",
       points: [
         { h: "Split by date", t: "Find the date on which **all six conditions** were first met. Development costs **from that date** are capitalised; research costs and development costs **before** it are expenses." },
-        { h: "Time-apportion", t: "If costs accrue evenly, split them by **months**: a project costing $6,000 a month whose conditions were met on 1 September capitalises September to December only." },
+        { h: "Time-apportion", t: "If costs accrue evenly, split them by **months**: a project costing $4,000 a month whose conditions were met on 1 June capitalises June to December only." },
         { h: "What cost includes", t: "Directly attributable costs: **materials and services** used, **pay of staff working on the project**, **fees to register a legal right** such as a patent, and amortisation of licences used to create it." },
         { h: "What it leaves out", t: "**Selling, administration and general overheads**, **training staff** to use the result, and **losses** made while production gets going are expenses, not part of the asset." },
         { h: "The journals", t: "Capitalised: **Dr Development costs (intangible asset), Cr Bank or Payables**. Expensed: **Dr Research and development expense, Cr Bank or Payables**." },
@@ -232,7 +232,7 @@
       answer: 2,
       wrong: { 0: "A van has physical substance: it is property, plant and equipment.", 1: "Goods held for resale are inventory, a current asset, whatever they contain.", 3: "A receivable is a monetary current asset, not an intangible asset." },
       why: "A patent bought is an identifiable legal right with no physical substance, used over more than one period: an intangible non-current asset under IAS 38.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-02", o: "d6a", type: "mr", marks: 2, diff: 1,
@@ -241,7 +241,7 @@
       answer: [0, 3],
       wrong: { 1: "An intangible asset is non-monetary; money and amounts receivable are financial assets.", 2: "An active market matters only for revaluation; most intangibles have none.", 4: "Intangibles may be bought or generated internally; many internally generated ones are not recognised at all." },
       why: "IAS 38 defines an intangible asset as an identifiable non-monetary asset without physical substance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-03", o: "d6a", type: "match", marks: 2, diff: 1,
@@ -255,7 +255,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Purchased goodwill and bought trademarks have a cost that can be measured, so they are recognised. Internally generated goodwill and customer lists cannot be costed apart from running the business, so IAS 38 forbids recognising them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-04", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -264,7 +264,7 @@
       answer: 3,
       wrong: { 0: "Intangible assets are used over more than one period, so they are non-current.", 1: "Monetary assets are money or rights to fixed amounts of money, such as receivables.", 2: "Financial assets such as shares and loans are covered by other standards, not IAS 38." },
       why: "IAS 38 defines an intangible asset as an identifiable non-monetary asset without physical substance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-05", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -273,7 +273,7 @@
       cols: ["Tangible non-current asset", "Intangible non-current asset", "Current asset"],
       answer: [1, 0, 2, 1],
       why: "The licence and the copyright are legal rights without physical substance used over several years: intangible. Transmitters are physical equipment: tangible. Goods held for sale are inventory: current.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-06", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
       answer: 1,
       wrong: { 0: "A bought software licence is a legal right with a measurable cost: an intangible asset.", 2: "A bought patent is identifiable and has a cost: an intangible asset.", 3: "Development costs that meet all six conditions must be capitalised as an intangible asset." },
       why: "Internally generated brands cannot be costed apart from the cost of developing the business as a whole, so IAS 38 forbids recognising them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-07", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -291,7 +291,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a contractual or legal right makes an asset identifiable even if it cannot be separated.", 2: "Statement 2 is false: separability is not needed when the asset arises from legal rights.", 3: "Statement 1 is true: separability is one of the two ways an asset is identifiable." },
       why: "IAS 38 treats an asset as identifiable if it is separable or if it arises from contractual or legal rights, whether or not those rights are separable. So statement 1 is true and statement 2 is false.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-08", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -300,7 +300,7 @@
       answer: 1,
       wrong: { 0: "Advertising builds internally generated goodwill and brands, which IAS 38 forbids recognising.", 2: "A home-grown brand is never recognised, at cost or at any valuation.", 3: "The advertising has already appeared; a prepayment is only for services not yet received." },
       why: "IAS 38 requires advertising to be expensed when incurred: its cost cannot be told apart from the cost of developing the business as a whole.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -309,7 +309,7 @@
       answer: 2,
       wrong: { 0: "Software integral to a machine is not separated from it.", 1: "The software is used for the machine's whole life, so it is capitalised, not expensed.", 3: "The machine is held for use, not for sale, so neither it nor its software is inventory." },
       why: "Software that is an integral part of the related hardware is treated as part of that item of property, plant and equipment; only separate software is an intangible asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-10", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       answer: 1,
       wrong: { 0: "$210,000 is the fair value of the net assets bought, not the goodwill.", 2: "$250,000 is the price paid; part of it buys the separable net assets.", 3: "$460,000 adds the price and the net assets instead of taking one from the other." },
       why: "Purchased goodwill = price paid - fair value of the separable net assets acquired = $250,000 - $210,000 = $40,000, recognised as an intangible non-current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-11", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: [0, 4],
       wrong: { 1: "A loan made is a monetary asset: a right to receive a fixed amount of money.", 2: "Shares held are a financial asset, outside IAS 38.", 3: "A lorry has physical substance: property, plant and equipment." },
       why: "The franchise and the software licence are contractual rights without physical substance, used over more than one year: intangible non-current assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-12", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       answer: 0,
       wrong: { 1: "Goodwill does give benefits; the problem is measuring a cost for it.", 2: "Goodwill is not an obligation to anyone; it is not a liability.", 3: "Many intangibles, such as bought patents, are recognised; prudence does not ban them." },
       why: "Internally generated goodwill is not an identifiable resource with a cost that can be measured reliably, so IAS 38 forbids recognising it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-13", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       cols: ["Intangible asset", "Expense"],
       answer: [0, 1, 1, 0],
       why: "Bought patents and licences are identifiable rights with a measurable cost. Training cannot be recognised because staff skills are not controlled, and internally built customer lists are specifically excluded by IAS 38.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-14", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 3,
       wrong: { 0: "Skills have no physical substance; that is not the reason they are excluded.", 1: "The skills clearly earn fees; the problem is control.", 2: "Staff are not liabilities; wages owed are, but skills are neither." },
       why: "An asset must be controlled by the business. Staff can leave and take their skills with them, so the business does not control the benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-15", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -363,7 +363,7 @@
       answer: 1,
       wrong: { 0: "The two are swapped: physical items are tangible.", 2: "Non-current assets are used over more than one period, so they are not current assets.", 3: "Patents are not financial assets; they are intangible assets under IAS 38." },
       why: "Tangible non-current assets (with physical substance) are property, plant and equipment under IAS 16; those without physical substance are intangible assets under IAS 38.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d6b: research and development under IAS 38
@@ -379,7 +379,7 @@
       cols: ["Research", "Development"],
       answer: [0, 1, 0, 1],
       why: "Seeking new knowledge or possible uses of a discovery is research. Applying knowledge to a specific design, prototype or tooling before commercial production is development.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-02", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -388,7 +388,7 @@
       answer: 2,
       wrong: { 0: "Research is never capitalised, so there is nothing to amortise.", 1: "Even successful research is expensed; only qualifying development is capitalised.", 3: "Carrying research forward would make it an asset, which IAS 38 forbids." },
       why: "At the research stage no business can show that future economic benefits will flow, so research is always expensed as incurred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-03", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
       answer: [1, 3],
       wrong: { 0: "IAS 38 sets no time limit for completing a project.", 2: "A patent is not required; the conditions concern benefits, intention, resources, ability, feasibility and measurement.", 4: "Development is capitalised before sales begin; past profits are not a condition." },
       why: "The six conditions are probable future benefits, intention to complete, adequate resources, ability to use or sell, technical feasibility and reliable measurement of the costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-04", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "IAS 38 makes capitalisation of qualifying development compulsory, so there is no choice to expense it. Costs expensed before the conditions were met stay expensed, and research is always an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-05", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -420,7 +420,7 @@
       answer: 2,
       wrong: { 0: "Products ready for sale come after development, not research.", 1: "Finding new customers is marketing, not research.", 3: "Applying knowledge to designs before production is development." },
       why: "IAS 38 describes research as original, planned investigation to gain new scientific or technical knowledge and understanding.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-06", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -429,7 +429,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: such costs are all treated as research.", 2: "Statement 1 is false: mixed costs are expensed as research.", 3: "Statement 2 is true: amortisation starts when the asset is available for use." },
       why: "IAS 38 treats all costs as research when the phases cannot be distinguished, so statement 1 is false. Development costs are amortised from when commercial production or use begins, so statement 2 is true.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-07", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 1,
       wrong: { 0: "All six conditions must be met; one failing is enough to stop capitalisation.", 2: "Costs are capitalised only when every condition is met at the time; here one already fails.", 3: "Development is capitalised when all conditions are met; it is not always an expense." },
       why: "Without a market, the business cannot show probable future economic benefits, so the development costs are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-08", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
       answer: 2,
       wrong: { 0: "Research can be very large; size is not the reason.", 1: "IFRS treatment does not depend on tax rules.", 3: "How a cost is paid does not decide whether it is an asset." },
       why: "An asset must be expected to give future economic benefits. At the research stage no business can show that benefits are probable, so research is an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-09", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "Intention to complete and use or sell is one of the six conditions.", 2: "Reliable measurement of the expenditure is one of the six conditions.", 3: "Probable future benefits are shown by a market or by usefulness inside the business." },
       why: "Shareholder approval plays no part. The conditions are probable benefits, intention, resources, ability to use or sell, technical feasibility and reliable measurement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-10", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -465,16 +465,16 @@
       answer: 1,
       wrong: { 0: "Going concern assumes the business will continue; it is not about matching costs with revenue.", 2: "Consistency means using the same policies each year; it does not explain carrying costs forward.", 3: "The business entity concept separates the business from its owner." },
       why: "The accruals concept matches costs with the revenue they earn, so qualifying development costs are carried forward and amortised over the years of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-11", o: "d6b", type: "match", marks: 2, diff: 2,
       stem: "In which financial statement does each of these items of Rushmere Pharma appear?",
-      rows: ["Research costs incurred in the year", "Development costs that meet every condition", "Development costs incurred before the conditions were met", "Amortisation of development costs for the year"],
+      rows: ["Research costs incurred in the year", "Development costs that meet every condition", "Development costs incurred before the conditions were met", "The year's amortisation expense on development costs"],
       cols: ["Statement of profit or loss", "Statement of financial position"],
       answer: [0, 1, 0, 0],
       why: "Research, non-qualifying development and amortisation are expenses in profit or loss. Qualifying development costs are an intangible non-current asset in the statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-12", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: 3,
       wrong: { 0: "An abandoned project gives no future benefits, so it cannot stay an asset.", 1: "Research costs are never assets, so moving them there changes nothing useful.", 2: "There is nothing to reverse; the remaining amount is written off." },
       why: "Once a project no longer meets the conditions, the asset gives no future benefits, so its carrying amount is charged to profit or loss at once.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-13", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       answer: [0, 2],
       wrong: { 1: "Seeking to understand why something happens is gaining new knowledge: research.", 3: "Advertising is a selling cost, neither research nor development.", 4: "Checks on goods in commercial production come after development ends." },
       why: "A pilot plant and a pre-production model apply knowledge to a specific design before commercial production: development.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-14", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests the kit cannot be made to work.", 2: "Nothing suggests the company does not mean to finish the kit.", 3: "Nothing suggests a lack of finance or skills." },
       why: "If the project's costs cannot be separated from other costs, the expenditure attributable to it cannot be measured reliably, so it is expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-15", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -510,7 +510,7 @@
       answer: 2,
       wrong: { 0: "Every one of the six conditions must be met; one failing is enough.", 1: "Disclosure cannot make up for a failed condition.", 3: "Development that meets every condition must be capitalised; here one fails." },
       why: "IAS 38 requires adequate technical, financial and other resources to complete the project. Without finance this condition fails, so the costs are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d6c: how much development is capitalised, and the entries
@@ -525,7 +525,7 @@
         "Development from 1 April, when all conditions were met, is capitalised: $81,000."
       ],
       why: "Only development costs incurred from the date every condition is met are capitalised; research and earlier development are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-02", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 1,
       wrong: { 0: "$72,000 is the eight months of development before 1 March, but leaves out the $18,000 of research.", 2: "$54,000 swaps the periods: it expenses the four qualifying months ($36,000) plus research.", 3: "$126,000 expenses everything, including the four months that must be capitalised." },
       why: "July to February is 8 months before the conditions were met: 8 x $9,000 = $72,000, plus research $18,000 = $90,000. March to June (4 x $9,000 = $36,000) is capitalised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-03", o: "d6c", type: "num", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
         "Capitalised = $14,000 + $46,000 + $3,000 = $63,000."
       ],
       why: "IAS 38 capitalises the directly attributable costs of creating the asset (materials, staff working on it, fees to register legal rights) and excludes general overheads and training.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-04", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -556,7 +556,7 @@
       answer: 3,
       wrong: { 0: "Qualifying development is capitalised, not expensed.", 1: "The game is being developed, not held for sale; development costs are an intangible non-current asset.", 2: "Debit and credit are swapped: the asset rises and the bank balance falls." },
       why: "Qualifying development spending is capitalised as an intangible non-current asset (debit Development costs) and the payment reduces the bank balance (credit Bank).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-05", o: "d6c", type: "match", marks: 2, diff: 1,
@@ -565,7 +565,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 2, 1],
       why: "Research is always an expense: Dr Research and development expense $12,000, Cr Bank $12,000. Nothing is capitalised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-06", o: "d6c", type: "num", marks: 2, diff: 3,
@@ -580,7 +580,7 @@
         "Balance = $85,000."
       ],
       why: "Only projects meeting every condition stay as assets; spending that fails a condition is expensed, and an abandoned project's carrying amount is written off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-07", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -589,7 +589,7 @@
       answer: 0,
       wrong: { 1: "$48,000 is the eight months before 1 September, which are expensed.", 2: "$72,000 capitalises the whole year, including months before the conditions were met.", 3: "$30,000 counts five months, starting in August instead of September." },
       why: "Only September to December qualify: 4 x $6,000 = $24,000. The $48,000 spent earlier is an expense and is never reinstated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-08", o: "d6c", type: "mr", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
       answer: [0, 3],
       wrong: { 1: "General administration overheads are not directly attributable, so they are expensed.", 2: "Advertising is a selling cost and is always expensed.", 4: "Training staff is an expense under IAS 38." },
       why: "Directly attributable costs, such as the pay of staff working on the project and the materials used, form the cost of the development asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-09", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -612,22 +612,22 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Earlier costs stay expensed, and capitalised development is an intangible non-current asset. Selling costs are expenses, and an asset is recorded at cost, never with expected profit added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-10", o: "d6c", type: "num", marks: 2, diff: 2,
       stem: "Cresswell Power's year ended 31 March 20X6. Its battery project's costs are below. Every IAS 38 condition was met on 1 October 20X5. What is the total charged to profit or loss for the year for these costs? Give your answer to the nearest $.",
-      table: { caption: "Cresswell Power: battery project, year to 31 March 20X6", head: ["Cost", "$"], rows: [["Research into battery chemistry, April to June", "33,000"], ["Development, July to September", "27,000"], ["Development, October to March", "66,000"], ["Survey of possible customers before launch", "8,000"]] },
+      table: { caption: "Cresswell Power: battery project, year to 31 March 20X6", head: ["Cost", "$"], rows: [["Research into battery chemistry, April to June", "33,000"], ["Development, July to September", "27,000"], ["Development, October to March", "66,000"], ["Advertising campaign for the product's launch", "8,000"]] },
       answer: { value: 68000, dp: 0, unit: "$" },
       steps: [
         "Research: $33,000, an expense.",
         "Development before 1 October, when the conditions were not all met: $27,000, an expense.",
         "Development from 1 October: $66,000, capitalised.",
-        "The customer survey is a marketing cost: $8,000, an expense.",
+        "The launch advertising is a selling cost: $8,000, an expense.",
         "Total expense = $33,000 + $27,000 + $8,000 = $68,000."
       ],
-      why: "Research, development before the conditions are met and marketing costs are expensed; only qualifying development costs from 1 October are capitalised.",
-      rev: []
+      why: "Research, development before the conditions are met and selling costs are expensed; only qualifying development costs from 1 October are capitalised.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-11", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: 1,
       wrong: { 0: "Debit and credit are swapped: the asset must rise and the expense fall.", 2: "The bank was already credited when the costs were paid; crediting it again records the payment twice.", 3: "The error is in this year's expense account, which must be credited, not retained earnings." },
       why: "The costs must move from the expense account to the intangible asset: debit Development costs and credit Research and development expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-12", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -645,7 +645,7 @@
       answer: 2,
       wrong: { 0: "$74,000 deducts the $38,000 instead of adding it back.", 1: "The correction moves the cost out of expenses, so profit does change.", 3: "$188,000 adds the $38,000 twice." },
       why: "Moving the costs from expenses to an intangible asset reduces expenses by $38,000, so profit rises: $112,000 + $38,000 = $150,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-13", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: training is always an expense; statement 1 is true.", 2: "Statement 2 is false: training staff is not a directly attributable development cost.", 3: "Statement 1 is true: the date all conditions are met is the cut-off." },
       why: "IAS 38 capitalises development costs only from when all conditions are met, so statement 1 is true. It names staff training as an expense, so statement 2 is false.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-14", o: "d6c", type: "num", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
         "Capitalised = 5 x $8,000 = $40,000."
       ],
       why: "Capitalisation starts on the date the last condition (technical feasibility) is met; the 7 months before are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-15", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       cols: ["Capitalise", "Expense"],
       answer: [0, 1, 1, 0],
       why: "Materials used after the conditions are met and fees to register a legal right are directly attributable development costs. Searching for alternatives is research, and early operating losses are expenses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // d6d: amortisation
@@ -689,7 +689,7 @@
         "A full year is owned in 20X5, so the charge is $10,000."
       ],
       why: "An intangible is amortised over its useful life, which may be shorter than its legal life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-02", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       answer: 1,
       wrong: { 0: "$60,000 charges a full year, but production ran for only 3 months of 20X6.", 2: "$45,000 charges 9 months, the part of the year before production began.", 3: "Production has begun, so amortisation starts in 20X6." },
       why: "Annual amortisation = $240,000 ÷ 4 = $60,000; from 1 October, 3 months: $60,000 x 3/12 = $15,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-03", o: "d6d", type: "match", marks: 2, diff: 2,
@@ -712,7 +712,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Goodwill and indefinite-life intangibles are not amortised but tested for impairment each year. Development is amortised from when commercial production begins, and residual value is normally nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-04", o: "d6d", type: "mc", marks: 2, diff: 1,
@@ -721,7 +721,7 @@
       answer: 2,
       wrong: { 0: "Debit and credit are swapped: the expense is a debit and accumulated amortisation a credit.", 1: "Amortisation involves no cash; the bank is not touched.", 3: "Amortisation is an expense in profit or loss; debiting the asset would increase its cost." },
       why: "Amortisation is an expense (debit) and builds up accumulated amortisation (credit), which is deducted from the asset's cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-05", o: "d6d", type: "num", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
         "Carrying amount = $90,000 - $54,000 = $36,000."
       ],
       why: "Carrying amount is cost less accumulated amortisation; three full years have been charged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-06", o: "d6d", type: "mc", marks: 2, diff: 1,
@@ -743,7 +743,7 @@
       answer: 1,
       wrong: { 0: "Amortisation is not a way of valuing the asset at what it would sell for.", 2: "Replacement cost is not used; amortisation spreads what the asset cost.", 3: "Amortisation spreads cost, not a value measured at the year end." },
       why: "The depreciable amount, cost less residual value, is allocated systematically over the asset's useful life, applying the accruals concept.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-07", o: "d6d", type: "mc", marks: 2, diff: 3,
@@ -752,7 +752,7 @@
       answer: 3,
       wrong: { 0: "$54,000 charges a full year in 20X2, though the franchise was held for only 9 months.", 1: "$60,750 charges 3 months in 20X2, the months before it was bought.", 2: "$63,000 charges only one year in total, leaving out 20X2 or 20X3." },
       why: "Annual amortisation = $72,000 ÷ 8 = $9,000. 20X2: 9/12 x $9,000 = $6,750; 20X3: $9,000. Carrying amount = $72,000 - $15,750 = $56,250.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-08", o: "d6d", type: "mr", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
       answer: [0, 2],
       wrong: { 1: "Purchased goodwill is not amortised under IFRS; it is tested for impairment each year.", 3: "Amortisation starts only when commercial production begins.", 4: "Indefinite-life intangibles are not amortised; they are tested for impairment each year." },
       why: "Intangibles with a finite useful life that are available for use are amortised: the licence, and development costs once the product is on sale.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-09", o: "d6d", type: "num", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
         "Charge = 18,000 x $2.50 = $45,000."
       ],
       why: "IAS 38 asks for a method that reflects the pattern in which benefits are used; a units basis charges cost in line with sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-10", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -781,7 +781,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: amortisation spreads cost and is not a valuation; statement 2 is true.", 2: "Statement 1 is false: the carrying amount is not a selling value.", 3: "Statement 2 is true: amortisation matches cost with the periods of benefit." },
       why: "Amortisation allocates cost over the useful life to match it with the revenue earned; it is not meant to show market value. So only statement 2 is correct.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-11", o: "d6d", type: "num", marks: 2, diff: 3,
@@ -794,7 +794,7 @@
         "Spread over the 4 years left: $84,000 ÷ 4 = $21,000."
       ],
       why: "A change in useful life is a change of estimate: the carrying amount at the date of change is spread over the remaining life, and earlier years are left as they were.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-12", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: 2,
       wrong: { 0: "$22,000 amortises from February, when costs were first capitalised, not from the start of production.", 1: "$24,000 charges a full year, though production ran for only 2 months.", 3: "Production began in November, so amortisation starts in 20X5." },
       why: "Development costs are amortised from when commercial production starts: $96,000 ÷ 4 = $24,000 a year, x 2/12 for November and December = $4,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-13", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
       answer: 2,
       wrong: { 0: "This is true: IAS 38 uses straight line when the pattern of use cannot be determined reliably.", 1: "This is true: the useful life and method are reviewed at least at each year end.", 3: "This is true: amortisation is an expense in profit or loss." },
       why: "Under IFRS purchased goodwill is not amortised at all; it is tested for impairment every year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-14", o: "d6d", type: "num", marks: 2, diff: 3,
@@ -827,7 +827,7 @@
         "Total = $25,000 + $15,000 + $40,000 = $80,000."
       ],
       why: "Research and non-qualifying development are expenses; capitalised costs are charged only through amortisation, which starts when production begins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-15", o: "d6d", type: "match", marks: 2, diff: 1,
@@ -836,7 +836,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Dr Amortisation expense $12,000, Cr Accumulated amortisation $12,000. The cost account stays at cost, and no cash moves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-16", o: "d6d", type: "mc", marks: 2, diff: 1,
@@ -845,7 +845,7 @@
       answer: 1,
       wrong: { 0: "Amortisation moves no cash and sets none aside.", 2: "Amortisation spreads cost; it is not a valuation.", 3: "Accounting amortisation follows IFRS, not tax rules." },
       why: "Under the accruals concept, the cost of an asset that earns revenue over several years is charged to those years through amortisation.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
