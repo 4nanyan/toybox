@@ -443,7 +443,7 @@
       id: "d10a-03", o: "d10a", type: "mc", marks: 2, diff: 1,
       stem: "In a limited liability company, a shareholder can lose at most ________. Which words correctly complete this sentence?",
       options: [
-        "the market value of their shares at the year end",
+        "the market value of all their shares at the end of the year",
         "their share of all the company's liabilities",
         "the amount paid or agreed to be paid for their shares",
         "the nominal value of all the shares in issue"
@@ -575,7 +575,7 @@
       stem: "Preference shares that the company must buy back on a set date are classified as ________ because ________. Which words correctly complete this sentence?",
       options: [
         "equity; they are shares in the company",
-        "a liability; they carry votes at general meetings",
+        "a liability; they carry votes at the company's general meetings",
         "equity; their dividend is a fixed rate",
         "a liability; the company is obliged to pay out cash"
       ],
@@ -719,7 +719,7 @@
         "profit for the year; retained earnings",
         "other comprehensive income; the revaluation surplus",
         "other comprehensive income; share premium",
-        "profit for the year; the revaluation surplus"
+        "profit for the year; the separate revaluation surplus reserve"
       ],
       answer: 1,
       wrong: { 0: "An unrealised revaluation gain is not part of profit for the year.", 2: "Share premium arises only from issuing shares above nominal value.", 3: "The surplus is right, but the gain is reported outside profit, in other comprehensive income." },
@@ -730,7 +730,7 @@
       id: "d10b-12", o: "d10b", type: "mc", marks: 2, diff: 2,
       stem: "Ama Boateng, a director of Lyncombe Co, says: 'Our retained earnings are $300,000, so we have $300,000 in the bank to pay as dividends.' Which reply is correct?",
       options: [
-        "She is right: retained earnings are held as a cash balance",
+        "She is right: retained earnings are always held as a balance of cash at the bank",
         "She is right, once the revaluation surplus is added",
         "She is wrong: only share premium is held in cash",
         "She is wrong: retained earnings are past profits kept, not cash"
@@ -878,7 +878,7 @@
       options: [
         "the issue price; the nominal value",
         "the cash received; the number of shares",
-        "the market price at the year end; the issue price",
+        "the market price of the shares at the year end; the price at which they were issued",
         "the number of shares and their nominal value; the issue price"
       ],
       answer: 3,
@@ -1036,7 +1036,7 @@
       options: [
         "To raise cash to repay a bank loan",
         "To reduce the company's liabilities",
-        "To increase the company's total equity",
+        "To increase the company's total equity and so its net assets",
         "To lower the market price per share so the shares trade more easily"
       ],
       answer: 3,
@@ -1316,7 +1316,7 @@
       options: [
         "Cash and share premium are both overstated by $200,000",
         "Share capital is overstated by $200,000",
-        "Cash is overstated by $200,000 and equity is correct",
+        "Cash is overstated by $200,000 but equity is stated correctly",
         "There is no effect, as the entry balances"
       ],
       answer: 0,
@@ -1485,7 +1485,7 @@
       options: [
         "They are shown as an expense in the statement of profit or loss",
         "They are deducted from retained earnings",
-        "They appear in the statement of changes in equity",
+        "They appear in the statement of changes in equity as a transaction with owners",
         "They reduce the company's cash when paid"
       ],
       answer: 0,
@@ -1726,7 +1726,7 @@
       id: "d10h-04", o: "d10h", type: "mc", marks: 2, diff: 2,
       stem: "How is a bonus issue made from share premium shown in the statement of changes in equity?",
       options: [
-        "As an increase in share capital and in total equity",
+        "As an increase in share capital and an equal increase in total equity",
         "As a decrease in share premium and an equal increase in share capital",
         "It is not shown, as no cash changes hands",
         "As a decrease in retained earnings only"
@@ -1815,7 +1815,7 @@
         "There is no effect on the totals",
         "Equity is overstated and non-current liabilities are understated by $200,000",
         "Equity is understated by $200,000",
-        "Current liabilities are overstated by $200,000"
+        "Current liabilities are overstated, and non-current liabilities understated, by $200,000"
       ],
       answer: 1,
       wrong: { 0: "Total assets are right, but $200,000 sits in equity instead of liabilities.", 2: "Equity includes an extra $200,000 that does not belong there, so it is overstated.", 3: "Current liabilities are not affected; the loan notes belong in non-current liabilities." },
