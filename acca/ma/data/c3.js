@@ -70,7 +70,7 @@
         { h: "Production overhead", t: "Absorbed at a **predetermined rate** (budgeted overhead ÷ budgeted activity), such as $ per labour or machine hour, times the job's **actual** hours. Actual overheads are not charged to jobs." },
         { h: "Building up the cost", t: "Prime cost (materials, labour, direct expenses) + production overhead = **production cost**. Add **non-production overhead** (administration, selling and distribution), often a % of production cost, for **total cost**." },
         { h: "From cost to price", t: "**Mark-up** is profit as a % of **cost**: price = cost × (1 + mark-up). **Margin** is profit as a % of **price**: price = cost ÷ (1 − margin). A 25% mark-up equals a 20% margin." },
-        { h: "Batches", t: "A batch is costed like a job, including its **setup cost**. **Cost per unit = total batch cost ÷ units in the batch**. If some items are rejected and worthless, divide by the **good** units." }
+        { h: "Batches", t: "A batch is costed like a job, including its **setup cost**. **Cost per unit = total batch cost ÷ units in the batch**. If some rejects are **expected** and worthless, divide by the **good** units." }
       ],
       visual: {
         kind: "flow", title: "Building up a job's cost and price",
@@ -108,7 +108,7 @@
         { wrong: "Charge jobs with actual overheads.", right: "Jobs absorb overhead at the predetermined rate × their actual hours." },
         { wrong: "Overtime premium always goes on the job.", right: "Only when the customer asked for the overtime; otherwise it is production overhead." },
         { wrong: "Mark-up and margin are the same.", right: "Mark-up is on cost, margin on price: a 20% margin needs cost ÷ 0.8, not cost × 1.2." },
-        { wrong: "Divide batch cost by units started.", right: "When rejects have no value, divide by good units, so the good units carry the rejects' cost." },
+        { wrong: "Divide batch cost by units started.", right: "When rejects are expected and have no value, divide by good units, so the good units carry their cost." },
         { wrong: "Finished jobs are work in progress until paid.", right: "Only unfinished jobs are work in progress; finished, undelivered jobs are finished goods." }
       ],
       check: {
@@ -461,7 +461,7 @@
       answer: 2,
       wrong: { 0: "Cement is made in a continuous flow of identical output, which suits process costing.", 1: "Bottling identical drinks continuously suits process costing.", 3: "Runs of identical shoes are batches, which suits batch costing." },
       why: "Job costing fits work done to each customer's own requirements, with each order kept separate. Every conservatory is designed for one customer, so it is a job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -470,7 +470,7 @@
       answer: 1,
       wrong: { 0: "Job costing has a unique order as the cost unit; here the cost unit is a group of identical pairs.", 2: "Process costing averages a period's costs over continuous output; each run here is costed on its own.", 3: "Service costing is for services, not manufactured goods." },
       why: "Each run is a group of identical items that keeps its identity through production, so it is a batch. The cost per pair is the run's cost divided by 400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-03", o: "c3a", type: "mr", marks: 2, diff: 1,
@@ -479,7 +479,7 @@
       answer: [1, 3],
       wrong: { 0: "Identical units in a continuous flow point to process costing.", 2: "Averaging over a period is process costing; job costing collects costs for each job.", 4: "Jobs are usually short; work lasting years for one customer is contract costing." },
       why: "A job is done to a customer's special requirements and stays identifiable throughout, so its costs can be collected on its own job cost card.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-04", o: "c3a", type: "match", marks: 2, diff: 1,
@@ -488,7 +488,7 @@
       cols: ["Job costing", "Batch costing", "Process costing"],
       answer: [0, 2, 1, 0],
       why: "Repairs and house extensions are one-off customer orders: jobs. A run of identical dolls is a batch. Refining is a continuous flow of identical output: process costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -497,7 +497,7 @@
       answer: 3,
       wrong: { 0: "Items in a batch are not costed one by one; they share the batch's cost.", 1: "This is the average cost per unit of process costing.", 2: "Dividing by the number of batches gives an average batch cost, not a cost per item." },
       why: "The batch is the cost unit. Its costs, including setup, are collected on one batch cost card, then divided by the number of units in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-06", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the batch is the cost unit.", 1: "Statement 1 is also correct: service firms use job costing for separate assignments.", 3: "Both statements are correct." },
       why: "Job costing fits any separately identifiable piece of work, including a client assignment. In batch costing the batch is the cost unit and its cost is shared over its items.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-07", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Each job has its own cost card, absorbs overhead at a predetermined rate and is usually priced from an estimate. Averaging a period's costs over output is process costing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-08", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -524,7 +524,7 @@
       answer: 0,
       wrong: { 1: "An item's cost comes from dividing the batch's cost; the item is not costed on its own.", 2: "A department is a cost centre, not a cost unit.", 3: "A period is the time over which costs are collected, not a cost unit." },
       why: "In batch costing the whole batch of identical items is costed as one unit, like a job. The cost per item is then the batch cost divided by its units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -533,7 +533,7 @@
       answer: 1,
       wrong: { 0: "Each repair is a separate customer order, so job costing fits.", 2: "Each service is a separate job for one customer's car.", 3: "Each bespoke dress is made to one customer's needs: a job." },
       why: "A sugar refinery makes identical output in a continuous flow, which suits process costing. The other three do separate work for each customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
       answer: 3,
       wrong: { 0: "Overhead is absorbed as work is done; the estimate is not needed for that.", 1: "Actual costs are still recorded and compared with the estimate.", 2: "An average cost per unit for the period belongs to process costing." },
       why: "Jobs are made to each customer's needs, so there is no standard price. The firm estimates the cost, adds profit and quotes, then checks actual costs against the estimate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-11", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: [0, 3],
       wrong: { 1: "There is one cost card for the whole batch, not one per item.", 2: "Output in a continuous flow describes process costing.", 4: "Setup is a cost of the whole batch and is shared by all its items." },
       why: "A batch is a group of identical items made together that stays identifiable through production, so it can be costed as one unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-12", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 2,
       wrong: { 0: "This gets the direction wrong: a bigger batch spreads the same setup cost more thinly.", 1: "Setup is fixed per batch, not charged per item.", 3: "Setup is a cost of each batch and is charged to it." },
       why: "Setup is a fixed cost of each batch: $600 ÷ 1,000 = $0.60 per bracket, but $600 ÷ 2,000 = $0.30. Larger batches lower the setup cost per item.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-13", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -569,7 +569,7 @@
       answer: 1,
       wrong: { 0: "A continuous flow of identical units calls for process costing.", 2: "Runs of identical items are batches.", 3: "Output passing through processes in turn suits process costing." },
       why: "Job costing applies to separate pieces of work carried out to each customer's own requirements, each costed as its own unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-14", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       cols: ["Job costing", "Batch costing", "Both"],
       answer: [0, 1, 2],
       why: "A job is one unique order. A batch's cost is divided by its identical units to cost each item. Both methods absorb production overhead at a predetermined rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-15", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -587,7 +587,7 @@
       answer: 3,
       wrong: { 0: "This swaps them: each table is a unique order and each run of stools is a group of identical items.", 1: "One-off tables are not a continuous flow, so process costing does not fit them.", 2: "Neither product is made in a continuous flow of output." },
       why: "Each table is unique and made to a customer's design: a job. Each run of 50 identical stools is costed as a batch.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3b: job and batch cost records, the cost of a job or batch
@@ -603,7 +603,7 @@
         "Production cost = $1,840 + $900 + $1,320 = $4,060."
       ],
       why: "Production cost is prime cost (materials and labour) plus production overhead absorbed at the predetermined rate on the job's hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: 2,
       wrong: { 0: "Leaves out the administration overhead: $5,000 × 1.25.", 1: "Adds the mark-up on production cost ($1,250) rather than on total cost.", 3: "Treats 25% as a margin on price ($6,000 ÷ 0.75) rather than a mark-up on cost." },
       why: "Production cost = $2,400 + $1,600 + $1,000 = $5,000. Administration 20% = $1,000, so total cost = $6,000. Price = $6,000 × 1.25 = $7,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-03", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
         "Check: profit = $6,000 − $4,200 = $1,800, which is 30% of $6,000."
       ],
       why: "A margin is profit as a percentage of selling price, so price = cost ÷ (1 − margin). Adding 30% to cost ($5,460) would be a mark-up, not a margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-04", o: "c3b", type: "num", marks: 2, diff: 1,
@@ -639,7 +639,7 @@
         "Cost per lamp base = $5,300 ÷ 400 = $13.25."
       ],
       why: "A batch is costed like a job, including its setup cost and absorbed overhead, and the batch cost is then shared equally over the units in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-05", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       answer: 2,
       wrong: { 0: "Leaves out the $310 setup cost, which belongs to the batch.", 1: "Leaves out the production overhead absorbed (30 × $9 = $270).", 3: "Absorbs overhead on the 40 labour hours instead of the 30 machine hours." },
       why: "Overhead = 30 × $9 = $270. Batch cost = $1,750 + $640 + $310 + $270 = $2,970, so each jacket costs $2,970 ÷ 250 = $11.88.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-06", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -658,7 +658,7 @@
       answer: 1,
       wrong: { 0: "Sends the overtime premium to overhead, which is right only when overtime comes from the general workload, not one customer's request.", 2: "Adds the full overtime pay for 10 hours on top of basic pay for all 50, counting their basic pay twice.", 3: "Pays all 50 hours at time and a half; only 10 hours were overtime." },
       why: "Overtime the customer asked for is a direct cost of the job: 50 × $16 = $800 basic plus a premium of 10 × $8 = $80, giving $880.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-07", o: "c3b", type: "match", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
       cols: ["Materials requisition note", "Materials returned note", "Job card (time sheet)", "Goods received note"],
       answer: [0, 2, 1],
       why: "A requisition note charges issued materials to a job; a returned note takes unused materials off it; a job card records time spent on it. A goods received note records deliveries from suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-08", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: 0,
       wrong: { 1: "Normal rework that arises across all jobs goes into overhead; this rework was caused by one customer.", 2: "Abnormal rework caused by the firm's own failures is written off; this came from the customer's change.", 3: "Rework uses real resources, so its cost must be recorded." },
       why: "A cost caused by one customer's request is a cost of that job, so it goes on Job 77's cost card and can be recovered in its price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-09", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
         "Total cost = $5,000 + $500 = $5,500."
       ],
       why: "Production overhead is absorbed on labour cost to reach production cost; non-production overhead is then added as a percentage of production cost to give total cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
       answer: 0,
       wrong: { 1: "This is the cost of the finished jobs, J30 and J33.", 2: "Includes J33, which is finished: it is finished goods, not work in progress.", 3: "Adds every job; only unfinished jobs are work in progress." },
       why: "Work in progress is the cost to date of jobs not yet finished: J31 and J32, $2,600 + $1,900 = $4,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-11", o: "c3b", type: "num", marks: 2, diff: 1,
@@ -712,19 +712,19 @@
         "Cost per bottle = $3,580 ÷ 600 = $5.9667, or $5.97."
       ],
       why: "All the batch's costs, setup included, are collected first and then shared equally over the 600 bottles in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-12", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Calder Glass made a batch of 600 vases at a total cost of $6,820. On inspection, 12 vases were cracked and had no value. What is the cost of each good vase, to two decimal places?",
+      stem: "Calder Glass made a batch of 600 vases at a total cost of $6,820. A few cracked vases are expected in every batch and have no value; this batch had 12. What is the cost of each good vase, to two decimal places?",
       answer: { value: 11.6, dp: 2, unit: "$" },
       steps: [
         "Good vases = 600 − 12 = 588.",
         "Cost per good vase = $6,820 ÷ 588 = $11.5986.",
         "Rounded to two decimal places: $11.60."
       ],
-      why: "Worthless rejects have no value to carry cost, so the whole batch cost is spread over the good units. Dividing by 600 ($11.37) would understate their cost.",
-      rev: []
+      why: "Expected rejects with no value carry no cost, so the whole batch cost is spread over the good units. Dividing by 600 ($11.37) would understate their cost.",
+      rev: ['fact']
     },
     {
       id: "c3b-13", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: [1, 3],
       wrong: { 0: "Jobs absorb overhead at a predetermined rate, not the actual overhead of the month.", 2: "Sales commission is a selling cost, not a production cost.", 4: "Returned materials are taken off the job's cost, not added to it." },
       why: "Production cost on a job card is the materials issued to the job, its direct labour and expenses, and production overhead absorbed at the predetermined rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-14", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -748,7 +748,7 @@
         "Price = $1,692.80 × 1.20 = $2,031.36, or $2,031 to the nearest $."
       ],
       why: "Build up production cost, add non-production overhead to reach total cost, then apply the mark-up to total cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-15", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -758,7 +758,7 @@
       answer: 3,
       wrong: { 0: "Uses the actual rate ($196,000 ÷ 12,250 = $16); jobs absorb at the predetermined, budgeted rate.", 1: "Divides budgeted overhead by actual hours, mixing budget and actual.", 2: "Divides actual overhead by budgeted hours, mixing actual and budget." },
       why: "Predetermined rate = budgeted overhead ÷ budgeted hours = $180,000 ÷ 12,000 = $15 an hour. Job 64 absorbs 35 × $15 = $525.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3c: process costing and where it fits
@@ -769,7 +769,7 @@
       answer: [0, 2],
       wrong: { 1: "Work to a customer's specification suits job costing.", 3: "Identical units are not costed one by one; costs are collected per process.", 4: "Collecting costs per order is job costing." },
       why: "Process costing is used for identical units made continuously, often passing through a series of processes, with each process's output becoming the next one's input.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -778,7 +778,7 @@
       answer: 2,
       wrong: { 0: "Each wedding is a separate order for one customer: job costing.", 1: "Each kitchen design is a one-off job for one client.", 3: "Each repair is a separate job." },
       why: "Paint is made continuously in large volumes of identical output, often through mixing and tinting processes, which is what process costing is for.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-03", o: "c3c", type: "num", marks: 2, diff: 1,
@@ -790,7 +790,7 @@
         "Cost per litre = $23,000 ÷ 5,000 = $4.60."
       ],
       why: "With no losses or work in progress, the cost per unit is the period's total process costs averaged over its output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-04", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       answer: 2,
       wrong: { 0: "Leaves out the production overhead.", 1: "Treats 120% as $1.20 per labour hour (900 × $1.20 = $1,080).", 3: "Absorbs overhead at 120% of materials cost instead of labour cost." },
       why: "Materials $18,600 + labour $14,400 + overhead 120% × $14,400 = $17,280 gives $50,280. Cost per kg = $50,280 ÷ 6,000 = $8.38.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-05", o: "c3c", type: "match", marks: 2, diff: 1,
@@ -809,7 +809,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 0, 1],
       why: "A process account is debited with what goes in (materials, labour and overhead) and credited with what comes out (output passed on), in units and in $.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-06", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -818,7 +818,7 @@
       answer: 1,
       wrong: { 0: "It is a credit in the Process 1 account, which it leaves; it enters Process 2 as a debit.", 2: "All of Process 1's costs, including conversion costs, travel with the output.", 3: "Process 2 must carry the cost of its input, or its output would be undervalued." },
       why: "Output transferred from Process 1 is input material for Process 2, so it is debited there at its full cost, and Process 2 adds its own costs on top.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-07", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: work built to a customer's design suits job costing.", 2: "Statement 1 is false.", 3: "Statement 2 is correct." },
       why: "Process costing is for identical units made continuously, so it averages a period's costs over the period's output. Customer-designed units are jobs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-08", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -836,7 +836,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Process costing collects costs per process, and each process passes its output at full cost to the next, so final output carries all earlier costs. Identical units are not costed one by one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-09", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -845,7 +845,7 @@
       answer: 0,
       wrong: { 1: "Collecting costs per job is job costing.", 2: "Collecting costs per batch is batch costing.", 3: "Process output is usually made for stock, not for a named customer." },
       why: "Process costing builds up the costs of each process for a period and divides them by that process's output to give an average cost per unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-10", o: "c3c", type: "num", marks: 2, diff: 2,
@@ -856,7 +856,7 @@
         "Cost per finished unit = $46,000 ÷ 4,000 = $11.50."
       ],
       why: "The transferred-in cost from Pulping is an input to Pressing, so it is added to Pressing's own costs before averaging over output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-11", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -865,16 +865,16 @@
       answer: 3,
       wrong: { 0: "Beer is brewed in large volumes of identical output through set stages.", 1: "Refining is a continuous flow of identical output.", 2: "Detergent is mixed continuously in identical units." },
       why: "Yachts built to order are unique and separately identifiable, so job costing fits. The others make identical output continuously.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
       stem: "Why does process costing average costs over output rather than trace them to each unit?",
-      options: ["Law requires manufacturers to use average costs", "Identical units flow through it continuously", "Averaging always gives a lower cost per unit than tracing", "Each customer fixes the unit price in advance"],
+      options: ["Law requires manufacturers to use average costs", "Identical units flow continuously through each process", "Averaging always gives a lower cost per unit than tracing", "Each customer fixes the unit price in advance"],
       answer: 1,
       wrong: { 0: "No law requires average costing; it is chosen because it fits the production.", 2: "Averaging shares the same total cost; it does not lower it.", 3: "Prices are not the reason, and output is often made for stock." },
       why: "When identical units flow continuously through a process, tracing costs to each unit is impractical and pointless, so the period's costs are averaged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-13", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -884,7 +884,7 @@
       answer: 1,
       wrong: { 0: "Absorbs overhead at 50% of materials and labour together ($5,250) rather than labour only.", 2: "Leaves out the production overhead of $3,000.", 3: "Leaves out the $27,000 transferred in from Process A." },
       why: "Costs = $27,000 transferred in + $4,500 + $6,000 + overhead 50% × $6,000 = $3,000, a total of $40,500. Cost per unit = $40,500 ÷ 3,000 = $13.50.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-14", o: "c3c", type: "mr", marks: 2, diff: 1,
@@ -893,7 +893,7 @@
       answer: [1, 4],
       wrong: { 0: "Building to a customer's own plan suits job costing.", 2: "Unique, high-value items are costed as jobs.", 3: "Separate client assignments are jobs." },
       why: "Process costing fits continuous production of large volumes of identical units, where costs are best collected per process and averaged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-15", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
       answer: 0,
       wrong: { 1: "Values the juice at selling price; inventory is valued at cost.", 2: "This is the cost of the 3,800 litres sold, not the unsold juice.", 3: "This is the cost of all output, not only the unsold litres." },
       why: "Cost per litre = $7,750 ÷ 5,000 = $1.55. The 1,200 unsold litres are valued at 1,200 × $1.55 = $1,860.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3d: normal loss, abnormal loss and abnormal gain
@@ -913,7 +913,7 @@
       answer: 2,
       wrong: { 0: "Abnormal loss can be sold as scrap too; selling for scrap does not make a loss normal.", 1: "Loss above the expected level is abnormal loss.", 3: "Losses from mistakes or breakdowns are unexpected, so they are abnormal." },
       why: "Normal loss is the loss expected under efficient working, such as evaporation, usually stated as a percentage of input. Its cost is borne by good output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-02", o: "c3d", type: "num", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
         "Cost per expected kg = ($48,500 − $2,000) ÷ 9,000 = $5.1667, or $5.17."
       ],
       why: "The scrap value of normal loss reduces the process costs, and the rest is spread over expected output, so good units carry the cost of the expected loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -935,7 +935,7 @@
       answer: 1,
       wrong: { 0: "Values the abnormal loss at scrap value; in the process account it is valued at the cost per expected unit.", 2: "Divides by actual output (4,450) instead of expected output (4,600).", 3: "Ignores the $1,200 scrap value of normal loss when working out the cost per unit." },
       why: "Normal loss 400 units (scrap $1,200); expected output 4,600; abnormal loss 150. Cost per expected unit = $24,800 ÷ 4,600 = $5.3913, so 150 × $5.3913 = $808.70.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-04", o: "c3d", type: "num", marks: 2, diff: 2,
@@ -948,7 +948,7 @@
         "Output = 1,880 × $7.50 = $14,100 (the 20-litre abnormal loss is valued at $150)."
       ],
       why: "Good output is valued at the cost per expected unit, so the abnormal loss is kept out of its cost and shown separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-05", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -957,7 +957,7 @@
       answer: 0,
       wrong: { 1: "Actual output (7,700) is above expected output (7,600), so it is a gain, not a loss.", 2: "300 units is the actual loss; it is less than the normal loss of 400.", 3: "300 units is the actual loss, not its difference from normal loss." },
       why: "Normal loss = 400 units, so expected output is 7,600. Actual output is 100 units more, so the actual loss (300) is 100 below normal: an abnormal gain of 100 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-06", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -966,7 +966,7 @@
       cols: ["Debit", "Credit"],
       answer: [1, 1, 0],
       why: "Losses leave the process, so normal and abnormal loss are credits. An abnormal gain adds output the costs did not expect, so it is debited to the process account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-07", o: "c3d", type: "num", marks: 2, diff: 3,
@@ -982,7 +982,7 @@
         "Net credit to profit or loss = $713.33 − $300 = $413.33, or $413."
       ],
       why: "An abnormal gain is valued at the cost per expected unit, but those units were never sold as scrap, so the scrap income forgone is set against it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -991,7 +991,7 @@
       answer: 3,
       wrong: { 0: "Good output carries only the cost of normal loss; abnormal loss is kept out of it.", 1: "In the process account it is valued at the cost per expected unit, not scrap value.", 2: "The scrap value of the abnormal loss is credited to the abnormal loss account, reducing the charge." },
       why: "Abnormal loss is transferred out of the process at the cost per expected unit to an abnormal loss account, where its scrap value is set off and the net is charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-09", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -1000,7 +1000,7 @@
       answer: [0, 2],
       wrong: { 1: "The full cost per expected unit is used for abnormal loss and gain, not normal loss.", 3: "Abnormal loss and gain go to profit or loss; normal loss is absorbed into the cost of good output.", 4: "Normal loss is expected under efficient working; careless work causes abnormal loss." },
       why: "Normal loss is expected, so its cost is part of making good output: it is credited at scrap value only, and the rest of its cost stays with good units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-10", o: "c3d", type: "num", marks: 2, diff: 2,
@@ -1012,7 +1012,7 @@
         "In the scrap account: normal loss $1,500 debit, less abnormal gain 80 × $3 = $240 credit, leaves $1,260."
       ],
       why: "With an abnormal gain, fewer units are lost than expected, so less scrap is sold. The scrap account records the shortfall against the normal loss's scrap value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-11", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1022,7 +1022,7 @@
       answer: 1,
       wrong: { 0: "Divides costs by input (4,000) instead of expected output.", 2: "Divides by actual output (3,500) instead of expected output (3,600).", 3: "Values the whole actual loss of 500 units; only 100 of them are abnormal." },
       why: "Expected output = 4,000 − 400 = 3,600, so abnormal loss = 100 units. Cost per expected unit = $18,000 ÷ 3,600 = $5, giving 100 × $5 = $500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-12", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1031,7 +1031,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is false: an abnormal gain is a debit in the process account.", 1: "Statement 2 is false: abnormal loss is valued at the cost per expected unit.", 2: "Both statements are false." },
       why: "An abnormal gain is debited to the process account, and abnormal loss is credited at the cost per expected unit; only normal loss is valued at scrap value there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 3,
@@ -1040,7 +1040,7 @@
       answer: 2,
       wrong: { 0: "This is the opposite: the treatment stops abnormal loss raising the cost of good output.", 1: "The scrap account deals with scrap values, not the cost of the loss.", 3: "Normal loss is valued at scrap value, never full cost." },
       why: "Abnormal loss is unexpected and controllable. Valuing it like good output keeps the unit cost at what an efficient process costs and shows the loss separately for managers to act on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-14", o: "c3d", type: "num", marks: 2, diff: 3,
@@ -1055,7 +1055,7 @@
         "Output = 10,950 × $4.9074 = $53,736.11, or $53,736."
       ],
       why: "All output, including the abnormal gain, is valued at the cost per expected unit; the gain is debited to the process account so the account balances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-15", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -1064,7 +1064,7 @@
       answer: 1,
       wrong: { 0: "Output below expected output means an abnormal loss.", 2: "A better scrap price changes scrap income; it is not an abnormal gain.", 3: "Setting normal loss at nil does not by itself create a gain." },
       why: "An abnormal gain is the amount by which actual loss falls short of normal loss, so actual output is higher than expected output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c3e: joint products and by-products
     {
@@ -1074,7 +1074,7 @@
       answer: 2,
       wrong: { 0: "An output with a significant sales value is a joint product.", 1: "A by-product comes from the same process as the main products, not a separate one.", 3: "Lost input with no value is normal loss, not a by-product." },
       why: "A by-product arises from the same process as the main products but has a small sales value relative to them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-02", o: "c3e", type: "mr", marks: 2, diff: 1,
@@ -1083,7 +1083,7 @@
       answer: [0, 2],
       wrong: { 1: "A small relative sales value describes a by-product.", 3: "Joint costs are shared, so they can only be apportioned on a chosen basis, never traced exactly.", 4: "Joint products may be sold at split-off or processed further." },
       why: "Joint products come out of one process from the same inputs and become separately identifiable only at the split-off point; each has a significant sales value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-03", o: "c3e", type: "num", marks: 2, diff: 1,
@@ -1091,7 +1091,7 @@
       answer: { value: 31500, dp: 0, unit: "$" },
       steps: ["Total output: 12,000 + 9,000 + 3,000 = 24,000 litres.", "Beta's share: 9,000 ÷ 24,000 = 0.375.", "Joint cost to Beta: 0.375 × 84,000 = $31,500."],
       why: "The physical units method shares joint costs in proportion to the quantity of each product at the split-off point.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-04", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1101,7 +1101,7 @@
       answer: 2,
       wrong: { 0: "This uses physical units: 2,000 ÷ 7,000 × 81,000.", 1: "This splits the joint cost equally among the three products.", 3: "This weights by price per kg alone (10 ÷ 29), ignoring the quantity of each product." },
       why: "Sales values at split-off: X $20,000, Y $20,000, Z $14,000, total $54,000. Y's share: 20,000 ÷ 54,000 × 81,000 = $30,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-05", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1109,7 +1109,7 @@
       answer: { value: 58750, dp: 0, unit: "$" },
       steps: ["By-product income: 400 × 5 = $2,000.", "Net joint cost: 96,000 − 2,000 = $94,000.", "Main product output: 5,000 + 3,000 = 8,000 kg (the by-product is left out).", "M's share: 5,000 ÷ 8,000 × 94,000 = $58,750."],
       why: "By-product income reduces the cost of the process before it is shared, and the by-product takes no share of joint costs itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-06", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1118,7 +1118,7 @@
       answer: 3,
       wrong: { 0: "Adding income to a cost has the wrong sign: it would overstate the joint costs.", 1: "Abnormal loss records losses above the normal level, not sales of a by-product.", 2: "A by-product has a small sales value, not none, and that income must be accounted for." },
       why: "In MA, income from a by-product is usually deducted from the cost of the process, like scrap value, so the main products carry a lower net joint cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-07", o: "c3e", type: "match", marks: 2, diff: 2,
@@ -1127,16 +1127,16 @@
       cols: ["Joint product", "By-product", "Normal loss"],
       answer: [0, 0, 1, 2],
       why: "Planks and posts both earn a significant share of revenue, so they are joint products. Sawdust earns little, so it is a by-product. An expected loss with no value is normal loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-08", o: "c3e", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about apportioning joint costs. (1) Under the physical units method, every joint product earns the same profit margin. (2) Under the sales value at split-off method, every joint product sold at split-off earns the same profit margin. Which statements are true?",
+      stem: "Consider these statements about apportioning joint costs:\n1. Under the physical units method, every joint product earns the same profit margin.\n2. Under the sales value at split-off method, every joint product sold at split-off earns the same profit margin.\nWhich is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
       wrong: { 0: "Statement 1 is false: physical units give every product the same cost per unit, so margins differ unless prices are equal.", 2: "Statement 1 is false: physical units give the same cost per unit, not the same margin.", 3: "Statement 2 is true: costs shared in proportion to sales value leave every product the same margin %." },
       why: "When costs are shared in proportion to sales value, cost ÷ sales is the same for every product, so the margin % is equal. Physical units equalise cost per unit instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-09", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1144,7 +1144,7 @@
       answer: { value: 3, dp: 2, unit: "$" },
       steps: ["Sales values: S 3,000 × 12 = $36,000; T 6,000 × 4 = $24,000; total $60,000.", "T's share: 24,000 ÷ 60,000 × 45,000 = $18,000.", "Per unit: 18,000 ÷ 6,000 = $3.00."],
       why: "The sales value method weights each product by units × price at split-off, then the product's share is divided by its own output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-10", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1153,7 +1153,7 @@
       answer: 1,
       wrong: { 0: "This uses the sales value method: P's cost would be 32 ÷ 62 × 50,000 = $25,806.", 2: "This splits the joint cost equally, $25,000 to each product.", 3: "This is P's revenue with no joint cost charged at all." },
       why: "Physical units: P gets 8,000 ÷ 10,000 × 50,000 = $40,000. P's revenue is 8,000 × $4 = $32,000, so P shows a loss of $8,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-11", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1162,7 +1162,7 @@
       answer: 0,
       wrong: { 1: "Joint costs are the same whatever is decided after split-off, so they are irrelevant to that decision.", 2: "Any basis of sharing is arbitrary, so no share is the true cost of a product.", 3: "Joint costs are controlled for the process as a whole, not through the shares." },
       why: "Joint costs must be shared out so that inventory of each product can be valued and its profit reported. The shares are arbitrary and no guide to decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-12", o: "c3e", type: "num", marks: 2, diff: 3,
@@ -1171,7 +1171,7 @@
       answer: { value: 18947, dp: 0, unit: "$" },
       steps: ["NRV of J: 2,000 × 30 − 20,000 = $40,000.", "NRV of K: 4,000 × 10 − 4,000 = $36,000.", "Total NRV: $76,000.", "K's share: 36,000 ÷ 76,000 × 40,000 = $18,947.37, so $18,947."],
       why: "With no split-off price, each product is weighted by its net realisable value: what it will sell for less the costs still to be spent on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-13", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1180,7 +1180,7 @@
       answer: 1,
       wrong: { 0: "Joint products and by-products may each be processed further or not.", 2: "A small quantity of a valuable output is still a joint product: value decides, not quantity.", 3: "Both joint products and by-products are usually sold outside." },
       why: "An output with a significant sales value is a joint product; one with a small value relative to the others is a by-product. The judgement rests on relative sales value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-14", o: "c3e", type: "match", marks: 2, diff: 2,
@@ -1189,7 +1189,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Joint costs arise up to split-off. Costs after split-off belong to the product processed. By-product income reduces joint costs instead of taking a share. The method only moves profit between products; the total is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3e-15", o: "c3e", type: "num", marks: 2, diff: 3,
@@ -1197,7 +1197,7 @@
       answer: { value: 9.28, dp: 2, unit: "$" },
       steps: ["Net joint cost: 120,000 − 4,000 = $116,000.", "Sales values: D 10,000 × 9 = $90,000; E 5,000 × 12 = $60,000; total $150,000.", "E's share: 60,000 ÷ 150,000 × 116,000 = $46,400.", "Per unit: 46,400 ÷ 5,000 = $9.28."],
       why: "Deduct the by-product income first, then share the net joint cost in proportion to sales value at split-off and divide by E's output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3f: further processing
@@ -1208,7 +1208,7 @@
       answer: 3,
       wrong: { 0: "Joint costs are incurred whatever is decided, so the share is irrelevant.", 1: "The joint process plant is used either way, so its depreciation does not change.", 2: "Rent payable whatever is decided does not change with the decision." },
       why: "Only costs that arise because of further processing are relevant. Extra materials are bought only if the product is processed further.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-02", o: "c3f", type: "num", marks: 2, diff: 1,
@@ -1216,7 +1216,7 @@
       answer: { value: 3500, dp: 0, unit: "$" },
       steps: ["Incremental revenue: 5,000 × (9.20 − 6.00) = $16,000.", "Incremental cost: 5,000 × 2.50 = $12,500.", "Increase in profit: 16,000 − 12,500 = $3,500."],
       why: "Process further when the extra revenue over the split-off price exceeds the extra cost of processing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-03", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1225,7 +1225,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the $6,000 of fixed costs, which arise only if V is processed.", 2: "This also deducts the $20,000 of joint costs, which are paid either way.", 3: "This counts only the extra revenue and leaves out all further processing costs." },
       why: "Incremental revenue 8,000 × 3 = $24,000, less variable costs 8,000 × 1.75 = $14,000 and specific fixed costs $6,000: a $4,000 increase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-04", o: "c3f", type: "mr", marks: 2, diff: 1,
@@ -1234,7 +1234,7 @@
       answer: [1, 3],
       wrong: { 0: "Joint costs are the same whatever is decided, so their share is irrelevant.", 2: "The method only moves joint costs between products; it never changes the decision.", 4: "This profit includes an arbitrary share of joint costs, which is irrelevant." },
       why: "The decision compares incremental revenue (final value less split-off value) with incremental costs, so the split-off price and the extra processing costs are what matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-05", o: "c3f", type: "match", marks: 2, diff: 2,
@@ -1244,7 +1244,7 @@
       cols: ["Process further", "Sell at split-off"],
       answer: [1, 0, 0, 1],
       why: "Compare extra revenue with further costs, ignoring joint costs. A: 7,000 vs 9,000, sell. B: 14,000 vs 12,000, process. C: 11,000 vs 10,500, process. D: 5,000 vs 6,000, sell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-06", o: "c3f", type: "num", marks: 2, diff: 3,
@@ -1252,16 +1252,16 @@
       answer: { value: 1500, dp: 0, unit: "$" },
       steps: ["Relevant further cost per litre: 2.40 − 0.60 = $1.80.", "Incremental revenue: 10,000 × (4.95 − 3.00) = $19,500.", "Incremental cost: 10,000 × 1.80 = $18,000.", "Increase in profit: 19,500 − 18,000 = $1,500."],
       why: "Absorbed general overhead does not change with the decision, so only the $1.80 that is spent because of processing is relevant. Using $2.40 would wrongly show a fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-07", o: "c3f", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about further processing decisions. (1) Changing from physical units to sales value apportionment of joint costs can change whether a product should be processed further. (2) If the incremental revenue from processing further exceeds the incremental costs, processing further raises total profit. Which statements are true?",
+      stem: "Consider these statements about further processing decisions:\n1. Changing from physical units to sales value apportionment of joint costs can change whether a product should be processed further.\n2. If the incremental revenue from processing further exceeds the incremental costs, processing further raises total profit.\nWhich is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
       wrong: { 0: "Statement 1 is false: joint costs are irrelevant, so how they are shared cannot change the decision; statement 2 is true.", 2: "Statement 1 is false: the apportionment method has no effect on incremental revenue or costs.", 3: "Statement 2 is true: it is the decision rule for further processing." },
       why: "The decision rests only on incremental revenue and incremental costs. Joint costs and their apportionment are the same whatever is decided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-08", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1270,7 +1270,7 @@
       answer: 2,
       wrong: { 0: "This covers the further cost only and ignores the $5 split-off revenue given up.", 1: "This is the split-off price and ignores the further processing costs.", 3: "This also adds the joint cost share of $4 per unit, which is paid either way." },
       why: "The processed product must recover the split-off price given up ($5) plus the further cost per unit (18,000 ÷ 6,000 = $3): $8.00.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-09", o: "c3f", type: "mc", marks: 2, diff: 1,
@@ -1279,7 +1279,7 @@
       answer: 0,
       wrong: { 1: "Joint costs are paid either way, so they are not given up or caused by the choice.", 2: "The final price is the benefit of processing further, not its cost.", 3: "Absorbed overheads that are paid anyway are not a cost of the choice." },
       why: "An opportunity cost is the benefit given up by choosing one option. By processing further the firm gives up the revenue from selling at split-off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-10", o: "c3f", type: "num", marks: 2, diff: 3,
@@ -1287,7 +1287,7 @@
       answer: { value: 1000, dp: 0, unit: "$" },
       steps: ["Incremental revenue: 2,000 × (24.50 − 14.00) = $21,000.", "Variable further costs: 2,000 × (3 + 5) = $16,000.", "Specific fixed cost: supervisor $4,000.", "Absorbed overhead is left out, as its total does not change.", "Increase in profit: 21,000 − 16,000 − 4,000 = $1,000."],
       why: "Relevant costs are those caused by processing further: materials, labour and the supervisor hired for it. Absorbed overhead with an unchanged total is not relevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-11", o: "c3f", type: "mc", marks: 2, diff: 3,
@@ -1296,7 +1296,7 @@
       answer: 3,
       wrong: { 0: "G's loss comes from an arbitrary share of joint costs that would still be paid by the other products.", 1: "Joint costs do not change, but G's $8,000 of revenue would be lost.", 2: "G's share of joint costs would not be saved; it would simply move to the other products." },
       why: "Joint costs are unchanged whatever is done with G, so throwing G away loses only its $8,000 of revenue. Apportioned losses are no guide to decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-12", o: "c3f", type: "num", marks: 2, diff: 3,
@@ -1305,7 +1305,7 @@
       answer: { value: 8000, dp: 0, unit: "$" },
       steps: ["P: extra revenue 40,000 − 25,000 = 15,000 > further cost 12,000, so process: net $28,000.", "Q: extra revenue 38,000 − 30,000 = 8,000 < further cost 10,000, so sell at split-off: $30,000.", "Total net revenue: 28,000 + 30,000 = $58,000.", "Profit: 58,000 − 50,000 = $8,000."],
       why: "Decide each product on its incremental revenue and costs, then deduct the joint costs once from the total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-13", o: "c3f", type: "match", marks: 2, diff: 2,
@@ -1314,7 +1314,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [1, 0, 1, 0],
       why: "Relevant items change with the decision: extra packaging is bought only if refined, and the split-off revenue is given up. Joint costs and a fixed recharge are the same either way.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-14", o: "c3f", type: "mc", marks: 2, diff: 3,
@@ -1323,7 +1323,7 @@
       answer: 2,
       wrong: { 0: "This ignores the 20% loss, as if all 5,000 kg were sold at $18.", 1: "This charges the $3 cost only on the 4,000 kg of output instead of the 5,000 kg input.", 3: "This leaves out the $50,000 revenue given up by not selling at split-off." },
       why: "Output 5,000 × 80% = 4,000 kg × $18 = $72,000. Less split-off revenue $50,000 and further costs 5,000 × $3 = $15,000: a $7,000 increase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3f-15", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1332,7 +1332,7 @@
       answer: 0,
       wrong: { 1: "Being fixed is not the reason: a fixed cost incurred only if processed is relevant.", 2: "Even a precise share would still be paid either way, so accuracy is not the point.", 3: "Their size does not matter; they are ignored because they do not change." },
       why: "Relevant costs are future costs that change with the decision. The joint process costs the same whether the product is sold at split-off or processed further.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3g: service organisations and service costing
@@ -1343,7 +1343,7 @@
       cols: ["Intangibility", "Simultaneity", "Perishability", "Heterogeneity"],
       answer: [2, 1, 3, 0],
       why: "An empty room is lost capacity (perishability). Made and used together is simultaneity. Varying each time is heterogeneity. Having no physical form is intangibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-02", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1352,7 +1352,7 @@
       answer: 2,
       wrong: { 0: "A hospital provides care, a service, and may cost it per patient-day.", 1: "A bus operator provides transport, a service, and may cost it per passenger-km.", 3: "A hotel chain provides accommodation, a service, and may cost it per room-night." },
       why: "A car manufacturer makes physical goods, so its main output is costed with job, batch or process methods. It might still use service costing for internal services.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-03", o: "c3g", type: "mr", marks: 2, diff: 1,
@@ -1361,7 +1361,7 @@
       answer: [0, 3],
       wrong: { 1: "An assembly line makes goods, not an internal service.", 2: "A job done to an outside customer's order is costed by job costing.", 4: "A batch of identical goods is costed by batch costing." },
       why: "A canteen and an IT help desk serve other parts of the organisation, so service costing can find their cost per unit and charge it to users.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-04", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1370,7 +1370,7 @@
       answer: 1,
       wrong: { 0: "Varying each time is heterogeneity.", 2: "Having no physical form is intangibility.", 3: "Being made and used together is simultaneity." },
       why: "Perishability means a service cannot be stored: capacity not used when it is available, such as an empty seat, is lost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-05", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1379,7 +1379,7 @@
       answer: 3,
       wrong: { 0: "Services use little material; staff are usually the largest cost.", 1: "Output is intangible, so costs are mostly indirect and hard to trace.", 2: "Services cannot be stored, so there is little or no inventory of output." },
       why: "Services depend on people and facilities, so staff costs and fixed, largely indirect overheads dominate, while materials are small.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-06", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -1388,16 +1388,16 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Services are perishable, so they cannot be stored. Manufacturers use service costing for internal services. Every service needs a cost unit to measure cost per unit. Varying delivery makes standards harder to set.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-07", o: "c3g", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements. (1) Because of simultaneity, a service usually cannot be checked for quality before the customer receives it. (2) Because of intangibility, a service cannot be given a price. Which statements are true?",
+      stem: "Consider these statements:\n1. Because of simultaneity, a service usually cannot be checked for quality before the customer receives it.\n2. Because of intangibility, a service cannot be given a price.\nWhich is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is false: services are priced all the time; intangibility only means they have no physical form. Statement 1 is true.", 2: "Statement 2 is false: intangible services such as advice and transport are priced.", 3: "Statement 1 is true: a service made as it is used cannot be inspected first." },
       why: "Simultaneity means the service is produced as it is consumed, so there is no chance to inspect it first. Intangibility does not stop a service being priced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-08", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1406,7 +1406,7 @@
       answer: 2,
       wrong: { 0: "Perishability is about services that cannot be stored, not about variation.", 1: "Intangibility is about having no physical form.", 3: "Simultaneity is about being made and used at the same time." },
       why: "Heterogeneity means a service varies each time it is delivered, depending on who provides it and for whom, which makes standard times hard to set.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-09", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1415,7 +1415,7 @@
       answer: 0,
       wrong: { 1: "Services cannot be stored, so there is no inventory of maintenance.", 2: "An internal department serves the company itself, not outside customers.", 3: "Machines are valued at cost less depreciation, not by the maintenance department's cost." },
       why: "Costing internal services lets an organisation charge users for what they use, control cost and compare with the price of buying the service from outside.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-10", o: "c3g", type: "mr", marks: 2, diff: 1,
@@ -1424,7 +1424,7 @@
       answer: [1, 3],
       wrong: { 0: "Services are heterogeneous: each delivery varies.", 2: "Services cannot be stored; that is perishability.", 4: "Services vary from one delivery to the next, so quality is not uniform." },
       why: "Services have no physical form (intangibility) and cannot be stored (perishability); they are also simultaneous and heterogeneous.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-11", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -1433,7 +1433,7 @@
       cols: ["Job", "Batch", "Process", "Service"],
       answer: [0, 2, 3, 1],
       why: "Work to one customer's order is a job. Continuous output through stages is process costing. Carrying passengers is a service. A run of identical items is a batch.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-12", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1442,7 +1442,7 @@
       answer: 3,
       wrong: { 0: "Services are perishable: an empty seat cannot be kept as inventory.", 1: "Capacity not used tonight is lost; its cost belongs to tonight's show.", 2: "The show's mostly fixed costs fall on fewer seats sold, so cost per seat sold rises." },
       why: "Because services are perishable, the cost of unused capacity cannot be stored and falls on the seats actually sold, so cost per seat sold exceeds cost per seat available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-13", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1451,7 +1451,7 @@
       answer: 1,
       wrong: { 0: "Heterogeneity means each delivery varies.", 2: "Perishability means the service cannot be stored.", 3: "Intangibility means it has no physical form." },
       why: "Simultaneity, also called inseparability, means a service is produced and consumed at the same time, so the customer is usually present as it is made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-14", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1460,7 +1460,7 @@
       answer: 0,
       wrong: { 1: "Cost has nothing to do with whether output can be stored.", 2: "No rule forbids it; there is simply nothing to store.", 3: "Many services are paid for after delivery, and payment timing does not decide inventory." },
       why: "A service is produced as it is consumed and cannot be stored, so there is no finished output to hold in inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-15", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1469,7 +1469,7 @@
       answer: 2,
       wrong: { 0: "Service costing applies to internal services as well as to those sold outside.", 1: "Washing linen is a service to the wards, not material used in them.", 3: "Intangible output can still be measured by a suitable cost unit, such as kg washed." },
       why: "The laundry provides a service to other departments. Its total cost divided by a measure such as kg washed gives a rate to charge each ward for what it uses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c3h: unit cost measures and service cost analysis
@@ -1480,7 +1480,7 @@
       answer: [1, 3],
       wrong: { 0: "A meal is a single measure, not two multiplied.", 2: "A student is a single measure.", 4: "A call is a single measure." },
       why: "A composite cost unit combines two measures: tonnes and kilometres, or patients and days. The others count one thing only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-02", o: "c3h", type: "match", marks: 2, diff: 1,
@@ -1489,7 +1489,7 @@
       cols: ["Occupied room-night", "Passenger-km", "Tonne-km", "Patient-day"],
       answer: [2, 0, 3, 1],
       why: "Haulage cost depends on weight and distance (tonne-km), hotel cost on rooms filled each night, ward cost on patients and days of care, and bus cost on passengers and distance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-03", o: "c3h", type: "num", marks: 2, diff: 1,
@@ -1498,7 +1498,7 @@
       answer: { value: 2130, dp: 0, unit: "tonne-km" },
       steps: ["Journey 1: 4 × 150 = 600.", "Journey 2: 6 × 80 = 480.", "Journey 3: 2.5 × 240 = 600.", "Journey 4: 5 × 90 = 450.", "Total: 600 + 480 + 600 + 450 = 2,130 tonne-km."],
       why: "Tonne-km are worked out journey by journey, load × distance, then added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-04", o: "c3h", type: "mc", marks: 2, diff: 2,
@@ -1508,7 +1508,7 @@
       answer: 1,
       wrong: { 0: "This multiplies total tonnes (20) by total km (370), giving 7,400 tonne-km.", 2: "This is cost per km (4,040 ÷ 370), ignoring the loads.", 3: "This is cost per tonne (4,040 ÷ 20), ignoring the distances." },
       why: "Tonne-km: 500 + 800 + 720 = 2,020. Cost per tonne-km: 4,040 ÷ 2,020 = $2.00.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-05", o: "c3h", type: "num", marks: 2, diff: 2,
@@ -1516,7 +1516,7 @@
       answer: { value: 30, dp: 2, unit: "$" },
       steps: ["Room-nights available: 80 × 30 = 2,400.", "Occupied room-nights: 2,400 × 75% = 1,800.", "Cost per occupied room-night: 54,000 ÷ 1,800 = $30.00."],
       why: "The cost unit counts rooms actually occupied, so available room-nights are reduced by the occupancy rate before dividing total cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-06", o: "c3h", type: "mc", marks: 2, diff: 2,
@@ -1525,7 +1525,7 @@
       answer: 3,
       wrong: { 0: "This uses the 50 seats instead of the 40 passengers carried.", 1: "This is cost per passenger journey (8,640 ÷ 1,920), ignoring distance.", 2: "This is cost per bus-km (8,640 ÷ 1,440), ignoring passengers." },
       why: "Passenger-km: 8 × 6 = 48 trips × 40 passengers × 30 km = 57,600. Cost per passenger-km: 8,640 ÷ 57,600 = $0.15.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-07", o: "c3h", type: "mc", marks: 2, diff: 1,
@@ -1534,7 +1534,7 @@
       answer: 3,
       wrong: { 0: "Tonne-km need both loads and distances, so they take more work to count.", 1: "Fuel is part of the total cost divided by tonne-km.", 2: "Cost per tonne-km uses total cost, fixed costs included." },
       why: "A cost unit should reflect what drives cost. A haulier's costs rise with both the weight carried and the distance travelled, so a composite unit captures both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-08", o: "c3h", type: "num", marks: 2, diff: 2,
@@ -1543,7 +1543,7 @@
       answer: { value: 120, dp: 2, unit: "$" },
       steps: ["Total cost: 62,000 + 11,500 + 8,900 + 14,800 = $97,200.", "Patient-days: 30 beds × 30 days × 90% = 810.", "Cost per patient-day: 97,200 ÷ 810 = $120.00."],
       why: "Add every cost for the period, then divide by the patient-days actually provided: beds × days × occupancy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-09", o: "c3h", type: "mc", marks: 2, diff: 3,
@@ -1552,7 +1552,7 @@
       answer: 0,
       wrong: { 1: "This treats all costs as variable, so the cost per meal stays at 36,000 ÷ 12,000.", 2: "This treats all costs as fixed: 36,000 ÷ 15,000.", 3: "This is the food cost per meal only, leaving out the fixed costs." },
       why: "Food is $1.50 a meal: 15,000 × 1.50 = $22,500. Fixed costs stay $18,000. Total $40,500 ÷ 15,000 = $2.70 per meal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-10", o: "c3h", type: "match", marks: 2, diff: 2,
@@ -1561,7 +1561,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Tonne-km are found journey by journey, not from totals. Composite units multiply two measures. Fixed costs spread over more occupied nights lower the unit cost. Several units may suit a service; choose the one that fits what drives cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-11", o: "c3h", type: "num", marks: 2, diff: 2,
@@ -1570,7 +1570,7 @@
       answer: { value: 1.15, dp: 2, unit: "$" },
       steps: ["Fixed costs: 36,000 + 9,000 + 3,000 = $48,000.", "Variable costs: 60,000 × (0.25 + 0.10) = $21,000.", "Total cost: 48,000 + 21,000 = $69,000.", "Cost per km: 69,000 ÷ 60,000 = $1.15."],
       why: "Cost per unit is total cost for the period, fixed and variable together, divided by the units provided in it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-12", o: "c3h", type: "mc", marks: 2, diff: 1,
@@ -1579,7 +1579,7 @@
       answer: 2,
       wrong: { 0: "Food bought is an input, not the service provided, and ignores staff costs.", 1: "The number of canteen staff measures an input, not the output.", 3: "Floor space measures the size of the canteen, not what it provides." },
       why: "A cost unit should measure the service provided and what drives its cost. A canteen provides meals, so cost per meal served fits best.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-13", o: "c3h", type: "num", marks: 2, diff: 2,
@@ -1588,7 +1588,7 @@
       answer: { value: 0.2, dp: 2, unit: "$" },
       steps: ["Journey 1: 45 × 120 = 5,400.", "Journey 2: 30 × 300 = 9,000.", "Journey 3: 52 × 80 = 4,160.", "Total: 18,560 passenger-km.", "Cost per passenger-km: 3,712 ÷ 18,560 = $0.20."],
       why: "Passenger-km are found journey by journey, passengers × distance, then added, and total cost is divided by the total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-14", o: "c3h", type: "mc", marks: 2, diff: 3,
@@ -1597,16 +1597,16 @@
       answer: 3,
       wrong: { 0: "$40.00 is the new cost per occupied room-night, not the fall.", 1: "This takes 15% of the old cost of $50, as if cost fell in proportion to the rise in occupancy.", 2: "This divides by rooms available (1,500), which does not change with occupancy." },
       why: "At 60%: 1,500 × 60% = 900 room-nights, 45,000 ÷ 900 = $50. At 75%: 1,125, 45,000 ÷ 1,125 = $40. The fall is $10.00.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3h-15", o: "c3h", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements. (1) Cost per patient-day ignores how much care each patient needs, so comparing wards on it needs care. (2) A service's cost per unit is its total cost for the period divided by the cost units provided in the period. Which statements are true?",
+      stem: "Consider these statements:\n1. Cost per patient-day ignores how much care each patient needs, so wards should be compared on it with caution.\n2. A service's cost per unit is its total cost for the period divided by the cost units provided in the period.\nWhich is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
       wrong: { 0: "Statement 2 is also true: it is the basic calculation of service cost per unit.", 1: "Statement 1 is also true: a patient-day in intensive care uses far more than one on a general ward.", 3: "Both statements are true." },
       why: "Cost per unit is total cost ÷ units provided, but units such as patient-days hide differences in the work each needs, so comparisons must be of like with like.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
