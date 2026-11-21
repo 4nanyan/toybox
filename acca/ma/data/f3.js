@@ -723,7 +723,7 @@
           answer: [1, 4],
           wrong: {
             0: "Work study applies to any repeated task, including cleaning.",
-            2: "Staff paid by the hour are a variable cost here; and the word always overstates it.",
+            2: "Fewer paid hours lower a cost that varies with rooms cleaned; fixed costs need not fall at all.",
             3: "Costs can still be compared with a budget reset at the new standard."
           },
           why: "Cost reduction must keep quality, so faster cleaning that leaves rooms worse is false economy. Staff who fear for their jobs may resist, a common problem with cost reduction.",
