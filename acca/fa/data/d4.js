@@ -82,7 +82,7 @@
           "Cost = $45,000 + $1,200 + $2,300 + $500 = $49,000.",
           "Training ($800) and the maintenance contract ($1,500) are expenses in profit or loss."
         ],
-        answer: "The machine is capitalised at $49,000; $2,300 of the spending is revenue expenditure."
+        answer: "The machine is capitalised at $49,000; training and the maintenance contract, $2,300 in all, are revenue expenditure."
       },
       traps: [
         { wrong: "Staff training on a new machine is part of its cost.", right: "Training is an expense: it does not bring the machine itself to working condition." },
@@ -159,7 +159,7 @@
         { h: "The formula", t: "**Gain or loss = disposal proceeds - carrying amount at the date of disposal.** Proceeds above the carrying amount give a gain; below it, a loss." },
         { h: "Carrying amount", t: "Carrying amount = **cost - accumulated depreciation** to the date of disposal. Use the business's policy for depreciation in the year of disposal (for example, none in the year of sale)." },
         { h: "Net proceeds", t: "Costs of selling or removing the asset **reduce** the proceeds: subtract them before comparing with the carrying amount." },
-        { h: "What it means", t: "A loss shows the asset was **under-depreciated**; a gain that it was **over-depreciated**. Both are adjustments to earlier depreciation, shown in profit or loss, not in sales revenue." },
+        { h: "What it means", t: "A gain or loss often shows that the asset was **over-** or **under-depreciated**, though a price above or below its value plays a part too. Either way it is shown in profit or loss, not in sales revenue." },
         { h: "Part exchange", t: "When an old asset is traded in for a new one, the **trade-in allowance** is the old asset's **proceeds**. The new asset is recorded at its **full price**, not the cash paid." },
         { h: "Part-exchange entries", t: "**Dr New asset cost** (full price), **Cr Disposal** (allowance), **Cr Bank** or Other payables (the balance paid). The old asset's cost and depreciation go through the disposal account as usual." }
       ],
@@ -372,7 +372,7 @@
       answer: 2,
       wrong: { 0: "Flour is held to be used up in production within the operating cycle: inventory, a current asset.", 1: "Amounts owed by customers are receivables, collected within the year: a current asset.", 3: "Cash at bank is a current asset." },
       why: "The van is held for use in the business over several years, not for resale, so it is a tangible non-current asset (property, plant and equipment).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "match", marks: 2, diff: 1,
@@ -386,7 +386,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Non-current assets are held for use over more than one period; tangible ones have physical form, and IAS 16 includes items held for production, rental or administration. Items held for resale are inventory whatever their price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-03", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       answer: 3,
       wrong: { 0: "The forecourt cars are held for sale in the ordinary course of business, so they are inventory.", 1: "The two test-drive cars are used in the business over time, not held for sale.", 2: "This swaps the two: purpose decides, and the cars for sale are held to be sold." },
       why: "Classification depends on why an asset is held. Cars held for sale are inventory (current assets); cars kept for use in the business are non-current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
       answer: [0, 2],
       wrong: { 1: "Items held for sale in the ordinary course of business are inventory.", 3: "A business may set a minimum for convenience, but cost is not part of the definition.", 4: "An asset bought on credit is still property, plant and equipment; payment is not part of the definition." },
       why: "IAS 16 defines property, plant and equipment as tangible items held for use in production or supply, for rental or for administration, and expected to be used during more than one period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-05", o: "d4a", type: "match", marks: 2, diff: 1,
@@ -424,7 +424,7 @@
       cols: ["Non-current asset", "Current asset"],
       answer: [0, 1, 1, 0],
       why: "The presses and the land are held for use over many years: non-current. Paper is inventory to be used within the operating cycle and amounts owed by customers are receivables: both current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
       answer: 1,
       wrong: { 0: "Six months is too short: the test is twelve months (or the normal operating cycle).", 2: "Two years is too long; an asset realised in two years is non-current.", 3: "Five years is far beyond the twelve-month test." },
       why: "Current assets are expected to be realised, sold or used up within twelve months after the reporting date, or within the normal operating cycle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -442,7 +442,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a patent is a legal right without physical substance.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: tangible means having physical form." },
       why: "Tangible assets can be touched: buildings, machines, vehicles. A patent is a right with no physical form, so it is an intangible non-current asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -451,7 +451,7 @@
       answer: 1,
       wrong: { 0: "A prepayment is used up within the year: a current asset.", 2: "Fees owed are receivables, collected within the year: a current asset.", 3: "Cash is a current asset." },
       why: "The office building is held for use over many years and not for sale, so it is a non-current asset (property, plant and equipment).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       cols: ["Tangible non-current asset", "Intangible non-current asset", "Current asset"],
       answer: [0, 1, 2, 0],
       why: "Lorries and racking are physical items used over years: tangible non-current assets. The patent is a right without physical form: intangible. Fuel held for resale is inventory: a current asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-10", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: 1,
       wrong: { 0: "Neither legal title nor payment is a recognition criterion; assets bought on credit are recognised.", 2: "A cost limit is a business's own convenience, and IAS 16 asks for use over more than one period, not five years.", 3: "Insurance and the register are controls, not recognition criteria." },
       why: "IAS 16 recognises an item when it is probable that future economic benefits will flow to the business and its cost can be measured reliably.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-11", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       answer: 1,
       wrong: { 0: "Byte Shack holds its laptops for sale, so they are inventory.", 2: "This swaps the two: the seller holds inventory, the user holds non-current assets.", 3: "Harcourt uses its laptops in the business over several years, so they are non-current assets." },
       why: "The same item is classified by the purpose it serves: held for sale it is inventory; held for use over more than one period it is a non-current asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-12", o: "d4a", type: "mr", marks: 2, diff: 1,
@@ -497,7 +497,7 @@
       answer: [0, 2],
       wrong: { 1: "Fees owed are receivables: a current asset.", 3: "Cash is a current asset.", 4: "Goods held for sale are inventory: a current asset." },
       why: "The chairs and the X-ray machine are physical items used in the practice over several years, so they are tangible non-current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-13", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -505,13 +505,13 @@
       options: [
         "Because the machine could later be sold for more than it cost",
         "Because the machine was bought with cash rather than on credit",
-        "Its benefits come over several years, so its cost is spread over them",
+        "Because its benefits come over several years, so its cost is spread over them",
         "Because only expenses below a set amount may be charged to profit or loss"
       ],
       answer: 2,
       wrong: { 0: "A possible later sale is not the reason; most machines are used until worn out.", 1: "How the machine was paid for does not affect whether it is an asset.", 3: "There is no such rule; large expenses are still charged to profit or loss." },
       why: "Under the accruals concept, a non-current asset's cost is matched with the periods that benefit from it, through depreciation, rather than expensed at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "match", marks: 2, diff: 1,
@@ -520,7 +520,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Ovens and land are physical items used over years: tangible non-current assets. Food is inventory used up within days, and unpaid bills are receivables: both current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4b: capital and revenue expenditure
@@ -531,7 +531,7 @@
       cols: ["Capital expenditure", "Revenue expenditure"],
       answer: [0, 1, 0, 1],
       why: "An extension and the installation of a new machine create or improve non-current assets: capital. Repainting and servicing keep existing assets at their present standard: revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-02", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
         "Training ($900) and insurance ($1,100) are expenses."
       ],
       why: "Cost under IAS 16 is the purchase price less trade discount plus costs needed to bring the asset to working condition. Recoverable sales tax, training and running costs are excluded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 2,
       wrong: { 0: "Recoverable sales tax of $12,000 has been included; a registered business reclaims it.", 1: "The maintenance contract ($4,000) is a running cost, charged to profit or loss over the two years.", 3: "Delivery and site preparation are directly attributable and belong in cost." },
       why: "Cost = price $60,000 + delivery $2,000 + site preparation $3,000 = $65,000. Recoverable sales tax and the maintenance contract are left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-04", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       answer: 1,
       wrong: { 0: "Nell is not registered, so she cannot reclaim the $4,000 tax; it is part of cost.", 2: "Road tax is a running cost of using the van, charged as an expense.", 3: "Delivery ($400) is directly attributable and belongs in cost." },
       why: "For a business that cannot reclaim sales tax, the tax is part of cost: $20,000 + $4,000 + $400 delivery = $24,400. Road tax is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-05", o: "d4b", type: "mr", marks: 2, diff: 1,
@@ -580,7 +580,7 @@
       answer: [0, 2],
       wrong: { 1: "Legal fees on buying land are directly attributable to acquiring it: capital.", 3: "The architect's fee is part of the cost of building the warehouse: capital.", 4: "A new server is a non-current asset acquired: capital." },
       why: "New tyres and a roof repair keep existing assets at their existing standard, so they are revenue expenditure charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-06", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -594,7 +594,7 @@
       answer: 3,
       wrong: { 0: "This is the effect of expensing capital spending, the opposite error.", 1: "The repair was added to the asset, so assets are too high, not too low.", 2: "The expense is missing from profit or loss, so profit is too high." },
       why: "A repair is revenue expenditure. Capitalising it leaves $6,000 out of expenses (profit overstated) and adds it to the asset's cost (non-current assets overstated).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-07", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -603,7 +603,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the nature of the spending, not its size, decides.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: capitalised cost reaches profit or loss through depreciation." },
       why: "Capital spending is carried as an asset and depreciated. A repair keeps an asset at its existing standard, so it is revenue expenditure however much it costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-08", o: "d4b", type: "mc", marks: 2, diff: 1,
@@ -612,7 +612,7 @@
       answer: 2,
       wrong: { 0: "Revenue expenditure keeps assets at their existing standard; an extra floor improves the asset.", 1: "Deferred is not the term used for spending that improves an asset.", 3: "Operating costs run the business; they are revenue expenditure." },
       why: "An improvement that adds capacity or extends the asset's life is capital expenditure, added to the asset's cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-09", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -621,7 +621,7 @@
       answer: 0,
       wrong: { 1: "The extension must now be depreciated: $1,200 for the year is missing.", 2: "The $12,000 should be added back to profit, not deducted again.", 3: "The repair charge is removed, so profit rises; here both amounts were deducted." },
       why: "The extension is capital. Remove it from repairs (+$12,000) and charge depreciation of 10% x $12,000 = $1,200: $90,000 + $12,000 - $1,200 = $100,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-10", o: "d4b", type: "mc", marks: 2, diff: 1,
@@ -635,7 +635,7 @@
       answer: 0,
       wrong: { 1: "An opening event does not bring the asset to working condition; it is an expense.", 2: "Training is always an expense.", 3: "General overheads are not directly attributable to the asset." },
       why: "Professional fees for acquiring an asset are directly attributable costs, so they are capitalised as part of its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-11", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       answer: [1, 3],
       wrong: { 0: "Testing that the asset works is directly attributable: capital.", 2: "Delivery is directly attributable: capital.", 4: "Import duty that cannot be recovered is part of the purchase price: capital." },
       why: "Training and advertising do not bring the line itself to working condition, so IAS 16 excludes them from cost; they are expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-12", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       cols: ["Capital expenditure", "Revenue expenditure"],
       answer: [0, 1, 0, 1],
       why: "A new lorry is acquired and a tail-lift improves an existing lorry's capacity: capital. Fuel and wages are costs of running the business: revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-13", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -673,7 +673,7 @@
       answer: 0,
       wrong: { 1: "This is the effect of capitalising a repair, the opposite error.", 2: "The kiln is missing from non-current assets, so they are too low.", 3: "An extra $8,000 expense has been charged, so profit is too low." },
       why: "The kiln is capital expenditure. Expensing it charges $8,000 too much to profit (understated) and leaves it out of non-current assets (understated).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-14", o: "d4b", type: "num", marks: 2, diff: 2,
@@ -687,7 +687,7 @@
         "Redecorating, the window and insurance ($3,850) are revenue expenditure."
       ],
       why: "Acquiring assets and costs directly attributable to them are capital. Redecorating, repairs and insurance keep the business running and are expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4c: recording acquisitions and disposals
@@ -703,7 +703,7 @@
       answer: 3,
       wrong: { 0: "Purchases is for goods bought for resale; a machine for use is debited to its asset account.", 1: "Debit and credit are swapped: the asset rises (debit) and the amount owed rises (credit).", 2: "The machine was bought on credit, so no money has left the bank yet." },
       why: "A non-current asset bought on credit increases the asset (Dr Machinery) and a liability for something other than goods for resale (Cr Other payables).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-02", o: "d4c", type: "match", marks: 2, diff: 1,
@@ -712,7 +712,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "The cost leaves the asset account (Cr Plant and machinery cost) and enters the disposal account (Dr Disposal). Accumulated depreciation is moved by a separate entry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-03", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "Accumulated depreciation has a credit balance, so it is cleared by a debit; the matching credit goes to the disposal account. Profit or loss is touched only by the final balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 2, diff: 1,
@@ -735,7 +735,7 @@
       answer: 0,
       wrong: { 1: "Proceeds from selling a non-current asset are not sales revenue.", 2: "Debit and credit are swapped: money has come in, so the bank is debited.", 3: "The cost account is cleared with the asset's cost, not with the proceeds." },
       why: "Cash in is a debit to the bank. The proceeds are credited to the disposal account, where they are compared with the asset's carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-05", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
         "It is a credit to the disposal account, a loss charged to profit or loss."
       ],
       why: "The disposal account's balance is the gain or loss on disposal. Here debits exceed credits, so a $1,300 credit closes the account: a loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-06", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -764,7 +764,7 @@
       answer: 1,
       wrong: { 0: "Credits ($10,300) exceed debits ($9,600), so the result is a gain, not a loss.", 2: "The entry is the one that closes a gain: credits exceed debits, so this is not a loss.", 3: "A gain is credited to profit or loss; this entry would charge it as an expense." },
       why: "Credits of $7,200 + $3,100 = $10,300 exceed the cost of $9,600 by $700: a gain. It is closed by Dr Disposal $700, Cr Profit or loss $700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-07", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -778,7 +778,7 @@
       answer: 2,
       wrong: { 0: "A registered business reclaims the tax, so it is not part of the oven's cost.", 1: "The bank paid $48,000 including tax; the tax is a separate debit, not left out.", 3: "Debits and credits are swapped: the business paid money out." },
       why: "The oven is recorded at its net cost of $40,000; the recoverable tax of $8,000 is debited to the sales tax account; the bank is credited with the $48,000 paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-08", o: "d4c", type: "mc", marks: 2, diff: 1,
@@ -787,7 +787,7 @@
       answer: 2,
       wrong: { 0: "Only goods or services the business trades in are sales revenue.", 1: "The cost account is cleared with the van's cost, not its proceeds.", 3: "Proceeds are not taken straight to equity; only the gain or loss reaches profit." },
       why: "Proceeds go to the disposal account, which also holds the van's cost and accumulated depreciation; its balance is the gain or loss on disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-09", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
         "Balance c/d = $155,000 - $28,000 = $127,000 (a debit balance brought down)."
       ],
       why: "An asset cost account rises with additions (debits) and falls by the cost of assets disposed of (credits); the balance carried down is the difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-10", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Cost and accumulated depreciation are transferred separately, so the first statement is false. Assets bought on credit go to other payables; depreciation is cleared by a debit; debits above credits show a loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-11", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
       answer: 0,
       wrong: { 1: "The asset is recorded at its full cost when acquired, not only the part paid.", 2: "Only $4,000 has been paid; $10,000 is still owed.", 3: "The bank paid money out, so it is credited, and the equipment's cost is $14,000." },
       why: "The equipment is recorded at its full cost of $14,000; the bank falls by the $4,000 paid and other payables rise by the $10,000 still owed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-12", o: "d4c", type: "mr", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: [0, 3],
       wrong: { 1: "Accumulated depreciation is credited to the disposal account.", 2: "Proceeds are credited to the disposal account.", 4: "Insurance compensation is a form of proceeds, credited to the disposal account." },
       why: "The asset's cost and any costs of disposing of it are debits in the disposal account; depreciation and anything received are credits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-13", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -856,7 +856,7 @@
         "Balance c/d = $79,000 - $22,000 = $57,000, brought down as a credit balance."
       ],
       why: "Accumulated depreciation grows with each year's charge (credit) and falls by the depreciation on assets disposed of (debit to the account, credit to disposal).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       answer: 2,
       wrong: { 0: "The table is not stock in trade: the proceeds are not sales revenue.", 1: "Debit and credit are swapped: the amount owed to Lund is an asset, a debit.", 3: "No cash has been received yet; the buyer owes the money." },
       why: "Proceeds owed on a non-current asset sold on credit are an asset (Dr Other receivables) and are credited to the disposal account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4d: gain or loss on disposal, part exchange
@@ -883,7 +883,7 @@
         "Loss: $18,000 - $15,500 = $2,500."
       ],
       why: "The loss is the amount by which the carrying amount (cost less accumulated depreciation) exceeds the proceeds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-02", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -892,7 +892,7 @@
       answer: 2,
       wrong: { 0: "The removal costs of $1,200 have been left out; they reduce net proceeds.", 1: "Proceeds have been compared with cost; accumulated depreciation must be deducted first.", 3: "The removal costs have been added to proceeds instead of deducted." },
       why: "Carrying amount: $60,000 - $38,000 = $22,000. Net proceeds: $25,000 - $1,200 = $23,800. Gain: $23,800 - $22,000 = $1,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-03", o: "d4d", type: "num", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
         "Loss: $15,000 - $12,000 = $3,000."
       ],
       why: "In a part exchange the trade-in allowance is the old asset's proceeds; comparing it with the carrying amount gives the gain or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: 0,
       wrong: { 1: "Only the cash paid has been recorded; the allowance is also part of the price paid.", 2: "The allowance has been added on top of the full price, counting it twice.", 3: "The old van's carrying amount has been added to the cash; the allowance, not the carrying amount, is what was given." },
       why: "The new asset is recorded at its full price of $32,000: cash of $25,500 plus the old van given in part exchange at its allowance of $6,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-05", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "The allowance is part of the new van's cost (Dr Vans cost) and the old van's proceeds (Cr Disposal). No money moves for the allowance itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-06", o: "d4d", type: "mc", marks: 2, diff: 3,
@@ -931,7 +931,7 @@
       answer: 3,
       wrong: { 0: "The allowance has been compared with cost instead of carrying amount.", 1: "The whole allowance has been treated as a gain, ignoring the old tractor's carrying amount.", 2: "The sign is reversed: the allowance exceeds the carrying amount, so it is a gain." },
       why: "Carrying amount: $24,000 - $15,600 = $8,400. Proceeds (allowance) $9,000 exceed it by $600, so there is a gain of $600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-07", o: "d4d", type: "num", marks: 2, diff: 3,
@@ -944,16 +944,16 @@
         "Gain: $9,000 - $8,000 = $1,000."
       ],
       why: "Accumulated depreciation to the disposal date follows the business's policy; the gain is proceeds less the carrying amount at that date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-08", o: "d4d", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. 1: A gain on disposal of a non-current asset is included in sales revenue. 2: A loss on disposal shows that too little depreciation was charged while the asset was used. Which is correct?",
+      stem: "Consider these two statements. 1: A gain on disposal of a non-current asset is included in sales revenue. 2: A loss on disposal means that the net proceeds were less than the asset's carrying amount. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
-      wrong: { 0: "Statement 1 is false: revenue is income from ordinary trading, and a gain on disposal is shown separately.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: a loss means the carrying amount was higher than the asset proved to be worth." },
-      why: "A gain or loss on disposal corrects earlier depreciation and is shown in profit or loss apart from revenue. A loss means depreciation was undercharged.",
-      rev: []
+      wrong: { 0: "Statement 1 is false: revenue is income from ordinary trading, and a gain on disposal is shown separately.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: a loss arises when net proceeds fall short of the carrying amount." },
+      why: "A gain or loss on disposal is net proceeds less carrying amount, and it is shown in profit or loss apart from revenue. Proceeds below the carrying amount give a loss.",
+      rev: ['fact']
     },
     {
       id: "d4d-09", o: "d4d", type: "num", marks: 2, diff: 3,
@@ -965,7 +965,7 @@
         "Proceeds: $9,000 - $1,750 = $7,250."
       ],
       why: "Proceeds less carrying amount gives the gain or loss, so proceeds are the carrying amount less the loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 1,
@@ -979,7 +979,7 @@
       answer: 3,
       wrong: { 0: "Proceeds go to the disposal account, not straight to profit or loss.", 1: "The carrying amount is removed from the statement of financial position, not expensed whole.", 2: "Comparing with cost ignores the depreciation already charged on the asset." },
       why: "Only the gain or loss on disposal, proceeds less carrying amount, reaches profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-11", o: "d4d", type: "num", marks: 2, diff: 3,
@@ -990,7 +990,7 @@
         "Cash paid = price - allowance = $48,000 - $8,500 = $39,500."
       ],
       why: "The trade-in allowance is the old asset's proceeds. The new asset's price is met partly by the allowance and partly by cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-12", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -1004,7 +1004,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The allowance is the old asset's proceeds and the old asset is cleared through the disposal account as usual. The new asset is recorded at its full price, and a gain or loss arises whenever the allowance differs from the carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-13", o: "d4d", type: "mc", marks: 2, diff: 1,
@@ -1013,7 +1013,7 @@
       answer: 1,
       wrong: { 0: "Comparing with cost ignores the depreciation already charged.", 2: "Accumulated depreciation is only part of the carrying amount calculation.", 3: "Replacement cost of a new asset plays no part in the gain or loss." },
       why: "Gain or loss on disposal = proceeds - carrying amount, where carrying amount is cost (or valuation) less accumulated depreciation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-14", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1023,7 +1023,7 @@
       answer: 2,
       wrong: { 0: "Debits ($36,000) exceed credits ($33,500), which is a loss, not a gain.", 1: "The trade-in allowance has been left out; it is the printer's proceeds.", 3: "Accumulated depreciation has been left out: cost less allowance is not the loss." },
       why: "Carrying amount $36,000 - $22,500 = $13,500; allowance $11,000. Debits exceed credits by $2,500: a loss on disposal of $2,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4e: revaluation
@@ -1036,7 +1036,7 @@
         "Surplus: $320,000 - $200,000 = $120,000."
       ],
       why: "The revaluation surplus is the valuation less the carrying amount just before the revaluation, because accumulated depreciation is cleared as well.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-02", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1045,7 +1045,7 @@
       answer: 3,
       wrong: { 0: "Valuation has been compared with cost; accumulated depreciation is also cleared.", 1: "Accumulated depreciation has been deducted from the valuation instead of from cost.", 2: "Only the accumulated depreciation has been counted, not the rise above cost." },
       why: "Carrying amount: $180,000 - $36,000 = $144,000. Surplus: $210,000 - $144,000 = $66,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-03", o: "d4e", type: "match", marks: 2, diff: 2,
@@ -1054,7 +1054,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 0, 1, 2],
       why: "Dr Warehouse $100,000 (to raise it to $400,000), Dr Accumulated depreciation $60,000 (to clear it), Cr Revaluation surplus $160,000. Retained earnings are not affected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1068,7 +1068,7 @@
       answer: 1,
       wrong: { 0: "A revaluation gain is unrealised and is not part of profit for the year.", 2: "The gain is held in a separate reserve, the revaluation surplus, not in retained earnings.", 3: "A surplus is part of equity, not an amount owed to anyone." },
       why: "Under IAS 16 an upward revaluation is reported in other comprehensive income and accumulated in equity as the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-05", o: "d4e", type: "mr", marks: 2, diff: 2,
@@ -1083,7 +1083,7 @@
       answer: [0, 2],
       wrong: { 1: "Gains go to other comprehensive income and the revaluation surplus, not profit for the year.", 3: "A revalued asset is still depreciated, on its revalued amount.", 4: "Decreases are recorded too, against any surplus first and then in profit or loss." },
       why: "IAS 16 requires the whole class to be revalued, so the business cannot pick only assets that have risen, and the valuations to be kept up to date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-06", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1092,7 +1092,7 @@
       answer: 3,
       wrong: { 0: "Cost is replaced by the valuation under the revaluation model.", 1: "This is the carrying amount before the revaluation.", 2: "The surplus of $90,000 has been added to cost; the depot is carried at its valuation instead." },
       why: "After revaluation the depot is carried at its valuation of $300,000, with accumulated depreciation cleared to nil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-07", o: "d4e", type: "match", marks: 2, diff: 2,
@@ -1105,7 +1105,7 @@
       cols: ["Profit or loss for the year", "Other comprehensive income", "Equity in the statement of financial position"],
       answer: [1, 2, 0],
       why: "A revaluation gain is other comprehensive income and builds up the revaluation surplus in equity. A fall in value with no surplus on that asset to absorb it is an expense in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-08", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1119,7 +1119,7 @@
       answer: 1,
       wrong: { 0: "There is no surplus on this building to absorb the fall; a decrease can only be set against a surplus on the same asset.", 2: "Debit and credit are swapped: the asset falls in value.", 3: "A fall in value is not taken straight to retained earnings; it passes through profit or loss." },
       why: "With no earlier surplus on the building, the whole $30,000 fall is an expense in profit or loss, and the building's carrying amount is reduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-09", o: "d4e", type: "mc", marks: 2, diff: 3,
@@ -1133,7 +1133,7 @@
       answer: 2,
       wrong: { 0: "The surplus held for the same asset must be used first.", 1: "The surplus is only $20,000; it cannot go below nil, so the rest is an expense.", 3: "The split is the wrong way round: the whole $20,000 surplus is used first." },
       why: "The $35,000 fall is set first against the $20,000 surplus for that factory (through other comprehensive income); the remaining $15,000 is an expense in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-10", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1142,7 +1142,7 @@
       answer: 2,
       wrong: { 0: "Retained earnings hold accumulated profits; an unrealised revaluation gain is kept separately.", 1: "Share premium arises when shares are issued above nominal value.", 3: "Liabilities are amounts owed, not equity reserves." },
       why: "Revaluation gains are held in the revaluation surplus, a reserve within equity, until transferred to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-11", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1151,7 +1151,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the gain is other comprehensive income, not profit.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: total comprehensive income includes other comprehensive income." },
       why: "An upward revaluation is other comprehensive income, so it raises total comprehensive income but leaves profit for the year unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-12", o: "d4e", type: "match", marks: 2, diff: 1,
@@ -1160,7 +1160,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "The building's carrying amount rises and the revaluation surplus in equity rises by the same amount. No cash is received, and the gain is other comprehensive income, not profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-13", o: "d4e", type: "num", marks: 2, diff: 2,
@@ -1172,7 +1172,7 @@
         "Less the transfer to retained earnings: $115,000 - $2,500 = $112,500."
       ],
       why: "The revaluation surplus rises with gains reported in other comprehensive income and falls with transfers to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-14", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1181,7 +1181,7 @@
       answer: 1,
       wrong: { 0: "Dividends are paid to owners and are not deducted in arriving at comprehensive income.", 2: "The revaluation gain of $30,000 is other comprehensive income and must be added.", 3: "Dividends have been deducted and the revaluation gain left out." },
       why: "Total comprehensive income = profit $84,000 + other comprehensive income $30,000 = $114,000. Dividends appear in the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4f: disposal of a revalued asset
@@ -1196,7 +1196,7 @@
         "Gain: $590,000 - $555,000 = $35,000."
       ],
       why: "The gain on disposal of a revalued asset is proceeds less its carrying amount based on the valuation, less depreciation since the revaluation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-02", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1205,7 +1205,7 @@
       answer: 2,
       wrong: { 0: "This compares proceeds with the original cost; the carrying amount is the valuation of $230,000.", 1: "This is the revaluation surplus, which goes to retained earnings, not profit.", 3: "The land's carrying amount must be deducted from the proceeds." },
       why: "Gain = proceeds $260,000 - carrying amount $230,000 = $30,000. The $80,000 surplus is moved to retained earnings without passing through profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-03", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1219,7 +1219,7 @@
       answer: 3,
       wrong: { 0: "IAS 16 does not allow the surplus to pass through profit or loss.", 1: "Once the asset has gone, its surplus is realised and moved to retained earnings.", 2: "The surplus has nothing to do with the proceeds in the disposal account." },
       why: "On disposal the surplus for that asset is transferred within equity to retained earnings, shown in the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-04", o: "d4f", type: "match", marks: 2, diff: 2,
@@ -1228,11 +1228,11 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2],
       why: "Dr Revaluation surplus $90,000, Cr Retained earnings $90,000: a transfer within equity. Profit or loss is not used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-05", o: "d4f", type: "num", marks: 2, diff: 3,
-      stem: "Alder Ltd revalued a building five years ago, creating a surplus of $96,000. Each year since then it has transferred $4,000 of excess depreciation from the surplus to retained earnings. It has now sold the building. How much of the surplus is transferred to retained earnings on the sale? Give your answer to the nearest $.",
+      stem: "Alder Ltd revalued a building five years ago, creating a surplus of $96,000. It has transferred $4,000 of excess depreciation from the surplus to retained earnings in each of those five years, including this year's transfer, made before the building was sold at the end of the year. How much of the surplus is transferred to retained earnings on the sale? Give your answer to the nearest $.",
       answer: { value: 76000, dp: 0, unit: "$" },
       steps: [
         "Transfers already made: 5 x $4,000 = $20,000.",
@@ -1240,7 +1240,7 @@
         "On disposal the remaining $76,000 is transferred to retained earnings."
       ],
       why: "Only what is left of the surplus for that asset is moved on disposal; earlier yearly transfers have already reached retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-06", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1249,7 +1249,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: IAS 16 transfers the surplus to retained earnings, not to profit or loss.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is true: the carrying amount is based on the valuation." },
       why: "The gain or loss compares proceeds with the revalued carrying amount. The surplus moves directly to retained earnings and is never reclassified to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-07", o: "d4f", type: "mc", marks: 2, diff: 3,
@@ -1259,7 +1259,7 @@
       answer: 0,
       wrong: { 1: "Debits ($420,000) exceed credits ($401,000): a loss, not a gain.", 2: "Accumulated depreciation since the revaluation has been left out.", 3: "Accumulated depreciation has been treated as a debit instead of a credit." },
       why: "Carrying amount: $420,000 - $21,000 = $399,000. Proceeds $380,000 fall short by $19,000: a loss on disposal of $19,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-08", o: "d4f", type: "mr", marks: 2, diff: 2,
@@ -1274,7 +1274,7 @@
       answer: [0, 2],
       wrong: { 1: "The surplus does not pass through profit or loss.", 3: "The asset is carried at its valuation, so cost no longer sets the carrying amount.", 4: "The surplus was reported in other comprehensive income when the revaluation happened; it is not reported twice." },
       why: "The gain or loss uses the revalued carrying amount, and the surplus is transferred to retained earnings within equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-09", o: "d4f", type: "num", marks: 2, diff: 3,
@@ -1286,7 +1286,7 @@
         "Total increase: $25,000 + $60,000 = $85,000."
       ],
       why: "Retained earnings rise by the gain on disposal (through profit for the year) and by the surplus transferred directly from the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-10", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1300,7 +1300,7 @@
       answer: 0,
       wrong: { 1: "Other comprehensive income takes the revaluation gain, not the gain on sale.", 2: "The surplus is being cleared on disposal, not increased.", 3: "A gain on disposal is not revenue from trading." },
       why: "A gain on disposal, proceeds less revalued carrying amount, is reported in profit or loss for the year, like any disposal gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-11", o: "d4f", type: "match", marks: 2, diff: 2,
@@ -1314,7 +1314,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Carrying amount is valuation less depreciation since; the surplus transfer is a movement within equity. The surplus never enters the disposal account, and a loss on disposal goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-12", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1323,7 +1323,7 @@
       answer: 1,
       wrong: { 0: "IAS 16 does not allow the surplus to be reclassified to profit or loss.", 2: "Share capital changes only when shares are issued or bought back.", 3: "The disposal account holds the asset's valuation, depreciation and proceeds, not the surplus." },
       why: "The surplus becomes realised on disposal and is moved within equity to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-13", o: "d4f", type: "mc", marks: 2, diff: 3,
@@ -1332,7 +1332,7 @@
       answer: 3,
       wrong: { 0: "The carrying amount has been worked out from the original cost ($300,000 - $108,000 = $192,000), not the valuation.", 1: "Depreciation of $24,000 charged since the revaluation has been left out of the carrying amount.", 2: "The $150,000 revaluation surplus has been added to the gain; it goes to retained earnings instead." },
       why: "Depreciation after revaluation: $360,000 / 30 = $12,000 a year. Carrying amount after two years: $360,000 - $24,000 = $336,000. Gain: $350,000 - $336,000 = $14,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-14", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1346,7 +1346,7 @@
       answer: 3,
       wrong: { 0: "This does happen: the gain on disposal goes to profit or loss.", 1: "This does happen: the surplus is moved within equity.", 2: "This does happen: the transfer clears the building's surplus." },
       why: "The surplus was reported in other comprehensive income when it arose. On sale it is moved to retained earnings without being reported again.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d4g: disclosure and the asset register
@@ -1361,7 +1361,7 @@
         "Less disposals and depreciation: $525,000 - $18,000 - $52,000 = $455,000."
       ],
       why: "Carrying amount rises with additions and revaluation gains, and falls with the carrying amount of disposals and the year's depreciation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-02", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1370,7 +1370,7 @@
       answer: 2,
       wrong: { 0: "Disposals have been deducted from the increase instead of added to it.", 1: "Disposals have been left out: some of the year's additions replaced equipment sold.", 3: "The opening balance has been left out of the working." },
       why: "Opening + additions - disposals = closing, so additions = $585,000 - $500,000 + $60,000 = $145,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-03", o: "d4g", type: "num", marks: 2, diff: 2,
@@ -1381,7 +1381,7 @@
         "Charge = $201,000 - $180,000 + $34,000 = $55,000."
       ],
       why: "Accumulated depreciation rises by the year's charge and falls by the depreciation on assets disposed of, so the charge is the missing figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-04", o: "d4g", type: "mr", marks: 2, diff: 1,
@@ -1396,7 +1396,7 @@
       answer: [0, 2],
       wrong: { 1: "The register sits alongside the ledger; it does not replace it.", 3: "Inventory is controlled through inventory records, not the asset register.", 4: "The register is an internal record; the published note gives totals by class." },
       why: "The register lists each asset so that assets can be inspected against it and its totals agreed with the ledger, helping to control them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-05", o: "d4g", type: "match", marks: 2, diff: 2,
@@ -1405,7 +1405,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "IAS 16 asks for the measurement basis, depreciation methods and useful lives or rates for each class. Serial numbers and locations belong in the internal asset register.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-06", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1419,7 +1419,7 @@
       answer: 1,
       wrong: { 0: "IAS 16 asks whether an independent valuer was involved, not the valuer's name or fee.", 2: "A revaluation measures fair value; no expected selling price is disclosed.", 3: "Disclosures cover the company's own assets only." },
       why: "For revalued classes IAS 16 requires the effective date of the revaluation and whether an independent valuer was involved, among other details.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-07", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1433,7 +1433,7 @@
       answer: 2,
       wrong: { 0: "This would make the register higher than the ledger, not lower.", 1: "This would leave the asset in the register only, making the register higher.", 3: "Missing depreciation in the register would make the register higher." },
       why: "If the scrapped asset is still in the ledger but gone from the register, the ledger's carrying amount is higher, as here.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-08", o: "d4g", type: "num", marks: 2, diff: 2,
@@ -1444,7 +1444,7 @@
         "$72,000 - $49,500 = $22,500."
       ],
       why: "Disposals leave both columns of the note; the carrying amount removed is the cost less the depreciation on those assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-09", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1453,7 +1453,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the register is a memorandum record outside the double entry.", 2: "Statement 1 is false, so both cannot be correct.", 3: "Statement 2 is true: physical checks against the register reveal missing assets." },
       why: "The register is kept outside the double entry and reconciled with the ledger; checking assets against it reveals any that are missing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-10", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1463,7 +1463,7 @@
       answer: 2,
       wrong: { 0: "Depreciation on the disposals has not been removed from accumulated depreciation.", 1: "The cost of disposals has not been removed from the cost column.", 3: "The charge for the year has been left out of accumulated depreciation." },
       why: "Closing cost: $840,000 + $120,000 - $95,000 = $865,000. Closing depreciation: $310,000 + $84,000 - $70,000 = $324,000. Carrying amount: $541,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-11", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1477,7 +1477,7 @@
       answer: 3,
       wrong: { 0: "Depreciation is deducted in arriving at the amount shown.", 1: "Assets under the cost model are not shown at selling price.", 2: "A revalued asset is shown at valuation less depreciation since, not cost plus surplus." },
       why: "Property, plant and equipment is shown at carrying amount: cost (or valuation) less accumulated depreciation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-12", o: "d4g", type: "match", marks: 2, diff: 2,
@@ -1491,7 +1491,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The register holds details of each asset and is reconciled with the ledger. Purchases are first recorded in the journal or cash book, and the register supports physical checks rather than replacing them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-13", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1505,7 +1505,7 @@
       answer: 0,
       wrong: { 1: "Purchases are posted to the asset cost accounts in the general ledger, not to the register.", 2: "Disposals are first recorded in the journal or cash book.", 3: "The published note gives totals by class, not each asset." },
       why: "The register is a detailed memorandum record of each asset, used to control assets and reconciled with the general ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-14", o: "d4g", type: "mr", marks: 2, diff: 2,
@@ -1519,7 +1519,7 @@
       answer: [0, 2],
       wrong: { 1: "The charge for the year appears in the accumulated depreciation section.", 3: "Proceeds go to the disposal account; the note shows the cost removed, not the money received." },
       why: "The cost or valuation section moves from opening to closing balance through additions, revaluations and disposals at cost.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []
