@@ -299,7 +299,7 @@
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 1, diff: 1,
       stem: "Which legal rule does a market economy most need in order to work?",
-      options: ["Rules letting the state set every price", "Rules making agreements between traders enforceable", "Rules forbidding private ownership of land"],
+      options: ["Rules letting the state set every price", "Rules that make contracts enforceable", "Rules forbidding private ownership of land"],
       answer: 1,
       wrong: { 0: "State price-setting belongs to a command economy, not a market one.", 2: "A market economy depends on private property, not a ban on it." },
       why: "Market exchange depends on traders being able to rely on their bargains, so courts must enforce contracts and protect property.",
@@ -338,11 +338,11 @@
       options: [
         "The abolition of contract law in Ostrand",
         "An end to the independence of Ostrand's judges",
-        "New laws on the railway's sale, ownership and regulation",
-        "A ban on any foreign investment in Ostrand"
+        "A ban on any foreign investment in Ostrand",
+        "New laws on the railway's sale and regulation"
       ],
-      answer: 2,
-      wrong: { 0: "Private ownership needs contract law more, not less.", 1: "Privatisation gives no reason to weaken the courts; investors want them independent.", 3: "Selling to private investors makes outside investment more likely, not banned." },
+      answer: 3,
+      wrong: { 0: "Private ownership needs contract law more, not less.", 1: "Privatisation gives no reason to weaken the courts; investors want them independent.", 2: "Selling to private investors makes outside investment more likely, not banned." },
       why: "A political decision to privatise changes the economic system, and the law must change with it: new rules transfer ownership and regulate the new private operator.",
       rev: []
     },
@@ -365,7 +365,7 @@
       stem: "Why does company law that allows limited liability support a market economy?",
       options: [
         "It removes the need for companies to keep accounts",
-        "Investors risk only what they put in, so more will invest",
+        "Investors risk only what they put in",
         "It ensures that companies cannot fail",
         "It lets the state decide what each company makes"
       ],
@@ -399,7 +399,7 @@
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes the rule of law?",
-      options: ["The ruling party may set laws aside when it wishes", "Laws are applied equally to all by independent courts", "Judges make all laws without a legislature"],
+      options: ["The ruling party may set laws aside whenever it wishes to", "Laws are applied equally to all by independent courts", "Judges make all laws without a legislature"],
       answer: 1,
       wrong: { 0: "Setting laws aside at will is the opposite of the rule of law.", 2: "The rule of law is about everyone being bound by law, not about who makes it." },
       why: "The rule of law means everyone, including the government, is subject to the law, and independent courts apply it equally.",
@@ -514,11 +514,11 @@
       options: [
         "The court cannot act, as ministers answer only to the legislature",
         "The legislature must hold a trial of the minister",
-        "The court may rule the closure unlawful as beyond the minister's powers",
-        "The closure stands, because the executive outranks the courts"
+        "The closure stands, because the executive outranks the courts",
+        "The court may rule the closure beyond the minister's powers"
       ],
-      answer: 2,
-      wrong: { 0: "Courts can review whether ministers acted within the law, as well as the legislature holding them to account.", 1: "The legislature does not try cases; that is the judiciary's role.", 3: "No branch outranks the law; the courts can hold the executive to its legal limits." },
+      answer: 3,
+      wrong: { 0: "Courts can review whether ministers acted within the law, as well as the legislature holding them to account.", 1: "The legislature does not try cases; that is the judiciary's role.", 2: "No branch outranks the law; the courts can hold the executive to its legal limits." },
       why: "The minister's power comes from the statute and is limited by it. Through judicial review, the court can declare an act outside those powers unlawful.",
       rev: []
     },
@@ -563,10 +563,10 @@
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 3,
       stem: "Why does the separation of powers matter to a business?",
       options: [
-        "Businesses need not obey regulations made by ministers",
+        "Businesses need not obey any regulations made by ministers",
         "The business may choose which judge hears its case",
         "The legislature cannot pass any new tax",
-        "Government action against the business needs a legal basis a court can check"
+        "Government action needs a legal basis a court can check"
       ],
       answer: 3,
       wrong: { 0: "Regulations made within a minister's powers bind businesses.", 1: "Parties do not pick their judge; that would undermine impartiality.", 2: "Making tax law is a normal power of the legislature." },
@@ -686,7 +686,7 @@
       stem: "Darius, driving carelessly, injures a pedestrian, Sunniva. He is prosecuted and acquitted. Sunniva then sues him for her losses. Which statement is correct?",
       options: [
         "Her claim must fail, as the acquittal proves he was not at fault",
-        "She can succeed if she shows on the balance of probabilities that he was negligent",
+        "She wins if negligence is shown on the balance of probabilities",
         "She can succeed only if she proves negligence beyond reasonable doubt",
         "Her claim must be brought by the state on her behalf"
       ],
@@ -725,7 +725,7 @@
         "To compensate people who have suffered loss",
         "To settle disputes over the terms of contracts",
         "To decide who owns disputed property",
-        "To punish conduct the state forbids and protect society"
+        "To punish conduct that harms society"
       ],
       answer: 3,
       wrong: { 0: "Compensation is the aim of civil remedies such as damages.", 1: "Contract disputes are civil matters.", 2: "Ownership disputes are civil matters of property law." },
@@ -800,7 +800,7 @@
         "Criminal cases always involve larger sums of money",
         "Civil courts have no power to hear witnesses",
         "Criminal trials are always heard by more senior judges",
-        "A conviction can take away a person's liberty and good name"
+        "A conviction can cost a person their liberty"
       ],
       answer: 3,
       wrong: { 0: "Criminal cases need not involve money at all.", 1: "Civil courts hear witnesses routinely.", 2: "The standard depends on the kind of case, not the seniority of the judge." },
@@ -911,11 +911,11 @@
       options: [
         "Judges apply a written code without regard to earlier cases",
         "Only the legislature may decide what the law means",
-        "Courts follow decisions of higher courts on the same point of law",
-        "Judges must follow the views of leading legal scholars"
+        "Judges must follow the views of leading legal scholars",
+        "Courts follow higher courts' rulings on the same point"
       ],
-      answer: 2,
-      wrong: { 0: "This describes a civil law approach, not stare decisis.", 1: "Courts interpret the law; that is the judiciary's role.", 3: "Scholars' views carry weight mainly in civil law systems and do not bind." },
+      answer: 3,
+      wrong: { 0: "This describes a civil law approach, not stare decisis.", 1: "Courts interpret the law; that is the judiciary's role.", 2: "Scholars' views carry weight mainly in civil law systems and do not bind." },
       why: "Stare decisis ('to stand by things decided') is the doctrine of binding precedent: lower courts follow the ratio of higher courts in cases with the same material facts.",
       rev: []
     },
@@ -970,7 +970,7 @@
       id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
       stem: "Gwilym is choosing where to open an office. In country X, contract law is found mainly in a civil code; in country Y, much of it is in court decisions. What should he expect from local lawyers?",
       options: [
-        "In X, they will start from the code; in Y, from leading cases and any statute",
+        "In X, start from the code; in Y, from leading cases and statute",
         "In X, every earlier decision binds; in Y, only the code matters",
         "In both, judges may ignore earlier decisions and codes",
         "In Y, there is no legislation on contracts at all"
@@ -1078,7 +1078,7 @@
       stem: "Which of the following best describes fiqh?",
       options: [
         "The holy text believed to be the word of God",
-        "Human understanding of Sharia worked out by jurists",
+        "Jurists' human understanding of Sharia",
         "A ban on interest in financial dealings",
         "A court that hears only family disputes"
       ],

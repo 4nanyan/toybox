@@ -3,7 +3,7 @@
   lessons: {
     a2a: {
       cap: "Whose law applies?",
-      tldr: "A cross-border deal raises three questions: which court hears a dispute, which law governs it, and whether a judgment can be enforced abroad.",
+      tldr: "A cross-border deal raises three questions: which court hears a dispute, which law governs it, and can a judgment be enforced abroad.",
       icon: "globe",
       points: [
         { h: "The problem", t: "Each country has its **own law**. A contract between parties in different countries is linked to more than one legal system, and those systems may give **different answers** to the same question." },
@@ -115,7 +115,7 @@
     },
     a2c: {
       cap: "UN, WTO and OECD",
-      tldr: "The UN lays legal groundwork for trade, the WTO sets and enforces binding trade rules for members, and the OECD shapes policy through guidance.",
+      tldr: "The UN lays legal groundwork for trade, the WTO sets and enforces binding trade rules, and the OECD shapes policy through guidance.",
       icon: "globe",
       points: [
         { h: "The United Nations", t: "Founded in **1945** to keep peace and promote cooperation, including on economic matters. Its General Assembly set up **UNCTAD** (1964) to help developing countries gain from trade and **UNCITRAL** (1966) to harmonise trade law." },
@@ -333,9 +333,9 @@
       stem: "Why do traders often agree to refer cross-border disputes to arbitration?",
       options: [
         "Arbitrators may not apply any national law",
-        "Arbitration removes the need for a written contract",
+        "Arbitration removes any need for a written contract at all",
         "An award can never be challenged on any ground",
-        "Awards are enforceable in many countries and the process is private"
+        "Awards are widely enforceable and the process is private"
       ],
       answer: 3,
       wrong: { 0: "Arbitrators normally apply the law the parties chose.", 1: "Arbitration rests on the parties' agreement, usually a clause in their contract.", 2: "Awards can be challenged on limited grounds, such as serious procedural unfairness." },
@@ -455,11 +455,11 @@
       options: [
         "Signing a bilateral treaty with one neighbour",
         "Waiting for a convention that allows no changes",
-        "Adopting the UNCITRAL Model Law with its own changes",
-        "Asking the WTO to impose an arbitration law on it"
+        "Asking the WTO to impose an arbitration law on it",
+        "Adopting the UNCITRAL Model Law, adapted"
       ],
-      answer: 2,
-      wrong: { 0: "A treaty with one neighbour would not give Merovia a general arbitration law.", 1: "A convention allowing no changes fails Merovia's need to adapt, and is slow.", 3: "The WTO does not make arbitration laws for states." },
+      answer: 3,
+      wrong: { 0: "A treaty with one neighbour would not give Merovia a general arbitration law.", 1: "A convention allowing no changes fails Merovia's need to adapt, and is slow.", 2: "The WTO does not make arbitration laws for states." },
       why: "A model law can be enacted quickly by national legislation and adapted to the state's system, which is what Merovia needs.",
       rev: []
     },
@@ -505,12 +505,12 @@
       stem: "What is the main purpose of an international trade convention such as the CISG?",
       options: [
         "To fix the prices at which goods trade between states",
-        "To set uniform rules for a type of transaction across the states that join",
-        "To replace all national contract law in the states that join",
-        "To create an international court for traders"
+        "To create an international court for traders",
+        "To replace all of the national contract law in the states that join",
+        "To give the states that join uniform rules on one kind of deal"
       ],
-      answer: 1,
-      wrong: { 0: "Prices are for the parties to agree.", 2: "The CISG covers international sales of goods only; national contract law still governs other contracts.", 3: "The CISG creates no court; disputes go to national courts or arbitration." },
+      answer: 3,
+      wrong: { 0: "Prices are for the parties to agree.", 2: "The CISG covers international sales of goods only; national contract law still governs other contracts.", 1: "The CISG creates no court; disputes go to national courts or arbitration." },
       why: "A trade convention harmonises the law on one kind of transaction, so traders in party states share the same rules.",
       rev: []
     },
@@ -672,10 +672,10 @@
       id: "a2c-10", o: "a2c", type: "mc", marks: 2, diff: 2,
       stem: "What may happen if a WTO member fails to comply with a dispute ruling against it?",
       options: [
-        "The member is expelled from the United Nations",
+        "The member is expelled from the United Nations as a penalty",
         "The WTO's court imprisons the ministers responsible",
         "The ruling lapses automatically after one year",
-        "The winning member may be authorised to suspend concessions towards it"
+        "The winner may be authorised to suspend concessions to it"
       ],
       answer: 3,
       wrong: { 0: "WTO disputes have no effect on UN membership.", 1: "The WTO has no criminal powers over individuals.", 2: "Rulings do not lapse; the member remains obliged to comply." },
@@ -846,7 +846,7 @@
       options: [
         "They write Incoterms for traders to adopt",
         "They ratify conventions on behalf of their states",
-        "They decide disputes, interpret conventions and enforce arbitral awards",
+        "They decide disputes and enforce arbitral awards",
         "They set the tariffs that WTO members charge"
       ],
       answer: 2,
