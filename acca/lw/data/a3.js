@@ -174,7 +174,7 @@
         { h: "The arbitration agreement", t: "An agreement to refer **all or certain disputes**, arisen or future, from a **defined legal relationship**, contractual or not. It may be a **clause** in a contract or a **separate agreement**." },
         { h: "Form", t: "The writing requirement is read widely: an **email** that can be read later counts, as does a **reference** in a contract to terms containing a clause, or an agreement alleged in a **claim** and not denied in the **defence**." },
         { h: "Separability", t: "The arbitration clause is treated as an **agreement independent** of the rest of the contract, so a finding that the contract is void does **not automatically** void the clause." },
-        { h: "Courts stay out", t: "**No court may intervene** except where the Model Law provides. A court seised of an arbitrable matter must, on a timely request, **refer the parties to arbitration**, unless the agreement is null and void, inoperative or incapable of being performed." }
+        { h: "Courts stay out", t: "**No court may intervene** beyond what the Model Law provides. A court hearing a matter under an arbitration agreement must, on a timely request, **refer the parties to arbitration**, unless the agreement is void, inoperative or incapable of being performed." }
       ],
       visual: {
         kind: "flow", title: "When a court case meets an arbitration clause",

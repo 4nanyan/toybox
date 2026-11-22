@@ -470,12 +470,12 @@
       stem: "What is the main purpose of a statutory audit of a company's accounts?",
       options: [
         "To prepare the accounts for the directors",
-        "To give the members an independent opinion on the directors' accounts",
         "To guarantee that no fraud has taken place",
-        "To set the company's tax bill"
+        "To set the company's tax bill",
+        "To give the members an independent opinion on the directors' accounts"
       ],
-      answer: 1,
-      wrong: { 0: "The directors prepare the accounts; the auditor reports on them.", 2: "An audit gives reasonable assurance, not a guarantee against fraud.", 3: "Tax is assessed by the tax authority, not by the auditor." },
+      answer: 3,
+      wrong: { 0: "The directors prepare the accounts; the auditor reports on them.", 1: "An audit gives reasonable assurance, not a guarantee against fraud.", 2: "Tax is assessed by the tax authority, not by the auditor." },
       why: "Members own the company but the directors run it and prepare its accounts. The audit gives members an independent opinion on whether those accounts give a true and fair view.",
       rev: []
     },
@@ -641,12 +641,12 @@
       stem: "What is the main purpose of the rules on removal and resignation of auditors?",
       options: [
         "To let the directors change auditors quickly and quietly",
-        "To make sure members learn the reasons when an auditor leaves",
         "To prevent auditors ever leaving before their term ends",
-        "To give the auditor control of the company's meetings"
+        "To give the auditor control of the company's meetings",
+        "To make sure members learn the reasons when an auditor leaves"
       ],
-      answer: 1,
-      wrong: { 0: "The rules aim at the opposite: stopping directors silencing an auditor.", 2: "Auditors may resign and may be removed; the rules govern how.", 3: "The auditor gains rights to be heard, not control of meetings." },
+      answer: 3,
+      wrong: { 0: "The rules aim at the opposite: stopping directors silencing an auditor.", 1: "Auditors may resign and may be removed; the rules govern how.", 2: "The auditor gains rights to be heard, not control of meetings." },
       why: "Directors may wish to be rid of an auditor who raises concerns. The safeguards keep the decision with the members and make sure they hear the auditor's side.",
       rev: []
     },
@@ -669,12 +669,12 @@
       stem: "Juniper Rowe, auditor of Stonecrop plc, resigns after the directors refuse to correct an error in the accounts. She deposits a statement of the circumstances at the registered office. The directors say they will not send it to the members. Which is correct?",
       options: [
         "The directors may keep it from members, as it criticises them",
-        "The statement must go to members unless a court rules otherwise",
         "Juniper must withdraw her resignation for the statement to count",
-        "Only the next auditor may decide whether members see it"
+        "Only the next auditor may decide whether members see it",
+        "The statement must go to members unless a court rules otherwise"
       ],
-      answer: 1,
-      wrong: { 0: "Criticism of the directors is exactly what the statement is meant to reveal.", 2: "The statement accompanies the resignation; no withdrawal is needed.", 3: "The new auditor has no say over the old auditor's statement." },
+      answer: 3,
+      wrong: { 0: "Criticism of the directors is exactly what the statement is meant to reveal.", 1: "The statement accompanies the resignation; no withdrawal is needed.", 2: "The new auditor has no say over the old auditor's statement." },
       why: "The company must send the statement of circumstances to members. Only a court, for example where the right is being abused, can relieve it of that duty.",
       rev: []
     }
