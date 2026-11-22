@@ -170,7 +170,7 @@
       stem: "In the planning and control cycle, which step comes immediately after the organisation has evaluated its options and chosen a strategy?",
       options: [
         "Measure actual results and compare them with the plan",
-        "Set the organisation's objectives",
+        "Set the organisation's objectives and the targets that follow from them",
         "Respond to differences between actual results and the plan",
         "Put the long-term plan into short-term plans such as budgets"
       ],
@@ -181,7 +181,7 @@
         2: "Responding to differences is the last step, after results are compared."
       },
       why: "The cycle runs: set objectives, identify strategies, evaluate and choose one, implement it through short-term plans (budgets), measure and compare results, then respond to differences.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1a-05", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -258,7 +258,7 @@
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is NOT a reason for preparing a budget?",
       options: [
-        "To give managers authority to spend",
+        "To give managers authority to spend up to agreed limits",
         "To record transactions for the financial statements",
         "To allocate resources between departments",
         "To give a standard to compare actual results with"
@@ -270,7 +270,7 @@
         3: "A basis for control is a central purpose of budgeting."
       },
       why: "Budgets plan, authorise, allocate and give a basis for control. Recording actual transactions belongs to bookkeeping and financial accounting.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1a-11", o: "d1a", type: "mr", marks: 2, diff: 3,
@@ -336,7 +336,7 @@
         "It replaces the long-term plan each year",
         "It sets out the next year of the long-term plan in detail",
         "It covers the same years as the plan in less detail",
-        "It is prepared separately and need not agree with it"
+        "It is prepared separately and need not agree with the long-term plan"
       ],
       answer: 1,
       wrong: {
@@ -345,7 +345,7 @@
         3: "A budget that ignores the long-term plan would not move the organisation towards its objectives."
       },
       why: "In the planning and control cycle, the chosen strategy is put into action through short-term plans: the annual budget turns the coming year of the long-term plan into detailed figures.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1b-01", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -354,7 +354,7 @@
         "To prepare every functional budget itself",
         "To coordinate budget preparation and review the drafts",
         "To audit the actual results at the year end",
-        "To give final approval to the master budget"
+        "To give final approval to the master budget on the board's behalf"
       ],
       answer: 1,
       wrong: {
@@ -363,7 +363,7 @@
         3: "The committee recommends the master budget; final approval is usually given by the board."
       },
       why: "The budget committee, made up of senior managers from each function, coordinates the process, sets the timetable and reviews draft budgets so that they fit together.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1b-02", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
         "A forecast is a plan; a budget predicts what will probably happen",
         "A forecast is in units only; a budget is in money only",
         "A forecast estimates what is likely; a budget sets what is intended",
-        "A forecast covers one year; a budget always covers five years"
+        "A forecast covers only the next year; a budget always covers five years"
       ],
       answer: 2,
       wrong: {
@@ -452,7 +452,7 @@
         3: "Budgets usually cover a year; forecasts can cover any period."
       },
       why: "A forecast is a prediction of what is likely to happen. Management uses it to decide the budget, which is the plan of what the organisation aims to achieve.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1b-08", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -554,7 +554,7 @@
       stem: "Which of the following is NOT part of a master budget?",
       options: [
         "Last year's audited statement of profit or loss",
-        "The budgeted statement of financial position",
+        "The budgeted statement of financial position at the year end",
         "The budgeted statement of profit or loss",
         "The cash budget"
       ],
@@ -565,7 +565,7 @@
         3: "The cash budget is part of the master budget."
       },
       why: "The master budget summarises the functional budgets as a budgeted statement of profit or loss, a budgeted statement of financial position and a cash budget. Last year's results are actuals, not a budget.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "d1b-16", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -694,7 +694,7 @@
           id: "mtq-d1-02-4", type: "mc", marks: 2, diff: 3,
           stem: "Which statement about setting the membership budget 5% above the forecast is correct?",
           options: [
-            "It makes the budget a more reliable basis for staffing and cash plans",
+            "It makes the budget a more reliable basis for both the staffing and cash plans",
             "It turns the budget into a forecast of what will probably happen",
             "It may motivate managers but makes the budget a weaker basis for planning",
             "It removes the need to compare actual results with the budget"
@@ -706,7 +706,7 @@
             3: "Control still needs actual results compared with the budget."
           },
           why: "A stretching target can motivate if managers accept it, but planning and motivation can clash: cash and staffing plans built on revenue above the forecast may prove too optimistic.",
-          rev: ["solve", "fact"]
+          rev: ["fact"]
         },
         {
           id: "mtq-d1-02-5", type: "match", marks: 2, diff: 2,
