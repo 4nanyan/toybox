@@ -1692,6 +1692,20 @@
       wrong: { 1: "14 days is far shorter than the period the law allows.", 2: "Six months is too long; the creditors must see proposals within eight weeks." },
       why: "Under the Insolvency Act 1986 Schedule B1, the administrator sends the proposals as soon as reasonably practicable and in any event within eight weeks of the company entering administration.",
       rev: []
+    },
+    {
+      id: "g1g-16", o: "g1g", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a duty of an administrator?",
+      options: [
+        "Acting in the interests of the company's creditors as a whole",
+        "Taking custody or control of all the company's property",
+        "Sending proposals to the creditors within eight weeks",
+        "Making sure every unsecured creditor is paid in full"
+      ],
+      answer: 3,
+      wrong: { 0: "The administrator must act in the interests of the creditors as a whole.", 1: "Taking custody or control of the company's property is a duty on appointment.", 2: "Proposals must reach the creditors within eight weeks of the company entering administration." },
+      why: "An administrator pursues the purpose of administration for the creditors as a whole; there is no duty to pay every unsecured creditor in full, which may be impossible.",
+      rev: []
     }
   ],
   mtq: [

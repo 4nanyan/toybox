@@ -947,6 +947,20 @@
       wrong: { 0: "14 days is the usual notice for a general meeting, not the time to call it.", 2: "28 days is the latest date for holding the meeting after the notice, not the time to call it." },
       why: "Under the Companies Act 2006 s.304, directors must call the meeting within 21 days, for a date not more than 28 days after the notice.",
       rev: []
+    },
+    {
+      id: "f3b-19", o: "f3b", type: "mc", marks: 2, diff: 2,
+      stem: "The articles set no other method for any of these. Which of the following is NOT done by special resolution under the Companies Act 2006?",
+      options: [
+        "Altering the articles",
+        "Changing the company's name",
+        "Re-registering a private limited company as unlimited",
+        "Reducing the share capital"
+      ],
+      answer: 2,
+      wrong: { 0: "Altering the articles needs a special resolution.", 1: "A change of name may be made by special resolution.", 3: "A reduction of share capital needs a special resolution." },
+      why: "A private limited company re-registers as unlimited only with the assent of every member (s.102), because each gives up limited liability. The other changes need a special resolution.",
+      rev: []
     }
   ],
   mtq: [

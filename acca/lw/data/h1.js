@@ -2046,6 +2046,33 @@
       answer: [2, 0, 1],
       why: "Section 213 lets the liquidator seek a contribution for fraudulent trading; s.214 covers wrongful trading; s.993 of the Companies Act 2006 makes fraudulent trading a criminal offence.",
       rev: []
+    },
+    {
+      id: "h1f-19", o: "h1f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an offence under the Bribery Act 2010?",
+      options: [
+        "Being bribed",
+        "A commercial organisation failing to prevent bribery",
+        "Failing to report a bribe one has heard of"
+      ],
+      answer: 2,
+      wrong: { 0: "Being bribed is the offence in s.2.", 1: "Failing to prevent bribery is the corporate offence in s.7." },
+      why: "The Act's offences are bribing (s.1), being bribed (s.2), bribing a foreign public official (s.6) and a commercial organisation's failure to prevent bribery (s.7). It sets no duty to report.",
+      rev: []
+    },
+    {
+      id: "h1h-19", o: "h1h", type: "mc", marks: 2, diff: 3,
+      stem: "Under the Insolvency Act 1986 s.214, which of the following is NOT needed for a wrongful trading order against a director?",
+      options: [
+        "The company has gone into insolvent liquidation",
+        "The person was a director at the relevant time",
+        "The director knew or ought to have concluded that insolvent liquidation could not be avoided",
+        "The director intended to defraud the company's creditors"
+      ],
+      answer: 3,
+      wrong: { 0: "Wrongful trading under s.214 applies once the company is in insolvent liquidation.", 1: "Section 214 applies to directors, shadow directors included.", 2: "This is the heart of the s.214 test." },
+      why: "Intent to defraud belongs to fraudulent trading under s.213. Wrongful trading needs only that the director knew or ought to have concluded there was no reasonable prospect of avoiding insolvent liquidation.",
+      rev: []
     }
   ],
   mtq: [

@@ -449,7 +449,7 @@
       answer: 0,
       wrong: { 1: "Helping with formation is not enough; a promoter undertakes to form the company and set it going (Twycross v Grant).", 2: "Her role, not her fee, decides the point; paid professional work does not make her a promoter." },
       why: "A promoter undertakes to form a company and takes the steps to set it going. Professionals such as solicitors who act only in their professional capacity, for example by drafting documents, are not promoters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -467,7 +467,7 @@
       answer: 2,
       wrong: { 0: "Disclosing a personal interest in a deal with the company is one of a promoter's fiduciary duties.", 1: "As a fiduciary, a promoter must not keep a secret profit and must account for one." },
       why: "A promoter is a fiduciary: they must disclose any interest in deals with the company and must not make a secret profit. They have no duty to guarantee the company's borrowing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "match", marks: 1, diff: 2,
@@ -611,7 +611,7 @@
       answer: 1,
       wrong: { 0: "Ratification needs a principal that existed when the contract was made (Kelner v Baxter).", 2: "Registration does not bind the company to a contract made before it existed." },
       why: "Ratification needs a principal that existed when the contract was made. A company that did not then exist cannot ratify; it can only make a new contract, on the same terms if it wishes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -638,7 +638,7 @@
       answer: 2,
       wrong: { 0: "If no contract is made until the company exists, there is nothing for the promoter to be liable on.", 1: "A ready-made company already exists and makes the contract itself, so no pre-incorporation contract arises." },
       why: "Signing for the future company does not exclude personal liability (Phonogram v Lane). Leaving the contract unsigned until the company exists, or contracting through an existing ready-made company, avoids a pre-incorporation contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-06", o: "d4b", type: "match", marks: 1, diff: 2,
@@ -791,7 +791,7 @@
       answer: 0,
       wrong: { 1: "Two directors and a secretary are what a public company needs, not a private one.", 2: "Two directors is the public company minimum; a private company needs only one." },
       why: "A private company must have at least one director, who is a natural person; a public company must have at least two directors and a company secretary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -809,7 +809,7 @@
       answer: 1,
       wrong: { 0: "A statement of capital and initial shareholdings is part of the registration papers.", 2: "A statement of the proposed directors, and any secretary, must be filed." },
       why: "A new company has no accounts yet. The registration papers include the memorandum, the application, a statement of capital and initial shareholdings, a statement of proposed officers, a statement of compliance and, unless model articles are used, the articles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-06", o: "d4c", type: "match", marks: 1, diff: 2,
@@ -962,7 +962,7 @@
       answer: 2,
       wrong: { 0: "The test is more than 25%; exactly 25% with no other rights or influence does not qualify.", 1: "15% with no other rights or influence is below the threshold." },
       why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or votes, can appoint or remove a majority of the board, or otherwise has significant influence or control. Cleo's 26% of the votes is more than 25%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 1, diff: 2,
@@ -980,7 +980,7 @@
       answer: 2,
       wrong: { 0: "Minutes of general meetings must be kept as statutory records.", 1: "A register of directors is one of the statutory registers." },
       why: "Companies must keep statutory registers, including a register of directors, and records of resolutions and minutes of meetings. Customer lists are a business choice, not a legal requirement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-06", o: "d4d", type: "match", marks: 1, diff: 2,
@@ -1151,7 +1151,7 @@
       answer: 0,
       wrong: { 1: "The articles are a contract between the company and each member, so the company is bound.", 2: "Members are bound to the company and to each other by the articles." },
       why: "The constitution binds the company and its members, and the members among themselves. Outsiders such as suppliers are not parties to it; they are bound only by their own contracts with the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-06", o: "d4e", type: "match", marks: 1, diff: 2,
@@ -1304,7 +1304,7 @@
       answer: 0,
       wrong: { 1: "The declared dividend must not exceed the directors' recommendation.", 2: "A final dividend is declared by the members by ordinary resolution, not by the directors." },
       why: "Members declare dividends by ordinary resolution under the model articles, but the dividend may not exceed the amount the directors have recommended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-04", o: "d4f", type: "mc", marks: 1, diff: 2,
@@ -1322,7 +1322,7 @@
       answer: 2,
       wrong: { 0: "Directors' powers and decision-making are a main part of the model articles.", 1: "The model articles deal with proxies under decision-making by shareholders." },
       why: "The model articles cover directors' powers and decisions, appointing directors, shares and distributions, decision-making by shareholders (including proxies) and administrative matters. Prices are commercial decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-06", o: "d4f", type: "match", marks: 1, diff: 2,
@@ -1475,7 +1475,7 @@
       answer: 1,
       wrong: { 0: "Harm to one member does not make a good-faith change invalid (Allen v Gold Reefs).", 2: "No individual consent is needed; the special resolution binds every member." },
       why: "The test is whether the change is made bona fide for the benefit of the company as a whole (Allen v Gold Reefs), not whether every member gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-04", o: "d4g", type: "mc", marks: 1, diff: 2,
@@ -1493,7 +1493,7 @@
       answer: 0,
       wrong: { 1: "Articles cannot override the law, so a change must comply with it.", 2: "A change must be made bona fide for the benefit of the company as a whole (Allen v Gold Reefs)." },
       why: "Articles cannot override the law, and a change must be made bona fide for the benefit of the company as a whole. The decision belongs to the members by special resolution, not the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-06", o: "d4g", type: "match", marks: 1, diff: 2,
@@ -1646,7 +1646,7 @@
       answer: 2,
       wrong: { 0: "A change of name does not change the company's identity, so its debts continue.", 1: "Contracts made under the old name stay in force; no new contract is needed." },
       why: "After a change of name it is the same company. Its rights and obligations, and any legal proceedings by or against it, continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-04", o: "d4h", type: "mc", marks: 1, diff: 2,
@@ -1664,7 +1664,7 @@
       answer: 0,
       wrong: { 1: "A name the same as one already on the index cannot be registered.", 2: "An offensive name cannot be registered." },
       why: "Names that are the same as an existing name on the index, or that are offensive, cannot be registered. A place name alone is not a bar, unless it misleads or needs approval.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-06", o: "d4h", type: "match", marks: 1, diff: 2,
@@ -1803,7 +1803,7 @@
       answer: 0,
       wrong: { 1: "The statement of compliance, confirming the Act's requirements are met, goes with the application.", 2: "A company with a share capital delivers a statement of capital and initial shareholdings." },
       why: "A trading certificate is issued by the Registrar, and only to a public company after registration, once it shows it has the authorised minimum share capital. It is never part of the application.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-16", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1817,7 +1817,7 @@
       answer: 3,
       wrong: { 0: "Each review period is at most 12 months, so a statement is due at least once a year.", 1: "Confirming that the registered information is correct is the statement's purpose.", 2: "The Companies Act 2006 gives 14 days after the review period ends." },
       why: "The confirmation statement and the annual accounts are separate filings with separate deadlines; the statement only confirms, or updates, the information already on the register.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-16", o: "d4h", type: "mc", marks: 2, diff: 2,
@@ -1831,7 +1831,7 @@
       answer: 2,
       wrong: { 0: "A name the same as one already on the index of names may not be registered.", 1: "A name whose use would be an offence may not be registered.", 3: "An offensive name may not be registered." },
       why: "The Companies Act 2006 bars names that are the same as an existing name, whose use would be an offence or that are offensive. Nothing requires a name to describe the business.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1901,7 +1901,7 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 0, 1],
           why: "Under s.33 Companies Act 2006 the articles bind the company and its members, as members, only; an outsider such as Fenella cannot enforce them (Eley v Positive Life). The company can enforce them against a member (Hickman v Kent Sheep Breeders). Articles are changed by special resolution, 75% of votes cast (s.21).",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-d4-02-2", type: "mc", marks: 2, diff: 3,
@@ -1915,10 +1915,10 @@
           answer: 3,
           wrong: { 0: "Section 22 Companies Act 2006 allows a provision for entrenchment in the articles.", 1: "The directors have no power to change the articles; only the members do.", 2: "An entrenched provision needs more than the special resolution that is otherwise enough." },
           why: "Section 22: articles may say that a provision can be changed only if conditions more restrictive than a special resolution are met, here Hana's consent. It can still be changed by agreement of all the members or by court order.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-d4-03", area: "d", o: ["d4b", "d4c", "d4d"],
@@ -1936,7 +1936,7 @@
           answer: 1,
           wrong: { 0: "A company cannot be party to a contract made before it existed.", 2: "A company cannot ratify a contract made before it existed (Kelner v Baxter); it would need a new contract.", 3: "Section 51 replaced the old view that such a contract binds no one." },
           why: "Section 51 Companies Act 2006: a contract that purports to be made by a company before it is formed takes effect as one made with the person acting for it, who is personally liable, subject to any agreement to the contrary.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-03-2", type: "mr", marks: 2, diff: 2,
@@ -1951,7 +1951,7 @@
           answer: [0, 2],
           wrong: { 1: "A trading certificate is issued by the Registrar, and only to a public company.", 3: "A confirmation statement is filed after registration, at least once every 12 months.", 4: "Board minutes are kept by the company; they are not filed to register it." },
           why: "Under the Companies Act 2006 the application for registration is delivered with a memorandum of association and, among other documents, a statement of the proposed officers, a statement of capital and a statement of compliance.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-03-3", type: "match", marks: 2, diff: 2,
@@ -1965,10 +1965,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or voting rights, so exactly 25% is not enough by itself. A confirmation statement is due at least once in every 12 months; accounts are filed separately.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

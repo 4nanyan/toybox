@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "Every partner in an ordinary partnership is liable, whatever their seniority.", 2: "Liability limited to capital is possible only for limited partners in a registered limited partnership." },
       why: "In an ordinary (general) partnership each partner has unlimited liability and can be made to pay the firm's debts from their own assets if the firm's assets are not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -314,7 +314,7 @@
       answer: 1,
       wrong: { 0: "Keeping out of management is the price of a limited partner's limited liability.", 2: "A limited partner must leave the agreed capital in the firm while a partner." },
       why: "In return for limited liability, a limited partner keeps out of management and leaves the agreed capital in the firm. A limited partner is not an agent of the firm; only general partners can bind it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "match", marks: 1, diff: 2,
@@ -447,7 +447,7 @@
       answer: 1,
       wrong: { 0: "A sole trader is one person in business alone, with no separate personality.", 2: "An ordinary (general) partnership has no legal personality apart from its partners." },
       why: "An LLP is incorporated by registration and is a body corporate: it owns property, makes contracts and owes debts in its own name.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-17", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "A single person may form a company, but an LLP needs at least two members.", 2: "Seven is not a requirement for any business form taught here." },
       why: "At least two persons must subscribe to the incorporation document of an LLP, and it must have at least two designated members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-18", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -465,7 +465,7 @@
       answer: 0,
       wrong: { 1: "A members' agreement governs the members' relations; it does not create the LLP.", 2: "Advertising the business gives no legal personality." },
       why: "An LLP is formed by delivering an incorporation document to the Registrar and being registered; until then there is no LLP.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-19", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -474,7 +474,7 @@
       answer: 2,
       wrong: { 0: "The filing duties fall on the designated members, unless every member is designated.", 1: "Limited members belong to a limited partnership, not to an LLP." },
       why: "An LLP must have at least two designated members, who carry duties like a company's officers: signing and filing the accounts and notifying the Registrar of changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-20", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -483,7 +483,7 @@
       answer: 2,
       wrong: { 0: "An LLP is a body corporate with its own legal personality.", 1: "An LLP exists only once it is registered." },
       why: "The point of an LLP is that the LLP itself owes its debts, so its members risk only the capital they have contributed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-21", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -492,7 +492,7 @@
       answer: 1,
       wrong: { 0: "Personal assets are at risk for partners in an ordinary partnership, not for LLP members.", 2: "Capital contributed belongs to the LLP and goes towards its debts." },
       why: "The LLP, a separate legal person, owes its debts. A member's loss is in general limited to the capital they contributed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-22", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "Ravi contracted for the LLP, a separate person; he is not the buyer.", 2: "Joint unlimited liability belongs to an ordinary partnership, not an LLP.", 3: "No rule requires two members to sign an LLP's ordinary contracts." },
       why: "Every member of an LLP is its agent, so Ravi bound the LLP. As a body corporate, the LLP alone is liable for the price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-23", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       cols: ["Ordinary partnership", "Limited partnership", "LLP"],
       answer: [2, 0, 1, 2],
       why: "Only the LLP is a body corporate with designated members, and all its members may manage. The ordinary partnership needs no registration but leaves every partner fully liable. Limited partners lose protection if they manage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-24", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -535,7 +535,7 @@
       answer: [0, 2],
       wrong: { 1: "The LLP owes its own debts; members risk only their capital.", 3: "At least two members are needed to incorporate an LLP.", 4: "Every member may manage; designated members only carry the filing duties." },
       why: "As a body corporate an LLP owns property and sues in its own name. In return for limited liability it must publish its accounts by filing them with the Registrar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-25", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a limited partner who manages becomes liable like a general partner.", 2: "Statement 2 is wrong, as only LLP members may manage freely.", 3: "Statement 1 is right: the law fills the gap by making every member designated." },
       why: "An LLP always has at least two designated members, if need be all its members. LLP members may manage, but a limited partner who manages loses limited liability while doing so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-26", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "An LLP exists from registration and, as a body corporate, continues whatever happens to its members. Each member is its agent. Its name must end with 'LLP' or 'limited liability partnership'.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-27", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 3,
       wrong: { 0: "Designated members sign and deliver the LLP's accounts.", 1: "Designated members notify the Registrar of changes such as members joining or leaving.", 2: "Designated members deliver the LLP's confirmation statement each year." },
       why: "Designated members carry the LLP's filing and notice duties, much like a company's officers. Being designated does not make a member liable for the LLP's debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2b: forming a partnership
@@ -592,7 +592,7 @@
       answer: 0,
       wrong: { 1: "An employee paid a share of profits is not thereby a partner.", 2: "Profit sharing is strong evidence of a partnership, though not conclusive." },
       why: "Sharing profits points towards a partnership, but the court looks at all the facts (Cox v Hickman). Wages or loan interest paid as a share of profits do not make someone a partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 1, diff: 1,
@@ -619,7 +619,7 @@
       answer: 2,
       wrong: { 0: "Partners must carry on a business in common.", 1: "The business must be carried on with a view of profit." },
       why: "A partnership needs a business, carried on in common, with a view of profit. Whether a profit is in fact made does not matter: a loss-making firm can still be a partnership.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-06", o: "d2b", type: "match", marks: 1, diff: 2,
@@ -769,7 +769,7 @@
       answer: 0,
       wrong: { 1: "The third party's knowledge matters only where the partner had no actual authority.", 2: "No ratification is needed for an act within actual authority." },
       why: "An act within actual authority always binds the firm. The exception about the third party's knowledge applies only to acts done without actual authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 1, diff: 2,
@@ -800,7 +800,7 @@
       answer: 1,
       wrong: { 0: "A third party who knew of the lack of authority cannot hold the firm bound.", 2: "Usual authority does not bind the firm where the third party did not know or believe it dealt with a partner." },
       why: "Usual authority binds the firm unless the third party knew of the lack of authority, or did not know or believe they were dealing with a partner. The other partners' later dislike changes nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-06", o: "d2c", type: "match", marks: 1, diff: 2,
@@ -941,7 +941,7 @@
       answer: 2,
       wrong: { 0: "A new partner is not liable for debts from before joining unless they agree.", 1: "It is the other way round: liability follows the time he is a partner." },
       why: "Liability follows the time a person is a partner. A new partner is not liable for earlier debts unless they agree, for example by a novation with the creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 1, diff: 1,
@@ -977,7 +977,7 @@
       answer: 2,
       wrong: { 0: "Holding out makes a person liable to those who rely on it.", 1: "A retired partner who gives no notice may be liable to old customers for later debts." },
       why: "Holding out, and retiring without proper notice, can make a person liable as a partner. A lender paid from profits is not a partner and is not held out as one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 1, diff: 2,
@@ -1126,7 +1126,7 @@
       answer: 2,
       wrong: { 0: "No agreement can keep a partnership going once its business is unlawful.", 1: "Illegality dissolves the firm without any court order." },
       why: "A partnership is dissolved automatically when its business becomes unlawful. The partners cannot agree otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-03", o: "d2e", type: "mc", marks: 1, diff: 1,
@@ -1153,7 +1153,7 @@
       answer: 1,
       wrong: { 0: "The death of a partner ends the partnership without the court.", 2: "Expiry of a fixed term ends the partnership without the court." },
       why: "Death, bankruptcy, expiry of a fixed term and completion of a single venture end a partnership without the court. Persistent breach is a ground for asking the court to dissolve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-06", o: "d2e", type: "match", marks: 1, diff: 2,
@@ -1348,7 +1348,7 @@
           answer: 3,
           wrong: { 0: "An internal limit does not protect the LLP against an outsider who knew nothing of it.", 1: "Designated members hold filing duties; their approval is not needed for a member to bind the LLP.", 2: "The contract is the LLP's, so the LLP, not Pieter, owes the price." },
           why: "Every member is the LLP's agent. The LLP escapes a contract made without authority only if the other party knew of the lack of authority, and Copeland did not.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-2", type: "match", marks: 2, diff: 2,
@@ -1362,7 +1362,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "The LLP owes the price, so Copeland claims in its liquidation. Members' liability is limited: Lena risks her capital but not her own assets, and being designated adds duties, not liability for debts.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-3", type: "mc", marks: 1, diff: 2,
@@ -1371,7 +1371,7 @@
           answer: 2,
           wrong: { 0: "An LLP cannot be incorporated with fewer than two members.", 1: "An LLP exists only once it has been registered." },
           why: "A members' agreement is usual but not required: where there is none, default rules govern the members' relations. Two members and registration are required.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-4", type: "mc", marks: 1, diff: 1,
@@ -1379,11 +1379,11 @@
           options: ["It would dissolve the LLP", "The LLP would continue", "It would make the LLP a partnership"],
           answer: 1,
           wrong: { 0: "A member leaving can end an ordinary partnership, but an LLP is a separate legal person.", 2: "A change of members does not change the LLP's legal form." },
-          why: "As a body corporate, an LLP has perpetual succession: it continues whatever changes there are among its members, as long as it keeps at least two.",
-          rev: []
+          why: "As a body corporate, an LLP has perpetual succession: it continues whatever changes there are among its members, and four members would remain here.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
