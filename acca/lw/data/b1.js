@@ -1341,12 +1341,12 @@
       stem: "Ottoline Weaving sells rugs 'CPT buyer's warehouse, Incoterms 2020'. A road haulier Ottoline hired collects the rugs and takes them to a port, where they are shipped. The rugs are lost at sea.\nWho bears the loss?",
       options: [
         "Ottoline, who paid carriage to the buyer's warehouse",
-        "The buyer: risk passed on handover to the haulier",
         "The buyer, but only from loading on the ship",
-        "Ottoline, as CPT is for sea transport only"
+        "Ottoline, as CPT is for sea transport only",
+        "The buyer: risk passed on handover to the haulier"
       ],
-      answer: 1,
-      wrong: { 0: "Paying carriage to the destination does not keep the risk with the seller under a C rule.", 2: "Loading on board is the CFR and CIF point; CPT uses the first carrier.", 3: "CPT suits any mode of transport, including a road and sea journey." },
+      answer: 3,
+      wrong: { 0: "Paying carriage to the destination does not keep the risk with the seller under a C rule.", 1: "Loading on board is the CFR and CIF point; CPT uses the first carrier.", 2: "CPT suits any mode of transport, including a road and sea journey." },
       why: "Under CPT, unless agreed otherwise, risk passes when the goods are handed to the first carrier, here the road haulier, so the loss at sea is the buyer's.",
       rev: []
     },
