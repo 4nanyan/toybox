@@ -344,7 +344,7 @@
       answer: 0,
       wrong: { 1: "Limited liability means a member does not answer for the company's debts beyond what is unpaid on their shares.", 2: "A guaranteed amount fixes members' liability in a company limited by guarantee, not by shares." },
       why: "In a company limited by shares, a member's liability is limited to any amount unpaid on their shares. Once shares are fully paid, nothing more is due.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -438,7 +438,7 @@
       answer: 1,
       wrong: { 0: "Called-up capital is the share capital members have been asked to pay.", 2: "Paid-up capital is the share capital members have actually paid." },
       why: "Called-up and paid-up capital both measure share capital at nominal value. Loan capital is money borrowed, for example through debentures: a debt owed to lenders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -490,7 +490,7 @@
       answer: 2,
       wrong: { 0: "No dividend may be paid without distributable profits; preference shares give priority, not a guarantee.", 1: "Priority over ordinary shares does not allow a dividend to be paid without distributable profits." },
       why: "Dividends of any class may be paid only out of distributable profits and only once declared. Preference shares give priority, not a guaranteed annual payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -555,7 +555,7 @@
       answer: 0,
       wrong: { 1: "Ordinary shares normally carry votes at general meetings.", 2: "Ordinary shareholders take what is left after creditors and other classes are paid." },
       why: "Ordinary shares normally carry votes and the right to whatever is left after creditors and other classes are paid. Their dividend varies with what is declared; a fixed rate belongs to preference shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 1,
       wrong: { 0: "Preference shares are paid first, not last.", 2: "Redeemable shares are defined by being bought back, not by when their dividend is paid." },
       why: "Deferred shares rank last: their holders, often the founders, are paid only after the other classes have received their dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -658,7 +658,7 @@
       answer: 0,
       wrong: { 1: "Dilution affects the enjoyment of the rights, not the rights themselves, so no class consent is needed.", 2: "Board approval is irrelevant: the issue leaves the class rights as they were, so there is no variation." },
       why: "In White v Bristol Aeroplane (1953) a bonus issue of new shares diluted the preference holders' votes but left their rights unchanged, so it was not a variation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -760,7 +760,7 @@
       answer: 2,
       wrong: { 0: "One member alone is not enough unless they hold at least 15% of the class.", 1: "The right to apply belongs to dissenting members of the class, not to the board." },
       why: "Dissenters holding at least 15% of the class may ask the court within 21 days to cancel an approved variation; the court cancels it if it unfairly prejudices the class.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -783,7 +783,7 @@
       answer: 1,
       wrong: { 0: "Written consent of three-quarters of the class is one of the two statutory routes.", 2: "A special resolution at a separate meeting of the class is the other statutory route." },
       why: "The class itself consents, either in writing by the holders of three-quarters of the class or by a special resolution passed at a separate meeting of the class. The board cannot consent for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -817,7 +817,7 @@
       answer: 0,
       wrong: { 1: "An issue of equity shares wholly for cash attracts pre-emption, whoever the new investor is.", 2: "Being a director does not take a cash issue of equity shares outside pre-emption." },
       why: "Pre-emption covers equity shares issued wholly for cash. Shares issued for a non-cash consideration, such as land, fall outside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: 2,
       wrong: { 0: "A rights issue is the offer to existing members that pre-emption itself requires.", 1: "An issue of equity shares to the public for cash is subject to pre-emption." },
       why: "Pre-emption does not apply to shares allotted under an employees' share scheme, so a company can reward staff without first offering the shares to all members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-12", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "The articles may give the directors authority to allot.", 2: "The members may give authority by ordinary resolution." },
       why: "Authority to allot comes from the members: either in the articles or by an ordinary resolution. Directors cannot give themselves the authority they need.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -979,7 +979,7 @@
       answer: 2,
       wrong: { 0: "Free shares describe a bonus issue, not a rights issue.", 1: "A rights issue is offered to existing members in proportion to their holdings." },
       why: "In a rights issue, members buy new shares for cash, so the company's cash and net assets rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-03", o: "e1e", type: "mc", marks: 1, diff: 1,
@@ -1081,7 +1081,7 @@
       answer: 1,
       wrong: { 0: "Once capitalised, the amount is share capital, protected by the capital maintenance rules.", 2: "A bonus issue pays members in shares, not cash; the amount stays in the company as capital." },
       why: "A bonus issue converts reserves into share capital. Share capital cannot be distributed as dividends, so the amount is locked into the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-12", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -1104,7 +1104,7 @@
       answer: 1,
       wrong: { 0: "Only a rights issue brings in cash; a bonus issue is paid up from reserves.", 2: "Both go only to existing members, in proportion to their holdings." },
       why: "Both issues go to existing members pro rata and both add shares, so issued capital rises. Only a rights issue raises money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-14", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1138,7 +1138,7 @@
       answer: 2,
       wrong: { 0: "Ooregum's shares were trading below nominal value, and the discount was still unlawful.", 1: "Members' approval cannot authorise an issue at a discount; the rule protects creditors." },
       why: "In Ooregum the House of Lords held that shares may not be issued at a discount, even where their market price is below nominal value; the holders had to pay the full nominal value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-03", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1240,7 +1240,7 @@
       answer: 1,
       wrong: { 0: "Share premium cannot be distributed; it is part of the capital creditors rely on.", 2: "Share premium can be reduced only by the capital reduction procedure, not by the board alone." },
       why: "The share premium account is part of the capital creditors rely on: it is subject to the capital maintenance rules, cannot be distributed and can be reduced only by the capital reduction procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-12", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1263,7 +1263,7 @@
       answer: 0,
       wrong: { 1: "$1.00 is the nominal value, so the issue is at par and lawful.", 2: "$1.10 is above nominal value: a lawful issue at a premium." },
       why: "Shares may be issued at or above nominal value whatever the market price. $1.00 and $1.10 are lawful (the latter creating a premium); 90c is a discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-14", o: "e1f", type: "mc", marks: 1, diff: 1,
@@ -1285,7 +1285,7 @@
       answer: 2,
       wrong: { 0: "Called-up capital includes every amount called, so amounts called and paid are part of it.", 1: "A call that members have not yet paid is still called up; it is not yet paid up." },
       why: "Called-up share capital is the part of the issued capital that the company has called on its members to pay, whether or not they have paid it. Amounts not yet called are uncalled capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-15", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1299,7 +1299,7 @@
       answer: 3,
       wrong: { 0: "Bonus shares are issued fully paid at no cost to the members.", 1: "Share premium may be used to pay up fully paid bonus shares.", 2: "Shares are issued in proportion to existing holdings, so each member's share stays the same." },
       why: "A bonus issue turns reserves into share capital: no money is paid in, so the company's net assets do not change. It is a rights issue that raises new cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-15", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1313,7 +1313,7 @@
       answer: 1,
       wrong: { 0: "Section 610 Companies Act 2006 allows share premium to pay up bonus shares.", 2: "Section 610 allows the expenses of the issue to be written off against it.", 3: "Section 610 allows commission on the issue to be written off against it." },
       why: "Share premium is treated as share capital for the capital maintenance rules, so it is not a distributable profit and cannot fund a dividend. Section 610 lists its only permitted uses.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1383,7 +1383,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Section 561 Companies Act 2006: equity shares allotted for cash are first offered to existing members pro rata, and s.562 keeps the offer open for at least 14 days. Pre-emption does not apply to shares paid for otherwise than in cash (s.565). Shares may not be allotted at a discount to nominal value (s.580).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-02-2", type: "mc", marks: 2, diff: 2,
@@ -1397,10 +1397,10 @@
           answer: 3,
           wrong: { 0: "The directors cannot disapply the members' statutory rights themselves.", 1: "An ordinary resolution gives directors authority to allot (s.551); disapplying pre-emption needs more.", 2: "Rosa's consent is not required; the members decide by special resolution." },
           why: "Under ss.569 to 571 Companies Act 2006, pre-emption rights may be disapplied by the articles or by a special resolution of the members, at least 75% of the votes.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e1-03", area: "e", o: ["e1a", "e1b", "e1c"],
@@ -1413,7 +1413,7 @@
           answer: 0, fixed: true,
           wrong: { 1: "$1,500,000 is the called-up capital, 75 cents on 2 million A shares.", 2: "$2,000,000 is the issued A share capital at nominal value." },
           why: "Paid-up capital is what members have actually paid: 2,000,000 x 70 cents = $1,400,000. On the A shares, called-up capital is $1,500,000 and issued capital $2,000,000.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e1-03-2", type: "mr", marks: 2, diff: 2,
@@ -1428,7 +1428,7 @@
           answer: [0, 2],
           wrong: { 1: "Class rights are changed with the consent of the class, not by the members as a whole.", 3: "The board cannot vary class rights.", 4: "The ordinary shareholders are a different class; the preference holders themselves must consent." },
           why: "Section 630 Companies Act 2006: class rights may be varied with the written consent of holders of at least three-quarters in nominal value of the class, or a special resolution passed at a separate class meeting.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-03-3", type: "mc", marks: 1, diff: 2,
@@ -1437,7 +1437,7 @@
           answer: 1, fixed: true,
           wrong: { 0: "14 days is the period a pre-emption offer must stay open.", 2: "No 28-day period applies to an objection to a variation." },
           why: "Section 633: holders of at least 15% of the class who did not consent may apply to the court within 21 days of the consent or resolution; the variation then has no effect unless the court confirms it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-03-4", type: "mc", marks: 2, diff: 2,
@@ -1451,10 +1451,10 @@
           answer: 3,
           wrong: { 0: "Fully paid shares bought out of distributable profits may be held in treasury rather than cancelled.", 1: "The company may not exercise any voting right on treasury shares.", 2: "Treasury shares may be sold for cash to anyone, subject to pre-emption where it applies." },
           why: "Section 726 Companies Act 2006: while a company holds shares in treasury it may not exercise any right in respect of them, including voting, and no dividend may be paid on them.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

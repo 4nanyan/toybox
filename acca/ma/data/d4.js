@@ -1976,13 +1976,14 @@
         },
         {
           id: "mtq-d4-03-2", type: "fill", marks: 6, diff: 2, unit: "$",
-          stem: "The relevant yearly cash flows are the contribution, the new supervisor's salary, the rent lost and, in year 4, the sale of the line; no other item in the scenario is relevant. Complete the NPV of the oven line at 10%, using the present value table. Give each figure to the nearest $.",
+          stem: "Tom has worked out the oven line's relevant net cash flows for each year, shown below. Complete the NPV of the oven line at 10%, using the present value table. Give each figure to the nearest $.",
           lines: [
-            { t: "Relevant net cash flows", head: true },
-            { t: "Year 1", gap: { value: 34000, dp: 0 } },
-            { t: "Year 2", gap: { value: 44000, dp: 0 } },
-            { t: "Year 3", gap: { value: 44000, dp: 0 } },
-            { t: "Year 4, including the sale of the line", gap: { value: 34000, dp: 0 } },
+            { t: "Relevant net cash flows (given)", head: true },
+            { t: "Year 0", v: "(110,000)" },
+            { t: "Year 1", v: "34,000" },
+            { t: "Year 2", v: "44,000" },
+            { t: "Year 3", v: "44,000" },
+            { t: "Year 4", v: "34,000" },
             { t: "Present values at 10%", head: true },
             { t: "Year 0: cost of the oven line", v: "(110,000)" },
             { t: "Year 1", gap: { value: 30906, dp: 0 } },
@@ -1993,13 +1994,12 @@
             { t: "On NPV alone, the oven line should be", gap: { choose: ["Accepted", "Rejected"], answer: 0 } }
           ],
           steps: [
-            "Relevant yearly costs = supervisor $22,000 + rent lost $4,000 = $26,000.",
-            "Year 1: 60,000 - 26,000 = $34,000. Years 2 and 3: 70,000 - 26,000 = $44,000. Year 4: 50,000 - 26,000 + 10,000 = $34,000.",
+            "The net cash flows are given: $34,000, $44,000, $44,000 and $34,000 in years 1-4, after the $110,000 outlay.",
             "10% factors: 0.909, 0.826, 0.751, 0.683.",
             "Present values: 34,000 x 0.909 = 30,906; 44,000 x 0.826 = 36,344; 44,000 x 0.751 = 33,044; 34,000 x 0.683 = 23,222.",
             "Total = 123,516; NPV = 123,516 - 110,000 = $13,516, positive, so accept."
           ],
-          why: "Only the cash flows the line causes are discounted: contribution, the supervisor, the lost rent and the sale proceeds. A positive NPV means the line earns more than the 10% cost of capital.",
+          why: "Each year's net cash flow is multiplied by its 10% discount factor and the outlay deducted. A positive NPV means the line earns more than the 10% cost of capital.",
           rev: ['fact']
         },
         {
@@ -2030,11 +2030,9 @@
         },
         {
           id: "mtq-d4-04-2", type: "fill", marks: 5, diff: 2, unit: "$",
-          stem: "The relevant cash flows are the cost of the system and the racking's $12,000 sale value given up, both at year 0, and each year's staff costs saved less the $5,000 maintenance contract; no other item in the scenario is relevant. Complete the NPV of the sorting system at 8%, using the present value table. Give each figure to the nearest $.",
+          stem: "Anika has worked out the system's relevant net cash flows: $(107,000) at year 0, then $25,000 in year 1, $30,000 in year 2 and $35,000 in each of years 3 and 4. Complete the NPV of the sorting system at 8%, using the present value table. Give each figure to the nearest $.",
           lines: [
-            { t: "Year 0", head: true },
-            { t: "Cost of the system", v: "(95,000)" },
-            { t: "Sale value of the racking given up", v: "(12,000)" },
+            { t: "Year 0: relevant net cash flow (given)", v: "(107,000)" },
             { t: "Present values of the yearly net cash flows at 8%", head: true },
             { t: "Year 1", gap: { value: 23150, dp: 0 } },
             { t: "Year 2", gap: { value: 25710, dp: 0 } },
@@ -2044,13 +2042,12 @@
             { t: "On NPV alone, the system should be", gap: { choose: ["Accepted", "Rejected"], answer: 1 } }
           ],
           steps: [
-            "Year 0 outflow = 95,000 + 12,000 racking sale value given up = $107,000.",
-            "Yearly net cash flow = staff saved - maintenance 5,000: $25,000, $30,000, $35,000, $35,000.",
+            "Given: year 0 outflow $107,000; yearly net cash flows $25,000, $30,000, $35,000, $35,000.",
             "8% factors: 0.926, 0.857, 0.794, 0.735.",
             "Present values: 25,000 x 0.926 = 23,150; 30,000 x 0.857 = 25,710; 35,000 x 0.794 = 27,790; 35,000 x 0.735 = 25,725.",
             "Total = 102,375; NPV = 102,375 - 107,000 = -$4,625, negative, so reject."
           ],
-          why: "The racking's sale value is lost when the project starts, so it is a year 0 outflow. Without it the NPV would look positive at $7,375; with it, the system earns less than the 8% cost of capital.",
+          why: "Each year's net cash flow is multiplied by its 8% discount factor and the year 0 outflow deducted. The NPV is negative, so the system earns less than the 8% cost of capital and would not add to shareholders' wealth.",
           rev: ['fact']
         },
         {

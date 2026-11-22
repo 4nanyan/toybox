@@ -462,7 +462,7 @@
   mtq: [
     {
       id: "mtq-g6-01", area: "g", o: ["g6a", "g6b"],
-      scenario: "Hollis Brant runs a delicatessen and keeps no double-entry records. For the year ended 30 September 20X8 she can give the balances below (in $'000) and her bank statements. She sells all goods at a mark-up of 25% on cost, some for cash and some on credit. During the year she paid $240,000 to suppliers from the bank, and she took goods costing $4,000 for her own use before the inventory count. A credit customer's debt of $2,000 was written off; there is no allowance for receivables. Takings banked were $85,000, and the bank paid rent of $12,000 and sundry expenses of $6,000. Every receipt from credit customers went into the bank.",
+      scenario: "Hollis Brant runs a delicatessen and keeps no double-entry records. For the year ended 30 September 20X8 she can give the balances below (in $'000) and her bank statements. She sells all goods at a mark-up of 25% on cost, some for cash and some on credit. During the year she paid $240,000 to suppliers from the bank, and she took goods costing $4,000 for her own use before the inventory count. A credit customer's debt of $2,000 was written off; there is no allowance for receivables. Takings banked were $85,000, and the bank paid rent of $12,000 and sundry expenses of $6,000. Every receipt from credit customers went into the bank. Cash sales were paid into the till; apart from the takings banked and a $1,000 rise in the till float, Hollis took the rest of the cash takings, $35,000, as drawings.",
       table: { caption: "Hollis Brant: balances ($'000)", head: ["Item", "1 October 20X7", "30 September 20X8"], rows: [
         ["Inventory", 32, 38],
         ["Trade receivables", 18, 24],

@@ -420,7 +420,7 @@
       answer: 0,
       wrong: { 1: "The contract is usually made earlier, when space is booked; the bill evidences its terms.", 2: "The bill does not replace the contract; it is evidence of its terms." },
       why: "The contract of carriage is normally agreed before the goods are loaded, so the bill of lading is evidence of that contract rather than the contract itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mc", marks: 1, diff: 1,
@@ -438,7 +438,7 @@
       answer: 2,
       wrong: { 0: "A bill of lading is the carrier's receipt for the goods shipped.", 1: "A bill of lading evidences the contract of carriage." },
       why: "A bill of lading is a receipt for the goods, evidence of the contract of carriage and a document of title. A bank's promise to pay is a documentary credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "match", marks: 1, diff: 1,
@@ -582,7 +582,7 @@
       answer: 0,
       wrong: { 1: "The payer starts a credit transfer; a direct debit is a debit transfer.", 2: "The payer's bank carries out the debit but does not start it." },
       why: "A direct debit is a debit transfer: the payee starts the payment and money is drawn from the payer's account under the payer's authority. In a credit transfer the payer starts it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 1, diff: 1,
@@ -600,7 +600,7 @@
       answer: 1,
       wrong: { 0: "Every credit transfer starts with the originator's payment order.", 2: "Every credit transfer ends with the beneficiary's bank accepting an order." },
       why: "Every credit transfer starts with the originator's order and ends with the beneficiary's bank; an intermediary is needed only where the two banks have no direct link.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "match", marks: 1, diff: 1,
@@ -740,7 +740,7 @@
       answer: 0,
       wrong: { 1: "Sending creates no obligation to pay; it arises only on acceptance.", 2: "The credit transfer is separate from the underlying sale of goods." },
       why: "A sender becomes obliged to pay the receiving bank when that bank accepts the order, but payment is not due until the beginning of the execution date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -762,7 +762,7 @@
       answer: 2,
       wrong: { 0: "An accepting bank must pass on an order matching the one it received.", 1: "The Model Law sets time limits for issuing the onward order." },
       why: "A receiving bank that accepts an order must pass on a matching order to the beneficiary's bank or an intermediary within the Model Law's time limits. Banks do not police the underlying sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "match", marks: 1, diff: 2,
@@ -920,7 +920,7 @@
       answer: 1,
       wrong: { 0: "Being named as drawee creates no liability on the bill.", 2: "An endorsement binds the endorser, not the drawee." },
       why: "A drawee is not bound by a bill until it accepts it. By signing to accept, the drawee becomes the acceptor, liable to pay the bill.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-04", o: "c1d", type: "mc", marks: 1, diff: 1,
@@ -937,8 +937,8 @@
       options: ["The maker of the note", "The payee", "The drawee"],
       answer: 2,
       wrong: { 0: "The maker is the party who promises to pay.", 1: "The payee is the party who is to be paid." },
-      why: "A promissory note starts with two parties: the maker, who promises to pay, and the payee. There is no drawee, as the maker promises to pay itself.",
-      rev: []
+      why: "A promissory note starts with two parties: the maker, who promises to pay, and the payee. There is no drawee, as the maker promises to pay rather than ordering someone else to pay.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-06", o: "c1d", type: "match", marks: 1, diff: 1,
@@ -1072,7 +1072,7 @@
       answer: 0,
       wrong: { 1: "The burden is the other way: the party resisting payment must prove the holder is not protected.", 2: "No court grants it: a holder who meets the Convention's conditions is protected." },
       why: "The Convention presumes that every holder is a protected holder unless the contrary is proved, so a party who says otherwise must prove it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-04", o: "c1e", type: "mc", marks: 1, diff: 1,
@@ -1090,7 +1090,7 @@
       answer: 1,
       wrong: { 0: "The drawer of a bill is liable only on dishonour by non-acceptance or non-payment.", 2: "An endorser is liable only if the instrument is dishonoured." },
       why: "The maker of a note, like an acceptor of a bill, must pay according to its terms. The drawer and endorsers are liable only on dishonour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-06", o: "c1e", type: "match", marks: 1, diff: 2,
@@ -1249,7 +1249,7 @@
       answer: 0,
       wrong: { 1: "UCP 600 treats every credit as irrevocable, whether or not it says so.", 2: "The issuing bank cannot cancel or amend the credit without the beneficiary's agreement." },
       why: "Under UCP 600 a credit is irrevocable even if it does not say so: it cannot be amended or cancelled without the agreement of the beneficiary and the banks bound by it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-04", o: "c1f", type: "mc", marks: 1, diff: 2,
@@ -1271,7 +1271,7 @@
       answer: 2,
       wrong: { 0: "Transport documents such as a bill of lading are usually required.", 1: "A commercial invoice is almost always required." },
       why: "A credit usually calls for transport documents such as a bill of lading, a commercial invoice and often an insurance document. The buyer's accounts concern its own bank, not what the seller presents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-06", o: "c1f", type: "match", marks: 1, diff: 1,
@@ -1415,7 +1415,7 @@
       answer: 2,
       wrong: { 0: "Confirming means adding the bank's own promise to pay, the opposite of this.", 1: "A revolving credit renews itself for further shipments; it says nothing about the advising bank." },
       why: "In an unconfirmed credit the advising bank only checks the apparent authenticity of the credit and advises it, without any promise to pay; only the issuing bank is bound.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-17", o: "c1f", type: "mc", marks: 1, diff: 1,
@@ -1424,7 +1424,7 @@
       answer: 1,
       wrong: { 0: "A standby credit is a back-up paid only on the applicant's default.", 2: "Confirmation adds a second bank's promise; it does not renew the credit." },
       why: "A revolving credit is reinstated, up to a set amount per period or shipment, so buyer and seller trading regularly need not open a new credit each time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-18", o: "c1f", type: "mc", marks: 1, diff: 2,
@@ -1433,7 +1433,7 @@
       answer: 0,
       wrong: { 1: "A revolving credit is meant to be drawn on for each shipment in a series.", 2: "A revocable credit can be cancelled by the issuing bank; it is not a back-up." },
       why: "A standby credit works like a guarantee: the beneficiary draws on it by presenting a statement that the applicant has defaulted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-19", o: "c1f", type: "mc", marks: 1, diff: 2,
@@ -1442,7 +1442,7 @@
       answer: 2,
       wrong: { 0: "Advising the credit to the seller is exactly the advising bank's role.", 1: "By advising, the bank shows it is satisfied the credit appears authentic." },
       why: "An advising bank that has not confirmed the credit gives no promise to pay; the seller looks to the issuing bank for payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-20", o: "c1f", type: "mc", marks: 1, diff: 2,
@@ -1451,21 +1451,21 @@
       answer: 2,
       wrong: { 0: "That describes a revocable credit; UCP 600 treats every credit as irrevocable.", 1: "The buyer's request does not change the bank's irrevocable promise to the seller." },
       why: "Under UCP 600 a credit is irrevocable even if it does not say so: it cannot be amended or cancelled without the agreement of the beneficiary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-21", o: "c1f", type: "mc", marks: 2, diff: 2,
-      stem: "Sven Aldane's firm presents complying documents under an irrevocable credit issued by Harbin Bank and confirmed by Lisle Bank. Harbin Bank has just become insolvent.\nWhat may Sven's firm do?",
+      stem: "Sven Aldane's firm presents complying documents under an irrevocable credit issued by Halvard Bank and confirmed by Lisle Bank. Halvard Bank has just become insolvent.\nWhat may Sven's firm do?",
       options: [
         "Claim payment from Lisle Bank, which must pay",
-        "Only prove as a creditor in Harbin's insolvency",
+        "Only prove as a creditor in Halvard's insolvency",
         "Claim from Lisle Bank, but only if the buyer agrees",
-        "Nothing: the credit ended when Harbin failed"
+        "Nothing: the credit ended when Halvard failed"
       ],
       answer: 0,
       wrong: { 1: "The confirming bank's own promise means the seller is not left with the issuing bank alone.", 2: "The confirming bank's promise does not depend on the buyer's consent.", 3: "The credit does not end with the issuer's failure; the confirmation still binds Lisle Bank." },
       why: "A confirming bank gives its own promise to pay against complying documents, so the seller is protected if the issuing bank cannot pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-22", o: "c1f", type: "match", marks: 2, diff: 2,
@@ -1479,7 +1479,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A standby credit is a back-up for default, and a revolving credit renews itself. An advising bank promises nothing unless it confirms. Under UCP 600 a credit is irrevocable even if silent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-23", o: "c1f", type: "mc", marks: 2, diff: 2,
@@ -1493,7 +1493,7 @@
       answer: 3,
       wrong: { 0: "This is true: confirmation is a second, independent promise to pay.", 1: "This is true: both the issuing and the confirming bank are bound to the seller.", 2: "This is true: like the issuing bank, it pays on documents that comply." },
       why: "Every bank under a credit deals in documents, not goods: the confirming bank checks the documents on their face and never has to inspect the goods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-24", o: "c1f", type: "mr", marks: 2, diff: 2,
@@ -1508,7 +1508,7 @@
       answer: [0, 2],
       wrong: { 1: "Like any credit, a standby is paid against documents, here a statement of default.", 3: "Being reusable is the point of a revolving credit.", 4: "A standby is not meant to be drawn on if the applicant pays as agreed." },
       why: "A standby credit backs the applicant's duty to pay or perform and is drawn on default. A revolving credit renews itself for a series of shipments up to a limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-25", o: "c1f", type: "mc", marks: 2, diff: 3,
@@ -1517,7 +1517,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an advising bank that does not confirm promises nothing.", 2: "Statement 1 is wrong, as only the issuing bank is bound under an unconfirmed credit.", 3: "Statement 2 is right: that is what makes a revocable credit weak security." },
       why: "Without confirmation the advising bank only checks the credit appears genuine. A revocable credit, which UCP 600 does not provide for, can be cancelled at any time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-26", o: "c1f", type: "mc", marks: 1, diff: 1,
@@ -1526,7 +1526,7 @@
       answer: 1,
       wrong: { 0: "The advising bank passes the credit on without any promise to pay.", 2: "Two banks are bound only when the credit is confirmed." },
       why: "Without confirmation, the only bank bound to pay against complying documents is the issuing bank that opened the credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1g: letters of comfort
     {
@@ -1554,7 +1554,7 @@
       answer: 2,
       wrong: { 0: "Clear words of promise and an intention to be bound can make a letter of comfort binding.", 1: "Most letters of comfort are not binding; it depends on their wording." },
       why: "Whether a letter of comfort binds depends on its wording and the parties' intention to create legal relations; most do not, but some can.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1g-04", o: "c1g", type: "mc", marks: 1, diff: 1,
@@ -1572,7 +1572,7 @@
       answer: 1,
       wrong: { 0: "Avoiding a binding liability is the main reason to prefer a letter of comfort.", 2: "With no binding commitment, the parent's own accounts and borrowing may be less affected." },
       why: "A letter of comfort usually creates no binding liability, so it gives the lender weaker rights than a guarantee, and the parent avoids a commitment that could weigh on its own borrowing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1g-06", o: "c1g", type: "match", marks: 1, diff: 1,

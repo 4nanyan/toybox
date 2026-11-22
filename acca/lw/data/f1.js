@@ -1692,6 +1692,15 @@
       wrong: { 0: "One year is shorter than the limit the Act sets.", 2: "Five years was the limit under older law; the Companies Act 2006 sets two." },
       why: "A guaranteed term of more than two years needs approval by the members. Without it, the company may end the contract at any time on reasonable notice.",
       rev: []
+    },
+    {
+      id: "f1c-17", o: "f1c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a requirement of the Companies Act 2006 for the directors of a private company?",
+      options: ["At least one director", "At least one director who is a natural person", "At least two directors"],
+      answer: 2,
+      wrong: { 0: "A private company must have at least one director (s.154).", 1: "At least one director must be a natural person (s.155)." },
+      why: "Two directors are required only for a public company. A private company needs one director, and at least one director must be a natural person.",
+      rev: []
     }
   ],
   mtq: [
