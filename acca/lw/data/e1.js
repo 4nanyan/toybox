@@ -68,7 +68,7 @@
         { h: "Capital and surplus", t: "Priority for return of capital exists **only if the terms give it**. Where the terms set out the rights, they are **exhaustive**: no extra share of surplus profits or assets unless stated (**Scottish Insurance v Wilsons & Clyde Coal**, 1949)." },
         { h: "Votes", t: "Preference shares usually carry **no vote**, or a vote only in set cases such as dividend arrears, because their **terms** say so." },
         { h: "Other classes", t: "**Redeemable** shares are issued on terms that the company will or may buy them back; **deferred** (founders') shares are paid only after the others; **non-voting** ordinary shares give income without control." },
-        { h: "Treasury shares", t: "Shares a company has **bought back** out of **distributable profits** and keeps, instead of cancelling, are **treasury shares**. While held they carry **no vote and no dividend**; the company may later sell them, use them for an employee scheme or cancel them." }
+        { h: "Treasury shares", t: "Shares a company has **bought back** out of **distributable profits** and keeps, instead of cancelling, are **treasury shares**. While held they carry **no vote and no dividend**; the company may later sell, transfer for an employee scheme or cancel them." }
       ],
       visual: {
         kind: "compare", title: "The main classes",
@@ -170,8 +170,7 @@
         { h: "One-class private company", t: "The directors of a **private company with only one class of shares** may allot shares of that class **without such authority**, unless the articles forbid it." },
         { h: "Proper purpose", t: "Directors must use the power for the **purpose it was given**, usually to raise capital. Issuing shares to **defeat a takeover** is improper even if done honestly (**Howard Smith v Ampol Petroleum**, 1974)." },
         { h: "Members can approve", t: "In **Hogg v Cramphorn** (1967) shares issued to block a bid were for an improper purpose, but the **general meeting** could approve the issue, without counting the votes of the new shares." },
-        { h: "Pre-emption", t: "When a company issues new **equity shares wholly for cash**, it must first **offer them to its existing ordinary shareholders** in proportion to their holdings. Shares they do not take may then go to others." },
-        { h: "Why", t: "Pre-emption stops existing members' **share of the votes and of the company's value** being **diluted** without their chance to buy." },
+        { h: "Pre-emption", t: "New **equity shares issued wholly for cash** must first be **offered to the existing ordinary shareholders** pro rata, so that their **share of votes and value** is not **diluted**. Shares not taken up may then go to others." },
         { h: "Outside the rule", t: "Pre-emption does **not** apply to **bonus issues**, shares paid for **otherwise than in cash** (such as property), or shares under an **employees' share scheme**." },
         { h: "Disapplying it", t: "The members may **disapply** pre-emption rights by **special resolution**, for example to allow a quick placing with new investors." }
       ],
@@ -327,7 +326,7 @@
       answer: 1,
       wrong: { 0: "Called-up capital is what the company has asked for, which may not all have been paid.", 2: "Uncalled capital is the part not yet asked for." },
       why: "Paid-up capital is the amount actually received from members on their shares. Called-up capital is what has been demanded, and uncalled capital has not yet been demanded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "mc", marks: 1, diff: 2,
@@ -336,7 +335,7 @@
       answer: 2,
       wrong: { 0: "Loan capital is borrowed money, not unpaid share capital.", 1: "Authorised capital was a ceiling on the shares that could be issued, not uncalled capital." },
       why: "Reserve capital is uncalled capital set aside by resolution so that it can be called only in a winding up, giving creditors a fund to look to.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -345,7 +344,7 @@
       answer: 0,
       wrong: { 1: "Limited liability caps what a member must contribute at the amount unpaid on their shares." },
       why: "In a company limited by shares, a member's liability is limited to any amount unpaid on their shares. Once shares are fully paid, nothing more is due.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -354,7 +353,7 @@
       answer: 0,
       wrong: { 1: "Called-up capital is only the part the company has asked members to pay.", 2: "Loan capital is borrowed money, not share capital." },
       why: "Issued (allotted) capital is the nominal value of all the shares actually issued, whether or not they have been called up or paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "match", marks: 1, diff: 1,
@@ -366,7 +365,7 @@
       cols: ["True", "False"],
       answer: [0, 1],
       why: "Uncalled capital is the part of issued shares' nominal value not yet asked for, so it is within issued capital. Loan capital is borrowed money, a debt, not share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -375,7 +374,7 @@
       answer: 2,
       wrong: { 0: "$200,000 is the issued capital, the nominal value of all shares.", 1: "$160,000 is the called-up capital; Pippa's unpaid $3,000 must be taken off.", 3: "$40,000 is the uncalled capital (20c on 200,000 shares)." },
       why: "Called-up capital is 200,000 x 80c = $160,000. Pippa has not paid 10,000 x 30c = $3,000, so paid-up capital is $157,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -384,7 +383,7 @@
       answer: 1,
       wrong: { 0: "$5,000 is the full nominal value; she has already paid $2,000 of it.", 2: "$2,000 is what she has already paid, not what is still owed.", 3: "The liquidator can call up any amount still unpaid on her shares." },
       why: "A member's liability is limited to the amount unpaid on their shares: 5,000 x 60c = $3,000. The liquidator can call this up even though the company never did.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -399,7 +398,7 @@
       answer: [1, 3],
       wrong: { 0: "Members may not have paid every call, so paid-up capital can be lower.", 2: "Reserve capital can be called only in a winding up, so it is uncalled.", 4: "Share capital is not a debt owed to members; calls are debts members owe the company." },
       why: "Called-up capital is the part of issued capital the company has demanded. It is part of issued capital, so it can never exceed it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "match", marks: 2, diff: 1,
@@ -412,7 +411,7 @@
       cols: ["Issued capital", "Called-up capital", "Paid-up capital"],
       answer: [0, 2, 1],
       why: "Issued capital covers all shares allotted, at nominal value. Called-up capital is what has been demanded, and paid-up capital is what has been received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -421,7 +420,7 @@
       answer: 2,
       wrong: { 0: "A share's part of the net assets changes with the company's results.", 1: "The market price moves with demand and need not equal nominal value." },
       why: "Nominal (par) value is the fixed face value of a share set when it is created. Share capital is counted at this value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -430,7 +429,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: members cannot demand their capital back.", 2: "Statement 2 is wrong: share capital is not repayable on demand.", 3: "Statement 1 is correct: limited liability ends once shares are fully paid." },
       why: "Limited liability means a member's liability ends once the shares are fully paid. Share capital is the members' stake in the company, not a debt it must repay on request.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "mr", marks: 1, diff: 1,
@@ -439,7 +438,7 @@
       answer: [0, 2],
       wrong: { 1: "Loan capital is money borrowed, for example through debentures, not share capital." },
       why: "Called-up and paid-up capital both measure share capital at nominal value. Loan capital is a debt owed to lenders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -448,7 +447,7 @@
       answer: 2,
       wrong: { 0: "Uncalled capital is part of the nominal value of issued shares.", 1: "Reserve capital is uncalled share capital kept for a winding up.", 3: "Paid-up capital is the share capital actually received." },
       why: "Debenture stock is borrowed money, a form of loan capital. Uncalled, reserve and paid-up capital are all measures of share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -462,7 +461,7 @@
       answer: 3,
       wrong: { 0: "That describes reserve capital; an ordinary call can be made while the company trades.", 1: "By taking partly paid shares she agreed to pay calls made under the articles.", 2: "Nothing requires the company to cancel her shares and repay her." },
       why: "A member who takes partly paid shares agrees to pay calls made under the articles. Once a call is properly made, the amount is a debt the member owes the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -471,7 +470,7 @@
       answer: 1,
       wrong: { 0: "Treasury shares are shares a company has bought back and holds.", 2: "Deferred shares rank last for dividends; the term says nothing about what has been paid." },
       why: "A share is partly paid while some of its nominal value remains unpaid; the holder can be required to pay the rest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1b: classes of shares and treasury shares
@@ -482,7 +481,7 @@
       answer: 0,
       wrong: { 1: "Non-cumulative rights must be stated; they are not presumed.", 2: "A right to share in extra profits must be stated; it is not presumed." },
       why: "A preference dividend is presumed cumulative: any year's dividend that is not paid is carried forward and must be paid before ordinary shareholders receive a dividend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -491,7 +490,7 @@
       answer: 1,
       wrong: { 0: "No dividend, preference or ordinary, may be paid without distributable profits." },
       why: "Dividends of any class may be paid only out of distributable profits and only once declared. Preference shares give priority, not a guaranteed annual payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -500,7 +499,7 @@
       answer: 2,
       wrong: { 0: "Redeemable preference shares carry preference rights, usually limited to a fixed amount.", 1: "Preference shares usually have fixed rights that end once their capital is repaid." },
       why: "Ordinary shares carry the residual right to the company's surplus assets. They bear the most risk and stand to gain the most.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -509,7 +508,7 @@
       answer: 2,
       wrong: { 0: "Redeemable shares are issued on terms that they will or may be bought back; the term does not describe shares held after buy-back.", 1: "Deferred shares rank after the other classes for dividends." },
       why: "Treasury shares are a company's own shares bought back and kept in its own name; their votes and dividends are suspended while held.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -518,7 +517,7 @@
       answer: 0,
       wrong: { 1: "That would be right only for non-cumulative shares.", 2: "She is also entitled to the dividend for year 3 itself.", 3: "Her right is to a fixed rate in priority, not a share equal to ordinary holders." },
       why: "A cumulative preference dividend not paid in a year is carried forward. The arrears (12%) and the current year's 6% must be paid before any ordinary dividend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -532,7 +531,7 @@
       answer: 3,
       wrong: { 0: "Where the terms set out the rights, they are taken as complete, with no extra share.", 1: "No such right exists unless the terms give it.", 2: "The liquidator applies the shareholders' rights; there is no discretion here." },
       why: "Scottish Insurance v Wilsons & Clyde Coal (1949): where preference rights are set out, they are exhaustive. Without an express right to participate, the holders get their capital only and the surplus goes to ordinary holders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -547,7 +546,7 @@
       answer: [0, 2],
       wrong: { 1: "No dividend is paid on shares while they are held in treasury.", 3: "Votes attached to treasury shares are suspended, so no one may use them.", 4: "Shares to be held in treasury are bought back out of distributable profits, not out of share capital." },
       why: "While a company holds its own shares in treasury, their votes and dividends are suspended. The company may later sell them, transfer them for an employee scheme or cancel them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "mr", marks: 1, diff: 1,
@@ -556,7 +555,7 @@
       answer: [0, 2],
       wrong: { 1: "A fixed dividend rate is a feature of preference shares." },
       why: "Ordinary shares normally carry votes and the right to whatever is left after creditors and other classes are paid. Their dividend varies with what is declared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -565,7 +564,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a dividend is owed only once declared.", 2: "Statement 1 is wrong: making a profit does not create a dividend debt.", 3: "Statement 2 is correct: capital priority must be given expressly." },
       why: "A dividend is not owed until it is declared out of distributable profits. Priority as to dividend does not imply priority as to capital; that must be stated in the terms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -579,7 +578,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Shares are presumed equal unless their terms differ. Preference shares often carry no vote or a limited one under their terms, so 'always' is wrong. Dividends need distributable profits, and redeemable shares are issued to be bought back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -588,7 +587,7 @@
       answer: 1,
       wrong: { 0: "Deferred shares are paid after the other classes, not ahead of them.", 2: "Ordinary shares usually vote and have no fixed dividend." },
       why: "A fixed dividend with priority over ordinary shares, usually without votes, is the typical package of preference shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -602,7 +601,7 @@
       answer: 2,
       wrong: { 0: "Priority over ordinary holders is the core of a preference dividend.", 1: "Preference dividends are normally at a fixed rate.", 3: "Every dividend must first be declared." },
       why: "Non-cumulative means a dividend missed in one year is lost; it is not carried forward. Priority, a fixed rate and the need for a declaration still apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 1, diff: 2,
@@ -611,7 +610,7 @@
       answer: 0,
       wrong: { 1: "Deferring their dividend until other classes are paid is what makes them deferred." },
       why: "Deferred shares rank last: their holders, often the founders, are paid only after the other classes have received their dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -625,7 +624,7 @@
       answer: [1, 3],
       wrong: { 0: "Electing directors would give the investors a say in running the company.", 2: "Tavish wants a fixed return; participation would add a variable share." },
       why: "Non-voting shares with a fixed priority dividend, in other words non-voting preference shares, give investors a prior fixed return without control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-15", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -639,7 +638,7 @@
       answer: 2,
       wrong: { 0: "Rights attach to shares under the constitution, not by the directors' choice.", 1: "Being an early member gives no priority.", 3: "Shares of one kind carry the same rights whatever price was paid." },
       why: "Shares are presumed to carry equal rights unless the constitution or terms of issue create differences. With one kind of share, all rank equally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1c: variation of class rights
@@ -650,7 +649,7 @@
       answer: 2,
       wrong: { 0: "The board cannot vary class rights by itself.", 1: "Creditors have no say over shareholders' class rights." },
       why: "Class rights belong to the holders of that class, so a variation needs their consent, by a special majority or under the procedure in the articles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -659,7 +658,7 @@
       answer: 1,
       wrong: { 0: "White v Bristol Aeroplane held that such an issue affects the enjoyment of rights, not the rights themselves." },
       why: "In White v Bristol Aeroplane (1953) a bonus issue of new shares diluted the preference holders' votes but left their rights unchanged, so it was not a variation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -668,7 +667,7 @@
       answer: 1,
       wrong: { 0: "The court held the claimant's rights were unchanged, only their weight.", 2: "Subdivision does not reduce capital; the total nominal value stays the same." },
       why: "Greenhalgh's own shares kept the same rights; only their relative voting power fell. Courts treat a change in the value or weight of rights as no variation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-04", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -682,7 +681,7 @@
       answer: 2,
       wrong: { 0: "A resolution of the whole membership is not the consent of the class concerned.", 1: "The board has no power to vary class rights.", 3: "Filing records a change; it cannot make an invalid variation valid." },
       why: "Cutting the fixed dividend varies the preference shares' rights. That needs the consent of the preference class itself, not the votes of the ordinary holders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-05", o: "e1c", type: "mr", marks: 2, diff: 2,
@@ -697,7 +696,7 @@
       answer: [1, 3],
       wrong: { 0: "Dissenters cannot veto alone; they may ask the court to decide.", 2: "The right belongs to holders who did not consent.", 4: "The court cancels only if the change unfairly prejudices the class." },
       why: "Holders of at least 15% of the class who did not consent may apply to the court within 21 days. The variation is then suspended until the court confirms it, or it is cancelled if unfairly prejudicial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-06", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -706,7 +705,7 @@
       answer: 0,
       wrong: { 1: "A change that affects the class is not enough; the prejudice must be unfair.", 2: "Who proposed the change does not decide the matter." },
       why: "The test is unfair prejudice to the class. Otherwise the court confirms a change that the class majority has properly approved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-07", o: "e1c", type: "match", marks: 2, diff: 2,
@@ -720,7 +719,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "White v Bristol Aeroplane shows a bonus issue need not vary preference rights. Class rights are found in the articles or terms of issue, and the articles may set the variation procedure. A variation changes only what it states.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-08", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -729,7 +728,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a new issue leaves existing rights unchanged.", 2: "Statement 1 is wrong: dilution is not a variation.", 3: "Statement 2 is correct: removing a priority changes the right itself." },
       why: "Issuing more shares affects the weight of existing rights, not the rights (White v Bristol Aeroplane). Taking away a capital priority changes the right itself, so it is a variation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-09", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -743,7 +742,7 @@
       answer: 3,
       wrong: { 0: "Approval by a majority acting for other interests does not protect the change.", 1: "Dissenters who did not consent are entitled to apply.", 2: "The size of Quillan's holding is not the test; unfair prejudice is." },
       why: "In Re Holders Investment Trust (1971) a variation was cancelled because the majority of the class voted in their interests as holders of other shares, not for the class, which unfairly prejudiced it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-10", o: "e1c", type: "mc", marks: 1, diff: 1,
@@ -752,7 +751,7 @@
       answer: 0,
       wrong: { 1: "A new issue affects the weight of rights, not the rights themselves.", 2: "A larger ordinary dividend leaves the preference rights as they were." },
       why: "Lowering the fixed dividend changes the right itself, so it is a variation that needs the class's consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-11", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -761,7 +760,7 @@
       answer: 0,
       wrong: { 1: "Class approval does not take away the dissenters' right to apply to the court." },
       why: "Dissenters holding at least 15% of the class may ask the court within 21 days to cancel an approved variation; the court cancels it if it unfairly prejudices the class.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -775,7 +774,7 @@
       answer: 0,
       wrong: { 1: "Class consent is the first protection.", 2: "Dissenters may ask the court to cancel the change.", 3: "The court may cancel a change that unfairly prejudices the class." },
       why: "The protections are class consent and the dissenters' right to go to the court, which may cancel an unfairly prejudicial change. There is no general right to be bought out at a price the directors fix.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-13", o: "e1c", type: "mr", marks: 1, diff: 2,
@@ -784,7 +783,7 @@
       answer: [1, 2],
       wrong: { 0: "The board cannot consent for the class." },
       why: "The class itself consents, either in writing by the holders of three-quarters of the class or by a special resolution passed at a separate meeting of the class.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -798,7 +797,7 @@
       answer: 3,
       wrong: { 0: "A class meeting is for the holders of the class only.", 1: "The ordinary holders' rights are not being varied.", 2: "Directors vote only if they hold shares of the class." },
       why: "A class meeting is a meeting of the holders of that class alone, because it is their consent the law requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1d: allotment and pre-emption
@@ -809,7 +808,7 @@
       answer: 1,
       wrong: { 0: "A notice from members is not a resolution giving authority.", 2: "Unanimity is not needed; an ordinary resolution is enough." },
       why: "Authority to allot comes from the articles or an ordinary resolution of the members, for at most five years and a stated number of shares. Only a private company with one class of shares can do without it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-02", o: "e1d", type: "mc", marks: 1, diff: 2,
@@ -818,7 +817,7 @@
       answer: 1,
       wrong: { 0: "Pre-emption applies only to equity shares issued wholly for cash." },
       why: "Pre-emption covers equity shares issued wholly for cash. Shares issued for a non-cash consideration, such as land, fall outside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -827,7 +826,7 @@
       answer: 3,
       wrong: { 0: "500 would be 10%; Rosamund holds 20% of the existing shares.", 1: "2,000 is her existing holding, not her share of the new issue.", 2: "The company must make the offer; she need not ask." },
       why: "Pre-emption gives each ordinary holder an offer in proportion to their holding. Rosamund holds 20%, so she must be offered 20% of 5,000, which is 1,000 shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 1, diff: 1,
@@ -836,7 +835,7 @@
       answer: 1,
       wrong: { 0: "Pre-emption decides who is offered shares first, not the price.", 2: "Pre-emption protects members, not creditors." },
       why: "Pre-emption lets existing ordinary holders keep their percentage of votes and value by buying their share of a new cash issue before outsiders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-05", o: "e1d", type: "mr", marks: 2, diff: 2,
@@ -850,7 +849,7 @@
       answer: [1, 3],
       wrong: { 0: "A cash issue of equity to an outsider is exactly what pre-emption covers.", 2: "A cash issue to directors is still a cash issue of equity shares." },
       why: "Pre-emption applies to equity shares issued wholly for cash. A bonus issue involves no cash, and shares issued as payment for a business are for a non-cash consideration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-06", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -864,7 +863,7 @@
       answer: 0,
       wrong: { 1: "Howard Smith v Ampol: honesty does not cure an improper purpose.", 2: "Having authority does not allow its use for the wrong purpose.", 3: "The issue is the purpose of the allotment, not a loss to the company." },
       why: "In Howard Smith v Ampol Petroleum (1974) shares issued to defeat a bid, not to raise capital, were set aside: the power was used for an improper purpose even though the directors acted honestly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-07", o: "e1d", type: "mc", marks: 1, diff: 2,
@@ -873,7 +872,7 @@
       answer: 2,
       wrong: { 0: "The board cannot remove a right that belongs to the members.", 1: "The secretary has no such power." },
       why: "Pre-emption protects members, so only the members can set it aside, by special resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-08", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -882,7 +881,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the members may revoke the authority.", 2: "Statement 2 is wrong: authority can be revoked or varied.", 3: "Statement 1 is correct: authority lasts for a set period and can be renewed." },
       why: "Authority to allot is given for at most five years and a stated number of shares, and can be renewed. The members may renew, vary or revoke it by ordinary resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-09", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -896,7 +895,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The offer is pro rata, and shares not taken up may go elsewhere. Preference shares with fixed rights are not equity shares, so pre-emption does not apply. Its point is to protect each member's percentage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-10", o: "e1d", type: "mc", marks: 1, diff: 1,
@@ -905,7 +904,7 @@
       answer: 2,
       wrong: { 0: "The auditor reports on the accounts and has no power to allot shares.", 1: "The secretary handles the paperwork but does not decide to allot." },
       why: "The power to allot shares is exercised by the directors, provided they have authority from the articles or the members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-11", o: "e1d", type: "mc", marks: 1, diff: 2,
@@ -914,7 +913,7 @@
       answer: 0,
       wrong: { 1: "Employee share schemes are one of the standard exceptions to pre-emption." },
       why: "Pre-emption does not apply to shares allotted under an employees' share scheme, so a company can reward staff without first offering the shares to all members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-12", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -928,7 +927,7 @@
       answer: 2,
       wrong: { 0: "Pre-emption covers equity shares only.", 1: "Pre-emption covers issues wholly for cash only.", 3: "Employee share schemes are excluded, so this is a condition." },
       why: "Pre-emption applies to equity shares issued wholly for cash outside an employee scheme, whatever the price. The issue price is not a condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-13", o: "e1d", type: "mr", marks: 1, diff: 1,
@@ -937,7 +936,7 @@
       answer: [0, 2],
       wrong: { 1: "Directors cannot give themselves the authority they need." },
       why: "Authority to allot comes from the members: either in the articles or by an ordinary resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -951,7 +950,7 @@
       answer: 2,
       wrong: { 0: "Honesty did not make the purpose proper.", 1: "The court allowed the members to approve the issue.", 3: "The case left approval to the general meeting." },
       why: "In Hogg v Cramphorn shares issued to block a bid were for an improper purpose despite the directors' honesty, but the members in general meeting, without the votes of the new shares, could approve what was done.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-15", o: "e1d", type: "mc", marks: 1, diff: 1,
@@ -960,7 +959,7 @@
       answer: 0,
       wrong: { 1: "Preference holders with fixed rights do not hold equity shares.", 2: "Redeemable shares are not the class pre-emption protects." },
       why: "Pre-emption protects the holders of ordinary (equity) shares, whose stake in votes and value would otherwise be diluted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1e: rights and bonus issues
@@ -971,7 +970,7 @@
       answer: 2,
       wrong: { 0: "That describes a rights issue.", 1: "Borrowing has nothing to do with a bonus issue." },
       why: "A bonus (capitalisation) issue is paid up from the company's reserves, which become share capital. Members pay nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-02", o: "e1e", type: "mc", marks: 1, diff: 1,
@@ -980,7 +979,7 @@
       answer: 0,
       wrong: { 1: "Members pay cash for the shares they take up in a rights issue." },
       why: "In a rights issue, members buy new shares for cash, so the company's cash and net assets rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-03", o: "e1e", type: "mc", marks: 1, diff: 1,
@@ -989,7 +988,7 @@
       answer: 0,
       wrong: { 1: "A rights issue brings in cash, so net assets rise.", 2: "A cash issue to anyone raises net assets." },
       why: "A bonus issue moves amounts from reserves to share capital. No cash comes in or goes out, so net assets stay the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-04", o: "e1e", type: "match", marks: 2, diff: 1,
@@ -1003,7 +1002,7 @@
       cols: ["Rights issue", "Bonus issue"],
       answer: [0, 1, 0, 1],
       why: "A rights issue sells shares to members for cash, so cash rises. A bonus issue gives free, fully paid shares by capitalising reserves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-05", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1017,7 +1016,7 @@
       answer: 1,
       wrong: { 0: "Rights shares must be paid for; nothing is free.", 2: "No rule makes the company buy lapsed rights.", 3: "Other members' new shares increase the total, so her share shrinks." },
       why: "Other members take up new shares while Leonie's 400 stay as they are, so her percentage of the enlarged capital falls: the dilution pre-emption gives her the chance to avoid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-06", o: "e1e", type: "mc", marks: 1, diff: 2,
@@ -1026,7 +1025,7 @@
       answer: 1,
       wrong: { 0: "Book value is an accounting figure; the legal floor is nominal value.", 2: "Fair market value is not the legal limit; issues below market value are common." },
       why: "Shares may not be issued below nominal value. A price below market value but at or above nominal value is lawful, and rights issues usually use one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-07", o: "e1e", type: "mr", marks: 2, diff: 2,
@@ -1041,7 +1040,7 @@
       answer: [1, 3],
       wrong: { 0: "A bonus issue uses reserves, not borrowing.", 2: "Unpaid calls are money owed by members, not a reserve.", 4: "Debenture money is a loan, not a reserve." },
       why: "A bonus issue capitalises reserves. The share premium account and retained profits are reserves that may be turned into fully paid shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-08", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1050,7 +1049,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: no cash is paid in a bonus issue, so pre-emption does not apply.", 1: "Statement 2 is wrong: rights shares are paid for in cash.", 2: "Both statements are wrong." },
       why: "Pre-emption covers equity shares issued for cash, so a bonus issue is outside it. In a rights issue members pay cash for their new shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-09", o: "e1e", type: "mc", marks: 1, diff: 1,
@@ -1059,7 +1058,7 @@
       answer: 0,
       wrong: { 1: "2,000 would follow a 1-for-1 issue.", 2: "1,200 would follow a 1-for-5 issue." },
       why: "A 1-for-2 bonus issue gives one new share for every two held: 500 new shares, so Tobias holds 1,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-10", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1073,7 +1072,7 @@
       answer: 0,
       wrong: { 1: "More shares for the same value lowers the price per share.", 2: "Capitalising reserves raises issued capital nearer the business's value.", 3: "Members get extra shares and the company keeps its cash." },
       why: "A bonus issue brings in no money. Raising cash needs a rights issue or another issue for cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-11", o: "e1e", type: "mc", marks: 1, diff: 2,
@@ -1082,7 +1081,7 @@
       answer: 0,
       wrong: { 1: "Once capitalised, the amount is share capital, protected by the capital maintenance rules." },
       why: "A bonus issue converts reserves into share capital. Share capital cannot be distributed as dividends, so the amount is locked into the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-12", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -1096,7 +1095,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A rights issue brings in cash and does not reduce reserves. Rights are often renounceable, so they can be sold. Bonus shares are paid up from reserves, and the issue raises issued share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-13", o: "e1e", type: "mr", marks: 1, diff: 2,
@@ -1105,7 +1104,7 @@
       answer: [1, 2],
       wrong: { 0: "Only a rights issue brings in cash." },
       why: "Both issues go to existing members pro rata and both add shares, so issued capital rises. Only a rights issue raises money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-14", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1119,7 +1118,7 @@
       answer: 3,
       wrong: { 0: "Share premium is treated as capital and cannot fund a dividend.", 1: "Members would have to pay cash for rights shares.", 2: "A buy-back pays cash out of the company." },
       why: "Share premium may lawfully pay up bonus shares. Members receive extra shares and no cash leaves the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1f: discount and premium
@@ -1130,7 +1129,7 @@
       answer: 1,
       wrong: { 0: "The excess is capital, not profit.", 2: "A trust deed governs debentures, not share premium." },
       why: "Any amount received above nominal value must go to the share premium account, which is treated like share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-02", o: "e1f", type: "mc", marks: 1, diff: 2,
@@ -1139,7 +1138,7 @@
       answer: 1,
       wrong: { 0: "Ooregum's shares were trading below nominal value, and the issue at a discount was still not allowed." },
       why: "In Ooregum the House of Lords held that shares may not be issued at a discount, even where their market price is below nominal value; the holders had to pay the full nominal value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-03", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1153,7 +1152,7 @@
       answer: 2,
       wrong: { 0: "Share capital is counted at nominal value only.", 1: "This treats the shares as $1 shares; their nominal value is 50c.", 3: "The excess over nominal value is share premium, not profit." },
       why: "Share capital is 20,000 x 50c = $10,000. The rest of the $60,000 received, $50,000, is the excess over nominal value and goes to the share premium account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-04", o: "e1f", type: "mc", marks: 1, diff: 1,
@@ -1162,7 +1161,7 @@
       answer: 0,
       wrong: { 1: "Share premium is treated as capital and cannot be distributed.", 2: "Running costs such as bonuses cannot be charged to share premium." },
       why: "Share premium may pay up fully paid bonus shares, which keeps the amount as capital. It cannot fund dividends or running costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-05", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1176,7 +1175,7 @@
       answer: 0,
       wrong: { 1: "The liability falls on the allottee, not on company profits.", 2: "Market value does not matter: nominal value is the floor (Ooregum).", 3: "An agreement to issue below nominal value does not release her from paying it." },
       why: "Shares may not be issued at a discount. The allottee is liable to pay the company the amount of the discount, with interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-06", o: "e1f", type: "mr", marks: 2, diff: 2,
@@ -1191,7 +1190,7 @@
       answer: [1, 4],
       wrong: { 0: "Trading expenses are not among its permitted uses.", 2: "Henry Head v Ropner: premium arises on non-cash issues too.", 3: "It can be reduced only by the procedure for reducing capital." },
       why: "Share premium is treated as capital: it cannot fund dividends and can be reduced only by a capital reduction. Paying up bonus shares is a permitted use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-07", o: "e1f", type: "mc", marks: 1, diff: 1,
@@ -1200,7 +1199,7 @@
       answer: 0,
       wrong: { 1: "The rule limits what directors may do, rather than protecting them.", 2: "Auditors are not the people the rule serves." },
       why: "Creditors rely on the issued capital being backed by value actually received. An issue at a discount would overstate the capital they can look to.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-08", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1209,7 +1208,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: premium arises on non-cash issues.", 1: "Statement 1 is also correct: below market is not a discount in law.", 3: "Both statements are correct." },
       why: "The legal floor is nominal value, not market value. Where property worth more than nominal value is received, the excess must go to share premium (Henry Head v Ropner).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-09", o: "e1f", type: "mc", marks: 1, diff: 2,
@@ -1218,7 +1217,7 @@
       answer: 1,
       wrong: { 0: "The court does not routinely revalue the property.", 2: "Shares may be paid for in kind as well as in cash." },
       why: "Re Wragg: the court will not second-guess the directors' valuation of non-cash consideration unless it is plainly inadequate on its face or the deal is dishonest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-10", o: "e1f", type: "match", marks: 2, diff: 2,
@@ -1232,7 +1231,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The excess over nominal value is premium. Share premium is treated like capital, not profit. No resolution can permit a discount issue, while a price above nominal value is lawful.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-11", o: "e1f", type: "mc", marks: 1, diff: 1,
@@ -1241,7 +1240,7 @@
       answer: 0,
       wrong: { 1: "Share premium is protected like share capital and cannot be freely returned to members." },
       why: "The share premium account is part of the capital creditors rely on: it cannot be distributed and can be reduced only by the capital reduction procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-12", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1255,7 +1254,7 @@
       answer: 1,
       wrong: { 0: "Paying up bonus shares is a permitted use.", 2: "The expenses of the issue that created the premium may be written off against it.", 3: "Commission on that issue may also be written off against it." },
       why: "Share premium is capital and may not be distributed, so it cannot fund any dividend. Bonus shares and the costs of the issue that created it are its permitted uses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-13", o: "e1f", type: "mr", marks: 1, diff: 2,
@@ -1264,7 +1263,7 @@
       answer: [0, 2],
       wrong: { 1: "90c is below the $1 nominal value, which is an unlawful discount." },
       why: "Shares may be issued at or above nominal value whatever the market price. $1.00 and $1.10 are lawful (the latter creating a premium); 90c is a discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-14", o: "e1f", type: "mc", marks: 1, diff: 1,
@@ -1273,7 +1272,7 @@
       answer: 2,
       wrong: { 0: "Market value is the trading price, which changes.", 1: "Net asset value depends on the company's balance sheet." },
       why: "Par value and nominal value mean the same thing: the fixed face value of a share, which is the legal floor for its issue price.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1293,7 +1292,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "Plan 1 is an issue of equity for cash, so pre-emption applies. Plan 2 is a bonus issue: no cash and outside pre-emption. If Silas does not buy, others' new shares dilute his votes.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 2,
@@ -1307,7 +1306,7 @@
           answer: 1,
           wrong: { 0: "The board cannot vary class rights.", 2: "The ordinary holders cannot consent on behalf of the preference class.", 3: "Being cumulative does not allow the rate to be cut without consent." },
           why: "Cutting the dividend rate varies the preference class's rights. The class must consent, and qualifying dissenters may still ask the court to cancel the change.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-3", type: "mr", marks: 2, diff: 2,
@@ -1322,10 +1321,10 @@
           answer: [0, 2],
           wrong: { 1: "No dividend is a debt until it is declared.", 3: "Cumulative shares carry missed dividends forward.", 4: "Preference holders rank ahead of ordinary holders for dividends." },
           why: "A cumulative preference dividend is carried forward and paid, with the current year's, before any ordinary dividend. Every dividend needs distributable profits and a declaration.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -266,7 +266,7 @@
         { h: "What is delivered", t: "The **particulars** of the charge and a **copy of the document** creating it are delivered to the **registrar of companies** within **21 days** after the charge is **created**." },
         { h: "Who delivers", t: "The **company** or the **lender** (or another person with an interest) may deliver them. The lender has most to lose, so it usually makes sure it is done." },
         { h: "The register", t: "The registrar enters the charge on the company's public record and issues a **certificate** of registration. The company also keeps copies of its charges open to inspection." },
-        { h: "Not registered in time", t: "The charge is **void against a liquidator, an administrator and the company's creditors**. The **debt is still owed**, but the lender is now **unsecured**, and the money secured becomes **repayable at once**. As between the company and the lender alone, the charge stays valid." },
+        { h: "Not registered in time", t: "The charge is **void against a liquidator, an administrator and the company's creditors**. The **debt is still owed** but **unsecured**, and becomes **repayable at once**. Between the company and the lender alone, the charge stays valid." },
         { h: "Late registration", t: "The **court** may extend the time if the failure was accidental or there is another good reason, usually **without prejudice** to rights others gained over the assets in the meantime." },
         { h: "Satisfaction", t: "When the debt is repaid or the asset released, a statement can be filed so the register shows the charge has been **satisfied**." }
       ],
@@ -318,7 +318,7 @@
       answer: 0,
       wrong: { 1: "Borrowing is a normal part of trading, so the power exists.", 2: "No court permission is needed." },
       why: "General Auction Estate v Smith (1891): a trading company has an implied power to borrow for its business, even if its constitution says nothing about it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -327,7 +327,7 @@
       answer: 0,
       wrong: { 1: "That is the point the case decided." },
       why: "The case established that borrowing is incidental to trading, so a trading company may borrow for its business without an express power.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 1, diff: 2,
@@ -336,7 +336,7 @@
       answer: 2,
       wrong: { 0: "A manufacturer trades, so it has an implied power to borrow.", 1: "A retailer trades, so it has an implied power to borrow." },
       why: "Only trading companies have an implied power to borrow. A company formed for a non-trading purpose needs the power stated in its constitution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
       answer: 0,
       wrong: { 1: "The company may borrow, but the directors must respect the limit in the articles.", 2: "The court has no role in approving ordinary borrowing.", 3: "Existing creditors have no general right to approve new loans." },
       why: "The power to borrow belongs to the company and is used by the directors within any limit the articles set. Borrowing above the cap needs the members' approval.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: [1, 3],
       wrong: { 0: "The directors normally decide, within any limit set.", 2: "A trading company has an implied power to borrow.", 4: "The power comes from the company's purpose and constitution, not from a lender." },
       why: "A power to borrow carries with it the power to charge assets as security. The directors use it under their general power to manage the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -374,7 +374,7 @@
       answer: 0,
       wrong: { 1: "Members do not take management decisions such as borrowing one by one.", 2: "The auditor reports on the accounts and takes no management decisions." },
       why: "The articles usually give the directors the power to manage the business, which includes using the company's power to borrow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the cap binds the directors.", 1: "Statement 1 is also correct: unrestricted objects allow any lawful act.", 3: "Both statements are correct." },
       why: "A company with unrestricted objects may do anything lawful, including borrowing. A borrowing cap in the articles limits the directors, who need the members' approval to go beyond it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -392,7 +392,7 @@
       answer: 0,
       wrong: { 1: "Articles commonly set such a cap." },
       why: "The articles may cap the directors' borrowing, so that larger loans need the members' approval.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The power continues without yearly renewal. A trading company may borrow by implied power; a non-trading company, such as one promoting the arts, needs an express power. A company may borrow from anyone willing to lend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 3,
       wrong: { 0: "An express clause gives the power directly.", 1: "Trading companies have an implied power to borrow.", 2: "Unrestricted objects allow any lawful act, including borrowing." },
       why: "A guarantee is extra security for a lender, given by someone else; it does not give the company power to borrow. The power comes from its constitution or its trading purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -429,7 +429,7 @@
       answer: 2,
       wrong: { 0: "A trading company does not need an express clause to borrow.", 1: "No court approval is needed for ordinary borrowing." },
       why: "Jessamy trades, so it has an implied power to borrow for the purposes of its business, such as opening a shop.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "mr", marks: 1, diff: 2,
@@ -438,7 +438,7 @@
       answer: [0, 2],
       wrong: { 1: "Dividends may never be paid out of capital." },
       why: "A power to borrow normally carries the powers to issue debentures and to charge assets as security for the loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -452,7 +452,7 @@
       answer: 1,
       wrong: { 0: "The articles and a board resolution do not list the shareholders.", 2: "Seeing these documents creates no personal liability.", 3: "A lender gains no vote by reading the articles." },
       why: "The articles may restrict the company's objects or cap the directors' borrowing. The bank checks that the loan is properly authorised within those limits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       cols: ["Implied power of a trading company", "Express power in its constitution", "Unrestricted objects"],
       answer: [0, 1, 2],
       why: "Lanyon trades, so it has an implied power. The Ferrand Society is non-trading and relies on the express clause. Odell's unrestricted objects let it do anything lawful, including borrowing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2b: loan capital and debentures
@@ -476,7 +476,7 @@
       answer: 0,
       wrong: { 1: "A share certificate is evidence of share ownership.", 2: "A prospectus invites the public to buy securities; it does not record a debt." },
       why: "A debenture is the document that records or creates a company's debt, whether or not it is secured by a charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 1, diff: 1,
@@ -485,7 +485,7 @@
       answer: 1,
       wrong: { 0: "A debenture records a debt, which may be secured or unsecured." },
       why: "Most debentures in practice are secured, but the term covers any document recording a company's debt, including an unsecured loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-03", o: "e2b", type: "mc", marks: 1, diff: 1,
@@ -494,7 +494,7 @@
       answer: 2,
       wrong: { 0: "Members are recorded in the register of members.", 1: "Objects, if any, are in the company's constitution." },
       why: "Where debentures are held by many people, a trust deed appoints a trustee to act for them as a group and sets out the terms of the loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       answer: 0,
       wrong: { 1: "A single debenture is one loan from one lender.", 2: "The investors are lenders, not members.", 3: "A floating charge is a form of security, not the loan itself." },
       why: "Debenture stock is one loan fund divided into transferable units held by many lenders, usually under a trust deed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-05", o: "e2b", type: "mc", marks: 1, diff: 1,
@@ -512,7 +512,7 @@
       answer: 2,
       wrong: { 0: "A member holds shares; a debenture holder has lent money.", 1: "Holding a debenture gives no place on the board." },
       why: "A debenture holder has lent money to the company, so is a creditor with rights under the loan terms, not a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: [1, 3],
       wrong: { 0: "Debenture holders are creditors and have no vote in general meetings.", 2: "Interest is a debt owed whatever the profits.", 4: "Lending money does not make anyone a member." },
       why: "Unlike shares, debentures may be issued below nominal value. They may also be convertible into shares, though conversion must not result in shares being issued at a discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-07", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       cols: ["Single debenture", "Series of debentures", "Debenture stock"],
       answer: [1, 0, 2],
       why: "One lender under one agreement is a single debenture. Several debentures on the same terms, ranking pari passu, form a series. One fund in transferable units is debenture stock.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-08", o: "e2b", type: "mc", marks: 1, diff: 2,
@@ -549,7 +549,7 @@
       answer: 0,
       wrong: { 1: "Debentures in a series are usually issued to rank equally." },
       why: "A series of debentures is issued on the same terms, with a pari passu clause so that no holder in the series ranks ahead of another.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the trustee acts for lenders and holds no shares by reason of the deed.", 2: "Statement 2 is wrong: the trustee is not made a member.", 3: "Statement 1 is correct: acting for the holders is the trustee's role." },
       why: "The trustee represents the debenture holders, for example by enforcing the security on default. The deed does not make the trustee a shareholder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-10", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 1,
       wrong: { 0: "Interest is a core term of the loan.", 2: "Repayment terms are set in the deed.", 3: "The deed describes any charge securing the loan." },
       why: "A trust deed sets the terms of the loan: interest, repayment, security, events of default and the trustee's powers. Shareholders' votes are set by the articles and terms of the shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 1, diff: 1,
@@ -581,7 +581,7 @@
       answer: 1,
       wrong: { 0: "That is share capital.", 2: "Retained profits are a reserve, not borrowing." },
       why: "Loan capital is longer-term borrowing, such as debentures, owed to lenders. It is a debt, not part of the members' share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-12", o: "e2b", type: "mr", marks: 1, diff: 1,
@@ -590,7 +590,7 @@
       answer: [1, 2],
       wrong: { 0: "Debenture holders are creditors, with no vote in general meetings." },
       why: "A debenture records or creates a debt owed by the company. It may be backed by a charge or be unsecured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 3,
       wrong: { 0: "Interest is a debt owed whatever the profits.", 1: "A debenture holder has no vote in general meetings.", 2: "Nothing limits him to taking shares." },
       why: "Caradoc is a creditor. Interest is due under the loan terms whether or not Wenlow is profitable, so he may sue for it even though his debenture is unsecured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-14", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A single debenture is often issued to one bank, and a trust deed lists the events of default. Debenture stock is borrowing, so its holders are creditors, not members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2c: loan capital compared with share capital
@@ -629,7 +629,7 @@
       answer: 1,
       wrong: { 0: "That is true of dividends, not interest.", 2: "Interest is fixed by the loan terms, not voted on." },
       why: "Interest is a debt under the loan terms and is owed whatever the profits. A dividend needs distributable profits and a declaration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 1, diff: 1,
@@ -638,7 +638,7 @@
       answer: 0,
       wrong: { 1: "Creditors, including debenture holders, are paid before members." },
       why: "Debenture holders are creditors. All creditors are paid before members receive anything back in a winding up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 1, diff: 2,
@@ -647,7 +647,7 @@
       answer: 0,
       wrong: { 1: "No shares may be issued at a discount.", 2: "Preference shares are shares, so the rule against discounts applies." },
       why: "The rule against issuing at a discount protects share capital. It does not apply to debentures, which are debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-04", o: "e2c", type: "match", marks: 2, diff: 1,
@@ -661,7 +661,7 @@
       cols: ["Ordinary shareholder", "Debenture holder"],
       answer: [0, 1, 0, 1],
       why: "Ordinary shareholders are members who vote. Debenture holders are creditors owed interest whatever the profits, and their loans may be secured by charges.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-05", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 2,
       wrong: { 0: "Barnaby's interest is a debt owed whatever the profits.", 1: "A shareholder has no right to an undeclared dividend.", 3: "This reverses the rules for interest and dividends." },
       why: "Interest is a debt under the loan terms. A dividend needs distributable profits and a declaration; Cawston has neither, so Imogen cannot demand one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-06", o: "e2c", type: "mr", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: [1, 3],
       wrong: { 0: "Debenture holders, not shareholders, are owed a debt.", 2: "Only creditors, such as debenture holders, can be secured by a charge.", 4: "Shareholders rank after every creditor." },
       why: "Shareholders are members, and their income depends on a dividend being declared out of distributable profits. Debenture holders are creditors owed interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 1, diff: 2,
@@ -699,7 +699,7 @@
       answer: 2,
       wrong: { 0: "Buying back shares is limited by the capital maintenance rules.", 1: "Preference shares are share capital, so the same limits apply." },
       why: "Repaying or buying back a debt does not reduce share capital, so a company may buy its debentures freely. Buying back shares is tightly controlled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-08", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: debenture holders are creditors with no vote.", 1: "Statement 2 is wrong: ordinary shares have no repayment date.", 2: "Both statements are wrong." },
       why: "Debenture holders are creditors, not members, so they do not vote. Ordinary share capital is not repaid on a set date; it stays in the company unless lawfully bought back or reduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -722,7 +722,7 @@
       answer: 2,
       wrong: { 0: "Interest being a debt is an advantage of debentures.", 1: "Creditors are paid before members.", 3: "Security is an advantage only creditors can have." },
       why: "Debenture holders receive fixed interest and repayment, so they do not share in rising profits; that is the reward of ordinary shareholders for taking more risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 1, diff: 1,
@@ -731,7 +731,7 @@
       answer: 0,
       wrong: { 1: "A charge secures a debt, and share capital is not a debt." },
       why: "A charge is security for a debt. Shareholders are members, not creditors, so their shares cannot be secured over the company's assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "mr", marks: 1, diff: 1,
@@ -740,7 +740,7 @@
       answer: [1, 2],
       wrong: { 0: "A fixed rate of interest is a feature of debentures." },
       why: "Ordinary shares normally vote and take the surplus left in a winding up. Debentures carry interest and no vote.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -754,7 +754,7 @@
       answer: 1,
       wrong: { 0: "Priority in repayment gives no vote.", 2: "Being tradable gives no vote.", 3: "Interest gives income, not control." },
       why: "Control is exercised by voting in general meetings, and votes normally attach to ordinary shares. Debenture holders of every kind are creditors without votes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-13", o: "e2c", type: "mc", marks: 1, diff: 1,
@@ -763,7 +763,7 @@
       answer: 2,
       wrong: { 0: "Unsecured creditors are paid before any member.", 1: "Debenture holders are creditors, paid before members." },
       why: "Members rank behind every creditor, and ordinary shareholders take only what is left after all others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "No dividend is owed until declared, and declaring one needs distributable profits. Interest is owed under the loan terms. A debenture holder is repaid the debt only; any surplus goes to members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -791,7 +791,7 @@
       answer: 0,
       wrong: { 1: "Debenture holders have no vote in general meetings.", 2: "Interest is a debt; it cannot be skipped like a dividend.", 3: "Debenture holders do not vote, and interest is owed whatever the profits." },
       why: "Debenture holders are creditors without votes, so control is not diluted. But interest is a fixed debt, a burden when profits are weak, unlike a dividend that can simply not be declared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2d: fixed and floating charges
@@ -802,7 +802,7 @@
       answer: 2,
       wrong: { 0: "Under a fixed charge the company needs the lender's consent to deal with the asset.", 1: "A specific charge attaches to identified property, as a fixed charge does." },
       why: "A floating charge covers a changing class of assets, present and future, which the company may deal with freely until the charge crystallises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 1, diff: 1,
@@ -811,7 +811,7 @@
       answer: 1,
       wrong: { 0: "The lender's control of the asset is what makes a charge fixed." },
       why: "A fixed charge attaches to specific property, and the company cannot sell or deal with it without the lender's consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 1, diff: 1,
@@ -820,7 +820,7 @@
       answer: 1,
       wrong: { 0: "Raw materials are used up and replaced, so they suit a floating charge.", 2: "Receivables are collected and replaced, so they normally fall under a floating charge." },
       why: "A fixed charge suits specific, long-lived property that the company does not need to sell to trade, such as land and buildings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-04", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -835,7 +835,7 @@
       answer: [1, 4],
       wrong: { 0: "Dealing in the ordinary course is exactly what a floating charge allows.", 2: "A loss alone does not crystallise the charge unless the charge says so.", 3: "A change of directors has no effect on the charge." },
       why: "A floating charge crystallises on winding up, on the company ceasing business, on the appointment of a receiver, or on an event the charge itself names.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-05", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -849,7 +849,7 @@
       answer: 1,
       wrong: { 0: "The label does not decide the type of charge.", 2: "The company's freedom to use the proceeds makes the charge floating.", 3: "Book debts can be charged." },
       why: "In Re Spectrum Plus (2005) a charge over book debts was floating, despite being called fixed, because the company was free to use the money collected. Substance, not label, decides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-06", o: "e2d", type: "mc", marks: 1, diff: 2,
@@ -858,7 +858,7 @@
       answer: 0,
       wrong: { 1: "Crystallisation strengthens the security; it does not end it.", 2: "The charge stops floating; it does not become another floating charge." },
       why: "On crystallisation the charge fixes on the assets of the class held at that moment, and the company can no longer deal with them freely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-07", o: "e2d", type: "match", marks: 2, diff: 1,
@@ -872,7 +872,7 @@
       cols: ["Fixed charge", "Floating charge"],
       answer: [0, 1, 1, 0],
       why: "A fixed charge attaches to specific property, such as a building, which cannot be sold without consent. A floating charge covers a changing class, such as inventory, which the company may deal with until crystallisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-08", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -881,7 +881,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the label does not decide the type of charge.", 2: "Statement 2 is wrong: Re Spectrum Plus looks at substance.", 3: "Statement 1 is correct: a floating charge covers future assets of the class." },
       why: "A floating charge covers a class of assets present and future. Whether a charge is fixed or floating depends on the company's freedom to deal with the assets, not on its label.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-09", o: "e2d", type: "mc", marks: 1, diff: 1,
@@ -890,7 +890,7 @@
       answer: 0,
       wrong: { 1: "Priority over unsecured creditors is the point of taking security." },
       why: "A charge is security: if the company defaults, the charged assets are used to repay the lender before unsecured creditors share in them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
       answer: 3,
       wrong: { 0: "Before crystallisation the company may sell stock free of the charge.", 1: "No consent is needed for sales in the ordinary course.", 2: "The price is paid to Trevose, which may use it in its business." },
       why: "Until a floating charge crystallises, the company may deal with the assets in the ordinary course of business, and buyers take them free of the charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -918,7 +918,7 @@
       answer: 1,
       wrong: { 0: "Winding up crystallises a floating charge.", 2: "Ceasing business crystallises a floating charge.", 3: "Appointing a receiver crystallises the charge." },
       why: "Winding up, ceasing business and the appointment of a receiver all crystallise a floating charge. Paying a lawful dividend is an ordinary act that does not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-12", o: "e2d", type: "mr", marks: 1, diff: 1,
@@ -927,7 +927,7 @@
       answer: [1, 2],
       wrong: { 0: "A specific, identified asset like a ship suits a fixed charge." },
       why: "A floating charge suits assets that change in the course of trade, such as inventory and receivables. Specific assets suit a fixed charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 1, diff: 2,
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "Land is usually the subject of a fixed charge.", 2: "Both fixed and floating charges are registered." },
       why: "The mark of a floating charge is the company's freedom to deal with the charged assets in the ordinary course of business until crystallisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-14", o: "e2d", type: "match", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A charge is a security interest, not a transfer of the business. Land is the classic subject of a fixed charge. A floating charge may cover the whole undertaking, but once it crystallises the company loses its freedom to deal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-15", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
       answer: 3,
       wrong: { 0: "A floating charge ranks behind fixed charges and lets the company deal with the assets.", 1: "An unsecured debenture gives no security at all.", 2: "Inventory is a different asset, and a floating charge is weaker." },
       why: "A fixed charge over a specific asset is the strongest security: Abberley cannot sell the warehouse without consent, and the charge ranks ahead of floating charges.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2e: priority of charges
@@ -975,7 +975,7 @@
       answer: 1,
       wrong: { 0: "A floating charge lets the company charge its assets, so a fixed charge takes priority.", 2: "The two do not rank equally." },
       why: "A fixed charge ranks ahead of a floating charge over the same asset, even one created earlier, because the floating charge left the company free to charge the asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-02", o: "e2e", type: "mc", marks: 1, diff: 1,
@@ -984,7 +984,7 @@
       answer: 0,
       wrong: { 1: "Between charges of the same kind, the first created generally ranks first." },
       why: "Where two charges are of the same kind and both properly registered, the one created first generally has priority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-03", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
       answer: 2,
       wrong: { 0: "Being created first does not let a floating charge beat a later fixed charge.", 1: "Charges rank in an order; they do not share equally here.", 3: "The liquidator applies the rules of priority, not a choice." },
       why: "A fixed charge ranks ahead of a floating charge over the same asset, even one created earlier, unless a negative pledge binds the later lender.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-04", o: "e2e", type: "mc", marks: 2, diff: 3,
@@ -1012,7 +1012,7 @@
       answer: 0,
       wrong: { 1: "A negative pledge binds a later lender with actual notice of it.", 2: "The clause gives Treen priority; it does not create equal ranking.", 3: "The clause affects priority; it does not void either charge." },
       why: "A negative pledge clause binds a later chargee who has actual notice of it. Polruan knew of the clause, so its fixed charge ranks behind Treen's floating charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-05", o: "e2e", type: "mc", marks: 1, diff: 1,
@@ -1021,7 +1021,7 @@
       answer: 2,
       wrong: { 0: "The clause is about other charges, not early repayment.", 1: "The clause does not concern the interest rate." },
       why: "A negative pledge restricts the company from granting later charges with priority over the floating charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-06", o: "e2e", type: "mr", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
       answer: [1, 4],
       wrong: { 0: "A later fixed charge normally ranks ahead of an earlier floating charge.", 2: "The size of the loan does not decide priority.", 3: "A charge not registered in time is void against other creditors." },
       why: "A negative pledge binds a later lender with actual notice. Lenders may also rearrange their priority by agreement, such as a deed of priority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-07", o: "e2e", type: "mc", marks: 1, diff: 1,
@@ -1045,7 +1045,7 @@
       answer: 2,
       wrong: { 0: "The amount lent does not decide priority.", 1: "The lender's size is irrelevant." },
       why: "Charges of the same kind over the same asset rank in order of creation, provided each is properly registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-08", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1054,7 +1054,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a deed of priority can change the order.", 1: "Statement 1 is also correct: an unregistered charge is void against other creditors.", 3: "Both statements are correct." },
       why: "An unregistered charge is void against later creditors, so it loses priority. Lenders may rearrange their ranking by agreement, for example in a deed of priority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-09", o: "e2e", type: "match", marks: 2, diff: 3,
@@ -1063,7 +1063,7 @@
       cols: ["First", "Second", "Third"],
       answer: [2, 0, 1],
       why: "Fixed charges rank ahead of the floating charge over the machine, and between the two fixed charges the earlier (Fellgate, April) comes first. Esker's floating charge takes only what is left.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 1, diff: 2,
@@ -1072,7 +1072,7 @@
       answer: 1,
       wrong: { 0: "Being first is not enough; the floating charge needs a negative pledge that binds the later lender." },
       why: "A later fixed charge ranks ahead of an earlier floating charge unless a negative pledge clause binds the later lender through actual notice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-11", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1086,7 +1086,7 @@
       answer: 3,
       wrong: { 0: "Fixed charges rank ahead of floating ones.", 1: "Charges of the same kind rank by date of creation.", 2: "An unregistered charge is void against other creditors." },
       why: "Priority depends on the kind of charge, the order of creation, registration, any negative pledge with notice and any agreement between lenders. The lender's history is irrelevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-12", o: "e2e", type: "mr", marks: 1, diff: 2,
@@ -1099,7 +1099,7 @@
       answer: [0, 2],
       wrong: { 1: "Age does not let a floating charge beat a later fixed charge." },
       why: "Tregony's fixed charge ranks ahead over the machine. Penhale's floating charge remains security over Lindsell's other assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-13", o: "e2e", type: "mc", marks: 1, diff: 2,
@@ -1112,7 +1112,7 @@
       answer: 1,
       wrong: { 0: "The size of a loan does not decide priority.", 2: "Floating charges must be registered just as fixed charges must." },
       why: "Until it crystallises, a floating charge lets the company deal with its assets in the ordinary course, which includes granting a fixed charge over one of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-14", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1126,7 +1126,7 @@
       answer: 2,
       wrong: { 0: "Between charges of the same kind, the later one does not win.", 1: "They do not share equally; the earlier ranks first.", 3: "Priority does not depend on who acts first." },
       why: "Between two registered floating charges over the same assets, the one created first generally ranks first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2f: registration of charges
@@ -1137,7 +1137,7 @@
       answer: 0,
       wrong: { 1: "Auditors are not the people registration is meant to inform.", 2: "Registration is not aimed at the tax authority." },
       why: "Registration puts charges on a public record so that anyone thinking of lending to or dealing with the company can see what security already exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 1, diff: 1,
@@ -1146,7 +1146,7 @@
       answer: 1,
       wrong: { 0: "Only the security is affected; the debt remains." },
       why: "Failure to register makes the charge void against a liquidator, an administrator and creditors. The debt still stands, and the money becomes repayable at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-03", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
       answer: 0,
       wrong: { 1: "A fixed charge not registered in time is void against the liquidator.", 2: "The debt survives; only the security is lost.", 3: "Without valid security it has no priority." },
       why: "An unregistered charge is void against the liquidator and creditors, so Kirkby loses its security but can still prove for the debt as an unsecured creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-04", o: "e2f", type: "mc", marks: 1, diff: 1,
@@ -1169,7 +1169,7 @@
       answer: 0,
       wrong: { 1: "The auditor has no role in registering charges.", 2: "The court is involved only for late registration." },
       why: "The company or the lender (or another interested person) may deliver the particulars. The lender usually makes sure it is done, as it has the most to lose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-05", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1184,7 +1184,7 @@
       answer: [0, 3],
       wrong: { 1: "Failure to register does not make the directors liable for the debt.", 2: "The debt survives; only the security fails.", 4: "The charge is void against other creditors, so it loses priority." },
       why: "An unregistered charge is void against a liquidator, an administrator and creditors, so in a liquidation the lender loses its security and proves for the debt as an unsecured creditor.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2f-06", o: "e2f", type: "mc", marks: 1, diff: 2,
@@ -1193,7 +1193,7 @@
       answer: 2,
       wrong: { 0: "Late registration does not give priority over earlier charges.", 1: "It has no effect on other valid charges." },
       why: "The court may extend the time for registration, but usually without prejudice to rights acquired by others over the assets before the charge is actually registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-07", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1202,7 +1202,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: registration serves lenders and creditors.", 2: "Statement 1 is wrong: members are not the main beneficiaries.", 3: "Statement 2 is correct: the lender loses its security if the charge is not registered." },
       why: "Registration warns lenders and creditors. Because an unregistered charge is void against a liquidator and creditors, the lender has most to lose and usually makes sure it is registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-08", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1216,7 +1216,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The register is public so lenders can check it. Floating charges must be registered too. An unregistered charge is void against creditors, including later chargees, and the court may extend the time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 1, diff: 3,
@@ -1225,7 +1225,7 @@
       answer: 0,
       wrong: { 1: "The charge is void against a liquidator, an administrator and creditors, not against the company itself." },
       why: "Failure to register makes the charge void against a liquidator, an administrator and creditors. As between the company and the lender it remains effective, but the money becomes repayable at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-10", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1239,7 +1239,7 @@
       answer: 2,
       wrong: { 0: "The register shows which assets are already charged.", 1: "Existing charges affect where a new charge would rank.", 3: "Charged assets reduce the security available for a new loan." },
       why: "The charges register shows existing security, which helps a lender judge its priority and the security left. Shareholders are listed in the register of members, not the charges register.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-11", o: "e2f", type: "mr", marks: 1, diff: 2,
@@ -1248,7 +1248,7 @@
       answer: [1, 2],
       wrong: { 0: "Board minutes are not part of registering a charge." },
       why: "Registration involves delivering the particulars of the charge with a copy of the document that creates it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-12", o: "e2f", type: "mc", marks: 2, diff: 1,
@@ -1262,7 +1262,7 @@
       answer: 1,
       wrong: { 0: "The register can be updated once the debt is repaid.", 2: "Repayment ends the need for security.", 3: "No court order is needed for a repaid debt." },
       why: "When a secured debt is repaid or the property released, a statement of satisfaction can be filed so the public record no longer shows the asset as charged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-13", o: "e2f", type: "mc", marks: 1, diff: 1,
@@ -1271,7 +1271,7 @@
       answer: 0,
       wrong: { 1: "The auditor reports on the accounts; it keeps no public register.", 2: "Lenders keep their own records, not the public register." },
       why: "The registrar of companies records charges on each company's public file and issues a certificate of registration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-14", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1285,7 +1285,7 @@
       answer: 3,
       wrong: { 0: "The court may extend the time while the company is solvent.", 1: "Registration out of time needs the court, and usually does not defeat rights gained meanwhile.", 2: "The auditor cannot cure a failure to register." },
       why: "The court may extend the time for registration where the failure was accidental or there is another good reason, usually without prejudice to rights others gained in the meantime.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-15", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1299,7 +1299,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Lowther's registered charge is valid security. Mardale's unregistered charge is void against the liquidator, so it cannot enforce it and has no priority, but its debt remains and it proves as an unsecured creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1314,7 +1314,7 @@
           answer: 1,
           wrong: { 0: "A floating charge ranks behind a later fixed charge over the same asset.", 2: "Dovecote's charge is over the lorries, not the cold store, and is void for lack of registration." },
           why: "Corrigan's registered fixed charge over the cold store ranks ahead of Ashcombe's earlier floating charge, as there is no negative pledge.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-2", type: "mc", marks: 1, diff: 2,
@@ -1327,7 +1327,7 @@
           answer: 0,
           wrong: { 1: "An unregistered charge is void against the liquidator.", 2: "The debt survives; only the security is lost." },
           why: "Failure to register makes Dovecote's charge void against the liquidator, so it proves for its debt as an unsecured creditor.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-3", type: "match", marks: 2, diff: 2,
@@ -1341,7 +1341,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Liquidation crystallises a floating charge. Before then Kelderby could deal with its stock freely, and the charge covered future assets of the class. Crystallisation does not lift it above Corrigan's fixed charge.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-4", type: "mr", marks: 2, diff: 2,
@@ -1356,10 +1356,10 @@
           answer: [0, 2],
           wrong: { 1: "Lenders are creditors, not members, and have no vote.", 3: "Dovecote is still a creditor and ranks ahead of members.", 4: "A dividend is owed only once declared out of distributable profits." },
           why: "Members rank behind every creditor, secured or not. Interest is a debt under the loan terms, while a dividend depends on a declaration from distributable profits.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

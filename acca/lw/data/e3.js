@@ -66,7 +66,7 @@
         { h: "Public company limit", t: "If a reduction takes a public company's capital **below the legal minimum**, it must **re-register as private** unless the court orders otherwise. The articles may also restrict or forbid reductions." },
         { h: "Buying back shares", t: "A company may buy its own shares unless its articles forbid it. Only **fully paid** shares, paid for **when bought**, and it must keep at least one share that is **not redeemable or treasury**." },
         { h: "Paying for a buy-back", t: "From **distributable profits** or a **new issue** made for the purpose; using profits, the nominal value goes to a **capital redemption reserve**. A **private** company may use **capital**, with a solvency statement, auditor's report and special resolution." },
-        { h: "Authority and after", t: "Members must approve every buy-back by **ordinary resolution**: for an **off-market** purchase, the **terms of the contract** in advance; for a **market** purchase, a general **authority** with limits. Bought shares are **cancelled** or, if bought from profits, held as **treasury shares**." }
+        { h: "Authority and after", t: "Members approve buy-backs by **ordinary resolution**: the **contract terms** in advance for an **off-market** purchase; a limited **authority** for a **market** purchase. Bought shares are **cancelled** or, if bought from profits, held as **treasury shares**." }
       ],
       visual: {
         kind: "compare", title: "Two ways to reduce capital",
