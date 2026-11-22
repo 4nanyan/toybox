@@ -244,7 +244,7 @@
       answer: 0,
       wrong: { 1: "Share premium may be used to pay up bonus shares.", 2: "Share premium may be used to write off the expenses of the issue that created it." },
       why: "The share premium account is an undistributable reserve. It can be used for limited purposes, such as paying up bonus shares or writing off issue expenses, but not for dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -262,7 +262,7 @@
       answer: 1,
       wrong: { 0: "Banning discount issues ensures capital is really contributed (Ooregum Gold Mining v Roper).", 2: "Restricting dividends to distributable profits stops capital being paid out." },
       why: "Company law has no general rule that directors must hold shares. Banning discount issues and restricting dividends to distributable profits both maintain capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "match", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: 0,
       wrong: { 1: "The solvency statement route is open only to private companies.", 2: "A reduction of capital needs a special resolution, not an ordinary one." },
       why: "A public company must have its special resolution to reduce capital confirmed by the court; only private companies may rely on a solvency statement instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -433,7 +433,7 @@
       answer: 2,
       wrong: { 0: "Cancelling lost capital is a recognised reason for a reduction.", 1: "Repaying capital beyond the company's needs is a recognised reason for a reduction." },
       why: "A company may reduce capital to cancel lost capital, to repay capital beyond its needs, or to cancel unpaid liability on shares, all subject to the procedure that protects creditors. Dividends must come from distributable profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-06", o: "e3b", type: "match", marks: 1, diff: 2,
@@ -585,7 +585,7 @@
       answer: 1,
       wrong: { 0: "Profits and losses are accumulated, so past realised losses must be made good first.", 2: "Solvency does not make a dividend lawful; it must come from distributable profits." },
       why: "Distributable profits are measured over the company's life: accumulated realised profits less accumulated realised losses. With larger past losses, there is nothing to distribute.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -603,7 +603,7 @@
       answer: 0,
       wrong: { 1: "Share premium is treated as capital and is undistributable.", 2: "The capital redemption reserve is treated as capital and is undistributable." },
       why: "Share premium and the capital redemption reserve are treated as capital, as is any excess of unrealised profits over unrealised losses. Accumulated realised profits, less realised losses, are the distributable fund.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "match", marks: 1, diff: 2,
@@ -741,7 +741,7 @@
       answer: 2,
       wrong: { 0: "Ignorance of the law is no defence where the member knew the facts.", 1: "The member's own knowledge of the facts decides; no fraud by a director is needed." },
       why: "In It's a Wrap v Gula, members who knew the facts that made the payments unlawful were liable to repay, even though they said they did not know the legal rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -759,7 +759,7 @@
       answer: 2,
       wrong: { 0: "Directors who authorise an unlawful dividend are liable to the company.", 1: "A member who knew, or had reasonable grounds to believe, it was unlawful must repay." },
       why: "Directors who authorise an unlawful dividend are liable, and members who knew or had reasonable grounds to believe it unlawful must repay. A member with no such knowledge or grounds is not caught.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-06", o: "e3d", type: "match", marks: 1, diff: 2,

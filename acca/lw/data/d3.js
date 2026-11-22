@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "The company acts as itself, not as its members under another name.", 2: "A company is not a partnership; it has its own legal personality." },
       why: "On registration a company becomes a legal person able to own property, make contracts and be sued in its own name, distinct from its members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -314,7 +314,7 @@
       answer: 2,
       wrong: { 0: "Publicity of filed accounts is a drawback of incorporation.", 1: "The formalities of company law are a cost of incorporation." },
       why: "A company gains limited liability and continuity, but at the cost of publicity, such as filed accounts, and the formalities of company law. Members usually have limited liability, which is an advantage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-06", o: "d3a", type: "match", marks: 1, diff: 2,
@@ -462,7 +462,7 @@
       answer: 1,
       wrong: { 0: "Limited liability limits the members' liability, not the company's.", 2: "The amount unpaid on shares limits what members must contribute, not what the company owes." },
       why: "The company must pay its debts from all its assets. It is the members' liability that is limited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-03", o: "d3b", type: "mc", marks: 1, diff: 1,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "Security over assets gives the lender priority over unsecured creditors.", 2: "A personal guarantee gives the lender a claim against someone other than the company." },
       why: "Limited liability protects members, not creditors; it reduces what the lender can recover. Security over assets and a personal guarantee both protect the lender.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-06", o: "d3b", type: "match", marks: 1, diff: 2,
@@ -634,7 +634,7 @@
       answer: 1,
       wrong: { 0: "Only a public company may offer its shares to the public, so a listed company must be public.", 2: "Listing is a choice; many public companies have no listing." },
       why: "A listed company must be public, but being public does not require a listing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-03", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -661,7 +661,7 @@
       answer: 2,
       wrong: { 0: "A public company may raise capital from the public.", 1: "A public company must have the minimum share capital the law sets." },
       why: "A public company may raise capital from the public and must have the minimum share capital the law sets. It may, but need not, be listed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-06", o: "d3c", type: "match", marks: 1, diff: 2,
@@ -810,7 +810,7 @@
       answer: 2,
       wrong: { 0: "The court rejected the argument that the company was Mr Salomon's agent.", 1: "Mr Salomon was not liable for the company's debts; his liability as a member was limited." },
       why: "Mr Salomon held almost all the shares, yet the company was a different person, so he could be its secured creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -841,7 +841,7 @@
       answer: 0,
       wrong: { 1: "As a legal person the company holds its own property.", 2: "As a legal person the company takes part in legal action in its own name." },
       why: "As a legal person the company holds its own property and sues and is sued in its own name. Members own shares; the company owns its assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-06", o: "d3d", type: "match", marks: 1, diff: 2,
@@ -981,7 +981,7 @@
       answer: 0,
       wrong: { 1: "Fairness alone is not enough; separate personality is the rule.", 2: "Salomon shows that one-person control does not lift the veil." },
       why: "Separate personality is the rule. The courts look behind it only in limited situations, chiefly evasion of an existing legal obligation, as Prest v Petrodel made clear.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-02", o: "d3e", type: "mc", marks: 1, diff: 1,
@@ -1021,7 +1021,7 @@
       answer: 1,
       wrong: { 0: "Gilford Motor lifted the veil to stop evasion of a promise not to compete.", 2: "Daimler looked at who controlled the company to find enemy character." },
       why: "Salomon upheld separate personality. Gilford Motor lifted the veil to stop evasion of a promise, and Daimler looked at who controlled a company to find enemy character.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-06", o: "d3e", type: "match", marks: 1, diff: 2,
@@ -1164,7 +1164,7 @@
       answer: 2,
       wrong: { 0: "A public company needs allotted shares of at least the authorised minimum, £50,000, before it may trade.", 1: "A public company must have at least two directors; a private company needs only one." },
       why: "Under the Companies Act 2006 any company, public or private, may be formed and run with a single member. The £50,000 authorised minimum and the second director are extra requirements for a public company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-16", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -1178,7 +1178,7 @@
       answer: 3,
       wrong: { 0: "Because the company is a person, its assets belong to it, not to its members.", 1: "Being a legal person, the company is the proper party to its own legal actions.", 2: "Perpetual succession: a change of members does not affect the company's existence." },
       why: "A member owns shares, not a share of the company's assets: the assets belong to the company itself (Macaura v Northern Assurance). Owning property, suing and perpetual succession all follow from separate personality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-16", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -1192,7 +1192,7 @@
       answer: 1,
       wrong: { 0: "Section 214 makes directors personally contribute to the company's assets, a statutory lifting of the veil.", 2: "The courts lift the veil where a company is a facade to evade an existing obligation (Gilford Motor v Horne).", 3: "A disqualified person who manages a company is personally liable for its debts under the Company Directors Disqualification Act 1986 s.15." },
       why: "Owning all the shares and also working for the company is lawful and keeps the veil intact: Salomon v Salomon, and Lee v Lee's Air Farming, where the sole owner was still the company's employee.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1247,7 +1247,7 @@
     },
     {
       id: "mtq-d3-02", area: "d", o: ["d3b", "d3d", "d3e"],
-      scenario: "Tobias Renwick ran a catering business as a sole trader. He then formed Renwick Catering Ltd and sold the business to it. He holds 99 of its 100 shares, all fully paid, and his partner Esme holds the other one. Tobias is the sole director. He insured the company's delivery van against fire in his own name, and the van has now been destroyed by fire. Two years later the company goes into insolvent liquidation owing its suppliers $80,000. The liquidator finds that Tobias kept trading for six months after he knew there was no reasonable prospect of the company avoiding insolvent liquidation, and took no steps to cut the creditors' losses.",
+      scenario: "Tobias Renwick ran a catering business as a sole trader. He then formed Renwick Catering Ltd and sold the business to it. He holds 99 of its 100 shares, all fully paid, and his partner Esme holds the other one. Tobias is the sole director. He insured the company's delivery van against fire in his own name, and the van was later destroyed by fire. Two years after it was formed, the company goes into insolvent liquidation owing its suppliers $80,000. The liquidator finds that Tobias kept trading for six months after he knew there was no reasonable prospect of the company avoiding insolvent liquidation, and took no steps to cut the creditors' losses.",
       items: [
         {
           id: "mtq-d3-02-1", type: "mc", marks: 2, diff: 2,
@@ -1261,7 +1261,7 @@
           answer: 2,
           wrong: { 0: "A shareholder, even of 99%, has no interest in the company's assets, only in its shares.", 1: "Being a director gives no property in the company's assets.", 3: "The company itself could insure its van; the problem is who took out the policy." },
           why: "The van is the company's property, so Tobias has no insurable interest in it, whatever his shareholding (Macaura v Northern Assurance). The company was not a party to his policy.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-2", type: "mr", marks: 2, diff: 2,
@@ -1276,7 +1276,7 @@
           answer: [0, 1],
           wrong: { 2: "Members of a limited company are not liable for its debts in any proportion once their shares are paid.", 3: "No shareholding, however large, makes a member liable for the company's debts.", 4: "A one-person company is still a separate person (Salomon v Salomon)." },
           why: "The company is a separate legal person and owes its own debts. Limited liability means a member's liability ends with any amount unpaid on the shares, here nothing (Salomon v Salomon).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-3", type: "mc", marks: 2, diff: 3,
@@ -1290,10 +1290,10 @@
           answer: 3,
           wrong: { 0: "Intent to defraud is needed for fraudulent trading under s.213, the neighbouring rule; s.214 needs none.", 1: "An action for wrongful trading is brought by the liquidator (or an administrator).", 2: "Section 214 applies to directors, not to members as such, and Esme was not a director." },
           why: "Wrongful trading, s.214 Insolvency Act 1986: a director who knew or ought to have concluded that insolvent liquidation could not reasonably be avoided, and did not take every step to minimise creditors' losses, may be ordered on the liquidator's application to contribute to the company's assets.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d3-03", area: "d", o: ["d3a", "d3c", "d3d"],
@@ -1311,7 +1311,7 @@
           cols: ["Ordinary partnership", "Private limited company", "Public limited company"],
           answer: [2, 1, 0, 2],
           why: "A public company needs two directors and a trading certificate showing allotted share capital of at least the £50,000 authorised minimum. A private company may not offer its shares to the public. Partners in an ordinary partnership are jointly liable without limit for the firm's debts.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-03-2", type: "mc", marks: 1, diff: 1,
@@ -1320,7 +1320,7 @@
           answer: 0,
           wrong: { 1: "Two is the minimum number of directors of a public company, not of members.", 2: "The minimum number of members does not depend on how many founders there are." },
           why: "Under the Companies Act 2006 a private company, and also a public one, may be formed with a single member.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-03-3", type: "mc", marks: 1, diff: 2,
@@ -1333,10 +1333,10 @@
           answer: 2,
           wrong: { 0: "Joint ownership ended when the partners sold the assets to the company.", 1: "Members own shares in the company, not its assets." },
           why: "A company is a legal person separate from its members and owns its own property; the founders now own shares (Macaura v Northern Assurance).",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

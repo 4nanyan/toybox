@@ -528,7 +528,7 @@
       answer: 1,
       wrong: { 0: "The buyer chooses only where the circumstances indicate that it is to do so.", 2: "Within the period the seller may deliver at any time, not only on the last day." },
       why: "Article 33(b): where a period is fixed, the seller may deliver at any time within it, unless the circumstances indicate that the buyer is to choose the date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-04", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 2,
       wrong: { 0: "Handing over the documents is one of the three Article 30 duties.", 1: "Transferring the property in the goods is one of the three Article 30 duties." },
       why: "Article 30 requires the seller to deliver the goods, hand over any documents relating to them and transfer the property in them. Who pays import duties is left to the contract, often through an Incoterm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: 0,
       wrong: { 1: "A defect that exists when risk passes counts even if it becomes apparent only later.", 2: "The CISG sets no 30-day limit; the buyer must give notice within a reasonable time of discovering the defect." },
       why: "Article 36(1): the seller is liable for any lack of conformity existing when risk passes, even though it becomes apparent only after that time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-03", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -727,7 +727,7 @@
       answer: 1,
       wrong: { 0: "Article 39(1) requires the notice to specify the nature of the lack of conformity.", 2: "Article 39(1) requires the notice within a reasonable time after the buyer discovered, or ought to have discovered, the defect." },
       why: "Article 39(1): the buyer must give the seller notice specifying the nature of the lack of conformity within a reasonable time. Notice goes from buyer to seller; no court is involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-08", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -763,7 +763,7 @@
       answer: 2,
       wrong: { 0: "Article 35(3) removes the seller's liability under the default rules for defects the buyer knew of when contracting.", 1: "Notice does not help here: the buyer's knowledge at the time of contracting excludes liability under Article 35(2)." },
       why: "Article 35(3): the seller is not liable under Article 35(2)(a) to (d) for any lack of conformity of which the buyer knew or could not have been unaware at the conclusion of the contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-12", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -830,7 +830,7 @@
       answer: 0,
       wrong: { 1: "Article 47(1) lets the buyer fix an additional period of reasonable length.", 2: "Article 46(1) lets the buyer require the seller to perform." },
       why: "Article 45(3): no period of grace may be granted to the seller by a court or arbitral tribunal when the buyer resorts to a remedy for breach.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-03", o: "b2c", type: "mc", marks: 2, diff: 3,
@@ -857,7 +857,7 @@
       answer: 2,
       wrong: { 0: "Price reduction under Article 50 is a buyer's remedy.", 1: "Fixing an additional period under Article 47 is a buyer's remedy." },
       why: "A buyer may require performance, fix an additional period, avoid, reduce the price and claim damages. Making a missing specification is the seller's right under Article 65.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-06", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
       answer: 1,
       wrong: { 0: "Article 45(2) keeps the right to damages alongside every other remedy.", 2: "No leave of the court is needed; the right to damages simply remains." },
       why: "Article 45(2): the buyer is not deprived of any right to claim damages by exercising its right to other remedies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-10", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
       answer: 0,
       wrong: { 1: "Article 59 requires payment without the need for any request or formality from the seller.", 2: "The CISG sets no 30-day rule; the date is the one fixed by or determinable from the contract and the Convention." },
       why: "Article 59: the buyer must pay the price on the date fixed by or determinable from the contract and the Convention, without the need for any request or compliance with any formality by the seller.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-03", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1019,7 +1019,7 @@
       answer: 1,
       wrong: { 0: "Taking over the goods is part of taking delivery under Article 60(b).", 2: "Doing the acts reasonably expected to enable the seller to deliver is part of taking delivery under Article 60(a)." },
       why: "Article 60: taking delivery consists in doing all the acts reasonably expected of the buyer to enable the seller to deliver, and taking over the goods. Insuring the goods for the seller is not part of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-07", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -1131,7 +1131,7 @@
       answer: 2,
       wrong: { 0: "Both buyer and seller may claim damages.", 1: "Both buyer (Article 47) and seller (Article 63) may fix an additional period." },
       why: "The seller's remedies are requiring performance, fixing an additional period, avoidance, making a missing specification and damages (with interest on late sums). Price reduction under Article 50 belongs to the buyer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-03", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1158,7 +1158,7 @@
       answer: 1,
       wrong: { 0: "Substitute goods are a buyer's remedy against a seller whose goods amount to a fundamental breach.", 2: "Price reduction under Article 50 is a buyer's remedy, not a seller's." },
       why: "Article 62: the seller may require the buyer to pay the price, take delivery or perform its other obligations. It may also claim damages under Articles 74 to 77.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-06", o: "b2e", type: "match", marks: 2, diff: 3,
@@ -1198,8 +1198,8 @@
       options: ["Yes, if the buyer shows good reason for its delay", "Yes, but only for payment of the price", "No, the CISG bars it"],
       answer: 2,
       wrong: { 0: "Article 61(3) bars a period of grace whatever reason the buyer gives.", 1: "The bar applies to all the buyer's obligations, payment included." },
-      why: "Article 61(3): no period of grace may be granted to the buyer by a court or arbitral tribunal when the seller resorts to a remedy for breach of contract. The same rule protects buyers against sellers.",
-      rev: []
+      why: "Article 61(3): no period of grace may be granted to the buyer by a court or arbitral tribunal when the seller resorts to a remedy for breach of contract. Article 45(3) sets the same rule where the buyer resorts to a remedy against the seller.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-10", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1275,11 +1275,11 @@
     {
       id: "b2f-02", o: "b2f", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following statements about a fundamental breach under Article 25 of the CISG is NOT correct?",
-      options: ["It must substantially deprive the other party of what it was entitled to expect", "It depends only on the harm caused, whether or not the result was foreseeable", "It is not fundamental if a reasonable person of the same kind would not have foreseen the result"],
+      options: ["It must substantially deprive the other party of what it was entitled to expect", "It depends only on the harm caused, whether or not the result was foreseeable", "It is not fundamental if neither the party in breach nor a reasonable person of the same kind would have foreseen the result"],
       answer: 1,
       wrong: { 0: "Substantial deprivation of what the other party was entitled to expect is the core of Article 25.", 2: "Article 25 excludes a result that neither the party in breach nor a reasonable person of the same kind would have foreseen." },
       why: "A breach is fundamental if it substantially deprives the other party of what it was entitled to expect, unless the party in breach did not foresee the result and a reasonable person of the same kind in the same circumstances would not have foreseen it either.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-03", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1306,7 +1306,7 @@
       answer: 2,
       wrong: { 0: "Article 71(1)(a) names a serious deficiency in ability to perform or in creditworthiness.", 1: "Article 71(1)(b) names conduct in preparing to perform or in performing the contract." },
       why: "Article 71(1) lists two causes: a serious deficiency in the other party's ability to perform or in its creditworthiness, and its conduct in preparing to perform or in performing. A change in market price is a normal business risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-06", o: "b2f", type: "match", marks: 2, diff: 2,
@@ -1347,7 +1347,7 @@
       answer: 1,
       wrong: { 0: "Article 73(3) allows avoidance for past deliveries where the deliveries are interdependent.", 2: "The seller's agreement is not needed; the test is interdependence." },
       why: "Article 73(3): a buyer avoiding for any delivery may at the same time avoid for deliveries already made or still to come if, by reason of their interdependence, they could not be used for the purpose contemplated when the contract was made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-10", o: "b2f", type: "mc", marks: 2, diff: 3,
@@ -1432,7 +1432,7 @@
       answer: 0,
       wrong: { 1: "Article 74 expressly includes loss of profit.", 2: "Article 74 caps damages at the loss foreseen or that ought to have been foreseen." },
       why: "Article 74: damages, including loss of profit, may not exceed the loss the party in breach foresaw or ought to have foreseen at the time of the conclusion of the contract, not at the time of the breach.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2g-03", o: "b2g", type: "mc", marks: 2, diff: 2,
@@ -1459,7 +1459,7 @@
       answer: 1,
       wrong: { 0: "Article 77 requires reasonable measures to mitigate the loss.", 2: "Article 77 allows a reduction equal to the loss that should have been mitigated." },
       why: "Article 77: a party relying on a breach must take reasonable measures to mitigate its loss; if it fails, the party in breach may claim a reduction equal to the amount by which the loss should have been mitigated. The damages are reduced, not lost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2g-06", o: "b2g", type: "match", marks: 2, diff: 2,
@@ -1500,7 +1500,7 @@
       answer: 0,
       wrong: { 1: "Being beyond its control is not enough: the impediment must also be one it could not reasonably have taken into account.", 2: "Notice is required for an exemption, but it cannot create one where there is no qualifying impediment." },
       why: "Article 79 exempts only for an impediment beyond a party's control that it could not reasonably have taken into account at the time of contracting, or avoided or overcome. A foreseeable cost rise that merely removes profit does not qualify.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2g-10", o: "b2g", type: "mc", marks: 2, diff: 2,
@@ -1585,7 +1585,7 @@
       answer: 0,
       wrong: { 1: "Article 81(1) keeps dispute-settlement clauses in force after avoidance.", 2: "No court confirmation is needed; the clause survives by the Convention itself." },
       why: "Article 81(1): avoidance does not affect any provision of the contract for the settlement of disputes, or any other provision governing the parties' rights and obligations after avoidance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2h-03", o: "b2h", type: "mc", marks: 2, diff: 2,
@@ -1612,7 +1612,7 @@
       answer: 2,
       wrong: { 0: "Article 81(1) keeps dispute-settlement clauses in force.", 1: "Avoidance releases the parties subject to any damages that may be due." },
       why: "Article 81(1): avoidance releases both parties from their obligations, so the seller no longer has to deliver, but subject to any damages due, and it does not affect dispute-settlement provisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2h-06", o: "b2h", type: "match", marks: 2, diff: 3,
@@ -1653,7 +1653,7 @@
       answer: 0,
       wrong: { 1: "Keeping perishable goods would let them spoil; Article 88(2) requires steps to sell them.", 2: "The CISG requires a sale, not destruction, and the proceeds are accounted for to the other party." },
       why: "Article 88(2): if the goods are subject to rapid deterioration, or keeping them would involve unreasonable expense, the party bound to preserve them must take reasonable measures to sell them, giving notice to the extent possible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2h-10", o: "b2h", type: "mc", marks: 2, diff: 2,
@@ -1738,7 +1738,7 @@
       answer: 2,
       wrong: { 0: "The CISG links risk to delivery events, not to the transfer of property.", 1: "Payment of the price does not decide when risk passes." },
       why: "Articles 67 to 69 tie the passing of risk to events such as handover to the first carrier, the conclusion of the contract for goods in transit, or the buyer taking over the goods, not to ownership or payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2i-03", o: "b2i", type: "mc", marks: 2, diff: 2,
@@ -1765,7 +1765,7 @@
       answer: 1,
       wrong: { 0: "Article 67(2) names markings on the goods.", 2: "Article 67(2) names shipping documents." },
       why: "Article 67(2): goods are identified to the contract by markings on them, by shipping documents, by notice given to the buyer or otherwise. Paying a deposit does not mark out which goods belong to the contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2i-06", o: "b2i", type: "match", marks: 2, diff: 2,
@@ -1801,7 +1801,7 @@
       answer: 0,
       wrong: { 1: "Article 70 expressly keeps the buyer's remedies in this case.", 2: "All remedies for the breach remain, including avoidance." },
       why: "Article 70: if the seller has committed a fundamental breach, Articles 67, 68 and 69 do not impair the remedies available to the buyer on account of the breach, such as avoidance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2i-10", o: "b2i", type: "mc", marks: 2, diff: 3,
@@ -1880,7 +1880,7 @@
       answer: 3,
       wrong: { 0: "Article 31(a) sets this rule where the contract involves carriage of the goods.", 1: "Article 31(b) applies to specific goods, or goods from a stock, that both parties knew were at a particular place.", 2: "Article 31(c) is the fallback rule in all other cases." },
       why: "Article 31 never makes the buyer's place of business the default place of delivery: the seller hands over to the first carrier, or puts the goods at the buyer's disposal where they are known to be or at its own place of business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2h-16", o: "b2h", type: "mc", marks: 1, diff: 2,
@@ -1893,7 +1893,7 @@
       answer: 1,
       wrong: { 0: "Article 81(1) releases both parties from their obligations, subject to any damages due.", 2: "Article 81(2) lets a party who has performed claim restitution of what it supplied or paid." },
       why: "Article 81(1): avoidance does not affect any provision of the contract for the settlement of disputes, or any other provision governing the parties' rights and obligations once the contract is avoided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2i-16", o: "b2i", type: "mc", marks: 2, diff: 2,
@@ -1906,8 +1906,8 @@
       ],
       answer: 0,
       wrong: { 1: "Article 67(2) holds risk back until the goods are clearly identified, by markings, documents, notice or otherwise.", 2: "Article 68 passes risk on goods sold in transit from the time the contract is concluded.", 3: "Article 66: loss after risk has passed does not free the buyer from paying, unless it is due to the seller's act or omission." },
-      why: "The CISG does not deal with property in the goods (Article 4(b)), and its risk rules in Articles 67 to 69 turn on handover to a carrier, conclusion of the contract or taking over, not on when ownership passes.",
-      rev: []
+      why: "The CISG is not concerned with the effect of the contract on the property in the goods (Article 4(b)), and its risk rules in Articles 67 to 69 turn on handover to a carrier, conclusion of the contract or taking over, not on when ownership passes.",
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1977,19 +1977,19 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Article 72(1): where it is clear before the date for performance that a party will commit a fundamental breach, the other may avoid. No notice to allow assurance is needed where the party has declared it will not perform (Article 72(3)). Avoidance must be declared by notice (Article 26), and the buyer may then buy replacements.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-02-2", type: "mc", marks: 2, diff: 3, fixed: true,
           stem: "Okonjo validly avoided the contract. What is the most Okonjo can claim from Halvard as damages?",
           options: ["$28,000", "$30,000", "$33,000", "$53,000"],
           answer: 2,
-          wrong: { 0: "This uses the market price on 3 May (Article 76), which applies only where there was no substitute purchase.", 1: "This leaves out the further loss of $3,000 extra transport, which Article 75 allows on top of the price difference.", 3: "This adds the $20,000 bonus, which Halvard could not have foreseen, so Article 74 excludes it." },
+          wrong: { 0: "This uses the market price on 3 May under Article 76 ($25,000, plus the $3,000 transport), which applies only where there was no substitute purchase.", 1: "This leaves out the further loss of $3,000 extra transport, which Article 75 allows on top of the price difference.", 3: "This adds the $20,000 bonus, which Halvard could not have foreseen, so Article 74 excludes it." },
           why: "Article 75: the price difference on the substitute purchase, 500 x ($460 - $400) = $30,000, plus further foreseeable loss under Article 74, the $3,000 transport: $33,000. The unforeseeable $20,000 bonus is excluded.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b2-03", area: "b", o: ["b2d", "b2e", "b2g"],
@@ -2006,7 +2006,7 @@
           answer: 2,
           wrong: { 0: "The Convention never makes the buyer's premises the default place of payment.", 1: "Payment at the place of handover applies only where the price is to be paid against the handing over of the goods or documents (Article 57(1)(b)); here it is due 30 days later." },
           why: "Article 57(1)(a): where the buyer is not bound to pay at any other particular place, it must pay at the seller's place of business.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-03-2", type: "mc", marks: 1, diff: 2,
@@ -2019,7 +2019,7 @@
           answer: 0,
           wrong: { 1: "During the additional period the seller may not resort to any remedy for breach, including avoidance (Article 63(2)).", 2: "Requiring payment is also a remedy the seller may not use during the additional period (Article 63(2))." },
           why: "Article 63(2): unless the buyer has said it will not perform within the additional period, the seller may not resort to any remedy for breach during it, but it is not deprived of any right to claim damages for delay.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-03-3", type: "match", marks: 4, diff: 2,
@@ -2033,10 +2033,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Article 64(1)(b): the seller may avoid once the buyer fails to pay within the additional period. Article 62: it may instead require payment. Article 78 gives interest on sums in arrears but sets no rate. Avoidance does not end the right to damages (Articles 61(2) and 81(1)).",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
