@@ -250,7 +250,7 @@
       answer: 2,
       wrong: { 0: "His department's use of materials, and so wastage, is within his influence.", 1: "He decides whether to authorise overtime, so it is controllable by him.", 3: "He schedules the repairs, so he influences this cost." },
       why: "The controllability principle holds managers responsible only for what they can control or significantly influence. Head office rent is set elsewhere and merely shared out to his department.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       answer: 0,
       wrong: { 1: "Flexing adjusts for activity and does not reward spending.", 2: "Participation does not by itself link next year's budget to this year's spending.", 3: "Monthly reporting does not penalise an underspend." },
       why: "When next year's budget is set by adding to this year's spending (incremental budgeting), an underspend leads to a cut, so managers spend it or lose it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-10", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "Ownership comes from taking part; imposed budgets give little.", 2: "Imposed budgets make little use of local knowledge.", 3: "Imposition tends to lower morale and motivation, not raise them." },
       why: "Senior managers who set the budget can make sure it matches the organisation's strategy and resources, and it is quicker to prepare.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-10", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -614,7 +614,7 @@
       answer: 3,
       wrong: { 0: "Speed is not Kestrel's priority; imposition would lose commitment.", 1: "Participation takes more time, not less.", 2: "Imposition may reduce slack but loses the commitment the board wants." },
       why: "Experienced managers in different markets have local knowledge the board lacks, and taking part in setting targets builds the commitment the board is seeking. Senior review can control slack.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-12", o: "d6c", type: "mr", marks: 2, diff: 3,

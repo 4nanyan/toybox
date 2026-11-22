@@ -181,7 +181,7 @@
         2: "Responding to differences is the last step, after results are compared."
       },
       why: "The cycle runs: set objectives, identify strategies, evaluate and choose one, implement it through short-term plans (budgets), measure and compare results, then respond to differences.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-05", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
         3: "A basis for control is a central purpose of budgeting."
       },
       why: "Budgets plan, authorise, allocate and give a basis for control. Recording actual transactions belongs to bookkeeping and financial accounting.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "mr", marks: 2, diff: 3,
@@ -345,7 +345,7 @@
         3: "A budget that ignores the long-term plan would not move the organisation towards its objectives."
       },
       why: "In the planning and control cycle, the chosen strategy is put into action through short-term plans: the annual budget turns the coming year of the long-term plan into detailed figures.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-01", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -363,7 +363,7 @@
         3: "The committee recommends the master budget; final approval is usually given by the board."
       },
       why: "The budget committee, made up of senior managers from each function, coordinates the process, sets the timetable and reviews draft budgets so that they fit together.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-02", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -452,7 +452,7 @@
         3: "Budgets usually cover a year; forecasts can cover any period."
       },
       why: "A forecast is a prediction of what is likely to happen. Management uses it to decide the budget, which is the plan of what the organisation aims to achieve.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-08", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
         3: "The cash budget is part of the master budget."
       },
       why: "The master budget summarises the functional budgets as a budgeted statement of profit or loss, a budgeted statement of financial position and a cash budget. Last year's results are actuals, not a budget.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-16", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -706,7 +706,7 @@
             3: "Control still needs actual results compared with the budget."
           },
           why: "A stretching target can motivate if managers accept it, but planning and motivation can clash: cash and staffing plans built on revenue above the forecast may prove too optimistic.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-02-5", type: "match", marks: 2, diff: 2,
