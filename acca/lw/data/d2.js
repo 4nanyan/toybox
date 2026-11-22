@@ -3,7 +3,7 @@
   lessons: {
     d2a: {
       cap: "Kinds of partnership",
-      tldr: "An ordinary partnership leaves every partner fully liable; a limited partnership lets some partners risk only their capital.",
+      tldr: "Ordinary partners are fully liable; limited partners risk only capital; an LLP is a body corporate whose members' liability is limited.",
       icon: "people",
       points: [
         { h: "What a partnership is", t: "A **partnership** is the relationship between persons who **carry on a business in common with a view of profit**. Two or more people are needed; one person in business alone is a sole trader." },
@@ -12,17 +12,19 @@
         { h: "Limited partnership", t: "A **limited partnership** has at least one **general partner** with unlimited liability and one or more **limited partners**, whose liability is limited to the **capital they agreed to contribute**. It must be **registered** to exist as such." },
         { h: "The limited partner's bargain", t: "A limited partner must **not take part in managing** the business and has **no power to bind the firm**. One who does take part in management becomes liable for the firm's debts **like a general partner** while doing so." },
         { h: "Capital stays in", t: "A limited partner may **not withdraw** the capital contributed while still a partner. If capital is taken back, the limited partner stays liable up to the amount withdrawn." },
-        { h: "Other differences", t: "Usually the **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may pass to another with the general partners' consent." }
+        { h: "Other differences", t: "Usually the **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may pass to another with the general partners' consent." },
+        { h: "Limited liability partnership", t: "An **LLP** is a **body corporate**, a person separate from its members, formed by **registration**. It needs at least **two members**, and two **designated members** file its accounts and returns. Members risk only their **capital**: the LLP owes its debts." }
       ],
       visual: {
-        kind: "compare", title: "Ordinary and limited partnerships",
-        cols: ["Ordinary partnership", "Limited partnership"],
+        kind: "compare", title: "Ordinary and limited partnerships, and the LLP",
+        cols: ["Ordinary partnership", "Limited partnership", "LLP"],
         rows: [
-          { h: "Liability", cells: ["Every partner unlimited", "General partners unlimited, limited partners to capital"] },
-          { h: "Formation", cells: ["No registration needed", "Must be registered"] },
-          { h: "Management", cells: ["Every partner may take part", "General partners only"] },
-          { h: "Power to bind firm", cells: ["Every partner is an agent", "Limited partners cannot bind it"] },
-          { h: "Minimum partners", cells: ["Two partners", "One general and one limited"] }
+          { h: "Liability", cells: ["Every partner unlimited", "General partners unlimited, limited partners to capital", "The LLP owes its debts; members risk capital"] },
+          { h: "Formation", cells: ["No registration needed", "Must be registered", "Registered with the Registrar"] },
+          { h: "Management", cells: ["Every partner may take part", "General partners only", "Every member may take part"] },
+          { h: "Power to bind firm", cells: ["Every partner is an agent", "Limited partners cannot bind it", "Every member is the LLP's agent"] },
+          { h: "Minimum partners", cells: ["Two partners", "One general and one limited", "Two members, two of them designated"] },
+          { h: "Legal person", cells: ["No", "No", "Yes, a body corporate"] }
         ]
       },
       terms: [
@@ -46,7 +48,9 @@
         { wrong: "A limited partnership has no partner with unlimited liability.", right: "It must have at least one general partner whose liability is unlimited." },
         { wrong: "A limited partner may manage the firm as long as liability stays limited.", right: "Taking part in management makes the limited partner liable like a general partner." },
         { wrong: "An ordinary partnership must be registered.", right: "It can arise with no formality at all; the limited partnership is the one that is registered." },
-        { wrong: "Limited partners can bind the firm in contracts.", right: "A limited partner is not an agent of the firm and has no power to bind it." }
+        { wrong: "Limited partners can bind the firm in contracts.", right: "A limited partner is not an agent of the firm and has no power to bind it." },
+        { wrong: "An LLP is a partnership with a registered name.", right: "It is a body corporate with its own legal personality; the LLP, not its members, owes its debts." },
+        { wrong: "As in a limited partnership, some LLP members may not manage.", right: "Every LLP member may take part in management; designated members carry the filing duties." }
       ],
       check: {
         q: "In an ordinary partnership, how far is each partner liable for the firm's debts?",
@@ -439,6 +443,140 @@
       answer: [0, 0, 1],
       why: "Partners in an ordinary partnership and general partners in a limited partnership are liable without limit. Only a limited partner who keeps out of management risks no more than their capital.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d2a-16", o: "d2a", type: "mc", marks: 1, diff: 1,
+      stem: "A limited liability partnership is a ________, with a legal personality separate from that of its members.\nWhich words correctly complete this sentence?",
+      options: ["sole trader", "body corporate", "general partnership"],
+      answer: 1,
+      wrong: { 0: "A sole trader is one person in business alone, with no separate personality.", 2: "An ordinary (general) partnership has no legal personality apart from its partners." },
+      why: "An LLP is incorporated by registration and is a body corporate: it owns property, makes contracts and owes debts in its own name.",
+      rev: []
+    },
+    {
+      id: "d2a-17", o: "d2a", type: "mc", marks: 1, diff: 1,
+      stem: "What is the minimum number of members needed to incorporate a limited liability partnership?",
+      options: ["One", "Two", "Seven"],
+      answer: 1,
+      wrong: { 0: "A single person may form a company, but an LLP needs at least two members.", 2: "Seven is not a requirement for any business form taught here." },
+      why: "At least two persons must subscribe to the incorporation document of an LLP, and it must have at least two designated members.",
+      rev: []
+    },
+    {
+      id: "d2a-18", o: "d2a", type: "mc", marks: 1, diff: 1,
+      stem: "A limited liability partnership comes into existence by ________ with the Registrar of Companies.\nWhich word(s) correctly complete this sentence?",
+      options: ["registration", "a deed between members", "a notice in a newspaper"],
+      answer: 0,
+      wrong: { 1: "A members' agreement governs the members' relations; it does not create the LLP.", 2: "Advertising the business gives no legal personality." },
+      why: "An LLP is formed by delivering an incorporation document to the Registrar and being registered; until then there is no LLP.",
+      rev: []
+    },
+    {
+      id: "d2a-19", o: "d2a", type: "mc", marks: 1, diff: 2,
+      stem: "In a limited liability partnership, which members are responsible for filing its accounts and returns with the Registrar?",
+      options: ["Every member equally", "Only the limited members", "The designated members"],
+      answer: 2,
+      wrong: { 0: "The filing duties fall on the designated members, unless every member is designated.", 1: "Limited members belong to a limited partnership, not to an LLP." },
+      why: "An LLP must have at least two designated members, who carry duties like a company's officers: signing and filing the accounts and notifying the Registrar of changes.",
+      rev: []
+    },
+    {
+      id: "d2a-20", o: "d2a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a feature of a limited liability partnership?",
+      options: ["Separate legal personality", "Registration with the Registrar", "Unlimited liability of members"],
+      answer: 2,
+      wrong: { 0: "An LLP is a body corporate with its own legal personality.", 1: "An LLP exists only once it is registered." },
+      why: "The point of an LLP is that the LLP itself owes its debts, so its members risk only the capital they have contributed.",
+      rev: []
+    },
+    {
+      id: "d2a-21", o: "d2a", type: "mc", marks: 1, diff: 2,
+      stem: "Felicity Oduya is a member of Brackley Surveyors LLP, which fails owing more than its assets. As a rule, what can Felicity lose?",
+      options: ["Her house and savings as well", "Only the capital she put in", "Nothing, not even her capital"],
+      answer: 1,
+      wrong: { 0: "Personal assets are at risk for partners in an ordinary partnership, not for LLP members.", 2: "Capital contributed belongs to the LLP and goes towards its debts." },
+      why: "The LLP, a separate legal person, owes its debts. A member's loss is in general limited to the capital they contributed.",
+      rev: []
+    },
+    {
+      id: "d2a-22", o: "d2a", type: "mc", marks: 2, diff: 2,
+      stem: "Ravi Menon, a member of Orchard Design LLP, signs a contract for office furniture in the LLP's name, as part of its ordinary business. The supplier knows Ravi is a member. The price has not been paid.\nWho is liable to the supplier?",
+      options: [
+        "Ravi personally, as the member who signed",
+        "The LLP itself, as Ravi acted as its agent",
+        "All members jointly, without limit",
+        "No one, as LLP contracts need two signatures"
+      ],
+      answer: 1,
+      wrong: { 0: "Ravi contracted for the LLP, a separate person; he is not the buyer.", 2: "Joint unlimited liability belongs to an ordinary partnership, not an LLP.", 3: "No rule requires two members to sign an LLP's ordinary contracts." },
+      why: "Every member of an LLP is its agent, so Ravi bound the LLP. As a body corporate, the LLP alone is liable for the price.",
+      rev: []
+    },
+    {
+      id: "d2a-23", o: "d2a", type: "match", marks: 2, diff: 2,
+      stem: "Which business form does each statement describe?",
+      rows: [
+        "A body corporate whose members may all take part in managing it",
+        "Every partner is liable without limit, and no registration is needed",
+        "Some partners must keep out of management to keep their liability limited",
+        "At least two of its members must be designated members"
+      ],
+      cols: ["Ordinary partnership", "Limited partnership", "LLP"],
+      answer: [2, 0, 1, 2],
+      why: "Only the LLP is a body corporate with designated members, and all its members may manage. The ordinary partnership needs no registration but leaves every partner fully liable. Limited partners lose protection if they manage.",
+      rev: []
+    },
+    {
+      id: "d2a-24", o: "d2a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about limited liability partnerships are correct?",
+      options: [
+        "An LLP can own property and sue in its own name",
+        "Its members are personally liable for its debts without limit",
+        "It must file annual accounts with the Registrar",
+        "It may be formed with a single member",
+        "Only designated members may take part in management"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The LLP owes its own debts; members risk only their capital.", 3: "At least two members are needed to incorporate an LLP.", 4: "Every member may manage; designated members only carry the filing duties." },
+      why: "As a body corporate an LLP owns property and sues in its own name. In return for limited liability it must publish its accounts by filing them with the Registrar.",
+      rev: []
+    },
+    {
+      id: "d2a-25", o: "d2a", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements.\n1. If an LLP would otherwise have fewer than two designated members, every member is treated as a designated member.\n2. A limited partner, like an LLP member, may take part in management without losing limited liability.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: a limited partner who manages becomes liable like a general partner.", 2: "Statement 2 is wrong, as only LLP members may manage freely.", 3: "Statement 1 is right: the law fills the gap by making every member designated." },
+      why: "An LLP always has at least two designated members, if need be all its members. LLP members may manage, but a limited partner who manages loses limited liability while doing so.",
+      rev: []
+    },
+    {
+      id: "d2a-26", o: "d2a", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following true of a limited liability partnership?",
+      rows: [
+        "It must be registered to exist",
+        "The death of a member brings it to an end",
+        "Each member is an agent of the LLP",
+        "Its name may end in 'Limited' instead of 'LLP'"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "An LLP exists from registration and, as a body corporate, continues whatever happens to its members. Each member is its agent. Its name must end with 'LLP' or 'limited liability partnership'.",
+      rev: []
+    },
+    {
+      id: "d2a-27", o: "d2a", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a duty of an LLP's designated members?",
+      options: [
+        "Signing and filing the annual accounts",
+        "Notifying the Registrar of changes in membership",
+        "Delivering the annual confirmation statement",
+        "Personally guaranteeing the LLP's debts"
+      ],
+      answer: 3,
+      wrong: { 0: "Designated members sign and deliver the LLP's accounts.", 1: "Designated members notify the Registrar of changes such as members joining or leaving.", 2: "Designated members deliver the LLP's confirmation statement each year." },
+      why: "Designated members carry the LLP's filing and notice duties, much like a company's officers. Being designated does not make a member liable for the LLP's debts.",
+      rev: []
     },
 
     // d2b: forming a partnership
@@ -1213,6 +1351,59 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d2-02", area: "d", o: ["d2a"],
+      scenario: "Imogen Vance and Kofi Asante registered Vance Asante LLP, an architecture practice, two years ago, naming themselves as its designated members. It now has five members. Its members' agreement says no member may sign a contract over $50,000 without the others' consent. Pieter Dahl, a member, buys a $70,000 drawing system in the LLP's name from Copeland Supplies, which has dealt with Pieter as a member for years and knows nothing of the limit. Lena Moss, another member, contributed $20,000 of capital. The LLP has now gone into insolvent liquidation, still owing Copeland the price.",
+      items: [
+        {
+          id: "mtq-d2-02-1", type: "mc", marks: 2, diff: 2,
+          stem: "Was the LLP bound by Pieter's contract with Copeland?",
+          options: [
+            "No: Pieter broke the members' agreement",
+            "Yes: as its agent, Pieter bound it",
+            "Only if Imogen or Kofi, as designated members, approved it",
+            "Yes, but Pieter alone must pay Copeland"
+          ],
+          answer: 1,
+          wrong: { 0: "An internal limit does not protect the LLP against an outsider who knew nothing of it.", 2: "Designated members hold filing duties; their approval is not needed for a member to bind the LLP.", 3: "The contract is the LLP's, so the LLP, not Pieter, owes the price." },
+          why: "Every member is the LLP's agent. The LLP escapes a contract made without authority only if the other party knew of the lack of authority, and Copeland did not.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-2", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements true or false?",
+          rows: [
+            "Copeland may claim the price as a creditor in the LLP's liquidation",
+            "Lena can be made to pay Copeland from her own savings",
+            "Lena may lose the $20,000 she contributed",
+            "Imogen and Kofi are personally liable for the LLP's debts as designated members"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "The LLP owes the price, so Copeland claims in its liquidation. Members' liability is limited: Lena risks her capital but not her own assets, and being designated adds duties, not liability for debts.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-3", type: "mc", marks: 1, diff: 2,
+          stem: "Which of the following was NOT needed for Vance Asante LLP to come into existence?",
+          options: ["At least two members", "Registration with the Registrar", "A written members' agreement"],
+          answer: 2,
+          wrong: { 0: "An LLP cannot be incorporated with fewer than two members.", 1: "An LLP exists only once it has been registered." },
+          why: "A members' agreement is usual but not required: where there is none, default rules govern the members' relations. Two members and registration are required.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-4", type: "mc", marks: 1, diff: 1,
+          stem: "Before the liquidation, Lena had wished to leave the LLP. What effect would her leaving have had on it?",
+          options: ["It would dissolve the LLP", "The LLP would continue", "It would make the LLP a partnership"],
+          answer: 1,
+          wrong: { 0: "A member leaving can end an ordinary partnership, but an LLP is a separate legal person.", 2: "A change of members does not change the LLP's legal form." },
+          why: "As a body corporate, an LLP has perpetual succession: it continues whatever changes there are among its members, as long as it keeps at least two.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -1939,7 +1939,7 @@
         "Price variance favourable: actual cost = $31,200 - $2,060 = $29,140."
       ],
       why: "The usage variance gives the actual quantity, valued at standard price; the price variance is the gap between that and the actual cost, below it when favourable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-17", o: "e2h", type: "mc", marks: 2, diff: 3,
@@ -1948,7 +1948,7 @@
       answer: 1,
       wrong: { 0: "This treats the variance as adverse: a favourable capacity variance means more hours were worked than budgeted.", 2: "This takes the 200 hours from the standard hours for actual output; the capacity variance compares actual hours worked with budget.", 3: "This is the standard hours for the output made, which the efficiency variance uses, not the budget." },
       why: "Capacity variance = (actual hours - budgeted hours) x rate. $2,400 ÷ $12 = 200 hours, favourable, so the budget was 6,400 - 200 = 6,200 hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-18", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -1960,7 +1960,7 @@
         "Standard selling price = $202,500 ÷ 4,500 = $45.00."
       ],
       why: "The sales volume variance gives the actual units sold; the selling price variance is the actual revenue less those units at standard price, so an adverse one is added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-19", o: "e2h", type: "mc", marks: 2, diff: 3,
@@ -1969,7 +1969,7 @@
       answer: 2,
       wrong: { 0: "This treats the $1,120 rate variance as favourable.", 1: "This divides the actual cost by the 5,400 standard hours instead of the 5,600 hours paid.", 3: "This treats the efficiency variance as favourable, giving a rate variance of $7,120." },
       why: "Rate variance = $4,120 - $3,000 = $1,120 adverse. Actual cost = 5,600 x $15 + $1,120 = $85,120, so the rate is $85,120 ÷ 5,600 = $15.20 an hour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-20", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -1981,7 +1981,7 @@
         "Expenditure variance = 5,700 x $5 - $29,100 = $28,500 - $29,100 = $600 (adverse)."
       ],
       why: "The efficiency variance gives the actual hours worked; the expenditure variance compares those hours at the standard rate with the actual cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-21", o: "e2h", type: "mc", marks: 2, diff: 3,
@@ -1990,7 +1990,7 @@
       answer: 0,
       wrong: { 1: "An adverse volume variance means output was below budget, not above it.", 2: "This treats the whole $6,400 as the volume variance, leaving out the expenditure variance.", 3: "This adds the expenditure variance to the total as if it were favourable." },
       why: "Rate = $72,000 ÷ 9,000 = $8. Expenditure = $72,000 - $74,400 = $2,400 (A), so volume = $6,400 - $2,400 = $4,000 (A) = 500 units below budget: 8,500 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2h-22", o: "e2h", type: "num", marks: 2, diff: 3,
@@ -2002,7 +2002,7 @@
         "Units made = 20,400 ÷ 4 = 5,100."
       ],
       why: "The price variance turns the actual cost into the actual quantity at standard price; the usage variance then gives the standard quantity for the output made.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
