@@ -196,9 +196,14 @@ BT's shapes and marks apply (1- and 2-mark questions, the shape table above), wi
 - Multi-task questions in any area: a short scenario (a contract, a company, a director's conduct) and tasks of 1 or 2
   marks adding up to 6 (most often three of 2 marks); ids `mtq-<part>-NN`, `area` the part's area.
 - Law as the Global study guide teaches it: general principles of common law and company law, the cases it names
-  (a case name and its point are facts and may be used; no case report or textbook wording is copied), no one
-  country's statutes unless the guide names them. Where a rule differs between legal systems and the guide does not
-  settle it, leave it out rather than pick one.
+  (a case name and its point are facts and may be used; no case report or textbook wording is copied). The guide
+  frames company law on the UK model (it names the confirmation statement, the register of people with significant
+  control, pre-incorporation contracts, streamlined registration, the failure-to-prevent offences): teach those
+  concepts as the guide frames them, without citing a statute or section, and in the law as it now stands (where
+  the law changed and older texts differ, the current rule; a contested point is not tested). Fine details of one
+  country that the guide does not name (a named national body, a size threshold, a qualification rule) are left
+  out; where a rule differs between legal systems and the guide does not settle it, the stem states the rule it
+  uses or the item is dropped.
 - Lessons: a `visual` where a structure helps (the elements of a contract, a company's organs, the order of
   creditors in a liquidation); an `example` that applies a rule to facts step by step, for the outcomes that ask for
   application.

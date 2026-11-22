@@ -7,7 +7,7 @@
       icon: "book",
       points: [
         { h: "An officer", t: "The **company secretary** is an **officer** of the company, chiefly responsible for its **administration** and its compliance with company law." },
-        { h: "Who must have one", t: "A **public company** must have a secretary, and its directors should choose someone with the **knowledge and experience** the role needs." },
+        { h: "Who has one", t: "Whether a company must have a secretary depends on the law that applies to it; larger and public companies usually have one. The directors should choose someone with the **knowledge and experience** the role needs." },
         { h: "Appointment and removal", t: "The **directors** appoint the secretary, on the terms they decide, and the **directors** can remove them. The appointment must be **notified to the registry**." },
         { h: "Typical duties", t: "Keeping the company's **registers** (such as members and directors), **filing** returns and documents with the registry, **calling meetings** by sending notices, and keeping **minutes**." },
         { h: "Supporting the board", t: "The secretary often **advises the board** on its legal duties and on good governance, and makes sure board decisions are **carried out and recorded**." },
@@ -64,7 +64,7 @@
         { h: "Why an auditor", t: "Directors prepare the accounts; the **members** need an **independent** check. The auditor examines the accounts and **reports to the members**." },
         { h: "Who appoints", t: "Normally the **members** appoint the auditor by **ordinary resolution**. The **directors** may appoint the **first** auditor and fill a **casual vacancy**." },
         { h: "Who may act", t: "An auditor must be **properly qualified** and registered with a recognised professional body, and **independent**: not an officer or employee of the company." },
-        { h: "Pay", t: "The auditor's **remuneration** is fixed by whoever appoints them: by the **members**, or as they decide, and by the directors where they made the appointment." },
+        { h: "Pay", t: "Where the members appoint, they fix the auditor's **remuneration** or decide how it is fixed, often leaving it to the directors. Where the directors appoint, they fix it." },
         { h: "The main duty", t: "To report to the members whether the financial statements give a **true and fair view** and have been properly prepared under the relevant framework and law." },
         { h: "Reporting problems", t: "The auditor must also say in the report if **proper accounting records** were not kept, the accounts **do not agree** with the records, or they did not get all the **information and explanations** they needed." },
         { h: "Rights", t: "Access to the company's **books, accounts and vouchers at all times**; to require **information and explanations** from officers and employees; to receive notice of, **attend and speak** at general meetings; to receive **written resolutions**." },
@@ -120,7 +120,7 @@
         { h: "Resignation", t: "An auditor may resign by **written notice** to the company's registered office." },
         { h: "Statement of circumstances", t: "A leaving auditor gives a **statement of the circumstances** connected with leaving that should be brought to the attention of members or creditors. The company must **send it to members** unless a court rules otherwise." },
         { h: "Calling a meeting", t: "A resigning auditor who gives such a statement may **require the directors to call a general meeting** to hear the explanation, and may ask for a written statement to be **circulated** before it." },
-        { h: "Not reappointing", t: "A resolution to appoint someone else **in place of** the existing auditor also needs **special notice**, and the existing auditor may make representations." }
+        { h: "Being replaced", t: "Where the members are asked to appoint someone else **in place of** the existing auditor, that auditor is told and may put their side to the members." }
       ],
       visual: {
         kind: "compare", title: "Two ways out",
@@ -195,9 +195,9 @@
     {
       id: "f2a-04", o: "f2a", type: "mc", marks: 1, diff: 2,
       stem: "Which case held that a company was bound by car hire contracts made by its secretary, even though he used the cars for himself?",
-      options: ["Caparo Industries v Dickman", "Royal British Bank v Turquand", "Panorama Developments v Fidelis Furnishing Fabrics"],
+      options: ["Caparo Industries v Dickman", "Freeman & Lockyer v Buckhurst Park Properties", "Panorama v Fidelis Furnishing Fabrics"],
       answer: 2,
-      wrong: { 0: "Caparo concerns the auditor's duty of care.", 1: "Turquand concerns outsiders assuming internal procedures were followed." },
+      wrong: { 0: "Caparo concerns the auditor's duty of care.", 1: "Freeman & Lockyer concerns a director held out as managing director, not a secretary." },
       why: "In Panorama (1971) the secretary hired cars saying they were to meet customers. Hiring cars was administrative, so the company was bound despite his fraud.",
       rev: []
     },
@@ -232,7 +232,7 @@
       id: "f2a-08", o: "f2a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT usually part of a company secretary's role?",
       options: [
-        "Sending out notices of general meetings",
+        "Sending out notices of general meetings to members",
         "Keeping the register of members",
         "Deciding which products the company will sell",
         "Advising the board on its legal duties"
@@ -255,14 +255,14 @@
       id: "f2a-10", o: "f2a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about the company secretary true or false?",
       rows: [
-        "A public company must have a company secretary",
+        "A secretary can bind the company to administrative contracts",
         "The company secretary is an officer of the company",
         "The members fix the secretary's terms of appointment",
         "Courts today still treat the secretary as a mere servant with no authority"
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Public companies must have a secretary, who is an officer. The directors, not the members, fix the terms. The old 'mere servant' view was replaced by the modern view in Panorama.",
+      why: "A secretary can bind the company on the administrative side and is an officer. The directors, not the members, fix the terms. The old 'mere servant' view was replaced by the modern view in Panorama.",
       rev: []
     },
     {
@@ -300,11 +300,11 @@
       options: [
         "It held that secretaries are employees of the members",
         "It held that the members must approve a secretary's every contract",
-        "It recognised that secretaries can bind the company to administrative contracts",
-        "It ended the requirement for public companies to have a secretary"
+        "It recognised a secretary's authority for administrative contracts",
+        "It held that a secretary may be appointed only by the members"
       ],
       answer: 2,
-      wrong: { 0: "The secretary is an officer appointed by the directors, not an employee of members.", 1: "No such rule was laid down; the case is about apparent authority.", 3: "The case concerned authority, not whether a secretary is required." },
+      wrong: { 0: "The secretary is an officer appointed by the directors, not an employee of members.", 1: "No such rule was laid down; the case is about apparent authority.", 3: "The directors, not the members, appoint the secretary; the case concerned authority." },
       why: "Panorama (1971) reflected the secretary's modern role as a senior officer and held they have apparent authority for the administrative side of the company's business.",
       rev: []
     },
@@ -384,7 +384,7 @@
     {
       id: "f2b-06", o: "f2b", type: "match", marks: 1, diff: 2,
       stem: "Who usually makes each appointment of an auditor?",
-      rows: ["The first auditor, before the first accounts meeting", "The auditor for each later year"],
+      rows: ["The company's first auditor", "The auditor for each later year"],
       cols: ["Directors", "Members"],
       answer: [0, 1],
       why: "The directors may appoint the first auditor. After that the members normally appoint the auditor by ordinary resolution.",
@@ -427,13 +427,13 @@
       stem: "Are the following statements about company auditors true or false?",
       rows: [
         "An auditor must be properly qualified",
-        "The directors fix the auditor's pay when the members appoint the auditor",
+        "The auditor fixes its own pay for each year's audit",
         "The auditor prepares the company's financial statements",
         "An auditor must say if proper accounting records have not been kept"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
-      why: "Auditors must be qualified. Pay is fixed by whoever appoints, so by the members (or as they decide) where they appoint. Directors prepare the accounts; the auditor reports on them, including on inadequate records.",
+      why: "Auditors must be qualified. Pay is fixed by those who appoint the auditor, or as the members decide, not by the auditor. Directors prepare the accounts; the auditor reports on them, including on inadequate records.",
       rev: []
     },
     {
@@ -461,7 +461,7 @@
         "A firm registered with a recognised professional body"
       ],
       answer: [0, 2],
-      wrong: { 1: "An independent registered firm is exactly who should audit.", 3: "A qualified, independent person may act.", 4: "Registration with a recognised body is the qualification required." },
+      wrong: { 1: "An independent registered firm is exactly who should audit.", 3: "A qualified, independent person may act.", 4: "Registration with a recognised professional body is the usual qualification." },
       why: "An auditor must be qualified and independent. Officers and employees of the company, however qualified, cannot be its auditor.",
       rev: []
     },
@@ -469,10 +469,10 @@
       id: "f2b-13", o: "f2b", type: "mc", marks: 2, diff: 2,
       stem: "What is the main purpose of a statutory audit of a company's accounts?",
       options: [
-        "To prepare the accounts for the directors",
-        "To guarantee that no fraud has taken place",
+        "To prepare the accounts on behalf of the directors",
+        "To guarantee to the members that no fraud has taken place",
         "To set the company's tax bill",
-        "To give the members an independent opinion on the directors' accounts"
+        "To give members an independent view of the accounts"
       ],
       answer: 3,
       wrong: { 0: "The directors prepare the accounts; the auditor reports on them.", 1: "An audit gives reasonable assurance, not a guarantee against fraud.", 2: "Tax is assessed by the tax authority, not by the auditor." },
@@ -499,7 +499,7 @@
       options: [
         "The managing director may refuse, as invoices are confidential",
         "Simone may see the invoices only with the members' approval",
-        "Simone is entitled to see the invoices and to require explanations",
+        "Simone may see the invoices and require explanations",
         "Simone must resign, as she cannot complete the audit"
       ],
       answer: 2,
@@ -537,7 +537,7 @@
     {
       id: "f2c-04", o: "f2c", type: "mc", marks: 1, diff: 2,
       stem: "Why can an auditor not be removed by written resolution?",
-      options: ["Written resolutions need unanimity", "The auditor has the right to be heard at the meeting", "Auditors can be removed only by the court"],
+      options: ["Written resolutions need unanimity", "The auditor has the right to be heard at the meeting", "Auditors can be removed only by an order of the court"],
       answer: 1,
       wrong: { 0: "The reason lies in the auditor's rights, not in voting thresholds.", 2: "The members, not the court, remove an auditor." },
       why: "An auditor facing removal may make representations and speak at the meeting. A written resolution would deny that safeguard, so a meeting is needed.",
@@ -577,7 +577,7 @@
         "A statement of circumstances connected with leaving",
         "The right to require a general meeting to be called",
         "The right to have a statement circulated before that meeting",
-        "A right to stay in office until the members agree to the resignation"
+        "A right to stay until the members accept the resignation"
       ],
       answer: 3,
       wrong: { 0: "A leaving auditor gives a statement of relevant circumstances.", 1: "A resigning auditor may requisition a general meeting.", 2: "The resigning auditor may ask for a written statement to be circulated." },
@@ -586,11 +586,11 @@
     },
     {
       id: "f2c-09", o: "f2c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements.\n1. Removing an auditor takes away any right the auditor has to compensation under the terms of the appointment.\n2. A resolution to appoint a new auditor in place of the existing one needs special notice.\nWhich of the statements is/are correct?",
+      stem: "Consider these statements.\n1. Removing an auditor takes away any right the auditor has to compensation under the terms of the appointment.\n2. An auditor facing removal may have written representations sent to the members.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
-      wrong: { 0: "Statement 1 is wrong: compensation rights survive removal.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: replacing an auditor needs special notice." },
-      why: "Removal does not deprive the auditor of compensation due under the appointment. Replacing the existing auditor, like removing one, needs special notice so the auditor can respond.",
+      wrong: { 0: "Statement 1 is wrong: compensation rights survive removal.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the auditor may put their case in writing." },
+      why: "Removal does not deprive the auditor of compensation due under the appointment. The auditor may have written representations circulated, or read out, and may speak at the meeting.",
       rev: []
     },
     {
@@ -599,12 +599,12 @@
       rows: [
         "An auditor may be removed at any time by the members",
         "A resigning auditor's statement of circumstances is kept secret from members",
-        "A removed auditor may attend the meeting at which their term would have ended",
+        "An auditor facing removal may speak at the meeting",
         "An auditor's written representations may be read out at the meeting if not circulated in time"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
-      why: "Members may remove an auditor at any time. The statement of circumstances goes to members unless a court rules otherwise. A removed auditor keeps rights for that later meeting, and representations not circulated may be read out.",
+      why: "Members may remove an auditor at any time. The statement of circumstances goes to members unless a court rules otherwise. An auditor facing removal may be heard, and representations not circulated may be read out.",
       rev: []
     },
     {
@@ -613,7 +613,7 @@
       options: [
         "The written resolution is valid if most members sign it",
         "The directors may remove the firm themselves without the members",
-        "A written resolution cannot be used; a meeting with special notice is needed",
+        "A written resolution cannot be used; a meeting is needed",
         "The firm may be removed only if it agrees to go"
       ],
       answer: 2,
@@ -643,7 +643,7 @@
         "To let the directors change auditors quickly and quietly",
         "To prevent auditors ever leaving before their term ends",
         "To give the auditor control of the company's meetings",
-        "To make sure members learn the reasons when an auditor leaves"
+        "To make sure members learn why an auditor leaves"
       ],
       answer: 3,
       wrong: { 0: "The rules aim at the opposite: stopping directors silencing an auditor.", 1: "Auditors may resign and may be removed; the rules govern how.", 2: "The auditor gains rights to be heard, not control of meetings." },
@@ -699,7 +699,7 @@
           options: [
             "He may refuse, as the auditor needs only the summary figures",
             "He may refuse unless the members vote to allow access",
-            "Petrova & Lyle has a right of access and may require explanations from him",
+            "Petrova & Lyle may see the records and require explanations",
             "Petrova & Lyle must accept his figures but may note its doubts privately"
           ],
           answer: 2,
@@ -712,8 +712,8 @@
           stem: "Can the directors' plan to remove Petrova & Lyle by written resolution succeed?",
           options: [
             "Yes, if a majority of members sign it",
-            "Yes, if the board approves it first",
-            "No, removal needs an ordinary resolution at a meeting after special notice"
+            "Yes, if the board approves it first at a board meeting",
+            "No, it needs an ordinary resolution at a meeting"
           ],
           answer: 2,
           wrong: { 0: "A written resolution cannot be used to remove an auditor.", 1: "Board approval cannot replace a members' resolution at a meeting." },

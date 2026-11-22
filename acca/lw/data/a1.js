@@ -294,7 +294,7 @@
       answer: 2,
       wrong: { 0: "In a free market economy, prices and private owners decide what is produced.", 1: "A mixed economy combines markets with some state ownership; the state does not decide most output." },
       why: "In a command (planned) economy, the state owns most resources and sets output and prices through a central plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-02", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -303,7 +303,7 @@
       answer: 1,
       wrong: { 0: "State price-setting belongs to a command economy, not a market one.", 2: "A market economy depends on private property, not a ban on it." },
       why: "Market exchange depends on traders being able to rely on their bargains, so courts must enforce contracts and protect property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-03", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -312,7 +312,7 @@
       answer: 0,
       wrong: { 1: "The rule of law means no one, including the government, is above the law." },
       why: "The rule of law requires that everyone, including those in government, is subject to the law, applied equally by independent courts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-04", o: "a1a", type: "mr", marks: 1, diff: 1,
@@ -321,7 +321,7 @@
       answer: [0, 1],
       wrong: { 2: "In a mixed economy the government owns some sectors and regulates the rest." },
       why: "A mixed economy combines private markets with state ownership or control of some sectors, and the state regulates how markets work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -330,7 +330,7 @@
       answer: 2,
       wrong: { 0: "The economic system decides how resources are owned and allocated.", 1: "The legal system is the body of rules and courts; who makes those rules is decided by the political system." },
       why: "The political system sets who holds power and the process for making law; the legal system then applies and enforces that law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
       answer: 3,
       wrong: { 0: "Private ownership needs contract law more, not less.", 1: "Privatisation gives no reason to weaken the courts; investors want them independent.", 2: "Selling to private investors makes outside investment more likely, not banned." },
       why: "A political decision to privatise changes the economic system, and the law must change with it: new rules transfer ownership and regulate the new private operator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-07", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Investors want certainty that courts will enforce bargains. A command economy allocates goods through a state plan, not private contracts. Laws come through the political system, so reflect its values. Most economies mix markets with some state ownership.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-08", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       answer: 1,
       wrong: { 0: "Limited liability companies must keep accounts; it is a condition of the privilege.", 2: "Companies can still fail; limited liability only limits what members lose.", 3: "State direction of output is a feature of a command economy." },
       why: "Limited liability caps an investor's loss at the amount invested, which makes people more willing to put money into businesses and so helps markets grow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -381,7 +381,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: without enforceable contracts, traders could not rely on their bargains.", 3: "Statement 2 is correct: property and contract law are what let markets function." },
       why: "Markets rely on law: owners need protected property rights and traders need courts that enforce their agreements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-10", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -394,7 +394,7 @@
       cols: ["Market", "Command", "Mixed"],
       answer: [0, 1, 2],
       why: "A market economy relies on prices; a command economy on a state plan; a mixed economy combines private markets with some state ownership or control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -403,7 +403,7 @@
       answer: 1,
       wrong: { 0: "Setting laws aside at will is the opposite of the rule of law.", 2: "The rule of law is about everyone being bound by law, not about who makes it." },
       why: "The rule of law means everyone, including the government, is subject to the law, and independent courts apply it equally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
       answer: [0, 2],
       wrong: { 1: "Taking property without compensation is a major risk to an investor.", 3: "Laws that change at short notice create uncertainty.", 4: "A ban on moving profits out makes investment less attractive." },
       why: "Investors look for the rule of law: independent courts and reliable enforcement of contracts give the certainty they need before committing money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 2,
       wrong: { 0: "Protected property rights are a basic support for markets.", 1: "Enforceable contracts let traders rely on their bargains.", 3: "Separate legal personality lets companies own assets, trade and raise capital." },
       why: "Law supports the economy by protecting property, enforcing contracts and providing business forms such as companies. It cannot and does not guarantee profits; businesses still bear market risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 1, diff: 2,
@@ -441,7 +441,7 @@
       answer: 1,
       wrong: { 0: "Privatisation moves ownership from the state to private owners, the opposite direction.", 2: "Decentralisation moves power to local or regional bodies; it does not transfer ownership to the state." },
       why: "Nationalisation transfers private industries into state ownership. It is a political decision that changes the economic system and needs new law to carry it out.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a1a-15", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -455,7 +455,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "The political system makes law; the legal system enforces bargains the economy relies on; economic events lead to new law. A planned economy relies on a state plan, not free market prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1b: separation of powers
@@ -466,7 +466,7 @@
       answer: 1,
       wrong: { 0: "The executive runs the state and puts the law into effect.", 2: "The legislature makes the law." },
       why: "The judiciary, made up of judges and courts, interprets and applies the law and resolves disputes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 1, diff: 1,
@@ -475,7 +475,7 @@
       answer: 0,
       wrong: { 1: "Courts form the judiciary.", 2: "A parliament is the legislature." },
       why: "The executive puts the law into effect and runs the state: the government, ministers, civil servants and law enforcement bodies such as the police.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mc", marks: 1, diff: 1,
@@ -484,7 +484,7 @@
       answer: 0,
       wrong: { 1: "Montesquieu set out the separation of powers in the eighteenth century." },
       why: "Montesquieu argued that if the legislative, executive and judicial powers were held by the same body, liberty would be at risk, so they should be separated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-04", o: "a1b", type: "mr", marks: 1, diff: 2,
@@ -497,7 +497,7 @@
       answer: [0, 1],
       wrong: { 2: "Taking instructions from ministers would destroy judicial independence." },
       why: "Security of tenure and protected pay mean judges can rule against the government without fear for their jobs or income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-05", o: "a1b", type: "mc", marks: 1, diff: 2,
@@ -506,7 +506,7 @@
       answer: 2,
       wrong: { 0: "Delegated legislation is rule-making by ministers under a statute, not a court's check on it.", 1: "A criminal trial decides whether a person committed an offence." },
       why: "Judicial review is the court's power to check that public bodies, including ministers, act within their legal powers. It is a key check by the judiciary on the executive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       answer: 3,
       wrong: { 0: "Courts can review whether ministers acted within the law, as well as the legislature holding them to account.", 1: "The legislature does not try cases; that is the judiciary's role.", 2: "No branch outranks the law; the courts can hold the executive to its legal limits." },
       why: "The minister's power comes from the statute and is limited by it. Through judicial review, the court can declare an act outside those powers unlawful.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       cols: ["Legislature", "Executive", "Judiciary"],
       answer: [0, 1, 2, 1],
       why: "The legislature makes law; the executive puts it into effect, including by collecting taxes and making delegated legislation; the judiciary decides disputes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-08", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Parliamentary systems draw ministers from the legislature, so separation is partial. The branches interact constantly, checking one another. Delegated legislation outside the statute's powers is ultra vires and invalid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: making law is the legislature's role.", 3: "Statement 1 is correct: dividing power prevents its abuse." },
       why: "The powers are divided so that no single body can make, carry out and judge the law. The legislature makes law; the judiciary interprets and applies it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -571,7 +571,7 @@
       answer: 3,
       wrong: { 0: "Regulations made within a minister's powers bind businesses.", 1: "Parties do not pick their judge; that would undermine impartiality.", 2: "Making tax law is a normal power of the legislature." },
       why: "Because the executive must act within the law and courts can review its actions, a business can challenge a government decision that has no legal basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 1, diff: 2,
@@ -580,7 +580,7 @@
       answer: 1,
       wrong: { 0: "Case law comes from judges' decisions.", 2: "A constitution sets the basic structure of the state; it is not made by a minister." },
       why: "Delegated legislation is made by the executive under powers the legislature has given it in a statute, and is valid only within those powers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-12", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       answer: [0, 1],
       wrong: { 2: "Deciding criminal cases is for the courts.", 3: "Appointing officials is an executive task.", 4: "Overturning individual judgments would breach judicial independence." },
       why: "The legislature holds the executive to account by questioning ministers and controlling the money the government may spend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-13", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -609,7 +609,7 @@
       answer: 2,
       wrong: { 0: "Putting laws into effect is the executive's core task.", 1: "Public services are run by government departments and officials.", 3: "Government policy is set and carried out by the executive." },
       why: "Deciding disputes, including whether a law was broken, belongs to the judiciary. The executive runs the state and applies the law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 1, diff: 1,
@@ -618,7 +618,7 @@
       answer: 2,
       wrong: { 0: "The judiciary is the judges and courts.", 1: "The legislature makes law; it does not run the country day to day." },
       why: "The executive is the government and its officials, who run the state and put the law into effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-15", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -632,7 +632,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Pressure from ministers and punishing a judge's pay attack independence. Appeals are a normal part of the judicial system, and the legislature may change the law for the future; judges then apply it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1c: criminal and civil law
@@ -643,7 +643,7 @@
       answer: 0,
       wrong: { 1: "The prosecution brings criminal cases.", 2: "The accused is the person charged in a criminal case." },
       why: "In civil law, the person who claims to have been wronged brings the action as claimant against the defendant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-02", o: "a1c", type: "mc", marks: 1, diff: 1,
@@ -652,7 +652,7 @@
       answer: 2,
       wrong: { 0: "The law does not demand certainty beyond all possible doubt.", 1: "The balance of probabilities is the civil standard." },
       why: "The prosecution must prove guilt beyond reasonable doubt: the court must be sure, though not certain beyond every conceivable doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 1, diff: 1,
@@ -661,7 +661,7 @@
       answer: 1,
       wrong: { 0: "A fine is a punishment paid to the state; compensation for a victim comes from damages." },
       why: "Criminal sanctions punish the offender on behalf of society, so fines go to the state. A victim seeks compensation through a civil claim for damages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-04", o: "a1c", type: "mr", marks: 1, diff: 1,
@@ -670,7 +670,7 @@
       answer: [0, 1],
       wrong: { 2: "Imprisonment is a punishment in criminal cases." },
       why: "Civil remedies put right a wrong: damages compensate the claimant, and an injunction orders the defendant to do or stop doing something.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-05", o: "a1c", type: "match", marks: 1, diff: 1,
@@ -679,7 +679,7 @@
       cols: ["Criminal", "Civil"],
       answer: [0, 1],
       why: "Theft is an offence the state prosecutes. Not paying under a contract is a breach of contract, a private dispute settled in the civil courts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-06", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       answer: 1,
       wrong: { 0: "An acquittal means guilt was not proved to the criminal standard; it does not prove he was not at fault.", 2: "That is the criminal standard; civil claims use the balance of probabilities.", 3: "The person wronged brings a civil claim herself, as claimant." },
       why: "Criminal and civil cases are separate. The civil standard is lower, so Sunniva can win if his negligence is more likely than not, even though the prosecution failed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-07", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       cols: ["Criminal", "Civil"],
       answer: [0, 1, 0, 1],
       why: "Criminal cases use the higher standard and can end in punishment such as prison. Civil cases are brought by a claimant, who usually bears the burden of proof, and can end in damages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: in a civil case the claimant normally has to prove the claim.", 3: "Statement 1 is correct: the accused does not have to prove innocence." },
       why: "The party bringing the case usually carries the burden: the prosecution in a criminal case and the claimant in a civil case.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-09", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -730,7 +730,7 @@
       answer: 3,
       wrong: { 0: "Compensation is the aim of civil remedies such as damages.", 1: "Contract disputes are civil matters.", 2: "Ownership disputes are civil matters of property law." },
       why: "Criminal law defines offences against society and punishes those who commit them; civil law gives individuals remedies for wrongs done to them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-10", o: "a1c", type: "mc", marks: 1, diff: 1,
@@ -739,7 +739,7 @@
       answer: 2,
       wrong: { 0: "Fraud is a criminal offence.", 1: "Bribery is a criminal offence." },
       why: "Breach of contract is a private dispute between the parties, settled in the civil courts with remedies such as damages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-11", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       answer: [1, 3],
       wrong: { 0: "The state brings criminal cases; civil cases are brought by the person wronged.", 2: "Conviction is the criminal outcome; a civil defendant is found liable.", 4: "Imprisonment is a criminal punishment; civil remedies are mainly damages and injunctions." },
       why: "Civil law gives a remedy to the person wronged, and a claim succeeds if it is proved more likely than not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 3,
       wrong: { 0: "A dispute over a deposit is a private, civil matter.", 1: "Elspeth brings the claim, so she is the claimant.", 2: "The party being sued is the defendant." },
       why: "In a civil case the claimant needs to prove her case only on the balance of probabilities; beyond reasonable doubt is the criminal standard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-13", o: "a1c", type: "mc", marks: 1, diff: 1,
@@ -777,7 +777,7 @@
       answer: 0,
       wrong: { 1: "One act, such as careless driving that injures someone, can be both an offence and a civil wrong." },
       why: "Criminal and civil proceedings are separate, so the state may prosecute and the victim may sue over the same events.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-14", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The person charged or sued is the defendant in both kinds of case. Civil cases find a defendant liable or not liable. An injunction is an order to act or refrain. Damages go to the claimant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-15", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -805,7 +805,7 @@
       answer: 3,
       wrong: { 0: "Criminal cases need not involve money at all.", 1: "Civil courts hear witnesses routinely.", 2: "The standard depends on the kind of case, not the seniority of the judge." },
       why: "A criminal conviction can lead to punishment, including imprisonment, and lasting stigma, so the law requires guilt to be proved beyond reasonable doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1d: common law and civil law systems
@@ -816,7 +816,7 @@
       answer: 1,
       wrong: { 0: "Obiter dicta are remarks not needed for the decision; they only persuade.", 2: "The facts are not binding; the legal reason applied to them is." },
       why: "The ratio decidendi is the legal reason needed for the decision. Under binding precedent, lower courts must follow it in cases with the same material facts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-02", o: "a1d", type: "mc", marks: 1, diff: 1,
@@ -825,7 +825,7 @@
       answer: 2,
       wrong: { 0: "France is a civil law country built on the Napoleonic Code.", 1: "Germany is a civil law country with a civil code." },
       why: "The common law spread from England to countries such as Australia, the USA and India, where judges' decisions are a main source of law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-03", o: "a1d", type: "mc", marks: 1, diff: 1,
@@ -834,7 +834,7 @@
       answer: 0,
       wrong: { 1: "Codes are the core of civil law systems: judges start from the code's articles." },
       why: "Civil law systems gather the law into comprehensive codes of general principles, which judges apply to the facts before them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-04", o: "a1d", type: "mr", marks: 1, diff: 1,
@@ -843,7 +843,7 @@
       answer: [0, 1],
       wrong: { 2: "A comprehensive code is the hallmark of a civil law system." },
       why: "Common law systems develop much of their law through judges' decisions, which bind lower courts under the doctrine of precedent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-05", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -852,7 +852,7 @@
       answer: 2,
       wrong: { 0: "Overruling is a higher court holding a precedent wrong in a later case.", 1: "Reversing is a higher court changing the decision in the same case on appeal." },
       why: "Distinguishing lets a court avoid a precedent by showing a material difference in the facts, so the earlier ratio does not govern the new case.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-06", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -866,7 +866,7 @@
       answer: 1,
       wrong: { 0: "The remark is obiter dicta, which persuades but does not bind.", 2: "A higher court's ratio binds lower courts in later cases with the same material facts.", 3: "It is the ratio that binds; the remark is only persuasive." },
       why: "The appeal court is higher, and the facts match, so its ratio decidendi binds the trial court. The remark on different facts is obiter dicta and only persuasive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-07", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       cols: ["Ratio decidendi", "Obiter dicta", "Overruling", "Reversing"],
       answer: [2, 0, 3, 1],
       why: "The ratio is the binding legal reason; obiter dicta are other remarks. Overruling sets aside a precedent in a later case; reversing changes the outcome of the same case on appeal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-08", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -894,7 +894,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Statute overrides case law in common law systems. In civil law, earlier decisions guide but generally do not bind. Civil law grew from Roman law, and its judges interpret the code as they apply it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-09", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -903,7 +903,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: rigidity is a recognised drawback of precedent.", 1: "Statement 1 is also correct: certainty is the main advantage of precedent.", 3: "Both statements are correct." },
       why: "Precedent lets people predict how courts will decide, but it also ties lower courts to decisions they may disagree with until a higher court overrules them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-10", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -917,7 +917,7 @@
       answer: 3,
       wrong: { 0: "This describes a civil law approach, not stare decisis.", 1: "Courts interpret the law; that is the judiciary's role.", 2: "Scholars' views carry weight mainly in civil law systems and do not bind." },
       why: "Stare decisis ('to stand by things decided') is the doctrine of binding precedent: lower courts follow the ratio of higher courts in cases with the same material facts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-11", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -926,7 +926,7 @@
       answer: 1,
       wrong: { 0: "In an adversarial system, the parties present the facts and the judge acts as referee.", 2: "'Appellate' describes a court that hears appeals, not a way of finding facts." },
       why: "Civil law systems tend to be inquisitorial: the judge questions witnesses and directs the investigation. Common law systems tend to be adversarial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-12", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
       answer: [1, 4],
       wrong: { 0: "Earlier decisions guide civil law judges but generally do not bind them.", 2: "Countries once ruled from England mostly have common law systems.", 3: "Making law through decided cases is a feature of common law." },
       why: "Civil law systems are built on codes of general principles, and scholarly commentary on the codes is an important guide to their meaning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-13", o: "a1d", type: "mc", marks: 2, diff: 3,
@@ -955,7 +955,7 @@
       answer: 3,
       wrong: { 0: "Distinguishing is the main way to avoid a precedent.", 1: "Decisions of lower courts do not bind higher courts.", 2: "A higher court can overrule a precedent." },
       why: "A binding ratio does not lose force with age. It can be avoided by distinguishing, because it came from a lower court, or by being overruled by a higher court.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a1d-14", o: "a1d", type: "mc", marks: 1, diff: 1,
@@ -964,7 +964,7 @@
       answer: 1,
       wrong: { 0: "Magna Carta was an English charter of 1215 limiting the king's power, not a civil code.", 2: "Justinian's compilation was Roman law of the sixth century, an ancestor of the codes." },
       why: "The Napoleonic Code of 1804 codified French private law and influenced codes across Europe and Latin America.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: 0,
       wrong: { 1: "This reverses the two systems: codes lead in X, binding cases in Y.", 2: "Judges in both systems are bound by the law: codes in one, precedent and statute in the other.", 3: "Common law countries also have legislation, which prevails over case law." },
       why: "In a civil law system the code is the starting point; in a common law system, binding precedents and statute together make up the law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1e: Sharia law
@@ -989,7 +989,7 @@
       answer: 2,
       wrong: { 0: "Ijma is the consensus of scholars, a secondary source.", 1: "Qiyas is reasoning by analogy, a secondary source." },
       why: "The Sunnah, known through reports called hadith, is the second primary source of Sharia after the Qur'an.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-02", o: "a1e", type: "mc", marks: 1, diff: 1,
@@ -998,7 +998,7 @@
       answer: 1,
       wrong: { 0: "The Qur'an is the first primary source.", 2: "The Sunnah is the second primary source." },
       why: "The primary sources are the Qur'an and the Sunnah. Ijma (consensus) and qiyas (analogy) are secondary sources that work from them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-03", o: "a1e", type: "mc", marks: 1, diff: 1,
@@ -1007,7 +1007,7 @@
       answer: 0,
       wrong: { 1: "Ijma is indeed scholarly consensus, a secondary source of Sharia." },
       why: "Ijma is the agreement of qualified jurists on a legal question; it ranks after the Qur'an and Sunnah.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-04", o: "a1e", type: "mr", marks: 1, diff: 1,
@@ -1016,7 +1016,7 @@
       answer: [0, 1],
       wrong: { 2: "Ijma, the consensus of scholars, is a secondary source." },
       why: "The Qur'an and the Sunnah are the primary sources; ijma and qiyas are derived from them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 1, diff: 2,
@@ -1025,7 +1025,7 @@
       answer: 1,
       wrong: { 0: "A fatwa is a scholar's opinion on a point of Sharia, not the method of analogy.", 2: "Ijma is scholarly consensus, not analogy." },
       why: "Qiyas is reasoning by analogy: where a new case shares the cause of an existing rule, the same rule applies to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-06", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1034,7 +1034,7 @@
       answer: 3,
       wrong: { 0: "Ijma is consensus; here the scholars reason from the cause of an existing rule.", 1: "Riba is interest, which Sharia forbids; it is not a source of law.", 2: "The scholars are reasoning from the Qur'an's rule, not citing the Prophet's practice." },
       why: "Applying the ban on wine to another substance with the same effect is qiyas, reasoning by analogy from the cause of an existing rule.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-07", o: "a1e", type: "match", marks: 2, diff: 1,
@@ -1048,7 +1048,7 @@
       cols: ["Qur'an", "Sunnah", "Ijma", "Qiyas"],
       answer: [0, 2, 3, 1],
       why: "The Qur'an and Sunnah are the primary sources; ijma (consensus) and qiyas (analogy) are the secondary sources built on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-08", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -1062,7 +1062,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Sharia guides all of life, including trade. States and schools differ in how far and how they apply it. Hanafi and Maliki are two of the four Sunni schools. The Qur'an is the highest source; qiyas is secondary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-09", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1071,7 +1071,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: countries that apply Sharia also have written laws and codes.", 3: "Statement 1 is correct: many states combine Sharia in personal matters with other systems." },
       why: "Many states apply Sharia to personal status, such as marriage and inheritance, alongside codes or common law in other areas.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-10", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1085,7 +1085,7 @@
       answer: 1,
       wrong: { 0: "That is the Qur'an.", 2: "That is the ban on riba.", 3: "Fiqh is a body of jurisprudence, not a court." },
       why: "Fiqh is Islamic jurisprudence: the detailed rules scholars derive from the sources of Sharia, which is why schools of law can differ on detail.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-11", o: "a1e", type: "mc", marks: 1, diff: 1,
@@ -1094,7 +1094,7 @@
       answer: 2,
       wrong: { 0: "A sale at a disclosed mark-up is a permitted way to finance a purchase.", 1: "Sharing profit and loss is the basis of permitted Islamic partnerships." },
       why: "Sharia forbids riba, interest charged on a loan. Islamic finance uses sales and profit-sharing instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-12", o: "a1e", type: "mr", marks: 2, diff: 2,
@@ -1109,7 +1109,7 @@
       answer: [0, 1],
       wrong: { 2: "A clear, agreed price removes uncertainty, which Sharia favours.", 3: "Selling goods one owns is the normal, permitted position.", 4: "Clear delivery terms reduce uncertainty." },
       why: "Sharia forbids riba (interest) and gharar (excessive uncertainty), so contracts should state clearly what is sold, the price and the terms, with no interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-13", o: "a1e", type: "mc", marks: 2, diff: 3,
@@ -1118,7 +1118,7 @@
       answer: 0,
       wrong: { 1: "Recommended acts are one of the five categories.", 2: "Forbidden (haram) acts are one of the five categories.", 3: "Disliked acts are one of the five categories." },
       why: "Sharia sorts acts as obligatory, recommended, permitted, disliked or forbidden. Custom may be taken into account by jurists, but it is not one of these categories.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-14", o: "a1e", type: "mc", marks: 1, diff: 2,
@@ -1127,7 +1127,7 @@
       answer: 0,
       wrong: { 1: "Riba is interest, which Sharia forbids.", 2: "A hadith is a report of the Prophet's words or deeds." },
       why: "Ijtihad is the effort of a qualified jurist to reach a ruling by reasoning within the framework of the sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-15", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -1136,7 +1136,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Shafi'i and Hanbali are two of the four Sunni schools, and Ja'fari is the main Shia school. A mudaraba is an Islamic finance contract in which one party provides capital and the other manages it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1156,7 +1156,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "The prosecution must prove guilt beyond reasonable doubt. Ines's civil claim needs only the balance of probabilities. A fine is paid to the state. As the person bringing the civil claim, Ines is the claimant.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-2", type: "mr", marks: 2, diff: 3,
@@ -1171,7 +1171,7 @@
           answer: [0, 2],
           wrong: { 1: "That remark was not needed for the decision, so it is obiter dicta and only persuasive.", 3: "A precedent binds later cases on the same point whoever the parties are.", 4: "A precedent does not expire with age." },
           why: "A higher court's ratio binds lower courts in cases with the same material facts, unless the case can be distinguished. Remarks made in passing are obiter and persuade only.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 1, diff: 1,
@@ -1180,7 +1180,7 @@
           answer: 0,
           wrong: { 1: "Prison is a criminal punishment, not a civil remedy.", 2: "A fine is a criminal sanction paid to the state." },
           why: "Ines wants compensation for her lost earnings and repair costs, which a civil court gives as damages.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-4", type: "mc", marks: 1, diff: 1,
@@ -1189,10 +1189,10 @@
           answer: 1,
           wrong: { 0: "The prosecution of Rufus is the criminal case; Ines's claim for compensation is separate.", 2: "Constitutional law concerns the powers of the state, not a private claim for loss." },
           why: "A claim by a person who has suffered loss against the one who caused it is a civil matter, here the tort of negligence.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

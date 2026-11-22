@@ -453,7 +453,7 @@
       answer: 1,
       wrong: { 0: "Inside information may be spoken or written; its form does not matter.", 2: "Board approval has nothing to do with it; the test is whether the information is public." },
       why: "One element of inside information is that it has not been made public. Once properly announced, the information is available to all investors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-02", o: "h1a", type: "mc", marks: 1, diff: 2,
@@ -462,7 +462,7 @@
       answer: 0,
       wrong: { 1: "The encouraging offence is complete when the encouragement is given; no dealing needs to follow." },
       why: "Encouraging another to deal is a separate offence from dealing. It is committed by the encouragement itself, whether or not any dealing takes place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-03", o: "h1a", type: "mr", marks: 1, diff: 1,
@@ -471,7 +471,7 @@
       answer: [0, 1],
       wrong: { 2: "A duty to report suspicions belongs to the money laundering rules; the insider dealing offences are dealing, encouraging and disclosing." },
       why: "The three insider dealing offences are dealing, encouraging another person to deal, and disclosing inside information other than in the proper performance of a job, office or profession.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-04", o: "h1a", type: "mc", marks: 1, diff: 1,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "Insiders are classed as primary or secondary; there is no category of corporate insider.", 2: "Primary insiders get the information through their own link with the issuer, as director, employee, shareholder or adviser." },
       why: "A secondary insider is a person whose direct or indirect source of inside information is a primary insider, such as a director.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-05", o: "h1a", type: "match", marks: 1, diff: 2,
@@ -493,7 +493,7 @@
       cols: ["Primary insider", "Secondary insider", "Not an insider"],
       answer: [1, 0, 2],
       why: "A director has inside information through office: a primary insider. A person knowingly tipped off by a primary insider is a secondary insider. Published information is not inside information, so the investor is not an insider.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-06", o: "h1a", type: "mc", marks: 1, diff: 2,
@@ -502,7 +502,7 @@
       answer: 1,
       wrong: { 0: "A vague rumour is not specific or precise, and Emrys does not know that it came from an inside source." },
       why: "An insider must have inside information, specific or precise and unpublished, knowing that it is inside information from an inside source. A vague rumour from an unknown stranger meets neither test.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h1a-07", o: "h1a", type: "mc", marks: 1, diff: 2,
@@ -511,7 +511,7 @@
       answer: 2,
       wrong: { 0: "There is no minimum profit; the size of the gain is no defence.", 1: "Returning the profit afterwards does not undo an offence already committed." },
       why: "An insider has a defence if they would have done what they did even without the information, for example selling to meet a debt fixed before they learned the news.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-08", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -525,7 +525,7 @@
       answer: 3,
       wrong: { 0: "Access through a profession, such as auditing, makes a person a primary insider.", 1: "Selling to avoid a loss is dealing just as buying to make a profit is.", 2: "He dealt himself; he did not encourage anyone else." },
       why: "Henrik gained unpublished, price-sensitive information through his profession, so he is an insider. Selling the shares before the announcement is the offence of dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-09", o: "h1a", type: "match", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Inside information relates to particular securities or issuers, is specific or precise, has not been made public and is likely to move the price significantly. Its form does not matter, and announced information is no longer inside information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-10", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 1,
       wrong: { 0: "Disclosure in the proper performance of a job is not an offence; statement 1 is wrong.", 2: "Statement 1 is wrong: proper disclosure at work is allowed.", 3: "Statement 2 is right: telling a friend is not part of anyone's job." },
       why: "The disclosing offence covers passing on inside information other than in the proper performance of employment, office or profession. Work-related disclosure is allowed; social disclosure is not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-11", o: "h1a", type: "mr", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: [0, 3],
       wrong: { 1: "Information reported widely in the press has been made public.", 2: "Inside information relates to particular securities or issuers, not the economy in general.", 4: "Inside information must be specific or precise; a vague rumour is not." },
       why: "Inside information is specific or precise, relates to particular securities or issuers, is not public and would be likely to have a significant effect on price if it were made public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-12", o: "h1a", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 1,
       wrong: { 0: "Mairi has not bought or sold any securities herself.", 2: "Tipping off is an offence linked to money laundering investigations.", 3: "The encouraging offence does not need any dealing to follow." },
       why: "Urging another person to deal, knowing they have inside information, is the offence of encouraging. It is complete when the encouragement is given, whether or not the brother buys.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-13", o: "h1a", type: "mc", marks: 2, diff: 3,
@@ -586,7 +586,7 @@
       answer: 3,
       wrong: { 0: "This is a recognised defence: belief on reasonable grounds that the information was public.", 1: "This is a recognised defence: no expectation of profit because of the information.", 2: "This is a recognised defence: they would have acted the same way anyway." },
       why: "The general defences are: no expected profit because of the information, a reasonable belief that it had been widely disclosed, or that they would have acted the same way without it. What is done with the profit is irrelevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-14", o: "h1a", type: "mr", marks: 2, diff: 2,
@@ -600,7 +600,7 @@
       answer: [0, 2],
       wrong: { 1: "The annual report is published, so it is not inside information.", 3: "A person tipped off by a primary insider is a secondary insider." },
       why: "Primary insiders have the information through being a director, employee or shareholder of the issuer, or through access from their job, office or profession, as a professional adviser does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-15", o: "h1a", type: "match", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       cols: ["Dealing", "Encouraging another to deal", "Disclosing"],
       answer: [1, 2, 0],
       why: "Urging someone to buy is encouraging; passing on the news outside the proper course of a job is disclosing; selling the shares oneself is dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-01", o: "h1b", type: "mc", marks: 1, diff: 1,
@@ -622,7 +622,7 @@
       answer: 2,
       wrong: { 0: "Insider dealing uses inside information; these orders are about creating a false impression.", 1: "Nothing is disclosed; the orders themselves mislead." },
       why: "Orders that give a false or misleading signal about supply, demand or price are market manipulation, one of the forms of market abuse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-02", o: "h1b", type: "mc", marks: 1, diff: 1,
@@ -631,7 +631,7 @@
       answer: 0,
       wrong: { 1: "Market abuse can be committed by any person, companies included." },
       why: "The market abuse regime applies to any person, so companies can be liable as well as individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-03", o: "h1b", type: "mc", marks: 1, diff: 2,
@@ -640,7 +640,7 @@
       answer: 1,
       wrong: { 0: "Market abuse is judged by the effect of the behaviour; dishonest intent need not be proved." },
       why: "The market abuse regime looks at the effect of behaviour on the market. It is civil, so the regulator need not prove intent or meet the criminal standard of proof.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-04", o: "h1b", type: "mr", marks: 1, diff: 1,
@@ -649,7 +649,7 @@
       answer: [0, 2],
       wrong: { 1: "Wrongful trading is a director's civil liability in an insolvency, not market abuse." },
       why: "Market abuse covers insider dealing, unlawful disclosure of inside information and market manipulation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-05", o: "h1b", type: "mc", marks: 1, diff: 1,
@@ -658,7 +658,7 @@
       answer: 1,
       wrong: { 0: "The rules are imposed by law and enforced by a regulator, not agreed by contract.", 2: "Compliance is compulsory and backed by penalties." },
       why: "Market abuse is controlled mainly by civil and regulatory measures, such as fines and public censure, decided on the civil standard of proof.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-06", o: "h1b", type: "match", marks: 1, diff: 2,
@@ -671,7 +671,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "Spreading false information and trading with no real change of ownership to fake activity both mislead the market. Investing on published information is ordinary trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-07", o: "h1b", type: "mc", marks: 1, diff: 1,
@@ -680,7 +680,7 @@
       answer: 0,
       wrong: { 1: "Shareholders have no power to penalise market abuse.", 2: "An auditor reports on financial statements; it does not enforce market rules." },
       why: "Market abuse is enforced by the market regulator, which can impose fines, publish censure, seek injunctions and order restitution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-08", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: 3,
       wrong: { 0: "She has not given a false signal or set an artificial price.", 1: "Disclosure is abuse in itself; no trading needs to follow.", 2: "The partner did not deal, so there is no dealing by the partner." },
       why: "Passing on inside information other than in the normal course of work is unlawful disclosure, a form of market abuse, whether or not anyone trades on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-09", o: "h1b", type: "match", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Market abuse is mainly civil: it is decided on the balance of probabilities and punished by fines, censure, injunctions and restitution. It covers manipulation and unlawful disclosure as well as insider dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-10", o: "h1b", type: "mr", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: [0, 2],
       wrong: { 1: "Imprisonment needs a criminal conviction in court; it is not a civil sanction.", 3: "Removing a company from the register is not a market abuse sanction.", 4: "Market contracts are not cancelled wholesale; restitution is ordered instead." },
       why: "Under the civil regime the regulator can impose fines, publish a statement of censure, seek injunctions and order restitution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-11", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: issuers keep insider lists.", 1: "Statement 1 is also right: prompt announcement removes the advantage insiders would have.", 3: "Both statements describe duties placed on issuers." },
       why: "Prompt announcement shrinks the time in which inside information can be misused, and insider lists show who knew what, which helps detect and deter abuse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-12", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       answer: 3,
       wrong: { 0: "Genuine trades are still manipulation if they secure a price at an artificial level.", 1: "No inside information is used, so this is not insider dealing.", 2: "Nothing is disclosed to anyone." },
       why: "Trading to fix a price at an artificial level is market manipulation. The market abuse regime reaches companies, so the regulator can penalise Corriemuir.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-13", o: "h1b", type: "mc", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
       answer: 2,
       wrong: { 0: "A misleading release spreads false information that moves the price.", 1: "Orders never meant to be carried out give a false signal of demand.", 3: "False reports are dissemination of misleading information." },
       why: "Market manipulation gives false or misleading signals, fixes an artificial price or spreads false information. Trading at a price formed by real supply and demand is none of these.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-14", o: "h1b", type: "mc", marks: 2, diff: 3,
@@ -769,7 +769,7 @@
       answer: 2,
       wrong: { 0: "Market abuse can be committed by any person, companies included.", 1: "That is the criminal standard; market abuse is civil.", 3: "Any person can commit market abuse." },
       why: "Market abuse is a civil regime judged on the effect of behaviour on the market, on the balance of probabilities, and it applies to any person, including companies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1b-15", o: "h1b", type: "mr", marks: 2, diff: 2,
@@ -783,7 +783,7 @@
       answer: [0, 2],
       wrong: { 1: "No regime requires approval of every trade; markets could not work that way.", 3: "Directors may own shares; they must not misuse inside information." },
       why: "Reporting of suspicious orders and trades and insider lists help regulators detect abuse and show who knew what.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-01", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -792,7 +792,7 @@
       answer: 0,
       wrong: { 1: "Layering comes next: it moves funds already in the system to hide their source.", 2: "Integration is the last stage, when funds return looking clean." },
       why: "Placement is the first stage: the proceeds of crime enter the financial system, for example as many small cash deposits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-02", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -801,7 +801,7 @@
       answer: 1,
       wrong: { 0: "The proceeds of any crime, including fraud, theft and tax evasion, can be laundered." },
       why: "Money laundering covers the proceeds of any criminal conduct, not only drug dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-03", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -810,7 +810,7 @@
       answer: 0,
       wrong: { 1: "Integration is when the funds come back into the legitimate economy.", 2: "Placement is putting the cash into the system in the first place." },
       why: "Layering moves funds through many transactions, accounts, companies and countries so that the trail back to the crime becomes hard to follow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-04", o: "h1c", type: "mr", marks: 1, diff: 2,
@@ -819,7 +819,7 @@
       answer: [0, 2],
       wrong: { 1: "Refusing a payment is not an offence; it may be a sensible response to a suspicion." },
       why: "Acquiring, using or possessing criminal property is a laundering offence, and telling a suspect about a report in a way likely to prejudice an investigation is tipping off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-05", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -828,7 +828,7 @@
       answer: 2,
       wrong: { 0: "Failure to report is not making a report at all; here a report has been made.", 1: "Market abuse concerns behaviour in financial markets." },
       why: "Tipping off is disclosing that a report has been made or an investigation is under way, in a way likely to prejudice it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-06", o: "h1c", type: "match", marks: 1, diff: 1,
@@ -841,7 +841,7 @@
       cols: ["Placement", "Layering", "Integration"],
       answer: [2, 0, 1],
       why: "Cash first entering banks is placement; moving it around to hide its source is layering; buying assets with clean-looking funds is integration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-07", o: "h1c", type: "mc", marks: 1, diff: 2,
@@ -850,7 +850,7 @@
       answer: 1,
       wrong: { 0: "Telling the client could prejudice an investigation and be the offence of tipping off." },
       why: "Disclosing that a report has been made, in a way likely to prejudice an investigation, is tipping off. The accountant must not alert the client.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-08", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: 3,
       wrong: { 0: "Certainty is not needed: suspicion, or reasonable grounds to suspect, is enough.", 1: "She has told no one, so she has not tipped anyone off.", 2: "Questioning the client is not required and could alert them." },
       why: "In a regulated business such as accountancy, a person who knows or suspects, or has reasonable grounds to suspect, laundering must report it. Doing nothing may be the offence of failing to report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-09", o: "h1c", type: "match", marks: 2, diff: 2,
@@ -878,7 +878,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "There is no minimum amount, and the proceeds of any crime, tax evasion included, can be laundered. The stages are placement, layering and integration; cash first enters a bank at placement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-10", o: "h1c", type: "mc", marks: 2, diff: 3,
@@ -887,7 +887,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: suspicion that property is criminal is enough.", 2: "Statement 2 is wrong: certainty is not needed.", 3: "Statement 1 is right: helping another through an arrangement is an offence." },
       why: "The laundering offences include concealing or transferring criminal property, entering into arrangements that help another, and acquiring, using or possessing it. Each needs knowledge or suspicion, not certainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-11", o: "h1c", type: "mr", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
       answer: [0, 2],
       wrong: { 1: "The offence is about failing to report the knowledge or suspicion, whatever happens to the funds.", 3: "There is no minimum sum.", 4: "Every person working in the regulated business who has the suspicion must report it." },
       why: "Those working in regulated businesses must report known or suspected laundering, and the duty can arise where there are reasonable grounds to suspect it, whatever the amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-12", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 0,
       wrong: { 1: "Laundering the proceeds of another person's crime is itself an offence.", 2: "Suspicion is enough; certainty is not needed.", 3: "He has not told anyone about a report or investigation." },
       why: "Transferring property one suspects is criminal property is a laundering offence. Barnaby also entered into an arrangement that helped his brother keep it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-13", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -930,7 +930,7 @@
       answer: 3,
       wrong: { 0: "Profits from selling stolen goods are a benefit from crime.", 1: "Money obtained by fraud is the proceeds of crime.", 2: "A bribe is a benefit from the crime of bribery." },
       why: "Criminal property is a benefit from criminal conduct. Wages from lawful work come from no crime, so they are not criminal property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-14", o: "h1c", type: "mc", marks: 2, diff: 3,
@@ -944,7 +944,7 @@
       answer: 2,
       wrong: { 0: "Reporting long after the event does not protect someone who dealt with the property knowingly.", 1: "The client's agreement is not needed, and asking for it could be tipping off.", 3: "No court order is needed to make a report." },
       why: "An authorised disclosure made before dealing with suspected criminal property, and consent to proceed where required, gives a defence to the main laundering offences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-15", o: "h1c", type: "mr", marks: 2, diff: 1,
@@ -958,7 +958,7 @@
       answer: [0, 3],
       wrong: { 1: "Reporting is what the law requires; it is a defence, not an offence.", 2: "Refusing to handle criminal property commits no offence." },
       why: "It is an offence to conceal, disguise, convert, transfer or remove criminal property, knowing or suspecting what it is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-01", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -967,7 +967,7 @@
       answer: 1,
       wrong: { 0: "A rules-based approach applies the same fixed rules whatever the risk.", 2: "Zero tolerance describes an attitude to wrongdoing, not how controls are scaled." },
       why: "The risk-based approach puts more effort where the risk of laundering is higher and less where it is lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-02", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -976,7 +976,7 @@
       answer: 0,
       wrong: { 1: "Senior management is responsible for compliance and approves the policies." },
       why: "Senior management approval shows commitment at the top and makes a named senior person responsible for the firm's compliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-03", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -985,7 +985,7 @@
       answer: 1,
       wrong: { 0: "Risks change with new customers, products and countries, so the assessment must be kept up to date." },
       why: "A risk assessment is reviewed and updated whenever the business or the risks it faces change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-04", o: "h1d", type: "mr", marks: 1, diff: 1,
@@ -994,7 +994,7 @@
       answer: [0, 2],
       wrong: { 1: "What competitors charge says nothing about the firm's exposure to laundering." },
       why: "A risk assessment considers customers, countries, products and services, transactions and delivery channels.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-05", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -1003,7 +1003,7 @@
       answer: 0,
       wrong: { 1: "The external auditor is not the channel for staff suspicion reports.", 2: "Telling a client could be tipping off." },
       why: "Internal reports go to the nominated officer (MLRO), who decides whether to report to the financial intelligence unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-06", o: "h1d", type: "match", marks: 1, diff: 1,
@@ -1016,7 +1016,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "Training helps staff spot and report laundering and screening keeps unsuitable people out of sensitive roles. Skipping checks on favoured customers weakens the controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-07", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -1025,7 +1025,7 @@
       answer: 2,
       wrong: { 0: "Customers are checked by the firm; they are not responsible for its controls.", 1: "Junior staff must report suspicions, but responsibility for compliance lies higher up." },
       why: "A member of senior management or the board is responsible for compliance, and senior management approves the policies and controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-08", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -1039,7 +1039,7 @@
       answer: 3,
       wrong: { 0: "A risk-based approach does not treat every customer alike; it scales checks to risk.", 1: "The firm must assess the risk itself.", 2: "Higher risk calls for more checks, not fewer." },
       why: "Customers never met in person, and those in higher-risk countries, raise the risk, so the risk-based approach calls for stronger checks on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-09", o: "h1d", type: "match", marks: 2, diff: 2,
@@ -1053,7 +1053,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Every firm in the regulated sector needs controls, scaled to its size and risks. Senior management is responsible, and the risk assessment is recorded in writing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-10", o: "h1d", type: "mr", marks: 2, diff: 2,
@@ -1068,7 +1068,7 @@
       answer: [0, 3],
       wrong: { 1: "Approving financial statements is the directors' job, not the MLRO's.", 2: "Telling clients could be tipping off.", 4: "Pay is not part of the MLRO's role." },
       why: "The MLRO receives internal suspicion reports, considers them and decides whether to pass them to the national financial intelligence unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-11", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: all relevant staff need training to spot and report suspicions.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right: screening is a standard control." },
       why: "Screening keeps unsuitable people out of sensitive roles. Training is still needed for all relevant staff, because the nominated officer depends on them to spot and report suspicions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-12", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -1091,7 +1091,7 @@
       answer: 3,
       wrong: { 0: "Fee income never overrides the duty to report a suspicion.", 1: "Warning the client could be tipping off.", 2: "A report is based on suspicion; no conviction is needed." },
       why: "The firm's controls require suspicions to go to the nominated officer, who decides whether to report outside. A manager's wish to keep a client cannot stop that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-13", o: "h1d", type: "mc", marks: 2, diff: 1,
@@ -1105,7 +1105,7 @@
       answer: 1,
       wrong: { 0: "A written risk assessment is the starting point of the framework.", 2: "Training helps staff spot and report suspicions.", 3: "Independent review tests the controls." },
       why: "A sound framework is risk-based: checks are scaled to the risk, not applied identically to every customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-14", o: "h1d", type: "mc", marks: 2, diff: 2,
@@ -1119,7 +1119,7 @@
       answer: 2,
       wrong: { 0: "Low risk is no reason to refuse a customer.", 1: "Records must still be kept for every customer.", 3: "Reports are made where laundering is suspected, not where risk is low." },
       why: "The risk-based approach allows lighter, simplified checks where a customer is shown to be low risk, while records are still kept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1d-15", o: "h1d", type: "mr", marks: 2, diff: 2,
@@ -1133,7 +1133,7 @@
       answer: [0, 3],
       wrong: { 1: "A listed company in a low-risk country is usually seen as lower risk.", 2: "Paying from its own account is normal and leaves a clear trail." },
       why: "Dealing with customers the firm never meets and those in countries with weak controls are recognised higher-risk factors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-01", o: "h1e", type: "mc", marks: 1, diff: 1,
@@ -1142,7 +1142,7 @@
       answer: 1,
       wrong: { 0: "A customer declares who it is; the firm then has to check it.", 2: "Customer information is kept confidential, not published." },
       why: "CDD has two steps for identity: identifying the customer, then verifying that identity from reliable, independent sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-02", o: "h1e", type: "mc", marks: 1, diff: 1,
@@ -1151,7 +1151,7 @@
       answer: 1,
       wrong: { 0: "CDD is also needed for large occasional transactions, on suspicion of laundering and on doubts about information held, and the relationship is monitored throughout." },
       why: "CDD continues through ongoing monitoring, and it is repeated whenever laundering is suspected or the firm doubts identity information it already holds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-03", o: "h1e", type: "mc", marks: 1, diff: 1,
@@ -1160,7 +1160,7 @@
       answer: 0,
       wrong: { 1: "One year falls short of the international standard.", 2: "Three months is far too short for the authorities to follow a trail." },
       why: "The international standard is that CDD and transaction records are kept for at least five years after the relationship ends or the occasional transaction is completed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-04", o: "h1e", type: "mr", marks: 1, diff: 1,
@@ -1169,7 +1169,7 @@
       answer: [0, 2],
       wrong: { 1: "Fees are a commercial matter, not part of CDD." },
       why: "CDD covers identifying and verifying the customer, identifying the beneficial owner, understanding the purpose and nature of the relationship, and ongoing monitoring.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-05", o: "h1e", type: "mc", marks: 1, diff: 2,
@@ -1178,7 +1178,7 @@
       answer: 0,
       wrong: { 1: "Reliance does not pass on responsibility; the firm that relies is still liable." },
       why: "A firm may rely on another regulated firm's CDD, but it keeps responsibility for meeting the rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-06", o: "h1e", type: "match", marks: 1, diff: 2,
@@ -1191,7 +1191,7 @@
       cols: ["Enhanced due diligence", "Standard due diligence"],
       answer: [0, 1, 0],
       why: "Politically exposed persons and complex, unusually large transactions with no clear purpose call for enhanced due diligence. An ordinary customer receives standard checks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-07", o: "h1e", type: "mc", marks: 1, diff: 2,
@@ -1200,7 +1200,7 @@
       answer: 2,
       wrong: { 0: "The firm must not start the relationship until CDD is done.", 1: "A promise is not reliable, independent evidence." },
       why: "A firm that cannot complete CDD must not start the relationship or carry out the transaction, and must consider whether a suspicion report is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-08", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -1214,7 +1214,7 @@
       answer: 1,
       wrong: { 0: "Overseas ownership alone is not a suspicion of laundering that must be reported.", 2: "A credit rating is a commercial check, not part of CDD.", 3: "Kilbride has checked the registration already." },
       why: "CDD requires the firm to identify the beneficial owner, the individual who ultimately owns or controls the customer, and to take reasonable steps to verify that identity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-09", o: "h1e", type: "match", marks: 2, diff: 2,
@@ -1228,7 +1228,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Monitoring checks transactions against what the firm knows. Simplified checks are allowed only where low risk is shown, not on trust. Politically exposed persons need enhanced checks, and records are kept for at least five years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-10", o: "h1e", type: "mc", marks: 2, diff: 3,
@@ -1237,7 +1237,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: a suspicion of laundering triggers CDD, even for an existing customer.", 1: "Statement 2 is wrong: the firm that relies stays responsible.", 2: "Both statements are wrong." },
       why: "CDD must be applied whenever laundering is suspected, and a firm that relies on another firm's checks keeps responsibility for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-11", o: "h1e", type: "mr", marks: 2, diff: 2,
@@ -1252,7 +1252,7 @@
       answer: [0, 3],
       wrong: { 1: "CDD is a legal duty of the firm, not a service the customer requests.", 2: "The method of payment is not the trigger.", 4: "CDD is triggered by events and risk, not a fixed date." },
       why: "CDD is carried out when a business relationship starts, for large occasional transactions, whenever laundering is suspected and when the firm doubts information it holds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-12", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -1266,7 +1266,7 @@
       answer: 3,
       wrong: { 0: "Family members of a politically exposed person receive the same enhanced checks as the person.", 1: "Her status raises the risk above standard.", 2: "Property purchases are not exempt; they are a common way to integrate laundered funds." },
       why: "The minister is a politically exposed person (PEP). His wife is not a PEP herself, but a PEP's family members and close associates call for enhanced due diligence too, such as checking the source of funds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-13", o: "h1e", type: "mc", marks: 2, diff: 1,
@@ -1280,7 +1280,7 @@
       answer: 1,
       wrong: { 0: "MLRO reports keep senior management informed of compliance.", 2: "Training communicates the policies to staff.", 3: "Independent review monitors whether controls are followed." },
       why: "Policies only work if staff know them, so they are communicated through training and guidance. Compliance is monitored by MLRO reports and independent review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-14", o: "h1e", type: "mc", marks: 2, diff: 2,
@@ -1294,7 +1294,7 @@
       answer: 1,
       wrong: { 0: "No court order is needed; the firms arrange access between themselves.", 2: "Five years is how long records are kept, not when they may be seen.", 3: "The relying firm must be able to get the evidence." },
       why: "The relying firm must obtain the CDD information at once and be able to get copies of the underlying evidence without delay when it asks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-15", o: "h1e", type: "mr", marks: 2, diff: 2,
@@ -1308,7 +1308,7 @@
       answer: [0, 2],
       wrong: { 1: "Records are kept for at least five years after the relationship ends.", 3: "The firm keeps the records so the authorities can follow any trail." },
       why: "CDD evidence and transaction records are kept for at least five years after the relationship ends, so two years on both must still be held.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-01", o: "h1f", type: "mc", marks: 1, diff: 1,
@@ -1317,7 +1317,7 @@
       answer: 1,
       wrong: { 0: "Taking a bribe is requesting or accepting an advantage, not offering one.", 2: "Tipping off concerns money laundering investigations." },
       why: "Offering, promising or giving an advantage intending to bring about or reward improper performance is the offence of bribing another person.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-02", o: "h1f", type: "mc", marks: 1, diff: 1,
@@ -1326,7 +1326,7 @@
       answer: 1,
       wrong: { 0: "Bribery covers private business as well as public functions." },
       why: "Bribery covers public functions and private business activity alike, such as a payment to another company's buyer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-03", o: "h1f", type: "mc", marks: 1, diff: 2,
@@ -1335,7 +1335,7 @@
       answer: 0,
       wrong: { 1: "The corporate offence needs no knowledge; the only defence is adequate procedures." },
       why: "A commercial organisation is liable when an associated person bribes to win or keep business for it, unless it had adequate procedures to prevent bribery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-04", o: "h1f", type: "mr", marks: 1, diff: 1,
@@ -1344,7 +1344,7 @@
       answer: [0, 2],
       wrong: { 1: "A published price list, available to all, gives no advantage." },
       why: "An advantage may be financial or of any other kind: money, gifts, trips, jobs or favours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-05", o: "h1f", type: "mc", marks: 1, diff: 1,
@@ -1353,7 +1353,7 @@
       answer: 0,
       wrong: { 1: "Informal procedures fall short; the test is whether they are adequate.", 2: "Optional procedures that staff may ignore do not prevent bribery." },
       why: "The only defence to the corporate offence is that the organisation had adequate procedures designed to prevent associated persons from bribing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-06", o: "h1f", type: "match", marks: 1, diff: 1,
@@ -1366,7 +1366,7 @@
       cols: ["Giving a bribe", "Taking a bribe"],
       answer: [0, 1, 1],
       why: "Offering an advantage is giving a bribe. Requesting or accepting an advantage for performing a function improperly is taking a bribe.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-07", o: "h1f", type: "mc", marks: 1, diff: 2,
@@ -1375,7 +1375,7 @@
       answer: 1,
       wrong: { 0: "Reasonable, proportionate hospitality is normal business.", 2: "A small gift sent to all customers is not aimed at any decision." },
       why: "A lavish benefit given to a decision-maker just before a decision is likely to be meant to influence it improperly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-08", o: "h1f", type: "mc", marks: 2, diff: 2,
@@ -1389,7 +1389,7 @@
       answer: 2,
       wrong: { 0: "The corporate offence needs no knowledge by the board.", 1: "The offence covers bribes paid by associated persons such as agents.", 3: "Bribing a foreign public official is an offence in its own right." },
       why: "Paying an official to win business is bribery of a foreign public official. Leopold is an associated person, so Sutherfield is liable for failing to prevent it unless it had adequate procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-09", o: "h1f", type: "match", marks: 2, diff: 2,
@@ -1403,7 +1403,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Bribery reaches private business and any advantage, not only money. Proportionate hospitality is normal business. The corporate offence needs no board approval or knowledge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-10", o: "h1f", type: "mc", marks: 2, diff: 2,
@@ -1412,7 +1412,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: promising is enough.", 1: "Statement 1 is also right: requesting is enough.", 3: "Both statements are right." },
       why: "The offences cover offering, promising and giving, and requesting, agreeing to receive and accepting. Nothing has to change hands.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-11", o: "h1f", type: "mr", marks: 2, diff: 2,
@@ -1427,7 +1427,7 @@
       answer: [1, 3],
       wrong: { 0: "Agents need clear rules from the company.", 2: "Cash payments are hard to trace and raise the risk.", 4: "Staff and agents must know the policy for it to work." },
       why: "Adequate procedures include top-level commitment, risk assessment, due diligence on those acting for the company, communication and training, and monitoring and review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-12", o: "h1f", type: "mc", marks: 2, diff: 2,
@@ -1441,7 +1441,7 @@
       answer: 0,
       wrong: { 1: "Requesting an advantage is enough; nothing needs to be paid.", 2: "The person who asks for a bribe commits an offence too.", 3: "The corporate offence concerns bribes paid by associated persons to win business for the company, not bribes they ask for." },
       why: "Requesting an advantage, intending that a function be performed improperly, is the offence of being bribed, even if the request is refused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-13", o: "h1f", type: "mc", marks: 2, diff: 2,
@@ -1455,7 +1455,7 @@
       answer: 3,
       wrong: { 0: "Employees are associated persons.", 1: "Agents perform services on the company's behalf.", 2: "A subsidiary performing services for the company is an associated person." },
       why: "An associated person is one who performs services for or on behalf of the organisation. A rival bidder acts for itself, not for the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-14", o: "h1f", type: "mc", marks: 2, diff: 3,
@@ -1469,7 +1469,7 @@
       answer: 2,
       wrong: { 0: "The test is objective; the briber's opinion does not decide it.", 1: "Recording a payment does not make it proper.", 3: "There is no minimum size; small advantages can be bribes." },
       why: "Improper performance breaks an expectation of good faith, impartiality or trust, and the expectation is what a reasonable person would have.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-15", o: "h1f", type: "mr", marks: 2, diff: 2,
@@ -1483,7 +1483,7 @@
       answer: [0, 3],
       wrong: { 1: "There is no minimum amount.", 2: "The offence is complete when the bribe is offered, promised or given, whatever the official then does." },
       why: "The offence needs an intention to influence the official in that capacity, and an intention to obtain or keep business or a business advantage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-01", o: "h1g", type: "mc", marks: 1, diff: 1,
@@ -1492,7 +1492,7 @@
       answer: 1,
       wrong: { 0: "Evasion is illegally escaping tax that is due.", 2: "Facilitation means helping someone else evade tax, a crime." },
       why: "Tax avoidance uses the law to reduce tax and is not a crime. Tax evasion, which breaks the law, is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-02", o: "h1g", type: "mc", marks: 1, diff: 1,
@@ -1501,7 +1501,7 @@
       answer: 0,
       wrong: { 1: "Illegally escaping tax that is due, by hiding income or giving false information, is a crime." },
       why: "Tax evasion is dishonestly escaping tax that is due, and it is a crime. Tax avoidance, within the law, is not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-03", o: "h1g", type: "mc", marks: 1, diff: 2,
@@ -1510,7 +1510,7 @@
       answer: 1,
       wrong: { 0: "A relevant body is an organisation, such as a company or partnership; a sole trader is an individual." },
       why: "Relevant bodies are organisations: companies and partnerships. A sole trader is an individual, who is liable for their own offence if they help another evade tax.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h1g-04", o: "h1g", type: "mr", marks: 1, diff: 1,
@@ -1519,7 +1519,7 @@
       answer: [0, 2],
       wrong: { 1: "Making a genuine claim in the liquidation is lawful." },
       why: "Officers commit offences by concealing or removing company property, or by destroying or falsifying the books, in or before a winding up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-05", o: "h1g", type: "mc", marks: 1, diff: 1,
@@ -1528,7 +1528,7 @@
       answer: 0,
       wrong: { 1: "Good accounting does not itself stop staff helping clients evade tax.", 2: "Recruitment checks are only one possible part of prevention." },
       why: "The defence is that the body had reasonable prevention procedures in place, or that it was not reasonable to expect it to have any.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-06", o: "h1g", type: "match", marks: 1, diff: 1,
@@ -1541,7 +1541,7 @@
       cols: ["Crime", "Not a crime"],
       answer: [0, 1, 0],
       why: "Hiding income is tax evasion and destroying books near a winding up is an offence by officers. Claiming a relief the law offers is lawful.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-07", o: "h1g", type: "mc", marks: 1, diff: 2,
@@ -1550,7 +1550,7 @@
       answer: 2,
       wrong: { 0: "Individuals are liable for their own offences; the failure-to-prevent offences target organisations.", 1: "The offences are aimed at businesses, not only the state." },
       why: "The failure-to-prevent offences apply to relevant bodies: incorporated bodies, such as companies, and partnerships.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-08", o: "h1g", type: "mc", marks: 2, diff: 3,
@@ -1564,7 +1564,7 @@
       answer: 3,
       wrong: { 0: "Reasonable prevention procedures are the defence the law provides.", 1: "Knowingly helping another to evade tax is itself a crime.", 2: "The client who keeps income from the tax authority commits evasion." },
       why: "The client evades tax and Wilhelmina criminally facilitates it. Thornbury commits the corporate offence only if it lacked reasonable prevention procedures, and here it had strong ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-09", o: "h1g", type: "match", marks: 2, diff: 2,
@@ -1578,7 +1578,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Avoidance is lawful. The body needs no knowledge to be liable, and so no approval by its directors either. Its defence is to show reasonable prevention procedures.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h1g-10", o: "h1g", type: "mc", marks: 2, diff: 2,
@@ -1587,7 +1587,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: falsifying records is a crime in itself.", 1: "Statement 2 is wrong: avoidance is within the law.", 2: "Both statements are wrong." },
       why: "Falsifying accounting records is an offence whether or not a winding up follows. Tax avoidance uses the law to reduce tax and is not fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-11", o: "h1g", type: "mr", marks: 2, diff: 2,
@@ -1602,7 +1602,7 @@
       answer: [1, 3],
       wrong: { 0: "No approval or knowledge by the directors is needed.", 2: "The body need not gain; the offence is failing to prevent its associate's facilitation.", 4: "There is no minimum sum." },
       why: "The offence has three stages: criminal evasion by a taxpayer, criminal facilitation by an associated person acting in that role, and the body's failure to prevent it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-12", o: "h1g", type: "mc", marks: 2, diff: 2,
@@ -1616,7 +1616,7 @@
       answer: 3,
       wrong: { 0: "The corporate offence needs no authorisation by the company.", 1: "The corporate offence needs no knowledge by the directors.", 2: "Customers who buy because of a false statement are deceived; their choice is no defence." },
       why: "Raffaella, an associated person, commits fraud by a false representation intended to benefit Dunmore. With no reasonable prevention procedures, Dunmore has no defence and may be liable for failing to prevent it.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h1g-13", o: "h1g", type: "mc", marks: 2, diff: 1,
@@ -1630,7 +1630,7 @@
       answer: 2,
       wrong: { 0: "False statements to the liquidator are an offence.", 1: "Destroying records is an offence.", 3: "Removing property in anticipation of a winding up is an offence." },
       why: "Voting at a board meeting is a director's normal role. Lying to the liquidator, destroying records and moving property before a winding up are crimes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-14", o: "h1g", type: "mc", marks: 2, diff: 3,
@@ -1638,13 +1638,13 @@
       options: [
         "only if one of its directors knew of the offence",
         "only for offences that its own directors commit",
-        "only if the body itself evaded the tax that was due",
+        "only if the body itself had evaded the tax that was due",
         "without knowing, unless it had reasonable procedures"
       ],
       answer: 3,
       wrong: { 0: "No knowledge is needed by anyone in the body other than the associate.", 1: "They cover offences by any associated person, employees and agents included.", 2: "The body is liable for failing to prevent another's evasion, not for its own." },
       why: "These offences are committed without any knowledge by the body's managers. The defence is reasonable prevention procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-15", o: "h1g", type: "mr", marks: 2, diff: 1,
@@ -1658,7 +1658,7 @@
       answer: [1, 3],
       wrong: { 0: "A customer does not act for the body.", 2: "A competitor acts for itself." },
       why: "An associated person is someone who performs services for or on behalf of the body, such as an employee or an agent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-01", o: "h1h", type: "mc", marks: 1, diff: 1,
@@ -1667,7 +1667,7 @@
       answer: 2,
       wrong: { 0: "Wrongful trading is carrying on when insolvency could not reasonably be avoided; it needs no intent to defraud.", 1: "Insolvent trading is not the name of this wrong." },
       why: "Fraudulent trading is carrying on business with intent to defraud creditors or for any fraudulent purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-02", o: "h1h", type: "mc", marks: 1, diff: 1,
@@ -1676,7 +1676,7 @@
       answer: 1,
       wrong: { 0: "Wrongful trading gives only civil liability; fraudulent trading is the one that is also a crime." },
       why: "Wrongful trading leads to a civil order to contribute to the company's assets. Fraudulent trading is both civil and criminal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-03", o: "h1h", type: "mc", marks: 1, diff: 2,
@@ -1685,7 +1685,7 @@
       answer: 0,
       wrong: { 1: "Any person knowingly a party to the fraudulent trading can be liable, not only directors." },
       why: "Liability for fraudulent trading extends to anyone knowingly a party to it, such as a manager or an outside lender.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-04", o: "h1h", type: "mr", marks: 1, diff: 2,
@@ -1694,7 +1694,7 @@
       answer: [1, 2],
       wrong: { 0: "Dishonesty is needed for fraudulent trading, not wrongful trading." },
       why: "Wrongful trading applies to directors and shadow directors who knew or ought to have concluded that insolvent liquidation could not reasonably be avoided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-05", o: "h1h", type: "mc", marks: 1, diff: 2,
@@ -1703,7 +1703,7 @@
       answer: 1,
       wrong: { 0: "Carelessness may support wrongful trading, but not fraudulent trading.", 2: "No written contract is needed." },
       why: "Re Patrick and Lyon decided that intent to defraud means actual dishonesty involving real moral blame.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-06", o: "h1h", type: "match", marks: 1, diff: 2,
@@ -1716,7 +1716,7 @@
       cols: ["Fraudulent trading", "Wrongful trading"],
       answer: [0, 1, 1],
       why: "Fraudulent trading is also a crime. Wrongful trading is civil, applies only to directors and shadow directors, and has the every-step defence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-07", o: "h1h", type: "mc", marks: 1, diff: 1,
@@ -1725,7 +1725,7 @@
       answer: 0,
       wrong: { 1: "The auditor has no role in bringing the claim.", 2: "Shareholders do not bring this claim." },
       why: "The liquidator applies to the court, and any contribution goes to the company's assets for the benefit of the creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-08", o: "h1h", type: "mc", marks: 2, diff: 2,
@@ -1739,7 +1739,7 @@
       answer: 3,
       wrong: { 0: "Taking money for work she knew would never be done is dishonest, not careless.", 1: "Separate personality does not protect those knowingly party to fraudulent trading.", 2: "Wrongful trading is civil only." },
       why: "Taking customers' money for goods the company will never supply is trading with intent to defraud. Fraudulent trading leads to civil contribution and is also a crime.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-09", o: "h1h", type: "match", marks: 2, diff: 2,
@@ -1753,7 +1753,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Wrongful trading asks what a reasonably diligent director ought to have concluded, so honest hope is no defence. Contributions go to the company's assets. Anyone knowingly party can be liable for fraudulent trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-10", o: "h1h", type: "mc", marks: 2, diff: 3,
@@ -1762,7 +1762,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the minimum is what is expected of someone in that role.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right: actual skill raises the standard." },
       why: "A director is judged against a reasonably diligent person with the skill expected of the role and the skill the director actually has, whichever is higher. Lack of skill never lowers the standard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-11", o: "h1h", type: "mr", marks: 2, diff: 2,
@@ -1777,7 +1777,7 @@
       answer: [0, 3],
       wrong: { 1: "Intent to defraud is the test for fraudulent trading.", 2: "A personal guarantee is a separate matter between the director and a lender.", 4: "A shareholder vote is not an element of the claim." },
       why: "Wrongful trading needs an insolvent liquidation and a time before it when the director knew or ought to have concluded that there was no reasonable prospect of avoiding it.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "h1h-12", o: "h1h", type: "mc", marks: 2, diff: 2,
@@ -1791,7 +1791,7 @@
       answer: 3,
       wrong: { 0: "Honesty is no defence to wrongful trading.", 1: "Nothing shows intent to defraud, which fraudulent trading needs.", 2: "The claim is brought by the liquidator for the company's assets, not by single creditors." },
       why: "Once the directors knew insolvent liquidation was unavoidable, they had to take every step to minimise creditors' loss. Running up more debt fails that test, as in Re Produce Marketing Consortium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-13", o: "h1h", type: "mc", marks: 2, diff: 2,
@@ -1805,7 +1805,7 @@
       answer: 1,
       wrong: { 0: "Intent to defraud is the core of fraudulent trading.", 2: "Fraudulent trading is a crime as well as a civil wrong.", 3: "Anyone knowingly a party can be liable." },
       why: "The 'ought to have known' standard belongs to wrongful trading. Fraudulent trading needs actual dishonesty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-14", o: "h1h", type: "mc", marks: 2, diff: 2,
@@ -1819,7 +1819,7 @@
       answer: 1,
       wrong: { 0: "Wrongful trading needs no intent to defraud, so its absence is no defence.", 2: "Unpaid directors owe the same duty.", 3: "Directors cannot pass their judgement to the bank." },
       why: "A director escapes liability by showing that, from the time they knew or ought to have concluded insolvent liquidation was unavoidable, they took every step to minimise creditors' potential loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-15", o: "h1h", type: "mr", marks: 2, diff: 2,
@@ -1833,7 +1833,7 @@
       answer: [0, 2],
       wrong: { 1: "Wrongful trading is civil; prison is not available for it.", 3: "Contributions go to the company's assets for all creditors." },
       why: "The court can order the director to contribute to the company's assets, and a director who has traded wrongfully may also be disqualified.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1853,7 +1853,7 @@
           cols: ["Dealing", "Disclosing", "No offence"],
           answer: [0, 1, 0, 2],
           why: "Ingrid, a primary insider, deals and discloses the news outside the proper course of her job. Rupert, knowing it came from her, is a secondary insider who deals. Announcing the news is how inside information should be made public.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-h1-01-2", type: "mr", marks: 2, diff: 2,
@@ -1868,7 +1868,7 @@
           answer: [0, 2],
           wrong: { 1: "Insolvency alone does not show intent to defraud.", 3: "Every director, shadow directors included, can be liable.", 4: "Wrongful trading is civil only." },
           why: "Once the directors knew insolvent liquidation was unavoidable, carrying on and adding debt risks wrongful trading. Hope is no defence; only taking every step to minimise creditors' loss is.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h1-01-3", type: "mc", marks: 2, diff: 2,
@@ -1882,10 +1882,10 @@
           answer: 2,
           wrong: { 0: "Cash is lawful, but an overpayment in cash refunded abroad is a classic sign of laundering.", 1: "Nothing suggests Alcott wants anyone to act improperly in return.", 3: "Questioning Alcott about a suspicion could alert it and prejudice an investigation." },
           why: "An overpayment in cash with a refund to an overseas account is a warning sign of placement and layering. Staff should report to the nominated officer and avoid tipping Alcott off.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

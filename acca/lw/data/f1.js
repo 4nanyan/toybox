@@ -62,7 +62,7 @@
         { h: "Non-executive director", t: "Sits on the board **without a day-to-day management role**. Brings outside experience and **independent judgement**, and monitors the executives. NEDs owe the **same legal duties** as other directors." },
         { h: "De jure director", t: "A director **validly appointed** in line with the law and the articles: a director 'in law'." },
         { h: "De facto director", t: "A person who **acts as a director** and is held out as one although never validly appointed, or whose appointment is defective. The law treats them as a director, with the **same duties**." },
-        { h: "Shadow director", t: "A person, not on the board, in accordance with whose **directions or instructions the directors are accustomed to act**. A parent company can be one. Shadow directors are bound by directors' duties and liabilities." },
+        { h: "Shadow director", t: "A person, not on the board, in accordance with whose **directions or instructions the directors are accustomed to act**. The person may be an individual or another company. Shadow directors are bound by directors' duties and liabilities." },
         { h: "Advice is not shadowing", t: "Someone whose advice is given only in a **professional capacity**, such as a lawyer or accountant, is **not** a shadow director because the board follows it." },
         { h: "Title does not matter", t: "A **director** is anyone who occupies the position of director, **by whatever name** called. What the person does counts more than their job title." }
       ],
@@ -542,8 +542,8 @@
       options: [
         "Nell wins, as directors owe fiduciary duties to every member",
         "Nell wins, as a director may never buy shares in the company",
-        "Nell loses, as directors owe duties only to creditors",
-        "Nell loses, as directors' duties are owed to the company, not to individual members"
+        "Nell loses, as directors owe their duties only to the company's creditors",
+        "Nell loses, as the duties are owed to the company, not to each member"
       ],
       answer: 3,
       wrong: { 0: "Percival v Wright held that the fiduciary duties are owed to the company, not to each member.", 1: "Directors may own and buy shares in their company.", 2: "Directors' duties are owed to the company; creditors' interests matter mainly near insolvency." },
@@ -621,13 +621,13 @@
       id: "f1b-08", o: "f1b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following would NOT be a shadow director of a company merely because the board follows their directions?",
       options: [
-        "A parent company that controls the board",
+        "An investor company whose orders the board follows",
         "A major shareholder whom the board always obeys",
         "A lender whose orders the board has long acted on",
-        "A firm of solicitors advising in its professional capacity"
+        "A solicitor advising in a professional capacity"
       ],
       answer: 3,
-      wrong: { 0: "A parent company whose instructions the board is used to following can be a shadow director.", 1: "A person whose instructions the board habitually follows is a shadow director, whether or not a shareholder.", 2: "Anyone, including a lender, can be a shadow director if the board is accustomed to act on their instructions." },
+      wrong: { 0: "A company, not only an individual, can be a shadow director if the board is used to following its instructions.", 1: "A person whose instructions the board habitually follows is a shadow director, whether or not a shareholder.", 2: "Anyone, including a lender, can be a shadow director if the board is accustomed to act on their instructions." },
       why: "Advice given in a professional capacity does not make the adviser a shadow director, even if the board acts on it.",
       rev: []
     },
@@ -684,19 +684,19 @@
       rows: [
         "Ardal Byrne, who owns 80% of the shares and whose written orders the board has obeyed for years",
         "The company's auditor, whose recommendations on controls the board usually follows",
-        "Holdwell plc, the parent company, whose instructions the board is used to acting on",
+        "Holdwell plc, an investor company whose instructions the board is used to acting on",
         "Corinna Sale, a customer whose complaints the board once acted on"
       ],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
-      why: "A shadow director is someone whose instructions the board is accustomed to follow. Ardal and the parent company fit. The auditor advises professionally, and acting once on a complaint is not a habit of obedience.",
+      why: "A shadow director is someone whose instructions the board is accustomed to follow. Ardal and Holdwell fit; a company can be a shadow director. The auditor advises professionally, and acting once on a complaint is not a habit of obedience.",
       rev: []
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 2,
       stem: "What is the main reason the law extends directors' duties to shadow and de facto directors?",
       options: [
-        "To stop people escaping duties by avoiding a formal appointment",
+        "To stop people escaping duties by avoiding appointment",
         "To give them the right to vote at board meetings",
         "To let them claim the same directors' fees as appointed directors",
         "To make them employees of the company"
@@ -732,7 +732,7 @@
     {
       id: "f1c-02", o: "f1c", type: "mc", marks: 1, diff: 1,
       stem: "A company's first directors are named in ________.\nWhich words correctly complete this sentence?",
-      options: ["its first set of accounts", "the first board minutes", "the documents filed to register it"],
+      options: ["its first set of annual accounts", "the first board minutes", "its registration documents"],
       answer: 2,
       wrong: { 0: "Accounts come after the company starts trading and do not appoint directors.", 1: "A board can meet only once the company and its directors exist." },
       why: "The documents sent to the registry to form the company name its first directors, who take office when it is registered.",
@@ -999,7 +999,7 @@
       id: "f1d-11", o: "f1d", type: "mc", marks: 2, diff: 3,
       stem: "Nikolai Ferro was disqualified for five years after his company collapsed. A year later he becomes 'operations adviser' to Brisk Couriers Ltd, attends board meetings and decides which contracts it signs, though he is not a director. Which is correct?",
       options: [
-        "He is in breach, as he is taking part in the company's management",
+        "He is in breach, as he is taking part in management",
         "He is in breach only if he is paid",
         "He is not in breach, as he holds no directorship",
         "He is not in breach, as the order covered only his old company"
@@ -1123,7 +1123,7 @@
     {
       id: "f1e-07", o: "f1e", type: "mc", marks: 1, diff: 2,
       stem: "Under the rule in Royal British Bank v Turquand, an outsider may assume that the company's ________ have been followed.\nWhich words correctly complete this sentence?",
-      options: ["internal procedures", "trading forecasts", "tax returns"],
+      options: ["internal procedures", "published trading forecasts", "tax returns"],
       answer: 0,
       wrong: { 1: "The rule concerns internal procedures for decisions, not forecasts.", 2: "The rule has nothing to do with tax filings." },
       why: "The indoor management rule lets outsiders assume that internal steps, such as a resolution needed under the articles, have been properly taken.",
@@ -1267,7 +1267,7 @@
     {
       id: "f1f-04", o: "f1f", type: "mc", marks: 1, diff: 2,
       stem: "A director with accounting qualifications is judged on the duty of care, skill and diligence by:",
-      options: ["the standard of an ordinary director only", "the standard of an ordinary director, raised by her own skill", "her own skill only, even if below the ordinary standard"],
+      options: ["the standard of an ordinary director only", "the ordinary standard, raised by her own skill", "her own skill only, even if below the ordinary standard"],
       answer: 1,
       wrong: { 0: "The test also takes account of the greater skill this director actually has.", 2: "There is an objective minimum; lower skill does not lower the standard." },
       why: "The test has two parts: an objective minimum for anyone in the role, and a subjective part raising it for a director's own greater knowledge, skill and experience.",
@@ -1305,7 +1305,7 @@
       stem: "Which of the following is NOT one of the general duties directors owe their company?",
       options: [
         "To exercise independent judgement",
-        "To avoid conflicts of interest",
+        "To avoid conflicts of interest with the company",
         "To guarantee the company makes a profit",
         "To act within their powers"
       ],
@@ -1371,7 +1371,7 @@
       stem: "Dorian Achebe is a non-executive director of Pellworth plc and a qualified accountant. At a board meeting he approves accounts that contain an obvious error any accountant would spot. A director without his training might have missed it. How will the court judge his care, skill and diligence?",
       options: [
         "By the standard of a non-executive with no training, as NEDs owe less",
-        "By the standard for his role, raised by his own skill as an accountant",
+        "By the standard for his role, raised by his skill as an accountant",
         "Only by what Dorian himself believed was reasonable",
         "By the standard of a full-time finance director in every case"
       ],
@@ -1400,20 +1400,20 @@
       options: [
         "Percival v Wright",
         "Re D'Jan of London",
-        "Bushell v Faith",
+        "Freeman & Lockyer v Buckhurst Park Properties",
         "Industrial Development Consultants v Cooley"
       ],
       answer: 3,
-      wrong: { 0: "Percival v Wright concerns duties to individual shareholders.", 1: "Re D'Jan concerns care and skill.", 2: "Bushell v Faith concerns weighted votes on removal." },
+      wrong: { 0: "Percival v Wright concerns duties to individual shareholders.", 1: "Re D'Jan concerns care and skill.", 2: "Freeman & Lockyer concerns apparent authority, not conflicts." },
       why: "In IDC v Cooley (1972) a managing director who resigned on false grounds to take a contract offered to him personally had to account for his profit for breaching the duty to avoid conflicts.",
       rev: []
     },
     {
       id: "f1g-01", o: "f1g", type: "mc", marks: 1, diff: 1,
       stem: "A company's purchase of a valuable non-cash asset from one of its directors is a ________.\nWhich words correctly complete this sentence?",
-      options: ["related charge", "substantial property transaction", "casual vacancy"],
+      options: ["fixed charge over company property", "substantial property transaction", "pre-incorporation contract"],
       answer: 1,
-      wrong: { 0: "A charge is security over property, not a sale to or from a director.", 2: "A casual vacancy is an unexpected gap in an office." },
+      wrong: { 0: "A fixed charge is security over property, not a sale to or from a director.", 2: "A pre-incorporation contract is made before a company exists." },
       why: "A deal in which a company buys from or sells to a director, or a connected person, a non-cash asset of substantial value is a substantial property transaction.",
       rev: []
     },
@@ -1438,7 +1438,7 @@
     {
       id: "f1g-04", o: "f1g", type: "mc", marks: 1, diff: 2,
       stem: "Why does the law require members' approval for certain deals between a company and its directors?",
-      options: ["Directors cannot sign contracts", "The members manage the company", "A director is on both sides of the deal"],
+      options: ["Directors cannot sign contracts", "The members manage the company day to day", "A director is on both sides of the deal"],
       answer: 2,
       wrong: { 0: "Directors sign contracts for the company all the time.", 1: "The board, not the members, usually manages the company." },
       why: "In these deals the director's personal interest conflicts with the duty to the company, so the members, not the conflicted board, decide.",
@@ -1478,7 +1478,7 @@
         "A loan by the company to a director",
         "A director's service contract that is guaranteed for a long fixed period",
         "The purchase of a substantial asset from a director",
-        "A director buying goods from the company's shop at the normal price"
+        "A director buying from the company's shop at the normal price"
       ],
       answer: 3,
       wrong: { 0: "Loans to directors are controlled and need the members' approval.", 1: "Long guaranteed service contracts need the members' approval.", 2: "A substantial property transaction needs the members' approval." },
@@ -1591,7 +1591,7 @@
           options: [
             "No, because Yolanda was never appointed managing director",
             "No, because only the full board can order machinery",
-            "Yes, because the board held Yolanda out as managing director and Sandrock relied on it",
+            "Yes, as the board held her out as managing director",
             "Yes, but only if the members ratify the contract"
           ],
           answer: 2,

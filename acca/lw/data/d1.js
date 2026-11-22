@@ -223,3 +223,351 @@
     }
   },
   questions: [
+    // d1a: the role of an agent
+    {
+      id: "d1a-01", o: "d1a", type: "mc", marks: 1, diff: 1,
+      stem: "The person on whose behalf an agent acts is the ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["third party", "principal", "beneficiary"],
+      answer: 1,
+      wrong: { 0: "The third party is the outsider the agent deals with for the principal.", 2: "A beneficiary is a person to be paid or to benefit, for example under a trust or a transfer; it is not an agency term." },
+      why: "In agency the agent acts for the principal, whose legal position with third parties the agent can change.",
+      rev: []
+    },
+    {
+      id: "d1a-02", o: "d1a", type: "mc", marks: 1, diff: 2,
+      stem: "A ________ agent promises the principal, in return for extra commission, that the buyers it finds will pay.\nWhich word(s) correctly complete this sentence?",
+      options: ["del credere", "commercial", "general"],
+      answer: 0,
+      wrong: { 1: "A commercial agent negotiates sales for a principal but gives no guarantee that buyers will pay.", 2: "A general agent has authority over a range of matters; it gives no guarantee of payment." },
+      why: "A del credere agent takes on the risk of the buyer's failure to pay, and is paid extra commission for doing so.",
+      rev: []
+    },
+    {
+      id: "d1a-03", o: "d1a", type: "mc", marks: 1, diff: 1,
+      stem: "True or false? Company directors act as agents of the company's individual shareholders.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "Directors are agents of the company, which is a person separate from its members." },
+      why: "The board and individual directors act for the company itself, not for each shareholder.",
+      rev: []
+    },
+    {
+      id: "d1a-04", o: "d1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following best describes an agent?",
+      options: [
+        "A person who lends money to another",
+        "A person who buys goods to resell for profit on its own account",
+        "A person authorised to act for another in dealings with third parties"
+      ],
+      answer: 2,
+      wrong: { 0: "A lender is a creditor, not an agent.", 1: "A trader buying and reselling on its own account acts for itself, not for a principal." },
+      why: "An agent is authorised to act on behalf of a principal and can create legal relations between that principal and third parties.",
+      rev: []
+    },
+    {
+      id: "d1a-05", o: "d1a", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO are duties an agent owes the principal?",
+      options: ["Not to make a secret profit", "To guarantee that every contract makes a profit", "To act with reasonable care and skill"],
+      answer: [0, 2],
+      wrong: { 1: "An agent must take care, but it does not promise that the principal's contracts will be profitable." },
+      why: "An agent owes duties of obedience, care and skill, and the fiduciary duties of loyalty, including not making a secret profit.",
+      rev: []
+    },
+    {
+      id: "d1a-06", o: "d1a", type: "match", marks: 1, diff: 1,
+      stem: "Match each person to the party for whom it acts as agent.",
+      rows: ["The board of a company", "A partner in a firm", "A managing director"],
+      cols: ["The firm and the other partners", "The company"],
+      answer: [1, 0, 1],
+      why: "Partners are agents of the firm and of one another; the board and the managing director are agents of the company.",
+      rev: []
+    },
+    {
+      id: "d1a-07", o: "d1a", type: "mc", marks: 2, diff: 2,
+      stem: "Dorian, an estate agent, is engaged by Elphick to sell his house. Without telling Elphick, Dorian takes $2,000 from a buyer for persuading Elphick to accept a lower price. Which statement is correct?",
+      options: [
+        "Dorian may keep the money, as it came from the buyer, not from Elphick",
+        "Elphick may recover the $2,000 from Dorian and may dismiss him",
+        "Elphick may claim only if he can show he suffered a loss",
+        "Dorian has done nothing wrong as long as the sale was completed"
+      ],
+      answer: 1,
+      wrong: { 0: "A secret profit must be handed to the principal, whoever paid it.", 2: "An agent must account for a secret profit whether or not the principal lost anything.", 3: "Taking a secret commission breaks the agent's duty of loyalty, whatever the outcome of the sale." },
+      why: "An agent must not make a secret profit from its position. As in Boston Deep Sea Fishing v Ansell, the principal can recover it and dismiss the agent.",
+      rev: []
+    },
+    {
+      id: "d1a-08", o: "d1a", type: "mc", marks: 2, diff: 2,
+      stem: "Gaskell asks his agent, Fenella, to buy shares for him. Without telling him, Fenella sells him shares that she herself owns, at the market price. When Gaskell finds out, which statement is correct?",
+      options: [
+        "The contract stands, as the price was fair",
+        "Fenella has broken only her duty of confidentiality",
+        "Gaskell may set the contract aside, as Fenella put herself in a conflict of interest",
+        "Gaskell must prove Fenella acted dishonestly before he has any remedy"
+      ],
+      answer: 2,
+      wrong: { 0: "The duty to avoid conflicts is strict; a fair price does not excuse an undisclosed conflict.", 1: "The breach is of the duty to avoid a conflict of interest, not of confidentiality.", 3: "The no-conflict rule applies without proof of dishonesty." },
+      why: "An agent must not let its own interest conflict with its duty. As in Armstrong v Jackson, a principal sold the agent's own property without disclosure may rescind.",
+      rev: []
+    },
+    {
+      id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about agents.\n1. An agent may usually hand its work to someone else without the principal's consent.\n2. An agent who properly incurs expenses in carrying out the agency is entitled to an indemnity from the principal.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: an agent must act personally unless delegation is allowed.", 2: "Statement 1 is wrong: delegation needs the principal's consent or a recognised need.", 3: "Statement 2 is correct: an agent may recover expenses properly incurred." },
+      why: "An agent is chosen for its own skill, so it must act personally. In return it is entitled to be indemnified for expenses properly incurred in the agency.",
+      rev: []
+    },
+    {
+      id: "d1a-10", o: "d1a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO statements about agency are correct?",
+      options: [
+        "Only a company may be a principal",
+        "An agent may act without being paid",
+        "An agent must always sign contracts in its own name",
+        "An agent can bind the principal to contracts with third parties",
+        "A partner can never bind the other partners"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Individuals, partnerships and companies may all appoint agents.", 2: "An agent usually signs for and in the name of the principal.", 4: "A partner acting in the usual way of the firm's business binds the firm and the other partners." },
+      why: "Agency can be unpaid, and its central effect is that the agent can create contracts binding the principal.",
+      rev: []
+    },
+    {
+      id: "d1a-11", o: "d1a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about agency true or false?",
+      rows: [
+        "A managing director usually has authority to make ordinary business contracts for the company",
+        "An agent who contracts within authority for a disclosed principal is usually liable on the contract",
+        "An agent may keep the principal's goods it lawfully holds until it is paid what it is owed",
+        "A partner is an agent of the firm for carrying on its business in the usual way"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 0],
+      why: "A managing director has the usual authority of that office, and partners bind the firm in its usual business. An agent within authority for a disclosed principal drops out, and an agent has a lien over goods it lawfully holds.",
+      rev: []
+    },
+    {
+      id: "d1a-12", o: "d1a", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a right an agent normally has against the principal?",
+      options: [
+        "Agreed payment for its work",
+        "An indemnity for expenses properly incurred",
+        "A share of the principal's profit on every contract it makes",
+        "A lien over the principal's goods it lawfully holds"
+      ],
+      answer: 2,
+      wrong: { 0: "An agent is entitled to the payment agreed, if any.", 1: "An agent may recover expenses properly incurred in the agency.", 3: "An agent may keep the principal's goods until it is paid what it is owed." },
+      why: "An agent's rights are to agreed payment, an indemnity and a lien. It has no general right to share in the principal's profits unless that is what was agreed.",
+      rev: []
+    },
+    {
+      id: "d1a-13", o: "d1a", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is the best example of an agency relationship?",
+      options: [
+        "Jolyon sells his own car to a neighbour",
+        "Lucan lends $5,000 to a friend",
+        "Mirela buys stock from a wholesaler to resell in her own shop",
+        "Kerensa is engaged by a firm to find customers and sign them up in its name"
+      ],
+      answer: 3,
+      wrong: { 0: "Jolyon sells on his own behalf; no one else's legal position is affected.", 1: "A loan creates a debt between lender and borrower, not agency.", 2: "Mirela buys and resells for herself, not for a principal." },
+      why: "Kerensa is authorised to make contracts in the firm's name with third parties, so she is the firm's agent.",
+      rev: []
+    },
+    {
+      id: "d1a-14", o: "d1a", type: "match", marks: 2, diff: 2,
+      stem: "Match each description to the kind of agent.",
+      rows: [
+        "Negotiates sales of a manufacturer's goods in a territory on a continuing basis",
+        "Sells goods for their owner to the highest bidder",
+        "Arranges insurance or shipping deals between parties for a commission",
+        "Finds buyers and guarantees to the principal that they will pay"
+      ],
+      cols: ["Auctioneer", "Del credere agent", "Commercial agent", "Broker"],
+      answer: [2, 0, 3, 1],
+      why: "A commercial agent has continuing authority to negotiate sales; an auctioneer sells to bidders; a broker brings parties together for commission; a del credere agent guarantees the buyers' payment.",
+      rev: []
+    },
+    // d1b: how an agency arises
+    {
+      id: "d1b-01", o: "d1b", type: "mc", marks: 1, diff: 1,
+      stem: "When a principal adopts a contract made in its name without authority, it ________ the contract.\nWhich word correctly completes this sentence?",
+      options: ["rescinds", "assigns", "ratifies"],
+      answer: 2,
+      wrong: { 0: "Rescinding sets a contract aside; it does the opposite of adopting it.", 1: "Assigning transfers rights under a contract to someone else." },
+      why: "Ratification is the principal's later approval of an unauthorised contract, which then binds it as if authorised from the start.",
+      rev: []
+    },
+    {
+      id: "d1b-02", o: "d1b", type: "mc", marks: 1, diff: 1,
+      stem: "Agency by ________ arises when a principal's words or conduct lead a third party to believe that someone is its agent.\nWhich word correctly completes this sentence?",
+      options: ["estoppel", "necessity", "ratification"],
+      answer: 0,
+      wrong: { 1: "Agency of necessity arises from an emergency, not from a representation.", 2: "Ratification is the principal's later adoption of a contract." },
+      why: "A principal who holds someone out as its agent, and is relied on, is estopped from denying the agency.",
+      rev: []
+    },
+    {
+      id: "d1b-03", o: "d1b", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? An undisclosed principal can ratify a contract that an agent made without authority.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "In Keighley Maxsted v Durant, a principal the agent had not disclosed was held unable to ratify." },
+      why: "Only a principal the agent claimed to act for when contracting may ratify. An agent who appeared to act for itself leaves no principal to ratify.",
+      rev: []
+    },
+    {
+      id: "d1b-04", o: "d1b", type: "mc", marks: 1, diff: 2,
+      stem: "In which case did a railway company become an agent of necessity by feeding and stabling a horse it could not deliver?",
+      options: ["Springer v Great Western Railway", "Great Northern Railway v Swaffield", "Keighley Maxsted v Durant"],
+      answer: 1,
+      wrong: { 0: "In Springer the railway could have contacted the owner, so there was no agency of necessity.", 2: "Keighley Maxsted v Durant concerns ratification by an undisclosed principal." },
+      why: "In Great Northern Railway v Swaffield the railway had to care for the horse when no one collected it, and could recover its costs as an agent of necessity.",
+      rev: []
+    },
+    {
+      id: "d1b-05", o: "d1b", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO are needed for an agency of necessity?",
+      options: ["The owner of the goods cannot be contacted", "The person acts in good faith for the owner", "The person is paid for acting"],
+      answer: [0, 1],
+      wrong: { 2: "Payment is not a condition; the question is whether the emergency forced action." },
+      why: "Agency of necessity needs a real emergency, goods in the agent's hands, no way of reaching the owner, and action taken in good faith and reasonably for the owner.",
+      rev: []
+    },
+    {
+      id: "d1b-06", o: "d1b", type: "match", marks: 1, diff: 1,
+      stem: "Match each situation to the way the agency arose.",
+      rows: [
+        "Quinn's employer writes to appoint him buyer for its shop",
+        "Rafferty Ltd tells a supplier that Selby is its agent, and the supplier relies on this",
+        "Tobin Ltd adopts a contract made in its name without authority"
+      ],
+      cols: ["Express agreement", "Ratification", "Estoppel"],
+      answer: [0, 2, 1],
+      why: "A written appointment is express agreement; holding someone out to a third party who relies on it is estoppel; adopting an unauthorised contract afterwards is ratification.",
+      rev: []
+    },
+    {
+      id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 3,
+      stem: "Without authority, Xavi accepts, in the name of Yelland Ltd, an offer from Zorn Supplies to sell a machine. The next day Zorn tells Yelland it withdraws the offer. A day later Yelland's board ratifies Xavi's acceptance. Which statement is correct?",
+      options: [
+        "Zorn's withdrawal was effective, as it came before the ratification",
+        "The ratification is invalid, as it had to be made on the same day",
+        "Yelland may ratify only the price, not the whole contract",
+        "Yelland can enforce the contract, as ratification relates back to Xavi's acceptance"
+      ],
+      answer: 3,
+      wrong: { 0: "Ratification relates back to the acceptance, so the offer had already been accepted when Zorn tried to withdraw.", 1: "Ratification must come within a reasonable time; two days is reasonable.", 2: "A principal must ratify the whole contract, not chosen parts." },
+      why: "As in Bolton Partners v Lambert, ratification takes effect from the time of the agent's act, so a contract existed before the third party tried to withdraw.",
+      rev: []
+    },
+    {
+      id: "d1b-08", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "Abernethy Haulage is carrying ripening tomatoes for Bligh when its lorry breaks down. Without trying to telephone Bligh, who could easily have been reached, Abernethy sells the tomatoes locally. Bligh objects. Which statement is correct?",
+      options: [
+        "There is no agency of necessity, as Bligh could have been contacted",
+        "There is an agency of necessity, as the goods were perishable",
+        "There is an agency by ratification, as Abernethy acted in good faith",
+        "There is an agency by estoppel, as Bligh handed the goods to Abernethy"
+      ],
+      answer: 0,
+      wrong: { 1: "Perishable goods are not enough if the owner could be asked for instructions.", 2: "Ratification needs the principal's adoption of the act; Bligh objects.", 3: "Handing goods to a carrier is not a representation that it may sell them." },
+      why: "As in Springer v Great Western Railway, an agency of necessity cannot arise where the owner could have been contacted for instructions.",
+      rev: []
+    },
+    {
+      id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about ratification.\n1. A principal who ratifies must ratify the whole contract, not only the parts it likes.\n2. Ratification is valid only if it is made in writing.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: ratification may be by words or conduct.", 2: "Statement 2 is wrong: no writing is needed for ratification.", 3: "Statement 1 is correct: a principal cannot pick and choose." },
+      why: "A principal must adopt the whole contract or none of it. Ratification may be express or implied from conduct, such as accepting the benefit of the contract.",
+      rev: []
+    },
+    {
+      id: "d1b-10", o: "d1b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are conditions for a valid ratification?",
+      options: [
+        "The third party agrees to the ratification",
+        "The agent claimed to act for the principal who later ratifies",
+        "The agent was paid for making the contract",
+        "The principal existed when the contract was made",
+        "The contract was made by deed"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "The third party's consent is not needed; the principal decides whether to ratify.", 2: "Payment of the agent has nothing to do with ratification.", 4: "No special form is needed for the contract or for ratification." },
+      why: "Only a principal the agent named or identified may ratify, and that principal must have existed, with capacity, when the contract was made.",
+      rev: []
+    },
+    {
+      id: "d1b-11", o: "d1b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about how agency arises true or false?",
+      rows: [
+        "An express agency may be created orally",
+        "An agency may be implied from the conduct of the parties",
+        "Agency of necessity arises whenever acting would benefit the owner of the goods",
+        "Apparent authority can arise from the agent's own statements alone"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 1, 1],
+      why: "Agency by agreement needs no particular form and may be implied. Necessity needs a real emergency and no way of contacting the owner, and apparent authority needs a representation by the principal.",
+      rev: []
+    },
+    {
+      id: "d1b-12", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a requirement for agency by estoppel?",
+      options: [
+        "A representation by the principal",
+        "Reliance on the representation by the third party",
+        "A written contract of agency between principal and agent",
+        "The third party not knowing that the person lacked authority"
+      ],
+      answer: 2,
+      wrong: { 0: "The representation must come from the principal.", 1: "The third party must have relied on the representation.", 3: "A third party who knows the truth cannot rely on the appearance of authority." },
+      why: "Agency by estoppel arises precisely where there is no real agreement between principal and agent: what matters is the principal's representation and the third party's reliance.",
+      rev: []
+    },
+    {
+      id: "d1b-13", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "Elvira stores furniture for Fitch, who is abroad and cannot be reached. The furniture is in no danger, but Elvira sells it because she wants the storage space. Is there an agency of necessity?",
+      options: [
+        "Yes, as Fitch could not be reached",
+        "Yes, as Elvira held Fitch's goods",
+        "No, as there was no real emergency affecting the goods",
+        "No, as agency of necessity needs the owner's written consent"
+      ],
+      answer: 2,
+      wrong: { 0: "Being unable to reach the owner is not enough without a real need to act.", 1: "Holding the goods is one condition, but there must also be an emergency.", 3: "Agency of necessity is imposed by law in an emergency; the owner's consent is not part of it." },
+      why: "As in Prager v Blatspiel, an agency of necessity needs a real emergency that forces action to protect the owner's goods; acting for one's own convenience is not enough.",
+      rev: []
+    },
+    {
+      id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 3,
+      stem: "Jasper, a junior manager of Kenning Ltd, tells Lomax Shipping that he has authority to sign a large charter for Kenning. Kenning has said and done nothing to suggest this. Can Lomax rely on an agency by estoppel?",
+      options: [
+        "Yes, as Lomax believed Jasper",
+        "No, as the representation came only from Jasper, not from Kenning",
+        "Yes, as estoppel needs only reliance by the third party",
+        "Yes, as any employee's statement binds the employer"
+      ],
+      answer: 1,
+      wrong: { 0: "The third party's belief is not enough unless the principal caused it.", 2: "Estoppel also needs a representation by the principal.", 3: "An employee's own claim does not bind the employer beyond the authority the employer gave or appeared to give." },
+      why: "As in Armagas v Mundogas, apparent authority must rest on a representation by the principal; an agent cannot create it by its own claims.",
+      rev: []
+    },
+    {
+      id: "d1b-15", o: "d1b", type: "match", marks: 2, diff: 2,
+      stem: "Match each situation to the way the agency arose.",
+      rows: [
+        "Miles signs a power of attorney appointing Nell to manage his affairs",
+        "A ship's master, unable to reach the cargo owners, sells perishable cargo at a port to save its value",
+        "Oakham Ltd's chairman tells a supplier that Pryor is its buyer, though the board has refused to appoint him, and the supplier relies on this",
+        "Quayle approves a lease that Rook signed in Quayle's name without authority"
+      ],
+      cols: ["Agreement", "Ratification", "Necessity", "Estoppel"],
+      answer: [0, 2, 3, 1],
+      why: "A power of attorney is express agreement; the master acts from necessity; Oakham, having held Pryor out, is estopped; Quayle's later approval is ratification.",
+      rev: []
+    },

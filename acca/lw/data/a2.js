@@ -240,7 +240,7 @@
       answer: 1,
       wrong: { 0: "Public international law governs relations between states, not which national law applies to a private dispute.", 2: "The law of treaties concerns how treaties between states are made and read." },
       why: "Conflict of laws, or private international law, decides jurisdiction, the applicable law and the effect of foreign judgments in cases with a foreign element.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-02", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -249,7 +249,7 @@
       answer: 2,
       wrong: { 0: "A choice of law clause names the governing law, not the court.", 1: "A force majeure clause excuses performance after events beyond the parties' control." },
       why: "A jurisdiction clause chooses which country's courts will hear disputes. Which law governs is a separate question, answered by a choice of law clause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -258,7 +258,7 @@
       answer: 0,
       wrong: { 1: "Conflict rules are part of each country's own law, so where nothing harmonises them they can differ." },
       why: "Conflict of laws rules are part of national law. Conventions and regional instruments harmonise them among the states that adopt them; elsewhere courts in different countries may reach different answers.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a2a-04", o: "a2a", type: "mr", marks: 1, diff: 1,
@@ -267,7 +267,7 @@
       answer: [0, 1],
       wrong: { 2: "The currency of the parties' accounts is not a conflict of laws question." },
       why: "A court must first decide whether it may hear the case and then which law governs the contract; later, the winner may need the judgment enforced abroad.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 1, diff: 2,
@@ -276,7 +276,7 @@
       answer: 2,
       wrong: { 0: "Arbitration is private settlement of a dispute, not choosing a favourable court.", 1: "Ratification is a state's consent to be bound by a treaty." },
       why: "Forum shopping happens because national laws and conflict rules differ; international rules reduce the incentive to do it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: 1,
       wrong: { 0: "International contracts are governed by a national law, and the parties may choose it.", 2: "Private trade disputes go to national courts or arbitration, not international courts.", 3: "Choosing one party's home law is common and generally valid." },
       why: "Parties to an international contract may usually choose its governing law, and courts generally give effect to that choice. Which court hears the case is a separate question.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-07", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
       cols: ["Jurisdiction", "Applicable law", "Recognition and enforcement"],
       answer: [1, 2, 0],
       why: "Jurisdiction is about which court may hear the case; applicable law about which rules decide it; recognition and enforcement about whether a judgment has effect abroad.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-08", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Party choice of law is generally respected. Foreign judgments usually need recognition by local courts first. Differing laws create uncertainty and cost. The New York Convention makes awards enforceable across its many party states.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-09", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -326,7 +326,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: each court's conflict rules point to a law that governs the contract.", 3: "Statement 1 is correct: parallel cases can lead to conflicting judgments." },
       why: "National conflict rules always point to some law, but they differ, so the outcome can depend on where the case is brought. International rules reduce that risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-10", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -340,7 +340,7 @@
       answer: 3,
       wrong: { 0: "Arbitrators normally apply the law the parties chose.", 1: "Arbitration rests on the parties' agreement, usually a clause in their contract.", 2: "Awards can be challenged on limited grounds, such as serious procedural unfairness." },
       why: "Arbitration is private and neutral, and the New York Convention lets awards be enforced in the courts of its many party states.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-11", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -349,7 +349,7 @@
       answer: 1,
       wrong: { 0: "A choice of law clause does not change tax liability.", 2: "The price is set by the contract's commercial terms." },
       why: "Naming the governing law tells both parties in advance which rules decide their rights, removing the uncertainty of conflict rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-12", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -364,7 +364,7 @@
       answer: [0, 1],
       wrong: { 2: "Price competition is a normal part of trade, not a legal problem.", 3: "Customer choice is a market matter, not a legal one.", 4: "Exchange rates are an economic risk that trade law does not address." },
       why: "Differences between national laws create uncertainty and the cost of foreign legal advice. Uniform rules, model laws and standard terms reduce both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -378,7 +378,7 @@
       answer: 3,
       wrong: { 0: "Uniform rules give the same answers across party states.", 1: "Standard terms have a known, shared meaning.", 2: "These clauses settle the governing law and forum in advance." },
       why: "Silence leaves the questions of jurisdiction and applicable law to each court's own conflict rules, which is the source of the uncertainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-14", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -387,7 +387,7 @@
       answer: 0,
       wrong: { 1: "Sovereignty is a state's supreme authority, not a court's power over a case.", 2: "A precedent is an earlier decision followed by later courts." },
       why: "Jurisdiction is the court's authority to hear a case; in cross-border disputes it is decided by conflict rules or a jurisdiction clause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-15", o: "a2a", type: "match", marks: 2, diff: 3,
@@ -400,7 +400,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "A judgment has no automatic force abroad; the courts of R must recognise it first. Arbitral awards are enforceable in party states to the New York Convention, which is one reason traders choose arbitration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a2b: treaties, conventions and model laws
@@ -411,7 +411,7 @@
       answer: 1,
       wrong: { 0: "A convention binds states that join it and cannot be freely changed.", 2: "A treaty is a binding agreement between states." },
       why: "A model law is not binding in itself: a state adopts it by passing its own legislation and may change the text to suit its system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-02", o: "a2b", type: "mc", marks: 1, diff: 1,
@@ -420,7 +420,7 @@
       answer: 2,
       wrong: { 0: "A reservation excludes or changes certain provisions; it is not the act of consent.", 1: "Codification gathers law into a code; it is not a treaty act." },
       why: "Signature usually shows a state's intention to proceed; ratification is the act by which it consents to be bound.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 1, diff: 1,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 1: "States that have not ratified or acceded are not bound by a convention." },
       why: "A treaty rests on consent, so a convention binds only states that have ratified or acceded to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-04", o: "a2b", type: "mr", marks: 1, diff: 1,
@@ -438,7 +438,7 @@
       answer: [0, 1],
       wrong: { 2: "A model law is adopted by passing national legislation, not by ratification." },
       why: "A model law is a template: it has force only when a state passes it as its own law, and the state may adapt it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 1, diff: 2,
@@ -447,7 +447,7 @@
       answer: 0,
       wrong: { 1: "Accession is the act of joining a treaty, not of excluding parts of it.", 2: "Codification is gathering law into a code." },
       why: "A reservation, where permitted, lets a state exclude or vary certain provisions for itself when it becomes a party.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-06", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
       answer: 3,
       wrong: { 0: "A treaty with one neighbour would not give Merovia a general arbitration law.", 1: "A convention allowing no changes fails Merovia's need to adapt, and is slow.", 2: "The WTO does not make arbitration laws for states." },
       why: "A model law can be enacted quickly by national legislation and adapted to the state's system, which is what Merovia needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-07", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       cols: ["Convention", "Model law"],
       answer: [0, 1, 1, 0],
       why: "A convention is a treaty: states consent by ratification, and it comes into force when enough have joined. A model law is a template a state enacts as its own law, freely adapted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-08", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The CISG is a UN convention, and its parties' traders may exclude it by agreement. A model law binds no state until enacted. A treaty may be bilateral.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-09", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: amending a convention needs states to agree and ratify, which is slow.", 3: "Statement 1 is correct: states may change a model law as they adopt it." },
       why: "Because each state can adapt a model law, results vary more than under a convention. A convention is harder to change, as its parties must agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
       answer: 3,
       wrong: { 0: "Prices are for the parties to agree.", 2: "The CISG covers international sales of goods only; national contract law still governs other contracts.", 1: "The CISG creates no court; disputes go to national courts or arbitration." },
       why: "A trade convention harmonises the law on one kind of transaction, so traders in party states share the same rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 1, diff: 2,
@@ -521,7 +521,7 @@
       answer: 1,
       wrong: { 0: "The WTO sets rules of trade between states, not model private law.", 2: "The OECD issues policy guidelines, not these model laws." },
       why: "UNCITRAL, the UN Commission on International Trade Law, drafts model laws that states may adopt into their own legal systems.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-12", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
       answer: [0, 2],
       wrong: { 1: "Taking part in drafting does not bind a state; it must consent, usually by ratification.", 3: "A convention binds only states that join it.", 4: "A party may vary a convention only through permitted reservations, not by rewriting it." },
       why: "Ratification binds the state under international law; in many states national legislation is also needed before the rules affect businesses at home.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-13", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -550,7 +550,7 @@
       answer: 2,
       wrong: { 0: "Flexibility to adapt is a key advantage of a model law.", 1: "A state can enact a model law alone, without a convention coming into force.", 3: "A state can amend its own legislation without other states' agreement." },
       why: "Because states may change a model law as they adopt it, the results are less uniform than under a convention; identical law is not one of its advantages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 1, diff: 2,
@@ -559,7 +559,7 @@
       answer: 1,
       wrong: { 0: "The CISG of 1980 deals with sales of goods, not treaties in general.", 2: "Recognition of arbitral awards is the subject of the 1958 New York Convention." },
       why: "The Vienna Convention on the Law of Treaties of 1969 sets the general rules on concluding, interpreting and ending treaties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-15", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "The CISG and the New York Convention are conventions binding their party states. A model law binds no one until enacted, and Incoterms are private rules that apply only when a contract includes them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a2c: the UN, the WTO and the OECD
@@ -584,7 +584,7 @@
       answer: 1,
       wrong: { 0: "National treatment is about treating imports no worse than local goods once inside the market.", 2: "Reciprocity is the exchange of concessions in negotiations, not the equal-treatment rule described." },
       why: "Most-favoured-nation treatment means the best treatment given to any member must be extended to all members, subject to exceptions such as free trade areas.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-02", o: "a2c", type: "mc", marks: 1, diff: 1,
@@ -593,7 +593,7 @@
       answer: 2,
       wrong: { 0: "UNCTAD is a UN body that still exists alongside the WTO.", 1: "The OECD is a separate organisation founded in 1961." },
       why: "The General Agreement on Tariffs and Trade of 1947 governed trade in goods until the WTO was created in 1995; the GATT continues as a WTO agreement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -602,7 +602,7 @@
       answer: 0,
       wrong: { 1: "The Guidelines are recommendations from governments to businesses on responsible conduct, not binding law." },
       why: "Most OECD instruments are soft law: they influence conduct through agreed standards and peer pressure rather than legal enforcement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-04", o: "a2c", type: "mr", marks: 1, diff: 1,
@@ -611,7 +611,7 @@
       answer: [0, 1],
       wrong: { 2: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement." },
       why: "The WTO's main agreements are the GATT (goods), GATS (services) and TRIPS (trade-related aspects of intellectual property).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -620,7 +620,7 @@
       answer: 1,
       wrong: { 0: "Dumping is exporting at below normal value, not a principle of fair treatment.", 2: "Most-favoured-nation treatment is about equal treatment between members, not between imports and local goods." },
       why: "National treatment stops members from discriminating against imports through internal taxes or rules once the goods have entered the market.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-06", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 2,
       wrong: { 0: "National treatment concerns imports versus local goods inside the market, not different tariffs between members.", 1: "Transparency is about publishing trade rules; the problem here is discrimination.", 3: "Judicial independence is a constitutional principle, not a WTO trade rule." },
       why: "Charging one member a higher tariff than all others is discrimination between members, which most-favoured-nation treatment forbids unless an exception applies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-07", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -643,7 +643,7 @@
       cols: ["UN", "WTO", "OECD"],
       answer: [1, 0, 2, 2],
       why: "The WTO makes and enforces trade rules. The UN General Assembly created UNCITRAL, which prepared the CISG. The OECD issues the Guidelines for Multinational Enterprises and grew from the OEEC.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-08", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -657,7 +657,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "WTO dispute settlement is between member governments; companies must persuade their government to act. UNCTAD supports developing countries in trade. The WTO normally decides by consensus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-09", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -666,7 +666,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: the OECD works through peer review and persuasion, not trade sanctions.", 3: "Statement 1 is correct: as a convention, it binds its parties." },
       why: "Most OECD instruments are recommendations, but its conventions, such as the Anti-Bribery Convention, bind states that join them. It has no power to impose trade sanctions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-10", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 3,
       wrong: { 0: "WTO disputes have no effect on UN membership.", 1: "The WTO has no criminal powers over individuals.", 2: "Rulings do not lapse; the member remains obliged to comply." },
       why: "If a member does not bring its measures into line, the winning member may be authorised to retaliate by suspending trade concessions, such as raising its own tariffs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-11", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -689,7 +689,7 @@
       answer: 1,
       wrong: { 0: "The Security Council is a UN body concerned with peace and security.", 2: "The General Assembly is the UN's main body, not the WTO's." },
       why: "The Ministerial Conference, made up of all members, is the WTO's top body; between its meetings the General Council acts for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-12", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: [0, 1],
       wrong: { 2: "The OECD is an independent intergovernmental organisation, not part of the UN.", 3: "Its members are a limited group of mostly high-income countries.", 4: "Binding trade dispute settlement is the WTO's role." },
       why: "The OECD is a policy forum that produces research, data and standards, such as the Principles of Corporate Governance, for its members and others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-13", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: 2,
       wrong: { 0: "Trade negotiations are a core WTO function.", 1: "Dispute settlement is a core WTO function.", 3: "Trade policy reviews are a core WTO function." },
       why: "The WTO negotiates trade rules, settles disputes and reviews policies. Emergency lending to governments is the work of the International Monetary Fund, not the WTO.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-14", o: "a2c", type: "mc", marks: 1, diff: 1,
@@ -727,7 +727,7 @@
       answer: 0,
       wrong: { 1: "A quota limits the quantity imported rather than taxing it.", 2: "A subsidy is a payment to local producers." },
       why: "Tariffs are taxes on imports. WTO members commit to maximum tariff rates and to lowering them through negotiation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-15", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -740,7 +740,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "The WTO began in 1995. Its agreements cover goods (GATT), services (GATS) and intellectual property (TRIPS). Free trade areas and customs unions are a recognised exception to most-favoured-nation treatment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a2d: the ICC, UNIDROIT, UNCITRAL and the courts
@@ -751,7 +751,7 @@
       answer: 1,
       wrong: { 0: "The WTO sets rules of trade between states, not private trade terms.", 2: "UNCTAD helps developing countries benefit from trade; it does not publish private trade terms." },
       why: "The ICC, a private organisation of businesses, publishes Incoterms, most recently Incoterms 2020.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -760,7 +760,7 @@
       answer: 2,
       wrong: { 0: "Under EXW the seller does the least, making goods available at its own premises.", 1: "Under FOB the seller delivers on board at the port of shipment." },
       why: "Delivered Duty Paid puts the greatest obligation on the seller, who bears the costs and risks up to the named place, including import clearance and duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-03", o: "a2d", type: "mc", marks: 1, diff: 1,
@@ -769,7 +769,7 @@
       answer: 1,
       wrong: { 0: "The ICC is a private organisation representing businesses, not part of the UN." },
       why: "The ICC, founded in 1919 and based in Paris, is a private business organisation; its rules apply when traders choose to adopt them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-04", o: "a2d", type: "mr", marks: 1, diff: 1,
@@ -778,7 +778,7 @@
       answer: [0, 1],
       wrong: { 2: "Incoterms are published by the ICC." },
       why: "UNCITRAL prepared the CISG, adopted in 1980, and the Model Law on International Commercial Arbitration of 1985, among other texts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -787,7 +787,7 @@
       answer: 1,
       wrong: { 0: "The Principles are not a convention, so states do not ratify them.", 2: "The WTO has no role in approving private contracts." },
       why: "The UNIDROIT Principles are soft law: they apply mainly when the parties agree to use them, for example in a clause or in arbitration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 2, diff: 3,
@@ -801,7 +801,7 @@
       answer: 1,
       wrong: { 0: "Under CIF the seller pays freight to the destination, but that does not keep the risk with it.", 2: "Under CIF risk passes at shipment, not on arrival at the destination.", 3: "Whether a carrier is liable depends on the contract of carriage; between seller and buyer, risk had passed." },
       why: "Under CIF the seller delivers when the goods are on board at the port of shipment, and risk passes then. The seller must arrange carriage and insurance, so Ulrike can claim on that insurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-07", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -815,7 +815,7 @@
       cols: ["ICC", "UNIDROIT", "UNCITRAL"],
       answer: [0, 1, 2, 2],
       why: "The ICC writes UCP 600 and Incoterms. UNIDROIT, the institute for the unification of private law, sits in Rome. UNCITRAL is the UN's trade law commission and prepared the cross-border insolvency model law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-08", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -829,7 +829,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The ICC is a business organisation. The ICJ hears only cases between states. FOB delivery, and the passing of risk, happen on board at the port of shipment. Incoterms do not cover payment or remedies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-09", o: "a2d", type: "mc", marks: 2, diff: 3,
@@ -838,7 +838,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is correct, so the answer is the reverse.", 2: "Statement 1 is false: the ICC Court administers the arbitration; an arbitral tribunal decides the dispute.", 3: "Statement 2 is correct: under the New York Convention, courts enforce foreign awards." },
       why: "The ICC Court organises and supervises ICC arbitrations, but the tribunal decides. National courts in New York Convention states recognise and enforce foreign awards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-10", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -852,7 +852,7 @@
       answer: 2,
       wrong: { 0: "Incoterms are written by the ICC.", 1: "Ratification is an act of the state, done by its government or legislature.", 3: "Tariffs are set by governments within their WTO commitments." },
       why: "National courts hear trade disputes, apply and interpret uniform laws such as the CISG, support arbitration and enforce foreign awards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-11", o: "a2d", type: "mc", marks: 1, diff: 2,
@@ -861,7 +861,7 @@
       answer: 2,
       wrong: { 0: "That describes the ICC.", 1: "UNIDROIT drafts rules; it does not decide disputes." },
       why: "UNIDROIT, the International Institute for the Unification of Private Law, is an independent intergovernmental organisation founded in 1926 and based in Rome.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-12", o: "a2d", type: "mr", marks: 2, diff: 3,
@@ -876,7 +876,7 @@
       answer: [0, 1],
       wrong: { 2: "Under EXW the buyer handles export and import clearance.", 3: "Risk passes when the goods are made available at the seller's premises.", 4: "Under EXW the seller need not even load the collecting vehicle, let alone a ship." },
       why: "Ex Works places the least obligation on the seller: delivery and risk pass when the goods are placed at the buyer's disposal at the seller's premises, and the buyer arranges everything after that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-13", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -890,7 +890,7 @@
       answer: 3,
       wrong: { 0: "Each Incoterm sets when risk passes.", 1: "Each Incoterm allocates the costs of carriage.", 2: "Each Incoterm says who handles export clearance." },
       why: "Incoterms cover delivery, risk, costs and clearance duties. When ownership passes is left to the contract and its governing law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-14", o: "a2d", type: "mc", marks: 1, diff: 1,
@@ -899,7 +899,7 @@
       answer: 0,
       wrong: { 1: "The WTO was founded in 1995, decades after UNCITRAL.", 2: "The ICC is a private business body; UNCITRAL is part of the UN." },
       why: "The UN General Assembly created UNCITRAL in 1966 as its core legal body for harmonising international trade law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-15", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0],
       why: "Only states can be parties to cases at the ICJ. A company resolves trade disputes in national courts or, where agreed, by arbitration, whose awards are enforceable in New York Convention states.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -932,7 +932,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Both parties are in CISG states, so it applies to this sale of goods unless excluded. Under FOB, risk passes once goods are on board. Incoterms do not deal with ownership. The ICC Court administers arbitrations; a tribunal decides.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-01-2", type: "mr", marks: 2, diff: 3,
@@ -947,7 +947,7 @@
           answer: [0, 2],
           wrong: { 1: "Only member governments bring WTO disputes; Brandt would need country V to act.", 3: "The OECD has no power to order members to change tariffs.", 4: "The CISG governs contracts between traders, not tariffs set by states." },
           why: "Charging V more than all other members is discrimination that most-favoured-nation treatment forbids, and V, as a WTO member, can bring a complaint through dispute settlement.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-01-3", type: "mc", marks: 1, diff: 1,
@@ -956,7 +956,7 @@
           answer: 1,
           wrong: { 0: "UNCITRAL has its own arbitration rules, but the contract chose the ICC Rules.", 2: "UNIDROIT drafts contract principles and conventions, not these arbitration rules." },
           why: "The contract refers disputes to arbitration under the ICC Rules, which the International Chamber of Commerce publishes and its Court administers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-01-4", type: "mc", marks: 1, diff: 1,
@@ -965,10 +965,10 @@
           answer: 0,
           wrong: { 1: "A jurisdiction clause chooses the court; this sentence chooses the governing law.", 2: "A reservation is made by a state joining a treaty, not by contracting parties." },
           why: "A choice of law clause names the law that governs the parties' rights and duties, removing uncertainty about which country's law applies.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
