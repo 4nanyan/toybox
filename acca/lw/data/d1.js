@@ -249,7 +249,7 @@
       answer: 0,
       wrong: { 1: "Directors act for the company, a person separate from its members, not for individual shareholders.", 2: "Creditors deal with the company; the directors are not their agents." },
       why: "The board and individual directors act for the company itself, which is a person separate from its members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -271,7 +271,7 @@
       answer: 2,
       wrong: { 0: "An agent owes fiduciary duties of loyalty, including not making a secret profit.", 1: "An agent must act with reasonable care and skill." },
       why: "An agent owes duties of obedience, care and skill, and the fiduciary duties of loyalty, including not making a secret profit. It must take care, but does not promise that the principal's contracts will be profitable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "match", marks: 1, diff: 1,
@@ -416,7 +416,7 @@
       answer: 1,
       wrong: { 0: "In Keighley Maxsted v Durant, a principal the agent had not disclosed was held unable to ratify.", 2: "Ratification needs no written agency agreement; it can even be inferred from conduct." },
       why: "Only a principal the agent claimed to act for when contracting may ratify. An agent who appeared to act for itself leaves no principal to ratify.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-04", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "Being unable to reach the owner is one of the requirements.", 2: "Acting in good faith, for the owner's benefit, is one of the requirements." },
       why: "Agency of necessity needs a real emergency, goods in the agent's hands, no way of reaching the owner, and action taken in good faith and reasonably for the owner. Payment is not a condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-06", o: "d1b", type: "match", marks: 1, diff: 1,
@@ -597,7 +597,7 @@
       answer: 1,
       wrong: { 0: "This is correct: apparent authority rests on the principal's representation to the third party.", 2: "This is correct: that is its purpose, binding the principal though the agent exceeded its actual authority." },
       why: "A third party who knows the principal has limited the agent's authority cannot say it relied on an appearance of wider authority, so apparent authority does not protect it beyond that limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -615,7 +615,7 @@
       answer: 0,
       wrong: { 1: "Authority given in words is express actual authority.", 2: "Authority implied from the circumstances is implied actual authority." },
       why: "Actual authority is either given in words (express) or implied from the circumstances. Apparent authority is the appearance of authority to a third party, not authority actually given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-06", o: "d1c", type: "match", marks: 1, diff: 1,
@@ -774,7 +774,7 @@
       answer: 0,
       wrong: { 1: "Honesty is no defence: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable.", 2: "The principal's conduct does not matter; the agent's liability does not depend on anyone's fault." },
       why: "Breach of warranty of authority does not depend on fault, so an honest belief in authority is no defence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-04", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -792,7 +792,7 @@
       answer: 2,
       wrong: { 0: "An agent who appears to contract for itself is personally liable.", 1: "An agent who expressly takes on liability is bound by that promise." },
       why: "An agent is liable where it appears to contract for itself or expressly takes on liability; otherwise, acting within authority for a named principal, the agent drops out and the principal alone is bound.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-06", o: "d1d", type: "match", marks: 1, diff: 1,

@@ -190,7 +190,7 @@
       answer: 0,
       wrong: { 1: "The secretary's apparent authority covers the administrative side only; trading contracts are for the directors.", 2: "No approval by the members was needed in Panorama: the authority comes from the secretary's role." },
       why: "In Panorama (1971) the court held that a secretary has apparent authority for contracts connected with the administrative side of the company, such as hiring cars.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-04", o: "f2a", type: "mc", marks: 1, diff: 2,
@@ -204,11 +204,11 @@
     {
       id: "f2a-05", o: "f2a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is NOT a typical duty of a company secretary?",
-      options: ["Keeping the company's statutory registers", "Filing returns and documents with the registry", "Setting the company's sales targets"],
+      options: ["Keeping the company's statutory registers", "Filing returns and documents with the Registrar of Companies", "Setting the company's sales targets"],
       answer: 2,
-      wrong: { 0: "Keeping the statutory registers is a core part of the secretary's work.", 1: "Filing returns and documents with the registry is a core part of the secretary's work." },
+      wrong: { 0: "Keeping the statutory registers is a core part of the secretary's work.", 1: "Filing returns and documents with the Registrar of Companies is a core part of the secretary's work." },
       why: "The secretary looks after the company's administration and compliance, such as registers and filings. Sales targets are a commercial matter for the directors and managers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-06", o: "f2a", type: "match", marks: 1, diff: 2,
@@ -357,11 +357,11 @@
     {
       id: "f2b-03", o: "f2b", type: "mc", marks: 1, diff: 1,
       stem: "Tomas, a qualified accountant, is employed in a company's finance team. Can he act as the company's auditor?",
-      options: ["Yes, because he is suitably qualified", "No, as he lacks independence", "Yes, if the directors approve it"],
+      options: ["Yes, because he is suitably qualified", "No, as the law makes an employee ineligible", "Yes, if the directors approve it"],
       answer: 1,
-      wrong: { 0: "Qualification is not enough: an auditor must also be independent of the company.", 2: "The directors cannot waive independence; an employee is barred whatever they approve." },
-      why: "An auditor must be independent of the company. Its officers and employees cannot act as its auditor, whatever their qualifications.",
-      rev: []
+      wrong: { 0: "Qualification is not enough: the Companies Act 2006 (s.1214) makes an officer or employee of the company ineligible.", 2: "The directors cannot waive a statutory bar; an employee is ineligible whatever they approve." },
+      why: "Under the Companies Act 2006 (s.1214), an officer or employee of a company is ineligible to be its statutory auditor, whatever their qualifications. The rule protects the auditor's independence.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-04", o: "f2b", type: "mc", marks: 1, diff: 2,
@@ -379,7 +379,7 @@
       answer: 0,
       wrong: { 1: "The auditor may attend and speak at general meetings on audit matters, but has no vote as auditor.", 2: "An auditor must be independent of the company, so it cannot also be one of its directors." },
       why: "An auditor may see the company's books, accounts and vouchers at all times and require information and explanations from officers and employees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-06", o: "f2b", type: "match", marks: 1, diff: 2,
@@ -532,7 +532,7 @@
       answer: 2,
       wrong: { 0: "This is correct: removal is by ordinary resolution of the members at a general meeting.", 1: "This is correct: a resolution to remove an auditor needs special notice." },
       why: "Only the members can remove an auditor, by ordinary resolution with special notice at a general meeting, so that directors cannot silence an awkward auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-04", o: "f2c", type: "mc", marks: 1, diff: 2,
@@ -550,7 +550,7 @@
       answer: 1,
       wrong: { 0: "The auditor may make written representations, which the company must circulate or have read out.", 2: "The auditor may attend the meeting and be heard." },
       why: "The auditor can put their case, in writing and at the meeting, but the members decide by ordinary resolution; there is no veto.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-06", o: "f2c", type: "match", marks: 1, diff: 2,

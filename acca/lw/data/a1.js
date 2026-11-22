@@ -310,21 +310,21 @@
     },
     {
       id: "a1a-03", o: "a1a", type: "mc", marks: 1, diff: 1,
-      stem: "Under the rule of law, a government minister is bound by the law in the same way as a private citizen.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is correct under the rule of law?",
+      options: ["Ministers are bound by the law just as private citizens are", "Ministers may set aside the law when acting for the public good", "Ministers are bound by the law only when Parliament is sitting"],
       answer: 0,
-      wrong: { 1: "The rule of law means no one, including the government, is above the law." },
-      why: "The rule of law requires that everyone, including those in government, is subject to the law, applied equally by independent courts.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "No one is above the law: a minister cannot set it aside for reasons of policy.", 2: "The law binds the government at all times, not only while Parliament sits." },
+      why: "The rule of law requires that everyone, including those in government, is subject to the same law, applied equally by independent courts.",
+      rev: []
     },
     {
-      id: "a1a-04", o: "a1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are features of a mixed economy?",
-      options: ["Some sectors owned or run by the state", "Private businesses trading in markets", "No role for government in setting rules"],
-      answer: [0, 1],
-      wrong: { 2: "In a mixed economy the government owns some sectors and regulates the rest." },
-      why: "A mixed economy combines private markets with state ownership or control of some sectors, and the state regulates how markets work.",
-      rev: ['solve', 'fact']
+      id: "a1a-04", o: "a1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a feature of a mixed economy?",
+      options: ["Some sectors owned or run by the state", "No state role in setting market rules", "Private businesses trading in markets"],
+      answer: 1,
+      wrong: { 0: "State ownership or control of some sectors is a defining feature of a mixed economy.", 2: "Private trading in markets is the other half of a mixed economy." },
+      why: "A mixed economy combines private markets with state ownership or control of some sectors, and the state regulates how markets work, so a state with no role in the rules is not a mixed economy.",
+      rev: []
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -482,25 +482,21 @@
     },
     {
       id: "a1b-03", o: "a1b", type: "mc", marks: 1, diff: 1,
-      stem: "The idea that liberty is safest when making the law, carrying it out and judging are in different hands is associated with Montesquieu.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "The idea that liberty is safest when making the law, carrying it out and judging are in different hands is associated with which writer?",
+      options: ["Montesquieu", "Thomas Hobbes", "Adam Smith"],
       answer: 0,
-      wrong: { 1: "Montesquieu set out the separation of powers in the eighteenth century." },
-      why: "Montesquieu argued that if the legislative, executive and judicial powers were held by the same body, liberty would be at risk, so they should be separated.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Hobbes argued for a single, undivided sovereign power, the opposite of separating powers.", 2: "Adam Smith wrote on markets and the division of labour, not the division of state power." },
+      why: "Montesquieu argued in the eighteenth century that if the legislative, executive and judicial powers were held by the same body, liberty would be at risk, so they should be separated.",
+      rev: []
     },
     {
-      id: "a1b-04", o: "a1b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following help to keep judges independent?",
-      options: [
-        "Judges cannot be removed just because the government dislikes their rulings",
-        "Judges' pay cannot be cut to punish them",
-        "Judges follow ministers' instructions in sensitive cases"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Taking instructions from ministers would destroy judicial independence." },
-      why: "Security of tenure and protected pay mean judges can rule against the government without fear for their jobs or income.",
-      rev: ['solve', 'fact']
+      id: "a1b-04", o: "a1b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT help to keep judges independent?",
+      options: ["Judges cannot be removed because the government dislikes their rulings", "Judges' pay cannot be cut to punish them", "Judges follow ministers' instructions in sensitive cases"],
+      answer: 2,
+      wrong: { 0: "Security of tenure lets judges rule against the government without fear for their jobs.", 1: "Protected pay means a judge's income cannot be used to pressure them." },
+      why: "Security of tenure and protected pay keep judges independent. Taking instructions from ministers would destroy that independence.",
+      rev: []
     },
     {
       id: "a1b-05", o: "a1b", type: "mc", marks: 1, diff: 2,
@@ -659,21 +655,21 @@
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 1, diff: 1,
-      stem: "A fine imposed on a company convicted of an offence is paid to the victim of the offence.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A company is convicted of an offence and fined. To whom is the fine paid?",
+      options: ["The victim of the offence", "The state", "The company's shareholders"],
       answer: 1,
-      wrong: { 0: "A fine is a punishment paid to the state; compensation for a victim comes from damages." },
+      wrong: { 0: "A fine punishes; a victim is compensated through a civil claim for damages.", 2: "Shareholders may bear the cost of a fine indirectly; they never receive it." },
       why: "Criminal sanctions punish the offender on behalf of society, so fines go to the state. A victim seeks compensation through a civil claim for damages.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "a1c-04", o: "a1c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are remedies a civil court may give?",
-      options: ["Damages", "An injunction", "A prison sentence"],
-      answer: [0, 1],
-      wrong: { 2: "Imprisonment is a punishment in criminal cases." },
-      why: "Civil remedies put right a wrong: damages compensate the claimant, and an injunction orders the defendant to do or stop doing something.",
-      rev: ['solve', 'fact']
+      id: "a1c-04", o: "a1c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a remedy a civil court may give?",
+      options: ["Imprisonment", "An award of damages", "An injunction"],
+      answer: 0,
+      wrong: { 1: "Damages compensate the claimant and are the usual civil remedy.", 2: "An injunction orders a defendant to do or stop doing something; it is a civil remedy." },
+      why: "Civil remedies put right a wrong: damages compensate the claimant and an injunction orders the defendant to act or stop. Imprisonment is a punishment in criminal cases.",
+      rev: []
     },
     {
       id: "a1c-05", o: "a1c", type: "match", marks: 1, diff: 1,
@@ -775,12 +771,12 @@
     },
     {
       id: "a1c-13", o: "a1c", type: "mc", marks: 1, diff: 1,
-      stem: "The same set of facts can lead to both a criminal prosecution and a civil claim.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "One act, such as careless driving that injures someone, can be both an offence and a civil wrong." },
-      why: "Criminal and civil proceedings are separate, so the state may prosecute and the victim may sue over the same events.",
-      rev: ['solve', 'fact']
+      stem: "Dara injures a pedestrian by driving carelessly. Which of the following is correct?",
+      options: ["Dara may be prosecuted, but the pedestrian then cannot sue", "The pedestrian may sue Dara, but then the state cannot prosecute", "Dara may be both prosecuted and sued over the same events"],
+      answer: 2,
+      wrong: { 0: "A prosecution does not stop the victim's civil claim; the two are separate.", 1: "A civil claim does not stop the state prosecuting the offence." },
+      why: "Criminal and civil proceedings are separate, so one act can be both an offence and a civil wrong: the state may prosecute and the victim may sue over the same events.",
+      rev: []
     },
     {
       id: "a1c-14", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -832,21 +828,21 @@
     },
     {
       id: "a1d-03", o: "a1d", type: "mc", marks: 1, diff: 1,
-      stem: "In a civil law system, a code sets out the general principles that judges apply to the facts of a case.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Codes are the core of civil law systems: judges start from the code's articles." },
+      stem: "In a civil law system, judges start from ________, which set out the general principles they apply to the facts of a case.\nWhich words correctly complete this sentence?",
+      options: ["binding earlier judgments", "comprehensive codes", "local customs"],
+      answer: 1,
+      wrong: { 0: "Binding precedent is the hallmark of common law; civil law judges start from the code.", 2: "Custom plays only a minor role; codes are the core of civil law systems." },
       why: "Civil law systems gather the law into comprehensive codes of general principles, which judges apply to the facts before them.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "a1d-04", o: "a1d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are features of a common law system?",
-      options: ["Binding precedent", "Much law made by judges deciding cases", "A single code meant to cover all private law"],
-      answer: [0, 1],
-      wrong: { 2: "A comprehensive code is the hallmark of a civil law system." },
-      why: "Common law systems develop much of their law through judges' decisions, which bind lower courts under the doctrine of precedent.",
-      rev: ['solve', 'fact']
+      id: "a1d-04", o: "a1d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a feature of a common law system?",
+      options: ["Binding precedent", "One code covering all private law", "Much law made by judges deciding cases"],
+      answer: 1,
+      wrong: { 0: "Under binding precedent lower courts must follow higher courts' decisions: a core common law feature.", 2: "Judge-made law is central to common law systems." },
+      why: "Common law systems develop much of their law through judges' decisions, which bind lower courts under precedent. A comprehensive code is the hallmark of a civil law system.",
+      rev: []
     },
     {
       id: "a1d-05", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -1069,21 +1065,21 @@
     },
     {
       id: "a1e-03", o: "a1e", type: "mc", marks: 1, diff: 1,
-      stem: "Ijma refers to the consensus of qualified Islamic scholars on a point of law.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Ijma is indeed scholarly consensus, a secondary source of Sharia." },
-      why: "Ijma is the agreement of qualified jurists on a legal question; it ranks after the Qur'an and Sunnah.",
-      rev: ['solve', 'fact']
+      stem: "What does ijma mean in Sharia?",
+      options: ["Reasoning by analogy from a ruling in the Qur'an or Sunnah", "The recorded sayings and practice of the Prophet", "The agreement of qualified jurists on a point of law"],
+      answer: 2,
+      wrong: { 0: "Reasoning by analogy is qiyas, another secondary source.", 1: "The Prophet's sayings and practice are the Sunnah, a primary source." },
+      why: "Ijma is the consensus of qualified jurists on a legal question; it is a secondary source, ranking after the Qur'an and Sunnah.",
+      rev: []
     },
     {
-      id: "a1e-04", o: "a1e", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are primary sources of Sharia?",
+      id: "a1e-04", o: "a1e", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a primary source of Sharia?",
       options: ["The Qur'an", "The Sunnah", "Ijma"],
-      answer: [0, 1],
-      wrong: { 2: "Ijma, the consensus of scholars, is a secondary source." },
-      why: "The Qur'an and the Sunnah are the primary sources; ijma and qiyas are derived from them.",
-      rev: ['solve', 'fact']
+      answer: 2,
+      wrong: { 0: "The Qur'an is the first primary source of Sharia.", 1: "The Sunnah, the Prophet's sayings and practice, is a primary source." },
+      why: "The Qur'an and the Sunnah are the primary sources; ijma, the consensus of scholars, and qiyas are secondary sources derived from them.",
+      rev: []
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 1, diff: 2,

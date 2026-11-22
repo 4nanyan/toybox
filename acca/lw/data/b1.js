@@ -290,12 +290,12 @@
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "The CISG applies to a sale of shares in a company.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following sales is governed by the CISG, assuming its other conditions are met?",
+      options: ["A sale of shares in a listed company", "A sale of looms to a textile mill", "A sale of foreign currency"],
       answer: 1,
-      wrong: { 0: "Sales of stocks, shares, investment securities, negotiable instruments and money are expressly excluded." },
-      why: "Shares are not goods for the CISG's purposes; the Convention excludes sales of securities and money.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Sales of stocks, shares and investment securities are expressly excluded.", 2: "Sales of money are expressly excluded." },
+      why: "Looms are goods sold between businesses, an ordinary CISG sale. Shares are not goods for the CISG's purposes: it excludes sales of securities, negotiable instruments and money.",
+      rev: []
     },
     {
       id: "b1a-03", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -311,13 +311,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b1a-04", o: "b1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following sales are excluded from the CISG?",
-      options: ["A sale by auction", "A sale of machine parts to a factory", "A sale of an aircraft"],
-      answer: [0, 2],
-      wrong: { 1: "A business sale of machine parts is an ordinary sale of goods within the CISG." },
-      why: "Sales by auction and sales of ships, vessels, hovercraft or aircraft are among the sales the CISG lists as excluded.",
-      rev: ['solve', 'fact']
+      id: "b1a-04", o: "b1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following sales is excluded from the CISG?",
+      options: ["A sale of an aircraft", "A sale of machine parts to a factory", "A sale of steel to a shipbuilder"],
+      answer: 0,
+      wrong: { 1: "A business sale of machine parts is an ordinary sale of goods within the CISG.", 2: "Steel bought to build a ship is ordinary goods; only the sale of a ship or vessel itself is excluded." },
+      why: "Sales of ships, vessels, hovercraft or aircraft are among the sales the CISG lists as excluded, alongside sales by auction and of electricity.",
+      rev: []
     },
     {
       id: "b1a-05", o: "b1a", type: "match", marks: 1, diff: 2,
@@ -449,12 +449,12 @@
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "The CISG applies only if both parties are companies.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Whether parties are companies, traders or private persons is not taken into account; only consumer purchases are excluded, by their purpose." },
-      why: "The CISG ignores the civil or commercial character of the parties; it looks at places of business and the kind of sale.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is correct about the CISG's scope?",
+      options: ["It applies only where both parties are incorporated companies", "It applies to all purchases made by private persons", "It does not ask whether the parties are companies or traders"],
+      answer: 2,
+      wrong: { 0: "The civil or commercial character of the parties is not taken into account.", 1: "Goods bought for personal, family or household use are excluded." },
+      why: "The CISG ignores the civil or commercial character of the parties; it looks at their places of business and the kind of sale. Only consumer purchases are excluded, by their purpose.",
+      rev: []
     },
     // b1b: general rules
     {
@@ -468,12 +468,12 @@
     },
     {
       id: "b1b-02", o: "b1b", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, a contract of sale must be concluded in writing.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the CISG, which of the following is correct about the form of a contract of sale?",
+      options: ["It must be made or evidenced in writing", "It need not be in writing or any set form", "It must be signed by both parties before delivery"],
       answer: 1,
-      wrong: { 0: "The CISG requires no writing or other form, unless a state's Article 96 declaration applies." },
-      why: "Freedom of form: a contract need not be made or evidenced in writing and may be proved by any means, including witnesses.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Freedom of form: no writing is needed unless a state's Article 96 declaration applies.", 2: "No signature or other formality is required." },
+      why: "Freedom of form: a contract need not be made or evidenced in writing and may be proved by any means, including witnesses, unless an Article 96 declaration applies.",
+      rev: []
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -489,17 +489,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b1b-04", o: "b1b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following bind the parties to a CISG contract?",
-      options: [
-        "A usage they have agreed to",
-        "A local custom in the buyer's town that the seller could not know of",
-        "A practice they have established between themselves"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "An unagreed usage binds only if the parties knew or ought to have known of it and it is widely known and regularly observed in their trade." },
-      why: "Parties are bound by usages they agreed to and by practices established between themselves.",
-      rev: ['solve', 'fact']
+      id: "b1b-04", o: "b1b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT bind the parties to a CISG contract?",
+      options: ["A usage they have agreed to", "A practice they have established between themselves", "A local custom the seller could not know of"],
+      answer: 2,
+      wrong: { 0: "Parties are bound by any usage they have agreed to.", 1: "Practices the parties have established between themselves bind them." },
+      why: "Parties are bound by agreed usages and their own practices. An unagreed usage binds only if they knew or ought to have known of it and it is widely known and regularly observed in their trade.",
+      rev: []
     },
     {
       id: "b1b-05", o: "b1b", type: "match", marks: 1, diff: 3,
@@ -630,12 +626,12 @@
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, a contract can be changed or ended by the mere agreement of the parties.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the CISG, a contract may be modified or terminated by ________.\nWhich words correctly complete this sentence?",
+      options: ["the parties' agreement alone", "an agreement made in writing only", "an order of a court only"],
       answer: 0,
-      wrong: { 1: "The CISG lets parties modify or end a contract by agreement alone, though a written clause requiring changes in writing must generally be respected." },
-      why: "Freedom of form extends to changes: mere agreement is enough to modify or terminate a contract.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Freedom of form covers changes too; writing is needed only where the contract itself requires changes in writing.", 2: "The parties may change or end their contract themselves, without a court." },
+      why: "Freedom of form extends to changes: mere agreement is enough to modify or terminate a contract, though a written clause requiring changes in writing must generally be respected.",
+      rev: []
     },
     // b1c: offers
     {
@@ -649,12 +645,12 @@
     },
     {
       id: "b1c-02", o: "b1c", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, a proposal made to the public at large is in general only an invitation to make offers.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "A proposal not addressed to specific persons is only an invitation, unless its maker clearly indicates otherwise." },
-      why: "An offer must be addressed to one or more specific persons; general proposals are treated as invitations to make offers.",
-      rev: ['solve', 'fact']
+      stem: "Under the CISG, how is a proposal made to the public at large, such as an advertisement in a trade journal, generally treated?",
+      options: ["As an offer to anyone who replies", "As an offer open for a reasonable time", "As an invitation to make offers"],
+      answer: 2,
+      wrong: { 0: "A proposal not addressed to specific persons is not an offer unless its maker clearly says so.", 1: "A general proposal is not an offer at all, so no period of being open arises." },
+      why: "An offer must be addressed to one or more specific persons; general proposals are only invitations to make offers, unless the maker clearly indicates otherwise.",
+      rev: []
     },
     {
       id: "b1c-03", o: "b1c", type: "mc", marks: 1, diff: 2,
@@ -666,17 +662,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b1c-04", o: "b1c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following make a CISG offer irrevocable?",
-      options: [
-        "It states that it is irrevocable",
-        "It was sent by registered post",
-        "The offeree reasonably relied on it as irrevocable and acted on it"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "The means of sending an offer does not affect whether it can be revoked." },
-      why: "An offer cannot be revoked if it indicates that it is irrevocable, or if the offeree reasonably relied on it as irrevocable and acted in reliance.",
-      rev: ['solve', 'fact']
+      id: "b1c-04", o: "b1c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT make a CISG offer irrevocable?",
+      options: ["The offer states that it is irrevocable", "The offer was sent by registered post", "The offeree reasonably relied on it as irrevocable and acted on it"],
+      answer: 1,
+      wrong: { 0: "An offer that indicates it is irrevocable cannot be revoked.", 2: "Reasonable reliance on an offer as irrevocable, and acting on it, makes it irrevocable." },
+      why: "An offer cannot be revoked if it indicates that it is irrevocable, or if the offeree reasonably relied on it as irrevocable and acted in reliance. The means of sending it does not matter.",
+      rev: []
     },
     {
       id: "b1c-05", o: "b1c", type: "match", marks: 1, diff: 2,
@@ -803,12 +795,12 @@
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, an oral offer must be accepted immediately unless the circumstances indicate otherwise.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the CISG, when must an oral offer be accepted, unless the circumstances indicate otherwise?",
+      options: ["Immediately", "Within a reasonable time", "Within seven days"],
       answer: 0,
-      wrong: { 1: "The CISG expressly provides that an oral offer must be accepted immediately unless the circumstances show otherwise." },
-      why: "An oral offer lapses if not accepted at once, unless the circumstances show that more time was intended.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "A reasonable time applies where an offer is not oral and fixes no time.", 2: "The CISG sets no fixed number of days for accepting an oral offer." },
+      why: "The CISG provides that an oral offer must be accepted immediately unless the circumstances show that more time was intended.",
+      rev: []
     },
     // b1d: acceptance
     {
@@ -822,12 +814,12 @@
     },
     {
       id: "b1d-02", o: "b1d", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, an acceptance sent by post takes effect when it is posted.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The CISG has no posting rule: acceptance takes effect when the indication of assent reaches the offeror." },
-      why: "A CISG acceptance becomes effective when it reaches the offeror, within the time fixed or a reasonable time.",
-      rev: ['solve', 'fact']
+      stem: "Under the CISG, when does an acceptance sent by post take effect?",
+      options: ["When it is posted", "When the offeror has read and noted it", "When it reaches the offeror"],
+      answer: 2,
+      wrong: { 0: "The CISG has no posting rule: acceptance takes effect on reaching the offeror.", 1: "Reaching the offeror is enough; the offeror need not have read it." },
+      why: "A CISG acceptance becomes effective when the indication of assent reaches the offeror, within the time fixed or a reasonable time.",
+      rev: []
     },
     {
       id: "b1d-03", o: "b1d", type: "mc", marks: 1, diff: 1,
@@ -839,13 +831,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b1d-04", o: "b1d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following can be an acceptance under the CISG?",
-      options: ["A statement indicating assent", "Silence alone", "Conduct indicating assent"],
-      answer: [0, 2],
-      wrong: { 1: "Silence or inactivity does not in itself amount to acceptance." },
-      why: "A statement made by, or other conduct of, the offeree indicating assent to an offer is an acceptance.",
-      rev: ['solve', 'fact']
+      id: "b1d-04", o: "b1d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT an acceptance under the CISG?",
+      options: ["A statement indicating assent", "Conduct indicating assent", "Silence alone"],
+      answer: 2,
+      wrong: { 0: "A statement by the offeree indicating assent is an acceptance.", 1: "Conduct indicating assent, such as dispatching goods, can be an acceptance." },
+      why: "A statement made by, or other conduct of, the offeree indicating assent is an acceptance. Silence or inactivity does not in itself amount to acceptance.",
+      rev: []
     },
     {
       id: "b1d-05", o: "b1d", type: "match", marks: 1, diff: 1,
@@ -972,12 +964,12 @@
     },
     {
       id: "b1d-15", o: "b1d", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, an offeree who decides to accept but tells no one has accepted the offer.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Assent must be indicated by a statement or conduct and must reach the offeror; a private decision does nothing." },
-      why: "Acceptance needs an indication of assent that reaches the offeror, so an uncommunicated decision forms no contract.",
-      rev: ['solve', 'fact']
+      stem: "Pia's firm receives an offer from a CISG seller. Pia decides to accept but tells no one and does nothing.\nWhich of the following is correct?",
+      options: ["No contract is formed: no assent reached the seller", "A contract was formed when Pia decided to accept", "A contract is formed once the time for acceptance ends"],
+      answer: 0,
+      wrong: { 1: "A private decision is not an indication of assent and never reaches the offeror.", 2: "Silence or inactivity does not in itself amount to acceptance." },
+      why: "Acceptance needs an indication of assent, by statement or conduct, that reaches the offeror, so an uncommunicated decision forms no contract.",
+      rev: []
     },
     // b1e: ICC Incoterms
     {
@@ -991,12 +983,12 @@
     },
     {
       id: "b1e-02", o: "b1e", type: "mc", marks: 1, diff: 1,
-      stem: "Incoterms decide when ownership of the goods passes from seller to buyer.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following do Incoterms NOT deal with?",
+      options: ["When risk in the goods passes", "When ownership of the goods passes", "Who pays the costs of carrying the goods"],
       answer: 1,
-      wrong: { 0: "Incoterms deal with delivery, costs, risk and duties such as customs; ownership is left to the contract and the applicable law." },
-      why: "Risk and ownership are different: Incoterms fix when risk passes but say nothing about transfer of title.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Fixing when risk passes is a core function of every Incoterms rule.", 2: "Incoterms allocate costs such as carriage between seller and buyer." },
+      why: "Incoterms deal with delivery, costs, risk and duties such as customs clearance. Transfer of ownership is left to the contract and the applicable law.",
+      rev: []
     },
     {
       id: "b1e-03", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1008,13 +1000,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b1e-04", o: "b1e", type: "mr", marks: 1, diff: 1,
-      stem: "Under which TWO Incoterms rules must the seller take out insurance for the buyer?",
-      options: ["CIF", "FOB", "CIP"],
-      answer: [0, 2],
-      wrong: { 1: "Under FOB the seller has no duty to insure; the buyer arranges carriage and any insurance." },
+      id: "b1e-04", o: "b1e", type: "mc", marks: 1, diff: 1,
+      stem: "Under which Incoterms rule must the seller take out insurance for the buyer?",
+      options: ["CIP", "FOB", "FCA"],
+      answer: 0,
+      wrong: { 1: "Under FOB the seller has no duty to insure; the buyer arranges carriage and any insurance.", 2: "Under FCA the seller hands the goods to the buyer's carrier and has no duty to insure." },
       why: "CIF and CIP are the only rules that oblige the seller to insure; CIP requires the higher level of cover.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b1e-05", o: "b1e", type: "match", marks: 1, diff: 2,
@@ -1129,12 +1121,12 @@
     },
     {
       id: "b1e-15", o: "b1e", type: "mc", marks: 1, diff: 2,
-      stem: "Under Incoterms 2020, CIP requires a higher minimum level of insurance cover than CIF.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Incoterms 2020 raised the minimum cover for CIP, while CIF kept the lower minimum." },
+      stem: "Under Incoterms 2020, which of the following is correct about the minimum insurance the seller must buy?",
+      options: ["CIF and CIP require the same minimum cover", "CIF requires wider cover than CIP", "CIP requires wider cover than CIF"],
+      answer: 2,
+      wrong: { 0: "Incoterms 2020 raised the minimum cover for CIP, while CIF kept the lower minimum.", 1: "It is the other way round: CIP needs the wider cover." },
       why: "Under Incoterms 2020, CIP requires wide cover (Institute Cargo Clauses (A)), while CIF requires only the minimum (Clauses (C)), unless the parties agree otherwise.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b1e-16", o: "b1e", type: "mc", marks: 1, diff: 1,
