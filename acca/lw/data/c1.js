@@ -593,7 +593,7 @@
     },
     {
       id: "c1b-05", o: "c1b", type: "mr", marks: 1, diff: 2,
-      stem: "A payer and a payee bank with two different banks. Which TWO are always involved in a credit transfer between them?",
+      stem: "A payer and a payee use two different banks. Which TWO are always involved in a credit transfer between them?",
       options: ["The originator", "An intermediary bank", "The beneficiary's bank"],
       answer: [0, 2],
       wrong: { 1: "An intermediary is needed only where the two banks have no direct link." },
@@ -710,5 +710,189 @@
       cols: ["Credit transfer", "Debit transfer"],
       answer: [0, 1, 0, 1],
       why: "Where the payer instructs its bank (a one-off order or a standing order), it is a credit transfer. Where the payee draws the money under the payer's authority, it is a debit transfer.",
+      rev: []
+    },
+    // c1c: UNCITRAL Model Law on International Credit Transfers
+    {
+      id: "c1c-01", o: "c1c", type: "mc", marks: 1, diff: 1,
+      stem: "Under the Model Law, a receiving bank that must execute a payment order is in principle required to do so on the day the order is ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["dated", "received", "paid for"],
+      answer: 1,
+      wrong: { 0: "The date written on an order is not the test; the day the bank receives it is.", 2: "The sender's payment falls due on the execution date; execution does not wait for it." },
+      why: "The Model Law's starting point is that a receiving bank executes an order on the day it receives it, unless a later execution date is given.",
+      rev: []
+    },
+    {
+      id: "c1c-02", o: "c1c", type: "mc", marks: 1, diff: 1,
+      stem: "The Model Law on International Credit Transfers applies where a sending bank and its receiving bank are in ________ States.\nWhich word(s) correctly complete this sentence?",
+      options: ["the same", "neighbouring", "different"],
+      answer: 2,
+      wrong: { 0: "A transfer wholly within one State is not international and falls outside the Model Law.", 1: "The States need not share a border; they need only be different." },
+      why: "The Model Law covers international credit transfers: those in which any sending bank and its receiving bank are in different States.",
+      rev: []
+    },
+    {
+      id: "c1c-03", o: "c1c", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? Under the Model Law, a sender must pay the receiving bank for a payment order as soon as it sends the order, whether or not the bank accepts it.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "The obligation to pay arises only when the receiving bank accepts the order, and is due on the execution date." },
+      why: "A sender becomes obliged to pay the receiving bank when that bank accepts the order, but payment is not due until the beginning of the execution date.",
+      rev: []
+    },
+    {
+      id: "c1c-04", o: "c1c", type: "mc", marks: 1, diff: 1,
+      stem: "Under the Model Law, when is a credit transfer completed?",
+      options: [
+        "When the beneficiary's bank accepts the payment order for the beneficiary",
+        "When the originator's bank debits the originator's account",
+        "When the beneficiary is told the money is on its way"
+      ],
+      answer: 0,
+      wrong: { 1: "Debiting the originator happens at the start of the chain.", 2: "Being told about the payment does not complete it." },
+      why: "Completion comes when the beneficiary's bank accepts a payment order for the beneficiary; that bank then owes the beneficiary the amount.",
+      rev: []
+    },
+    {
+      id: "c1c-05", o: "c1c", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO duties does a receiving bank, other than the beneficiary's bank, owe once it accepts a payment order?",
+      options: [
+        "Issue its own payment order consistent with the one received",
+        "Check that the beneficiary has delivered the goods",
+        "Issue that order within the time the Model Law requires"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Banks carry out payment orders; they do not police the underlying sale." },
+      why: "A receiving bank that accepts an order must pass on a matching order to the beneficiary's bank or a suitable intermediary, within the time limits the Model Law sets.",
+      rev: []
+    },
+    {
+      id: "c1c-06", o: "c1c", type: "match", marks: 1, diff: 2,
+      stem: "Match each event to the remedy the Model Law gives.",
+      rows: ["The transfer is completed late", "The transfer is never completed"],
+      cols: ["Refund with interest to the sender", "Interest to the beneficiary for the delay"],
+      answer: [1, 0],
+      why: "A failed transfer triggers the money-back guarantee: refunds with interest along the chain. A late but completed transfer makes the bank that caused the delay pay the beneficiary interest.",
+      rev: []
+    },
+    {
+      id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Quillon Ltd orders its bank, Arden Bank, to pay €80,000 to Rasmus GmbH abroad. Arden accepts and sends the order through Brisk Bank, an intermediary Arden chose. Brisk sends the money to the wrong bank, and the transfer is never completed. What can Quillon do under the Model Law?",
+      options: [
+        "Claim only from Brisk Bank, as Brisk made the error",
+        "Claim a refund of €80,000 with interest from Arden Bank",
+        "Nothing, as the originator bears the risk of a failed transfer",
+        "Claim the €80,000 from Rasmus GmbH, the intended beneficiary"
+      ],
+      answer: 1,
+      wrong: { 0: "The originator's own bank must refund it; Arden then recovers from Brisk.", 2: "The money-back guarantee puts the risk of a failed transfer on the banks, not the originator.", 3: "Rasmus never received the money, so it has nothing to repay." },
+      why: "If a credit transfer is not completed, the originator's bank must refund the originator what it paid, with interest, and each receiving bank refunds its own sender.",
+      rev: []
+    },
+    {
+      id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Teodor Freight pays a supplier abroad by credit transfer. Calder Bank, an intermediary, holds the order for four days before passing it on, so the transfer is completed four days late. Which statement is correct under the Model Law?",
+      options: [
+        "The originator's bank must refund the whole amount, as the transfer was late",
+        "The supplier may refuse the payment and demand a new transfer",
+        "No bank is liable, as the transfer was completed in the end",
+        "Calder Bank must pay the supplier interest for the four days' delay"
+      ],
+      answer: 3,
+      wrong: { 0: "A refund is due only if the transfer is not completed; this one was completed, though late.", 1: "Nothing in the Model Law lets the beneficiary reject a completed transfer.", 2: "A bank that causes delay pays interest even though the transfer is completed." },
+      why: "Where a transfer is completed late, the receiving bank that caused the delay must pay the beneficiary interest on the amount for the period of delay it caused.",
+      rev: []
+    },
+    {
+      id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about the Model Law on International Credit Transfers.\n1. Most of its rules may be varied by agreement between the parties concerned.\n2. An originator's bank may generally contract out of its duty to refund the originator if the transfer is not completed.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: the money-back guarantee cannot generally be varied by agreement.", 2: "Statement 2 is wrong: the refund duty is one of the rules the parties cannot generally exclude.", 3: "Statement 1 is correct: the Model Law generally allows the parties to agree otherwise." },
+      why: "The Model Law lets the parties vary most of its rules by agreement, but the originator's bank's duty to refund on a failed transfer is protected from being contracted out of.",
+      rev: []
+    },
+    {
+      id: "c1c-10", o: "c1c", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO statements about payment orders under the Model Law are correct?",
+      options: [
+        "A sender may revoke an order at any time until the beneficiary withdraws the money",
+        "A revocation works only if it arrives in time for the bank to cancel before execution",
+        "A sender is never bound by an order that it did not personally issue",
+        "A sender may be bound by an order the bank checked under an agreed, commercially reasonable authentication procedure",
+        "A receiving bank may ignore an order it does not wish to execute, without giving notice"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Once an order has been executed it is too late to revoke it.", 2: "A sender is bound by orders issued by those with authority to bind it, and possibly by orders checked under an agreed authentication procedure.", 4: "A bank that rejects an order must give notice of the rejection." },
+      why: "A revocation must reach the bank in time to stop execution. Where sender and bank agreed a commercially reasonable authentication procedure and the bank followed it, the purported sender is generally bound.",
+      rev: []
+    },
+    {
+      id: "c1c-11", o: "c1c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the Model Law true or false?",
+      rows: [
+        "A sender's payment to the receiving bank is not due until the execution date begins",
+        "The beneficiary's bank must place the funds at the beneficiary's disposal once it accepts the order",
+        "Each receiving bank must refund its own sender if the transfer is not completed",
+        "The Model Law applies in the same way to direct debits"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 1],
+      why: "Payment by the sender is due from the execution date; the beneficiary's bank must make the funds available; refunds run back along the chain. The Model Law covers credit transfers only, not debit transfers.",
+      rev: []
+    },
+    {
+      id: "c1c-12", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a duty or rule under the Model Law on International Credit Transfers?",
+      options: [
+        "A bank that accepts an order must issue a matching order onwards",
+        "A bank must check that the originator really owes the beneficiary the money",
+        "The originator's bank must refund the originator if the transfer is not completed",
+        "A bank that causes late completion pays interest for the delay"
+      ],
+      answer: 1,
+      wrong: { 0: "This is a receiving bank's main duty once it accepts an order.", 2: "This is the money-back guarantee.", 3: "This is the remedy for delay." },
+      why: "Banks carry out payment orders as given; why the money is owed is a matter between originator and beneficiary, not something the banks must check.",
+      rev: []
+    },
+    {
+      id: "c1c-13", o: "c1c", type: "mc", marks: 2, diff: 3,
+      stem: "Dunmore Bank, an intermediary, delays a credit transfer by two days through an ordinary clerical error. The beneficiary, Ysolde Foods, loses a profitable contract because the money arrived late. What can Ysolde usually claim from Dunmore Bank under the Model Law?",
+      options: [
+        "Its full loss of profit on the contract",
+        "Interest on the amount for the two days' delay",
+        "Twice the amount of the transfer as a penalty",
+        "Nothing, as only the originator may claim against banks"
+      ],
+      answer: 1,
+      wrong: { 0: "The interest remedy is generally exclusive; wider losses are open only if the bank intended loss or acted recklessly knowing loss was likely.", 2: "The Model Law has no penalty of this kind.", 3: "The beneficiary itself can claim interest from the bank that caused the delay." },
+      why: "For late completion the bank at fault pays the beneficiary interest for the delay, and this remedy is generally exclusive unless the bank acted with intent to cause loss or recklessly.",
+      rev: []
+    },
+    {
+      id: "c1c-14", o: "c1c", type: "mc", marks: 2, diff: 3,
+      stem: "Esk Bank receives a payment order from Garron Bank and, as payment for it, debits the account Garron holds with Esk. What is the effect under the Model Law?",
+      options: [
+        "Esk Bank has accepted the order and must now execute it",
+        "Esk Bank may still reject the order without giving notice",
+        "The credit transfer is now complete",
+        "Garron Bank may still revoke the order at any time"
+      ],
+      answer: 0,
+      wrong: { 1: "Debiting the sender's account counts as acceptance, so the bank can no longer simply reject it.", 2: "Completion needs acceptance by the beneficiary's bank; Esk is a bank further up the chain.", 3: "A revocation is effective only if it arrives in time to stop execution." },
+      why: "A receiving bank accepts an order when, among other things, it debits the sender's account with it as payment for the order. Once it has accepted, it must execute the order.",
+      rev: []
+    },
+    {
+      id: "c1c-15", o: "c1c", type: "match", marks: 2, diff: 2,
+      stem: "Match each duty under the Model Law to the party that owes it.",
+      rows: [
+        "Issue a matching order to the next bank in time",
+        "Pay the receiving bank once it accepts the order",
+        "Place the funds at the beneficiary's disposal"
+      ],
+      cols: ["Sender", "Intermediary bank", "Beneficiary's bank"],
+      answer: [1, 0, 2],
+      why: "An intermediary, as a receiving bank, must pass on a matching order in time; a sender must pay for an accepted order; the beneficiary's bank must make the funds available to the beneficiary.",
       rev: []
     },

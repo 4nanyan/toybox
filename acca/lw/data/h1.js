@@ -174,7 +174,7 @@
       icon: "shield",
       points: [
         { h: "Risk-based approach", t: "A business must **identify and assess** the money laundering risks it faces and match its controls to them: **more effort where the risk is higher**, less where it is lower." },
-        { h: "Risk assessment", t: "The firm's **risk assessment** looks at its **customers**, the **countries** it deals with, its **products and services**, its **transactions** and its **delivery channels**, such as dealing with clients it never meets. It is **written down** and kept up to date." },
+        { h: "Risk assessment", t: "The firm's **risk assessment** looks at its **customers**, the **countries** it deals with, its **products and services**, its **transactions** and its **delivery channels**, such as clients it never meets. It is **written down** and kept up to date." },
         { h: "Policies and controls", t: "The firm sets **written policies, controls and procedures** covering customer checks, reporting, record keeping, monitoring and communication, in proportion to its size and risks, and **approved by senior management**." },
         { h: "Nominated officer", t: "A **nominated officer** (money laundering reporting officer, MLRO) receives staff **suspicion reports**, decides whether to pass them to the national **financial intelligence unit**, and is the contact for the authorities." },
         { h: "Senior responsibility", t: "A member of **senior management** or the board is responsible for compliance. The tone set at the top decides whether staff take the rules seriously." },
