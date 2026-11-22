@@ -685,7 +685,7 @@
             'Current liabilities = $36 + $5 + $10 = $51; total capital and liabilities = $115 + $40 + $51 = $206.'
           ],
           why: 'Goods the owner takes are drawings. A loan repaid in instalments is split: what falls due within twelve months is current, the rest non-current. The closing allowance is deducted from receivables, and the statement balances because capital equals net assets.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-03-2', type: 'match', marks: 4, diff: 2,
@@ -703,7 +703,7 @@
           cols: ['Yes', 'No'],
           answer: [0, 0, 0, 1, 1, 0, 1, 1],
           why: 'Current liabilities are amounts owed and due within twelve months: payables, accruals for electricity and interest, and the next loan instalment. Later instalments are non-current, prepaid rent and cash are current assets, and the allowance is deducted from receivables.',
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: 'mtq-g1-03-3', type: 'fill', marks: 5, diff: 2, unit: "$'000",
@@ -734,10 +734,10 @@
             'Loan interest = $50 x 8% x 6/12 = $2.'
           ],
           why: 'Under the accruals concept each expense is the cost of the year: prepaid rent comes out, the unpaid bill and interest go in. A fall in the allowance is credited against the irrecoverable debts expense. Goods taken by the owner leave purchases, not sales.',
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

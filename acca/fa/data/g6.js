@@ -500,7 +500,7 @@
             "Margin = $59 / $295 = 20%: a 25% mark-up on cost is a margin of 25/125 of sales."
           ],
           why: "The payables control finds purchases: what was paid plus what is still owed at the end, less what was owed at the start. Goods the owner takes are drawings, so they leave cost of sales. A mark-up is on cost, a margin on sales.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g6-01-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
@@ -534,7 +534,7 @@
             "Credit sales = $166 + $2 + $24 - $18 = $174."
           ],
           why: "The missing receipt is the figure that makes the bank summary reach its known closing balance. In the receivables control, credit sales are the balancing figure: what was collected, written off or still owed at the end, less what was owed at the start.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g6-01-3", type: "mc", marks: 2, diff: 2,
@@ -543,7 +543,7 @@
           answer: 3,
           wrong: { 0: "This adds the trade payables of $21,000 as if they were an asset, instead of deducting them.", 1: "This leaves out the shop equipment of $40,000, a non-current asset.", 2: "This leaves out the cash float of $1,000 in the till." },
           why: "By the accounting equation, capital equals net assets: inventory $32,000 + receivables $18,000 + float $1,000 + bank $9,000 + equipment $40,000 - payables $21,000 = $79,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g6-01-4", type: "match", marks: 3, diff: 1,
@@ -559,10 +559,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0, 1, 1],
           why: "The receivables control records what credit customers owe: credit sales in, and receipts and debts written off out. Cash sales never create a receivable, an allowance is kept in its own account, and payments to suppliers belong in the payables control.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
