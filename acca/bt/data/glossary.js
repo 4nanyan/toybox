@@ -2,6 +2,7 @@
 // acca/tools/build_glossary.js from the terms of the lessons; definitions in plain English (FORMAT.md, "Glossary").
 // plain: 1 once a definition has been rewritten in plain English and reviewed. p: the part that first teaches it.
 // tap: 0 for an everyday word that is not marked in the text (it stays in the part's list of key terms).
+// kt, kd: the Korean term and a short Korean explanation, shown when the app's language is Korean.
 window.ACCA_BT_GLOSS = [
   {"t":"Organisation","d":"A group of people working together towards shared aims, which checks and controls how well it does and has a clear line between itself and the world outside.","p":"a1","plain":1,"kt":"조직","kd":"공동 목표를 위해 함께 일하고, 성과를 점검·통제하며 외부와 경계가 분명한 사람들의 집단."},
   {"t":"Synergy","d":"When people or parts working together achieve more than they would by working separately (often put as 2 + 2 = 5).","p":"a1","plain":1,"kt":"시너지(상승효과)","kd":"함께 일할 때 따로 일할 때보다 더 큰 성과를 내는 것(2+2=5)."},

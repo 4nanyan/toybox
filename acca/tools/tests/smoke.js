@@ -89,7 +89,7 @@ async function answer(page, bad) {
   await page.evaluate(() => {
     const run = JSON.parse(localStorage.getItem('acca-' + document.body.dataset.paper + '-mock-v1')), D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], find = {};
     Object.values(D).forEach(d => { (d.questions || []).forEach(q => { find[q.id] = q; }); (d.mtq || []).forEach(m => { find[m.id] = m; }); });
-    const key = q => (q.type === 'num' ? String(q.answer.value) : q.answer);
+    const key = q => (q.type === 'num' ? String(q.answer.value) : q.type === 'fill' ? q.lines.map(l => (!l.gap ? null : l.gap.choose ? l.gap.answer : String(l.gap.value))) : q.answer);
     run.resps = run.items.map(it => (it.s === 'A' ? key(find[it.id]) : find[it.id].items.map(key)));
     localStorage.setItem('acca-' + document.body.dataset.paper + '-mock-v1', JSON.stringify(run));
   });

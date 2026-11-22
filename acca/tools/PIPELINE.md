@@ -15,6 +15,8 @@ As of 2026-11-22 (UTC):
   35 objective test questions + 2 multi-task questions, 100 marks).
 - **LW** (Global variant): complete and live (103 outcomes, 1,525 questions, 18 multi-task questions; the mock is
   the real exam: 45 objective test questions + 5 multi-task questions, 100 marks).
+- **Calibration** (2026-11-22): MA, FA and LW compared with ACCA's specimens and examiner's reports and strengthened
+  (ROADMAP.md, "Calibration"); fill tasks for MA and FA Section B; LW format follows ACCA's LW-GLO items.
 - **Next**: a fix pass on the live BT and FA parts where check_paper.js warns that the key is too often the longest
   option, with a second blind solve of the changed items. Then a paper chosen by the owner (the next Applied Skills
   papers need their own question shapes: a marking-guide format for written answers).

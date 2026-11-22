@@ -2,6 +2,7 @@
 // acca/tools/build_glossary.js from the terms of the lessons; definitions in plain English (FORMAT.md, "Glossary").
 // plain: 1 once a definition has been rewritten in plain English and reviewed. p: the part that first teaches it.
 // tap: 0 for an everyday word that is not marked in the text (it stays in the part's list of key terms).
+// kt, kd: the Korean term and a short Korean explanation, shown when the app's language is Korean.
 window.ACCA_MA_GLOSS = [
   {"t":"Management accounting","d":"Giving managers the figures and facts they need to plan, to keep things on track and to make decisions.","p":"a1","plain":1,"kt":"관리회계","kd":"경영자가 계획·통제·의사결정에 필요한 수치와 정보를 제공하는 것."},
   {"t":"Cost accounting","d":"Working out what products, services, departments and activities cost, for example to value inventory and set prices.","p":"a1","plain":1,"kt":"원가회계","kd":"제품·서비스·부문·활동의 원가를 산정하는 것. 재고 평가와 가격 결정 등에 쓰임."},

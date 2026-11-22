@@ -863,6 +863,35 @@ never entered into force); English common-law rules are named as such where civi
 - Still open: across the paper the key is option D in only 15% of mc questions (166 of 1,073); practice shuffles the
   options but the mock shows them as stored, so a fix pass is due with the length check on BT and FA.
 
+**Calibration against ACCA's own material (MA, FA, LW; 2026-11-22, UTC).** Asked by the owner: the app should be enough
+to pass without a course. Three agents read ACCA's specimen exams and answers, extra multi-task questions and the
+examiner's reports (MA 2021-25, FA 2020-24, LW-GLO 2020-24; the specimen question papers of MA and FA could not be
+opened, only their answers) and compared them with the bank (findings in their words; nothing copied). Verdicts
+(moderate confidence): Section A about as hard as the exam (FA a little easier); Section B clearly lighter and
+differently shaped in MA and FA; LW as hard on applying law but easier on exact UK detail. What changed:
+- A fifth kind of question, `fill` (engine.js; FORMAT.md "Fill"): a statement or working with gaps to type or choose,
+  part marks gap by gap, as the specimens' big tasks are. MA and FA multi-task questions may use it and Yes/No grids
+  of up to 16 rows. The mock page offers "Section B only" (the exam's number of multi-task questions at its pace),
+  kept out of the readiness count.
+- FA: 22 new 15-mark multi-task questions (5 statements of cash flows, 6 consolidated statements of financial position
+  or profit or loss, accounts from a trial balance for a company and a sole trader, incomplete records, associates)
+  and 12 harder cash-flow items; mtq-g2-02 no longer leans on an earlier task.
+- MA: 7 multi-task questions in the specimen's uneven shape (operating statements reconciling budgeted to actual
+  profit, ratio sets with days figures, relevant cash flows to NPV) and 70 Section A items (residual income and ROI,
+  ratios, reconciliation and working backwards, spreadsheet grids with cell references, the examiners' traps).
+- LW: the format now follows ACCA's LW-GLO items: company and insolvency law on the English model with UK statute
+  names, sections and figures (lessons updated); a 1-mark question is one answer of 3 (244 True/False and TWO-of-3
+  items rewritten); NOT questions raised to about a sixth; 15 more case studies (some with 4-mark grids); new items on
+  the 11 Incoterms 2020 rules, letters of credit (confirmed, standby, revolving), LLPs, the presumptions of
+  statutory interpretation and the UK statutes the reports name (about 150 new items in all).
+- Review as always: every new or changed item solved blind (all keys agreed; flags on tasks that gave away or
+  repeated another task's figure, ambiguous labels, a buy-back of partly paid shares, a contested point on enforcing
+  articles), fact-checked with every figure recomputed and every statute checked, changed items solved blind again,
+  then stamped. Tested in headless Chromium: smoke, mock (the keys score 100%) and gloss tests for all four papers,
+  no sideways scroll at 320 px for MA, FA and LW, every LW lesson at 390, 320 px and tablet size, fill tasks drawn
+  at 320 px. Not tested: a real phone, Safari/iOS. Still open: difficulty against ACCA's specimen exam taken by the
+  owner; MA and FA mocks draw Section B from a larger, harder pool now, so earlier mock scores are not comparable.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
