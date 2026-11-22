@@ -1,0 +1,714 @@
+// ACCA LW part C1: Transport documents and payment. Original content (see acca/tools/FORMAT.md).
+(window.ACCA_LW_DATA = window.ACCA_LW_DATA || {}).c1 = {
+  lessons: {
+    c1a: {
+      cap: "Bill of lading",
+      tldr: "A bill of lading is the carrier's document for goods sent by sea: a receipt, evidence of the carriage contract and a document of title.",
+      icon: "book",
+      points: [
+        { h: "What it is", t: "A **bill of lading** is a document the **carrier** (or its agent, such as the ship's master) issues to the **shipper** once it has the goods for carriage by sea. It describes the goods, the ship, the ports and the consignee." },
+        { h: "A receipt", t: "It records the **quantity and apparent condition** of the goods. A **clean** bill notes no defects; a **claused** bill notes damage or shortage, and buyers and banks usually refuse it." },
+        { h: "Evidence of the contract", t: "The contract of carriage is usually made earlier, when the shipper books space, so the bill is **evidence of its terms**, not the contract itself. For a later holder who takes the bill, its terms govern the carriage." },
+        { h: "A document of title", t: "Holding the bill gives the right to **take delivery** of the goods. Handing it on, with any endorsement needed, passes that right, so goods can be **sold while still at sea**." },
+        { h: "Delivery against the bill", t: "The carrier should deliver only to a person who presents an **original** bill. A carrier that delivers without one risks a claim from the true holder." },
+        { h: "Order and straight bills", t: "An **order** bill, made out 'to order', passes by **endorsement and delivery**; a **bearer** bill by delivery alone. A **straight** bill names one consignee and cannot be passed on by endorsement." },
+        { h: "Shipped or received", t: "A **shipped** (on board) bill confirms the goods are on the named ship; a **received for shipment** bill confirms only that the carrier has them. Buyers and banks usually ask for a shipped bill." },
+        { h: "Sets of originals", t: "Bills are often issued in a **set** of several originals. Once the goods are delivered against one of them, the others **lose their effect**." }
+      ],
+      visual: {
+        kind: "compare", title: "The three roles of a bill of lading",
+        cols: ["What it shows", "Why it matters"],
+        rows: [
+          { h: "Receipt", cells: ["Goods received, quantity and apparent condition", "Buyer and bank see what was shipped"] },
+          { h: "Evidence of contract", cells: ["Terms of the contract of carriage", "Sets the carrier's duties on the voyage"] },
+          { h: "Document of title", cells: ["Holder may take delivery", "Goods can be sold or pledged at sea"] }
+        ]
+      },
+      terms: [
+        { t: "Bill of lading", d: "A document issued by a sea carrier for goods it has received, serving as a receipt, evidence of the carriage contract and a document of title." },
+        { t: "Carrier", d: "The person who agrees to carry goods, such as a shipping line." },
+        { t: "Shipper", d: "The person who hands goods to the carrier to be carried, usually the seller." },
+        { t: "Consignee", d: "The person to whom the goods are to be delivered at the end of the voyage." },
+        { t: "Clean bill of lading", d: "A bill that records no defect in the goods or their packing." },
+        { t: "Document of title", d: "A document whose holder is entitled to take delivery of the goods it covers, so passing it passes that right." },
+        { t: "Endorsement", d: "A signature, with or without a named person, written on a document to pass it on to someone else." }
+      ],
+      example: {
+        scenario: "Ferrano Ceramics ships 800 crates of tiles to its buyer, Ostrel Interiors, under an order bill of lading. While the ship is at sea, Ostrel resells the tiles to Pembury Builders.",
+        steps: [
+          "Receipt: the bill shows 800 crates loaded in apparent good order, so it is a clean bill.",
+          "Contract: the bill records the carrier's terms, which govern the voyage.",
+          "Title: Ferrano endorses the bill to Ostrel and sends it; Ostrel endorses it to Pembury and hands it over.",
+          "Delivery: at the port of arrival Pembury presents an original bill and the carrier releases the crates to it."
+        ],
+        answer: "Because the bill is a document of title, the tiles changed hands twice while at sea, simply by passing the bill on."
+      },
+      traps: [
+        { wrong: "The bill is the contract of carriage.", right: "The contract is usually made earlier; the bill is evidence of its terms." },
+        { wrong: "A sea waybill works just like an order bill.", right: "A sea waybill is not a document of title; goods go to the named consignee." },
+        { wrong: "A claused bill is as good as a clean one.", right: "A note of damage makes the bill claused, and buyers and banks usually reject it." },
+        { wrong: "Anyone with a copy can collect the goods.", right: "The carrier delivers against an original bill." }
+      ],
+      check: {
+        q: "Who issues a bill of lading?",
+        options: ["The carrier", "The buyer", "The buyer's bank"],
+        answer: 0,
+        why: "The carrier, or its agent such as the ship's master, issues the bill to the shipper once it has received the goods."
+      }
+    },
+    c1b: {
+      cap: "Bank transfers",
+      tldr: "The payer's bank debits the payer and sends a payment order, through other banks if needed, to the payee's bank, which credits the payee.",
+      icon: "money",
+      points: [
+        { h: "Credit transfer", t: "The payer (the **originator**) tells its bank to pay a sum to the payee (the **beneficiary**): money is 'pushed' from payer to payee. In a **debit transfer**, such as a direct debit, the payee starts it and 'pulls' the money." },
+        { h: "Payment orders", t: "Each instruction from one party to the next bank is a **payment order**: an unconditional instruction to place a fixed or determinable sum at the beneficiary's disposal. The party giving it is the **sender**; the bank getting it is the **receiving bank**." },
+        { h: "The banks in the chain", t: "The **originator's bank**, any **intermediary banks** and the **beneficiary's bank**. An intermediary bank receives one order and sends the next, so it is both a receiving bank and a sender." },
+        { h: "No cash moves", t: "The originator's bank **debits** the originator's account, the banks **settle** between themselves, and the beneficiary's bank **credits** the beneficiary's account. It is all done by entries in accounts." },
+        { h: "Messages and settlement", t: "Banks send the instructions over secure **messaging networks** (SWIFT is the best known) and settle the money separately, through accounts they hold with each other or through a **clearing system**." },
+        { h: "Correspondent banks", t: "Banks with no direct link use **correspondent banks**, which hold accounts for one another. That is why an international transfer may pass through one or more intermediaries." },
+        { h: "Completion", t: "The transfer is **complete** when the beneficiary's bank **accepts** the payment order for the beneficiary. That bank then owes the money to the beneficiary." }
+      ],
+      visual: {
+        kind: "flow", title: "How a credit transfer moves",
+        steps: [
+          { h: "Originator instructs", t: "Payer tells its bank to pay the beneficiary" },
+          { h: "Originator's bank", t: "Debits the payer and sends a payment order" },
+          { h: "Intermediary bank", t: "Passes a matching order on, if the banks have no direct link" },
+          { h: "Beneficiary's bank", t: "Accepts the order: the transfer is complete" },
+          { h: "Beneficiary", t: "Account credited and the funds are at its disposal" }
+        ]
+      },
+      terms: [
+        { t: "Credit transfer", d: "A payment started by the payer, who instructs its bank to send money to the payee." },
+        { t: "Debit transfer", d: "A payment started by the payee, who draws money from the payer's account under the payer's authority, as with a direct debit." },
+        { t: "Originator", d: "The person who gives the first payment order in a credit transfer: the payer." },
+        { t: "Beneficiary", d: "The person to be paid at the end of a credit transfer." },
+        { t: "Payment order", d: "An unconditional instruction to a bank to place a fixed or determinable sum at the beneficiary's disposal." },
+        { t: "Intermediary bank", d: "A bank between the originator's bank and the beneficiary's bank that passes the payment on." },
+        { t: "Correspondent bank", d: "A bank that holds an account for another bank and makes or receives payments for it." }
+      ],
+      example: {
+        scenario: "Tavish Engineering, in one country, must pay $40,000 to its supplier Lumen Parts, which banks in another country. Tavish's bank has no account with Lumen's bank, but both banks hold accounts with Corran Bank.",
+        steps: [
+          "Tavish (originator) instructs its bank to pay $40,000 to Lumen (beneficiary).",
+          "Tavish's bank debits Tavish's account and sends a payment order to Corran Bank.",
+          "Corran Bank (intermediary) debits the account of Tavish's bank and sends its own order to Lumen's bank, crediting that bank's account.",
+          "Lumen's bank accepts the order and credits Lumen's account."
+        ],
+        answer: "No cash travels: a chain of payment orders and account entries moves the value, and the transfer is complete when Lumen's bank accepts the order."
+      },
+      traps: [
+        { wrong: "Cash is carried from bank to bank.", right: "Value moves by entries in accounts; settlement is separate from the messages." },
+        { wrong: "The payer's bank pays the payee directly.", right: "The beneficiary's bank credits the payee, often after intermediaries." },
+        { wrong: "A direct debit is a credit transfer.", right: "A direct debit is started by the payee: it is a debit transfer." },
+        { wrong: "The transfer is complete when the payer is debited.", right: "It is complete when the beneficiary's bank accepts the order." }
+      ],
+      check: {
+        q: "Who starts a credit transfer?",
+        options: ["The payer", "The payee", "The payee's bank"],
+        answer: 0,
+        why: "In a credit transfer the payer (originator) instructs its bank to pay, pushing the money towards the payee."
+      }
+    },
+    c1c: {
+      cap: "Credit transfer rules",
+      tldr: "The Model Law sets the sender's duty to pay, each bank's duty to pass the order on in time, and a money-back rule if a transfer fails.",
+      icon: "law",
+      points: [
+        { h: "Scope", t: "UNCITRAL's **Model Law on International Credit Transfers** (1992) covers **credit transfers** where a sending bank and its receiving bank are in **different States**. It is a model for national law, and most of its rules may be **varied by agreement**." },
+        { h: "Who is bound", t: "A sender is bound by a payment order it issued, or one issued by a person with authority to bind it. Where an agreed, **commercially reasonable authentication** procedure was followed by the bank, the purported sender is generally bound." },
+        { h: "Sender pays", t: "The sender must **pay the receiving bank** for an order once that bank **accepts** it, but payment is not due until the **execution date** begins." },
+        { h: "Receiving bank's duty", t: "A receiving bank (other than the beneficiary's bank) that accepts an order must issue its **own order**, consistent with the one received, to the beneficiary's bank or a suitable intermediary, normally on the **day it receives** it." },
+        { h: "Revoking an order", t: "A payment order can be **revoked** only if the revocation reaches the receiving bank in time for it to cancel the order before it is executed." },
+        { h: "Beneficiary's bank", t: "On accepting the order, the beneficiary's bank must **place the funds at the beneficiary's disposal**. The transfer is then **complete**, and the bank owes the amount to the beneficiary." },
+        { h: "Money-back guarantee", t: "If the transfer is **not completed**, the originator's bank must **refund** the originator what it was paid, **with interest**, and each receiving bank must refund its own sender. Banks cannot generally contract out of this." },
+        { h: "Late completion", t: "If the transfer is completed **late**, the bank that caused the delay pays the beneficiary **interest** for the delay. This remedy is generally **exclusive**, unless the bank acted intending loss or recklessly knowing loss was likely." }
+      ],
+      visual: {
+        kind: "compare", title: "Who owes what under the Model Law",
+        cols: ["Main duty", "If it goes wrong"],
+        rows: [
+          { h: "Sender", cells: ["Pay for an order the bank accepts", "Owes the bank the amount"] },
+          { h: "Receiving bank", cells: ["Issue a matching order on time", "Interest for any delay it causes"] },
+          { h: "Beneficiary's bank", cells: ["Put funds at the beneficiary's disposal", "Interest to the beneficiary for delay"] },
+          { h: "Originator's bank", cells: ["See the transfer through", "Refund the originator with interest"] }
+        ]
+      },
+      terms: [
+        { t: "Model Law on International Credit Transfers", d: "UNCITRAL's 1992 model rules for credit transfers between banks in different States, for countries to adopt in their own law." },
+        { t: "Sender", d: "The person who issues a payment order, including the originator and any bank that passes an order on." },
+        { t: "Receiving bank", d: "The bank to which a payment order is sent." },
+        { t: "Acceptance", d: "The point at which a receiving bank takes on a payment order, after which it must carry it out." },
+        { t: "Execution date", d: "The date on which a receiving bank is to carry out a payment order." },
+        { t: "Money-back guarantee", d: "The rule that an originator's bank must refund the originator, with interest, if the credit transfer is not completed." }
+      ],
+      example: {
+        scenario: "Merrow Ltd orders its bank, Arbury Bank, to pay $50,000 to Taiga Oy abroad. Arbury accepts the order and sends one to Burrell Bank, an intermediary of its own choosing. By mistake Burrell sends the money to the wrong bank, and the transfer is never completed.",
+        steps: [
+          "Merrow is the originator and sender; Arbury is the originator's bank and a receiving bank.",
+          "Arbury accepted Merrow's order, so Merrow had to pay Arbury the $50,000.",
+          "The transfer was not completed: Taiga's bank never accepted an order for Taiga.",
+          "Money-back guarantee: Arbury must refund Merrow the $50,000 with interest from the day of payment.",
+          "Burrell, as a receiving bank, must in turn refund Arbury, its sender."
+        ],
+        answer: "Merrow claims from its own bank, not from the bank that made the mistake; the loss passes back along the chain to Burrell."
+      },
+      traps: [
+        { wrong: "The originator must sue the bank at fault.", right: "Its own bank refunds it, with interest, under the money-back guarantee." },
+        { wrong: "A sender pays as soon as it sends the order.", right: "It must pay once the bank accepts, and payment is due on the execution date." },
+        { wrong: "The Model Law binds every State.", right: "It is a model: it applies only where a State has adopted it in its law." },
+        { wrong: "An order can be cancelled at any time.", right: "Only a revocation that arrives in time to stop execution is effective." }
+      ],
+      check: {
+        q: "Under the Model Law, which kind of payment does it cover?",
+        options: ["Credit transfers between banks in different States", "Cash payments across a counter", "Direct debits within one country"],
+        answer: 0,
+        why: "The Model Law covers international credit transfers: those where a sending bank and its receiving bank are in different States."
+      }
+    },
+    c1d: {
+      cap: "Bills and notes",
+      tldr: "A bill orders the drawee to pay; a note is the maker's own promise to pay. Under the UN Convention both pass by endorsement and delivery.",
+      icon: "coins",
+      points: [
+        { h: "The Convention", t: "The **UN Convention on International Bills of Exchange and International Promissory Notes** (1988, prepared by UNCITRAL) gives one set of rules for such instruments. It applies only to instruments that **say so** in their heading and text: '(UNCITRAL Convention)'." },
+        { h: "Bill of exchange", t: "A written **unconditional order** by the **drawer** to the **drawee** to pay a **definite sum** of money to the **payee** or to its order, on demand or at a definite time. It is dated and signed by the drawer." },
+        { h: "Promissory note", t: "A written **unconditional promise** by the **maker** to pay a definite sum to the payee or to its order, on demand or at a definite time, dated and signed by the maker. It starts with **two parties**, not three." },
+        { h: "International", t: "The instrument must show at least **two** of the places the Convention lists, such as where it was drawn or made and the place of payment, and show that two of them are in **different States**." },
+        { h: "Transfer", t: "An instrument passes by **endorsement and delivery** to the endorsee, or by **delivery alone** if the last endorsement is **in blank**." },
+        { h: "Kinds of endorsement", t: "A **special** endorsement names the endorsee; an endorsement **in blank** is the endorser's signature alone (or with words making it payable to bearer). An endorsement is written on the instrument, or a slip fixed to it, and signed." },
+        { h: "Barring transfer", t: "If the drawer or maker writes words such as '**not negotiable**', '**not transferable**' or '**pay X only**', the instrument may be transferred only for collection." },
+        { h: "Acceptance", t: "The drawee is **not liable** on a bill until it **accepts** it, by signing it (with or without the word 'accepted'). It then becomes the **acceptor**." }
+      ],
+      visual: {
+        kind: "compare", title: "Bill of exchange and promissory note",
+        cols: ["Bill of exchange", "Promissory note"],
+        rows: [
+          { h: "Nature", cells: ["An order to pay", "A promise to pay"] },
+          { h: "Signed by", cells: ["The drawer", "The maker"] },
+          { h: "Parties at the start", cells: ["Drawer, drawee and payee", "Maker and payee"] },
+          { h: "Pays according to its terms", cells: ["The acceptor, once it accepts", "The maker"] },
+          { h: "Transfer", cells: ["Endorsement and delivery", "Endorsement and delivery"] }
+        ]
+      },
+      terms: [
+        { t: "Bill of exchange", d: "A signed written order by a drawer to a drawee to pay a definite sum of money to a payee or to its order." },
+        { t: "Promissory note", d: "A signed written promise by a maker to pay a definite sum of money to a payee or to its order." },
+        { t: "Drawer", d: "The person who draws a bill of exchange, ordering the drawee to pay." },
+        { t: "Drawee", d: "The person a bill orders to pay; it becomes liable only when it accepts the bill." },
+        { t: "Payee", d: "The person to whom, or to whose order, an instrument is payable." },
+        { t: "Maker", d: "The person who signs a promissory note, promising to pay it." },
+        { t: "Endorsement in blank", d: "An endorsement made by signature alone, after which the instrument can pass by delivery." },
+        { t: "Special endorsement", d: "An endorsement that names the person to whom the instrument is transferred." }
+      ],
+      example: {
+        scenario: "Kalin Exports, in State A, sells machines to Brennor Ltd in State B. Kalin draws a bill headed 'International bill of exchange (UNCITRAL Convention)', ordering Brennor to pay $90,000 to Kalin or order 90 days after sight, payable in State B.",
+        steps: [
+          "Kalin is the drawer and also the payee; Brennor is the drawee.",
+          "The bill shows the place where it was drawn (State A) and the place of payment (State B), which are in different States, so it is international.",
+          "Brennor signs the front of the bill: it has accepted it and is now the acceptor.",
+          "Kalin writes 'Pay Dunlow Bank' on the back, signs and hands the bill over: a special endorsement and delivery."
+        ],
+        answer: "Dunlow Bank is now the holder of an international bill governed by the Convention, which Brennor, as acceptor, must pay at maturity."
+      },
+      traps: [
+        { wrong: "The drawee is liable once it is named on the bill.", right: "The drawee is liable only after it accepts the bill." },
+        { wrong: "A note has three parties at the start.", right: "A note has two: the maker and the payee." },
+        { wrong: "The Convention covers every cross-border bill.", right: "It applies only to instruments that refer to it in heading and text." },
+        { wrong: "A blank-endorsed bill needs a further endorsement to pass.", right: "It can pass by delivery alone." }
+      ],
+      check: {
+        q: "Who gives the order to pay in a bill of exchange?",
+        options: ["The drawee", "The drawer", "The payee"],
+        answer: 1,
+        why: "The drawer signs the bill and orders the drawee to pay the payee."
+      }
+    },
+    c1e: {
+      cap: "Holders and liability",
+      tldr: "A protected holder takes free of most defences; the maker and acceptor must pay, and the drawer and endorsers pay if it is dishonoured.",
+      icon: "shield",
+      points: [
+        { h: "Holder", t: "The **payee** in possession of the instrument, or a person in possession to whom it was **endorsed**, or who holds it with the last endorsement **in blank**. A holder may enforce it against the parties liable on it." },
+        { h: "Protected holder", t: "A holder who took a **complete** instrument (or one completed as authorised) and, at that time, **knew of no defence** against it, no valid **claim** to it, and no **dishonour**, before the time to present it for payment had **expired**." },
+        { h: "Clean hands", t: "A protected holder must also not have obtained the instrument by **fraud or theft**, or taken part in either. Every holder is **presumed** to be a protected holder unless the contrary is proved." },
+        { h: "Free of defences", t: "A party cannot raise against a protected holder most defences, such as that the **goods were faulty** under the underlying sale. A few remain, such as **forgery** of its signature, **incapacity**, and defences from its **own dealings** with that holder." },
+        { h: "Ordinary holder", t: "A holder that is **not protected** may face defences from the underlying deal that it **knew of** when it took the instrument, as well as other people's claims to it." },
+        { h: "Signature needed", t: "No one is liable on an instrument **unless they signed it**. A person whose signature was **forged** is not liable; the forger is liable as if it had signed in its own name." },
+        { h: "Primary liability", t: "The **maker** of a note and the **acceptor** of a bill must pay it according to its terms. The maker cannot exclude this. A drawee that has **not accepted** is not liable." },
+        { h: "On dishonour", t: "The **drawer** and each **endorser** must pay if the instrument is **dishonoured** by non-acceptance or non-payment, after any protest needed. An endorser may exclude this by 'without recourse'; a drawer may exclude liability for payment only if another party is or becomes liable." }
+      ],
+      visual: {
+        kind: "compare", title: "Holder and protected holder",
+        cols: ["Holder", "Protected holder"],
+        rows: [
+          { h: "Who", cells: ["Payee or endorsee in possession", "A holder meeting the extra conditions"] },
+          { h: "Knew of a defence or claim", cells: ["May have known", "Knew of none"] },
+          { h: "Faulty-goods defence", cells: ["Can be raised if it knew", "Cannot be raised"] },
+          { h: "Forged signature", cells: ["Victim not liable", "Victim still not liable"] }
+        ]
+      },
+      terms: [
+        { t: "Holder", d: "The payee or endorsee in possession of an instrument, or a person holding it under a blank endorsement." },
+        { t: "Protected holder", d: "A holder who took the instrument without knowing of any defence, claim or dishonour, in time and without fraud or theft, and so takes it free of most defences." },
+        { t: "Dishonour", d: "A refusal to accept or to pay an instrument when it is properly presented." },
+        { t: "Acceptor", d: "A drawee who has signed a bill to accept it and so must pay it according to its terms." },
+        { t: "Without recourse", d: "Words an endorser writes to exclude its liability if the instrument is dishonoured." },
+        { t: "Protest", d: "A formal statement, made by an authorised person, that an instrument has been dishonoured." }
+      ],
+      example: {
+        scenario: "Dresner Ltd buys a machine from Avalon Tools and makes a note for $30,000 payable to Avalon or order in 60 days. Avalon endorses the note to Bexley Finance, which knows nothing of any problem. The machine proves faulty and Dresner refuses to pay Bexley.",
+        steps: [
+          "Dresner is the maker, so it must pay the note according to its terms.",
+          "Bexley took a complete note, before it was due, knowing of no defence, claim or dishonour: it is a protected holder.",
+          "The faulty machine is a defence from the underlying sale, which cannot be raised against a protected holder.",
+          "Dresner must pay Bexley, and can pursue Avalon under the sale contract for the faulty machine.",
+          "Had Avalon kept the note, Dresner could have raised the fault against Avalon, with whom it dealt."
+        ],
+        answer: "Transferring the note to a protected holder cut off Dresner's defence; the dispute about the machine stays between Dresner and Avalon."
+      },
+      traps: [
+        { wrong: "A protected holder is free of every defence.", right: "Forgery, incapacity and defences from its own dealings still apply." },
+        { wrong: "The drawer must pay first.", right: "The drawer pays only if the bill is dishonoured; the acceptor pays first." },
+        { wrong: "Anyone who handled the bill is liable.", right: "Only those who signed it are liable on it." },
+        { wrong: "A maker may write 'without recourse'.", right: "A maker cannot exclude or limit its liability; an endorser can." }
+      ],
+      check: {
+        q: "Who must pay a promissory note according to its terms?",
+        options: ["The maker", "The payee", "The first endorsee"],
+        answer: 0,
+        why: "The maker promises to pay the note, so it is liable according to the note's terms."
+      }
+    },
+    c1f: {
+      cap: "Letters of credit",
+      tldr: "The buyer's bank promises to pay the seller when the seller presents documents that match the credit; the bank looks at papers, not goods.",
+      icon: "handshake",
+      points: [
+        { h: "Why use one", t: "A distant seller wants to be sure of payment before the goods leave; the buyer wants to pay only once they are shipped. A **documentary credit** puts a **bank's promise** between them." },
+        { h: "The parties", t: "The **applicant** (buyer) asks its **issuing bank** to open the credit for the **beneficiary** (seller). An **advising bank** in the seller's country passes it on; a **confirming bank** adds its own promise to pay." },
+        { h: "The documents", t: "The credit lists the documents the seller must present, usually a **bill of lading**, a commercial **invoice** and an **insurance** document, sometimes a certificate of origin, within a set time." },
+        { h: "Autonomy", t: "The credit is **separate** from the sale contract. Banks deal in **documents, not goods**: the bank pays against complying documents even if the buyer complains about the goods, which it takes up with the seller." },
+        { h: "Strict compliance", t: "The bank checks the documents **on their face** and may refuse documents that do not comply with the credit (Equitable Trust Co of New York v Dawson Partners, 1927). It has no duty to inspect the goods." },
+        { h: "The bank's security", t: "The bank holds the **bill of lading**, a document of title, until the buyer pays it, so the goods back the bank's risk." },
+        { h: "Irrevocable", t: "Under the ICC's rules, **UCP 600**, which most credits adopt, a credit is **irrevocable** even if it does not say so: it cannot be changed or cancelled without the beneficiary's agreement." },
+        { h: "Fraud", t: "A narrow exception: a bank need not pay a seller who is shown to have acted **fraudulently**, for example by presenting documents it knows are false." }
+      ],
+      visual: {
+        kind: "flow", title: "A documentary credit, step by step",
+        steps: [
+          { h: "Sale contract", t: "Buyer and seller agree payment by letter of credit" },
+          { h: "Credit opened", t: "Buyer's issuing bank opens the credit for the seller" },
+          { h: "Credit advised", t: "A bank in the seller's country advises it, perhaps confirming it" },
+          { h: "Goods shipped", t: "Seller ships and gets the bill of lading" },
+          { h: "Documents paid", t: "Seller presents the documents; the bank checks them and pays" },
+          { h: "Buyer pays", t: "Buyer reimburses its bank and takes the documents to collect the goods" }
+        ]
+      },
+      terms: [
+        { t: "Documentary credit", d: "A bank's promise to pay a seller a sum of money when the seller presents stated documents that comply with the credit's terms." },
+        { t: "Applicant", d: "The buyer who asks its bank to open a documentary credit." },
+        { t: "Issuing bank", d: "The bank that opens a documentary credit and promises to pay against complying documents." },
+        { t: "Advising bank", d: "A bank that tells the seller of a credit without adding its own promise to pay." },
+        { t: "Confirming bank", d: "A bank that adds its own promise to pay to a credit opened by another bank." },
+        { t: "Autonomy principle", d: "The rule that a documentary credit is separate from the sale contract, so banks deal in documents, not goods." },
+        { t: "UCP 600", d: "The ICC's Uniform Customs and Practice for Documentary Credits, rules that apply when a credit adopts them." }
+      ],
+      example: {
+        scenario: "Selwyn Coffee sells beans to Baltrum Roasters, payable by an irrevocable credit from Baltrum's bank, Cardew Bank. Selwyn presents a clean shipped bill of lading, an invoice and an insurance certificate, all matching the credit. Baltrum then says the beans are mouldy and tells Cardew not to pay.",
+        steps: [
+          "Check the documents: they comply on their face with the credit.",
+          "Autonomy: the credit is separate from the sale, so Cardew's promise does not depend on the beans' quality.",
+          "No fraud by Selwyn is shown, so the exception does not apply.",
+          "Cardew must pay Selwyn and is reimbursed by Baltrum, which receives the bill of lading.",
+          "Baltrum's complaint about the beans is a claim against Selwyn under the sale contract."
+        ],
+        answer: "Cardew pays because the documents comply; the quarrel over the goods is for the buyer and seller."
+      },
+      traps: [
+        { wrong: "The bank inspects the goods before paying.", right: "The bank checks documents only, on their face." },
+        { wrong: "The buyer can stop payment if the goods are poor.", right: "The credit is separate from the sale; the buyer sues the seller." },
+        { wrong: "The advising bank must pay.", right: "Only a confirming bank adds its own promise to pay." },
+        { wrong: "The buyer can cancel the credit at will.", right: "Under UCP 600 a credit is irrevocable without the seller's agreement." }
+      ],
+      check: {
+        q: "Under a letter of credit, what does the bank examine before it pays?",
+        options: ["The goods", "The documents", "The buyer's accounts"],
+        answer: 1,
+        why: "Banks deal in documents, not goods: they pay when the documents presented comply with the credit."
+      }
+    },
+    c1g: {
+      cap: "Letters of comfort",
+      tldr: "A letter of comfort reassures a lender about a borrower, usually without the binding promise to pay that a guarantee gives.",
+      icon: "warning",
+      points: [
+        { h: "What it is", t: "A **letter of comfort** is a letter, usually from a **parent company** to a bank lending to its **subsidiary**, meant to reassure the lender, for example by stating the parent's **policy** of supporting the subsidiary." },
+        { h: "A guarantee", t: "A **guarantee** is a binding promise to pay the borrower's debt if the borrower **fails to pay**. The lender can sue the guarantor for the debt." },
+        { h: "Why parents prefer it", t: "A letter of comfort usually avoids a **binding liability** that the parent may have to disclose and that may limit its own borrowing; a lender may accept it for a higher rate or to win the business." },
+        { h: "Kleinwort Benson", t: "In **Kleinwort Benson v Malaysia Mining Corporation** (1989) a letter said it was the parent's 'policy' to ensure the subsidiary could meet its liabilities. This was a statement of **present policy**, not a promise, so the parent was not liable." },
+        { h: "Wording decides", t: "Whether a letter binds depends on its **wording** and whether the parties **intended to create legal relations**. Clear words of promise, such as 'we will ensure that it repays you', make a binding contract more likely." },
+        { h: "False when made", t: "If the policy stated was **untrue when the letter was written**, the lender may have a claim for that false statement, though not simply because the parent **later changes** its policy." },
+        { h: "Moral force", t: "Even when it does not bind, a parent that ignores its letter of comfort risks its **reputation** with banks and its future borrowing." }
+      ],
+      visual: {
+        kind: "scale", title: "From comfort to commitment",
+        left: { h: "Letter of comfort", t: "Reassures; usually no binding promise" },
+        right: { h: "Guarantee", t: "Binding promise to pay on default" },
+        marks: [
+          { at: 10, h: "We are aware of the loan" },
+          { at: 35, h: "It is our policy to support it" },
+          { at: 90, h: "We will pay if it does not" }
+        ]
+      },
+      terms: [
+        { t: "Letter of comfort", d: "A letter, usually from a parent company, reassuring a lender about a borrower's ability to repay, which usually creates no binding obligation." },
+        { t: "Guarantee", d: "A binding promise to answer for another person's debt if that person fails to pay." },
+        { t: "Intention to create legal relations", d: "The parties' intention that an agreement be legally binding, needed for a contract." },
+        { t: "Subsidiary", d: "A company controlled by another company, its parent." }
+      ],
+      example: {
+        scenario: "Dalby Holdings writes to Elstree Bank, which is lending to its subsidiary: 'It is our policy that our subsidiary is at all times able to meet its liabilities.' Two years later Dalby changes its policy and the subsidiary fails, owing Elstree $2 million.",
+        steps: [
+          "Read the wording: it states Dalby's policy at the time; it does not promise to pay or to keep the policy.",
+          "Intention: a statement of present policy shows no intention to be bound for the future (Kleinwort Benson).",
+          "Truth when made: the policy was Dalby's real policy when the letter was written, so there was no false statement.",
+          "Result: Elstree has no claim against Dalby for the debt."
+        ],
+        answer: "Elstree took a commercial risk; had it wanted a legal claim against Dalby, it should have asked for a guarantee."
+      },
+      traps: [
+        { wrong: "A letter of comfort is a guarantee.", right: "It usually states policy or awareness, not a binding promise to pay." },
+        { wrong: "A letter of comfort can never bind.", right: "Clear promissory wording and intention can make it binding." },
+        { wrong: "A later change of policy makes the parent liable.", right: "Only a statement untrue when made may give a claim." }
+      ],
+      check: {
+        q: "Which gives a lender a binding right to claim from a parent if its subsidiary fails to pay?",
+        options: ["A letter of comfort stating present policy", "A board minute of the subsidiary", "A guarantee from the parent"],
+        answer: 2,
+        why: "A guarantee is a binding promise to pay if the borrower defaults; a letter of comfort usually is not."
+      }
+    }
+  },
+  questions: [
+    // c1a: bill of lading
+    {
+      id: "c1a-01", o: "c1a", type: "mc", marks: 1, diff: 1,
+      stem: "A bill of lading is issued by the ________ once it has received the goods for carriage by sea.\nWhich word(s) correctly complete this sentence?",
+      options: ["buyer's bank", "carrier", "port authority"],
+      answer: 1,
+      wrong: { 0: "A bank may ask for the bill under a letter of credit, but it does not issue it.", 2: "A port authority runs the port; it does not carry the goods or issue the bill." },
+      why: "The carrier, or its agent such as the ship's master, issues the bill of lading to the shipper as a receipt once it has the goods.",
+      rev: []
+    },
+    {
+      id: "c1a-02", o: "c1a", type: "mc", marks: 1, diff: 1,
+      stem: "A bill of lading records that three crates arrived at the ship broken. What kind of bill is this?",
+      options: ["A received for shipment bill", "A straight bill", "A claused bill"],
+      answer: 2,
+      wrong: { 0: "A received for shipment bill shows the carrier has the goods but not that they are loaded; it says nothing of their condition.", 1: "A straight bill names a single consignee; that is about transfer, not condition." },
+      why: "A bill noting damage or shortage is claused (or 'dirty'); a bill noting no defect is clean.",
+      rev: []
+    },
+    {
+      id: "c1a-03", o: "c1a", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? The bill of lading is usually the contract of carriage itself, made at the moment the bill is issued.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "The contract is usually made earlier, when space is booked; the bill is evidence of its terms." },
+      why: "The contract of carriage is normally agreed before the goods are loaded, so the bill of lading is evidence of that contract rather than the contract itself.",
+      rev: []
+    },
+    {
+      id: "c1a-04", o: "c1a", type: "mc", marks: 1, diff: 1,
+      stem: "Because a bill of lading is a document of ________, passing it to a buyer passes the right to take delivery of the goods.\nWhich word correctly completes this sentence?",
+      options: ["title", "origin", "insurance"],
+      answer: 0,
+      wrong: { 1: "A certificate of origin shows where goods were produced; it gives no right to the goods.", 2: "An insurance document covers loss of the goods; it does not entitle the holder to collect them." },
+      why: "As a document of title, the bill entitles its holder to delivery, so the goods can be sold or pledged by passing the bill on.",
+      rev: []
+    },
+    {
+      id: "c1a-05", o: "c1a", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO of the following are roles of a bill of lading?",
+      options: ["A receipt for the goods", "A promise of payment by the buyer's bank", "Evidence of the contract of carriage"],
+      answer: [0, 2],
+      wrong: { 1: "A bank's promise to pay is a documentary credit, not a bill of lading." },
+      why: "A bill of lading is a receipt for the goods, evidence of the contract of carriage and a document of title.",
+      rev: []
+    },
+    {
+      id: "c1a-06", o: "c1a", type: "match", marks: 1, diff: 1,
+      stem: "Match each kind of bill of lading to what it confirms.",
+      rows: ["Received for shipment bill", "Shipped bill"],
+      cols: ["The goods are on board the named ship", "The carrier holds the goods, not yet loaded"],
+      answer: [1, 0],
+      why: "A shipped (on board) bill confirms loading on the ship; a received for shipment bill confirms only that the carrier has taken charge of the goods.",
+      rev: []
+    },
+    {
+      id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Hallam Steel ships steel coils. The ship's master signs a bill of lading noting 'outer coils rusted'. The buyer's bank, under a letter of credit, requires a clean bill of lading. Which statement is correct?",
+      options: [
+        "The bank must accept it, as every bill of lading is a document of title",
+        "The bill is void, as a carrier may not add notes to a bill",
+        "The bank may refuse it, as it is claused and not clean",
+        "The bank must accept it, as rust is a matter for the buyer"
+      ],
+      answer: 2,
+      wrong: { 0: "Being a document of title does not make the bill clean; the credit asks for a clean bill.", 1: "Noting the apparent condition of the goods is exactly what a bill of lading does as a receipt.", 3: "The bank checks the documents against the credit, and a claused bill does not comply." },
+      why: "A bill noting a defect in the goods is claused. A credit that calls for a clean bill is not met by it, so the bank may reject it.",
+      rev: []
+    },
+    {
+      id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about bills of lading.\n1. A clean bill records that the goods appeared to be in good order when the carrier received them.\n2. A bill made out to one named consignee only can be passed on by endorsement.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: a straight bill naming one consignee cannot be passed on by endorsement.", 2: "Statement 2 is wrong: only an order bill passes by endorsement.", 3: "Statement 1 is correct: that is what makes a bill clean." },
+      why: "A clean bill notes no defect in the goods' apparent condition. A straight bill names one consignee and is not transferred by endorsement; an order bill is.",
+      rev: []
+    },
+    {
+      id: "c1a-09", o: "c1a", type: "mr", marks: 2, diff: 2,
+      stem: "Pellucid Wines has shipped wine under an order bill of lading. Which TWO of the following statements are correct?",
+      options: [
+        "A photocopy of the bill gives its holder the same rights as an original",
+        "Pellucid can pass the right to the wine by endorsing and handing over the bill",
+        "Endorsing the bill makes the endorsee the carrier of the wine",
+        "The carrier should release the wine only against an original bill",
+        "The bill stops being a document of title once the ship sails"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "The carrier delivers against an original bill; a copy gives no right to the goods.", 2: "The endorsee becomes entitled to the goods; the carrier is unchanged.", 4: "The bill remains a document of title during the voyage, which is why goods can be sold at sea." },
+      why: "An order bill passes by endorsement and delivery, giving the endorsee the right to take delivery. The carrier must deliver to the person presenting an original bill.",
+      rev: []
+    },
+    {
+      id: "c1a-10", o: "c1a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about bills of lading true or false?",
+      rows: [
+        "The bill records the quantity and apparent condition of the goods",
+        "A sea waybill is a document of title in the same way as an order bill",
+        "Bills of lading are often issued as a set of several originals",
+        "After delivery against one original, the other originals still entitle their holders to the goods"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "As a receipt the bill records quantity and condition. A sea waybill is not a document of title. Bills are often issued in sets, and once one original is used for delivery the others lose effect.",
+      rev: []
+    },
+    {
+      id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT usually shown on a bill of lading?",
+      options: [
+        "The name of the ship",
+        "The ports of loading and discharge",
+        "The price the buyer agreed to pay the seller",
+        "The description and quantity of the goods"
+      ],
+      answer: 2,
+      wrong: { 0: "The bill names the ship that carries the goods.", 1: "The bill states where the goods are loaded and where they are to be discharged.", 3: "As a receipt, the bill describes the goods and their quantity." },
+      why: "A bill of lading concerns the carriage: the goods, the ship and the route. The sale price belongs to the sale contract and the invoice, not the bill.",
+      rev: []
+    },
+    {
+      id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Norland Grain sells a cargo of wheat to Ilkay Mills and endorses the order bill of lading to it. While the ship is at sea, Ilkay resells the wheat to Corvo Foods and endorses and hands the bill to Corvo. When the ship arrives, who is entitled to take delivery?",
+      options: [
+        "Norland Grain, as the shipper named on the bill",
+        "Ilkay Mills, as the first buyer",
+        "Whoever first reaches the port with proof of purchase",
+        "Corvo Foods, as holder of the endorsed bill"
+      ],
+      answer: 3,
+      wrong: { 0: "Norland passed its right to the goods when it endorsed and delivered the bill.", 1: "Ilkay passed the right on to Corvo by endorsing and delivering the bill.", 2: "The carrier delivers against the original bill, not against other proof of purchase." },
+      why: "An order bill of lading is a document of title: each endorsement and delivery passes the right to take delivery, so the last holder, Corvo, is entitled.",
+      rev: []
+    },
+    {
+      id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 3,
+      stem: "A carrier releases goods at the port to a person who has no original bill of lading. Why does the carrier take a risk?",
+      options: [
+        "The holder of an original bill may claim the goods or their value from it",
+        "The contract of carriage is then treated as never having been made",
+        "Title to the goods then passes to the carrier itself",
+        "The buyer's bank must then refund the seller"
+      ],
+      answer: 0,
+      wrong: { 1: "Delivering to the wrong person is a breach of the carriage contract, not a reason to treat it as never made.", 2: "The carrier never becomes owner of the goods by delivering them.", 3: "A credit between the buyer's bank and the seller is not affected by the carrier's mistake." },
+      why: "Because the bill is a document of title, the carrier should deliver only against an original. If it releases the goods without one, the true holder can sue it.",
+      rev: []
+    },
+    {
+      id: "c1a-14", o: "c1a", type: "match", marks: 2, diff: 2,
+      stem: "Match each situation to the role of the bill of lading it mainly relies on.",
+      rows: [
+        "The buyer pledges the bill to its bank as security for a loan",
+        "The buyer checks that 500 cartons were loaded in good order",
+        "A dispute about the carrier's limit of liability is settled by the bill's printed terms"
+      ],
+      cols: ["Receipt", "Evidence of the contract of carriage", "Document of title"],
+      answer: [2, 0, 1],
+      why: "Pledging relies on the bill as a document of title; checking quantity and condition relies on it as a receipt; the carrier's terms are found in it as evidence of the carriage contract.",
+      rev: []
+    },
+    // c1b: bank transfers
+    {
+      id: "c1b-01", o: "c1b", type: "mc", marks: 1, diff: 1,
+      stem: "In a credit transfer, the person who gives the first payment order is the ________.\nWhich word correctly completes this sentence?",
+      options: ["beneficiary", "originator", "intermediary"],
+      answer: 1,
+      wrong: { 0: "The beneficiary is the person to be paid at the end of the transfer.", 2: "An intermediary is a bank that passes the payment on between other banks." },
+      why: "The originator is the payer who starts a credit transfer by instructing its bank.",
+      rev: []
+    },
+    {
+      id: "c1b-02", o: "c1b", type: "mc", marks: 1, diff: 1,
+      stem: "A bank that passes a payment order on between the originator's bank and the beneficiary's bank is an ________ bank.\nWhich word correctly completes this sentence?",
+      options: ["intermediary", "issuing", "advising"],
+      answer: 0,
+      wrong: { 1: "An issuing bank opens a documentary credit; that is a different payment method.", 2: "An advising bank passes on a documentary credit to the seller; it plays no part in a credit transfer." },
+      why: "Where the payer's and payee's banks have no direct link, one or more intermediary banks pass the payment along the chain.",
+      rev: []
+    },
+    {
+      id: "c1b-03", o: "c1b", type: "mc", marks: 1, diff: 1,
+      stem: "True or false? In a direct debit, the payee starts the payment and money is drawn from the payer's account under the payer's authority.",
+      options: ["True", "False"],
+      answer: 0,
+      wrong: { 1: "A direct debit is a debit transfer: the payee pulls the money with the payer's authority." },
+      why: "In a debit transfer the payee starts the payment; in a credit transfer the payer does.",
+      rev: []
+    },
+    {
+      id: "c1b-04", o: "c1b", type: "mc", marks: 1, diff: 1,
+      stem: "In a credit transfer, which bank credits the payee's account?",
+      options: ["The central bank", "The originator's bank", "The beneficiary's bank"],
+      answer: 2,
+      wrong: { 0: "A central bank may run a settlement system, but it does not keep the payee's account.", 1: "The originator's bank debits the payer; it does not hold the payee's account." },
+      why: "The beneficiary's bank accepts the payment order and credits the beneficiary's account.",
+      rev: []
+    },
+    {
+      id: "c1b-05", o: "c1b", type: "mr", marks: 1, diff: 2,
+      stem: "A payer and a payee bank with two different banks. Which TWO are always involved in a credit transfer between them?",
+      options: ["The originator", "An intermediary bank", "The beneficiary's bank"],
+      answer: [0, 2],
+      wrong: { 1: "An intermediary is needed only where the two banks have no direct link." },
+      why: "Every credit transfer starts with the originator's order and ends with the beneficiary's bank accepting an order; intermediaries appear only when the banks need them.",
+      rev: []
+    },
+    {
+      id: "c1b-06", o: "c1b", type: "match", marks: 1, diff: 1,
+      stem: "Match each step of a credit transfer to the party that carries it out.",
+      rows: ["Debits the payer's account", "Credits the payee's account", "Gives the first instruction to pay"],
+      cols: ["Originator", "Originator's bank", "Beneficiary's bank"],
+      answer: [1, 2, 0],
+      why: "The originator instructs; the originator's bank debits the originator and sends the order on; the beneficiary's bank credits the beneficiary.",
+      rev: []
+    },
+    {
+      id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "Orrin Textiles must pay Samaya Dyes, whose bank is in another country. Orrin's bank has no account with Samaya's bank, but both banks hold accounts with Kessel Bank, which passes the payment on. What is Kessel Bank's role?",
+      options: ["The beneficiary's bank", "An intermediary bank", "The originator", "The issuing bank"],
+      answer: 1,
+      wrong: { 0: "The beneficiary's bank is Samaya's own bank, which credits Samaya.", 2: "Orrin, the payer, is the originator.", 3: "An issuing bank opens a documentary credit; there is none here." },
+      why: "A bank between the originator's bank and the beneficiary's bank that receives an order and sends a matching one on is an intermediary bank.",
+      rev: []
+    },
+    {
+      id: "c1b-08", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about credit transfers.\n1. A payment order may be made conditional on the goods arriving safely.\n2. An intermediary bank is the receiving bank for the order it gets and the sender of the order it passes on.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: a payment order is an unconditional instruction.", 2: "Statement 1 is wrong: a payment order cannot depend on the goods arriving.", 3: "Statement 2 is correct: an intermediary both receives and sends orders." },
+      why: "A payment order is unconditional, so it cannot depend on delivery of goods. An intermediary bank receives one order and issues the next, so it is both a receiving bank and a sender.",
+      rev: []
+    },
+    {
+      id: "c1b-09", o: "c1b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about a credit transfer are correct?",
+      options: [
+        "Coins and notes are carried from bank to bank",
+        "The money is pushed from the payer's side towards the payee",
+        "The payee must sign each payment order",
+        "Only the beneficiary's bank keeps a record of the transfer",
+        "Banks settle with each other through accounts they hold or a clearing system"
+      ],
+      answer: [1, 4],
+      wrong: { 0: "No cash moves; value passes by entries in accounts.", 2: "Payment orders are given by the senders, starting with the payer, not by the payee.", 3: "Every bank in the chain records the debits and credits it makes." },
+      why: "In a credit transfer the payer pushes the money, and the banks settle between themselves by account entries, either through accounts with each other or through a clearing system.",
+      rev: []
+    },
+    {
+      id: "c1b-10", o: "c1b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about credit transfers true or false?",
+      rows: [
+        "A transfer may pass through more than one intermediary bank",
+        "The originator's bank usually debits the originator's account",
+        "A payment order must state why the money is owed",
+        "The transfer is complete as soon as the originator gives its instruction"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 1, 1],
+      why: "A chain of correspondent banks may be needed, and the originator's bank debits its customer. A payment order need not give the reason for payment, and the transfer is complete only when the beneficiary's bank accepts the order.",
+      rev: []
+    },
+    {
+      id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a credit transfer?",
+      options: [
+        "A business paying its supplier by instructing its own bank",
+        "An employer paying wages straight into its staff's accounts",
+        "A gym collecting monthly fees from members' accounts by direct debit",
+        "A customer sending money abroad to a relative through her bank"
+      ],
+      answer: 2,
+      wrong: { 0: "The payer instructs its bank to push the money: a credit transfer.", 1: "The employer, as payer, starts the payments: a credit transfer.", 3: "The customer, as payer, instructs her bank: a credit transfer." },
+      why: "A direct debit is started by the payee, which draws the money from the payer's account: it is a debit transfer, not a credit transfer.",
+      rev: []
+    },
+    {
+      id: "c1b-12", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "At what point is a credit transfer complete, so that the beneficiary's bank owes the money to the beneficiary?",
+      options: [
+        "When the originator signs its instruction",
+        "When the originator's bank debits the originator",
+        "When the beneficiary withdraws the money",
+        "When the beneficiary's bank accepts the payment order for the beneficiary"
+      ],
+      answer: 3,
+      wrong: { 0: "Signing the instruction only starts the transfer.", 1: "Debiting the payer is an early step; the money has not yet reached the beneficiary's bank.", 2: "The transfer is complete before the beneficiary uses the money." },
+      why: "A credit transfer is complete when the beneficiary's bank accepts a payment order for the beneficiary; that bank then becomes the beneficiary's debtor for the amount.",
+      rev: []
+    },
+    {
+      id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 1,
+      stem: "Why do banks use a messaging network such as SWIFT in an international credit transfer?",
+      options: [
+        "To send secure payment instructions between banks",
+        "To carry the funds themselves from one country to another",
+        "To guarantee that the payee delivers the goods",
+        "To fix one exchange rate for every transfer"
+      ],
+      answer: 0,
+      wrong: { 1: "The messages carry instructions; the money is settled separately through accounts.", 2: "A messaging network says nothing about the underlying sale.", 3: "Exchange rates are set by the banks and the market, not by the messaging network." },
+      why: "Messaging networks carry the payment orders securely between banks. Settlement of the money happens separately, through accounts the banks hold or a clearing system.",
+      rev: []
+    },
+    {
+      id: "c1b-14", o: "c1b", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a credit transfer or a debit transfer?",
+      rows: [
+        "Valdis asks her bank to send $5,000 to a supplier",
+        "An energy company takes a customer's monthly bill from his account under his standing authority",
+        "A tenant sets up a standing order to pay rent each month",
+        "A club collects a member's annual fee by direct debit"
+      ],
+      cols: ["Credit transfer", "Debit transfer"],
+      answer: [0, 1, 0, 1],
+      why: "Where the payer instructs its bank (a one-off order or a standing order), it is a credit transfer. Where the payee draws the money under the payer's authority, it is a debit transfer.",
+      rev: []
+    },
