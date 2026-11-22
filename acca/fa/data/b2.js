@@ -118,7 +118,7 @@
       answer: 3,
       wrong: { 0: "These are enhancing characteristics.", 1: "These are accounting concepts, not the parts of faithful representation.", 2: "These mix a fundamental characteristic with enhancing ones." },
       why: "A faithful representation is complete (all needed information), neutral (without bias) and free from error (no errors or omissions in the description or process).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-06", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -164,7 +164,7 @@
       answer: 0,
       wrong: { 1: "There are only four enhancing characteristics; materiality is not one.", 2: "No fixed percentage is set; it depends on each entity.", 3: "Materiality is about influencing decisions, not about agreement among observers." },
       why: "Materiality depends on the nature or size of items in the context of each entity's report, so the Framework treats it as an entity-specific aspect of relevance.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 2,

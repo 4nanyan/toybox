@@ -67,7 +67,7 @@
       answer: 1,
       wrong: { 0: "The absenteeism rate measures staff being away from work, not leaving it.", 2: "Presenteeism is being at work while unwell or unproductive." },
       why: "Labour turnover measures staff leaving and being replaced. A high rate in a team is a common sign of ineffectiveness and adds recruitment and training costs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -85,7 +85,7 @@
       answer: 1,
       wrong: { 0: "Lateness is a visible sign that something is wrong.", 2: "Complaints show that performance is poor, so they are a sign." },
       why: "A person who has not been trained cannot do the job well, so lack of training is a cause. Lateness and complaints are signs that show the problem.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -139,7 +139,7 @@
       answer: 1,
       wrong: { 0: "Covering for others usually lowers morale rather than raising it.", 2: "Extra work and overtime usually raise costs." },
       why: "Picking up a colleague's work raises others' workload and stress, so their own effectiveness falls: a vicious circle that spreads through the team.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
       answer: 1,
       wrong: { 0: "Discipline treats a sign without knowing its cause and may make morale worse.", 2: "Replacing staff without finding the cause risks the new staff leaving too.", 3: "A course chosen before the cause is known may not address it." },
       why: "Errors, resignations and tired staff are signs. The cause (overload, systems, training or management) must be found first, so that action fixes it rather than the signs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-16", o: "e2a", type: "mc", marks: 2, diff: 1,

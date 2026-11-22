@@ -128,7 +128,7 @@
       answer: 3,
       wrong: { 0: "The Committee interprets existing accounting standards; it issues no standards.", 1: "The IASB issues IFRS Accounting Standards, not sustainability disclosure standards.", 2: "The Advisory Council gives advice and issues nothing." },
       why: "The ISSB, set up by the IFRS Foundation in 2021, issues IFRS Sustainability Disclosure Standards, including IFRS S1 and IFRS S2.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-03", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       answer: 2,
       wrong: { 0: "The Framework is used, but after standards dealing with similar issues.", 1: "A competitor's policy is not an authoritative source.", 3: "Tax effects do not decide the accounting treatment." },
       why: "Management uses judgement, looking first at the requirements of standards that deal with similar and related issues, and then at the definitions and concepts in the Conceptual Framework.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-04", o: "a4b", type: "mr", marks: 2, diff: 1,
@@ -438,7 +438,7 @@
       answer: 1,
       wrong: { 0: "The IASB does not certify individual companies.", 2: "A list of shareholders is not a disclosure IFRS requires in the notes.", 3: "IFRS does not require profit forecasts." },
       why: "A company that meets every requirement of IFRS must say so in an explicit and unreserved statement; it may not describe its statements as compliant unless they meet all the requirements.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-13", o: "a4b", type: "mc", marks: 2, diff: 2,
