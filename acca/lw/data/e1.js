@@ -826,11 +826,11 @@
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Nell holds 2,000 of the 10,000 ordinary shares in Ashby Vale Ltd. The directors have authority to allot and plan to issue 5,000 new ordinary shares for cash. Pre-emption rights have not been disapplied.\nHow many of the new shares must first be offered to Nell?",
+      stem: "Rosamund holds 2,000 of the 10,000 ordinary shares in Ashby Vale Ltd. The directors have authority to allot and plan to issue 5,000 new ordinary shares for cash. Pre-emption rights have not been disapplied.\nHow many of the new shares must first be offered to Rosamund?",
       options: ["500", "2,000", "None, unless she asks for them", "1,000"],
       answer: 3,
-      wrong: { 0: "500 would be 10%; Nell holds 20% of the existing shares.", 1: "2,000 is her existing holding, not her share of the new issue.", 2: "The company must make the offer; she need not ask." },
-      why: "Pre-emption gives each ordinary holder an offer in proportion to their holding. Nell holds 20%, so she must be offered 20% of 5,000, which is 1,000 shares.",
+      wrong: { 0: "500 would be 10%; Rosamund holds 20% of the existing shares.", 1: "2,000 is her existing holding, not her share of the new issue.", 2: "The company must make the offer; she need not ask." },
+      why: "Pre-emption gives each ordinary holder an offer in proportion to their holding. Rosamund holds 20%, so she must be offered 20% of 5,000, which is 1,000 shares.",
       rev: []
     },
     {
@@ -1113,7 +1113,7 @@
     },
     {
       id: "e1e-14", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Fennick plc has a large share premium account. Its board wants to reward shareholders without spending any of the company's cash.\nWhich step is lawful and meets this aim?",
+      stem: "Glaisdale plc has a large share premium account. Its board wants to reward shareholders without spending any of the company's cash.\nWhich step is lawful and meets this aim?",
       options: [
         "A cash dividend paid from the share premium account",
         "A rights issue at a discount to market price",

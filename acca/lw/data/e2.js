@@ -498,7 +498,7 @@
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 2,
-      stem: "Halloran plc borrows $10m from about 2,000 investors. They hold units in one loan fund, which they can sell to others in any amount.\nWhat has Halloran issued?",
+      stem: "Ravensworth plc borrows $10m from about 2,000 investors. They hold units in one loan fund, which they can sell to others in any amount.\nWhat has Ravensworth issued?",
       options: ["Debenture stock", "A single debenture", "Preference shares", "A floating charge"],
       answer: 0,
       wrong: { 1: "A single debenture is one loan from one lender.", 2: "The investors are lenders, not members.", 3: "A floating charge is a form of security, not the loan itself." },
@@ -665,16 +665,16 @@
     },
     {
       id: "e2c-05", o: "e2c", type: "mc", marks: 2, diff: 2,
-      stem: "Ilsa holds ordinary shares in Pendle Ltd and Mortimer holds its secured debentures. Pendle has made a loss, declares no dividend, and debenture interest falls due.\nWhich statement is correct?",
+      stem: "Imogen holds ordinary shares in Cawston Ltd and Barnaby holds its secured debentures. Cawston has made a loss, declares no dividend, and debenture interest falls due.\nWhich statement is correct?",
       options: [
         "Neither can insist on payment this year",
         "Both can insist on payment, as both have invested",
-        "Mortimer can insist on his interest; Ilsa has no right to a dividend",
-        "Ilsa can insist on a dividend; Mortimer must wait for profits"
+        "Barnaby can insist on his interest; Imogen has no right to a dividend",
+        "Imogen can insist on a dividend; Barnaby must wait for profits"
       ],
       answer: 2,
-      wrong: { 0: "Mortimer's interest is a debt owed whatever the profits.", 1: "A shareholder has no right to an undeclared dividend.", 3: "This reverses the rules for interest and dividends." },
-      why: "Interest is a debt under the loan terms. A dividend needs distributable profits and a declaration; Pendle has neither, so Ilsa cannot demand one.",
+      wrong: { 0: "Barnaby's interest is a debt owed whatever the profits.", 1: "A shareholder has no right to an undeclared dividend.", 3: "This reverses the rules for interest and dividends." },
+      why: "Interest is a debt under the loan terms. A dividend needs distributable profits and a declaration; Cawston has neither, so Imogen cannot demand one.",
       rev: []
     },
     {
@@ -894,7 +894,7 @@
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
-      stem: "Pellow Ltd has given its bank a floating charge over all its inventory. The charge has not crystallised. Verity, a customer, buys goods from Pellow's stock in the ordinary way.\nWhat is the position?",
+      stem: "Trevose Ltd has given its bank a floating charge over all its inventory. The charge has not crystallised. Verity, a customer, buys goods from Trevose's stock in the ordinary way.\nWhat is the position?",
       options: [
         "The bank can recover the goods from Verity",
         "The sale is void without the bank's consent",
@@ -902,7 +902,7 @@
         "Verity takes the goods free of the bank's charge"
       ],
       answer: 3,
-      wrong: { 0: "Before crystallisation the company may sell stock free of the charge.", 1: "No consent is needed for sales in the ordinary course.", 2: "The price is paid to Pellow, which may use it in its business." },
+      wrong: { 0: "Before crystallisation the company may sell stock free of the charge.", 1: "No consent is needed for sales in the ordinary course.", 2: "The price is paid to Trevose, which may use it in its business." },
       why: "Until a floating charge crystallises, the company may deal with the assets in the ordinary course of business, and buyers take them free of the charge.",
       rev: []
     },
@@ -1002,16 +1002,16 @@
     },
     {
       id: "e2e-04", o: "e2e", type: "mc", marks: 2, diff: 3,
-      stem: "Arden Bank's earlier floating charge over all of Dunmore Ltd's assets contains a negative pledge clause. Brook Finance knew of the clause when it later took a fixed charge over Dunmore's warehouse. Both charges were registered in time.\nWho has priority over the warehouse?",
+      stem: "Treen Bank's earlier floating charge over all of Saltash Ltd's assets contains a negative pledge clause. Polruan Finance knew of the clause when it later took a fixed charge over Saltash's warehouse. Both charges were registered in time.\nWho has priority over the warehouse?",
       options: [
-        "Arden Bank",
-        "Brook Finance, because fixed charges always rank first",
+        "Treen Bank",
+        "Polruan Finance, because fixed charges always rank first",
         "The two rank equally",
         "Neither, as the clause makes both charges void"
       ],
       answer: 0,
-      wrong: { 1: "A negative pledge binds a later lender with actual notice of it.", 2: "The clause gives Arden priority; it does not create equal ranking.", 3: "The clause affects priority; it does not void either charge." },
-      why: "A negative pledge clause binds a later chargee who has actual notice of it. Brook knew of the clause, so its fixed charge ranks behind Arden's floating charge.",
+      wrong: { 1: "A negative pledge binds a later lender with actual notice of it.", 2: "The clause gives Treen priority; it does not create equal ranking.", 3: "The clause affects priority; it does not void either charge." },
+      why: "A negative pledge clause binds a later chargee who has actual notice of it. Polruan knew of the clause, so its fixed charge ranks behind Treen's floating charge.",
       rev: []
     },
     {
@@ -1058,11 +1058,11 @@
     },
     {
       id: "e2e-09", o: "e2e", type: "match", marks: 2, diff: 3,
-      stem: "Halbrook Ltd gave a floating charge over all its assets to Xander Bank in January, a fixed charge over its main machine to Yarrow Finance in April, and a second fixed charge over the same machine to Zennor Capital in July. All were registered in time and there is no negative pledge. In what order are they paid from the sale of the machine?",
-      rows: ["Xander Bank", "Yarrow Finance", "Zennor Capital"],
+      stem: "Brantwood Ltd gave a floating charge over all its assets to Esker Bank in January, a fixed charge over its main machine to Fellgate Finance in April, and a second fixed charge over the same machine to Garrow Capital in July. All were registered in time and there is no negative pledge. In what order are they paid from the sale of the machine?",
+      rows: ["Esker Bank", "Fellgate Finance", "Garrow Capital"],
       cols: ["First", "Second", "Third"],
       answer: [2, 0, 1],
-      why: "Fixed charges rank ahead of the floating charge over the machine, and between the two fixed charges the earlier (Yarrow, April) comes first. Xander's floating charge takes only what is left.",
+      why: "Fixed charges rank ahead of the floating charge over the machine, and between the two fixed charges the earlier (Fellgate, April) comes first. Esker's floating charge takes only what is left.",
       rev: []
     },
     {
@@ -1150,7 +1150,7 @@
     },
     {
       id: "e2f-03", o: "e2f", type: "mc", marks: 2, diff: 2,
-      stem: "Wickstead Ltd granted a fixed charge over its warehouse to Oriel Finance, but the particulars were never delivered for registration. A year later Wickstead goes into liquidation, owing Oriel $400,000.\nWhat is Oriel's position?",
+      stem: "Hollins Ltd granted a fixed charge over its warehouse to Kirkby Finance, but the particulars were never delivered for registration. A year later Hollins goes into liquidation, owing Kirkby $400,000.\nWhat is Kirkby's position?",
       options: [
         "It is an unsecured creditor for the $400,000",
         "It keeps its security, because the charge is fixed",
@@ -1159,7 +1159,7 @@
       ],
       answer: 0,
       wrong: { 1: "A fixed charge not registered in time is void against the liquidator.", 2: "The debt survives; only the security is lost.", 3: "Without valid security it has no priority." },
-      why: "An unregistered charge is void against the liquidator and creditors, so Oriel loses its security but can still prove for the debt as an unsecured creditor.",
+      why: "An unregistered charge is void against the liquidator and creditors, so Kirkby loses its security but can still prove for the debt as an unsecured creditor.",
       rev: []
     },
     {
