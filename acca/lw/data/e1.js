@@ -68,7 +68,7 @@
         { h: "Capital and surplus", t: "Priority for return of capital exists **only if the terms give it**. Where the terms set out the rights, they are **exhaustive**: no extra share of surplus profits or assets unless stated (**Scottish Insurance v Wilsons & Clyde Coal**, 1949)." },
         { h: "Votes", t: "Preference shares usually carry **no vote**, or a vote only in set cases such as dividend arrears, because their **terms** say so." },
         { h: "Other classes", t: "**Redeemable** shares are issued on terms that the company will or may buy them back; **deferred** (founders') shares are paid only after the others; **non-voting** ordinary shares give income without control." },
-        { h: "Treasury shares", t: "Shares a company has **bought back** and keeps, instead of cancelling, are **treasury shares**. While held they carry **no vote and no dividend**; the company may later sell them, use them for an employee scheme or cancel them." }
+        { h: "Treasury shares", t: "Shares a company has **bought back** out of **distributable profits** and keeps, instead of cancelling, are **treasury shares**. While held they carry **no vote and no dividend**; the company may later sell them, use them for an employee scheme or cancel them." }
       ],
       visual: {
         kind: "compare", title: "The main classes",
@@ -116,19 +116,19 @@
       icon: "shield",
       points: [
         { h: "What class rights are", t: "The rights attached to a class, such as its dividend, votes and return of capital, set in the **articles** or the **terms of issue**." },
-        { h: "The procedure", t: "Follow the procedure in the **articles**, if any. Otherwise the **class itself** must consent by a **special majority** (commonly three-quarters), in writing or by a **special resolution at a separate class meeting**." },
+        { h: "The procedure", t: "Follow the procedure in the **articles**, if any. Otherwise the **class itself** must consent: in writing by the holders of **three-quarters** in nominal value of the class's shares, or by a **special resolution at a separate class meeting**." },
         { h: "Members alone cannot do it", t: "A special resolution of the **whole membership** or a board decision is **not enough**: the holders of the class being changed must agree." },
         { h: "Read narrowly", t: "Courts treat a change to the **rights themselves** as a variation, not a change that merely affects their **value or enjoyment**." },
         { h: "The cases", t: "**White v Bristol Aeroplane** (1953): a bonus issue of new shares that diluted the preference votes was not a variation. **Greenhalgh v Arderne Cinemas** (1946): subdividing another class's shares was not a variation." },
-        { h: "Dissenters", t: "Holders of a set minimum part of the class who did **not consent** may **apply to the court** within a short period. Once they apply, the variation has **no effect** unless the court confirms it." },
+        { h: "Dissenters", t: "Holders of at least **15%** of the class who did **not consent** may **apply to the court** within **21 days**. Once they apply, the variation has **no effect** unless the court confirms it." },
         { h: "The court's test", t: "The court may **cancel** the variation if it **unfairly prejudices** the class, for example where the majority voted for its **other interests**, not those of the class (**Re Holders Investment Trust**, 1971)." }
       ],
       visual: {
         kind: "flow", title: "Varying class rights",
         steps: [
           { h: "Proposal", t: "A change to the rights of one class" },
-          { h: "Class consent", t: "Special majority of that class, or the articles' own procedure" },
-          { h: "Dissenters may apply", t: "A minimum part of the class asks the court within a short period" },
+          { h: "Class consent", t: "Three-quarters of that class, or the articles' own procedure" },
+          { h: "Dissenters may apply", t: "Holders of 15% of the class ask the court within 21 days" },
           { h: "Court decides", t: "Confirms, or cancels if the change unfairly prejudices the class" }
         ]
       },
@@ -166,7 +166,8 @@
       icon: "people",
       points: [
         { h: "Who allots", t: "**Allotment** is the issue of new shares. The **directors** carry it out, but they need **authority** to do so." },
-        { h: "Source of authority", t: "Authority comes from the **articles** or an **ordinary resolution** of the members. It is usually given for a **limited period** and number of shares, and the members may **renew, vary or revoke** it." },
+        { h: "Source of authority", t: "Authority comes from the **articles** or an **ordinary resolution** of the members. It is given for at most **five years** at a time and a stated maximum number of shares, and the members may **renew, vary or revoke** it." },
+        { h: "One-class private company", t: "The directors of a **private company with only one class of shares** may allot shares of that class **without such authority**, unless the articles forbid it." },
         { h: "Proper purpose", t: "Directors must use the power for the **purpose it was given**, usually to raise capital. Issuing shares to **defeat a takeover** is improper even if done honestly (**Howard Smith v Ampol Petroleum**, 1974)." },
         { h: "Members can approve", t: "In **Hogg v Cramphorn** (1967) shares issued to block a bid were for an improper purpose, but the **general meeting** could approve the issue, without counting the votes of the new shares." },
         { h: "Pre-emption", t: "When a company issues new **equity shares wholly for cash**, it must first **offer them to its existing ordinary shareholders** in proportion to their holdings. Shares they do not take may then go to others." },
@@ -202,7 +203,7 @@
         answer: "Ashgrove must offer Nell 1,000 of the new shares before it offers them to anyone outside."
       },
       traps: [
-        { wrong: "Directors can always allot shares as they see fit.", right: "They need authority, and must use it for a proper purpose." },
+        { wrong: "Directors can always allot shares as they see fit.", right: "They need authority (unless the company is private with one class of shares), and must use the power for a proper purpose." },
         { wrong: "Pre-emption applies to every issue of shares.", right: "Only to equity shares issued wholly for cash, outside bonus issues and employee schemes." },
         { wrong: "An honest motive saves an issue made to block a takeover.", right: "Howard Smith v Ampol: the purpose, not honesty, decides." }
       ],
@@ -512,13 +513,8 @@
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Lyra holds 6% cumulative preference shares in Brackley Ltd. Brackley paid no dividends in years 1 and 2 because it had no distributable profits. In year 3 it has ample profits and declares dividends.\nWhat must Lyra receive before any ordinary dividend is paid?",
-      options: [
-        "18%: the arrears for years 1 and 2 and the year 3 dividend",
-        "6% for year 3 only",
-        "12%: the arrears for years 1 and 2 only",
-        "The same rate as the ordinary shareholders"
-      ],
+      stem: "Lyra holds 6% cumulative preference shares in Brackley Ltd. Brackley paid no dividends in years 1 and 2 because it had no distributable profits. In year 3 it has ample profits and declares dividends.\nWhat must Lyra receive, as a percentage of nominal value, before any ordinary dividend is paid?",
+      options: ["18%", "6%", "12%", "The same rate as the ordinary shareholders"],
       answer: 0,
       wrong: { 1: "That would be right only for non-cumulative shares.", 2: "She is also entitled to the dividend for year 3 itself.", 3: "Her right is to a fixed rate in priority, not a share equal to ordinary holders." },
       why: "A cumulative preference dividend not paid in a year is carried forward. The arrears (12%) and the current year's 6% must be paid before any ordinary dividend.",
@@ -540,7 +536,7 @@
     },
     {
       id: "e1b-07", o: "e1b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following statements about treasury shares, while the company holds them, are correct?",
+      stem: "Under the company law rules in this syllabus, which TWO of the following statements about treasury shares, while the company holds them, are correct?",
       options: [
         "They carry no right to vote",
         "The company receives dividends on them like any other member",
@@ -549,7 +545,7 @@
         "They may be bought back out of share capital without any limit"
       ],
       answer: [0, 2],
-      wrong: { 1: "No dividend is paid on shares while they are held in treasury.", 3: "Votes attached to treasury shares are suspended, so no one may use them.", 4: "Treasury shares are bought back under the capital maintenance rules, out of distributable profits." },
+      wrong: { 1: "No dividend is paid on shares while they are held in treasury.", 3: "Votes attached to treasury shares are suspended, so no one may use them.", 4: "Shares to be held in treasury are bought back out of distributable profits, not out of share capital." },
       why: "While a company holds its own shares in treasury, their votes and dividends are suspended. The company may later sell them, transfer them for an employee scheme or cancel them.",
       rev: []
     },
@@ -637,7 +633,7 @@
       options: [
         "The directors decide the rights of each holding",
         "The earliest members have priority for dividends",
-        "Every share carries equal rights to votes, dividends and capital",
+        "All the shares rank equally",
         "The rights depend on the price each member paid"
       ],
       answer: 2,
@@ -690,7 +686,7 @@
     },
     {
       id: "e1c-05", o: "e1c", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following statements about class members who dissent from a variation of their class rights are correct?",
+      stem: "Under the company law rules in this syllabus, which TWO of the following statements about class members who dissent from a variation of their class rights are correct?",
       options: [
         "Any single dissenting member can block the variation outright",
         "They may apply to the court to have the variation cancelled",
@@ -700,7 +696,7 @@
       ],
       answer: [1, 3],
       wrong: { 0: "Dissenters cannot veto alone; they may ask the court to decide.", 2: "The right belongs to holders who did not consent.", 4: "The court cancels only if the change unfairly prejudices the class." },
-      why: "Holders of a set minimum part of the class who did not consent may apply to the court. The variation is then suspended until the court confirms it, or it is cancelled if unfairly prejudicial.",
+      why: "Holders of at least 15% of the class who did not consent may apply to the court within 21 days. The variation is then suspended until the court confirms it, or it is cancelled if unfairly prejudicial.",
       rev: []
     },
     {
@@ -760,11 +756,11 @@
     },
     {
       id: "e1c-11", o: "e1c", type: "mc", marks: 1, diff: 2,
-      stem: "A variation of class rights that the class has approved can still be challenged in court by qualifying holders of that class who did not consent.\nIs this statement true or false?",
+      stem: "Under the company law rules in this syllabus, a variation of class rights that the class has approved can still be challenged in court by qualifying holders of that class who did not consent.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 0,
       wrong: { 1: "Class approval does not take away the dissenters' right to apply to the court." },
-      why: "Dissenters who meet the minimum holding may ask the court to cancel an approved variation; the court cancels it if it unfairly prejudices the class.",
+      why: "Dissenters holding at least 15% of the class may ask the court within 21 days to cancel an approved variation; the court cancels it if it unfairly prejudices the class.",
       rev: []
     },
     {
@@ -783,11 +779,11 @@
     },
     {
       id: "e1c-13", o: "e1c", type: "mr", marks: 1, diff: 2,
-      stem: "Where the articles set no other procedure, which TWO are ways a class may consent to a variation of its rights?",
-      options: ["A decision of the board", "Written consent of a special majority of the class", "A special resolution at a separate class meeting"],
+      stem: "Under the company law rules in this syllabus, where the articles set no other procedure, which TWO are ways a class may consent to a variation of its rights?",
+      options: ["A decision of the board", "Written consent of holders of three-quarters of the class", "A special resolution at a separate class meeting"],
       answer: [1, 2],
       wrong: { 0: "The board cannot consent for the class." },
-      why: "The class itself consents, either in writing by a special majority of its holders or by a special resolution passed at a separate meeting of the class.",
+      why: "The class itself consents, either in writing by the holders of three-quarters of the class or by a special resolution passed at a separate meeting of the class.",
       rev: []
     },
     {
@@ -797,7 +793,7 @@
         "All members of the company",
         "Only the ordinary shareholders",
         "Only the directors",
-        "Only the holders of the preference shares"
+        "Only the preference holders"
       ],
       answer: 3,
       wrong: { 0: "A class meeting is for the holders of the class only.", 1: "The ordinary holders' rights are not being varied.", 2: "Directors vote only if they hold shares of the class." },
@@ -808,11 +804,11 @@
     // e1d: allotment and pre-emption
     {
       id: "e1d-01", o: "e1d", type: "mc", marks: 1, diff: 1,
-      stem: "Directors may allot shares only if they are authorised to do so by the articles or by ________ of the members.\nWhich word(s) correctly complete this sentence?",
+      stem: "Under the company law rules in this syllabus, the directors of a public company may allot shares only if they are authorised to do so by the articles or by ________ of the members.\nWhich word(s) correctly complete this sentence?",
       options: ["a written notice from any member", "an ordinary resolution", "a unanimous vote"],
       answer: 1,
       wrong: { 0: "A notice from members is not a resolution giving authority.", 2: "Unanimity is not needed; an ordinary resolution is enough." },
-      why: "Authority to allot comes from the articles or an ordinary resolution of the members, usually for a limited time and number of shares.",
+      why: "Authority to allot comes from the articles or an ordinary resolution of the members, for at most five years and a stated number of shares. Only a private company with one class of shares can do without it.",
       rev: []
     },
     {
@@ -881,11 +877,11 @@
     },
     {
       id: "e1d-08", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements.\n1. An authority to allot shares given by the members is limited in time and can be renewed.\n2. Once given, an authority to allot shares can never be revoked by the members.\nWhich of the statements is/are correct?",
+      stem: "Under the company law rules in this syllabus, consider these statements.\n1. An authority to allot shares given by the members is limited in time and can be renewed.\n2. Once given, an authority to allot shares can never be revoked by the members.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the members may revoke the authority.", 2: "Statement 2 is wrong: authority can be revoked or varied.", 3: "Statement 1 is correct: authority lasts for a set period and can be renewed." },
-      why: "Authority to allot is given for a limited period and number of shares. The members may renew, vary or revoke it by ordinary resolution.",
+      why: "Authority to allot is given for at most five years and a stated number of shares, and can be renewed. The members may renew, vary or revoke it by ordinary resolution.",
       rev: []
     },
     {
@@ -913,7 +909,7 @@
     },
     {
       id: "e1d-11", o: "e1d", type: "mc", marks: 1, diff: 2,
-      stem: "Shares issued under an employees' share scheme are normally outside the pre-emption rules.\nIs this statement true or false?",
+      stem: "Under the company law rules in this syllabus, shares issued under an employees' share scheme are normally outside the pre-emption rules.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 0,
       wrong: { 1: "Employee share schemes are one of the standard exceptions to pre-emption." },
@@ -936,7 +932,7 @@
     },
     {
       id: "e1d-13", o: "e1d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO can give directors authority to allot shares?",
+      stem: "Where directors need authority to allot shares, which TWO can give it?",
       options: ["The articles", "A board resolution alone", "An ordinary resolution of the members"],
       answer: [0, 2],
       wrong: { 1: "Directors cannot give themselves the authority they need." },
@@ -947,10 +943,10 @@
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 3,
       stem: "To head off a takeover bid, the directors of Kilburn Ltd honestly issue new shares carrying votes to a trust for employees. A member challenges the issue.\nWhich statement reflects Hogg v Cramphorn (1967)?",
       options: [
-        "The issue was proper because the directors acted honestly",
-        "The issue is void and cannot be saved",
-        "The issue was for an improper purpose, but the general meeting could approve it",
-        "Only the court, not the members, may approve the issue"
+        "Proper, because the directors acted honestly",
+        "Void, and the members cannot approve it",
+        "Improper, but the members could approve it",
+        "Only the court, not the members, may approve it"
       ],
       answer: 2,
       wrong: { 0: "Honesty did not make the purpose proper.", 1: "The court allowed the members to approve the issue.", 3: "The case left approval to the general meeting." },
@@ -1304,7 +1300,7 @@
           stem: "What is needed for plan 3 to take effect?",
           options: [
             "A board resolution only",
-            "The consent of the preference class, subject to dissenters' right to apply to the court",
+            "Consent of the preference class",
             "An ordinary resolution of the ordinary shareholders",
             "Nothing, as the preference shares are cumulative"
           ],

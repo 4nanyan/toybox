@@ -61,7 +61,7 @@
       icon: "warning",
       points: [
         { h: "No company, no party", t: "Before registration the company **does not exist**, so it cannot be a party to a contract made in its name, and it cannot be bound by one." },
-        { h: "No ratification", t: "After it is formed the company **cannot ratify** a pre-incorporation contract, because an agent can act only for a principal that existed when the contract was made (Kelner v Baxter)." },
+        { h: "No ratification", t: "Under the **common-law rule**, after it is formed the company **cannot ratify** a pre-incorporation contract, because an agent can act only for a principal that existed when the contract was made (Kelner v Baxter)." },
         { h: "Who is liable", t: "The person who made the contract for the company, usually the promoter, is **personally liable** on it, unless the contract expressly says otherwise." },
         { h: "Wording does not help", t: "Signing \"for and on behalf of\" the future company does **not** exclude personal liability (Phonogram v Lane). Only a clear agreement to the contrary does." },
         { h: "Novation", t: "Once formed, the company can make a **new contract** with the other party on the same terms (novation). The promoter is then released if the parties agree, and the company becomes bound." },
@@ -113,7 +113,7 @@
         { h: "The memorandum", t: "Today a short document: the **subscribers** state they wish to form a company and agree to become **members**, taking at least one share each in a company with share capital." },
         { h: "Certificate of incorporation", t: "When satisfied, the registrar issues it. It is **conclusive evidence** that the requirements were met, and the company exists as a **separate person** from the date shown." },
         { h: "Private company", t: "Needs at least **one director** (a natural person among them); a company secretary is **optional**. It may start trading as soon as it is incorporated." },
-        { h: "Public company", t: "Needs at least **two directors** and a **qualified company secretary**. Before it may **do business or borrow** it needs a **trading certificate**." },
+        { h: "Public company", t: "Needs at least **two directors** and a **company secretary**. Before it may **do business or borrow** it needs a **trading certificate**." },
         { h: "Trading certificate", t: "Issued once the company's **allotted share capital** reaches the **legal minimum**, with at least a **quarter** of each share's nominal value paid up. Trading without one is an **offence** by the company and its officers." },
         { h: "Ready-made company", t: "A **shelf company** is already registered by a formation agent and bought off the shelf. It is quick and avoids pre-incorporation contracts, but its name, directors and articles usually need changing." }
       ],
@@ -146,7 +146,7 @@
       },
       traps: [
         { wrong: "A public company can trade from its incorporation date.", right: "It also needs a trading certificate before it does business or borrows." },
-        { wrong: "A private company must appoint a company secretary.", right: "For a private company a secretary is optional; a public one needs a qualified secretary." },
+        { wrong: "A private company must appoint a company secretary.", right: "For a private company a secretary is optional; a public one must have one." },
         { wrong: "Errors in registration can later undo the company.", right: "The certificate of incorporation is conclusive evidence that the requirements were met." },
         { wrong: "Every company must write its own articles.", right: "If no articles are registered, the model articles apply." }
       ],
@@ -164,7 +164,7 @@
       points: [
         { h: "Why records matter", t: "Limited liability is a privilege. In return, a company must keep **information about itself public**, so members, creditors and investors can see who owns and runs it." },
         { h: "Register of members", t: "Names and addresses of members, the **shares** each holds and the dates they **became** or **ceased** to be members. Being entered on it is what makes a person a member." },
-        { h: "Officers' registers", t: "A **register of directors** (with service address, nationality, occupation), a separate record of directors' **residential addresses** kept private, and for a public company a **register of secretaries**." },
+        { h: "Officers' registers", t: "A **register of directors** (with service address, nationality, occupation), a separate record of directors' **residential addresses** kept private, and details of any **company secretary**." },
         { h: "People with significant control", t: "The **PSC register** names individuals who, directly or indirectly, hold **more than 25%** of shares or votes, can **appoint or remove a majority** of the board, or otherwise have **significant influence or control**." },
         { h: "Other records", t: "**Minutes** of general and board meetings and records of resolutions, and **accounting records** showing the company's transactions and financial position. These are kept for set periods." },
         { h: "Where and who inspects", t: "Registers are kept at the **registered office** or a single notified inspection place. Members may inspect most registers **free**; others may for a **fee**. The residential address record is not open." },
@@ -176,7 +176,7 @@
         cols: ["Kept by the company", "Sent to the registrar"],
         rows: [
           { h: "Ownership", cells: ["Register of members; PSC register", "Statement of capital; PSC details"] },
-          { h: "Officers", cells: ["Registers of directors and secretaries", "Notice of appointments and changes"] },
+          { h: "Officers", cells: ["Register of directors; details of any secretary", "Notice of appointments and changes"] },
           { h: "Running", cells: ["Minutes; accounting records", "Special resolutions; annual accounts"] },
           { h: "Each year", cells: ["Registers kept up to date", "Confirmation statement at least every 12 months"] }
         ]
@@ -326,7 +326,7 @@
         { h: "Bona fide test", t: "A change must be made **in good faith for the benefit of the company as a whole** (Allen v Gold Reefs of West Africa: extending a lien to fully paid shares was valid)." },
         { h: "What 'as a whole' means", t: "The court asks whether the change benefits the **individual hypothetical member** (Greenhalgh v Arderne Cinemas). A change that hits some members can still be valid if made honestly for that purpose." },
         { h: "Expelling members", t: "Compulsory transfer of the shares of members who **compete** with the company was valid (Sidebottom v Kershaw Leese). A power to buy out **any** minority the majority chose was not (Brown v British Abrasive Wheel; Dafen Tinplate)." },
-        { h: "Limits set by law", t: "A change cannot conflict with the **law**, cannot make a member **take more shares** or pay more without their **written consent**, and must follow the **class rights** procedure to vary class rights." },
+        { h: "Limits set by law", t: "A change cannot conflict with the **law**, cannot make a member **take more shares** or pay more without their **consent**, and must follow the **class rights** procedure to vary class rights." },
         { h: "Entrenched articles", t: "**Entrenchment** makes a provision changeable only by a harder condition, such as unanimity. It can be put in on **formation** or later with the **agreement of all members**. It never stops a court order." },
         { h: "Contracts survive", t: "A valid change does not excuse **breach of an outside contract**: damages may be owed (Southern Foundries v Shirlaw). A company cannot contract away its power to change its articles; **members** may agree how to vote (Russell v Northern Bank)." }
       ],
@@ -371,14 +371,14 @@
     },
     d4h: {
       cap: "Company names",
-      tldr: "A name must show the company type, not copy another or mislead; others can object through an adjudicator, passing off or the government.",
+      tldr: "A name must show the company type, not copy another or mislead; it can be challenged by objection, passing off or a government direction.",
       icon: "flag",
       points: [
         { h: "Showing the type", t: "A private limited company's name ends with **limited** (or **ltd**); a public company's with **public limited company** (or **plc**). Some charitable and similar companies may be **exempt** from using \"limited\"." },
         { h: "Names not allowed", t: "A name the **same as** one already on the registrar's **index of names**; a name whose use would be a **criminal offence**; and an **offensive** name." },
         { h: "Names needing approval", t: "A name suggesting a link with **government** or a **public authority**, or using a **sensitive word** (such as one implying national status or a regulated profession), needs official **approval** first." },
         { h: "Too like another name", t: "The government can **direct** a company to change a name that is **too like** a name already on the index, or that gives a **misleading** indication of its activities likely to harm the public." },
-        { h: "Company names adjudicator", t: "A person with **goodwill** in a name may object to a company name **similar enough to mislead**. The company wins only on a defence, such as using the name in **good faith** or having **started trading** under it." },
+        { h: "Objecting to a name", t: "A person with **goodwill** in a name may **object** to an official body that a company name is **similar enough to mislead**. A name adopted in **good faith** may be kept; one registered mainly to **extract money** from the objector must be changed." },
         { h: "Passing off", t: "A business may sue in **passing off** when another uses a name likely to make the public think the two are **connected**, causing it harm. The court may grant an **injunction** (Ewing v Buttercup Margarine)." },
         { h: "Changing the name", t: "By **special resolution**, or by any other means the **articles** provide, or on a **direction**. The registrar issues a new certificate. The change **does not affect** the company's rights, debts or legal actions." },
         { h: "Displaying the name", t: "The name must appear at the **registered office** and places of business, and on **letters, invoices and websites**, so people know which company they deal with." }
@@ -388,13 +388,13 @@
         cols: ["Who acts", "Basis"],
         rows: [
           { h: "Government direction", cells: ["The state", "Too like an indexed name, or misleading"] },
-          { h: "Names adjudicator", cells: ["Person with goodwill", "Name similar enough to mislead"] },
+          { h: "Objection", cells: ["Person with goodwill", "Name similar enough to mislead"] },
           { h: "Passing off", cells: ["Business harmed", "Public likely to think them connected"] }
         ]
       },
       terms: [
         { t: "Index of company names", d: "The registrar's public list of the names of registered companies, checked when a new name is chosen." },
-        { t: "Company names adjudicator", d: "An official who decides objections that a company name is too similar to a name in which the objector has goodwill." },
+        { t: "Name objection", d: "A complaint to an official body, by a person with goodwill in a name, that a company name is similar enough to mislead." },
         { t: "Passing off", d: "A civil wrong in which one business presents its goods or business as connected with another's, damaging that other's goodwill." },
         { t: "Goodwill", d: "The reputation and customer connection that give a business name its value." }
       ],
@@ -403,15 +403,15 @@
         steps: [
           "The name is not exactly the same as one on the index, so the registrar will have accepted it.",
           "Brightwell Bakeries has goodwill in its name, and the new name is similar enough to mislead.",
-          "It can object to the company names adjudicator.",
-          "The new company has no defence: it has not traded, and registering mainly to extract money from the objector defeats a good-faith defence.",
+          "It can object to the name as similar enough to mislead.",
+          "The new company did not adopt the name in good faith: it has not traded and registered mainly to extract money from the objector.",
           "Brightwell Bakeries could also consider passing off if the new company starts trading and confuses customers."
         ],
-        answer: "The adjudicator is likely to order Brightwel Bakery Ltd to change its name."
+        answer: "The objection is likely to succeed, and Brightwel Bakery Ltd will be ordered to change its name."
       },
       traps: [
         { wrong: "Changing its name creates a new company.", right: "It is the same company; its rights, debts and legal proceedings carry on." },
-        { wrong: "Any name not identical to another is safe.", right: "A similar name can be challenged by direction, by the adjudicator or in passing off." },
+        { wrong: "Any name not identical to another is safe.", right: "A similar name can be challenged by direction, by objection or in passing off." },
         { wrong: "A name change always needs a court order.", right: "It is usually done by special resolution, or another way the articles allow." },
         { wrong: "A private company may call itself plc.", right: "The ending must match the type: limited or ltd for private, plc for public." }
       ],
@@ -431,7 +431,7 @@
       answer: 1,
       wrong: { 0: "A subscriber signs the memorandum and becomes a first member; that alone does not make them the person setting the company going.", 2: "A nominee holds shares or office for someone else." },
       why: "A promoter is the person who undertakes to form a company with reference to a given project and to set it going (Twycross v Grant).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "mc", marks: 1, diff: 1,
@@ -440,7 +440,7 @@
       answer: 0,
       wrong: { 1: "Audit duties belong to auditors, not promoters.", 2: "The promoter's duties arise from the position of trust, not only from any contract." },
       why: "A promoter stands in a position of trust towards the company being formed, so owes it fiduciary duties: to disclose any interest and to make no secret profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-03", o: "d4a", type: "mc", marks: 1, diff: 1,
@@ -449,7 +449,7 @@
       answer: 1,
       wrong: { 0: "Acting only in a professional capacity does not make someone a promoter." },
       why: "Professionals such as solicitors and accountants who act only in their professional capacity, for example by drafting documents, are not promoters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -458,7 +458,7 @@
       answer: 2,
       wrong: { 0: "Fellow promoters share the interest, so telling them is not disclosure to the company (Gluckstein v Barnes).", 1: "The auditor does not act for the company in approving the deal." },
       why: "Disclosure must be to an independent board or to the members as a whole, so that the company can decide with full knowledge (Erlanger v New Sombrero Phosphate).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-05", o: "d4a", type: "mr", marks: 1, diff: 2,
@@ -467,7 +467,7 @@
       answer: [0, 2],
       wrong: { 1: "A promoter has no duty to guarantee the company's borrowing." },
       why: "As a fiduciary, a promoter must disclose any interest in transactions with the company and must not keep a secret profit from forming it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "match", marks: 1, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["Who a promoter is", "Disclosure to fellow promoters is not enough", "A non-independent board could not approve; the sale was rescinded"],
       answer: [0, 1, 2],
       why: "Twycross v Grant defined a promoter. Gluckstein v Barnes held that disclosing a profit only to the other promoters did not help. In Erlanger the board was not independent, so the company rescinded the purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -485,7 +485,7 @@
       answer: 1,
       wrong: { 0: "No remedy makes a promoter pay the company's tax.", 2: "Courts do not order a promoter to buy the company's shares as a remedy for breach of duty." },
       why: "If rescission is lost, the company can still recover the secret profit from the promoter (Gluckstein v Barnes) or claim damages for its loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 3,
       wrong: { 0: "The board was not independent, so its approval was not proper disclosure.", 1: "An agreed price does not cure a failure to disclose the profit.", 2: "A promoter may sell to the company if the profit is properly disclosed; the deal is voidable, not void." },
       why: "Disclosure to a board made up of the promoter and people close to him is not disclosure to an independent board or the members (Erlanger), so the profit is secret and the company may rescind or make Rufus account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -513,7 +513,7 @@
       answer: 0,
       wrong: { 1: "There is no size threshold; any undisclosed profit is a secret profit.", 2: "Becoming a director adds duties; it does not authorise the profit.", 3: "A sale to a company before it exists is impossible, as it has no capacity to buy." },
       why: "The wrong a promoter commits is making a secret profit. Once full disclosure is made to an independent board or to the members, and they approve, the promoter may keep the profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-10", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -522,7 +522,7 @@
       answer: 2,
       wrong: { 0: "Affirmation with knowledge also bars rescission.", 1: "Third-party rights also bar rescission.", 3: "Both are recognised bars to rescission." },
       why: "Rescission is an equitable remedy. It is barred by affirmation, by undue delay, where the parties cannot be restored to their former positions, and where innocent third parties have acquired rights.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-11", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
       answer: 3,
       wrong: { 0: "Rescission is available unless it has been lost.", 1: "An account of the secret profit is available (Gluckstein v Barnes).", 2: "Damages for breach of fiduciary duty are available." },
       why: "The company's remedies are rescission, an account of the secret profit and damages. The register of companies lists companies, not individuals, so striking off a promoter is not a remedy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-12", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: [0, 2],
       wrong: { 1: "Valuing assets in a professional capacity does not make the accountant a promoter.", 3: "Opening an account is routine banking work, not setting the company going.", 4: "Supplying stationery is ordinary trade, not forming the company." },
       why: "Promoters are those who take the steps to form the company and get its project going, such as raising money, choosing directors and acquiring the business. Professionals and suppliers doing routine work are not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-13", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Promoters are fiduciaries. They may sell to the company if they disclose fully to an independent board or to the members. Deals made while promoting remain open to challenge after registration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -579,7 +579,7 @@
       answer: 1,
       wrong: { 0: "Rescission is barred because an innocent third party has acquired rights in the building.", 2: "Losing rescission does not end every remedy; the profit can still be recovered.", 3: "Pell bought in good faith and is not liable for Imelda's breach." },
       why: "Rescission is lost once an innocent third party acquires the property, but the company can still make the promoter account for the secret profit (Gluckstein v Barnes) or claim damages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -593,7 +593,7 @@
       answer: 0,
       wrong: { 1: "Disclosure protects the company and its investors, not the tax authorities.", 2: "Promoters often become shareholders; disclosure does not prevent this.", 3: "The registrar does not approve promoters' deals." },
       why: "A fiduciary must not use the position of trust for personal gain without consent. Disclosure lets an independent board or the members decide, knowing the promoter's interest, whether the deal is in the company's interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-01", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -602,25 +602,25 @@
       answer: 0,
       wrong: { 1: "A post-incorporation contract is made after the company exists.", 2: "Pre-emption concerns existing members' right to be offered new shares first." },
       why: "A pre-incorporation contract is one made in the name of, or for, a company that has not yet been registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-02", o: "d4b", type: "mc", marks: 1, diff: 1,
-      stem: "Once registered, a company may ratify a contract that its promoter made in its name before registration.\nIs this statement true or false?",
+      stem: "Under the common-law rule, once registered, a company may ratify a contract that its promoter made in its name before registration.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 1,
       wrong: { 0: "A company cannot ratify a contract made before it existed (Kelner v Baxter)." },
       why: "Ratification needs a principal that existed when the contract was made. A company that did not then exist cannot ratify; it can only make a new contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 1, diff: 1,
       stem: "Unless the contract says otherwise, a pre-incorporation contract is binding on ________.\nWhich words correctly complete this sentence?",
-      options: ["the company once it is formed", "the person who made it for the company", "the registrar of companies"],
+      options: ["the company once formed", "the person who made it", "the registrar of companies"],
       answer: 1,
       wrong: { 0: "The company did not exist and is not bound.", 2: "The registrar is not a party to the company's contracts." },
       why: "The person who made the contract for the company, usually the promoter, is personally liable on it unless the contract expressly excludes that liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-04", o: "d4b", type: "mc", marks: 1, diff: 2,
@@ -629,7 +629,7 @@
       answer: 2,
       wrong: { 0: "Ratification is not possible for a company that did not exist (Kelner v Baxter).", 1: "Registration alone does not bind the company to earlier contracts." },
       why: "After it is formed, the company can enter a new contract with the other party on the same terms. This novation binds the company and can release the promoter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-05", o: "d4b", type: "mr", marks: 1, diff: 2,
@@ -638,7 +638,7 @@
       answer: [0, 2],
       wrong: { 1: "These words do not exclude personal liability (Phonogram v Lane)." },
       why: "If no contract is made until the company exists, or if an existing ready-made company makes it, there is no pre-incorporation contract for which the promoter could be liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-06", o: "d4b", type: "match", marks: 1, diff: 2,
@@ -647,7 +647,7 @@
       cols: ["A company cannot ratify a contract made before it existed", "Signing for the future company does not exclude personal liability"],
       answer: [0, 1],
       why: "In Kelner v Baxter the company could not ratify the earlier contract, so the promoters were liable. In Phonogram v Lane signing for the company to be formed did not protect the person who signed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-07", o: "d4b", type: "mc", marks: 1, diff: 2,
@@ -656,11 +656,11 @@
       answer: 2,
       wrong: { 0: "Merrow did not exist when the lease was made and has made no new contract.", 1: "The landlord has a claim against the person who made the contract." },
       why: "A person who makes a contract for a company not yet formed is personally liable on it, unless the contract expressly excludes that liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-08", o: "d4b", type: "mc", marks: 2, diff: 2,
-      stem: "Before Ashby Foods Ltd was registered, Ronan Keel ordered ovens for it, signing \"Ronan Keel, for and on behalf of Ashby Foods Ltd\". After registration the board passed a resolution adopting the order. The company has not paid. Who can the supplier sue?",
+      stem: "Before Ashby Foods Ltd was registered, Ronan Keel ordered ovens for it, signing \"Ronan Keel, for and on behalf of Ashby Foods Ltd\". After registration the board passed a resolution adopting the order. The company has not paid. Under the common-law rule, who can the supplier sue?",
       options: [
         "Ashby Foods Ltd only, because the board adopted the order",
         "Ronan Keel, because the company could not ratify the order",
@@ -670,7 +670,7 @@
       answer: 1,
       wrong: { 0: "A board resolution is an attempt to ratify, which a company cannot do for a contract made before it existed.", 2: "The person who made the contract for the company is liable on it.", 3: "Only Ronan made the contract; the company never became a party." },
       why: "A company cannot ratify a pre-incorporation contract (Kelner v Baxter), and signing \"for and on behalf of\" does not exclude personal liability (Phonogram v Lane), so Ronan is liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-09", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: 2,
       wrong: { 0: "Naming the company does not make it a party or protect the promoter.", 1: "Signing as agent does not exclude liability (Phonogram v Lane).", 3: "A passing remark is not an agreement to exclude liability." },
       why: "The person who makes the contract is liable on it subject to any agreement to the contrary, so only a clear term excluding personal liability protects the promoter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-10", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -693,11 +693,11 @@
       answer: 0,
       wrong: { 1: "Accepting goods alone is not a new contract on the old terms; the earlier contract does not bind the company.", 2: "Statement 2 is wrong: the old contract does not bind the company.", 3: "Statement 1 is right: novation binds the company." },
       why: "A company cannot be bound by, or ratify, a contract made before it existed. It becomes bound only by a new contract (novation) made after incorporation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-11", o: "d4b", type: "mc", marks: 2, diff: 2,
-      stem: "Why can a company not ratify a contract made on its behalf before it was registered?",
+      stem: "Under the common-law rule, why can a company not ratify a contract made on its behalf before it was registered?",
       options: [
         "Because only the members, not the directors, can ratify contracts",
         "Because contracts can be ratified only within a month",
@@ -707,7 +707,7 @@
       answer: 3,
       wrong: { 0: "The problem is not who ratifies but that the company did not exist.", 1: "There is no such time limit; ratification is impossible in any case.", 2: "The registrar does not approve contracts." },
       why: "An agent can act only for a principal that exists and has capacity at the time of the act, so a company cannot ratify a contract made before it was incorporated (Kelner v Baxter).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-12", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -722,7 +722,7 @@
       answer: [1, 2],
       wrong: { 0: "Registration does not bind the company to earlier contracts.", 3: "The contract takes effect against the person who made it.", 4: "Registration does not release the promoter; only agreement (such as on novation) does." },
       why: "The contract binds the person who made it, unless excluded, and the company is bound only if it later makes a new contract on the same terms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-13", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       cols: ["Avoids liability", "Does not avoid liability"],
       answer: [0, 1, 0, 0],
       why: "A ready-made company exists, so it can contract at once. Delaying until registration means no pre-incorporation contract is made. An express exclusion protects her. Signing as director of a company not yet formed leaves her liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-14", o: "d4b", type: "mc", marks: 2, diff: 1,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "The contracts are not void; they bind the person who made them.", 1: "Making contracts does not affect the company's registration.", 3: "The other party is bound like any contracting party." },
       why: "Because the company cannot be bound or ratify, the person who made the contract for it is personally liable unless the contract excludes that liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-15", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -764,7 +764,7 @@
       answer: 3,
       wrong: { 0: "Pembury was not a party and has made no new contract.", 1: "A term expressly excluding personal liability is effective.", 2: "Neither is liable: Pembury is not a party and Vikram's liability is excluded." },
       why: "The person making a pre-incorporation contract is liable subject to any agreement to the contrary. Here the contract excludes Vikram's liability and Pembury never became a party, so the supplier bore the risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-01", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -773,7 +773,7 @@
       answer: 1,
       wrong: { 0: "A trading certificate lets a public company that already exists do business and borrow.", 2: "A confirmation statement is filed later, at least once every 12 months." },
       why: "On registration the registrar issues a certificate of incorporation, and the company is a separate legal person from the date shown on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-02", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -782,7 +782,7 @@
       answer: 2,
       wrong: { 0: "The articles contain the company's internal rules.", 1: "The statement of compliance confirms that the registration requirements have been met." },
       why: "The memorandum of association is now a short document recording the subscribers' wish to form the company and their agreement to become members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-03", o: "d4c", type: "mc", marks: 1, diff: 1,
@@ -790,8 +790,8 @@
       options: ["True", "False"],
       answer: 1,
       wrong: { 0: "A private company needs only one director; a public company needs at least two." },
-      why: "A private company must have at least one director, who is a natural person; a public company must have at least two directors and a qualified company secretary.",
-      rev: []
+      why: "A private company must have at least one director, who is a natural person; a public company must have at least two directors and a company secretary.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -800,7 +800,7 @@
       answer: 0,
       wrong: { 1: "A confirmation statement is a return the company files, not a permission it receives.", 2: "The statement of capital is filed by the company on registration; it does not authorise trading." },
       why: "A public company needs a trading certificate, issued when its allotted share capital meets the legal minimum, before it may do business or borrow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-05", o: "d4c", type: "mr", marks: 1, diff: 2,
@@ -809,7 +809,7 @@
       answer: [0, 2],
       wrong: { 1: "A new company has no accounts yet; accounts are filed after its first financial year." },
       why: "The registration papers include the memorandum, the application, a statement of capital and initial shareholdings, a statement of proposed officers, a statement of compliance and, unless model articles are used, the articles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-06", o: "d4c", type: "match", marks: 1, diff: 2,
@@ -817,8 +817,8 @@
       rows: ["At least two directors", "A company secretary is optional", "A trading certificate before borrowing"],
       cols: ["Private company", "Public company"],
       answer: [1, 0, 1],
-      why: "Public companies need at least two directors, a qualified secretary and a trading certificate before doing business or borrowing. A private company needs only one director and may choose whether to have a secretary.",
-      rev: []
+      why: "Public companies need at least two directors, a secretary and a trading certificate before doing business or borrowing. A private company needs only one director and may choose whether to have a secretary.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-07", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -827,7 +827,7 @@
       answer: 1,
       wrong: { 0: "Registering a company takes time, and a public company would also need a trading certificate.", 2: "A company cannot ratify a contract made before it existed." },
       why: "A shelf company has already been registered by a formation agent, so the buyer has a company at once and avoids making a pre-incorporation contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-08", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       answer: 2,
       wrong: { 0: "The certificate says nothing about how much capital has been paid.", 1: "A public company needs a trading certificate before borrowing.", 3: "Being conclusive, the certificate cannot be challenged on the ground of defects in registration." },
       why: "The certificate of incorporation is conclusive evidence that the requirements for registration have been complied with and that the company is duly registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-09", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       answer: 1,
       wrong: { 0: "Auditors are appointed later and are not named in the application.", 2: "No forecast is required for registration.", 3: "Customers are no part of registration." },
       why: "The application states the proposed name, where the registered office is situated, whether liability is limited by shares or by guarantee, and whether the company is to be private or public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-10", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: the statement of compliance does exactly that.", 1: "Statement 1 is also right: the model articles apply by default.", 3: "Both statements are correct." },
       why: "A company limited by shares that files no articles takes the model articles. The statement of compliance confirms to the registrar that the requirements for registration have been met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-11", o: "d4c", type: "mc", marks: 2, diff: 3,
@@ -878,7 +878,7 @@
       answer: 3,
       wrong: { 0: "The authorised minimum of allotted capital is a condition.", 1: "Each allotted share must be at least one-quarter paid up.", 2: "Only a company registered as public needs, and can get, a trading certificate." },
       why: "The trading certificate is issued when the registrar is satisfied that the public company's allotted share capital is not less than the legal minimum and at least a quarter paid up. No accounts exist yet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-12", o: "d4c", type: "mr", marks: 2, diff: 2,
@@ -893,21 +893,21 @@
       answer: [0, 2],
       wrong: { 1: "Its articles are general and often need changing.", 3: "Every company needs a registered office.", 4: "The buyer usually replaces the formation agent's directors with its own." },
       why: "A shelf company is already registered, so the buyer has a company at once and does not need to make contracts before it exists. Its name, directors and articles may need changing afterwards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-13", o: "d4c", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about company registration true or false?",
       rows: [
         "A private company may start trading on the date of its certificate of incorporation",
-        "A public company must have a qualified company secretary",
+        "A public company must have at least two directors",
         "A company limited by shares must file its own articles to be registered",
         "Each subscriber to the memorandum of a company with share capital takes at least one share"
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
-      why: "A private company may trade once incorporated. A public company needs a qualified secretary. A company limited by shares that files no articles takes the model articles. Each subscriber agrees to take at least one share.",
-      rev: []
+      why: "A private company may trade once incorporated. A public company needs at least two directors. A company limited by shares that files no articles takes the model articles. Each subscriber agrees to take at least one share.",
+      rev: ['fact']
     },
     {
       id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
       answer: 0,
       wrong: { 1: "Borrowing without a trading certificate does not make the loan void.", 2: "Existing is not enough; a public company also needs a trading certificate before borrowing.", 3: "No re-registration is required for this breach." },
       why: "A public company must not do business or borrow before it has a trading certificate. Doing so is an offence by the company and its officers in default, though the transaction itself remains valid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-15", o: "d4c", type: "mc", marks: 2, diff: 1,
@@ -935,7 +935,7 @@
       answer: 3,
       wrong: { 0: "Directors are appointed on registration but do not certify it.", 1: "Subscribers sign the memorandum; they do not certify registration.", 2: "A bank has no part in registering a company." },
       why: "Once satisfied that the documents are in order and the name is allowed, the registrar registers the company and issues a certificate of incorporation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-01", o: "d4d", type: "mc", marks: 1, diff: 1,
@@ -944,7 +944,7 @@
       answer: 0,
       wrong: { 1: "A statement of compliance is filed once, on registration.", 2: "A solvency statement is made by directors in particular capital transactions." },
       why: "The confirmation statement confirms, at least once in every 12-month period, that the company's details held by the registrar are correct, with any changes filed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-02", o: "d4d", type: "mc", marks: 1, diff: 1,
@@ -953,7 +953,7 @@
       answer: 1,
       wrong: { 0: "The register of directors lists the directors, not the members.", 2: "The confirmation statement is a return to the registrar, not the company's own list." },
       why: "The register of members records each member's name and address, the shares held and the dates on which the person became and ceased to be a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-03", o: "d4d", type: "mc", marks: 1, diff: 2,
@@ -962,7 +962,7 @@
       answer: 1,
       wrong: { 0: "The test is more than 25%; exactly 25% alone does not qualify." },
       why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or votes, can appoint or remove a majority of the board, or otherwise has significant influence or control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 1, diff: 2,
@@ -971,7 +971,7 @@
       answer: 2,
       wrong: { 0: "The bank has no duty to keep a company's registers.", 1: "The auditor examines records but does not keep the registers." },
       why: "Registers are kept at the registered office or at a single alternative inspection place notified to the registrar, where members and others may inspect them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-05", o: "d4d", type: "mr", marks: 1, diff: 2,
@@ -980,7 +980,7 @@
       answer: [0, 2],
       wrong: { 1: "No law requires a company to keep a customer list as a statutory record." },
       why: "Companies must keep statutory registers, including a register of directors, and records of resolutions and minutes of meetings. Customer lists are a business choice, not a legal requirement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-06", o: "d4d", type: "match", marks: 1, diff: 2,
@@ -989,7 +989,7 @@
       cols: ["Kept by the company", "Filed with the registrar"],
       answer: [0, 1, 0],
       why: "The register of members and the minutes are kept by the company and are open to inspection. The confirmation statement is a return sent to the registrar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-07", o: "d4d", type: "mc", marks: 1, diff: 2,
@@ -998,21 +998,21 @@
       answer: 0,
       wrong: { 1: "A business address can serve as the service address that appears publicly.", 2: "The registered office is the company's address, not the director's." },
       why: "The register of directors shows a service address. Directors' usual residential addresses are recorded separately and are not open to public inspection.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-08", o: "d4d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the main purpose of a company's confirmation statement?",
       options: [
         "To show the company's profit for the year",
-        "To confirm the public register details are current",
+        "To confirm its public record is up to date",
         "To declare that the company can pay its debts",
         "To report the directors' pay to the members"
       ],
       answer: 1,
       wrong: { 0: "Profit appears in the annual accounts, filed separately.", 2: "That is a solvency statement, made only for certain capital transactions.", 3: "Directors' pay is disclosed in the accounts and reports, not the confirmation statement." },
       why: "The confirmation statement keeps the public record current: the company confirms its officers, capital, shareholders, PSCs and registered office are correctly recorded, filing any changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-09", o: "d4d", type: "mc", marks: 2, diff: 3,
@@ -1026,7 +1026,7 @@
       answer: 2,
       wrong: { 0: "Faye qualifies too: she can appoint and remove a majority of the board.", 1: "Gustav holds less than 25% and has no other control; Faye qualifies through her board rights.", 3: "Gustav holds only 24% and has no other control." },
       why: "Wendell holds more than 25%. Faye's 25% alone is not enough, but the right to appoint or remove a majority of the board is a separate condition. Gustav meets no condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1035,7 +1035,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: members inspect free, others for a fee.", 1: "Statement 1 is also right: entry on the register makes a person a member.", 3: "Both statements are correct." },
       why: "Agreeing to become a member and being entered on the register of members makes a person a member. Members may inspect the register free; others may do so on paying a fee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-11", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1049,7 +1049,7 @@
       answer: 3,
       wrong: { 0: "More than 25% of the shares is a condition.", 1: "More than 25% of the votes is a condition.", 2: "Control of the board's make-up is a condition." },
       why: "The conditions concern ownership and control: shares, votes, board appointment rights, or other significant influence or control. Being a large customer is a trading link, not a right of control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-12", o: "d4d", type: "mr", marks: 2, diff: 2,
@@ -1064,21 +1064,21 @@
       answer: [0, 2],
       wrong: { 1: "Nationality is recorded for directors, not members.", 3: "Members' income is private and not recorded.", 4: "Votes are recorded in the minutes, not the register of members." },
       why: "The register of members shows names and addresses, the shares held by each member and the dates on which each became, and ceased to be, a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-13", o: "d4d", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about a company's records true or false?",
       rows: [
         "The confirmation statement replaces the annual accounts",
-        "A public company must keep a register of secretaries",
+        "Directors' residential addresses are open to public inspection",
         "The register of people with significant control can include people who hold shares indirectly",
         "Failing to file required returns is an offence by the company and its officers"
       ],
       cols: ["True", "False"],
-      answer: [1, 0, 0, 0],
-      why: "Accounts are filed separately; the confirmation statement only confirms register details. A public company has a secretary and keeps a register of them. Indirect holdings count for the PSC register. Failing to file is an offence.",
-      rev: []
+      answer: [1, 1, 0, 0],
+      why: "Accounts are filed separately; the confirmation statement only confirms register details. Directors' residential addresses are kept private; a service address is public. Indirect holdings count for the PSC register. Failing to file is an offence.",
+      rev: ['fact']
     },
     {
       id: "d4d-14", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1092,7 +1092,7 @@
       answer: 1,
       wrong: { 0: "Tax returns are private between the company and the tax authority.", 2: "Board minutes are not open to the public.", 3: "Residential addresses are kept private." },
       why: "The registrar holds public information about each company, including its officers and people with significant control, kept current by filings and the confirmation statement, so anyone can check it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-15", o: "d4d", type: "mc", marks: 2, diff: 1,
@@ -1106,7 +1106,7 @@
       answer: 3,
       wrong: { 0: "Registers do not involve price controls.", 1: "Public records have nothing to do with avoiding tax.", 2: "Registers are not about directors' pay." },
       why: "Limited liability shifts risk to creditors, so in return the law requires openness: registers and returns let members, creditors and investors see who owns, controls and manages the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-01", o: "d4e", type: "mc", marks: 1, diff: 1,
@@ -1115,7 +1115,7 @@
       answer: 1,
       wrong: { 0: "Members are bound whether or not they voted, including those who join later.", 2: "Applying for shares is not the source of the binding effect." },
       why: "The law makes the constitution a contract: it binds the company and its members as though each member had agreed to observe its provisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-02", o: "d4e", type: "mc", marks: 1, diff: 1,
@@ -1124,7 +1124,7 @@
       answer: 2,
       wrong: { 0: "A director's rights as director are outsider rights (Beattie v Beattie).", 1: "Employment rights come from a separate contract, not the articles." },
       why: "The statutory contract covers membership rights only; rights given to someone in another capacity, such as solicitor or director, cannot be enforced under the articles (Eley v Positive Life).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-03", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1133,7 +1133,7 @@
       answer: 0,
       wrong: { 1: "Members are bound to each other by the articles (Rayfield v Hands)." },
       why: "The constitution is a contract among the members as well as between the company and each member, so one member can enforce it against another (Rayfield v Hands).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1142,7 +1142,7 @@
       answer: 1,
       wrong: { 0: "He was in fact a member; the problem was the capacity in which the right was given.", 2: "The articles were registered; that was not the issue." },
       why: "Eley held shares, but the right to act as solicitor was given to him as an outsider, not as a member, so the articles did not let him enforce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-05", o: "d4e", type: "mr", marks: 1, diff: 2,
@@ -1151,7 +1151,7 @@
       answer: [0, 1],
       wrong: { 2: "Suppliers are outsiders; they are bound only by their own contracts with the company." },
       why: "The constitution binds the company and its members, and the members among themselves. Outsiders such as suppliers are not parties to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-06", o: "d4e", type: "match", marks: 1, diff: 2,
@@ -1160,7 +1160,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1],
       why: "Voting is a membership right (Pender v Lushington). A post as company accountant, even if held by a member, is an outsider right, and an outsider is not a party to the articles at all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-07", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1169,7 +1169,7 @@
       answer: 0,
       wrong: { 1: "The obligation came from the articles, not any separate contract.", 2: "The law does not require arbitration of company disputes." },
       why: "The articles bind each member to the company, so the company could enforce the arbitration clause in them against the member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-08", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1183,7 +1183,7 @@
       answer: 0,
       wrong: { 1: "Members may enforce the articles against each other.", 2: "No separate contract is needed; the articles themselves bind members to each other.", 3: "An article placing an obligation on directors in their capacity as members is valid." },
       why: "In Rayfield v Hands, an article requiring directors to buy a member's shares was treated as binding them as members, and the member enforced it against them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-09", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1197,7 +1197,7 @@
       answer: 2,
       wrong: { 0: "Directors are often members; Beattie was one.", 1: "Members can enforce membership rights against the company and each other.", 3: "The case did not set any rule that directors' disputes must go to court." },
       why: "The articles are enforceable only in matters of membership. A right held as director is an outsider right, so it cannot be enforced under the articles even by a director who is also a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-10", o: "d4e", type: "mc", marks: 2, diff: 3,
@@ -1206,7 +1206,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the court will not rectify the articles (Scott v Frank F Scott), and statement 1 is right.", 2: "Statement 2 is wrong: rectification is not available.", 3: "Statement 1 is right: a special resolution binds all members." },
       why: "Unlike an ordinary contract, the articles can be changed by special resolution and bind dissenting members, and the court will not rectify them to match what the founders are said to have meant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-11", o: "d4e", type: "mc", marks: 2, diff: 2,
@@ -1220,7 +1220,7 @@
       answer: 3,
       wrong: { 0: "New members are bound, though they never negotiated the terms.", 1: "A special resolution changes it.", 2: "Members are bound to each other (Rayfield v Hands)." },
       why: "Only rights held as a member are enforceable. A person named in the articles in another capacity, such as solicitor, cannot enforce them (Eley v Positive Life).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-12", o: "d4e", type: "mr", marks: 2, diff: 2,
@@ -1235,7 +1235,7 @@
       answer: [0, 2],
       wrong: { 1: "An auditor's appointment is an outsider right.", 3: "Supplying goods is a trading role, not a membership right.", 4: "A board seat is held as director, an outsider capacity." },
       why: "Voting (Pender v Lushington) and payment of a declared dividend in the way the articles require (Wood v Odessa Waterworks) are membership rights. Roles as auditor, supplier or director are outsider rights.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-13", o: "d4e", type: "match", marks: 2, diff: 2,
@@ -1249,7 +1249,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The company enforces the articles against members (Hickman). Outsiders are not parties. A separate contract may adopt terms from the articles. Members are bound by the articles as validly changed from time to time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-14", o: "d4e", type: "mc", marks: 2, diff: 3,
@@ -1263,7 +1263,7 @@
       answer: 3,
       wrong: { 0: "Rights as director cannot be enforced under the articles themselves.", 1: "Being named does not make a right enforceable under the articles.", 2: "Outsider rights can be enforced when another contract incorporates them." },
       why: "A term of the articles may be incorporated into a separate contract, such as a director's service contract. It is then enforced under that contract, not as part of the statutory contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-15", o: "d4e", type: "mc", marks: 2, diff: 1,
@@ -1277,7 +1277,7 @@
       answer: 0,
       wrong: { 1: "The certificate shows the company is registered; it holds no internal rules.", 2: "The register of members lists members; it is a record, not the constitution.", 3: "The confirmation statement is a return to the registrar." },
       why: "The constitution consists mainly of the articles, together with resolutions and agreements that affect them. The memorandum now only records the subscribers' wish to form the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-01", o: "d4f", type: "mc", marks: 1, diff: 1,
@@ -1286,7 +1286,7 @@
       answer: 0,
       wrong: { 1: "Partnership rules apply to partnerships, not companies.", 2: "A shareholder's own company articles have no effect on another company." },
       why: "The model articles in force when the company is formed apply to a company limited by shares so far as it has not registered articles that exclude or change them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-02", o: "d4f", type: "mc", marks: 1, diff: 1,
@@ -1295,7 +1295,7 @@
       answer: 2,
       wrong: { 0: "Members may direct the directors by special resolution but do not manage the business.", 1: "Auditors report on the accounts and have no management role." },
       why: "The model articles give the directors the power to manage the company's business and to exercise all its powers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-03", o: "d4f", type: "mc", marks: 1, diff: 2,
@@ -1304,7 +1304,7 @@
       answer: 1,
       wrong: { 0: "The declared dividend must not exceed the directors' recommendation." },
       why: "Members declare dividends by ordinary resolution under the model articles, but the dividend may not exceed the amount the directors have recommended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-04", o: "d4f", type: "mc", marks: 1, diff: 2,
@@ -1313,7 +1313,7 @@
       answer: 1,
       wrong: { 0: "An ordinary resolution is not enough to direct the board.", 2: "A single member cannot direct the board." },
       why: "The members' reserve power in the model articles lets them direct the directors by special resolution, which needs at least 75% of the votes cast.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-05", o: "d4f", type: "mr", marks: 1, diff: 2,
@@ -1322,7 +1322,7 @@
       answer: [0, 2],
       wrong: { 1: "Prices are commercial decisions, not part of the articles." },
       why: "The model articles cover directors' powers and decisions, appointing directors, shares and distributions, decision-making by shareholders (including proxies) and administrative matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-06", o: "d4f", type: "match", marks: 1, diff: 2,
@@ -1331,7 +1331,7 @@
       cols: ["Directors", "Members"],
       answer: [0, 1, 0],
       why: "Directors may pay interim dividends and any director may call a board meeting. Final dividends are declared by the members by ordinary resolution, capped at the directors' recommendation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-07", o: "d4f", type: "mc", marks: 1, diff: 2,
@@ -1340,7 +1340,7 @@
       answer: 2,
       wrong: { 0: "Auditors have no power to appoint directors.", 1: "The registrar records appointments but does not make them." },
       why: "The model articles allow a director to be appointed either by an ordinary resolution of the members or by a decision of the directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-08", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1354,7 +1354,7 @@
       answer: 1,
       wrong: { 0: "The chair has a casting vote only on a tie, not sole power.", 2: "Special resolutions are passed by members, not the board.", 3: "General meetings make members' decisions, not directors' decisions." },
       why: "The model articles require directors to decide collectively: by a majority at a meeting or by a unanimous decision in which all eligible directors indicate they share a view.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-09", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1368,7 +1368,7 @@
       answer: 2,
       wrong: { 0: "The usual quorum is two, so the meeting is quorate.", 1: "A tie on the board is settled within the board, not by members.", 3: "Age gives no vote under the model articles." },
       why: "The model articles set the usual quorum for directors' meetings at two and give the chair a casting vote where the numbers for and against are equal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-10", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1377,7 +1377,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: there are separate sets for private and public companies, and statement 1 is right.", 2: "Statement 2 is wrong: the sets differ.", 3: "Statement 1 is right: a company may adopt the model articles in part or with changes." },
       why: "A company may adopt the model articles in full, in part or with changes. Separate model articles exist for private companies limited by shares and for public companies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-11", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1391,7 +1391,7 @@
       answer: 0,
       wrong: { 1: "Decision-making by shareholders, including meetings, is covered.", 2: "The articles list when a person stops being a director.", 3: "Indemnity and insurance appear in the administrative arrangements." },
       why: "The model articles deal with governance: directors, decisions, shares and distributions, members' meetings and administration. Commercial targets are business decisions for the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-12", o: "d4f", type: "mr", marks: 2, diff: 2,
@@ -1406,7 +1406,7 @@
       answer: [0, 1],
       wrong: { 2: "The directors manage the business.", 3: "Dividends are declared by members or paid as interim by directors; no auditor approval is needed under the articles.", 4: "Articles can be changed by special resolution." },
       why: "The model articles let directors delegate to committees and generally exclude a director with a conflict of interest from the quorum and vote on that matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-13", o: "d4f", type: "match", marks: 2, diff: 2,
@@ -1420,7 +1420,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Directors may pay interim dividends; members declare final ones by ordinary resolution. Directions to the board need a special resolution of the members. The public company set requires directors to retire at AGMs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-14", o: "d4f", type: "mc", marks: 2, diff: 3,
@@ -1434,7 +1434,7 @@
       answer: 2,
       wrong: { 0: "Ownership does not give members the power to manage; the articles give it to the directors.", 1: "Filing an ordinary resolution does not give it force to direct the board.", 3: "Members can direct the board, but only by special resolution." },
       why: "Under the model articles the directors manage the business. The members' reserve power lets them direct the directors only by special resolution, so an ordinary resolution does not bind the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-15", o: "d4f", type: "mc", marks: 2, diff: 1,
@@ -1448,7 +1448,7 @@
       answer: 3,
       wrong: { 0: "The articles do not change limited liability.", 1: "Model articles contain rules on meetings and decisions.", 2: "Every company must be registered, whatever its articles." },
       why: "The model articles are a standard set of rules provided by law, so a company can use them without paying to draft its own and can change them later if needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-01", o: "d4g", type: "mc", marks: 1, diff: 1,
@@ -1457,7 +1457,7 @@
       answer: 1,
       wrong: { 0: "A simple majority is not enough to change the articles.", 2: "Directors cannot change the articles; members do." },
       why: "Articles are changed by special resolution of the members, which needs a majority of at least 75% of the votes cast.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-02", o: "d4g", type: "mc", marks: 1, diff: 1,
@@ -1466,7 +1466,7 @@
       answer: 2,
       wrong: { 0: "A simple majority passes an ordinary resolution.", 1: "Two-thirds is not the threshold for a special resolution." },
       why: "An ordinary resolution needs a simple majority; a special resolution needs at least 75% of the votes of those entitled to vote.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-03", o: "d4g", type: "mc", marks: 1, diff: 2,
@@ -1475,7 +1475,7 @@
       answer: 1,
       wrong: { 0: "A change made in good faith for the company as a whole is valid even if some members lose." },
       why: "The test is whether the change is made bona fide for the benefit of the company as a whole (Allen v Gold Reefs), not whether every member gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-04", o: "d4g", type: "mc", marks: 1, diff: 2,
@@ -1484,7 +1484,7 @@
       answer: 0,
       wrong: { 1: "There is no 'ordinary provision' category with this meaning.", 2: "Implied terms are read into contracts; they are not a way of protecting articles." },
       why: "Entrenchment makes a provision changeable only on stricter conditions, such as the consent of every member. It may be included on formation or later with all members' agreement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-05", o: "d4g", type: "mr", marks: 1, diff: 2,
@@ -1493,7 +1493,7 @@
       answer: [0, 2],
       wrong: { 1: "Members change the articles; directors' approval is not required." },
       why: "Articles cannot override the law, and a change must be made bona fide for the benefit of the company as a whole. The decision belongs to the members, not the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-06", o: "d4g", type: "match", marks: 1, diff: 2,
@@ -1502,30 +1502,30 @@
       cols: ["Valid", "Invalid"],
       answer: [0, 1],
       why: "Removing competing members benefited the company as a whole. A general power to expel any minority served only the majority, so it was not made in good faith for the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-07", o: "d4g", type: "mc", marks: 1, diff: 2,
-      stem: "Gideon Marsh holds 10% of Pellow Ltd. The members pass a special resolution changing the articles so that every member must buy 100 more shares. Gideon voted against and has not agreed in writing. Is he bound to buy?",
-      options: ["Yes, because the resolution was passed", "Yes, if the change is in good faith", "No, without his written consent"],
+      stem: "Gideon Marsh holds 10% of Pellow Ltd. The members pass a special resolution changing the articles so that every member must buy 100 more shares. Gideon voted against and has not agreed to the change. Is he bound to buy?",
+      options: ["Yes, because the resolution was passed", "Yes, if the change is in good faith", "No, not without his consent"],
       answer: 2,
       wrong: { 0: "Passing the resolution is not enough for this kind of change.", 1: "Good faith does not cure the lack of consent here." },
-      why: "A member is not bound by a change to the articles that requires them to take more shares or increases their liability unless they agree in writing.",
-      rev: []
+      why: "A member is not bound by a change to the articles that requires them to take more shares or increases their liability unless they agree to it.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-08", o: "d4g", type: "mc", marks: 2, diff: 2,
       stem: "In Allen v Gold Reefs of West Africa, the company changed its articles so that its lien covered fully paid shares, affecting one member who owed it money. Why was the change upheld?",
       options: [
-        "Because the member had voted for it",
-        "Because liens are always valid",
-        "Because the directors had recommended it",
-        "Because it was made in good faith for the company as a whole"
+        "Because the affected member had voted in favour of it",
+        "Because a lien over shares is always valid in law",
+        "Because the directors had recommended it to the members",
+        "Because it was bona fide for the company as a whole"
       ],
       answer: 3,
       wrong: { 0: "Whether the affected member voted for it was not the test.", 1: "A lien is valid only if the article creating it is valid; the court still applied the good-faith test.", 2: "Directors' recommendation is not the legal test." },
       why: "The court held that a change to the articles is valid if made bona fide for the benefit of the company as a whole, even if it bears hardest on one member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-09", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1539,7 +1539,7 @@
       answer: 0,
       wrong: { 1: "The change itself is valid; she cannot undo it.", 2: "A valid change does not excuse a breach of an outside contract.", 3: "The court will not cancel a valid special resolution." },
       why: "A company cannot be prevented from changing its articles, but acting under the new articles in breach of a separate contract makes it liable in damages (Southern Foundries v Shirlaw).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-10", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1548,7 +1548,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a company cannot contract away its power to change its articles, and statement 2 is right.", 2: "Statement 1 is wrong.", 3: "Statement 2 is right: such an agreement binds the members who made it (Russell v Northern Bank)." },
       why: "In Russell v Northern Bank Development, a company's promise not to change its capital was unenforceable against it, but the shareholders' agreement among themselves on how to vote was valid between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-11", o: "d4g", type: "mc", marks: 2, diff: 2,
@@ -1562,7 +1562,7 @@
       answer: 2,
       wrong: { 0: "A special resolution is required.", 1: "The good-faith test applies (Allen v Gold Reefs).", 3: "The amended articles are sent to the registrar." },
       why: "Changing the articles is a matter for the members by special resolution, made in good faith and filed with the registrar. Creditors have no right to approve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-12", o: "d4g", type: "mr", marks: 2, diff: 2,
@@ -1577,7 +1577,7 @@
       answer: [0, 1],
       wrong: { 2: "Adding entrenchment later needs all the members to agree.", 3: "Entrenchment does not stop a court order.", 4: "An entrenched provision can still be changed once its stricter condition is met." },
       why: "Entrenchment may be made on formation, or later with the agreement of every member. It sets stricter conditions for change but does not prevent change by agreement or by court order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-13", o: "d4g", type: "match", marks: 2, diff: 2,
@@ -1585,13 +1585,13 @@
       rows: [
         "Letting the majority buy out, at fair value, any member who sets up a competing business",
         "Letting the majority buy out any member it chooses, so it can own all the shares",
-        "Requiring every member to pay an extra sum to the company each year, without their written consent",
+        "Requiring every member to pay an extra sum to the company each year, without their consent",
         "Adding a power for the members to remove a director who has acted against the company's interests"
       ],
       cols: ["Valid", "Invalid"],
       answer: [0, 1, 1, 0],
-      why: "Removing competitors benefits the company (Sidebottom); a power to expel any minority does not (Brown v British Abrasive Wheel). Extra liability needs written consent. Removing a director who harmed the company can be for its benefit (Shuttleworth v Cox).",
-      rev: []
+      why: "Removing competitors benefits the company (Sidebottom); a power to expel any minority does not (Brown v British Abrasive Wheel). Extra liability needs the member's consent. Removing a director who harmed the company can be for its benefit (Shuttleworth v Cox).",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-14", o: "d4g", type: "mc", marks: 2, diff: 3,
@@ -1605,7 +1605,7 @@
       answer: 1,
       wrong: { 0: "The directors' view of profit was not the test.", 2: "Creditors' interests were not the test for a change to the articles.", 3: "Unanimity is not required; a special resolution is enough." },
       why: "The court treated 'the company as a whole' as the members as a body, asking whether the change was for the benefit of an individual hypothetical member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4g-15", o: "d4g", type: "mc", marks: 2, diff: 1,
@@ -1619,7 +1619,7 @@
       answer: 3,
       wrong: { 0: "An ordinary resolution cannot change the articles.", 1: "A simple majority is not enough to change the articles.", 2: "Directors cannot make up for a missing members' majority." },
       why: "Changing the articles needs a special resolution, passed by at least 75% of the votes cast. With 70%, the resolution fails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-01", o: "d4h", type: "mc", marks: 1, diff: 1,
@@ -1628,7 +1628,7 @@
       answer: 1,
       wrong: { 0: "Ltd is the ending for a private limited company.", 2: "Inc is not one of the endings the rules require." },
       why: "A public company's name ends with public limited company or plc; a private limited company's ends with limited or ltd.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-02", o: "d4h", type: "mc", marks: 1, diff: 1,
@@ -1637,7 +1637,7 @@
       answer: 2,
       wrong: { 0: "Length is not a test of whether a name is allowed.", 1: "An 'opposite' name is not a recognised restriction." },
       why: "The registrar will not register a name that is the same as one already on the index of company names.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-03", o: "d4h", type: "mc", marks: 1, diff: 1,
@@ -1646,16 +1646,16 @@
       answer: 1,
       wrong: { 0: "A change of name does not affect the company's identity, rights or obligations." },
       why: "After a change of name it is the same company. Its rights and obligations, and any legal proceedings by or against it, continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-04", o: "d4h", type: "mc", marks: 1, diff: 2,
-      stem: "A person with goodwill in a name can object that a company's name is similar enough to mislead by applying to the ________.\nWhich words correctly complete this sentence?",
-      options: ["company names adjudicator", "company's auditor", "board of the objector"],
+      stem: "A person with goodwill in a name can object to a company's name if it is ________.\nWhich words correctly complete this sentence?",
+      options: ["similar enough to mislead", "longer than the objector's name", "chosen by the company's founder"],
       answer: 0,
-      wrong: { 1: "An auditor has no power over the company's name.", 2: "The objector's own board cannot order another company to change its name." },
-      why: "The company names adjudicator decides objections from people with goodwill in a name and can order the offending company to change its name.",
-      rev: []
+      wrong: { 1: "The length of a name is not a ground of objection.", 2: "Who chose the name does not matter; the test is whether it is likely to mislead." },
+      why: "The objection protects goodwill: it lies against a company name similar enough to the objector's to mislead, and can lead to an order to change it.",
+      rev: ['fact']
     },
     {
       id: "d4h-05", o: "d4h", type: "mr", marks: 1, diff: 2,
@@ -1664,16 +1664,16 @@
       answer: [0, 1],
       wrong: { 2: "Place names are generally allowed unless they suggest something misleading or need approval." },
       why: "Names that are the same as an existing name on the index, or that are offensive, cannot be registered. A place name alone is not a bar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-06", o: "d4h", type: "match", marks: 1, diff: 2,
       stem: "Match each challenge to the person who brings it.",
-      rows: ["An objection to the company names adjudicator", "A direction to change a misleading name"],
+      rows: ["An objection that a name is similar enough to mislead", "A direction to change a misleading name"],
       cols: ["A person with goodwill in a similar name", "The government"],
       answer: [0, 1],
-      why: "The adjudicator hears objections from people with goodwill in a name. The government may direct a company to change a name that is too like another or misleading.",
-      rev: []
+      why: "An objection is brought by a person with goodwill in a similar name. The government may direct a company to change a name that is too like another or misleading.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-07", o: "d4h", type: "mc", marks: 1, diff: 2,
@@ -1682,7 +1682,7 @@
       answer: 2,
       wrong: { 0: "Such names are restricted.", 1: "The approval is given by the authorities, not a court." },
       why: "Names suggesting a connection with government or a public authority, and names using sensitive words, need approval before they can be registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-08", o: "d4h", type: "mc", marks: 2, diff: 2,
@@ -1690,27 +1690,27 @@
       options: [
         "A decision of the directors filed with the registrar",
         "A special resolution of the members",
-        "An application to the company names adjudicator",
+        "An objection by a business with goodwill in the name",
         "A court order"
       ],
       answer: 1,
-      wrong: { 0: "The directors cannot change the name unless the articles give them that power.", 2: "The adjudicator orders changes after an objection; it is not the usual route.", 3: "A court order is not needed for a voluntary change." },
+      wrong: { 0: "The directors cannot change the name unless the articles give them that power.", 2: "An objection can lead to an ordered change; it is not the usual route.", 3: "A court order is not needed for a voluntary change." },
       why: "A company may change its name by special resolution, by any other means its articles provide, or when directed. The registrar then issues a new certificate of incorporation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-09", o: "d4h", type: "mc", marks: 2, diff: 3,
-      stem: "Halbrook Paints has traded for years. Amos Quint registers Halbrook Paint Supplies Ltd, which has never traded, and offers to sell the company to Halbrook Paints for a large sum. If Halbrook Paints objects to the company names adjudicator, what is the likely outcome?",
+      stem: "Halbrook Paints has traded for years. Amos Quint registers Halbrook Paint Supplies Ltd, which has never traded, and offers to sell the company to Halbrook Paints for a large sum. If Halbrook Paints objects that the name is similar enough to mislead, what is the likely outcome?",
       options: [
         "It fails: the names are not identical",
         "It fails: the company registered its name first",
-        "It succeeds: the name was registered to extract money",
+        "It succeeds: registered to extract money",
         "It succeeds only if a crime is shown"
       ],
       answer: 2,
       wrong: { 0: "The test is whether the name is similar enough to mislead, not whether it is identical.", 1: "Registering a name does not defeat an objector who already had goodwill in it.", 3: "No offence need be shown; the objection is a civil procedure." },
-      why: "An objector with goodwill succeeds unless the company shows a defence. A name registered mainly to extract money from the objector, by a company that has not traded, has no defence.",
-      rev: []
+      why: "An objector with goodwill in a similar name succeeds against a name not adopted in good faith. A name registered mainly to extract money from the objector, by a company that has not traded, must be changed.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-10", o: "d4h", type: "mc", marks: 2, diff: 2,
@@ -1719,7 +1719,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: any business with goodwill can sue, and statement 1 is right.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right (Ewing v Buttercup Margarine)." },
       why: "Passing off protects the goodwill of any business, incorporated or not, against another's name that misleads the public into thinking they are connected (Ewing v Buttercup Margarine).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-11", o: "d4h", type: "mc", marks: 2, diff: 2,
@@ -1733,7 +1733,7 @@
       answer: 3,
       wrong: { 0: "Identical names are refused.", 1: "Offensive names are refused.", 2: "Names suggesting a government link need approval." },
       why: "The restrictions concern identical, offensive, criminal, misleading and sensitive names. Using the founder's own surname is not, by itself, a ground for refusal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-12", o: "d4h", type: "mr", marks: 2, diff: 2,
@@ -1748,7 +1748,7 @@
       answer: [0, 2],
       wrong: { 1: "The registrar simply issues a new certificate; the company is not formed again.", 3: "A change of name has no effect on members' shares.", 4: "Creditors keep their claims against the same company." },
       why: "A change of name does not affect any rights or obligations of the company or any legal proceedings. It is the same legal person under a new name.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-13", o: "d4h", type: "match", marks: 2, diff: 2,
@@ -1762,7 +1762,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The ending must show the company's type. Names that are similar, not only identical, can be challenged. A misleading name can be changed by direction. The name must be shown on business documents and websites.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-14", o: "d4h", type: "mc", marks: 2, diff: 2,
@@ -1776,21 +1776,21 @@
       answer: 0,
       wrong: { 1: "Rescission is a contract remedy and does not apply to a registration.", 2: "The registrar does not strike off a company on a rival's request about a name.", 3: "Rosalind's goodwill came first; registering a name gives no right to mislead." },
       why: "Passing off lets a business with goodwill stop another from using a name that misleads the public into thinking they are connected; the court may grant an injunction (Ewing v Buttercup Margarine).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-15", o: "d4h", type: "mc", marks: 2, diff: 3,
-      stem: "Which of the following would be a defence for a company facing an objection to its name before the company names adjudicator?",
+      stem: "Fenna Doyle is registering a private company limited by shares to make furniture. No similar name is on the index. Which name can she register without needing any approval first?",
       options: [
-        "Its name is not word-for-word the same as the objector's",
-        "Its directors did not know of the objector",
-        "It was already operating under the name before the objection, in good faith",
-        "Its name was registered mainly to obtain money from the objector"
+        "Penhallow Joinery plc",
+        "Penhallow Joinery",
+        "Penhallow Joinery Ltd",
+        "Penhallow Government Joinery Ltd"
       ],
       answer: 2,
-      wrong: { 0: "A similar name can mislead, so this is no defence.", 1: "Ignorance alone is not one of the defences.", 3: "This defeats any defence rather than providing one." },
-      why: "Recognised defences include that the company was already operating under the name, or the name was adopted in good faith, and that the objector's interests are not significantly harmed. A name registered to extract money has none.",
-      rev: []
+      wrong: { 0: "Plc is the ending for a public company, not a private one.", 1: "A private limited company's name must normally end with limited or ltd.", 3: "A name suggesting a link with the government needs official approval first." },
+      why: "A private limited company's name must end with limited or ltd, must not use a public company's ending, and needs approval first if it suggests a link with the government.",
+      rev: ['fact']
     }
   ],
   mtq: [
@@ -1810,21 +1810,21 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Marisol set the company up, so she is a promoter and a fiduciary. A board of herself and her brother is not independent, so the profit is secret and recoverable. Selling to the company is lawful when properly disclosed; an undisclosed sale is voidable, not void.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "Frostwick, now registered, wants to leave the shop unit and refuses to pay rent. Who is liable to the landlord on the lease?",
+          stem: "Frostwick, now registered, wants to leave the shop unit and refuses to pay rent. Applying the common-law rule, who is liable to the landlord on the lease?",
           options: [
             "Frostwick, because the lease was made in its name",
-            "Marisol, because Frostwick did not exist and the lease does not exclude her liability",
+            "Marisol, as the lease does not exclude her liability",
             "No one, because the lease was made with a company that did not exist",
             "Frostwick, if its board ratifies the lease"
           ],
           answer: 1,
           wrong: { 0: "Frostwick did not exist when the lease was signed and has made no new contract.", 2: "The person who made the contract for the company is liable on it.", 3: "A company cannot ratify a contract made before it existed (Kelner v Baxter)." },
-          why: "The person who makes a contract for a company not yet formed is personally liable unless the contract excludes it; signing \"for and on behalf of\" does not (Phonogram v Lane).",
-          rev: []
+          why: "Frostwick did not exist when the lease was signed. The person who makes a contract for a company not yet formed is personally liable unless the contract excludes it; signing \"for and on behalf of\" does not (Phonogram v Lane).",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-3", type: "mr", marks: 2, diff: 3,
@@ -1839,10 +1839,10 @@
           answer: [0, 2],
           wrong: { 1: "A special resolution binds members who vote against it.", 3: "Creditors have no say in changes to the articles.", 4: "A compulsory transfer can be valid if made in good faith for the company, as in Sidebottom v Kershaw Leese." },
           why: "78% of the votes is above the 75% a special resolution needs. A power aimed at competing members was upheld in Sidebottom v Kershaw Leese as made in good faith for the benefit of the company as a whole.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

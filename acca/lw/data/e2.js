@@ -263,10 +263,10 @@
       icon: "search",
       points: [
         { h: "Why register", t: "Registration gives **public notice** that a company's assets are charged, so people thinking of lending to it or trading with it can see what security already exists." },
-        { h: "What is delivered", t: "The **particulars** of the charge and a **copy of the document** creating it are delivered to the **registrar of companies** within a short fixed period after the charge is **created** (commonly 21 days)." },
+        { h: "What is delivered", t: "The **particulars** of the charge and a **copy of the document** creating it are delivered to the **registrar of companies** within **21 days** after the charge is **created**." },
         { h: "Who delivers", t: "The **company** or the **lender** (or another person with an interest) may deliver them. The lender has most to lose, so it usually makes sure it is done." },
         { h: "The register", t: "The registrar enters the charge on the company's public record and issues a **certificate** of registration. The company also keeps copies of its charges open to inspection." },
-        { h: "Not registered in time", t: "The charge is **void against a liquidator, an administrator and the company's creditors**. The **debt is still owed**, but the lender is now **unsecured**, and the money secured becomes **repayable at once**." },
+        { h: "Not registered in time", t: "The charge is **void against a liquidator, an administrator and the company's creditors**. The **debt is still owed**, but the lender is now **unsecured**, and the money secured becomes **repayable at once**. As between the company and the lender alone, the charge stays valid." },
         { h: "Late registration", t: "The **court** may extend the time if the failure was accidental or there is another good reason, usually **without prejudice** to rights others gained over the assets in the meantime." },
         { h: "Satisfaction", t: "When the debt is repaid or the asset released, a statement can be filed so the register shows the charge has been **satisfied**." }
       ],
@@ -1164,7 +1164,7 @@
     },
     {
       id: "e2f-04", o: "e2f", type: "mc", marks: 1, diff: 1,
-      stem: "Who may deliver the particulars of a charge for registration?",
+      stem: "Under the company law rules in this syllabus, who may deliver the particulars of a charge for registration?",
       options: ["The company or the lender", "Only the company's auditor", "Only the court"],
       answer: 0,
       wrong: { 1: "The auditor has no role in registering charges.", 2: "The court is involved only for late registration." },
@@ -1173,17 +1173,17 @@
     },
     {
       id: "e2f-05", o: "e2f", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following follow when a charge is not registered in time?",
+      stem: "Under the company law rules in this syllabus, which TWO of the following follow when a charge is not registered in time?",
       options: [
         "The charge is void against a liquidator of the company",
         "The company's directors become personally liable for the loan",
         "The debt itself becomes void",
-        "The money secured becomes repayable at once",
+        "The lender is an unsecured creditor in a liquidation",
         "The charge still ranks ahead of later registered charges"
       ],
       answer: [0, 3],
       wrong: { 1: "Failure to register does not make the directors liable for the debt.", 2: "The debt survives; only the security fails.", 4: "The charge is void against other creditors, so it loses priority." },
-      why: "An unregistered charge is void against a liquidator, an administrator and creditors, and the money it secured becomes immediately repayable.",
+      why: "An unregistered charge is void against a liquidator, an administrator and creditors, so in a liquidation the lender loses its security and proves for the debt as an unsecured creditor.",
       rev: []
     },
     {
@@ -1220,7 +1220,7 @@
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 1, diff: 3,
-      stem: "A charge not registered in time is still valid between the company and the lender while the company is solvent and not in administration.\nIs this statement true or false?",
+      stem: "Under the company law rules in this syllabus, a charge not registered in time is still valid between the company and the lender while the company is solvent and not in administration.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 0,
       wrong: { 1: "The charge is void against a liquidator, an administrator and creditors, not against the company itself." },
@@ -1275,7 +1275,7 @@
     },
     {
       id: "e2f-14", o: "e2f", type: "mc", marks: 2, diff: 2,
-      stem: "Sorrel, finance director of Marrick Ltd, finds that a charge granted to a lender two months ago was never registered and the time has passed. Marrick is solvent and trading.\nWhat can be done to protect the lender?",
+      stem: "Sorrel, finance director of Marrick Ltd, finds that a charge granted to a lender two months ago was never registered and the time has passed. Marrick is solvent and trading.\nUnder the company law rules in this syllabus, what can be done to protect the lender?",
       options: [
         "Nothing: the security is lost for ever",
         "Register it now with priority from the date of creation",

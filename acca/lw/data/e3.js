@@ -11,7 +11,7 @@
         { h: "Capital maintenance", t: "So the law requires capital to be **kept in the company**. Capital may be returned to members only by **procedures that protect creditors**, never simply paid out (Trevor v Whitworth)." },
         { h: "Rule: no discount issue", t: "Shares may not be **issued below nominal value** (Ooregum Gold Mining v Roper), so the capital shown is really contributed." },
         { h: "Rule: dividends from profits", t: "**Dividends** may be paid only from **distributable profits**, never out of capital. Share premium and the **capital redemption reserve** count as capital and cannot be paid out as dividends." },
-        { h: "Rule: controlled returns", t: "A company may **reduce its capital** or **buy back its shares** only by the set procedures, with special resolutions and safeguards such as court confirmation, solvency statements or payment from profits." },
+        { h: "Rule: controlled returns", t: "A company may **reduce its capital** or **buy back its shares** only by the set procedures, with members' resolutions and safeguards such as court confirmation, solvency statements or payment from profits." },
         { h: "Disguised returns", t: "A transfer of assets to a member **at an undervalue** can be an unlawful return of capital even if it is not called a dividend (Aveling Barford v Perion)." },
         { h: "Serious loss of capital", t: "If a **public company's** net assets fall to **half or less** of its called-up share capital, the directors must **call a general meeting** to consider what to do." }
       ],
@@ -66,7 +66,7 @@
         { h: "Public company limit", t: "If a reduction takes a public company's capital **below the legal minimum**, it must **re-register as private** unless the court orders otherwise. The articles may also restrict or forbid reductions." },
         { h: "Buying back shares", t: "A company may buy its own shares unless its articles forbid it. Only **fully paid** shares, paid for **when bought**, and it must keep at least one share that is **not redeemable or treasury**." },
         { h: "Paying for a buy-back", t: "From **distributable profits** or a **new issue** made for the purpose; using profits, the nominal value goes to a **capital redemption reserve**. A **private** company may use **capital**, with a solvency statement, auditor's report and special resolution." },
-        { h: "Authority and after", t: "An **off-market** purchase needs a **special resolution** approving the contract; a **market** purchase needs authority by **ordinary resolution**. Bought shares are **cancelled** or, if bought from profits, held as **treasury shares**." }
+        { h: "Authority and after", t: "Members must approve every buy-back by **ordinary resolution**: for an **off-market** purchase, the **terms of the contract** in advance; for a **market** purchase, a general **authority** with limits. Bought shares are **cancelled** or, if bought from profits, held as **treasury shares**." }
       ],
       visual: {
         kind: "compare", title: "Two ways to reduce capital",
@@ -226,7 +226,7 @@
       answer: 0,
       wrong: { 1: "Limited liability protects members; capital maintenance is the law's answer to the risk it creates for creditors.", 2: "Separate personality makes the company a person distinct from its members." },
       why: "Capital maintenance requires capital to stay in the company as a fund for creditors, returnable to members only by authorised procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 1, diff: 1,
@@ -235,7 +235,7 @@
       answer: 1,
       wrong: { 0: "Directors are not generally liable for the company's debts.", 2: "Members' liability is limited to any amount unpaid on their shares." },
       why: "Because the company is a separate person with limited liability, its creditors can claim only against its own assets, which is why the law keeps its capital intact.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-03", o: "e3a", type: "mc", marks: 1, diff: 1,
@@ -244,7 +244,7 @@
       answer: 1,
       wrong: { 0: "Share premium is treated as capital and is not distributable." },
       why: "The share premium account is an undistributable reserve. It can be used for limited purposes, such as paying up bonus shares, but not for dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -253,7 +253,7 @@
       answer: 1,
       wrong: { 0: "Dividends from profits were lawful; the case concerned buying shares.", 2: "Issuing preference shares was not the issue." },
       why: "Trevor v Whitworth held that a company buying its own shares would return capital to members to the harm of creditors. Buy-backs are now allowed only under strict statutory rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-05", o: "e3a", type: "mr", marks: 1, diff: 2,
@@ -262,7 +262,7 @@
       answer: [0, 1],
       wrong: { 2: "Company law has no general rule that directors must hold shares." },
       why: "Banning discount issues ensures capital is really contributed (Ooregum Gold Mining v Roper), and restricting dividends to distributable profits stops capital being paid out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "match", marks: 1, diff: 2,
@@ -271,7 +271,7 @@
       cols: ["Shares may not be issued at a discount", "A sale to a member at an undervalue can be an unlawful return of capital"],
       answer: [0, 1],
       why: "Ooregum held that shares cannot be issued for less than nominal value. Aveling Barford held that selling an asset at an undervalue to a company controlled by the shareholder was an unlawful distribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-07", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -280,7 +280,7 @@
       answer: 0,
       wrong: { 1: "The law does not require liquidation; members meet to consider what to do.", 2: "Stopping payments to creditors is not required and could harm them." },
       why: "On a serious loss of capital, the directors of a public company must call a general meeting so the members can consider what steps, if any, to take.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-08", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       answer: 2,
       wrong: { 0: "The rules are not about members' tax.", 1: "Capital maintenance does not protect directors' control.", 3: "Valuing shares is not the purpose of the rules." },
       why: "Limited liability means creditors cannot pursue members beyond what is unpaid on their shares, so the capital in the company is their protection and the law keeps it there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-09", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -308,7 +308,7 @@
       answer: 3,
       wrong: { 0: "The law looks at the substance; value moved to a member is a distribution.", 1: "Board approval cannot authorise a return of capital the law forbids.", 2: "A later gift does not make the sale lawful when it was made." },
       why: "Transferring an asset to a member's company at a large undervalue, with no distributable profits, is in substance a distribution out of capital and unlawful (Aveling Barford v Perion).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-10", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: capital reductions and buy-backs have safeguards.", 1: "Statement 1 is also right: the reserve is undistributable.", 3: "Both statements are correct." },
       why: "The capital redemption reserve replaces the capital of shares bought back or redeemed from profits, so it is undistributable. Returns of capital need procedures such as court confirmation or a solvency statement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-11", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 1,
       wrong: { 0: "Banning discount issues keeps the capital real.", 2: "Limiting dividends to profits keeps capital in the company.", 3: "Reduction procedures protect creditors." },
       why: "Rules on discount issues, dividends and reductions all stop capital leaving the company. Meeting requirements are governance rules, not capital maintenance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-12", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -346,7 +346,7 @@
       answer: [0, 2],
       wrong: { 1: "Accumulated realised profits, less realised losses, are what dividends come from.", 3: "Retained realised profits are distributable unless past losses remain.", 4: "Cash is an asset, not a reserve; whether it can be paid out depends on profits." },
       why: "Share premium and the capital redemption reserve are undistributable reserves treated like share capital. Realised profits form the fund from which dividends may be paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-13", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Capital maintenance protects creditors. Capital can be returned through reductions and buy-backs that follow the rules. Substance counts, so disguised returns are caught. Discount issues are forbidden whatever the members agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-14", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -374,7 +374,7 @@
       answer: 3,
       wrong: { 0: "A reduction needs a special resolution and the court; it is not required here.", 1: "The law does not require the company to stop trading.", 2: "Paying a dividend without distributable profits would be unlawful." },
       why: "Net assets of 1.8 million are less than half of 4 million, a serious loss of capital, so the directors must call a general meeting to consider whether and what action should be taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-15", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -388,7 +388,7 @@
       answer: 0,
       wrong: { 1: "Share premium cannot fund a dividend.", 2: "An undervalue sale to members is an unlawful return of capital.", 3: "A revaluation surplus is unrealised and not distributable." },
       why: "Capital can lawfully be returned to members by a reduction of capital that follows the statutory procedure, or by a buy-back that meets its conditions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-01", o: "e3b", type: "mc", marks: 1, diff: 1,
@@ -397,7 +397,7 @@
       answer: 2,
       wrong: { 0: "An ordinary resolution is not enough to reduce capital.", 1: "Directors cannot reduce capital by themselves." },
       why: "Both routes to a reduction of capital, court confirmation and the private company solvency statement, require a special resolution of the members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-02", o: "e3b", type: "mc", marks: 1, diff: 1,
@@ -406,7 +406,7 @@
       answer: 0,
       wrong: { 1: "A confirmation statement updates the public register and has nothing to do with reductions.", 2: "A statement of capital is filed with the reduction but does not replace the solvency statement." },
       why: "A private company may reduce capital by special resolution supported by a solvency statement made by all its directors, instead of seeking court confirmation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-03", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -415,7 +415,7 @@
       answer: 1,
       wrong: { 0: "The solvency statement route is open only to private companies." },
       why: "A public company must have its special resolution to reduce capital confirmed by the court; only private companies may rely on a solvency statement instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -424,7 +424,7 @@
       answer: 1,
       wrong: { 0: "Any class may be bought back if the rules are met.", 2: "Buy-backs are not limited to directors' shares." },
       why: "A company may purchase only fully paid shares, and must pay for them at the time of purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-05", o: "e3b", type: "mr", marks: 1, diff: 2,
@@ -433,16 +433,16 @@
       answer: [0, 2],
       wrong: { 1: "Dividends must come from distributable profits; a reduction is not a way round that rule." },
       why: "A company may reduce capital to cancel lost capital, to repay capital beyond its needs, or to cancel unpaid liability on shares, all subject to the procedure that protects creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-06", o: "e3b", type: "match", marks: 1, diff: 2,
-      stem: "Match each kind of buy-back to the authority it needs from the members.",
+      stem: "Match each kind of buy-back to the approval it needs from the members.",
       rows: ["Off-market purchase", "Market purchase"],
-      cols: ["Special resolution approving the contract", "Ordinary resolution giving authority"],
+      cols: ["Approval of the terms of the contract in advance", "A general authority, with limits, for the directors"],
       answer: [0, 1],
-      why: "An off-market purchase needs a special resolution approving the terms of the contract. A market purchase, on a recognised exchange, needs authority given by ordinary resolution.",
-      rev: []
+      why: "For an off-market purchase the members approve the terms of the particular contract in advance. For a market purchase, on a recognised exchange, they give the directors a general authority with limits.",
+      rev: ['fact']
     },
     {
       id: "e3b-07", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -451,7 +451,7 @@
       answer: 2,
       wrong: { 0: "Share premium arises when shares are issued above nominal value.", 1: "A revaluation reserve records unrealised gains on assets." },
       why: "The capital redemption reserve replaces the share capital cancelled on a buy-back from profits, so total undistributable capital is maintained for creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-08", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -459,13 +459,13 @@
       options: [
         "It is made by the company's auditor",
         "It is made by a majority of the directors",
-        "All the directors make it, confirming the company can pay its debts",
+        "It is made by every one of the directors",
         "It is made by the members holding 75% of the shares"
       ],
       answer: 2,
       wrong: { 0: "The statement is the directors', not the auditor's.", 1: "Every director must make it, not just a majority.", 3: "Members pass the special resolution; they do not make the statement." },
       why: "Each director must state that there is no ground on which the company could be unable to pay its debts now, and that it will be able to pay them as they fall due over the next 12 months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 0,
       wrong: { 1: "A profit record is not a condition of a reduction.", 2: "A special resolution binds members who voted against.", 3: "Auditor approval is not the test the court applies." },
       why: "The court protects creditors: those entitled to object must have consented, or had their debts discharged or secured, before the court will confirm the reduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-10", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -488,7 +488,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a company must keep at least one share that is not redeemable or held in treasury, and statement 1 is right.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right: private companies may use capital with safeguards." },
       why: "A private company may use capital for a buy-back with a solvency statement, an auditor's report and a special resolution. No company may buy back so that only redeemable or treasury shares would remain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-11", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: 2,
       wrong: { 0: "Distributable profits may be used.", 1: "Proceeds of a fresh issue made for the purpose may be used.", 3: "Retained realised profits are part of distributable profits." },
       why: "A buy-back must be funded from distributable profits or the proceeds of a fresh issue. Only a private company may use capital, and then only with the statutory safeguards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-12", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -515,22 +515,22 @@
         "A buy-back is allowed even if the articles forbid it"
       ],
       answer: [0, 2],
-      wrong: { 1: "Only fully paid shares may be bought back.", 3: "Members must approve: a special resolution for off-market and an ordinary resolution for market purchases.", 4: "The articles may restrict or forbid buy-backs." },
+      wrong: { 1: "Only fully paid shares may be bought back.", 3: "Members must approve: the contract for an off-market purchase, an authority for a market purchase.", 4: "The articles may restrict or forbid buy-backs." },
       why: "Bought-back shares must be fully paid and paid for at once. Where they are bought from distributable profits, they may be held in treasury instead of being cancelled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-13", o: "e3b", type: "match", marks: 2, diff: 2,
-      stem: "Which route to a reduction of capital can each company use?",
+      stem: "Match each transaction to the rule that protects creditors in it.",
       rows: [
-        "Quarry Lane Ltd, a private company",
-        "Sterndale plc, a public company",
-        "Ottway Ltd, a private company whose directors cannot all say it can pay its debts for the next year"
+        "A reduction of capital confirmed by the court",
+        "A buy-back paid for out of distributable profits",
+        "A dividend paid by a public company"
       ],
-      cols: ["Court or solvency statement", "Court only"],
-      answer: [0, 1, 1],
-      why: "A private company may choose either route. A public company must go to court. If not all directors can make the solvency statement, a private company must use the court route.",
-      rev: []
+      cols: ["Creditors may object and must be paid, secured or consent", "The nominal value goes to a capital redemption reserve", "Net assets must stay at least equal to called-up capital plus undistributable reserves"],
+      answer: [0, 1, 2],
+      why: "On a court reduction, objecting creditors must be paid, secured or consent. A buy-back from profits moves the nominal value to the capital redemption reserve. A public company's dividend must also leave net assets at least equal to its called-up capital plus undistributable reserves.",
+      rev: ['fact']
     },
     {
       id: "e3b-14", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       answer: 2,
       wrong: { 0: "The special resolution does not excuse a false solvency statement.", 1: "The statement is the directors', so the responsibility is theirs.", 3: "A private company using the solvency route does not seek court approval; the problem is the false statement." },
       why: "A director who makes a solvency statement without having reasonable grounds for the opinion in it commits an offence, because creditors rely on it in place of the court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-15", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 1,
       wrong: { 0: "Issuing preference shares is not the required step.", 2: "Liquidation is not required.", 3: "The law requires re-registration, not that it stop trading." },
       why: "A public company must keep allotted capital at least at the legal minimum. If a reduction takes it below, the company must re-register as private unless the court directs otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-01", o: "e3c", type: "mc", marks: 1, diff: 1,
@@ -567,7 +567,7 @@
       answer: 1,
       wrong: { 0: "Unrealised profits, such as revaluation gains, are not distributable.", 2: "Forecast profits have not been earned and cannot be distributed." },
       why: "Distributable profits are accumulated realised profits not already distributed or capitalised, less accumulated realised losses not already written off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-02", o: "e3c", type: "mc", marks: 1, diff: 1,
@@ -576,7 +576,7 @@
       answer: 0,
       wrong: { 1: "Accumulated describes counting over the company's life, not whether a gain is realised.", 2: "An operating profit comes from trading, which a revaluation is not." },
       why: "A revaluation surplus is a gain on paper only. Being unrealised, it does not count towards distributable profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -585,7 +585,7 @@
       answer: 1,
       wrong: { 0: "Profits and losses are accumulated, so past realised losses must be made good first." },
       why: "Distributable profits are measured over the company's life: accumulated realised profits less accumulated realised losses. With larger past losses, there is nothing to distribute.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -594,7 +594,7 @@
       answer: 2,
       wrong: { 0: "This ignores the accumulated realised losses.", 1: "Losses are deducted from profits, not added to them." },
       why: "Distributable profits are accumulated realised profits less accumulated realised losses: 40,000 − 25,000 = 15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-05", o: "e3c", type: "mr", marks: 1, diff: 2,
@@ -603,7 +603,7 @@
       answer: [0, 1],
       wrong: { 2: "Accumulated realised profits, less realised losses, are what can be distributed." },
       why: "Share premium and the capital redemption reserve are treated as capital, as is any excess of unrealised profits over unrealised losses. Realised profits are the distributable fund.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "match", marks: 1, diff: 2,
@@ -612,7 +612,7 @@
       cols: ["Distributable profits only", "Distributable profits and the net asset test"],
       answer: [0, 1],
       why: "Every company must have distributable profits. A public company must also keep its net assets at least equal to called-up share capital plus undistributable reserves after the payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-07", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -621,7 +621,7 @@
       answer: 0,
       wrong: { 1: "Turnover is a measure of sales, not part of the test.", 2: "Distributable profits are what may be paid out, not what must be kept." },
       why: "The net asset test stops a public company paying out so much that its net assets fall below its called-up share capital plus undistributable reserves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-08", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: 3,
       wrong: { 0: "This adds the revaluation surplus and ignores the losses.", 1: "This adds the unrealised revaluation surplus to realised profits less losses.", 2: "This ignores the accumulated realised losses." },
       why: "Only realised profits count, less realised losses: 70,000 − 20,000 = 50,000. The revaluation surplus is unrealised and is not distributable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-09", o: "e3c", type: "mc", marks: 2, diff: 3,
@@ -639,7 +639,7 @@
       answer: 1,
       wrong: { 0: "This applies only the private company rule and ignores the net unrealised loss of 30.", 2: "This adds the unrealised profit of 10 to the realised figure.", 3: "This ignores the realised losses and the net unrealised loss." },
       why: "Realised profits less losses: 90 − 30 = 60. A public company must also deduct the net unrealised loss (40 − 10 = 30): 60 − 30 = 30. Check: net assets 280 less capital and share premium 250 = 30.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-10", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the deduction of net unrealised losses comes from the net asset test, which applies to public companies; statement 1 is right.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right: net unrealised losses can reduce or remove what a public company may pay." },
       why: "Every company needs distributable profits. Only public companies face the extra net asset test, whose effect is to deduct net unrealised losses, so a public company may be barred where a private one would not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 3,
       wrong: { 0: "Share premium is undistributable.", 1: "The capital redemption reserve is undistributable.", 2: "Net unrealised profits are undistributable." },
       why: "Retained realised profits, after setting off realised losses, are distributable profits. Share premium, the capital redemption reserve and net unrealised profits must be kept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-12", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: [0, 2],
       wrong: { 1: "Members cannot agree to pay a dividend out of capital.", 3: "The rule uses accumulated profits and losses, not one year's result.", 4: "A revaluation surplus is unrealised for every company." },
       why: "Distributable profits are accumulated realised profits less accumulated realised losses, judged by the relevant accounts: normally the last annual accounts, or interim or initial accounts where needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-13", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Profits from sales, of goods or of assets, are realised and count. A revaluation gain is unrealised, and share premium is capital, so neither counts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-14", o: "e3c", type: "mc", marks: 2, diff: 3,
@@ -700,7 +700,7 @@
       answer: 2,
       wrong: { 0: "This adds the net unrealised profit of 15, which is undistributable.", 1: "This ignores the realised losses.", 3: "This counts only the net unrealised profit, which cannot be distributed." },
       why: "Realised profits less losses: 40 − 10 = 30. Net unrealised profit of 15 is undistributable, not a deduction. Check: net assets 145 less capital 100 and net unrealised profit 15 = 30.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-15", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
       answer: 1,
       wrong: { 0: "Good trading must be shown in relevant accounts before a dividend can rely on it.", 2: "Share premium is not distributable.", 3: "Members cannot authorise a dividend out of capital." },
       why: "The test is applied to the relevant accounts. Where the last annual accounts would not justify the payment, interim accounts showing enough distributable profits may be used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-01", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -723,7 +723,7 @@
       answer: 1,
       wrong: { 0: "A member with no grounds to suspect is not liable under this rule.", 2: "The test is knowledge or reasonable grounds, not a legal duty." },
       why: "A member is liable to repay an unlawful distribution if, at the time, they knew or had reasonable grounds to believe that it was made in breach of the rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-02", o: "e3d", type: "mc", marks: 1, diff: 1,
@@ -732,7 +732,7 @@
       answer: 0,
       wrong: { 1: "Directors who authorise an unlawful dividend breach their duty to the company.", 2: "Their liability arises as directors, whether or not they hold shares." },
       why: "Directors who pay a dividend out of capital breach their duties and are jointly and severally liable to restore the amount to the company (Flitcroft's Case).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-03", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -741,7 +741,7 @@
       answer: 1,
       wrong: { 0: "Ignorance of the law is no defence where the member knew the facts (It's a Wrap v Gula)." },
       why: "In It's a Wrap v Gula, members who knew the facts that made the payments unlawful were liable to repay, even though they said they did not know the legal rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "Flitcroft's Case held directors liable to restore dividends paid out of capital.", 1: "It's a Wrap v Gula concerned the liability of members, not a defence for directors." },
       why: "In Dovey v Cory a director who honestly relied on accounts and reports from the company's officers was not liable for dividends that turned out to be paid out of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-05", o: "e3d", type: "mr", marks: 1, diff: 2,
@@ -759,7 +759,7 @@
       answer: [0, 1],
       wrong: { 2: "A member who did not know and had no reasonable grounds to believe it was unlawful is not liable to repay under the rule." },
       why: "Directors who authorise an unlawful dividend are liable, and members who knew or had reasonable grounds to believe it unlawful must repay. Innocent members are not caught.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-06", o: "e3d", type: "match", marks: 1, diff: 2,
@@ -768,16 +768,16 @@
       cols: ["Directors may claim an indemnity from members who knew", "A negligent auditor may be liable for dividends paid as a result"],
       answer: [0, 1],
       why: "In Moxham v Grant directors who repaid could recover from members who received money knowing it came from capital. In Re Thomas Gerrard a negligent auditor was liable for dividends paid out of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-07", o: "e3d", type: "mc", marks: 1, diff: 2,
       stem: "Nico Ferraby holds 2% of Ormsby Ltd and has no part in running it. He receives a dividend later found to be unlawful; nothing he saw suggested a problem. Must he repay it?",
-      options: ["Yes, every member must repay", "No, he lacked knowledge and reasonable grounds", "Yes, if the directors cannot pay"],
+      options: ["Yes, every member who received it must repay", "No, he had no reason to suspect it", "Yes, but only if the directors cannot pay"],
       answer: 1,
       wrong: { 0: "Only members who knew or had reasonable grounds to believe must repay.", 2: "The directors' ability to pay does not change Nico's liability, which depends on his knowledge." },
       why: "A member is liable to repay only if they knew or had reasonable grounds to believe the payment was unlawful. Nico had neither.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-08", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       answer: 2,
       wrong: { 0: "Dovey v Cory gave a defence to a director who honestly relied on the accounts.", 1: "Trevor v Whitworth concerned a company buying its own shares.", 3: "Ooregum concerned issuing shares at a discount." },
       why: "In Flitcroft's Case directors who knowingly paid dividends out of capital on false accounts were held liable to the company to make the money good.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-09", o: "e3d", type: "mc", marks: 2, diff: 3,
@@ -799,13 +799,13 @@
       options: [
         "They need not repay, because they did not know the law",
         "They need not repay, because they own all the shares",
-        "They must repay, because they knew the facts that made the dividends unlawful",
+        "They must repay, because they knew the relevant facts",
         "They must repay only if the company is now insolvent"
       ],
       answer: 2,
       wrong: { 0: "Ignorance of the law is no defence where the facts were known (It's a Wrap v Gula).", 1: "Owning all the shares does not let members take capital that protects creditors.", 3: "Liability does not depend on later insolvency." },
       why: "A member who knew or had reasonable grounds to believe the facts that made a distribution unlawful must repay it, even without knowing the law (It's a Wrap v Gula). As directors they are also liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-10", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a negligent auditor may be liable (Re Thomas Gerrard), and statement 1 is right.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right (Moxham v Grant)." },
       why: "Directors who repay can recover from knowing members (Moxham v Grant), and an auditor whose negligence led to dividends paid out of capital may be liable to the company (Re Thomas Gerrard).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-11", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
       answer: 2,
       wrong: { 0: "Directors who authorised it are jointly and severally liable.", 1: "Knowing members must repay.", 3: "An auditor's negligence can make it liable (Re Thomas Gerrard)." },
       why: "The repayment rule catches only members who knew or had reasonable grounds to believe the distribution was unlawful; innocent members keep what they received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-12", o: "e3d", type: "mr", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: [0, 2],
       wrong: { 1: "Liability arises when the unlawful payment is made, not only in a winding up.", 3: "They are liable for the unlawful amount, whoever received it.", 4: "Members cannot by ordinary resolution approve a payment out of capital that the law forbids." },
       why: "Directors who authorise an unlawful dividend are jointly and severally liable, so each may be made to pay the whole. Honest and reasonable reliance on proper accounts can be a defence (Dovey v Cory).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-13", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
       cols: ["Liable", "Not liable"],
       answer: [0, 1, 0, 0],
       why: "Ursula authorised it knowingly. Ines knew the facts, so must repay. Desmond had no knowledge or grounds. Barnaby cannot rely on Dovey v Cory, since relying on plainly incomplete figures is not reasonable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-14", o: "e3d", type: "mc", marks: 2, diff: 3,
@@ -871,7 +871,7 @@
       answer: 3,
       wrong: { 0: "Directors' liability is not absolute; honest and reasonable reliance can be a defence.", 1: "Directors' liability is for the unlawful amount, not their own dividend; here she has a defence.", 2: "Her liability turns on her conduct as a director, not on holding shares." },
       why: "In Dovey v Cory a director who honestly relied on accounts prepared by the company's officers, with no reason to suspect them, was not liable for dividends paid out of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-15", o: "e3d", type: "mc", marks: 2, diff: 1,
@@ -885,7 +885,7 @@
       answer: 0,
       wrong: { 1: "Creditors benefit because the money goes back into the company, but it is not paid to them directly.", 2: "The registrar does not receive repaid dividends.", 3: "The other members have no right to receive it." },
       why: "Repayment restores the company's capital, so the money goes back to the company, where it again protects creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -900,7 +900,7 @@
           answer: 1,
           wrong: { 0: "This applies only the private company rule and ignores the net unrealised loss of 60.", 2: "This adds the losses instead of deducting them.", 3: "This deducts the realised losses twice." },
           why: "Realised profits less realised losses: 260 − 80 = 180. As a public company it must also deduct the net unrealised loss of 60: 180 − 60 = 120. Check: net assets 720 less capital and share premium 600 = 120.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "match", marks: 2, diff: 2,
@@ -914,25 +914,25 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Directors who authorise an unlawful dividend are jointly and severally liable. A member who knew or had reasonable grounds to believe must repay; innocent members need not. The resolution used does not make an unlawful payment lawful.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-3", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO statements about the proposed buy-back from the founder are correct?",
           options: [
-            "It is an off-market purchase needing a special resolution approving the contract",
+            "It is an off-market purchase, so the members must approve the contract in advance",
             "It may be paid for out of share capital, as for a private company",
             "The founder's shares must be fully paid",
             "No approval from the members is needed",
             "The board may pay for the shares in instalments over several years"
           ],
           answer: [0, 2],
-          wrong: { 1: "Only a private company may use capital for a buy-back.", 3: "An off-market purchase needs the members' special resolution.", 4: "Shares bought back must be paid for when they are bought." },
-          why: "A private deal outside a recognised exchange is an off-market purchase, approved by special resolution. Only fully paid shares may be bought, paid for at once, from distributable profits or a fresh issue.",
-          rev: []
+          wrong: { 1: "Only a private company may use capital for a buy-back.", 3: "An off-market purchase needs the members' approval of the contract.", 4: "Shares bought back must be paid for when they are bought." },
+          why: "A private deal outside a recognised exchange is an off-market purchase, whose terms the members approve in advance. Only fully paid shares may be bought, paid for at once, from distributable profits or a fresh issue.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
