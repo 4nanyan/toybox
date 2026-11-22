@@ -828,6 +828,32 @@ Safari/iOS.
   guess never passes for knowing an outcome. The mock has no such button: the exam takes no marks off a wrong answer,
   so there a guess is always worth making.
 
+**Corporate and Business Law (LW), the fourth paper, Global variant (2026-11-22, UTC).** The owner chose LW-GLO.
+Source: ACCA's LW syllabus and study guide for September 2026 to June 2027 (no changes from the year before); the
+exam's format from its section 7 (120 minutes; Section A 25 objective test questions of 2 marks and 20 of 1 mark;
+Section B 5 multi-task questions of 6 marks; pass mark 50%). Taught as 103 outcomes in 18 parts over areas A-H:
+legal systems, international business transactions (CISG, Incoterms, transport documents and payment, arbitration
+under the UNCITRAL Model Law and the ICC Rules), agency, partnership, corporations and legal personality, capital and
+financing, management and administration, insolvency, corporate fraudulent and criminal behaviour. Company law
+follows the guide's UK model (FORMAT.md, LW section): no statute sections, current law, and a one-country detail
+the guide does not name is either stated in the stem or left out. Instruments not in force everywhere are taught as
+such (the UNCITRAL Credit Transfers Model Law applies only where adopted; the UN Bills and Notes Convention has
+never entered into force); English common-law rules are named as such where civil-law systems differ.
+- All 18 parts live at once: 103 lessons, 1,525 questions (1,073 mc, 279 grids, 231 TWO-of; no numbers), 18
+  multi-task questions of 6 marks. Solved blind, all in agreement with the keys; fact-checked part by part; 50 items
+  the fact checks changed (current UK rules such as the ordinary resolution for an off-market buy-back since 2013,
+  the rule of law named in the stem, keys that gave themselves away by length) solved blind again, all in
+  agreement; then stamped. Every part's key is the longest option in at most 25% of its mc questions (20% overall).
+  The mock is the real exam: 45 objective test questions and 5 multi-task questions, 100 marks.
+- Glossary: 459 terms (2 not marked: `tap: 0`), every definition rewritten in plain English and reviewed (16
+  corrected: a condition put back, a detail the lessons do not teach taken out).
+- Tested in headless Chromium: LW smoke, mock, gloss, every lesson at 390 and 320 px and at tablet size, every LW
+  screen at 320 px without sideways scroll; smoke tests for BT, MA and FA; gloss tests for all four papers (the test
+  now taps a term on the card in view, or the first term of the deck when the first card names none). Not tested: a
+  real phone, Safari/iOS, and difficulty against ACCA's own specimen exam.
+- Still open: across the paper the key is option D in only 15% of mc questions (166 of 1,073); practice shuffles the
+  options but the mock shows them as stored, so a fix pass is due with the length check on BT and FA.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,

@@ -6,14 +6,18 @@ rules in `CLAUDE.md` (section "ACCA exam prep"); what exists and what is next in
 
 ## Current state and next step (update this section whenever it changes)
 
-As of 2026-11-21 (UTC):
+As of 2026-11-22 (UTC):
 
 - **BT**: complete and live (116 outcomes, 1,805 questions, 64 multi-task questions; full mock).
 - **MA**: complete and live (117 outcomes, 1,771 questions, 26 multi-task questions; the mock is the real exam:
   35 objective test questions + 3 multi-task questions, 100 marks).
 - **FA**: complete and live (117 outcomes, 1,748 questions, 7 multi-task questions; the mock is the real exam:
   35 objective test questions + 2 multi-task questions, 100 marks).
-- **Next**: no paper chosen; ask the owner (the next Applied Skills papers need their own question shapes).
+- **LW** (Global variant): complete and live (103 outcomes, 1,525 questions, 18 multi-task questions; the mock is
+  the real exam: 45 objective test questions + 5 multi-task questions, 100 marks).
+- **Next**: a fix pass on the live BT and FA parts where check_paper.js warns that the key is too often the longest
+  option, with a second blind solve of the changed items. Then a paper chosen by the owner (the next Applied Skills
+  papers need their own question shapes: a marking-guide format for written answers).
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

@@ -18,7 +18,7 @@ window.ACCA_LW = {
     syllabus: '2026-09/2027-06',
     verified: true,
     // the parts that have a content file (acca/lw/data/<part>.js); the pages load exactly these
-    content: [],
+    content: ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'],
     // The exam (ACCA's study guide, section 7 "Approach to examining the syllabus"): a two-hour computer-based exam;
     // Section A has 25 objective test questions of 2 marks and 20 of 1 mark; Section B has 5 multi-task questions of
     // 6 marks; all questions are compulsory; pass mark 50% (section 9). Section 7 does not tie the multi-task
