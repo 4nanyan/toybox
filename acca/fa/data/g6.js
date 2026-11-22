@@ -482,7 +482,10 @@
             { t: "Trade payables at 1 October 20X7 ($21,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
             { t: "Purchases", gap: { value: 246, dp: 0 }, total: true },
             { t: "Cost of sales", head: true },
+            { t: "Inventory at 1 October 20X7", v: 32 },
+            { t: "Purchases, as found above" },
             { t: "Goods taken for own use ($4,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Inventory at 30 September 20X8 ($38,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
             { t: "Cost of sales", gap: { value: 236, dp: 0 }, total: true },
             { t: "Gross profit at a mark-up of 25%", gap: { value: 59, dp: 0 } },
             { t: "Sales", gap: { value: 295, dp: 0 }, total: true },
@@ -505,9 +508,11 @@
           lines: [
             { t: "Bank summary", head: true },
             { t: "Balance at 1 October 20X7", v: 9 },
+            { t: "Receipts during the year", head: true },
             { t: "Takings banked", v: 85 },
             { t: "Receipts from credit customers", gap: { value: 166, dp: 0 } },
-            { t: "Total receipts", gap: { value: 251, dp: 0 }, total: true },
+            { t: "Total receipts during the year, not counting the opening balance", gap: { value: 251, dp: 0 }, total: true },
+            { t: "Payments during the year", head: true },
             { t: "Payments to suppliers", v: 240 },
             { t: "Rent", v: 12 },
             { t: "Sundry expenses", v: 6 },
@@ -523,7 +528,7 @@
           steps: [
             "All figures in $'000.",
             "Total payments = $240 + $12 + $6 = $258.",
-            "Closing balance = opening + receipts - payments, so total receipts = $2 + $258 - $9 = $251.",
+            "Closing balance = opening + receipts - payments, so receipts during the year = $2 + $258 - $9 = $251.",
             "Receipts from credit customers = $251 - $85 takings = $166.",
             "Receivables control: opening $18 + credit sales = receipts $166 + written off $2 + closing $24.",
             "Credit sales = $166 + $2 + $24 - $18 = $174."

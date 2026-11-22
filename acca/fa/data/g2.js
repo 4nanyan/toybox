@@ -1056,7 +1056,7 @@
         },
         {
           id: "mtq-g2-03-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
-          stem: "Complete these figures for Corvane's statement of financial position at 31 March 20X8.",
+          stem: "Complete the asset lines, the loan notes and the current liabilities of Corvane's statement of financial position at 31 March 20X8. Equity is not asked for.",
           lines: [
             { t: "Non-current assets", head: true },
             { t: "Buildings: carrying amount", gap: { value: 1872, dp: 0 } },
@@ -1091,20 +1091,20 @@
         },
         {
           id: "mtq-g2-03-3", type: "match", marks: 4, diff: 2,
-          stem: "Is each of these amounts charged as an expense in Corvane's statement of profit or loss for the year ended 31 March 20X8?",
+          stem: "Does each of these reduce Corvane's profit for the year ended 31 March 20X8 in its statement of profit or loss?",
           rows: [
-            "The $12,000 under-provided for last year's income tax",
-            "The $150,000 dividend paid in the year",
-            "The $10,000 increase in the allowance for receivables",
-            "The $27,000 of insurance for April to December 20X8",
-            "The $25,000 of loan note interest not yet paid",
-            "The $40,000 allowance for receivables at 31 March 20X8",
-            "The $48,000 depreciation of buildings",
-            "The $20,000 irrecoverable debt written off"
+            "The income tax under-provided for last year",
+            "The dividend paid in the year",
+            "The increase in the allowance for receivables",
+            "The part of the insurance payment that covers April to December 20X8",
+            "The loan note interest owed but not yet paid at 31 March 20X8",
+            "The whole balance of the allowance for receivables at 31 March 20X8",
+            "The depreciation of buildings for the year",
+            "The debt written off"
           ],
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1, 0, 1, 0, 0],
-          why: "Last year's under-provision, the increase in the allowance, the interest owed, depreciation and the written-off debt are all charges of the year. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
+          why: "Last year's under-provision is added to this year's income tax expense, so it reduces profit for the year, though it is not an operating expense. The increase in the allowance, the interest owed, depreciation and the written-off debt are also charges of the year. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
           rev: []
         }
       ],
