@@ -4,7 +4,9 @@
 // dictionary. Only the first time a term appears in a card, a question or an answer sheet is it marked (in a question
 // only once it has been answered: a definition could give the answer away), and never
 // inside a button, a link or a form control (an answer choice stays one tap target). The mock page does not load
-// this file: there the screen is the exam's, with no help.
+// this file: there the screen is the exam's, with no help. When the app's language is Korean, the card also gives the
+// Korean term and a short Korean explanation under the English one (owner, 2026-11-22: Korean only; the English term
+// stays the one to learn, as the exam is in English).
 (() => {
   'use strict';
   let byKey = null, re = null, pop = null, openBtn = null;
@@ -48,6 +50,14 @@
     re = new RegExp(`(?<![A-Za-z0-9-])(${all.map(escRe).join('|')})(?![A-Za-z0-9-])`, 'gi');
     return true;
   }
+
+  // The app's language as the other pages choose it (shared/toybox.js): the one picked on Me, else the browser's
+  function korean() {
+    try { const s = localStorage.getItem('toybox-lang'); if (s) return s === 'ko'; } catch (e) {}
+    return (navigator.languages || [navigator.language || '']).some((l, i, all) => /^ko\b/i.test(l) && all.slice(0, i).every(x => !/^(en|de|zh|ja)\b/i.test(x)));
+  }
+  // The Korean line of an entry, or '' (none written, or another language)
+  function ko(e) { return e && e.kt && korean() ? e : null; }
 
   function scopeOf(node) { const el = node.nodeType === 1 ? node : node.parentElement; return (el && el.closest(SCOPE)) || document.body; }
 
@@ -101,7 +111,7 @@
     if (!pop) {
       pop = document.createElement('div');
       pop.className = 'gl-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-labelledby', 'gl-t'); pop.hidden = true;
-      pop.innerHTML = '<p class="gl-t" id="gl-t"></p><p class="gl-d"></p><button type="button" class="gl-x" aria-label="Close">×</button>';
+      pop.innerHTML = '<p class="gl-t" id="gl-t"></p><p class="gl-d"></p><p class="gl-ko" lang="ko" hidden><b></b> <span></span></p><button type="button" class="gl-x" aria-label="Close">×</button>';
       pop.querySelector('.gl-x').addEventListener('click', ev => { ev.stopPropagation(); close(); if (openBtn) openBtn.focus(); });
       document.body.appendChild(pop);
     }
@@ -109,6 +119,9 @@
     if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
     pop.querySelector('.gl-t').textContent = e.t;
     pop.querySelector('.gl-d').textContent = e.d;
+    const k = ko(e), kl = pop.querySelector('.gl-ko');
+    kl.hidden = !k;
+    if (k) { kl.querySelector('b').textContent = k.kt; kl.querySelector('span').textContent = k.kd || ''; }
     pop.hidden = false; openBtn = btn; btn.setAttribute('aria-expanded', 'true');
   }
 
@@ -142,5 +155,5 @@
   // The terms a part's lessons teach, with their definitions: the list under a part's heading
   function partList(pid) { return byKey ? byKey.list.filter(e => e.p === pid) : []; }
 
-  window.AccaGloss = { init, mark, watch, partList, close };
+  window.AccaGloss = { init, mark, watch, partList, close, ko };
 })();

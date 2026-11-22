@@ -261,7 +261,11 @@ listed.filter(x => !have.includes(x)).forEach(x => warn('outcomes.js', `meta.con
       if (!e.t || !e.d || !e.p) err('glossary.js', `entry ${JSON.stringify(e).slice(0, 60)}: t, d and p needed`);
       else if (e.d.split(/\s+/).length > 30) err('glossary.js', `"${e.t}": definition over 30 words`);
       if (e.tap != null && e.tap !== 0) err('glossary.js', `"${e.t}": tap is 0 or left out`);
+      if ((e.kt == null) !== (e.kd == null)) err('glossary.js', `"${e.t}": kt and kd go together`);
+      else if (e.kd != null && [...e.kd].length > 50) err('glossary.js', `"${e.t}": Korean explanation over 50 characters`);
     });
+    const noKo = G.filter(e => !e.kt).length;
+    if (noKo) warn('glossary.js', `${noKo} terms without Korean (kt, kd)`);
     const todo = G.filter(e => !e.plain).length;
     if (todo) warn('glossary.js', `${todo} definitions not yet in plain English`);
   } else if ((BT.meta.content || []).length) warn('glossary.js', 'missing (run node acca/tools/build_glossary.js)');
