@@ -12,7 +12,7 @@
         { h: "Directors", t: "Directors are agents of the **company**, not of its individual shareholders. The **board** acts for the company as a body, and a **managing director** can bind it in the usual run of business." },
         { h: "Other agents", t: "Estate agents, brokers, auctioneers, **commercial agents** who sell a firm's goods in a territory, and **del credere** agents, who for extra commission promise the principal that the buyers they find will pay." },
         { h: "Agent's duties", t: "Follow lawful **instructions**, use reasonable **care and skill**, act **personally** unless allowed to delegate, avoid **conflicts of interest** and **secret profits**, keep the principal's **confidences** and **account** for money received." },
-        { h: "Duties in the cases", t: "An agent who sold his own shares to his principal broke the no-conflict duty (**Armstrong v Jackson**, 1917); one who took a secret commission had to repay it and was rightly dismissed (**Boston Deep Sea Fishing v Ansell**, 1888)." },
+        { h: "Duties in the cases", t: "An agent who sold his own shares to his principal broke the no-conflict duty (**Armstrong v Jackson**, 1917); one who took a secret commission had to account for it and was rightly dismissed (**Boston Deep Sea Fishing v Ansell**, 1888)." },
         { h: "Agent's rights", t: "Agreed **payment** (an agent may also act unpaid), an **indemnity** for expenses properly incurred, and a **lien** over the principal's goods it lawfully holds until it is paid what it is owed." }
       ],
       visual: {
