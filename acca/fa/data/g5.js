@@ -1780,7 +1780,7 @@
         "Check: $48,500 + $61,400 - $53,200 = $56,700 paid."
       ],
       why: "Tax paid = opening liability + total charge for the year - closing liability. An under-provision is part of the charge and was paid in cash this year, so it is not added a second time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-17", o: "g5d", type: "num", marks: 2, diff: 3,
@@ -1795,7 +1795,7 @@
         "Add the rise in accrued expenses: $217,100 + $1,900 = $219,000."
       ],
       why: "Non-cash items and the items reported elsewhere (the gain, interest) are reversed; then more inventory and fewer payables use cash, while fewer receivables and more accruals free it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5d-18", o: "g5d", type: "mc", marks: 2, diff: 3,
@@ -1812,7 +1812,7 @@
         "Net cash from operating activities = $124,000 - $5,000 - $16,000 = $103,000."
       ],
       why: "The indirect method starts from profit before tax, so the tax charge is added back to profit after tax. Interest and tax are then deducted as amounts paid, worked out through their opening and closing liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5e-16", o: "g5e", type: "mc", marks: 2, diff: 3,
@@ -1828,7 +1828,7 @@
         "Check: $406,000 + fall in payables $6,500 = $412,500."
       ],
       why: "Purchases come from cost of sales adjusted for the change in inventory, after removing the non-cash depreciation. A fall in payables means more was paid than bought.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-16", o: "g5f", type: "num", marks: 2, diff: 3,
@@ -1843,7 +1843,7 @@
         "Check: $412,000 + $45,000 - $63,000 - $27,000 + $171,000 = $538,000."
       ],
       why: "Work the carrying amount from opening to closing: the revaluation adds value without cash, depreciation and the disposal remove it, and purchases are the balancing figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-17", o: "g5f", type: "mc", marks: 2, diff: 3,
@@ -1860,7 +1860,7 @@
         "(Purchases, by the cost account: $905,000 - $820,000 + $96,000 = $181,000.)"
       ],
       why: "The accumulated depreciation account rises by the year's charge and falls by the depreciation on assets sold, so the charge is the balancing figure once the disposal is removed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-18", o: "g5f", type: "num", marks: 2, diff: 3,
@@ -1875,7 +1875,7 @@
         "Check: $640,000 + $215,000 - $50,000 - $103,000 = $702,000."
       ],
       why: "Retained earnings give the dividends declared once the non-cash bonus issue is taken out; the change in dividends payable then turns declared into paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-19", o: "g5f", type: "mc", marks: 2, diff: 3,
@@ -1892,7 +1892,7 @@
         "Check: total rise ($650,000 + $270,000) - ($400,000 + $180,000) = $340,000."
       ],
       why: "A bonus issue only moves amounts within equity, so the cash raised is the rise in share capital and share premium together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5f-20", o: "g5f", type: "num", marks: 2, diff: 3,
@@ -1907,7 +1907,7 @@
         "Check: $340,000 + $200,000 - $30,000 - $30,000 = $480,000."
       ],
       why: "Both the current and non-current parts of the loans are counted. A conversion into shares reduces loans without cash, so it is not a repayment in financing activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-16", o: "g5g", type: "mc", marks: 2, diff: 3,
@@ -1923,7 +1923,7 @@
         "Change = -$1,600 - $23,500 = $25,100 decrease."
       ],
       why: "IAS 7 counts short-term deposits of three months or less as cash equivalents and deducts an overdraft repayable on demand that is part of cash management. Longer deposits are investments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-17", o: "g5g", type: "num", marks: 2, diff: 3,
@@ -1937,7 +1937,7 @@
         "So $83,800 is used in investing activities."
       ],
       why: "Purchases balance the carrying amount after revaluation, depreciation and the disposal; proceeds are the carrying amount plus the gain; interest received comes from the income adjusted for the receivable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g5g-18", o: "g5g", type: "mc", marks: 2, diff: 3,
@@ -1953,7 +1953,7 @@
         "Net = $120,000 - $50,000 - $35,000 - $12,500 = $22,500 inflow."
       ],
       why: "IAS 7 lets interest paid and dividends paid be shown under financing; each line is the cash amount worked from its own balances.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -2004,7 +2004,7 @@
             "Net cash from operating activities = 1,475 - 60 - 340 = 1,075."
           ],
           why: "The indirect method starts from profit before tax, reverses the non-cash items and the finance cost, adjusts for working capital, then deducts interest and tax as amounts paid, worked from their liabilities.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-01-2", type: "fill", marks: 4, diff: 2, unit: "$'000",
@@ -2029,7 +2029,7 @@
             "Net financing = 450 - 200 - 390 = -140, so 140 used."
           ],
           why: "Purchases balance the carrying amount after depreciation and the disposal; the share issue is the rise in share capital and premium together; dividends balance retained earnings.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-01-3", type: "match", marks: 4, diff: 2,
@@ -2046,13 +2046,13 @@
           ],
           cols: ["Yes", "No"],
           answer: [0, 1, 1, 0, 1, 1, 1, 0],
-          why: "Depreciation is a non-cash expense. A purchase still unpaid is not a cash flow until it is paid. IAS 7 lets interest paid be operating or financing, and dividends paid financing or operating, where they would reduce the operating total. The two methods differ only in how they reach the same cash generated from operations. Tax is not added back: the indirect method starts from profit before tax and deducts tax paid. A bonus issue moves no cash. An overdraft of that kind is part of cash and cash equivalents.",
-          rev: []
+          why: "Depreciation is non-cash, and an unpaid purchase is no cash flow yet. IAS 7 allows interest paid in operating or financing, and dividends paid in financing or operating (lowering that total). Both methods reach the same cash generated from operations. Tax paid is deducted, not the charge added back. A bonus issue moves no cash; such an overdraft is a cash equivalent.",
+          rev: ['fact']
         },
         {
           id: "mtq-g5-01-4", type: "mc", marks: 2, diff: 2,
           stem: "Early in 20X9 Ashcombe sells a warehouse with a carrying amount of $420,000 for $500,000 in cash. How will the sale appear in its statement of cash flows for 20X9, prepared by the indirect method?",
-          options: ["Gain of $80,000 deducted in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 added in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 an investing inflow; nothing in operating activities", "Gain of $80,000 deducted in operating activities; $420,000 an investing inflow"],
+          options: ["Gain of $80,000 deducted in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 added back in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 an investing inflow; nothing in operating activities", "Gain of $80,000 deducted in operating activities; $420,000 an investing inflow"],
           answer: 0,
           wrong: { 1: "The gain raised profit without any extra cash in operations, so it is deducted, not added.", 2: "The investing inflow is the whole cash received, and the gain must still be taken out of profit in operating activities.", 3: "The investing inflow is the cash actually received, $500,000, not the carrying amount." },
           steps: [
@@ -2061,10 +2061,10 @@
             "The whole cash received, $500,000, is shown as proceeds from sale under investing activities."
           ],
           why: "Under the indirect method a gain on disposal is reversed out of profit, and the full proceeds go in investing activities, so the sale is counted once, as cash received.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-g5-02", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
@@ -2127,7 +2127,7 @@
             "Net change = 1,510 - 1,410 + 530 = 630 increase; check: 775 - 145 = 630."
           ],
           why: "The gain is deducted because the whole proceeds go in investing. The revaluation and the bonus issue move no cash, so they come out of the PPE and share workings. The net change ties the opening and closing cash.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-02-2", type: "match", marks: 4, diff: 2,
@@ -2145,10 +2145,10 @@
           cols: ["Yes", "No"],
           answer: [1, 1, 0, 0, 0, 1, 1, 1],
           why: "Bonus issues and revaluations move no cash, and the revaluation never passed through profit. IAS 7 lets dividends paid be operating or financing and interest paid operating or financing. More payables keep cash in the business, while more receivables tie it up. Issuing loan notes is financing, whatever the money is spent on.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-g5-03", area: "g", o: ["g5c", "g5d", "g5f"],
@@ -2199,7 +2199,7 @@
             "Interest paid = 40 + 120 - 30 = 130; tax paid = 210 + 230 - 250 = 190; net = 1,810 - 130 - 190 = 1,490."
           ],
           why: "The depreciation charge balances the accumulated depreciation account once the disposal is removed. Investment income is taken out of profit because Carrick shows the interest received under investing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-03-2", type: "fill", marks: 4, diff: 2, unit: "$'000",
@@ -2225,7 +2225,7 @@
             "Net financing = 600 - 400 - 300 = -100, so 100 used."
           ],
           why: "With cost and accumulated depreciation given, purchases balance the cost account. Interest received is the income adjusted for the receivable; dividends balance retained earnings.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-03-3", type: "mc", marks: 2, diff: 3,
@@ -2240,7 +2240,7 @@
             "In operating activities the gain of 30 is deducted; the 310 received is an investing inflow."
           ],
           why: "The result on disposal is the price less the carrying amount, so each extra dollar of proceeds is an extra dollar of profit. The indirect method then deducts a gain (or adds back a loss), so only investing activities hold the cash from the sale.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-g5-03-4", type: "match", marks: 3, diff: 2,
@@ -2256,10 +2256,10 @@
           cols: ["Yes", "No"],
           answer: [1, 1, 0, 0, 1, 1],
           why: "Only transactions that move money in or out of the bank change cash: collecting from a customer and paying a dividend do. Depreciation, a bonus issue and a revaluation are entries with no cash, and a credit purchase moves no cash until it is paid.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-g5-04", area: "g", o: ["g5a", "g5d", "g5f", "g5g"],
@@ -2322,7 +2322,7 @@
             "Closing cash and cash equivalents = 95 - 395 = -300, the overdraft; check: cash 0 less overdraft 300."
           ],
           why: "Prepayments behave like receivables and accruals like payables. An overdraft repayable on demand and used in cash management is part of cash and cash equivalents, so the year ends with a negative balance of 300.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-04-2", type: "mc", marks: 2, diff: 2,
@@ -2336,7 +2336,7 @@
             "The $300,000 borrowed is shown as proceeds from a loan under financing activities."
           ],
           why: "IAS 7 includes in cash and cash equivalents only an overdraft repayable on demand that forms part of the entity's cash management. Other bank borrowing is a financing cash flow when it is taken out.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-g5-04-3", type: "match", marks: 3, diff: 2,
@@ -2352,10 +2352,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0, 1, 0],
           why: "More inventory ties up cash, and higher accruals would keep cash longer. The investing inflow is the proceeds of 170, not the gain. IAS 7 lets dividends paid be operating or financing. Depreciation moves no cash. Borrowing brings in cash but is not income, so profit is unchanged.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-g5-05", area: "g", o: ["g5a", "g5c", "g5d", "g5f", "g5g"],
@@ -2404,7 +2404,7 @@
             "Net cash from operating activities = 1,335 - 140 = 1,195."
           ],
           why: "Under Elstow's classifications only income tax paid is deducted after cash generated from operations; interest paid is in financing and dividends received in investing, so both are taken out of profit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-05-2", type: "fill", marks: 5, diff: 3, unit: "$'000",
@@ -2431,7 +2431,7 @@
             "Financing: 450 - 300 - 120 - 260 = -230, so 230 used."
           ],
           why: "The revaluation adds to the carrying amount without cash, so it comes out before purchases are found. Interest paid sits in financing beside dividends paid, as Elstow has chosen.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-05-3", type: "match", marks: 3, diff: 2,
@@ -2447,7 +2447,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1, 0, 1],
           why: "IAS 7 allows interest paid to be operating or financing, dividends received operating or investing, and dividends paid financing or operating, never investing. Tax goes in operating unless specifically identified elsewhere. A revaluation is not a cash flow; loan repayments are financing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-05-4", type: "mc", marks: 2, diff: 2,
@@ -2461,10 +2461,10 @@
             "The revaluation went to the revaluation surplus: it changed neither profit nor cash."
           ],
           why: "Profit and cash differ because of timing (working capital), capital spending, financing flows and non-cash items in profit. A revaluation surplus is outside profit and moves no cash, so it explains none of the gap.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

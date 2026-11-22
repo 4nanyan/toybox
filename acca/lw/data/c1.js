@@ -415,12 +415,12 @@
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? The bill of lading is usually the contract of carriage itself, made at the moment the bill is issued.",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The contract is usually made earlier, when space is booked; the bill is evidence of its terms." },
+      stem: "Which of the following best describes the link between a bill of lading and the contract of carriage?",
+      options: ["The bill is usually evidence of a contract made earlier", "The bill is usually the contract itself, made when it is issued", "The bill replaces the contract once the goods are loaded"],
+      answer: 0,
+      wrong: { 1: "The contract is usually made earlier, when space is booked; the bill evidences its terms.", 2: "The bill does not replace the contract; it is evidence of its terms." },
       why: "The contract of carriage is normally agreed before the goods are loaded, so the bill of lading is evidence of that contract rather than the contract itself.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c1a-04", o: "c1a", type: "mc", marks: 1, diff: 1,
@@ -432,13 +432,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1a-05", o: "c1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are roles of a bill of lading?",
-      options: ["A receipt for the goods", "A promise of payment by the buyer's bank", "Evidence of the contract of carriage"],
-      answer: [0, 2],
-      wrong: { 1: "A bank's promise to pay is a documentary credit, not a bill of lading." },
-      why: "A bill of lading is a receipt for the goods, evidence of the contract of carriage and a document of title.",
-      rev: ['solve', 'fact']
+      id: "c1a-05", o: "c1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a role of a bill of lading?",
+      options: ["A receipt for the goods", "Evidence of the contract of carriage", "A bank's promise to pay the seller"],
+      answer: 2,
+      wrong: { 0: "A bill of lading is the carrier's receipt for the goods shipped.", 1: "A bill of lading evidences the contract of carriage." },
+      why: "A bill of lading is a receipt for the goods, evidence of the contract of carriage and a document of title. A bank's promise to pay is a documentary credit.",
+      rev: []
     },
     {
       id: "c1a-06", o: "c1a", type: "match", marks: 1, diff: 1,
@@ -577,12 +577,12 @@
     },
     {
       id: "c1b-03", o: "c1b", type: "mc", marks: 1, diff: 1,
-      stem: "True or false? In a direct debit, the payee starts the payment and money is drawn from the payer's account under the payer's authority.",
-      options: ["True", "False"],
+      stem: "In a direct debit, who starts the payment?",
+      options: ["The payee", "The payer", "The payer's bank"],
       answer: 0,
-      wrong: { 1: "A direct debit is a debit transfer: the payee pulls the money with the payer's authority." },
-      why: "In a debit transfer the payee starts the payment; in a credit transfer the payer does.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "The payer starts a credit transfer; a direct debit is a debit transfer.", 2: "The payer's bank carries out the debit but does not start it." },
+      why: "A direct debit is a debit transfer: the payee starts the payment and money is drawn from the payer's account under the payer's authority. In a credit transfer the payer starts it.",
+      rev: []
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 1, diff: 1,
@@ -594,13 +594,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1b-05", o: "c1b", type: "mr", marks: 1, diff: 2,
-      stem: "A payer and a payee use two different banks. Which TWO are always involved in a credit transfer between them?",
+      id: "c1b-05", o: "c1b", type: "mc", marks: 1, diff: 2,
+      stem: "A payer and a payee use two different banks. Which of the following is NOT always involved in a credit transfer between them?",
       options: ["The originator", "An intermediary bank", "The beneficiary's bank"],
-      answer: [0, 2],
-      wrong: { 1: "An intermediary is needed only where the two banks have no direct link." },
-      why: "Every credit transfer starts with the originator's order and ends with the beneficiary's bank accepting an order; intermediaries appear only when the banks need them.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Every credit transfer starts with the originator's payment order.", 2: "Every credit transfer ends with the beneficiary's bank accepting an order." },
+      why: "Every credit transfer starts with the originator's order and ends with the beneficiary's bank; an intermediary is needed only where the two banks have no direct link.",
+      rev: []
     },
     {
       id: "c1b-06", o: "c1b", type: "match", marks: 1, diff: 1,
@@ -735,12 +735,12 @@
     },
     {
       id: "c1c-03", o: "c1c", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? Under the Model Law, a sender must pay the receiving bank for a payment order as soon as it sends the order, whether or not the bank accepts it.",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The obligation to pay arises only when the receiving bank accepts the order, and is due on the execution date." },
+      stem: "Under the UNCITRAL Model Law on International Credit Transfers, when does a sender become obliged to pay the receiving bank for a payment order?",
+      options: ["When the receiving bank accepts it", "As soon as it sends the order", "When the goods paid for are delivered"],
+      answer: 0,
+      wrong: { 1: "Sending creates no obligation to pay; it arises only on acceptance.", 2: "The credit transfer is separate from the underlying sale of goods." },
       why: "A sender becomes obliged to pay the receiving bank when that bank accepts the order, but payment is not due until the beginning of the execution date.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c1c-04", o: "c1c", type: "mc", marks: 1, diff: 1,
@@ -756,17 +756,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1c-05", o: "c1c", type: "mr", marks: 1, diff: 2,
-      stem: "Under the Model Law, which TWO duties does a receiving bank, other than the beneficiary's bank, owe once it accepts a payment order?",
-      options: [
-        "Issue its own payment order consistent with the one received",
-        "Check that the beneficiary has delivered the goods",
-        "Issue that order within the time the Model Law requires"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Banks carry out payment orders; they do not police the underlying sale." },
-      why: "A receiving bank that accepts an order must pass on a matching order to the beneficiary's bank or a suitable intermediary, within the time limits the Model Law sets.",
-      rev: ['solve', 'fact']
+      id: "c1c-05", o: "c1c", type: "mc", marks: 1, diff: 2,
+      stem: "Under the Model Law, which of the following is NOT a duty of a receiving bank, other than the beneficiary's bank, once it accepts a payment order?",
+      options: ["Issue its own payment order consistent with the one received", "Issue that order within the time the Model Law requires", "Check that the beneficiary has delivered the goods"],
+      answer: 2,
+      wrong: { 0: "An accepting bank must pass on an order matching the one it received.", 1: "The Model Law sets time limits for issuing the onward order." },
+      why: "A receiving bank that accepts an order must pass on a matching order to the beneficiary's bank or an intermediary within the Model Law's time limits. Banks do not police the underlying sale.",
+      rev: []
     },
     {
       id: "c1c-06", o: "c1c", type: "match", marks: 1, diff: 2,
@@ -919,12 +915,12 @@
     },
     {
       id: "c1d-03", o: "c1d", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? The drawee of a bill of exchange is liable on the bill from the moment the bill is drawn on it.",
-      options: ["True", "False"],
+      stem: "When does the drawee of a bill of exchange become liable on the bill?",
+      options: ["When the bill is drawn on it", "When it accepts the bill by signing it", "When the payee endorses the bill to another"],
       answer: 1,
-      wrong: { 0: "A drawee is not bound by a bill until it accepts it." },
-      why: "Being named as drawee creates no liability on the bill. Only by signing to accept it does the drawee become the acceptor, liable to pay.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Being named as drawee creates no liability on the bill.", 2: "An endorsement binds the endorser, not the drawee." },
+      why: "A drawee is not bound by a bill until it accepts it. By signing to accept, the drawee becomes the acceptor, liable to pay the bill.",
+      rev: []
     },
     {
       id: "c1d-04", o: "c1d", type: "mc", marks: 1, diff: 1,
@@ -936,13 +932,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1d-05", o: "c1d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO are parties to a promissory note when it is made?",
-      options: ["The maker", "The drawee", "The payee"],
-      answer: [0, 2],
-      wrong: { 1: "There is no drawee on a note: the maker promises to pay itself." },
-      why: "A promissory note starts with two parties: the maker, who promises to pay, and the payee, who is to be paid.",
-      rev: ['solve', 'fact']
+      id: "c1d-05", o: "c1d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a party to a promissory note when it is made?",
+      options: ["The maker of the note", "The payee", "The drawee"],
+      answer: 2,
+      wrong: { 0: "The maker is the party who promises to pay.", 1: "The payee is the party who is to be paid." },
+      why: "A promissory note starts with two parties: the maker, who promises to pay, and the payee. There is no drawee, as the maker promises to pay itself.",
+      rev: []
     },
     {
       id: "c1d-06", o: "c1d", type: "match", marks: 1, diff: 1,
@@ -1071,12 +1067,12 @@
     },
     {
       id: "c1e-03", o: "c1e", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? Under the Convention, every holder is presumed to be a protected holder unless the contrary is proved.",
-      options: ["True", "False"],
+      stem: "Under the UN Convention on International Bills of Exchange and International Promissory Notes, which of the following is correct?",
+      options: ["A holder is presumed protected unless the contrary is proved", "A holder must prove it is protected before it can claim payment", "Protected status must be granted by a court"],
       answer: 0,
-      wrong: { 1: "The Convention does presume protected status; the party resisting payment must prove otherwise." },
-      why: "The presumption favours the holder: a party who says the holder is not protected must prove it.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "The burden is the other way: the party resisting payment must prove the holder is not protected.", 2: "No court grants it: a holder who meets the Convention's conditions is protected." },
+      why: "The Convention presumes that every holder is a protected holder unless the contrary is proved, so a party who says otherwise must prove it.",
+      rev: []
     },
     {
       id: "c1e-04", o: "c1e", type: "mc", marks: 1, diff: 1,
@@ -1088,13 +1084,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1e-05", o: "c1e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO parties must pay an instrument only if it is dishonoured, rather than paying it in the first place?",
+      id: "c1e-05", o: "c1e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following must pay an instrument in the first place, rather than only if it is dishonoured?",
       options: ["The drawer of a bill", "The maker of a note", "An endorser"],
-      answer: [0, 2],
-      wrong: { 1: "The maker of a note must pay it according to its terms in the first place." },
-      why: "The drawer and endorsers are liable on dishonour by non-acceptance or non-payment; the maker, like an acceptor, is liable to pay in the first place.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "The drawer of a bill is liable only on dishonour by non-acceptance or non-payment.", 2: "An endorser is liable only if the instrument is dishonoured." },
+      why: "The maker of a note, like an acceptor of a bill, must pay according to its terms. The drawer and endorsers are liable only on dishonour.",
+      rev: []
     },
     {
       id: "c1e-06", o: "c1e", type: "match", marks: 1, diff: 2,
@@ -1248,12 +1244,12 @@
     },
     {
       id: "c1f-03", o: "c1f", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? Under UCP 600, a documentary credit is irrevocable even if it does not say so.",
-      options: ["True", "False"],
+      stem: "Under UCP 600, which of the following is correct about a documentary credit that does not say whether it is revocable?",
+      options: ["It is irrevocable", "It is revocable until the goods are shipped", "It is revocable by the issuing bank alone"],
       answer: 0,
-      wrong: { 1: "UCP 600 treats every credit as irrevocable, whether or not it says so." },
-      why: "Under UCP 600 a credit is irrevocable: it cannot be amended or cancelled without the agreement of the beneficiary and the banks bound by it.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "UCP 600 treats every credit as irrevocable, whether or not it says so.", 2: "The issuing bank cannot cancel or amend the credit without the beneficiary's agreement." },
+      why: "Under UCP 600 a credit is irrevocable even if it does not say so: it cannot be amended or cancelled without the agreement of the beneficiary and the banks bound by it.",
+      rev: []
     },
     {
       id: "c1f-04", o: "c1f", type: "mc", marks: 1, diff: 2,
@@ -1269,13 +1265,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1f-05", o: "c1f", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO documents are commonly required under a documentary credit?",
-      options: ["A bill of lading", "The buyer's latest annual accounts", "A commercial invoice"],
-      answer: [0, 2],
-      wrong: { 1: "The buyer's accounts concern its own bank, not what the seller must present." },
-      why: "A credit usually calls for transport documents such as a bill of lading, a commercial invoice and often an insurance document.",
-      rev: ['solve', 'fact']
+      id: "c1f-05", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT commonly required under a documentary credit?",
+      options: ["A bill of lading", "A commercial invoice for the goods", "The buyer's annual accounts"],
+      answer: 2,
+      wrong: { 0: "Transport documents such as a bill of lading are usually required.", 1: "A commercial invoice is almost always required." },
+      why: "A credit usually calls for transport documents such as a bill of lading, a commercial invoice and often an insurance document. The buyer's accounts concern its own bank, not what the seller presents.",
+      rev: []
     },
     {
       id: "c1f-06", o: "c1f", type: "match", marks: 1, diff: 1,
@@ -1553,12 +1549,12 @@
     },
     {
       id: "c1g-03", o: "c1g", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? A letter of comfort can never be a binding contract, whatever its wording.",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Clear words of promise and an intention to be bound can make a letter of comfort binding." },
+      stem: "Which of the following is correct about a letter of comfort?",
+      options: ["It can never be a binding contract, whatever its wording says", "It is always binding, in the same way as a guarantee", "Whether it binds depends on its wording and intention"],
+      answer: 2,
+      wrong: { 0: "Clear words of promise and an intention to be bound can make a letter of comfort binding.", 1: "Most letters of comfort are not binding; it depends on their wording." },
       why: "Whether a letter of comfort binds depends on its wording and the parties' intention to create legal relations; most do not, but some can.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c1g-04", o: "c1g", type: "mc", marks: 1, diff: 1,
@@ -1570,17 +1566,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c1g-05", o: "c1g", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are reasons a parent company may prefer to give a letter of comfort rather than a guarantee?",
-      options: [
-        "It usually avoids taking on a binding liability",
-        "It gives the lender stronger legal rights against the parent than a guarantee would",
-        "It may leave the parent's own borrowing less affected"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "A letter of comfort gives the lender weaker rights than a guarantee, not stronger." },
-      why: "A letter of comfort usually creates no binding liability, so the parent avoids a commitment that could weigh on its own accounts and borrowing.",
-      rev: ['solve', 'fact']
+      id: "c1g-05", o: "c1g", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a reason a parent company may prefer to give a letter of comfort rather than a guarantee?",
+      options: ["It usually avoids taking on a binding liability", "It gives the lender stronger rights", "It may leave the parent's own borrowing less affected"],
+      answer: 1,
+      wrong: { 0: "Avoiding a binding liability is the main reason to prefer a letter of comfort.", 2: "With no binding commitment, the parent's own accounts and borrowing may be less affected." },
+      why: "A letter of comfort usually creates no binding liability, so it gives the lender weaker rights than a guarantee, and the parent avoids a commitment that could weigh on its own borrowing.",
+      rev: []
     },
     {
       id: "c1g-06", o: "c1g", type: "match", marks: 1, diff: 1,

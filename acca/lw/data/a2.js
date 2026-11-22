@@ -258,7 +258,7 @@
       answer: 0,
       wrong: { 1: "No world body sets them; each state has its own conflict rules unless a convention or regional instrument harmonises them.", 2: "Conflict rules matter precisely when a dispute crosses borders; a purely domestic case needs no choice of law." },
       why: "Conflict of laws rules are part of national law. Conventions and regional instruments harmonise them among the states that adopt them; elsewhere courts in different countries may reach different answers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-04", o: "a2a", type: "mc", marks: 1, diff: 1,
@@ -267,7 +267,7 @@
       answer: 1,
       wrong: { 0: "A court must first decide whether it may hear the case at all.", 2: "Once it has jurisdiction, the court must decide which law governs the contract." },
       why: "A cross-border dispute raises three questions: whether the court has jurisdiction, which law governs, and whether a judgment can be enforced abroad. The currency of the parties' accounts is not one of them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 1, diff: 2,
@@ -429,7 +429,7 @@
       answer: 2,
       wrong: { 0: "Taking part in the drafting does not bind a state; it must still ratify or accede.", 1: "Membership of the UN does not bind a state to a convention it has not joined." },
       why: "A treaty rests on consent, so a convention binds only the states that have become parties to it, by ratification or accession.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-04", o: "a2b", type: "mc", marks: 1, diff: 1,
@@ -438,7 +438,7 @@
       answer: 0,
       wrong: { 1: "This is correct: a model law is only a template until a state passes it as its own law.", 2: "This is correct: a state may adapt a model law's text when it enacts it." },
       why: "A model law is a template, not a treaty: it has force only when a state passes it as national legislation, and the state may adapt the text. No ratification is involved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 1, diff: 2,
@@ -602,7 +602,7 @@
       answer: 2,
       wrong: { 0: "The Guidelines are recommendations from governments to businesses; they do not bind as law.", 1: "They are an OECD instrument, not a WTO agreement, and no WTO dispute panel enforces them." },
       why: "The Guidelines are soft law: recommendations from governments to businesses on responsible conduct, which work through agreed standards and peer pressure rather than legal enforcement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-04", o: "a2c", type: "mc", marks: 1, diff: 1,
@@ -611,7 +611,7 @@
       answer: 1,
       wrong: { 0: "GATS, the General Agreement on Trade in Services, is one of the WTO's main agreements.", 2: "TRIPS, on trade-related aspects of intellectual property, is one of the WTO's main agreements." },
       why: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement. The WTO's main agreements are the GATT (goods), GATS (services) and TRIPS (trade-related aspects of intellectual property).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -769,7 +769,7 @@
       answer: 1,
       wrong: { 0: "This is correct: the ICC is a private organisation that represents businesses.", 2: "This is correct: the ICC publishes the Incoterms rules, now Incoterms 2020." },
       why: "The ICC, founded in 1919 and based in Paris, is a private business organisation, not part of the UN; its rules, such as Incoterms, apply when traders choose to adopt them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-04", o: "a2d", type: "mc", marks: 1, diff: 1,
@@ -778,7 +778,7 @@
       answer: 0,
       wrong: { 1: "UNCITRAL prepared the CISG, adopted in 1980.", 2: "UNCITRAL prepared the Model Law on International Commercial Arbitration in 1985." },
       why: "Incoterms are published by the ICC, a private business organisation. UNCITRAL, a UN body, prepared the CISG (1980) and the Model Law on International Commercial Arbitration (1985), among other texts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 1, diff: 2,

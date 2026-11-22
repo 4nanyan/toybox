@@ -282,12 +282,12 @@
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 1, diff: 1,
-      stem: "In an ordinary partnership, every partner has unlimited liability for the debts of the firm.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is correct about an ordinary partnership?",
+      options: ["Each partner is fully liable for the firm's debts", "Only the senior partners are liable for the firm's debts", "Partners are liable only up to the capital they put in"],
       answer: 0,
-      wrong: { 1: "Limited liability for some partners is possible only in a registered limited partnership, not an ordinary one." },
-      why: "In an ordinary (general) partnership each partner can be made to pay the firm's debts from their own assets if the firm's assets are not enough.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Every partner in an ordinary partnership is liable, whatever their seniority.", 2: "Liability limited to capital is possible only for limited partners in a registered limited partnership." },
+      why: "In an ordinary (general) partnership each partner has unlimited liability and can be made to pay the firm's debts from their own assets if the firm's assets are not enough.",
+      rev: []
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -308,17 +308,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d2a-05", o: "d2a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following apply to a limited partner?",
-      options: [
-        "They must not take part in managing the firm",
-        "They may bind the firm in contracts with suppliers",
-        "They may not withdraw their capital while a partner"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "A limited partner is not an agent of the firm and has no power to bind it." },
-      why: "In return for limited liability, a limited partner keeps out of management and leaves the agreed capital in the firm. Only general partners can bind it.",
-      rev: ['solve', 'fact']
+      id: "d2a-05", o: "d2a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT apply to a limited partner?",
+      options: ["They must not take part in managing the firm", "They may bind the firm in contracts with suppliers", "They may not withdraw their capital while a partner"],
+      answer: 1,
+      wrong: { 0: "Keeping out of management is the price of a limited partner's limited liability.", 2: "A limited partner must leave the agreed capital in the firm while a partner." },
+      why: "In return for limited liability, a limited partner keeps out of management and leaves the agreed capital in the firm. A limited partner is not an agent of the firm; only general partners can bind it.",
+      rev: []
     },
     {
       id: "d2a-06", o: "d2a", type: "match", marks: 1, diff: 2,
@@ -591,12 +587,12 @@
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 1, diff: 1,
-      stem: "Sharing the profits of a business is conclusive proof that the people sharing them are partners.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Profit sharing is strong evidence but not conclusive; an employee paid a share of profit is not a partner." },
+      stem: "Which of the following is correct about sharing the profits of a business?",
+      options: ["It points to a partnership but is not conclusive", "It is conclusive proof of a partnership", "It has no bearing on whether a partnership exists"],
+      answer: 0,
+      wrong: { 1: "An employee paid a share of profits is not thereby a partner.", 2: "Profit sharing is strong evidence of a partnership, though not conclusive." },
       why: "Sharing profits points towards a partnership, but the court looks at all the facts (Cox v Hickman). Wages or loan interest paid as a share of profits do not make someone a partner.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 1, diff: 1,
@@ -617,17 +613,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d2b-05", o: "d2b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are needed for a partnership to exist?",
-      options: [
-        "A business carried on in common",
-        "A view of profit",
-        "A profit actually made"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "An aim of profit is enough; a firm that makes a loss can still be a partnership." },
-      why: "A partnership needs a business, carried on in common, with a view of profit. Whether a profit is in fact made does not matter.",
-      rev: ['solve', 'fact']
+      id: "d2b-05", o: "d2b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT needed for a partnership to exist?",
+      options: ["A business carried on in common", "A view of profit", "A profit actually made"],
+      answer: 2,
+      wrong: { 0: "Partners must carry on a business in common.", 1: "The business must be carried on with a view of profit." },
+      why: "A partnership needs a business, carried on in common, with a view of profit. Whether a profit is in fact made does not matter: a loss-making firm can still be a partnership.",
+      rev: []
     },
     {
       id: "d2b-06", o: "d2b", type: "match", marks: 1, diff: 2,
@@ -772,12 +764,12 @@
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 1, diff: 1,
-      stem: "A partner acting within actual authority binds the firm even if the other party never knew the person was a partner.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Rana, a partner, buys stock for her firm within her actual authority. The supplier did not know she was a partner.\nWhich of the following is correct?",
+      options: ["The firm is bound by the contract", "The firm is not bound, as the supplier did not know", "The firm is bound only if the other partners ratify it"],
       answer: 0,
-      wrong: { 1: "The third party's knowledge matters only where the partner had no actual authority." },
+      wrong: { 1: "The third party's knowledge matters only where the partner had no actual authority.", 2: "No ratification is needed for an act within actual authority." },
       why: "An act within actual authority always binds the firm. The exception about the third party's knowledge applies only to acts done without actual authority.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 1, diff: 2,
@@ -802,17 +794,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d2c-05", o: "d2c", type: "mr", marks: 1, diff: 2,
-      stem: "A partner acts without actual authority but within the usual business of the firm. Which TWO facts would stop the firm being bound?",
-      options: [
-        "The third party knew the partner had no authority",
-        "The third party did not know or believe the person was a partner",
-        "The other partners disliked the contract afterwards"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "The other partners' later dislike does not undo a contract the partner had usual authority to make." },
-      why: "Usual authority does not bind the firm where the third party knew of the lack of authority, or did not know or believe they were dealing with a partner.",
-      rev: ['solve', 'fact']
+      id: "d2c-05", o: "d2c", type: "mc", marks: 1, diff: 2,
+      stem: "A partner acts without actual authority but within the usual business of the firm. Which of the following would NOT stop the firm being bound?",
+      options: ["The third party knew the partner had no authority", "The other partners disliked the contract afterwards", "The third party did not know or believe the person was a partner"],
+      answer: 1,
+      wrong: { 0: "A third party who knew of the lack of authority cannot hold the firm bound.", 2: "Usual authority does not bind the firm where the third party did not know or believe it dealt with a partner." },
+      why: "Usual authority binds the firm unless the third party knew of the lack of authority, or did not know or believe they were dealing with a partner. The other partners' later dislike changes nothing.",
+      rev: []
     },
     {
       id: "d2c-06", o: "d2c", type: "match", marks: 1, diff: 2,
@@ -948,12 +936,12 @@
     // d2d: liability of partners
     {
       id: "d2d-01", o: "d2d", type: "mc", marks: 1, diff: 1,
-      stem: "A new partner is liable for debts the firm incurred before they joined.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A new partner answers only for debts incurred after joining, unless they agree to take on earlier ones." },
+      stem: "Asif joins a partnership as a new partner. For which debts of the firm is he liable, unless he agrees otherwise?",
+      options: ["All its debts, whenever incurred", "Only debts incurred before he joined", "Only debts incurred after he joined"],
+      answer: 2,
+      wrong: { 0: "A new partner is not liable for debts from before joining unless they agree.", 1: "It is the other way round: liability follows the time he is a partner." },
       why: "Liability follows the time a person is a partner. A new partner is not liable for earlier debts unless they agree, for example by a novation with the creditor.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 1, diff: 1,
@@ -983,17 +971,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d2d-05", o: "d2d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO people may be liable for a firm's debts as if they were partners?",
-      options: [
-        "A person who knowingly lets themselves be described as a partner",
-        "A retired partner who gave no notice to old customers",
-        "A lender whose interest is a share of the firm's profit"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "A lender paid from profits is not a partner and is not held out as one." },
-      why: "Holding out makes a person liable to those who rely on it, and a retired partner without proper notice may be liable to old customers for later debts.",
-      rev: ['solve', 'fact']
+      id: "d2d-05", o: "d2d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT liable for a firm's debts as if they were a partner?",
+      options: ["A person who knowingly lets themselves be described as a partner", "A retired partner who gave no notice to old customers", "A lender whose interest is a share of the firm's profit"],
+      answer: 2,
+      wrong: { 0: "Holding out makes a person liable to those who rely on it.", 1: "A retired partner who gives no notice may be liable to old customers for later debts." },
+      why: "Holding out, and retiring without proper notice, can make a person liable as a partner. A lender paid from profits is not a partner and is not held out as one.",
+      rev: []
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 1, diff: 2,
@@ -1137,12 +1121,12 @@
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 1, diff: 1,
-      stem: "If a partnership's business becomes illegal, the partners may agree to carry on regardless.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Illegality dissolves the partnership automatically, and no agreement can keep it going." },
-      why: "A partnership is dissolved when its business becomes unlawful. The partners cannot agree otherwise.",
-      rev: ['solve', 'fact']
+      stem: "A partnership's business becomes illegal. Which of the following is correct?",
+      options: ["The partners may agree to carry on regardless", "The firm is dissolved only if a partner asks the court", "The partnership is dissolved automatically"],
+      answer: 2,
+      wrong: { 0: "No agreement can keep a partnership going once its business is unlawful.", 1: "Illegality dissolves the firm without any court order." },
+      why: "A partnership is dissolved automatically when its business becomes unlawful. The partners cannot agree otherwise.",
+      rev: []
     },
     {
       id: "d2e-03", o: "d2e", type: "mc", marks: 1, diff: 1,
@@ -1163,17 +1147,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d2e-05", o: "d2e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO events dissolve a partnership without any court order, unless the agreement provides otherwise?",
-      options: [
-        "The death of a partner",
-        "The expiry of an agreed fixed term",
-        "A partner's persistent breach of the agreement"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Persistent breach is a ground on which a partner may ask the court to dissolve the firm." },
-      why: "Death, bankruptcy, expiry of a fixed term and completion of a single venture end a partnership without the court. Persistent breach needs a court order.",
-      rev: ['solve', 'fact']
+      id: "d2e-05", o: "d2e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT dissolve a partnership without a court order, unless the agreement provides otherwise?",
+      options: ["The death of a partner", "A partner's persistent breach", "The expiry of an agreed fixed term"],
+      answer: 1,
+      wrong: { 0: "The death of a partner ends the partnership without the court.", 2: "Expiry of a fixed term ends the partnership without the court." },
+      why: "Death, bankruptcy, expiry of a fixed term and completion of a single venture end a partnership without the court. Persistent breach is a ground for asking the court to dissolve it.",
+      rev: []
     },
     {
       id: "d2e-06", o: "d2e", type: "match", marks: 1, diff: 2,

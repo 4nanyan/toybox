@@ -62,9 +62,10 @@
         { h: "Non-executive director", t: "Sits on the board **without a day-to-day management role**. Brings outside experience and **independent judgement**, and monitors the executives. NEDs owe the **same legal duties** as other directors." },
         { h: "De jure director", t: "A director **validly appointed** in line with the law and the articles: a director 'in law'." },
         { h: "De facto director", t: "A person who **acts as a director** and is held out as one although never validly appointed, or whose appointment is defective. The law treats them as a director, with the **same duties**." },
-        { h: "Shadow director", t: "A person, not on the board, in accordance with whose **directions or instructions the directors are accustomed to act**. The person may be an individual or another company. Shadow directors are bound by directors' duties and liabilities." },
+        { h: "Shadow director", t: "A person, not on the board, in accordance with whose **directions or instructions the directors are accustomed to act** (**Companies Act 2006 s.251**). It may be an individual or a company. Shadow directors are bound by directors' duties and liabilities." },
         { h: "Advice is not shadowing", t: "Someone whose advice is given only in a **professional capacity**, such as a lawyer or accountant, is **not** a shadow director because the board follows it." },
-        { h: "Title does not matter", t: "A **director** is anyone who occupies the position of director, **by whatever name** called. What the person does counts more than their job title." }
+        { h: "Title does not matter", t: "A **director** is anyone who occupies the position of director, **by whatever name** called. What the person does counts more than their job title." },
+        { h: "How many directors", t: "A **private** company needs at least **one** director and a **public** company at least **two** (**Companies Act 2006 s.154**). At least one must be a **natural person** (s.155), aged **16** or over (s.157)." }
       ],
       visual: {
         kind: "compare", title: "Telling directors apart",
@@ -115,11 +116,11 @@
         { h: "First directors", t: "The **first directors** are named in the documents filed to register the company and take office when it is registered." },
         { h: "Later appointments", t: "Later directors are appointed as the **articles** say: usually by the **members by ordinary resolution**, and often also by the **board** to fill a vacancy or add a director." },
         { h: "Ways to leave", t: "A director leaves office by **resignation**, **retirement** (for example by rotation under the articles), **death**, **disqualification**, **removal** by the members, a ground in the **articles** (such as bankruptcy), or the company's **dissolution**." },
-        { h: "Removal by members", t: "Members can remove a director by **ordinary resolution** at a general meeting, **whatever the articles or any agreement** with the director say. **Special notice** of the resolution must be given." },
+        { h: "Removal by members", t: "Under **Companies Act 2006 s.168**, members can remove a director by **ordinary resolution** at a general meeting, **whatever the articles or any agreement** say. **Special notice** of **28 days** must be given (s.312)." },
         { h: "Director's safeguards", t: "The director may send **written representations** to be circulated to members and has the **right to be heard** at the meeting. So removal cannot be done by **written resolution**." },
         { h: "Weighted votes", t: "Articles may give a director's shares **extra votes** on a resolution to remove them, which can defeat it in practice (**Bushell v Faith**, 1970)." },
         { h: "Compensation survives", t: "Removal ends the office but does **not** take away any right the director has to **damages** for breach of their service contract." },
-        { h: "Notifying the registry", t: "Each appointment and departure must be **notified to the public registry**, so outsiders can see who the directors are." }
+        { h: "Notifying the Registrar", t: "The company notifies the **Registrar of Companies** of each appointment and departure within **14 days** (s.167), so outsiders can see who the directors are. A new director's **identity must be verified** with Companies House." }
       ],
       visual: {
         kind: "flow", title: "Removing a director",
@@ -166,13 +167,14 @@
       tldr: "A court may bar a person from being a director to protect the public from those whose conduct shows them unfit to manage companies.",
       icon: "shield",
       points: [
-        { h: "Why disqualify", t: "The aim is to **protect the public**, creditors and investors, from people whose conduct shows they should not run companies. It is not mainly a **punishment**." },
-        { h: "Grounds: crimes and fraud", t: "A court may disqualify a person **convicted of a serious offence** connected with the promotion, formation or management of a company, or found guilty of **fraud** or **fraudulent trading** in a winding up." },
-        { h: "Grounds: filing", t: "**Persistent default** in sending returns, accounts or other documents to the registry can lead to disqualification." },
-        { h: "Grounds: unfitness", t: "A director of a company that has become **insolvent** may be disqualified where their **conduct makes them unfit** to be concerned in managing a company." },
+        { h: "Why disqualify", t: "The **Company Directors Disqualification Act 1986** (CDDA) aims to **protect the public**, creditors and investors, from people whose conduct shows they should not run companies. It is not mainly a **punishment**." },
+        { h: "Grounds: crimes and fraud", t: "A court may disqualify a person **convicted of an indictable offence** connected with managing a company (**s.2**), or found in a winding up to have committed **fraud** or **fraudulent trading** (**s.4**): up to **15 years**." },
+        { h: "Grounds: filing", t: "**Persistent default** in filing returns, accounts or other documents with the **Registrar** (**s.3**): **three defaults in five years** prove it. The order lasts up to **five years**." },
+        { h: "Grounds: unfitness", t: "If a director of an **insolvent** company is **unfit**, the court **must** disqualify them (**s.6**) for **two to 15 years**. The **Secretary of State** applies, within **three years** of the insolvency." },
         { h: "Incompetence can be enough", t: "Unfitness need not involve dishonesty. **Serious incompetence**, such as a failure to supervise, can show it (**Re Barings plc (No 5)**, 1999)." },
         { h: "What it stops", t: "A disqualified person may not, **without the court's permission**, be a director or take part, **directly or indirectly**, in the promotion, formation or management of a company for the period set." },
-        { h: "Breaking the order", t: "Acting in breach of a disqualification is a **criminal offence**, and the person can be made **personally liable** for the company's debts run up while they acted." }
+        { h: "Breaking the order", t: "Acting in breach of a disqualification is a **criminal offence** (s.13), and the person is **personally liable** for the company's debts run up while they acted (s.15)." },
+        { h: "Undertakings and s.10", t: "The **Secretary of State** may accept a **disqualification undertaking** instead of going to court (s.1A). A court that finds a person liable for **fraudulent or wrongful trading** may also disqualify them (**s.10**)." }
       ],
       visual: {
         kind: "flow", title: "From conduct to disqualification",
@@ -271,13 +273,13 @@
       tldr: "Directors must act within powers, promote success, judge independently, take care and avoid conflicts, or face remedies.",
       icon: "scale",
       points: [
-        { h: "Within powers", t: "Act in line with the company's **constitution** and use powers only for the **purposes** for which they were given, for example not issuing shares just to block a takeover (**Howard Smith v Ampol Petroleum**, 1974)." },
-        { h: "Promote success", t: "Act in **good faith** in the way most likely to promote the company's success for the **members as a whole**, having regard to the **long term**, employees, suppliers and customers, the community and environment, reputation and fairness between members." },
-        { h: "Independent judgement", t: "Reach their **own decisions**, not simply follow another person's orders. Acting under an agreement the company has approved is allowed." },
-        { h: "Care, skill and diligence", t: "Meet the standard of a reasonably diligent person with the knowledge, skill and experience **expected of anyone in that role** (objective), and also of **this director's own** greater knowledge and skill (subjective)." },
+        { h: "Within powers (s.171)", t: "Act in line with the company's **constitution** and use powers only for the **purposes** for which they were given, for example not issuing shares just to block a takeover (**Howard Smith v Ampol Petroleum**, 1974)." },
+        { h: "Promote success (s.172)", t: "Act in **good faith** in the way most likely to promote the company's success for the **members as a whole**, having regard to the **long term**, employees, suppliers and customers, the community and environment, reputation and fairness between members." },
+        { h: "Independent judgement (s.173)", t: "Reach their **own decisions**, not simply follow another person's orders. Acting under an agreement the company has approved is allowed." },
+        { h: "Care, skill, diligence (s.174)", t: "Meet the standard of a reasonably diligent person with the knowledge, skill and experience **expected of anyone in that role** (objective), and also of **this director's own** greater knowledge and skill (subjective)." },
         { h: "Care in practice", t: "Signing a form **without reading it** fell below the standard (**Re D'Jan of London**, 1993)." },
-        { h: "Avoid conflicts", t: "Avoid situations where personal interests **conflict** with the company's, especially exploiting its **property, information or opportunities**. Liability follows even if the company could not have taken the opportunity (**Regal (Hastings) v Gulliver**, 1942)." },
-        { h: "Benefits and interests", t: "Do not accept **benefits from third parties** given because of the directorship, and **declare** any personal interest in a proposed transaction with the company." },
+        { h: "Avoid conflicts (s.175)", t: "Avoid situations where personal interests **conflict** with the company's, especially exploiting its **property, information or opportunities**. Liability follows even if the company could not have taken the opportunity (**Regal (Hastings) v Gulliver**, 1942)." },
+        { h: "Benefits, interests (ss.176-177)", t: "Do not accept **benefits from third parties** given because of the directorship, and **declare** any personal interest in a proposed transaction with the company." },
         { h: "Remedies", t: "A director in breach may have to **account for profits**, pay **compensation**, or see the contract **set aside**; the company may also get an **injunction**. Members may sometimes **ratify** a breach." }
       ],
       visual: {
@@ -330,10 +332,10 @@
       points: [
         { h: "Why controls", t: "When a company deals with **its own director**, the director sits on **both sides** of the deal. The law adds safeguards so that the **members** can see and approve it." },
         { h: "Declaring interests", t: "A director with an interest in a **transaction with the company**, existing or proposed, must **declare** its nature and extent to the other directors." },
-        { h: "Substantial property deals", t: "A company buying from or selling to a director (or a person **connected** with them) a **non-cash asset of substantial value** needs **approval by the members**." },
+        { h: "Substantial property deals", t: "A company buying from or selling to a director (or a **connected** person) a **substantial non-cash asset** needs **members' approval** (**s.190**): worth over **£100,000**, or over **10%** of the company's asset value and over **£5,000**." },
         { h: "If not approved", t: "An unapproved substantial property deal is **voidable** by the company, and the director must **account for any gain** and make good any **loss** to the company." },
-        { h: "Loans to directors", t: "**Loans** to a director, and guarantees or security for a director's borrowing, need the **members' approval**, apart from small exceptions such as money advanced to meet **expenses** of the company's business." },
-        { h: "Long service contracts", t: "A director's service contract **guaranteed to last beyond a set period**, without the company being able to end it by notice, needs **members' approval**. If not approved, the company can end it on **reasonable notice**." },
+        { h: "Loans to directors", t: "**Loans** to a director, and guarantees or security for a director's borrowing, need the **members' approval** (**s.197**), apart from small ones: loans up to **£10,000**, or up to **£50,000** to meet business **expenses**." },
+        { h: "Long service contracts", t: "A director's service contract **guaranteed to last more than two years** (**s.188**), without the company being able to end it by notice, needs **members' approval**. If not approved, the company can end it on **reasonable notice**." },
         { h: "Paying for loss of office", t: "**Payments for loss of office** to a director, beyond what the director is legally entitled to, need the **members' approval**." },
         { h: "Connected persons", t: "The controls also catch deals with people **connected** to a director, such as close family and companies they control, so they cannot be avoided by using a relative." }
       ],
@@ -399,12 +401,12 @@
     },
     {
       id: "f1a-03", o: "f1a", type: "mc", marks: 1, diff: 1,
-      stem: "When directors make a contract on behalf of the company within their authority, the company, not the directors personally, is party to it.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Acting as agents within their authority, directors bind the company, which is a separate legal person." },
+      stem: "When directors make a contract on behalf of the company within their authority, who is party to it?",
+      options: ["The directors personally", "The company", "The members"],
+      answer: 1,
+      wrong: { 0: "Acting as agents within their authority, directors bind the company, not themselves.", 2: "Directors are agents of the company, not of the members." },
       why: "Directors act as agents of the company. An agent acting within authority creates a contract between the principal, here the company, and the third party.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1a-04", o: "f1a", type: "mc", marks: 1, diff: 2,
@@ -416,13 +418,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1a-05", o: "f1a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are ways in which members can control a board that has full management powers under the articles?",
-      options: ["Removing directors by ordinary resolution", "Overruling any board decision by ordinary resolution", "Changing the articles by special resolution"],
-      answer: [0, 2],
-      wrong: { 1: "Where the articles give management to the board, an ordinary resolution cannot override its decisions." },
-      why: "The members' control lies in their power to change who the directors are and to change the articles that give the board its powers.",
-      rev: ['solve', 'fact']
+      id: "f1a-05", o: "f1a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a way in which members can control a board that has full management powers under the articles?",
+      options: [
+        "Removing directors by ordinary resolution",
+        "Overruling any board decision by ordinary resolution",
+        "Changing the articles by special resolution"
+      ],
+      answer: 1,
+      wrong: { 0: "Members may remove any director by ordinary resolution.", 2: "Members may change the articles, and so the board's powers, by special resolution." },
+      why: "Where the articles give management to the board, an ordinary resolution cannot override its decisions. The members' control lies in removing directors and changing the articles.",
+      rev: []
     },
     {
       id: "f1a-06", o: "f1a", type: "match", marks: 1, diff: 1,
@@ -570,12 +576,16 @@
     },
     {
       id: "f1b-03", o: "f1b", type: "mc", marks: 1, diff: 1,
-      stem: "Non-executive directors owe the same legal duties to the company as executive directors.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "What duties does a non-executive director owe the company?",
+      options: [
+        "The same duties as an executive director",
+        "Only a duty of honesty",
+        "No duties, as they do not manage"
+      ],
       answer: 0,
-      wrong: { 1: "The law makes no distinction in the duties owed; the difference is in the role each plays." },
+      wrong: { 1: "A non-executive owes all the general duties, care and skill included.", 2: "Having no management role does not remove a director's duties." },
       why: "Executive and non-executive directors are all directors in law and owe the same general duties to the company.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1b-04", o: "f1b", type: "mc", marks: 1, diff: 2,
@@ -587,13 +597,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1b-05", o: "f1b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are typical features of an executive director?",
-      options: ["A management job in the business", "No day-to-day role in the company", "A service contract with the company"],
-      answer: [0, 2],
-      wrong: { 1: "Having no day-to-day role describes a non-executive director." },
-      why: "An executive director works in the business, such as a finance or sales director, and is usually employed under a service contract.",
-      rev: ['solve', 'fact']
+      id: "f1b-05", o: "f1b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a typical feature of an executive director?",
+      options: [
+        "A management job in the business",
+        "No day-to-day role in the company",
+        "A service contract with the company"
+      ],
+      answer: 1,
+      wrong: { 0: "An executive director holds a management job, such as finance director.", 2: "An executive director is usually employed under a service contract." },
+      why: "Having no day-to-day role describes a non-executive director. An executive works in the business, usually under a service contract.",
+      rev: []
     },
     {
       id: "f1b-06", o: "f1b", type: "match", marks: 1, diff: 2,
@@ -740,12 +754,12 @@
     },
     {
       id: "f1c-03", o: "f1c", type: "mc", marks: 1, diff: 2,
-      stem: "A resolution to remove a director may be passed as a written resolution instead of at a meeting.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "How must a resolution to remove a director under the Companies Act 2006 s.168 be passed?",
+      options: ["By written resolution", "At a general meeting", "By the board alone"],
       answer: 1,
-      wrong: { 0: "The director's right to be heard at the meeting means removal needs a meeting." },
-      why: "A director facing removal has the right to make representations and to be heard at the meeting, so the written resolution procedure cannot be used.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "The director's right to be heard means removal cannot be done by written resolution.", 2: "Removal under s.168 is the members' power, not the board's." },
+      why: "A director facing removal has the right to make representations and to be heard at the meeting, so the resolution must be passed at a general meeting.",
+      rev: []
     },
     {
       id: "f1c-04", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -757,13 +771,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1c-05", o: "f1c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following end a person's office as a director?",
+      id: "f1c-05", o: "f1c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following does NOT by itself end a person's office as a director?",
       options: ["Resignation by notice to the company", "Removal by the members", "A fall in the company's profits"],
-      answer: [0, 1],
-      wrong: { 2: "Poor results may lead members to act, but do not by themselves end the office." },
-      why: "A director leaves office by resigning, by removal, on retirement, death or disqualification, or on a ground in the articles. Falling profits are none of these.",
-      rev: ['solve', 'fact']
+      answer: 2,
+      wrong: { 0: "Resignation by notice ends the office.", 1: "Removal by ordinary resolution ends the office." },
+      why: "Poor results may lead members to act, but do not by themselves end the office. A director leaves by resigning, removal, retirement, death, disqualification or a ground in the articles.",
+      rev: []
     },
     {
       id: "f1c-06", o: "f1c", type: "match", marks: 1, diff: 2,
@@ -911,12 +925,16 @@
     },
     {
       id: "f1d-03", o: "f1d", type: "mc", marks: 1, diff: 2,
-      stem: "A director can be disqualified for unfitness only if they have acted dishonestly.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following can show that a director is unfit, for the purposes of disqualification?",
+      options: [
+        "Dishonest conduct only",
+        "Serious incompetence, not only dishonesty",
+        "Any business decision that turns out badly"
+      ],
       answer: 1,
-      wrong: { 0: "Serious incompetence can show unfitness, as Re Barings plc (No 5) shows." },
+      wrong: { 0: "Serious incompetence can show unfitness too, as Re Barings plc (No 5) shows.", 2: "An honest decision that fails does not by itself show unfitness." },
       why: "Unfitness covers dishonesty and also serious incompetence, such as a failure to understand or supervise the business.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1d-04", o: "f1d", type: "mc", marks: 1, diff: 2,
@@ -928,13 +946,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1d-05", o: "f1d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are possible results of acting as a director while disqualified?",
-      options: ["Criminal liability", "Personal liability for debts incurred while acting", "An automatic right to fees"],
-      answer: [0, 1],
-      wrong: { 2: "Breaking the order brings penalties, not rights to payment." },
-      why: "Acting in breach of a disqualification is a crime, and the person can be made personally liable for the company's debts run up while they acted.",
-      rev: ['solve', 'fact']
+      id: "f1d-05", o: "f1d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a possible result of acting as a director while disqualified?",
+      options: [
+        "Criminal liability",
+        "Personal liability for debts incurred while acting",
+        "An automatic right to fees"
+      ],
+      answer: 2,
+      wrong: { 0: "Acting in breach of a disqualification is a crime.", 1: "The person is personally liable for debts run up while acting." },
+      why: "Breaking the order brings penalties, not rights to payment: a crime under the CDDA 1986 s.13 and personal liability for debts under s.15.",
+      rev: []
     },
     {
       id: "f1d-06", o: "f1d", type: "match", marks: 1, diff: 2,
@@ -1086,12 +1108,12 @@
     },
     {
       id: "f1e-03", o: "f1e", type: "mc", marks: 1, diff: 1,
-      stem: "An ordinary director has authority to bind the company to any contract simply because they are a director.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Being a director gives no authority of one's own to bind the company." },
+      stem: "What authority does an ordinary director have to bind the company simply by being a director?",
+      options: ["Authority for any contract", "Authority for contracts below a set value", "No authority of their own"],
+      answer: 2,
+      wrong: { 0: "Being a director gives no authority of one's own to bind the company.", 1: "No such value limit gives a single director authority." },
       why: "The board acts collectively. A single director binds the company only with authority the board has given or appears to have given.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1e-04", o: "f1e", type: "mc", marks: 1, diff: 2,
@@ -1103,13 +1125,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1e-05", o: "f1e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO kinds of authority can let a single director bind the company?",
-      options: ["Actual authority given by the board", "Apparent authority from the board's holding out", "Authority the director claims for themself"],
-      answer: [0, 1],
-      wrong: { 2: "An agent cannot create their own authority by claiming it; holding out must come from the company." },
-      why: "A director binds the company with actual authority (express or implied) from the board, or with apparent authority where the company has represented that they have it.",
-      rev: ['solve', 'fact']
+      id: "f1e-05", o: "f1e", type: "mc", marks: 1, diff: 2,
+      stem: "Which kind of authority can NOT let a single director bind the company?",
+      options: [
+        "Actual authority given by the board",
+        "Apparent authority from the board's holding out",
+        "Authority the director claims for themself"
+      ],
+      answer: 2,
+      wrong: { 0: "Actual authority from the board lets a director bind the company.", 1: "Apparent authority from the company's holding out binds it." },
+      why: "An agent cannot create their own authority by claiming it; holding out must come from the company. A director binds the company with actual or apparent authority.",
+      rev: []
     },
     {
       id: "f1e-06", o: "f1e", type: "match", marks: 1, diff: 2,
@@ -1257,12 +1283,16 @@
     },
     {
       id: "f1f-03", o: "f1f", type: "mc", marks: 1, diff: 2,
-      stem: "A director who profits from an opportunity that came to them as a director must account for the profit, even if the company could not have taken the opportunity itself.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A director profits from an opportunity that came to them as a director, which the company could not have taken itself.\nWhat is the director's position?",
+      options: [
+        "They must account for the profit",
+        "They may keep it, as the company lost nothing",
+        "They may keep it if they acted in good faith"
+      ],
       answer: 0,
-      wrong: { 1: "Regal (Hastings) v Gulliver held directors liable even though the company could not afford the opportunity." },
+      wrong: { 1: "Regal (Hastings) v Gulliver held directors liable even though the company could not take the opportunity.", 2: "Good faith is no answer; the rule is strict." },
       why: "The no-profit rule is strict. In Regal (Hastings) v Gulliver (1942) directors acting in good faith still had to account for profits made through their position.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1f-04", o: "f1f", type: "mc", marks: 1, diff: 2,
@@ -1274,13 +1304,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1f-05", o: "f1f", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following must a director have regard to when promoting the success of the company?",
-      options: ["The long-term consequences of decisions", "The interests of the company's employees", "The director's own career prospects"],
-      answer: [0, 1],
-      wrong: { 2: "A director's personal interests are not a factor; putting them first may breach the duty." },
-      why: "In promoting the company's success, directors must consider factors such as the long term, employees, suppliers and customers, the community and environment, reputation and fairness between members.",
-      rev: ['solve', 'fact']
+      id: "f1f-05", o: "f1f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a factor a director must have regard to when promoting the success of the company?",
+      options: [
+        "The long-term consequences of decisions",
+        "The interests of the company's employees",
+        "The director's own career prospects"
+      ],
+      answer: 2,
+      wrong: { 0: "The long-term consequences are listed in s.172.", 1: "The interests of employees are listed in s.172." },
+      why: "A director's personal interests are not a factor; putting them first may breach the duty. Section 172 lists the long term, employees, suppliers and customers, the community and environment, reputation and fairness between members.",
+      rev: []
     },
     {
       id: "f1f-06", o: "f1f", type: "match", marks: 1, diff: 2,
@@ -1428,12 +1462,12 @@
     },
     {
       id: "f1g-03", o: "f1g", type: "mc", marks: 1, diff: 2,
-      stem: "A substantial property transaction made without the required approval is void and of no effect.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "What is the status of a substantial property transaction made without the required approval?",
+      options: ["Void and of no effect", "Voidable at the company's choice", "Valid and binding on the company"],
       answer: 1,
-      wrong: { 0: "The deal is voidable at the company's choice, not automatically void." },
+      wrong: { 0: "The deal is voidable at the company's choice, not automatically void.", 2: "The company may set the deal aside; it is not simply binding." },
       why: "An unapproved substantial property transaction is voidable by the company, which may choose to keep it; the director must also account for gains and make good losses.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f1g-04", o: "f1g", type: "mc", marks: 1, diff: 2,
@@ -1445,13 +1479,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1g-05", o: "f1g", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following could be connected persons of a director for these controls?",
+      id: "f1g-05", o: "f1g", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a connected person of a director for these controls?",
       options: ["The director's spouse", "A company the director controls", "A customer the director once met"],
-      answer: [0, 1],
-      wrong: { 2: "A passing acquaintance has no connection the law recognises." },
-      why: "Connected persons include close family members and companies a director controls, so the controls cannot be dodged by dealing through them.",
-      rev: ['solve', 'fact']
+      answer: 2,
+      wrong: { 0: "A spouse is a connected person.", 1: "A company the director controls is a connected person." },
+      why: "A passing acquaintance has no connection the law recognises. Connected persons include close family and companies a director controls, so the controls cannot be dodged by dealing through them.",
+      rev: []
     },
     {
       id: "f1g-06", o: "f1g", type: "match", marks: 1, diff: 2,
@@ -1578,6 +1612,86 @@
       wrong: { 1: "Resignation is not required; the safeguard is disclosure and members' approval.", 2: "Board approval alone is not enough for a substantial property deal with a connected person.", 3: "Auditors do not approve or sign company contracts." },
       why: "A company Harriet controls is a connected person, so buying a substantial asset from it is a substantial property transaction needing members' approval, and Harriet must declare her interest.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f1c-16", o: "f1c", type: "mc", marks: 1, diff: 2,
+      stem: "A company must notify the Registrar of Companies of a change among its directors within ________.\nWhich words correctly complete this sentence?",
+      options: ["14 days", "21 days", "28 days"],
+      answer: 0,
+      wrong: { 1: "21 days is the notice for a public company's AGM, not the filing period.", 2: "28 days is the special notice for a resolution to remove a director." },
+      why: "Under the Companies Act 2006 s.167, a company notifies the Registrar of the appointment of a director, or a director ceasing to hold office, within 14 days.",
+      rev: []
+    },
+    {
+      id: "f1d-16", o: "f1d", type: "mc", marks: 1, diff: 2,
+      stem: "When the court finds a director of an insolvent company unfit under the Company Directors Disqualification Act 1986 s.6, it must disqualify them for at least ________.\nWhich words correctly complete this sentence?",
+      options: ["one year", "two years", "five years"],
+      answer: 1,
+      wrong: { 0: "One year is below the minimum the Act sets.", 2: "Five years is the maximum for persistent filing default, not the s.6 minimum." },
+      why: "Disqualification under s.6 is mandatory once unfitness is found: at least two years and at most 15 years.",
+      rev: []
+    },
+    {
+      id: "f1d-17", o: "f1d", type: "mc", marks: 1, diff: 3,
+      stem: "Under the Company Directors Disqualification Act 1986 s.3, persistent default in filing documents with the Registrar is conclusively proved by ________ defaults within five years.\nWhich word correctly completes this sentence?",
+      options: ["two", "three", "five"],
+      answer: 1,
+      wrong: { 0: "Two defaults are not enough for the conclusive proof in s.3.", 2: "Five is the number of years, not the number of defaults." },
+      why: "Under s.3, three or more defaults in five years conclusively show persistent default, and the court may disqualify for up to five years.",
+      rev: []
+    },
+    {
+      id: "f1d-18", o: "f1d", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements about the Company Directors Disqualification Act 1986:\n1. The longest disqualification for unfitness under s.6 is 15 years.\n2. The Secretary of State may accept a disqualification undertaking instead of applying to the court.\n3. A person who acts as a director while disqualified is personally liable for the company's debts incurred while acting.\nWhich statements are correct?",
+      options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      answer: 3,
+      wrong: { 0: "Statement 3 is also correct: s.15 makes the person personally liable.", 1: "Statement 2 is also correct: s.1A allows undertakings.", 2: "Statement 1 is also correct: the s.6 range is two to 15 years." },
+      why: "Section 6 sets two to 15 years; s.1A lets the Secretary of State accept an undertaking with the same effect as an order; s.15 makes a person acting while disqualified personally liable.",
+      rev: []
+    },
+    {
+      id: "f1d-19", o: "f1d", type: "match", marks: 2, diff: 3,
+      stem: "Match each ground of disqualification under the Company Directors Disqualification Act 1986 to the longest period the court may order.",
+      rows: [
+        "Persistent default in filing with the Registrar (s.3)",
+        "Unfitness as a director of an insolvent company (s.6)",
+        "Fraud found in a winding up (s.4)"
+      ],
+      cols: ["Five years", "Ten years", "15 years"],
+      answer: [0, 2, 2],
+      why: "Persistent filing default carries at most five years. Unfitness under s.6 and fraud in a winding up under s.4 carry up to 15 years.",
+      rev: []
+    },
+    {
+      id: "f1f-16", o: "f1f", type: "match", marks: 2, diff: 2,
+      stem: "Match each directors' duty to its section of the Companies Act 2006.",
+      rows: [
+        "To promote the success of the company",
+        "To exercise reasonable care, skill and diligence",
+        "To avoid conflicts of interest"
+      ],
+      cols: ["s.174", "s.175", "s.172"],
+      answer: [2, 0, 1],
+      why: "The general duties run from s.171 to s.177: within powers (s.171), promote success (s.172), independent judgement (s.173), care, skill and diligence (s.174), avoid conflicts (s.175), no third-party benefits (s.176) and declare interests (s.177).",
+      rev: []
+    },
+    {
+      id: "f1g-16", o: "f1g", type: "mc", marks: 2, diff: 3,
+      stem: "Under the Companies Act 2006, a non-cash asset bought from a director is substantial, and needs the members' approval, if its value is more than ________, or more than 10% of the company's asset value and over £5,000.\nWhich figure correctly completes this sentence?",
+      options: ["£10,000", "£50,000", "£100,000", "£250,000"],
+      answer: 2,
+      wrong: { 0: "£10,000 is the limit for small loans to directors.", 1: "£50,000 is the limit for money advanced for business expenses.", 3: "£250,000 is not a figure the Act uses here." },
+      why: "Under s.191, an asset is of substantial value if it is worth more than £100,000, or more than 10% of the company's asset value and more than £5,000.",
+      rev: []
+    },
+    {
+      id: "f1g-17", o: "f1g", type: "mc", marks: 1, diff: 2,
+      stem: "Under the Companies Act 2006 s.188, a director's service contract guaranteed to last more than ________ needs the members' approval.\nWhich words correctly complete this sentence?",
+      options: ["one year", "two years", "five years"],
+      answer: 1,
+      wrong: { 0: "One year is shorter than the limit the Act sets.", 2: "Five years was the limit under older law; the Companies Act 2006 sets two." },
+      why: "A guaranteed term of more than two years needs approval by the members. Without it, the company may end the contract at any time on reasonable notice.",
+      rev: []
     }
   ],
   mtq: [
@@ -1630,6 +1744,56 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-f1-02", area: "f", o: ["f1c", "f1d", "f1g"],
+      scenario: "Ostrava Kitchens Ltd has three directors: Bettina Marsh, the managing director, Callum Reyes and Ines Haldane. Members holding 60% of the votes want to remove Callum before his term ends. Two years ago Ines was a director of Quayside Interiors Ltd, which went into insolvent liquidation; its liquidator reports that she let it keep taking customers' deposits when it could not supply them. Bettina has agreed to buy from Ostrava a warehouse worth £180,000. Ostrava's net assets are £2m. The articles say nothing on any of these matters.",
+      items: [
+        {
+          id: "mtq-f1-02-1", type: "mc", marks: 2, diff: 2,
+          stem: "What must the members do to remove Callum?",
+          options: [
+            "Pass an ordinary resolution at a meeting, on 28 days' special notice",
+            "Pass a special resolution at a general meeting, called on 14 days' notice",
+            "Pass a written resolution of members holding 60% of the votes",
+            "Ask the board to dismiss him by a majority of the directors"
+          ],
+          answer: 0,
+          wrong: { 1: "Removal needs only an ordinary resolution, but special notice of 28 days.", 2: "Removal cannot be done by written resolution, as Callum has the right to be heard.", 3: "Removal under s.168 is the members' power, not the board's." },
+          why: "Under the Companies Act 2006 s.168, members remove a director by ordinary resolution at a meeting; s.312 requires 28 days' special notice, and the director may be heard.",
+          rev: []
+        },
+        {
+          id: "mtq-f1-02-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following statements about disqualifying Ines are correct?",
+          options: [
+            "The Secretary of State may apply to the court under the Company Directors Disqualification Act 1986 s.6",
+            "If the court finds her unfit, it must disqualify her for at least two years",
+            "The court may disqualify her for up to 25 years",
+            "She can be disqualified only if she acted dishonestly",
+            "Only Quayside's creditors may apply for her disqualification"
+          ],
+          answer: [0, 1],
+          wrong: { 2: "The longest period under s.6 is 15 years.", 3: "Unfitness can be shown by serious incompetence as well as dishonesty.", 4: "Applications under s.6 are made by the Secretary of State, not by creditors." },
+          why: "Within three years of the insolvency, the Secretary of State may apply under s.6. A court that finds unfitness must disqualify for two to 15 years.",
+          rev: []
+        },
+        {
+          id: "mtq-f1-02-3", type: "mc", marks: 2, diff: 3,
+          stem: "What approval does Bettina's purchase of the warehouse need?",
+          options: [
+            "Approval by an ordinary resolution of Ostrava's members",
+            "Only the board's approval, once Bettina declares her interest",
+            "Approval by a special resolution of Ostrava's members",
+            "No approval, as it is under 10% of Ostrava's net assets"
+          ],
+          answer: 0,
+          wrong: { 1: "Declaring the interest to the board is needed but is not enough for a substantial property transaction.", 2: "The Act requires a resolution of the members, which is an ordinary resolution unless the articles say more.", 3: "The asset is worth more than £100,000, so it is substantial whatever the 10% test shows." },
+          why: "£180,000 is more than £100,000, so the purchase is a substantial property transaction under the Companies Act 2006 s.190 and needs approval by a resolution of the members, an ordinary resolution.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };
