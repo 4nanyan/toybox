@@ -7,7 +7,7 @@
       icon: "people",
       points: [
         { h: "Two decision-makers", t: "The **board of directors** manages the business at **board meetings**. The **members** take the decisions the law or the articles keep for them at **general meetings**." },
-        { h: "The annual general meeting", t: "An **AGM** is a general meeting held once a year. A **public company** must hold one within **six months** of the end of its financial year." },
+        { h: "The annual general meeting", t: "An **AGM** is a general meeting held once a year. A **public company** must hold one within **six months** of the end of its financial year (**Companies Act 2006 s.336**)." },
         { h: "Private companies", t: "A **private company** need not hold an AGM unless its **articles** require one. It may take most decisions by **written resolution** instead of meeting." },
         { h: "Usual AGM business", t: "Laying the **annual accounts and reports**, appointing or re-appointing the **auditor**, electing **directors** who retire by rotation and declaring a **final dividend** the directors recommend." },
         { h: "Other general meetings", t: "Any general meeting other than the AGM may be called **whenever business needs it** during the year, such as a change to the articles. Older laws called these extraordinary general meetings." },
@@ -55,13 +55,14 @@
       tldr: "An ordinary resolution needs a simple majority, a special one 75%; a written resolution lets a private company decide without meeting.",
       icon: "scale",
       points: [
-        { h: "Ordinary resolution", t: "Passed by a **simple majority** (more than half) of the votes cast. It is the default for any decision that does not need more, such as **appointing** or **removing a director** or **removing the auditor**." },
-        { h: "Special resolution", t: "Needs at least **75% of the votes cast**. The notice must set out the resolution's **full text** and say it is proposed as a special resolution." },
+        { h: "Ordinary resolution", t: "Passed by a **simple majority** (more than half) of the votes cast (**s.282**). It is the default for any decision that does not need more, such as **appointing** or **removing a director** or **removing the auditor**." },
+        { h: "Special resolution", t: "Needs at least **75% of the votes cast** (**s.283**). The notice must set out the resolution's **full text** and say it is proposed as a special resolution." },
         { h: "Uses of a special resolution", t: "**Altering the articles**, **changing the name** (unless the articles allow another method), **reducing share capital**, **re-registering** as a public or private company and starting a **voluntary winding up**." },
         { h: "Votes cast", t: "Majorities at a meeting count only the votes **actually cast**: members who abstain or stay away are left out of the sum." },
-        { h: "Written resolution", t: "Only a **private company** may pass one. It is sent to every eligible member and passes once members holding the required share of the **total voting rights** agree; unanimity is not needed." },
+        { h: "Written resolution", t: "Only a **private company** may pass one. It passes once members holding **more than half** (ordinary) or **75%** (special) of the **total voting rights** of eligible members agree: votes entitled to be cast, not votes cast." },
         { h: "Not by written resolution", t: "Removing a **director** or an **auditor** before the end of their term must be done at a **meeting**, so that the person can be heard." },
-        { h: "Special notice", t: "A resolution to remove a director or auditor is an ordinary resolution, but the proposer must give the company **28 days' special notice** of it." }
+        { h: "Special notice", t: "A resolution to remove a director or auditor is an ordinary resolution, but the proposer must give the company **28 days' special notice** of it." },
+        { h: "Becoming unlimited", t: "A private limited company re-registers as **unlimited** only with the assent of **every member** (100%, s.102), not by special resolution. Going from **unlimited to limited** needs a **special resolution** (s.105)." }
       ],
       visual: {
         kind: "compare", title: "Resolutions compared",
@@ -107,12 +108,12 @@
       icon: "flag",
       points: [
         { h: "The board calls", t: "General meetings are normally called by the **directors**, acting as a board." },
-        { h: "Members can require one", t: "Members with a minimum share of the paid-up voting capital (**5%**, or **10%** under some laws) can require a general meeting. The directors must call it within **21 days**, for a date within **28 days** of the notice." },
+        { h: "Members can require one", t: "Members holding at least **5%** of the paid-up voting capital can require a general meeting (**Companies Act 2006 s.303**). The directors must call it within **21 days**, for a date within **28 days** of the notice (s.304)." },
         { h: "If the directors fail", t: "The members who made the request may **call the meeting themselves**. The company must repay their **reasonable expenses** and may recover them from the directors at fault." },
         { h: "The court", t: "If it is **impracticable** to call or hold a meeting in the normal way, the court may order one and set how it is run, even with a **quorum of one** (**Re El Sombrero Ltd**, 1958)." },
         { h: "Others", t: "A public company's directors must call a meeting if its **net assets fall to half or less** of its called-up share capital. A resigning **auditor** may require a meeting to explain the reasons." },
-        { h: "Length of notice", t: "At least **14 clear days** for a general meeting; **21 clear days** for a public company's AGM. The notice gives the date, time and place, the general nature of the business and the right to appoint a proxy." },
-        { h: "Short notice", t: "A general meeting may be held at shorter notice if members holding **90%** of the voting shares agree (**95%** in a public company). A public company's AGM needs **all** members entitled to vote." }
+        { h: "Length of notice", t: "At least **14 clear days** for a general meeting; **21 clear days** for a public company's AGM (**s.307**). The notice gives the date, time and place, the general nature of the business and the right to appoint a proxy." },
+        { h: "Short notice", t: "A general meeting may be held at shorter notice if members holding **90%** of the voting shares agree (**95%** in a public company). A public company's AGM needs **all** members entitled to vote (s.337)." }
       ],
       visual: {
         kind: "flow", title: "When members want a meeting",
@@ -132,7 +133,7 @@
       example: {
         scenario: "Members holding 12% of the paid-up voting capital of Ferncastle Ltd ask the directors to call a meeting to remove the chair. Five weeks later, nothing has happened.",
         steps: [
-          "12% is above the minimum the law sets (5% or, under some laws, 10%), so the request is valid.",
+          "12% is above the 5% the Companies Act 2006 s.303 sets, so the request is valid.",
           "The directors had 21 days to call the meeting, and that time has passed.",
           "The members who asked may now call the meeting themselves.",
           "Ferncastle must repay their reasonable costs and may claim them back from the directors at fault.",
@@ -217,12 +218,16 @@
     },
     {
       id: "f3a-02", o: "f3a", type: "mc", marks: 1, diff: 1,
-      stem: "A private company must hold an AGM every year, even if its articles say nothing about one.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "When must a private company hold an annual general meeting?",
+      options: [
+        "Every year, within six months of its year end",
+        "Only if its articles require one",
+        "Only if it has more than 50 members"
+      ],
       answer: 1,
-      wrong: { 0: "Only public companies must hold an AGM; a private company holds one only if its articles require it." },
-      why: "A private company has no legal duty to hold an AGM. It may still choose to, or be bound to by its articles, and it can take most decisions by written resolution.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "The six-month rule applies to public companies only.", 2: "The number of members does not decide it." },
+      why: "A private company has no legal duty to hold an AGM. It must hold one only if its articles require it, and it can take most decisions by written resolution.",
+      rev: []
     },
     {
       id: "f3a-03", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -234,17 +239,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f3a-04", o: "f3a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are usually dealt with at a public company's AGM?",
+      id: "f3a-04", o: "f3a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is usually dealt with at a public company's AGM?",
       options: [
-        "Laying the annual accounts and reports before the members",
+        "Appointing or re-appointing the auditor",
         "Approving each week's spending by the managers",
-        "Appointing or re-appointing the auditor"
+        "Setting the pay of junior staff"
       ],
-      answer: [0, 2],
-      wrong: { 1: "Day-to-day spending is management, which belongs to the board, not the members." },
-      why: "The AGM is where the members receive the accounts and reports and appoint the auditor. Running the business from week to week is left to the directors.",
-      rev: ['solve', 'fact']
+      answer: 0,
+      wrong: { 1: "Day-to-day spending is management, which belongs to the board.", 2: "Staff pay is a management matter for the board and its executives." },
+      why: "The AGM is where the members receive the accounts and reports and appoint the auditor. Running the business is left to the directors.",
+      rev: []
     },
     {
       id: "f3a-05", o: "f3a", type: "match", marks: 1, diff: 1,
@@ -393,21 +398,21 @@
     },
     {
       id: "f3b-03", o: "f3b", type: "mc", marks: 1, diff: 1,
-      stem: "A public company may pass a written resolution instead of holding a meeting.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The written resolution procedure is open to private companies only." },
+      stem: "Which companies may pass a members' written resolution instead of holding a meeting?",
+      options: ["Private companies only", "Public companies only", "Any company"],
+      answer: 0,
+      wrong: { 1: "Public companies must hold meetings; the written procedure is not open to them.", 2: "The written resolution procedure is limited to private companies." },
       why: "Only a private company may pass members' resolutions in writing. A public company must hold a meeting.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "f3b-04", o: "f3b", type: "mr", marks: 1, diff: 1,
-      stem: "The articles set no other method for any of these. Which TWO of the following decisions need a special resolution?",
+      id: "f3b-04", o: "f3b", type: "mc", marks: 1, diff: 1,
+      stem: "The articles set no other method for any of these. Which of the following decisions does NOT need a special resolution?",
       options: ["Changing the company's name", "Appointing a director", "Altering the articles"],
-      answer: [0, 2],
-      wrong: { 1: "A director is appointed by ordinary resolution." },
-      why: "Changing the name and altering the articles are major changes to the company's constitution, so the law requires a 75% majority.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Changing the name needs a special resolution unless the articles set another method.", 2: "Altering the articles needs a special resolution." },
+      why: "A director is appointed by ordinary resolution. Changing the name and altering the articles are changes to the constitution, so the law requires 75% of the votes cast.",
+      rev: []
     },
     {
       id: "f3b-05", o: "f3b", type: "match", marks: 1, diff: 2,
@@ -566,12 +571,16 @@
     },
     {
       id: "f3c-03", o: "f3c", type: "mc", marks: 1, diff: 1,
-      stem: "If the directors ignore a valid members' request for a general meeting, the members who made it may call the meeting themselves.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "The directors ignore a valid members' request for a general meeting.\nWhat may the members who made the request do?",
+      options: [
+        "Call it themselves, at the company's cost",
+        "Nothing, as only the board can call meetings",
+        "Call it themselves, at their own cost"
+      ],
       answer: 0,
-      wrong: { 1: "The law gives the requesting members this power, and the company repays their reasonable costs." },
+      wrong: { 1: "The law lets the requesting members call the meeting when the directors fail to.", 2: "The company must repay the members' reasonable expenses." },
       why: "Where directors fail to call a requested meeting in time, the members who asked may call it, and the company must repay their reasonable expenses.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f3c-04", o: "f3c", type: "mc", marks: 1, diff: 1,
@@ -583,17 +592,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f3c-05", o: "f3c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following must a notice of a general meeting state?",
+      id: "f3c-05", o: "f3c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following does a notice of a general meeting NOT need to state?",
       options: [
         "The date, time and place of the meeting",
         "The names of members who will vote in favour",
         "The general nature of the business"
       ],
-      answer: [0, 2],
-      wrong: { 1: "How members will vote is not known in advance and is not part of the notice." },
-      why: "Members need to know when and where the meeting is and what it will deal with, so they can decide whether to attend or send a proxy.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "The notice must give the date, time and place.", 2: "The notice must give the general nature of the business." },
+      why: "How members will vote is not known in advance. Members need to know when and where the meeting is and what it will deal with, so they can decide whether to attend or send a proxy.",
+      rev: []
     },
     {
       id: "f3c-06", o: "f3c", type: "match", marks: 1, diff: 2,
@@ -700,12 +709,12 @@
     },
     {
       id: "f3c-14", o: "f3c", type: "mc", marks: 1, diff: 2,
-      stem: "An auditor who resigns may require the directors to call a general meeting to hear the auditor's reasons for leaving.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Who may require the directors to call a general meeting to hear the reasons for leaving office?",
+      options: ["A resigning auditor", "A dismissed employee", "A former company secretary"],
       answer: 0,
-      wrong: { 1: "The law gives a resigning auditor this right, so that members learn of any concerns behind the resignation." },
+      wrong: { 1: "An employee has no right to make the directors call a general meeting.", 2: "A company secretary has no such right." },
       why: "A resigning auditor who has matters to bring to the members' attention may require the directors to call a general meeting to consider them.",
-      rev: ['solve', 'fact']
+      rev: []
     },
 
     // F3(d): running a meeting
@@ -720,12 +729,12 @@
     },
     {
       id: "f3d-02", o: "f3d", type: "mc", marks: 1, diff: 1,
-      stem: "A proxy appointed to vote at a general meeting must be a member of the company.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Whom may a member appoint as proxy to vote at a general meeting?",
+      options: ["Only another member", "Any person", "Only a director"],
       answer: 1,
-      wrong: { 0: "A proxy need not be a member; any person may be appointed." },
-      why: "A member may appoint anyone as proxy to attend, speak and vote on the member's behalf.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "A proxy need not be a member.", 2: "The choice is not limited to directors." },
+      why: "Under the Companies Act 2006 s.324, a member may appoint any person as proxy to attend, speak and vote on the member's behalf.",
+      rev: []
     },
     {
       id: "f3d-03", o: "f3d", type: "mc", marks: 1, diff: 1,
@@ -746,17 +755,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f3d-05", o: "f3d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are part of the chair's role at a general meeting?",
+      id: "f3d-05", o: "f3d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is part of the chair's role at a general meeting?",
       options: [
-        "Keeping order and seeing that the business is dealt with",
         "Declaring the result of each vote",
-        "Deciding alone which resolutions pass"
+        "Deciding alone which resolutions pass",
+        "Choosing which members may vote"
       ],
-      answer: [0, 1],
-      wrong: { 2: "Resolutions pass or fail on the members' votes, not on the chair's own decision." },
+      answer: 0,
+      wrong: { 1: "Resolutions pass or fail on the members' votes, not on the chair's own decision.", 2: "The right to vote comes from the shares and the articles, not from the chair." },
       why: "The chair runs the meeting, puts resolutions to the vote and declares the results; the members decide.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f3d-06", o: "f3d", type: "match", marks: 1, diff: 1,
@@ -874,6 +883,70 @@
       answer: [0, 1, 2, 3],
       why: "A proxy acts for a member; the quorum is the minimum attendance; a poll counts votes by shares; minutes record the proceedings.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f3b-16", o: "f3b", type: "mc", marks: 1, diff: 2,
+      stem: "A private limited company may re-register as unlimited only if ________ of its members assent.\nWhich word(s) correctly complete this sentence?",
+      options: ["75%", "90%", "all"],
+      answer: 2,
+      wrong: { 0: "75% is a special resolution, which is enough for most changes but not for giving up limited liability.", 1: "90% is the figure for short notice of a private company's meeting." },
+      why: "Under the Companies Act 2006 s.102, every member must assent, because each member gives up limited liability.",
+      rev: []
+    },
+    {
+      id: "f3b-17", o: "f3b", type: "mc", marks: 2, diff: 2,
+      stem: "Thornwick Ltd has 1,000 voting shares, one vote each. On a poll at a general meeting, a special resolution to alter the articles gets 460 votes for and 140 against. The other 400 shares are not voted.\nWhat is the result?",
+      options: [
+        "It passes, as at least 75% of the votes cast are for it",
+        "It fails, as fewer than 75% of all the votes are for it",
+        "It fails, as a special resolution needs every member's consent",
+        "It passes only if it is later confirmed in writing"
+      ],
+      answer: 0,
+      wrong: { 1: "At a meeting only the votes cast count; 460 of 1,000 is the wrong measure.", 2: "A special resolution needs 75%, not unanimity.", 3: "A resolution passed at a meeting needs no written confirmation." },
+      why: "Votes cast are 460 + 140 = 600; 460 / 600 = 76.7%, which is at least 75%, so it passes (s.283). Shares not voted are left out.",
+      rev: []
+    },
+    {
+      id: "f3b-18", o: "f3b", type: "mc", marks: 2, diff: 3,
+      stem: "The members of Helmsdale Ltd, a private company, hold 1,000 votes in all. A written special resolution to change its name is agreed by members holding 720 votes; no one else replies before it lapses.\nWhat is the result?",
+      options: [
+        "It passes, as everyone who replied agreed",
+        "It fails, as it needs 75% of the total voting rights",
+        "It passes, as 720 votes is more than half",
+        "It fails, as a name can be changed only at a meeting"
+      ],
+      answer: 1,
+      wrong: { 0: "A written resolution counts all eligible votes, not only those who reply.", 2: "More than half is enough for an ordinary resolution, not a special one.", 3: "A change of name can be made by written special resolution." },
+      why: "A written special resolution needs 75% of the total voting rights of eligible members: 750 of 1,000. 720 / 1,000 = 72%, so it fails.",
+      rev: []
+    },
+    {
+      id: "f3c-15", o: "f3c", type: "mc", marks: 1, diff: 2,
+      stem: "Members can require the directors to call a general meeting if they hold at least ________ of the paid-up voting capital.\nWhich figure correctly completes this sentence?",
+      options: ["5%", "10%", "25%"],
+      answer: 0,
+      wrong: { 1: "10% was the figure under older UK law; the Companies Act 2006 s.303 now sets 5%.", 2: "25% is far above the figure the law sets." },
+      why: "Under the Companies Act 2006 s.303, members holding at least 5% of the paid-up voting capital can require a general meeting.",
+      rev: []
+    },
+    {
+      id: "f3c-16", o: "f3c", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about notice of general meetings under the Companies Act 2006:\n1. A general meeting of a private company needs at least 14 clear days' notice.\n2. A public company's AGM needs at least 21 clear days' notice.\n3. A public company's AGM may be held at short notice if members holding 95% of the voting shares agree.\nWhich statements are correct?",
+      options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      answer: 0,
+      wrong: { 1: "Statement 3 is wrong: short notice of a public company's AGM needs all members entitled to vote; and statement 2 is correct.", 2: "Statement 3 is wrong, and statement 1 is correct.", 3: "Statement 3 is wrong, so not all three are correct." },
+      why: "Notice is 14 clear days, or 21 for a public company's AGM (s.307). Short notice of a public company's AGM needs every member entitled to vote (s.337); 95% applies to its other general meetings.",
+      rev: []
+    },
+    {
+      id: "f3c-17", o: "f3c", type: "mc", marks: 1, diff: 2,
+      stem: "When members with enough of the voting capital require a general meeting, the directors must call it within ________ of the request.\nWhich words correctly complete this sentence?",
+      options: ["14 days", "21 days", "28 days"],
+      answer: 1,
+      wrong: { 0: "14 days is the usual notice for a general meeting, not the time to call it.", 2: "28 days is the latest date for holding the meeting after the notice, not the time to call it." },
+      why: "Under the Companies Act 2006 s.304, directors must call the meeting within 21 days, for a date not more than 28 days after the notice.",
+      rev: []
     }
   ],
   mtq: [

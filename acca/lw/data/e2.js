@@ -1471,13 +1471,13 @@
           stem: "Would each of the following events crystallise Vantage's floating charge?",
           rows: [
             "Ulverby goes into liquidation",
-            "Vantage appoints a receiver under the debenture",
+            "Ulverby stops trading and closes its business",
             "Ulverby sells some stock in the ordinary course of business",
             "Ulverby's profits fall for one year"
           ],
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
-          why: "A floating charge crystallises on liquidation, on the appointment of a receiver and when the company stops trading. Until then the company may deal with the assets in the ordinary course of business, and a fall in profits alone changes nothing.",
+          why: "A floating charge crystallises when the company goes into liquidation, when it stops carrying on business, and when the lender intervenes under the debenture to take control of the assets. Until then the company may deal with the assets in the ordinary course of business, and a fall in profits alone changes nothing.",
           rev: []
         }
       ],
