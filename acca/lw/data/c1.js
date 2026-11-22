@@ -113,10 +113,10 @@
     },
     c1c: {
       cap: "Credit transfer rules",
-      tldr: "The Model Law, a model for States to adopt, sets the sender's duty to pay, each bank's duty to pass the order on in time, and a money-back rule if a transfer fails.",
+      tldr: "A model for States to adopt: the sender pays, each bank passes the order on in time, and a failed transfer is refunded.",
       icon: "law",
       points: [
-        { h: "Scope", t: "UNCITRAL's **Model Law on International Credit Transfers** (1992) covers **credit transfers** where a sending bank and its receiving bank are in **different States**. It is a **model law**, not a treaty: it has force only where a State adopts it into its own law. The Model Law provides that most of its rules can be **varied by agreement**." },
+        { h: "Scope", t: "UNCITRAL's **Model Law on International Credit Transfers** (1992) covers **credit transfers** between sending and receiving banks in **different States**. As a **model law** it applies only where a State adopts it; most rules can be **varied by agreement**." },
         { h: "Who is bound", t: "A sender is bound by a payment order it issued, or one issued by a person with authority to bind it. Where an agreed, **commercially reasonable authentication** procedure was followed by the bank, the purported sender is generally bound." },
         { h: "Sender pays", t: "The sender must **pay the receiving bank** for an order once that bank **accepts** it, but payment is not due until the **execution date** begins." },
         { h: "Receiving bank's duty", t: "A receiving bank (other than the beneficiary's bank) that accepts an order must issue its **own order**, consistent with the one received, to the beneficiary's bank or a suitable intermediary, normally on the **day it receives** it." },
@@ -169,13 +169,13 @@
     },
     c1d: {
       cap: "Bills and notes",
-      tldr: "A bill orders the drawee to pay; a note is the maker's own promise to pay. Under the UN Convention's rules both pass by endorsement and delivery.",
+      tldr: "A bill orders the drawee to pay; a note is the maker's promise. Under the UN Convention's rules both pass by endorsement and delivery.",
       icon: "coins",
       points: [
-        { h: "The Convention", t: "The **UN Convention on International Bills of Exchange and International Promissory Notes** (1988, prepared by UNCITRAL) gives one set of rules for such instruments. It has **not entered into force**, as too few States have joined it, so it is not law in force anywhere; this course teaches its rules as the uniform model. Under those rules it applies only to instruments that **say so** in their heading and text: '(UNCITRAL Convention)'." },
+        { h: "The Convention", t: "The **UN Convention on International Bills of Exchange and International Promissory Notes** (1988) sets uniform rules but has **not entered into force**. Its rules cover only instruments that **say so** in heading and text: '(UNCITRAL Convention)'." },
         { h: "Bill of exchange", t: "A written **unconditional order** by the **drawer** to the **drawee** to pay a **definite sum** of money to the **payee** or to its order, on demand or at a definite time. It is dated and signed by the drawer." },
         { h: "Promissory note", t: "A written **unconditional promise** by the **maker** to pay a definite sum to the payee or to its order, on demand or at a definite time, dated and signed by the maker. It starts with **two parties**, not three." },
-        { h: "International", t: "The instrument must show at least **two** of the places the Convention lists, such as where it was drawn or made and the place of payment, and show that two of them are in **different States**. The place where it was drawn or made, or the place of payment, must also be in a **Contracting State**." },
+        { h: "International", t: "It must show at least **two** of the places the Convention lists, such as where drawn or made and where payable, two of them in **different States**, and the place drawn or of payment in a **Contracting State**." },
         { h: "Transfer", t: "An instrument passes by **endorsement and delivery** to the endorsee, or by **delivery alone** if the last endorsement is **in blank**." },
         { h: "Kinds of endorsement", t: "A **special** endorsement names the endorsee; an endorsement **in blank** is the endorser's signature alone (or with words making it payable to bearer). An endorsement is written on the instrument, or a slip fixed to it, and signed." },
         { h: "Barring transfer", t: "If the drawer or maker writes words such as '**not negotiable**', '**not transferable**' or '**pay X only**', the instrument may be transferred only for collection." },
@@ -227,7 +227,7 @@
     },
     c1e: {
       cap: "Holders and liability",
-      tldr: "Under the Convention's rules, a protected holder takes free of most defences; the maker and acceptor must pay, and the drawer and endorsers pay if it is dishonoured.",
+      tldr: "Under the Convention's rules a protected holder takes free of most defences; maker and acceptor pay, drawer and endorsers on dishonour.",
       icon: "shield",
       points: [
         { h: "Holder", t: "The **payee** in possession of the instrument, or a person in possession to whom it was **endorsed**, or who holds it with the last endorsement **in blank**. A holder may enforce it against the parties liable on it." },
