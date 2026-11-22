@@ -12,7 +12,7 @@
         { h: "Limited partnership", t: "A **limited partnership** has at least one **general partner** with unlimited liability and one or more **limited partners**, whose liability is limited to the **capital they agreed to contribute**. It must be **registered** to exist as such." },
         { h: "The limited partner's bargain", t: "A limited partner must **not take part in managing** the business and has **no power to bind the firm**. One who does take part in management becomes liable for the firm's debts **like a general partner** while doing so." },
         { h: "Capital stays in", t: "A limited partner may **not withdraw** the capital contributed while still a partner. If capital is taken back, the limited partner stays liable up to the amount withdrawn." },
-        { h: "Other differences", t: "As a rule, the **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may be passed on with the general partners' consent." }
+        { h: "Other differences", t: "Usually the **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may pass to another with the general partners' consent." }
       ],
       visual: {
         kind: "compare", title: "Ordinary and limited partnerships",

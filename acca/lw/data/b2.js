@@ -57,17 +57,17 @@
     },
     b2b: {
       cap: "Conforming goods",
-      tldr: "Goods must match the contract and be fit and properly packed; the buyer must examine them, give notice in time, and get them free of third-party claims.",
+      tldr: "Goods must match the contract and be fit and well packed; the buyer must examine, give notice in time, and get goods free of claims.",
       icon: "search",
       points: [
         { h: "What the contract says", t: "Article 35: goods must be of the **quantity, quality and description** the contract requires and be **contained or packaged** as it requires." },
-        { h: "Default standards", t: "Unless agreed otherwise, goods must be **fit for their ordinary purpose**, fit for any **particular purpose made known** to the seller (unless the buyer did not, or could not reasonably, rely on the seller), match any **sample or model**, and be **packaged** usually or adequately." },
+        { h: "Default standards", t: "Unless agreed otherwise, goods must be **fit for their ordinary purpose**, fit for a **particular purpose made known** and relied on, match any **sample or model**, and be **packaged** in the usual or an adequate way." },
         { h: "Buyer's knowledge", t: "The seller is not liable under the default standards for a defect the buyer **knew of, or could not have been unaware of**, when the contract was made." },
         { h: "When conformity counts", t: "The seller is liable for a defect existing **when risk passes**, even if it appears later, and for later defects caused by its own breach, such as a broken **guarantee**." },
         { h: "Examine promptly", t: "The buyer must examine the goods within **as short a period as is practicable**. Where goods are carried, examination may wait until they **arrive**." },
-        { h: "Give notice", t: "The buyer loses the right to rely on a defect unless it gives notice **saying what is wrong** within a **reasonable time** of discovering it (or when it ought to have), and at the latest within **two years** of being handed the goods, unless a contract guarantee is longer." },
+        { h: "Give notice", t: "The buyer loses its rights unless it gives notice **saying what is wrong** within a **reasonable time** of finding the defect (or when it ought to have), and at the latest **two years** after handover, unless a guarantee runs longer." },
         { h: "Seller who knew", t: "The seller **cannot rely** on late examination or notice if the defect relates to facts it **knew or could not have been unaware of** and did not disclose." },
-        { h: "Free of claims", t: "Goods must be **free from any right or claim of a third party**, unless the buyer agreed to take them subject to it. For **intellectual property** claims the seller is liable only for those it knew or could not have been unaware of." }
+        { h: "Free of claims", t: "Goods must be **free from any right or claim of a third party**, unless the buyer agreed otherwise. For **intellectual property** claims, the seller is liable only for those it knew or could not have been unaware of." }
       ],
       visual: {
         kind: "compare", title: "Conformity: what the seller must supply",
@@ -123,7 +123,7 @@
         { h: "Extra time", t: "The buyer may fix an **additional period of reasonable length**. During it the buyer may not use any remedy for the breach, unless the seller says it will not perform; damages for delay stay." },
         { h: "Seller's cure", t: "Even after the delivery date, the seller may **remedy** its failure at its own cost if this causes no unreasonable delay, inconvenience or uncertainty about reimbursement. The buyer keeps damages." },
         { h: "Avoidance", t: "The buyer may **declare the contract avoided** for a **fundamental breach**, or for non-delivery where the seller fails to deliver within the additional period or says it will not. Notice to the seller is needed." },
-        { h: "Price reduction", t: "For non-conforming goods the buyer may cut the price **in proportion**: value of the goods delivered against the value conforming goods would have had, both **at the time of delivery**. Not if the seller cures or the buyer refuses its cure." },
+        { h: "Price reduction", t: "For non-conforming goods the buyer may cut the price **in proportion**: value of the goods delivered against the value of conforming goods, both **at delivery**. Not if the seller cures or the buyer refuses the cure." },
         { h: "Part, early, excess", t: "Remedies apply to a **missing or faulty part**; the whole is avoided only if that is a fundamental breach of the whole. Early delivery may be refused; **excess** may be refused or kept at the contract rate." }
       ],
       visual: {
@@ -279,17 +279,17 @@
     },
     b2f: {
       cap: "Fundamental breach",
-      tldr: "A breach is fundamental if it substantially deprives the other party of what it expected and was foreseeable; future and instalment breaches have rules too.",
+      tldr: "A breach is fundamental if it foreseeably and substantially deprives a party of what it expected; early and instalment breaches differ.",
       icon: "warning",
       points: [
         { h: "The test", t: "Article 25: a breach is **fundamental** if it causes the other party such **detriment** as **substantially to deprive it of what it was entitled to expect** under the contract." },
         { h: "Foreseeability", t: "It is not fundamental if the party in breach **did not foresee** that result and a **reasonable person of the same kind in the same circumstances** would not have foreseen it either." },
         { h: "Why it matters", t: "A fundamental breach is the main ground for **avoidance** and for demanding **substitute goods**. Lesser breaches give damages, repair, price reduction or extra time instead." },
-        { h: "Suspending performance", t: "If, after the contract is made, it becomes **apparent** that the other party will not perform a **substantial part** of its duties, because of a serious deficiency in its **ability to perform or creditworthiness**, or its conduct, a party may **suspend** its own performance." },
+        { h: "Suspending performance", t: "If, after contracting, it becomes **apparent** the other party will not perform a **substantial part** of its duties, due to a serious lack of **ability or creditworthiness** or to its conduct, a party may **suspend** its own performance." },
         { h: "Notice and assurance", t: "A party that suspends must **immediately notify** the other, and must carry on if the other gives **adequate assurance** of performance. A seller that has shipped may stop the goods being handed to the buyer." },
-        { h: "Anticipatory breach", t: "If before the date for performance it is **clear** that a party **will commit a fundamental breach**, the other may **declare the contract avoided**. If time allows, it must give **reasonable notice** so the other can offer assurance, unless that party has said it will not perform." },
+        { h: "Anticipatory breach", t: "If before the due date it is **clear** a party **will commit a fundamental breach**, the other may **avoid**. If time allows, it must first give **reasonable notice** inviting assurance, unless the party has declared it will not perform." },
         { h: "Instalments: one delivery", t: "Article 73: a fundamental breach as to **one instalment** lets the other party avoid the contract **for that instalment**." },
-        { h: "Instalments: the rest", t: "If it gives **good grounds** to expect fundamental breach of **future instalments**, the other may avoid for the future, within a reasonable time. A buyer may also avoid **past or future** deliveries that, being **interdependent**, cannot be used for the intended purpose." }
+        { h: "Instalments: the rest", t: "If it gives **good grounds** to expect fundamental breaches of **future instalments**, the other may avoid for the future within a reasonable time. A buyer may also avoid **interdependent** past or future deliveries that cannot serve the intended purpose." }
       ],
       visual: {
         kind: "flow", title: "Is the breach fundamental? (Article 25)",
@@ -334,13 +334,13 @@
     },
     b2g: {
       cap: "Damages and exemption",
-      tldr: "Damages equal the foreseeable loss, profit included, less what mitigation would have saved; sums late carry interest; an unforeseeable impediment exempts.",
+      tldr: "Damages are the foreseeable loss, profit included, less what mitigation would save; late sums carry interest; impediments can exempt.",
       icon: "money",
       points: [
         { h: "The basic measure", t: "Article 74: damages are a sum **equal to the loss, including loss of profit**, suffered because of the breach." },
-        { h: "Foreseeability cap", t: "Damages may **not exceed** the loss the party in breach **foresaw or ought to have foreseen**, when the contract was made, as a possible result of the breach, in the light of what it then knew or ought to have known." },
+        { h: "Foreseeability cap", t: "Damages may **not exceed** the loss the party in breach **foresaw or ought to have foreseen**, at the time of contracting, as a possible result of the breach, given what it then knew or ought to have known." },
         { h: "Substitute deal", t: "Article 75: if the contract is avoided and the buyer **buys replacements**, or the seller **resells**, reasonably and within a reasonable time, the difference between the **contract price** and the **substitute price** is recoverable, plus any further loss." },
-        { h: "Current price", t: "Article 76: if there is no substitute deal and the goods have a **current price**, the difference between the contract price and the **current price at the time of avoidance** is recoverable (at taking over, if the goods were taken over first)." },
+        { h: "Current price", t: "Article 76: with no substitute deal and a **current price**, the measure is the contract price minus the **current price at avoidance** (or at taking over, if the goods were taken over first), plus further loss." },
         { h: "Mitigation", t: "Article 77: the party relying on a breach must take **reasonable measures** to reduce the loss. If it does not, the damages are **reduced** by the amount it should have saved." },
         { h: "Interest", t: "Article 78: if a party fails to pay the **price or any other sum** in arrears, the other is entitled to **interest** on it, on top of any damages. The Convention does not state the rate." },
         { h: "Exemption", t: "Article 79: a party is **not liable** for a failure due to an **impediment beyond its control** that it could not reasonably have taken into account when contracting, avoided or overcome." },
@@ -396,12 +396,12 @@
       points: [
         { h: "Released from duties", t: "Article 81: avoidance **releases both parties** from their obligations, **except** for any damages due. Terms on **settling disputes** (such as an arbitration clause) and on rights after avoidance survive." },
         { h: "Restitution", t: "A party that has performed may claim back **what it supplied or paid**. If both must give something back, they do so **at the same time**." },
-        { h: "Buyer must return goods", t: "Article 82: the buyer loses the right to avoid or demand substitute goods if it **cannot return the goods substantially as received**, unless that is not its fault, results from proper **examination**, or the goods were sold, used or changed in the **normal course** before the defect was or should have been found." },
+        { h: "Buyer must return goods", t: "Article 82: the buyer loses avoidance and substitute goods if it **cannot return the goods substantially as received**, unless this is not its fault, follows proper **examination**, or came from normal **sale, use or change** before the defect was discoverable." },
         { h: "Other remedies stay", t: "A buyer that loses the right to avoid in this way **keeps all its other remedies**, such as damages and price reduction." },
         { h: "Interest and benefits", t: "Article 84: a seller refunding the price must add **interest from the date it was paid**. A buyer returning goods must account for **all benefits** it gained from them." },
         { h: "Seller holding goods", t: "Article 85: if the buyer is late taking delivery, or fails to pay where payment and delivery go together, the seller holding the goods must take **reasonable steps to preserve** them, and may keep them until its **expenses are repaid**." },
-        { h: "Buyer holding goods", t: "Article 86: a buyer that has received goods and means to reject them must **preserve** them too. Goods sent and made available at the destination must be taken into its care for the seller, if possible without paying the price or unreasonable cost, and the seller has no one there." },
-        { h: "Store or sell", t: "The holder may **store** the goods in a third party's warehouse at the other's cost (if reasonable), and may **sell** them after unreasonable delay by the other, giving reasonable notice. **Perishable** goods must be sold where reasonable. Expenses come out of the proceeds; the rest is paid over." }
+        { h: "Buyer holding goods", t: "Article 86: a buyer rejecting goods it has received must **preserve** them, and must take charge of rejected goods awaiting it at the destination, if possible without paying or undue cost, where the seller has no one there." },
+        { h: "Store or sell", t: "The holder may **store** goods with a third party at the other's reasonable cost, and **sell** them after unreasonable delay, with notice. **Perishable** goods must, where reasonable, be sold. Expenses come off the proceeds; the rest is paid over." }
       ],
       visual: {
         kind: "flow", title: "What follows avoidance",
@@ -445,7 +445,7 @@
     },
     b2i: {
       cap: "Passing of risk",
-      tldr: "Risk passes to the buyer at handover to the first carrier, when the contract is made for goods in transit, or when the buyer takes over the goods.",
+      tldr: "Risk passes on handover to the first carrier, at contracting for goods in transit, or when the buyer takes over the goods.",
       icon: "flag",
       points: [
         { h: "Why risk matters", t: "Article 66: once risk has passed, loss of or damage to the goods **does not free the buyer** from paying the price, unless the loss is due to the **seller's act or omission**." },
@@ -454,7 +454,7 @@
         { h: "Identification", t: "Risk does not pass until the goods are **clearly identified** to the contract, by markings, shipping documents, notice to the buyer or otherwise." },
         { h: "Goods in transit", t: "Article 68: for goods sold while already at sea or on the road, risk passes **when the contract is made**; if the circumstances show it, from handover to the carrier that issued the transport documents." },
         { h: "Seller who knew", t: "If, when selling goods in transit, the seller **knew or ought to have known** they had been lost or damaged and **did not tell** the buyer, that loss stays with the seller." },
-        { h: "Other cases", t: "Article 69: risk passes when the **buyer takes over** the goods, or, if it is late doing so, when they are at its disposal and its failure to take delivery is a breach. Where the buyer collects elsewhere, when delivery is due and it knows the goods await it." },
+        { h: "Other cases", t: "Article 69: risk passes when the **buyer takes over** the goods or, if it is late and in breach, when they were at its disposal. Collecting elsewhere: when delivery is due and it knows they await it there." },
         { h: "Fundamental breach", t: "Article 70: if the seller has committed a **fundamental breach**, the rules on risk **do not take away the buyer's remedies** for that breach, such as avoidance." }
       ],
       visual: {
@@ -506,7 +506,7 @@
     {
       id: "b2a-01", o: "b2a", type: "mc", marks: 1, diff: 1,
       stem: "Under Article 30 of the CISG, the seller must deliver the goods, hand over any documents relating to them and ________.\nWhich words correctly complete this sentence?",
-      options: ["insure the goods for the buyer", "transfer the property in the goods", "pay for carriage to the buyer"],
+      options: ["insure the goods for the buyer", "transfer the property in the goods", "pay the cost of carrying the goods to the buyer"],
       answer: 1,
       wrong: { 0: "The seller must insure only if the contract requires it.", 2: "Who pays for carriage depends on the contract; it is not one of the Article 30 duties." },
       why: "Article 30 sets three core duties of the seller: deliver the goods, hand over the documents relating to them and transfer the property in them, as the contract and the Convention require.",
@@ -583,7 +583,7 @@
     {
       id: "b2a-09", o: "b2a", type: "mc", marks: 1, diff: 2,
       stem: "If the seller hands over documents early, it may cure any lack of conformity in them up to ________, as long as this causes the buyer no unreasonable inconvenience or expense.\nWhich words correctly complete this sentence?",
-      options: ["the time set for handing them over", "the time the goods arrive", "the end of the two-year limit"],
+      options: ["the time set for handing them over", "the time the goods arrive", "the end of the two-year notice limit for defects"],
       answer: 0,
       wrong: { 1: "The cure right runs to the time set for the documents, not the arrival of the goods.", 2: "The two-year limit concerns the buyer's notice of defects in goods, not curing documents." },
       why: "Article 34: a seller that has handed over documents before the time required may, until that time, cure any lack of conformity in them; the buyer keeps any right to damages.",
@@ -601,7 +601,7 @@
     {
       id: "b2a-11", o: "b2a", type: "mc", marks: 1, diff: 1,
       stem: "Where the contract involves no carriage and the goods are not at a place both parties knew of, the seller delivers at ________.\nWhich words correctly complete this sentence?",
-      options: ["the place of payment", "the buyer's place of business", "the seller's place of business"],
+      options: ["the place of payment", "the buyer's main place of business", "the seller's place of business"],
       answer: 2,
       wrong: { 0: "The place of payment is a separate question under Article 57.", 1: "The CISG never makes the buyer's premises the default place of delivery." },
       why: "Article 31(c): in other cases the seller delivers by placing the goods at the buyer's disposal at the place where the seller had its place of business when the contract was made.",
@@ -741,7 +741,7 @@
     {
       id: "b2b-09", o: "b2b", type: "mc", marks: 1, diff: 1,
       stem: "The seller must deliver goods that are free from any right or claim of a third party, unless the buyer ________.\nWhich words correctly complete this sentence?",
-      options: ["paid the price in advance", "failed to examine them", "agreed to take them subject to it"],
+      options: ["paid the whole price in advance of delivery", "failed to examine them", "agreed to take them subject to it"],
       answer: 2,
       wrong: { 0: "Paying early does not take away the buyer's right to goods free of claims.", 1: "Examination concerns conformity of the goods, not third-party claims." },
       why: "Article 41: the seller must deliver goods free from any right or claim of a third party, unless the buyer agreed to take the goods subject to that right or claim.",
@@ -1047,7 +1047,7 @@
     {
       id: "b2d-09", o: "b2d", type: "mc", marks: 1, diff: 2,
       stem: "The buyer's duty to pay includes taking the steps and meeting the ________ that the contract or laws and regulations require to enable payment to be made.\nWhich word correctly completes this sentence?",
-      options: ["formalities", "penalties", "guarantees"],
+      options: ["formalities", "penalties", "bank guarantees"],
       answer: 0,
       wrong: { 1: "Penalties are not a step towards making payment.", 2: "A guarantee may be agreed, but the rule speaks of the formalities needed for payment." },
       why: "Article 54: the buyer's obligation to pay includes taking the steps and complying with the formalities required under the contract or any laws and regulations to enable payment, such as applying for a letter of credit or a permit to transfer funds.",
@@ -1065,7 +1065,7 @@
     {
       id: "b2d-11", o: "b2d", type: "mc", marks: 1, diff: 2,
       stem: "Unless otherwise agreed, payment is due when the seller places either the goods or the ________ controlling their disposition at the buyer's disposal.\nWhich word correctly completes this sentence?",
-      options: ["carriers", "documents", "insurers"],
+      options: ["carriers", "documents", "insurance companies"],
       answer: 1,
       wrong: { 0: "Carriers move the goods; they are not placed at the buyer's disposal.", 2: "Insurers cover risks; they do not control the goods." },
       why: "Article 58(1): the buyer must pay when the seller places either the goods or documents controlling their disposition, such as a bill of lading, at the buyer's disposal.",
@@ -1118,7 +1118,7 @@
     {
       id: "b2e-01", o: "b2e", type: "mc", marks: 1, diff: 1,
       stem: "If the buyer fails to pay, the seller may require it to pay the price, unless the seller has resorted to a remedy that is ________ with that requirement.\nWhich word correctly completes this sentence?",
-      options: ["connected", "inconsistent", "combined"],
+      options: ["closely connected", "inconsistent", "combined"],
       answer: 1,
       wrong: { 0: "A connected remedy, such as damages, does not bar a demand for payment.", 2: "Remedies may be combined; only an inconsistent one bars performance." },
       why: "Article 62: the seller may require the buyer to pay the price, take delivery or perform its other obligations, unless the seller has resorted to a remedy inconsistent with that requirement, such as avoidance.",
@@ -1213,7 +1213,7 @@
     {
       id: "b2e-11", o: "b2e", type: "mc", marks: 1, diff: 2,
       stem: "A seller that makes a missing specification itself must tell the buyer the details and fix a ________ time within which the buyer may make a different one.\nWhich word correctly completes this sentence?",
-      options: ["reasonable", "two-year", "seven-day"],
+      options: ["reasonable", "two-year", "fixed seven-day"],
       answer: 0,
       wrong: { 1: "The CISG sets no two-year period for this.", 2: "The CISG sets no fixed number of days; the time must be reasonable." },
       why: "Article 65(2): the seller must inform the buyer of the details of its specification and fix a reasonable time for a different one; if the buyer does not respond, the seller's specification is binding.",
@@ -1266,7 +1266,7 @@
     {
       id: "b2f-01", o: "b2f", type: "mc", marks: 1, diff: 1,
       stem: "A breach is fundamental if it results in such detriment to the other party as ________ to deprive it of what it is entitled to expect under the contract.\nWhich word correctly completes this sentence?",
-      options: ["slightly", "completely", "substantially"],
+      options: ["slightly", "entirely and permanently", "substantially"],
       answer: 2,
       wrong: { 0: "A slight loss of what was expected is not enough.", 1: "The test does not require total deprivation, only substantial deprivation." },
       why: "Article 25: a breach is fundamental if it causes the other party such detriment as substantially to deprive it of what it is entitled to expect, unless the result was not foreseeable.",
@@ -1352,7 +1352,7 @@
     {
       id: "b2f-10", o: "b2f", type: "mc", marks: 2, diff: 3,
       stem: "Fairbanks Coffee must deliver beans to Novak Roasters in 12 monthly instalments. The fourth instalment is mouldy and unusable, a fundamental breach as to that instalment. The cause was a one-off leak that Fairbanks has repaired, and nothing suggests later instalments will be affected. Each instalment is used on its own. What may Novak do?",
-      options: ["Avoid for the fourth instalment only", "Avoid the whole contract", "Avoid for all future instalments", "Nothing, as it may not avoid at all"],
+      options: ["Avoid for the fourth instalment only", "Avoid the whole contract", "Avoid for all future instalments", "Nothing, as it has no right to avoid at all"],
       answer: 0,
       wrong: { 1: "The deliveries are not interdependent, and no further breaches are expected.", 2: "Avoiding for the future needs good grounds to expect fundamental breaches of later instalments.", 3: "A fundamental breach as to an instalment allows avoidance for that instalment." },
       why: "Article 73(1) lets Novak avoid for the fourth instalment. Nothing gives good grounds to expect future fundamental breaches (Article 73(2)) and the deliveries are used separately (Article 73(3)).",
@@ -1514,7 +1514,7 @@
     {
       id: "b2g-11", o: "b2g", type: "mc", marks: 1, diff: 2,
       stem: "If a party's failure is due to the failure of a third party it engaged to perform all or part of the contract, it is exempt only if ________ would be exempt under Article 79.\nWhich words correctly complete this sentence?",
-      options: ["it alone", "the third party alone", "both it and the third party"],
+      options: ["it alone", "only the third party it engaged", "both it and the third party"],
       answer: 2,
       wrong: { 0: "The third party's position must also meet the exemption test.", 1: "The party itself must also meet the test." },
       why: "Article 79(2): where the failure is due to a third party engaged to perform, the party is exempt only if it is exempt under Article 79(1) and the third party would be so exempt if the rule were applied to it.",
@@ -1779,7 +1779,7 @@
     {
       id: "b2i-07", o: "b2i", type: "mc", marks: 1, diff: 1,
       stem: "For goods sold while they are in transit, risk generally passes to the buyer from the time ________.\nWhich words correctly complete this sentence?",
-      options: ["the contract is concluded", "the goods are unloaded", "the buyer pays"],
+      options: ["the contract is concluded", "the goods are unloaded at the port", "the buyer pays"],
       answer: 0,
       wrong: { 1: "Unloading at the destination is not the point the CISG uses.", 2: "Risk does not depend on payment." },
       why: "Article 68: risk in goods sold in transit passes to the buyer from the time of the conclusion of the contract, or from handover to the carrier that issued the transport documents if the circumstances so indicate.",
@@ -1815,7 +1815,7 @@
     {
       id: "b2i-11", o: "b2i", type: "mc", marks: 1, diff: 1,
       stem: "Where no carriage is involved and the buyer collects the goods from the seller's place of business on time, risk passes when the buyer ________.\nWhich words correctly complete this sentence?",
-      options: ["signs the contract", "pays the price", "takes over the goods"],
+      options: ["signs the contract of sale", "pays the price", "takes over the goods"],
       answer: 2,
       wrong: { 0: "Signing the contract passes risk only for goods sold in transit.", 1: "Risk does not depend on payment." },
       why: "Article 69(1): in cases not covered by Articles 67 and 68, risk passes to the buyer when it takes over the goods, or, if it does not do so in due time, when it is in breach by failing to take delivery.",

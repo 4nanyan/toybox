@@ -352,7 +352,7 @@
     },
     {
       id: "d3a-09", o: "d3a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about business forms true or false?",
       rows: [
         "A sole trader's business ends with the owner",
         "Partners in an ordinary partnership have limited liability",

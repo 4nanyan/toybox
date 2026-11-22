@@ -288,7 +288,7 @@
       options: [
         "Members would otherwise pay too much tax",
         "Directors would otherwise lose control of the company",
-        "Creditors, who can claim only against the company, would lose their cushion",
+        "Creditors would lose the fund they rely on",
         "Auditors would otherwise be unable to value the shares"
       ],
       answer: 2,
@@ -459,7 +459,7 @@
       options: [
         "It is made by the company's auditor",
         "It is made by a majority of the directors",
-        "It is made by all the directors, who see no ground on which the company could not pay its debts",
+        "All the directors make it, confirming the company can pay its debts",
         "It is made by the members holding 75% of the shares"
       ],
       answer: 2,
@@ -471,8 +471,8 @@
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 2,
       stem: "When a company applies to the court to confirm a reduction of capital, what must the court normally be satisfied about?",
       options: [
-        "That every creditor entitled to object has consented, been paid or been secured",
-        "That the company has made a profit in each of the last three years",
+        "That each objecting creditor is paid, secured or consents",
+        "That the company has made a profit in each of its last three years",
         "That every member voted for the reduction",
         "That the auditor approves the reduction"
       ],
@@ -866,7 +866,7 @@
         "She is liable, because directors are always liable for unlawful dividends",
         "She is liable only for her own dividend",
         "She is liable only if she holds shares",
-        "She is likely to escape liability, having honestly and reasonably relied on the accounts"
+        "She has a defence of honest, reasonable reliance"
       ],
       answer: 3,
       wrong: { 0: "Directors' liability is not absolute; honest and reasonable reliance can be a defence.", 1: "Directors' liability is for the unlawful amount, not their own dividend; here she has a defence.", 2: "Her liability turns on her conduct as a director, not on holding shares." },

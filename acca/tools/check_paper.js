@@ -267,6 +267,16 @@ listed.filter(x => !have.includes(x)).forEach(x => warn('outcomes.js', `meta.con
   } else if ((BT.meta.content || []).length) warn('glossary.js', 'missing (run node acca/tools/build_glossary.js)');
 }
 
+// The key must not habitually be the longest option (a learner can guess by length): per part, at most 30% of the
+// questions with options (mc, and the mc tasks of multi-task questions) have the key as the one longest option
+partFiles.forEach(f => {
+  const id = f.replace('.js', ''), d = DATA_[id]; if (!d) return;
+  const mcs = (d.questions || []).concat(...(d.mtq || []).map(m => m.items || [])).filter(q => q.type === 'mc' && Array.isArray(q.options) && q.options.length > 2 && !q.off);
+  if (mcs.length < 10) return;
+  const long = mcs.filter(q => { const l = q.options.map(o => String(o).length), m = Math.max(...l); return l[q.answer] === m && l.filter(x => x === m).length === 1; }).length;
+  if (long / mcs.length > 0.3) warn(id, `the key is the longest option in ${Math.round(100 * long / mcs.length)}% of its mc questions (30% at most)`);
+});
+
 // Near-duplicate stems: word-trigram Jaccard above 0.8 (a stem written twice with a word changed)
 for (let i = 0; i < stems.length; i++) for (let j = i + 1; j < stems.length; j++) {
   const a = stems[i].w, b = stems[j].w; if (!a.size || !b.size) continue;

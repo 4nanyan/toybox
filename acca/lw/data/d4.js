@@ -505,7 +505,7 @@
       id: "d4a-09", o: "d4a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes when a promoter may lawfully keep a profit from a sale to the company?",
       options: [
-        "When the profit is fully disclosed to and approved by an independent board or the members",
+        "When an independent board or the members approve it after full disclosure",
         "When the profit is under a tenth of the sale price",
         "When the promoter has also become a director",
         "When the sale is completed before the company is registered"
@@ -585,7 +585,7 @@
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
       stem: "What is the main purpose of the rule that a promoter must disclose a personal interest in a deal with the new company?",
       options: [
-        "To let the company decide with full knowledge whether to accept the deal",
+        "To let the company decide with full knowledge",
         "To make sure the company pays a fair tax on the deal",
         "To stop the promoter from becoming a shareholder",
         "To let the registrar approve the deal before registration"
@@ -678,7 +678,7 @@
       options: [
         "Writing the company's intended name on the contract",
         "Signing as an agent for the future company",
-        "A term in the contract expressly excluding the promoter's personal liability",
+        "An express term excluding personal liability",
         "Telling the supplier orally that the company will pay"
       ],
       answer: 2,
@@ -835,7 +835,7 @@
       options: [
         "It shows the company has paid its share capital in full",
         "It allows a public company to borrow",
-        "It is conclusive evidence that the registration requirements were met",
+        "It is conclusive evidence of proper registration",
         "It can be cancelled if the articles are later found defective"
       ],
       answer: 2,
@@ -1005,7 +1005,7 @@
       stem: "Which of the following is the main purpose of a company's confirmation statement?",
       options: [
         "To show the company's profit for the year",
-        "To confirm that the information on the public register is up to date",
+        "To confirm the public register details are current",
         "To declare that the company can pay its debts",
         "To report the directors' pay to the members"
       ],
@@ -1346,7 +1346,7 @@
       id: "d4f-08", o: "d4f", type: "mc", marks: 2, diff: 2,
       stem: "Under the model articles, how are decisions of the directors normally taken?",
       options: [
-        "By the chair alone, after consulting the members",
+        "By the chair alone, after consulting the members informally",
         "By a majority at a meeting, or unanimously in writing",
         "By a special resolution of the board",
         "By a majority of the members at a general meeting"
@@ -1531,7 +1531,7 @@
       id: "d4g-09", o: "d4g", type: "mc", marks: 2, diff: 3,
       stem: "Mabel Dorn's service contract makes her managing director of Calloway Mills Ltd for five years. After two years, the members validly change the articles so that the board can remove any director, and she is removed. What can she claim?",
       options: [
-        "Damages from the company for breach of her service contract",
+        "Damages for breach of her service contract",
         "Reinstatement, because the change is invalid",
         "Nothing, because the change was valid",
         "A court order cancelling the special resolution"
@@ -1702,10 +1702,10 @@
       id: "d4h-09", o: "d4h", type: "mc", marks: 2, diff: 3,
       stem: "Halbrook Paints has traded for years. Amos Quint registers Halbrook Paint Supplies Ltd, which has never traded, and offers to sell the company to Halbrook Paints for a large sum. If Halbrook Paints objects to the company names adjudicator, what is the likely outcome?",
       options: [
-        "The objection fails, because the names are not identical",
-        "The objection fails, because the name was registered first",
-        "The objection succeeds, because the name was registered mainly to obtain money from the objector",
-        "The objection succeeds only if Halbrook Paints shows a criminal offence"
+        "It fails: the names are not identical",
+        "It fails: the company registered its name first",
+        "It succeeds: the name was registered to extract money",
+        "It succeeds only if a crime is shown"
       ],
       answer: 2,
       wrong: { 0: "The test is whether the name is similar enough to mislead, not whether it is identical.", 1: "Registering a name does not defeat an objector who already had goodwill in it.", 3: "No offence need be shown; the objection is a civil procedure." },
