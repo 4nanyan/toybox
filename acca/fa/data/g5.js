@@ -1765,7 +1765,703 @@
       wrong: { 0: "This treats the sale proceeds as an outflow.", 2: "This adds the dividends paid instead of deducting them.", 3: "This leaves out interest paid and income tax paid." },
       why: "$64,300 - $2,800 - $9,600 - $41,000 + $3,500 + $10,000 - $15,000 = $9,400 increase.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "g5d-16", o: "g5d", type: "mc", marks: 2, diff: 3,
+      stem: "Quenby Ltd's statement of financial position shows current tax payable of $48,500 at the start of the year and $53,200 at the end. The tax charge in profit or loss is $61,400, made up of the estimate for the current year of $58,900 and an under-provision for the previous year of $2,500. What is the income tax paid shown in the statement of cash flows?",
+      options: ["$56,700", "$54,200", "$66,100", "$59,200"],
+      answer: 0,
+      wrong: { 1: "This uses only the current year's estimate and leaves out the under-provision, which was settled in cash this year.", 2: "This swaps the opening and closing balances: the closing liability is still unpaid.", 3: "This adds the under-provision again on top of a charge that already includes it." },
+      steps: [
+        "Opening liability, settled in the year: $48,500.",
+        "Add the whole charge in profit or loss, which already includes the under-provision: $58,900 + $2,500 = $61,400.",
+        "Total owed during the year: $48,500 + $61,400 = $109,900.",
+        "Deduct the closing liability, still unpaid: $109,900 - $53,200 = $56,700.",
+        "Check: $48,500 + $61,400 - $53,200 = $56,700 paid."
+      ],
+      why: "Tax paid = opening liability + total charge for the year - closing liability. An under-provision is part of the charge and was paid in cash this year, so it is not added a second time.",
+      rev: []
+    },
+    {
+      id: "g5d-17", o: "g5d", type: "num", marks: 2, diff: 3,
+      stem: "Rowsley Ltd's profit before tax is $186,000, after depreciation of $42,000, a gain on disposal of equipment of $7,500, finance costs of $9,800 and interest income of $1,200. In the year inventories rose by $13,400, trade receivables fell by $6,100, trade payables fell by $4,700 and accrued expenses (none of them interest) rose by $1,900. What is cash generated from operations? Give your answer to the nearest $.",
+      answer: { value: 219000, dp: 0, unit: "$" },
+      steps: [
+        "Start from profit before tax: $186,000.",
+        "Add back depreciation and finance costs, deduct the gain and the interest income: $186,000 + $42,000 - $7,500 + $9,800 - $1,200 = $229,100.",
+        "Deduct the rise in inventories: $229,100 - $13,400 = $215,700.",
+        "Add the fall in trade receivables: $215,700 + $6,100 = $221,800.",
+        "Deduct the fall in trade payables: $221,800 - $4,700 = $217,100.",
+        "Add the rise in accrued expenses: $217,100 + $1,900 = $219,000."
+      ],
+      why: "Non-cash items and the items reported elsewhere (the gain, interest) are reversed; then more inventory and fewer payables use cash, while fewer receivables and more accruals free it.",
+      rev: []
+    },
+    {
+      id: "g5d-18", o: "g5d", type: "mc", marks: 2, diff: 3,
+      stem: "Thornby Ltd's profit for the year after tax is $84,000, after a tax charge of $21,000, finance costs of $6,000 and depreciation of $15,000. Inventories fell by $4,000, receivables rose by $9,000 and payables rose by $3,000. Interest payable rose from $1,500 to $2,500 and tax payable rose from $18,000 to $23,000. Thornby shows interest paid under operating activities. What is its net cash from operating activities?",
+      options: ["$82,000", "$102,000", "$98,000", "$103,000"],
+      answer: 3,
+      wrong: { 0: "This starts from profit after tax but still deducts the tax paid, so tax is taken off twice.", 1: "This deducts the finance cost of $6,000 instead of the interest paid of $5,000.", 2: "This deducts the tax charge of $21,000 instead of the tax paid of $16,000." },
+      steps: [
+        "Profit before tax = $84,000 + $21,000 = $105,000.",
+        "Add depreciation and finance costs: $105,000 + $15,000 + $6,000 = $126,000.",
+        "Working capital: $126,000 + $4,000 - $9,000 + $3,000 = $124,000 cash generated from operations.",
+        "Interest paid = $1,500 + $6,000 - $2,500 = $5,000.",
+        "Tax paid = $18,000 + $21,000 - $23,000 = $16,000.",
+        "Net cash from operating activities = $124,000 - $5,000 - $16,000 = $103,000."
+      ],
+      why: "The indirect method starts from profit before tax, so the tax charge is added back to profit after tax. Interest and tax are then deducted as amounts paid, worked out through their opening and closing liabilities.",
+      rev: []
+    },
+    {
+      id: "g5e-16", o: "g5e", type: "mc", marks: 2, diff: 3,
+      stem: "Ullesthorpe Ltd's cost of sales for the year is $412,000, including $15,000 of depreciation on production machinery. Inventory rose from $38,000 to $47,000, and trade payables (all for goods bought) fell from $51,000 to $44,500. Under the direct method, what is the cash paid to suppliers of goods?",
+      options: ["$427,500", "$394,500", "$412,500", "$399,500"],
+      answer: 2,
+      wrong: { 0: "This leaves the depreciation in cost of sales; depreciation is not paid to anyone.", 1: "This deducts the rise in inventory instead of adding it.", 3: "This adds the change in payables the wrong way round, as if they had risen." },
+      steps: [
+        "Cash-based cost of sales = $412,000 - $15,000 depreciation = $397,000.",
+        "Purchases = cost of sales + closing inventory - opening inventory = $397,000 + $47,000 - $38,000 = $406,000.",
+        "Owed to suppliers during the year = opening payables + purchases = $51,000 + $406,000 = $457,000.",
+        "Cash paid = $457,000 - closing payables $44,500 = $412,500.",
+        "Check: $406,000 + fall in payables $6,500 = $412,500."
+      ],
+      why: "Purchases come from cost of sales adjusted for the change in inventory, after removing the non-cash depreciation. A fall in payables means more was paid than bought.",
+      rev: []
+    },
+    {
+      id: "g5f-16", o: "g5f", type: "num", marks: 2, diff: 3,
+      stem: "Vexford Ltd's property, plant and equipment had a carrying amount of $412,000 at the start of the year and $538,000 at the end. During the year land was revalued upwards by $45,000, depreciation was $63,000, and a machine was sold for $21,000 at a loss of $6,000. What were Vexford's purchases of property, plant and equipment, the cash outflow in investing activities? Give your answer to the nearest $.",
+      answer: { value: 171000, dp: 0, unit: "$" },
+      steps: [
+        "Carrying amount of the machine sold = proceeds + loss = $21,000 + $6,000 = $27,000.",
+        "Opening carrying amount plus revaluation: $412,000 + $45,000 = $457,000.",
+        "Less depreciation: $457,000 - $63,000 = $394,000.",
+        "Less the disposal: $394,000 - $27,000 = $367,000 before purchases.",
+        "Purchases = closing $538,000 - $367,000 = $171,000.",
+        "Check: $412,000 + $45,000 - $63,000 - $27,000 + $171,000 = $538,000."
+      ],
+      why: "Work the carrying amount from opening to closing: the revaluation adds value without cash, depreciation and the disposal remove it, and purchases are the balancing figure.",
+      rev: []
+    },
+    {
+      id: "g5f-17", o: "g5f", type: "mc", marks: 2, diff: 3,
+      stem: "Westcote Ltd's plant cost $820,000 at the start of the year and $905,000 at the end; accumulated depreciation was $310,000 and $342,000. Plant that had cost $96,000 was sold for $30,000, giving a gain on disposal of $4,000. What is the depreciation charge for the year, added back in operating activities?",
+      options: ["$102,000", "$32,000", "$58,000", "$98,000"],
+      answer: 0,
+      wrong: { 1: "This is only the change in accumulated depreciation; the depreciation removed on the disposal is left out.", 2: "This adds back the carrying amount of the plant sold ($26,000) instead of its accumulated depreciation.", 3: "This treats the proceeds of $30,000 as the carrying amount, leaving out the gain." },
+      steps: [
+        "Carrying amount of the plant sold = proceeds - gain = $30,000 - $4,000 = $26,000.",
+        "Accumulated depreciation on the plant sold = cost - carrying amount = $96,000 - $26,000 = $70,000.",
+        "Opening accumulated depreciation less that removed: $310,000 - $70,000 = $240,000.",
+        "Charge for the year = closing $342,000 - $240,000 = $102,000.",
+        "Check: $310,000 + $102,000 - $70,000 = $342,000.",
+        "(Purchases, by the cost account: $905,000 - $820,000 + $96,000 = $181,000.)"
+      ],
+      why: "The accumulated depreciation account rises by the year's charge and falls by the depreciation on assets sold, so the charge is the balancing figure once the disposal is removed.",
+      rev: []
+    },
+    {
+      id: "g5f-18", o: "g5f", type: "num", marks: 2, diff: 3,
+      stem: "Yarrow Ltd's retained earnings rose from $640,000 to $702,000 in the year. Profit for the year was $215,000, and a bonus issue of $50,000 was made out of retained earnings. Dividends payable (a current liability) were $20,000 at the start of the year and $30,000 at the end. What were the dividends paid in cash? Give your answer to the nearest $.",
+      answer: { value: 93000, dp: 0, unit: "$" },
+      steps: [
+        "Opening retained earnings plus profit: $640,000 + $215,000 = $855,000.",
+        "Less the bonus issue, which moves no cash: $855,000 - $50,000 = $805,000.",
+        "Dividends declared = $805,000 - closing $702,000 = $103,000.",
+        "Owed to shareholders in the year = opening payable $20,000 + declared $103,000 = $123,000.",
+        "Paid = $123,000 - closing payable $30,000 = $93,000.",
+        "Check: $640,000 + $215,000 - $50,000 - $103,000 = $702,000."
+      ],
+      why: "Retained earnings give the dividends declared once the non-cash bonus issue is taken out; the change in dividends payable then turns declared into paid.",
+      rev: []
+    },
+    {
+      id: "g5f-19", o: "g5f", type: "mc", marks: 2, diff: 3,
+      stem: "Zennor Ltd's share capital ($0.50 shares) rose from $400,000 to $650,000 and its share premium from $180,000 to $270,000. During the year it made a 1 for 4 bonus issue out of share premium, then issued shares for cash. What cash did the share issue raise?",
+      options: ["$440,000", "$340,000", "$250,000", "$240,000"],
+      answer: 1,
+      wrong: { 0: "This treats the $100,000 bonus issue as if it had raised cash too.", 2: "This takes only the rise in share capital and leaves out the premium.", 3: "This deducts the bonus issue from the total rise, though it moved no cash in or out of equity." },
+      steps: [
+        "Bonus issue = $400,000 / 4 = $100,000, out of share premium.",
+        "After the bonus: share capital $500,000 and share premium $180,000 - $100,000 = $80,000.",
+        "Cash issue at nominal value = $650,000 - $500,000 = $150,000.",
+        "Premium on the cash issue = $270,000 - $80,000 = $190,000.",
+        "Cash raised = $150,000 + $190,000 = $340,000.",
+        "Check: total rise ($650,000 + $270,000) - ($400,000 + $180,000) = $340,000."
+      ],
+      why: "A bonus issue only moves amounts within equity, so the cash raised is the rise in share capital and share premium together.",
+      rev: []
+    },
+    {
+      id: "g5f-20", o: "g5f", type: "num", marks: 2, diff: 3,
+      stem: "Abberley Ltd's bank loans were $340,000 at the start of the year ($300,000 non-current, $40,000 due within a year) and $480,000 at the end ($420,000 non-current, $60,000 current). During the year it took a new loan of $200,000, and the lender converted $30,000 of loans into ordinary shares. What loan repayments were made in cash? Give your answer to the nearest $.",
+      answer: { value: 30000, dp: 0, unit: "$" },
+      steps: [
+        "Total opening loans = $300,000 + $40,000 = $340,000.",
+        "Total closing loans = $420,000 + $60,000 = $480,000.",
+        "Add the new loan: $340,000 + $200,000 = $540,000.",
+        "Less the conversion into shares, which moved no cash: $540,000 - $30,000 = $510,000.",
+        "Repaid in cash = $510,000 - $480,000 = $30,000.",
+        "Check: $340,000 + $200,000 - $30,000 - $30,000 = $480,000."
+      ],
+      why: "Both the current and non-current parts of the loans are counted. A conversion into shares reduces loans without cash, so it is not a repayment in financing activities.",
+      rev: []
+    },
+    {
+      id: "g5g-16", o: "g5g", type: "mc", marks: 2, diff: 3,
+      stem: "At the start of the year Bilsdale Ltd had cash at bank of $23,500 and nothing else. At the end it had cash at bank of $4,200, an overdraft on another account of $15,800 (repayable on demand and used in day-to-day cash management), a deposit of $10,000 placed for two months and a deposit of $25,000 placed for 18 months. What is the change in cash and cash equivalents for the year?",
+      options: ["$9,300 decrease", "$35,100 decrease", "$100 decrease", "$25,100 decrease"],
+      answer: 3,
+      wrong: { 0: "This leaves out the overdraft, which is part of cash and cash equivalents.", 1: "This leaves out the two-month deposit, a cash equivalent.", 2: "This includes the 18-month deposit, which is an investment, not a cash equivalent." },
+      steps: [
+        "Opening cash and cash equivalents = $23,500.",
+        "The two-month deposit is a cash equivalent (three months or less); the 18-month deposit is not.",
+        "The overdraft repayable on demand is deducted within cash and cash equivalents.",
+        "Closing = $4,200 + $10,000 - $15,800 = -$1,600.",
+        "Change = -$1,600 - $23,500 = $25,100 decrease."
+      ],
+      why: "IAS 7 counts short-term deposits of three months or less as cash equivalents and deducts an overdraft repayable on demand that is part of cash management. Longer deposits are investments.",
+      rev: []
+    },
+    {
+      id: "g5g-17", o: "g5g", type: "num", marks: 2, diff: 3,
+      stem: "Cotgrave Ltd's property, plant and equipment rose from a carrying amount of $250,000 to $318,000. In the year it revalued a building upwards by $20,000, charged depreciation of $41,000, and sold a van with a carrying amount of $12,000 at a gain of $3,000. Interest income was $2,400 and interest receivable rose from $300 to $500; Cotgrave shows interest received under investing activities. What is the net cash used in investing activities? Give the outflow as a positive number to the nearest $.",
+      answer: { value: 83800, dp: 0, unit: "$" },
+      steps: [
+        "Purchases = $318,000 - $250,000 - $20,000 + $41,000 + $12,000 = $101,000.",
+        "Proceeds from the van = $12,000 + $3,000 = $15,000.",
+        "Interest received = $300 + $2,400 - $500 = $2,200.",
+        "Net = -$101,000 + $15,000 + $2,200 = -$83,800.",
+        "So $83,800 is used in investing activities."
+      ],
+      why: "Purchases balance the carrying amount after revaluation, depreciation and the disposal; proceeds are the carrying amount plus the gain; interest received comes from the income adjusted for the receivable.",
+      rev: []
+    },
+    {
+      id: "g5g-18", o: "g5g", type: "mc", marks: 2, diff: 3,
+      stem: "Dunholme Ltd's share capital and share premium together rose from $300,000 to $420,000 and its long-term loan fell from $200,000 to $150,000. Retained earnings rose from $90,000 to $113,000 after a profit for the year of $58,000. The finance cost was $14,000 and interest payable rose from $2,000 to $3,500. Dunholme shows interest paid and dividends paid under financing activities. What is the net cash from financing activities?",
+      options: ["$22,500 inflow", "$21,000 inflow", "$35,000 inflow", "$92,500 inflow"],
+      answer: 0,
+      wrong: { 1: "This deducts the finance cost of $14,000 instead of the interest paid.", 2: "This leaves interest paid out, as if it were classified in operating activities.", 3: "This adds the dividends paid instead of deducting them." },
+      steps: [
+        "Shares issued = $420,000 - $300,000 = $120,000 inflow.",
+        "Loan repaid = $200,000 - $150,000 = $50,000 outflow.",
+        "Dividends paid = $90,000 + $58,000 - $113,000 = $35,000 outflow.",
+        "Interest paid = $2,000 + $14,000 - $3,500 = $12,500 outflow.",
+        "Net = $120,000 - $50,000 - $35,000 - $12,500 = $22,500 inflow."
+      ],
+      why: "IAS 7 lets interest paid and dividends paid be shown under financing; each line is the cash amount worked from its own balances.",
+      rev: []
     }
   ],
-  mtq: []
+  mtq: [
+    {
+      id: "mtq-g5-01", area: "g", o: ["g5d", "g5f", "g5g"],
+      scenario: "Ashcombe Ltd is preparing its statement of cash flows for the year ended 31 December 20X8 by the indirect method. Its statements of financial position are below. Statement of profit or loss for 20X8, in $'000: revenue 6,200; cost of sales (3,900); operating expenses (1,280), which include depreciation of 520 and a loss on disposal of 40; finance costs (70); profit before tax 950; income tax (250); profit for the year 700. Notes: (1) plant with a carrying amount of 220 was sold during the year; there were no revaluations; (2) all shares issued in the year were issued for cash; (3) dividends were paid in cash, and nothing else passed through retained earnings; (4) Ashcombe shows interest paid under operating activities and dividends paid under financing activities, choices IAS 7 allows.",
+      table: {
+        caption: "Ashcombe Ltd: statements of financial position at 31 December",
+        head: ["Item", "20X8 $'000", "20X7 $'000"],
+        rows: [
+          ["Property, plant and equipment (carrying amount)", "4,560", "4,120"],
+          ["Inventories", "640", "710"],
+          ["Trade receivables", "815", "690"],
+          ["Cash and cash equivalents", "295", "360"],
+          ["Ordinary share capital ($1 shares)", "1,500", "1,200"],
+          ["Share premium", "450", "300"],
+          ["Retained earnings", "2,360", "2,050"],
+          ["Bank loan (non-current)", "1,200", "1,400"],
+          ["Trade payables", "560", "610"],
+          ["Interest payable", "30", "20"],
+          ["Income tax payable", "210", "300"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g5-01-1", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete Ashcombe's net cash from operating activities for 20X8. For the working capital lines, show a deduction as a negative figure.",
+          lines: [
+            { t: "Profit before tax", v: 950 },
+            { t: "Adjustments for:", head: true },
+            { t: "Depreciation", gap: { value: 520, dp: 0 } },
+            { t: "Loss on disposal of property, plant and equipment (40)", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Finance costs", gap: { value: 70, dp: 0 } },
+            { t: "(Increase)/decrease in inventories", gap: { value: 70, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in trade receivables", gap: { value: -125, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in trade payables", gap: { value: -50, dp: 0, signed: true } },
+            { t: "Cash generated from operations", gap: { value: 1475, dp: 0 }, total: true },
+            { t: "Interest paid", gap: { value: 60, dp: 0 } },
+            { t: "Income tax paid", gap: { value: 340, dp: 0 } },
+            { t: "Net cash from operating activities", gap: { value: 1075, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Add back depreciation 520, the loss on disposal 40 (a non-cash expense) and finance costs 70 (interest is shown as paid instead).",
+            "Inventories fell from 710 to 640: +70. Receivables rose from 690 to 815: -125. Payables fell from 610 to 560: -50.",
+            "Cash generated from operations = 950 + 520 + 40 + 70 + 70 - 125 - 50 = 1,475.",
+            "Interest paid = opening payable 20 + charge 70 - closing payable 30 = 60.",
+            "Income tax paid = opening payable 300 + charge 250 - closing payable 210 = 340.",
+            "Net cash from operating activities = 1,475 - 60 - 340 = 1,075."
+          ],
+          why: "The indirect method starts from profit before tax, reverses the non-cash items and the finance cost, adjusts for working capital, then deducts interest and tax as amounts paid, worked from their liabilities.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-01-2", type: "fill", marks: 4, diff: 2, unit: "$'000",
+          stem: "Complete Ashcombe's investing and financing sections for 20X8. Enter every figure as a positive number; the labels say which way each goes.",
+          lines: [
+            { t: "Cash flows from investing activities", head: true },
+            { t: "Purchase of property, plant and equipment (outflow)", gap: { value: 1180, dp: 0 } },
+            { t: "Proceeds from sale of property, plant and equipment (inflow)", gap: { value: 180, dp: 0 } },
+            { t: "Net cash used in investing activities", gap: { value: 1000, dp: 0 }, total: true },
+            { t: "Cash flows from financing activities", head: true },
+            { t: "Proceeds from issue of shares (inflow)", gap: { value: 450, dp: 0 } },
+            { t: "Repayment of bank loan (outflow)", gap: { value: 200, dp: 0 } },
+            { t: "Dividends paid (outflow)", gap: { value: 390, dp: 0 } },
+            { t: "Net cash used in financing activities", gap: { value: 140, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Proceeds = carrying amount sold 220 - loss 40 = 180.",
+            "Purchases = closing 4,560 - opening 4,120 + depreciation 520 + disposal 220 = 1,180.",
+            "Net investing = 1,180 - 180 = 1,000 used.",
+            "Shares = (1,500 + 450) - (1,200 + 300) = 450. Loan repaid = 1,400 - 1,200 = 200.",
+            "Dividends = 2,050 + 700 - 2,360 = 390.",
+            "Net financing = 450 - 200 - 390 = -140, so 140 used."
+          ],
+          why: "Purchases balance the carrying amount after depreciation and the disposal; the share issue is the rise in share capital and premium together; dividends balance retained earnings.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-01-3", type: "match", marks: 4, diff: 2,
+          stem: "Are the following statements about Ashcombe's statement of cash flows for 20X8 correct?",
+          rows: [
+            "The decrease in inventories is added in working out cash generated from operations.",
+            "The loss on disposal is shown as a cash outflow under investing activities.",
+            "The share issue raised $450,000 of cash, including the premium.",
+            "Interest paid is less than the finance cost because interest payable rose.",
+            "Repaying the bank loan is shown under investing activities.",
+            "Income tax paid in the year is less than the tax charge in profit or loss.",
+            "Dividends paid are worked out from the movement on retained earnings.",
+            "Cash and cash equivalents fell by $65,000 in the year."
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 0, 1, 1, 0, 0],
+          why: "Less inventory frees cash. A loss is a non-cash expense; only the proceeds are an investing flow. Paid interest (60) is below the charge (70) as the payable rose. Loans are financing. Tax paid (340) exceeds the charge (250). Cash fell from 360 to 295.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-01-4", type: "mc", marks: 2, diff: 3,
+          stem: "Ashcombe's directors ask what net cash from operating activities would have been in 20X8 had interest paid been classified under financing activities instead, as IAS 7 also allows. What would it have been?",
+          options: ["$1,075,000", "$1,145,000", "$1,135,000", "$1,015,000"],
+          answer: 2,
+          wrong: { 0: "This is the figure with interest paid in operating activities; moving it changes the operating total.", 1: "This moves the finance cost of $70,000 instead of the $60,000 actually paid.", 3: "This deducts interest paid a second time instead of taking it out of operating activities." },
+          steps: [
+            "Cash generated from operations = 1,475 (as before: finance costs are still added back).",
+            "Less income tax paid 340 = 1,135.",
+            "Interest paid of 60 now goes in financing, so it is not deducted here.",
+            "Net cash from operating activities = $1,135,000 (the earlier 1,075 + 60)."
+          ],
+          why: "Under IAS 7 interest paid may be operating or financing. Moving the 60 paid to financing raises the operating total by exactly that amount; the net change in cash is the same.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-g5-02", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
+      scenario: "Brackley Ltd's statements of financial position at 31 March are below. Statement of profit or loss for the year ended 31 March 20X9, in $'000: revenue 8,400; cost of sales (5,460); operating expenses (1,640), including depreciation of 610; gain on disposal of property, plant and equipment 50; finance costs (90); profit before tax 1,260; income tax (330); profit for the year 930. Notes: (1) land was revalued upwards by 400 during the year; (2) equipment with a carrying amount of 260 was sold; (3) early in the year Brackley made a bonus issue of 250 out of share premium, and later issued further shares for cash; (4) new loan notes were issued for cash and none were repaid; (5) dividends of 420 were paid; (6) Brackley shows interest paid under operating activities and dividends paid under financing activities.",
+      table: {
+        caption: "Brackley Ltd: statements of financial position at 31 March",
+        head: ["Item", "20X9 $'000", "20X8 $'000"],
+        rows: [
+          ["Property, plant and equipment (carrying amount)", "6,450", "5,200"],
+          ["Inventories", "1,150", "980"],
+          ["Trade receivables", "1,020", "1,090"],
+          ["Cash and cash equivalents", "775", "145"],
+          ["Ordinary share capital ($0.50 shares)", "2,000", "1,500"],
+          ["Share premium", "550", "400"],
+          ["Revaluation surplus", "700", "300"],
+          ["Retained earnings", "4,010", "3,500"],
+          ["Loan notes (non-current)", "900", "600"],
+          ["Trade payables", "870", "790"],
+          ["Interest payable", "25", "35"],
+          ["Income tax payable", "340", "290"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g5-02-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete Brackley's statement of cash flows for the year ended 31 March 20X9. For the working capital lines and the net change in cash, show a decrease or deduction as a negative figure; enter the other cash flows as positive numbers.",
+          lines: [
+            { t: "Cash flows from operating activities", head: true },
+            { t: "Profit before tax", v: 1260 },
+            { t: "Depreciation", gap: { value: 610, dp: 0 } },
+            { t: "Gain on disposal of property, plant and equipment (50)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Finance costs", gap: { value: 90, dp: 0 } },
+            { t: "(Increase)/decrease in inventories", gap: { value: -170, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in trade receivables", gap: { value: 70, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in trade payables", gap: { value: 80, dp: 0, signed: true } },
+            { t: "Cash generated from operations", gap: { value: 1890, dp: 0 }, total: true },
+            { t: "Interest paid", gap: { value: 100, dp: 0 } },
+            { t: "Income tax paid", gap: { value: 280, dp: 0 } },
+            { t: "Net cash from operating activities", gap: { value: 1510, dp: 0 }, total: true },
+            { t: "Cash flows from investing activities", head: true },
+            { t: "Purchase of property, plant and equipment (outflow)", gap: { value: 1720, dp: 0 } },
+            { t: "Proceeds from sale of property, plant and equipment (inflow)", gap: { value: 310, dp: 0 } },
+            { t: "Net cash used in investing activities", gap: { value: 1410, dp: 0 }, total: true },
+            { t: "Cash flows from financing activities", head: true },
+            { t: "Proceeds from issue of shares", gap: { value: 650, dp: 0 } },
+            { t: "Proceeds from issue of loan notes", gap: { value: 300, dp: 0 } },
+            { t: "Dividends paid (outflow)", gap: { value: 420, dp: 0 } },
+            { t: "Net cash from financing activities", gap: { value: 530, dp: 0 }, total: true },
+            { t: "Net increase/(decrease) in cash and cash equivalents", gap: { value: 630, dp: 0, signed: true }, total: true },
+            { t: "Cash and cash equivalents at 1 April 20X8", gap: { value: 145, dp: 0 } },
+            { t: "Cash and cash equivalents at 31 March 20X9", v: 775, total: true }
+          ],
+          steps: [
+            "Operating: 1,260 + 610 - 50 + 90 = 1,910; inventories -170 (980 to 1,150); receivables +70 (1,090 to 1,020); payables +80 (790 to 870); cash generated = 1,890.",
+            "Interest paid = 35 + 90 - 25 = 100. Tax paid = 290 + 330 - 340 = 280. Net operating = 1,890 - 100 - 280 = 1,510.",
+            "Proceeds = carrying amount 260 + gain 50 = 310.",
+            "Purchases = 6,450 - 5,200 - revaluation 400 + depreciation 610 + disposal 260 = 1,720. Net investing = 1,720 - 310 = 1,410 used.",
+            "Shares: the bonus issue moves 250 from premium to capital, so cash raised = (2,000 + 550) - (1,500 + 400) = 650.",
+            "Loan notes issued = 900 - 600 = 300. Dividends = 3,500 + 930 - 4,010 = 420. Net financing = 650 + 300 - 420 = 530.",
+            "Net change = 1,510 - 1,410 + 530 = 630 increase; check: 775 - 145 = 630."
+          ],
+          why: "The gain is deducted because the whole proceeds go in investing. The revaluation and the bonus issue move no cash, so they come out of the PPE and share workings. The net change ties the opening and closing cash.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-02-2", type: "match", marks: 4, diff: 2,
+          stem: "Are the following statements about Brackley's statement of cash flows for the year ended 31 March 20X9 correct?",
+          rows: [
+            "The bonus issue is shown as a financing inflow of $250,000.",
+            "The revaluation of $400,000 is added back in operating activities.",
+            "The gain on disposal is deducted because the whole proceeds are shown in investing activities.",
+            "IAS 7 would also allow dividends paid to be shown under operating activities.",
+            "IAS 7 would also allow interest paid to be shown under financing activities.",
+            "The rise in trade payables is deducted in working out cash generated from operations.",
+            "The new loan notes of $300,000 are a financing inflow.",
+            "Income tax paid equals the tax charge of $330,000 in profit or loss."
+          ],
+          cols: ["Yes", "No"],
+          answer: [1, 1, 0, 0, 0, 1, 0, 1],
+          why: "Bonus issues and revaluations move no cash, and the revaluation never passed through profit. IAS 7 lets dividends paid be operating or financing and interest paid operating or financing. More payables keep cash in the business. Tax paid was 280, not the charge.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-g5-03", area: "g", o: ["g5c", "g5d", "g5f"],
+      scenario: "Carrick Ltd's statements of financial position at 30 June are below. Statement of profit or loss for the year ended 30 June 20X9, in $'000: revenue 9,000; cost of sales (5,900); operating expenses (2,070), including depreciation and the loss on disposal; investment income (interest) 40; finance costs (120); profit before tax 950; income tax (230); profit for the year 720. Notes: (1) property, plant and equipment at cost was 7,400 at 1 July 20X8 and 8,300 at 30 June 20X9; accumulated depreciation was 2,600 and 2,750; (2) plant that had cost 900, with accumulated depreciation of 620, was sold for 230; (3) shares were issued for cash, loan notes were repaid at par and dividends were paid; nothing else passed through retained earnings; (4) Carrick shows interest received under investing activities and interest paid under operating activities, choices IAS 7 allows.",
+      table: {
+        caption: "Carrick Ltd: statements of financial position at 30 June",
+        head: ["Item", "20X9 $'000", "20X8 $'000"],
+        rows: [
+          ["Property, plant and equipment (carrying amount)", "5,550", "4,800"],
+          ["Inventories", "1,300", "1,450"],
+          ["Trade receivables", "1,180", "1,060"],
+          ["Interest receivable", "15", "10"],
+          ["Cash and cash equivalents", "95", "240"],
+          ["Ordinary share capital", "2,400", "2,000"],
+          ["Share premium", "900", "700"],
+          ["Retained earnings", "3,020", "2,600"],
+          ["Loan notes (non-current)", "600", "1,000"],
+          ["Trade payables", "940", "1,010"],
+          ["Interest payable", "30", "40"],
+          ["Income tax payable", "250", "210"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g5-03-1", type: "fill", marks: 6, diff: 3, unit: "$'000",
+          stem: "Complete Carrick's net cash from operating activities for the year ended 30 June 20X9. For the working capital lines, show a deduction as a negative figure.",
+          lines: [
+            { t: "Profit before tax", v: 950 },
+            { t: "Adjustments for:", head: true },
+            { t: "Depreciation", gap: { value: 770, dp: 0 } },
+            { t: "Loss on disposal of plant", gap: { value: 50, dp: 0 } },
+            { t: "Investment income (40)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Finance costs", gap: { value: 120, dp: 0 } },
+            { t: "(Increase)/decrease in inventories", gap: { value: 150, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in trade receivables", gap: { value: -120, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in trade payables", gap: { value: -70, dp: 0, signed: true } },
+            { t: "Cash generated from operations", gap: { value: 1810, dp: 0 }, total: true },
+            { t: "Interest paid", gap: { value: 130, dp: 0 } },
+            { t: "Income tax paid", gap: { value: 190, dp: 0 } },
+            { t: "Net cash from operating activities", gap: { value: 1490, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Depreciation = closing accumulated depreciation 2,750 - opening 2,600 + depreciation on the plant sold 620 = 770.",
+            "Loss on disposal = carrying amount (900 - 620 = 280) - proceeds 230 = 50.",
+            "Investment income of 40 is deducted (the cash received goes in investing); finance costs of 120 are added back.",
+            "Working capital: inventories 1,450 to 1,300 = +150; receivables 1,060 to 1,180 = -120; payables 1,010 to 940 = -70.",
+            "Cash generated = 950 + 770 + 50 - 40 + 120 + 150 - 120 - 70 = 1,810.",
+            "Interest paid = 40 + 120 - 30 = 130; tax paid = 210 + 230 - 250 = 190; net = 1,810 - 130 - 190 = 1,490."
+          ],
+          why: "The depreciation charge balances the accumulated depreciation account once the disposal is removed. Investment income is taken out of profit because Carrick shows the interest received under investing.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-03-2", type: "fill", marks: 4, diff: 2, unit: "$'000",
+          stem: "Complete Carrick's investing and financing sections for the year ended 30 June 20X9. Enter every figure as a positive number; the labels say which way each goes.",
+          lines: [
+            { t: "Cash flows from investing activities", head: true },
+            { t: "Purchase of property, plant and equipment (outflow)", gap: { value: 1800, dp: 0 } },
+            { t: "Proceeds from sale of plant (inflow)", gap: { value: 230, dp: 0 } },
+            { t: "Interest received (inflow)", gap: { value: 35, dp: 0 } },
+            { t: "Net cash used in investing activities", gap: { value: 1535, dp: 0 }, total: true },
+            { t: "Cash flows from financing activities", head: true },
+            { t: "Proceeds from issue of shares (inflow)", gap: { value: 600, dp: 0 } },
+            { t: "Repayment of loan notes (outflow)", gap: { value: 400, dp: 0 } },
+            { t: "Dividends paid (outflow)", gap: { value: 300, dp: 0 } },
+            { t: "Net cash used in financing activities", gap: { value: 100, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Purchases = closing cost 8,300 - opening cost 7,400 + cost of the plant sold 900 = 1,800.",
+            "Interest received = opening receivable 10 + income 40 - closing receivable 15 = 35.",
+            "Net investing = 1,800 - 230 - 35 = 1,535 used.",
+            "Shares = (2,400 + 900) - (2,000 + 700) = 600. Loan notes repaid = 1,000 - 600 = 400.",
+            "Dividends = 2,600 + 720 - 3,020 = 300.",
+            "Net financing = 600 - 400 - 300 = -100, so 100 used."
+          ],
+          why: "With cost and accumulated depreciation given, purchases balance the cost account. Interest received is the income adjusted for the receivable; dividends balance retained earnings.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-03-3", type: "mc", marks: 2, diff: 3,
+          stem: "Suppose Carrick had sold the plant for $310,000 instead of $230,000, with everything else unchanged except the profit on the sale. What would cash generated from operations have been?",
+          options: ["$1,810,000", "$1,870,000", "$1,890,000", "$1,840,000"],
+          answer: 0,
+          wrong: { 1: "This adds the gain of $30,000 back instead of deducting it.", 2: "This still adds back the old loss of $50,000 though the sale now gives a gain.", 3: "This makes no adjustment for the gain at all." },
+          steps: [
+            "A sale for 310 gives a gain of 310 - 280 = 30, so profit before tax rises by 80 to 1,030.",
+            "Cash generated = 1,030 + depreciation 770 - gain 30 - investment income 40 + finance costs 120 = 1,850.",
+            "Working capital as before: 1,850 + 150 - 120 - 70 = 1,810.",
+            "Unchanged at $1,810,000: the extra 80 of proceeds is an investing inflow."
+          ],
+          why: "Sale proceeds are investing cash flows, so a better price changes investing activities, not operating ones: the add-back for the loss or deduction for the gain removes its effect on profit.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-03-4", type: "match", marks: 3, diff: 2,
+          stem: "Which of the following appear under investing activities in Carrick's statement of cash flows for the year ended 30 June 20X9?",
+          rows: [
+            "Purchase of property, plant and equipment",
+            "Proceeds from the sale of plant",
+            "Interest received",
+            "Loss on disposal of plant",
+            "Repayment of loan notes",
+            "Depreciation"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 0, 1, 1, 1],
+          why: "Investing activities hold buying and selling long-term assets and, as Carrick classifies it, interest received. The loss and depreciation are non-cash adjustments in operating activities; repaying loan notes is financing.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-g5-04", area: "g", o: ["g5a", "g5d", "g5f", "g5g"],
+      scenario: "Dunmore Ltd's statements of financial position at 31 December are below. Statement of profit or loss for 20X9, in $'000: revenue 5,600; cost of sales (3,920); operating expenses (1,410), including depreciation of 380; gain on disposal of property, plant and equipment 25; finance costs (85); profit before tax 210; income tax (60); profit for the year 150. Notes: (1) equipment with a carrying amount of 145 was sold during the year; there were no revaluations; (2) all interest was paid in the year, so accruals hold no interest; (3) a new bank loan was taken out and none was repaid; dividends were paid in cash; (4) the bank overdraft is repayable on demand and forms part of Dunmore's cash management; (5) Dunmore shows interest paid under operating activities and dividends paid under financing activities.",
+      table: {
+        caption: "Dunmore Ltd: statements of financial position at 31 December",
+        head: ["Item", "20X9 $'000", "20X8 $'000"],
+        rows: [
+          ["Property, plant and equipment (carrying amount)", "3,890", "3,100"],
+          ["Inventories", "1,240", "900"],
+          ["Trade receivables", "870", "760"],
+          ["Prepayments", "45", "60"],
+          ["Cash at bank", "0", "95"],
+          ["Ordinary share capital", "1,500", "1,500"],
+          ["Retained earnings", "2,330", "2,300"],
+          ["Bank loan (non-current)", "1,100", "400"],
+          ["Trade payables", "690", "540"],
+          ["Accruals", "70", "85"],
+          ["Income tax payable", "55", "90"],
+          ["Bank overdraft", "300", "0"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g5-04-1", type: "fill", marks: 10, diff: 3, unit: "$'000",
+          stem: "Complete Dunmore's statement of cash flows for 20X9. For the working capital lines, the net change and the closing balance, show a decrease, deduction or negative balance as a negative figure; enter the other cash flows as positive numbers.",
+          lines: [
+            { t: "Cash flows from operating activities", head: true },
+            { t: "Profit before tax", v: 210 },
+            { t: "Depreciation", gap: { value: 380, dp: 0 } },
+            { t: "Gain on disposal of property, plant and equipment (25)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Finance costs", gap: { value: 85, dp: 0 } },
+            { t: "(Increase)/decrease in inventories", gap: { value: -340, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in trade receivables", gap: { value: -110, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in prepayments", gap: { value: 15, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in trade payables", gap: { value: 150, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in accruals", gap: { value: -15, dp: 0, signed: true } },
+            { t: "Cash generated from operations", gap: { value: 350, dp: 0 }, total: true },
+            { t: "Interest paid", gap: { value: 85, dp: 0 } },
+            { t: "Income tax paid", gap: { value: 95, dp: 0 } },
+            { t: "Net cash from operating activities", gap: { value: 170, dp: 0 }, total: true },
+            { t: "Cash flows from investing activities", head: true },
+            { t: "Purchase of property, plant and equipment (outflow)", gap: { value: 1315, dp: 0 } },
+            { t: "Proceeds from sale of property, plant and equipment (inflow)", gap: { value: 170, dp: 0 } },
+            { t: "Net cash used in investing activities", gap: { value: 1145, dp: 0 }, total: true },
+            { t: "Cash flows from financing activities", head: true },
+            { t: "New bank loan", gap: { value: 700, dp: 0 } },
+            { t: "Dividends paid (outflow)", gap: { value: 120, dp: 0 } },
+            { t: "Net cash from financing activities", gap: { value: 580, dp: 0 }, total: true },
+            { t: "Net increase/(decrease) in cash and cash equivalents", gap: { value: -395, dp: 0, signed: true }, total: true },
+            { t: "Cash and cash equivalents at 1 January 20X9", v: 95 },
+            { t: "Cash and cash equivalents at 31 December 20X9", gap: { value: -300, dp: 0, signed: true }, total: true }
+          ],
+          steps: [
+            "Operating: 210 + 380 - 25 + 85 = 650; inventories 900 to 1,240 = -340; receivables 760 to 870 = -110; prepayments 60 to 45 = +15; payables 540 to 690 = +150; accruals 85 to 70 = -15; cash generated = 350.",
+            "Interest paid = the charge, 85 (none accrued). Tax paid = 90 + 60 - 55 = 95. Net operating = 350 - 85 - 95 = 170.",
+            "Proceeds = carrying amount 145 + gain 25 = 170. Purchases = 3,890 - 3,100 + 380 + 145 = 1,315. Net investing = 1,145 used.",
+            "New loan = 1,100 - 400 = 700. Dividends = 2,300 + 150 - 2,330 = 120. Net financing = 580.",
+            "Net change = 170 - 1,145 + 580 = -395.",
+            "Closing cash and cash equivalents = 95 - 395 = -300, the overdraft; check: cash 0 less overdraft 300."
+          ],
+          why: "Prepayments behave like receivables and accruals like payables. An overdraft repayable on demand and used in cash management is part of cash and cash equivalents, so the year ends with a negative balance of 300.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-04-2", type: "mc", marks: 2, diff: 2,
+          stem: "How is Dunmore's bank overdraft of $300,000 at 31 December 20X9 treated in its statement of cash flows?",
+          options: ["As a financing inflow of $300,000", "As an investing inflow of $300,000", "Left out, as it is a liability", "Within cash and cash equivalents"],
+          answer: 3,
+          wrong: { 0: "Borrowing is usually financing, but IAS 7 puts an overdraft repayable on demand and used in cash management into cash and cash equivalents.", 1: "Investing activities are about long-term assets, not bank borrowing.", 2: "It is not left out: it reduces the closing cash and cash equivalents to a negative 300." },
+          why: "IAS 7 includes a bank overdraft repayable on demand that forms part of the entity's cash management as a component of cash and cash equivalents, so it is deducted there.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-04-3", type: "match", marks: 3, diff: 2,
+          stem: "Are the following statements about Dunmore's cash flows for 20X9 correct?",
+          rows: [
+            "The rise in inventories used cash in the year.",
+            "The gain on disposal of $25,000 is a cash inflow from investing activities.",
+            "Cash generated from operations would have been higher had accruals risen instead of fallen.",
+            "IAS 7 would also allow dividends paid to be shown under operating activities.",
+            "The depreciation of $380,000 is a cash outflow in the year.",
+            "Income tax paid was more than the tax charge for the year."
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 0, 1, 0],
+          why: "More inventory ties up cash, and higher accruals would keep cash longer. The investing inflow is the proceeds of 170, not the gain. IAS 7 lets dividends paid be operating or financing. Depreciation moves no cash. Tax paid (95) exceeded the charge (60).",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-g5-05", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
+      scenario: "Elstow Ltd's statements of financial position at 30 September are below. Statement of profit or loss for the year ended 30 September 20X9, in $'000: revenue 7,200; cost of sales (4,680); operating expenses (1,760), including depreciation of 540 and a loss on disposal of 35; investment income (dividends received) 30; finance costs (110); profit before tax 680; income tax (170); profit for the year 510. Notes: (1) a building was revalued upwards by 250 during the year; (2) plant was sold for 180; (3) shares were issued for cash and loan notes were repaid at par; (4) dividends were paid in cash and nothing else passed through retained earnings; (5) no dividends were receivable at either year end; (6) Elstow shows interest paid under financing activities and dividends received under investing activities, choices IAS 7 allows.",
+      table: {
+        caption: "Elstow Ltd: statements of financial position at 30 September",
+        head: ["Item", "20X9 $'000", "20X8 $'000"],
+        rows: [
+          ["Property, plant and equipment (carrying amount)", "7,135", "6,300"],
+          ["Inventories", "980", "1,040"],
+          ["Trade receivables", "1,110", "960"],
+          ["Cash and cash equivalents", "145", "310"],
+          ["Ordinary share capital", "2,800", "2,500"],
+          ["Share premium", "650", "500"],
+          ["Revaluation surplus", "250", "0"],
+          ["Retained earnings", "3,950", "3,700"],
+          ["Loan notes (non-current)", "700", "1,000"],
+          ["Trade payables", "820", "730"],
+          ["Interest payable", "20", "30"],
+          ["Income tax payable", "180", "150"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g5-05-1", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete Elstow's net cash from operating activities for the year ended 30 September 20X9, using its classifications. For the working capital lines, show a deduction as a negative figure.",
+          lines: [
+            { t: "Profit before tax", v: 680 },
+            { t: "Depreciation", gap: { value: 540, dp: 0 } },
+            { t: "Loss on disposal of plant (35)", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Investment income (30)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Finance costs", gap: { value: 110, dp: 0 } },
+            { t: "(Increase)/decrease in inventories", gap: { value: 60, dp: 0, signed: true } },
+            { t: "(Increase)/decrease in trade receivables", gap: { value: -150, dp: 0, signed: true } },
+            { t: "Increase/(decrease) in trade payables", gap: { value: 90, dp: 0, signed: true } },
+            { t: "Cash generated from operations", gap: { value: 1335, dp: 0 }, total: true },
+            { t: "Income tax paid", gap: { value: 140, dp: 0 } },
+            { t: "Net cash from operating activities", gap: { value: 1195, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Add back depreciation 540 and the loss 35; deduct the dividend income 30 (received cash goes in investing); add back finance costs 110 (interest paid goes in financing).",
+            "Working capital: inventories 1,040 to 980 = +60; receivables 960 to 1,110 = -150; payables 730 to 820 = +90.",
+            "Cash generated = 680 + 540 + 35 - 30 + 110 + 60 - 150 + 90 = 1,335.",
+            "Tax paid = 150 + 170 - 180 = 140.",
+            "Interest paid is not deducted here, as Elstow classifies it under financing.",
+            "Net cash from operating activities = 1,335 - 140 = 1,195."
+          ],
+          why: "Under Elstow's classifications only income tax paid is deducted after cash generated from operations; interest paid is in financing and dividends received in investing, so both are taken out of profit.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-05-2", type: "fill", marks: 5, diff: 3, unit: "$'000",
+          stem: "Complete the investing and financing sections of Elstow's statement of cash flows, choosing each section's heading. Enter every figure as a positive number; the labels say which way each goes.",
+          lines: [
+            { t: "Heading of the next section", gap: { choose: ["Operating activities", "Investing activities", "Financing activities"], answer: 1 } },
+            { t: "Purchase of property, plant and equipment (outflow)", gap: { value: 1340, dp: 0 } },
+            { t: "Proceeds from sale of plant (inflow)", v: 180 },
+            { t: "Dividends received (inflow)", gap: { value: 30, dp: 0 } },
+            { t: "Net cash used in this section", gap: { value: 1130, dp: 0 }, total: true },
+            { t: "Heading of the next section", gap: { choose: ["Operating activities", "Investing activities", "Financing activities"], answer: 2 } },
+            { t: "Proceeds from issue of shares (inflow)", gap: { value: 450, dp: 0 } },
+            { t: "Repayment of loan notes (outflow)", gap: { value: 300, dp: 0 } },
+            { t: "Interest paid (outflow)", gap: { value: 120, dp: 0 } },
+            { t: "Dividends paid (outflow)", gap: { value: 260, dp: 0 } },
+            { t: "Net cash used in this section", gap: { value: 230, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Carrying amount of the plant sold = proceeds 180 + loss 35 = 215.",
+            "Purchases = closing 7,135 - opening 6,300 - revaluation 250 + depreciation 540 + disposal 215 = 1,340.",
+            "Investing: 1,340 - 180 - 30 = 1,130 used (dividends received 30, none receivable).",
+            "Shares = (2,800 + 650) - (2,500 + 500) = 450. Loan notes repaid = 1,000 - 700 = 300.",
+            "Interest paid = 30 + 110 - 20 = 120. Dividends paid = 3,700 + 510 - 3,950 = 260.",
+            "Financing: 450 - 300 - 120 - 260 = -230, so 230 used."
+          ],
+          why: "The revaluation adds to the carrying amount without cash, so it comes out before purchases are found. Interest paid sits in financing beside dividends paid, as Elstow has chosen.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-05-3", type: "match", marks: 3, diff: 2,
+          stem: "Are the following statements about the classifications in Elstow's statement of cash flows correct under IAS 7?",
+          rows: [
+            "Elstow could instead show interest paid under operating activities.",
+            "Elstow could instead show dividends received under operating activities.",
+            "The revaluation of $250,000 is shown as an investing inflow.",
+            "Elstow could instead show dividends paid under investing activities.",
+            "Income tax paid is shown under operating activities unless it can be specifically identified with investing or financing activities.",
+            "Elstow could instead show the repayment of loan notes under operating activities."
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 1, 0, 1],
+          why: "IAS 7 allows interest paid to be operating or financing, dividends received operating or investing, and dividends paid financing or operating, never investing. Tax goes in operating unless specifically identified elsewhere. A revaluation is not a cash flow; loan repayments are financing.",
+          rev: []
+        },
+        {
+          id: "mtq-g5-05-4", type: "mc", marks: 2, diff: 3,
+          stem: "What would Elstow's net cash from operating activities have been had it shown both interest paid and dividends received under operating activities, with everything else the same?",
+          options: ["$1,105,000", "$1,075,000", "$1,225,000", "$1,345,000"],
+          answer: 0,
+          wrong: { 1: "This moves interest paid into operating activities but leaves dividends received in investing.", 2: "This moves dividends received but leaves interest paid in financing.", 3: "This adds interest paid instead of deducting it." },
+          steps: [
+            "Cash generated from operations with dividend income left in profit = 1,335 + 30 = 1,365.",
+            "Less interest paid 120 = 1,245.",
+            "Less income tax paid 140 = 1,105.",
+            "Check: Elstow's 1,195 - interest paid 120 + dividends received 30 = 1,105."
+          ],
+          why: "Moving a cash flow between sections changes each section's total by that amount: interest paid of 120 now reduces operating cash and dividends received of 30 now add to it.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
 };
