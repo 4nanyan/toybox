@@ -229,7 +229,7 @@
         { h: "What CDD is", t: "**Customer due diligence (CDD)** means **identifying** the customer and **verifying** that identity from reliable, independent documents or data, identifying the **beneficial owner**, and understanding the **purpose and nature** of the relationship." },
         { h: "When it is done", t: "CDD is done when a **business relationship** starts, for an **occasional transaction** above a set amount, whenever money laundering is **suspected**, and when the firm **doubts** identity information it already holds." },
         { h: "Ongoing monitoring", t: "CDD does not stop at the start: the firm **monitors** the relationship, checks that transactions fit what it knows of the customer, and keeps the information **up to date**." },
-        { h: "Simplified and enhanced", t: "**Simplified** due diligence may be used where the risk is shown to be **low**. **Enhanced** due diligence is needed where it is **high**: politically exposed persons and their family members and close associates, high-risk countries, and complex or unusually large transactions with no clear purpose." },
+        { h: "Simplified and enhanced", t: "**Simplified** due diligence may be used where the risk is shown to be **low**. **Enhanced** checks are needed where it is **high**: politically exposed persons and their families and associates, high-risk countries, and unusual transactions with no clear purpose." },
         { h: "If CDD fails", t: "A firm that **cannot complete** CDD must **not** start the relationship or carry out the transaction, must **end** an existing relationship, and must consider whether to make a **suspicion report**." },
         { h: "Relying on others", t: "A firm may **rely on another regulated firm** to carry out CDD, but it stays **responsible** for any failure. It must obtain the information at once and be able to get copies of the evidence **without delay**." },
         { h: "Record keeping", t: "CDD evidence and the records of transactions are kept for **at least five years** after the relationship ends or the occasional transaction is completed, so that the authorities can follow the trail." },
@@ -1771,7 +1771,7 @@
         "The company has gone into insolvent liquidation",
         "The director intended to defraud creditors",
         "The director personally guaranteed the company's debts",
-        "Earlier, the director knew or ought to have concluded it was unavoidable",
+        "Earlier, the director knew or ought to have concluded it could not reasonably be avoided",
         "The shareholders voted to carry on trading"
       ],
       answer: [0, 3],

@@ -7,7 +7,7 @@
       icon: "globe",
       points: [
         { h: "The problem", t: "Each country has its **own law**. A contract between parties in different countries is linked to more than one legal system, and those systems may give **different answers** to the same question." },
-        { h: "Conflict of laws", t: "Also called **private international law**: the rules a court uses to decide **jurisdiction** (may it hear the case?), the **applicable law** (whose law governs?) and the **recognition and enforcement** of foreign judgments. Each country has its own, though conventions and regional instruments harmonise them among many states." },
+        { h: "Conflict of laws", t: "Also called **private international law**: the rules a court uses to decide **jurisdiction** (may it hear the case?), the **applicable law** (whose law governs?) and the **recognition and enforcement** of foreign judgments. They are national law, though some are harmonised." },
         { h: "Parties may choose", t: "Parties can usually pick the governing law in a **choice of law clause** and the forum in a **jurisdiction clause** or an **arbitration clause**. Courts generally respect such choices." },
         { h: "When nothing is chosen", t: "The court applies its own conflict rules, which usually look for the country **most closely connected** with the contract. The answer may be hard to predict." },
         { h: "Risks without rules", t: "Uncertainty, the **cost** of foreign advice, **forum shopping**, cases in two countries with **conflicting judgments**, and judgments that cannot be enforced where the loser's assets are." },
