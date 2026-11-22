@@ -18,6 +18,8 @@ function fmt(q, ind = '') {
   if (q.options) q.options.forEach((o, i) => { s += `${ind}  ${i}) ${o}\n`; });
   if (q.rows) s += `${ind}  Rows:\n${q.rows.map((r, i) => `${ind}   r${i}: ${r}`).join('\n')}\n${ind}  Columns: ${q.cols.map((c, i) => i + '=' + c).join(' | ')}\n`;
   if (q.type === 'num') s += `${ind}  Answer to ${q.answer.dp} decimal places${q.answer.unit ? ', unit ' + q.answer.unit : ''}\n`;
+  // (fill: the solver answers with an array, one entry per gap in order: a number, or the index of the choice)
+  if (q.type === 'fill') { let g = 0; s += `${ind}  Statement${q.unit ? ' (' + q.unit + ')' : ''}; answer "a" as an array, one entry per gap G0, G1, ... in order:\n` + q.lines.map(l => `${ind}   ${l.t}: ${l.head ? '' : l.gap ? (Array.isArray(l.gap.choose) ? `G${g++} choose ${l.gap.choose.map((c, i) => i + '=' + c).join(' | ')}` : `G${g++} number to ${l.gap.dp || 0} decimal places`) : (l.v == null ? '' : l.v)}`).join('\n') + '\n'; }
   return s;
 }
 parts.forEach(p => { const d = D[p]; (d.questions || []).filter(want).forEach(q => console.log(fmt(q)));

@@ -10,9 +10,11 @@ parts.forEach(p => { require(path.join(__dirname, '..', '..', paper, 'data', p +
 let ok = 0, n = 0; const bad = [], flags = [];
 all.forEach(q => { const s = sol[q.id]; if (!s) return; n++;
   const k = q.answer; let same;
-  if (q.type === 'num') same = Number.isFinite(Number(s.a)) && Math.abs(Number(s.a) - k.value) <= 0.5 * Math.pow(10, -k.dp) + 1e-9;
+  if (q.type === 'fill') { const gl = q.lines.filter(l => l.gap).map(l => l.gap), a = [].concat(s.a); const E = require('../../shared/engine.js');
+    same = a.length === gl.length && gl.every((g, i) => E.gapRight(g, a[i])); }
+  else if (q.type === 'num') same = Number.isFinite(Number(s.a)) && Math.abs(Number(s.a) - k.value) <= 0.5 * Math.pow(10, -k.dp) + 1e-9;
   else { const a = q.type === 'mr' ? [].concat(s.a).sort((x, y) => x - y) : s.a; same = JSON.stringify(a) === JSON.stringify(k); }
-  if (same) ok++; else bad.push(`${q.id} key ${JSON.stringify(q.type === 'num' ? k.value : k)} solver ${JSON.stringify(s.a)}${s.flag ? ' | ' + s.flag : ''}`);
+  if (same) ok++; else bad.push(`${q.id} key ${JSON.stringify(q.type === 'num' ? k.value : q.type === 'fill' ? q.lines.filter(l => l.gap).map(l => l.gap.choose ? l.gap.answer : l.gap.value) : k)} solver ${JSON.stringify(s.a)}${s.flag ? ' | ' + s.flag : ''}`);
   if (s.flag) flags.push(q.id + ': ' + s.flag); });
 const missing = Object.keys(sol).filter(id => !all.some(q => q.id === id));
 console.log('compared', n, 'agree', ok, 'disagree', bad.length); bad.forEach(x => console.log('  DIFF', x)); flags.forEach(x => console.log('  flag', x));

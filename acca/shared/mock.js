@@ -52,6 +52,7 @@
         ${rule('eye', 'No answers are shown until you submit. You can move between questions and flag them.')}
         ${rule('clock', 'Leaving the page keeps your answers, and the clock runs on.')}
       </ul>
+      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section B only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / (X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks)) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
       ${plan.full ? '' : `<p class="note-box">The full exam needs every area. Until they are all in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for ${X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks} marks)${plan.mtq < X.mtq ? `; Section B's multi-task questions come from area ${(X.mtqAreas || []).map(a => a.toUpperCase()).join(', ')}` : ''}.</p>`}`;
     document.getElementById('go').onclick = () => {
       const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
@@ -60,13 +61,26 @@
       run = { seed, plan, full: plan.full, start: Date.now(), minutes: plan.minutes, items: paper.items.map(it => ({ s: it.section, id: it.section === 'A' ? it.q.id : it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
       save(); exam();
     };
+    // Section B by itself: the exam's number of multi-task questions at the exam's pace (marks per minute), drawn from
+    // every area that has one, so the long questions can be practised without a whole paper. Kept apart from the mocks
+    // that count towards readiness (kind 'B')
+    const gb = document.getElementById('go-b');
+    if (gb) gb.onclick = () => {
+      const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
+      const areas = Array.from(new Set(b.mtq.map(x => x.area))), w = {}; areas.forEach(a => { w[a] = 1; });
+      const n = Math.min(X.mtq, b.mtq.length), perQ = Math.round(X.minutes * X.mtqMarks / (X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks));
+      const rnd = E.rng(seed), pick = E.shuffle(b.mtq, rnd).slice(0, n);
+      paper = { seed, plan: { otq2: 0, otq1: 0, mtq: n }, items: pick.map(x => ({ m: x.m, area: x.area, section: 'B' })) };
+      run = { kind: 'B', seed, plan: paper.plan, full: false, start: Date.now(), minutes: perQ * n, items: paper.items.map(it => ({ s: 'B', id: it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
+      save(); exam();
+    };
   }
   const save = () => A.put(A.RUN, run);
   const left = () => run.start + run.minutes * 60000 - Date.now();
   const mmss = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
   function exam() {
-    title.textContent = run.full ? 'Mock exam' : 'Mini mock';
+    title.textContent = run.kind === 'B' ? 'Section B practice' : run.full ? 'Mock exam' : 'Mini mock';
     timeEl.hidden = false;
     clearInterval(tick);
     const t = () => { const l = left(); timeEl.textContent = mmss(l); timeEl.classList.toggle('low', l < 5 * 60000); if (l <= 0) submit(true); };
@@ -108,7 +122,7 @@
         if (it.section === 'A') run.resps[i] = r; else { run.resps[i] = Array.isArray(run.resps[i]) ? run.resps[i] : it.m.items.map(() => null); run.resps[i][k] = r; }
         save();
         // (a tap for each pick, as in practice)
-        if (q.type !== 'num') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
+        if (q.type !== 'num' && q.type !== 'fill') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
         const nb = page.querySelector(`.mock-nav [data-k="${i}"]`); if (nb) nb.classList.toggle('done', isDone(i));
       } });
     });
@@ -129,7 +143,7 @@
     blurNow();
     clearInterval(tick); timeEl.hidden = true;
     const X = b.P.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
-    const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
+    const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, ...(run.kind ? { kind: run.kind } : {}), pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
     A.addMock(rec);
     A.sound.done(res.pass);
     const done = { paper, resps: run.resps };

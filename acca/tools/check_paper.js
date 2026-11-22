@@ -66,7 +66,10 @@ function checkQ(q, where, partId, inMtq) {
     else if (outcomes.get(q.o).part !== partId) err(where, `outcome ${q.o} is not in part ${partId}`);
     if (!new RegExp(`^${q.o}-\\d{2}$`).test(q.id)) err(where, 'id must be <outcome>-NN');
   }
-  if (MA ? (inMtq ? ![1, 2, 3, 4].includes(q.marks) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2) err(where, MA ? 'marks: 2 in Section A, 1-4 for a task' : 'marks must be 1 or 2');
+  // (MA and FA: a task of a multi-task question may be large, as the specimens set them: a statement to complete for up
+  // to all but 4 of the question's marks; whole marks)
+  const taskMax = BT.meta.exam.mtqMarks - 4;
+  if (MA ? (inMtq ? !(Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= taskMax) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2) err(where, MA ? `marks: 2 in Section A, 1-${taskMax} for a task` : 'marks must be 1 or 2');
   if (q.table != null) checkTable(q.table, where);
   if (q.chart != null) checkChart(q.chart, where);
   if (![1, 2, 3].includes(q.diff)) err(where, 'diff must be 1, 2 or 3');
@@ -106,7 +109,9 @@ function checkQ(q, where, partId, inMtq) {
     if (!new RegExp(`\\b${N}\\b`).test(q.stem)) err(where, `mr stem must say ${N}`);
     wrongAll(a);
   } else if (q.type === 'match') {
-    if (!Array.isArray(q.rows) || q.rows.length < 2 || q.rows.length > 4 || !q.rows.every(isStr)) return err(where, 'match needs 2-4 rows');
+    // (MA and FA's multi-task questions use long Yes/No grids, up to 16 rows, as the specimens do)
+    const maxRows = MA && inMtq ? 16 : 4;
+    if (!Array.isArray(q.rows) || q.rows.length < 2 || q.rows.length > maxRows || !q.rows.every(isStr)) return err(where, `match needs 2-${maxRows} rows`);
     if (!Array.isArray(q.cols) || q.cols.length < 2 || q.cols.length > 4 || !q.cols.every(isStr)) return err(where, 'match needs 2-4 cols');
     if (!Array.isArray(q.answer) || q.answer.length !== q.rows.length || !q.answer.every(i => Number.isInteger(i) && i >= 0 && i < q.cols.length)) err(where, 'match answer: a col per row');
   } else if (q.type === 'num') {
@@ -114,6 +119,23 @@ function checkQ(q, where, partId, inMtq) {
     if (!a || !Number.isFinite(a.value) || !Number.isInteger(a.dp) || a.dp < 0 || a.dp > 4) return err(where, 'num answer { value, dp, unit }');
     if (Number(a.value.toFixed(a.dp)) !== a.value) err(where, 'num value is not rounded to dp');
     if (!Array.isArray(q.steps) || !q.steps.length) err(where, 'num needs steps');
+  } else if (q.type === 'fill') {
+    // A statement or working with gaps (FORMAT.md "Fill"): multi-task questions of MA and FA only
+    if (!MA || !inMtq) return err(where, 'fill only in a multi-task question of MA or FA');
+    if (!Array.isArray(q.lines) || q.lines.length < 3 || q.lines.length > 30) return err(where, 'fill needs 3-30 lines');
+    let gaps = 0;
+    q.lines.forEach((l, k) => {
+      if (!l || !isStr(l.t)) return err(where, `line ${k}: t`);
+      if (BANNED.test(l.t)) err(where, `banned text: ${l.t.slice(0, 40)}`);
+      if (!l.gap) return;
+      gaps++;
+      const g = l.gap;
+      if (Array.isArray(g.choose)) { if (g.choose.length < 2 || g.choose.length > 4 || !g.choose.every(isStr) || !Number.isInteger(g.answer) || g.answer < 0 || g.answer >= g.choose.length) err(where, `line ${k}: choose needs 2-4 labels and an answer index`); }
+      else if (!Number.isFinite(g.value) || (g.dp != null && (!Number.isInteger(g.dp) || g.dp < 0 || g.dp > 4)) || Number(g.value.toFixed(g.dp || 0)) !== g.value) err(where, `line ${k}: gap { value, dp } rounded to dp`);
+    });
+    if (gaps < 2) err(where, 'fill needs 2 or more gaps');
+    if (gaps > q.marks * 4) warn(where, `${gaps} gaps for ${q.marks} marks: under a quarter mark a gap`);
+    if (!Array.isArray(q.steps) || !q.steps.length) err(where, 'fill needs steps (the working)');
   } else err(where, `unknown type ${q.type}`);
   const live = Array.isArray(q.rev) && q.rev.includes('solve') && q.rev.includes('fact');
   if (!inMtq) {
