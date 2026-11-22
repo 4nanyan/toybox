@@ -1225,3 +1225,412 @@
       why: "The maker pays according to the note's terms. An endorser who excluded recourse and a drawee who never accepted are not liable. The drawer is liable if the bill is dishonoured.",
       rev: []
     },
+    // c1f: documentary letters of credit
+    {
+      id: "c1f-01", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "Under a documentary credit, the seller who is to be paid is the ________.\nWhich word correctly completes this sentence?",
+      options: ["applicant", "issuing bank", "beneficiary"],
+      answer: 2,
+      wrong: { 0: "The applicant is the buyer, who asks its bank to open the credit.", 1: "The issuing bank promises to pay; it is not the party paid." },
+      why: "The credit is opened in favour of the seller, who is its beneficiary.",
+      rev: []
+    },
+    {
+      id: "c1f-02", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "A bank that adds its own promise to pay to a credit opened by another bank is a ________ bank.\nWhich word correctly completes this sentence?",
+      options: ["confirming", "advising", "collecting"],
+      answer: 0,
+      wrong: { 1: "An advising bank only passes the credit on to the seller, without promising to pay.", 2: "A collecting bank handles documents for collection and gives no promise to pay." },
+      why: "Confirmation gives the seller a second bank's promise, often from a bank in its own country.",
+      rev: []
+    },
+    {
+      id: "c1f-03", o: "c1f", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? Under UCP 600, a documentary credit is irrevocable even if it does not say so.",
+      options: ["True", "False"],
+      answer: 0,
+      wrong: { 1: "UCP 600 treats every credit as irrevocable, whether or not it says so." },
+      why: "Under UCP 600 a credit is irrevocable: it cannot be amended or cancelled without the agreement of the beneficiary and the banks bound by it.",
+      rev: []
+    },
+    {
+      id: "c1f-04", o: "c1f", type: "mc", marks: 1, diff: 2,
+      stem: "Why does a bank paying under a documentary credit look at documents rather than goods?",
+      options: [
+        "It owns the goods while they are at sea",
+        "The buyer has already checked the goods",
+        "Its promise is to pay against complying documents"
+      ],
+      answer: 2,
+      wrong: { 0: "The bank holds the bill of lading as security, but that does not make it the owner obliged to check the goods.", 1: "The buyer usually has not seen the goods when the bank pays." },
+      why: "Under the autonomy principle the credit is separate from the sale: the bank's promise is to pay when the documents comply on their face.",
+      rev: []
+    },
+    {
+      id: "c1f-05", o: "c1f", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO documents are commonly required under a documentary credit?",
+      options: ["A bill of lading", "The buyer's latest annual accounts", "A commercial invoice"],
+      answer: [0, 2],
+      wrong: { 1: "The buyer's accounts concern its own bank, not what the seller must present." },
+      why: "A credit usually calls for transport documents such as a bill of lading, a commercial invoice and often an insurance document.",
+      rev: []
+    },
+    {
+      id: "c1f-06", o: "c1f", type: "match", marks: 1, diff: 1,
+      stem: "Match each role in a documentary credit to the party that plays it.",
+      rows: [
+        "Tells the seller of the credit, without promising to pay",
+        "Asks its bank to open the credit",
+        "Opens the credit and promises to pay"
+      ],
+      cols: ["Applicant", "Issuing bank", "Advising bank"],
+      answer: [2, 0, 1],
+      why: "The buyer (applicant) asks; the issuing bank opens the credit and promises; the advising bank passes it on without adding a promise.",
+      rev: []
+    },
+    {
+      id: "c1f-07", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin Fabrics sells cloth to Ulverston Ltd, payable by an irrevocable credit from Vale Bank. Tamsin presents documents that comply with the credit. Ulverston then tells Vale Bank the cloth is the wrong colour and asks it not to pay. Which statement is correct?",
+      options: [
+        "Vale Bank must refuse, as the buyer has complained",
+        "Vale Bank must inspect the cloth before deciding",
+        "Vale Bank may pay only part of the price",
+        "Vale Bank must pay Tamsin, as the documents comply"
+      ],
+      answer: 3,
+      wrong: { 0: "The buyer's complaint about the goods does not affect the bank's promise.", 1: "Banks deal in documents, not goods, and have no duty to inspect.", 2: "Complying documents entitle the seller to the full amount of the credit." },
+      why: "The credit is separate from the sale. The bank pays against complying documents; Ulverston's complaint is a claim against Tamsin under the sale contract.",
+      rev: []
+    },
+    {
+      id: "c1f-08", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "A credit requires a bill of lading showing shipment by 15 May. The seller, Wexley Metals, presents a bill showing shipment on 18 May. What may the bank do?",
+      options: [
+        "Refuse to pay, as the documents do not comply",
+        "It must pay, as three days is a minor difference",
+        "It must pay but may deduct interest for the delay",
+        "It must ask the carrier why loading was late before deciding"
+      ],
+      answer: 0,
+      wrong: { 1: "The bank is not required to accept documents that do not meet the credit's terms.", 2: "The credit gives no right to pay a reduced sum for late shipment.", 3: "The bank checks the documents on their face; it need not investigate the facts behind them." },
+      why: "Under the rule of strict compliance the bank may refuse documents that do not meet the credit's terms; a late shipment date is a clear discrepancy.",
+      rev: []
+    },
+    {
+      id: "c1f-09", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about documentary credits.\n1. A confirmed credit gives the seller the promise of a second bank as well as that of the issuing bank.\n2. An advising bank becomes liable to pay the seller simply by passing the credit on.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: advising alone adds no promise to pay.", 2: "Statement 2 is wrong: only confirmation makes a second bank liable.", 3: "Statement 1 is correct: that is what confirmation adds." },
+      why: "A confirming bank adds its own promise to pay. An advising bank only passes on the credit and checks that it appears genuine, without promising to pay.",
+      rev: []
+    },
+    {
+      id: "c1f-10", o: "c1f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about a documentary credit are correct?",
+      options: [
+        "The buyer may cancel it once the seller has shipped",
+        "It is separate from the contract of sale it pays for",
+        "The bank must check that the goods match the invoice",
+        "It removes any need for a contract of sale",
+        "The bank checks the documents on their face"
+      ],
+      answer: [1, 4],
+      wrong: { 0: "The credit is irrevocable without the beneficiary's agreement.", 2: "The bank deals only in documents and does not check the goods.", 3: "The credit is a way of paying under a sale contract, which still governs the goods." },
+      why: "Under the autonomy principle the credit stands apart from the sale, and the bank examines the documents on their face to see whether they comply.",
+      rev: []
+    },
+    {
+      id: "c1f-11", o: "c1f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about documentary credits true or false?",
+      rows: [
+        "The issuing bank's promise depends on the buyer being satisfied with the goods",
+        "A bank that holds the bill of lading can control the goods until it is reimbursed",
+        "A credit under UCP 600 can be amended without the beneficiary's agreement",
+        "A seller who knowingly presents false documents may be refused payment"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 0, 1, 0],
+      why: "The bank's promise turns on documents, not the buyer's satisfaction. Holding the bill of lading, a document of title, gives the bank security. A UCP 600 credit cannot be amended without the beneficiary, and the seller's own fraud is an exception to payment.",
+      rev: []
+    },
+    {
+      id: "c1f-12", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a reason why sellers in international trade ask to be paid by documentary credit?",
+      options: [
+        "They gain a bank's promise of payment",
+        "They are paid once they present complying documents",
+        "They need not ship the goods before being paid",
+        "They need not rely only on a distant buyer's ability to pay"
+      ],
+      answer: 2,
+      wrong: { 0: "A bank's promise is the main attraction of a credit for a seller.", 1: "Payment follows the presentation of complying documents, not the buyer's approval of the goods.", 3: "The bank's promise replaces reliance on the buyer alone." },
+      why: "The seller must ship the goods to obtain the bill of lading the credit requires, so it is paid only after shipment, against the documents.",
+      rev: []
+    },
+    {
+      id: "c1f-13", o: "c1f", type: "mc", marks: 2, diff: 1,
+      stem: "Xanthe Spices has shipped goods to be paid for under a documentary credit and holds the bill of lading. What should she do next to be paid?",
+      options: [
+        "Send samples of the goods to the issuing bank",
+        "Present the documents the credit lists to the bank named in it",
+        "Ask the buyer to sign that the goods have arrived",
+        "Wait until the buyer has resold the goods"
+      ],
+      answer: 1,
+      wrong: { 0: "Banks deal in documents, not goods or samples.", 2: "Payment does not depend on the buyer confirming arrival.", 3: "The buyer's resale has nothing to do with the bank's promise." },
+      why: "The seller is paid by presenting the documents the credit requires, within its time limits, to the nominated or issuing bank.",
+      rev: []
+    },
+    {
+      id: "c1f-14", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Why might a seller want a credit confirmed by a bank in its own country?",
+      options: [
+        "The buyer then loses the right to sue for faulty goods",
+        "The issuing bank's promise is then cancelled",
+        "It no longer needs to ship the goods",
+        "It then has a promise from a local bank it can claim against at home"
+      ],
+      answer: 3,
+      wrong: { 0: "The buyer's rights under the sale contract are unaffected by confirmation.", 1: "Confirmation adds a promise; the issuing bank remains bound.", 2: "The seller must still ship and present the documents." },
+      why: "A confirming bank adds its own promise, so the seller can be paid by a bank it knows, under its own law, without relying only on a foreign bank.",
+      rev: []
+    },
+    {
+      id: "c1f-15", o: "c1f", type: "match", marks: 2, diff: 2,
+      stem: "Calloway Ltd buys goods from abroad. Match each party to its role in the documentary credit.",
+      rows: [
+        "Yardley Bank, in the buyer's country, which opens the credit",
+        "Zenda Bank, in the seller's country, which adds its own promise to pay",
+        "Abbot Bank, which passes the credit on without promising anything",
+        "Calloway Ltd"
+      ],
+      cols: ["Applicant", "Issuing bank", "Advising bank", "Confirming bank"],
+      answer: [1, 3, 2, 0],
+      why: "The buyer is the applicant; the bank opening the credit issues it; a bank adding its own promise confirms it; a bank passing it on without promise advises it.",
+      rev: []
+    },
+    // c1g: letters of comfort
+    {
+      id: "c1g-01", o: "c1g", type: "mc", marks: 1, diff: 1,
+      stem: "A ________ is a binding promise to pay a borrower's debt if the borrower fails to pay.\nWhich word(s) correctly complete this sentence?",
+      options: ["letter of comfort", "guarantee", "debenture"],
+      answer: 1,
+      wrong: { 0: "A letter of comfort usually reassures without a binding promise to pay.", 2: "A debenture records a company's own borrowing, not a promise to pay someone else's debt." },
+      why: "A guarantor promises to answer for another person's debt if that person defaults, and the lender can enforce that promise.",
+      rev: []
+    },
+    {
+      id: "c1g-02", o: "c1g", type: "mc", marks: 1, diff: 2,
+      stem: "In Kleinwort Benson v Malaysia Mining Corporation, the letter of comfort was held to be a statement of present ________, not a contractual promise.\nWhich word correctly completes this sentence?",
+      options: ["policy", "debt", "value"],
+      answer: 0,
+      wrong: { 1: "The parent did not admit any debt in the letter.", 2: "The letter did not state the value of anything; it described the parent's policy." },
+      why: "The court read the parent's words as describing its policy at the time, not as a promise about what it would do in future, so there was no contractual liability.",
+      rev: []
+    },
+    {
+      id: "c1g-03", o: "c1g", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? A letter of comfort can never be a binding contract, whatever its wording.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "Clear words of promise and an intention to be bound can make a letter of comfort binding." },
+      why: "Whether a letter of comfort binds depends on its wording and the parties' intention to create legal relations; most do not, but some can.",
+      rev: []
+    },
+    {
+      id: "c1g-04", o: "c1g", type: "mc", marks: 1, diff: 1,
+      stem: "Who usually writes a letter of comfort to a lender?",
+      options: ["The lender's own regulator", "The borrower's auditor", "A parent company of the borrower"],
+      answer: 2,
+      wrong: { 0: "A regulator supervises the lender; it does not reassure it about one borrower.", 1: "An auditor reports on accounts; it does not give comfort about repayment." },
+      why: "Letters of comfort are typically given by a parent company to a bank lending to one of its subsidiaries.",
+      rev: []
+    },
+    {
+      id: "c1g-05", o: "c1g", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO are reasons a parent company may prefer to give a letter of comfort rather than a guarantee?",
+      options: [
+        "It usually avoids taking on a binding liability",
+        "It gives the lender stronger legal rights",
+        "It may leave the parent's own borrowing capacity less affected"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "A letter of comfort gives the lender weaker rights than a guarantee, not stronger." },
+      why: "A letter of comfort usually creates no binding liability, so the parent avoids a commitment that could weigh on its own accounts and borrowing.",
+      rev: []
+    },
+    {
+      id: "c1g-06", o: "c1g", type: "match", marks: 1, diff: 1,
+      stem: "Match each wording to what it most likely is.",
+      rows: [
+        "'We undertake to pay Grimley Ltd's debt to you if it does not'",
+        "'It is our present policy that Grimley Ltd meets its debts'"
+      ],
+      cols: ["A letter of comfort", "A guarantee"],
+      answer: [1, 0],
+      why: "An undertaking to pay if the borrower does not is a guarantee. A statement of present policy is the typical wording of a letter of comfort.",
+      rev: []
+    },
+    {
+      id: "c1g-07", o: "c1g", type: "mc", marks: 2, diff: 2,
+      stem: "Hallgarth plc wrote to a bank lending to its subsidiary: 'It is our policy to ensure that our subsidiary is always in a position to meet its liabilities.' This was true at the time. Hallgarth later changed its policy and the subsidiary failed. Which is most likely correct?",
+      options: [
+        "Hallgarth is liable as guarantor for the whole debt",
+        "Hallgarth is probably not liable, as the letter stated policy rather than a promise",
+        "Hallgarth is liable because any letter to a bank is a contract",
+        "The bank can sue Hallgarth's directors personally for the debt"
+      ],
+      answer: 1,
+      wrong: { 0: "The letter contains no promise to pay if the subsidiary defaults.", 2: "A letter binds only if the parties intended legal relations and it contains a promise.", 3: "The directors made no personal promise and are not parties to the loan." },
+      why: "As in Kleinwort Benson v Malaysia Mining Corporation, a true statement of present policy is not a promise about the future, so a later change of policy breaks no contract.",
+      rev: []
+    },
+    {
+      id: "c1g-08", o: "c1g", type: "mc", marks: 2, diff: 3,
+      stem: "Iverson plc's letter of comfort told a bank that it was Iverson's policy to support its subsidiary's borrowing. In fact Iverson's board had already decided, before writing, to withdraw that support. Which statement is correct?",
+      options: [
+        "The bank can claim nothing, as letters of comfort never give rise to any claim",
+        "Iverson is liable as guarantor in every case of this kind",
+        "The bank may have a claim, because the statement was untrue when it was made",
+        "The bank may claim only if Iverson later changed its policy again"
+      ],
+      answer: 2,
+      wrong: { 0: "A false statement of present fact can give a claim even where there is no binding promise.", 1: "The letter still contains no promise to pay, so it is not a guarantee.", 3: "What matters is that the statement was untrue when made, not later changes." },
+      why: "A statement of present policy is a statement of fact. If it was untrue when made and the bank relied on it, the bank may have a claim for that false statement.",
+      rev: []
+    },
+    {
+      id: "c1g-09", o: "c1g", type: "mc", marks: 2, diff: 1,
+      stem: "Consider these statements.\n1. A guarantee makes the guarantor liable if the borrower fails to pay.\n2. A letter of comfort may carry moral force even if it is not legally binding.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: ignoring a letter of comfort can harm the writer's standing.", 1: "Statement 1 is also correct: that is what a guarantee does.", 3: "Both statements are correct." },
+      why: "A guarantee is a binding promise to pay on default. A letter of comfort may not bind, but a parent that ignores it risks its reputation with lenders.",
+      rev: []
+    },
+    {
+      id: "c1g-10", o: "c1g", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about letters of comfort are correct?",
+      options: [
+        "They are often given by a parent for a subsidiary's borrowing",
+        "They are always cheaper for the lender than a guarantee",
+        "They transfer the loan to the parent company",
+        "Ignoring one can harm the writer's reputation with lenders",
+        "Lenders are required by law to accept them"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "A lender relying on comfort takes more risk, and often charges more, not less.", 2: "The subsidiary remains the borrower; the letter only reassures the lender.", 4: "No lender is bound to accept a letter of comfort; it may insist on a guarantee." },
+      why: "Letters of comfort are typically given by parents for subsidiaries' loans. Even when not binding, breaking them damages the writer's standing with banks.",
+      rev: []
+    },
+    {
+      id: "c1g-11", o: "c1g", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements true or false?",
+      rows: [
+        "A guarantee gives the lender a legal claim against the guarantor if the borrower defaults",
+        "In Kleinwort Benson v Malaysia Mining Corporation, the parent was held liable for the subsidiary's debt",
+        "Words such as 'we will ensure that it repays you' make a binding promise more likely",
+        "A letter of comfort becomes binding as soon as the lender relies on it"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "A guarantee is enforceable. In Kleinwort Benson the parent was not liable. Promissory words point towards a binding contract, but reliance alone does not turn a statement of policy into a promise.",
+      rev: []
+    },
+    {
+      id: "c1g-12", o: "c1g", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT usually true of a letter of comfort?",
+      options: [
+        "It reassures a lender about a borrower",
+        "It is often written by a parent company",
+        "It gives the lender a legal right to repayment from the writer",
+        "Its legal effect depends on its wording"
+      ],
+      answer: 2,
+      wrong: { 0: "Reassurance is the purpose of a letter of comfort.", 1: "Parents commonly write them for their subsidiaries.", 3: "The wording, and the intention it shows, decides whether it binds." },
+      why: "A typical letter of comfort states awareness or policy and gives no enforceable right to be repaid by the writer; that is what a guarantee does.",
+      rev: []
+    },
+    {
+      id: "c1g-13", o: "c1g", type: "mc", marks: 2, diff: 1,
+      stem: "Juno Bank is asked to lend to Kirby Ltd with only a letter of comfort from Kirby's parent. If Juno wants a legal right to be repaid by the parent should Kirby default, what should it do?",
+      options: [
+        "Accept the letter, as it has the same effect",
+        "Ask Kirby's auditors to countersign the letter",
+        "Insist on a guarantee from the parent",
+        "Rely on a court treating the letter as a guarantee"
+      ],
+      answer: 2,
+      wrong: { 0: "A typical letter of comfort does not give the same rights as a guarantee.", 1: "The auditors' signature would add no promise to pay.", 3: "Courts usually treat a statement of policy as no promise at all, so this is a gamble." },
+      why: "Only a binding promise to pay on default, such as a guarantee, gives the lender a sure legal claim against the parent.",
+      rev: []
+    },
+    {
+      id: "c1g-14", o: "c1g", type: "mc", marks: 2, diff: 1,
+      stem: "What is the main legal difference between a guarantee and a typical letter of comfort?",
+      options: [
+        "A guarantee must come from a bank; a letter of comfort from a parent",
+        "A letter of comfort is binding only if it is made by deed",
+        "A guarantee covers only interest, not the loan itself",
+        "A guarantee is a binding promise; a letter of comfort usually is not"
+      ],
+      answer: 3,
+      wrong: { 0: "Anyone, including a parent company, may give a guarantee.", 1: "Whether a letter of comfort binds depends on its wording and intention, not on a deed.", 2: "A guarantee usually covers the whole debt, capital and interest." },
+      why: "The guarantor is bound to pay if the borrower defaults. A letter of comfort usually lacks the promise and intention needed for a binding contract.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-c1-01", area: "c", o: ["c1a", "c1f"],
+      scenario: "Marisol Tiles, in one State, sells 2,000 boxes of floor tiles to Northgate Interiors, in another. Payment is by an irrevocable documentary credit opened by Northgate's bank, Orme Bank, and confirmed by Pelham Bank in Marisol's State. The credit calls for a clean shipped bill of lading dated no later than 10 March, a commercial invoice and an insurance certificate. The carrier issues an order bill of lading dated 8 March, showing the boxes loaded on board in apparent good order. Marisol presents the documents, which match the credit, to Pelham Bank. Northgate then tells Orme Bank that it has heard the tiles are poor and asks it not to pay.",
+      items: [
+        {
+          id: "mtq-c1-01-1", type: "match", marks: 2, diff: 2,
+          stem: "Is each of the following statements about the parties correct?",
+          rows: [
+            "Northgate Interiors is the applicant",
+            "Pelham Bank has promised to pay Marisol against complying documents",
+            "Orme Bank is only an advising bank",
+            "Marisol Tiles is the beneficiary"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 0],
+          why: "The buyer applies for the credit and the seller benefits from it. Orme opened the credit, so it is the issuing bank, and Pelham, by confirming, added its own promise.",
+          rev: []
+        },
+        {
+          id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "Can the banks refuse to pay because of Northgate's complaint?",
+          options: [
+            "Yes, as the buyer's complaint suspends the credit",
+            "Yes, but only until the tiles have been inspected",
+            "No, as the banks pay against complying documents, not on the goods' quality",
+            "No, but Marisol must give the banks security for the price"
+          ],
+          answer: 2,
+          wrong: { 0: "An irrevocable credit is not suspended by a complaint from the buyer.", 1: "Banks have no duty to inspect the goods and do not wait for an inspection.", 3: "Complying documents entitle Marisol to payment without further conditions." },
+          why: "Under the autonomy principle the credit is separate from the sale. The documents comply and no fraud by Marisol is shown, so the banks must pay; Northgate's complaint lies against Marisol.",
+          rev: []
+        },
+        {
+          id: "mtq-c1-01-3", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO statements about the bill of lading in this case are correct?",
+          options: [
+            "It is the contract of sale between Marisol and Northgate",
+            "It is a receipt showing the boxes appeared in good order when loaded",
+            "It is claused, so the banks must reject it",
+            "It can be endorsed to pass the right to take delivery of the tiles",
+            "It lets anyone with a copy collect the tiles"
+          ],
+          answer: [1, 3],
+          wrong: { 0: "A bill of lading concerns the carriage; the sale contract is separate.", 2: "It records apparent good order, so it is a clean bill.", 4: "The carrier delivers against an original bill, not a copy." },
+          why: "As a receipt the bill records the goods' apparent good order, making it clean. As an order bill it is a document of title that passes by endorsement and delivery.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
+};

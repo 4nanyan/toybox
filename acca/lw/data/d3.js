@@ -278,7 +278,7 @@
       answer: 1,
       wrong: { 0: "Limited liability needs a company or a limited partner; a sole trader has neither.", 2: "There is no one to share with: the sole trader alone owes the debts." },
       why: "A sole trader's business is not a separate person, so the owner is personally liable for all its debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "Registration gives a company its own legal personality, distinct from its members." },
       why: "On registration a company becomes a legal person able to own property, make contracts and be sued in its own name.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -296,7 +296,7 @@
       answer: 2,
       wrong: { 0: "Creditors are owed money by the company but do not own it.", 1: "Employees work for the company but do not own it as such." },
       why: "Members (shareholders) own a company through their shares; the directors run it on the company's behalf.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-04", o: "d3a", type: "mc", marks: 1, diff: 2,
@@ -305,7 +305,7 @@
       answer: 2,
       wrong: { 0: "A sole trader needs no formality to start.", 1: "An ordinary partnership arises from the facts without registration." },
       why: "A company exists only when it is registered under companies legislation. Sole traders and ordinary partnerships need no formality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-05", o: "d3a", type: "mr", marks: 1, diff: 2,
@@ -318,7 +318,7 @@
       answer: [0, 2],
       wrong: { 1: "Members usually have limited liability, which is an advantage of a company." },
       why: "A company gains limited liability and continuity, but at the cost of publicity, such as filed accounts, and the formalities of company law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-06", o: "d3a", type: "match", marks: 1, diff: 2,
@@ -330,7 +330,7 @@
       cols: ["Sole trader", "Company"],
       answer: [1, 0],
       why: "A company has perpetual succession. A sole trader takes every profit but is personally liable for every debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-07", o: "d3a", type: "mc", marks: 1, diff: 2,
@@ -339,7 +339,7 @@
       answer: 0,
       wrong: { 1: "Limited liability concerns what members risk, not how long the company lasts.", 2: "The veil separates members from the company; it is not the term for continuity." },
       why: "Perpetual succession means a company carries on when members die or sell their shares, until it is formally ended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-08", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: public filing of accounts is a duty of companies.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: owner-managers are often both members and directors." },
       why: "Members and directors hold different roles, but in small companies one person often holds both. Public filing of accounts is a burden of companies, not sole traders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-09", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A sole trader's business is the owner in law. Ordinary partners are liable without limit. A company's shares may be transferred and the company carries on, but it exists only once registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-10", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       answer: 2,
       wrong: { 0: "A sole trader has unlimited liability and the business ends with the owner.", 1: "Partners have unlimited liability, and a partner leaving can dissolve the firm.", 3: "A written agreement does not limit the partners' liability to outsiders." },
       why: "A company gives its members limited liability and continues when shares change hands, which meets both aims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-11", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       answer: [0, 2],
       wrong: { 1: "A sole trader can start without registration as a business form.", 3: "The business is the owner in law and does not have perpetual succession.", 4: "Directors manage companies; a sole trader runs the business personally." },
       why: "A sole trader keeps every profit and carries every debt personally, because the business is not a separate person.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-12", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "Limited liability is a key advantage of a company.", 1: "Perpetual succession is an advantage of a company.", 3: "Transferable shares are an advantage of a company." },
       why: "A company must file accounts publicly, so it loses the privacy that a partnership enjoys. The other options are true advantages of a company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-13", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
       cols: ["Sole trader", "Ordinary partnership", "Company"],
       answer: [2, 1, 0],
       why: "Directors manage a company for its members; ordinary partners share the business and each is liable without limit; a sole trader alone carries the risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-14", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 3,
       wrong: { 0: "Owning all the shares does not make a member liable for the company's debts.", 1: "Being a director does not make Petra liable for the company's contracts.", 2: "The debt is the company's alone, unless Petra gave a personal guarantee." },
       why: "The company is a separate person and owes its own debts. Without a personal guarantee or some ground to lift the veil, the supplier can claim only against the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-15", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "It is the other way round: a company must be registered.", 2: "It is the other way round: members usually have limited liability.", 3: "It is the other way round: a company has perpetual succession." },
       why: "Each partner is an agent of the firm. A member is not an agent of the company merely by owning shares; the company acts through its directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3b: limited liability
@@ -457,7 +457,7 @@
       answer: 1,
       wrong: { 0: "What is already paid is already at risk; the further liability is for what is still unpaid.", 2: "Earnings such as dividends do not set the limit." },
       why: "A member can be made to pay only what is still owed on their shares. Once shares are fully paid, nothing more can be asked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 1, diff: 1,
@@ -466,7 +466,7 @@
       answer: 1,
       wrong: { 0: "Limited liability limits the members' liability, not the company's; the company owes its debts in full." },
       why: "The company must pay its debts from all its assets. It is the members' liability that is limited.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-03", o: "d3b", type: "mc", marks: 1, diff: 1,
@@ -475,7 +475,7 @@
       answer: 2,
       wrong: { 0: "The guarantee is not a yearly charge.", 1: "Joining does not trigger the guarantee; it is payable only on winding up." },
       why: "Members of a guarantee company promise to contribute a set amount towards its debts only if it is wound up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-04", o: "d3b", type: "mc", marks: 1, diff: 2,
@@ -484,7 +484,7 @@
       answer: 1,
       wrong: { 0: "Members risk only their share capital, so most of the risk falls elsewhere.", 2: "Directors are not as a rule liable for the company's debts." },
       why: "Because members' liability is limited, creditors can claim only against the company's assets and lose out if they are not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-05", o: "d3b", type: "mr", marks: 1, diff: 2,
@@ -497,7 +497,7 @@
       answer: [0, 1],
       wrong: { 2: "Limited liability protects members, not creditors; it reduces what the lender can recover." },
       why: "Security over assets gives the lender priority, and a personal guarantee gives it a claim against someone other than the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-06", o: "d3b", type: "match", marks: 1, diff: 2,
@@ -510,7 +510,7 @@
       cols: ["Amount unpaid on shares", "Amount promised on winding up", "No limit"],
       answer: [0, 1, 2],
       why: "Share companies limit liability to unpaid share capital; guarantee companies to the promised amount; unlimited companies set no limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-07", o: "d3b", type: "mc", marks: 1, diff: 2,
@@ -519,7 +519,7 @@
       answer: 0,
       wrong: { 1: "Members are not liable for the company's debts beyond what is unpaid on their shares.", 2: "Lawfully paid dividends do not have to be repaid because the company later fails." },
       why: "With fully paid shares the member's limited liability is used up: no further sum can be asked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-08", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a personal guarantee is the director's own promise.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: members' own assets are protected." },
       why: "Limited liability shields members' personal assets from the company's debts. A personal guarantee is a separate promise the guarantor must honour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-09", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -537,7 +537,7 @@
       answer: 1,
       wrong: { 0: "Her shares are partly paid, so the unpaid part can still be called.", 2: "7,500 is what she has already paid, not what is unpaid.", 3: "10,000 is the full share price, of which most is already paid." },
       why: "25 cents a share is unpaid on 10,000 shares: 2,500. That is the limit of her liability as a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-10", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Guarantee companies usually have no share capital. Members' liability is limited, not full. An unlimited company is still a separate person. Companies file accounts that creditors can inspect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-11", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
       answer: [0, 2],
       wrong: { 1: "Limited liability keeps creditors away from members' own assets.", 3: "Directors are not liable for company debts merely by being directors.", 4: "Private companies limited by shares or guarantee also have it." },
       why: "Limited liability caps what members can be asked to pay; the company owes its debts in full. Because creditors depend on company assets, the law restricts returning capital to members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-12", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -580,7 +580,7 @@
       answer: 3,
       wrong: { 0: "A personal guarantee gives a claim against the guarantor.", 1: "Security gives priority over the assets charged.", 2: "Filed accounts help the supplier judge the company's strength." },
       why: "Members of a limited company are not liable for its debts beyond their unpaid share capital, so a creditor cannot simply claim from a member.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-13", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -594,7 +594,7 @@
       answer: 2,
       wrong: { 0: "Members of a guarantee company owe the amount they guaranteed on winding up.", 1: "His liability is capped at the amount he guaranteed.", 3: "Directors and members are not liable in equal shares for the debts." },
       why: "In a company limited by guarantee each member's liability is the amount they promised to pay on winding up: here up to 50.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-14", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Fully paid members owe nothing more, and employees are not liable for company debts. A guarantor is bound by the guarantee, and a member must pay what is unpaid on partly paid shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-15", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       answer: 1,
       wrong: { 0: "Limited liability caps loss; it does not promise any return.", 2: "Management belongs to the directors; limited liability gives no right to manage.", 3: "The company's assets belong to the company, not the members." },
       why: "Investors can buy shares knowing their risk is capped at the price of the shares, which makes it easier for companies to raise capital from many people.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3c: kinds of company
@@ -633,7 +633,7 @@
       answer: 1,
       wrong: { 0: "A private company may not offer its shares to the public.", 2: "Guarantee companies usually have no shares to offer." },
       why: "The right to offer shares to the public marks out a public company from a private one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-02", o: "d3c", type: "mc", marks: 1, diff: 1,
@@ -642,7 +642,7 @@
       answer: 1,
       wrong: { 0: "Listing is a choice; many public companies have no listing." },
       why: "A listed company must be public, but being public does not require a listing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-03", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -651,7 +651,7 @@
       answer: 1,
       wrong: { 0: "A corporation aggregate has many members at once.", 2: "A sole trader is a person in business alone, not a corporation." },
       why: "A corporation sole is a single office with legal personality that passes from one holder to the next.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-04", o: "d3c", type: "mc", marks: 1, diff: 1,
@@ -660,7 +660,7 @@
       answer: 2,
       wrong: { 0: "Charters are kept for a few bodies, such as old universities and professional bodies.", 1: "Statutory corporations are created only for special public purposes." },
       why: "Most corporations are companies formed simply by registering under companies legislation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-05", o: "d3c", type: "mr", marks: 1, diff: 2,
@@ -673,7 +673,7 @@
       answer: [0, 1],
       wrong: { 2: "Listing is optional for a public company." },
       why: "A public company may raise capital from the public and must have the minimum share capital the law sets. It may, but need not, be listed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-06", o: "d3c", type: "match", marks: 1, diff: 2,
@@ -686,7 +686,7 @@
       cols: ["Chartered", "Statutory", "Registered"],
       answer: [0, 1, 2],
       why: "Chartered corporations come from a charter, statutory ones from a law made for them, and registered companies from registration under companies legislation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-07", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -695,7 +695,7 @@
       answer: 1,
       wrong: { 0: "An associate is one in which another company has influence but not control.", 2: "A branch is part of the same company, not a separate company." },
       why: "Control, such as holding most of the voting rights or being able to appoint most of the board, makes a company a subsidiary of its holding company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-08", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a private company may not offer its shares to the public.", 2: "Only statement 2 is correct.", 3: "Statement 2 is correct: each group company is separate." },
       why: "Offering shares to the public needs a public company, whatever the members want. Every company in a group keeps its own legal personality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-09", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: 3,
       wrong: { 0: "A listing is available only to public companies, so it cannot come first.", 1: "A guarantee company usually has no shares to sell.", 2: "No resolution lets a private company offer shares to the public." },
       why: "Only a public company may offer shares to the public, so Rhee Glass must first re-register as public and meet the minimum share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-10", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "A private company may not offer shares to the public and so cannot be listed. It suits family and owner-managed firms and carries fewer formalities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-11", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       answer: [0, 2],
       wrong: { 1: "An office held by one person at a time is a corporation sole.", 3: "A sole trader is not a corporation, however many staff it has.", 4: "An ordinary partnership is not a corporation." },
       why: "A corporation aggregate is a legal person made up of many members at once, such as a registered company or a chartered body.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-12", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
       answer: 3,
       wrong: { 0: "Offering shares to the public is the defining feature of a public company.", 1: "Public companies must meet a legal minimum share capital.", 2: "Public companies are usually subject to stricter rules." },
       why: "Listing on a stock exchange is optional. A public company may stay unlisted and still offer shares to the public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-13", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 0,
       wrong: { 1: "A public share company would have shareholders and a minimum share capital.", 2: "Members of an unlimited company risk unlimited contributions.", 3: "A share company has shareholders, which Odile does not want." },
       why: "A company limited by guarantee usually has no share capital; its members promise a set amount if it is wound up, which suits charities and clubs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-14", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -788,7 +788,7 @@
       cols: ["Listed public company", "Private company limited by shares", "Company limited by guarantee"],
       answer: [0, 1, 2],
       why: "Exchange trading needs a listed public company; a founder-owned firm with no public offer fits a private share company; a promise on winding up without shares marks a guarantee company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-15", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -802,7 +802,7 @@
       answer: 1,
       wrong: { 0: "A subsidiary is a separate legal person; its holding company is not liable for its debts as a rule.", 2: "Control through most of the voting rights is enough to make Kestrel a subsidiary.", 3: "Corvid's shareholders are two steps removed and have limited liability." },
       why: "Holding most of the votes makes Corvid the holding company, but each company in a group is a separate person, so Kestrel's debts are its own.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3d: separate legal personality
@@ -813,7 +813,7 @@
       answer: 0,
       wrong: { 1: "The memorandum is a document used to form a company, not the name for the separation.", 2: "Privity is a contract rule about who can enforce a contract." },
       why: "Separate personality puts a veil between the company and its members, so outsiders deal with the company itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-02", o: "d3d", type: "mc", marks: 1, diff: 1,
@@ -822,7 +822,7 @@
       answer: 0,
       wrong: { 1: "Salomon decided exactly that: a company is separate even when one person holds nearly all its shares." },
       why: "Mr Salomon held almost all the shares, yet the company was a different person, so he could be its secured creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -831,7 +831,7 @@
       answer: 1,
       wrong: { 0: "Macaura is about a shareholder's lack of insurable interest in company property.", 2: "Gilford Motor is about lifting the veil to stop evasion of a promise." },
       why: "Mr Lee owned nearly all the shares and was governing director, yet he was also the company's employee as its pilot.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-04", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -844,7 +844,7 @@
       answer: 1,
       wrong: { 0: "The case did not turn on how the fire started.", 2: "Mr Macaura insured the timber himself; the company's payments were not the issue." },
       why: "The company owned the timber, so the shareholder had no insurable interest in it, even though he owned all the shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-05", o: "d3d", type: "mr", marks: 1, diff: 2,
@@ -857,7 +857,7 @@
       answer: [0, 1],
       wrong: { 2: "Members own shares; the company owns its assets." },
       why: "As a legal person the company holds its own property and takes part in legal action in its own name.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-06", o: "d3d", type: "match", marks: 1, diff: 2,
@@ -870,7 +870,7 @@
       cols: ["A one-person company is separate", "Members do not own company property", "A controller can be an employee"],
       answer: [0, 1, 2],
       why: "Salomon set the rule of separate personality, Macaura showed members have no interest in company assets, and Lee showed a controller can be employed by the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-07", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -879,7 +879,7 @@
       answer: 1,
       wrong: { 0: "Shareholders are repaid after creditors, so his shares did not give priority.", 2: "Being a director gives no priority in a winding up." },
       why: "Mr Salomon was a secured creditor of the company through his debentures, and the company was a separate person from him, so the security was valid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-08", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -888,7 +888,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: owning shares does not make a member the company's agent.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: perpetual succession keeps the company going." },
       why: "Perpetual succession means members may die or change without ending the company. Members are not its agents just by holding shares; it acts through its directors and other agents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-09", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
       answer: 3,
       wrong: { 0: "Owning all the shares does not make Rowan the owner of the company's lorries.", 1: "Being a director does not give Rowan ownership of company property.", 2: "Rowan's shares are her own property, but the lorry is not." },
       why: "The company is a separate person and owns the lorry. Rowan's creditor may pursue Rowan's own property, such as her shares, but not the company's assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-10", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A company can contract with its members, as Salomon and Lee show, and can be sued. Its debts are its own, and choosing incorporation to limit liability is lawful (Salomon).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-11", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
       answer: [0, 2],
       wrong: { 1: "Mr Salomon was both a member and a secured creditor.", 3: "Members' liability was limited; the creditors bore the loss.", 4: "Salomon applied separate personality to a small, closely held company." },
       why: "The House of Lords held that the company was a distinct person, not Mr Salomon's agent or trustee, even though he held almost all the shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-12", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -945,21 +945,21 @@
       answer: 2,
       wrong: { 0: "Perpetual succession follows from separate personality.", 1: "The company owns its own property.", 3: "Lee v Lee's Air Farming shows a company may employ a shareholder." },
       why: "Because company property belongs to the company, a shareholder has no insurable interest in it (Macaura), so the shareholder's own policy would not pay out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-13", o: "d3d", type: "mc", marks: 2, diff: 3,
-      stem: "Greer Hollins holds 99% of the shares in Hollins Flight Ltd and is its managing director. She is also employed by it as its test pilot, and is killed in a crash at work. Her family claim compensation payable to the dependants of employees. Which statement is correct?",
+      stem: "While Tobias Renn held 98% of the shares in Renn Surveys Ltd and was its sole director, the company gave him a written contract of employment as its chief surveyor, on a salary. He later sells all his shares to Quarry Group, which ends his work without the notice his contract requires, saying a person who controlled the company could never have been its employee. Tobias claims pay in lieu of notice. Which statement is correct?",
       options: [
-        "The claim fails, because Greer could not employ herself",
-        "The claim fails, because a director cannot be an employee",
-        "The claim succeeds, because the company was a separate person able to employ her",
-        "The claim succeeds only for 1% of the sum, the shares she did not own"
+        "The claim fails, because Tobias could not employ himself",
+        "The claim fails, because a director cannot also be an employee",
+        "The claim can succeed, because the company was a separate person able to employ him",
+        "The claim succeeds only for 2% of the sum, the shares he did not own"
       ],
       answer: 2,
-      wrong: { 0: "Greer did not employ herself; the company, a separate person, employed her.", 1: "A director can also hold a contract of employment with the company.", 3: "The claim does not depend on how many shares she held." },
-      why: "As in Lee v Lee's Air Farming, the company was a separate person that could contract with its controller, so Greer was its employee.",
-      rev: []
+      wrong: { 0: "Tobias did not employ himself; the company, a separate person, employed him.", 1: "A director can also hold a contract of employment with the company.", 3: "His rights under the contract do not depend on how many shares he held." },
+      why: "Because a company is a separate person, it can make a contract of employment with the person who controls it, as Lee v Lee's Air Farming shows. Tobias was the company's employee and can enforce his notice term.",
+      rev: ['fact']
     },
     {
       id: "d3d-14", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -972,7 +972,7 @@
       cols: ["The company's", "The members'"],
       answer: [0, 1, 0],
       why: "The company owns its property and owes its debts. The members own their shares, which are their property, not the company's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-15", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -986,7 +986,7 @@
       answer: 3,
       wrong: { 0: "Company accounts are filed publicly; the veil is not about secrecy of accounts.", 1: "The veil concerns members' separation from the company, not directors' decisions.", 2: "The veil is not about keeping the members' names private." },
       why: "Separate personality draws a veil between the company and its members: the company's acts, assets and debts are its own, and outsiders deal with it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d3e: lifting the veil
@@ -997,7 +997,7 @@
       answer: 1,
       wrong: { 0: "The courts lift the veil only in narrow cases, chiefly evasion of an existing legal obligation." },
       why: "Separate personality is the rule. The courts look behind it only in limited situations, as Prest v Petrodel made clear.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-02", o: "d3e", type: "mc", marks: 1, diff: 1,
@@ -1006,7 +1006,7 @@
       answer: 1,
       wrong: { 0: "The company was not a group subsidiary; it was set up to hide Mr Horne's own competing business.", 2: "It was a company, not a partnership." },
       why: "Mr Horne set up the company to break his promise not to approach his old employer's customers, so the court treated it as a façade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-03", o: "d3e", type: "mc", marks: 1, diff: 2,
@@ -1019,7 +1019,7 @@
       answer: 1,
       wrong: { 0: "The court went further and ordered the sale to be completed.", 2: "The court did not wind the company up; it made it complete the sale." },
       why: "Mr Lipman moved the land to his company to escape his contract. The court ordered both him and the company to complete the sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-04", o: "d3e", type: "mc", marks: 1, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: 0,
       wrong: { 1: "Disclosing an obligation is no reason to pierce the veil.", 2: "Fulfilling an obligation gives no reason to look behind the company." },
       why: "The Supreme Court limited piercing to evasion: interposing a company to evade an existing obligation, and only as a last resort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-05", o: "d3e", type: "mr", marks: 1, diff: 2,
@@ -1037,7 +1037,7 @@
       answer: [0, 1],
       wrong: { 2: "Salomon upheld separate personality; it did not lift the veil." },
       why: "Gilford Motor lifted the veil to stop evasion of a promise, and Daimler looked at who controlled a company to find enemy character.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-06", o: "d3e", type: "match", marks: 1, diff: 2,
@@ -1050,7 +1050,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0],
       why: "Jones v Lipman and Daimler looked behind the company. Adams v Cape refused to treat a group as one, keeping each company separate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-07", o: "d3e", type: "mc", marks: 1, diff: 2,
@@ -1059,7 +1059,7 @@
       answer: 0,
       wrong: { 1: "Insider dealing is trading in securities on inside information.", 2: "Misfeasance is a breach of duty by an officer, not the name for trading to cheat creditors." },
       why: "Fraudulent trading is a statutory case where people behind a company can be made to contribute to its assets personally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-08", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1068,7 +1068,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: Adams v Cape kept each group company separate.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: fraudulent trading is an example." },
       why: "Statute lifts the veil in cases such as fraudulent trading. Adams v Cape Industries confirmed that companies in a group remain separate persons.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-09", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1082,7 +1082,7 @@
       answer: 2,
       wrong: { 0: "The company is a façade used to evade Imogen's existing contract.", 1: "The court can go further and order the sale to be completed.", 3: "There is no remedy of a share in the company." },
       why: "As in Jones v Lipman, a company used to escape an existing contract does not protect its controller: the court can order both to complete.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-10", o: "d3e", type: "match", marks: 2, diff: 2,
@@ -1096,7 +1096,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Evading an existing duty, as in Jones v Lipman and Gilford Motor, lets the court look behind the company. Arranging a group for future risk is lawful (Adams v Cape), and unfairness alone is not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-11", o: "d3e", type: "mr", marks: 2, diff: 2,
@@ -1111,7 +1111,7 @@
       answer: [0, 2],
       wrong: { 1: "Insolvency alone is no ground; creditors bear that risk.", 3: "Salomon shows a one-person company is still separate.", 4: "Statute lifts it too, for example for fraudulent trading." },
       why: "The veil is set aside only in narrow cases. One is enemy character in wartime, where the courts look at the company's controllers (Daimler v Continental Tyre).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-12", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1125,7 +1125,7 @@
       answer: 3,
       wrong: { 0: "Gilford Motor v Horne lifted the veil for this.", 1: "Jones v Lipman lifted the veil for this.", 2: "Fraudulent trading is a statutory ground." },
       why: "Forming a company to limit liability for future debts is the lawful purpose of incorporation recognised in Salomon, not a reason to lift the veil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-13", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -1139,7 +1139,7 @@
       answer: 3,
       wrong: { 0: "The company is a façade for Hamza's own breach, so its separate personality does not protect him.", 1: "As in Gilford Motor, the order can reach the company too.", 2: "The usual remedy is an injunction, not winding up." },
       why: "As in Gilford Motor v Horne, a company formed to evade an existing promise is a façade, and the court can grant an injunction against both the controller and the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-14", o: "d3e", type: "match", marks: 2, diff: 2,
@@ -1153,11 +1153,11 @@
       cols: ["Enemy character", "Group companies kept separate", "Limits piercing to evasion", "Company used to break a promise"],
       answer: [0, 1, 2, 3],
       why: "Daimler looked at enemy control; Adams v Cape refused to treat a group as one; Prest v Petrodel confined piercing to evasion of existing obligations; Gilford Motor stopped a company used to break a covenant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-15", o: "d3e", type: "mc", marks: 2, diff: 3,
-      stem: "Larkspur Mining plc puts its overseas mining work into a new subsidiary so that any future injury claims are made against the subsidiary alone. Years later, injured workers sue the holding company. Which statement best reflects the law?",
+      stem: "Larkspur Mining plc puts its overseas mining work into a new subsidiary so that any future injury claims are made against the subsidiary alone. Years later, injured workers sue the holding company, relying only on lifting the veil to make it answer for the subsidiary's liabilities; they do not claim that the holding company itself owed them any duty. Which statement best reflects the law?",
       options: [
         "The veil will be lifted, because the group acts as one economic unit",
         "The veil will be lifted, because the structure was chosen to limit liability",
@@ -1167,7 +1167,7 @@
       answer: 3,
       wrong: { 0: "Adams v Cape rejected treating a group as a single economic unit in this way.", 1: "Using a structure to limit future liability is lawful; it is evasion of existing duties that is not.", 2: "Shareholders have limited liability and are further removed still." },
       why: "Adams v Cape Industries held that each company in a group is separate and that structuring a group to limit future liability is not a reason to pierce the veil.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1187,7 +1187,7 @@
           answer: 0,
           wrong: { 1: "Members are not liable for company debts in proportion to their shares.", 2: "Control does not make a member liable for company debts (Salomon).", 3: "Her loan makes her a creditor of the company, not liable to its creditors." },
           why: "Limited liability caps a member's liability at the amount unpaid on their shares. Her shares are fully paid, so as a member she owes nothing more.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-2", type: "match", marks: 2, diff: 2,
@@ -1201,7 +1201,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "As in Salomon v Salomon, the company is a separate person, so a controlling member can lend to it on security and be repaid ahead of unsecured creditors. A loan is not share capital.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-3", type: "mc", marks: 2, diff: 3,
@@ -1215,10 +1215,10 @@
           answer: 2,
           wrong: { 0: "A company used as a façade to evade its controller's existing promise does not shield her (Gilford Motor v Horne).", 1: "The veil is not lifted always; it is lifted where the company is used to evade an existing obligation.", 3: "Ashgrove's aim is to stop the trading, and it is not owed a debt by the company." },
           why: "Wilhelmina was under an existing obligation not to trade. If the company is used to evade it, the court may lift the veil and grant an injunction against both, as in Gilford Motor v Horne.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
